@@ -2673,6 +2673,33 @@ la page : « Lead the Wall of Bronze to the opposite side of the world » (49 bo
   comme ennemi générique : le mod ne se chargeait plus) ; les pages Metal Maw et Mechanical Leech sont maintenant cochées
   par la classe du boss et sortent de `gen_enemies.py`.
 
+### Lot BI du 29/11 : 14 « coverings » (`Content/Items/Accessories/WikiCoverings1129.cs`)
+
+Valeurs des infobox et effets de la prose, dans les deux modes. **[technique]** The Progression : Storm Weaver, 10 %, ajouté à la
+main (`gen_loot.py` ne lit que la première `npc infobox` d'une page ; lire les suivantes a été essayé le 29/11 mais
+les redirections envoyaient alors le butin de PNJ précis vers leurs pages de groupe : Supreme Catastrophe, Phantom Spirits).
+Sources pas encore dans le jeu : Exodygen (Exo Gel), The Forbidden Lantern (Shattered Module), les six Elementals des âmes ;
+lul, Calamitous Orbit (recette en modèle « Crafting recipe », hors registres), Elementary Orbit et Bloodred Alliance (pas de
+recette dans les registres) n'ont pas de source. Quête Elemental, Archmage et effets sur Permafrost pas faits.
+
+- **[choix]** Orbites : 5 essences (Sunlight, Eleum, Havoc, Ascendant Spirit, Unholy) tournent à 70 px ; traits de 11
+  dégâts sans défense, toutes les 12 images (Elementary, ~55 DPS) ou 15 (Calamitous, ~44 DPS) ; Vaporfied 10 %, 1,5 s
+  et 1 s (infobox, le texte de la Calamitous dit 4 s).
+- **[choix]** Bloodred Alliance : Blood Demon (sans emplacement) qui frappe toutes les 10 images à 200 (Heavy Bleeding
+  3 s pour « Bleeding ») ; régénération +25 % de la régénération positive ; rareté « C2 » → 0.
+- **[choix]** Exo Gel : « +50 stealth » = +50 % de furtivité max ; vol infini = temps d'ailes toujours plein.
+- **[choix]** Treasured Family Pendant : x1,5 accélération et décélération ; -8 % sur les dégâts finaux ; 1 coffre d'or
+  souterrain sur 30, à la génération du monde.
+- **[technique]** lul : esquive tout ce qui passe par Player.Hurt (la noyade n'y passe pas, comme sur la page).
+- **[choix]** Shattered Module : Shattered Mechanism 1 s, pas réappliqué avant la fin ; immobilise (gel des PNJ du mod)
+  sauf les boss, ralentis ; recul x1,5 sauf boss.
+- **[choix]** Soul of Pathogen : PNJ de ville seulement, à moins de 50 blocs, 2 PV toutes les 20 images (soigne autant).
+  Soul of Carcinogen : fumée près de la tête. Soul of Hydrogen : lave et miel touchés (± 1 bloc) → eau. Soul of Oxygen :
+  3 rafales vers le curseur à chaque utilisation d'une arme d'invocation, recul 14 x résistance, pas les boss.
+  Soul of Ionogen : toutes les 3 s de vol (ailes, en surface ou dans le ciel), foudre sur les ennemis de l'écran aux dégâts
+  de base de l'objet tenu (Electrified 1 s), joueur indemne. Soul of Phytogen : minerai miné à moins de 25 blocs → +20 %
+  aux outils de pioche 10 s.
+
 ### Blocs fabriqués (20/11, `tools/gen_items.py`)
 
 - **[technique]** Les blocs qu'une recette du wiki fabrique et dont le wiki montre le bloc posé sont générés comme les

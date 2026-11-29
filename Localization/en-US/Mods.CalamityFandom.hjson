@@ -4937,6 +4937,99 @@ Items: {
 		DisplayName: Ancient Console
 		Tooltip: Summons the Wall of Bronze if modified with certain attachments.
 	}
+
+	TheProgression: {
+		DisplayName: The Progression
+		Tooltip: 10% increased max mana, you heal mana every time you get damage
+	}
+
+	ElementaryOrbit: {
+		DisplayName: Elementary Orbit
+		Tooltip: 10% increased max health and mana. Summons 5 essence based minions to protect you, Each consuming 1 minion slot. Can inflict Vaporfied for 1.5 seconds
+	}
+
+	CalamitousOrbit: {
+		DisplayName: Calamitous Orbit
+		Tooltip: Summons 5 essense based minion's to protect you, Each consuming 1 minion slot. They can inflict the Vaporfied debuff for 1 second
+	}
+
+	BloodredAlliance: {
+		DisplayName: Bloodred Alliance
+		Tooltip:
+			'''
+			15 defense
+			20% increased damage
+			boosts your max hp and mana by 25%
+			healing potions are 20% more effective
+			reduces enemies contact damage by 25%
+			25% increased health regeneration
+			+2 max minions
+			a blood demon is summoned to protect you
+			'''
+	}
+
+	ExoGel: {
+		DisplayName: Exo Gel
+		Tooltip: The most durable of gel.
+	}
+
+	TreasuredFamilyPendant: {
+		DisplayName: Treasured Family Pendant
+		Tooltip:
+			'''
+			Increases Acceleration by 50%
+			Increases Damage Reduction by 8%
+			This DR is unaffected by scaling and debuff
+			Emits faint light when worn
+			[c/FFBE3B:"It holds the picture of a certain naive orphan's family that she treasures in her memory..."]
+			'''
+	}
+
+	Lul: {
+		DisplayName: lul
+		Tooltip: Grants complete invulnerability to almost everything
+	}
+
+	ShatteredModule: {
+		DisplayName: Shattered Module
+		Tooltip:
+			'''
+			8% decreased damage
+			All attacks briefly inflict Shattered Mechanism, decreasing knockback resistance and stunning enemies
+			The debuff cannot be reapplied before running out
+			The debuff is weakened against bosses
+			'''
+	}
+
+	SoulofPathogen: {
+		DisplayName: Soul of Pathogen
+		Tooltip: Drains health from the nearest player
+	}
+
+	SoulofCarcinogen: {
+		DisplayName: Soul of Carcinogen
+		Tooltip: A job well done!
+	}
+
+	SoulofHydrogen: {
+		DisplayName: Soul of Hydrogen
+		Tooltip: Dilutes liquids
+	}
+
+	SoulofOxygen: {
+		DisplayName: Soul of Oxygen
+		Tooltip: Using summon weapons fires gusts of wind from the player
+	}
+
+	SoulofIonogen: {
+		DisplayName: Soul of Ionogen
+		Tooltip: Flying occasionally strikes the player with lightning
+	}
+
+	SoulofPhytogen: {
+		DisplayName: Soul of Phytogen
+		Tooltip: Mining ores boosts damage by 20%
+	}
 }
 
 Projectiles: {
@@ -6014,6 +6107,22 @@ Projectiles: {
 	MiniBocchi: {
 		DisplayName: Mini Bocchi
 	}
+
+	EssenceOrbiter: {
+		DisplayName: Essence
+	}
+
+	OrbitBolt: {
+		DisplayName: Energy Bolt
+	}
+
+	BloodDemon: {
+		DisplayName: Blood Demon
+	}
+
+	OxygenGust: {
+		DisplayName: Gust
+	}
 }
 
 Shortstrike.Gauge:
@@ -6585,6 +6694,21 @@ Buffs: {
 	MiniBocchiBuff: {
 		DisplayName: Mini Bocchi
 		Description: Hitori Gotoh is following you.
+	}
+
+	EssenceOrbitBuff: {
+		DisplayName: Essence Orbit
+		Description: The essences protect you
+	}
+
+	BloodDemonBuff: {
+		DisplayName: Blood Demon
+		Description: A blood demon fights for you
+	}
+
+	ShatteredMechanism: {
+		DisplayName: Shattered Mechanism
+		Description: Unstable and not working
 	}
 }
 

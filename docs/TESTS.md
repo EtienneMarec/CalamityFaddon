@@ -1180,6 +1180,11 @@ géant immobile, 1 million de PV, ne meurt jamais, neutre à tous les éléments
       est ramené devant ; Revengeance : phase 2 à 10 % ; Taming : le laisser atteindre l'autre bout du monde ; The WOBbler
       (glacier au clic droit), Large Father (foreuse, clic droit qui creuse 7×7), Heavy Metal Trash Can (familier)
 
+- [ ] Lot BI : The Progression (mana rendu en prenant des coups), Elementary/Calamitous Orbit (5 essences qui tirent ;
+      elles partent quand on enlève l'accessoire), Bloodred Alliance (Blood Demon), Exo Gel, Treasured Family Pendant,
+      lul (aucun dégât), Shattered Module (ennemis figés 1 s), âmes : Pathogen (draine un PNJ de ville), Carcinogen
+      (fumée), Hydrogen (lave → eau), Oxygen (rafales avec une arme d'invocation), Ionogen (foudre en vol), Phytogen
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (29/11) **The Wall of Bronze** : Taming de la page (« Lead the Wall of Bronze to the opposite side of the world ») =

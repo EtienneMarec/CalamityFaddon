@@ -642,11 +642,11 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Blazing Powder — addon: Calamity: Community Remix
 - [x] Blood Element — addon: Calamity: Tales of the Aquatic
 - [x] Bloodflare Wings
-- [ ] Bloodred Alliance — addon: Calamity: Tales of the Aquatic
+- [x] Bloodred Alliance — addon: Calamity: Tales of the Aquatic
 - [ ] Brain of the Legendary — addon: Calamity: Tales of the Aquatic
 - [x] Burden Breaker
 - [ ] Butcher's Glove — addon: Calamity: Tales of the Aquatic
-- [ ] Calamitous Orbit — addon: Calamity: Tales of the Aquatic
+- [x] Calamitous Orbit — addon: Calamity: Tales of the Aquatic
 - [ ] Calamitous Soul Artifact — addon: Calamity: Community Remix
 - [ ] Catarachedrae — addon: Calamity: Tales of the Aquatic
 - [x] Cobalt Night Circuit — addon: Calamity: Tales of the Aquatic
@@ -660,11 +660,11 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Drew's Fins
 - [x] Earth Destruction Core — addon: Calamity: Tales of the Aquatic
 - [ ] Edgeterrence — addon: Calamity: Tales of the Aquatic
-- [ ] Elementary Orbit — addon: Calamity: Tales of the Aquatic
+- [x] Elementary Orbit — addon: Calamity: Tales of the Aquatic
 - [ ] Enchanted Tumor — addon: Deimos, the Starborn Princess
 - [x] Essence of Merge — addon: Calamity: Tales of the Aquatic
 - [ ] Eternal Pillow — addon: Calamity: Community Remix
-- [ ] Exo Gel
+- [x] Exo Gel
 - [x] Exotic Beacon
 - [x] Fancy Flesh Skull — addon: Calamity: Tales of the Aquatic
 - [x] Fathomless Soul Artifact
@@ -681,7 +681,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Landscapist Mobilite Fragment — addon: Calamity: Tales of the Aquatic
 - [x] Lead Core
 - [x] Level Meters — pas de sprite
-- [ ] Lul
+- [x] Lul
 - [x] Lunarspectre Tracers — addon: Calamity: Tales of the Aquatic
 - [x] Magna Core — addon: Calamity: Community Remix
 - [x] Metamorphic Stone
@@ -716,19 +716,19 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Sea Shell
 - [x] Seascapist Mobilite Fragment — addon: Calamity: Tales of the Aquatic
 - [x] Shadowspectre Tracers — addon: Calamity: Tales of the Aquatic
-- [ ] Shattered Module — addon: Calamity: Tales of the Aquatic
+- [x] Shattered Module — addon: Calamity: Tales of the Aquatic
 - [x] Shatterspectre Tracers — addon: Calamity: Tales of the Aquatic
 - [x] Silva Module — addon: Calamity: Tales of the Aquatic
 - [ ] Silver Heart
 - [x] Slimelgamation — addon: Calamity: Community Remix
 - [ ] Slimy Wisdom Tooth — addon: Calamity: Community Remix
 - [x] Socratic Sapphire — addon: Calamity: Community Remix
-- [ ] Soul of Carcinogen
-- [ ] Soul of Hydrogen
-- [ ] Soul of Ionogen
-- [ ] Soul of Oxygen
-- [ ] Soul of Pathogen
-- [ ] Soul of Phytogen
+- [x] Soul of Carcinogen
+- [x] Soul of Hydrogen
+- [x] Soul of Ionogen
+- [x] Soul of Oxygen
+- [x] Soul of Pathogen
+- [x] Soul of Phytogen
 - [x] Soul of Pyrogen
 - [x] Spy's Lootbox — addon: Calamity: Community Remix
 - [x] Static Wings
@@ -737,10 +737,10 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Terraformance — addon: Calamity: Tales of the Aquatic
 - [x] The Everquartz — stub; addon: Catalyst
 - [x] The Godfather — addon: Calamity: Community Remix
-- [ ] The Progression — addon: Calamity: Tales of the Aquatic
+- [x] The Progression — addon: Calamity: Tales of the Aquatic
 - [ ] The Verboten One — addon: Calamity: Community Remix
 - [ ] Thrower's Gauntlet — addon: Calamity: Community Remix
-- [ ] Treasured Family Pendant — addon: Calamity: Community Remix
+- [x] Treasured Family Pendant — addon: Calamity: Community Remix
 - [x] Tree-Crown Wings
 - [x] Universal Stone — addon: Calamity: Community Remix
 - [ ] Void Artifact — addon: Calamity: Tales of the Aquatic
@@ -1127,7 +1127,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 
 ## Tool (56)
 
-- [ ] Abysscent Pickaxe — addon: Calamity: Tales of the Aquatic
+- [x] Abysscent Pickaxe — addon: Calamity: Tales of the Aquatic
 - [x] Anti-Moth Ointment
 - [x] Anti-Starspawn Ointment
 - [ ] Armageddon
@@ -1146,11 +1146,11 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Destinary — addon: Calamity: Community Remix
 - [x] Dusty Axe
 - [ ] Fishing Poles — pas de sprite
-- [ ] Gem of Exodygen — addon: Sloome
+- [x] Gem of Exodygen — addon: Sloome
 - [x] Grarble Obliterator — addon: Calamity: Community Remix
 - [x] Gusthammer
 - [x] Heaven Piercer — addon: Calamity: Community Remix
-- [ ] Honey Cooling Cell
+- [x] Honey Cooling Cell
 - [x] Impact Adjuster
 - [ ] Iron Heart
 - [x] Large Father
@@ -1158,19 +1158,19 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [ ] Moonlight
 - [ ] Onyx Overlord's Gunsaw — addon: Calamity: Community Remix
 - [ ] Protective Shield — pas de sprite; addon: Tranquility Mod
-- [ ] Psy Rod — addon: Calamity: Community Remix
+- [x] Psy Rod — addon: Calamity: Community Remix
 - [ ] Q.C.S.T.T. — stub; addon: Deimos, the Starborn Princess, Calamity: Distorted Memories
 - [x] Reactive Pickaxe — addon: Calamity: Tales of the Aquatic
 - [x] Revengeance
-- [ ] Ripper Shark
+- [x] Ripper Shark
 - [ ] Rod of Harmony
 - [x] Rod of Misery
-- [ ] Romulus
+- [x] Romulus
 - [ ] Sigil of the Nightmare — pas de sprite; addon: Tranquility Mod
 - [ ] Skyline Attractor
 - [ ] Spawn blockers
 - [x] Supreme Onyx Drill — addon: Calamity: Tales of the Aquatic
-- [ ] The Codseeker — addon: Calamity: Community Remix
+- [x] The Codseeker — addon: Calamity: Community Remix
 - [x] The WOBbler
 - [ ] Tormented Mind of Malice
 - [x] Twisted Netherite Axe — addon: Calamity: Community Remix

@@ -70,7 +70,7 @@ _Généré par l'auto-test._ Contenu pas encore créé, ou nom différent.
 - Yharim Worm
 - Youkai Miko
 
-## Objets (63)
+## Objets (62)
 
 - AAMG "Disperse"
 - Abysscent Pistol
@@ -124,7 +124,6 @@ _Généré par l'auto-test._ Contenu pas encore créé, ou nom différent.
 - Rusty Flamethrower
 - Sanguined Catarachedrae
 - Severed Eye.exe
-- Shattered Module
 - Shattered Pistol
 - Snowgrave
 - Star Flare

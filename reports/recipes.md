@@ -2,11 +2,11 @@
 
 _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.json`._
 
-- 1824 objets dont les recettes ont changé : 1053 recettes modifiées, 886 créées
+- 1825 objets dont les recettes ont changé : 1053 recettes modifiées, 887 créées
 - 29 recettes du jeu absentes du wiki conservées (ex. recettes inverses mur → bloc) ; désactivées en Full Fandom
 - 357 recettes du wiki déjà identiques au jeu
 - 66 transmutations Shimmer ajoutées
-- 33 noms introuvables (contenu à créer ou nom à corriger), qui bloquent 35 recettes
+- 34 noms introuvables (contenu à créer ou nom à corriger), qui bloquent 36 recettes
 
 ## Recettes changées
 
@@ -558,6 +558,7 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Elemental Ray | 1 Terra Ray, 5 Luminite Bar, 5 Life Alloy, 5 Nebula Fragment @ MythrilAnvil → 1 | 9 Elemental Bar, 5 Galactica Singularity, 1 Terra Ray, 1 Onyx Staff @ LunarCraftingStation → 1 |
 | Elemental Saw Launcher | (nouvelle) | 1 Spectralstorm Cannon, 1 Clockwork Bar, 1 Speed Blaster, 9 Elemental Bar, 5 Galactica Singularity, 5 Luminite Bar @ LunarCraftingStation → 1 |
 | Elemental Shiv | 1 Starlight, 1 Lucrecia, 5 Luminite Bar, 5 Life Alloy, 5 Solar Fragment @ MythrilAnvil → 1 | 11 Elemental Bar, 1 Terra Shiv, 5 Galactica Singularity, 5 Luminite Bar @ LunarCraftingStation → 1 |
+| Elementary Orbit | (nouvelle) | 10 Elemental Bar, 1 Calamitous Orbit, 1 Terraformance @ AquaticHypercomputerCapsules → 1 |
 | Elephant Killer | (nouvelle) | 1 Lightning Hawk, 1 Illegal Gun Parts, 15 Luminite Bar, 5 Crystal of the Cyborg @ LunarCraftingStation → 1 |
 | Elumplate | 25 Obsidian, 1 Essence of Eleum @ Hellforge → 25 | 1 Essence of Eleum, 3 Obsidian @ Hellforge → 3 |
 | Elysian Arrow | 150 Holy Arrow, 1 Unholy Essence @ MythrilAnvil → 150 | 1 Unholy Essence, 150 Holy Arrow @ LunarCraftingStation → 150 |
@@ -1983,6 +1984,7 @@ Acid Dye, Adamantite Forge, Aglet, Ammo Reservation Potion (ancienne gardée), A
 - objet : Plague Station — 1
 - objet : Planetarium — 1
 - objet : Psy Rod — 1
+- objet : Regeterrence — 1
 - objet : Sanctified Spark — 1
 - objet : Sharanga — 1
 - objet : Skyalcon Spallation — 1
