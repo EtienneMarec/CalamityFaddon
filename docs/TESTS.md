@@ -1190,6 +1190,10 @@ géant immobile, 1 million de PV, ne meurt jamais, neutre à tous les éléments
       Romulus (le poser près de l'eau, clic droit : ses poissons, clic gauche : le reprendre), Honey Cooling Cell (sur The
       Codebreaker : abeilles contre les ennemis proches)
 
+- [ ] Lot BK : créatures : Crocodile Herring (Océan après Leviathan), Minnows Prime (eau du Dungeon après le Moon Lord,
+      beaucoup d'ectoplasme), Barocrab (fond de l'Océan, rare), Dust Mite (cavernes) ; les attraper au filet, les relâcher ;
+      appâts (Arctic Lacewing 200...) avec Cheat Sheet
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (29/11) **The Wall of Bronze** : Taming de la page (« Lead the Wall of Bronze to the opposite side of the world ») =

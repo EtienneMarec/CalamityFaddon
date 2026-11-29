@@ -1474,15 +1474,15 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 
 ## Bait (10)
 
-- [ ] Arctic Lacewing
+- [x] Arctic Lacewing
 - [ ] Bloodworm
-- [ ] Crocodile Herring — addon: Calamity: Community Remix
+- [x] Crocodile Herring — addon: Calamity: Community Remix
 - [x] Gullet Worm
-- [ ] Minnows Prime — addon: Calamity: Community Remix
-- [ ] Scaly Foot Snail
+- [x] Minnows Prime — addon: Calamity: Community Remix
+- [x] Scaly Foot Snail
 - [ ] Sea Minnow
-- [ ] Shimmer Skimmer
-- [ ] Snow Fly
+- [x] Shimmer Skimmer
+- [x] Snow Fly
 - [ ] Twinkler
 
 ## Burrowing Enemy (10)
@@ -1512,13 +1512,13 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 
 ## Critter (7)
 
-- [ ] Aerbunny
-- [ ] Aerwhale
-- [ ] Barocrab
-- [ ] Dust Mite
-- [ ] Enchanted Jellyfish — addon: Calamity: Tales of the Aquatic
-- [ ] Phyg
-- [ ] Weaverbug — addon: Calamity: Tales of the Aquatic
+- [x] Aerbunny
+- [x] Aerwhale
+- [x] Barocrab
+- [x] Dust Mite
+- [x] Enchanted Jellyfish — addon: Calamity: Tales of the Aquatic
+- [x] Phyg
+- [x] Weaverbug — addon: Calamity: Tales of the Aquatic
 
 ## Buff (6)
 

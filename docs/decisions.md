@@ -2720,6 +2720,24 @@ Abysscent Pickaxe et The Codseeker : recettes du wiki.
   abeille de la peste = PlagueBeeSmall de Calamity ; perdue si la machine est cassée. **[technique]** Positions des
   machines gardées dans le monde, paquet 204 du client au serveur.
 
+### Lot BK du 29/11 : 13 créatures et leurs appâts (`Content/NPCs/Critters/WikiCritters1129.cs`)
+
+Stats des infobox ; IA d'une créature de Terraria reprise telle quelle (papillon, luciole, escargot, gerris, poisson rouge,
+lapin, oiseau), image fixe du wiki retournée selon le sens. Butin des infobox par WikiLoot. Les deux modes.
+
+- **[choix]** Apparitions : Crocodile Herring 0,1 dans l'eau de l'Océan après Leviathan ; Minnows Prime 0,05 dans l'eau du
+  Dungeon après le Moon Lord ; Barocrab 0,005 sous l'eau de l'Océan ; Dust Mite 0,05 dans les cavernes. Les biomes
+  Frozen Hell, Aether et Sky Abyss n'existent pas encore : Arctic Lacewing, Snow Fly, Scaly Foot Snail, Shimmer Skimmer,
+  Aerbunny, Aerwhale, Phyg, Enchanted Jellyfish et Weaverbug n'apparaissent pas (ni les statues après The Wall of Bronze).
+- **[choix]** Barocrab et Dust Mite attrapés : objets sans page (Green 2 or, White 1 cuivre). Aerbunny, Aerwhale, Phyg,
+  Enchanted Jellyfish et Weaverbug ne s'attrapent pas (pas de page d'objet ; l'Aerwhale est trop grande d'après sa page).
+- **[choix]** Aerwhale : dérive lentement, sans gravité. Phyg et Weaverbug : IA de l'oiseau (s'envolent quand on approche).
+- **[choix]** Enchanted Jellyfish : en Death, Jellified (-10 défense, 10 s) = Broken Armor au joueur le plus proche.
+- **[technique] TODO** Le butin de l'infobox du Crocodile Herring (Crocodile Scale) et du Minnows Prime (Ectoplasm,
+  Phantoplasm) n'est pas encore ajouté par WikiLoot (celui du Barocrab l'est) : à chercher.
+- **[technique]** Pas de filet résistant à la lave exigé pour les créatures du Frozen Hell ; pas de retour vers le Shimmer
+  du Shimmer Skimmer ; pas de Crabulon de la fin « Delicious Meat ».
+
 ### Blocs fabriqués (20/11, `tools/gen_items.py`)
 
 - **[technique]** Les blocs qu'une recette du wiki fabrique et dont le wiki montre le bloc posé sont générés comme les

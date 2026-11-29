@@ -5081,6 +5081,38 @@ Items: {
 			Passively spawns bees to attack enemies near the codebreaker
 			'''
 	}
+
+	ArcticLacewingItem: {
+		DisplayName: Arctic Lacewing
+	}
+
+	SnowFlyItem: {
+		DisplayName: Snow Fly
+	}
+
+	ScalyFootSnailItem: {
+		DisplayName: Scaly Foot Snail
+	}
+
+	ShimmerSkimmerItem: {
+		DisplayName: Shimmer Skimmer
+	}
+
+	CrocodileHerringItem: {
+		DisplayName: Crocodile Herring
+	}
+
+	MinnowsPrimeItem: {
+		DisplayName: Minnows Prime
+	}
+
+	BarocrabItem: {
+		DisplayName: Barocrab
+	}
+
+	DustMiteItem: {
+		DisplayName: Dust Mite
+	}
 }
 
 Projectiles: {
@@ -6992,6 +7024,58 @@ NPCs: {
 
 	MetalMaw: {
 		DisplayName: Metal Maw
+	}
+
+	ArcticLacewing: {
+		DisplayName: Arctic Lacewing
+	}
+
+	SnowFly: {
+		DisplayName: Snow Fly
+	}
+
+	ScalyFootSnail: {
+		DisplayName: Scaly Foot Snail
+	}
+
+	ShimmerSkimmer: {
+		DisplayName: Shimmer Skimmer
+	}
+
+	CrocodileHerring: {
+		DisplayName: Crocodile Herring
+	}
+
+	MinnowsPrime: {
+		DisplayName: Minnows Prime
+	}
+
+	Aerbunny: {
+		DisplayName: Aerbunny
+	}
+
+	Aerwhale: {
+		DisplayName: Aerwhale
+	}
+
+	Barocrab: {
+		DisplayName: Barocrab
+	}
+
+	DustMite: {
+		DisplayName: Dust Mite
+	}
+
+	EnchantedJellyfish: {
+		DisplayName: Enchanted Jellyfish
+	}
+
+	Phyg: {
+		DisplayName: Phyg
+	}
+
+	Weaverbug: {
+		DisplayName: Weaverbug
 	}
 }
 
