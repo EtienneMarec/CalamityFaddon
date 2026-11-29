@@ -1185,6 +1185,11 @@ géant immobile, 1 million de PV, ne meurt jamais, neutre à tous les éléments
       lul (aucun dégât), Shattered Module (ennemis figés 1 s), âmes : Pathogen (draine un PNJ de ville), Carcinogen
       (fumée), Hydrogen (lave → eau), Oxygen (rafales avec une arme d'invocation), Ionogen (foudre en vol), Phytogen
 
+- [ ] Lot BJ : Gem of Exodygen (50 PV + 50 mana, pas consommée), Psy Rod (téléportation + champignons), Abysscent
+      Pickaxe, Ripper Shark (pêche dans l'Abyss couche 4), The Codseeker (lave ; rarement redevient Wood Fishing Pole),
+      Romulus (le poser près de l'eau, clic droit : ses poissons, clic gauche : le reprendre), Honey Cooling Cell (sur The
+      Codebreaker : abeilles contre les ennemis proches)
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (29/11) **The Wall of Bronze** : Taming de la page (« Lead the Wall of Bronze to the opposite side of the world ») =

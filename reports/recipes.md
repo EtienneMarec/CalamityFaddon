@@ -2,11 +2,11 @@
 
 _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.json`._
 
-- 1825 objets dont les recettes ont changé : 1053 recettes modifiées, 887 créées
+- 1828 objets dont les recettes ont changé : 1054 recettes modifiées, 889 créées
 - 29 recettes du jeu absentes du wiki conservées (ex. recettes inverses mur → bloc) ; désactivées en Full Fandom
 - 357 recettes du wiki déjà identiques au jeu
 - 66 transmutations Shimmer ajoutées
-- 34 noms introuvables (contenu à créer ou nom à corriger), qui bloquent 36 recettes
+- 33 noms introuvables (contenu à créer ou nom à corriger), qui bloquent 35 recettes
 
 ## Recettes changées
 
@@ -34,6 +34,7 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Abyssal Warhammer | 12 Cryonic Bar @ MythrilAnvil → 1 | 8 Cryonic Bar, 4 Lumenyl @ MythrilAnvil → 1 |
 | Abyssblast Laser Module | (nouvelle) | 1 Draedon's Forge, 20 Stiriatic Bar, 10000 Draedon Power Cell @ AquaticHypercomputerERM → 1 |
 | Abysscent Derailer | (nouvelle) | 20 Esseric Bar @ AquaticHypercomputerERM → 1 |
+| Abysscent Pickaxe | (nouvelle) | 1 Ripper Shark, 20 Esseric Bar @ AquaticHypercomputerERM → 1 |
 | Acceleration Round | (nouvelle) | 150 Musket Ball, 1 Essence of Law @ Anvils → 150 |
 | Accidated Reactive Core | (nouvelle) | 2 Accidated Reactive Essence, 1 Stiriatic Bar, 5 Stardust Fragment, 5 Core of Babil @ AquaticHypercomputerFinished → 1 |
 | Ace's Low | (nouvelle) | 10 Any Iron Bar, 2 Victide Bar, 3 Sapphire @ Anvils → 1 |
@@ -1077,6 +1078,7 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Noctic Reactive Core | (nouvelle) | 2 Noctic Reactive Essence, 1 Stiriatic Bar, 5 Nebula Fragment, 5 Core of Chaos @ AquaticHypercomputerFinished → 1 |
 | Noctic Weaver | (nouvelle) | 20 Esseric Bar @ AquaticHypercomputerERM → 1 |
 | Nocturnal Odyssey | (nouvelle) | 20 Noctic Reactive Essence @ AquaticHypercomputerERM → 1 |
+| Normality Relocator | 1 Rod of Discord, 30 Stardust Fragment, 5 Cinderplate, 10 Exodium Cluster @ MythrilAnvil → 1 | 1 Psy Rod, 30 Stardust Fragment, 10 Exodium Cluster, 5 Chaosplate @ LunarCraftingStation → 1 |
 | Nuclear Fury | 1 Razorblade Typhoon, 1 Poseidon, 5 Luminite Bar @ Bookcases → 1 | 1 Razorblade Typhoon, 1 Poseidon, 1 The Generator, 5 Luminite Bar, 10 Soul of Sight, 5 Unicorn Horn, 15 Sea Prism, 5 Crystal of the Wicked @ Bookcases → 1 |
 | Nucleogenesis | 1 Star-Tainted Generator, 1 Statis' Curse, 4 Ascendant Spirit Essence @ CosmicAnvil → 1 | 1 Star-Tainted Generator, 1 Statis' Curse, 8 Luminite Bar, 4 Galactica Singularity, 4 Ascendant Spirit Essence, 4 Yharim Bar, 5 Crystal of the Cyborg @ CosmicAnvil → 1 |
 | Nychthemeron | (nouvelle) | 30 Spiky Ball, 1 Light Shard, 1 Dark Shard, 2 Any Mythril Bar @ MythrilAnvil → 1 |
@@ -1712,6 +1714,7 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | The Archalis | (nouvelle) | 1 Arkhalis, 1 Meowmere, 10 Ruinous Soul, 20 Essential Essence Bar @ LunarCraftingStation → 1 |
 | The Ballista | 1 Marrow, 1 Forbidden Fragment, 5 Ectoplasm @ MythrilAnvil → 1 | 1 Marrow, 1 Forbidden Fragment, 10 Ectoplasm @ MythrilAnvil → 1 |
 | The Brain of Cthulhu | 1 Brain of Cthulhu Trophy @ Bookcases → 1 | 1 Brain of Cthulhu Trophy, 10 Conquest Fragment @ Bookcases → 1 |
+| The Codseeker | (nouvelle) | 1 Wood Fishing Pole, 1 Tyrant Shield @ main → 1 |
 | The Corruption | 1 Eater of Worlds Trophy @ Bookcases → 1 | 1 Eater of Worlds Trophy, 10 Conquest Fragment @ Bookcases → 1 |
 | The Crimson | 1 Brain of Cthulhu Trophy @ Bookcases → 1 | 1 Brain of Cthulhu Trophy, 10 Conquest Fragment @ Bookcases → 1 |
 | The Dance of Light | 1 Sky Fracture, 1 Lunar Flare, 5 Shadowspec Bar @ DraedonsForge → 1 | 1 Sky Fracture, 1 Lunar Flare, 1 Wrath of the Ancients, 50 Soul of Bright, 5 Shadowspec Bar @ DraedonsForge → 1 |
@@ -1983,7 +1986,6 @@ Acid Dye, Adamantite Forge, Aglet, Ammo Reservation Potion (ancienne gardée), A
 - objet : Particle Accelerator — 1
 - objet : Plague Station — 1
 - objet : Planetarium — 1
-- objet : Psy Rod — 1
 - objet : Regeterrence — 1
 - objet : Sanctified Spark — 1
 - objet : Sharanga — 1

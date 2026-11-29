@@ -5030,6 +5030,57 @@ Items: {
 		DisplayName: Soul of Phytogen
 		Tooltip: Mining ores boosts damage by 20%
 	}
+
+	GemofExodygen: {
+		DisplayName: Gem of Exodygen
+		Tooltip:
+			'''
+			Restores 50 health and 50 mana
+			Not consumable
+			'''
+	}
+
+	PsyRod: {
+		DisplayName: Psy Rod
+		Tooltip:
+			'''
+			Teleports you to the position of the mouse
+			Teleports summon a burst of mushrooms that deal percentage-based damage
+			'''
+	}
+
+	AbysscentPickaxe: {
+		DisplayName: Abysscent Pickaxe
+		Tooltip: Can mine Stiriatic Ore
+	}
+
+	RipperShark: {
+		DisplayName: Ripper Shark
+		Tooltip: Inflicts Crush Depth
+	}
+
+	TheCodseeker: {
+		DisplayName: The Codseeker
+		Tooltip:
+			'''
+			'auric man is always useful dead or alive' - John C.A. Lamity
+			Deploys a corpse bobber that the contents of aquatic environments are unusually and enigmatically attracted to.
+			'''
+	}
+
+	Romulus: {
+		DisplayName: Romulus
+		Tooltip: Teach a bee to fish...?
+	}
+
+	HoneyCoolingCell: {
+		DisplayName: Honey Cooling Cell
+		Tooltip:
+			'''
+			Can be placed on the Codebreaker
+			Passively spawns bees to attack enemies near the codebreaker
+			'''
+	}
 }
 
 Projectiles: {
@@ -6122,6 +6173,18 @@ Projectiles: {
 
 	OxygenGust: {
 		DisplayName: Gust
+	}
+
+	PsyMushroom: {
+		DisplayName: Glowing Mushroom
+	}
+
+	CodseekerBobber: {
+		DisplayName: Bobber
+	}
+
+	RomulusFisher: {
+		DisplayName: Romulus
 	}
 }
 

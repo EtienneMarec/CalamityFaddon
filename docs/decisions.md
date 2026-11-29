@@ -2700,6 +2700,26 @@ recette dans les registres) n'ont pas de source. Quête Elemental, Archmage et e
   de base de l'objet tenu (Electrified 1 s), joueur indemne. Soul of Phytogen : minerai miné à moins de 25 blocs → +20 %
   aux outils de pioche 10 s.
 
+### Lot BJ du 29/11 : 7 outils (`Content/Items/Tools/WikiTools1129.cs`)
+
+Valeurs des infobox, effets de la prose, dans les deux modes. Romulus et Honey Cooling Cell : butin du wiki (Plaguebringer
+Goliath). Sources pas encore dans le jeu : Exodygen (Gem of Exodygen), Plaguebringer Goliath « Mucormycotic » (Psy Rod) ;
+Abysscent Pickaxe et The Codseeker : recettes du wiki.
+
+- **[choix]** Gem of Exodygen : use 20 ; soin direct (pas de Potion Sickness, pas de soin rapide).
+- **[choix]** Psy Rod : 16 champignons ; 2 % de la vie max, sans défense, au plus 1000 contre un boss (sinon des millions) ;
+  inutilisable sous Chaos State (comme la Rod of Discord sans dégâts).
+- **[choix]** Ripper Shark : puissance 59 (« relativement faible », comme la Reaver Shark) ; 1 prise sur 50 dans la couche 4
+  de l'Abyss. Abysscent Pickaxe : rareté « C2 » → 0.
+- **[choix]** The Codseeker : ligne qui ne casse pas (Fishing Line tenue) ; 1 lancer sur 222 la change en Wood Fishing Pole
+  avec un cri (Scary Scream).
+- **[choix]** Romulus : posé, il quitte l'inventaire ; eau cherchée à moins de 25 blocs ; une prise toutes les 15 s (99 au
+  plus), poissons communs de surface ou des cavernes, 1 caisse en bois sur 20 ; clic gauche : on le reprend avec ses
+  poissons ; clic droit : poissons seulement ; 500 dégâts de contact d'ennemis cumulés : il meurt (ses poissons tombent).
+- **[choix]** Honey Cooling Cell : clic sur The Codebreaker (consommée) ; ennemis à moins de 50 blocs ; 30 abeilles au plus ;
+  abeille de la peste = PlagueBeeSmall de Calamity ; perdue si la machine est cassée. **[technique]** Positions des
+  machines gardées dans le monde, paquet 204 du client au serveur.
+
 ### Blocs fabriqués (20/11, `tools/gen_items.py`)
 
 - **[technique]** Les blocs qu'une recette du wiki fabrique et dont le wiki montre le bloc posé sont générés comme les
