@@ -2,11 +2,11 @@
 
 _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.json`._
 
-- 1821 objets dont les recettes ont changé : 1052 recettes modifiées, 884 créées
+- 1823 objets dont les recettes ont changé : 1052 recettes modifiées, 886 créées
 - 29 recettes du jeu absentes du wiki conservées (ex. recettes inverses mur → bloc) ; désactivées en Full Fandom
 - 357 recettes du wiki déjà identiques au jeu
 - 66 transmutations Shimmer ajoutées
-- 33 noms introuvables (contenu à créer ou nom à corriger), qui bloquent 35 recettes
+- 34 noms introuvables (contenu à créer ou nom à corriger), qui bloquent 36 recettes
 
 ## Recettes changées
 
@@ -467,6 +467,7 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Dark Harvest Staff | (nouvelle) | 1 Harvest Staff, 1 Dark Harvest, 5 Meld Bar, 10 Spectre Bar, 5 Crystal of the Wicked @ LunarCraftingStation → 1 |
 | Darkecho Greatbow | 12 Cryonic Bar @ MythrilAnvil → 1 | 8 Cryonic Bar @ MythrilAnvil → 1 |
 | Darklight Greatsword | 12 Cryonic Bar, 1 Soul of Light, 1 Soul of Night @ MythrilAnvil → 1 | 12 Cryonic Bar, 5 Fallen Star, 1 Soul of Night, 1 Soul of Light, 4 Essential Essence Bar @ MythrilAnvil → 1 |
+| Dart Sun | (nouvelle) | 10 Cosmilite Bar, 10 Darksun Fragment, 1 Outplanetary Dartshooter, 1 Purgatory Blaster @ AquaticHypercomputerERM → 1 |
 | Deadshot Brooch | 1 Ranger Emblem, 2 Core of Calamity @ MythrilAnvil → 1 | 1 Ranger Emblem, 3 Core of Calamity @ MythrilAnvil → 1 |
 | Death Valley Duster | 1 Spell Tome, 25 Sturdy Fossil, 2 Ancient Cloth @ Bookcases → 1 | 1 Tradewinds, 5 Any Adamantite Bar, 25 Sturdy Fossil, 1 Forbidden Fragment, 5 Desert Feather @ Bookcases → 1 |
 | Death Whistle | 15 Solar Tablet Fragment, 25 Lihzahrd Brick @ DemonAltar → 1 | 1 Skull, 500 Mud Block @ MythrilAnvil → 1 |
@@ -1128,6 +1129,7 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Otherworldly Stone | 2 Otherworldly Platform @ main → 1 | 2 Otherworldly Platform @ LunarCraftingStation → 1 |
 | Otherworldly Table | 8 Otherworldly Stone @ WorkBenches → 1 | 8 Otherworldly Stone @ LunarCraftingStation → 1 |
 | Otherworldly Work Bench | 10 Otherworldly Stone @ main → 1 | 10 Otherworldly Stone @ LunarCraftingStation → 1 |
+| Outplanetary Dartshooter | (nouvelle) | 1 Earthshooter, 1 Frightshooter, 1 Blow Pipe, 5 Elemental Bar, 5 Luminite Bar @ AquaticHypercomputerCapsules → 1 |
 | Overloaded Combatant Blaster | (nouvelle) | 1 Coldetecht, 1 Onyx Minigun, 1 Soma Prime, 20 Stiriatic Bar @ AquaticHypercomputerFinished → 1 |
 | Overloaded Sludge | 40 Blighted Gel, 40 Any Evil Block @ DemonAltar → 1 | 40 Blighted Gel, 40 Any Evil Block, 1 Alloy Bar @ DemonAltar → 1 |
 | Palladium Dartshooter | (nouvelle) | 10 Palladium Bar, 100 Poison Dart @ AquaticHypercomputerStatic → 1 |
@@ -1970,6 +1972,7 @@ Acid Dye, Adamantite Forge, Aglet, Ammo Reservation Potion (ancienne gardée), A
 - objet : Exotic Bundle of Balloons — 1
 - objet : Flah Seeds — 1
 - objet : Green Demon Head — 1
+- objet : HPST "Malign" — 1
 - objet : Insect Biomass — 1
 - objet : Large Father — 1
 - objet : Li'l Mine — 1

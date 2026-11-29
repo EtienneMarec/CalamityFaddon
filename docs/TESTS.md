@@ -1168,6 +1168,12 @@ géant immobile, 1 million de PV, ne meurt jamais, neutre à tous les éléments
       rebondit, Irritated), Neural Whipper-Snapper (sbires qui choquent, Manic Seeker), Hemorr-Rang (pointes, frappe
       furtive) ; après le Wall of Flesh, le cor pourrit si le boss n'a pas été vaincu
 
+- [ ] Lot BG : Plumage Pow (tête qui tire des cercles), Venus Flytrap, Wrecking Ball (boules du ciel), Hand Hook (ennemi
+      projeté derrière, contre un mur : dégâts x2), Gel Sword, Flint (tenir 1,5 s : vague de feu), Ore Spawner Staff
+      (minerai toutes les 20 s), Christmas Carol (frapper la cloche au fouet), Wrenching whip (attire), Winter Breeze,
+      Dart Sun, Reactor Accelerator, Outplanetary Dartshooter, Vehement Gemstone (pas de mana sans ennemi), Neuraze
+      (tenir longtemps), A M S (bombe), The Watered Pew Pew, Elusive Feather (beaucoup de debuffs)
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (20/11) **Polyphemalus** : la page Taming ne le cite pas ; proposition faite (concours de regards : 20 s la nuit, face à

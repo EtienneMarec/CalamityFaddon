@@ -72,9 +72,8 @@ _Généré par l'auto-test._ Contenu pas encore créé, ou nom différent.
 - Yharim Worm
 - Youkai Miko
 
-## Objets (81)
+## Objets (65)
 
-- A M S
 - AAMG "Disperse"
 - Abysscent Pistol
 - Aegis Core
@@ -87,9 +86,7 @@ _Généré par l'auto-test._ Contenu pas encore créé, ou nom différent.
 - Butcher's Glove
 - Catarachedrae
 - Chilled Soda Blade
-- Christmas Carol
 - Corrupt Hypno Flute
-- Dart Sun
 - Deadflower
 - Deck of Souls
 - Deicide
@@ -97,18 +94,14 @@ _Généré par l'auto-test._ Contenu pas encore créé, ou nom différent.
 - Drained Catarachedrae
 - Edgeterrence
 - Electrical Discharge
-- Elusive Feather
 - Exactory Dartshooter
 - Exo Dragonblade
-- Flint
-- Gel Sword
 - Gel Wand
 - Genisis
 - Gift of the Red
 - God's Paranoia
 - Hailstorm
 - Halberd of the Holidays
-- Hand Hook
 - Helios Partisan
 - HPST "Malign"
 - Incandescent Nox
@@ -117,22 +110,18 @@ _Généré par l'auto-test._ Contenu pas encore créé, ou nom différent.
 - Li'l Mine
 - Mambel-Jambo
 - Midas' Handshake
-- Neuraze
 - Neutron Star
 - Noxcalibur
 - Onyx Overlord's Gunsaw
 - OPFT "Sublimate"
-- Outplanetary Dartshooter
 - P.G.D.R.
 - Pandora's Chest
 - Pine's Penetrator
 - Plagued Minecart
 - Planetarium
-- Plumage Pow
 - Quadlens Staff
 - Quantum Flahium Militia Device
 - Rampart of Deicide
-- Reactor Accelerator
 - Redtide Spear
 - Regeterrence
 - Rusty Flamethrower
@@ -145,13 +134,8 @@ _Généré par l'auto-test._ Contenu pas encore créé, ou nom différent.
 - The Inflator's Controller
 - The King's Gambit
 - The Verboten One
-- The Watered Pew Pew
 - The WOBbler
 - UserGrahkon/Sandbox
-- Vehement Gemstone
-- Venus Flytrap
 - Vitreomance
 - Void Artifact
-- Winter Breeze
 - Wreath of Belial
-- Wrecking Ball

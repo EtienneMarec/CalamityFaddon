@@ -2603,6 +2603,37 @@ renforcées, écrasement, yeux sombres, Sacrumentic Screamers (Expert) : prose d
     furtive : 3 boomerangs en orbite 10 s, puis partent 1 s avant de charger.
 - **[technique]** Pulsating Flesh, Destroyer of Sanity (Lore) et son Treasure Bag n'existent pas encore : non lâchés.
 
+### Lot BG du 29/11 : 18 armes à page courte (`Content/Items/Weapons/WikiWeapons1129.cs`)
+
+Valeurs des infobox, comportements de la prose, dans les deux modes. Recettes du wiki : Outplanetary Dartshooter, Dart Sun
+(« Godterminal Infernatory Blaster » dans les registres, redirection), Vehement Gemstone, Ore Spawner Staff (Antlion Bar
+pas encore dans le jeu). Sources pas encore dans le jeu (TODO avec elles) : Collector et Blueprints (Hand Hook, Wrenching
+whip, Wrecking Ball, Flint), The General (Winter Breeze, Christmas Carol), Wet Rat (The Watered Pew Pew), Sloome (Elusive
+Feather), The Wall of Bronze (A M S), XP-00 Hypnos (Neuraze), Sodis (Reactor Accelerator). Venus Flytrap, Gel Sword et
+Plumage Pow n'ont aucune source sur le wiki. Reactive Flames (debuff) d'après sa page.
+
+- **[choix]** Plumage Pow : la tête sort 18 images puis revient ; 8 traits auriques (30 %, légèrement chercheurs,
+  Electrified 2 s) toutes les 15 images.
+- **[choix]** Wrecking Ball : 2 boules à 50 % tombent de 600 px au-dessus de l'ennemi, lanceur ou distance à pile ou face.
+- **[choix]** Hand Hook : projeté à 16 vers l'arrière, fenêtre de 1 s pour heurter un bloc ; pas les boss ni les ennemis
+  insensibles au recul. **[technique]** Calculé chez le joueur qui frappe (multijoueur approximatif).
+- **[choix]** Flint : bouton tenu 1,5 s → le coup suivant est chargé (dégâts x2 = 156, vague de feu qui court sur le sol),
+  puis la charge repart ; flamme aux pieds à 50 % (On Fire! 5 s). L'accès à The Exosphere n'existe pas encore.
+- **[choix]** Ore Spawner Staff : 3 à 8 minerais (vanilla de cuivre à Luminite, et ceux de Calamity, jusqu'à l'Exodium).
+- **[choix]** Christmas Carol : une onde par seconde au plus ; elle atteint 300 blocs en 2 s, un coup toutes les 6 images.
+- **[choix]** Wrenching whip : rareté Pink (absente) ; traction à 12 vers le joueur.
+- **[choix]** Winter Breeze : 5 flèches de glace à 50 % sur ±0,25 rad (Frostburn 5 s).
+- **[choix]** Dart Sun : 5 boules de feu à 50 % qui tournent 3 s puis cherchent ; la fléchette est la munition tirée.
+- **[choix]** Reactor Accelerator : explosion de 80 px aux dégâts pleins ; 2 pierres à 50 % lâchées à la mort de la flèche
+  de glace, 3 rebonds. Rareté « C3 » = CalamityRed.
+- **[choix]** Outplanetary Dartshooter : une fléchette par debuff (3 s), Elemental Mix 2 s, ±0,12 rad.
+- **[choix]** Vehement Gemstone : ennemis à moins de 1000 px ; sans ennemi, la gerbe part vers le curseur (sans mana).
+- **[choix]** Neuraze : dégâts x(1 + 1999 × charge), largeur 16 à 160 px, linéaires sur 60 s ; rayon de 2400 px.
+- **[choix]** The Watered Pew Pew : 3 bulles par tir (±0,35 rad), 20 images de vie.
+- **[choix]** Elusive Feather : use 20 ; aura de 120 px ; les debuffs de Calamity qui font des dégâts et ceux du jeu de
+  base (feu, givre, poisons, Shadowflame, Daybreak). Exo Annihilate n'existe pas : pas infligé.
+- **[choix]** Reactive Flames : le « -50 % de réduction des dégâts » = -0,5 d'endurance.
+
 ### Blocs fabriqués (20/11, `tools/gen_items.py`)
 
 - **[technique]** Les blocs qu'une recette du wiki fabrique et dont le wiki montre le bloc posé sont générés comme les

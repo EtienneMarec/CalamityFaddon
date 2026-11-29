@@ -4,7 +4,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 
 ## Weapon (468)
 
-- [ ] A M S
+- [x] A M S
 - [ ] AAMG "Disperse" — pas de sprite; addon: Calamity: Tales of the Aquatic
 - [x] Abysscent Derailer — addon: Calamity: Tales of the Aquatic
 - [ ] Abysscent Pistol — addon: Calamity: Tales of the Aquatic
@@ -75,7 +75,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Charity — addon: Calamity: Tales of the Aquatic
 - [x] Chemicircle — addon: Calamity: Tales of the Aquatic
 - [ ] Chilled Soda Blade — addon: Calamity: Community Remix
-- [ ] Christmas Carol — addon: Apotheosis and Friends
+- [x] Christmas Carol — addon: Apotheosis and Friends
 - [x] Chrononimbus — addon: Deimos, the Starborn Princess, Deimos, the Starborn Princess
 - [x] Cirnogenic Staff — addon: Calamity: Community Remix
 - [x] Cirrhotipede — addon: Calamity: Community Remix
@@ -107,7 +107,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Cyberlight Striker — addon: Calamity: Tales of the Aquatic
 - [x] Dark Energy Staff — addon: Calamity: Community Remix
 - [x] Dark Harvest Staff — addon: Calamity: Community Remix
-- [ ] Dart Sun — addon: Calamity: Tales of the Aquatic
+- [x] Dart Sun — addon: Calamity: Tales of the Aquatic
 - [x] Dead Star's Laser Rifle — addon: Tranquility Mod
 - [x] Death-Needle Stinger — addon: Calamity: Community Remix
 - [ ] Deck of Souls — pas de sprite; addon: Apotheosis and Friends
@@ -145,7 +145,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Elemental Claymore
 - [x] Elemental Excalibur
 - [x] Elemental Saw Launcher
-- [ ] Elusive Feather
+- [x] Elusive Feather
 - [x] Endentant Bow — addon: Calamity: Tales of the Aquatic
 - [x] Ethereal Knives
 - [x] Eutrophic Scimitar
@@ -165,7 +165,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Flaming Ice Bow — addon: Calamity: Community Remix
 - [x] Flare Blade
 - [x] Fleshly Megaphone — addon: Calamity: Community Remix
-- [ ] Flint
+- [x] Flint
 - [x] Flounder Mortar — addon: Calamity: Community Remix
 - [x] Fracture Staff — addon: Calamity: Community Remix
 - [x] Fracturing Fist — addon: Calamity: Community Remix
@@ -179,7 +179,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Gauss Dagger
 - [x] Gauss Pistol
 - [x] Gearwork Shield — addon: Calamity: Community Remix
-- [ ] Gel Sword
+- [x] Gel Sword
 - [ ] Gel Wand
 - [x] Ghoststreaker — addon: Calamity: Tales of the Aquatic
 - [x] Glacial Crusher
@@ -201,7 +201,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Hailberd
 - [ ] Hailstorm
 - [ ] Halberd of the Holidays — addon: Apotheosis and Friends
-- [ ] Hand Hook
+- [x] Hand Hook
 - [x] Hand of God
 - [ ] Heart Rapier
 - [x] Heavenwing Staff
@@ -262,7 +262,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Moonstone Knives
 - [x] Morpho Doomblade
 - [x] Neural Whipper-Snapper — addon: Calamity: Community Remix
-- [ ] Neuraze — addon: Hypnos in Calamity
+- [x] Neuraze — addon: Hypnos in Calamity
 - [ ] Neutron Star
 - [x] Night's Stabber
 - [x] Nightic Blaster — addon: Calamity: Tales of the Aquatic
@@ -279,8 +279,8 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Onyx Minigun
 - [x] Onyx Purge
 - [x] Onyx Staff — addon: Calamity: Community Remix
-- [ ] Ore Spawner Staff
-- [ ] Outplanetary Dartshooter — addon: Calamity: Tales of the Aquatic
+- [x] Ore Spawner Staff
+- [x] Outplanetary Dartshooter — addon: Calamity: Tales of the Aquatic
 - [x] Overloaded Combatant Blaster — addon: Calamity: Tales of the Aquatic
 - [ ] P.G.D.R.
 - [ ] Pandora's Chest — addon: Calamity: Community Remix
@@ -298,7 +298,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [ ] Planetarium — addon: Calamity: Community Remix, Hypnos in Calamity
 - [x] Planterror Staff
 - [x] Plasmaflash Bolt — addon: Cataclysm
-- [ ] Plumage Pow
+- [x] Plumage Pow
 - [x] Poison I-Bee
 - [x] Poison Pack
 - [x] Porpoise Pistol
@@ -317,7 +317,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Raito
 - [x] Ram's Revenge — addon: Calamity: Community Remix
 - [x] Razor Teeth
-- [ ] Reactor Accelerator — addon: Calamity: Tales of the Aquatic
+- [x] Reactor Accelerator — addon: Calamity: Tales of the Aquatic
 - [ ] Red Umbrella
 - [ ] Redtide Spear
 - [x] Redtide Sword
@@ -406,7 +406,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] The Otherside
 - [x] The Princess
 - [x] The Reaper
-- [ ] The Watered Pew Pew — addon: Calamity: Tales of the Aquatic
+- [x] The Watered Pew Pew — addon: Calamity: Tales of the Aquatic
 - [x] Thunder Bolt — addon: Cataclysm
 - [ ] Tiny Planet
 - [x] Titan Tides — addon: Catalyst
@@ -433,9 +433,9 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Urchin Spear
 - [ ] UserGrahkon/Sandbox — pas de sprite
 - [x] Varroa Hack
-- [ ] Vehement Gemstone
+- [x] Vehement Gemstone
 - [ ] Vehicle-Borne Improvised Explosive Device — pas de sprite; stub; addon: Calamity: Community Remix
-- [ ] Venus Flytrap
+- [x] Venus Flytrap
 - [x] Verdant
 - [x] Vermillion Angel
 - [x] Virid Vangar
@@ -449,7 +449,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Waterfrosia — addon: Calamity: Tales of the Aquatic
 - [x] Whipped Bouquet Blade — addon: Calamity: Community Remix
 - [x] Wind Turbine Blade — addon: Calamity: Community Remix
-- [ ] Winter Breeze — addon: Apotheosis and Friends
+- [x] Winter Breeze — addon: Apotheosis and Friends
 - [x] Wisdom of Survival — addon: Calamity: Tales of the Aquatic
 - [x] Wooden Butterfly Staff
 - [x] Worst Prism
@@ -459,8 +459,8 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Wrath of the Eldritch — addon: Calamity: Community Remix
 - [x] Wrath of the Gods — addon: Calamity: Community Remix
 - [ ] Wreath of Belial — addon: Calamity: Community Remix
-- [ ] Wrecking Ball
-- [ ] Wrenching whip
+- [x] Wrecking Ball
+- [x] Wrenching whip
 - [x] Wulfrum Blade
 - [x] Wulfrum Bow — addon: Calamity: Community Remix
 - [x] Wulfrum Fusion Array — addon: Calamity: Community Remix
@@ -923,7 +923,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Punctured — pas de sprite
 - [ ] Punishment
 - [x] Radiation Sickness — pas de sprite
-- [ ] Reactive Flames — addon: Calamity: Tales of the Aquatic
+- [x] Reactive Flames — addon: Calamity: Tales of the Aquatic
 - [x] Shocked — pas de sprite
 - [x] Silva Stun
 - [ ] Slow — pas de sprite

@@ -4793,6 +4793,130 @@ Items: {
 			Stealth strike throws out 3 more rangs, for 3 times more devastation
 			'''
 	}
+
+	PlumagePow: {
+		DisplayName: Plumage Pow
+		Tooltip:
+			'''
+			Throws a severed head that fires circles of auric bolts
+			"Or is it a ponytail?"
+			'''
+	}
+
+	VenusFlytrap: {
+		DisplayName: Venus Flytrap
+		Tooltip:
+			'''
+			A shining glaive, constantly changing colors with a prismatic gleam
+			Inflicts Accelerated Metamorphosis for 3 seconds per hit
+			'''
+	}
+
+	WreckingBall: {
+		DisplayName: Wrecking Ball
+		Tooltip: Swings a heavy wrecking ball that spawns more wrecking balls on hit
+	}
+
+	HandHook: {
+		DisplayName: Hand Hook
+		Tooltip:
+			'''
+			Flings enemies behind you, if they hit a wall damage taken will be doubled
+			"It bloats down" and everyone at the office seemed to really like that one
+			'''
+	}
+
+	GelSword: {
+		DisplayName: Gel Sword
+		Tooltip: Fires a gel wave that slimes everywhere
+	}
+
+	Flint: {
+		DisplayName: Flint
+		Tooltip:
+			'''
+			Hold to charge a stronger swing that sends a wave of fire along the ground
+			Crispy was always ready to give an extra hound
+			'''
+	}
+
+	OreSpawnerStaff: {
+		DisplayName: Ore Spawner Staff
+		Tooltip: Summons an antlion to dig up ores
+	}
+
+	ChristmasCarol: {
+		DisplayName: Christmas Carol
+		Tooltip:
+			'''
+			Summons a carol bell to support you
+			Hitting the bell with a whip causes it to unleash a damaging sound pulse
+			'''
+	}
+
+	WrenchingWhip: {
+		DisplayName: Wrenching whip
+		Tooltip:
+			'''
+			12 summon tag damage
+			Your summons will focus struck enemies
+			Pulls enemies closer to you
+			The previous owner of this whip was unfortunately hit by a heavy, spiked sphere of bronze and perished
+			'''
+	}
+
+	WinterBreeze: {
+		DisplayName: Winter Breeze
+		Tooltip: Fires several additional icicle arrows that shatter on impact
+	}
+
+	DartSun: {
+		DisplayName: Dart Sun
+		Tooltip: Fires a god slayer dart and 5 curve-flying fireballs to destroy your enemies
+	}
+
+	ReactorAccelerator: {
+		DisplayName: Reactor Accelerator
+		Tooltip: Fires a Waterfreezing arrow and 3 stones that circle the shot arrow, the Waterfreezing arrow leaves a Reactive Explosion on collision, The stones ricochet of blocks and enemies.
+	}
+
+	OutplanetaryDartshooter: {
+		DisplayName: Outplanetary Dartshooter
+		Tooltip: Shoots 4 darts that home at your enemies and inflict Holy Flames, Frostburn, Plague and Brimstone Flames
+	}
+
+	VehementGemstone: {
+		DisplayName: Vehement Gemstone
+		Tooltip: Fires full color rays aimed at enemies
+	}
+
+	Neuraze: {
+		DisplayName: Neuraze
+		Tooltip: Charges up a laser beam that scales with mana remaining.
+	}
+
+	AMS: {
+		DisplayName: A M S
+		Tooltip: A reusable bomb
+	}
+
+	TheWateredPewPew: {
+		DisplayName: The Watered Pew Pew
+		Tooltip:
+			'''
+			Shoots a massive spread of watered pop pop's
+			"Pew Pew, Pop Pop! (angry rat noises)"
+			'''
+	}
+
+	ElusiveFeather: {
+		DisplayName: Elusive Feather
+		Tooltip:
+			'''
+			Spawns an orb for a fraction of a second
+			Enemies that get hit will receive massive amounts of debuffs
+			'''
+	}
 }
 
 Projectiles: {
@@ -5766,6 +5890,86 @@ Projectiles: {
 	HemorrSpike: {
 		DisplayName: Spike
 	}
+
+	PlumageHead: {
+		DisplayName: Plumage Pow
+	}
+
+	AuricBolt: {
+		DisplayName: Auric Bolt
+	}
+
+	FallingWreckingBall: {
+		DisplayName: Wrecking Ball
+	}
+
+	GelSlash: {
+		DisplayName: Gel Slash
+	}
+
+	FlintFlame: {
+		DisplayName: Flame
+	}
+
+	FlintWave: {
+		DisplayName: Fire Wave
+	}
+
+	AntlionBurrower: {
+		DisplayName: Antlion Burrower
+	}
+
+	CarolBell: {
+		DisplayName: Carol Bell
+	}
+
+	CarolPulse: {
+		DisplayName: Sound Pulse
+	}
+
+	WrenchingWhipProj: {
+		DisplayName: Wrenching Whip
+	}
+
+	WinterIcicle: {
+		DisplayName: Icicle Arrow
+	}
+
+	GodterminalFireball: {
+		DisplayName: Fireball
+	}
+
+	WaterfreezeArrow: {
+		DisplayName: Waterfreezing Arrow
+	}
+
+	ReactorStone: {
+		DisplayName: Stone
+	}
+
+	OutplanetaryDart: {
+		DisplayName: Outplanetary Dart
+	}
+
+	GemRay: {
+		DisplayName: Full Color Ray
+	}
+
+	NeurazeHold: {
+		DisplayName: Neuraze
+	}
+
+	NeurazeBeam: {
+		DisplayName: Laser Beam
+	}
+
+	WateredPopPop: {
+		DisplayName: Watered Pop Pop
+	}
+
+	ElusiveAura: {
+		DisplayName: Elusive Orb
+	}
 }
 
 Shortstrike.Gauge:
@@ -6327,6 +6531,11 @@ Buffs: {
 	ManicSeeker: {
 		DisplayName: Manic Seeker
 		Description: Whip speed greatly increased
+	}
+
+	ReactiveFlames: {
+		DisplayName: Reactive Flames
+		Description: Little fire particles are reacting all over you
 	}
 }
 
