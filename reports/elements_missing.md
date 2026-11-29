@@ -2,7 +2,7 @@
 
 _Généré par l'auto-test._ Contenu pas encore créé, ou nom différent.
 
-## PNJ (67)
+## PNJ (65)
 
 - Aetherial Guardian, Olistene
 - Amazon
@@ -37,7 +37,6 @@ _Généré par l'auto-test._ Contenu pas encore créé, ou nom différent.
 - Ionogen
 - Lav'e Rugamarius
 - Lava Squid
-- Mechanical Leech
 - Mechawyrm
 - Mega Flocko
 - Monstro
@@ -62,7 +61,6 @@ _Généré par l'auto-test._ Contenu pas encore créé, ou nom différent.
 - The Rot
 - The Starborn Moth
 - The Unimaginable Deity, Yald'xoroath
-- The Wall of Bronze
 - Twisted Tyrant, Bizhaarim
 - Vision of the Tyrant
 - Void Hydra
@@ -72,7 +70,7 @@ _Généré par l'auto-test._ Contenu pas encore créé, ou nom différent.
 - Yharim Worm
 - Youkai Miko
 
-## Objets (65)
+## Objets (63)
 
 - AAMG "Disperse"
 - Abysscent Pistol
@@ -106,7 +104,6 @@ _Généré par l'auto-test._ Contenu pas encore créé, ou nom différent.
 - HPST "Malign"
 - Incandescent Nox
 - Lacescent Pistol
-- Large Father
 - Li'l Mine
 - Mambel-Jambo
 - Midas' Handshake
@@ -134,7 +131,6 @@ _Généré par l'auto-test._ Contenu pas encore créé, ou nom différent.
 - The Inflator's Controller
 - The King's Gambit
 - The Verboten One
-- The WOBbler
 - UserGrahkon/Sandbox
 - Vitreomance
 - Void Artifact

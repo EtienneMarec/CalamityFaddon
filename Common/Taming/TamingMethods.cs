@@ -120,6 +120,11 @@ namespace CalamityFandom.Common.Taming
                     if (p != null && !Main.dayTime && p.Distance(npc.Center) < 600f && Math.Sign(npc.Center.X - p.Center.X) == p.direction)
                         f.Progress++;
                     break;
+                // « Lead the Wall of Bronze to the opposite side of the world » : [choix] il arrive à 100 blocs du bord opposé
+                case "The Wall of Bronze":
+                    if (npc.ai[0] != 0f && (npc.ai[0] > 0f ? npc.Center.X > Main.maxTilesX * 16f - 1600f : npc.Center.X < 1600f))
+                        f.Progress = e.Goal;
+                    break;
                 case "Pyrogen":
                     if (p != null && p.ZoneSnow && p.ZoneOverworldHeight)
                         f.Progress++;

@@ -1288,26 +1288,6 @@
    "night": false
   },
   {
-   "name": "MetalMaw",
-   "displayName": "Metal Maw",
-   "page": "Metal Maw.txt",
-   "width": 26,
-   "height": 22,
-   "frames": 1,
-   "ai": "flier",
-   "life": 1200,
-   "damage": 0,
-   "defense": 35,
-   "knockBackResist": 0.75,
-   "money": 0,
-   "debuff": "Embers of Civilization",
-   "debuffSeconds": 3,
-   "zones": [],
-   "hardmode": false,
-   "postml": false,
-   "night": false
-  },
-  {
    "name": "Mosquito",
    "displayName": "Mosquito",
    "page": "Mosquito.txt",

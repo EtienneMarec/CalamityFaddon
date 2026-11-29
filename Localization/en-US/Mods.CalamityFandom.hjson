@@ -4917,6 +4917,26 @@ Items: {
 			Enemies that get hit will receive massive amounts of debuffs
 			'''
 	}
+
+	TheWOBbler: {
+		DisplayName: The WOBbler
+		Tooltip: Right click to toss a small glacier that slides across the ground
+	}
+
+	LargeFather: {
+		DisplayName: Large Father
+		Tooltip: Right click to swing the drill in a wide arc, mining a large area ahead of you
+	}
+
+	HeavyMetalTrashCan: {
+		DisplayName: Heavy Metal Trash Can
+		Tooltip: Summons the hero of guitars.
+	}
+
+	AncientConsole: {
+		DisplayName: Ancient Console
+		Tooltip: Summons the Wall of Bronze if modified with certain attachments.
+	}
 }
 
 Projectiles: {
@@ -5970,6 +5990,30 @@ Projectiles: {
 	ElusiveAura: {
 		DisplayName: Elusive Orb
 	}
+
+	PlasmaLaser: {
+		DisplayName: Plasma Laser
+	}
+
+	PlasmaFireball: {
+		DisplayName: Plasma Fireball
+	}
+
+	BronzeRay: {
+		DisplayName: Deathray
+	}
+
+	WOBGlacier: {
+		DisplayName: Glacier
+	}
+
+	LargeFatherDrill: {
+		DisplayName: Large Father
+	}
+
+	MiniBocchi: {
+		DisplayName: Mini Bocchi
+	}
 }
 
 Shortstrike.Gauge:
@@ -6537,6 +6581,11 @@ Buffs: {
 		DisplayName: Reactive Flames
 		Description: Little fire particles are reacting all over you
 	}
+
+	MiniBocchiBuff: {
+		DisplayName: Mini Bocchi
+		Description: Hitori Gotoh is following you.
+	}
 }
 
 Modes: {
@@ -6732,6 +6781,30 @@ NPCs: {
 
 	SanityEye: {
 		DisplayName: Dark Eyes
+	}
+
+	TheWallofBronze: {
+		DisplayName: The Wall of Bronze
+	}
+
+	BronzeClaw: {
+		DisplayName: Bronze Claw
+	}
+
+	BronzeLaser: {
+		DisplayName: Bronze Laser
+	}
+
+	BronzeTurret: {
+		DisplayName: Bronze Turret
+	}
+
+	MechanicalLeech: {
+		DisplayName: Mechanical Leech
+	}
+
+	MetalMaw: {
+		DisplayName: Metal Maw
 	}
 }
 

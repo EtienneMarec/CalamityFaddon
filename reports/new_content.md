@@ -988,7 +988,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [ ] The Scrapyard Ensemble — pas de sprite; stub
 - [ ] The Sludge
 - [ ] The Starborn Moth — stub; addon: Deimos, the Starborn Princess
-- [ ] The Wall of Bronze
+- [x] The Wall of Bronze
 - [ ] The Wall of Gifts — pas de sprite
 - [ ] Twisted Tyrant, Bizhaarim
 - [ ] Unstable Calamity
@@ -1153,7 +1153,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [ ] Honey Cooling Cell
 - [x] Impact Adjuster
 - [ ] Iron Heart
-- [ ] Large Father
+- [x] Large Father
 - [x] Lithos Pickaxe
 - [ ] Moonlight
 - [ ] Onyx Overlord's Gunsaw — addon: Calamity: Community Remix
@@ -1171,7 +1171,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [ ] Spawn blockers
 - [x] Supreme Onyx Drill — addon: Calamity: Tales of the Aquatic
 - [ ] The Codseeker — addon: Calamity: Community Remix
-- [ ] The WOBbler
+- [x] The WOBbler
 - [ ] Tormented Mind of Malice
 - [x] Twisted Netherite Axe — addon: Calamity: Community Remix
 - [x] Twisted Netherite Pickaxe — addon: Calamity: Community Remix
@@ -1253,7 +1253,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 ## Furniture (25)
 
 - [x] Advanced Void Condenser — addon: Calamity: Tales of the Aquatic
-- [ ] Ancient Console
+- [x] Ancient Console
 - [ ] Anomaly 109
 - [ ] Apocalyptic Slime Statue — addon: Deimos, the Starborn Princess
 - [x] Aquatic Hypercomputer — stub; addon: Calamity: Tales of the Aquatic
@@ -1441,7 +1441,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [ ] Disgusting Seawater
 - [x] Elemental Delight — addon: Deimos, the Starborn Princess
 - [x] Everflute
-- [ ] Heavy Metal Trash Can
+- [x] Heavy Metal Trash Can
 - [ ] Suspicious Looking Chicken Nugget
 - [ ] Violet Heart of Calamity — addon: Calamity: Community Remix
 
@@ -1493,7 +1493,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [ ] Devourer Spawn
 - [ ] Dried Seeker
 - [ ] Lav'e Rugamarius — addon: Polyphemalus
-- [ ] Mechanical Leech
+- [x] Mechanical Leech
 - [ ] Mechawyrm — addon: Deimos, the Starborn Princess
 - [ ] Secretary
 - [ ] Ungodly Serpent

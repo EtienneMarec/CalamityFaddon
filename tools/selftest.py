@@ -73,6 +73,13 @@ def duplicate_classes():
     groups = {}
     for n, b, f in found:
         groups.setdefault((n, family(b)), []).append(f)
+    # Contenu créé depuis les données (WikiEnemy, WikiMaterial) : mêmes noms interdits
+    import json
+    data = os.path.join(root, "WikiData")
+    for e in json.load(open(os.path.join(data, "enemies.json"), encoding="utf-8")).get("enemies", []):
+        groups.setdefault((e["name"], "ModNPC"), []).append("enemies.json")
+    for m in json.load(open(os.path.join(data, "items.json"), encoding="utf-8")).get("materials", []):
+        groups.setdefault((m["name"], "ModItem"), []).append("items.json")
     return [f"{n} ({fam}) : {', '.join(fs)}" for (n, fam), fs in groups.items() if len(fs) > 1]
 
 

@@ -2634,6 +2634,45 @@ Plumage Pow n'ont aucune source sur le wiki. Reactive Flames (debuff) d'après s
   base (feu, givre, poisons, Shadowflame, Daybreak). Exo Annihilate n'existe pas : pas infligé.
 - **[choix]** Reactive Flames : le « -50 % de réduction des dégâts » = -0,5 d'endurance.
 
+### Lot BH du 29/11 : The Wall of Bronze (`Content/NPCs/WallofBronze/`)
+
+Boss Godseeker de la page (Wall of Flesh mécanique), dans les deux modes : Ancient Console + Bloody Vein, traversée du
+monde, armes toutes les 30/25/20 s, bouclier du visage (4/3/2 armes), salves de Plasma Lasers {{dv|2|3|4|5}}, Mechanical
+Leech et Metal Maw, rayon du visage en Expert, phase 2 de Revengeance à 10 %. Vie, défense, DR et dégâts : infobox. Butin
+du wiki par WikiLoot (Large Father, A M S, The WOBbler, Omega Healing Potion, Heavy Metal Trash Can). **[technique]** Le Heavy Metal Trash Can tombe aussi en mode normal :
+la note `{{expert|100%}}` est sur une ligne `custom` que `gen_loot.py` ne lit pas (à corriger). Taming de
+la page : « Lead the Wall of Bronze to the opposite side of the world » (49 boss apprivoisables).
+
+- **[choix]** Vitesse 3 px/image (+30 % en phase 2, x3 après 10 s sans joueur à moins de 2400 px) ; il suit la hauteur
+  du joueur ; départ 1200 px derrière le joueur, vers le côté le plus loin du monde ; disparaît à 40 blocs du bord.
+- **[choix]** Taming : réussi quand il arrive à 100 blocs du bord opposé sans avoir été frappé.
+- **[choix]** Armes : 3 à la fois (griffe, laser, tourelle ; griffes seulement en phase 2), à ±100–420 px du visage.
+  Griffe : 2 s de repos, ruée à 18 vers la position prévue (20 images d'avance), retour après un bloc ou 700 px ; phase 2 :
+  invulnérable, 27, 1 s. Laser : charge 3 s (1,5 s Expert), rayon droit devant tant qu'il glisse vers le visage (1 ou
+  1,5 px/image), puis recommence ailleurs. Tourelle : salve toutes les 2,5 s sur ±0,3 rad.
+- **[choix]** Visage : salves de 5 lasers (±0,3 rad) toutes les 4 s (2,5 s en phase 2), 12 images entre deux salves ;
+  un sbire toutes les 10 s (6 s en Revengeance), 6 au plus ; rayon Expert toutes les 15 s (5 s en phase 2, en arc).
+  Rayons : 3000 px, 3 s ; celui du visage inflige Brimstone Flames 6 s, celui des Bronze Lasers Embers of Civilization
+  10 s (« Plasma Ray »).
+- **[choix]** Mechanical Leech : un seul PNJ dessiné avec sa traîne (pas de segments), vitesse 14, laser toutes les 2 s
+  en Expert. Metal Maw : boule de plasma toutes les 2,5 s en Expert, 3 rebonds. Tous deux : 1 ou 2 cœurs.
+- **[choix]** Joueur derrière le mur (moins de 300 blocs) : poussé devant ; à plus de 600 px derrière, replacé devant.
+  Le Horrified de Terraria ne marche qu'avec le Wall of Flesh : pas d'icône de debuff. La mort par téléportation hors des
+  Enfers n'est pas faite.
+- **[choix]** Pioche : 1 Abandoned Bronze Plating par coup, un coup compté toutes les 20 images.
+- **[choix]** Spikecrag Staff (sentinelle ou ses pointes) : tue le visage sans butin ni Frozen Hell.
+- **[technique]** Pas faits : Frozen Hell, boîte de glace du butin, nouveaux critters des statues, armes « haywire » en
+  Malice/Death, graine For the Worthy ; Wall of Bronze Mask, Trophy et Lore (pas encore d'objets).
+- **[choix]** Ancient Console : meuble 3×3 (pioche 300, insensible aux explosifs, Spelunker) ; la Bloody Vein tenue est
+  consommée et reste dans la console (rendue si on la casse). Se pêche dans la lave du Brimstone Crag, 1 prise sur 20,
+  Yharon vaincu ou apprivoisé. Pas de console dans les mondes existants (génération du monde pas faite).
+- **[choix]** The WOBbler : « toolspeed 40 » contredit la cadence (use 8) : cadence 4, hache 200 %, marteau 200 ; glacier
+  au clic droit (3 au plus), Frozen 5 s = Exo Freeze (gel des PNJ). Large Father : « deuxième pioche la plus rapide » →
+  cadence 2, pioche 250 % ; clic droit : coup lent (30 images) qui creuse 7×7 blocs devant.
+- **[technique]** `tools/selftest.py` vérifie aussi les noms de `enemies.json` et `items.json` (Metal Maw existait déjà
+  comme ennemi générique : le mod ne se chargeait plus) ; les pages Metal Maw et Mechanical Leech sont maintenant cochées
+  par la classe du boss et sortent de `gen_enemies.py`.
+
 ### Blocs fabriqués (20/11, `tools/gen_items.py`)
 
 - **[technique]** Les blocs qu'une recette du wiki fabrique et dont le wiki montre le bloc posé sont générés comme les

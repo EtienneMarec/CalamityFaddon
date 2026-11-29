@@ -192,7 +192,9 @@ namespace CalamityFandom.Common.Taming
             Add("The Dragonfolly", 1, 1, ModContent.NPCType<Dragonfolly>());
             Add("Lunatic Cultist", 1, 1, NPCID.CultistBoss);
             Add("Moon Lord", 1, 1, NPCID.MoonLordCore, NPCID.MoonLordHead, NPCID.MoonLordHand);
-            // Après le Moon Lord. TODO : Yharim Worm, The Wall of Bronze, XP-00 Hypnos (inventés)
+            // Après le Moon Lord. TODO : Yharim Worm, XP-00 Hypnos (inventés)
+            // « Lead the Wall of Bronze to the opposite side of the world » (Content/NPCs/WallofBronze, boss inventé)
+            Add(Content.NPCs.WallofBronze.TheWallofBronze.TamingKey, 1, 2, ModContent.NPCType<Content.NPCs.WallofBronze.TheWallofBronze>());
             Add("Profaned Guardians", 1, 2, ModContent.NPCType<ProfanedGuardianCommander>(), ModContent.NPCType<ProfanedGuardianDefender>(),
                 ModContent.NPCType<ProfanedGuardianHealer>());
             Add("Providence, the Profaned Goddess", 4, 2, ModContent.NPCType<Providence>());

@@ -1174,8 +1174,17 @@ géant immobile, 1 million de PV, ne meurt jamais, neutre à tous les éléments
       Dart Sun, Reactor Accelerator, Outplanetary Dartshooter, Vehement Gemstone (pas de mana sans ennemi), Neuraze
       (tenir longtemps), A M S (bombe), The Watered Pew Pew, Elusive Feather (beaucoup de debuffs)
 
+- [ ] Lot BH : **The Wall of Bronze** : pêcher une Ancient Console dans la lave du Brimstone Crag (après Yharon), la poser,
+      clic droit avec une Bloody Vein en main ; le mur traverse le monde ; armes (griffe, laser qui glisse, tourelle) ;
+      bouclier avec 4 armes ; Leeches et Maws (cœurs) ; pioche sur le mur → Abandoned Bronze Plating ; derrière le mur on
+      est ramené devant ; Revengeance : phase 2 à 10 % ; Taming : le laisser atteindre l'autre bout du monde ; The WOBbler
+      (glacier au clic droit), Large Father (foreuse, clic droit qui creuse 7×7), Heavy Metal Trash Can (familier)
+
 ## Décisions en attente (pas des tests)
 
+- [ ] (29/11) **The Wall of Bronze** : Taming de la page (« Lead the Wall of Bronze to the opposite side of the world ») =
+      il arrive à 100 blocs du bord opposé sans avoir été frappé ; l'Ancient Console se pêche (1 sur 20, lave du Crag,
+      après Yharon) faute de génération du monde. À valider.
 - [ ] (20/11) **Polyphemalus** : la page Taming ne le cite pas ; proposition faite (concours de regards : 20 s la nuit, face à
       lui, à moins de 600 px).
 - [ ] (20/11) **Seraph Tracers** : le Fandom les appelle « Celestial Tracers » (redirection, `reports/renames.md`). Renommer
