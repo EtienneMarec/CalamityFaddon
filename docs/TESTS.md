@@ -1161,6 +1161,13 @@ géant immobile, 1 million de PV, ne meurt jamais, neutre à tous les éléments
       Tetrachromancy) ; avec le Shield of Cthulhu équipé et seulement des coups de bouclier : pas de séparation, Polypebral
       Shield ; Taming : rester face à lui 20 s la nuit sans le frapper
 
+- [ ] Lot BF : **Destroyer of Sanity** : Fleshly Horn dans le Crimson ou la Corruption ; invulnérable tant que le podium
+      existe (le casser, il revient 6 s après) ; anneaux, lasers, pointes, lignes croisées ; versions renforcées ; à 50 %
+      phase 2 rouge (6 podiums, écrasement qui retire les ailes, yeux sombres) ; Screamers en Expert ; une des 5 armes :
+      Bleeding Influx (dents), Draftogen (gaz + clic droit qui l'enflamme en chaîne), Fleshly Megaphone (« A » qui
+      rebondit, Irritated), Neural Whipper-Snapper (sbires qui choquent, Manic Seeker), Hemorr-Rang (pointes, frappe
+      furtive) ; après le Wall of Flesh, le cor pourrit si le boss n'a pas été vaincu
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (20/11) **Polyphemalus** : la page Taming ne le cite pas ; proposition faite (concours de regards : 20 s la nuit, face à

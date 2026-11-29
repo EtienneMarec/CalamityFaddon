@@ -4734,6 +4734,65 @@ Items: {
 			Has a long cooldown.
 			'''
 	}
+
+	FleshlyHorn: {
+		DisplayName: Fleshly Horn
+		Tooltip:
+			'''
+			Summons the Wretched being twisted beyond human comprehension within the evil biomes
+			Not consumable
+			The horn begins to rot away as its creator loses its grips on the souls that it had feasted on...
+			'''
+	}
+
+	BleedingInflux: {
+		DisplayName: Bleeding Influx
+		Tooltip:
+			'''
+			Swings release a homing blade of blood
+			The blade conjures teeth that dive into nearby enemies
+			'''
+	}
+
+	Draftogen: {
+		DisplayName: Draftogen
+		Tooltip:
+			'''
+			Pumps out a lingering cloud of gas
+			Right click to fire a spark that ignites the gas
+			Caution: Please keep away from fire sources
+			'''
+	}
+
+	FleshlyMegaphone: {
+		DisplayName: Fleshly Megaphone
+		Tooltip:
+			'''
+			Weaponize your frustrated yell with this one!
+			Your yell may irritate enemies, whether you like it or not.
+			'''
+	}
+
+	NeuralWhipperSnapper: {
+		DisplayName: Neural Whipper-Snapper
+		Tooltip:
+			'''
+			25 Summon tag damage
+			Your summons will focus struck enemies
+			Strikes enemies with its nerves to shock them
+			Shocked enemies loses defense every hit
+			Enough shock will excite the player, increasing whip speed for a while.
+			'''
+	}
+
+	HemorrRang: {
+		DisplayName: Hemorr-Rang
+		Tooltip:
+			'''
+			Enemies caught in its way will be turned into a fine red mist
+			Stealth strike throws out 3 more rangs, for 3 times more devastation
+			'''
+	}
 }
 
 Projectiles: {
@@ -5631,6 +5690,82 @@ Projectiles: {
 	MiniPolyphemalus: {
 		DisplayName: Polyphe-mini
 	}
+
+	DarkEnergy: {
+		DisplayName: Dark Energy
+	}
+
+	SanityLaser: {
+		DisplayName: Laser
+	}
+
+	SanitySpike: {
+		DisplayName: Spike
+	}
+
+	SanityLine: {
+		DisplayName: Telegraph
+	}
+
+	ShadowOrb: {
+		DisplayName: Shadow Orb
+	}
+
+	PillarSeed: {
+		DisplayName: Flesh Pillar
+	}
+
+	SanityMine: {
+		DisplayName: Mine
+	}
+
+	TrackingLaser: {
+		DisplayName: Tracking Laser
+	}
+
+	SpikedBall: {
+		DisplayName: Spiked Ball
+	}
+
+	FallingGoo: {
+		DisplayName: Goo
+	}
+
+	Soundwave: {
+		DisplayName: Soundwave
+	}
+
+	InfluxBlade: {
+		DisplayName: Bleeding Influx
+	}
+
+	InfluxTooth: {
+		DisplayName: Tooth
+	}
+
+	DraftGas: {
+		DisplayName: Gas
+	}
+
+	DraftSpark: {
+		DisplayName: Spark
+	}
+
+	ScreamLetter: {
+		DisplayName: Yell
+	}
+
+	NeuralWhip: {
+		DisplayName: Neural Whipper-Snapper
+	}
+
+	HemorrRangProj: {
+		DisplayName: Hemorr-Rang
+	}
+
+	HemorrSpike: {
+		DisplayName: Spike
+	}
 }
 
 Shortstrike.Gauge:
@@ -6178,6 +6313,21 @@ Buffs: {
 		DisplayName: Evil
 		Description: Spawn rates are boosted
 	}
+
+	ChaosTendril: {
+		DisplayName: Chaos Tendril
+		Description: Your life is being drained
+	}
+
+	Irritated: {
+		DisplayName: Irritated
+		Description: Taking and dealing more damage
+	}
+
+	ManicSeeker: {
+		DisplayName: Manic Seeker
+		Description: Whip speed greatly increased
+	}
 }
 
 Modes: {
@@ -6357,6 +6507,22 @@ NPCs: {
 
 	Cataractacomb: {
 		DisplayName: Cataractacomb
+	}
+
+	DestroyerofSanity: {
+		DisplayName: Destroyer of Sanity
+	}
+
+	ChaoticPodium: {
+		DisplayName: Chaotic Podium
+	}
+
+	SacrumenticScreamer: {
+		DisplayName: Sacrumentic Screamer
+	}
+
+	SanityEye: {
+		DisplayName: Dark Eyes
 	}
 }
 

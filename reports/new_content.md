@@ -40,7 +40,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Bazooka
 - [x] Bittercold Staff
 - [x] Blade of Enmity
-- [ ] Bleeding Influx — addon: Calamity: Community Remix
+- [x] Bleeding Influx — addon: Calamity: Community Remix
 - [ ] Blobfish Plushie — addon: Calamity: Community Remix
 - [x] Blood Clot Staff
 - [ ] Bloodinator 1 — pas de sprite
@@ -130,7 +130,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Divine Retribution
 - [x] Doctrine Spear — addon: Calamity: Tales of the Aquatic
 - [x] Dodu's Handcannon
-- [ ] Draftogen — addon: Calamity: Community Remix
+- [x] Draftogen — addon: Calamity: Community Remix
 - [x] Dragon Flame Barrage — addon: Calamity: Community Remix
 - [x] Driftorcher — addon: Calamity: Community Remix
 - [x] Dual Cane — addon: Calamity: Community Remix
@@ -164,7 +164,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Flame Boy Popsicle — addon: Calamity: Community Remix
 - [x] Flaming Ice Bow — addon: Calamity: Community Remix
 - [x] Flare Blade
-- [ ] Fleshly Megaphone — addon: Calamity: Community Remix
+- [x] Fleshly Megaphone — addon: Calamity: Community Remix
 - [ ] Flint
 - [x] Flounder Mortar — addon: Calamity: Community Remix
 - [x] Fracture Staff — addon: Calamity: Community Remix
@@ -209,7 +209,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Hell Burst
 - [x] Hell's Bells
 - [x] Hell's Sun
-- [ ] Hemorr-Rang — addon: Calamity: Community Remix
+- [x] Hemorr-Rang — addon: Calamity: Community Remix
 - [x] Heterochromia — addon: Polyphemalus
 - [x] Hi-Scan Camera
 - [x] Holiday Halberd
@@ -261,7 +261,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Monkey Darts
 - [x] Moonstone Knives
 - [x] Morpho Doomblade
-- [ ] Neural Whipper-Snapper — addon: Calamity: Community Remix
+- [x] Neural Whipper-Snapper — addon: Calamity: Community Remix
 - [ ] Neuraze — addon: Hypnos in Calamity
 - [ ] Neutron Star
 - [x] Night's Stabber
@@ -949,7 +949,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [ ] Cinder — pas de sprite; stub
 - [ ] Cumulomenace
 - [ ] Cyrogen — pas de sprite; addon: Catalyst
-- [ ] Destroyer of Sanity — addon: Calamity: Community Remix
+- [x] Destroyer of Sanity — addon: Calamity: Community Remix
 - [ ] Devil of Vehemence
 - [ ] Dihidrogen Monoxide — pas de sprite
 - [ ] Dihydrogen Monoxide
@@ -1368,7 +1368,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [ ] Draedon Power Pie
 - [x] Draedon's Remote — addon: Calamity: Community Remix
 - [ ] Eschaton — addon: Sloome
-- [ ] Fleshly Horn — addon: Calamity: Community Remix
+- [x] Fleshly Horn — addon: Calamity: Community Remix
 - [x] Fused Eye — addon: Polyphemalus
 - [ ] Gooz Sayer's Coin — addon: Deimos, the Starborn Princess
 - [x] Kos Fragment

@@ -2577,6 +2577,32 @@ séparation, Polypebral Shield. Fused Eye (recette du wiki) la nuit. Les deux mo
   par tranche de 100 d'obscurité au clic droit) ; Nystagmus (15 mana la spirale) ; Tetrachromancy (10 mana).
   **[technique]** Polypebral Shield : ricochets non faits, recharge des ruées de Calamity.
 
+### Lot BF du 29/11 : Destroyer of Sanity (`Content/NPCs/DestroyerofSanity/`)
+
+Super-défi pré-Hardmode de la page (Brain of Cthulhu devenu méconnaissable), invoqué par le Fleshly Horn (recette du wiki)
+dans le Crimson ou la Corruption. Vie, défense, dégâts : infobox ({{dv}}). Podium protecteur, phases 1 et 2, attaques
+renforcées, écrasement, yeux sombres, Sacrumentic Screamers (Expert) : prose de la page. Les deux modes.
+
+- **[choix]** Chaotic Podium : 2000 PV ({{dv}} 2000/2500/3000), immobile ; tant qu'il existe, le boss a +9999 de défense
+  et ne subit que 1 % des dégâts. Sacrumentic Screamer : 600 PV ; leur onde fait 15 % de la vie max. Dark Eyes : 400 PV.
+- **[choix]** Phase 2 : défense 45 (la page ne la donne pas pour la phase 2).
+- **[choix]** Chaos Tendril : -20 PV/s, s'arrête à 1 % de la vie max (« until player hits 1% HP »).
+- **[choix]** Fleshly Horn : non consommé ; après le Wall of Flesh, inutilisable (pourri, teinte verdâtre) si le boss n'a
+  pas été vaincu avant. Pas de Taming : c'est un superboss.
+- **[choix]** Écrasement : le joueur est privé d'ailes quelques instants (`SanityPlayer.NoWings`).
+- **[choix]** Armes (une sur cinq tombe toujours, butin du wiki) :
+  - Bleeding Influx : épée de sang chercheuse ; 6 dents réparties sur 3 ennemis à moins de 500 px, à 85 % ; contact avec
+    un tir ennemi aussi.
+  - Draftogen : au plus 12 bouffées (la plus vieille disparaît) ; bouffée à 1/6 des dégâts toutes les 30 images, grossit
+    jusqu'à x3 ; explosion à 18 fois les dégâts de la bouffée + ceux du tir de feu, en chaîne sur le gaz à moins de 140 px ;
+    « feu » = l'étincelle et les tirs de feu vanilla connus (flèches de feu, Flamethrower, Flower of Fire...).
+  - Fleshly Megaphone : le « A » vit 2 s ; Irritated 3 s (+50 % de dégâts reçus et infligés).
+  - Neural Whipper-Snapper : 5 chocs par marque, chacun retire 3 défense (cumulés, sans limite) ; excitation +1 par
+    coup de fouet, Manic Seeker à 150.
+  - Hemorr-Rang : 5 pointes, une charge toutes les 30 images ; pointe plantée 5 s, 50 % des dégâts par seconde ; frappe
+    furtive : 3 boomerangs en orbite 10 s, puis partent 1 s avant de charger.
+- **[technique]** Pulsating Flesh, Destroyer of Sanity (Lore) et son Treasure Bag n'existent pas encore : non lâchés.
+
 ### Blocs fabriqués (20/11, `tools/gen_items.py`)
 
 - **[technique]** Les blocs qu'une recette du wiki fabrique et dont le wiki montre le bloc posé sont générés comme les

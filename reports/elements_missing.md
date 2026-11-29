@@ -2,7 +2,7 @@
 
 _Généré par l'auto-test._ Contenu pas encore créé, ou nom différent.
 
-## PNJ (68)
+## PNJ (67)
 
 - Aetherial Guardian, Olistene
 - Amazon
@@ -18,7 +18,6 @@ _Généré par l'auto-test._ Contenu pas encore créé, ou nom différent.
 - Cinder
 - Cumulomenace
 - Cyrogen
-- Destroyer of Sanity
 - Devil of Vehemence
 - Dihidrogen Monoxide
 - Dihydrogen Monoxide
@@ -73,7 +72,7 @@ _Généré par l'auto-test._ Contenu pas encore créé, ou nom différent.
 - Yharim Worm
 - Youkai Miko
 
-## Objets (86)
+## Objets (81)
 
 - A M S
 - AAMG "Disperse"
@@ -82,7 +81,6 @@ _Généré par l'auto-test._ Contenu pas encore créé, ou nom différent.
 - Aergian Technistaff
 - Aquarel Pistol
 - Aquatic Shardstone
-- Bleeding Influx
 - Blobfish Plushie
 - Bloodinator 1
 - Bundle o' Bones
@@ -96,14 +94,12 @@ _Généré par l'auto-test._ Contenu pas encore créé, ou nom différent.
 - Deck of Souls
 - Deicide
 - Divine Hunters Staff
-- Draftogen
 - Drained Catarachedrae
 - Edgeterrence
 - Electrical Discharge
 - Elusive Feather
 - Exactory Dartshooter
 - Exo Dragonblade
-- Fleshly Megaphone
 - Flint
 - Gel Sword
 - Gel Wand
@@ -114,7 +110,6 @@ _Généré par l'auto-test._ Contenu pas encore créé, ou nom différent.
 - Halberd of the Holidays
 - Hand Hook
 - Helios Partisan
-- Hemorr-Rang
 - HPST "Malign"
 - Incandescent Nox
 - Lacescent Pistol
@@ -122,7 +117,6 @@ _Généré par l'auto-test._ Contenu pas encore créé, ou nom différent.
 - Li'l Mine
 - Mambel-Jambo
 - Midas' Handshake
-- Neural Whipper-Snapper
 - Neuraze
 - Neutron Star
 - Noxcalibur

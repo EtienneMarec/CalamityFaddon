@@ -2,12 +2,12 @@
 
 _Généré par l'auto-test à partir de `WikiData/loot.json`._
 
-- 598 drops ajoutés sur 242 PNJ
+- 610 drops ajoutés sur 243 PNJ
 - 140 ajouts dans 30 sacs
 - 568 drops du wiki déjà présents dans le jeu (inchangés)
 - 140 drops avec leur condition (boss vaincu, biome, premier kill), dont 65 qui remplacent la règle du jeu
-- 36 drops à condition écrite en note que le jeu ne sait pas vérifier, non appliqués (voir `reports/loot.md`)
-- 92 PNJ du wiki absents du jeu, 49 objets introuvables
+- 37 drops à condition écrite en note que le jeu ne sait pas vérifier, non appliqués (voir `reports/loot.md`)
+- 91 PNJ du wiki absents du jeu, 51 objets introuvables
 
 ## Ajouts
 
@@ -90,6 +90,7 @@ _Généré par l'auto-test à partir de `WikiData/loot.json`._
 - **Derpling** : Beetle Juice 1-1 à 25.0%
 - **Desert Scourge** : Sandy Angling Kit 1-1 à 100.0% (mode normal) ; Parched Scale 7-14 à 100.0% (mode normal) ; Profaned Shard 1-1 à 100.0% (mode normal) ; Abyss Bar 3-8 à 100.0% [After defeating Golem] (mode normal) ; Sand Block 261-820 à 100.0% (mode normal) ; Ocean Crest 1-1 à 100.0% (mode normal) ; Delicious Meat 4-4 à 20.0% (mode normal) ; Lesser Healing Potion 8-14 à 100.0% (mode normal) ; The Desert Scourge 1-1 à 100.0% [Always on first kill] (mode normal) ; The Desert Scourge 1-1 à 100.0% [Always on first kill] (Expert, direct) ; Aero Stone 1-1 à 20.0% (mode normal) ; Aquatic Discharge 1-1 à 25.0% (mode normal)
 - **Despair Stone** : Essence of Chaos 1-1 à 33.3% [In Hardmode] ; Slagspitter Pauldron 1-1 à 5.0% [In Hardmode] ; Bloodstone 1-1 à 50.0% [After defeating Providence]
+- **Destroyer of Sanity** : Soul of Might 30-45 à 100.0% (mode normal) ; Soul of Might 30-45 à 100.0% (Expert, direct) ; Soul of Fright 30-45 à 100.0% (mode normal) ; Soul of Fright 30-45 à 100.0% (Expert, direct) ; Soul of Sight 30-45 à 100.0% (mode normal) ; Soul of Sight 30-45 à 100.0% (Expert, direct) ; Brain of Cthulhu Mask 1-1 à 100.0% (mode normal) ; Brain of Cthulhu Mask 1-1 à 100.0% (Expert, direct) ; Brain of Cthulhu Trophy 1-1 à 10.0% (mode normal) ; Brain of Cthulhu Trophy 1-1 à 10.0% (Expert, direct) ; un parmi : Bleeding Influx, Draftogen, Fleshly Megaphone, Neural Whipper-Snapper, Hemorr-Rang (mode normal) ; un parmi : Bleeding Influx, Draftogen, Fleshly Megaphone, Neural Whipper-Snapper, Hemorr-Rang (Expert, direct)
 - **Devil Fish** : Depth Cells 1-2 à 50.0% [After defeating Calamitas] ; Lumenyl 1-1 à 50.0% [After defeating Calamitas] ; Abyss Ore 3-9 à 100.0% [After defeating Golem]
 - **Distortion Essence Sphere** : Arean Conduit Plating 25-50 à 100.0% ; Martian Conduit Plating 40-100 à 100.0% ; Cosmilite Slag 3-5 à 100.0% ; Phantoplasm 10-13 à 100.0% ; Cosmilite Bar 3-5 à 100.0%
 - **Diviner Valkyrie** : Spear of Liberty 1-1 à 100.0% ; Sky Fracture 1-1 à 20.0%
@@ -320,6 +321,7 @@ Crimson Slime Spawn (2), Plague Charger (2), Zombie (14), Demon Eye (8), Necroma
 - Bloodflare Rod — 1
 - Blue Demon Head — 1
 - Calamity Spawner — 1
+- Destroyer of Sanity (Lore) — 1
 - Deteriorating Lens — 1
 - Didgeridoo — 1
 - Dust Bunny — 1
@@ -343,6 +345,7 @@ Crimson Slime Spawn (2), Plague Charger (2), Zombie (14), Demon Eye (8), Necroma
 - Plague Station — 1
 - Plagued Minecart — 1
 - Profaned Core Fragment — 1
+- Pulsating Flesh — 1
 - Pyro Stone — 1
 - Pyrogen (Lore) — 1
 - Pyrogen Mask — 1

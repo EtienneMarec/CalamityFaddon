@@ -2,7 +2,7 @@
 
 _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.json`._
 
-- 1820 objets dont les recettes ont changé : 1052 recettes modifiées, 883 créées
+- 1821 objets dont les recettes ont changé : 1052 recettes modifiées, 884 créées
 - 29 recettes du jeu absentes du wiki conservées (ex. recettes inverses mur → bloc) ; désactivées en Full Fandom
 - 357 recettes du wiki déjà identiques au jeu
 - 66 transmutations Shimmer ajoutées
@@ -691,6 +691,7 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Flarewing Bow | 1 Hellwing Bow, 5 Essence of Sunlight, 50 Living Fire Block, 10 Obsidian @ Anvils → 1 | 1 Hellwing Bow, 5 Essence of Sunlight, 50 Living Fire Block, 10 Obsidian @ MythrilAnvil → 1 |
 | Flarrow | (nouvelle) | 1 Flahium Bar @ DraedonsForge → 4999 |
 | Flesh of Infidelity | (nouvelle) | 1 Belladonna Spirit Staff, 1 Staff of Necrosteocytes, 1 Scab Ripper, 1 Imp Staff @ DemonAltar → 1 |
+| Fleshly Horn | (nouvelle) | 10 Any Evil Bar, 30 Blood Orb, 15 Demonic Bone Ash, 5 Leather @ DemonAltar → 1 |
 | Flipper Potion | (nouvelle) | 1 Bottled Water, 1 Unholy Core @ AlchemyTable → 1 |
 | Floodtide | 12 Victide Bar, 10 Depth Cells, 2 Shark Fin @ MythrilAnvil → 1 | 5 Victide Bar, 2 Shark Fin, 5 Any Adamantite Bar, 10 Depth Cells, 10 Lumenyl, 5 Crocodile Scale @ MythrilAnvil → 1 |
 | Floral Biomass | (nouvelle) | 20 Murky Paste, 20 Blooming Bulb, 20 Living Shard, 20 Herbal Mixture, 20 Lush Fruit Mix, 20 Seed Bag, 20 Mulch, 20 Fungal Chunk @ BotanicPlanter → 1 |
