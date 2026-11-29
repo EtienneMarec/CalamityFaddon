@@ -7,7 +7,9 @@ sous une ligne qui ne va pas. Les tests restés ouverts des passes précédentes
 contenus retirés, équilibrage Calamity++, sacs de trésor, barres posables...) est dans `docs/ROADMAP.md` et n'a rien à
 tester ici. Les décisions qui t'attendent sont en bas de ce fichier.
 
-Astuces : Cheat Sheet / Hero's Mod pour faire apparaître objets et PNJ ; `/calfandom` n'existe pas (encore).
+Astuces : `/wikigive` + une ligne de test collée telle quelle (ex. `/wikigive Lot du 29/10 : Leeching Dagger, Bloody
+Rupture, ...`) donne tous les objets nommés (empilables par 99, les noms introuvables sont listés) ; Cheat Sheet / Hero's
+Mod pour les PNJ.
 
 ---
 
