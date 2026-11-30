@@ -9,6 +9,8 @@ using Microsoft.Xna.Framework.Input;
 using ReLogic.Content;
 using Terraria;
 using Terraria.GameContent;
+using Terraria.Graphics.Effects;
+using Terraria.Graphics.Shaders;
 using Terraria.Localization;
 using Terraria.ModLoader;
 using Terraria.UI;
@@ -20,7 +22,9 @@ namespace CalamityFandom.Common.Stamina
     /// retour du 30/11, 2e retour ; à 2× elle était deux fois trop grande) : cadre vide
     /// assombri, puis la partie pleine coupée à la proportion d'endurance. Déplaçable comme la jauge de Shortstrike.
     /// Panic Attack : écran teinté de violet sombre avec des fissures (page : « dark purple shader with purely visual
-    /// cracks »).
+    /// cracks »), et fortement déformé (« heavily distort ») : le shader de distorsion de chaleur du jeu (celui des déserts
+    /// et de l'Underworld), poussé à l'intensité 16 au lieu de 4 ([choix] ; il ne marche qu'avec les effets d'écran du jeu,
+    /// éclairage « Color » ou « White »).
     /// </summary>
     public class StaminaUI : ModSystem
     {
@@ -31,10 +35,26 @@ namespace CalamityFandom.Common.Stamina
         private static Vector2? dragOffset;
         private static readonly List<(Vector2 a, Vector2 b)> cracks = new();
 
+        public const string PanicFilter = "CalamityFandom:PanicAttack";
+
         public override void Load()
         {
-            if (!Main.dedServ)
-                bar = ModContent.Request<Texture2D>("CalamityFandom/Assets/UI/StaminaBar");
+            if (Main.dedServ)
+                return;
+            bar = ModContent.Request<Texture2D>("CalamityFandom/Assets/UI/StaminaBar");
+            Filters.Scene[PanicFilter] = new Filter(new ScreenShaderData("FilterHeatDistortion").UseImage("Images/Misc/noise").UseIntensity(16f),
+                EffectPriority.VeryHigh);
+        }
+
+        public override void PostUpdateEverything()
+        {
+            if (Main.dedServ || Filters.Scene[PanicFilter] == null)
+                return;
+            bool panic = !Main.gameMenu && Main.LocalPlayer.active && !Main.LocalPlayer.dead && Main.LocalPlayer.HasBuff<PanicAttack>();
+            if (panic && !Filters.Scene[PanicFilter].IsActive())
+                Filters.Scene.Activate(PanicFilter);
+            else if (!panic && Filters.Scene[PanicFilter].IsActive())
+                Filters.Scene.Deactivate(PanicFilter);
         }
 
         public override void Unload() => bar = null;

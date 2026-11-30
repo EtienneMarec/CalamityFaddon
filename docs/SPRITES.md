@@ -123,6 +123,9 @@ de la Galileo Gladius (`CrescentMoonProj`), lames de Cosmic Shiv, Galileo Gladiu
 - [ ] **The General** (PNJ) : le wiki n'a qu'une image fixe ; la feuille de 25 images de `Content/NPCs/TheGeneral/TheGeneral.png`
       est faite de cette image répétée (sans marche ni attaque). Une vraie feuille animée serait la bienvenue.
 
+- [ ] **Stamina Draught** (potion inventée pour Calamity++, sans page) : pour l'instant l'image de la Featherfall Potion du
+      jeu. Une image à elle serait la bienvenue (thème : la plume, « The feather falls... »).
+
 ## Images du wiki impossibles à récupérer
 
 - [ ] `AAMG "Disperse"`, `HPST "Malign"`, `OPFT "Sublimate"` (refusées par le CDN de Fandom) et `Moai.jpg` (sans fichier).

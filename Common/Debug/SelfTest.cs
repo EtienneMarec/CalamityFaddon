@@ -871,6 +871,12 @@ namespace CalamityFandom.Common.Debug
                 Expect(generalShop.Any(i => i != null && i.type == t), $"The General vend {Lang.GetItemNameValue(t)}");
             Expect(Content.NPCs.TheGeneral.GeneralSystem.CosmiliteCurrency >= 0, "monnaie Cosmilite Coin enregistrée");
             Expect(Terraria.Localization.Language.Exists("Mods.CalamityFandom.NPCs.TheGeneral.Dialogue.Witch"), "répliques de The General");
+            // Stamina (30/11, 2e retour) : allègements de Balance/stamina.json en Calamity++ seulement
+            var staminaBalance = Common.Stamina.StaminaBalance.Current;
+            Expect(Config.FandomMode.IsPlus
+                ? staminaBalance.LossDivisor == 1.5f && staminaBalance.FlightLoss == 20f && staminaBalance.RestPerSecond > 0f && staminaBalance.Draught
+                : staminaBalance.LossDivisor == 1f && staminaBalance.FlightLoss == 90f && staminaBalance.RestPerSecond == 0f && !staminaBalance.Draught,
+                $"Stamina : valeurs du mode ({staminaBalance.LossDivisor}, {staminaBalance.FlightLoss})");
             // The Forbidden Lantern (30/11) : butin de l'infobox, Lantern Shard fabricable, Shatterite Ore à la pioche 200
             Expect(WikiLoot.Added.Any(a => a.what.StartsWith("Shattered Pistol")), "The Forbidden Lantern lâche le Shattered Pistol");
             Expect(Main.recipe.Take(Recipe.numRecipes).Any(r => r.createItem.type == ModContent.ItemType<Content.NPCs.ForbiddenLantern.LanternShard>()), "recette du Lantern Shard");

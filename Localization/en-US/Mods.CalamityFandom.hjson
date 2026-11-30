@@ -5802,6 +5802,16 @@ Items: {
 			Only one set of masses can exist
 			'''
 	}
+
+	StaminaDraught: {
+		DisplayName: Stamina Draught
+		Tooltip:
+			'''
+			Restores half of your maximum Stamina
+			Causes Stamina Sickness for 1 minute
+			'Catch the feather before it falls'
+			'''
+	}
 }
 
 Projectiles: {
@@ -7292,6 +7302,11 @@ Buffs: {
 		DisplayName: Corrupt Hypnotization
 		Description: Your mind is not your own
 	}
+
+	StaminaSickness: {
+		DisplayName: Stamina Sickness
+		Description: Cannot drink another Stamina Draught
+	}
 }
 
 Modes: {
@@ -7739,6 +7754,7 @@ Conditions: {
 	HasBazooka: When you have a Bazooka
 	BeforeWallOfFlesh: Before the Wall of Flesh is defeated
 	Catarachedrae: During a Blood Moon in Revengeance, after The Hive Mind or The Perforators
+	CalamityPlus: In Calamity++ mode
 }
 
 InsacredTexts: {

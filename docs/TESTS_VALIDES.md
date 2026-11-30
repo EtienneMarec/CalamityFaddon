@@ -44,6 +44,9 @@ détail » de `docs/TESTS.md`).
 - [x] (validé 30/11, 2e retour) **Dualpoon, Triploon** : harpons visibles contre un ennemi collé (reste : tirs parallèles et sans
       chaîne, section 1 de `docs/TESTS.md`)
 - [x] (validé 30/11, 2e retour) **Sea Urchin** : ennemi de l'océan, bondit, Venom, Urchin Stingers
+- [x] (validé 30/11, 3e retour) **True Caliburn, True Night's Stabber, Terra Shiv** : le rayon part du bout de l'épée
+- [x] (validé 30/11, 3e retour) **Dualpoon, Triploon** : harpons parallèles, sans chaîne
+- [x] (validé 30/11, 3e retour) **Stamina Meter** : taille 1×, sous la jauge de Shortstrike
 
 ## Référence : comportement attendu des portages
 

@@ -29,9 +29,9 @@ namespace CalamityFandom.Content.Legacy.NPCs.NormalNPCs
         public override void SetDefaults()
         {
             NPC.npcSlots = 0.5f;
-            NPC.aiStyle = NPCAIStyleID.GraniteElemental;
-            AIType = NPCID.GraniteFlyer;
-            // Comme le Granite Elemental : vole à travers les murs (retour du 30/11, 2e retour : il restait bloqué)
+            // IA propre (retours du 30/11 : avec l'IA vanilla du Granite Elemental, il restait coincé dans les murs, même
+            // avec noTileCollide) : voir AI()
+            NPC.aiStyle = -1;
             NPC.noGravity = true;
             NPC.noTileCollide = true;
             NPC.damage = 20;
@@ -55,6 +55,50 @@ namespace CalamityFandom.Content.Legacy.NPCs.NormalNPCs
                 BestiaryDatabaseNPCsPopulator.CommonTags.SpawnConditions.Biomes.Caverns,
                 new FlavorTextBestiaryInfoElement("Mods.CalamityFandom.NPCs.CosmicElemental.Bestiary"),
             });
+        }
+
+        /// <summary>
+        /// Comme un Granite Elemental, à travers les murs : vole doucement vers le joueur avec de l'inertie et ondule ; en
+        /// Expert, frappé, il se roule en boule 1,5 s (ai[0] = -1) : il ralentit et encaisse moins ([choix] dégâts / 4).
+        /// Sans cible, il remonte et s'en va.
+        /// </summary>
+        public override void AI()
+        {
+            NPC.noTileCollide = true;
+            NPC.noGravity = true;
+            if (NPC.ai[0] == -1f)
+            {
+                NPC.velocity *= 0.95f;
+                if (++NPC.ai[1] >= 90f)
+                {
+                    NPC.ai[0] = 0f;
+                    NPC.ai[1] = 0f;
+                    NPC.netUpdate = true;
+                }
+                return;
+            }
+            NPC.TargetClosest();
+            Player p = Main.player[NPC.target];
+            Vector2 desired;
+            if (!p.active || p.dead)
+            {
+                desired = new Vector2(0f, -4f);
+                NPC.EncourageDespawn(10);
+            }
+            else
+            {
+                Vector2 to = p.Center - NPC.Center;
+                desired = to.SafeNormalize(Vector2.UnitY) * 3.5f;
+                desired.Y += (float)System.Math.Sin(++NPC.ai[2] * 0.05f) * 1.2f;
+            }
+            NPC.velocity = (NPC.velocity * 40f + desired) / 41f;
+            NPC.spriteDirection = NPC.direction = NPC.velocity.X >= 0f ? 1 : -1;
+        }
+
+        public override void ModifyIncomingHit(ref NPC.HitModifiers modifiers)
+        {
+            if (NPC.ai[0] == -1f)
+                modifiers.FinalDamage *= 0.25f;
         }
 
         public override void FindFrame(int frameHeight)
@@ -109,6 +153,13 @@ namespace CalamityFandom.Content.Legacy.NPCs.NormalNPCs
         {
             for (int k = 0; k < (NPC.life <= 0 ? 25 : 5); k++)
                 Dust.NewDust(NPC.position, NPC.width, NPC.height, 70, hit.HitDirection, -1f);
+            // Expert : se roule en boule quand on le frappe
+            if (Main.expertMode && NPC.life > 0 && NPC.ai[0] != -1f && Main.netMode != NetmodeID.MultiplayerClient)
+            {
+                NPC.ai[0] = -1f;
+                NPC.ai[1] = 0f;
+                NPC.netUpdate = true;
+            }
         }
 
         public override void ModifyNPCLoot(NPCLoot npcLoot)

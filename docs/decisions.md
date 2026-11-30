@@ -2798,10 +2798,14 @@ page). Cookie Bunny : pertes divisées par deux (sauf Stylist / Zoologist, qui v
 - **[choix, à valider]** Parler à un PNJ : la page dit « decreasing » sous le titre « Gaining Stamina ». Full Fandom :
   -5 par seconde, tel quel ; Calamity++ : +5 par seconde (le sens de la section). Page corrigée avec `{{mode}}`.
   The General (qui remplit tout) n'existe pas encore.
-- **[choix]** Fin de la Panic Attack : la jauge repart pleine (la page ne dit pas comment elle remonte, à part la mort et
-  la reconnexion).
-- Panic Attack (9 s, infobox) : frottement horizontal à 15 %, plus aucun dash (Calamity et vanilla), écran violet sombre
-  pulsé avec des fissures dessinées (**[technique]** pas de vrai shader). Jauge : image « Stamina bar » du wiki à 1×
+- **[validé]** (30/11, 2e retour) Panic Attack : au moins 9 s (infobox), puis **tant que la jauge reste à 0**, dans les
+  deux modes ; elle s'arrête dès qu'on regagne de la Stamina (PNJ, The General, mort, reconnexion ; en Calamity++ aussi le
+  repos et la Stamina Draught). Avant : la jauge repartait pleine au bout des 9 s ([choix] retiré). Les gains marchent
+  pendant la Panic Attack, les pertes non.
+- Panic Attack : frottement horizontal à 15 %, plus aucun dash (Calamity et vanilla), écran violet sombre pulsé avec des
+  fissures dessinées, et **fortement déformé** (30/11, 2e retour) : **[technique]** shader de distorsion de chaleur du jeu
+  (`FilterHeatDistortion`, celui du désert et de l'Underworld), **[choix]** intensité 16 au lieu de 4 ; il n'agit qu'avec
+  les effets d'écran du jeu (éclairage « Color » ou « White »). Jauge : image « Stamina bar » du wiki à 1×
   (**[validé]** 30/11, 2e retour : à 2× elle était trop grande ; de la largeur de la jauge de Shortstrike, juste dessous, Y par
   défaut 9,75 % au lieu de 11,5 %, une ancienne position par défaut est remplacée), déplaçable comme les autres
   (position dans la config client).
@@ -2815,6 +2819,17 @@ page). Cookie Bunny : pertes divisées par deux (sauf Stylist / Zoologist, qui v
     curseur dessus ; sinon il détruit les projectiles ennemis qui le touchent ;
   - vie : 2 000 / 20 000 / 200 000 (après le Moon Lord) / 2 000 000 (**[choix]** Épilogue = Supreme Calamitas et Exo
     Mechs vaincus), doublée en Expert ; Plague Keeper avant le Wall of Flesh.
+- **Calamity++** (`Balance/stamina.json`, demandé le 30/11, 2e retour : « embêtant pour le joueur ») :
+  - **[validé]** pertes divisées par 1,5 (cumulé avec le Cookie Bunny : ÷3) ;
+  - **[validé]** pertes « absurdes » réduites ; **[choix]** valeurs : vol de plus d'1 s = -20 une fois par vie (au lieu de
+    -90) ; Stylist et Zoologist = -3 par seconde de discussion (au lieu de tout vider) ; plafond de poussières = -1 toutes
+    les 5 s (au lieu de 0,5 s) ;
+  - **[validé]** récupération au repos, sans ennemi à moins de 20 blocs ni boss ; **[choix]** +2 par seconde, +5 assis,
+    couché dans un lit ou sous l'effet d'un feu de camp ;
+  - **[validé]** idée d'une potion qui rend de la Stamina contre un debuff ; **[choix]** **Stamina Draught** (objet
+    inventé, sans page, fabricable seulement en Calamity++) : rend la moitié de la Stamina maximale, puis Stamina
+    Sickness 60 s (pas d'autre gorgée) ; recette Bottled Water + Feather + Blinkroot sur une bouteille posée (« The
+    feather falls... ») ; sprite provisoire de la Featherfall Potion (`docs/SPRITES.md`).
 - **Sunwitch** : Rage +3,1 s, dégâts de l'Adrénaline +46 %, réduction des dégâts +15,1 %.
 - **Chaotic Grapes** : 8e emplacement de covering (ModAccessorySlot), une fois par personnage ; tombe d'Umbrus (pas encore
   fait, le butin s'appliquera quand il existera).

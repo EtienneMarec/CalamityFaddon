@@ -17,12 +17,16 @@ gauche : l'appliquer à soi et à l'ennemi le plus proche).
 
 ## 1. Corrections à revérifier
 
-- [ ] (30/11, 2e retour) **True Caliburn, True Night's Stabber, Terra Shiv** : pendant le Shortflurry, le rayon part **du bout de
-      l'épée** (plus de l'ennemi), dans la direction de l'estoc
-- [ ] (30/11, 2e retour) **Dualpoon, Triploon** : harpons **parallèles** (comme avant le 30/11), **sans chaîne** dans les deux modes ;
-      toujours visibles contre un ennemi collé (ils reviennent après l'avoir touché)
-- [ ] (30/11, 2e retour) **Cosmic Elemental** : vole à travers les murs comme un Granite Elemental (ne reste plus bloqué)
-- [ ] (30/11, 2e retour) **Stamina Meter** : moitié moins grand (largeur de la jauge de Shortstrike), juste sous elle
+- [ ] (30/11, 3e retour) **Cosmic Elemental** : IA refaite (l'IA vanilla du Granite Elemental le bloquait) : vole
+      doucement vers vous à travers les murs en ondulant ; en Expert, frappé, il se roule en boule 1,5 s
+- [ ] (30/11, 3e retour) **Panic Attack** : au moins 9 s, puis tant que la jauge est à 0 (elle ne repart plus pleine) ;
+      s'arrête quand on regagne de la Stamina (parler à un PNJ en Calamity++, The General, mourir) ; l'écran est
+      maintenant aussi **fortement déformé** (il faut l'éclairage « Color » ou « White »)
+- [ ] (30/11, 3e retour) **Stamina en Calamity++** : pertes plus lentes (÷1,5) ; voler retire 20 (pas 90) ; le Stylist et
+      la Zoologist font baisser de 3/s (au lieu de tout vider) ; sans ennemi proche ni boss, la jauge remonte (2/s, 5/s
+      assis, couché ou près d'un feu de camp). En Full Fandom : rien de tout ça
+- [ ] (30/11, 3e retour) **Stamina Draught** (Calamity++ seulement : Bottled Water + Feather + Blinkroot sur une
+      bouteille ; image provisoire de la Featherfall Potion) : rend la moitié de la jauge, puis Stamina Sickness 1 min
 - [ ] Plus tard : **Draedon's Remote de jour** → la page appelle la Mechanical Horde, événement pas encore créé (de jour,
       il ne fait rien pour l'instant)
 
@@ -505,11 +509,11 @@ Vérifier que l'effet décrit dans `docs/TESTS_VALIDES.md` (section « Référen
 ## 9. Lot du 30/11 : Stamina Meter
 
 - [ ] Lot du 30/11 : Dust Bunny, Magma Booster, Ever Ink, Stamina of the Vengeful, Sunwitch, Cookie Bunny, Chaotic Grapes, Ashes of the Sunken Sea
-- [ ] **Stamina Meter** (monde Revengeance, après le Metabolic Converter ; les deux modes) : jauge violette à 2× sous la
+- [ ] **Stamina Meter** (monde Revengeance, après le Metabolic Converter ; les deux modes) : jauge violette à 1× sous la
       jauge de Shortstrike (déplaçable, survol : « Stamina: x/100 ») ; elle baisse près des ennemis (2 fois plus vite dans
       la Brimstone Crag), plus vite pendant un boss ; parler au Stylist ou à la Zoologist la vide ; en Full Fandom parler
       aux autres PNJ la fait baisser, en Calamity++ remonter ; voler plus d'une seconde aux ailes retire 90 une fois par vie.
-      À 0 : Panic Attack 9 s (écran violet fissuré, le joueur glisse, plus de dash), puis la jauge repart pleine
+      À 0 : Panic Attack (écran violet fissuré et déformé, le joueur glisse, plus de dash), au moins 9 s puis tant que la jauge reste à 0
 - [ ] Les objets permanents augmentent le maximum (Dust Bunny +100, Magma Booster +150, Ever Ink +250, Stamina of the
       Vengeful +500, Sunwitch +502, YashBrowns +250) ; Cookie Bunny divise les pertes par deux ; Sunwitch donne aussi
       Rage +3,1 s et Adrénaline +46 % / +15,1 % ; les sacs de Deerclops, Calamitas et Signus en Revengeance contiennent

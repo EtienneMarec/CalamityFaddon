@@ -1,0 +1,10 @@
+{
+  "_doc": "Allègements de la Stamina en Calamity++ (retour du 30/11, 2e retour) : pertes divisées par 1,5 (lossDivisor, cumulé avec le Cookie Bunny) ; pertes « absurdes » réduites : vol de plus d'1 s = 20 points une fois par vie au lieu de 90 (flightLoss), Stylist et Zoologist = 3 points par seconde de discussion au lieu de tout vider (stylistDrainPerSecond), plafond de poussières = 1 point toutes les 5 s au lieu de 0,5 s (dustLossInterval, en images) ; récupération au repos sans ennemi proche ni boss : 2 points/s, 5 assis, couché ou près d'un feu de camp (restPerSecond, comfortPerSecond) ; Stamina Draught fabricable (draught).",
+  "lossDivisor": 1.5,
+  "flightLoss": 20,
+  "stylistDrainPerSecond": 3,
+  "dustLossInterval": 300,
+  "restPerSecond": 2,
+  "comfortPerSecond": 5,
+  "draught": true
+}
