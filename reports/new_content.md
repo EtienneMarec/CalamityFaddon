@@ -944,7 +944,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [ ] Artificial Sentience System, AX-P03 — pas de sprite
 - [ ] Astrageldon Slime
 - [ ] Birdest Up, Kulu-Yharon-Ku — pas de sprite
-- [ ] Carcinogen
+- [x] Carcinogen
 - [ ] Ceasing Void
 - [ ] Cinder — pas de sprite; stub
 - [ ] Cumulomenace

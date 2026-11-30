@@ -3013,6 +3013,21 @@ Boss inventé de la route élémentaire (Blood Moon, Hardmode) ; les deux modes 
   Fandom, 20 s en Calamity++.
 - Death : téléportation une fois sur deux au changement de cachette.
 
+### Lot du 30/11 (11) : Carcinogen (`Content/NPCs/Carcinogen/`)
+
+Boss inventé de la route élémentaire (Cavernes, Hardmode) ; les deux modes ; valeurs de l'infobox, butin par WikiLoot.
+
+- Invocation : casser un mur de maison souterraine (Planked Wall ou Wood Wall) dans les Cavernes en Hardmode, 10 % par mur ;
+  **[choix]** 20 % avec l'armure en plomb complète (« chances are improved »).
+- Joueur à moins de 250 blocs : Blackout, plus de vol (ailes et bottes), **[technique]** « UseTime +2 » appliqué comme une
+  vitesse d'utilisation réduite d'autant.
+- **[choix]** Phases par tiers de vie ; le cœur se cache à 20-35 blocs (dans la roche si possible), souffle une fumée
+  (sans dégâts ; Cursed 2 s en Expert) toutes les 0,8 s et lance 3 cigarettes (On Fire! 3 s) toutes les 1,7 s ; touché, il
+  s'enfonce 2 s plus tard (une fois sur deux en Death) ; phase 2 : 2 Possessed Armors / Wraiths / Ghosts toutes les 6 s ;
+  phase 3 : voile gris qui ondule (**[technique]** pas de vrai shader) et compte à rebours de 2 minutes, puis mort du joueur.
+- **[choix, à valider]** Taming (absent de la page) : rester dans l'eau avec Carcinogen à moins de 30 blocs (« éteindre les
+  cigarettes »), 3 s en Full Fandom, 20 s en Calamity++.
+
 ### Blocs fabriqués (20/11, `tools/gen_items.py`)
 
 - **[technique]** Les blocs qu'une recette du wiki fabrique et dont le wiki montre le bloc posé sont générés comme les

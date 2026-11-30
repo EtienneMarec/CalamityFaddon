@@ -6463,6 +6463,13 @@ Projectiles: {
 	PathogenClot: {
 		DisplayName: Blood Clot
 	}
+
+	CarcinogenSmoke: {
+		DisplayName: Smoke
+	}
+	CarcinogenCigarette: {
+		DisplayName: Cigarette
+	}
 }
 
 Stamina.Gauge: "Stamina: {0}/{1}"
@@ -7355,6 +7362,11 @@ NPCs: {
 	Platelet: {
 		DisplayName: Platelet
 	}
+
+	Carcinogen: {
+		DisplayName: Carcinogen
+		Bestiary: A smoldering core that hides in the walls of abandoned cavern houses, choking everything in smoke.
+	}
 }
 
 Proficiency: {
@@ -8010,6 +8022,10 @@ RodofHarmony: {
 	Expert: The world's difficulty shifts to Expert...
 	Revengeance: The world's difficulty shifts to Revengeance...
 	Death: The world's difficulty shifts to Death...
+}
+
+Carcinogen: {
+	Death: "{0} breathed in too much smoke."
 }
 
 Keybinds: {

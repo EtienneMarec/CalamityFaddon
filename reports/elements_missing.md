@@ -2,7 +2,7 @@
 
 _Généré par l'auto-test._ Contenu pas encore créé, ou nom différent.
 
-## PNJ (58)
+## PNJ (57)
 
 - Aetherial Guardian, Olistene
 - Amazon
@@ -10,7 +10,6 @@ _Généré par l'auto-test._ Contenu pas encore créé, ou nom différent.
 - Artificial Sentience System, AX-P03
 - Birdest Up, Kulu-Yharon-Ku
 - Bronze Serpent
-- Carcinogen
 - Catfish (enemy)
 - Ceasing Void
 - Cinder

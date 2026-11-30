@@ -624,8 +624,16 @@ Vérifier que l'effet décrit dans `docs/TESTS_VALIDES.md` (section « Référen
       ennemis tués deviennent des cellules blanches qui foncent, les bestioles des plaquettes jaunes qui le soignent.
       Taming proposé : rester près de la Nurse
 
+## 19. Lot du 30/11 (11) : Carcinogen
+
+- [ ] **Carcinogen** (Cheat Sheet, ou casser les murs d'une maison souterraine des Cavernes en Hardmode) : Blackout pendant
+      tout le combat, plus de vol ; il se cache, fume, lance des cigarettes et s'enfonce 2 s après chaque coup reçu ; aux
+      deux tiers, fantômes et armures possédées ; au dernier tiers, écran gris et 2 minutes pour le tuer (compte à rebours)
+- [ ] Taming proposé : rester dans l'eau avec lui à moins de 30 blocs
+
 ## Décisions en attente (pas des tests)
 
+- [ ] (30/11) **Carcinogen** : Taming proposé (rester dans l'eau près de lui).
 - [ ] (30/11) **Pathogen** : Taming proposé (rester près de la Nurse).
 - [ ] (30/11) **Oxygen** : Taming proposé (le mener dans la forêt en surface).
 - [ ] (30/11) **Ionogen** : Taming proposé (le mener dans le Désert) ; l'eau qui tue pendant tout le combat (page) gardée

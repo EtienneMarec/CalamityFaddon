@@ -140,6 +140,11 @@ namespace CalamityFandom.Common.Taming
                     if (p != null && Main.npc.Any(n => n.active && n.type == NPCID.Nurse && n.Distance(p.Center) < 15 * 16f))
                         f.Progress++;
                     break;
+                // [choix, à valider] Carcinogen : le joueur dans l'eau, le boss à moins de 30 blocs
+                case Content.NPCs.Carcinogen.Carcinogen.TamingKey:
+                    if (p != null && p.wet && !p.lavaWet && !p.honeyWet && p.Distance(npc.Center) < 30 * 16f)
+                        f.Progress++;
+                    break;
                 case Content.NPCs.Ionogen.Ionogen.TamingKey:
                     if (p != null && (p.ZoneDesert || p.ZoneUndergroundDesert))
                         f.Progress++;
