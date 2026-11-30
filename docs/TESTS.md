@@ -651,6 +651,11 @@ Vérifier que l'effet décrit dans `docs/TESTS_VALIDES.md` (section « Référen
       pour les âmes) → message « And on the Seventh Day... », puis les six boss arrivent l'un après l'autre ; après Oxygen,
       message de l'Elemental Ending
 
+## 23. Lot du 30/11 (15) : Dihydrogen Monoxide
+
+- [ ] **Dihydrogen Monoxide** (Cheat Sheet, ou 5 minutes à attaquer dans le Sunken Sea après Hydrogen) : Hydrogen en deux
+      fois plus fort, énormément de bulles, n'attaque pas l'Angler, explosion finale à 19 998 (clignote rouge et bleu)
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (30/11) **Hydrogen** : Taming proposé (rester dans l'eau du Sunken Sea près de lui).

@@ -7394,6 +7394,11 @@ NPCs: {
 		DisplayName: Hydrogen
 		Bestiary: A flammable gas given shape in the Sunken Sea. Its bombs tear the caves apart, and its death takes everything with it.
 	}
+
+	DihydrogenMonoxide: {
+		DisplayName: Dihydrogen Monoxide
+		Bestiary: Hydrogen, but better. It is friends with the Angler.
+	}
 }
 
 Proficiency: {

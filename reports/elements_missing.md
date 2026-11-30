@@ -2,7 +2,7 @@
 
 _Généré par l'auto-test._ Contenu pas encore créé, ou nom différent.
 
-## PNJ (55)
+## PNJ (54)
 
 - Aetherial Guardian, Olistene
 - Amazon
@@ -17,7 +17,6 @@ _Généré par l'auto-test._ Contenu pas encore créé, ou nom différent.
 - Cyrogen
 - Devil of Vehemence
 - Dihidrogen Monoxide
-- Dihydrogen Monoxide
 - Disgusting Creature: Dron
 - Dragon
 - DWN-∞, Zero

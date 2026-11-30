@@ -33,6 +33,18 @@ namespace CalamityFandom.Content.NPCs.Hydrogen
         public const string TamingKey = "Hydrogen";
         private const int FinalCountdown = 3 * 60;
 
+        // Valeurs propres (Dihydrogen Monoxide les remplace)
+        protected virtual int[] LifeDv => new[] { 50000, 65000, 70440, 70440 };
+        protected virtual int[] ContactDv => new[] { 100, 120, 140, 220 };
+        protected virtual int[] BombDv => new[] { 200, 350, 370, 400 };
+        protected virtual int[] ShellDv => new[] { 100, 110, 130, 140 };
+        protected virtual int FinalDamage => 9999;
+        protected virtual float FinalRadius => 1000 * 16f;
+        protected virtual int TeleportRate => 600;
+        protected virtual int BubbleFactor => 1;
+        protected virtual Color FlashColor => Color.Red;
+        protected virtual bool Spares(NPC other) => false;
+
         private ref float Phase => ref NPC.ai[0];
         private ref float Timer => ref NPC.ai[1];
         /// <summary>Compte à rebours de l'explosion finale (0 : pas commencée).</summary>
@@ -70,8 +82,8 @@ namespace CalamityFandom.Content.NPCs.Hydrogen
 
         public override void ApplyDifficultyAndPlayerScaling(int numPlayers, float balance, float bossAdjustment)
         {
-            NPC.lifeMax = (int)(Dv.Dv(50000, 65000, 70440, 70440) * balance);
-            NPC.damage = Dv.Dv(100, 120, 140, 220);
+            NPC.lifeMax = (int)(Dv.Dv(LifeDv[0], LifeDv[1], LifeDv[2], LifeDv[3]) * balance);
+            NPC.damage = Dv.Dv(ContactDv[0], ContactDv[1], ContactDv[2], ContactDv[3]);
         }
 
         public override void SetBestiary(BestiaryDatabase database, BestiaryEntry bestiaryEntry) =>
@@ -120,7 +132,7 @@ namespace CalamityFandom.Content.NPCs.Hydrogen
             {
                 Phase = 2f;
                 NPC.netUpdate = true;
-                Bubbles(NPC.Center, 16);
+                Bubbles(NPC.Center, 16 * BubbleFactor);
             }
 
             // Cible : le joueur, ou parfois un PNJ vivant des environs (pas ceux du Sunken Sea)
@@ -128,7 +140,7 @@ namespace CalamityFandom.Content.NPCs.Hydrogen
             if (Timer % 600 < 180)
             {
                 NPC other = Main.npc.Where(n => n.active && n.whoAmI != NPC.whoAmI && !n.boss && n.lifeMax > 5 && n.Distance(NPC.Center) < 900f
-                    && ModContent.GetModNPC(n.type)?.GetType().Namespace != "CalamityMod.NPCs.SunkenSea").OrderBy(n => n.Distance(NPC.Center)).FirstOrDefault();
+                    && ModContent.GetModNPC(n.type)?.GetType().Namespace != "CalamityMod.NPCs.SunkenSea" && !Spares(n)).OrderBy(n => n.Distance(NPC.Center)).FirstOrDefault();
                 if (other != null)
                     aim = other.Center;
             }
@@ -138,13 +150,13 @@ namespace CalamityFandom.Content.NPCs.Hydrogen
             if (Timer % (int)(70 / Speed) == 0 && Main.netMode != NetmodeID.MultiplayerClient)
             {
                 int kind = Main.rand.Next(3); // 0 bombe, 1 bombe rouillée, 2 obus
-                int damage = kind == 2 ? Dv.ProjDamage(100, 110, 130, 140) : Dv.ProjDamage(200, 350, 370, 400);
+                int damage = kind == 2 ? Dv.ProjDamage(ShellDv[0], ShellDv[1], ShellDv[2], ShellDv[3]) : Dv.ProjDamage(BombDv[0], BombDv[1], BombDv[2], BombDv[3]);
                 Projectile.NewProjectile(NPC.GetSource_FromAI(), NPC.Center, (aim - NPC.Center).SafeNormalize(Vector2.UnitY) * 9f * Speed,
-                    ModContent.ProjectileType<HydrogenBomb>(), damage, 0f, Main.myPlayer, kind, Phase);
+                    ModContent.ProjectileType<HydrogenBomb>(), damage, 0f, Main.myPlayer, kind, Phase * BubbleFactor);
             }
             if (Main.expertMode && Timer % 480 == 0 && Main.netMode != NetmodeID.MultiplayerClient)
                 NPC.NewNPC(NPC.GetSource_FromAI(), (int)NPC.Center.X, (int)NPC.Center.Y, ModContent.NPCType<CalamityMod.NPCs.SunkenSea.Clam>());
-            if (CalamityWorld.death && Timer % 600 == 300)
+            if (CalamityWorld.death && Timer % TeleportRate == TeleportRate / 2)
             {
                 Bubbles(NPC.Center, 10);
                 NPC.Center = Target.Center + Main.rand.NextVector2CircularEdge(420f, 300f);
@@ -164,14 +176,14 @@ namespace CalamityFandom.Content.NPCs.Hydrogen
             SoundEngine.PlaySound(SoundID.Item14 with { Volume = 2f, Pitch = -0.6f }, NPC.Center);
             for (int i = 0; i < 200; i++)
                 Dust.NewDustPerfect(NPC.Center, DustID.Torch, Main.rand.NextVector2Circular(40f, 40f), 0, default, 3f).noGravity = true;
-            const float radius = 1000 * 16f;
+            float radius = FinalRadius;
             foreach (var player in Main.ActivePlayers)
                 if (player.whoAmI == Main.myPlayer && player.Distance(NPC.Center) < radius)
-                    player.Hurt(Terraria.DataStructures.PlayerDeathReason.ByNPC(NPC.whoAmI), 9999, 0, dodgeable: false);
+                    player.Hurt(Terraria.DataStructures.PlayerDeathReason.ByNPC(NPC.whoAmI), FinalDamage, 0, dodgeable: false);
             if (Main.netMode != NetmodeID.MultiplayerClient)
                 foreach (var other in Main.ActiveNPCs)
                     if (other.whoAmI != NPC.whoAmI && !other.dontTakeDamage && other.Distance(NPC.Center) < radius)
-                        other.SimpleStrikeNPC(9999, 0, noPlayerInteraction: true);
+                        other.SimpleStrikeNPC(FinalDamage, 0, noPlayerInteraction: true);
             NPC.dontTakeDamage = false;
             NPC.life = 0;
             NPC.HitEffect();
@@ -192,7 +204,7 @@ namespace CalamityFandom.Content.NPCs.Hydrogen
 
         public override void OnKill()
         {
-            if (!TamingSystem.TamingNow)
+            if (!TamingSystem.TamingNow && Type == ModContent.NPCType<Hydrogen>())
                 HydrogenSystem.Downed = true;
             if (Main.netMode == NetmodeID.Server)
                 NetMessage.SendData(MessageID.WorldData);
@@ -211,7 +223,7 @@ namespace CalamityFandom.Content.NPCs.Hydrogen
         public override bool PreDraw(SpriteBatch spriteBatch, Vector2 screenPos, Color drawColor)
         {
             Texture2D tex = TextureAssets.Npc[Type].Value;
-            Color color = Final > 0f && (int)(Final / 6) % 2 == 0 ? Color.Red : Color.Lerp(drawColor, Color.White, 0.4f);
+            Color color = Final > 0f && (int)(Final / 6) % 2 == 0 ? (Main.GameUpdateCount / 12 % 2 == 0 ? FlashColor : Color.Red) : Color.Lerp(drawColor, Color.White, 0.4f);
             spriteBatch.Draw(tex, NPC.Center - screenPos, null, color, NPC.rotation, tex.Size() / 2f, NPC.scale, SpriteEffects.None, 0f);
             return false;
         }
@@ -320,7 +332,7 @@ namespace CalamityFandom.Content.NPCs.Hydrogen
                             WorldGen.KillTile(x, y, noItem: Main.rand.NextBool(2));
             }
             if (Projectile.ai[1] >= 2f)
-                Hydrogen.Bubbles(Projectile.Center, 4);
+                Hydrogen.Bubbles(Projectile.Center, 4 * (int)(Projectile.ai[1] / 2f));
         }
     }
 
@@ -344,5 +356,65 @@ namespace CalamityFandom.Content.NPCs.Hydrogen
         }
 
         public override void OnHitPlayer(Player target, Player.HurtInfo info) => target.AddBuff(BuffID.Wet, 600);
+    }
+}
+
+namespace CalamityFandom.Content.NPCs.Hydrogen
+{
+    /// <summary>
+    /// Wiki : Dihydrogen Monoxide.txt — Hydrogen en plus fort (« secret boss » optionnel de la route élémentaire) : vie, dégâts,
+    /// défense 48, réduction des dégâts 40 % ; dix fois plus de bulles ; il épargne l'Angler (« they drink tea every
+    /// thursday ») ; explosion finale de 19 998 sur 2000 blocs, clignote rouge et bleu ; Death : téléportation très rapide.
+    /// Invocation : cinq minutes à attaquer dans le Sunken Sea (« More Sunkener Sea » n'existe pas), après Hydrogen. Butin de
+    /// la page : objets sans page (Better Sea Prism, Surf Clam but Better...) ; une pièce de cuivre.
+    /// </summary>
+    [AutoloadBossHead]
+    public class DihydrogenMonoxide : Hydrogen
+    {
+        public new const string TamingKey = "Dihydrogen Monoxide";
+
+        public override string Texture => "CalamityFandom/Content/NPCs/Hydrogen/DihydrogenMonoxide";
+        public override string BossHeadTexture => "CalamityFandom/Content/NPCs/Hydrogen/DihydrogenMonoxide_Head_Boss";
+
+        protected override int[] LifeDv => new[] { 100000, 130000, 140880, 140880 };
+        protected override int[] ContactDv => new[] { 200, 240, 280, 440 };
+        protected override int[] BombDv => new[] { 400, 700, 740, 800 };
+        protected override int[] ShellDv => new[] { 200, 220, 260, 280 };
+        protected override int FinalDamage => 19998;
+        protected override float FinalRadius => 2000 * 16f;
+        protected override int TeleportRate => 90;
+        protected override int BubbleFactor => 10;
+        protected override Color FlashColor => Color.Blue;
+        protected override bool Spares(NPC other) => other.type == NPCID.Angler;
+
+        public override void SetDefaults()
+        {
+            base.SetDefaults();
+            NPC.defense = 48;
+            NPC.Calamity().DR = 0.4f;
+            NPC.value = 1;
+        }
+    }
+
+    /// <summary>[choix] Cinq minutes cumulées à attaquer dans le Sunken Sea, une fois Hydrogen vaincu.</summary>
+    public class DihydrogenSummon : ModPlayer
+    {
+        private int swinging;
+
+        public override void PostUpdate()
+        {
+            if (Player.whoAmI != Main.myPlayer || !HydrogenSystem.Downed || !Player.Calamity().ZoneSunkenSea)
+                return;
+            if (Player.itemAnimation > 0 && Player.HeldItem.damage > 0)
+                swinging++;
+            int type = ModContent.NPCType<DihydrogenMonoxide>();
+            if (swinging < 5 * 60 * 60 || NPC.AnyNPCs(type))
+                return;
+            swinging = 0;
+            if (Main.netMode == NetmodeID.SinglePlayer)
+                NPC.SpawnOnPlayer(Player.whoAmI, type);
+            else
+                NetMessage.SendData(MessageID.SpawnBossUseLicenseStartEvent, number: Player.whoAmI, number2: type);
+        }
     }
 }

@@ -3077,6 +3077,16 @@ Page « Genesis (event) » et section « Elemental ending » de la page Endings 
   demande aussi les âmes de Cryogen, Pyrogen et Dihydrogen Monoxide : la page de l'événement, plus précise, n'en demande que
   six (choix de la page de l'événement). Supreme Cryogen (boss final optionnel) : pas encore fait.
 
+### Lot du 30/11 (15) : Dihydrogen Monoxide (`Content/NPCs/Hydrogen/`)
+
+Page manifestement parodique, appliquée comme les autres (le wiki est la spécification) ; sous-classe d'Hydrogen.
+
+- Valeurs de l'infobox (vie, contact, bombes, obus, défense 48, DR 40 %, une pièce de cuivre) ; 10 fois plus de bulles ;
+  épargne l'Angler ; explosion finale de 19 998 sur 2000 blocs ; clignote rouge et bleu ; Death : téléportation toutes
+  les 1,5 s. **[choix]** Invocation : cinq minutes cumulées à attaquer dans le Sunken Sea, une fois Hydrogen vaincu (« More
+  Sunkener Sea » n'existe pas). Butin : objets sans page, rien n'est donné.
+- **[choix, à valider]** Taming : comme Hydrogen (dans l'eau du Sunken Sea près de lui).
+
 ### Blocs fabriqués (20/11, `tools/gen_items.py`)
 
 - **[technique]** Les blocs qu'une recette du wiki fabrique et dont le wiki montre le bloc posé sont générés comme les

@@ -952,7 +952,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Destroyer of Sanity — addon: Calamity: Community Remix
 - [ ] Devil of Vehemence
 - [ ] Dihidrogen Monoxide — pas de sprite
-- [ ] Dihydrogen Monoxide
+- [x] Dihydrogen Monoxide
 - [ ] Empyreon — addon: Deimos, the Starborn Princess
 - [ ] Fatal Circuit — pas de sprite
 - [ ] Garon — addon: Calamity: Community Remix

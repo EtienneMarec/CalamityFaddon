@@ -7,7 +7,7 @@ _Généré par l'auto-test à partir de `WikiData/loot.json`._
 - 569 drops du wiki déjà présents dans le jeu (inchangés)
 - 146 drops avec leur condition (boss vaincu, biome, premier kill), dont 65 qui remplacent la règle du jeu
 - 37 drops à condition écrite en note que le jeu ne sait pas vérifier, non appliqués (voir `reports/loot.md`)
-- 80 PNJ du wiki absents du jeu, 61 objets introuvables
+- 79 PNJ du wiki absents du jeu, 67 objets introuvables
 
 ## Ajouts
 
@@ -325,6 +325,7 @@ Crimson Slime Spawn (2), Plague Charger (2), Zombie (14), Demon Eye (8), Necroma
 
 - Anomaly 109 — 1
 - Ash's Cloak — 1
+- Better Sea Prism — 1
 - Blank Stare — 1
 - Bloodflare Rod — 1
 - Blue Demon Head — 1
@@ -334,6 +335,9 @@ Crimson Slime Spawn (2), Plague Charger (2), Zombie (14), Demon Eye (8), Necroma
 - Destroyer of Sanity (Lore) — 1
 - Deteriorating Lens — 1
 - Didgeridoo — 1
+- Dihidrogen Monoxide (Lore) — 1
+- Dihydrogen Monoxide Mask — 1
+- Dihydrogen Trophy — 1
 - Encrypted Schematic (Hell) — 1
 - Energized Scrap Spikes — 1
 - Exo Dogtooth — 1
@@ -370,8 +374,10 @@ Crimson Slime Spawn (2), Plague Charger (2), Zombie (14), Demon Eye (8), Necroma
 - Pyrogen Trophy — 1
 - Reloadable Rapid-Fire Shooter — 1
 - Schematic — 1
+- Soul of Dihydrogen Monoxide — 1
 - Squidbeak Shotgun — 1
 - Storm-Cnidriling Staff — 1
+- Surf Clam but Better — 1
 - Tapehook — 1
 - The Inflator's Controller — 1
 - The King's Gambit — 1

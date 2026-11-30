@@ -178,6 +178,7 @@ namespace CalamityFandom.Common.Taming
                 ModContent.NPCType<Content.NPCs.Phytogen.PhytogenRoot>());
             // [choix, à valider] Hydrogen (absent de la page Taming) : rester dans l'eau du Sunken Sea près de lui (« H2O »)
             Add(Content.NPCs.Hydrogen.Hydrogen.TamingKey, 180, 1, ModContent.NPCType<Content.NPCs.Hydrogen.Hydrogen>());
+            Add(Content.NPCs.Hydrogen.DihydrogenMonoxide.TamingKey, 180, 1, ModContent.NPCType<Content.NPCs.Hydrogen.DihydrogenMonoxide>());
             // « Have five new Town NPCs move into the brimstone crag while the Brimstone Elemental is alive »
             Add("Brimstone Elemental", 5, 1, ModContent.NPCType<CalamityMod.NPCs.BrimstoneElemental.BrimstoneElemental>());
             Add("The Twins", 60 * 60, 1, NPCID.Retinazer, NPCID.Spazmatism);
