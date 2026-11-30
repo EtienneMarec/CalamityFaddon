@@ -617,8 +617,16 @@ Vérifier que l'effet décrit dans `docs/TESTS_VALIDES.md` (section « Référen
       illusions qui absorbent les tirs ; à 40 % tout à la fois ; à 20 % un souffle qui repousse. Hors de l'Espace il
       devient plus rapide. Taming proposé : le mener dans la forêt en surface
 
+## 18. Lot du 30/11 (10) : Pathogen
+
+- [ ] **Pathogen** (Cheat Sheet, ou deux PNJ de ville tués pendant une Blood Moon en Hardmode) : se cache dans la roche,
+      possède 2 PNJ de ville (poussière de sang, ils tirent des caillots, meurent après 40 s → cellules rouges) ; les
+      ennemis tués deviennent des cellules blanches qui foncent, les bestioles des plaquettes jaunes qui le soignent.
+      Taming proposé : rester près de la Nurse
+
 ## Décisions en attente (pas des tests)
 
+- [ ] (30/11) **Pathogen** : Taming proposé (rester près de la Nurse).
 - [ ] (30/11) **Oxygen** : Taming proposé (le mener dans la forêt en surface).
 - [ ] (30/11) **Ionogen** : Taming proposé (le mener dans le Désert) ; l'eau qui tue pendant tout le combat (page) gardée
       dans les deux modes ? Seuils de capacité choisis : 1,5 / 3 / 8 % de sa vie en 2 s.

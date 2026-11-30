@@ -6459,6 +6459,10 @@ Projectiles: {
 	OxygenIllusion: {
 		DisplayName: Illusion
 	}
+
+	PathogenClot: {
+		DisplayName: Blood Clot
+	}
 }
 
 Stamina.Gauge: "Stamina: {0}/{1}"
@@ -7336,6 +7340,20 @@ NPCs: {
 	Oxygen: {
 		DisplayName: Oxygen
 		Bestiary: A sphere of living air that drifts above the clouds. Must've been the wind...
+	}
+
+	Pathogen: {
+		DisplayName: Pathogen
+		Bestiary: A swarm of infection that hides within the walls during a Blood Moon and turns the dead into its own cells.
+	}
+	RedBloodCell: {
+		DisplayName: Red Blood Cell
+	}
+	WhiteBloodCell: {
+		DisplayName: White Blood Cell
+	}
+	Platelet: {
+		DisplayName: Platelet
 	}
 }
 

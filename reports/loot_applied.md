@@ -2,12 +2,12 @@
 
 _Généré par l'auto-test à partir de `WikiData/loot.json`._
 
-- 642 drops ajoutés sur 249 PNJ
+- 648 drops ajoutés sur 250 PNJ
 - 145 ajouts dans 31 sacs
 - 569 drops du wiki déjà présents dans le jeu (inchangés)
-- 143 drops avec leur condition (boss vaincu, biome, premier kill), dont 65 qui remplacent la règle du jeu
+- 144 drops avec leur condition (boss vaincu, biome, premier kill), dont 65 qui remplacent la règle du jeu
 - 37 drops à condition écrite en note que le jeu ne sait pas vérifier, non appliqués (voir `reports/loot.md`)
-- 84 PNJ du wiki absents du jeu, 52 objets introuvables
+- 83 PNJ du wiki absents du jeu, 54 objets introuvables
 
 ## Ajouts
 
@@ -188,6 +188,7 @@ _Généré par l'auto-test à partir de `WikiData/loot.json`._
 - **Oxygen** : Essence of Babil 4-8 à 100.0% (mode normal) ; Essence of Babil 5-9 à 100.0% (Expert, direct) ; Soul of Oxygen 1-1 à 100.0% (mode normal) ; Soul of Oxygen 1-1 à 100.0% (Expert, direct) ; Cryogen 1-1 à 100.0% [Always on first kill] (mode normal) ; Cryogen 1-1 à 100.0% [Always on first kill] (Expert, direct)
 - **Paladin** : Essence of Rend 2-3 à 100.0%
 - **Party Girl** : Disgusting Meat 30-30 à 100.0%
+- **Pathogen** : Blood Sample 4-8 à 100.0% (mode normal) ; Blood Sample 5-9 à 100.0% (Expert, direct) ; Soul of Pathogen 1-1 à 100.0% (mode normal) ; Soul of Pathogen 1-1 à 100.0% (Expert, direct) ; Cryogen 1-1 à 100.0% [Always on first kill] (mode normal) ; Cryogen 1-1 à 100.0% [Always on first kill] (Expert, direct)
 - **Perforator Cyst** : Crimtane Ore 10-26 à 100.0%
 - **Pestilent Slime** : Apocalyptic Ore 10-26 à 100.0%
 - **Phantom Debris** : Ancient Bone Dust 1-1 à 100.0% ; Phantoplasm 1-1 à 100.0% [Godseeker Mode]
@@ -347,6 +348,8 @@ Crimson Slime Spawn (2), Plague Charger (2), Zombie (14), Demon Eye (8), Necroma
 - Onyx Shiv — 1
 - Oxygen Mask — 1
 - Oxygen Trophy — 1
+- Pathogen Mask — 1
+- Pathogen Trophy — 1
 - Plague Station — 1
 - Plagued Minecart — 1
 - Profaned Core Fragment — 1

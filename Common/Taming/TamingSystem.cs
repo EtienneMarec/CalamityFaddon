@@ -169,6 +169,8 @@ namespace CalamityFandom.Common.Taming
             Add(Content.NPCs.Ionogen.Ionogen.TamingKey, 180, 1, ModContent.NPCType<Content.NPCs.Ionogen.Ionogen>());
             // [choix, à valider] Oxygen (absent de la page Taming) : le mener dans la forêt en surface (« air frais »)
             Add(Content.NPCs.Oxygen.Oxygen.TamingKey, 180, 1, ModContent.NPCType<Content.NPCs.Oxygen.Oxygen>());
+            // [choix, à valider] Pathogen (absent de la page Taming) : rester près de la Nurse (« vaccin »)
+            Add(Content.NPCs.Pathogen.Pathogen.TamingKey, 180, 1, ModContent.NPCType<Content.NPCs.Pathogen.Pathogen>());
             // « Have five new Town NPCs move into the brimstone crag while the Brimstone Elemental is alive »
             Add("Brimstone Elemental", 5, 1, ModContent.NPCType<CalamityMod.NPCs.BrimstoneElemental.BrimstoneElemental>());
             Add("The Twins", 60 * 60, 1, NPCID.Retinazer, NPCID.Spazmatism);

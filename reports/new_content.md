@@ -969,7 +969,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [ ] Necron — pas de sprite
 - [x] Oxygen
 - [ ] Pandora, the Hypnotized Witch — pas de sprite
-- [ ] Pathogen
+- [x] Pathogen
 - [ ] Phytogen
 - [x] Polyphemalus — addon: Polyphemalus
 - [ ] Profaned Guardians

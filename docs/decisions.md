@@ -2996,6 +2996,23 @@ Boss inventé de la route élémentaire (Espace, Hardmode) ; les deux modes ; va
 - **[choix, à valider]** Taming (absent de la page) : le mener dans la forêt en surface (« air frais », alors qu'il est
   furieux hors de l'Espace), 3 s en Full Fandom, 20 s en Calamity++.
 
+### Lot du 30/11 (10) : Pathogen (`Content/NPCs/Pathogen/`)
+
+Boss inventé de la route élémentaire (Blood Moon, Hardmode) ; les deux modes ; valeurs de l'infobox, butin par WikiLoot.
+
+- Invocation : deux PNJ de ville morts pendant la même Blood Moon, en Hardmode (le compte repart à zéro avec la Blood Moon).
+- **[choix]** « hides from the player behind blocks » : un nouveau point toutes les 5 s à environ 25 blocs du joueur, dans
+  la roche si l'un des 20 essais tombe dedans ; il y est à moitié transparent. Il part au lever du jour.
+- **[choix]** Possession : 2 PNJ de ville (3 en Expert), pas le Wizard ni l'Archmage ; ils lancent un caillot de sang
+  toutes les 1,5 s ; après 40 s ils meurent et deviennent des Red Blood Cells. **[technique]** La poussière de sang des
+  possédés ne se voit qu'en solo (état non synchronisé).
+- **[choix]** Cellules (pas de sprite : bulle vanilla teintée) : Red Blood Cell 500 PV, tourne autour du joueur, caillot
+  toutes les 2 s ; White Blood Cell 400 PV, fonce comme un Cryocore (dégâts de l'infobox) ; Platelet 100 PV, soigne Pathogen
+  de 2 % de sa vie si elle l'atteint.
+- **[choix, à valider]** Taming (absent de la page) : rester à moins de 15 blocs de la Nurse (« vaccin »), 3 s en Full
+  Fandom, 20 s en Calamity++.
+- Death : téléportation une fois sur deux au changement de cachette.
+
 ### Blocs fabriqués (20/11, `tools/gen_items.py`)
 
 - **[technique]** Les blocs qu'une recette du wiki fabrique et dont le wiki montre le bloc posé sont générés comme les
