@@ -539,6 +539,23 @@ Vérifier que l'effet décrit dans `docs/TESTS_VALIDES.md` (section « Référen
 - [ ] **Chaotic Grapes** : un 8e emplacement de covering apparaît, pour toujours ; **Ashes of the Sunken Sea** (Hardmode,
       ennemis du Sunken Sea) : 2 min plus rapide et plus fort mais critique -50 % et -20 défense, puis 1 h de manque
 
+## 10. Lot du 30/11 (2) : armes
+
+- [ ] Lot du 30/11 (2) : Gel Wand, Pearl Gloves, Red Umbrella, Slime Gun EX, Tiny Planet, Mambel-Jambo, Midas' Handshake, Hailstorm, Electrical Discharge, Noxcalibur, Exo Dragonblade, Redtide Spear
+- [ ] **Armes de Goozma** avant puis après Supreme Calamitas (Boss Checklist / Cheat Sheet pour la marquer vaincue) : les
+      dégâts et la dernière ligne de l'infobulle changent. Gel Wand (parasite qui fonce et éclate en bulles ; après : plus
+      gros, libère 4-5 petits parasites), Pearl Gloves (gant planté ; après : paires de gants qui frappent, clic droit =
+      claquement qui étourdit), Red Umbrella (lance, gouttes de sang qui tombent ; après : clic droit = pluie de gouttes au
+      bout de la lance), Slime Gun EX (lent, boules qui explosent ; après : rapide, boules collées, clic droit = toutes
+      explosent), Tiny Planet (planète en orbite autour de l'ennemi touché, plus rapide à chaque coup)
+- [ ] **Mambel-Jambo** (pièces qui se détachent : lame, faucille, dague plantée, pioche dorée ; furtif : toutes),
+      **Midas' Handshake** (pièces de monnaie, très rapide, Midas), **Hailstorm** (maintenir : petite, moyenne après 3 s,
+      grosse après 7 s qui roule), **Electrical Discharge** (fléau, explosions de sang et Cosmic Freeze), **Noxcalibur**
+      (rochers qui roulent ; en l'air clic droit = plongée, explosion au sol toutes les 30 s avec un son quand elle revient),
+      **Exo Dragonblade** (3 coups : montant, descendant, estoc puis ruée enflammée qui explose sur un ennemi)
+- [ ] **Redtide Spear** (4 Sea Remains à l'enclume) : estoc ; en courant vers la cible, lance basse qui repousse plus fort ;
+      en relâchant, coup vers le haut qui projette l'ennemi, qui prend des dégâts en retombant
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (30/11) **Stamina Meter** : dans les deux modes comme la page (en Calamity++, pertes plus douces ?). Et parler aux

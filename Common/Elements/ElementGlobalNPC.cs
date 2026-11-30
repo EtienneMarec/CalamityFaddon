@@ -155,6 +155,19 @@ namespace CalamityFandom.Common.Elements
         public override void OnHitByProjectile(NPC npc, Projectile projectile, NPC.HitInfo hit, int damageDone) =>
             OnElementalHit(npc, ElementGlobalProjectile.Of(projectile), hit);
 
+        /// <summary>
+        /// Projette l'ennemi pour qu'il prenne des dégâts à l'atterrissage (Wind, Redtide Spear) : damage x1 à x2 selon la
+        /// vitesse de chute. Sans effet sur les boss et les ennemis sans gravité.
+        /// </summary>
+        public static void LaunchForLanding(NPC npc, int damage)
+        {
+            if (npc.boss || npc.noGravity || !npc.TryGetGlobalNPC<ElementGlobalNPC>(out var self))
+                return;
+            self.windDamage = Math.Max(self.windDamage, damage);
+            self.windAirTime = 0;
+            self.windFallSpeed = 0f;
+        }
+
         private void WindLanding(NPC npc)
         {
             windAirTime++;

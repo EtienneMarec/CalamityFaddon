@@ -140,7 +140,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Earthen Clicker
 - [x] Earthshooter — addon: Calamity: Tales of the Aquatic
 - [x] Ecological Collapse
-- [ ] Electrical Discharge
+- [x] Electrical Discharge
 - [x] Elemental Bow
 - [x] Elemental Claymore
 - [x] Elemental Excalibur
@@ -153,7 +153,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Evercoldance — addon: Calamity: Tales of the Aquatic
 - [ ] Exactory Dartshooter — addon: Calamity: Tales of the Aquatic
 - [x] Exif Fist
-- [ ] Exo Dragonblade
+- [x] Exo Dragonblade
 - [x] Exo Gladius
 - [x] Exodimus — addon: Calamity: Community Remix
 - [x] Exterminator — addon: Calamity: Tales of the Aquatic
@@ -180,7 +180,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Gauss Pistol
 - [x] Gearwork Shield — addon: Calamity: Community Remix
 - [x] Gel Sword
-- [ ] Gel Wand
+- [x] Gel Wand
 - [x] Ghoststreaker — addon: Calamity: Tales of the Aquatic
 - [x] Glacial Crusher
 - [x] Gloomy Trident — addon: Calamity: Community Remix
@@ -199,7 +199,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [ ] HPST "Malign" — pas de sprite; addon: Calamity: Tales of the Aquatic
 - [x] Hadopelagic Echo
 - [x] Hailberd
-- [ ] Hailstorm
+- [x] Hailstorm
 - [ ] Halberd of the Holidays — addon: Apotheosis and Friends
 - [x] Hand Hook
 - [x] Hand of God
@@ -242,7 +242,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Magnic Circularity — addon: Calamity: Tales of the Aquatic
 - [x] Magnum
 - [x] Majestic Gar
-- [ ] Mambel-Jambo
+- [x] Mambel-Jambo
 - [x] Mandible Bow
 - [x] Mandible Claws
 - [x] Mariana
@@ -254,7 +254,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Metal Ball
 - [x] Microcell Cut — addon: Calamity: Tales of the Aquatic
 - [x] Microhavoc — addon: Calamity: Tales of the Aquatic
-- [ ] Midas' Handshake
+- [x] Midas' Handshake
 - [x] Miracle Smacker — addon: Calamitous Journeys
 - [x] Molecular Manipulator
 - [x] Molten Piercer
@@ -268,7 +268,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Nightic Blaster — addon: Calamity: Tales of the Aquatic
 - [x] Noctic Weaver — addon: Calamity: Tales of the Aquatic
 - [x] Nocturnal Odyssey — addon: Calamity: Tales of the Aquatic
-- [ ] Noxcalibur
+- [x] Noxcalibur
 - [x] Nychthemeron
 - [x] Nystagmus — addon: Polyphemalus
 - [ ] OPFT "Sublimate" — pas de sprite
@@ -285,7 +285,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [ ] P.G.D.R.
 - [ ] Pandora's Chest — addon: Calamity: Community Remix
 - [x] Pastranion
-- [ ] Pearl Gloves
+- [x] Pearl Gloves
 - [x] Phantom Lance
 - [x] Phlegm
 - [x] Phoenix Blade
@@ -318,8 +318,8 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Ram's Revenge — addon: Calamity: Community Remix
 - [x] Razor Teeth
 - [x] Reactor Accelerator — addon: Calamity: Tales of the Aquatic
-- [ ] Red Umbrella
-- [ ] Redtide Spear
+- [x] Red Umbrella
+- [x] Redtide Spear
 - [x] Redtide Sword
 - [x] Reemergence
 - [x] Revolvin' Mc'Coy — addon: Calamity: Community Remix
@@ -352,7 +352,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [ ] Skullmasher
 - [x] Sky Clearer — addon: Calamity: Tales of the Aquatic
 - [x] Sky Stabber
-- [ ] Slime Gun EX
+- [x] Slime Gun EX
 - [x] Smoldering Seahorses
 - [ ] Snowgrave — addon: Apotheosis and Friends
 - [x] Soul Edge
@@ -408,7 +408,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] The Reaper
 - [x] The Watered Pew Pew — addon: Calamity: Tales of the Aquatic
 - [x] Thunder Bolt — addon: Cataclysm
-- [ ] Tiny Planet
+- [x] Tiny Planet
 - [x] Titan Tides — addon: Catalyst
 - [x] Titanslayer
 - [x] Tomatus

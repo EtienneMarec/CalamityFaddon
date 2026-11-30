@@ -2817,6 +2817,42 @@ page). Cookie Bunny : pertes divisées par deux (sauf Stylist / Zoologist, qui v
   manque. **[technique]** Le flou d'écran n'est pas fait.
 - Pas fait : Demon Trophy (les « Future bosses » n'existent pas), Coco's Feather (pas de page).
 
+### Lot du 30/11 (2) : armes (`Content/Items/Weapons/Lot1130/`, Redtide Spear dans `Content/Legacy/`)
+
+Valeurs des infobox ; les deux modes. Sources absentes (TODO avec elles) : Goozma, le Snowman, Pandora, le Wulfrum
+Megamechwyrm, Umbrus, XB-10 Nortazzo. Pages `{{historical content}}` laissées de côté (règle du 29/10) : Aeries, Ancient
+Crusher, Conclave Crossfire, Crimsaber, Demonic Pitchfork, Heart Rapier, Skullmasher.
+
+- **Armes de Goozma** (Gel Wand, Pearl Gloves, Red Umbrella, Slime Gun EX) : dégâts et comportement « Post-SCal » dès
+  que Supreme Calamitas est vaincue (infobulle propre à l'étape : clés `PreSCal` / `PostSCal`). Tiny Planet : ne change pas.
+  - **[choix]** Gel Wand : « quadrupled in size » = 2 fois plus large (4 fois la surface) ; petits parasites libérés à la
+    moitié des dégâts ; textures vanilla (Volatile Gelatin, bulle) faute de sprite.
+  - **[choix]** Pearl Gloves : les paires frappent toutes les 14 images pendant 6 s ; l'étourdissement arrête l'IA de
+    l'ennemi (5 s, 2 s pour un boss) ; le claquement ne coûte pas de mana.
+  - **[choix]** Red Umbrella : « maximum range » = début du retour de la lance ; gouttes faites de poussière de sang (pas de
+    sprite) qui tombent de 14 à 20 blocs au-dessus de l'ennemi ; ouverture : cône de 50°.
+  - **[choix]** Slime Gun EX : boule collée = 20 % des dégâts toutes les 20 images pendant 10 s ; explosion de 80 px de
+    rayon ; texture de la Unstable Ebonian Glob de Calamity.
+  - **[choix]** Tiny Planet : orbite de 20 s ; petites planètes (frappe furtive) à 0,6 de taille, orbite en sens inverse.
+- **[choix]** Mambel-Jambo : file 20 images avant de chercher (600 px) ; pièces dessinées avec les objets vanilla (Iron
+  Broadsword, Sickle, Cobalt Sword pour la « Cobalt Dagger », Gold Pickaxe) ; frappe furtive : les 4 pièces (la page dit
+  « all 5 pieces » mais n'en décrit que 4). **[technique]** « Bleeding » : le debuff vanilla, qui ne fait que saigner
+  visuellement un ennemi.
+- Midas' Handshake : dégâts de la pièce x3, critique 78 %, 3 images, imprécision ±9°, 95 % de chances de ne pas consommer
+  la pièce, Midas 10 s, pas de modificateur. Rareté de l'infobox (15).
+- **[choix]** Hailstorm : petite boule (20, arc léger), moyenne (15, plus lourde), grosse (10, roule au sol à 7 px par image
+  au moins, 10 ennemis, 6 s au plus) ; Frostburn 2 s (non écrit, logique de la neige : **[choix]**).
+- **[choix]** Electrical Discharge : boule qui revient après 30 images (720 px) ou 4 ennemis ; explosion de sang de 100 px ;
+  chaîne du Harpoon ; Cosmic Freeze de Calamity (5 s).
+- **[choix]** Noxcalibur : rocher (gravité 0,35, rebond 50 %) ; plongée à 18 px par image ; rebond -16 avec l'explosion
+  (300 px, 100 000 x bonus de dégâts de mêlée), -11 sans ; un ennemi fait rebondir sans exploser.
+- **[choix]** Exo Dragonblade : entailles de 160° puis 220° (plus grande), estoc qui allonge la lame ; 24 images par coup ;
+  combo remis à zéro après 1,5 s ; ruée de 14 images à 22 px ; explosion de 200 px.
+- **Redtide Spear** (portée de 2.0.1.005, procédure du CLAUDE.md) : valeurs du wiki (33 dégâts, 40 argent) ; **[choix]**
+  recette de 2.0.1.005 (4 Sea Remains à l'enclume), le registre du wiki n'en ayant pas ; **[technique]** la chute qui
+  blesse (« up to 50 bonus damage ») passe par les dégâts d'atterrissage de l'élément Wind (25, x1 à x2 selon la chute)
+  : l'outil de Calamity (`FallingNPC`) n'existe plus. Sprite de l'objet : celui du wiki.
+
 ### Blocs fabriqués (20/11, `tools/gen_items.py`)
 
 - **[technique]** Les blocs qu'une recette du wiki fabrique et dont le wiki montre le bloc posé sont générés comme les

@@ -5191,6 +5191,107 @@ Items: {
 		DisplayName: Ashes of the Sunken Sea
 		Tooltip: These fine crystals feel very powerful
 	}
+
+	GelWand: {
+		DisplayName: Gel Wand
+		Tooltip: Does not consume minion slots
+		PreSCal:
+			'''
+			Summons young gel parasites which explode into bubbles
+			The amount of gel surrounding the small parasites is stunting their growth
+			'''
+		PostSCal: Summons a mature gel parasite that unleashes its children upon death
+	}
+	PearlGloves: {
+		DisplayName: Pearl Gloves
+		PreSCal:
+			'''
+			Fires spectral gloves that stick to enemies
+			The gauntlets appear to be stuck together
+			'''
+		PostSCal:
+			'''
+			Fires pairs of gloves that punch at enemies
+			Right clicking causes all glove pairs to clap together, unleashing sound waves which stun enemies
+			'''
+	}
+	RedUmbrella: {
+		DisplayName: Red Umbrella
+		Tooltip: Summons blood gloplets downwards on enemy hits
+		PreSCal: The gel inside prevents it from opening
+		PostSCal: Right click at the weapon's maximum range to open the umbrella and release a storm of gloplets
+	}
+	SlimeGunEX: {
+		DisplayName: Slime Gun EX
+		PreSCal:
+			'''
+			Slowly fires balls of ebonian goop that explode upon enemy contact
+			It appears the barrel is clogged up
+			'''
+		PostSCal:
+			'''
+			Rapidly fires balls of ebonian goop that stick to enemies
+			Right clicking causes all stuck globs to explode, dealing more damage depending on amount of stuck globs
+			'''
+	}
+	TinyPlanet: {
+		DisplayName: Tiny Planet
+		Tooltip:
+			'''
+			Orbits struck enemies
+			Hitting enemies already orbited by a planet causes the planet to speed up
+			Stealth strikes cause two smaller planets to orbit enemies as well
+			The weapon is already at its full potential
+			'''
+	}
+	MambelJambo: {
+		DisplayName: Mambel-Jambo
+		Tooltip:
+			'''
+			How could you even miss your mark with this thing?
+			Stealth strikes breaks off all 5 pieces held together.
+			'''
+	}
+	MidasHandshake: {
+		DisplayName: Midas' Handshake
+		Tooltip: Make it rain
+	}
+	Hailstorm: {
+		DisplayName: Hailstorm
+		Tooltip: Hold down the fire button to fire a larger snowball.
+	}
+	ElectricalDischarge: {
+		DisplayName: Electrical Discharge
+		Tooltip:
+			'''
+			Striking an enemy with the flail causes glacial explosions and grants the player the cosmic freeze buff
+			This buff gives the player increased life regen while standing still and freezes enemies near the player
+			'''
+	}
+	Noxcalibur: {
+		DisplayName: Noxcalibur
+		Tooltip: Turns out the most practical use for antimatter is hitting stuff with it.
+	}
+	ExoDragonblade: {
+		DisplayName: Exo Dragonblade
+		Tooltip:
+			'''
+			Performs a 3-swing combo that ends by thrusting the blade forward
+			You dash torwards the blade after thrusting
+			A masterful blade created to slay the draconic phoenix
+			'''
+	}
+	RedtideSpear: {
+		DisplayName: Redtide Spear
+		Tooltip:
+			'''
+			Poisons enemies on hit
+			Aiming the spear in front of you while running holds it down with increased knockback
+			Releasing the attack button after the charge makes an upwards slash, sending enemies flying into the air
+			[c/5C95A1:The people of the sea were adept hunters, but they abhorred unnecessary violence.]
+			[c/5C95A1:Unfortunately, neighboring nations were brutish, so they fashioned their tools for war.]
+			'''
+	}
 }
 
 Projectiles: {
@@ -5927,6 +6028,70 @@ Projectiles: {
 	}
 	StatisExplosion: {
 		DisplayName: Explosion
+	}
+
+	GelParasite: {
+		DisplayName: Gel Parasite
+	}
+	GelBubble: {
+		DisplayName: Gel Bubble
+	}
+	PearlGlove: {
+		DisplayName: Pearl Glove
+	}
+	PearlClap: {
+		DisplayName: Clap
+	}
+	RedUmbrellaSpear: {
+		DisplayName: Red Umbrella
+	}
+	BloodGloplet: {
+		DisplayName: Blood Gloplet
+	}
+	EbonianGoop: {
+		DisplayName: Ebonian Goop
+	}
+	TinyPlanetProj: {
+		DisplayName: Tiny Planet
+	}
+	MambelJamboProj: {
+		DisplayName: Mambel-Jambo
+	}
+	MambelPiece: {
+		DisplayName: Mambel-Jambo Piece
+	}
+	HailstormHoldout: {
+		DisplayName: Hailstorm
+	}
+	SmallSnowball: {
+		DisplayName: Small Snowball
+	}
+	MediumSnowball: {
+		DisplayName: Medium Snowball
+	}
+	BigSnowball: {
+		DisplayName: Big Snowball
+	}
+	ElectricalDischargeBall: {
+		DisplayName: Electrical Discharge
+	}
+	DischargeBloodBurst: {
+		DisplayName: Blood Explosion
+	}
+	NoxBoulder: {
+		DisplayName: Nox Boulder
+	}
+	NoxExplosion: {
+		DisplayName: Entropic Explosion
+	}
+	ExoDragonbladeSwing: {
+		DisplayName: Exo Dragonblade
+	}
+	DragonbladeExplosion: {
+		DisplayName: Explosion
+	}
+	RedtideSpearProjectile: {
+		DisplayName: Redtide Spear
 	}
 }
 

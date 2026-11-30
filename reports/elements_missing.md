@@ -68,7 +68,7 @@ _Généré par l'auto-test._ Contenu pas encore créé, ou nom différent.
 - Yharim Worm
 - Youkai Miko
 
-## Objets (62)
+## Objets (54)
 
 - AAMG "Disperse"
 - Abysscent Pistol
@@ -89,24 +89,17 @@ _Généré par l'auto-test._ Contenu pas encore créé, ou nom différent.
 - Divine Hunters Staff
 - Drained Catarachedrae
 - Edgeterrence
-- Electrical Discharge
 - Exactory Dartshooter
-- Exo Dragonblade
-- Gel Wand
 - Genisis
 - Gift of the Red
 - God's Paranoia
-- Hailstorm
 - Halberd of the Holidays
 - Helios Partisan
 - HPST "Malign"
 - Incandescent Nox
 - Lacescent Pistol
 - Li'l Mine
-- Mambel-Jambo
-- Midas' Handshake
 - Neutron Star
-- Noxcalibur
 - Onyx Overlord's Gunsaw
 - OPFT "Sublimate"
 - P.G.D.R.
@@ -117,7 +110,6 @@ _Généré par l'auto-test._ Contenu pas encore créé, ou nom différent.
 - Quadlens Staff
 - Quantum Flahium Militia Device
 - Rampart of Deicide
-- Redtide Spear
 - Regeterrence
 - Rusty Flamethrower
 - Sanguined Catarachedrae
