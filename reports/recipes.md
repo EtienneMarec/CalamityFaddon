@@ -2,11 +2,11 @@
 
 _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.json`._
 
-- 1832 objets dont les recettes ont changé : 1054 recettes modifiées, 894 créées
+- 1838 objets dont les recettes ont changé : 1055 recettes modifiées, 899 créées
 - 29 recettes du jeu absentes du wiki conservées (ex. recettes inverses mur → bloc) ; désactivées en Full Fandom
 - 357 recettes du wiki déjà identiques au jeu
-- 66 transmutations Shimmer ajoutées
-- 32 noms introuvables (contenu à créer ou nom à corriger), qui bloquent 34 recettes
+- 67 transmutations Shimmer ajoutées
+- 31 noms introuvables (contenu à créer ou nom à corriger), qui bloquent 33 recettes
 
 ## Recettes changées
 
@@ -321,6 +321,7 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Calamitas Clone | 1 Calamitas Trophy @ Bookcases → 1 | 1 Calamitas Trophy, 10 Conquest Fragment @ Bookcases → 1 |
 | Calamitas' Brew | (nouvelle) | 3 Ashes of Calamity, 3 Bottled Water, 1 Brimstone Fish @ ImbuingStation → 3 |
 | Calamitas' Brew | (nouvelle) | 20 Blood Orb, 1 Bottled Water, 1 Ashes of Calamity @ ImbuingStation → 1 |
+| Calamitous Soul Artifact | (nouvelle) | 1 Godly Soul Artifact, 1 Dimensional Soul Artifact, 1 Phantomic Soul Artifact, 1 Eldritch Soul Artifact, 1 Ravenous Soul Artifact, 60 Bloodplate, 5 Ashes of Annihilation, 25 Exodium Cluster @ DemonAltar → 1 |
 | Calamitous Vortex | (nouvelle) | 1 Subsuming Vortex, 1 Ashes of Annihilation @ AquaticHypercomputerERM → 1 |
 | Calcium Potion | 1 Bottled Water, 5 Blood Orb @ AlchemyTable → 1 | 1 Bottled Water, 1 Unholy Core @ AlchemyTable → 1 |
 | Calcium Potion | 1 Bottled Water, 1 Ancient Bone Dust @ Bottles → 1 | 1 Bottled Water, 1 Bone @ Bottles → 1 |
@@ -331,6 +332,7 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Caribbean Rum | (nouvelle) | 5 Vodka, 20 Blood Orb, 1 Living Shard @ AlchemyTable → 5 |
 | Caribbean Rum | 20 Bottle, 1 Ice Feather @ Kegs → 20 | 5 Vodka, 20 Bamboo, 1 Living Shard @ Kegs → 5 |
 | Carnage Ray | (nouvelle) | 1 Crimson Rod, 1 Wand of Sparking, 1 Amber Staff, 1 Magic Missile, 15 Blood Sample, 10 Purified Gel @ DemonAltar → 1 |
+| Catarachedrae | (nouvelle) | 1 Drained Catarachedrae, 150 Blood Orb @ DemonAltar → 1 |
 | Catarachedrae Boots | (nouvelle) | 20 Silk, 20 Blood Orb @ AquaticHypercomputer → 1 |
 | Catarachedrae Dress | (nouvelle) | 20 Silk, 20 Blood Orb @ AquaticHypercomputer → 1 |
 | Catarachedrae Headset | (nouvelle) | 20 Silk, 20 Blood Orb @ AquaticHypercomputer → 1 |
@@ -949,6 +951,7 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Lucrecia | 5 Life Alloy, 10 Fallen Star, 5 Soul of Light, 5 Soul of Night @ MythrilAnvil → 1 | 1 Core of Calamity, 5 Life Alloy, 5 Soul of Light, 5 Soul of Night @ MythrilAnvil → 1 |
 | Lumenous Amulet | 1 Abyssal Amulet, 5 Abyss Bar, 20 Abyss Gravel, 20 Pyre Mantle, 20 Voidstone, 20 Depth Cells, 15 Lumenyl @ MythrilAnvil → 1 | 1 Abyssal Amulet, 15 Lumenyl, 5 Crocodile Scale, 10 Sea Prism @ MythrilAnvil → 1 |
 | Luminous Striker | 1 Spear of Destiny, 1 Armored Shell, 1 Twisting Nether, 1 Dark Plasma @ MythrilAnvil → 1 | 1 Spear of Paleolith, 1 Scourge of the Seas, 1 Turbulance, 10 Meld Bar, 10 Stardust Fragment @ LunarCraftingStation → 1 |
+| Lunar Arcanoid Base | (nouvelle) | 1 Astral Arcanoid Base, 1 Catarachedrae, 10 Luminite Bar @ AquaticHypercomputerCapsules → 1 |
 | Lunar Flah | (nouvelle) | 1 Meld Flah, 2 Luminite, 1 Elemental Bar, 1 Life Alloy, 1 Side Gar @ LunarCraftingStation → 2 |
 | Lunarian Bow | 1 Demon Bow, 1 The Bee's Knees, 1 Molten Fury, 10 Purified Gel @ DemonAltar → 1 | 1 Demon Bow / Tendon Bow, 1 Molten Fury, 1 The Bee's Knees, 1 Wulfrum Bow @ DemonAltar → 1 |
 | Lunarspectre Tracers | (nouvelle) | 1 Amphibian Boots, 1 Shatterspectre Tracers, 5 Meld Bar, 5 Elemental Bar @ AquaticHypercomputerCapsules → 1 |
@@ -1154,6 +1157,7 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Phantasmal Ruin | 15 Spectre Bar, 35 Bone @ MythrilAnvil → 1 | 1 Luminous Striker, 4 Haunted Bar, 500 Phantom Lance @ LunarCraftingStation → 1 |
 | Phantasmal Rune | (nouvelle) | 1 Ghast Relic, 10 Ectoplasm, 10 Stardust Fragment @ AquaticHypercomputerCapsules → 1 |
 | Phantom Lance | (nouvelle) | 2 Spectre Bar, 1 Abyss Bar, 2 Ashes of Calamity @ MythrilAnvil → 100 |
+| Phantomic Soul Artifact | 1 Hallowed Rune, 5 Ruinous Soul, 25 Onyxplate, 20 Exodium Cluster @ MythrilAnvil → 1 | 10 Soul Flux, 25 Aeroplate, 5 Ruinous Soul, 25 Exodium Cluster @ DemonAltar → 1 |
 | Pharaoh's Mask | (nouvelle) | 3 Ancient Cloth, 5 Gold Bar @ Loom → 1 |
 | Pharaoh's Robe | (nouvelle) | 4 Ancient Cloth, 12 Gold Coin @ Loom → 1 |
 | Phase Dye | (nouvelle) | 2 Bottled Water, 1 Vial of Venom @ DyeVat → 2 |
@@ -1261,6 +1265,7 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Quagmire | 10 Perennial Bar @ MythrilAnvil → 1 | 6 Perennial Bar, 6 Chlorophyte Bar, 1 Yelets @ MythrilAnvil → 1 |
 | Quantum Flahium Ejection Device | (nouvelle) | 4 Flahium Bar, 150 Throwing Brick, 1 Blast Barrel, 1 Utensil Poker, 1 Refraction Rotor, 1 Sacrifice, 1 Nanotech, 1 Eclipse Mirror, 1 Blunder Booster, 1 Dragon Scales, 1 Ethereal Extorter, 1 Vampiric Talisman, 1 Spy Emblem, 10 Meld Bar, 3 Alloy Bar, 5 Exodium Cluster @ DraedonsForge → 1 |
 | Quantum Flahium Shock Device | (nouvelle) | 4 Flahium Bar, 1 Copper Broadsword, 1 Breaker Blade, 1 Terrarian, 1 Spine of Thanatos, 1 Violence, 1 Elemental Gauntlet, 1 Badge of Bravery, 1 Warbanner of the Sun, 1 Yoyo Bag, 1 Bloody Worm Scarf, 1 Fungal Symbiote, 1 Warrior Emblem, 18 Solar Fragment, 3 Alloy Bar, 5 Exodium Cluster @ DraedonsForge → 1 |
+| Quantum Flahium Transcendental Device | (nouvelle) | 4 Flahium Bar, 1 Amethyst Staff, 1 Laser Rifle, 1 Last Prism, 1 Neuraze, 1 Rancor, 1 Ethereal Talisman, 1 Chaos Stone, 1 Permafrost's Concoction, 1 Sorcerer Emblem, 18 Nebula Fragment, 3 Alloy Bar, 5 Exodium Cluster @ DraedonsForge → 1 |
 | Queen Bee | 1 Queen Bee Trophy @ Bookcases → 1 | 1 Queen Bee Trophy, 10 Conquest Fragment @ Bookcases → 1 |
 | Quintessence Cannon | (nouvelle) | 1 Charged Blaster Cannon, 1 Cruel Jewel, 1 Sparkling Empress, 1 Yharim's Crystal, 1 Miracle Matter @ DraedonsForge → 1 |
 | Quintuple Compressed Stone Block | (nouvelle) | 9 Quadruple Compressed Stone Block @ Anvils → 1 |
@@ -1455,6 +1460,7 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Slime Staff | 6 Any Wood, 40 Gel @ Anvils → 1 | 6 Any Wood, 40 Gel, 10 Pink Gel @ Anvils → 1 |
 | Slimelgamation | (nouvelle) | 1 The Amalgam, 1 Assortegelatin, 5 Yharon Soul Fragment, 4 Yharim Bar @ CosmicAnvil → 1 |
 | Slimelgamation | (nouvelle) | 1 The Amalgam, 1 Assortegelatin, 5 Quark-Gluon Sludge, 4 Yharim Bar @ CosmicAnvil → 1 |
+| Slimy Wisdom Tooth | (nouvelle) | 1 Gem of Exodygen, 1 Rotten Dogtooth, 3 Omnicidal Sludge Bar, 3 Shadowspec Bar @ DraedonsForge → 1 |
 | Sludge Splotch | 50 Blighted Gel, 8 Shadow Scale or Tissue Sample @ main → 1 | 15 Blighted Gel, 1 Any Evil Flesh @ main → 100 |
 | Smoldering Seahorses | (nouvelle) | 7 Seahorse, 2 Fireblossom Seeds, 13 Disgusting Meat, 1 Book @ Anvils → 1 |
 | Smooth Abyss Gravel | 2 Smooth Abyss Gravel Platform @ main → 1 | 2 Smooth Abyss Gravel Platform @ VoidCondenser → 1 |
@@ -1973,7 +1979,6 @@ Acid Dye, Adamantite Forge, Aglet, Ammo Reservation Potion (ancienne gardée), A
 - objet : Alien Biomass — 1
 - objet : Aquatic Biomass — 1
 - objet : Auric Sludge Remnant — 1
-- objet : Catarachedrae — 1
 - objet : Clotted Gel — 1
 - objet : Decayed Flahium — 1
 - objet : Deck of Souls — 1

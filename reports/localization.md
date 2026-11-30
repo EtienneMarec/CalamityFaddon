@@ -2,7 +2,7 @@
 
 _Généré par `tools/gen_localization.py`._
 
-354 textes modifiés, dont 238 noms.
+355 textes modifiés, dont 239 noms.
 
 Noms officiels conservés car ils ont encore leur page sur le wiki : Uelibloom Brick Wall, Hide of Astrum Deus, Uelibloom Brick, Realm Ravager, going rogue, goes rogue, gone rogue, went rogue, go rogue.
 
@@ -150,6 +150,7 @@ Noms officiels conservés car ils ont encore leur page sur le wiki : Uelibloom B
 | `Items.Weapons.DraedonsArsenal.AqueousHunterDrone.DisplayName` | P-PMA: Aqueous Hunter Drone | Star Swallower Containment Unit |
 | `Items.Weapons.DraedonsArsenal.ShortCircuit.DisplayName` | P-TSL: Short Circuit | Taser |
 | `Items.Materials.PearlShard.DisplayName` | Pearl Shard | Conquest Fragment |
+| `Items.Accessories.PhantomicArtifact.DisplayName` | Phantomic Artifact | Phantomic Soul Artifact |
 | `Items.Weapons.Magic.Photosynthesis.DisplayName` | Photosynthesis | Terra Ray |
 | `Items.DraedonItems.DraedonsLogJungle.DisplayName` | Plague Nanomachine Log | Draedon's Log - The Jungle and Plague |
 | `Items.Lore.LorePlaguebringerGoliath.DisplayName` | Plaguebringer Goliath | The Plaguebringer Goliath |

@@ -5292,6 +5292,121 @@ Items: {
 			[c/5C95A1:Unfortunately, neighboring nations were brutish, so they fashioned their tools for war.]
 			'''
 	}
+
+	SlimyWisdomTooth: {
+		DisplayName: Slimy Wisdom Tooth
+		Tooltip:
+			'''
+			25% increased Spy damage and +50 armor penetration
+			Stealth Strikes causes 4 life-stealing wisdom teeth to be thrown
+			Wait, can slimes even have wisdom tooth in the first place..?
+			'''
+	}
+	YharimsCurse: {
+		DisplayName: Yharim's Curse
+		Tooltip:
+			'''
+			This unholy abomination feels like it's deteriorating
+			90% more damage taken
+			20% more damage dealt
+			Why would anyone use this
+			'''
+	}
+	CalamitousSoulArtifact: {
+		DisplayName: Calamitous Soul Artifact
+		Tooltip:
+			'''
+			Pain
+			Removes all negative effects from other coverings
+			Killed enemies summon stationary Brimstone Hearts that explode after 10 seconds
+			The hearts can also block projectiles and can be collected for health
+			Grants a minion slot for every minion summoned that takes up multiple slots
+			Boosts melee speed by 20%, ranged velocity by 35%, Spy damage by 45%, max minions by 8, and reduces mana cost by 75%
+			Increases damage based on proximity to enemy
+			'''
+	}
+	Catarachedrae: {
+		DisplayName: Catarachedrae
+		Tooltip:
+			'''
+			5% increased damage reduction
+			Creates a sanguine aura that decreases the enemy's defense
+			Click an enemy to lightly damage it, causing it to leak blood
+			Clicking on enemy more will cause it to leak more blood
+			Grants additional defense depending on how much blood the enemy leaks
+			Corrupts a mysterious sparkling liguid found under the ocean
+			'Pure evil'
+			'''
+	}
+	DrainedCatarachedrae: {
+		DisplayName: Drained Catarachedrae
+		Tooltip:
+			'''
+			Creates a sanguine aura
+			Click while an enemy is inside the aura to deal damage to it and slow it down
+			Enhacing it with too much blood would likely create terryfying results...
+			'The empty vessel, ready to be used'
+			'''
+	}
+	SanguinedCatarachedrae: {
+		DisplayName: Sanguined Catarachedrae
+		Tooltip:
+			'''
+			Striking an enemy makes it bleed
+			Additional attacks makes the bleed stronger
+			After hitting an enemy 6 times, creates a powerful bloody explosion
+			The explosion slows enemies down and blinds them
+			'The true evil that nature couldn't make'
+			'''
+	}
+	EternalPillow: {
+		DisplayName: Eternal Pillow
+		Tooltip:
+			'''
+			One of the ancient relics
+			Summons a necron elemental to fight for you
+			'''
+	}
+	NamelessRat: {
+		DisplayName: Nameless Rat
+		Tooltip:
+			'''
+			One of the ancient relics
+			Summons a phase elemental to fight for you
+			'''
+	}
+	SilverHeart: {
+		DisplayName: Silver Heart
+		Tooltip:
+			'''
+			One of the ancient relics
+			Summons an agony elemental to aid you
+			'''
+	}
+	QuantumFlahiumTranscendentalDevice: {
+		DisplayName: Quantum Flahium Transcendental Device
+		Tooltip:
+			'''
+			40% increased magic damage, 15% increased magic critical strike chance, and 35% decreased mana usage
+			+250 max mana
+			Increases pickup range for mana stars
+			Increases mana regen as life decreases
+			You automatically use mana potions when needed if visibility is on
+			Mana Sickness from drinking mana potions is replaced by Mana Burn
+			'''
+	}
+	ThrowersGauntlet: {
+		DisplayName: Thrower's Gauntlet
+		Tooltip:
+			'''
+			Melee attacks and projectiles inflict a variety of debuffs
+			30% increased melee speed, damage, and 25% increased melee critical strike chance
+			100% increased true melee damage
+			Temporary immunity to lava
+			Increased melee knockback
+			Triples Yoyos, spawns 5 Counterweights, and quadruples yoyo range
+			'''
+	}
 }
 
 Projectiles: {
@@ -6093,6 +6208,31 @@ Projectiles: {
 	RedtideSpearProjectile: {
 		DisplayName: Redtide Spear
 	}
+
+	WisdomToothProj: {
+		DisplayName: Wisdom Tooth
+	}
+	BrimstoneHeart: {
+		DisplayName: Brimstone Heart
+	}
+	BrimstoneHeartBlast: {
+		DisplayName: Brimstone Explosion
+	}
+	SanguineExplosion: {
+		DisplayName: Sanguine Explosion
+	}
+	XunBakyr: {
+		DisplayName: Xun'Bakyr
+	}
+	PhaerakhOrb: {
+		DisplayName: Phaerakh Orb
+	}
+	Ash: {
+		DisplayName: Ash
+	}
+	Eleanor: {
+		DisplayName: Eleanor
+	}
 }
 
 Stamina.Gauge: "Stamina: {0}/{1}"
@@ -6697,6 +6837,15 @@ Buffs: {
 		DisplayName: Panic Attack
 		Description: The feather falls...
 	}
+
+	InfectiousBreaks: {
+		DisplayName: Infectious Breaks
+		Description: You are very prone to diseases now...
+	}
+	ExoAnnihilate: {
+		DisplayName: Exo Annihilate
+		Description: Your existence is quickly fading
+	}
 }
 
 Modes: {
@@ -7014,6 +7163,7 @@ Conditions: {
 	HasMagnum: When you carry a Magnum or a Lightning Hawk
 	HasBazooka: When you have a Bazooka
 	BeforeWallOfFlesh: Before the Wall of Flesh is defeated
+	Catarachedrae: During a Blood Moon in Revengeance, after The Hive Mind or The Perforators
 }
 
 InsacredTexts: {

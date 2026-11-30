@@ -647,14 +647,14 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Burden Breaker
 - [ ] Butcher's Glove — addon: Calamity: Tales of the Aquatic
 - [x] Calamitous Orbit — addon: Calamity: Tales of the Aquatic
-- [ ] Calamitous Soul Artifact — addon: Calamity: Community Remix
-- [ ] Catarachedrae — addon: Calamity: Tales of the Aquatic
+- [x] Calamitous Soul Artifact — addon: Calamity: Community Remix
+- [x] Catarachedrae — addon: Calamity: Tales of the Aquatic
 - [x] Cobalt Night Circuit — addon: Calamity: Tales of the Aquatic
 - [x] Cosmic Stone
 - [ ] Deteriorating Lens — pas de sprite
 - [ ] Determination Breaker
 - [x] Disorderful Soul Artifact
-- [ ] Drained Catarachedrae — addon: Calamity: Tales of the Aquatic
+- [x] Drained Catarachedrae — addon: Calamity: Tales of the Aquatic
 - [x] Dread Bone — addon: Calamity: Tales of the Aquatic
 - [x] Dreamy Belt — addon: Calamity: Community Remix
 - [x] Drew's Fins
@@ -663,7 +663,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Elementary Orbit — addon: Calamity: Tales of the Aquatic
 - [ ] Enchanted Tumor — addon: Deimos, the Starborn Princess
 - [x] Essence of Merge — addon: Calamity: Tales of the Aquatic
-- [ ] Eternal Pillow — addon: Calamity: Community Remix
+- [x] Eternal Pillow — addon: Calamity: Community Remix
 - [x] Exo Gel
 - [x] Exotic Beacon
 - [x] Fancy Flesh Skull — addon: Calamity: Tales of the Aquatic
@@ -689,7 +689,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Mirage Jelly (item)
 - [x] Mobilite Core — addon: Calamity: Tales of the Aquatic
 - [ ] Music Boxes — pas de sprite
-- [ ] Nameless Rat — addon: Calamity: Community Remix
+- [x] Nameless Rat — addon: Calamity: Community Remix
 - [x] Night Cloak — addon: Calamity: Tales of the Aquatic
 - [x] Nightform — addon: Calamity: Tales of the Aquatic
 - [x] Nucleate Gello
@@ -704,7 +704,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Quantum Flahium Ejection Device
 - [ ] Quantum Flahium Militia Device
 - [x] Quantum Flahium Shock Device
-- [ ] Quantum Flahium Transcendental Device
+- [x] Quantum Flahium Transcendental Device
 - [x] Quiver of Madness — addon: Calamity: Community Remix
 - [ ] Rampart of Deicide — addon: Calamity: Tales of the Aquatic
 - [x] Ravenous Soul Artifact
@@ -712,16 +712,16 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Red Wings
 - [ ] Regeterrence — addon: Calamity: Tales of the Aquatic
 - [x] Rusty Medallion
-- [ ] Sanguined Catarachedrae — addon: Calamity: Tales of the Aquatic
+- [x] Sanguined Catarachedrae — addon: Calamity: Tales of the Aquatic
 - [x] Sea Shell
 - [x] Seascapist Mobilite Fragment — addon: Calamity: Tales of the Aquatic
 - [x] Shadowspectre Tracers — addon: Calamity: Tales of the Aquatic
 - [x] Shattered Module — addon: Calamity: Tales of the Aquatic
 - [x] Shatterspectre Tracers — addon: Calamity: Tales of the Aquatic
 - [x] Silva Module — addon: Calamity: Tales of the Aquatic
-- [ ] Silver Heart
+- [x] Silver Heart
 - [x] Slimelgamation — addon: Calamity: Community Remix
-- [ ] Slimy Wisdom Tooth — addon: Calamity: Community Remix
+- [x] Slimy Wisdom Tooth — addon: Calamity: Community Remix
 - [x] Socratic Sapphire — addon: Calamity: Community Remix
 - [x] Soul of Carcinogen
 - [x] Soul of Hydrogen
@@ -739,7 +739,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] The Godfather — addon: Calamity: Community Remix
 - [x] The Progression — addon: Calamity: Tales of the Aquatic
 - [ ] The Verboten One — addon: Calamity: Community Remix
-- [ ] Thrower's Gauntlet — addon: Calamity: Community Remix
+- [x] Thrower's Gauntlet — addon: Calamity: Community Remix
 - [x] Treasured Family Pendant — addon: Calamity: Community Remix
 - [x] Tree-Crown Wings
 - [x] Universal Stone — addon: Calamity: Community Remix
@@ -749,7 +749,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Worm Meal
 - [ ] Wrath of the Machines
 - [x] Yggdrasil Core — addon: Calamity: Tales of the Aquatic
-- [ ] Yharim's Curse — addon: Calamity: Community Remix
+- [x] Yharim's Curse — addon: Calamity: Community Remix
 - [x] Zenith Arcanum — addon: Calamity: Community Remix
 
 ## Block (113)

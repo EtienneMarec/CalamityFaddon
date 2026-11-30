@@ -68,7 +68,7 @@ _Généré par l'auto-test._ Contenu pas encore créé, ou nom différent.
 - Yharim Worm
 - Youkai Miko
 
-## Objets (54)
+## Objets (51)
 
 - AAMG "Disperse"
 - Abysscent Pistol
@@ -80,14 +80,12 @@ _Généré par l'auto-test._ Contenu pas encore créé, ou nom différent.
 - Bloodinator 1
 - Bundle o' Bones
 - Butcher's Glove
-- Catarachedrae
 - Chilled Soda Blade
 - Corrupt Hypno Flute
 - Deadflower
 - Deck of Souls
 - Deicide
 - Divine Hunters Staff
-- Drained Catarachedrae
 - Edgeterrence
 - Exactory Dartshooter
 - Genisis
@@ -112,7 +110,6 @@ _Généré par l'auto-test._ Contenu pas encore créé, ou nom différent.
 - Rampart of Deicide
 - Regeterrence
 - Rusty Flamethrower
-- Sanguined Catarachedrae
 - Severed Eye.exe
 - Shattered Pistol
 - Snowgrave

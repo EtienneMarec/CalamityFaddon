@@ -2853,6 +2853,39 @@ Crusher, Conclave Crossfire, Crimsaber, Demonic Pitchfork, Heart Rapier, Skullma
   blesse (« up to 50 bonus damage ») passe par les dégâts d'atterrissage de l'élément Wind (25, x1 à x2 selon la chute)
   : l'outil de Calamity (`FallingNPC`) n'existe plus. Sprite de l'objet : celui du wiki.
 
+### Lot du 30/11 (3) : coverings (`Content/Items/Accessories/Lot1130/`)
+
+Pages d'addons traitées comme les autres ; les deux modes ; valeurs des infobox.
+
+- **[choix]** Slimy Wisdom Tooth : dents chercheuses (500 px) en éventail de 30° ; Infectious Breaks = pertes de vie x2
+  et +15 % de dégâts subis (icône vanilla de Rabies, pas d'image sur le wiki) ; Exo Annihilate (« Your existence is
+  quickly fading », sans chiffre) = -100 PV/s.
+- Yharim's Curse : dégâts subis x1,9, dégâts infligés x1,2.
+- **[technique]** La Phantomic Artifact de Calamity s'appelle **Phantomic Soul Artifact** (page du wiki, sans redirection
+  détectée ; `tools/glossary.json` → `renames`, les deux modes) : sa recette du wiki manquait à la Calamitous Soul
+  Artifact.
+- Calamitous Soul Artifact : **[choix]** bonus de proximité linéaire, de x1 à 40 blocs à x7 au contact (« cap of 700% ») ;
+  Brimstone Heart (sprite du wiki) : 6666 dégâts au plus, 80 px de rayon ; **[technique]** la suppression des effets
+  négatifs des autres coverings n'est pas faite.
+- Catarachedrae : clic gauche n'importe où (en plus de l'arme tenue) ; **[technique]** « grants defense equal to the
+  defense lost » : somme des secondes d'Hemophilia des 3 premiers ennemis marqués. Lâchée à 1 % par n'importe quel
+  ennemi tué pendant une Blood Moon en Revengeance après le Hive Mind ou les Perforators (**[choix]** « Blood Moon
+  enemy » lu ainsi) ; Shimmer → Drained Catarachedrae. TODO : pêche (« legendary catch »), Sanguine Shimmer.
+- Drained Catarachedrae : 12 dégâts x le meilleur bonus de classe, un clic toutes les 2 images au plus (30 par seconde).
+- Sanguined Catarachedrae : saignement compté à part (pas un debuff), 6 dégâts par seconde et par cumul (5 au plus) ;
+  explosion de 64 px ; vraie mêlée = arme tenue qui frappe elle-même.
+- Élémentales (Eternal Pillow, Nameless Rat, Silver Heart) : sbires sans emplacement tant que le covering est porté,
+  sprites du wiki réduits. **[choix]** Xun'Bakyr : aura de 20 blocs (-5 défense, celle de la Catarachedrae), orbe de 5 PV
+  toutes les 3 s ; Ash : ruée toutes les 2 s (100 dégâts x bonus d'invocation, étourdit 0,5 s), dash du Tabi avec 1 s
+  d'invincibilité à son départ ; Eleanor : bonus de 20 s tirés parmi ceux qui ne sont pas actifs. Sources : Silver
+  Heart 1 sur 1000 en ramassant une âme ou une essence de Calamity (**[technique]** celles lâchées par un joueur ne sont
+  pas distinguées) ; Nameless Rat 1 sur 1000 par coup sur un ennemi à IA de fighter après Golem (**[choix]**, la page ne
+  donne pas de chance) ; Eternal Pillow : pêche dans la Sulphurous Sea après Providence (TODO).
+- Quantum Flahium Transcendental Device : Chaos Stone de Calamity (Mana Burn) ; **[choix]** régénération de mana +1 par
+  pour-cent de vie manquant ; Flahmes 3 s sur les coups magiques (debuff de l'infobox).
+- Thrower's Gauntlet : **[technique]** yoyos du Yoyo Bag (2 yoyos, contrepoids, Yoyo String) au lieu de 3 yoyos, 5
+  contrepoids et une portée x4 ; immunité à la lave de 7 s (comme le Lava Charm).
+
 ### Blocs fabriqués (20/11, `tools/gen_items.py`)
 
 - **[technique]** Les blocs qu'une recette du wiki fabrique et dont le wiki montre le bloc posé sont générés comme les

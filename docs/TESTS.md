@@ -556,6 +556,20 @@ Vérifier que l'effet décrit dans `docs/TESTS_VALIDES.md` (section « Référen
 - [ ] **Redtide Spear** (4 Sea Remains à l'enclume) : estoc ; en courant vers la cible, lance basse qui repousse plus fort ;
       en relâchant, coup vers le haut qui projette l'ennemi, qui prend des dégâts en retombant
 
+## 11. Lot du 30/11 (3) : coverings
+
+- [ ] Lot du 30/11 (3) : Slimy Wisdom Tooth, Yharim's Curse, Calamitous Soul Artifact, Catarachedrae, Drained Catarachedrae, Sanguined Catarachedrae, Eternal Pillow, Nameless Rat, Silver Heart, Quantum Flahium Transcendental Device, Thrower's Gauntlet
+- [ ] **Slimy Wisdom Tooth** : frappe furtive → 4 dents qui cherchent, soignent ; **Yharim's Curse** : on prend presque
+      deux fois plus de dégâts ; **Calamitous Soul Artifact** : dégâts qui montent près des ennemis, cœurs rouges à la mort
+      des ennemis (on les ramasse pour 10 PV, sinon ils explosent)
+- [ ] **Catarachedrae** : cercle de sang au curseur ; clic sur un ennemi : 1 dégât, Hemophilia (icône au-dessus des boss),
+      défense en plus ; jetée dans le Shimmer → **Drained Catarachedrae** (clics rapides qui blessent et ralentissent dans
+      le cercle) ; **Sanguined Catarachedrae** : saignement, explosion au 6e coup
+- [ ] **Eternal Pillow / Nameless Rat / Silver Heart** : un compagnon apparaît (Xun'Bakyr soigne par orbes, Ash fonce sur
+      les ennemis et donne un dash d'invincibilité, Eleanor retire les debuffs d'un ennemi toutes les 15 s contre des bonus)
+- [ ] **Quantum Flahium Transcendental Device** (magie, mana, Mana Burn au lieu du Mana Sickness) ; **Thrower's Gauntlet**
+      (mêlée, 4 debuffs à chaque coup, yoyos du Yoyo Bag)
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (30/11) **Stamina Meter** : dans les deux modes comme la page (en Calamity++, pertes plus douces ?). Et parler aux
