@@ -2,6 +2,7 @@
 // SPDX-FileCopyrightText: Azafure, LLC
 // SPDX-FileCopyrightText: 2026 Etienne Marec (adaptation)
 // SPDX-License-Identifier: LicenseRef-Calamity
+using CalamityFandom.Common.Config;
 using CalamityMod;
 using CalamityMod.Buffs.DamageOverTime;
 using CalamityMod.CalPlayer;
@@ -395,6 +396,23 @@ namespace CalamityFandom.Content.Legacy.Items.Accessories
         public const float AuraRadius = 20f * 16f;
 
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;
+
+        /// <summary>
+        /// Calamity++ : infobulle qui décrit tout l'effet (aura, immunité, abeilles fortes) ; Full Fandom : celle de la page
+        /// (retour du 30/11).
+        /// </summary>
+        public override void ModifyTooltips(System.Collections.Generic.List<TooltipLine> tooltips)
+        {
+            if (FandomMode.IsFull)
+                return;
+            int first = tooltips.FindIndex(t => t.Mod == "Terraria" && t.Name.StartsWith("Tooltip"));
+            if (first < 0)
+                return;
+            tooltips.RemoveAll(t => t.Mod == "Terraria" && t.Name.StartsWith("Tooltip"));
+            string[] lines = this.GetLocalization("PlusTooltip").Value.Split('\n');
+            for (int i = 0; i < lines.Length; i++)
+                tooltips.Insert(first + i, new TooltipLine(Mod, "PlusTooltip" + i, lines[i]));
+        }
 
         public override void SetDefaults()
         {

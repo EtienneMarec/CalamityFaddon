@@ -248,6 +248,17 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
             Projectile.extraUpdates = 5;
             Projectile.tileCollide = false;
             Projectile.DamageType = DamageClass.Melee;
+            // L'explosion touche chaque ennemi une seule fois
+            Projectile.usesLocalNPCImmunity = true;
+            Projectile.localNPCHitCooldown = -1;
+        }
+
+        /// <summary>Déclenche l'explosion (140 px, 3 images).</summary>
+        private void Explode()
+        {
+            Projectile.localAI[1] = 0f;
+            Projectile.ai[1] = -1f;
+            Projectile.netUpdate = true;
         }
 
         public override void AI()
@@ -258,14 +269,16 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
             dust.noGravity = true;
             if (Exploding)
             {
-                Projectile.ai[0]++;
+                // Compteur à part : l'IA de flèche vanilla plafonne ai[0] à 15, l'explosion ne finissait jamais (retour du
+                // 30/11 : décharges immobiles qui blessaient jusqu'à la fin de leur durée)
+                Projectile.localAI[1]++;
                 Projectile.velocity = Vector2.Zero;
                 Projectile.tileCollide = false;
                 Projectile.penetrate = -1;
                 Projectile.position = Projectile.Center;
                 Projectile.width = Projectile.height = 140;
                 Projectile.Center = Projectile.position;
-                if (Projectile.ai[0] >= Projectile.MaxUpdates * 3)
+                if (Projectile.localAI[1] >= Projectile.MaxUpdates * 3)
                     Projectile.Kill();
                 return;
             }
@@ -276,9 +289,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
                 if (npc.CanBeChasedBy(Projectile) && Projectile.Distance(npc.Center) < 60f
                     && Collision.CanHitLine(Projectile.Center, 0, 0, npc.Center, 0, 0))
                 {
-                    Projectile.ai[0] = 0f;
-                    Projectile.ai[1] = -1f;
-                    Projectile.netUpdate = true;
+                    Explode();
                     break;
                 }
             }
@@ -295,7 +306,16 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
             }
         }
 
-        public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(Debuff, DebuffTicks);
+        public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone)
+        {
+            target.AddBuff(Debuff, DebuffTicks);
+            // Un contact direct (mannequin, ennemi qu'on ne peut pas cibler) déclenche aussi l'explosion
+            if (!Exploding)
+            {
+                Projectile.penetrate = -1;
+                Explode();
+            }
+        }
     }
 
     public class GalaxyBlast : GalaxyBlastBase

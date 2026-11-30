@@ -825,6 +825,13 @@ Items: {
 			Releases bees when damaged that inflict the Plague
 			Projectiles spawn plague seekers on enemy hits
 			'''
+		PlusTooltip:
+			'''
+			Surrounds you with a plague aura that infects enemies within 20 tiles
+			All attacks inflict the Plague, and hits spawn homing plague seekers
+			Releases strong bees when damaged
+			Grants immunity to the Plague
+			'''
 	}
 
 	TheInsacredTexts: {
@@ -4086,6 +4093,7 @@ Items: {
 		DisplayName: Catarachedrae Boots
 		Tooltip: they say all teenagers scare the living [_] out of me
 	}
+
 	Jake: {
 		DisplayName: Jake
 		Tooltip: Your friendly companion
@@ -4156,6 +4164,7 @@ Items: {
 			Each active pink butterfly increases your life regeneration by 2
 			'''
 	}
+
 	QuantumFlahiumShockDevice: {
 		DisplayName: Quantum Flahium Shock Device
 		Tooltip:
@@ -4198,6 +4207,7 @@ Items: {
 			Minions inflict a variety of debuffs and spawn skeletal limbs on enemy hits
 			'''
 	}
+
 	Klepticoin: {
 		DisplayName: Klepticoin
 		Tooltip:
@@ -4220,6 +4230,7 @@ Items: {
 		DisplayName: Dialup
 		Tooltip: The dialup is a hammer i think
 	}
+
 	CentStriker: {
 		DisplayName: Cent Striker
 		Tooltip: The weakest coin shooter
@@ -4325,6 +4336,7 @@ Items: {
 			You might cause another incident
 			'''
 	}
+
 	KosFragment: {
 		DisplayName: Kos Fragment
 		Tooltip:
@@ -4359,6 +4371,7 @@ Items: {
 		DisplayName: Wakasagihime
 		Tooltip: ᗜˬᗜ
 	}
+
 	MiracleCoin: {
 		DisplayName: Miracle Coin
 		Tooltip:
@@ -4399,10 +4412,12 @@ Items: {
 		DisplayName: World Breaker
 		Tooltip: Right click to fire a slow-moving ball that breaks tiles it touches
 	}
+
 	EntropicRefiner: {
 		DisplayName: Entropic Refiner
 		Tooltip: Used for special crafting
 	}
+
 	Charity: {
 		DisplayName: Charity
 		Tooltip: Mediocre coin shooter
@@ -4442,29 +4457,22 @@ Items: {
 			[c/FE581C:'You think you can be cool doing sick popsicle tricks like me? mmmm? mmmmm???']
 			'''
 	}
+
 	HornetRoundHelm: {
 		DisplayName: Hornet Round Helm
-		Tooltip:
-			'''
-			100% increased ranged damage, +80 max life and mana, all bullets convert into 22 hornet rounds.
-			'''
+		Tooltip: 100% increased ranged damage, +80 max life and mana, all bullets convert into 22 hornet rounds.
 	}
 
 	HornetRoundMantleplate: {
 		DisplayName: Hornet Round Mantleplate
-		Tooltip:
-			'''
-			100% increased summon damage, +80 max health and mana, +6 max minion slots.
-			'''
+		Tooltip: 100% increased summon damage, +80 max health and mana, +6 max minion slots.
 	}
 
 	HornetRoundLeggings: {
 		DisplayName: Hornet Round Leggings
-		Tooltip:
-			'''
-			+60 max health and mana, 50% increased movement speed
-			'''
+		Tooltip: +60 max health and mana, 50% increased movement speed
 	}
+
 	ShadowspectreTracers: {
 		DisplayName: Shadowspectre Tracers
 		Tooltip:
@@ -4510,6 +4518,7 @@ Items: {
 		DisplayName: Earthshooter
 		Tooltip: Shoots 2 homing darts into your enemies
 	}
+
 	NucleateGello: {
 		DisplayName: Nucleate Gello
 		Tooltip:
@@ -4553,6 +4562,7 @@ Items: {
 			All wild slimes will fight for you
 			'''
 	}
+
 	ArcanoidOrb: {
 		DisplayName: Arcanoid Orb
 		Tooltip:
@@ -4623,6 +4633,7 @@ Items: {
 			33% chance to not consume ammo
 			'''
 	}
+
 	TheEverquartz: {
 		DisplayName: The Everquartz
 		Tooltip:
@@ -4634,6 +4645,7 @@ Items: {
 			While healing you take 75% less damage
 			'''
 	}
+
 	HiScanCamera: {
 		DisplayName: Hi-Scan Camera
 		Tooltip:
@@ -4654,6 +4666,7 @@ Items: {
 			...at the time, anyway'
 			'''
 	}
+
 	DemonPotion: {
 		DisplayName: Demon Potion
 		Tooltip: You feel infinite violend rage which causes enemys to come to you rapidly
@@ -4672,11 +4685,9 @@ Items: {
 
 	DesolateFlah: {
 		DisplayName: Desolate Flah
-		Tooltip:
-			'''
-			Obtained by throwing Merge Flah, an Energy Core, a Yharon Soul Fragment, an Alloy Bar and a Meld Bar together into lava
-			'''
+		Tooltip: Obtained by throwing Merge Flah, an Energy Core, a Yharon Soul Fragment, an Alloy Bar and a Meld Bar together into lava
 	}
+
 	FusedEye: {
 		DisplayName: Fused Eye
 		Tooltip:
@@ -5084,34 +5095,42 @@ Items: {
 
 	ArcticLacewingItem: {
 		DisplayName: Arctic Lacewing
+		Tooltip: ""
 	}
 
 	SnowFlyItem: {
 		DisplayName: Snow Fly
+		Tooltip: ""
 	}
 
 	ScalyFootSnailItem: {
 		DisplayName: Scaly Foot Snail
+		Tooltip: ""
 	}
 
 	ShimmerSkimmerItem: {
 		DisplayName: Shimmer Skimmer
+		Tooltip: ""
 	}
 
 	CrocodileHerringItem: {
 		DisplayName: Crocodile Herring
+		Tooltip: ""
 	}
 
 	MinnowsPrimeItem: {
 		DisplayName: Minnows Prime
+		Tooltip: ""
 	}
 
 	BarocrabItem: {
 		DisplayName: Barocrab
+		Tooltip: ""
 	}
 
 	DustMiteItem: {
 		DisplayName: Dust Mite
+		Tooltip: ""
 	}
 }
 
@@ -5714,510 +5733,135 @@ Projectiles: {
 	AerialMine.DisplayName: EM Aerial Mine
 	XerocEyeClone.DisplayName: Xeroc's Eye
 	XerocEyeBeam.DisplayName: Xeroc's Eye Beam
-	RGBGraydronSlash: {
-		DisplayName: RGB Graydron
-	}
-
-	TotalityBall: {
-		DisplayName: Exo Energy
-	}
-
-	TotalityExobeam: {
-		DisplayName: Exobeam
-	}
-
-	TotalityExoArrow: {
-		DisplayName: Exo Arrow
-	}
-
-	TotalityLightning: {
-		DisplayName: Exo Lightning
-	}
-
-	TotalityExoVortex: {
-		DisplayName: Exo Vortex
-	}
-
-	TotalityTentacle: {
-		DisplayName: Exo Tentacle
-	}
-
-	TotalityExoRammer: {
-		DisplayName: Exo Rammer
-	}
-
-	TotalityExoScythe: {
-		DisplayName: Exo Scythe
-	}
-
-	DartBlastProxy: {
-		DisplayName: Explosion
-	}
-
-	GhostLine: {
-		DisplayName: Line
-	}
-
-	GrenadeRound: {
-		DisplayName: Grenade Round
-	}
-
-	OgsculianRay: {
-		DisplayName: Ogsculian Ray
-	}
-
-	SurvivalOrb: {
-		DisplayName: Water Orb
-	}
-
-	SurvivalDrop: {
-		DisplayName: Water Droplet
-	}
-
-	FloatingBiomass: {
-		DisplayName: Floating Biomass
-	}
-
-	TerreyeSigil: {
-		DisplayName: Sigil
-	}
-
-	TerraSeeker: {
-		DisplayName: Terra Seeker
-	}
-
-	TerraFlame: {
-		DisplayName: Terra Flame
-	}
-
-	TerraDisk: {
-		DisplayName: Terra Disk
-	}
-
-	TarraHeart: {
-		DisplayName: Tarra Heart
-	}
-
-	PurpleCrystallineButterfly: {
-		DisplayName: Purple Crystalline Butterfly
-	}
-
-	PinkCrystallineButterfly: {
-		DisplayName: Pink Crystalline Butterfly
-	}
-
-	SakuraBullet: {
-		DisplayName: Sakura Bullet
-	}
-	FlahShard: {
-		DisplayName: Flah
-	}
-
-	Flahblade: {
-		DisplayName: Flahblade
-	}
-
-	FlahiumFlare: {
-		DisplayName: Flahium Flare
-	}
-
-	SkeletalLimb: {
-		DisplayName: Skeletal Limb
-	}
-	KlepticoinProj: {
-		DisplayName: Klepticoin
-	}
-	HolyPurgeFlame: {
-		DisplayName: Holy Flame
-	}
-
-	GiftBag: {
-		DisplayName: Gift Bag
-	}
-
-	GiftCloud: {
-		DisplayName: Spore Cloud
-	}
-
-	LightIce: {
-		DisplayName: Ice
-	}
-
-	DeathNeedle: {
-		DisplayName: Death Needle
-	}
-
-	CosmicElementalMinion: {
-		DisplayName: Cosmic Elemental
-	}
-
-	CosmicStar: {
-		DisplayName: Cosmic Star
-	}
-
-	Cyn: {
-		DisplayName: Cyn
-	}
-
-	PlagueEmperor: {
-		DisplayName: Plague Emperor
-	}
-
-	PlagueMissile: {
-		DisplayName: Plague Missile
-	}
-
-	MiniPlaguebringer: {
-		DisplayName: Mini-Plaguebringer
-	}
-
-	UtsuhoReiuji: {
-		DisplayName: Utsuho Reiuji
-	}
-
-	NuclearOrb: {
-		DisplayName: Nuclear Orb
-	}
-
-	NuclearStar: {
-		DisplayName: Giant Star
-	}
-
-	NuclearFlare: {
-		DisplayName: Flare
-	}
-
-	NuclearRay: {
-		DisplayName: Energy Ray
-	}
-
-	WikiWhip1120: {
-		DisplayName: Whip
-	}
-
-	PlagueNanite: {
-		DisplayName: Plague Nanite
-	}
-
-	HolyCrystalShard: {
-		DisplayName: Holy Crystal Shard
-	}
-	WeirdBird: {
-		DisplayName: Weird Bird
-	}
-
-	StiriaticWalkie: {
-		DisplayName: Stiriatic Walkie
-	}
-
-	DeviousCrystal: {
-		DisplayName: Vaporified Crystal
-	}
-	SaltCube: {
-		DisplayName: Salt Cube
-	}
-
-	SaltWaterBoltProj: {
-		DisplayName: Salt Water Bolt
-	}
-
-	DemonCoreProj: {
-		DisplayName: Demon Core
-	}
-
-	DemonGas: {
-		DisplayName: Shadowflame Gas
-	}
-
-	ArmageddonBall: {
-		DisplayName: Armageddon Ball
-	}
-	GlacialWave: {
-		DisplayName: Glacial Piler Wave
-	}
-
-	OmegaBeam: {
-		DisplayName: Omega Beam
-	}
-
-	OmegaLaser: {
-		DisplayName: Laser
-	}
-
-	PopsicleProj: {
-		DisplayName: Flame Boy Popsicle
-	}
-
-	PopsicleShard: {
-		DisplayName: Ice Shard
-	}
-	AuricDwarf: {
-		DisplayName: Auric Dwarf
-	}
-	LatchSlime: {
-		DisplayName: Slime
-	}
-	ArcanoidOrbMinion: {
-		DisplayName: Arcanoid Orb
-	}
-
-	BulwarkStar: {
-		DisplayName: Astral Star
-	}
-
-	FrozenMeat: {
-		DisplayName: Frozen Meat
-	}
-	ScanFlash: {
-		DisplayName: Flash
-	}
-
-	Viewfinder: {
-		DisplayName: Viewfinder
-	}
-
-	TabletPen: {
-		DisplayName: Stylus
-	}
-
-	InkSegment: {
-		DisplayName: Nanite Ink
-	}
-	PolyLaser: {
-		DisplayName: Red Laser
-	}
-
-	PolyIce: {
-		DisplayName: Ice Wave
-	}
-
-	PolyShadowball: {
-		DisplayName: Shadow Ball
-	}
-
-	FrostMine: {
-		DisplayName: Frost Mine
-	}
-
-	MiniEye: {
-		DisplayName: Eye
-	}
-
-	EyeSpiral: {
-		DisplayName: Eye Spiral
-	}
-
-	MiniPolyphemalus: {
-		DisplayName: Polyphe-mini
-	}
-
-	DarkEnergy: {
-		DisplayName: Dark Energy
-	}
-
-	SanityLaser: {
-		DisplayName: Laser
-	}
-
-	SanitySpike: {
-		DisplayName: Spike
-	}
-
-	SanityLine: {
-		DisplayName: Telegraph
-	}
-
-	ShadowOrb: {
-		DisplayName: Shadow Orb
-	}
-
-	PillarSeed: {
-		DisplayName: Flesh Pillar
-	}
-
-	SanityMine: {
-		DisplayName: Mine
-	}
-
-	TrackingLaser: {
-		DisplayName: Tracking Laser
-	}
-
-	SpikedBall: {
-		DisplayName: Spiked Ball
-	}
-
-	FallingGoo: {
-		DisplayName: Goo
-	}
-
-	Soundwave: {
-		DisplayName: Soundwave
-	}
-
-	InfluxBlade: {
-		DisplayName: Bleeding Influx
-	}
-
-	InfluxTooth: {
-		DisplayName: Tooth
-	}
-
-	DraftGas: {
-		DisplayName: Gas
-	}
-
-	DraftSpark: {
-		DisplayName: Spark
-	}
-
-	ScreamLetter: {
-		DisplayName: Yell
-	}
-
-	NeuralWhip: {
-		DisplayName: Neural Whipper-Snapper
-	}
-
-	HemorrRangProj: {
-		DisplayName: Hemorr-Rang
-	}
-
-	HemorrSpike: {
-		DisplayName: Spike
-	}
-
-	PlumageHead: {
-		DisplayName: Plumage Pow
-	}
-
-	AuricBolt: {
-		DisplayName: Auric Bolt
-	}
-
-	FallingWreckingBall: {
-		DisplayName: Wrecking Ball
-	}
-
-	GelSlash: {
-		DisplayName: Gel Slash
-	}
-
-	FlintFlame: {
-		DisplayName: Flame
-	}
-
-	FlintWave: {
-		DisplayName: Fire Wave
-	}
-
-	AntlionBurrower: {
-		DisplayName: Antlion Burrower
-	}
-
-	CarolBell: {
-		DisplayName: Carol Bell
-	}
-
-	CarolPulse: {
-		DisplayName: Sound Pulse
-	}
-
-	WrenchingWhipProj: {
-		DisplayName: Wrenching Whip
-	}
-
-	WinterIcicle: {
-		DisplayName: Icicle Arrow
-	}
-
-	GodterminalFireball: {
-		DisplayName: Fireball
-	}
-
-	WaterfreezeArrow: {
-		DisplayName: Waterfreezing Arrow
-	}
-
-	ReactorStone: {
-		DisplayName: Stone
-	}
-
-	OutplanetaryDart: {
-		DisplayName: Outplanetary Dart
-	}
-
-	GemRay: {
-		DisplayName: Full Color Ray
-	}
-
-	NeurazeHold: {
-		DisplayName: Neuraze
-	}
-
-	NeurazeBeam: {
-		DisplayName: Laser Beam
-	}
-
-	WateredPopPop: {
-		DisplayName: Watered Pop Pop
-	}
-
-	ElusiveAura: {
-		DisplayName: Elusive Orb
-	}
-
-	PlasmaLaser: {
-		DisplayName: Plasma Laser
-	}
-
-	PlasmaFireball: {
-		DisplayName: Plasma Fireball
-	}
-
-	BronzeRay: {
-		DisplayName: Deathray
-	}
-
-	WOBGlacier: {
-		DisplayName: Glacier
-	}
-
-	LargeFatherDrill: {
-		DisplayName: Large Father
-	}
-
-	MiniBocchi: {
-		DisplayName: Mini Bocchi
-	}
-
-	EssenceOrbiter: {
-		DisplayName: Essence
-	}
-
-	OrbitBolt: {
-		DisplayName: Energy Bolt
-	}
-
-	BloodDemon: {
-		DisplayName: Blood Demon
-	}
-
-	OxygenGust: {
-		DisplayName: Gust
-	}
-
-	PsyMushroom: {
-		DisplayName: Glowing Mushroom
-	}
-
-	CodseekerBobber: {
-		DisplayName: Bobber
-	}
-
-	RomulusFisher: {
-		DisplayName: Romulus
-	}
+	RGBGraydronSlash.DisplayName: RGB Graydron
+	TotalityBall.DisplayName: Exo Energy
+	TotalityExobeam.DisplayName: Exobeam
+	TotalityExoArrow.DisplayName: Exo Arrow
+	TotalityLightning.DisplayName: Exo Lightning
+	TotalityExoVortex.DisplayName: Exo Vortex
+	TotalityTentacle.DisplayName: Exo Tentacle
+	TotalityExoRammer.DisplayName: Exo Rammer
+	TotalityExoScythe.DisplayName: Exo Scythe
+	DartBlastProxy.DisplayName: Explosion
+	GhostLine.DisplayName: Line
+	GrenadeRound.DisplayName: Grenade Round
+	OgsculianRay.DisplayName: Ogsculian Ray
+	SurvivalOrb.DisplayName: Water Orb
+	SurvivalDrop.DisplayName: Water Droplet
+	FloatingBiomass.DisplayName: Floating Biomass
+	TerreyeSigil.DisplayName: Sigil
+	TerraSeeker.DisplayName: Terra Seeker
+	TerraFlame.DisplayName: Terra Flame
+	TerraDisk.DisplayName: Terra Disk
+	TarraHeart.DisplayName: Tarra Heart
+	PurpleCrystallineButterfly.DisplayName: Purple Crystalline Butterfly
+	PinkCrystallineButterfly.DisplayName: Pink Crystalline Butterfly
+	SakuraBullet.DisplayName: Sakura Bullet
+	FlahShard.DisplayName: Flah
+	Flahblade.DisplayName: Flahblade
+	FlahiumFlare.DisplayName: Flahium Flare
+	SkeletalLimb.DisplayName: Skeletal Limb
+	KlepticoinProj.DisplayName: Klepticoin
+	HolyPurgeFlame.DisplayName: Holy Flame
+	GiftBag.DisplayName: Gift Bag
+	GiftCloud.DisplayName: Spore Cloud
+	LightIce.DisplayName: Ice
+	DeathNeedle.DisplayName: Death Needle
+	CosmicElementalMinion.DisplayName: Cosmic Elemental
+	CosmicStar.DisplayName: Cosmic Star
+	Cyn.DisplayName: Cyn
+	PlagueEmperor.DisplayName: Plague Emperor
+	PlagueMissile.DisplayName: Plague Missile
+	MiniPlaguebringer.DisplayName: Mini-Plaguebringer
+	UtsuhoReiuji.DisplayName: Utsuho Reiuji
+	NuclearOrb.DisplayName: Nuclear Orb
+	NuclearStar.DisplayName: Giant Star
+	NuclearFlare.DisplayName: Flare
+	NuclearRay.DisplayName: Energy Ray
+	WikiWhip1120.DisplayName: Whip
+	PlagueNanite.DisplayName: Plague Nanite
+	HolyCrystalShard.DisplayName: Holy Crystal Shard
+	WeirdBird.DisplayName: Weird Bird
+	StiriaticWalkie.DisplayName: Stiriatic Walkie
+	DeviousCrystal.DisplayName: Vaporified Crystal
+	SaltCube.DisplayName: Salt Cube
+	SaltWaterBoltProj.DisplayName: Salt Water Bolt
+	DemonCoreProj.DisplayName: Demon Core
+	DemonGas.DisplayName: Shadowflame Gas
+	ArmageddonBall.DisplayName: Armageddon Ball
+	GlacialWave.DisplayName: Glacial Piler Wave
+	OmegaBeam.DisplayName: Omega Beam
+	OmegaLaser.DisplayName: Laser
+	PopsicleProj.DisplayName: Flame Boy Popsicle
+	PopsicleShard.DisplayName: Ice Shard
+	AuricDwarf.DisplayName: Auric Dwarf
+	LatchSlime.DisplayName: Slime
+	ArcanoidOrbMinion.DisplayName: Arcanoid Orb
+	BulwarkStar.DisplayName: Astral Star
+	FrozenMeat.DisplayName: Frozen Meat
+	ScanFlash.DisplayName: Flash
+	Viewfinder.DisplayName: Viewfinder
+	TabletPen.DisplayName: Stylus
+	InkSegment.DisplayName: Nanite Ink
+	PolyLaser.DisplayName: Red Laser
+	PolyIce.DisplayName: Ice Wave
+	PolyShadowball.DisplayName: Shadow Ball
+	FrostMine.DisplayName: Frost Mine
+	MiniEye.DisplayName: Eye
+	EyeSpiral.DisplayName: Eye Spiral
+	MiniPolyphemalus.DisplayName: Polyphe-mini
+	DarkEnergy.DisplayName: Dark Energy
+	SanityLaser.DisplayName: Laser
+	SanitySpike.DisplayName: Spike
+	SanityLine.DisplayName: Telegraph
+	ShadowOrb.DisplayName: Shadow Orb
+	PillarSeed.DisplayName: Flesh Pillar
+	SanityMine.DisplayName: Mine
+	TrackingLaser.DisplayName: Tracking Laser
+	SpikedBall.DisplayName: Spiked Ball
+	FallingGoo.DisplayName: Goo
+	Soundwave.DisplayName: Soundwave
+	InfluxBlade.DisplayName: Bleeding Influx
+	InfluxTooth.DisplayName: Tooth
+	DraftGas.DisplayName: Gas
+	DraftSpark.DisplayName: Spark
+	ScreamLetter.DisplayName: Yell
+	NeuralWhip.DisplayName: Neural Whipper-Snapper
+	HemorrRangProj.DisplayName: Hemorr-Rang
+	HemorrSpike.DisplayName: Spike
+	PlumageHead.DisplayName: Plumage Pow
+	AuricBolt.DisplayName: Auric Bolt
+	FallingWreckingBall.DisplayName: Wrecking Ball
+	GelSlash.DisplayName: Gel Slash
+	FlintFlame.DisplayName: Flame
+	FlintWave.DisplayName: Fire Wave
+	AntlionBurrower.DisplayName: Antlion Burrower
+	CarolBell.DisplayName: Carol Bell
+	CarolPulse.DisplayName: Sound Pulse
+	WrenchingWhipProj.DisplayName: Wrenching Whip
+	WinterIcicle.DisplayName: Icicle Arrow
+	GodterminalFireball.DisplayName: Fireball
+	WaterfreezeArrow.DisplayName: Waterfreezing Arrow
+	ReactorStone.DisplayName: Stone
+	OutplanetaryDart.DisplayName: Outplanetary Dart
+	GemRay.DisplayName: Full Color Ray
+	NeurazeHold.DisplayName: Neuraze
+	NeurazeBeam.DisplayName: Laser Beam
+	WateredPopPop.DisplayName: Watered Pop Pop
+	ElusiveAura.DisplayName: Elusive Orb
+	PlasmaLaser.DisplayName: Plasma Laser
+	PlasmaFireball.DisplayName: Plasma Fireball
+	BronzeRay.DisplayName: Deathray
+	WOBGlacier.DisplayName: Glacier
+	LargeFatherDrill.DisplayName: Large Father
+	MiniBocchi.DisplayName: Mini Bocchi
+	EssenceOrbiter.DisplayName: Essence
+	OrbitBolt.DisplayName: Energy Bolt
+	BloodDemon.DisplayName: Blood Demon
+	OxygenGust.DisplayName: Gust
+	PsyMushroom.DisplayName: Glowing Mushroom
+	CodseekerBobber.DisplayName: Bobber
+	RomulusFisher.DisplayName: Romulus
 }
 
 Shortstrike.Gauge:
@@ -6657,6 +6301,7 @@ Buffs: {
 		DisplayName: PW-MK1
 		Description: Predictable.
 	}
+
 	TerreyesBuff: {
 		DisplayName: Terreyes
 		Description: It's not easy being green
@@ -6666,6 +6311,7 @@ Buffs: {
 		DisplayName: Resurrection Butterfly
 		Description: Aren't they beautiful?
 	}
+
 	LeavesPower: {
 		DisplayName: Leaves Power
 		Description: The leaves are powerful
@@ -6690,6 +6336,7 @@ Buffs: {
 		DisplayName: Utsuho Reiuji
 		Description: Empowered by nuclear fusion
 	}
+
 	WeirdBirdBuff: {
 		DisplayName: Weird Bird
 		Description: Some weird bird has identified you as its mother.
@@ -6697,23 +6344,24 @@ Buffs: {
 
 	StiriaticWalkieBuff: {
 		DisplayName: Stiriatic Walkie
-		Description:
-			'''
-			Stiriatic Walkie (:
-			'''
+		Description: Stiriatic Walkie (:
 	}
+
 	AuricDwarfsBuff: {
 		DisplayName: Auric Dwarfs
 		Description: 22 Auric Dwarfs are defending you.
 	}
+
 	GelSlimeBuff: {
 		DisplayName: Gelatinous Friend
 		Description: A slime fights for you
 	}
+
 	ArcanoidOrbBuff: {
 		DisplayName: Arcanoid Orb
 		Description: The orb hovers where you left it
 	}
+
 	DemonFlames: {
 		DisplayName: Demon Flames
 		Description: Another flames debuff...
@@ -6721,10 +6369,7 @@ Buffs: {
 
 	EmbersofCivilization: {
 		DisplayName: Embers of Civilization
-		Description:
-			'''
-			Ashes to ashes, bronze to bronze
-			'''
+		Description: Ashes to ashes, bronze to bronze
 	}
 
 	Hemophilia: {
@@ -6761,6 +6406,7 @@ Buffs: {
 		DisplayName: Silva Stun
 		Description: Can't move
 	}
+
 	Evil: {
 		DisplayName: Evil
 		Description: Spawn rates are boosted
@@ -6965,118 +6611,39 @@ NPCs: {
 	}
 
 	StormCnidriling.DisplayName: Storm Cnidriling
+
 	Polyphemalus: {
 		DisplayName: Polyphemalus
 		Watching: You feel many evil presences watching you...
 	}
 
-	Astigmageddon: {
-		DisplayName: Astigmageddon
-	}
-
-	Exotrexia: {
-		DisplayName: Exotrexia
-	}
-
-	Conjunctivirus: {
-		DisplayName: Conjunctivirus
-	}
-
-	Cataractacomb: {
-		DisplayName: Cataractacomb
-	}
-
-	DestroyerofSanity: {
-		DisplayName: Destroyer of Sanity
-	}
-
-	ChaoticPodium: {
-		DisplayName: Chaotic Podium
-	}
-
-	SacrumenticScreamer: {
-		DisplayName: Sacrumentic Screamer
-	}
-
-	SanityEye: {
-		DisplayName: Dark Eyes
-	}
-
-	TheWallofBronze: {
-		DisplayName: The Wall of Bronze
-	}
-
-	BronzeClaw: {
-		DisplayName: Bronze Claw
-	}
-
-	BronzeLaser: {
-		DisplayName: Bronze Laser
-	}
-
-	BronzeTurret: {
-		DisplayName: Bronze Turret
-	}
-
-	MechanicalLeech: {
-		DisplayName: Mechanical Leech
-	}
-
-	MetalMaw: {
-		DisplayName: Metal Maw
-	}
-
-	ArcticLacewing: {
-		DisplayName: Arctic Lacewing
-	}
-
-	SnowFly: {
-		DisplayName: Snow Fly
-	}
-
-	ScalyFootSnail: {
-		DisplayName: Scaly Foot Snail
-	}
-
-	ShimmerSkimmer: {
-		DisplayName: Shimmer Skimmer
-	}
-
-	CrocodileHerring: {
-		DisplayName: Crocodile Herring
-	}
-
-	MinnowsPrime: {
-		DisplayName: Minnows Prime
-	}
-
-	Aerbunny: {
-		DisplayName: Aerbunny
-	}
-
-	Aerwhale: {
-		DisplayName: Aerwhale
-	}
-
-	Barocrab: {
-		DisplayName: Barocrab
-	}
-
-	DustMite: {
-		DisplayName: Dust Mite
-	}
-
-	EnchantedJellyfish: {
-		DisplayName: Enchanted Jellyfish
-	}
-
-	Phyg: {
-		DisplayName: Phyg
-	}
-
-	Weaverbug: {
-		DisplayName: Weaverbug
-	}
+	Astigmageddon.DisplayName: Astigmageddon
+	Exotrexia.DisplayName: Exotrexia
+	Conjunctivirus.DisplayName: Conjunctivirus
+	Cataractacomb.DisplayName: Cataractacomb
+	DestroyerofSanity.DisplayName: Destroyer of Sanity
+	ChaoticPodium.DisplayName: Chaotic Podium
+	SacrumenticScreamer.DisplayName: Sacrumentic Screamer
+	SanityEye.DisplayName: Dark Eyes
+	TheWallofBronze.DisplayName: The Wall of Bronze
+	BronzeClaw.DisplayName: Bronze Claw
+	BronzeLaser.DisplayName: Bronze Laser
+	BronzeTurret.DisplayName: Bronze Turret
+	MechanicalLeech.DisplayName: Mechanical Leech
+	MetalMaw.DisplayName: Metal Maw
+	ArcticLacewing.DisplayName: Arctic Lacewing
+	SnowFly.DisplayName: Snow Fly
+	ScalyFootSnail.DisplayName: Scaly Foot Snail
+	ShimmerSkimmer.DisplayName: Shimmer Skimmer
+	CrocodileHerring.DisplayName: Crocodile Herring
+	MinnowsPrime.DisplayName: Minnows Prime
+	Aerbunny.DisplayName: Aerbunny
+	Aerwhale.DisplayName: Aerwhale
+	Barocrab.DisplayName: Barocrab
+	DustMite.DisplayName: Dust Mite
+	EnchantedJellyfish.DisplayName: Enchanted Jellyfish
+	Phyg.DisplayName: Phyg
+	Weaverbug.DisplayName: Weaverbug
 }
 
 Proficiency: {
@@ -7270,34 +6837,22 @@ TaintedPotions: {
 
 	TaintedAmmoReservationPotion: {
 		DisplayName: Tainted Ammo Reservation Potion
-		Tooltip:
-			'''
-			Gives a 20% chance for weapons to use twice as much ammo, doubling the amount of projectiles shot.
-			'''
+		Tooltip: Gives a 20% chance for weapons to use twice as much ammo, doubling the amount of projectiles shot.
 	}
 
 	TaintedAmmoReservation: {
 		DisplayName: Tainted Ammo Reservation
-		Description:
-			'''
-			Gives a 20% chance for weapons to use twice as much ammo, doubling the amount of projectiles shot.
-			'''
+		Description: Gives a 20% chance for weapons to use twice as much ammo, doubling the amount of projectiles shot.
 	}
 
 	TaintedArcheryPotion: {
 		DisplayName: Tainted Archery Potion
-		Tooltip:
-			'''
-			10% decreased arrow damage, and 20% decreased arrow speed. 30% increased bow fire rate.
-			'''
+		Tooltip: 10% decreased arrow damage, and 20% decreased arrow speed. 30% increased bow fire rate.
 	}
 
 	TaintedArchery: {
 		DisplayName: Tainted Archery
-		Description:
-			'''
-			10% decreased arrow damage, and 20% decreased arrow speed. 30% increased bow fire rate.
-			'''
+		Description: 10% decreased arrow damage, and 20% decreased arrow speed. 30% increased bow fire rate.
 	}
 
 	TaintedBattlePotion: {
@@ -7578,18 +7133,12 @@ TaintedPotions: {
 
 	TaintedSonarPotion: {
 		DisplayName: Tainted Sonar Potion
-		Tooltip:
-			'''
-			When a fish gets hooked, it rapidly randomizes type until pulled up.
-			'''
+		Tooltip: When a fish gets hooked, it rapidly randomizes type until pulled up.
 	}
 
 	TaintedSonar: {
 		DisplayName: Tainted Sonar
-		Description:
-			'''
-			When a fish gets hooked, it rapidly randomizes type until pulled up.
-			'''
+		Description: When a fish gets hooked, it rapidly randomizes type until pulled up.
 	}
 
 	TaintedSpelunkerPotion: {
@@ -7622,18 +7171,12 @@ TaintedPotions: {
 
 	TaintedSummoningPotion: {
 		DisplayName: Tainted Summoning Potion
-		Tooltip:
-			'''
-			Allows for infinite minions, but minions despawn after 5 seconds.
-			'''
+		Tooltip: Allows for infinite minions, but minions despawn after 5 seconds.
 	}
 
 	TaintedSummoning: {
 		DisplayName: Tainted Summoning
-		Description:
-			'''
-			Allows for infinite minions, but minions despawn after 5 seconds.
-			'''
+		Description: Allows for infinite minions, but minions despawn after 5 seconds.
 	}
 
 	TaintedSwiftnessPotion: {
@@ -7698,15 +7241,15 @@ TaintedPotions: {
 }
 
 WikiWeapons: {
-	JakeMessage1: "The name's Calamity Mod... Jake Calamity Mod."
-	JakeMessage2: "Murder!"
-	JakeMessage3: "Death!"
-	JakeMessage4: "You are now manually breathing."
-	JakeMessage5: "Alright, enemies, prepare for total annihilation!"
-	JakeMessage6: "I'm going to eat you and spit you out at other enemies!"
-	JakeMessage7: "Give 'em hell, why don'tcha?!"
-	JakeMessage8: "I shall be the calamity to your foes!"
-	JakeMessage9: "Delicious..."
+	JakeMessage1: The name's Calamity Mod... Jake Calamity Mod.
+	JakeMessage2: Murder!
+	JakeMessage3: Death!
+	JakeMessage4: You are now manually breathing.
+	JakeMessage5: Alright, enemies, prepare for total annihilation!
+	JakeMessage6: I'm going to eat you and spit you out at other enemies!
+	JakeMessage7: Give 'em hell, why don'tcha?!
+	JakeMessage8: I shall be the calamity to your foes!
+	JakeMessage9: Delicious...
 	OgsculePreHardmode: seems to do nothing?
 	OgsculeRival: A rival demonic entity is holding back its power
 }

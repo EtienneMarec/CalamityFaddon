@@ -46,6 +46,12 @@ namespace CalamityFandom.Content.Shortstrike
             }
         }
 
+        /// <summary>Direction de l'estoc d'un clone (clone dessiné : localAI[1] ; clone réel : sa vitesse).</summary>
+        private static Vector2 AttackDirection(Projectile clone, Player owner) =>
+            clone.ModProjectile is ShortflurryClone
+                ? clone.localAI[1].ToRotationVector2()
+                : clone.velocity.SafeNormalize(Vector2.UnitX * owner.direction);
+
         /// <summary>Type de l'arme d'un clone (clone dessiné : ai[0] ; clone réel : ShortflurryRealClone).</summary>
         private static int WeaponOf(Projectile clone) =>
             clone.ModProjectile is ShortflurryClone ? (int)clone.ai[0] : clone.GetGlobalProjectile<ShortflurryRealClone>().WeaponType;
@@ -86,8 +92,8 @@ namespace CalamityFandom.Content.Shortstrike
                             clone.damage / 4, 0f, clone.owner, effect.BuffType, (effect.Seconds ?? 3f) * 60);
                         break;
                     case "flurryBeam" when local:
-                        // Rayon qui part de l'ennemi touché, dans le prolongement du coup (ShortflurryBeam)
-                        Vector2 forward = (target.Center - owner.Center).SafeNormalize(Vector2.UnitX * owner.direction) * effect.Speed;
+                        // Rayon qui part de l'ennemi touché, dans la direction de l'estoc (retour du 30/11 : avant, joueur → ennemi)
+                        Vector2 forward = AttackDirection(clone, owner) * effect.Speed;
                         Projectile.NewProjectile(clone.GetSource_FromThis(), target.Center, forward, ModContent.ProjectileType<ShortflurryBeam>(),
                             clone.damage, clone.knockBack, clone.owner, WeaponOf(clone));
                         break;

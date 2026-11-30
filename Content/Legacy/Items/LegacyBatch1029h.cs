@@ -11,9 +11,11 @@ using CalamityMod.NPCs.NormalNPCs;
 using CalamityMod.Projectiles.Rogue;
 using CalamityMod.Sounds;
 using Microsoft.Xna.Framework;
+using Microsoft.Xna.Framework.Graphics;
 using Terraria;
 using Terraria.Audio;
 using Terraria.DataStructures;
+using Terraria.GameContent;
 using Terraria.ID;
 using Terraria.ModLoader;
 
@@ -303,7 +305,26 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Magic
                 Projectile.frame = (Projectile.frame + 1) % Main.projFrames[Type];
                 Projectile.frameCounter = 0;
             }
-            Lighting.AddLight(Projectile.Center, 0f, 0.25f, 0.5f);
+            Lighting.AddLight(Projectile.Center, 0.2f, 0.5f, 0.9f);
+            // Traînée de givre (retour du 30/11 : les flammes, qui apparaissent peu à peu, ne se voyaient presque pas)
+            if (Main.rand.NextBool(2))
+            {
+                var dust = Dust.NewDustDirect(Projectile.position, Projectile.width, Projectile.height, DustID.IceTorch, Projectile.velocity.X * 0.2f,
+                    Projectile.velocity.Y * 0.2f, 100, default, 1.4f);
+                dust.noGravity = true;
+            }
+        }
+
+        /// <summary>Dessinée en pleine lumière, un peu grossie, jamais plus transparente qu'à moitié.</summary>
+        public override Color? GetAlpha(Color lightColor) => new Color(190, 230, 255, 40) * Math.Max(0.55f, 1f - Projectile.alpha / 255f);
+
+        public override bool PreDraw(ref Color lightColor)
+        {
+            Texture2D texture = TextureAssets.Projectile[Type].Value;
+            Rectangle frame = texture.Frame(1, Main.projFrames[Type], 0, Projectile.frame);
+            Color color = Projectile.GetAlpha(lightColor);
+            Main.EntitySpriteDraw(texture, Projectile.Center - Main.screenPosition, frame, color, Projectile.rotation, frame.Size() / 2f, 1.4f, SpriteEffects.None, 0);
+            return false;
         }
 
         public override void OnKill(int timeLeft)

@@ -98,13 +98,15 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Magic
 
         public override bool Shoot(Player player, EntitySource_ItemUse_WithAmmo source, Vector2 position, Vector2 velocity, int type, int damage, float knockback)
         {
-            // 2 pics, +1 à 1/3, +1 à 1/4, +1 à 1/5 ; chacun plus dispersé que le précédent (ancien code)
+            // 2 pics, +1 à 1/3, +1 à 1/4, +1 à 1/5 (ancien code) ; en éventail de 36° autour du curseur, avec un peu de hasard
+            // (retour du 30/11 : l'ancienne dispersion, presque nulle, faisait croire à un seul pic)
             int count = 2 + (Main.rand.NextBool(3) ? 1 : 0) + (Main.rand.NextBool(4) ? 1 : 0) + (Main.rand.NextBool(5) ? 1 : 0);
-            Vector2 aim = Main.MouseWorld - player.MountedCenter;
+            Vector2 aim = (Main.MouseWorld - player.MountedCenter).SafeNormalize(Vector2.UnitX * player.direction);
             for (int i = 0; i < count; i++)
             {
-                Vector2 target = aim + new Vector2(Main.rand.Next(-100, 100), Main.rand.Next(-100, 100)) * 0.05f * i;
-                Projectile.NewProjectile(source, player.MountedCenter, target.SafeNormalize(Vector2.UnitX) * Item.shootSpeed, type, damage, knockback, player.whoAmI);
+                float angle = MathHelper.ToRadians(-18f + 36f * i / (count - 1) + Main.rand.NextFloat(-4f, 4f));
+                float speed = Item.shootSpeed * Main.rand.NextFloat(0.85f, 1.1f);
+                Projectile.NewProjectile(source, player.MountedCenter, aim.RotatedBy(angle) * speed, type, damage, knockback, player.whoAmI);
             }
             return false;
         }

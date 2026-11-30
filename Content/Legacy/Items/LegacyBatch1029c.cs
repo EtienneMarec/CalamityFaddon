@@ -67,7 +67,12 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Magic
     /// </summary>
     public class HellBurst : ModItem
     {
-        public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;
+        public override void SetStaticDefaults()
+        {
+            Item.ResearchUnlockCount = 1;
+            // Tenu comme un bâton, pointé vers le curseur (retour du 30/11 : avant, balancé comme une épée)
+            Item.staff[Type] = true;
+        }
 
         public override void SetDefaults()
         {
@@ -76,7 +81,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Magic
             Item.mana = 14;
             Item.width = Item.height = 52;
             Item.useTime = Item.useAnimation = 30;
-            Item.useStyle = ItemUseStyleID.Swing;
+            Item.useStyle = ItemUseStyleID.Shoot;
             Item.noMelee = true;
             Item.knockBack = 7f;
             Item.value = Item.sellPrice(gold: 7, silver: 20);

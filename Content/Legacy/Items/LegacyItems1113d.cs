@@ -148,8 +148,8 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Ranged
                 return;
             switch (Main.rand.Next(10))
             {
-                case 0: target.scale *= 5f; break;
-                case 1: target.scale *= 0.1f; break;
+                case 0: Rescale(target, 5f); break;
+                case 1: Rescale(target, 0.1f); break;
                 case 2: target.damage += 20; break;
                 case 3: target.damage = System.Math.Max(target.damage - 20, 0); break;
                 case 4: target.knockBackResist = 0f; break;
@@ -160,6 +160,22 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Ranged
                 default: target.velocity.X += Main.rand.NextBool() ? Push : -Push; break;
             }
             target.netUpdate = true;
+        }
+
+        /// <summary>
+        /// Change la taille de l'ennemi et sa hitbox avec (retour du 30/11 : seul le sprite changeait), les pieds au même
+        /// endroit. [technique] Échelle bornée à 0,02-25 et hitbox à 2-1200 px, pour qu'un ennemi touché plusieurs fois ne
+        /// couvre pas le monde ni ne disparaisse.
+        /// </summary>
+        private static void Rescale(NPC npc, float factor)
+        {
+            float scale = MathHelper.Clamp(npc.scale * factor, 0.02f, 25f);
+            factor = scale / npc.scale;
+            Vector2 bottom = npc.Bottom;
+            npc.scale = scale;
+            npc.width = System.Math.Clamp((int)(npc.width * factor), 2, 1200);
+            npc.height = System.Math.Clamp((int)(npc.height * factor), 2, 1200);
+            npc.Bottom = bottom;
         }
     }
 }

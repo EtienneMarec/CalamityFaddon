@@ -2738,6 +2738,42 @@ lapin, oiseau), image fixe du wiki retournée selon le sens. Butin des infobox p
 - **[technique]** Pas de filet résistant à la lave exigé pour les créatures du Frozen Hell ; pas de retour vers le Shimmer
   du Shimmer Skimmer ; pas de Crabulon de la fin « Delicious Meat ».
 
+### Retours de test du 30/11 (lots du 29/10 au 19/11)
+
+- **[validé]** (30/11) Shortflurry de la True Caliburn, du True Night's Stabber et de la Terra Shiv : le rayon part de
+  l'ennemi touché **dans la direction de l'estoc** du clone (avant : direction joueur → ennemi).
+- **[validé]** (30/11) Bittercold Staff : pics plus dispersés. **[choix]** éventail de 36° autour du curseur (±4° de hasard,
+  vitesse 85-110 %) ; le nombre de pics (2 à 5) ne change pas.
+- **[validé]** (30/11) Hell Burst tenu comme un bâton, pointé vers le curseur (avant : balancé comme une épée).
+- **[technique]** Fulguration Halberd, Urchin Spear, Marnite Spear : plus d'aiStyle de lance vanilla, qui tournait en plus de
+  l'IA de lance de Calamity et retournait le sprite vers la droite (même correctif que la Diseased Pike le 22/10).
+- **[choix]** Crystal Flare Staff : les flammes de givre sont dessinées en pleine lumière, 1,4 fois plus grandes, jamais
+  plus transparentes qu'à moitié, avec une traînée de poussière de glace (avant : elles apparaissaient peu à peu et
+  explosaient presque invisibles).
+- Dualpoon / Triploon :
+  - **[choix]** un ennemi touché fait revenir le harpon au lieu de le détruire (chaque ennemi touché une fois par harpon), le
+    harpon n'est plus invisible au départ et ne disparaît qu'arrivé à la main ; les harpons partent en éventail de la
+    main à la vitesse de l'arme (20) : l'ancien code les lançait à 40 / 30 px par image, trop vite pour être vus ;
+  - **[choix, à valider]** chaîne du Harpoon vanilla en **Calamity++** (demandé le 30/11) ; en **Full Fandom**, pas de
+    chaîne : la Trivia des deux pages dit « Unlike the Harpoon, the Dualpoon has no visible chains ».
+- **[validé]** (30/11) Plague Hive : en Calamity++, infobulle qui décrit tout l'effet (aura de 20 blocs, Plague et Plague
+  Seekers, abeilles fortes, immunité à la Plague ; clé `PlusTooltip`) ; en Full Fandom, celle de la page.
+- **[technique]** Devastation : les décharges restaient sur place et blessaient jusqu'à la fin de leur durée (l'IA de flèche
+  vanilla plafonne `ai[0]` à 15, l'explosion attendait 18) ; compteur à part, explosion de 3 images qui touche chaque
+  ennemi une fois ; un contact direct déclenche aussi l'explosion (mannequin, ennemis qu'on ne peut pas cibler).
+- **[choix]** Glacial State (Arctic Arrow, Temporal Floe Sword, Mist Arrow...) : l'ennemi est **immobile** (il peut seulement
+  tomber) et lâche de la poussière de glace ; le code de 2.0.1.005 (vitesse x0,9 par image) ne se voyait pas sur un
+  ennemi qui marche. La page : « cannot move ». Toujours sans effet sur les boss.
+- **[validé]** (30/11) Molecular Manipulator : grandir ou rapetisser change aussi la hitbox, les pieds au même endroit.
+  **[technique]** échelle bornée à 0,02-25, hitbox à 2-1200 px.
+- **[technique]** Icônes de debuffs au-dessus des boss, mini-boss et du Fandom Test Dummy : tous nos debuffs sont inscrits dans
+  l'affichage de Calamity (`Common/Debuffs/DebuffDisplay.cs`), sauf les statuts d'éléments (sans icône depuis le 22/10).
+  Abyssal Flames (Calamitas' Brew) ne s'affichait pas.
+- **[validé]** (30/11) Wulfrum armor : la page décrit l'armure actuelle de Calamity, mais les pages des anciennes pièces
+  (Helm, Headgear, Visage, Mask, Helmet, Leggings, Armor) gardent leur recette : **les deux armures restent** (lot AM).
+- TODO : Draedon's Remote utilisé **de jour** : la page le fait appeler la **Mechanical Horde** (événement pas encore
+  créé) ; pour l'instant il ne fait rien de jour. À revérifier quand l'événement existera.
+
 ### Blocs fabriqués (20/11, `tools/gen_items.py`)
 
 - **[technique]** Les blocs qu'une recette du wiki fabrique et dont le wiki montre le bloc posé sont générés comme les

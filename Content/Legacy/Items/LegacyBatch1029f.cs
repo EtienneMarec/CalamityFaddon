@@ -216,7 +216,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
         public override void SetDefaults()
         {
             Projectile.width = Projectile.height = 40;
-            Projectile.aiStyle = ProjAIStyleID.Spear;
+            // Pas d'aiStyle de lance vanilla : il inversait le sprite vers la droite (même correctif que la Diseased Pike)
             Projectile.DamageType = ModContent.GetInstance<TrueMeleeDamageClass>();
             Projectile.timeLeft = 90;
             Projectile.scale = 1.5f;

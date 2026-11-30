@@ -83,9 +83,10 @@ Tester les trois couches : `python tools/selftest.py --mode all`. Référence «
 5. Valeurs du wiki là où elles diffèrent du vieux code ; **pas d'`AddRecipes`** si le wiki a une recette (WikiRecipes
    s'en charge), pas d'éléments en dur (système d'éléments). `/// Wiki : Page.txt` sur la classe principale.
 6. Ajouter un contrôle à l'auto-test si le contenu sert ailleurs (recette, butin). Exemple complet : Night's Gaze.
-7. Tests en jeu : le nom du portage va dans la ligne « test rapide » de son lot (section « Portages » en tête de
-   `docs/TESTS.md`), sa description dans « Référence » ; relancer `legacy_risks.py` et ajouter à « À tester en détail »
-   s'il est à risque, ou si son comportement suit la page plutôt que le vieux code.
+7. Tests en jeu : une ligne « Lot du ... : noms » (collable dans `/wikigive`) dans la passe en cours de `docs/TESTS.md`,
+   avec la description attendue ; relancer `legacy_risks.py` et ajouter à « Portages : à tester en détail » s'il est à
+   risque, ou si son comportement suit la page plutôt que le vieux code. Une fois validée, la description part dans la
+   « Référence » de `docs/TESTS_VALIDES.md`.
 
 ## Données appliquées en jeu
 
@@ -142,7 +143,9 @@ Tester les trois couches : `python tools/selftest.py --mode all`. Référence «
 5. Mettre `/// Wiki : <Fichier>.txt` dans le commentaire de la classe : c'est ce qui coche la page dans les rapports.
 6. Relancer `wiki_index.py`, puis `dotnet build` (pour vérifier la compilation C# : l'erreur TML003 quand le jeu est
    ouvert est normale, l'utilisateur fait lui-même ses Build + Reload).
-7. Ajouter les vérifications à faire en jeu dans `docs/TESTS.md`, dans la section de la passe en cours.
+7. Ajouter les vérifications à faire en jeu dans `docs/TESTS.md`, dans la section de la passe en cours. `TESTS.md` ne
+   garde que ce qui reste à tester : après un retour de l'utilisateur, déplacer les lignes validées dans
+   `docs/TESTS_VALIDES.md` (même section) et mettre les corrections à revérifier en tête de `TESTS.md`.
    Quand une règle change (modes, stats...), **relire les tests existants** qu'elle touche et corriger leurs valeurs
    attendues (ex. Graydron : 3001 n'était plus attendu en Calamity++ après la règle « valeurs 2022 »).
 
