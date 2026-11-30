@@ -5668,6 +5668,17 @@ Items: {
 			Fires exploding red and green bouncing gift bags that emit clouds as they travel
 			'''
 	}
+
+	LanternShard: {
+		DisplayName: Lantern Shard
+		Tooltip:
+			'''
+			Summons The Forbidden Lantern when used in the Sunken Sea
+			Quickly despawns outside the Sunken Sea
+			Not consumable
+			'The false god seeks for another worshipper'
+			'''
+	}
 }
 
 Projectiles: {
@@ -6669,6 +6680,22 @@ Projectiles: {
 	HolidayGreenCloud: {
 		DisplayName: Green Spore Cloud
 	}
+
+	LanternLightRay: {
+		DisplayName: Light Ray
+	}
+	SeashineMine: {
+		DisplayName: Seashine Mine
+	}
+	LanternSeaPrism: {
+		DisplayName: Sea Prism
+	}
+	LanternPrismShard: {
+		DisplayName: Prism Shard
+	}
+	LanternSoundWave: {
+		DisplayName: Sound Wave
+	}
 }
 
 Stamina.Gauge: "Stamina: {0}/{1}"
@@ -7654,6 +7681,15 @@ NPCs: {
 			Rain: Rain is always terrible for morale. It's hard to march, ruins the supplies, and you can't tell bullets from the weather.
 			Dungeon: How revolting. Who'd construct a fortress this easy to invade? No wonder it's been overrun by monsters.
 		}
+	}
+
+	TheForbiddenLantern: {
+		DisplayName: The Forbidden Lantern
+		Bestiary: A false god the Sunken Sea blindly worships...
+		Shattering: The walls of the Sunken Sea are shattering!
+	}
+	SunkenLantern: {
+		DisplayName: Sunken Lantern
 	}
 }
 

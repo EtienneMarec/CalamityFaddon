@@ -185,6 +185,10 @@ namespace CalamityFandom.Common.Taming
             // « Lure Cumulomenace into a heap of cloud blocks ten times when it is charging towards a player » (Cumulomenace.PostAI)
             Add(Content.NPCs.Cumulomenace.Cumulomenace.TamingKey, 10, 1, ModContent.NPCType<Content.NPCs.Cumulomenace.Cumulomenace>(),
                 ModContent.NPCType<Content.NPCs.Cumulomenace.Raincloud>(), ModContent.NPCType<Content.NPCs.Cumulomenace.RaincloudAlt>());
+            // [choix, à valider] The Forbidden Lantern (absent de la page Taming) : « le faux dieu cherche un autre fidèle » :
+            // tenir une torche à moins de 40 blocs de lui pendant 60 s
+            Add(Content.NPCs.ForbiddenLantern.TheForbiddenLantern.TamingKey, 60 * 60, 1, ModContent.NPCType<Content.NPCs.ForbiddenLantern.TheForbiddenLantern>(),
+                ModContent.NPCType<Content.NPCs.ForbiddenLantern.SunkenLantern>());
             // « Have five new Town NPCs move into the brimstone crag while the Brimstone Elemental is alive »
             Add("Brimstone Elemental", 5, 1, ModContent.NPCType<CalamityMod.NPCs.BrimstoneElemental.BrimstoneElemental>());
             Add("The Twins", 60 * 60, 1, NPCID.Retinazer, NPCID.Spazmatism);

@@ -981,7 +981,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [ ] Sigmund — addon: Catalyst
 - [ ] The Cauldron
 - [x] The Derellect — addon: Calamity: Community Remix
-- [ ] The Forbidden Lantern — addon: Calamity: Tales of the Aquatic
+- [x] The Forbidden Lantern — addon: Calamity: Tales of the Aquatic
 - [x] The Inventors — addon: Community Content Remix
 - [ ] The Magnificent Lightning Avian
 - [ ] The Rot — addon: Fargo’s Souls DLC (Fargo Souls Mod x Calamity), Catalyst
@@ -1372,7 +1372,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Fused Eye — addon: Polyphemalus
 - [ ] Gooz Sayer's Coin — addon: Deimos, the Starborn Princess
 - [x] Kos Fragment
-- [ ] Lantern Shard — addon: Calamity: Tales of the Aquatic
+- [x] Lantern Shard — addon: Calamity: Tales of the Aquatic
 - [ ] Nameless Fish of Light
 - [ ] Oddest Mushroom
 - [x] Old Power Cell

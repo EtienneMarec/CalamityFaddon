@@ -698,8 +698,20 @@ Lot du 30/11 (19) : Shattered Pistol, Aquarel Pistol, Abysscent Pistol, Lacescen
       répliques ; se défend au halberd. Vérifier le sens du sprite (immobile, fait d'une seule image)
 - [ ] Blobfish Plushie pêché dans la Sulphurous Sea
 
+## 29. Lot du 30/11 (20) : The Forbidden Lantern
+
+Lot du 30/11 (20) : Lantern Shard
+
+- [ ] **The Forbidden Lantern** (Lantern Shard dans le Sunken Sea, Hardmode) : presque immobile ; rayons annoncés du haut
+      de l'écran, mines qui s'arrêtent puis éclatent en prismes, Sunken Lanterns qui tirent ; s'approcher : il se
+      téléporte (une fois / 20 s), sinon onde qui repousse ; Expert : phase 2 à 50 % (vue réduite à 14 blocs) ;
+      Revengeance : rafales d'ondes sonores ; Death : phase 3 à 15 % (vue à 11 blocs, séismes)
+- [ ] Après la première victoire : message, Shatterite Ore dans le Sunken Sea (pioche 200)
+- [ ] Taming proposé : tenir une torche près de lui 60 s
+
 ## Décisions en attente (pas des tests)
 
+- [ ] (30/11) **The Forbidden Lantern** : Taming proposé (tenir une torche à moins de 40 blocs de lui pendant 60 s).
 - [ ] (30/11) **Hydrogen** : Taming proposé (rester dans l'eau du Sunken Sea près de lui).
 - [ ] (30/11) **Phytogen** : Taming proposé (lui laisser manger 10 ennemis de la peste).
 - [ ] (30/11) **Carcinogen** : Taming proposé (rester dans l'eau près de lui).

@@ -2,7 +2,7 @@
 
 _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.json`._
 
-- 1850 objets dont les recettes ont changé : 1055 recettes modifiées, 911 créées
+- 1851 objets dont les recettes ont changé : 1055 recettes modifiées, 912 créées
 - 29 recettes du jeu absentes du wiki conservées (ex. recettes inverses mur → bloc) ; désactivées en Full Fandom
 - 357 recettes du wiki déjà identiques au jeu
 - 68 transmutations Shimmer ajoutées
@@ -931,6 +931,7 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Lacerator | 25 Bloodstone, 10 Blood Orb @ MythrilAnvil → 1 | 4 Bloodstone Bar, 5 Unholy Blood Cells @ LunarCraftingStation → 1 |
 | Lacescent Pistol | (nouvelle) | 1 Abysscent Pistol, 20 Esseric Bar @ AquaticHypercomputerERM → 1 |
 | Landscapist Mobilite Fragment | (nouvelle) | 10 Chlorophyte Bar, 10 Core of Babil @ AquaticHypercomputerVault → 1 |
+| Lantern Shard | (nouvelle) | 5 Victide Bar, 12 Sea Prism, 30 Navystone @ MythrilAnvil → 1 |
 | Lava Charm | 3 Lava Bucket, 5 Obsidian, 5 Any Gold Bar @ Anvils → 1 | 5 Char Matter, 5 Hellstone Bar, 25 Obsidian, 5 Any Iron Bar @ Anvils → 1 |
 | Lavender Flah Brick | (nouvelle) | 1 Flahium Bar, 9999 Any Stone Block, 1 Washed Flah @ DraedonsForge → 9999 |
 | Lawplate | (nouvelle) | 1 Essence of Law, 3 Obsidian @ Hellforge → 3 |

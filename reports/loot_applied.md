@@ -2,12 +2,12 @@
 
 _Généré par l'auto-test à partir de `WikiData/loot.json`._
 
-- 672 drops ajoutés sur 255 PNJ
+- 680 drops ajoutés sur 256 PNJ
 - 145 ajouts dans 31 sacs
 - 569 drops du wiki déjà présents dans le jeu (inchangés)
 - 146 drops avec leur condition (boss vaincu, biome, premier kill), dont 65 qui remplacent la règle du jeu
 - 37 drops à condition écrite en note que le jeu ne sait pas vérifier, non appliqués (voir `reports/loot.md`)
-- 77 PNJ du wiki absents du jeu, 79 objets introuvables
+- 76 PNJ du wiki absents du jeu, 81 objets introuvables
 
 ## Ajouts
 
@@ -235,6 +235,7 @@ _Généré par l'auto-test à partir de `WikiData/loot.json`._
 - **Tall Man** : Darksun Fragment 7-7 à 100.0% ; Sign of the Operator 1-1 à 20.0%
 - **Tempest Toddler** : Desert Feather 2-4 à 100.0%
 - **The Derellect** : Soul of Plight 20-40 à 100.0% (mode normal) ; Soul of Plight 35-50 à 100.0% (Expert, direct) ; Hallowed Bar 30-40 à 100.0% (mode normal) ; Hallowed Bar 30-40 à 100.0% (Expert, direct)
+- **The Forbidden Lantern** : Shattered Prism 20-25 à 100.0% (mode normal) ; Shattered Prism 30-35 à 100.0% (Expert, direct) ; Sea Prism 65-75 à 100.0% (mode normal) ; Sea Prism 85-100 à 100.0% (Expert, direct) ; Shattered Pistol 1-1 à 5.0% (mode normal) ; Shattered Pistol 1-1 à 5.0% (Expert, direct) ; Shattered Module 1-1 à 10.0% (mode normal) ; Shattered Module 1-1 à 10.0% (Expert, direct)
 - **The Old Duke** : Sulfuric Scale 1-1 à 10.0% (mode normal) ; Supreme Healing Potion 5-15 à 100.0% (mode normal) ; Old Duke 1-1 à 100.0% [Always on first kill] (mode normal) ; Old Duke 1-1 à 100.0% [Always on first kill] (Expert, direct)
 - **The Plaguebringer Goliath** : Romulus 1-1 à 2.0% (mode normal) ; Toxic Heart 1-1 à 100.0% (mode normal) ; Flask of Plague 5-15 à 10.0% (mode normal) ; Greater Healing Potion 5-15 à 100.0% (mode normal) ; Bad Apple 1-1 à 10.0% (mode normal) ; Surgical Glove 1-1 à 10.0% (mode normal) ; Plague Balloon 1-1 à 10.0% (mode normal) ; Honey Cooling Cell 1-1 à 1.0% (mode normal) ; Jungle Key 1-1 à 100.0% (mode normal) ; The Plaguebringer Goliath 1-1 à 100.0% [Always on first kill] (mode normal) ; The Plaguebringer Goliath 1-1 à 100.0% [Always on first kill] (Expert, direct) ; Oil Bottle 1-1 à 0.1% (mode normal) ; Disease 1-1 à 25.0% (mode normal) ; Diseased Pike 1-1 à 25.0% (mode normal) ; Metal Ball 1-1 à 25.0% (mode normal) ; Pandemic 1-1 à 25.0% (mode normal) ; Sewer Brewer 1-1 à 25.0% (mode normal) ; Reemergence 1-1 à 25.0% (mode normal) ; Pestilent Defiler 1-1 à 25.0% (mode normal) ; Blight Spewer 1-1 à 25.0% (mode normal) ; The Hive 1-1 à 25.0% (mode normal) ; Blow Pipe 1-1 à 25.0% (mode normal) ; Toxic Wisdom 1-1 à 25.0% (mode normal) ; The Needler 1-1 à 25.0% (mode normal) ; Plaguecom Tablet 1-1 à 25.0% (mode normal) ; Decomposition 1-1 à 25.0% (mode normal) ; Cirrhotipede 1-1 à 25.0% (mode normal) ; Poison I-Bee 1-1 à 25.0% (mode normal) ; Phlegm 1-1 à 25.0% (mode normal) ; Contaminated Dish 1-1 à 25.0% (mode normal) ; Infected Dagger Misses No Skeptics 1-1 à 25.0% (mode normal) ; Death-Needle Stinger 1-1 à 25.0% (mode normal) ; Trash of Magnus 1-1 à 25.0% (mode normal) ; Hi-Scan Camera 1-1 à 25.0% (mode normal) ; Varroa Hack 999-3996 à 25.0% (mode normal)
 - **The Slime God** : Mana Polarizer 1-1 à 100.0% (mode normal) ; Purified Jam 6-8 à 100.0% [Once per player and world] (mode normal) ; Healing Potion 5-15 à 100.0% (mode normal) ; The Slime God 1-1 à 100.0% [Always on first kill] (mode normal) ; The Slime God 1-1 à 100.0% [Always on first kill] (Expert, direct) ; Electrolyte Gel Pack 1-1 à 100.0% (mode normal) ; Crimslime Staff 1-1 à 25.0% (mode normal) ; Slime Puppet Staff 1-1 à 25.0% (mode normal)
@@ -326,6 +327,7 @@ Crimson Slime Spawn (2), Plague Charger (2), Zombie (14), Demon Eye (8), Necroma
 ## Objets introuvables (contenu à créer)
 
 - Anomaly 109 — 1
+- Aquatic Shardstone — 1
 - Ash's Cloak — 1
 - Better Sea Prism — 1
 - Blank Stare — 1
@@ -392,6 +394,7 @@ Crimson Slime Spawn (2), Plague Charger (2), Zombie (14), Demon Eye (8), Necroma
 - Surf Clam but Better — 1
 - Tapehook — 1
 - The Derellect (Lore) — 1
+- The Forbidden Lantern Trophy — 1
 - The Inflator's Controller — 1
 - The King's Gambit — 1
 - The Tempest's Box — 1

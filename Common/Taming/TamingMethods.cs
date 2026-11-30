@@ -174,6 +174,11 @@ namespace CalamityFandom.Common.Taming
                     if (p != null && p.wet && !p.lavaWet && !p.honeyWet && p.Calamity().ZoneSunkenSea && p.Distance(npc.Center) < 30 * 16f)
                         f.Progress++;
                     break;
+                // [choix, à valider] The Forbidden Lantern : le joueur tient une torche à moins de 40 blocs
+                case Content.NPCs.ForbiddenLantern.TheForbiddenLantern.TamingKey:
+                    if (p != null && ItemID.Sets.Torches[p.HeldItem.type] && p.Distance(npc.Center) < 40 * 16f)
+                        f.Progress++;
+                    break;
                 case Content.NPCs.Ionogen.Ionogen.TamingKey:
                     if (p != null && (p.ZoneDesert || p.ZoneUndergroundDesert))
                         f.Progress++;

@@ -3165,6 +3165,25 @@ Pages d'addon traitées comme les autres ; les deux modes ; valeurs des infobox,
   `docs/SPRITES.md`) ; les répliques « Nishikiyama » (nom absent de la liste) ne sont pas reprises. TODO : The General
   (mini-boss), 22 Bullet Theory (Fluorescent Vodka).
 
+### Lot du 30/11 (20) : The Forbidden Lantern (`Content/NPCs/ForbiddenLantern/`)
+
+Page d'addon (Tales of the Aquatic) ; écrit d'après la page seule ; les deux modes ; valeurs de l'infobox ; butin par
+WikiLoot (le sac de Expert n'a pas de page : pas fait, comme pour Hydrogen).
+
+- Invocation : Lantern Shard (non consommable, seulement dans le Sunken Sea ; recette par WikiRecipes), ou seul dans le
+  Sunken Sea après un boss mécanique. **[choix]** Une chance sur 600 par seconde passée dans le Sunken Sea (~ toutes les
+  10 min), sans autre boss ; il apparaît près du joueur (pas près de la géode centrale : Calamity ne la garde pas).
+- **[choix]** Rayons de lumière : ligne d'annonce 40 images, un rayon toutes les 30 images, visés vers le joueur à ±5 blocs ;
+  mines lancées à 10-14 de vitesse ; 5 Sunken Lanterns au plus ; téléportation quand le joueur est à moins de 8 blocs ;
+  onde de recul toutes les 0,75 s pendant l'attente (vitesse 15 à l'opposé du regard, Dazed 0,66 s) ; ondes sonores et
+  phases : étourdissement = Frozen (0,75 s), séisme : secousse et Frozen 0,5 s au sol. Ondes sonores (Revengeance) : dégâts
+  des mines (la page n'en donne pas). Vue réduite : noir autour d'un cercle de 14 blocs (11 en phase 3) jusqu'à la fin du
+  combat. Part après 3 s hors du Sunken Sea.
+- Première victoire : message « The walls of the Sunken Sea are shattering! » et filons de Shatterite Ore dans la Navystone
+  (**[choix]** une tentative pour 2000 blocs du monde, filons de 3 à 6) ; Shatterite Ore à la pioche 200 (infobox).
+- Taming **[choix, à valider]** (absent de la page) : « le faux dieu cherche un autre fidèle » : tenir une torche à moins de
+  40 blocs de lui pendant 60 s (30 s en Calamity++).
+
 ### Blocs fabriqués (20/11, `tools/gen_items.py`)
 
 - **[technique]** Les blocs qu'une recette du wiki fabrique et dont le wiki montre le bloc posé sont générés comme les

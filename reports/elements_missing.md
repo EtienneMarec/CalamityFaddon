@@ -2,7 +2,7 @@
 
 _Généré par l'auto-test._ Contenu pas encore créé, ou nom différent.
 
-## PNJ (51)
+## PNJ (50)
 
 - Aetherial Guardian, Olistene
 - Amazon
@@ -43,7 +43,6 @@ _Généré par l'auto-test._ Contenu pas encore créé, ou nom différent.
 - Starborn Princess
 - The Cauldron
 - The Fallen Ascended Master, Xeroc
-- The Forbidden Lantern
 - The Magnificent Lightning Avian
 - The Rot
 - The Starborn Moth

@@ -371,7 +371,7 @@ namespace CalamityFandom.Common.Debug
                 && Common.Taming.TamingSystem.Get("Crabulon").Calm == (plus ? 3600 : 0) && Common.Taming.TamingSystem.TaxGap == (plus ? 60 : 0)
                 && Common.Taming.TamingBees.Goal == (plus ? 40 : 100) && Common.Taming.TamingBees.HiveOnly == plus,
                 "Taming : difficulté de Calamity++ (Destroyer 8, Skeletron 3 mini-jeux, calme de Crabulon, taxes espacées)");
-            Expect(tames.Count == 59 && tames.All(t => t.Types.All(type => type > 0)), $"Taming : {tames.Count} boss apprivoisables");
+            Expect(tames.Count == 60 && tames.All(t => t.Types.All(type => type > 0)), $"Taming : {tames.Count} boss apprivoisables");
             Expect(new[] { ItemID.SlimeGun, ItemID.GelBalloon, ItemID.GreenSolution }.All(i => Common.Taming.TamingMethods.Shoot(i) > 0),
                 "Taming : projectiles du Slime Gun, du Sparkle Slime Balloon et de la Green Solution : "
                 + string.Join(", ", new[] { ItemID.SlimeGun, ItemID.GelBalloon, ItemID.GreenSolution }.Select(i => Common.Taming.TamingMethods.Shoot(i))));
@@ -871,6 +871,10 @@ namespace CalamityFandom.Common.Debug
                 Expect(generalShop.Any(i => i != null && i.type == t), $"The General vend {Lang.GetItemNameValue(t)}");
             Expect(Content.NPCs.TheGeneral.GeneralSystem.CosmiliteCurrency >= 0, "monnaie Cosmilite Coin enregistrée");
             Expect(Terraria.Localization.Language.Exists("Mods.CalamityFandom.NPCs.TheGeneral.Dialogue.Witch"), "répliques de The General");
+            // The Forbidden Lantern (30/11) : butin de l'infobox, Lantern Shard fabricable, Shatterite Ore à la pioche 200
+            Expect(WikiLoot.Added.Any(a => a.what.StartsWith("Shattered Pistol")), "The Forbidden Lantern lâche le Shattered Pistol");
+            Expect(Main.recipe.Take(Recipe.numRecipes).Any(r => r.createItem.type == ModContent.ItemType<Content.NPCs.ForbiddenLantern.LanternShard>()), "recette du Lantern Shard");
+            Expect(ModContent.TryFind<ModTile>("CalamityFandom", "ShatteriteOreTile", out var shatterite) && shatterite.MinPick == 200, "Shatterite Ore : pioche 200");
             foreach (string pistol in new[] { "Shattered Pistol", "Aquarel Pistol", "Abysscent Pistol", "Lacescent Pistol", "Blobfish Plushie", "Incandescent Nox", "Halberd of the Holidays" })
                 Expect(WikiRecipes.ResolveItem(pistol) > 0, $"{pistol} trouvable par son nom");
             // Chaque objet du mod a son nom dans la localisation (une classe de base de Calamity, RogueWeapon, change la
