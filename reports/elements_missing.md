@@ -2,7 +2,7 @@
 
 _Généré par l'auto-test._ Contenu pas encore créé, ou nom différent.
 
-## PNJ (54)
+## PNJ (53)
 
 - Aetherial Guardian, Olistene
 - Amazon
@@ -13,7 +13,6 @@ _Généré par l'auto-test._ Contenu pas encore créé, ou nom différent.
 - Catfish (enemy)
 - Ceasing Void
 - Cinder
-- Cumulomenace
 - Cyrogen
 - Devil of Vehemence
 - Dihidrogen Monoxide

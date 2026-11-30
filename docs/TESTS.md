@@ -656,6 +656,14 @@ Vérifier que l'effet décrit dans `docs/TESTS_VALIDES.md` (section « Référen
 - [ ] **Dihydrogen Monoxide** (Cheat Sheet, ou 5 minutes à attaquer dans le Sunken Sea après Hydrogen) : Hydrogen en deux
       fois plus fort, énormément de bulles, n'attaque pas l'Angler, explosion finale à 19 998 (clignote rouge et bleu)
 
+## 24. Lot du 30/11 (16) : Cumulomenace
+
+- [ ] **Cumulomenace** (Puffy Abomination, recette du wiki, utilisée dans le ciel en Hardmode) : intro qui absorbe des
+      nuages ; téléportations et balles, ruée annoncée par une ligne, spirale, ruées latérales ; à 66 % il tourne, pluie,
+      nuages de pluie et nuages en orbite ; à 33 % orage, foudre bleue, rangées de marques qui éclatent ; à 0 PV phase de
+      désespoir avant de mourir ; butin : Aerialite Ore
+- [ ] Taming (page) : construire un tas de blocs de nuage et le laisser foncer dedans 10 fois (avant 33 %)
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (30/11) **Hydrogen** : Taming proposé (rester dans l'eau du Sunken Sea près de lui).

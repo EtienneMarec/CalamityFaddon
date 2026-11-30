@@ -5581,6 +5581,15 @@ Items: {
 			Allows you to fall faster while in liquids
 			'''
 	}
+
+	PuffyAbomination: {
+		DisplayName: Puffy Abomination
+		Tooltip:
+			'''
+			Summons the Cumulomenace when used high up in the sky
+			Not Consumable
+			'''
+	}
 }
 
 Projectiles: {
@@ -6483,6 +6492,22 @@ Projectiles: {
 	}
 	HydrogenBubble: {
 		DisplayName: Bubble
+	}
+
+	CloudBullet: {
+		DisplayName: Cloud Bullet
+	}
+	CumulomenaceBolt: {
+		DisplayName: Lightning Bolt
+	}
+	CumulomenaceOrbiter: {
+		DisplayName: Lightning Orb
+	}
+	ShockTelegraph: {
+		DisplayName: Shock
+	}
+	RainDrop: {
+		DisplayName: Rain
 	}
 }
 
@@ -7398,6 +7423,17 @@ NPCs: {
 	DihydrogenMonoxide: {
 		DisplayName: Dihydrogen Monoxide
 		Bestiary: Hydrogen, but better. It is friends with the Angler.
+	}
+
+	Cumulomenace: {
+		DisplayName: Cumulomenace
+		Bestiary: A terrifying aberration conceived as a result of the imparity conjured within the horizon in the midst of a fierce warfare.
+	}
+	Raincloud: {
+		DisplayName: Raincloud
+	}
+	RaincloudAlt: {
+		DisplayName: Raincloud
 	}
 }
 

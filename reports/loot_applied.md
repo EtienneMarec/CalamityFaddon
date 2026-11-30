@@ -2,12 +2,12 @@
 
 _Généré par l'auto-test à partir de `WikiData/loot.json`._
 
-- 666 drops ajoutés sur 253 PNJ
+- 668 drops ajoutés sur 254 PNJ
 - 145 ajouts dans 31 sacs
 - 569 drops du wiki déjà présents dans le jeu (inchangés)
 - 146 drops avec leur condition (boss vaincu, biome, premier kill), dont 65 qui remplacent la règle du jeu
 - 37 drops à condition écrite en note que le jeu ne sait pas vérifier, non appliqués (voir `reports/loot.md`)
-- 79 PNJ du wiki absents du jeu, 67 objets introuvables
+- 78 PNJ du wiki absents du jeu, 74 objets introuvables
 
 ## Ajouts
 
@@ -77,6 +77,7 @@ _Généré par l'auto-test à partir de `WikiData/loot.json`._
 - **Crystal Crawler** : Crystal Blade 1-1 à 20.0%
 - **Cuboid Curse** : Darksun Fragment 1-3 à 75.0% ; Guardians Wrath 1-1 à 25.0%
 - **Cultist Assassin** : Bloodstone 1-1 à 50.0% [After defeating Providence]
+- **Cumulomenace** : Aerialite Ore 85-100 à 100.0% (mode normal) ; Aerialite Ore 100-135 à 100.0% (Expert, direct)
 - **Cyber Draedon** : Dubious Plating 20-50 à 100.0% ; Mysterious Circuitry 20-50 à 100.0% ; Encrypted Schematic (Planetoid) 1-1 à 100.0% [When defeated in Space during Hardmode] ; Encrypted Schematic (Jungle) 1-1 à 100.0% [When defeated in the Jungle post-Golem] ; Encrypted Schematic (Ice) 1-1 à 100.0% [When defeated in Ice biome post-Devourer of Gods] ; Suspicious Scrap 1-1 à 20.0% ; Prototype Plasma Drive Core 1-1 à 10.0% [When defeated in Space during Hardmode] ; Graydron 1-1 à 1.0%
 - **Dark Caster** : Ancient Shiv 1-1 à 4.0%
 - **Death Slime** : Phantoplasm 1-2 à 100.0% ; Apocalyptic Ore 10-26 à 100.0% ; Ectoplasm 1-1 à 25.0%
@@ -329,9 +330,13 @@ Crimson Slime Spawn (2), Plague Charger (2), Zombie (14), Demon Eye (8), Necroma
 - Blank Stare — 1
 - Bloodflare Rod — 1
 - Blue Demon Head — 1
+- Brume Striders — 1
 - Calamity Spawner — 1
 - Carcinogen Mask — 1
 - Carcinogen Trophy — 1
+- Cumulomenace (Lore) — 1
+- Cumulomenace Mask — 1
+- Cumulomenace Trophy — 1
 - Destroyer of Sanity (Lore) — 1
 - Deteriorating Lens — 1
 - Didgeridoo — 1
@@ -343,6 +348,7 @@ Crimson Slime Spawn (2), Plague Charger (2), Zombie (14), Demon Eye (8), Necroma
 - Exo Dogtooth — 1
 - Eye of Excavator — 1
 - Frigid Bar — 1
+- Glaive o' Gusts — 1
 - Grand Thunder Cnidrion Mask — 1
 - Grand Thunder Cnidrion Trophy — 1
 - Green Demon Head — 1
@@ -356,6 +362,7 @@ Crimson Slime Spawn (2), Plague Charger (2), Zombie (14), Demon Eye (8), Necroma
 - Jane Wulfrum Mask — 1
 - John Wulfrum Mask — 1
 - Li'l Mine — 1
+- Nimbus Staff — 1
 - Onyx Shiv — 1
 - Oxygen Mask — 1
 - Oxygen Trophy — 1
@@ -381,6 +388,7 @@ Crimson Slime Spawn (2), Plague Charger (2), Zombie (14), Demon Eye (8), Necroma
 - Tapehook — 1
 - The Inflator's Controller — 1
 - The King's Gambit — 1
+- The Tempest's Box — 1
 - The Wall of Bronze (Lore) — 1
 - The Wulfrum Excavator (Lore) — 1
 - Thunder Talon — 1

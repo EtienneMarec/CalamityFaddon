@@ -3087,6 +3087,23 @@ Page manifestement parodique, appliquée comme les autres (le wiki est la spéci
   Sunkener Sea » n'existe pas). Butin : objets sans page, rien n'est donné.
 - **[choix, à valider]** Taming : comme Hydrogen (dans l'eau du Sunken Sea près de lui).
 
+### Lot du 30/11 (16) : Cumulomenace (`Content/NPCs/Cumulomenace/`)
+
+Boss du wiki (page dédiée à The ExiIed FeIIow, pas d'addon) ; les deux modes ; valeurs de l'infobox, sprites du wiki (trois
+apparences, balles, orbe, marque de foudre, nuages de pluie), butin par WikiLoot (Aerialite Ore ; les armes, le masque et le
+trophée n'ont pas de page). Invocation : Puffy Abomination (recette du wiki) à l'altitude des îles flottantes, en Hardmode.
+
+- Attaques A à G selon la page, avec les variantes Expert / Revengeance / Death décrites ; **[choix]** durées : A une
+  téléportation toutes les 2/3 s ; B annonce 1 s, ruée de 24 px par image ; C 3 s de volée (une balle toutes les 5 images) ;
+  D cycles de 1 s (0,9 s en phase 2+) ; E 2 s, un nuage toutes les 1/3 s ; F 5 s, un tir toutes les 1,5 s ; G 11 marques
+  écartées de 70 px. Malice et « For the worthy » : non faits (pas de Malice dans Calamity 2.2.2, seed non géré).
+- Phase 2 (66 %) : pluie ; phase 3 (33 %) : orage (pluie forte, vent à 80 %), la foudre bleue remplace les balles (sauf la
+  volée C). **[technique]** Foudre bleue : poussière électrique (pas le projectile du Shockstorm Shuttle) ; jets d'eau des
+  nuages : Water Bolt vanilla ; gouttes : pluie du Nimbus Rod.
+- Désespoir à 0 PV : 3 s d'absorption de balles, 3 s de flot de foudre, 4 s de marques au hasard, puis mort.
+- Taming (page) : pendant une ruée (B ou D), traverser au moins 12 blocs de nuage (Cloud, Rain Cloud, Snow Cloud) compte
+  une fois ; 10 fois, pas en phase 3. Les deux modes.
+
 ### Blocs fabriqués (20/11, `tools/gen_items.py`)
 
 - **[technique]** Les blocs qu'une recette du wiki fabrique et dont le wiki montre le bloc posé sont générés comme les

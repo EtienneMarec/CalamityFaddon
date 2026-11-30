@@ -947,7 +947,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Carcinogen
 - [ ] Ceasing Void
 - [ ] Cinder — pas de sprite; stub
-- [ ] Cumulomenace
+- [x] Cumulomenace
 - [ ] Cyrogen — pas de sprite; addon: Catalyst
 - [x] Destroyer of Sanity — addon: Calamity: Community Remix
 - [ ] Devil of Vehemence
@@ -1377,7 +1377,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [ ] Oddest Mushroom
 - [x] Old Power Cell
 - [x] Poisoned Sclera
-- [ ] Puffy Abomination
+- [x] Puffy Abomination
 - [x] Tar Gar
 - [ ] Vehement Prayer
 

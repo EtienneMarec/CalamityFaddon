@@ -2,7 +2,7 @@
 
 _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.json`._
 
-- 1846 objets dont les recettes ont changé : 1055 recettes modifiées, 907 créées
+- 1847 objets dont les recettes ont changé : 1055 recettes modifiées, 908 créées
 - 29 recettes du jeu absentes du wiki conservées (ex. recettes inverses mur → bloc) ; désactivées en Full Fandom
 - 357 recettes du wiki déjà identiques au jeu
 - 68 transmutations Shimmer ajoutées
@@ -1259,6 +1259,7 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Prominence | (nouvelle) | 7 Fae Dust, 5 Galactica Singularity, 10 Unholy Essence, 10 Cosmilite Slag, 5 Diamond @ LunarCraftingStation → 1 |
 | Providence, the Profaned Goddess | 1 Providence Trophy @ Bookcases → 1 | 1 Providence Trophy, 10 Conquest Fragment @ Bookcases → 1 |
 | Proviplate | (nouvelle) | 1 Unholy Essence, 3 Obsidian @ Hellforge → 3 |
+| Puffy Abomination | (nouvelle) | 1 Lens, 3 Bunny, 20 Soul of Flight, 5 Soul of Light, 30 Cloud @ Anvils → 1 |
 | Pulse Dragon | 12 Mysterious Circuitry, 18 Dubious Plating, 8 Tarragon Bar, 4 Luminite Bar @ MythrilAnvil → 1 | 1 Reassembled Electronics, 8 Tarragon Bar, 4 Luminite Bar, 5 Crystal of the Cyborg @ LunarCraftingStation → 1 |
 | Pulse Pistol | 5 Mysterious Circuitry, 7 Dubious Plating, 4 Aerialite Bar, 7 Sea Prism @ Anvils → 1 | 7 Dubious Plating @ Anvils → 1 |
 | Pulse Rifle | 20 Mysterious Circuitry, 20 Dubious Plating, 8 Cosmilite Bar, 2 Ascendant Spirit Essence @ CosmicAnvil → 1 | 1 Reassembled Electronics, 8 Cosmilite Bar, 2 Ascendant Spirit Essence, 5 Crystal of the Cyborg @ CosmicAnvil → 1 |
