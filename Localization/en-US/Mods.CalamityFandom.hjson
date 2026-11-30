@@ -8059,6 +8059,11 @@ Phytogen: {
 	Eaten: The Jungle Dragon, Yharon swooped down and devoured Phytogen!
 }
 
+Genesis: {
+	Start: "And on the Seventh Day... The elements gather for Genesis!"
+	Ending: "Genesis is over. The elements are at peace: you reached the Elemental Ending."
+}
+
 Keybinds: {
 	ButterflyRelease.DisplayName: Butterfly Release
 	ElderBerryDash.DisplayName: Elder Berry Dash

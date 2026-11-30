@@ -3065,6 +3065,18 @@ Boss inventé de la route élémentaire (Sunken Sea, Hardmode) ; les deux modes 
 - **[choix, à valider]** Taming (absent de la page) : rester dans l'eau du Sunken Sea à moins de 30 blocs de lui (« H2O »),
   3 s en Full Fandom, 20 s en Calamity++.
 
+### Lot du 30/11 (14) : événement Genesis (`Common/Events/GenesisEvent.cs`)
+
+Page « Genesis (event) » et section « Elemental ending » de la page Endings ; les deux modes.
+
+- Vendre à l'Archmage les âmes de Carcinogen, Ionogen, Hydrogen, Phytogen, Pathogen et Oxygen (gardé par monde) lance
+  l'événement : message, puis les six boss l'un après l'autre (ordre de la page), 5 s après la mort du précédent, sur le
+  joueur le plus proche du point d'apparition ; un boss qui part (tous les joueurs morts, jour pour Pathogen) revient 10 s
+  plus tard. Après Oxygen : message de l'Elemental Ending (gardé par monde).
+- **[choix]** Origen (7e boss de la page) n'a pas de page : non fait, l'événement s'arrête à Oxygen. La page Endings
+  demande aussi les âmes de Cryogen, Pyrogen et Dihydrogen Monoxide : la page de l'événement, plus précise, n'en demande que
+  six (choix de la page de l'événement). Supreme Cryogen (boss final optionnel) : pas encore fait.
+
 ### Blocs fabriqués (20/11, `tools/gen_items.py`)
 
 - **[technique]** Les blocs qu'une recette du wiki fabrique et dont le wiki montre le bloc posé sont générés comme les

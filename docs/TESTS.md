@@ -645,6 +645,12 @@ Vérifier que l'effet décrit dans `docs/TESTS_VALIDES.md` (section « Référen
       (9999 dégâts autour : fuir avec un Magic Mirror)
 - [ ] Taming proposé : rester dans l'eau du Sunken Sea près de lui
 
+## 22. Lot du 30/11 (14) : Genesis
+
+- [ ] **Genesis** : vendre à l'Archmage les âmes de Carcinogen, Ionogen, Hydrogen, Phytogen, Pathogen et Oxygen (Cheat Sheet
+      pour les âmes) → message « And on the Seventh Day... », puis les six boss arrivent l'un après l'autre ; après Oxygen,
+      message de l'Elemental Ending
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (30/11) **Hydrogen** : Taming proposé (rester dans l'eau du Sunken Sea près de lui).
