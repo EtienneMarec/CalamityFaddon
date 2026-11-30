@@ -6516,6 +6516,19 @@ Projectiles: {
 	YharimWormFireball: {
 		DisplayName: Fireball
 	}
+
+	DerellectSpark: {
+		DisplayName: Spark
+	}
+	DerellectLaser: {
+		DisplayName: Death Laser
+	}
+	SignalBeam: {
+		DisplayName: Signal Beam
+	}
+	DronePulse: {
+		DisplayName: Electric Pulse
+	}
 }
 
 Stamina.Gauge: "Stamina: {0}/{1}"
@@ -7452,6 +7465,14 @@ NPCs: {
 	}
 	YharimWormTail: {
 		DisplayName: Yharim Worm
+	}
+
+	TheDerellect: {
+		DisplayName: The Derellect
+		Bestiary: A damaged mechanical brain kept alive by its Signal Drones. It sputters, stalls and sparks.
+	}
+	SignalDrone: {
+		DisplayName: Signal Drone
 	}
 }
 

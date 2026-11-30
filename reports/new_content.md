@@ -980,7 +980,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [ ] Serial Designation N — addon: Sloome
 - [ ] Sigmund — addon: Catalyst
 - [ ] The Cauldron
-- [ ] The Derellect — addon: Calamity: Community Remix
+- [x] The Derellect — addon: Calamity: Community Remix
 - [ ] The Forbidden Lantern — addon: Calamity: Tales of the Aquatic
 - [x] The Inventors — addon: Community Content Remix
 - [ ] The Magnificent Lightning Avian

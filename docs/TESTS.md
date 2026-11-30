@@ -675,6 +675,13 @@ Vérifier que l'effet décrit dans `docs/TESTS_VALIDES.md` (section « Référen
 - [ ] **Polyphemalus** : faire 70 tours autour de lui sans le frapper (compteur « x/70 » comme l'Eye of Cthulhu ; un tour
       dans l'autre sens remet à zéro)
 
+## 27. Lot du 30/11 (18) : The Derellect
+
+- [ ] **The Derellect** (Mechanical Worm avec une Bloody Vein dans l'inventaire) : cerveau robotique qui cale et crachote ;
+      10 drones qui le soignent et attaquent (rangées reliées, lasers, salves, ligne qui fonce) ; à mi-drones, les drones à
+      0 PV foncent et explosent ; sans drones : étincelles au sol, rayon vertical, vague de lasers
+- [ ] Taming (page) : 100 coups de clé à molette (Red Wrench...) sur lui
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (30/11) **Hydrogen** : Taming proposé (rester dans l'eau du Sunken Sea près de lui).

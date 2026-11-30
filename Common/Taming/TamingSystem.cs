@@ -160,7 +160,10 @@ namespace CalamityFandom.Common.Taming
                 ModContent.NPCType<CalamityMod.NPCs.SlimeGod.EbonianPaladin>(), ModContent.NPCType<CalamityMod.NPCs.SlimeGod.CrimulanPaladin>(),
                 ModContent.NPCType<CalamityMod.NPCs.SlimeGod.SplitEbonianPaladin>(), ModContent.NPCType<CalamityMod.NPCs.SlimeGod.SplitCrimulanPaladin>());
             Add("Wall of Flesh", 1, 0, NPCID.WallofFlesh, NPCID.WallofFleshEye);
-            // Hardmode. TODO : The Derellect (inventé)
+            // Hardmode
+            // « Perform 100 "true melee hits" on the Derellect with a Wrench » (Content/NPCs/Derellect : DerellectWrench)
+            Add(Content.NPCs.Derellect.TheDerellect.TamingKey, 100, 1, ModContent.NPCType<Content.NPCs.Derellect.TheDerellect>(),
+                ModContent.NPCType<Content.NPCs.Derellect.SignalDrone>());
             Add("Queen Slime", 100, 1, NPCID.QueenSlimeBoss);
             Add("Cryogen", 180, 1, ModContent.NPCType<Cryogen>());
             // « Lead Pyrogen into the Surface Snow biome » (Content/NPCs/Pyrogen, boss inventé)

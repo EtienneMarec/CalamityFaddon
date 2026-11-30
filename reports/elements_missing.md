@@ -2,7 +2,7 @@
 
 _Généré par l'auto-test._ Contenu pas encore créé, ou nom différent.
 
-## PNJ (52)
+## PNJ (51)
 
 - Aetherial Guardian, Olistene
 - Amazon
@@ -42,7 +42,6 @@ _Généré par l'auto-test._ Contenu pas encore créé, ou nom différent.
 - Soul of the Eternal Intellect of Infinite Verboten Knowledge
 - Starborn Princess
 - The Cauldron
-- The Derellect
 - The Fallen Ascended Master, Xeroc
 - The Forbidden Lantern
 - The Magnificent Lightning Avian

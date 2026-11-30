@@ -3120,6 +3120,25 @@ argent de l'infobox (90 platine...).
 - (30/11) **Polyphemalus** : la page Taming le cite (« Perform 70 laps around polyphemalus ») ; le concours de regards
   proposé le 20/11 est remplacé par 70 tours, même règle que l'Eye of Cthulhu (code commun `TamingMethods.Laps`).
 
+### Lot du 30/11 (18) : The Derellect (`Content/NPCs/Derellect/`)
+
+Page d'addon (Community Remix) traitée comme les autres ; écrit d'après la page seule. Les deux modes ; valeurs de
+l'infobox ; butin par WikiLoot (Soul of Plight, Hallowed Bar ; Neuralink, Lobotomy, masque, trophée sans page).
+
+- Invocation : utiliser un Mechanical Worm avec une Bloody Vein (le familier de Calamity) équipée ou dans l'inventaire (le Worm
+  est consommé, pas de Destroyer).
+- **[choix]** Signal Drones : 10 (12 en Revengeance ; « 0 » en Expert lu comme une coquille), 1500 PV (2200 / 2700 / 3000),
+  dégâts des étincelles ; tant qu'il en reste, chaque drone soigne le boss de 0,05 % de sa vie par seconde.
+- **[choix]** Attaques des drones (phases 1-2) : rangées autour du joueur reliées par une impulsion (Electrified) puis ruée
+  du boss ; le drone de tête tire 2 lasers, les autres derrière (le ricochet sur les drones n'est pas fait) ; salves
+  depuis le bas de l'écran (2 / 3 / 4 fois) ; ligne qui tourne puis fonce ; Revengeance : deux anneaux et lasers vers
+  l'intérieur. Phase 2 : lasers +25 %, un drone à 0 PV devient invincible, fonce et explose au contact ou sur un bloc.
+- Phase 3 : 16 étincelles qui restent 10 s au sol (20 s en Revengeance), Signal Beam vertical 2 s avec lasers latéraux,
+  vague de 15 lasers qui descend avec un trou de deux colonnes. Expert : téléportation toutes les 8 s ; Revengeance :
+  furieux sous 25 %. **[technique]** La phase des prises de Death Mode n'est pas faite.
+- Taming (page) : 100 coups avec une clé à molette (Red, Blue, Green, Yellow, Multicolor Wrench) dont l'arc touche le boss
+  (un par coup) ; les clés ne blessent pas, donc pas d'échec du Taming.
+
 ### Blocs fabriqués (20/11, `tools/gen_items.py`)
 
 - **[technique]** Les blocs qu'une recette du wiki fabrique et dont le wiki montre le bloc posé sont générés comme les
