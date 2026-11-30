@@ -2,7 +2,7 @@
 
 _Généré par l'auto-test._ Contenu pas encore créé, ou nom différent.
 
-## PNJ (53)
+## PNJ (52)
 
 - Aetherial Guardian, Olistene
 - Amazon
@@ -55,7 +55,6 @@ _Généré par l'auto-test._ Contenu pas encore créé, ou nom différent.
 - XB-10 HuY
 - XC-39 "Oizys"
 - XP-00 Hypnos
-- Yharim Worm
 - Youkai Miko
 
 ## Objets (51)

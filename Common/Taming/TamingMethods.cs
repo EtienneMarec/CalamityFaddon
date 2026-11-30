@@ -56,6 +56,34 @@ namespace CalamityFandom.Common.Taming
             };
         }
 
+        /// <summary>Tours autour du boss (Eye of Cthulhu, Polyphemalus) : f.Progress = tours complets dans le même sens.</summary>
+        private static void Laps(Entry e, Fight f, NPC npc, Player p)
+        {
+            // [validé 31/10] Seul le mouvement du joueur compte : angle de son ancienne et de sa nouvelle position,
+            // vues depuis la même position de l'œil (ses charges ne font ni tourner ni annuler le compteur).
+            // f.B : angle cumulé (signé), f.C : plus grand |f.B| atteint dans ce sens.
+            Vector2 oldCenter = p.oldPosition + p.Size / 2f;
+            float turned = MathHelper.WrapAngle((p.Center - npc.Center).ToRotation() - (oldCenter - npc.Center).ToRotation());
+            f.B += turned;
+            f.C = Math.Max(f.C, Math.Abs(f.B));
+            // [validé 31/10] Changement de sens : un tour entier en arrière remet le compteur à zéro (un quart de tour
+            // laissait les esquives des charges de l'œil effacer les tours)
+            if (Math.Abs(f.B) < f.C - MathHelper.TwoPi)
+            {
+                bool hadProgress = f.Progress > 0f || f.C > MathHelper.Pi;
+                f.B = f.C = 0f;
+                f.Progress = 0f;
+                f.ShownQuarter = 0;
+                if (hadProgress)
+                    CombatText.NewText(npc.Hitbox, Color.OrangeRed, $"↺ 0/{(int)e.Goal}", true);
+                return;
+            }
+            float circles = (float)Math.Floor(Math.Abs(f.B) / MathHelper.TwoPi);
+            if (circles > f.Progress)
+                CombatText.NewText(npc.Hitbox, Color.HotPink, $"{(int)circles}/{(int)e.Goal}");
+            f.Progress = circles;
+        }
+
         public static void Tick(Entry e, Fight f, NPC npc)
         {
             Player p = TamingSystem.Nearest(npc);
@@ -115,11 +143,6 @@ namespace CalamityFandom.Common.Taming
                     if (p != null && p.ZoneBeach && !p.Calamity().ZoneSulphur)
                         f.Progress++;
                     break;
-                // [choix] Polyphemalus : concours de regards (la nuit, tourné vers lui, à moins de 600 px)
-                case "Polyphemalus":
-                    if (p != null && !Main.dayTime && p.Distance(npc.Center) < 600f && Math.Sign(npc.Center.X - p.Center.X) == p.direction)
-                        f.Progress++;
-                    break;
                 // « Lead the Wall of Bronze to the opposite side of the world » : [choix] il arrive à 100 blocs du bord opposé
                 case "The Wall of Bronze":
                     if (npc.ai[0] != 0f && (npc.ai[0] > 0f ? npc.Center.X > Main.maxTilesX * 16f - 1600f : npc.Center.X < 1600f))
@@ -157,31 +180,10 @@ namespace CalamityFandom.Common.Taming
                     break;
                 // « Make 30 circles around the Eye of Cthulhu. All circles must be in the same direction »
                 case "Eye of Cthulhu":
-                    // [validé 31/10] Seul le mouvement du joueur compte : angle de son ancienne et de sa nouvelle position,
-                    // vues depuis la même position de l'œil (ses charges ne font ni tourner ni annuler le compteur).
-                    // f.B : angle cumulé (signé), f.C : plus grand |f.B| atteint dans ce sens.
-                    if (p == null)
-                        break;
-                    Vector2 oldCenter = p.oldPosition + p.Size / 2f;
-                    float turned = MathHelper.WrapAngle((p.Center - npc.Center).ToRotation() - (oldCenter - npc.Center).ToRotation());
-                    f.B += turned;
-                    f.C = Math.Max(f.C, Math.Abs(f.B));
-                    // [validé 31/10] Changement de sens : un tour entier en arrière remet le compteur à zéro (un quart de tour
-                    // laissait les esquives des charges de l'œil effacer les tours)
-                    if (Math.Abs(f.B) < f.C - MathHelper.TwoPi)
-                    {
-                        bool hadProgress = f.Progress > 0f || f.C > MathHelper.Pi;
-                        f.B = f.C = 0f;
-                        f.Progress = 0f;
-                        f.ShownQuarter = 0;
-                        if (hadProgress)
-                            CombatText.NewText(npc.Hitbox, Color.OrangeRed, $"↺ 0/{(int)e.Goal}", true);
-                        break;
-                    }
-                    float circles = (float)Math.Floor(Math.Abs(f.B) / MathHelper.TwoPi);
-                    if (circles > f.Progress)
-                        CombatText.NewText(npc.Hitbox, Color.HotPink, $"{(int)circles}/{(int)e.Goal}");
-                    f.Progress = circles;
+                // « Perform 70 laps around polyphemalus » (page Taming, 30/11 ; avant : concours de regards proposé faute de l'avoir vu)
+                case "Polyphemalus":
+                    if (p != null)
+                        Laps(e, f, npc, p);
                     break;
                 // « Lead the Wall of Flesh to the Guide ... at most 50 blocks from each other ... the eyes and/or the mouth »
                 case "Wall of Flesh":

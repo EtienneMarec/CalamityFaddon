@@ -3104,6 +3104,22 @@ trophée n'ont pas de page). Invocation : Puffy Abomination (recette du wiki) à
 - Taming (page) : pendant une ruée (B ou D), traverser au moins 12 blocs de nuage (Cloud, Rain Cloud, Snow Cloud) compte
   une fois ; 10 fois, pas en phase 3. Les deux modes.
 
+### Lot du 30/11 (17) : Yharim Worm (`Content/NPCs/YharimWorm/`)
+
+Boss secret après le Moon Lord ; les deux modes ; vie et dégâts de l'infobox (Death = Revengeance, pas de 4e valeur),
+argent de l'infobox (90 platine...).
+
+- Invocation : clic droit sur la Codebreaker ou l'Altar of the Accursed en tenant un Worm (consommé), après le Moon Lord.
+- **[choix]** 100 segments (sprite du wiki, même image pour tous, queue assombrie) ; tête : 17 px par image (26 sous 50 %),
+  virage 0,04 (0,07) ; épée vers le joueur toutes les 70 images (45) ; après 5 s, un segment sur cinq tire une petite boule de
+  feu du Lunatic Cultist (On Fire! 3 s) en vague toutes les 4 s ; queue : une épée au hasard toutes les 50 images.
+- Taming (page) : « Give the Yharim Worm a True Tyrant's Ultisword » (la Defiled Greatsword renommée) : l'épée jetée au sol que
+  la tête touche est avalée et le ver est apprivoisé.
+- TODO : « the ability to fight Godseeker, Yharim » (le boss n'existe pas encore).
+
+- (30/11) **Polyphemalus** : la page Taming le cite (« Perform 70 laps around polyphemalus ») ; le concours de regards
+  proposé le 20/11 est remplacé par 70 tours, même règle que l'Eye of Cthulhu (code commun `TamingMethods.Laps`).
+
 ### Blocs fabriqués (20/11, `tools/gen_items.py`)
 
 - **[technique]** Les blocs qu'une recette du wiki fabrique et dont le wiki montre le bloc posé sont générés comme les

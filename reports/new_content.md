@@ -999,7 +999,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [ ] XC-39 "Oizys" — stub; addon: Calamity: Community Remix
 - [ ] XP-00 Hypnos
 - [ ] Xernocaloxusatros — addon: Wrath of the Mammoth
-- [ ] Yharim Worm
+- [x] Yharim Worm
 
 ## Potion (60)
 

@@ -136,8 +136,8 @@ namespace CalamityFandom.Common.Taming
             Add("King Slime", 300 * 60, 0, NPCID.KingSlime);
             // [choix] Acidsighter (absent de la page Taming) : le garder dans l'Océan propre (pas la Sulphurous Sea), 20 s cumulées
             Add(Content.NPCs.Acidsighter.Acidsighter.TamingKey, 20 * 60, 0, ModContent.NPCType<Content.NPCs.Acidsighter.Acidsighter>());
-            // [choix] Polyphemalus (absent de la page Taming) : un concours de regards, 20 s la nuit face à lui à moins de 600 px
-            Add(Content.NPCs.Polyphemalus.Polyphemalus.TamingKey, 20 * 60, 1, ModContent.NPCType<Content.NPCs.Polyphemalus.Polyphemalus>());
+            // « Perform 70 laps around polyphemalus » (page Taming ; corrigé le 30/11, la ligne avait échappé au 20/11)
+            Add(Content.NPCs.Polyphemalus.Polyphemalus.TamingKey, 70, 1, ModContent.NPCType<Content.NPCs.Polyphemalus.Polyphemalus>());
             // [choix] Grand Thunder Cnidrion (absent de la page Taming) : un Cnidrion craint l'eau ; le garder 15 s dans l'Océan
             Add(Content.NPCs.GrandThunderCnidrion.GrandThunderCnidrion.TamingKey, 15 * 60, 0, ModContent.NPCType<Content.NPCs.GrandThunderCnidrion.GrandThunderCnidrion>());
             Add("Desert Scourge", 180, 0, ModContent.NPCType<DesertScourgeHead>(), ModContent.NPCType<DesertScourgeBody>(), ModContent.NPCType<DesertScourgeTail>());
@@ -209,7 +209,10 @@ namespace CalamityFandom.Common.Taming
             Add("The Dragonfolly", 1, 1, ModContent.NPCType<Dragonfolly>());
             Add("Lunatic Cultist", 1, 1, NPCID.CultistBoss);
             Add("Moon Lord", 1, 1, NPCID.MoonLordCore, NPCID.MoonLordHead, NPCID.MoonLordHand);
-            // Après le Moon Lord. TODO : Yharim Worm, XP-00 Hypnos (inventés)
+            // Après le Moon Lord. TODO : XP-00 Hypnos (inventé)
+            // « Give the Yharim Worm a True Tyrant's Ultisword » (Content/NPCs/YharimWorm : l'épée posée que la tête avale)
+            Add(Content.NPCs.YharimWorm.YharimWormHead.TamingKey, 1, 2, ModContent.NPCType<Content.NPCs.YharimWorm.YharimWormHead>(),
+                ModContent.NPCType<Content.NPCs.YharimWorm.YharimWormBody>(), ModContent.NPCType<Content.NPCs.YharimWorm.YharimWormTail>());
             // « Lead the Wall of Bronze to the opposite side of the world » (Content/NPCs/WallofBronze, boss inventé)
             Add(Content.NPCs.WallofBronze.TheWallofBronze.TamingKey, 1, 2, ModContent.NPCType<Content.NPCs.WallofBronze.TheWallofBronze>());
             Add("Profaned Guardians", 1, 2, ModContent.NPCType<ProfanedGuardianCommander>(), ModContent.NPCType<ProfanedGuardianDefender>(),

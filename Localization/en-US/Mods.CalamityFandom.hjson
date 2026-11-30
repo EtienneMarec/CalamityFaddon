@@ -6509,6 +6509,13 @@ Projectiles: {
 	RainDrop: {
 		DisplayName: Rain
 	}
+
+	YharimWormSword: {
+		DisplayName: Yharimsword
+	}
+	YharimWormFireball: {
+		DisplayName: Fireball
+	}
 }
 
 Stamina.Gauge: "Stamina: {0}/{1}"
@@ -7434,6 +7441,17 @@ NPCs: {
 	}
 	RaincloudAlt: {
 		DisplayName: Raincloud
+	}
+
+	YharimWormHead: {
+		DisplayName: Yharim Worm
+		Bestiary: The cloning of Yharim has been taken too far!
+	}
+	YharimWormBody: {
+		DisplayName: Yharim Worm
+	}
+	YharimWormTail: {
+		DisplayName: Yharim Worm
 	}
 }
 

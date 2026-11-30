@@ -664,6 +664,17 @@ Vérifier que l'effet décrit dans `docs/TESTS_VALIDES.md` (section « Référen
       désespoir avant de mourir ; butin : Aerialite Ore
 - [ ] Taming (page) : construire un tas de blocs de nuage et le laisser foncer dedans 10 fois (avant 33 %)
 
+## 25. Lot du 30/11 (17) : Yharim Worm
+
+- [ ] **Yharim Worm** (après le Moon Lord : clic droit avec un Worm sur la Codebreaker ou l'Altar of the Accursed) : ver de
+      100 Yharim, épées, boules de feu des segments, queue qui lance des épées partout, plus rapide sous 50 %
+- [ ] Taming (page) : jeter une True Tyrant's Ultisword par terre sur son chemin, la tête l'avale
+
+## 26. Correctif du 30/11 : Taming de Polyphemalus
+
+- [ ] **Polyphemalus** : faire 70 tours autour de lui sans le frapper (compteur « x/70 » comme l'Eye of Cthulhu ; un tour
+      dans l'autre sens remet à zéro)
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (30/11) **Hydrogen** : Taming proposé (rester dans l'eau du Sunken Sea près de lui).
@@ -682,8 +693,8 @@ Vérifier que l'effet décrit dans `docs/TESTS_VALIDES.md` (section « Référen
 - [ ] (29/11) **The Wall of Bronze** : Taming de la page (« Lead the Wall of Bronze to the opposite side of the world ») =
       il arrive à 100 blocs du bord opposé sans avoir été frappé ; l'Ancient Console se pêche (1 sur 20, lave du Crag,
       après Yharon) faute de génération du monde. À valider.
-- [ ] (20/11) **Polyphemalus** : la page Taming ne le cite pas ; proposition faite (concours de regards : 20 s la nuit, face à
-      lui, à moins de 600 px).
+- [x] (20/11, résolu le 30/11) **Polyphemalus** : la page Taming le cite bien : « Perform 70 laps around polyphemalus » ;
+      appliqué (comme les tours de l'Eye of Cthulhu), le concours de regards proposé est retiré.
 - [ ] (20/11) **Seraph Tracers** : le Fandom les appelle « Celestial Tracers » (redirection, `reports/renames.md`). Renommer
       l'objet de Calamity comme Graydron / Murasama ? Pour l'instant, alias pour les recettes seulement.
 
