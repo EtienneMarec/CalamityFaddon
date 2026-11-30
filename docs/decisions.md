@@ -906,7 +906,7 @@ l'effet, vulnérable = 200 %). Tout le reste est un choix, réglable dans `Commo
 - **[choix]** (nuit du 29/10) Effets de Shortflurry de ces armes (phrases de la page Shortstrike, en données dans
   `tools/shortstrike_extra.json`) : « vertical beams of holy light » (Caliburn) = un rayon de la True Caliburn vers le
   haut et un vers le bas depuis l'ennemi touché, moitié des dégâts ; « Hits spawn a beam » (True Caliburn, True Night's
-  Stabber, Terra Shiv) = rayon `ShortflurryBeam` qui part de l'ennemi touché dans le prolongement du coup, perce sans
+  Stabber, Terra Shiv) = rayon `ShortflurryBeam` qui part du bout de l'épée (30/11, 2e retour) dans le prolongement du coup, perce sans
   fin, à la longueur de la page (20, 15, 30 blocs), avec l'image du rayon de l'arme ; en route : colonnes de lumière
   tous les 4 blocs (True Caliburn, « as it travels » sans distance : [choix]), boules de feu maudites vanilla tous les
   5 blocs (True Night's Stabber) ; « heals nearby players » = soigne le joueur qui l'a lancé ; Terra Shiv : 3 rayons à
@@ -1308,7 +1308,8 @@ l'effet, vulnérable = 200 %). Tout le reste est un choix, réglable dans `Commo
   elle s'arrête (page) ; rappel par clic droit comme le vieux code (la page décrit un rappel lent en maintenant le clic,
   rapide en le relâchant : pas fait). Sea Urchin : Venom 2 s au contact (vieux code, absent de la page), insensible à
   Kami Flu (page). **[technique]** Pas de bannière pour le Sea Urchin (la tuile de bannières de Calamity a changé).
-- **[choix]** **Cosmic Elemental** (`CosmicElemental.cs`, 13/11) : code de 2.0.1.005 (IA du Granite Elemental, une chance
+- **[choix]** **Cosmic Elemental** (`CosmicElemental.cs`, 13/11) : code de 2.0.1.005 (IA du Granite Elemental, **traverse les
+  murs** comme lui : ajouté le 30/11, 2e retour, il restait bloqué ; une chance
   sur cent du taux des cavernes), butin de la page (Bone Sword 4 %, Starfury 2 %, Enchanted Sword 1 %, Arkhalis 0,5 % ; le
   vieux code donnait 5 %, 2 %, 2 % et un Terragrim), immunités de la page (Confused, Poisoned, Kami Flu). Cosmic Stone et
   Arcanoid Orb pas encore dans le mod (TODO). Pas de bannière, comme le Sea Urchin. Écartés : **Astral Ice** (existe
@@ -2740,8 +2741,9 @@ lapin, oiseau), image fixe du wiki retournée selon le sens. Butin des infobox p
 
 ### Retours de test du 30/11 (lots du 29/10 au 19/11)
 
-- **[validé]** (30/11) Shortflurry de la True Caliburn, du True Night's Stabber et de la Terra Shiv : le rayon part de
-  l'ennemi touché **dans la direction de l'estoc** du clone (avant : direction joueur → ennemi).
+- **[validé]** (30/11) Shortflurry de la True Caliburn, du True Night's Stabber et de la Terra Shiv : le rayon part
+  **dans la direction de l'estoc** du clone (avant : direction joueur → ennemi), **[validé]** (30/11, 2e retour) **du bout de l'épée**
+  (avant : de l'ennemi touché ; bout = centre du clone + demi-diagonale du sprite de l'arme).
 - **[validé]** (30/11) Bittercold Staff : pics plus dispersés. **[choix]** éventail de 36° autour du curseur (±4° de hasard,
   vitesse 85-110 %) ; le nombre de pics (2 à 5) ne change pas.
 - **[validé]** (30/11) Hell Burst tenu comme un bâton, pointé vers le curseur (avant : balancé comme une épée).
@@ -2753,9 +2755,11 @@ lapin, oiseau), image fixe du wiki retournée selon le sens. Butin des infobox p
 - Dualpoon / Triploon :
   - **[choix]** un ennemi touché fait revenir le harpon au lieu de le détruire (chaque ennemi touché une fois par harpon), le
     harpon n'est plus invisible au départ et ne disparaît qu'arrivé à la main ; les harpons partent en éventail de la
-    main à la vitesse de l'arme (20) : l'ancien code les lançait à 40 / 30 px par image, trop vite pour être vus ;
-  - **[choix, à valider]** chaîne du Harpoon vanilla en **Calamity++** (demandé le 30/11) ; en **Full Fandom**, pas de
-    chaîne : la Trivia des deux pages dit « Unlike the Harpoon, the Dualpoon has no visible chains ».
+    main ;
+  - **[validé]** (30/11, 2e retour) tirs **parallèles** comme dans le code d'origine (départs en éventail autour de la main, même
+    direction, 40 / 30 px par image) : l'éventail de directions essayé le 30/11 était trop écarté ;
+  - **[validé]** (30/11, 2e retour) **pas de chaîne**, dans les deux modes (Trivia : « no visible chains » ; la chaîne du Harpoon
+    essayée en Calamity++ le 30/11 est retirée).
 - **[validé]** (30/11) Plague Hive : en Calamity++, infobulle qui décrit tout l'effet (aura de 20 blocs, Plague et Plague
   Seekers, abeilles fortes, immunité à la Plague ; clé `PlusTooltip`) ; en Full Fandom, celle de la page.
 - **[technique]** Devastation : les décharges restaient sur place et blessaient jusqu'à la fin de leur durée (l'IA de flèche
@@ -2797,8 +2801,10 @@ page). Cookie Bunny : pertes divisées par deux (sauf Stylist / Zoologist, qui v
 - **[choix]** Fin de la Panic Attack : la jauge repart pleine (la page ne dit pas comment elle remonte, à part la mort et
   la reconnexion).
 - Panic Attack (9 s, infobox) : frottement horizontal à 15 %, plus aucun dash (Calamity et vanilla), écran violet sombre
-  pulsé avec des fissures dessinées (**[technique]** pas de vrai shader). Jauge : image « Stamina bar » du wiki à 2×,
-  déplaçable comme les autres (position dans la config client).
+  pulsé avec des fissures dessinées (**[technique]** pas de vrai shader). Jauge : image « Stamina bar » du wiki à 1×
+  (**[validé]** 30/11, 2e retour : à 2× elle était trop grande ; de la largeur de la jauge de Shortstrike, juste dessous, Y par
+  défaut 9,75 % au lieu de 11,5 %, une ancienne position par défaut est remplacée), déplaçable comme les autres
+  (position dans la config client).
 - **Dark Statis** (remplace l'ennemi généré sans comportement) : 20 à 40 s après la 3e Panic Attack d'une vie.
   - **[choix]** Sort du sol à 25 blocs du joueur ; cercle de 12 flammes de peste (0,5 % de la vie maximale) ;
     poursuite (16 / 9 / 4 / 0,4 px par image selon la distance) ; 1,5 s à moins de 14 blocs → arrêt de 0,66 s, son,
@@ -2817,7 +2823,7 @@ page). Cookie Bunny : pertes divisées par deux (sauf Stylist / Zoologist, qui v
   manque. **[technique]** Le flou d'écran n'est pas fait.
 - Pas fait : Demon Trophy (les « Future bosses » n'existent pas), Coco's Feather (pas de page).
 
-### Lot du 30/11 (2) : armes (`Content/Items/Weapons/Lot1130/`, Redtide Spear dans `Content/Legacy/`)
+### Lot du 30/11, 2e retour : armes (`Content/Items/Weapons/Lot1130/`, Redtide Spear dans `Content/Legacy/`)
 
 Valeurs des infobox ; les deux modes. Sources absentes (TODO avec elles) : Goozma, le Snowman, Pandora, le Wulfrum
 Megamechwyrm, Umbrus, XB-10 Nortazzo. Pages `{{historical content}}` laissées de côté (règle du 29/10) : Aeries, Ancient

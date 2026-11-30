@@ -17,9 +17,13 @@ namespace CalamityFandom.Common.Config
         public const float DefaultShortstrikePosX = 46.25f;
         public const float DefaultShortstrikePosY = 7.2222223f;
 
-        /// <summary>Jauge d'endurance (Stamina Meter) : sous la jauge de Shortstrike, au même X.</summary>
+        /// <summary>
+        /// Jauge d'endurance (Stamina Meter) : juste sous la jauge de Shortstrike, au même X (retour du 30/11, 2e retour : taille 1×,
+        /// remontée ; avant 11,5).
+        /// </summary>
         public const float DefaultStaminaPosX = 46.25f;
-        public const float DefaultStaminaPosY = 11.5f;
+        public const float DefaultStaminaPosY = 9.75f;
+        private const float OldDefaultStaminaPosY = 11.5f;
 
         /// <summary>Première position par défaut (sous l'adrénaline) : remplacée si le joueur ne l'avait pas changée.</summary>
         private const float OldDefaultPosX = 35.77406f, OldDefaultPosY = 13.117703f;
@@ -64,6 +68,8 @@ namespace CalamityFandom.Common.Config
                 ShortstrikeMeterPosX = DefaultShortstrikePosX;
                 ShortstrikeMeterPosY = DefaultShortstrikePosY;
             }
+            if (System.Math.Abs(StaminaMeterPosX - DefaultStaminaPosX) < 0.001f && System.Math.Abs(StaminaMeterPosY - OldDefaultStaminaPosY) < 0.001f)
+                StaminaMeterPosY = DefaultStaminaPosY;
         }
     }
 }

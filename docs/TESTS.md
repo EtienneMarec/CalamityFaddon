@@ -15,33 +15,14 @@ gauche : l'appliquer à soi et à l'ennemi le plus proche).
 
 ---
 
-## 1. Corrections du 30/11 à revérifier
+## 1. Corrections à revérifier
 
-- [ ] **True Caliburn, True Night's Stabber, Terra Shiv** : pendant le Shortflurry, le rayon part de l'ennemi touché dans la
-      direction de l'estoc (plus dans la direction joueur → ennemi)
-- [ ] **Bittercold Staff** : 2 à 5 pics de glace en éventail bien ouvert (environ 36°) autour du curseur
-- [ ] **Hell Burst** : tenu comme un bâton, pointé vers le curseur
-- [ ] **Fulguration Halberd** (clic droit), **Urchin Spear**, **Marnite Spear** : la lance pointe vers le curseur des deux
-      côtés (même défaut que la Diseased Pike le 22/10 ; la Marnite Spear l'avait aussi)
-- [ ] **Crystal Flare Staff** : flammes de givre bien visibles (plus grandes, lumineuses, traînée de glace) puis explosion
-- [ ] **Dualpoon, Triploon** : harpons visibles même contre un ennemi collé au joueur (ils reviennent après l'avoir touché,
-      chaque ennemi une fois) ; en **Calamity++** : chaîne du Harpoon ; en **Full Fandom** : pas de chaîne (voir les
-      décisions en bas)
-- [ ] **Plague Hive** en Calamity++ : l'infobulle décrit l'aura (20 blocs), la Plague et les Plague Seekers, les abeilles
-      fortes et l'immunité à la Plague ; en Full Fandom : l'infobulle de la page
-- [ ] **Devastation** : les décharges explosent au contact ou près d'un ennemi, puis disparaissent (plus de décharges
-      immobiles qui blessent jusqu'à la fin de leur durée)
-- [ ] **Arctic Arrow** : un zombie, un slime, un ennemi du Crimson touchés sont figés 0,5 s (teinte cyan, poussière de
-      glace) puis repartent ; les boss ne sont pas figés. Même debuff (Glacial State), donc plus fort aussi pour la
-      Temporal Floe Sword, la Mist Arrow de l'Effluvium Bow (Full Fandom), le Glacial Crusher...
-- [ ] **Molecular Manipulator** : un ennemi grandi ou rapetissé a une hitbox à sa nouvelle taille (les coups le touchent
-      sur tout le sprite, ses pieds restent au sol)
-- [ ] **Calamitas' Brew** : l'icône d'Abyssal Flames s'affiche au-dessus du mannequin. Nos autres debuffs aussi, au-dessus
-      des boss et du mannequin (War Cleave, Glacial State, Kami Flu, Demon Flames...) ; jamais ceux des éléments
-- [ ] **Sea Urchin, Cosmic Elemental** (lot du 13/11) : ce sont des **ennemis**, pas des objets (Cheat Sheet → NPC).
-      Sea Urchin : océan (pas la Sulphurous Sea), bondit vers le joueur, Venom au contact, lâche 15 à 25 Urchin Stingers.
-      Cosmic Elemental : rare dans les cavernes, se roule en boule comme un Granite Elemental, Confused au contact, lâche
-      parfois une épée (Bone Sword, Starfury, Enchanted Sword, Arkhalis)
+- [ ] (30/11, 2e retour) **True Caliburn, True Night's Stabber, Terra Shiv** : pendant le Shortflurry, le rayon part **du bout de
+      l'épée** (plus de l'ennemi), dans la direction de l'estoc
+- [ ] (30/11, 2e retour) **Dualpoon, Triploon** : harpons **parallèles** (comme avant le 30/11), **sans chaîne** dans les deux modes ;
+      toujours visibles contre un ennemi collé (ils reviennent après l'avoir touché)
+- [ ] (30/11, 2e retour) **Cosmic Elemental** : vole à travers les murs comme un Granite Elemental (ne reste plus bloqué)
+- [ ] (30/11, 2e retour) **Stamina Meter** : moitié moins grand (largeur de la jauge de Shortstrike), juste sous elle
 - [ ] Plus tard : **Draedon's Remote de jour** → la page appelle la Mechanical Horde, événement pas encore créé (de jour,
       il ne fait rien pour l'instant)
 
@@ -539,9 +520,9 @@ Vérifier que l'effet décrit dans `docs/TESTS_VALIDES.md` (section « Référen
 - [ ] **Chaotic Grapes** : un 8e emplacement de covering apparaît, pour toujours ; **Ashes of the Sunken Sea** (Hardmode,
       ennemis du Sunken Sea) : 2 min plus rapide et plus fort mais critique -50 % et -20 défense, puis 1 h de manque
 
-## 10. Lot du 30/11 (2) : armes
+## 10. Lot du 30/11, 2e retour : armes
 
-- [ ] Lot du 30/11 (2) : Gel Wand, Pearl Gloves, Red Umbrella, Slime Gun EX, Tiny Planet, Mambel-Jambo, Midas' Handshake, Hailstorm, Electrical Discharge, Noxcalibur, Exo Dragonblade, Redtide Spear
+- [ ] Lot du 30/11, 2e retour : Gel Wand, Pearl Gloves, Red Umbrella, Slime Gun EX, Tiny Planet, Mambel-Jambo, Midas' Handshake, Hailstorm, Electrical Discharge, Noxcalibur, Exo Dragonblade, Redtide Spear
 - [ ] **Armes de Goozma** avant puis après Supreme Calamitas (Boss Checklist / Cheat Sheet pour la marquer vaincue) : les
       dégâts et la dernière ligne de l'infobulle changent. Gel Wand (parasite qui fonce et éclate en bulles ; après : plus
       gros, libère 4-5 petits parasites), Pearl Gloves (gant planté ; après : paires de gants qui frappent, clic droit =
@@ -734,9 +715,6 @@ Lot du 30/11 (21) : Exactory Dartshooter, Planetarium, Corrupt Hypno Flute, Quad
 - [ ] (30/11) **Stamina Meter** : dans les deux modes comme la page (en Calamity++, pertes plus douces ?). Et parler aux
       PNJ : la page dit que ça fait baisser la jauge sous le titre « Gaining Stamina » ; appliqué : baisse en Full Fandom,
       hausse en Calamity++. D'accord ?
-- [ ] (30/11) **Dualpoon / Triploon** : tu as demandé la chaîne du Harpoon, mais la Trivia des deux pages dit « Unlike
-      the Harpoon, the Dualpoon has no visible chains ». Appliqué : chaîne en Calamity++, pas de chaîne en Full Fandom.
-      Ou la chaîne dans les deux modes ?
 - [ ] (29/11) **The Wall of Bronze** : Taming de la page (« Lead the Wall of Bronze to the opposite side of the world ») =
       il arrive à 100 blocs du bord opposé sans avoir été frappé ; l'Ancient Console se pêche (1 sur 20, lave du Crag,
       après Yharon) faute de génération du monde. À valider.

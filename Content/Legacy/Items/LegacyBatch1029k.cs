@@ -3,21 +3,18 @@
 // SPDX-FileCopyrightText: 2026 Etienne Marec (adaptation)
 // SPDX-License-Identifier: LicenseRef-Calamity
 using CalamityFandom.Content.Legacy.Projectiles.Ranged;
-using CalamityFandom.Common.Config;
 using Microsoft.Xna.Framework;
-using Microsoft.Xna.Framework.Graphics;
 using Terraria;
 using Terraria.DataStructures;
-using Terraria.GameContent;
 using Terraria.ID;
 using Terraria.ModLoader;
 
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Ranged
 {
     /// <summary>
-    /// Harpons multiples (Dualpoon, Triploon) : N harpons en éventail (18° d'écart) qui vont un peu loin puis reviennent
-    /// au joueur, sans gravité ; chaîne du Harpoon en Calamity++ seulement ([choix] du 30/11 : la Trivia dit « no visible
-    /// chains », gardé en Full Fandom). TODO : l'Agent (PNJ inventé du wiki) les donne aussi.
+    /// Harpons multiples (Dualpoon, Triploon) : N harpons parallèles qui vont un peu loin puis reviennent au joueur, sans
+    /// gravité ni chaîne visible (Trivia ; [validé] le 30/11, 2e retour, dans les deux modes). TODO : l'Agent (PNJ inventé du wiki)
+    /// les donne aussi.
     /// </summary>
     public abstract class MultiHarpoon : ModItem
     {
@@ -33,10 +30,12 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Ranged
             bool canHit = Collision.CanHit(center, 0, 0, center + dir, 0, 0);
             for (int i = 0; i < Count; i++)
             {
-                // Chaque harpon part de la main dans sa direction de l'éventail (18° d'écart)
-                Vector2 spread = dir.RotatedBy(MathHelper.Pi * 0.1f * (i - (Count - 1f) / 2f));
-                Vector2 start = canHit ? center + spread * 0.5f : center;
-                Projectile.NewProjectile(source, start, spread.SafeNormalize(Vector2.UnitX) * velocity.Length(), type, damage, knockback, player.whoAmI);
+                // Tirs parallèles, départs en éventail autour de la main (code d'origine ; retour du 30/11, 2e retour : l'éventail de
+                // directions du 30/11 était trop écarté)
+                Vector2 offset = dir.RotatedBy(MathHelper.Pi * 0.1f * (i - (Count - 1f) / 2f));
+                if (!canHit)
+                    offset -= dir;
+                Projectile.NewProjectile(source, center + offset, dir, type, damage, knockback, player.whoAmI);
             }
             return false;
         }
@@ -160,29 +159,6 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Ranged
             Projectile.ai[0] = 1f;
             Projectile.velocity = oldVelocity;
             return false;
-        }
-
-        public override bool PreDraw(ref Color lightColor)
-        {
-            if (Projectile.alpha >= 255 || FandomMode.IsFull)
-                return true;
-            // Chaîne du Harpoon vanilla, de la main du joueur au harpon
-            Player player = Main.player[Projectile.owner];
-            Vector2 hand = player.RotatedRelativePoint(player.MountedCenter, true);
-            Texture2D chain = TextureAssets.Chain.Value;
-            Vector2 pos = Projectile.Center;
-            Vector2 toHand = hand - pos;
-            float rotation = toHand.ToRotation() - MathHelper.PiOver2;
-            float step = chain.Height;
-            int links = (int)(toHand.Length() / step);
-            Vector2 dir = toHand.SafeNormalize(Vector2.Zero);
-            for (int i = 1; i <= links; i++)
-            {
-                Vector2 link = pos + dir * step * i;
-                Main.EntitySpriteDraw(chain, link - Main.screenPosition, null, Lighting.GetColor(link.ToTileCoordinates()), rotation,
-                    chain.Size() / 2f, 1f, SpriteEffects.None, 0);
-            }
-            return true;
         }
     }
 

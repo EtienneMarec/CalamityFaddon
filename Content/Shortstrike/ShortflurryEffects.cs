@@ -52,6 +52,15 @@ namespace CalamityFandom.Content.Shortstrike
                 ? clone.localAI[1].ToRotationVector2()
                 : clone.velocity.SafeNormalize(Vector2.UnitX * owner.direction);
 
+        /// <summary>Bout de l'épée d'un clone : son centre + la demi-diagonale du sprite de l'arme, dans la direction de l'estoc.</summary>
+        private static Vector2 SwordTip(Projectile clone, Vector2 dir)
+        {
+            float reach = ContentSamples.ItemsByType.TryGetValue(WeaponOf(clone), out var weapon)
+                ? new Vector2(weapon.width, weapon.height).Length() / 2f * clone.scale
+                : 20f;
+            return clone.Center + dir * reach;
+        }
+
         /// <summary>Type de l'arme d'un clone (clone dessiné : ai[0] ; clone réel : ShortflurryRealClone).</summary>
         private static int WeaponOf(Projectile clone) =>
             clone.ModProjectile is ShortflurryClone ? (int)clone.ai[0] : clone.GetGlobalProjectile<ShortflurryRealClone>().WeaponType;
@@ -92,9 +101,10 @@ namespace CalamityFandom.Content.Shortstrike
                             clone.damage / 4, 0f, clone.owner, effect.BuffType, (effect.Seconds ?? 3f) * 60);
                         break;
                     case "flurryBeam" when local:
-                        // Rayon qui part de l'ennemi touché, dans la direction de l'estoc (retour du 30/11 : avant, joueur → ennemi)
-                        Vector2 forward = AttackDirection(clone, owner) * effect.Speed;
-                        Projectile.NewProjectile(clone.GetSource_FromThis(), target.Center, forward, ModContent.ProjectileType<ShortflurryBeam>(),
+                        // Rayon dans la direction de l'estoc (retour du 30/11 : avant, joueur → ennemi), qui part du bout de
+                        // l'épée (retour du 30/11, 2e retour : avant, de l'ennemi touché)
+                        Vector2 dir = AttackDirection(clone, owner);
+                        Projectile.NewProjectile(clone.GetSource_FromThis(), SwordTip(clone, dir), dir * effect.Speed, ModContent.ProjectileType<ShortflurryBeam>(),
                             clone.damage, clone.knockBack, clone.owner, WeaponOf(clone));
                         break;
                     case "verticalBeams" when effect.ProjectileType > 0 && local:

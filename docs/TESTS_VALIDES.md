@@ -21,6 +21,30 @@ détail » de `docs/TESTS.md`).
 - [x] (validé 30/11) Lot du 19/11 : ancienne Wulfrum armor (5 casques, plastron, jambières ; rendu porté, bonus d'ensemble).
       Retour du 30/11 : la page « Wulfrum armor » décrit l'armure actuelle, mais les pages des anciennes pièces ont encore leur recette : les deux armures restent
 
+## Corrections du 30/11 (validées le 30/11, 2e retour)
+
+- [x] (validé 30/11, 2e retour) **Bittercold Staff** : 2 à 5 pics de glace en éventail bien ouvert (environ 36°) autour du curseur
+- [x] (validé 30/11, 2e retour) **Hell Burst** : tenu comme un bâton, pointé vers le curseur
+- [x] (validé 30/11, 2e retour) **Fulguration Halberd** (clic droit), **Urchin Spear**, **Marnite Spear** : la lance pointe vers le curseur des deux
+      côtés (même défaut que la Diseased Pike le 22/10 ; la Marnite Spear l'avait aussi)
+- [x] (validé 30/11, 2e retour) **Crystal Flare Staff** : flammes de givre bien visibles (plus grandes, lumineuses, traînée de glace) puis explosion
+- [x] (validé 30/11, 2e retour) **Plague Hive** en Calamity++ : l'infobulle décrit l'aura (20 blocs), la Plague et les Plague Seekers, les abeilles
+      fortes et l'immunité à la Plague ; en Full Fandom : l'infobulle de la page
+- [x] (validé 30/11, 2e retour) **Devastation** : les décharges explosent au contact ou près d'un ennemi, puis disparaissent (plus de décharges
+      immobiles qui blessent jusqu'à la fin de leur durée)
+- [x] (validé 30/11, 2e retour) **Arctic Arrow** : un zombie, un slime, un ennemi du Crimson touchés sont figés 0,5 s (teinte cyan, poussière de
+      glace) puis repartent ; les boss ne sont pas figés. Même debuff (Glacial State), donc plus fort aussi pour la
+      Temporal Floe Sword, la Mist Arrow de l'Effluvium Bow (Full Fandom), le Glacial Crusher...
+- [x] (validé 30/11, 2e retour) **Molecular Manipulator** : un ennemi grandi ou rapetissé a une hitbox à sa nouvelle taille (les coups le touchent
+      sur tout le sprite, ses pieds restent au sol)
+- [x] (validé 30/11, 2e retour) **Calamitas' Brew** : l'icône d'Abyssal Flames s'affiche au-dessus du mannequin. Nos autres debuffs aussi, au-dessus
+      des boss et du mannequin (War Cleave, Glacial State, Kami Flu, Demon Flames...) ; jamais ceux des éléments
+- [x] (validé 30/11, 2e retour) **True Caliburn, True Night's Stabber, Terra Shiv** : le rayon part dans la direction de l'estoc
+      (reste : partir du bout de l'épée, section 1 de `docs/TESTS.md`)
+- [x] (validé 30/11, 2e retour) **Dualpoon, Triploon** : harpons visibles contre un ennemi collé (reste : tirs parallèles et sans
+      chaîne, section 1 de `docs/TESTS.md`)
+- [x] (validé 30/11, 2e retour) **Sea Urchin** : ennemi de l'océan, bondit, Venom, Urchin Stingers
+
 ## Référence : comportement attendu des portages
 
 Descriptions des passes précédentes, gardées pour comparer (ce ne sont plus des cases à cocher ; « (validé) » = déjà vu

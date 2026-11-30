@@ -5141,6 +5141,7 @@ Items: {
 			Revengeance drop
 			'''
 	}
+
 	MagmaBooster: {
 		DisplayName: Magma Booster
 		Tooltip:
@@ -5149,6 +5150,7 @@ Items: {
 			Revengeance drop
 			'''
 	}
+
 	EverInk: {
 		DisplayName: Ever Ink
 		Tooltip:
@@ -5157,10 +5159,12 @@ Items: {
 			Revengeance drop
 			'''
 	}
+
 	StaminaoftheVengeful: {
 		DisplayName: Stamina of the Vengeful
 		Tooltip: Permanently increases Stamina by 500
 	}
+
 	Sunwitch: {
 		DisplayName: Sunwitch
 		Tooltip:
@@ -5171,6 +5175,7 @@ Items: {
 			Permanently increases Stamina by 502
 			'''
 	}
+
 	CookieBunny: {
 		DisplayName: Cookie Bunny
 		Tooltip:
@@ -5179,6 +5184,7 @@ Items: {
 			Permanently reduces Stamina loss by 50%
 			'''
 	}
+
 	ChaoticGrapes: {
 		DisplayName: Chaotic Grapes
 		Tooltip:
@@ -5187,6 +5193,7 @@ Items: {
 			Consuming it does something that cannot be reversed
 			'''
 	}
+
 	AshesoftheSunkenSea: {
 		DisplayName: Ashes of the Sunken Sea
 		Tooltip: These fine crystals feel very powerful
@@ -5202,6 +5209,7 @@ Items: {
 			'''
 		PostSCal: Summons a mature gel parasite that unleashes its children upon death
 	}
+
 	PearlGloves: {
 		DisplayName: Pearl Gloves
 		PreSCal:
@@ -5214,13 +5222,16 @@ Items: {
 			Fires pairs of gloves that punch at enemies
 			Right clicking causes all glove pairs to clap together, unleashing sound waves which stun enemies
 			'''
+		Tooltip: ""
 	}
+
 	RedUmbrella: {
 		DisplayName: Red Umbrella
 		Tooltip: Summons blood gloplets downwards on enemy hits
 		PreSCal: The gel inside prevents it from opening
 		PostSCal: Right click at the weapon's maximum range to open the umbrella and release a storm of gloplets
 	}
+
 	SlimeGunEX: {
 		DisplayName: Slime Gun EX
 		PreSCal:
@@ -5233,7 +5244,9 @@ Items: {
 			Rapidly fires balls of ebonian goop that stick to enemies
 			Right clicking causes all stuck globs to explode, dealing more damage depending on amount of stuck globs
 			'''
+		Tooltip: ""
 	}
+
 	TinyPlanet: {
 		DisplayName: Tiny Planet
 		Tooltip:
@@ -5244,6 +5257,7 @@ Items: {
 			The weapon is already at its full potential
 			'''
 	}
+
 	MambelJambo: {
 		DisplayName: Mambel-Jambo
 		Tooltip:
@@ -5252,14 +5266,17 @@ Items: {
 			Stealth strikes breaks off all 5 pieces held together.
 			'''
 	}
+
 	MidasHandshake: {
 		DisplayName: Midas' Handshake
 		Tooltip: Make it rain
 	}
+
 	Hailstorm: {
 		DisplayName: Hailstorm
 		Tooltip: Hold down the fire button to fire a larger snowball.
 	}
+
 	ElectricalDischarge: {
 		DisplayName: Electrical Discharge
 		Tooltip:
@@ -5268,10 +5285,12 @@ Items: {
 			This buff gives the player increased life regen while standing still and freezes enemies near the player
 			'''
 	}
+
 	Noxcalibur: {
 		DisplayName: Noxcalibur
 		Tooltip: Turns out the most practical use for antimatter is hitting stuff with it.
 	}
+
 	ExoDragonblade: {
 		DisplayName: Exo Dragonblade
 		Tooltip:
@@ -5281,6 +5300,7 @@ Items: {
 			A masterful blade created to slay the draconic phoenix
 			'''
 	}
+
 	RedtideSpear: {
 		DisplayName: Redtide Spear
 		Tooltip:
@@ -5302,6 +5322,7 @@ Items: {
 			Wait, can slimes even have wisdom tooth in the first place..?
 			'''
 	}
+
 	YharimsCurse: {
 		DisplayName: Yharim's Curse
 		Tooltip:
@@ -5312,6 +5333,7 @@ Items: {
 			Why would anyone use this
 			'''
 	}
+
 	CalamitousSoulArtifact: {
 		DisplayName: Calamitous Soul Artifact
 		Tooltip:
@@ -5325,6 +5347,7 @@ Items: {
 			Increases damage based on proximity to enemy
 			'''
 	}
+
 	Catarachedrae: {
 		DisplayName: Catarachedrae
 		Tooltip:
@@ -5338,6 +5361,7 @@ Items: {
 			'Pure evil'
 			'''
 	}
+
 	DrainedCatarachedrae: {
 		DisplayName: Drained Catarachedrae
 		Tooltip:
@@ -5348,6 +5372,7 @@ Items: {
 			'The empty vessel, ready to be used'
 			'''
 	}
+
 	SanguinedCatarachedrae: {
 		DisplayName: Sanguined Catarachedrae
 		Tooltip:
@@ -5359,6 +5384,7 @@ Items: {
 			'The true evil that nature couldn't make'
 			'''
 	}
+
 	EternalPillow: {
 		DisplayName: Eternal Pillow
 		Tooltip:
@@ -5367,6 +5393,7 @@ Items: {
 			Summons a necron elemental to fight for you
 			'''
 	}
+
 	NamelessRat: {
 		DisplayName: Nameless Rat
 		Tooltip:
@@ -5375,6 +5402,7 @@ Items: {
 			Summons a phase elemental to fight for you
 			'''
 	}
+
 	SilverHeart: {
 		DisplayName: Silver Heart
 		Tooltip:
@@ -5383,6 +5411,7 @@ Items: {
 			Summons an agony elemental to aid you
 			'''
 	}
+
 	QuantumFlahiumTranscendentalDevice: {
 		DisplayName: Quantum Flahium Transcendental Device
 		Tooltip:
@@ -5395,6 +5424,7 @@ Items: {
 			Mana Sickness from drinking mana potions is replaced by Mana Burn
 			'''
 	}
+
 	ThrowersGauntlet: {
 		DisplayName: Thrower's Gauntlet
 		Tooltip:
@@ -5418,6 +5448,7 @@ Items: {
 			An ancient curse prevents the rod from being used before Boss Rush is defeated
 			'''
 	}
+
 	UmbrenSprayer: {
 		DisplayName: Umbren Sprayer
 		Tooltip:
@@ -5426,6 +5457,7 @@ Items: {
 			'Kills 99.99% of lesser beings'
 			'''
 	}
+
 	Aurikia5220: {
 		DisplayName: Aurikia-5220
 		Tooltip:
@@ -5440,34 +5472,42 @@ Items: {
 		DisplayName: Celestial Clump
 		Tooltip: Summons an astral creature
 	}
+
 	CuteScales: {
 		DisplayName: Cute Scales
 		Tooltip: Summons a cuter Esserwyrm to follow you around
 	}
+
 	DisgustingSeawater: {
 		DisplayName: Disgusting Seawater
 		Tooltip: Summons a Microbial Cluster to light your way
 	}
+
 	SuspiciousLookingChickenNugget: {
 		DisplayName: Suspicious Looking Chicken Nugget
 		Tooltip: Summons the small...
 	}
+
 	VioletHeartofCalamity: {
 		DisplayName: Violet Heart of Calamity
 		Tooltip: One of the community's many gifts
 	}
+
 	Babilfish: {
 		DisplayName: Babilfish
 		Tooltip: Right click to extract essence
 	}
+
 	ContusionFish: {
 		DisplayName: Contusion Fish
 		Tooltip: Right click to extract essence
 	}
+
 	RoboPuffer: {
 		DisplayName: Robo Puffer
 		Tooltip: Right click to manifest its true potential.
 	}
+
 	ShatteredCarp: {
 		DisplayName: Shattered Carp
 		Tooltip: Right click to extract shatterite ore
@@ -5477,71 +5517,92 @@ Items: {
 		DisplayName: Corpulent Mask
 		Tooltip: 2 melee damage
 	}
+
 	CorpulentChestplate: {
 		DisplayName: Corpulent Chestplate
 		Tooltip: 5 melee damage
 	}
+
 	CorpulentPants: {
 		DisplayName: Corpulent Pants
 		Tooltip: 3 melee damage and 6% increased movement speed
 	}
+
 	CorpulentShoes: {
 		DisplayName: Corpulent Shoes
 		Tooltip: 6% increased movement speed
 	}
+
 	BananaClownMask: {
 		DisplayName: Banana Clown Mask
 		Tooltip: 2 magic damage
 	}
+
 	BananaClownSleeves: {
 		DisplayName: Banana Clown Sleeves
 		Tooltip: 2 magic damage
 	}
+
 	BananaClownPants: {
 		DisplayName: Banana Clown Pants
 		Tooltip: 2 magic damage and 7% increased movement speed
 	}
+
 	BananaClownBoots: {
 		DisplayName: Banana Clown Boots
 		Tooltip: 7% increased movement speed
 	}
+
 	GrarbleWeightedHelm: {
 		DisplayName: Grarble Weighted Helm
 		Tooltip: 5% increased ranged damage
 	}
+
 	GrarblePlatemail: {
 		DisplayName: Grarble Platemail
 		Tooltip: 3% increased ranged critical strike chance
 	}
+
 	GrarbleGreaves: {
 		DisplayName: Grarble Greaves
 		Tooltip: 7% increased movement speed
 	}
+
 	EntropicSkull: {
 		DisplayName: Entropic Skull
 		Tooltip: 40% increased damage, 140 max health and mana.
 	}
+
 	EntropicTunic: {
 		DisplayName: Entropic Tunic
 		Tooltip: 20% increased damage, 60 max health and mana, 40% chance to not waste ammo/mana/consumable Spy weapons.
 	}
+
 	EntropicBoots: {
 		DisplayName: Entropic Boots
 		Tooltip: 60% increased movement speed, 40% chance to not waste ammo/mana/consumable Spy weapons.
 	}
+
 	AnimatronicHead: {
 		DisplayName: Animatronic Head
+		Tooltip: ""
 	}
+
 	AnimatronicTorso: {
 		DisplayName: Animatronic Torso
+		Tooltip: ""
 	}
+
 	AnimatronicLegs: {
 		DisplayName: Animatronic Legs
+		Tooltip: ""
 	}
+
 	AbyssalHelmet: {
 		DisplayName: Abyssal Helmet
 		Tooltip: Reduces breath loss in the abyss
 	}
+
 	AbyssalBodyArmor: {
 		DisplayName: Abyssal Body Armor
 		Tooltip:
@@ -5550,6 +5611,7 @@ Items: {
 			Removes the bleed effect caused by the upper layers of the abyss
 			'''
 	}
+
 	AbyssalGreaves: {
 		DisplayName: Abyssal Greaves
 		Tooltip:
@@ -5558,10 +5620,12 @@ Items: {
 			Grants extra mobility on ice
 			'''
 	}
+
 	HadopelagicHelmet: {
 		DisplayName: Hadopelagic Helmet
 		Tooltip: Reduces breath loss in the abyss
 	}
+
 	HadopelagicBodyArmor: {
 		DisplayName: Hadopelagic Body Armor
 		Tooltip:
@@ -5572,6 +5636,7 @@ Items: {
 			Reduces the defense reduction that the abyss causes
 			'''
 	}
+
 	HadopelagicGreaves: {
 		DisplayName: Hadopelagic Greaves
 		Tooltip:
@@ -5599,6 +5664,7 @@ Items: {
 			Seashatter bullets inflict Suffocation and Wet
 			'''
 	}
+
 	AquarelPistol: {
 		DisplayName: Aquarel Pistol
 		Tooltip:
@@ -5607,6 +5673,7 @@ Items: {
 			Seashatter bullets inflict Suffocation, Wet and Frostbite
 			'''
 	}
+
 	AbysscentPistol: {
 		DisplayName: Abysscent Pistol
 		Tooltip:
@@ -5616,6 +5683,7 @@ Items: {
 			Reaper sharks and its teeth inflict Crush Depth
 			'''
 	}
+
 	LacescentPistol: {
 		DisplayName: Lacescent Pistol
 		Tooltip:
@@ -5624,6 +5692,7 @@ Items: {
 			The stone inflicts Evercold
 			'''
 	}
+
 	BlobfishPlushie: {
 		DisplayName: Blobfish Plushie
 		Tooltip:
@@ -5633,6 +5702,7 @@ Items: {
 			[c/910b01:"It reeks of a dutch NEET's sweat"]
 			'''
 	}
+
 	IncandescentNox: {
 		DisplayName: Incandescent Nox
 		Tooltip:
@@ -5651,6 +5721,7 @@ Items: {
 			After usage, the player won't be able to use the weapon again for 1 minute
 			'''
 	}
+
 	WreathofBelial: {
 		DisplayName: Wreath of Belial
 		Tooltip:
@@ -5659,6 +5730,7 @@ Items: {
 			Stealth strikes cause the wreath to suck in nearby enemies
 			'''
 	}
+
 	HalberdoftheHolidays: {
 		DisplayName: Halberd of the Holidays
 		Tooltip:
@@ -5688,6 +5760,7 @@ Items: {
 			Secondary attack: fires a strong fast dart that causes exo fireballs fall from the sky.
 			'''
 	}
+
 	Planetarium: {
 		DisplayName: Planetarium
 		Tooltip:
@@ -5697,6 +5770,7 @@ Items: {
 			...it will carry your wish to thousands of distant worlds.
 			'''
 	}
+
 	CorruptHypnoFlute: {
 		DisplayName: Corrupt Hypno Flute
 		Tooltip:
@@ -5706,6 +5780,7 @@ Items: {
 			'This was used by an evil clone to hypnotize Pandora and her friends...'
 			'''
 	}
+
 	QuadlensStaff: {
 		DisplayName: Quadlens Staff
 		Tooltip:
@@ -5716,6 +5791,7 @@ Items: {
 			Only one mass can exist
 			'''
 	}
+
 	Vitreomance: {
 		DisplayName: Vitreomance
 		Tooltip:
@@ -6456,328 +6532,109 @@ Projectiles: {
 	PsyMushroom.DisplayName: Glowing Mushroom
 	CodseekerBobber.DisplayName: Bobber
 	RomulusFisher.DisplayName: Romulus
-
-	StatisPlagueFlame: {
-		DisplayName: Plague Flame
-	}
-	StatisExplosion: {
-		DisplayName: Explosion
-	}
-
-	GelParasite: {
-		DisplayName: Gel Parasite
-	}
-	GelBubble: {
-		DisplayName: Gel Bubble
-	}
-	PearlGlove: {
-		DisplayName: Pearl Glove
-	}
-	PearlClap: {
-		DisplayName: Clap
-	}
-	RedUmbrellaSpear: {
-		DisplayName: Red Umbrella
-	}
-	BloodGloplet: {
-		DisplayName: Blood Gloplet
-	}
-	EbonianGoop: {
-		DisplayName: Ebonian Goop
-	}
-	TinyPlanetProj: {
-		DisplayName: Tiny Planet
-	}
-	MambelJamboProj: {
-		DisplayName: Mambel-Jambo
-	}
-	MambelPiece: {
-		DisplayName: Mambel-Jambo Piece
-	}
-	HailstormHoldout: {
-		DisplayName: Hailstorm
-	}
-	SmallSnowball: {
-		DisplayName: Small Snowball
-	}
-	MediumSnowball: {
-		DisplayName: Medium Snowball
-	}
-	BigSnowball: {
-		DisplayName: Big Snowball
-	}
-	ElectricalDischargeBall: {
-		DisplayName: Electrical Discharge
-	}
-	DischargeBloodBurst: {
-		DisplayName: Blood Explosion
-	}
-	NoxBoulder: {
-		DisplayName: Nox Boulder
-	}
-	NoxExplosion: {
-		DisplayName: Entropic Explosion
-	}
-	ExoDragonbladeSwing: {
-		DisplayName: Exo Dragonblade
-	}
-	DragonbladeExplosion: {
-		DisplayName: Explosion
-	}
-	RedtideSpearProjectile: {
-		DisplayName: Redtide Spear
-	}
-
-	WisdomToothProj: {
-		DisplayName: Wisdom Tooth
-	}
-	BrimstoneHeart: {
-		DisplayName: Brimstone Heart
-	}
-	BrimstoneHeartBlast: {
-		DisplayName: Brimstone Explosion
-	}
-	SanguineExplosion: {
-		DisplayName: Sanguine Explosion
-	}
-	XunBakyr: {
-		DisplayName: Xun'Bakyr
-	}
-	PhaerakhOrb: {
-		DisplayName: Phaerakh Orb
-	}
-	Ash: {
-		DisplayName: Ash
-	}
-	Eleanor: {
-		DisplayName: Eleanor
-	}
-
-	HarmonyDynamite: {
-		DisplayName: Dynamite
-	}
-	HarmonyMeteor: {
-		DisplayName: Leviathan Meteor
-	}
-	ChaosMist: {
-		DisplayName: Chaos Mist
-	}
-
-	AstralCreature: {
-		DisplayName: Astral Creature
-	}
-	Essewwywm: {
-		DisplayName: Essewwywm
-	}
-	Nuggy: {
-		DisplayName: Nugget
-	}
-	Belling: {
-		DisplayName: Belling
-	}
-	MicrobialCluster: {
-		DisplayName: Microbial Cluster
-	}
-
-	IonogenBattery: {
-		DisplayName: Battery
-	}
-	IonogenAcid: {
-		DisplayName: Battery Acid
-	}
-	IonogenArc: {
-		DisplayName: Lightning Arc
-	}
-	IonogenStrike: {
-		DisplayName: Lightning Strike
-	}
-
-	OxygenSatellite: {
-		DisplayName: Satellite
-	}
-	OxygenWind: {
-		DisplayName: Cold Wind
-	}
-	OxygenJunk: {
-		DisplayName: Junk
-	}
-	OxygenIllusion: {
-		DisplayName: Illusion
-	}
-
-	PathogenClot: {
-		DisplayName: Blood Clot
-	}
-
-	CarcinogenSmoke: {
-		DisplayName: Smoke
-	}
-	CarcinogenCigarette: {
-		DisplayName: Cigarette
-	}
-
-	PhytogenSap: {
-		DisplayName: Sap
-	}
-	PhytogenBee: {
-		DisplayName: Bee
-	}
-
-	HydrogenBomb: {
-		DisplayName: Hydrogen Bomb
-	}
-	HydrogenBubble: {
-		DisplayName: Bubble
-	}
-
-	CloudBullet: {
-		DisplayName: Cloud Bullet
-	}
-	CumulomenaceBolt: {
-		DisplayName: Lightning Bolt
-	}
-	CumulomenaceOrbiter: {
-		DisplayName: Lightning Orb
-	}
-	ShockTelegraph: {
-		DisplayName: Shock
-	}
-	RainDrop: {
-		DisplayName: Rain
-	}
-
-	YharimWormSword: {
-		DisplayName: Yharimsword
-	}
-	YharimWormFireball: {
-		DisplayName: Fireball
-	}
-
-	DerellectSpark: {
-		DisplayName: Spark
-	}
-	DerellectLaser: {
-		DisplayName: Death Laser
-	}
-	SignalBeam: {
-		DisplayName: Signal Beam
-	}
-	DronePulse: {
-		DisplayName: Electric Pulse
-	}
-
-	SeashatterBullet: {
-		DisplayName: Seashatter Bullet
-	}
-	SeashatterPiece: {
-		DisplayName: Seashatter Bullet
-	}
-	AquarelBullet: {
-		DisplayName: Aquarel Bullet
-	}
-	AquarelPiece: {
-		DisplayName: Aquarel Bullet
-	}
-	ReaperShullet: {
-		DisplayName: Reaper Shark
-	}
-	ReaperShulletTooth: {
-		DisplayName: Reaper Shark Tooth
-	}
-	SkylacStoneShot: {
-		DisplayName: Skylac Stone
-	}
-	SkylacStonePiece: {
-		DisplayName: Skylac Stone
-	}
-	BlobfishPlush: {
-		DisplayName: Blobfish Plush
-	}
-	BlobfishCotton: {
-		DisplayName: Cotton
-	}
-	IncandescentNoxJavelin: {
-		DisplayName: Incandescent Nox
-	}
-	IncandescentEmber: {
-		DisplayName: Hot Ember
-	}
-
-	SnowgraveSigil: {
-		DisplayName: Snowgrave
-	}
-	WreathofBelialProj: {
-		DisplayName: Wreath of Belial
-	}
-	WreathIcicle: {
-		DisplayName: Icicle Shard
-	}
-	HolidayRedBag: {
-		DisplayName: Red Bag
-	}
-	HolidayGreenBag: {
-		DisplayName: Green Bag
-	}
-	HolidayBlast: {
-		DisplayName: Gift Explosion
-	}
-	HolidayRedCloud: {
-		DisplayName: Red Spore Cloud
-	}
-	HolidayGreenCloud: {
-		DisplayName: Green Spore Cloud
-	}
-
-	LanternLightRay: {
-		DisplayName: Light Ray
-	}
-	SeashineMine: {
-		DisplayName: Seashine Mine
-	}
-	LanternSeaPrism: {
-		DisplayName: Sea Prism
-	}
-	LanternPrismShard: {
-		DisplayName: Prism Shard
-	}
-	LanternSoundWave: {
-		DisplayName: Sound Wave
-	}
-
-	ExactoryFireball: {
-		DisplayName: Exo Fireball
-	}
-	PlanetariumLaser: {
-		DisplayName: Laser
-	}
-	PlanetariumBlast: {
-		DisplayName: Small Explosion
-	}
-	RedMusicNote: {
-		DisplayName: Red Music Note
-	}
-	ElementalEyeMass: {
-		DisplayName: Elemental Eye Mass
-	}
-	EyeBolt: {
-		DisplayName: Elemental Bolt
-	}
-	EyeWisp: {
-		DisplayName: Wisp
-	}
-	MiracleBlightedEye: {
-		DisplayName: Miracle Blighted Eye
-	}
-	VitreoBolt: {
-		DisplayName: Exo Bolt
-	}
-	VitreoBeam: {
-		DisplayName: Exo Beam
-	}
+	StatisPlagueFlame.DisplayName: Plague Flame
+	StatisExplosion.DisplayName: Explosion
+	GelParasite.DisplayName: Gel Parasite
+	GelBubble.DisplayName: Gel Bubble
+	PearlGlove.DisplayName: Pearl Glove
+	PearlClap.DisplayName: Clap
+	RedUmbrellaSpear.DisplayName: Red Umbrella
+	BloodGloplet.DisplayName: Blood Gloplet
+	EbonianGoop.DisplayName: Ebonian Goop
+	TinyPlanetProj.DisplayName: Tiny Planet
+	MambelJamboProj.DisplayName: Mambel-Jambo
+	MambelPiece.DisplayName: Mambel-Jambo Piece
+	HailstormHoldout.DisplayName: Hailstorm
+	SmallSnowball.DisplayName: Small Snowball
+	MediumSnowball.DisplayName: Medium Snowball
+	BigSnowball.DisplayName: Big Snowball
+	ElectricalDischargeBall.DisplayName: Electrical Discharge
+	DischargeBloodBurst.DisplayName: Blood Explosion
+	NoxBoulder.DisplayName: Nox Boulder
+	NoxExplosion.DisplayName: Entropic Explosion
+	ExoDragonbladeSwing.DisplayName: Exo Dragonblade
+	DragonbladeExplosion.DisplayName: Explosion
+	RedtideSpearProjectile.DisplayName: Redtide Spear
+	WisdomToothProj.DisplayName: Wisdom Tooth
+	BrimstoneHeart.DisplayName: Brimstone Heart
+	BrimstoneHeartBlast.DisplayName: Brimstone Explosion
+	SanguineExplosion.DisplayName: Sanguine Explosion
+	XunBakyr.DisplayName: Xun'Bakyr
+	PhaerakhOrb.DisplayName: Phaerakh Orb
+	Ash.DisplayName: Ash
+	Eleanor.DisplayName: Eleanor
+	HarmonyDynamite.DisplayName: Dynamite
+	HarmonyMeteor.DisplayName: Leviathan Meteor
+	ChaosMist.DisplayName: Chaos Mist
+	AstralCreature.DisplayName: Astral Creature
+	Essewwywm.DisplayName: Essewwywm
+	Nuggy.DisplayName: Nugget
+	Belling.DisplayName: Belling
+	MicrobialCluster.DisplayName: Microbial Cluster
+	IonogenBattery.DisplayName: Battery
+	IonogenAcid.DisplayName: Battery Acid
+	IonogenArc.DisplayName: Lightning Arc
+	IonogenStrike.DisplayName: Lightning Strike
+	OxygenSatellite.DisplayName: Satellite
+	OxygenWind.DisplayName: Cold Wind
+	OxygenJunk.DisplayName: Junk
+	OxygenIllusion.DisplayName: Illusion
+	PathogenClot.DisplayName: Blood Clot
+	CarcinogenSmoke.DisplayName: Smoke
+	CarcinogenCigarette.DisplayName: Cigarette
+	PhytogenSap.DisplayName: Sap
+	PhytogenBee.DisplayName: Bee
+	HydrogenBomb.DisplayName: Hydrogen Bomb
+	HydrogenBubble.DisplayName: Bubble
+	CloudBullet.DisplayName: Cloud Bullet
+	CumulomenaceBolt.DisplayName: Lightning Bolt
+	CumulomenaceOrbiter.DisplayName: Lightning Orb
+	ShockTelegraph.DisplayName: Shock
+	RainDrop.DisplayName: Rain
+	YharimWormSword.DisplayName: Yharimsword
+	YharimWormFireball.DisplayName: Fireball
+	DerellectSpark.DisplayName: Spark
+	DerellectLaser.DisplayName: Death Laser
+	SignalBeam.DisplayName: Signal Beam
+	DronePulse.DisplayName: Electric Pulse
+	SeashatterBullet.DisplayName: Seashatter Bullet
+	SeashatterPiece.DisplayName: Seashatter Bullet
+	AquarelBullet.DisplayName: Aquarel Bullet
+	AquarelPiece.DisplayName: Aquarel Bullet
+	ReaperShullet.DisplayName: Reaper Shark
+	ReaperShulletTooth.DisplayName: Reaper Shark Tooth
+	SkylacStoneShot.DisplayName: Skylac Stone
+	SkylacStonePiece.DisplayName: Skylac Stone
+	BlobfishPlush.DisplayName: Blobfish Plush
+	BlobfishCotton.DisplayName: Cotton
+	IncandescentNoxJavelin.DisplayName: Incandescent Nox
+	IncandescentEmber.DisplayName: Hot Ember
+	SnowgraveSigil.DisplayName: Snowgrave
+	WreathofBelialProj.DisplayName: Wreath of Belial
+	WreathIcicle.DisplayName: Icicle Shard
+	HolidayRedBag.DisplayName: Red Bag
+	HolidayGreenBag.DisplayName: Green Bag
+	HolidayBlast.DisplayName: Gift Explosion
+	HolidayRedCloud.DisplayName: Red Spore Cloud
+	HolidayGreenCloud.DisplayName: Green Spore Cloud
+	LanternLightRay.DisplayName: Light Ray
+	SeashineMine.DisplayName: Seashine Mine
+	LanternSeaPrism.DisplayName: Sea Prism
+	LanternPrismShard.DisplayName: Prism Shard
+	LanternSoundWave.DisplayName: Sound Wave
+	ExactoryFireball.DisplayName: Exo Fireball
+	PlanetariumLaser.DisplayName: Laser
+	PlanetariumBlast.DisplayName: Small Explosion
+	RedMusicNote.DisplayName: Red Music Note
+	ElementalEyeMass.DisplayName: Elemental Eye Mass
+	EyeBolt.DisplayName: Elemental Bolt
+	EyeWisp.DisplayName: Wisp
+	MiracleBlightedEye.DisplayName: Miracle Blighted Eye
+	VitreoBolt.DisplayName: Exo Bolt
+	VitreoBeam.DisplayName: Exo Beam
 }
 
-Stamina.Gauge: "Stamina: {0}/{1}"
-
+Stamina.Gauge: Stamina: {0}/{1}
 Shortstrike.Gauge:
 	'''
 	Shortstrike: {0}/{1}
@@ -7370,10 +7227,12 @@ Buffs: {
 		DisplayName: Sunken Power
 		Description: You feel euphoric and ready for anything
 	}
+
 	SunkenWithdrawal: {
 		DisplayName: Sunken Withdrawal
 		Description: You feel like garbage
 	}
+
 	PanicAttack: {
 		DisplayName: Panic Attack
 		Description: The feather falls...
@@ -7383,6 +7242,7 @@ Buffs: {
 		DisplayName: Infectious Breaks
 		Description: You are very prone to diseases now...
 	}
+
 	ExoAnnihilate: {
 		DisplayName: Exo Annihilate
 		Description: Your existence is quickly fading
@@ -7392,21 +7252,22 @@ Buffs: {
 		DisplayName: Astral Creature
 		Description: An astral creature is following you.
 	}
+
 	EssewwywmBuff: {
 		DisplayName: Essewwywm
 		Description: Esserwyrm, but better (:
 	}
+
 	MicrobialClusterBuff: {
 		DisplayName: Microbial Cluster
-		Description:
-			'''
-			'Where is it?'
-			'''
+		Description: "'Where is it?'"
 	}
+
 	NuggyBuff: {
 		DisplayName: Nuggy
 		Description: Nuggy in da bubble
 	}
+
 	BellingBuff: {
 		DisplayName: Belling
 		Description: You can't fly with it
@@ -7421,10 +7282,12 @@ Buffs: {
 		DisplayName: Elemental Eye Mass
 		Description: Four eyes, four eyes!
 	}
+
 	MiracleBlightedEyesBuff: {
 		DisplayName: Miracle Blighted Eyes
 		Description: An eye on everyone
 	}
+
 	CorruptHypnotization: {
 		DisplayName: Corrupt Hypnotization
 		Description: Your mind is not your own
@@ -7632,34 +7495,19 @@ NPCs: {
 	EnchantedJellyfish.DisplayName: Enchanted Jellyfish
 	Phyg.DisplayName: Phyg
 	Weaverbug.DisplayName: Weaverbug
-
-	DarkStatis: {
-		DisplayName: Dark Statis
-	}
+	DarkStatis.DisplayName: Dark Statis
 
 	Ionogen: {
 		DisplayName: Ionogen
 		Bestiary: A living cloud of charged ions from the Sulphurous Sea. The harder you hit it at once, the stronger it becomes.
 	}
 
-	CryocoreSmall: {
-		DisplayName: Cryocore
-	}
-	CryocoreLarge: {
-		DisplayName: Cryocore
-	}
-	GildedSpirit: {
-		DisplayName: Gilded Spirit
-	}
-	GlisteningSpirit: {
-		DisplayName: Glistening Spirit
-	}
-	AquaticParasite: {
-		DisplayName: Aquatic Parasite
-	}
-	LavaSquid: {
-		DisplayName: Lava Squid
-	}
+	CryocoreSmall.DisplayName: Cryocore
+	CryocoreLarge.DisplayName: Cryocore
+	GildedSpirit.DisplayName: Gilded Spirit
+	GlisteningSpirit.DisplayName: Glistening Spirit
+	AquaticParasite.DisplayName: Aquatic Parasite
+	LavaSquid.DisplayName: Lava Squid
 
 	Oxygen: {
 		DisplayName: Oxygen
@@ -7670,15 +7518,10 @@ NPCs: {
 		DisplayName: Pathogen
 		Bestiary: A swarm of infection that hides within the walls during a Blood Moon and turns the dead into its own cells.
 	}
-	RedBloodCell: {
-		DisplayName: Red Blood Cell
-	}
-	WhiteBloodCell: {
-		DisplayName: White Blood Cell
-	}
-	Platelet: {
-		DisplayName: Platelet
-	}
+
+	RedBloodCell.DisplayName: Red Blood Cell
+	WhiteBloodCell.DisplayName: White Blood Cell
+	Platelet.DisplayName: Platelet
 
 	Carcinogen: {
 		DisplayName: Carcinogen
@@ -7689,9 +7532,8 @@ NPCs: {
 		DisplayName: Phytogen
 		Bestiary: A carnivorous bloom of the deep jungle that feeds on the plague. It only turns on you once provoked.
 	}
-	PhytogenRoot: {
-		DisplayName: Phytogen Root
-	}
+
+	PhytogenRoot.DisplayName: Phytogen Root
 
 	Hydrogen: {
 		DisplayName: Hydrogen
@@ -7707,35 +7549,29 @@ NPCs: {
 		DisplayName: Cumulomenace
 		Bestiary: A terrifying aberration conceived as a result of the imparity conjured within the horizon in the midst of a fierce warfare.
 	}
-	Raincloud: {
-		DisplayName: Raincloud
-	}
-	RaincloudAlt: {
-		DisplayName: Raincloud
-	}
+
+	Raincloud.DisplayName: Raincloud
+	RaincloudAlt.DisplayName: Raincloud
 
 	YharimWormHead: {
 		DisplayName: Yharim Worm
 		Bestiary: The cloning of Yharim has been taken too far!
 	}
-	YharimWormBody: {
-		DisplayName: Yharim Worm
-	}
-	YharimWormTail: {
-		DisplayName: Yharim Worm
-	}
+
+	YharimWormBody.DisplayName: Yharim Worm
+	YharimWormTail.DisplayName: Yharim Worm
 
 	TheDerellect: {
 		DisplayName: The Derellect
 		Bestiary: A damaged mechanical brain kept alive by its Signal Drones. It sputters, stalls and sparks.
 	}
-	SignalDrone: {
-		DisplayName: Signal Drone
-	}
+
+	SignalDrone.DisplayName: Signal Drone
 
 	TheGeneral: {
 		DisplayName: The General
 		Bestiary: A veteran of countless wars who defends himself with a halberd of the holidays.
+
 		Dialogue: {
 			Any0: From one war straight into the next. At least the Jungle Tyrant's something that you can kill.
 			Any1: It'd be awfully stereotypical for me to start quoting Sun Tzu, so don't even ask.
@@ -7772,6 +7608,17 @@ NPCs: {
 			Rain: Rain is always terrible for morale. It's hard to march, ruins the supplies, and you can't tell bullets from the weather.
 			Dungeon: How revolting. Who'd construct a fortress this easy to invade? No wonder it's been overrun by monsters.
 		}
+
+		TownNPCMood: {
+			Content: I am content.
+			NoHome: I hate not having a home.
+			FarFromHome: I am too far from home.
+			LoveSpace: I love having so much space.
+			DislikeCrowded: I dislike how crowded I am.
+			HateCrowded: I hate how crowded I am.
+			LikeNPC_Princess: I like {NPCName}.
+			Princess_LovesNPC: I like {NPCName}.
+		}
 	}
 
 	TheForbiddenLantern: {
@@ -7779,9 +7626,8 @@ NPCs: {
 		Bestiary: A false god the Sunken Sea blindly worships...
 		Shattering: The walls of the Sunken Sea are shattering!
 	}
-	SunkenLantern: {
-		DisplayName: Sunken Lantern
-	}
+
+	SunkenLantern.DisplayName: Sunken Lantern
 }
 
 Proficiency: {
@@ -7980,14 +7826,8 @@ WikiArmor: {
 		Consuming fruits grants unlimited mana and increased magic damage for a short period of time
 		This effect has a 1 minute cooldown
 		'''
-	Grarble:
-		'''
-		Ranged attacks hitting in succession provides up to ten defense
-		'''
-	Entropic:
-		'''
-		All your attacks inflict Umbrus Fumes, 80% more movement speed, 80% more damage
-		'''
+	Grarble: Ranged attacks hitting in succession provides up to ten defense
+	Entropic: All your attacks inflict Umbrus Fumes, 80% more movement speed, 80% more damage
 	Animatronic:
 		'''
 		120% increased Spy damage, 30% increased movement speed, and 50% increased critical strike chance
@@ -8439,17 +8279,12 @@ RodofHarmony: {
 	Death: The world's difficulty shifts to Death...
 }
 
-Carcinogen: {
-	Death: "{0} breathed in too much smoke."
-}
-
-Phytogen: {
-	Eaten: The Jungle Dragon, Yharon swooped down and devoured Phytogen!
-}
+Carcinogen.Death: "{0} breathed in too much smoke."
+Phytogen.Eaten: The Jungle Dragon, Yharon swooped down and devoured Phytogen!
 
 Genesis: {
-	Start: "And on the Seventh Day... The elements gather for Genesis!"
-	Ending: "Genesis is over. The elements are at peace: you reached the Elemental Ending."
+	Start: And on the Seventh Day... The elements gather for Genesis!
+	Ending: Genesis is over. The elements are at peace: you reached the Elemental Ending.
 }
 
 Keybinds: {

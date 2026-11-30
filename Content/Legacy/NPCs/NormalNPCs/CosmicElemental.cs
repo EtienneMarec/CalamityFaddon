@@ -30,6 +30,10 @@ namespace CalamityFandom.Content.Legacy.NPCs.NormalNPCs
         {
             NPC.npcSlots = 0.5f;
             NPC.aiStyle = NPCAIStyleID.GraniteElemental;
+            AIType = NPCID.GraniteFlyer;
+            // Comme le Granite Elemental : vole à travers les murs (retour du 30/11, 2e retour : il restait bloqué)
+            NPC.noGravity = true;
+            NPC.noTileCollide = true;
             NPC.damage = 20;
             NPC.width = NPC.height = 30;
             NPC.defense = 10;

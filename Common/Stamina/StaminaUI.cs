@@ -16,14 +16,15 @@ using Terraria.UI;
 namespace CalamityFandom.Common.Stamina
 {
     /// <summary>
-    /// Jauge d'endurance (image « Stamina bar » du wiki, 100×20, dessinée à 2× comme les jauges de Calamity) : cadre vide
+    /// Jauge d'endurance (image « Stamina bar » du wiki, 100×20, dessinée à 1× : de la largeur de la jauge de Shortstrike,
+    /// retour du 30/11, 2e retour ; à 2× elle était deux fois trop grande) : cadre vide
     /// assombri, puis la partie pleine coupée à la proportion d'endurance. Déplaçable comme la jauge de Shortstrike.
     /// Panic Attack : écran teinté de violet sombre avec des fissures (page : « dark purple shader with purely visual
     /// cracks »).
     /// </summary>
     public class StaminaUI : ModSystem
     {
-        private const float Scale = 2f;
+        private const float Scale = 1f;
         private const float DragEpsilon = 0.05f;
 
         private static Asset<Texture2D> bar;
