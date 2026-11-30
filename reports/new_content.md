@@ -7,7 +7,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] A M S
 - [ ] AAMG "Disperse" — pas de sprite; addon: Calamity: Tales of the Aquatic
 - [x] Abysscent Derailer — addon: Calamity: Tales of the Aquatic
-- [ ] Abysscent Pistol — addon: Calamity: Tales of the Aquatic
+- [x] Abysscent Pistol — addon: Calamity: Tales of the Aquatic
 - [x] Ace's Low — addon: Calamity: Community Remix
 - [x] Acid Bow
 - [x] Acidic Rain Barrel
@@ -22,7 +22,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Ancient Shiv
 - [x] Angel's Thesis — addon: Calamity: Community Remix
 - [x] Animus
-- [ ] Aquarel Pistol — addon: Calamity: Tales of the Aquatic
+- [x] Aquarel Pistol — addon: Calamity: Tales of the Aquatic
 - [x] Aquatic Discharge
 - [x] Aquatic Dissolution
 - [x] Arkflammator — addon: Calamity: Tales of the Aquatic
@@ -41,7 +41,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Bittercold Staff
 - [x] Blade of Enmity
 - [x] Bleeding Influx — addon: Calamity: Community Remix
-- [ ] Blobfish Plushie — addon: Calamity: Community Remix
+- [x] Blobfish Plushie — addon: Calamity: Community Remix
 - [x] Blood Clot Staff
 - [ ] Bloodinator 1 — pas de sprite
 - [x] Bloody Edge
@@ -200,7 +200,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Hadopelagic Echo
 - [x] Hailberd
 - [x] Hailstorm
-- [ ] Halberd of the Holidays — addon: Apotheosis and Friends
+- [x] Halberd of the Holidays — addon: Apotheosis and Friends
 - [x] Hand Hook
 - [x] Hand of God
 - [ ] Heart Rapier
@@ -220,7 +220,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Ichor Dagger — addon: Calamity: Community Remix
 - [x] Ifflamator — addon: Calamity: Tales of the Aquatic
 - [x] Impaler
-- [ ] Incandescent Nox — addon: Deimos, the Starborn Princess
+- [x] Incandescent Nox — addon: Deimos, the Starborn Princess
 - [x] Infected Dagger Misses No Skeptics — addon: Calamity: Community Remix
 - [x] Infernum Kris — addon: Calamity: Community Remix
 - [x] Interfacer Staff
@@ -228,7 +228,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Jet Engine — addon: Calamity: Community Remix
 - [x] Justice and Splendor
 - [x] Lacelinous Nocturne — addon: Calamity: Tales of the Aquatic
-- [ ] Lacescent Pistol — addon: Calamity: Tales of the Aquatic
+- [x] Lacescent Pistol — addon: Calamity: Tales of the Aquatic
 - [x] Latcher Mine
 - [x] Lazhar
 - [x] Lazinator
@@ -343,7 +343,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Shading Manual — addon: Calamity: Tales of the Aquatic
 - [x] Shadow's Descent
 - [x] Shadowdrop Staff
-- [ ] Shattered Pistol — addon: Calamity: Tales of the Aquatic
+- [x] Shattered Pistol — addon: Calamity: Tales of the Aquatic
 - [ ] Shroomerang — pas de sprite
 - [x] Sign of the Operator
 - [x] Sillyshark
@@ -354,7 +354,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Sky Stabber
 - [x] Slime Gun EX
 - [x] Smoldering Seahorses
-- [ ] Snowgrave — addon: Apotheosis and Friends
+- [x] Snowgrave — addon: Apotheosis and Friends
 - [x] Soul Edge
 - [x] Spear of Liberty — addon: Calamity: Community Remix, Calamity: Community Remix
 - [x] Spectre Rifle
@@ -458,7 +458,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Wrath of the Dragons — addon: Calamity: Community Remix
 - [x] Wrath of the Eldritch — addon: Calamity: Community Remix
 - [x] Wrath of the Gods — addon: Calamity: Community Remix
-- [ ] Wreath of Belial — addon: Calamity: Community Remix
+- [x] Wreath of Belial — addon: Calamity: Community Remix
 - [x] Wrecking Ball
 - [x] Wrenching whip
 - [x] Wulfrum Blade
@@ -1238,7 +1238,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [ ] Soul of the Eternal Intellect of Infinite Verboten Knowledge — pas de sprite; addon: Deimos, the Starborn Princess
 - [ ] Starborn Princess — addon: Deimos, the Starborn Princess, Calamity Loot Swap
 - [ ] The Big Cheese
-- [ ] The General — addon: Apotheosis and Friends, Calamity: Community Remix, Catalyst
+- [x] The General — addon: Apotheosis and Friends, Calamity: Community Remix, Catalyst
 - [ ] The Observer — pas de sprite
 - [ ] The True Jewel — addon: Calamity: Tales of the Aquatic
 - [ ] The Turtle

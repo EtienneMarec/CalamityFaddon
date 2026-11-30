@@ -2,7 +2,7 @@
 
 _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.json`._
 
-- 1847 objets dont les recettes ont changé : 1055 recettes modifiées, 908 créées
+- 1850 objets dont les recettes ont changé : 1055 recettes modifiées, 911 créées
 - 29 recettes du jeu absentes du wiki conservées (ex. recettes inverses mur → bloc) ; désactivées en Full Fandom
 - 357 recettes du wiki déjà identiques au jeu
 - 68 transmutations Shimmer ajoutées
@@ -35,6 +35,7 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Abyssblast Laser Module | (nouvelle) | 1 Draedon's Forge, 20 Stiriatic Bar, 10000 Draedon Power Cell @ AquaticHypercomputerERM → 1 |
 | Abysscent Derailer | (nouvelle) | 20 Esseric Bar @ AquaticHypercomputerERM → 1 |
 | Abysscent Pickaxe | (nouvelle) | 1 Ripper Shark, 20 Esseric Bar @ AquaticHypercomputerERM → 1 |
+| Abysscent Pistol | (nouvelle) | 1 Aquarel Pistol, 10 Cosmilite Bar, 50 Lumenyl, 5 Reaper Tooth, 20 Yharim Bar, 25 Ectoplasm @ CosmicAnvil → 1 |
 | Acceleration Round | (nouvelle) | 150 Musket Ball, 1 Essence of Law @ Anvils → 150 |
 | Accidated Reactive Core | (nouvelle) | 2 Accidated Reactive Essence, 1 Stiriatic Bar, 5 Stardust Fragment, 5 Core of Babil @ AquaticHypercomputerFinished → 1 |
 | Ace's Low | (nouvelle) | 10 Any Iron Bar, 2 Victide Bar, 3 Sapphire @ Anvils → 1 |
@@ -117,6 +118,7 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Apoctosis Array | 1 Ion Blaster, 12 Solar Fragment @ LunarCraftingStation → 1 | 1 Ion Blaster, 5 Luminite Bar @ LunarCraftingStation → 1 |
 | Apotheosis | 1 Spell Tome, 1 Cosmic Discharge, 2 Staff of the Mechworm, 2 Excelsus, 5 Shadowspec Bar, 33 Cosmilite Bar, 11 Ascendant Spirit Essence @ DraedonsForge → 1 | 1 Wrath of the Cosmos, 1 Cosmic Discharge, 2 Staff of the Mechworm, 2 Excelsus, 15 Soul of Plight, 33 Cosmilite Bar, 5 Shadowspec Bar @ DraedonsForge → 1 |
 | Aquamarine Staff | 1 Amethyst Staff, 3 Conquest Fragment, 5 Sea Prism, 25 Navystone @ Anvils → 1 | 1 Amber Staff, 5 Sea Prism, 25 Sand Block @ Anvils → 1 |
+| Aquarel Pistol | (nouvelle) | 1 Shattered Pistol, 10 Shatterite Bar, 10 Vortex Fragment, 2 The sword is inside the core @ LunarCraftingStation → 1 |
 | Aquashard Shotgun | 1 Boomstick, 2 Aerialite Bar, 10 Sea Prism @ Anvils → 1 | 1 Boomstick, 10 Sea Prism, 15 Prism Shard, 2 Aerialite Bar, 5 Victide Bar @ Anvils → 1 |
 | Aquatic Dissolution | (nouvelle) | 1 Mariana, 1 Greentide, 1 Tarragon Bar, 5 Life Alloy, 5 Tenebris, 5 Crystal of the Dryad @ LunarCraftingStation → 1 |
 | Aquatic Hypercomputer | (nouvelle) | 20 Sea Prism, 10 Silver Bar, 5 Dubious Plating, 5 Mysterious Circuitry @ Anvils → 1 |
@@ -927,6 +929,7 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Laboratory Plating | 25 Any Stone Block, 1 Any Iron Bar @ HeavyWorkBench → 25 | 1 Any Iron Bar, 3 Any Stone Block @ HeavyWorkBench → 3 |
 | Lacelinous Nocturne | (nouvelle) | 1 Phantasmal Fury, 1 First Crescent, 1 Noctic Weaver, 25 Subnautical Plate @ DraedonsForge → 1 |
 | Lacerator | 25 Bloodstone, 10 Blood Orb @ MythrilAnvil → 1 | 4 Bloodstone Bar, 5 Unholy Blood Cells @ LunarCraftingStation → 1 |
+| Lacescent Pistol | (nouvelle) | 1 Abysscent Pistol, 20 Esseric Bar @ AquaticHypercomputerERM → 1 |
 | Landscapist Mobilite Fragment | (nouvelle) | 10 Chlorophyte Bar, 10 Core of Babil @ AquaticHypercomputerVault → 1 |
 | Lava Charm | 3 Lava Bucket, 5 Obsidian, 5 Any Gold Bar @ Anvils → 1 | 5 Char Matter, 5 Hellstone Bar, 25 Obsidian, 5 Any Iron Bar @ Anvils → 1 |
 | Lavender Flah Brick | (nouvelle) | 1 Flahium Bar, 9999 Any Stone Block, 1 Washed Flah @ DraedonsForge → 9999 |

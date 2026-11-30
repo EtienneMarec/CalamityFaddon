@@ -3139,6 +3139,32 @@ l'infobox ; butin par WikiLoot (Soul of Plight, Hallowed Bar ; Neuralink, Loboto
 - Taming (page) : 100 coups avec une clé à molette (Red, Blue, Green, Yellow, Multicolor Wrench) dont l'arc touche le boss
   (un par coup) ; les clés ne blessent pas, donc pas d'échec du Taming.
 
+### Lot du 30/11 (19) : pistolets de Tales of the Aquatic, The General (`Content/Items/Weapons/Lot1130/AquaticPistols.cs`, `GeneralWeapons.cs`, `Content/NPCs/TheGeneral/`)
+
+Pages d'addon traitées comme les autres ; les deux modes ; valeurs des infobox, recettes par WikiRecipes.
+
+- Shattered / Aquarel / Abysscent / Lacescent Pistol : avec des Musket Balls, balle qui éclate après 8 / 9 / 12 / 5 blocs
+  en 6 / 8 / 4 / 3 à 5 morceaux à 25 % des dégâts (pierre de skylac à 150 %) ; ni la balle ni les morceaux ne traversent ;
+  les autres munitions tirent normalement. Requin faucheur et ses dents : cherchent les ennemis.
+- **[choix]** La balle n'éclate qu'à la distance prévue (si elle touche avant, elle disparaît) ; éventail de 12° ; sprites
+  des projectiles : balle vanilla teintée, Baby Reaper Shark et Reaper Tooth réduits (pas d'image ReaperShullet sur le
+  wiki), Skylac Stone. Lacescent Pistol : rareté « C1 » inventée → 0 (règle des stats).
+- **[choix]** Blobfish Plushie : pêché dans la Sulphurous Sea (5 % des prises hors caisses) ; frappe furtive : 6 cotons à
+  25 % des dégâts, 4 s. Incandescent Nox : 5 braises à 30 %, 3 s ; Olistene (qui le lâche) n'existe pas encore.
+- **[choix]** Snowgrave : utilisation de 30 images (le « use = 1480 » bloquerait le joueur 25 s) ; sceau posé sur le sol
+  sous le curseur ; fontaine de 8 × 75 blocs, un coup toutes les 10 images, mort instantanée des ennemis qui ne sont ni
+  boss ni segments de boss ; la minute d'attente commence quand la fontaine s'éteint.
+- **[choix]** Wreath of Belial : taille 0,5 → 2 en 10 s, traverse les ennemis (un coup / 20 images), éclats à 50 % ; furtive :
+  aspire les ennemis non-boss à 25 blocs et les garde au centre.
+- **[choix]** Halberd of the Holidays : explosion de 10 blocs de rayon aux dégâts du sac ; nuages immobiles de 1 s. Prix
+  « {{value|0|0|0|0|1}} » = 1 Cosmilite Coin (5e paramètre du modèle) : monnaie de boutique (Cosmilite Coin du mod).
+- The General : PNJ de Hardmode (30 000 PV, 25 de défense), arrive en décembre-février, ou après Astrum Deus vaincu dans
+  la neige (**[choix]** sa cible y est au moment de sa mort) ; boutique de la page, noms résolus en jeu (Frigid Bar, Pine's
+  Penetrator et l'armure Winter Soldier n'existent pas encore : sautés) ; parler avec lui remplit la Stamina quand elle
+  est active. **[choix]** Coups de halberd à 100 dégâts ; feuille d'animation faite de l'image unique du wiki (immobile,
+  `docs/SPRITES.md`) ; les répliques « Nishikiyama » (nom absent de la liste) ne sont pas reprises. TODO : The General
+  (mini-boss), 22 Bullet Theory (Fluorescent Vodka).
+
 ### Blocs fabriqués (20/11, `tools/gen_items.py`)
 
 - **[technique]** Les blocs qu'une recette du wiki fabrique et dont le wiki montre le bloc posé sont générés comme les

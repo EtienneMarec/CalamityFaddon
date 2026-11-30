@@ -120,6 +120,9 @@ de la Galileo Gladius (`CrescentMoonProj`), lames de Cosmic Shiv, Galileo Gladiu
       les animerait (`wiki_sprites_custom/<Nom> (equipped).png`, le code est à brancher)
 - [x] **Yharim Bar au sol** (fait le 22/10 : détourage de l'image du wiki, réduit en 480×384 par `gen_items.py`)
 
+- [ ] **The General** (PNJ) : le wiki n'a qu'une image fixe ; la feuille de 25 images de `Content/NPCs/TheGeneral/TheGeneral.png`
+      est faite de cette image répétée (sans marche ni attaque). Une vraie feuille animée serait la bienvenue.
+
 ## Images du wiki impossibles à récupérer
 
 - [ ] `AAMG "Disperse"`, `HPST "Malign"`, `OPFT "Sublimate"` (refusées par le CDN de Fandom) et `Moai.jpg` (sans fichier).

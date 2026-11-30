@@ -56,15 +56,12 @@ _Généré par l'auto-test._ Contenu pas encore créé, ou nom différent.
 - XP-00 Hypnos
 - Youkai Miko
 
-## Objets (51)
+## Objets (42)
 
 - AAMG "Disperse"
-- Abysscent Pistol
 - Aegis Core
 - Aergian Technistaff
-- Aquarel Pistol
 - Aquatic Shardstone
-- Blobfish Plushie
 - Bloodinator 1
 - Bundle o' Bones
 - Butcher's Glove
@@ -79,11 +76,8 @@ _Généré par l'auto-test._ Contenu pas encore créé, ou nom différent.
 - Genisis
 - Gift of the Red
 - God's Paranoia
-- Halberd of the Holidays
 - Helios Partisan
 - HPST "Malign"
-- Incandescent Nox
-- Lacescent Pistol
 - Li'l Mine
 - Neutron Star
 - Onyx Overlord's Gunsaw
@@ -99,8 +93,6 @@ _Généré par l'auto-test._ Contenu pas encore créé, ou nom différent.
 - Regeterrence
 - Rusty Flamethrower
 - Severed Eye.exe
-- Shattered Pistol
-- Snowgrave
 - Star Flare
 - The Inflator's Controller
 - The King's Gambit
@@ -108,4 +100,3 @@ _Généré par l'auto-test._ Contenu pas encore créé, ou nom différent.
 - UserGrahkon/Sandbox
 - Vitreomance
 - Void Artifact
-- Wreath of Belial

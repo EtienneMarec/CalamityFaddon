@@ -682,6 +682,22 @@ Vérifier que l'effet décrit dans `docs/TESTS_VALIDES.md` (section « Référen
       0 PV foncent et explosent ; sans drones : étincelles au sol, rayon vertical, vague de lasers
 - [ ] Taming (page) : 100 coups de clé à molette (Red Wrench...) sur lui
 
+## 28. Lot du 30/11 (19) : pistolets de Tales of the Aquatic, The General
+
+Lot du 30/11 (19) : Shattered Pistol, Aquarel Pistol, Abysscent Pistol, Lacescent Pistol, Blobfish Plushie, Incandescent Nox, Snowgrave, Wreath of Belial, Halberd of the Holidays
+
+- [ ] Les 4 pistolets avec des Musket Balls : balle qui éclate en éventail (6 / 8 / 4 dents qui cherchent / 3-5 pierres) ;
+      debuffs (Suffocation + Wet, + Frostbite, Crush Depth, Evercold) ; autres balles : tir normal
+- [ ] Blobfish Plushie : traverse 2 ennemis, Stinky ; furtive : plus rapide, cotons qui tombent lentement
+- [ ] Incandescent Nox : javelot (Vaporfied) ; furtive : braises au sol (Holy Flames)
+- [ ] Snowgrave : sceau 3 s, fontaine 10 s qui tue les ennemis normaux d'un coup, gros dégâts aux boss ; puis 1 min d'attente
+- [ ] Wreath of Belial : grossit, explose en éclats (Glacial State) ; furtive : noire, aspire les ennemis
+- [ ] Halberd of the Holidays : sacs rouges (2/3) et verts qui rebondissent, nuages, grosse explosion
+- [ ] **The General** (Hardmode, en décembre-février ou après Astrum Deus vaincu dans la neige) : arrive dans une maison,
+      boutique (Snowgrave, Wreath of Belial, Winter Breeze, Christmas Carol...), Halberd à 1 Cosmilite Coin après DoG ;
+      répliques ; se défend au halberd. Vérifier le sens du sprite (immobile, fait d'une seule image)
+- [ ] Blobfish Plushie pêché dans la Sulphurous Sea
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (30/11) **Hydrogen** : Taming proposé (rester dans l'eau du Sunken Sea près de lui).

@@ -5590,6 +5590,84 @@ Items: {
 			Not Consumable
 			'''
 	}
+
+	ShatteredPistol: {
+		DisplayName: Shattered Pistol
+		Tooltip:
+			'''
+			Converts musket balls into seashatter bullets that shatter into smaller ones
+			Seashatter bullets inflict Suffocation and Wet
+			'''
+	}
+	AquarelPistol: {
+		DisplayName: Aquarel Pistol
+		Tooltip:
+			'''
+			Converts musket balls into aquarel bullets that shatter into smaller ones
+			Seashatter bullets inflict Suffocation, Wet and Frostbite
+			'''
+	}
+	AbysscentPistol: {
+		DisplayName: Abysscent Pistol
+		Tooltip:
+			'''
+			Converts musket balls into high-velocity reaper sharks that home onto your enemies
+			Reaper sharks explode into multiple teeth
+			Reaper sharks and its teeth inflict Crush Depth
+			'''
+	}
+	LacescentPistol: {
+		DisplayName: Lacescent Pistol
+		Tooltip:
+			'''
+			Converts musket balls into chunks of skylac stone that shatters into smaller pieces
+			The stone inflicts Evercold
+			'''
+	}
+	BlobfishPlushie: {
+		DisplayName: Blobfish Plushie
+		Tooltip:
+			'''
+			Throws a plush that pierces enemies
+			Stealth strike throws the plushie harder, spilling out cotton upon hitting enemies or tiles
+			[c/910b01:"It reeks of a dutch NEET's sweat"]
+			'''
+	}
+	IncandescentNox: {
+		DisplayName: Incandescent Nox
+		Tooltip:
+			'''
+			Throws a vaporfying incandescent javelin
+			Stealth strikes will release hot embers
+			'''
+	}
+
+	Snowgrave: {
+		DisplayName: Snowgrave
+		Tooltip:
+			'''
+			Memories of a snowy grave...
+			Summons a large deadly fountain of ice and snow below your cursor that instantly kills normal enemies
+			After usage, the player won't be able to use the weapon again for 1 minute
+			'''
+	}
+	WreathofBelial: {
+		DisplayName: Wreath of Belial
+		Tooltip:
+			'''
+			Throws a festive wreath that grows in size until exploding into icicle shards
+			Stealth strikes cause the wreath to suck in nearby enemies
+			'''
+	}
+	HalberdoftheHolidays: {
+		DisplayName: Halberd of the Holidays
+		Tooltip:
+			'''
+			idk I'm still miserable with names
+			- The General
+			Fires exploding red and green bouncing gift bags that emit clouds as they travel
+			'''
+	}
 }
 
 Projectiles: {
@@ -6528,6 +6606,68 @@ Projectiles: {
 	}
 	DronePulse: {
 		DisplayName: Electric Pulse
+	}
+
+	SeashatterBullet: {
+		DisplayName: Seashatter Bullet
+	}
+	SeashatterPiece: {
+		DisplayName: Seashatter Bullet
+	}
+	AquarelBullet: {
+		DisplayName: Aquarel Bullet
+	}
+	AquarelPiece: {
+		DisplayName: Aquarel Bullet
+	}
+	ReaperShullet: {
+		DisplayName: Reaper Shark
+	}
+	ReaperShulletTooth: {
+		DisplayName: Reaper Shark Tooth
+	}
+	SkylacStoneShot: {
+		DisplayName: Skylac Stone
+	}
+	SkylacStonePiece: {
+		DisplayName: Skylac Stone
+	}
+	BlobfishPlush: {
+		DisplayName: Blobfish Plush
+	}
+	BlobfishCotton: {
+		DisplayName: Cotton
+	}
+	IncandescentNoxJavelin: {
+		DisplayName: Incandescent Nox
+	}
+	IncandescentEmber: {
+		DisplayName: Hot Ember
+	}
+
+	SnowgraveSigil: {
+		DisplayName: Snowgrave
+	}
+	WreathofBelialProj: {
+		DisplayName: Wreath of Belial
+	}
+	WreathIcicle: {
+		DisplayName: Icicle Shard
+	}
+	HolidayRedBag: {
+		DisplayName: Red Bag
+	}
+	HolidayGreenBag: {
+		DisplayName: Green Bag
+	}
+	HolidayBlast: {
+		DisplayName: Gift Explosion
+	}
+	HolidayRedCloud: {
+		DisplayName: Red Spore Cloud
+	}
+	HolidayGreenCloud: {
+		DisplayName: Green Spore Cloud
 	}
 }
 
@@ -7473,6 +7613,47 @@ NPCs: {
 	}
 	SignalDrone: {
 		DisplayName: Signal Drone
+	}
+
+	TheGeneral: {
+		DisplayName: The General
+		Bestiary: A veteran of countless wars who defends himself with a halberd of the holidays.
+		Dialogue: {
+			Any0: From one war straight into the next. At least the Jungle Tyrant's something that you can kill.
+			Any1: It'd be awfully stereotypical for me to start quoting Sun Tzu, so don't even ask.
+			Any2: You'd make a fine mercenary, but I hesitate to say the same about becoming a soldier.
+			Any3: I've seen countless battles. Could've seen even more if I still had my eye.
+			Any4: The wind often howls during combat. That may be my fault.
+			Daxia0: There's no glory in needless killing. You'd do well to keep that in mind.
+			Daxia1: We all have our regrets in life. The only thing that we can do is to keep marching on.
+			Scorpio0: There's no military genius greater than I am. I bet I could even take on the Tyrant's forces myself!
+			Scorpio1: I'm no braggart! Stop calling me that!
+			Cancer0: Are you well? Not injured? Please stay in good health. This world is doomed without you.
+			Cancer1: You'll conquer the heavens, and I intend to stand by you every step of the way.
+			Cancer2: An unfortunate name, as I've been told. I've heard all the jokes.
+			Sagittarius0: This takes me back to years ago. I'd tell you stories, but we'd be here forever!
+			Sagittarius1: An old soldier is a good one. It means they still haven't been killed.
+			Aquarius0: Defy that vile Tyrant at every opportunity that presents itself. He's earned grudges, not respect.
+			Aquarius1: Bad orders are bad orders. Don't let fear of authority pressure you into committing war crimes.
+			Capricorn0: The Tyrant's plans are much too haphazard to be any good. Knock some sense into him.
+			Capricorn1: Formations have a purpose! Not that it matters to a walking army like you.
+			Taurus0: The iron rule of any charge is to keep moving forwards, no matter what.
+			Taurus1: Bad orders are still orders. So grit your teeth and accept what must be done.
+			Leo0: Don't get too full of yourself. Not while I'm here, at least!
+			Leo1: There's still plenty for you to learn. The best lessons are taught on the battlefield.
+			Night0: I'm quite familiar with nighttime ambushes. Most of them I planned myself.
+			Night1: There's something quaintly romantic about the moon reflecting off of newly-polished weaponry.
+			Night2: Planning usually happens when the soldiers are asleep. They'll never realize that there's not usually a plan.
+			Night3: I'm no stranger to a seemingly endless slew of the undead. No stranger at all...
+			Party: I've often had to wine and dine with wealthy benefactors of war, so something more casual's a refreshing change of pace.
+			ArmsDealer: Peh. {0} leaves a bad taste in my mouth. He's just an amateur in munitions, which makes him all the more dangerous.
+			Goblin: It's always important to make sure that your weapons are well-maintained. I do wish that {0} would charge less, though...
+			TaxCollector: Taxes and war go hand in hand. Both are pretty thankless but necessary for the common good. Send {0} my regards.
+			Pirate: Who the hell let {0} have a cannon?! Trusting pirates with just about anything is a recipe for disaster!
+			Witch: Nice to see that our luck's turning around. That Calamitas reminds me an awful lot of a good friend of mine...
+			Rain: Rain is always terrible for morale. It's hard to march, ruins the supplies, and you can't tell bullets from the weather.
+			Dungeon: How revolting. Who'd construct a fortress this easy to invade? No wonder it's been overrun by monsters.
+		}
 	}
 }
 

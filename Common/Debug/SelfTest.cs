@@ -863,6 +863,16 @@ namespace CalamityFandom.Common.Debug
             }
             else
                 Expect(false, "boutique du Bandit introuvable");
+            // The General (30/11) : boutique résolue par les noms du wiki, Halberd en Cosmilite Coins après DoG
+            var generalShop = new Item[40];
+            ModContent.GetInstance<Content.NPCs.TheGeneral.TheGeneral>().ModifyActiveShop(Content.NPCs.TheGeneral.TheGeneral.ShopName, generalShop);
+            foreach (int t in new[] { ModContent.ItemType<Content.Items.Weapons.Lot1130.Snowgrave>(), ModContent.ItemType<Content.Items.Weapons.Lot1130.WreathofBelial>(),
+                ModContent.ItemType<CalamityMod.Items.Potions.Food.DeliciousMeat>() })
+                Expect(generalShop.Any(i => i != null && i.type == t), $"The General vend {Lang.GetItemNameValue(t)}");
+            Expect(Content.NPCs.TheGeneral.GeneralSystem.CosmiliteCurrency >= 0, "monnaie Cosmilite Coin enregistrée");
+            Expect(Terraria.Localization.Language.Exists("Mods.CalamityFandom.NPCs.TheGeneral.Dialogue.Witch"), "répliques de The General");
+            foreach (string pistol in new[] { "Shattered Pistol", "Aquarel Pistol", "Abysscent Pistol", "Lacescent Pistol", "Blobfish Plushie", "Incandescent Nox", "Halberd of the Holidays" })
+                Expect(WikiRecipes.ResolveItem(pistol) > 0, $"{pistol} trouvable par son nom");
             // Chaque objet du mod a son nom dans la localisation (une classe de base de Calamity, RogueWeapon, change la
             // catégorie : Items.Weapons.Rogue)
             var unnamed = Mod.GetContent<ModItem>().Where(i => !Terraria.Localization.Language.Exists(i.DisplayName.Key)).Select(i => i.DisplayName.Key).ToList();
