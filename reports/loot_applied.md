@@ -2,12 +2,12 @@
 
 _Généré par l'auto-test à partir de `WikiData/loot.json`._
 
-- 654 drops ajoutés sur 251 PNJ
+- 658 drops ajoutés sur 252 PNJ
 - 145 ajouts dans 31 sacs
 - 569 drops du wiki déjà présents dans le jeu (inchangés)
 - 145 drops avec leur condition (boss vaincu, biome, premier kill), dont 65 qui remplacent la règle du jeu
 - 37 drops à condition écrite en note que le jeu ne sait pas vérifier, non appliqués (voir `reports/loot.md`)
-- 82 PNJ du wiki absents du jeu, 56 objets introuvables
+- 81 PNJ du wiki absents du jeu, 59 objets introuvables
 
 ## Ajouts
 
@@ -193,6 +193,7 @@ _Généré par l'auto-test à partir de `WikiData/loot.json`._
 - **Perforator Cyst** : Crimtane Ore 10-26 à 100.0%
 - **Pestilent Slime** : Apocalyptic Ore 10-26 à 100.0%
 - **Phantom Debris** : Ancient Bone Dust 1-1 à 100.0% ; Phantoplasm 1-1 à 100.0% [Godseeker Mode]
+- **Phytogen** : Obsidian 4-8 à 100.0% (mode normal) ; Obsidian 5-9 à 100.0% (Expert, direct) ; Soul of Phytogen 1-1 à 100.0% (mode normal) ; Soul of Phytogen 1-1 à 100.0% (Expert, direct)
 - **Pirate Crossbower** : Raider's Glory 1-1 à 4.0%
 - **Plague Emperor** : Plague Cell Canister 56-230 à 100.0% ; Luminite Bar 56-230 à 100.0% ; Infected Armor Plating 20-36 à 100.0% ; Plague Caller 1-1 à 20.0% ; Plague Caller MK III 1-1 à 1.0%
 - **Plagueshell** : Apocalyptic Ore 11-13 à 33.0%
@@ -353,6 +354,9 @@ Crimson Slime Spawn (2), Plague Charger (2), Zombie (14), Demon Eye (8), Necroma
 - Oxygen Trophy — 1
 - Pathogen Mask — 1
 - Pathogen Trophy — 1
+- Phytogen (Lore) — 1
+- Phytogen Mask — 1
+- Phytogen Trophy — 1
 - Plague Station — 1
 - Plagued Minecart — 1
 - Profaned Core Fragment — 1

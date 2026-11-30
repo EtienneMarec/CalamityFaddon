@@ -2,7 +2,7 @@
 
 _Généré par l'auto-test._ Contenu pas encore créé, ou nom différent.
 
-## PNJ (57)
+## PNJ (56)
 
 - Aetherial Guardian, Olistene
 - Amazon
@@ -36,7 +36,6 @@ _Généré par l'auto-test._ Contenu pas encore créé, ou nom différent.
 - Monstro
 - Nihil, the Fathomless Seeker
 - Pandora, the Hypnotized Witch
-- Phytogen
 - Poobis Prime
 - Profusion, the Viral God
 - Provig

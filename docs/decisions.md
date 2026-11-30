@@ -3028,6 +3028,26 @@ Boss inventé de la route élémentaire (Cavernes, Hardmode) ; les deux modes ; 
 - **[choix, à valider]** Taming (absent de la page) : rester dans l'eau avec Carcinogen à moins de 30 blocs (« éteindre les
   cigarettes »), 3 s en Full Fandom, 20 s en Calamity++.
 
+### Lot du 30/11 (12) : Phytogen (`Content/NPCs/Phytogen/`)
+
+Boss inventé de la route élémentaire (Jungle souterraine, Hardmode) ; les deux modes ; valeurs de l'infobox, butin par
+WikiLoot. La page décrit 4 phases (l'introduction en annonce 5) : 4 phases, par quarts de vie.
+
+- Invocation : **[choix]** chaque coup de hache sur un arbre de la Jungle (sous la surface), 2 % ; apparition naturelle avec
+  3 ennemis de la peste de Calamity à l'écran dans la Jungle (une chance sur 6 toutes les 5 s). Neutre tant qu'on ne le
+  touche pas : il dévore les ennemis de la peste au contact.
+- **[choix]** Phase 1 : 4 racines (liane vanilla) accrochées au premier bloc dans 4 directions, même vie que le boss, qu'on
+  frappe à sa place ; elles lâchent une à une entre 95 % et 75 % ; pétales et brume : apparitions de la Jungle x3,3, 2 fois
+  plus d'ennemis ; sève (bulle teintée : Oozed 5 s, Poisoned 5 s) toutes les 1,8 s.
+- **[choix]** Phase 2 : poursuite, bouclier de 1/6 de sa vie qui prend les dégâts (un coup sur douze fait venir un Derpling
+  ou une Jungle Bat) ; frapper sans bouclier : sève une fois sur quatre. Phase 3 : creuse comme un Giant Worm, le bouclier
+  plus fin prend les dégâts en double. Phase 4 : arène de 30 blocs (sortir : repoussé, dégâts du bouclier), enterré il se
+  soigne de 0,4 % de sa vie par seconde, abeilles toutes les 0,8 s ; repasse en phase 3 s'il remonte au-dessus de 25 %.
+- Furieux (deux fois plus rapide) à la surface ; toutes les 20 s à la surface, 0,1 % : Yharon l'avale (message, sans
+  butin). Expert : Venom et Armor Crunch ; Death : téléportation toutes les 10 s.
+- **[choix, à valider]** Taming (absent de la page) : le laisser dévorer 10 ennemis de la peste (20 en Calamity++) sans le
+  toucher.
+
 ### Blocs fabriqués (20/11, `tools/gen_items.py`)
 
 - **[technique]** Les blocs qu'une recette du wiki fabrique et dont le wiki montre le bloc posé sont générés comme les

@@ -631,8 +631,16 @@ Vérifier que l'effet décrit dans `docs/TESTS_VALIDES.md` (section « Référen
       deux tiers, fantômes et armures possédées ; au dernier tiers, écran gris et 2 minutes pour le tuer (compte à rebours)
 - [ ] Taming proposé : rester dans l'eau avec lui à moins de 30 blocs
 
+## 20. Lot du 30/11 (12) : Phytogen
+
+- [ ] **Phytogen** (Cheat Sheet, ou des coups de hache sur un arbre de la Jungle souterraine en Hardmode) : d'abord neutre,
+      il dévore les ennemis de la peste ; frappé, il se bat : racines à casser (phase 1), bouclier (2), il creuse (3),
+      arène et soin entouré d'abeilles (4)
+- [ ] Taming proposé : sans le frapper, le laisser manger 10 ennemis de la peste (Plague Charger, Viruling...)
+
 ## Décisions en attente (pas des tests)
 
+- [ ] (30/11) **Phytogen** : Taming proposé (lui laisser manger 10 ennemis de la peste).
 - [ ] (30/11) **Carcinogen** : Taming proposé (rester dans l'eau près de lui).
 - [ ] (30/11) **Pathogen** : Taming proposé (rester près de la Nurse).
 - [ ] (30/11) **Oxygen** : Taming proposé (le mener dans la forêt en surface).

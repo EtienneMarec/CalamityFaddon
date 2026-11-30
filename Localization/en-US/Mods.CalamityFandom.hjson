@@ -6470,6 +6470,13 @@ Projectiles: {
 	CarcinogenCigarette: {
 		DisplayName: Cigarette
 	}
+
+	PhytogenSap: {
+		DisplayName: Sap
+	}
+	PhytogenBee: {
+		DisplayName: Bee
+	}
 }
 
 Stamina.Gauge: "Stamina: {0}/{1}"
@@ -7367,6 +7374,14 @@ NPCs: {
 		DisplayName: Carcinogen
 		Bestiary: A smoldering core that hides in the walls of abandoned cavern houses, choking everything in smoke.
 	}
+
+	Phytogen: {
+		DisplayName: Phytogen
+		Bestiary: A carnivorous bloom of the deep jungle that feeds on the plague. It only turns on you once provoked.
+	}
+	PhytogenRoot: {
+		DisplayName: Phytogen Root
+	}
 }
 
 Proficiency: {
@@ -8026,6 +8041,10 @@ RodofHarmony: {
 
 Carcinogen: {
 	Death: "{0} breathed in too much smoke."
+}
+
+Phytogen: {
+	Eaten: The Jungle Dragon, Yharon swooped down and devoured Phytogen!
 }
 
 Keybinds: {
