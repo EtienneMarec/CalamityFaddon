@@ -165,6 +165,10 @@ namespace CalamityFandom.Common.Taming
             Add("Cryogen", 180, 1, ModContent.NPCType<Cryogen>());
             // « Lead Pyrogen into the Surface Snow biome » (Content/NPCs/Pyrogen, boss inventé)
             Add("Pyrogen", 180, 1, ModContent.NPCType<Content.NPCs.Pyrogen.Pyrogen>());
+            // [choix, à valider] Ionogen (absent de la page Taming) : l'emmener dans le Désert (air sec, plus de conduction)
+            Add(Content.NPCs.Ionogen.Ionogen.TamingKey, 180, 1, ModContent.NPCType<Content.NPCs.Ionogen.Ionogen>());
+            // [choix, à valider] Oxygen (absent de la page Taming) : le mener dans la forêt en surface (« air frais »)
+            Add(Content.NPCs.Oxygen.Oxygen.TamingKey, 180, 1, ModContent.NPCType<Content.NPCs.Oxygen.Oxygen>());
             // « Have five new Town NPCs move into the brimstone crag while the Brimstone Elemental is alive »
             Add("Brimstone Elemental", 5, 1, ModContent.NPCType<CalamityMod.NPCs.BrimstoneElemental.BrimstoneElemental>());
             Add("The Twins", 60 * 60, 1, NPCID.Retinazer, NPCID.Spazmatism);

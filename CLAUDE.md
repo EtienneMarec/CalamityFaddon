@@ -114,6 +114,8 @@ Tester les trois couches : `python tools/selftest.py --mode all`. Référence «
 - `WikiData/loot.json` — butin des infobox de PNJ (généré par `gen_loot.py`), ajouté par
   `Common/WikiData/WikiLoot.cs` (additif, mode normal, conditions en note ignorées). Bilan : `reports/loot_applied.md`.
 - `Common/WikiData/WikiNames.cs` — résolution nom du wiki → types de PNJ (à utiliser à partir de PostAddRecipes).
+  Même règle pour `WikiRecipes.ResolveItem` (objets) : jamais dans `PostSetupContent`, `ModifyItemLoot` ou `ModifyNPCLoot`
+  (renvoie -1) ; là, utiliser `ModContent.TryFind` avec le nom interne.
 - `tools/build_data.py` relance tous les générateurs dans l'ordre.
 
 ## Rapports (générés, ne pas éditer)

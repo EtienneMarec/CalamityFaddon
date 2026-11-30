@@ -129,6 +129,16 @@ namespace CalamityFandom.Common.Taming
                     if (p != null && p.ZoneSnow && p.ZoneOverworldHeight)
                         f.Progress++;
                     break;
+                // [choix, à valider] Ionogen : le mener dans le Désert (surface ou souterrain)
+                // [choix, à valider] Oxygen : le mener dans la forêt en surface
+                case Content.NPCs.Oxygen.Oxygen.TamingKey:
+                    if (p != null && p.ZoneForest && p.ZoneOverworldHeight)
+                        f.Progress++;
+                    break;
+                case Content.NPCs.Ionogen.Ionogen.TamingKey:
+                    if (p != null && (p.ZoneDesert || p.ZoneUndergroundDesert))
+                        f.Progress++;
+                    break;
                 // « Make 30 circles around the Eye of Cthulhu. All circles must be in the same direction »
                 case "Eye of Cthulhu":
                     // [validé 31/10] Seul le mouvement du joueur compte : angle de son ancienne et de sa nouvelle position,

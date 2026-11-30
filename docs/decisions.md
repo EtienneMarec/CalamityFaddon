@@ -2886,6 +2886,116 @@ Pages d'addons traitées comme les autres ; les deux modes ; valeurs des infobox
 - Thrower's Gauntlet : **[technique]** yoyos du Yoyo Bag (2 yoyos, contrepoids, Yoyo String) au lieu de 3 yoyos, 5
   contrepoids et une portée x4 ; immunité à la lave de 7 s (comme le Lava Charm).
 
+### Lot du 30/11 (4) : outils (`Content/Items/Tools/Lot1130/`)
+
+- **[technique]** `WikiRecipes.ResolveItem` ne marche qu'à partir de `PostAddRecipes` (table des noms) : l'appeler plus tôt
+  (`PostSetupContent`, `ModifyItemLoot`, `ModifyNPCLoot`) faisait planter le chargement et bloquait le serveur de
+  l'auto-test (30/11). Il renvoie maintenant -1 trop tôt ; pour le butin, utiliser le nom interne
+  (`ModContent.TryFind<ModItem>("CalamityFandom", "EssenceOfBabil", ...)`). Les formes Exhume s'ajoutent en
+  `PostSetupRecipes`.
+
+- **Exhume** (page Enchantment) : les formes manquantes sont ajoutées à la liste de Calamity (Brimstone Locus) quand les
+  deux objets existent : Rod of Discord → **Rod of Harmony**, Reassembled Electronics → Broken Modem, Yharim's Gift →
+  Yharim's Curse (Exo Box → Flame Cube attend la Flame Cube). Les deux modes.
+- Rod of Harmony : après la Boss Rush, Chaos State 15 s ; **[choix]** pendant ce Chaos State : -30 % de dégâts, gravité
+  x1,6 ; un effet au hasard une fois sur cinq parmi les 15 de la page. **[technique]** The Devourer of Gods arrive en
+  combat normal (pas directement sa phase 2) ; « Distorted » = le debuff vanilla de ce nom (Vortex) ; dans l'Abysse, la
+  mort sans l'image ni la musique de la Trivia. **[choix]** Changement de difficulté : seulement en Expert/Master, hors
+  boss, entre Expert seul, Revengeance et Death (message dans le chat) ; météore : 260 dégâts (le jeu double en Expert) ;
+  rafale : 15 balles de mousquet de 30 dégâts ; solutions : 12 jets au hasard.
+- Umbren Sprayer : brume de 40 blocs ; tout PNJ touché disparaît sans butin (vers entiers compris), même les PNJ de ville.
+- Aurikia-5220 : **[technique]** informations du Shellphone dans l'inventaire, effets de l'Asgardian Aegis en favori,
+  retour au point d'apparition à l'usage ; pas le menu de téléportation, ni le journal de messages (XO-Tell pas fait),
+  ni la limite d'un exemplaire.
+- Pas faits : Skyline Attractor (gros bouchon qui stocke 90 prises : à faire avec un vrai système de pêche), Tormented Mind
+  of Malice, Armageddon, Daylight, Moonlight, Deathwish, Defiled Feather, Iron Heart, Charger Test Item (pages
+  « historical »), Onyx Overlord's Gunsaw, Q.C.S.T.T., Spawn blockers (pas de fichier de page).
+
+### Lot du 30/11 (5) : familiers et poissons-sacs (`Content/Items/Pets/Lot1130/`)
+
+- Familiers (base `WikiPet`, sprites du wiki) : Celestial Clump (créature astrale à pied), Cute Scales (Essewwywm volant),
+  Disgusting Seawater (Microbial Cluster : familier de lumière **sans image**, poussière verte, comme la Trivia),
+  Suspicious Looking Chicken Nugget (Nugget volant), Violet Heart of Calamity (Belling volant, fonce vers le joueur au-delà
+  de 25 blocs). **[technique]** L'Essewwywm est un familier volant d'une seule image (pas un ver à segments).
+- Poissons-sacs (base `WikiFishBag`) : **[choix]** 8 % des prises communes ou peu communes en Hardmode, comme les pages
+  (Babilfish : Jungle ; Contusion Fish : Désert et Donjon ; Shattered Carp : Sunken Sea, en attendant The Forbidden
+  Lantern ; Robo Puffer : Océan, la page ne donne pas de chance). Robo Puffer : un des trois objets d'invocation des boss
+  mécaniques (pas l'Ocram's Razor du seed « Get fixed boi »).
+
+### Lot du 30/11 (6) : Ionogen (`Content/NPCs/Ionogen/`)
+
+Boss inventé de la route élémentaire (Sulphurous Sea, Hardmode) ; les deux modes ; vie, dégâts et défense de l'infobox
+(`{{dv}}`), butin par WikiLoot (Essence of Sunlight, Soul of Ionogen ; masque et trophée sans page ni objet : TODO).
+
+- **[choix]** Invocation : la page veut une pêche « sans appât » (impossible dans Terraria) pendant un orage, « after the
+  Angler has been fed to the Trasher » : une prise sur dix dans la Sulphurous Sea pendant un orage en Hardmode fait sortir
+  Ionogen ; la condition du Trasher n'est pas faite.
+- **[choix]** Capacité : fenêtre de 2 s (1,33 s en Expert, page) ; dégâts reçus dans la fenêtre ≥ 1,5 % de la vie max →
+  20 % de réduction, ≥ 3 % → 40 %, ≥ 8 % → 100 % : il tombe mort (avec son butin). Le niveau vaut pour la fenêtre suivante.
+- **[choix, à valider]** « Electrifies and instantly kills any players or NPCs in contact with water for the entire
+  fight » : appliqué tel quel dans les deux modes (joueurs à moins de 250 blocs, Electrified 20 s ; PNJ non-boss tués).
+- **[choix]** Attaques : 4 batteries en orbite tirées une à une (une revient toutes les 2 s) ; éclair au sol annoncé 1 s
+  avant, toutes les 2 s (0,75 s à 40 %) ; à 20 % : gerbe de 12 gouttes d'acide (Irradiated 3 s) et 3 arcs au hasard ; à
+  40 % : ruée qui tourne mal (14 px par image), impulsion qui attire toutes les 2,5 s ; Death : téléportation toutes les
+  10 s. Dégâts des éclairs : Expert 300, Revengeance 500, Death 6666 (page), normal 200 (pas de valeur sur la page).
+  Pas fait : le bouclier qui fonce en Revengeance sous 25 %.
+- **[choix, à valider]** Taming (absent de la page) : le mener dans le Désert (air sec), 3 s en Full Fandom, 20 s en
+  Calamity++ (`Balance/taming.json`), comme Pyrogen.
+- Sprite du wiki ; batteries : sprite de la Charged Wulfrum Battery ; icône de carte : le sprite réduit.
+
+### Lot du 30/11 (7) : ennemis à variantes (`Content/NPCs/Lot1130/`)
+
+Pages à plusieurs infobox (que `gen_enemies.py` / `gen_loot.py` ne lisent qu'à moitié) : classes écrites à la main, butin
+des infobox des variantes ajouté dans les classes ; les deux modes.
+
+- **[choix]** Cryocore (petit et grand) : Hardmode, neige (surface 8 %, cavernes 5 % des apparitions) ; accélère vers le
+  joueur sans freiner (9 px par image au plus).
+- Gilded / Glistening Spirit : après Polterghast, 0,25 % (1 % en Expert) par ennemi tué dans le Donjon, 10 % de
+  Glistening ; fuient, disparaissent à 110 blocs ; **[choix]** argent : le milieu des fourchettes de l'infobox.
+- **[choix]** Aquatic Parasite : 30 % des apparitions dans l'eau de la Sulphurous Sea ; saut de 14 px par image quand le
+  joueur est hors de l'eau au-dessus (une fois toutes les 1,5 s).
+- **[choix]** Lava Squid : « près de la Scoria Ore » simplifié en « eau de l'Abysse, Hardmode » (8 %) ; boule de feu
+  vanilla toutes les 1,5 s sur un joueur en vue (40 dégâts, 60 en Expert, pas de valeur sur la page).
+
+### Lot du 30/11 (8) : armures (`Content/Items/Armor/Lot1130/`)
+
+Valeurs des infobox des pièces ; recettes du wiki ; les deux modes. **[technique]** Rendu porté provisoire repris de
+Calamity (comme le lot AN, à lister dans `docs/SPRITES.md`) : Corpulent = Bloodflare, Banana Clown = Prismatic, Grarble =
+Marnite Architect, Entropic = Demonshade, Animatronic = Lunic Corps, Abyssal = Fathom Swarmer, Hadopelagic = Omega Blue.
+Bottes (Corpulent Shoes, Banana Clown Boots) : accessoires, l'ensemble les demande en plus des trois pièces.
+
+- Corpulent : Burning Blood 10 s sur toutes les attaques ; **[technique]** pas de plafond de vitesse de mêlée à retirer
+  dans Calamity 2.2.2.
+- Banana Clown : **[choix]** « fruits » = les 19 fruits vanilla ; effet compté à la fin de l'animation de l'objet mangé.
+- Grarble : **[choix]** +1 défense par seconde de coups à distance enchaînés (pause de plus de 1,5 s : retour à 0), 10 au plus.
+- Entropic : Umbric Fumes (page « Umbrus Fumes ») 3 s ; **[technique]** mana : -40 % de coût par pièce au lieu d'une chance.
+  Umbrus n'existe pas encore (TODO : sa chute de 50 %).
+- Animatronic : **[choix]** dash du Tabi à discrétion pleine (0,5 s d'invincibilité, **[technique]** sans traverser les
+  murs) ; Confused 3 s à 15 blocs en sortant de la discrétion ; pluie : dehors, sans mur de fond ; 10 % par pièce sur
+  l'Evil Animatronic ; Springlocked : -30 PV/s jusqu'à 1 PV, 60 s.
+- Abyssal / Hadopelagic : souffle via le Depth Charm de Calamity, Anechoic Plating pour le corps Hadopelagic ;
+  **[technique]** saignement des couches et dégâts sans souffle non changés (effets internes de Calamity) ; plaques
+  Hadopelagic : 15 %, 12 %, 9 % selon l'usure, 3 min pour revenir.
+- Pas faits : Cyber Armor (glisse sur les rails, figures), Prototype Armor, Seashatter Armor (lanterne), Winter Soldier
+  armor (clones du joueur), Reaver Helmet / Mask (pages « historical »).
+
+### Lot du 30/11 (9) : Oxygen (`Content/NPCs/Oxygen/`)
+
+Boss inventé de la route élémentaire (Espace, Hardmode) ; les deux modes ; valeurs de l'infobox, butin par WikiLoot
+(Essence of Babil, Soul of Oxygen ; masque et trophée sans objet : TODO).
+
+- **[choix]** Invocation : n'importe quel Lab Seeking Mechanism de Calamity utilisé dans l'Espace en Hardmode avec un vent
+  d'au moins 40 % (« Windy Day »).
+- **[choix]** Phases par tranches de 20 % de vie ; satellites dessinés avec la Probe vanilla (pas de sprite), un lancé
+  toutes les 2 s ; vent froid : 5 lignes de brume qui traversent l'écran toutes les 2,3 s (Chilled 20 s) ; 3 blocs de
+  glace toutes les 1,8 s ; phase 2 : 2 Diviner Valkyries (ennemis générés), une fois sur trois une Aether Valkyrie et
+  2 Sunskaters ; phase 3 : téléportation toutes les 2,5 s et 3 illusions (absorbent les projectiles, sans dégâts) ; phase
+  4 : les trois motifs tour à tour (10 s chacun) ; **[technique]** la distorsion du son n'est pas faite ; phase 5 :
+  souffle qui repousse. Hors de l'Espace : deux fois plus rapide. Revengeance : à plus de 60 blocs, le souffle baisse et
+  le joueur perd 20 PV toutes les 1/3 s sans souffle. Death : téléportation toutes les 10 s.
+- **[choix, à valider]** Taming (absent de la page) : le mener dans la forêt en surface (« air frais », alors qu'il est
+  furieux hors de l'Espace), 3 s en Full Fandom, 20 s en Calamity++.
+
 ### Blocs fabriqués (20/11, `tools/gen_items.py`)
 
 - **[technique]** Les blocs qu'une recette du wiki fabrique et dont le wiki montre le bloc posé sont générés comme les

@@ -2,11 +2,11 @@
 
 _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.json`._
 
-- 1838 objets dont les recettes ont changé : 1055 recettes modifiées, 899 créées
+- 1846 objets dont les recettes ont changé : 1055 recettes modifiées, 907 créées
 - 29 recettes du jeu absentes du wiki conservées (ex. recettes inverses mur → bloc) ; désactivées en Full Fandom
 - 357 recettes du wiki déjà identiques au jeu
-- 67 transmutations Shimmer ajoutées
-- 31 noms introuvables (contenu à créer ou nom à corriger), qui bloquent 33 recettes
+- 68 transmutations Shimmer ajoutées
+- 33 noms introuvables (contenu à créer ou nom à corriger), qui bloquent 35 recettes
 
 ## Recettes changées
 
@@ -218,6 +218,7 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Battle Potion | (nouvelle) | 1 Bottled Water, 1 Unholy Core @ AlchemyTable → 1 |
 | Bazooka | (nouvelle) | 20 Any Iron Bar, 1 Illegal Gun Parts, 15 Any Adamantite Bar, 7 Essential Essence Bar @ MythrilAnvil → 1 |
 | Beastial Pickaxe | 15 Perennial Bar @ MythrilAnvil → 1 | 7 Perennial Bar, 1 Chlorophyte Pickaxe @ MythrilAnvil → 1 |
+| Bellwings | (nouvelle) | 1 Violet Heart of Calamity, 5 Exo Prism, 5 Ashes of Annihilation, 10 Life Alloy @ DraedonsForge → 1 |
 | Berserker Waraxe | 10 Perennial Bar @ MythrilAnvil → 1 | 9 Perennial Bar, 1 Chlorophyte Greataxe @ MythrilAnvil → 1 |
 | Bezoar | (nouvelle) | 3 Murky Paste, 7 Stinger @ Anvils → 1 |
 | BFB | (nouvelle) | 5 Any Iron Bar, 4 MOAB, 2 Red Paint @ LunarCraftingStation → 1 |
@@ -412,6 +413,10 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Core of Sunlight | (nouvelle) | 1 Essence of Sunlight, 1 Hallowed Bar @ MythrilAnvil → 3 |
 | Core of the Blood God | 1 Blood Pact, 1 Charm of Myths, 12 Bloodstone, 5 Blood Orb, 4 Ascendant Spirit Essence @ CosmicAnvil → 1 | 1 Bloody Worm Scarf, 1 Bloodflare Core, 1 Flesh Totem, 1 Blood Pact, 5 Bloodstone Bar, 5 Cosmilite Bar, 4 Yharim Bar, 10 Soul of Plight, 5 Phantoplasm, 5 Crystal of the Wicked @ CosmicAnvil → 1 |
 | Cored Line | (nouvelle) | 20 Esseric Bar @ AquaticHypercomputerERM → 1 |
+| Corpulent Chestplate | (nouvelle) | 2 Disgusting Meat @ Loom → 1 |
+| Corpulent Mask | (nouvelle) | 2 Disgusting Meat @ Loom → 1 |
+| Corpulent Pants | (nouvelle) | 2 Disgusting Meat @ Loom → 1 |
+| Corpulent Shoes | (nouvelle) | 1 Disgusting Meat @ Loom → 1 |
 | Corrupted Crusher Blade | (nouvelle) | 6 Demonite Bar, 6 Soul of Night, 6 Cursed Flame @ MythrilAnvil → 1 |
 | Corvid Harbinger Staff | 1 Raven Staff, 8 Cosmilite Bar, 20 Nightmare Fuel @ CosmicAnvil → 1 | 1 Raven Staff, 8 Twisted Netherite Bar, 20 Endothermic Energy, 5 Crystal of the Wicked @ CosmicAnvil → 1 |
 | Cosmic Anvil | 1 Any Hardmode Anvil, 10 Cosmilite Bar, 10 Luminite Bar, 20 Exodium Cluster @ LunarCraftingStation → 1 | 1 Any Hardmode Anvil, 10 Cosmilite Bar, 10 Essence of Zot, 12 Galactica Singularity, 20 Exodium Cluster, 20 Essential Essence Bar @ LunarCraftingStation → 1 |
@@ -798,8 +803,11 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Grape Beer | (nouvelle) | 5 Ale, 40 Blood Orb, 1 Unicorn Horn @ AlchemyTable → 5 |
 | Grape Beer | 10 Bottle, 1 Grapes @ Kegs → 10 | 5 Ale, 1 Grape Juice, 1 Unicorn Horn @ Kegs → 5 |
 | Grarble Bayonet | (nouvelle) | 7 Any Gold Bar, 5 Marble Block, 5 Granite Block @ Anvils → 1 |
+| Grarble Greaves | (nouvelle) | 7 Any Gold Bar, 5 Marble Block, 5 Granite Block @ Anvils → 1 |
 | Grarble Obliterator | (nouvelle) | 5 Granite Block, 5 Marble Block, 3 Any Gold Bar @ Anvils → 1 |
+| Grarble Platemail | (nouvelle) | 12 Any Gold Bar, 10 Marble Block, 10 Granite Block @ Anvils → 1 |
 | Grarble Spear | (nouvelle) | 5 Any Gold Bar, 9 Marble Block, 9 Granite Block @ Anvils → 1 |
+| Grarble Weighted Helm | (nouvelle) | 9 Any Gold Bar, 7 Marble Block, 7 Granite Block @ Anvils → 1 |
 | Gravitation Potion | (nouvelle) | 1 Bottled Water, 1 Unholy Core @ AlchemyTable → 1 |
 | Gravitonomy Pike | (nouvelle) | 1 Elemental Lance, 1 Stream Gouge, 1 Nadir, 1 Banshee Hook, 1 Insidious Impaler, 1 Miracle Matter @ DraedonsForge → 1 |
 | Gravity Normalizer Potion | 1 Bottled Water, 1 Aldebaran Alewife, 1 Aureus Cell @ AlchemyTable → 1 | 1 Bottled Water, 1 Aureus Cell, 1 Flah @ AlchemyTable → 1 |
@@ -1982,6 +1990,7 @@ Acid Dye, Adamantite Forge, Aglet, Ammo Reservation Potion (ancienne gardée), A
 - objet : Clotted Gel — 1
 - objet : Decayed Flahium — 1
 - objet : Deck of Souls — 1
+- objet : Deimos Plushie — 1
 - objet : Divine Core — 1
 - objet : Exactory Dartshooter — 1
 - objet : Exotic Bundle of Balloons — 1
@@ -1995,6 +2004,7 @@ Acid Dye, Adamantite Forge, Aglet, Ammo Reservation Potion (ancienne gardée), A
 - objet : Particle Accelerator — 1
 - objet : Plague Station — 1
 - objet : Planetarium — 1
+- objet : Q.C.S.T.T. — 1
 - objet : Regeterrence — 1
 - objet : Sanctified Spark — 1
 - objet : Sharanga — 1
@@ -2002,5 +2012,5 @@ Acid Dye, Adamantite Forge, Aglet, Ammo Reservation Potion (ancienne gardée), A
 - objet : Spirit of the Nightmare — 1
 - objet : The Inflator's Controller — 1
 - objet : The King's Gambit — 1
-- objet : Violet Heart of Calamity — 1
 - objet : Visceral Biomass — 1
+- objet : XO-Tell — 1

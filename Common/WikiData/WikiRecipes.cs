@@ -260,6 +260,10 @@ namespace CalamityFandom.Common.WikiData
 
         public static int ResolveItem(string name)
         {
+            // Table des noms construite en PostAddRecipes : avant, rien n'est trouvé (avant le 30/11 : exception au
+            // chargement, le serveur de l'auto-test restait bloqué)
+            if (itemsByName == null)
+                return -1;
             string n = Normalize(name);
             if (itemsByName.TryGetValue(n, out int type))
                 return type;

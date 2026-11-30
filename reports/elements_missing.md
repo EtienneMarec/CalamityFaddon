@@ -2,11 +2,10 @@
 
 _Généré par l'auto-test._ Contenu pas encore créé, ou nom différent.
 
-## PNJ (63)
+## PNJ (59)
 
 - Aetherial Guardian, Olistene
 - Amazon
-- Aquatic Parasite
 - Arc
 - Artificial Sentience System, AX-P03
 - Birdest Up, Kulu-Yharon-Ku
@@ -32,14 +31,11 @@ _Généré par l'auto-test._ Contenu pas encore créé, ou nom différent.
 - Goozma
 - Green Phantom
 - Hydrogen
-- Ionogen
 - Lav'e Rugamarius
-- Lava Squid
 - Mechawyrm
 - Mega Flocko
 - Monstro
 - Nihil, the Fathomless Seeker
-- Oxygen
 - Pandora, the Hypnotized Witch
 - Pathogen
 - Phytogen

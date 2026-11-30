@@ -5407,6 +5407,180 @@ Items: {
 			Triples Yoyos, spawns 5 Counterweights, and quadruples yoyo range
 			'''
 	}
+
+	RodofHarmony: {
+		DisplayName: Rod of Harmony
+		Tooltip:
+			'''
+			Teleports you to the position of the mouse
+			Has a chance to cause a random effect upon use
+			Increases damage taken while Chaos State is active
+			An ancient curse prevents the rod from being used before Boss Rush is defeated
+			'''
+	}
+	UmbrenSprayer: {
+		DisplayName: Umbren Sprayer
+		Tooltip:
+			'''
+			Shoots a stream of chaos mist that vaporizes anyone that touches it
+			'Kills 99.99% of lesser beings'
+			'''
+	}
+	Aurikia5220: {
+		DisplayName: Aurikia-5220
+		Tooltip:
+			'''
+			The old, yet ever-so useful pinnacle of informational technology, birthed in the time of an old era, yet, it still functions like the day it was out of the box
+			A strange force keeps it from being lost forever
+			'If you listen closely, you can hear some deceivingly pricey, yet wacky ringtone jams, complete with strangely soothing lyrics'
+			'''
+	}
+
+	CelestialClump: {
+		DisplayName: Celestial Clump
+		Tooltip: Summons an astral creature
+	}
+	CuteScales: {
+		DisplayName: Cute Scales
+		Tooltip: Summons a cuter Esserwyrm to follow you around
+	}
+	DisgustingSeawater: {
+		DisplayName: Disgusting Seawater
+		Tooltip: Summons a Microbial Cluster to light your way
+	}
+	SuspiciousLookingChickenNugget: {
+		DisplayName: Suspicious Looking Chicken Nugget
+		Tooltip: Summons the small...
+	}
+	VioletHeartofCalamity: {
+		DisplayName: Violet Heart of Calamity
+		Tooltip: One of the community's many gifts
+	}
+	Babilfish: {
+		DisplayName: Babilfish
+		Tooltip: Right click to extract essence
+	}
+	ContusionFish: {
+		DisplayName: Contusion Fish
+		Tooltip: Right click to extract essence
+	}
+	RoboPuffer: {
+		DisplayName: Robo Puffer
+		Tooltip: Right click to manifest its true potential.
+	}
+	ShatteredCarp: {
+		DisplayName: Shattered Carp
+		Tooltip: Right click to extract shatterite ore
+	}
+
+	CorpulentMask: {
+		DisplayName: Corpulent Mask
+		Tooltip: 2 melee damage
+	}
+	CorpulentChestplate: {
+		DisplayName: Corpulent Chestplate
+		Tooltip: 5 melee damage
+	}
+	CorpulentPants: {
+		DisplayName: Corpulent Pants
+		Tooltip: 3 melee damage and 6% increased movement speed
+	}
+	CorpulentShoes: {
+		DisplayName: Corpulent Shoes
+		Tooltip: 6% increased movement speed
+	}
+	BananaClownMask: {
+		DisplayName: Banana Clown Mask
+		Tooltip: 2 magic damage
+	}
+	BananaClownSleeves: {
+		DisplayName: Banana Clown Sleeves
+		Tooltip: 2 magic damage
+	}
+	BananaClownPants: {
+		DisplayName: Banana Clown Pants
+		Tooltip: 2 magic damage and 7% increased movement speed
+	}
+	BananaClownBoots: {
+		DisplayName: Banana Clown Boots
+		Tooltip: 7% increased movement speed
+	}
+	GrarbleWeightedHelm: {
+		DisplayName: Grarble Weighted Helm
+		Tooltip: 5% increased ranged damage
+	}
+	GrarblePlatemail: {
+		DisplayName: Grarble Platemail
+		Tooltip: 3% increased ranged critical strike chance
+	}
+	GrarbleGreaves: {
+		DisplayName: Grarble Greaves
+		Tooltip: 7% increased movement speed
+	}
+	EntropicSkull: {
+		DisplayName: Entropic Skull
+		Tooltip: 40% increased damage, 140 max health and mana.
+	}
+	EntropicTunic: {
+		DisplayName: Entropic Tunic
+		Tooltip: 20% increased damage, 60 max health and mana, 40% chance to not waste ammo/mana/consumable Spy weapons.
+	}
+	EntropicBoots: {
+		DisplayName: Entropic Boots
+		Tooltip: 60% increased movement speed, 40% chance to not waste ammo/mana/consumable Spy weapons.
+	}
+	AnimatronicHead: {
+		DisplayName: Animatronic Head
+	}
+	AnimatronicTorso: {
+		DisplayName: Animatronic Torso
+	}
+	AnimatronicLegs: {
+		DisplayName: Animatronic Legs
+	}
+	AbyssalHelmet: {
+		DisplayName: Abyssal Helmet
+		Tooltip: Reduces breath loss in the abyss
+	}
+	AbyssalBodyArmor: {
+		DisplayName: Abyssal Body Armor
+		Tooltip:
+			'''
+			Reduces breath loss in the abyss
+			Removes the bleed effect caused by the upper layers of the abyss
+			'''
+	}
+	AbyssalGreaves: {
+		DisplayName: Abyssal Greaves
+		Tooltip:
+			'''
+			Grants the ability to swim
+			Grants extra mobility on ice
+			'''
+	}
+	HadopelagicHelmet: {
+		DisplayName: Hadopelagic Helmet
+		Tooltip: Reduces breath loss in the abyss
+	}
+	HadopelagicBodyArmor: {
+		DisplayName: Hadopelagic Body Armor
+		Tooltip:
+			'''
+			Reduces breath loss in the abyss
+			Removes the bleed effect caused by the abyss in all layers except the deepest one
+			Reduces creature's ability to detect you in the abyss
+			Reduces the defense reduction that the abyss causes
+			'''
+	}
+	HadopelagicGreaves: {
+		DisplayName: Hadopelagic Greaves
+		Tooltip:
+			'''
+			Grants the ability to swim
+			Grants extra mobility on ice
+			Allows you to fall faster while in liquids
+			'''
+	}
 }
 
 Projectiles: {
@@ -6233,6 +6407,58 @@ Projectiles: {
 	Eleanor: {
 		DisplayName: Eleanor
 	}
+
+	HarmonyDynamite: {
+		DisplayName: Dynamite
+	}
+	HarmonyMeteor: {
+		DisplayName: Leviathan Meteor
+	}
+	ChaosMist: {
+		DisplayName: Chaos Mist
+	}
+
+	AstralCreature: {
+		DisplayName: Astral Creature
+	}
+	Essewwywm: {
+		DisplayName: Essewwywm
+	}
+	Nuggy: {
+		DisplayName: Nugget
+	}
+	Belling: {
+		DisplayName: Belling
+	}
+	MicrobialCluster: {
+		DisplayName: Microbial Cluster
+	}
+
+	IonogenBattery: {
+		DisplayName: Battery
+	}
+	IonogenAcid: {
+		DisplayName: Battery Acid
+	}
+	IonogenArc: {
+		DisplayName: Lightning Arc
+	}
+	IonogenStrike: {
+		DisplayName: Lightning Strike
+	}
+
+	OxygenSatellite: {
+		DisplayName: Satellite
+	}
+	OxygenWind: {
+		DisplayName: Cold Wind
+	}
+	OxygenJunk: {
+		DisplayName: Junk
+	}
+	OxygenIllusion: {
+		DisplayName: Illusion
+	}
 }
 
 Stamina.Gauge: "Stamina: {0}/{1}"
@@ -6846,6 +7072,35 @@ Buffs: {
 		DisplayName: Exo Annihilate
 		Description: Your existence is quickly fading
 	}
+
+	AstralCreatureBuff: {
+		DisplayName: Astral Creature
+		Description: An astral creature is following you.
+	}
+	EssewwywmBuff: {
+		DisplayName: Essewwywm
+		Description: Esserwyrm, but better (:
+	}
+	MicrobialClusterBuff: {
+		DisplayName: Microbial Cluster
+		Description:
+			'''
+			'Where is it?'
+			'''
+	}
+	NuggyBuff: {
+		DisplayName: Nuggy
+		Description: Nuggy in da bubble
+	}
+	BellingBuff: {
+		DisplayName: Belling
+		Description: You can't fly with it
+	}
+
+	Springlocked: {
+		DisplayName: Springlocked!
+		Description: The springlocks are draining your health.
+	}
 }
 
 Modes: {
@@ -7053,6 +7308,35 @@ NPCs: {
 	DarkStatis: {
 		DisplayName: Dark Statis
 	}
+
+	Ionogen: {
+		DisplayName: Ionogen
+		Bestiary: A living cloud of charged ions from the Sulphurous Sea. The harder you hit it at once, the stronger it becomes.
+	}
+
+	CryocoreSmall: {
+		DisplayName: Cryocore
+	}
+	CryocoreLarge: {
+		DisplayName: Cryocore
+	}
+	GildedSpirit: {
+		DisplayName: Gilded Spirit
+	}
+	GlisteningSpirit: {
+		DisplayName: Glistening Spirit
+	}
+	AquaticParasite: {
+		DisplayName: Aquatic Parasite
+	}
+	LavaSquid: {
+		DisplayName: Lava Squid
+	}
+
+	Oxygen: {
+		DisplayName: Oxygen
+		Bestiary: A sphere of living air that drifts above the clouds. Must've been the wind...
+	}
 }
 
 Proficiency: {
@@ -7240,6 +7524,44 @@ WikiArmor: {
 		Generates 22 auric dwarfs that defend you
 		Press Armor Set Bonus to become a hornet that stops summoning dwarfs but can fly incredibly fast
 		Standing still grants +2 life regen
+		'''
+	Corpulent:
+		'''
+		Removes the melee speed cap
+		All attacks inflict burning blood
+		'''
+	BananaClown:
+		'''
+		Consuming fruits grants unlimited mana and increased magic damage for a short period of time
+		This effect has a 1 minute cooldown
+		'''
+	Grarble:
+		'''
+		Ranged attacks hitting in succession provides up to ten defense
+		'''
+	Entropic:
+		'''
+		All your attacks inflict Umbrus Fumes, 80% more movement speed, 80% more damage
+		'''
+	Animatronic:
+		'''
+		120% increased Spy damage, 30% increased movement speed, and 50% increased critical strike chance
+		Gain a shadow dash at max Spy stealth
+		Exiting Spy stealth will cause nearby enemies to become confused
+		Taking over 100 damage or more from a single attack, or getting your suit wet, will cause the springlocks to trigger
+		'''
+	Abyssal:
+		'''
+		Increases max movement speed and acceleration while underwater but you move slowly outside of water
+		Reduces the damage caused by the pressure of the abyss while out of breath
+		Grants immunity to Irradiated
+		'''
+	Hadopelagic:
+		'''
+		Increases max movement speed and acceleration while underwater but you move slowly outside of water
+		The armor's plates reduce damage taken by 15%
+		The plates will only take damage if the damage taken is over 50
+		After the armor has taken too much damage its armored plates will take 3 minutes to regenerate
 		'''
 }
 
@@ -7663,6 +7985,13 @@ WikiWeapons: {
 	JakeMessage9: Delicious...
 	OgsculePreHardmode: seems to do nothing?
 	OgsculeRival: A rival demonic entity is holding back its power
+}
+
+RodofHarmony: {
+	Abyss: "{0} heard the abyss answer."
+	Expert: The world's difficulty shifts to Expert...
+	Revengeance: The world's difficulty shifts to Revengeance...
+	Death: The world's difficulty shifts to Death...
 }
 
 Keybinds: {

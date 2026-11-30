@@ -2,12 +2,12 @@
 
 _Généré par l'auto-test à partir de `WikiData/loot.json`._
 
-- 628 drops ajoutés sur 246 PNJ
+- 642 drops ajoutés sur 249 PNJ
 - 145 ajouts dans 31 sacs
-- 568 drops du wiki déjà présents dans le jeu (inchangés)
-- 140 drops avec leur condition (boss vaincu, biome, premier kill), dont 65 qui remplacent la règle du jeu
+- 569 drops du wiki déjà présents dans le jeu (inchangés)
+- 143 drops avec leur condition (boss vaincu, biome, premier kill), dont 65 qui remplacent la règle du jeu
 - 37 drops à condition écrite en note que le jeu ne sait pas vérifier, non appliqués (voir `reports/loot.md`)
-- 87 PNJ du wiki absents du jeu, 49 objets introuvables
+- 84 PNJ du wiki absents du jeu, 52 objets introuvables
 
 ## Ajouts
 
@@ -151,11 +151,13 @@ _Généré par l'auto-test à partir de `WikiData/loot.json`._
 - **Hive (Enemy)** : Stardust 2-3 à 100.0% ; Titan Finger 1-1 à 2.0% ; Hive Pod 1-1 à 14.3% [After defeating Astrum Aureus]
 - **Hive Cyst** : Demonite Ore 10-26 à 100.0%
 - **Ichor Sticker** : Ichor Dagger 1-1 à 4.0%
+- **Ionogen** : Essence of Sunlight 4-8 à 100.0% (mode normal) ; Essence of Sunlight 5-9 à 100.0% (Expert, direct) ; Soul of Ionogen 1-1 à 100.0% (mode normal) ; Soul of Ionogen 1-1 à 100.0% (Expert, direct) ; Cryogen 1-1 à 100.0% [Always on first kill] (mode normal) ; Cryogen 1-1 à 100.0% [Always on first kill] (Expert, direct)
 - **Irradiated Slime** : Lead Core 1-1 à 3.3%
 - **Jungle Dragon Yharon** : Dragon Flame Barrage 1-1 à 25.0% (mode normal) ; Yharim's Gift 1-1 à 100.0% (mode normal) ; Omega Healing Potion 5-15 à 100.0% (mode normal) ; Chicken Nugget 5000-5000 à 100.0% (mode normal) ; Jungle Dragon, Yharon 1-1 à 100.0% [Always on first kill] (mode normal) ; Jungle Dragon, Yharon 1-1 à 100.0% [Always on first kill] (Expert, direct) ; Fox Drive 1-1 à 100.0% (mode normal)
 - **King of Constellations, Tenryu** : Ruinous Soul 1-1 à 10.0% ; Exodium Cluster 5-17 à 100.0% ; Lumenyl 1-1 à 33.3%
 - **La Ruga** : 22 Hornet Round 19-22 à 100.0% ; Abyss Ore 20-50 à 100.0% ; Terminus 1-1 à 100.0%
 - **Laserfish** : Lumenyl 1-1 à 50.0% [After defeating Calamitas]
+- **Lava Squid** : Depth Cells 2-4 à 50.0% [After defeating Calamitas] ; Torch God's Favor 99-100 à 2.5%
 - **Life Slime** : Life Ore 10-26 à 100.0%
 - **Lizard** : Stone Block 3-4 à 100.0%
 - **Magnetostorm Shuttle** : Magnetic Meltdown 1-1 à 100.0%
@@ -183,6 +185,7 @@ _Généré par l'auto-test à partir de `WikiData/loot.json`._
 - **Onyx Kinsman** : Mud Block 30-30 à 100.0% ; Stone Block 7-7 à 100.0% ; Cog 15-15 à 100.0% ; Metamorphic Stone 1-1 à 5.0% ; Onyx Excavator Key 1-1 à 100.0%
 - **Orthocera** : Insidious Impaler 1-1 à 5.0%
 - **Overloaded Soldier** : Phantoplasm 1-1 à 100.0% [Godseeker Mode]
+- **Oxygen** : Essence of Babil 4-8 à 100.0% (mode normal) ; Essence of Babil 5-9 à 100.0% (Expert, direct) ; Soul of Oxygen 1-1 à 100.0% (mode normal) ; Soul of Oxygen 1-1 à 100.0% (Expert, direct) ; Cryogen 1-1 à 100.0% [Always on first kill] (mode normal) ; Cryogen 1-1 à 100.0% [Always on first kill] (Expert, direct)
 - **Paladin** : Essence of Rend 2-3 à 100.0%
 - **Party Girl** : Disgusting Meat 30-30 à 100.0%
 - **Perforator Cyst** : Crimtane Ore 10-26 à 100.0%
@@ -316,7 +319,6 @@ Crimson Slime Spawn (2), Plague Charger (2), Zombie (14), Demon Eye (8), Necroma
 
 ## Objets introuvables (contenu à créer)
 
-- Animatronic Head — 1
 - Anomaly 109 — 1
 - Ash's Cloak — 1
 - Blank Stare — 1
@@ -337,10 +339,14 @@ Crimson Slime Spawn (2), Plague Charger (2), Zombie (14), Demon Eye (8), Necroma
 - Heated Profanity — 1
 - Heaven's Crown — 1
 - Hell Flare — 1
+- Ionogen Mask — 1
+- Ionogen Trophy — 1
 - Jane Wulfrum Mask — 1
 - John Wulfrum Mask — 1
 - Li'l Mine — 1
 - Onyx Shiv — 1
+- Oxygen Mask — 1
+- Oxygen Trophy — 1
 - Plague Station — 1
 - Plagued Minecart — 1
 - Profaned Core Fragment — 1

@@ -570,8 +570,58 @@ Vérifier que l'effet décrit dans `docs/TESTS_VALIDES.md` (section « Référen
 - [ ] **Quantum Flahium Transcendental Device** (magie, mana, Mana Burn au lieu du Mana Sickness) ; **Thrower's Gauntlet**
       (mêlée, 4 debuffs à chaque coup, yoyos du Yoyo Bag)
 
+## 12. Lot du 30/11 (4) : outils
+
+- [ ] Lot du 30/11 (4) : Rod of Harmony, Umbren Sprayer, Aurikia-5220
+- [ ] **Exhume** (Brimstone Locus de Calamity, après Supreme Calamitas) : la Rod of Discord devient la **Rod of Harmony**,
+      le Yharim's Gift le **Yharim's Curse**. Rod of Harmony : refusée avant la Boss Rush ; téléportation, Chaos State, et
+      parfois un effet au hasard (ver, saut, cri, dynamite qui se divise, météore, pièces doublées...)
+- [ ] **Umbren Sprayer** : jet violet qui fait disparaître n'importe quel PNJ, sans butin ; **Aurikia-5220** : infos du
+      Shellphone, retour au spawn, en favori dash et défenses de l'Asgardian Aegis
+
+## 13. Lot du 30/11 (5) : familiers et poissons-sacs
+
+- [ ] Lot du 30/11 (5) : Celestial Clump, Cute Scales, Disgusting Seawater, Suspicious Looking Chicken Nugget, Violet Heart of Calamity, Babilfish, Contusion Fish, Robo Puffer, Shattered Carp
+- [ ] Familiers : chacun suit le joueur (créature astrale à pied ; les autres volent ; le Microbial Cluster n'est qu'une
+      poussière verte qui éclaire) ; poissons-sacs : pêchés en Hardmode (Jungle, Désert/Donjon, Sunken Sea, Océan), clic
+      droit : Essence of Babil, Essence of Rend, Shatterite Ore, un objet d'invocation mécanique
+
+## 14. Lot du 30/11 (6) : Ionogen
+
+- [ ] **Ionogen** (Cheat Sheet, ou pêcher dans la Sulphurous Sea pendant un orage en Hardmode) : boss bleu entouré de 4
+      batteries qu'il tire une à une ; éclairs au sol annoncés par une ligne ; toucher l'eau pendant le combat tue. Frapper
+      fort d'un coup le fait passer en orange (20 % puis 40 % de réduction des dégâts : gouttes d'acide, arcs, ruées,
+      impulsions qui attirent) ; un très gros burst (8 % de sa vie en 2 s) le tue d'un coup. Butin : Essence of Sunlight,
+      Soul of Ionogen
+- [ ] Taming d'Ionogen (proposition) : sans le frapper, le mener dans le Désert (3 s Full Fandom, 20 s Calamity++)
+
+## 15. Lot du 30/11 (7) : ennemis
+
+- [ ] Ennemis (Cheat Sheet → NPC ou dans leur zone) : **Cryocore** petit et grand (neige en Hardmode, foncent, givre),
+      **Gilded / Glistening Spirit** (Donjon après Polterghast, en tuant des ennemis : fuient, beaucoup d'argent et de
+      Phantoplasm), **Aquatic Parasite** (Sulphurous Sea, saute hors de l'eau), **Lava Squid** (Abysse en Hardmode, boules
+      de feu, lumineux)
+
+## 16. Lot du 30/11 (8) : armures
+
+- [ ] Lot du 30/11 (8) : Corpulent Mask, Corpulent Chestplate, Corpulent Pants, Corpulent Shoes, Banana Clown Mask, Banana Clown Sleeves, Banana Clown Pants, Banana Clown Boots, Grarble Weighted Helm, Grarble Platemail, Grarble Greaves, Entropic Skull, Entropic Tunic, Entropic Boots, Animatronic Head, Animatronic Torso, Animatronic Legs, Abyssal Helmet, Abyssal Body Armor, Abyssal Greaves, Hadopelagic Helmet, Hadopelagic Body Armor, Hadopelagic Greaves
+- [ ] Chaque ensemble : bonus d'ensemble affiché au survol (bottes en accessoire pour Corpulent et Banana Clown) ;
+      Corpulent (Burning Blood), Banana Clown (manger une banane : mana gratuit 10 s), Grarble (défense qui monte en tirant),
+      Entropic (énormes bonus, Umbric Fumes), Animatronic (spy, Springlocked dans l'eau ou sous la pluie), Abyssal /
+      Hadopelagic (lent hors de l'eau, plaques qui absorbent les gros coups)
+
+## 17. Lot du 30/11 (9) : Oxygen
+
+- [ ] **Oxygen** (Cheat Sheet, ou un Lab Seeking Mechanism dans l'Espace un jour de vent en Hardmode) : satellites qui
+      foncent, vents froids (Chilled), glace qui tombe ; à 80 % deux Diviner Valkyries ; à 60 % téléportations et
+      illusions qui absorbent les tirs ; à 40 % tout à la fois ; à 20 % un souffle qui repousse. Hors de l'Espace il
+      devient plus rapide. Taming proposé : le mener dans la forêt en surface
+
 ## Décisions en attente (pas des tests)
 
+- [ ] (30/11) **Oxygen** : Taming proposé (le mener dans la forêt en surface).
+- [ ] (30/11) **Ionogen** : Taming proposé (le mener dans le Désert) ; l'eau qui tue pendant tout le combat (page) gardée
+      dans les deux modes ? Seuils de capacité choisis : 1,5 / 3 / 8 % de sa vie en 2 s.
 - [ ] (30/11) **Stamina Meter** : dans les deux modes comme la page (en Calamity++, pertes plus douces ?). Et parler aux
       PNJ : la page dit que ça fait baisser la jauge sous le titre « Gaining Stamina » ; appliqué : baisse en Full Fandom,
       hausse en Calamity++. D'accord ?
