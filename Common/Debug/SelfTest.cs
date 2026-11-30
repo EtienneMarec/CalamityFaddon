@@ -875,6 +875,10 @@ namespace CalamityFandom.Common.Debug
             Expect(WikiLoot.Added.Any(a => a.what.StartsWith("Shattered Pistol")), "The Forbidden Lantern lâche le Shattered Pistol");
             Expect(Main.recipe.Take(Recipe.numRecipes).Any(r => r.createItem.type == ModContent.ItemType<Content.NPCs.ForbiddenLantern.LanternShard>()), "recette du Lantern Shard");
             Expect(ModContent.TryFind<ModTile>("CalamityFandom", "ShatteriteOreTile", out var shatterite) && shatterite.MinPick == 200, "Shatterite Ore : pioche 200");
+            // Lot 21 (30/11) : armes exo, recettes du Quadlens Staff et de la Vitreomance
+            foreach (string w in new[] { "Exactory Dartshooter", "Planetarium", "Corrupt Hypno Flute", "Quadlens Staff", "Vitreomance" })
+                Expect(WikiRecipes.ResolveItem(w) > 0, $"{w} trouvable par son nom");
+            Expect(ContentSamples.ProjectilesByType[ModContent.ProjectileType<Content.Items.Weapons.Lot1130.ElementalEyeMass>()].minionSlots == 4f, "Elemental Eye Mass : 4 places");
             foreach (string pistol in new[] { "Shattered Pistol", "Aquarel Pistol", "Abysscent Pistol", "Lacescent Pistol", "Blobfish Plushie", "Incandescent Nox", "Halberd of the Holidays" })
                 Expect(WikiRecipes.ResolveItem(pistol) > 0, $"{pistol} trouvable par son nom");
             // Chaque objet du mod a son nom dans la localisation (une classe de base de Calamity, RogueWeapon, change la

@@ -5679,6 +5679,53 @@ Items: {
 			'The false god seeks for another worshipper'
 			'''
 	}
+
+	ExactoryDartshooter: {
+		DisplayName: Exactory Dartshooter
+		Tooltip:
+			'''
+			Primary attack: fires a normal dart and 10 curve-flying fireballs that inflict almost all the fire debuffs
+			Secondary attack: fires a strong fast dart that causes exo fireballs fall from the sky.
+			'''
+	}
+	Planetarium: {
+		DisplayName: Planetarium
+		Tooltip:
+			'''
+			Countless shooting stars streak across the sky tonight...
+			Should you choose the right one...
+			...it will carry your wish to thousands of distant worlds.
+			'''
+	}
+	CorruptHypnoFlute: {
+		DisplayName: Corrupt Hypno Flute
+		Tooltip:
+			'''
+			Hypnotize your enemies to fight for you with this one!
+			Stronger enemies could not be hypnotized easily, however...
+			'This was used by an evil clone to hypnotize Pandora and her friends...'
+			'''
+	}
+	QuadlensStaff: {
+		DisplayName: Quadlens Staff
+		Tooltip:
+			'''
+			Takes up 4 minion slots to summon a mass of conjoined eyes to fire projectiles at enemies
+			Hold right click on an enemy to channel a sigil on them
+			Once the sigil reaches full size, the mass separates into 5 eyes to assault the targeted enemy while spawning wisps
+			Only one mass can exist
+			'''
+	}
+	Vitreomance: {
+		DisplayName: Vitreomance
+		Tooltip:
+			'''
+			Takes up 5 minion slots to summon a swarm of five Miracle Blighted Eyes
+			Hold right click on an enemy to channel a sigil on them
+			Once the sigil reaches full size, the masses form a star around the target and fire beams inwards
+			Only one set of masses can exist
+			'''
+	}
 }
 
 Projectiles: {
@@ -6696,6 +6743,37 @@ Projectiles: {
 	LanternSoundWave: {
 		DisplayName: Sound Wave
 	}
+
+	ExactoryFireball: {
+		DisplayName: Exo Fireball
+	}
+	PlanetariumLaser: {
+		DisplayName: Laser
+	}
+	PlanetariumBlast: {
+		DisplayName: Small Explosion
+	}
+	RedMusicNote: {
+		DisplayName: Red Music Note
+	}
+	ElementalEyeMass: {
+		DisplayName: Elemental Eye Mass
+	}
+	EyeBolt: {
+		DisplayName: Elemental Bolt
+	}
+	EyeWisp: {
+		DisplayName: Wisp
+	}
+	MiracleBlightedEye: {
+		DisplayName: Miracle Blighted Eye
+	}
+	VitreoBolt: {
+		DisplayName: Exo Bolt
+	}
+	VitreoBeam: {
+		DisplayName: Exo Beam
+	}
 }
 
 Stamina.Gauge: "Stamina: {0}/{1}"
@@ -7337,6 +7415,19 @@ Buffs: {
 	Springlocked: {
 		DisplayName: Springlocked!
 		Description: The springlocks are draining your health.
+	}
+
+	ElementalEyeMassBuff: {
+		DisplayName: Elemental Eye Mass
+		Description: Four eyes, four eyes!
+	}
+	MiracleBlightedEyesBuff: {
+		DisplayName: Miracle Blighted Eyes
+		Description: An eye on everyone
+	}
+	CorruptHypnotization: {
+		DisplayName: Corrupt Hypnotization
+		Description: Your mind is not your own
 	}
 }
 

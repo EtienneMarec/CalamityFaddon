@@ -2,11 +2,11 @@
 
 _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.json`._
 
-- 1851 objets dont les recettes ont changé : 1055 recettes modifiées, 912 créées
+- 1855 objets dont les recettes ont changé : 1056 recettes modifiées, 915 créées
 - 29 recettes du jeu absentes du wiki conservées (ex. recettes inverses mur → bloc) ; désactivées en Full Fandom
 - 357 recettes du wiki déjà identiques au jeu
 - 68 transmutations Shimmer ajoutées
-- 33 noms introuvables (contenu à créer ou nom à corriger), qui bloquent 35 recettes
+- 31 noms introuvables (contenu à créer ou nom à corriger), qui bloquent 33 recettes
 
 ## Recettes changées
 
@@ -641,6 +641,7 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Evergreen Gin | (nouvelle) | 5 Vodka, 20 Blood Orb, 1 Living Shard @ AlchemyTable → 5 |
 | Evergreen Gin | 10 Bottle, 3 Vine, 10 Stardust @ Kegs → 10 | 5 Vodka, 2 Pine Tree Block, 1 Living Shard @ Kegs → 5 |
 | Eviscerator | (nouvelle) | 8 Blood Sample, 4 Vertebra, 4 Crimtane Bar @ DemonAltar → 1 |
+| Exactory Dartshooter | (nouvelle) | 1 Dart Sun, 1 Cyberlight Striker, 1 Nightic Blaster, 1 Rods from God, 1 Miracle Matter @ AquaticHypercomputerERM → 1 |
 | Executioner's Blade | 10 Cosmilite Bar @ CosmicAnvil → 1 | 12 Cosmilite Bar @ CosmicAnvil → 1 |
 | Exif Fist | (nouvelle) | 1 Fracturing Fist, 1 Feral Claws, 20 Fallen Star, 5 Aureus Cell @ MythrilAnvil → 1 |
 | Exo Avalon | (nouvelle) | 25 Phantoplasm, 25 Conquest Fragment, 25 Aureus Cell, 1 Dualpoon, 1 Starfall, 10 Elemental Bar, 5 Galactica Singularity, 5 Life Alloy, 5 Luminite Bar @ LunarCraftingStation → 1 |
@@ -1273,6 +1274,7 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Pumplerfaust | (nouvelle) | 1 Gourdler, 5 Core of Babil, 40 Pumpkin, 5 Shroomite Bar @ MythrilAnvil → 1 |
 | Purple Ooze Dye | (nouvelle) | 1 Bottled Water, 1 Parched Scale @ DyeVat → 1 |
 | Purple Seeking Mechanism | 1 Lab Seeking Mechanism, 50 Any Ice Block @ Anvils → 1 | 1 Lab Seeking Mechanism, 20 Cloud @ Anvils → 1 |
+| Quadlens Staff | (nouvelle) | 1 Terreye Staff, 1 Nystagmus, 1 Catastrophe Claysiphonophore, 5 Galactica Singularity, 9 Elemental Bar, 5 Life Alloy, 5 Luminite Bar @ LunarCraftingStation → 1 |
 | Quadruple Compressed Stone Block | (nouvelle) | 9 Triple Compressed Stone Block @ Anvils → 1 |
 | Quadruple Compressed Stone Block | (nouvelle) | 1 Quintuple Compressed Stone Block @ Anvils → 9 |
 | Quagmire | 10 Perennial Bar @ MythrilAnvil → 1 | 6 Perennial Bar, 6 Chlorophyte Bar, 1 Yelets @ MythrilAnvil → 1 |
@@ -1864,6 +1866,7 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Universal Genesis | 1 Conference Call, 3 Star Cloak, 5 Cosmilite Bar, 4 Ascendant Spirit Essence @ CosmicAnvil → 1 | 1 Disseminator, 3 Star Cloak, 2 Armored Shell, 8 Cosmilite Bar, 5 Ascendant Spirit Essence @ CosmicAnvil → 1 |
 | Universal Genesis | (nouvelle) | 1 Disseminator, 3 Star Cloak, 2 Armored Shell, 1 Nebulous Core, 5 Ascendant Spirit Essence @ CosmicAnvil → 1 |
 | Universal Stone | (nouvelle) | 1 Aero Stone, 1 Cryo Stone, 1 Metamorphic Stone, 1 Chaos Stone, 1 Bloom Stone, 1 Cosmic Stone, 10 Cosmilite Bar, 5 Ascendant Spirit Essence, 100 Yharim Bar @ CosmicAnvil → 1 |
+| Universe Splitter | 1 Burrower Beacon, 1 Abombination, 5 Shadowspec Bar @ DraedonsForge → 1 | 1 Draedon's Remote, 1 Planetarium, 1 Abombination, 5 Shadowspec Bar @ DraedonsForge → 1 |
 | Unloxcalibur | (nouvelle) | 1 Roxcalibur, 1 Extractinator, 1 Solar Fragment, 1 Golden Key @ LunarCraftingStation → 1 |
 | Unsafe Eutrophic Sand Wall | (nouvelle) | 1 Eutrophic Sand @ WorkBenches → 4 |
 | Unsafe Navystone Wall | (nouvelle) | 1 Navystone @ WorkBenches → 4 |
@@ -1883,6 +1886,7 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Viral Sprout | 10 Perennial Bar @ MythrilAnvil → 1 | 12 Perennial Bar, 6 Chlorophyte Bar, 1 Pygmy Staff, 1 Venom Staff @ MythrilAnvil → 1 |
 | Virid Vangar | (nouvelle) | 1 Igneous Exaltation, 1 Blade Staff, 3 Rear Gar, 8 Tarragon Bar @ LunarCraftingStation → 1 |
 | Viscera | 25 Bloodstone, 10 Blood Orb @ MythrilAnvil → 1 | 4 Bloodstone Bar, 5 Unholy Blood Cells @ LunarCraftingStation → 1 |
+| Vitreomance | (nouvelle) | 1 Quadlens Staff, 1 Flowers of Mortality, 1 Virid Vangar, 1 Godspawn Helix Staff, 1 Miracle Matter @ DraedonsForge → 1 |
 | Vivid Clarity | 1 Elemental Ray, 1 Phantasmal Fury, 1 Shadowbolt Staff, 1 Ultra Liquidator, 1 Miracle Matter @ DraedonsForge → 1 | 1 Elemental Ray, 1 Arch Amaryllis, 1 Thorn Blossom, 1 The Prince, 1 The Princess, 1 Asteroid Staff, 1 Ultra Liquidator, 1 Phantasmal Fury, 1 Shadowbolt Staff, 1 Hellwing Staff, 1 Helium Flash, 1 Venusian Trident, 20 Exoplasm, 1 Miracle Matter @ DraedonsForge → 1 |
 | Vodka | (nouvelle) | 5 Fluorescent Vodka, 30 Blood Orb, 5 Hallowed Ore @ AlchemyTable → 5 |
 | Vodka | 10 Bottle, 10 Purified Gel, 10 Stardust @ Kegs → 10 | 5 Fluorescent Vodka, 40 Hay, 5 Hallowed Ore @ Kegs → 5 |
@@ -1997,7 +2001,6 @@ Acid Dye, Adamantite Forge, Aglet, Ammo Reservation Potion (ancienne gardée), A
 - objet : Deck of Souls — 1
 - objet : Deimos Plushie — 1
 - objet : Divine Core — 1
-- objet : Exactory Dartshooter — 1
 - objet : Exotic Bundle of Balloons — 1
 - objet : Flah Seeds — 1
 - objet : Green Demon Head — 1
@@ -2008,7 +2011,6 @@ Acid Dye, Adamantite Forge, Aglet, Ammo Reservation Potion (ancienne gardée), A
 - objet : Ogsculian Burrower Banner — 1
 - objet : Particle Accelerator — 1
 - objet : Plague Station — 1
-- objet : Planetarium — 1
 - objet : Q.C.S.T.T. — 1
 - objet : Regeterrence — 1
 - objet : Sanctified Spark — 1

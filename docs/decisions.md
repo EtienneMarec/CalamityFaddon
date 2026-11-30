@@ -3184,6 +3184,27 @@ WikiLoot (le sac de Expert n'a pas de page : pas fait, comme pour Hydrogen).
 - Taming **[choix, à valider]** (absent de la page) : « le faux dieu cherche un autre fidèle » : tenir une torche à moins de
   40 blocs de lui pendant 60 s (30 s en Calamity++).
 
+### Lot du 30/11 (21) : armes exo et hypnose (`Content/Items/Weapons/Lot1130/ExoWeapons.cs`)
+
+Exactory Dartshooter, Planetarium, Corrupt Hypno Flute, Quadlens Staff, Vitreomance ; les deux modes ; recettes par
+WikiRecipes. Sources absentes : XP-00 Hypnos (Planetarium), Pandora, the Hypnotized Witch (Corrupt Hypno Flute).
+
+- **[choix]** Exactory Dartshooter : boules de feu à 20 % des dégâts (courbe + recherche), pluie du clic droit : 12 boules
+  à 50 % autour du curseur (la page : 8 à 16 « selon le zoom ») ; debuffs de feu 3 s (On Fire!, Hellfire, Cursed Inferno,
+  Brimstone Flames, Holy Flames, God Slayer Inferno, Dragonfire).
+- **[choix]** Planetarium : lasers dessinés (pas d'image du laser) ; écart de 6° ; sans ennemi à l'écran, le laser disparaît ;
+  explosion de 96 px (3 blocs de rayon) ; le sprite du wiki (192 px) est tenu à l'échelle 0,6.
+- **[choix]** Corrupt Hypno Flute : « ennemi de Godseeker Mode » = plus de 5000 PV de base (pas d'autre repère) ; le fantôme
+  garde son IA (il suit encore le joueur), est 40 % plus lent, frappe les ennemis qu'il touche à 75 % des dégâts de base
+  de la flûte (une fois par 20 images), ses projectiles deviennent amicaux ; aucun butin. Corrupt Hypnotization : aussi
+  60 PV/s sur un joueur (PvP).
+- **[choix]** Sceau (Quadlens Staff, Vitreomance) : clic droit maintenu avec l'arme en main sur un ennemi, 2 s pour le
+  Quadlens Staff (la page ne le dit pas), 5 s pour la Vitreomance (page) ; assaut de 10 s. Quadlens : tir toutes les 25
+  images, 4 éléments à tour de rôle (On Fire!, Frostburn, Poisoned, Electrified, 2 s ; la page ne nomme que des « Booster »
+  comme projectiles) ; assaut : 5 yeux autour de la cible, un tir chacun toutes les 20 images, un feu follet (50 %) toutes
+  les 30. Vitreomance : un mode toutes les 4 s (foncer, traits exo, pétales) ; rayons de 600 px à 200 % toutes les 40 images.
+- Shattered Carp : pêché seulement après The Forbidden Lantern (page), maintenant que le boss existe.
+
 ### Blocs fabriqués (20/11, `tools/gen_items.py`)
 
 - **[technique]** Les blocs qu'une recette du wiki fabrique et dont le wiki montre le bloc posé sont générés comme les

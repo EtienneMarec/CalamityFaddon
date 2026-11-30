@@ -55,7 +55,7 @@ _Généré par l'auto-test._ Contenu pas encore créé, ou nom différent.
 - XP-00 Hypnos
 - Youkai Miko
 
-## Objets (42)
+## Objets (37)
 
 - AAMG "Disperse"
 - Aegis Core
@@ -65,13 +65,11 @@ _Généré par l'auto-test._ Contenu pas encore créé, ou nom différent.
 - Bundle o' Bones
 - Butcher's Glove
 - Chilled Soda Blade
-- Corrupt Hypno Flute
 - Deadflower
 - Deck of Souls
 - Deicide
 - Divine Hunters Staff
 - Edgeterrence
-- Exactory Dartshooter
 - Genisis
 - Gift of the Red
 - God's Paranoia
@@ -85,8 +83,6 @@ _Généré par l'auto-test._ Contenu pas encore créé, ou nom différent.
 - Pandora's Chest
 - Pine's Penetrator
 - Plagued Minecart
-- Planetarium
-- Quadlens Staff
 - Quantum Flahium Militia Device
 - Rampart of Deicide
 - Regeterrence
@@ -97,5 +93,4 @@ _Généré par l'auto-test._ Contenu pas encore créé, ou nom différent.
 - The King's Gambit
 - The Verboten One
 - UserGrahkon/Sandbox
-- Vitreomance
 - Void Artifact

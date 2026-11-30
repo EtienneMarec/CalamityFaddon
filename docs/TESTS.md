@@ -709,6 +709,18 @@ Lot du 30/11 (20) : Lantern Shard
 - [ ] Après la première victoire : message, Shatterite Ore dans le Sunken Sea (pioche 200)
 - [ ] Taming proposé : tenir une torche près de lui 60 s
 
+## 30. Lot du 30/11 (21) : armes exo et hypnose
+
+Lot du 30/11 (21) : Exactory Dartshooter, Planetarium, Corrupt Hypno Flute, Quadlens Staff, Vitreomance
+
+- [ ] Exactory Dartshooter : fléchette + 10 boules de feu en courbe qui cherchent ; clic droit : fléchette forte et lente,
+      pluie de boules exo du haut de l'écran
+- [ ] Planetarium : lasers vers le haut qui retombent sur des ennemis (le boss en priorité), petite explosion
+- [ ] Corrupt Hypno Flute : notes rouges qui rebondissent ; un ennemi tué revient en fantôme rouge qui attaque les autres 80 s
+- [ ] Quadlens Staff : masse d'yeux (4 places) ; clic droit maintenu 2 s sur un ennemi : 5 yeux + feux follets
+- [ ] Vitreomance : 5 yeux (foncer, traits, pétales) ; clic droit 5 s : étoile et rayons
+- [ ] Shattered Carp : plus pêché avant The Forbidden Lantern
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (30/11) **The Forbidden Lantern** : Taming proposé (tenir une torche à moins de 40 blocs de lui pendant 60 s).

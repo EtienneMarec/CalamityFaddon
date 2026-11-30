@@ -91,7 +91,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Coral Cannon
 - [x] Cored Line — addon: Calamity: Tales of the Aquatic
 - [x] Corrosive Eye Staff
-- [ ] Corrupt Hypno Flute — addon: Calamity: Community Remix
+- [x] Corrupt Hypno Flute — addon: Calamity: Community Remix
 - [x] Corrupted Crusher Blade
 - [x] Creature Capsule
 - [ ] Crimsaber
@@ -151,7 +151,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Eutrophic Scimitar
 - [x] Eutrophic Shank
 - [x] Evercoldance — addon: Calamity: Tales of the Aquatic
-- [ ] Exactory Dartshooter — addon: Calamity: Tales of the Aquatic
+- [x] Exactory Dartshooter — addon: Calamity: Tales of the Aquatic
 - [x] Exif Fist
 - [x] Exo Dragonblade
 - [x] Exo Gladius
@@ -295,7 +295,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Plague Caller MK III — addon: Calamity: Community Remix
 - [x] Plague Keeper — addon: Catalyst
 - [x] Plaguecom Tablet — addon: Calamity: Community Remix
-- [ ] Planetarium — addon: Calamity: Community Remix, Hypnos in Calamity
+- [x] Planetarium — addon: Calamity: Community Remix, Hypnos in Calamity
 - [x] Planterror Staff
 - [x] Plasmaflash Bolt — addon: Cataclysm
 - [x] Plumage Pow
@@ -309,7 +309,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Pumplerfaust — addon: Calamity: Community Remix
 - [x] Pungent Bomber
 - [x] Purgatory Blaster — addon: Calamity: Tales of the Aquatic
-- [ ] Quadlens Staff — addon: Calamity: Community Remix
+- [x] Quadlens Staff — addon: Calamity: Community Remix
 - [x] Quasar
 - [x] Quintessence Cannon — addon: Deimos, the Starborn Princess, Catalyst
 - [x] RGB Graydron
@@ -439,7 +439,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Verdant
 - [x] Vermillion Angel
 - [x] Virid Vangar
-- [ ] Vitreomance
+- [x] Vitreomance
 - [x] Wakasagihime — addon: Wakasagihime
 - [x] War Staff
 - [x] Warbell

@@ -13,7 +13,7 @@ using Terraria.ModLoader;
 
 // Lot du 30/11 (5) : familiers et poissons-sacs du wiki. Sources absentes (TODO) : The Starborn Moth (Celestial Clump),
 // l'Esserwyrm (Cute Scales), le Microbial Cluster (Disgusting Seawater), Exodygen (Suspicious Looking Chicken Nugget),
-// The Forbidden Lantern (Shattered Carp).
+// The Forbidden Lantern (Shattered Carp : fait le 30/11, lot 21).
 
 namespace CalamityFandom.Content.Items.Pets.Lot1130
 {
@@ -150,8 +150,8 @@ namespace CalamityFandom.Content.Items.Pets.Lot1130
     }
 
     /// <summary>
-    /// Wiki : Shattered Carp.txt — Sunken Sea après The Forbidden Lantern ; 2 à 5 Shatterite Ore. [choix] En attendant le
-    /// boss : en Hardmode, 8 %.
+    /// Wiki : Shattered Carp.txt — Sunken Sea après The Forbidden Lantern ; 2 à 5 Shatterite Ore. [choix] 8 % comme les
+    /// autres (seulement après le boss depuis le 30/11, lot 21).
     /// </summary>
     public class ShatteredCarp : WikiFishBag
     {
@@ -173,7 +173,7 @@ namespace CalamityFandom.Content.Items.Pets.Lot1130
                 itemDrop = ModContent.ItemType<Babilfish>();
             else if (Player.ZoneDesert || Player.ZoneUndergroundDesert || Player.ZoneDungeon)
                 itemDrop = ModContent.ItemType<ContusionFish>();
-            else if (Player.Calamity().ZoneSunkenSea)
+            else if (Player.Calamity().ZoneSunkenSea && global::CalamityFandom.Content.NPCs.ForbiddenLantern.LanternSystem.Downed)
                 itemDrop = ModContent.ItemType<ShatteredCarp>();
             else if (Player.ZoneBeach)
                 itemDrop = ModContent.ItemType<RoboPuffer>();
