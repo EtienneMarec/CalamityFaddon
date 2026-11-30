@@ -176,6 +176,8 @@ namespace CalamityFandom.Common.Taming
             // [choix, à valider] Phytogen (absent de la page Taming) : le laisser dévorer 10 ennemis de la peste sans le toucher
             Add(Content.NPCs.Phytogen.Phytogen.TamingKey, 10, 1, ModContent.NPCType<Content.NPCs.Phytogen.Phytogen>(),
                 ModContent.NPCType<Content.NPCs.Phytogen.PhytogenRoot>());
+            // [choix, à valider] Hydrogen (absent de la page Taming) : rester dans l'eau du Sunken Sea près de lui (« H2O »)
+            Add(Content.NPCs.Hydrogen.Hydrogen.TamingKey, 180, 1, ModContent.NPCType<Content.NPCs.Hydrogen.Hydrogen>());
             // « Have five new Town NPCs move into the brimstone crag while the Brimstone Elemental is alive »
             Add("Brimstone Elemental", 5, 1, ModContent.NPCType<CalamityMod.NPCs.BrimstoneElemental.BrimstoneElemental>());
             Add("The Twins", 60 * 60, 1, NPCID.Retinazer, NPCID.Spazmatism);

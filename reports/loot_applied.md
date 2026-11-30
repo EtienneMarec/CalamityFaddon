@@ -2,12 +2,12 @@
 
 _Généré par l'auto-test à partir de `WikiData/loot.json`._
 
-- 658 drops ajoutés sur 252 PNJ
+- 666 drops ajoutés sur 253 PNJ
 - 145 ajouts dans 31 sacs
 - 569 drops du wiki déjà présents dans le jeu (inchangés)
-- 145 drops avec leur condition (boss vaincu, biome, premier kill), dont 65 qui remplacent la règle du jeu
+- 146 drops avec leur condition (boss vaincu, biome, premier kill), dont 65 qui remplacent la règle du jeu
 - 37 drops à condition écrite en note que le jeu ne sait pas vérifier, non appliqués (voir `reports/loot.md`)
-- 81 PNJ du wiki absents du jeu, 59 objets introuvables
+- 80 PNJ du wiki absents du jeu, 61 objets introuvables
 
 ## Ajouts
 
@@ -151,6 +151,7 @@ _Généré par l'auto-test à partir de `WikiData/loot.json`._
 - **Hive** : Hive Pod 1-1 à 14.3% [After Astrum Aureus has been defeated]
 - **Hive (Enemy)** : Stardust 2-3 à 100.0% ; Titan Finger 1-1 à 2.0% ; Hive Pod 1-1 à 14.3% [After defeating Astrum Aureus]
 - **Hive Cyst** : Demonite Ore 10-26 à 100.0%
+- **Hydrogen** : Sea Prism 4-8 à 100.0% (mode normal) ; Sea Prism 5-9 à 100.0% (Expert, direct) ; Surf Clam 1-1 à 100.0% (mode normal) ; Surf Clam 1-1 à 100.0% (Expert, direct) ; Soul of Hydrogen 1-1 à 100.0% (mode normal) ; Soul of Hydrogen 1-1 à 100.0% (Expert, direct) ; Cryogen 1-1 à 100.0% [Always on first kill] (mode normal) ; Cryogen 1-1 à 100.0% [Always on first kill] (Expert, direct)
 - **Ichor Sticker** : Ichor Dagger 1-1 à 4.0%
 - **Ionogen** : Essence of Sunlight 4-8 à 100.0% (mode normal) ; Essence of Sunlight 5-9 à 100.0% (Expert, direct) ; Soul of Ionogen 1-1 à 100.0% (mode normal) ; Soul of Ionogen 1-1 à 100.0% (Expert, direct) ; Cryogen 1-1 à 100.0% [Always on first kill] (mode normal) ; Cryogen 1-1 à 100.0% [Always on first kill] (Expert, direct)
 - **Irradiated Slime** : Lead Core 1-1 à 3.3%
@@ -344,6 +345,8 @@ Crimson Slime Spawn (2), Plague Charger (2), Zombie (14), Demon Eye (8), Necroma
 - Heated Profanity — 1
 - Heaven's Crown — 1
 - Hell Flare — 1
+- Hydrogen Mask — 1
+- Hydrogen Trophy — 1
 - Ionogen Mask — 1
 - Ionogen Trophy — 1
 - Jane Wulfrum Mask — 1

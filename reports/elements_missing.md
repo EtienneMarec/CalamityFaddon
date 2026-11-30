@@ -2,7 +2,7 @@
 
 _Généré par l'auto-test._ Contenu pas encore créé, ou nom différent.
 
-## PNJ (56)
+## PNJ (55)
 
 - Aetherial Guardian, Olistene
 - Amazon
@@ -29,7 +29,6 @@ _Généré par l'auto-test._ Contenu pas encore créé, ou nom différent.
 - Godseeker, Yharim
 - Goozma
 - Green Phantom
-- Hydrogen
 - Lav'e Rugamarius
 - Mechawyrm
 - Mega Flocko

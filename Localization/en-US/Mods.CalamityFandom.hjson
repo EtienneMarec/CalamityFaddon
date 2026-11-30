@@ -6477,6 +6477,13 @@ Projectiles: {
 	PhytogenBee: {
 		DisplayName: Bee
 	}
+
+	HydrogenBomb: {
+		DisplayName: Hydrogen Bomb
+	}
+	HydrogenBubble: {
+		DisplayName: Bubble
+	}
 }
 
 Stamina.Gauge: "Stamina: {0}/{1}"
@@ -7381,6 +7388,11 @@ NPCs: {
 	}
 	PhytogenRoot: {
 		DisplayName: Phytogen Root
+	}
+
+	Hydrogen: {
+		DisplayName: Hydrogen
+		Bestiary: A flammable gas given shape in the Sunken Sea. Its bombs tear the caves apart, and its death takes everything with it.
 	}
 }
 

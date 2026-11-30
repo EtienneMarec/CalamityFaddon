@@ -961,7 +961,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [ ] Goozmageldon — pas de sprite
 - [x] Grand Thunder Cnidrion
 - [ ] Horseslimes of the Goopocalypse — pas de sprite; addon: Deimos, the Starborn Princess, Calamity Loot Swap
-- [ ] Hydrogen
+- [x] Hydrogen
 - [x] Ionogen
 - [ ] Mechanical Horde — pas de sprite; addon: Calamity: Community Remix
 - [ ] Mirage Mallah

@@ -638,8 +638,16 @@ Vérifier que l'effet décrit dans `docs/TESTS_VALIDES.md` (section « Référen
       arène et soin entouré d'abeilles (4)
 - [ ] Taming proposé : sans le frapper, le laisser manger 10 ennemis de la peste (Plague Charger, Viruling...)
 
+## 21. Lot du 30/11 (13) : Hydrogen
+
+- [ ] **Hydrogen** (Cheat Sheet, ou une minute à attaquer dans le Sunken Sea en Hardmode) : bombes qui cassent les blocs
+      (certaines coulent sans exploser), bulles sous 50 %, Clams en Expert ; à 0 PV il clignote rouge 3 s puis explose
+      (9999 dégâts autour : fuir avec un Magic Mirror)
+- [ ] Taming proposé : rester dans l'eau du Sunken Sea près de lui
+
 ## Décisions en attente (pas des tests)
 
+- [ ] (30/11) **Hydrogen** : Taming proposé (rester dans l'eau du Sunken Sea près de lui).
 - [ ] (30/11) **Phytogen** : Taming proposé (lui laisser manger 10 ennemis de la peste).
 - [ ] (30/11) **Carcinogen** : Taming proposé (rester dans l'eau près de lui).
 - [ ] (30/11) **Pathogen** : Taming proposé (rester près de la Nurse).

@@ -145,6 +145,11 @@ namespace CalamityFandom.Common.Taming
                     if (p != null && p.wet && !p.lavaWet && !p.honeyWet && p.Distance(npc.Center) < 30 * 16f)
                         f.Progress++;
                     break;
+                // [choix, à valider] Hydrogen : le joueur dans l'eau du Sunken Sea, le boss à moins de 30 blocs
+                case Content.NPCs.Hydrogen.Hydrogen.TamingKey:
+                    if (p != null && p.wet && !p.lavaWet && !p.honeyWet && p.Calamity().ZoneSunkenSea && p.Distance(npc.Center) < 30 * 16f)
+                        f.Progress++;
+                    break;
                 case Content.NPCs.Ionogen.Ionogen.TamingKey:
                     if (p != null && (p.ZoneDesert || p.ZoneUndergroundDesert))
                         f.Progress++;

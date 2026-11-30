@@ -3048,6 +3048,23 @@ WikiLoot. La page décrit 4 phases (l'introduction en annonce 5) : 4 phases, par
 - **[choix, à valider]** Taming (absent de la page) : le laisser dévorer 10 ennemis de la peste (20 en Calamity++) sans le
   toucher.
 
+### Lot du 30/11 (13) : Hydrogen (`Content/NPCs/Hydrogen/`)
+
+Boss inventé de la route élémentaire (Sunken Sea, Hardmode) ; les deux modes ; valeurs de l'infobox, butin par WikiLoot
+(Sea Prism, Soul of Hydrogen ; Surf Clam, masque et trophée sans objet).
+
+- **[choix]** Invocation : une minute cumulée à attaquer (arme tenue en usage) dans le Sunken Sea en Hardmode (la page
+  ajoute des réserves de gaz percées par les tirs et un délai d'un jour : non faits).
+- **[choix]** Bombes toutes les 1,2 s (bombe, bombe rouillée, obus au hasard ; une bombe rouillée ou un obus sur deux est
+  un raté qui coule) ; explosion de 3 à 6 blocs de rayon qui **casse les blocs** (page : « destroy tiles easily ») ; il
+  vise un PNJ des environs (pas du Sunken Sea) 3 s toutes les 10 s ; phase 2 sous 50 % : bulles qui remontent (16 à
+  l'annonce, 4 par explosion) ; Expert : une Clam toutes les 8 s ; Death : téléportation toutes les 10 s.
+- Phase 3 : à 0 PV il ne meurt pas tout de suite : 3 s de clignotement rouge, puis 9999 dégâts aux joueurs et PNJ à moins
+  de 1000 blocs, puis il meurt (butin). **[technique]** « destroying the Sunken Sea » : les blocs ne sont pas détruits (le
+  biome entier).
+- **[choix, à valider]** Taming (absent de la page) : rester dans l'eau du Sunken Sea à moins de 30 blocs de lui (« H2O »),
+  3 s en Full Fandom, 20 s en Calamity++.
+
 ### Blocs fabriqués (20/11, `tools/gen_items.py`)
 
 - **[technique]** Les blocs qu'une recette du wiki fabrique et dont le wiki montre le bloc posé sont générés comme les
