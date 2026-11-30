@@ -2,11 +2,11 @@
 
 _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.json`._
 
-- 1828 objets dont les recettes ont changé : 1054 recettes modifiées, 889 créées
+- 1832 objets dont les recettes ont changé : 1054 recettes modifiées, 894 créées
 - 29 recettes du jeu absentes du wiki conservées (ex. recettes inverses mur → bloc) ; désactivées en Full Fandom
 - 357 recettes du wiki déjà identiques au jeu
 - 66 transmutations Shimmer ajoutées
-- 33 noms introuvables (contenu à créer ou nom à corriger), qui bloquent 35 recettes
+- 32 noms introuvables (contenu à créer ou nom à corriger), qui bloquent 34 recettes
 
 ## Recettes changées
 
@@ -399,6 +399,8 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Contaminated Bile | (nouvelle) | 1 Bottled Water, 10 Urchin Stinger @ Bottles → 1 |
 | Continental Greatbow | 10 Abyss Bar @ MythrilAnvil → 1 | 10 Abyss Bar, 5 Grandiose Gland @ MythrilAnvil → 1 |
 | Cooked Fish | (nouvelle) | 1 Crag Bullhead @ CookingPots → 1 |
+| Cooked Fish | (nouvelle) | 1 Crocodile Herring @ CookingPots → 1 |
+| Cookie Bunny | (nouvelle) | 2 Shattered Message Block, 10 Ice Cream, 1 Dust Bunny, 50 Feather, 100 Bunny @ CookingPots → 1 |
 | Cool Item | (nouvelle) | 22 Soul of Night, 22 Core of Chaos, 22 Shatterite Bar @ AquaticHypercomputerVault → 1 |
 | Core of Babil | (nouvelle) | 1 Essence of Babil, 1 Hallowed Bar @ MythrilAnvil → 3 |
 | Core of Calamity | 1 Essence of Sunlight, 1 Essence of Chaos, 1 Essence of Eleum, 1 Ashes of Calamity, 1 Ectoplasm @ MythrilAnvil → 1 | 3 Core of Sunlight, 3 Core of Eleum, 3 Core of Chaos, 3 Core of Babil, 3 Core of Rend, 3 Unholy Core, 3 Ashes of Calamity, 1 Essential Essence Bar @ MythrilAnvil → 1 |
@@ -997,6 +999,7 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Miasma | 1 Nimbus Rod, 1 Aquamarine Staff, 10 Corroded Fossil @ Anvils → 1 | 1 Nimbus Rod, 10 Corroded Fossil, 4 Coyote Venom @ Anvils → 1 |
 | Microcell Cut | (nouvelle) | 10 Lethal Disease Canister, 1 Disease @ AquaticHypercomputerFinished → 1 |
 | Microhavoc | (nouvelle) | 1 Spark Spreader, 20 Brimstone Slag @ AquaticHypercomputer → 1 |
+| Midas Prime | (nouvelle) | 1 Minnows Prime @ CookingPots → 1 |
 | Midnight Rainbow Dye | (nouvelle) | 1 Living Rainbow Dye, 3 Martian Conduit Plating @ DyeVat → 1 |
 | Midnight Sun Beacon | 1 Xeno Staff, 5 Auric Bar, 15 Darksun Fragment @ CosmicAnvil → 1 | 1 Xeno Staff, 1 Lunar Portal Staff, 5 Auric Bar, 150 Arean Conduit Plating, 5 Strange Matter, 5 Crystal of the Cyborg @ CosmicAnvil → 1 |
 | Minigun | 1 Chain Gun, 1 P90, 5 Auric Bar, 3 Life Alloy @ CosmicAnvil → 1 | 1 Arngren, 1 Chain Gun, 1 P90, 1 Clockwork Bar, 5 Auric Bar, 5 Cosmilite Bar, 1 Ascendant Spirit Essence, 5 Phantoplasm @ CosmicAnvil → 1 |
@@ -1505,6 +1508,7 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Squirrel Squire Staff | 10 Any Wood, 1 Acorn @ WorkBenches → 1 | 10 Dirt Block, 1 Squirrel @ WorkBenches → 1 |
 | Squirrel Viscount Staff | (nouvelle) | 1 Squirrel Baron Staff, 10 Solar Veil, 30 Pumpkin @ MythrilAnvil → 1 |
 | Staff of the Mechworm | (nouvelle) | 200 Cosmilite Bar, 5 Stardust Dragon Staff, 1 Cosmolight, 2 Gummy Worm, 1 Lime Dye @ CosmicAnvil → 1 |
+| Stamina of the Vengeful | (nouvelle) | 1 Dust Bunny, 1 Magma Booster, 1 Ever Ink, 10 Ashes of Annihilation @ CosmicAnvil → 1 |
 | Star Beam Rye | (nouvelle) | 5 Margarita, 10 Blood Orb, 1 Aureus Cell @ AlchemyTable → 5 |
 | Star Beam Rye | 10 Bottle, 1 Star Fruit @ Kegs → 10 | 5 Margarita, 20 Hay, 2 Aureus Cell @ Kegs → 5 |
 | Star Cannon EX | (nouvelle) | 1 Super Star Shooter, 20 Fallen Star, 5 Aureus Cell @ MythrilAnvil → 1 |
@@ -1608,6 +1612,7 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Summoning Potion | (nouvelle) | 1 Bottled Water, 1 Unholy Core @ AlchemyTable → 1 |
 | Sun God Staff | 1 Sun Spirit Staff, 1 Moon Stone, 3 Soul of Fright, 3 Soul of Might, 3 Soul of Sight @ MythrilAnvil → 1 | 1 Sun Spirit Staff, 5 Essence of Sunlight, 3 Soul of Sight, 3 Soul of Might, 3 Soul of Fright @ MythrilAnvil → 1 |
 | Sun Spirit Staff | 5 Amber, 3 Antlion Mandible, 10 Palm Wood @ Anvils → 1 | 20 Sandstone Brick, 2 Essence of Zot, 3 Alloy Bar @ Anvils → 1 |
+| Sunwitch | (nouvelle) | 1 Rage of the Cosmos, 1 Adrenaline of the Gods, 1 Stamina of the Vengeful, 20 Primordial Light Shard @ DraedonsForge → 1 |
 | Super Dummy | 1 Target Dummy @ main → 1 | 1 Target Dummy @ Anvils → 1 |
 | Superball Bullet | (nouvelle) | 150 Meteor Shot, 1 Parched Scale @ Anvils → 150 |
 | Supercharged Dart Blaster | (nouvelle) | 1 Charged Dart Blaster, 1 Cryophobia, 1 Monkey Darts, 10 Ruinous Soul, 5 Crystal of the Cyborg @ LunarCraftingStation → 1 |
@@ -1980,7 +1985,6 @@ Acid Dye, Adamantite Forge, Aglet, Ammo Reservation Potion (ancienne gardée), A
 - objet : HPST "Malign" — 1
 - objet : Insect Biomass — 1
 - objet : Li'l Mine — 1
-- objet : Minnows Prime — 1
 - objet : Musket Undertaker — 1
 - objet : Ogsculian Burrower Banner — 1
 - objet : Particle Accelerator — 1

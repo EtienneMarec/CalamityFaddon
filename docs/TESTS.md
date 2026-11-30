@@ -521,8 +521,29 @@ Vérifier que l'effet décrit dans `docs/TESTS_VALIDES.md` (section « Référen
       beaucoup d'ectoplasme), Barocrab (fond de l'Océan, rare), Dust Mite (cavernes) ; les attraper au filet, les relâcher ;
       appâts (Arctic Lacewing 200...) avec Cheat Sheet
 
+## 9. Lot du 30/11 : Stamina Meter
+
+- [ ] Lot du 30/11 : Dust Bunny, Magma Booster, Ever Ink, Stamina of the Vengeful, Sunwitch, Cookie Bunny, Chaotic Grapes, Ashes of the Sunken Sea
+- [ ] **Stamina Meter** (monde Revengeance, après le Metabolic Converter ; les deux modes) : jauge violette à 2× sous la
+      jauge de Shortstrike (déplaçable, survol : « Stamina: x/100 ») ; elle baisse près des ennemis (2 fois plus vite dans
+      la Brimstone Crag), plus vite pendant un boss ; parler au Stylist ou à la Zoologist la vide ; en Full Fandom parler
+      aux autres PNJ la fait baisser, en Calamity++ remonter ; voler plus d'une seconde aux ailes retire 90 une fois par vie.
+      À 0 : Panic Attack 9 s (écran violet fissuré, le joueur glisse, plus de dash), puis la jauge repart pleine
+- [ ] Les objets permanents augmentent le maximum (Dust Bunny +100, Magma Booster +150, Ever Ink +250, Stamina of the
+      Vengeful +500, Sunwitch +502, YashBrowns +250) ; Cookie Bunny divise les pertes par deux ; Sunwitch donne aussi
+      Rage +3,1 s et Adrénaline +46 % / +15,1 % ; les sacs de Deerclops, Calamitas et Signus en Revengeance contiennent
+      Dust Bunny, Magma Booster, Ever Ink
+- [ ] **Dark Statis** : 3 Panic Attacks dans la même vie → 20 à 40 s plus tard il sort du sol, cercle de flammes vertes,
+      vous suit, fonce sur vous si vous restez près ; on ne le blesse que le curseur posé sur lui ; énorme explosion à sa
+      mort ; Plague Keeper avant le Wall of Flesh (Cheat Sheet pour le faire venir directement)
+- [ ] **Chaotic Grapes** : un 8e emplacement de covering apparaît, pour toujours ; **Ashes of the Sunken Sea** (Hardmode,
+      ennemis du Sunken Sea) : 2 min plus rapide et plus fort mais critique -50 % et -20 défense, puis 1 h de manque
+
 ## Décisions en attente (pas des tests)
 
+- [ ] (30/11) **Stamina Meter** : dans les deux modes comme la page (en Calamity++, pertes plus douces ?). Et parler aux
+      PNJ : la page dit que ça fait baisser la jauge sous le titre « Gaining Stamina » ; appliqué : baisse en Full Fandom,
+      hausse en Calamity++. D'accord ?
 - [ ] (30/11) **Dualpoon / Triploon** : tu as demandé la chaîne du Harpoon, mais la Trivia des deux pages dit « Unlike
       the Harpoon, the Dualpoon has no visible chains ». Appliqué : chaîne en Calamity++, pas de chaîne en Full Fandom.
       Ou la chaîne dans les deux modes ?

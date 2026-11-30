@@ -17,6 +17,10 @@ namespace CalamityFandom.Common.Config
         public const float DefaultShortstrikePosX = 46.25f;
         public const float DefaultShortstrikePosY = 7.2222223f;
 
+        /// <summary>Jauge d'endurance (Stamina Meter) : sous la jauge de Shortstrike, au même X.</summary>
+        public const float DefaultStaminaPosX = 46.25f;
+        public const float DefaultStaminaPosY = 11.5f;
+
         /// <summary>Première position par défaut (sous l'adrénaline) : remplacée si le joueur ne l'avait pas changée.</summary>
         private const float OldDefaultPosX = 35.77406f, OldDefaultPosY = 13.117703f;
 
@@ -28,6 +32,14 @@ namespace CalamityFandom.Common.Config
         [Range(0f, 100f)]
         [DefaultValue(DefaultShortstrikePosY)]
         public float ShortstrikeMeterPosY { get; set; } = DefaultShortstrikePosY;
+
+        [Range(0f, 100f)]
+        [DefaultValue(DefaultStaminaPosX)]
+        public float StaminaMeterPosX { get; set; } = DefaultStaminaPosX;
+
+        [Range(0f, 100f)]
+        [DefaultValue(DefaultStaminaPosY)]
+        public float StaminaMeterPosY { get; set; } = DefaultStaminaPosY;
 
         /// <summary>Son joué au début d'un Shortflurry : Silva par défaut (choisi en jeu le 28/10), les autres restent au choix.</summary>
         public enum FlurrySound

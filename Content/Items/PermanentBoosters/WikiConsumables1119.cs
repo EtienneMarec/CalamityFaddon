@@ -35,7 +35,7 @@ namespace CalamityFandom.Content.Items.PermanentBoosters
 
     /// <summary>
     /// Wiki : YashBrowns.txt — Rage +2 s, dégâts du mode Adrénaline +25 %, réduction des dégâts de l'Adrénaline pleine +7 %.
-    /// [technique] « +250 d'endurance (stamina) » : Calamity n'a pas d'endurance, non fait.
+    /// Endurance +250 : Stamina Meter (`Common/Stamina/`, 30/11).
     /// </summary>
     public class YashBrowns : WikiBooster
     {
@@ -64,8 +64,10 @@ namespace CalamityFandom.Content.Items.PermanentBoosters
 
         private bool Has(string name) => Player.GetModPlayer<WikiBoosterPlayer>().Used.Contains(name);
 
-        private float ExtraAdrenalineDamage => (Has(nameof(YashBrowns)) ? 0.25f : 0f) + (Has(nameof(AdrenalineoftheGods)) ? 0.45f : 0f);
-        private float ExtraAdrenalineDR => (Has(nameof(YashBrowns)) ? 0.07f : 0f) + (Has(nameof(AdrenalineoftheGods)) ? 0.15f : 0f);
+        private float ExtraAdrenalineDamage => (Has(nameof(YashBrowns)) ? 0.25f : 0f) + (Has(nameof(AdrenalineoftheGods)) ? 0.45f : 0f)
+            + (Has(nameof(Sunwitch)) ? 0.46f : 0f);
+        private float ExtraAdrenalineDR => (Has(nameof(YashBrowns)) ? 0.07f : 0f) + (Has(nameof(AdrenalineoftheGods)) ? 0.15f : 0f)
+            + (Has(nameof(Sunwitch)) ? 0.151f : 0f);
 
         public override void PostUpdateEquips()
         {
@@ -79,6 +81,8 @@ namespace CalamityFandom.Content.Items.PermanentBoosters
                 cal.RageDuration += 120;
             if (Has(nameof(RageoftheCosmos)))
                 cal.RageDuration += 180;
+            if (Has(nameof(Sunwitch)))
+                cal.RageDuration += 186;
         }
 
         public override void PostUpdateMiscEffects()

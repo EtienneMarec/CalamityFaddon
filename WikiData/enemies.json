@@ -588,26 +588,6 @@
    "night": false
   },
   {
-   "name": "DarkStatis",
-   "displayName": "Dark Statis",
-   "page": "Dark Statis.txt",
-   "width": 128,
-   "height": 114,
-   "frames": 5,
-   "ai": "flier",
-   "life": 2000,
-   "damage": 0,
-   "defense": 0,
-   "knockBackResist": 1.0,
-   "money": 0,
-   "debuff": "Plague",
-   "debuffSeconds": 2,
-   "zones": [],
-   "hardmode": false,
-   "postml": false,
-   "night": false
-  },
-  {
    "name": "Darkscule",
    "displayName": "Darkscule",
    "page": "Darkscule.txt",

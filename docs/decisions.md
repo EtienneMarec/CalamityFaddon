@@ -2774,6 +2774,49 @@ lapin, oiseau), image fixe du wiki retournée selon le sens. Butin des infobox p
 - TODO : Draedon's Remote utilisé **de jour** : la page le fait appeler la **Mechanical Horde** (événement pas encore
   créé) ; pour l'instant il ne fait rien de jour. À revérifier quand l'événement existera.
 
+### Lot du 30/11 : Stamina Meter (`Common/Stamina/`, `Content/Items/PermanentBoosters/StaminaBoosters.cs`)
+
+Page Stamina Meter (rattachée à l'addon Catalyst par `{{fantag}}` sur les pages Rage / Adrenaline Meter : traitée comme
+une page ordinaire, règle des addons). **Dans les deux modes**, en Revengeance, débloquée par le Metabolic Converter
+comme la Rage et l'Adrénaline. Base 100 ; +100 Dust Bunny (sac de Deerclops), +150 Magma Booster (sac de Calamitas),
++250 Ever Ink (sac de Signus), +250 YashBrowns, +500 Stamina of the Vengeful, +502 Sunwitch = 1852 (le maximum de la
+page). Cookie Bunny : pertes divisées par deux (sauf Stylist / Zoologist, qui vident tout).
+
+- Pertes appliquées telles que la page les donne ; interprétations :
+  - **[choix]** « close proximity to enemies » = un ennemi hostile à moins de 20 blocs ;
+  - **[choix]** « hitting the dust cap of 1000 » = 1000 poussières actives ou plus (compté toutes les demi-secondes) ;
+  - **[choix]** « Flying for more than 1 second decreases Stamina by 90 points per life » = -90 une seule fois par vie,
+    après 1 s de vol aux ailes ;
+  - « Underworld, Ice biome, or Space » : 1 point toutes les 80 s si l'on est dans l'un des trois (pas cumulé) ;
+  - Dormant Brimseeker : 1 point par minute par Brimseeker quand il y en a plus d'un ; **[technique]** le doublement
+    pour les Brimseekers « enragés » n'est pas fait (Calamity n'expose pas cet état) ;
+  - TODO : « Standing still in any Arsenal Lab » (Calamity ne donne pas de zone « laboratoire » au joueur).
+- **[choix, à valider]** Parler à un PNJ : la page dit « decreasing » sous le titre « Gaining Stamina ». Full Fandom :
+  -5 par seconde, tel quel ; Calamity++ : +5 par seconde (le sens de la section). Page corrigée avec `{{mode}}`.
+  The General (qui remplit tout) n'existe pas encore.
+- **[choix]** Fin de la Panic Attack : la jauge repart pleine (la page ne dit pas comment elle remonte, à part la mort et
+  la reconnexion).
+- Panic Attack (9 s, infobox) : frottement horizontal à 15 %, plus aucun dash (Calamity et vanilla), écran violet sombre
+  pulsé avec des fissures dessinées (**[technique]** pas de vrai shader). Jauge : image « Stamina bar » du wiki à 2×,
+  déplaçable comme les autres (position dans la config client).
+- **Dark Statis** (remplace l'ennemi généré sans comportement) : 20 à 40 s après la 3e Panic Attack d'une vie.
+  - **[choix]** Sort du sol à 25 blocs du joueur ; cercle de 12 flammes de peste (0,5 % de la vie maximale) ;
+    poursuite (16 / 9 / 4 / 0,4 px par image selon la distance) ; 1,5 s à moins de 14 blocs → arrêt de 0,66 s, son,
+    ruée de 0,5 s à 22 px par image qui laisse des flammes (10 / 20 dégâts, Plague 2 s) ; les ennemis touchés perdent
+    5 % de leur vie maximale (au plus 5 000) ;
+  - contact 0,01 % de la vie maximale (au moins 1), Plague 2 s ; explosion de mort 5 % sur 75 blocs de large ;
+  - **[technique]** « damageable as long as the player's cursor is on him » : chaque joueur ne le touche que son propre
+    curseur dessus ; sinon il détruit les projectiles ennemis qui le touchent ;
+  - vie : 2 000 / 20 000 / 200 000 (après le Moon Lord) / 2 000 000 (**[choix]** Épilogue = Supreme Calamitas et Exo
+    Mechs vaincus), doublée en Expert ; Plague Keeper avant le Wall of Flesh.
+- **Sunwitch** : Rage +3,1 s, dégâts de l'Adrénaline +46 %, réduction des dégâts +15,1 %.
+- **Chaotic Grapes** : 8e emplacement de covering (ModAccessorySlot), une fois par personnage ; tombe d'Umbrus (pas encore
+  fait, le butin s'appliquera quand il existera).
+- **Ashes of the Sunken Sea** : **[choix]** lâchées 1 fois sur 50 par les ennemis du Sunken Sea de Calamity (hors
+  bestioles) en Hardmode ; Sunken Withdrawal **1 heure** (infobox ; le texte dit 2 heures) ; en reprendre retire le
+  manque. **[technique]** Le flou d'écran n'est pas fait.
+- Pas fait : Demon Trophy (les « Future bosses » n'existent pas), Coco's Feather (pas de page).
+
 ### Blocs fabriqués (20/11, `tools/gen_items.py`)
 
 - **[technique]** Les blocs qu'une recette du wiki fabrique et dont le wiki montre le bloc posé sont générés comme les

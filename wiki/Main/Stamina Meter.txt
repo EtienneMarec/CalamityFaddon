@@ -43,7 +43,7 @@ The Stamina Meter starts off at its full value, then decreases based on a variet
 *All of these (except the last one) can be reduced by using the {{item|Cookie Bunny}}, crafted using various materials, which lowers said loss by 50%.
 
 == Gaining Stamina ==
-Stamina can be gained by talking to friendly [[Town NPCs]], with [[The General]] {{fantag|Calamity: Community Remix}} fully replenishing Stamina and every other NPC (except for the Stylist and Zoologist) decreasing it by 5 points per second while the chat window is open. Stamina can also be replenished by logging out and in or dying.
+Stamina can be gained by talking to friendly [[Town NPCs]], with [[The General]] {{fantag|Calamity: Community Remix}} fully replenishing Stamina and every other NPC (except for the Stylist and Zoologist) {{mode|decreasing|increasing}} it by 5 points per second while the chat window is open. Stamina can also be replenished by logging out and in or dying.
 
 == Panic Attack ==
 When the '''Panic Attack''' debuff is activated, the following effects occur:

@@ -2,14 +2,13 @@
 
 _Généré par l'auto-test._ Contenu pas encore créé, ou nom différent.
 
-## PNJ (65)
+## PNJ (63)
 
 - Aetherial Guardian, Olistene
 - Amazon
 - Aquatic Parasite
 - Arc
 - Artificial Sentience System, AX-P03
-- Barocrab
 - Birdest Up, Kulu-Yharon-Ku
 - Bronze Serpent
 - Carcinogen
@@ -23,7 +22,6 @@ _Généré par l'auto-test._ Contenu pas encore créé, ou nom différent.
 - Dihydrogen Monoxide
 - Disgusting Creature: Dron
 - Dragon
-- Dust Mite
 - DWN-∞, Zero
 - Empyreon
 - Exodygen

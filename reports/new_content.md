@@ -1005,29 +1005,29 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 
 - [x] Active Healing Potion — addon: Calamity: Tales of the Aquatic
 - [x] Adrenaline of the Gods — addon: Catalyst
-- [ ] Ashes of the Sunken Sea — addon: Calamity: Community Remix
+- [x] Ashes of the Sunken Sea — addon: Calamity: Community Remix
 - [x] Bagel Nuts
 - [x] Barolegs
 - [x] Cadance Potion
 - [x] Calamitas' Brew
 - [x] Calamitea
 - [x] Carnal Corn
-- [ ] Chaotic Grapes — addon: Calamity: Tales of the Aquatic
+- [x] Chaotic Grapes — addon: Calamity: Tales of the Aquatic
 - [x] Cheese
 - [x] Chez
 - [x] Clam Chowder
 - [x] Cobalt Skin Potion — addon: Calamity: Tales of the Aquatic
 - [ ] Coco's Feather — addon: Deimos, the Starborn Princess
-- [ ] Cookie Bunny — addon: Calamity: Community Remix
+- [x] Cookie Bunny — addon: Calamity: Community Remix
 - [x] Crimtato — addon: Calamity: Community Remix
 - [x] Crumbling Potion
 - [x] Demon Potion
 - [ ] Demon Trophy — addon: Calamity: Community Remix
 - [x] Draconic Elixir
-- [ ] Dust Bunny — addon: Catalyst, Deimos, the Starborn Princess
+- [x] Dust Bunny — addon: Catalyst, Deimos, the Starborn Princess
 - [x] Elder Berry
 - [x] Esseric Skin Potion — addon: Calamity: Tales of the Aquatic
-- [ ] Ever Ink — addon: Catalyst, Deimos, the Starborn Princess
+- [x] Ever Ink — addon: Catalyst, Deimos, the Starborn Princess
 - [x] Expired Medication
 - [x] Flask of Plague
 - [x] Ham Pie
@@ -1036,7 +1036,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Juzie
 - [x] KEX
 - [x] Leaves of Crabulon — addon: Calamity: Community Remix
-- [ ] Magma Booster — addon: Catalyst, Deimos, the Starborn Princess
+- [x] Magma Booster — addon: Catalyst, Deimos, the Starborn Princess
 - [x] Meld Chip Ice Cream
 - [x] Meld Skin Potion — addon: Calamity: Tales of the Aquatic
 - [x] Metabolic Converter — addon: Catalyst
@@ -1051,10 +1051,10 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [ ] Sacred Meat — pas de sprite
 - [x] Shattering Potion
 - [x] Slagspitter Pauldron — addon: Deimos, the Starborn Princess, Calamity: Community Remix
-- [ ] Stamina of the Vengeful — addon: Catalyst
+- [x] Stamina of the Vengeful — addon: Catalyst
 - [x] Stratus Beverage
 - [x] Sugars of Calamity — addon: Calamity: Community Remix
-- [ ] Sunwitch — addon: Catalyst
+- [x] Sunwitch — addon: Catalyst
 - [x] Supreme Strange Brew — addon: Deimos, the Starborn Princess
 - [x] Titan Finger
 - [x] Titan Scale Potion
@@ -1300,7 +1300,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [ ] Sanity — pas de sprite
 - [ ] Spectral Feather
 - [ ] Spy — pas de sprite
-- [ ] Stamina Meter — pas de sprite; addon: Catalyst, Calamity: Community Remix
+- [x] Stamina Meter — pas de sprite; addon: Catalyst, Calamity: Community Remix
 - [ ] Stress — pas de sprite
 - [ ] Vanilla changes — pas de sprite
 - [ ] Wyvern Feather

@@ -5132,6 +5132,65 @@ Items: {
 		DisplayName: Dust Mite
 		Tooltip: ""
 	}
+
+	DustBunny: {
+		DisplayName: Dust Bunny
+		Tooltip:
+			'''
+			Permanently increases Stamina by 100
+			Revengeance drop
+			'''
+	}
+	MagmaBooster: {
+		DisplayName: Magma Booster
+		Tooltip:
+			'''
+			Permanently increases Stamina by 150
+			Revengeance drop
+			'''
+	}
+	EverInk: {
+		DisplayName: Ever Ink
+		Tooltip:
+			'''
+			Permanently increases Stamina by 250
+			Revengeance drop
+			'''
+	}
+	StaminaoftheVengeful: {
+		DisplayName: Stamina of the Vengeful
+		Tooltip: Permanently increases Stamina by 500
+	}
+	Sunwitch: {
+		DisplayName: Sunwitch
+		Tooltip:
+			'''
+			Rip apart planets like Xeroc
+			Permanently increases the duration of Rage Mode by 3.1 seconds
+			Permanently increases Adrenaline Mode damage by 46% and damage reduction by 15.1%
+			Permanently increases Stamina by 502
+			'''
+	}
+	CookieBunny: {
+		DisplayName: Cookie Bunny
+		Tooltip:
+			'''
+			50% Bunny, 49.99% Ice Cream Sandwich, and 0.001% Dust!
+			Permanently reduces Stamina loss by 50%
+			'''
+	}
+	ChaoticGrapes: {
+		DisplayName: Chaotic Grapes
+		Tooltip:
+			'''
+			Chaotic power pulses inside its berries
+			Consuming it does something that cannot be reversed
+			'''
+	}
+	AshesoftheSunkenSea: {
+		DisplayName: Ashes of the Sunken Sea
+		Tooltip: These fine crystals feel very powerful
+	}
 }
 
 Projectiles: {
@@ -5862,7 +5921,16 @@ Projectiles: {
 	PsyMushroom.DisplayName: Glowing Mushroom
 	CodseekerBobber.DisplayName: Bobber
 	RomulusFisher.DisplayName: Romulus
+
+	StatisPlagueFlame: {
+		DisplayName: Plague Flame
+	}
+	StatisExplosion: {
+		DisplayName: Explosion
+	}
 }
+
+Stamina.Gauge: "Stamina: {0}/{1}"
 
 Shortstrike.Gauge:
 	'''
@@ -6451,6 +6519,19 @@ Buffs: {
 		DisplayName: Shattered Mechanism
 		Description: Unstable and not working
 	}
+
+	SunkenPower: {
+		DisplayName: Sunken Power
+		Description: You feel euphoric and ready for anything
+	}
+	SunkenWithdrawal: {
+		DisplayName: Sunken Withdrawal
+		Description: You feel like garbage
+	}
+	PanicAttack: {
+		DisplayName: Panic Attack
+		Description: The feather falls...
+	}
 }
 
 Modes: {
@@ -6510,6 +6591,16 @@ Configs: {
 
 		ShortstrikeMeterPosY: {
 			Label: Shortstrike Meter Pos Y
+			Tooltip: ""
+		}
+
+		StaminaMeterPosX: {
+			Label: Stamina Meter Pos X
+			Tooltip: ""
+		}
+
+		StaminaMeterPosY: {
+			Label: Stamina Meter Pos Y
 			Tooltip: ""
 		}
 
@@ -6644,6 +6735,10 @@ NPCs: {
 	EnchantedJellyfish.DisplayName: Enchanted Jellyfish
 	Phyg.DisplayName: Phyg
 	Weaverbug.DisplayName: Weaverbug
+
+	DarkStatis: {
+		DisplayName: Dark Statis
+	}
 }
 
 Proficiency: {
@@ -6753,6 +6848,7 @@ Conditions: {
 	DraedonsRemote: Summoned with Draedon's Remote
 	HasMagnum: When you carry a Magnum or a Lightning Hawk
 	HasBazooka: When you have a Bazooka
+	BeforeWallOfFlesh: Before the Wall of Flesh is defeated
 }
 
 InsacredTexts: {
