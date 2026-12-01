@@ -3278,6 +3278,28 @@ Page Frozen Hell (et l'Aftermath de The Wall of Bronze) ; les deux modes.
 - Pas encore faits : blizzards, Frozen Chest, boîte à musique, bannières, conversion des blocs posés plus tard, Snowman
   (marchand ambulant du biome).
 
+### Lot du 01/12 (3) : Snowman et Black Jack (`Content/NPCs/Snowman/`)
+
+Page Snowman (Chip, Raggedy Plush, Complimentary Mint) ; les deux modes.
+
+- Après The Wall of Bronze, il apparaît dans le Frozen Hell comme marchand ambulant (**[choix]** 0,05, sans maison) et ne
+  s'installe dans une maison qu'une fois battu au Black Jack (drapeau du monde, envoyé au serveur par paquet). 250 PV,
+  15 de défense, mitraillette (**[choix]** balles de 40 dégâts, image de l'Uzi) ; noms et répliques de la page (les
+  répliques « quand on perd / gagne » s'affichent sur la table).
+- **Black Jack** : table et cartes du wiki ; mise de 1 à 999 Chips (boutons ±1/10/100) ; gagner double la mise. Règles de la
+  page (22 gagne, plus haut gagne, plus de 22 = saut, égalité et double saut au Snowman ; 4 cartes de chaque valeur ; 5
+  cartes au plus, une 6e fait sauter). **[choix]** As 1 ou 11 (deux As = 22) et figures 10 (les cartes du wiki) ; deux cartes chacun au
+  départ, celles du Snowman cachées jusqu'à la fin ; il tire tant qu'il a moins de 18 ; la table se ferme si on s'éloigne.
+  Parties gagnées / perdues comptées par joueur.
+- Boutique : Chip 10 or ; le reste en Chips (monnaie de boutique) : Delicious Meat 1, Raggedy Plush 10 (Bandit installé ;
+  **[choix]** pas tant qu'on en a une), Complimentary Mint 20 (50 parties perdues), Gold Ring 60, Treasure Magnet 100, Lucky
+  Coin 100, Discount Card 500, Greedy Chest 1000 (pas encore fait : sauté), Hailstorm 1000, Midas' Handshake 100 000
+  (50 parties gagnées ; il faut plusieurs piles de Chips, banques comprises, comme la page le veut).
+- **[choix]** Somewhat Fulfilled (Complimentary Mint, 1 min) : la moitié du Well Fed (+1 défense, +1 % critique, +2,5 %
+  dégâts et vitesse de mêlée, +0,25 recul des sbires, +10 % vitesse, +2,5 % vitesse de minage) ; icône du Well Fed. TODO :
+  le Bandits Gift (récompense de la Raggedy Plush) n'a pas de page.
+- Feuille d'animation du Snowman faite de l'image unique du wiki (`docs/SPRITES.md`).
+
 ### Blocs fabriqués (20/11, `tools/gen_items.py`)
 
 - **[technique]** Les blocs qu'une recette du wiki fabrique et dont le wiki montre le bloc posé sont générés comme les

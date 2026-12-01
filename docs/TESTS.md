@@ -731,6 +731,17 @@ Lot du 01/12 : Severed Eye.exe, Fina's Gun, Pandora's Chest, Skeletron Mask, Ash
 - [ ] **Bronze Serpent** (Frozen Hell, rare) : ver qui creuse vers vous, s'arrête et crache de la vapeur de chaque segment ;
       Expert : salves de lasers verts ; lâche Demonic Bone Ash et Cogs
 
+## 33. Lot du 01/12 (3) : Snowman et Black Jack
+
+Lot du 01/12 (3) : Chip, Raggedy Plush, Complimentary Mint
+
+- [ ] **Snowman** (après The Wall of Bronze, dans le Frozen Hell ; Cheat Sheet pour le faire venir) : bouton « Black Jack »
+      qui ouvre la table du wiki ; miser des Chips, Hit / Stand ; 22 gagne, égalité au Snowman ; gagner rend le double et,
+      la première fois, il demande une maison (il peut alors s'installer et sa boutique s'ouvre)
+- [ ] Boutique (Chips) : Chip 10 or, Delicious Meat, Gold Ring 60, Treasure Magnet, Lucky Coin, Discount Card, Hailstorm ;
+      Raggedy Plush avec le Bandit ; Complimentary Mint après 50 défaites (Somewhat Fulfilled) ; Midas' Handshake après 50
+      victoires ; répliques de la page ; se défend à la mitraillette
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (01/12) **Pandora** : Taming proposé (30 notes d'instrument près d'elle ; 15 en Calamity++).

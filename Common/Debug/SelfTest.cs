@@ -881,6 +881,20 @@ namespace CalamityFandom.Common.Debug
             Expect(Content.Biomes.FrozenHellSystem.AshType > 0 && Content.Biomes.FrozenHellSystem.HellstoneType > 0, "Frozen Hell : Frozen Ash et Frozen Hellstone se posent");
             Expect(TileLoader.GetTile(Content.Biomes.FrozenHellSystem.HellstoneType)?.MinPick == 280, "Frozen Hellstone : pioche 280");
             Expect(WikiLoot.Added.Any(a => a.what.Contains("Demonic Bone Ash") && a.npc == ModContent.NPCType<Content.NPCs.BronzeSerpent.BronzeSerpentHead>()), "Bronze Serpent lâche de la Demonic Bone Ash");
+            // Snowman (01/12) : boutique en Chips, règles du Black Jack
+            var snowShop = new Item[40];
+            ModContent.GetInstance<Content.NPCs.Snowman.Snowman>().ModifyActiveShop(Content.NPCs.Snowman.Snowman.ShopName, snowShop);
+            Expect(Content.NPCs.Snowman.SnowmanSystem.ChipCurrency >= 0, "monnaie Chip enregistrée");
+            Expect(snowShop.Any(i => i != null && i.type == ModContent.ItemType<Content.NPCs.Snowman.Chip>()), "le Snowman vend des Chips");
+            Expect(snowShop.Any(i => i != null && i.type == ItemID.GoldRing && i.shopCustomPrice == 60 && i.shopSpecialCurrency == Content.NPCs.Snowman.SnowmanSystem.ChipCurrency), "Gold Ring : 60 Chips");
+            {
+                Expect(Content.NPCs.Snowman.BlackjackUI.Value(new[] { 1, 10, 11 }) == 21 && Content.NPCs.Snowman.BlackjackUI.Value(new[] { 1, 1 }) == 22
+                    && Content.NPCs.Snowman.BlackjackUI.Value(new[] { 1, 11 }) == 21, "Black Jack : valeur des mains (As 1 ou 11)");
+                Expect(Content.NPCs.Snowman.BlackjackUI.PlayerWins(22, 21, false) && !Content.NPCs.Snowman.BlackjackUI.PlayerWins(22, 22, false)
+                    && !Content.NPCs.Snowman.BlackjackUI.PlayerWins(20, 20, false) && !Content.NPCs.Snowman.BlackjackUI.PlayerWins(23, 25, false)
+                    && Content.NPCs.Snowman.BlackjackUI.PlayerWins(18, 23, false) && !Content.NPCs.Snowman.BlackjackUI.PlayerWins(21, 18, true),
+                    "Black Jack : règles de la page (22, sauts, égalités au Snowman)");
+            }
             // Pandora (01/12) : butin de l'infobox (Corrupt Hypno Flute, Mambel-Jambo, ses armes)
             foreach (string drop in new[] { "Corrupt Hypno Flute", "Mambel-Jambo", "Severed Eye.exe", "Fina's Gun", "Pandora's Chest" })
                 Expect(WikiLoot.Added.Any(a => a.what.Contains(drop)), $"Pandora lâche {drop}");

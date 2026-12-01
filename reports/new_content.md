@@ -1234,7 +1234,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [ ] Light Wraith — addon: Tranquility Mod
 - [ ] Profaned Birb — addon: Profaned Birb
 - [ ] Sloome
-- [ ] Snowman
+- [x] Snowman
 - [ ] Soul of the Eternal Intellect of Infinite Verboten Knowledge — pas de sprite; addon: Deimos, the Starborn Princess
 - [ ] Starborn Princess — addon: Deimos, the Starborn Princess, Calamity Loot Swap
 - [ ] The Big Cheese
@@ -1284,8 +1284,8 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [ ] Baby Skyline Shark
 - [ ] Challenge Progress Bar
 - [ ] Charge — pas de sprite
-- [ ] Chip
-- [ ] Complimentary Mint
+- [x] Chip
+- [x] Complimentary Mint
 - [ ] Compressed Void Chunk — addon: Tranquility Mod
 - [ ] Divine Hunters Staff
 - [ ] Dogscule
@@ -1638,7 +1638,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 
 ## Quest Item (1)
 
-- [ ] Raggedy Plush
+- [x] Raggedy Plush
 
 ## weapon (1)
 

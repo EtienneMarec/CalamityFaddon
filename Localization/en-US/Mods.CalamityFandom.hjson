@@ -5832,6 +5832,19 @@ Items: {
 			'Its content is already spilling out...'
 			'''
 	}
+
+	Chip: {
+		DisplayName: Chip
+		Tooltip: Used to bet at Black Jack and to buy from the Snowman
+	}
+	RaggedyPlush: {
+		DisplayName: Raggedy Plush
+		Tooltip: It's covered in dirt
+	}
+	ComplimentaryMint: {
+		DisplayName: Complimentary Mint
+		Tooltip: Grants Somewhat Fulfilled
+	}
 }
 
 Projectiles: {
@@ -7376,6 +7389,11 @@ Buffs: {
 		DisplayName: Opened Pandora's Chest
 		Description: Its cover has been blown; any cursed objects can come out now!
 	}
+
+	SomewhatFulfilled: {
+		DisplayName: Somewhat Fulfilled
+		Description: Puny improvements to all stats
+	}
 }
 
 Modes: {
@@ -7731,6 +7749,54 @@ NPCs: {
 	}
 	BronzeSerpentTail: {
 		DisplayName: Bronze Serpent
+	}
+
+	Snowman: {
+		DisplayName: Snowman
+		Bestiary: A former member of the Frost Legion who ended up in Hell, and now runs a Black Jack table in its frozen pits.
+		Dialogue: {
+			Before0: Ay you, you wanna play a game?
+			Before1: Finally, somewhere a lil' less on the melty side I can spend an eternity in.
+			Before2: These bats are gettin' on my last nerve I tell ya. Oh hey, wanna gamble?
+			FirstLoss: Aww drats! I guess you won. Hey, you happen to got anywhere I can stay? I don't get many customers down in the freezing pits of Hell.
+			Homeless0: You wanna play again?
+			Homeless1: Y'know I'd love to stay somewhere where there aren't big snow-eating snake monsters chasing me.
+			Homeless2: This place is nice and all, but all these demons are real sore losers. Would be nice to have a real place to stay with some friendlier folk around.
+			Any0: Hey, you up for some Black Jack? I promise it's not rigged this time.
+			Any1: Always down for a gamble.
+			Any2: You don't wanna know why they call me {0}.
+			Any3: You seen any weird lookin' snow globes around? No? Just checkin'.
+			Any4: You look like you're in a betting mood, aintcha?
+			Won0: Aww, what a shame. Ah well, better luck next time.
+			Won1: Hey buddy, next time read the rules before you play.
+			Won2: Whoops, looks like ya lost. Man, how embarrassing.
+			Won3: Yikes, looks like the heart of the carts just ain't in it for you bud.
+			Won4: You really needa brush up on those math textbooks, kid.
+			Payout0: Ah dammit! Alright fine, here's your payout.
+			Payout1: Don't go spending this all at once.
+			Payout2: What! Hey, you cheated! Ugh fine, here's your chips, whatever.
+			Payout3: Ah crap, fine, you win. Take your stupid chips and get outta here
+			Payout4: What? How'd you do that?! How'd you make me lose?
+			NoChips0: Hey, whadda ya tryna do, scam me?
+			NoChips1: Hey dummy, you need chips to play the game
+			NoChips2: Sorry bud, I don't take credit. Come back when you're a little uhhh.. richer.
+			NoChips3: You think I'm stupid? Got get some chips, numbskull.
+			BloodMoon0: Jeez, the ladies got a few screws loose tonight, ay pal?
+			BloodMoon1: Plenty of nuts to put a few bullet holes through tonight.
+			Party0: No better way to celebrate then a little Black Jack, eh?
+			Party1: Can't let my guard down, those goons could be anywhere...
+			Bandit0: That {0}'s a real pain in my ass, always tryna steal my stuff.
+			Bandit1: If I see {0} try to rig the decks one more time, I'm gonna show her why they used to call me the Icer.
+			TaxCollector: "{0}'s a real stingy mutt, ain't he? Always tryna pinch every nickle and dime I've got!"
+			FrostLegion0: Oh god, Oh god! They're here! I-I gotta get outta here man!
+			FrostLegion1: Maybe if I stay completely still they'll think I'm just a snowman
+			FrostLegion2: Sweet Father of Christmas, the boys are after me!
+			FrostLegion3: No! I'm not goin back! You can't make me!
+			Mint: Jeez, you're uhh.. havin' a rough time huh? Maybe your chips would be better spent buying mints from the lobby then gambling them here.
+			Plush: Hey, I got somethin' new to sell. Just found it on the ground. Thought I'd give it away for cheap.
+			Midas: Wow, you really are a winner aintcha? Tell you what, I've got somethin a big dog like you might find useful. Ain't gonna be cheap, of course...
+			IcicleRing: Huh? What's that on your finger? Hey, that's my ring! You can keep it, I don't need it anymore. Always hurt my branches whenever I put it on.
+		}
 	}
 }
 
@@ -8397,6 +8463,16 @@ Biomes: {
 		DisplayName: Frozen Hell
 		Bestiary: The biting cold chills you to the bone...
 	}
+}
+
+Blackjack: {
+	Title: Black Jack
+	Chips: "Chips: {0}   Bet: {1}"
+	Total: "Total: {0}"
+	Deal: Deal
+	Leave: Leave
+	Hit: Hit
+	Stand: Stand
 }
 
 Keybinds: {
