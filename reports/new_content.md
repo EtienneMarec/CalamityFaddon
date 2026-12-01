@@ -1488,7 +1488,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 ## Burrowing Enemy (10)
 
 - [x] Armored Digger
-- [ ] Bronze Serpent
+- [x] Bronze Serpent
 - [ ] Cosmic Guardian — addon: Deimos, the Starborn Princess
 - [ ] Devourer Spawn
 - [ ] Dried Seeker

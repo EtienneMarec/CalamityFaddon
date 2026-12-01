@@ -728,6 +728,8 @@ Lot du 01/12 : Severed Eye.exe, Fina's Gun, Pandora's Chest, Skeletron Mask, Ash
 - [ ] Dans le biome : musique « Eerie », compte comme la neige (ennemis de la neige) ; de la lave versée devient de la glace
       qui fond ; Frigidemon, Clockwork Bat, Glacial Slime, Frost Imp y apparaissent ; critters Arctic Lacewing, Snow Fly,
       Scaly Foot Snail
+- [ ] **Bronze Serpent** (Frozen Hell, rare) : ver qui creuse vers vous, s'arrête et crache de la vapeur de chaque segment ;
+      Expert : salves de lasers verts ; lâche Demonic Bone Ash et Cogs
 
 ## Décisions en attente (pas des tests)
 

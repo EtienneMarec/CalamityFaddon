@@ -3269,8 +3269,14 @@ Page Frozen Hell (et l'Aftermath de The Wall of Bronze) ; les deux modes.
   sans la garde « trop de PV pour leur palier » (le biome n'existe qu'après The Wall of Bronze). Bronze Serpent : pas
   encore fait. Critters : **[choix]** Arctic Lacewing 0,05, Snow Fly 0,15 (0,5 sous la pluie, « blizzards »), Scaly Foot
   Snail 0,15.
-- Pas encore faits : blizzards, Frozen Chest, pêche (Atlantic Cod, Frost Minnow, Frozen Crate), boîte à musique, bannières,
-  conversion des blocs posés plus tard, Snowman (marchand ambulant du biome).
+- Pêche : le biome compte comme la neige, donc le jeu y donne ses prises de la neige (Atlantic Cod, Frost Minnow, Frozen
+  Crate, Boreal Crate en Hardmode), comme la page.
+- **Bronze Serpent** (`Content/NPCs/BronzeSerpent/`, 01/12) : ver qui creuse vers le joueur (retombe hors des blocs), s'arrête
+  et chaque segment crache de la vapeur des deux côtés (son ThanatosVent de Calamity), Expert : salves de lasers à plasma
+  si le joueur est en vue. **[choix]** 20 segments, arrêt de 2 s toutes les 8 à 12 s, salve de 3 lasers toutes les 4 s,
+  apparition 0,02 (un seul). Butin de l'infobox par WikiLoot.
+- Pas encore faits : blizzards, Frozen Chest, boîte à musique, bannières, conversion des blocs posés plus tard, Snowman
+  (marchand ambulant du biome).
 
 ### Blocs fabriqués (20/11, `tools/gen_items.py`)
 

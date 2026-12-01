@@ -2,14 +2,13 @@
 
 _Généré par l'auto-test._ Contenu pas encore créé, ou nom différent.
 
-## PNJ (49)
+## PNJ (48)
 
 - Aetherial Guardian, Olistene
 - Amazon
 - Arc
 - Artificial Sentience System, AX-P03
 - Birdest Up, Kulu-Yharon-Ku
-- Bronze Serpent
 - Catfish (enemy)
 - Ceasing Void
 - Cinder

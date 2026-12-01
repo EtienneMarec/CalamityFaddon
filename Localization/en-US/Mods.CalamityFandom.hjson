@@ -6699,6 +6699,13 @@ Projectiles: {
 	PandoraGreekFire: {
 		DisplayName: Greek Fire
 	}
+
+	BronzeSteam: {
+		DisplayName: Steam
+	}
+	BronzePlasmaLaser: {
+		DisplayName: Plasma Laser
+	}
 }
 
 Stamina.Gauge: Stamina: {0}/{1}
@@ -7713,6 +7720,17 @@ NPCs: {
 	BabySkeletronHead: {
 		DisplayName: Baby Skeletron Head.exe
 		Bestiary: An unstable little dungeon guardian, eternally aflame and bleeding for some reason. Pandora must have shoved a malicious soul into them, hence their instability.
+	}
+
+	BronzeSerpentHead: {
+		DisplayName: Bronze Serpent
+		Bestiary: A bronze automaton of a serpent that burrows through the frozen depths of Hell, venting steam from its plates.
+	}
+	BronzeSerpentBody: {
+		DisplayName: Bronze Serpent
+	}
+	BronzeSerpentTail: {
+		DisplayName: Bronze Serpent
 	}
 }
 

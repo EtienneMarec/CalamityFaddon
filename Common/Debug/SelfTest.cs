@@ -880,6 +880,7 @@ namespace CalamityFandom.Common.Debug
             // Frozen Hell (01/12) : biome, blocs gelés (Frozen Hellstone à la pioche 280), ennemis du biome
             Expect(Content.Biomes.FrozenHellSystem.AshType > 0 && Content.Biomes.FrozenHellSystem.HellstoneType > 0, "Frozen Hell : Frozen Ash et Frozen Hellstone se posent");
             Expect(TileLoader.GetTile(Content.Biomes.FrozenHellSystem.HellstoneType)?.MinPick == 280, "Frozen Hellstone : pioche 280");
+            Expect(WikiLoot.Added.Any(a => a.what.Contains("Demonic Bone Ash") && a.npc == ModContent.NPCType<Content.NPCs.BronzeSerpent.BronzeSerpentHead>()), "Bronze Serpent lâche de la Demonic Bone Ash");
             // Pandora (01/12) : butin de l'infobox (Corrupt Hypno Flute, Mambel-Jambo, ses armes)
             foreach (string drop in new[] { "Corrupt Hypno Flute", "Mambel-Jambo", "Severed Eye.exe", "Fina's Gun", "Pandora's Chest" })
                 Expect(WikiLoot.Added.Any(a => a.what.Contains(drop)), $"Pandora lâche {drop}");
