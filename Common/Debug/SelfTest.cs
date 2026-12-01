@@ -895,6 +895,11 @@ namespace CalamityFandom.Common.Debug
                     && Content.NPCs.Snowman.BlackjackUI.PlayerWins(18, 23, false) && !Content.NPCs.Snowman.BlackjackUI.PlayerWins(21, 18, true),
                     "Black Jack : règles de la page (22, sauts, égalités au Snowman)");
             }
+            // Sloome (01/12)
+            var sloomeShop = new Item[40];
+            ModContent.GetInstance<Content.NPCs.Sloome.Sloome>().ModifyActiveShop(Content.NPCs.Sloome.Sloome.ShopName, sloomeShop);
+            Expect(sloomeShop.Any(i => i != null && i.type == ModContent.ItemType<Content.NPCs.Sloome.SloomeTotem>()), "le Sloome vend le Sloome Totem");
+            Expect(Terraria.Localization.Language.Exists("Mods.CalamityFandom.NPCs.Sloome.Dialogue.Any21"), "répliques du Sloome");
             // Exodygen (01/12) : butin (Neutron Star), Eschaton fabricable
             Expect(WikiLoot.Added.Any(a => a.npc == ModContent.NPCType<Content.NPCs.Exodygen.Exodygen>() && a.what.Contains("Neutron Star")), "Exodygen lâche la Neutron Star");
             Expect(WikiRecipes.ResolveItem("Eschaton") > 0, "Eschaton trouvable par son nom");

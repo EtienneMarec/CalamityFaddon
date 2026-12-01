@@ -3429,6 +3429,18 @@ Exodygen, Suspicious Looking Chicken Nugget...). Superboss : pas de Taming.
   par coup du rayon) ; petits orbes à 25 % ; rayons de l'attaque 4 pendant 3 s ; rayons de l'attaque 5 à 50 % ; Exo
   Annihilate 0,5 s ; le nom de l'attaque s'affiche quand on change.
 
+### Lot du 01/12 (10) : Sloome (`Content/NPCs/Sloome/`)
+
+Page Sloome (et Sloome Totem) ; les deux modes.
+
+- PNJ toujours nommé Bloop (10 000 PV, 10 000 de défense), après Exodygen ; Exodygen « se transforme » en Sloome : à la mort
+  du boss, le Sloome apparaît à sa place s'il n'est pas déjà là. **[choix]** Boules de sloome de 200 dégâts (image du Slime
+  Gun) ; répliques de la page, les rares 10 fois moins fréquentes ; pas celles qui dépendent du Disassembly Drone, de
+  Catalyst ou de Draedon. Feuille d'animation faite de l'image unique du wiki.
+- Boutique de la page ; Infinity Egg, Exodygen Music Box, Sloome Plush et Sloome Painting n'ont pas de page : sautés.
+- Sloome Totem : en apparence, le joueur devient l'image « Sloome Vanity » du wiki (**[technique]** le corps du joueur n'est
+  plus dessiné).
+
 ### Blocs fabriqués (20/11, `tools/gen_items.py`)
 
 - **[technique]** Les blocs qu'une recette du wiki fabrique et dont le wiki montre le bloc posé sont générés comme les

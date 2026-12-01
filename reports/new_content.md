@@ -1233,7 +1233,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [ ] Goozmarie
 - [ ] Light Wraith — addon: Tranquility Mod
 - [ ] Profaned Birb — addon: Profaned Birb
-- [ ] Sloome
+- [x] Sloome
 - [x] Snowman
 - [ ] Soul of the Eternal Intellect of Infinite Verboten Knowledge — pas de sprite; addon: Deimos, the Starborn Princess
 - [x] Starborn Princess — addon: Deimos, the Starborn Princess, Calamity Loot Swap
@@ -1544,7 +1544,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [ ] Ash's Cloak
 - [ ] Blank Stare
 - [x] Catarachedrae Vanity Outfit — addon: Calamity: Tales of the Aquatic
-- [ ] Sloome Totem
+- [x] Sloome Totem
 
 ## Mount Summon (5)
 

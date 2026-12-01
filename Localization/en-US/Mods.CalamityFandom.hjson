@@ -5950,6 +5950,11 @@ Items: {
 		DisplayName: Eschaton
 		Tooltip: Not consumable
 	}
+
+	SloomeTotem: {
+		DisplayName: Sloome Totem
+		Tooltip: Turns you into a Sloome figure when worn as vanity
+	}
 }
 
 Projectiles: {
@@ -6970,6 +6975,10 @@ Projectiles: {
 
 	ExodygenBlast: {
 		DisplayName: Exo Blast
+	}
+
+	SloomeBall: {
+		DisplayName: Sloome Ball
 	}
 }
 
@@ -8133,6 +8142,56 @@ NPCs: {
 	}
 	OmegaSighter: {
 		DisplayName: Omega Sighter
+	}
+
+	Sloome: {
+		DisplayName: Sloome
+		Bestiary: "What remains of Exodygen once the fight is over. It does not know how it got here."
+		Dialogue: {
+			Homeless0: "Is home?"
+			Homeless1: "WHERE HOME!?"
+			Any0: "keep seeing new things pop out in existence"
+			Any1: "tried talking to slimes. Couldn't talk..."
+			Any2: "If big robot for big worm. then why no big robot for big brain?"
+			Any3: "Nugget?"
+			Any4: "Balloons scare me. Execpt balloon fish."
+			Any5: "I still think puffer fish is best fishy."
+			Any6: "Have heard of Auric slime urban legend? Is true?"
+			Any7: "Egg"
+			Any8: "Eggy?"
+			Any9: "Where the bacon?"
+			Any10: "Can cheese fly?"
+			Any11: "What first, the chicken or chicken?"
+			Any12: "What first, the egg or egg?"
+			Any13: "Who makes clouds? Keep seeing birds clouds"
+			Any14: "Who makes clouds? Keep seeing goldfish clouds"
+			Any15: "Who makes clouds? Keep seeing bunny clouds"
+			Any16: "Found a crate. Nothing, but still took it."
+			Any17: "I Lost jellyfish."
+			Any18: "I don't toes, heard it hurts when stub them."
+			Any19: "Don't know why no use warmth potions in winter"
+			Any20: "Anyone know how got here? because I don't."
+			Any21: "If you're wondering where stuff from. I don't know."
+			Rare0: "Elasomesloome"
+			Rare1: "WOOOM!!!"
+			Rare2: "Beware the killer fishy in San Diego"
+			Rare3: "Had this weird dream where space and fought dark space egg. agreed to stop fighting afterwards. It very weird."
+			Witch: "Who Calamitas"
+			BloodMoon: "Everything red?"
+			Eclipse: "Why horde of monsters out there?"
+			Graveyard: "Where the cemetery from?"
+			Meteor: "This thing made loud boom?"
+			Underworld: "Where am I. Place reminds me of cringe youtube series. Given Mayday flashbacks"
+			Temple: "Wall and floor don't dent."
+			Bees: "NOT THE BEES!."
+			Dungeon: "Very spooky down here."
+			Mushroom: "It blue here"
+			Ocean: "Puffer fishies soon here"
+			Hallow: "Why fairy tale agressive"
+			Crag: "Who Happened"
+			Tooth: "Huh? Why you has my wisdom teeth?"
+			Worthy: "You don't ok. who hurt you?"
+		}
 	}
 }
 

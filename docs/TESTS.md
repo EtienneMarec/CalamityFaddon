@@ -808,6 +808,14 @@ Lot du 01/12 (9) : Eschaton, Neutron Star
 - [ ] Neutron Star : clic droit change d'attaque (nom affiché) : orbe qui explose, rayon tenu (Exo Slashes), orbe boomerang
       (petits orbes), rayons qui tournent, orbe qui tire des rayons vers le curseur
 
+## 40. Lot du 01/12 (10) : Sloome
+
+Lot du 01/12 (10) : Sloome Totem
+
+- [ ] Tuer Exodygen : le Sloome (Bloop) apparaît là où il est mort ; boutique (Coldheart Icicle, Elusive Feather, Sloome
+      Totem, Shadowspec Bar, Miracle Matter) ; répliques selon le lieu ; se défend avec des boules de slime
+- [ ] Sloome Totem en apparence : le joueur prend l'apparence du Sloome
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (01/12) **Après Umbrus** : la page dit que « tous les ennemis ont 50 % de vie en plus et le double de dégâts ». Pas
