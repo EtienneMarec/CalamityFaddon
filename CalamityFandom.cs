@@ -19,12 +19,22 @@ namespace CalamityFandom
         }
 
         /// <summary>Paquets hors Taming (numéros hauts pour ne pas croiser ceux du Taming).</summary>
-        public enum ExtraPacket : byte { WulfrumSignal = 200, SlimeRain = 201, WikiBoosters = 202, ExcavatorSummon = 203, HoneyCell = 204, GenesisSoul = 205, SnowmanBeaten = 206 }
+        public enum ExtraPacket : byte { WulfrumSignal = 200, SlimeRain = 201, WikiBoosters = 202, ExcavatorSummon = 203, HoneyCell = 204, GenesisSoul = 205, SnowmanBeaten = 206, SetTime = 207, WorldToggle = 208 }
 
         public override void HandlePacket(BinaryReader reader, int whoAmI)
         {
             long start = reader.BaseStream.Position;
             byte kind = reader.ReadByte();
+            if (kind == (byte)ExtraPacket.SetTime)
+            {
+                Content.Items.Tools.Lot1201.ToolsSystem1201.SetDay(reader.ReadBoolean());
+                return;
+            }
+            if (kind == (byte)ExtraPacket.WorldToggle)
+            {
+                Content.Items.Tools.Lot1201.ToolsSystem1201.Toggle(reader.ReadByte());
+                return;
+            }
             if (kind == (byte)ExtraPacket.SnowmanBeaten)
             {
                 Content.NPCs.Snowman.SnowmanSystem.SetBeaten();

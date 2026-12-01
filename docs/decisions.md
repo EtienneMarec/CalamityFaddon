@@ -3461,6 +3461,21 @@ deux modes.
 - Gift of the Red (les sbires qui explosent et reviennent) et les coverings composés (Aegis Core, Edgeterrence, Rampart of
   Deicide, The Verboten One, Quantum Flahium Militia Device, Wrath of the Machines) : plus tard.
 
+### Lot du 01/12 (12) : outils historiques (`Content/Items/Tools/Lot1201/Tools1201.cs`)
+
+Armageddon, Iron Heart, Daylight, Moonlight, Defiled Feather, Charger Test Item (pages historiques) ; les deux modes.
+
+- **[choix]** Armageddon et Iron Heart valent pour tout le monde (état du monde, message à tous, envoyé au serveur par paquet) ;
+  les esquives coupées par le clic droit d'Armageddon sont propres au joueur (sauvegardées avec lui). Armageddon : les 5 sacs
+  de plus sont ceux que la table de butin du boss connaît (sacs Expert), une seule fois par boss et par monde.
+- Iron Heart (Expert seulement) : régénération naturelle bloquée à 0, potions de soin refusées, plancher de 40 + 10 % de la
+  vie maximale par coup direct.
+- Daylight / Moonlight : passent au jour / à la nuit (heure remise au début), pas pendant un boss.
+- Defiled Feather : en favori dans l'inventaire, les ailes ne volent plus. Charger Test Item : remplit la charge des armes à
+  charge de Calamity dans l'inventaire.
+- Pas faits : Tormented Mind of Malice (Calamity 2.2.2 n'a pas de Malice Mode), Skyline Attractor (canne à pêche à 8
+  bouchons), Spawn blockers (page de groupe), Onyx Overlord's Gunsaw.
+
 ### Blocs fabriqués (20/11, `tools/gen_items.py`)
 
 - **[technique]** Les blocs qu'une recette du wiki fabrique et dont le wiki montre le bloc posé sont générés comme les

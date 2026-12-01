@@ -1130,19 +1130,19 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Abysscent Pickaxe — addon: Calamity: Tales of the Aquatic
 - [x] Anti-Moth Ointment
 - [x] Anti-Starspawn Ointment
-- [ ] Armageddon
+- [x] Armageddon
 - [x] Astral Axe
 - [x] Astral Hammer
 - [x] Aurikia-5220 — addon: Calamity: Community Remix
 - [x] Braxaxe — addon: Deimos, the Starborn Princess
 - [x] Carapace Hammer
 - [x] Catastrophe Claybore
-- [ ] Charger Test Item
+- [x] Charger Test Item
 - [x] Crayfish Pickaxe
-- [ ] Daylight
+- [x] Daylight
 - [x] Death
 - [ ] Deathwish — addon: Tranquility Mod
-- [ ] Defiled Feather
+- [x] Defiled Feather
 - [x] Destinary — addon: Calamity: Community Remix
 - [x] Dusty Axe
 - [ ] Fishing Poles — pas de sprite
@@ -1152,10 +1152,10 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Heaven Piercer — addon: Calamity: Community Remix
 - [x] Honey Cooling Cell
 - [x] Impact Adjuster
-- [ ] Iron Heart
+- [x] Iron Heart
 - [x] Large Father
 - [x] Lithos Pickaxe
-- [ ] Moonlight
+- [x] Moonlight
 - [ ] Onyx Overlord's Gunsaw — addon: Calamity: Community Remix
 - [ ] Protective Shield — pas de sprite; addon: Tranquility Mod
 - [x] Psy Rod — addon: Calamity: Community Remix

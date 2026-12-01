@@ -827,6 +827,16 @@ Lot du 01/12 (11) : Determination Breaker, Brain of the Legendary, Jewel Core, V
 - [ ] Butcher's Glove (Revengeance) : la mêlée fait saigner jusqu'à une explosion de sang ; Q (maintenir puis relâcher) lance la
       machette qui vous tire vers le bloc, ou vous lance à travers l'ennemi (grosse explosion) ; Weak Hands au retour
 
+## 42. Lot du 01/12 (12) : outils historiques
+
+Lot du 01/12 (12) : Armageddon, Iron Heart, Daylight, Moonlight, Defiled Feather, Charger Test Item
+
+- [ ] Armageddon : message, puis tout coup pendant un boss tue ; premier boss vaincu dans ce mode : 5 sacs en plus ; clic
+      droit : coupe / remet les esquives
+- [ ] Iron Heart (Expert) : plus de régénération, potions de soin refusées, chaque coup fait au moins 40 + 10 % de la vie max
+- [ ] Daylight la nuit → jour ; Moonlight le jour → nuit (pas pendant un boss)
+- [ ] Defiled Feather en favori : les ailes ne marchent plus ; Charger Test Item : recharge les armes de Draedon
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (01/12) **Après Umbrus** : la page dit que « tous les ennemis ont 50 % de vie en plus et le double de dégâts ». Pas

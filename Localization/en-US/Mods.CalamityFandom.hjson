@@ -6001,6 +6001,52 @@ Items: {
 			'The favorite tool of any good pig!'
 			'''
 	}
+
+	Armageddon: {
+		DisplayName: Armageddon
+		Tooltip:
+			'''
+			Enables/disables Armageddon, can be used in any difficulty mode
+			While active, any hit while a boss is alive will instantly kill you
+			If you defeat a boss for the first time with this mode active, they will drop 5 extra treasure bags
+			These extra bags will drop even if you are not in Expert Mode
+			Right click with this item to toggle whether your dodges are disabled
+			Dodges can be disabled independently of whether or not Armageddon is not enabled
+			'''
+	}
+	IronHeart: {
+		DisplayName: Iron Heart
+		Tooltip:
+			'''
+			Healing with potions and all positive life regen is disabled.
+			Enemy damage scales with your max health.
+			Can be toggled on and off.
+			'''
+	}
+	Daylight: {
+		DisplayName: Daylight
+		Tooltip: Summons the sun
+	}
+	Moonlight: {
+		DisplayName: Moonlight
+		Tooltip: Summons the moon
+	}
+	DefiledFeather: {
+		DisplayName: Defiled Feather
+		Tooltip:
+			'''
+			It's a long way down from a mountain...
+			Favorite this item to disable wings.
+			'''
+	}
+	ChargerTestItem: {
+		DisplayName: Charger Test Item
+		Tooltip:
+			'''
+			Testing/Cheat Item
+			Charges all Draedon's Arsenal weapons in your inventory.
+			'''
+	}
 }
 
 Projectiles: {
@@ -8959,6 +9005,15 @@ NeutronStar: {
 	Mode2: Boomerang orb
 	Mode3: Spinning beams
 	Mode4: Beam barrage
+}
+
+WorldToggles: {
+	ArmageddonOn: Armageddon is now active. Any hit during a boss fight will kill you.
+	ArmageddonOff: Armageddon is no longer active.
+	IronHeartOn: Iron Heart is now active. Natural regeneration and healing potions are disabled.
+	IronHeartOff: Iron Heart is no longer active.
+	DodgesOn: Your dodges are enabled again.
+	DodgesOff: Your dodges are now disabled.
 }
 
 Keybinds: {
