@@ -856,6 +856,17 @@ Lot du 01/12 (14) : Frigid Bar, Frostspark Bullet, Reaver Helmet, Reaver Mask, R
 - [ ] Reaver Helmet + Scale Mail + Cuisses : orbe au-dessus de la tête qui lâche des spores près des ennemis ; Reaver Mask :
       les sorts lâchent des spores sur un ennemi touché
 
+## 45. Lot du 01/12 (15) : murs de Donjon dangereux, Drunk Princess
+
+Lot du 01/12 (15) : Blue Brick Wall Unsafe, Green Slab Wall Unsafe, Pink Tiled Wall Unsafe, Fluorescent Vodka
+
+- [ ] Le Clothier vend les 9 murs « Unsafe » à 10 pièces de cuivre ; posés, ils laissent apparaître les ennemis du Donjon
+      (les casser rend le mur normal)
+- [ ] Drunk Princess (Cirrus) : arrive en Hardmode quand on porte de la Fluorescent Vodka, puis revient toujours ; boutique
+      (alcools selon les boss vaincus, Love Potion si l'Angler ou la Princess sont là, Lifeforce à 8 or après Moon Lord) ;
+      bouton « Death Count » ; se défend avec un rayon cyan et rose qui tire de petits éclairs ; pendant une Blood Moon,
+      une réplique sur quatre gifle le joueur (moitié de ses PV)
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (01/12) **Après Umbrus** : la page dit que « tous les ennemis ont 50 % de vie en plus et le double de dégâts ». Pas

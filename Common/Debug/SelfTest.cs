@@ -909,6 +909,14 @@ namespace CalamityFandom.Common.Debug
             // Coverings (01/12, lot 11)
             foreach (string w in new[] { "Determination Breaker", "Brain of the Legendary", "Jewel Core", "Void Artifact", "Butcher's Glove" })
                 Expect(WikiRecipes.ResolveItem(w) > 0, $"{w} trouvable par son nom");
+            // Lot 15 (01/12) : murs de Donjon dangereux, Drunk Princess
+            foreach (string w in new[] { "Blue Brick Wall Unsafe", "Green Slab Wall Unsafe", "Pink Tiled Wall Unsafe" })
+                Expect(WikiRecipes.ResolveItem(w) > 0, $"{w} trouvable par son nom");
+            Expect(ContentSamples.ItemsByType[ModContent.ItemType<Content.Legacy.Items.Placeables.Walls.GreenTiledWallUnsafe>()].createWall == WallID.GreenDungeonTileUnsafe, "Green Tiled Wall Unsafe pose le mur du Donjon");
+            int drunkStock = Content.Legacy.NPCs.TownNPCs.DrunkPrincess.Stock().Count(e => WikiRecipes.ResolveItem(e.name) > 0);
+            Expect(drunkStock >= 9 && drunkStock == Content.Legacy.NPCs.TownNPCs.DrunkPrincess.Stock().Count, $"Drunk Princess : {drunkStock} objets de la boutique trouvés");
+            Expect(WikiRecipes.ResolveItem("Fluorescent Vodka") == ModContent.ItemType<CalamityMod.Items.Potions.Alcohol.PurpleHaze>(), "Fluorescent Vodka = Purple Haze");
+            Expect(Content.Legacy.NPCs.TownNPCs.DrunkPrincess.DeathText(300).Contains("tenacity"), "Death Count : texte des seuils");
             // Sloome (01/12)
             var sloomeShop = new Item[40];
             ModContent.GetInstance<Content.NPCs.Sloome.Sloome>().ModifyActiveShop(Content.NPCs.Sloome.Sloome.ShopName, sloomeShop);

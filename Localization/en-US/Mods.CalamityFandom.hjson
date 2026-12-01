@@ -6113,6 +6113,51 @@ Items: {
 			10% increased movement speed and can move freely through liquids, and +80 max mana
 			'''
 	}
+
+	BlueBrickWallUnsafe: {
+		DisplayName: Blue Brick Wall Unsafe
+		Tooltip: ""
+	}
+
+	BlueSlabWallUnsafe: {
+		DisplayName: Blue Slab Wall Unsafe
+		Tooltip: ""
+	}
+
+	BlueTiledWallUnsafe: {
+		DisplayName: Blue Tiled Wall Unsafe
+		Tooltip: ""
+	}
+
+	GreenBrickWallUnsafe: {
+		DisplayName: Green Brick Wall Unsafe
+		Tooltip: ""
+	}
+
+	GreenSlabWallUnsafe: {
+		DisplayName: Green Slab Wall Unsafe
+		Tooltip: ""
+	}
+
+	GreenTiledWallUnsafe: {
+		DisplayName: Green Tiled Wall Unsafe
+		Tooltip: ""
+	}
+
+	PinkBrickWallUnsafe: {
+		DisplayName: Pink Brick Wall Unsafe
+		Tooltip: ""
+	}
+
+	PinkSlabWallUnsafe: {
+		DisplayName: Pink Slab Wall Unsafe
+		Tooltip: ""
+	}
+
+	PinkTiledWallUnsafe: {
+		DisplayName: Pink Tiled Wall Unsafe
+		Tooltip: ""
+	}
 }
 
 Projectiles: {
@@ -7174,6 +7219,14 @@ Projectiles: {
 	}
 	ReaverOrb: {
 		DisplayName: Reaver Orb
+	}
+
+	DrunkPrincessRay: {
+		DisplayName: Ray
+	}
+
+	DrunkPrincessBolt: {
+		DisplayName: Bolt
 	}
 }
 
@@ -8395,6 +8448,73 @@ NPCs: {
 			Crag: "Who Happened"
 			Tooth: "Huh? Why you has my wisdom teeth?"
 			Worthy: "You don't ok. who hurt you?"
+		}
+	}
+
+	DrunkPrincess: {
+		DisplayName: Drunk Princess
+		Bestiary: "No one knows where she came from, but no one minds her either. She's a good person to share a drink with, given you don't make her mad."
+		DeathButton: Death Count
+		Slapped: "{0} was slapped too hard."
+		Deaths: {
+			One: "You have failed {0} time."
+			Many: "You have failed {0} times."
+			Over10000: Congratulations! You are now, officially, the biggest loser in Terraria's history! Who was number two? Hell if I know.
+			Over5000: I'm not sure what to say this time. That you're bad and should feel bad? That much was known already.
+			Over2500: Bless your heart. I could dodge better than you even if I were drunk high.
+			Over1000: It is said the average Terrarian has a lifespan of 2 minutes or less. ...Well, not really, but I feel like you'd be part of that statistic.
+			Over500: Your inability to avoid dying to even the most basic of attacks is astonishing to me.
+			Over250: I admire your tenacity. Keep it up, your enemies are racking up quite the kill count!
+			Over100: Consider lowering the difficulty. If you found that statement irritating, good.
+		}
+		Dialogue: {
+			Boss: Why are you talking to me right now? Shouldn't you be bumbling around and dying for my amusement?
+			Homeless0: I could smell my vodka from MILES away!
+			Homeless1: Have any spare rooms available? Preferably candle-lit with a hefty supply of booze?
+			BloodMoon0: I'm gonna make some Bloody Marys to relax, celery included. Want one?
+			BloodMoon1: If you're too lazy to craft potions normally, try Blood Orbs. Blood is fuel, dumbass.
+			BloodMoon2: I'm trying to not be bitchy tonight, but it's hard when everyone else won't shut up.
+			BloodMoon3: Sorry, I have no moral compass at the moment.
+			Wife0: "You can't stop me from trying to move in with {0}."
+			Wife1: "I love it when {0}'s hands get sticky from all that... wax."
+			Wife2: "Ever since {0} moved in I haven't been drinking as much... a strange but not unwelcome feeling."
+			DayWifeHealed: "{0} helped me learn to accept my past. It's been rough, but I think I'm on the right track now."
+			DayForget: I drink to forget certain... things. What things, you might ask? Well, the point is to forget them, isn't it?
+			Day0: I'm literally balls drunk off my sass right now, what do you want?
+			Day1: I'm either laughing because I'm drunk or because I've lost my mind, probably both.
+			Day2: When I'm drunk I'm way happier... at least until the talking worms start to appear.
+			Day3: I should reprogram the whole mod, while drunk, then send it back to the testers.
+			DayJog: Might go out for a jog later with {0}. Nice day for it.
+			DayPoison: What a great day! Might just drink so much that I get poisoned again.
+			Night0: A perfect night to light some candles, drink some wine and relax.
+			Night1: Here's a challenge... take a shot for every time you've had to look at the wiki. Oh wait, you'd die.
+			Night2: Yes, everyone knows the mechworm is buggy. Well, not anymore, but still.
+			Night3: You lost or something? I don't mind company, but I'd rather be left alone at night.
+			Night4: Are you sure you're 21? ...Alright, fine, but don't tell anyone I sold you these.
+			NightMovies: I should watch some movies with {0} tonight. You could come too, but only if you bring snacks for us.
+			Any0: I HATE WALMART! ...Anyway, what do you want this time?
+			Any1: Drink something that turns you into a magical flying unicorn so you can be just like me.
+			Any2: Did anyone ever tell you that large assets cause back pain? Well, they were right.
+			Any3: Deals so good I'll [$$!$] myself! ...Sorry, just had a minor stroke!
+			Party: You'll always find me at parties where booze is involved... well, you'll always find BOOZE where I'M involved!
+			Martians: You should probably deal with those ayy lmaos before anything else, but whatever.
+			Cryogen: God I can't wait to smash some ice again! ...For drinks, of course.
+			Leviathan: How could you murder such a beautiful creature!? ...The blue sexy one, not the obese cucumber.
+			MoonLord: Ever wondered why the Moon Lord needed so many tentacles? Uh... on second thought, I won't answer that.
+			AcidRain: I'm melting! Put a stop to this inclement weather this instant before it ruins my hair!
+			Polterghast: I saw a ghost down by the old train tracks back at my homeland once, flailing wildly at the lily pads... frightening times those were.
+			DoG: I hear it's amazing when the famous Devourer of Gods out in flap-jaw space, with the tuning fork, does a raw blink on Hara-kiri rock. I need scissors! 61!
+			Tavern0: I've had to tell baldie where my eyes are so many times that I've lost count.
+			Tavern1: Tell {0} to stop calling me. He's not wanted.
+			Tavern2: My booze will always be better than {0}'s, and nobody can convince me otherwise.
+			Archmage: I never realized how well-endowed {0} was. It had to be the largest icicle I'd ever seen.
+			Witch: The abuse {0} went through is something I can hardly comprehend. I'd offer her a drink, but I don't think she'd enjoy it.
+			Chibii: The hell is that? Looks like something I'd carry around if I was 5 years old.
+			AquaticHeart: Nice scales... is it hot in here or is it just me?
+			Vodka: Do you like my vodka? I created it by mixing fairy dust, crystallized cave sweat and other magical crap.
+			Sigil0: So... you found my special bottle. Hope you enjoy it, I know I will.
+			Sigil1: Be sure to dismount me once in a while, I get tired. And besides, I can't rip you off-I mean offer you excellent deals you won't find anywhere else if you're riding me 24/7.
+			Sigil2: Before you ask, no, I do NOT have a heart on my butt while in human form. Don't question my transformation preferences!
 		}
 	}
 }

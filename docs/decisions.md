@@ -3503,6 +3503,27 @@ valeurs du wiki ; les deux modes.
 - Écartés : Clock Gatlignum, Elemental Blaster, Bloodstone Core, Cirrus' Dress, Meld Construct (redirections du wiki vers
   d'autres objets : renommés) ; Explosive Shotgun Shell (munition du Hydra de Calamity, qui ne l'accepte pas).
 
+### Murs de Donjon dangereux et Drunk Princess (01/12, lot 15)
+
+- **Dungeon Wall Unsafe** : 9 objets (« Blue/Green/Pink Brick/Slab/Tiled Wall Unsafe », noms des redirections du wiki),
+  vendus par le Clothier 10 pièces de cuivre, sans valeur de revente ; ils posent les murs naturels du Donjon de Terraria.
+  [technique] Icônes : celles des murs normaux de Terraria. Pile de 999 (page).
+- **Drunk Princess** (page historique) : portage du code de Calamity (FAP). 20 000 PV, 15 de défense, rayon de 15
+  dégâts toutes les 3 à 4 s. Arrive en Hardmode si un joueur a de la Fluorescent Vodka (Purple Haze de Calamity), puis
+  revient toujours. Boutique : exactement celle de la page (pas les bougies, l'Odd Mushroom ni l'Empress Butterfly du
+  vieux code, absents de la page) ; Love Potion seulement si l'Angler ou la Princess sont là (page).
+  - **[choix] Contenu de la page volontairement écarté** : la page est vandalisée avec des propos haineux
+    (transphobes), des insinuations sur des mineurs et un surnom diffamatoire visant une personne réelle (section
+    *Names*). Le nom (Cirrus) et les répliques viennent du code d'origine de Calamity, à l'identique. Rien de ce
+    vandalisme n'est repris, dans aucun mode.
+  - [choix] Répliques du vieux code retirées : la liste des donateurs (absente de Calamity 2.2.2). Les répliques sur la
+    « special bottle » apparaissent si le joueur a le **Discordian Sigil** (la page Fabsol redirige vers lui ; pas encore
+    porté).
+  - [technique] Death Count : compteur propre au mod (celui de Calamity n'existe plus), qui part de 0 sur un personnage
+    existant. Seuils et textes du vieux code.
+  - [technique] Rayon et éclairs redessinés en segments (le vieux code utilisait les primitives de Calamity).
+  - Les deux modes sont identiques.
+
 ### Blocs fabriqués (20/11, `tools/gen_items.py`)
 
 - **[technique]** Les blocs qu'une recette du wiki fabrique et dont le wiki montre le bloc posé sont générés comme les

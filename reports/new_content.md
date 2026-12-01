@@ -1228,7 +1228,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [ ] Brimstone Elemental (Town NPC) — stub; addon: Tranquility Mod
 - [ ] Collector
 - [ ] Disassembly Drone — addon: Sloome
-- [ ] Drunk Princess
+- [x] Drunk Princess
 - [ ] Falconer
 - [ ] Goozmarie
 - [ ] Light Wraith — addon: Tranquility Mod
@@ -1503,7 +1503,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Abandoned Bronze Wall
 - [x] Aeroplate Wall — addon: Calamity: Community Remix
 - [x] Chaotic Brick Wall
-- [ ] Dungeon Wall Unsafe — pas de sprite
+- [x] Dungeon Wall Unsafe — pas de sprite
 - [x] Mossy Gravel Wall — pas de sprite
 - [x] Reinforced Acidplate Wall — addon: Calamity: Tales of the Aquatic
 - [x] Reinforced Freezeplate Wall — addon: Calamity: Tales of the Aquatic
