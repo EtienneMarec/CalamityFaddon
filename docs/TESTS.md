@@ -886,7 +886,17 @@ Lot du 01/12 (17) : Flah Seeds, Flahr, Flahium Bar, Brimstone Slag, Clay Pot, St
 - [ ] Le Flahr donne aussi 5 à 15 Flah Seeds
 - [ ] Une Flahium Bar affiche les minutes restantes et devient du Decayed Flahium au bout de 72 minutes (Shimmer : Alloy Bar)
 
+## 48. Lot du 01/12 (18) : Particle Accelerator, The King's Gambit
+
+Lot du 01/12 (18) : Particle Accelerator, The King's Gambit, Draedon's Forge
+
+- [ ] Particle Accelerator : se pose (3 × 2, animé, lumineux), sert d'enclume et de forge de Hardmode
+- [ ] The King's Gambit : yoyo sans limite de durée, lâche des boules de slime près des ennemis (Slimed) ; King Slime le lâche
+
 ## Décisions en attente (pas des tests)
+
+- [ ] (01/12) **Draedon's Forge** : avec le Particle Accelerator, la recette du wiki s'applique (65 536 Delicious Meat,
+      Particle Accelerator...). Proposé : garder aussi l'ancienne recette en Calamity++ ?
 
 - [ ] (01/12) **Decayed Flahium** : les Flahium Bars se décomposent en 72 min (inventaire et sol seulement). Proposé :
       dans les deux modes ; ou en Calamity++, pas de décomposition ?

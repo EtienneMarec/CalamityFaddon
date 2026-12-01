@@ -399,7 +399,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] The Generator
 - [ ] The Inflator's Controller — addon: Calamity: Community Remix
 - [x] The Insacred Texts
-- [ ] The King's Gambit — addon: Calamity: Community Remix
+- [x] The King's Gambit — addon: Calamity: Community Remix
 - [x] The Last Lightice — addon: Calamity: Community Remix
 - [x] The Needler
 - [x] The Ones Striker — addon: Calamity: Tales of the Aquatic
@@ -1268,7 +1268,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [ ] Forgotten Chest
 - [ ] Hallow Effigy
 - [ ] Luminous Altar — addon: Deimos, the Starborn Princess
-- [ ] Particle Accelerator
+- [x] Particle Accelerator
 - [ ] Plague Torch
 - [ ] Portative Forging Station — pas de sprite; addon: Tranquility Mod
 - [ ] Pots — pas de sprite

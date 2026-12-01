@@ -909,6 +909,12 @@ namespace CalamityFandom.Common.Debug
             // Coverings (01/12, lot 11)
             foreach (string w in new[] { "Determination Breaker", "Brain of the Legendary", "Jewel Core", "Void Artifact", "Butcher's Glove" })
                 Expect(WikiRecipes.ResolveItem(w) > 0, $"{w} trouvable par son nom");
+            // Lot 18 (01/12) : Particle Accelerator (station, recette du Draedon's Forge), The King's Gambit (King Slime)
+            int accel = ModContent.ItemType<Content.Tiles.Furniture.ParticleAccelerator>(), gambit = ModContent.ItemType<Content.Items.Weapons.Melee.TheKingsGambit>();
+            Expect(WikiRecipes.ResolveItem("Particle Accelerator") == accel && WikiRecipes.ResolveItem("The King's Gambit") == gambit, "Particle Accelerator et The King's Gambit trouvables par leur nom");
+            Expect(Main.recipe.Take(Recipe.numRecipes).Any(r => r.createItem.type == accel), "recette du Particle Accelerator");
+            Expect(Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && Lang.GetItemNameValue(r.createItem.type) == "Draedon's Forge" && r.requiredItem.Any(i => i.type == accel)), "le Draedon's Forge demande le Particle Accelerator");
+            Expect(WikiLoot.Added.Any(a => a.npc == NPCID.KingSlime && a.what.Contains("The King's Gambit")), "King Slime lâche The King's Gambit");
             // Lot 17 (01/12) : Flah (herbe), Flah Seeds, Decayed Flahium
             int flahSeeds = ModContent.ItemType<Content.Tiles.Flah.FlahSeeds>(), decayed = ModContent.ItemType<Content.Tiles.Flah.DecayedFlahium>();
             Expect(WikiRecipes.ResolveItem("Flah Seeds") == flahSeeds && WikiRecipes.ResolveItem("Decayed Flahium") == decayed, "Flah Seeds et Decayed Flahium trouvables par leur nom");

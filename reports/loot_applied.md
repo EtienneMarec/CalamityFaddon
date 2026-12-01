@@ -2,12 +2,12 @@
 
 _Généré par l'auto-test à partir de `WikiData/loot.json`._
 
-- 728 drops ajoutés sur 261 PNJ
-- 147 ajouts dans 31 sacs
+- 729 drops ajoutés sur 262 PNJ
+- 148 ajouts dans 32 sacs
 - 569 drops du wiki déjà présents dans le jeu (inchangés)
 - 148 drops avec leur condition (boss vaincu, biome, premier kill), dont 65 qui remplacent la règle du jeu
 - 37 drops à condition écrite en note que le jeu ne sait pas vérifier, non appliqués (voir `reports/loot.md`)
-- 71 PNJ du wiki absents du jeu, 85 objets introuvables
+- 71 PNJ du wiki absents du jeu, 84 objets introuvables
 
 ## Ajouts
 
@@ -160,6 +160,7 @@ _Généré par l'auto-test à partir de `WikiData/loot.json`._
 - **Irradiated Slime** : Lead Core 1-1 à 3.3%
 - **Jungle Dragon Yharon** : Dragon Flame Barrage 1-1 à 25.0% (mode normal) ; Yharim's Gift 1-1 à 100.0% (mode normal) ; Omega Healing Potion 5-15 à 100.0% (mode normal) ; Chicken Nugget 5000-5000 à 100.0% (mode normal) ; Jungle Dragon, Yharon 1-1 à 100.0% [Always on first kill] (mode normal) ; Jungle Dragon, Yharon 1-1 à 100.0% [Always on first kill] (Expert, direct) ; Fox Drive 1-1 à 100.0% (mode normal)
 - **King of Constellations, Tenryu** : Ruinous Soul 1-1 à 10.0% ; Exodium Cluster 5-17 à 100.0% ; Lumenyl 1-1 à 33.3%
+- **King Slime** : The King's Gambit 1-1 à 50.0% (mode normal)
 - **La Ruga** : 22 Hornet Round 19-22 à 100.0% ; Abyss Ore 20-50 à 100.0% ; Terminus 1-1 à 100.0%
 - **Laserfish** : Lumenyl 1-1 à 50.0% [After defeating Calamitas]
 - **Lava Squid** : Depth Cells 2-4 à 50.0% [After defeating Calamitas] ; Torch God's Favor 99-100 à 2.5%
@@ -290,6 +291,7 @@ _Généré par l'auto-test à partir de `WikiData/loot.json`._
 - **Treasure Bag (Empress of Light)** : Empress Flah 2-4 à 14.3%
 - **Treasure Bag (Golem)** : Lead Wizard 1-1 à 100.0%
 - **Treasure Bag (Jungle Dragon, Yharon)** : Dragon Flame Barrage 1-1 à 33.3% ; Omega Healing Potion 5-15 à 100.0% ; Yharon Trophy 1-1 à 10.0% ; Chicken Nugget 5000-5000 à 100.0%
+- **Treasure Bag (King Slime)** : The King's Gambit 1-1 à 66.7%
 - **Treasure Bag (Leviathan and Anahita)** : Hotline Fishing Hook 1-1 à 10.0% (page Treasure Bag) ; Super Absorbant Sponge 1-1 à 10.0% (page Treasure Bag) ; Bottomless Water Bucket 1-1 à 10.0% (page Treasure Bag) ; Crate Potion 5-8 à 20.0% (page Treasure Bag) ; Fishing Potion 5-8 à 20.0% (page Treasure Bag) ; Sonar Potion 5-8 à 20.0% (page Treasure Bag)
 - **Treasure Bag (Plantera)** : Essence of Babil 5-9 à 100.0%
 - **Treasure Bag (Providence, the Profaned Goddess)** : Supreme Healing Potion 5-15 à 100.0% ; Providence Trophy 1-1 à 10.0% ; Holy Purge 1-1 à 33.3% ; Profaned Whiplash 1-1 à 33.3% ; Profaned Nucleus 1-1 à 33.3% ; Purgatory Blaster 1-1 à 33.3%
@@ -405,7 +407,6 @@ Crimson Slime Spawn (2), Plague Charger (2), Zombie (14), Demon Eye (8), Necroma
 - The Derellect (Lore) — 1
 - The Forbidden Lantern Trophy — 1
 - The Inflator's Controller — 1
-- The King's Gambit — 1
 - The Tempest's Box — 1
 - The Wall of Bronze (Lore) — 1
 - The Wulfrum Excavator (Lore) — 1

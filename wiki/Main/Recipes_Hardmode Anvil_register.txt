@@ -2222,6 +2222,17 @@
 }}<!--
 -->{{recipes/register
 | station = Mythril Anvil
+| result = Particle Accelerator | amount = 1
+| Essence of Chaos | 1
+| Essence of Eleum | 1
+| Essence of Sunlight | 1
+| Hallowed Bar | 5
+| Soul of Fright | 1
+| Soul of Might | 1
+| Soul of Sight | 1
+}}<!--
+-->{{recipes/register
+| station = Mythril Anvil
 | result = Blade of Enmity | amount = 1
 | Life Alloy | 5
 | Core of Calamity | 3

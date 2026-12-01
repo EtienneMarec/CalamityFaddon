@@ -2,11 +2,11 @@
 
 _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.json`._
 
-- 1869 objets dont les recettes ont changé : 1058 recettes modifiées, 927 créées
+- 1872 objets dont les recettes ont changé : 1060 recettes modifiées, 928 créées
 - 29 recettes du jeu absentes du wiki conservées (ex. recettes inverses mur → bloc) ; désactivées en Full Fandom
 - 357 recettes du wiki déjà identiques au jeu
 - 70 transmutations Shimmer ajoutées
-- 23 noms introuvables (contenu à créer ou nom à corriger), qui bloquent 25 recettes
+- 21 noms introuvables (contenu à créer ou nom à corriger), qui bloquent 23 recettes
 
 ## Recettes changées
 
@@ -528,6 +528,7 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Draconic Destruction | 5 Shadowspec Bar, 10 Solar Fragment, 3 Essence of Sunlight, 3 Essence of Eleum @ DraedonsForge → 1 | 5 Shadowspec Bar, 3 Core of Sunlight, 3 Core of Eleum, 10 Solar Fragment @ DraedonsForge → 1 |
 | Draconic Elixir | (nouvelle) | 1 Bottled Water, 1 Yharon Soul Fragment, 1 Moonglow, 1 Deathweed, 1 Blinkroot, 2 Flah @ AlchemyTable → 1 |
 | Draconic Elixir | (nouvelle) | 1 Bottled Water, 5 Unholy Core, 1 Yharon Soul Fragment @ AlchemyTable → 1 |
+| Draedon's Forge | 1 Cosmic Anvil, 1 Any Hardmode Forge, 1 Tinkerer's Workshop, 1 Ancient Manipulator, 15 Auric Bar, 12 Exo Prism, 15 Ascendant Spirit Essence @ main → 1 | 1 Cosmic Anvil, 1 Any Hardmode Forge, 65536 Delicious Meat, 1 Particle Accelerator, 15 Auric Bar, 12 Exo Prism, 25 Ascendant Spirit Essence @ main → 1 |
 | Dragon Pow | 1 Mourningstar, 1 Dao of Pow, 1 Flower Pow, 1 Flairon, 1 Ball O' Fugu, 1 Tumbleweed, 5 Auric Bar, 4 Yharon Soul Fragment @ CosmicAnvil → 1 | 1 Mourningstar, 1 Dao of Pow, 1 Flower Pow, 1 Flairon, 1 Ball O' Fugu, 1 Tumbleweed, 1 Urchin Flail, 5 Auric Bar, 4 Yharon Soul Fragment @ CosmicAnvil → 1 |
 | Dragon Soul Dye | 3 Bottled Water, 1 Yharon Soul Fragment @ DyeVat → 3 | 2 Bottled Water, 1 Yharon Soul Fragment @ DyeVat → 2 |
 | Dragonblood Disgorger | 25 Bloodstone, 10 Blood Orb @ MythrilAnvil → 1 | 12 Bloodstone Bar, 5 Unholy Blood Cells @ LunarCraftingStation → 1 |
@@ -1168,6 +1169,7 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Palladium Dartshooter | (nouvelle) | 10 Palladium Bar, 100 Poison Dart @ AquaticHypercomputerStatic → 1 |
 | Palladium Javelin | 10 Palladium Bar @ Anvils → 1 | 1 Palladium Bar @ Anvils → 20 |
 | Palladium Light Circuit | (nouvelle) | 50 Palladium Bar, 20 Essence of Sunlight, 50 Soul of Light @ AquaticHypercomputerStatic → 1 |
+| Particle Accelerator | (nouvelle) | 1 Essence of Chaos, 1 Essence of Eleum, 1 Essence of Sunlight, 5 Hallowed Bar, 1 Soul of Fright, 1 Soul of Might, 1 Soul of Sight @ MythrilAnvil → 1 |
 | Pastranion | (nouvelle) | 1 Contaminated Dish, 1 Spaghetti, 10 Exo Prism, 5 Soul of Plight @ DraedonsForge → 1 |
 | Pearl God | 1 Arietes 41, 5 Life Alloy, 2 Ruinous Soul, 1 White Pearl @ MythrilAnvil → 1 | 1 Cursed Capper, 5 Spectre Bar, 5 Shroomite Bar @ MythrilAnvil → 1 |
 | Penumbra | 8 Cosmilite Bar, 20 Nightmare Fuel, 6 Ruinous Soul @ CosmicAnvil → 1 | 6 Ruinous Soul, 8 Twisted Netherite Bar, 20 Nightmare Fuel, 5 Crystal of the Wicked @ CosmicAnvil → 1 |
@@ -1768,6 +1770,7 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | The Enforcer | (nouvelle) | 12 Cosmilite Bar @ CosmicAnvil → 1 |
 | The Eye of Cthulhu | 1 Eye of Cthulhu Trophy @ Bookcases → 1 | 1 Eye of Cthulhu Trophy, 10 Conquest Fragment @ Bookcases → 1 |
 | The First Fracturer | (nouvelle) | 1 Night's Edge / Bloody Edge, 22 Soul of Light, 2 Light Shard @ MythrilAnvil → 1 |
+| The God's Gambit | 14 Purified Gel, 14 Blighted Gel @ Solidifier → 1 | 1 The King's Gambit, 15 Aerialite Bar, 5 Alloy Bar @ StaticRefiner → 1 |
 | The Godfather | (nouvelle) | 1 Slimelgamation, 1 The Sponge, 1 Abyssal Diving Suit, 1 Nebulous Core, 1 Hide of Astrum Deus, 1 Deep Diver, 1 The Transformer, 1 Luxor's Gift, 1 Miracle Matter @ DraedonsForge → 1 |
 | The Hive Mind | 1 Hive Mind Trophy @ Bookcases → 1 | 1 Hive Mind Trophy, 10 Conquest Fragment @ Bookcases → 1 |
 | The Last Mourning | 1 The Horseman's Blade, 30 Soul of Night, 5 Reaper Tooth, 3 Ruinous Soul @ MythrilAnvil → 1 | 1 Baleful Harvester, 30 Soul of Night, 5 Reaper Tooth, 3 Ruinous Soul @ LunarCraftingStation → 1 |
@@ -2018,12 +2021,10 @@ Acid Dye, Adamantite Forge, Aglet, Ammo Reservation Potion (ancienne gardée), A
 - objet : Li'l Mine — 1
 - objet : Musket Undertaker — 1
 - objet : Ogsculian Burrower Banner — 1
-- objet : Particle Accelerator — 1
 - objet : Q.C.S.T.T. — 1
 - objet : Sanctified Spark — 1
 - objet : Sharanga — 1
 - objet : Spirit of the Nightmare — 1
 - objet : The Inflator's Controller — 1
-- objet : The King's Gambit — 1
 - objet : Visceral Biomass — 1
 - objet : XO-Tell — 1

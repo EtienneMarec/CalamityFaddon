@@ -52049,6 +52049,58 @@
    "page": "Recipes_Hardmode Anvil_register.txt"
   },
   {
+   "result": "Particle Accelerator",
+   "amount": 1,
+   "stations": [
+    "Mythril Anvil"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Essence of Chaos"
+     ],
+     "stack": 1
+    },
+    {
+     "items": [
+      "Essence of Eleum"
+     ],
+     "stack": 1
+    },
+    {
+     "items": [
+      "Essence of Sunlight"
+     ],
+     "stack": 1
+    },
+    {
+     "items": [
+      "Hallowed Bar"
+     ],
+     "stack": 5
+    },
+    {
+     "items": [
+      "Soul of Fright"
+     ],
+     "stack": 1
+    },
+    {
+     "items": [
+      "Soul of Might"
+     ],
+     "stack": 1
+    },
+    {
+     "items": [
+      "Soul of Sight"
+     ],
+     "stack": 1
+    }
+   ],
+   "page": "Recipes_Hardmode Anvil_register.txt"
+  },
+  {
    "result": "Blade of Enmity",
    "amount": 1,
    "stations": [

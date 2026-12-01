@@ -49,7 +49,7 @@ _Généré par l'auto-test._ Contenu pas encore créé, ou nom différent.
 - XC-39 "Oizys"
 - Youkai Miko
 
-## Objets (25)
+## Objets (24)
 
 - AAMG "Disperse"
 - Aegis Core
@@ -73,6 +73,5 @@ _Généré par l'auto-test._ Contenu pas encore créé, ou nom différent.
 - Rampart of Deicide
 - Rusty Flamethrower
 - The Inflator's Controller
-- The King's Gambit
 - The Verboten One
 - UserGrahkon/Sandbox

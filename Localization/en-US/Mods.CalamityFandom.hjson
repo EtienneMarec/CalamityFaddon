@@ -6173,6 +6173,20 @@ Items: {
 		DisplayName: Decayed Flahium
 		Tooltip: Reacts faintly when exposed to Shimmer.
 	}
+
+	ParticleAccelerator: {
+		DisplayName: Particle Accelerator
+		Tooltip: Used for advanced crafting
+	}
+
+	TheKingsGambit: {
+		DisplayName: The King's Gambit
+		Tooltip:
+			'''
+			Fires a stream of slime when enemies are near
+			A somewhat agile yoyo
+			'''
+	}
 }
 
 Projectiles: {
@@ -7246,6 +7260,14 @@ Projectiles: {
 
 	AlicornCharge: {
 		DisplayName: Alicorn
+	}
+
+	TheKingsGambitYoyo: {
+		DisplayName: The King's Gambit
+	}
+
+	TheKingsGambitSlime: {
+		DisplayName: Slime
 	}
 }
 

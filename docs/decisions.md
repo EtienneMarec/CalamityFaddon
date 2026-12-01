@@ -3556,6 +3556,18 @@ valeurs du wiki ; les deux modes.
     gardent l'âge de la plus vieille ; l'infobulle indique les minutes restantes. Dans les deux modes en attendant la
     décision de l'utilisateur.
 
+### Particle Accelerator, The King's Gambit (01/12, lot 18)
+
+- **Particle Accelerator** (page historique) : station 3 × 2 animée (6 images du wiki), compte comme enclume et forge de
+  Hardmode. [choix] Recette du registre historique (seule existante) recopiée dans `Recipes_Hardmode Anvil_register` de
+  notre wiki ; les recettes historiques faites sur cette station ne sont pas reprises. Elle débloque la recette du wiki du
+  **Draedon's Forge** (dont 65 536 Delicious Meat), appliquée dans tous les modes (règle par défaut : au plus près du
+  Fandom ; décision proposée dans TESTS.md).
+- **The King's Gambit** (page d'addon) : yoyo, 16 dégâts, 21 d'utilisation, durée infinie, King Slime 50 % / 66,66 %
+  (butin de la page de l'objet). [choix] Portée 15 blocs, vitesse 13 ; une boule de slime toutes les 20 images si un
+  ennemi est à moins de 15 blocs (moitié des dégâts, Slimed 10 s ; le yoyo : Slimed 2 s) ; le projectile reprend l'image
+  de l'objet. Les deux modes.
+
 ### Blocs fabriqués (20/11, `tools/gen_items.py`)
 
 - **[technique]** Les blocs qu'une recette du wiki fabrique et dont le wiki montre le bloc posé sont générés comme les
