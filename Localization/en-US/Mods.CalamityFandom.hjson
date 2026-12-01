@@ -6047,6 +6047,43 @@ Items: {
 			Charges all Draedon's Arsenal weapons in your inventory.
 			'''
 	}
+
+	Aeries: {
+		DisplayName: Aeries
+		Tooltip: Converts musket balls into shockblast rounds that steal enemy life
+	}
+	Skullmasher: {
+		DisplayName: Skullmasher
+		Tooltip:
+			'''
+			Makes their brain hurt
+			Fires a spread of 4 high velocity bullets that split into additional bullets upon hitting an enemy
+			'''
+	}
+	AncientCrusher: {
+		DisplayName: Ancient Crusher
+		Tooltip: Summons fossil spikes on enemy hits
+	}
+	Crimsaber: {
+		DisplayName: Crimsaber
+		Tooltip: A sword fused with the blood of the gods
+	}
+	HeartRapier: {
+		DisplayName: Heart Rapier
+		Tooltip: Heals the player on enemy hits
+	}
+	DemonicPitchfork: {
+		DisplayName: Demonic Pitchfork
+		Tooltip: Fires a demonic pitchfork
+	}
+	Shroomerang: {
+		DisplayName: Shroomerang
+		Tooltip:
+			'''
+			Fires a slow, long-ranged boomerang
+			Stealth strikes grant the Mushy buff to the user on enemy hits and summon homing spores
+			'''
+	}
 }
 
 Projectiles: {
@@ -7088,6 +7125,19 @@ Projectiles: {
 
 	ButcherSanguineExplosion: {
 		DisplayName: Sanguine Explosion
+	}
+
+	FossilSpike: {
+		DisplayName: Spike
+	}
+	HeartRapierProjectile: {
+		DisplayName: Rapier
+	}
+	DemonicPitchforkProj: {
+		DisplayName: Pitchfork
+	}
+	LegacyShroomerangProj: {
+		DisplayName: Shroomerang
 	}
 }
 

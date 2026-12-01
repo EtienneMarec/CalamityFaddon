@@ -36,6 +36,8 @@ gauche : l'appliquer à soi et à l'ennemi le plus proche).
 le portage réutilise un projectile ou une classe de base de Calamity qui a changé depuis la version d'où il vient.
 Vérifier que l'effet décrit dans `docs/TESTS_VALIDES.md` (section « Référence ») est bien celui qu'on voit. Déjà validés en jeu, donc retirés : Aquatic Discharge, Cosmic Shiv, Diseased Pike, Energy Staff, Galileo Gladius, Lazhar, Sandslasher, Seabound Staff, Shock Grenade, Solar Flare, Soul Edge, Spore Knife, Starfall.
 
+- [ ] **Aeries** : `ShockblastRound` ; **Skullmasher** : `AMRShot` ; **Shroomerang** : `ShroomerangSpore` ; **Heart Rapier** :
+      `BaseSpearProjectile` (lot du 01/12)
 - [ ] **Ancient Shiv** : `BaseShortswordProjectile`
 - [ ] **Bloody Rupture** : `BaseShortswordProjectile`
 - [ ] **Bouncing Betty** : `TotalityFire`
@@ -836,6 +838,15 @@ Lot du 01/12 (12) : Armageddon, Iron Heart, Daylight, Moonlight, Defiled Feather
 - [ ] Iron Heart (Expert) : plus de régénération, potions de soin refusées, chaque coup fait au moins 40 + 10 % de la vie max
 - [ ] Daylight la nuit → jour ; Moonlight le jour → nuit (pas pendant un boss)
 - [ ] Defiled Feather en favori : les ailes ne marchent plus ; Charger Test Item : recharge les armes de Draedon
+
+## 43. Lot du 01/12 (13) : armes retirées portées
+
+Lot du 01/12 (13) : Aeries, Skullmasher, Ancient Crusher, Crimsaber, Heart Rapier, Demonic Pitchfork, Shroomerang
+
+- [ ] Aeries : avec des Musket Balls, balles bleues qui volent de la vie ; Skullmasher : 4 balles qui en appellent d'autres
+      (Marked) ; Ancient Crusher : pointes fossiles sous l'ennemi touché ; Crimsaber : Ichor et jets d'ichor du ciel vers le
+      curseur ; Heart Rapier : lance qui soigne de 5 PV par coup ; Demonic Pitchfork : fourche qui traverse 2 ennemis ;
+      Shroomerang : boomerang lent ; furtif : spores et Mushy
 
 ## Décisions en attente (pas des tests)
 

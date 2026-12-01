@@ -895,6 +895,10 @@ namespace CalamityFandom.Common.Debug
                     && Content.NPCs.Snowman.BlackjackUI.PlayerWins(18, 23, false) && !Content.NPCs.Snowman.BlackjackUI.PlayerWins(21, 18, true),
                     "Black Jack : règles de la page (22, sauts, égalités au Snowman)");
             }
+            // Portages (01/12, lot 13)
+            foreach (string w in new[] { "Aeries", "Skullmasher", "Ancient Crusher", "Crimsaber", "Heart Rapier", "Demonic Pitchfork", "Shroomerang" })
+                Expect(WikiRecipes.ResolveItem(w) > 0, $"{w} trouvable par son nom");
+            Expect(WikiLoot.Added.Any(a => a.what.Contains("Shroomerang")), "Crabulon lâche le Shroomerang");
             // Outils (01/12, lot 12)
             foreach (string w in new[] { "Armageddon", "Iron Heart", "Daylight", "Moonlight", "Defiled Feather", "Charger Test Item" })
                 Expect(WikiRecipes.ResolveItem(w) > 0, $"{w} trouvable par son nom");

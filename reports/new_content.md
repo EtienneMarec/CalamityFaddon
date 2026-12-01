@@ -12,13 +12,13 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Acid Bow
 - [x] Acidic Rain Barrel
 - [x] Aergian Technistaff — addon: Hypnos in Calamity
-- [ ] Aeries
+- [x] Aeries
 - [x] Aero Bolt — addon: Calamity: Community Remix
 - [x] Aflaming Crystalliser
 - [x] Aftershock
 - [x] Alpha Ray
 - [x] Alpha Virus
-- [ ] Ancient Crusher
+- [x] Ancient Crusher
 - [x] Ancient Shiv
 - [x] Angel's Thesis — addon: Calamity: Community Remix
 - [x] Animus
@@ -94,7 +94,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Corrupt Hypno Flute — addon: Calamity: Community Remix
 - [x] Corrupted Crusher Blade
 - [x] Creature Capsule
-- [ ] Crimsaber
+- [x] Crimsaber
 - [x] Crimslime Staff
 - [x] Crimson Crusher Blade
 - [x] Crius Prime — addon: Deimos, the Starborn Princess
@@ -116,7 +116,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Deeepscale Bomb
 - [x] Deicide — addon: Calamity: Community Remix
 - [x] Demon Core — addon: Calamity: Community Remix
-- [ ] Demonic Pitchfork
+- [x] Demonic Pitchfork
 - [x] Dethermination — addon: Calamity: Tales of the Aquatic
 - [x] Devastation
 - [x] Devious Aestheticus — addon: Fargo's Soul Mod
@@ -203,7 +203,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Halberd of the Holidays — addon: Apotheosis and Friends
 - [x] Hand Hook
 - [x] Hand of God
-- [ ] Heart Rapier
+- [x] Heart Rapier
 - [x] Heavenwing Staff
 - [x] Helios Partisan — addon: Calamity: Tales of the Aquatic
 - [x] Hell Burst
@@ -344,12 +344,12 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Shadow's Descent
 - [x] Shadowdrop Staff
 - [x] Shattered Pistol — addon: Calamity: Tales of the Aquatic
-- [ ] Shroomerang — pas de sprite
+- [x] Shroomerang — pas de sprite
 - [x] Sign of the Operator
 - [x] Sillyshark
 - [x] Sister's Toy Rifle — addon: Calamity: Community Remix
 - [x] Skull Fracture — addon: Calamity: Community Remix
-- [ ] Skullmasher
+- [x] Skullmasher
 - [x] Sky Clearer — addon: Calamity: Tales of the Aquatic
 - [x] Sky Stabber
 - [x] Slime Gun EX

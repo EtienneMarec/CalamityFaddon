@@ -3476,6 +3476,20 @@ Armageddon, Iron Heart, Daylight, Moonlight, Defiled Feather, Charger Test Item 
 - Pas faits : Tormented Mind of Malice (Calamity 2.2.2 n'a pas de Malice Mode), Skyline Attractor (canne à pêche à 8
   bouchons), Spawn blockers (page de groupe), Onyx Overlord's Gunsaw.
 
+### Lot du 01/12 (13) : armes retirées portées (`Content/Legacy/Items/LegacyBatch1201.cs`)
+
+Aeries, Skullmasher, Ancient Crusher, Demonic Pitchfork (code de 2022-01), Crimsaber (2019-04), Heart Rapier (2020-05),
+Shroomerang (2022-06), extraits par `tools/legacy_extract.py` ; valeurs du wiki ; recettes du wiki (pas d'AddRecipes) ; les
+deux modes.
+
+- Projectiles de Calamity réutilisés : ShockblastRound (Aeries), AMRShot (Skullmasher), ShroomerangSpore et le buff Mushy
+  (Shroomerang). **[choix]** Skullmasher : Marked 10 s (infobox) ajouté aux AMRShots qu'il tire ; la Malice Mode (source de
+  la page) n'existe pas dans Calamity 2.2.2. Crimsaber : les jets d'ichor (Golden Shower du jeu) traversent 5 ennemis et
+  infligent Ichor 10 s (la page) ; le vieux code n'en avait que la base. Heart Rapier : IA de lance de Calamity sans
+  aiStyle vanilla (même correctif que la Marnite Spear).
+- Shroomerang : lâché par Crabulon (WikiLoot) ; projectile renommé LegacyShroomerangProj (pas de conflit de nom).
+- Conclave Crossfire : pas porté (n'est pas dans les candidats de `legacy_extract.py`).
+
 ### Blocs fabriqués (20/11, `tools/gen_items.py`)
 
 - **[technique]** Les blocs qu'une recette du wiki fabrique et dont le wiki montre le bloc posé sont générés comme les
