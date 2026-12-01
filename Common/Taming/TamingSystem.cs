@@ -185,6 +185,10 @@ namespace CalamityFandom.Common.Taming
             // « Lure Cumulomenace into a heap of cloud blocks ten times when it is charging towards a player » (Cumulomenace.PostAI)
             Add(Content.NPCs.Cumulomenace.Cumulomenace.TamingKey, 10, 1, ModContent.NPCType<Content.NPCs.Cumulomenace.Cumulomenace>(),
                 ModContent.NPCType<Content.NPCs.Cumulomenace.Raincloud>(), ModContent.NPCType<Content.NPCs.Cumulomenace.RaincloudAlt>());
+            // [choix, à valider] Pandora (absente de la page Taming) : briser l'hypnose en musique : jouer 30 notes d'un
+            // instrument (Harp, Bell, Ivy Guitar, Drum Set, Magical Harp) à moins de 40 blocs d'elle
+            Add(Content.NPCs.Pandora.Pandora.TamingKey, 30, 1, ModContent.NPCType<Content.NPCs.Pandora.Pandora>(),
+                ModContent.NPCType<Content.NPCs.Pandora.BabySkeletronHead>());
             // [choix, à valider] The Forbidden Lantern (absent de la page Taming) : « le faux dieu cherche un autre fidèle » :
             // tenir une torche à moins de 40 blocs de lui pendant 60 s
             Add(Content.NPCs.ForbiddenLantern.TheForbiddenLantern.TamingKey, 60 * 60, 1, ModContent.NPCType<Content.NPCs.ForbiddenLantern.TheForbiddenLantern>(),

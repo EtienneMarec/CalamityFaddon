@@ -2,12 +2,12 @@
 
 _Généré par l'auto-test à partir de `WikiData/loot.json`._
 
-- 680 drops ajoutés sur 256 PNJ
+- 684 drops ajoutés sur 257 PNJ
 - 145 ajouts dans 31 sacs
 - 569 drops du wiki déjà présents dans le jeu (inchangés)
 - 146 drops avec leur condition (boss vaincu, biome, premier kill), dont 65 qui remplacent la règle du jeu
 - 37 drops à condition écrite en note que le jeu ne sait pas vérifier, non appliqués (voir `reports/loot.md`)
-- 76 PNJ du wiki absents du jeu, 81 objets introuvables
+- 75 PNJ du wiki absents du jeu, 84 objets introuvables
 
 ## Ajouts
 
@@ -190,6 +190,7 @@ _Généré par l'auto-test à partir de `WikiData/loot.json`._
 - **Overloaded Soldier** : Phantoplasm 1-1 à 100.0% [Godseeker Mode]
 - **Oxygen** : Essence of Babil 4-8 à 100.0% (mode normal) ; Essence of Babil 5-9 à 100.0% (Expert, direct) ; Soul of Oxygen 1-1 à 100.0% (mode normal) ; Soul of Oxygen 1-1 à 100.0% (Expert, direct) ; Cryogen 1-1 à 100.0% [Always on first kill] (mode normal) ; Cryogen 1-1 à 100.0% [Always on first kill] (Expert, direct)
 - **Paladin** : Essence of Rend 2-3 à 100.0%
+- **Pandora, the Hypnotized Witch** : Shattered Start Block 5-6 à 100.0% (mode normal) ; Shattered Start Block 8-10 à 100.0% (Expert, direct) ; un parmi : Severed Eye.exe, Fina's Gun, Corrupt Hypno Flute, Pandora's Chest, Mambel-Jambo (mode normal) ; un parmi : Severed Eye.exe, Fina's Gun, Corrupt Hypno Flute, Pandora's Chest, Mambel-Jambo (Expert, direct)
 - **Party Girl** : Disgusting Meat 30-30 à 100.0%
 - **Pathogen** : Blood Sample 4-8 à 100.0% (mode normal) ; Blood Sample 5-9 à 100.0% (Expert, direct) ; Soul of Pathogen 1-1 à 100.0% (mode normal) ; Soul of Pathogen 1-1 à 100.0% (Expert, direct) ; Cryogen 1-1 à 100.0% [Always on first kill] (mode normal) ; Cryogen 1-1 à 100.0% [Always on first kill] (Expert, direct)
 - **Perforator Cyst** : Crimtane Ore 10-26 à 100.0%
@@ -373,6 +374,9 @@ Crimson Slime Spawn (2), Plague Charger (2), Zombie (14), Demon Eye (8), Necroma
 - Onyx Shiv — 1
 - Oxygen Mask — 1
 - Oxygen Trophy — 1
+- Pandora Mask — 1
+- Pandora Trophy — 1
+- Pandora, the Hypnotized Witch (Lore) — 1
 - Pathogen Mask — 1
 - Pathogen Trophy — 1
 - Phytogen (Lore) — 1

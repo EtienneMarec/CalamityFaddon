@@ -295,7 +295,13 @@ namespace CalamityFandom.Content.NPCs.WallofBronze
         public override void OnKill()
         {
             if (!TamingSystem.TamingNow)
+            {
                 WallofBronzeSystem.Downed = true;
+                // Aftermath : le Frozen Hell (600 × 600 autour du point de mort) et un carré de briques de glace de 8 × 8
+                // (pas avec le Spikecrag Staff, qui ne passe pas par ici : NPC.active = false, sans OnKill)
+                Biomes.FrozenHellSystem.Generate(NPC.Center);
+                Biomes.FrozenHellSystem.IceBox(NPC.Center);
+            }
             if (Main.netMode == NetmodeID.Server)
                 NetMessage.SendData(MessageID.WorldData);
         }

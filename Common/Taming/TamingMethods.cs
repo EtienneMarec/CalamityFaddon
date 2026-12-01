@@ -174,6 +174,12 @@ namespace CalamityFandom.Common.Taming
                     if (p != null && p.wet && !p.lavaWet && !p.honeyWet && p.Calamity().ZoneSunkenSea && p.Distance(npc.Center) < 30 * 16f)
                         f.Progress++;
                     break;
+                // [choix, à valider] Pandora : une note d'instrument (début d'utilisation) à moins de 40 blocs
+                case Content.NPCs.Pandora.Pandora.TamingKey:
+                    if (p != null && p.itemAnimation > 0 && p.itemAnimation == p.itemAnimationMax && p.Distance(npc.Center) < 40 * 16f
+                        && p.HeldItem.type is ItemID.Harp or ItemID.Bell or ItemID.IvyGuitar or ItemID.DrumSet or ItemID.MagicalHarp)
+                        f.Progress++;
+                    break;
                 // [choix, à valider] The Forbidden Lantern : le joueur tient une torche à moins de 40 blocs
                 case Content.NPCs.ForbiddenLantern.TheForbiddenLantern.TamingKey:
                     if (p != null && ItemID.Sets.Torches[p.HeldItem.type] && p.Distance(npc.Center) < 40 * 16f)

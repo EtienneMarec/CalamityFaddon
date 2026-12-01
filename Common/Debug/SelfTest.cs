@@ -371,7 +371,7 @@ namespace CalamityFandom.Common.Debug
                 && Common.Taming.TamingSystem.Get("Crabulon").Calm == (plus ? 3600 : 0) && Common.Taming.TamingSystem.TaxGap == (plus ? 60 : 0)
                 && Common.Taming.TamingBees.Goal == (plus ? 40 : 100) && Common.Taming.TamingBees.HiveOnly == plus,
                 "Taming : difficulté de Calamity++ (Destroyer 8, Skeletron 3 mini-jeux, calme de Crabulon, taxes espacées)");
-            Expect(tames.Count == 60 && tames.All(t => t.Types.All(type => type > 0)), $"Taming : {tames.Count} boss apprivoisables");
+            Expect(tames.Count == 61 && tames.All(t => t.Types.All(type => type > 0)), $"Taming : {tames.Count} boss apprivoisables");
             Expect(new[] { ItemID.SlimeGun, ItemID.GelBalloon, ItemID.GreenSolution }.All(i => Common.Taming.TamingMethods.Shoot(i) > 0),
                 "Taming : projectiles du Slime Gun, du Sparkle Slime Balloon et de la Green Solution : "
                 + string.Join(", ", new[] { ItemID.SlimeGun, ItemID.GelBalloon, ItemID.GreenSolution }.Select(i => Common.Taming.TamingMethods.Shoot(i))));
@@ -877,6 +877,12 @@ namespace CalamityFandom.Common.Debug
                 ? staminaBalance.LossDivisor == 1.5f && staminaBalance.FlightLoss == 20f && staminaBalance.RestPerSecond > 0f && staminaBalance.Draught
                 : staminaBalance.LossDivisor == 1f && staminaBalance.FlightLoss == 90f && staminaBalance.RestPerSecond == 0f && !staminaBalance.Draught,
                 $"Stamina : valeurs du mode ({staminaBalance.LossDivisor}, {staminaBalance.FlightLoss})");
+            // Frozen Hell (01/12) : biome, blocs gelés (Frozen Hellstone à la pioche 280), ennemis du biome
+            Expect(Content.Biomes.FrozenHellSystem.AshType > 0 && Content.Biomes.FrozenHellSystem.HellstoneType > 0, "Frozen Hell : Frozen Ash et Frozen Hellstone se posent");
+            Expect(TileLoader.GetTile(Content.Biomes.FrozenHellSystem.HellstoneType)?.MinPick == 280, "Frozen Hellstone : pioche 280");
+            // Pandora (01/12) : butin de l'infobox (Corrupt Hypno Flute, Mambel-Jambo, ses armes)
+            foreach (string drop in new[] { "Corrupt Hypno Flute", "Mambel-Jambo", "Severed Eye.exe", "Fina's Gun", "Pandora's Chest" })
+                Expect(WikiLoot.Added.Any(a => a.what.Contains(drop)), $"Pandora lâche {drop}");
             // The Forbidden Lantern (30/11) : butin de l'infobox, Lantern Shard fabricable, Shatterite Ore à la pioche 200
             Expect(WikiLoot.Added.Any(a => a.what.StartsWith("Shattered Pistol")), "The Forbidden Lantern lâche le Shattered Pistol");
             Expect(Main.recipe.Take(Recipe.numRecipes).Any(r => r.createItem.type == ModContent.ItemType<Content.NPCs.ForbiddenLantern.LanternShard>()), "recette du Lantern Shard");

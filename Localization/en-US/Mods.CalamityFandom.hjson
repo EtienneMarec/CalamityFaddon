@@ -5812,6 +5812,26 @@ Items: {
 			'Catch the feather before it falls'
 			'''
 	}
+
+	SeveredEye: {
+		DisplayName: Severed Eye.exe
+		Tooltip: Its chain is actually an optic nerve, meaning it can feel you swinging it around. ouch.
+	}
+	FinasGun: {
+		DisplayName: Fina's Gun
+		Tooltip:
+			'''
+			She must have stolen it from a certain someone else...
+			25% chance to not consume ammo
+			'''
+	}
+	PandorasChest: {
+		DisplayName: Pandora's Chest
+		Tooltip:
+			'''
+			'Its content is already spilling out...'
+			'''
+	}
 }
 
 Projectiles: {
@@ -6642,6 +6662,43 @@ Projectiles: {
 	MiracleBlightedEye.DisplayName: Miracle Blighted Eye
 	VitreoBolt.DisplayName: Exo Bolt
 	VitreoBeam.DisplayName: Exo Beam
+
+	SeveredEyeFlail: {
+		DisplayName: Severed Eye.exe
+	}
+	SeveredEyeDetached: {
+		DisplayName: Severed Eye
+	}
+	SeveredBlood: {
+		DisplayName: Blood Stream
+	}
+	OpenedPandorasChest: {
+		DisplayName: Opened Pandora's Chest
+	}
+	CursedApparition: {
+		DisplayName: Cursed Apparition
+	}
+	PandoraShadowBall: {
+		DisplayName: Shadow Ball
+	}
+	PandoraFireball: {
+		DisplayName: Fireball
+	}
+	PandoraWallLaser: {
+		DisplayName: Laser Wall
+	}
+	PandoraFocusedLaser: {
+		DisplayName: Focused Laser
+	}
+	PandoraStar: {
+		DisplayName: Falling Star
+	}
+	NebulaBlaze: {
+		DisplayName: Nebula Blaze
+	}
+	PandoraGreekFire: {
+		DisplayName: Greek Fire
+	}
 }
 
 Stamina.Gauge: Stamina: {0}/{1}
@@ -7307,6 +7364,11 @@ Buffs: {
 		DisplayName: Stamina Sickness
 		Description: Cannot drink another Stamina Draught
 	}
+
+	OpenedPandorasChestBuff: {
+		DisplayName: Opened Pandora's Chest
+		Description: Its cover has been blown; any cursed objects can come out now!
+	}
 }
 
 Modes: {
@@ -7643,6 +7705,15 @@ NPCs: {
 	}
 
 	SunkenLantern.DisplayName: Sunken Lantern
+
+	Pandora: {
+		DisplayName: Pandora, the Hypnotized Witch
+		Bestiary: A magical girl who was brainwashed by an evil clone, along with her friends. Her friends' whereabout is still unknown...
+	}
+	BabySkeletronHead: {
+		DisplayName: Baby Skeletron Head.exe
+		Bestiary: An unstable little dungeon guardian, eternally aflame and bleeding for some reason. Pandora must have shoved a malicious soul into them, hence their instability.
+	}
 }
 
 Proficiency: {
@@ -8301,6 +8372,13 @@ Phytogen.Eaten: The Jungle Dragon, Yharon swooped down and devoured Phytogen!
 Genesis: {
 	Start: And on the Seventh Day... The elements gather for Genesis!
 	Ending: Genesis is over. The elements are at peace: you reached the Elemental Ending.
+}
+
+Biomes: {
+	FrozenHellBiome: {
+		DisplayName: Frozen Hell
+		Bestiary: The biting cold chills you to the bone...
+	}
 }
 
 Keybinds: {

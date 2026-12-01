@@ -28,7 +28,7 @@ TYPES = {"enemy": "fighter", "flying enemy": "flier", "slime": "slime"}
 
 # Zones d'apparition : mots de « environment » -> clés lues par WikiEnemy.cs
 ZONES = [
-    ("brimstone", "crags"), ("sulphur", "sulphur"), ("abyss", "abyss"), ("sunken sea", "sunkensea"), ("astral", "astral"),
+    ("frozen hell", "frozenhell"), ("brimstone", "crags"), ("sulphur", "sulphur"), ("abyss", "abyss"), ("sunken sea", "sunkensea"), ("astral", "astral"),
     ("corruption", "corruption"), ("crimson", "crimson"), ("hallow", "hallow"), ("jungle", "jungle"), ("desert", "desert"),
     ("snow", "snow"), ("tundra", "snow"), ("ice", "snow"), ("ocean", "ocean"), ("underworld", "hell"), ("hell", "hell"),
     ("dungeon", "dungeon"), ("space", "space"), ("sky", "space"), ("cavern", "cavern"), ("underground", "underground"),
@@ -56,6 +56,9 @@ def zones_of(env):
     for word, zone in ZONES:
         if word in env and zone not in found:
             found.append(zone)
+    # « Frozen Hell » n'est pas l'Underworld ordinaire (biome créé par la mort de The Wall of Bronze)
+    if "frozenhell" in found and "hell" in found and "underworld" not in env.replace("frozen hell", ""):
+        found.remove("hell")
     return found
 
 
@@ -159,7 +162,8 @@ def main():
         e = enemies[-1]
         # [choix] Pas d'apparition naturelle pour les ennemis manifestement mal classés : plus de 2000 PV sans « hardmode »,
         # plus de 30 000 PV sans « postml » (ennemis d'événements ou de boss inventés)
-        if (e["life"] > 2000 and not e["hardmode"]) or (e["life"] > 30000 and not e["postml"]):
+        # (sauf le Frozen Hell : il n'existe qu'après The Wall of Bronze, ce qui suffit comme garde)
+        if e["zones"] != ["frozenhell"] and ((e["life"] > 2000 and not e["hardmode"]) or (e["life"] > 30000 and not e["postml"])):
             e["zones"] = []
     json.dump({"_doc": "Généré par tools/gen_enemies.py depuis wiki/, ne pas éditer.", "enemies": enemies},
               open(OUT, "w", encoding="utf-8", newline="\n"), ensure_ascii=False, indent=1)

@@ -3226,6 +3226,52 @@ WikiRecipes. Sources absentes : XP-00 Hypnos (Planetarium), Pandora, the Hypnoti
   les 30. Vitreomance : un mode toutes les 4 s (foncer, traits exo, pétales) ; rayons de 600 px à 200 % toutes les 40 images.
 - Shattered Carp : pêché seulement après The Forbidden Lantern (page), maintenant que le boss existe.
 
+### Lot du 01/12 (1) : Pandora, the Hypnotized Witch (`Content/NPCs/Pandora/`, `Content/Items/Weapons/Lot1201/`)
+
+Page d'addon (Community Remix) ; écrit d'après la page seule ; les deux modes ; valeurs de l'infobox ; butin par WikiLoot
+(Corrupt Hypno Flute et Mambel-Jambo existaient déjà ; masque, trophée, lore, sac : pas faits, comme pour les autres boss).
+
+- Invocation (page) : un Skeletron Mask dans un Ashen Chest renommé « Infernal_Fire.exe », pendant une Blood Moon, en
+  Hardmode ; le masque est consommé. **[choix]** Coffres vérifiés toutes les secondes ; elle apparaît au-dessus du joueur le
+  plus proche du coffre.
+- **[choix]** Déroulé : une salve = 5 tirs (4 en Expert) toutes les 50 images, après une téléportation près du joueur ;
+  après chaque salve, à tour de rôle : murs de lasers, lasers concentrés, pluie d'étoiles (5 s). Murs : 30 lasers espacés
+  de 40 px qui traversent l'écran (vitesse 5, 8 en Expert), un trou de 4 lasers par mur ; une vague toutes les 100 images
+  (70 en Expert). Lasers concentrés : éventail de 30°, vitesse 14 (20 en Expert). Boules qui poursuivent 1,5 s.
+- **[choix]** Nebula Blazes : à partir de 80 % de vie (« after reaching a certain threshold »), 1 (2 en Expert) par salve,
+  tournent autour d'elle ; à 10, elles partent toutes et poursuivent le joueur au bout d'1 s ; dégâts des boules de feu.
+- Phase 2 à 50 / 60 / 70 % (sprite rouge et noir) : étoiles pendant les murs et les lasers, et la 3e attaque devient
+  « sous le joueur » (2/3 éventails qui visent devant lui). Revengeance : Baby Skeletron Head.exe après la 1re salve de
+  phase 2 (1 à la fois, 2 en Death) ; lasers concentrés pendant les murs (**[choix]** un par seconde).
+- Baby Skeletron Head.exe (remplace l'ennemi généré) : **[choix]** feu grégeois toutes les 8 images à moins de 300 px, laser
+  toutes les 1,5 s au-delà de 500 px ; **[technique]** la priorité des projectiles à tête chercheuse n'est pas faite.
+- Projectiles dessinés en poussières et en traits (pas d'images sur le wiki) ; étoiles : image de la Falling Star du jeu.
+- **[choix]** Severed Eye.exe : fléau (IA de fléau du jeu), nerf dessiné ; jet de sang toutes les 20 images vers l'ennemi le
+  plus proche (500 px) ; l'œil détaché dure 4 s. Fina's Gun : balles espacées de 6 px. Pandora's Chest : une apparition
+  toutes les 20 images (25 blocs), dessinées en poussières de couleur ; l'oiseau bleu vole vers le joueur et le soigne.
+- Taming **[choix, à valider]** (absente de la page) : briser l'hypnose en musique : 30 notes d'instrument (Harp, Bell, Ivy
+  Guitar, Drum Set, Magical Harp) à moins de 40 blocs d'elle (15 en Calamity++).
+
+### Lot du 01/12 (2) : Frozen Hell (`Content/Biomes/FrozenHell.cs`)
+
+Page Frozen Hell (et l'Aftermath de The Wall of Bronze) ; les deux modes.
+
+- À chaque mort de The Wall of Bronze (pas avec le Spikecrag Staff ni pendant un Taming) : carré de 600 × 600 blocs centré
+  sur le point de mort ; Ash (et Ash Grass) → Frozen Ash, Hellstone → Frozen Hellstone, lave → fine glace (Thin Ice du
+  jeu) ; blocs et lave de la Brimstone Crag intacts (**[choix]** lave à moins de 4 blocs d'un bloc de crag). **[choix]** La
+  lave ne gèle que dans l'Underworld (le carré déborde dans les cavernes). Carré de briques de glace de 8 × 8 au point de
+  mort (« which contains the Wall of Bronze's drops »), posé seulement dans le vide.
+- Biome : dans l'Underworld avec au moins **[choix]** 300 blocs gelés à l'écran ; compte comme un biome de glace (les
+  ennemis et boss de la neige y viennent) et comme l'Underworld ; musique « Eerie » (la page, sans l'addon de musique).
+  **[choix]** La lave posée dans le biome devient la glace temporaire de l'Ice Rod (vérifié 3 fois par seconde à 40 × 25
+  blocs autour des joueurs). Frozen Hellstone : pioche 280 (« Large Father or higher »).
+- Ennemis générés du biome (Frigidemon, Clockwork Bat, Glacial Slime, Frost Imp) : zone « frozenhell » (`gen_enemies.py`),
+  sans la garde « trop de PV pour leur palier » (le biome n'existe qu'après The Wall of Bronze). Bronze Serpent : pas
+  encore fait. Critters : **[choix]** Arctic Lacewing 0,05, Snow Fly 0,15 (0,5 sous la pluie, « blizzards »), Scaly Foot
+  Snail 0,15.
+- Pas encore faits : blizzards, Frozen Chest, pêche (Atlantic Cod, Frost Minnow, Frozen Crate), boîte à musique, bannières,
+  conversion des blocs posés plus tard, Snowman (marchand ambulant du biome).
+
 ### Blocs fabriqués (20/11, `tools/gen_items.py`)
 
 - **[technique]** Les blocs qu'une recette du wiki fabrique et dont le wiki montre le bloc posé sont générés comme les

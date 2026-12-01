@@ -183,6 +183,7 @@ namespace CalamityFandom.Content.NPCs
                     "abyss" => cal.ZoneAbyss,
                     "sunkensea" => cal.ZoneSunkenSea,
                     "astral" => cal.ZoneAstral,
+                    "frozenhell" => p.InModBiome<Biomes.FrozenHellBiome>(),
                     _ => false,
                 };
             if (!inZone)

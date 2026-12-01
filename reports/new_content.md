@@ -159,7 +159,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Exterminator — addon: Calamity: Tales of the Aquatic
 - [x] Eye of Light
 - [x] Fakenado Staff
-- [ ] Fina's Gun — addon: Calamity: Community Remix
+- [x] Fina's Gun — addon: Calamity: Community Remix
 - [x] First Crescent — addon: Calamity: Tales of the Aquatic
 - [x] Flame Boy Popsicle — addon: Calamity: Community Remix
 - [x] Flaming Ice Bow — addon: Calamity: Community Remix
@@ -283,7 +283,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Outplanetary Dartshooter — addon: Calamity: Tales of the Aquatic
 - [x] Overloaded Combatant Blaster — addon: Calamity: Tales of the Aquatic
 - [ ] P.G.D.R.
-- [ ] Pandora's Chest — addon: Calamity: Community Remix
+- [x] Pandora's Chest — addon: Calamity: Community Remix
 - [x] Pastranion
 - [x] Pearl Gloves
 - [x] Phantom Lance
@@ -338,7 +338,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Seabow
 - [x] Seared Shredder
 - [x] Seashell Boomerang
-- [ ] Severed Eye.exe — addon: Calamity: Community Remix
+- [x] Severed Eye.exe — addon: Calamity: Community Remix
 - [x] Sewer Brewer
 - [x] Shading Manual — addon: Calamity: Tales of the Aquatic
 - [x] Shadow's Descent
@@ -968,7 +968,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [ ] Monstro
 - [ ] Necron — pas de sprite
 - [x] Oxygen
-- [ ] Pandora, the Hypnotized Witch — pas de sprite
+- [x] Pandora, the Hypnotized Witch — pas de sprite
 - [x] Pathogen
 - [x] Phytogen
 - [x] Polyphemalus — addon: Polyphemalus

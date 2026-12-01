@@ -2,7 +2,7 @@
 
 _Généré par l'auto-test._ Contenu pas encore créé, ou nom différent.
 
-## PNJ (50)
+## PNJ (49)
 
 - Aetherial Guardian, Olistene
 - Amazon
@@ -32,7 +32,6 @@ _Généré par l'auto-test._ Contenu pas encore créé, ou nom différent.
 - Mega Flocko
 - Monstro
 - Nihil, the Fathomless Seeker
-- Pandora, the Hypnotized Witch
 - Poobis Prime
 - Profusion, the Viral God
 - Provig
@@ -55,7 +54,7 @@ _Généré par l'auto-test._ Contenu pas encore créé, ou nom différent.
 - XP-00 Hypnos
 - Youkai Miko
 
-## Objets (37)
+## Objets (35)
 
 - AAMG "Disperse"
 - Aegis Core
@@ -80,14 +79,12 @@ _Généré par l'auto-test._ Contenu pas encore créé, ou nom différent.
 - Onyx Overlord's Gunsaw
 - OPFT "Sublimate"
 - P.G.D.R.
-- Pandora's Chest
 - Pine's Penetrator
 - Plagued Minecart
 - Quantum Flahium Militia Device
 - Rampart of Deicide
 - Regeterrence
 - Rusty Flamethrower
-- Severed Eye.exe
 - Star Flare
 - The Inflator's Controller
 - The King's Gambit

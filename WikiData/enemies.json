@@ -174,26 +174,6 @@
    "night": false
   },
   {
-   "name": "BabySkeletronHeadExe",
-   "displayName": "Baby Skeletron Head.exe",
-   "page": "Baby Skeletron Head_exe.txt",
-   "width": 42,
-   "height": 48,
-   "frames": 1,
-   "ai": "flier",
-   "life": 399,
-   "damage": 250,
-   "defense": 999,
-   "knockBackResist": 0.0,
-   "money": 0,
-   "debuff": "Whispering Death",
-   "debuffSeconds": 0,
-   "zones": [],
-   "hardmode": true,
-   "postml": false,
-   "night": false
-  },
-  {
    "name": "BananaClown",
    "displayName": "Banana Clown",
    "page": "Banana Clown.txt",
@@ -457,7 +437,7 @@
    "debuff": "On Fire!",
    "debuffSeconds": 0,
    "zones": [
-    "hell"
+    "frozenhell"
    ],
    "hardmode": false,
    "postml": false,
@@ -992,7 +972,9 @@
    "money": 100,
    "debuff": "Frostburn",
    "debuffSeconds": 8,
-   "zones": [],
+   "zones": [
+    "frozenhell"
+   ],
    "hardmode": false,
    "postml": false,
    "night": false
@@ -1034,7 +1016,9 @@
    "money": 200,
    "debuff": "Frostburn",
    "debuffSeconds": 12,
-   "zones": [],
+   "zones": [
+    "frozenhell"
+   ],
    "hardmode": false,
    "postml": false,
    "night": false
@@ -1054,7 +1038,9 @@
    "money": 37500,
    "debuff": "Frozen",
    "debuffSeconds": 10,
-   "zones": [],
+   "zones": [
+    "frozenhell"
+   ],
    "hardmode": false,
    "postml": false,
    "night": false

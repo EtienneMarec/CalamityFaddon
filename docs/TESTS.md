@@ -706,8 +706,32 @@ Lot du 30/11 (21) : Exactory Dartshooter, Planetarium, Corrupt Hypno Flute, Quad
 - [ ] Vitreomance : 5 yeux (foncer, traits, pétales) ; clic droit 5 s : étoile et rayons
 - [ ] Shattered Carp : plus pêché avant The Forbidden Lantern
 
+## 31. Lot du 01/12 (1) : Pandora, the Hypnotized Witch
+
+Lot du 01/12 : Severed Eye.exe, Fina's Gun, Pandora's Chest, Skeletron Mask, Ashen Chest
+
+- [ ] **Pandora** (Hardmode, Blood Moon : un Skeletron Mask dans un Ashen Chest renommé « Infernal_Fire.exe ») : se
+      téléporte, salves de boules d'ombre et de feu qui poursuivent ; puis murs de lasers (5 vagues), éventails de lasers,
+      pluie d'étoiles ; Nebula Blazes autour d'elle qui partent toutes à 10 ; phase 2 rouge et noire (étoiles en plus, se
+      met sous vous et tire en visant devant) ; Revengeance : Baby Skeletron Head.exe (quasi invincible, feu, lasers)
+- [ ] Butin : Corrupt Hypno Flute, Mambel-Jambo, Severed Eye.exe, Fina's Gun, Pandora's Chest (une des cinq au moins)
+- [ ] Severed Eye.exe : fléau qui crache du sang en tournant ; lancé, l'œil se détache, rebondit et crache 4 s
+- [ ] Fina's Gun : 3 à 5 balles parallèles, très vite, une munition ; Pandora's Chest : coffre au-dessus de vous qui crache
+      des apparitions (debuffs), rarement un oiseau bleu qui soigne
+- [ ] Taming proposé : jouer 30 notes d'un instrument (Harp, Bell, Ivy Guitar, Drum Set, Magical Harp) près d'elle
+
+## 32. Lot du 01/12 (2) : Frozen Hell
+
+- [ ] Tuer **The Wall of Bronze** dans l'Underworld : autour du point de mort (300 blocs de chaque côté), Ash → Frozen Ash,
+      Hellstone → Frozen Hellstone (pioche 280), lave → fine glace ; la Brimstone Crag reste intacte ; un petit carré de
+      briques de glace là où il est mort
+- [ ] Dans le biome : musique « Eerie », compte comme la neige (ennemis de la neige) ; de la lave versée devient de la glace
+      qui fond ; Frigidemon, Clockwork Bat, Glacial Slime, Frost Imp y apparaissent ; critters Arctic Lacewing, Snow Fly,
+      Scaly Foot Snail
+
 ## Décisions en attente (pas des tests)
 
+- [ ] (01/12) **Pandora** : Taming proposé (30 notes d'instrument près d'elle ; 15 en Calamity++).
 - [ ] (30/11) **The Forbidden Lantern** : Taming proposé (tenir une torche à moins de 40 blocs de lui pendant 60 s).
 - [ ] (30/11) **Hydrogen** : Taming proposé (rester dans l'eau du Sunken Sea près de lui).
 - [ ] (30/11) **Phytogen** : Taming proposé (lui laisser manger 10 ennemis de la peste).

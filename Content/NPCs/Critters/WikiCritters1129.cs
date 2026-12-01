@@ -73,6 +73,9 @@ namespace CalamityFandom.Content.NPCs.Critters
         protected override int Clone => NPCID.Butterfly;
         protected override int Life => 5;
         protected override int CatchItem => ModContent.ItemType<Items.Critters.ArcticLacewingItem>();
+
+        // [choix] Rare dans le Frozen Hell (01/12, avec le biome)
+        public override float SpawnChance(NPCSpawnInfo spawnInfo) => spawnInfo.Player.InModBiome<Biomes.FrozenHellBiome>() ? 0.05f : 0f;
     }
 
     /// <summary>Wiki : Snow Fly.txt — luciole du Frozen Hell, en masse pendant les blizzards (appât 90).</summary>
@@ -82,6 +85,9 @@ namespace CalamityFandom.Content.NPCs.Critters
         protected override int Life => 15;
         protected override int Defense => 1;
         protected override int CatchItem => ModContent.ItemType<Items.Critters.SnowFlyItem>();
+
+        // [choix] Frozen Hell, plus nombreuses pendant la pluie (« blizzards »)
+        public override float SpawnChance(NPCSpawnInfo spawnInfo) => spawnInfo.Player.InModBiome<Biomes.FrozenHellBiome>() ? (Main.raining ? 0.5f : 0.15f) : 0f;
     }
 
     /// <summary>Wiki : Scaly Foot Snail.txt — escargot du Frozen Hell, défense 50 (appât 120).</summary>
@@ -91,6 +97,9 @@ namespace CalamityFandom.Content.NPCs.Critters
         protected override int Life => 10;
         protected override int Defense => 50;
         protected override int CatchItem => ModContent.ItemType<Items.Critters.ScalyFootSnailItem>();
+
+        // [choix] Frozen Hell
+        public override float SpawnChance(NPCSpawnInfo spawnInfo) => spawnInfo.Player.InModBiome<Biomes.FrozenHellBiome>() ? 0.15f : 0f;
     }
 
     /// <summary>Wiki : Shimmer Skimmer.txt — gerris de l'Aether (appât 22).</summary>
