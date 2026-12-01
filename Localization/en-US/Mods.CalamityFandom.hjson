@@ -5955,6 +5955,52 @@ Items: {
 		DisplayName: Sloome Totem
 		Tooltip: Turns you into a Sloome figure when worn as vanity
 	}
+
+	DeterminationBreaker: {
+		DisplayName: Determination Breaker
+		Tooltip:
+			'''
+			The bad time
+			Removes immunity frames
+			If you want a crazy challenge, equip this
+			Touching lava kills you instantly
+			'''
+	}
+	BrainoftheLegendary: {
+		DisplayName: Brain of the Legendary
+		Tooltip:
+			'''
+			20% increased damage
+			25% increase damage reduction
+			Rage duration increased by 2 seconds
+			20% increased max health
+			50% increased mining speed
+			+4 max minion slots
+			Minions have a 5% chance to cause Confused
+			40% increased summon damage
+			Creates little blood demons that deal 40 contact damage for every minion slot
+			Adrenaline mode damage increased by 20%
+			'''
+	}
+	VoidArtifact: {
+		DisplayName: Void Artifact
+		Tooltip: 100% increased max health, elementals dont attack you, creates a void man ally
+	}
+	ButchersGlove: {
+		DisplayName: Butcher's Glove
+		Tooltip:
+			'''
+			Striking an enemy with a melee attack makes it bleed
+			Additional attacks make the bleed stronger, up to a certain amount
+			After hitting the bleed threshold, creates a powerful sanguine explosion
+			Sanguine explosions deal the excessive damage from bleed
+			The slower the held weapon is, the stronger bleed and the smaller threshold are
+			Press Machete to throw machete on a chain
+			Machete acts similarly to hooks, but can latch onto enemies
+			Latching onto enemies causes a stronger sanguine explosion that weakens them
+			'The favorite tool of any good pig!'
+			'''
+	}
 }
 
 Projectiles: {
@@ -6980,6 +7026,23 @@ Projectiles: {
 	SloomeBall: {
 		DisplayName: Sloome Ball
 	}
+
+	ButcherMachete: {
+		DisplayName: Machete
+	}
+	LittleBloodDemon: {
+		DisplayName: Little Blood Demon
+	}
+	VoidManAlly: {
+		DisplayName: Void Man
+	}
+	VoidOrb: {
+		DisplayName: Void Orb
+	}
+
+	ButcherSanguineExplosion: {
+		DisplayName: Sanguine Explosion
+	}
 }
 
 Stamina.Gauge: Stamina: {0}/{1}
@@ -7678,6 +7741,15 @@ Buffs: {
 	SkyalconDroneBuff: {
 		DisplayName: Skyalcon Drone
 		Description: The drone fights for you
+	}
+
+	WeakHands: {
+		DisplayName: Weak Hands
+		Description: Your hands shake violently
+	}
+	Envoidment: {
+		DisplayName: Envoidment
+		Description: Omnia ad nihilum
 	}
 }
 
@@ -8890,6 +8962,7 @@ NeutronStar: {
 }
 
 Keybinds: {
+	ButcherMachete.DisplayName: Machete
 	ExoChairSpeedUp.DisplayName: Exo Chair Speed Up
 	RegeterrenceDestroy.DisplayName: Destroy
 	ButterflyRelease.DisplayName: Butterfly Release

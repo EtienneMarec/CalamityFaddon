@@ -643,16 +643,16 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Blood Element — addon: Calamity: Tales of the Aquatic
 - [x] Bloodflare Wings
 - [x] Bloodred Alliance — addon: Calamity: Tales of the Aquatic
-- [ ] Brain of the Legendary — addon: Calamity: Tales of the Aquatic
+- [x] Brain of the Legendary — addon: Calamity: Tales of the Aquatic
 - [x] Burden Breaker
-- [ ] Butcher's Glove — addon: Calamity: Tales of the Aquatic
+- [x] Butcher's Glove — addon: Calamity: Tales of the Aquatic
 - [x] Calamitous Orbit — addon: Calamity: Tales of the Aquatic
 - [x] Calamitous Soul Artifact — addon: Calamity: Community Remix
 - [x] Catarachedrae — addon: Calamity: Tales of the Aquatic
 - [x] Cobalt Night Circuit — addon: Calamity: Tales of the Aquatic
 - [x] Cosmic Stone
 - [ ] Deteriorating Lens — pas de sprite
-- [ ] Determination Breaker
+- [x] Determination Breaker
 - [x] Disorderful Soul Artifact
 - [x] Drained Catarachedrae — addon: Calamity: Tales of the Aquatic
 - [x] Dread Bone — addon: Calamity: Tales of the Aquatic
@@ -677,7 +677,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Holy Mantle — addon: Calamity: Community Remix
 - [x] Icicle Ring
 - [x] Inverted Gar
-- [ ] Jewel Core — addon: Calamity: Tales of the Aquatic
+- [x] Jewel Core — addon: Calamity: Tales of the Aquatic
 - [x] Landscapist Mobilite Fragment — addon: Calamity: Tales of the Aquatic
 - [x] Lead Core
 - [x] Level Meters — pas de sprite
@@ -743,7 +743,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Treasured Family Pendant — addon: Calamity: Community Remix
 - [x] Tree-Crown Wings
 - [x] Universal Stone — addon: Calamity: Community Remix
-- [ ] Void Artifact — addon: Calamity: Tales of the Aquatic
+- [x] Void Artifact — addon: Calamity: Tales of the Aquatic
 - [x] Warbanner of the Sun
 - [ ] Wings — pas de sprite
 - [x] Worm Meal
@@ -892,7 +892,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Embers of Civilization
 - [ ] Embers of Duality — addon: Deimos, the Starborn Princess
 - [x] Envenomed — pas de sprite
-- [ ] Envoidment — addon: Tranquility Mod
+- [x] Envoidment — addon: Tranquility Mod
 - [ ] Eradication — addon: Calamity: Tales of the Aquatic
 - [x] Evercold — addon: Calamity: Tales of the Aquatic
 - [x] Exo Freeze

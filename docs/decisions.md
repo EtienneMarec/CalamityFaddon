@@ -3441,6 +3441,26 @@ Page Sloome (et Sloome Totem) ; les deux modes.
 - Sloome Totem : en apparence, le joueur devient l'image « Sloome Vanity » du wiki (**[technique]** le corps du joueur n'est
   plus dessiné).
 
+### Lot du 01/12 (11) : coverings (`Content/Items/Accessories/Lot1201/Coverings1201.cs`)
+
+Determination Breaker, Brain of the Legendary, Jewel Core, Void Artifact (historiques, recettes du wiki), Butcher's Glove ; les
+deux modes.
+
+- Determination Breaker : plus d'invincibilité après un coup, la lave tue d'un coup.
+- **[choix]** Brain of the Legendary : un Little Blood Demon par place de sbire maximale (sans prendre de place), 40 dégâts
+  de contact, tourne autour du joueur et fonce sur l'ennemi proche ; « Adrenaline mode damage +20 % » = +20 % de dégâts
+  pendant le mode Adrénaline.
+- Jewel Core : 20 % de chances d'Evercold 3 s ; l'Esserwyrm (qui le lâche) n'existe pas encore.
+- **[choix]** Void Artifact : « elementals » = Granite, Sand et Cosmic Elementals, qui ne blessent plus le joueur ; « double
+  xp » sans équivalent (pas fait) ; Void Man : orbe toutes les 40 images, 200 dégâts, Nullified = **Envoidment** (redirection
+  du wiki : défense et réduction des dégâts à 0, puis perte de vie qui monte d'un point par image après 3 s, 900 PV/s au
+  plus).
+- **[choix]** Butcher's Glove (Revengeance) : saignement par coup de mêlée = 30 × (temps d'utilisation / 20), seuil =
+  150 × 20 / temps d'utilisation (au moins 60) ; touche « Machete » (Q) : maintenir jusqu'à 2 s puis relâcher ; image de la
+  Blade of Grass pour la machette (pas d'image sur le wiki).
+- Gift of the Red (les sbires qui explosent et reviennent) et les coverings composés (Aegis Core, Edgeterrence, Rampart of
+  Deicide, The Verboten One, Quantum Flahium Militia Device, Wrath of the Machines) : plus tard.
+
 ### Blocs fabriqués (20/11, `tools/gen_items.py`)
 
 - **[technique]** Les blocs qu'une recette du wiki fabrique et dont le wiki montre le bloc posé sont générés comme les

@@ -49,14 +49,13 @@ _Généré par l'auto-test._ Contenu pas encore créé, ou nom différent.
 - XC-39 "Oizys"
 - Youkai Miko
 
-## Objets (27)
+## Objets (25)
 
 - AAMG "Disperse"
 - Aegis Core
 - Aquatic Shardstone
 - Bloodinator 1
 - Bundle o' Bones
-- Butcher's Glove
 - Deadflower
 - Divine Hunters Staff
 - Edgeterrence
@@ -77,4 +76,3 @@ _Généré par l'auto-test._ Contenu pas encore créé, ou nom différent.
 - The King's Gambit
 - The Verboten One
 - UserGrahkon/Sandbox
-- Void Artifact

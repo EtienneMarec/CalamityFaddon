@@ -2,7 +2,7 @@
 
 _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.json`._
 
-- 1865 objets dont les recettes ont changé : 1058 recettes modifiées, 923 créées
+- 1866 objets dont les recettes ont changé : 1058 recettes modifiées, 924 créées
 - 29 recettes du jeu absentes du wiki conservées (ex. recettes inverses mur → bloc) ; désactivées en Full Fandom
 - 357 recettes du wiki déjà identiques au jeu
 - 68 transmutations Shimmer ajoutées
@@ -320,6 +320,7 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Burning Hades Dye | (nouvelle) | 1 Bottled Water, 2 Living Fire Block @ DyeVat → 1 |
 | Burning Sea | 1 Spell Tome, 8 Unholy Core @ Bookcases → 1 | 1 Spell Tome, 5 Unholy Core @ Bookcases → 1 |
 | Butcher | (nouvelle) | 1 Shotgun, 5 Any Cobalt Bar, 3 Illegal Gun Parts @ Anvils → 1 |
+| Butcher's Glove | (nouvelle) | 1 Berserker's Glove, 1 Sanguined Catarachedrae, 1200 Blood Orb, 8 Luminite Bar @ DemonAltar → 1 |
 | Cadance Potion | (nouvelle) | 1 Life Crystal, 1 Life Fruit, 1 Lifeforce Potion, 1 Regeneration Potion, 1 Calming Potion @ AlchemyTable → 1 |
 | Cadance Potion | (nouvelle) | 1 Bottled Water, 4 Unholy Core @ AlchemyTable → 1 |
 | Calamitas | 1 Supreme Calamitas Trophy @ Bookcases → 1 | 1 Supreme Calamitas Trophy, 10 Conquest Fragment @ Bookcases → 1 |

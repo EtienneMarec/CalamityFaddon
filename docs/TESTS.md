@@ -816,6 +816,17 @@ Lot du 01/12 (10) : Sloome Totem
       Totem, Shadowspec Bar, Miracle Matter) ; répliques selon le lieu ; se défend avec des boules de slime
 - [ ] Sloome Totem en apparence : le joueur prend l'apparence du Sloome
 
+## 41. Lot du 01/12 (11) : coverings
+
+Lot du 01/12 (11) : Determination Breaker, Brain of the Legendary, Jewel Core, Void Artifact, Butcher's Glove
+
+- [ ] Determination Breaker : plus d'invincibilité après un coup ; la lave tue
+- [ ] Brain of the Legendary : stats + petits démons de sang qui attaquent (un par place de sbire)
+- [ ] Jewel Core : Evercold de temps en temps ; Void Artifact : vie doublée, Void Man qui tire des orbes (Envoidment), les
+      Granite / Sand / Cosmic Elementals ne vous blessent plus
+- [ ] Butcher's Glove (Revengeance) : la mêlée fait saigner jusqu'à une explosion de sang ; Q (maintenir puis relâcher) lance la
+      machette qui vous tire vers le bloc, ou vous lance à travers l'ennemi (grosse explosion) ; Weak Hands au retour
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (01/12) **Après Umbrus** : la page dit que « tous les ennemis ont 50 % de vie en plus et le double de dégâts ». Pas
