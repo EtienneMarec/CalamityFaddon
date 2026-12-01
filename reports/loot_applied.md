@@ -2,12 +2,12 @@
 
 _Généré par l'auto-test à partir de `WikiData/loot.json`._
 
-- 721 drops ajoutés sur 260 PNJ
+- 727 drops ajoutés sur 261 PNJ
 - 146 ajouts dans 31 sacs
 - 569 drops du wiki déjà présents dans le jeu (inchangés)
 - 148 drops avec leur condition (boss vaincu, biome, premier kill), dont 65 qui remplacent la règle du jeu
 - 37 drops à condition écrite en note que le jeu ne sait pas vérifier, non appliqués (voir `reports/loot.md`)
-- 72 PNJ du wiki absents du jeu, 85 objets introuvables
+- 71 PNJ du wiki absents du jeu, 86 objets introuvables
 
 ## Ajouts
 
@@ -118,6 +118,7 @@ _Généré par l'auto-test à partir de `WikiData/loot.json`._
 - **Exo Obelisk** : Exo Prism 2-3 à 100.0% ; Exo Core 1-1 à 100.0%
 - **Exo Sentry** : Exo Prism 1-2 à 100.0%
 - **Exo Sphere** : Exo Prism 1-2 à 100.0%
+- **Exodygen** : Neutron Star 1-1 à 100.0% (mode normal) ; Neutron Star 1-1 à 100.0% (Expert, direct) ; Gem of Exodygen 1-1 à 100.0% (mode normal) ; Gem of Exodygen 1-1 à 100.0% (Expert, direct) ; Suspicious Looking Chicken Nugget 1-1 à 100.0% (mode normal) ; Suspicious Looking Chicken Nugget 1-1 à 100.0% (Expert, direct)
 - **Exoquartz** : Exo Prism 10-15 à 100.0% ; Draedon's Heart 1-1 à 1.0%
 - **Famine Slime** : Sulphuric Scale 1-2 à 100.0% ; Apocalyptic Ore 10-26 à 100.0% ; Urchin Stinger 15-25 à 100.0%
 - **Fat Blighted Eye** : Lens 1-1 à 50.0% ; Pungent Bomber 1-1 à 25.0% ; Acid Bow 1-1 à 25.0% ; Caustic Claw 1-1 à 25.0% ; Corrosive Eye Staff 1-1 à 25.0% ; Razor Teeth 1-1 à 25.0%
@@ -355,6 +356,7 @@ Crimson Slime Spawn (2), Plague Charger (2), Zombie (14), Demon Eye (8), Necroma
 - Encrypted Schematic (Hell) — 1
 - Energized Scrap Spikes — 1
 - Exo Dogtooth — 1
+- ExodygenRelic — 1
 - Eye of Excavator — 1
 - Frigid Bar — 1
 - Glaive o' Gusts — 1

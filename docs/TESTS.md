@@ -798,6 +798,16 @@ Lot du 01/12 (8) : Plague Station, Regeterrence, Deck of Souls, Skyalcon Spallat
 - [ ] Deck of Souls : talismans qui se collent (3 par ennemi) et lâchent des âmes ; furtive : âmes sur le trajet
 - [ ] Skyalcon Spallation : drone qui tire des lasers (Miracle Blight)
 
+## 39. Lot du 01/12 (9) : Exodygen
+
+Lot du 01/12 (9) : Eschaton, Neutron Star
+
+- [ ] **Exodygen** (Eschaton après la Boss Rush) : 5 phases (75 %, 50 % avec l'Omega Sighter à tuer, 25 %) : beams, ruées,
+      croix de tourelles, rayons, Gauss Nukes, étoile géante, beams qui se referment, bulle (en sortir inflige Exo
+      Annihilate), épées, Neutron Stars, Singularity ; vol infini pendant le combat
+- [ ] Neutron Star : clic droit change d'attaque (nom affiché) : orbe qui explose, rayon tenu (Exo Slashes), orbe boomerang
+      (petits orbes), rayons qui tournent, orbe qui tire des rayons vers le curseur
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (01/12) **Après Umbrus** : la page dit que « tous les ennemis ont 50 % de vie en plus et le double de dégâts ». Pas

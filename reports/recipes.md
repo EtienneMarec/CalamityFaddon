@@ -2,7 +2,7 @@
 
 _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.json`._
 
-- 1864 objets dont les recettes ont changé : 1058 recettes modifiées, 922 créées
+- 1865 objets dont les recettes ont changé : 1058 recettes modifiées, 923 créées
 - 29 recettes du jeu absentes du wiki conservées (ex. recettes inverses mur → bloc) ; désactivées en Full Fandom
 - 357 recettes du wiki déjà identiques au jeu
 - 68 transmutations Shimmer ajoutées
@@ -604,6 +604,7 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Entropic Claymore | 18 Meld Blob @ LunarCraftingStation → 1 | 15 Meld Bar @ LunarCraftingStation → 1 |
 | Epidemic Shredder | 20 Chlorophyte Bar, 150 Nanites, 15 Plague Cell Canister @ MythrilAnvil → 1 | 20 Chlorophyte Bar, 150 Essence of Myst, 15 Plague Cell Canister @ MythrilAnvil → 1 |
 | Equanimity | 1 Fishbone Boomerang, 1 Dark Shard, 1 Light Shard, 7 Soul of Light, 7 Soul of Night @ Anvils → 1 | 1 Flamarang, 1 Ice Boomerang, 10 Light Shard, 10 Dark Shard @ Anvils → 1 |
+| Eschaton | (nouvelle) | 1 Miracle Matter, 1 Shadowspec Bar, 5 Exoplasm, 1 Rock, 1 Essence of Absolute @ DraedonsForge → 1 |
 | Essence Core | (nouvelle) | 10 Soul Flux, 10 Profaned Core, 10 Orb of Boon @ LunarCraftingStation → 1 |
 | Essence Flayer | 10 Cosmilite Bar @ CosmicAnvil → 1 | 12 Cosmilite Bar @ CosmicAnvil → 1 |
 | Essence of Absolute | (nouvelle) | 20 Flahium Bar, 20 Natrisodic Alloy, 20 Twisted Netherite Bar, 20 Shatterite Bar, 20 Divine Bar, 20 Apocalyptic Bar, 20 Omnicidal Sludge Bar, 20 Meld Bar, 20 Enchanted Metal, 1 Something, 10 Thorium Ore @ DraedonsForge → 1 |

@@ -2,7 +2,7 @@
 
 _Généré par l'auto-test._ Contenu pas encore créé, ou nom différent.
 
-## PNJ (45)
+## PNJ (44)
 
 - Aetherial Guardian, Olistene
 - Amazon
@@ -19,7 +19,6 @@ _Généré par l'auto-test._ Contenu pas encore créé, ou nom différent.
 - Dragon
 - DWN-∞, Zero
 - Empyreon
-- Exodygen
 - Fatal Circuit
 - Garon
 - Giant Skeleton
@@ -50,7 +49,7 @@ _Généré par l'auto-test._ Contenu pas encore créé, ou nom différent.
 - XC-39 "Oizys"
 - Youkai Miko
 
-## Objets (28)
+## Objets (27)
 
 - AAMG "Disperse"
 - Aegis Core
@@ -66,7 +65,6 @@ _Généré par l'auto-test._ Contenu pas encore créé, ou nom différent.
 - God's Paranoia
 - HPST "Malign"
 - Li'l Mine
-- Neutron Star
 - Onyx Overlord's Gunsaw
 - OPFT "Sublimate"
 - P.G.D.R.

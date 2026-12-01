@@ -895,6 +895,9 @@ namespace CalamityFandom.Common.Debug
                     && Content.NPCs.Snowman.BlackjackUI.PlayerWins(18, 23, false) && !Content.NPCs.Snowman.BlackjackUI.PlayerWins(21, 18, true),
                     "Black Jack : règles de la page (22, sauts, égalités au Snowman)");
             }
+            // Exodygen (01/12) : butin (Neutron Star), Eschaton fabricable
+            Expect(WikiLoot.Added.Any(a => a.npc == ModContent.NPCType<Content.NPCs.Exodygen.Exodygen>() && a.what.Contains("Neutron Star")), "Exodygen lâche la Neutron Star");
+            Expect(WikiRecipes.ResolveItem("Eschaton") > 0, "Eschaton trouvable par son nom");
             // Lot 01/12 (8) : objets qui bloquaient des recettes
             foreach (string w in new[] { "Plague Station", "Regeterrence", "Deck of Souls", "Skyalcon Spallation" })
                 Expect(WikiRecipes.ResolveItem(w) > 0, $"{w} trouvable par son nom");

@@ -3403,6 +3403,32 @@ Plague Station, Regeterrence, Deck of Souls, Skyalcon Spallation (noms introuvab
 - **[choix]** Skyalcon Spallation : la page n'a pas d'infobox ; 420 dégâts, 10 de mana, rareté 15, 30 or, une place ; drone
   dessiné avec l'image de l'objet, laser toutes les 20 images, Miracle Blight 3 s.
 
+### Lot du 01/12 (9) : Exodygen et la Neutron Star (`Content/NPCs/Exodygen/`)
+
+Page d'Exodygen (addon Sloome) ; écrit d'après la page seule ; les deux modes ; butin par WikiLoot (Neutron Star, Gem of
+Exodygen, Suspicious Looking Chicken Nugget...). Superboss : pas de Taming.
+
+- Invocation : Eschaton (non consommable, recette par WikiRecipes). **[choix]** La page demande la Vision of the Tyrant (pas
+  encore faite) : en attendant, après la Boss Rush (« meant after the Boss Rush »).
+- Vie : **[choix]** les 4 premières valeurs du `{{dv}}` à 6 valeurs (10 / 10,5 / 11 / 15,5 millions). Exo Annihilate : le debuff
+  déjà fait pour la Slimy Wisdom Tooth (100 PV/s), 1,1 s sur tous les projectiles ; vol infini pendant le combat.
+- **[choix]** Rythmes non donnés : phase 1 : 4 téléportations avec 7 beams qui accélèrent, 6 ruées alternées (cercle de 16
+  Exolights autour du joueur qui partent après 40 images), éventails de 8 toutes les 20 images. Phase 2 : croix droite puis
+  croix en X annoncées 1 s / 2 s, puis flots de balles des « tourelles » le long des traits ; 3 rayons horizontaux puis
+  verticaux, 4 ruées avec cercles de 12 ; Gauss Nuke lente (géante, 24 éclats) puis rapides. Phase 3 : l'Omega Sighter
+  (à tuer, Exodygen invulnérable) suit un cycle de 6 s (haut / bas avec beams, 4 ruées verticales pendant qu'Exodygen fonce à
+  l'horizontale, bombes d'Exolights). Phase 4 : étoile géante (5 salves de 12 grosses Exolights + 5 vers le joueur) ;
+  12 beams qui se referment puis souffle, en haut puis en bas ; bulle de 600 px pendant 5 s (hors de la bulle : Exo
+  Annihilate). Phase 5 : épées qui cherchent puis accélèrent ; rayon diagonal et 4 ruées qui laissent des épées ; 4 Neutron
+  Stars (rayons de 900 px) pendant qu'il prend 30 % de réduction des dégâts ; Singularity invincible de 7 s (aspiration 2 s,
+  rayon fin 1 s puis géant). Projectiles dessinés avec les textures de Calamity (BloomCircle, Exobeam, Exoblade) et la
+  Gauss Nuke du wiki.
+- **[technique]** Pas faits : la teinte du monde et les éclairs, For the worthy / Get fixed boi (Absolute Exodygen), la
+  transformation en Sloome (PNJ pas encore fait).
+- **[choix]** Neutron Star : utilisation de 20 images ; explosion de 600 px à 300 % ; Exo Slash à 30 % (une chance sur deux
+  par coup du rayon) ; petits orbes à 25 % ; rayons de l'attaque 4 pendant 3 s ; rayons de l'attaque 5 à 50 % ; Exo
+  Annihilate 0,5 s ; le nom de l'attaque s'affiche quand on change.
+
 ### Blocs fabriqués (20/11, `tools/gen_items.py`)
 
 - **[technique]** Les blocs qu'une recette du wiki fabrique et dont le wiki montre le bloc posé sont générés comme les

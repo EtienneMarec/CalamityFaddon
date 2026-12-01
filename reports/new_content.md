@@ -263,7 +263,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Morpho Doomblade
 - [x] Neural Whipper-Snapper — addon: Calamity: Community Remix
 - [x] Neuraze — addon: Hypnos in Calamity
-- [ ] Neutron Star
+- [x] Neutron Star
 - [x] Night's Stabber
 - [x] Nightic Blaster — addon: Calamity: Tales of the Aquatic
 - [x] Noctic Weaver — addon: Calamity: Tales of the Aquatic
@@ -1367,7 +1367,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [ ] Disassembly Signal — addon: Sloome
 - [ ] Draedon Power Pie
 - [x] Draedon's Remote — addon: Calamity: Community Remix
-- [ ] Eschaton — addon: Sloome
+- [x] Eschaton — addon: Sloome
 - [x] Fleshly Horn — addon: Calamity: Community Remix
 - [x] Fused Eye — addon: Polyphemalus
 - [ ] Gooz Sayer's Coin — addon: Deimos, the Starborn Princess
@@ -1422,7 +1422,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [ ] DWN-∞, Zero
 - [ ] Disgusting Creature: Dron — stub
 - [ ] Esserwyrm — addon: Calamity: Tales of the Aquatic
-- [ ] Exodygen
+- [x] Exodygen
 - [ ] Nihil, the Fathomless Seeker — pas de sprite
 - [ ] Poobis Prime — pas de sprite; addon: Buh Deez
 - [x] Purgatory Arbiter, Umbrus — addon: Calamity Loot Swap

@@ -5940,6 +5940,16 @@ Items: {
 		DisplayName: Skyalcon Spallation
 		Tooltip: Summons a drone that fires lasers that inflict Miracle Blight
 	}
+
+	NeutronStar: {
+		DisplayName: Neutron Star
+		Tooltip: Right click to change attack modes
+	}
+
+	Eschaton: {
+		DisplayName: Eschaton
+		Tooltip: Not consumable
+	}
 }
 
 Projectiles: {
@@ -6907,6 +6917,59 @@ Projectiles: {
 	}
 	SkyalconLaser: {
 		DisplayName: Laser
+	}
+
+	ExoLight: {
+		DisplayName: Exolight
+	}
+	ExoBlade: {
+		DisplayName: Exoblade Beam
+	}
+	ExoRay: {
+		DisplayName: Exo Ray
+	}
+	ExoNuke: {
+		DisplayName: Gauss Nuke
+	}
+	ExoStar: {
+		DisplayName: Exo Star
+	}
+	ExoSword: {
+		DisplayName: Exo Slayer Sword
+	}
+	ExoNeutronStar: {
+		DisplayName: Neutron Star
+	}
+	ExoSingularity: {
+		DisplayName: Singularity
+	}
+	NeutronOrb: {
+		DisplayName: Neutron Orb
+	}
+	NeutronExplosion: {
+		DisplayName: Neutron Explosion
+	}
+	NeutronSpinner: {
+		DisplayName: Neutron Beams
+	}
+	NeutronPrism: {
+		DisplayName: Neutron Beam
+	}
+	NeutronSlash: {
+		DisplayName: Exo Slash
+	}
+	NeutronBoomerang: {
+		DisplayName: Neutron Orb
+	}
+	NeutronMini: {
+		DisplayName: Neutron Orb
+	}
+	NeutronBeam: {
+		DisplayName: Neutron Beam
+	}
+
+	ExodygenBlast: {
+		DisplayName: Exo Blast
 	}
 }
 
@@ -8063,6 +8126,14 @@ NPCs: {
 			Witch1: "Could you please ask Calamitas something for me? Thank you!"
 		}
 	}
+
+	Exodygen: {
+		DisplayName: Exodygen
+		Bestiary: A God that takes a slime like appearance. Not much is known about this divine entity.
+	}
+	OmegaSighter: {
+		DisplayName: Omega Sighter
+	}
 }
 
 Proficiency: {
@@ -8749,6 +8820,14 @@ Transmog: {
 	Working: "{0} x{1} : {2} left"
 	Collect: "Collect {0} x{1}"
 	Instant: instant
+}
+
+NeutronStar: {
+	Mode0: Exploding orb
+	Mode1: Beam
+	Mode2: Boomerang orb
+	Mode3: Spinning beams
+	Mode4: Beam barrage
 }
 
 Keybinds: {
