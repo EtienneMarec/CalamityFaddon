@@ -74,7 +74,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Charged Dart Blaster
 - [x] Charity — addon: Calamity: Tales of the Aquatic
 - [x] Chemicircle — addon: Calamity: Tales of the Aquatic
-- [ ] Chilled Soda Blade — addon: Calamity: Community Remix
+- [x] Chilled Soda Blade — addon: Calamity: Community Remix
 - [x] Christmas Carol — addon: Apotheosis and Friends
 - [x] Chrononimbus — addon: Deimos, the Starborn Princess, Deimos, the Starborn Princess
 - [x] Cirnogenic Staff — addon: Calamity: Community Remix
@@ -114,7 +114,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Decomposition
 - [x] Decreator — addon: Calamity: Tales of the Aquatic
 - [x] Deeepscale Bomb
-- [ ] Deicide — addon: Calamity: Community Remix
+- [x] Deicide — addon: Calamity: Community Remix
 - [x] Demon Core — addon: Calamity: Community Remix
 - [ ] Demonic Pitchfork
 - [x] Dethermination — addon: Calamity: Tales of the Aquatic
@@ -205,7 +205,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Hand of God
 - [ ] Heart Rapier
 - [x] Heavenwing Staff
-- [ ] Helios Partisan — addon: Calamity: Tales of the Aquatic
+- [x] Helios Partisan — addon: Calamity: Tales of the Aquatic
 - [x] Hell Burst
 - [x] Hell's Bells
 - [x] Hell's Sun
@@ -366,7 +366,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Squirrel Prince Staff
 - [x] Squirrel Viscount Staff
 - [x] Star Cannon EX
-- [ ] Star Flare — addon: Deimos, the Starborn Princess, Sloome
+- [x] Star Flare — addon: Deimos, the Starborn Princess, Sloome
 - [x] Steel Blade
 - [x] Steel Kunai
 - [x] Stellar Kunai
@@ -1425,7 +1425,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [ ] Exodygen
 - [ ] Nihil, the Fathomless Seeker — pas de sprite
 - [ ] Poobis Prime — pas de sprite; addon: Buh Deez
-- [ ] Purgatory Arbiter, Umbrus — addon: Calamity Loot Swap
+- [x] Purgatory Arbiter, Umbrus — addon: Calamity Loot Swap
 - [ ] Reactive Guardian, Sodis — addon: Calamity: Tales of the Aquatic
 - [ ] The Fallen Ascended Master, Xeroc
 - [ ] The Unimaginable Deity, Yald'xoroath — addon: Wrath of the God's

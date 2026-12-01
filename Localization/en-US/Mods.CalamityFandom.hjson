@@ -5855,6 +5855,42 @@ Items: {
 			Once fully charged, the ring can be thrown to chase enemies
 			'''
 	}
+
+	StarFlare: {
+		DisplayName: Star Flare
+		Tooltip: Dead Deimos attack me in the Hallow!
+	}
+	HeliosPartisan: {
+		DisplayName: Helios Partisan
+		Tooltip:
+			'''
+			[c/dc542c:Machinam de Solis et Stellarum]
+			Fires a huge solar deathray
+			'''
+	}
+	Deicide: {
+		DisplayName: Deicide
+		Tooltip:
+			'''
+			In the end remained two numbers painted in the blood of the gods...
+			Slowly throws out punches that increase in speed over time
+			After 10 seconds, homing sacrilegious fists will be fired with each punch
+			After 30 seconds, a dark wreathe is formed around the player that increases their damage by 22%
+			Punching gradually causes the player to be fueled with malice, eventually causing an instant death
+			Activating Rage while using this weapon will fire a powerful .22 hornet round at the cursor
+			'''
+	}
+
+	ChilledSodaBlade: {
+		DisplayName: Chilled Soda Blade
+		Tooltip:
+			'''
+			Constantly generates Adrenaline when in use
+			Right click to perform a Sparkling Rush, charging at the cursor's direction
+			Replaces Adrenaline Mode with an enormous wave, and a boost to the rapier for a while
+			'It remains sharp, even after its owner is long gone'
+			'''
+	}
 }
 
 Projectiles: {
@@ -6748,6 +6784,61 @@ Projectiles: {
 	NeuronBlast: {
 		DisplayName: Neuron Explosion
 	}
+
+	NoxSpike: {
+		DisplayName: Nox Spike
+	}
+	NoxComet: {
+		DisplayName: Nox Comet
+	}
+	NoxShard: {
+		DisplayName: Nox Shard
+	}
+	NoxFireball: {
+		DisplayName: Nox Fireball
+	}
+	NoxRift: {
+		DisplayName: Nox Rift
+	}
+	NoxRay: {
+		DisplayName: Nox Ray
+	}
+
+	StarFlareYoyo: {
+		DisplayName: Star Flare
+	}
+	DecapAttack: {
+		DisplayName: Decap Attack
+	}
+	Solarfork: {
+		DisplayName: Tuning Fork
+	}
+	SolarRay: {
+		DisplayName: Solar Deathray
+	}
+	DeicidePunch: {
+		DisplayName: Punch
+	}
+	SacrilegiousFist: {
+		DisplayName: Sacrilegious Fist
+	}
+
+	SodaRushSlash: {
+		DisplayName: Sparkling Rush
+	}
+	SodaCircleSlash: {
+		DisplayName: Sparkling Slash
+	}
+	SodaWave: {
+		DisplayName: Soda Wave
+	}
+
+	UmbrusNoxExplosion: {
+		DisplayName: Nox Explosion
+	}
+	UmbrusNoxBlast: {
+		DisplayName: Nox Blast
+	}
 }
 
 Stamina.Gauge: Stamina: {0}/{1}
@@ -7428,6 +7519,16 @@ Buffs: {
 		DisplayName: Aergia Neuron
 		Description: The Aergia Neurons orbit around you
 	}
+
+	Sunscreamed: {
+		DisplayName: Sunscreamed
+		Description: Recieved a five thousand degree burn from pure light and radiation
+	}
+
+	AfterSchoolSparring: {
+		DisplayName: After-School Sparring
+		Description: If you assume I'm all soft, then you'll pay dearly!
+	}
 }
 
 Modes: {
@@ -7842,6 +7943,14 @@ NPCs: {
 	}
 	AergiaNeuron: {
 		DisplayName: XP-00 Hypnos Aergia Neuron
+	}
+
+	Umbrus: {
+		DisplayName: Purgatory Arbiter, Umbrus
+		Bestiary: Chaos is ever expanding, permanent. It is in your very nature.
+	}
+	ChaosConstruct: {
+		DisplayName: Chaos Construct
 	}
 }
 
@@ -8518,6 +8627,10 @@ Blackjack: {
 	Leave: Leave
 	Hit: Hit
 	Stand: Stand
+}
+
+Deicide: {
+	Death: "{0} burst into soup."
 }
 
 Keybinds: {

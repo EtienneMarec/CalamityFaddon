@@ -2,7 +2,7 @@
 
 _Généré par l'auto-test._ Contenu pas encore créé, ou nom différent.
 
-## PNJ (47)
+## PNJ (46)
 
 - Aetherial Guardian, Olistene
 - Amazon
@@ -34,7 +34,6 @@ _Généré par l'auto-test._ Contenu pas encore créé, ou nom différent.
 - Poobis Prime
 - Profusion, the Viral God
 - Provig
-- Purgatory Arbiter, Umbrus
 - Serial Designation N
 - Sigmund
 - Soul of the Eternal Intellect of Infinite Verboten Knowledge
@@ -52,7 +51,7 @@ _Généré par l'auto-test._ Contenu pas encore créé, ou nom différent.
 - XC-39 "Oizys"
 - Youkai Miko
 
-## Objets (34)
+## Objets (30)
 
 - AAMG "Disperse"
 - Aegis Core
@@ -60,16 +59,13 @@ _Généré par l'auto-test._ Contenu pas encore créé, ou nom différent.
 - Bloodinator 1
 - Bundle o' Bones
 - Butcher's Glove
-- Chilled Soda Blade
 - Deadflower
 - Deck of Souls
-- Deicide
 - Divine Hunters Staff
 - Edgeterrence
 - Genisis
 - Gift of the Red
 - God's Paranoia
-- Helios Partisan
 - HPST "Malign"
 - Li'l Mine
 - Neutron Star
@@ -82,7 +78,6 @@ _Généré par l'auto-test._ Contenu pas encore créé, ou nom différent.
 - Rampart of Deicide
 - Regeterrence
 - Rusty Flamethrower
-- Star Flare
 - The Inflator's Controller
 - The King's Gambit
 - The Verboten One

@@ -895,6 +895,12 @@ namespace CalamityFandom.Common.Debug
                     && Content.NPCs.Snowman.BlackjackUI.PlayerWins(18, 23, false) && !Content.NPCs.Snowman.BlackjackUI.PlayerWins(21, 18, true),
                     "Black Jack : règles de la page (22, sauts, égalités au Snowman)");
             }
+            // Lot 01/12 (6) : armes
+            foreach (string w in new[] { "Star Flare", "Helios Partisan", "Deicide", "Chilled Soda Blade" })
+                Expect(WikiRecipes.ResolveItem(w) > 0, $"{w} trouvable par son nom");
+            // Umbrus (01/12) : butin de l'infobox
+            foreach (string drop in new[] { "Umbren Sprayer", "Entropic Bar", "Chaotic Grapes" })
+                Expect(WikiLoot.Added.Any(a => a.npc == ModContent.NPCType<Content.NPCs.Umbrus.Umbrus>() && a.what.Contains(drop)), $"Umbrus lâche {drop}");
             // XP-00 Hypnos (01/12) : butin (Planetarium, Aergian Technistaff), Taming aux échecs
             foreach (string drop in new[] { "Planetarium", "Aergian Technistaff", "Neuraze" })
                 Expect(WikiLoot.Added.Any(a => a.npc == ModContent.NPCType<Content.NPCs.Hypnos.XP00Hypnos>() && a.what.Contains(drop)), $"XP-00 Hypnos lâche {drop}");

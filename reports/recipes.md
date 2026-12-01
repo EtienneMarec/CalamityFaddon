@@ -2,7 +2,7 @@
 
 _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.json`._
 
-- 1855 objets dont les recettes ont changé : 1056 recettes modifiées, 915 créées
+- 1857 objets dont les recettes ont changé : 1056 recettes modifiées, 917 créées
 - 29 recettes du jeu absentes du wiki conservées (ex. recettes inverses mur → bloc) ; désactivées en Full Fandom
 - 357 recettes du wiki déjà identiques au jeu
 - 68 transmutations Shimmer ajoutées
@@ -488,6 +488,7 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Decreator | (nouvelle) | 10 Lethal Disease Canister, 1 Pestilent Defiler @ AquaticHypercomputerFinished → 1 |
 | Decryption Computer | 18 Mysterious Circuitry, 10 Dubious Plating, 100 Wire, 10 Any Copper Bar, 15 Glass @ Anvils → 1 | 10 Dubious Plating, 10 Any Copper Bar, 15 Glass @ Anvils → 1 |
 | Deeepscale Bomb | (nouvelle) | 1 Bomb, 1 Depth Cells, 1 Lumenyl @ main → 1 |
+| Deicide | (nouvelle) | 1 Phosphorescent Gauntlet, 1 Wreath of Belial, 1 Shattered Community, 1 Klepticoin, 22 22 Hornet Round @ DraedonsForge → 1 |
 | Deific Amulet | 1 Star Veil, 1 Sweetheart Necklace, 10 Astral Bar @ TinkerersWorkbench → 1 | 1 Charm of Myths, 1 Star Veil, 10 Astral Bar, 10 Meteorite Bar, 15 Sea Prism @ LunarCraftingStation → 1 |
 | Deific Thunderbolt | 1 Stormfront Razor, 15 Unholy Essence, 3 Armored Shell @ MythrilAnvil → 1 | 1 Stormfront Razor, 8 Armored Shell, 15 Unholy Essence, 5 Core of Babil @ LunarCraftingStation → 1 |
 | Delicious Meat | (nouvelle) | 1 Enchanted Metal @ Autohammer → 1 |
@@ -852,6 +853,7 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Heavenly Gale | 1 Planetary Annihilation, 1 Telluric Glare, 1 Clockwork Bow, 1 The Ballista, 1 Miracle Matter @ DraedonsForge → 1 | 1 Alluvion, 1 Astreal Defeat, 1 Clockwork Bow, 1 Rose Bow, 1 Galeforce, 1 Elemental Bow, 1 Telluric Glare, 1 The Ballista, 1 Flarewing Bow, 1 Phangasm, 20 Exoplasm, 1 Miracle Matter @ DraedonsForge → 1 |
 | Heavenwing Staff | (nouvelle) | 1 Hellwing Staff, 8 Hallowed Bar, 18 Soul of Light @ MythrilAnvil → 1 |
 | Heavy Laser Rifle | 15 Mysterious Circuitry, 15 Dubious Plating, 8 Tarragon Bar, 4 Luminite Bar @ MythrilAnvil → 1 | 1 Reassembled Electronics, 8 Tarragon Bar, 4 Luminite Bar, 5 Crystal of the Cyborg @ LunarCraftingStation → 1 |
+| Helios Partisan | (nouvelle) | 1 Draconic Destruction, 1 Gravitonomy Pike, 1 Dragon Rage, 1 Violence, 1 XB-∞ Hekate, 1 Brimlash Buster, 1 The Last Mourning, 20 Esseric Bar, 15 Shadowspec Bar, 10 Yharim Bar, 200 Delicious Meat @ DraedonsForge → 1 |
 | Helium Flash | 1 Venusian Trident, 1 Forbidden Sun, 5 Auric Bar, 10 Solar Fragment, 5 Nebula Fragment @ CosmicAnvil → 1 | 1 Venusian Trident, 1 Lashes of Chaos, 1 Forbidden Sun, 20 Solar Fragment, 5 Nebula Fragment, 1 Auric Bar, 5 Crystal of the Cyborg @ CosmicAnvil → 1 |
 | Hell's Sun | (nouvelle) | 100 Spiky Ball, 10 Unholy Essence, 1 Profaned Core @ LunarCraftingStation → 1 |
 | Hellfire Flamberge | 10 Abyss Bar @ MythrilAnvil → 1 | 15 Abyss Bar, 5 Grandiose Gland @ MythrilAnvil → 1 |

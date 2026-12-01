@@ -2,12 +2,12 @@
 
 _Généré par l'auto-test à partir de `WikiData/loot.json`._
 
-- 702 drops ajoutés sur 259 PNJ
+- 720 drops ajoutés sur 260 PNJ
 - 145 ajouts dans 31 sacs
 - 569 drops du wiki déjà présents dans le jeu (inchangés)
-- 147 drops avec leur condition (boss vaincu, biome, premier kill), dont 65 qui remplacent la règle du jeu
+- 148 drops avec leur condition (boss vaincu, biome, premier kill), dont 65 qui remplacent la règle du jeu
 - 37 drops à condition écrite en note que le jeu ne sait pas vérifier, non appliqués (voir `reports/loot.md`)
-- 73 PNJ du wiki absents du jeu, 86 objets introuvables
+- 72 PNJ du wiki absents du jeu, 86 objets introuvables
 
 ## Ajouts
 
@@ -210,6 +210,7 @@ _Généré par l'auto-test à partir de `WikiData/loot.json`._
 - **Prism-Back** : Prism Shard 1-3 à 100.0% [After defeating Desert Scourge] ; Clam Chowder 1-1 à 2.0%
 - **Providence, the Profaned Goddess** : Rune of Kos 1-1 à 100.0% [Always on first kill] (mode normal) ; Rune of Kos 1-1 à 100.0% [Always on first kill] (Expert, direct) ; Blazing Core 1-1 à 100.0% (mode normal) ; Supreme Healing Potion 5-15 à 100.0% (mode normal) ; Providence, the Profaned Goddess 1-1 à 100.0% [Always on first kill] (mode normal) ; Providence, the Profaned Goddess 1-1 à 100.0% [Always on first kill] (Expert, direct) ; Holy Purge 1-1 à 25.0% (mode normal) ; Profaned Whiplash 1-1 à 25.0% (mode normal) ; Profaned Nucleus 1-1 à 25.0% (mode normal) ; Purgatory Blaster 1-1 à 25.0% (mode normal)
 - **Province Pilferer** : Bone 9-13 à 100.0% ; Fleshy Geode 1-1 à 10.0%
+- **Purgatory Arbiter, Umbrus** : Umbren Sprayer 1-1 à 100.0% (mode normal) ; Umbren Sprayer 1-1 à 100.0% (Expert, direct) ; Eldritch Pie Recipe 1-1 à 100.0% (mode normal) ; Eldritch Pie Recipe 1-1 à 100.0% (Expert, direct) ; Omega Healing Potion 15-25 à 100.0% (mode normal) ; Omega Healing Potion 15-25 à 100.0% (Expert, direct) ; Entropic Frond 25-35 à 100.0% (mode normal) ; Entropic Frond 35-45 à 100.0% (Expert, direct) ; Entropic Bar 15-30 à 100.0% (mode normal) ; Entropic Bar 25-40 à 100.0% (Expert, direct) ; Entropic Skull 1-1 à 50.0% (mode normal) ; Entropic Skull 1-1 à 50.0% (Expert, direct) ; Entropic Tunic 1-1 à 50.0% (mode normal) ; Entropic Tunic 1-1 à 50.0% (Expert, direct) ; Entropic Boots 1-1 à 50.0% (mode normal) ; Entropic Boots 1-1 à 50.0% (Expert, direct) ; Chaotic Grapes 1-1 à 100.0% [Always on first kill Revengeance] (mode normal) ; Chaotic Grapes 1-1 à 100.0% [Always on first kill Revengeance] (Expert, direct)
 - **Pyrogen** : Essence of Chaos 4-8 à 100.0% (mode normal) ; Essence of Chaos 5-9 à 100.0% (Expert, direct) ; Core of Sunlight 4-8 à 100.0% (mode normal) ; Core of Sunlight 5-9 à 100.0% (Expert, direct) ; Core of Chaos 4-8 à 100.0% (mode normal) ; Core of Chaos 5-9 à 100.0% (Expert, direct) ; Core of Eleum 4-8 à 100.0% (mode normal) ; Core of Eleum 5-9 à 100.0% (Expert, direct) ; Soul of Pyrogen 1-1 à 100.0% (mode normal) ; Soul of Pyrogen 1-1 à 100.0% (Expert, direct) ; Greater Healing Potion 5-15 à 100.0% (mode normal) ; Greater Healing Potion 5-15 à 100.0% (Expert, direct) ; un parmi : Obsidigun, Seared Shredder, Molten Piercer, The Generator, Hell's Bells (mode normal) ; un parmi : Obsidigun, Seared Shredder, Molten Piercer, The Generator, Hell's Bells (Expert, direct)
 - **Rat** : Cheese 1-2 à 0.1% [in Godseeker Mode]
 - **Reaper Shark** : Depth Cells 10-17 à 50.0% [After defeating Calamitas] ; The Reaper 1-1 à 10.0% [After defeating Polterghast] ; Cloaking Gland 2-3 à 100.0%

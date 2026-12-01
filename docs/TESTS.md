@@ -755,8 +755,32 @@ Lot du 01/12 (4) : Aergian Technistaff, Holographic Chessboard
 - [ ] Aergian Technistaff : neurones autour de vous qui tirent ; clic droit maintenu 5 s : ils tournent vite et se relient,
       relâché : l'anneau fonce sur les ennemis
 
+## 35. Lot du 01/12 (5) : Purgatory Arbiter, Umbrus
+
+Lot du 01/12 (5) : Genesis
+
+- [ ] **Umbrus** (après la Boss Rush : utiliser Genesis 3 s ; ou Cheat Sheet) : tombe du ciel, anneaux d'épines sur vous ;
+      téléportations avec explosions, chute avec épines, ruée et comètes en vague, failles qui tirent ; invincible le temps
+      de battre 3 Chaos Constructs ; plus tard deux attaques à la fois ; phase 2 (voile sombre) : ruées, éventail d'épines,
+      pluie de comètes, mains aux bords de l'écran, tour avec fragments ; Construct invincible ; Nox Ray sous 10 % ;
+      sortir de la zone (bord violet) l'enrage
+- [ ] Butin : Umbren Sprayer, Eldritch Pie Recipe, Entropic Frond, Entropic Bar, Chaotic Grapes (Revengeance)
+
+## 36. Lot du 01/12 (6) : armes (Épilogue, Chilled Soda Blade)
+
+Lot du 01/12 (6) : Star Flare, Helios Partisan, Deicide, Chilled Soda Blade
+
+- [ ] Star Flare : yoyo qui lâche des têtes célestes qui cherchent à travers les murs (énormes dégâts, toujours critiques)
+- [ ] Helios Partisan : coup, coup (diapasons qui cherchent), estoc qui tire un rayon solaire ; Irradiated tant qu'on la tient
+- [ ] Deicide : poings de plus en plus rapides, poings sacrilèges après 10 s, couronne après 30 s, on rougit, fumée à 50 s,
+      mort à 60 s ; s'arrêter 1 s remet tout à zéro ; activer la Rage tire une balle .22 Hornet
+- [ ] Chilled Soda Blade : clic droit = ruée vers le curseur puis coup ; en Revengeance, l'Adrénaline monte en la tenant ;
+      la touche d'Adrenaline Mode lance une grande vague et donne After-School Sparring (arme plus grande, coup circulaire)
+
 ## Décisions en attente (pas des tests)
 
+- [ ] (01/12) **Après Umbrus** : la page dit que « tous les ennemis ont 50 % de vie en plus et le double de dégâts ». Pas
+      appliqué : dans les deux modes, Full Fandom seulement, ou pas du tout ?
 - [ ] (01/12) **Pandora** : Taming proposé (30 notes d'instrument près d'elle ; 15 en Calamity++).
 - [ ] (30/11) **The Forbidden Lantern** : Taming proposé (tenir une torche à moins de 40 blocs de lui pendant 60 s).
 - [ ] (30/11) **Hydrogen** : Taming proposé (rester dans l'eau du Sunken Sea près de lui).

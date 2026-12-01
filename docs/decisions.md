@@ -3322,6 +3322,51 @@ Aergian Technistaff, Neuraze, Exo Prism...).
 - Taming (page) : « Defeat Hypnos at chess » : le Holographic Chessboard près de lui, problèmes de mat en deux (prévus depuis
   le 31/10 dans le module d'échecs).
 
+### Lot du 01/12 (5) : Purgatory Arbiter, Umbrus (`Content/NPCs/Umbrus/`)
+
+Page d'Umbrus ; écrit d'après la page seule ; les deux modes ; valeurs de l'infobox ; butin par WikiLoot (Umbren Sprayer,
+Eldritch Pie Recipe, Entropic Frond / Bar, Chaotic Grapes... ; l'armure Entropic n'existe pas encore). Superboss : pas de
+Taming.
+
+- Invocation : Genesis (arme de Calamity) après la Boss Rush ; **[choix]** 3 s d'utilisation continue (poussière violette),
+  puis il tombe 40 blocs au-dessus du joueur.
+- **[choix]** Zone de combat : cercle de 150 blocs (110 en Death) autour du point d'apparition, bord marqué par de la
+  poussière ; hors de la zone, il est enragé (dégâts × 2, « All damage 2x (Enraged) »). Death : +33 % de dégâts.
+  Revengeance : vitesse × 1,3, projectiles × 1,15 ; For the worthy : 45 % plus petit, projectiles × 1,25 et 15 % plus
+  grands, Astral Infection et God Slayer Inferno.
+- **[choix]** Rythmes non donnés : 3 téléportations (45 images) ; chute annoncée 1 s avec 7 trajets d'épines ; ruée 2,5 s,
+  comète toutes les 15 images ; 3 failles (4 en Revengeance) qui tirent toutes les 40 images ; phase 2 : 3 ruées de 1 s,
+  éventail de 15 épines (19) sur ±60°, pluie de comètes 3,3 s, mains aux bords de l'écran (épine et boule de feu toutes
+  les 25 images ; boules qui explosent après 600 px), tour du joueur à 520 px avec un fragment toutes les 12 images.
+  « Deux attaques à la fois » : une seconde attaque tirée au hasard ajoute sa traînée (explosions, comètes, anneaux
+  d'épines, fragments). Nox Ray : chargé 1,5 s, 2400 px, suit lentement le joueur, écran qui tremble (pas de vrai
+  « écran brisé ») ; il revient une fois par cycle sous le palier.
+- Chaos Constructs : sauts, écrasement toutes les 6 s, 9 épines toutes les 4 s, épines vers le joueur de plus en plus vite ;
+  **[technique]** pas de plateformes de brume. Master : un de plus et +33 % de vie (les autres détails Master non faits).
+- Voile de phase 2 : **[choix]** écran assombri de violet à 35 %. « Rock » (25 % de dégâts en plus dans les deux sens) :
+  pas fait (TODO).
+- Aftermath pas faits : Shadowspec Ore, Shadowspec Slimes, Sky Abyss (Esseric Ore) ; « tous les ennemis ont 50 % de vie en
+  plus et le double de dégâts » : en attente de ta décision (TESTS.md).
+
+### Lot du 01/12 (6) : Star Flare, Helios Partisan, Deicide, Chilled Soda Blade (`Content/Items/Weapons/Lot1201/EpilogueWeapons.cs`, `ChilledSodaBlade.cs`)
+
+Les deux modes ; recettes par WikiRecipes. « Embers of Duality » = God Slayer Inferno de Calamity (décision du lot BH).
+
+- **[choix]** Star Flare : portée de 50 blocs, durée infinie ; une tête céleste toutes les 20 images (2000 × les dégâts,
+  toujours critique, traverse les blocs). Source absente : la Starborn Princess (après Umbrus).
+- **[choix]** Helios Partisan : cycle de 3 utilisations (coup, coup, estoc) ; 3 diapasons à 50 % par coup ; estoc : rayon
+  de 1200 px qui suit le curseur 30 images ; Irradiated tant qu'elle est tenue. Rareté « C1 » inventée : 0. Sunscreamed
+  (sans page) : 150 PV/s, -20 défense (ennemi). L'animation de coup vers le haut n'est pas faite (coup normal).
+- **[choix]** Deicide : vitesse de 1 à 14 fois en 8 s de coups continus ; couronne : +30 % de dégâts de mêlée (la prose ; le
+  tooltip dit 22 %) ; mort à 60 s (« burst into soup ») ; tout repart à zéro après 1 s sans aucune arme utilisée ; balle
+  .22 Hornet à 22 × les dégâts quand la Rage s'active, arme en main.
+- Chilled Soda Blade : « {{key|open}} » = clic droit (le modèle Key : « Right Click ... Open / Activate »). **[choix]** Ruée de
+  400 px au plus (22 px/image, invulnérable pendant la ruée), arrêt à 80 px d'un ennemi, coup de 110 px à 150 % ;
+  Revengeance : Adrénaline pleine en 10 s tant qu'on la tient (bloquée 3 s après un coup reçu, à 0 quand on change
+  d'arme) ; la touche d'Adrenaline Mode annule le mode de Calamity et lance une vague à 300 % (3 s à pleine Adrénaline,
+  au moins 20 %) et After-School Sparring (8 s à pleine Adrénaline : taille × 1,5, dégâts +25 %, vitesse +25 %, coup
+  circulaire de 220 px) ; 30 s de recharge. Source absente : Forgotten Chest et Sea-Imbued Key (TODO).
+
 ### Blocs fabriqués (20/11, `tools/gen_items.py`)
 
 - **[technique]** Les blocs qu'une recette du wiki fabrique et dont le wiki montre le bloc posé sont générés comme les

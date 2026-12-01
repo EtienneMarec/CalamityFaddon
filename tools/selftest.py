@@ -8,6 +8,7 @@ Code de sortie : 0 si tout passe, 1 sinon.
 """
 import os
 import queue
+import re
 import subprocess
 import threading
 import time
@@ -60,7 +61,7 @@ def duplicate_classes():
             for f in files:
                 if f.endswith(".cs"):
                     text = open(os.path.join(dirpath, f), encoding="utf-8").read()
-                    for m in re.finditer(r"^\s*public (?:sealed )?class (\w+)\s*:\s*([\w.]+)", text, re.M):
+                    for m in re.finditer(r"^\s*public (?:sealed |abstract )?class (\w+)(?:<[^>]*>)?\s*:\s*([\w.]+)", text, re.M):
                         found.append((m.group(1), m.group(2).split(".")[-1], f))
     bases = {n: b for n, b, _ in found}
 
@@ -137,6 +138,16 @@ def run(mode):
         proc.kill()
     proc.wait()
     lines = [l for l in output if "[SELFTEST]" in l]
+    # tModLoader peut attraper l'erreur de chargement sans rien écrire dans la console (« Silently Caught Exception »),
+    # désactiver le mod et recharger les autres : l'erreur est alors seulement dans server.log
+    if not lines:
+        log = os.path.join(TML, "tModLoader-Logs", "server.log")
+        if os.path.exists(log):
+            text = open(log, encoding="utf-8", errors="replace").read()
+            i = text.find("An error occurred while loading CalamityFandom")
+            if i >= 0:
+                cause = re.search(r"System\.Exception: ([^\r\n]+)", text[i:])
+                failed = "chargement du mod en erreur (server.log) : " + (cause.group(1) if cause else text[i:i + 200])
     if failed or not lines:
         print("\n".join(output[-40:]))
         print("Le mod n'a pas chargé : " + (failed or "aucune sortie d'auto-test") + " (voir tModLoader-Logs/server.log)")
