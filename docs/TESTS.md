@@ -742,6 +742,19 @@ Lot du 01/12 (3) : Chip, Raggedy Plush, Complimentary Mint
       Raggedy Plush avec le Bandit ; Complimentary Mint après 50 défaites (Somewhat Fulfilled) ; Midas' Handshake après 50
       victoires ; répliques de la page ; se défend à la mitraillette
 
+## 34. Lot du 01/12 (4) : XP-00 Hypnos
+
+Lot du 01/12 (4) : Aergian Technistaff, Holographic Chessboard
+
+- [ ] **XP-00 Hypnos** (Codebreaker avec la Cooling Cell et une Bloody Vein dans l'emplacement des Power Cells, puis clic
+      droit) : cerveau sous le joueur, 12 neurones reliés à 4 Plugs ; protégé tant qu'un Plug vit ; éventail, mur qui
+      balaie, ruées avec neurones en cercle, neurones qui foncent ; Expert : Tesla Sphere qui suit, fils qui éclatent ;
+      phase 2 : neurones reliés par l'électricité, anneaux, ruée dans un cercle électrique, mur qui traverse ;
+      Revengeance : Berserk à 25 % puis rage
+- [ ] Taming (page) : Holographic Chessboard près de lui → problèmes de mat en deux
+- [ ] Aergian Technistaff : neurones autour de vous qui tirent ; clic droit maintenu 5 s : ils tournent vite et se relient,
+      relâché : l'anneau fonce sur les ennemis
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (01/12) **Pandora** : Taming proposé (30 notes d'instrument près d'elle ; 15 en Calamity++).

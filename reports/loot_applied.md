@@ -2,12 +2,12 @@
 
 _Généré par l'auto-test à partir de `WikiData/loot.json`._
 
-- 686 drops ajoutés sur 258 PNJ
+- 702 drops ajoutés sur 259 PNJ
 - 145 ajouts dans 31 sacs
 - 569 drops du wiki déjà présents dans le jeu (inchangés)
-- 146 drops avec leur condition (boss vaincu, biome, premier kill), dont 65 qui remplacent la règle du jeu
+- 147 drops avec leur condition (boss vaincu, biome, premier kill), dont 65 qui remplacent la règle du jeu
 - 37 drops à condition écrite en note que le jeu ne sait pas vérifier, non appliqués (voir `reports/loot.md`)
-- 74 PNJ du wiki absents du jeu, 84 objets introuvables
+- 73 PNJ du wiki absents du jeu, 86 objets introuvables
 
 ## Ajouts
 
@@ -254,6 +254,7 @@ _Généré par l'auto-test à partir de `WikiData/loot.json`._
 - **Wulfrum Mine** : Energy Core 5-5 à 100.0% ; Wulfrum Bar 10-15 à 100.0% ; Wulfrum Battery 1-1 à 7.0%
 - **Wulfrum Pylon** : Wulfrum Bar 2-3 à 100.0% ; Energy Core 1-1 à 100.0% ; Wulfrum Battery 1-1 à 7.0%
 - **Wulfrum Slime** : Wulfrum Bar 1-2 à 100.0% ; Gel 1-3 à 100.0%
+- **XP-00 Hypnos** : Exo Prism 24-32 à 100.0% (mode normal) ; Exo Prism 30-40 à 100.0% (Expert, direct) ; Draedon's Heart 1-1 à 100.0% (mode normal) ; Draedon's Heart 1-1 à 100.0% (Expert, direct) ; Exo Box 1-1 à 100.0% (mode normal) ; Exo Box 1-1 à 100.0% (Expert, direct) ; Draedon Mask 1-1 à 28.6% (mode normal) ; Draedon Mask 1-1 à 28.6% (Expert, direct) ; The Exo Mechs 1-1 à 100.0% [Always on first kill] (mode normal) ; The Exo Mechs 1-1 à 100.0% [Always on first kill] (Expert, direct) ; Neuraze 1-1 à 25.0% (mode normal) ; Neuraze 1-1 à 25.0% (Expert, direct) ; Aergian Technistaff 1-1 à 25.0% (mode normal) ; Aergian Technistaff 1-1 à 25.0% (Expert, direct) ; Planetarium 1-1 à 25.0% (mode normal) ; Planetarium 1-1 à 25.0% (Expert, direct)
 - **Yggdrasil Ent** : Profaned Shard 1-1 à 100.0% ; Unholy Essence 6-8 à 100.0% ; Pearlwood 56-230 à 100.0% ; Yggdrasil Core 1-1 à 20.0%
 - **Zombie** : Disgusting Meat 1-2 à 25.0% ; The Insacred Texts 1-1 à 5.0%
 - **Zombie** : Disgusting Meat 1-2 à 25.0% ; The Insacred Texts 1-1 à 5.0%
@@ -364,6 +365,8 @@ Crimson Slime Spawn (2), Plague Charger (2), Zombie (14), Demon Eye (8), Necroma
 - Hell Flare — 1
 - Hydrogen Mask — 1
 - Hydrogen Trophy — 1
+- Hypnos Mask — 1
+- Hypnos Trophy — 1
 - Ionogen Mask — 1
 - Ionogen Trophy — 1
 - Jane Wulfrum Mask — 1

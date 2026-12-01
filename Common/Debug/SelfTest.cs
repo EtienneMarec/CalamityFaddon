@@ -371,7 +371,7 @@ namespace CalamityFandom.Common.Debug
                 && Common.Taming.TamingSystem.Get("Crabulon").Calm == (plus ? 3600 : 0) && Common.Taming.TamingSystem.TaxGap == (plus ? 60 : 0)
                 && Common.Taming.TamingBees.Goal == (plus ? 40 : 100) && Common.Taming.TamingBees.HiveOnly == plus,
                 "Taming : difficulté de Calamity++ (Destroyer 8, Skeletron 3 mini-jeux, calme de Crabulon, taxes espacées)");
-            Expect(tames.Count == 61 && tames.All(t => t.Types.All(type => type > 0)), $"Taming : {tames.Count} boss apprivoisables");
+            Expect(tames.Count == 62 && tames.All(t => t.Types.All(type => type > 0)), $"Taming : {tames.Count} boss apprivoisables");
             Expect(new[] { ItemID.SlimeGun, ItemID.GelBalloon, ItemID.GreenSolution }.All(i => Common.Taming.TamingMethods.Shoot(i) > 0),
                 "Taming : projectiles du Slime Gun, du Sparkle Slime Balloon et de la Green Solution : "
                 + string.Join(", ", new[] { ItemID.SlimeGun, ItemID.GelBalloon, ItemID.GreenSolution }.Select(i => Common.Taming.TamingMethods.Shoot(i))));
@@ -895,6 +895,9 @@ namespace CalamityFandom.Common.Debug
                     && Content.NPCs.Snowman.BlackjackUI.PlayerWins(18, 23, false) && !Content.NPCs.Snowman.BlackjackUI.PlayerWins(21, 18, true),
                     "Black Jack : règles de la page (22, sauts, égalités au Snowman)");
             }
+            // XP-00 Hypnos (01/12) : butin (Planetarium, Aergian Technistaff), Taming aux échecs
+            foreach (string drop in new[] { "Planetarium", "Aergian Technistaff", "Neuraze" })
+                Expect(WikiLoot.Added.Any(a => a.npc == ModContent.NPCType<Content.NPCs.Hypnos.XP00Hypnos>() && a.what.Contains(drop)), $"XP-00 Hypnos lâche {drop}");
             // Pandora (01/12) : butin de l'infobox (Corrupt Hypno Flute, Mambel-Jambo, ses armes)
             foreach (string drop in new[] { "Corrupt Hypno Flute", "Mambel-Jambo", "Severed Eye.exe", "Fina's Gun", "Pandora's Chest" })
                 Expect(WikiLoot.Added.Any(a => a.what.Contains(drop)), $"Pandora lâche {drop}");

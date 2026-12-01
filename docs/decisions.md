@@ -3300,6 +3300,28 @@ Page Snowman (Chip, Raggedy Plush, Complimentary Mint) ; les deux modes.
   le Bandits Gift (récompense de la Raggedy Plush) n'a pas de page.
 - Feuille d'animation du Snowman faite de l'image unique du wiki (`docs/SPRITES.md`).
 
+### Lot du 01/12 (4) : XP-00 Hypnos (`Content/NPCs/Hypnos/`, `Content/Items/Weapons/Lot1201/AergianTechnistaff.cs`)
+
+Page XP-00 Hypnos ; écrit d'après la page seule ; les deux modes ; valeurs de l'infobox ; butin par WikiLoot (Planetarium,
+Aergian Technistaff, Neuraze, Exo Prism...).
+
+- Invocation (page) : Codebreaker avec l'Auric Quantum Cooling Cell et une Bloody Vein dans l'emplacement de la Draedon Power
+  Cell. **[choix]** Un clic droit sur la Codebreaker dans cet état l'appelle (l'interface de Calamity s'ouvre aussi) ; pas
+  de Draedon ni de monologue, pas de Rotting Eyeball pour revenir aux Exo Mechs, pas de Neural Activation Flare (sans page).
+- 4 Plugs (2 de chaque côté, 250 000 / 400 000 / 525 000 PV) de 3 neurones (2 en For the worthy) ; neurones invulnérables ;
+  tant qu'un Plug vit, champ de force sur le cerveau. Contact du cerveau seulement pendant ses ruées (« Hostile Contact »).
+- **[choix]** Durées et rythmes non donnés : 30 à 50 images entre deux attaques (moins en Revengeance, Death, rage) ; éventail
+  : arc de 190 px ; mur : 60 px entre neurones, balayage de ±420 px ; ruées : 3 (25 images de visée, vitesse 22) ; neurones
+  qui foncent : un toutes les 20 images depuis un coin ; éclats des fils (Expert) : un neurone toutes les 15 images.
+  Phase 2 : points au hasard dans 1300 × 760 px ; anneaux de 300 px ; mur qui traverse en 80 images ; Berserk : spirale de
+  650 px en 90 images, explosion de 480 px (dégâts des lasers rouges × 1,5). Électricité entre neurones : dégâts de contact
+  des neurones, Electrified 2 s. Rage : vitesse × 1,25, durées × 0,7, lasers rouges.
+- **[technique]** Pas fait : ciel gris et éclairs, enrage par la Rod of Discord, Draedon.
+- **[choix]** Aergian Technistaff : une place de sbire par neurone, tir toutes les 30 images ; charge complète en 5 s ;
+  anneau lancé 3 s, contact à 300 %.
+- Taming (page) : « Defeat Hypnos at chess » : le Holographic Chessboard près de lui, problèmes de mat en deux (prévus depuis
+  le 31/10 dans le module d'échecs).
+
 ### Blocs fabriqués (20/11, `tools/gen_items.py`)
 
 - **[technique]** Les blocs qu'une recette du wiki fabrique et dont le wiki montre le bloc posé sont générés comme les

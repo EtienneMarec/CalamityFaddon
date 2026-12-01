@@ -33,10 +33,16 @@ namespace CalamityFandom.Content.Items.Taming
         {
             if (player.whoAmI != Main.myPlayer)
                 return true;
-            // TODO : XP-00 Hypnos (boss inventé, à créer) -> mats en deux
             NPC mob = null;
             foreach (var npc in Main.ActiveNPCs)
             {
+                // XP-00 Hypnos (01/12) : mats en deux
+                if (npc.type == ModContent.NPCType<NPCs.Hypnos.XP00Hypnos>() && npc.Distance(player.Center) < 3000f
+                    && !TamingSystem.Untamable.Contains(NPCs.Hypnos.XP00Hypnos.TamingKey))
+                {
+                    ChessUISystem.Open(NPCs.Hypnos.XP00Hypnos.TamingKey, true, npc);
+                    return true;
+                }
                 if (npc.type == NPCID.BrainofCthulhu && npc.Distance(player.Center) < 3000f && !TamingSystem.Untamable.Contains("Brain of Cthulhu"))
                 {
                     ChessUISystem.Open("Brain of Cthulhu", false, npc);

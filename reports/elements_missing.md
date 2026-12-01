@@ -2,7 +2,7 @@
 
 _Généré par l'auto-test._ Contenu pas encore créé, ou nom différent.
 
-## PNJ (48)
+## PNJ (47)
 
 - Aetherial Guardian, Olistene
 - Amazon
@@ -50,14 +50,12 @@ _Généré par l'auto-test._ Contenu pas encore créé, ou nom différent.
 - Void Hydra
 - XB-10 HuY
 - XC-39 "Oizys"
-- XP-00 Hypnos
 - Youkai Miko
 
-## Objets (35)
+## Objets (34)
 
 - AAMG "Disperse"
 - Aegis Core
-- Aergian Technistaff
 - Aquatic Shardstone
 - Bloodinator 1
 - Bundle o' Bones

@@ -5845,6 +5845,16 @@ Items: {
 		DisplayName: Complimentary Mint
 		Tooltip: Grants Somewhat Fulfilled
 	}
+
+	AergianTechnistaff: {
+		DisplayName: Aergian Technistaff
+		Tooltip:
+			'''
+			Summons an orbital Aergia Neuron
+			Holding right click causes the orbit to accelerate
+			Once fully charged, the ring can be thrown to chase enemies
+			'''
+	}
 }
 
 Projectiles: {
@@ -6719,6 +6729,25 @@ Projectiles: {
 	BronzePlasmaLaser: {
 		DisplayName: Plasma Laser
 	}
+
+	SmallAergiaNeuron: {
+		DisplayName: Aergia Neuron
+	}
+	AergianPulse: {
+		DisplayName: Blue Exo Pulse Laser
+	}
+	BlueExoPulseLaser: {
+		DisplayName: Blue Exo Pulse Laser
+	}
+	RedExoPulseLaser: {
+		DisplayName: Red Exo Pulse Laser
+	}
+	LargeTeslaSphere: {
+		DisplayName: Large Tesla Sphere
+	}
+	NeuronBlast: {
+		DisplayName: Neuron Explosion
+	}
 }
 
 Stamina.Gauge: Stamina: {0}/{1}
@@ -7394,6 +7423,11 @@ Buffs: {
 		DisplayName: Somewhat Fulfilled
 		Description: Puny improvements to all stats
 	}
+
+	AergianNeuronBuff: {
+		DisplayName: Aergia Neuron
+		Description: The Aergia Neurons orbit around you
+	}
 }
 
 Modes: {
@@ -7797,6 +7831,17 @@ NPCs: {
 			Midas: Wow, you really are a winner aintcha? Tell you what, I've got somethin a big dog like you might find useful. Ain't gonna be cheap, of course...
 			IcicleRing: Huh? What's that on your finger? Hey, that's my ring! You can keep it, I don't need it anymore. Always hurt my branches whenever I put it on.
 		}
+	}
+
+	XP00Hypnos: {
+		DisplayName: XP-00 Hypnos
+		Bestiary: A cerebral dreadnaught, and quite possibly one of Draedon's finest creations. While the usage of gray matter is questionable, the feat of getting a brain to interface with cybernetics is impressive.
+	}
+	HypnosPlug: {
+		DisplayName: XP-00 Hypnos Plug
+	}
+	AergiaNeuron: {
+		DisplayName: XP-00 Hypnos Aergia Neuron
 	}
 }
 

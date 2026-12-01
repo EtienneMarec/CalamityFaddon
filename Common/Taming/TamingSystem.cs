@@ -143,6 +143,9 @@ namespace CalamityFandom.Common.Taming
             Add("Desert Scourge", 180, 0, ModContent.NPCType<DesertScourgeHead>(), ModContent.NPCType<DesertScourgeBody>(), ModContent.NPCType<DesertScourgeTail>());
             Add("Eye of Cthulhu", 30, 0, NPCID.EyeofCthulhu);
             Add("Crabulon", 1, 0, ModContent.NPCType<Crabulon>());
+            // « Defeat Hypnos at chess » : Holographic Chessboard, mats en deux (Chess/ChessUI.cs)
+            Add(Content.NPCs.Hypnos.XP00Hypnos.TamingKey, Chess.ChessSession.DefaultNeeded, 2, ModContent.NPCType<Content.NPCs.Hypnos.XP00Hypnos>(),
+                ModContent.NPCType<Content.NPCs.Hypnos.HypnosPlug>(), ModContent.NPCType<Content.NPCs.Hypnos.AergiaNeuron>());
             // « Beat the Brain of Cthulhu at chess using the Holographic Chessboard » : 3 problèmes (Chess/ChessUI.cs)
             Add("Brain of Cthulhu", Chess.ChessSession.DefaultNeeded, 0, NPCID.BrainofCthulhu, NPCID.Creeper);
             Add("Eater of Worlds", 3, 0, NPCID.EaterofWorldsHead, NPCID.EaterofWorldsBody, NPCID.EaterofWorldsTail);

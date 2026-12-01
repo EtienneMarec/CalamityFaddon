@@ -11,7 +11,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Ace's Low — addon: Calamity: Community Remix
 - [x] Acid Bow
 - [x] Acidic Rain Barrel
-- [ ] Aergian Technistaff — addon: Hypnos in Calamity
+- [x] Aergian Technistaff — addon: Hypnos in Calamity
 - [ ] Aeries
 - [x] Aero Bolt — addon: Calamity: Community Remix
 - [x] Aflaming Crystalliser
@@ -997,7 +997,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [ ] Wulfrum Megamechwyrm — addon: Calamity: Community Remix
 - [ ] XB-10 HuY — pas de sprite
 - [ ] XC-39 "Oizys" — stub; addon: Calamity: Community Remix
-- [ ] XP-00 Hypnos
+- [x] XP-00 Hypnos
 - [ ] Xernocaloxusatros — addon: Wrath of the Mammoth
 - [x] Yharim Worm
 
