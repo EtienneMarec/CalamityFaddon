@@ -6158,6 +6158,11 @@ Items: {
 		DisplayName: Pink Tiled Wall Unsafe
 		Tooltip: ""
 	}
+
+	DiscordianSigil: {
+		DisplayName: Discordian Sigil
+		Tooltip: Summons a chaotic flying Alicorn mount
+	}
 }
 
 Projectiles: {
@@ -7228,6 +7233,10 @@ Projectiles: {
 	DrunkPrincessBolt: {
 		DisplayName: Bolt
 	}
+
+	AlicornCharge: {
+		DisplayName: Alicorn
+	}
 }
 
 Stamina.Gauge: Stamina: {0}/{1}
@@ -7936,6 +7945,11 @@ Buffs: {
 		DisplayName: Envoidment
 		Description: Omnia ad nihilum
 	}
+
+	AlicornBuff: {
+		DisplayName: Alicorn
+		Description: Flying away!
+	}
 }
 
 Modes: {
@@ -8623,6 +8637,7 @@ Taming: {
 }
 
 Conditions: {
+	DiscordianSigil: While Permafrost's Concoction is equipped or under Fluorescent Vodka
 	DraedonsRemote: Summoned with Draedon's Remote
 	HasMagnum: When you carry a Magnum or a Lightning Hawk
 	HasBazooka: When you have a Bazooka

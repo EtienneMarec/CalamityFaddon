@@ -909,6 +909,12 @@ namespace CalamityFandom.Common.Debug
             // Coverings (01/12, lot 11)
             foreach (string w in new[] { "Determination Breaker", "Brain of the Legendary", "Jewel Core", "Void Artifact", "Butcher's Glove" })
                 Expect(WikiRecipes.ResolveItem(w) > 0, $"{w} trouvable par son nom");
+            // Lot 16 (01/12) : Discordian Sigil (Alicorn), lâché par The Devourer of Gods
+            int sigilType = ModContent.ItemType<Content.Legacy.Items.Mounts.DiscordianSigil>();
+            Expect(WikiRecipes.ResolveItem("Discordian Sigil") == sigilType, "Discordian Sigil trouvable par son nom");
+            Expect(Main.ItemDropsDB.GetRulesForNPCID(ModContent.NPCType<CalamityMod.NPCs.DevourerofGods.DevourerofGodsHead>(), false)
+                .OfType<ItemDropWithConditionRule>().Any(r => r.itemId == sigilType), "The Devourer of Gods lâche le Discordian Sigil (sous condition)");
+            Expect(Mount.mounts[ModContent.MountType<Content.Legacy.Items.Mounts.AlicornMount>()].dashSpeed > 20f, "Alicorn : 107 mph au sol");
             // Lot 15 (01/12) : murs de Donjon dangereux, Drunk Princess
             foreach (string w in new[] { "Blue Brick Wall Unsafe", "Green Slab Wall Unsafe", "Pink Tiled Wall Unsafe" })
                 Expect(WikiRecipes.ResolveItem(w) > 0, $"{w} trouvable par son nom");

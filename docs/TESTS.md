@@ -867,6 +867,15 @@ Lot du 01/12 (15) : Blue Brick Wall Unsafe, Green Slab Wall Unsafe, Pink Tiled W
       bouton « Death Count » ; se défend avec un rayon cyan et rose qui tire de petits éclairs ; pendant une Blood Moon,
       une réplique sur quatre gifle le joueur (moitié de ses PV)
 
+## 46. Lot du 01/12 (16) : Discordian Sigil
+
+Lot du 01/12 (16) : Discordian Sigil, Permafrost's Concoction, Fluorescent Vodka
+
+- [ ] Alicorn : très rapide au sol, vole environ 8 s, pas de double saut ; Bas + Saut en l'air = planer ; à pleine vitesse
+      au sol, touche les ennemis pour environ 800 dégâts ; immobile 20 s : piétine sur place
+- [ ] Monter fait disparaître la Drunk Princess, descendre la fait réapparaître près du joueur
+- [ ] The Devourer of Gods lâche le sigil si on a le Permafrost's Concoction équipé ou qu'on est sous Fluorescent Vodka
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (01/12) **Après Umbrus** : la page dit que « tous les ennemis ont 50 % de vie en plus et le double de dégâts ». Pas

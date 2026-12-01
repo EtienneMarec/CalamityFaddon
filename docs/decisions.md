@@ -3517,11 +3517,26 @@ valeurs du wiki ; les deux modes.
     *Names*). Le nom (Cirrus) et les répliques viennent du code d'origine de Calamity, à l'identique. Rien de ce
     vandalisme n'est repris, dans aucun mode.
   - [choix] Répliques du vieux code retirées : la liste des donateurs (absente de Calamity 2.2.2). Les répliques sur la
-    « special bottle » apparaissent si le joueur a le **Discordian Sigil** (la page Fabsol redirige vers lui ; pas encore
-    porté).
+    « special bottle » apparaissent si le joueur a le **Discordian Sigil** (la page Fabsol redirige vers lui).
   - [technique] Death Count : compteur propre au mod (celui de Calamity n'existe plus), qui part de 0 sur un personnage
     existant. Seuils et textes du vieux code.
   - [technique] Rayon et éclairs redessinés en segments (le vieux code utilisait les primitives de Calamity).
+  - Les deux modes sont identiques.
+
+### Discordian Sigil (01/12, lot 16)
+
+- Mount de l'ancien objet « Princess Spirit in a Bottle » de Calamity (page Fabsol → Discordian Sigil), valeurs de la
+  page : 19 d'utilisation, 60 or, rareté 14, vol 8,33 s (500 ticks), pas de double saut, planer avec Bas + Saut.
+  - [choix] Vitesses : 107 mph au sol = vitesse de course 20,9 (1 pixel/tick ≈ 5,11 mph) ; 61 mph en montée = vitesse de
+    saut 11,9.
+  - [choix] Charge : 800 dégâts d'invocateur (bonus du joueur appliqués) au contact, au sol et à au moins 90 % de la
+    vitesse maximale ; un même ennemi est touché au plus toutes les 0,5 s.
+  - **[choix] Butin contradictoire** : la page du sigil dit « Permafrost's Concoction équipé », celle de The Devourer of
+    Gods « sous Fabsol's Vodka » (ancien nom de la Fluorescent Vodka). Les deux conditions marchent (100 %).
+  - [choix] Code d'origine gardé (le wiki n'en dit rien) : monter fait disparaître Cirrus (Drunk Princess), descendre la
+    fait revenir près du joueur ; +10 % de dégâts sous Fluorescent Vodka.
+  - [choix] Prance après 20 s immobile (Trivia) : la feuille n'a pas d'image dédiée, ce sont les pas de la course, sur
+    place et au ralenti.
   - Les deux modes sont identiques.
 
 ### Blocs fabriqués (20/11, `tools/gen_items.py`)
