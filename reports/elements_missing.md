@@ -50,7 +50,7 @@ _Généré par l'auto-test._ Contenu pas encore créé, ou nom différent.
 - XC-39 "Oizys"
 - Youkai Miko
 
-## Objets (30)
+## Objets (28)
 
 - AAMG "Disperse"
 - Aegis Core
@@ -59,7 +59,6 @@ _Généré par l'auto-test._ Contenu pas encore créé, ou nom différent.
 - Bundle o' Bones
 - Butcher's Glove
 - Deadflower
-- Deck of Souls
 - Divine Hunters Staff
 - Edgeterrence
 - Genisis
@@ -75,7 +74,6 @@ _Généré par l'auto-test._ Contenu pas encore créé, ou nom différent.
 - Plagued Minecart
 - Quantum Flahium Militia Device
 - Rampart of Deicide
-- Regeterrence
 - Rusty Flamethrower
 - The Inflator's Controller
 - The King's Gambit

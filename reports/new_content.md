@@ -110,7 +110,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Dart Sun — addon: Calamity: Tales of the Aquatic
 - [x] Dead Star's Laser Rifle — addon: Tranquility Mod
 - [x] Death-Needle Stinger — addon: Calamity: Community Remix
-- [ ] Deck of Souls — pas de sprite; addon: Apotheosis and Friends
+- [x] Deck of Souls — pas de sprite; addon: Apotheosis and Friends
 - [x] Decomposition
 - [x] Decreator — addon: Calamity: Tales of the Aquatic
 - [x] Deeepscale Bomb
@@ -710,7 +710,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Ravenous Soul Artifact
 - [x] Red Bow
 - [x] Red Wings
-- [ ] Regeterrence — addon: Calamity: Tales of the Aquatic
+- [x] Regeterrence — addon: Calamity: Tales of the Aquatic
 - [x] Rusty Medallion
 - [x] Sanguined Catarachedrae — addon: Calamity: Tales of the Aquatic
 - [x] Sea Shell
@@ -1551,7 +1551,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [ ] Discordian Sigil
 - [ ] Flame Cube — addon: Catalyst
 - [ ] Mantis Leg Plate — addon: Calamity: Tales of the Aquatic
-- [ ] Plague Station — addon: Catalyst
+- [x] Plague Station — addon: Catalyst
 - [ ] Plagued Minecart — addon: Calamity: Community Remix
 
 ## Key (3)

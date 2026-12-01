@@ -2,11 +2,11 @@
 
 _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.json`._
 
-- 1859 objets dont les recettes ont changé : 1057 recettes modifiées, 918 créées
+- 1864 objets dont les recettes ont changé : 1058 recettes modifiées, 922 créées
 - 29 recettes du jeu absentes du wiki conservées (ex. recettes inverses mur → bloc) ; désactivées en Full Fandom
 - 357 recettes du wiki déjà identiques au jeu
 - 68 transmutations Shimmer ajoutées
-- 29 noms introuvables (contenu à créer ou nom à corriger), qui bloquent 31 recettes
+- 25 noms introuvables (contenu à créer ou nom à corriger), qui bloquent 27 recettes
 
 ## Recettes changées
 
@@ -38,6 +38,7 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Abysscent Pistol | (nouvelle) | 1 Aquarel Pistol, 10 Cosmilite Bar, 50 Lumenyl, 5 Reaper Tooth, 20 Yharim Bar, 25 Ectoplasm @ CosmicAnvil → 1 |
 | Acceleration Round | (nouvelle) | 150 Musket Ball, 1 Essence of Law @ Anvils → 150 |
 | Accidated Reactive Core | (nouvelle) | 2 Accidated Reactive Essence, 1 Stiriatic Bar, 5 Stardust Fragment, 5 Core of Babil @ AquaticHypercomputerFinished → 1 |
+| Ace's High | 1 Revolver, 1 Claret Cannon, 1 Fantasy Talisman, 5 Auric Bar @ CosmicAnvil → 1 | 1 Ace's Low, 1 Claret Cannon, 1 Revolver, 1 Deck of Souls, 5 Auric Bar @ CosmicAnvil → 1 |
 | Ace's Low | (nouvelle) | 10 Any Iron Bar, 2 Victide Bar, 3 Sapphire @ Anvils → 1 |
 | Acid Dye | (nouvelle) | 2 Bottled Water, 1 Murky Paste @ DyeVat → 2 |
 | Acid Gun | 15 Acidwood, 12 Sulphuric Scale @ Anvils → 1 | 10 Sulphuric Scale, 35 Acidwood @ Anvils → 1 |
@@ -252,6 +253,7 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Bloodplate | (nouvelle) | 1 Bloody Vein, 70 Obsidian @ Hellforge → 100 |
 | Bloodplate | (nouvelle) | 1 Blood Sample, 3 Obsidian @ Hellforge → 3 |
 | Bloodplate | (nouvelle) | 1 Blood Orb, 3 Obsidian @ Hellforge → 3 |
+| Bloodred Alliance | (nouvelle) | 1 Core of the Blood God, 1 Blood Element, 1 Regeterrence, 2500 Blood Orb, 22 Ashes of Annihilation @ DemonAltar → 1 |
 | Bloodred Reactive Core | (nouvelle) | 2 Bloodred Reactive Essence, 1 Stiriatic Bar, 5 Solar Fragment, 5 Core of Sunlight @ AquaticHypercomputerFinished → 1 |
 | Bloodsoaked Crasher | 1 Crushsaw Crasher, 25 Bloodstone, 10 Blood Orb @ MythrilAnvil → 1 | 1 Crushsaw Crasher, 12 Bloodstone Bar, 5 Unholy Blood Cells @ LunarCraftingStation → 1 |
 | Bloodstained Glove | (nouvelle) | 5 Blood Sample, 4 Vertebra, 4 Crimtane Bar @ DemonAltar → 1 |
@@ -486,6 +488,7 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Death Valley Duster | 1 Spell Tome, 25 Sturdy Fossil, 2 Ancient Cloth @ Bookcases → 1 | 1 Tradewinds, 5 Any Adamantite Bar, 25 Sturdy Fossil, 1 Forbidden Fragment, 5 Desert Feather @ Bookcases → 1 |
 | Death Whistle | 15 Solar Tablet Fragment, 25 Lihzahrd Brick @ DemonAltar → 1 | 1 Skull, 500 Mud Block @ MythrilAnvil → 1 |
 | Deathstare Rod | (nouvelle) | 1 Black Lens, 10 Lens @ Anvils → 1 |
+| Deck of Souls | (nouvelle) | 10 Solar Veil, 5 Silk, 5 Ectoplasm @ MythrilAnvil → 1 |
 | Decreator | (nouvelle) | 10 Lethal Disease Canister, 1 Pestilent Defiler @ AquaticHypercomputerFinished → 1 |
 | Decryption Computer | 18 Mysterious Circuitry, 10 Dubious Plating, 100 Wire, 10 Any Copper Bar, 15 Glass @ Anvils → 1 | 10 Dubious Plating, 10 Any Copper Bar, 15 Glass @ Anvils → 1 |
 | Deeepscale Bomb | (nouvelle) | 1 Bomb, 1 Depth Cells, 1 Lumenyl @ main → 1 |
@@ -647,6 +650,7 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Executioner's Blade | 10 Cosmilite Bar @ CosmicAnvil → 1 | 12 Cosmilite Bar @ CosmicAnvil → 1 |
 | Exif Fist | (nouvelle) | 1 Fracturing Fist, 1 Feral Claws, 20 Fallen Star, 5 Aureus Cell @ MythrilAnvil → 1 |
 | Exo Avalon | (nouvelle) | 25 Phantoplasm, 25 Conquest Fragment, 25 Aureus Cell, 1 Dualpoon, 1 Starfall, 10 Elemental Bar, 5 Galactica Singularity, 5 Life Alloy, 5 Luminite Bar @ LunarCraftingStation → 1 |
+| Exo Box | (nouvelle) | 1 Plague Station, 14 Exo Prism, 10 Soul of Plight @ DraedonsForge → 1 |
 | Exo Candelabra | 5 Exo Plating, 3 Torch @ DraedonsForge → 1 | 5 Exo Plating, 3 Draedon Power Cell @ DraedonsForge → 1 |
 | Exo Candle | 4 Exo Plating, 1 Torch @ DraedonsForge → 1 | 4 Exo Plating, 1 Draedon Power Cell @ DraedonsForge → 1 |
 | Exo Chandelier | 4 Exo Plating, 4 Torch, 1 Chain @ DraedonsForge → 1 | 4 Exo Plating, 4 Draedon Power Cell, 1 Chain @ DraedonsForge → 1 |
@@ -1301,6 +1305,7 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Ram's Revenge | (nouvelle) | 1 Plasma Rod, 5 Luminite Bar, 10 Crystal Shard @ LunarCraftingStation → 1 |
 | Rampart of Deities | 1 Frozen Shield, 1 Deific Amulet, 5 Auric Bar, 4 Ascendant Spirit Essence @ CosmicAnvil → 1 | 1 Frozen Shield, 1 Deific Amulet, 1 Rusty Medallion, 1 Amidias' Pendant, 5 Galactica Singularity, 10 Divine Bar, 10 Cosmilite Bar, 4 Ascendant Spirit Essence, 4 Yharim Bar @ CosmicAnvil → 1 |
 | Ravenous Soul Artifact | (nouvelle) | 25 Bloodplate, 5 Sulfuric Scale, 25 Exodium Cluster @ DemonAltar → 1 |
+| Raw Miracle | (nouvelle) | 1 Exoblade, 1 Exo Gladius, 1 Gravitonomy Pike, 1 Heavenly Gale, 1 Axisdriver, 1 Magnomaly Cannon, 1 Photoviscerator, 1 Exactory Dartshooter, 1 Subsuming Vortex, 1 Vivid Clarity, 1 Cosmic Immaterializer, 1 Skyalcon Spallation, 1 Miracle Smacker, 1 Celestus, 1 Supernova, 1 Exodimus, 1 Quintessence Cannon, 1 Braxaxe, 1 The Godfather @ DraedonsForge → 1 |
 | Reactive Pickaxe | (nouvelle) | 5 Waterfreeze Reactive Core, 5 Accidated Reactive Core, 5 Bloodred Reactive Core, 5 Noctic Reactive Core @ AquaticHypercomputerFinished → 1 |
 | Reaper Tooth Necklace | 1 Sand Shark Tooth Necklace, 6 Reaper Tooth, 20 Depth Cells @ TinkerersWorkbench → 1 | 1 Sand Shark Tooth Necklace, 6 Reaper Tooth, 15 Depth Cells, 15 Lumenyl, 5 Tenebris @ TinkerersWorkbench → 1 |
 | Reassembled Electronics | (nouvelle) | 5 Charged Wulfrum Battery, 1 Enhanced Plasma Drive Core, 25 Infected Armor Plating, 25 Dubious Plating, 25 Mysterious Circuitry @ MythrilAnvil → 1 |
@@ -2002,7 +2007,6 @@ Acid Dye, Adamantite Forge, Aglet, Ammo Reservation Potion (ancienne gardée), A
 - objet : Auric Sludge Remnant — 1
 - objet : Clotted Gel — 1
 - objet : Decayed Flahium — 1
-- objet : Deck of Souls — 1
 - objet : Exotic Bundle of Balloons — 1
 - objet : Flah Seeds — 1
 - objet : Green Demon Head — 1
@@ -2012,12 +2016,9 @@ Acid Dye, Adamantite Forge, Aglet, Ammo Reservation Potion (ancienne gardée), A
 - objet : Musket Undertaker — 1
 - objet : Ogsculian Burrower Banner — 1
 - objet : Particle Accelerator — 1
-- objet : Plague Station — 1
 - objet : Q.C.S.T.T. — 1
-- objet : Regeterrence — 1
 - objet : Sanctified Spark — 1
 - objet : Sharanga — 1
-- objet : Skyalcon Spallation — 1
 - objet : Spirit of the Nightmare — 1
 - objet : The Inflator's Controller — 1
 - objet : The King's Gambit — 1

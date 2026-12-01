@@ -787,6 +787,17 @@ Lot du 01/12 (7) : Divine Core, Deimos Plushie
       la Star Flare
 - [ ] Deimos Plushie se pose (3 × 3) ; Divine Core dans la recette du Profaned Soul Crystal
 
+## 38. Lot du 01/12 (8) : objets qui bloquaient des recettes
+
+Lot du 01/12 (8) : Plague Station, Regeterrence, Deck of Souls, Skyalcon Spallation
+
+- [ ] Plague Station : trône volant rapide dans toutes les directions ; Maj gauche plus vite, Maj droite (touche de Calamity)
+      plus lentement ; traverse l'eau et les toiles
+- [ ] Regeterrence (Revengeance) : 4 points rouges au-dessus de la tête ; un coup reçu est divisé par deux et lâche des boules
+      de feu ; X écrase une cartouche (boules plus fortes, furtivité) ; 20 s pour réparer
+- [ ] Deck of Souls : talismans qui se collent (3 par ennemi) et lâchent des âmes ; furtive : âmes sur le trajet
+- [ ] Skyalcon Spallation : drone qui tire des lasers (Miracle Blight)
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (01/12) **Après Umbrus** : la page dit que « tous les ennemis ont 50 % de vie en plus et le double de dégâts ». Pas

@@ -131,6 +131,8 @@ de la Galileo Gladius (`CrescentMoonProj`), lames de Cosmic Shiv, Galileo Gladiu
 
 - [ ] **Starborn Princess** (PNJ) : image fixe du wiki, feuille de 25 images faite de cette image.
 
+- [ ] **Deck of Souls** : pas d'icône d'objet sur le wiki ; provisoirement l'image du Phantom Talisman.
+
 ## Images du wiki impossibles à récupérer
 
 - [ ] `AAMG "Disperse"`, `HPST "Malign"`, `OPFT "Sublimate"` (refusées par le CDN de Fandom) et `Moai.jpg` (sans fichier).

@@ -5904,6 +5904,42 @@ Items: {
 			'It's soft!'
 			'''
 	}
+
+	PlagueStation: {
+		DisplayName: Plague Station
+		Tooltip:
+			'''
+			Materializes a somewhat comfortable and decently agile flying Plague Throne
+			Hold Exo Chair Speed Up while sitting in the throne to move faster
+			And hold Exo Chair Slow Down to move slower
+			A cozy gamer is a menacing gamer
+			'''
+	}
+	Regeterrence: {
+		DisplayName: Regeterrence
+		Tooltip:
+			'''
+			Doubles your health
+			Converts half of your health into soul canisters
+			Getting hit will open a canister, decreasing the attack's damage and releasing bloody fireballs
+			Press Destroy to crush a canister, releasing stronger fireballs and increasing your Spy potential
+			After being crushed, the canister will need 20 seconds to be fixed
+			'Remnant.'
+			'''
+	}
+	DeckofSouls: {
+		DisplayName: Deck of Souls
+		Tooltip:
+			'''
+			Fires high velocity talismans that ignore gravity
+			Talismans attach to enemies, causing them to release lost souls
+			Stealth strikes release more souls and leave behind souls as they travel
+			'''
+	}
+	SkyalconSpallation: {
+		DisplayName: Skyalcon Spallation
+		Tooltip: Summons a drone that fires lasers that inflict Miracle Blight
+	}
 }
 
 Projectiles: {
@@ -6856,6 +6892,22 @@ Projectiles: {
 	HolySpear: {
 		DisplayName: Holy Spear
 	}
+
+	RegeterrenceFireball: {
+		DisplayName: Bloody Fireball
+	}
+	PhantomTalisman: {
+		DisplayName: Phantom Talisman
+	}
+	LostSoul: {
+		DisplayName: Lost Soul
+	}
+	SkyalconDrone: {
+		DisplayName: Skyalcon Drone
+	}
+	SkyalconLaser: {
+		DisplayName: Laser
+	}
 }
 
 Stamina.Gauge: Stamina: {0}/{1}
@@ -7545,6 +7597,15 @@ Buffs: {
 	AfterSchoolSparring: {
 		DisplayName: After-School Sparring
 		Description: If you assume I'm all soft, then you'll pay dearly!
+	}
+
+	PlagueChairBuff: {
+		DisplayName: Plague Chair
+		Description: Riding a mildly physics adhering throne
+	}
+	SkyalconDroneBuff: {
+		DisplayName: Skyalcon Drone
+		Description: The drone fights for you
 	}
 }
 
@@ -8691,6 +8752,8 @@ Transmog: {
 }
 
 Keybinds: {
+	ExoChairSpeedUp.DisplayName: Exo Chair Speed Up
+	RegeterrenceDestroy.DisplayName: Destroy
 	ButterflyRelease.DisplayName: Butterfly Release
 	ElderBerryDash.DisplayName: Elder Berry Dash
 	ArcanoidOrb.DisplayName: Arcanoid Orb

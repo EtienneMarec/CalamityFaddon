@@ -895,6 +895,10 @@ namespace CalamityFandom.Common.Debug
                     && Content.NPCs.Snowman.BlackjackUI.PlayerWins(18, 23, false) && !Content.NPCs.Snowman.BlackjackUI.PlayerWins(21, 18, true),
                     "Black Jack : règles de la page (22, sauts, égalités au Snowman)");
             }
+            // Lot 01/12 (8) : objets qui bloquaient des recettes
+            foreach (string w in new[] { "Plague Station", "Regeterrence", "Deck of Souls", "Skyalcon Spallation" })
+                Expect(WikiRecipes.ResolveItem(w) > 0, $"{w} trouvable par son nom");
+            Expect(WikiLoot.Added.Any(a => a.what.Contains("Plague Station")), "The Plaguebringer Goliath lâche la Plague Station");
             // Starborn Princess (01/12) : boutique, Transmogrification, objets débloqués
             var princessShop = new Item[40];
             ModContent.GetInstance<Content.NPCs.StarbornPrincess.StarbornPrincess>().ModifyActiveShop(Content.NPCs.StarbornPrincess.StarbornPrincess.ShopName, princessShop);

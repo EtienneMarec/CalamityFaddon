@@ -3386,6 +3386,23 @@ Page Starborn Princess (et Divine Core, Deimos Plushie, Star Flare) ; les deux m
 - Divine Core (sert au Profaned Soul Crystal) ; Deimos Plushie : meuble de 3 × 3 (image posée du wiki découpée en tuiles).
 - Feuille d'animation faite de l'image unique du wiki (`docs/SPRITES.md`).
 
+### Lot du 01/12 (8) : objets qui bloquaient des recettes (`Content/Items/Lot1201b/MissingItems1201.cs`)
+
+Plague Station, Regeterrence, Deck of Souls, Skyalcon Spallation (noms introuvables de `reports/recipes.md`) ; les deux modes.
+
+- Plague Station : trône volant, 51 mph ≈ 20 px par image dans toutes les directions ; **[technique]** « Exo Chair Slow
+  Down » = la touche de Calamity, « Exo Chair Speed Up » = touche de ce mod (Calamity n'a que la première) ; traverse les
+  liquides et les toiles. Lâché par The Plaguebringer Goliath (WikiLoot).
+- **[choix]** Regeterrence (Revengeance seulement) : 4 cartouches d'un huitième de la vie doublée chacune — la vie maximale
+  ne change donc pas ; tant qu'une cartouche est intacte, un coup est divisé par deux et l'ouvre (4 boules à 300 + 50 % du
+  coup) ; touche « Destroy » (X) : écrase une cartouche (8 boules à 2 × (300 + 10 % de la vie max), +25 % de furtivité) ;
+  réparation en 20 s ; cartouches affichées en points rouges au-dessus de la tête. Sources (Hemogoblin Shark, Blood Eel) :
+  TODO.
+- **[choix]** Deck of Souls : une âme toutes les 40 images pendant 6 s (deux en frappe furtive) ; âmes de trajet toutes les
+  6 images ; icône : l'image du talisman (pas d'icône sur le wiki, `docs/SPRITES.md`).
+- **[choix]** Skyalcon Spallation : la page n'a pas d'infobox ; 420 dégâts, 10 de mana, rareté 15, 30 or, une place ; drone
+  dessiné avec l'image de l'objet, laser toutes les 20 images, Miracle Blight 3 s.
+
 ### Blocs fabriqués (20/11, `tools/gen_items.py`)
 
 - **[technique]** Les blocs qu'une recette du wiki fabrique et dont le wiki montre le bloc posé sont générés comme les
