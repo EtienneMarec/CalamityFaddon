@@ -1602,7 +1602,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 
 ## Junk (1)
 
-- [ ] Decayed Flahium
+- [x] Decayed Flahium
 
 ## Fixable Item (1)
 
@@ -1614,7 +1614,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 
 ## Seeds (1)
 
-- [ ] Flah Seeds
+- [x] Flah Seeds
 
 ## Background Object (1)
 

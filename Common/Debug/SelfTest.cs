@@ -909,6 +909,14 @@ namespace CalamityFandom.Common.Debug
             // Coverings (01/12, lot 11)
             foreach (string w in new[] { "Determination Breaker", "Brain of the Legendary", "Jewel Core", "Void Artifact", "Butcher's Glove" })
                 Expect(WikiRecipes.ResolveItem(w) > 0, $"{w} trouvable par son nom");
+            // Lot 17 (01/12) : Flah (herbe), Flah Seeds, Decayed Flahium
+            int flahSeeds = ModContent.ItemType<Content.Tiles.Flah.FlahSeeds>(), decayed = ModContent.ItemType<Content.Tiles.Flah.DecayedFlahium>();
+            Expect(WikiRecipes.ResolveItem("Flah Seeds") == flahSeeds && WikiRecipes.ResolveItem("Decayed Flahium") == decayed, "Flah Seeds et Decayed Flahium trouvables par leur nom");
+            Expect(ItemID.Sets.ShimmerTransformToItem[decayed] == WikiRecipes.ResolveItem("Alloy Bar"), "Decayed Flahium → Alloy Bar au Shimmer");
+            Expect(Main.ItemDropsDB.GetRulesForItemID(ModContent.ItemType<Content.Items.Fishing.Flahr>()).OfType<CommonDrop>().Any(r => r.itemId == flahSeeds && r.amountDroppedMaximum == 15), "le Flahr donne 5 à 15 Flah Seeds");
+            Expect(Main.recipe.Take(Recipe.numRecipes).Any(r => r.createItem.type == flahSeeds), "recette des Flah Seeds");
+            var bar = new Item(WikiRecipes.ResolveItem("Flahium Bar"));
+            Expect(bar.TryGetGlobalItem(out Content.Tiles.Flah.FlahiumDecay _), "les Flahium Bars se décomposent");
             // Lot 16 (01/12) : Discordian Sigil (Alicorn), lâché par The Devourer of Gods
             int sigilType = ModContent.ItemType<Content.Legacy.Items.Mounts.DiscordianSigil>();
             Expect(WikiRecipes.ResolveItem("Discordian Sigil") == sigilType, "Discordian Sigil trouvable par son nom");

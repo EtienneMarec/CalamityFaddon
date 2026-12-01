@@ -6163,6 +6163,16 @@ Items: {
 		DisplayName: Discordian Sigil
 		Tooltip: Summons a chaotic flying Alicorn mount
 	}
+
+	FlahSeeds: {
+		DisplayName: Flah Seeds
+		Tooltip: ""
+	}
+
+	DecayedFlahium: {
+		DisplayName: Decayed Flahium
+		Tooltip: Reacts faintly when exposed to Shimmer.
+	}
 }
 
 Projectiles: {
@@ -9250,6 +9260,7 @@ ReaverLegacy: {
 		'''
 }
 
+FlahiumDecay: Decays into Decayed Flahium in {0} minutes
 Keybinds: {
 	ButcherMachete.DisplayName: Machete
 	ExoChairSpeedUp.DisplayName: Exo Chair Speed Up

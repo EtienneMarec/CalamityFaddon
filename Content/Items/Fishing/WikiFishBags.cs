@@ -71,7 +71,7 @@ namespace CalamityFandom.Content.Items.Fishing
 
     /// <summary>
     /// Wiki : Flahr.txt — eau du Brimstone Crag après Calamitas et Plantera, pendant une Blood Moon ou une éclipse, 10 % ;
-    /// 1 à 5 Flah (TODO : 5 à 15 Flah Seeds, pas encore dans le mod).
+    /// 1 à 5 Flah et 5 à 15 Flah Seeds.
     /// </summary>
     public class Flahr : WikiFishBag
     {
@@ -82,6 +82,7 @@ namespace CalamityFandom.Content.Items.Fishing
         {
             if (ModContent.TryFind<ModItem>("CalamityFandom", "Flah", out var flah))
                 itemLoot.Add(ItemDropRule.Common(flah.Type, 1, 1, 5));
+            itemLoot.Add(ItemDropRule.Common(ModContent.ItemType<global::CalamityFandom.Content.Tiles.Flah.FlahSeeds>(), 1, 5, 15));
         }
     }
 

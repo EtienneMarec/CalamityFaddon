@@ -876,7 +876,20 @@ Lot du 01/12 (16) : Discordian Sigil, Permafrost's Concoction, Fluorescent Vodka
 - [ ] Monter fait disparaître la Drunk Princess, descendre la fait réapparaître près du joueur
 - [ ] The Devourer of Gods lâche le sigil si on a le Permafrost's Concoction équipé ou qu'on est sous Fluorescent Vodka
 
+## 47. Lot du 01/12 (17) : Flah
+
+Lot du 01/12 (17) : Flah Seeds, Flahr, Flahium Bar, Brimstone Slag, Clay Pot, Staff of Regrowth
+
+- [ ] Flah Seeds se plantent sur la Brimstone Slag, dans un Clay Pot ou une Planter Box ; pousse → tige → fleur
+- [ ] Pendant une Blood Moon ou une éclipse, la fleur brûle (flammes, lueur rouge) et donne 1 Flah + 1 à 3 graines
+- [ ] Après Calamitas et Plantera, des Flah poussent seules sur la Brimstone Slag du Brimstone Crag
+- [ ] Le Flahr donne aussi 5 à 15 Flah Seeds
+- [ ] Une Flahium Bar affiche les minutes restantes et devient du Decayed Flahium au bout de 72 minutes (Shimmer : Alloy Bar)
+
 ## Décisions en attente (pas des tests)
+
+- [ ] (01/12) **Decayed Flahium** : les Flahium Bars se décomposent en 72 min (inventaire et sol seulement). Proposé :
+      dans les deux modes ; ou en Calamity++, pas de décomposition ?
 
 - [ ] (01/12) **Après Umbrus** : la page dit que « tous les ennemis ont 50 % de vie en plus et le double de dégâts ». Pas
       appliqué : dans les deux modes, Full Fandom seulement, ou pas du tout ?

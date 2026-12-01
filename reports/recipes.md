@@ -2,11 +2,11 @@
 
 _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.json`._
 
-- 1866 objets dont les recettes ont changé : 1058 recettes modifiées, 924 créées
+- 1869 objets dont les recettes ont changé : 1058 recettes modifiées, 927 créées
 - 29 recettes du jeu absentes du wiki conservées (ex. recettes inverses mur → bloc) ; désactivées en Full Fandom
 - 357 recettes du wiki déjà identiques au jeu
-- 68 transmutations Shimmer ajoutées
-- 25 noms introuvables (contenu à créer ou nom à corriger), qui bloquent 27 recettes
+- 70 transmutations Shimmer ajoutées
+- 23 noms introuvables (contenu à créer ou nom à corriger), qui bloquent 25 recettes
 
 ## Recettes changées
 
@@ -705,6 +705,7 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | First Crescent | (nouvelle) | 20 Ruinous Soul, 40 Lumenyl, 15 Core of Eleum, 20 Endothermic Energy @ CosmicAnvil → 1 |
 | Fishing Potion | (nouvelle) | 1 Bottled Water, 1 Unholy Core @ AlchemyTable → 1 |
 | Flah Round | (nouvelle) | 1 Flahium Bar @ DraedonsForge → 4999 |
+| Flah Seeds | (nouvelle) | 1 Ashes of Calamity, 1 Living Shard, 1 Solar Veil, 1 Daybloom Seeds, 1 Blinkroot Seeds, 1 Moonglow Seeds, 1 Waterleaf Seeds, 1 Shiverthorn Seeds, 1 Deathweed Seeds, 1 Fireblossom Seeds @ MythrilAnvil → 3 |
 | Flahium Component | (nouvelle) | 3 Alloy Bar, 16 Aerialite Ore, 16 Arsenic Ore, 16 Charred Ore, 16 Cryonic Ore, 16 Perennial Ore, 16 Apocalyptic Ore, 16 Abyss Ore, 16 Life Ore, 16 Astral Ore, 15 Meld Blob, 100 Stardust, 75 Blood Orb, 15 Parched Scale, 15 Rotten Matter, 15 Blood Sample, 15 Purified Gel, 15 Ashes of Calamity, 15 Living Shard, 15 Plague Cell Canister, 10 Core of Calamity, 10 Orb of Boon, 15 Life Alloy, 22 Delicious Meat, 22 Disgusting Meat, 8 Soul of Plight, 8 Soul of Bright, 8 Soul of Night, 8 Soul of Light, 8 Soul of Flight, 8 Soul of Sight, 8 Soul of Might, 8 Soul of Fright, 5 Herb Bag, 1 Bloody Vein @ Autohammer → 2 |
 | Flahium Slag | (nouvelle) | 1 Reclaimed Flah, 2 Exo Prism, 1 Miracle Matter, 2 Ashes of Annihilation, 120 Any Silt Block, 1 Flahium Component @ DraedonsForge → 12 |
 | Flak Kraken | 1 Flak Toxicannon, 20 Voidstone, 20 Depth Cells @ MythrilAnvil → 1 | 1 Flak Toxicannon, 20 Depth Cells, 10 Lumenyl, 10 Crocodile Scale @ MythrilAnvil → 1 |
@@ -1393,6 +1394,7 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Seashell Boomerang | (nouvelle) | 2 Victide Bar @ Anvils → 1 |
 | Seashine Sword | 3 Conquest Fragment, 7 Sea Prism, 10 Navystone @ Anvils → 1 | 7 Sea Prism, 10 Navystone @ Anvils → 1 |
 | Security Chest | 8 Laboratory Plating, 2 Any Iron Bar @ Anvils → 1 | 4 Mysterious Circuitry, 4 Dubious Plating, 10 Laboratory Plating, 2 Any Iron Bar @ Anvils → 1 |
+| Seed Bag | (nouvelle) | 20 Flah Seeds, 20 Moonglow Seeds, 20 Daybloom Seeds, 20 Fireblossom Seeds, 20 Waterleaf Seeds, 20 Shiverthorn Seeds, 20 Blinkroot Seeds, 20 Hallowed Seeds, 20 Corrupt Seeds, 20 Crimson Seeds, 20 Grass Seeds, 20 Jungle Grass Seeds, 20 Ash Grass Seeds, 20 Mushroom Grass Seeds, 20 Pumpkin Seed, 20 Seed @ BotanicPlanter → 1 |
 | Seeking Scorcher | 1 Possessed Hatchet, 5 Divine Bar, 8 Unholy Essence @ MythrilAnvil → 1 | 1 Possessed Hatchet, 5 Divine Bar, 3 Profaned Core, 9 Tarragon Bar, 8 Unholy Essence @ LunarCraftingStation → 1 |
 | Seismic Hampick | 15 Abyss Bar @ MythrilAnvil → 1 | 1 Impact Adjuster, 1 Lithos Pickaxe, 2 Abyss Bar, 10 Grandiose Gland, 15 Gel @ MythrilAnvil → 1 |
 | Septuple Compressed Stone Block | (nouvelle) | 9 Sextuple Compressed Stone Block @ MythrilAnvil → 1 |
@@ -1904,6 +1906,7 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Void Candelabra | 5 Smooth Voidstone, 3 Torch @ VoidCondenser → 1 | 5 Smooth Voidstone, 3 Lumenyl @ VoidCondenser → 1 |
 | Void Candle | 4 Smooth Voidstone, 1 Torch @ VoidCondenser → 1 | 4 Smooth Voidstone, 1 Lumenyl @ VoidCondenser → 1 |
 | Void Chandelier | 4 Smooth Voidstone, 4 Torch, 1 Chain @ VoidCondenser → 1 | 4 Smooth Voidstone, 4 Lumenyl, 1 Chain @ VoidCondenser → 1 |
+| Void Flah Brick | (nouvelle) | 1 Flahium Bar, 9999 Any Stone Block, 1 Decayed Flahium @ DraedonsForge → 9999 |
 | Void Lamp | 3 Smooth Voidstone, 1 Torch @ VoidCondenser → 1 | 3 Smooth Voidstone, 1 Lumenyl @ VoidCondenser → 1 |
 | Void Lantern | 6 Smooth Voidstone, 1 Torch @ VoidCondenser → 1 | 6 Smooth Voidstone, 1 Lumenyl @ VoidCondenser → 1 |
 | Void of Extinction | 1 Abaddon, 1 Eye of the Golem, 4 Unholy Core, 2 Core of Calamity @ MythrilAnvil → 1 | 1 Molten Skull Rose, 1 Gehenna, 1 Abaddon, 1 Void of Calamity, 1 Core of Chaos, 3 Abyss Bar, 2 Grandiose Gland @ MythrilAnvil → 1 |
@@ -2008,9 +2011,7 @@ Acid Dye, Adamantite Forge, Aglet, Ammo Reservation Potion (ancienne gardée), A
 - objet : Aquatic Biomass — 1
 - objet : Auric Sludge Remnant — 1
 - objet : Clotted Gel — 1
-- objet : Decayed Flahium — 1
 - objet : Exotic Bundle of Balloons — 1
-- objet : Flah Seeds — 1
 - objet : Green Demon Head — 1
 - objet : HPST "Malign" — 1
 - objet : Insect Biomass — 1

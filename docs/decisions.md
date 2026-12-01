@@ -3539,6 +3539,23 @@ valeurs du wiki ; les deux modes.
     place et au ralenti.
   - Les deux modes sont identiques.
 
+### Flah, Flah Seeds, Decayed Flahium (01/12, lot 17)
+
+- **Flah** (herbe) : pousse sur la Brimstone Slag après Calamitas (Calamitas Clone) et Plantera, se plante avec des Flah
+  Seeds sur la Brimstone Slag, les Clay Pots et les Planter Boxes. Fleurit pendant une Blood Moon ou une éclipse
+  (flammes de brimstone, lueur rouge vif). Page.
+  - [choix] Trois images du wiki : pousse, tige, fleur. Seule la fleur se récolte (1 Flah) ; en floraison, ou cueillie
+    avec la Staff of Regrowth / l'Axe of Regrowth, elle donne aussi 1 à 3 Flah Seeds. La page réserve la Staff of Regrowth
+    aux plantes « naturelles » : pas de distinction faite.
+  - [choix] Croissance : pousse → tige 1 chance sur 3, tige → fleur 1 chance sur 6, par mise à jour aléatoire.
+  - [choix] Pousse naturelle : 1 chance sur 400 par mise à jour aléatoire d'un bloc de Brimstone Slag découvert (pas de
+    liquide au-dessus), sans autre Flah à moins de 4 blocs.
+- **Flah Seeds** : 90 pièces d'argent, rareté 7 (page) ; le Flahr en donne 5 à 15 (TODO résolu).
+- **Decayed Flahium** : les Flahium Bars deviennent du Decayed Flahium 72 minutes après leur fabrication (page).
+  - [choix] Le temps ne passe que dans l'inventaire du joueur et au sol, pas dans les coffres ; deux piles fusionnées
+    gardent l'âge de la plus vieille ; l'infobulle indique les minutes restantes. Dans les deux modes en attendant la
+    décision de l'utilisateur.
+
 ### Blocs fabriqués (20/11, `tools/gen_items.py`)
 
 - **[technique]** Les blocs qu'une recette du wiki fabrique et dont le wiki montre le bloc posé sont générés comme les
