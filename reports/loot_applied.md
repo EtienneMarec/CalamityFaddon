@@ -2,12 +2,12 @@
 
 _Généré par l'auto-test à partir de `WikiData/loot.json`._
 
-- 727 drops ajoutés sur 261 PNJ
-- 146 ajouts dans 31 sacs
+- 728 drops ajoutés sur 261 PNJ
+- 147 ajouts dans 31 sacs
 - 569 drops du wiki déjà présents dans le jeu (inchangés)
 - 148 drops avec leur condition (boss vaincu, biome, premier kill), dont 65 qui remplacent la règle du jeu
 - 37 drops à condition écrite en note que le jeu ne sait pas vérifier, non appliqués (voir `reports/loot.md`)
-- 71 PNJ du wiki absents du jeu, 86 objets introuvables
+- 71 PNJ du wiki absents du jeu, 85 objets introuvables
 
 ## Ajouts
 
@@ -74,7 +74,7 @@ _Généré par l'auto-test à partir de `WikiData/loot.json`._
 - **Crimson Kaiju** : Darksun Fragment 35-45 à 100.0% ; Red Wings 1-1 à 5.0%
 - **Crimson Slime Spawn** : Blindfold 1-1 à 1.0%
 - **Crimson Slime Spawn** : Blindfold 1-1 à 1.0%
-- **Cryogen** : Frozen Key 1-1 à 20.0% (mode normal) ; Soul of Cryogen 1-1 à 100.0% (mode normal) ; Greater Healing Potion 5-15 à 100.0% (mode normal) ; Cryogen 1-1 à 100.0% [Always on first kill] (mode normal) ; Cryogen 1-1 à 100.0% [Always on first kill] (Expert, direct) ; Bittercold Staff 1-1 à 25.0% (mode normal) ; Glacial Crusher 1-1 à 25.0% (mode normal)
+- **Cryogen** : Frozen Key 1-1 à 20.0% (mode normal) ; Soul of Cryogen 1-1 à 100.0% (mode normal) ; Greater Healing Potion 5-15 à 100.0% (mode normal) ; Cryogen 1-1 à 100.0% [Always on first kill] (mode normal) ; Cryogen 1-1 à 100.0% [Always on first kill] (Expert, direct) ; Bittercold Staff 1-1 à 25.0% (mode normal) ; Frigid Bar 15-25 à 100.0% (mode normal) ; Glacial Crusher 1-1 à 25.0% (mode normal)
 - **Crystal Crawler** : Crystal Blade 1-1 à 20.0%
 - **Cuboid Curse** : Darksun Fragment 1-3 à 75.0% ; Guardians Wrath 1-1 à 25.0%
 - **Cultist Assassin** : Bloodstone 1-1 à 50.0% [After defeating Providence]
@@ -283,7 +283,7 @@ _Généré par l'auto-test à partir de `WikiData/loot.json`._
 - **Treasure Bag (Calamitas)** : Blighted Lens 1-3 à 100.0% (page Treasure Bag) ; Ashes of Annihilation 14-18 à 100.0% ; Broken Hero Sword 1-1 à 100.0% ; Bloodstone 35-45 à 100.0% [Once Providence is defeated] ; Greater Healing Potion 5-15 à 100.0% ; Calamitas Trophy 1-1 à 10.0% ; Brimstone Flameblaster 1-1 à 10.0% ; Catastrophe Clay Ore 10-26 à 100.0% ; Crushsaw Crasher 1-1 à 10.0% ; Havoc's Breath 1-1 à 10.0% ; Magma Booster 1-1 à 100.0%
 - **Treasure Bag (Ceaseless Void)** : Arcanum of the Void 1-1 à 100.0% (page Treasure Bag) ; Tree-Crown Wings 1-1 à 100.0% ; Supreme Healing Potion 5-15 à 100.0% ; Ceaseless Void Trophy 1-1 à 10.0%
 - **Treasure Bag (Crabulon)** : Metabolic Converter 1-1 à 100.0% (page Treasure Bag) ; Shroomerang 1-1 à 33.3% (page Treasure Bag) ; Delicious Meat 4-7 à 100.0% ; Leaves of Crabulon 4-7 à 100.0% ; Crabulon Trophy 1-1 à 10.0%
-- **Treasure Bag (Cryogen)** : Glacial Crusher 1-1 à 33.3% (page Treasure Bag) ; Frozen Key 1-1 à 20.0% (page Treasure Bag) ; Greater Healing Potion 5-15 à 100.0% ; Cryogen Trophy 1-1 à 10.0% ; Bittercold Staff 1-1 à 33.3%
+- **Treasure Bag (Cryogen)** : Glacial Crusher 1-1 à 33.3% (page Treasure Bag) ; Frozen Key 1-1 à 20.0% (page Treasure Bag) ; Greater Healing Potion 5-15 à 100.0% ; Cryogen Trophy 1-1 à 10.0% ; Bittercold Staff 1-1 à 33.3% ; Frigid Bar 20-40 à 100.0%
 - **Treasure Bag (Deerclops)** : Dust Bunny 1-1 à 100.0%
 - **Treasure Bag (Desert Scourge)** : Aquatic Discharge 1-1 à 33.3% (page Treasure Bag) ; Aero Stone 1-1 à 20.0% (page Treasure Bag) ; Sandy Angling Kit 1-1 à 100.0% (page Treasure Bag) ; Parched Scale 10-16 à 100.0% ; Profaned Shard 1-1 à 100.0% ; Abyss Bar 10-17 à 100.0% [After defeating Golem] ; Sand Block 261-820 à 100.0% ; Delicious Meat 4-4 à 20.0% ; Lesser Healing Potion 8-14 à 100.0% ; Desert Scourge Trophy 1-1 à 10.0%
 - **Treasure Bag (Duke Fishron)** : Delicious Meat 45-92 à 50.0%
@@ -358,7 +358,6 @@ Crimson Slime Spawn (2), Plague Charger (2), Zombie (14), Demon Eye (8), Necroma
 - Exo Dogtooth — 1
 - ExodygenRelic — 1
 - Eye of Excavator — 1
-- Frigid Bar — 1
 - Glaive o' Gusts — 1
 - Grand Thunder Cnidrion Mask — 1
 - Grand Thunder Cnidrion Trophy — 1

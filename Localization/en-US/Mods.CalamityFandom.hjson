@@ -6084,6 +6084,35 @@ Items: {
 			Stealth strikes grant the Mushy buff to the user on enemy hits and summon homing spores
 			'''
 	}
+
+	FrigidBar: {
+		DisplayName: Frigid Bar
+		Tooltip: Cold to the touch
+	}
+	FrostsparkBullet: {
+		DisplayName: Frostspark Bullet
+		Tooltip:
+			'''
+			Has a chance to freeze enemies and explode into electricity
+			Enemies that are immune to being frozen take more damage from these bullets
+			'''
+	}
+	ReaverHelmet: {
+		DisplayName: Reaver Helmet
+		Tooltip:
+			'''
+			5% increased minion damage, +2 max minions, and increased minion knockback
+			10% increased movement speed and can move freely through liquids
+			'''
+	}
+	ReaverMask: {
+		DisplayName: Reaver Mask
+		Tooltip:
+			'''
+			15% increased magic damage, 12% reduced mana cost, and 5% increased magic critical strike chance
+			10% increased movement speed and can move freely through liquids, and +80 max mana
+			'''
+	}
 }
 
 Projectiles: {
@@ -7138,6 +7167,13 @@ Projectiles: {
 	}
 	LegacyShroomerangProj: {
 		DisplayName: Shroomerang
+	}
+
+	FrostsparkBulletProj: {
+		DisplayName: Frostspark Bullet
+	}
+	ReaverOrb: {
+		DisplayName: Reaver Orb
 	}
 }
 
@@ -9064,6 +9100,19 @@ WorldToggles: {
 	IronHeartOff: Iron Heart is no longer active.
 	DodgesOn: Your dodges are enabled again.
 	DodgesOff: Your dodges are now disabled.
+}
+
+ReaverLegacy: {
+	SummonSet:
+		'''
+		+16% increased minion damage
+		Summons a reaver orb that emits spore gas when enemies are near
+		'''
+	MagicSet:
+		'''
+		+5% increased magic damage
+		Your magic projectiles emit a burst of spore gas on enemy hits
+		'''
 }
 
 Keybinds: {

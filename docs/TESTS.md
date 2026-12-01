@@ -848,6 +848,14 @@ Lot du 01/12 (13) : Aeries, Skullmasher, Ancient Crusher, Crimsaber, Heart Rapie
       curseur ; Heart Rapier : lance qui soigne de 5 PV par coup ; Demonic Pitchfork : fourche qui traverse 2 ennemis ;
       Shroomerang : boomerang lent ; furtif : spores et Mushy
 
+## 44. Lot du 01/12 (14) : portages
+
+Lot du 01/12 (14) : Frigid Bar, Frostspark Bullet, Reaver Helmet, Reaver Mask, Reaver Scale Mail, Reaver Cuisses
+
+- [ ] Frigid Bar (Cryogen, The General) se pose ; Frostspark Bullet : gèle, brûle, petite explosion électrique
+- [ ] Reaver Helmet + Scale Mail + Cuisses : orbe au-dessus de la tête qui lâche des spores près des ennemis ; Reaver Mask :
+      les sorts lâchent des spores sur un ennemi touché
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (01/12) **Après Umbrus** : la page dit que « tous les ennemis ont 50 % de vie en plus et le double de dégâts ». Pas

@@ -802,7 +802,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Flahium Bar — stub
 - [x] Flahium Slag
 - [x] Freezing Mindustrial Plating — addon: Calamity: Tales of the Aquatic
-- [ ] Frigid Bar
+- [x] Frigid Bar
 - [x] Frozen Ash
 - [x] Frozen Hellstone
 - [x] Fuelplate — addon: Calamity: Community Remix
@@ -1316,7 +1316,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Exterminative Dart — addon: Calamity: Tales of the Aquatic
 - [x] Flah Round
 - [x] Flarrow
-- [ ] Frostspark Bullet
+- [x] Frostspark Bullet
 - [x] Grenade Shells
 - [x] Jellyfish Cannonball
 - [x] Klepticoin — addon: Calamity: Community Remix
@@ -1345,8 +1345,8 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Hornet Round Armor — addon: Calamity: Tales of the Aquatic
 - [ ] Horseslime armor — pas de sprite; addon: Deimos, the Starborn Princess
 - [ ] Prototype Armor — addon: Calamity: Tales of the Aquatic
-- [ ] Reaver Helmet
-- [ ] Reaver Mask
+- [x] Reaver Helmet
+- [x] Reaver Mask
 - [ ] Seashatter Armor — addon: Calamity: Tales of the Aquatic
 - [x] Shroomite Visage
 - [x] Twisted Netherite armor

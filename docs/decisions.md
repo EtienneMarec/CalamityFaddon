@@ -3490,6 +3490,19 @@ deux modes.
 - Shroomerang : lâché par Crabulon (WikiLoot) ; projectile renommé LegacyShroomerangProj (pas de conflit de nom).
 - Conclave Crossfire : pas porté (n'est pas dans les candidats de `legacy_extract.py`).
 
+### Lot du 01/12 (14) : portages (`Content/Legacy/Items/LegacyBatch1201b.cs`)
+
+Frigid Bar (code de 2021-03), Frostspark Bullet (2021-12), Reaver Helmet et Reaver Mask (2020-12), par `tools/legacy_extract.py` ;
+valeurs du wiki ; les deux modes.
+
+- Frigid Bar : lâchée par Cryogen (WikiLoot), se pose, vendue par The General (sa boutique la trouve maintenant).
+- Frostspark Bullet : durées de l'infobox ; **[choix]** +25 % contre les ennemis insensibles au gel (boss compris).
+- Reaver Helmet / Mask : ensembles avec le Reaver Scale Mail et les Reaver Cuisses de Calamity. Les drapeaux de 2020
+  (reaverOrb, reaverBurst) n'existent plus : orbe et gaz refaits ici. **[choix]** Masque : 3 nuages de Spore Gas à 30 % du
+  coup, une fois par 30 images.
+- Écartés : Clock Gatlignum, Elemental Blaster, Bloodstone Core, Cirrus' Dress, Meld Construct (redirections du wiki vers
+  d'autres objets : renommés) ; Explosive Shotgun Shell (munition du Hydra de Calamity, qui ne l'accepte pas).
+
 ### Blocs fabriqués (20/11, `tools/gen_items.py`)
 
 - **[technique]** Les blocs qu'une recette du wiki fabrique et dont le wiki montre le bloc posé sont générés comme les
