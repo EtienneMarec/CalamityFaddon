@@ -895,6 +895,12 @@ namespace CalamityFandom.Common.Debug
                     && Content.NPCs.Snowman.BlackjackUI.PlayerWins(18, 23, false) && !Content.NPCs.Snowman.BlackjackUI.PlayerWins(21, 18, true),
                     "Black Jack : règles de la page (22, sauts, égalités au Snowman)");
             }
+            // Starborn Princess (01/12) : boutique, Transmogrification, objets débloqués
+            var princessShop = new Item[40];
+            ModContent.GetInstance<Content.NPCs.StarbornPrincess.StarbornPrincess>().ModifyActiveShop(Content.NPCs.StarbornPrincess.StarbornPrincess.ShopName, princessShop);
+            Expect(princessShop.Any(i => i != null && i.type == ModContent.ItemType<Content.NPCs.StarbornPrincess.DivineCore>()), "la Starborn Princess vend le Divine Core");
+            Expect(Content.NPCs.StarbornPrincess.TransmogUI.Available().Count >= 10, $"Transmogrification : {Content.NPCs.StarbornPrincess.TransmogUI.Available().Count} recettes possibles");
+            Expect(WikiRecipes.ResolveItem("Deimos Plushie") > 0 && WikiRecipes.ResolveItem("Divine Core") > 0, "Deimos Plushie et Divine Core trouvables par leur nom");
             // Lot 01/12 (6) : armes
             foreach (string w in new[] { "Star Flare", "Helios Partisan", "Deicide", "Chilled Soda Blade" })
                 Expect(WikiRecipes.ResolveItem(w) > 0, $"{w} trouvable par son nom");

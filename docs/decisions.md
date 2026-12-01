@@ -3367,6 +3367,25 @@ Les deux modes ; recettes par WikiRecipes. « Embers of Duality » = God Slayer 
   au moins 20 %) et After-School Sparring (8 s à pleine Adrénaline : taille × 1,5, dégâts +25 %, vitesse +25 %, coup
   circulaire de 220 px) ; 30 s de recharge. Source absente : Forgotten Chest et Sea-Imbued Key (TODO).
 
+### Lot du 01/12 (7) : Starborn Princess (`Content/NPCs/StarbornPrincess/`)
+
+Page Starborn Princess (et Divine Core, Deimos Plushie, Star Flare) ; les deux modes.
+
+- PNJ après Providence, toujours nommée Deimos, 200 000 PV, 60 de défense ; lances sacrées (Holy Flames 3 s, God Slayer
+  Inferno 3,5 s ; **[choix]** 150 dégâts, image du Daybreak) ; répliques de la page (sauf celles du Profaned Birb, absent).
+- Boutique de la page, noms résolus en jeu. **[choix]** Bloodstone après Polterghast (« Charm Gar et Necromantic Geode »
+  n'existent pas) ; Darksun Fragment après The Devourer of Gods (éclipse améliorée de Calamity) ; Rune of Kos si le joueur a
+  l'Elysian Aegis, l'Asgardian Aegis ou le Rampart of Deities ; Profaned Soul Crystal : 10 Cosmilite Coins (5e paramètre
+  de `{{value}}`) après Supreme Calamitas et les Exo Mechs.
+- **Transmogrification** (second bouton) : table de la page. **[choix]** Une liste cliquable des recettes au lieu
+  d'emplacements (vert quand on a tout) ; une seule à la fois par joueur ; horloge réelle (le temps passe aussi jeu
+  fermé), résultat à récupérer auprès d'elle ; les objets principaux brillent dans l'inventaire pendant que la fenêtre
+  est ouverte. La ligne sans objet principal (Light God's Brilliance) n'est pas reprise ; les recettes dont un objet
+  manque sont cachées.
+- Star Flare : lâchée à sa mort une fois Umbrus vaincu (page de l'arme).
+- Divine Core (sert au Profaned Soul Crystal) ; Deimos Plushie : meuble de 3 × 3 (image posée du wiki découpée en tuiles).
+- Feuille d'animation faite de l'image unique du wiki (`docs/SPRITES.md`).
+
 ### Blocs fabriqués (20/11, `tools/gen_items.py`)
 
 - **[technique]** Les blocs qu'une recette du wiki fabrique et dont le wiki montre le bloc posé sont générés comme les

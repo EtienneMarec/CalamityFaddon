@@ -2,7 +2,7 @@
 
 _Généré par l'auto-test._ Contenu pas encore créé, ou nom différent.
 
-## PNJ (46)
+## PNJ (45)
 
 - Aetherial Guardian, Olistene
 - Amazon
@@ -37,7 +37,6 @@ _Généré par l'auto-test._ Contenu pas encore créé, ou nom différent.
 - Serial Designation N
 - Sigmund
 - Soul of the Eternal Intellect of Infinite Verboten Knowledge
-- Starborn Princess
 - The Cauldron
 - The Fallen Ascended Master, Xeroc
 - The Magnificent Lightning Avian

@@ -777,6 +777,16 @@ Lot du 01/12 (6) : Star Flare, Helios Partisan, Deicide, Chilled Soda Blade
 - [ ] Chilled Soda Blade : clic droit = ruée vers le curseur puis coup ; en Revengeance, l'Adrénaline monte en la tenant ;
       la touche d'Adrenaline Mode lance une grande vague et donne After-School Sparring (arme plus grande, coup circulaire)
 
+## 37. Lot du 01/12 (7) : Starborn Princess
+
+Lot du 01/12 (7) : Divine Core, Deimos Plushie
+
+- [ ] **Starborn Princess** (après Providence, maison libre) : boutique de la page ; bouton « Transmogrify » : liste des
+      transmogrifications, en lancer une (les objets disparaissent), attendre le temps réel puis « Collect » ; les objets
+      principaux brillent dans l'inventaire ; répliques ; se défend avec des lances sacrées ; après Umbrus, la tuer lâche
+      la Star Flare
+- [ ] Deimos Plushie se pose (3 × 3) ; Divine Core dans la recette du Profaned Soul Crystal
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (01/12) **Après Umbrus** : la page dit que « tous les ennemis ont 50 % de vie en plus et le double de dégâts ». Pas

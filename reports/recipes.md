@@ -2,11 +2,11 @@
 
 _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.json`._
 
-- 1857 objets dont les recettes ont changé : 1056 recettes modifiées, 917 créées
+- 1859 objets dont les recettes ont changé : 1057 recettes modifiées, 918 créées
 - 29 recettes du jeu absentes du wiki conservées (ex. recettes inverses mur → bloc) ; désactivées en Full Fandom
 - 357 recettes du wiki déjà identiques au jeu
 - 68 transmutations Shimmer ajoutées
-- 31 noms introuvables (contenu à créer ou nom à corriger), qui bloquent 33 recettes
+- 29 noms introuvables (contenu à créer ou nom à corriger), qui bloquent 31 recettes
 
 ## Recettes changées
 
@@ -350,6 +350,7 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Caustic Tear | 1 Sulphuric Scale @ main + eau → 1 | 5 Water Bucket @ main + eau → 1 |
 | Ceaseless Hunger Potion | 4 Bottled Water, 1 Dark Plasma @ AlchemyTable → 4 | 4 Bottled Water, 1 Dark Plasma, 1 Meld Blob @ AlchemyTable → 4 |
 | Ceaseless Hunger Potion | 8 Bottled Water, 10 Blood Orb, 1 Dark Plasma @ AlchemyTable → 8 | 4 Bottled Water, 2 Unholy Core, 1 Dark Plasma @ AlchemyTable → 4 |
+| Celestial Clump | (nouvelle) | 1 Deimos Plushie, 3 Cosmilite Slag, 3 Unholy Essence @ main → 1 |
 | Celestial Jewel | 1 Crown Jewel, 10 Aureus Cell, 25 Stardust @ MythrilAnvil → 1 | 1 Crown Jewel, 3 Teleportation Potion, 15 Aureus Cell, 15 Sea Prism @ MythrilAnvil → 1 |
 | Celestial Magnet | (nouvelle) | 20 Fallen Star, 1 Lucky Horseshoe, 5 Soul of Light, 5 Soul of Night, 3 Any Cobalt Bar @ Anvils → 1 |
 | Celestial Nuke | (nouvelle) | 200 Shock Grenade, 1 Skyfin Bombers, 150 Arean Conduit Plating, 5 Strange Matter, 5 Crystal of the Cyborg @ LunarCraftingStation → 1 |
@@ -1263,6 +1264,7 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Profaned Rock | 2 Profaned Platform @ main → 1 | 2 Profaned Platform @ LunarCraftingStation → 1 |
 | Profaned Slab | 5 Profaned Rock @ AdamantiteForge → 5 | 5 Profaned Rock @ LunarCraftingStation → 5 |
 | Profaned Soul Artifact | 5 Divine Bar, 25 Chaosplate, 25 Exodium Cluster @ MythrilAnvil → 1 | 10 Soul Flux, 25 Cinderplate, 250 Living Holy Fire Block, 15 Divine Bar, 25 Luminite Bar @ DemonAltar → 1 |
+| Profaned Soul Crystal | 1 Profaned Soul Artifact, 5 Shadowspec Bar, 50 Divine Bar, 100 Unholy Essence @ ProfanedCrucible → 1 | 1 Profaned Soul Artifact, 50 Divine Bar, 100 Unholy Essence, 5 Shadowspec Bar, 5 Core of Sunlight, 25 Tarragon Bar, 20 Soul of Plight, 1 Divine Core @ ProfanedCrucible → 1 |
 | Prominence | (nouvelle) | 7 Fae Dust, 5 Galactica Singularity, 10 Unholy Essence, 10 Cosmilite Slag, 5 Diamond @ LunarCraftingStation → 1 |
 | Providence, the Profaned Goddess | 1 Providence Trophy @ Bookcases → 1 | 1 Providence Trophy, 10 Conquest Fragment @ Bookcases → 1 |
 | Proviplate | (nouvelle) | 1 Unholy Essence, 3 Obsidian @ Hellforge → 3 |
@@ -2001,8 +2003,6 @@ Acid Dye, Adamantite Forge, Aglet, Ammo Reservation Potion (ancienne gardée), A
 - objet : Clotted Gel — 1
 - objet : Decayed Flahium — 1
 - objet : Deck of Souls — 1
-- objet : Deimos Plushie — 1
-- objet : Divine Core — 1
 - objet : Exotic Bundle of Balloons — 1
 - objet : Flah Seeds — 1
 - objet : Green Demon Head — 1

@@ -129,6 +129,8 @@ de la Galileo Gladius (`CrescentMoonProj`), lames de Cosmic Shiv, Galileo Gladiu
 - [ ] **Snowman** (PNJ) : comme The General, une seule image fixe sur le wiki ; feuille de 25 images faite de cette image
       (`Content/NPCs/Snowman/Snowman.png`).
 
+- [ ] **Starborn Princess** (PNJ) : image fixe du wiki, feuille de 25 images faite de cette image.
+
 ## Images du wiki impossibles à récupérer
 
 - [ ] `AAMG "Disperse"`, `HPST "Malign"`, `OPFT "Sublimate"` (refusées par le CDN de Fandom) et `Moai.jpg` (sans fichier).

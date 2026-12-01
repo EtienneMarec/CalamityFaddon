@@ -1236,7 +1236,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [ ] Sloome
 - [x] Snowman
 - [ ] Soul of the Eternal Intellect of Infinite Verboten Knowledge — pas de sprite; addon: Deimos, the Starborn Princess
-- [ ] Starborn Princess — addon: Deimos, the Starborn Princess, Calamity Loot Swap
+- [x] Starborn Princess — addon: Deimos, the Starborn Princess, Calamity Loot Swap
 - [ ] The Big Cheese
 - [x] The General — addon: Apotheosis and Friends, Calamity: Community Remix, Catalyst
 - [ ] The Observer — pas de sprite
@@ -1261,7 +1261,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Bronze Smelter
 - [ ] Cave Entrance
 - [ ] Condenser
-- [ ] Deimos Plushie — addon: Deimos, the Starborn Princess
+- [x] Deimos Plushie — addon: Deimos, the Starborn Princess
 - [ ] Effigies — pas de sprite
 - [ ] Emergency Door
 - [x] Entropic Refiner — addon: Deimos, the Starborn Princess
@@ -1610,7 +1610,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 
 ## Miscellaneous (1)
 
-- [ ] Divine Core — addon: Calamity: Community Remix
+- [x] Divine Core — addon: Calamity: Community Remix
 
 ## Seeds (1)
 
