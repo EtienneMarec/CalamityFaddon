@@ -6,6 +6,52 @@ détail » de `docs/TESTS.md`).
 
 ---
 
+## Portages : à tester en détail (validés le 03/12)
+
+**Classes de Calamity refaites depuis** (`python tools/legacy_risks.py`, liste complète dans `reports/legacy_risks.md`) :
+le portage réutilise un projectile ou une classe de base de Calamity qui a changé depuis la version d'où il vient.
+Vérifier que l'effet décrit dans `docs/TESTS_VALIDES.md` (section « Référence ») est bien celui qu'on voit. Déjà validés en jeu, donc retirés : Aquatic Discharge, Cosmic Shiv, Diseased Pike, Energy Staff, Galileo Gladius, Lazhar, Sandslasher, Seabound Staff, Shock Grenade, Solar Flare, Soul Edge, Spore Knife, Starfall.
+
+- [x] (validé 03/12) **Aeries** : `ShockblastRound` ; **Skullmasher** : `AMRShot` ; **Shroomerang** : `ShroomerangSpore` ; **Heart Rapier** :
+      `BaseSpearProjectile` (lot du 01/12)
+- [x] (validé 03/12) **Ancient Shiv** : `BaseShortswordProjectile`
+- [x] (validé 03/12) **Bloody Rupture** : `BaseShortswordProjectile`
+- [x] (validé 03/12) **Bouncing Betty** : `TotalityFire`
+- [x] (validé 03/12) **Brimlash Buster** : `Brimlash2`, `BrimlashProj`
+- [x] (validé 03/12) **Caliburn** : `BaseShortswordProjectile`
+- [x] (validé 03/12) **Charged Dart Blaster** : `ChargedBlast`
+- [x] (validé 03/12) **Divine Retribution** : `TeslaAura`
+- [x] (validé 03/12) **Eutrophic Shank** : `BaseShortswordProjectile`
+- [x] (validé 03/12) **Fulguration Halberd** : `BaseSpearProjectile`
+- [x] (validé 03/12) **Gauss Dagger** : `GaussFlux`
+- [x] (validé 03/12) **Impaler** : `FuckYou`
+- [x] (validé 03/12) **Latcher Mine** : `BarrelShrapnel`, `TotalityFire`
+- [x] (validé 03/12) **Leeching Dagger** : `BaseShortswordProjectile`
+- [x] (validé 03/12) **Magna Striker** : `OpalStrike`
+- [x] (validé 03/12) **Marnite Spear** : `BaseSpearProjectile`
+- [x] (validé 03/12) **Night's Stabber** : `BaseShortswordProjectile`
+- [x] (validé 03/12) **Phoenix Blade** : `FuckYou`
+- [x] (validé 03/12) **Quasar** : `RadiantExplosion`
+- [x] (validé 03/12) **Sky Stabber** : `StickyFeatherAero`
+- [x] (validé 03/12) **Star Cannon EX** : `AstralStar`
+- [x] (validé 03/12) **Tomatus** : `BaseShortswordProjectile`
+- [x] (validé 03/12) **Urchin Spear** : `BaseSpearProjectile`, `UrchinSpikeFugu`
+- [x] (validé 03/12) **Wulfrum Staff** : `WulfrumBolt`
+
+**Comportement changé d'après la page** (pas celui du vieux code, voir `docs/decisions.md`) :
+
+- [x] (validé 03/12) Mariana (bulles)
+- [x] (validé 03/12) Hadopelagic Echo (ondes)
+- [x] (validé 03/12) Animus (dégâts au hasard)
+- [x] (validé 03/12) Temporal Floe Sword (horloge)
+- [x] (validé 03/12) Impaler (Vampires tués d'un coup)
+- [x] (validé 03/12) Purified Jam (une fois par personnage et par monde, Invincible)
+- [x] (validé 03/12) Cursed Capper, Luminous Striker (ne traverse pas), The Reaper
+- [x] (validé 03/12) Draedon's Remote (Taming d'Astrum Aureus)
+- [x] (validé 03/12) Sticky Spiky Ball (Slimed, 7 balles)
+- [x] (validé 03/12) Yanmei's Knife (effets Kami réécrits)
+- [x] (validé 03/12) Elemental Excalibur (13e couleur : gris)
+
 ## Portages : test rapide (un par lot)
 
 - [x] (validé 30/11) Lot du 29/10 : Leeching Dagger, Bloody Rupture, Ancient Shiv, Eutrophic Shank, Tomatus, Night's Stabber, Spore Knife, Caliburn, True Caliburn, True Night's Stabber, Terra Shiv, Blood Relic, Wulfrum Axe, Wulfrum Hammer, Waraxe, Warblade, Corrupted Crusher Blade, Crimson Crusher Blade, Mandible Claws, Mandible Bow, Raider's Glory, Bittercold Staff, Shadowdrop Staff, Hell Burst, Crystal Blade, Marnite Spear, Temporal Floe Sword, Sylvan Slasher, Animus, Blade of Enmity, Brimlash Buster, Phoenix Blade, Trinity, Fulguration Halberd, Mariana, Aquatic Dissolution, Impaler, Spectre Rifle, Star Cannon EX, Brimstone Flameblaster, Hadopelagic Echo, Crystal Flare Staff, Bouncing Betty, Latcher Mine, Quasar, Marked Magnum, Revivify Potion, Purified Jam, Dualpoon, Triploon.

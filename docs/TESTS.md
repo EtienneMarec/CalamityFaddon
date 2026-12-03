@@ -24,49 +24,8 @@ gauche : l'appliquer à soi et à l'ennemi le plus proche).
 
 ## 2. Portages : à tester en détail
 
-**Classes de Calamity refaites depuis** (`python tools/legacy_risks.py`, liste complète dans `reports/legacy_risks.md`) :
-le portage réutilise un projectile ou une classe de base de Calamity qui a changé depuis la version d'où il vient.
-Vérifier que l'effet décrit dans `docs/TESTS_VALIDES.md` (section « Référence ») est bien celui qu'on voit. Déjà validés en jeu, donc retirés : Aquatic Discharge, Cosmic Shiv, Diseased Pike, Energy Staff, Galileo Gladius, Lazhar, Sandslasher, Seabound Staff, Shock Grenade, Solar Flare, Soul Edge, Spore Knife, Starfall.
-
-- [ ] **Aeries** : `ShockblastRound` ; **Skullmasher** : `AMRShot` ; **Shroomerang** : `ShroomerangSpore` ; **Heart Rapier** :
-      `BaseSpearProjectile` (lot du 01/12)
-- [ ] **Ancient Shiv** : `BaseShortswordProjectile`
-- [ ] **Bloody Rupture** : `BaseShortswordProjectile`
-- [ ] **Bouncing Betty** : `TotalityFire`
-- [ ] **Brimlash Buster** : `Brimlash2`, `BrimlashProj`
-- [ ] **Caliburn** : `BaseShortswordProjectile`
-- [ ] **Charged Dart Blaster** : `ChargedBlast`
-- [ ] **Divine Retribution** : `TeslaAura`
-- [ ] **Eutrophic Shank** : `BaseShortswordProjectile`
-- [ ] **Fulguration Halberd** : `BaseSpearProjectile`
-- [ ] **Gauss Dagger** : `GaussFlux`
-- [ ] **Impaler** : `FuckYou`
-- [ ] **Latcher Mine** : `BarrelShrapnel`, `TotalityFire`
-- [ ] **Leeching Dagger** : `BaseShortswordProjectile`
-- [ ] **Magna Striker** : `OpalStrike`
-- [ ] **Marnite Spear** : `BaseSpearProjectile`
-- [ ] **Night's Stabber** : `BaseShortswordProjectile`
-- [ ] **Phoenix Blade** : `FuckYou`
-- [ ] **Quasar** : `RadiantExplosion`
-- [ ] **Sky Stabber** : `StickyFeatherAero`
-- [ ] **Star Cannon EX** : `AstralStar`
-- [ ] **Tomatus** : `BaseShortswordProjectile`
-- [ ] **Urchin Spear** : `BaseSpearProjectile`, `UrchinSpikeFugu`
-- [ ] **Wulfrum Staff** : `WulfrumBolt`
-
-**Comportement changé d'après la page** (pas celui du vieux code, voir `docs/decisions.md`) :
-
-- [ ] Mariana (bulles)
-- [ ] Hadopelagic Echo (ondes)
-- [ ] Animus (dégâts au hasard)
-- [ ] Temporal Floe Sword (horloge)
-- [ ] Impaler (Vampires tués d'un coup)
-- [ ] Purified Jam (une fois par personnage et par monde, Invincible)
-- [ ] Cursed Capper, Luminous Striker (ne traverse pas), The Reaper
-- [ ] Draedon's Remote (Taming d'Astrum Aureus)
-- [ ] Sticky Spiky Ball (Slimed, 7 balles)
-- [ ] Yanmei's Knife (effets Kami réécrits)
-- [ ] Elemental Excalibur (13e couleur : gris)
+Tout validé le 03/12 (rangé dans `docs/TESTS_VALIDES.md`). Plus de second test pour un objet déjà testé dans son lot : le
+risque relevé par `legacy_risks.py` est écrit dans la ligne du lot (règle du 03/12).
 
 ## 3. Éléments (21/10)
 

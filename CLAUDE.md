@@ -83,10 +83,12 @@ Tester les trois couches : `python tools/selftest.py --mode all`. Référence «
 5. Valeurs du wiki là où elles diffèrent du vieux code ; **pas d'`AddRecipes`** si le wiki a une recette (WikiRecipes
    s'en charge), pas d'éléments en dur (système d'éléments). `/// Wiki : Page.txt` sur la classe principale.
 6. Ajouter un contrôle à l'auto-test si le contenu sert ailleurs (recette, butin). Exemple complet : Night's Gaze.
-7. Tests en jeu : une ligne « Lot du ... : noms » (collable dans `/wikigive`) dans la passe en cours de `docs/TESTS.md`,
-   avec la description attendue ; relancer `legacy_risks.py` et ajouter à « Portages : à tester en détail » s'il est à
-   risque, ou si son comportement suit la page plutôt que le vieux code. Une fois validée, la description part dans la
-   « Référence » de `docs/TESTS_VALIDES.md`.
+7. Tests en jeu : une ligne « Lot du ... : noms » (collable dans `/wikigive`, moins de ~120 caractères : le chat de
+   Terraria coupe au-delà ; plusieurs lignes sinon) dans la passe en cours de `docs/TESTS.md`, avec la description
+   attendue. **Un objet n'est testé qu'une fois** : relancer `legacy_risks.py` et, s'il est à risque ou si son
+   comportement suit la page plutôt que le vieux code, l'écrire dans la description de cette même ligne (plus de
+   seconde liste « à tester en détail », règle du 03/12). Une fois validée, la description part dans la « Référence »
+   de `docs/TESTS_VALIDES.md`.
 
 ## Données appliquées en jeu
 
