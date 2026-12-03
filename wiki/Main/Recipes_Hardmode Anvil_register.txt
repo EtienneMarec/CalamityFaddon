@@ -3,6 +3,14 @@
  ============ Mythril Anvil ============
 -->{{recipes/register
 | station = Mythril Anvil
+| result = {{mode||Canopic Jar}} | amount = 1
+| Clay Pot | 1
+| Forbidden Fragment | 10
+| Ectoplasm | 5
+| Lihzahrd Power Cell | 1
+}}<!--
+-->{{recipes/register
+| station = Mythril Anvil
 | result = Rusty Flamethrower | amount = 1
 | Dubious Plating | 25
 | Mysterious Circuitry | 30

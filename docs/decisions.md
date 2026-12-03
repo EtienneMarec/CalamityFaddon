@@ -4157,6 +4157,37 @@ accessoires (Draedon's Heart compris).
 - **[technique]** Les bouffées périodiques de Calamity (source WorldEvent sans contexte) sont supprimées à leur création ;
   dégâts convertis comme pour nos boss (`InventorBase.ProjDamage`) ; Poisoned ramené de 3 à 2 s après le coup.
 
+### Mirage Mallah (03/12, `Content/NPCs/MirageMallah/`, `Content/Items/CalamityPlus/MirageMallahItems.cs`)
+
+- Stats, arène, attaques et phase 3 de la page (voir le commentaire de la classe). « Great Sand Shark (boss) » redirige
+  vers sa page : aucun effet sur le Great Sand Shark de Calamity.
+- **[choix]** Seuils : phase 2 à 2/3 des PV, phase 3 à 1/3 (la page n'en donne pas) ; la vie ne descend sous 1/3 que par
+  les criquets (un dixième de la vie restante par criquet). Arène : 150 blocs de large centrée sur le joueur à l'appel,
+  tornades de 6 blocs d'épaisseur ; « huge amount of DOTs » : Holy Flames, Hellfire et Bleeding tant qu'on est dedans.
+- **[choix]** Enragé (hors du désert ou au-delà des tornades) : défense ×3, vitesses ×1,6, halo orange.
+- **[choix]** Dégâts des attaques sans chiffre sur la page : {{dv|60|110|140|165}} (éclairs, grès, runes, tornades,
+  débris légers), {{dv|90|160|200|240}} (piliers, squelettes de Great Sand Shark, qui brisent la défense) ; les poings :
+  ceux de l'infobox. « Stun » = Stoned de Terraria. Éclairs : Electrified 2 s.
+- **[choix]** Ordre : phase 1 Sandnado → Fists → Shock → Pillar ; phase 2 Fists → Puppets (12 s, le boss tire aussi des
+  éclairs) → Grab → Clone (3 téléportations ; clone de 3 à 6 s, un éclair toutes les 0,75 à 0,4 s selon les PV) → Shock →
+  Pillar. Medjed : {{dv|3000|4500|5500|6500}} PV, une rune toutes les 1,25 s, repartent à la fin de l'attaque.
+- **[choix]** Shadow Grab : 3 directions à presser, 1,25 s chacune ; mauvaise touche ou temps écoulé : jeté vers la
+  tornade la plus proche avec les dégâts des poings. **[technique]** La saisie et les coups des mains sont gérés par le
+  client du joueur touché (mains calculées de la même façon partout).
+- **[choix]** Phase 3 : 40 criquets de décor (sans dégâts) et un criquet possédé à la fois (1/30 des PV max du boss),
+  frappable à 12 blocs ; débris de plus en plus fréquents (toutes les 0,9 s à 0,3 s), un fruit (Coconut, Banana, Mango)
+  une fois sur trois quand un palmier passe ; trésors des caisses : pièces d'or, gemmes, Gold Bars (projectiles).
+  Échec : le masque revient et tue tous les joueurs de l'arène (comme le Dungeon Guardian, même en mode dieu).
+- **[choix]** Musique Otherworldly Boss 2 ; potion de soin : Greater Healing Potion ; « vraie forme » et Medjed dessinés
+  pour le mod (docs/SPRITES.md).
+- **[choix, à valider]** Taming (absent de la page Taming) : esquiver la frappe renforcée des Shadow Fists 6 fois
+  (4 en Calamity++, `Balance/taming.json`).
+- Canopic Jar et Accursed Artifact (sans page) : Calamity++ seulement (option A de `docs/OBJETS_CITES.md`, en attente) ;
+  pages écrites dans `wiki/Main/`. **[choix]** Recette du Canopic Jar : Clay Pot, 10 Forbidden Fragments, 5 Ectoplasm,
+  Lihzahrd Power Cell à l'enclume de Mythril (rien ne demande de tuer un boss) ; utilisable dans le désert, pas consommé.
+  Accursed Artifact : matériau sans usage pour l'instant. « Forbidden Fragment » (lien vers le wiki de Terraria) = le
+  matériau de Terraria.
+
 ### Ogswarm et Darkscule (03/12, `Content/NPCs/Ogswarm/Ogswarm.cs`)
 
 Paliers, chances et message de la page ; les deux modes. Ennemis : ceux de la page qui existent (Ogsculian, Nightmare et

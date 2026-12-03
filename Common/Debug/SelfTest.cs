@@ -1041,6 +1041,14 @@ namespace CalamityFandom.Common.Debug
             Expect(Common.Taming.TamingSystem.Get(Content.NPCs.Profusion.Profusion.TamingKey) != null, "Taming de Profusion");
             Expect(Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == ModContent.ItemType<Content.Items.SummonItems.OddestMushroom>()), "recette de l'Oddest Mushroom");
             Expect(WikiLoot.Added.Any(a => a.npc == ModContent.NPCType<Content.NPCs.Profusion.Profusion>() && a.what.Contains("Supreme Healing Potion")), "Profusion lâche des Supreme Healing Potions");
+            // Mirage Mallah (03/12) : trouvé par sa page, Taming, butin (Forbidden Fragment de Terraria), Canopic Jar selon le mode
+            Expect(WikiNames.FindNPCs("Mirage Mallah").Contains(ModContent.NPCType<Content.NPCs.MirageMallah.MirageMallah>()), "Mirage Mallah trouvé par sa page");
+            Expect(Common.Taming.TamingSystem.Get(Content.NPCs.MirageMallah.MirageMallah.TamingKey) != null, "Taming de Mirage Mallah");
+            Expect(WikiLoot.Added.Any(a => a.npc == ModContent.NPCType<Content.NPCs.MirageMallah.MirageMallah>() && a.what.Contains("Forbidden Fragment")), "Mirage Mallah lâche des Forbidden Fragments");
+            {
+                bool jar = Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == ModContent.ItemType<Content.Items.CalamityPlus.CanopicJar>());
+                Expect(jar == !FandomMode.IsFull, $"Canopic Jar fabricable seulement en Calamity++ ({jar})");
+            }
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");

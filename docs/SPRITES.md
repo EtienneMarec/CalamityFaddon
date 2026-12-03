@@ -51,6 +51,12 @@ section Taming. Fichiers : `wiki_sprites_custom/<Nom>.png`.
 - [ ] Les ~33 boss dont la case est vide sur la page : objet à choisir d'abord (propositions dans `docs/decisions.md`)
 - [ ] **Wulfrum Hardhat** et **Wulfrum Lenses** (casques ; ont une page mais pas d'image ; viendront avec leurs boss inventés)
 
+- [ ] **Mirage Mallah** (03/12) — provisoires de Claude dans `Content/NPCs/MirageMallah/` : vraie forme sous le masque
+      (phase 2 : tête du sprite du wiki repeinte en ombre violette aux yeux rouges, 2e image de `MirageMallah.png`),
+      Medjed (`MirageMallahMedjed.png`, 26×40), criquet d'ombre (`MirageMallahLocust.png`, 2 images de 22×14), palmier des
+      débris (`MallahPalm.png`), bloc de grès (`MallahSandstone.png`), rune (`MallahRune.png`). Le corps et les mains viennent
+      de l'image du wiki (mains découpées). Fichiers : `wiki_sprites_custom/Mirage Mallah (true form).png`, etc.
+
 ### Contenu bloqué par un sprite
 
 - (Gel Armor implémentée le 18/11 avec les planches Statigel : voir section 2.)
@@ -87,6 +93,7 @@ section Taming. Fichiers : `wiki_sprites_custom/<Nom>.png`.
 | Holographic Chessboard : pièces | lettres | voir partie 1 |
 | Outils de debug (mannequin, fiole, cadran, épée) | sprites vanilla | rien à faire |
 
+| Canopic Jar, Accursed Artifact (03/12, Calamity++) | Clay Pot teinté d'or, Forbidden Fragment teintée de violet | objets ~24×28 : `wiki_sprites_custom/Canopic Jar.png`, `Accursed Artifact.png` |
 ### Repris du vieux code de Calamity (portages)
 
 Ces armes retirées de Calamity utilisaient déjà la texture d'autre chose en 2022 ; à refaire seulement si on veut mieux

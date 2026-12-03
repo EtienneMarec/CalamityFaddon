@@ -473,13 +473,14 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Yanmei's Knife
 - [x] Zweihandromeda
 
-## Crafting material (147)
+## Crafting material (148)
 
 - [x] Absolute Gel
 - [x] Absolute Spirit Essence
 - [x] Abyssal Jelly — addon: Calamity: Tales of the Aquatic
 - [x] Accidated Reactive Core — addon: Calamity: Tales of the Aquatic
 - [x] Accidated Reactive Essence — addon: Calamity: Tales of the Aquatic
+- [x] Accursed Artifact — pas de sprite
 - [x] Ancient Feather
 - [x] Architect Whirlhammer — addon: Calamity: Tales of the Aquatic
 - [x] Ashen Key
@@ -962,7 +963,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Hydrogen
 - [x] Ionogen
 - [ ] Mechanical Horde — pas de sprite; addon: Calamity: Community Remix
-- [ ] Mirage Mallah
+- [x] Mirage Mallah
 - [ ] Monstro
 - [ ] Necron — pas de sprite
 - [x] Oxygen
@@ -1330,6 +1331,32 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] War Arrow
 - [x] Waterfrost Dart — addon: Calamity: Tales of the Aquatic
 
+## Summoning (23)
+
+- [ ] Artificial Reactive Matter — addon: Calamity: Tales of the Aquatic
+- [ ] Astral Communicator — addon: Deimos, the Starborn Princess
+- [x] Astralination — addon: Deimos, the Starborn Princess
+- [x] Blood Relic
+- [x] Calamitous Certificate EX — addon: Calamity: Community Remix
+- [x] Canopic Jar — pas de sprite
+- [ ] Celestial Geode — addon: Deimos, the Starborn Princess
+- [ ] Disassembly Signal — addon: Sloome
+- [ ] Draedon Power Pie
+- [x] Draedon's Remote — addon: Calamity: Community Remix
+- [x] Eschaton — addon: Sloome
+- [x] Fleshly Horn — addon: Calamity: Community Remix
+- [x] Fused Eye — addon: Polyphemalus
+- [ ] Gooz Sayer's Coin — addon: Deimos, the Starborn Princess
+- [x] Kos Fragment
+- [x] Lantern Shard — addon: Calamity: Tales of the Aquatic
+- [ ] Nameless Fish of Light
+- [x] Oddest Mushroom
+- [x] Old Power Cell
+- [x] Poisoned Sclera
+- [x] Puffy Abomination
+- [x] Tar Gar
+- [x] Vehement Prayer
+
 ## Armor (22)
 
 - [x] Abyssal armor
@@ -1354,31 +1381,6 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Wulfrum Lenses
 - [x] Wulfrum Mining Helmet
 - [ ] Wulfrum armor
-
-## Summoning (22)
-
-- [ ] Artificial Reactive Matter — addon: Calamity: Tales of the Aquatic
-- [ ] Astral Communicator — addon: Deimos, the Starborn Princess
-- [x] Astralination — addon: Deimos, the Starborn Princess
-- [x] Blood Relic
-- [x] Calamitous Certificate EX — addon: Calamity: Community Remix
-- [ ] Celestial Geode — addon: Deimos, the Starborn Princess
-- [ ] Disassembly Signal — addon: Sloome
-- [ ] Draedon Power Pie
-- [x] Draedon's Remote — addon: Calamity: Community Remix
-- [x] Eschaton — addon: Sloome
-- [x] Fleshly Horn — addon: Calamity: Community Remix
-- [x] Fused Eye — addon: Polyphemalus
-- [ ] Gooz Sayer's Coin — addon: Deimos, the Starborn Princess
-- [x] Kos Fragment
-- [x] Lantern Shard — addon: Calamity: Tales of the Aquatic
-- [ ] Nameless Fish of Light
-- [x] Oddest Mushroom
-- [x] Old Power Cell
-- [x] Poisoned Sclera
-- [x] Puffy Abomination
-- [x] Tar Gar
-- [x] Vehement Prayer
 
 ## Slime (16)
 

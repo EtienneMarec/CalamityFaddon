@@ -1,0 +1,10 @@
+{{Calamity++ only}}
+{{item infobox
+| type = Crafting material
+| stack = 9999
+| rare = 8
+| hardmode = yes
+| sell = {{value|0|1}}
+}}
+
+The '''Accursed Artifact''' is a [[Hardmode]] crafting material dropped by the [[Mirage Mallah]] (4-6, or 7-9 in [[Expert Mode]]). It currently has no use.

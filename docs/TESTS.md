@@ -1215,6 +1215,27 @@ Aucun objet : aller sur une plage du Sulphurous Sea, près d'un Steam Geyser (pe
 - [ ] Le geyser ne fume plus tout seul ; dès que vous êtes juste au-dessus (jusqu'à 20 blocs), il crache de la vapeur qui
       vous propulse vers le haut, fait 30 dégâts (48 en Expert) et inflige Poisoned 2 s. Rien pendant un combat de boss
 
+## 86. Lot du 03/12 (56) : Mirage Mallah
+
+Lot du 03/12 (56) : Canopic Jar, Clay Pot, Forbidden Fragment 10, Ectoplasm 5, Lihzahrd Power Cell
+
+`/wikispawn Mirage Mallah` (ou, en Calamity++, le Canopic Jar dans le désert : fabriqué à l'enclume de Mythril, pas
+consommé ; absent en Full Fandom)
+
+- [ ] « Twisted spirits have begun shifting the sands... » ; deux tornades de sable bornent l'arène (150 blocs) : dedans,
+      Holy Flames + Hellfire + Bleeding ; au-delà ou hors du désert, halo orange et boss enragé (plus rapide, défense ×3).
+      Phase 1 : deux tornades qui avancent, lancent des blocs de grès et lâchent des Sand Sharks ; mains qui encadrent votre
+      position prévue puis se referment (3 fois, 4 en Revengeance ; la dernière plus vite : Stoned 3 s / 5 s en Expert) ;
+      éclairs violets en zigzag ; piliers de grès qui sortent sous vous puis basculent de votre côté.
+      2/3 des PV : le masque doré s'envole (visage d'ombre aux yeux rouges) ; 2 Medjed descendent au bout de fils, tirent
+      des runes (Holy Flames) ; une main s'ouvre puis fonce (2 / 3 fois) : saisi, appuyer 3 fois sur la direction affichée
+      (« Press LEFT! »...), sinon jeté vers la tornade ; téléportations qui laissent un clone violet tireur d'éclairs.
+      1/3 des PV : nuée de criquets d'ombre, minuteur 120 s (90 Revengeance, 60 Death) ; seul le criquet aux yeux rouges
+      se frappe, de près (12 blocs) ; 10 à tuer ; voile de sable de plus en plus épais, débris (squelettes de Great Sand
+      Shark, palmiers qui lâchent parfois un fruit, caisses qui éclatent en trésors, gros grès, barils : Darkness) ;
+      sortir de l'arène repousse (Dazed). Temps écoulé : le masque revient et tue. Butin : Forbidden Fragments (et
+      Accursed Artifacts en Calamity++). Taming : ne pas le frapper et esquiver 6 fois la dernière frappe des Shadow Fists
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (03/12) **Town Slimes** : la page dit « three / {{fantag}} six » sans dire lesquels sont d'un addon. Les six sont
@@ -1244,6 +1265,11 @@ Aucun objet : aller sur une plage du Sulphurous Sea, près d'un Steam Geyser (pe
 
 - [ ] (03/12) **Steam Geyser** : la page décrit un jet seulement quand un joueur est au-dessus, qui propulse vers le haut
       (Calamity : jet régulier, sans propulsion). Fait dans les deux modes ; ou Calamity++ comme Calamity ?
+
+- [ ] (03/12) **Mirage Mallah** : Taming proposé (esquiver 6 fois la frappe renforcée qui clôt les Shadow Fists ; 4 en
+      Calamity++). Canopic Jar (invocation) et Accursed Artifact (butin) faits en Calamity++ seulement (option A de
+      `docs/OBJETS_CITES.md` section 10) : en Full Fandom, il ne s'appelle que par `/wikispawn`. Garder A, ou B (les deux
+      dans les deux modes) ?
 
 - [ ] (03/12) **Ceasing Void** : Taming proposé (le faire percuter 20 murs à pleine course ; 10 en Calamity++).
 

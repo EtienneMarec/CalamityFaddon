@@ -43138,6 +43138,43 @@
    "page": "Recipes_Glass Kiln_register.txt"
   },
   {
+   "result": "Canopic Jar",
+   "amount": 1,
+   "stations": [
+    "Mythril Anvil"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Clay Pot"
+     ],
+     "stack": 1
+    },
+    {
+     "items": [
+      "Forbidden Fragment"
+     ],
+     "stack": 10
+    },
+    {
+     "items": [
+      "Ectoplasm"
+     ],
+     "stack": 5
+    },
+    {
+     "items": [
+      "Lihzahrd Power Cell"
+     ],
+     "stack": 1
+    }
+   ],
+   "page": "Recipes_Hardmode Anvil_register.txt",
+   "modes": [
+    "plus"
+   ]
+  },
+  {
    "result": "Rusty Flamethrower",
    "amount": 1,
    "stations": [

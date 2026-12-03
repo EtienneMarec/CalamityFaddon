@@ -1,0 +1,19 @@
+{{Calamity++ only}}
+{{item infobox
+| type = Summoning
+| rare = 8
+| use = 45
+| stack = 1
+| tooltip = Summons the Mirage Mallah when used in the Desert<br/>Not consumable
+| hardmode = yes
+| sell = No value
+}}
+
+The '''Canopic Jar''' is a [[Hardmode]] [[Summoning items|summoning item]] used to summon the [[Mirage Mallah]]. It can only be used in the [[Desert]] (surface or underground), at any time of day, and is not consumed.
+
+== Crafting ==
+=== Recipe ===
+{{recipes|view=infobox|result={{PAGENAME}}}}
+
+== Notes ==
+* None of its ingredients requires killing a boss: Lihzahrd Power Cells are found in the Jungle Temple.

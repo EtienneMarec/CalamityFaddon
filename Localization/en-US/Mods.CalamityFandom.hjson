@@ -6717,6 +6717,20 @@ Items: {
 			Not consumable
 			'''
 	}
+
+	CanopicJar: {
+		DisplayName: Canopic Jar
+		Tooltip:
+			'''
+			Summons the Mirage Mallah when used in the Desert
+			Not consumable
+			'''
+	}
+
+	AccursedArtifact: {
+		DisplayName: Accursed Artifact
+		Tooltip: It whispers of shifting sands
+	}
 }
 
 Projectiles: {
@@ -7775,6 +7789,51 @@ Projectiles: {
 	ProfusionNuke: {
 		DisplayName: Psychedelic Nuke
 	}
+
+	MallahBorder: {
+		DisplayName: Border Sandnado
+	}
+
+	MallahSandnado: {
+		DisplayName: Greater Sandnado
+	}
+
+	MallahSandstone: {
+		DisplayName: Large Sandstone
+	}
+
+	MallahLightning: {
+		DisplayName: Mallah Shock
+	}
+
+	MallahPillar: {
+		DisplayName: Sand Pillar
+	}
+
+	MallahMask: {
+		DisplayName: Mallah's Mask
+	}
+
+	MallahClone: {
+		DisplayName: Shadow Clone
+	}
+
+	MallahSwarmLocust: {
+		DisplayName: Shadow Locust
+	}
+
+	MallahDebris: {
+		DisplayName: Storm Debris
+	}
+
+	MallahTreasure: {
+		DisplayName: Cursed Treasure
+	}
+
+	MallahRune: {
+		DisplayName: Egyptian Rune
+	}
+
 }
 
 Stamina.Gauge: Stamina: {0}/{1}
@@ -9409,6 +9468,34 @@ NPCs: {
 	Profusion: {
 		DisplayName: Profusion, the Viral God
 		Bestiary: The god of fungal beings, capable of controlling every fungal thing in the world.
+	}
+
+	MirageMallah: {
+		DisplayName: Mirage Mallah
+		Bestiary: A twisted spirit of the desert hiding behind a golden mask. Its shadow hands strike from where you will be, not where you are.
+		Spawn: Twisted spirits have begun shifting the sands...
+		Phase2: The mask falls, revealing what hid beneath it!
+		Phase3: The Mirage Mallah bursts into a swarm of shadow locusts! Find the one with red eyes!
+		Defeat: The sandstorm calms down...
+		Death:
+			'''
+			{0} was buried by the sands of the Mirage Mallah.
+			'''
+		Timer: Time left: {0} s | Possessed locusts left: {1}
+		Grab: {
+			Left: Press LEFT! ({0})
+			Right: Press RIGHT! ({0})
+			Up: Press UP! ({0})
+			Down: Press DOWN! ({0})
+		}
+	}
+
+	MallahMedjed: {
+		DisplayName: Medjed Puppet
+	}
+
+	MallahPossessedLocust: {
+		DisplayName: Possessed Locust
 	}
 }
 

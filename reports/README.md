@@ -5,24 +5,24 @@ _Généré par `tools/wiki_index.py`, ne pas éditer à la main._
 | Catégorie | Pages |
 |---|---|
 | redirect | 4818 |
-| content | 3622 |
+| content | 3624 |
 | changelog | 222 |
 | contenu correspondant à Calamity | 1365 |
 | contenu officiel renommé (via redirection) | 155 |
 | pages regroupant plusieurs objets officiels | 76 |
 | officiel ou renommé avec stats divergentes | 814 |
-| contenu inconnu de Calamity avec infobox | 1489 |
+| contenu inconnu de Calamity avec infobox | 1491 |
 | dont avec sprite trouvé | 1391 |
 | pages marquées addon / fantag | 778 |
-| pages de wiki/ modifiées ou créées par rapport au Fandom | 566 |
-| **pages implémentées dans le mod** | **1334** |
+| pages de wiki/ modifiées ou créées par rapport au Fandom | 568 |
+| **pages implémentées dans le mod** | **1337** |
 
 ## Types d'infobox (contenu nouveau)
 
 | Type | Nombre |
 |---|---|
 | Weapon | 468 |
-| Crafting material | 147 |
+| Crafting material | 148 |
 | Covering | 124 |
 | Block | 113 |
 | Debuff | 65 |
@@ -35,8 +35,8 @@ _Généré par `tools/wiki_index.py`, ne pas éditer à la main._
 | Furniture | 26 |
 | ? | 24 |
 | Ammunition | 23 |
+| Summoning | 23 |
 | Armor | 22 |
-| Summoning | 22 |
 | Slime | 16 |
 | Grab bag | 13 |
 | Superboss | 12 |
