@@ -184,3 +184,13 @@ aussi pour eux ?
 | Honey Splashers | The Plaguebringer Goliath (conseil) | accessoire : bottes qui laissent du miel (comme les Honey Balloons) | rien |
 
 Écartés (référence à une autre œuvre) : Defender's Crest et Isma's Grove (Dung Defender = Hollow Knight).
+
+## 10. Boss dont l'invocation et le butin n'ont pas de page
+
+Le boss a sa page, mais l'objet qui l'invoque et/ou son biome n'en ont pas : avec la règle « objets sans page =
+Calamity++ seulement », le boss ne pourrait être appelé qu'en Calamity++.
+
+| Boss | Sans page | A | B |
+|---|---|---|---|
+| The Cauldron | The Melt (biome), Burning Brand (invocation), Molten Matter, Molten Bar, Melt Blob, Molten Creeper, Meltwyrm, Burner, armes du butin | boss dans les deux modes ; Burning Brand et le reste du butin en Calamity++ seulement (en Full Fandom, le boss n'est pas appelable) | tout l'ensemble (biome, ennemis, objets) inventé dans les deux modes, puisque la page du boss le décrit |
+| Mirage Mallah | Canopic Jar (invocation), Accursed Artifact, Forbidden Fragment, Medjed puppets | idem A | Canopic Jar et butin dans les deux modes (la page du boss les décrit assez) |
