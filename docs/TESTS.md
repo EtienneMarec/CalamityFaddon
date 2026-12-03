@@ -1271,6 +1271,15 @@ Lot du 03/12 (59) : Gem Sword, Ash's Cloak
       coup lance une gemme vers l'ennemi le plus proche. Ash's Cloak : haut du corps (rendu de l'Empyrean Cloak), 8 défense
       en emplacement d'armure, vendu 4 or ; 5 % sur les Bone Serpents
 
+## 90. Lot du 03/12 (60) : Giant Plantera Bulb
+
+`/wikibulb` pose un bulbe sous vous (test ; sinon 3 à 6 dans la Jungle souterraine, posés aussi dans un monde existant)
+
+- [ ] Giant Plantera Bulb : gros bulbe de la Jungle (8 × 9 cases), vert et incassable avant le Hardmode (pioche et
+      explosifs), rose en Hardmode : cassé, il fait apparaître Plantera, 10 Spores et 30 nuages de spores inoffensifs ;
+      doré après le Moon Lord : 10 Life Fruits et une Rare Plantera Fruit. Carte : vert, rose, doré. Ne repousse pas
+- [ ] `/wikispawn Storm Cnidriling` : les petits Cnidrions tirent un trait d'eau bleu (15 dégâts) toutes les 1,5 s
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (03/12) **Town Slimes** : la page dit « three / {{fantag}} six » sans dire lesquels sont d'un addon. Les six sont

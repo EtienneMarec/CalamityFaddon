@@ -225,7 +225,10 @@ namespace CalamityFandom.Content.NPCs.GrandThunderCnidrion
         }
     }
 
-    /// <summary>[choix] Storm Cnidriling (pas de page) : petit Cnidrion volant qui fonce sur le joueur ; vie 60, dégâts 20.</summary>
+    /// <summary>
+    /// Wiki : Storm Cnidrilings.txt — petit Cnidrion bleu-jaune, sbire du Grand Thunder Cnidrion : tire des « waterbolts »
+    /// bleus de 15 dégâts. [choix] Vie 60, contact 20 ; vole vers le joueur, un trait d'eau toutes les 1,5 s s'il le voit.
+    /// </summary>
     public class StormCnidriling : ModNPC
     {
         public override void SetDefaults()
@@ -249,6 +252,15 @@ namespace CalamityFandom.Content.NPCs.GrandThunderCnidrion
             Player p = Main.player[NPC.target];
             NPC.velocity = (NPC.velocity * 40f + NPC.SafeDirectionTo(p.Center) * 7f) / 41f;
             NPC.spriteDirection = NPC.velocity.X > 0 ? 1 : -1;
+            // Trait d'eau bleu (15 dégâts, page)
+            if (++NPC.ai[0] >= 90f && Collision.CanHitLine(NPC.Center, 1, 1, p.Center, 1, 1) && NPC.Distance(p.Center) < 600f)
+            {
+                NPC.ai[0] = 0f;
+                SoundEngine.PlaySound(SoundID.Item21, NPC.Center);
+                if (Main.netMode != NetmodeID.MultiplayerClient)
+                    Projectile.NewProjectile(NPC.GetSource_FromAI(), NPC.Center, NPC.SafeDirectionTo(p.Center) * 8f,
+                        ModContent.ProjectileType<StormWaterbolt>(), Dv.ProjDamage(15, 15, 15, 15), 0f);
+            }
         }
 
         public override bool PreDraw(SpriteBatch spriteBatch, Vector2 screenPos, Color drawColor)
@@ -257,6 +269,36 @@ namespace CalamityFandom.Content.NPCs.GrandThunderCnidrion
             SpriteEffects fx = NPC.spriteDirection == 1 ? SpriteEffects.FlipHorizontally : SpriteEffects.None;
             spriteBatch.Draw(tex, NPC.Center - screenPos, null, NPC.GetAlpha(drawColor), 0f, tex.Size() / 2f, NPC.scale, fx, 0f);
             return false;
+        }
+    }
+
+    /// <summary>Trait d'eau des Storm Cnidrilings : le Water Bolt de Terraria, hostile, sans rebond.</summary>
+    public class StormWaterbolt : ModProjectile
+    {
+        public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.WaterBolt;
+
+        public override void SetDefaults()
+        {
+            Projectile.width = Projectile.height = 16;
+            Projectile.hostile = true;
+            Projectile.timeLeft = 180;
+            Projectile.alpha = 255;
+        }
+
+        public override void AI()
+        {
+            for (int d = 0; d < 2; d++)
+            {
+                Dust dust = Dust.NewDustDirect(Projectile.position, Projectile.width, Projectile.height, DustID.Water, 0f, 0f, 100, default, 1.4f);
+                dust.noGravity = true;
+                dust.velocity *= 0.3f;
+            }
+        }
+
+        public override void OnKill(int timeLeft)
+        {
+            for (int d = 0; d < 8; d++)
+                Dust.NewDust(Projectile.position, Projectile.width, Projectile.height, DustID.Water);
         }
     }
 

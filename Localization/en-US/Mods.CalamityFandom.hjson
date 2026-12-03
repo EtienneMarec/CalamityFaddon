@@ -7877,6 +7877,8 @@ Projectiles: {
 	GemSwordGem: {
 		DisplayName: Gem
 	}
+
+	StormWaterbolt.DisplayName: Waterbolt
 }
 
 Stamina.Gauge: Stamina: {0}/{1}
@@ -10378,6 +10380,7 @@ Tiles: {
 	}
 
 	StrangeMeteoriteTile.MapEntry: Strange Meteorite
+	GiantPlanteraBulbTile.MapEntry: Giant Plantera Bulb
 }
 
 RustyFlamethrower: {

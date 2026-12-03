@@ -1167,7 +1167,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Romulus
 - [ ] Sigil of the Nightmare — pas de sprite; addon: Tranquility Mod
 - [ ] Skyline Attractor
-- [ ] Spawn blockers
+- [x] Spawn blockers
 - [x] Supreme Onyx Drill — addon: Calamity: Tales of the Aquatic
 - [x] The Codseeker — addon: Calamity: Community Remix
 - [x] The WOBbler
@@ -1616,7 +1616,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 
 ## Background Object (1)
 
-- [ ] Giant Plantera Bulb
+- [x] Giant Plantera Bulb
 
 ## critter (1)
 

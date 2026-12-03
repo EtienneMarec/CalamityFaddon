@@ -10,6 +10,7 @@ using Terraria.GameContent.ItemDropRules;
 using Terraria.ID;
 using Terraria.Localization;
 using Terraria.ModLoader;
+using Terraria.ObjectData;
 
 namespace CalamityFandom.Common.Debug
 {
@@ -1062,6 +1063,9 @@ namespace CalamityFandom.Common.Debug
             Expect(WikiRecipes.ResolveItem("Gem Sword") == ModContent.ItemType<Content.Items.Weapons.Melee.GemSword>(), "Gem Sword par son nom");
             Expect(WikiNames.FindNPCs("Gem Devourer").Contains(ModContent.NPCType<Content.NPCs.Lot1203.GemDevourer>()), "Gem Devourer trouvé par sa page");
             Expect(WikiLoot.Added.Any(a => a.npc == NPCID.BoneSerpentHead && a.what.Contains("Ash's Cloak")), "Bone Serpent lâche l'Ash's Cloak");
+            // Giant Plantera Bulb (03/12) : la Rare Plantera Fruit qu'il lâche doré est trouvée par son nom
+            Expect(WikiRecipes.ResolveItem("Rare Plantera Fruit") > 0, "Rare Plantera Fruit (Giant Plantera Bulb doré)");
+            Expect(TileObjectData.GetTileData(ModContent.TileType<Content.Tiles.GiantPlanteraBulb.GiantPlanteraBulbTile>(), 0) is { Width: 8, Height: 9 }, "Giant Plantera Bulb : 8 × 9 cases");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");

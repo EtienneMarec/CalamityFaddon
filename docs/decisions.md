@@ -1840,7 +1840,9 @@ Boss pré-Hardmode inventé, « alternative au Desert Scourge ». Valeurs de l'i
 - **[choix]** Attaques en boucle : éclairs du ciel (12 en 2 s autour du joueur), charge horizontale (tremble 0,5 s), 3 Storm
   Cnidrilings, et sous 45 % des salves de 3 tirs ; vitesse x1,4 sous 45 %. Sans ligne de vue : un trait électrique qui
   traverse les blocs toutes les secondes (x2 dégâts de tir). Expert : chaque éclair du ciel fait naître deux tornades au sol.
-- **[choix]** Storm Cnidriling (pas de page) : vie 60, dégâts 20, défense 2, fonce sur le joueur ; sprite du wiki.
+- **[choix]** Storm Cnidriling : vie 60, dégâts 20, défense 2, fonce sur le joueur ; sprite du wiki. Sa page (*Storm
+  Cnidrilings*, 03/12) ajoute des « waterbolts » bleus de 15 dégâts : **[choix]** un Water Bolt hostile (sans rebond)
+  toutes les 1,5 s, à moins de 600 px et en vue, vitesse 8.
 - **[choix]** Taming : **absent de la page Taming** ; proposition : 15 s cumulées dans l'Océan (un Cnidrion craint l'eau,
   infobox : vulnérable à l'eau). À valider. Aftermath (Cactus Person) : PNJ pas encore fait.
 
@@ -4227,6 +4229,25 @@ accessoires (Draedon's Heart compris).
   plus proche à moins de 50 blocs (sinon le curseur).
 - Ash's Cloak : **[choix]** rendu porté de l'Empyrean Cloak (docs/SPRITES.md) ; objet d'apparence qui garde ses
   8 de défense en emplacement d'armure.
+
+### Giant Plantera Bulb (03/12, `Content/Tiles/GiantPlanteraBulb/GiantPlanteraBulbTile.cs`)
+
+Page : objet de décor de la Jungle, vert et indestructible avant le Hardmode, rose après le Wall of Flesh (cassé :
+Plantera, 10 Spores, 30 nuages de spores inoffensifs), doré après le Moon Lord (cassé : 10 Life Fruits et une Rare
+Plantera Fruit), cassable à la pioche ou aux explosifs, ne repousse pas. Carte : #6B7D21, #F352AB (Hardmode),
+#F7B538 (après le Moon Lord). Mêmes règles dans les deux modes (contenu du wiki).
+
+- **[choix]** Taille : 8 × 9 cases, image du wiki dessinée à 2× (elle ne fait que 3,5 cases de large, à peine plus que le
+  bulbe de Plantera ; la page dit « Giant »). Pas de solidité (objet de décor), pas d'ancrage : il reste en place si le sol
+  dessous est creusé.
+- **[choix]** Nombre et lieu : 3 / 4 / 6 bulbes (petit / moyen / grand monde), sur l'herbe ou la boue de la Jungle
+  souterraine, hors du Temple, à 80 cases au moins les uns des autres. Les mondes existants en reçoivent au premier
+  chargement (une seule fois, drapeau sauvegardé).
+- **[choix]** Rose : Plantera apparaît au centre du bulbe (pas de second Plantera s'il y en a déjà un), avec l'annonce
+  habituelle ; les « Spores » sont les Spores de Plantera ; les 30 nuages sont de la poussière de spores (décor).
+- **[choix]** Le stade suit l'état du monde au moment où on regarde le bulbe : Moon Lord vaincu → doré, sinon Hardmode →
+  rose, sinon vert. Un bulbe gardé jusqu'après le Moon Lord ne fait donc plus apparaître Plantera.
+- **[technique]** Commande `/wikibulb` (pose un bulbe sous le joueur, n'importe quel sol plein) pour les tests.
 
 ### Ogswarm et Darkscule (03/12, `Content/NPCs/Ogswarm/Ogswarm.cs`)
 
