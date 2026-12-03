@@ -7891,6 +7891,10 @@ Projectiles: {
 	StormWaterbolt.DisplayName: Waterbolt
 
 	PlagueCartRocket.DisplayName: Plague Rocket
+
+	LacianEvercoldFlame.DisplayName: Evercold Flame
+
+	SkylacSandCloud.DisplayName: Skylac Sand
 }
 
 Stamina.Gauge: Stamina: {0}/{1}
@@ -8689,6 +8693,16 @@ Buffs: {
 	PlagueCartBuff: {
 		DisplayName: Plague Cart
 		Description: It absolutely stinks in here!
+	}
+
+	SharkMistake: {
+		DisplayName: Shark Mistake
+		Description: everyone thinks youre a shark, accept it
+	}
+
+	SoulCircle: {
+		DisplayName: Soul Circle
+		Description: abyssal powers arent letting you move
 	}
 }
 
@@ -9650,6 +9664,16 @@ NPCs: {
 		DisplayName: Gem Devourer
 		Bestiary: A crystalline serpent drawn to the Shimmer, gorging itself on the gems it finds there.
 	}
+
+	IlluminalCrystalfish.DisplayName: Illuminal Crystalfish
+
+	IlluminalCrystalfishGhost.DisplayName: Illuminal Crystalfish Ghost
+
+	SkyLacian.DisplayName: Sky Lacian
+
+	SkylacDustfish.DisplayName: Skylac Dustfish
+
+	Stratosoul.DisplayName: Stratosoul
 }
 
 Proficiency: {

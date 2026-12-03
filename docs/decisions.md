@@ -4291,6 +4291,31 @@ couche 4 (haut) de l'Abyss. Mêmes règles dans les deux modes.
   lots suivants.
 - **[technique]** Commande `/wikiskyabyss` (crée le biome et y téléporte) pour les tests.
 
+### Ennemis du Sky Abyss : couche basse (03/12, `Content/NPCs/SkyAbyss/LowerSkyAbyss.cs`)
+
+Pages : Illuminal Crystalfish, Sky Lacian, Skylac Dustfish, Stratosoul, et le tableau « Enemy Fighting » de *Sky Abyss*
+(les ennemis se battent entre eux ; tués par un ennemi, pas de butin ; Crystalfish et Sky Lacian n'attaquent pas le
+joueur, sauf s'il est pris pour un requin). Butin des infobox (WikiLoot ; la Skylac Crystal n'existe pas encore).
+
+- **[choix]** Valeurs Expert et Revengeance absentes des infobox (seules Normal et Death sont données) : interpolées
+  linéairement entre les deux (ex. Crystalfish 4 000 / 6 666 / 9 333 / 12 000 PV).
+- **[choix]** « Pris pour un requin » = débuff **Shark Mistake** (pas de page ; description de l'infobox) : les Sky Lacians
+  et Crystalfish ne touchent que les joueurs qui l'ont. Frapper un Sky Lacian le donne tant que ce poisson vit (renouvelé
+  2 s chaque seconde) ; un Stratosoul le donne 20 s.
+- **[choix]** Combats entre ennemis : coup au contact (dégâts de contact, une fois par 1/2 s) ; le Sky Lacian chasse les
+  Skylac Dustfish, le Crystalfish les requins ; les requins (Skyline Shark) et l'Hyperfish / l'Esserwyrm viendront avec
+  leurs lots (listes `SharkNPCs`, `CrystalfishPrey`).
+- **[choix]** Crystalfish : nage vite vers sa cible (11 px/image) ; Death : un fantôme toutes les 5 s, 6 au plus.
+- **[choix]** Sky Lacian : ruée (12 px/image, 16 en Death) toutes les 50 images ; Death : flamme d'Evercold vers un joueur
+  toutes les 1,5 s, 3 flammes en orbite (70 px) sous 30 %.
+- **[choix]** Skylac Dustfish : 3 nuages (3 s, lents) par coup, une fois par 1/2 s ; pas de dégâts de contact.
+- **[choix]** Stratosoul : voit un joueur à 25 cases en ligne de vue ; orbite de 80 px ; pas de dégâts de contact ; Death :
+  Slow et **Soul Circle** (immobile, renouvelé tant qu'une âme tourne à moins de 140 px), groupes de 5 à 25 cases de la
+  frontière des couches.
+- **[choix]** Kami Flu (immunité des infobox) n'existe pas dans Calamity 2.2.2 : ignorée.
+- Apparition (lot du biome) : dans l'eau de la couche basse ; Crystalfish 0,15, Sky Lacian 0,2, Dustfish 0,2,
+  Stratosoul 0,25.
+
 ### Ogswarm et Darkscule (03/12, `Content/NPCs/Ogswarm/Ogswarm.cs`)
 
 Paliers, chances et message de la page ; les deux modes. Ennemis : ceux de la page qui existent (Ogsculian, Nightmare et

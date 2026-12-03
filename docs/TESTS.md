@@ -1299,6 +1299,18 @@ défaite d'Umbrus, message « Chunks of the abyss have risen into the skies. »
       obscurité et souffle qui baisse vite (plus en haut). Enchanted Jellyfish en bas, Weaverbugs en haut. Pioches :
       250 (Skylac, Stratostone), 300 (Esseric Ore) ; la Skylac Stone résiste aux explosifs
 
+## 93. Lot du 03/12 (63) : ennemis de la couche basse du Sky Abyss
+
+`/wikiskyabyss` puis attendre, ou `/wikispawn Illuminal Crystalfish, Sky Lacian, Skylac Dustfish, Stratosoul` (dans l'eau)
+
+- [ ] Sky Lacian (gros poisson noir) : ne vous attaque pas ; fonce sur les Skylac Dustfish ; frappé, il vous donne Shark
+      Mistake et vous attaque, avec les Illuminal Crystalfish (poissons de cristal, Moon Burnt) ; tué par un autre ennemi,
+      pas de butin. Skylac Dustfish : nage de gauche à droite, frappé il lâche des nuages de sable bleu qui blessent.
+      Stratosoul : petite flamme bleue qui tourne autour des Sky Lacians, puis autour de vous (rouge, Shark Mistake 20 s).
+      Hors de l'eau, les poissons tombent. Death : fantômes du Crystalfish (immortels, 6 au plus, meurent avec lui),
+      flammes d'Evercold du Sky Lacian (en orbite sous 30 %, +30 défense), Dustfish invisible 4 s qui fonce, Stratosouls
+      par 5 qui vous immobilisent (Soul Circle). Le 1er juin, le Sky Lacian s'appelle « Baby Eater »
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (03/12) **Town Slimes** : la page dit « three / {{fantag}} six » sans dire lesquels sont d'un addon. Les six sont

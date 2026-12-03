@@ -1465,13 +1465,13 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Aquatic Parasite
 - [x] Catfish (enemy)
 - [ ] Hyperfish — addon: Calamity: Tales of the Aquatic
-- [ ] Illuminal Crystalfish — addon: Calamity: Tales of the Aquatic
+- [x] Illuminal Crystalfish — addon: Calamity: Tales of the Aquatic
 - [x] Lava Squid
 - [ ] Sealed One — pas de sprite; addon: Tranquility Mod
-- [ ] Sky Lacian — addon: Calamity: Tales of the Aquatic
-- [ ] Skylac Dustfish — addon: Calamity: Tales of the Aquatic
+- [x] Sky Lacian — addon: Calamity: Tales of the Aquatic
+- [x] Skylac Dustfish — addon: Calamity: Tales of the Aquatic
 - [ ] Skyline Shark — addon: Calamity: Tales of the Aquatic
-- [ ] Stratosoul — addon: Calamity: Tales of the Aquatic
+- [x] Stratosoul — addon: Calamity: Tales of the Aquatic
 
 ## Burrowing Enemy (10)
 

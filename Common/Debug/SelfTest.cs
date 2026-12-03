@@ -1073,6 +1073,12 @@ namespace CalamityFandom.Common.Debug
             // Sky Abyss (03/12) : blocs du biome trouvés, pioches minimales des pages
             foreach (var (block, pick) in new[] { ("SkylacSand", 250), ("SkylacStone", 250), ("Stratostone", 250), ("EssericOre", 300) })
                 Expect(Content.Biomes.SkyAbyssSystem.TileOf(block) is int bt && bt > 0 && TileLoader.GetTile(bt).MinPick == pick, $"Sky Abyss : {block} (pioche {pick})");
+            // Couche basse du Sky Abyss (03/12) : ennemis trouvés par leur page, butin des infobox
+            foreach (string fish in new[] { "Illuminal Crystalfish", "Sky Lacian", "Skylac Dustfish", "Stratosoul" })
+            {
+                Expect(WikiNames.FindNPCs(fish).Count > 0, $"Sky Abyss : {fish} trouvé par sa page");
+                Expect(WikiLoot.Added.Any(a => Lang.GetNPCNameValue(a.npc) == fish), $"Sky Abyss : butin de {fish}");
+            }
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");
