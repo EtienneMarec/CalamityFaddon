@@ -361,14 +361,19 @@ namespace CalamityFandom.Content.NPCs.UnstableCalamity
             Vector2 pos = Projectile.Center - Main.screenPosition;
             Vector2 origin = tex.Size() / 2f;
             if (Projectile.ai[0] == Calamity)
-            {
-                for (int i = 0; i < 4; i++)
-                    Main.EntitySpriteDraw(tex, pos + (MathHelper.PiOver2 * i).ToRotationVector2() * 2f, null, new Color(255, 30, 30, 0), Projectile.rotation, origin, 1.1f, SpriteEffects.None);
-                Main.EntitySpriteDraw(tex, pos, null, Color.Black, Projectile.rotation, origin, 1f, SpriteEffects.None);
-            }
+                DrawCalamityLaser(Projectile, tex);
             else
                 Main.EntitySpriteDraw(tex, pos, null, new Color(255, 60, 60, 0), Projectile.rotation, origin, 1f, SpriteEffects.None);
             return false;
+        }
+        /// <summary>Calamity Laser : laser de Terraria noir, bordé de rouge.</summary>
+        public static void DrawCalamityLaser(Projectile projectile, Texture2D tex)
+        {
+            Vector2 pos = projectile.Center - Main.screenPosition;
+            Vector2 origin = tex.Size() / 2f;
+            for (int i = 0; i < 4; i++)
+                Main.EntitySpriteDraw(tex, pos + (MathHelper.PiOver2 * i).ToRotationVector2() * 2f, null, new Color(255, 30, 30, 0), projectile.rotation, origin, 1.1f, SpriteEffects.None);
+            Main.EntitySpriteDraw(tex, pos, null, Color.Black, projectile.rotation, origin, 1f, SpriteEffects.None);
         }
     }
 

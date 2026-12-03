@@ -4086,6 +4086,19 @@ Invocation : clic droit sur l'Awakening (lore item de Calamity) après la Moon L
 - **En attente** : blocage des autres boss Godseeker avant elle, variante Calamity++, FreakyBob, The Calamity (voir
   `docs/TESTS.md`, décisions en attente). Calamitous Certificate EX (page d'addon) : pas lâché.
 
+### Ogswarm et Darkscule (03/12, `Content/NPCs/Ogswarm/Ogswarm.cs`)
+
+Paliers, chances et message de la page ; les deux modes. Ennemis : ceux de la page qui existent (Ogsculian, Nightmare et
+Bloody Burrower, Darkscule ; Heavenly Ogsculite au 3e palier).
+- **[choix]** Durée : une journée, de l'aube (tirage des chances) au crépuscule ; en surface, apparitions x5 et maximum
+  x3, seulement les ennemis de l'Ogswarm ; Heavenly Ogsculite à poids 0,05, un seul à la fois. Message de fin inventé
+  (« The Gogscules have wilted. »).
+- **[choix]** « after the Blood Moon has happened at least once » : une Blood Moon vue dans ce monde avec le mod (Terraria
+  ne garde pas cette information). 2e palier (Pandemic Panic, absente) : TODO, le 3e se débloque avec Providence seule.
+  Ogbait (sans page) et musiques (Trivia) : rien.
+- **[choix]** Darkscule : IA de la Meteor Head ; « too close » = 4 blocs : 8 Calamity Lasers de 30 / 60 dégâts à
+  8 px/image et il disparaît ; tué avant, rien. Sort de la génération (`WikiData/enemies.json`) : classe dédiée.
+
 ### Blocs fabriqués (20/11, `tools/gen_items.py`)
 
 - **[technique]** Les blocs qu'une recette du wiki fabrique et dont le wiki montre le bloc posé sont générés comme les

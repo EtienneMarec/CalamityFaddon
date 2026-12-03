@@ -7651,6 +7651,10 @@ Projectiles: {
 	UnstableGigaBeam: {
 		DisplayName: Giga Beam
 	}
+
+	DarksculeLaser: {
+		DisplayName: Calamity Laser
+	}
 }
 
 Stamina.Gauge: Stamina: {0}/{1}
@@ -9252,6 +9256,10 @@ NPCs: {
 			Leave: The Unstable Calamity leaves, its bloodlust remaining eternal.
 		}
 	}
+
+	Darkscule: {
+		DisplayName: Darkscule
+	}
 }
 
 Proficiency: {
@@ -10015,6 +10023,11 @@ GreedyChest: {
 
 GiantSkeletonEvent: {
 	Start: A terrible chill runs up your spine!
+}
+
+Ogswarm: {
+	Start: The Gogscules are in full bloom!
+	End: The Gogscules have wilted.
 }
 
 Keybinds: {

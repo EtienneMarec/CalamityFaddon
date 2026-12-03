@@ -568,26 +568,6 @@
    "night": false
   },
   {
-   "name": "Darkscule",
-   "displayName": "Darkscule",
-   "page": "Darkscule.txt",
-   "width": 42,
-   "height": 61,
-   "frames": 1,
-   "ai": "fighter",
-   "life": 50,
-   "damage": 30,
-   "defense": 0,
-   "knockBackResist": 1.0,
-   "money": 1,
-   "debuff": "Darkness",
-   "debuffSeconds": 10,
-   "zones": [],
-   "hardmode": false,
-   "postml": false,
-   "night": false
-  },
-  {
    "name": "DeathSlime",
    "displayName": "Death Slime",
    "page": "Death Slime.txt",

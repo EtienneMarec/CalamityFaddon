@@ -1141,6 +1141,15 @@ Lot du 03/12 (48) : Awakening, Ogscule
       3:00 : « Thank...you. », Calamitea x3 ; l'Awakening ne l'appelle plus. Tous morts : il repart avec le message de
       Boss Checklist. Taming : tenir l'Ogscule près de lui (« Lv wkdw... ph? »), 30 s cumulées
 
+## 79. Lot du 03/12 (49) : Ogswarm et Darkscule
+
+`/wikievent ogswarm` (en surface, de jour)
+
+- [ ] « The Gogscules are in full bloom! » ; en surface, seulement des Burrowers (Ogsculian, Nightmare, Bloody) et des
+      Darkscules, en masse ; Heavenly Ogsculite rare après Providence. Le Darkscule flotte vers vous (Meteor Head) et, à
+      4 blocs, explose en 8 lasers noirs bordés de rouge ; tué de loin, rien. Au crépuscule : « The Gogscules have
+      wilted. ». Sans la commande : après une Blood Moon, 1 chance sur 3 à l'aube (puis 1 sur 30)
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (03/12) **Town Slimes** : la page dit « three / {{fantag}} six » sans dire lesquels sont d'un addon. Les six sont
@@ -1156,8 +1165,9 @@ Lot du 03/12 (48) : Awakening, Ogscule
       les boss d'après la Moon Lord (Profaned Guardians, Providence, Ceaseless Void...) tant qu'elle n'est pas vaincue ?
       Rien n'est bloqué pour l'instant. (2) Calamity++ : garder la mort instantanée, ou de gros dégâts (ex. 1000 qui
       respectent les frames d'invincibilité) ? (3) Taming proposé : tenir un Ogscule près d'elle 30 s. (4) FreakyBob
-      (« dial FreakyBob », 50 Depressed Cephalopods) : un objet ou une commande ? Ni FreakyBob ni le Depressed Cephalopod
-      n'existent encore ; The Calamity (appelée par l'Awakening avant et après) non plus.
+      (« dial FreakyBob », 50 Depressed Cephalopods) : le Depressed Cephalopod est une référence à une creepypasta de Bob
+      l'éponge (Trivia), donc exclu comme les autres références ; je propose de laisser FreakyBob de côté aussi (seconde
+      rencontre impossible). The Calamity (appelée par l'Awakening avant et après) n'existe pas encore.
 
 - [ ] (03/12) **Ceasing Void** : Taming proposé (le faire percuter 20 murs à pleine course ; 10 en Calamity++).
 

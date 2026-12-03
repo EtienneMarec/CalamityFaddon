@@ -62,6 +62,7 @@ namespace CalamityFandom.Common.Debug
         private static readonly Dictionary<string, Action> Events = new(StringComparer.OrdinalIgnoreCase)
         {
             ["giant skeletons"] = () => Content.NPCs.Lot1203.GiantSkeletonEvent.Start(),
+            ["ogswarm"] = () => Content.NPCs.Ogswarm.OgswarmEvent.Start(Math.Max(1, Content.NPCs.Ogswarm.OgswarmEvent.Unlocked)),
         };
 
         public override CommandType Type => CommandType.Chat;

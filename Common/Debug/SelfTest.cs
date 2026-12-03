@@ -1011,6 +1011,10 @@ namespace CalamityFandom.Common.Debug
             Expect(Common.Taming.TamingSystem.Get(Content.NPCs.UnstableCalamity.UnstableCalamity.TamingKey) != null, "Taming de l'Unstable Calamity");
             Expect(ModContent.TryFind<ModItem>("CalamityMod", "LoreAwakening", out _), "Awakening (invocation de l'Unstable Calamity)");
             Expect(WikiLoot.Added.Any(a => a.npc == ModContent.NPCType<Content.NPCs.UnstableCalamity.UnstableCalamity>() && a.what.Contains("Calamitea")), "Unstable Calamity lâche du Calamitea");
+            // Ogswarm (03/12) : ennemis de l'événement trouvés, Darkscule par sa classe
+            foreach (string og in new[] { "Ogsculian Burrower", "Nightmare Burrower", "Bloody Burrower", "Heavenly Ogsculite" })
+                Expect(WikiNames.FindNPCs(og).Count > 0, $"Ogswarm : {og}");
+            Expect(WikiNames.FindNPCs("Darkscule").Contains(ModContent.NPCType<Content.NPCs.Ogswarm.Darkscule>()), "Darkscule trouvé par sa page");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");
