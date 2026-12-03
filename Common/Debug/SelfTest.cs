@@ -1018,6 +1018,11 @@ namespace CalamityFandom.Common.Debug
             // Burrowers (03/12) : classes dédiées trouvées par leurs pages
             Expect(WikiNames.FindNPCs("Ogsculian Burrower").Contains(ModContent.NPCType<Content.NPCs.Ogswarm.OgsculianBurrower>()), "Ogsculian Burrower par sa classe");
             Expect(WikiNames.FindNPCs("Bloody Burrower").Contains(ModContent.NPCType<Content.NPCs.Ogswarm.BloodyBurrower>()), "Bloody Burrower par sa classe");
+            // The Calamity (03/12) : trouvée par sa page, Taming, certificats trouvés par leurs noms
+            Expect(WikiNames.FindNPCs("The Calamity").Contains(ModContent.NPCType<Content.NPCs.UnstableCalamity.TheCalamity>()), "The Calamity trouvée par sa page");
+            Expect(Common.Taming.TamingSystem.Get(Content.NPCs.UnstableCalamity.TheCalamity.TamingKey) != null, "Taming de The Calamity");
+            Expect(WikiRecipes.ResolveItem("Calamitous Certificate EX") == ModContent.ItemType<Content.Items.Misc.CalamitousCertificateEX>(), "Calamitous Certificate EX par son nom");
+            Expect(WikiLoot.Added.Any(a => a.npc == ModContent.NPCType<Content.NPCs.UnstableCalamity.UnstableCalamity>() && a.what.Contains("Certificate EX")), "Unstable Calamity lâche le Certificate EX");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");

@@ -4084,7 +4084,24 @@ Invocation : clic droit sur l'Awakening (lore item de Calamity) après la Moon L
   joueur tient un Ogscule : en tenir un à moins de 50 blocs, 30 s cumulées (l'Ogscule tombe des Demon Eyes : aucun boss).
   Vaincue ou apprivoisée, l'Awakening ne l'appelle plus.
 - **En attente** : blocage des autres boss Godseeker avant elle, variante Calamity++, FreakyBob, The Calamity (voir
-  `docs/TESTS.md`, décisions en attente). Calamitous Certificate EX (page d'addon) : pas lâché.
+  `docs/TESTS.md`, décisions en attente). Calamitous Certificate EX : lâché (WikiLoot), il la rappelle (lot suivant).
+
+### The Calamity et Calamitous Certificates (03/12, `Content/NPCs/UnstableCalamity/TheCalamity.cs`, `Content/Items/Misc/`)
+
+Boss de survie de la page (22 PV, insensible, immobile, 1:30), attaques et répliques de la page ; les deux modes pour
+l'instant ; tue comme l'Unstable Calamity (voir plus haut). L'Awakening l'appelle avant la Moon Lord et après l'Unstable
+Calamity ; le Calamitous Certificate EX rappelle l'Unstable Calamity (page EX).
+- **[choix]** Phase 2 à 45 s (réplique « Things are about to get Calamitous! ») ; Dark Veins par 2 toutes les 2,5 s à
+  20-30 blocs (5 Death Lasers sur 60°) ; phase 2 : 2 Calamity Lasers annoncés toutes les 1,5 s (trait d'alerte 0,67 s,
+  16 px/image), Death Laser de l'œil toutes les 50 images, 3 Darkscules toutes les 2 s à 15-28 blocs, qui flottent 3 s
+  puis explosent en 4 Calamity Lasers, ou en 8 tout de suite si un joueur passe à 5 blocs.
+- **[choix]** Sprite (1000 px de haut) à l'échelle 0,6, l'œil au centre ; musique Boss 3 de Terraria.
+- **[choix, à valider]** Taming : comme l'Unstable Calamity (« Is that... me? » devant un Ogscule), 30 s cumulées.
+- **[choix]** Calamitous Certificate : l'image complète de la galerie est écrite dans Documents (« Calamitous
+  Certificate.png ») au clic droit ; message de réussite inventé ; pas consommé. EX : pas consommé non plus.
+- **[technique]** Butin de The Calamity posé dans sa classe (`gen_loot.py` ne lit pas son infobox, dont le nom est du HTML).
+- **TODO** : Secret Encounter (Finality : Shimmer, Unknown Space, Echoes) ; « All other challenges are able to be
+  summoned » (en attente, voir `docs/TESTS.md`).
 
 ### Ogswarm et Darkscule (03/12, `Content/NPCs/Ogswarm/Ogswarm.cs`)
 

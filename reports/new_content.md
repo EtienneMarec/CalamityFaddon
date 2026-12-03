@@ -1361,7 +1361,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [ ] Astral Communicator — addon: Deimos, the Starborn Princess
 - [x] Astralination — addon: Deimos, the Starborn Princess
 - [x] Blood Relic
-- [ ] Calamitous Certificate EX — addon: Calamity: Community Remix
+- [x] Calamitous Certificate EX — addon: Calamity: Community Remix
 - [ ] Celestial Geode — addon: Deimos, the Starborn Princess
 - [ ] Disassembly Signal — addon: Sloome
 - [ ] Draedon Power Pie
@@ -1563,7 +1563,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 
 ## Misc (2)
 
-- [ ] Calamitous Certificate — addon: Calamity: Community Remix
+- [x] Calamitous Certificate — addon: Calamity: Community Remix
 - [ ] Otherworldly Log
 
 ## Equipment (2)
@@ -1574,7 +1574,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 ## Challenge (2)
 
 - [ ] Future bosses — pas de sprite
-- [ ] The Calamity
+- [x] The Calamity
 
 ## Coverings (1)
 

@@ -1160,6 +1160,20 @@ Lot du 03/12 (48) : Awakening, Ogscule
       (Weak). Bloody : flotte lentement, se téléporte toutes les 3 à 5 s, lasers lents. Pendant l'Ogswarm : Nightmare
       dans un monde Corruption, Bloody dans un monde Crimson
 
+## 81. Lot du 03/12 (51) : The Calamity, Calamitous Certificates
+
+Lot du 03/12 (51) : Awakening, Calamitous Certificate EX
+
+`/wikispawn The Calamity` (ou clic droit sur l'Awakening avant la Moon Lord, ou après l'Unstable Calamity)
+
+- [ ] Grande silhouette noire à l'œil rouge, immobile, intouchable, sans dégâts de contact ; répliques (0, 25, 45, 60 s).
+      Phase 1 : 2 Dark Veins autour de vous tirent 5 lasers rouges en éventail. 45 s : traits rouges d'alerte puis lasers
+      noirs rapides, lasers rouges de l'œil, Darkscules qui flottent puis explosent (en 8 si vous approchez à 5 blocs) ;
+      tout laser tue, même en mode dieu. 1:30 : « You have passed the test. Well done. », Calamitous Certificate
+      (infobulle à votre nom ; clic droit : « Calamitous Certificate.png » dans Documents, puis « You were already mailed
+      a certificate »). Taming : tenir l'Ogscule près d'elle 30 s (« Is that... me? »). Le Certificate EX (butin de
+      l'Unstable Calamity) la rappelle, sans être consommé
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (03/12) **Town Slimes** : la page dit « three / {{fantag}} six » sans dire lesquels sont d'un addon. Les six sont
@@ -1176,8 +1190,9 @@ Lot du 03/12 (48) : Awakening, Ogscule
       Rien n'est bloqué pour l'instant. (2) Calamity++ : garder la mort instantanée, ou de gros dégâts (ex. 1000 qui
       respectent les frames d'invincibilité) ? (3) Taming proposé : tenir un Ogscule près d'elle 30 s. (4) FreakyBob
       (« dial FreakyBob », 50 Depressed Cephalopods) : le Depressed Cephalopod est une référence à une creepypasta de Bob
-      l'éponge (Trivia), donc exclu comme les autres références ; je propose de laisser FreakyBob de côté aussi (seconde
-      rencontre impossible). The Calamity (appelée par l'Awakening avant et après) n'existe pas encore.
+      l'éponge (Trivia), donc exclu comme les autres références ; je propose de laisser FreakyBob de côté aussi (le
+      Calamitous Certificate EX, son butin, la rappelle). (5) **The Calamity** : même question (1) (« All other challenges
+      are able to be summoned » : bloquer tous les boss tant qu'elle n'est pas vaincue ?), Taming proposé (Ogscule 30 s).
 
 - [ ] (03/12) **Ceasing Void** : Taming proposé (le faire percuter 20 murs à pleine course ; 10 en Calamity++).
 

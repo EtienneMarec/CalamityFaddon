@@ -6655,6 +6655,22 @@ Items: {
 		DisplayName: Dogscule
 		Tooltip: ""
 	}
+
+	CalamitousCertificate: {
+		DisplayName: Calamitous Certificate
+		Tooltip:
+			'''
+			Certificate awarded to {0} for completing the Trial of the Calamity
+			Right-click in the inventory to receive a full copy in your Documents folder
+			'''
+		Already: You were already mailed a certificate
+		Mailed: A full copy of your certificate was mailed to your Documents folder
+	}
+
+	CalamitousCertificateEX: {
+		DisplayName: Calamitous Certificate EX
+		Tooltip: A certificate with the power of many wars. Use to summon The Unstable Calamity.
+	}
 }
 
 Projectiles: {
@@ -7664,6 +7680,13 @@ Projectiles: {
 	}
 	BloodyLaser: {
 		DisplayName: Laser
+	}
+
+	DarkVein: {
+		DisplayName: Dark Vein
+	}
+	CalamityLaserWarning: {
+		DisplayName: Calamity Laser
 	}
 }
 
@@ -9279,6 +9302,21 @@ NPCs: {
 	}
 	BloodyBurrower: {
 		DisplayName: Bloody Burrower
+	}
+
+	TheCalamity: {
+		DisplayName: The Calamity
+		Bestiary: The embodiment of every war in history, born from the hatred of all those slain in them.
+		Death: "{0} failed the test of The Calamity."
+		Quotes: {
+			Summon: I will test your abilities, adventurer! Good luck.
+			Q25: Your dodging skills are proficient, but how will you fare against the ones after me?
+			Q45: Things are about to get Calamitous!
+			Q60: Your foes will often attack in predictable patterns; see past them and strike.
+			Defeat: You have passed the test. Well done.
+			Ogscule: Is that... me?
+			Leave: The Calamity leaves, having defeated yet another unworthy one.
+		}
 	}
 }
 

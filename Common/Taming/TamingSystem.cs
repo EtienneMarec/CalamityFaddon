@@ -133,6 +133,9 @@ namespace CalamityFandom.Common.Taming
             // « Give the Inventors a Diamond Ring » (Content/NPCs/Inventors : InventorsDiamondRing)
             Add(Content.NPCs.Inventors.InventorsDiamondRing.Key, 1, 0, ModContent.NPCType<Content.NPCs.Inventors.JohnWulfrum>(),
                 ModContent.NPCType<Content.NPCs.Inventors.JaneWulfrum>());
+            // [choix, à valider] The Calamity (absente de la page Taming) : « Is that... me? » devant un Ogscule : en tenir un à
+            // moins de 50 blocs, 30 s cumulées (Content/NPCs/UnstableCalamity/TheCalamity.cs)
+            Add(Content.NPCs.UnstableCalamity.TheCalamity.TamingKey, 30, 0, ModContent.NPCType<Content.NPCs.UnstableCalamity.TheCalamity>());
             Add("King Slime", 300 * 60, 0, NPCID.KingSlime);
             // [choix] Acidsighter (absent de la page Taming) : le garder dans l'Océan propre (pas la Sulphurous Sea), 20 s cumulées
             Add(Content.NPCs.Acidsighter.Acidsighter.TamingKey, 20 * 60, 0, ModContent.NPCType<Content.NPCs.Acidsighter.Acidsighter>());

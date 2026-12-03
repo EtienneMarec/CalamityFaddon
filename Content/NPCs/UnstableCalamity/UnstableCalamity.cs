@@ -88,11 +88,13 @@ namespace CalamityFandom.Content.NPCs.UnstableCalamity
 
         private static bool Server => Main.netMode != NetmodeID.MultiplayerClient;
 
-        /// <summary>Réplique de la page (rouge), envoyée par le serveur ou affichée en solo.</summary>
-        public static void Say(string key)
+        public static void Say(string key) => Say(nameof(UnstableCalamity), key);
+
+        /// <summary>Réplique de la page (rouge) d'un des deux Calamity, envoyée par le serveur ou affichée en solo.</summary>
+        public static void Say(string npc, string key)
         {
             Color color = new Color(255, 40, 40);
-            key = "Mods.CalamityFandom.NPCs.UnstableCalamity.Quotes." + key;
+            key = $"Mods.CalamityFandom.NPCs.{npc}.Quotes.{key}";
             if (Main.netMode == NetmodeID.SinglePlayer)
                 Main.NewText(Language.GetTextValue(key), color);
             else if (Main.netMode == NetmodeID.Server)
@@ -108,7 +110,8 @@ namespace CalamityFandom.Content.NPCs.UnstableCalamity
             p.immuneTime = 0;
             p.creativeGodMode = false;
             p.statLife = 0;
-            p.KillMe(PlayerDeathReason.ByCustomReason(Language.GetText("Mods.CalamityFandom.NPCs.UnstableCalamity.Death").ToNetworkText(p.name)), 9999999, 0);
+            string by = NPC.AnyNPCs(ModContent.NPCType<UnstableCalamity>()) ? nameof(UnstableCalamity) : nameof(TheCalamity);
+            p.KillMe(PlayerDeathReason.ByCustomReason(Language.GetText($"Mods.CalamityFandom.NPCs.{by}.Death").ToNetworkText(p.name)), 9999999, 0);
         }
 
         private bool AnyoneAlive()
@@ -380,6 +383,9 @@ namespace CalamityFandom.Content.NPCs.UnstableCalamity
     /// <summary>Singularity : apparaît, vise le joueur le plus proche et tire un demi-cercle de 9 lasers (ai0 : leur type).</summary>
     public class UnstableSingularity : ModProjectile
     {
+        protected virtual int Count => 9;
+        protected virtual float Arc => MathHelper.Pi;
+
         public override void SetDefaults()
         {
             Projectile.width = 54;
@@ -401,9 +407,9 @@ namespace CalamityFandom.Content.NPCs.UnstableCalamity
             {
                 Player p = Main.player[Player.FindClosest(Projectile.position, Projectile.width, Projectile.height)];
                 float aim = (p.Center - Projectile.Center).ToRotation();
-                for (int i = 0; i < 9; i++)
+                for (int i = 0; i < Count; i++)
                 {
-                    float a = aim - MathHelper.PiOver2 + MathHelper.Pi * i / 8f;
+                    float a = aim - Arc / 2f + Arc * i / (Count - 1);
                     Projectile.NewProjectile(Projectile.GetSource_FromAI(), Projectile.Center, a.ToRotationVector2() * 8f, ModContent.ProjectileType<UnstableLaser>(),
                         0, 0f, Main.myPlayer, Projectile.ai[0]);
                 }
@@ -416,7 +422,10 @@ namespace CalamityFandom.Content.NPCs.UnstableCalamity
         public override Color? GetAlpha(Color lightColor) => Color.White * Projectile.Opacity;
     }
 
-    /// <summary>Darkscule de la phase 2 : suit le joueur 5 s puis explose en 4 Death Lasers.</summary>
+    /// <summary>
+    /// Darkscule de la phase 2 : suit le joueur 5 s puis explose en 4 Death Lasers. ai0 = 1 (The Calamity) : flotte sur
+    /// place 3 s puis explose en 4 Calamity Lasers, ou tout de suite en 8 si un joueur arrive à 5 blocs.
+    /// </summary>
     public class UnstableDarkscule : ModProjectile
     {
         public override void SetDefaults()
@@ -433,8 +442,19 @@ namespace CalamityFandom.Content.NPCs.UnstableCalamity
         public override void AI()
         {
             Player p = Main.player[Player.FindClosest(Projectile.position, Projectile.width, Projectile.height)];
-            Vector2 want = Projectile.DirectionTo(p.Center) * 6.5f;
-            Projectile.velocity = Vector2.Lerp(Projectile.velocity, want, 0.04f);
+            if (Projectile.ai[0] == 1f)
+            {
+                if (Projectile.timeLeft > 180)
+                    Projectile.timeLeft = 180;
+                Projectile.velocity *= 0.97f;
+                if (Main.netMode != NetmodeID.MultiplayerClient && Projectile.Distance(p.Center) < 5 * 16f)
+                {
+                    Projectile.ai[1] = 1f;
+                    Projectile.Kill();
+                }
+            }
+            else
+                Projectile.velocity = Vector2.Lerp(Projectile.velocity, Projectile.DirectionTo(p.Center) * 6.5f, 0.04f);
             Projectile.rotation = Projectile.velocity.X * 0.05f;
             Lighting.AddLight(Projectile.Center, 0.4f, 0f, 0f);
             if (Main.rand.NextBool(4))
@@ -448,10 +468,12 @@ namespace CalamityFandom.Content.NPCs.UnstableCalamity
                 Dust.NewDustDirect(Projectile.position, Projectile.width, Projectile.height, DustID.RedTorch, 0f, 0f, 0, default, 1.6f).noGravity = true;
             if (Main.netMode == NetmodeID.MultiplayerClient)
                 return;
-            float offset = Main.rand.NextFloat(MathHelper.PiOver2);
-            for (int i = 0; i < 4; i++)
-                Projectile.NewProjectile(Projectile.GetSource_Death(), Projectile.Center, (MathHelper.PiOver2 * i + offset).ToRotationVector2() * 7f,
-                    ModContent.ProjectileType<UnstableLaser>(), 0, 0f, Main.myPlayer, UnstableLaser.Death);
+            int count = Projectile.ai[1] == 1f ? 8 : 4;
+            int kind = Projectile.ai[0] == 1f ? UnstableLaser.Calamity : UnstableLaser.Death;
+            float offset = Main.rand.NextFloat(MathHelper.TwoPi / count);
+            for (int i = 0; i < count; i++)
+                Projectile.NewProjectile(Projectile.GetSource_Death(), Projectile.Center, (MathHelper.TwoPi * i / count + offset).ToRotationVector2() * 7f,
+                    ModContent.ProjectileType<UnstableLaser>(), 0, 0f, Main.myPlayer, kind);
         }
 
         public override Color? GetAlpha(Color lightColor) => Color.White;
@@ -537,19 +559,20 @@ namespace CalamityFandom.Content.NPCs.UnstableCalamity
 
     /// <summary>
     /// « right-clicking the Awakening lore item after defeating the Moon Lord » : l'objet n'est pas consommé (« non-renewable »).
-    /// TODO : avant la Moon Lord et après l'Unstable Calamity, il appelle The Calamity (pas encore implémentée) ; seconde
-    /// rencontre par FreakyBob (50 Depressed Cephalopods vaincus), en attente.
+    /// Avant la Moon Lord, et après l'Unstable Calamity (« The lore item will revert to spawning The Calamity »), il appelle
+    /// The Calamity (page The Calamity : « can be spawned in any biome by right clicking the Awakening »). Seconde rencontre de
+    /// l'Unstable Calamity : son Calamitous Certificate EX (FreakyBob : Depressed Cephalopod exclu, référence).
     /// </summary>
     public class AwakeningSummon : GlobalItem
     {
         public override bool AppliesToEntity(Item entity, bool lateInstantiation) => entity.type == ModContent.ItemType<LoreAwakening>();
 
         public override bool CanRightClick(Item item)
-            => NPC.downedMoonlord && !UnstableCalamitySystem.Downed && !NPC.AnyNPCs(ModContent.NPCType<UnstableCalamity>());
+            => !NPC.AnyNPCs(ModContent.NPCType<UnstableCalamity>()) && !NPC.AnyNPCs(ModContent.NPCType<TheCalamity>());
 
         public override void RightClick(Item item, Player player)
         {
-            int type = ModContent.NPCType<UnstableCalamity>();
+            int type = NPC.downedMoonlord && !UnstableCalamitySystem.Downed ? ModContent.NPCType<UnstableCalamity>() : ModContent.NPCType<TheCalamity>();
             SoundEngine.PlaySound(SoundID.Roar, player.Center);
             if (Main.netMode != NetmodeID.MultiplayerClient)
                 NPC.SpawnOnPlayer(player.whoAmI, type);
