@@ -1208,6 +1208,13 @@ Lot du 03/12 (54) : Oddest Mushroom, Glowing Mushroom 50
       d'une plateforme (seule cette plateforme protège). Plateformes retirées à la fin. Butin : 4999-9999 Mushrooms,
       5-15 Supreme Healing Potions. Taming : poser des Glowing Mushrooms au sol près de lui, il les absorbe (50)
 
+## 85. Lot du 03/12 (55) : Steam Geyser
+
+Aucun objet : aller sur une plage du Sulphurous Sea, près d'un Steam Geyser (petit évent brun).
+
+- [ ] Le geyser ne fume plus tout seul ; dès que vous êtes juste au-dessus (jusqu'à 20 blocs), il crache de la vapeur qui
+      vous propulse vers le haut, fait 30 dégâts (48 en Expert) et inflige Poisoned 2 s. Rien pendant un combat de boss
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (03/12) **Town Slimes** : la page dit « three / {{fantag}} six » sans dire lesquels sont d'un addon. Les six sont
@@ -1234,6 +1241,9 @@ Lot du 03/12 (54) : Oddest Mushroom, Glowing Mushroom 50
 - [ ] (03/12) **Profusion** : Taming proposé (poser 50 Glowing Mushrooms au sol à moins de 10 blocs, il les absorbe ;
       30 en Calamity++). Ses objets sans page (Supreme Glowing Mushroom, Mask, Trophy, Lore) : A/B dans
       `docs/OBJETS_CITES.md`.
+
+- [ ] (03/12) **Steam Geyser** : la page décrit un jet seulement quand un joueur est au-dessus, qui propulse vers le haut
+      (Calamity : jet régulier, sans propulsion). Fait dans les deux modes ; ou Calamity++ comme Calamity ?
 
 - [ ] (03/12) **Ceasing Void** : Taming proposé (le faire percuter 20 murs à pleine course ; 10 en Calamity++).
 

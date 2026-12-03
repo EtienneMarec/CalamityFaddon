@@ -848,7 +848,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Skylac Stone — addon: Calamity: Tales of the Aquatic
 - [x] Smooth Skylac Stone — addon: Calamity: Tales of the Aquatic
 - [x] Sporezol
-- [ ] Steam Geyser
+- [x] Steam Geyser
 - [x] Stiriatic Ore — addon: Calamity: Tales of the Aquatic
 - [x] Stratostone — addon: Calamity: Tales of the Aquatic
 - [x] Stratus Star Brick — addon: Calamity: Tales of the Aquatic

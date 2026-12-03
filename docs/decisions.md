@@ -4147,6 +4147,16 @@ accessoires (Draedon's Heart compris).
 - Oddest Mushroom : recette du wiki (Ancient Manipulator) ; utilisable seulement dans un biome de champignons lumineux,
   **[choix]** à toute heure et non consommé (comme les autres appels de boss Godseeker du mod).
 
+### Steam Geyser (03/12, `Common/Systems/SteamGeyserWiki.cs`)
+
+- Tuile officielle de Calamity (`SteamGeyser1/2/3`) que le rapport comptait comme nouvelle (page de tuile sans objet).
+  La page : jet « when directly below a player », {{dv|30|48}} dégâts, Poisoned 2 s, « launch the player upwards ».
+- **[choix, à valider]** Les deux modes. « Juste au-dessus » : le joueur dans la largeur du geyser plus un bloc de chaque
+  côté, jusqu'à 20 blocs plus haut, en ligne de vue ; une bouffée tous les trois ticks en moyenne (comme Calamity) ;
+  rien pendant un boss (comme Calamity) ; propulsion : vitesse verticale d'au moins 12 vers le haut à chaque coup.
+- **[technique]** Les bouffées périodiques de Calamity (source WorldEvent sans contexte) sont supprimées à leur création ;
+  dégâts convertis comme pour nos boss (`InventorBase.ProjDamage`) ; Poisoned ramené de 3 à 2 s après le coup.
+
 ### Ogswarm et Darkscule (03/12, `Content/NPCs/Ogswarm/Ogswarm.cs`)
 
 Paliers, chances et message de la page ; les deux modes. Ennemis : ceux de la page qui existent (Ogsculian, Nightmare et
