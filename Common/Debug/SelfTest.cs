@@ -1053,6 +1053,11 @@ namespace CalamityFandom.Common.Debug
             Expect(WikiNames.FindNPCs("Twisted Tyrant, Bizhaarim").Contains(ModContent.NPCType<Content.NPCs.Bizhaarim.Bizhaarim>()), "Bizhaarim trouvé par sa page");
             Expect(Common.Taming.TamingSystem.Get(Content.NPCs.Bizhaarim.Bizhaarim.TamingKey) != null, "Taming de Bizhaarim");
             Expect(NPCID.Sets.SpecificDebuffImmunity[ModContent.NPCType<Content.NPCs.Bizhaarim.Bizhaarim>()][ModContent.BuffType<CalamityMod.Buffs.StatDebuffs.PearlAura>()] == true, "Bizhaarim immunisé à Pearl Aura");
+            // Tyrant's Fury et Elysian Guard (03/12) : portages, épées et boucliers trouvés par leurs noms du wiki
+            foreach (string sword in new[] { "Tyrant Yharim's Ultisword", "True Tyrant's Ultisword" })
+                Expect(WikiRecipes.ResolveItem(sword) is int st && st > 0 && new Item(st).TryGetGlobalItem<Content.Legacy.Buffs.StatBuffs.TyrantsFuryItem>(out _), $"Tyrant's Fury : {sword}");
+            foreach (string shieldName in new[] { "Elysian Aegis", "Asgardian Aegis" })
+                Expect(WikiRecipes.ResolveItem(shieldName) is int ae && ae > 0 && new Item(ae).TryGetGlobalItem<Content.Legacy.Buffs.StatBuffs.ElysianGuardItem>(out _), $"Elysian Guard : {shieldName}");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");

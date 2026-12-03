@@ -1251,6 +1251,15 @@ Lot du 03/12 (57) : Auric Tesla Royal Helm, Auric Tesla Body Armor, Auric Tesla 
       blocs : il apparaît à côté et frappe 5 fois sans esquive possible. À 0 PV : « GAH!! », à genoux, 4 répliques, bond
       vers le ciel (aucun butin, comme l'infobox). Taming : poser 10 Shark Fins au sol près de lui sans le frapper
 
+## 88. Lot du 03/12 (58) : Tyrant's Fury, Elysian Guard
+
+Lot du 03/12 (58) : Tyrant Yharim's Ultisword, True Tyrant's Ultisword, Elysian Aegis, Asgardian Aegis
+
+- [ ] Frapper avec l'une des Ultiswords : une fois sur deux, buff Tyrant's Fury (3 s / 5 s pour la True), +30 % de
+      dégâts de mêlée et +10 % de critique de mêlée (voir les stats). Avec un des deux Aegis : touche N (« Elysian Gar »
+      dans les contrôles) : buff Elysian Gar, poussière dorée, en ~1 s : dégâts +15 %, critique +10 %, défense +40,
+      plus lent (-15 %, accélération -50 %), ennemis attirés ; N de nouveau : retour progressif ; coupé en monture
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (03/12) **Town Slimes** : la page dit « three / {{fantag}} six » sans dire lesquels sont d'un addon. Les six sont
@@ -1289,6 +1298,9 @@ Lot du 03/12 (57) : Auric Tesla Royal Helm, Auric Tesla Body Armor, Auric Tesla 
 - [ ] (03/12) **Bizhaarim** : Taming proposé (« Fed me to the sharks » : poser 10 Shark Fins au sol près de lui ; 5 en
       Calamity++). Pas de butin (l'infobox n'en donne pas ; le Bizhaarim Trophy n'a ni page ni image) : en ajouter en
       Calamity++ ?
+
+- [ ] (03/12) **Amazon / Amazon Prime** : écartés (marques réelles, contenu grossier), comme les références à d'autres
+      œuvres ; d'accord ? Astrageldon Slime sauté (page {{Historical}}).
 
 - [ ] (03/12) **Ceasing Void** : Taming proposé (le faire percuter 20 murs à pleine course ; 10 en Calamity++).
 

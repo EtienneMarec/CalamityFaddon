@@ -186,6 +186,9 @@ aussi pour eux ?
 
 Écartés (référence à une autre œuvre) : Defender's Crest et Isma's Grove (Dung Defender = Hollow Knight).
 
+Écartés (03/12, à confirmer) : Amazon et Amazon Prime (pastiche de marques réelles : Alexa, Kindle Fire, Walmart, produits
+de ménage ; contenu grossier) ; Astrageldon Slime (boss retiré, page marquée {{Historical}}).
+
 ## 10. Boss dont l'invocation et le butin n'ont pas de page
 
 Le boss a sa page, mais l'objet qui l'invoque et/ou son biome n'en ont pas : avec la règle « objets sans page =

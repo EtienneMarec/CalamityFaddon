@@ -8643,6 +8643,16 @@ Buffs: {
 		DisplayName: Divine Hunters
 		Description: The divine hunters will protect you
 	}
+
+	TyrantsFury: {
+		DisplayName: Tyrant's Fury
+		Description: 30% increased melee damage and 10% increased melee crit chance
+	}
+
+	ElysianGuard: {
+		DisplayName: Elysian Gar
+		Description: Movement speed reduced, other stats buffed
+	}
 }
 
 Modes: {
@@ -10384,4 +10394,5 @@ Keybinds: {
 	ArcanoidOrb.DisplayName: Arcanoid Orb
 	BloodElementConsume.DisplayName: Consume
 	PiezoelectricityMode.DisplayName: Piezoelectricity Mode
+	ElysianGuard.DisplayName: Elysian Gar
 }

@@ -1521,11 +1521,11 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 ## Buff (6)
 
 - [ ] Absolute Rage
-- [ ] Elysian Gar
+- [x] Elysian Gar
 - [ ] Fungal Clump (buff)
 - [ ] Provi's Blessing — addon: Profaned Birb
 - [ ] Shell Speed Boost
-- [ ] Tyrant's Fury
+- [x] Tyrant's Fury
 
 ## Soul (6)
 

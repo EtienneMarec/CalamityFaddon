@@ -4208,6 +4208,16 @@ accessoires (Draedon's Heart compris).
 - **[choix, à valider]** Taming (absent de la page Taming) : 10 Shark Fins posées au sol à moins de 10 blocs (5 en
   Calamity++).
 
+### Tyrant's Fury et Elysian Guard (03/12, `Content/Legacy/Buffs/StatBuffs/`)
+
+- Buffs retirés de Calamity depuis 2.0.1.005, portés (tous les modes, comme les autres portages). Tyrant's Fury : sur
+  les épées renommées par Calamity (Blighted Cleaver = Tyrant Yharim's Ultisword, Defiled Greatsword = True Tyrant's
+  Ultisword) ; 50 % de chances par coup (page) au lieu de chaque coup (vieux code) ; coups de l'épée seulement (pas de
+  ses projectiles, comme le vieux code).
+- Elysian Guard : nom affiché « Elysian Gar » (titre de la page, et nom de la touche dans l'infobulle de l'Aegis) ;
+  montée et descente progressives du vieux code (~1 s) ; accélération -50 % ajoutée d'après la page.
+  **[technique]** Touche N par défaut, celle de Calamity en 2022.
+
 ### Ogswarm et Darkscule (03/12, `Content/NPCs/Ogswarm/Ogswarm.cs`)
 
 Paliers, chances et message de la page ; les deux modes. Ennemis : ceux de la page qui existent (Ogsculian, Nightmare et
