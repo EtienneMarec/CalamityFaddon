@@ -6428,6 +6428,30 @@ Items: {
 			+40 defense while submerged in liquid
 			'''
 	}
+
+	LilMine: {
+		DisplayName: Li'l Mine
+		Tooltip:
+			'''
+			Throws a tiny mine that arms itself after a few seconds have passed
+			Stealth strikes trifurcates them and primes them for a more powerful, unstable explosion
+			'Smaller doesn't mean less dangerous sometimes'
+			'''
+	}
+
+	BundleoBones: {
+		DisplayName: Bundle o' Bones
+		Tooltip:
+			'''
+			Fires a cluster of bones that bounces and explodes into lingering fragments
+			Stealth strikes cause the cluster to shoot a bone at the nearest enemy on every bounce
+			'''
+	}
+
+	PinesPenetrator: {
+		DisplayName: Pine's Penetrator
+		Tooltip: ""
+	}
 }
 
 Projectiles: {
@@ -7387,6 +7411,22 @@ Projectiles: {
 
 	AegisScythe: {
 		DisplayName: Scythe
+	}
+
+	LilMineProj: {
+		DisplayName: Li'l Mine
+	}
+
+	LilMineBlast: {
+		DisplayName: Explosion
+	}
+
+	BoneCluster: {
+		DisplayName: Bone Cluster
+	}
+
+	BoneShard: {
+		DisplayName: Bone
 	}
 }
 

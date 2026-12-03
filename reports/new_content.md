@@ -54,7 +54,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Brimlash Buster
 - [x] Brimstone Flameblaster
 - [x] Bucket of Coal — addon: Calamity: Community Remix
-- [ ] Bundle o' Bones — addon: Calamity: Community Remix
+- [x] Bundle o' Bones — addon: Calamity: Community Remix
 - [x] Butcher (weapon)
 - [x] Calamitous Vortex — addon: Calamity: Tales of the Aquatic
 - [x] Calamity Sword
@@ -234,7 +234,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Lazinator
 - [x] Lead Wizard
 - [x] Leeching Dagger
-- [ ] Li'l Mine — addon: Calamity: Community Remix
+- [x] Li'l Mine — addon: Calamity: Community Remix
 - [x] Lightning Hawk
 - [x] Luminous Striker
 - [x] Lunatic Beats — addon: Calamity: Community Remix
@@ -290,7 +290,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Phlegm
 - [x] Phoenix Blade
 - [x] Phototerminator
-- [ ] Pine's Penetrator — addon: Apotheosis and Friends
+- [x] Pine's Penetrator — addon: Apotheosis and Friends
 - [x] Pizza Wheel
 - [x] Plague Caller MK III — addon: Calamity: Community Remix
 - [x] Plague Keeper — addon: Catalyst

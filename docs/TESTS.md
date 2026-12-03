@@ -954,6 +954,16 @@ Lot du 03/12 (25) : Fandom Test Vial
       Eradication (-120 PV/s), Omnislime (4 debuffs), Punishment (PV max qui baissent, lent, sans vol ; PV max qui
       remontent après)
 
+## 56. Lot du 03/12 (26) : armes
+
+Lot du 03/12 (26) : Li'l Mine, Bundle o' Bones, Pine's Penetrator
+
+- [ ] Li'l Mine : la mine tombe, s'arme au bout de 2 s (son, éclair rouge) et explose sous un ennemi (Plague) ; frappe
+      furtive : 3 mines, éclair rose, explosion bien plus forte
+- [ ] Bundle o' Bones : grappe qui rebondit 3 fois puis laisse des os au sol ; frappe furtive : un os vers l'ennemi à
+      chaque rebond ; dans les Shadow Chests (nouveau monde)
+- [ ] Pine's Penetrator : chez The General, tire des ornements comme la Christmas Tree Sword
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (03/12) **Objets cités sans page** : deux fonctionnements (A/B) par objet dans `docs/OBJETS_CITES.md` (matériaux,

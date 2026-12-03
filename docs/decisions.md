@@ -3710,6 +3710,17 @@ Mode, Goopocalypse, Profaned Desert...) ne sont pas encore faites (utilisables a
   Acidplate/Noctiplate, Field Generator : pages historiques sans source ni recette, laissés de côté. Primordial Ore : avec
   le Caelus.
 
+### Armes du 03/12 (`Content/Items/Weapons/Lot1203/WeaponsLot1203.cs`)
+
+Li'l Mine (The Plaguebringer Goliath, butin de la page), Bundle o' Bones (Shadow Chests), Pine's Penetrator (vendu par The
+General). Valeurs des infobox ; les deux modes.
+
+- [choix] Li'l Mine : mine posée 30 s au plus, 10 par joueur (la plus vieille saute) ; explosion de 4 blocs, Plague 3 s.
+- [choix] Bundle o' Bones : 4 os restent 3 s après la grappe ; 1 Shadow Chest sur 3 en contient 15 à 30 (mondes neufs).
+- [technique] Pine's Penetrator : copie de la Christmas Tree Sword (la page dit « identique »), stats de l'infobox.
+- **Monstro** (boss) : laissé de côté — personnage de The Binding of Isaac, pas recréé.
+- **The Sludge** : plus tard (biome The Swamp, objet d'invocation et butin sans page).
+
 ### Blocs fabriqués (20/11, `tools/gen_items.py`)
 
 - **[technique]** Les blocs qu'une recette du wiki fabrique et dont le wiki montre le bloc posé sont générés comme les
