@@ -1185,6 +1185,13 @@ Lot du 03/12 (52) : Catarachedrae, Sunflower, Fallen Star 5, Iron Broadsword, Ge
       changent pas. Deadflower : +5 % de dégâts, Happy!, une goutte de sang par coup qui revient sur l'ennemi ; pas de
       La Ruga avec. Deadflower dans le Shimmer normal → Flower of Happiness
 
+## 83. Lot du 03/12 (53) : Coco's Feather, Ha-pu Fruit
+
+Lot du 03/12 (53) : Electrolyte Gel Pack, Infernal Blood
+
+- [ ] En Revengeance, chacun dans le Shimmer : Electrolyte Gel Pack → Coco's Feather (Adrenaline 5,5 s au lieu de 5),
+      Infernal Blood → Ha-pu Fruit (Rage +40 % au lieu de +35 %, voir le Stat Meter) ; une seule fois chacun
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (03/12) **Town Slimes** : la page dit « three / {{fantag}} six » sans dire lesquels sont d'un addon. Les six sont

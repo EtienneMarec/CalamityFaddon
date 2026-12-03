@@ -4121,6 +4121,12 @@ raretés de Calamity Turquoise à Hot Pink pour 12 à 16 ; rien pour -1 et moins
 - **[choix]** Deadflower : une goutte par coup (pas par ses propres gouttes), 33 % des dégâts, sans classe ; elle s'écarte
   1/4 s puis revient sur l'ennemi touché ; La Ruga retirée des apparitions tant qu'un joueur la porte.
 
+### Coco's Feather et Ha-pu Fruit (03/12, `Content/Items/PermanentBoosters/ShimmerBoosters.cs`)
+
+Améliorations permanentes des pages : +0,5 s d'Adrenaline Mode, +5 % de dégâts de Rage Mode ; Shimmer des trois objets de
+chaque page (WikiRecipes) ; les deux modes. **[choix]** Une seule fois par joueur ; s'ajoutent après les effets des
+accessoires (Draedon's Heart compris).
+
 ### Ogswarm et Darkscule (03/12, `Content/NPCs/Ogswarm/Ogswarm.cs`)
 
 Paliers, chances et message de la page ; les deux modes. Ennemis : ceux de la page qui existent (Ogsculian, Nightmare et

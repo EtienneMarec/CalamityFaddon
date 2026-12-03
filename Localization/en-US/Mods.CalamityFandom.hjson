@@ -6690,6 +6690,24 @@ Items: {
 			'Fulfilling your sadistic desires makes you as crazy as you're happy'
 			'''
 	}
+
+	CocosFeather: {
+		DisplayName: Coco's Feather
+		Tooltip:
+			'''
+			Permanently increases the duration of Adrenaline Mode by 0.5 seconds
+			Revengeance drop
+			'''
+	}
+
+	HapuFruit: {
+		DisplayName: Ha-pu Fruit
+		Tooltip:
+			'''
+			Permanently increases Rage Mode damage by 5%
+			Revengeance drop
+			'''
+	}
 }
 
 Projectiles: {

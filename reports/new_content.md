@@ -1015,7 +1015,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Chez
 - [x] Clam Chowder
 - [x] Cobalt Skin Potion — addon: Calamity: Tales of the Aquatic
-- [ ] Coco's Feather — addon: Deimos, the Starborn Princess
+- [x] Coco's Feather — addon: Deimos, the Starborn Princess
 - [x] Cookie Bunny — addon: Calamity: Community Remix
 - [x] Crimtato — addon: Calamity: Community Remix
 - [x] Crumbling Potion
