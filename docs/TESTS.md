@@ -17,8 +17,6 @@ gauche : l'appliquer à soi et à l'ennemi le plus proche).
 
 ## 1. Corrections à revérifier
 
-- [ ] (03/12) **Stamina en Calamity++** : le ÷1,5 ne s'applique plus aux pertes déjà réduites : voler retire 20, le
-      Stylist et la Zoologist 3/s, les poussières 1 toutes les 5 s ; les autres pertes restent ÷1,5
 - [ ] Plus tard : **Draedon's Remote de jour** → la page appelle la Mechanical Horde, événement pas encore créé (de jour,
       il ne fait rien pour l'instant)
 

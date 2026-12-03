@@ -28,8 +28,9 @@ détail » de `docs/TESTS.md`).
 - [x] (validé 03/12) **Panic Attack** : au moins 9 s, puis tant que la jauge est à 0 (elle ne repart plus pleine) ;
       s'arrête quand on regagne de la Stamina (parler à un PNJ en Calamity++, The General, mourir) ; l'écran est
       maintenant aussi **fortement déformé** (il faut l'éclairage « Color » ou « White »)
-- [x] (validé 03/12) **Stamina en Calamity++** : pertes plus lentes (÷1,5) ; voler retire 20 (pas 90, puis ÷1,5 comme toutes les pertes : 13,3) ; le Stylist et
-      la Zoologist font baisser de 3/s (au lieu de tout vider) ; sans ennemi proche ni boss, la jauge remonte (2/s, 5/s
+- [x] (validé 03/12) **Stamina en Calamity++** : pertes plus lentes (÷1,5) ; voler retire 20 (pas 90) ; le Stylist et
+      la Zoologist font baisser de 3/s (au lieu de tout vider) ; le ÷1,5 ne s'applique pas à ces pertes déjà réduites (ni
+      aux poussières : 1 toutes les 5 s) ; sans ennemi proche ni boss, la jauge remonte (2/s, 5/s
       assis, couché ou près d'un feu de camp). En Full Fandom : rien de tout ça
 - [x] (validé 03/12) **Stamina Draught** (Calamity++ seulement : Bottled Water + Feather + Blinkroot sur une
       bouteille ; image provisoire de la Featherfall Potion) : rend la moitié de la jauge, puis Stamina Sickness 1 min
