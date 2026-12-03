@@ -4218,6 +4218,16 @@ accessoires (Draedon's Heart compris).
   montée et descente progressives du vieux code (~1 s) ; accélération -50 % ajoutée d'après la page.
   **[technique]** Touche N par défaut, celle de Calamity en 2022.
 
+### Gem Devourer, Gem Sword, Ash's Cloak (03/12, `Content/NPCs/Lot1203/GemDevourer.cs`, `Content/Items/...`)
+
+- Gem Devourer (page sans infobox) : **[choix]** biome du Shimmer de Terraria ; un seul à la fois ; poids d'apparition
+  0,15 (≈ 13 % des apparitions) ; « Legendary » = Master ; dégâts fixes ; corps rigide (image d'un seul tenant) ;
+  défense 10, 2 or ; Gem Sword à 100 % (« drops the Gem Sword »).
+- Gem Sword (page sans infobox) : **[choix]** rareté verte, 1 or ; une gemme par coup, 70 % des dégâts, vers l'ennemi le
+  plus proche à moins de 50 blocs (sinon le curseur).
+- Ash's Cloak : **[choix]** rendu porté de l'Empyrean Cloak (docs/SPRITES.md) ; objet d'apparence qui garde ses
+  8 de défense en emplacement d'armure.
+
 ### Ogswarm et Darkscule (03/12, `Content/NPCs/Ogswarm/Ogswarm.cs`)
 
 Paliers, chances et message de la page ; les deux modes. Ennemis : ceux de la page qui existent (Ogsculian, Nightmare et

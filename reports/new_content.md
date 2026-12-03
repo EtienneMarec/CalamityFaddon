@@ -1539,7 +1539,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 ## Vanity (5)
 
 - [x] Archangel set
-- [ ] Ash's Cloak
+- [x] Ash's Cloak
 - [x] Blank Stare
 - [x] Catarachedrae Vanity Outfit — addon: Calamity: Tales of the Aquatic
 - [x] Sloome Totem

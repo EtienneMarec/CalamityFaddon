@@ -1260,6 +1260,17 @@ Lot du 03/12 (58) : Tyrant Yharim's Ultisword, True Tyrant's Ultisword, Elysian 
       dans les contrôles) : buff Elysian Gar, poussière dorée, en ~1 s : dégâts +15 %, critique +10 %, défense +40,
       plus lent (-15 %, accélération -50 %), ennemis attirés ; N de nouveau : retour progressif ; coupé en monture
 
+## 89. Lot du 03/12 (59) : Gem Devourer, Gem Sword, Ash's Cloak
+
+Lot du 03/12 (59) : Gem Sword, Ash's Cloak
+
+`/wikispawn Gem Devourer` (naturellement : près du Shimmer, un à la fois)
+
+- [ ] Gem Devourer : long ver de cristal rigide qui tourne autour de vous, fonce puis revient (15 dégâts) ou tire
+      3 salves de 3 gemmes (25) ; 550 PV (880 Expert, 1220 Master) ; lâche la Gem Sword. Gem Sword : 45 dégâts, chaque
+      coup lance une gemme vers l'ennemi le plus proche. Ash's Cloak : haut du corps (rendu de l'Empyrean Cloak), 8 défense
+      en emplacement d'armure, vendu 4 or ; 5 % sur les Bone Serpents
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (03/12) **Town Slimes** : la page dit « three / {{fantag}} six » sans dire lesquels sont d'un addon. Les six sont

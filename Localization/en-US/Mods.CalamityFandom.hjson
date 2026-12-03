@@ -6731,6 +6731,16 @@ Items: {
 		DisplayName: Accursed Artifact
 		Tooltip: It whispers of shifting sands
 	}
+
+	GemSword: {
+		DisplayName: Gem Sword
+		Tooltip: Shoots gems at the closest mob
+	}
+
+	AshsCloak: {
+		DisplayName: Ash's Cloak
+		Tooltip: Covered in the ashes of a previous owner...
+	}
 }
 
 Projectiles: {
@@ -7859,6 +7869,14 @@ Projectiles: {
 		DisplayName: Shadowflames
 	}
 
+
+	GemDevourerGem: {
+		DisplayName: Gem
+	}
+
+	GemSwordGem: {
+		DisplayName: Gem
+	}
 }
 
 Stamina.Gauge: Stamina: {0}/{1}
@@ -9607,6 +9625,11 @@ NPCs: {
 				... and you will feel my Raw, Unfiltered Calamity...
 				'''
 		}
+	}
+
+	GemDevourer: {
+		DisplayName: Gem Devourer
+		Bestiary: A crystalline serpent drawn to the Shimmer, gorging itself on the gems it finds there.
 	}
 }
 

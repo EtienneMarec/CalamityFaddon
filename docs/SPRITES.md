@@ -94,6 +94,7 @@ section Taming. Fichiers : `wiki_sprites_custom/<Nom>.png`.
 | Outils de debug (mannequin, fiole, cadran, épée) | sprites vanilla | rien à faire |
 
 | Canopic Jar, Accursed Artifact (03/12, Calamity++) | Clay Pot teinté d'or, Forbidden Fragment teintée de violet | objets ~24×28 : `wiki_sprites_custom/Canopic Jar.png`, `Accursed Artifact.png` |
+| Ash's Cloak (03/12) : rendu porté | Empyrean Cloak de Calamity | planche portée (haut du corps) : `wiki_sprites_custom/Ash's Cloak (equipped).png` (l'image du wiki n'est qu'une vue de face) |
 ### Repris du vieux code de Calamity (portages)
 
 Ces armes retirées de Calamity utilisaient déjà la texture d'autre chose en 2022 ; à refaire seulement si on veut mieux
