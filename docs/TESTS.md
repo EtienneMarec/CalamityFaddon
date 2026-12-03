@@ -1344,6 +1344,20 @@ Lot du 03/12 (66) : Bloodflare Helm, Bloodflare Body Armor, Bloodflare Cuisses, 
       (Tarragon mêlée) 30 s, Tarragon Immunity (Tarragon voleur) 25 s, God Slayer (ruée) **35 s** au lieu de 45 s.
       Infirmière : ne les enlève pas
 
+## 97. Lot du 03/12 (67) : Seashatter armor
+
+Lot du 03/12 (67) : Seashatter Conch Helmet, Seashatter Snail Mask, Seashatter Breastplate, Seashatter Leggings
+
+- [ ] Recettes (Aquatic Hypercomputer Vault) : pièce Mollusk + Shatterite Bar. Rendu porté = Mollusk armor (provisoire).
+      Poitrine : respiration infinie ; jambières : +12 % de vitesse, nage libre. Ensemble (une des deux têtes) : touche du
+      bonus d'ensemble = Sunken Lantern au-dessus de vous (buff « A small piece of the bigger picture... »), lumière forte
+      mais vue réduite à un petit cercle ; onde bleue toutes les 2-3 s (130, jamais critique), ennemis touchés éclairés
+      1 s ; avec la lanterne, les bonus « immergé » s'appliquent hors de l'eau. Retouche : la lanterne disparaît
+- [ ] Conch Helmet : +15 % de vitesse d'attaque, critique × 0,75 ; toutes les 4 s, 3 ondes sonores (80) vers un ennemi
+      proche ; immergé : dégâts × 1,15, +10 % de vitesse, -8 défense, -2 % de critique (onglet des stats)
+- [ ] Snail Mask : +12 % de réduction des dégâts, -50 PV max, les ennemis vous visent plus, -15 % des coups reçus de dos ;
+      immergé : +20 défense, -2 de régénération, -6 % de dégâts, -3 % de critique
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (03/12) **Town Slimes** : la page dit « three / {{fantag}} six » sans dire lesquels sont d'un addon. Les six sont

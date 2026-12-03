@@ -6760,6 +6760,60 @@ Items: {
 			Lets small fish to have revenge on their enemies
 			'''
 	}
+
+	SeashatterConchHelmet: {
+		DisplayName: Seashatter Conch Helmet
+		Tooltip:
+			'''
+			16% increased damage
+			1% increased critical strike chance
+			Converts defense into power while submerged in liquid
+			'''
+		SetBonus:
+			'''
+			Press {0} to summon a sunken lantern, causing you to act as if you were in water
+			The lantern emits shock wave, highlighting every enemy it hits
+			15% increased attack speed
+			Critical strikes are 25% less often
+			You emit powerful sound waves once in a while
+			'''
+	}
+	SeashatterSnailMask: {
+		DisplayName: Seashatter Snail Mask
+		Tooltip:
+			'''
+			6% increased damage
+			3% increased critical strike chance
+			Converts power into defense while submerged in liquid
+			'''
+		SetBonus:
+			'''
+			Press {0} to summon a sunken lantern, causing you to act as if you were in water
+			The lantern emits shock wave, highlighting every enemy it hits
+			12% increased damage reduction
+			-50 max life
+			Projectiles and enemies deal less damage from your back
+			Enemies are more likely to target you
+			'''
+	}
+	SeashatterBreastplate: {
+		DisplayName: Seashatter Breastplate
+		Tooltip:
+			'''
+			8% increased damage and critical strike chance
+			You can breathe infinitely underwater
+			'''
+	}
+	SeashatterLeggings: {
+		DisplayName: Seashatter Leggings
+		Tooltip:
+			'''
+			7% increased damage
+			5% increased critical strike chance
+			12% increased movement speed
+			You can move freely through liquids
+			'''
+	}
 }
 
 Projectiles: {
@@ -7906,6 +7960,13 @@ Projectiles: {
 	SkylacSandCloud.DisplayName: Skylac Sand
 
 	EsserwyrmFire.DisplayName: Evercold Fire
+
+	SunkenLanternWave: {
+		DisplayName: Shock Wave
+	}
+	SeashatterSoundWave: {
+		DisplayName: Sound Wave
+	}
 }
 
 Stamina.Gauge: Stamina: {0}/{1}
@@ -8744,6 +8805,11 @@ Buffs: {
 	TarragonImmunityCooldown: {
 		DisplayName: Tarragon Immunity Cooldown
 		Description: Your immunity is recharging
+	}
+
+	SunkenLanternBuff: {
+		DisplayName: Sunken Lantern
+		Description: A small piece of the bigger picture...
 	}
 }
 

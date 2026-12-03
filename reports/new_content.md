@@ -1373,7 +1373,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [ ] Prototype Armor — addon: Calamity: Tales of the Aquatic
 - [x] Reaver Helmet
 - [x] Reaver Mask
-- [ ] Seashatter Armor — addon: Calamity: Tales of the Aquatic
+- [x] Seashatter Armor — addon: Calamity: Tales of the Aquatic
 - [x] Shroomite Visage
 - [x] Twisted Netherite armor
 - [x] Winter Soldier armor — addon: Apotheosis and Friends

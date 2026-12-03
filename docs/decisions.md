@@ -4378,6 +4378,23 @@ une capacité d'armure.
 - **[choix]** Flesh Totem Cooldown : pas fait. Le Flesh Totem de Calamity 2.2.2 a été refait (âmes perdues quand on est
   touché) et n'a plus la capacité de réduction des dégâts que décrit la page.
 
+### Seashatter armor (03/12, `Content/Items/Armor/Seashatter/SeashatterArmor.cs`)
+
+Page : Seashatter Armor (addon Tales of the Aquatic) : amélioration de la Mollusk armor, deux casques au choix.
+
+- **[choix]** Jambières : « Seashatter Leggings » (nom de la recette, du sprite et du texte) plutôt que « Seashatter
+  Scalecrosses » de l'infobox (simple redirection, comme Scalemask et Scaledress).
+- **[choix]** Rendu porté : celui de la Mollusk armor de Calamity (le wiki n'a que les icônes). Rareté 7, 10 or chacune.
+- **[choix]** « Immergé » : `wet` (tout liquide) ou Sunken Lantern sortie. Les malus/bonus immergés s'ajoutent aux stats
+  de l'ensemble ; la multiplication des dégâts du Conch Helmet (× 1,15) s'applique après les bonus additifs.
+- **[choix]** Sunken Lantern : sbire sans emplacement, basculé par la touche du bonus d'ensemble (disparaît si l'ensemble
+  est retiré). Onde : anneau de 12 cases en 1/2 s, 130 dégâts sans type ni critique, une fois par ennemi. « Shine » :
+  l'ennemi touché émet de la lumière 1 s. Vue réduite : effet `headcovered` du jeu (celui de l'Obstructed).
+- **[choix]** Ondes sonores : toutes les 4 s s'il y a un ennemi à moins de 37 cases, 3 projectiles un peu décalés en
+  vitesse (« in rapid succession »), 80 dégâts sans type ni critique, un ennemi chacun.
+- **[choix]** « De dos » (Snail Mask) : coup dont la direction est celle où regarde le joueur (venu de derrière).
+- **[choix]** « Increases breath loss rate in the Abyss by 10 » : pas fait (Calamity gère seul la respiration de l'Abyss).
+
 ### Ogswarm et Darkscule (03/12, `Content/NPCs/Ogswarm/Ogswarm.cs`)
 
 Paliers, chances et message de la page ; les deux modes. Ennemis : ceux de la page qui existent (Ogsculian, Nightmare et

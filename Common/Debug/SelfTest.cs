@@ -1094,6 +1094,10 @@ namespace CalamityFandom.Common.Debug
             // Débuffs de recharge (03/12) : chacun reflète un temps de recharge qui existe dans Calamity
             foreach (var cd in Content.Buffs.Cooldowns.ArmorCooldownBuff.All)
                 Expect(CalamityMod.Cooldowns.CooldownRegistry.Get(cd.CooldownID) != null, $"Recharge de Calamity : {cd.CooldownID}");
+            // Seashatter armor (03/12) : 4 pièces trouvées par leur nom, recettes du wiki (pièce Mollusk + Shatterite Bar)
+            foreach (string piece in new[] { "Seashatter Conch Helmet", "Seashatter Snail Mask", "Seashatter Breastplate", "Seashatter Leggings" })
+                Expect(WikiRecipes.ResolveItem(piece) > 0, $"Seashatter armor : {piece} trouvé par son nom");
+            Expect(Main.recipe.Any(r => r.createItem.type == ModContent.ItemType<Content.Items.Armor.Seashatter.SeashatterBreastplate>()), "Seashatter Breastplate fabricable");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");

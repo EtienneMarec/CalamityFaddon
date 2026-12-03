@@ -67,6 +67,7 @@ section Taming. Fichiers : `wiki_sprites_custom/<Nom>.png`.
 
 | Contenu | Texture utilisée | Attendu |
 |---|---|---|
+| Seashatter armor : rendu porté (03/12) | Mollusk armor de Calamity | planches portées (Conch Helmet, Snail Mask, Breastplate, Leggings) |
 | Armures du wiki : rendu porté (lot AN) | Twisted Netherite = Fearmonger, Elderstone = Marnite Architect, Frozen = Daedalus, Archangel = Aerospec, Catarachedrae = Bloodflare | planches portées (tête, corps, jambes) de chaque ensemble : `wiki_sprites_custom/<Pièce> (equipped).png` |
 | Armures du wiki : rendu porté (30/11) | Corpulent = Bloodflare, Banana Clown = Prismatic, Grarble = Marnite Architect, Entropic = Demonshade, Animatronic = Lunic Corps, Abyssal = Fathom Swarmer, Hadopelagic = Omega Blue | planches portées (tête, corps, jambes) de chaque ensemble : `wiki_sprites_custom/<Pièce> (equipped).png` |
 | Cyber Armor (03/12) : rendu porté | Wulfrum (icônes du wiki) | planches portées (tête, corps, jambes) : `wiki_sprites_custom/Cyber <Pièce> (equipped).png` |
