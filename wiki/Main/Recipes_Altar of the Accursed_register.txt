@@ -1,0 +1,11 @@
+{{recipes/register/note}}<!--
+
+ ============ Altar of the Accursed ============
+
+-->{{recipes/register
+| station = Altar of the Accursed
+| result = Vehement Prayer | amount = 1
+| Entropic Bar | 5
+| Ashes of Annihilation | 10
+}}<!--
+-->

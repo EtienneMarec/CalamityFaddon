@@ -1033,7 +1033,20 @@ Lot du 03/12 (35) : Exotic Pheromones
 - [ ] Le Dragonfolly s'appelle maintenant « The Magnificent Lightning Avian » (barre de vie, message d'arrivée) ; son
       masque, son trophée et sa relique gardent « Dragonfolly »
 
+## 66. Lot du 03/12 (36) : Devil of Vehemence
+
+Lot du 03/12 (36) : Vehement Prayer, Altar of the Accursed, Love Potion
+
+- [ ] Vehement Prayer près d'un Altar of the Accursed dans l'Underworld : le boss arrive avec ses lanternes ; plus
+      d'ailes ni de monture ; sortir de l'Underworld tue
+- [ ] À 90 % puis 30 % : rouge et invulnérable, il faut éteindre les lanternes (30 % : diablotins en plus) ; dès 60 % :
+      éclairs ; 15 % : il attire ; 1 % : il fonce 15 s puis explose (butin)
+- [ ] Taming : lui lancer 5 Love Potions
+
 ## Décisions en attente (pas des tests)
+
+- [ ] (03/12) **Devil of Vehemence** : Taming proposé (la toucher avec 5 Love Potions lancées ; 3 en Calamity++) ;
+      recette de la Vehement Prayer inventée (5 Entropic Bar + 10 Ashes of Annihilation à l'Altar of the Accursed).
 
 - [ ] (03/12) **Sigmund** : Taming proposé (rester 90 s à moins de 20 blocs sans le frapper ; 60 s en Calamity++).
 

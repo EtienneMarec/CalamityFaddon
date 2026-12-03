@@ -3,3 +3,6 @@
 //
 // Wiki : The Magnificent Lightning Avian.txt — la Dragonfolly de Calamity (« The Dragonfolly » redirige vers cette page) ;
 // masque, trophée, relique et lore gardent le nom « Dragonfolly » (leurs pages).
+//
+// Wiki : Profaned Guardians.txt — page de groupe des trois Profaned Guardians de Calamity (déjà dans le jeu ; butin de la
+// page par WikiLoot).

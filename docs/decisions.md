@@ -3839,6 +3839,30 @@ Ceasing Void) ; marche vers le joueur et saute pour l'atteindre ; contact : Whis
   ne renomme que les classes données (PNJ `Dragonfolly`, ancienne clé `Bumblefuck`).
 - Son butin de la page (WikiLoot, additif) s'applique désormais au boss.
 
+### Devil of Vehemence (03/12, `Content/NPCs/Vehemence/`)
+
+Boss de l'Epilogue de sa page : Vehement Prayer sacrifiée à l'Altar of the Accursed dans l'Underworld ; ailes et montures
+coupées (Flight Curse, démonte) ; quitter l'Underworld tue ; 1 750 000 / 3 500 000 / 5 220 220 / 8 000 000 PV, 125
+défense, 70 % de DR ; 10/12/15/20 Calamity Lanterns ; invulnérable à 90 % et 30 % tant que les lanternes ne sont pas
+éteintes (30 % : Vehement Imps) ; éclairs dès 60 % ; attire le joueur à 15 % ; à 1 % se jette sur le joueur 15 s puis
+explose ; Revengeance : ruées plus rapides qui tournent vers le joueur ; Death : 10 % plus rapide. Butin de la page
+(Vehemence).
+
+- [choix] Dégâts (la page dit « # ») : contact 400 (+ Brimstone Flames 3 s), projectiles 250/300/350/400.
+- [choix] Attaques regroupées en 8 : sphère d'énergie qui suit puis éclate en éclairs (+ fléchettes des lanternes),
+  rayons des lanternes en ligne au-dessus du joueur (+ rayon moyen du boss), boules de feu qui tournent, bombes en + ou X,
+  hellblast en 8 tirs en spirale, attraction + onde de choc + bombes, Vehemence lancée qui éclate en crânes chercheurs,
+  ruées (3 à 6) suivies d'une onde de choc. Une attaque toutes les 2,5 s.
+- [choix] Lanternes : 1 % des PV du boss chacune ; « détruites », elles restent éteintes et reviennent à la phase
+  suivante ; Vehement Imps : 20 000 PV, 200 au contact (image du Fire Imp teintée).
+- Pas fait : auras mobiles, esprits errants, vrilles, blocs carbonisés attirés, arène qui se brise, explosion de tout
+  l'écran (parade), réplique de la graine « Getfixedboi ».
+- [choix] Vehement Prayer : utilisée à moins de 15 blocs d'un Altar of the Accursed, consommée à chaque combat. La page
+  la dit fabricable sans recette : 5 Entropic Bar + 10 Ashes of Annihilation à l'Altar of the Accursed (ajoutée à
+  `wiki/Main/Recipes_Altar of the Accursed_register.txt`).
+- [choix, à valider] Taming : la toucher avec 5 Love Potions lancées (3 en Calamity++), d'après la page (« elle rougit »).
+- Les deux modes.
+
 ### Blocs fabriqués (20/11, `tools/gen_items.py`)
 
 - **[technique]** Les blocs qu'une recette du wiki fabrique et dont le wiki montre le bloc posé sont générés comme les

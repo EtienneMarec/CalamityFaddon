@@ -6533,6 +6533,11 @@ Items: {
 			There can be only 4 shadows of your enemies' and 2 of your own soul present at the same time
 			'''
 	}
+
+	VehementPrayer: {
+		DisplayName: Vehement Prayer
+		Tooltip: Sacrifice to unlock the Devil of Vehemence.
+	}
 }
 
 Projectiles: {
@@ -7532,6 +7537,50 @@ Projectiles: {
 
 	ShadowLaser: {
 		DisplayName: Shadow Laser
+	}
+
+	VehDart: {
+		DisplayName: Brimstone Dart
+	}
+
+	VehEnergySphere: {
+		DisplayName: Brimstone Energy Sphere
+	}
+
+	VehLightning: {
+		DisplayName: Lightning
+	}
+
+	VehFireball: {
+		DisplayName: Brimstone Fireball
+	}
+
+	VehBomb: {
+		DisplayName: Brimstone Bomb
+	}
+
+	VehHellblast: {
+		DisplayName: Brimstone Hellblast
+	}
+
+	VehRay: {
+		DisplayName: Brimstone Deathray
+	}
+
+	VehShockwave: {
+		DisplayName: Shockwave
+	}
+
+	VehemenceThrow: {
+		DisplayName: Vehemence
+	}
+
+	VehSkull: {
+		DisplayName: Skull
+	}
+
+	VehLightningStrike: {
+		DisplayName: Lightning
 	}
 }
 
@@ -8974,6 +9023,15 @@ NPCs: {
 		DisplayName: Sigmund
 		Bestiary: A hooded envoy of the Devourer that walks the Underworld. Its touch whispers of death.
 	}
+
+	DevilofVehemence: {
+		DisplayName: Devil of Vehemence
+		Bestiary: The Manifestation of Pure Vehemence.
+		Escape: "{0} tried to flee the Devil of Vehemence."
+		Blush: WAAA Do You Really Love Me That Much???
+	}
+	CalamityLantern.DisplayName: Calamity Lantern
+	VehementImp.DisplayName: Vehement Imp
 }
 
 Proficiency: {

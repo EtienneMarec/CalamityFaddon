@@ -2,7 +2,7 @@
 
 _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.json`._
 
-- 1899 objets dont les recettes ont changé : 1060 recettes modifiées, 956 créées
+- 1900 objets dont les recettes ont changé : 1060 recettes modifiées, 957 créées
 - 29 recettes du jeu absentes du wiki conservées (ex. recettes inverses mur → bloc) ; désactivées en Full Fandom
 - 357 recettes du wiki déjà identiques au jeu
 - 70 transmutations Shimmer ajoutées
@@ -1915,6 +1915,7 @@ _Généré par l'auto-test (`tools/selftest.py`) à partir de `WikiData/recipes.
 | Urchin Spear | (nouvelle) | 4 Victide Bar @ Anvils → 1 |
 | Vampiric Talisman | 1 Raider's Talisman, 1 Rotten Dogtooth, 10 Solar Veil, 1 Broken Bat Wing @ MythrilAnvil → 1 | 10 Solar Veil, 1 Spy Emblem @ MythrilAnvil → 1 |
 | Veering Wind | 30 Any Ice Block, 3 Feather, 5 Fallen Star, 10 Cloud @ Bookcases → 1 | 1 Frost Bolt, 3 Feather, 5 Fallen Star, 20 Cloud @ Bookcases → 1 |
+| Vehement Prayer | (nouvelle) | 5 Entropic Bar, 10 Ashes of Annihilation @ SCalAltarLarge → 1 |
 | Vein Burster | (nouvelle) | 5 Vertebra, 5 Crimtane Bar, 15 Blood Sample @ DemonAltar → 1 |
 | Venusian Trident | 1 Inferno Fork, 2 Ruinous Soul, 1 Twisting Nether @ MythrilAnvil → 1 | 1 Inferno Fork, 2 Haunted Bar, 1 Twisting Nether @ LunarCraftingStation → 1 |
 | Verdant | (nouvelle) | 1 Quagmire, 6 Tarragon Bar @ LunarCraftingStation → 1 |

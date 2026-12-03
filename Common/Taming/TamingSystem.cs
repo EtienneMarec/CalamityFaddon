@@ -237,6 +237,10 @@ namespace CalamityFandom.Common.Taming
             Add(Content.NPCs.CeasingVoid.CeasingVoid.TamingKey, 20, 2, ModContent.NPCType<Content.NPCs.CeasingVoid.CeasingVoid>());
             // [choix, à valider] Sigmund (absent de la page Taming) : rester 90 s à moins de 20 blocs sans le frapper
             Add(Content.NPCs.Sigmund.Sigmund.TamingKey, 90, 2, ModContent.NPCType<Content.NPCs.Sigmund.Sigmund>());
+            // [choix, à valider] Devil of Vehemence (absente de la page Taming) : la toucher avec 5 Love Potions lancées
+            // (« throwing a love potion at her will make her blush », page)
+            Add(Content.NPCs.Vehemence.DevilofVehemence.TamingKey, 5, 2, ModContent.NPCType<Content.NPCs.Vehemence.DevilofVehemence>(),
+                ModContent.NPCType<Content.NPCs.Vehemence.CalamityLantern>(), ModContent.NPCType<Content.NPCs.Vehemence.VehementImp>());
             Add("Storm Weaver", 10, 2, ModContent.NPCType<StormWeaverHead>(), ModContent.NPCType<StormWeaverBody>(), ModContent.NPCType<StormWeaverTail>());
             Add("Signus, Envoy of the Devourer", 8 * 60 * 60, 2, ModContent.NPCType<Signus>());
             Add("Polterghast", 1, 2, ModContent.NPCType<Polterghast>());

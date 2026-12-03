@@ -5,7 +5,7 @@ _Généré par `tools/wiki_index.py`, ne pas éditer à la main._
 | Catégorie | Pages |
 |---|---|
 | redirect | 4818 |
-| content | 3621 |
+| content | 3622 |
 | changelog | 222 |
 | contenu correspondant à Calamity | 1360 |
 | contenu officiel renommé (via redirection) | 155 |
@@ -14,8 +14,8 @@ _Généré par `tools/wiki_index.py`, ne pas éditer à la main._
 | contenu inconnu de Calamity avec infobox | 1494 |
 | dont avec sprite trouvé | 1396 |
 | pages marquées addon / fantag | 778 |
-| pages de wiki/ modifiées ou créées par rapport au Fandom | 563 |
-| **pages implémentées dans le mod** | **1298** |
+| pages de wiki/ modifiées ou créées par rapport au Fandom | 564 |
+| **pages implémentées dans le mod** | **1301** |
 
 ## Types d'infobox (contenu nouveau)
 

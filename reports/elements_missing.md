@@ -2,7 +2,7 @@
 
 _Généré par l'auto-test._ Contenu pas encore créé, ou nom différent.
 
-## PNJ (41)
+## PNJ (40)
 
 - Aetherial Guardian, Olistene
 - Amazon
@@ -12,7 +12,6 @@ _Généré par l'auto-test._ Contenu pas encore créé, ou nom différent.
 - Catfish (enemy)
 - Cinder
 - Cyrogen
-- Devil of Vehemence
 - Dihidrogen Monoxide
 - Disgusting Creature: Dron
 - Dragon

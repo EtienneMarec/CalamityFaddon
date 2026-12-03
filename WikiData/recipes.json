@@ -2982,6 +2982,28 @@
    "page": "Recipes_Alchemy Table_register.txt"
   },
   {
+   "result": "Vehement Prayer",
+   "amount": 1,
+   "stations": [
+    "Altar of the Accursed"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Entropic Bar"
+     ],
+     "stack": 5
+    },
+    {
+     "items": [
+      "Ashes of Annihilation"
+     ],
+     "stack": 10
+    }
+   ],
+   "page": "Recipes_Altar of the Accursed_register.txt"
+  },
+  {
    "result": "Ancient Basin",
    "amount": 1,
    "stations": [

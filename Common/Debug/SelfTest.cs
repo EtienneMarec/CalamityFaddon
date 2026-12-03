@@ -371,7 +371,7 @@ namespace CalamityFandom.Common.Debug
                 && Common.Taming.TamingSystem.Get("Crabulon").Calm == (plus ? 3600 : 0) && Common.Taming.TamingSystem.TaxGap == (plus ? 60 : 0)
                 && Common.Taming.TamingBees.Goal == (plus ? 40 : 100) && Common.Taming.TamingBees.HiveOnly == plus,
                 "Taming : difficulté de Calamity++ (Destroyer 8, Skeletron 3 mini-jeux, calme de Crabulon, taxes espacées)");
-            Expect(tames.Count == 64 && tames.All(t => t.Types.All(type => type > 0)), $"Taming : {tames.Count} boss apprivoisables");
+            Expect(tames.Count == 65 && tames.All(t => t.Types.All(type => type > 0)), $"Taming : {tames.Count} boss apprivoisables");
             Expect(new[] { ItemID.SlimeGun, ItemID.GelBalloon, ItemID.GreenSolution }.All(i => Common.Taming.TamingMethods.Shoot(i) > 0),
                 "Taming : projectiles du Slime Gun, du Sparkle Slime Balloon et de la Green Solution : "
                 + string.Join(", ", new[] { ItemID.SlimeGun, ItemID.GelBalloon, ItemID.GreenSolution }.Select(i => Common.Taming.TamingMethods.Shoot(i))));
@@ -909,6 +909,11 @@ namespace CalamityFandom.Common.Debug
             // Coverings (01/12, lot 11)
             foreach (string w in new[] { "Determination Breaker", "Brain of the Legendary", "Jewel Core", "Void Artifact", "Butcher's Glove" })
                 Expect(WikiRecipes.ResolveItem(w) > 0, $"{w} trouvable par son nom");
+            // Devil of Vehemence (03/12) : Vehement Prayer (recette ajoutée), butin (Vehemence)
+            int prayer = ModContent.ItemType<Content.NPCs.Vehemence.VehementPrayer>();
+            Expect(Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == prayer), "recette de la Vehement Prayer");
+            Expect(WikiLoot.Added.Any(a => a.npc == ModContent.NPCType<Content.NPCs.Vehemence.DevilofVehemence>()) || Main.ItemDropsDB.GetRulesForNPCID(ModContent.NPCType<Content.NPCs.Vehemence.DevilofVehemence>(), false).Count > 0,
+                "le Devil of Vehemence a un butin");
             // Sigmund (03/12) : butin de la page (Nether, Steel Kunai)
             Expect(WikiLoot.Added.Any(a => a.npc == ModContent.NPCType<Content.NPCs.Sigmund.Sigmund>() && a.what.Contains("Nether")), "Sigmund lâche du Nether");
             // Ceasing Void (03/12) : butin de la page, Taming

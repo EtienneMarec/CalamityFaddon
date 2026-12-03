@@ -2,12 +2,12 @@
 
 _Généré par l'auto-test à partir de `WikiData/loot.json`._
 
-- 753 drops ajoutés sur 265 PNJ
+- 755 drops ajoutés sur 266 PNJ
 - 153 ajouts dans 32 sacs
 - 574 drops du wiki déjà présents dans le jeu (inchangés)
 - 149 drops avec leur condition (boss vaincu, biome, premier kill), dont 65 qui remplacent la règle du jeu
 - 37 drops à condition écrite en note que le jeu ne sait pas vérifier, non appliqués (voir `reports/loot.md`)
-- 68 PNJ du wiki absents du jeu, 93 objets introuvables
+- 67 PNJ du wiki absents du jeu, 93 objets introuvables
 
 ## Ajouts
 
@@ -98,6 +98,7 @@ _Généré par l'auto-test à partir de `WikiData/loot.json`._
 - **Despair Stone** : Essence of Chaos 1-1 à 33.3% [In Hardmode] ; Slagspitter Pauldron 1-1 à 5.0% [In Hardmode] ; Bloodstone 1-1 à 50.0% [After defeating Providence]
 - **Destroyer of Sanity** : Soul of Might 30-45 à 100.0% (mode normal) ; Soul of Might 30-45 à 100.0% (Expert, direct) ; Soul of Fright 30-45 à 100.0% (mode normal) ; Soul of Fright 30-45 à 100.0% (Expert, direct) ; Soul of Sight 30-45 à 100.0% (mode normal) ; Soul of Sight 30-45 à 100.0% (Expert, direct) ; Brain of Cthulhu Mask 1-1 à 100.0% (mode normal) ; Brain of Cthulhu Mask 1-1 à 100.0% (Expert, direct) ; Brain of Cthulhu Trophy 1-1 à 10.0% (mode normal) ; Brain of Cthulhu Trophy 1-1 à 10.0% (Expert, direct) ; un parmi : Bleeding Influx, Draftogen, Fleshly Megaphone, Neural Whipper-Snapper, Hemorr-Rang (mode normal) ; un parmi : Bleeding Influx, Draftogen, Fleshly Megaphone, Neural Whipper-Snapper, Hemorr-Rang (Expert, direct)
 - **Devil Fish** : Depth Cells 1-2 à 50.0% [After defeating Calamitas] ; Lumenyl 1-1 à 50.0% [After defeating Calamitas] ; Abyss Ore 3-9 à 100.0% [After defeating Golem]
+- **Devil of Vehemence** : Vehemence 1-1 à 100.0% (mode normal) ; Vehemence 1-1 à 100.0% (Expert, direct)
 - **Distortion Essence Sphere** : Arean Conduit Plating 25-50 à 100.0% ; Martian Conduit Plating 40-100 à 100.0% ; Cosmilite Slag 3-5 à 100.0% ; Phantoplasm 10-13 à 100.0% ; Cosmilite Bar 3-5 à 100.0%
 - **Diviner Valkyrie** : Spear of Liberty 1-1 à 100.0% ; Sky Fracture 1-1 à 20.0%
 - **Dolphin** : Porpoise Pistol 1-1 à 4.0% [Hardmode]

@@ -950,7 +950,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Cumulomenace
 - [ ] Cyrogen — pas de sprite; addon: Catalyst
 - [x] Destroyer of Sanity — addon: Calamity: Community Remix
-- [ ] Devil of Vehemence
+- [x] Devil of Vehemence
 - [ ] Dihidrogen Monoxide — pas de sprite
 - [x] Dihydrogen Monoxide
 - [ ] Empyreon — addon: Deimos, the Starborn Princess
@@ -972,7 +972,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Pathogen
 - [x] Phytogen
 - [x] Polyphemalus — addon: Polyphemalus
-- [ ] Profaned Guardians
+- [x] Profaned Guardians
 - [ ] Profusion, the Viral God — stub
 - [ ] Provig — stub; addon: Wrath of the Gods
 - [x] Pyrogen
@@ -1380,7 +1380,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Poisoned Sclera
 - [x] Puffy Abomination
 - [x] Tar Gar
-- [ ] Vehement Prayer
+- [x] Vehement Prayer
 
 ## Slime (16)
 
