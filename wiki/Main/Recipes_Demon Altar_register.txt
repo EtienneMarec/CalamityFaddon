@@ -4,6 +4,12 @@
 
 -->{{recipes/register
 | station = Demon Altar
+| result = {{mode||Death Candle}} | amount = 1
+| Water Candle | 1
+| Demon Potion | 1
+}}<!--
+-->{{recipes/register
+| station = Demon Altar
 | result = Ravenous Soul Artifact| amount = 1
 | Bloodplate |25
 | Sulfuric Scale| 5

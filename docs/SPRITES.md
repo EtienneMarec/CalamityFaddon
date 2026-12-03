@@ -142,6 +142,9 @@ de la Galileo Gladius (`CrescentMoonProj`), lames de Cosmic Shiv, Galileo Gladiu
 - [ ] **Wrath of the Machines** : pas d'image des Solver Bioforms (Cyn en petit), des Mini Necrons (Xun'Bakyr en petit), des
       Shadow Remnants et des Arc Snares (particules).
 
+- [ ] **Death Candle** (Calamity++, page écrite pour le mod) : image de la Water Candle du jeu teintée de rouge (objet et
+      bougie posée).
+
 ## Images du wiki impossibles à récupérer
 
 - [ ] `AAMG "Disperse"`, `HPST "Malign"`, `OPFT "Sublimate"` (refusées par le CDN de Fandom) et `Moai.jpg` (sans fichier).

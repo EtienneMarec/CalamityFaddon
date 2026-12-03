@@ -909,6 +909,11 @@ namespace CalamityFandom.Common.Debug
             // Coverings (01/12, lot 11)
             foreach (string w in new[] { "Determination Breaker", "Brain of the Legendary", "Jewel Core", "Void Artifact", "Butcher's Glove" })
                 Expect(WikiRecipes.ResolveItem(w) > 0, $"{w} trouvable par son nom");
+            // Objets cités sans page (règle du 03/12) : Calamity++ seulement (Death Candle)
+            int deathCandle = ModContent.ItemType<Content.Items.CalamityPlus.DeathCandle>();
+            Expect(Common.Modes.FullFandomHiding.PlusOnlyItems.Contains(deathCandle), "Death Candle marquée Calamity++ seulement");
+            Expect(Common.Modes.FullFandomHiding.HiddenItems.Contains(deathCandle) == FandomMode.IsFull, "Death Candle masquée en Full Fandom seulement");
+            Expect(Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == deathCandle) == !FandomMode.IsFull, "recette de la Death Candle hors Full Fandom");
             // Lot 20 (03/12) : Wrath of the Machines (recette du Draedon's Forge)
             int wrath = ModContent.ItemType<Content.Items.Accessories.Lot1203.WrathOfTheMachines>();
             Expect(WikiRecipes.ResolveItem("Wrath of the Machines") == wrath, "Wrath of the Machines trouvable par son nom");

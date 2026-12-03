@@ -16,6 +16,12 @@ le mod tel qu'il est (les deux modes) : le jour où le mod est publié, son wiki
   `Module/`, `MediaWiki/`, `Help/` : les autres espaces. `wiki/index.json` : fichier → titre exact.
 - Les pages de discussion et d'utilisateurs ne sont pas copiées (restent dans `fandom_dump_extra/`).
 
+## Pages propres à Calamity++ : `{{Calamity++ only}}`
+
+Un objet cité par une page du Fandom sans page à lui (règle du 03/12) reçoit une page écrite pour le mod, marquée en tête
+par `{{Calamity++ only}}`. L'objet n'existe qu'en Calamity++ (classe `ICalamityPlusOnly`) ; sa recette s'écrit
+`| result = {{mode||Nom}}`. Candidats : `reports/mentioned_missing.md` (`tools/mentioned_missing.py`).
+
 ## Quand les deux modes diffèrent : `{{mode}}`
 
 ```

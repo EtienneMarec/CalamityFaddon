@@ -6232,6 +6232,11 @@ Items: {
 			'You have a deathwish for loving this kind of company'
 			'''
 	}
+
+	DeathCandle: {
+		DisplayName: Death Candle
+		Tooltip: Used to make enemies come to you in droves
+	}
 }
 
 Projectiles: {
@@ -7908,6 +7913,11 @@ Buffs: {
 	EntourageOfExtinction: {
 		DisplayName: Entourage of Extinction
 		Description: Hopefully they won't team up and kill you
+	}
+
+	DeathCandleBuff: {
+		DisplayName: Death Candle
+		Description: Enemies come to you rapidly
 	}
 }
 

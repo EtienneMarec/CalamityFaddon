@@ -277,6 +277,9 @@ namespace CalamityFandom.Common.WikiData
             return -1;
         }
 
+        /// <summary>Objet propre à Calamity++ en mode Full Fandom : compte comme introuvable pour les recettes.</summary>
+        private static bool PlusOnlyInFull(int type) => FandomMode.IsFull && Modes.FullFandomHiding.PlusOnlyItems.Contains(type);
+
         private static void NoteMissing(string what)
         {
             if (quiet)
@@ -288,8 +291,8 @@ namespace CalamityFandom.Common.WikiData
         private static Resolved Resolve(RecipeData recipe)
         {
             int result = ResolveItem(recipe.Result);
-            if (result <= 0)
-                return null; // contenu pas encore créé : rien à faire
+            if (result <= 0 || PlusOnlyInFull(result))
+                return null; // contenu pas encore créé (ou propre à Calamity++ en Full Fandom) : rien à faire
             string owner = ItemLoader.GetItem(result)?.Mod.Name;
             // Objets de Terraria : appliqués aussi (décision du 31/10) ; leurs noms introuvables ne sont pas comptés dans le
             // rapport (ils ne bloquent pas de contenu du wiki)
@@ -306,7 +309,7 @@ namespace CalamityFandom.Common.WikiData
                 {
                     string n = Normalize(ingredient.Items[0]);
                     int type = ResolveItem(n);
-                    if (type > 0)
+                    if (type > 0 && !PlusOnlyInFull(type))
                     {
                         resolved.Ingredients.Add((new HashSet<int> { type }, -1, ingredient.Stack));
                         continue;

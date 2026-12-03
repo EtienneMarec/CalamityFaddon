@@ -16,6 +16,15 @@ namespace CalamityFandom.Common.Modes
     /// Calamity++ (et Minimal) : masque nos portages d'objets que Calamity a seulement renommés ou refaits depuis
     /// (« plusHidden » : Night's Gaze = Vega...) : l'objet actuel les remplace, sous le nom du wiki (décision du 23/10).
     /// </summary>
+    /// <summary>
+    /// Objet propre à Calamity++ : cité par une page du wiki sans avoir de page à lui (règle du 03/12 ; sa page est dans
+    /// notre wiki, marquée {{Calamity++ only}}). En Full Fandom, il est masqué et les recettes du wiki qui le demandent
+    /// ne s'appliquent pas (comme un nom introuvable).
+    /// </summary>
+    public interface ICalamityPlusOnly
+    {
+    }
+
     public class FullFandomHiding : ModSystem
     {
         private class BaselineFile
@@ -31,12 +40,15 @@ namespace CalamityFandom.Common.Modes
         }
 
         public static HashSet<int> HiddenItems { get; } = new();
+        /// <summary>Objets propres à Calamity++ (<see cref="ICalamityPlusOnly"/>) : masqués en Full Fandom.</summary>
+        public static HashSet<int> PlusOnlyItems { get; } = new();
         public static HashSet<int> HiddenNPCs { get; } = new();
         public static int DisabledRecipes, RemovedDrops;
 
         public override void Unload()
         {
             HiddenItems.Clear();
+            PlusOnlyItems.Clear();
             HiddenNPCs.Clear();
             DisabledRecipes = RemovedDrops = 0;
         }
@@ -53,6 +65,14 @@ namespace CalamityFandom.Common.Modes
             foreach (string name in data.Npcs)
                 if (ModContent.TryFind<ModNPC>(owner, name, out var npc))
                     HiddenNPCs.Add(npc.Type);
+            // Objets cités par le wiki sans page à eux (règle du 03/12) : Calamity++ seulement
+            foreach (ModItem item in Mod.GetContent<ModItem>())
+                if (item is ICalamityPlusOnly)
+                {
+                    PlusOnlyItems.Add(item.Type);
+                    if (FandomMode.IsFull)
+                        HiddenItems.Add(item.Type);
+                }
         }
 
         public override void PostAddRecipes()

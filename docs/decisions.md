@@ -3606,6 +3606,21 @@ Rat, Xun'Bakyr de l'Eternal Pillow) avec leurs pouvoirs d'origine, à 550 dégâ
   Remnant et Arc Snare en particules.
 - Les deux modes.
 
+### Objets cités sans page : Calamity++ seulement (03/12)
+
+- **[validé 03/12]** Un objet dont parlent d'autres pages du wiki sans qu'il ait de page (ex. : la Death Candle de la page
+  Demon Potion) reçoit une page dans `wiki/Main/` (modèle `{{Calamity++ only}}`, `wiki/Template/Template_Calamity++
+  only.txt`) et un objet en jeu, **en Calamity++ seulement**.
+- [technique] Les classes de ces objets portent `ICalamityPlusOnly` (`Common/Modes/FullFandomHiding.cs`) : en Full
+  Fandom elles sont masquées (pas de recette, de butin ni de vente), et les recettes du wiki qui les demandent ne
+  s'appliquent pas (comme un nom introuvable : un objet officiel ne devient pas infabricable). Leurs recettes s'écrivent
+  `| result = {{mode||Nom}}`.
+- [technique] Candidats : `python tools/mentioned_missing.py` → `reports/mentioned_missing.md` (liens et registres de
+  recettes vers une page absente, hors pages de versions). Liste brute : le tri objet / notion / ennemi se fait à la main.
+- **Death Candle** [choix] : bougie (image de la Water Candle teintée de rouge) ; posée, près d'elle, buff « Death Candle »
+  = l'Evil de la Demon Potion (apparitions ×11, sans cumul) ; Water Candle + Demon Potion à la Demon Altar ; 20 argent,
+  rareté 4.
+
 ### Blocs fabriqués (20/11, `tools/gen_items.py`)
 
 - **[technique]** Les blocs qu'une recette du wiki fabrique et dont le wiki montre le bloc posé sont générés comme les

@@ -17,16 +17,6 @@ gauche : l'appliquer à soi et à l'ennemi le plus proche).
 
 ## 1. Corrections à revérifier
 
-- [ ] (30/11, 3e retour) **Cosmic Elemental** : IA refaite (l'IA vanilla du Granite Elemental le bloquait) : vole
-      doucement vers vous à travers les murs en ondulant ; en Expert, frappé, il se roule en boule 1,5 s
-- [ ] (30/11, 3e retour) **Panic Attack** : au moins 9 s, puis tant que la jauge est à 0 (elle ne repart plus pleine) ;
-      s'arrête quand on regagne de la Stamina (parler à un PNJ en Calamity++, The General, mourir) ; l'écran est
-      maintenant aussi **fortement déformé** (il faut l'éclairage « Color » ou « White »)
-- [ ] (30/11, 3e retour) **Stamina en Calamity++** : pertes plus lentes (÷1,5) ; voler retire 20 (pas 90) ; le Stylist et
-      la Zoologist font baisser de 3/s (au lieu de tout vider) ; sans ennemi proche ni boss, la jauge remonte (2/s, 5/s
-      assis, couché ou près d'un feu de camp). En Full Fandom : rien de tout ça
-- [ ] (30/11, 3e retour) **Stamina Draught** (Calamity++ seulement : Bottled Water + Feather + Blinkroot sur une
-      bouteille ; image provisoire de la Featherfall Potion) : rend la moitié de la jauge, puis Stamina Sickness 1 min
 - [ ] Plus tard : **Draedon's Remote de jour** → la page appelle la Mechanical Horde, événement pas encore créé (de jour,
       il ne fait rien pour l'instant)
 
@@ -913,6 +903,14 @@ Lot du 03/12 (20) : Wrath of the Machines, Oil Bottle, Silver Heart, Nameless Ra
       violets à tête chercheuse ; Mini Necrons qui tirent (Irradiated)
 - [ ] Contre un boss : Arc Snare qui le retient 5 s et électrocute les ennemis autour
 - [ ] Impossible de porter en même temps le Heart of the Elements
+
+## 51. Objets cités sans page : Calamity++ seulement (03/12)
+
+Lot du 03/12 (21) : Death Candle, Demon Potion, Water Candle
+
+- [ ] Calamity++ : Death Candle (Water Candle + Demon Potion à la Demon Altar), bougie rouge ; posée sur une table, près
+      d'elle : buff « Death Candle », beaucoup plus d'ennemis (comme la Demon Potion)
+- [ ] Full Fandom : la Death Candle n'a pas de recette
 
 ## Décisions en attente (pas des tests)
 

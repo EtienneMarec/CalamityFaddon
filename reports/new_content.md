@@ -1250,7 +1250,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [ ] Youkai Miko — pas de sprite
 - [ ] Zeratros — addon: Calamity: Community Remix
 
-## Furniture (25)
+## Furniture (26)
 
 - [x] Advanced Void Condenser — addon: Calamity: Tales of the Aquatic
 - [x] Ancient Console
@@ -1261,6 +1261,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Bronze Smelter
 - [ ] Cave Entrance
 - [ ] Condenser
+- [x] Death Candle — pas de sprite
 - [x] Deimos Plushie — addon: Deimos, the Starborn Princess
 - [ ] Effigies — pas de sprite
 - [ ] Emergency Door

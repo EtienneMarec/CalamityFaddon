@@ -1,0 +1,23 @@
+{{Calamity++ only}}
+{{item infobox
+| type = Furniture
+| placeable = yes
+| consumable = yes
+| auto = yes
+| stack = 9999
+| use = 15
+| rare = 4
+| buff = Death Candle | bufflink = no
+| bufftip = Enemies come to you rapidly
+| tooltip = Used to make enemies come to you in droves
+| sell = {{value|0|0|20}}
+}}
+
+The '''Death Candle''' is a [[Pre-Hardmode]] candle crafted from a [[Demon Potion]] and a Water Candle at a [[Demon Altar]]. While the player is near a placed Death Candle, they get the '''Death Candle''' buff, which has the same effect as the Demon Potion's '''Evil''' buff: spawn rates and the maximum number of enemies are boosted by 1000%.
+
+== Crafting ==
+=== Recipe ===
+{{recipes|view=infobox|result={{PAGENAME}}}}
+
+== Notes ==
+* Like the Water Candle, it works on a table and its effect stops as soon as the player walks away from it.

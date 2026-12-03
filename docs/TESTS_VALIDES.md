@@ -21,6 +21,19 @@ détail » de `docs/TESTS.md`).
 - [x] (validé 30/11) Lot du 19/11 : ancienne Wulfrum armor (5 casques, plastron, jambières ; rendu porté, bonus d'ensemble).
       Retour du 30/11 : la page « Wulfrum armor » décrit l'armure actuelle, mais les pages des anciennes pièces ont encore leur recette : les deux armures restent
 
+## Corrections du 30/11, 3e retour (validées le 03/12)
+
+- [x] (validé 03/12) **Cosmic Elemental** : IA refaite (l'IA vanilla du Granite Elemental le bloquait) : vole
+      doucement vers vous à travers les murs en ondulant ; en Expert, frappé, il se roule en boule 1,5 s
+- [x] (validé 03/12) **Panic Attack** : au moins 9 s, puis tant que la jauge est à 0 (elle ne repart plus pleine) ;
+      s'arrête quand on regagne de la Stamina (parler à un PNJ en Calamity++, The General, mourir) ; l'écran est
+      maintenant aussi **fortement déformé** (il faut l'éclairage « Color » ou « White »)
+- [x] (validé 03/12) **Stamina en Calamity++** : pertes plus lentes (÷1,5) ; voler retire 20 (pas 90, puis ÷1,5 comme toutes les pertes : 13,3) ; le Stylist et
+      la Zoologist font baisser de 3/s (au lieu de tout vider) ; sans ennemi proche ni boss, la jauge remonte (2/s, 5/s
+      assis, couché ou près d'un feu de camp). En Full Fandom : rien de tout ça
+- [x] (validé 03/12) **Stamina Draught** (Calamity++ seulement : Bottled Water + Feather + Blinkroot sur une
+      bouteille ; image provisoire de la Featherfall Potion) : rend la moitié de la jauge, puis Stamina Sickness 1 min
+
 ## Corrections du 30/11 (validées le 30/11, 2e retour)
 
 - [x] (validé 30/11, 2e retour) **Bittercold Staff** : 2 à 5 pics de glace en éventail bien ouvert (environ 36°) autour du curseur

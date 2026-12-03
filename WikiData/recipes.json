@@ -31551,6 +31551,31 @@
    "page": "Recipes_Crystal Ball_register.txt"
   },
   {
+   "result": "Death Candle",
+   "amount": 1,
+   "stations": [
+    "Demon Altar"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Water Candle"
+     ],
+     "stack": 1
+    },
+    {
+     "items": [
+      "Demon Potion"
+     ],
+     "stack": 1
+    }
+   ],
+   "page": "Recipes_Demon Altar_register.txt",
+   "modes": [
+    "plus"
+   ]
+  },
+  {
    "result": "Ravenous Soul Artifact",
    "amount": 1,
    "stations": [
