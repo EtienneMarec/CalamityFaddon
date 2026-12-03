@@ -1428,6 +1428,26 @@ Lot du 03/12 (73) : Goozmarie (`/wikispawn Goozmarie`, ou les six Town Slimes pr
       d'objet d'invocation de boss utilisable. Créature tuée : aucun butin, pas de bannière, le boss ne compte pas comme
       vaincu ; Goozmarie réapparaît là où elle est morte
 
+## 104. Lot du 03/12 (74) : The Fallen Ascended Master, Xeroc
+
+Lot du 03/12 (74) : Terminus, Chalice (Terraria), Infinity Orb (`/wikispawn The Fallen Ascended Master, Xeroc` sinon)
+
+- [ ] De nuit, Terminus utilisée avec un Chalice dans la barre d'objets : Xeroc apparaît à 25 cases dans une brume qui se
+      dissipe (invulnérable 4 s, réplique de la page), au lieu de la Boss Rush. Cercle de flammes dorées de 120 cases :
+      en sortir fait 500 dégâts et repousse dedans ; vol infini pendant le combat. 1 / 2 / 3 / 4 M PV (x1,5 après The
+      Devourer of Gods)
+- [ ] Phase 1 (un Binding Wisp, lueur violette) : 6 ruées avec onde de choc du Wisp ; téléportations (fumée) puis ruée de
+      20/40/60 cases ; 9 s de Guan Dao (croissants dorés) avec éventails de bolts du Wisp ; 6 ruées rapides ; enfin 25
+      Angry Spirits (95 % de réduction tant qu'ils vivent, le Wisp suit et explose près du joueur). Putrid Annihilation
+      (-40 PV/s, 1,1 s) sur chaque projectile
+- [ ] 67 % : 2e Wisp ; ruée horizontale puis verticale qui sème des bolts tous les 6 cases, météores des Wisps ; Wisps en
+      orbite qui effacent les projectiles (8 ruées courtes ou 6 longues) ; 12 s d'éclairs violets annoncés par un trait
+- [ ] 33 % : 3e Wisp, aura multicolore ; Wisps en ronde à 60 cases autour du joueur (vulnérables, ils rentrent à 0 PV) ;
+      22 % : trou noir autour de Xeroc qui attire et blesse, plus petit et lent avec la vie ; 10 % : silhouette noire
+      invulnérable qui monte 15 s avec des rayons statiques de plus en plus larges, puis flammes, œil de Xeroc, mort.
+      Infinity Orb (Expert, 10 %) : aura arc-en-ciel parfois ; un boss proche s'arrête un instant ou rit
+- [ ] Full Fandom : Terminus sans Chalice refuse la Boss Rush tant que Xeroc n'est pas vaincu (message) ; Calamity++ : non
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (03/12) **Town Slimes** : la page dit « three / {{fantag}} six » sans dire lesquels sont d'un addon. Les six sont
@@ -1479,6 +1499,11 @@ Lot du 03/12 (73) : Goozmarie (`/wikispawn Goozmarie`, ou les six Town Slimes pr
 
 - [ ] (03/12) **Wulfrum Armor** : la page décrit l'armure Wulfrum de Calamity telle qu'elle était peu après 2.0.1.005
       (bonus répartis autrement, Bastion +13 défense, canon 10 dégâts) : fait en Full Fandom seulement. D'accord ?
+
+- [ ] (03/12) **Xeroc** : (1) la Boss Rush (« Challenge-rush ») demande Xeroc vaincu : fait en Full Fandom seulement ;
+      aussi en Calamity++ ? (2) butin sans page (Guan Dao, Primordial Soul, Ascension, Xeroc's Grand Rock, sac) : A/B dans
+      `docs/OBJETS_CITES.md`, section 10. (3) « 120 blocks away » pour la ronde des Wisps : mis à 60 cases (bord de
+      l'arène de 120 cases de large), sinon ils seraient hors de l'écran.
 
 - [ ] (03/12) **Ceasing Void** : Taming proposé (le faire percuter 20 murs à pleine course ; 10 en Calamity++).
 

@@ -4489,6 +4489,33 @@ Page Goozmarie : PNJ de ville « Godseeker Mode » qui prend la forme de n'impor
   Goozmarie est transformée, puis oubliés. Pendant une transformation : aucune apparition d'ennemi, objets d'invocation de
   boss (tri « boss spawns » du jeu) inutilisables.
 
+### The Fallen Ascended Master, Xeroc (03/12, `Content/NPCs/Xeroc/Xeroc.cs`)
+
+Superboss de la page (pas de Taming). Image du wiki (806×321) dessinée à 1/2, regard vers la gauche ; les deux modes.
+- **[choix]** Invocation : Terminus utilisée la nuit avec le Chalice de Terraria (`ItemID.SteampunkCup`) dans la barre ;
+  Xeroc apparaît à 25 cases devant le joueur ; la Boss Rush n'est alors pas lancée. Full Fandom : la Boss Rush demande
+  Xeroc vaincu (décision en attente pour Calamity++). Zeratros, Noxus, Yald'xoroath, Nameless Deity : pas dans le jeu.
+- **[choix]** Arène : cercle de 60 cases de rayon autour du point d'apparition ; hors du cercle, 500 dégâts toutes les
+  1/3 s et repoussé vers le centre. Vol infini (`infiniteFlight` de Calamity) à moins de 500 cases de Xeroc.
+- **[choix]** Vie x1,5 si The Devourer of Gods a déjà été vaincu (« he gets a large health buff ») ; la 5e valeur de
+  l'infobox (5,1 M, sans mode correspondant) est ignorée. Réduction des dégâts 5,6 %, 95 % tant que des Angry Spirits vivent.
+- **[choix]** Putrid Annihilation (infobox, sans page) : -40 PV/s, 1,1 s, posé par tous les projectiles ; icône de Shadowflame.
+- **[choix]** Vitesses, délais et nombres non donnés : ruées 36 (44 en phase 2+) px/image, une par seconde ; Guan Dao :
+  Shadowspec Slash toutes les 1 s (3/4 s en phase 2+), éventails de 5 bolts sur 35° toutes les 50 images, un sur trois
+  s'incurve ; « versions plus fortes » = ruées et coups plus rapides. Cycles : phase 1, les 4 attaques au hasard (ruées
+  rapides parfois deux fois), jamais deux fois de suite, puis les esprits ; phases 2-3, 5 attaques au hasard parmi toutes.
+- **[choix]** Angry Spirits : texture du Dungeon Spirit teintée, 15 000 / 22 000 / 30 000 / 36 000 PV, 200 dégâts de
+  contact, un bolt rapide toutes les ~3-5 s ; ils viennent tourner à 30 cases du joueur. Binding Wisp : 100 000 à 250 000
+  PV, invulnérable sauf pendant la ronde de la phase 3, ne meurt jamais (rentre auprès de Xeroc).
+- **[choix]** Phase 3 : ronde des Wisps à 60 cases (la page dit 120 cases, mais l'arène fait 120 cases de large) ; trou
+  noir de 420 à 120 px de rayon entre 22 % et 10 %, qui attire le joueur et le blesse au contact. 10 % : la vie s'écoule
+  en 15 s, rayons statiques toutes les secondes (30 à 260 px de large) ; l'écran « staticky » n'est pas fait.
+- **[choix]** Musique : celle des boss lunaires de Terraria. Projectiles sans sprite (dessinés à la lueur), voir SPRITES.
+- **[choix]** Butin : Infinity Orb (page) en Expert à 10 % ; le reste n'a pas de page (OBJETS_CITES, section 10).
+- **[choix]** Infinity Orb (page joke, aucun effet réel) : nom de la page (« Orb of Infinity » dans son texte), rareté
+  Calamity Red ; aura arc-en-ciel de 2 s de temps en temps ; près d'un boss, parfois celui-ci s'arrête 2/3 s ou « rit »
+  (Trivia). La rumeur des objets en « I » n'est pas faite.
+
 ### Ogswarm et Darkscule (03/12, `Content/NPCs/Ogswarm/Ogswarm.cs`)
 
 Paliers, chances et message de la page ; les deux modes. Ennemis : ceux de la page qui existent (Ogsculian, Nightmare et

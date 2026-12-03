@@ -6905,6 +6905,15 @@ Items: {
 			Fully charged deathrays are guaranteed to crit
 			'''
 	}
+
+	InfinityOrb: {
+		DisplayName: Infinity Orb
+		Tooltip:
+			'''
+			Grants an effect that is too powerful to be understood
+			"The end, and nothing more..."
+			'''
+	}
 }
 
 Projectiles: {
@@ -8079,6 +8088,42 @@ Projectiles: {
 	ChromaticBeam: {
 		DisplayName: Chromatic Beam
 	}
+
+	ShadowspecBolt: {
+		DisplayName: Shadowspec Bolt
+	}
+
+	ShadowspecMeteor: {
+		DisplayName: Shadowspec Meteor
+	}
+
+	ShadowspecSlash: {
+		DisplayName: Shadowspec Slash
+	}
+
+	XerocShockwave: {
+		DisplayName: Shockwave
+	}
+
+	XerocSmoke: {
+		DisplayName: Smoke
+	}
+
+	ShadowExplosion: {
+		DisplayName: Shadow Explosion
+	}
+
+	XerocLightning: {
+		DisplayName: Purple Lightning Bolt
+	}
+
+	StaticDeathray: {
+		DisplayName: Static Deathray
+	}
+
+	XerocEyeManifest: {
+		DisplayName: Eye of Xeroc
+	}
 }
 
 Stamina.Gauge: Stamina: {0}/{1}
@@ -8932,6 +8977,11 @@ Buffs: {
 	ShellSpeedBoost: {
 		DisplayName: Shell Speed Boost
 		Description: Speed is boosted
+	}
+
+	PutridAnnihilation: {
+		DisplayName: Putrid Annihilation
+		Description: You are decaying from this world
 	}
 }
 
@@ -9946,6 +9996,25 @@ NPCs: {
 			Go: Transform!
 			Close: Close
 		}
+	}
+
+	XerocBoss: {
+		DisplayName: The Fallen Ascended Master, Xeroc
+		Bestiary: A fallen ascended master who wields a Guan Dao and binds wisps to his will. He waits beyond the Terminus, for those who call him at night with a chalice in hand.
+		Quote: Ah, so we finally meet, champion of this realm, I hope you are prepared for this, as I am
+		ArenaDeath:
+			'''
+			{0} was consumed by the circle of flames.
+			'''
+		RushLocked: The Terminus does not answer yet. Something older waits to be challenged first...
+	}
+
+	BindingWisp: {
+		DisplayName: Binding Wisp
+	}
+
+	AngrySpirit: {
+		DisplayName: Angry Spirit
 	}
 }
 

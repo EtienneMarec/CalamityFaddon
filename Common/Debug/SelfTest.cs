@@ -1117,6 +1117,11 @@ namespace CalamityFandom.Common.Debug
             // Goozmarie (03/12) : trouvée par sa page ; arrive avec les six Town Slimes
             Expect(WikiNames.FindNPCs("Goozmarie").Contains(ModContent.NPCType<Content.NPCs.Goozmarie.Goozmarie>()), "Goozmarie trouvée par sa page");
             Expect(Content.NPCs.Goozmarie.Goozmarie.TownSlimeTypes.Distinct().Count() == 6, "Goozmarie : six Town Slimes attendus");
+            // Xeroc (03/12) : superboss trouvé par sa page ; Infinity Orb dans son butin (Expert)
+            Expect(WikiNames.FindNPCs("The Fallen Ascended Master, Xeroc").Contains(ModContent.NPCType<Content.NPCs.Xeroc.XerocBoss>()), "Xeroc trouvé par sa page");
+            Expect(WikiRecipes.ResolveItem("Infinity Orb") == ModContent.ItemType<Content.NPCs.Xeroc.InfinityOrb>(), "Infinity Orb trouvé par son nom");
+            Expect(Main.ItemDropsDB.GetRulesForNPCID(ModContent.NPCType<Content.NPCs.Xeroc.XerocBoss>(), false)
+                .Any(r => { var l = new List<DropRateInfo>(); r.ReportDroprates(l, new DropRateInfoChainFeed(1f)); return l.Any(d => d.itemId == ModContent.ItemType<Content.NPCs.Xeroc.InfinityOrb>()); }), "Infinity Orb dans le butin de Xeroc");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");

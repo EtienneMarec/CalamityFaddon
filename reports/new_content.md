@@ -1428,7 +1428,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [ ] Poobis Prime — pas de sprite; addon: Buh Deez
 - [x] Purgatory Arbiter, Umbrus — addon: Calamity Loot Swap
 - [ ] Reactive Guardian, Sodis — addon: Calamity: Tales of the Aquatic
-- [ ] The Fallen Ascended Master, Xeroc
+- [x] The Fallen Ascended Master, Xeroc
 - [ ] The Unimaginable Deity, Yald'xoroath — addon: Wrath of the God's
 - [ ] Vision of the Tyrant — addon: Calamity: Community Remix
 
