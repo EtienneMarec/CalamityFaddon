@@ -946,6 +946,14 @@ Lot du 03/12 (24) : Aegis Core, Asgardian Aegis, Mobilite Core, Jewel Core, Stat
 - [ ] Double appui gauche/droite : longue ruée qui blesse (400) et laisse des faux bleues (Reactive Flames, Evercold)
 - [ ] Une esquive toutes les 40 s ; touche V : Abysscent Guard (plus de dégâts et de défense, plus lent)
 
+## 55. Lot du 03/12 (25) : debuffs
+
+Lot du 03/12 (25) : Fandom Test Vial
+
+- [ ] Avec la Fandom Test Vial : Defiled One (plus d'ailes, seulement un double saut nuage), Flight Curse (plus de vol),
+      Eradication (-120 PV/s), Omnislime (4 debuffs), Punishment (PV max qui baissent, lent, sans vol ; PV max qui
+      remontent après)
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (03/12) **Objets cités sans page** : deux fonctionnements (A/B) par objet dans `docs/OBJETS_CITES.md` (matériaux,

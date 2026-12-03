@@ -3685,6 +3685,22 @@ Evercold 5 s), touche Abysscent Guard. Recette du wiki. Rareté « C2 » → 0 (
 - « Ne se porte pas avec The Verboten One » : à faire avec The Verboten One.
 - Les deux modes.
 
+### Debuffs du 03/12 (`Content/Buffs/WikiDebuffs1203.cs`)
+
+Defiled One, Eradication, Flight Curse, Omnislime, Punishment : effets des pages ; leurs sources (DWN-∞ Zero, Nightmare
+Mode, Goopocalypse, Profaned Desert...) ne sont pas encore faites (utilisables avec la Fandom Test Vial).
+
+- [choix] Defiled One : plus d'ailes ni de sauts multiples de Terraria ; le « nouveau double saut » = celui de la Cloud in a
+  Bottle. [technique] Les sauts multiples d'autres mods ne sont pas coupés.
+- [choix] Eradication : valeurs de l'infobox (-120 PV/s joueur, -1000 PV/s ennemi ; le texte dit 80 et 600) ; DR à 0.
+- [choix] Omnislime : applique ses quatre debuffs tant qu'il dure.
+- [choix] Punishment : -1 PV max par seconde (au plus -90 %), vitesse ×0,5, plus de vol ; les PV max reviennent à 1 par
+  seconde après (sauvegardé avec le joueur, remis à zéro à la mort).
+- Laissés de côté : Freezing Weather et Heat Exhaustion (mécanique de température du Death Mode d'avant, la liste de
+  l'équipement protecteur n'est pas sur le wiki), Embers of Duality (portails et esprits célestes : plus tard), Astral
+  Infection (debuff de Calamity existant), cooldowns (système de Calamity).
+- Les deux modes.
+
 ### Blocs fabriqués (20/11, `tools/gen_items.py`)
 
 - **[technique]** Les blocs qu'une recette du wiki fabrique et dont le wiki montre le bloc posé sont générés comme les

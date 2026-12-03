@@ -909,6 +909,9 @@ namespace CalamityFandom.Common.Debug
             // Coverings (01/12, lot 11)
             foreach (string w in new[] { "Determination Breaker", "Brain of the Legendary", "Jewel Core", "Void Artifact", "Butcher's Glove" })
                 Expect(WikiRecipes.ResolveItem(w) > 0, $"{w} trouvable par son nom");
+            // Debuffs du 03/12 : Defiled One, Eradication, Flight Curse, Omnislime, Punishment
+            foreach (string b in new[] { "DefiledOne", "Eradication", "FlightCurse", "Omnislime", "Punishment" })
+                Expect(ModContent.TryFind<ModBuff>("CalamityFandom", b, out _), $"debuff {b}");
             // Aegis Core (03/12) : recette du wiki (Asgardian Aegis, Mobilite Core, Jewel Core, Statis' Void Sash...)
             int aegis = ModContent.ItemType<Content.Items.Accessories.Lot1203.AegisCore>();
             Expect(WikiRecipes.ResolveItem("Aegis Core") == aegis, "Aegis Core trouvable par son nom");

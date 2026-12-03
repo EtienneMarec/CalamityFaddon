@@ -885,7 +885,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Damned — pas de sprite
 - [ ] Darkness — pas de sprite
 - [ ] Deadlock — pas de sprite; addon: Tranquility Mod
-- [ ] Defiled One
+- [x] Defiled One
 - [x] Demon Flames
 - [x] Discombobulated — pas de sprite
 - [ ] Electrified — pas de sprite
@@ -893,12 +893,12 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [ ] Embers of Duality — addon: Deimos, the Starborn Princess
 - [x] Envenomed — pas de sprite
 - [x] Envoidment — addon: Tranquility Mod
-- [ ] Eradication — addon: Calamity: Tales of the Aquatic
+- [x] Eradication — addon: Calamity: Tales of the Aquatic
 - [x] Evercold — addon: Calamity: Tales of the Aquatic
 - [x] Exo Freeze
 - [x] Flahmes
 - [ ] Flesh Totem Cooldown
-- [ ] Flight Curse — addon: Tranquility Mod
+- [x] Flight Curse — addon: Tranquility Mod
 - [ ] Freezing Weather
 - [ ] Frostburn — pas de sprite
 - [x] Glacial State
@@ -917,11 +917,11 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Noctactricity — addon: Calamity: Tales of the Aquatic
 - [x] Numbed — pas de sprite
 - [ ] Oiled — pas de sprite
-- [ ] Omnislime — addon: Deimos, the Starborn Princess
+- [x] Omnislime — addon: Deimos, the Starborn Princess
 - [ ] On Fire — pas de sprite
 - [ ] Poisoned — pas de sprite
 - [x] Punctured — pas de sprite
-- [ ] Punishment
+- [x] Punishment
 - [x] Radiation Sickness — pas de sprite
 - [x] Reactive Flames — addon: Calamity: Tales of the Aquatic
 - [x] Shocked — pas de sprite

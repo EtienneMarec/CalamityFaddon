@@ -8123,6 +8123,35 @@ Buffs: {
 		DisplayName: Abysscent Guard
 		Description: Movement speed reduced, other stats buffed
 	}
+
+	DefiledOne: {
+		DisplayName: Defiled One
+		Description:
+			'''
+			Your wings falter
+			Wing time and double jumps disabled; new double jump given
+			'''
+	}
+
+	Eradication: {
+		DisplayName: Eradication
+		Description: You're getting destroyed by powers that go against all rules of humanity
+	}
+
+	FlightCurse: {
+		DisplayName: Flight Curse
+		Description: An unknowable force has disintegrated your wings!
+	}
+
+	Omnislime: {
+		DisplayName: Omnislime
+		Description: Shadowflame, Slimed, Vaporfied and Whispering Death
+	}
+
+	Punishment: {
+		DisplayName: Punishment
+		Description: Dissolving from holy light
+	}
 }
 
 Modes: {
