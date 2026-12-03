@@ -937,6 +937,15 @@ Lot du 03/12 (23) : Gift of the Red, Drained Catarachedrae, Worm Meal, Dread Bon
 - [ ] Clic gauche sur un ennemi : petits dégâts, les sbires l'attaquent
 - [ ] Hors Revengeance : aucun effet
 
+## 54. Lot du 03/12 (24) : Aegis Core
+
+Lot du 03/12 (24) : Aegis Core, Asgardian Aegis, Mobilite Core, Jewel Core, Statis' Void Sash
+
+- [ ] +34 défense (+40 de plus dans l'eau), +50 PV, grimpe aux murs, saut maintenu, pas de recul, immunités (On Fire!,
+      Frostburn, Brimstone Flames...)
+- [ ] Double appui gauche/droite : longue ruée qui blesse (400) et laisse des faux bleues (Reactive Flames, Evercold)
+- [ ] Une esquive toutes les 40 s ; touche V : Abysscent Guard (plus de dégâts et de défense, plus lent)
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (03/12) **Objets cités sans page** : deux fonctionnements (A/B) par objet dans `docs/OBJETS_CITES.md` (matériaux,

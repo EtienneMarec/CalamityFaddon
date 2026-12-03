@@ -909,6 +909,10 @@ namespace CalamityFandom.Common.Debug
             // Coverings (01/12, lot 11)
             foreach (string w in new[] { "Determination Breaker", "Brain of the Legendary", "Jewel Core", "Void Artifact", "Butcher's Glove" })
                 Expect(WikiRecipes.ResolveItem(w) > 0, $"{w} trouvable par son nom");
+            // Aegis Core (03/12) : recette du wiki (Asgardian Aegis, Mobilite Core, Jewel Core, Statis' Void Sash...)
+            int aegis = ModContent.ItemType<Content.Items.Accessories.Lot1203.AegisCore>();
+            Expect(WikiRecipes.ResolveItem("Aegis Core") == aegis, "Aegis Core trouvable par son nom");
+            Expect(Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == aegis), "recette de l'Aegis Core");
             // Gift of the Red (03/12) : recette du wiki (Demon Altar)
             int gift = ModContent.ItemType<Content.Items.Accessories.Lot1203.GiftOfTheRed>();
             Expect(WikiRecipes.ResolveItem("Gift of the Red") == gift, "Gift of the Red trouvable par son nom");

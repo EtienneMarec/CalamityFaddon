@@ -627,7 +627,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 
 ## Covering (124)
 
-- [ ] Aegis Core — addon: Calamity: Tales of the Aquatic
+- [x] Aegis Core — addon: Calamity: Tales of the Aquatic
 - [x] Ancient Essence of Merge — addon: Calamity: Tales of the Aquatic
 - [ ] Aquatic Shardstone — addon: Calamity: Tales of the Aquatic
 - [x] Arcanoid Orb — addon: Calamity: Tales of the Aquatic

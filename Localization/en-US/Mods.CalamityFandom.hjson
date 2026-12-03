@@ -6409,6 +6409,25 @@ Items: {
 			'The corrupted gift'
 			'''
 	}
+
+	AegisCore: {
+		DisplayName: Aegis Core
+		Tooltip:
+			'''
+			Grants immunity to knockback
+			Immune to most debuffs
+			+50 max life and increased life regeneration
+			20% increased jump speed
+			Gives you the ability to climb walls and dodge attacks
+			The dodge has a 40 second cooldown
+			Grants a dash that leaves scythes which inflict Reactive Flames and Evercold
+			Allows constant jumping
+			Can be used to ram enemies
+			Press the Abysscent Guard key to activate buffs to all damage, crit chance, and defense
+			Activating this buff will reduce your movement speed and increase enemy aggro
+			+40 defense while submerged in liquid
+			'''
+	}
 }
 
 Projectiles: {
@@ -7365,6 +7384,10 @@ Projectiles: {
 	GluttonousWorm: {
 		DisplayName: Gluttonous Worm
 	}
+
+	AegisScythe: {
+		DisplayName: Scythe
+	}
 }
 
 Stamina.Gauge: Stamina: {0}/{1}
@@ -8094,6 +8117,11 @@ Buffs: {
 	DeathCandleBuff: {
 		DisplayName: Death Candle
 		Description: Enemies come to you rapidly
+	}
+
+	AbysscentGuard: {
+		DisplayName: Abysscent Guard
+		Description: Movement speed reduced, other stats buffed
 	}
 }
 
@@ -9453,6 +9481,7 @@ Scrolls: {
 }
 
 Keybinds: {
+	AbysscentGuard.DisplayName: Abysscent Guard
 	ScrollAbility.DisplayName: Scroll Ability
 	ButcherMachete.DisplayName: Machete
 	ExoChairSpeedUp.DisplayName: Exo Chair Speed Up

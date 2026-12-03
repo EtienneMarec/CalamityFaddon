@@ -3669,6 +3669,22 @@ wiki.
 - [choix] Clic : clic gauche sur un ennemi, au plus une fois toutes les 20 images.
 - Les deux modes.
 
+### Aegis Core (03/12, `Content/Items/Accessories/Lot1203/AegisCore.cs`)
+
+Page : 34 défense (+40 dans un liquide), immunité au recul et aux debuffs des Notes, +50 PV max, +1 PV/s, +20 % de
+vitesse de saut, grimpe aux murs, saut constant, esquive, ruée de 50 blocs (400 dégâts, faux : Reactive Flames et
+Evercold 5 s), touche Abysscent Guard. Recette du wiki. Rareté « C2 » → 0 (règle).
+
+- [choix] Esquive : 40 s de recharge (texte de la page ; l'infobulle dit 20 s), propre à l'objet (pas partagée avec les
+  esquives de Calamity, qui la coupent seulement par `disableAllDodges`).
+- [choix] Ruée : double appui gauche/droite, 24 px/image pendant 34 images (≈ 50 blocs), recharge 1 s ; 400 dégâts
+  (bonus génériques) une fois par ennemi et par ruée ; une faux toutes les 4 images (100 dégâts, 1 s).
+- [choix] Abysscent Guard (bascule, touche V) : +15 % de dégâts, +10 % de critique, +20 défense ; -30 % de vitesse de
+  déplacement, vitesse de course ×0,8, +1000 d'aggro ; reste actif en monture (Notes).
+- [technique] Glacial State absente de Calamity 2.2.2 : pas d'immunité correspondante.
+- « Ne se porte pas avec The Verboten One » : à faire avec The Verboten One.
+- Les deux modes.
+
 ### Blocs fabriqués (20/11, `tools/gen_items.py`)
 
 - **[technique]** Les blocs qu'une recette du wiki fabrique et dont le wiki montre le bloc posé sont générés comme les
