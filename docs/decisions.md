@@ -4437,6 +4437,19 @@ Pages : XB-∞ Hekate (épée, addon Community Remix), P.G.D.R. (arme à distanc
 - **[choix]** Butin : Thanatos quand il meurt en dernier (même condition que la Spine of Thanatos), directement aussi en
   Expert (comme la Divine Hunter's Staff), pas dans le sac.
 
+### Shell Speed Boost (03/12, `Content/Buffs/ShellSpeedBoost.cs`)
+
+Pages : Shell Speed Boost (buff), Giant Shell, Flame-Licked Shell : deux accessoires que Calamity 2.2.2 a refaits (Giant
+Shell : ruée ralentie de 10 % jusqu'au premier coup ; Flame-Licked Shell : parade).
+
+- **[choix]** **Full Fandom seulement** (comme la Slime Puppet Staff ; à trancher) : les coquilles perdent l'effet de
+  Calamity et reprennent la page. Giant Shell : -15 % de vitesse, +5 % de réduction des dégâts. Flame-Licked Shell :
+  vitesse maximale, vitesse de ruée et accélération × 0,65 (« movement speed and acceleration by 35% »), renvoi de 25 %
+  des dégâts (`thorns`), 4 s d'immunité à la lave ; le « no knockback » de Calamity est gardé. Défense : WikiStats.
+  Infobulles de leurs pages (remplacent celles de Calamity).
+- **[choix]** Buff : 5 s (infobox), +90 % de vitesse ; avec la Flame-Licked Shell, -18 défense pendant les 3 premières
+  secondes (infobulle : « for 3 seconds »). Pas de buff si un accessoire donne Panic! (`player.panic`).
+
 ### Ogswarm et Darkscule (03/12, `Content/NPCs/Ogswarm/Ogswarm.cs`)
 
 Paliers, chances et message de la page ; les deux modes. Ennemis : ceux de la page qui existent (Ogsculian, Nightmare et

@@ -1524,7 +1524,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Elysian Gar
 - [ ] Fungal Clump (buff)
 - [ ] Provi's Blessing — addon: Profaned Birb
-- [ ] Shell Speed Boost
+- [x] Shell Speed Boost
 - [x] Tyrant's Fury
 
 ## Soul (6)

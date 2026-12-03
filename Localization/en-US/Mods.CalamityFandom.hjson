@@ -8924,6 +8924,11 @@ Buffs: {
 		DisplayName: Grazed
 		Description: Slowed down by grazed projectiles
 	}
+
+	ShellSpeedBoost: {
+		DisplayName: Shell Speed Boost
+		Description: Speed is boosted
+	}
 }
 
 Modes: {
@@ -10695,6 +10700,21 @@ Ogswarm: {
 SanguineShimmer: {
 	Start: The shimmer is tainted with blood...
 	End: The shimmer runs clear again.
+}
+
+FandomShells: {
+	GiantShell:
+		'''
+		15% reduced movement speed and 5% damage reduction
+		Taking a hit will make you move very fast for a short time
+		'''
+	FlameLickedShell:
+		'''
+		35% decreased movement speed
+		Enemies take damage when they hit you
+		You move faster and lose 18 defense for 3 seconds if you take damage
+		Temporary immunity to lava
+		'''
 }
 
 Keybinds: {

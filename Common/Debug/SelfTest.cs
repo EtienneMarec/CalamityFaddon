@@ -1109,6 +1109,8 @@ namespace CalamityFandom.Common.Debug
             Expect(WikiRecipes.ResolveItem("P.G.D.R.") == ModContent.ItemType<Content.Items.Weapons.Lot1203.PGDR>(), "P.G.D.R. trouvé par son nom");
             Expect(Main.ItemDropsDB.GetRulesForNPCID(ModContent.NPCType<CalamityMod.NPCs.ExoMechs.Thanatos.ThanatosHead>(), false)
                 .Any(r => { var l = new List<DropRateInfo>(); r.ReportDroprates(l, new DropRateInfoChainFeed(1f)); return l.Any(d => d.itemId == ModContent.ItemType<Content.Items.Weapons.Lot1203.PGDR>()); }), "P.G.D.R. dans le butin de Thanatos");
+            // Shell Speed Boost (03/12) : trouvé par sa page ; coquilles du wiki en Full Fandom seulement
+            Expect(ModContent.TryFind<ModBuff>("CalamityFandom", "ShellSpeedBoost", out _), "Shell Speed Boost chargé");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");

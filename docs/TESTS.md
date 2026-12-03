@@ -1390,6 +1390,15 @@ Lot du 03/12 (69) : XB-∞ Hekate, P.G.D.R., Hellkite, Soul of Plight, Exo Prism
       faible ; au bout de 3 s il part tout seul, large, 30 × les dégâts et toujours critique ; traverse les blocs.
       Exo Mechs avec Thanatos tué en dernier : le P.G.D.R. tombe (avec la Spine of Thanatos)
 
+## 100. Lot du 03/12 (70) : Shell Speed Boost
+
+Lot du 03/12 (70) : Giant Shell, Flame-Licked Shell, Panic Necklace
+
+- [ ] **Full Fandom** : Giant Shell → 6 défense, -15 % de vitesse, +5 % de réduction des dégâts, infobulle du wiki ; touché
+      → buff Shell Speed Boost 5 s (+90 % de vitesse). Flame-Licked Shell → 36 défense, bien plus lent, renvoie 25 % des
+      dégâts, 4 s d'immunité à la lave, plus de parade ; touché → Shell Speed Boost et -18 défense les 3 premières s.
+      Avec la Panic Necklace en plus : pas de Shell Speed Boost. **Calamity++** : les deux coquilles de Calamity, inchangées
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (03/12) **Town Slimes** : la page dit « three / {{fantag}} six » sans dire lesquels sont d'un addon. Les six sont
@@ -1435,6 +1444,10 @@ Lot du 03/12 (69) : XB-∞ Hekate, P.G.D.R., Hellkite, Soul of Plight, Exo Prism
 - [ ] (03/12) **Débuffs de recharge** : en Full Fandom et en Calamity++, les 5 débuffs s'affichent en plus des icônes
       de recharge de Calamity, et la recharge de la ruée de God Slayer passe à 35 s (page) au lieu de 45 s. Proposition :
       Calamity++ garde 45 s et n'affiche que l'icône de Calamity (pas de doublon) ?
+- [ ] (03/12) **Giant Shell et Flame-Licked Shell** : comportement du wiki (Shell Speed Boost au coup reçu, épines,
+      lenteur) en Full Fandom seulement, Calamity++ garde la ruée ralentie et la parade de Calamity (comme la Slime
+      Puppet Staff). D'accord, ou le wiki dans les deux modes ?
+
 - [ ] (03/12) **Ceasing Void** : Taming proposé (le faire percuter 20 murs à pleine course ; 10 en Calamity++).
 
 - [ ] (03/12) **Parchemins et Enchanted Tumor** : la page *Scrolls* dit « deux parchemins à la fois » (fait ainsi) ; la page
