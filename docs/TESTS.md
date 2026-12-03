@@ -1081,6 +1081,18 @@ Lot du 03/12 (43) : Divine Hunters Staff, Rusty Flamethrower, Piggy, Baby Flak C
       touché ; recette au Draedon's Forge ; en Full Fandom : jamais équipable, pas de recette
 - [ ] **Piggy** et **Baby Flak Crab** : ce sont les créatures de Calamity (plus de doublon « matériau » du mod)
 
+## 74. Lot du 03/12 (44) : Catfish, Godslayerling, Blank Stare, Greedy Chest
+
+Lot du 03/12 (44) : Blank Stare, Greedy Chest, Wire Cutter
+
+- [ ] **Blank Stare** en vanité : tête chauve sans yeux ni cheveux, à la couleur de peau du personnage (marche, saut)
+- [ ] **Greedy Chest** : clic droit sur un coffre (il se referme, l'objet est consommé) ; le rouvrir avec des pièces :
+      un mimic doré surgit, « The Greedy Mimic took … », 25 % des pièces sont dans le coffre et il se referme ; Wire
+      Cutter sur le coffre : piège enlevé, Greedy Chest rendue ; le Snowman la vend
+- [ ] **Catfish** (eau de la Sulphurous Sea) : nage tranquille, fonce quand on approche ou qu'on le frappe, Irradiated
+- [ ] **Godslayerling** (ciel, après la Moon Lord, rare) : vole au hasard ; tuée, un orbe violet grossit 3 s puis crache
+      une pluie de boules de feu dans toutes les directions
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (03/12) **Town Slimes** : la page dit « three / {{fantag}} six » sans dire lesquels sont d'un addon. Les six sont

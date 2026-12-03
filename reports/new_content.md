@@ -1449,7 +1449,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Derelah
 - [x] Desolate Flah
 - [x] Empress Flah
-- [ ] Greedy Chest
+- [x] Greedy Chest
 - [x] Hemorraize
 - [x] Lunar Flah
 - [x] Meld Flah
@@ -1461,7 +1461,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 ## Aquatic (10)
 
 - [x] Aquatic Parasite
-- [ ] Catfish (enemy)
+- [x] Catfish (enemy)
 - [ ] Hyperfish — addon: Calamity: Tales of the Aquatic
 - [ ] Illuminal Crystalfish — addon: Calamity: Tales of the Aquatic
 - [x] Lava Squid
@@ -1538,7 +1538,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 
 - [x] Archangel set
 - [ ] Ash's Cloak
-- [ ] Blank Stare
+- [x] Blank Stare
 - [x] Catarachedrae Vanity Outfit — addon: Calamity: Tales of the Aquatic
 - [x] Sloome Totem
 
@@ -1618,7 +1618,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 
 ## critter (1)
 
-- [ ] Godslayerling
+- [x] Godslayerling
 
 ## coverings (1)
 

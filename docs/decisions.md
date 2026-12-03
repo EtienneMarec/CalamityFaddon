@@ -4010,6 +4010,23 @@ them ». Stats, sons, immunités et butin des infobox ; les deux modes.
 - Écarté pour l'instant : **Explosive Shotgun Shell** (munition
   de la Hydra du wiki, très différente de celle de Calamity : rework de la Hydra à décider d'abord).
 
+### Catfish, Godslayerling, Blank Stare, Greedy Chest (03/12)
+
+Valeurs des infobox ; butin par WikiLoot (Diving Helmet du Catfish, Blank Stare du Tall Man) ; les deux modes.
+
+- **Catfish** (`Content/NPCs/Lot1203/SeaAndSkyCreatures.cs`) : **[choix]** « knockback 20 % / 28 % » lu comme la part de
+  recul subie ; nage en va-et-vient, remarque le joueur à 15 blocs s'il le voit (ou quand on le frappe) et fonce sur lui
+  sans quitter l'eau ; apparition : eau de la Sulphurous Sea, poids 0,15.
+- **Godslayerling** : **[choix]** 1 % des apparitions dans le ciel après la Moon Lord ; compte comme une créature, pas
+  attrapable ; morte, un orbe attend 3 s puis crache 2 boules de feu toutes les 3 images pendant 2 s (vitesse 9, God
+  Slayer Inferno 2 s, dégâts {{dv|200|300|400|500}} de la page). Sprite « Essence Fireball » du wiki.
+- **Blank Stare** (`Content/Items/Armor/Vanity/BlankStare.cs`) : **[technique]** pas d'image portée sur le wiki : la tête,
+  les yeux et les cheveux sont cachés et la peau de la tête de Terraria est redessinée à la couleur du joueur.
+- **Greedy Chest** (`Content/Items/Placeables/GreedyChest.cs`) : vendue par le Snowman (sa boutique l'attendait déjà).
+  **[choix]** Le piège reste jusqu'aux Wire Cutters (qui rendent l'objet) ; chaque ouverture : morsure (Mimic de Terraria
+  doré, sans dégâts), 25 % des pièces de l'inventaire passent dans le coffre (le surplus tombe au pied d'un coffre plein),
+  le coffre se referme. Le clic qui pose le piège ne déclenche pas de morsure.
+
 ### Blocs fabriqués (20/11, `tools/gen_items.py`)
 
 - **[technique]** Les blocs qu'une recette du wiki fabrique et dont le wiki montre le bloc posé sont générés comme les

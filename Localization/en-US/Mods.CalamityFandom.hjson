@@ -6638,6 +6638,18 @@ Items: {
 			A mudilaginous curse prevents you from using this item....
 			'''
 	}
+
+	BlankStare: {
+		DisplayName: Blank Stare
+		Tooltip:
+			'''
+			"Always watches, no eyes."
+			'''
+	}
+	GreedyChest: {
+		DisplayName: Greedy Chest
+		Tooltip: ""
+	}
 }
 
 Projectiles: {
@@ -7606,6 +7618,16 @@ Projectiles: {
 	}
 	RustyFlame: {
 		DisplayName: Rusty Flame
+	}
+
+	GodslayerlingOrb: {
+		DisplayName: Godslayerling Remnant
+	}
+	EssenceFireball: {
+		DisplayName: Godslayer Fireball
+	}
+	GreedyMimicBite: {
+		DisplayName: Greedy Mimic
 	}
 }
 
@@ -9129,6 +9151,15 @@ NPCs: {
 		DisplayName: Green Phantom
 		Bestiary: Ough, I'm so green... A spirit born from a spirit born from a spirit, it drifts aimlessly and hurls ghost skulls.
 	}
+
+	Catfish: {
+		DisplayName: Catfish
+		Bestiary: A whiskered bottom-feeder of the Sulphurous Sea. It minds its own business until something swims too close.
+	}
+	Godslayerling: {
+		DisplayName: Godslayerling
+		Bestiary: A tiny wisp of cosmic flame drifting through the sky. Whatever you do, do not kill it.
+	}
 }
 
 Proficiency: {
@@ -9884,6 +9915,10 @@ RustyFlamethrower: {
 
 SupremeBarrier: {
 	Clock: The curse lifts only when the clock reads 13:12
+}
+
+GreedyChest: {
+	Bite: The Greedy Mimic took {0}!
 }
 
 Keybinds: {

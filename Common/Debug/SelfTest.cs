@@ -987,6 +987,11 @@ namespace CalamityFandom.Common.Debug
             Expect(Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == supremeBarrier), "recette de la Supreme Barrier (condition Calamity++)");
             foreach (string buff in new[] { "SulphuricPoisoning", "ArmorCrunch", "BrainRot", "BurningBlood", "BrimstoneFlames", "Nightwither", "HolyFlames", "GodSlayerInferno" })
                 Expect(ModContent.TryFind<ModBuff>("CalamityMod", buff, out _), $"Supreme Barrier : debuff {buff} de Calamity");
+            // Catfish, Godslayerling, Blank Stare, Greedy Chest (03/12)
+            Expect(WikiNames.FindNPCs("Catfish (enemy)").Contains(ModContent.NPCType<Content.NPCs.Lot1203.Catfish>())
+                && WikiNames.FindNPCs("Godslayerling").Contains(ModContent.NPCType<Content.NPCs.Lot1203.Godslayerling>()), "Catfish et Godslayerling trouvés par leur page");
+            Expect(WikiRecipes.ResolveItem("Blank Stare") == ModContent.ItemType<Content.Items.Armor.Vanity.BlankStare>()
+                && WikiRecipes.ResolveItem("Greedy Chest") == ModContent.ItemType<Content.Items.Placeables.GreedyChest>(), "Blank Stare (Tall Man) et Greedy Chest (Snowman) trouvés par leur nom");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");
