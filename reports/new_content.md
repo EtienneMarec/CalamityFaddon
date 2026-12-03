@@ -983,7 +983,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] The Derellect — addon: Calamity: Community Remix
 - [x] The Forbidden Lantern — addon: Calamity: Tales of the Aquatic
 - [x] The Inventors — addon: Community Content Remix
-- [ ] The Magnificent Lightning Avian
+- [x] The Magnificent Lightning Avian
 - [ ] The Rot — addon: Fargo’s Souls DLC (Fargo Souls Mod x Calamity), Catalyst
 - [ ] The Scrapyard Ensemble — pas de sprite; stub
 - [ ] The Sludge

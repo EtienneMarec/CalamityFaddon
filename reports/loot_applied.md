@@ -2,12 +2,12 @@
 
 _Généré par l'auto-test à partir de `WikiData/loot.json`._
 
-- 747 drops ajoutés sur 264 PNJ
-- 150 ajouts dans 32 sacs
-- 569 drops du wiki déjà présents dans le jeu (inchangés)
+- 753 drops ajoutés sur 265 PNJ
+- 153 ajouts dans 32 sacs
+- 574 drops du wiki déjà présents dans le jeu (inchangés)
 - 149 drops avec leur condition (boss vaincu, biome, premier kill), dont 65 qui remplacent la règle du jeu
 - 37 drops à condition écrite en note que le jeu ne sait pas vérifier, non appliqués (voir `reports/loot.md`)
-- 69 PNJ du wiki absents du jeu, 90 objets introuvables
+- 68 PNJ du wiki absents du jeu, 93 objets introuvables
 
 ## Ajouts
 
@@ -243,6 +243,7 @@ _Généré par l'auto-test à partir de `WikiData/loot.json`._
 - **Tempest Toddler** : Desert Feather 2-4 à 100.0%
 - **The Derellect** : Soul of Plight 20-40 à 100.0% (mode normal) ; Soul of Plight 35-50 à 100.0% (Expert, direct) ; Hallowed Bar 30-40 à 100.0% (mode normal) ; Hallowed Bar 30-40 à 100.0% (Expert, direct)
 - **The Forbidden Lantern** : Aquatic Shardstone 1-1 à 25.0% (mode normal) ; Aquatic Shardstone 1-1 à 33.3% (Expert, direct) ; Shattered Prism 20-25 à 100.0% (mode normal) ; Shattered Prism 30-35 à 100.0% (Expert, direct) ; Sea Prism 65-75 à 100.0% (mode normal) ; Sea Prism 85-100 à 100.0% (Expert, direct) ; Shattered Pistol 1-1 à 5.0% (mode normal) ; Shattered Pistol 1-1 à 5.0% (Expert, direct) ; Shattered Module 1-1 à 10.0% (mode normal) ; Shattered Module 1-1 à 10.0% (Expert, direct)
+- **The Magnificent Lightning Avian** : Dynamo Stem Cells 1-1 à 100.0% (mode normal) ; Swordsplosion 1-1 à 10.0% (mode normal) ; Supreme Healing Potion 5-15 à 100.0% (mode normal) ; Desert Feather 11-17 à 100.0% (mode normal) ; Disgusting Meat 236-650 à 55.0% (mode normal) ; Red Lightning Container 1-1 à 100.0% (mode normal)
 - **The Old Duke** : Sulfuric Scale 1-1 à 10.0% (mode normal) ; Supreme Healing Potion 5-15 à 100.0% (mode normal) ; Old Duke 1-1 à 100.0% [Always on first kill] (mode normal) ; Old Duke 1-1 à 100.0% [Always on first kill] (Expert, direct)
 - **The Plaguebringer Goliath** : Romulus 1-1 à 2.0% (mode normal) ; Toxic Heart 1-1 à 100.0% (mode normal) ; Flask of Plague 5-15 à 10.0% (mode normal) ; Greater Healing Potion 5-15 à 100.0% (mode normal) ; Bad Apple 1-1 à 10.0% (mode normal) ; Surgical Glove 1-1 à 10.0% (mode normal) ; Plague Balloon 1-1 à 10.0% (mode normal) ; Honey Cooling Cell 1-1 à 1.0% (mode normal) ; Jungle Key 1-1 à 100.0% (mode normal) ; The Plaguebringer Goliath 1-1 à 100.0% [Always on first kill] (mode normal) ; The Plaguebringer Goliath 1-1 à 100.0% [Always on first kill] (Expert, direct) ; Oil Bottle 1-1 à 0.1% (mode normal) ; Plague Station 1-1 à 100.0% (mode normal) ; Disease 1-1 à 25.0% (mode normal) ; Diseased Pike 1-1 à 25.0% (mode normal) ; Metal Ball 1-1 à 25.0% (mode normal) ; Pandemic 1-1 à 25.0% (mode normal) ; Sewer Brewer 1-1 à 25.0% (mode normal) ; Reemergence 1-1 à 25.0% (mode normal) ; Pestilent Defiler 1-1 à 25.0% (mode normal) ; Blight Spewer 1-1 à 25.0% (mode normal) ; The Hive 1-1 à 25.0% (mode normal) ; Blow Pipe 1-1 à 25.0% (mode normal) ; Toxic Wisdom 1-1 à 25.0% (mode normal) ; The Needler 1-1 à 25.0% (mode normal) ; Plaguecom Tablet 1-1 à 25.0% (mode normal) ; Decomposition 1-1 à 25.0% (mode normal) ; Cirrhotipede 1-1 à 25.0% (mode normal) ; The Inflator's Controller 1-1 à 25.0% (mode normal) ; Poison I-Bee 1-1 à 25.0% (mode normal) ; Phlegm 1-1 à 25.0% (mode normal) ; Contaminated Dish 1-1 à 25.0% (mode normal) ; Infected Dagger Misses No Skeptics 1-1 à 25.0% (mode normal) ; Li'l Mine 1-1 à 25.0% (mode normal) ; Death-Needle Stinger 1-1 à 25.0% (mode normal) ; Trash of Magnus 1-1 à 25.0% (mode normal) ; Hi-Scan Camera 1-1 à 25.0% (mode normal) ; Varroa Hack 999-3996 à 25.0% (mode normal)
 - **The Slime God** : Mana Polarizer 1-1 à 100.0% (mode normal) ; Purified Jam 6-8 à 100.0% [Once per player and world] (mode normal) ; Healing Potion 5-15 à 100.0% (mode normal) ; The Slime God 1-1 à 100.0% [Always on first kill] (mode normal) ; The Slime God 1-1 à 100.0% [Always on first kill] (Expert, direct) ; Electrolyte Gel Pack 1-1 à 100.0% (mode normal) ; Crimslime Staff 1-1 à 25.0% (mode normal) ; Slime Puppet Staff 1-1 à 25.0% (mode normal)
@@ -302,7 +303,7 @@ _Généré par l'auto-test à partir de `WikiData/loot.json`._
 - **Treasure Bag (Skeletron)** : Kos Fragment 1-1 à 100.0%
 - **Treasure Bag (Storm Weaver)** : Storm Dragoon 1-1 à 33.3% (page Treasure Bag)
 - **Treasure Bag (The Devourer of Gods)** : Norfleet 1-1 à 10.0% (page Treasure Bag) ; Cosmic Worm 30-39 à 100.0% (page Treasure Bag)
-- **Treasure Bag (The Dragonfolly)** : Swordsplosion 1-1 à 10.0% (page Treasure Bag)
+- **Treasure Bag (The Dragonfolly)** : Swordsplosion 1-1 à 10.0% (page Treasure Bag) ; Supreme Healing Potion 5-15 à 100.0% ; Desert Feather 15-21 à 100.0% ; Disgusting Meat 236-650 à 55.0%
 - **Treasure Bag (The Hive Mind)** : Shadowdrop Staff 1-1 à 33.3% (page Treasure Bag) ; Rotten Matter 30-40 à 100.0% (page Treasure Bag)
 - **Treasure Bag (The Inventors)** : Wulfrum Screwdriver 1-1 à 33.3% (page Treasure Bag) ; Wulfrum Fusion Array 1-1 à 33.3% (page Treasure Bag)
 - **Treasure Bag (The Old Duke)** : Sulfuric Scale 1-1 à 10.0% ; Supreme Healing Potion 5-15 à 100.0% ; Old Duke Trophy 1-1 à 10.0%
@@ -382,6 +383,8 @@ Crimson Slime Spawn (2), Plague Charger (2), Zombie (14), Demon Eye (8), Necroma
 - Jane Wulfrum Mask — 1
 - John Wulfrum Mask — 1
 - Lobotomy — 1
+- Magnificent Lightning Avian Mask — 1
+- Magnificent Lightning Avian Trophy — 1
 - Neuralink — 1
 - Nimbus Staff — 1
 - Onyx Shiv — 1
@@ -413,6 +416,7 @@ Crimson Slime Spawn (2), Plague Charger (2), Zombie (14), Demon Eye (8), Necroma
 - Tapehook — 1
 - The Derellect (Lore) — 1
 - The Forbidden Lantern Trophy — 1
+- The Magnificent Lightning Avian (Lore) — 1
 - The Tempest's Box — 1
 - The Unchanging — 1
 - The Wall of Bronze (Lore) — 1

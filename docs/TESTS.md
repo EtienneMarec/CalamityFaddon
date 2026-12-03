@@ -1026,6 +1026,13 @@ Lot du 03/12 (34) : Kos Fragment
       Death ; lâche du Nether
 - [ ] Taming : rester près de lui 90 s sans le frapper
 
+## 65. Lot du 03/12 (35) : The Magnificent Lightning Avian
+
+Lot du 03/12 (35) : Exotic Pheromones
+
+- [ ] Le Dragonfolly s'appelle maintenant « The Magnificent Lightning Avian » (barre de vie, message d'arrivée) ; son
+      masque, son trophée et sa relique gardent « Dragonfolly »
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (03/12) **Sigmund** : Taming proposé (rester 90 s à moins de 20 blocs sans le frapper ; 60 s en Calamity++).

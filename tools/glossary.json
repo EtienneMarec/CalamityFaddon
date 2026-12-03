@@ -63,7 +63,11 @@
     "Elemental Bars": "Elemental Bar",
     "Genisis": "Genesis"
   },
-  "replacements": {
+  "nameOnly": {
+  "_doc": "Nom d'une seule classe (PNJ) quand la page du wiki porte un autre nom mais que les objets liés gardent l'ancien (03/12)",
+  "The Magnificent Lightning Avian": ["Dragonfolly", "Bumblefuck"]
+ },
+ "replacements": {
     "_doc": "Objets que Calamity a remplacés par un autre que le wiki ne connaît pas (décision du 30/10) : nom de la page du wiki -> classe actuelle de Calamity. Le portage (Content/Legacy, classe au nom de la page) remplace l'objet actuel en Full Fandom ; en Calamity++, l'objet actuel prend le nom du wiki et le portage est masqué (gen_baseline.py, gen_localization.py).",
     "Cursed Capper": "ThermoclineBlaster",
     "Luminous Striker": "RealityRupture",

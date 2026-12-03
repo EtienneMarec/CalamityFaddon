@@ -3831,6 +3831,14 @@ Ceasing Void) ; marche vers le joueur et saute pour l'atteindre ; contact : Whis
 - Le texte d'introduction de la page (vandalisé, insultant) n'est pas repris.
 - Les deux modes.
 
+### The Magnificent Lightning Avian = The Dragonfolly (03/12)
+
+- « The Dragonfolly » redirige vers « The Magnificent Lightning Avian » : c'est le boss de Calamity renommé par le wiki.
+  [technique] Le renommage global du glossaire aurait aussi changé les objets qui gardent leur page sous l'ancien nom
+  (Dragonfolly Mask, Trophy, Relic, lore « The Dragonfolly ») : nouvelle section `nameOnly` de `tools/glossary.json`, qui
+  ne renomme que les classes données (PNJ `Dragonfolly`, ancienne clé `Bumblefuck`).
+- Son butin de la page (WikiLoot, additif) s'applique désormais au boss.
+
 ### Blocs fabriqués (20/11, `tools/gen_items.py`)
 
 - **[technique]** Les blocs qu'une recette du wiki fabrique et dont le wiki montre le bloc posé sont générés comme les

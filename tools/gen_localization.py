@@ -161,6 +161,14 @@ def main():
         if not title.startswith("_") and key:
             changed[key] = (strings[key], title)
 
+    # Noms seuls (glossary.json -> nameOnly, 03/12) : la page du boss porte un autre nom (redirection « The Dragonfolly » ->
+    # « The Magnificent Lightning Avian »), mais ses objets gardent le leur (Dragonfolly Mask...) : seul le nom de la classe
+    for title, classes in glossary.get("nameOnly", {}).items():
+        for cls in ([classes] if isinstance(classes, str) else classes):
+            key = by_class.get(cls)
+            if not title.startswith("_") and key:
+                changed[key] = (strings[key], title)
+
     # Objets de lore : nom du tableau de la page « Lore items » (tools/lore_items.py), y compris quand Calamity a
     # réécrit le lore sous un autre nom (LoreArchmage -> « Cryogen »). Les renommages du glossaire passent ensuite
     # (lore du Ravager : « Meatmetal Sans », décision du 21/10)

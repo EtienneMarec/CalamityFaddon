@@ -2,7 +2,7 @@
 
 _Généré par `tools/gen_localization.py`._
 
-364 textes modifiés, dont 245 noms.
+357 textes modifiés, dont 241 noms.
 
 Noms officiels conservés car ils ont encore leur page sur le wiki : Uelibloom Brick Wall, Hide of Astrum Deus, Uelibloom Brick, Realm Ravager, going rogue, goes rogue, gone rogue, went rogue, go rogue.
 
@@ -73,12 +73,9 @@ Noms officiels conservés car ils ont encore leur page sur le wiki : Uelibloom B
 | `NPCs.DraconicSwarmer.DisplayName` | Draconic Swarmer | Tempest Toddler |
 | `NPCs.WildBumblebirb.DisplayName` | Draconic Swarmer | Tempest Toddler |
 | `NPCs.Bumblefuck2.DisplayName` | Draconic Swarmer | Tempest Toddler |
-| `Items.Lore.LoreDragonfolly.DisplayName` | Dragonfolly | The The Magnificent Lightning Avian |
 | `NPCs.Dragonfolly.DisplayName` | Dragonfolly | The Magnificent Lightning Avian |
 | `NPCs.Bumblefuck.DisplayName` | Dragonfolly | The Magnificent Lightning Avian |
-| `Items.Armor.Vanity.BumblefuckMask.DisplayName` | Dragonfolly Mask | The Magnificent Lightning Avian Mask |
-| `Items.Placeables.DragonfollyRelic.DisplayName` | Dragonfolly Relic | The Magnificent Lightning Avian Relic |
-| `Items.Placeables.DragonfollyTrophy.DisplayName` | Dragonfolly Trophy | The Magnificent Lightning Avian Trophy |
+| `Items.Lore.LoreDragonfolly.DisplayName` | Dragonfolly | The Dragonfolly |
 | `Items.Ammo.DryadsTear.DisplayName` | Dryad's Tear | Terra Bullet |
 | `NPCs.EbonianPaladin.DisplayName` | Ebonian Paladin | Ebonian Slime God |
 | `NPCs.SplitEbonianPaladin.DisplayName` | Ebonian Paladin | Ebonian Slime God |
@@ -220,7 +217,6 @@ Noms officiels conservés car ils ont encore leur page sur le wiki : Uelibloom B
 | `Items.TreasureBags.AstrumDeusBag.DisplayName` | Treasure Bag (Astrum Deus) | Treasure Bag (Astral Deus) |
 | `Items.TreasureBags.CalamitasCloneBag.DisplayName` | Treasure Bag (Calamitas Clone) | Treasure Bag (Calamitas) |
 | `Items.TreasureBags.RavagerBag.DisplayName` | Treasure Bag (Ravager) | Treasure Bag (Meatmetal Sans) |
-| `Items.TreasureBags.DragonfollyBag.DisplayName` | Treasure Bag (The Dragonfolly) | Treasure Bag (The The Magnificent Lightning Avian) |
 | `Items.TreasureBags.YharonBag.DisplayName` | Treasure Cache (Yharon) | Treasure Bag (Jungle Dragon, Yharon) |
 | `Items.Weapons.Rogue.TwistingThunder.DisplayName` | Twisting Thunder | Deific Thunderbolt |
 | `Items.Materials.UelibloomBar.DisplayName` | Uelibloom Bar | Tarragon Bar |

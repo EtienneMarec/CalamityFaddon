@@ -2,7 +2,7 @@
 
 _Généré par l'auto-test._ Contenu pas encore créé, ou nom différent.
 
-## PNJ (42)
+## PNJ (41)
 
 - Aetherial Guardian, Olistene
 - Amazon
@@ -36,7 +36,6 @@ _Généré par l'auto-test._ Contenu pas encore créé, ou nom différent.
 - Soul of the Eternal Intellect of Infinite Verboten Knowledge
 - The Cauldron
 - The Fallen Ascended Master, Xeroc
-- The Magnificent Lightning Avian
 - The Rot
 - The Starborn Moth
 - The Unimaginable Deity, Yald'xoroath
