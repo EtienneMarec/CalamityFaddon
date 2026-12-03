@@ -218,6 +218,18 @@
    ]
   },
   {
+   "name": "AntlionBar",
+   "displayName": "Antlion Bar",
+   "page": "Antlion Bar.txt",
+   "width": 36,
+   "height": 26,
+   "frames": 1,
+   "ticksPerFrame": 5,
+   "rare": 1,
+   "maxStack": 9999,
+   "value": 2500
+  },
+  {
    "name": "AntlionOre",
    "displayName": "Antlion Ore",
    "page": "Antlion Ore.txt",

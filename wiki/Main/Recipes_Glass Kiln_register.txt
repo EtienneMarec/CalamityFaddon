@@ -1,0 +1,10 @@
+{{recipes/register/note}}<!--
+
+ ============ Glass Kiln ============
+
+-->{{recipes/register
+| station = Glass Kiln
+| result = Antlion Bar | amount = 1
+| Antlion Ore | 25
+}}<!--
+-->

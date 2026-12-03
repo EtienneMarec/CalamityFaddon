@@ -909,6 +909,9 @@ namespace CalamityFandom.Common.Debug
             // Coverings (01/12, lot 11)
             foreach (string w in new[] { "Determination Breaker", "Brain of the Legendary", "Jewel Core", "Void Artifact", "Butcher's Glove" })
                 Expect(WikiRecipes.ResolveItem(w) > 0, $"{w} trouvable par son nom");
+            // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
+            int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
+            Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");
             // Debuffs du 03/12 : Defiled One, Eradication, Flight Curse, Omnislime, Punishment
             foreach (string b in new[] { "DefiledOne", "Eradication", "FlightCurse", "Omnislime", "Punishment" })
                 Expect(ModContent.TryFind<ModBuff>("CalamityFandom", b, out _), $"debuff {b}");

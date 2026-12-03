@@ -3701,6 +3701,15 @@ Mode, Goopocalypse, Profaned Desert...) ne sont pas encore faites (utilisables a
   Infection (debuff de Calamity existant), cooldowns (système de Calamity).
 - Les deux modes.
 
+### Antlion Bar (03/12)
+
+- [choix] La page dit « 25 Antlion Ore au Glass Kiln » mais aucun registre ne contient la recette : ajoutée à notre wiki
+  (`wiki/Main/Recipes_Glass Kiln_register.txt`, nouveau registre). [technique] `gen_items.py` prend aussi les barres
+  fabriquées sans image posée (matériau qui ne se pose pas).
+- Steam Geyser : tuile de Calamity (`Tiles/Abyss/SteamGeyser`), déjà dans le jeu. Darksand, Skylac Crystal, Reinforced
+  Acidplate/Noctiplate, Field Generator : pages historiques sans source ni recette, laissés de côté. Primordial Ore : avec
+  le Caelus.
+
 ### Blocs fabriqués (20/11, `tools/gen_items.py`)
 
 - **[technique]** Les blocs qu'une recette du wiki fabrique et dont le wiki montre le bloc posé sont générés comme les

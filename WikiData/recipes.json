@@ -43056,6 +43056,22 @@
    "page": "Recipes_Furnace_register.txt"
   },
   {
+   "result": "Antlion Bar",
+   "amount": 1,
+   "stations": [
+    "Glass Kiln"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Antlion Ore"
+     ],
+     "stack": 25
+    }
+   ],
+   "page": "Recipes_Glass Kiln_register.txt"
+  },
+  {
    "result": "The sword is inside the core",
    "amount": 1,
    "stations": [

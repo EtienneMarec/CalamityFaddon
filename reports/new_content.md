@@ -760,7 +760,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Aether Dirt
 - [x] Alloy Bar
 - [x] Angelinite Ore
-- [ ] Antlion Bar
+- [x] Antlion Bar
 - [x] Antlion Ore
 - [x] Apocalyptic Bar
 - [x] Apocalyptic Ore
