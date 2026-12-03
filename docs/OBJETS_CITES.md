@@ -182,6 +182,7 @@ aussi pour eux ?
 | Void Biscuit | Voidseer Mole (lâché) | nourriture : Well Fed 10 min + immunité au Void | familier : petite taupe |
 | Dimensional Communication Transfer Device / Emergency Transfer Machine / Emergency Cortex Transfer Machine | AX-P03 (procédure d'invocation) | avec le boss AX-P03 | rien avant le boss |
 | Honey Splashers | The Plaguebringer Goliath (conseil) | accessoire : bottes qui laissent du miel (comme les Honey Balloons) | rien |
+| Suspicious Crate | Town Slimes (l'ouvrir dans le Sulphurous Sea après l'Aquatic Scourge libère le Toxic Slime) | caisse de pêche rare du Sulphurous Sea (après l'Aquatic Scourge), butin de l'Abyssal Crate + le Toxic Slime | pas d'objet : n'importe quelle Abyssal Crate ouverte là-bas suffit (fait ainsi en attendant) |
 
 Écartés (référence à une autre œuvre) : Defender's Crest et Isma's Grove (Dung Defender = Hollow Knight).
 

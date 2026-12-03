@@ -3938,6 +3938,29 @@ Wrath Potion, Rage Potion (5-15, 50 % chacun), 50-99 Sea Prism, 10-20 pièces d'
   fermé se casse en Forgotten Chest.
 - Les deux modes.
 
+### Town Slimes et Strange Meteorite (03/12, `Content/NPCs/TownSlimes/TownSlimes.cs`)
+
+Six slimes de ville (Ninja Slime, Cataraslime, Astro Slime, Toxic Slime, Stiriatic Slime, Threatening Slime) : PNJ de
+ville comme ceux de Terraria (maison, carte, caresses), noms et répliques de la page ; débloqués une fois par monde par
+l'événement de la page, puis ils reviennent comme les autres PNJ. Strange Meteorite : tombe la nuit dans l'Astral
+Infection (pas pendant un boss), 9999 dégâts aux ennemis touchés, flotte un peu au-dessus du sol ; le casser libère
+l'Astro Slime.
+
+- [choix, à valider] Les six dans les deux modes (la page dit « three / {{fantag}} six » sans dire lesquels).
+- [choix] L'événement fait apparaître le slime sur place, ou transforme la créature visée (Blight Slime touché par un
+  Shuriken, Stiriatic Walkie, slime de ville sous Eradication), s'il n'existe pas déjà.
+- [choix] Cataraslime : 1 chance sur 20 par slime (IA de slime) tué pendant une Blood Moon en Revengeance.
+- [choix] Toxic Slime : la « Suspicious Crate » n'a pas de page ; en attendant la décision (`docs/OBJETS_CITES.md`), toute
+  Abyssal Crate (Sulphurous Crate de Calamity) ouverte dans le Sulphurous Sea après l'Aquatic Scourge.
+- [choix] Stiriatic Slime : une Stiriatic Bar au sol (jetée) qui touche un Stiriatic Walkie, consommée.
+- [choix] Threatening Slime : Eradication sur un slime de ville, quelle qu'en soit la source ; aucune arme du wiki faite
+  ne l'inflige pour l'instant (AAMG « Disperse », OPFT « Sublimate » : pas de sprite).
+- [choix] Strange Meteorite : 1 chance sur 20 000 par image et par joueur dans l'Astral Infection la nuit, un seul en vol,
+  aucun autre posé à moins de 200 blocs ; tombe à 40-70 blocs du joueur ; se pose en tuile 2×2 lumineuse (sans objet,
+  cassable à la main) ; s'il ne trouve pas de place, il disparaît.
+- [technique] Une seule image par slime sur le wiki : dessinée écrasée au sol et étirée en l'air ; icônes de carte du
+  wiki ; PNJ de 250 PV, 15 défense.
+
 ### Blocs fabriqués (20/11, `tools/gen_items.py`)
 
 - **[technique]** Les blocs qu'une recette du wiki fabrique et dont le wiki montre le bloc posé sont générés comme les

@@ -1042,7 +1042,24 @@ Lot du 03/12 (40) : Sea-Imbued Key, Forgotten Chest
       des potions/objets au hasard
 - [ ] Recette de la clé à l'Eutrophic Shelf ; le coffre se pose et s'utilise comme un coffre normal
 
+## 71. Lot du 03/12 (41) : Town Slimes et Strange Meteorite
+
+Lot du 03/12 (41) : Shuriken, Abyssal Crate, Stiriatic Bar
+
+- [ ] Strange Meteorite : la nuit dans l'Astral Infection (Hardmode), il en tombe un de temps en temps (~5 min) qui tue les
+      ennemis touchés ; posé, il flotte un peu et brille ; le casser libère l'**Astro Slime**
+- [ ] **Ninja Slime** : un Shuriken lancé sur un Blight Slime le transforme ; **Cataraslime** : 1 slime tué sur 20 pendant
+      une Blood Moon en Revengeance ; **Toxic Slime** : ouvrir une Abyssal Crate dans le Sulphurous Sea après l'Aquatic
+      Scourge ; **Stiriatic Slime** : jeter (Q) une Stiriatic Bar sur un Stiriatic Walkie ; **Threatening Slime** : un
+      slime de ville qui subit Eradication (pas d'arme pour l'instant : Fandom Test Vial ne vise que les ennemis)
+- [ ] Une fois débloqués : ils emménagent comme les slimes de ville (carte, caresses), noms et répliques de la page ; ils
+      sautillent (une seule image sur le wiki)
+
 ## Décisions en attente (pas des tests)
+
+- [ ] (03/12) **Town Slimes** : la page dit « three / {{fantag}} six » sans dire lesquels sont d'un addon. Les six sont
+      faits dans les deux modes ; à garder, ou trois seulement en Full Fandom (lesquels ?) ? Toxic Slime : la « Suspicious
+      Crate » n'a pas de page (A/B dans `docs/OBJETS_CITES.md`, section 9).
 
 - [ ] (03/12) **Devil of Vehemence** : Taming proposé (la toucher avec 5 Love Potions lancées ; 3 en Calamity++) ;
       recette de la Vehement Prayer inventée (5 Entropic Bar + 10 Ashes of Annihilation à l'Altar of the Accursed).

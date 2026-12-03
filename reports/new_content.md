@@ -1243,7 +1243,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [ ] The True Jewel — addon: Calamity: Tales of the Aquatic
 - [ ] The Turtle
 - [ ] Town NPCs — pas de sprite; addon: Apotheosis and Friends, Calamity: Community Remix, Calamity: Tales of the Aquatic, Sloome, Tranquility Mod
-- [ ] Town Slimes — pas de sprite
+- [x] Town Slimes — pas de sprite
 - [ ] Void Man — addon: Tranquility Mod
 - [ ] Voidseer Mole
 - [ ] Wet Rat — addon: Calamity: Tales of the Aquatic
@@ -1274,7 +1274,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [ ] Portative Forging Station — pas de sprite; addon: Tranquility Mod
 - [ ] Pots — pas de sprite
 - [x] Scroll Press — addon: Deimos, the Starborn Princess
-- [ ] Strange Meteorite
+- [x] Strange Meteorite
 - [ ] Tables (CTotA) — pas de sprite; addon: Calamity: Tales of the Aquatic
 - [ ] Work Benches (CTotA) — pas de sprite; addon: Calamity: Tales of the Aquatic
 - [x] Wulfrum Signal Transmitter

@@ -964,6 +964,13 @@ namespace CalamityFandom.Common.Debug
             int seaKey = WikiRecipes.ResolveItem("Sea-Imbued Key");
             Expect(seaKey == ModContent.ItemType<Content.Tiles.SunkenSea.SeaImbuedKey>() && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == seaKey), "recette de la Sea-Imbued Key");
             Expect(WikiRecipes.ResolveItem("Forgotten Chest") == ModContent.ItemType<Content.Tiles.SunkenSea.ForgottenChest>(), "Forgotten Chest trouvable par son nom");
+            // Town Slimes (03/12) : six slimes de ville et le Strange Meteorite
+            foreach (var slime in new[] { ModContent.NPCType<Content.NPCs.TownSlimes.NinjaSlime>(), ModContent.NPCType<Content.NPCs.TownSlimes.Cataraslime>(),
+                ModContent.NPCType<Content.NPCs.TownSlimes.AstroSlime>(), ModContent.NPCType<Content.NPCs.TownSlimes.ToxicSlime>(),
+                ModContent.NPCType<Content.NPCs.TownSlimes.StiriaticSlime>(), ModContent.NPCType<Content.NPCs.TownSlimes.ThreateningSlime>() })
+                Expect(NPCID.Sets.IsTownSlime[slime] && ContentSamples.NpcsByNetId[slime].townNPC, $"slime de ville {Lang.GetNPCNameValue(slime)}");
+            Expect(WikiNames.FindNPCs("Stiriatic Walkie").Count > 0 && WikiRecipes.ResolveItem("Stiriatic Bar") > 0, "Stiriatic Walkie et Stiriatic Bar (Stiriatic Slime)");
+            Expect(ModContent.TryFind<ModItem>("CalamityMod", "SulphurousCrate", out _), "caisse du Sulphurous Sea (Toxic Slime)");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");

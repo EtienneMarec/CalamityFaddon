@@ -7549,6 +7549,10 @@ Projectiles: {
 	WinterSoldierClone: {
 		DisplayName: Winter Soldier
 	}
+
+	StrangeMeteoriteFall: {
+		DisplayName: Strange Meteorite
+	}
 }
 
 Stamina.Gauge: Stamina: {0}/{1}
@@ -9006,6 +9010,57 @@ NPCs: {
 
 	CalamityLantern.DisplayName: Calamity Lantern
 	VehementImp.DisplayName: Vehement Imp
+
+	NinjaSlime: {
+		DisplayName: Ninja Slime
+		Bestiary: A slime that took up the way of the shuriken after one too many hits on a Blight Slime.
+		Quote0: Gooyah!
+		Quote1: Splitch splotch!
+		Quote2: Squaaargh!
+	}
+
+	Cataraslime: {
+		DisplayName: Cataraslime
+		Bestiary: Born from the blood of a slime slain under a crimson moon.
+		Quote0: Bwoowd...
+		Quote1: stawb stawb stawb
+		Quote2: Deawd...
+	}
+
+	AstroSlime: {
+		DisplayName: Astro Slime
+		Bestiary: It came down with a Strange Meteorite and decided to stay.
+		Quote0: Bwewewowowo broooing
+		Quote1: Zip zippity zip slip slorp
+		Quote2: ... .-.. ..- .-. .--. / ... .-.. --- .-. .--.
+	}
+
+	ToxicSlime: {
+		DisplayName: Toxic Slime
+		Bestiary: Found curled up in a crate fished from the Sulphurous Sea.
+		Quote0: Spllllblblbl...
+		Quote1: CHOMP!!
+		Quote2: Schlop shlop slup
+	}
+
+	StiriaticSlime: {
+		DisplayName: Stiriatic Slime
+		Bestiary: A Stiriatic Walkie that got a Stiriatic Bar thrown at it. It has not recovered.
+		Quote0: Wulp, wulp :(
+		Quote1:
+			'''
+			'crying'
+			'''
+		Quote2: owww :(
+	}
+
+	ThreateningSlime: {
+		DisplayName: Threatening Slime
+		Bestiary: A town slime that survived Eradication and came out armed.
+		Quote0: pew pew pew pew
+		Quote1: boom
+		Quote2: ratatatatatatata
+	}
 }
 
 Proficiency: {
@@ -9751,6 +9806,8 @@ Tiles: {
 		MapEntry0: Forgotten Chest
 		MapEntry1: Locked Forgotten Chest
 	}
+
+	StrangeMeteoriteTile.MapEntry: Strange Meteorite
 }
 
 Keybinds: {
