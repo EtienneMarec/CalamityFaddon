@@ -913,9 +913,9 @@ namespace CalamityFandom.Common.Debug
             foreach (string w in new[] { "Li'l Mine", "Bundle o' Bones", "Pine's Penetrator" })
                 Expect(WikiRecipes.ResolveItem(w) > 0, $"{w} trouvable par son nom");
             Expect(WikiLoot.Added.Any(a => a.what.Contains("Li'l Mine")), "The Plaguebringer Goliath lâche la Li'l Mine");
-            var generalShop = new Item[40];
-            ModContent.GetInstance<Content.NPCs.TheGeneral.TheGeneral>().ModifyActiveShop("Shop", generalShop);
-            Expect(generalShop.Any(i => i != null && i.type == ModContent.ItemType<Content.Items.Weapons.Lot1203.PinesPenetrator>()), "The General vend le Pine's Penetrator");
+            var generalShop1203 = new Item[40];
+            ModContent.GetInstance<Content.NPCs.TheGeneral.TheGeneral>().ModifyActiveShop("Shop", generalShop1203);
+            Expect(generalShop1203.Any(i => i != null && i.type == ModContent.ItemType<Content.Items.Weapons.Lot1203.PinesPenetrator>()), "The General vend le Pine's Penetrator");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");
