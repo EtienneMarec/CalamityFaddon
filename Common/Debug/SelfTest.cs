@@ -971,6 +971,10 @@ namespace CalamityFandom.Common.Debug
                 Expect(NPCID.Sets.IsTownSlime[slime] && ContentSamples.NpcsByNetId[slime].townNPC, $"slime de ville {Lang.GetNPCNameValue(slime)}");
             Expect(WikiNames.FindNPCs("Stiriatic Walkie").Count > 0 && WikiRecipes.ResolveItem("Stiriatic Bar") > 0, "Stiriatic Walkie et Stiriatic Bar (Stiriatic Slime)");
             Expect(ModContent.TryFind<ModItem>("CalamityMod", "SulphurousCrate", out _), "caisse du Sulphurous Sea (Toxic Slime)");
+            // Mega Flocko et Green Phantom (03/12)
+            Expect(WikiNames.FindNPCs("Mega Flocko").Contains(ModContent.NPCType<Content.NPCs.Lot1203.MegaFlocko>())
+                && WikiNames.FindNPCs("Green Phantom").Contains(ModContent.NPCType<Content.NPCs.Lot1203.GreenPhantom>()), "Mega Flocko et Green Phantom trouvés par leur nom");
+            Expect(ModContent.TryFind<ModNPC>("CalamityMod", "PhantomSpirit", out var phantom) && phantom.Name.StartsWith("PhantomSpirit"), "Phantom Spirit de Calamity (Green Phantom)");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");

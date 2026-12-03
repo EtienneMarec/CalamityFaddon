@@ -9061,6 +9061,15 @@ NPCs: {
 		Quote1: boom
 		Quote2: ratatatatatatata
 	}
+
+	MegaFlocko: {
+		DisplayName: Mega Flocko
+		Bestiary: A colossal snowflake that drifts through the Frost Moon, flinging shards of ice at anyone it spots.
+	}
+	GreenPhantom: {
+		DisplayName: Green Phantom
+		Bestiary: Ough, I'm so green... A spirit born from a spirit born from a spirit, it drifts aimlessly and hurls ghost skulls.
+	}
 }
 
 Proficiency: {

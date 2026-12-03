@@ -213,7 +213,9 @@ namespace CalamityFandom.Content.NPCs.Lot1130
             if (player < 0 || !Main.player[player].ZoneDungeon || Main.rand.NextFloat() >= (Main.expertMode ? 0.01f : 0.0025f))
                 return;
             int type = Main.rand.NextBool(10) ? ModContent.NPCType<GlisteningSpirit>() : ModContent.NPCType<GildedSpirit>();
-            NPC.NewNPC(npc.GetSource_Death(), (int)npc.Center.X, (int)npc.Center.Y, type);
+            // Né d'un Phantom Spirit : ai[3] = 1 (sa mort libère un Green Phantom, Content/NPCs/Lot1203/WanderingShooters.cs)
+            NPC.NewNPC(npc.GetSource_Death(), (int)npc.Center.X, (int)npc.Center.Y, type, 0, 0f, 0f, 0f,
+                Lot1203.GreenPhantomSpawn.IsPhantomSpirit(npc) ? 1f : 0f);
         }
     }
 

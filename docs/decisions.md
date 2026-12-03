@@ -3966,6 +3966,21 @@ l'Astro Slime.
 - [technique] Une seule image par slime sur le wiki : dessinée écrasée au sol et étirée en l'air ; icônes de carte du
   wiki ; PNJ de 250 PV, 15 défense.
 
+### Mega Flocko et Green Phantom (03/12, `Content/NPCs/Lot1203/WanderingShooters.cs`)
+
+Les deux pages disent la même chose : l'ennemi « moves slowly in random patterns, launching X at players if it spots
+them ». Stats, sons, immunités et butin des infobox ; les deux modes.
+
+- **[choix]** Errance : nouveau cap au hasard toutes les 2 à 4 s (2 px/image pour le Mega Flocko, 1,6 pour le Green
+  Phantom), retour vers le joueur au-delà de 40 blocs ; vol à travers les blocs. Tir toutes les 2 s sur un joueur en vue
+  à moins de 50 blocs ; dégâts des projectiles : la moitié des dégâts de contact.
+- **[choix]** Mega Flocko : 3 éclats de glace de l'Ice Queen en éventail ; apparition pendant la Frost Moon dans la neige
+  (poids 0,1). Hitbox 260×220 pour un sprite du wiki de 370×313 (gros flocon).
+- **[choix]** Green Phantom : âmes perdues du Ragged Caster (« ghost skulls »), teinte verte et lumière verte. Il naît de
+  la mort d'un Gilded / Glistening Spirit qui est lui-même né de la mort d'un Phantom Spirit (Calamity) ; la page ajoute
+  « Phantom Spirit né d'un Dungeon Spirit », ce que Calamity ne fait jamais : pas exigé.
+- **[technique]** Bannière « yes » sur les pages : pas de bannières pour nos ennemis (comme les autres lots).
+
 ### Blocs fabriqués (20/11, `tools/gen_items.py`)
 
 - **[technique]** Les blocs qu'une recette du wiki fabrique et dont le wiki montre le bloc posé sont générés comme les

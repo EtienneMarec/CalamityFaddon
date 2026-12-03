@@ -1295,8 +1295,8 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [ ] Dung Defender
 - [x] Exo Avalon
 - [ ] Giant Skeleton
-- [ ] Green Phantom
-- [ ] Mega Flocko
+- [x] Green Phantom
+- [x] Mega Flocko
 - [ ] Mud Cannon — pas de sprite
 - [ ] Sanity — pas de sprite
 - [ ] Spectral Feather

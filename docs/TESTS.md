@@ -1057,6 +1057,16 @@ Lot du 03/12 (41) : Shuriken, Abyssal Crate, Stiriatic Bar
 - [ ] Une fois débloqués : ils emménagent comme les slimes de ville (carte, caresses), noms et répliques de la page ; ils
       sautillent (une seule image sur le wiki)
 
+## 72. Lot du 03/12 (42) : Mega Flocko et Green Phantom
+
+Pas d'objet. Apparitions rares : un outil de spawn (Cheat Sheet, Hero's Mod) aide.
+
+- [ ] **Mega Flocko** (Frost Moon, neige) : énorme flocon qui erre lentement et lance 3 éclats de glace quand il voit le
+      joueur ; 800 PV (1600 en Expert), 1 de défense ; immunisé à Frozen, Frostburn, Kami Flu ; butin : Snowball
+- [ ] **Green Phantom** (Donjon, après Polterghast) : un Phantom Spirit tué a 0,25 % de chances (1 % en Expert) de
+      faire naître un Gilded Spirit ; tuer ce Gilded Spirit-là fait apparaître le Green Phantom, fantôme vert qui erre et lance des âmes
+      perdues ; 1200 PV, 23 de défense ; butin : os, crânes, Carton of Milk (500-700)
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (03/12) **Town Slimes** : la page dit « three / {{fantag}} six » sans dire lesquels sont d'un addon. Les six sont
