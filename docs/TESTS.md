@@ -1399,6 +1399,15 @@ Lot du 03/12 (70) : Giant Shell, Flame-Licked Shell, Panic Necklace
       dégâts, 4 s d'immunité à la lave, plus de parade ; touché → Shell Speed Boost et -18 défense les 3 premières s.
       Avec la Panic Necklace en plus : pas de Shell Speed Boost. **Calamity++** : les deux coquilles de Calamity, inchangées
 
+## 101. Lot du 03/12 (71) : Wulfrum Armor (version du wiki)
+
+Lot du 03/12 (71) : Wulfrum Hat & Goggles, Wulfrum Jacket, Wulfrum Overalls, Wulfrum Metal Scrap
+
+- [ ] **Full Fandom** : infobulles du wiki ; Hat 0 défense, +10 % de dégâts des sbires ; Jacket +5 % de réduction des
+      dégâts (plus de sbire en plus) ; Overalls +5 % de vitesse ; ensemble : « +1 minion slot » en tête du bonus, 1 sbire
+      de plus. Bastion (coûte une scrap) : +13 défense, pas de réduction des dégâts en plus ; canon à 10 dégâts.
+      **Calamity++** : l'armure de Calamity inchangée
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (03/12) **Town Slimes** : la page dit « three / {{fantag}} six » sans dire lesquels sont d'un addon. Les six sont
@@ -1447,6 +1456,9 @@ Lot du 03/12 (70) : Giant Shell, Flame-Licked Shell, Panic Necklace
 - [ ] (03/12) **Giant Shell et Flame-Licked Shell** : comportement du wiki (Shell Speed Boost au coup reçu, épines,
       lenteur) en Full Fandom seulement, Calamity++ garde la ruée ralentie et la parade de Calamity (comme la Slime
       Puppet Staff). D'accord, ou le wiki dans les deux modes ?
+
+- [ ] (03/12) **Wulfrum Armor** : la page décrit l'armure Wulfrum de Calamity telle qu'elle était peu après 2.0.1.005
+      (bonus répartis autrement, Bastion +13 défense, canon 10 dégâts) : fait en Full Fandom seulement. D'accord ?
 
 - [ ] (03/12) **Ceasing Void** : Taming proposé (le faire percuter 20 murs à pleine course ; 10 en Calamity++).
 

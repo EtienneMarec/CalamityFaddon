@@ -10717,6 +10717,13 @@ FandomShells: {
 		'''
 }
 
+WulfrumFandom: {
+	SetBonus: +1 minion slot
+	Hat: 10% increased minion damage
+	Jacket: 5% increased damage reduction
+	Overalls: Movement speed increased by 5%
+}
+
 Keybinds: {
 	AbysscentGuard.DisplayName: Abysscent Guard
 	ScrollAbility.DisplayName: Scroll Ability

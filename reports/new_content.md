@@ -1380,7 +1380,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Wulfrum Hardhat
 - [x] Wulfrum Lenses
 - [x] Wulfrum Mining Helmet
-- [ ] Wulfrum armor
+- [x] Wulfrum armor
 
 ## Slime (16)
 

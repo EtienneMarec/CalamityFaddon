@@ -1111,6 +1111,9 @@ namespace CalamityFandom.Common.Debug
                 .Any(r => { var l = new List<DropRateInfo>(); r.ReportDroprates(l, new DropRateInfoChainFeed(1f)); return l.Any(d => d.itemId == ModContent.ItemType<Content.Items.Weapons.Lot1203.PGDR>()); }), "P.G.D.R. dans le butin de Thanatos");
             // Shell Speed Boost (03/12) : trouvé par sa page ; coquilles du wiki en Full Fandom seulement
             Expect(ModContent.TryFind<ModBuff>("CalamityFandom", "ShellSpeedBoost", out _), "Shell Speed Boost chargé");
+            // Wulfrum Armor (03/12) : version du wiki en Full Fandom seulement (Hat 0 défense, canon 10 dégâts)
+            Expect((ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Armor.Wulfrum.WulfrumHat>()].defense == 0) == FandomMode.IsFull, "Wulfrum Hat : 0 défense en Full Fandom seulement");
+            Expect((ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Armor.Wulfrum.WulfrumFusionCannon>()].damage == 10) == FandomMode.IsFull, "Fusion cannon : 10 dégâts en Full Fandom seulement");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");

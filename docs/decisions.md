@@ -4450,6 +4450,18 @@ Shell : ruée ralentie de 10 % jusqu'au premier coup ; Flame-Licked Shell : para
 - **[choix]** Buff : 5 s (infobox), +90 % de vitesse ; avec la Flame-Licked Shell, -18 défense pendant les 3 premières
   secondes (infobulle : « for 3 seconds »). Pas de buff si un accessoire donne Panic! (`player.panic`).
 
+### Wulfrum Armor, version du wiki (03/12, `Content/Items/Armor/WulfrumFandom.cs`)
+
+Page « Wulfrum Armor » (la nouvelle armure de Calamity ; les anciennes pièces sont le lot AM) : ses valeurs sont celles
+d'une version de Calamity d'après 2.0.1.005 (infobulles de `data/old_tooltips.json`).
+
+- **[choix]** **Full Fandom seulement** (à trancher) : Hat & Goggles 0 défense et +10 % de dégâts des sbires, Jacket
+  +5 % de réduction des dégâts (au lieu d'un sbire), Overalls +5 % de vitesse (au lieu de +5 % de dégâts des sbires) ;
+  ensemble +1 sbire ; Bastion +13 défense sans les +10 % de réduction des dégâts ; Experimental Wulfrum Fusion Array 10
+  dégâts. Infobulles des pièces remplacées par celles du wiki ; « +1 minion slot » ajouté en tête du bonus d'ensemble.
+- **[technique]** Activation du Bastion : celle de Calamity (touche du bonus d'ensemble ou double appui vers le bas
+  selon sa configuration ; une Wulfrum Metal Scrap consommée, comme la page).
+
 ### Ogswarm et Darkscule (03/12, `Content/NPCs/Ogswarm/Ogswarm.cs`)
 
 Paliers, chances et message de la page ; les deux modes. Ennemis : ceux de la page qui existent (Ogsculian, Nightmare et
