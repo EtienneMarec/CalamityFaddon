@@ -629,7 +629,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 
 - [x] Aegis Core — addon: Calamity: Tales of the Aquatic
 - [x] Ancient Essence of Merge — addon: Calamity: Tales of the Aquatic
-- [ ] Aquatic Shardstone — addon: Calamity: Tales of the Aquatic
+- [x] Aquatic Shardstone — addon: Calamity: Tales of the Aquatic
 - [x] Arcanoid Orb — addon: Calamity: Tales of the Aquatic
 - [x] Arcanum of the Void
 - [x] Archangel Wings
@@ -702,11 +702,11 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Prehistoric Tablet
 - [x] Psychotic Amulet
 - [x] Quantum Flahium Ejection Device
-- [ ] Quantum Flahium Militia Device
+- [x] Quantum Flahium Militia Device
 - [x] Quantum Flahium Shock Device
 - [x] Quantum Flahium Transcendental Device
 - [x] Quiver of Madness — addon: Calamity: Community Remix
-- [ ] Rampart of Deicide — addon: Calamity: Tales of the Aquatic
+- [x] Rampart of Deicide — addon: Calamity: Tales of the Aquatic
 - [x] Ravenous Soul Artifact
 - [x] Red Bow
 - [x] Red Wings
@@ -738,7 +738,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] The Everquartz — stub; addon: Catalyst
 - [x] The Godfather — addon: Calamity: Community Remix
 - [x] The Progression — addon: Calamity: Tales of the Aquatic
-- [ ] The Verboten One — addon: Calamity: Community Remix
+- [x] The Verboten One — addon: Calamity: Community Remix
 - [x] Thrower's Gauntlet — addon: Calamity: Community Remix
 - [x] Treasured Family Pendant — addon: Calamity: Community Remix
 - [x] Tree-Crown Wings
@@ -1222,7 +1222,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 
 ## NPC (27)
 
-- [ ] Agent
+- [x] Agent
 - [ ] Arc
 - [ ] Archivist — addon: Calamity: Distorted Memories
 - [ ] Brimstone Elemental (Town NPC) — stub; addon: Tranquility Mod

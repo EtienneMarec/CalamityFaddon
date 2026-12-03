@@ -49,29 +49,20 @@ _Généré par l'auto-test._ Contenu pas encore créé, ou nom différent.
 - XC-39 "Oizys"
 - Youkai Miko
 
-## Objets (24)
+## Objets (15)
 
 - AAMG "Disperse"
-- Aegis Core
 - Aquatic Shardstone
 - Bloodinator 1
-- Bundle o' Bones
 - Deadflower
 - Divine Hunters Staff
 - Edgeterrence
 - Genisis
-- Gift of the Red
 - God's Paranoia
 - HPST "Malign"
-- Li'l Mine
 - Onyx Overlord's Gunsaw
 - OPFT "Sublimate"
 - P.G.D.R.
-- Pine's Penetrator
 - Plagued Minecart
-- Quantum Flahium Militia Device
-- Rampart of Deicide
 - Rusty Flamethrower
-- The Inflator's Controller
-- The Verboten One
 - UserGrahkon/Sandbox

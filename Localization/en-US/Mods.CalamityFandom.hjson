@@ -6477,6 +6477,62 @@ Items: {
 		DisplayName: Plague Torch
 		Tooltip: ""
 	}
+
+	TheVerbotenOne: {
+		DisplayName: The Verboten One
+		Tooltip:
+			'''
+			"The End"
+			Provides all effects of its ingredients
+			Perfectly balanced. [c/515151:no it isn't]
+			'''
+	}
+
+	RampartofDeicide: {
+		DisplayName: Rampart of Deicide
+		Tooltip:
+			'''
+			25 defense
+			10% increased damage reduction
+			Summons a swarm of little blood demons and increases length of invincibility after taking damage
+			Heavily increases damage reduction after invincibility has run out
+			Grants immunity to knockback
+			Click to cause a sanguine explosion, inflicting Hemophilia
+			Creates 2 sanguine auras that decrease the enemy's defense
+			A demon is summoned to attack enemies inside the auras
+			Flesh Demon punches enemies, filling up the Rage meter, and Blood Demon grabs them, dealing overtime damage and filling up the Adrenaline meter
+			Demons switch places every 4 seconds
+			Rage and Adrenaline fill up slower
+			'''
+	}
+
+	QuantumFlahiumMilitiaDevice: {
+		DisplayName: Quantum Flahium Militia Device
+		Tooltip:
+			'''
+			Increased max minions by 6, does not stack with downgrades
+			Increases max number of sentries by 3
+			55% increased summon damage
+			Increases whip range by 50% and speed by 25%
+			All whips have a 10% summon tag critical strike chance
+			Effects of Phantomic Soul Artifact
+			Increased minion knockback
+			Minions inflict Flahmes
+			Minions spawn damaging sparks on enemy hits
+			'''
+	}
+
+	AquaticShardstone: {
+		DisplayName: Aquatic Shardstone
+		Tooltip:
+			'''
+			Striking an enemy with ranged damage reveals the shattered shadow of its soul
+			Continuously dealing ranged damage to the enemy strengths the shadow
+			The shadow bursts out if the enemy was killed or not hit in a while
+			Summons a stronger shadow of your own soul that fires lasers after taking damage
+			There can be only 4 shadows of your enemies' and 2 of your own soul present at the same time
+			'''
+	}
 }
 
 Projectiles: {
@@ -7452,6 +7508,30 @@ Projectiles: {
 
 	BoneShard: {
 		DisplayName: Bone
+	}
+
+	DeicideDemon: {
+		DisplayName: Demon
+	}
+
+	RampartBloodDemon: {
+		DisplayName: Little Blood Demon
+	}
+
+	RampartFireball: {
+		DisplayName: Bloody Fireball
+	}
+
+	SanguineExplosionRampart: {
+		DisplayName: Sanguine Explosion
+	}
+
+	ShadowShatter: {
+		DisplayName: Shadow Shatter
+	}
+
+	ShadowLaser: {
+		DisplayName: Shadow Laser
 	}
 }
 
@@ -8856,6 +8936,32 @@ NPCs: {
 			HateNPC: I hate {NPCName}.
 			LikeNPC_Princess: I like {NPCName}.
 			Princess_LovesNPC: I like {NPCName}.
+		}
+	}
+
+	Agent: {
+		DisplayName: Agent
+		Receive: Receive Items
+		Arrived: Someone is watching the Codebreaker...
+		Dialogue: {
+			Any0: Listen: if anyone asks, I'm dead, you're dead, it would be impossible for us to have a conversation.
+			Any1: Yharim? You know, if we had our way, he'd be behind bars by now.
+			Any2: Do you happen to, ah... know the individual who created your machine? We've been trying to track him down.
+			Any3: I'm glad you aren't talking. Not only does it not alert people to my presence, it also prevents you from looking like a fool for talking to nobody.
+			Any4: "Here's our deal: I study this machine, I give you some items to stay quiet about it, and nobody knows about anything that happened."
+			Any5: We've gathered a lot of intel on the properties of that glowy liquid. It's more powerful than you might expect.
+			Any6: We aren't affiliated with any sort of government. We're a pack of lone wolves.
+			Any7: No, I'm telling you, the machine is-uh... hey, do you want some free items?
+			BloodMoon0: I find these nights easier to work under. Not only are they darker, they're also a refreshing break from the other kind of grotesque monsters.
+			BloodMoon1: We used to have most of these creatures contained. How did so many escape?
+			Rain0: Rain. Great for cover, not great for everyday walking around.
+			Rain1: At some point, we even tried to contain the water that falls from the sky. We may have been a bit too ambitious in those days.
+			Storm0: You never heard this, but sometimes we use this electricity to get rid-what was that? ... I've been told I should stop talking.
+			Storm1: This storm seems to be disrupting my connection back to our base. This is terrible, there's no way I can survive for long without constant surveillance!
+			NoCodebreaker: Listen... how about you set up that machine again? We don't want to have to... surprise you.
+			Given0: This is what I have for now. And remember: we have never interacted.
+			Given1: These just magically appeared in your inventory, as I'm sure you know.
+			Already: You already got your share tonight. Don't push your luck.
 		}
 	}
 }

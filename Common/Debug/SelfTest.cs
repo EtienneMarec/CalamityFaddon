@@ -909,13 +909,31 @@ namespace CalamityFandom.Common.Debug
             // Coverings (01/12, lot 11)
             foreach (string w in new[] { "Determination Breaker", "Brain of the Legendary", "Jewel Core", "Void Artifact", "Butcher's Glove" })
                 Expect(WikiRecipes.ResolveItem(w) > 0, $"{w} trouvable par son nom");
+            // Aquatic Shardstone (03/12) : butin de The Forbidden Lantern (page de l'objet)
+            Expect(WikiRecipes.ResolveItem("Aquatic Shardstone") == ModContent.ItemType<Content.Items.Accessories.Lot1203.AquaticShardstone>(), "Aquatic Shardstone trouvable par son nom");
+            Expect(WikiLoot.Added.Any(a => a.what.Contains("Aquatic Shardstone")), "The Forbidden Lantern lâche l'Aquatic Shardstone");
+            // Quantum Flahium Militia Device (03/12) : recette du wiki (Draedon's Forge)
+            int militia = ModContent.ItemType<Content.Items.Accessories.Lot1203.QuantumFlahiumMilitiaDevice>();
+            Expect(WikiRecipes.ResolveItem("Quantum Flahium Militia Device") == militia, "Quantum Flahium Militia Device trouvable par son nom");
+            // Rampart of Deicide (03/12) : recette du wiki (Rampart of Deities, Deicide, Catarachedrae, Bloodred Reactive Core)
+            int rampart = ModContent.ItemType<Content.Items.Accessories.Lot1203.RampartofDeicide>();
+            Expect(WikiRecipes.ResolveItem("Rampart of Deicide") == rampart, "Rampart of Deicide trouvable par son nom");
+            Expect(Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == rampart), "recette du Rampart of Deicide");
+            // Agent (03/12) : objets donnés (harpon + un autre), répliques
+            Expect(Content.NPCs.Agent.Agent.Gifts(Main.player[0]).Count >= 1, "l'Agent donne au moins un harpon");
+            Expect(Terraria.Localization.Language.Exists("Mods.CalamityFandom.NPCs.Agent.Dialogue.Storm1"), "répliques de l'Agent");
+            // The Verboten One (03/12) : effets de ses ingrédients
+            var verboten = Content.Items.Accessories.Lot1203.TheVerbotenOne.Resolved;
+            Report($"The Verboten One : {verboten.Count}/{Content.Items.Accessories.Lot1203.TheVerbotenOne.Ingredients.Length} ingrédients trouvés");
+            Expect(verboten.Count >= 12, $"The Verboten One : au moins 12 ingrédients en jeu ({verboten.Count})");
             // Meubles du 03/12 : Condenser (recette ajoutée), Plague Torch (recette du wiki), effigies
             foreach (string w in new[] { "Condenser", "Plague Torch", "Astral Effigy", "Hallow Effigy" })
                 Expect(WikiRecipes.ResolveItem(w) > 0, $"{w} trouvable par son nom");
             int condenser = ModContent.ItemType<Content.Tiles.Furniture.Condenser>(), plagueTorch = ModContent.ItemType<Content.Tiles.Furniture.PlagueTorch>();
             Expect(Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == condenser), "recette du Condenser");
             Expect(Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == plagueTorch && r.createItem.stack == 3), "recette de la Plague Torch (3)");
-            Expect(Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.requiredTile.Contains(ModContent.TileType<Content.Tiles.Furniture.CondenserTile>())), "recettes faites au Condenser");
+            // Seule recette du Condenser : la Condensed Acid, objet sans page (docs/OBJETS_CITES.md) : la station seulement
+            Expect(ContentSamples.ItemsByType[condenser].createTile == ModContent.TileType<Content.Tiles.Furniture.CondenserTile>(), "le Condenser se pose");
             // Armes du 03/12 : Li'l Mine (The Plaguebringer Goliath), Bundle o' Bones, Pine's Penetrator (The General)
             foreach (string w in new[] { "Li'l Mine", "Bundle o' Bones", "Pine's Penetrator" })
                 Expect(WikiRecipes.ResolveItem(w) > 0, $"{w} trouvable par son nom");

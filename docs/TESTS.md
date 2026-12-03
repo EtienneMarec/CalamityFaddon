@@ -972,7 +972,49 @@ Lot du 03/12 (27) : Condenser, Plague Torch, Astral Effigy, Hallow Effigy, Plagu
 - [ ] Plague Torch : lumière vert citron, étincelles vertes, tenue ou posée (au mur aussi)
 - [ ] Hallow Effigy posée : gros bonus mais Chaos State ; Astral Effigy : gravité normale dans l'espace
 
+## 58. Lot du 03/12 (28) : The Verboten One
+
+Lot du 03/12 (28) : The Verboten One
+
+- [ ] Revengeance : porté, il donne les effets de tous ses ingrédients (sbires de Zenith Arcanum, bouclier de l'Asgardian
+      Aegis, Calamity...) ; impossible avec l'Aegis Core
+
+## 59. Lot du 03/12 (29) : Agent
+
+Lot du 03/12 (29) : Draedon's Remote
+
+- [ ] Avec un Codebreaker équipé du Long Ranged Sensor Array : certaines nuits à 20 h, message et l'Agent apparaît à côté
+      (Hero's Mod pour le faire venir) ; « Receive Items » donne le meilleur harpon + parfois un autre objet, une fois ;
+      il part à 2 h ; il lance des javelots sur les ennemis
+
+## 60. Lot du 03/12 (30) : Rampart of Deicide
+
+Lot du 03/12 (30) : Rampart of Deicide, Rampart of Deities, Deicide, Catarachedrae, Bloodred Reactive Core
+
+- [ ] Revengeance : deux auras rouges autour du curseur ; un démon au-dessus du curseur frappe (chair) ou agrippe (sang)
+      les ennemis dans les auras, en alternance toutes les 4 s
+- [ ] Touché : petits démons de sang qui tirent des boules de feu ; clic : explosion de sang (Hemophilia)
+- [ ] Rage et Adrenaline se remplissent bien plus lentement
+
+## 61. Lot du 03/12 (31) : Quantum Flahium Militia Device
+
+Lot du 03/12 (31) : Quantum Flahium Militia Device
+
+- [ ] +6 sbires, +3 tourelles, fouets plus longs et plus rapides, sbires qui infligent Flahmes, effets du Phantomic Soul
+      Artifact et de la Nucleogenesis
+
+## 62. Lot du 03/12 (32) : Aquatic Shardstone
+
+Lot du 03/12 (32) : Aquatic Shardstone
+
+- [ ] Arme à distance : l'ennemi touché fume (ombre) ; il meurt ou on arrête 1 s : une ombre en sort et le charge ; touché :
+      une grande ombre reste à côté et tire des lasers violets
+
 ## Décisions en attente (pas des tests)
+
+- [ ] (03/12) **Parchemins et Enchanted Tumor** : la page *Scrolls* dit « deux parchemins à la fois » (fait ainsi) ; la page
+      Enchanted Tumor (marquée « à supprimer » sur le wiki) dit qu'il faut ce covering pour en avoir deux. Garder 2 sans
+      rien, ou 1 de base et 2 avec l'Enchanted Tumor (2 % dans les sacs de boss en Revengeance) ?
 
 - [ ] (03/12) **Objets cités sans page** : deux fonctionnements (A/B) par objet dans `docs/OBJETS_CITES.md` (matériaux,
       armes, ensembles, groupes, parchemins WIP, anciens objets de Calamity, ennemis). Réponds A, B ou autre par ligne.

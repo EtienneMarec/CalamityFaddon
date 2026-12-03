@@ -18,7 +18,7 @@ débloque en Calamity++. Liste brute des noms : `reports/mentioned_missing.md` (
   (`tools/legacy_extract.py`) ; question à part en section 7.
 - Ennemis, projectiles, attaques de boss, icônes : ce ne sont pas des objets (ennemis cités sans page : question en
   section 8).
-- Les noms cités seulement en texte (comme la Death Candle) : **deuxième passe à venir** (environ 1000 liens à trier).
+- Les noms cités seulement en texte (comme la Death Candle) : deuxième passe en section 9 (premiers résultats).
 
 ---
 
@@ -117,6 +117,18 @@ débloque en Calamity++. Liste brute des noms : `reports/mentioned_missing.md` (
 | Selene | Blood Moon | pendant la Blood Moon : +15 % de dégâts et vol de vie léger ; -4 défense | lumière de lune : visibilité accrue et ennemis révélés la nuit |
 | Sacrificial Writings | Ravager | +20 % de dégâts, -20 PV max | tuer un ennemi rend 5 PV mais blesse de 2 PV par coup donné |
 | Viral Paper | Profusion | les coups infligent un virus qui se propage d'un ennemi à l'autre | +1 sbire, les sbires infligent Poisoned |
+| Infested Paper (sans page ; icône « InfesInd » ; sert à la Viral Paper) | Profusion ? | parchemin : les ennemis tués lâchent un nuage infecté (Poisoned) ; -3 défense | simple matériau (Calamity++ seulement) |
+
+**Desolace** (cité seulement par la recette de l'Emperor ; le wiki a son icône d'interface « DesInd ») :
+- **A** : c'est The Voidlands sous un autre nom → on corrige la recette de l'Emperor dans notre wiki (The Voidlands à la
+  place) : l'Emperor devient fabricable dans les deux modes (sa page dit déjà « effets d'Aeroscript, The Voidlands et
+  Innovation »).
+- **B** : parchemin à part, Calamity++ seulement : ruée vers le bas qui fait trembler le sol (dégâts autour), recharge 10 s.
+
+**Objets « Lore » des boss qui n'existent pas encore** (Goomageddon, Goozma, Profusion, The Exosphere, The Starborn Moth,
+The Wulfrum Excavator) : avec Desolace et Infested Paper, ils bloquent 7 parchemins sur 23 (Sickly Parchment, Writings
+of the Creator, Viral Paper, Emperor, Carbon Fiber Fabric, Innovation, Woven Fragments of Destruction). Décision du
+groupe « Objets Lore » (section 4), ou les faire tomber du boss quand il existera.
 
 ## 6. Divers
 
@@ -146,3 +158,29 @@ aussi pour eux ?
 
 - **A** : oui, ennemis inventés en Calamity++ (comportement d'un ennemi proche du jeu, butin léger).
 - **B** : non, seulement les objets.
+
+## 9. Deuxième passe : objets cités dans le texte des pages
+
+| Objet | Cité par | A | B |
+|---|---|---|---|
+| Meaty Worm | Nether, Sigmund (« Nether sert à fabriquer le Meaty Worm ») | appât de pêche (puissance 50) qui attire des poissons de l'Underworld | objet d'invocation : un ver de viande géant (mini-boss) dans l'Underworld |
+| Aerial Abysscent Crate | Skyline Attractor (« obtenu dans les Aerial Abysscent Crates ») | caisse de pêche du ciel (Space) après Umbrus : Skyline Attractor, Esseric Bar, or | caisse de l'Abyss rare (1 %) avec les mêmes objets |
+| Angelinite Bar | Angelinite Ore (« sert à fabriquer des Angelinite Bars ») | barre : 4 Angelinite Ore à l'Adamantite Forge, matériau | idem + armure Angelinite plus tard |
+| Bandits Gift | Raggedy Plush (récompense de la quête du Bandit) | sac : or, Raggedy Plush en vanité, 1 objet du Bandit au hasard | accessoire : +10 % de chances de vol d'argent sur les ennemis |
+| Bloodflare Rod | Challenges, Charm Gar (lâché par le Charm Gar) | canne à pêche (puissance 65) qui pêche pendant la Blood Moon des Blood Orbs | idem, ses bouchons sont des boules de feu qui blessent |
+| Calamitous Infinity Crown / Interdimensional Fanny Pack | Super Ultimate Final Challenge Rush (récompenses) | couronne : +10 % de tout, 1 vie de réserve ; sac : inventaire en plus (Void Bag) | rien tant que le défi n'existe pas |
+| Charged Amulet | Wulfrum Megamechwyrm (le Bandit le vend après) | accessoire : les coups font une étincelle électrique (Electrified) | accessoire : +1 sbire Wulfrum |
+| Delicious Key | Delicious Meat Ending (Crabulon la lâche) | clé qui ouvre la porte du Shroom Garden | objet de collection sans usage |
+| Essence of the Upgrade | Portative Forging Station (sert aux améliorations) | matériau lâché par les boss (1 à 3) après le Crazed Mechanic | fabriqué au Portative Forging Station |
+| Gar Scales | Garon (le Bandit les vend ensuite) | matériau (écailles) pour des armes de Gar | consommable : +10 défense 5 min |
+| Genesis Auric Soul | Goozma (lâchée) | amélioration permanente : +1 place d'accessoire | matériau de fin de jeu |
+| Lacelic Soul | Lacoplasm (« obtenu des Lacelic Souls ») | ennemi-âme du froid qui lâche le Lacoplasm | matériau (âme) lâché par les ennemis de la neige après Umbrus |
+| Perfectly Generic Object | Fatal Circuit (le Cyborg le vend) | objet sans effet (clin d'œil) | bloc décoratif cube |
+| Roomba Staff | Challenges (lâché par Amazon Prime) | bâton d'invocation permanent : un aspirateur qui ramasse les objets et frappe | rien tant qu'Amazon Prime n'existe pas |
+| Scorched Worm Tooth | The Cauldron (la Dryad le vend ensuite, Expert) | accessoire : Worm Tooth amélioré (On Fire! sur les coups) | matériau |
+| Spooky Skull | Challenges (invoque Bob, the Scary) | objet d'invocation de Bob (si on fait le boss) | rien tant que le boss n'existe pas |
+| Void Biscuit | Voidseer Mole (lâché) | nourriture : Well Fed 10 min + immunité au Void | familier : petite taupe |
+| Dimensional Communication Transfer Device / Emergency Transfer Machine / Emergency Cortex Transfer Machine | AX-P03 (procédure d'invocation) | avec le boss AX-P03 | rien avant le boss |
+| Honey Splashers | The Plaguebringer Goliath (conseil) | accessoire : bottes qui laissent du miel (comme les Honey Balloons) | rien |
+
+Écartés (référence à une autre œuvre) : Defender's Crest et Isma's Grove (Dung Defender = Hollow Knight).

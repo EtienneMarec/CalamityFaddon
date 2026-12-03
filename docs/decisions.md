@@ -3733,6 +3733,75 @@ General). Valeurs des infobox ; les deux modes.
 - Laissés de côté : Strange Meteorite (événement de l'Astral Infection, Astro Slime), Forgotten Chest (centre du Sunken
   Sea, Sea-Imbued Key), Emergency Door (Collector), Anomaly 109 (Monstro, référence à The Binding of Isaac).
 
+### The Verboten One (03/12, `Content/Items/Accessories/Lot1203/TheVerbotenOne.cs`)
+
+- « Provides all effects of its ingredients » : les coverings de sa recette du wiki (The Godfather, Exotic Beacon, Core of
+  the Blood God, Zenith Arcanum, Asgardian Aegis, Rampart of Deities, Calamity, Draedon's Heart...) donnent leurs effets et
+  leur défense. Recette du wiki (Shadowspec Bar, 22 Hornet Round...). Ne se porte pas avec l'Aegis Core (Notes).
+- [choix] La très longue liste de la page (+105 % de dégâts, 120 défense, portails, cibles rouges, éclairs à 40 000...)
+  est prise comme le total de ses ingrédients : pas d'effets en plus. Une liste d'effets propres pourra venir ensuite si
+  tu le souhaites.
+- [choix] Effets seulement en Revengeance (modèle « Revengeance mode only »).
+- [technique] Ingrédients introuvables en jeu (pas de page : Thrower's Gauntlet, Spy's Lootbox selon les noms) : sautés.
+
+### Agent (03/12, `Content/NPCs/Agent/Agent.cs`)
+
+Page : vient une nuit près de The Codebreaker quand il a le Long Ranged Sensor Array (5 % à 20 h, 10 % en Blood Moon,
+pas pendant un autre événement), repart à 2 h ; pas un PNJ de la ville ; « Receive Items » : meilleur harpon possible
+(Harpoon → Dualpoon → Triploon → Twentloon → Twenty-Twloon) + un autre objet de la liste (Portabulb, Ocram's Razor,
+Picksaw, Eidolon Tablet selon les conditions) ; noms et répliques de la page.
+
+- [choix] Une fois par visite et par joueur (réplique inventée « You already got your share tonight » sinon).
+- [choix] Se défend avec un javelot toutes les 1,5 s (30, 80 après la Moon Lord, 150 après les Exo Mechs) : les harpons
+  du mod sont attachés à un joueur.
+- [choix] Message à son arrivée « Someone is watching the Codebreaker... ».
+- [technique] Image fixe du wiki répétée sur les 25 images (comme le Sloome).
+- Arc (Neco-Arc de Tsukihime) et The Turtle (Mikey des vidéos de Maizen), Collector (Dead Cells) : personnages d'autres
+  œuvres, pas recréés.
+- Les deux modes.
+
+### Rampart of Deicide (03/12, `Content/Items/Accessories/Lot1203/RampartofDeicide.cs`)
+
+Effets de la page (Revengeance) : 25 défense, 10 % de DR, pas de recul, +0,5 s d'invincibilité, +50 % de DR 0,5 s après
+une invincibilité (10 % de moins par coup d'affilée, remis à zéro après 1 s sans coup), 3 à 5 Little Blood Demons au coup
+(2 boules de feu de 350 chacun, moyenne des bonus de classe, cherchent, traversent les blocs, sans critique), auras
+(ovale 12 × 5 blocs : -15 défense ; cercle de 5 blocs : -40), démon de chair et de sang (valeurs de la page), clic
+(explosion de 50, 4 blocs, Hemophilia +2 s jusqu'à 20 s), Rage et Adrenaline 3 fois plus lentes. Recette du wiki. Rareté
+« C2 » → 0.
+
+- [choix] Démon : au-dessus du curseur ; poings toutes les 1 s (0,5 s en Rage), à vue seulement ; sang : saisit les ennemis
+  dans les auras (7 au plus, sans limite en Adrenaline), 200/s (450 toutes les 0,5 s en Adrenaline) ; « soigne 5 % de la
+  saisie » ; « -4 % de DR » enlevé à la DR de Calamity, à chaque coup.
+- [choix] Rage 3 fois plus lente : chaque gain de Rage (sauf les poings) est réduit des deux tiers ; Adrenaline : temps
+  de charge ×3 (`AdrenalineChargeTime`).
+- **Pas fait** : la refonte des jauges en sections (Gael skulls, éclairs, etc.) et la remise à zéro à l'équipement ; à
+  faire si tu veux tout le texte de la page.
+- [choix] Clic gauche, au plus toutes les 0,5 s (comme les autres coverings à clic).
+- Les deux modes.
+
+### Quantum Flahium Militia Device (03/12, `Content/Items/Accessories/Lot1203/QuantumFlahiumMilitiaDevice.cs`)
+
+Page : effets du Phantomic Soul Artifact et de la Nucleogenesis, +6 sbires, +3 tourelles, +55 % de dégâts d'invocation,
+recul des sbires +167 %, portée des fouets +50 %, vitesse +25 %, Flahmes 3 s sur les coups des sbires. Recette du wiki.
+
+- [choix] Les +55 % comptent les 15 % de la Nucleogenesis ; recul +167 % (au lieu des +300 % de la Nucleogenesis).
+- [choix] « 10 % de critique quand un fouet a marqué l'ennemi » : quand l'ennemi est la cible désignée des sbires.
+- Étincelles à 120 : celles de la Nucleogenesis de Calamity, telles quelles.
+- Les deux modes.
+
+### Aquatic Shardstone (03/12, `Content/Items/Accessories/Lot1203/AquaticShardstone.cs`)
+
+Page : les dégâts à distance font grossir une ombre dans l'ennemi, qui jaillit à sa mort (+15 %) ou après 1 s sans coup
+(boss et mini-boss : dès 2 % de leurs PV max) ; charges à 33 % de sa « vie » (= dégâts accumulés), sans critique, 4 au
+plus ; touché : ombre forte (150 % des dégâts reçus) près du joueur, lasers à 50 % qui traversent 3 ennemis, charge à
+100 % les ennemis proches, 2 au plus. Butin de The Forbidden Lantern (page de l'objet).
+
+- [choix] Les ennemis ne peuvent pas frapper les ombres (« vie », défense, DR de la page non utilisées) : une ombre
+  disparaît après 3 charges, une ombre forte après 10 s ; une charge au plus toutes les 0,5 s.
+- [choix] « Mini-boss » = ennemi de plus de 20 000 PV max.
+- [choix] Ombre forte : charge les ennemis à moins de 10 blocs du joueur ; laser toutes les 40 images.
+- Les deux modes.
+
 ### Blocs fabriqués (20/11, `tools/gen_items.py`)
 
 - **[technique]** Les blocs qu'une recette du wiki fabrique et dont le wiki montre le bloc posé sont générés comme les
