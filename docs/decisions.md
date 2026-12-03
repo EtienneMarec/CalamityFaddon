@@ -4337,6 +4337,33 @@ Pages : Skyline Shark, Hyperfish, Baby Skyline Shark, tableau « Enemy Fighting 
   (couche haute, 6 % des prises communes ou peu communes) ; ne se lâche que dans le Sky Abyss (curseur) ; rareté « C1 »
   → blanche (comme « C2 »).
 
+### Esserwyrm (03/12, `Content/NPCs/SkyAbyss/Esserwyrm.cs`)
+
+Page : superboss-ver du Sky Abyss (pas de Taming : superboss). Comportement, attaques, soins et valeurs de la page ;
+butin de l'infobox de la phase 2. **Wiki corrigé** : le butin et l'argent sont déplacés dans la première infobox de
+`wiki/Main/Esserwyrm.txt` (celle de la phase 1), la seule que lit `gen_loot.py` (le faire lire la première infobox *avec*
+butin changeait le butin de 25 autres pages, dont des boss de Calamity).
+
+- **[choix]** Apparition : rare (0,004 dans l'eau de la couche haute, ×3 avec Wyrm Alert, un seul à la fois), placé à
+  300 px sous le carré d'Esseric Ore le plus proche (à 200 cases au plus). La génération du Sky Abyss pose maintenant
+  3 carrés 8 × 8 d'Esseric Ore dans la couche haute (les biomes déjà créés n'en ont pas : il part alors d'où il apparaît).
+- **[choix]** 24 segments ; cycle tranquille : 2 tours du carré (rayon 240 px, 6 s), 5 s ralenti, ruée de 1 s sur la
+  créature la plus proche, 3 s autour d'une autre, ruée vers le carré, 10 s d'attente. « Lacelineous creatures » = tous
+  les ennemis non-boss sauf les Hyperfish (« it will even attack enemies that arent a part of sky abyss »).
+- **[choix]** « summons will not attack it if not commanded by tagging » : ni cible des sbires ni boss tant qu'un joueur
+  ne l'a pas frappé (le marquage au fouet ne suffit donc pas, limite technique) ; un coup d'un autre ennemi ne le provoque pas.
+- **[choix]** Phase 1 : poursuite à 10 px/image avec un feu toutes les 3/4 s (5 s), spirale de 650 à 160 px (4 s), en
+  Revengeance 3 ruées (élan 1/2 s, 28 px/image) qui laissent de la Scalar Stone (3 × 3 cases vides toutes les 2 images).
+- **[choix]** Phase 2 : tour de 380 px à 32 px/image (4 s, Scalar Stone), 3 coins de l'écran (±900, ±500 px) avec 6 boules
+  chercheuses lentes, en Revengeance 5 s sur place puis ruée à 42 px/image (dégâts de « Dash »). Taille ×1,35 pendant
+  la croissance, puis les images de la phase 2 (plus grandes) et des segments plus espacés.
+- **[choix]** Soins : à chaque créature tuée par morsure (table de la page ; « Abyss Enemies » = tout autre ennemi) ;
+  joueur tué par un contact : +10 000 / +100 000. Les valeurs « 0 » de la page en Expert et Revengeance sont lues comme
+  absentes (interpolées).
+- **[choix]** Scalar Stone (pas de page) : image de la Scalar Esseric Brick ; posée seulement sur des cases vides du Sky
+  Abyss, hors de la bordure ; pioche 200, rien ne tombe.
+- **[choix]** Musique : celle de la couche 4 de l'Abyss, seulement pendant le combat.
+
 ### Ogswarm et Darkscule (03/12, `Content/NPCs/Ogswarm/Ogswarm.cs`)
 
 Paliers, chances et message de la page ; les deux modes. Ennemis : ceux de la page qui existent (Ogsculian, Nightmare et

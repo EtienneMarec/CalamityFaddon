@@ -57,6 +57,8 @@ namespace CalamityFandom.Content.Biomes
         public static bool Generated;
         /// <summary>Le rectangle du biome (bordure comprise), en cases.</summary>
         public static Rectangle Area;
+        /// <summary>Centres (en cases) des carrés 8 × 8 d'Esseric Ore près desquels l'Esserwyrm apparaît.</summary>
+        public static readonly System.Collections.Generic.List<Point> Nests = new();
 
         public static int Middle => Area.Y + Area.Height / 2;
 
@@ -74,6 +76,7 @@ namespace CalamityFandom.Content.Biomes
         {
             Generated = false;
             Area = Rectangle.Empty;
+            Nests.Clear();
         }
 
         public override void SaveWorldData(TagCompound tag)
@@ -81,6 +84,7 @@ namespace CalamityFandom.Content.Biomes
             if (!Generated)
                 return;
             tag["skyAbyss"] = new[] { Area.X, Area.Y, Area.Width, Area.Height };
+            tag["skyAbyssNests"] = Nests.ConvertAll(p => new Vector2(p.X, p.Y));
         }
 
         public override void LoadWorldData(TagCompound tag)
@@ -90,6 +94,9 @@ namespace CalamityFandom.Content.Biomes
                 Area = new Rectangle(a[0], a[1], a[2], a[3]);
             else
                 Generated = false;
+            Nests.Clear();
+            foreach (Vector2 v in tag.GetList<Vector2>("skyAbyssNests"))
+                Nests.Add(new Point((int)v.X, (int)v.Y));
         }
 
         public override void NetSend(BinaryWriter writer)
@@ -99,12 +106,22 @@ namespace CalamityFandom.Content.Biomes
             writer.Write(Area.Y);
             writer.Write(Area.Width);
             writer.Write(Area.Height);
+            writer.Write(Nests.Count);
+            foreach (Point p in Nests)
+            {
+                writer.Write(p.X);
+                writer.Write(p.Y);
+            }
         }
 
         public override void NetReceive(BinaryReader reader)
         {
             Generated = reader.ReadBoolean();
             Area = new Rectangle(reader.ReadInt32(), reader.ReadInt32(), reader.ReadInt32(), reader.ReadInt32());
+            Nests.Clear();
+            int count = reader.ReadInt32();
+            for (int k = 0; k < count; k++)
+                Nests.Add(new Point(reader.ReadInt32(), reader.ReadInt32()));
         }
 
         // [choix] Créé à la première défaite d'Umbrus (« only visible after Umbrus has been defeated ») ; mondes où Umbrus
@@ -200,6 +217,18 @@ namespace CalamityFandom.Content.Biomes
             // 3. Couche haute : petits îlots d'Esseric Ore
             for (int i = 0; i < Math.Max(6, w / 28); i++)
                 Blob(x0 + rand.Next(12, w - 12), y0 + rand.Next(10, Math.Max(12, mid - y0 - 8)), rand.Next(3, 7), 0.55f, ore);
+
+            // 4. Carrés 8 × 8 d'Esseric Ore (page de l'Esserwyrm : il apparaît près d'eux) ; [choix] 3, répartis en largeur
+            Nests.Clear();
+            for (int k = 0; k < 3; k++)
+            {
+                int cx = x0 + w * (k + 1) / 4 + rand.Next(-10, 11);
+                int cy = y0 + 12 + rand.Next(Math.Max(1, mid - y0 - 30));
+                for (int x = cx - 4; x < cx + 4; x++)
+                    for (int y = cy - 4; y < cy + 4; y++)
+                        Place(x, y, ore);
+                Nests.Add(new Point(cx, cy));
+            }
 
             WorldGen.RangeFrame(x0 - 1, y0 - 1, x1 + 1, y1 + 1);
         }

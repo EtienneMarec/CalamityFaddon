@@ -7904,6 +7904,8 @@ Projectiles: {
 	LacianEvercoldFlame.DisplayName: Evercold Flame
 
 	SkylacSandCloud.DisplayName: Skylac Sand
+
+	EsserwyrmFire.DisplayName: Evercold Fire
 }
 
 Stamina.Gauge: Stamina: {0}/{1}
@@ -9694,6 +9696,12 @@ NPCs: {
 	Hyperfish.DisplayName: Hyperfish
 
 	BabySkylineSharkCritter.DisplayName: Baby Skyline Shark
+
+	EsserwyrmHead.DisplayName: Esserwyrm
+
+	EsserwyrmBody.DisplayName: Esserwyrm Body
+
+	EsserwyrmTail.DisplayName: Esserwyrm Tail
 }
 
 Proficiency: {
@@ -10452,6 +10460,7 @@ Tiles: {
 
 	StrangeMeteoriteTile.MapEntry: Strange Meteorite
 	GiantPlanteraBulbTile.MapEntry: Giant Plantera Bulb
+	ScalarStone.MapEntry: Scalar Stone
 }
 
 RustyFlamethrower: {

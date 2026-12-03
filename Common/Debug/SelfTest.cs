@@ -1087,6 +1087,10 @@ namespace CalamityFandom.Common.Debug
             }
             Expect(WikiRecipes.ResolveItem("Baby Skyline Shark") == ModContent.ItemType<Content.NPCs.SkyAbyss.BabySkylineShark>(), "Baby Skyline Shark par son nom");
             Expect(ContentSamples.NpcsByNetId[ModContent.NPCType<Content.NPCs.SkyAbyss.BabySkylineSharkCritter>()].catchItem == ModContent.ItemType<Content.NPCs.SkyAbyss.BabySkylineShark>(), "Baby Skyline Shark s'attrape");
+            // Esserwyrm (03/12) : trouvé par sa page, butin de l'infobox (déplacé dans la première infobox de notre wiki)
+            Expect(WikiNames.FindNPCs("Esserwyrm").Contains(ModContent.NPCType<Content.NPCs.SkyAbyss.EsserwyrmHead>()), "Esserwyrm trouvé par sa page");
+            Expect(WikiLoot.Added.Any(a => a.npc == ModContent.NPCType<Content.NPCs.SkyAbyss.EsserwyrmHead>() && a.what.Contains("Esseric Scale")), "Esserwyrm lâche des Esseric Scales");
+            Expect(TileLoader.GetTile(ModContent.TileType<Content.NPCs.SkyAbyss.ScalarStone>()).MinPick == 200, "Scalar Stone : pioche 200");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");

@@ -12,6 +12,21 @@
 | immune3 = On Fire!
 | immune4 = Cursed Inferno
 | immune5 = Holy Flames
+| money = {{value|1}}
+| Esseric Scale | 20 | 100%
+| Voidstone | 5-15 | 100%
+|group|At least one of the following 11 weapons will always drop:|11
+| Abysscent Derailer| 1| 20%
+| Coldetecht| 1| 20%
+| Coldant Firestarter| 1| 20%
+| Cored Line| 1|20%
+| Gluehunter| 1| 20%
+| Gluelic Blade| 1| 20%
+| Evercoldance| 1| 20%
+| Lacerang| 1|20%
+| Noctic Weaver| 1| 20%
+| Staff of the Esserwyrm| 1|20%
+| Waterfrosia| 1| 20%
 | hardmode = yes
 | postml = yes
 | epilogue = yes
@@ -27,24 +42,6 @@
 | life = {{dv|3,400,000/6,800,000|4,300,000/8,600,000|5,200,000/10,400,000|6,100,000/12,200,000}}
 | knockback = 100
 | immune = all debuffs
-| money = {{value|1}}
-| hardmode = yes
-| postml = yes
-| epilogue = yes
-| Esseric Scale | 20 | 100%
-| Voidstone | 5-15 | 100%
-|group|At least one of the following 11 weapons will always drop:|11
-| Abysscent Derailer| 1| 20%
-| Coldetecht| 1| 20%
-| Coldant Firestarter| 1| 20%
-| Cored Line| 1|20%
-| Gluehunter| 1| 20%
-| Gluelic Blade| 1| 20%
-| Evercoldance| 1| 20%
-| Lacerang| 1|20%
-| Noctic Weaver| 1| 20%
-| Staff of the Esserwyrm| 1|20%
-| Waterfrosia| 1| 20%
 | image2 = Esserwyrm2 map.png
 | image2caption = Map Icon
 }}

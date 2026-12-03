@@ -2,9 +2,9 @@
 
 _Généré par `tools/gen_loot.py`._ Le bilan appliqué en jeu est dans `reports/loot_applied.md`.
 
-- 370 PNJ, 1720 entrées de butin
+- 371 PNJ, 1728 entrées de butin
 - 250 entrées avec condition en note (appliquées quand `parse_condition` la comprend, voir `reports/loot_applied.md`)
-- Pages d'objets (infobox « item drops ») : 356 drops ajoutés aux PNJ, 15 sources génériques appliquées (« any Jungle enemy »...), 12 laissées de côté
+- Pages d'objets (infobox « item drops ») : 351 drops ajoutés aux PNJ, 15 sources génériques appliquées (« any Jungle enemy »...), 12 laissées de côté
 - 120 infobox avec des paramètres non compris
 
 ## Entrées conditionnelles

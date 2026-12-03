@@ -1422,7 +1422,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [ ] Abyssal Jewel — addon: Calamity: Tales of the Aquatic
 - [ ] DWN-∞, Zero
 - [ ] Disgusting Creature: Dron — stub
-- [ ] Esserwyrm — addon: Calamity: Tales of the Aquatic
+- [x] Esserwyrm — addon: Calamity: Tales of the Aquatic
 - [x] Exodygen
 - [ ] Nihil, the Fathomless Seeker — pas de sprite
 - [ ] Poobis Prime — pas de sprite; addon: Buh Deez

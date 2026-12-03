@@ -1322,6 +1322,19 @@ défaite d'Umbrus, message « Chunks of the abyss have risen into the skies. »
       il s'enfuit sans attaquer. Baby Skyline Shark (pêché en haut, 6 %) : se lâche seulement dans le Sky Abyss ; les
       poissons le visent en premier, un Skyline Shark qui le voit enchaîne les ruées sur vous ; se rattrape au filet
 
+## 95. Lot du 03/12 (65) : Esserwyrm
+
+`/wikiskyabyss` (un monde où le Sky Abyss vient d'être créé a 3 carrés 8 × 8 d'Esseric Ore en haut), monter, puis
+`/wikispawn Esserwyrm` (il part de son carré le plus proche)
+
+- [ ] Esserwyrm : long ver bleu ; sans être frappé, il tourne deux fois autour de son carré d'Esseric Ore, s'arrête 5 s,
+      fonce sur un poisson (le tue et se soigne : nombre vert), tourne autour d'un autre, revient au carré et attend 10 s ;
+      il ne vous touche pas et vos sbires l'ignorent. Frappé : il finit son cycle, puis barre de vie et combat : poursuite
+      avec du feu d'Evercold, spirale qui se resserre, en Revengeance 3 ruées qui laissent de la Scalar Stone (pioche 200,
+      ne lâche rien). À 50 % : grossit 3 s, change d'apparence (et d'icône), très rapide : tour de vous en laissant de la
+      Scalar Stone, 3 coins de l'écran avec 6 boules d'Evercold chercheuses, en Revengeance 5 s sur place puis ruée énorme.
+      Butin : Esseric Scales, Voidstone, une arme sur 11. Les Hyperfish ne l'attaquent pas, les Crystalfish si
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (03/12) **Town Slimes** : la page dit « three / {{fantag}} six » sans dire lesquels sont d'un addon. Les six sont

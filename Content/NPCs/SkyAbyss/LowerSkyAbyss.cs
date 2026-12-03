@@ -33,7 +33,7 @@ namespace CalamityFandom.Content.NPCs.SkyAbyss
         public static readonly HashSet<int> CrystalfishPrey = new();
 
         /// <summary>Tué par un autre ennemi : pas de butin (page du biome).</summary>
-        protected bool killedByEnemy;
+        internal bool killedByEnemy;
 
         protected int HitCooldown
         {
