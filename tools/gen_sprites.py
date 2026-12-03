@@ -77,6 +77,32 @@ def same_sprite(wiki, code):
     return False
 
 
+NAMESPACE_RE = re.compile(r"^\s*namespace\s+([\w.]+)", re.M)
+TEXTURE_RE = re.compile(r'override\s+string\s+Texture\s*=>\s*"([^"]+)"')
+
+
+def texture_path(source, at, cls, impl):
+    """Image que le jeu utilise pour la classe (corrigé le 03/12 : on cherchait l'image à côté du .cs, alors que
+    tModLoader la prend au chemin du namespace ; Purified Jam, rangée dans Potions/, était sautée sans le dire).
+    `Texture =>` explicite dans la classe : ce chemin s'il est dans ce mod, None s'il vient d'ailleurs (Calamity, Terraria)."""
+    namespaces = [n for n in NAMESPACE_RE.finditer(source) if n.start() < at]
+    nxt = re.search(r"\bclass \w+", source[at + len(cls):])
+    body = source[at:at + len(cls) + (nxt.start() if nxt else len(source))]
+    t = TEXTURE_RE.search(body)
+    if t:
+        path = t.group(1)
+        if not path.startswith("CalamityFandom/"):
+            return None
+        if path.endswith("/"):  # "CalamityFandom/.../" + Name
+            path += cls
+        return os.path.join(ROOT, *path.split("/")[1:]) + ".png"
+    if namespaces:
+        ns = namespaces[-1].group(1).split(".")
+        if ns[0] == "CalamityFandom":
+            return os.path.join(ROOT, *ns[1:], cls + ".png")
+    return os.path.join(ROOT, os.path.dirname(impl), cls + ".png")
+
+
 def trim(img):
     """Image recadrée sur ses pixels visibles."""
     box = img.getchannel("A").getbbox()
@@ -229,8 +255,16 @@ def main():
         cls = m.group(1)
         if cls in done or ModClassClash(cls):
             continue
-        png = os.path.join(ROOT, os.path.dirname(impl), cls + ".png")
+        # Seulement les objets : pas les tuiles, PNJ, projectiles... (Flah, Hypercomputer), ni les classes abstraites
+        decl = re.search(r"(abstract\s+)?class " + cls + r"\s*:\s*([\w.]+)", source)
+        if decl and (decl.group(1) or (decl.group(2).startswith("Mod") and decl.group(2) != "ModItem")
+                     or decl.group(2).startswith("Global")):
+            continue
+        png = texture_path(source, m.start(1), cls, impl)
+        if png is None:
+            continue
         if not os.path.exists(png):
+            skipped.append((page["title"], f"image du code introuvable ({os.path.relpath(png, ROOT)})"))
             continue
         done.add(cls)
         try:

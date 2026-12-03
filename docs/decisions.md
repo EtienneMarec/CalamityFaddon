@@ -1517,6 +1517,11 @@ l'effet, vulnérable = 200 %). Tout le reste est un choix, réglable dans `Commo
   comptées comme identiques. Ignorés : objets animés de Calamity (76, dont Abyss Bar, Cruel Jewel, Graydron : le wiki
   n'a qu'une image fixe, et Graydron dessine ses propres textures), murs (le wiki montre le mur posé), illustrations
   de plus de 96 px. Une image faite à la main dans `Assets/Overrides/Items/` passe avant.
+  **[technique] (03/12)** Nos objets : l'image du code est cherchée là où tModLoader la charge (chemin du namespace, ou
+  `Texture =>` de la classe), et plus à côté du `.cs` : les portages rangés sous `Content/Legacy/` dans un fichier commun
+  étaient sautés sans message (retour sur la Purified Jam). Seules les classes d'objets non abstraites sont comparées (pas
+  les tuiles Flah / Hypercomputer). 7 objets reçoivent ainsi le sprite du wiki : Purified Jam, Calamitas' Brew, Astral
+  Blade, Corrupted et Crimson Crusher Blade, Shadowdrop Staff, Star Cannon EX.
 
 - **[choix]** Portages de la nuit du 22/10 (vieux code de 2.0.1.005, valeurs du wiki là où elles diffèrent) :
   **Bleached Angling Kit** (table de sa page), **Seabound Staff** (réutilise le sbire et le buff du Brittle Star

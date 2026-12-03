@@ -17,6 +17,8 @@ gauche : l'appliquer à soi et à l'ennemi le plus proche).
 
 ## 1. Corrections à revérifier
 
+- [ ] (03/12) **Sprites du wiki** (tous les modes), lot : `/wikigive Purified Jam, Calamitas' Brew, Astral Blade, Shadowdrop Staff`
+      puis `/wikigive Corrupted Crusher Blade, Crimson Crusher Blade, Star Cannon EX` : icônes identiques à celles du wiki
 - [ ] (03/12) **Jauge de Shortstrike** : par défaut à la hauteur de la rage (Stamina Meter juste en dessous) ; une position
       déplacée à la main est gardée
 - [ ] Plus tard : **Draedon's Remote de jour** → la page appelle la Mechanical Horde, événement pas encore créé (de jour,

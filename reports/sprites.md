@@ -2,11 +2,11 @@
 
 _Généré par `tools/gen_sprites.py`._
 
-- 851 objets ont déjà le sprite du wiki
+- 1495 objets ont déjà le sprite du wiki
 - 71 objets renommés : sprite du wiki dans tous les modes
 - 457 objets officiels : sprite du wiki en Full Fandom seulement
-- 18 objets de ce mod (portages, créations) : sprite du wiki dans tous les modes
-- 21 ignorés (image du wiki inutilisable)
+- 25 objets de ce mod (portages, créations) : sprite du wiki dans tous les modes
+- 22 ignorés (image du wiki inutilisable)
 
 ## Renommés (tous les modes)
 
@@ -18,7 +18,7 @@ Abaddon (`Abaddon`), Abombination (`Abombination`), Abyss Gravel (`AbyssGravel`)
 
 ## Objets de ce mod (tous les modes)
 
-Aquatic Discharge (`AquaticDischarge`), Blood Clot Staff (`BloodClotStaff`), Bloody Rupture (`BloodyRupture`), Caliburn (`Caliburn`), Carnage Ray (`CarnageRay`), Corroslime Staff (`CorroslimeStaff`), Crimslime Staff (`CrimslimeStaff`), Diseased Pike (`DiseasedPike`), Effluvium Bow (`EffluviumBow`), Gehenna (`Gehenna`), Glacial Crusher (`GlacialCrusher`), Leeching Dagger (`LeechingDagger`), Microcell Cut (`MicrocellCut`), Night's Stabber (`NightsStabber`), Seabound Staff (`SeaboundStaff`), Starfall (`Starfall`), Storm Dragoon (`StormDragoon`), Storm Spray (`StormSpray`)
+Aquatic Discharge (`AquaticDischarge`), Astral Blade (`AstralBlade`), Blood Clot Staff (`BloodClotStaff`), Bloody Rupture (`BloodyRupture`), Calamitas' Brew (`CalamitasBrew`), Caliburn (`Caliburn`), Carnage Ray (`CarnageRay`), Corroslime Staff (`CorroslimeStaff`), Corrupted Crusher Blade (`CorruptedCrusherBlade`), Crimslime Staff (`CrimslimeStaff`), Crimson Crusher Blade (`CrimsonCrusherBlade`), Diseased Pike (`DiseasedPike`), Effluvium Bow (`EffluviumBow`), Gehenna (`Gehenna`), Glacial Crusher (`GlacialCrusher`), Leeching Dagger (`LeechingDagger`), Microcell Cut (`MicrocellCut`), Night's Stabber (`NightsStabber`), Purified Jam (`PurifiedJam`), Seabound Staff (`SeaboundStaff`), Shadowdrop Staff (`ShadowdropStaff`), Star Cannon EX (`StarCannonEX`), Starfall (`Starfall`), Storm Dragoon (`StormDragoon`), Storm Spray (`StormSpray`)
 
 ## Aliments (22 : planche de 3 images refaite avec l'image du wiki)
 
@@ -51,3 +51,4 @@ Ancient Ice Chunk (`AncientIceChunk`), Astral Bar (`AstralBar`), Blood Orb (`Blo
 - Unsafe Eutrophic Sand Wall : mur (image du mur posé)
 - Unsafe Navystone Wall : mur (image du mur posé)
 - Voidstone Wall : mur (image du mur posé)
+- The Enforcer : illustration 100x100
