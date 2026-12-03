@@ -1114,6 +1114,9 @@ namespace CalamityFandom.Common.Debug
             // Wulfrum Armor (03/12) : version du wiki en Full Fandom seulement (Hat 0 défense, canon 10 dégâts)
             Expect((ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Armor.Wulfrum.WulfrumHat>()].defense == 0) == FandomMode.IsFull, "Wulfrum Hat : 0 défense en Full Fandom seulement");
             Expect((ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Armor.Wulfrum.WulfrumFusionCannon>()].damage == 10) == FandomMode.IsFull, "Fusion cannon : 10 dégâts en Full Fandom seulement");
+            // Goozmarie (03/12) : trouvée par sa page ; arrive avec les six Town Slimes
+            Expect(WikiNames.FindNPCs("Goozmarie").Contains(ModContent.NPCType<Content.NPCs.Goozmarie.Goozmarie>()), "Goozmarie trouvée par sa page");
+            Expect(Content.NPCs.Goozmarie.Goozmarie.TownSlimeTypes.Distinct().Count() == 6, "Goozmarie : six Town Slimes attendus");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");

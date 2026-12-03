@@ -8075,6 +8075,10 @@ Projectiles: {
 	PGDRDeathray: {
 		DisplayName: Gamma Disintegration Deathray
 	}
+
+	ChromaticBeam: {
+		DisplayName: Chromatic Beam
+	}
 }
 
 Stamina.Gauge: Stamina: {0}/{1}
@@ -9911,6 +9915,38 @@ NPCs: {
 	EsserwyrmBody.DisplayName: Esserwyrm Body
 
 	EsserwyrmTail.DisplayName: Esserwyrm Tail
+
+	Goozmarie: {
+		DisplayName: Goozmarie
+		Homeless0: I would appreciate somewhere to stay. I keep getting twigs stuck in my hair.
+		Homeless1: It's quite difficult to manage my subjects when I'm battling the elements.
+		Anytime0: Thank you for rescuing the people of my kingdom. They have a habit of getting into trouble.
+		Anytime1: Oh, hello! What monstrosities might I create for you today?
+		Anytime2: Are you here to witness my magic? I've heard it's quite the spectacle to you humans.
+		Anytime3: I apologize for the rudeness of our neighboring kingdom. They are quite err... uncivilized, to say the least.
+		Party0: All the bright colors make me feel right at home.
+		Party1: Your parties seem far more tame compared to the ones I am used to. I suppose celebrations in slime culture are far more similar to what you humans would call a rave.
+		BloodMoon0: Hm? Why the look of apprehension? You look like you expect me to attack you or something.
+		BloodMoon1: Our kind hide underground during the night to avoid the terrors of the surface.
+		SlimeRain: Despite years of research from my most devoted royal scientists, we have yet to figure out where the slimes that fall from the sky come from.
+		Titans: There are titans of our species that roam this earth. Ones more powerful than even the mighty king you have felled.
+		AstrumDeus: It's inspiring to see what powerful creatures lie among the stars. I wonder if there is a slime out there of even greater enormity then those we see on Terraria.
+		Statigel: Oh? Are you a member of Statis' clan? I thought they had disbanded many years ago.
+		Ninja: You look familiar to me. Have we met before?
+		Transform: Transform
+		Bestiary: A slime monarch in a humanoid shape. She can take the form of any creature or titan, for a while.
+		UI: {
+			Title: Goozmarie's transformation
+			Creature: Search a creature...
+			Buffs: Search buffs and debuffs...
+			Boss: (boss)
+			None: nothing
+			Chosen: "Becomes:"
+			BuffCount: "Effects chosen:"
+			Go: Transform!
+			Close: Close
+		}
+	}
 }
 
 Proficiency: {

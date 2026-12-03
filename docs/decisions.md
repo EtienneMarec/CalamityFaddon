@@ -4469,6 +4469,26 @@ d'une version de Calamity d'après 2.0.1.005 (infobulles de `data/old_tooltips.j
   soignent de 2 PV (Calamity : 1 ; le compteur de vol de vie du joueur ne baisse toujours que de 1). The Amalgam
   (250 de base) : il n'invoque plus le sbire dans Calamity 2.2.2, non fait.
 
+### Goozmarie (03/12, `Content/NPCs/Goozmarie/Goozmarie.cs`)
+
+Page Goozmarie : PNJ de ville « Godseeker Mode » qui prend la forme de n'importe quel ennemi ou boss.
+
+- **[choix]** Arrivée : après la Moon Lord (« Godseeker Mode »), quand les six Town Slimes de notre page *Town Slimes*
+  sont vivants dans le monde. Image fixe du wiki (pas d'animation de marche, docs/SPRITES.md), dessinée aux 3/4 ;
+  hitbox de 4 cases de haut (« impossible to leave through regular doors »). 20 000 PV, 15 défense (infobox).
+- **[choix]** Titre : deux mots tirés au sort une fois par monde (`ModifyTypeName`). Répliques : celles de la page ; les
+  conditions sur le Collector et Goozma (pas encore dans le jeu) ne sont pas faites. « Statigel » : plastron, jambières et
+  un casque Statigel.
+- **[choix]** Rayon chromatique (dégâts absents de la page) : 150, toutes les 3/4 s, ennemi à moins de 25 cases et en vue,
+  trait arc-en-ciel de 1/4 s qui traverse les ennemis.
+- **[choix]** Transformation : fenêtre à recherche par nom ; un type par nom (pour les vers, la tête). Les phases et la
+  difficulté choisies de la page (« any phase, any difficulty ») ne sont pas faites : la créature apparaît normalement.
+  Les sbires et segments qu'elle crée sont marqués aussi (sans butin). Pas de butin, pas de bannière, pas de boss vaincu
+  (la mort ne passe pas par `NPCLoot`). Curses de la Boss Rush (Community Remix) : non (addon).
+- **[choix]** Buffs et débuffs : tous les buffs du jeu qui ont un nom, appliqués au joueur qui les a cochés tant qu'une
+  Goozmarie est transformée, puis oubliés. Pendant une transformation : aucune apparition d'ennemi, objets d'invocation de
+  boss (tri « boss spawns » du jeu) inutilisables.
+
 ### Ogswarm et Darkscule (03/12, `Content/NPCs/Ogswarm/Ogswarm.cs`)
 
 Paliers, chances et message de la page ; les deux modes. Ennemis : ceux de la page qui existent (Ogsculian, Nightmare et

@@ -106,6 +106,9 @@ de la Galileo Gladius (`CrescentMoonProj`), lames de Cosmic Shiv, Galileo Gladiu
 
 ## 3. Améliorables
 
+- [ ] **Goozmarie** (03/12) — image fixe du wiki (66×97) : pas d'animation de marche ni d'assise. Attendu : planche de PNJ de ville (marche, assise).
+## 3. Améliorables
+
 - [ ] **Blocs posés sans bords** (49 matériaux du wiki qui se posent, plus 24 blocs fabriqués du 20/11 : briques, Flah Bricks,
       Compressed Stone Blocks : 44 blocs, 3 barres, minerais...,
       `Assets/WikiTiles/`) : texture = carré tiré de l'image « (placed) » du wiki, répété sans bords ni jonctions.

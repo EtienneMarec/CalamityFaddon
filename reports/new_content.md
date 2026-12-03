@@ -1229,7 +1229,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [ ] Disassembly Drone — addon: Sloome
 - [x] Drunk Princess
 - [ ] Falconer
-- [ ] Goozmarie
+- [x] Goozmarie
 - [ ] Light Wraith — addon: Tranquility Mod
 - [ ] Profaned Birb — addon: Profaned Birb
 - [x] Sloome

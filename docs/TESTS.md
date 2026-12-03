@@ -1415,6 +1415,19 @@ Lot du 03/12 (72) : Fungal Clump, Destroyer Emblem
 - [ ] Fungal Clump équipé : le champignon s'accroche aux ennemis, 10 dégâts même avec un Destroyer Emblem ; les orbes
       bleus qui reviennent soignent de 2 PV chacun (deux modes)
 
+## 103. Lot du 03/12 (73) : Goozmarie
+
+Lot du 03/12 (73) : Goozmarie (`/wikispawn Goozmarie`, ou les six Town Slimes présents après la Moon Lord)
+
+- [ ] Arrive dans une maison libre après la Moon Lord quand les six Town Slimes sont dans le monde (4 cases de haut : ne
+      passe pas les portes). « Goozmarie the <titre> » (deux mots de la page, fixés pour le monde). Répliques selon
+      l'heure / la fête / Blood Moon / Slime Rain / armures Statigel et Ninja. Contre un ennemi proche : rayon arc-en-ciel
+- [ ] Bouton « Transform » : fenêtre à deux colonnes avec recherche (taper le nom) : créature (boss en orange) et
+      buffs / débuffs (clic pour cocher). « Transform! » → nuage multicolore, elle devient la créature (King Slime,
+      Zombie, The Devourer of Gods...) ; buffs cochés appliqués tant qu'elle est transformée ; pas d'autres ennemis, pas
+      d'objet d'invocation de boss utilisable. Créature tuée : aucun butin, pas de bannière, le boss ne compte pas comme
+      vaincu ; Goozmarie réapparaît là où elle est morte
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (03/12) **Town Slimes** : la page dit « three / {{fantag}} six » sans dire lesquels sont d'un addon. Les six sont
