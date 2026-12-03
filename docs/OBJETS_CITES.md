@@ -1,0 +1,148 @@
+# Objets cités sans page : propositions (A / B)
+
+Règle du 03/12 : un objet dont parlent d'autres pages du wiki sans avoir de page reçoit une page dans `wiki/` et un objet
+**en Calamity++ seulement** (`docs/decisions.md`, « Objets cités sans page »). Ce fichier propose **deux fonctionnements
+par objet**, comme pour les récompenses de Taming : réponds **A**, **B** ou autre (une ligne suffit, ex. « Garic Bar : B,
+Clotted Gel : A avec 30 % »). Rien n'est codé avant ta réponse, sauf la Death Candle (déjà faite en A, modifiable).
+
+Colonnes : **Img** = image sur le wiki (✔) ou à dessiner (✘, liste `docs/SPRITES.md`). « Sert à » = recette du wiki qu'il
+débloque en Calamity++. Liste brute des noms : `reports/mentioned_missing.md` (`tools/mentioned_missing.py`).
+
+**Pas dans ce fichier** (déjà ailleurs ou autre règle) :
+- Les 15 récompenses de Taming : propositions A/B déjà dans `docs/decisions.md` (section Taming, « Récompenses »).
+- Les **parchemins** (Abzu, Aeroscript, Scroll of Night...) : la page de groupe *Scrolls* les décrit → contenu normal du
+  wiki, dans les deux modes. Seuls les 8 marqués « WIP » sur cette page ont besoin d'une proposition (section 5).
+- Les **anciens objets de Calamity** cités seulement par des listes (Cosmic Bolter, Fabstaff, Proporse Pistol, Seared Pan,
+  True Excalibur Shortsword, Planetary Annihilation, Augur of the Elements, Rogue Level Meter, Grand Guardian, Majestic
+  Guard, Virid Vanguard, Celestial Claymore, Lunar Kunai, Rogue Emblem, Excalibur Shortsword...) : leur vrai code existe
+  (`tools/legacy_extract.py`) ; question à part en section 7.
+- Ennemis, projectiles, attaques de boss, icônes : ce ne sont pas des objets (ennemis cités sans page : question en
+  section 8).
+- Les noms cités seulement en texte (comme la Death Candle) : **deuxième passe à venir** (environ 1000 liens à trier).
+
+---
+
+## 0. Déjà fait
+
+| Objet | Cité par | Img | A (fait) | B |
+|---|---|---|---|---|
+| Death Candle | Demon Potion (« sert à fabriquer ») | ✘ | bougie posée : près d'elle, effet de l'Evil (apparitions ×11) ; Water Candle + Demon Potion | potion-bougie consommable : 10 min d'Evil plus fort (×15), mais +10 % de dégâts subis |
+
+## 1. Matériaux qui débloquent des recettes
+
+| Objet | Sert à | Img | A | B |
+|---|---|---|---|---|
+| Alien Biomass | Primordial Life (avec Floral, Aquatic, Insect, Visceral Biomass) | ✔ | lâché par les ennemis de Martian Madness et de l'Astral (5 %) | fabriqué : 5 Stardust + 1 Mysterious Circuitry → 5, Alchemy Table |
+| Aquatic Biomass | Primordial Life | ✔ | lâché par les ennemis de l'océan, du Sunken Sea et de l'Abyss (5 %) | pêché (caisse de l'Abyss) |
+| Insect Biomass | Primordial Life | ✘ | lâché par les ennemis de la Jungle souterraine et de la ruche (5 %) | fabriqué : Bee Wax + Stinger + Vile/Vertebra, Alchemy Table |
+| Visceral Biomass | Primordial Life | ✘ | lâché par les ennemis de la Corruption et du Crimson (5 %) | lâché par les boss du monde maléfique (Eater of Worlds, Brain of Cthulhu, Hive Mind, Perforators : 5 à 10) |
+| Clotted Gel | Absolute Gel | ✘ | sa recette du wiki (30 de chaque gel, Static Refiner) ; aucun effet | même recette + consommable : soigne 50 PV et Slimed 5 s |
+| Onyx Gun Parts | Onyx Purge, Onyx Minigun, Onyx Overlord's Gunsaw | ✔ | lâché par Onyx (Onyx Overlord, 100 %) quand il existera | fabriqué : 10 Onyxia (fragments) + 5 Exo Prism, Draedon's Forge |
+| Garic Bar | (ingrédient de fin de jeu) | ✘ | sa recette du wiki (60 Auric Ore, 1 Garon Scale Fragment, 1 Yharim Bar), barre seule | même recette, et bloc posable qui brille (comme les barres du jeu) |
+| Condensed Acid | (résultat seul) | ✘ | sa recette du wiki (6 objets de l'Acid Rain, Condenser) : munition, 30 balles d'acide (Irradiated) | accessoire : immunité à l'Acid Rain et Sulphuric Poisoning sur les coups |
+| Green Demon Head | Essential Essence Bar | ✔ | lâché par le Green Demon (100 %, page du Green Demon) — l'objet existe en Full Fandom aussi ? | idem, Calamity++ seulement (règle) |
+| Exotic Bundle of Balloons | BFB | ✔ | fabriqué : Bundle of Balloons + 5 Exodium Cluster, Tinkerer's Workshop (accessoire : 3 sauts en plus) | matériau seul, lâché par les ennemis volants du Caelus |
+| Broken Skull | Edgeterrence | ✘ | lâché par le Skeletron Prime en Death (25 %) ; matériau | accessoire : +10 % de critique, les coups critiques infligent Bleeding |
+| Spirit of the Nightmare | Dead Star's Laser Rifle | ✘ | lâché par les ennemis de l'Astral Infection la nuit après la Moon Lord (5 %) | lâché par les Nightmare (ennemis du Frost Moon / Pumpkin Moon) |
+| Tectonite | (butin de Poobis Prime) | ✘ | matériau, minerai posable | rien tant que Poobis Prime n'existe pas (le boss n'a pas de page) |
+| Pitchblende | (minerai du Caelus, après le Vision of the Tyrant) | ✔ | minerai des planétoïdes du Caelus | minerai + barre (Pitchblende Bar) pour une armure plus tard |
+| Rendplate / Strangeplate / Surtplate | Shimmer (chaîne Zotplate → Rendplate → Surtplate → Bloodplate) | ✘ | blocs : Essence of Rend / Strange Matter / Essence of Surt + Obsidienne (3), Hellforge, comme le tableau *Blocks* | idem + murs assortis |
+| Galactic Dye | — | ✔ | teinture (10 or, rareté 14 d'après *Dyes*) : couleurs d'espace qui défilent | teinture vendue par la Starborn Princess |
+| Bloodstone Dye | Sacrificial Writings | ✘ | teinture : Bloodstone + Bottled Water, Dye Vat | lâchée par les ennemis de la Blood Moon après Providence (2 %) |
+| Essence Reformational Station | (meuble) | ✔ | sa recette du wiki ; station qui transforme une essence en une autre (comme le Shimmer, 1 pour 1) | meuble décoratif qui compte comme Hellforge |
+| Saucer Scrap | (attaque de l'Empyreon) | ✘ | matériau lâché par l'Empyreon et les Martian Saucers | rien : c'est une attaque, pas un objet |
+
+## 2. Armes et outils issus de recettes
+
+| Objet | Recette du wiki | Img | A | B |
+|---|---|---|---|---|
+| Cosmicpopper | Vortexpopper + Effervescence, Ancient Manipulator | ✔ | fusil : bulles qui éclatent en étoiles | fusil : salve de 3 balles cosmiques qui percent |
+| Deislab | Apoctolith + Exorcism | ✔ | arme de lancer (Rogue) : dalle sacrée qui explose en éclats | grand marteau de mêlée qui fait tomber des colonnes de lumière |
+| Gootured Saddle | Slimy Saddle + Gelatinous Pillion | ✘ | monture : slime géant, saut très haut, rebondit sur les ennemis | monture volante en gelée (comme le Queen Slime) |
+| Space Render | Laser Drill + Grarble Obliterator | ✔ | foreuse-laser (pioche 275) | arme : rayon laser qui creuse et blesse |
+| The Transmogrifier | The Transformer | ✔ | arme : transforme les ennemis faibles en lapins | accessoire : change l'apparence du joueur en ennemi tué au hasard |
+| Wall of Celestial Cannon | Electrosphere Launcher | ✔ | lance-grenades : sphères électriques en mur | tourelle : canon céleste posé qui tire seul |
+| Hyperian | Durendal + ..., Hypercomputer | ✘ | épée : la Durendal améliorée, rayons hyperions | lance : charge en ligne droite |
+| Spectrum Starblast | Kaleidoscope + ... | ✘ | fouet : étoiles de toutes les couleurs | baguette magique : faisceau arc-en-ciel |
+| Lacerang | 20 Esseric Bar | ✔ | boomerang Rogue qui lacère (Bleeding) | boomerang qui se divise en 3 |
+| Staff of the Esserwyrm | 20 Esseric Bar | ✘ | invocation : petit Esserwyrm (ver) | bâton magique : ver de magie qui serpente |
+| Listenant | 20 Bloodred Reactive Essence | ✔ | arme magique : sons qui rebondissent | accessoire : révèle les ennemis proches |
+| Massacre Chain | 20 Bloodred Reactive Essence | ✔ | fléau : chaîne qui vole la vie | fouet : marque la cible (+dégâts des sbires) |
+| Bubblebringer | Effervescence + Natrisodic Alloy | ✘ | arme magique : bulles géantes | invocation : poisson-bulle |
+| Cellar Violence | Malevolence + Lethal Disease Canister | ✔ | lance-flammes de peste | fusil à pompe infecté |
+| Cellkiller | Grand Reef + Natrisodic Alloy | ✘ | lance : cellules qui explosent | arme Rogue : javelots |
+| Cor Scorpii | Cirrhotipede + Lethal Disease Canister | ✘ | fouet scorpion (venin) | invocation : scorpion |
+| Deadly Bombardier | The Hive + Lethal Disease Canister | ✔ | lance-roquettes de peste (abeilles) | invocation : bombardier qui largue des bombes |
+| LPW "Lustre" | Sign of the Operator + Square Striker + ... | ✘ | fusil laser (LPW = laser à impulsions) | canon à particules qui charge |
+| Matter Beacon | Guidelight of Oblivion + Natrisodic Alloy | ✘ | invocation : balise qui tire de la matière | outil : téléporte au dernier point de mort |
+| Quadripike | Poison I-Bee + Lethal Disease Canister | ✔ | lance à 4 pointes | arme Rogue : 4 lances lancées |
+| Square Striker | The Food Chain + Cored Line + Hyperian | ✘ | arme de mêlée : carrés d'énergie | yoyo carré |
+| Staff of Lethality | Plague Staff + Lethal Disease Canister | ✔ | bâton magique de peste (Plague) | invocation de peste |
+| Relative Hook | Anti-Gravity Hook + Static Hook | ✔ | grappin : anti-gravité, 3 crochets | grappin qui ralentit le temps autour |
+| War, Horseman of the Apocalypse | Iron Shortsword + Auric/Cosmilite + 300 Bloodbath Dye | ✘ | épée courte de fin de jeu (Shortstrike) | invocation : cavalier rouge |
+| Acid Engine Code / Axidance Staff / Preaccider Staff | 20 Accidated Reactive Essence | ✔ | trois armes acides (Code : outil qui fait tomber l'Acid Rain ; Axidance : bâton ; Preaccider : invocation) | trois armes acides au hasard de classe (à décider une par une) |
+| Bloodseeker | 20 Bloodred Reactive Essence | ✔ | arc : flèches de sang à tête chercheuse | pistolet : balles vampiriques |
+| Darkvision / Somniphobia | 20 Noctic Reactive Essence | ✔ | Darkvision : accessoire (voir dans le noir, ennemis révélés) ; Somniphobia : arme de cauchemar | les deux armes |
+| Frosthrower | 20 Waterfreeze Reactive Essence | ✔ | lance-flammes de glace (Frostburn) | lance-glaçons |
+| Losbaf's Razor | 3 objets d'invocation des boss mécaniques + Exo Core | ✔ | épée exo : lames mécaniques | rasoir Rogue |
+| Molten Cog Staff | Flahium Bar + Sawmill + ... | ✘ | invocation : engrenages en fusion qui tournent | bâton : scies brûlantes |
+| Thanatos Head | Medusa Head + Exo Core + ... | ✔ | arme magique : tête de Thanatos qui tire des lasers (comme la Medusa Head) | objet d'invocation d'un Thanatos seul |
+| Apocalyptic Blaster / Endbow / Omnicide Blade / The God's End / Eschatome / Horseslime Staff | Entropic Refiner (Life Alloy, Quark-Gluon Sludge, Omnicidal Sludge Bar) | ✔/✘ | version « fin du monde » de l'arme d'origine (même tir, plus fort, ajoute du sludge) | arme nouvelle par objet (à décider une par une) |
+
+## 3. Ensembles
+
+| Ensemble | Objets | Img | A | B |
+|---|---|---|---|---|
+| Verdantium | Bloombow, Chain Mail, Chakram, Greataxe, Greatblade, Guise, Jetpack, Leggings, Mask, Pickaxe, Piercer, Spinner, Warhelm (Verdantium Bar, Mythril Anvil) | ✔ pour certains | armure de Hardmode de la Jungle (3 casques : mêlée, distance, Rogue) + outils et armes de rang Mythril | idem, un seul casque |
+| Sea Stone | Axe, Combat Helmet, Combat Pants, Combat Vest, Crossbow, Hammer, Naginata, Pickaxe (Sea Stone Bar, Iron Anvil) | ✔ pour certains | armure et outils d'avant le Hardmode de l'océan (rang Gold) ; bonus : respiration sous l'eau | idem, bonus : +vitesse dans l'eau |
+
+## 4. Groupes (une décision pour tout le groupe)
+
+| Groupe | Exemples | A | B |
+|---|---|---|---|
+| Sacs de trésor de boss qui existent chez nous | Treasure Bag (Pandora), (Garon), (Sigmund)... | sac Expert normal avec le butin de la page du boss | pas de sac (butin direct) |
+| Objets « Lore » | Caelus (Lore), Pandora (Lore), The Forbidden Lantern (Lore)... | objet de lore lâché à la 1re mort du boss, texte écrit à partir de la page | idem + effet passif léger dans l'inventaire (comme les lore de Calamity) |
+| Trophées, masques, reliques, boîtes à musique | Goozma Trophy, Poobis Prime Mask, Music Box (The Swamp)... | trophée/masque/relique comme ceux du jeu (10 % / 14 % / Master) ; boîtes à musique sans musique (aucune n'est sur le wiki) | trophées et masques seulement |
+| Meubles de *Furniture Sets (CTotA)* | Bronze Chair, Aeroplate Table... (305) | meubles normaux (image du wiki si elle existe, sinon à dessiner) | seulement les ensembles dont le wiki a les images |
+
+## 5. Parchemins « WIP » (page *Scrolls*)
+
+| Parchemin | Associé à | A | B |
+|---|---|---|---|
+| Innovation | Wulfrum Excavator | +15 % de vitesse de minage, -3 défense | les tirs touchés posent un petit drone Wulfrum qui tire 3 fois |
+| Woven Fragments of the Clone | Calamitas | Brimstone Flames sur les coups ; -5 défense | une fois par minute, un clone d'ombre répète votre attaque |
+| Troposphere | Plantera | +2 PV/s à la surface le jour ; -4 défense | des épines poussent sous vos pieds (contact) |
+| The Black Death | The Plaguebringer Goliath | les ennemis tués propagent la Plague ; -5 défense | aura de peste (dégâts autour) mais -1 PV/s |
+| Main Sequence | Astrum Deus | +10 % de dégâts la nuit, -10 % le jour | toutes les 10 s, une étoile tombe sur l'ennemi le plus proche |
+| Selene | Blood Moon | pendant la Blood Moon : +15 % de dégâts et vol de vie léger ; -4 défense | lumière de lune : visibilité accrue et ennemis révélés la nuit |
+| Sacrificial Writings | Ravager | +20 % de dégâts, -20 PV max | tuer un ennemi rend 5 PV mais blesse de 2 PV par coup donné |
+| Viral Paper | Profusion | les coups infligent un virus qui se propage d'un ennemi à l'autre | +1 sbire, les sbires infligent Poisoned |
+
+## 6. Divers
+
+| Objet | Cité par | Img | A | B |
+|---|---|---|---|---|
+| Jewel Stand, Orb Stand, Profaned Stand | Apocalyptic Jewel, Lost Shrine, Profaned Domain | ✘ | meubles décoratifs | supports qui exposent un objet (comme un présentoir) |
+| Holy Grass, Sacred Soil, Sacrosanct Rose, Sanctified Flower Seeds | Profaned Domain | ✘ | blocs et plantes du Profaned Domain (biome) | rien tant que le biome n'existe pas |
+| Plagued Hive, Plagued Vine Wall | Plagued Jungle | ✘ | bloc et mur de la Plagued Jungle | idem |
+| Tapehook | Hooks | ✘ | grappin court (bande adhésive) qui colle aux ennemis | grappin normal, portée 20 |
+| Movie Sign | Furniture | ✘ | panneau décoratif | panneau qui affiche un texte choisi |
+| Dawn Bulb, Mud Ball, Sickweed | The Swamp | ✘ | plantes et munitions du Swamp (biome) | rien tant que le biome n'existe pas |
+| Fossilized Acorn, Tarrablossom, Tarragrass Seeds, Tarravine | Tarragon Remains | ✘ | plantes et graines des Tarragon Remains (biome) | idem |
+
+## 7. Anciens objets de Calamity cités seulement par des listes
+
+Cosmic Bolter, Fabstaff, Proporse Pistol, Seared Pan (✔ image), True Excalibur Shortsword, Excalibur Shortsword,
+Planetary Annihilation, Augur of the Elements, Rogue Level Meter, Grand Guardian, Majestic Guard, Virid Vanguard,
+Celestial Claymore, Lunar Kunai, Rogue Emblem, Blood Fountain of Revengeance, Satanic Scepter of Death...
+
+- **A** : les porter depuis le vieux code de Calamity (comme les autres portages), en Calamity++ seulement.
+- **B** : les porter dans les deux modes (le wiki les cite, comme les pages historiques déjà portées).
+
+## 8. Ennemis cités sans page (pas des objets)
+
+Environ 300 (Ogswarm, Martian Madness, Jelly Monsoon, Hydrabots Invasion, The Hive, The Aether...). La règle vaut-elle
+aussi pour eux ?
+
+- **A** : oui, ennemis inventés en Calamity++ (comportement d'un ennemi proche du jeu, butin léger).
+- **B** : non, seulement les objets.
