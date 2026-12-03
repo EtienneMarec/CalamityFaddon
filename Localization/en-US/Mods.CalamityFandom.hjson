@@ -8720,6 +8720,31 @@ Buffs: {
 		DisplayName: Wyrm Alert
 		Description: a giant Aquatic creature is informed of your presence
 	}
+
+	BloodFrenzyCooldown: {
+		DisplayName: Blood Frenzy Cooldown
+		Description: Your blood frenzy is recharging
+	}
+
+	BloodflareSoulCooldown: {
+		DisplayName: Bloodflare Soul Cooldown
+		Description: Your souls are recharging
+	}
+
+	GodSlayerCooldown: {
+		DisplayName: God Slayer Cooldown
+		Description: God Slayer dash is recharging
+	}
+
+	TarragonCloakCooldown: {
+		DisplayName: Tarragon Cloak Cooldown
+		Description: Your cloak is recharging
+	}
+
+	TarragonImmunityCooldown: {
+		DisplayName: Tarragon Immunity Cooldown
+		Description: Your immunity is recharging
+	}
 }
 
 Modes: {

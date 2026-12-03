@@ -875,8 +875,8 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Ancient Astral Blight
 - [ ] Astral Infection (debuff)
 - [ ] Bleeding — pas de sprite
-- [ ] Blood Frenzy Cooldown
-- [ ] Bloodflare Soul Cooldown
+- [x] Blood Frenzy Cooldown
+- [x] Bloodflare Soul Cooldown
 - [ ] Chaos State — pas de sprite
 - [ ] Confused — pas de sprite
 - [x] Corroded — pas de sprite
@@ -901,7 +901,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [ ] Freezing Weather
 - [ ] Frostburn — pas de sprite
 - [x] Glacial State
-- [ ] God Slayer Cooldown
+- [x] God Slayer Cooldown
 - [ ] Heat Exhaustion
 - [x] Hemophilia
 - [x] Hemorrhaging
@@ -927,8 +927,8 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Silva Stun
 - [ ] Slow — pas de sprite
 - [x] Smitten — pas de sprite
-- [ ] Tarragon Cloak Cooldown
-- [ ] Tarragon Immunity Cooldown
+- [x] Tarragon Cloak Cooldown
+- [x] Tarragon Immunity Cooldown
 - [x] Umbric Fumes — addon: Apotheosis and Friends
 - [ ] Venom — pas de sprite
 - [x] War Cleave

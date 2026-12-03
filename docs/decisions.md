@@ -4364,6 +4364,20 @@ butin changeait le butin de 25 autres pages, dont des boss de Calamity).
   Abyss, hors de la bordure ; pioche 200, rien ne tombe.
 - **[choix]** Musique : celle de la couche 4 de l'Abyss, seulement pendant le combat.
 
+### Débuffs de recharge (03/12, `Content/Buffs/Cooldowns/ArmorCooldowns.cs`)
+
+Pages : Blood Frenzy Cooldown (30 s), Bloodflare Soul Cooldown (30 s), God Slayer Cooldown (35 s), Tarragon Cloak
+Cooldown (30 s), Tarragon Immunity Cooldown (25 s), Flesh Totem Cooldown (20 s) : débuffs qui empêchent de réutiliser
+une capacité d'armure.
+
+- **[technique]** Calamity 2.2.2 gère ces recharges lui-même (icônes au-dessus des buffs). Les débuffs du wiki reflètent
+  la recharge de Calamity (même durée restante, retirés quand elle finit) et n'ont pas d'autre effet ; l'Infirmière ne les
+  enlève pas.
+- **[choix]** God Slayer : 45 s dans Calamity, ramené à 35 s (page) dans les deux modes (à trancher, « Décisions en attente »).
+  Les autres durées sont celles de Calamity.
+- **[choix]** Flesh Totem Cooldown : pas fait. Le Flesh Totem de Calamity 2.2.2 a été refait (âmes perdues quand on est
+  touché) et n'a plus la capacité de réduction des dégâts que décrit la page.
+
 ### Ogswarm et Darkscule (03/12, `Content/NPCs/Ogswarm/Ogswarm.cs`)
 
 Paliers, chances et message de la page ; les deux modes. Ennemis : ceux de la page qui existent (Ogsculian, Nightmare et

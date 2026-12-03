@@ -1335,6 +1335,15 @@ défaite d'Umbrus, message « Chunks of the abyss have risen into the skies. »
       Scalar Stone, 3 coins de l'écran avec 6 boules d'Evercold chercheuses, en Revengeance 5 s sur place puis ruée énorme.
       Butin : Esseric Scales, Voidstone, une arme sur 11. Les Hyperfish ne l'attaquent pas, les Crystalfish si
 
+## 96. Lot du 03/12 (66) : débuffs de recharge
+
+Lot du 03/12 (66) : Bloodflare Helm, Bloodflare Body Armor, Bloodflare Cuisses, God Slayer Chestplate
+
+- [ ] Avec les armures de Calamity, après la capacité : débuff à côté de l'icône de recharge de Calamity, même durée
+      restante. Blood Frenzy (Bloodflare mêlée) 30 s, Bloodflare Soul (Bloodflare distance) 30 s, Tarragon Cloak
+      (Tarragon mêlée) 30 s, Tarragon Immunity (Tarragon voleur) 25 s, God Slayer (ruée) **35 s** au lieu de 45 s.
+      Infirmière : ne les enlève pas
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (03/12) **Town Slimes** : la page dit « three / {{fantag}} six » sans dire lesquels sont d'un addon. Les six sont
@@ -1377,6 +1386,9 @@ défaite d'Umbrus, message « Chunks of the abyss have risen into the skies. »
 - [ ] (03/12) **Amazon / Amazon Prime** : écartés (marques réelles, contenu grossier), comme les références à d'autres
       œuvres ; d'accord ? Astrageldon Slime sauté (page {{Historical}}).
 
+- [ ] (03/12) **Débuffs de recharge** : en Full Fandom et en Calamity++, les 5 débuffs s'affichent en plus des icônes
+      de recharge de Calamity, et la recharge de la ruée de God Slayer passe à 35 s (page) au lieu de 45 s. Proposition :
+      Calamity++ garde 45 s et n'affiche que l'icône de Calamity (pas de doublon) ?
 - [ ] (03/12) **Ceasing Void** : Taming proposé (le faire percuter 20 murs à pleine course ; 10 en Calamity++).
 
 - [ ] (03/12) **Parchemins et Enchanted Tumor** : la page *Scrolls* dit « deux parchemins à la fois » (fait ainsi) ; la page
