@@ -1351,7 +1351,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [ ] Seashatter Armor — addon: Calamity: Tales of the Aquatic
 - [x] Shroomite Visage
 - [x] Twisted Netherite armor
-- [ ] Winter Soldier armor — addon: Apotheosis and Friends
+- [x] Winter Soldier armor — addon: Apotheosis and Friends
 - [x] Wulfrum Hardhat
 - [x] Wulfrum Lenses
 - [x] Wulfrum Mining Helmet

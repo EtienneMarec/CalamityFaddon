@@ -950,6 +950,9 @@ namespace CalamityFandom.Common.Debug
             var generalShop1203 = new Item[40];
             ModContent.GetInstance<Content.NPCs.TheGeneral.TheGeneral>().ModifyActiveShop("Shop", generalShop1203);
             Expect(generalShop1203.Any(i => i != null && i.type == ModContent.ItemType<Content.Items.Weapons.Lot1203.PinesPenetrator>()), "The General vend le Pine's Penetrator");
+            // Armure Winter Soldier (03/12) : vendue par The General après la Moon Lord (boutique résolue par nom)
+            foreach (string w in new[] { "Winter Soldier's Visage", "Winter Soldier's Chestplate", "Winter Soldier's Leggings" })
+                Expect(WikiRecipes.ResolveItem(w) > 0, $"{w} trouvable par son nom");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");

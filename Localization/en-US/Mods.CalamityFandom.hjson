@@ -6538,6 +6538,25 @@ Items: {
 		DisplayName: Vehement Prayer
 		Tooltip: Sacrifice to unlock the Devil of Vehemence.
 	}
+
+	WinterSoldiersVisage: {
+		DisplayName: Winter Soldier's Visage
+		Tooltip: 12% increased damage and 8% increased critical strike chance
+	}
+
+	WinterSoldiersChestplate: {
+		DisplayName: Winter Soldier's Chestplate
+		Tooltip: +2 max minions, 12% increased damage, and 8% increased critical strike chance
+	}
+
+	WinterSoldiersLeggings: {
+		DisplayName: Winter Soldier's Leggings
+		Tooltip:
+			'''
+			12% increased movement speed
+			12% increased damage and critical strike chance
+			'''
+	}
 }
 
 Projectiles: {
@@ -7446,141 +7465,43 @@ Projectiles: {
 	AlicornCharge.DisplayName: Alicorn
 	TheKingsGambitYoyo.DisplayName: The King's Gambit
 	TheKingsGambitSlime.DisplayName: Slime
+	BloonariusMinion.DisplayName: Bloonarius
+	InflatorCharge.DisplayName: Bloonarius
+	Bloon.DisplayName: Bloon
+	BloonPlagueCloud.DisplayName: Plagued Cloud
+	BloonShrapnel.DisplayName: Shrapnel
+	SolverBioform.DisplayName: Solver Bioform
+	SolverSingularity.DisplayName: Singularity
+	ShadowRemnant.DisplayName: Shadow Remnant
+	ArcSnare.DisplayName: Arc Snare
+	MiniNecron.DisplayName: Mini Necron
+	MiniGaussBolt.DisplayName: Gauss Bolt
+	GluttonousWorm.DisplayName: Gluttonous Worm
+	AegisScythe.DisplayName: Scythe
+	LilMineProj.DisplayName: Li'l Mine
+	LilMineBlast.DisplayName: Explosion
+	BoneCluster.DisplayName: Bone Cluster
+	BoneShard.DisplayName: Bone
+	DeicideDemon.DisplayName: Demon
+	RampartBloodDemon.DisplayName: Little Blood Demon
+	RampartFireball.DisplayName: Bloody Fireball
+	SanguineExplosionRampart.DisplayName: Sanguine Explosion
+	ShadowShatter.DisplayName: Shadow Shatter
+	ShadowLaser.DisplayName: Shadow Laser
+	VehDart.DisplayName: Brimstone Dart
+	VehEnergySphere.DisplayName: Brimstone Energy Sphere
+	VehLightning.DisplayName: Lightning
+	VehFireball.DisplayName: Brimstone Fireball
+	VehBomb.DisplayName: Brimstone Bomb
+	VehHellblast.DisplayName: Brimstone Hellblast
+	VehRay.DisplayName: Brimstone Deathray
+	VehShockwave.DisplayName: Shockwave
+	VehemenceThrow.DisplayName: Vehemence
+	VehSkull.DisplayName: Skull
+	VehLightningStrike.DisplayName: Lightning
 
-	BloonariusMinion: {
-		DisplayName: Bloonarius
-	}
-
-	InflatorCharge: {
-		DisplayName: Bloonarius
-	}
-
-	Bloon: {
-		DisplayName: Bloon
-	}
-
-	BloonPlagueCloud: {
-		DisplayName: Plagued Cloud
-	}
-
-	BloonShrapnel: {
-		DisplayName: Shrapnel
-	}
-
-	SolverBioform: {
-		DisplayName: Solver Bioform
-	}
-
-	SolverSingularity: {
-		DisplayName: Singularity
-	}
-
-	ShadowRemnant: {
-		DisplayName: Shadow Remnant
-	}
-
-	ArcSnare: {
-		DisplayName: Arc Snare
-	}
-
-	MiniNecron: {
-		DisplayName: Mini Necron
-	}
-
-	MiniGaussBolt: {
-		DisplayName: Gauss Bolt
-	}
-
-	GluttonousWorm: {
-		DisplayName: Gluttonous Worm
-	}
-
-	AegisScythe: {
-		DisplayName: Scythe
-	}
-
-	LilMineProj: {
-		DisplayName: Li'l Mine
-	}
-
-	LilMineBlast: {
-		DisplayName: Explosion
-	}
-
-	BoneCluster: {
-		DisplayName: Bone Cluster
-	}
-
-	BoneShard: {
-		DisplayName: Bone
-	}
-
-	DeicideDemon: {
-		DisplayName: Demon
-	}
-
-	RampartBloodDemon: {
-		DisplayName: Little Blood Demon
-	}
-
-	RampartFireball: {
-		DisplayName: Bloody Fireball
-	}
-
-	SanguineExplosionRampart: {
-		DisplayName: Sanguine Explosion
-	}
-
-	ShadowShatter: {
-		DisplayName: Shadow Shatter
-	}
-
-	ShadowLaser: {
-		DisplayName: Shadow Laser
-	}
-
-	VehDart: {
-		DisplayName: Brimstone Dart
-	}
-
-	VehEnergySphere: {
-		DisplayName: Brimstone Energy Sphere
-	}
-
-	VehLightning: {
-		DisplayName: Lightning
-	}
-
-	VehFireball: {
-		DisplayName: Brimstone Fireball
-	}
-
-	VehBomb: {
-		DisplayName: Brimstone Bomb
-	}
-
-	VehHellblast: {
-		DisplayName: Brimstone Hellblast
-	}
-
-	VehRay: {
-		DisplayName: Brimstone Deathray
-	}
-
-	VehShockwave: {
-		DisplayName: Shockwave
-	}
-
-	VehemenceThrow: {
-		DisplayName: Vehemence
-	}
-
-	VehSkull: {
-		DisplayName: Skull
-	}
-
-	VehLightningStrike: {
-		DisplayName: Lightning
+	WinterSoldierClone: {
+		DisplayName: Winter Soldier
 	}
 }
 
@@ -8992,12 +8913,13 @@ NPCs: {
 		DisplayName: Agent
 		Receive: Receive Items
 		Arrived: Someone is watching the Codebreaker...
+
 		Dialogue: {
 			Any0: Listen: if anyone asks, I'm dead, you're dead, it would be impossible for us to have a conversation.
 			Any1: Yharim? You know, if we had our way, he'd be behind bars by now.
 			Any2: Do you happen to, ah... know the individual who created your machine? We've been trying to track him down.
 			Any3: I'm glad you aren't talking. Not only does it not alert people to my presence, it also prevents you from looking like a fool for talking to nobody.
-			Any4: "Here's our deal: I study this machine, I give you some items to stay quiet about it, and nobody knows about anything that happened."
+			Any4: Here's our deal: I study this machine, I give you some items to stay quiet about it, and nobody knows about anything that happened.
 			Any5: We've gathered a lot of intel on the properties of that glowy liquid. It's more powerful than you might expect.
 			Any6: We aren't affiliated with any sort of government. We're a pack of lone wolves.
 			Any7: No, I'm telling you, the machine is-uh... hey, do you want some free items?
@@ -9030,6 +8952,7 @@ NPCs: {
 		Escape: "{0} tried to flee the Devil of Vehemence."
 		Blush: WAAA Do You Really Love Me That Much???
 	}
+
 	CalamityLantern.DisplayName: Calamity Lantern
 	VehementImp.DisplayName: Vehement Imp
 }
@@ -9209,6 +9132,14 @@ WulfrumLegacy: {
 }
 
 WikiArmor: {
+	WinterSoldier:
+		'''
+		Increases damage reduction by 20%
+		Removes the summoner damage penalty
+		Press Armor Set Bonus to summon five lower soldiers that copy all of your equipped gear
+		Each soldier has their own healthbar and are susceptible to damage
+		This ability has a 1 minute cooldown
+		'''
 	TwistedNetherite:
 		'''
 		Dropped items no longer despawn over time or when exiting worlds
@@ -9755,7 +9686,7 @@ FlahiumDecay: Decays into Decayed Flahium in {0} minutes
 Scrolls: {
 	Active: Active (use to turn off)
 	Inactive: Inactive (use to turn on; up to 2 scrolls; with 2, positive effects are weaker and negative effects stronger)
-	Wip: "Effect: work in progress (wiki)"
+	Wip: Effect: work in progress (wiki)
 }
 
 Keybinds: {

@@ -3863,6 +3863,27 @@ explose ; Revengeance : ruées plus rapides qui tournent vers le joueur ; Death 
 - [choix, à valider] Taming : la toucher avec 5 Love Potions lancées (3 en Calamity++), d'après la page (« elle rougit »).
 - Les deux modes.
 
+### Winter Soldier armor (03/12, `Content/Items/Armor/WinterSoldierArmor.cs`)
+
+Vendue par The General après la Moon Lord (1/2/1 platine). Visage 19 défense, +12 % de dégâts, +8 % de critique ;
+Chestplate 28, +2 serviteurs, +12 %, +8 % ; Leggings 22, +12 % de vitesse, +12 % de dégâts et de critique. Rareté 11,
+revente 35 or / 38 or / 35 or 25 argent. Ensemble : +20 % de réduction des dégâts, pas de pénalité d'invocateur de
+Calamity, Armor Set Bonus = cinq clones.
+
+- [choix] La section « Stats » (130 défense, +46 % de dégâts, +38 % de critique, ensemble compris) dépasse la somme des
+  pièces : le bonus d'ensemble ajoute la différence (+61 défense, +10 % de dégâts, +10 % de critique).
+- [choix] Clones : 20 PV, apparence du joueur (translucide) et arme tenue à l'appel (dessinée à la main). Ils errent près
+  du joueur (30 blocs au plus, sautent pour le suivre), s'écartent de l'ennemi ou du projectile hostile le plus proche (8
+  blocs). Arme à projectile : ils le tirent vers l'ennemi le plus proche (50 blocs) à la cadence de l'arme, avec les
+  dégâts de l'arme ; arme sans projectile, à canaliser, lance ou fouet : ils foncent sur l'ennemi et frappent au contact.
+  Dégâts reçus : dégâts du coup (projectiles hostiles ×2, ×4 en Expert, comme sur un joueur) − la moitié de la défense
+  du joueur, au moins 1 ; 1/2 s d'invulnérabilité. Ils disparaissent si le joueur meurt ou retire l'armure.
+- [choix] Recharge d'1 min qui démarre à la mort du dernier clone (la page) ; remise à zéro quand le joueur réapparaît.
+- [technique] Pénalité d'invocateur : on annule le ×0,75 de Calamity (`BalancingConstants.SummonerCrossClassNerf`,
+  interne) sur les coups des projectiles d'invocation.
+- [technique] Le wiki n'a aucune image : icônes et rendu porté de la Snow Ruffian de Calamity (docs/SPRITES.md).
+- Les deux modes.
+
 ### Blocs fabriqués (20/11, `tools/gen_items.py`)
 
 - **[technique]** Les blocs qu'une recette du wiki fabrique et dont le wiki montre le bloc posé sont générés comme les

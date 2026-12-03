@@ -1041,6 +1041,17 @@ Lot du 03/12 (36) : Vehement Prayer, Altar of the Accursed, Love Potion
       éclairs ; 15 % : il attire ; 1 % : il fonce 15 s puis explose (butin)
 - [ ] Taming : lui lancer 5 Love Potions
 
+## 67. Lot du 03/12 (37) : Winter Soldier armor
+
+Lot du 03/12 (37) : Winter Soldier's Visage, Winter Soldier's Chestplate, Winter Soldier's Leggings
+
+- [ ] The General les vend après la Moon Lord (1, 2 et 1 platine) ; image provisoire de la Snow Ruffian
+- [ ] Ensemble : 130 défense, +46 % de dégâts, +38 % de critique, +20 % de réduction des dégâts, +2 serviteurs,
+      +12 % de vitesse ; un serviteur garde ses dégâts quand on tient une arme d'une autre classe
+- [ ] Armor Set Bonus (Y) : cinq clones translucides qui portent notre équipement et tiennent notre arme ; ils tirent
+      son projectile (ou foncent au contact avec une arme de mêlée), s'écartent des ennemis, ont 20 PV (chiffres de
+      dégâts) ; quand le dernier meurt, 1 min de recharge
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (03/12) **Devil of Vehemence** : Taming proposé (la toucher avec 5 Love Potions lancées ; 3 en Calamity++) ;

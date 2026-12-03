@@ -125,7 +125,7 @@ namespace CalamityFandom.Content.NPCs.TheGeneral
 
         public override void AddShops() => new NPCShop(Type, ShopName).Register();
 
-        /// <summary>Boutique de la page (noms résolus en jeu ; ce qui n'existe pas encore est sauté : Frigid Bar, Pine's Penetrator, armure Winter Soldier).</summary>
+        /// <summary>Boutique de la page (noms résolus en jeu ; ce qui n'existe pas encore est sauté : Frigid Bar).</summary>
         private static readonly (string name, int price, Func<bool> cond, bool cosmilite)[] Stock =
         {
             ("Delicious Meat", 20, null, false),
