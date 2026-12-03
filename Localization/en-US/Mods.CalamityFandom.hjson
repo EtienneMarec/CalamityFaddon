@@ -5817,6 +5817,7 @@ Items: {
 		DisplayName: Severed Eye.exe
 		Tooltip: Its chain is actually an optic nerve, meaning it can feel you swinging it around. ouch.
 	}
+
 	FinasGun: {
 		DisplayName: Fina's Gun
 		Tooltip:
@@ -5825,22 +5826,22 @@ Items: {
 			25% chance to not consume ammo
 			'''
 	}
+
 	PandorasChest: {
 		DisplayName: Pandora's Chest
-		Tooltip:
-			'''
-			'Its content is already spilling out...'
-			'''
+		Tooltip: "'Its content is already spilling out...'"
 	}
 
 	Chip: {
 		DisplayName: Chip
 		Tooltip: Used to bet at Black Jack and to buy from the Snowman
 	}
+
 	RaggedyPlush: {
 		DisplayName: Raggedy Plush
 		Tooltip: It's covered in dirt
 	}
+
 	ComplimentaryMint: {
 		DisplayName: Complimentary Mint
 		Tooltip: Grants Somewhat Fulfilled
@@ -5860,6 +5861,7 @@ Items: {
 		DisplayName: Star Flare
 		Tooltip: Dead Deimos attack me in the Hallow!
 	}
+
 	HeliosPartisan: {
 		DisplayName: Helios Partisan
 		Tooltip:
@@ -5868,6 +5870,7 @@ Items: {
 			Fires a huge solar deathray
 			'''
 	}
+
 	Deicide: {
 		DisplayName: Deicide
 		Tooltip:
@@ -5899,10 +5902,7 @@ Items: {
 
 	DeimosPlushie: {
 		DisplayName: Deimos Plushie
-		Tooltip:
-			'''
-			'It's soft!'
-			'''
+		Tooltip: "'It's soft!'"
 	}
 
 	PlagueStation: {
@@ -5915,6 +5915,7 @@ Items: {
 			A cozy gamer is a menacing gamer
 			'''
 	}
+
 	Regeterrence: {
 		DisplayName: Regeterrence
 		Tooltip:
@@ -5927,6 +5928,7 @@ Items: {
 			'Remnant.'
 			'''
 	}
+
 	DeckofSouls: {
 		DisplayName: Deck of Souls
 		Tooltip:
@@ -5936,6 +5938,7 @@ Items: {
 			Stealth strikes release more souls and leave behind souls as they travel
 			'''
 	}
+
 	SkyalconSpallation: {
 		DisplayName: Skyalcon Spallation
 		Tooltip: Summons a drone that fires lasers that inflict Miracle Blight
@@ -5966,6 +5969,7 @@ Items: {
 			Touching lava kills you instantly
 			'''
 	}
+
 	BrainoftheLegendary: {
 		DisplayName: Brain of the Legendary
 		Tooltip:
@@ -5982,10 +5986,12 @@ Items: {
 			Adrenaline mode damage increased by 20%
 			'''
 	}
+
 	VoidArtifact: {
 		DisplayName: Void Artifact
 		Tooltip: 100% increased max health, elementals dont attack you, creates a void man ally
 	}
+
 	ButchersGlove: {
 		DisplayName: Butcher's Glove
 		Tooltip:
@@ -6014,6 +6020,7 @@ Items: {
 			Dodges can be disabled independently of whether or not Armageddon is not enabled
 			'''
 	}
+
 	IronHeart: {
 		DisplayName: Iron Heart
 		Tooltip:
@@ -6023,14 +6030,17 @@ Items: {
 			Can be toggled on and off.
 			'''
 	}
+
 	Daylight: {
 		DisplayName: Daylight
 		Tooltip: Summons the sun
 	}
+
 	Moonlight: {
 		DisplayName: Moonlight
 		Tooltip: Summons the moon
 	}
+
 	DefiledFeather: {
 		DisplayName: Defiled Feather
 		Tooltip:
@@ -6039,6 +6049,7 @@ Items: {
 			Favorite this item to disable wings.
 			'''
 	}
+
 	ChargerTestItem: {
 		DisplayName: Charger Test Item
 		Tooltip:
@@ -6052,6 +6063,7 @@ Items: {
 		DisplayName: Aeries
 		Tooltip: Converts musket balls into shockblast rounds that steal enemy life
 	}
+
 	Skullmasher: {
 		DisplayName: Skullmasher
 		Tooltip:
@@ -6060,22 +6072,27 @@ Items: {
 			Fires a spread of 4 high velocity bullets that split into additional bullets upon hitting an enemy
 			'''
 	}
+
 	AncientCrusher: {
 		DisplayName: Ancient Crusher
 		Tooltip: Summons fossil spikes on enemy hits
 	}
+
 	Crimsaber: {
 		DisplayName: Crimsaber
 		Tooltip: A sword fused with the blood of the gods
 	}
+
 	HeartRapier: {
 		DisplayName: Heart Rapier
 		Tooltip: Heals the player on enemy hits
 	}
+
 	DemonicPitchfork: {
 		DisplayName: Demonic Pitchfork
 		Tooltip: Fires a demonic pitchfork
 	}
+
 	Shroomerang: {
 		DisplayName: Shroomerang
 		Tooltip:
@@ -6089,6 +6106,7 @@ Items: {
 		DisplayName: Frigid Bar
 		Tooltip: Cold to the touch
 	}
+
 	FrostsparkBullet: {
 		DisplayName: Frostspark Bullet
 		Tooltip:
@@ -6097,6 +6115,7 @@ Items: {
 			Enemies that are immune to being frozen take more damage from these bullets
 			'''
 	}
+
 	ReaverHelmet: {
 		DisplayName: Reaver Helmet
 		Tooltip:
@@ -6105,6 +6124,7 @@ Items: {
 			10% increased movement speed and can move freely through liquids
 			'''
 	}
+
 	ReaverMask: {
 		DisplayName: Reaver Mask
 		Tooltip:
@@ -6185,6 +6205,21 @@ Items: {
 			'''
 			Fires a stream of slime when enemies are near
 			A somewhat agile yoyo
+			'''
+	}
+
+	JewelCore: {
+		DisplayName: Jewel Core
+		Tooltip: ""
+	}
+
+	TheInflatorsController: {
+		DisplayName: The Inflator's Controller
+		Tooltip:
+			'''
+			Awaken the bloon from the murky depth to fight off enemies
+			Holding the use button fills it with a copious amount of Bloons, which is spewed out on release
+			What it spews out depends on the player's amount of life currently
 			'''
 	}
 }
@@ -6326,6 +6361,7 @@ Projectiles: {
 		CosmicShivProj.DisplayName: Cosmic Shiv
 		GalileoGladiusProj.DisplayName: Galileo Gladius
 		SporeKnifeShortsword.DisplayName: Spore Knife
+		HeartRapierProjectile.DisplayName: Heart Rapier Projectile
 	}
 
 	SlimePuppetBall.DisplayName: Slime Ball
@@ -7017,257 +7053,102 @@ Projectiles: {
 	MiracleBlightedEye.DisplayName: Miracle Blighted Eye
 	VitreoBolt.DisplayName: Exo Bolt
 	VitreoBeam.DisplayName: Exo Beam
+	SeveredEyeFlail.DisplayName: Severed Eye.exe
+	SeveredEyeDetached.DisplayName: Severed Eye
+	SeveredBlood.DisplayName: Blood Stream
+	OpenedPandorasChest.DisplayName: Opened Pandora's Chest
+	CursedApparition.DisplayName: Cursed Apparition
+	PandoraShadowBall.DisplayName: Shadow Ball
+	PandoraFireball.DisplayName: Fireball
+	PandoraWallLaser.DisplayName: Laser Wall
+	PandoraFocusedLaser.DisplayName: Focused Laser
+	PandoraStar.DisplayName: Falling Star
+	NebulaBlaze.DisplayName: Nebula Blaze
+	PandoraGreekFire.DisplayName: Greek Fire
+	BronzeSteam.DisplayName: Steam
+	BronzePlasmaLaser.DisplayName: Plasma Laser
+	SmallAergiaNeuron.DisplayName: Aergia Neuron
+	AergianPulse.DisplayName: Blue Exo Pulse Laser
+	BlueExoPulseLaser.DisplayName: Blue Exo Pulse Laser
+	RedExoPulseLaser.DisplayName: Red Exo Pulse Laser
+	LargeTeslaSphere.DisplayName: Large Tesla Sphere
+	NeuronBlast.DisplayName: Neuron Explosion
+	NoxSpike.DisplayName: Nox Spike
+	NoxComet.DisplayName: Nox Comet
+	NoxShard.DisplayName: Nox Shard
+	NoxFireball.DisplayName: Nox Fireball
+	NoxRift.DisplayName: Nox Rift
+	NoxRay.DisplayName: Nox Ray
+	StarFlareYoyo.DisplayName: Star Flare
+	DecapAttack.DisplayName: Decap Attack
+	Solarfork.DisplayName: Tuning Fork
+	SolarRay.DisplayName: Solar Deathray
+	DeicidePunch.DisplayName: Punch
+	SacrilegiousFist.DisplayName: Sacrilegious Fist
+	SodaRushSlash.DisplayName: Sparkling Rush
+	SodaCircleSlash.DisplayName: Sparkling Slash
+	SodaWave.DisplayName: Soda Wave
+	UmbrusNoxExplosion.DisplayName: Nox Explosion
+	UmbrusNoxBlast.DisplayName: Nox Blast
+	HolySpear.DisplayName: Holy Spear
+	RegeterrenceFireball.DisplayName: Bloody Fireball
+	PhantomTalisman.DisplayName: Phantom Talisman
+	LostSoul.DisplayName: Lost Soul
+	SkyalconDrone.DisplayName: Skyalcon Drone
+	SkyalconLaser.DisplayName: Laser
+	ExoLight.DisplayName: Exolight
+	ExoBlade.DisplayName: Exoblade Beam
+	ExoRay.DisplayName: Exo Ray
+	ExoNuke.DisplayName: Gauss Nuke
+	ExoStar.DisplayName: Exo Star
+	ExoSword.DisplayName: Exo Slayer Sword
+	ExoNeutronStar.DisplayName: Neutron Star
+	ExoSingularity.DisplayName: Singularity
+	NeutronOrb.DisplayName: Neutron Orb
+	NeutronExplosion.DisplayName: Neutron Explosion
+	NeutronSpinner.DisplayName: Neutron Beams
+	NeutronPrism.DisplayName: Neutron Beam
+	NeutronSlash.DisplayName: Exo Slash
+	NeutronBoomerang.DisplayName: Neutron Orb
+	NeutronMini.DisplayName: Neutron Orb
+	NeutronBeam.DisplayName: Neutron Beam
+	ExodygenBlast.DisplayName: Exo Blast
+	SloomeBall.DisplayName: Sloome Ball
+	ButcherMachete.DisplayName: Machete
+	LittleBloodDemon.DisplayName: Little Blood Demon
+	VoidManAlly.DisplayName: Void Man
+	VoidOrb.DisplayName: Void Orb
+	ButcherSanguineExplosion.DisplayName: Sanguine Explosion
+	FossilSpike.DisplayName: Spike
+	HeartRapierProjectile.DisplayName: Rapier
+	DemonicPitchforkProj.DisplayName: Pitchfork
+	LegacyShroomerangProj.DisplayName: Shroomerang
+	FrostsparkBulletProj.DisplayName: Frostspark Bullet
+	ReaverOrb.DisplayName: Reaver Orb
+	DrunkPrincessRay.DisplayName: Ray
+	DrunkPrincessBolt.DisplayName: Bolt
+	AlicornCharge.DisplayName: Alicorn
+	TheKingsGambitYoyo.DisplayName: The King's Gambit
+	TheKingsGambitSlime.DisplayName: Slime
 
-	SeveredEyeFlail: {
-		DisplayName: Severed Eye.exe
-	}
-	SeveredEyeDetached: {
-		DisplayName: Severed Eye
-	}
-	SeveredBlood: {
-		DisplayName: Blood Stream
-	}
-	OpenedPandorasChest: {
-		DisplayName: Opened Pandora's Chest
-	}
-	CursedApparition: {
-		DisplayName: Cursed Apparition
-	}
-	PandoraShadowBall: {
-		DisplayName: Shadow Ball
-	}
-	PandoraFireball: {
-		DisplayName: Fireball
-	}
-	PandoraWallLaser: {
-		DisplayName: Laser Wall
-	}
-	PandoraFocusedLaser: {
-		DisplayName: Focused Laser
-	}
-	PandoraStar: {
-		DisplayName: Falling Star
-	}
-	NebulaBlaze: {
-		DisplayName: Nebula Blaze
-	}
-	PandoraGreekFire: {
-		DisplayName: Greek Fire
-	}
-
-	BronzeSteam: {
-		DisplayName: Steam
-	}
-	BronzePlasmaLaser: {
-		DisplayName: Plasma Laser
-	}
-
-	SmallAergiaNeuron: {
-		DisplayName: Aergia Neuron
-	}
-	AergianPulse: {
-		DisplayName: Blue Exo Pulse Laser
-	}
-	BlueExoPulseLaser: {
-		DisplayName: Blue Exo Pulse Laser
-	}
-	RedExoPulseLaser: {
-		DisplayName: Red Exo Pulse Laser
-	}
-	LargeTeslaSphere: {
-		DisplayName: Large Tesla Sphere
-	}
-	NeuronBlast: {
-		DisplayName: Neuron Explosion
-	}
-
-	NoxSpike: {
-		DisplayName: Nox Spike
-	}
-	NoxComet: {
-		DisplayName: Nox Comet
-	}
-	NoxShard: {
-		DisplayName: Nox Shard
-	}
-	NoxFireball: {
-		DisplayName: Nox Fireball
-	}
-	NoxRift: {
-		DisplayName: Nox Rift
-	}
-	NoxRay: {
-		DisplayName: Nox Ray
-	}
-
-	StarFlareYoyo: {
-		DisplayName: Star Flare
-	}
-	DecapAttack: {
-		DisplayName: Decap Attack
-	}
-	Solarfork: {
-		DisplayName: Tuning Fork
-	}
-	SolarRay: {
-		DisplayName: Solar Deathray
-	}
-	DeicidePunch: {
-		DisplayName: Punch
-	}
-	SacrilegiousFist: {
-		DisplayName: Sacrilegious Fist
+	BloonariusMinion: {
+		DisplayName: Bloonarius
 	}
 
-	SodaRushSlash: {
-		DisplayName: Sparkling Rush
-	}
-	SodaCircleSlash: {
-		DisplayName: Sparkling Slash
-	}
-	SodaWave: {
-		DisplayName: Soda Wave
+	InflatorCharge: {
+		DisplayName: Bloonarius
 	}
 
-	UmbrusNoxExplosion: {
-		DisplayName: Nox Explosion
-	}
-	UmbrusNoxBlast: {
-		DisplayName: Nox Blast
+	Bloon: {
+		DisplayName: Bloon
 	}
 
-	HolySpear: {
-		DisplayName: Holy Spear
+	BloonPlagueCloud: {
+		DisplayName: Plagued Cloud
 	}
 
-	RegeterrenceFireball: {
-		DisplayName: Bloody Fireball
-	}
-	PhantomTalisman: {
-		DisplayName: Phantom Talisman
-	}
-	LostSoul: {
-		DisplayName: Lost Soul
-	}
-	SkyalconDrone: {
-		DisplayName: Skyalcon Drone
-	}
-	SkyalconLaser: {
-		DisplayName: Laser
-	}
-
-	ExoLight: {
-		DisplayName: Exolight
-	}
-	ExoBlade: {
-		DisplayName: Exoblade Beam
-	}
-	ExoRay: {
-		DisplayName: Exo Ray
-	}
-	ExoNuke: {
-		DisplayName: Gauss Nuke
-	}
-	ExoStar: {
-		DisplayName: Exo Star
-	}
-	ExoSword: {
-		DisplayName: Exo Slayer Sword
-	}
-	ExoNeutronStar: {
-		DisplayName: Neutron Star
-	}
-	ExoSingularity: {
-		DisplayName: Singularity
-	}
-	NeutronOrb: {
-		DisplayName: Neutron Orb
-	}
-	NeutronExplosion: {
-		DisplayName: Neutron Explosion
-	}
-	NeutronSpinner: {
-		DisplayName: Neutron Beams
-	}
-	NeutronPrism: {
-		DisplayName: Neutron Beam
-	}
-	NeutronSlash: {
-		DisplayName: Exo Slash
-	}
-	NeutronBoomerang: {
-		DisplayName: Neutron Orb
-	}
-	NeutronMini: {
-		DisplayName: Neutron Orb
-	}
-	NeutronBeam: {
-		DisplayName: Neutron Beam
-	}
-
-	ExodygenBlast: {
-		DisplayName: Exo Blast
-	}
-
-	SloomeBall: {
-		DisplayName: Sloome Ball
-	}
-
-	ButcherMachete: {
-		DisplayName: Machete
-	}
-	LittleBloodDemon: {
-		DisplayName: Little Blood Demon
-	}
-	VoidManAlly: {
-		DisplayName: Void Man
-	}
-	VoidOrb: {
-		DisplayName: Void Orb
-	}
-
-	ButcherSanguineExplosion: {
-		DisplayName: Sanguine Explosion
-	}
-
-	FossilSpike: {
-		DisplayName: Spike
-	}
-	HeartRapierProjectile: {
-		DisplayName: Rapier
-	}
-	DemonicPitchforkProj: {
-		DisplayName: Pitchfork
-	}
-	LegacyShroomerangProj: {
-		DisplayName: Shroomerang
-	}
-
-	FrostsparkBulletProj: {
-		DisplayName: Frostspark Bullet
-	}
-	ReaverOrb: {
-		DisplayName: Reaver Orb
-	}
-
-	DrunkPrincessRay: {
-		DisplayName: Ray
-	}
-
-	DrunkPrincessBolt: {
-		DisplayName: Bolt
-	}
-
-	AlicornCharge: {
-		DisplayName: Alicorn
-	}
-
-	TheKingsGambitYoyo: {
-		DisplayName: The King's Gambit
-	}
-
-	TheKingsGambitSlime: {
-		DisplayName: Slime
+	BloonShrapnel: {
+		DisplayName: Shrapnel
 	}
 }
 
@@ -7964,6 +7845,7 @@ Buffs: {
 		DisplayName: Plague Chair
 		Description: Riding a mildly physics adhering throne
 	}
+
 	SkyalconDroneBuff: {
 		DisplayName: Skyalcon Drone
 		Description: The drone fights for you
@@ -7973,6 +7855,7 @@ Buffs: {
 		DisplayName: Weak Hands
 		Description: Your hands shake violently
 	}
+
 	Envoidment: {
 		DisplayName: Envoidment
 		Description: Omnia ad nihilum
@@ -7981,6 +7864,11 @@ Buffs: {
 	AlicornBuff: {
 		DisplayName: Alicorn
 		Description: Flying away!
+	}
+
+	BloonariusPresence: {
+		DisplayName: Bloonarius' presence
+		Description: The sludge behemoth towers above you...
 	}
 }
 
@@ -8323,6 +8211,7 @@ NPCs: {
 		DisplayName: Pandora, the Hypnotized Witch
 		Bestiary: A magical girl who was brainwashed by an evil clone, along with her friends. Her friends' whereabout is still unknown...
 	}
+
 	BabySkeletronHead: {
 		DisplayName: Baby Skeletron Head.exe
 		Bestiary: An unstable little dungeon guardian, eternally aflame and bleeding for some reason. Pandora must have shoved a malicious soul into them, hence their instability.
@@ -8332,16 +8221,14 @@ NPCs: {
 		DisplayName: Bronze Serpent
 		Bestiary: A bronze automaton of a serpent that burrows through the frozen depths of Hell, venting steam from its plates.
 	}
-	BronzeSerpentBody: {
-		DisplayName: Bronze Serpent
-	}
-	BronzeSerpentTail: {
-		DisplayName: Bronze Serpent
-	}
+
+	BronzeSerpentBody.DisplayName: Bronze Serpent
+	BronzeSerpentTail.DisplayName: Bronze Serpent
 
 	Snowman: {
 		DisplayName: Snowman
 		Bestiary: A former member of the Frost Legion who ended up in Hell, and now runs a Black Jack table in its frozen pits.
+
 		Dialogue: {
 			Before0: Ay you, you wanna play a game?
 			Before1: Finally, somewhere a lil' less on the melty side I can spend an eternity in.
@@ -8385,57 +8272,76 @@ NPCs: {
 			Midas: Wow, you really are a winner aintcha? Tell you what, I've got somethin a big dog like you might find useful. Ain't gonna be cheap, of course...
 			IcicleRing: Huh? What's that on your finger? Hey, that's my ring! You can keep it, I don't need it anymore. Always hurt my branches whenever I put it on.
 		}
+
+		TownNPCMood: {
+			Content: I am content.
+			NoHome: I hate not having a home.
+			FarFromHome: I am too far from home.
+			LoveSpace: I love having so much space.
+			DislikeCrowded: I dislike how crowded I am.
+			HateCrowded: I hate how crowded I am.
+			LikeNPC_Princess: I like {NPCName}.
+			Princess_LovesNPC: I like {NPCName}.
+		}
 	}
 
 	XP00Hypnos: {
 		DisplayName: XP-00 Hypnos
 		Bestiary: A cerebral dreadnaught, and quite possibly one of Draedon's finest creations. While the usage of gray matter is questionable, the feat of getting a brain to interface with cybernetics is impressive.
 	}
-	HypnosPlug: {
-		DisplayName: XP-00 Hypnos Plug
-	}
-	AergiaNeuron: {
-		DisplayName: XP-00 Hypnos Aergia Neuron
-	}
+
+	HypnosPlug.DisplayName: XP-00 Hypnos Plug
+	AergiaNeuron.DisplayName: XP-00 Hypnos Aergia Neuron
 
 	Umbrus: {
 		DisplayName: Purgatory Arbiter, Umbrus
 		Bestiary: Chaos is ever expanding, permanent. It is in your very nature.
 	}
-	ChaosConstruct: {
-		DisplayName: Chaos Construct
-	}
+
+	ChaosConstruct.DisplayName: Chaos Construct
 
 	StarbornPrincess: {
 		DisplayName: Starborn Princess
-		Bestiary: "The mere creation of two opposites: the divine and the irreligious."
+		Bestiary: The mere creation of two opposites: the divine and the irreligious.
+
 		Dialogue: {
-			Homeless0: "I've always been homeless, so it's sort of the norm for me."
-			Homeless1: "Do you have a house? I'd like to see it!"
-			Homeless2: "Not to ask for too much but... can I have a house? Is that too much to ask? Sorry..."
-			Any0: "Did you hear about that one artist? I think they are called something like Everquartz... well- I think they're weird personally."
-			Any1: "I really like reading books and I like studying on how to warp myself to different timelines. It's an interesting sight to see, seeing yourself from the past or seeing yourself in another reality. I've seen many realities, all come in different shapes and sizes. All have different orders and different ways of running their socities. It's sooooo interesting!"
-			Any2: "I hate both of my parents to be honest, they're both as bad as each other... sort of. I can't remember."
-			Any3: "What is your opinion on chicken nuggets?"
-			Any4: "*starts doing the cha cha slide* Cha cha real smooth!"
-			Any5: "When I was 'born', I was just a mere essence existing that relied on both my mother and my father. I don't know how I was created... but if you haven't already figured that out, my parents are The Profaned Goddess and that stupid god eating creature. He's stupid, we're all stupid. I think that concludes this conversation."
-			Hallow0: "I think the Hallow is quite a deceiving place. It's quite unique, actually. I really do like it, but man those unicorns are lethal. Have you not seen them?!"
-			Hallow1: "You would think that a biome full of fairies and unicorns would be a little kinder sometimes..."
-			Party0: "Wow! Parties are so much fun. I love hopping around and dancing and all that confetti is so fun! It's so bright and colorful! I love it!"
-			Party1: "My mother would always disapprove of parties... so having to experience one in person now is a little odd for me, but I'm loving it!"
-			BloodMoon0: "Mortals and sinners like YOU should not be allowed to roam the planet in such a mess. If my mother was around, I would have personally took you to her to get a cleansing. Being cleansed isn't the most pretty sight, so be LUCKY that she is dead... I'm not too happy about that."
-			BloodMoon1: "If the world was cleansed, my mother would be happy. You just so happened to ruin it... I do not have pity for you, sinner."
-			BloodMoon2: "BURN, BURN, BURN! Cleanse the world of its otherworldly sins!"
-			BloodMoon3: "I promised my mother that I would continue on my legacy as a such a divine essence, and that includes to try cleanse this world of its disgusting sins. I probably keep going on about it too much, but it's true. I must continue on to cleanse the world. My mother would be so happy to hear that I would try to continue my legacy on but guess who killed her?! See what I mean?!"
-			BloodMoon4: "See the horns on my head? They're from goddesses. GODDESSES."
-			BloodMoon5: "If you mention Mr Dweller again, I will dissolve your soul."
-			Angler: "Did you hear about {0}? Yeah, that short kid with the weird hat and stuff? Well I don't like him."
-			DoG0: "My mother was an interesting character, but I just never felt with her... the idea of burning the world just never stood right with me, but I never really verbally spoke about it because I was afraid my mother would KILL me for it. I wonder what it would've been like if my dad took me instead. I feel like he would've used me as a sentinel or something. Yikes."
-			DoG1: "Considering how weak you originally were, I do wonder if your growth will ever reach a limit. I'm curious!"
-			DoG2: "My father? Oh, well he wasn't the best character around... I hadn't really known him for that long considering I always stayed with my mother, but I heard he was just... bad. I don't know how else to describe it, but I don't like him. I would've preferred to stay with my mother, but considering she is dead- I am not too sure who to stay with. I guess that's why I stayed with you, because you have shelter... I'm alone now. I don't have anyone to rely on anymore."
-			DoG3: "It's a bit weird to say this, but thank you for defeating both of my parents. The world is much more great now without those two around. Keeping those two apart was hard work. Let's just say it would've been a universal catastrophe if this was in my earlier stages of my existence. I am glad I don't have to deal with the stress about keeping up my dad's [[Delicious Meat]] addiction. Though, I'm a bit sad that I don't have anyone to rely on now."
+			Homeless0: I've always been homeless, so it's sort of the norm for me.
+			Homeless1: Do you have a house? I'd like to see it!
+			Homeless2: Not to ask for too much but... can I have a house? Is that too much to ask? Sorry...
+			Any0: Did you hear about that one artist? I think they are called something like Everquartz... well- I think they're weird personally.
+			Any1: I really like reading books and I like studying on how to warp myself to different timelines. It's an interesting sight to see, seeing yourself from the past or seeing yourself in another reality. I've seen many realities, all come in different shapes and sizes. All have different orders and different ways of running their socities. It's sooooo interesting!
+			Any2: I hate both of my parents to be honest, they're both as bad as each other... sort of. I can't remember.
+			Any3: What is your opinion on chicken nuggets?
+			Any4: *starts doing the cha cha slide* Cha cha real smooth!
+			Any5: When I was 'born', I was just a mere essence existing that relied on both my mother and my father. I don't know how I was created... but if you haven't already figured that out, my parents are The Profaned Goddess and that stupid god eating creature. He's stupid, we're all stupid. I think that concludes this conversation.
+			Hallow0: I think the Hallow is quite a deceiving place. It's quite unique, actually. I really do like it, but man those unicorns are lethal. Have you not seen them?!
+			Hallow1: You would think that a biome full of fairies and unicorns would be a little kinder sometimes...
+			Party0: Wow! Parties are so much fun. I love hopping around and dancing and all that confetti is so fun! It's so bright and colorful! I love it!
+			Party1: My mother would always disapprove of parties... so having to experience one in person now is a little odd for me, but I'm loving it!
+			BloodMoon0: Mortals and sinners like YOU should not be allowed to roam the planet in such a mess. If my mother was around, I would have personally took you to her to get a cleansing. Being cleansed isn't the most pretty sight, so be LUCKY that she is dead... I'm not too happy about that.
+			BloodMoon1: If the world was cleansed, my mother would be happy. You just so happened to ruin it... I do not have pity for you, sinner.
+			BloodMoon2: BURN, BURN, BURN! Cleanse the world of its otherworldly sins!
+			BloodMoon3: I promised my mother that I would continue on my legacy as a such a divine essence, and that includes to try cleanse this world of its disgusting sins. I probably keep going on about it too much, but it's true. I must continue on to cleanse the world. My mother would be so happy to hear that I would try to continue my legacy on but guess who killed her?! See what I mean?!
+			BloodMoon4: See the horns on my head? They're from goddesses. GODDESSES.
+			BloodMoon5: If you mention Mr Dweller again, I will dissolve your soul.
+			Angler: Did you hear about {0}? Yeah, that short kid with the weird hat and stuff? Well I don't like him.
+			DoG0: My mother was an interesting character, but I just never felt with her... the idea of burning the world just never stood right with me, but I never really verbally spoke about it because I was afraid my mother would KILL me for it. I wonder what it would've been like if my dad took me instead. I feel like he would've used me as a sentinel or something. Yikes.
+			DoG1: Considering how weak you originally were, I do wonder if your growth will ever reach a limit. I'm curious!
+			DoG2: My father? Oh, well he wasn't the best character around... I hadn't really known him for that long considering I always stayed with my mother, but I heard he was just... bad. I don't know how else to describe it, but I don't like him. I would've preferred to stay with my mother, but considering she is dead- I am not too sure who to stay with. I guess that's why I stayed with you, because you have shelter... I'm alone now. I don't have anyone to rely on anymore.
+			DoG3: It's a bit weird to say this, but thank you for defeating both of my parents. The world is much more great now without those two around. Keeping those two apart was hard work. Let's just say it would've been a universal catastrophe if this was in my earlier stages of my existence. I am glad I don't have to deal with the stress about keeping up my dad's [[Delicious Meat]] addiction. Though, I'm a bit sad that I don't have anyone to rely on now.
 			Witch0: "That girl, Calamitas I think her name is... she looks very pretty. I'll respect her privacy, though. "
-			Witch1: "Could you please ask Calamitas something for me? Thank you!"
+			Witch1: Could you please ask Calamitas something for me? Thank you!
+		}
+
+		TownNPCMood: {
+			Content: I am content.
+			NoHome: I hate not having a home.
+			FarFromHome: I am too far from home.
+			LoveSpace: I love having so much space.
+			DislikeCrowded: I dislike how crowded I am.
+			HateCrowded: I hate how crowded I am.
+			LikeNPC_Princess: I like {NPCName}.
+			Princess_LovesNPC: I like {NPCName}.
 		}
 	}
 
@@ -8443,68 +8349,80 @@ NPCs: {
 		DisplayName: Exodygen
 		Bestiary: A God that takes a slime like appearance. Not much is known about this divine entity.
 	}
-	OmegaSighter: {
-		DisplayName: Omega Sighter
-	}
+
+	OmegaSighter.DisplayName: Omega Sighter
 
 	Sloome: {
 		DisplayName: Sloome
-		Bestiary: "What remains of Exodygen once the fight is over. It does not know how it got here."
+		Bestiary: What remains of Exodygen once the fight is over. It does not know how it got here.
+
 		Dialogue: {
-			Homeless0: "Is home?"
-			Homeless1: "WHERE HOME!?"
-			Any0: "keep seeing new things pop out in existence"
-			Any1: "tried talking to slimes. Couldn't talk..."
-			Any2: "If big robot for big worm. then why no big robot for big brain?"
-			Any3: "Nugget?"
-			Any4: "Balloons scare me. Execpt balloon fish."
-			Any5: "I still think puffer fish is best fishy."
-			Any6: "Have heard of Auric slime urban legend? Is true?"
-			Any7: "Egg"
-			Any8: "Eggy?"
-			Any9: "Where the bacon?"
-			Any10: "Can cheese fly?"
-			Any11: "What first, the chicken or chicken?"
-			Any12: "What first, the egg or egg?"
-			Any13: "Who makes clouds? Keep seeing birds clouds"
-			Any14: "Who makes clouds? Keep seeing goldfish clouds"
-			Any15: "Who makes clouds? Keep seeing bunny clouds"
-			Any16: "Found a crate. Nothing, but still took it."
-			Any17: "I Lost jellyfish."
-			Any18: "I don't toes, heard it hurts when stub them."
-			Any19: "Don't know why no use warmth potions in winter"
-			Any20: "Anyone know how got here? because I don't."
-			Any21: "If you're wondering where stuff from. I don't know."
-			Rare0: "Elasomesloome"
-			Rare1: "WOOOM!!!"
-			Rare2: "Beware the killer fishy in San Diego"
-			Rare3: "Had this weird dream where space and fought dark space egg. agreed to stop fighting afterwards. It very weird."
-			Witch: "Who Calamitas"
-			BloodMoon: "Everything red?"
-			Eclipse: "Why horde of monsters out there?"
-			Graveyard: "Where the cemetery from?"
-			Meteor: "This thing made loud boom?"
-			Underworld: "Where am I. Place reminds me of cringe youtube series. Given Mayday flashbacks"
-			Temple: "Wall and floor don't dent."
-			Bees: "NOT THE BEES!."
-			Dungeon: "Very spooky down here."
-			Mushroom: "It blue here"
-			Ocean: "Puffer fishies soon here"
-			Hallow: "Why fairy tale agressive"
-			Crag: "Who Happened"
-			Tooth: "Huh? Why you has my wisdom teeth?"
-			Worthy: "You don't ok. who hurt you?"
+			Homeless0: Is home?
+			Homeless1: WHERE HOME!?
+			Any0: keep seeing new things pop out in existence
+			Any1: tried talking to slimes. Couldn't talk...
+			Any2: If big robot for big worm. then why no big robot for big brain?
+			Any3: Nugget?
+			Any4: Balloons scare me. Execpt balloon fish.
+			Any5: I still think puffer fish is best fishy.
+			Any6: Have heard of Auric slime urban legend? Is true?
+			Any7: Egg
+			Any8: Eggy?
+			Any9: Where the bacon?
+			Any10: Can cheese fly?
+			Any11: What first, the chicken or chicken?
+			Any12: What first, the egg or egg?
+			Any13: Who makes clouds? Keep seeing birds clouds
+			Any14: Who makes clouds? Keep seeing goldfish clouds
+			Any15: Who makes clouds? Keep seeing bunny clouds
+			Any16: Found a crate. Nothing, but still took it.
+			Any17: I Lost jellyfish.
+			Any18: I don't toes, heard it hurts when stub them.
+			Any19: Don't know why no use warmth potions in winter
+			Any20: Anyone know how got here? because I don't.
+			Any21: If you're wondering where stuff from. I don't know.
+			Rare0: Elasomesloome
+			Rare1: WOOOM!!!
+			Rare2: Beware the killer fishy in San Diego
+			Rare3: Had this weird dream where space and fought dark space egg. agreed to stop fighting afterwards. It very weird.
+			Witch: Who Calamitas
+			BloodMoon: Everything red?
+			Eclipse: Why horde of monsters out there?
+			Graveyard: Where the cemetery from?
+			Meteor: This thing made loud boom?
+			Underworld: Where am I. Place reminds me of cringe youtube series. Given Mayday flashbacks
+			Temple: Wall and floor don't dent.
+			Bees: NOT THE BEES!.
+			Dungeon: Very spooky down here.
+			Mushroom: It blue here
+			Ocean: Puffer fishies soon here
+			Hallow: Why fairy tale agressive
+			Crag: Who Happened
+			Tooth: Huh? Why you has my wisdom teeth?
+			Worthy: You don't ok. who hurt you?
+		}
+
+		TownNPCMood: {
+			Content: I am content.
+			NoHome: I hate not having a home.
+			FarFromHome: I am too far from home.
+			LoveSpace: I love having so much space.
+			DislikeCrowded: I dislike how crowded I am.
+			HateCrowded: I hate how crowded I am.
+			LikeNPC_Princess: I like {NPCName}.
+			Princess_LovesNPC: I like {NPCName}.
 		}
 	}
 
 	DrunkPrincess: {
 		DisplayName: Drunk Princess
-		Bestiary: "No one knows where she came from, but no one minds her either. She's a good person to share a drink with, given you don't make her mad."
+		Bestiary: No one knows where she came from, but no one minds her either. She's a good person to share a drink with, given you don't make her mad.
 		DeathButton: Death Count
 		Slapped: "{0} was slapped too hard."
+
 		Deaths: {
-			One: "You have failed {0} time."
-			Many: "You have failed {0} times."
+			One: You have failed {0} time.
+			Many: You have failed {0} times.
 			Over10000: Congratulations! You are now, officially, the biggest loser in Terraria's history! Who was number two? Hell if I know.
 			Over5000: I'm not sure what to say this time. That you're bad and should feel bad? That much was known already.
 			Over2500: Bless your heart. I could dodge better than you even if I were drunk high.
@@ -8513,6 +8431,7 @@ NPCs: {
 			Over250: I admire your tenacity. Keep it up, your enemies are racking up quite the kill count!
 			Over100: Consider lowering the difficulty. If you found that statement irritating, good.
 		}
+
 		Dialogue: {
 			Boss: Why are you talking to me right now? Shouldn't you be bumbling around and dying for my amusement?
 			Homeless0: I could smell my vodka from MILES away!
@@ -8521,9 +8440,9 @@ NPCs: {
 			BloodMoon1: If you're too lazy to craft potions normally, try Blood Orbs. Blood is fuel, dumbass.
 			BloodMoon2: I'm trying to not be bitchy tonight, but it's hard when everyone else won't shut up.
 			BloodMoon3: Sorry, I have no moral compass at the moment.
-			Wife0: "You can't stop me from trying to move in with {0}."
-			Wife1: "I love it when {0}'s hands get sticky from all that... wax."
-			Wife2: "Ever since {0} moved in I haven't been drinking as much... a strange but not unwelcome feeling."
+			Wife0: You can't stop me from trying to move in with {0}.
+			Wife1: I love it when {0}'s hands get sticky from all that... wax.
+			Wife2: Ever since {0} moved in I haven't been drinking as much... a strange but not unwelcome feeling.
 			DayWifeHealed: "{0} helped me learn to accept my past. It's been rough, but I think I'm on the right track now."
 			DayForget: I drink to forget certain... things. What things, you might ask? Well, the point is to forget them, isn't it?
 			Day0: I'm literally balls drunk off my sass right now, what do you want?
@@ -8561,6 +8480,25 @@ NPCs: {
 			Sigil0: So... you found my special bottle. Hope you enjoy it, I know I will.
 			Sigil1: Be sure to dismount me once in a while, I get tired. And besides, I can't rip you off-I mean offer you excellent deals you won't find anywhere else if you're riding me 24/7.
 			Sigil2: Before you ask, no, I do NOT have a heart on my butt while in human form. Don't question my transformation preferences!
+		}
+
+		TownNPCMood: {
+			Content: I am content.
+			NoHome: I hate not having a home.
+			FarFromHome: I am too far from home.
+			LoveSpace: I love having so much space.
+			DislikeCrowded: I dislike how crowded I am.
+			HateCrowded: I hate how crowded I am.
+			LoveBiome: I love {BiomeName}.
+			LikeBiome: I like {BiomeName}.
+			DislikeBiome: I dislike {BiomeName}.
+			HateBiome: I hate {BiomeName}.
+			LoveNPC: I love {NPCName}.
+			LikeNPC: I like {NPCName}.
+			DislikeNPC: I dislike {NPCName}.
+			HateNPC: I hate {NPCName}.
+			LikeNPC_Princess: I like {NPCName}.
+			Princess_LovesNPC: I like {NPCName}.
 		}
 	}
 }
@@ -9228,27 +9166,26 @@ Biomes: {
 	FrozenHellBiome: {
 		DisplayName: Frozen Hell
 		Bestiary: The biting cold chills you to the bone...
+		TownNPCDialogueName: the Frozen Hell Biome
 	}
 }
 
 Blackjack: {
 	Title: Black Jack
-	Chips: "Chips: {0}   Bet: {1}"
-	Total: "Total: {0}"
+	Chips: Chips: {0}   Bet: {1}
+	Total: Total: {0}
 	Deal: Deal
 	Leave: Leave
 	Hit: Hit
 	Stand: Stand
 }
 
-Deicide: {
-	Death: "{0} burst into soup."
-}
+Deicide.Death: "{0} burst into soup."
 
 Transmog: {
 	Title: Transmogrify
 	Working: "{0} x{1} : {2} left"
-	Collect: "Collect {0} x{1}"
+	Collect: Collect {0} x{1}
 	Instant: instant
 }
 
@@ -9283,6 +9220,7 @@ ReaverLegacy: {
 }
 
 FlahiumDecay: Decays into Decayed Flahium in {0} minutes
+
 Keybinds: {
 	ButcherMachete.DisplayName: Machete
 	ExoChairSpeedUp.DisplayName: Exo Chair Speed Up

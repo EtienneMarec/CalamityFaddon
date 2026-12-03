@@ -893,6 +893,17 @@ Lot du 01/12 (18) : Particle Accelerator, The King's Gambit, Draedon's Forge
 - [ ] Particle Accelerator : se pose (3 × 2, animé, lumineux), sert d'enclume et de forge de Hardmode
 - [ ] The King's Gambit : yoyo sans limite de durée, lâche des boules de slime près des ennemis (Slimed) ; King Slime le lâche
 
+## 49. Lot du 03/12 (19) : The Inflator's Controller
+
+Lot du 03/12 (19) : The Inflator's Controller
+
+- [ ] Tenue : Bloonarius flotte au-dessus du joueur (buff « Bloonarius' presence ») ; maintenir le clic : il grossit et
+      tremble au bout de 5 s ; relâcher : il crache les bloons vers le curseur
+- [ ] À pleine vie surtout des MOAB (bleus) et céramiques (marron) ; à basse vie, ZOMG (verts, nuages de peste), BFB
+      (rouges, à tête chercheuse), BAD (violets, éclats) ; chaque bloon se divise en touchant un ennemi
+- [ ] DDT (gris) : la cible prend +45 dégâts des sbires pendant 5 s
+- [ ] The Plaguebringer Goliath lâche l'arme (25 % / 33 %)
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (01/12) **Draedon's Forge** : avec le Particle Accelerator, la recette du wiki s'applique (65 536 Delicious Meat,

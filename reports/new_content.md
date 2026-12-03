@@ -397,7 +397,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] The First Fracturer — addon: Calamity: Community Remix
 - [x] The Food Chain
 - [x] The Generator
-- [ ] The Inflator's Controller — addon: Calamity: Community Remix
+- [x] The Inflator's Controller — addon: Calamity: Community Remix
 - [x] The Insacred Texts
 - [x] The King's Gambit — addon: Calamity: Community Remix
 - [x] The Last Lightice — addon: Calamity: Community Remix

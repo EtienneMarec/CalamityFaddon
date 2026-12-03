@@ -3568,6 +3568,25 @@ valeurs du wiki ; les deux modes.
   ennemi est à moins de 15 blocs (moitié des dégâts, Slimed 10 s ; le yoyo : Slimed 2 s) ; le projectile reprend l'image
   de l'objet. Les deux modes.
 
+### The Inflator's Controller (03/12, lot 19)
+
+Page d'addon (Community Remix, écrite depuis la page seule). 150 dégâts d'invocation, 10 d'utilisation, 50 de mana,
+rareté 8, 20 or ; The Plaguebringer Goliath (butin de la page). Bloonarius flotte au-dessus du joueur tant que l'arme est
+tenue (buff « Bloonarius' presence »). Multiplicateurs de dégâts, divisions, limites et chances de la page.
+
+- [choix] Charge : un bloon toutes les 10 images (temps d'utilisation), 30 au plus (5 s) ; relâché avant, Bloonarius
+  crache ce qu'il a stocké. Bloonarius grossit en se remplissant et tremble une fois plein. 50 de mana au début de la
+  charge.
+- [choix] Chances entre deux colonnes du tableau (100/75/50/25 % de vie) : interpolées ; sous 25 %, la colonne 25 %. Les
+  types rares sont tirés d'abord (BAD, ZOMG, DDT, BFB, MOAB) ; sinon céramique. Au moins un DDT ; au moins un ZOMG à
+  25 % de vie ou moins.
+- [choix] Divisions seulement quand le bloon touche un ennemi (pas un bloc) ; plus de petits bloons au-delà de 250 bloons
+  du joueur (limite de projectiles). Céramique → 3 petits bloons de couleur (50 %).
+- [choix] ZOMG : 4 nuages de peste (80 %, 2 s) ; BAD : 10 éclats qui ralentissent et restent 3 s (90 %).
+- [choix] DDT : +45 dégâts des sbires et de leurs tirs contre la cible pendant 5 s.
+- [technique] Images des bloons : dessins provisoires teintés (ballon, dirigeable), `docs/SPRITES.md`.
+- Les deux modes.
+
 ### Blocs fabriqués (20/11, `tools/gen_items.py`)
 
 - **[technique]** Les blocs qu'une recette du wiki fabrique et dont le wiki montre le bloc posé sont générés comme les

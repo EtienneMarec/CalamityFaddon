@@ -909,6 +909,13 @@ namespace CalamityFandom.Common.Debug
             // Coverings (01/12, lot 11)
             foreach (string w in new[] { "Determination Breaker", "Brain of the Legendary", "Jewel Core", "Void Artifact", "Butcher's Glove" })
                 Expect(WikiRecipes.ResolveItem(w) > 0, $"{w} trouvable par son nom");
+            // Lot 19 (03/12) : The Inflator's Controller (The Plaguebringer Goliath)
+            Expect(WikiRecipes.ResolveItem("The Inflator's Controller") == ModContent.ItemType<Content.Items.Weapons.Summon.Inflator.TheInflatorsController>(), "The Inflator's Controller trouvable par son nom");
+            Expect(WikiLoot.Added.Any(a => a.what.Contains("The Inflator's Controller")), "The Plaguebringer Goliath lâche The Inflator's Controller");
+            var fullLife = Content.Items.Weapons.Summon.Inflator.TheInflatorsController.Roll(30, 1f);
+            Expect(fullLife.Count == 30 && fullLife.Count(k => k == Content.Items.Weapons.Summon.Inflator.Bloon.Kind.BAD) == 0
+                && fullLife.Contains(Content.Items.Weapons.Summon.Inflator.Bloon.Kind.DDT), "Inflator : 30 bloons, aucun BAD à pleine vie, au moins un DDT");
+            Expect(Content.Items.Weapons.Summon.Inflator.TheInflatorsController.Roll(30, 0.2f).Contains(Content.Items.Weapons.Summon.Inflator.Bloon.Kind.ZOMG), "Inflator : un ZOMG garanti sous 25 % de vie");
             // Lot 18 (01/12) : Particle Accelerator (station, recette du Draedon's Forge), The King's Gambit (King Slime)
             int accel = ModContent.ItemType<Content.Tiles.Furniture.ParticleAccelerator>(), gambit = ModContent.ItemType<Content.Items.Weapons.Melee.TheKingsGambit>();
             Expect(WikiRecipes.ResolveItem("Particle Accelerator") == accel && WikiRecipes.ResolveItem("The King's Gambit") == gambit, "Particle Accelerator et The King's Gambit trouvables par leur nom");

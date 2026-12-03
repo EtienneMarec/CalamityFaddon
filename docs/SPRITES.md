@@ -135,6 +135,10 @@ de la Galileo Gladius (`CrescentMoonProj`), lames de Cosmic Shiv, Galileo Gladiu
 
 - [ ] **Sloome** (PNJ) : image fixe du wiki, feuille de 25 images faite de cette image.
 
+- [ ] **The Inflator's Controller** : pas d'image des bloons sur le wiki ; ballon et dirigeable dessinés en blanc puis
+      teintés (`Content/Items/Weapons/Summon/Inflator/BloonSmall.png`, `BloonBlimp.png`). Images bienvenues pour :
+      céramique, MOAB, BFB, ZOMG, DDT, BAD (style Bloons).
+
 ## Images du wiki impossibles à récupérer
 
 - [ ] `AAMG "Disperse"`, `HPST "Malign"`, `OPFT "Sublimate"` (refusées par le CDN de Fandom) et `Moai.jpg` (sans fichier).
