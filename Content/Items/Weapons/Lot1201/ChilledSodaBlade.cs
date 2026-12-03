@@ -11,7 +11,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Weapons.Lot1201
 {
     /// <summary>
-    /// Wiki : Chilled Soda Blade.txt — épée trouvée dans un Forgotten Chest du Sunken Sea (Sea-Imbued Key : TODO, absents).
+    /// Wiki : Chilled Soda Blade.txt — épée trouvée dans le Forgotten Chest du Sunken Sea (Content/Tiles/ForgottenChest/).
     /// Clic droit (« Open ») : Sparkling Rush, ruée vers le curseur qui s'arrête près d'un ennemi ou au bout d'une distance,
     /// puis coup dans cette direction (150 % des dégâts). Revengeance : l'Adrénaline monte tant qu'on la tient ; la touche
     /// d'Adrenaline Mode crée à la place une grande vague qui traverse tout, et donne After-School Sparring (arme plus grande,

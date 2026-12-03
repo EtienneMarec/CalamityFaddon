@@ -960,6 +960,10 @@ namespace CalamityFandom.Common.Debug
             foreach (int cyber in new[] { ModContent.ItemType<Content.Items.Armor.CyberHead>(), ModContent.ItemType<Content.Items.Armor.CyberBooster>(), ModContent.ItemType<Content.Items.Armor.CyberSkates>() })
                 Expect(Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == cyber), $"recette de {Lang.GetItemNameValue(cyber)}");
             Expect(MountID.Sets.Cart[ModContent.MountType<Content.Mounts.CyberGrindMount>()], "glisse Cyber = wagonnet");
+            // Forgotten Chest et Sea-Imbued Key (03/12) : clé fabriquée à l'Eutrophic Shelf (recette du wiki)
+            int seaKey = WikiRecipes.ResolveItem("Sea-Imbued Key");
+            Expect(seaKey == ModContent.ItemType<Content.Tiles.SunkenSea.SeaImbuedKey>() && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == seaKey), "recette de la Sea-Imbued Key");
+            Expect(WikiRecipes.ResolveItem("Forgotten Chest") == ModContent.ItemType<Content.Tiles.SunkenSea.ForgottenChest>(), "Forgotten Chest trouvable par son nom");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");

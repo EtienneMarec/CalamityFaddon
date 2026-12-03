@@ -1266,7 +1266,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [ ] Effigies — pas de sprite
 - [ ] Emergency Door
 - [x] Entropic Refiner — addon: Deimos, the Starborn Princess
-- [ ] Forgotten Chest
+- [x] Forgotten Chest
 - [x] Hallow Effigy
 - [ ] Luminous Altar — addon: Deimos, the Starborn Princess
 - [x] Particle Accelerator
@@ -1559,7 +1559,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 
 - [ ] Brimstone Key
 - [ ] Rusty Lockpick
-- [ ] Sea-Imbued Key
+- [x] Sea-Imbued Key
 
 ## Miscellanous (2)
 

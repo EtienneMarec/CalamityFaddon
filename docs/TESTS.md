@@ -1073,6 +1073,16 @@ Lot du 03/12 (39) : Cyber Head, Cyber Booster, Cyber Skates, Minecart Track
       tourne lentement ; Armor Set Bonus en l'air ou sur un rail = vrille, +5 % de critique (25 % au plus) qui retombe
       à 0 en touchant le sol
 
+## 70. Lot du 03/12 (40) : Forgotten Chest
+
+Lot du 03/12 (40) : Sea-Imbued Key, Forgotten Chest
+
+- [ ] Monde existant : au chargement, un Forgotten Chest fermé apparaît au centre du Sunken Sea, sous un gros amas de
+      Sea Prism (Spelunker / carte : « Locked Forgotten Chest »)
+- [ ] Clic droit avec la Sea-Imbued Key : il s'ouvre et la clé disparaît ; dedans : Chilled Soda Blade, Sea Prism, or et
+      des potions/objets au hasard
+- [ ] Recette de la clé à l'Eutrophic Shelf ; le coffre se pose et s'utilise comme un coffre normal
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (03/12) **Devil of Vehemence** : Taming proposé (la toucher avec 5 Love Potions lancées ; 3 en Calamity++) ;

@@ -3366,7 +3366,7 @@ Les deux modes ; recettes par WikiRecipes. « Embers of Duality » = God Slayer 
   Revengeance : Adrénaline pleine en 10 s tant qu'on la tient (bloquée 3 s après un coup reçu, à 0 quand on change
   d'arme) ; la touche d'Adrenaline Mode annule le mode de Calamity et lance une vague à 300 % (3 s à pleine Adrénaline,
   au moins 20 %) et After-School Sparring (8 s à pleine Adrénaline : taille × 1,5, dégâts +25 %, vitesse +25 %, coup
-  circulaire de 220 px) ; 30 s de recharge. Source absente : Forgotten Chest et Sea-Imbued Key (TODO).
+  circulaire de 220 px) ; 30 s de recharge. Source : le Forgotten Chest (fait le 03/12).
 
 ### Lot du 01/12 (7) : Starborn Princess (`Content/NPCs/StarbornPrincess/`)
 
@@ -3920,6 +3920,22 @@ rails 55 mph, boost 70 mph (5,11 mph = 1 pixel par image).
   du boost, la jauge remonte de 0,4 par image (4 s).
 - [choix] Figure : vrille d'1/3 s, en l'air ou sur un rail ; +15 de boost ; texte « +N% » au-dessus du joueur.
 - [technique] Rendu porté provisoire : la Wulfrum de Calamity (icônes du wiki ; docs/SPRITES.md).
+- Les deux modes.
+
+### Forgotten Chest et Sea-Imbued Key (03/12, `Content/Tiles/ForgottenChest/ForgottenChest.cs`)
+
+Coffre fermé au centre du Sunken Sea, sous la plus grande géode ; la Sea-Imbued Key (rareté 9, revente 5 or, recette du
+wiki à l'Eutrophic Shelf) l'ouvre et est consommée. Il contient toujours la Chilled Soda Blade, puis le butin de la page :
+Seafood, Zerg Potion, Ashes of the Sunken Sea, Revivify Potion, Evergreen Gin, Cream Soda, Barolegs, Cobalt Skin Potion,
+Wrath Potion, Rage Potion (5-15, 50 % chacun), 50-99 Sea Prism, 10-20 pièces d'or. Objet posable (rareté 0, 1 argent).
+
+- [choix] « 50 % » de la page lu comme une chance par objet. Les noms introuvables en jeu sont sautés.
+- [choix] Emplacement : centre = moyenne des blocs Navystone et Eutrophic Sand ; « géode » = plus forte densité de Sea
+  Prism à moins de 60 blocs de ce centre ; le coffre se pose au premier sol libre en dessous (recherche en anneaux).
+- [technique] Posé à la génération du monde, ou une fois au premier chargement d'un monde créé avant (indicateur
+  sauvegardé dans le monde) ; monde sans Sunken Sea : rien.
+- [technique] Feuille de tuile tirée des deux icônes du wiki (ouvert / fermé), sans animation d'ouverture ; le coffre
+  fermé se casse en Forgotten Chest.
 - Les deux modes.
 
 ### Blocs fabriqués (20/11, `tools/gen_items.py`)

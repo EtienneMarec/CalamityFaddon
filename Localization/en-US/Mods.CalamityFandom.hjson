@@ -6593,6 +6593,16 @@ Items: {
 			2% increased crit chance
 			'''
 	}
+
+	ForgottenChest: {
+		DisplayName: Forgotten Chest
+		Tooltip: ""
+	}
+
+	SeaImbuedKey: {
+		DisplayName: Sea-Imbued Key
+		Tooltip: Opens the Forgotten Chest within the sunken sanctuary
+	}
 }
 
 Projectiles: {
@@ -9734,6 +9744,13 @@ Scrolls: {
 	Active: Active (use to turn off)
 	Inactive: Inactive (use to turn on; up to 2 scrolls; with 2, positive effects are weaker and negative effects stronger)
 	Wip: Effect: work in progress (wiki)
+}
+
+Tiles: {
+	ForgottenChestTile: {
+		MapEntry0: Forgotten Chest
+		MapEntry1: Locked Forgotten Chest
+	}
 }
 
 Keybinds: {
