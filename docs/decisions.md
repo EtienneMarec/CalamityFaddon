@@ -2998,8 +2998,8 @@ Bottes (Corpulent Shoes, Banana Clown Boots) : accessoires, l'ensemble les deman
 - Abyssal / Hadopelagic : souffle via le Depth Charm de Calamity, Anechoic Plating pour le corps Hadopelagic ;
   **[technique]** saignement des couches et dégâts sans souffle non changés (effets internes de Calamity) ; plaques
   Hadopelagic : 15 %, 12 %, 9 % selon l'usure, 3 min pour revenir.
-- Pas faits : Cyber Armor (glisse sur les rails, figures), Prototype Armor, Seashatter Armor (lanterne), Winter Soldier
-  armor (clones du joueur), Reaver Helmet / Mask (pages « historical »).
+- Pas faits : Prototype Armor, Seashatter Armor (lanterne), Reaver Helmet / Mask (pages « historical »). Cyber Armor et
+  Winter Soldier armor : faites le 03/12 (sections plus bas).
 
 ### Lot du 30/11 (9) : Oxygen (`Content/NPCs/Oxygen/`)
 
@@ -3897,6 +3897,29 @@ blocs.
 - [choix] Recette : le registre historique en a deux (Particle Accelerator : Life Alloy, Tactical Shotgun, Core of
   Calamity, Xenopopper ; Ancient Manipulator : Tactical Shotgun + 7 Vortex Fragments). La seconde, la plus récente, est
   ajoutée à `Recipes_Ancient Manipulator_register.txt`.
+- Les deux modes.
+
+### Cyber Armor (03/12, `Content/Items/Armor/CyberArmor.cs`)
+
+Ensemble Hardmode : Cyber Head (9 défense, +3 % de critique, glisse sur les rails), Cyber Booster (5, +5 %, dash en
+tapant deux fois une direction), Cyber Skates (6, +2 %, course et glissade sur les murs) ; rareté 4, revente 2 or 10
+argent chacune. Ensemble : boost en tenant une direction après un dash, figures (Armor Set Bonus) : +5 % de critique
+chacune (25 % au plus) et un peu de boost ; ce critique retombe à 0 au sol hors rail. Vitesses des Notes : course 40 mph,
+rails 55 mph, boost 70 mph (5,11 mph = 1 pixel par image).
+
+- [choix] Recettes (la page dit « craftable », aucun registre ne la contient), ajoutées à
+  `Recipes_Hardmode Anvil_register.txt` (Mythril Anvil) : Head = 8 Mysterious Circuitry, 10 Dubious Plating, 8 Cobalt
+  Bar ; Booster = 12, 15, 12 ; Skates = 10, 12, 10.
+- [choix] Chaque pièce garde son effet propre (infobulles des pièces) ; Booster = dash vanilla des Tabi ; Skates = course
+  façon Hermes Boots jusqu'à 40 mph et glissade des Climbing Claws.
+- [technique] Rails : la Cyber Head pose une monture-wagonnet invisible (`CyberGrindMount`, 55 mph) quand on tombe sur
+  un rail ; elle tombe quand on quitte le rail (règle des wagonnets). Les contrôles sont forcés vers l'avant (ni arrêt ni
+  demi-tour, Notes) ; Bas : on quitte le rail (1/2 s avant de pouvoir y revenir).
+- [choix] Boost : jauge de 100 sous le joueur, -1 par image (1,7 s) ; il démarre pendant un dash si l'on tient une
+  direction et dure tant qu'on la tient ; l'autre direction fait tourner lentement (0,35 px/image²) ; 5 s après la fin
+  du boost, la jauge remonte de 0,4 par image (4 s).
+- [choix] Figure : vrille d'1/3 s, en l'air ou sur un rail ; +15 de boost ; texte « +N% » au-dessus du joueur.
+- [technique] Rendu porté provisoire : la Wulfrum de Calamity (icônes du wiki ; docs/SPRITES.md).
 - Les deux modes.
 
 ### Blocs fabriqués (20/11, `tools/gen_items.py`)

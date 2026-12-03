@@ -1060,6 +1060,17 @@ Lot du 03/12 (38) : Conclave Crossfire, Tactical Shotgun, Vortex Fragment
 - [ ] Tir : 4 plombs de l'arme + 4 plombs qui tombent du ciel vers le curseur (arrêtés par les blocs) ; consomme environ
       une balle sur deux
 
+## 69. Lot du 03/12 (39) : Cyber Armor
+
+Lot du 03/12 (39) : Cyber Head, Cyber Booster, Cyber Skates, Minecart Track
+
+- [ ] Recettes au Mythril Anvil (Mysterious Circuitry, Dubious Plating, Cobalt Bar) ; rendu porté provisoire Wulfrum
+- [ ] Skates : on court jusqu'à 40 mph (Stopwatch) et on glisse sur les murs ; Booster : double tape = dash
+- [ ] Head : en tombant sur un rail, on glisse dessus à 55 mph sans pouvoir s'arrêter ni tourner ; Bas pour en sortir
+- [ ] Ensemble : tenir la direction pendant un dash = boost à 70 mph (jauge bleue sous le joueur), l'autre direction
+      tourne lentement ; Armor Set Bonus en l'air ou sur un rail = vrille, +5 % de critique (25 % au plus) qui retombe
+      à 0 en touchant le sol
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (03/12) **Devil of Vehemence** : Taming proposé (la toucher avec 5 Love Potions lancées ; 3 en Calamity++) ;

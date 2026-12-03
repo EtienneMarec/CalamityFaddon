@@ -3,6 +3,27 @@
  ============ Mythril Anvil ============
 -->{{recipes/register
 | station = Mythril Anvil
+| result = Cyber Head | amount = 1
+| Mysterious Circuitry | 8
+| Dubious Plating | 10
+| Cobalt Bar | 8
+}}<!--
+-->{{recipes/register
+| station = Mythril Anvil
+| result = Cyber Booster | amount = 1
+| Mysterious Circuitry | 12
+| Dubious Plating | 15
+| Cobalt Bar | 12
+}}<!--
+-->{{recipes/register
+| station = Mythril Anvil
+| result = Cyber Skates | amount = 1
+| Mysterious Circuitry | 10
+| Dubious Plating | 12
+| Cobalt Bar | 10
+}}<!--
+-->{{recipes/register
+| station = Mythril Anvil
 | result = The sword is inside the core | amount = 1
 | Broken Hero Sword | 1
 | Frost Core | 1

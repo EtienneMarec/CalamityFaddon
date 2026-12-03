@@ -956,6 +956,10 @@ namespace CalamityFandom.Common.Debug
             // Conclave Crossfire (03/12) : Tactical Shotgun + 7 Vortex Fragments à l'Ancient Manipulator (ajoutée à notre wiki)
             int conclave = ModContent.ItemType<Content.Items.Weapons.Ranged.ConclaveCrossfire>();
             Expect(Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == conclave && r.HasIngredient(ItemID.TacticalShotgun)), "recette de la Conclave Crossfire");
+            // Armure Cyber (03/12) : recettes ajoutées à notre wiki (Mythril Anvil), monture-wagonnet invisible
+            foreach (int cyber in new[] { ModContent.ItemType<Content.Items.Armor.CyberHead>(), ModContent.ItemType<Content.Items.Armor.CyberBooster>(), ModContent.ItemType<Content.Items.Armor.CyberSkates>() })
+                Expect(Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == cyber), $"recette de {Lang.GetItemNameValue(cyber)}");
+            Expect(MountID.Sets.Cart[ModContent.MountType<Content.Mounts.CyberGrindMount>()], "glisse Cyber = wagonnet");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");

@@ -6566,6 +6566,33 @@ Items: {
 			Fires two spreads of bullets, one from the gun and one from the sky
 			'''
 	}
+
+	CyberHead: {
+		DisplayName: Cyber Head
+		Tooltip:
+			'''
+			You can now grind on minecart rails
+			3% increased crit chance
+			'''
+	}
+
+	CyberBooster: {
+		DisplayName: Cyber Booster
+		Tooltip:
+			'''
+			Double tap a direction to boost
+			5% increased crit chance
+			'''
+	}
+
+	CyberSkates: {
+		DisplayName: Cyber Skates
+		Tooltip:
+			'''
+			You can run and slide down walls
+			2% increased crit chance
+			'''
+	}
 }
 
 Projectiles: {
@@ -8286,6 +8313,11 @@ Buffs: {
 		DisplayName: Hallow Effigy
 		Description: The hallow empowers you
 	}
+
+	CyberGrindBuff: {
+		DisplayName: Grinding
+		Description: Grinding on the rails
+	}
 }
 
 Modes: {
@@ -9141,6 +9173,12 @@ WulfrumLegacy: {
 }
 
 WikiArmor: {
+	Cyber:
+		'''
+		Hold a direction after dashing to boost
+		Press Armor Set Bonus to trick!
+		Comboing tricks together will increase your crit chance and refill some of your boost
+		'''
 	WinterSoldier:
 		'''
 		Increases damage reduction by 20%

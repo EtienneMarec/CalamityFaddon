@@ -43116,6 +43116,90 @@
    "page": "Recipes_Glass Kiln_register.txt"
   },
   {
+   "result": "Cyber Head",
+   "amount": 1,
+   "stations": [
+    "Mythril Anvil"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Mysterious Circuitry"
+     ],
+     "stack": 8
+    },
+    {
+     "items": [
+      "Dubious Plating"
+     ],
+     "stack": 10
+    },
+    {
+     "items": [
+      "Cobalt Bar"
+     ],
+     "stack": 8
+    }
+   ],
+   "page": "Recipes_Hardmode Anvil_register.txt"
+  },
+  {
+   "result": "Cyber Booster",
+   "amount": 1,
+   "stations": [
+    "Mythril Anvil"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Mysterious Circuitry"
+     ],
+     "stack": 12
+    },
+    {
+     "items": [
+      "Dubious Plating"
+     ],
+     "stack": 15
+    },
+    {
+     "items": [
+      "Cobalt Bar"
+     ],
+     "stack": 12
+    }
+   ],
+   "page": "Recipes_Hardmode Anvil_register.txt"
+  },
+  {
+   "result": "Cyber Skates",
+   "amount": 1,
+   "stations": [
+    "Mythril Anvil"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Mysterious Circuitry"
+     ],
+     "stack": 10
+    },
+    {
+     "items": [
+      "Dubious Plating"
+     ],
+     "stack": 12
+    },
+    {
+     "items": [
+      "Cobalt Bar"
+     ],
+     "stack": 10
+    }
+   ],
+   "page": "Recipes_Hardmode Anvil_register.txt"
+  },
+  {
    "result": "The sword is inside the core",
    "amount": 1,
    "stations": [

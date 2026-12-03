@@ -51,7 +51,8 @@ SPDX-License-Identifier = "LicenseRef-Calamity"
 path = ["Assets/UI/ShortstrikeMeter.png", "wiki_sprites_custom/Shortstrike Meter (x6).png",
         "Content/Items/Taming/HolographicChessboard.png", "Content/NPCs/Perforators/*.png",
         "Content/Projectiles/Summon/TheFoodChainProj.png",
-        "Content/Items/Weapons/Summon/Inflator/BloonSmall.png", "Content/Items/Weapons/Summon/Inflator/BloonBlimp.png"]
+        "Content/Items/Weapons/Summon/Inflator/BloonSmall.png", "Content/Items/Weapons/Summon/Inflator/BloonBlimp.png",
+        "Content/Mounts/CyberGrindMount_Front.png"]
 precedence = "closest"
 SPDX-FileCopyrightText = "2026 Etienne Marec"
 SPDX-License-Identifier = "GPL-3.0-or-later"

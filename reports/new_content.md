@@ -1337,7 +1337,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Abyssal armor
 - [x] Animatronic Armor
 - [x] Corpulent coverings
-- [ ] Cyber Armor
+- [x] Cyber Armor
 - [x] Elderstone Armor — addon: Calamity: Tales of the Aquatic
 - [x] Entropic Armor — addon: Calamity: Tales of the Aquatic
 - [x] Frozen Armor
