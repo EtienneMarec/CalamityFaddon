@@ -3802,6 +3802,35 @@ plus ; touché : ombre forte (150 % des dégâts reçus) près du joueur, lasers
 - [choix] Ombre forte : charge les ennemis à moins de 10 blocs du joueur ; laser toutes les 40 images.
 - Les deux modes.
 
+### Ceasing Void (03/12, `Content/NPCs/CeasingVoid/CeasingVoid.cs`)
+
+Boss de sa page : appelé par le Kos Fragment dans le Donjon (le Kos Fragment y appelait jusqu'ici le Ceaseless Void de
+Calamity, [choix] du 20/11 : corrigé, la page du Ceasing Void le dit), roule vers le joueur en accélérant jusqu'à percuter
+un mur, saute à sa hauteur ; 123 648 PV, 10 défense, 80 % de DR, 1 dégât de contact + Distorted 1 s (le debuff Distorted
+de Terraria, redirection du wiki). Butin de l'infobox (WikiLoot ; Concentration Staff, The Unchanging, masque, trophée et sac
+n'ont pas de page).
+
+- [choix] Accélération 0,15 par image jusqu'à 24 px/image ; un mur percuté au-dessus de 10 l'arrête net ; saut calculé
+  pour atteindre la hauteur du joueur (au plus 22).
+- [choix] Image du wiki tournée comme une roue (le wiki n'a qu'une image).
+- [choix, à valider] Taming : le faire percuter 20 murs à pleine course (10 en Calamity++).
+- Pas fait : les règles de la graine « For the Worthy » (vandalisme manifeste : 123 456 789 PV, ×10 par coup), les
+  résistances aux projectiles perçants et grenades.
+- Les deux modes.
+
+### Sigmund (03/12, `Content/NPCs/Sigmund/Sigmund.cs`)
+
+Boss de sa page : appelé par le Kos Fragment dans l'Underworld (au lieu de Signus de Calamity jusqu'ici, comme pour le
+Ceasing Void) ; marche vers le joueur et saute pour l'atteindre ; contact : Whispering Death 7 s ; 297 000 / 475 200 /
+570 240 PV, 60 défense ; immunités de la page ; Steel Kunai à 90 %. Butin de l'infobox (Nether, Steel Kunai, Ever Ink...).
+
+- [choix] 150 dégâts de contact (pas dans la page) ; vitesse 6 ; Death = valeur Revengeance.
+- [choix] Les sons de la page (téléportation, mines, faux) n'ont pas de comportement décrit : pas faits.
+- [choix] Image fixe du wiki ; icône de boss tirée de sa tête (pas d'icône de carte sur le wiki).
+- [choix, à valider] Taming : rester 90 s à moins de 20 blocs de lui sans le frapper depuis 5 s (60 s en Calamity++).
+- Le texte d'introduction de la page (vandalisé, insultant) n'est pas repris.
+- Les deux modes.
+
 ### Blocs fabriqués (20/11, `tools/gen_items.py`)
 
 - **[technique]** Les blocs qu'une recette du wiki fabrique et dont le wiki montre le bloc posé sont générés comme les

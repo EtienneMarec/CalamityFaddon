@@ -233,6 +233,10 @@ namespace CalamityFandom.Common.Taming
                 ModContent.NPCType<ProfanedGuardianHealer>());
             Add("Providence, the Profaned Goddess", 4, 2, ModContent.NPCType<Providence>());
             Add("Ceaseless Void", 50, 2, ModContent.NPCType<CeaselessVoid>());
+            // [choix, à valider] Ceasing Void (absent de la page Taming) : le faire percuter 20 murs à pleine course
+            Add(Content.NPCs.CeasingVoid.CeasingVoid.TamingKey, 20, 2, ModContent.NPCType<Content.NPCs.CeasingVoid.CeasingVoid>());
+            // [choix, à valider] Sigmund (absent de la page Taming) : rester 90 s à moins de 20 blocs sans le frapper
+            Add(Content.NPCs.Sigmund.Sigmund.TamingKey, 90, 2, ModContent.NPCType<Content.NPCs.Sigmund.Sigmund>());
             Add("Storm Weaver", 10, 2, ModContent.NPCType<StormWeaverHead>(), ModContent.NPCType<StormWeaverBody>(), ModContent.NPCType<StormWeaverTail>());
             Add("Signus, Envoy of the Devourer", 8 * 60 * 60, 2, ModContent.NPCType<Signus>());
             Add("Polterghast", 1, 2, ModContent.NPCType<Polterghast>());

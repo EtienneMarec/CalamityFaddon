@@ -8964,6 +8964,16 @@ NPCs: {
 			Already: You already got your share tonight. Don't push your luck.
 		}
 	}
+
+	CeasingVoid: {
+		DisplayName: Ceasing Void
+		Bestiary: A void that never stops rolling. It only slows down when it slams into a wall.
+	}
+
+	Sigmund: {
+		DisplayName: Sigmund
+		Bestiary: A hooded envoy of the Devourer that walks the Underworld. Its touch whispers of death.
+	}
 }
 
 Proficiency: {

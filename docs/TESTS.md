@@ -1010,7 +1010,27 @@ Lot du 03/12 (32) : Aquatic Shardstone
 - [ ] Arme à distance : l'ennemi touché fume (ombre) ; il meurt ou on arrête 1 s : une ombre en sort et le charge ; touché :
       une grande ombre reste à côté et tire des lasers violets
 
+## 63. Lot du 03/12 (33) : Ceasing Void
+
+Lot du 03/12 (33) : Kos Fragment
+
+- [ ] Kos Fragment dans le Donjon : le Ceasing Void (roue sombre) roule vers vous de plus en plus vite, percute les murs,
+      saute ; contact = Distorted ; énorme réduction des dégâts
+- [ ] Taming : le laisser percuter 20 murs à pleine vitesse
+
+## 64. Lot du 03/12 (34) : Sigmund
+
+Lot du 03/12 (34) : Kos Fragment
+
+- [ ] Kos Fragment dans l'Underworld : Sigmund (silhouette encapuchonnée) marche vers vous et saute ; contact = Whispering
+      Death ; lâche du Nether
+- [ ] Taming : rester près de lui 90 s sans le frapper
+
 ## Décisions en attente (pas des tests)
+
+- [ ] (03/12) **Sigmund** : Taming proposé (rester 90 s à moins de 20 blocs sans le frapper ; 60 s en Calamity++).
+
+- [ ] (03/12) **Ceasing Void** : Taming proposé (le faire percuter 20 murs à pleine course ; 10 en Calamity++).
 
 - [ ] (03/12) **Parchemins et Enchanted Tumor** : la page *Scrolls* dit « deux parchemins à la fois » (fait ainsi) ; la page
       Enchanted Tumor (marquée « à supprimer » sur le wiki) dit qu'il faut ce covering pour en avoir deux. Garder 2 sans

@@ -2,7 +2,7 @@
 
 _Généré par l'auto-test._ Contenu pas encore créé, ou nom différent.
 
-## PNJ (44)
+## PNJ (42)
 
 - Aetherial Guardian, Olistene
 - Amazon
@@ -10,7 +10,6 @@ _Généré par l'auto-test._ Contenu pas encore créé, ou nom différent.
 - Artificial Sentience System, AX-P03
 - Birdest Up, Kulu-Yharon-Ku
 - Catfish (enemy)
-- Ceasing Void
 - Cinder
 - Cyrogen
 - Devil of Vehemence
@@ -34,7 +33,6 @@ _Généré par l'auto-test._ Contenu pas encore créé, ou nom différent.
 - Profusion, the Viral God
 - Provig
 - Serial Designation N
-- Sigmund
 - Soul of the Eternal Intellect of Infinite Verboten Knowledge
 - The Cauldron
 - The Fallen Ascended Master, Xeroc

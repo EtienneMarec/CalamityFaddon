@@ -20,7 +20,7 @@ namespace CalamityFandom.Content.Items.SummonItems
     /// Wiki : Kos Fragment.txt — relique des os lâchée par Skeletron (100 %), non consommée : dans l'espace, le Donjon ou les
     /// Enfers, elle appelle chacun des trois boss (Cloud Pusher, Ceasing Void, Sigmund : la Storm Weaver, le Ceaseless Void
     /// et Signus de Calamity). [choix] Mêmes règles que la Mark of Providence (Rune of Kos), dont elle reprend l'usage, mais
-    /// dès le pré-Hardmode comme le dit la page.
+    /// dès le pré-Hardmode comme le dit la page. Depuis le 03/12, les boss de leurs propres pages : le Ceasing Void dans le Donjon, Sigmund dans l'Underworld.
     /// </summary>
     public class KosFragment : ModItem
     {
@@ -41,9 +41,24 @@ namespace CalamityFandom.Content.Items.SummonItems
             Item.value = Item.sellPrice(gold: 1);
         }
 
-        public override bool CanUseItem(Player player) => ModContent.GetInstance<MarkofProvidence>().CanUseItem(player);
+        public override bool CanUseItem(Player player)
+            => player.ZoneDungeon ? !NPC.AnyNPCs(ModContent.NPCType<NPCs.CeasingVoid.CeasingVoid>())
+            : player.ZoneUnderworldHeight ? !NPC.AnyNPCs(ModContent.NPCType<NPCs.Sigmund.Sigmund>())
+            : ModContent.GetInstance<MarkofProvidence>().CanUseItem(player);
 
-        public override bool? UseItem(Player player) => ModContent.GetInstance<MarkofProvidence>().UseItem(player);
+        /// <summary>Donjon : Ceasing Void ; Underworld : Sigmund (leurs pages, 03/12) au lieu du Ceaseless Void et de Signus.</summary>
+        public override bool? UseItem(Player player)
+        {
+            if (!player.ZoneDungeon && !player.ZoneUnderworldHeight)
+                return ModContent.GetInstance<MarkofProvidence>().UseItem(player);
+            Terraria.Audio.SoundEngine.PlaySound(SoundID.Roar, player.Center);
+            int type = player.ZoneDungeon ? ModContent.NPCType<NPCs.CeasingVoid.CeasingVoid>() : ModContent.NPCType<NPCs.Sigmund.Sigmund>();
+            if (Main.netMode != NetmodeID.MultiplayerClient)
+                NPC.SpawnOnPlayer(player.whoAmI, type);
+            else
+                NetMessage.SendData(MessageID.SpawnBossUseLicenseStartEvent, number: player.whoAmI, number2: type);
+            return true;
+        }
     }
 }
 

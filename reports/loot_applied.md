@@ -2,12 +2,12 @@
 
 _Généré par l'auto-test à partir de `WikiData/loot.json`._
 
-- 733 drops ajoutés sur 262 PNJ
+- 747 drops ajoutés sur 264 PNJ
 - 150 ajouts dans 32 sacs
 - 569 drops du wiki déjà présents dans le jeu (inchangés)
-- 148 drops avec leur condition (boss vaincu, biome, premier kill), dont 65 qui remplacent la règle du jeu
+- 149 drops avec leur condition (boss vaincu, biome, premier kill), dont 65 qui remplacent la règle du jeu
 - 37 drops à condition écrite en note que le jeu ne sait pas vérifier, non appliqués (voir `reports/loot.md`)
-- 71 PNJ du wiki absents du jeu, 81 objets introuvables
+- 69 PNJ du wiki absents du jeu, 90 objets introuvables
 
 ## Ajouts
 
@@ -56,6 +56,7 @@ _Généré par l'auto-test à partir de `WikiData/loot.json`._
 - **Cannonball Jellyfish** : Jellyfish Cannonball 15-15 à 100.0%
 - **Carcinogen** : Plague Cell Canister 4-8 à 100.0% (mode normal) ; Plague Cell Canister 5-9 à 100.0% (Expert, direct) ; Soul of Carcinogen 1-1 à 100.0% (mode normal) ; Soul of Carcinogen 1-1 à 100.0% (Expert, direct) ; Cryogen 1-1 à 100.0% [Always on first kill] (mode normal) ; Cryogen 1-1 à 100.0% [Always on first kill] (Expert, direct)
 - **Ceaseless Void** : The Evolution 1-1 à 100.0% (mode normal) ; Tree-Crown Wings 1-1 à 100.0% (mode normal) ; Supreme Healing Potion 5-15 à 100.0% (mode normal) ; The Sentinels of the Devourer 1-1 à 100.0% [Always on first kill if Storm Weaver and Signus are defeated] (mode normal) ; The Sentinels of the Devourer 1-1 à 100.0% [Always on first kill if Storm Weaver and Signus are defeated] (Expert, direct) ; Arcanum of the Void 1-1 à 100.0% (mode normal)
+- **Ceasing Void** : Steel Blade 1-1 à 25.0% (mode normal) ; Steel Blade 1-1 à 33.3% (Expert, direct) ; Healing Potion 5-15 à 100.0% (mode normal) ; Healing Potion 5-15 à 100.0% (Expert, direct) ; un parmi : God Slayer Helmet (mode normal) ; un parmi : God Slayer Helmet (Expert, direct)
 - **Chaos Slime** : Abyss Ore 10-26 à 100.0%
 - **Chaotic Puffer** : Abyss Ore 10-26 à 100.0% [After defeating Golem]
 - **Charm Gar** : Blood Orb 30-75 à 100.0% ; Bloodstone 35-50 à 100.0% ; Bloodstone Bar 8-15 à 100.0%
@@ -225,6 +226,7 @@ _Généré par l'auto-test à partir de `WikiData/loot.json`._
 - **Shadowspec Slime** : Shadowspec Ore 2-5 à 100.0%
 - **Shockstorm Shuttle** : The Transformer 1-1 à 10.0% ; Martian Conduit Plating 10-29 à 100.0% [After defeating Golem] ; Shock Grenade 5-20 à 0.9% [After defeating Golem] ; Wingman 1-1 à 0.3% [After defeating Golem] ; Xenopopper 1-1 à 0.2% [After defeating Golem] ; Xeno Staff 1-1 à 0.2% [After defeating Golem] ; Laser Machinegun 1-1 à 0.2% [After defeating Golem] ; Electrosphere Launcher 1-1 à 0.2% [After defeating Golem] ; Influx Waver 1-1 à 0.2% [After defeating Golem] ; Cosmic Car Key 1-1 à 0.2% [After defeating Golem] ; Nullification Pistol 1-1 à 0.2% [After defeating Golem]
 - **Side Mollusk** : Exodium Cluster 10-26 à 100.0%
+- **Sigmund** : Nether 2-3 à 100.0% (mode normal) ; Nether 3-4 à 100.0% (Expert, direct) ; Steel Kunai 1-1 à 25.0% (mode normal) ; Steel Kunai 1-1 à 33.3% (Expert, direct) ; Supreme Healing Potion 5-15 à 100.0% (mode normal) ; Supreme Healing Potion 5-15 à 100.0% (Expert, direct) ; The Sentinels of the Devourer 1-1 à 100.0% [Always on first kill if Storm Weaver and Ceaseless Void are defeated] (mode normal) ; The Sentinels of the Devourer 1-1 à 100.0% [Always on first kill if Storm Weaver and Ceaseless Void are defeated] (Expert, direct)
 - **Signus, Envoy of the Devourer** : Spectral Veil 1-1 à 100.0% (mode normal) ; Supreme Healing Potion 5-15 à 100.0% (mode normal) ; The Sentinels of the Devourer 1-1 à 100.0% [Always on first kill if Storm Weaver and Ceaseless Void are defeated] (mode normal) ; The Sentinels of the Devourer 1-1 à 100.0% [Always on first kill if Storm Weaver and Ceaseless Void are defeated] (Expert, direct) ; Ever Ink 1-1 à 100.0% (mode normal)
 - **Silicic Slime** : Silicon Ore 10-26 à 100.0%
 - **Skeletron** : Kos Fragment 1-1 à 100.0% (mode normal)
@@ -333,6 +335,7 @@ Crimson Slime Spawn (2), Plague Charger (2), Zombie (14), Demon Eye (8), Necroma
 
 ## Objets introuvables (contenu à créer)
 
+- A Lamp — 1
 - Anomaly 109 — 1
 - Ash's Cloak — 1
 - Better Sea Prism — 1
@@ -343,6 +346,9 @@ Crimson Slime Spawn (2), Plague Charger (2), Zombie (14), Demon Eye (8), Necroma
 - Calamity Spawner — 1
 - Carcinogen Mask — 1
 - Carcinogen Trophy — 1
+- Ceasing Void Mask — 1
+- Ceasing Void Trophy — 1
+- Concentration Staff — 1
 - Cumulomenace (Lore) — 1
 - Cumulomenace Mask — 1
 - Cumulomenace Trophy — 1
@@ -360,6 +366,7 @@ Crimson Slime Spawn (2), Plague Charger (2), Zombie (14), Demon Eye (8), Necroma
 - ExodygenRelic — 1
 - Eye of Excavator — 1
 - Glaive o' Gusts — 1
+- God Slayer Helm — 1
 - Grand Thunder Cnidrion Mask — 1
 - Grand Thunder Cnidrion Trophy — 1
 - Green Demon Head — 1
@@ -397,6 +404,8 @@ Crimson Slime Spawn (2), Plague Charger (2), Zombie (14), Demon Eye (8), Necroma
 - Pyrogen Trophy — 1
 - Reloadable Rapid-Fire Shooter — 1
 - Schematic — 1
+- Sigmund Mask — 1
+- Sigmund Trophy — 1
 - Soul of Dihydrogen Monoxide — 1
 - Squidbeak Shotgun — 1
 - Storm-Cnidriling Staff — 1
@@ -405,10 +414,12 @@ Crimson Slime Spawn (2), Plague Charger (2), Zombie (14), Demon Eye (8), Necroma
 - The Derellect (Lore) — 1
 - The Forbidden Lantern Trophy — 1
 - The Tempest's Box — 1
+- The Unchanging — 1
 - The Wall of Bronze (Lore) — 1
 - The Wulfrum Excavator (Lore) — 1
 - Thunder Talon — 1
 - Treasure Bag (The Fabricational Quartet) — 1
+- Veil — 1
 - Wall of Bronze Mask — 1
 - Wall of Bronze Trophy — 1
 - Wing Ding Gaster — 1

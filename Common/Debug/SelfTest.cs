@@ -371,7 +371,7 @@ namespace CalamityFandom.Common.Debug
                 && Common.Taming.TamingSystem.Get("Crabulon").Calm == (plus ? 3600 : 0) && Common.Taming.TamingSystem.TaxGap == (plus ? 60 : 0)
                 && Common.Taming.TamingBees.Goal == (plus ? 40 : 100) && Common.Taming.TamingBees.HiveOnly == plus,
                 "Taming : difficulté de Calamity++ (Destroyer 8, Skeletron 3 mini-jeux, calme de Crabulon, taxes espacées)");
-            Expect(tames.Count == 62 && tames.All(t => t.Types.All(type => type > 0)), $"Taming : {tames.Count} boss apprivoisables");
+            Expect(tames.Count == 64 && tames.All(t => t.Types.All(type => type > 0)), $"Taming : {tames.Count} boss apprivoisables");
             Expect(new[] { ItemID.SlimeGun, ItemID.GelBalloon, ItemID.GreenSolution }.All(i => Common.Taming.TamingMethods.Shoot(i) > 0),
                 "Taming : projectiles du Slime Gun, du Sparkle Slime Balloon et de la Green Solution : "
                 + string.Join(", ", new[] { ItemID.SlimeGun, ItemID.GelBalloon, ItemID.GreenSolution }.Select(i => Common.Taming.TamingMethods.Shoot(i))));
@@ -909,6 +909,10 @@ namespace CalamityFandom.Common.Debug
             // Coverings (01/12, lot 11)
             foreach (string w in new[] { "Determination Breaker", "Brain of the Legendary", "Jewel Core", "Void Artifact", "Butcher's Glove" })
                 Expect(WikiRecipes.ResolveItem(w) > 0, $"{w} trouvable par son nom");
+            // Sigmund (03/12) : butin de la page (Nether, Steel Kunai)
+            Expect(WikiLoot.Added.Any(a => a.npc == ModContent.NPCType<Content.NPCs.Sigmund.Sigmund>() && a.what.Contains("Nether")), "Sigmund lâche du Nether");
+            // Ceasing Void (03/12) : butin de la page, Taming
+            Expect(WikiLoot.Added.Any(a => a.npc == ModContent.NPCType<Content.NPCs.CeasingVoid.CeasingVoid>() && a.what.Contains("Steel Blade")), "le Ceasing Void lâche la Steel Blade");
             // Aquatic Shardstone (03/12) : butin de The Forbidden Lantern (page de l'objet)
             Expect(WikiRecipes.ResolveItem("Aquatic Shardstone") == ModContent.ItemType<Content.Items.Accessories.Lot1203.AquaticShardstone>(), "Aquatic Shardstone trouvable par son nom");
             Expect(WikiLoot.Added.Any(a => a.what.Contains("Aquatic Shardstone")), "The Forbidden Lantern lâche l'Aquatic Shardstone");

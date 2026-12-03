@@ -945,7 +945,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [ ] Astrageldon Slime
 - [ ] Birdest Up, Kulu-Yharon-Ku — pas de sprite
 - [x] Carcinogen
-- [ ] Ceasing Void
+- [x] Ceasing Void
 - [ ] Cinder — pas de sprite; stub
 - [x] Cumulomenace
 - [ ] Cyrogen — pas de sprite; addon: Catalyst
@@ -978,7 +978,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Pyrogen
 - [ ] Seeker — pas de sprite
 - [ ] Serial Designation N — addon: Sloome
-- [ ] Sigmund — addon: Catalyst
+- [x] Sigmund — addon: Catalyst
 - [ ] The Cauldron
 - [x] The Derellect — addon: Calamity: Community Remix
 - [x] The Forbidden Lantern — addon: Calamity: Tales of the Aquatic
