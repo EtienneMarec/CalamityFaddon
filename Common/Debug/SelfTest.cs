@@ -909,6 +909,10 @@ namespace CalamityFandom.Common.Debug
             // Coverings (01/12, lot 11)
             foreach (string w in new[] { "Determination Breaker", "Brain of the Legendary", "Jewel Core", "Void Artifact", "Butcher's Glove" })
                 Expect(WikiRecipes.ResolveItem(w) > 0, $"{w} trouvable par son nom");
+            // Gift of the Red (03/12) : recette du wiki (Demon Altar)
+            int gift = ModContent.ItemType<Content.Items.Accessories.Lot1203.GiftOfTheRed>();
+            Expect(WikiRecipes.ResolveItem("Gift of the Red") == gift, "Gift of the Red trouvable par son nom");
+            Expect(Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == gift), "recette du Gift of the Red");
             // Parchemins (03/12, page Scrolls) : 23 objets, recettes de la Scroll Press
             var scrolls = Mod.GetContent<ModItem>().OfType<Content.Items.Scrolls.ScrollItem>().ToList();
             Expect(scrolls.Count == 23, $"parchemins : {scrolls.Count}");

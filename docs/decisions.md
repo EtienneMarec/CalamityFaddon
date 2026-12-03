@@ -3652,6 +3652,23 @@ wiki) à gauche de la barre de vie. Touche « Scroll Ability » (Z). Les deux mo
 - [choix] Scroll of Rebirth : avant la mort, remonte à 150 PV (128 à deux), invincible 2 s ; recharge 120 s (156).
 - [choix] Prix : rareté × 2 or (pas dans la page).
 
+### Gift of the Red (03/12, `Content/Items/Accessories/Lot1203/GiftOfTheRed.cs`)
+
+Page (Revengeance) : +12 % de dégâts d'invocation ; sbires : Confused 25 % 3 s, Slow 2 s, critique 50 % (double) ;
+après un critique ou 4 attaques, le sbire explose en Gluttonous Worms (16 au plus) puis revient ; clic sur un ennemi :
+3 dégâts (bonus d'invocation) et cible des sbires. Recette du wiki. Images des vers : Gullet Worm et Ichor Gullet Worm du
+wiki.
+
+- [choix] Effets seulement en Revengeance (modèle « Revengeance mode only », comme le Butcher's Glove).
+- [choix] « 2-3 vers » : sang, ichor, puis un 3e une fois sur deux (sang ou ichor au hasard).
+- [choix] Sbire « mort » : invisible et inoffensif tant que ses vers vivent (12 s au plus) ; sbires sans place
+  (minionSlots 0, comme les élémentales des coverings) non concernés.
+- [choix] Vers : au sol (gravité), sautent les obstacles ; volent seulement vers une cible au-dessus et proche (10 blocs)
+  ou très loin ; morsure = dégâts du sbire à la cible et jusqu'à 4 ennemis collés ; 7 s sans cible ou 3 s de morsures :
+  explosion sans dégâts.
+- [choix] Clic : clic gauche sur un ennemi, au plus une fois toutes les 20 images.
+- Les deux modes.
+
 ### Blocs fabriqués (20/11, `tools/gen_items.py`)
 
 - **[technique]** Les blocs qu'une recette du wiki fabrique et dont le wiki montre le bloc posé sont générés comme les

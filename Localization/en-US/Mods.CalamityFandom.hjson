@@ -6395,6 +6395,20 @@ Items: {
 		DisplayName: Writings of the Creator
 		Tooltip: Effects of Carbon Fiber Fabric, Emperor, Edda, Scroll of Rebirth, Sickly Parchment, Stratosphere, Viral Paper and Woven Fragments of Destruction
 	}
+
+	GiftOfTheRed: {
+		DisplayName: Gift of the Red
+		Tooltip:
+			'''
+			12% increased summon damage
+			Minions can slow down and confuse enemies
+			Minions have a 50% chance to critically hit an enemy for double the damage
+			After a minion attacks enough times or critically hit an enemy, it will explode
+			Exploded minions release Gluttonous Worms that inflict Hemophilia and Ichor debuffs
+			Click an enemy to lightly damage it and cause your minions to target it
+			'The corrupted gift'
+			'''
+	}
 }
 
 Projectiles: {
@@ -7346,6 +7360,10 @@ Projectiles: {
 
 	MiniGaussBolt: {
 		DisplayName: Gauss Bolt
+	}
+
+	GluttonousWorm: {
+		DisplayName: Gluttonous Worm
 	}
 }
 

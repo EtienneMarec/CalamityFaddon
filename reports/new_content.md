@@ -673,7 +673,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Fungal Carapace
 - [x] Gehenna
 - [x] Ghast Relic — addon: Calamity: Tales of the Aquatic
-- [ ] Gift of the Red — addon: Calamity: Tales of the Aquatic
+- [x] Gift of the Red — addon: Calamity: Tales of the Aquatic
 - [x] Holy Mantle — addon: Calamity: Community Remix
 - [x] Icicle Ring
 - [x] Inverted Gar

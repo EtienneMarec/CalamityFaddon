@@ -928,6 +928,15 @@ Lot du 03/12 (22) : Scroll Press, Blank Scroll, Aeroscript, Sticky Parchment, Sc
 - [ ] Abzu : grande lumière, souffle qui baisse beaucoup moins dans l'Abyss ; un coup l'éteint 25 s
 - [ ] Scroll of Rebirth : un coup mortel laisse à 150 PV (une fois toutes les 2 min)
 
+## 53. Lot du 03/12 (23) : Gift of the Red
+
+Lot du 03/12 (23) : Gift of the Red, Drained Catarachedrae, Worm Meal, Dread Bone
+
+- [ ] Revengeance : avec des sbires, ennemis Confused/Slow, beaucoup de critiques ; un sbire explose en 2-3 vers (rouges
+      et jaunes) qui rampent, s'accrochent et mordent (Hemophilia, Ichor), puis il revient
+- [ ] Clic gauche sur un ennemi : petits dégâts, les sbires l'attaquent
+- [ ] Hors Revengeance : aucun effet
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (03/12) **Objets cités sans page** : deux fonctionnements (A/B) par objet dans `docs/OBJETS_CITES.md` (matériaux,
