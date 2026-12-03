@@ -971,7 +971,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Phytogen
 - [x] Polyphemalus — addon: Polyphemalus
 - [x] Profaned Guardians
-- [ ] Profusion, the Viral God — stub
+- [x] Profusion, the Viral God — stub
 - [ ] Provig — stub; addon: Wrath of the Gods
 - [x] Pyrogen
 - [ ] Seeker — pas de sprite
@@ -1373,7 +1373,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Kos Fragment
 - [x] Lantern Shard — addon: Calamity: Tales of the Aquatic
 - [ ] Nameless Fish of Light
-- [ ] Oddest Mushroom
+- [x] Oddest Mushroom
 - [x] Old Power Cell
 - [x] Poisoned Sclera
 - [x] Puffy Abomination

@@ -4127,6 +4127,26 @@ Améliorations permanentes des pages : +0,5 s d'Adrenaline Mode, +5 % de dégât
 chaque page (WikiRecipes) ; les deux modes. **[choix]** Une seule fois par joueur ; s'ajoutent après les effets des
 accessoires (Draedon's Heart compris).
 
+### Profusion, the Viral God (03/12, `Content/NPCs/Profusion/`, `Content/Items/SummonItems/OddestMushroom.cs`)
+
+- Stats, attaques et effets de la page (voir le commentaire de la classe). **[choix]** Rythme et vitesses des attaques ;
+  tous les projectiles font les dégâts de Spore Soul ({{dv|200|300|400|1000}}), la nuke le double, les pics du sol la
+  moitié (toutes les 30 ticks au sol en phase 2) ; contact seulement pendant les charges (« 0 (Contact) »).
+- **[choix]** Ordre des attaques : phase 1 Virulent → Thorns → Stalactites → Laser → Charge ; phase 2 ajoute Blossom et
+  Bombs, et Wheel et Nuke en Revengeance. Plateformes : vraies plateformes Mushroom (style 18) de 7 blocs posées dans
+  l'espace libre et retirées à la fin du combat (mort, fuite ou disparition).
+- **[choix]** « Odd Mushroom effect without the damage boost » : l'effet visuel `trippy` de Calamity ; vol : moitié du
+  temps de vol en phase 1, zéro en phase 2 ; la monture est retirée à chaque tick.
+- **[choix]** « {{pc|50}} » : 50 pièces de platine ; musique Boss 2 de Terraria (la Trivia parle d'un morceau « Suliman »
+  sans fichier).
+- **[technique]** Butin de l'infobox (WikiLoot) : Mushroom, Supreme Healing Potion ; Supreme Glowing Mushroom, Mask,
+  Trophy et Lore n'ont pas de page (A/B dans `docs/OBJETS_CITES.md`).
+- **[choix, à valider]** Taming (absent de la page Taming) : il absorbe les Glowing Mushrooms posés au sol à moins de
+  10 blocs ; 50 au total en Full Fandom, 30 en Calamity++ (`Balance/taming.json`). Les Glowing Mushrooms ne demandent
+  aucun boss.
+- Oddest Mushroom : recette du wiki (Ancient Manipulator) ; utilisable seulement dans un biome de champignons lumineux,
+  **[choix]** à toute heure et non consommé (comme les autres appels de boss Godseeker du mod).
+
 ### Ogswarm et Darkscule (03/12, `Content/NPCs/Ogswarm/Ogswarm.cs`)
 
 Paliers, chances et message de la page ; les deux modes. Ennemis : ceux de la page qui existent (Ogsculian, Nightmare et

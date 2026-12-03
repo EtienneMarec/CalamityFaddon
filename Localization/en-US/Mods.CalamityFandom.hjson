@@ -6708,6 +6708,15 @@ Items: {
 			Revengeance drop
 			'''
 	}
+
+	OddestMushroom: {
+		DisplayName: Oddest Mushroom
+		Tooltip:
+			'''
+			Summons the Viral God, Profusion when used in a glowing mushroom field
+			Not consumable
+			'''
+	}
 }
 
 Projectiles: {
@@ -7728,6 +7737,43 @@ Projectiles: {
 
 	DeadflowerBlood: {
 		DisplayName: Blood
+	}
+
+	ProfusionShot: {
+		DisplayName: Green Mushroom Shot
+	}
+	ProfusionThorn: {
+		DisplayName: Shroom Tree Thorn
+	}
+	ProfusionStalactite: {
+		DisplayName: Mycelian Stalactite
+	}
+	ProfusionSpore: {
+		DisplayName: Spore Cloud
+	}
+	ProfusionLaser: {
+		DisplayName: Agaric Laser
+	}
+	ProfusionRedMushroom: {
+		DisplayName: Red Mushroom
+	}
+	ProfusionBlossom: {
+		DisplayName: Corrupted Blossom
+	}
+	ProfusionSeed: {
+		DisplayName: Corrupted Seed
+	}
+	ProfusionBomb: {
+		DisplayName: Explosive Mushroom
+	}
+	ProfusionExplosion: {
+		DisplayName: Mushroom Explosion
+	}
+	ProfusionWheel: {
+		DisplayName: Myocordical Wheel
+	}
+	ProfusionNuke: {
+		DisplayName: Psychedelic Nuke
 	}
 }
 
@@ -9358,6 +9404,11 @@ NPCs: {
 			Ogscule: Is that... me?
 			Leave: The Calamity leaves, having defeated yet another unworthy one.
 		}
+	}
+
+	Profusion: {
+		DisplayName: Profusion, the Viral God
+		Bestiary: The god of fungal beings, capable of controlling every fungal thing in the world.
 	}
 }
 

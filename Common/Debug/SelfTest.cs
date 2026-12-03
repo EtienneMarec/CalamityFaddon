@@ -1036,6 +1036,11 @@ namespace CalamityFandom.Common.Debug
                 int a = WikiRecipes.ResolveItem(from), b = WikiRecipes.ResolveItem(to);
                 Expect(a > 0 && b > 0 && ItemID.Sets.ShimmerTransformToItem[a] == b, $"Shimmer : {from} → {to}");
             }
+            // Profusion (03/12) : trouvé par sa page, Taming, recette de l'Oddest Mushroom, butin du wiki
+            Expect(WikiNames.FindNPCs("Profusion, the Viral God").Contains(ModContent.NPCType<Content.NPCs.Profusion.Profusion>()), "Profusion trouvé par sa page");
+            Expect(Common.Taming.TamingSystem.Get(Content.NPCs.Profusion.Profusion.TamingKey) != null, "Taming de Profusion");
+            Expect(Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == ModContent.ItemType<Content.Items.SummonItems.OddestMushroom>()), "recette de l'Oddest Mushroom");
+            Expect(WikiLoot.Added.Any(a => a.npc == ModContent.NPCType<Content.NPCs.Profusion.Profusion>() && a.what.Contains("Supreme Healing Potion")), "Profusion lâche des Supreme Healing Potions");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");

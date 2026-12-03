@@ -1192,6 +1192,22 @@ Lot du 03/12 (53) : Electrolyte Gel Pack, Infernal Blood
 - [ ] En Revengeance, chacun dans le Shimmer : Electrolyte Gel Pack → Coco's Feather (Adrenaline 5,5 s au lieu de 5),
       Infernal Blood → Ha-pu Fruit (Rage +40 % au lieu de +35 %, voir le Stat Meter) ; une seule fois chacun
 
+## 84. Lot du 03/12 (54) : Profusion, the Viral God
+
+Lot du 03/12 (54) : Oddest Mushroom, Glowing Mushroom 50
+
+`/wikispawn Profusion, the Viral God` (ou l'Oddest Mushroom dans un biome de champignons lumineux, à toute heure, sans
+être consommé)
+
+- [ ] Gros champignon violet, pas de dégâts de contact hors charges ; écran « trippy », temps de vol divisé par deux, plus
+      de monture. Phase 1 : salves de champignons verts (Plague), arbre-champignon qui s'écrase en piliers épineux qui
+      tirent, stalactites qui éclatent en spores, rayon rouge qui vous suit et laisse des champignons rouges, 2 charges
+      annoncées (3 en Expert, qui brisent la défense). À 50 % (65 % en Revengeance) : plateformes en champignons, sol
+      couvert de pics (dégâts si l'on reste au sol), plus de vol ; fleur qui tire des graines en cercle (Nightwither),
+      volée de 4 bombes-champignons qui suivent ; en Revengeance, second rayon, roue qui rebondit 8 fois et nuke au-dessus
+      d'une plateforme (seule cette plateforme protège). Plateformes retirées à la fin. Butin : 4999-9999 Mushrooms,
+      5-15 Supreme Healing Potions. Taming : poser des Glowing Mushrooms au sol près de lui, il les absorbe (50)
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (03/12) **Town Slimes** : la page dit « three / {{fantag}} six » sans dire lesquels sont d'un addon. Les six sont
@@ -1214,6 +1230,10 @@ Lot du 03/12 (53) : Electrolyte Gel Pack, Infernal Blood
       l'éponge (Trivia), donc exclu comme les autres références ; je propose de laisser FreakyBob de côté aussi (le
       Calamitous Certificate EX, son butin, la rappelle). (5) **The Calamity** : même question (1) (« All other challenges
       are able to be summoned » : bloquer tous les boss tant qu'elle n'est pas vaincue ?), Taming proposé (Ogscule 30 s).
+
+- [ ] (03/12) **Profusion** : Taming proposé (poser 50 Glowing Mushrooms au sol à moins de 10 blocs, il les absorbe ;
+      30 en Calamity++). Ses objets sans page (Supreme Glowing Mushroom, Mask, Trophy, Lore) : A/B dans
+      `docs/OBJETS_CITES.md`.
 
 - [ ] (03/12) **Ceasing Void** : Taming proposé (le faire percuter 20 murs à pleine course ; 10 en Calamity++).
 

@@ -239,6 +239,9 @@ namespace CalamityFandom.Common.Taming
                 ModContent.NPCType<ProfanedGuardianHealer>());
             Add("Providence, the Profaned Goddess", 4, 2, ModContent.NPCType<Providence>());
             Add("Ceaseless Void", 50, 2, ModContent.NPCType<CeaselessVoid>());
+            // [choix, à valider] Profusion (absent de la page Taming) : « god of fungal beings » : il absorbe 50 Glowing
+            // Mushrooms posés au sol près de lui (Content/NPCs/Profusion)
+            Add(Content.NPCs.Profusion.Profusion.TamingKey, 50, 2, ModContent.NPCType<Content.NPCs.Profusion.Profusion>());
             // [choix, à valider] Ceasing Void (absent de la page Taming) : le faire percuter 20 murs à pleine course
             Add(Content.NPCs.CeasingVoid.CeasingVoid.TamingKey, 20, 2, ModContent.NPCType<Content.NPCs.CeasingVoid.CeasingVoid>());
             // [choix, à valider] Sigmund (absent de la page Taming) : rester 90 s à moins de 20 blocs sans le frapper
