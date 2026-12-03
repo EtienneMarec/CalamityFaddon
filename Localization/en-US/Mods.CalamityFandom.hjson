@@ -7638,6 +7638,19 @@ Projectiles: {
 	PhantomBlast: {
 		DisplayName: Phantom Blast
 	}
+
+	UnstableLaser: {
+		DisplayName: Calamity Laser
+	}
+	UnstableSingularity: {
+		DisplayName: Singularity
+	}
+	UnstableDarkscule: {
+		DisplayName: Darkscule
+	}
+	UnstableGigaBeam: {
+		DisplayName: Giga Beam
+	}
 }
 
 Stamina.Gauge: Stamina: {0}/{1}
@@ -9221,6 +9234,22 @@ NPCs: {
 			Skeletron1: I have no idea how you're even surviving down here and that scares me!
 			Wyrm0: You're very good at killing things! Whack-hoo!
 			Wyrm1: That big Wyrm was really loud and annoying. Thank you for killing him!
+		}
+	}
+
+	UnstableCalamity: {
+		DisplayName: Unstable Calamity
+		Bestiary: The Calamity, after it absorbed the essence of countless souls. It gained the power of a god, and a bloodlust that nothing can stop.
+		Death: "{0} was erased by the Unstable Calamity."
+		Quotes: {
+			Summon: WKLUVW...HWHUQDO. PXVW FRQVXPH SRZHU.
+			Q45: WKH HVVHQFH RI JRGV...ZLWKLQ PH.
+			Q90: FDQ'W...KRog...on.
+			Q180: Jhw...rxw ri...khuh..
+			Q225: GWT RUW OI HHRH NRW!
+			Defeat: Thank...you.
+			Ogscule: Lv wkdw... ph?
+			Leave: The Unstable Calamity leaves, its bloodlust remaining eternal.
 		}
 	}
 }

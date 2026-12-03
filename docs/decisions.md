@@ -4063,6 +4063,29 @@ a pas déjà une ; ne prend des dégâts que des marteaux (outil avec puissance 
 nommés), projectiles compris s'ils viennent du marteau tenu ; immunisée aux debuffs ; les minions ne la ciblent pas.
 **TODO** : Void Biscuit (objet sans page, A/B dans `docs/OBJETS_CITES.md` section 9) : rien n'est lâché en attendant.
 
+### Unstable Calamity (03/12, `Content/NPCs/UnstableCalamity/UnstableCalamity.cs`)
+
+Boss de survie de la page : 44 PV, insensible à tout (dégâts et debuffs), vaincu quand les joueurs ont survécu 3 minutes ;
+attaques, phases (1:30, 2:45), répliques et message de départ (Boss Checklist) de la page ; les deux modes pour l'instant.
+Invocation : clic droit sur l'Awakening (lore item de Calamity) après la Moon Lord, sans le consommer (« non-renewable »).
+- **[technique]** « bypasses invincibility frames, death prevention, and even godmode » : tout contact (boss, lasers,
+  Singularities, Giga Beams) appelle `KillMe` sur le joueur local (pas `Hurt`, donc ni frames ni esquives) et coupe le
+  mode dieu de Journey ; une prévention de mort d'un autre mod qui annule `KillMe` est retouchée à l'image suivante.
+- **[choix]** Rythme : phase 1 en cycles de 6 s (Singularity à 0 s, lasers en 8 directions à 2,5 / 3 / 3,5 s, cercle de 16
+  à 4,5 s) ; phase 2 : 5 ruées de 70 images (téléportation à 360 px, ruée à 24 px/image), 5 Darkscules (projectiles, ne
+  se tuent pas, pas de dégâts de contact : seuls leurs lasers tuent), 3 vagues de 3 Singularities toutes les 140 images ;
+  fin : bordure = cercle de 64 Calamity Lasers fixes à 45 blocs, 8 Giga Beams (1 s d'alerte sans danger, puis 10 s à
+  0,01 rad/image). Death Laser = laser rouge de Terraria ; Calamity Laser = le même, noir bordé de rouge.
+- **[choix]** « all players have survived 3 minutes » : au moins un joueur en vie à 3:00 ; tous morts, il repart. La réplique
+  « after 225 seconds » ne peut pas sortir (combat fini à 180 s) ; celle des 180 s sort juste avant « Thank...you. ».
+- **[choix]** Musiques : Otherworldly Boss 1 puis 2 de Terraria (Trivia : « Otherworldly Space » / « Otherworldly
+  Calamity »). Icône de boss : l'icône de carte de la page réduite.
+- **[choix, à valider]** Taming (absente de la page Taming) : « Lv wkdw... ph? » (César -3 : « Is that... me? ») quand un
+  joueur tient un Ogscule : en tenir un à moins de 50 blocs, 30 s cumulées (l'Ogscule tombe des Demon Eyes : aucun boss).
+  Vaincue ou apprivoisée, l'Awakening ne l'appelle plus.
+- **En attente** : blocage des autres boss Godseeker avant elle, variante Calamity++, FreakyBob, The Calamity (voir
+  `docs/TESTS.md`, décisions en attente). Calamitous Certificate EX (page d'addon) : pas lâché.
+
 ### Blocs fabriqués (20/11, `tools/gen_items.py`)
 
 - **[technique]** Les blocs qu'une recette du wiki fabrique et dont le wiki montre le bloc posé sont générés comme les

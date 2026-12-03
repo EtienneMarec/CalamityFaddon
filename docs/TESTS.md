@@ -1127,6 +1127,20 @@ Lot du 03/12 (47) : Pwnagehammer, Copper Hammer
 - [ ] Clic droit : répliques de la page (« Whack-hoo! ... ») ; épées, arcs, magie ne la touchent pas, un marteau oui ;
       tuée, elle ne revient plus dans ce monde (le Void Biscuit attend ta réponse A/B)
 
+## 78. Lot du 03/12 (48) : Unstable Calamity
+
+Lot du 03/12 (48) : Awakening, Ogscule
+
+`/wikispawn Unstable Calamity` (après la Moon Lord, clic droit sur l'Awakening fait de même ; il n'est pas consommé)
+
+- [ ] Gribouillis noir au symbole rouge, invincible (44 PV), répliques rouges en code (0 s, 45 s, 90 s) ; tout ce qui
+      touche tue, même en mode dieu (Journey) et pendant les frames d'invincibilité. Phase 1 (immobile) : Singularity
+      au-dessus de vous (demi-cercle de lasers rouges), 3 salves de 8 lasers noirs, cercle de 16 lasers rouges. 1:30
+      (musique change) : 5 téléportations + ruées, 5 Darkscules qui vous suivent 5 s puis explosent en croix, 3 x 3
+      Singularities. 2:45 : il se place au-dessus de vous, cercle de lasers noirs fixes, 8 rayons géants qui tournent 10 s.
+      3:00 : « Thank...you. », Calamitea x3 ; l'Awakening ne l'appelle plus. Tous morts : il repart avec le message de
+      Boss Checklist. Taming : tenir l'Ogscule près de lui (« Lv wkdw... ph? »), 30 s cumulées
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (03/12) **Town Slimes** : la page dit « three / {{fantag}} six » sans dire lesquels sont d'un addon. Les six sont
@@ -1137,6 +1151,13 @@ Lot du 03/12 (47) : Pwnagehammer, Copper Hammer
       recette de la Vehement Prayer inventée (5 Entropic Bar + 10 Ashes of Annihilation à l'Altar of the Accursed).
 
 - [ ] (03/12) **Sigmund** : Taming proposé (rester 90 s à moins de 20 blocs sans le frapper ; 60 s en Calamity++).
+
+- [ ] (03/12) **Unstable Calamity** : (1) « All other Godseeker mode bosses are able to be summoned » après elle : bloquer
+      les boss d'après la Moon Lord (Profaned Guardians, Providence, Ceaseless Void...) tant qu'elle n'est pas vaincue ?
+      Rien n'est bloqué pour l'instant. (2) Calamity++ : garder la mort instantanée, ou de gros dégâts (ex. 1000 qui
+      respectent les frames d'invincibilité) ? (3) Taming proposé : tenir un Ogscule près d'elle 30 s. (4) FreakyBob
+      (« dial FreakyBob », 50 Depressed Cephalopods) : un objet ou une commande ? Ni FreakyBob ni le Depressed Cephalopod
+      n'existent encore ; The Calamity (appelée par l'Awakening avant et après) non plus.
 
 - [ ] (03/12) **Ceasing Void** : Taming proposé (le faire percuter 20 murs à pleine course ; 10 en Calamity++).
 

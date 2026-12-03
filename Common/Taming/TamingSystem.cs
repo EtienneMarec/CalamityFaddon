@@ -224,6 +224,9 @@ namespace CalamityFandom.Common.Taming
             Add("Lunatic Cultist", 1, 1, NPCID.CultistBoss);
             Add("Moon Lord", 1, 1, NPCID.MoonLordCore, NPCID.MoonLordHead, NPCID.MoonLordHand);
             // Après le Moon Lord. TODO : XP-00 Hypnos (inventé)
+            // [choix, à valider] Unstable Calamity (absente de la page Taming) : « Lv wkdw... ph? » (« Is that... me? ») devant un
+            // Ogscule : en tenir un à moins de 50 blocs, 30 s cumulées (Content/NPCs/UnstableCalamity)
+            Add(Content.NPCs.UnstableCalamity.UnstableCalamity.TamingKey, 30, 2, ModContent.NPCType<Content.NPCs.UnstableCalamity.UnstableCalamity>());
             // « Give the Yharim Worm a True Tyrant's Ultisword » (Content/NPCs/YharimWorm : l'épée posée que la tête avale)
             Add(Content.NPCs.YharimWorm.YharimWormHead.TamingKey, 1, 2, ModContent.NPCType<Content.NPCs.YharimWorm.YharimWormHead>(),
                 ModContent.NPCType<Content.NPCs.YharimWorm.YharimWormBody>(), ModContent.NPCType<Content.NPCs.YharimWorm.YharimWormTail>());

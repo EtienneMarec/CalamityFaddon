@@ -1006,6 +1006,11 @@ namespace CalamityFandom.Common.Debug
             Expect(WikiNames.FindNPCs("Voidseer Mole").Contains(ModContent.NPCType<Content.NPCs.Lot1203.VoidseerMole>()), "Voidseer Mole trouvée par sa page");
             foreach (string hammer in new[] { "FallenPaladinsHammer", "Pwnagehammer", "TriactisTruePaladinianMageHammerofMight" })
                 Expect(ModContent.TryFind<ModItem>("CalamityMod", hammer, out _), $"Voidseer Mole : marteau {hammer} de Calamity");
+            // Unstable Calamity (03/12) : trouvée par sa page, Taming enregistré, Awakening de Calamity, Calamitea lâché
+            Expect(WikiNames.FindNPCs("Unstable Calamity").Contains(ModContent.NPCType<Content.NPCs.UnstableCalamity.UnstableCalamity>()), "Unstable Calamity trouvée par sa page");
+            Expect(Common.Taming.TamingSystem.Get(Content.NPCs.UnstableCalamity.UnstableCalamity.TamingKey) != null, "Taming de l'Unstable Calamity");
+            Expect(ModContent.TryFind<ModItem>("CalamityMod", "LoreAwakening", out _), "Awakening (invocation de l'Unstable Calamity)");
+            Expect(WikiLoot.Added.Any(a => a.npc == ModContent.NPCType<Content.NPCs.UnstableCalamity.UnstableCalamity>() && a.what.Contains("Calamitea")), "Unstable Calamity lâche du Calamitea");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");
