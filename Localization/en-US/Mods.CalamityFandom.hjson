@@ -9205,6 +9205,24 @@ NPCs: {
 			Any2: A cat lives here too? Then I'm staying.
 		}
 	}
+
+	VoidseerMole: {
+		DisplayName: Voidseer Mole
+		Bestiary: A cheerful mole living in the deepest, darkest layer of the Abyss. Only a good whack can hurt it.
+
+		Dialogue: {
+			Any0: Whack-hoo! Finally, some company!
+			Any1: You don't have any gills, so keep an eye on your oxygen levels.
+			Any2: I love it here in the void. Peace and quiet!
+			Any3: Did you know that me and the Eidolon Wyrm share a common ancestry?
+			BossRushNotDone: Are you here looking for that old artifact? You probably won't find it.
+			BossRushDone: Was it you caused all that ruckus up there? That rock was down here for a reason.
+			Skeletron0: You should be dead. Probably. But you're not! So that's good!
+			Skeletron1: I have no idea how you're even surviving down here and that scares me!
+			Wyrm0: You're very good at killing things! Whack-hoo!
+			Wyrm1: That big Wyrm was really loud and annoying. Thank you for killing him!
+		}
+	}
 }
 
 Proficiency: {

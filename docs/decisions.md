@@ -4055,6 +4055,14 @@ de moitié).
   Moon Burnt (Nightwither) 15 s ; Keelhaul (après DoG) à 1 cuivre (« {{value|0|0|0|0|1}} ») ; la page n'a pas de
   répliques : trois écrites ici. Les objets qui n'existent pas encore dans la boutique sont sautés.
 
+### Voidseer Mole (03/12, `Content/NPCs/Lot1203/VoidseerMole.cs`)
+
+Valeurs de l'infobox, répliques de la page et leurs conditions (Boss Rush, Skeletron, Adult Eidolon Wyrm) ; les deux modes.
+**[choix]** Apparition : poids 0,05 dans le Void (4e couche de l'Abysse) tant qu'elle n'a jamais été tuée et qu'il n'y en
+a pas déjà une ; ne prend des dégâts que des marteaux (outil avec puissance de marteau, ou les trois marteaux de Calamity
+nommés), projectiles compris s'ils viennent du marteau tenu ; immunisée aux debuffs ; les minions ne la ciblent pas.
+**TODO** : Void Biscuit (objet sans page, A/B dans `docs/OBJETS_CITES.md` section 9) : rien n'est lâché en attendant.
+
 ### Blocs fabriqués (20/11, `tools/gen_items.py`)
 
 - **[technique]** Les blocs qu'une recette du wiki fabrique et dont le wiki montre le bloc posé sont générés comme les

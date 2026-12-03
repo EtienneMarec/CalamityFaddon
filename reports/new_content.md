@@ -1243,7 +1243,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [ ] Town NPCs — pas de sprite; addon: Apotheosis and Friends, Calamity: Community Remix, Calamity: Tales of the Aquatic, Sloome, Tranquility Mod
 - [x] Town Slimes — pas de sprite
 - [ ] Void Man — addon: Tranquility Mod
-- [ ] Voidseer Mole
+- [x] Voidseer Mole
 - [ ] Wet Rat — addon: Calamity: Tales of the Aquatic
 - [ ] Youkai Miko — pas de sprite
 - [ ] Zeratros — addon: Calamity: Community Remix

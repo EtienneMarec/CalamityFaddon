@@ -1002,6 +1002,10 @@ namespace CalamityFandom.Common.Debug
                 Expect(WikiNames.FindNPCs(page).Contains(type) && ContentSamples.NpcsByNetId[type].townNPC, $"PNJ de ville {page}");
             foreach (string sold in new[] { "Rocket Launcher", "Artisan Loaf", "Phantoplasm", "Ruinous Soul", "Ancient Shiv", "Blue Moon", "Staff of Necrosteocytes", "Shinobi Blade", "Keelhaul" })
                 Expect(WikiRecipes.ResolveItem(sold) > 0, $"boutique The Turtle / Arc : {sold}");
+            // Voidseer Mole (03/12) : marteaux nommés de Calamity trouvés
+            Expect(WikiNames.FindNPCs("Voidseer Mole").Contains(ModContent.NPCType<Content.NPCs.Lot1203.VoidseerMole>()), "Voidseer Mole trouvée par sa page");
+            foreach (string hammer in new[] { "FallenPaladinsHammer", "Pwnagehammer", "TriactisTruePaladinianMageHammerofMight" })
+                Expect(ModContent.TryFind<ModItem>("CalamityMod", hammer, out _), $"Voidseer Mole : marteau {hammer} de Calamity");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");

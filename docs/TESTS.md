@@ -1118,6 +1118,15 @@ Lot du 03/12 (46) : Spectre Mask, Spectre Robe, Spectre Pants
 - [ ] **Arc** (Polter) : boutique (Ectoplasm, Phantoplasm, Ruinous Soul, Shadow Key, armes du Donjon... ; Keelhaul après
       DoG) ; lance des âmes bleues qui donnent Nightwither
 
+## 77. Lot du 03/12 (47) : Voidseer Mole
+
+Lot du 03/12 (47) : Pwnagehammer, Copper Hammer
+
+`/wikispawn Voidseer Mole`
+
+- [ ] Clic droit : répliques de la page (« Whack-hoo! ... ») ; épées, arcs, magie ne la touchent pas, un marteau oui ;
+      tuée, elle ne revient plus dans ce monde (le Void Biscuit attend ta réponse A/B)
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (03/12) **Town Slimes** : la page dit « three / {{fantag}} six » sans dire lesquels sont d'un addon. Les six sont
