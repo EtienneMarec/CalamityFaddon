@@ -3587,6 +3587,25 @@ tenue (buff « Bloonarius' presence »). Multiplicateurs de dégâts, divisions,
 - [technique] Images des bloons : dessins provisoires teintés (ballon, dirigeable), `docs/SPRITES.md`.
 - Les deux modes.
 
+### Wrath of the Machines (03/12, lot 20)
+
+Covering de la page : les quatre élémentales des machines (Cyn de l'Oil Bottle, Eleanor du Silver Heart, Ash du Nameless
+Rat, Xun'Bakyr de l'Eternal Pillow) avec leurs pouvoirs d'origine, à 550 dégâts de base (bonus d'invocateur), buff
+« Entourage of Extinction », rareté arc-en-ciel, 16 or. Recette du wiki (Draedon's Forge).
+
+- [choix] Cyn : toutes les 4 s, l'ennemi faible le plus proche (pas un boss, PV ≤ 2 × 550 avec bonus, 30 blocs) devient un
+  Solver Bioform (l'ennemi meurt et lâche son butin). Le Bioform bondit 3 fois sur des ennemis (8 s au plus) puis devient
+  une mini singularité de 2 s qui aspire les ennemis (pas les boss) dans 15 blocs.
+- [choix] Eleanor : 4 Shadow Remnants toutes les 3 s si un ennemi est à moins de 50 blocs ; ils ignorent la défense et la
+  DR de Calamity.
+- [choix] Ash : un Arc Snare toutes les 10 s sur le boss le plus proche (60 blocs) ; accroché 5 s, le boss ne peut pas
+  s'éloigner de plus de 6 blocs du point touché ; aura électrique de 10 blocs (une touche toutes les 0,5 s).
+- [choix] Xun'Bakyr : 2 Mini Necrons qui tirent toutes les 1,5 s (Irradiated 20 s, infobox).
+- [choix] Heart of the Elements : les deux ne se portent pas ensemble (« ne marche pas avec »).
+- [technique] Images absentes du wiki : Solver Bioform = Cyn en petit et teinté, Mini Necron = Xun'Bakyr en petit, Shadow
+  Remnant et Arc Snare en particules.
+- Les deux modes.
+
 ### Blocs fabriqués (20/11, `tools/gen_items.py`)
 
 - **[technique]** Les blocs qu'une recette du wiki fabrique et dont le wiki montre le bloc posé sont générés comme les

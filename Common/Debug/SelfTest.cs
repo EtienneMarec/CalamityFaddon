@@ -909,6 +909,10 @@ namespace CalamityFandom.Common.Debug
             // Coverings (01/12, lot 11)
             foreach (string w in new[] { "Determination Breaker", "Brain of the Legendary", "Jewel Core", "Void Artifact", "Butcher's Glove" })
                 Expect(WikiRecipes.ResolveItem(w) > 0, $"{w} trouvable par son nom");
+            // Lot 20 (03/12) : Wrath of the Machines (recette du Draedon's Forge)
+            int wrath = ModContent.ItemType<Content.Items.Accessories.Lot1203.WrathOfTheMachines>();
+            Expect(WikiRecipes.ResolveItem("Wrath of the Machines") == wrath, "Wrath of the Machines trouvable par son nom");
+            Expect(Main.recipe.Take(Recipe.numRecipes).Any(r => r.createItem.type == wrath && r.requiredItem.Any(i => Lang.GetItemNameValue(i.type) == "Nameless Rat")), "recette de Wrath of the Machines");
             // Lot 19 (03/12) : The Inflator's Controller (The Plaguebringer Goliath)
             Expect(WikiRecipes.ResolveItem("The Inflator's Controller") == ModContent.ItemType<Content.Items.Weapons.Summon.Inflator.TheInflatorsController>(), "The Inflator's Controller trouvable par son nom");
             Expect(WikiLoot.Added.Any(a => a.what.Contains("The Inflator's Controller")), "The Plaguebringer Goliath lâche The Inflator's Controller");

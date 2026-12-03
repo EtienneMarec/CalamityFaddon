@@ -139,6 +139,9 @@ de la Galileo Gladius (`CrescentMoonProj`), lames de Cosmic Shiv, Galileo Gladiu
       teintés (`Content/Items/Weapons/Summon/Inflator/BloonSmall.png`, `BloonBlimp.png`). Images bienvenues pour :
       céramique, MOAB, BFB, ZOMG, DDT, BAD (style Bloons).
 
+- [ ] **Wrath of the Machines** : pas d'image des Solver Bioforms (Cyn en petit), des Mini Necrons (Xun'Bakyr en petit), des
+      Shadow Remnants et des Arc Snares (particules).
+
 ## Images du wiki impossibles à récupérer
 
 - [ ] `AAMG "Disperse"`, `HPST "Malign"`, `OPFT "Sublimate"` (refusées par le CDN de Fandom) et `Moai.jpg` (sans fichier).

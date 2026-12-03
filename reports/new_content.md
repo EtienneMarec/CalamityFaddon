@@ -747,7 +747,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Warbanner of the Sun
 - [ ] Wings — pas de sprite
 - [x] Worm Meal
-- [ ] Wrath of the Machines
+- [x] Wrath of the Machines
 - [x] Yggdrasil Core — addon: Calamity: Tales of the Aquatic
 - [x] Yharim's Curse — addon: Calamity: Community Remix
 - [x] Zenith Arcanum — addon: Calamity: Community Remix

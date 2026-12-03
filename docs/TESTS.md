@@ -904,6 +904,16 @@ Lot du 03/12 (19) : The Inflator's Controller
 - [ ] DDT (gris) : la cible prend +45 dégâts des sbires pendant 5 s
 - [ ] The Plaguebringer Goliath lâche l'arme (25 % / 33 %)
 
+## 50. Lot du 03/12 (20) : Wrath of the Machines
+
+Lot du 03/12 (20) : Wrath of the Machines, Oil Bottle, Silver Heart, Nameless Rat, Eternal Pillow
+
+- [ ] Fabriqué au Draedon's Forge ; porté : Cyn, Eleanor, Ash, Xun'Bakyr et 2 Mini Necrons, buff Entourage of Extinction
+- [ ] Les ennemis faibles proches se changent en Solver Bioforms (bonds puis singularité qui aspire) ; Shadow Remnants
+      violets à tête chercheuse ; Mini Necrons qui tirent (Irradiated)
+- [ ] Contre un boss : Arc Snare qui le retient 5 s et électrocute les ennemis autour
+- [ ] Impossible de porter en même temps le Heart of the Elements
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (01/12) **Draedon's Forge** : avec le Particle Accelerator, la recette du wiki s'applique (65 536 Delicious Meat,

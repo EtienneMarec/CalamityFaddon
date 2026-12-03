@@ -6222,6 +6222,16 @@ Items: {
 			What it spews out depends on the player's amount of life currently
 			'''
 	}
+
+	WrathOfTheMachines: {
+		DisplayName: Wrath of the Machines
+		Tooltip:
+			'''
+			The end of all organic life
+			Summons all machine elementals at their fullest potential to protect you
+			'You have a deathwish for loving this kind of company'
+			'''
+	}
 }
 
 Projectiles: {
@@ -7150,6 +7160,30 @@ Projectiles: {
 	BloonShrapnel: {
 		DisplayName: Shrapnel
 	}
+
+	SolverBioform: {
+		DisplayName: Solver Bioform
+	}
+
+	SolverSingularity: {
+		DisplayName: Singularity
+	}
+
+	ShadowRemnant: {
+		DisplayName: Shadow Remnant
+	}
+
+	ArcSnare: {
+		DisplayName: Arc Snare
+	}
+
+	MiniNecron: {
+		DisplayName: Mini Necron
+	}
+
+	MiniGaussBolt: {
+		DisplayName: Gauss Bolt
+	}
 }
 
 Stamina.Gauge: Stamina: {0}/{1}
@@ -7869,6 +7903,11 @@ Buffs: {
 	BloonariusPresence: {
 		DisplayName: Bloonarius' presence
 		Description: The sludge behemoth towers above you...
+	}
+
+	EntourageOfExtinction: {
+		DisplayName: Entourage of Extinction
+		Description: Hopefully they won't team up and kill you
 	}
 }
 
