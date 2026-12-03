@@ -1052,6 +1052,14 @@ Lot du 03/12 (37) : Winter Soldier's Visage, Winter Soldier's Chestplate, Winter
       son projectile (ou foncent au contact avec une arme de mêlée), s'écartent des ennemis, ont 20 PV (chiffres de
       dégâts) ; quand le dernier meurt, 1 min de recharge
 
+## 68. Lot du 03/12 (38) : Conclave Crossfire
+
+Lot du 03/12 (38) : Conclave Crossfire, Tactical Shotgun, Vortex Fragment
+
+- [ ] Recette : Tactical Shotgun + 7 Vortex Fragments à l'Ancient Manipulator
+- [ ] Tir : 4 plombs de l'arme + 4 plombs qui tombent du ciel vers le curseur (arrêtés par les blocs) ; consomme environ
+      une balle sur deux
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (03/12) **Devil of Vehemence** : Taming proposé (la toucher avec 5 Love Potions lancées ; 3 en Calamity++) ;

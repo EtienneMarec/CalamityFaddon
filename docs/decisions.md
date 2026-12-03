@@ -3489,7 +3489,8 @@ deux modes.
   infligent Ichor 10 s (la page) ; le vieux code n'en avait que la base. Heart Rapier : IA de lance de Calamity sans
   aiStyle vanilla (même correctif que la Marnite Spear).
 - Shroomerang : lâché par Crabulon (WikiLoot) ; projectile renommé LegacyShroomerangProj (pas de conflit de nom).
-- Conclave Crossfire : pas porté (n'est pas dans les candidats de `legacy_extract.py`).
+- Conclave Crossfire : pas porté (n'est pas dans les candidats de `legacy_extract.py`) ; écrite d'après la page le 03/12
+  (section « Conclave Crossfire » plus bas).
 
 ### Lot du 01/12 (14) : portages (`Content/Legacy/Items/LegacyBatch1201b.cs`)
 
@@ -3882,6 +3883,20 @@ Calamity, Armor Set Bonus = cinq clones.
 - [technique] Pénalité d'invocateur : on annule le ×0,75 de Calamity (`BalancingConstants.SummonerCrossClassNerf`,
   interne) sur les coups des projectiles d'invocation.
 - [technique] Le wiki n'a aucune image : icônes et rendu porté de la Snow Ruffian de Calamity (docs/SPRITES.md).
+- Les deux modes.
+
+### Conclave Crossfire (03/12, `Content/Items/Weapons/Ranged/ConclaveCrossfire.cs`)
+
+Page « historical content » ; retirée de Calamity avant 2018, donc sans vieux code à porter : écrite d'après la page.
+35 dégâts à distance, recul 4,5, vitesse 26, vélocité 12, tir automatique, rareté 8, vente 12 or ; 50 % de chances de
+ne pas consommer de munition ; une salve de l'arme et une salve tombée du ciel vers le curseur, qui ne traverse pas les
+blocs.
+
+- [choix] 4 plombs par salve (dispersion ±9°) ; la salve du ciel part de 600 px au-dessus du curseur (±160 px), avec les
+  mêmes dégâts. Sous terre, elle naît souvent dans la roche et disparaît : c'est ce que dit la page.
+- [choix] Recette : le registre historique en a deux (Particle Accelerator : Life Alloy, Tactical Shotgun, Core of
+  Calamity, Xenopopper ; Ancient Manipulator : Tactical Shotgun + 7 Vortex Fragments). La seconde, la plus récente, est
+  ajoutée à `Recipes_Ancient Manipulator_register.txt`.
 - Les deux modes.
 
 ### Blocs fabriqués (20/11, `tools/gen_items.py`)

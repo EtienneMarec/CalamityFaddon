@@ -14140,6 +14140,28 @@
    "page": "Recipes_Ancient Manipulator_register.txt"
   },
   {
+   "result": "Conclave Crossfire",
+   "amount": 1,
+   "stations": [
+    "Ancient Manipulator"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Tactical Shotgun"
+     ],
+     "stack": 1
+    },
+    {
+     "items": [
+      "Vortex Fragment"
+     ],
+     "stack": 7
+    }
+   ],
+   "page": "Recipes_Ancient Manipulator_register.txt"
+  },
+  {
    "result": "Brimlash Buster",
    "amount": 1,
    "stations": [

@@ -2596,6 +2596,12 @@
 }}<!--
 -->{{recipes/register
 | station = Ancient Manipulator
+| result = Conclave Crossfire | amount = 1
+| Tactical Shotgun | 1
+| Vortex Fragment | 7
+}}<!--
+-->{{recipes/register
+| station = Ancient Manipulator
 | result = Brimlash Buster | amount = 1
 | Brimlash | 1
 | Core of Chaos | 3

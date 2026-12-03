@@ -6557,6 +6557,15 @@ Items: {
 			12% increased damage and critical strike chance
 			'''
 	}
+
+	ConclaveCrossfire: {
+		DisplayName: Conclave Crossfire
+		Tooltip:
+			'''
+			50% chance to not consume ammo
+			Fires two spreads of bullets, one from the gun and one from the sky
+			'''
+	}
 }
 
 Projectiles: {

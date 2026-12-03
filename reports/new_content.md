@@ -84,7 +84,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Cobadium Rifle — addon: Calamity: Tales of the Aquatic
 - [x] Coldant Firestarter
 - [x] Coldetecht — addon: Calamity: Tales of the Aquatic
-- [ ] Conclave Crossfire
+- [x] Conclave Crossfire
 - [x] Confection — addon: Calamity: Community Remix
 - [x] Consequences of Power
 - [x] Contaminated Dish — addon: Calamity: Community Remix

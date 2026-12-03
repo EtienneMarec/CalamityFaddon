@@ -953,6 +953,9 @@ namespace CalamityFandom.Common.Debug
             // Armure Winter Soldier (03/12) : vendue par The General après la Moon Lord (boutique résolue par nom)
             foreach (string w in new[] { "Winter Soldier's Visage", "Winter Soldier's Chestplate", "Winter Soldier's Leggings" })
                 Expect(WikiRecipes.ResolveItem(w) > 0, $"{w} trouvable par son nom");
+            // Conclave Crossfire (03/12) : Tactical Shotgun + 7 Vortex Fragments à l'Ancient Manipulator (ajoutée à notre wiki)
+            int conclave = ModContent.ItemType<Content.Items.Weapons.Ranged.ConclaveCrossfire>();
+            Expect(Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == conclave && r.HasIngredient(ItemID.TacticalShotgun)), "recette de la Conclave Crossfire");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");
