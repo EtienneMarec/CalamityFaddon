@@ -989,7 +989,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [ ] The Starborn Moth — stub; addon: Deimos, the Starborn Princess
 - [x] The Wall of Bronze
 - [ ] The Wall of Gifts — pas de sprite
-- [ ] Twisted Tyrant, Bizhaarim
+- [x] Twisted Tyrant, Bizhaarim
 - [x] Unstable Calamity
 - [ ] Void Hydra — pas de sprite; stub
 - [x] Wulfrum Excavator

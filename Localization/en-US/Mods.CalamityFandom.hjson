@@ -7834,6 +7834,31 @@ Projectiles: {
 		DisplayName: Egyptian Rune
 	}
 
+
+	BizhaarimPortal: {
+		DisplayName: Distortion Portal
+	}
+
+	BizhaarimSlash: {
+		DisplayName: Slash
+	}
+
+	BizhaarimKunai: {
+		DisplayName: Kunai
+	}
+
+	BizhaarimBlade: {
+		DisplayName: Spinning Blade
+	}
+
+	BizhaarimRay: {
+		DisplayName: Devastation Ray
+	}
+
+	BizhaarimShadowflame: {
+		DisplayName: Shadowflames
+	}
+
 }
 
 Stamina.Gauge: Stamina: {0}/{1}
@@ -9496,6 +9521,82 @@ NPCs: {
 
 	MallahPossessedLocust: {
 		DisplayName: Possessed Locust
+	}
+
+	Bizhaarim: {
+		DisplayName: Twisted Tyrant, Bizhaarim
+		Bestiary: A mysterious combatant from the Distortion realm, wearing purple armor with a long green ponytail. The Auric Tyrant's forgotten twin.
+		Despawn: Useless. Come back when you're ready to put up a real fight!
+		Quotes: {
+			0:
+				'''
+				Hahaha, it seems that I've finally found you, Brother.
+				'''
+			1:
+				'''
+				Don't look so surprised, it was only a matter of time until we'd meet again.
+				'''
+			2:
+				'''
+				It's been a long time since you abandoned me. Fed me to the sharks and expected me to lay down and die.
+				'''
+			3:
+				'''
+				But guess what, I never did die. And now I'm here to enact my long deserved vengeance...
+				'''
+			4:
+				'''
+				YOUR CALAMITY: REIGN OF YHARIM ENDS NOW!
+				'''
+			6:
+				'''
+				Looks like you've gotten a little RUSTY, brother!
+				'''
+			7:
+				'''
+				HAH! Is that all you've got?
+				'''
+			8:
+				'''
+				How pathetic...
+				'''
+			9:
+				'''
+				TAKE THIS!
+				'''
+			10:
+				'''
+				Grrr, you've put up more of a fight then expected, but don't get cocky!
+				'''
+			11:
+				'''
+				GRAHH!! WHEN.. WILL.. YOU.. JUST... DIE!!!
+				'''
+			12:
+				'''
+				NO! I CAN'T LOSE! I must end you, HERE. AND. NOW, BROTHER!
+				'''
+			13:
+				'''
+				GAH!!
+				'''
+			14:
+				'''
+				You... How dare you still stand in defiance.
+				'''
+			15:
+				'''
+				It seems I have underestimated your strength, brother...
+				'''
+			16:
+				'''
+				One day, I will return...
+				'''
+			17:
+				'''
+				... and you will feel my Raw, Unfiltered Calamity...
+				'''
+		}
 	}
 }
 

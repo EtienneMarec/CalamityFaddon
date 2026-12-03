@@ -4188,6 +4188,26 @@ accessoires (Draedon's Heart compris).
   Accursed Artifact : matériau sans usage pour l'instant. « Forbidden Fragment » (lien vers le wiki de Terraria) = le
   matériau de Terraria.
 
+### Twisted Tyrant, Bizhaarim (03/12, `Content/NPCs/Bizhaarim/`)
+
+- Stats, apparition (minuit, Auric Tesla complète : 30 %, puis 5 %), attaques, répliques et fin de la page (voir le
+  commentaire de la classe). Musique : Duke Fishron (« si l'addon de musique est désactivé »).
+- **[choix]** Ordre : Dash → Kunai → Throw → Dash → Slashes → Ray ; intro de 5 répliques la première fois, 2 ensuite
+  (« When spawned for the first time » ne vise que la première) ; répliques 50 / 25 / 10 % une fois chacune ; moqueries
+  au hasard quand un joueur est touché, au plus toutes les 5 s.
+- **[choix]** « Time slows down » : les joueurs à moins de 150 blocs avancent deux fois moins vite (**[technique]** la
+  moitié du déplacement est retirée après chaque mise à jour) et l'écran se teinte de violet ; rien d'autre n'est ralenti.
+- **[choix]** Fuite : plus de 120 blocs entre lui et sa cible ; 5 coups de Slash qui ignorent l'esquive et l'invincibilité.
+- **[choix]** Coups d'épée : arcs de 130 px (170 au ralenti) ; épée lancée à 450 px derrière le joueur, retour en arc
+  pendant ~1 s ; Devastation Ray : charge de 100 ticks, rayon fixe de 3200 px pendant 70 ticks, à travers les blocs ;
+  Shadowflames (40 au plus, une tous les 40 px de bloc touché) : Shadowflame 2 s.
+- **[choix]** Textures : épée = Void Edge, kunai = Cosmic Kunai (pas d'image sur le wiki) ; portail en particules ;
+  icône de carte = la tête du sprite (l'image « Bizhaarim map.png » n'existe pas).
+- **[choix]** Aucun butin (infobox vide, argent 0) ; potion : Supreme Healing Potion ; la mort à genoux puis le bond
+  remplacent la mort normale (le butin éventuel tombe là où il s'est agenouillé).
+- **[choix, à valider]** Taming (absent de la page Taming) : 10 Shark Fins posées au sol à moins de 10 blocs (5 en
+  Calamity++).
+
 ### Ogswarm et Darkscule (03/12, `Content/NPCs/Ogswarm/Ogswarm.cs`)
 
 Paliers, chances et message de la page ; les deux modes. Ennemis : ceux de la page qui existent (Ogsculian, Nightmare et

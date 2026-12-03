@@ -1049,6 +1049,10 @@ namespace CalamityFandom.Common.Debug
                 bool jar = Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == ModContent.ItemType<Content.Items.CalamityPlus.CanopicJar>());
                 Expect(jar == !FandomMode.IsFull, $"Canopic Jar fabricable seulement en Calamity++ ({jar})");
             }
+            // Bizhaarim (03/12) : trouvé par sa page, Taming, immunité à la Pearl Aura de Calamity
+            Expect(WikiNames.FindNPCs("Twisted Tyrant, Bizhaarim").Contains(ModContent.NPCType<Content.NPCs.Bizhaarim.Bizhaarim>()), "Bizhaarim trouvé par sa page");
+            Expect(Common.Taming.TamingSystem.Get(Content.NPCs.Bizhaarim.Bizhaarim.TamingKey) != null, "Taming de Bizhaarim");
+            Expect(NPCID.Sets.SpecificDebuffImmunity[ModContent.NPCType<Content.NPCs.Bizhaarim.Bizhaarim>()][ModContent.BuffType<CalamityMod.Buffs.StatDebuffs.PearlAura>()] == true, "Bizhaarim immunisé à Pearl Aura");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");

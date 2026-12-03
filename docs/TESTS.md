@@ -1236,6 +1236,21 @@ consommé ; absent en Full Fandom)
       sortir de l'arène repousse (Dazed). Temps écoulé : le masque revient et tue. Butin : Forbidden Fragments (et
       Accursed Artifacts en Calamity++). Taming : ne pas le frapper et esquiver 6 fois la dernière frappe des Shadow Fists
 
+## 87. Lot du 03/12 (57) : Twisted Tyrant, Bizhaarim
+
+Lot du 03/12 (57) : Auric Tesla Royal Helm, Auric Tesla Body Armor, Auric Tesla Cuisses, Shark Fin 10
+
+`/wikispawn Twisted Tyrant, Bizhaarim` (naturellement : à minuit, 30 % de chances, en portant l'Auric Tesla complète)
+
+- [ ] Portail violet et vert, il en sort (intouchable) ; 1re fois : 5 répliques (« ...finally found you, Brother. »,
+      « ...fed me to the sharks... », « YOUR CALAMITY: REIGN OF YHARIM ENDS NOW! »), ensuite 2 seulement. Ruée puis 3 coups
+      d'épée (Void Edge) ; « TAKE THIS! », écran teinté, vous allez deux fois moins vite, 6 téléportations qui laissent des
+      kunais immobiles, claquement de doigts : ils filent ; épée lancée derrière vous qui revient en tournoyant ;
+      6 téléportations-coups d'épée au ralenti ; Devastation Ray chargé (rayon violet et vert) qui laisse des flammes
+      d'ombre 10 s sur les blocs. Moqueries quand il vous touche ; répliques à 50 %, 25 %, 10 %. S'éloigner de plus de 120
+      blocs : il apparaît à côté et frappe 5 fois sans esquive possible. À 0 PV : « GAH!! », à genoux, 4 répliques, bond
+      vers le ciel (aucun butin, comme l'infobox). Taming : poser 10 Shark Fins au sol près de lui sans le frapper
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (03/12) **Town Slimes** : la page dit « three / {{fantag}} six » sans dire lesquels sont d'un addon. Les six sont
@@ -1270,6 +1285,10 @@ consommé ; absent en Full Fandom)
       Calamity++). Canopic Jar (invocation) et Accursed Artifact (butin) faits en Calamity++ seulement (option A de
       `docs/OBJETS_CITES.md` section 10) : en Full Fandom, il ne s'appelle que par `/wikispawn`. Garder A, ou B (les deux
       dans les deux modes) ?
+
+- [ ] (03/12) **Bizhaarim** : Taming proposé (« Fed me to the sharks » : poser 10 Shark Fins au sol près de lui ; 5 en
+      Calamity++). Pas de butin (l'infobox n'en donne pas ; le Bizhaarim Trophy n'a ni page ni image) : en ajouter en
+      Calamity++ ?
 
 - [ ] (03/12) **Ceasing Void** : Taming proposé (le faire percuter 20 murs à pleine course ; 10 en Calamity++).
 
