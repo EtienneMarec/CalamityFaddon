@@ -7655,6 +7655,16 @@ Projectiles: {
 	DarksculeLaser: {
 		DisplayName: Calamity Laser
 	}
+
+	OgsculianRay: {
+		DisplayName: Ogsculian Deathray
+	}
+	NightmareSpit: {
+		DisplayName: Vile Spit
+	}
+	BloodyLaser: {
+		DisplayName: Laser
+	}
 }
 
 Stamina.Gauge: Stamina: {0}/{1}
@@ -9259,6 +9269,16 @@ NPCs: {
 
 	Darkscule: {
 		DisplayName: Darkscule
+	}
+
+	OgsculianBurrower: {
+		DisplayName: Ogsculian Burrower
+	}
+	NightmareBurrower: {
+		DisplayName: Nightmare Burrower
+	}
+	BloodyBurrower: {
+		DisplayName: Bloody Burrower
 	}
 }
 

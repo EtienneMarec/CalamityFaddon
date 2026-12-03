@@ -4099,6 +4099,19 @@ Bloody Burrower, Darkscule ; Heavenly Ogsculite au 3e palier).
 - **[choix]** Darkscule : IA de la Meteor Head ; « too close » = 4 blocs : 8 Calamity Lasers de 30 / 60 dégâts à
   8 px/image et il disparaît ; tué avant, rien. Sort de la génération (`WikiData/enemies.json`) : classe dédiée.
 
+### Burrowers de l'Ogswarm (03/12, `Content/NPCs/Ogswarm/Burrowers.cs`)
+
+Valeurs des infobox (5 % de DR, immunités, debuffs de contact) et comportements des pages ; les deux modes. Sortis de la
+génération (`WikiData/enemies.json`). Pendant l'Ogswarm, Nightmare Burrower dans un monde Corruption et Bloody Burrower
+dans un monde Crimson (pages).
+- **[choix]** Ogsculian Burrower : sort à 15 blocs (toujours pendant l'Ogswarm) ; caché, il est intouchable et ne blesse
+  pas ; rayon toutes les 5 s pendant 2 s (0,012 rad/image à l'opposé du joueur, 75 blocs, Vulnerability Hex 2 s, mêmes
+  dégâts que le contact) ; « uncommon » dans le Désert = poids 0,05 en surface (pas pendant l'Ogswarm, qui a sa liste).
+- **[choix]** Nightmare Burrower : une seule pièce (le sprite n'a pas de corps), 7 px/image dans les blocs, chute en l'air ;
+  Vile Spit (image du PNJ de Terraria) 1 chance sur 60 par image en l'air, 15 / 30 dégâts.
+- **[choix]** Bloody Burrower : 1,5 px/image, téléportation toutes les 3 à 5 s à 8-20 blocs du joueur (hors des blocs),
+  laser lent (3 px/image) 1 chance sur 90 par image, 15 / 30 dégâts.
+
 ### Blocs fabriqués (20/11, `tools/gen_items.py`)
 
 - **[technique]** Les blocs qu'une recette du wiki fabrique et dont le wiki montre le bloc posé sont générés comme les

@@ -134,8 +134,6 @@ namespace CalamityFandom.Content.NPCs.Ogswarm
     /// <summary>Pendant l'Ogswarm, en surface : seulement ses ennemis, en masse.</summary>
     public class OgswarmSpawns : GlobalNPC
     {
-        private static readonly string[] Tier1 = { "Ogsculian Burrower", "Nightmare Burrower", "Bloody Burrower" };
-
         private static bool InSwarm(Player p) => OgswarmEvent.Active && p.ZoneOverworldHeight;
 
         public override void EditSpawnRate(Player player, ref int spawnRate, ref int maxSpawns)
@@ -152,9 +150,9 @@ namespace CalamityFandom.Content.NPCs.Ogswarm
             if (!InSwarm(spawnInfo.Player) || spawnInfo.PlayerSafe || spawnInfo.Water)
                 return;
             pool.Clear();
-            foreach (string name in Tier1)
-                foreach (int type in WikiNames.FindNPCs(name))
-                    pool[type] = 1f;
+            pool[ModContent.NPCType<OgsculianBurrower>()] = 1f;
+            // Nightmare Burrower : monde Corruption ; Bloody Burrower : monde Crimson (pages)
+            pool[WorldGen.crimson ? ModContent.NPCType<BloodyBurrower>() : ModContent.NPCType<NightmareBurrower>()] = 1f;
             pool[ModContent.NPCType<Darkscule>()] = 1f;
             if (OgswarmEvent.Tier >= 3)
                 foreach (int type in WikiNames.FindNPCs("Heavenly Ogsculite"))

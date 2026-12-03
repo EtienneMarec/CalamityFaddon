@@ -1015,6 +1015,9 @@ namespace CalamityFandom.Common.Debug
             foreach (string og in new[] { "Ogsculian Burrower", "Nightmare Burrower", "Bloody Burrower", "Heavenly Ogsculite" })
                 Expect(WikiNames.FindNPCs(og).Count > 0, $"Ogswarm : {og}");
             Expect(WikiNames.FindNPCs("Darkscule").Contains(ModContent.NPCType<Content.NPCs.Ogswarm.Darkscule>()), "Darkscule trouvé par sa page");
+            // Burrowers (03/12) : classes dédiées trouvées par leurs pages
+            Expect(WikiNames.FindNPCs("Ogsculian Burrower").Contains(ModContent.NPCType<Content.NPCs.Ogswarm.OgsculianBurrower>()), "Ogsculian Burrower par sa classe");
+            Expect(WikiNames.FindNPCs("Bloody Burrower").Contains(ModContent.NPCType<Content.NPCs.Ogswarm.BloodyBurrower>()), "Bloody Burrower par sa classe");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");

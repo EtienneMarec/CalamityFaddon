@@ -1150,6 +1150,16 @@ Lot du 03/12 (48) : Awakening, Ogscule
       4 blocs, explose en 8 lasers noirs bordés de rouge ; tué de loin, rien. Au crépuscule : « The Gogscules have
       wilted. ». Sans la commande : après une Blood Moon, 1 chance sur 3 à l'aube (puis 1 sur 30)
 
+## 80. Lot du 03/12 (50) : Burrowers de l'Ogswarm
+
+`/wikispawn Ogsculian Burrower, Nightmare Burrower, Bloody Burrower`
+
+- [ ] Ogsculian : hors Ogswarm, un trou au sol (intouchable) qui sort à 15 blocs ; toutes les 5 s, rayon rouge vers le
+      haut qui traverse les blocs et tourne à l'opposé de vous (Vulnerability Hex 2 s) ; pendant `/wikievent ogswarm`,
+      sorti d'emblée. Nightmare : creuse vers vous avec un bruit de ver, retombe en l'air en crachant des Vile Spits
+      (Weak). Bloody : flotte lentement, se téléporte toutes les 3 à 5 s, lasers lents. Pendant l'Ogswarm : Nightmare
+      dans un monde Corruption, Bloody dans un monde Crimson
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (03/12) **Town Slimes** : la page dit « three / {{fantag}} six » sans dire lesquels sont d'un addon. Les six sont
