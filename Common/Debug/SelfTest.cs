@@ -997,6 +997,11 @@ namespace CalamityFandom.Common.Debug
                 && WikiNames.FindNPCs("Giant Skeleton").Contains(ModContent.NPCType<Content.NPCs.Lot1203.GiantSkeleton>()), "Dragon et Giant Skeleton trouvés par leur page");
             Expect(Content.NPCs.Lot1203.GiantSkeletonEvent.Odds(0) == 750_000 && Content.NPCs.Lot1203.GiantSkeletonEvent.Odds(5 * 3600) == 700_000
                 && Content.NPCs.Lot1203.GiantSkeletonEvent.Odds(1_000_000) == 50_000, "chances de l'événement des Giant Skeletons");
+            // The Turtle et Arc (03/12) : PNJ de ville, boutiques résolues
+            foreach (var (page, type) in new[] { ("The Turtle", ModContent.NPCType<Content.NPCs.Lot1203Town.TheTurtle>()), ("Arc", ModContent.NPCType<Content.NPCs.Lot1203Town.Arc>()) })
+                Expect(WikiNames.FindNPCs(page).Contains(type) && ContentSamples.NpcsByNetId[type].townNPC, $"PNJ de ville {page}");
+            foreach (string sold in new[] { "Rocket Launcher", "Artisan Loaf", "Phantoplasm", "Ruinous Soul", "Ancient Shiv", "Blue Moon", "Staff of Necrosteocytes", "Shinobi Blade", "Keelhaul" })
+                Expect(WikiRecipes.ResolveItem(sold) > 0, $"boutique The Turtle / Arc : {sold}");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");

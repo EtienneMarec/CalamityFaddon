@@ -1221,7 +1221,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 ## NPC (27)
 
 - [x] Agent
-- [ ] Arc
+- [x] Arc
 - [ ] Archivist — addon: Calamity: Distorted Memories
 - [ ] Brimstone Elemental (Town NPC) — stub; addon: Tranquility Mod
 - [ ] Collector
@@ -1239,7 +1239,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] The General — addon: Apotheosis and Friends, Calamity: Community Remix, Catalyst
 - [ ] The Observer — pas de sprite
 - [ ] The True Jewel — addon: Calamity: Tales of the Aquatic
-- [ ] The Turtle
+- [x] The Turtle
 - [ ] Town NPCs — pas de sprite; addon: Apotheosis and Friends, Calamity: Community Remix, Calamity: Tales of the Aquatic, Sloome, Tranquility Mod
 - [x] Town Slimes — pas de sprite
 - [ ] Void Man — addon: Tranquility Mod

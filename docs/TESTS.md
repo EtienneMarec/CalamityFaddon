@@ -1107,6 +1107,17 @@ Lot du 03/12 (45) : Dogscule
       « A terrible chill runs up your spine! », puis elles déferlent sous la surface pendant 2 à 5 min
 - [ ] **Dogscule** : s'utilise, ne fait rien
 
+## 76. Lot du 03/12 (46) : The Turtle et Arc
+
+Lot du 03/12 (46) : Spectre Mask, Spectre Robe, Spectre Pants
+
+`/wikispawn The Turtle, Arc` (ou leurs conditions : Wall of Bronze + armure Spectre ; Polterghast + Town Cat)
+
+- [ ] **The Turtle** (Mikey) : boutique Rocket Launcher, Iron Pickaxe, Diamond Robe, Rocket I, Artisan Loaf aux prix de
+      la page ; répliques « Scary! » / « Ah! Why me? Stop!. » en armure Spectre ; tire des roquettes sur les ennemis
+- [ ] **Arc** (Polter) : boutique (Ectoplasm, Phantoplasm, Ruinous Soul, Shadow Key, armes du Donjon... ; Keelhaul après
+      DoG) ; lance des âmes bleues qui donnent Nightwither
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (03/12) **Town Slimes** : la page dit « three / {{fantag}} six » sans dire lesquels sont d'un addon. Les six sont

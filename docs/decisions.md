@@ -4042,6 +4042,19 @@ Valeurs des infobox ; butin par WikiLoot (Auric Soul, os, cuir) ; les deux modes
   donne pas).
 - **[technique]** Commandes de test (solo) : `/wikispawn` (PNJ par titre du wiki), `/wikievent giant skeletons`.
 
+### The Turtle et Arc (03/12, `Content/NPCs/Lot1203Town/TownVendors1203.cs`)
+
+PNJ de ville des pages (PV, défense, recul, nom fixe, conditions d'arrivée, boutique aux prix de la page) ; les deux modes.
+Feuilles de 25 images faites de l'unique image du wiki (`docs/SPRITES.md`) ; têtes : icônes de carte (celle d'Arc réduite
+de moitié).
+
+- **The Turtle** (Mikey) : après The Wall of Bronze, si un joueur porte une armure Spectre complète **[choix]** (masque
+  ou capuche, robe, pantalon) ; répliques de la page, celles « Spectre » seulement quand on la porte. **[choix]** Rocket I
+  de 40 dégâts toutes les 30 images.
+- **Arc** (Polter) : après Polterghast, avec un Town Cat. **[choix]** Phantom Blast : âme perdue de Terraria, 120 dégâts,
+  Moon Burnt (Nightwither) 15 s ; Keelhaul (après DoG) à 1 cuivre (« {{value|0|0|0|0|1}} ») ; la page n'a pas de
+  répliques : trois écrites ici. Les objets qui n'existent pas encore dans la boutique sont sautés.
+
 ### Blocs fabriqués (20/11, `tools/gen_items.py`)
 
 - **[technique]** Les blocs qu'une recette du wiki fabrique et dont le wiki montre le bloc posé sont générés comme les

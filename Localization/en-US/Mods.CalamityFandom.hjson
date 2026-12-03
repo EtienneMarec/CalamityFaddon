@@ -7634,6 +7634,10 @@ Projectiles: {
 	GreedyMimicBite: {
 		DisplayName: Greedy Mimic
 	}
+
+	PhantomBlast: {
+		DisplayName: Phantom Blast
+	}
 }
 
 Stamina.Gauge: Stamina: {0}/{1}
@@ -9173,6 +9177,33 @@ NPCs: {
 	GiantSkeleton: {
 		DisplayName: Giant Skeleton
 		Bestiary: Towering remains that only rise in great numbers, all at once, when a terrible chill runs through the caverns.
+	}
+
+	TheTurtle: {
+		DisplayName: The Turtle
+		Bestiary: Mikey, a cheerful turtle who sells odd odds and ends. Strangely terrified of anyone dressed in spectral garb.
+
+		Dialogue: {
+			Any0: I once stayed at a resort that only cost 1 dollar!
+			Any1: You must, absolutely, no matter what, stay inside before the sun goes down.
+			Any2: Woah.
+			Any3: Wow.
+			Any4: Amazing!
+			Any5: The water's perfect!
+			Any6: I love barbeque!
+			Spectre0: Ah! Why me? Stop!.
+			Spectre1: Scary!
+		}
+	}
+	Arc: {
+		DisplayName: Arc
+		Bestiary: Polter, a cat-like specter that followed the scent of ectoplasm home. She defends herself with phantom blasts.
+
+		Dialogue: {
+			Any0: Nyaa~ Don't mind the ectoplasm, it washes off. Mostly.
+			Any1: The dungeon spirits were noisy neighbors. This house is much better.
+			Any2: A cat lives here too? Then I'm staying.
+		}
 	}
 }
 
