@@ -1076,13 +1076,12 @@ Lot du 03/12 (43) : Divine Hunters Staff, Rusty Flamethrower, Piggy, Baby Flak C
       jumeaux meurent en dernier contre les Exo Mechs
 - [ ] **Rusty Flamethrower** : flammes (On Fire! 1 s), use la charge de Calamity ; jauge de chaleur sous le joueur ;
       ~5 s de tir continu → surchauffe : 150 dégâts, inutilisable 15 s (fumée) ; recette : Mythril Anvil
+- [ ] **Supreme Barrier** (`/wikigive Supreme Barrier`) : en Calamity++, refus de l'équiper sauf à 13:12 (ligne
+      d'infobulle verte à ce moment) ; équipé : dash de l'Asgardian Aegis, 30 défense, immunités, étoiles quand on est
+      touché ; recette au Draedon's Forge ; en Full Fandom : jamais équipable, pas de recette
 - [ ] **Piggy** et **Baby Flak Crab** : ce sont les créatures de Calamity (plus de doublon « matériau » du mod)
 
 ## Décisions en attente (pas des tests)
-
-- [ ] (03/12) **Supreme Barrier** : la page reprend les effets de l'Asgardian Aegis (30 de défense dans l'infobox, 12
-      dans le texte), sans recette, et finit par « A mudilaginous curse prevents you from using this item.... ». Le
-      faire inutilisable (objet troll : on ne peut pas l'équiper), ou équipable avec ces effets (et quelle recette) ?
 
 - [ ] (03/12) **Town Slimes** : la page dit « three / {{fantag}} six » sans dire lesquels sont d'un addon. Les six sont
       faits dans les deux modes ; à garder, ou trois seulement en Full Fandom (lesquels ?) ? Toxic Slime : la « Suspicious

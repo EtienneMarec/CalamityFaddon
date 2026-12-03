@@ -4000,8 +4000,14 @@ them ». Stats, sons, immunités et butin des infobox ; les deux modes.
   « a » → Pink ; pas de munition ; chaleur +1 par image de tir, surchauffe après 5 s de tir continu (inutilisable 15 s,
   150 dégâts au joueur, sans esquive ni défense), refroidit de 2 par image ; jauge sous le joueur ; infobulle écrite
   (la page n'en a pas) : « Sprays a barrage of fire / Overheats if used for too long ».
-- Écarté pour l'instant : **Supreme Barrier** (pas de recette, effets copiés de l'Asgardian Aegis, et « A mudilaginous
-  curse prevents you from using this item » : à trancher, voir `docs/TESTS.md`) ; **Explosive Shotgun Shell** (munition
+- **Supreme Barrier** (`Content/Items/Accessories/Lot1203/SupremeBarrier.cs`) : **[validé 03/12]** Full Fandom : la
+  malédiction de la page, jamais équipable, pas de recette (aucune autre page n'en parle) ; Calamity++ : équipable
+  seulement quand l'horloge affiche 13:12 (une minute du jeu, une seconde réelle), il reste ensuite équipé ; recette.
+  **[choix]** Recette : Asgardian Aegis + Rampart of Deities + 5 Shadowspec Bar au Draedon's Forge (modèle des autres
+  accessoires Shadowspec ; ses effets sont ceux de ces deux objets) ; 30 de défense (infobox, le texte dit 12) ; dash de
+  l'Asgardian Aegis de Calamity (son explosion fait 300, la page dit 1000) ; étoiles, carapace et bouclier de paladin :
+  effets du Rampart of Deities ; coup de plus de 200 : 2 s d'invincibilité. Pas de bouclier porté (pas de sprite).
+- Écarté pour l'instant : **Explosive Shotgun Shell** (munition
   de la Hydra du wiki, très différente de celle de Calamity : rework de la Hydra à décider d'abord).
 
 ### Blocs fabriqués (20/11, `tools/gen_items.py`)

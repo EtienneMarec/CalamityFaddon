@@ -1650,7 +1650,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 
 ## Accessory (1)
 
-- [ ] Supreme Barrier
+- [x] Supreme Barrier
 
 ## basic Enemy (1)
 

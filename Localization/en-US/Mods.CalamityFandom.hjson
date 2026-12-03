@@ -6621,6 +6621,23 @@ Items: {
 			Overheats if used for too long
 			'''
 	}
+
+	SupremeBarrier: {
+		DisplayName: Supreme Barrier
+		Tooltip:
+			'''
+			Allows the ability to ram dash, empowered by the cosmic inferno
+			This dash can slam through enemies without taking damage
+			Grants immunity to knockback and fire blocks
+			Grants immunity to the vast majority of debuffs, including God Slayer Inferno
+			Causes stars to fall and gives increased immune time when damaged
+			Absorbs 15% of damage done to players on your team
+			This effect is only active above 25% life
+			Puts a shell around the owner when below 50% life that reduces damage taken
+			Being hit for over 200 damage will make you immune for an extended period of time
+			A mudilaginous curse prevents you from using this item....
+			'''
+	}
 }
 
 Projectiles: {
@@ -9863,6 +9880,10 @@ Tiles: {
 
 RustyFlamethrower: {
 	Death: "{0}'s flamethrower blew up in their face."
+}
+
+SupremeBarrier: {
+	Clock: The curse lifts only when the clock reads 13:12
 }
 
 Keybinds: {

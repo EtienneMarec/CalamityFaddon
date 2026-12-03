@@ -982,6 +982,11 @@ namespace CalamityFandom.Common.Debug
             Expect(WikiRecipes.ResolveItem("Divine Hunters Staff") == ModContent.ItemType<Content.Items.Weapons.Summon.DivineHuntersStaff>()
                 && ContentSamples.ProjectilesByType[ModContent.ProjectileType<Content.Projectiles.Summon.Artemilite>()].minionSlots
                  + ContentSamples.ProjectilesByType[ModContent.ProjectileType<Content.Projectiles.Summon.Apollite>()].minionSlots == 6f, "Divine Hunters Staff : 6 places");
+            // Supreme Barrier (03/12) : recette en Calamity++ seulement, immunités de Calamity trouvées
+            int supremeBarrier = ModContent.ItemType<Content.Items.Accessories.Lot1203.SupremeBarrier>();
+            Expect(Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == supremeBarrier), "recette de la Supreme Barrier (condition Calamity++)");
+            foreach (string buff in new[] { "SulphuricPoisoning", "ArmorCrunch", "BrainRot", "BurningBlood", "BrimstoneFlames", "Nightwither", "HolyFlames", "GodSlayerInferno" })
+                Expect(ModContent.TryFind<ModBuff>("CalamityMod", buff, out _), $"Supreme Barrier : debuff {buff} de Calamity");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");

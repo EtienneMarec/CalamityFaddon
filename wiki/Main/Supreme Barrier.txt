@@ -63,9 +63,12 @@ The '''Supreme Barrier''' is a craftable [[Godseeker Mode]] [[accessory]]. It gr
 
 When equipped, the player can double-tap a horizontal movement key to perform a cosmic dash with a base distance of 28 blocks. Striking enemies during the shield dash will inflict the God Slayer Inferno debuff and deal 1000 melee damage as well as creating an explosion for an additional 1000 typeless damage. The dash itself is affected by melee damage bonuses, while the explosion is affected by all damage stats. Every time an enemy is struck, the player is given 12 [[immunity frames]].
 
+{{mode|The mudilaginous curse prevents the player from ever equipping it.|In Calamity++, the curse lifts for one in-game minute a day: it can only be equipped when the clock reads 13:12, and then stays equipped.}}
+
 == Crafting ==
 === Recipe ===
 {{recipes|result={{PAGENAME}}}}
+{{mode|No recipe is known.|In Calamity++, it is crafted at [[Draedon's Forge]] from an [[Asgardian Aegis]], a [[Rampart of Deities]] and 5 [[Shadowspec Bar]]s.}}
 
 {{vh}}
 {{Shadowspec}}
