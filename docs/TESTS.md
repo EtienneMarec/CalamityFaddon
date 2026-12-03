@@ -1311,6 +1311,17 @@ défaite d'Umbrus, message « Chunks of the abyss have risen into the skies. »
       flammes d'Evercold du Sky Lacian (en orbite sous 30 %, +30 défense), Dustfish invisible 4 s qui fonce, Stratosouls
       par 5 qui vous immobilisent (Soul Circle). Le 1er juin, le Sky Lacian s'appelle « Baby Eater »
 
+## 94. Lot du 03/12 (64) : couche haute du Sky Abyss
+
+`/wikiskyabyss` puis monter, ou `/wikispawn Skyline Shark, Hyperfish` (dans l'eau) ; `/wikigive Baby Skyline Shark`
+
+- [ ] Skyline Shark : gros requin qui chasse d'abord les poissons (les tue sans butin), puis vous : 3 ruées après un
+      élan, Evercold 10 s ; descend vers la couche basse, où Sky Lacians et Crystalfish l'attaquent ; hors de l'eau il
+      vole ; en Revengeance il vous tient 1 s puis vous lâche (200). Hyperfish : se bat contre les autres ennemis, vous
+      attaque rarement (sauf si frappé) ; à moins de 10 cases : Wyrm Alert ; sorti de l'eau, il lui pousse des ailes et
+      il s'enfuit sans attaquer. Baby Skyline Shark (pêché en haut, 6 %) : se lâche seulement dans le Sky Abyss ; les
+      poissons le visent en premier, un Skyline Shark qui le voit enchaîne les ruées sur vous ; se rattrape au filet
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (03/12) **Town Slimes** : la page dit « three / {{fantag}} six » sans dire lesquels sont d'un addon. Les six sont

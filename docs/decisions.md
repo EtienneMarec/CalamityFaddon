@@ -4316,6 +4316,27 @@ joueur, sauf s'il est pris pour un requin). Butin des infobox (WikiLoot ; la Sky
 - Apparition (lot du biome) : dans l'eau de la couche basse ; Crystalfish 0,15, Sky Lacian 0,2, Dustfish 0,2,
   Stratosoul 0,25.
 
+### Ennemis du Sky Abyss : couche haute (03/12, `Content/NPCs/SkyAbyss/UpperSkyAbyss.cs`)
+
+Pages : Skyline Shark, Hyperfish, Baby Skyline Shark, tableau « Enemy Fighting » de *Sky Abyss*.
+
+- **[choix]** Skyline Shark : cible un Baby Skyline Shark, sinon le petit poisson le plus proche (tous les poissons du Sky
+  Abyss, 40 cases), sinon le joueur (60 cases) ; approche puis 3 ruées (élan 1/2 s, 16 px/image, 25 images) ; sans cible,
+  descend vers la couche basse. Valeurs : 22 000 / 26 000 / 30 000 / 30 000 PV (Expert interpolé), contact 220 / 330 /
+  440 / 440. « Shark Alert » (page) : les ennemis de la couche basse l'attaquent (liste `SharkNPCs`), sans débuff à part.
+- **[choix]** Mains (Revengeance) : une ruée qui touche tient le joueur 1 s, puis 200 dégâts au lâcher.
+- **[choix]** Bébé en vue (40 cases) : enragé 10 s, élan de 12 images, ruées à 20 px/image sans pause sur le joueur le plus
+  proche.
+- **[choix]** Hyperfish : attaque le PNJ hostile le plus proche (25 cases, pas l'Esserwyrm ni les bestioles) ; le joueur
+  seulement 5 s après l'avoir frappé, ou au hasard (1 chance sur 1 200 par image). Ailé hors de l'eau : file à
+  l'horizontale loin du Sky Abyss et disparaît à 200 cases du bord. Les Fries de l'infobox (« while in winged form »)
+  tombent toujours (les conditions en note du butin sont ignorées).
+- **[choix]** Wyrm Alert : à moins de 10 cases d'un Hyperfish ; dure tant qu'un Hyperfish vit à moins de 60 cases. Effet
+  sur l'Esserwyrm (×3) : avec son lot.
+- **[choix]** Baby Skyline Shark : « post-Noxus » sur la page, Noxus n'existe pas encore → pêché dès que le biome existe
+  (couche haute, 6 % des prises communes ou peu communes) ; ne se lâche que dans le Sky Abyss (curseur) ; rareté « C1 »
+  → blanche (comme « C2 »).
+
 ### Ogswarm et Darkscule (03/12, `Content/NPCs/Ogswarm/Ogswarm.cs`)
 
 Paliers, chances et message de la page ; les deux modes. Ennemis : ceux de la page qui existent (Ogsculian, Nightmare et

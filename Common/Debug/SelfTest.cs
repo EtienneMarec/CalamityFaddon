@@ -1079,6 +1079,14 @@ namespace CalamityFandom.Common.Debug
                 Expect(WikiNames.FindNPCs(fish).Count > 0, $"Sky Abyss : {fish} trouvé par sa page");
                 Expect(WikiLoot.Added.Any(a => Lang.GetNPCNameValue(a.npc) == fish), $"Sky Abyss : butin de {fish}");
             }
+            // Couche haute du Sky Abyss (03/12) : ennemis par leur page, Baby Skyline Shark objet + bestiole
+            foreach (string fish in new[] { "Skyline Shark", "Hyperfish" })
+            {
+                Expect(WikiNames.FindNPCs(fish).Count > 0, $"Sky Abyss : {fish} trouvé par sa page");
+                Expect(WikiLoot.Added.Any(a => Lang.GetNPCNameValue(a.npc) == fish), $"Sky Abyss : butin de {fish}");
+            }
+            Expect(WikiRecipes.ResolveItem("Baby Skyline Shark") == ModContent.ItemType<Content.NPCs.SkyAbyss.BabySkylineShark>(), "Baby Skyline Shark par son nom");
+            Expect(ContentSamples.NpcsByNetId[ModContent.NPCType<Content.NPCs.SkyAbyss.BabySkylineSharkCritter>()].catchItem == ModContent.ItemType<Content.NPCs.SkyAbyss.BabySkylineShark>(), "Baby Skyline Shark s'attrape");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");

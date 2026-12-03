@@ -6751,6 +6751,15 @@ Items: {
 			This dash has a 5 second cooldown
 			'''
 	}
+
+	BabySkylineShark: {
+		DisplayName: Baby Skyline Shark
+		Tooltip:
+			'''
+			How cruel...
+			Lets small fish to have revenge on their enemies
+			'''
+	}
 }
 
 Projectiles: {
@@ -8704,6 +8713,11 @@ Buffs: {
 		DisplayName: Soul Circle
 		Description: abyssal powers arent letting you move
 	}
+
+	WyrmAlert: {
+		DisplayName: Wyrm Alert
+		Description: a giant Aquatic creature is informed of your presence
+	}
 }
 
 Modes: {
@@ -9674,6 +9688,12 @@ NPCs: {
 	SkylacDustfish.DisplayName: Skylac Dustfish
 
 	Stratosoul.DisplayName: Stratosoul
+
+	SkylineShark.DisplayName: Skyline Shark
+
+	Hyperfish.DisplayName: Hyperfish
+
+	BabySkylineSharkCritter.DisplayName: Baby Skyline Shark
 }
 
 Proficiency: {

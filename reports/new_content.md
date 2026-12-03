@@ -1281,7 +1281,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 ## ? (24)
 
 - [ ] Amazon Prime
-- [ ] Baby Skyline Shark
+- [x] Baby Skyline Shark
 - [ ] Challenge Progress Bar
 - [ ] Charge — pas de sprite
 - [x] Chip
@@ -1464,13 +1464,13 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 
 - [x] Aquatic Parasite
 - [x] Catfish (enemy)
-- [ ] Hyperfish — addon: Calamity: Tales of the Aquatic
+- [x] Hyperfish — addon: Calamity: Tales of the Aquatic
 - [x] Illuminal Crystalfish — addon: Calamity: Tales of the Aquatic
 - [x] Lava Squid
 - [ ] Sealed One — pas de sprite; addon: Tranquility Mod
 - [x] Sky Lacian — addon: Calamity: Tales of the Aquatic
 - [x] Skylac Dustfish — addon: Calamity: Tales of the Aquatic
-- [ ] Skyline Shark — addon: Calamity: Tales of the Aquatic
+- [x] Skyline Shark — addon: Calamity: Tales of the Aquatic
 - [x] Stratosoul — addon: Calamity: Tales of the Aquatic
 
 ## Burrowing Enemy (10)

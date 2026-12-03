@@ -26,6 +26,9 @@ namespace CalamityFandom.Content.NPCs.SkyAbyss
         /// <summary>Types de PNJ que les poissons prennent pour des requins (Skyline Shark, lot suivant).</summary>
         public static readonly HashSet<int> SharkNPCs = new();
 
+        /// <summary>Bébés requins (Baby Skyline Shark) : visés avant les requins et le joueur (page).</summary>
+        public static readonly HashSet<int> BabyNPCs = new();
+
         /// <summary>Autres proies de l'Illuminal Crystalfish (Hyperfish, Esserwyrm : lots suivants).</summary>
         public static readonly HashSet<int> CrystalfishPrey = new();
 
@@ -68,6 +71,14 @@ namespace CalamityFandom.Content.NPCs.SkyAbyss
         {
             Entity best = null;
             float bestD = range;
+            foreach (NPC n in Main.ActiveNPCs)
+                if (BabyNPCs.Contains(n.type) && Vector2.Distance(from, n.Center) < bestD)
+                {
+                    best = n;
+                    bestD = Vector2.Distance(from, n.Center);
+                }
+            if (best != null)
+                return best;
             if (players)
                 foreach (Player p in Main.ActivePlayers)
                     if (IsShark(p) && Vector2.Distance(from, p.Center) < bestD)
@@ -131,14 +142,8 @@ namespace CalamityFandom.Content.NPCs.SkyAbyss
         {
             if (HitCooldown > 0)
                 HitCooldown--;
-            if (!NPC.wet)
-            {
-                // Hors de l'eau : tombe et se débat
-                NPC.velocity.Y = Math.Min(NPC.velocity.Y + 0.3f, 10f);
-                NPC.velocity.X *= 0.95f;
-                NPC.rotation += NPC.velocity.X * 0.02f;
+            if (!NPC.wet && OutOfWater())
                 return;
-            }
             NPC.rotation = NPC.velocity.X * 0.03f;
             FishAI();
             if (Math.Abs(NPC.velocity.X) > 0.2f)
@@ -146,6 +151,15 @@ namespace CalamityFandom.Content.NPCs.SkyAbyss
         }
 
         protected abstract void FishAI();
+
+        /// <summary>Hors de l'eau ; true = l'IA de nage est sautée. Par défaut : tombe et se débat.</summary>
+        protected virtual bool OutOfWater()
+        {
+            NPC.velocity.Y = Math.Min(NPC.velocity.Y + 0.3f, 10f);
+            NPC.velocity.X *= 0.95f;
+            NPC.rotation += NPC.velocity.X * 0.02f;
+            return true;
+        }
 
         public override void OnHitByItem(Player player, Item item, NPC.HitInfo hit, int damageDone) => killedByEnemy = false;
 
