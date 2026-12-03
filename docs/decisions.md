@@ -3955,8 +3955,8 @@ rails 55 mph, boost 70 mph (5,11 mph = 1 pixel par image).
 - **[choix]** « Attacks inflict X » sans durée : 5 s. « Hits drain 3% health » : 3 % de la vie restante de l'ennemi, au plus
   5 fois les dégâts du coup. Projectile « au coup » : moitié des dégâts du coup.
 - **[validé 22/10]** Affichage : jauge dessinée par l'utilisateur (`Assets/UI/ShortstrikeMeter.png`, source x6 dans
-  `wiki_sprites_custom/`), placée comme les jauges de Calamity (par défaut à droite de sa jauge de vol, à la même
-  hauteur : sous l'adrénaline elle couvrait le texte des PNJ ; déplaçable
+  `wiki_sprites_custom/`), placée comme les jauges de Calamity (par défaut à droite de sa jauge de vol, à la hauteur de
+  la rage depuis le 03/12, Stamina Meter juste en dessous ; sous l'adrénaline elle couvrait le texte des PNJ ; déplaçable
   sauf si Calamity verrouille ses jauges, position dans la config client du mod). **[choix]** Visible en tenant une épée
   courte ; les épées sortent quand elle devient pleine. **[validé 22/10]** Dessinée à 2× ; pendant un Shortflurry elle
   se vide sur la durée de l'attaque en tremblant (amplitude « RipperMeterShake » de Calamity), comme ses jauges. Aura orange pulsante autour du joueur. Points sauvegardés.

@@ -11,19 +11,20 @@ namespace CalamityFandom.Common.Config
         public static FandomClientConfig Instance;
 
         /// <summary>
-        /// Par défaut à droite de la jauge de vol de Calamity (40,94 % / 7,22 %, 34×70 px), à la même hauteur : sous
-        /// l'adrénaline, elle passait sur le texte des PNJ (retour de test du 22/10).
+        /// Par défaut à droite de la jauge de vol de Calamity (40,94 %), à la hauteur de la rage (4,58 % : retour du 03/12 ;
+        /// avant 7,22 %, hauteur de la jauge de vol ; sous l'adrénaline, elle passait sur le texte des PNJ, retour du 22/10).
         /// </summary>
         public const float DefaultShortstrikePosX = 46.25f;
-        public const float DefaultShortstrikePosY = 7.2222223f;
+        public const float DefaultShortstrikePosY = 4.5761431f;
+        private const float OldDefaultShortstrikePosY = 7.2222223f;
 
         /// <summary>
         /// Jauge d'endurance (Stamina Meter) : juste sous la jauge de Shortstrike, au même X (retour du 30/11, 2e retour : taille 1×,
         /// remontée ; avant 11,5).
         /// </summary>
         public const float DefaultStaminaPosX = 46.25f;
-        public const float DefaultStaminaPosY = 9.75f;
-        private const float OldDefaultStaminaPosY = 11.5f;
+        public const float DefaultStaminaPosY = 7.1039208f;
+        private const float OldDefaultStaminaPosY = 11.5f, OldDefaultStaminaPosY2 = 9.75f;
 
         /// <summary>Première position par défaut (sous l'adrénaline) : remplacée si le joueur ne l'avait pas changée.</summary>
         private const float OldDefaultPosX = 35.77406f, OldDefaultPosY = 13.117703f;
@@ -68,7 +69,10 @@ namespace CalamityFandom.Common.Config
                 ShortstrikeMeterPosX = DefaultShortstrikePosX;
                 ShortstrikeMeterPosY = DefaultShortstrikePosY;
             }
-            if (System.Math.Abs(StaminaMeterPosX - DefaultStaminaPosX) < 0.001f && System.Math.Abs(StaminaMeterPosY - OldDefaultStaminaPosY) < 0.001f)
+            if (System.Math.Abs(ShortstrikeMeterPosX - DefaultShortstrikePosX) < 0.001f && System.Math.Abs(ShortstrikeMeterPosY - OldDefaultShortstrikePosY) < 0.001f)
+                ShortstrikeMeterPosY = DefaultShortstrikePosY;
+            if (System.Math.Abs(StaminaMeterPosX - DefaultStaminaPosX) < 0.001f
+                && (System.Math.Abs(StaminaMeterPosY - OldDefaultStaminaPosY) < 0.001f || System.Math.Abs(StaminaMeterPosY - OldDefaultStaminaPosY2) < 0.001f))
                 StaminaMeterPosY = DefaultStaminaPosY;
         }
     }
