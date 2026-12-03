@@ -4395,6 +4395,35 @@ Page : Seashatter Armor (addon Tales of the Aquatic) : amélioration de la Mollu
 - **[choix]** « De dos » (Snail Mask) : coup dont la direction est celle où regarde le joueur (venu de derrière).
 - **[choix]** « Increases breath loss rate in the Abyss by 10 » : pas fait (Calamity gère seul la respiration de l'Abyss).
 
+### Prototype armor (03/12, `Content/Items/Armor/Prototype/PrototypeArmor.cs`)
+
+Page : Prototype Armor (addon Tales of the Aquatic) : ensemble mage, Dress + Springs + 4 casques au choix.
+
+- **[choix]** Valeurs des infobox des pièces (les totaux de « Stats » ne tombent pas juste : +20 % de critique annoncés
+  pour 12 + 6). Le tableau de la page *Coverings* (« Prototype Coverings », 44 défense, esquive, PV en plus) est une autre
+  version : ignoré, la page de l'ensemble fait foi (règle des Coverings).
+- **[choix]** Headphoned Helm : bonus de dégâts sur les **grimoires** (infobulle) ; la section Stats dit « magic guns »,
+  ce qui ferait doublon avec le Turret Helm.
+- **[choix]** Classement des armes magiques : baguette = `Item.staff` ; « unique » = sans image en main, canalisée ou
+  autre style d'usage (Hadal Urn) ; sinon arme à feu si son image est au moins 1,2 fois plus large que haute, grimoire sinon.
+- **[choix]** Rendu porté : Hydrothermic armor (Siberian = tête d'invocateur, Turret = distance, Knight = mêlée,
+  Headphoned = mage). Prix 5 or chaque pièce, rareté 7.
+- **[choix]** Springs : « 4 increased jump height » = +4 à `jumpHeight` ; +12 % de vitesse de saut = +0,6 (12 % de 5,01).
+  « Bouncy! » : texte seulement.
+- **[choix]** Éclairs : sur les 3 ennemis les plus proches à moins de 50 cases, dégâts sans classe.
+- **[choix]** Siberian : la baguette quitte la main (rendue dans l'inventaire ou au sol, préfixe gardé ; aussi à la
+  mort, en quittant le monde ou en retirant le casque). Elle tire le projectile de base de la baguette (sans son effet de
+  tir spécial) quand le joueur commence une attaque avec n'importe quelle arme ; pas de tir si le mana manque.
+  Baguettes canalisées refusées.
+- **[choix]** Turret : la bulle tire la première munition des emplacements de munitions (puis de l'inventaire), dégâts
+  = 20 % de l'arme + ceux de la munition, consommée 1 fois sur 10. « All ammo deals magic damage » : tout projectile tiré
+  avec une munition par le joueur devient magique (les bonus de l'arme restent ceux de la distance).
+- **[choix]** Knight : appui bref (< 1 s) = roue ; « jump height -6 » = -6 à `jumpHeight`, « -8 % » = -0,4 de vitesse de
+  saut ; recharge des ruées ×2 plus rapide (`dashDelay`). Saut chargé : hauteur 2 × à 4 × celle d'un saut de 6 cases.
+- **[choix]** Headphoned : chaque frôlement prend un projectile ennemi dans le cercle (il n'est pas détruit). Le
+  ralentissement est un débuff invisible « Grazed » (nom inventé) sur tous les ennemis, synchronisé : 4 % par tranche de
+  5 s restante, 5 au plus ; les boss compris (« every hostile NPC »).
+
 ### Ogswarm et Darkscule (03/12, `Content/NPCs/Ogswarm/Ogswarm.cs`)
 
 Paliers, chances et message de la page ; les deux modes. Ennemis : ceux de la page qui existent (Ogsculian, Nightmare et

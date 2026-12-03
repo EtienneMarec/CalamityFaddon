@@ -1098,6 +1098,11 @@ namespace CalamityFandom.Common.Debug
             foreach (string piece in new[] { "Seashatter Conch Helmet", "Seashatter Snail Mask", "Seashatter Breastplate", "Seashatter Leggings" })
                 Expect(WikiRecipes.ResolveItem(piece) > 0, $"Seashatter armor : {piece} trouvé par son nom");
             Expect(Main.recipe.Any(r => r.createItem.type == ModContent.ItemType<Content.Items.Armor.Seashatter.SeashatterBreastplate>()), "Seashatter Breastplate fabricable");
+            // Prototype armor (03/12) : 6 pièces trouvées par leur nom ; classement des armes magiques des casques
+            foreach (string piece in new[] { "Prototype Dress", "Prototype Springs", "Prototype Siberian Helm", "Prototype Turret Helm", "Prototype Knight Helm", "Prototype Headphoned Helm" })
+                Expect(WikiRecipes.ResolveItem(piece) > 0, $"Prototype armor : {piece} trouvé par son nom");
+            Expect(Main.recipe.Any(r => r.createItem.type == ModContent.ItemType<Content.Items.Armor.Prototype.PrototypeDress>()), "Prototype Dress fabricable");
+            Expect(Content.Items.Armor.Prototype.PrototypePiece.KindOf(ContentSamples.ItemsByType[ItemID.AmethystStaff]) == Content.Items.Armor.Prototype.MagicKind.Wand, "Prototype : Amethyst Staff = baguette");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");

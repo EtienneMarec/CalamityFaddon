@@ -1358,6 +1358,27 @@ Lot du 03/12 (67) : Seashatter Conch Helmet, Seashatter Snail Mask, Seashatter B
 - [ ] Snail Mask : +12 % de réduction des dégâts, -50 PV max, les ennemis vous visent plus, -15 % des coups reçus de dos ;
       immergé : +20 défense, -2 de régénération, -6 % de dégâts, -3 % de critique
 
+## 98. Lot du 03/12 (68) : Prototype armor
+
+Lot du 03/12 (68) : Prototype Dress, Prototype Springs, Prototype Siberian Helm, Prototype Turret Helm
+Lot du 03/12 (68) : Prototype Knight Helm, Prototype Headphoned Helm, Amethyst Staff, Space Gun, Water Bolt
+
+- [ ] Recettes (Aquatic Hypercomputer Vault) : Life Alloy + Plasma Drive Core + Suspicious Scrap. Rendu porté =
+      Hydrothermic armor (une tête par casque). Dress : mana qui remonte de 10 % du max chaque seconde ; Springs : saut
+      plus haut et plus rapide, saut automatique. Ensemble : touché → éclairs sur les 3 ennemis les plus proches (2 × les
+      dégâts reçus, Electrified 6 s)
+- [ ] Siberian : touche du bonus d'ensemble avec l'Amethyst Staff en main → la baguette quitte la main et tourne autour
+      de vous (6 au plus, -2 défense et -3 de régénération chacune) ; à chaque attaque elle tire vers le curseur (moitié des
+      dégâts, 1,5 × son mana) ; revient dans l'inventaire après 20 s (préfixe gardé), à la mort ou en quittant le monde
+- [ ] Turret : Space Gun → 5-6 bulles ; avec des balles/flèches dans l'inventaire, chaque bulle en tire une (magique) sur
+      l'ennemi le plus proche (rarement consommée), sinon elle le poursuit et éclate (20 % des dégâts) ; toute arme
+      magique coûte 2 de mana de plus ; les munitions des armes à distance comptent comme magiques
+- [ ] Knight : appui bref → roue 2 s (rapide, pas de vol, monture ni grappin ; 1 s de recharge) ; touche tenue au sol
+      plus d'1 s → arrêt, étincelles, au relâchement saut 2 à 4 fois plus haut selon la charge
+- [ ] Headphoned : cercle bleu de 3 cases ; touche avec un projectile ennemi dedans → +4 % de dégâts et +2 % de critique
+      magiques (5 piles, une s'en va toutes les 5 s, recharge 2 s), tous les ennemis ralentis (jusqu'à 80 % de vitesse).
+      Water Bolt × 1,15 avec ce casque
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (03/12) **Town Slimes** : la page dit « three / {{fantag}} six » sans dire lesquels sont d'un addon. Les six sont

@@ -1370,7 +1370,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Hadopelagic armor
 - [x] Hornet Round Armor — addon: Calamity: Tales of the Aquatic
 - [ ] Horseslime armor — pas de sprite; addon: Deimos, the Starborn Princess
-- [ ] Prototype Armor — addon: Calamity: Tales of the Aquatic
+- [x] Prototype Armor — addon: Calamity: Tales of the Aquatic
 - [x] Reaver Helmet
 - [x] Reaver Mask
 - [x] Seashatter Armor — addon: Calamity: Tales of the Aquatic

@@ -6814,6 +6814,87 @@ Items: {
 			You can move freely through liquids
 			'''
 	}
+
+	PrototypeSiberianHelm: {
+		DisplayName: Prototype Siberian Helm
+		Tooltip:
+			'''
+			6% increased magic critical strike chance
+			1.15x increased damage of wands
+			'''
+		SetBonus:
+			'''
+			Being hurt summons lightnings on your enemies
+			Press {0} to cause the wand in your hands to circle around you
+			Each circling wand slightly decreases your defense and life regen
+			Wands return to you after 20 seconds
+			'''
+	}
+	PrototypeTurretHelm: {
+		DisplayName: Prototype Turret Helm
+		Tooltip:
+			'''
+			6% increased magic critical strike chance
+			1.15x increased damage of magic guns
+			'''
+		SetBonus:
+			'''
+			Being hurt summons lightnings on your enemies
+			Magic guns release bubbles
+			Bubbles will shot any type of ranger ammo
+			Ammo deals magic damage
+			Magic weapons use 2 more mana
+			'''
+	}
+	PrototypeKnightHelm: {
+		DisplayName: Prototype Knight Helm
+		Tooltip:
+			'''
+			6% increased magic critical strike chance
+			1.2x increased damage of all unique magic weapons
+			Those include Belching Saxophone, Hadal Urn and alike
+			'''
+		SetBonus:
+			'''
+			Being hurt summons lightnings on your enemies
+			Press {0} to become a speedy wheel with bad vertical movement
+			Hold down {0} on ground to charge up a strong jump
+			'''
+	}
+	PrototypeHeadphonedHelm: {
+		DisplayName: Prototype Headphoned Helm
+		Tooltip:
+			'''
+			6% increased magic critical strike chance
+			1.15x increased damage of spell tomes
+			'''
+		SetBonus:
+			'''
+			Being hurt summons lightnings on your enemies
+			Press {0} to graze a projectile near you
+			Grazing projectiles will increase your offensive stats and slow down enemies
+			'''
+	}
+	PrototypeDress: {
+		DisplayName: Prototype Dress
+		Tooltip:
+			'''
+			12% increased magic damage and critical strike chance
+			10% of your max mana restored every second
+			+40 max mana
+			'''
+	}
+	PrototypeSprings: {
+		DisplayName: Prototype Springs
+		Tooltip:
+			'''
+			8% increased movement speed
+			12% increased jump speed
+			4 increased jump height
+			The weaver can auto-jump
+			Bouncy!
+			'''
+	}
 }
 
 Projectiles: {
@@ -7967,6 +8048,13 @@ Projectiles: {
 	SeashatterSoundWave: {
 		DisplayName: Sound Wave
 	}
+
+	PrototypeWandRing: {
+		DisplayName: Circling Wands
+	}
+	PrototypeBubble: {
+		DisplayName: Bubble
+	}
 }
 
 Stamina.Gauge: Stamina: {0}/{1}
@@ -8810,6 +8898,11 @@ Buffs: {
 	SunkenLanternBuff: {
 		DisplayName: Sunken Lantern
 		Description: A small piece of the bigger picture...
+	}
+
+	PrototypeGrazeSlow: {
+		DisplayName: Grazed
+		Description: Slowed down by grazed projectiles
 	}
 }
 

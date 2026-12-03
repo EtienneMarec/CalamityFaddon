@@ -19,7 +19,7 @@ namespace CalamityFandom.Content.Items.Armor.Seashatter
     public abstract class SeashatterPiece : StandInArmor
     {
         protected override int Rarity => ItemRarityID.Lime;
-        protected override int SellCopper => 1000;
+        protected override int SellCopper => 100000;
 
         /// <summary>Immergé : dans un liquide, ou avec la Sunken Lantern (page).</summary>
         public static bool Submerged(Player p) => p.wet || p.GetModPlayer<SeashatterPlayer>().Lantern;
