@@ -1280,6 +1280,14 @@ Lot du 03/12 (59) : Gem Sword, Ash's Cloak
       doré après le Moon Lord : 10 Life Fruits et une Rare Plantera Fruit. Carte : vert, rose, doré. Ne repousse pas
 - [ ] `/wikispawn Storm Cnidriling` : les petits Cnidrions tirent un trait d'eau bleu (15 dégâts) toutes les 1,5 s
 
+## 91. Lot du 03/12 (61) : Plagued Minecart
+
+Lot du 03/12 (61) : Plagued Minecart
+
+- [ ] Plagued Minecart : wagonnet vert de la peste sur les rails (68 mph) ; double appui gauche/droite (ou touche de ruée
+      de Calamity) : ruée d'environ 60 cases avec flamme du propulseur et 6 roquettes chercheuses (360 dégâts) ; 5 s de
+      recharge, un son à la fin. 10 % sur la Plaguebringer Goliath en Revengeance
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (03/12) **Town Slimes** : la page dit « three / {{fantag}} six » sans dire lesquels sont d'un addon. Les six sont

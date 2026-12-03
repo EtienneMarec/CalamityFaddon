@@ -6741,6 +6741,16 @@ Items: {
 		DisplayName: Ash's Cloak
 		Tooltip: Covered in the ashes of a previous owner...
 	}
+
+	PlaguedMinecart: {
+		DisplayName: Plagued Minecart
+		Tooltip:
+			'''
+			Allows the player to dash while on a minecart tracks.
+			While dashing, it fires off homing plague rockets
+			This dash has a 5 second cooldown
+			'''
+	}
 }
 
 Projectiles: {
@@ -7879,6 +7889,8 @@ Projectiles: {
 	}
 
 	StormWaterbolt.DisplayName: Waterbolt
+
+	PlagueCartRocket.DisplayName: Plague Rocket
 }
 
 Stamina.Gauge: Stamina: {0}/{1}
@@ -8672,6 +8684,11 @@ Buffs: {
 	ElysianGuard: {
 		DisplayName: Elysian Gar
 		Description: Movement speed reduced, other stats buffed
+	}
+
+	PlagueCartBuff: {
+		DisplayName: Plague Cart
+		Description: It absolutely stinks in here!
 	}
 }
 

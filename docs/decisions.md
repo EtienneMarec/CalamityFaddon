@@ -4249,6 +4249,17 @@ Plantera Fruit), cassable à la pioche ou aux explosifs, ne repousse pas. Carte 
   rose, sinon vert. Un bulbe gardé jusqu'après le Moon Lord ne fait donc plus apparaître Plantera.
 - **[technique]** Commande `/wikibulb` (pose un bulbe sous le joueur, n'importe quel sol plein) pour les tests.
 
+### Plagued Minecart (03/12, `Content/Items/Mounts/PlaguedMinecart.cs`)
+
+Page : wagonnet (Revengeance, 10 % sur la Plaguebringer Goliath) ; sur les rails, ruée de 60 cases qui lâche des roquettes
+de la peste chercheuses (360 dégâts de base), 5 s de recharge avec un son à la fin ; flamme du propulseur décorative ;
+68 mph, accélération 15 cases/s² ; saute comme les autres wagonnets. Mêmes règles dans les deux modes.
+
+- **[choix]** Ruée : double appui gauche/droite, ou la touche de ruée de Calamity ; 24 px/tick pendant 40 ticks (≈ 60 cases).
+- **[choix]** Salve : 6 roquettes en éventail vers l'arrière et le haut, chercheuses après 1/4 s (800 px), dégâts
+  génériques ; image du missile de la Plaguebringer Goliath.
+- **[technique]** 68 mph = 13,6 px/tick, même vitesse avec ou sans l'amélioration Minecart Upgrade Kit.
+
 ### Ogswarm et Darkscule (03/12, `Content/NPCs/Ogswarm/Ogswarm.cs`)
 
 Paliers, chances et message de la page ; les deux modes. Ennemis : ceux de la page qui existent (Ogsculian, Nightmare et

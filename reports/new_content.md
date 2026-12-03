@@ -1550,7 +1550,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [ ] Flame Cube — addon: Catalyst
 - [ ] Mantis Leg Plate — addon: Calamity: Tales of the Aquatic
 - [x] Plague Station — addon: Catalyst
-- [ ] Plagued Minecart — addon: Calamity: Community Remix
+- [x] Plagued Minecart — addon: Calamity: Community Remix
 
 ## Key (3)
 

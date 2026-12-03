@@ -1066,6 +1066,10 @@ namespace CalamityFandom.Common.Debug
             // Giant Plantera Bulb (03/12) : la Rare Plantera Fruit qu'il lâche doré est trouvée par son nom
             Expect(WikiRecipes.ResolveItem("Rare Plantera Fruit") > 0, "Rare Plantera Fruit (Giant Plantera Bulb doré)");
             Expect(TileObjectData.GetTileData(ModContent.TileType<Content.Tiles.GiantPlanteraBulb.GiantPlanteraBulbTile>(), 0) is { Width: 8, Height: 9 }, "Giant Plantera Bulb : 8 × 9 cases");
+            // Plagued Minecart (03/12) : nom du wiki, wagonnet, lâché par la Plaguebringer Goliath (Revengeance)
+            Expect(WikiRecipes.ResolveItem("Plagued Minecart") == ModContent.ItemType<Content.Items.Mounts.PlaguedMinecart>(), "Plagued Minecart par son nom");
+            Expect(MountID.Sets.Cart[ModContent.MountType<Content.Items.Mounts.PlagueCartMount>()], "Plague Cart est un wagonnet");
+            Expect(WikiLoot.Added.Any(a => a.npc == ModContent.NPCType<CalamityMod.NPCs.PlaguebringerGoliath.PlaguebringerGoliath>() && a.what.Contains("Plagued Minecart")), "Plaguebringer Goliath lâche le Plagued Minecart");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");
