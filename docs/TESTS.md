@@ -1408,6 +1408,13 @@ Lot du 03/12 (71) : Wulfrum Hat & Goggles, Wulfrum Jacket, Wulfrum Overalls, Wul
       de plus. Bastion (coûte une scrap) : +13 défense, pas de réduction des dégâts en plus ; canon à 10 dégâts.
       **Calamity++** : l'armure de Calamity inchangée
 
+## 102. Lot du 03/12 (72) : Fungal Clump (buff)
+
+Lot du 03/12 (72) : Fungal Clump, Destroyer Emblem
+
+- [ ] Fungal Clump équipé : le champignon s'accroche aux ennemis, 10 dégâts même avec un Destroyer Emblem ; les orbes
+      bleus qui reviennent soignent de 2 PV chacun (deux modes)
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (03/12) **Town Slimes** : la page dit « three / {{fantag}} six » sans dire lesquels sont d'un addon. Les six sont

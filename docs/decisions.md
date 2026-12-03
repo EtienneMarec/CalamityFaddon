@@ -4462,6 +4462,13 @@ d'une version de Calamity d'après 2.0.1.005 (infobulles de `data/old_tooltips.j
 - **[technique]** Activation du Bastion : celle de Calamity (touche du bonus d'ensemble ou double appui vers le bas
   selon sa configuration ; une Wulfrum Metal Scrap consommée, comme la page).
 
+### Fungal Clump (buff) (03/12, `Content/Buffs/FungalClumpFandom.cs`)
+
+- **[choix]** Dans les deux modes (valeurs propres au wiki) : le sbire garde ses 10 dégâts de base (Calamity les
+  recalcule avec la meilleure classe du joueur ; le malus d'invocation de Revengeance reste celui de Calamity) ; ses orbes
+  soignent de 2 PV (Calamity : 1 ; le compteur de vol de vie du joueur ne baisse toujours que de 1). The Amalgam
+  (250 de base) : il n'invoque plus le sbire dans Calamity 2.2.2, non fait.
+
 ### Ogswarm et Darkscule (03/12, `Content/NPCs/Ogswarm/Ogswarm.cs`)
 
 Paliers, chances et message de la page ; les deux modes. Ennemis : ceux de la page qui existent (Ogsculian, Nightmare et
