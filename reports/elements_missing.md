@@ -49,10 +49,9 @@ _Généré par l'auto-test._ Contenu pas encore créé, ou nom différent.
 - XC-39 "Oizys"
 - Youkai Miko
 
-## Objets (15)
+## Objets (14)
 
 - AAMG "Disperse"
-- Aquatic Shardstone
 - Bloodinator 1
 - Deadflower
 - Divine Hunters Staff

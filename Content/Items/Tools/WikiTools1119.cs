@@ -10,6 +10,7 @@ using Terraria.ID;
 using Terraria.ModLoader;
 
 // Outils et objets inventés par le wiki (19/11) : sprites et valeurs des pages, recettes du wiki.
+// Wiki : Spawn blockers.txt — page de groupe : les 8 objets existent (6 dans Calamity, Anti-Moth et Anti-Starspawn ici).
 
 namespace CalamityFandom.Content.Items.Tools
 {
