@@ -4424,6 +4424,19 @@ Page : Prototype Armor (addon Tales of the Aquatic) : ensemble mage, Dress + Spr
   ralentissement est un débuff invisible « Grazed » (nom inventé) sur tous les ennemis, synchronisé : 4 % par tranche de
   5 s restante, 5 au plus ; les boss compris (« every hostile NPC »).
 
+### XB-∞ Hekate et P.G.D.R. (03/12, `Content/Items/Weapons/Lot1203/ExoWeapons1203.cs`)
+
+Pages : XB-∞ Hekate (épée, addon Community Remix), P.G.D.R. (arme à distance des Exo Mechs).
+
+- **[choix]** Hekate : mêlée « vraie » (catégorie True melee), taille × 1,6 (« larger than most other swords »). Exo Freeze
+  1/2 s (durée absente de la page). Geyser : 120 % des dégâts de base de l'objet (1272), sans critique ni bonus, sur la
+  seule cible touchée (la défense de la cible compte encore).
+- **[choix]** P.G.D.R. : dégâts × 1 à × 30 linéairement avec la charge (3 s) ; largeur du rayon 8 à 48 px selon la
+  charge ; rayon de 150 cases qui traverse les blocs pendant 1/3 s, chaque ennemi touché une fois. Pas de munitions (la
+  page n'en cite pas). Rayon dessiné avec l'image du « Gamma Laser » de la page étirée.
+- **[choix]** Butin : Thanatos quand il meurt en dernier (même condition que la Spine of Thanatos), directement aussi en
+  Expert (comme la Divine Hunter's Staff), pas dans le sac.
+
 ### Ogswarm et Darkscule (03/12, `Content/NPCs/Ogswarm/Ogswarm.cs`)
 
 Paliers, chances et message de la page ; les deux modes. Ennemis : ceux de la page qui existent (Ogsculian, Nightmare et

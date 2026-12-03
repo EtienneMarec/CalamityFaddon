@@ -1379,6 +1379,17 @@ Lot du 03/12 (68) : Prototype Knight Helm, Prototype Headphoned Helm, Amethyst S
       magiques (5 piles, une s'en va toutes les 5 s, recharge 2 s), tous les ennemis ralentis (jusqu'à 80 % de vitesse).
       Water Bolt × 1,15 avec ce casque
 
+## 99. Lot du 03/12 (69) : XB-∞ Hekate et P.G.D.R.
+
+Lot du 03/12 (69) : XB-∞ Hekate, P.G.D.R., Hellkite, Soul of Plight, Exo Prism
+
+- [ ] XB-∞ Hekate : recette (Draedon's Forge) Hellkite + 20 Soul of Plight + 18 Exo Prism. Grande épée automatique,
+      étincelles vertes et bleues ; chaque coup fige l'ennemi (Exo Freeze 1/2 s, pas les boss) et fait jaillir un geyser
+      de flammes multicolores sur lui (1272 dégâts, jamais critique, lui seul)
+- [ ] P.G.D.R. : clic maintenu → le canon charge (particules vertes qui se resserrent) ; relâché tôt → rayon vert fin et
+      faible ; au bout de 3 s il part tout seul, large, 30 × les dégâts et toujours critique ; traverse les blocs.
+      Exo Mechs avec Thanatos tué en dernier : le P.G.D.R. tombe (avec la Spine of Thanatos)
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (03/12) **Town Slimes** : la page dit « three / {{fantag}} six » sans dire lesquels sont d'un addon. Les six sont

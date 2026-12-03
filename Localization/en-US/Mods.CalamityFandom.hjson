@@ -6895,6 +6895,16 @@ Items: {
 			Bouncy!
 			'''
 	}
+
+	PGDR: {
+		DisplayName: P.G.D.R.
+		Tooltip:
+			'''
+			Charges a devastating deathray to disintegrate your foes
+			Firing early fires a smaller deathray that deals significantly less damage
+			Fully charged deathrays are guaranteed to crit
+			'''
+	}
 }
 
 Projectiles: {
@@ -8054,6 +8064,16 @@ Projectiles: {
 	}
 	PrototypeBubble: {
 		DisplayName: Bubble
+	}
+
+	HekateGeyser: {
+		DisplayName: Exo Flame Geyser
+	}
+	PGDRHeld: {
+		DisplayName: P.G.D.R.
+	}
+	PGDRDeathray: {
+		DisplayName: Gamma Disintegration Deathray
 	}
 }
 

@@ -1103,6 +1103,12 @@ namespace CalamityFandom.Common.Debug
                 Expect(WikiRecipes.ResolveItem(piece) > 0, $"Prototype armor : {piece} trouvé par son nom");
             Expect(Main.recipe.Any(r => r.createItem.type == ModContent.ItemType<Content.Items.Armor.Prototype.PrototypeDress>()), "Prototype Dress fabricable");
             Expect(Content.Items.Armor.Prototype.PrototypePiece.KindOf(ContentSamples.ItemsByType[ItemID.AmethystStaff]) == Content.Items.Armor.Prototype.MagicKind.Wand, "Prototype : Amethyst Staff = baguette");
+            // XB-∞ Hekate (03/12) : trouvée par son nom, recette du wiki (Hellkite + Soul of Plight + Exo Prism) ; P.G.D.R. : butin de Thanatos
+            Expect(WikiRecipes.ResolveItem("XB-∞ Hekate") == ModContent.ItemType<Content.Items.Weapons.Lot1203.XBHekate>(), "XB-∞ Hekate trouvée par son nom");
+            Expect(Main.recipe.Any(r => r.createItem.type == ModContent.ItemType<Content.Items.Weapons.Lot1203.XBHekate>()), "XB-∞ Hekate fabricable");
+            Expect(WikiRecipes.ResolveItem("P.G.D.R.") == ModContent.ItemType<Content.Items.Weapons.Lot1203.PGDR>(), "P.G.D.R. trouvé par son nom");
+            Expect(Main.ItemDropsDB.GetRulesForNPCID(ModContent.NPCType<CalamityMod.NPCs.ExoMechs.Thanatos.ThanatosHead>(), false)
+                .Any(r => { var l = new List<DropRateInfo>(); r.ReportDroprates(l, new DropRateInfoChainFeed(1f)); return l.Any(d => d.itemId == ModContent.ItemType<Content.Items.Weapons.Lot1203.PGDR>()); }), "P.G.D.R. dans le butin de Thanatos");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");

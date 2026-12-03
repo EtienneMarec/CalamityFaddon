@@ -282,7 +282,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Ore Spawner Staff
 - [x] Outplanetary Dartshooter — addon: Calamity: Tales of the Aquatic
 - [x] Overloaded Combatant Blaster — addon: Calamity: Tales of the Aquatic
-- [ ] P.G.D.R.
+- [x] P.G.D.R.
 - [x] Pandora's Chest — addon: Calamity: Community Remix
 - [x] Pastranion
 - [x] Pearl Gloves
@@ -467,7 +467,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Wulfrum Leech Dagger
 - [x] Wulfrum Shock Cutter — addon: Calamity: Community Remix
 - [x] Wulfrum Staff — addon: Calamity: Community Remix
-- [ ] XB-∞ Hekate — addon: Calamity: Community Remix
+- [x] XB-∞ Hekate — addon: Calamity: Community Remix
 - [ ] Xemilumeniscent Staff — addon: Tranquility Mod
 - [x] Xenon Cutlass — addon: Calamity: Community Remix
 - [x] Yanmei's Knife
