@@ -909,6 +909,13 @@ namespace CalamityFandom.Common.Debug
             // Coverings (01/12, lot 11)
             foreach (string w in new[] { "Determination Breaker", "Brain of the Legendary", "Jewel Core", "Void Artifact", "Butcher's Glove" })
                 Expect(WikiRecipes.ResolveItem(w) > 0, $"{w} trouvable par son nom");
+            // Meubles du 03/12 : Condenser (recette ajoutée), Plague Torch (recette du wiki), effigies
+            foreach (string w in new[] { "Condenser", "Plague Torch", "Astral Effigy", "Hallow Effigy" })
+                Expect(WikiRecipes.ResolveItem(w) > 0, $"{w} trouvable par son nom");
+            int condenser = ModContent.ItemType<Content.Tiles.Furniture.Condenser>(), plagueTorch = ModContent.ItemType<Content.Tiles.Furniture.PlagueTorch>();
+            Expect(Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == condenser), "recette du Condenser");
+            Expect(Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == plagueTorch && r.createItem.stack == 3), "recette de la Plague Torch (3)");
+            Expect(Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.requiredTile.Contains(ModContent.TileType<Content.Tiles.Furniture.CondenserTile>())), "recettes faites au Condenser");
             // Armes du 03/12 : Li'l Mine (The Plaguebringer Goliath), Bundle o' Bones, Pine's Penetrator (The General)
             foreach (string w in new[] { "Li'l Mine", "Bundle o' Bones", "Pine's Penetrator" })
                 Expect(WikiRecipes.ResolveItem(w) > 0, $"{w} trouvable par son nom");

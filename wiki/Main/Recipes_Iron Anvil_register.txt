@@ -4,6 +4,13 @@
 
 -->{{recipes/register
 | station = Iron Anvil
+| result = Condenser | amount = 1
+| Any Iron Bar | 8
+| Glass | 5
+| Bottle | 1
+}}<!--
+-->{{recipes/register
+| station = Iron Anvil
 | result = Rod of Misery | amount = 1
 | Amethyst Hook | 1
 | Mediocre Matter | 1

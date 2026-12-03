@@ -964,6 +964,14 @@ Lot du 03/12 (26) : Li'l Mine, Bundle o' Bones, Pine's Penetrator
       chaque rebond ; dans les Shadow Chests (nouveau monde)
 - [ ] Pine's Penetrator : chez The General, tire des ornements comme la Christmas Tree Sword
 
+## 57. Lot du 03/12 (27) : meubles
+
+Lot du 03/12 (27) : Condenser, Plague Torch, Astral Effigy, Hallow Effigy, Plague Cell Canister, Torch
+
+- [ ] Condenser (8 barres de fer, 5 verre, 1 bouteille à l'enclume) : se pose, sert de station (Condensed Acid...)
+- [ ] Plague Torch : lumière vert citron, étincelles vertes, tenue ou posée (au mur aussi)
+- [ ] Hallow Effigy posée : gros bonus mais Chaos State ; Astral Effigy : gravité normale dans l'espace
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (03/12) **Objets cités sans page** : deux fonctionnements (A/B) par objet dans `docs/OBJETS_CITES.md` (matériaux,

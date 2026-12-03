@@ -6452,6 +6452,31 @@ Items: {
 		DisplayName: Pine's Penetrator
 		Tooltip: ""
 	}
+
+	Condenser: {
+		DisplayName: Condenser
+		Tooltip: Used for Condensation
+	}
+
+	AstralEffigy: {
+		DisplayName: Astral Effigy
+		Tooltip: When placed down nearby players gain immunity to space's low gravity
+	}
+
+	HallowEffigy: {
+		DisplayName: Hallow Effigy
+		Tooltip:
+			'''
+			When placed down nearby players have their damage, crit, and movement speed increased by 25%,
+			their defense by 20, their DR by 8%, and their health by 20%
+			Nearby players also suffer a permanent chaos state
+			'''
+	}
+
+	PlagueTorch: {
+		DisplayName: Plague Torch
+		Tooltip: ""
+	}
 }
 
 Projectiles: {
@@ -8191,6 +8216,16 @@ Buffs: {
 	Punishment: {
 		DisplayName: Punishment
 		Description: Dissolving from holy light
+	}
+
+	AstralEffigyBuff: {
+		DisplayName: Astral Effigy
+		Description: The astral infection empowers you
+	}
+
+	HallowEffigyBuff: {
+		DisplayName: Hallow Effigy
+		Description: The hallow empowers you
 	}
 }
 

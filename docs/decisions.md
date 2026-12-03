@@ -3721,6 +3721,18 @@ General). Valeurs des infobox ; les deux modes.
 - **Monstro** (boss) : laissé de côté — personnage de The Binding of Isaac, pas recréé.
 - **The Sludge** : plus tard (biome The Swamp, objet d'invocation et butin sans page).
 
+### Meubles du 03/12 (`Content/Tiles/Furniture/FurnitureLot1203.cs`)
+
+- **Condenser** : station 2 × 4 (image posée du wiki). [choix] La page n'a pas de recette : 8 Any Iron Bar, 5 Glass,
+  1 Bottle à l'Iron Anvil, ajoutée à `wiki/Main/Recipes_Iron Anvil_register.txt`. Débloque les recettes de
+  `Recipes/Condenser` (Condensed Acid...).
+- **Plague Torch** : recette du wiki (3 Torch + 1 Plague Cell Canister → 3) ; lumière vert citron, étincelles vertes.
+  [technique] Tuile = torche du jeu teintée (pas d'image posée sur le wiki).
+- **Astral Effigy / Hallow Effigy** : effets de la page ; [choix] « joueurs proches » = l'effigie est à l'écran.
+  Source (sanctuaires de l'Astral Infection et du Hallow) pas encore générée : TODO.
+- Laissés de côté : Strange Meteorite (événement de l'Astral Infection, Astro Slime), Forgotten Chest (centre du Sunken
+  Sea, Sea-Imbued Key), Emergency Door (Collector), Anomaly 109 (Monstro, référence à The Binding of Isaac).
+
 ### Blocs fabriqués (20/11, `tools/gen_items.py`)
 
 - **[technique]** Les blocs qu'une recette du wiki fabrique et dont le wiki montre le bloc posé sont générés comme les

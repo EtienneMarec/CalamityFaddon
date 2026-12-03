@@ -1257,20 +1257,20 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [ ] Anomaly 109
 - [ ] Apocalyptic Slime Statue — addon: Deimos, the Starborn Princess
 - [x] Aquatic Hypercomputer — stub; addon: Calamity: Tales of the Aquatic
-- [ ] Astral Effigy
+- [x] Astral Effigy
 - [x] Bronze Smelter
 - [ ] Cave Entrance
-- [ ] Condenser
+- [x] Condenser
 - [x] Death Candle — pas de sprite
 - [x] Deimos Plushie — addon: Deimos, the Starborn Princess
 - [ ] Effigies — pas de sprite
 - [ ] Emergency Door
 - [x] Entropic Refiner — addon: Deimos, the Starborn Princess
 - [ ] Forgotten Chest
-- [ ] Hallow Effigy
+- [x] Hallow Effigy
 - [ ] Luminous Altar — addon: Deimos, the Starborn Princess
 - [x] Particle Accelerator
-- [ ] Plague Torch
+- [x] Plague Torch
 - [ ] Portative Forging Station — pas de sprite; addon: Tranquility Mod
 - [ ] Pots — pas de sprite
 - [x] Scroll Press — addon: Deimos, the Starborn Princess

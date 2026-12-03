@@ -54394,6 +54394,34 @@
    "page": "Recipes_Imbuing Station_register.txt"
   },
   {
+   "result": "Condenser",
+   "amount": 1,
+   "stations": [
+    "Iron Anvil"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Any Iron Bar"
+     ],
+     "stack": 8
+    },
+    {
+     "items": [
+      "Glass"
+     ],
+     "stack": 5
+    },
+    {
+     "items": [
+      "Bottle"
+     ],
+     "stack": 1
+    }
+   ],
+   "page": "Recipes_Iron Anvil_register.txt"
+  },
+  {
    "result": "Rod of Misery",
    "amount": 1,
    "stations": [
