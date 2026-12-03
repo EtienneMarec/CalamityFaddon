@@ -3,6 +3,14 @@
  ============ Mythril Anvil ============
 -->{{recipes/register
 | station = Mythril Anvil
+| result = Rusty Flamethrower | amount = 1
+| Dubious Plating | 25
+| Mysterious Circuitry | 30
+| Mythril Bar | 10
+| Soul of Sight | 20
+}}<!--
+-->{{recipes/register
+| station = Mythril Anvil
 | result = Cyber Head | amount = 1
 | Mysterious Circuitry | 8
 | Dubious Plating | 10

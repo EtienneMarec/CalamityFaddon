@@ -3985,6 +3985,25 @@ them ». Stats, sons, immunités et butin des infobox ; les deux modes.
   « Phantom Spirit né d'un Dungeon Spirit », ce que Calamity ne fait jamais : pas exigé.
 - **[technique]** Bannière « yes » sur les pages : pas de bannières pour nos ennemis (comme les autres lots).
 
+### Divine Hunters Staff et Rusty Flamethrower (03/12)
+
+- **Divine Hunters Staff** (`Content/Items/Weapons/Summon/DivineHuntersStaff.cs`) : valeurs de l'infobox ; les deux modes.
+  **[choix]** Une invocation donne la paire Artemilite + Apollite (3 places chacun, 6 en tout) et remplace la paire
+  précédente ; ils suivent le joueur, puis tournent face à face autour de la cible (220 px du bord) ; Artemilite : laser
+  orange toutes les 20 images ; Apollite : boule de plasma toutes les 45 images, explosion de 100 px à la moitié des dégâts.
+  Sprites du wiki (image des deux minions coupée en deux), dessinés à la moitié (88×100 → 44×50, « miniature clones »).
+  Butin : 100 % sur Apollo quand Artemis et Apollo meurent en dernier (`AresBody.CanDropLoot`), dans tous les modes, hors
+  du sac (Calamity ne sait pas, à l'ouverture du sac, quelle machine est morte en dernier).
+- **Rusty Flamethrower** (`Content/Items/Weapons/Ranged/RustyFlamethrower.cs`) : 60 dégâts, use 10, vitesse 7, On Fire!
+  1 s, charge de Calamity (0,025 par tir, 90 au plus), 4 or 80 ; recette de la page ajoutée au registre du Mythril Anvil
+  (la page la donnait avec `{{Crafting recipe}}`, que `gen_recipes.py` ne lit pas) ; les deux modes. **[choix]** Rareté
+  « a » → Pink ; pas de munition ; chaleur +1 par image de tir, surchauffe après 5 s de tir continu (inutilisable 15 s,
+  150 dégâts au joueur, sans esquive ni défense), refroidit de 2 par image ; jauge sous le joueur ; infobulle écrite
+  (la page n'en a pas) : « Sprays a barrage of fire / Overheats if used for too long ».
+- Écarté pour l'instant : **Supreme Barrier** (pas de recette, effets copiés de l'Asgardian Aegis, et « A mudilaginous
+  curse prevents you from using this item » : à trancher, voir `docs/TESTS.md`) ; **Explosive Shotgun Shell** (munition
+  de la Hydra du wiki, très différente de celle de Calamity : rework de la Hydra à décider d'abord).
+
 ### Blocs fabriqués (20/11, `tools/gen_items.py`)
 
 - **[technique]** Les blocs qu'une recette du wiki fabrique et dont le wiki montre le bloc posé sont générés comme les

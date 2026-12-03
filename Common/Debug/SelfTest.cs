@@ -975,6 +975,13 @@ namespace CalamityFandom.Common.Debug
             Expect(WikiNames.FindNPCs("Mega Flocko").Contains(ModContent.NPCType<Content.NPCs.Lot1203.MegaFlocko>())
                 && WikiNames.FindNPCs("Green Phantom").Contains(ModContent.NPCType<Content.NPCs.Lot1203.GreenPhantom>()), "Mega Flocko et Green Phantom trouvés par leur nom");
             Expect(ModContent.TryFind<ModNPC>("CalamityMod", "PhantomSpirit", out var phantom) && phantom.Name.StartsWith("PhantomSpirit"), "Phantom Spirit de Calamity (Green Phantom)");
+            // Divine Hunters Staff et Rusty Flamethrower (03/12)
+            int rustyFlamethrower = WikiRecipes.ResolveItem("Rusty Flamethrower");
+            Expect(rustyFlamethrower == ModContent.ItemType<Content.Items.Weapons.Ranged.RustyFlamethrower>()
+                && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == rustyFlamethrower), "recette du Rusty Flamethrower");
+            Expect(WikiRecipes.ResolveItem("Divine Hunters Staff") == ModContent.ItemType<Content.Items.Weapons.Summon.DivineHuntersStaff>()
+                && ContentSamples.ProjectilesByType[ModContent.ProjectileType<Content.Projectiles.Summon.Artemilite>()].minionSlots
+                 + ContentSamples.ProjectilesByType[ModContent.ProjectileType<Content.Projectiles.Summon.Apollite>()].minionSlots == 6f, "Divine Hunters Staff : 6 places");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");

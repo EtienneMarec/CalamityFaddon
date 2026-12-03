@@ -6603,6 +6603,24 @@ Items: {
 		DisplayName: Sea-Imbued Key
 		Tooltip: Opens the Forgotten Chest within the sunken sanctuary
 	}
+
+	DivineHuntersStaff: {
+		DisplayName: Divine Hunters Staff
+		Tooltip:
+			'''
+			Summons the divine hunters to protect you
+			Requires six minion slots
+			There can only be one pair
+			'''
+	}
+	RustyFlamethrower: {
+		DisplayName: Rusty Flamethrower
+		Tooltip:
+			'''
+			Sprays a barrage of fire
+			Overheats if used for too long
+			'''
+	}
 }
 
 Projectiles: {
@@ -7553,6 +7571,25 @@ Projectiles: {
 	StrangeMeteoriteFall: {
 		DisplayName: Strange Meteorite
 	}
+
+	Artemilite: {
+		DisplayName: Artemilite
+	}
+	Apollite: {
+		DisplayName: Apollite
+	}
+	ArtemiliteLaser: {
+		DisplayName: Orange Pulse Laser
+	}
+	ApolliteBlast: {
+		DisplayName: Volatile Plasma Blast
+	}
+	ApolliteExplosion: {
+		DisplayName: Plasma Explosion
+	}
+	RustyFlame: {
+		DisplayName: Rusty Flame
+	}
 }
 
 Stamina.Gauge: Stamina: {0}/{1}
@@ -8331,6 +8368,11 @@ Buffs: {
 	CyberGrindBuff: {
 		DisplayName: Grinding
 		Description: Grinding on the rails
+	}
+
+	DivineHuntersBuff: {
+		DisplayName: Divine Hunters
+		Description: The divine hunters will protect you
 	}
 }
 
@@ -9817,6 +9859,10 @@ Tiles: {
 	}
 
 	StrangeMeteoriteTile.MapEntry: Strange Meteorite
+}
+
+RustyFlamethrower: {
+	Death: "{0}'s flamethrower blew up in their face."
 }
 
 Keybinds: {

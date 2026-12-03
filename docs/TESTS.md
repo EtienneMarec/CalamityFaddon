@@ -1067,7 +1067,22 @@ Pas d'objet. Apparitions rares : un outil de spawn (Cheat Sheet, Hero's Mod) aid
       faire naître un Gilded Spirit ; tuer ce Gilded Spirit-là fait apparaître le Green Phantom, fantôme vert qui erre et lance des âmes
       perdues ; 1200 PV, 23 de défense ; butin : os, crânes, Carton of Milk (500-700)
 
+## 73. Lot du 03/12 (43) : Divine Hunters Staff, Rusty Flamethrower
+
+Lot du 03/12 (43) : Divine Hunters Staff, Rusty Flamethrower, Piggy, Baby Flak Crab
+
+- [ ] **Divine Hunters Staff** : invoque mini-Artemis (orange) et mini-Apollo (vert), 6 places ; réutiliser remplace la
+      paire ; Artemis tire des lasers orange rapides, Apollo des boules de plasma qui explosent ; lâché par Apollo si les
+      jumeaux meurent en dernier contre les Exo Mechs
+- [ ] **Rusty Flamethrower** : flammes (On Fire! 1 s), use la charge de Calamity ; jauge de chaleur sous le joueur ;
+      ~5 s de tir continu → surchauffe : 150 dégâts, inutilisable 15 s (fumée) ; recette : Mythril Anvil
+- [ ] **Piggy** et **Baby Flak Crab** : ce sont les créatures de Calamity (plus de doublon « matériau » du mod)
+
 ## Décisions en attente (pas des tests)
+
+- [ ] (03/12) **Supreme Barrier** : la page reprend les effets de l'Asgardian Aegis (30 de défense dans l'infobox, 12
+      dans le texte), sans recette, et finit par « A mudilaginous curse prevents you from using this item.... ». Le
+      faire inutilisable (objet troll : on ne peut pas l'équiper), ou équipable avec ces effets (et quelle recette) ?
 
 - [ ] (03/12) **Town Slimes** : la page dit « three / {{fantag}} six » sans dire lesquels sont d'un addon. Les six sont
       faits dans les deux modes ; à garder, ou trois seulement en Full Fandom (lesquels ?) ? Toxic Slime : la « Suspicious

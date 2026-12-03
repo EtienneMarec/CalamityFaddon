@@ -43116,6 +43116,40 @@
    "page": "Recipes_Glass Kiln_register.txt"
   },
   {
+   "result": "Rusty Flamethrower",
+   "amount": 1,
+   "stations": [
+    "Mythril Anvil"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Dubious Plating"
+     ],
+     "stack": 25
+    },
+    {
+     "items": [
+      "Mysterious Circuitry"
+     ],
+     "stack": 30
+    },
+    {
+     "items": [
+      "Mythril Bar"
+     ],
+     "stack": 10
+    },
+    {
+     "items": [
+      "Soul of Sight"
+     ],
+     "stack": 20
+    }
+   ],
+   "page": "Recipes_Hardmode Anvil_register.txt"
+  },
+  {
    "result": "Cyber Head",
    "amount": 1,
    "stations": [

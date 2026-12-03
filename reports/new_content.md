@@ -1286,7 +1286,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Chip
 - [x] Complimentary Mint
 - [ ] Compressed Void Chunk — addon: Tranquility Mod
-- [ ] Divine Hunters Staff
+- [x] Divine Hunters Staff
 - [ ] Dogscule
 - [ ] Dracula's Charm
 - [ ] Dragon
@@ -1638,7 +1638,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 
 ## weapon (1)
 
-- [ ] Rusty Flamethrower
+- [x] Rusty Flamethrower
 
 ## Scroll (1)
 

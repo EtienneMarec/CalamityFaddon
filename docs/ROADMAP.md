@@ -87,6 +87,13 @@ Aquatic, Fargo's DLC... dont certains existent vraiment. État de chaque addon, 
 et règle générale (le Fandom se trompe sur les addons) : `docs/decisions.md`, section 11. Reste à trancher : comment
 intégrer leurs pages (ici, ou en sous-mods), et les addons pas encore classés.
 
+## Idées de l'utilisateur à placer
+
+À reprendre dès qu'une page du wiki (objet sans effet clair, objet « troll », objet cité sans page) peut les accueillir :
+
+- (03/12) **Objet troll de fin de jeu** (un covering plutôt) : permet d'attraper le soleil ou la lune avec le pointeur et
+  de les déplacer dans le ciel, comme dans le menu principal de Terraria.
+
 ## Décisions en attente (pour l'utilisateur)
 
 Voir aussi `docs/TESTS.md` → « Décisions en attente » et les marqueurs **[choix]** de `docs/decisions.md`.
