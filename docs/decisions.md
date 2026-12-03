@@ -2820,7 +2820,8 @@ page). Cookie Bunny : pertes divisées par deux (sauf Stylist / Zoologist, qui v
   - vie : 2 000 / 20 000 / 200 000 (après le Moon Lord) / 2 000 000 (**[choix]** Épilogue = Supreme Calamitas et Exo
     Mechs vaincus), doublée en Expert ; Plague Keeper avant le Wall of Flesh.
 - **Calamity++** (`Balance/stamina.json`, demandé le 30/11, 2e retour : « embêtant pour le joueur ») :
-  - **[validé]** pertes divisées par 1,5 (cumulé avec le Cookie Bunny : ÷3) ;
+  - **[validé]** pertes divisées par 1,5 (cumulé avec le Cookie Bunny : ÷3) ; **[validé 03/12]** pas sur les pertes déjà
+    réduites ci-dessous (vol, Stylist et Zoologist, poussières) ;
   - **[validé]** pertes « absurdes » réduites ; **[choix]** valeurs : vol de plus d'1 s = -20 une fois par vie (au lieu de
     -90) ; Stylist et Zoologist = -3 par seconde de discussion (au lieu de tout vider) ; plafond de poussières = -1 toutes
     les 5 s (au lieu de 0,5 s) ;

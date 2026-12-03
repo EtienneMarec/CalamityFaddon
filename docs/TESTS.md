@@ -17,6 +17,8 @@ gauche : l'appliquer à soi et à l'ennemi le plus proche).
 
 ## 1. Corrections à revérifier
 
+- [ ] (03/12) **Stamina en Calamity++** : le ÷1,5 ne s'applique plus aux pertes déjà réduites : voler retire 20, le
+      Stylist et la Zoologist 3/s, les poussières 1 toutes les 5 s ; les autres pertes restent ÷1,5
 - [ ] Plus tard : **Draedon's Remote de jour** → la page appelle la Mechanical Horde, événement pas encore créé (de jour,
       il ne fait rien pour l'instant)
 
@@ -916,9 +918,6 @@ Lot du 03/12 (21) : Death Candle, Demon Potion, Water Candle
 
 - [ ] (03/12) **Objets cités sans page** : deux fonctionnements (A/B) par objet dans `docs/OBJETS_CITES.md` (matériaux,
       armes, ensembles, groupes, parchemins WIP, anciens objets de Calamity, ennemis). Réponds A, B ou autre par ligne.
-- [ ] (03/12) **Stamina en Calamity++** : le ÷1,5 s'applique *après* les pertes réduites (vol : 20 ÷ 1,5 = 13,3 ;
-      Stylist : 3/s ÷ 1,5 = 2/s). Garder, ou ne pas diviser ces pertes déjà réduites (vol 20, Stylist 3/s) ?
-
 - [ ] (01/12) **Draedon's Forge** : avec le Particle Accelerator, la recette du wiki s'applique (65 536 Delicious Meat,
       Particle Accelerator...). Proposé : garder aussi l'ancienne recette en Calamity++ ?
 

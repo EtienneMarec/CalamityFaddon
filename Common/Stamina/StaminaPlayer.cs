@@ -57,15 +57,18 @@ namespace CalamityFandom.Common.Stamina
         /// Cookie Bunny : toutes les pertes divisées par deux (sauf le Stylist et la Zoologist) ; Calamity++ : divisées en plus
         /// par <see cref="StaminaBalance.LossDivisor"/>.
         /// </summary>
-        private float LossFactor => (Boosters.Used.Contains(nameof(CookieBunny)) ? 0.5f : 1f) / Math.Max(1f, StaminaBalance.Current.LossDivisor);
+        private float LossFactor(bool alreadyReduced) => (Boosters.Used.Contains(nameof(CookieBunny)) ? 0.5f : 1f)
+            / (alreadyReduced ? 1f : Math.Max(1f, StaminaBalance.Current.LossDivisor));
 
         public static StaminaPlayer Get(Player player) => player.GetModPlayer<StaminaPlayer>();
 
-        public void Lose(float amount)
+        /// <param name="alreadyReduced">Perte déjà allégée par Balance/stamina.json (vol, Stylist, poussières) : pas de
+        /// division par LossDivisor en plus (décision du 03/12).</param>
+        public void Lose(float amount, bool alreadyReduced = false)
         {
             if (!Active || Player.HasBuff<PanicAttack>() || amount <= 0f)
                 return;
-            Stamina = Math.Max(0f, Stamina - amount * LossFactor);
+            Stamina = Math.Max(0f, Stamina - amount * LossFactor(alreadyReduced));
         }
 
         public override void OnEnterWorld() => Refill();
@@ -137,7 +140,7 @@ namespace CalamityFandom.Common.Stamina
                     // « Hitting the dust cap of 1000 » : 1 point par demi-seconde tant qu'il y a 1000 poussières ou plus
                     // (Calamity++ : toutes les 5 s)
                     if (Main.dust.Count(d => d.active) >= 1000)
-                        Lose(1f);
+                        Lose(1f, alreadyReduced: true);
                 }
             }
 
@@ -199,7 +202,7 @@ namespace CalamityFandom.Common.Stamina
                 // Calamity++ : baisse de quelques points par seconde au lieu de tout vider
                 float drain = StaminaBalance.Current.StylistDrainPerSecond;
                 if (drain > 0f)
-                    Lose(drain / 60f);
+                    Lose(drain / 60f, alreadyReduced: true);
                 else
                     Stamina = 0f;
                 return;
@@ -221,7 +224,7 @@ namespace CalamityFandom.Common.Stamina
             if (flyFrames > 60 && !flightPenalty)
             {
                 flightPenalty = true;
-                Lose(StaminaBalance.Current.FlightLoss);
+                Lose(StaminaBalance.Current.FlightLoss, alreadyReduced: true);
             }
         }
 
