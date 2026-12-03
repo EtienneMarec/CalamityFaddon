@@ -992,6 +992,11 @@ namespace CalamityFandom.Common.Debug
                 && WikiNames.FindNPCs("Godslayerling").Contains(ModContent.NPCType<Content.NPCs.Lot1203.Godslayerling>()), "Catfish et Godslayerling trouvés par leur page");
             Expect(WikiRecipes.ResolveItem("Blank Stare") == ModContent.ItemType<Content.Items.Armor.Vanity.BlankStare>()
                 && WikiRecipes.ResolveItem("Greedy Chest") == ModContent.ItemType<Content.Items.Placeables.GreedyChest>(), "Blank Stare (Tall Man) et Greedy Chest (Snowman) trouvés par leur nom");
+            // Dragon, Giant Skeleton (03/12) : trouvés par leur page (WikiLoot, /wikispawn)
+            Expect(WikiNames.FindNPCs("Dragon").Contains(ModContent.NPCType<Content.NPCs.Lot1203.Dragon>())
+                && WikiNames.FindNPCs("Giant Skeleton").Contains(ModContent.NPCType<Content.NPCs.Lot1203.GiantSkeleton>()), "Dragon et Giant Skeleton trouvés par leur page");
+            Expect(Content.NPCs.Lot1203.GiantSkeletonEvent.Odds(0) == 750_000 && Content.NPCs.Lot1203.GiantSkeletonEvent.Odds(5 * 3600) == 700_000
+                && Content.NPCs.Lot1203.GiantSkeletonEvent.Odds(1_000_000) == 50_000, "chances de l'événement des Giant Skeletons");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");

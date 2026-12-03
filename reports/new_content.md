@@ -1287,12 +1287,12 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Complimentary Mint
 - [ ] Compressed Void Chunk — addon: Tranquility Mod
 - [x] Divine Hunters Staff
-- [ ] Dogscule
+- [x] Dogscule
 - [ ] Dracula's Charm
-- [ ] Dragon
+- [x] Dragon
 - [ ] Dung Defender
 - [x] Exo Avalon
-- [ ] Giant Skeleton
+- [x] Giant Skeleton
 - [x] Green Phantom
 - [x] Mega Flocko
 - [ ] Mud Cannon — pas de sprite

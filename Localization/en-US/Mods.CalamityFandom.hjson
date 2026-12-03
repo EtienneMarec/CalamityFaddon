@@ -6650,6 +6650,11 @@ Items: {
 		DisplayName: Greedy Chest
 		Tooltip: ""
 	}
+
+	Dogscule: {
+		DisplayName: Dogscule
+		Tooltip: ""
+	}
 }
 
 Projectiles: {
@@ -9160,6 +9165,15 @@ NPCs: {
 		DisplayName: Godslayerling
 		Bestiary: A tiny wisp of cosmic flame drifting through the sky. Whatever you do, do not kill it.
 	}
+
+	Dragon: {
+		DisplayName: Dragon
+		Bestiary: A pale, wyvern-like beast that strolls across the land as if the ground were not there. Prized for the Auric Souls it carries.
+	}
+	GiantSkeleton: {
+		DisplayName: Giant Skeleton
+		Bestiary: Towering remains that only rise in great numbers, all at once, when a terrible chill runs through the caverns.
+	}
 }
 
 Proficiency: {
@@ -9919,6 +9933,10 @@ SupremeBarrier: {
 
 GreedyChest: {
 	Bite: The Greedy Mimic took {0}!
+}
+
+GiantSkeletonEvent: {
+	Start: A terrible chill runs up your spine!
 }
 
 Keybinds: {

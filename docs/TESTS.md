@@ -8,8 +8,9 @@ sous la ligne ; à chaque retour, les lignes cochées partent dans `docs/TESTS_V
 t'attendent sont en bas de ce fichier.
 
 **Astuces** : `/wikigive` + une ligne de test collée telle quelle (ex. `/wikigive Lot du 29/10 : Leeching Dagger, Bloody
-Rupture, ...`) donne tous les objets nommés (empilables par 99, les noms introuvables sont listés) ; Cheat Sheet / Hero's
-Mod pour les PNJ. Outils de debug (Cheat Sheet, sans recette) : **Fandom Dummy Spawner** (mannequin géant immobile qui
+Rupture, ...`) donne tous les objets nommés (empilables par 99, les noms introuvables sont listés) ; `/wikispawn` fait
+de même pour les PNJ (titres du wiki, en solo, ex. `/wikispawn Mega Flocko, Green Phantom`) ; `/wikievent giant skeletons`
+lance l'événement des Giant Skeletons. Outils de debug (Cheat Sheet, sans recette) : **Fandom Dummy Spawner** (mannequin géant immobile qui
 affiche les debuffs), **Test Swords** (une par élément), **Fandom Test Vial** (clic droit : choisir un debuff, clic
 gauche : l'appliquer à soi et à l'ennemi le plus proche).
 
@@ -1059,7 +1060,7 @@ Lot du 03/12 (41) : Shuriken, Abyssal Crate, Stiriatic Bar
 
 ## 72. Lot du 03/12 (42) : Mega Flocko et Green Phantom
 
-Pas d'objet. Apparitions rares : un outil de spawn (Cheat Sheet, Hero's Mod) aide.
+`/wikispawn Mega Flocko, Green Phantom, Gilded Spirit` (pour la naissance du Green Phantom : la vraie condition).
 
 - [ ] **Mega Flocko** (Frost Moon, neige) : énorme flocon qui erre lentement et lance 3 éclats de glace quand il voit le
       joueur ; 800 PV (1600 en Expert), 1 de défense ; immunisé à Frozen, Frostburn, Kami Flu ; butin : Snowball
@@ -1085,6 +1086,8 @@ Lot du 03/12 (43) : Divine Hunters Staff, Rusty Flamethrower, Piggy, Baby Flak C
 
 Lot du 03/12 (44) : Blank Stare, Greedy Chest, Wire Cutter
 
+`/wikispawn Catfish (enemy), Godslayerling` (le Catfish dans l'eau pour bien le voir nager)
+
 - [ ] **Blank Stare** en vanité : tête chauve sans yeux ni cheveux, à la couleur de peau du personnage (marche, saut)
 - [ ] **Greedy Chest** : clic droit sur un coffre (il se referme, l'objet est consommé) ; le rouvrir avec des pièces :
       un mimic doré surgit, « The Greedy Mimic took … », 25 % des pièces sont dans le coffre et il se referme ; Wire
@@ -1092,6 +1095,17 @@ Lot du 03/12 (44) : Blank Stare, Greedy Chest, Wire Cutter
 - [ ] **Catfish** (eau de la Sulphurous Sea) : nage tranquille, fonce quand on approche ou qu'on le frappe, Irradiated
 - [ ] **Godslayerling** (ciel, après la Moon Lord, rare) : vole au hasard ; tuée, un orbe violet grossit 3 s puis crache
       une pluie de boules de feu dans toutes les directions
+
+## 75. Lot du 03/12 (45) : Dragon, Giant Skeleton, Dogscule
+
+Lot du 03/12 (45) : Dogscule
+
+`/wikispawn Dragon, Giant Skeleton` puis, en Hardmode sous la surface, `/wikievent giant skeletons`
+
+- [ ] **Dragon** (surface, avant le Hardmode) : avance vers le joueur à travers les blocs ; lâche des Auric Souls
+- [ ] **Giant Skeleton** : vole lentement vers le joueur à travers les blocs ; os et cuir. **Événement** : message violet
+      « A terrible chill runs up your spine! », puis elles déferlent sous la surface pendant 2 à 5 min
+- [ ] **Dogscule** : s'utilise, ne fait rien
 
 ## Décisions en attente (pas des tests)
 

@@ -4027,6 +4027,21 @@ Valeurs des infobox ; butin par WikiLoot (Diving Helmet du Catfish, Blank Stare 
   doré, sans dégâts), 25 % des pièces de l'inventaire passent dans le coffre (le surplus tombe au pied d'un coffre plein),
   le coffre se referme. Le clic qui pose le piège ne déclenche pas de morsure.
 
+### Dragon, Giant Skeleton, Dogscule (03/12)
+
+Valeurs des infobox ; butin par WikiLoot (Auric Soul, os, cuir) ; les deux modes.
+
+- **Dragon** (`Content/NPCs/Lot1203/DragonAndGiantSkeleton.cs`) : « walking through blocks » : **[choix]** sans gravité ni
+  collision, 2 px/image vers le joueur ; surface avant le Hardmode, poids 0,05.
+- **Giant Skeleton** : **[choix]** 1,5 px/image à travers les blocs. **Événement** : chaque image, pour chaque joueur sous
+  la surface en Hardmode, 1 chance sur 750 000 ; « the chance increasing by 50,000 every 5 minutes » lu comme 50 000 de
+  moins au dénominateur toutes les 5 min passées sous la surface (compteur remis à zéro en remontant), 1 sur 50 000 au
+  mieux. Durée 2 à 5 min ; pendant l'événement, apparitions x4 et deux fois plus d'ennemis sous la surface, Giant
+  Skeleton à poids 1 (seulement pendant l'événement).
+- **Dogscule** (`Content/Items/Dogscule.cs`) : s'utilise sans effet ; **[choix]** blanc ; pas de source (la page n'en
+  donne pas).
+- **[technique]** Commandes de test (solo) : `/wikispawn` (PNJ par titre du wiki), `/wikievent giant skeletons`.
+
 ### Blocs fabriqués (20/11, `tools/gen_items.py`)
 
 - **[technique]** Les blocs qu'une recette du wiki fabrique et dont le wiki montre le bloc posé sont générés comme les
