@@ -1,0 +1,313 @@
+using System;
+using System.IO;
+using CalamityFandom.Content.NPCs.Umbrus;
+using CalamityMod;
+using CalamityMod.BiomeManagers;
+using CalamityMod.Waters;
+using Microsoft.Xna.Framework;
+using Terraria;
+using Terraria.Chat;
+using Terraria.ID;
+using Terraria.Localization;
+using Terraria.ModLoader;
+using Terraria.ModLoader.IO;
+using Terraria.Utilities;
+
+namespace CalamityFandom.Content.Biomes
+{
+    /// <summary>
+    /// Wiki : Sky Abyss.txt — biome d'Epilogue dans le ciel au-dessus de l'Abyss, visible après Purgatory Arbiter, Umbrus :
+    /// tous les blocs de cette partie du ciel sont détruits, elle se remplit d'eau, bordée de Skylac Sand. Couche basse :
+    /// structures comme la Sunken Sea, en Skylac Stone et Skylac Sand, eau bleu ciel ; couche haute : petits îlots
+    /// d'Esseric Ore, eau bleu nuit. Pas d'ailes dans le biome. Souffle et lumière : comme la couche 2 de l'Abyss (bas) et la
+    /// couche 4 (haut).
+    /// Choix : `docs/decisions.md`, « Sky Abyss » (03/12).
+    /// </summary>
+    public abstract class SkyAbyssBiome : ModBiome
+    {
+        public override SceneEffectPriority Priority => SceneEffectPriority.BiomeHigh;
+
+        public override string BestiaryIcon => "CalamityFandom/Content/Biomes/SkyAbyssBiome_Icon";
+
+        protected abstract bool Upper { get; }
+
+        public override bool IsBiomeActive(Player player) => SkyAbyssSystem.Layer(player.Center.ToTileCoordinates()) == (Upper ? 2 : 1);
+    }
+
+    public class SkyAbyssLowerBiome : SkyAbyssBiome
+    {
+        protected override bool Upper => false;
+
+        public override ModWaterStyle WaterStyle => SunkenSeaShoresWater.Instance;
+
+        public override int Music => ModContent.GetInstance<AbyssLayer2Biome>().Music;
+    }
+
+    public class SkyAbyssUpperBiome : SkyAbyssBiome
+    {
+        protected override bool Upper => true;
+
+        public override ModWaterStyle WaterStyle => VoidWater.Instance;
+
+        public override int Music => ModContent.GetInstance<AbyssLayer4Biome>().Music;
+    }
+
+    public class SkyAbyssSystem : ModSystem
+    {
+        public static bool Generated;
+        /// <summary>Le rectangle du biome (bordure comprise), en cases.</summary>
+        public static Rectangle Area;
+
+        public static int Middle => Area.Y + Area.Height / 2;
+
+        /// <summary>0 hors du biome, 1 couche basse, 2 couche haute.</summary>
+        public static int Layer(Point tile)
+        {
+            if (!Generated || !Area.Contains(tile))
+                return 0;
+            return tile.Y < Middle ? 2 : 1;
+        }
+
+        public static int TileOf(string name) => ModContent.TryFind<ModTile>("CalamityFandom", name + "Tile", out var t) ? t.Type : -1;
+
+        public override void ClearWorld()
+        {
+            Generated = false;
+            Area = Rectangle.Empty;
+        }
+
+        public override void SaveWorldData(TagCompound tag)
+        {
+            if (!Generated)
+                return;
+            tag["skyAbyss"] = new[] { Area.X, Area.Y, Area.Width, Area.Height };
+        }
+
+        public override void LoadWorldData(TagCompound tag)
+        {
+            Generated = tag.ContainsKey("skyAbyss");
+            if (Generated && tag.GetIntArray("skyAbyss") is { Length: 4 } a)
+                Area = new Rectangle(a[0], a[1], a[2], a[3]);
+            else
+                Generated = false;
+        }
+
+        public override void NetSend(BinaryWriter writer)
+        {
+            writer.Write(Generated);
+            writer.Write(Area.X);
+            writer.Write(Area.Y);
+            writer.Write(Area.Width);
+            writer.Write(Area.Height);
+        }
+
+        public override void NetReceive(BinaryReader reader)
+        {
+            Generated = reader.ReadBoolean();
+            Area = new Rectangle(reader.ReadInt32(), reader.ReadInt32(), reader.ReadInt32(), reader.ReadInt32());
+        }
+
+        // [choix] Créé à la première défaite d'Umbrus (« only visible after Umbrus has been defeated ») ; mondes où Umbrus
+        // est déjà vaincu : au chargement
+        public override void PostUpdateWorld()
+        {
+            if (Generated || !UmbrusSystem.Downed || Main.netMode == NetmodeID.MultiplayerClient)
+                return;
+            Generate(new UnifiedRandom());
+            if (Main.netMode == NetmodeID.Server)
+            {
+                Netplay.ResetSections();
+                NetMessage.SendData(MessageID.WorldData);
+                ChatHelper.BroadcastChatMessage(NetworkText.FromKey("Mods.CalamityFandom.SkyAbyss.Risen"), new Color(0, 187, 255));
+            }
+            else
+                Main.NewText(Language.GetTextValue("Mods.CalamityFandom.SkyAbyss.Risen"), new Color(0, 187, 255));
+        }
+
+        /// <summary>
+        /// [choix] Rectangle de 6 % de la largeur du monde, au bord du côté de l'Abyss (à 45 cases du bord), des cases 50 à
+        /// 50 + 45 % de la hauteur de la surface ; bordure de 2 cases de Skylac Sand.
+        /// </summary>
+        public static void Generate(UnifiedRandom rand)
+        {
+            int sand = TileOf("SkylacSand"), stone = TileOf("SkylacStone"), ore = TileOf("EssericOre"), strato = TileOf("Stratostone");
+            if (sand < 0 || stone < 0 || ore < 0 || strato < 0)
+                return;
+            int w = Math.Max(200, (int)(Main.maxTilesX * 0.06f));
+            int h = Math.Clamp((int)(Main.worldSurface * 0.45), 90, 180);
+            int x0 = CalamityMod.World.Abyss.AtLeftSideOfWorld ? 45 : Main.maxTilesX - 45 - w;
+            int y0 = 50;
+            Area = new Rectangle(x0, y0, w, h);
+            Generated = true;
+            int x1 = x0 + w - 1, y1 = y0 + h - 1, mid = Middle;
+
+            // 1. Vide, eau, bordure (les coffres des îles volantes sont laissés en place)
+            for (int x = x0; x <= x1; x++)
+                for (int y = y0; y <= y1; y++)
+                {
+                    Tile t = Main.tile[x, y];
+                    if (t.HasTile && (Main.tileContainer[t.TileType] || TileID.Sets.BasicChest[t.TileType]))
+                        continue;
+                    t.ClearEverything();
+                    if (x < x0 + 2 || x > x1 - 2 || y < y0 + 2 || y > y1 - 2)
+                        Place(x, y, sand);
+                    else
+                    {
+                        t.LiquidType = LiquidID.Water;
+                        t.LiquidAmount = 255;
+                    }
+                }
+
+            // 2. Couche basse : fond ondulé de Skylac Stone couvert de Skylac Sand, veines de Stratostone, piliers et arches
+            double phase = rand.NextDouble() * 10;
+            int[] floor = new int[w];
+            for (int dx = 0; dx < w; dx++)
+            {
+                int x = x0 + dx;
+                int thick = 8 + (int)(5 * Math.Sin(dx * 0.045 + phase) + 3 * Math.Sin(dx * 0.13 + phase * 2) + rand.Next(2));
+                floor[dx] = y1 - 2 - Math.Max(3, thick);
+                for (int y = floor[dx]; y <= y1 - 2; y++)
+                    Place(x, y, y < floor[dx] + 2 ? sand : stone);
+            }
+            for (int v = 0; v < w / 12; v++)
+                Blob(x0 + rand.Next(4, w - 4), y1 - 2 - rand.Next(2, 8), rand.Next(1, 3), 1f, strato, onlyOver: stone);
+            for (int x = x0 + 12 + rand.Next(10); x < x1 - 12; x += rand.Next(18, 34))
+            {
+                int dx = x - x0;
+                int height = rand.Next(10, Math.Max(12, (y1 - mid) - 12));
+                int width = rand.Next(3, 7);
+                for (int y = floor[dx] - height; y < floor[dx]; y++)
+                {
+                    // Pilier qui s'affine vers le haut, sommet arrondi
+                    int half = width / 2 + (y > floor[dx] - height / 3 ? 1 : 0);
+                    for (int px = x - half; px <= x + half; px++)
+                        Place(px, y, stone);
+                }
+                Blob(x, floor[dx] - height, width / 2 + 2, 0.7f, stone);
+                // Une arche vers le pilier suivant, une fois sur trois
+                if (rand.NextBool(3))
+                {
+                    int span = rand.Next(10, 18);
+                    for (int k = 0; k <= span; k++)
+                    {
+                        int ay = floor[dx] - height / 2 - (int)(Math.Sin(k / (double)span * Math.PI) * 6);
+                        for (int t2 = 0; t2 < 3; t2++)
+                            Place(x + k, ay + t2, stone);
+                    }
+                }
+            }
+
+            // 3. Couche haute : petits îlots d'Esseric Ore
+            for (int i = 0; i < Math.Max(6, w / 28); i++)
+                Blob(x0 + rand.Next(12, w - 12), y0 + rand.Next(10, Math.Max(12, mid - y0 - 8)), rand.Next(3, 7), 0.55f, ore);
+
+            WorldGen.RangeFrame(x0 - 1, y0 - 1, x1 + 1, y1 + 1);
+        }
+
+        private static void Place(int x, int y, int type)
+        {
+            if (!WorldGen.InWorld(x, y, 10) || !Area.Contains(x, y))
+                return;
+            Tile t = Main.tile[x, y];
+            if (t.HasTile && (Main.tileContainer[t.TileType] || TileID.Sets.BasicChest[t.TileType]))
+                return;
+            t.HasTile = true;
+            t.TileType = (ushort)type;
+            t.Slope = SlopeType.Solid;
+            t.IsHalfBlock = false;
+            t.LiquidAmount = 0;
+        }
+
+        /// <summary>Ellipse pleine (rapport hauteur/largeur <paramref name="flat"/>), bord irrégulier.</summary>
+        private static void Blob(int cx, int cy, int r, float flat, int type, int onlyOver = -1)
+        {
+            int ry = Math.Max(1, (int)(r * flat));
+            for (int x = cx - r - 1; x <= cx + r + 1; x++)
+                for (int y = cy - ry - 1; y <= cy + ry + 1; y++)
+                {
+                    float d = MathF.Pow((x - cx) / (r + 0.5f), 2) + MathF.Pow((y - cy) / (ry + 0.5f), 2);
+                    if (d > 1f - Main.rand.NextFloat(0.15f))
+                        continue;
+                    if (onlyOver >= 0 && !(Main.tile[x, y].HasTile && Main.tile[x, y].TileType == onlyOver))
+                        continue;
+                    // La bordure de Skylac Sand reste intacte
+                    if (x < Area.X + 2 || x >= Area.Right - 2 || y < Area.Y + 2 || y >= Area.Bottom - 2)
+                        continue;
+                    Place(x, y, type);
+                }
+        }
+    }
+
+    /// <summary>Pas d'ailes ; souffle et obscurité comme l'Abyss (couche 2 en bas, couche 4 en haut).</summary>
+    public class SkyAbyssPlayer : ModPlayer
+    {
+        private int breathTimer;
+
+        public int Layer => SkyAbyssSystem.Layer(Player.Center.ToTileCoordinates());
+
+        public override void PostUpdateEquips()
+        {
+            if (Layer == 0)
+                return;
+            Player.wingTimeMax = 0;
+            Player.wingTime = 0;
+        }
+
+        public override void PostUpdateMiscEffects()
+        {
+            int layer = Layer;
+            if (layer == 0 || Player.whoAmI != Main.myPlayer)
+                return;
+            // [choix] Profondeur relative de l'Abyss : 0,4 (couche 2) et 0,85 (couche 4), formules de Calamity
+            double depth = layer == 2 ? 0.85 : 0.4;
+            var cal = Player.Calamity();
+            cal.darknessIntensity = Math.Max(cal.darknessIntensity, (float)(depth * 3));
+            if (!Collision.DrownCollision(Player.position, Player.width, Player.height, Player.gravDir) || Player.breath <= 0)
+                return;
+            double mult = 1 + (Player.gills ? 2 : 0) + (Player.ignoreWater ? 3 : 0) + (Player.accDivingHelm ? 5 : 0)
+                + (Player.arcticDivingGear ? 5 : 0) + (Player.accMerman ? 8 : 0) + (cal.abyssalDivingSuit ? 8 : 0);
+            double tick = Math.Max(1, 10 * (1 - depth)) * Math.Min(50, mult);
+            if (++breathTimer >= (int)tick)
+            {
+                breathTimer = 0;
+                Player.breath--;
+            }
+        }
+    }
+}
+
+namespace CalamityFandom.Content.Biomes
+{
+    /// <summary>[technique] Test : /wikiskyabyss crée le Sky Abyss s'il n'existe pas (même sans Umbrus) et vous y emmène.</summary>
+    public class SkyAbyssCommand : ModCommand
+    {
+        public override CommandType Type => CommandType.World;
+        public override string Command => "wikiskyabyss";
+        public override string Usage => "/wikiskyabyss";
+        public override string Description => "Creates the Sky Abyss if needed and teleports you into its lower layer (testing).";
+
+        public override void Action(CommandCaller caller, string input, string[] args)
+        {
+            if (!SkyAbyssSystem.Generated)
+            {
+                SkyAbyssSystem.Generate(new UnifiedRandom());
+                if (Main.netMode == NetmodeID.Server)
+                {
+                    Netplay.ResetSections();
+                    NetMessage.SendData(MessageID.WorldData);
+                }
+            }
+            if (!SkyAbyssSystem.Generated)
+            {
+                caller.Reply("The Sky Abyss blocks are missing.", Color.Red);
+                return;
+            }
+            Rectangle a = SkyAbyssSystem.Area;
+            Vector2 pos = new Vector2(a.Center.X * 16, (SkyAbyssSystem.Middle + a.Height / 6) * 16);
+            caller.Player.Teleport(pos, TeleportationStyleID.RodOfDiscord);
+            if (Main.netMode == NetmodeID.Server)
+                NetMessage.SendData(MessageID.TeleportEntity, -1, -1, null, 0, caller.Player.whoAmI, pos.X, pos.Y, TeleportationStyleID.RodOfDiscord);
+            caller.Reply("Sky Abyss: " + a.Width + " × " + a.Height + " tiles.");
+        }
+    }
+}

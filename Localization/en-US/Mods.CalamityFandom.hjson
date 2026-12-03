@@ -10326,6 +10326,16 @@ Genesis: {
 }
 
 Biomes: {
+	SkyAbyssLowerBiome: {
+		DisplayName: Sky Abyss (Lower Layer)
+		TownNPCDialogueName: Sky Abyss
+	}
+
+	SkyAbyssUpperBiome: {
+		DisplayName: Sky Abyss (Upper Layer)
+		TownNPCDialogueName: Sky Abyss
+	}
+
 	FrozenHellBiome: {
 		DisplayName: Frozen Hell
 		Bestiary: The biting cold chills you to the bone...
@@ -10406,6 +10416,10 @@ RustyFlamethrower: {
 
 SupremeBarrier: {
 	Clock: The curse lifts only when the clock reads 13:12
+}
+
+SkyAbyss: {
+	Risen: Chunks of the abyss have risen into the skies.
 }
 
 GreedyChest: {

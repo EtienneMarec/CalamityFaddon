@@ -214,6 +214,9 @@ namespace CalamityFandom.Content.NPCs.Critters
         protected override int Clone => NPCID.Firefly;
         protected override int Life => 100;
 
+        // [choix] Couche basse du Sky Abyss (page du biome) (03/12)
+        public override float SpawnChance(NPCSpawnInfo spawnInfo) => spawnInfo.Player.InModBiome<Biomes.SkyAbyssLowerBiome>() ? 0.2f : 0f;
+
         public override void OnKill()
         {
             if (!CalamityMod.World.CalamityWorld.death)
@@ -236,6 +239,9 @@ namespace CalamityFandom.Content.NPCs.Critters
     {
         protected override int Clone => NPCID.Bird;
         protected override int Life => 100;
+
+        // [choix] Couche haute du Sky Abyss (page du biome) (03/12)
+        public override float SpawnChance(NPCSpawnInfo spawnInfo) => spawnInfo.Player.InModBiome<Biomes.SkyAbyssUpperBiome>() ? 0.1f : 0f;
     }
 
     public class WikiCritters1129Checks : ModSystem

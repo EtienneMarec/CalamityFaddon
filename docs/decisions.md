@@ -4260,6 +4260,37 @@ de la peste chercheuses (360 dégâts de base), 5 s de recharge avec un son à l
   génériques ; image du missile de la Plaguebringer Goliath.
 - **[technique]** 68 mph = 13,6 px/tick, même vitesse avec ou sans l'amélioration Minecart Upgrade Kit.
 
+### Sky Abyss (03/12, `Content/Biomes/SkyAbyss.cs`)
+
+Page : biome d'Epilogue dans le ciel au-dessus de l'Abyss, « visible » après Umbrus ; tous les blocs de cette zone du ciel
+sont détruits, elle est remplie d'eau, bordée de Skylac Sand (indestructible et infranchissable par téléportation avant
+Umbrus). Couche basse : structures comme la Sunken Sea en Skylac Stone et Skylac Sand, eau #00BBFF ; couche haute : îlots
+d'Esseric Ore (Esseric Cake le 1er avril, 5 %), eau #000644. Pas d'ailes. Souffle et lumière : couche 2 (bas) et
+couche 4 (haut) de l'Abyss. Mêmes règles dans les deux modes.
+
+- **[choix]** Créé à la première défaite d'Umbrus (ou au chargement d'un monde où il est déjà vaincu), pas à la création du
+  monde : c'est la façon la plus simple de le rendre « visible seulement après Umbrus ». La bordure n'a donc pas besoin
+  d'être indestructible avant. Message : la citation de la page.
+- **[choix]** Taille et place : 6 % de la largeur du monde (200 cases au moins), au bord du côté de l'Abyss (à 45 cases du
+  bord), des cases 50 à 50 + 45 % de la hauteur de la surface (90 à 180 cases) ; bordure de 2 cases. Les coffres des îles
+  volantes prises dans la zone restent en place.
+- **[choix]** « bottom-left/bottom-right half » lu comme la moitié basse ; couche haute = moitié haute.
+- **[choix]** Couche basse : fond ondulé de 3 à 16 cases (2 cases de sable dessus), piliers tous les 18 à 34 cases (3 à
+  6 de large, sommet arrondi), une arche sur trois vers la droite, veines de Stratostone dans la pierre. Couche haute :
+  6 îlots au moins (largeur/28), rayon 3 à 6. Pas encore d'Esseric Cake (1er avril) ni de Skylac Crystal (bloc sans objet).
+- **[choix]** Eau : la Sunken Sea (rivages) de Calamity en bas, l'eau du Void (couche 4 de l'Abyss) en haut ; musique des
+  couches 2 et 4 de l'Abyss.
+- **[choix]** Souffle et lumière : formules de l'Abyss de Calamity avec une profondeur relative de 0,4 (bas) et 0,85
+  (haut) : perte d'un point de souffle en plus toutes les 6 / 1,5 images × bonus d'équipement (Gills, Diving Helmet,
+  Neptune's Shell, Abyssal Diving Suit...) ; obscurité 1,2 / 2,55. Pas la perte de défense de l'Abyss (la page ne
+  parle que du souffle et de la lumière).
+- **[choix]** Skylac Sand : pas de gravité (la page dit « affected by gravity ») : la bordure doit tenir l'eau.
+- Pioches des pages : Skylac Stone / Sand / Stratostone 250, Esseric Ore 300 ; Skylac Stone insensible aux explosifs.
+- **[choix]** Bestioles : Enchanted Jellyfish dans la couche basse, Weaverbug dans la couche haute (listes de la page).
+  Ennemis (Illuminal Crystalfish, Stratosoul, Sky Lacian, Skylac Dustfish, Skyline Shark, Hyperfish) et Esserwyrm :
+  lots suivants.
+- **[technique]** Commande `/wikiskyabyss` (crée le biome et y téléporte) pour les tests.
+
 ### Ogswarm et Darkscule (03/12, `Content/NPCs/Ogswarm/Ogswarm.cs`)
 
 Paliers, chances et message de la page ; les deux modes. Ennemis : ceux de la page qui existent (Ogsculian, Nightmare et

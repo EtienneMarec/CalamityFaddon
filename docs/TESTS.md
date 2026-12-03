@@ -1288,6 +1288,17 @@ Lot du 03/12 (61) : Plagued Minecart
       de Calamity) : ruée d'environ 60 cases avec flamme du propulseur et 6 roquettes chercheuses (360 dégâts) ; 5 s de
       recharge, un son à la fin. 10 % sur la Plaguebringer Goliath en Revengeance
 
+## 92. Lot du 03/12 (62) : Sky Abyss (biome)
+
+`/wikiskyabyss` crée le biome (même sans Umbrus) et vous emmène dans la couche basse. Naturellement : à la première
+défaite d'Umbrus, message « Chunks of the abyss have risen into the skies. »
+
+- [ ] Sky Abyss : grand bassin d'eau dans le ciel au bord du monde côté Abyss, bordé de Skylac Sand. En bas : fond de
+      Skylac Stone et de sable avec piliers et arches, veines de Stratostone, eau bleu clair (Sunken Sea), musique de la
+      couche 2 de l'Abyss ; en haut : îlots d'Esseric Ore, eau sombre, musique de la couche 4. Ailes inutilisables ;
+      obscurité et souffle qui baisse vite (plus en haut). Enchanted Jellyfish en bas, Weaverbugs en haut. Pioches :
+      250 (Skylac, Stratostone), 300 (Esseric Ore) ; la Skylac Stone résiste aux explosifs
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (03/12) **Town Slimes** : la page dit « three / {{fantag}} six » sans dire lesquels sont d'un addon. Les six sont

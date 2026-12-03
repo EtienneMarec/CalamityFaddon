@@ -13,7 +13,8 @@ namespace CalamityFandom.Content.Tiles
     /// Bloc : plein, la planche reprend le bloc du milieu de l'image du wiki (sans bordures). Barre : tuile 1 × 1 posée sur
     /// un sol ou une autre barre, comme les barres de métal du jeu. Le matériau tombe quand on la casse (tModLoader).
     /// [choix] Minerais (« Ore », « Slag », « Cluster ») brillants au Spelunker et repérés par le détecteur de métaux ;
-    /// pas de pioche minimale, sauf ceux que le monde génère (<see cref="MinPicks"/> : Shatterite Ore après The Forbidden Lantern, Frozen Hellstone : Large Father, pioche 280).
+    /// pas de pioche minimale, sauf ceux que le monde génère (<see cref="MinPicks"/> : Shatterite Ore après The Forbidden Lantern, Frozen Hellstone : Large Father, pioche 280 ;
+    /// blocs du Sky Abyss : 250, Esseric Ore 300 ; Skylac Stone insensible aux explosifs).
     /// </summary>
     [Autoload(false)]
     public class WikiTile : ModTile
@@ -28,7 +29,15 @@ namespace CalamityFandom.Content.Tiles
         private bool IsBar => data.Tile == "bar";
 
         /// <summary>Pioche minimale des blocs générés (« pickreq » de leur infobox).</summary>
-        private static readonly System.Collections.Generic.Dictionary<string, int> MinPicks = new() { ["ShatteriteOre"] = 200, ["FrozenHellstone"] = 280 };
+        private static readonly System.Collections.Generic.Dictionary<string, int> MinPicks = new()
+        {
+            ["ShatteriteOre"] = 200, ["FrozenHellstone"] = 280,
+            // Sky Abyss (03/12, pages des blocs)
+            ["SkylacStone"] = 250, ["SkylacSand"] = 250, ["Stratostone"] = 250, ["EssericOre"] = 300,
+        };
+
+        /// <summary>« It cannot be destroyed with explosives » (pages des blocs).</summary>
+        private static readonly System.Collections.Generic.HashSet<string> NoExplode = new() { "SkylacStone" };
 
         public override void SetStaticDefaults()
         {
@@ -59,5 +68,7 @@ namespace CalamityFandom.Content.Tiles
             AddMapEntry(color);
             DustType = DustID.Stone;
         }
+
+        public override bool CanExplode(int i, int j) => !NoExplode.Contains(data.Name);
     }
 }
