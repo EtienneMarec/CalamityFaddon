@@ -1522,6 +1522,10 @@ l'effet, vulnérable = 200 %). Tout le reste est un choix, réglable dans `Commo
   étaient sautés sans message (retour sur la Purified Jam). Seules les classes d'objets non abstraites sont comparées (pas
   les tuiles Flah / Hypercomputer). 7 objets reçoivent ainsi le sprite du wiki : Purified Jam, Calamitas' Brew, Astral
   Blade, Corrupted et Crimson Crusher Blade, Shadowdrop Staff, Star Cannon EX.
+  **[technique] (03/12)** `wiki_index.py` suit les noms de Calamity qui renvoient à une autre clé
+  (`{$NPCs.SeaMinnow.DisplayName}`) : Bloodworm, Sea Minnow, Twinkler, Piggy et Baby Flak Crab sont reconnus comme
+  officiels (stats et sprites du wiki comme les autres) ; Piggy et Baby Flak Crab n'existent plus en double comme
+  matériaux générés.
 
 - **[choix]** Portages de la nuit du 22/10 (vieux code de 2.0.1.005, valeurs du wiki là où elles diffèrent) :
   **Bleached Angling Kit** (table de sa page), **Seabound Staff** (réutilise le sbire et le buff du Brittle Star

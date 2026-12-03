@@ -473,7 +473,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Yanmei's Knife
 - [x] Zweihandromeda
 
-## Crafting material (149)
+## Crafting material (147)
 
 - [x] Absolute Gel
 - [x] Absolute Spirit Essence
@@ -486,7 +486,6 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Astral Arcanoid Base — addon: Calamity: Tales of the Aquatic
 - [x] Astral Pearl — addon: Calamity: Community Remix
 - [x] Auric Soul
-- [x] Baby Flak Crab
 - [x] Baronacre — addon: Deimos, the Starborn Princess, Deimos, the Starborn Princess
 - [x] Beetle Juice
 - [x] Blank Scroll — addon: Deimos, the Starborn Princess
@@ -589,7 +588,6 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Orb of Surt — addon: Deimos, the Starborn Princess, Deimos, the Starborn Princess
 - [x] Orb of Zot — addon: Deimos, the Starborn Princess
 - [x] Ornate Cloth
-- [x] Piggy
 - [x] Primordial Life
 - [x] Primordial Light Shard
 - [x] Pulsing Night Essence — addon: Calamity: Tales of the Aquatic
@@ -1473,19 +1471,6 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [ ] Skyline Shark — addon: Calamity: Tales of the Aquatic
 - [ ] Stratosoul — addon: Calamity: Tales of the Aquatic
 
-## Bait (10)
-
-- [x] Arctic Lacewing
-- [ ] Bloodworm
-- [x] Crocodile Herring — addon: Calamity: Community Remix
-- [x] Gullet Worm
-- [x] Minnows Prime — addon: Calamity: Community Remix
-- [x] Scaly Foot Snail
-- [ ] Sea Minnow
-- [x] Shimmer Skimmer
-- [x] Snow Fly
-- [ ] Twinkler
-
 ## Burrowing Enemy (10)
 
 - [x] Armored Digger
@@ -1520,6 +1505,16 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Enchanted Jellyfish — addon: Calamity: Tales of the Aquatic
 - [x] Phyg
 - [x] Weaverbug — addon: Calamity: Tales of the Aquatic
+
+## Bait (7)
+
+- [x] Arctic Lacewing
+- [x] Crocodile Herring — addon: Calamity: Community Remix
+- [x] Gullet Worm
+- [x] Minnows Prime — addon: Calamity: Community Remix
+- [x] Scaly Foot Snail
+- [x] Shimmer Skimmer
+- [x] Snow Fly
 
 ## Buff (6)
 

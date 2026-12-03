@@ -171,7 +171,13 @@ def calamity_display_names():
 def load_calamity_names():
     """DisplayName -> liste de (catégorie de localisation, nom de classe)."""
     names = collections.defaultdict(list)
-    for display, category, cls in calamity_display_names():
+    entries = calamity_display_names()
+    # Nom qui renvoie à une autre clé (« {$NPCs.BloodwormNormal.DisplayName} » pour l'objet Bloodworm) : on la suit
+    keys = {f"{category}.{cls}.DisplayName": display for display, category, cls in entries}
+    for display, category, cls in entries:
+        ref = re.fullmatch(r"\{\$([\w.]+)\}", display)
+        if ref:
+            display = keys.get(ref.group(1), display)
         names[norm(display)].append((category, cls))
     return names
 

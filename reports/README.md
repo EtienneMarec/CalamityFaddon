@@ -7,12 +7,12 @@ _Généré par `tools/wiki_index.py`, ne pas éditer à la main._
 | redirect | 4818 |
 | content | 3622 |
 | changelog | 222 |
-| contenu correspondant à Calamity | 1360 |
+| contenu correspondant à Calamity | 1365 |
 | contenu officiel renommé (via redirection) | 155 |
 | pages regroupant plusieurs objets officiels | 76 |
-| officiel ou renommé avec stats divergentes | 813 |
-| contenu inconnu de Calamity avec infobox | 1494 |
-| dont avec sprite trouvé | 1396 |
+| officiel ou renommé avec stats divergentes | 814 |
+| contenu inconnu de Calamity avec infobox | 1489 |
+| dont avec sprite trouvé | 1391 |
 | pages marquées addon / fantag | 778 |
 | pages de wiki/ modifiées ou créées par rapport au Fandom | 564 |
 | **pages implémentées dans le mod** | **1310** |
@@ -22,7 +22,7 @@ _Généré par `tools/wiki_index.py`, ne pas éditer à la main._
 | Type | Nombre |
 |---|---|
 | Weapon | 468 |
-| Crafting material | 149 |
+| Crafting material | 147 |
 | Covering | 124 |
 | Block | 113 |
 | Debuff | 65 |
@@ -43,10 +43,10 @@ _Généré par `tools/wiki_index.py`, ne pas éditer à la main._
 | Pet Summon | 11 |
 | Item | 11 |
 | Aquatic | 10 |
-| Bait | 10 |
 | Burrowing Enemy | 10 |
 | Wall | 9 |
 | Critter | 7 |
+| Bait | 7 |
 | Buff | 6 |
 | Soul | 6 |
 | Vanity | 5 |

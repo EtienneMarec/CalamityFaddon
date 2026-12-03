@@ -751,6 +751,11 @@
    "rare": 16,
    "value": 5000000
   },
+  "BabyFlakCrabItem": {
+   "page": "Baby Flak Crab.txt",
+   "rare": 6,
+   "value": 3000
+  },
   "BabyGhostBellItem": {
    "page": "Baby Ghost Bell.txt",
    "rare": 2,
@@ -995,6 +1000,10 @@
    "page": "Bloodstone.txt",
    "rare": 12,
    "value": 90000
+  },
+  "BloodwormItem": {
+   "page": "Bloodworm.txt",
+   "rare": 13
   },
   "BloodyMary": {
    "page": "Bloody Mary.txt",
@@ -4505,6 +4514,11 @@
    "rare": 15,
    "value": 1500000
   },
+  "PiggyItem": {
+   "page": "Piggy.txt",
+   "rare": 1,
+   "value": 500000
+  },
   "PineapplePet": {
    "page": "Pineapple.txt",
    "rare": 3,
@@ -5186,6 +5200,11 @@
    "page": "Scuttler_s Jewel.txt",
    "rare": 1,
    "value": 10000
+  },
+  "SeaMinnowItem": {
+   "page": "Sea Minnow.txt",
+   "rare": 2,
+   "value": 3000
   },
   "SeaPrism": {
    "page": "Sea Prism.txt",
@@ -6613,6 +6632,11 @@
    "useAnimation": 17,
    "rare": 3,
    "value": 40000
+  },
+  "TwinklerItem": {
+   "page": "Twinkler.txt",
+   "rare": 2,
+   "value": 4000
   },
   "TwinklingPollox": {
    "page": "Twinkling Pollox.txt",

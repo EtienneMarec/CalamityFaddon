@@ -174,6 +174,7 @@ _Généré par `tools/wiki_index.py`._ Comparaison des champs d'infobox avec les
 | Bloodfire Arrow | BloodfireArrow | damage | 29 | 19 |
 | Bloodfire Bullet | BloodfireBullet | damage | 26 | 17 |
 | Bloodfire Bullet | BloodfireBullet | velocity | 4.8 | 0.1 |
+| Bloodworm | BloodwormItem | use | 14 | 15 |
 | Bloody Worm Food | BloodyWormFood | use | 45 | 10 |
 | Bloom Slime | BloomSlime | life | 1000 | 2000 |
 | Bloom Slime | BloomSlime | defense | 25 | 40 |
