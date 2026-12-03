@@ -4435,6 +4435,126 @@
     }
    ]
   },
+  "Esserwyrm": {
+   "page": "Esserwyrm.txt",
+   "boss": true,
+   "drops": [
+    {
+     "item": "Esseric Scale",
+     "min": 20,
+     "max": 20,
+     "chance": 1.0
+    },
+    {
+     "item": "Voidstone",
+     "min": 5,
+     "max": 15,
+     "chance": 1.0
+    },
+    {
+     "item": "Abysscent Derailer",
+     "min": 1,
+     "max": 1,
+     "chance": 0.2,
+     "group": 1,
+     "groupAlways": true
+    },
+    {
+     "item": "Coldetecht",
+     "min": 1,
+     "max": 1,
+     "chance": 0.2,
+     "group": 1,
+     "groupAlways": true
+    },
+    {
+     "item": "Coldant Firestarter",
+     "min": 1,
+     "max": 1,
+     "chance": 0.2,
+     "group": 1,
+     "groupAlways": true
+    },
+    {
+     "item": "Cored Line",
+     "min": 1,
+     "max": 1,
+     "chance": 0.2,
+     "group": 1,
+     "groupAlways": true
+    },
+    {
+     "item": "Gluehunter",
+     "min": 1,
+     "max": 1,
+     "chance": 0.2,
+     "group": 1,
+     "groupAlways": true
+    },
+    {
+     "item": "Gluelic Blade",
+     "min": 1,
+     "max": 1,
+     "chance": 0.2,
+     "group": 1,
+     "groupAlways": true
+    },
+    {
+     "item": "Evercoldance",
+     "min": 1,
+     "max": 1,
+     "chance": 0.2,
+     "group": 1,
+     "groupAlways": true
+    },
+    {
+     "item": "Lacerang",
+     "min": 1,
+     "max": 1,
+     "chance": 0.2,
+     "group": 1,
+     "groupAlways": true
+    },
+    {
+     "item": "Noctic Weaver",
+     "min": 1,
+     "max": 1,
+     "chance": 0.2,
+     "group": 1,
+     "groupAlways": true
+    },
+    {
+     "item": "Staff of the Esserwyrm",
+     "min": 1,
+     "max": 1,
+     "chance": 0.2,
+     "group": 1,
+     "groupAlways": true
+    },
+    {
+     "item": "Waterfrosia",
+     "min": 1,
+     "max": 1,
+     "chance": 0.2,
+     "group": 1,
+     "groupAlways": true
+    },
+    {
+     "item": "Cute Scales",
+     "min": 1,
+     "max": 1,
+     "chance": 0.05,
+     "itemPage": "Cute Scales.txt"
+    },
+    {
+     "item": "Jewel Core",
+     "min": 1,
+     "max": 1,
+     "chance": 1.0,
+     "itemPage": "Jewel Core.txt"
+    }
+   ]
+  },
   "Eutrophic Ray": {
    "page": "Eutrophic Ray.txt",
    "boss": false,
@@ -12816,13 +12936,6 @@
      "itemPage": "Abyssal Jelly.txt"
     },
     {
-     "item": "Abysscent Derailer",
-     "min": 1,
-     "max": 1,
-     "chance": 0.2,
-     "itemPage": "Abysscent Derailer.txt"
-    },
-    {
      "item": "Affliction",
      "min": 1,
      "max": 1,
@@ -13069,13 +13182,6 @@
      "chanceExpert": 0.3333
     },
     {
-     "item": "Cored Line",
-     "min": 1,
-     "max": 1,
-     "chance": 0.2,
-     "itemPage": "Cored Line.txt"
-    },
-    {
      "item": "Corpus Avertor",
      "min": 1,
      "max": 1,
@@ -13140,13 +13246,6 @@
      "max": 2,
      "chance": 1.0,
      "itemPage": "Crocodile Scale.txt"
-    },
-    {
-     "item": "Cute Scales",
-     "min": 1,
-     "max": 1,
-     "chance": 0.05,
-     "itemPage": "Cute Scales.txt"
     },
     {
      "item": "Daemon's Flame",
@@ -13317,26 +13416,12 @@
      "itemPage": "Essence of Sunlight.txt"
     },
     {
-     "item": "Esseric Scale",
-     "min": 15,
-     "max": 25,
-     "chance": 1.0,
-     "itemPage": "Esseric Scale.txt"
-    },
-    {
      "item": "Ethereal Subjugator",
      "min": 1,
      "max": 1,
      "chance": 0.25,
      "itemPage": "Ethereal Subjugator.txt",
      "chanceExpert": 0.3333
-    },
-    {
-     "item": "Evercoldance",
-     "min": 1,
-     "max": 1,
-     "chance": 0.2,
-     "itemPage": "Evercoldance.txt"
     },
     {
      "item": "Excelsus",
@@ -13445,13 +13530,6 @@
      "chanceExpert": 0.3333
     },
     {
-     "item": "Gluelic Blade",
-     "min": 1,
-     "max": 1,
-     "chance": 0.2,
-     "itemPage": "Gluelic Blade.txt"
-    },
-    {
      "item": "Grandiose Gland",
      "min": 1,
      "max": 1,
@@ -13508,13 +13586,6 @@
      "chance": 0.01,
      "itemPage": "Ink Bomb.txt",
      "chanceExpert": 0.02
-    },
-    {
-     "item": "Jewel Core",
-     "min": 1,
-     "max": 1,
-     "chance": 1.0,
-     "itemPage": "Jewel Core.txt"
     },
     {
      "item": "Lacoplasm",
