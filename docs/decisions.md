@@ -4103,6 +4103,24 @@ Calamity ; le Calamitous Certificate EX rappelle l'Unstable Calamity (page EX).
 - **TODO** : Secret Encounter (Finality : Shimmer, Unknown Space, Echoes) ; « All other challenges are able to be
   summoned » (en attente, voir `docs/TESTS.md`).
 
+### Sanguine Shimmer, Flower of Happiness, Deadflower (03/12, `Common/Shimmer/SanguineShimmer.cs`, `Content/Items/Accessories/Lot1203/FlowerofHappiness.cs`)
+
+Page Sanguine Shimmer : Catarachedrae jetée dans le Shimmer → Shimmer sanguin (elle devient Drained Catarachedrae, sa
+page) ; Drained Catarachedrae jetée dedans → fin et Catarachedrae ; transmutations spéciales de son registre (Flower of
+Happiness → Deadflower, Catarachedrae → Sanguined Catarachedrae), sinon Blood Orbs selon la rareté (tableau de la page,
+raretés de Calamity Turquoise à Hot Pink pour 12 à 16 ; rien pour -1 et moins, Draedon's Arsenal, Calamity Red) ; les deux modes.
+- **[choix, à valider]** Durée : 10 minutes réelles ; tout le Shimmer du monde change (pas de liquide moddé possible),
+  signalé par des gouttes de sang au-dessus du Shimmer à l'écran et deux messages inventés.
+- **[choix]** Objets qui posent un bloc ou un mur, pièces et Blood Orbs : rien (« most common blocks and walls » ; les
+  Blood Orbs se multiplieraient) ; Blood Orbs par objet de la pile.
+- **[technique]** Pas de crochet de transmutation pour les GlobalItem dans cette version de tModLoader : l'objet est changé
+  dès qu'il touche le Shimmer (avant la transmutation de Terraria) et marqué « shimmered ».
+- **TODO** : pièces (PV max permanents, tableau de la page), entités.
+- **[choix]** Flower of Happiness : « crafted from Sunflowers and Fallen stars » → 1 Sunflower + 5 Fallen Stars à la main
+  (ajoutée à `Recipes_By Hand_register`). Happy! = buff Sunflower de Terraria, renouvelé tant qu'on la porte.
+- **[choix]** Deadflower : une goutte par coup (pas par ses propres gouttes), 33 % des dégâts, sans classe ; elle s'écarte
+  1/4 s puis revient sur l'ennemi touché ; La Ruga retirée des apparitions tant qu'un joueur la porte.
+
 ### Ogswarm et Darkscule (03/12, `Content/NPCs/Ogswarm/Ogswarm.cs`)
 
 Paliers, chances et message de la page ; les deux modes. Ennemis : ceux de la page qui existent (Ogsculian, Nightmare et

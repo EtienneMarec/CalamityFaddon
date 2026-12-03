@@ -1174,6 +1174,17 @@ Lot du 03/12 (51) : Awakening, Calamitous Certificate EX
       a certificate »). Taming : tenir l'Ogscule près d'elle 30 s (« Is that... me? »). Le Certificate EX (butin de
       l'Unstable Calamity) la rappelle, sans être consommé
 
+## 82. Lot du 03/12 (52) : Sanguine Shimmer, Flower of Happiness, Deadflower
+
+Lot du 03/12 (52) : Catarachedrae, Sunflower, Fallen Star 5, Iron Broadsword, Gel 10
+
+- [ ] Flower of Happiness à la main (Sunflower + 5 Fallen Stars) : +5 % PV max, Happy! permanent. Catarachedrae dans le
+      Shimmer : elle devient Drained et « The shimmer is tainted with blood... » (gouttes de sang au-dessus du Shimmer).
+      Pendant 10 min : Flower of Happiness → Deadflower, Drained → fin et Catarachedrae, une autre Catarachedrae →
+      Sanguined Catarachedrae, Iron Broadsword (blanc) → 1 Blood Orb, 10 Gels → 10 Blood Orbs ; blocs et pièces ne
+      changent pas. Deadflower : +5 % de dégâts, Happy!, une goutte de sang par coup qui revient sur l'ennemi ; pas de
+      La Ruga avec. Deadflower dans le Shimmer normal → Flower of Happiness
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (03/12) **Town Slimes** : la page dit « three / {{fantag}} six » sans dire lesquels sont d'un addon. Les six sont
@@ -1184,6 +1195,9 @@ Lot du 03/12 (51) : Awakening, Calamitous Certificate EX
       recette de la Vehement Prayer inventée (5 Entropic Bar + 10 Ashes of Annihilation à l'Altar of the Accursed).
 
 - [ ] (03/12) **Sigmund** : Taming proposé (rester 90 s à moins de 20 blocs sans le frapper ; 60 s en Calamity++).
+
+- [ ] (03/12) **Sanguine Shimmer** : « after 10 in-game minutes » : 10 minutes réelles (choisi) ou 10 minutes de l'horloge
+      du jeu (10 secondes réelles) ? Tout le Shimmer du monde change à la fois (le mod ne peut pas créer de liquide).
 
 - [ ] (03/12) **Unstable Calamity** : (1) « All other Godseeker mode bosses are able to be summoned » après elle : bloquer
       les boss d'après la Moon Lord (Profaned Guardians, Providence, Ceaseless Void...) tant qu'elle n'est pas vaincue ?

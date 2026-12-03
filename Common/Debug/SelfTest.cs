@@ -1023,6 +1023,12 @@ namespace CalamityFandom.Common.Debug
             Expect(Common.Taming.TamingSystem.Get(Content.NPCs.UnstableCalamity.TheCalamity.TamingKey) != null, "Taming de The Calamity");
             Expect(WikiRecipes.ResolveItem("Calamitous Certificate EX") == ModContent.ItemType<Content.Items.Misc.CalamitousCertificateEX>(), "Calamitous Certificate EX par son nom");
             Expect(WikiLoot.Added.Any(a => a.npc == ModContent.NPCType<Content.NPCs.UnstableCalamity.UnstableCalamity>() && a.what.Contains("Certificate EX")), "Unstable Calamity lâche le Certificate EX");
+            // Sanguine Shimmer (03/12) : transmutations spéciales résolues, recette de la Flower of Happiness
+            Expect(Common.Shimmer.SanguineShimmer.Special.Count == 2, $"Sanguine Shimmer : 2 transmutations spéciales ({Common.Shimmer.SanguineShimmer.Special.Count})");
+            Expect(Common.Shimmer.SanguineShimmer.Special.TryGetValue(ModContent.ItemType<Content.Items.Accessories.Lot1203.FlowerofHappiness>(), out int dead)
+                && dead == ModContent.ItemType<Content.Items.Accessories.Lot1203.Deadflower>(), "Sanguine Shimmer : Flower of Happiness → Deadflower");
+            Expect(Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == ModContent.ItemType<Content.Items.Accessories.Lot1203.FlowerofHappiness>()), "recette de la Flower of Happiness");
+            Expect(ItemID.Sets.ShimmerTransformToItem[ModContent.ItemType<Content.Items.Accessories.Lot1203.Deadflower>()] == ModContent.ItemType<Content.Items.Accessories.Lot1203.FlowerofHappiness>(), "Shimmer : Deadflower → Flower of Happiness");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");

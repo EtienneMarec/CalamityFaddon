@@ -540,6 +540,14 @@ namespace CalamityFandom.Common.WikiData
                 recipe.AddCondition(Condition.NearWater);
         }
 
+        /// <summary>Transmutations de la Sanguine Shimmer (Common/Shimmer/SanguineShimmer.cs) : noms du wiki.</summary>
+        public static IEnumerable<(string from, string to)> SanguineShimmer()
+        {
+            foreach (var s in data.Shimmer)
+                if (FandomMode.Applies(s.Modes) && Normalize(s.Station ?? "") == "sanguine shimmer")
+                    yield return (s.From, s.To);
+        }
+
         private static void ApplyShimmer()
         {
             foreach (var s in data.Shimmer)

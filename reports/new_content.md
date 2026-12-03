@@ -1568,8 +1568,8 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 
 ## Equipment (2)
 
-- [ ] Deadflower — addon: Calamity: Tales of the Aquatic
-- [ ] Flower of Happiness — addon: Calamity: Tales of the Aquatic
+- [x] Deadflower — addon: Calamity: Tales of the Aquatic
+- [x] Flower of Happiness — addon: Calamity: Tales of the Aquatic
 
 ## Challenge (2)
 

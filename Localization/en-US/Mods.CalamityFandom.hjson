@@ -6671,6 +6671,25 @@ Items: {
 		DisplayName: Calamitous Certificate EX
 		Tooltip: A certificate with the power of many wars. Use to summon The Unstable Calamity.
 	}
+
+	FlowerofHappiness: {
+		DisplayName: Flower of Happiness
+		Tooltip:
+			'''
+			5% increased max health
+			'You feel pure happiness just by having it by your side'
+			'''
+	}
+
+	Deadflower: {
+		DisplayName: Deadflower
+		Tooltip:
+			'''
+			5% increased damage
+			Striking an enemy emits a blood projectile
+			'Fulfilling your sadistic desires makes you as crazy as you're happy'
+			'''
+	}
 }
 
 Projectiles: {
@@ -7687,6 +7706,10 @@ Projectiles: {
 	}
 	CalamityLaserWarning: {
 		DisplayName: Calamity Laser
+	}
+
+	DeadflowerBlood: {
+		DisplayName: Blood
 	}
 }
 
@@ -10086,6 +10109,11 @@ GiantSkeletonEvent: {
 Ogswarm: {
 	Start: The Gogscules are in full bloom!
 	End: The Gogscules have wilted.
+}
+
+SanguineShimmer: {
+	Start: The shimmer is tainted with blood...
+	End: The shimmer runs clear again.
 }
 
 Keybinds: {

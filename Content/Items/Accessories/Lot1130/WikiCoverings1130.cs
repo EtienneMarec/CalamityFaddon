@@ -20,8 +20,8 @@ using Terraria.Localization;
 using Terraria.ModLoader;
 
 // Lot du 30/11 (3) : coverings du wiki (pages d'addons traitées comme les autres, règle du 29/10). Valeurs des infobox ;
-// les deux modes. Sources absentes (TODO) : Sanguine Shimmer (Sanguined Catarachedrae), pêche de la Catarachedrae et de
-// l'Eternal Pillow ; recettes du wiki (WikiRecipes).
+// les deux modes. Sources absentes (TODO) : pêche de la Catarachedrae et de l'Eternal Pillow ; recettes du wiki
+// (WikiRecipes). Sanguine Shimmer (Sanguined Catarachedrae) : Common/Shimmer/SanguineShimmer.cs (03/12).
 
 namespace CalamityFandom.Content.Items.Accessories.Lot1130
 {
@@ -106,7 +106,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1130
     /// dedans ; cliquer sur un ennemi lui fait 1 dégât (sans classe, traverse 3 ennemis, recul) et 1 s d'Hemophilia de plus
     /// (10 s au plus, 3 ennemis par joueur, 3 clics par seconde et par ennemi) ; le joueur gagne autant de défense que les
     /// ennemis en perdent. Lâchée (1 %) par les ennemis de la Blood Moon après le Hive Mind ou les Perforators, en
-    /// Revengeance. Jetée dans le Shimmer : Drained Catarachedrae.
+    /// Revengeance. Jetée dans le Shimmer : Drained Catarachedrae, et le Shimmer devient sanguin (SanguineShimmer).
     /// </summary>
     public class Catarachedrae : Covering1130
     {
@@ -142,7 +142,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1130
     /// Wiki : Sanguined Catarachedrae.txt — un ennemi touché saigne 4 s (6 dégâts par seconde, 5 fois au plus) ; au 6e coup,
     /// explosion de sang de 2 blocs (50 dégâts, 80 en vraie mêlée, 20 par un sbire, bonus de la meilleure classe), Slow et
     /// Obstructed 5 s. Le saignement n'est pas un debuff (il touche même les ennemis immunisés). Source : la Sanguine
-    /// Shimmer (TODO).
+    /// Shimmer (Common/Shimmer/SanguineShimmer.cs).
     /// </summary>
     public class SanguinedCatarachedrae : Covering1130
     {

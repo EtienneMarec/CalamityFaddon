@@ -23664,6 +23664,28 @@
    "page": "Recipes_By Hand_register.txt"
   },
   {
+   "result": "Flower of Happiness",
+   "amount": 1,
+   "stations": [
+    "By Hand"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Sunflower"
+     ],
+     "stack": 1
+    },
+    {
+     "items": [
+      "Fallen Star"
+     ],
+     "stack": 5
+    }
+   ],
+   "page": "Recipes_By Hand_register.txt"
+  },
+  {
    "result": "Condensed Acid",
    "amount": 1,
    "stations": [
