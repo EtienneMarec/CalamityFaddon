@@ -6237,6 +6237,164 @@ Items: {
 		DisplayName: Death Candle
 		Tooltip: Used to make enemies come to you in droves
 	}
+
+	Innovation: {
+		DisplayName: Innovation
+		Tooltip: Associated with the Wulfrum Excavator
+	}
+
+	Aeroscript: {
+		DisplayName: Aeroscript
+		Tooltip:
+			'''
+			Increases jump height and speed by 13%
+			Increases fall resistance by 30 blocks
+			-3 defense and a floaty effect
+			'''
+	}
+
+	StickyParchment: {
+		DisplayName: Sticky Parchment
+		Tooltip:
+			'''
+			All surfaces behave like Frozen Slime Blocks
+			-7 defense and you are always Slimed
+			'''
+	}
+
+	ScrollofNight: {
+		DisplayName: Scroll of Night
+		Tooltip:
+			'''
+			Press the Scroll Ability key to increase damage by 50% and critical strike chance by 25%
+			but lose 65% of your defense, 5% damage reduction, all natural life regen and get Vaporfied for 10 seconds
+			1 minute cooldown
+			'''
+	}
+
+	ScrollofLight: {
+		DisplayName: Scroll of Light
+		Tooltip:
+			'''
+			Press the Scroll Ability key to increase damage reduction by 10%, defense by 65 and grant life regen like Honey
+			but lose 30% damage, 20% critical strike chance and get Dazed for 10 seconds
+			1 minute cooldown
+			'''
+	}
+
+	WovenFragmentsoftheClone: {
+		DisplayName: Woven Fragments of the Clone
+		Tooltip: Associated with Calamitas
+	}
+
+	Troposphere: {
+		DisplayName: Troposphere
+		Tooltip: Associated with Plantera
+	}
+
+	TheBlackDeath: {
+		DisplayName: The Black Death
+		Tooltip: Associated with The Plaguebringer Goliath
+	}
+
+	Abzu: {
+		DisplayName: Abzu
+		Tooltip:
+			'''
+			Grants a bubble that greatly reduces breath loss in the Abyss and gives a large amount of light
+			Getting hit pops the bubble for 25 seconds
+			'''
+	}
+
+	MainSequence: {
+		DisplayName: Main Sequence
+		Tooltip: Associated with Astrum Deus
+	}
+
+	Selene: {
+		DisplayName: Selene
+		Tooltip: Associated with the Blood Moon
+	}
+
+	ElysianScrawl: {
+		DisplayName: Elysian Scrawl
+		Tooltip:
+			'''
+			Accelerates you until you hit a block, take damage or reach 1,500 mph
+			Reaching 850 mph inflicts Holy Inferno
+			'''
+	}
+
+	SacrificialWritings: {
+		DisplayName: Sacrificial Writings
+		Tooltip: Associated with the Ravager
+	}
+
+	TheVoidlands: {
+		DisplayName: The Voidlands
+		Tooltip:
+			'''
+			Press the Scroll Ability key to dash towards the cursor, invulnerable
+			7 second cooldown
+			'''
+	}
+
+	CarbonFiberFabric: {
+		DisplayName: Carbon Fiber Fabric
+		Tooltip: Effects of Abzu and Main Sequence
+	}
+
+	Stratosphere: {
+		DisplayName: Stratosphere
+		Tooltip: Effects of Troposphere
+	}
+
+	ViralPaper: {
+		DisplayName: Viral Paper
+		Tooltip: Associated with Profusion, the Viral God
+	}
+
+	Edda: {
+		DisplayName: Edda
+		Tooltip:
+			'''
+			Press the Scroll Ability key to open a portal at the cursor
+			After 1.5 seconds you teleport to it, exploding into fireballs, and get Chaos State for 20 seconds
+			'''
+	}
+
+	SicklyParchment: {
+		DisplayName: Sickly Parchment
+		Tooltip:
+			'''
+			Completely removes all momentum
+			-35% defense
+			'''
+	}
+
+	ScrollofRebirth: {
+		DisplayName: Scroll of Rebirth
+		Tooltip:
+			'''
+			A fatal hit revives you with 150 health instead
+			120 second cooldown
+			'''
+	}
+
+	Emperor: {
+		DisplayName: Emperor
+		Tooltip: Effects of Aeroscript, The Voidlands and Innovation
+	}
+
+	WovenFragmentsofDestruction: {
+		DisplayName: Woven Fragments of Destruction
+		Tooltip: Effects of Woven Fragments of the Clone and Selene
+	}
+
+	WritingsoftheCreator: {
+		DisplayName: Writings of the Creator
+		Tooltip: Effects of Carbon Fiber Fabric, Emperor, Edda, Scroll of Rebirth, Sickly Parchment, Stratosphere, Viral Paper and Woven Fragments of Destruction
+	}
 }
 
 Projectiles: {
@@ -9270,7 +9428,14 @@ ReaverLegacy: {
 
 FlahiumDecay: Decays into Decayed Flahium in {0} minutes
 
+Scrolls: {
+	Active: Active (use to turn off)
+	Inactive: Inactive (use to turn on; up to 2 scrolls; with 2, positive effects are weaker and negative effects stronger)
+	Wip: "Effect: work in progress (wiki)"
+}
+
 Keybinds: {
+	ScrollAbility.DisplayName: Scroll Ability
 	ButcherMachete.DisplayName: Machete
 	ExoChairSpeedUp.DisplayName: Exo Chair Speed Up
 	RegeterrenceDestroy.DisplayName: Destroy

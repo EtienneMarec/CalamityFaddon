@@ -914,6 +914,20 @@ Lot du 03/12 (21) : Death Candle, Demon Potion, Water Candle
       d'elle : buff « Death Candle », beaucoup plus d'ennemis (comme la Demon Potion)
 - [ ] Full Fandom : la Death Candle n'a pas de recette
 
+## 52. Lot du 03/12 (22) : parchemins
+
+Lot du 03/12 (22) : Scroll Press, Blank Scroll, Aeroscript, Sticky Parchment, Scroll of Night, Scroll of Light, Abzu, Elysian Scrawl, The Voidlands, Edda, Sickly Parchment, Scroll of Rebirth, Emperor
+
+- [ ] Utiliser un parchemin l'active (icône à gauche de la vie), le réutiliser le coupe ; deux au plus (le 3e remplace le
+      plus ancien) ; à deux, effets positifs plus faibles et négatifs plus forts
+- [ ] Aeroscript (saut, chute, Warped), Sticky Parchment (glisse, Slimed, -7 défense), Sickly Parchment (arrêt et départ
+      immédiats, -35 % défense)
+- [ ] Touche Scroll Ability (Z) : Scroll of Night (+50 % dégâts 10 s, Vaporfied), Scroll of Light (+65 défense 10 s,
+      Dazed), The Voidlands (ruée invulnérable), Edda (portail puis téléportation, boules de feu, Chaos State)
+- [ ] Elysian Scrawl : en courant, on accélère sans fin jusqu'à un mur ; très vite : Holy Inferno
+- [ ] Abzu : grande lumière, souffle qui baisse beaucoup moins dans l'Abyss ; un coup l'éteint 25 s
+- [ ] Scroll of Rebirth : un coup mortel laisse à 150 PV (une fois toutes les 2 min)
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (03/12) **Objets cités sans page** : deux fonctionnements (A/B) par objet dans `docs/OBJETS_CITES.md` (matériaux,

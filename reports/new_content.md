@@ -1647,7 +1647,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 
 ## Scroll (1)
 
-- [ ] Scrolls — stub; addon: Deimos, the Starborn Princess
+- [x] Scrolls — stub; addon: Deimos, the Starborn Princess
 
 ## Bar (1)
 

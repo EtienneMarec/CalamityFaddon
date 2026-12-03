@@ -3622,6 +3622,36 @@ Rat, Xun'Bakyr de l'Eternal Pillow) avec leurs pouvoirs d'origine, à 550 dégâ
   = l'Evil de la Demon Potion (apparitions ×11, sans cumul) ; Water Candle + Demon Potion à la Demon Altar ; 20 argent,
   rareté 4.
 
+### Parchemins (03/12, page *Scrolls*, `Content/Items/Scrolls/Scrolls.cs`)
+
+Page de groupe (addon Deimos, inventé par le Fandom : rien dans le code d'EverquartzAdventure) : 23 parchemins,
+fabriqués à la Scroll Press (recettes du wiki), activés ou coupés à l'usage, deux au plus ; à deux, les effets positifs
+×0,85 et les négatifs ×1,3 (les valeurs entre crochets de la page suivent ces facteurs). Deux indicateurs (images du
+wiki) à gauche de la barre de vie. Touche « Scroll Ability » (Z). Les deux modes.
+
+- Effets de la page : Aeroscript, Sticky Parchment, Scroll of Night, Scroll of Light, Abzu, Elysian Scrawl, The
+  Voidlands, Edda, Sickly Parchment, Scroll of Rebirth ; parchemins composés = union des effets (Emperor, Carbon Fiber
+  Fabric, Stratosphere, Woven Fragments of Destruction, Writings of the Creator).
+- Les 8 effets « WIP » (Innovation, Woven Fragments of the Clone, Troposphere, The Black Death, Main Sequence, Selene,
+  Sacrificial Writings, Viral Paper) : objets sans effet (infobulle « work in progress »), propositions A/B dans
+  `docs/OBJETS_CITES.md`, section 5.
+- [choix] Un troisième parchemin remplace le plus ancien. Actifs sauvegardés avec le joueur.
+- [choix] Aeroscript : vitesse de saut +13 %, chute +30 blocs, Warped (debuff de Calamity) en continu.
+- [choix] Sticky Parchment : au sol, glisse comme sur le Frozen Slime Block ; Slimed en continu.
+- [choix] Scroll of Night / Light : l'effet dure 10 s (la durée du debuff), recharge 1 min chacun ; « all natural life
+  regen » = régénération positive à 0 ; Light : +2 de régénération (Honey).
+- [choix] Abzu : dans l'Abyss, 2 points de souffle rendus sur 3 perdus ; lumière forte ; un coup l'éteint 25 s.
+- [choix] Elysian Scrawl : en courant dans une direction, la vitesse ×1,0125 par image (×1,010625 à deux) jusqu'à
+  1 500 mph (1 050) ; arrêt au premier bloc, au premier coup ou en lâchant la direction. Au-delà de 850 mph (595) :
+  Holy Inferno de Calamity (dégâts qui montent tant qu'il dure, jusqu'à 100 PV/s), au lieu de dégâts qui montent avec
+  la vitesse.
+- [choix] The Voidlands : ruée de 0,2 s à 24 px/image vers le curseur, invulnérable.
+- [choix] Edda : 8 boules de feu (150 dégâts, bonus du joueur) à l'arrivée ; Chaos State de Terraria (celle de la Rod of
+  Discord) 20 s (26 à deux).
+- [choix] Sickly Parchment : accélération et freinage ×50 (départ et arrêt immédiats), -35 % de défense (multiplicateur).
+- [choix] Scroll of Rebirth : avant la mort, remonte à 150 PV (128 à deux), invincible 2 s ; recharge 120 s (156).
+- [choix] Prix : rareté × 2 or (pas dans la page).
+
 ### Blocs fabriqués (20/11, `tools/gen_items.py`)
 
 - **[technique]** Les blocs qu'une recette du wiki fabrique et dont le wiki montre le bloc posé sont générés comme les

@@ -909,6 +909,14 @@ namespace CalamityFandom.Common.Debug
             // Coverings (01/12, lot 11)
             foreach (string w in new[] { "Determination Breaker", "Brain of the Legendary", "Jewel Core", "Void Artifact", "Butcher's Glove" })
                 Expect(WikiRecipes.ResolveItem(w) > 0, $"{w} trouvable par son nom");
+            // Parchemins (03/12, page Scrolls) : 23 objets, recettes de la Scroll Press
+            var scrolls = Mod.GetContent<ModItem>().OfType<Content.Items.Scrolls.ScrollItem>().ToList();
+            Expect(scrolls.Count == 23, $"parchemins : {scrolls.Count}");
+            foreach (string w in new[] { "Aeroscript", "Scroll of Night", "Scroll of Rebirth", "Writings of the Creator", "Carbon Fiber Fabric" })
+                Expect(WikiRecipes.ResolveItem(w) > 0, $"{w} trouvable par son nom");
+            int scrollRecipes = scrolls.Count(sc => Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == sc.Type));
+            Report($"parchemins fabricables : {scrollRecipes}/{scrolls.Count}");
+            Expect(scrollRecipes >= 10, $"au moins 10 parchemins fabricables ({scrollRecipes})");
             // Objets cités sans page (règle du 03/12) : Calamity++ seulement (Death Candle)
             int deathCandle = ModContent.ItemType<Content.Items.CalamityPlus.DeathCandle>();
             Expect(Common.Modes.FullFandomHiding.PlusOnlyItems.Contains(deathCandle), "Death Candle marquée Calamity++ seulement");
