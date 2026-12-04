@@ -808,11 +808,15 @@ l'effet, vulnérable = 200 %). Tout le reste est un choix, réglable dans `Commo
 - **[choix]** (04/12) **PNJ nommés autrement en jeu** (`tools/glossary.json` → `npcAliases`, lu par `gen_elements.py`
   puis `gen_loot.py`) : Goblin Summoner = Goblin Warlock (nom de Terraria 1.4.4 : Burning Strife et The First
   Shadowflame ne tombaient pas) ; pages de groupe → le PNJ qui porte le butin dans Calamity : Profaned Guardians =
-  Guardian Commander, The Perforators = The Perforator Hive ; Supreme Catastrophe = Catastrophe. Pas faits : The Twins
-  et Leviathan and Anahita (butin au dernier des deux tués : il faudrait la condition du jeu), Sad / Angry / Happy
+  Guardian Commander, The Perforators = The Perforator Hive ; Supreme Catastrophe = Catastrophe. Pas faits : Sad / Angry / Happy
   Phantom Spirit (un seul Phantom Spirit en jeu). La liste des PNJ introuvables est maintenant dans
   `reports/loot_applied.md`. Conséquence en Full Fandom : la règle « drops hors wiki retirés » s'applique aussi à ces
   PNJ (4 drops de plus retirés).
+- **[choix]** (04/12) **Boss en plusieurs PNJ** (`tools/glossary.json` → `lastStanding`) : The Twins (Retinazer,
+  Spazmatism) et Leviathan and Anahita (The Leviathan, Anahita). Le butin de la page est ajouté aux deux PNJ, chaque drop
+  conditionné à « aucun autre PNJ du groupe en vie » (`LastStandingCondition`, comme MissingTwin de Terraria et
+  `LastAnLStanding` de Calamity) : il tombe une seule fois, sur le dernier tué. Le sac au trésor reste celui du jeu. En Full Fandom, les drops du Leviathan et d'Anahita absents de
+  la page sont retirés comme ailleurs (6 de plus) ; The Twins n'a pas de page (butin tiré des pages d'objets) : rien retiré.
 
 ## 8. Contenu créé ou porté
 

@@ -90,6 +90,12 @@
     "Profaned Guardian": ["Providence Offense", "Providence Defender", "Providence Healer"],
     "Profaned Guardians": ["Guardian Commander"],
     "The Perforators": ["The Perforator Hive"],
-    "Goblin Summoner": ["Goblin Warlock"]
+    "Goblin Summoner": ["Goblin Warlock"],
+    "The Twins": ["Retinazer", "Spazmatism"],
+    "Leviathan and Anahita": ["The Leviathan", "Anahita"]
+  },
+  "lastStanding": {
+    "_doc": "Pages de boss en plusieurs PNJ (npcAliases) dont le butin tombe sur le dernier tué, comme dans le jeu (tools/gen_loot.py -> WikiLoot).",
+    "pages": ["The Twins", "Leviathan and Anahita"]
   }
 }

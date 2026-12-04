@@ -1399,6 +1399,13 @@ namespace CalamityFandom.Common.Debug
             Expect(Drops(NPCID.GoblinSummoner, "Burning Strife"), "Goblin Warlock (Goblin Summoner du wiki) lâche Burning Strife");
             Expect(Drops(ModContent.NPCType<CalamityMod.NPCs.ProfanedGuardians.ProfanedGuardianCommander>(), "Profaned Core"), "Guardian Commander (Profaned Guardians) lâche Profaned Core");
             Expect(!WikiLoot.MissingNPCs.Contains("Goblin Summoner") && !WikiLoot.MissingNPCs.Contains("The Perforators"), "butin : Goblin Summoner et The Perforators trouvés");
+            // Boss en plusieurs PNJ (04/12, glossary.json -> lastStanding) : butin de la page sur chacun, au dernier tué
+            int leviathan = ModContent.NPCType<CalamityMod.NPCs.Leviathan.Leviathan>(), anahita = ModContent.NPCType<CalamityMod.NPCs.Leviathan.Anahita>();
+            Expect(Drops(NPCID.Retinazer, "Arbalest") && Drops(NPCID.Spazmatism, "Arbalest"), "The Twins : Arbalest sur Retinazer et Spazmatism");
+            Expect(Drops(leviathan, "Crocodile Scale") && Drops(anahita, "Crocodile Scale"), "Leviathan and Anahita : Crocodile Scale sur les deux");
+            Expect(!WikiLoot.MissingNPCs.Contains("The Twins") && !WikiLoot.MissingNPCs.Contains("Leviathan and Anahita"), "butin : The Twins et Leviathan and Anahita trouvés");
+            Expect(Main.ItemDropsDB.GetRulesForNPCID(NPCID.Retinazer, false).OfType<LeadingConditionRule>().Any(r => r.condition is WikiData.LastStandingCondition),
+                "The Twins : butin du wiki conditionné au dernier en vie");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");

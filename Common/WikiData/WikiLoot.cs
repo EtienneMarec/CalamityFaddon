@@ -189,6 +189,8 @@ namespace CalamityFandom.Common.WikiData
             /// <summary>Page « Treasure Bag » : titre du boss -> sac et contenu.</summary>
             public Dictionary<string, BagData> Bags { get; set; } = new();
             public Dictionary<string, List<string>> Aliases { get; set; } = new();
+            /// <summary>Pages de boss en plusieurs PNJ (The Twins...) : butin sur chacun, donné par le dernier tué.</summary>
+            public List<string> LastStanding { get; set; } = new();
             /// <summary>Anciens noms d'objets (redirections du wiki, renommages) : « Victory Shard » -> Conquest Fragment.</summary>
             public Dictionary<string, string> ItemAliases { get; set; } = new();
             /// <summary>Sources génériques des pages d'objets (« any Jungle enemy »).</summary>
@@ -250,6 +252,16 @@ namespace CalamityFandom.Common.WikiData
                 var visible = types.Where(t => !(NPCID.Sets.NPCBestiaryDrawOffset.TryGetValue(t, out var draw) && draw.Hide)).ToList();
                 if (visible.Count > 0)
                     types = visible;
+                if (data.LastStanding.Contains(title) && types.Count > 1)
+                {
+                    // [choix] Comme les Twins de Terraria et Leviathan / Anahita dans Calamity : chaque PNJ a le butin de la
+                    // page, qui ne tombe que s'il n'en reste aucun autre en vie
+                    lastStandingGroup = types.ToArray();
+                    foreach (int member in types)
+                        ApplyToNPC(member, npcData);
+                    lastStandingGroup = null;
+                    continue;
+                }
                 if (IsVariantFamily(types))
                 {
                     foreach (int variant in types)
@@ -326,8 +338,15 @@ namespace CalamityFandom.Common.WikiData
             return leading;
         }
 
+        private static int[] lastStandingGroup;
+
         private static void RegisterNPC(int npc, IItemDropRule rule, string what)
         {
+            if (lastStandingGroup != null)
+            {
+                rule = When(new LastStandingCondition(lastStandingGroup), rule);
+                what += " [dernier en vie]";
+            }
             Main.ItemDropsDB.RegisterToNPC(npc, rule);
             Added.Add((npc, rule, what));
         }
@@ -630,5 +649,25 @@ namespace CalamityFandom.Common.WikiData
                 sb.AppendLine($"- {item} — {count}");
             File.WriteAllText(Path.Combine(folder, "loot_applied.md"), sb.ToString());
         }
+    }
+
+    /// <summary>Le PNJ qui meurt est le dernier de son groupe encore en vie (The Twins, Leviathan et Anahita).</summary>
+    public class LastStandingCondition : IItemDropRuleCondition
+    {
+        private readonly int[] group;
+
+        public LastStandingCondition(int[] group) => this.group = group;
+
+        public bool CanDrop(DropAttemptInfo info)
+        {
+            foreach (NPC other in Main.ActiveNPCs)
+                if (info.npc != null && other.whoAmI != info.npc.whoAmI && System.Array.IndexOf(group, other.type) >= 0 && other.life > 0)
+                    return false;
+            return true;
+        }
+
+        public bool CanShowItemDropInUI() => true;
+
+        public string GetConditionDescription() => null;
     }
 }

@@ -18018,8 +18018,20 @@
   ],
   "Goblin Summoner": [
    "Goblin Warlock"
+  ],
+  "The Twins": [
+   "Retinazer",
+   "Spazmatism"
+  ],
+  "Leviathan and Anahita": [
+   "The Leviathan",
+   "Anahita"
   ]
  },
+ "lastStanding": [
+  "The Twins",
+  "Leviathan and Anahita"
+ ],
  "itemAliases": {
   "Anahita Mask": "Boss Masks",
   "Anahita Trophy": "Trophies",

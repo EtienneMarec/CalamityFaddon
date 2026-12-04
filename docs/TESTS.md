@@ -1926,6 +1926,13 @@ Lot du 04/12 (90) : Martian Distress Beacon (après avoir vaincu The Starborn Mo
 - [ ] Profaned Guardians : butin de leur page sur le Guardian Commander (Profaned Core 90 %, Warbanner of the Sun 2 %...) ;
       The Perforator Hive : butin de la page The Perforators ; Catastrophe : 100 à 260 Catastrophe Clay Ore
 
+## 143. Lot du 04/12 (113) : butin des boss en plusieurs PNJ
+
+`/wikispawn Retinazer` puis `Spazmatism` ; `/wikispawn The Leviathan` puis `Anahita`
+
+- [ ] The Twins : Arbalest (10 %) ne peut tomber qu'au moment où le second œil meurt, jamais au premier
+- [ ] Leviathan and Anahita : butin de la page (Crocodile Scale...) au dernier des deux tués, une seule fois
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (03/12) **Town Slimes** : la page dit « three / {{fantag}} six » sans dire lesquels sont d'un addon. Les six sont

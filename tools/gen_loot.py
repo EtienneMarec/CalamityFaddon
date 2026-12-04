@@ -436,7 +436,10 @@ def main():
     item_aliases = {k: renames.get(v, v) for k, v in redirect_aliases(names).items()}
 
     with open(OUT, "w", encoding="utf-8") as f:
+        glossary = json.load(open(os.path.join(ROOT, "tools", "glossary.json"), encoding="utf-8"))
+        last_standing = [t for t in glossary.get("lastStanding", {}).get("pages", []) if t in npcs]
         json.dump({"_generated_by": "tools/gen_loot.py", "npcs": npcs, "bags": bags, "aliases": aliases,
+                   "lastStanding": last_standing,
                    "itemAliases": item_aliases, "generic": generic_drops},
                   f, ensure_ascii=False, indent=1)
     total = sum(len(v["drops"]) for v in npcs.values())
