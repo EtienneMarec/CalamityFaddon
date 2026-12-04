@@ -1881,6 +1881,14 @@ Lot du 04/12 (90) : Martian Distress Beacon (après avoir vaincu The Starborn Mo
 - [ ] Tuer 50 fois un de ces ennemis lâche sa bannière (l'Armored Digger : n'importe quel segment compte, une fois par ver)
 - [ ] Ogscule : se fabrique au Solidifier avec une Ogsculian Burrower Banner (recette du wiki, jusqu'ici introuvable)
 
+## 138. Lot du 04/12 (108) : bordures des blocs du wiki
+
+`/wikigive Arsenic Ore, Chaotic Brick, Aeroplate, Brinerack, Baronsand, Compressed Mana`
+
+- [ ] Les blocs posés ont des bordures sur les côtés à l'air (comme sur l'image « placed » de leur page) : bloc seul, ligne,
+      colonne, coins, trou au milieu d'un mur de blocs ; les côtés collés à un autre bloc du même type n'en ont pas ;
+      pentes et demi-blocs s'affichent sans trou (Brinerack et Baronsand du Baron Strait aussi, `/wikievent baron strait`)
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (03/12) **Town Slimes** : la page dit « three / {{fantag}} six » sans dire lesquels sont d'un addon. Les six sont

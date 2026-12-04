@@ -121,21 +121,60 @@ def placed_sprite(title):
     return path if os.path.exists(path) else None
 
 
+# Cases de la planche standard des blocs (WorldGen.TileFrame, vérifié sur les planches de Calamity) -> côtés exposés
+# (haut, bas, gauche, droite). Les autres cases (variantes de coins intérieurs, fusion avec la terre) reprennent le bloc
+# du milieu.
+FRAME_EXPOSURE = {}
+for _v in range(3):
+    FRAME_EXPOSURE[(1 + _v, 1)] = (0, 0, 0, 0)          # entouré
+    FRAME_EXPOSURE[(1 + _v, 0)] = (1, 0, 0, 0)          # bord du haut
+    FRAME_EXPOSURE[(1 + _v, 2)] = (0, 1, 0, 0)          # bord du bas
+    FRAME_EXPOSURE[(0, _v)] = (0, 0, 1, 0)              # bord gauche
+    FRAME_EXPOSURE[(4, _v)] = (0, 0, 0, 1)              # bord droit
+    FRAME_EXPOSURE[(2 * _v, 3)] = (1, 0, 1, 0)          # coin haut gauche
+    FRAME_EXPOSURE[(2 * _v + 1, 3)] = (1, 0, 0, 1)      # coin haut droit
+    FRAME_EXPOSURE[(2 * _v, 4)] = (0, 1, 1, 0)          # coin bas gauche
+    FRAME_EXPOSURE[(2 * _v + 1, 4)] = (0, 1, 0, 1)      # coin bas droit
+    FRAME_EXPOSURE[(5, _v)] = (0, 0, 1, 1)              # colonne
+    FRAME_EXPOSURE[(6 + _v, 4)] = (1, 1, 0, 0)          # ligne
+    FRAME_EXPOSURE[(6 + _v, 0)] = (1, 0, 1, 1)          # haut d'une colonne
+    FRAME_EXPOSURE[(6 + _v, 3)] = (0, 1, 1, 1)          # bas d'une colonne
+    FRAME_EXPOSURE[(9, _v)] = (1, 1, 1, 0)              # bout gauche d'une ligne
+    FRAME_EXPOSURE[(12, _v)] = (1, 1, 0, 1)             # bout droit d'une ligne
+    FRAME_EXPOSURE[(9 + _v, 3)] = (1, 1, 1, 1)          # bloc seul
+
+
+def framed_block(blocks, exposure):
+    """Case 16 × 16 d'un bloc aux côtés exposés donnés, faite de quatre quarts de 8 px : chaque quart vient du bloc de
+    l'image 3 × 3 du wiki qui a les mêmes côtés exposés de ce côté-là (coin, bord ou milieu)."""
+    top, bottom, left, right = exposure
+    cell = Image.new("RGBA", (16, 16), (0, 0, 0, 0))
+    for qx, qy, vert, horiz in ((0, 0, top, left), (1, 0, top, right), (0, 1, bottom, left), (1, 1, bottom, right)):
+        bx = (0 if qx == 0 else 2) if horiz else 1
+        by = (0 if qy == 0 else 2) if vert else 1
+        cell.paste(blocks[by][bx].crop((qx * 8, qy * 8, qx * 8 + 8, qy * 8 + 8)), (qx * 8, qy * 8))
+    return cell
+
+
 def build_tile(src, dest, bar):
-    """Texture de tuile tirée du bloc du milieu de l'image « (placed) » (sans bordures : décision du 31/10, à affiner).
-    Barre : une image 16 × 16 (tuile 1 × 1 comme les barres de métal). Bloc : planche standard 288 × 270 (cases de 18 px)
-    dont chaque case reprend ce bloc. Renvoie la couleur moyenne (carte)."""
+    """Texture de tuile tirée de l'image « (placed) » du wiki (3 × 3 blocs posés, avec leurs bordures).
+    Barre : le bloc du milieu, image 16 × 16 (tuile 1 × 1 comme les barres de métal). Bloc : planche standard 288 × 270
+    (cases de 18 px) ; chaque case est recomposée avec les bordures de l'image (coins, bords) selon ses côtés exposés
+    (FRAME_EXPOSURE), les cases sans équivalent reprennent le bloc du milieu. Renvoie la couleur moyenne (carte)."""
     img = Image.open(src)
     img = next(ImageSequence.Iterator(img)).convert("RGBA")
     tw, th = img.width // 3, img.height // 3
-    center = img.crop((tw, th, 2 * tw, 2 * th)).resize((16, 16), Image.NEAREST)
+    blocks = [[img.crop((x * tw, y * th, (x + 1) * tw, (y + 1) * th)).resize((16, 16), Image.NEAREST) for x in range(3)]
+              for y in range(3)]
+    center = blocks[1][1]
     if bar:
         center.save(dest, "PNG")
     else:
         sheet = Image.new("RGBA", (288, 270), (0, 0, 0, 0))
         for x in range(16):
             for y in range(15):
-                sheet.paste(center, (x * 18, y * 18))
+                exposure = FRAME_EXPOSURE.get((x, y))
+                sheet.paste(framed_block(blocks, exposure) if exposure else center, (x * 18, y * 18))
         sheet.save(dest, "PNG")
     pixels = [p for p in center.getdata() if p[3] > 128] or [(128, 128, 128, 255)]
     return [sum(p[i] for p in pixels) // len(pixels) for i in range(3)]

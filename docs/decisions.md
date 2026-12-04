@@ -679,11 +679,16 @@ l'effet, vulnérable = 200 %). Tout le reste est un choix, réglable dans `Commo
   Angelinite Ore, Sallowrack...), sauf s'il est seulement historique (Frigid Bar, « Historical content »).
 - **[choix]** (31/10) **Matériaux qui se posent** (`Content/Tiles/WikiTile.cs`, `Assets/WikiTiles/`) : les matériaux
   « Block » dont le wiki montre le bloc posé (image « (placed) », 3 × 3 blocs) se posent : 47 (44 blocs, 3 barres :
-  Flahium, Omnicidal Sludge, Verdantium). Texture = bloc du milieu de cette image ; les blocs sont pleins et
-  n'ont pas encore de bordures (toutes les cases de la planche sont ce bloc) ; les barres sont des tuiles 1 × 1
+  Flahium, Omnicidal Sludge, Verdantium). Texture = bloc du milieu de cette image ; les barres sont des tuiles 1 × 1
   posées comme les barres de métal du jeu (brillantes). Minerais (« Ore », « Slag », « Cluster ») visibles au
   Spelunker et au détecteur de métaux ; pas de pioche minimale (rien n'est généré dans le monde). Les 22 autres
   « Block » (Alloy Bar, Yharim Bar...) n'ont pas d'image posée sur le wiki : ils restent des matériaux.
+- **[choix]** (04/12) **Bordures des blocs posés** (`tools/gen_items.py`, `build_tile`) : la planche de chaque bloc est
+  recomposée depuis l'image 3 × 3 du wiki, qui montre les vrais coins et bords : chaque case de la planche standard de
+  Terraria est faite de quatre quarts de 8 px, pris au bloc de l'image qui a les mêmes côtés exposés (coin, bord ou
+  milieu). Les blocs seuls, colonnes, lignes et trous ont donc leurs bordures. Une seule variante par case (l'image n'en
+  montre qu'une) ; les motifs qui couvrent les 3 × 3 blocs (Aeroplate, Chaotic Brick) se répètent par quarts ; pas de
+  coins intérieurs ni de fusion avec la terre (cases du bloc du milieu). Les murs restent sans bordures.
 
 - **[choix]** (02/11) **Murs du wiki** (`Content/Tiles/WikiWall.cs`, `Assets/WikiWalls/`) : tout mur dont le wiki montre
   l'image « (placed) » devient un objet qui pose un mur (8 : Abandoned Bronze Wall, Aeroplate Wall, Chaotic Brick Wall, Mossy Gravel Wall,
