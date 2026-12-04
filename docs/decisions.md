@@ -5271,6 +5271,9 @@ dans un monde Crimson (pages).
   il se calme si le joueur meurt ou s'éloigne à plus de 250 blocs.
 - **[technique]** Épines : textures de la Vilethorn teintées couleur Pearlwood (pas d'image sur le wiki), dégâts sur
   toute la longueur.
+- **Crackling** (lot 123, `Crackling.cs`, classe dédiée à la place de l'ennemi générique qui apparaissait seul) :
+  seulement appelé par l'Ent ; flotte vers le joueur, s'arrête quand celui-ci est tourné vers lui ; invincible tant que
+  son Ent vit (légèrement doré), meurt 1 s après lui. **[choix]** 4 px/image à travers les blocs.
 
 ### Plague Emperor (04/12, `Content/NPCs/PlagueEmperor/PlagueEmperor.cs`)
 

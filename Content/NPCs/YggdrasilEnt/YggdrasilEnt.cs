@@ -112,9 +112,8 @@ namespace CalamityFandom.Content.NPCs.YggdrasilEnt
             if (low && NPC.ai[2] == 0f)
             {
                 NPC.ai[2] = 1f;
-                if (ModContent.TryFind<ModNPC>("CalamityFandom", "Crackling", out var crackling))
-                    for (int i = 0; i < 3; i++)
-                        NPC.NewNPC(NPC.GetSource_FromAI(), (int)NPC.Center.X + (i - 1) * 80, (int)NPC.Center.Y, crackling.Type);
+                for (int i = 0; i < 3; i++)
+                    NPC.NewNPC(NPC.GetSource_FromAI(), (int)NPC.Center.X + (i - 1) * 80, (int)NPC.Center.Y, ModContent.NPCType<Crackling>(), 0, NPC.whoAmI + 1);
                 SoundEngine.PlaySound(SoundID.Roar, NPC.Center);
             }
             if (++NPC.ai[1] >= (low ? 30f : 45f))

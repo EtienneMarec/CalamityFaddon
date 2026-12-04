@@ -1441,7 +1441,8 @@ namespace CalamityFandom.Common.Debug
             int ent = ModContent.NPCType<Content.NPCs.YggdrasilEnt.YggdrasilEnt>();
             Expect(WikiNames.FindNPCs("Yggdrasil Ent").SequenceEqual(new[] { ent }) && Drops(ent, "Profaned Shard")
                 && !ElementData.UnresolvedNPCs.Contains("Yggdrasil Ent"), "Yggdrasil Ent : PNJ unique, Profaned Shard, éléments");
-            Expect(ModContent.TryFind<ModNPC>("CalamityFandom", "Crackling", out _), "Crackling (renforts du Yggdrasil Ent)");
+            Expect(ModContent.TryFind<ModNPC>("CalamityFandom", "Crackling", out var crackling) && crackling is Content.NPCs.YggdrasilEnt.Crackling
+                && !ElementData.UnresolvedNPCs.Contains("Crackling"), "Crackling : classe dédiée (renforts du Yggdrasil Ent), éléments");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");

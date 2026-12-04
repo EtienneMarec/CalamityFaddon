@@ -10944,6 +10944,10 @@ NPCs: {
 	YggdrasilEnt: {
 		DisplayName: Yggdrasil Ent
 	}
+
+	Crackling: {
+		DisplayName: Crackling
+	}
 }
 
 Proficiency: {

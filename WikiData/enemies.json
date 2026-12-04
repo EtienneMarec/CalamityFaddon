@@ -446,28 +446,6 @@
    "night": false
   },
   {
-   "name": "Crackling",
-   "displayName": "Crackling",
-   "page": "Crackling.txt",
-   "width": 90,
-   "height": 156,
-   "frames": 1,
-   "ai": "fighter",
-   "life": 99999,
-   "damage": 90,
-   "defense": 0,
-   "knockBackResist": 1.0,
-   "money": 0,
-   "debuff": "Holy Flames",
-   "debuffSeconds": 6,
-   "zones": [
-    "hallow"
-   ],
-   "hardmode": true,
-   "postml": true,
-   "night": false
-  },
-  {
    "name": "CrimsonKaiju",
    "displayName": "Crimson Kaiju",
    "page": "Crimson Kaiju.txt",

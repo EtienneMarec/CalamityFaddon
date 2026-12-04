@@ -1970,6 +1970,8 @@ Lot du 04/12 (114) : Flame Cube, Exo Box, Plague Station
 
 - [ ] Immobile ; le frapper (ou avoir une Bloody Vein équipée) : longues épines claires qui arrivent de hors de l'écran,
       Holy Flames au contact ; sous la moitié de sa vie, trois Crackling ; butin : Profaned Shard, Pearlwood...
+- [ ] (lot 123) Crackling : invincibles tant que l'Ent vit, immobiles quand on les regarde, avancent quand on leur
+      tourne le dos ; ils meurent une seconde après l'Ent ; plus de Crackling apparus seuls dans le Hallow
 
 ## Décisions en attente (pas des tests)
 
