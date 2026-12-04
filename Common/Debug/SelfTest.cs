@@ -1411,6 +1411,9 @@ namespace CalamityFandom.Common.Debug
             Expect(Lang.GetNPCNameValue(ModContent.NPCType<CalamityMod.NPCs.Yharon.Yharon>()) == "Jungle Dragon, Yharon", "Yharon = Jungle Dragon, Yharon");
             Expect(ElementData.UnresolvedNPCs.All(t => !t.StartsWith("Jungle Dragon")) && !WikiLoot.MissingNPCs.Any(t => t.StartsWith("Jungle Dragon")),
                 "Jungle Dragon, Yharon : éléments et butin trouvés");
+            // Ennemis du wiki sans la parenthèse de leur titre (04/12) : Crown Jewel (enemy) -> Crown Jewel
+            Expect(ModContent.TryFind<ModNPC>("CalamityFandom", "CrownJewelEnemy", out var crownJewel) && Lang.GetNPCNameValue(crownJewel.Type) == "Crown Jewel"
+                && !ElementData.UnresolvedNPCs.Contains("Crown Jewel (enemy)"), "Crown Jewel (ennemi) : nom sans « (enemy) », éléments trouvés");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");

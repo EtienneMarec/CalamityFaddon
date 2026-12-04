@@ -143,7 +143,9 @@ def main():
         text = clean_text(open(os.path.join(ROOT, "wiki", "Main", page["file"]), encoding="utf-8", errors="replace").read()).lower()
         enemies.append({
             "name": name,
-            "displayName": page["title"],
+            # Nom affiché sans la parenthèse de désambiguïsation du titre (« Crown Jewel (enemy) » -> « Crown Jewel ») ;
+            # le titre reste résolu par glossary.json -> npcAliases
+            "displayName": re.sub(r"\s*\((enemy|npc|boss)\)$", "", page["title"], flags=re.I),
             "page": page["file"],
             "width": w, "height": h, "frames": frames,
             "ai": ai_of(kind, f.get("ai")),

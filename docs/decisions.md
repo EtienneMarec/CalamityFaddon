@@ -70,6 +70,9 @@ Une page corrigée ou créée l'est directement dans `wiki/` (notre wiki, `docs/
   « Jungle Dragon, Yharon »).
   Même correction (04/12) pour les autres pages de contenu dont une redirection donne le vrai titre : « On Fire! »,
   « Drunk Princess' Drinks », « Trash Can (pet) », « 1.5.0.001 (music) » (rapports seulement, aucune donnée de jeu).
+- **[technique 04/12]** Ennemis du wiki générés (`gen_enemies.py`) : nom affiché sans la parenthèse de désambiguïsation
+  du titre (« Crown Jewel (enemy) » → **Crown Jewel**, comme dans son infobox) ; le titre reste résolu par
+  `glossary.json` → `npcAliases`.
 - **[choix 26/10]** Fruits de vie : **Hemagrape** = Blood Orange de 2022 = Sanguine Tangerine de Calamity, **Sambucus
   Fruit** = Elderberry = Tainted Cloudberry (infobulles identiques mot pour mot ; un changelog cite `[[Hemagrape|Blood
   Orange]]`). Renommages ajoutés au glossaire. La page « Elder Berry » (redirection d'Elderberry) décrit un autre objet,

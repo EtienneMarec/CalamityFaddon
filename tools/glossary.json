@@ -92,7 +92,8 @@
     "The Perforators": ["The Perforator Hive"],
     "Goblin Summoner": ["Goblin Warlock"],
     "The Twins": ["Retinazer", "Spazmatism"],
-    "Leviathan and Anahita": ["The Leviathan", "Anahita"]
+    "Leviathan and Anahita": ["The Leviathan", "Anahita"],
+    "Crown Jewel (enemy)": ["Crown Jewel"]
   },
   "lastStanding": {
     "_doc": "Pages de boss en plusieurs PNJ (npcAliases) dont le butin tombe sur le dernier tué, comme dans le jeu (tools/gen_loot.py -> WikiLoot).",
