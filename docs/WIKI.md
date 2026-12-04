@@ -128,9 +128,12 @@ la modification dans `wiki/`, ou `--force --only "Titre"`. **[technique]** C'est
 
 ### Mise en place sur Miraheze (une fois, par l'administrateur du wiki)
 
-1. **Special:ManageWiki/extensions** : ParserFunctions, Variables, DynamicPageList3, LabeledSectionTransclusion,
-   Scribunto, TabberNeue, Loops, Arrays, Cite, Math, InputBox (facultatifs : PortableInfobox, EmbedVideo : 2
-   utilisations chacun). Le décompte est dans `miraheze/report.md`.
+1. **Special:ManageWiki/extensions** (liste de Miraheze au 04/12) : DynamicPageList4 (remplace DPL3, même syntaxe ;
+   pas « DynamicPageList » de Wikimedia, incompatible), Labeled Section Transclusion, Arrays, Loops, TabberNeue, Math,
+   InputBox, Variables (rubrique « Others »), TimedMediaHandler (sons des PNJ) ; Cite et Portable Infobox sont déjà
+   actives ; facultatif : EmbedVideo (2 vidéos). ParserFunctions et Scribunto ne sont pas dans la liste : actives
+   d'office sur Miraheze. Ne pas activer DarkMode (inverse notre thème) ni Cargo (2 utilisations, réservé aux stewards).
+   Le décompte des besoins est dans `miraheze/report.md`.
 2. **Special:ManageWiki/settings** : fonctions de chaînes de ParserFunctions activées (`#sub`, `#pos`, `#explode`,
    `#replace`, `#len`) ; skin par défaut **Vector (legacy)** ; extensions de fichiers autorisées : ajouter `wav`, `ogg`,
    `mp3`, `webp` ; wiki public quand on veut l'ouvrir.
