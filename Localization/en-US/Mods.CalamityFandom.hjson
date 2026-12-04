@@ -7130,6 +7130,16 @@ Items: {
 		DisplayName: Gouda Job
 		Tooltip: it's a job that's a gouda job... pretty scary word isn't it
 	}
+
+	FlameCube: {
+		DisplayName: Flame Cube
+		Tooltip:
+			'''
+			Materializes a rather unstable but extraordinarily fast flying Brimstone Throne
+			Hold Exo Chair Speed Up while sitting in the throne to move faster
+			A gamer full of rage is the most dangerous of them all..
+			'''
+	}
 }
 
 Projectiles: {
@@ -9565,6 +9575,11 @@ Buffs: {
 		DisplayName: Dragon Acid
 		Description: Losing life, reduced movement speed
 	}
+
+	BrimthroneBuff: {
+		DisplayName: Brimthrone
+		Description: Riding a physics shattering throne
+	}
 }
 
 Modes: {
@@ -11797,6 +11812,8 @@ FullFandomHydra: {
 		Can be used once per boss battle
 		'''
 }
+
+FlameCube.Crash: "{0} crashed the Brimthrone at full speed."
 
 Keybinds: {
 	AbysscentGuard.DisplayName: Abysscent Guard

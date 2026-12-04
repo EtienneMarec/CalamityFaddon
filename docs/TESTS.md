@@ -1933,6 +1933,14 @@ Lot du 04/12 (90) : Martian Distress Beacon (après avoir vaincu The Starborn Mo
 - [ ] The Twins : Arbalest (10 %) ne peut tomber qu'au moment où le second œil meurt, jamais au premier
 - [ ] Leviathan and Anahita : butin de la page (Crocodile Scale...) au dernier des deux tués, une seule fois
 
+## 144. Lot du 04/12 (114) : Flame Cube
+
+Lot du 04/12 (114) : Flame Cube, Exo Box, Plague Station
+
+- [ ] Flame Cube : Brimthrone volant (51 mph au chronomètre par axe, 62 en diagonale) ; Maj gauche (Exo Chair Speed Up)
+      maintenue : accélère sans fin ; toucher un bloc au-delà de 80 mph tue. Exo Box au Brimstone Locus → Flame Cube
+- [ ] **Correction** Plague Station : 51 mph au chronomètre (la vitesse avait été doublée par erreur)
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (03/12) **Town Slimes** : la page dit « three / {{fantag}} six » sans dire lesquels sont d'un addon. Les six sont

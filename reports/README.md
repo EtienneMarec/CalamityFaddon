@@ -15,7 +15,7 @@ _Généré par `tools/wiki_index.py`, ne pas éditer à la main._
 | dont avec sprite trouvé | 1391 |
 | pages marquées addon / fantag | 778 |
 | pages de wiki/ modifiées ou créées par rapport au Fandom | 574 |
-| **pages implémentées dans le mod** | **1407** |
+| **pages implémentées dans le mod** | **1408** |
 
 ## Types d'infobox (contenu nouveau)
 

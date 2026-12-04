@@ -1550,7 +1550,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 ## Mount Summon (5)
 
 - [x] Discordian Sigil
-- [ ] Flame Cube — addon: Catalyst
+- [x] Flame Cube — addon: Catalyst
 - [ ] Mantis Leg Plate — addon: Calamity: Tales of the Aquatic
 - [x] Plague Station — addon: Catalyst
 - [x] Plagued Minecart — addon: Calamity: Community Remix

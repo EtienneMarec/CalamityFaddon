@@ -416,6 +416,8 @@ namespace CalamityFandom.Content.Items.Tools.Lot1130
                 t.Expect(EnchantmentManager.ItemUpgradeRelationship.TryGetValue(ItemID.RodofDiscord, out int result) && result == rod,
                     "Rod of Discord → Rod of Harmony (Exhume)");
                 t.Expect(EnchantmentManager.ItemUpgradeRelationship.ContainsValue(ModContent.ItemType<YharimsCurse>()), "Yharim's Gift → Yharim's Curse (Exhume)");
+                t.Expect(EnchantmentManager.ItemUpgradeRelationship.TryGetValue(ModContent.ItemType<CalamityMod.Items.Mounts.ExoThrone>(), out int cube)
+                    && cube == ModContent.ItemType<Mounts.FlameCube>(), "Exo Box → Flame Cube (Exhume)");
             });
         }
     }

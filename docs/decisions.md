@@ -3503,7 +3503,8 @@ Page Starborn Princess (et Divine Core, Deimos Plushie, Star Flare) ; les deux m
 
 Plague Station, Regeterrence, Deck of Souls, Skyalcon Spallation (noms introuvables de `reports/recipes.md`) ; les deux modes.
 
-- Plague Station : trône volant, 51 mph ≈ 20 px par image dans toutes les directions ; **[technique]** « Exo Chair Slow
+- Plague Station : trône volant, 51 mph ≈ 10 px par image dans toutes les directions (20 jusqu'au 04/12 : erreur de
+  conversion, 1 px par image ≈ 5,11 mph) ; **[technique]** « Exo Chair Slow
   Down » = la touche de Calamity, « Exo Chair Speed Up » = touche de ce mod (Calamity n'a que la première) ; traverse les
   liquides et les toiles. Lâché par The Plaguebringer Goliath (WikiLoot).
 - **[choix]** Regeterrence (Revengeance seulement) : 4 cartouches d'un huitième de la vie doublée chacune — la vie maximale
@@ -5234,6 +5235,15 @@ dans un monde Crimson (pages).
   Dragon's Aerie, Profaned Desert, Frozen Hell...) : 25 blocs posables, sans source tant que leur biome n'existe pas
   (Cheat Sheet). Pas les blocs d'anciennes versions (« Historical » : Frigid Bar, Cryoglass Brick) ni les tuiles à effet
   (Steam Geyser, Field Generator).
+
+### Flame Cube (04/12, `Content/Items/Mounts/FlameCube.cs`)
+
+- Forme exhumée de l'Exo Box (Brimstone Locus, liste Exhume déjà en place) ; les deux modes. Brimthrone : chaise volante,
+  51 mph par axe (10 px par image), 62 mph au plus en diagonale ; « Exo Chair Speed Up » (la touche de ce mod, comme la
+  Plague Station) fait monter la vitesse sans plafond ; un bloc touché au-delà de 80 mph tue (« crashed the Brimthrone »).
+- **[choix]** Speed Up : × 1,02 par image (80 mph après ~0,4 s), retour à 51 mph à × 0,95 par image une fois lâchée.
+- **[technique]** Plafond réel de 200 px par image (~1 000 mph) pour que le jeu suive ; le crash est vérifié sur tout le
+  trajet de l'image, pour qu'on ne traverse pas un mur à grande vitesse.
 
 ## 8 bis. Shortstrike (`tools/gen_shortstrike.py`, `Common/Shortstrike/`, page Shortstrike)
 

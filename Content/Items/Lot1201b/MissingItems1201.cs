@@ -27,7 +27,7 @@ namespace CalamityFandom.Content.Items.Lot1201b
     /// verticalement, accélération quasi immédiate ; « Exo Chair Speed Up » maintenue : × 1,5, « Exo Chair Slow Down » : × 0,75 ;
     /// traverse les liquides et les toiles d'araignée. Lâché par The Plaguebringer Goliath (WikiLoot).
     /// [technique] « Slow Down » : la touche de Calamity ; « Speed Up » : touche de ce mod (Calamity n'en a pas).
-    /// 51 mph ≈ 20 px par image.
+    /// 51 mph ≈ 10 px par image (1 px par image ≈ 5,11 mph ; 20 avant le 04/12, erreur de conversion).
     /// </summary>
     public class PlagueStation : ModItem
     {
@@ -78,8 +78,8 @@ namespace CalamityFandom.Content.Items.Lot1201b
             MountData.buff = ModContent.BuffType<PlagueChairBuff>();
             MountData.heightBoost = 14;
             MountData.fallDamage = 0f;
-            MountData.runSpeed = 20f;
-            MountData.dashSpeed = 20f;
+            MountData.runSpeed = 10f;
+            MountData.dashSpeed = 10f;
             MountData.acceleration = 1f;
             MountData.flightTimeMax = int.MaxValue;
             MountData.fatigueMax = int.MaxValue;
@@ -121,7 +121,7 @@ namespace CalamityFandom.Content.Items.Lot1201b
 
         public override void UpdateEffects(Player player)
         {
-            float speed = 20f;
+            float speed = 10f;
             if (CalamityKeybinds.ExoChairSlowdownHotkey?.Current == true)
                 speed *= 0.75f;
             if (SpeedUp?.Current == true)
