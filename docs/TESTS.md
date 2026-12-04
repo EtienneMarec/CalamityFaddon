@@ -2208,6 +2208,28 @@ Lot du 04/12 (114) : Flame Cube, Exo Box, Plague Station
       blocs ~3 s ; infobulle « Make it rain » ; le Volterion de Calamity est masqué
 - [ ] Calamity++ : `/wikigive Thunderstorm` donne le Volterion de Calamity sous le nom du wiki ; notre portage est masqué
 
+## 174. Lot du 05/12 (148) : armes magiques, version 2.0.1.005 en Full Fandom
+
+`/wikigive Sanguine Flare, Shadowbolt Staff, Viscera, Phantasmal Fury, Downpour, Shadecrystal Barrage`
+
+- [ ] Full Fandom, un tir par usage (plus de rafales ni de pause) : Sanguine Flare, six à huit orbes rouges qui traversent
+      les blocs et ondulent après 3 s (Brimstone Flames 2 s, +1 PV par ennemi) ; Shadowbolt Staff, rayon violet instantané
+      qui rebondit 8 fois, plus fort à chaque rebond (+15 %) et ennemi (+10 %) ; Viscera, rayon rouge qui rebondit et
+      traverse 9 fois et soigne de plus en plus (1 PV ×1,4 par rebond/ennemi) ; Phantasmal Fury, âme qui sème de petits
+      fantômes à tête chercheuse et en libère 8 en éclatant ; Shadecrystal Barrage (149), un ou deux cristaux violets
+      imprécis par tir (Frostburn 2 s) qui se brisent sur les blocs. Downpour : toujours le jet d'eau à gouttes (même projectile
+      que le Storm Spray). Infobulles des pages
+- [ ] Calamity++ : les cinq armes de Calamity 2.2.2, inchangées
+
+## 175. Lot du 05/12 (150) : Plasma Rifle, version 2.0.1.005 en Full Fandom
+
+`/wikigive Plasma Rifle`
+
+- [ ] Full Fandom : clic gauche lent (40 images, 40 de mana) : tir invisible à traînée verte qui explose en une vingtaine
+      de nuages toxiques verts ; clic droit rapide (8 images, 10 de mana) : traits de plasma ; sons de 2.0.1.005.
+      Infobulle de la page
+- [ ] Calamity++ : le Plasma Rifle de Calamity 2.2.2, inchangé
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (04/12) **Giant Plantera Bulb en double** : Calamity 2.2.2 en a déjà une (tuile `GiantPlanteraBulb`, 5 × 5, qui

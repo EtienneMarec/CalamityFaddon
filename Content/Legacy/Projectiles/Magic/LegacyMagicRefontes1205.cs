@@ -15,87 +15,6 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Projectiles.Magic
 {
     /// <summary>
-    /// Downpour (WaterStream, lot du 05/12, 144 ; retiré de Calamity) : jet d'eau qui retombe et traverse trois ennemis ;
-    /// toutes les 20 mises à jour, il laisse une goutte (LegacyWaterStreamDrip) qui tombe.
-    /// </summary>
-    public class LegacyWaterStream : ModProjectile
-    {
-        public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
-
-        public override void SetDefaults()
-        {
-            Projectile.width = 32;
-            Projectile.height = 32;
-            Projectile.friendly = true;
-            Projectile.ignoreWater = true;
-            Projectile.penetrate = 3;
-            Projectile.extraUpdates = 2;
-            Projectile.DamageType = DamageClass.Magic;
-            Projectile.tileCollide = false;
-        }
-
-        public override void AI()
-        {
-            if (++Projectile.ai[1] >= 4f)
-                Projectile.tileCollide = true;
-            if (Projectile.timeLeft % 20 == 0 && Projectile.owner == Main.myPlayer)
-                Projectile.NewProjectile(Projectile.GetSource_FromThis(), Projectile.Center, Vector2.Zero, ModContent.ProjectileType<LegacyWaterStreamDrip>(),
-                    Projectile.damage, Projectile.knockBack, Projectile.owner);
-            LegacyWaterStreamDrip.WaterAI(Projectile);
-        }
-    }
-
-    /// <summary>Downpour (WaterStream2) : goutte d'eau qui tombe, un ennemi.</summary>
-    public class LegacyWaterStreamDrip : ModProjectile
-    {
-        public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
-
-        public override void SetDefaults()
-        {
-            Projectile.width = 32;
-            Projectile.height = 32;
-            Projectile.friendly = true;
-            Projectile.ignoreWater = true;
-            Projectile.penetrate = 1;
-            Projectile.extraUpdates = 2;
-            Projectile.timeLeft = 80;
-            Projectile.DamageType = DamageClass.Magic;
-        }
-
-        public override void AI() => WaterAI(Projectile);
-
-        /// <summary>Lumière, rétrécissement, gravité et poussière d'eau communs aux deux jets.</summary>
-        internal static void WaterAI(Projectile projectile)
-        {
-            Lighting.AddLight(projectile.Center, 0f, 0.15f * (255 - projectile.alpha) / 255f, 0.25f * (255 - projectile.alpha) / 255f);
-            projectile.scale -= 0.002f;
-            if (projectile.scale <= 0f)
-            {
-                projectile.Kill();
-                return;
-            }
-            if (projectile.ai[0] <= 3f)
-            {
-                projectile.ai[0]++;
-                return;
-            }
-            projectile.velocity.Y += 0.075f;
-            for (int i = 0; i < 3; i++)
-            {
-                Dust dust = Dust.NewDustDirect(projectile.position + new Vector2(14f), projectile.width - 28, projectile.height - 28, 14, 0f, 0f, 100, new Color(0, 255, 255), 1f);
-                dust.noGravity = true;
-                dust.velocity = dust.velocity * 0.1f + projectile.velocity * 0.5f;
-                dust.position -= projectile.velocity / 3f * i;
-            }
-            if (Main.rand.NextBool(8))
-            {
-                Dust dust = Dust.NewDustDirect(projectile.position + new Vector2(16f), projectile.width - 32, projectile.height - 32, 14, 0f, 0f, 100, new Color(0, 255, 255), 0.5f);
-                dust.velocity = dust.velocity * 0.25f + projectile.velocity * 0.5f;
-            }
-        }
-    }
-
-    /// <summary>
     /// Burning Sea (BrimstoneFireball, lot du 05/12, 144 ; refait par Calamity) : boule de feu qui tombe, rebondit trois fois,
     /// traverse deux ennemis et dure 5 s ; Brimstone Flames 2 s. Dans l'eau, elle devient trois ou quatre flammes à tête
     /// chercheuse à 135 % des dégâts (valeurs de la page ; 2.0.1.005 : deux ou trois à 85 %, une seule réserve de 4 pour
@@ -769,6 +688,448 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Magic
                 LegacyThunderstormShot.Ring(Projectile, 107, 0.5f, 0.6f);
             }
             Projectile.Damage();
+        }
+    }
+
+    /// <summary>
+    /// Sanguine Flare (SanguineFlareProj, lot du 05/12, 148 ; refait par Calamity) : orbe rouge qui traverse les blocs et
+    /// ondule au bout de 3 s ; Brimstone Flames 2 s et 1 PV rendu au joueur par ennemi touché. Sprite de Calamity, inchangé.
+    /// </summary>
+    public class LegacySanguineFlare : ModProjectile
+    {
+        public override string Texture => "CalamityMod/Projectiles/Magic/SanguineFlareProj";
+
+        private int wave;
+        private double waveSpeed = 10;
+        private float startSpeedY;
+
+        public override void SetStaticDefaults()
+        {
+            ProjectileID.Sets.TrailCacheLength[Type] = 4;
+            ProjectileID.Sets.TrailingMode[Type] = 0;
+        }
+
+        public override void SetDefaults()
+        {
+            Projectile.width = 10;
+            Projectile.height = 10;
+            Projectile.friendly = true;
+            Projectile.penetrate = 1;
+            Projectile.tileCollide = false;
+            Projectile.timeLeft = 600;
+            Projectile.alpha = 255;
+            Projectile.DamageType = DamageClass.Magic;
+        }
+
+        public override void AI()
+        {
+            if (Projectile.localAI[0] == 0f)
+            {
+                Player owner = Main.player[Projectile.owner];
+                Projectile.velocity.X += owner.velocity.X * 0.5f;
+                startSpeedY = Projectile.velocity.Y + owner.velocity.Y * 0.5f;
+                Projectile.velocity.Y = startSpeedY;
+            }
+            if (++Projectile.localAI[0] >= 180f)
+            {
+                wave++;
+                waveSpeed += 0.1;
+                Projectile.velocity.Y = startSpeedY + (float)(waveSpeed * System.Math.Sin(wave / 4));
+            }
+            Projectile.rotation += Projectile.velocity.Y * 0.02f;
+            Projectile.alpha = System.Math.Max(30, Projectile.alpha - 5);
+        }
+
+        public override void OnKill(int timeLeft)
+        {
+            SoundEngine.PlaySound(SoundID.Item14, Projectile.position);
+            for (int i = 0; i < 3; i++)
+            {
+                Dust dust = Dust.NewDustDirect(Projectile.position, Projectile.width, Projectile.height, (int)CalamityDusts.Brimstone, 0f, 0f, 100, default, 1.2f);
+                dust.velocity *= 3f;
+                if (Main.rand.NextBool(2))
+                {
+                    dust.scale = 0.5f;
+                    dust.fadeIn = 1f + Main.rand.Next(10) * 0.1f;
+                }
+            }
+            for (int i = 0; i < 6; i++)
+            {
+                Dust dust = Dust.NewDustDirect(Projectile.position, Projectile.width, Projectile.height, (int)CalamityDusts.Brimstone, 0f, 0f, 100, default, 1.7f);
+                dust.noGravity = true;
+                dust.velocity *= 5f;
+                Dust.NewDustDirect(Projectile.position, Projectile.width, Projectile.height, (int)CalamityDusts.Brimstone, 0f, 0f, 100).velocity *= 2f;
+            }
+        }
+
+        public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone)
+        {
+            target.AddBuff(ModContent.BuffType<BrimstoneFlames>(), 120);
+            LegacyVisceraBeam.HealOwner(Projectile, target, 1);
+        }
+
+        public override bool PreDraw(ref Color lightColor)
+        {
+            CalamityUtils.DrawAfterimagesCentered(Projectile, ProjectileID.Sets.TrailingMode[Type], lightColor, 1);
+            return false;
+        }
+    }
+
+    /// <summary>
+    /// Shadowbolt Staff (Shadowbolt, lot du 05/12, 148 ; refait par Calamity) : rayon violet instantané qui rebondit 8 fois
+    /// (+15 % de dégâts par rebond) et traverse les ennemis (+10 % par ennemi ; 6 au plus, code de 2.0.1.005).
+    /// </summary>
+    public class LegacyShadowbolt : ModProjectile
+    {
+        public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
+
+        public override void SetDefaults()
+        {
+            Projectile.width = 4;
+            Projectile.height = 4;
+            Projectile.friendly = true;
+            Projectile.DamageType = DamageClass.Magic;
+            Projectile.ignoreWater = true;
+            Projectile.penetrate = 6;
+            Projectile.extraUpdates = 100;
+            Projectile.timeLeft = 300;
+            Projectile.usesLocalNPCImmunity = true;
+            Projectile.localNPCHitCooldown = 10;
+        }
+
+        public override bool OnTileCollide(Vector2 oldVelocity)
+        {
+            if (++Projectile.localAI[1] > 8f)
+                return true;
+            Projectile.damage = (int)(Projectile.damage * 1.15f);
+            LegacyVisceraBeam.Bounce(Projectile, oldVelocity);
+            return false;
+        }
+
+        public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => Projectile.damage = (int)(Projectile.damage * 1.1f);
+
+        public override void AI()
+        {
+            Projectile.alpha = 255;
+            if (++Projectile.localAI[0] > 9f)
+                LegacyVisceraBeam.BeamDust(Projectile, 173, 0.2f);
+        }
+    }
+
+    /// <summary>
+    /// Viscera (VisceraBeam, lot du 05/12, 148 ; refait par Calamity) : rayon de sang instantané qui rebondit et traverse
+    /// (9 en tout) ; chaque ennemi touché soigne le joueur, 1 PV au départ multiplié par 1,4 à chaque rebond ou ennemi
+    /// (page ; 1,25 dans le code de 2.0.1.005).
+    /// </summary>
+    public class LegacyVisceraBeam : ModProjectile
+    {
+        public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
+
+        private float heal = 1f;
+
+        public override void SetDefaults()
+        {
+            Projectile.width = 4;
+            Projectile.height = 4;
+            Projectile.friendly = true;
+            Projectile.DamageType = DamageClass.Magic;
+            Projectile.ignoreWater = true;
+            Projectile.penetrate = 9;
+            Projectile.extraUpdates = 100;
+            Projectile.timeLeft = 300;
+            Projectile.usesLocalNPCImmunity = true;
+            Projectile.localNPCHitCooldown = 5;
+        }
+
+        public override bool OnTileCollide(Vector2 oldVelocity)
+        {
+            heal *= 1.4f;
+            if (--Projectile.penetrate <= 0)
+                return true;
+            Bounce(Projectile, oldVelocity);
+            return false;
+        }
+
+        public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone)
+        {
+            heal *= 1.4f;
+            HealOwner(Projectile, target, (int)heal);
+        }
+
+        public override void AI()
+        {
+            if (++Projectile.localAI[0] > 9f)
+                BeamDust(Projectile, 5, 0.1f);
+        }
+
+        /// <summary>Rebond sur les blocs (vitesse inversée sur l'axe bloqué).</summary>
+        internal static void Bounce(Projectile projectile, Vector2 oldVelocity)
+        {
+            if (projectile.velocity.X != oldVelocity.X)
+                projectile.velocity.X = -oldVelocity.X;
+            if (projectile.velocity.Y != oldVelocity.Y)
+                projectile.velocity.Y = -oldVelocity.Y;
+        }
+
+        /// <summary>Traînée de poussière des rayons (comme le Shadowbeam Staff).</summary>
+        internal static void BeamDust(Projectile projectile, int type, float slow)
+        {
+            for (int i = 0; i < 4; i++)
+            {
+                Vector2 at = projectile.position - projectile.velocity * (i * 0.25f);
+                Dust dust = Dust.NewDustDirect(at, 1, 1, type);
+                dust.position = at;
+                dust.scale = Main.rand.Next(70, 110) * 0.013f;
+                dust.velocity *= slow;
+            }
+        }
+
+        /// <summary>Soin du joueur (pas sur les ennemis qui ne soignent pas, ni sous Moon Leech).</summary>
+        internal static void HealOwner(Projectile projectile, NPC target, int amount)
+        {
+            Player player = Main.player[projectile.owner];
+            if (amount <= 0 || !target.canGhostHeal || player.moonLeech || projectile.owner != Main.myPlayer)
+                return;
+            player.Heal(amount);
+        }
+    }
+
+    /// <summary>
+    /// Phantasmal Fury (PhantasmalFuryProj, lot du 05/12, 148 ; refait par Calamity) : âme fantôme (sprite de Calamity, 4
+    /// images, inchangé) qui laisse des petits fantômes à tête chercheuse (toutes les 10 images) et en libère 8 en
+    /// éclatant.
+    /// </summary>
+    public class LegacyPhantasmalFury : ModProjectile
+    {
+        public override string Texture => "CalamityMod/Projectiles/Magic/PhantasmalFuryProj";
+
+        public override void SetStaticDefaults()
+        {
+            Main.projFrames[Type] = 4;
+            ProjectileID.Sets.TrailCacheLength[Type] = 4;
+            ProjectileID.Sets.TrailingMode[Type] = 0;
+        }
+
+        public override void SetDefaults()
+        {
+            Projectile.width = 16;
+            Projectile.height = 16;
+            Projectile.friendly = true;
+            Projectile.ignoreWater = true;
+            Projectile.penetrate = 1;
+            Projectile.timeLeft = 120;
+            Projectile.DamageType = DamageClass.Magic;
+        }
+
+        public override void AI()
+        {
+            if (++Projectile.frameCounter > 4)
+            {
+                Projectile.frame = (Projectile.frame + 1) % Main.projFrames[Type];
+                Projectile.frameCounter = 0;
+            }
+            if (Projectile.timeLeft % 10 == 0 && Projectile.owner == Main.myPlayer)
+                Projectile.NewProjectile(Projectile.GetSource_FromThis(), Projectile.Center, Vector2.Zero, ModContent.ProjectileType<LegacyPhantom>(), Projectile.damage, Projectile.knockBack, Projectile.owner);
+            Lighting.AddLight(Projectile.Center, 0.25f, 0.25f, 0.25f);
+            for (int i = 0; i < 3; i++)
+            {
+                Dust dust = Dust.NewDustDirect(Projectile.position, Projectile.width, Projectile.height, 175, 0f, 0f, 100, default, 2f);
+                dust.noGravity = true;
+                dust.velocity = dust.velocity * 0.5f + Projectile.velocity * 0.1f;
+            }
+            Projectile.spriteDirection = Projectile.direction = (Projectile.velocity.X > 0).ToDirectionInt();
+            Projectile.rotation = Projectile.velocity.ToRotation() + (Projectile.spriteDirection == 1 ? 0f : MathHelper.Pi);
+        }
+
+        public override void OnKill(int timeLeft)
+        {
+            SoundEngine.PlaySound(SoundID.Item43, Projectile.position);
+            for (int i = 0; i <= 10; i++)
+                Dust.NewDust(Projectile.position, Projectile.width, Projectile.height, 175, 0f, 0f, 100);
+            if (Projectile.owner != Main.myPlayer)
+                return;
+            // Huit fantômes, par paires opposées (angles de 2.0.1.005)
+            double startAngle = System.Math.Atan2(Projectile.velocity.X, Projectile.velocity.Y) - 30f * 0.0174f / 2;
+            double deltaAngle = 30f * 0.0174f / 8f;
+            for (int i = 0; i < 4; i++)
+            {
+                double angle = startAngle + deltaAngle * (i + i * i) / 2f + 32f * i;
+                Vector2 velocity = new((float)System.Math.Sin(angle) * 5f, (float)System.Math.Cos(angle) * 5f);
+                Projectile.NewProjectile(Projectile.GetSource_FromThis(), Projectile.Center, velocity, ModContent.ProjectileType<LegacyPhantom>(), Projectile.damage, Projectile.knockBack, Projectile.owner);
+                Projectile.NewProjectile(Projectile.GetSource_FromThis(), Projectile.Center, -velocity, ModContent.ProjectileType<LegacyPhantom>(), Projectile.damage, Projectile.knockBack, Projectile.owner);
+            }
+        }
+
+        public override bool PreDraw(ref Color lightColor)
+        {
+            CalamityUtils.DrawAfterimagesCentered(Projectile, ProjectileID.Sets.TrailingMode[Type], lightColor, 1);
+            return false;
+        }
+    }
+
+    /// <summary>Phantasmal Fury (Phantom) : petit fantôme qui cherche les ennemis (300 px) et en traverse deux.</summary>
+    public class LegacyPhantom : ModProjectile
+    {
+        public override string Texture => "CalamityMod/Projectiles/Magic/Phantom";
+
+        public override void SetDefaults()
+        {
+            Projectile.width = 8;
+            Projectile.height = 8;
+            Projectile.friendly = true;
+            Projectile.extraUpdates = 1;
+            Projectile.penetrate = 2;
+            Projectile.ignoreWater = true;
+            Projectile.timeLeft = 120;
+            Projectile.DamageType = DamageClass.Magic;
+        }
+
+        public override void AI()
+        {
+            Projectile.rotation += 0.01f;
+            Lighting.AddLight(Projectile.Center, 0.2f, 0.2f, 0.2f);
+            for (int i = 0; i < 2; i++)
+                Dust.NewDustDirect(Projectile.position, Projectile.width, Projectile.height, 175, 0f, 0f, 100).noGravity = true;
+            CalamityUtils.HomeInOnNPC(Projectile, !Projectile.tileCollide, 300f, 12f, 20f);
+        }
+    }
+
+    /// <summary>
+    /// Shadecrystal Barrage (ShadecrystalProjectile, lot du 05/12, 149 ; refait par Calamity) : cristal violet qui ralentit
+    /// et rétrécit après 1,5 s ; Frostburn 2 s. Se brise sur les blocs (page : « ne ricoche jamais » ; il rebondissait
+    /// dans le code de 2.0.1.005). Sprite de Calamity, inchangé.
+    /// </summary>
+    public class LegacyShadecrystal : ModProjectile
+    {
+        public override string Texture => "CalamityMod/Projectiles/Magic/ShadecrystalProjectile";
+
+        public override void SetDefaults()
+        {
+            Projectile.width = 6;
+            Projectile.height = 6;
+            Projectile.scale = 1.5f;
+            Projectile.friendly = true;
+            Projectile.alpha = 50;
+            Projectile.penetrate = 1;
+            Projectile.timeLeft = 600;
+            Projectile.DamageType = DamageClass.Magic;
+        }
+
+        public override void AI()
+        {
+            Lighting.AddLight(Projectile.Center, 0.15f, 0f, 0.15f);
+            Projectile.rotation += Projectile.velocity.X * 0.2f;
+            if (Main.rand.NextBool(4))
+            {
+                Dust dust = Dust.NewDustDirect(Projectile.position, Projectile.width, Projectile.height, 70);
+                dust.noGravity = true;
+                dust.velocity *= 0.2f;
+                dust.scale *= 0.8f;
+            }
+            Projectile.velocity *= 0.99f;
+            if (++Projectile.ai[1] > 90f)
+            {
+                Projectile.scale -= 0.05f;
+                if (Projectile.scale <= 0.2f)
+                {
+                    Projectile.scale = 0.2f;
+                    Projectile.Kill();
+                }
+                Projectile.width = Projectile.height = (int)(6f * Projectile.scale);
+            }
+        }
+
+        public override void OnKill(int timeLeft)
+        {
+            for (int i = 0; i < 5; i++)
+                Dust.NewDust(Projectile.position + Projectile.velocity, Projectile.width, Projectile.height, 70, Projectile.oldVelocity.X * 0.5f, Projectile.oldVelocity.Y * 0.5f);
+        }
+
+        public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(BuffID.Frostburn, 120);
+
+        public override Color? GetAlpha(Color lightColor) => new Color(200, 200, 200, 0);
+    }
+
+    /// <summary>
+    /// Plasma Rifle (PlasmaShot, lot du 05/12, 150 ; refait par Calamity) : tir de plasma invisible (traînée verte) qui
+    /// explose en 20 à 30 nuages toxiques (ceux du Toxic Flask, rendus magiques).
+    /// </summary>
+    public class LegacyPlasmaShot : ModProjectile
+    {
+        public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
+
+        public override void SetDefaults()
+        {
+            Projectile.width = 6;
+            Projectile.height = 6;
+            Projectile.friendly = true;
+            Projectile.DamageType = DamageClass.Magic;
+            Projectile.penetrate = 1;
+            Projectile.alpha = 255;
+            Projectile.timeLeft = 600;
+            Projectile.extraUpdates = 10;
+        }
+
+        public override void AI()
+        {
+            if (++Projectile.ai[0] > 6f)
+                PlasmaTrail(Projectile, 10, 1f);
+        }
+
+        internal static void PlasmaTrail(Projectile projectile, int count, float scale)
+        {
+            for (int i = 0; i < count; i++)
+            {
+                Dust dust = Dust.NewDustDirect(projectile.position, projectile.width, projectile.height, 107, projectile.velocity.X, projectile.velocity.Y, 100);
+                dust.velocity = Vector2.Zero;
+                dust.position -= projectile.velocity / 5f * i;
+                dust.noGravity = true;
+                dust.noLight = true;
+                dust.scale = scale;
+            }
+        }
+
+        public override void OnKill(int timeLeft)
+        {
+            SoundEngine.PlaySound(SoundID.Item14, Projectile.position);
+            if (Projectile.owner == Main.myPlayer)
+            {
+                int count = Main.rand.Next(20, 31);
+                for (int i = 0; i < count; i++)
+                {
+                    Projectile cloud = Projectile.NewProjectileDirect(Projectile.GetSource_FromThis(), Projectile.Center, CalamityUtils.RandomVelocity(100f, 10f, 200f, 0.01f),
+                        ProjectileID.ToxicCloud + Main.rand.Next(3), Projectile.damage, 1f, Projectile.owner, 0f, Main.rand.Next(-45, 1));
+                    cloud.DamageType = DamageClass.Magic;
+                    cloud.usesIDStaticNPCImmunity = true;
+                    cloud.idStaticNPCHitCooldown = 10;
+                }
+            }
+            for (int i = 0; i < 5; i++)
+                Dust.NewDust(Projectile.position + Projectile.velocity, Projectile.width, Projectile.height, 107, Projectile.oldVelocity.X * 0.5f, Projectile.oldVelocity.Y * 0.5f);
+        }
+    }
+
+    /// <summary>Plasma Rifle (PlasmaBolt) : petit trait de plasma rapide du clic droit.</summary>
+    public class LegacyPlasmaBolt : ModProjectile
+    {
+        public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
+
+        public override void SetDefaults()
+        {
+            Projectile.width = 4;
+            Projectile.height = 4;
+            Projectile.friendly = true;
+            Projectile.DamageType = DamageClass.Magic;
+            Projectile.penetrate = 1;
+            Projectile.alpha = 255;
+            Projectile.timeLeft = 200;
+            Projectile.extraUpdates = 10;
+        }
+
+        public override void AI()
+        {
+            if (++Projectile.ai[0] > 6f)
+                LegacyPlasmaShot.PlasmaTrail(Projectile, 5, 0.65f);
         }
     }
 }

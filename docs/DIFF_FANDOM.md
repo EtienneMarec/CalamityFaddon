@@ -78,7 +78,8 @@ Relancer : `python tools/old_tooltips.py`, `python tools/old_strings.py`, `pytho
    lot 143 : Flak Kraken ; lot 144 (`FullFandomRefontesMagic.cs`) : Downpour, Burning Sea, Primordial Earth, Wingman ; lot 145 : Ion Blaster, Apoctosis Array,
    Purge Guzzler, Vitriolic Viper ; lot 146 : Primordial
    Ancient, Deathhail Staff (porté, renommé par Calamity) ; lot 147 :
-   Thunderstorm (porté, renommé par Calamity) ; Shortstrike
+   Thunderstorm (porté, renommé par Calamity) ; lot 148 : Sanguine Flare,
+   Shadowbolt Staff, Viscera, Phantasmal Fury ; lot 149 : Shadecrystal Barrage ; lot 150 : Plasma Rifle ; Shortstrike
    (mécanique inventée, présente dans 6 infobulles).
 
 ## Buffs et debuffs officiels (33 pages)

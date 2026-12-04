@@ -4057,6 +4057,28 @@ Renommé Volterion et refait par Calamity : même règle que Deathwind (lot 140)
 ThunderstormShot/ThunderstormShotSplit portés (retirés de Calamity) ; valeurs de l'infobox (identiques au code, rareté 12
 = Turquoise, vente 24 or) ; la page décrit exactement le code.
 
+### Lot du 05/12 (148) : Sanguine Flare, Shadowbolt Staff, Viscera, Phantasmal Fury, version 2.0.1.005 en Full Fandom (`Common/Legacy/FullFandomRefontesMagic.cs`)
+
+Même règle que le lot 144 ; Calamity leur a donné des rafales (useTime plus court que useAnimation, pause, limite de
+tirs) : en Full Fandom, un tir par usage au temps de la page. Projectiles de 2.0.1.005 portés (sprites de Calamity
+quand ils n'ont pas changé : orbe, âme et fantôme).
+
+- [choix] Shadowbolt Staff : 8 rebonds comptés à part des ennemis (6, code), +15 % par rebond et +10 % par ennemi (page ;
+  +15 % pour les deux et une réserve commune de 6 dans le code).
+- [choix] Viscera : soin ×1,4 par rebond ou ennemi (page ; ×1,25 dans le code), 9 rebonds ou ennemis en tout.
+- [choix] Shadecrystal Barrage (lot 149, même traitement) : le cristal se brise sur les blocs (page : « ne ricoche
+  jamais » ; il rebondissait dans le code de 2.0.1.005).
+- [technique] Downpour reprend le jet d'eau déjà porté pour le Storm Spray (même projectile en 2.0.1.005) ; le doublon
+  du lot 144 est retiré.
+
+### Lot du 05/12 (150) : Plasma Rifle, version 2.0.1.005 en Full Fandom (`Common/Legacy/FullFandomRefontesMagic.cs`)
+
+Même règle que le lot 144. Tirs PlasmaShot/PlasmaBolt portés (refaits chez Calamity). Temps de la page (8) : clic droit
+à 8, clic gauche 5 fois plus lent (40), comme en 2.0.1.005 ; le ×5 de Calamity au clic droit et son point de tir avancé
+sont annulés. Mana : 40, un quart au clic droit (déjà le cas chez Calamity).
+
+- [technique] Les nuages toxiques (ceux du Toxic Flask de Terraria) sont rendus magiques.
+
 ### Antlion Bar (03/12)
 
 - [choix] La page dit « 25 Antlion Ore au Glass Kiln » mais aucun registre ne contient la recette : ajoutée à notre wiki

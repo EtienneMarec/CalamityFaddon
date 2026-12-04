@@ -7464,8 +7464,6 @@ Projectiles: {
 	LegacyToxicannonDrop.DisplayName: Acid Droplet
 	LegacyFlakKrakenGun.DisplayName: Flak Kraken
 	LegacyFlakKrakenProj.DisplayName: Flak Reticle
-	LegacyWaterStream.DisplayName: Stream
-	LegacyWaterStreamDrip.DisplayName: Stream
 	LegacyBrimstoneFireball.DisplayName: Brimstone Fireball
 	LegacyBrimstoneHomer.DisplayName: Homing Brimstone Fire
 	LegacySupremeDust.DisplayName: Dust
@@ -7479,6 +7477,14 @@ Projectiles: {
 	LegacyAncientSmall.DisplayName: Ancient Dust Blast
 	LegacyThunderstormShot.DisplayName: Plasma Shot
 	LegacyThunderstormShotSplit.DisplayName: Plasma Shot
+	LegacySanguineFlare.DisplayName: Sanguine Flare Orb
+	LegacyShadowbolt.DisplayName: Shadowbolt
+	LegacyVisceraBeam.DisplayName: Blood Beam
+	LegacyPhantasmalFury.DisplayName: Phantasmal Soul
+	LegacyPhantom.DisplayName: Phantom Pellet
+	LegacyShadecrystal.DisplayName: Shadecrystal
+	LegacyPlasmaShot.DisplayName: Plasma Blast
+	LegacyPlasmaBolt.DisplayName: Plasma Bolt
 	PlagueBalloonBee.DisplayName: Plague Bee
 	VoidBarrierBurst.DisplayName: Void Barrier
 	VoidDarkEnergy.DisplayName: Dark Energy
@@ -11970,6 +11976,20 @@ FullFandomRefontes: {
 	Shadethrower.Tooltip: 66% chance to not consume gel
 	SparkSpreader.Tooltip: 70% chance to not consume gel
 	Leviatitan.Tooltip: Converts musket balls into toxic and normal water blasts
+	PlasmaRifle.Tooltip:
+		'''
+		Fires a plasma blast that explodes
+		Right click to fire plasma bolts
+		'''
+	ShadecrystalBarrage.Tooltip: Summons rapid fire shadecrystals, can shoot two crystals at once
+	SanguineFlare.Tooltip: Fires a blast of sanguine flares that drain enemy life
+	ShadowboltStaff.Tooltip: The more tiles and enemies the beam bounces off of or travels through the more damage the beam does
+	Viscera.Tooltip:
+		'''
+		Fires a blood beam that heals you on enemy hits
+		The more tiles and enemies the beam bounces off of or travels through the more healing the beam does
+		'''
+	PhantasmalFury.Tooltip: Casts a phantasmal bolt that explodes into more bolts
 	PrimordialAncient.Tooltip:
 		'''
 		An ancient relic from an ancient land

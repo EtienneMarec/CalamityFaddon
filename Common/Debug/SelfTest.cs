@@ -1605,7 +1605,7 @@ namespace CalamityFandom.Common.Debug
                 int Shoot(int type) => ContentSamples.ItemsByType[type].shoot;
                 int proxy = ModContent.ProjectileType<Content.Legacy.Projectiles.Ranged.LegacyShootProxy>();
                 Item sea = ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Magic.BurningSea>()];
-                Expect(full == (Shoot(ModContent.ItemType<CalamityMod.Items.Weapons.Magic.Downpour>()) == ModContent.ProjectileType<Content.Legacy.Projectiles.Magic.LegacyWaterStream>())
+                Expect(full == (Shoot(ModContent.ItemType<CalamityMod.Items.Weapons.Magic.Downpour>()) == ModContent.ProjectileType<Content.Legacy.Projectiles.Magic.WaterStream>())
                     && full == (sea.shoot == proxy && !sea.channel)
                     && full == (Shoot(ModContent.ItemType<CalamityMod.Items.Weapons.Magic.PrimordialEarth>()) == ModContent.ProjectileType<Content.Legacy.Projectiles.Magic.LegacySupremeDust>())
                     && full == (Shoot(ModContent.ItemType<CalamityMod.Items.Weapons.Magic.Wingman>()) == proxy),
@@ -1635,6 +1635,24 @@ namespace CalamityFandom.Common.Debug
             // Lot 147 (05/12) : Thunderstorm porté (renommé Volterion par Calamity)
             Expect(ContentSamples.ItemsByType[ModContent.ItemType<Content.Legacy.Items.Weapons.Magic.Thunderstorm>()].shoot
                 == ModContent.ProjectileType<Content.Legacy.Projectiles.Magic.LegacyThunderstormShot>(), "Refontes (lot 147) : Thunderstorm porté");
+            // Lots 148-149 (05/12) : Sanguine Flare, Shadowbolt Staff, Viscera, Phantasmal Fury et Shadecrystal Barrage de 2.0.1.005 en Full Fandom seulement (un tir par usage)
+            {
+                bool ok = true;
+                foreach (var (type, proj) in new[] {
+                    (ModContent.ItemType<CalamityMod.Items.Weapons.Magic.SanguineFlare>(), ModContent.ProjectileType<Content.Legacy.Projectiles.Magic.LegacySanguineFlare>()),
+                    (ModContent.ItemType<CalamityMod.Items.Weapons.Magic.ShadowboltStaff>(), ModContent.ProjectileType<Content.Legacy.Projectiles.Magic.LegacyShadowbolt>()),
+                    (ModContent.ItemType<CalamityMod.Items.Weapons.Magic.Viscera>(), ModContent.ProjectileType<Content.Legacy.Projectiles.Magic.LegacyVisceraBeam>()),
+                    (ModContent.ItemType<CalamityMod.Items.Weapons.Magic.PhantasmalFury>(), ModContent.ProjectileType<Content.Legacy.Projectiles.Magic.LegacyPhantasmalFury>()),
+                    (ModContent.ItemType<CalamityMod.Items.Weapons.Magic.ShadecrystalBarrage>(), ModContent.ProjectileType<Content.Legacy.Projectiles.Magic.LegacyShadecrystal>()) })
+                {
+                    Item weapon = ContentSamples.ItemsByType[type];
+                    ok &= Common.Config.FandomMode.IsFull == (weapon.shoot == proj && weapon.useTime == weapon.useAnimation && weapon.reuseDelay == 0);
+                }
+                Expect(ok, "Refontes (lot 148) : Sanguine Flare, Shadowbolt Staff, Viscera et Phantasmal Fury de 2.0.1.005 en Full Fandom seulement");
+            }
+            // Lot 150 (05/12) : Plasma Rifle de 2.0.1.005 en Full Fandom seulement
+            Expect(Common.Config.FandomMode.IsFull == (ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Magic.PlasmaRifle>()].shoot
+                == ModContent.ProjectileType<Content.Legacy.Projectiles.Magic.LegacyPlasmaShot>()), "Refontes (lot 150) : Plasma Rifle de 2.0.1.005 en Full Fandom seulement");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");
