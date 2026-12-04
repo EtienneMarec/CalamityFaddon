@@ -1437,6 +1437,11 @@ namespace CalamityFandom.Common.Debug
             Expect(WikiNames.FindNPCs("Plague Emperor").SequenceEqual(new[] { emperor }), "Plague Emperor : un seul PNJ de ce nom");
             Expect(Drops(emperor, "Luminite Bar") && Drops(emperor, "Plague Cell Canister"), "Plague Emperor : butin du wiki");
             Expect(new[] { "Plague Emperor", "Plague Seeker", "Plague Bee" }.All(t => !ElementData.UnresolvedNPCs.Contains(t)), "Plague Emperor, Seeker, Bee : éléments");
+            // Yggdrasil Ent (04/12) : classe dédiée, butin (Profaned Shard) et éléments par le nom
+            int ent = ModContent.NPCType<Content.NPCs.YggdrasilEnt.YggdrasilEnt>();
+            Expect(WikiNames.FindNPCs("Yggdrasil Ent").SequenceEqual(new[] { ent }) && Drops(ent, "Profaned Shard")
+                && !ElementData.UnresolvedNPCs.Contains("Yggdrasil Ent"), "Yggdrasil Ent : PNJ unique, Profaned Shard, éléments");
+            Expect(ModContent.TryFind<ModNPC>("CalamityFandom", "Crackling", out _), "Crackling (renforts du Yggdrasil Ent)");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");

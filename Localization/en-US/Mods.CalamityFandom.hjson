@@ -8664,6 +8664,10 @@ Projectiles: {
 	Fishnado: {
 		DisplayName: Fishnado
 	}
+
+	EntThorn: {
+		DisplayName: Root
+	}
 }
 
 Stamina.Gauge: Stamina: {0}/{1}
@@ -10935,6 +10939,10 @@ NPCs: {
 
 	PlagueBee: {
 		DisplayName: Plague Bee
+	}
+
+	YggdrasilEnt: {
+		DisplayName: Yggdrasil Ent
 	}
 }
 

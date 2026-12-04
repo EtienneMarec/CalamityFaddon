@@ -1964,6 +1964,13 @@ Lot du 04/12 (114) : Flame Cube, Exo Box, Plague Station
       pas de la Peste ; s'approcher à 10 blocs ou le frapper : il s'illumine en vert, les Seekers foncent sur le joueur,
       Plague Bees et roquettes à tête chercheuse ; Plague au contact ; butin (Luminite Bar, Plague Cell Canister...)
 
+## 148. Lot du 04/12 (122) : Yggdrasil Ent
+
+`/wikispawn Yggdrasil Ent` (Hallow ou Underworld, après le Moon Lord)
+
+- [ ] Immobile ; le frapper (ou avoir une Bloody Vein équipée) : longues épines claires qui arrivent de hors de l'écran,
+      Holy Flames au contact ; sous la moitié de sa vie, trois Crackling ; butin : Profaned Shard, Pearlwood...
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (04/12) **Noms vandalisés des boss officiels** : les infobox de The Slime God nomment ses slimes « Red mothafucka »,

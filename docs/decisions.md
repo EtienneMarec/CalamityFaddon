@@ -5261,6 +5261,17 @@ dans un monde Crimson (pages).
   (Cheat Sheet). Pas les blocs d'anciennes versions (« Historical » : Frigid Bar, Cryoglass Brick) ni les tuiles à effet
   (Steam Geyser, Field Generator).
 
+### Yggdrasil Ent (04/12, `Content/NPCs/YggdrasilEnt/YggdrasilEnt.cs`)
+
+- Classe dédiée à la place de l'ennemi générique ; les deux modes. Valeurs de l'infobox ; immobile, en colère quand on le
+  frappe ou si le joueur a une Bloody Vein ; épines venues de hors de l'écran ; 3 Crackling sous 50 % (une fois).
+- **[choix]** Apparition : Hallow ou Underworld après le Moon Lord, poids 0,01, un seul à la fois. Bloody Vein comme pour
+  The Derellect (emplacement de familier ou inventaire), joueur à moins de 100 blocs. Une épine toutes les 0,75 s
+  (0,5 s sous 50 %), lancée à 16 px/image d'un point au hasard à 69 blocs du joueur, longue de 15 blocs, Holy Flames 2 s ;
+  il se calme si le joueur meurt ou s'éloigne à plus de 250 blocs.
+- **[technique]** Épines : textures de la Vilethorn teintées couleur Pearlwood (pas d'image sur le wiki), dégâts sur
+  toute la longueur.
+
 ### Plague Emperor (04/12, `Content/NPCs/PlagueEmperor/PlagueEmperor.cs`)
 
 - Classe dédiée à la place de l'ennemi générique (qui marchait sans attaquer) ; les deux modes. Valeurs de l'infobox,

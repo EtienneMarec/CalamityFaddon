@@ -1662,28 +1662,6 @@
    "hardmode": false,
    "postml": false,
    "night": false
-  },
-  {
-   "name": "YggdrasilEnt",
-   "displayName": "Yggdrasil Ent",
-   "page": "Yggdrasil Ent.txt",
-   "width": 207,
-   "height": 222,
-   "frames": 1,
-   "ai": "fighter",
-   "life": 38000,
-   "damage": 180,
-   "defense": 20,
-   "knockBackResist": 0.0,
-   "money": 600000,
-   "debuff": "Holy Flames",
-   "debuffSeconds": 2,
-   "zones": [
-    "hallow"
-   ],
-   "hardmode": true,
-   "postml": true,
-   "night": false
   }
  ]
 }
