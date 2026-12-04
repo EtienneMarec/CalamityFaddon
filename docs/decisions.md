@@ -877,6 +877,18 @@ Page Ravager, Special Attacks. Full Fandom seulement. Pas d'attaque spéciale pe
   chute en BDSM = lancers haut puis côté, puis 30 s d'os à trou et d'os horizontaux venant du côté du lancer (la gravité
   de côté n'est pas faisable : le joueur reste sur place, les os défilent).
 
+### Meatmetal Sans : modes (04/12, `Common/NPCs/MeatmetalSansModes.cs`, `MeatmetalSansFight.Every`)
+
+Page Ravager, sections Expert, Revengeance et Death. Full Fandom seulement.
+- **[choix]** Expert : phase 2 « speed increase » = intervalles divisés par 1,2 ; lasers et boules de feu : par 1,3.
+  Death : 2 dégâts au lieu de 1 (aussi contact et piliers), et intervalles divisés encore par 1,25 à partir de 18 coups
+  (moitié de la phase 2). Revengeance : téléportation de phase 2 toutes les 7,5 s au lieu de 10.
+- **[choix]** Handheld Tank : 10 % à chaque créneau de tir des yeux (cadence des lasers), obus de Calamity
+  (HandheldTankShell, 52 px/image) ; dégâts = moitié de la vie actuelle, après la défense.
+- **[choix]** Minuteman-III : 1 chance sur 10 000 par image (une fois par combat), roquette du jeu agrandie qui tombe sur Sans
+  en 1 s ; tue chaque joueur, retire Sans et tous les ennemis (pas les PNJ de ville ni les créatures), sans butin.
+  Megalovania et Open Frenzy (musiques) : pas reprises (œuvres protégées), Sans garde la musique de Calamity.
+
 ### Portages du 26/10 (`Content/Legacy/`, objets qui débloquent des recettes ou du butin)
 
 - **[choix]** **Psychotic Amulet** : retiré de Calamity en juin 2022, avant 2.0.1.005 (porté depuis le commit qui le

@@ -63,7 +63,7 @@ namespace CalamityFandom.Common.NPCs
             Vector2 eyes = npc.Top + new Vector2(0f, two ? 60f : 14f);
 
             // Os du sol : une marque « ! » sous le joueur, puis les os ; parfois après un lancer en BDSM
-            if (timer % (two ? 100 : 180) == 0)
+            if (timer % Every(npc, two ? 100 : 180) == 0)
             {
                 if (Main.rand.NextFloat() < (two ? 0.5f : 0.2f))
                     Projectile.NewProjectile(src, p.Center, Vector2.Zero, ModContent.ProjectileType<SansThrow>(), 1, 0f, Main.myPlayer, p.whoAmI, Main.rand.Next(4));
@@ -73,16 +73,16 @@ namespace CalamityFandom.Common.NPCs
             // Gaster Blasters : toutes les 20 s (10 s en phase 2), 2 s de charge, 5 s de rayon ; grands : 4 s et 4 s
             if (--nextBlaster <= 0)
             {
-                nextBlaster = two ? 600 : 1200;
+                nextBlaster = Every(npc, two ? 600 : 1200);
                 bool big = Main.rand.NextFloat() < (two ? 0.5f : 0.0625f);
                 Vector2 at = p.Center + Main.rand.NextVector2CircularEdge(1f, 1f) * (big ? 520f : 380f);
                 Projectile.NewProjectile(src, at, Vector2.Zero, ModContent.ProjectileType<SansBlaster>(), 1, 0f, Main.myPlayer, big ? 1f : 0f, p.whoAmI);
             }
             // Metal Cog craché par la bouche
-            if (timer % (two ? 150 : 240) == 60)
+            if ((timer + 60) % Every(npc, two ? 150 : 240) == 0)
                 Projectile.NewProjectile(src, eyes, npc.SafeDirectionTo(p.Center).RotatedByRandom(0.3) * 8f, ModContent.ProjectileType<SansCog>(), 1, 0f, Main.myPlayer, two ? 1f : 0f);
             // Lasers des yeux, ou boules de feu
-            if (timer % (two ? 110 : 160) == 30)
+            if ((timer + 30) % Every(npc, two ? 110 : 160, true) == 0)
             {
                 Vector2 v = npc.SafeDirectionTo(p.Center) * 3.5f;
                 if (Main.rand.NextBool(3))
@@ -96,14 +96,15 @@ namespace CalamityFandom.Common.NPCs
             if (two)
             {
                 // Os géant qui tourne 3 fois au centre de l'écran (celui du joueur)
-                if (timer % 900 == 450)
+                if ((timer + 450) % Every(npc, 900) == 0)
                     Projectile.NewProjectile(src, p.Center, Vector2.Zero, ModContent.ProjectileType<SansSpinBone>(), 1, 0f, Main.myPlayer);
                 // Os de métal explosifs lancés en l'air
-                if (timer % 200 == 100)
+                if ((timer + 100) % Every(npc, 200) == 0)
                     for (int i = 0; i < 3; i++)
                         Projectile.NewProjectile(src, eyes, new Vector2(Main.rand.NextFloat(-6f, 6f), Main.rand.NextFloat(-12f, -8f)), ModContent.ProjectileType<SansMetalBone>(), 1, 0f, Main.myPlayer);
                 // Téléportation toutes les 10 s, n'importe où autour du joueur
-                if (timer % 600 == 0)
+                // Revengeance : « teleports more frequently » (7,5 s)
+                if (timer % (CalamityMod.World.CalamityWorld.revenge ? 450 : 600) == 0)
                 {
                     for (int i = 0; i < 30; i++)
                         Dust.NewDust(npc.position, npc.width, npc.height, DustID.BlueTorch, 0f, 0f, 100, default, 2f);
@@ -113,6 +114,23 @@ namespace CalamityFandom.Common.NPCs
                 }
             }
             return false;
+        }
+
+        /// <summary>
+        /// Intervalle d'une attaque selon le mode : Expert, phase 2 « plus rapide » (x1,2) ; Death, phase 2 à moitié faite
+        /// (18 coups) : +25 % ; lasers et boules de feu en Expert : cadence x1,3.
+        /// </summary>
+        public static int Every(NPC npc, int ticks, bool lasers = false)
+        {
+            float rate = 1f;
+            bool two = !MeatmetalSans.InPhaseOne(npc);
+            if (Main.expertMode && two)
+                rate *= 1.2f;
+            if (CalamityMod.World.CalamityWorld.death && MeatmetalSansTalk.Hits(npc) >= MeatmetalSans.PhaseOneHits + 6)
+                rate *= 1.25f;
+            if (lasers && Main.expertMode)
+                rate *= 1.3f;
+            return Math.Max(1, (int)(ticks / rate));
         }
 
         /// <summary>Sol sous un point (60 cases au plus), sinon le point.</summary>

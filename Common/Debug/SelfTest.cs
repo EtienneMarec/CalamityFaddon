@@ -1136,6 +1136,8 @@ namespace CalamityFandom.Common.Debug
             Expect(Language.Exists("Mods.CalamityFandom.MeatmetalSansTalk.Speech16") && Language.Exists("Mods.CalamityFandom.MeatmetalSansTalk.Death4"), "Meatmetal Sans : discours et messages de mort");
             // Meatmetal Sans, attaques spéciales (04/12, Full Fandom) : boîte et plateforme chargées
             Expect(ModContent.TryFind<ModProjectile>("CalamityFandom", "SansBox", out _) && ModContent.TryFind<ModProjectile>("CalamityFandom", "SansPlatform", out _), "Boîte et plateforme de Sans chargées");
+            // Meatmetal Sans, modes (04/12, Full Fandom) : Handheld Tank et missile chargés
+            Expect(ModContent.TryFind<ModProjectile>("CalamityFandom", "SansTankShell", out _) && ModContent.TryFind<ModProjectile>("CalamityFandom", "SansMinuteman", out _), "Obus du Handheld Tank et Minuteman chargés");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");

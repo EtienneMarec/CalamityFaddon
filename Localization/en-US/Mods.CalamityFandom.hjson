@@ -8184,6 +8184,14 @@ Projectiles: {
 	SansPlatform: {
 		DisplayName: Platform
 	}
+
+	SansTankShell: {
+		DisplayName: 105mm Armor-Piercing Discarding Sabot Fin Stabilized Round
+	}
+
+	SansMinuteman: {
+		DisplayName: Minuteman-III Intercontinental Ballistic Missile
+	}
 }
 
 Stamina.Gauge: Stamina: {0}/{1}
@@ -10948,6 +10956,8 @@ MeatmetalSansTalk: {
 	Death2: "{0} was killed by an Intentional Game Design."
 	Death3: "{0} faced judgement for their crimes."
 	Death4: "{0} was flayed down to the bone."
+
+	Nuked: "{0} was caught in a Minuteman-III Intercontinental Ballistic Missile."
 }
 
 Keybinds: {

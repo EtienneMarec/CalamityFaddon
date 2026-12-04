@@ -181,7 +181,10 @@ namespace CalamityFandom.Common.NPCs
     /// tomber le coup à 0, test du 28/10) et Poisoned 5 s.</summary>
     public static class MeatmetalSansAttack
     {
-        public static void OneDamage(ref Player.HurtModifiers modifiers) => modifiers.ModifyHurtInfo += (ref Player.HurtInfo info) => info.Damage = 1;
+        /// <summary>Full Fandom, Death : « Sans now deals 2 damage rather than 1 ».</summary>
+        public static int Damage => Config.FandomMode.IsFull && CalamityMod.World.CalamityWorld.death ? 2 : 1;
+
+        public static void OneDamage(ref Player.HurtModifiers modifiers) => modifiers.ModifyHurtInfo += (ref Player.HurtInfo info) => info.Damage = Damage;
 
         public static bool FromSans(IEntitySource source) => source is EntitySource_Parent parent && parent.Entity switch
         {

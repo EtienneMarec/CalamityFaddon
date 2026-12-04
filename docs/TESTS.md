@@ -1508,6 +1508,17 @@ Lot du 04/12 (79) : Full Fandom, `/wikispawn Meatmetal Sans` ; une attaque spéc
       noir un instant, puis une attaque spéciale de phase 1 de 5 s) ; lancé vers le haut puis de côté, sans vol, 30 s d'os
       qui arrivent de face
 
+## 110. Lot du 04/12 (80) : Meatmetal Sans (Expert, Revengeance, Death)
+
+Lot du 04/12 (80) : Full Fandom, `/wikispawn Meatmetal Sans` dans chaque difficulté
+
+- [ ] Expert : lasers et boules de feu plus fréquents ; en phase 2, toutes les attaques ~20 % plus rapides
+- [ ] Revengeance : téléportations toutes les 7,5 s en phase 2 ; parfois un obus de char rapide qui coupe la vie en deux
+      (invincibilité normale, pas de poison)
+- [ ] Death : les attaques font 2 dégâts ; à 18 coups, tout 25 % plus rapide ; très rarement (0,01 % par image, ~3 min en
+      moyenne) un missile tombe sur Sans : joueurs morts (« caught in a Minuteman-III... »), Sans et ennemis disparus,
+      sans butin
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (03/12) **Town Slimes** : la page dit « three / {{fantag}} six » sans dire lesquels sont d'un addon. Les six sont
@@ -1567,6 +1578,10 @@ Lot du 04/12 (79) : Full Fandom, `/wikispawn Meatmetal Sans` ; une attaque spéc
 
 - [ ] (04/12) **Meatmetal Sans** : les attaques du wiki (lot 77) remplacent l'IA du Ravager en Full Fandom seulement ;
       aussi en Calamity++ (la version minimale y est déjà dans les deux modes) ?
+
+- [ ] (04/12) **Meatmetal Sans, missile (Death)** : à 0,01 % par image (page), il tombe en moyenne au bout de 2 min 47 :
+      la plupart des combats en Death finissent ainsi, sans victoire. Garder la valeur de la page ? Il retire aussi tous
+      les ennemis du monde (pas les PNJ de ville ni les créatures) : « every other entity » voudrait dire les PNJ aussi.
 
 - [ ] (04/12) **Crabulon** : (1) phase passive (Mushy, départ avec la Delicious Meat) faite en Full Fandom seulement ;
       aussi en Calamity++ ? (2) Seconde phase et départ à 1 % (lot 76) : Full Fandom seulement aussi ? Pas encore faits : l'apparition avec 2 147 483 647 Delicious Meat et le
