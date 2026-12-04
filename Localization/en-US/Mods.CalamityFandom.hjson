@@ -7448,6 +7448,8 @@ Projectiles: {
 	LegacyDragonsBreathBlast.DisplayName: Explosion
 	LegacyToxicannonShot.DisplayName: Flak Shot
 	LegacyToxicannonDrop.DisplayName: Acid Droplet
+	LegacyFlakKrakenGun.DisplayName: Flak Kraken
+	LegacyFlakKrakenProj.DisplayName: Flak Reticle
 	PlagueBalloonBee.DisplayName: Plague Bee
 	VoidBarrierBurst.DisplayName: Void Barrier
 	VoidDarkEnergy.DisplayName: Dark Energy
@@ -11939,6 +11941,7 @@ FullFandomRefontes: {
 	Shadethrower.Tooltip: 66% chance to not consume gel
 	SparkSpreader.Tooltip: 70% chance to not consume gel
 	Leviatitan.Tooltip: Converts musket balls into toxic and normal water blasts
+	FlakKraken.Tooltip: Fires an energy reticle that becomes more powerful over time
 	Hellborn.Tooltip:
 		'''
 		Fires a spread of 3 bullets

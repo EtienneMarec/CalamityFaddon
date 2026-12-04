@@ -62,6 +62,9 @@ namespace CalamityFandom.Common.Legacy
     ///   grosse explosion, On Fire! 6 s, puis dégâts, cadence et recul augmentés pendant 10 s, en baisse progressive.
     /// - Wiki : Flak Toxicannon.txt — obus d'acide sans munitions, seulement vers le haut (cône de 45°) ; ils éclatent au
     ///   sommet de leur course, parfois en gouttes à tête chercheuse.
+    /// Lot du 05/12 (143) :
+    /// - Wiki : Flak Kraken.txt — sans munitions : canon tenu tant qu'on maintient le tir et réticule jaune au curseur qui
+    ///   blesse tout ce qu'il touche, de plus en plus gros et fort (lance-obus à roquettes chez Calamity).
     /// </summary>
     public class FullFandomRefontes : GlobalItem
     {
@@ -76,7 +79,8 @@ namespace CalamityFandom.Common.Legacy
                 || entity.type == ModContent.ItemType<Animosity>() || entity.type == ModContent.ItemType<Svantechnical>()
                 || entity.type == ModContent.ItemType<PearlGod>() || entity.type == ModContent.ItemType<PolarisParrotfish>()
                 || entity.type == ModContent.ItemType<NullificationPistol>() || entity.type == ModContent.ItemType<DragonsBreath>()
-                || entity.type == ModContent.ItemType<Hellborn>() || entity.type == ModContent.ItemType<FlakToxicannon>());
+                || entity.type == ModContent.ItemType<Hellborn>() || entity.type == ModContent.ItemType<FlakToxicannon>()
+                || entity.type == ModContent.ItemType<FlakKraken>());
 
         /// <summary>Armes à projectile tenu chez Calamity qui redeviennent des armes à tir direct (munitions consommées à la main).</summary>
         private static bool WasHoldout(int type) => type == ModContent.ItemType<FetidEmesis>() || type == ModContent.ItemType<Seadragon>()
@@ -195,6 +199,16 @@ namespace CalamityFandom.Common.Legacy
             {
                 item.shoot = ModContent.ProjectileType<LegacyNullShot>();
                 item.UseSound = SoundID.Item33;
+            }
+            else if (item.type == ModContent.ItemType<FlakKraken>())
+            {
+                // Toujours une arme tenue (canon de 2.0.1.005), sans les roquettes de Calamity
+                item.shoot = ModContent.ProjectileType<LegacyFlakKrakenGun>();
+                item.useAmmo = AmmoID.None;
+                item.UseSound = CalamityMod.Sounds.CommonCalamitySounds.LaserCannonSound;
+                item.reuseDelay = 5;
+                item.channel = true;
+                item.noUseGraphic = true;
             }
             else if (WasHoldout(item.type))
             {
@@ -602,6 +616,8 @@ namespace CalamityFandom.Common.Legacy
                         Projectile.NewProjectile(source, position, v, type, damage, knockback, player.whoAmI);
                 }
             }
+            else if (item.type == ModContent.ItemType<FlakKraken>())
+                Projectile.NewProjectile(source, position, velocity, item.shoot, damage, knockback, player.whoAmI);
             else if (item.type == ModContent.ItemType<FlakToxicannon>())
             {
                 // Seulement dans un cône de 45° au-dessus du joueur

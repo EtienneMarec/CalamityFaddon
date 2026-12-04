@@ -1593,6 +1593,12 @@ namespace CalamityFandom.Common.Debug
                     && full == (toxicannon.useAmmo == AmmoID.None && !toxicannon.channel),
                     $"Refontes (lot 142) : Hellborn et Flak Toxicannon de 2.0.1.005 en Full Fandom seulement ({hellborn.useAmmo}, {toxicannon.useAmmo})");
             }
+            // Lot 143 (05/12) : Flak Kraken de 2.0.1.005 en Full Fandom seulement
+            {
+                Item kraken = ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Ranged.FlakKraken>()];
+                Expect(Common.Config.FandomMode.IsFull == (kraken.shoot == ModContent.ProjectileType<Content.Legacy.Projectiles.Ranged.LegacyFlakKrakenGun>()
+                    && kraken.useAmmo == AmmoID.None), $"Refontes (lot 143) : Flak Kraken de 2.0.1.005 en Full Fandom seulement ({kraken.shoot})");
+            }
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");

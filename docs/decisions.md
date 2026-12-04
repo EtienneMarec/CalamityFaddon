@@ -4006,6 +4006,12 @@ Toxicannon portés (`Content/Legacy/Projectiles/Ranged/LegacyToxicannon1205.cs`,
 - [choix] Flak Toxicannon : Sulphuric Poisoning 4 s à l'explosion (infobox ; absent du code de 2.0.1.005), en plus
   d'Irradiated 4 s ; gouttes Irradiated 3 s.
 
+### Lot du 05/12 (143) : Flak Kraken, version 2.0.1.005 en Full Fandom (`Common/Legacy/FullFandomRefontes.cs`)
+
+Même règle que le lot 133. Canon tenu et réticule portés (`Content/Legacy/Projectiles/Ranged/LegacyFlakKraken1205.cs`,
+canon dessiné avec le sprite de l'arme en 2.0.1.005, que Calamity a changé) ; plus de roquettes. Le réticule commence à
+presque 0 % des dégâts et atteint 100 % en ~8 s (code de 2.0.1.005, « becomes more powerful over time » de la page).
+
 ### Antlion Bar (03/12)
 
 - [choix] La page dit « 25 Antlion Ore au Glass Kiln » mais aucun registre ne contient la recette : ajoutée à notre wiki

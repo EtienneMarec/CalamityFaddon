@@ -2157,6 +2157,15 @@ Lot du 04/12 (114) : Flame Cube, Exo Box, Plague Station
       parfois en gouttes qui suivent les ennemis. Infobulles de la page
 - [ ] Calamity++ : les deux armes de Calamity 2.2.2, inchangées
 
+## 169. Lot du 05/12 (143) : Flak Kraken, version 2.0.1.005 en Full Fandom
+
+`/wikigive Flak Kraken`
+
+- [ ] Full Fandom : sans munitions ; maintenir le tir : le canon (sprite de 2.0.1.005) suit lentement le curseur et un
+      réticule jaune tournant y apparaît, minuscule puis de plus en plus gros et fort (~8 s), qui blesse tout ce qu'il
+      touche et suit le curseur ; relâcher : tout disparaît. Infobulle de la page
+- [ ] Calamity++ : le lance-obus de Calamity 2.2.2 (roquettes), inchangé
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (04/12) **Giant Plantera Bulb en double** : Calamity 2.2.2 en a déjà une (tuile `GiantPlanteraBulb`, 5 × 5, qui
