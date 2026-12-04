@@ -7391,6 +7391,11 @@ Projectiles: {
 	DualpoonProj.DisplayName: Dualpoon
 	TriploonProj.DisplayName: Triploon
 	LegacyMistArrow.DisplayName: Mist Arrow
+	LegacyShootProxy.DisplayName: Shot
+	LegacyMagnaBlast.DisplayName: Blast
+	LegacySlimeBolt.DisplayName: Bolt
+	LegacyMeowFire.DisplayName: Meow Fire
+	LegacyBoltArrow.DisplayName: Bolt Arrow
 	PlagueBalloonBee.DisplayName: Plague Bee
 	VoidBarrierBurst.DisplayName: Void Barrier
 	VoidDarkEnergy.DisplayName: Dark Energy
@@ -11852,6 +11857,22 @@ CrabulonMeat: {
 	Delight: Is that a Yharic Delight I see? What poor taste you have! Try my Delicious Meat instead!
 	Gone: Crabulon is gone for good.
 	QuoteLeft: Oh, you don't have any Shroom Coins? That's too bad, here's a free sample.
+}
+
+FullFandomRefontes: {
+	MagnaCannon.Tooltip: Fires a concentrated blast of energy
+	SpeedBlaster.Tooltip: Shoots a string of paint blasts
+	OverloadedBlaster.Tooltip:
+		'''
+		33% chance to not consume gel
+		Fires a large spread of bouncing slime
+		'''
+	Meowthrower.Tooltip:
+		'''
+		50% chance to not consume gel
+		Fires blue and pink flames that emit meows on enemy hits
+		'''
+	Barinade.Tooltip: Converts wooden arrows into electric bolt arrows that explode
 }
 
 FullFandomHydra: {
