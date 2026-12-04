@@ -4656,6 +4656,26 @@ Page Goozma (Phase 2, Phase 3, Summons). Les deux modes.
 - **[technique]** Images de la page (Pre-Hardmode, Hardmode = Godseeker, Unfulfilled) pour les Servants et les Neurons ;
   Chromatic / Entropic Shards : éclat de Crystal Storm du jeu teinté ; lasers et rayon dessinés en aplats.
 
+### Goozma : après le combat, Flahium, boss vaincus (04/12, `Content/NPCs/Goozma/GoozmaAftermath.cs`)
+
+Page Goozma (Aftermath, Resistances, Notes). Les deux modes.
+- **[choix]** « All crafting recipes that involve Gel no longer require Gel » : chaque recette qui demande de la Gel et au
+  moins un autre ingrédient reçoit une copie sans Gel (mêmes stations et conditions, plus « After Goozma has been
+  defeated »), disponible une fois Goozma vaincu dans sa version complète (pas l'Unfulfilled, pas apprivoisé). Les
+  recettes faites uniquement de Gel ne sont pas copiées (l'objet viendrait de rien). Les copies ne se défont pas au
+  Shimmer.
+- **[choix]** « only take 1% damage from any item crafted with Flahium Bars » : objets dont une recette demande une
+  Flahium Bar (directement), et les projectiles qu'ils tirent (y compris les projectiles de ces projectiles). Goozma et
+  ses quatre vassaux ; pas les Servants ni les Neurons.
+- **[choix]** « the stat buffs after defeating a boss make it significantly harder » : version Pre-Hardmode seulement
+  (en Godseeker, tous les boss d'avant sont vaincus), +10 % de vie et de dégâts par boss vaincu : King Slime, Eye of
+  Cthulhu, Eater of Worlds / Brain of Cthulhu, Skeletron, Queen Bee, Deerclops, Wall of Flesh, Queen Slime, les trois
+  Mechs, Plantera, Golem, Duke Fishron, Empress of Light, Lunatic Cultist, et ceux de Calamity jusqu'à Astrum Deus
+  (Desert Scourge, Crabulon, Hive Mind / Perforators, Slime God, Cryogen, Aquatic Scourge, Brimstone Elemental,
+  Calamitas, Leviathan, Astrum Aureus, Plaguebringer Goliath, Ravager, Astrum Deus). Goozma, vassaux, Servants, Neurons.
+- **[technique]** Les copies sans Gel sont faites en PostAddRecipes de `GoozmaGelRecipes` : les systèmes sont chargés par
+  nom complet, `CalamityFandom.Content...` passe après `CalamityFandom.Common...` (donc après les recettes du wiki).
+
 ### Crabulon : apparition et phase passive (04/12, `Content/NPCs/MushroomElemental/`, `Common/NPCs/CrabulonPassive.cs`)
 
 Pages Crabulon (Spawn, Behavior), Mushroom Elemental et Mushy.

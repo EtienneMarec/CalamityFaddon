@@ -10311,6 +10311,7 @@ Taming: {
 }
 
 Conditions: {
+	GoozmaDowned: After Goozma has been defeated
 	DiscordianSigil: While Permafrost's Concoction is equipped or under Fluorescent Vodka
 	DraedonsRemote: Summoned with Draedon's Remote
 	HasMagnum: When you carry a Magnum or a Lightning Hawk

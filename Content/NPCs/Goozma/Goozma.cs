@@ -1,5 +1,6 @@
 using System;
 using System.IO;
+using System.Linq;
 using CalamityFandom.Common.Config;
 using CalamityFandom.Common.Taming;
 using CalamityMod;
@@ -64,7 +65,24 @@ namespace CalamityFandom.Content.NPCs.Goozma
             : (flags & FlagGodseeker) != 0 ? Main.hslToRgb(Main.GlobalTimeWrappedHourly * 0.4f % 1f, 1f, 0.6f) : new Color(90, 255, 100);
 
         /// <summary>Dégâts des tirs de Goozma : {{dv|10|20}} Pre-Hardmode, {{dv|300|600}} Godseeker.</summary>
-        public int ShotDamage => Godseeker ? Dv.ProjDamage(300, 600, 600, 600) : Dv.ProjDamage(10, 20, 20, 20);
+        public int ShotDamage => (int)((Godseeker ? Dv.ProjDamage(300, 600, 600, 600) : Dv.ProjDamage(10, 20, 20, 20)) * Bonus(Flags));
+
+        /// <summary>
+        /// « the stat buffs after defeating a boss make it significantly harder » : [choix] +10 % de vie et de dégâts par
+        /// boss vaincu, pour la version Pre-Hardmode (Goozma, vassaux et invocations).
+        /// </summary>
+        public static float Bonus(int flags) => (flags & FlagGodseeker) != 0 ? 1f : 1f + 0.1f * DownedBosses();
+
+        public static int DownedBosses() => new[]
+        {
+            NPC.downedSlimeKing, NPC.downedBoss1, NPC.downedBoss2, NPC.downedBoss3, NPC.downedQueenBee, NPC.downedDeerclops, Main.hardMode,
+            NPC.downedQueenSlime, NPC.downedMechBoss1, NPC.downedMechBoss2, NPC.downedMechBoss3, NPC.downedPlantBoss, NPC.downedGolemBoss,
+            NPC.downedFishron, NPC.downedEmpressOfLight, NPC.downedAncientCultist,
+            DownedBossSystem.downedDesertScourge, DownedBossSystem.downedCrabulon, DownedBossSystem.downedHiveMind || DownedBossSystem.downedPerforator,
+            DownedBossSystem.downedSlimeGod, DownedBossSystem.downedCryogen, DownedBossSystem.downedAquaticScourge, DownedBossSystem.downedBrimstoneElemental,
+            DownedBossSystem.downedCalamitasClone, DownedBossSystem.downedLeviathan, DownedBossSystem.downedAstrumAureus, DownedBossSystem.downedPlaguebringer,
+            DownedBossSystem.downedRavager, DownedBossSystem.downedAstrumDeus,
+        }.Count(b => b);
 
         public override void SetStaticDefaults()
         {
@@ -129,7 +147,7 @@ namespace CalamityFandom.Content.NPCs.Goozma
             NPC.width = Godseeker ? 210 : 80;
             NPC.height = Godseeker ? 210 : 120;
             NPC.Center = c;
-            NPC.lifeMax = Godseeker ? Dv.Dv(5000000, 7500000, 10000000, 10000000) : Dv.Dv(4000, 6000, 8000, 8000);
+            NPC.lifeMax = (int)((Godseeker ? Dv.Dv(5000000, 7500000, 10000000, 10000000) : Dv.Dv(4000, 6000, 8000, 8000)) * Bonus(Flags));
             NPC.life = NPC.lifeMax;
             NPC.defense = NPC.defDefense = Defense(Flags);
             if (Godseeker)
@@ -605,7 +623,7 @@ namespace CalamityFandom.Content.NPCs.Goozma
         protected int Shot(int godseekerNormal)
         {
             int n = Godseeker ? godseekerNormal : Math.Max(1, godseekerNormal / 10);
-            return Dv.ProjDamage(n, n * 2, n * 2, n * 2);
+            return (int)(Dv.ProjDamage(n, n * 2, n * 2, n * 2) * GoozmaBoss.Bonus(Flags));
         }
 
         private void Init(GoozmaBoss g)
@@ -616,13 +634,13 @@ namespace CalamityFandom.Content.NPCs.Goozma
             NPC.width = (int)(140 * Scale);
             NPC.height = (int)(92 * Scale);
             NPC.Center = c;
-            NPC.lifeMax = Godseeker ? Dv.Dv(5000000, 7500000, 10000000, 10000000) : Dv.Dv(4000, 6000, 8000, 8000);
+            NPC.lifeMax = (int)((Godseeker ? Dv.Dv(5000000, 7500000, 10000000, 10000000) : Dv.Dv(4000, 6000, 8000, 8000)) * GoozmaBoss.Bonus(Flags));
             NPC.life = NPC.lifeMax;
             NPC.defense = NPC.defDefense = GoozmaBoss.Defense(Flags);
             // DR 50 % (page) ; [choix, à valider] 10 % en Calamity++ pour la version Pre-Hardmode
             NPC.Calamity().DR = !Godseeker && !FandomMode.IsFull ? 0.1f : 0.5f;
             int contact = Godseeker ? Contact : Contact / 10;
-            NPC.damage = NPC.defDamage = Dv.Dv(contact, contact * 2, contact * 2, contact * 2);
+            NPC.damage = NPC.defDamage = (int)(Dv.Dv(contact, contact * 2, contact * 2, contact * 2) * GoozmaBoss.Bonus(Flags));
         }
 
         public override void AI()

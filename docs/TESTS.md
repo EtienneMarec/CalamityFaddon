@@ -1562,6 +1562,15 @@ Lot du 04/12 (83) : `/wikispawn Goozma` (ou l'apparition du lot 82) ; tuer les q
       balaie et s'élargit en cône au bout de 5 s (parfois demi-tour), Servants et mines ; lasers rapides ; second rayon
       avec des Neurons. Il meurt et lâche son butin
 
+## 114. Lot du 04/12 (84) : Goozma (après le combat, Flahium, boss vaincus)
+
+Lot du 04/12 (84) : Wood, Gel, Torch ; une arme en Flahium Bar (Quantum Flahium Militia Device...)
+
+- [ ] Avant Goozma : la Torch demande de la Gel ; après l'avoir vaincu (version complète) : une recette de Torch sans
+      Gel apparaît (« After Goozma has been defeated »)
+- [ ] Une arme faite avec des Flahium Bars ne fait que 1 % de ses dégâts à Goozma et à ses vassaux (et ses projectiles)
+- [ ] Version Pre-Hardmode : plus de vie à chaque boss vaincu (+10 % par boss : avec 5 boss, 4 000 → 6 000 PV en normal)
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (03/12) **Town Slimes** : la page dit « three / {{fantag}} six » sans dire lesquels sont d'un addon. Les six sont

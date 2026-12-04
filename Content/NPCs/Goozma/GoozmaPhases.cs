@@ -44,7 +44,7 @@ namespace CalamityFandom.Content.NPCs.Goozma
         protected int Shot(int godseekerNormal)
         {
             int n = Godseeker ? godseekerNormal : Math.Max(1, godseekerNormal / 10);
-            return Dv.ProjDamage(n, n * 2, n * 2, n * 2);
+            return (int)(Dv.ProjDamage(n, n * 2, n * 2, n * 2) * GoozmaBoss.Bonus(Flags));
         }
 
         public override void AI()
@@ -115,10 +115,10 @@ namespace CalamityFandom.Content.NPCs.Goozma
             NPC.width = Godseeker ? 44 : 26;
             NPC.height = Godseeker ? 56 : 30;
             NPC.Center = c;
-            NPC.lifeMax = Godseeker ? Dv.Dv(5000, 7500, 10000, 10000) : Dv.Dv(10, 15, 20, 20);
+            NPC.lifeMax = (int)((Godseeker ? Dv.Dv(5000, 7500, 10000, 10000) : Dv.Dv(10, 15, 20, 20)) * GoozmaBoss.Bonus(Flags));
             NPC.life = NPC.lifeMax;
             int contact = Godseeker ? 75 : 7;
-            NPC.damage = NPC.defDamage = Dv.Dv(contact, contact * 2, contact * 2, contact * 2);
+            NPC.damage = NPC.defDamage = (int)(Dv.Dv(contact, contact * 2, contact * 2, contact * 2) * GoozmaBoss.Bonus(Flags));
         }
 
         protected override void Behave(NPC goozma, Player p)
@@ -181,7 +181,7 @@ namespace CalamityFandom.Content.NPCs.Goozma
             NPC.width = Godseeker ? 34 : 26;
             NPC.height = Godseeker ? 32 : 24;
             NPC.Center = c;
-            NPC.lifeMax = Godseeker ? Dv.Dv(20000, 30000, 40000, 40000) : Dv.Dv(200, 300, 400, 400);
+            NPC.lifeMax = (int)((Godseeker ? Dv.Dv(20000, 30000, 40000, 40000) : Dv.Dv(200, 300, 400, 400)) * GoozmaBoss.Bonus(Flags));
             NPC.life = NPC.lifeMax;
             NPC.Calamity().DR = 0.25f;
             NPC.localAI[1] = Main.rand.Next(180);

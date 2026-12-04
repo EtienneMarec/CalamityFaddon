@@ -1148,6 +1148,11 @@ namespace CalamityFandom.Common.Debug
             // Goozma, phases 2 et 3 (04/12) : Servants, Neurons, lasers et rayon de la mort chargés
             Expect(ModContent.TryFind<ModNPC>("CalamityFandom", "ServantOfGoozma", out _) && ModContent.TryFind<ModNPC>("CalamityFandom", "GoozmaNeuron", out _), "Servant of Goozma et Goozma Neuron chargés");
             Expect(ModContent.TryFind<ModProjectile>("CalamityFandom", "GoozmaLaser", out _) && ModContent.TryFind<ModProjectile>("CalamityFandom", "GoozmaDeathray", out _), "lasers et rayon de la mort de Goozma chargés");
+            // Goozma, après le combat (04/12) : copies sans Gel (Torch), objets en Flahium Bar repérés
+            Expect(Content.NPCs.Goozma.GoozmaGelRecipes.Copies > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => r.createItem.type == ItemID.Torch
+                && r.requiredItem.All(i => i.type != ItemID.Gel) && r.Conditions.Any(c => c.Description.Key == "Mods.CalamityFandom.Conditions.GoozmaDowned")),
+                $"Goozma : {Content.NPCs.Goozma.GoozmaGelRecipes.Copies} recettes sans Gel après lui (dont la Torch)");
+            Expect(Content.NPCs.Goozma.GoozmaFlahiumResistance.FlahiumItems.Count > 0, $"Goozma : {Content.NPCs.Goozma.GoozmaFlahiumResistance.FlahiumItems.Count} objets en Flahium Bar (1 % des dégâts)");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");
