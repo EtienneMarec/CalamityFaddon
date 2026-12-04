@@ -1577,6 +1577,13 @@ namespace CalamityFandom.Common.Debug
             // Lot 139 (05/12) : Nullification Pistol de 2.0.1.005 en Full Fandom seulement
             Expect(Common.Config.FandomMode.IsFull == (ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Ranged.NullificationPistol>()].shoot
                 == ModContent.ProjectileType<Content.Legacy.Projectiles.Ranged.LegacyNullShot>()), "Refontes (lot 139) : Nullification Pistol de 2.0.1.005 en Full Fandom seulement");
+            // Lot 141 (05/12) : Dragon's Breath de 2.0.1.005 (balles, tir direct) en Full Fandom seulement
+            {
+                Item breath = ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Ranged.DragonsBreath>()];
+                Expect(Common.Config.FandomMode.IsFull == (breath.useAmmo == AmmoID.Bullet && !breath.channel
+                    && breath.shoot == ModContent.ProjectileType<Content.Legacy.Projectiles.Ranged.LegacyShootProxy>()),
+                    $"Refontes (lot 141) : Dragon's Breath de 2.0.1.005 en Full Fandom seulement ({breath.useAmmo}, {breath.shoot})");
+            }
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");

@@ -7444,6 +7444,8 @@ Projectiles: {
 	LegacyPolarStar.DisplayName: Polar Star
 	LegacyChargedBlast.DisplayName: Charged Blast
 	LegacyNullShot.DisplayName: Null Shot
+	LegacyDragonsBreathRound.DisplayName: Dragon's Breath Round
+	LegacyDragonsBreathBlast.DisplayName: Explosion
 	PlagueBalloonBee.DisplayName: Plague Bee
 	VoidBarrierBurst.DisplayName: Void Barrier
 	VoidDarkEnergy.DisplayName: Dark Energy
@@ -11935,6 +11937,15 @@ FullFandomRefontes: {
 	Shadethrower.Tooltip: 66% chance to not consume gel
 	SparkSpreader.Tooltip: 70% chance to not consume gel
 	Leviatitan.Tooltip: Converts musket balls into toxic and normal water blasts
+	DragonsBreath.Tooltip:
+		'''
+		Left click fires in two-shot bursts
+		The first shot is a spread of 6 normal bullets
+		The second shot is a tight spread of 6 Dragon's Breath rounds
+		Right click fires full auto and mixes the bullets randomly, but does 20% less damage
+		This weapon has no randomness to its spread pattern
+		66% chance to not consume ammo
+		'''
 	NullificationPistol.Tooltip:
 		'''
 		Is it nullable or not? Let's find out!

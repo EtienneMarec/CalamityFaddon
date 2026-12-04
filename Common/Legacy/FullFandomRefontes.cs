@@ -5,6 +5,7 @@ using CalamityMod;
 using CalamityMod.Items.Weapons.Ranged;
 using Microsoft.Xna.Framework;
 using Terraria;
+using Terraria.Audio;
 using Terraria.DataStructures;
 using Terraria.ID;
 using Terraria.Localization;
@@ -53,6 +54,9 @@ namespace CalamityFandom.Common.Legacy
     ///   (Content/Legacy/Buffs/StatBuffs/PolarisBoost.cs) ; 10 coups de suite : lasers plus forts (125 %) qui se divisent,
     ///   20 : lasers à tête chercheuse qui explosent ; tout se perd si le joueur est touché ou change d'objet.
     /// - Wiki : Nullification Pistol.txt — balle nulle sans munitions qui change au hasard une caractéristique de l'ennemi.
+    /// - Wiki : Dragon_s Breath.txt (141) — fusil à balles (lance-flammes à gel tenu chez Calamity) : clic gauche, rafale de
+    ///   deux tirs de six balles (normales, puis Dragon's Breath qui explosent, serrées) ; clic droit, tir automatique qui
+    ///   mêle trois de chaque, 80 % des dégâts ; éventails sans hasard ; 66 % de munitions économisées.
     /// </summary>
     public class FullFandomRefontes : GlobalItem
     {
@@ -66,11 +70,11 @@ namespace CalamityFandom.Common.Legacy
                 || entity.type == ModContent.ItemType<Seadragon>() || entity.type == ModContent.ItemType<FirestormCannon>()
                 || entity.type == ModContent.ItemType<Animosity>() || entity.type == ModContent.ItemType<Svantechnical>()
                 || entity.type == ModContent.ItemType<PearlGod>() || entity.type == ModContent.ItemType<PolarisParrotfish>()
-                || entity.type == ModContent.ItemType<NullificationPistol>());
+                || entity.type == ModContent.ItemType<NullificationPistol>() || entity.type == ModContent.ItemType<DragonsBreath>());
 
         /// <summary>Armes à projectile tenu chez Calamity qui redeviennent des armes à tir direct (munitions consommées à la main).</summary>
         private static bool WasHoldout(int type) => type == ModContent.ItemType<FetidEmesis>() || type == ModContent.ItemType<Seadragon>()
-            || type == ModContent.ItemType<FirestormCannon>();
+            || type == ModContent.ItemType<FirestormCannon>() || type == ModContent.ItemType<DragonsBreath>();
 
         /// <summary>Tirs par usage en 2.0.1.005 (useTime = useAnimation / tirs), quel que soit le temps d'utilisation de la page.</summary>
         private static int ShotsPerUse(int type)
@@ -83,6 +87,8 @@ namespace CalamityFandom.Common.Legacy
                 return 3;
             if (type == ModContent.ItemType<Svantechnical>())
                 return 12;
+            if (type == ModContent.ItemType<DragonsBreath>())
+                return 2;
             if (type == ModContent.ItemType<AuroraBlazer>() || type == ModContent.ItemType<Shadethrower>())
                 return 1;
             return 0;
@@ -191,8 +197,20 @@ namespace CalamityFandom.Common.Legacy
                 item.channel = false;
                 item.noUseGraphic = false;
                 item.UseSound = SoundID.Item11;
+                if (item.type == ModContent.ItemType<DragonsBreath>())
+                {
+                    // Le son part de Shoot ; balles au lieu du gel de Calamity
+                    item.UseSound = null;
+                    item.useAmmo = AmmoID.Bullet;
+                    item.reuseDelay = DragonsBreathPause;
+                }
             }
         }
+
+        // Dragon's Breath de 2.0.1.005
+        private const int DragonsBreathPause = 15;
+        private const int DragonsBreathPellets = 6;
+        private const float DragonsBreathSpread = 0.018f;
 
         public override Vector2? HoldoutOffset(int type)
         {
@@ -207,7 +225,8 @@ namespace CalamityFandom.Common.Legacy
         }
 
         // Clic droit du Firestorm Cannon : gerbe de fusées, trois fois plus lente
-        public override bool AltFunctionUse(Item item, Player player) => item.type == ModContent.ItemType<FirestormCannon>();
+        public override bool AltFunctionUse(Item item, Player player) =>
+            item.type == ModContent.ItemType<FirestormCannon>() || item.type == ModContent.ItemType<DragonsBreath>();
 
         public override float UseSpeedMultiplier(Item item, Player player)
         {
@@ -216,6 +235,9 @@ namespace CalamityFandom.Common.Legacy
             // Animosity : Calamity ralentit de moitié son clic droit, les temps de 2.0.1.005 sont posés dans CanUseItem
             if (item.type == ModContent.ItemType<Animosity>() && player.altFunctionUse == 2)
                 return 2f;
+            // Dragon's Breath : tir automatique un peu plus lent
+            if (item.type == ModContent.ItemType<DragonsBreath>() && player.altFunctionUse == 2)
+                return 0.8f;
             // Polaris Parrotfish : Calamity tire plus vite près des ennemis ; pas en 2.0.1.005
             // Nullification Pistol : vitesse selon le mode de tir de Calamity ; pas en 2.0.1.005
             if ((item.type == ModContent.ItemType<PolarisParrotfish>() || item.type == ModContent.ItemType<NullificationPistol>()) && item.ModItem is not null)
@@ -241,6 +263,12 @@ namespace CalamityFandom.Common.Legacy
                 item.UseSound = SoundID.Item92;
             else if (item.type == ModContent.ItemType<FirestormCannon>())
                 return true;
+            else if (item.type == ModContent.ItemType<DragonsBreath>())
+            {
+                // Clic droit : tir automatique sans pause entre les rafales
+                item.reuseDelay = player.altFunctionUse == 2 ? 0 : DragonsBreathPause;
+                return true;
+            }
             else if (item.type == ModContent.ItemType<Animosity>())
             {
                 // Temps fixes de 2.0.1.005 (notes de la page) : rafale de trois balles ou tir de précision
@@ -455,7 +483,76 @@ namespace CalamityFandom.Common.Legacy
             }
             else if (item.type == ModContent.ItemType<NullificationPistol>())
                 Projectile.NewProjectile(source, position, velocity, item.shoot, damage, knockback, player.whoAmI);
+            else if (item.type == ModContent.ItemType<DragonsBreath>())
+                ShootDragonsBreath(item, player, source, position, velocity, type, damage, knockback);
             return false;
+        }
+
+        private static void ShootDragonsBreath(Item item, Player player, EntitySource_ItemUse_WithAmmo source, Vector2 position, Vector2 velocity, int type, int damage, float knockback)
+        {
+            ConsumeAmmo(player, item, 0.66f);
+            SoundEngine.PlaySound(SoundID.Item38, position);
+            int round = ModContent.ProjectileType<LegacyDragonsBreathRound>();
+            int[] bullets = new int[DragonsBreathPellets];
+            float spreadFactor = 1f;
+            bool blast = false;
+            if (player.altFunctionUse == 2)
+            {
+                // Tir automatique : trois balles et trois Dragon's Breath mêlées au hasard, éventail plus large
+                damage = (int)(damage * 0.8f);
+                for (int i = 0; i < bullets.Length; i++)
+                    bullets[i] = type;
+                for (int added = 0; added < bullets.Length / 2;)
+                {
+                    int i = Main.rand.Next(bullets.Length);
+                    if (bullets[i] != round)
+                    {
+                        bullets[i] = round;
+                        added++;
+                    }
+                }
+                spreadFactor = 1.52f;
+            }
+            else if (player.itemAnimation >= player.itemAnimationMax - 1)
+            {
+                // Premier tir de la rafale : six balles
+                for (int i = 0; i < bullets.Length; i++)
+                    bullets[i] = type;
+            }
+            else
+            {
+                // Second tir : six Dragon's Breath, éventail serré, souffle de fumée
+                SoundEngine.PlaySound(SoundID.Item74, position);
+                for (int i = 0; i < bullets.Length; i++)
+                    bullets[i] = round;
+                spreadFactor = 0.5f;
+                blast = true;
+            }
+            float angle = DragonsBreathSpread * -0.5f * (bullets.Length - 1) * spreadFactor;
+            for (int i = 0; i < bullets.Length; i++)
+            {
+                Vector2 v = velocity.RotatedBy(angle);
+                Projectile.NewProjectile(source, position, v, bullets[i], damage, knockback, player.whoAmI);
+                angle += DragonsBreathSpread * spreadFactor;
+                if (blast)
+                    DragonsBreathSmoke(item, position, v);
+            }
+        }
+
+        private static void DragonsBreathSmoke(Item item, Vector2 position, Vector2 velocity)
+        {
+            position += velocity.SafeNormalize(Vector2.Zero) * item.width * item.scale * 0.71f;
+            for (int i = 0; i < 30; i++)
+            {
+                int roll = Main.rand.Next(6);
+                int dustID = roll == 0 ? 262 : roll <= 2 ? 54 : 53;
+                Vector2 v = new Vector2(Main.rand.NextFloat(3f, 13f), 0f).RotatedBy(velocity.ToRotation()).RotatedBy(-0.06f).RotatedByRandom(0.12f);
+                if (Main.rand.NextBool(4))
+                    v = Vector2.Lerp(v, -Vector2.UnitY * v.Length(), Main.rand.NextFloat(0.6f, 0.85f)) * 0.6f;
+                Dust dust = Dust.NewDustDirect(position, 1, 1, dustID, v.X, v.Y, 0, default, Main.rand.NextFloat(0.5f, 1.6f));
+                dust.noGravity = true;
+                dust.position = position;
+            }
         }
 
         /// <summary>

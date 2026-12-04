@@ -3986,6 +3986,15 @@ Full Fandom, l'objet de Calamity sous le nom du wiki en Calamity++ (`WikiData/ba
 (DWArrow, retirée de Calamity) portée avec ses deux textures ; valeurs de l'infobox (rareté 14 = Cosmic Purple, vente
 28 or), identiques au code.
 
+### Lot du 05/12 (141) : Dragon's Breath, version 2.0.1.005 en Full Fandom (`Common/Legacy/FullFandomRefontes.cs`)
+
+Même règle que le lot 133. Calamity en a fait un lance-flammes à gel tenu en main ; la page décrit le fusil à balles de
+2.0.1.005 : munitions Bullet, tir mandataire et munitions consommées à la main (lot 136). Balle et explosion portées
+(`Content/Legacy/Projectiles/Ranged/LegacyDragonsBreath1205.cs`, texture de l'explosion de Calamity, inchangée).
+
+- [choix] Balle : On Fire! 5 s (infobox ; Dragonfire 5 s dans le code de 2.0.1.005) ; explosion On Fire! 3 s (code et
+  infobox).
+
 ### Antlion Bar (03/12)
 
 - [choix] La page dit « 25 Antlion Ore au Glass Kiln » mais aucun registre ne contient la recette : ajoutée à notre wiki

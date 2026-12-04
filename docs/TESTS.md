@@ -2136,6 +2136,16 @@ Lot du 04/12 (114) : Flame Cube, Exo Box, Plague Station
 - [ ] Calamity++ : `/wikigive Deathwind` donne le Thread of Eradication de Calamity sous le nom du wiki ; notre portage
       n'existe pas
 
+## 167. Lot du 05/12 (141) : Dragon's Breath, version 2.0.1.005 en Full Fandom
+
+`/wikigive Dragon's Breath, Musket Ball`
+
+- [ ] Full Fandom : fusil tenu normalement qui tire des balles (plus de gel) ; clic gauche, rafale de deux tirs : six
+      balles en éventail régulier, puis six Dragon's Breath serrées (fumée, explosions, On Fire!), pause ; clic droit
+      maintenu, tir automatique un peu plus lent qui mêle trois balles et trois Dragon's Breath, 80 % des dégâts ;
+      66 % de munitions économisées. Infobulle de la page
+- [ ] Calamity++ : le lance-flammes de Calamity 2.2.2, inchangé
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (04/12) **Giant Plantera Bulb en double** : Calamity 2.2.2 en a déjà une (tuile `GiantPlanteraBulb`, 5 × 5, qui
