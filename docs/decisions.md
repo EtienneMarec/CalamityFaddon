@@ -3003,6 +3003,9 @@ page). Cookie Bunny : pertes divisées par deux (sauf Stylist / Zoologist, qui v
   bestioles) en Hardmode ; Sunken Withdrawal **1 heure** (infobox ; le texte dit 2 heures) ; en reprendre retire le
   manque. **[technique]** Le flou d'écran n'est pas fait.
 - Pas fait : Demon Trophy (les « Future bosses » n'existent pas), Coco's Feather (pas de page).
+- **[technique] Debug Stamina Disabler** (04/12, demande de l'utilisateur, `Content/Items/Debug/`) : accessoire de debug
+  hors wiki, sans source en jeu (`/wikigive Debug Stamina Disabler`). Équipé, la Stamina est coupée dans tous les modes :
+  jauge cachée et pleine, aucune perte, Panic Attack retirée, Dark Statis annulé. Sprite du Stopwatch de Terraria.
 
 ### Lot du 30/11, 2e retour : armes (`Content/Items/Weapons/Lot1130/`, Redtide Spear dans `Content/Legacy/`)
 

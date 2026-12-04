@@ -1503,6 +1503,9 @@ namespace CalamityFandom.Common.Debug
                 && ContentSamples.NpcsByNetId[debris].BannerID() > 0 && Item.BannerToItem(Item.NPCtoBanner(ContentSamples.NpcsByNetId[debris].BannerID())) == WikiRecipes.ResolveItem("Phantom Debris Banner")
                 && !ElementData.UnresolvedNPCs.Contains("Phantom Debris") && Drops(debris, "Ancient Bone Dust") && Drops(debris, "Phantoplasm"),
                 "Phantom Debris : ennemi porté, bannière, éléments, Ancient Bone Dust et Phantoplasm");
+            // Debug Stamina Disabler (04/12) : accessoire de debug qui coupe la Stamina
+            Expect(WikiRecipes.ResolveItem("Debug Stamina Disabler") == ModContent.ItemType<Content.Items.Debug.DebugStaminaDisabler>()
+                && ContentSamples.ItemsByType[ModContent.ItemType<Content.Items.Debug.DebugStaminaDisabler>()].accessory, "Debug Stamina Disabler : accessoire, résolu par son nom");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");

@@ -2035,6 +2035,13 @@ Lot du 04/12 (114) : Flame Cube, Exo Box, Plague Station
       monte les marches et saute les murs ; 120 / 240 PV avant le Moon Lord (1600 / 3200 après), War Cleave au contact ;
       lâche Ancient Bone Dust (et Phantoplasm après le Moon Lord) ; sa bannière s'obtient après 50 kills
 
+## 157. Debug du 04/12 : Debug Stamina Disabler
+
+`/wikigive Debug Stamina Disabler` (Revengeance, Metabolic Converter utilisé)
+
+- [ ] Équipé : la jauge de Stamina disparaît et ne baisse plus (ennemis proches, Stylist...), une Panic Attack en cours
+      s'arrête ; retiré : la jauge revient pleine et la mécanique reprend
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (04/12) **Giant Plantera Bulb en double** : Calamity 2.2.2 en a déjà une (tuile `GiantPlanteraBulb`, 5 × 5, qui

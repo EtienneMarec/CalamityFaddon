@@ -38,6 +38,8 @@ namespace CalamityFandom.Common.Stamina
 
         public float Stamina = BaseMax;
         public int ZeroesThisLife;
+        /// <summary>Debug Stamina Disabler équipé : la mécanique est coupée (remis à faux chaque image).</summary>
+        public bool Disabled;
         /// <summary>Images avant l'arrivée de Dark Statis (-1 : rien de prévu).</summary>
         public int StatisTimer = -1;
 
@@ -51,7 +53,7 @@ namespace CalamityFandom.Common.Stamina
         public int Max => BaseMax + Upgrades.Where(u => Boosters.Used.Contains(u.booster)).Sum(u => u.amount);
 
         /// <summary>Revengeance, après le Metabolic Converter (comme la Rage et l'Adrénaline).</summary>
-        public bool Active => CalamityWorld.revenge && Player.GetModPlayer<MetabolicPlayer>().Converted;
+        public bool Active => !Disabled && CalamityWorld.revenge && Player.GetModPlayer<MetabolicPlayer>().Converted;
 
         /// <summary>
         /// Cookie Bunny : toutes les pertes divisées par deux (sauf le Stylist et la Zoologist) ; Calamity++ : divisées en plus
@@ -72,6 +74,8 @@ namespace CalamityFandom.Common.Stamina
         }
 
         public override void OnEnterWorld() => Refill();
+
+        public override void ResetEffects() => Disabled = false;
 
         public override void OnRespawn()
         {
@@ -108,6 +112,11 @@ namespace CalamityFandom.Common.Stamina
             if (!Active)
             {
                 Stamina = Max;
+                if (Disabled)
+                {
+                    Player.ClearBuff(ModContent.BuffType<PanicAttack>());
+                    StatisTimer = -1;
+                }
                 return;
             }
             Stamina = Math.Min(Stamina, Max);

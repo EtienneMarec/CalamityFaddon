@@ -6651,6 +6651,15 @@ Items: {
 		Tooltip: ""
 	}
 
+	DebugStaminaDisabler: {
+		DisplayName: Debug Stamina Disabler
+		Tooltip:
+			'''
+			Debug item
+			Disables the Stamina mechanic while equipped
+			'''
+	}
+
 	Dogscule: {
 		DisplayName: Dogscule
 		Tooltip: ""
