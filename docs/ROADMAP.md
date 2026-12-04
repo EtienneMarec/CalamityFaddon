@@ -51,8 +51,8 @@ Chiffres : `reports/README.md`, `reports/recipes.md`, `reports/loot_applied.md` 
 
 - [ ] **Meatmetal Sans** (page Ravager) : vrai combat façon Sans (os, Gaster Blasters, écran noir, Handheld Tank),
       2 phases, apparence ; version minimale déjà en place
-      **04/12** : attaques régulières des deux phases, dialogues, phase 1.5 (Full Fandom). **Reste** : attaques spéciales
-      (boîtes, plateformes, blackouts), Handheld Tank (Revengeance), missile (Death), musiques
+      **04/12** : attaques régulières des deux phases, dialogues, phase 1.5 (Full Fandom). **Reste** : 4 attaques spéciales
+      de plateformes (les autres faites le 04/12), Handheld Tank (Revengeance), missile (Death), musiques
 - [ ] **Crabulon** (page Crabulon, sections Spawn et Behavior ; noté le 31/10 à la demande de l'utilisateur) : apparition
       inventée (un Mushroom Elemental amené près d'un Barocrab entre dans le crabe : petite animation) ; autre apparition
       avec 2 147 483 647 Delicious Meat près d'un Barocrab, seulement s'il a déjà été apprivoisé (Crabulon « intoxiqué »

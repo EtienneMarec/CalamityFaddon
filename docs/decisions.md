@@ -862,6 +862,21 @@ Page Ravager (Spawn, Behavior, Phase 1.5, Tips). Full Fandom seulement, comme le
   multijoueur, seul ce cas n'est vu que par le client (pas de trahison côté serveur).
 - **[technique]** Le discours et l'épargne sont suivis sur chaque machine à partir de la vie de Sans (synchronisée).
 
+### Meatmetal Sans : attaques spéciales (04/12, `Common/NPCs/MeatmetalSansSpecials.cs`)
+
+Page Ravager, Special Attacks. Full Fandom seulement. Pas d'attaque spéciale pendant la phase 1.5 et la trahison.
+- **[choix]** Boîte : 560 x 360 px autour du joueur, bord blanc ; le joueur y est retenu (vitesse annulée contre les bords,
+  grappins décrochés), pas les ennemis. Plateformes : on s'y tient en tombant dessus (bas pour traverser).
+- **[choix]** Faites en phase 1 : os à trou (10 os de 1 200 px, trou de 100 px, 6 px/image, espacés de 16 cases) ; « petite
+  plateforme » (10 s : os de 46 px tous les 20 px en bas, plateforme de 100 px, trois os de 110 px) ; os par le bas et par
+  le haut (15 s : un petit toutes les 0,5 s, un grand toutes les 1,25 s). Les trois parcours de plateformes (3 et 7
+  plateformes, longues plateformes mobiles) et les plateformes qui défilent avec des Gaster Blasters horizontaux : pas
+  encore faits.
+- **[choix]** Phase 2 : cercle = 8 Gaster Blasters par tour (rayon 330 px, un tous les 1/4 s ; charge 2/3 s, rayon 1/2 s) ;
+  blackouts = noir 0,4 s toutes les 5 s pendant 1 min, chaque fois une attaque de phase 1 de 4,6 s autour du joueur ;
+  chute en BDSM = lancers haut puis côté, puis 30 s d'os à trou et d'os horizontaux venant du côté du lancer (la gravité
+  de côté n'est pas faisable : le joueur reste sur place, les os défilent).
+
 ### Portages du 26/10 (`Content/Legacy/`, objets qui débloquent des recettes ou du butin)
 
 - **[choix]** **Psychotic Amulet** : retiré de Calamity en juin 2022, avant 2.0.1.005 (porté depuis le commit qui le

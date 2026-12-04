@@ -242,7 +242,7 @@ During Phase 2, Meatmetal Sans changes his appearance drastically. Rather than h
 
 == Notes ==
 *There is a rare bug that makes it so Meatmetal Sans sometimes resets the hit counter, which restarts the fight from the beginning.
-*In the current version of Calamity Fandom, the hit counter is shown as life: Meatmetal Sans has 23 life, every hit removes exactly 1, and hits landed less than 1.5 seconds after the previous one are dodged. All of its attacks deal 1 damage and inflict [[Poisoned]] for 5 seconds. {{mode|It fights with its regular attacks (bones, Gaster Blasters, Metal Cogs, lazers, fireballs), talks after every hit and gives its Phase 1.5 speech; its Special Attacks (boxes, blackouts) and the Handheld Tank are not in the game yet.|Its own attacks are not in the game: it still fights with the Ravager's attacks.}}
+*In the current version of Calamity Fandom, the hit counter is shown as life: Meatmetal Sans has 23 life, every hit removes exactly 1, and hits landed less than 1.5 seconds after the previous one are dodged. All of its attacks deal 1 damage and inflict [[Poisoned]] for 5 seconds. {{mode|It fights with its regular attacks (bones, Gaster Blasters, Metal Cogs, lazers, fireballs), talks after every hit, gives its Phase 1.5 speech and uses most of its Special Attacks (bone walls, boxes, the Gaster Blaster circle, blackouts, the sideways fall); the platforming segments and the Handheld Tank are not in the game yet.|Its own attacks are not in the game: it still fights with the Ravager's attacks.}}
 
 == Tips ==
 {{dablink|For more elaborate strategies on defeating Ravager, including [[weapon]] and [[tgc:Guide:Arena|arena]] recommendations, see [[Guide:Ravager strategies]].}}

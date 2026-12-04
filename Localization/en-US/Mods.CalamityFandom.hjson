@@ -8172,6 +8172,18 @@ Projectiles: {
 	SansBetrayalBone: {
 		DisplayName: Bone
 	}
+
+	SansBone: {
+		DisplayName: Bone
+	}
+
+	SansBox: {
+		DisplayName: Box
+	}
+
+	SansPlatform: {
+		DisplayName: Platform
+	}
 }
 
 Stamina.Gauge: Stamina: {0}/{1}

@@ -291,12 +291,14 @@ namespace CalamityFandom.Common.NPCs
         }
     }
 
-    /// <summary>Gaster Blaster (ai[0] = 1 : grand) : vise le joueur (ai[1]) en chargeant (2 s / 4 s), puis tire un rayon (5 s / 4 s).</summary>
+    /// <summary>Gaster Blaster (ai[0] = 1 : grand, 2 : rapide) : vise le joueur (ai[1]) en chargeant (2 s / 4 s), puis tire un rayon (5 s / 4 s).</summary>
     public class SansBlaster : SansProjectile
     {
         private bool Big => Projectile.ai[0] == 1f;
-        private int Charge => Big ? 240 : 120;
-        private int Fire => Big ? 240 : 300;
+        /// <summary>ai[0] = 2 : Gaster Blaster rapide du cercle (attaque spéciale de la phase 2).</summary>
+        private bool Quick => Projectile.ai[0] == 2f;
+        private int Charge => Quick ? 40 : Big ? 240 : 120;
+        private int Fire => Quick ? 30 : Big ? 240 : 300;
         private bool Firing => Projectile.localAI[0] >= Charge;
         private float Width => Big ? 70f : 34f;
 
@@ -337,8 +339,8 @@ namespace CalamityFandom.Common.NPCs
         public override bool PreDraw(ref Color lightColor)
         {
             // Image provisoire : la tête de Skeletron (docs/SPRITES.md), bouche vers la cible
-            Texture2D skull = TextureAssets.Npc[NPCID.SkeletronHead].Value;
             Main.instance.LoadNPC(NPCID.SkeletronHead);
+            Texture2D skull = TextureAssets.Npc[NPCID.SkeletronHead].Value;
             Rectangle frame = new(0, 0, skull.Width, skull.Height / 2);
             float scale = Big ? 1.6f : 1f;
             float charge = Math.Min(1f, Projectile.localAI[0] / Charge);

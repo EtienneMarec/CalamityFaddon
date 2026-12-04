@@ -1497,6 +1497,17 @@ Lot du 04/12 (78) : Rod of Discord, Wooden Sword, Wooden Bow (Full Fandom, `/wik
       frapper ensuite → phase 2 ; ne rien faire 15 s → « your sparing me? »... puis l'écran se remplit d'os qui tuent, avec
       un des 5 messages de mort de la page. Rod of Discord utilisée 4 fois pendant le combat : même chose (solo)
 
+## 109. Lot du 04/12 (79) : Meatmetal Sans (attaques spéciales)
+
+Lot du 04/12 (79) : Full Fandom, `/wikispawn Meatmetal Sans` ; une attaque spéciale après chaque coup compté (ou 30 s)
+
+- [ ] Phase 1, au hasard : 10 longs os verticaux à trou qui arrivent de côté ; boîte blanche (on ne peut pas en sortir)
+      avec une mer d'os en bas, une plateforme verte qui va et vient (on tient dessus) et trois os suspendus (celui du
+      milieu descend) ; boîte 15 s avec de petits os par le bas depuis la gauche et de grands os par le haut depuis la droite
+- [ ] Phase 2, au hasard : boîte et 40 Gaster Blasters rapides qui tournent autour (5 tours) ; 1 min de blackouts (écran
+      noir un instant, puis une attaque spéciale de phase 1 de 5 s) ; lancé vers le haut puis de côté, sans vol, 30 s d'os
+      qui arrivent de face
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (03/12) **Town Slimes** : la page dit « three / {{fantag}} six » sans dire lesquels sont d'un addon. Les six sont
