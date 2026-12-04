@@ -1023,6 +1023,25 @@ Items: {
 		Tooltip: Summons a brittle star to fight for you
 	}
 
+	ElementalEruption: {
+		DisplayName: Elemental Eruption
+		Tooltip:
+			'''
+			90% chance to not consume gel
+			Fires a spread of rainbow flames
+			'''
+	}
+
+	GodsBellows: {
+		DisplayName: God's Bellows
+		Tooltip: 70% chance to not consume gel
+	}
+
+	TerraFlameburster: {
+		DisplayName: Terra Flameburster
+		Tooltip: 80% chance to not consume gel
+	}
+
 	EffluviumBow: {
 		DisplayName: Effluvium Bow
 		Tooltip:
@@ -7396,6 +7415,13 @@ Projectiles: {
 	LegacySlimeBolt.DisplayName: Bolt
 	LegacyMeowFire.DisplayName: Meow Fire
 	LegacyBoltArrow.DisplayName: Bolt Arrow
+	LegacyShadeFire.DisplayName: Shade Fire
+	LegacyEssenceFire.DisplayName: Essence Fire
+	LegacySparkSpreaderFire.DisplayName: Fire
+	LegacyAuroraFire.DisplayName: Aurora Fire
+	LegacyCosmicFire.DisplayName: Cosmic Fire
+	LegacyTerraFireGreen.DisplayName: Terra Fire
+	LegacyTerraFireRainbow.DisplayName: Elemental Fire
 	PlagueBalloonBee.DisplayName: Plague Bee
 	VoidBarrierBurst.DisplayName: Void Barrier
 	VoidDarkEnergy.DisplayName: Dark Energy
@@ -11873,6 +11899,14 @@ FullFandomRefontes: {
 		Fires blue and pink flames that emit meows on enemy hits
 		'''
 	Barinade.Tooltip: Converts wooden arrows into electric bolt arrows that explode
+	AuroraBlazer.Tooltip:
+		'''
+		Spews astral flames that travel in star-shaped patterns
+		60% chance to not consume gel
+		'''
+	CleansingBlaze.Tooltip: 90% chance to not use gel
+	Shadethrower.Tooltip: 66% chance to not consume gel
+	SparkSpreader.Tooltip: 70% chance to not consume gel
 }
 
 FullFandomHydra: {

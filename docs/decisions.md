@@ -3901,6 +3901,30 @@ Calamity du même nom (SlimeBolt, MeowFire, BoltArrow) ont changé depuis.
   ici. Tir sans son (UseSound null en 2.0.1.005). Overloaded Blaster : 33 % de gel économisé = notre tirage combiné aux
   25 % de Calamity. Le tir à bout portant (« point blank ») de la Barinade n'existe plus dans Calamity 2.2.2.
 
+### Lot du 04/12 (134) : lance-flammes refaits, version 2.0.1.005 en Full Fandom (`Common/Legacy/FullFandomRefontes.cs`)
+
+Même règle que le lot 133 : Aurora Blazer, Cleansing Blaze, Shadethrower, Spark Spreader. Flammes de 2.0.1.005 portées
+(`Content/Legacy/Projectiles/Ranged/LegacyFlames1204.cs`, une base commune : traînée du lance-flammes de Terraria).
+
+- [choix] Nombre de tirs par usage de 2.0.1.005 (Aurora Blazer et Shadethrower 1, Spark Spreader 3, Cleansing Blaze 4),
+  avec le temps d'utilisation de la page (WikiStats) : Calamity a changé ses useTime depuis. Astral Infection de l'Aurora
+  Blazer : 5 s de la page (4 s dans le code).
+- [technique] Elemental Eruption, God's Bellows et Terra Flameburster : Calamity les a renommés en les refaisant (Chromatic
+  Eruption, Dead Sun's Wind, Wildfire Bloom) ; règle du 30/10 : notre portage en Full Fandom, l'objet de Calamity en
+  Calamity++ → objets séparés, lot suivant.
+
+### Lot du 04/12 (135) : Elemental Eruption, God's Bellows, Terra Flameburster (`Content/Legacy/Items/Weapons/Ranged/LegacyFlamethrowers1204.cs`)
+
+Renommés par Calamity en les refaisant (Chromatic Eruption, Dead Sun's Wind, Wildfire Bloom) : règle du 30/10, notre
+portage de 2.0.1.005 en Full Fandom, l'objet de Calamity sous le nom du wiki en Calamity++ (`WikiData/baseline.json`,
+masquage automatique par `tools/gen_baseline.py`). Sprites de 2.0.1.005 ; valeurs des infobox (Terra Flameburster : 43
+de dégâts, 55 dans le code) ; recettes du wiki.
+
+- [choix] Terra Flameburster : On Fire! 1,5 s en plus du Cursed Inferno (le texte de la page cite les deux, l'infobox et
+  le code seulement le second).
+- [choix] Elemental Eruption : l'« Elemental Mix » de la page = les quatre debuffs du code (Plague 2 s, Brimstone Flames
+  2 s, On Fire! 4 s, Frostburn 2 s), que la page décrit d'ailleurs ensemble.
+
 ### Antlion Bar (03/12)
 
 - [choix] La page dit « 25 Antlion Ore au Glass Kiln » mais aucun registre ne contient la recette : ajoutée à notre wiki

@@ -771,7 +771,7 @@ namespace CalamityFandom.Common.Debug
             var replacedByCalamity = new HashSet<string> { "Night's Gaze", "Seabound Staff", "Effluvium Bow", "Regenator", "Storm Spray",
                 "Solar Flare", "Corroslime Staff", "Shock Grenade", "Mana Jelly", "Amidias' Spark", "Energy Staff", "Starfall",
                 "Marnite Spear", "Cursed Capper", "Luminous Striker", "The Reaper", "Warbanner of the Sun", "Rusty Medallion",
-                "Alchemical Flask", "Red Bow", "Marnite Bayonet" };
+                "Alchemical Flask", "Red Bow", "Marnite Bayonet", "Elemental Eruption", "God's Bellows", "Terra Flameburster" };
             string ExpectedOwner(string name) => replacedByCalamity.Contains(name) && !FandomMode.IsFull ? "CalamityMod" : Mod.Name;
             int gaze = WikiRecipes.ResolveItem("Night's Gaze");
             Expect(gaze > 0 && ItemLoader.GetItem(gaze)?.Mod.Name == ExpectedOwner("Night's Gaze"),
@@ -789,7 +789,7 @@ namespace CalamityFandom.Common.Debug
             Expect(WikiLoot.Added.Any(a => a.what.StartsWith("Sandy Angling Kit")), "le Desert Scourge lâche le Sandy Angling Kit");
             Expect(kit > 0 && Main.ItemDropsDB.GetRulesForItemID(kit).Count > 0, "le Sandy Angling Kit a un contenu");
             // Lot de portages du 22/10 : trouvables par leur nom du wiki, et lâchés là où le wiki le dit
-            foreach (string name in new[] { "Bleached Angling Kit", "Seabound Staff", "Effluvium Bow", "Regenator", "Storm Spray", "Aquatic Discharge", "Solar Flare", "Diseased Pike", "Crimslime Staff", "Corroslime Staff", "Gehenna", "Shock Grenade", "Mana Jelly", "Fungal Carapace", "Amidias' Spark", "Energy Staff", "Starfall", "Storm Dragoon", "Soul Edge" })
+            foreach (string name in new[] { "Bleached Angling Kit", "Seabound Staff", "Effluvium Bow", "Regenator", "Storm Spray", "Aquatic Discharge", "Solar Flare", "Diseased Pike", "Crimslime Staff", "Corroslime Staff", "Gehenna", "Shock Grenade", "Mana Jelly", "Fungal Carapace", "Amidias' Spark", "Energy Staff", "Starfall", "Storm Dragoon", "Soul Edge", "Elemental Eruption", "God's Bellows", "Terra Flameburster" })
             {
                 int type = WikiRecipes.ResolveItem(name);
                 Expect(type > 0 && ItemLoader.GetItem(type)?.Mod.Name == ExpectedOwner(name), $"{name} : {ItemLoader.GetItem(type)?.FullName} ({ExpectedOwner(name)} attendu)");
@@ -1528,6 +1528,17 @@ namespace CalamityFandom.Common.Debug
                     && full == (meow.shoot == ModContent.ProjectileType<Content.Legacy.Projectiles.Ranged.LegacyMeowFire>())
                     && full == (slime.shoot == ModContent.ProjectileType<Content.Legacy.Projectiles.Ranged.LegacySlimeBolt>()),
                     $"Refontes (lot 133) : Magna Cannon magique, Meowthrower et Overloaded Blaster de 2.0.1.005 en Full Fandom seulement ({magna.DamageType.Name}, {magna.shoot}, {meow.shoot})");
+            }
+            // Lot 134 (04/12) : lance-flammes refaits, flammes de 2.0.1.005 en Full Fandom seulement
+            {
+                bool full = Common.Config.FandomMode.IsFull;
+                bool Shoots<TItem, TProj>() where TItem : ModItem where TProj : ModProjectile =>
+                    ContentSamples.ItemsByType[ModContent.ItemType<TItem>()].shoot == ModContent.ProjectileType<TProj>();
+                Expect(full == Shoots<CalamityMod.Items.Weapons.Ranged.AuroraBlazer, Content.Legacy.Projectiles.Ranged.LegacyAuroraFire>()
+                    && full == Shoots<CalamityMod.Items.Weapons.Ranged.CleansingBlaze, Content.Legacy.Projectiles.Ranged.LegacyEssenceFire>()
+                    && full == Shoots<CalamityMod.Items.Weapons.Ranged.Shadethrower, Content.Legacy.Projectiles.Ranged.LegacyShadeFire>()
+                    && full == Shoots<CalamityMod.Items.Weapons.Ranged.SparkSpreader, Content.Legacy.Projectiles.Ranged.LegacySparkSpreaderFire>(),
+                    "Refontes (lot 134) : flammes de 2.0.1.005 des Aurora Blazer, Cleansing Blaze, Shadethrower et Spark Spreader en Full Fandom seulement");
             }
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");

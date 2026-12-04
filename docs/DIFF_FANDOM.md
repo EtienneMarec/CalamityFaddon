@@ -69,7 +69,9 @@ Relancer : `python tools/old_tooltips.py`, `python tools/old_strings.py`, `pytho
    Warloks' Moon Fist, Baroclaw, Momentum Capacitor (autres effets)... En Full Fandom, ce sont des objets à refaire
    selon la page (liste complète ci-dessous).
 6. **Déjà faits** : Galileo Gladius, Cosmic Shiv et Spore Knife (anciennes versions en Full Fandom), Hydra ; lot 133
-   (`Common/Legacy/FullFandomRefontes.cs`) : Magna Cannon, Speed Blaster, Overloaded Blaster, Meowthrower, Barinade ; Shortstrike
+   (`Common/Legacy/FullFandomRefontes.cs`) : Magna Cannon, Speed Blaster, Overloaded Blaster, Meowthrower, Barinade ; lot 134 : Aurora Blazer,
+   Cleansing Blaze, Shadethrower, Spark Spreader ; lot 135 (portés, renommés par Calamity) : Elemental Eruption,
+   God's Bellows, Terra Flameburster ; Shortstrike
    (mécanique inventée, présente dans 6 infobulles).
 
 ## Buffs et debuffs officiels (33 pages)

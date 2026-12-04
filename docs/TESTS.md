@@ -2061,6 +2061,27 @@ Lot du 04/12 (114) : Flame Cube, Exo Box, Plague Station
       deviennent des flèches électriques qui explosent (Electrified). Infobulles de la page
 - [ ] Calamity++ : les cinq armes de Calamity 2.2.2, inchangées (Magna Cannon chargée, ruée du Speed Blaster...)
 
+## 160. Lot du 04/12 (134) : lance-flammes refaits, version 2.0.1.005 en Full Fandom
+
+`/wikigive Aurora Blazer, Cleansing Blaze, Shadethrower, Spark Spreader, Gel`
+
+- [ ] Full Fandom : Aurora Blazer, une flamme astrale par tir qui trace une étoile et traverse les blocs (Astral Infection
+      5 s) ; Cleansing Blaze, deux ou trois flammes violettes qui grossissent (God Slayer Inferno 4 s) ; Shadethrower,
+      une flamme d'ombre courte qui traverse tout ; Spark Spreader, flammes orange qui traversent trois ennemis (On Fire!)
+      et s'éteignent dans l'eau. Gel économisé : 60 / 90 / 66 / 70 %. Infobulles de la page
+- [ ] Calamity++ : les quatre armes de Calamity 2.2.2, inchangées
+
+## 161. Lot du 04/12 (135) : Elemental Eruption, God's Bellows, Terra Flameburster (portés, renommés par Calamity)
+
+`/wikigive Elemental Eruption, God's Bellows, Terra Flameburster, Gel`
+
+- [ ] Full Fandom : nos portages de 2.0.1.005 (sprites de l'époque) ; Elemental Eruption, gerbe de trois ou quatre
+      flammes arc-en-ciel (Plague, Brimstone Flames, On Fire!, Frostburn) ; God's Bellows, longue flamme verte et
+      violette ; Terra Flameburster, longue flamme verte (Cursed Inferno, On Fire!). Gel économisé 90 / 70 / 80 % ;
+      recettes du wiki. Chromatic Eruption, Dead Sun's Wind et Wildfire Bloom n'existent pas
+- [ ] Calamity++ : `/wikigive` donne les armes de Calamity (Chromatic Eruption, Dead Sun's Wind, Wildfire Bloom) sous
+      les noms du wiki ; nos portages n'existent pas
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (04/12) **Giant Plantera Bulb en double** : Calamity 2.2.2 en a déjà une (tuile `GiantPlanteraBulb`, 5 × 5, qui

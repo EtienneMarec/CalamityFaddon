@@ -132,6 +132,7 @@
    "ChargedWulfrumEnergyBarrier",
    "ChargedWulfrumEnergyBarrierWall",
    "ChargedWulfrumWallMountedBulb",
+   "ChromaticEruption",
    "ChronomancersScythe",
    "CinderBlossomSeeds",
    "CladCrabBanner",
@@ -142,6 +143,7 @@
    "CountermeasureMitt",
    "CyanCoral",
    "DaedalusDye",
+   "DeadSunsWind",
    "DeepSeaAnchor",
    "DeepcoreGK2",
    "DialogueDisplayDebugItem",
@@ -435,6 +437,7 @@
    "WarbanneroftheRighteous",
    "WaterTurret",
    "WhitePearlPile",
+   "WildfireBloom",
    "WillOWisp",
    "WulfrumBathtub",
    "WulfrumBed",
@@ -523,7 +526,9 @@
    "CorroslimeStaff",
    "SeaboundStaff",
    "SolarFlare",
+   "ElementalEruption",
    "ManaJelly",
+   "GodsBellows",
    "ShockGrenade",
    "EffluviumBow",
    "AmidiasSpark",
@@ -531,7 +536,8 @@
    "EnergyStaff",
    "StormSpray",
    "Starfall",
-   "NightsGaze"
+   "NightsGaze",
+   "TerraFlameburster"
   ],
   "npcs": []
  },
