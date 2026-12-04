@@ -771,7 +771,7 @@ namespace CalamityFandom.Common.Debug
             var replacedByCalamity = new HashSet<string> { "Night's Gaze", "Seabound Staff", "Effluvium Bow", "Regenator", "Storm Spray",
                 "Solar Flare", "Corroslime Staff", "Shock Grenade", "Mana Jelly", "Amidias' Spark", "Energy Staff", "Starfall",
                 "Marnite Spear", "Cursed Capper", "Luminous Striker", "The Reaper", "Warbanner of the Sun", "Rusty Medallion",
-                "Alchemical Flask", "Red Bow", "Marnite Bayonet", "Elemental Eruption", "God's Bellows", "Terra Flameburster" };
+                "Alchemical Flask", "Red Bow", "Marnite Bayonet", "Elemental Eruption", "God's Bellows", "Terra Flameburster", "Deathwind" };
             string ExpectedOwner(string name) => replacedByCalamity.Contains(name) && !FandomMode.IsFull ? "CalamityMod" : Mod.Name;
             int gaze = WikiRecipes.ResolveItem("Night's Gaze");
             Expect(gaze > 0 && ItemLoader.GetItem(gaze)?.Mod.Name == ExpectedOwner("Night's Gaze"),
@@ -789,7 +789,7 @@ namespace CalamityFandom.Common.Debug
             Expect(WikiLoot.Added.Any(a => a.what.StartsWith("Sandy Angling Kit")), "le Desert Scourge lâche le Sandy Angling Kit");
             Expect(kit > 0 && Main.ItemDropsDB.GetRulesForItemID(kit).Count > 0, "le Sandy Angling Kit a un contenu");
             // Lot de portages du 22/10 : trouvables par leur nom du wiki, et lâchés là où le wiki le dit
-            foreach (string name in new[] { "Bleached Angling Kit", "Seabound Staff", "Effluvium Bow", "Regenator", "Storm Spray", "Aquatic Discharge", "Solar Flare", "Diseased Pike", "Crimslime Staff", "Corroslime Staff", "Gehenna", "Shock Grenade", "Mana Jelly", "Fungal Carapace", "Amidias' Spark", "Energy Staff", "Starfall", "Storm Dragoon", "Soul Edge", "Elemental Eruption", "God's Bellows", "Terra Flameburster" })
+            foreach (string name in new[] { "Bleached Angling Kit", "Seabound Staff", "Effluvium Bow", "Regenator", "Storm Spray", "Aquatic Discharge", "Solar Flare", "Diseased Pike", "Crimslime Staff", "Corroslime Staff", "Gehenna", "Shock Grenade", "Mana Jelly", "Fungal Carapace", "Amidias' Spark", "Energy Staff", "Starfall", "Storm Dragoon", "Soul Edge", "Elemental Eruption", "God's Bellows", "Terra Flameburster", "Deathwind" })
             {
                 int type = WikiRecipes.ResolveItem(name);
                 Expect(type > 0 && ItemLoader.GetItem(type)?.Mod.Name == ExpectedOwner(name), $"{name} : {ItemLoader.GetItem(type)?.FullName} ({ExpectedOwner(name)} attendu)");
@@ -1574,6 +1574,9 @@ namespace CalamityFandom.Common.Debug
                 polarisPlayer.PolarisHits = 20;
                 Expect(l1 == 1 && polarisPlayer.PolarisLevel == 2, "Polaris Parrotfish : paliers à 10 et 20 coups");
             }
+            // Lot 139 (05/12) : Nullification Pistol de 2.0.1.005 en Full Fandom seulement
+            Expect(Common.Config.FandomMode.IsFull == (ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Ranged.NullificationPistol>()].shoot
+                == ModContent.ProjectileType<Content.Legacy.Projectiles.Ranged.LegacyNullShot>()), "Refontes (lot 139) : Nullification Pistol de 2.0.1.005 en Full Fandom seulement");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");

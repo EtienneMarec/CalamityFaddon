@@ -1042,6 +1042,15 @@ Items: {
 		Tooltip: 80% chance to not consume gel
 	}
 
+	Deathwind: {
+		DisplayName: Deathwind
+		Tooltip:
+			'''
+			Fires a spread of 4 arrows
+			Wooden arrows are converted into nebula arrows
+			'''
+	}
+
 	EffluviumBow: {
 		DisplayName: Effluvium Bow
 		Tooltip:
@@ -7431,8 +7440,10 @@ Projectiles: {
 	LegacyRocketFire.DisplayName: Fire
 	LegacyShockblastRound.DisplayName: Shockblast Round
 	LegacyShockblast.DisplayName: Shockblast
+	DWArrow.DisplayName: Nebula Arrow
 	LegacyPolarStar.DisplayName: Polar Star
 	LegacyChargedBlast.DisplayName: Charged Blast
+	LegacyNullShot.DisplayName: Null Shot
 	PlagueBalloonBee.DisplayName: Plague Bee
 	VoidBarrierBurst.DisplayName: Void Barrier
 	VoidDarkEnergy.DisplayName: Dark Energy
@@ -11924,6 +11935,11 @@ FullFandomRefontes: {
 	Shadethrower.Tooltip: 66% chance to not consume gel
 	SparkSpreader.Tooltip: 70% chance to not consume gel
 	Leviatitan.Tooltip: Converts musket balls into toxic and normal water blasts
+	NullificationPistol.Tooltip:
+		'''
+		Is it nullable or not? Let's find out!
+		Fires a fast null bullet that distorts NPC stats
+		'''
 	PolarisParrotfish.Tooltip:
 		'''
 		It carries the mark of the Northern Star

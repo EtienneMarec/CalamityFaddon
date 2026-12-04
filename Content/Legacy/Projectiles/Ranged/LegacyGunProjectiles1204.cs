@@ -894,4 +894,56 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Ranged
 
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.immune[Projectile.owner] = 3;
     }
+
+    /// <summary>
+    /// Nullification Pistol (NullShot, lot 139) : balle invisible à traînée de poussière qui change au hasard une
+    /// caractéristique d'un ennemi qui n'est pas un boss : taille ×2 ou ×0,5, dégâts de contact ±10, insensible au recul ou
+    /// tout à fait sensible, défense ±5 (huit effets à chances égales : page ; le vieux code n'en tirait que sept).
+    /// </summary>
+    public class LegacyNullShot : ModProjectile
+    {
+        public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
+
+        public override void SetDefaults()
+        {
+            Projectile.width = 6;
+            Projectile.height = 6;
+            Projectile.friendly = true;
+            Projectile.penetrate = 1;
+            Projectile.timeLeft = 120;
+            Projectile.DamageType = DamageClass.Ranged;
+        }
+
+        public override void AI()
+        {
+            if (++Projectile.localAI[0] <= 3f)
+                return;
+            for (int i = 0; i < 10; i++)
+            {
+                Vector2 at = Projectile.position - Projectile.velocity / 10f * i;
+                Dust dust = Dust.NewDustDirect(at, 1, 1, 160, 0f, 0f, 0, default, 2f);
+                dust.alpha = Projectile.alpha;
+                dust.position = at;
+                dust.velocity *= 0f;
+                dust.noGravity = true;
+            }
+        }
+
+        public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone)
+        {
+            if (target.type == NPCID.TargetDummy || target.boss)
+                return;
+            switch (Main.rand.Next(8))
+            {
+                case 0: target.scale *= 2f; break;
+                case 1: target.scale *= 0.5f; break;
+                case 2: target.damage += 10; break;
+                case 3: target.damage -= 10; break;
+                case 4: target.knockBackResist = 0f; break;
+                case 5: target.knockBackResist = 1f; break;
+                case 6: target.defense += 5; break;
+                default: target.defense -= 5; break;
+            }
+        }
+    }
 }

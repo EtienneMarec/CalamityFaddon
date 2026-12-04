@@ -52,6 +52,7 @@ namespace CalamityFandom.Common.Legacy
     /// - Wiki : Polaris Parrotfish.txt — lasers sans munitions ; chaque ennemi touché donne le Polaris Boost
     ///   (Content/Legacy/Buffs/StatBuffs/PolarisBoost.cs) ; 10 coups de suite : lasers plus forts (125 %) qui se divisent,
     ///   20 : lasers à tête chercheuse qui explosent ; tout se perd si le joueur est touché ou change d'objet.
+    /// - Wiki : Nullification Pistol.txt — balle nulle sans munitions qui change au hasard une caractéristique de l'ennemi.
     /// </summary>
     public class FullFandomRefontes : GlobalItem
     {
@@ -64,7 +65,8 @@ namespace CalamityFandom.Common.Legacy
                 || entity.type == ModContent.ItemType<SulphuricAcidCannon>() || entity.type == ModContent.ItemType<FetidEmesis>()
                 || entity.type == ModContent.ItemType<Seadragon>() || entity.type == ModContent.ItemType<FirestormCannon>()
                 || entity.type == ModContent.ItemType<Animosity>() || entity.type == ModContent.ItemType<Svantechnical>()
-                || entity.type == ModContent.ItemType<PearlGod>() || entity.type == ModContent.ItemType<PolarisParrotfish>());
+                || entity.type == ModContent.ItemType<PearlGod>() || entity.type == ModContent.ItemType<PolarisParrotfish>()
+                || entity.type == ModContent.ItemType<NullificationPistol>());
 
         /// <summary>Armes à projectile tenu chez Calamity qui redeviennent des armes à tir direct (munitions consommées à la main).</summary>
         private static bool WasHoldout(int type) => type == ModContent.ItemType<FetidEmesis>() || type == ModContent.ItemType<Seadragon>()
@@ -176,6 +178,11 @@ namespace CalamityFandom.Common.Legacy
                 item.UseSound = CalamityMod.Sounds.CommonCalamitySounds.LaserCannonSound;
                 item.ArmorPenetration = 0;
             }
+            else if (item.type == ModContent.ItemType<NullificationPistol>())
+            {
+                item.shoot = ModContent.ProjectileType<LegacyNullShot>();
+                item.UseSound = SoundID.Item33;
+            }
             else if (WasHoldout(item.type))
             {
                 // Calamity n'autorise l'usage que sans Item.shoot en vol et ne consomme des munitions que s'il y en a un :
@@ -194,7 +201,7 @@ namespace CalamityFandom.Common.Legacy
             if (type == ModContent.ItemType<Leviatitan>())
                 return new Vector2(-15, 0);
             if (type == ModContent.ItemType<FetidEmesis>() || type == ModContent.ItemType<Animosity>() || type == ModContent.ItemType<Svantechnical>()
-                || type == ModContent.ItemType<PearlGod>())
+                || type == ModContent.ItemType<PearlGod>() || type == ModContent.ItemType<NullificationPistol>())
                 return new Vector2(-5, 0);
             return null;
         }
@@ -210,7 +217,8 @@ namespace CalamityFandom.Common.Legacy
             if (item.type == ModContent.ItemType<Animosity>() && player.altFunctionUse == 2)
                 return 2f;
             // Polaris Parrotfish : Calamity tire plus vite près des ennemis ; pas en 2.0.1.005
-            if (item.type == ModContent.ItemType<PolarisParrotfish>() && item.ModItem is not null)
+            // Nullification Pistol : vitesse selon le mode de tir de Calamity ; pas en 2.0.1.005
+            if ((item.type == ModContent.ItemType<PolarisParrotfish>() || item.type == ModContent.ItemType<NullificationPistol>()) && item.ModItem is not null)
             {
                 float calamity = item.ModItem.UseSpeedMultiplier(player);
                 return calamity > 0f ? 1f / calamity : 1f;
@@ -445,6 +453,8 @@ namespace CalamityFandom.Common.Legacy
                 int level = player.GetModPlayer<FullFandomRefontesPlayer>().PolarisLevel;
                 Projectile.NewProjectile(source, position, velocity, item.shoot, level == 1 ? (int)(damage * 1.25) : damage, knockback, player.whoAmI, 0f, level);
             }
+            else if (item.type == ModContent.ItemType<NullificationPistol>())
+                Projectile.NewProjectile(source, position, velocity, item.shoot, damage, knockback, player.whoAmI);
             return false;
         }
 

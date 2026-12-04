@@ -73,7 +73,7 @@ Relancer : `python tools/old_tooltips.py`, `python tools/old_strings.py`, `pytho
    Cleansing Blaze, Shadethrower, Spark Spreader ; lot 135 (portés, renommés par Calamity) : Elemental Eruption,
    God's Bellows, Terra Flameburster ; lot 136 : Leviatitan, Sulphuric Acid Cannon, Fetid Emesis, Seadragon,
    Firestorm Cannon ; lot 137 : Animosity, Svantechnical, Pearl God ; lot 138 :
-   Polaris Parrotfish ; Shortstrike
+   Polaris Parrotfish ; lot 139 : Nullification Pistol ; lot 140 (porté, renommé par Calamity) : Deathwind ; Shortstrike
    (mécanique inventée, présente dans 6 infobulles).
 
 ## Buffs et debuffs officiels (33 pages)

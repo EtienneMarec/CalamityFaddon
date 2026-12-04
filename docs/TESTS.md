@@ -2117,6 +2117,25 @@ Lot du 04/12 (114) : Flame Cube, Exo Box, Plague Station
       retire le buff et les paliers ; pas d'accélération près des ennemis. Infobulle de la page
 - [ ] Calamity++ : l'arme de Calamity 2.2.2, inchangée (pas de Polaris Boost)
 
+## 165. Lot du 05/12 (139) : Nullification Pistol, version 2.0.1.005 en Full Fandom
+
+`/wikigive Nullification Pistol`
+
+- [ ] Full Fandom : balle invisible rapide (traînée de poussière), sans munitions, pas de clic droit ; chaque ennemi
+      touché (pas un boss ni le mannequin) grandit, rétrécit, fait plus ou moins de dégâts de contact, devient
+      insensible ou très sensible au recul, ou gagne / perd 5 de défense. Infobulle de la page
+- [ ] Calamity++ : l'arme de Calamity 2.2.2, inchangée
+
+## 166. Lot du 05/12 (140) : Deathwind (porté, renommé par Calamity)
+
+`/wikigive Deathwind, Wooden Arrow, Hellfire Arrow`
+
+- [ ] Full Fandom : notre portage de 2.0.1.005 (sprite et lueur de l'époque) ; gerbe de quatre flèches, les flèches en
+      bois deviennent des flèches de nébuleuse roses ou bleues (On Fire!, Frostburn), les autres font 80 % des dégâts ;
+      lâché par le Devourer of Gods. Thread of Eradication n'existe pas
+- [ ] Calamity++ : `/wikigive Deathwind` donne le Thread of Eradication de Calamity sous le nom du wiki ; notre portage
+      n'existe pas
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (04/12) **Giant Plantera Bulb en double** : Calamity 2.2.2 en a déjà une (tuile `GiantPlanteraBulb`, 5 × 5, qui

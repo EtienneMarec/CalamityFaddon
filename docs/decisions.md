@@ -3970,6 +3970,22 @@ Même règle que le lot 133. Laser (PolarStar) et éclairs (ChargedBlast2, retir
 - [technique] Calamity accélère le tir près des ennemis (UseSpeedMultiplier de l'arme) : compensé en Full Fandom ;
   pénétration d'armure de Calamity (15) retirée.
 
+### Lot du 05/12 (139) : Nullification Pistol, version 2.0.1.005 en Full Fandom (`Common/Legacy/FullFandomRefontes.cs`)
+
+Même règle que le lot 133 ; balle nulle portée (`LegacyNullShot`).
+
+- [choix] Huit effets à chances égales (page) : le code de 2.0.1.005 tirait un nombre sur sept, et la baisse de défense
+  ne sortait jamais. +10 / -10 de dégâts de contact bruts (la note de la page sur la difficulté n'est pas reprise).
+- [technique] Calamity règle la vitesse de tir selon son mode de tir : compensé en Full Fandom. Les changements de
+  l'ennemi restent sur la machine du tireur en multijoueur, comme en 2.0.1.005.
+
+### Lot du 05/12 (140) : Deathwind (`Content/Legacy/Items/Weapons/Ranged/Deathwind.cs`)
+
+Renommé Thread of Eradication et refait par Calamity (rayon chargé) : règle du 30/10, notre portage de 2.0.1.005 en
+Full Fandom, l'objet de Calamity sous le nom du wiki en Calamity++ (`WikiData/baseline.json`). Flèche de nébuleuse
+(DWArrow, retirée de Calamity) portée avec ses deux textures ; valeurs de l'infobox (rareté 14 = Cosmic Purple, vente
+28 or), identiques au code.
+
 ### Antlion Bar (03/12)
 
 - [choix] La page dit « 25 Antlion Ore au Glass Kiln » mais aucun registre ne contient la recette : ajoutée à notre wiki
