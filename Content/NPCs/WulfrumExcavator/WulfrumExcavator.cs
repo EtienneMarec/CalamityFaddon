@@ -198,10 +198,10 @@ namespace CalamityFandom.Content.NPCs.WulfrumExcavator
                 supercharge--;
             if (Main.GameUpdateCount % 30 != 0 || !Server)
                 return;
-            int pylon = ModContent.TryFind<ModNPC>("CalamityFandom", "WulfrumPylon", out var p) ? p.Type : -1;
+            // Wulfrum Pylon = la Wulfrum Amplifier de Calamity, renommée (glossary.json, 04/12)
             int amplifier = ModContent.NPCType<WulfrumAmplifier>();
             foreach (NPC n in Main.ActiveNPCs)
-                if ((n.type == pylon || n.type == amplifier) && n.Distance(NPC.Center) < SuperchargeRadius)
+                if (n.type == amplifier && n.Distance(NPC.Center) < SuperchargeRadius)
                 {
                     if (supercharge <= 0)
                         SoundEngine.PlaySound(SoundID.Item93, NPC.Center);
@@ -218,9 +218,8 @@ namespace CalamityFandom.Content.NPCs.WulfrumExcavator
             if (!Server)
                 return;
             int count = new[] { 0, 2, 3, 4 }[Level];
-            var types = new List<int> { ModContent.NPCType<WulfrumDrone>(), ModContent.NPCType<WulfrumGyrator>(), ModContent.NPCType<WulfrumHovercraft>(), ModContent.NPCType<WulfrumRover>() };
-            if (ModContent.TryFind<ModNPC>("CalamityFandom", "WulfrumPylon", out var pylon))
-                types.Add(pylon.Type);
+            var types = new List<int> { ModContent.NPCType<WulfrumDrone>(), ModContent.NPCType<WulfrumGyrator>(), ModContent.NPCType<WulfrumHovercraft>(), ModContent.NPCType<WulfrumRover>(),
+                ModContent.NPCType<WulfrumAmplifier>() };
             for (int i = 0; i < count; i++)
                 NPC.NewNPC(NPC.GetSource_FromAI(), (int)(Target.Center.X + Main.rand.Next(-400, 401)), (int)(Target.Center.Y - 300), types[Main.rand.Next(types.Count)]);
         }
@@ -630,8 +629,7 @@ namespace CalamityFandom.Content.NPCs.WulfrumExcavator
     /// </summary>
     public class ExcavatorSummon : GlobalNPC
     {
-        public override bool AppliesToEntity(NPC entity, bool lateInstantiation) =>
-            ModContent.TryFind<ModNPC>("CalamityFandom", "WulfrumPylon", out var pylon) && entity.type == pylon.Type;
+        public override bool AppliesToEntity(NPC entity, bool lateInstantiation) => entity.type == ModContent.NPCType<WulfrumAmplifier>();
 
         public override void OnHitByItem(NPC npc, Player player, Item item, NPC.HitInfo hit, int damageDone)
         {

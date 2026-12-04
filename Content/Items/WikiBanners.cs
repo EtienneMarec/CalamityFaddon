@@ -42,10 +42,18 @@ namespace CalamityFandom.Content.Items
         public override string LocalizationCategory => "WikiBanners";
         protected override bool CloneNewInstances => true;
 
+        /// <summary>
+        /// Ennemis du wiki qui se sont révélés être des PNJ de Calamity renommés (04/12 : Angry Dog = Rimehound, Wulfrum
+        /// Pylon = Wulfrum Amplifier) : ils ont la bannière de Calamity, la nôtre n'est plus chargée. Ils restent dans
+        /// <see cref="Enemies"/> pour garder le style (rang) des autres bannières déjà posées.
+        /// </summary>
+        public static readonly string[] Retired = { "Angry Dog", "Wulfrum Pylon" };
+
         public static void LoadAll(Mod mod)
         {
             for (int i = 0; i < Enemies.Length; i++)
-                mod.AddContent(new WikiBannerItem(Ident(Enemies[i]) + "Banner", i));
+                if (System.Array.IndexOf(Retired, Enemies[i]) < 0)
+                    mod.AddContent(new WikiBannerItem(Ident(Enemies[i]) + "Banner", i));
         }
 
         /// <summary>

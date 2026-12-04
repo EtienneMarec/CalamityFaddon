@@ -4000,6 +4000,21 @@ Ceasing Void) ; marche vers le joueur et saute pour l'atteindre ; contact : Whis
   Astral Ice, Ink Bomb, Nebulous Core, Sand Cloak et Universe Splitter (9 000 → 18 000 dégâts, règles habituelles de
   `gen_stats.py`), et la vie de The Magnificent Lightning Avian (× 1,06), qui passe de « nouveau » à « renommé ».
 
+### Angry Dog = Rimehound, Wulfrum Pylon = Wulfrum Amplifier (04/12)
+
+- **[choix]** Calamity a renommé ces deux PNJ en 2022 (`AngryDog` → `Rimehound` le 29/04, `WulfrumPylon` →
+  `WulfrumAmplifier` le 11/09), avant 2.0.1.005 : `tools/calamity_renames.py`, qui part de 2.0.1.005, ne les voyait pas,
+  et leurs pages faisaient des ennemis génériques en double. Le wiki garde partout l'ancien nom (Angry Dog Banner,
+  « Angry Dog (Mount) / (buff) » de la Tundra Leash, Wulfrum Pylon Banner) : renommage global du glossaire
+  (`renames`), les deux modes, comme Graydron. Butin et éléments de la page par les règles habituelles ; stats de
+  Calamity gardées (`gen_stats.py` ignore les champs à deux valeurs « pre- / post-Cryogen » de l'Angry Dog, qui
+  correspondent d'ailleurs aux deux paliers du code, et la vie de la Wulfrum Amplifier est conditionnelle dans le code).
+- **[technique]** Wulfrum Excavator : invocation à la pioche, renforts en Expert et surcharge passent par la Wulfrum
+  Amplifier de Calamity. Nos bannières « Angry Dog » et « Wulfrum Pylon » ne sont plus chargées (`Retired`) : celles de
+  Calamity prennent le nom ; les entrées restent dans la liste pour garder le style des autres bannières posées.
+- Repéré en cherchant les fichiers de PNJ renommés dans l'historique de Calamity avant 2.0.1.005 : le seul autre cas
+  qui a une page est Astrageldon Slime (`AstrageldonSlime` → `AureusSpawn`, 2019), page historique laissée de côté.
+
 ### Devil of Vehemence (03/12, `Content/NPCs/Vehemence/`)
 
 Boss de l'Epilogue de sa page : Vehement Prayer sacrifiée à l'Altar of the Accursed dans l'Underworld ; ailes et montures

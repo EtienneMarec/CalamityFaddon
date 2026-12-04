@@ -1998,6 +1998,14 @@ Lot du 04/12 (114) : Flame Cube, Exo Box, Plague Station
       la Torrential Tear utilisée dans l'espace en fait apparaître une ; 10 000 PV ; butin : Aerialite Ore, Storm Saber,
       Eye of the Storm. Universe Splitter : 18 000 dégâts
 
+## 152. Lot du 04/12 (127) : Angry Dog et Wulfrum Pylon (PNJ de Calamity renommés)
+
+`/wikispawn Angry Dog` puis `Wulfrum Pylon`
+
+- [ ] Le Rimehound de Calamity s'appelle Angry Dog (charge, se met en boule sous la moitié de sa vie, Bleeding), sa
+      bannière « Angry Dog Banner », la monture de la Tundra Leash « Angry Dog » ; la Wulfrum Amplifier s'appelle Wulfrum
+      Pylon ; la frapper avec une pioche invoque toujours le Wulfrum Excavator. Plus de doublons génériques
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (04/12) **Noms vandalisés des boss officiels** : les infobox de The Slime God nomment ses slimes « Red mothafucka »,

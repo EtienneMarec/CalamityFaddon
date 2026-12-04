@@ -1358,7 +1358,7 @@ namespace CalamityFandom.Common.Debug
                 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == deliciousWorm) == !FandomMode.IsFull, "Delicious Worm : Calamity++ seulement, recette du Cooking Pot");
             // Bannières des ennemis du mod (04/12) : chaque ennemi lâche la sienne, posée elle redonne le même objet (style)
             int bannerTile = ModContent.TileType<Content.Tiles.WikiBannerTile>();
-            foreach (string enemy in Content.Items.WikiBannerItem.Enemies)
+            foreach (string enemy in Content.Items.WikiBannerItem.Enemies.Except(Content.Items.WikiBannerItem.Retired))
             {
                 int bannerItem = WikiRecipes.ResolveItem(enemy + " Banner");
                 var bannerNpcs = WikiNames.FindNPCs(enemy);
@@ -1467,6 +1467,16 @@ namespace CalamityFandom.Common.Debug
                 && Lang.GetBuffName(ModContent.BuffType<CalamityMod.Buffs.Summon.CloudElemental>()) == "Cloud Elemental"
                 && !ModContent.TryFind<ModNPC>("CalamityFandom", "AetherValkyrie", out _) && Drops(cloud, "Storm Saber")
                 && !ElementData.UnresolvedNPCs.Contains("Aether Valkyrie"), "Aether Valkyrie = Cloud Elemental : nom, buff intact, plus d'ennemi générique, Storm Saber, éléments");
+            // Angry Dog et Wulfrum Pylon (04/12, lot 127) : Rimehound et Wulfrum Amplifier de Calamity, renommés avant 2.0.1.005
+            int rimehound = ModContent.NPCType<CalamityMod.NPCs.NormalNPCs.Rimehound>();
+            int amplifier = ModContent.NPCType<CalamityMod.NPCs.NormalNPCs.WulfrumAmplifier>();
+            Expect(Lang.GetNPCNameValue(rimehound) == "Angry Dog" && WikiNames.FindNPCs("Angry Dog").SequenceEqual(new[] { rimehound })
+                && Lang.GetNPCNameValue(amplifier) == "Wulfrum Pylon" && WikiNames.FindNPCs("Wulfrum Pylon").SequenceEqual(new[] { amplifier })
+                && !ModContent.TryFind<ModNPC>("CalamityFandom", "AngryDog", out _) && !ModContent.TryFind<ModNPC>("CalamityFandom", "WulfrumPylon", out _)
+                && !ModContent.TryFind<ModItem>("CalamityFandom", "AngryDogBanner", out _)
+                && WikiRecipes.ResolveItem("Angry Dog Banner") == Item.BannerToItem(Item.NPCtoBanner(ContentSamples.NpcsByNetId[rimehound].BannerID()))
+                && ModContent.GetInstance<Content.NPCs.WulfrumExcavator.ExcavatorSummon>().AppliesToEntity(ContentSamples.NpcsByNetId[amplifier], false),
+                "Angry Dog = Rimehound, Wulfrum Pylon = Wulfrum Amplifier : noms, plus d'ennemis génériques, bannière de Calamity, invocation du Wulfrum Excavator");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");

@@ -38,6 +38,10 @@
 		{
 			DisplayName: Moon Burnt
 		}
+		RimehoundBuff:
+		{
+			DisplayName: Angry Dog
+		}
 		WeaponImbueBrimstone:
 		{
 			Description: Melee, Whip, and Spy attacks ignite enemies with brimstone flames
@@ -832,6 +836,13 @@
 				DisplayName: Sambucus Fruit
 			}
 		}
+		Mounts:
+		{
+			TundraLeash:
+			{
+				Tooltip: Summons a rideable Angry Dog mount
+			}
+		}
 		Pets:
 		{
 			TheEtomer:
@@ -1566,6 +1577,10 @@
 		{
 			DisplayName: Cultist Assassin
 		}
+		Rimehound:
+		{
+			DisplayName: Angry Dog
+		}
 		SeaKing:
 		{
 			Help:
@@ -1606,6 +1621,10 @@
 		WildBumblebirb:
 		{
 			DisplayName: Tempest Toddler
+		}
+		WulfrumAmplifier:
+		{
+			DisplayName: Wulfrum Pylon
 		}
 		Yharon:
 		{

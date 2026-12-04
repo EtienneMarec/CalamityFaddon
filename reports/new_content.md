@@ -1064,67 +1064,6 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Yharim's Stimulants
 - [x] Zumbo Sauce
 
-## Enemy (58)
-
-- [x] Angry Dog
-- [x] Asura
-- [x] Banana Clown
-- [x] Barocraw — addon: Deimos, the Starborn Princess
-- [x] Blockhound
-- [x] Bloody Burrower
-- [x] Blue Demon
-- [x] Boar Cat
-- [x] Chasm Beast
-- [x] Clamitas
-- [x] Crackling — addon: Calamity: Community Remix
-- [ ] Crazed Mechanic — pas de sprite; addon: Tranquility Mod
-- [x] Crimson Kaiju
-- [x] Cuboid Curse
-- [x] Cyber Draedon — addon: Calamity: Community Remix
-- [x] Darkscule
-- [x] Depressed Cephalopod
-- [x] Diviner Valkyrie
-- [x] Dollarbob
-- [x] Everquartz — addon: Calamity: Community Remix
-- [x] Evil Animatronic
-- [x] Exo Armada
-- [x] Exo Cube
-- [x] Exo Landmaster
-- [x] Exo Mine
-- [x] Exo Obelisk
-- [x] Exo Sentry
-- [x] Exo Sphere
-- [x] Exoquartz
-- [x] Frigidemon
-- [x] Frost Hog
-- [x] Frost Imp
-- [x] Glitch
-- [x] Glowflies
-- [x] Green Demon
-- [x] Heavenly Ogsculite
-- [x] King of Constellations, Tenryu — addon: Calamity: Community Remix
-- [x] La Ruga — addon: Calamity: Community Remix
-- [x] Lizard — addon: Calamity: Community Remix
-- [x] Mosquito
-- [x] Mysterious Manager — addon: Calamity: Community Remix
-- [x] Nightmare Burrower
-- [x] Ogsculian Burrower
-- [x] Onyx Kinsman
-- [ ] Perforator Mini
-- [x] Phantom Debris
-- [x] Plague Emperor
-- [x] Province Pilferer
-- [ ] Puff enemies — pas de sprite
-- [x] R.OST
-- [x] Rodent.tmod
-- [x] Sand Tortoise
-- [x] Sea Urchin
-- [x] Stiriatic Walkie — addon: Calamity: Tales of the Aquatic
-- [x] Tall Man
-- [x] Wulfrum Mine
-- [x] Wulfrum Pylon — addon: Calamity: Community Remix
-- [x] Yggdrasil Ent
-
 ## Tool (56)
 
 - [x] Abysscent Pickaxe — addon: Calamity: Tales of the Aquatic
@@ -1183,6 +1122,65 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Wulfrum Axe
 - [x] Wulfrum Hammer
 - [ ] XO-Tell — addon: Calamity: Distorted Memories
+
+## Enemy (56)
+
+- [x] Asura
+- [x] Banana Clown
+- [x] Barocraw — addon: Deimos, the Starborn Princess
+- [x] Blockhound
+- [x] Bloody Burrower
+- [x] Blue Demon
+- [x] Boar Cat
+- [x] Chasm Beast
+- [x] Clamitas
+- [x] Crackling — addon: Calamity: Community Remix
+- [ ] Crazed Mechanic — pas de sprite; addon: Tranquility Mod
+- [x] Crimson Kaiju
+- [x] Cuboid Curse
+- [x] Cyber Draedon — addon: Calamity: Community Remix
+- [x] Darkscule
+- [x] Depressed Cephalopod
+- [x] Diviner Valkyrie
+- [x] Dollarbob
+- [x] Everquartz — addon: Calamity: Community Remix
+- [x] Evil Animatronic
+- [x] Exo Armada
+- [x] Exo Cube
+- [x] Exo Landmaster
+- [x] Exo Mine
+- [x] Exo Obelisk
+- [x] Exo Sentry
+- [x] Exo Sphere
+- [x] Exoquartz
+- [x] Frigidemon
+- [x] Frost Hog
+- [x] Frost Imp
+- [x] Glitch
+- [x] Glowflies
+- [x] Green Demon
+- [x] Heavenly Ogsculite
+- [x] King of Constellations, Tenryu — addon: Calamity: Community Remix
+- [x] La Ruga — addon: Calamity: Community Remix
+- [x] Lizard — addon: Calamity: Community Remix
+- [x] Mosquito
+- [x] Mysterious Manager — addon: Calamity: Community Remix
+- [x] Nightmare Burrower
+- [x] Ogsculian Burrower
+- [x] Onyx Kinsman
+- [ ] Perforator Mini
+- [x] Phantom Debris
+- [x] Plague Emperor
+- [x] Province Pilferer
+- [ ] Puff enemies — pas de sprite
+- [x] R.OST
+- [x] Rodent.tmod
+- [x] Sand Tortoise
+- [x] Sea Urchin
+- [x] Stiriatic Walkie — addon: Calamity: Tales of the Aquatic
+- [x] Tall Man
+- [x] Wulfrum Mine
+- [x] Yggdrasil Ent
 
 ## Flying Enemy (32)
 

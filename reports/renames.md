@@ -18,6 +18,7 @@ _Généré par `tools/wiki_index.py`._ Détecté via les redirections nom offici
 | Aether Valkyrie | Aether Valkyrie | CloudElemental |
 | Alchemical Flask | Alchemical Decanter | AlchemicalDecanter |
 | Amidias' Spark | Ilmeris' Spark | IlmerisSpark |
+| Angry Dog | Rimehound | RimehoundBuff |
 | Astral Arcanum | Radiance | Radiance |
 | Astral Deus | Astrum Deus | LoreAstrumDeus |
 | Augar of the Elements | Augur of the Void | AuguroftheVoid |
@@ -159,5 +160,6 @@ _Généré par `tools/wiki_index.py`._ Détecté via les redirections nom offici
 | Water Leech | Heavy Bleeding | HeavyBleeding |
 | Weightless Candle | Limber | BlueCandleBuff |
 | Wulfrum Bar | Wulfrum Metal Scrap | WulfrumMetalScrap |
+| Wulfrum Pylon | Wulfrum Amplifier | WulfrumAmplifier |
 | Xerocodile | Gorecodile | Gorecodile |
 | Yharim's Insignia | Ascendant Insignia | AscendantInsignia |

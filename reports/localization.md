@@ -2,7 +2,7 @@
 
 _Généré par `tools/gen_localization.py`._
 
-359 textes modifiés, dont 243 noms.
+363 textes modifiés, dont 246 noms.
 
 Noms officiels conservés car ils ont encore leur page sur le wiki : Uelibloom Brick Wall, Hide of Astrum Deus, Uelibloom Brick, Realm Ravager, going rogue, goes rogue, gone rogue, went rogue, go rogue.
 
@@ -179,6 +179,8 @@ Noms officiels conservés car ils ont encore leur page sur le wiki : Uelibloom B
 | `NPCs.RenegadeWarlock.DisplayName` | Renegade Warlock | Cultist Assassin |
 | `Items.Lore.LoreRequiem.DisplayName` | Requiem | Moon Lord |
 | `Items.Weapons.Ranged.Riftburst.DisplayName` | Riftburst | Phangasm |
+| `Buffs.RimehoundBuff.DisplayName` | Rimehound | Angry Dog |
+| `NPCs.Rimehound.DisplayName` | Rimehound | Angry Dog |
 | `Items.Accessories.RogueEmblem.DisplayName` | Rogue Emblem | Spy Emblem |
 | `Items.Misc.SacredStrawberry.DisplayName` | Sacred Strawberry | Dragonfruit |
 | `Items.Weapons.Rogue.SamsaraSlicer.DisplayName` | Samsara Slicer | Terra Disk |
@@ -240,6 +242,7 @@ Noms officiels conservés car ils ont encore leur page sur le wiki : Uelibloom B
 | `Items.Weapons.Rogue.Whitewater.DisplayName` | Whitewater | Brackish Flask |
 | `Items.Weapons.Ranged.WildfireBloom.DisplayName` | Wildfire Bloom | Terra Flameburster |
 | `Items.Accessories.Wings.WingsofRebirth.DisplayName` | Wings of Rebirth | Drew's Wings |
+| `NPCs.WulfrumAmplifier.DisplayName` | Wulfrum Amplifier | Wulfrum Pylon |
 | `Items.Materials.WulfrumMetalScrap.DisplayName` | Wulfrum Metal Scrap | Wulfrum Bar |
 | `NPCs.Yharon.DisplayName` | Yharon, Dragon of Rebirth | Jungle Dragon, Yharon |
 | `Items.Lore.LoreYharon.DisplayName` | Yharon, Resplendent Phoenix | Jungle Dragon, Yharon |

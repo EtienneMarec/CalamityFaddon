@@ -22,28 +22,6 @@
    "night": false
   },
   {
-   "name": "AngryDog",
-   "displayName": "Angry Dog",
-   "page": "Angry Dog.txt",
-   "width": 102,
-   "height": 54,
-   "frames": 1,
-   "ai": "unicorn",
-   "life": 50,
-   "damage": 10,
-   "defense": 4,
-   "knockBackResist": 0.3,
-   "money": 300,
-   "debuff": "Frostburn",
-   "debuffSeconds": 2,
-   "zones": [
-    "snow"
-   ],
-   "hardmode": false,
-   "postml": false,
-   "night": false
-  },
-  {
    "name": "AquaticSeeker",
    "displayName": "Aquatic Seeker",
    "page": "Aquatic Seeker.txt",
@@ -1552,28 +1530,6 @@
    "debuffSeconds": 0,
    "zones": [
     "underground"
-   ],
-   "hardmode": false,
-   "postml": false,
-   "night": false
-  },
-  {
-   "name": "WulfrumPylon",
-   "displayName": "Wulfrum Pylon",
-   "page": "Wulfrum Pylon.txt",
-   "width": 26,
-   "height": 44,
-   "frames": 1,
-   "ai": "fighter",
-   "life": 92,
-   "damage": 0,
-   "defense": 4,
-   "knockBackResist": 0.0,
-   "money": 150,
-   "debuff": "",
-   "debuffSeconds": 0,
-   "zones": [
-    "surface"
    ],
    "hardmode": false,
    "postml": false,
