@@ -4761,6 +4761,29 @@ Pages Mechawyrm et Martian Boss Summoning Items. Les deux modes. Butin de la pag
   tournés de 180° (ils regardent vers la gauche). Projectiles : Holy Spear de Calamity, flammes de nuit de Providence,
   laser de Terraria teinté, boule de feu en poussière.
 
+### Cosmic Guardian (04/12, portage, `Content/Legacy/NPCs/DevourerofGods/CosmicGuardian.cs`)
+
+Page Cosmic Guardian (retiré de Calamity, sprites de 2022). Les deux modes.
+- Valeurs de la page : 50 000 / 100 000 PV, 0 défense (le vieux code : 40 / 60), contact et debuffs par segment (God
+  Slayer Inferno et Darkness 3 / 2 / 1,5 s), insensible à tous les debuffs, 25 or 50 argent, 3 s sans dégâts ni
+  blessures, résistances aux projectiles perçants (Expert) et aux grenades, coup de plus de la moitié de sa vie annulé,
+  apparitions avec The Devourer of Gods (Revengeance 60 % / 20 %, dernière phase 30 %), coup du Chibii Devourer.
+- **[choix]** IA : pilotage de ver du vieux code (accélère vers la cible, demi-tours plus serrés), 18 px/image, accélération
+  0,35 (la Wyvern de Terraria va moins vite) ; avec DoG 23 px/image (comme la vieille IA en Revengeance). 10 segments de
+  corps et une queue (vieux code).
+- **[choix]** « spawns rarely underground » : après le Moon Lord (Godseeker), couches de terre et de roche (pas l'Abyss,
+  la Sunken Sea ni l'Underworld), 0,004, un seul à la fois.
+- **[choix]** Ceux de DoG suivent la cible de DoG ; ceux de la première phase s'envolent et disparaissent quand elle
+  passe à sa seconde phase, tous quand DoG disparaît. Aucun butin ni argent (ceux du Chibii Devourer non plus).
+- **[choix]** Chibii Devourer : le coup de 500 du familier de Calamity (joueur dans le noir et immobile) fait venir un
+  Cosmic Guardian de côté et d'en bas. « If the player's name is Terry » (DoG dernière phase) : pas fait.
+- **[choix]** Grenades (la liste de la page est un modèle absent du dump) : toutes les grenades de Terraria (à main, de
+  lance-roquettes, Beenade, Party Girl, Dry/Wet/Lava/Honey) et le Molotov.
+- **[choix]** « Cosmilite Slag » après The Devourer of Gods : note ajoutée à l'infobox de notre wiki (la page le dit dans le
+  texte) pour que WikiLoot la lise.
+- Mode « autour d'un PNJ » prêt pour la Distortion Essence Sphere (lot suivant).
+- **[technique]** Paquet `GuardianFromPet` : le coup du familier se voit sur le client du joueur, le serveur fait venir le ver.
+
 ### Crabulon : apparition et phase passive (04/12, `Content/NPCs/MushroomElemental/`, `Common/NPCs/CrabulonPassive.cs`)
 
 Pages Crabulon (Spawn, Behavior), Mushroom Elemental et Mushy.

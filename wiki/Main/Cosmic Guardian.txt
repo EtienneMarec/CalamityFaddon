@@ -10,7 +10,7 @@
 | immuneall = yes
 | boxwidth = 28em
 | money = {{value|0|25|50|0|0}}
-| Cosmilite Slag|{{dv|5-10|20-25}}|100%
+| custom | {{item|Cosmilite Slag|note=(After defeating<br/>[[The Devourer of Gods]])|wrap=y}} ({{dv|5-10|20-25}})|100%
 | hurt = NPC_Hit_4.wav
 | killed = NPC_Killed_14.wav
 }}<section end=npc infobox />

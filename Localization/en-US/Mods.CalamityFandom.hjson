@@ -10330,6 +10330,19 @@ NPCs: {
 	MechawyrmTail: {
 		DisplayName: Mechawyrm
 	}
+
+	CosmicGuardianHead: {
+		DisplayName: Cosmic Guardian
+		Bestiary: A cosmic serpent of the Devourer's realm. It hunts like a wyvern, only far faster, and sometimes strays deep underground.
+	}
+
+	CosmicGuardianBody: {
+		DisplayName: Cosmic Guardian
+	}
+
+	CosmicGuardianTail: {
+		DisplayName: Cosmic Guardian
+	}
 }
 
 Proficiency: {

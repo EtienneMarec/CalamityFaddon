@@ -2737,7 +2737,14 @@
      "max": 10,
      "chance": 1.0,
      "minExpert": 20,
-     "maxExpert": 25
+     "maxExpert": 25,
+     "note": "(After defeating<br/>The Devourer of Gods)",
+     "condition": {
+      "downed": [
+       "devourer of gods"
+      ]
+     },
+     "conditionText": "After defeating The Devourer of Gods"
     }
    ]
   },

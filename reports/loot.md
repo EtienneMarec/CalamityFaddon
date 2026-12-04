@@ -3,7 +3,7 @@
 _Généré par `tools/gen_loot.py`._ Le bilan appliqué en jeu est dans `reports/loot_applied.md`.
 
 - 371 PNJ, 1728 entrées de butin
-- 250 entrées avec condition en note (appliquées quand `parse_condition` la comprend, voir `reports/loot_applied.md`)
+- 251 entrées avec condition en note (appliquées quand `parse_condition` la comprend, voir `reports/loot_applied.md`)
 - Pages d'objets (infobox « item drops ») : 351 drops ajoutés aux PNJ, 15 sources génériques appliquées (« any Jungle enemy »...), 12 laissées de côté
 - 120 infobox avec des paramètres non compris
 
@@ -61,6 +61,7 @@ _Généré par `tools/gen_loot.py`._ Le bilan appliqué en jeu est dans `reports
 | Clamitas | Eye of Desolation | (in Hardmode only) |
 | Colossal Squid | Depth Cells | (After defeating<br/>Calamitas) |
 | Colossal Squid | Calamari's Lament | (After defeating Polterghast) |
+| Cosmic Guardian | Cosmilite Slag | (After defeating<br/>The Devourer of Gods) |
 | Crabulon | Crabulon (Lore) | (Always on first kill) |
 | Cryogen | Cryogen (Lore) | (Always on first kill) |
 | Cultist Assassin | Bloodstone | (After defeating Providence) |

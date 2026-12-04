@@ -1181,6 +1181,12 @@ namespace CalamityFandom.Common.Debug
                 Expect(WikiLoot.Added.Any(a => a.npc == worm && a.what.Contains("Arean Conduit Plating")), "le Mechawyrm lâche de l'Arean Conduit Plating");
                 Expect(Main.recipe.Take(Recipe.numRecipes).Any(r => r.createItem.type == ModContent.ItemType<Content.Items.SummonItems.InterplanetaryWormFood>()), "recette de l'Interplanetary Worm Food");
             }
+            // Cosmic Guardian (04/12, portage) : trouvé par sa page, Cosmilite Slag seulement après The Devourer of Gods
+            {
+                int guardian = ModContent.NPCType<Content.Legacy.NPCs.DevourerofGods.CosmicGuardianHead>();
+                Expect(WikiNames.FindNPCs("Cosmic Guardian").Contains(guardian), "Cosmic Guardian trouvé par sa page");
+                Expect(WikiLoot.Added.Any(a => a.npc == guardian && a.what.Contains("Cosmilite Slag")), "le Cosmic Guardian lâche de la Cosmilite Slag (après DoG)");
+            }
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");

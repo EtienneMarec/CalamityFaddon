@@ -1618,6 +1618,18 @@ Lot du 04/12 (87) : Interplanetary Worm Food, Cosmilite Slag, Unholy Essence, Ar
       traits roses depuis les segments
 - [ ] Butin : Arean Conduit Plating, Martian Conduit Plating
 
+## 118. Lot du 04/12 (88) : Cosmic Guardian (portage)
+
+Lot du 04/12 (88) : `/wikispawn Cosmic Guardian` ; Cosmic Plushie (Chibii Devourer), Grenade, Daybreak
+
+- [ ] Cosmic Guardian : ver violet rapide, 11 segments, transparent et inoffensif 3 s à l'apparition ; contact : God
+      Slayer Inferno et Darkness ; aucun debuff ne prend (comportement suivant la page, pas le vieux code)
+- [ ] Expert : une arme perçante fait moins de dégâts (Daybreak : moitié) ; grenades : -80 %
+- [ ] Rare sous terre après le Moon Lord ; Cosmilite Slag seulement après The Devourer of Gods
+- [ ] The Devourer of Gods en Revengeance : un Guardian à 60 %, deux à 20 % ; ils partent quand DoG passe en seconde
+      phase ; trois à 30 % de la dernière phase ; ceux de DoG ne lâchent rien
+- [ ] Chibii Devourer : immobile dans le noir, son coup de couteau fait venir un Cosmic Guardian (sans butin)
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (03/12) **Town Slimes** : la page dit « three / {{fantag}} six » sans dire lesquels sont d'un addon. Les six sont

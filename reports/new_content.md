@@ -1478,7 +1478,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 
 - [x] Armored Digger
 - [x] Bronze Serpent
-- [ ] Cosmic Guardian — addon: Deimos, the Starborn Princess
+- [x] Cosmic Guardian — addon: Deimos, the Starborn Princess
 - [ ] Devourer Spawn
 - [ ] Dried Seeker
 - [ ] Lav'e Rugamarius — addon: Polyphemalus
