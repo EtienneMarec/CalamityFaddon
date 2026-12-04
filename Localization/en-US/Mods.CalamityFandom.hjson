@@ -7446,6 +7446,8 @@ Projectiles: {
 	LegacyNullShot.DisplayName: Null Shot
 	LegacyDragonsBreathRound.DisplayName: Dragon's Breath Round
 	LegacyDragonsBreathBlast.DisplayName: Explosion
+	LegacyToxicannonShot.DisplayName: Flak Shot
+	LegacyToxicannonDrop.DisplayName: Acid Droplet
 	PlagueBalloonBee.DisplayName: Plague Bee
 	VoidBarrierBurst.DisplayName: Void Barrier
 	VoidDarkEnergy.DisplayName: Dark Energy
@@ -11937,6 +11939,20 @@ FullFandomRefontes: {
 	Shadethrower.Tooltip: 66% chance to not consume gel
 	SparkSpreader.Tooltip: 70% chance to not consume gel
 	Leviatitan.Tooltip: Converts musket balls into toxic and normal water blasts
+	Hellborn.Tooltip:
+		'''
+		Fires a spread of 3 bullets
+		Converts musket balls into explosive bullets
+		Enemies that touch the gun while it's being fired trigger a massive explosion
+		After the explosion, this gun gains a massive boost to damage, fire rate and knockback for 10 seconds
+		These stat bonuses slowly decay over time
+		'''
+	FlakToxicannon.Tooltip:
+		'''
+		Fires angled shots in the direction of the cursor
+		Can only be shot in a cone direction above the player
+		High IQ required
+		'''
 	DragonsBreath.Tooltip:
 		'''
 		Left click fires in two-shot bursts

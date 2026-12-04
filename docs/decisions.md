@@ -3995,6 +3995,17 @@ Même règle que le lot 133. Calamity en a fait un lance-flammes à gel tenu en 
 - [choix] Balle : On Fire! 5 s (infobox ; Dragonfire 5 s dans le code de 2.0.1.005) ; explosion On Fire! 3 s (code et
   infobox).
 
+### Lot du 05/12 (142) : Hellborn et Flak Toxicannon, version 2.0.1.005 en Full Fandom (`Common/Legacy/FullFandomRefontes.cs`)
+
+Même règle que le lot 133 ; armes à projectile tenu chez Calamity (tir mandataire, lot 136). Obus et gouttes du Flak
+Toxicannon portés (`Content/Legacy/Projectiles/Ranged/LegacyToxicannon1205.cs`, textures de Calamity inchangées).
+
+- [choix] Hellborn : un seul coup au contact à 600 % des dégâts (2.0.1.005 : coup à 500 % plus un second coup des
+  dégâts de l'arme ; la page parle de « 10 fois » les dégâts des balles, chiffre du JcJ dans le code), bonus de 10 s
+  remis à zéro à la mort. Compteur de tirs de Calamity (icône de recharge) retiré.
+- [choix] Flak Toxicannon : Sulphuric Poisoning 4 s à l'explosion (infobox ; absent du code de 2.0.1.005), en plus
+  d'Irradiated 4 s ; gouttes Irradiated 3 s.
+
 ### Antlion Bar (03/12)
 
 - [choix] La page dit « 25 Antlion Ore au Glass Kiln » mais aucun registre ne contient la recette : ajoutée à notre wiki

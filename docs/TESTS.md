@@ -2146,6 +2146,17 @@ Lot du 04/12 (114) : Flame Cube, Exo Box, Plague Station
       66 % de munitions économisées. Infobulle de la page
 - [ ] Calamity++ : le lance-flammes de Calamity 2.2.2, inchangé
 
+## 168. Lot du 05/12 (142) : Hellborn et Flak Toxicannon, version 2.0.1.005 en Full Fandom
+
+`/wikigive Hellborn, Flak Toxicannon, Musket Ball`
+
+- [ ] Full Fandom : Hellborn, pistolet tenu normalement, trois balles (balles de mousquet explosives) ; un ennemi qui
+      touche le canon pendant le tir : grosse explosion de flammes, On Fire!, puis dégâts / cadence / recul nettement plus
+      élevés qui retombent en 10 s ; pas de compteur de tirs de Calamity ; Flak Toxicannon, sans munitions, ne tire que
+      vers le haut (curseur dans un cône de 45° au-dessus du joueur) : obus verts qui retombent et éclatent au sommet,
+      parfois en gouttes qui suivent les ennemis. Infobulles de la page
+- [ ] Calamity++ : les deux armes de Calamity 2.2.2, inchangées
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (04/12) **Giant Plantera Bulb en double** : Calamity 2.2.2 en a déjà une (tuile `GiantPlanteraBulb`, 5 × 5, qui

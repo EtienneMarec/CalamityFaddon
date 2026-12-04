@@ -57,6 +57,11 @@ namespace CalamityFandom.Common.Legacy
     /// - Wiki : Dragon_s Breath.txt (141) — fusil à balles (lance-flammes à gel tenu chez Calamity) : clic gauche, rafale de
     ///   deux tirs de six balles (normales, puis Dragon's Breath qui explosent, serrées) ; clic droit, tir automatique qui
     ///   mêle trois de chaque, 80 % des dégâts ; éventails sans hasard ; 66 % de munitions économisées.
+    /// Lot du 05/12 (142) :
+    /// - Wiki : Hellborn.txt — trois balles (les balles de mousquet deviennent explosives) ; le canon blesse au contact :
+    ///   grosse explosion, On Fire! 6 s, puis dégâts, cadence et recul augmentés pendant 10 s, en baisse progressive.
+    /// - Wiki : Flak Toxicannon.txt — obus d'acide sans munitions, seulement vers le haut (cône de 45°) ; ils éclatent au
+    ///   sommet de leur course, parfois en gouttes à tête chercheuse.
     /// </summary>
     public class FullFandomRefontes : GlobalItem
     {
@@ -70,11 +75,13 @@ namespace CalamityFandom.Common.Legacy
                 || entity.type == ModContent.ItemType<Seadragon>() || entity.type == ModContent.ItemType<FirestormCannon>()
                 || entity.type == ModContent.ItemType<Animosity>() || entity.type == ModContent.ItemType<Svantechnical>()
                 || entity.type == ModContent.ItemType<PearlGod>() || entity.type == ModContent.ItemType<PolarisParrotfish>()
-                || entity.type == ModContent.ItemType<NullificationPistol>() || entity.type == ModContent.ItemType<DragonsBreath>());
+                || entity.type == ModContent.ItemType<NullificationPistol>() || entity.type == ModContent.ItemType<DragonsBreath>()
+                || entity.type == ModContent.ItemType<Hellborn>() || entity.type == ModContent.ItemType<FlakToxicannon>());
 
         /// <summary>Armes à projectile tenu chez Calamity qui redeviennent des armes à tir direct (munitions consommées à la main).</summary>
         private static bool WasHoldout(int type) => type == ModContent.ItemType<FetidEmesis>() || type == ModContent.ItemType<Seadragon>()
-            || type == ModContent.ItemType<FirestormCannon>() || type == ModContent.ItemType<DragonsBreath>();
+            || type == ModContent.ItemType<FirestormCannon>() || type == ModContent.ItemType<DragonsBreath>()
+            || type == ModContent.ItemType<Hellborn>() || type == ModContent.ItemType<FlakToxicannon>();
 
         /// <summary>Tirs par usage en 2.0.1.005 (useTime = useAnimation / tirs), quel que soit le temps d'utilisation de la page.</summary>
         private static int ShotsPerUse(int type)
@@ -204,6 +211,17 @@ namespace CalamityFandom.Common.Legacy
                     item.useAmmo = AmmoID.Bullet;
                     item.reuseDelay = DragonsBreathPause;
                 }
+                else if (item.type == ModContent.ItemType<Hellborn>())
+                {
+                    // Balles ; le canon frappe au contact (zone : CanHitNPC)
+                    item.useAmmo = AmmoID.Bullet;
+                    item.noMelee = false;
+                }
+                else if (item.type == ModContent.ItemType<FlakToxicannon>())
+                {
+                    item.useAmmo = AmmoID.None;
+                    item.UseSound = SoundID.Item109;
+                }
             }
         }
 
@@ -214,7 +232,8 @@ namespace CalamityFandom.Common.Legacy
 
         public override Vector2? HoldoutOffset(int type)
         {
-            if (type == ModContent.ItemType<MagnaCannon>() || type == ModContent.ItemType<Seadragon>() || type == ModContent.ItemType<FirestormCannon>())
+            if (type == ModContent.ItemType<MagnaCannon>() || type == ModContent.ItemType<Seadragon>() || type == ModContent.ItemType<FirestormCannon>()
+                || type == ModContent.ItemType<Hellborn>())
                 return new Vector2(-10, 0);
             if (type == ModContent.ItemType<Leviatitan>())
                 return new Vector2(-15, 0);
@@ -250,6 +269,9 @@ namespace CalamityFandom.Common.Legacy
 
         public override float UseTimeMultiplier(Item item, Player player)
         {
+            // Hellborn : jusqu'à deux fois plus rapide après une explosion, en baisse sur 10 s
+            if (item.type == ModContent.ItemType<Hellborn>())
+                return 1f - 0.5f * HellbornBoost(player);
             int shots = ShotsPerUse(item.type);
             return shots > 0 && item.useTime > 0 ? System.Math.Max(1, item.useAnimation / shots) / (float)item.useTime : 1f;
         }
@@ -281,6 +303,86 @@ namespace CalamityFandom.Common.Legacy
                 return true;
             }
             return player.altFunctionUse != 2;
+        }
+
+        private static float HellbornBoost(Player player) => player.GetModPlayer<FullFandomRefontesPlayer>().HellbornBoost / 600f;
+
+        public override void ModifyWeaponDamage(Item item, Player player, ref StatModifier damage)
+        {
+            if (item.type == ModContent.ItemType<Hellborn>())
+                damage *= 1f + HellbornBoost(player);
+        }
+
+        public override void ModifyWeaponKnockback(Item item, Player player, ref StatModifier knockback)
+        {
+            if (item.type == ModContent.ItemType<Hellborn>())
+                knockback *= 1f + HellbornBoost(player);
+        }
+
+        public override void HoldItem(Item item, Player player)
+        {
+            // Hellborn : pas de compteur de tirs de Calamity
+            if (item.type == ModContent.ItemType<Hellborn>())
+                player.Calamity().cooldowns.Remove(CalamityMod.Cooldowns.HellbornShots.ID);
+        }
+
+        // Hellborn : le canon ne frappe que le long de son tracé (2.0.1.005)
+        public override bool? CanHitNPC(Item item, Player player, NPC target)
+        {
+            if (item.type != ModContent.ItemType<Hellborn>())
+                return null;
+            float point = 0f;
+            Vector2 end = player.MountedCenter + (player.itemRotation + (player.direction < 0 ? MathHelper.Pi : 0f)).ToRotationVector2() * 66f;
+            return Collision.CheckAABBvLineCollision(target.Hitbox.TopLeft(), target.Hitbox.Size(), player.MountedCenter, end, 15f, ref point) ? null : false;
+        }
+
+        public override void ModifyHitNPC(Item item, Player player, NPC target, ref NPC.HitModifiers modifiers)
+        {
+            if (item.type != ModContent.ItemType<Hellborn>())
+                return;
+            player.GetModPlayer<FullFandomRefontesPlayer>().HellbornBoost = 600;
+            // [choix] 2.0.1.005 : coup ×5 plus un coup supplémentaire des dégâts de l'arme, ici un seul coup ×6
+            modifiers.SourceDamage *= 6f;
+            HellbornExplosion(target);
+        }
+
+        public override void OnHitNPC(Item item, Player player, NPC target, NPC.HitInfo hit, int damageDone)
+        {
+            if (item.type == ModContent.ItemType<Hellborn>())
+                target.AddBuff(BuffID.OnFire, 360);
+        }
+
+        private static void HellbornExplosion(NPC target)
+        {
+            Vector2 drift = (target.rotation - MathHelper.PiOver2).ToRotationVector2() * target.velocity.Length();
+            SoundEngine.PlaySound(SoundID.Item14, target.position);
+            Vector2 Inside() => target.Center + Vector2.UnitY.RotatedByRandom(MathHelper.Pi) * (float)Main.rand.NextDouble() * target.width / 2f;
+            for (int i = 0; i < 80; i++)
+            {
+                Dust dust = Dust.NewDustDirect(target.position, target.width, target.height, 174, 0f, 0f, 200, default, 3.4f);
+                dust.position = Inside();
+                dust.noGravity = true;
+                dust.velocity.Y -= 6f;
+                dust.velocity *= 3f;
+                dust.velocity += drift * Main.rand.NextFloat();
+                // 2.0.1.005 retouchait la même poussière au lieu de la seconde
+                Dust.NewDust(target.position, target.width, target.height, 174, 0f, 0f, 100, default, 1.6f);
+                dust.position = Inside();
+                dust.velocity.Y -= 6f;
+                dust.velocity *= 2f;
+                dust.fadeIn = 1f;
+                dust.color = Color.Crimson * 0.5f;
+                dust.velocity += drift * Main.rand.NextFloat();
+            }
+            for (int i = 0; i < 40; i++)
+            {
+                Dust dust = Dust.NewDustDirect(target.position, target.width, target.height, 174, 0f, 0f, 0, default, 4f);
+                dust.position = target.Center + Vector2.UnitX.RotatedByRandom(MathHelper.Pi).RotatedBy(target.velocity.ToRotation()) * target.width / 3f;
+                dust.noGravity = true;
+                dust.velocity.Y -= 6f;
+                dust.velocity *= 0.5f;
+                dust.velocity += drift * (0.6f + 0.6f * Main.rand.NextFloat());
+            }
         }
 
         public override bool CanConsumeAmmo(Item weapon, Item ammo, Player player)
@@ -485,6 +587,28 @@ namespace CalamityFandom.Common.Legacy
                 Projectile.NewProjectile(source, position, velocity, item.shoot, damage, knockback, player.whoAmI);
             else if (item.type == ModContent.ItemType<DragonsBreath>())
                 ShootDragonsBreath(item, player, source, position, velocity, type, damage, knockback);
+            else if (item.type == ModContent.ItemType<Hellborn>())
+            {
+                for (int i = 0; i < 3; i++)
+                {
+                    Vector2 v = velocity + new Vector2(Main.rand.Next(-15, 16), Main.rand.Next(-15, 16)) * 0.05f;
+                    if (type == ProjectileID.Bullet)
+                    {
+                        Projectile bullet = Projectile.NewProjectileDirect(source, position, v, ProjectileID.ExplosiveBullet, damage, knockback, player.whoAmI);
+                        bullet.usesLocalNPCImmunity = true;
+                        bullet.localNPCHitCooldown = 10;
+                    }
+                    else
+                        Projectile.NewProjectile(source, position, v, type, damage, knockback, player.whoAmI);
+                }
+            }
+            else if (item.type == ModContent.ItemType<FlakToxicannon>())
+            {
+                // Seulement dans un cône de 45° au-dessus du joueur
+                float angle = velocity.ToRotation() + MathHelper.PiOver2;
+                if (angle > -MathHelper.PiOver4 && angle < MathHelper.PiOver4)
+                    Projectile.NewProjectile(source, position, velocity, ModContent.ProjectileType<LegacyToxicannonShot>(), damage, knockback, player.whoAmI);
+            }
             return false;
         }
 
@@ -598,10 +722,17 @@ namespace CalamityFandom.Common.Legacy
         /// <summary>Coups du Polaris Parrotfish depuis le dernier Polaris Boost perdu (10 : palier 1, 20 : palier 2).</summary>
         public int PolarisHits;
 
+        /// <summary>Hellborn : images restantes du bonus après une explosion au contact (600 = 10 s).</summary>
+        public int HellbornBoost;
+
+        public override void UpdateDead() => HellbornBoost = 0;
+
         public int PolarisLevel => PolarisHits >= 20 ? 2 : PolarisHits >= 10 ? 1 : 0;
 
         public override void PostUpdateMiscEffects()
         {
+            if (HellbornBoost > 0)
+                HellbornBoost--;
             // Polaris Boost perdu (fin du buff ou autre objet en main) : paliers remis à zéro
             int boost = ModContent.BuffType<Content.Legacy.Buffs.StatBuffs.PolarisBoost>();
             if (!FandomMode.IsFull || !Player.HasBuff(boost) || Player.HeldItem.type != ModContent.ItemType<PolarisParrotfish>())

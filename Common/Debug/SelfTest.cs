@@ -1584,6 +1584,15 @@ namespace CalamityFandom.Common.Debug
                     && breath.shoot == ModContent.ProjectileType<Content.Legacy.Projectiles.Ranged.LegacyShootProxy>()),
                     $"Refontes (lot 141) : Dragon's Breath de 2.0.1.005 en Full Fandom seulement ({breath.useAmmo}, {breath.shoot})");
             }
+            // Lot 142 (05/12) : Hellborn et Flak Toxicannon de 2.0.1.005 en Full Fandom seulement
+            {
+                bool full = Common.Config.FandomMode.IsFull;
+                Item hellborn = ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Ranged.Hellborn>()];
+                Item toxicannon = ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Ranged.FlakToxicannon>()];
+                Expect(full == (hellborn.useAmmo == AmmoID.Bullet && !hellborn.noMelee && !hellborn.channel)
+                    && full == (toxicannon.useAmmo == AmmoID.None && !toxicannon.channel),
+                    $"Refontes (lot 142) : Hellborn et Flak Toxicannon de 2.0.1.005 en Full Fandom seulement ({hellborn.useAmmo}, {toxicannon.useAmmo})");
+            }
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");
