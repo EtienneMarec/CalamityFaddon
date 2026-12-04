@@ -1780,6 +1780,18 @@ Lot du 04/12 (90) : Martian Distress Beacon (après avoir vaincu The Starborn Mo
       Starborn Moth Trophy 1 sur 10
 - [ ] The Starborn Moth (Lore) et Profusion (Lore) se fabriquent au Bookcase (trophée + 10 Conquest Fragment)
 
+## 132. Lot du 04/12 (102) : Profaned Core Fragment
+
+`/wikigive Profaned Core Fragment`
+
+- [ ] Lâché par Providence au premier kill ; rareté PureGreen, sans valeur, infobulle de la page (« ...and surprisingly
+      petty spite. »)
+- [ ] Inutilisable avant Providence et une fois déjà utilisé dans le monde ; utilisé : le fragment monte en tournant et
+      en brillant 1,5 s, éclate en poussière dorée et le Profaned Birb apparaît là (« Providence has arrived! »), puis
+      emménage dans une maison libre ; pas de second Birb s'il est déjà là (le fragment est quand même consommé)
+- [ ] Sans le fragment, le Birb arrive quand même après Providence, mais après sa mort il ne revient plus tant que le
+      fragment n'a pas été utilisé
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (03/12) **Town Slimes** : la page dit « three / {{fantag}} six » sans dire lesquels sont d'un addon. Les six sont

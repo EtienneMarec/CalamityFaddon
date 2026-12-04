@@ -1633,7 +1633,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 
 ## Other (1)
 
-- [ ] Profaned Core Fragment
+- [x] Profaned Core Fragment
 
 ## Quest Item (1)
 

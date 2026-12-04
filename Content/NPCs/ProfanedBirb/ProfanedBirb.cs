@@ -13,7 +13,8 @@ namespace CalamityFandom.Content.NPCs.ProfanedBirb
 {
     /// <summary>
     /// Wiki : Profaned Birb.txt — animal de ville de Godseeker Mode (1 000 PV, 60 de défense) toujours nommé Providence :
-    /// arrive dans une maison libre après Providence. Bouton « Snacks » : lui donner un Gummy Worm donne Provi's Blessing
+    /// arrive dans une maison libre après Providence (ou tout de suite avec le Profaned Core Fragment ; après sa mort, ne
+    /// revient que si le fragment a été utilisé). Bouton « Snacks » : lui donner un Gummy Worm donne Provi's Blessing
     /// 20 min (le timer repart à chaque fois) ; « Pet » la fait rougir. Plumes au coup et à la mort. Répliques de la page,
     /// dont celles avec la Starborn Princess (présente, ou dans la même maison).
     /// [choix] Pas de logement partagé ni de place pour dormir (règles de Terraria pour les PNJ du mod) ; « Pet » = une
@@ -53,7 +54,9 @@ namespace CalamityFandom.Content.NPCs.ProfanedBirb
 
         public override List<string> SetNPCNameList() => new() { "Providence" };
 
-        public override bool CanTownNPCSpawn(int numTownNPCs) => DownedBossSystem.downedProvidence;
+        /// <summary>Après Providence ; une fois venu, il ne revient après sa mort que si le Profaned Core Fragment a été utilisé.</summary>
+        public override bool CanTownNPCSpawn(int numTownNPCs) =>
+            DownedBossSystem.downedProvidence && (!ProfanedBirbSystem.BirbSeen || ProfanedBirbSystem.FragmentUsed);
 
         private static string Line(string key) => Language.GetTextValue("Mods.CalamityFandom.NPCs.ProfanedBirb.Dialogue." + key);
 

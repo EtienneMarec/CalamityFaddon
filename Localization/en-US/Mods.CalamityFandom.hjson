@@ -7090,6 +7090,15 @@ Items: {
 			Lore: ""
 		}
 	}
+
+	ProfanedCoreFragment: {
+		DisplayName: Profaned Core Fragment
+		Tooltip:
+			'''
+			Glows with a dying light, only kept alive by the will to live....
+			...and surprisingly petty spite.
+			'''
+	}
 }
 
 Projectiles: {
@@ -8573,6 +8582,10 @@ Projectiles: {
 	}
 	LightWraithBolt: {
 		DisplayName: Light Bolt
+	}
+
+	ProfanedCoreFragmentProjectile: {
+		DisplayName: Profaned Core Fragment
 	}
 }
 
@@ -10678,6 +10691,7 @@ NPCs: {
 	ProfanedBirb: {
 		DisplayName: Profaned Birb
 		Snacks: Snacks
+		Arrived: Providence has arrived!
 
 		Dialogue: {
 			Any0: I will never forgive you, human, for reducing me to this pitiful form.

@@ -1290,6 +1290,31 @@ namespace CalamityFandom.Common.Debug
             int mothTrophy = WikiRecipes.ResolveItem("Starborn Moth Trophy");
             Expect(Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == ModContent.ItemType<Content.Items.Lore.LoreStarbornMoth>()
                 && r.requiredItem.Any(i => i.type == mothTrophy)), "recette du lore du Starborn Moth (trophée)");
+            // Profaned Core Fragment (04/12) : trouvé par son nom, lâché par Providence (premier kill), retour du Birb bloqué sans lui
+            int coreFragment = ModContent.ItemType<Content.NPCs.ProfanedBirb.ProfanedCoreFragment>();
+            Expect(WikiRecipes.ResolveItem("Profaned Core Fragment") == coreFragment, "Profaned Core Fragment trouvable par son nom");
+            var proviRates = new List<DropRateInfo>();
+            foreach (var r in Main.ItemDropsDB.GetRulesForNPCID(ModContent.NPCType<CalamityMod.NPCs.Providence.Providence>(), false))
+                r.ReportDroprates(proviRates, new DropRateInfoChainFeed(1f));
+            Expect(proviRates.Any(r => r.itemId == coreFragment), "Providence lâche le Profaned Core Fragment");
+            {
+                bool seen = Content.NPCs.ProfanedBirb.ProfanedBirbSystem.BirbSeen, used = Content.NPCs.ProfanedBirb.ProfanedBirbSystem.FragmentUsed;
+                bool proviDown = CalamityMod.DownedBossSystem.downedProvidence;
+                var birbNpc = ContentSamples.NpcsByNetId[ModContent.NPCType<Content.NPCs.ProfanedBirb.ProfanedBirb>()].ModNPC;
+                CalamityMod.DownedBossSystem.downedProvidence = true;
+                Content.NPCs.ProfanedBirb.ProfanedBirbSystem.BirbSeen = true;
+                Content.NPCs.ProfanedBirb.ProfanedBirbSystem.FragmentUsed = false;
+                bool blocked = !birbNpc.CanTownNPCSpawn(0);
+                Content.NPCs.ProfanedBirb.ProfanedBirbSystem.FragmentUsed = true;
+                bool back = birbNpc.CanTownNPCSpawn(0);
+                Content.NPCs.ProfanedBirb.ProfanedBirbSystem.BirbSeen = false;
+                Content.NPCs.ProfanedBirb.ProfanedBirbSystem.FragmentUsed = false;
+                bool first = birbNpc.CanTownNPCSpawn(0);
+                CalamityMod.DownedBossSystem.downedProvidence = proviDown;
+                Content.NPCs.ProfanedBirb.ProfanedBirbSystem.BirbSeen = seen;
+                Content.NPCs.ProfanedBirb.ProfanedBirbSystem.FragmentUsed = used;
+                Expect(blocked && back && first, "Profaned Birb : première venue libre, retour seulement avec le fragment");
+            }
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");

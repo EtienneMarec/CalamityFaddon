@@ -4904,6 +4904,18 @@ Pages Crabulon (Spawn, « In Delicious Meat Ending route », Notes, Quotes) et D
 - **[choix]** Répliques dans le chat en bleu. Les deux modes : arrivée (1 % de chances le 1er avril : la publicité), 75 %,
   défaite ; Full Fandom : attaqué (fin de la phase passive), laissé tranquille (départ), seconde phase (enfouissement).
 
+### Profaned Core Fragment (04/12, `Content/NPCs/ProfanedBirb/ProfanedCoreFragment.cs`)
+
+- Page : lâché par Providence (infobox de Providence : « Always on first kill », loot.json), une utilisation par monde,
+  seulement après Providence ; il s'envole en brillant puis fait apparaître le Profaned Birb, qui emménage. Trivia : si le
+  Birb est venu autrement avant, il ne revient plus (après sa mort) tant que le fragment n'a pas été utilisé.
+- [choix] Les deux pages réconciliées : le Birb vient seul après Providence la première fois (page Profaned Birb) ; une
+  fois venu, son retour après sa mort demande le fragment (état « déjà venu » et « fragment utilisé » sauvegardés avec le
+  monde). Montée de 1,5 s en ralentissant, poussière dorée, éclat, apparition sur place sans maison ; pas de second Birb
+  s'il est déjà là (fragment consommé quand même) ; message « Providence has arrived! » (inventé). Mêmes règles dans tous
+  les modes.
+- Rareté 13 (PureGreen), use 20, pas de valeur ; sprite du wiki réduit de moitié (agrandi x2 sur le wiki).
+
 ### Masques et trophées des boss du mod (04/12, `Content/Items/WikiTrophies.cs`, `tools/gen_trophies.py`)
 
 - Pages Boss Masks (« rare = 1 », vanité de tête) et Trophies (« rare = 1 », « sell = 1 gold », « use = 14 », pile 9999,
