@@ -1256,6 +1256,11 @@ namespace CalamityFandom.Common.Debug
             int wetRat = ModContent.NPCType<Content.NPCs.WetRat.WetRat>();
             Expect(WikiNames.FindNPCs("Wet Rat").Contains(wetRat) && ContentSamples.NpcsByNetId[wetRat].townNPC
                 && WikiRecipes.ResolveItem("The Watered Pew Pew") > 0, "PNJ de ville Wet Rat et sa boutique");
+            // Profaned Birb et Provi's Blessing (04/12) : animal de ville, bouton « Pet » de Terraria, textes du buff
+            int birb = ModContent.NPCType<Content.NPCs.ProfanedBirb.ProfanedBirb>();
+            Expect(WikiNames.FindNPCs("Profaned Birb").Contains(birb) && ContentSamples.NpcsByNetId[birb].townNPC && Language.Exists("UI.PetTheAnimal")
+                && Language.Exists("Mods.CalamityFandom.NPCs.ProfanedBirb.Dialogue.SameHouse3") && Language.Exists("Mods.CalamityFandom.Buffs.ProvisBlessing.CrystalHalf"),
+                "Profaned Birb et Provi's Blessing");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");

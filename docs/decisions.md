@@ -4904,6 +4904,17 @@ Pages Crabulon (Spawn, « In Delicious Meat Ending route », Notes, Quotes) et D
 - **[choix]** Répliques dans le chat en bleu. Les deux modes : arrivée (1 % de chances le 1er avril : la publicité), 75 %,
   défaite ; Full Fandom : attaqué (fin de la phase passive), laissé tranquille (départ), seconde phase (enfouissement).
 
+### Profaned Birb et Provi's Blessing (04/12, `Content/NPCs/ProfanedBirb/`)
+
+- PNJ de la page (1 000 PV, 60 défense), toujours nommée Providence, après Providence ; Snacks = un Gummy Worm contre
+  Provi's Blessing 20 min ; répliques de la page, dont celles avec la Starborn Princess (présente / même maison).
+- [choix] Ni logement partagé ni place pour dormir ; « Pet » = réplique qui rougit + émote cœur (pas d'animation des
+  animaux de Terraria, une seule image sur le wiki) ; ne se défend pas ; pas de bonheur (animal de ville).
+- [choix] Provi's Blessing : « +4 wing time » = 4 secondes ; régénération +2 PV/s ; l'Artifact et le Crystal ne se cumulent
+  pas (Crystal purifié, sinon Artifact). L'icône ne tremble pas.
+- Les répliques « Calamity's Vanities » et « Storm Weaver Mod » sont des TODO sur la page : rien.
+- Les deux modes.
+
 ### Wet Rat (04/12, `Content/NPCs/WetRat/`)
 
 - PNJ vendeur de la page (30 000 PV, 5 défense), toujours nommé Wednesday ; boutique : The Watered Pew Pew à 1 cuivre.

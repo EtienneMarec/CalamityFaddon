@@ -9335,6 +9335,19 @@ Buffs: {
 		DisplayName: Abyssal Light
 		Description: You Feel Yourself Being Smited By Dark Light
 	}
+
+	ProvisBlessing: {
+		DisplayName: Provi's Blessing
+		Description:
+			'''
+			Provibirb is pleased with you and grants you a boon, improving your stats!
+			Don't push your luck with her though.
+			'''
+		Artifact: Resonating with the Profaned Soul Artifact, becoming stronger!
+		Crystal: Thanks to the Soul Crystal becoming purified, the blessing has become even more powerful!
+		CrystalDefiled: The Soul Crystal is too defiled to even remotely affect this blessing...
+		CrystalHalf: The Soul Crystal is still too defiled to empower this blessing...
+	}
 }
 
 Modes: {
@@ -10527,6 +10540,36 @@ NPCs: {
 			Any1: rat noises but with the aquatic sound filter
 			Abyss: happy rat noises
 			Underworld: sad rat noises
+		}
+	}
+
+	ProfanedBirb: {
+		DisplayName: Profaned Birb
+		Snacks: Snacks
+
+		Dialogue: {
+			Any0: I will never forgive you, human, for reducing me to this pitiful form.
+			Any1: "*Tweets*"
+			Any2: D-Don't even think about p-petting me...
+			Any3: You wouldn't happen to know of anyone aligned with both holy and unholy such as I, would you...?
+			Any4: I will not fall to the temptations of materialistic pleasures. I will make an exception for gummy worms and popcorn, however.
+			Any5: Become my servant, human, and I will save you for last when I finally purify this rott-- No? Hmph. Fine then.
+			Underworld: This new body of mine is not built for the heat, it seems.
+			Party: You mortals are a lively bunch. Such excessive pleasures. However, since these 'sweets' are absolutely divine, I will allow it...in moderation
+			BloodMoon0: Such an overwhelming aura...
+			BloodMoon1: "*Angry squawking*"
+			DoG: I...I suppose I should at least thank you for defeating the Great Devourer, Human. I'll give you that, at least.
+			Princess0: Why is the Hybrid here? What? No...I'm not trying to 'avoid responsibility', human.
+			Princess1: I...Don't fully remember having such an offspring...
+			Princess2: I've seen the way you look at the Hybrid, human.
+			Princess3: Beware the Blood Moons, human. While the Hybrid learned well from me, her...tenacity frightens even the likes of I.
+			SameHouse0: You're housing me with...? It...I-it could be worse, I suppose.
+			SameHouse1: Speak not a word of this to the Hybrid. But she's starting to grow on me.
+			SameHouse2: I see now why humans believe that the act of 'parenting' is hard.
+			SameHouse3: Human, please help. My own offpsring has the sheer audacity to seal the jar of gummy worms.
+			Petted: "*blushes* D-Don't even think about p-petting me... Hmph."
+			Fed: "*happy chirping* Very well, human. Accept my blessing."
+			NoSnack: A gummy worm, human. Bring me a gummy worm.
 		}
 	}
 }

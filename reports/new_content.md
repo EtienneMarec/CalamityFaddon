@@ -1232,7 +1232,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [ ] Falconer
 - [x] Goozmarie
 - [ ] Light Wraith — addon: Tranquility Mod
-- [ ] Profaned Birb — addon: Profaned Birb
+- [x] Profaned Birb — addon: Profaned Birb
 - [x] Sloome
 - [x] Snowman
 - [ ] Soul of the Eternal Intellect of Infinite Verboten Knowledge — pas de sprite; addon: Deimos, the Starborn Princess
@@ -1524,7 +1524,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [ ] Absolute Rage
 - [x] Elysian Gar
 - [x] Fungal Clump (buff)
-- [ ] Provi's Blessing — addon: Profaned Birb
+- [x] Provi's Blessing — addon: Profaned Birb
 - [x] Shell Speed Boost
 - [x] Tyrant's Fury
 

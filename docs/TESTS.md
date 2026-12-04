@@ -1731,6 +1731,17 @@ Lot du 04/12 (90) : Martian Distress Beacon (après avoir vaincu The Starborn Mo
 - [ ] Répliques : « homeless rat noises » sans maison, « happy rat noises » dans l'Abyss, « sad rat noises » aux Enfers
 - [ ] Invulnérable dans l'Abyss ; se défend avec les bulles de The Watered Pew Pew (Crush Depth)
 
+## 128. Lot du 04/12 (98) : Profaned Birb, Provi's Blessing
+
+`/wikispawn Profaned Birb` (ou : Providence vaincue, une maison libre) ; `/wikigive Gummy Worm`
+
+- [ ] Toujours nommée Providence ; répliques de la page (Enfers, fête, Blood Moon, après DoG ; avec la Starborn Princess
+      présente ou dans la même maison) ; plumes dorées quand on la frappe
+- [ ] « Snacks » avec un Gummy Worm : il disparaît, Provi's Blessing 20 min (+10 % dégâts, +8 défense, +2 serviteurs, vol
+      plus long) ; sans Gummy Worm : elle en réclame un ; « Pet » : elle rougit, cœur
+- [ ] Provi's Blessing avec le Profaned Soul Artifact : +15 % / +16 / +4 et régénération, message dans l'infobulle ; avec
+      le Profaned Soul Crystal : messages « too defiled » tant que les Exo Mechs et Supreme Calamitas ne sont pas vaincus
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (03/12) **Town Slimes** : la page dit « three / {{fantag}} six » sans dire lesquels sont d'un addon. Les six sont
