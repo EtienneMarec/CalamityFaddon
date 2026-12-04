@@ -233,6 +233,7 @@ namespace CalamityFandom.Content.NPCs.Lot1130
 
         public override void SetDefaults()
         {
+            global::CalamityFandom.Content.Items.WikiBannerItem.Apply(this, "Aquatic Parasite");
             NPC.width = 30;
             NPC.height = 24;
             NPC.lifeMax = 30;

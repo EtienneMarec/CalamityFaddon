@@ -31,6 +31,7 @@ namespace CalamityFandom.Content.Legacy.NPCs.NormalNPCs
 
         public override void SetDefaults()
         {
+            global::CalamityFandom.Content.Items.WikiBannerItem.Apply(this, "Armored Digger");
             NPC.Calamity().canBreakPlayerDefense = true;
             NPC.damage = 90;
             NPC.npcSlots = 10f;
@@ -228,6 +229,7 @@ namespace CalamityFandom.Content.Legacy.NPCs.NormalNPCs
 
         public override void SetDefaults()
         {
+            global::CalamityFandom.Content.Items.WikiBannerItem.Apply(this, "Armored Digger", ModContent.NPCType<ArmoredDiggerHead>());
             NPC.lifeMax = 20000;
             NPC.knockBackResist = 0f;
             NPC.aiStyle = -1;

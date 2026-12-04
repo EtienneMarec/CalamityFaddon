@@ -92,6 +92,7 @@ namespace CalamityFandom.Content.NPCs.Ogswarm
         public override void SetDefaults()
         {
             Base(70, 25, 10);
+            global::CalamityFandom.Content.Items.WikiBannerItem.Apply(this, "Ogsculian Burrower");
             NPC.HitSound = SoundID.NPCHit42;
             NPC.DeathSound = SoundID.NPCDeath27;
         }

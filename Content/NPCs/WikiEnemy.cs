@@ -86,6 +86,7 @@ namespace CalamityFandom.Content.NPCs
             NPC.value = data.Money;
             NPC.HitSound = SoundID.NPCHit1;
             NPC.DeathSound = SoundID.NPCDeath1;
+            global::CalamityFandom.Content.Items.WikiBannerItem.Apply(this, data.DisplayName);
             switch (data.Ai)
             {
                 case "slime":

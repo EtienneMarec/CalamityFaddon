@@ -14,6 +14,7 @@ namespace CalamityFandom
             WikiMaterial.LoadAll(this);
             WikiWings.LoadAll(this);
             WikiTrophyItem.LoadAll(this);
+            Content.Items.WikiBannerItem.LoadAll(this);
             Content.NPCs.WikiEnemy.LoadAll(this);
             // Objets de debug pour les tests en jeu (docs/TESTS.md)
             TestSword.LoadAll(this);

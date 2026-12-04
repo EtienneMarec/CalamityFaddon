@@ -1,0 +1,87 @@
+{
+	AngryDogBanner:
+	{
+		DisplayName: Angry Dog Banner
+		Tooltip: "{$CommonItemTooltip.BannerBonus}Angry Dog"
+	}
+	AquaticParasiteBanner:
+	{
+		DisplayName: Aquatic Parasite Banner
+		Tooltip: "{$CommonItemTooltip.BannerBonus}Aquatic Parasite"
+	}
+	AquaticSeekerBanner:
+	{
+		DisplayName: Aquatic Seeker Banner
+		Tooltip: "{$CommonItemTooltip.BannerBonus}Aquatic Seeker"
+	}
+	ArmoredDiggerBanner:
+	{
+		DisplayName: Armored Digger Banner
+		Tooltip: "{$CommonItemTooltip.BannerBonus}Armored Digger"
+	}
+	BlightedEyeBanner:
+	{
+		DisplayName: Blighted Eye Banner
+		Tooltip: "{$CommonItemTooltip.BannerBonus}Blighted Eye"
+	}
+	ChasmBeastBanner:
+	{
+		DisplayName: Chasm Beast Banner
+		Tooltip: "{$CommonItemTooltip.BannerBonus}Chasm Beast"
+	}
+	CosmicElementalBanner:
+	{
+		DisplayName: Cosmic Elemental Banner
+		Tooltip: "{$CommonItemTooltip.BannerBonus}Cosmic Elemental"
+	}
+	OgsculianBurrowerBanner:
+	{
+		DisplayName: Ogsculian Burrower Banner
+		Tooltip: "{$CommonItemTooltip.BannerBonus}Ogsculian Burrower"
+	}
+	ParaseaBanner:
+	{
+		DisplayName: Parasea Banner
+		Tooltip: "{$CommonItemTooltip.BannerBonus}Parasea"
+	}
+	PhantomDebrisBanner:
+	{
+		DisplayName: Phantom Debris Banner
+		Tooltip: "{$CommonItemTooltip.BannerBonus}Phantom Debris"
+	}
+	SandTortoiseBanner:
+	{
+		DisplayName: Sand Tortoise Banner
+		Tooltip: "{$CommonItemTooltip.BannerBonus}Sand Tortoise"
+	}
+	SeaUrchinBanner:
+	{
+		DisplayName: Sea Urchin Banner
+		Tooltip: "{$CommonItemTooltip.BannerBonus}Sea Urchin"
+	}
+	SideMolluskBanner:
+	{
+		DisplayName: Side Mollusk Banner
+		Tooltip: "{$CommonItemTooltip.BannerBonus}Side Mollusk"
+	}
+	SunBatBanner:
+	{
+		DisplayName: Sun Bat Banner
+		Tooltip: "{$CommonItemTooltip.BannerBonus}Sun Bat"
+	}
+	WulfrumMineBanner:
+	{
+		DisplayName: Wulfrum Mine Banner
+		Tooltip: "{$CommonItemTooltip.BannerBonus}Wulfrum Mine"
+	}
+	WulfrumPylonBanner:
+	{
+		DisplayName: Wulfrum Pylon Banner
+		Tooltip: "{$CommonItemTooltip.BannerBonus}Wulfrum Pylon"
+	}
+	WulfrumSlimeBanner:
+	{
+		DisplayName: Wulfrum Slime Banner
+		Tooltip: "{$CommonItemTooltip.BannerBonus}Wulfrum Slime"
+	}
+}

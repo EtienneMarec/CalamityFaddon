@@ -23,6 +23,7 @@ namespace CalamityFandom.Content.Legacy.NPCs.NormalNPCs
     {
         public override void SetDefaults()
         {
+            global::CalamityFandom.Content.Items.WikiBannerItem.Apply(this, "Sea Urchin");
             NPC.aiStyle = -1;
             AIType = -1;
             NPC.damage = 20;

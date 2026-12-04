@@ -4904,6 +4904,22 @@ Pages Crabulon (Spawn, « In Delicious Meat Ending route », Notes, Quotes) et D
 - **[choix]** Répliques dans le chat en bleu. Les deux modes : arrivée (1 % de chances le 1er avril : la publicité), 75 %,
   défaite ; Full Fandom : attaqué (fin de la phase passive), laissé tranquille (départ), seconde phase (enfouissement).
 
+### Bannières des ennemis du mod (04/12, `Content/Items/WikiBanners.cs`, `tools/gen_banners.py`)
+
+- Page Banners : infobox commune (rare 1, 2 pièces d'argent, use 14, 1 × 3, « Nearby players get a bonus against: »),
+  une bannière par ennemi ; la liste de la page sert de référence. Mêmes règles dans les deux modes.
+- [choix] Faites seulement pour les ennemis du mod qui ont un sprite de bannière sur le wiki (17) ; les ennemis de Calamity
+  ont déjà la leur. Pas faites faute de sprite : Aether Valkyrie et les autres ennemis du mod (la Trivia de la page dit que
+  presque tous en ont une : à faire si on dessine les sprites).
+- [choix] 50 victimes par bannière (valeur de Terraria, la page n'en donne pas) ; Armored Digger : la tête et les segments
+  partagent la bannière.
+- [choix] Image posée de Chasm Beast, Ogsculian Burrower, Side Mollusk et Wulfrum Mine (absente du wiki) : l'icône agrandie
+  au plus proche voisin à 16 px de large.
+- [technique] Une seule tuile (ModBannerTile, copie des bannières de Terraria), un style par bannière dans l'ordre de la liste ;
+  l'ennemi la reçoit dans son SetDefaults (`WikiBannerItem.Apply`, par son nom du wiki, donc aussi les ennemis générés de
+  WikiData/enemies.json).
+- Débloque la recette du wiki de l'Ogscule (Solidifier).
+
 ### Garon (04/12, `Content/NPCs/Garon/`)
 
 - Page Garon (infobox, Spawn, Behavior, Expert, Revengeance, Death) : boss du Baron Strait pêché avec un Delicious Worm ;

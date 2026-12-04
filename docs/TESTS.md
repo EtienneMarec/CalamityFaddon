@@ -1866,6 +1866,21 @@ Lot du 04/12 (90) : Martian Distress Beacon (après avoir vaincu The Starborn Mo
       Omega Healing Potion, Garon Trophy 10 %...) ; Dragon Acid : perte de vie et -15 % de vitesse
 - [ ] Taming (proposition) : lui jeter 10 Delicious Meat qu'il mange, sans le frapper
 
+## 137. Lot du 04/12 (107) : bannières des ennemis du mod
+
+`/wikigive Ogsculian Burrower Banner, Armored Digger Banner, Sun Bat Banner, Wulfrum Slime Banner, Angry Dog Banner`
+
+`/wikigive Ogscule`
+
+- [ ] 17 bannières (Angry Dog, Aquatic Parasite, Aquatic Seeker, Armored Digger, Blighted Eye, Chasm Beast, Cosmic Elemental,
+      Ogsculian Burrower, Parasea, Phantom Debris, Sand Tortoise, Sea Urchin, Side Mollusk, Sun Bat, Wulfrum Mine, Wulfrum
+      Pylon, Wulfrum Slime) : infobulle « Nearby players get a bonus against: X », se posent sous un bloc ou une plateforme
+      (1 × 3, se balancent au vent), image posée correcte (Chasm Beast, Ogsculian Burrower, Side Mollusk et Wulfrum Mine :
+      icône agrandie, pas d'image posée sur le wiki) ; cassées, redonnent la même bannière
+- [ ] Posée : le buff Banner apparaît et liste l'ennemi ; plus de dégâts contre lui et moins de dégâts reçus de lui
+- [ ] Tuer 50 fois un de ces ennemis lâche sa bannière (l'Armored Digger : n'importe quel segment compte, une fois par ver)
+- [ ] Ogscule : se fabrique au Solidifier avec une Ogsculian Burrower Banner (recette du wiki, jusqu'ici introuvable)
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (03/12) **Town Slimes** : la page dit « three / {{fantag}} six » sans dire lesquels sont d'un addon. Les six sont

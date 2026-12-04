@@ -1356,6 +1356,17 @@ namespace CalamityFandom.Common.Debug
             int deliciousWorm = ModContent.ItemType<Content.NPCs.Garon.DeliciousWorm>();
             Expect(FullFandomHiding.HiddenItems.Contains(deliciousWorm) == FandomMode.IsFull
                 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == deliciousWorm) == !FandomMode.IsFull, "Delicious Worm : Calamity++ seulement, recette du Cooking Pot");
+            // Bannières des ennemis du mod (04/12) : chaque ennemi lâche la sienne, posée elle redonne le même objet (style)
+            int bannerTile = ModContent.TileType<Content.Tiles.WikiBannerTile>();
+            foreach (string enemy in Content.Items.WikiBannerItem.Enemies)
+            {
+                int bannerItem = WikiRecipes.ResolveItem(enemy + " Banner");
+                var bannerNpcs = WikiNames.FindNPCs(enemy);
+                Expect(bannerItem > 0 && bannerNpcs.Count > 0 && bannerNpcs.Any(n => Item.BannerToItem(Item.NPCtoBanner(ContentSamples.NpcsByNetId[n].BannerID())) == bannerItem)
+                    && TileLoader.GetItemDropFromTypeAndStyle(bannerTile, ContentSamples.ItemsByType[bannerItem].placeStyle) == bannerItem, $"{enemy} Banner : lâchée par {enemy}, posée");
+            }
+            Expect(Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == WikiRecipes.ResolveItem("Ogscule")
+                && r.requiredItem.Any(i => i.type == WikiRecipes.ResolveItem("Ogsculian Burrower Banner"))), "Ogscule : recette du wiki avec l'Ogsculian Burrower Banner");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");

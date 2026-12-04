@@ -28,6 +28,7 @@ namespace CalamityFandom.Content.Legacy.NPCs.NormalNPCs
 
         public override void SetDefaults()
         {
+            global::CalamityFandom.Content.Items.WikiBannerItem.Apply(this, "Cosmic Elemental");
             NPC.npcSlots = 0.5f;
             // IA propre (retours du 30/11 : avec l'IA vanilla du Granite Elemental, il restait coincé dans les murs, même
             // avec noTileCollide) : voir AI()
