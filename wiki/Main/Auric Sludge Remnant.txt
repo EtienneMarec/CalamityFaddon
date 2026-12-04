@@ -1,1 +1,16 @@
-meow
+{{item infobox
+| type = Crafting material
+| stack = 9999
+| rare = 15
+| research = 25
+| sell = {{value|0|0|50|0}}
+}}
+'''Auric Sludge Remnant''' is a [[crafting material]] dropped by [[Goozma]]: 24-32 per kill ({{expert|30-40}} in [[Expert Mode]]), in both of its versions ([[Pre-Hardmode]] and [[Godseeker Mode]]). An Unfulfilled Goozma drops nothing.
+
+It is used to craft [[Shadowspec Bar]]s and the [[Writings of the Creator]], and turns into [[Quark-Gluon Sludge]] through [[Shimmer]].
+
+== Crafting ==
+=== Used in ===
+{{recipes|ingredient={{PAGENAME}}}}
+
+{{Master Template Crafting Materials}}

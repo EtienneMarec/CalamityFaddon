@@ -132,7 +132,7 @@ namespace CalamityFandom.Content.NPCs.Ogswarm
                 if (Main.netMode != NetmodeID.MultiplayerClient)
                 {
                     float away = p.Center.X > NPC.Center.X ? -1f : 1f;
-                    Projectile.NewProjectile(NPC.GetSource_FromAI(), NPC.Top + new Vector2(0f, 12f), Vector2.Zero, ModContent.ProjectileType<OgsculianRay>(),
+                    Projectile.NewProjectile(NPC.GetSource_FromAI(), NPC.Top + new Vector2(0f, 12f), Vector2.Zero, ModContent.ProjectileType<OgsculianBurrowerRay>(),
                         Dv.ProjDamage(25, 50, 50, 50), 0f, Main.myPlayer, NPC.whoAmI, away, -MathHelper.PiOver2);
                 }
             }
@@ -156,7 +156,7 @@ namespace CalamityFandom.Content.NPCs.Ogswarm
     }
 
     /// <summary>Rayon de l'Ogsculian Burrower : part vers le haut et tourne à l'opposé du joueur (ai0 : PNJ, ai1 : sens, ai2 : angle).</summary>
-    public class OgsculianRay : ModProjectile
+    public class OgsculianBurrowerRay : ModProjectile
     {
         public const float Length = 75 * 16f, Width = 12f;
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";

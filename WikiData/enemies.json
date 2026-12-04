@@ -1234,28 +1234,6 @@
    "night": true
   },
   {
-   "name": "MushroomElemental",
-   "displayName": "Mushroom Elemental",
-   "page": "Mushroom Elemental.txt",
-   "width": 104,
-   "height": 76,
-   "frames": 1,
-   "ai": "flier",
-   "life": 25,
-   "damage": 20,
-   "defense": 10,
-   "knockBackResist": 0.5,
-   "money": 300,
-   "debuff": "Confused",
-   "debuffSeconds": 3,
-   "zones": [
-    "cavern"
-   ],
-   "hardmode": false,
-   "postml": false,
-   "night": false
-  },
-  {
    "name": "MysteriousManager",
    "displayName": "Mysterious Manager",
    "page": "Mysterious Manager.txt",

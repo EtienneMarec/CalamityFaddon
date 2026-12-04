@@ -372,7 +372,7 @@ namespace CalamityFandom.Common.Debug
                 && Common.Taming.TamingSystem.Get("Crabulon").Calm == (plus ? 3600 : 0) && Common.Taming.TamingSystem.TaxGap == (plus ? 60 : 0)
                 && Common.Taming.TamingBees.Goal == (plus ? 40 : 100) && Common.Taming.TamingBees.HiveOnly == plus,
                 "Taming : difficulté de Calamity++ (Destroyer 8, Skeletron 3 mini-jeux, calme de Crabulon, taxes espacées)");
-            Expect(tames.Count == 65 && tames.All(t => t.Types.All(type => type > 0)), $"Taming : {tames.Count} boss apprivoisables");
+            Expect(tames.Count == 71 && tames.All(t => t.Types.All(type => type > 0)), $"Taming : {tames.Count} boss apprivoisables");
             Expect(new[] { ItemID.SlimeGun, ItemID.GelBalloon, ItemID.GreenSolution }.All(i => Common.Taming.TamingMethods.Shoot(i) > 0),
                 "Taming : projectiles du Slime Gun, du Sparkle Slime Balloon et de la Green Solution : "
                 + string.Join(", ", new[] { ItemID.SlimeGun, ItemID.GelBalloon, ItemID.GreenSolution }.Select(i => Common.Taming.TamingMethods.Shoot(i))));
@@ -489,7 +489,7 @@ namespace CalamityFandom.Common.Debug
                 ModContent.ItemType<Content.Items.Materials.SoulContainer>() ,
                 ModContent.ItemType<Content.Items.Pets.BatflyBait>(), ModContent.ItemType<Content.Items.Pets.CoolItem>(), ModContent.ItemType<Content.Items.Pets.ElementalDelight>(),
                 ModContent.ItemType<Content.Items.SummonItems.Astralination>() ,
-                ModContent.ItemType<Content.Items.Weapons.Melee.HSTrident>(), ModContent.ItemType<Content.Items.Weapons.Melee.XBHekate>(), ModContent.ItemType<Content.Items.Weapons.Melee.GloomyTrident>(),
+                ModContent.ItemType<Content.Items.Weapons.Melee.HSTrident>(), ModContent.ItemType<Content.Items.Weapons.Lot1203.XBHekate>(), ModContent.ItemType<Content.Items.Weapons.Melee.GloomyTrident>(),
                 ModContent.ItemType<Content.Items.Weapons.Ranged.Stringstreaker>(), ModContent.ItemType<Content.Items.Weapons.Magic.WrathoftheGods>(), ModContent.ItemType<Content.Items.Weapons.Magic.GrandPurification>(),
                 ModContent.ItemType<Content.Items.Weapons.Summon.ConsequencesofPower>() ,
                 ModContent.ItemType<Content.Legacy.Items.Armor.Wulfrum.WulfrumHeadMelee>(), ModContent.ItemType<Content.Legacy.Items.Armor.Wulfrum.WulfrumHeadRanged>(), ModContent.ItemType<Content.Legacy.Items.Armor.Wulfrum.WulfrumHeadMagic>(),
@@ -1138,6 +1138,13 @@ namespace CalamityFandom.Common.Debug
             Expect(ModContent.TryFind<ModProjectile>("CalamityFandom", "SansBox", out _) && ModContent.TryFind<ModProjectile>("CalamityFandom", "SansPlatform", out _), "Boîte et plateforme de Sans chargées");
             // Meatmetal Sans, modes (04/12, Full Fandom) : Handheld Tank et missile chargés
             Expect(ModContent.TryFind<ModProjectile>("CalamityFandom", "SansTankShell", out _) && ModContent.TryFind<ModProjectile>("CalamityFandom", "SansMinuteman", out _), "Obus du Handheld Tank et Minuteman chargés");
+            // Goozma (04/12) : trouvé par sa page avec son butin du wiki (Auric Sludge Remnant) ; Taming par la Gel
+            Expect(WikiNames.FindNPCs("Goozma").Contains(ModContent.NPCType<Content.NPCs.Goozma.GoozmaBoss>()), "Goozma trouvé par sa page");
+            Expect(WikiRecipes.ResolveItem("Auric Sludge Remnant") == ModContent.ItemType<Content.Items.Materials.AuricSludgeRemnant>(), "Auric Sludge Remnant trouvé par son nom");
+            Expect(Main.ItemDropsDB.GetRulesForNPCID(ModContent.NPCType<Content.NPCs.Goozma.GoozmaBoss>(), false)
+                .Any(r => { var l = new List<DropRateInfo>(); r.ReportDroprates(l, new DropRateInfoChainFeed(1f)); return l.Any(d => d.itemId == ModContent.ItemType<Content.Items.Materials.AuricSludgeRemnant>()); }), "Auric Sludge Remnant dans le butin de Goozma");
+            Expect(Content.NPCs.Goozma.GoozmaBoss.VassalTypes.All(t => t > 0), "Goozma : quatre vassaux chargés");
+            Expect(Common.Taming.TamingSystem.Entries.Any(e => e.Key == Content.NPCs.Goozma.GoozmaBoss.TamingKey), "Goozma : méthode de Taming");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");

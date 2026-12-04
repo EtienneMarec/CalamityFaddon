@@ -111,6 +111,11 @@ de la Galileo Gladius (`CrescentMoonProj`), lames de Cosmic Shiv, Galileo Gladiu
       pas d'animation. Binding Wisp, Shadowspec Bolt/Meteor/Slash, éclairs, rayons statiques, trou noir : dessinés à la
       lueur (pas de sprite sur le wiki). Angry Spirit : Dungeon Spirit teinté.
 - [ ] **Infinity Orb** (03/12) — provisoire : l'œil de Xeroc réduit (pas d'image sur sa page).
+- [ ] **Goozma** (04/12) — images fixes du wiki (Pre-Hardmode, Godseeker, Unfulfilled ; vassaux et leurs versions
+      Unfulfilled) : pas d'animation. Mines, blobs, boules de lumière, trou noir : cercles teintés ; éclairs et lignes
+      d'avertissement dessinés ; étoiles et météores du jeu.
+- [ ] **Auric Sludge Remnant** (04/12) — provisoire : la Quark-Gluon Sludge recolorée en or (pas d'image sur la page).
+      Remplacer `Content/Items/Materials/AuricSludgeRemnant.png` (20×30 environ).
 - [ ] **Goozmarie** (03/12) — image fixe du wiki (66×97) : pas d'animation de marche ni d'assise. Attendu : planche de PNJ de ville (marche, assise).
 - [ ] **Blocs posés sans bords** (49 matériaux du wiki qui se posent, plus 24 blocs fabriqués du 20/11 : briques, Flah Bricks,
       Compressed Stone Blocks : 44 blocs, 3 barres, minerais...,

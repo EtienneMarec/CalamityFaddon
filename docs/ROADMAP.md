@@ -61,6 +61,10 @@ Chiffres : `reports/README.md`, `reports/recipes.md`, `reports/loot_applied.md` 
       fois, sans victoire). À ce moment, revoir le Taming (« passive right after spawning » = cette phase, au lieu des 5 s)
       **Fait le 04/12** : apparition par le Mushroom Elemental, phase passive (Full Fandom), Taming. Seconde phase et départ à
       1 % le même jour (Full Fandom). **Reste** : apparition à la Delicious Meat et Crabulon intoxiqué.
+- [ ] **Goozma** (page Goozma ; boss en trois versions, addon Calamity Hunt d'après le Fandom) : **04/12** apparition
+      (Overloaded Sludge sur King Slime pendant une pluie du Tar Gar), versions, quatre vassaux et phase 1, Taming.
+      **Reste** : phases 2 et 3 (lasers, Homing Blobs, Servants, ruée, Neurons, rayon de la mort), « Aftermath » (plus de
+      Gel dans les recettes), résistance aux armes en Flahium Bar, note sur les boss vaincus
 - [x] **Slime Puppet Staff** (31/10, Full Fandom) : boules de slime qui servent de barrières reliées entre elles (0 dégât, 10 max)
 
 ## Portage du contenu retiré de Calamity (en cours)

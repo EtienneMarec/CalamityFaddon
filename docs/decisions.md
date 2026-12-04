@@ -2363,7 +2363,8 @@ Familiers et un objet d'invocation fabricables (recettes du wiki).
 Armes fabricables (recettes du wiki). Rareté « C3 » → 0.
 
 - **[choix]** H.S Trident : un rayon de lumière (100 %, perce tout, 1 s) part derrière le joueur à chaque coup.
-- **[choix]** XB-∞ Hekate : épée agrandie x1,3 ; geyser exo (50 %, colonne de 160 px, 1 s) sur chaque ennemi touché.
+- ~~XB-∞ Hekate~~ : **remplacée le 04/12** par la version du 03/12 (section « XB-∞ Hekate et P.G.D.R. ») : les deux
+  classes portaient le même nom et empêchaient le mod de se charger.
 - **[choix]** Gloomy Trident : combo coup / coup inversé / estoc ; 5 perles noires à 50 % par coup ; estoc : maelström de 2 s
   qui avance et fait tomber un éclair (50 %, Electrified 2 s) toutes les 15 images. Revengeance : +1 % de Rage par seconde
   en la tenant ; quand la Rage s'active (recharge 60 s), elle est annulée (Rage à 0) et remplacée par le maelström du
@@ -4564,6 +4565,67 @@ Page Crabulon, Attacks. Full Fandom seulement (décision en attente pour Calamit
   cases de large. Dégâts : ceux des champignons dans l'infobox. Il ressort sur le sol, à 15 cases du joueur.
 - **[choix]** « much more aggressive » ensuite : pas fait à part (Calamity accélère déjà Crabulon quand sa vie baisse).
 - **[choix]** 1 % : il meurt sur place après une gerbe de terre (butin, Lore, victoire), au lieu d'une animation de départ.
+
+### Goozma : apparition, versions, vassaux, phase 1 (04/12, `Content/NPCs/Goozma/Goozma.cs`)
+
+Page Goozma (Spawn, The Slime Vassals, Phase 1, Expert/Revengeance/Death, Summons) ; page Tar Gar. Le Fandom l'attribue
+à Calamity Hunt (addon qui n'en fait qu'une version) : écrit depuis la page seule, sans le code de Calamity Hunt. Les
+phases 2 et 3, l'« Aftermath » (Gel), la résistance aux armes en Flahium Bar et la note sur les boss vaincus viendront
+dans les lots suivants.
+- **[choix]** Apparition : pendant une Slime Rain, King Slime absorbe les Overloaded Sludge jetées sur lui (compteur
+  « n/10 » au-dessus de lui) ; 3 s après la dernière, il devient Goozma. Complet si au moins 10 sludges **et** une pluie
+  lancée par un Tar Gar (retenue par le monde jusqu'à la fin de la pluie) ; sinon version Unfulfilled. Sans Slime Rain,
+  rien ne se passe. Un seul Goozma à la fois.
+- **[choix]** Versions : Pre-Hardmode tant que la Moon Lord n'est pas vaincue, Godseeker Mode après (glossaire :
+  Godseeker = après la Moon Lord). Unfulfilled : mêmes stats que la version du moment, images « Unfulfilled » de la page,
+  aucun butin (ni Goozma ni vassaux) et Goozma n'est pas compté comme vaincu.
+- **[choix]** Taille : « about half the size of King Slime » → Goozma dessiné à 0,5 (hitbox 80×120), vassaux à 0,45 ;
+  « over twice the size of the King » → 1,3 (hitbox 210×210) et 1,6.
+- Vie et défense de la page : 4 000 / 6 000 / 8 000 (Death = Revengeance) ou 5 / 7,5 / 10 millions, défense 100 ; vassaux :
+  même vie, défense 100, DR 50 %. Goozma : immunisé à tous les debuffs ; vassaux : immunités de leurs infobox (On Fire!,
+  Ichor, Cursed Inferno, Poisoned, Confused, Pearl Aura, Flahmes). Affinités : `elements.json` (page).
+- **[choix, à valider]** Calamity++, version Pre-Hardmode seulement : défense 10 (Goozma et vassaux), DR 10 % : avec 100 de
+  défense et 50 % de DR, rien de Pre-Hardmode ne les blesse. Full Fandom : valeurs de la page.
+- **[choix]** Dégâts : Goozma {{dv|10|20}} / {{dv|300|600}} (page, mines et blobs ; 0 au contact). Les vassaux n'ont qu'une
+  valeur sur la page : prise pour Godseeker Mode, au dixième en Pre-Hardmode (Ebonmuck 5/10 contact et 10/20 boulettes,
+  Asgeliath 6/12, étoiles 2/4, trou noir 35/70, Crimglop 20/40, éclairs du Divingoop 11/22).
+- **[choix]** Tours : 50 ticks après la fin d'une attaque, Goozma tire un vassal vivant au hasard (jamais le même deux fois
+  de suite s'il en reste plusieurs) ; les autres attendent autour de lui.
+- **[choix]** Goozma : plane 300 px (420 en Godseeker) au-dessus du joueur ; une mine toutes les 4 s (3 s une fois les
+  vassaux morts), qui ralentit puis explose au bout de 3 s sur 20 cases (cercle d'avertissement). Blobs lancés en cloche à
+  180-380 px à gauche puis à droite du joueur : un toutes les 50 / 36 / 24 / 14 ticks selon le nombre de vassaux morts
+  (Expert +1, Revengeance +2, Death +3, plafonné à 3) ; un tous les 5 ticks quand les quatre sont morts (page).
+- **[choix]** Ebonmuck : 5,5 s ; se tient à 600 px (Expert 520, Revengeance 450, Death 900 : « greatly increased ») du
+  joueur, du côté où il est ; boulette à 12 de vitesse toutes les 24 ticks (20 en Expert). Renvoi : un coup d'arme de
+  mêlée en cours qui couvre la boulette (zone devant le joueur, portée de l'arme) ou un projectile du joueur la retourne
+  vers l'Ebonmuck, 4× ses dégâts, ne blesse que lui.
+- **[choix]** Divingoop : 7 s ; tourne à 380 px (520 en Godseeker) à 0,03 rad/tick (Expert 0,04, Revengeance 0,05) ; une
+  boule de lumière toutes les 20 ticks (5 s de vie), reliée à la précédente par un éclair qui blesse (la boule non).
+  Death : 40 ticks après son apparition, il éclate en 16 éclairs et meurt (compte comme vassal tué).
+- **[choix]** Crimglop : monte à 500 px au-dessus du joueur (0,75 s) puis tombe à 14 (Expert 15,5, Revengeance 17 : « slightly /
+  somewhat faster ») ; le joueur touché pendant la chute est tenu dedans jusqu'au sol. Puis trois coups au sol (petits
+  sauts) : chacun signale 3 lignes rouges dans le ciel (1 s), d'où tombent des Crimulan Blight Slimes (Crimson Slime
+  Spawn de Calamity ; 12 au plus). Death : il se téléporte au sol sous le joueur au lieu de tomber.
+- **[choix]** Asgeliath : se place à 320 px de côté et 260 px au-dessus, puis 5 s de salves toutes les 18 ticks : 3 étoiles
+  (Expert 4, Revengeance 6) dans des directions au hasard, un météore toutes les 50 ticks. Puis, sous 75 % de vie, un trou
+  noir (70 px, 150 en Godseeker) qui suit mollement le joueur 5 s avant de dériver et disparaître ; Death : un second
+  vers l'arrière.
+- **[choix, à valider]** Taming (absent de la page) : lui faire absorber 100 Gel jetées sur lui pendant le combat (le dieu
+  des slimes ; après lui les recettes n'ont plus besoin de Gel). Les deux modes.
+- **[choix]** Death : « Goozma can randomly delete System32 » n'est pas reproduit (s'en prendrait à l'ordinateur du
+  joueur). « During the Boss Rush » : Goozma n'est pas dans la Boss Rush, pas fait.
+- **[choix]** Butin : celui de l'infobox, par WikiLoot (Auric Sludge Remnant, Omega Healing Potion, Red Umbrella). Les
+  autres objets n'ont pas de page (`docs/OBJETS_CITES.md`, section 10). « depending on which slime vassal was killed
+  last » : la page ne dit pas quel vassal donne quoi, pas fait.
+- **[choix]** Auric Sludge Remnant : la page ne contenait que « meow » ; infobox réécrite dans notre wiki (matériau, rareté
+  15 comme l'Auric Bar, vente 50 argent, recherche 25) à partir de ce que disent les autres pages (butin de Goozma,
+  recettes de la Shadowspec Bar et des Writings of the Creator, Shimmer). Sprite provisoire (`docs/SPRITES.md`).
+- **[technique]** Sons de la page repris du jeu quand ils existent (Item 155 mines, Item 20 blobs, Item 33 boulettes,
+  Item 60 boules de lumière, Item 62 coups au sol, Item 9/28/15 étoiles, météores, trou noir). Musique : Boss 1 du jeu
+  (Boss 3 en Godseeker) ; Mucilaginous Monstrosity n'est pas reprise.
+- **[technique]** Corrigé en passant (le mod ne se chargeait plus) : deux classes `XBHekate` (19/11 et 03/12, même page :
+  celle du 19/11 est retirée) ; deux `OgsculianRay` (celui de l'Ogsculian Burrower devient `OgsculianBurrowerRay`) ; le
+  Mushroom Elemental était aussi dans `enemies.json` (régénéré).
 
 ### Crabulon : apparition et phase passive (04/12, `Content/NPCs/MushroomElemental/`, `Common/NPCs/CrabulonPassive.cs`)
 

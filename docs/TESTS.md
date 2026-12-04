@@ -18,6 +18,8 @@ gauche : l'appliquer à soi et à l'ennemi le plus proche).
 
 ## 1. Corrections à revérifier
 
+- [ ] (04/12) **Le mod se charge à nouveau** : deux classes en double l'en empêchaient (XB-∞ Hekate codée deux fois ;
+      rayon de l'Ogsculian Burrower) ; Mirage Mallah : les Medjed ont leur image (elle était introuvable)
 - [ ] (03/12) **Sprites du wiki** (tous les modes), lot : `/wikigive Purified Jam, Calamitas' Brew, Astral Blade, Shadowdrop Staff`
       puis `/wikigive Corrupted Crusher Blade, Crimson Crusher Blade, Star Cannon EX` : icônes identiques à celles du wiki
 - [ ] (03/12) **Jauge de Shortstrike** : par défaut à la hauteur de la rage (Stamina Meter juste en dessous) ; une position
@@ -1529,6 +1531,25 @@ Lot du 04/12 (81) : Full Fandom, `/wikispawn Meatmetal Sans` ; les 7 attaques sp
       et 10 Gaster Blasters horizontaux entre les rangées. On tient debout sur les plateformes vertes et on suit leur
       mouvement ; bas pour les traverser
 
+## 112. Lot du 04/12 (82) : Goozma (apparition, vassaux, phase 1)
+
+Lot du 04/12 (82) : Tar Gar, Overloaded Sludge (×10, une par une), Slime Crown, Gel
+
+- [ ] Tar Gar (clic droit) → Slime Rain ; Slime Crown → King Slime ; jeter 10 Overloaded Sludge sur lui : compteur
+      « n/10 », 3 s après la dernière il devient Goozma (« has awoken »), petit (moitié de King Slime), avec 4 vassaux
+- [ ] Moins de 10 sludges, ou Slime Rain naturelle / lancée autrement : message « unfulfilled », images grises, aucun
+      butin à la fin ; sans Slime Rain les sludges ne sont pas absorbées
+- [ ] Goozma invulnérable tant qu'un vassal vit ; il reste au-dessus, lâche des mines (cercle, explosion au bout de 3 s)
+      et lance des blobs des deux côtés, de plus en plus vite à chaque vassal tué, puis en rafale
+- [ ] Vassaux chacun leur tour : Ebonmuck (loin à l'horizontale, boulettes qu'un coup d'épée renvoie sur lui) ; Divingoop
+      (tourne autour, boules reliées par des éclairs) ; Crimglop (tombe sur le joueur et l'enferme, 3 coups au sol, slimes
+      qui tombent des lignes rouges) ; Asgeliath (étoiles et météores, puis trou noir qui suit sous 75 % de vie)
+- [ ] Expert / Revengeance / Death : blobs plus rapides dès le début ; Death : le Divingoop éclate en éclairs et meurt,
+      le Crimglop se téléporte au sol, l'Asgeliath lance un second trou noir vers l'arrière
+- [ ] Butin complet : Auric Sludge Remnant (sprite doré provisoire), Omega Healing Potion ; après la Moon Lord : version
+      Godseeker (grande, arc-en-ciel)
+- [ ] Taming : jeter 100 Gel sur Goozma pendant le combat (progression affichée), il repart apprivoisé
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (03/12) **Town Slimes** : la page dit « three / {{fantag}} six » sans dire lesquels sont d'un addon. Les six sont
@@ -1592,6 +1613,11 @@ Lot du 04/12 (81) : Full Fandom, `/wikispawn Meatmetal Sans` ; les 7 attaques sp
 - [ ] (04/12) **Meatmetal Sans, missile (Death)** : à 0,01 % par image (page), il tombe en moyenne au bout de 2 min 47 :
       la plupart des combats en Death finissent ainsi, sans victoire. Garder la valeur de la page ? Il retire aussi tous
       les ennemis du monde (pas les PNJ de ville ni les créatures) : « every other entity » voudrait dire les PNJ aussi.
+
+- [ ] (04/12) **Goozma** : (1) Calamity++, version Pre-Hardmode : défense 10 et DR 10 % (au lieu de 100 et 50 %, impossibles
+      à blesser avant le Hardmode) ? (2) Taming proposé : lui faire absorber 100 Gel. (3) Dégâts des vassaux au dixième
+      en Pre-Hardmode (la page n'a qu'une valeur). (4) Apparition : sludges absorbées par King Slime pendant la pluie,
+      transformation 3 s après la dernière.
 
 - [ ] (04/12) **Crabulon** : (1) phase passive (Mushy, départ avec la Delicious Meat) faite en Full Fandom seulement ;
       aussi en Calamity++ ? (2) Seconde phase et départ à 1 % (lot 76) : Full Fandom seulement aussi ? Pas encore faits : l'apparition avec 2 147 483 647 Delicious Meat et le

@@ -60,38 +60,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
         }
     }
 
-    /// <summary>
-    /// Wiki : XB-∞ Hekate (weapon).txt — épée plus grande que les autres de son niveau ; à chaque coup, Exo Freeze et un
-    /// geyser de flammes exo au-dessus de l'ennemi. [choix] Geyser à 50 %, 1 s ; Exo Freeze 0,5 s.
-    /// </summary>
-    public class XBHekate : ModItem
-    {
-        public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;
-
-        public override void SetDefaults()
-        {
-            Item.damage = 1060;
-            Item.DamageType = DamageClass.Melee;
-            Item.useTime = Item.useAnimation = 16;
-            Item.useStyle = ItemUseStyleID.Swing;
-            Item.knockBack = 6f;
-            Item.autoReuse = true;
-            Item.UseSound = SoundID.Item1;
-            Item.width = 84;
-            Item.height = 90;
-            Item.scale = 1.3f;
-            Item.rare = ModContent.RarityType<BurnishedAuric>();
-            Item.value = Item.sellPrice(gold: 50);
-        }
-
-        public override void OnHitNPC(Player player, NPC target, NPC.HitInfo hit, int damageDone)
-        {
-            target.AddBuff(ModContent.BuffType<ExoFreeze>(), 30);
-            if (player.whoAmI == Main.myPlayer)
-                Projectile.NewProjectile(player.GetSource_ItemUse(Item), target.Bottom, Vector2.Zero, ModContent.ProjectileType<ExoGeyser>(),
-                    player.GetWeaponDamage(Item) / 2, 0f, player.whoAmI);
-        }
-    }
+    // XB-∞ Hekate : la classe du 03/12 (Lot1203/ExoWeapons1203.cs) la remplace (même page, deux classes du même nom)
 
     /// <summary>
     /// Wiki : Gloomy Trident.txt — combo de 3 : deux coups (vers le haut puis vers le bas) qui lancent des perles noires
@@ -462,38 +431,6 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119ac
         public override Color? GetAlpha(Color lightColor) => new Color(200, 240, 255, 100);
 
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(ModContent.BuffType<CrushDepth>(), 120);
-    }
-
-    /// <summary>Geyser de flammes exo (XB-∞ Hekate) : colonne de 160 px au-dessus de l'ennemi, 1 s.</summary>
-    public class ExoGeyser : ModProjectile
-    {
-        public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
-
-        public override void SetDefaults()
-        {
-            Projectile.width = 40;
-            Projectile.height = 160;
-            Projectile.friendly = true;
-            Projectile.DamageType = DamageClass.Melee;
-            Projectile.penetrate = -1;
-            Projectile.timeLeft = 60;
-            Projectile.tileCollide = false;
-            Projectile.usesLocalNPCImmunity = true;
-            Projectile.localNPCHitCooldown = 20;
-        }
-
-        public override void OnSpawn(IEntitySource source) => Projectile.position -= new Vector2(0f, Projectile.height / 2f);
-
-        public override void AI()
-        {
-            if (Main.dedServ)
-                return;
-            for (int i = 0; i < 3; i++)
-                Dust.NewDustPerfect(Projectile.Bottom + new Vector2(Main.rand.NextFloat(-15f, 15f), 0f), DustID.RainbowMk2, new Vector2(0f, -Main.rand.NextFloat(6f, 10f)), 0,
-                    Main.hslToRgb(Main.rand.NextFloat(), 1f, 0.6f), 1.3f).noGravity = true;
-        }
-
-        public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(ModContent.BuffType<ExoFreeze>(), 30);
     }
 
     /// <summary>Perle noire du Gloomy Trident (50 %) : ralentit, Crush Depth 3 s.</summary>

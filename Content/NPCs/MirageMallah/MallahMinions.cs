@@ -21,6 +21,8 @@ namespace CalamityFandom.Content.NPCs.MirageMallah
     /// </summary>
     public class MallahMedjed : ModNPC
     {
+        public override string Texture => "CalamityFandom/Content/NPCs/MirageMallah/MirageMallahMedjed";
+
         public override void SetStaticDefaults()
         {
             NPCID.Sets.NPCBestiaryDrawModifiers value = new() { Hide = true };

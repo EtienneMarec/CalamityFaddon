@@ -113,7 +113,8 @@ namespace CalamityFandom.Content.Items.Fishing
                 p.Send();
                 return;
             }
-            Main.StartSlimeRain(true);
+            // Pluie retenue pour Goozma (Content/NPCs/Goozma)
+            global::CalamityFandom.Content.NPCs.Goozma.GoozmaSystem.StartTarGarRain();
         }
     }
 

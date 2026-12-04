@@ -80,8 +80,8 @@ namespace CalamityFandom
                 // Tar Gar ouvert par un client
                 if (Terraria.Main.netMode == Terraria.ID.NetmodeID.Server && !Terraria.Main.slimeRain)
                 {
-                    Terraria.Main.StartSlimeRain(true);
-                    Terraria.NetMessage.SendData(Terraria.ID.MessageID.WorldData);
+                    // Retenue pour Goozma (pluie lancée par un Tar Gar)
+                    Content.NPCs.Goozma.GoozmaSystem.StartTarGarRain();
                 }
                 return;
             }

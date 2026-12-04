@@ -143,6 +143,11 @@ namespace CalamityFandom.Common.Taming
             Add(Content.NPCs.Polyphemalus.Polyphemalus.TamingKey, 70, 1, ModContent.NPCType<Content.NPCs.Polyphemalus.Polyphemalus>());
             // [choix] Grand Thunder Cnidrion (absent de la page Taming) : un Cnidrion craint l'eau ; le garder 15 s dans l'Océan
             Add(Content.NPCs.GrandThunderCnidrion.GrandThunderCnidrion.TamingKey, 15 * 60, 0, ModContent.NPCType<Content.NPCs.GrandThunderCnidrion.GrandThunderCnidrion>());
+            // [choix, à valider] Goozma (absent de la page Taming) : lui faire absorber 100 Gel jetées sur lui (dieu des slimes ;
+            // après lui, les recettes n'ont plus besoin de Gel). Content/NPCs/Goozma/Goozma.cs
+            Add(Content.NPCs.Goozma.GoozmaBoss.TamingKey, Content.NPCs.Goozma.GoozmaBoss.TamingGel, 0, ModContent.NPCType<Content.NPCs.Goozma.GoozmaBoss>(),
+                ModContent.NPCType<Content.NPCs.Goozma.EbonmuckVassal>(), ModContent.NPCType<Content.NPCs.Goozma.AsgeliathVassal>(),
+                ModContent.NPCType<Content.NPCs.Goozma.CrimglopVassal>(), ModContent.NPCType<Content.NPCs.Goozma.DivingoopVassal>());
             Add("Desert Scourge", 180, 0, ModContent.NPCType<DesertScourgeHead>(), ModContent.NPCType<DesertScourgeBody>(), ModContent.NPCType<DesertScourgeTail>());
             Add("Eye of Cthulhu", 30, 0, NPCID.EyeofCthulhu);
             Add("Crabulon", 1, 0, ModContent.NPCType<Crabulon>());

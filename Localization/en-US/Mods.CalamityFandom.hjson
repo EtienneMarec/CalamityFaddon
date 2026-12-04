@@ -6914,6 +6914,11 @@ Items: {
 			"The end, and nothing more..."
 			'''
 	}
+
+	AuricSludgeRemnant: {
+		DisplayName: Auric Sludge Remnant
+		Tooltip: ""
+	}
 }
 
 Projectiles: {
@@ -7497,7 +7502,6 @@ Projectiles: {
 	CynthianSerpent.DisplayName: Cynthian Serpent
 	HSTridentProj.DisplayName: H.S Trident
 	HSLightBeam.DisplayName: Light Beam
-	ExoGeyser.DisplayName: Exo Flame Geyser
 	BlackPearl.DisplayName: Black Pearl
 	GloomySpear.DisplayName: Gloomy Trident
 	GloomMaelstrom.DisplayName: Maelstrom
@@ -7915,7 +7919,7 @@ Projectiles: {
 		DisplayName: Calamity Laser
 	}
 
-	OgsculianRay: {
+	OgsculianBurrowerRay: {
 		DisplayName: Ogsculian Deathray
 	}
 	NightmareSpit: {
@@ -8199,6 +8203,42 @@ Projectiles: {
 
 	SansRowPlatform: {
 		DisplayName: Platform
+	}
+
+	GoozmaSlimeMine: {
+		DisplayName: Slime Mine
+	}
+
+	GoozmaBlob: {
+		DisplayName: Goozma Blob
+	}
+
+	EbonmuckSludge: {
+		DisplayName: Sludge Shot
+	}
+
+	DivingoopLightBall: {
+		DisplayName: Light Ball
+	}
+
+	DivingoopBolt: {
+		DisplayName: Lightning
+	}
+
+	CrimulanTelegraph: {
+		DisplayName: Crimulan Blight Slime
+	}
+
+	AsgeliathStar: {
+		DisplayName: Star
+	}
+
+	AsgeliathMeteor: {
+		DisplayName: Meteor
+	}
+
+	AsgeliathBlackHole: {
+		DisplayName: Black Hole
 	}
 }
 
@@ -10111,6 +10151,31 @@ NPCs: {
 	MushroomElemental: {
 		DisplayName: Mushroom Elemental
 		Bestiary: A living cluster of glowing fungus that hovers over intruders and sheds drifting spores. Near a Barocrab, it seeks a shell to call home.
+	}
+
+	GoozmaBoss: {
+		DisplayName: Goozma
+		Bestiary: The evolutionary god born from a singularity comprised of every Slime in the world of Calamity.
+		UnfulfilledAwoken:
+			'''
+			{0} has awoken, unfulfilled... (it will drop nothing)
+			'''
+	}
+
+	EbonmuckVassal: {
+		DisplayName: Ebonmuck Vassal
+	}
+
+	AsgeliathVassal: {
+		DisplayName: Asgeliath Vassal
+	}
+
+	CrimglopVassal: {
+		DisplayName: Crimglop Vassal
+	}
+
+	DivingoopVassal: {
+		DisplayName: Divingoop Vassal
 	}
 }
 

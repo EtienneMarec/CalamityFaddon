@@ -473,7 +473,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Yanmei's Knife
 - [x] Zweihandromeda
 
-## Crafting material (148)
+## Crafting material (149)
 
 - [x] Absolute Gel
 - [x] Absolute Spirit Essence
@@ -486,6 +486,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Ashen Key
 - [x] Astral Arcanoid Base — addon: Calamity: Tales of the Aquatic
 - [x] Astral Pearl — addon: Calamity: Community Remix
+- [x] Auric Sludge Remnant — pas de sprite
 - [x] Auric Soul
 - [x] Baronacre — addon: Deimos, the Starborn Princess, Deimos, the Starborn Princess
 - [x] Beetle Juice
@@ -956,7 +957,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [ ] Fatal Circuit — pas de sprite
 - [ ] Garon — addon: Calamity: Community Remix
 - [ ] Godseeker, Yharim — stub; addon: Calamity: Community Remix, Calamity: Community Remix
-- [ ] Goozma — addon: Fargo’s Souls DLC (Fargo Souls Mod x Calamity)
+- [x] Goozma — addon: Fargo’s Souls DLC (Fargo Souls Mod x Calamity)
 - [ ] Goozmageldon — pas de sprite
 - [x] Grand Thunder Cnidrion
 - [ ] Horseslimes of the Goopocalypse — pas de sprite; addon: Deimos, the Starborn Princess, Calamity Loot Swap
