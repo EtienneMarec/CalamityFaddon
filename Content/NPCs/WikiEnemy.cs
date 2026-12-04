@@ -103,6 +103,30 @@ namespace CalamityFandom.Content.NPCs
                     AIType = NPCID.DemonEye;
                     NPC.noGravity = true;
                     break;
+                // 04/12 : IA vanilla d'après le champ « ai » ou la description de la page (tools/gen_enemies.py)
+                case "unicorn":
+                    NPC.aiStyle = NPCAIStyleID.Unicorn;
+                    AIType = NPCID.Unicorn;
+                    break;
+                case "meteor":
+                    NPC.aiStyle = NPCAIStyleID.Flying;
+                    AIType = NPCID.MeteorHead;
+                    NPC.noGravity = true;
+                    NPC.noTileCollide = true;
+                    break;
+                case "harpy":
+                    NPC.aiStyle = NPCAIStyleID.Bat;
+                    AIType = NPCID.Harpy;
+                    NPC.noGravity = true;
+                    break;
+                case "caster":
+                    NPC.aiStyle = NPCAIStyleID.Caster;
+                    AIType = NPCID.DarkCaster;
+                    break;
+                case "tortoise":
+                    NPC.aiStyle = NPCAIStyleID.GiantTortoise;
+                    AIType = NPCID.GiantTortoise;
+                    break;
                 default:
                     NPC.aiStyle = NPCAIStyleID.Fighter;
                     AIType = NPCID.Zombie;

@@ -1973,6 +1973,14 @@ Lot du 04/12 (114) : Flame Cube, Exo Box, Plague Station
 - [ ] (lot 123) Crackling : invincibles tant que l'Ent vit, immobiles quand on les regarde, avancent quand on leur
       tourne le dos ; ils meurent une seconde après l'Ent ; plus de Crackling apparus seuls dans le Hallow
 
+## 149. Lot du 04/12 (124) : IA des ennemis génériques
+
+`/wikispawn Boar Cat` puis `Astral Head`, `Cuboid Curse`, `Diviner Valkyrie`, `Sand Tortoise`
+
+- [ ] Boar Cat (et Frost Hog, Angry Dog) chargent comme une licorne ; Astral Head vole à travers les blocs comme une
+      Meteor Head ; Cuboid Curse et Frost Imp se téléportent et lancent des sphères ; Diviner Valkyrie vole et tire des
+      plumes ; Sand Tortoise roule en carapace. Animation correcte (pas de sprite figé ni découpé de travers)
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (04/12) **Noms vandalisés des boss officiels** : les infobox de The Slime God nomment ses slimes « Red mothafucka »,

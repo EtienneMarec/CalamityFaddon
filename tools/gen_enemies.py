@@ -36,11 +36,20 @@ ZONES = [
 ]
 
 
-def ai_of(kind, ai):
-    """IA vanilla : slime, zombie (fighter), Demon Eye, chauve-souris, ou d'après le type."""
+def ai_of(kind, ai, text=""):
+    """IA vanilla : slime, zombie (fighter), Demon Eye, chauve-souris, licorne (charge), Meteor Head, harpie, lanceur de
+    sorts, tortue ; d'après le champ « ai », sinon la description de la page, sinon le type."""
     ai = (ai or "").lower()
     if "slime" in ai:
         return "slime"
+    for word, style in (("unicorn", "unicorn"), ("harpy", "harpy"), ("caster", "caster"), ("tortoise", "tortoise")):
+        if word in ai:
+            return style
+    # 04/12 : description de la page (« behave similarly to Meteor Heads », « charges and rams into the player »)
+    if "meteor head" in text:
+        return "meteor"
+    if kind == "enemy" and re.search(r"\bcharges? (at|and|toward|into)\b", text) and "fighter" not in ai:
+        return "unicorn"
     if "bat" in ai:
         return "bat"
     if "eye" in ai or "flying" in ai or "hover" in ai:
@@ -148,7 +157,7 @@ def main():
             "displayName": re.sub(r"\s*\((enemy|npc|boss)\)$", "", page["title"], flags=re.I),
             "page": page["file"],
             "width": w, "height": h, "frames": frames,
-            "ai": ai_of(kind, f.get("ai")),
+            "ai": ai_of(kind, f.get("ai"), text),
             "life": int(life),
             "damage": int(first_number(f.get("damage")) or 0),
             "defense": int(first_number(f.get("defense")) or 0),

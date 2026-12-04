@@ -1443,6 +1443,20 @@ namespace CalamityFandom.Common.Debug
                 && !ElementData.UnresolvedNPCs.Contains("Yggdrasil Ent"), "Yggdrasil Ent : PNJ unique, Profaned Shard, éléments");
             Expect(ModContent.TryFind<ModNPC>("CalamityFandom", "Crackling", out var crackling) && crackling is Content.NPCs.YggdrasilEnt.Crackling
                 && !ElementData.UnresolvedNPCs.Contains("Crackling"), "Crackling : classe dédiée (renforts du Yggdrasil Ent), éléments");
+            // Lot du 04/12 (124) : IA des ennemis génériques d'après leur page (champ « ai » ou description)
+            foreach (var (enemy, style) in new[] { ("BoarCat", NPCAIStyleID.Unicorn), ("AstralHead", NPCAIStyleID.Flying),
+                ("DivinerValkyrie", NPCAIStyleID.Bat), ("CuboidCurse", NPCAIStyleID.Caster), ("SandTortoise", NPCAIStyleID.GiantTortoise) })
+            {
+                bool found = ModContent.TryFind<ModNPC>("CalamityFandom", enemy, out var wikiEnemy);
+                int ai = -2;
+                if (found)
+                {
+                    var probe = new NPC();
+                    probe.SetDefaults(wikiEnemy.Type);
+                    ai = probe.aiStyle;
+                }
+                Expect(found && ai == style, $"ennemi du wiki {enemy} : IA {ai} (attendu {style})");
+            }
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");

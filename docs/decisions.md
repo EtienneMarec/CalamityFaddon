@@ -1599,6 +1599,12 @@ Page Ravager, sections Expert, Revengeance et Death. Full Fandom seulement.
   taux normal (1 % au-delà de 5 000 PV), jamais en zone sûre ni pendant une invasion. Pas d'apparition naturelle pour
   les ennemis sans zone (41 : ennemis d'événements ou de boss inventés) ni pour ceux manifestement mal classés (plus de
   2 000 PV sans « hardmode », plus de 30 000 PV sans « postml », comme les ennemis Exo).
+- **[choix 04/12]** IA vanilla élargie (lot 124) : licorne (Unicorn AI, charge) quand le champ « ai » dit « Unicorn »
+  ou que la page dit qu'il « charge(s) at / and / toward / into » le joueur (Boar Cat, Frost Hog, Angry Dog, R.OST,
+  Blockhound, Everquartz, Exoquartz) ; Meteor Head quand la page le cite (Astral Head : vole à travers les blocs) ;
+  harpie (« Harpy AI », Diviner Valkyrie : tire les plumes de la Harpy), lanceur de sorts (« Caster AI », Cuboid Curse,
+  Frost Imp : se téléporte et tire les sphères du Dark Caster), tortue (« Tortoise AI », Sand Tortoise). Les tirs
+  repris de l'ennemi vanilla gardent leurs dégâts vanilla. « Charge up » (Exo Obelisk) ne compte pas.
 
 ### Textures du wiki sur Calamity (`Assets/Overrides/`)
 - **[validé 21/10]** Icône du wiki pour Moon Burnt (au lieu de celle de Nightwither), y compris dans l'affichage de
