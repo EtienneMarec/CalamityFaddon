@@ -1462,6 +1462,16 @@ Lot du 04/12 (75) : Barocrab, Delicious Meat, Yharic Delight (`/wikispawn Mushro
       fois par monde ; ensuite il reste passif jusqu'au premier coup). Taming : Yharic Delight mangé pendant toute la
       phase passive (et les 5 premières secondes, comme avant). Calamity++ : Crabulon de Calamity, Mushy +3
 
+## 106. Lot du 04/12 (76) : Crabulon (seconde phase)
+
+Lot du 04/12 (76) : Decapodita Sprout (Full Fandom)
+
+- [ ] À 10 % de vie (20 % Expert, 35 % Revengeance, 50 % puis 25 % Death) : Crabulon s'enfouit en lançant des champignons,
+      invulnérable et invisible sous terre, Mushy au joueur ; 5 Fungi Bombs en cercle (éclatent en 3 tirs), 10 tirs qui
+      jaillissent du sol, sortie de terre et 3 ruées, 8 Fungi Bombs en triangle, 2 pluies de 30 champignons ; il ressort
+      à côté du joueur et reprend ses attaques
+- [ ] À 1 % : il s'enfouit et part, butin lâché, compte comme vaincu. Calamity++ : rien de tout ça
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (03/12) **Town Slimes** : la page dit « three / {{fantag}} six » sans dire lesquels sont d'un addon. Les six sont
@@ -1520,8 +1530,7 @@ Lot du 04/12 (75) : Barocrab, Delicious Meat, Yharic Delight (`/wikispawn Mushro
       l'arène de 120 cases de large), sinon ils seraient hors de l'écran.
 
 - [ ] (04/12) **Crabulon** : (1) phase passive (Mushy, départ avec la Delicious Meat) faite en Full Fandom seulement ;
-      aussi en Calamity++ ? (2) Pas encore faits : la 2e phase de la page (à 10 % : il s'enfouit, Fungi Bombs, ruées, 30
-      Falling Mushrooms), le départ à 1 % qui compte comme victoire, l'apparition avec 2 147 483 647 Delicious Meat et le
+      aussi en Calamity++ ? (2) Seconde phase et départ à 1 % (lot 76) : Full Fandom seulement aussi ? Pas encore faits : l'apparition avec 2 147 483 647 Delicious Meat et le
       Crabulon « intoxiqué » de la Delicious Meat Ending. (3) Note de la page « manger un Yharic Delight pendant le combat
       change tous les Yharic Delights en Delicious Meat » : contredit le Taming (même geste) ; je propose de ne la faire
       qu'en dehors de la phase passive.

@@ -8128,6 +8128,10 @@ Projectiles: {
 	MushroomSpore: {
 		DisplayName: Mushroom Spore
 	}
+
+	FungiBomb: {
+		DisplayName: Fungi Bomb
+	}
 }
 
 Stamina.Gauge: Stamina: {0}/{1}

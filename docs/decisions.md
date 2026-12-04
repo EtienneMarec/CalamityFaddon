@@ -4489,6 +4489,20 @@ Page Goozmarie : PNJ de ville « Godseeker Mode » qui prend la forme de n'impor
   Goozmarie est transformée, puis oubliés. Pendant une transformation : aucune apparition d'ennemi, objets d'invocation de
   boss (tri « boss spawns » du jeu) inutilisables.
 
+### Crabulon : seconde phase (04/12, `Common/NPCs/CrabulonBurrow.cs`)
+
+Page Crabulon, Attacks. Full Fandom seulement (décision en attente pour Calamity++).
+- **[choix]** Seuils de la page : 10 % (normal), 20 % (Expert), 35 % (Revengeance), 50 % et 25 % (Death) ; Malice Mode (3e
+  salve à 10 %) : pas fait. Pendant toute la salve, Crabulon est invulnérable ; sous terre il est invisible et sans
+  contact, et suit le joueur par en dessous.
+- **[choix]** Durées et distances (absentes de la page) : enfouissement 1,5 s, un Fungal Blast (MushBomb de Calamity) toutes
+  les 1/6 s ; Fungi Bombs (projectile nouveau, image du MushBomb agrandie) en cercle de 16 cases, 2,5 s avant d'éclater ;
+  10 Mushroom Shots lancés depuis 22 cases sous le joueur ; sortie à 22 cases du joueur puis 3 ruées à 16 px/image ;
+  triangle de 19 cases de rayon, 1 s ; deux pluies de 30 Falling Mushrooms (MushBombFall) à 1,5 s d'intervalle, sur 112
+  cases de large. Dégâts : ceux des champignons dans l'infobox. Il ressort sur le sol, à 15 cases du joueur.
+- **[choix]** « much more aggressive » ensuite : pas fait à part (Calamity accélère déjà Crabulon quand sa vie baisse).
+- **[choix]** 1 % : il meurt sur place après une gerbe de terre (butin, Lore, victoire), au lieu d'une animation de départ.
+
 ### Crabulon : apparition et phase passive (04/12, `Content/NPCs/MushroomElemental/`, `Common/NPCs/CrabulonPassive.cs`)
 
 Pages Crabulon (Spawn, Behavior), Mushroom Elemental et Mushy.

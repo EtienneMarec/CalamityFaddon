@@ -57,8 +57,8 @@ Chiffres : `reports/README.md`, `reports/recipes.md`, `reports/loot_applied.md` 
       qui saute la phase passive, change de teinte) ; **phase passive** au début (immobile, sans dégâts, buff Mushy :
       +5 défense, +1 régénération), hostile si on l'attaque, sinon lâche 4-7 Delicious Meat et s'enfouit (une seule
       fois, sans victoire). À ce moment, revoir le Taming (« passive right after spawning » = cette phase, au lieu des 5 s)
-      **Fait le 04/12** : apparition par le Mushroom Elemental, phase passive (Full Fandom), Taming. **Reste** : 2e phase
-      à 10 %, départ à 1 %, apparition à la Delicious Meat et Crabulon intoxiqué.
+      **Fait le 04/12** : apparition par le Mushroom Elemental, phase passive (Full Fandom), Taming. Seconde phase et départ à
+      1 % le même jour (Full Fandom). **Reste** : apparition à la Delicious Meat et Crabulon intoxiqué.
 - [x] **Slime Puppet Staff** (31/10, Full Fandom) : boules de slime qui servent de barrières reliées entre elles (0 dégât, 10 max)
 
 ## Portage du contenu retiré de Calamity (en cours)

@@ -1126,6 +1126,9 @@ namespace CalamityFandom.Common.Debug
             Expect(WikiNames.FindNPCs("Mushroom Elemental").Contains(ModContent.NPCType<Content.NPCs.MushroomElemental.MushroomElemental>()), "Mushroom Elemental trouvé par sa page");
             Expect(Common.WikiData.WikiLoot.Added.Any(a => a.npc == ModContent.NPCType<Content.NPCs.MushroomElemental.MushroomElemental>()), "butin du wiki : Mushroom Elemental");
             Expect(ContentSamples.NpcsByNetId[ModContent.NPCType<CalamityMod.NPCs.Crabulon.Crabulon>()].TryGetGlobalNPC<Common.NPCs.CrabulonPassive>(out _), "CrabulonPassive posé sur Crabulon");
+            // Crabulon, seconde phase (04/12, Full Fandom) : posée sur Crabulon ; Fungi Bomb chargée
+            Expect(ContentSamples.NpcsByNetId[ModContent.NPCType<CalamityMod.NPCs.Crabulon.Crabulon>()].TryGetGlobalNPC<Common.NPCs.CrabulonBurrow>(out _), "CrabulonBurrow posé sur Crabulon");
+            Expect(ModContent.TryFind<ModProjectile>("CalamityFandom", "FungiBomb", out _), "Fungi Bomb chargée");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");
