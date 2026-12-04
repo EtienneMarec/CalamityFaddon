@@ -1487,6 +1487,16 @@ namespace CalamityFandom.Common.Debug
             Expect(WikiNames.FindNPCs("Aquatic Seeker").Contains(seeker) && !ModContent.TryFind<ModNPC>("CalamityFandom", "AquaticSeeker", out _)
                 && ContentSamples.NpcsByNetId[seeker].BannerID() > 0 && Item.BannerToItem(Item.NPCtoBanner(ContentSamples.NpcsByNetId[seeker].BannerID())) == WikiRecipes.ResolveItem("Aquatic Seeker Banner")
                 && !ElementData.UnresolvedNPCs.Contains("Aquatic Seeker"), "Aquatic Seeker : ver porté (tête, corps, queue), bannière, éléments");
+            // Spiked Crimson Slime Spawn (04/12, lot 130) : CrimsonSlimeSpawn2 de Calamity, séparé du Crimson Slime Spawn ordinaire
+            int spiked = ModContent.NPCType<CalamityMod.NPCs.SlimeGod.CrimsonSlimeSpawn2>();
+            // Alias de classe (ElementData) : les éléments de la page « Crimson Slime Spawn » ne vont plus au slime à piques
+            Expect(ElementData.NPCAffinity.ContainsKey(ModContent.NPCType<CalamityMod.NPCs.SlimeGod.CrimsonSlimeSpawn>()) && !ElementData.NPCAffinity.ContainsKey(spiked),
+                "Crimson Slime Spawn : éléments de sa page sur le slime ordinaire seulement");
+            var spikedSample = new NPC();
+            spikedSample.SetDefaults(spiked);
+            Expect(spikedSample.TypeName == "Spiked Crimson Slime Spawn", $"Spiked Crimson Slime Spawn : nom affiché ({spikedSample.TypeName})");
+            Expect(!ModContent.TryFind<ModNPC>("CalamityFandom", "SpikedCrimsonSlimeSpawn", out _) && !ElementData.UnresolvedNPCs.Contains("Spiked Crimson Slime Spawn"),
+                "Spiked Crimson Slime Spawn : plus d'ennemi générique, éléments");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");

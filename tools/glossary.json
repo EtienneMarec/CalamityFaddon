@@ -90,6 +90,8 @@
   },
   "npcAliases": {
     "_doc": "Noms de PNJ du wiki (infobox, pages de groupe) -> noms des PNJ en jeu, quand ni le nom ni une redirection ne suffit (éléments et butin des PNJ, tools/gen_elements.py puis gen_loot.py). Groupe : le PNJ qui porte le butin dans Calamity. « class:Mod/Classe » : ce PNJ seul, prioritaire sur le nom (deux PNJ du même nom en jeu : Cataclysm et Catastrophe de Calamitas et de Supreme Calamitas).",
+    "Spiked Crimson Slime Spawn": ["class:CalamityMod/CrimsonSlimeSpawn2"],
+    "Crimson Slime Spawn": ["class:CalamityMod/CrimsonSlimeSpawn"],
     "Supreme Cataclysm": ["class:CalamityMod/SupremeCataclysm"],
     "Supreme Catastrophe": ["class:CalamityMod/SupremeCatastrophe"],
     "The Proflamed Guardian": ["Guardian Commander"],

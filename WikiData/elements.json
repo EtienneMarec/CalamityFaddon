@@ -10753,6 +10753,12 @@
   "Genisis": [
    "Genesis"
   ],
+  "Spiked Crimson Slime Spawn": [
+   "class:CalamityMod/CrimsonSlimeSpawn2"
+  ],
+  "Crimson Slime Spawn": [
+   "class:CalamityMod/CrimsonSlimeSpawn"
+  ],
   "Supreme Cataclysm": [
    "class:CalamityMod/SupremeCataclysm"
   ],

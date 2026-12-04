@@ -1364,26 +1364,6 @@
    "night": false
   },
   {
-   "name": "SpikedCrimsonSlimeSpawn",
-   "displayName": "Spiked Crimson Slime Spawn",
-   "page": "Spiked Crimson Slime Spawn.txt",
-   "width": 32,
-   "height": 32,
-   "frames": 1,
-   "ai": "slime",
-   "life": 160,
-   "damage": 45,
-   "defense": 10,
-   "knockBackResist": 1.0,
-   "money": 0,
-   "debuff": "Darkness",
-   "debuffSeconds": 1,
-   "zones": [],
-   "hardmode": false,
-   "postml": false,
-   "night": false
-  },
-  {
    "name": "StiriaticWalkie",
    "displayName": "Stiriatic Walkie",
    "page": "Stiriatic Walkie.txt",

@@ -4035,6 +4035,15 @@ Ceasing Void) ; marche vers le joueur et saute pour l'atteindre ; contact : Whis
   disparaissent (un monde qui en contenait perd ces blocs). Trouvé avec la même recherche que l'Angry Dog (fichiers
   d'objets renommés avant 2.0.1.005) ; les autres cas étaient déjà des portages (The Reaper, Wulfrum Blade...).
 
+### Spiked Crimson Slime Spawn = CrimsonSlimeSpawn2 (04/12, `Common/Renames/SpikedCrimsonSlimeSpawn.cs`)
+
+- **[choix]** Le slime à piques du Crimulan Slime God existe dans Calamity (`CrimsonSlimeSpawn2`, piques vers le haut
+  quand le joueur approche), mais sous le nom du Crimson Slime Spawn ordinaire (pas de clé de nom à lui) ; sa page en
+  faisait un ennemi générique en double. Il prend le nom de la page (GlobalNPC `ModifyTypeName`), les deux modes ;
+  alias de classe dans `glossary.json` → `npcAliases` pour les deux pages (éléments et butin de chacune sur le bon slime).
+  Stats de Calamity gardées (130 PV et 28 de contact contre 160 / 320 et 45 sur la page) : `gen_stats.py` ne voit pas
+  cette classe ; à reprendre si on veut les valeurs de la page.
+
 ### Devil of Vehemence (03/12, `Content/NPCs/Vehemence/`)
 
 Boss de l'Epilogue de sa page : Vehement Prayer sacrifiée à l'Altar of the Accursed dans l'Underworld ; ailes et montures

@@ -2020,6 +2020,13 @@ Lot du 04/12 (114) : Flame Cube, Exo Box, Plague Station
 - [ ] Petit ver de 5 segments qui vole à travers les blocs vers le joueur, en boucles ; Venom et Bleeding au contact de
       la tête ; vie commune (69 PV en normal) ; bien plus rapide en Hardmode ; bannière au 50e
 
+## 155. Lot du 04/12 (130) : Spiked Crimson Slime Spawn
+
+`/wikispawn The Slime God` (frapper le Crimulan Slime God)
+
+- [ ] Les slimes à piques s'appellent « Spiked Crimson Slime Spawn » (les autres restent « Crimson Slime Spawn ») ;
+      plus de slime générique de ce nom qui apparaît ailleurs
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (04/12) **Giant Plantera Bulb en double** : Calamity 2.2.2 en a déjà une (tuile `GiantPlanteraBulb`, 5 × 5, qui

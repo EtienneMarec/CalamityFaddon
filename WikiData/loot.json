@@ -18012,6 +18012,12 @@
   "The Fallen Ascended Master, Xeroc": [
    "Ascended Master, Xeroc"
   ],
+  "Spiked Crimson Slime Spawn": [
+   "class:CalamityMod/CrimsonSlimeSpawn2"
+  ],
+  "Crimson Slime Spawn": [
+   "class:CalamityMod/CrimsonSlimeSpawn"
+  ],
   "Supreme Catastrophe": [
    "class:CalamityMod/SupremeCatastrophe"
   ],
