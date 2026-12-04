@@ -84,9 +84,9 @@
     "Marnite Bayonet": "MarniteRepulsionShield"
   },
   "npcAliases": {
-    "_doc": "Noms de PNJ du wiki (infobox, pages de groupe) -> noms des PNJ en jeu, quand ni le nom ni une redirection ne suffit (éléments et butin des PNJ, tools/gen_elements.py puis gen_loot.py). Groupe : le PNJ qui porte le butin dans Calamity.",
-    "Supreme Cataclysm": ["Cataclysm"],
-    "Supreme Catastrophe": ["Catastrophe"],
+    "_doc": "Noms de PNJ du wiki (infobox, pages de groupe) -> noms des PNJ en jeu, quand ni le nom ni une redirection ne suffit (éléments et butin des PNJ, tools/gen_elements.py puis gen_loot.py). Groupe : le PNJ qui porte le butin dans Calamity. « class:Mod/Classe » : ce PNJ seul, prioritaire sur le nom (deux PNJ du même nom en jeu : Cataclysm et Catastrophe de Calamitas et de Supreme Calamitas).",
+    "Supreme Cataclysm": ["class:CalamityMod/SupremeCataclysm"],
+    "Supreme Catastrophe": ["class:CalamityMod/SupremeCatastrophe"],
     "The Proflamed Guardian": ["Guardian Commander"],
     "The Guardian Defender": ["Guardian Defender"],
     "The Guardian Healer": ["Guardian Healer"],
@@ -96,7 +96,12 @@
     "Goblin Summoner": ["Goblin Warlock"],
     "The Twins": ["Retinazer", "Spazmatism"],
     "Leviathan and Anahita": ["The Leviathan", "Anahita"],
-    "Crown Jewel (enemy)": ["Crown Jewel"]
+    "Crown Jewel (enemy)": ["Crown Jewel"],
+    "Red mothafucka": ["Crimulan Slime God"],
+    "Why He Ourple": ["Ebonian Slime God"],
+    "Slime LOSER": ["The Slime God"],
+    "Spazmatyzm 2.0": ["class:CalamityMod/Cataclysm"],
+    "Catastrophe": ["class:CalamityMod/Catastrophe"]
   },
   "lastStanding": {
     "_doc": "Pages de boss en plusieurs PNJ (npcAliases) dont le butin tombe sur le dernier tué, comme dans le jeu (tools/gen_loot.py -> WikiLoot).",

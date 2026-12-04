@@ -39,6 +39,11 @@ namespace CalamityFandom.Common.WikiData
         /// <summary>Types de PNJ pour un titre de page ; à défaut, par les noms qui y redirigent.</summary>
         public static List<int> FindNPCs(string title, IEnumerable<string> aliases = null)
         {
+            // Alias « class:Mod/Classe » (glossary.json -> npcAliases) : prioritaire sur le nom, pour deux PNJ du même nom
+            // en jeu (Cataclysm de Calamitas et de Supreme Calamitas)
+            var classes = aliases?.Where(a => a.StartsWith("class:", StringComparison.Ordinal)).ToList();
+            if (classes != null && classes.Count > 0)
+                return classes.Select(a => ModContent.TryFind<ModNPC>(a[6..], out var npc) ? npc.Type : -1).Where(t => t > 0).Distinct().ToList();
             var types = Lookup(title).ToList();
             if (types.Count == 0 && aliases != null)
                 types = aliases.SelectMany(Lookup).Distinct().ToList();

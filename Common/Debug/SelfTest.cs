@@ -1422,6 +1422,16 @@ namespace CalamityFandom.Common.Debug
             // Alias du glossaire pour les éléments (04/12) : « Genisis » du wiki = la Genesis de Calamity
             Expect(ElementData.ItemElements.TryGetValue(ModContent.ItemType<CalamityMod.Items.Weapons.Magic.Genesis>(), out var genesisElements)
                 && genesisElements.Contains(Element.Magic) && !ElementData.UnresolvedItems.Contains("Genisis"), "Genesis : éléments de la page Genisis");
+            // Noms vandalisés des boss officiels (04/12, npcAliases) : éléments des infobox de The Slime God et de Calamitas ;
+            // les frères de Calamitas et de Supreme Calamitas (même nom en jeu) gardent chacun ceux de leur page (alias class:)
+            foreach (int t in new[] { ModContent.NPCType<CalamityMod.NPCs.SlimeGod.CrimulanPaladin>(), ModContent.NPCType<CalamityMod.NPCs.SlimeGod.EbonianPaladin>(),
+                ModContent.NPCType<CalamityMod.NPCs.SlimeGod.SlimeGodCore>(), ModContent.NPCType<CalamityMod.NPCs.CalClone.Cataclysm>() })
+                Expect(ElementData.NPCAffinity.ContainsKey(t), $"éléments de {Lang.GetNPCNameValue(t)} (nom vandalisé du wiki)");
+            Expect(ElementData.NPCAffinity.TryGetValue(ModContent.NPCType<CalamityMod.NPCs.CalClone.Cataclysm>(), out var cloneRow)
+                && ElementData.NPCAffinity.TryGetValue(ModContent.NPCType<CalamityMod.NPCs.SupremeCalamitas.SupremeCataclysm>(), out var scalRow)
+                && !cloneRow.SequenceEqual(scalRow), "Cataclysm de Calamitas et de Supreme Calamitas : éléments distincts");
+            Expect(WikiNames.FindNPCs("Supreme Catastrophe", new[] { "class:CalamityMod/SupremeCatastrophe" }).SequenceEqual(new[] { ModContent.NPCType<CalamityMod.NPCs.SupremeCalamitas.SupremeCatastrophe>() }),
+                "alias class: résolu sur un seul PNJ");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");

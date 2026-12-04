@@ -823,6 +823,13 @@ l'effet, vulnérable = 200 %). Tout le reste est un choix, réglable dans `Commo
   Phantom Spirit (un seul Phantom Spirit en jeu). La liste des PNJ introuvables est maintenant dans
   `reports/loot_applied.md`. Conséquence en Full Fandom : la règle « drops hors wiki retirés » s'applique aussi à ces
   PNJ (4 drops de plus retirés).
+- **[choix]** (04/12) **Noms vandalisés des boss officiels** dans les infobox (The Slime God : « Red mothafucka » =
+  Crimulan Slime God, « Why He Ourple » = Ebonian Slime God, « Slime LOSER » = The Slime God (noyau) ; Calamitas :
+  « Spazmatyzm 2.0 » = Cataclysm) : leurs éléments s'appliquent par `npcAliases`. Les boss gardent leur nom en jeu (un
+  renommage serait à décider avec toi). **[technique]** Alias `class:Mod/Classe`, prioritaire sur le nom : les frères de
+  Calamitas et ceux de Supreme Calamitas s'appellent tous « Cataclysm » / « Catastrophe » en jeu ; chacun prend
+  maintenant les éléments (et le butin) de sa propre page (avant, « Supreme Cataclysm / Catastrophe » touchaient les
+  quatre par le nom).
 - **[technique]** (04/12) Éléments : les alias manuels du glossaire (`aliases`, nom du wiki → nom en jeu) servent aussi
   dans ce sens pour les pages d'objets officiels (avant, seulement à l'envers) : la Genesis de Calamity reçoit les
   éléments de la page « Genisis » (Magic).

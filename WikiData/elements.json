@@ -10754,10 +10754,10 @@
    "Genesis"
   ],
   "Supreme Cataclysm": [
-   "Cataclysm"
+   "class:CalamityMod/SupremeCataclysm"
   ],
   "Supreme Catastrophe": [
-   "Catastrophe"
+   "class:CalamityMod/SupremeCatastrophe"
   ],
   "The Proflamed Guardian": [
    "Guardian Commander"
@@ -10789,6 +10789,21 @@
   "Leviathan and Anahita": [
    "The Leviathan",
    "Anahita"
+  ],
+  "Red mothafucka": [
+   "Crimulan Slime God"
+  ],
+  "Why He Ourple": [
+   "Ebonian Slime God"
+  ],
+  "Slime LOSER": [
+   "The Slime God"
+  ],
+  "Spazmatyzm 2.0": [
+   "class:CalamityMod/Cataclysm"
+  ],
+  "Catastrophe": [
+   "class:CalamityMod/Catastrophe"
   ]
  }
 }

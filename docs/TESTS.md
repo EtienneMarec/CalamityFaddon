@@ -1953,8 +1953,15 @@ Lot du 04/12 (114) : Flame Cube, Exo Box, Plague Station
 
 - [ ] Full Fandom : le Dragonfolly lâche toujours son masque (14 %), son trophée (10 %) et son lore au premier kill
 - [ ] (lot 119) Genesis (arme magique de Calamity) : infobulle « Elements: Magic »
+- [ ] (lot 120) Slime God (les deux slimes et le noyau) et Cataclysm de Calamitas : faiblesses et résistances affichées ;
+      Cataclysm de Calamitas et de Supreme Calamitas : affinités différentes
 
 ## Décisions en attente (pas des tests)
+
+- [ ] (04/12) **Noms vandalisés des boss officiels** : les infobox de The Slime God nomment ses slimes « Red mothafucka »,
+      « Why He Ourple », « Slime LOSER » (et le boss « I would totally smash the slime god ») ; celle de Calamitas nomme
+      Cataclysm « Spazmatyzm 2.0 ». Seuls leurs éléments sont appliqués pour l'instant. Renommer en jeu, en Full Fandom
+      seulement (proposé), dans les deux modes, ou jamais ?
 
 - [ ] (03/12) **Town Slimes** : la page dit « three / {{fantag}} six » sans dire lesquels sont d'un addon. Les six sont
       faits dans les deux modes ; à garder, ou trois seulement en Full Fandom (lesquels ?) ? Toxic Slime : la « Suspicious
