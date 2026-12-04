@@ -22,28 +22,6 @@
    "night": false
   },
   {
-   "name": "AquaticSeeker",
-   "displayName": "Aquatic Seeker",
-   "page": "Aquatic Seeker.txt",
-   "width": 66,
-   "height": 22,
-   "frames": 1,
-   "ai": "flier",
-   "life": 69,
-   "damage": 0,
-   "defense": 5,
-   "knockBackResist": 0.0,
-   "money": 500,
-   "debuff": "",
-   "debuffSeconds": 0,
-   "zones": [
-    "sulphur"
-   ],
-   "hardmode": false,
-   "postml": false,
-   "night": false
-  },
-  {
    "name": "ArsenousSlime",
    "displayName": "Arsenous Slime",
    "page": "Arsenous Slime.txt",

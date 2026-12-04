@@ -1482,6 +1482,11 @@ namespace CalamityFandom.Common.Debug
                 && WikiRecipes.ResolveItem("Chaotic Brick Wall") == ModContent.ItemType<CalamityMod.Items.Placeables.Walls.ScoriaBrickWall>()
                 && !ModContent.TryFind<ModItem>("CalamityFandom", "ChaoticBrick", out _) && !ModContent.TryFind<ModItem>("CalamityFandom", "ChaoticBrickWall", out _),
                 "Chaotic Brick = Scoria Brick de Calamity (et le mur) : plus de doublons générés");
+            // Aquatic Seeker (04/12, lot 129) : ver de 2022 porté à la place de l'ennemi générique volant
+            int seeker = ModContent.NPCType<Content.Legacy.NPCs.NormalNPCs.AquaticSeekerHead>();
+            Expect(WikiNames.FindNPCs("Aquatic Seeker").Contains(seeker) && !ModContent.TryFind<ModNPC>("CalamityFandom", "AquaticSeeker", out _)
+                && ContentSamples.NpcsByNetId[seeker].BannerID() > 0 && Item.BannerToItem(Item.NPCtoBanner(ContentSamples.NpcsByNetId[seeker].BannerID())) == WikiRecipes.ResolveItem("Aquatic Seeker Banner")
+                && !ElementData.UnresolvedNPCs.Contains("Aquatic Seeker"), "Aquatic Seeker : ver porté (tête, corps, queue), bannière, éléments");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");

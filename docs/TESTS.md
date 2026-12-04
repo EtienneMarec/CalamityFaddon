@@ -2013,6 +2013,13 @@ Lot du 04/12 (114) : Flame Cube, Exo Box, Plague Station
 - [ ] Ce sont les Scoria Brick de Calamity renommées (icône du wiki pour la brique) ; recette au Furnace et murs au Work
       Bench ; la La Ruga transforme toujours les blocs en Chaotic Brick
 
+## 154. Lot du 04/12 (129) : Aquatic Seeker (ver de 2022)
+
+`/wikispawn Aquatic Seeker` (avant puis après le Hardmode)
+
+- [ ] Petit ver de 5 segments qui vole à travers les blocs vers le joueur, en boucles ; Venom et Bleeding au contact de
+      la tête ; vie commune (69 PV en normal) ; bien plus rapide en Hardmode ; bannière au 50e
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (04/12) **Giant Plantera Bulb en double** : Calamity 2.2.2 en a déjà une (tuile `GiantPlanteraBulb`, 5 × 5, qui

@@ -9731,6 +9731,9 @@ NPCs: {
 	ArmoredDiggerHead.DisplayName: Armored Digger
 	ArmoredDiggerBody.DisplayName: Armored Digger
 	ArmoredDiggerTail.DisplayName: Armored Digger
+	AquaticSeekerHead.DisplayName: Aquatic Seeker
+	AquaticSeekerBody.DisplayName: Aquatic Seeker
+	AquaticSeekerTail.DisplayName: Aquatic Seeker
 	EstrangedSonHead.DisplayName: Estranged Son
 
 	Pyrogen: {

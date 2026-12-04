@@ -1205,6 +1205,16 @@ Page Ravager, sections Expert, Revengeance et Death. Full Fandom seulement.
   Catastrophe Claycore et du Warglaive avaient été écrits sous `Items` et n'apparaissaient pas (infobulle vide). Corrigé,
   et l'auto-test vérifie qu'aucune arme Rogue du mod n'a d'infobulle vide.
 
+### Aquatic Seeker (04/12, `Content/Legacy/NPCs/NormalNPCs/AquaticSeeker.cs`)
+
+- Petit ver du Sulphurous Sea retiré de Calamity le 11/06/2022 (avant 2.0.1.005) ; la page le décrit en trois segments
+  (Head / Body / Tail). Il n'était qu'un ennemi générique volant : porté depuis la version du 27/05/2022 (`git show`,
+  `legacy_extract.py` ne remonte avant 2.0.1.005 que pour les objets), les deux modes. Valeurs des infobox de segments
+  (69 / 264 PV ; tête 20 « boost=0.25 » = 20 / 25 / 30 / 35, Venom et Bleeding 2 s au lieu de l'Irradiated de 2022 ;
+  corps 15 / 30, queue 5 / 10 ; défense 5 / 10 / 20 ; 5 pièces d'argent). IA de 2022 (vitesse × 3 en Hardmode).
+- **[choix]** Apparition de 2022 : eau du Sulphurous Sea, poids 0,01, un seul à la fois ; 3 corps (le code de 2022 en
+  prévoyait 3 ou 4). **[technique]** Pas de morceaux à la mort (gores de 2022 non repris) ; bannière du mod.
+
 ### Armored Digger et Draedon's Remote (`Content/Legacy/`, 31/10, pour le Taming d'Astrum Aureus)
 
 - **[choix]** **Armored Digger** porté (retiré de Calamity en 2022, code de 3ec8f553ed) : ver de 30 segments, mini-boss
