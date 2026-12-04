@@ -17,7 +17,7 @@ namespace CalamityFandom.Common.Events
     /// Pathogen et Oxygen ont été vendues à l'Archmage : ces six boss se suivent, puis Origen. Le vaincre débloque l'Elemental
     /// Ending (page Endings). [choix] Origen n'a pas de page : l'événement s'arrête après Oxygen ; chaque boss arrive 5 s
     /// après la mort du précédent, sur le joueur le plus proche du point d'apparition ; si tous les joueurs meurent ou que le
-    /// boss part, il revient au bout de 10 s. Supreme Cryogen (boss final optionnel) n'existe pas encore.
+    /// boss part, il revient au bout de 10 s. Supreme Cryogen (boss final optionnel) : Content/NPCs/SupremeCryogen, invoqué ensuite.
     /// </summary>
     public class GenesisEvent : ModSystem
     {

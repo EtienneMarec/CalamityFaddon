@@ -163,6 +163,11 @@ namespace CalamityFandom.Common.Taming
                     if (p != null && p.ZoneJungle && p.ZoneOverworldHeight)
                         f.Progress++;
                     break;
+                // [choix, à valider] Supreme Cryogen : le mener dans l'Underworld
+                case Content.NPCs.SupremeCryogen.SupremeCryogen.TamingKey:
+                    if (p != null && p.ZoneUnderworldHeight)
+                        f.Progress++;
+                    break;
                 // [choix, à valider] Pathogen : le joueur reste à moins de 15 blocs de la Nurse
                 case Content.NPCs.Pathogen.Pathogen.TamingKey:
                     if (p != null && Main.npc.Any(n => n.active && n.type == NPCID.Nurse && n.Distance(p.Center) < 15 * 16f))

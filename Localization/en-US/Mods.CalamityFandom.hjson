@@ -8611,6 +8611,10 @@ Projectiles: {
 	ScamCard: {
 		DisplayName: Scam Card
 	}
+
+	SupremeIceShard: {
+		DisplayName: Ice Shard
+	}
 }
 
 Stamina.Gauge: Stamina: {0}/{1}
@@ -10809,6 +10813,18 @@ NPCs: {
 
 	ScramodogenShield: {
 		DisplayName: Scramodogen's Shield
+	}
+
+	SupremeCryogen: {
+		DisplayName: Supreme Cryogen
+		Bestiary: The god of Cryogens: the old Cryogen surrounded by shards. It calls two Cryogen clones at once, and once they fall, its shards must be shattered before it can be harmed.
+		Clones: Supreme Cryogen calls upon its clones!
+		Awaken: Supreme Cryogen awakens!
+		Achievement: Achievement unlocked: Its Freezing
+	}
+
+	SupremeCryogenShard: {
+		DisplayName: Supreme Cryogen's Shard
 	}
 }
 

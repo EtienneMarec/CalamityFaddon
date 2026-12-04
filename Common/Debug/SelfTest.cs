@@ -372,7 +372,7 @@ namespace CalamityFandom.Common.Debug
                 && Common.Taming.TamingSystem.Get("Crabulon").Calm == (plus ? 3600 : 0) && Common.Taming.TamingSystem.TaxGap == (plus ? 60 : 0)
                 && Common.Taming.TamingBees.Goal == (plus ? 40 : 100) && Common.Taming.TamingBees.HiveOnly == plus,
                 "Taming : difficulté de Calamity++ (Destroyer 8, Skeletron 3 mini-jeux, calme de Crabulon, taxes espacées)");
-            Expect(tames.Count == 73 && tames.All(t => t.Types.All(type => type > 0)), $"Taming : {tames.Count} boss apprivoisables");
+            Expect(tames.Count == 74 && tames.All(t => t.Types.All(type => type > 0)), $"Taming : {tames.Count} boss apprivoisables");
             Expect(new[] { ItemID.SlimeGun, ItemID.GelBalloon, ItemID.GreenSolution }.All(i => Common.Taming.TamingMethods.Shoot(i) > 0),
                 "Taming : projectiles du Slime Gun, du Sparkle Slime Balloon et de la Green Solution : "
                 + string.Join(", ", new[] { ItemID.SlimeGun, ItemID.GelBalloon, ItemID.GreenSolution }.Select(i => Common.Taming.TamingMethods.Shoot(i))));
@@ -1328,6 +1328,17 @@ namespace CalamityFandom.Common.Debug
             Expect(Common.Taming.TamingSystem.Get(Content.NPCs.Scramodogen.Scramodogen.TamingKey) != null, "Scramodogen apprivoisable (Jungle)");
             Expect(!Content.NPCs.Scramodogen.ScramodogenSummon.CanSummon(new Player()) || Content.NPCs.Pathogen.PathogenSystem.Downed,
                 "Scramodogen : pas d'invocation avant Pathogen");
+            // Supreme Cryogen (04/12) : boss trouvé par son nom, éclats de 25 000 PV, butin de la page, apprivoisable, invocation après Genesis
+            int supCryo = ModContent.NPCType<Content.NPCs.SupremeCryogen.SupremeCryogen>();
+            Expect(WikiNames.FindNPCs("Supreme Cryogen").Contains(supCryo) && ContentSamples.NpcsByNetId[supCryo].boss
+                && ContentSamples.NpcsByNetId[ModContent.NPCType<Content.NPCs.SupremeCryogen.SupremeCryogenShard>()].lifeMax == 25000, "boss Supreme Cryogen et ses éclats");
+            var supRates = new List<DropRateInfo>();
+            foreach (var r in Main.ItemDropsDB.GetRulesForNPCID(supCryo, false))
+                r.ReportDroprates(supRates, new DropRateInfoChainFeed(1f));
+            Expect(supRates.Any(r => r.itemId == ModContent.ItemType<CalamityMod.Items.Accessories.Wings.SoulofCryogen>())
+                && supRates.Any(r => r.itemId == ModContent.ItemType<CalamityMod.Items.Weapons.Summon.CryogenicStaff>()), "Supreme Cryogen lâche Soul of Cryogen et Cryogenic Staff");
+            Expect(Common.Taming.TamingSystem.Get(Content.NPCs.SupremeCryogen.SupremeCryogen.TamingKey) != null, "Supreme Cryogen apprivoisable (Underworld)");
+            Expect(Common.Events.GenesisEvent.Completed || !Content.NPCs.SupremeCryogen.SupremeCryogenSystem.CanSummon(new Player()), "Supreme Cryogen : pas d'invocation avant l'Elemental Ending");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");

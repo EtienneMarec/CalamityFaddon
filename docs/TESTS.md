@@ -1810,6 +1810,24 @@ Lot du 04/12 (90) : Martian Distress Beacon (après avoir vaincu The Starborn Mo
       poussière verte en tombant ; clic droit : « this soul is special a green esscence you feel », sans être consommée)
 - [ ] Taming (proposition) : sans le frapper, le mener dans la Jungle en surface (3 s Full Fandom, plus en Calamity++)
 
+## 134. Lot du 04/12 (104) : Supreme Cryogen
+
+`/wikispawn Supreme Cryogen`
+
+`/wikigive Cryo Key`
+
+- [ ] Invocation : Cryo Key dans la neige, la nuit, après le Moon Lord et une fois le Genesis event fini (Elemental
+      Ending) ; avant, la Cryo Key fait toujours venir Cryogen
+- [ ] À l'arrivée : « Supreme Cryogen calls upon its clones! », Pathogen et Scramodogen arrivent ensemble ; Supreme
+      Cryogen (ancien Cryogen, grand, translucide tant qu'il est invulnérable) reste au-dessus du joueur et lâche des
+      anneaux de 8 éclats ; ses 4 éclats tournent autour de lui sans pouvoir être brisés
+- [ ] Les deux clones morts : « Supreme Cryogen awakens! », les 4 éclats (25 000 PV chacun) se brisent ; il tire des
+      éventails de 5 éclats qui accélèrent et des anneaux de 16 ; plus d'éclats : il devient vulnérable et vole très vite
+      (5 ruées en semant des éclats de côté, anneau de 20, pause)
+- [ ] {{dv|110 000|130 000|140 880}} PV ; Frostburn au contact et aux éclats ; butin : Soul of Cryogen, Cryogenic Staff,
+      Super Healing Potion, ~150 pièces d'or ; premier kill : « Achievement unlocked: Its Freezing »
+- [ ] Taming (proposition) : sans le frapper, le mener dans l'Underworld
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (03/12) **Town Slimes** : la page dit « three / {{fantag}} six » sans dire lesquels sont d'un addon. Les six sont
@@ -1894,6 +1912,10 @@ Lot du 04/12 (90) : Martian Distress Beacon (après avoir vaincu The Starborn Mo
 - [ ] (04/12) **Route de la viande** (Crabulon intoxiqué) : faite dans les deux modes, avec `/wikimeat` pour la tester
       (les 2 147 483 647 Delicious Meat sont impossibles à réunir). Le remplacement des Yharic Delight par de la Meat
       (Notes) seulement en Full Fandom. Autre possibilité : la route en Full Fandom seulement.
+- [ ] (04/12) **Supreme Cryogen** : invocation choisie (Cryo Key dans la neige la nuit après l'Elemental Ending : la page
+      ne dit pas comment) ; 4 éclats de 25 000 PV (la page ne dit pas combien ; l'image en montre 16) ; Taming proposé
+      (le mener dans l'Underworld) ; même boss dans les deux modes. Supreme Calamitas « après Supreme Cryogen » (page
+      Supreme Calamitas) pas appliqué : à trancher.
 - [ ] (04/12) **Scramodogen** : Taming proposé (le mener dans la Jungle en surface : le Cryogen vert) ; PV fixes à 15 000
       dans toutes les difficultés (« 15000 health to be exact ») ; même boss dans les deux modes. À trancher.
 - [ ] (04/12) **Hydra** : le Hydra de la page (sans classe, 15 balles explosives, un tir par combat de boss) est fait en

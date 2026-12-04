@@ -487,7 +487,8 @@ namespace CalamityFandom.Content.NPCs.Scramodogen
 
     /// <summary>
     /// Invocation : la Cryo Key (qui ne s'utilise que dans la neige chez Calamity) s'utilise aussi dans la forêt en surface une
-    /// fois Cryogen, Pathogen et Pyrogen vaincus, et y fait apparaître Scramodogen au lieu de Cryogen.
+    /// fois Cryogen, Pathogen et Pyrogen vaincus, et y fait apparaître Scramodogen au lieu de Cryogen. Dans la neige, la nuit,
+    /// après l'Elemental Ending : Supreme Cryogen au lieu de Cryogen.
     /// </summary>
     public class ScramodogenSummon : ModSystem
     {
@@ -504,6 +505,12 @@ namespace CalamityFandom.Content.NPCs.Scramodogen
                 (orig_CanUseItem orig, CryoKey self, Player player) => CanSummon(player) || orig(self, player));
             MonoModHooks.Add(typeof(CryoKey).GetMethod(nameof(CryoKey.UseItem)), (orig_UseItem orig, CryoKey self, Player player) =>
             {
+                // Supreme Cryogen (Content/NPCs/SupremeCryogen) : neige, nuit, après l'Elemental Ending
+                if (SupremeCryogen.SupremeCryogenSystem.CanSummon(player))
+                {
+                    CalamityUtils.SpawnBossUsingItem(player, ModContent.NPCType<SupremeCryogen.SupremeCryogen>(), SoundID.Roar);
+                    return true;
+                }
                 if (!CanSummon(player))
                     return orig(self, player);
                 CalamityUtils.SpawnBossUsingItem(player, ModContent.NPCType<Scramodogen>(), SoundID.Roar);

@@ -4904,6 +4904,24 @@ Pages Crabulon (Spawn, « In Delicious Meat Ending route », Notes, Quotes) et D
 - **[choix]** Répliques dans le chat en bleu. Les deux modes : arrivée (1 % de chances le 1er avril : la publicité), 75 %,
   défaite ; Full Fandom : attaqué (fin de la phase passive), laissé tranquille (départ), seconde phase (enfouissement).
 
+### Supreme Cryogen (04/12, `Content/NPCs/SupremeCryogen/SupremeCryogen.cs`)
+
+- Pages Supreme Cryogen, Challenges et Endings : « dieu des Cryogen », boss final optionnel de la route élémentaire (après
+  le Genesis event), après le Moon Lord et avant Providence ; l'ancien Cryogen (image 1.1.5.0948) entouré d'éclats ;
+  {{dv|110 000|130 000|140 880}} PV ; fait venir deux clones de Cryogen à la fois, Pathogen et Scramodogen ; une fois les
+  clones morts, chaque éclat a 25 000 PV ; tous détruits, il vole très vite ; butin : Soul of Cryogen, Cryogenic Staff,
+  150 pièces d'or, succès « its freezing ».
+- [choix] Invocation (la page n'en parle pas) : la Cryo Key dans la neige, la nuit, après le Moon Lord et l'Elemental Ending
+  (`GenesisEvent.Completed`), à la place de Cryogen (même détour que Scramodogen).
+- [choix] 4 éclats (PNJ de 25 000 PV qui tournent autour de lui, invulnérables tant que les clones vivent) ; Supreme
+  Cryogen invulnérable tant qu'il reste un clone ou un éclat ; les clones gardent leur propre IA (pas de vol en cercle).
+  Attaques : anneaux de 8 éclats (clones), éventails de 5 éclats qui accélèrent et anneaux de 16 (éclats), puis 5 ruées en
+  semant des éclats de côté, anneau de 20 et pause ; Frostburn ; 50 de défense, 150 au contact, éclats {{dv|90|110|125|140}} ;
+  musique Frost Moon ; Super Healing Potion ; succès = message au premier kill (pas de succès de ce nom dans Calamity).
+- [technique] Image du wiki réduite de moitié (agrandie x2) et découpée : noyau (PNJ) et un éclat (PNJ éclat et projectile).
+- [choix, à valider] Taming (absent de la page) : le mener dans l'Underworld.
+- Pas fait : Supreme Calamitas « après Supreme Cryogen » (page Supreme Calamitas).
+
 ### Scramodogen (04/12, `Content/NPCs/Scramodogen/Scramodogen.cs`)
 
 - Pages Scramodogen, Scramodogens soul et Challenges : Cryogen vert entouré d'éclats verts, 15 000 PV, 45 de défense,
