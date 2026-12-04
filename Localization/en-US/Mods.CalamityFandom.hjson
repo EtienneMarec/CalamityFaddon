@@ -10369,6 +10369,22 @@ NPCs: {
 		DisplayName: Distortion Essence Sphere
 		Bestiary: A sphere of distorted cosmic essence that guards the empowered Martian invasion, escorted by Cosmic Guardians.
 	}
+
+	PrimordialIceSpawn: {
+		DisplayName: Primordial Ice Spawn
+	}
+	PrimordialHellSpawn: {
+		DisplayName: Primordial Hell Spawn
+	}
+	PrimordialWitherSpawn: {
+		DisplayName: Primordial Wither Spawn
+	}
+	PrimordialImpactSpawn: {
+		DisplayName: Primordial Impact Spawn
+	}
+	PrimordialLightSpawn: {
+		DisplayName: Primordial Light Spawn
+	}
 }
 
 Proficiency: {

@@ -1202,7 +1202,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Dark Statis — addon: Catalyst
 - [ ] Detonating Flame
 - [x] Distortion Essence Sphere — addon: Deimos, the Starborn Princess
-- [ ] Elemental Spawns — addon: Deimos, the Starborn Princess
+- [x] Elemental Spawns — addon: Deimos, the Starborn Princess
 - [x] Fat Blighted Eye — addon: Calamity: Community Remix
 - [x] Floating Biomass — addon: Calamity: Community Remix
 - [x] Gilded Spirit

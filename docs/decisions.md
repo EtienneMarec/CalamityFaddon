@@ -4826,6 +4826,27 @@ Page Martian Madness (addon Deimos). Les deux modes. Après The Starborn Moth se
   s'arrêterait aux kills) ; points et vague envoyés avec les données du monde.
 - Pas fait : le filtre rouge du ciel (Notes) ; la musique « Martian Madness » (Trivia, absente du jeu : celle de Terraria).
 
+### Elemental Spawns (04/12, `Content/NPCs/ElementalSpawns/ElementalSpawns.cs`)
+
+Page Elemental Spawns (addon Deimos), cinq variantes en infobox secondaires. Les deux modes.
+- Valeurs de la page : PV, défense, DR, dégâts, argent, debuffs de contact et leurs chances, durées 2 s (3 s en Death),
+  immunités, biomes, attaques (croix de 4 / 6 Ice Blasts, Brimstone Hellblasts, 2 / 3 missiles de peste, charges, Holy
+  Flames à tête chercheuse), éléments et butin des infobox.
+- **[choix]** Apparition : après le Moon Lord (« Godseeker Mode »), poids 0,04 dans ses biomes, hors zone sûre et hors
+  invasion. Ice : Ocean, Snow, Sunken Sea, Frozen Hell ; Hell : Underworld, Crimson, Corruption, Brimstone Crag ;
+  Wither : Jungle, Sulphurous Sea, Abyss ; Impact : Dungeon, Desert (The Exosphere n'existe pas) ; Light : Hallow,
+  Space (ciel), Astral Infection.
+- **[choix]** Vol : plane à ~15 blocs au-dessus du joueur en se balançant ; l'Impact poursuit à 14 et charge à 22
+  toutes les 2,5 s. Attaques : Ice toutes les 3 s (Ice Blasts droits), Hell toutes les 2 s, Wither toutes les 4 s (Plague
+  Homing Missiles du Plaguebringer Goliath, au plus 6), Light toutes les 2,5 s (3 HolyFire2 de Providence en éventail).
+  Projectiles à la moitié des dégâts de contact, seulement à moins de 60 blocs.
+- **[choix]** Sprites du wiki à leur taille (20 x 28), lumière de la couleur de l'élément.
+- **[choix]** Éléments : `gen_elements.py` lit désormais les infobox de PNJ secondaires des pages de groupe (champ
+  `name`) quand ce nom n'a pas déjà ses propres valeurs : 143 variantes du wiki (segments de vers, Catastrophe, Anahita,
+  Profaned Guardians, Exo Mechs, Brimstone Heart...) reçoivent leurs résistances / vulnérabilités, donc aussi
+  l'immunité aux debuffs de statut des éléments résistés (règle du système). Les noms qui ne correspondent à aucun PNJ
+  en jeu restent dans `reports/elements_missing.md`.
+
 ### Crabulon : apparition et phase passive (04/12, `Content/NPCs/MushroomElemental/`, `Common/NPCs/CrabulonPassive.cs`)
 
 Pages Crabulon (Spawn, Behavior), Mushroom Elemental et Mushy.

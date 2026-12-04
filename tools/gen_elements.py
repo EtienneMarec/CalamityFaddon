@@ -15,7 +15,7 @@ import re
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from wiki_index import ROOT, has_mode, pick_mode  # noqa: E402
+from wiki_index import ROOT, OUR_MAIN, INFOBOX_RE, extract_template, split_params, has_mode, pick_mode  # noqa: E402
 
 OUT = os.path.join(ROOT, "WikiData", "elements.json")
 REPORT = os.path.join(ROOT, "reports", "elements.md")
@@ -94,6 +94,33 @@ def main():
                 full_npcs[page["title"]] = per_mode["fandom"]
             if (page["title"] in npcs or page["title"] in full_npcs) and name != page["title"]:
                 infobox_names.append((name, page["title"]))
+
+    # Variantes : infobox de PNJ secondaires d'une page de groupe (« Elemental Spawns » -> Primordial Ice Spawn...),
+    # chacune avec son « name ». Seulement pour des noms qui n'ont pas déjà leurs propres valeurs.
+    variants = 0
+    for page in index.values():
+        if page.get("kind") != "content" or not page.get("infobox", "").startswith("npc"):
+            continue
+        path = os.path.join(OUR_MAIN, page["file"])
+        if not os.path.exists(path):
+            continue
+        text = open(path, encoding="utf-8", errors="replace").read()
+        boxes = list(INFOBOX_RE.finditer(text))[1:]
+        for m in boxes:
+            box_name, params = split_params(extract_template(text, m.start()))
+            name = re.sub(r"\s+", " ", re.sub(r"<[^>]*>|\[\[|\]\]", "", params.get("name", ""))).strip()
+            if not box_name.lower().startswith("npc") or not name or name in npcs or name in full_npcs:
+                continue
+            fields = {k: pick_mode(v, "plus") for k, v in params.items()}
+            resist, bad1 = values(fields, "resistant")
+            vuln, bad2 = values(fields, "vulnerable")
+            rejected.update(bad1 + bad2)
+            both = set(resist) & set(vuln)
+            entry = {"resistant": [e for e in resist if e not in both], "vulnerable": [e for e in vuln if e not in both]}
+            if entry["resistant"] or entry["vulnerable"]:
+                npcs[name] = entry
+                variants += 1
+    print(f"{variants} variantes ajoutées")
 
     # Alias : le jeu nomme parfois autrement (« Signus » pour « Signus, Envoy of the Devourer ») ; on ajoute les
     # redirections du wiki et les alias manuels de tools/glossary.json, sans écraser une vraie page.

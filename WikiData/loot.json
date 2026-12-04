@@ -17903,28 +17903,7 @@
   "XP-00 Hypnos": [
    "Aergia Neuron",
    "Hypnos",
-   "XP-00 Hypnos Aergia Neuron",
-   "XP-00 Hypnos Plug"
-  ],
-  "Aquatic Scourge": [
-   "Aquatic Scourge Body",
-   "Aquatic Scourge Head",
-   "Aquatic Scourge Tail"
-  ],
-  "Armored Digger": [
-   "Armored Digger Body",
-   "Armored Digger Head",
-   "Armored Digger Tail"
-  ],
-  "Goozma": [
-   "Asgeliath Vassal",
-   "Crimglop Vassal",
-   "Crimuwular Slom",
-   "Divingoop Vassal",
-   "Ebonmuck Vassal",
-   "Gelrrupt Palagel",
-   "Glurpy Glop",
-   "Gragathoth"
+   "XP-00 Hypnos Aergia Neuron"
   ],
   "The Wall of Bronze": [
    "Bronze Claw",
@@ -17938,7 +17917,6 @@
    "Calamitas Doppelganger",
    "Calamitas2",
    "Cataclysm",
-   "Catastrophe",
    "Clonelamitas"
   ],
   "Brimstone Elemental": [
@@ -17959,13 +17937,14 @@
   "Crabulon": [
    "Crab Shroom"
   ],
-  "Cryogen": [
-   "Cryogen's Shield"
+  "Goozma": [
+   "Crimuwular Slom",
+   "Gelrrupt Palagel",
+   "Glurpy Glop",
+   "Gragathoth"
   ],
   "The Derellect": [
-   "Derellect Plug",
-   "Derellect",
-   "Signal Drone"
+   "Derellect"
   ],
   "Tempest Toddler": [
    "Draconic Swarmer"
@@ -17986,26 +17965,14 @@
    "Light Cluster",
    "Light Floater",
    "Light Pod",
-   "Light Portal",
    "Light Slime"
-  ],
-  "Acidsighter": [
-   "Mutated Eye"
-  ],
-  "Exodygen": [
-   "Omega Sighter"
   ],
   "The Plaguebringer Goliath": [
    "PBG",
-   "Plague Homing Missile",
-   "Plague Mine",
    "Plaguebringer Goliath"
   ],
   "Rotdog": [
    "Pitbull"
-  ],
-  "Plague Charger": [
-   "Plague Bee"
   ],
   "Plaguebringer": [
    "Plaguebringer Shade"

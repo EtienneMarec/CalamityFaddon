@@ -1199,6 +1199,18 @@ namespace CalamityFandom.Common.Debug
                 && Common.Events.MartianWaves.Thresholds.Length == 12, "Martian Madness d'après la Moth : 12 vagues, ennemis chargés");
             Expect(Common.Events.MartianWaves.PointsFor(Common.Events.MartianWaves.DES) == 18 && Common.Events.MartianWaves.PointsFor(Common.Events.MartianWaves.Mechawyrm) == 25,
                 "Martian Madness : la sphère vaut 18 points, le Mechawyrm 25 (vagues 5 et 8)");
+            // Elemental Spawns (04/12) : cinq variantes trouvées par leur nom, éléments des infobox secondaires, butin du wiki
+            {
+                int ice = ModContent.NPCType<Content.NPCs.ElementalSpawns.PrimordialIceSpawn>();
+                int light = ModContent.NPCType<Content.NPCs.ElementalSpawns.PrimordialLightSpawn>();
+                Expect(WikiNames.FindNPCs("Primordial Ice Spawn").Contains(ice), "Primordial Ice Spawn trouvé par son nom");
+                Expect(ElementData.NPCAffinity.TryGetValue(ice, out var iceRow) && iceRow[(int)Element.Cold] < 0 && iceRow[(int)Element.Fire] > 0,
+                    "Primordial Ice Spawn : résiste au froid, vulnérable au feu (infobox secondaire)");
+                Expect(ElementData.NPCAffinity.TryGetValue(light, out var lightRow) && lightRow[(int)Element.Holy] < 0 && lightRow[(int)Element.Unholy] > 0,
+                    "Primordial Light Spawn : résiste au sacré, vulnérable à l'impie");
+                Expect(WikiLoot.Added.Any(a => a.npc == ice && a.what.Contains("Core of Eleum")), "le Primordial Ice Spawn lâche des Core of Eleum");
+                Expect(WikiLoot.Added.Any(a => a.npc == light && a.what.Contains("Orb of Law")), "le Primordial Light Spawn lâche des Orb of Law");
+            }
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");

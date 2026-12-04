@@ -1652,6 +1652,18 @@ Lot du 04/12 (90) : Martian Distress Beacon (après avoir vaincu The Starborn Mo
       portail au-dessus du joueur, Empyreon 6 s plus tard ; sa mort termine l'événement
 - [ ] Vagues 10 / 11 : la sphère et le ver reviennent avec moins de vie ; pas d'autres apparitions pendant qu'ils sont là
 
+## 121. Lot du 04/12 (91) : Elemental Spawns
+
+`/wikispawn` : Primordial Ice Spawn, Primordial Hell Spawn, Primordial Wither Spawn
+`/wikispawn` : Primordial Impact Spawn, Primordial Light Spawn
+
+- [ ] Petits cristaux volants (7 500 / 15 000 PV, 35 défense) qui planent au-dessus du joueur
+- [ ] Ice : croix de 4 Ice Blasts (6 en Death) ; Hell : Brimstone Hellblasts ; Wither : 2 missiles de peste (3 en Death) ;
+      Impact : poursuite et charges, Armor Crunch ; Light : 3 Holy Flames qui suivent
+- [ ] Butin : 3 à 5 de chaque matériau (Ice : Core of Eleum + Orb of Myst...) ; après le Moon Lord dans leurs biomes
+- [ ] Éléments (bulle des dégâts) : l'Ice résiste au froid et craint le feu ; vérifier aussi un segment de ver
+      (Aquatic Scourge Body) qui a maintenant ses éléments
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (03/12) **Town Slimes** : la page dit « three / {{fantag}} six » sans dire lesquels sont d'un addon. Les six sont

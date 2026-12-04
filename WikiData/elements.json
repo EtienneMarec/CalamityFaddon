@@ -8150,6 +8150,1574 @@
     "Poison",
     "Slash"
    ]
+  },
+  "Mutated Eye": {
+   "resistant": [
+    "Poison",
+    "Unholy"
+   ],
+   "vulnerable": [
+    "Fire",
+    "Stab"
+   ]
+  },
+  "Adult Eidolon Wyrm Head": {
+   "resistant": [
+    "Dark",
+    "Slash",
+    "Magic",
+    "Water",
+    "Cold",
+    "Machine"
+   ],
+   "vulnerable": [
+    "Fire",
+    "Stab",
+    "Unholy"
+   ]
+  },
+  "Adult Eidolon Wyrm Body": {
+   "resistant": [
+    "Dark",
+    "Slash",
+    "Magic",
+    "Water",
+    "Cold",
+    "Machine"
+   ],
+   "vulnerable": [
+    "Fire",
+    "Stab",
+    "Unholy"
+   ]
+  },
+  "Adult Eidolon Wyrm Tail": {
+   "resistant": [
+    "Dark",
+    "Slash",
+    "Magic",
+    "Water",
+    "Cold"
+   ],
+   "vulnerable": [
+    "Fire",
+    "Stab",
+    "Unholy"
+   ]
+  },
+  "Light Portal": {
+   "resistant": [
+    "Holy"
+   ],
+   "vulnerable": []
+  },
+  "Aquatic Scourge Head": {
+   "resistant": [
+    "Water",
+    "Poison",
+    "Fire"
+   ],
+   "vulnerable": [
+    "Slash",
+    "Stab",
+    "Cold"
+   ]
+  },
+  "Aquatic Scourge Body": {
+   "resistant": [
+    "Water",
+    "Poison",
+    "Fire"
+   ],
+   "vulnerable": [
+    "Slash",
+    "Stab",
+    "Cold"
+   ]
+  },
+  "Aquatic Scourge Tail": {
+   "resistant": [
+    "Water",
+    "Poison",
+    "Fire"
+   ],
+   "vulnerable": [
+    "Slash",
+    "Stab",
+    "Cold"
+   ]
+  },
+  "Armored Digger Head": {
+   "resistant": [
+    "Poison",
+    "Cold",
+    "Magic"
+   ],
+   "vulnerable": [
+    "Water",
+    "Fire"
+   ]
+  },
+  "Armored Digger Body": {
+   "resistant": [
+    "Poison",
+    "Cold",
+    "Magic"
+   ],
+   "vulnerable": [
+    "Water",
+    "Fire"
+   ]
+  },
+  "Armored Digger Tail": {
+   "resistant": [
+    "Poison",
+    "Cold",
+    "Magic"
+   ],
+   "vulnerable": [
+    "Water",
+    "Fire"
+   ]
+  },
+  "Astral Deus Head": {
+   "resistant": [
+    "Poison",
+    "Magic",
+    "Dark",
+    "Holy"
+   ],
+   "vulnerable": [
+    "Cold",
+    "Unholy",
+    "Slash",
+    "Stab"
+   ]
+  },
+  "Astral Deus Body": {
+   "resistant": [
+    "Poison",
+    "Magic",
+    "Dark",
+    "Holy"
+   ],
+   "vulnerable": [
+    "Cold",
+    "Unholy",
+    "Slash",
+    "Stab"
+   ]
+  },
+  "Astral Deus Tail": {
+   "resistant": [
+    "Poison",
+    "Magic",
+    "Dark",
+    "Holy"
+   ],
+   "vulnerable": [
+    "Cold",
+    "Unholy",
+    "Slash",
+    "Stab"
+   ]
+  },
+  "Catastrophe": {
+   "resistant": [
+    "Fire",
+    "Unholy",
+    "Magic",
+    "Slash"
+   ],
+   "vulnerable": [
+    "Water",
+    "Holy",
+    "Stab"
+   ]
+  },
+  "Spazmatyzm 2.0": {
+   "resistant": [
+    "Fire",
+    "Unholy",
+    "Magic",
+    "Stab"
+   ],
+   "vulnerable": [
+    "Water",
+    "Holy",
+    "Slash"
+   ]
+  },
+  "Cosmic Guardian Head": {
+   "resistant": [
+    "Magic",
+    "Poison",
+    "Dark"
+   ],
+   "vulnerable": [
+    "Slash"
+   ]
+  },
+  "Cosmic Guardian Body": {
+   "resistant": [
+    "Magic",
+    "Poison",
+    "Dark"
+   ],
+   "vulnerable": [
+    "Slash"
+   ]
+  },
+  "Cosmic Guardian Tail": {
+   "resistant": [
+    "Magic",
+    "Poison",
+    "Dark"
+   ],
+   "vulnerable": [
+    "Slash"
+   ]
+  },
+  "Topaz Crawler": {
+   "resistant": [],
+   "vulnerable": [
+    "Machine",
+    "Smash"
+   ]
+  },
+  "Amethyst Crawler": {
+   "resistant": [],
+   "vulnerable": [
+    "Machine",
+    "Smash"
+   ]
+  },
+  "Sapphire Crawler": {
+   "resistant": [],
+   "vulnerable": [
+    "Machine",
+    "Smash"
+   ]
+  },
+  "Emerald Crawler": {
+   "resistant": [],
+   "vulnerable": [
+    "Machine",
+    "Smash"
+   ]
+  },
+  "Ruby Crawler": {
+   "resistant": [],
+   "vulnerable": [
+    "Machine",
+    "Smash"
+   ]
+  },
+  "Diamond Crawler": {
+   "resistant": [],
+   "vulnerable": [
+    "Machine",
+    "Smash"
+   ]
+  },
+  "Amber Crawler": {
+   "resistant": [],
+   "vulnerable": [
+    "Machine",
+    "Smash"
+   ]
+  },
+  "Crystal Crawler": {
+   "resistant": [],
+   "vulnerable": [
+    "Machine",
+    "Smash"
+   ]
+  },
+  "Cryocore": {
+   "resistant": [
+    "Cold"
+   ],
+   "vulnerable": [
+    "Fire",
+    "Machine"
+   ]
+  },
+  "Cryogen's Shield": {
+   "resistant": [
+    "Cold",
+    "Water",
+    "Slash"
+   ],
+   "vulnerable": [
+    "Fire",
+    "Magic",
+    "Unholy"
+   ]
+  },
+  "Cyrogen's Shield": {
+   "resistant": [
+    "Cold",
+    "Water",
+    "Slash"
+   ],
+   "vulnerable": [
+    "Fire",
+    "Magic",
+    "Unholy"
+   ]
+  },
+  "Desert Scourge Head": {
+   "resistant": [
+    "Fire"
+   ],
+   "vulnerable": [
+    "Water",
+    "Stab"
+   ]
+  },
+  "Desert Scourge Body": {
+   "resistant": [
+    "Fire"
+   ],
+   "vulnerable": [
+    "Water",
+    "Slash"
+   ]
+  },
+  "Desert Scourge Tail": {
+   "resistant": [
+    "Fire"
+   ],
+   "vulnerable": [
+    "Water",
+    "Slash"
+   ]
+  },
+  "Desert Nuisance Head": {
+   "resistant": [
+    "Fire"
+   ],
+   "vulnerable": [
+    "Water",
+    "Stab"
+   ]
+  },
+  "Desert Nuisance Body": {
+   "resistant": [
+    "Fire"
+   ],
+   "vulnerable": [
+    "Water",
+    "Slash"
+   ]
+  },
+  "Desert Nuisance Tail": {
+   "resistant": [
+    "Fire"
+   ],
+   "vulnerable": [
+    "Water",
+    "Slash"
+   ]
+  },
+  "Eidolon Wyrm Head": {
+   "resistant": [
+    "Dark",
+    "Slash",
+    "Magic",
+    "Water",
+    "Cold",
+    "Machine"
+   ],
+   "vulnerable": [
+    "Fire",
+    "Stab",
+    "Unholy"
+   ]
+  },
+  "Eidolon Wyrm Body": {
+   "resistant": [
+    "Dark",
+    "Slash",
+    "Magic",
+    "Water",
+    "Cold",
+    "Machine"
+   ],
+   "vulnerable": [
+    "Fire",
+    "Stab",
+    "Unholy"
+   ]
+  },
+  "Eidolon Wyrm Tail": {
+   "resistant": [
+    "Dark",
+    "Slash",
+    "Magic",
+    "Water",
+    "Cold",
+    "Machine"
+   ],
+   "vulnerable": [
+    "Fire",
+    "Stab",
+    "Unholy"
+   ]
+  },
+  "Primordial Ice Spawn": {
+   "resistant": [
+    "Cold",
+    "Water"
+   ],
+   "vulnerable": [
+    "Fire"
+   ]
+  },
+  "Primordial Hell Spawn": {
+   "resistant": [
+    "Fire",
+    "Unholy"
+   ],
+   "vulnerable": [
+    "Water",
+    "Holy"
+   ]
+  },
+  "Primordial Wither Spawn": {
+   "resistant": [
+    "Poison",
+    "Dark"
+   ],
+   "vulnerable": []
+  },
+  "Primordial Impact Spawn": {
+   "resistant": [
+    "Stab",
+    "Slash"
+   ],
+   "vulnerable": [
+    "Magic"
+   ]
+  },
+  "Primordial Light Spawn": {
+   "resistant": [
+    "Magic",
+    "Holy"
+   ],
+   "vulnerable": [
+    "Unholy"
+   ]
+  },
+  "Omega Sighter": {
+   "resistant": [
+    "Holy",
+    "Poison"
+   ],
+   "vulnerable": [
+    "Fire",
+    "Stab",
+    "Water"
+   ]
+  },
+  "Gilded Spirit": {
+   "resistant": [
+    "Dark",
+    "Holy"
+   ],
+   "vulnerable": [
+    "Cold",
+    "Magic"
+   ]
+  },
+  "Glistening Spirit": {
+   "resistant": [
+    "Dark",
+    "Holy",
+    "Slash"
+   ],
+   "vulnerable": [
+    "Cold",
+    "Magic"
+   ]
+  },
+  "Glacier": {
+   "resistant": [
+    "Cold"
+   ],
+   "vulnerable": [
+    "Fire",
+    "Slash"
+   ]
+  },
+  "Ebonmuck Vassal": {
+   "resistant": [
+    "Unholy",
+    "Poison",
+    "Slash"
+   ],
+   "vulnerable": [
+    "Holy",
+    "Water",
+    "Stab"
+   ]
+  },
+  "Asgeliath Vassal": {
+   "resistant": [
+    "Magic",
+    "Poison",
+    "Slash"
+   ],
+   "vulnerable": [
+    "Holy",
+    "Water",
+    "Stab"
+   ]
+  },
+  "Crimglop Vassal": {
+   "resistant": [
+    "Unholy",
+    "Poison",
+    "Slash"
+   ],
+   "vulnerable": [
+    "Holy",
+    "Water",
+    "Stab"
+   ]
+  },
+  "Divingoop Vassal": {
+   "resistant": [
+    "Holy",
+    "Poison",
+    "Slash"
+   ],
+   "vulnerable": [
+    "Unholy",
+    "Water",
+    "Stab"
+   ]
+  },
+  "Servant of Goozma": {
+   "resistant": [
+    "Cold",
+    "Dark"
+   ],
+   "vulnerable": [
+    "Fire",
+    "Stab"
+   ]
+  },
+  "Goozma Neuron": {
+   "resistant": [
+    "Cold",
+    "Dark"
+   ],
+   "vulnerable": [
+    "Fire",
+    "Stab"
+   ]
+  },
+  "Gulper Eel Head": {
+   "resistant": [
+    "Water",
+    "Dark"
+   ],
+   "vulnerable": [
+    "Slash",
+    "Poison",
+    "Cold"
+   ]
+  },
+  "Gulper Eel Body": {
+   "resistant": [
+    "Water",
+    "Dark"
+   ],
+   "vulnerable": [
+    "Slash",
+    "Poison",
+    "Cold"
+   ]
+  },
+  "Gulper Eel Tail": {
+   "resistant": [
+    "Water",
+    "Dark"
+   ],
+   "vulnerable": [
+    "Slash",
+    "Poison",
+    "Cold"
+   ]
+  },
+  "Hiveling": {
+   "resistant": [
+    "Poison",
+    "Magic"
+   ],
+   "vulnerable": [
+    "Water",
+    "Cold"
+   ]
+  },
+  "Conquest": {
+   "resistant": [
+    "Magic",
+    "Water",
+    "Holy"
+   ],
+   "vulnerable": [
+    "Fire",
+    "Poison",
+    "Unholy"
+   ]
+  },
+  "War": {
+   "resistant": [
+    "Fire",
+    "Poison",
+    "Dark",
+    "Holy"
+   ],
+   "vulnerable": [
+    "Cold",
+    "Magic",
+    "Unholy"
+   ]
+  },
+  "Famine": {
+   "resistant": [
+    "Cold",
+    "Dark",
+    "Holy"
+   ],
+   "vulnerable": [
+    "Magic",
+    "Water",
+    "Unholy"
+   ]
+  },
+  "Death": {
+   "resistant": [
+    "Poison",
+    "Stab",
+    "Magic",
+    "Holy"
+   ],
+   "vulnerable": [
+    "Cold",
+    "Fire",
+    "Unholy"
+   ]
+  },
+  "Horseslime Barrier": {
+   "resistant": [
+    "Fire",
+    "Cold",
+    "Poison",
+    "Stab",
+    "Slash",
+    "Magic",
+    "Dark",
+    "Water",
+    "Holy",
+    "Unholy"
+   ],
+   "vulnerable": []
+  },
+  "Horseslime Apparition": {
+   "resistant": [
+    "Holy"
+   ],
+   "vulnerable": [
+    "Unholy"
+   ]
+  },
+  "Lav'e Rugamarius Head": {
+   "resistant": [
+    "Fire",
+    "Water",
+    "Poison",
+    "Magic",
+    "Stab",
+    "Dark",
+    "Unholy"
+   ],
+   "vulnerable": [
+    "Cold",
+    "Slash",
+    "Holy"
+   ]
+  },
+  "Lav'e Rugamarius Body": {
+   "resistant": [
+    "Fire",
+    "Water",
+    "Poison",
+    "Magic",
+    "Stab",
+    "Dark",
+    "Unholy"
+   ],
+   "vulnerable": [
+    "Cold",
+    "Slash",
+    "Holy"
+   ]
+  },
+  "Lav'e Rugamarius Tail": {
+   "resistant": [
+    "Fire",
+    "Water",
+    "Poison",
+    "Magic",
+    "Stab",
+    "Dark",
+    "Unholy"
+   ],
+   "vulnerable": [
+    "Cold",
+    "Slash",
+    "Holy"
+   ]
+  },
+  "The Leviathan": {
+   "resistant": [
+    "Water",
+    "Cold",
+    "Dark"
+   ],
+   "vulnerable": [
+    "Fire",
+    "Stab",
+    "Unholy",
+    "Machine"
+   ]
+  },
+  "Anahita": {
+   "resistant": [
+    "Water",
+    "Cold"
+   ],
+   "vulnerable": [
+    "Fire",
+    "Slash",
+    "Unholy",
+    "Machine"
+   ]
+  },
+  "Ice Shield": {
+   "resistant": [
+    "Water",
+    "Cold"
+   ],
+   "vulnerable": [
+    "Fire",
+    "Stab"
+   ]
+  },
+  "Mechawyrm Head": {
+   "resistant": [
+    "Magic",
+    "Cold",
+    "Fire"
+   ],
+   "vulnerable": [
+    "Unholy"
+   ]
+  },
+  "Mechawyrm Body": {
+   "resistant": [
+    "Magic",
+    "Cold",
+    "Fire"
+   ],
+   "vulnerable": [
+    "Unholy"
+   ]
+  },
+  "Mechawyrm Tail": {
+   "resistant": [
+    "Magic",
+    "Cold",
+    "Fire"
+   ],
+   "vulnerable": [
+    "Unholy"
+   ]
+  },
+  "Oarfish Head": {
+   "resistant": [
+    "Water",
+    "Dark",
+    "Fire"
+   ],
+   "vulnerable": [
+    "Cold",
+    "Poison",
+    "Machine"
+   ]
+  },
+  "Oarfish Body": {
+   "resistant": [
+    "Water",
+    "Dark",
+    "Fire"
+   ],
+   "vulnerable": [
+    "Cold",
+    "Poison",
+    "Machine"
+   ]
+  },
+  "Oarfish Tail": {
+   "resistant": [
+    "Water",
+    "Dark",
+    "Fire"
+   ],
+   "vulnerable": [
+    "Cold",
+    "Poison",
+    "Machine"
+   ]
+  },
+  "Phantom Spirit": {
+   "resistant": [
+    "Dark",
+    "Water"
+   ],
+   "vulnerable": [
+    "Holy"
+   ]
+  },
+  "Plague Seeker": {
+   "resistant": [
+    "Poison",
+    "Dark"
+   ],
+   "vulnerable": [
+    "Fire",
+    "Water"
+   ]
+  },
+  "Plague Bee": {
+   "resistant": [
+    "Poison",
+    "Dark"
+   ],
+   "vulnerable": [
+    "Fire",
+    "Water"
+   ]
+  },
+  "Necroghast": {
+   "resistant": [
+    "Dark",
+    "Cold",
+    "Poison"
+   ],
+   "vulnerable": [
+    "Holy",
+    "Slash"
+   ]
+  },
+  "Necroplasm": {
+   "resistant": [
+    "Dark",
+    "Cold",
+    "Poison"
+   ],
+   "vulnerable": [
+    "Holy",
+    "Slash"
+   ]
+  },
+  "Polterghast Hook": {
+   "resistant": [
+    "Dark"
+   ],
+   "vulnerable": [
+    "Holy"
+   ]
+  },
+  "Phantom": {
+   "resistant": [
+    "Dark"
+   ],
+   "vulnerable": [
+    "Holy"
+   ]
+  },
+  "Astigmageddon": {
+   "resistant": [
+    "Unholy",
+    "Magic",
+    "Fire"
+   ],
+   "vulnerable": [
+    "Dark",
+    "Stab"
+   ]
+  },
+  "Exotrexia": {
+   "resistant": [
+    "Unholy",
+    "Cold"
+   ],
+   "vulnerable": [
+    "Fire",
+    "Stab",
+    "Dark"
+   ]
+  },
+  "Conjunctivirus": {
+   "resistant": [
+    "Unholy",
+    "Poison",
+    "Fire"
+   ],
+   "vulnerable": [
+    "Holy",
+    "Stab",
+    "Dark",
+    "Water"
+   ]
+  },
+  "Cataractacomb": {
+   "resistant": [
+    "Unholy",
+    "Dark",
+    "Fire"
+   ],
+   "vulnerable": [
+    "Stab",
+    "Magic"
+   ]
+  },
+  "The Proflamed Guardian": {
+   "resistant": [
+    "Holy",
+    "Fire",
+    "Dark"
+   ],
+   "vulnerable": [
+    "Magic",
+    "Unholy"
+   ]
+  },
+  "The Guardian Archer": {
+   "resistant": [
+    "Holy",
+    "Fire",
+    "Dark"
+   ],
+   "vulnerable": [
+    "Magic",
+    "Unholy"
+   ]
+  },
+  "The Guardian Defender": {
+   "resistant": [
+    "Holy",
+    "Fire",
+    "Dark"
+   ],
+   "vulnerable": [
+    "Magic",
+    "Unholy"
+   ]
+  },
+  "The Guardian Healer": {
+   "resistant": [
+    "Holy",
+    "Fire",
+    "Dark"
+   ],
+   "vulnerable": [
+    "Magic",
+    "Unholy"
+   ]
+  },
+  "Profaned Guardian": {
+   "resistant": [
+    "Holy",
+    "Fire",
+    "Dark"
+   ],
+   "vulnerable": [
+    "Magic",
+    "Unholy"
+   ]
+  },
+  "Chaos Construct": {
+   "resistant": [
+    "Dark",
+    "Slash"
+   ],
+   "vulnerable": [
+    "Holy",
+    "Stab"
+   ]
+  },
+  "Sea Serpent Head": {
+   "resistant": [],
+   "vulnerable": [
+    "Machine"
+   ]
+  },
+  "Sea Serpent Tail": {
+   "resistant": [],
+   "vulnerable": [
+    "Machine"
+   ]
+  },
+  "Sea Serpent Body 1": {
+   "resistant": [],
+   "vulnerable": [
+    "Machine"
+   ]
+  },
+  "Sea Serpent Body 2": {
+   "resistant": [],
+   "vulnerable": [
+    "Machine"
+   ]
+  },
+  "Sea Serpent Body 3": {
+   "resistant": [],
+   "vulnerable": [
+    "Machine"
+   ]
+  },
+  "Brimstone Heart": {
+   "resistant": [
+    "Fire",
+    "Unholy"
+   ],
+   "vulnerable": [
+    "Cold",
+    "Stab",
+    "Holy"
+   ]
+  },
+  "Soul Seeker": {
+   "resistant": [
+    "Fire",
+    "Dark",
+    "Unholy"
+   ],
+   "vulnerable": [
+    "Cold",
+    "Water",
+    "Holy"
+   ]
+  },
+  "Supreme Catastrophe": {
+   "resistant": [
+    "Fire",
+    "Dark",
+    "Unholy",
+    "Wind"
+   ],
+   "vulnerable": [
+    "Cold",
+    "Water",
+    "Holy"
+   ]
+  },
+  "Supreme Cataclysm": {
+   "resistant": [
+    "Fire",
+    "Dark",
+    "Unholy",
+    "Wind"
+   ],
+   "vulnerable": [
+    "Cold",
+    "Water",
+    "Holy"
+   ]
+  },
+  "Melt Blob": {
+   "resistant": [
+    "Unholy",
+    "Dark"
+   ],
+   "vulnerable": [
+    "Holy",
+    "Slash"
+   ]
+  },
+  "Molten Creeper": {
+   "resistant": [
+    "Unholy",
+    "Dark"
+   ],
+   "vulnerable": [
+    "Holy"
+   ]
+  },
+  "Beating Flame": {
+   "resistant": [
+    "Unholy",
+    "Dark"
+   ],
+   "vulnerable": [
+    "Holy",
+    "Stab"
+   ]
+  },
+  "Signal Drone": {
+   "resistant": [
+    "Cold",
+    "Poison"
+   ],
+   "vulnerable": [
+    "Water"
+   ]
+  },
+  "Derellect Plug": {
+   "resistant": [
+    "Poison"
+   ],
+   "vulnerable": [
+    "Water"
+   ]
+  },
+  "The Devourer of Gods Head": {
+   "resistant": [
+    "Magic",
+    "Poison",
+    "Dark"
+   ],
+   "vulnerable": [
+    "Slash"
+   ]
+  },
+  "The Devourer of Gods Body": {
+   "resistant": [
+    "Magic",
+    "Poison",
+    "Dark"
+   ],
+   "vulnerable": [
+    "Slash"
+   ]
+  },
+  "The Devourer of Gods Tail": {
+   "resistant": [
+    "Magic",
+    "Poison",
+    "Dark"
+   ],
+   "vulnerable": [
+    "Slash"
+   ]
+  },
+  "XF-09 Ares": {
+   "resistant": [
+    "Cold",
+    "Poison",
+    "Slash",
+    "Machine"
+   ],
+   "vulnerable": [
+    "Magic",
+    "Water",
+    "Fire"
+   ]
+  },
+  "XF-09 Ares Gauss Nuke": {
+   "resistant": [
+    "Cold",
+    "Poison",
+    "Slash",
+    "Machine"
+   ],
+   "vulnerable": [
+    "Magic",
+    "Water",
+    "Fire"
+   ]
+  },
+  "XF-09 Ares Laser Cannon": {
+   "resistant": [
+    "Cold",
+    "Poison",
+    "Slash",
+    "Machine"
+   ],
+   "vulnerable": [
+    "Magic",
+    "Water",
+    "Fire"
+   ]
+  },
+  "XF-09 Ares Plasma Cannon": {
+   "resistant": [
+    "Cold",
+    "Poison",
+    "Slash",
+    "Machine"
+   ],
+   "vulnerable": [
+    "Magic",
+    "Water",
+    "Fire"
+   ]
+  },
+  "XF-09 Ares Tesla Cannon": {
+   "resistant": [
+    "Cold",
+    "Poison",
+    "Slash",
+    "Machine"
+   ],
+   "vulnerable": [
+    "Magic",
+    "Water",
+    "Fire"
+   ]
+  },
+  "XS-01 Artemis": {
+   "resistant": [
+    "Cold",
+    "Poison",
+    "Dark",
+    "Machine"
+   ],
+   "vulnerable": [
+    "Magic",
+    "Water",
+    "Fire",
+    "Stab"
+   ]
+  },
+  "XS-03 Apollo": {
+   "resistant": [
+    "Cold",
+    "Poison",
+    "Dark",
+    "Machine"
+   ],
+   "vulnerable": [
+    "Magic",
+    "Water",
+    "Fire",
+    "Stab"
+   ]
+  },
+  "XM-05 Thanatos Head": {
+   "resistant": [
+    "Cold",
+    "Poison",
+    "Holy",
+    "Machine"
+   ],
+   "vulnerable": [
+    "Magic",
+    "Water",
+    "Slash"
+   ]
+  },
+  "XM-05 Thanatos Body": {
+   "resistant": [
+    "Cold",
+    "Poison",
+    "Holy",
+    "Machine"
+   ],
+   "vulnerable": [
+    "Magic",
+    "Water",
+    "Slash"
+   ]
+  },
+  "XM-05 Thanatos Tail": {
+   "resistant": [
+    "Cold",
+    "Poison",
+    "Holy",
+    "Machine"
+   ],
+   "vulnerable": [
+    "Magic",
+    "Water",
+    "Slash"
+   ]
+  },
+  "Draedon": {
+   "resistant": [
+    "Poison",
+    "Machine"
+   ],
+   "vulnerable": [
+    "Magic",
+    "Water",
+    "Slash",
+    "Stab",
+    "Fire"
+   ]
+  },
+  "Hive Blob": {
+   "resistant": [
+    "Unholy",
+    "Dark"
+   ],
+   "vulnerable": [
+    "Holy",
+    "Slash"
+   ]
+  },
+  "Dank Creeper": {
+   "resistant": [
+    "Unholy",
+    "Dark"
+   ],
+   "vulnerable": [
+    "Holy"
+   ]
+  },
+  "Dark Heart": {
+   "resistant": [
+    "Unholy",
+    "Dark"
+   ],
+   "vulnerable": [
+    "Holy",
+    "Stab"
+   ]
+  },
+  "John Wulfrum": {
+   "resistant": [
+    "Poison",
+    "Stab",
+    "Machine"
+   ],
+   "vulnerable": [
+    "Fire",
+    "Magic"
+   ]
+  },
+  "Jane Wulfrum": {
+   "resistant": [
+    "Cold",
+    "Machine"
+   ],
+   "vulnerable": [
+    "Fire",
+    "Stab"
+   ]
+  },
+  "The Perforator Hive": {
+   "resistant": [
+    "Unholy",
+    "Dark"
+   ],
+   "vulnerable": [
+    "Holy",
+    "Fire"
+   ]
+  },
+  "The Perforator": {
+   "resistant": [
+    "Unholy",
+    "Dark"
+   ],
+   "vulnerable": [
+    "Holy",
+    "Fire"
+   ]
+  },
+  "Plague Homing Missile": {
+   "resistant": [
+    "Poison",
+    "Dark"
+   ],
+   "vulnerable": [
+    "Fire",
+    "Water"
+   ]
+  },
+  "Plague Mine": {
+   "resistant": [
+    "Poison",
+    "Dark"
+   ],
+   "vulnerable": [
+    "Fire",
+    "Water"
+   ]
+  },
+  "Red mothafucka": {
+   "resistant": [
+    "Unholy",
+    "Poison",
+    "Slash"
+   ],
+   "vulnerable": [
+    "Holy",
+    "Water",
+    "Stab"
+   ]
+  },
+  "Why He Ourple": {
+   "resistant": [
+    "Unholy",
+    "Poison",
+    "Slash"
+   ],
+   "vulnerable": [
+    "Holy",
+    "Water",
+    "Stab"
+   ]
+  },
+  "Slime LOSER": {
+   "resistant": [
+    "Unholy",
+    "Poison",
+    "Slash"
+   ],
+   "vulnerable": [
+    "Holy",
+    "Water",
+    "Stab"
+   ]
+  },
+  "Wulfrum Excavator Head": {
+   "resistant": [
+    "Poison",
+    "Stab",
+    "Machine"
+   ],
+   "vulnerable": [
+    "Fire",
+    "Water"
+   ]
+  },
+  "Wulfrum Excavator Body": {
+   "resistant": [
+    "Poison",
+    "Stab",
+    "Machine"
+   ],
+   "vulnerable": [
+    "Fire",
+    "Water"
+   ]
+  },
+  "Wulfrum Excavator Tail": {
+   "resistant": [
+    "Poison",
+    "Stab",
+    "Machine"
+   ],
+   "vulnerable": [
+    "Fire",
+    "Water"
+   ]
+  },
+  "Wulfrum Megamechwyrm Head": {
+   "resistant": [
+    "Magic",
+    "Poison",
+    "Dark"
+   ],
+   "vulnerable": [
+    "Slash"
+   ]
+  },
+  "Wulfrum Megamechwyrm Body": {
+   "resistant": [
+    "Magic",
+    "Poison",
+    "Dark"
+   ],
+   "vulnerable": [
+    "Slash"
+   ]
+  },
+  "Wulfrum Megamechwyrm Tail": {
+   "resistant": [
+    "Magic",
+    "Poison",
+    "Dark"
+   ],
+   "vulnerable": [
+    "Slash"
+   ]
+  },
+  "XP-00 Hypnos Plug": {
+   "resistant": [
+    "Poison",
+    "Magic"
+   ],
+   "vulnerable": [
+    "Fire",
+    "Slash",
+    "Water"
+   ]
+  },
+  "Yharim Worm Head": {
+   "resistant": [
+    "Cold",
+    "Fire",
+    "Poison",
+    "Stab",
+    "Slash",
+    "Magic",
+    "Dark",
+    "Water",
+    "Unholy",
+    "Acid",
+    "Radioactive",
+    "Wind"
+   ],
+   "vulnerable": [
+    "Holy"
+   ]
+  },
+  "Yharim Worm Body": {
+   "resistant": [
+    "Cold",
+    "Fire",
+    "Poison",
+    "Stab",
+    "Slash",
+    "Magic",
+    "Dark",
+    "Water",
+    "Unholy",
+    "Acid",
+    "Radioactive",
+    "Wind"
+   ],
+   "vulnerable": [
+    "Holy"
+   ]
+  },
+  "Yharim Worm Tail": {
+   "resistant": [
+    "Cold",
+    "Fire",
+    "Poison",
+    "Stab",
+    "Slash",
+    "Magic",
+    "Dark",
+    "Water",
+    "Unholy",
+    "Acid",
+    "Radioactive",
+    "Wind"
+   ],
+   "vulnerable": [
+    "Holy"
+   ]
   }
  },
  "armors": {
@@ -8337,8 +9905,7 @@
   "XP-00 Hypnos": [
    "Aergia Neuron",
    "Hypnos",
-   "XP-00 Hypnos Aergia Neuron",
-   "XP-00 Hypnos Plug"
+   "XP-00 Hypnos Aergia Neuron"
   ],
   "The Amalgam": [
    "Amalgam"
@@ -8370,6 +9937,12 @@
    "Angry Chicken",
    "Fiery Draconid"
   ],
+  "Phantom Spirit": [
+   "Angry Phantom Spirit",
+   "Happy Phantom Spirit",
+   "Phantom Spirit (Polterghast)",
+   "Sad Phantom Spirit"
+  ],
   "Ark of the Cosmos": [
    "AotC"
   ],
@@ -8386,11 +9959,6 @@
    "Siren's Heart",
    "Water Elemental (buff)"
   ],
-  "Aquatic Scourge": [
-   "Aquatic Scourge Body",
-   "Aquatic Scourge Head",
-   "Aquatic Scourge Tail"
-  ],
   "Aquatic Seeker": [
    "Aquatic Seeker Body",
    "Aquatic Seeker Head",
@@ -8401,21 +9969,6 @@
   ],
   "Ares' Exoskeleton": [
    "Ares' Cannons"
-  ],
-  "Armored Digger": [
-   "Armored Digger Body",
-   "Armored Digger Head",
-   "Armored Digger Tail"
-  ],
-  "Goozma": [
-   "Asgeliath Vassal",
-   "Crimglop Vassal",
-   "Crimuwular Slom",
-   "Divingoop Vassal",
-   "Ebonmuck Vassal",
-   "Gelrrupt Palagel",
-   "Glurpy Glop",
-   "Gragathoth"
   ],
   "Abandoned Slime Staff": [
    "Astral Jelly (buff)"
@@ -8515,7 +10068,6 @@
    "Calamitas Doppelganger",
    "Calamitas2",
    "Cataclysm",
-   "Catastrophe",
    "Clonelamitas"
   ],
   "Lashes of Chaos": [
@@ -8601,8 +10153,11 @@
    "Crim slime (buff)",
    "Crim slime (buff)"
   ],
-  "Cryogen": [
-   "Cryogen's Shield"
+  "Goozma": [
+   "Crimuwular Slom",
+   "Gelrrupt Palagel",
+   "Glurpy Glop",
+   "Gragathoth"
   ],
   "Gluelic Blade": [
    "Cutter's Gift"
@@ -8618,12 +10173,6 @@
    "Dank Creeper (buff)",
    "Dank Creeper (minion)"
   ],
-  "The Hive Mind": [
-   "Dank Creeper",
-   "Dark Heart",
-   "Hive Blob",
-   "Hive Mind"
-  ],
   "Cruel Jewel": [
    "Dark Spark"
   ],
@@ -8634,9 +10183,7 @@
    "Depth Blade"
   ],
   "The Derellect": [
-   "Derellect Plug",
-   "Derellect",
-   "Signal Drone"
+   "Derellect"
   ],
   "Tempest Toddler": [
    "Draconic Swarmer"
@@ -8805,6 +10352,9 @@
   "Herring Staff": [
    "Herring (buff)"
   ],
+  "The Hive Mind": [
+   "Hive Mind"
+  ],
   "Ancient Ice Chunk": [
    "Ice Clasper (Buff)"
   ],
@@ -8849,7 +10399,6 @@
    "Light Cluster",
    "Light Floater",
    "Light Pod",
-   "Light Portal",
    "Light Slime"
   ],
   "Garnet": [
@@ -8901,23 +10450,12 @@
   "Graydron": [
    "Murasama"
   ],
-  "Acidsighter": [
-   "Mutated Eye"
-  ],
   "The Mutilator": [
    "Mutilator"
   ],
   "Nanoblack Reaper": [
    "Nanoblack Reaper (Melee)",
    "Nanoblack Reaper (Rogue)"
-  ],
-  "Polterghast": [
-   "Necroghast",
-   "Necroplasm",
-   "Phantom",
-   "Polterghast Hook",
-   "Polterghast (Clone)",
-   "Poltergaster"
   ],
   "Nettlevine Greatbow": [
    "Nettleline Greatbow"
@@ -8929,16 +10467,11 @@
   "The Obliterator": [
    "Obliterator"
   ],
-  "Exodygen": [
-   "Omega Sighter"
-  ],
   "The Oracle": [
    "Oracle"
   ],
   "The Plaguebringer Goliath": [
    "PBG",
-   "Plague Homing Missile",
-   "Plague Mine",
    "Plaguebringer Goliath"
   ],
   "Consequences of Power": [
@@ -8959,9 +10492,6 @@
   "Rotdog": [
    "Pitbull"
   ],
-  "Plague Charger": [
-   "Plague Bee"
-  ],
   "Infected Remote": [
    "Plague Elemental (buff)",
    "Virili (buff)"
@@ -8977,6 +10507,10 @@
   ],
   "Pole Warper": [
    "Pole Warper (buff)"
+  ],
+  "Polterghast": [
+   "Polterghast (Clone)",
+   "Poltergaster"
   ],
   "Pristine Annihilation": [
    "Pristine Fury"
