@@ -1723,6 +1723,14 @@ Lot du 04/12 (90) : Martian Distress Beacon (après avoir vaincu The Starborn Mo
 - [ ] Toujours nommé Zeratros ; quatre répliques ; boutique : Lunatic Cultist (lore) 20 or, Moon Lord (lore) 50 or
 - [ ] Se défend avec des ondes sonores cyan qui traversent 3 ennemis et infligent Crush Depth
 
+## 127. Lot du 04/12 (97) : Wet Rat
+
+`/wikispawn Wet Rat` (ou : The Forbidden Lantern vaincue, 4e couche de l'Abyss)
+
+- [ ] Toujours nommé Wednesday ; vend The Watered Pew Pew 1 cuivre ; s'installe dans une maison libre une fois trouvé
+- [ ] Répliques : « homeless rat noises » sans maison, « happy rat noises » dans l'Abyss, « sad rat noises » aux Enfers
+- [ ] Invulnérable dans l'Abyss ; se défend avec les bulles de The Watered Pew Pew (Crush Depth)
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (03/12) **Town Slimes** : la page dit « three / {{fantag}} six » sans dire lesquels sont d'un addon. Les six sont

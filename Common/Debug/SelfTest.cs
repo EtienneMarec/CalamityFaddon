@@ -1252,6 +1252,10 @@ namespace CalamityFandom.Common.Debug
             Expect(NPCShopDatabase.TryGetNPCShop(NPCShopDatabase.GetShopName(zeratros), out var zeratrosShop)
                 && zeratrosShop.ActiveEntries.Any(e => e.Item.type == ModContent.ItemType<CalamityMod.Items.LoreItems.LorePrelude>())
                 && zeratrosShop.ActiveEntries.Any(e => e.Item.type == ModContent.ItemType<CalamityMod.Items.LoreItems.LoreRequiem>()), "boutique de Zeratros : les deux lore");
+            // Wet Rat (04/12) : PNJ de ville, The Watered Pew Pew trouvée, pas encore trouvé dans ce monde
+            int wetRat = ModContent.NPCType<Content.NPCs.WetRat.WetRat>();
+            Expect(WikiNames.FindNPCs("Wet Rat").Contains(wetRat) && ContentSamples.NpcsByNetId[wetRat].townNPC
+                && WikiRecipes.ResolveItem("The Watered Pew Pew") > 0, "PNJ de ville Wet Rat et sa boutique");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");

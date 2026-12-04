@@ -4904,6 +4904,16 @@ Pages Crabulon (Spawn, « In Delicious Meat Ending route », Notes, Quotes) et D
 - **[choix]** Répliques dans le chat en bleu. Les deux modes : arrivée (1 % de chances le 1er avril : la publicité), 75 %,
   défaite ; Full Fandom : attaqué (fin de la phase passive), laissé tranquille (départ), seconde phase (enfouissement).
 
+### Wet Rat (04/12, `Content/NPCs/WetRat/`)
+
+- PNJ vendeur de la page (30 000 PV, 5 défense), toujours nommé Wednesday ; boutique : The Watered Pew Pew à 1 cuivre.
+- [choix] « Found in the 4th layer of the Abyss after The Forbidden Lantern » : apparaît là (poids 0,05) tant qu'il n'a pas été
+  trouvé ; trouvé une fois = retenu par le monde, il revient ensuite comme tout PNJ de ville.
+- [choix] « Ne prend pas de dégâts dans l'Abyss » : invulnérable quand le joueur le plus proche (moins de 60 blocs) est dans
+  l'Abyss. Logement partagé « comme un animal » non fait (règles de logement de Terraria). Répliques de bonheur (Abyss /
+  Enfers) dites selon l'endroit où il se trouve. Tirs : bulles de The Watered Pew Pew, 32 dégâts.
+- Les deux modes.
+
 ### Zeratros (04/12, `Content/NPCs/Zeratros/`)
 
 - PNJ vendeur de la page (2 000 PV, 90 défense), toujours nommé Zeratros ; après le Moon Lord avec un Ogscule chez un

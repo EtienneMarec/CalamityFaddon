@@ -1246,7 +1246,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Town Slimes — pas de sprite
 - [ ] Void Man — addon: Tranquility Mod
 - [x] Voidseer Mole
-- [ ] Wet Rat — addon: Calamity: Tales of the Aquatic
+- [x] Wet Rat — addon: Calamity: Tales of the Aquatic
 - [ ] Youkai Miko — pas de sprite
 - [x] Zeratros — addon: Calamity: Community Remix
 
