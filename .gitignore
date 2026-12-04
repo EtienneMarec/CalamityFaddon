@@ -17,3 +17,4 @@ legacy_src/
 
 # Wiki officiel (calamitymod.wiki.gg), téléchargé par tools/fetch_wikigg.py
 wikigg_dump/
+/miraheze/

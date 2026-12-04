@@ -1,0 +1,9 @@
+<includeonly>== Summary ==
+Sprite made for Calamity Faddon{{#if:{{{1|}}}|, based on {{{1}}}}}.
+
+== Licensing ==
+Part of the Calamity Faddon mod. Sprites derived from the Calamity Mod remain © Azafure, LLC / the Calamity Mod team.
+[[Category:Faddon sprites]]</includeonly><noinclude>
+Description of the sprites made for the mod (added by the sync bot).
+[[Category:Templates]]
+</noinclude>

@@ -1,0 +1,28 @@
+* navigation
+** mainpage|mainpage-description
+** recentchanges-url|recentchanges
+** randompage-url|randompage
+* Calamity Faddon
+** :Category:Faddon: done|Done
+** :Category:Faddon: to do|To do
+** :Category:Faddon: partly done|Partly done
+** :Category:Faddon: basic enemies|Basic enemies
+** :Category:Faddon: not sorted|Not sorted
+** https://calamitymod.wiki.gg|Official Calamity wiki
+** https://calamitymod.fandom.com|Original Fandom wiki
+* Items
+** Accessories|Accessories
+** Armor|Armor
+** Drops|Drops
+** Tools|Tools
+** Vanilla item recipes|Vanilla item recipes
+** Weapons|Weapons
+* NPCs
+** Bosses|Bosses
+** Critters|Critters
+** Enemies|Enemies
+** Enemy list|Enemy list
+** Town NPCs|Town NPCs
+* SEARCH
+* TOOLBOX
+* LANGUAGES

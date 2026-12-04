@@ -1,0 +1,55 @@
+{
+  "Template:Faddon status": {
+    "file": "Template_Faddon_status.txt"
+  },
+  "Template:Fandom source": {
+    "file": "Template_Fandom_source.txt"
+  },
+  "Template:Fandom file": {
+    "file": "Template_Fandom_file.txt"
+  },
+  "Template:Faddon file": {
+    "file": "Template_Faddon_file.txt"
+  },
+  "Template:Todo": {
+    "file": "Template_Todo.txt"
+  },
+  "MediaWiki:Sitenotice": {
+    "file": "MediaWiki_Sitenotice.txt"
+  },
+  "MediaWiki:Sidebar": {
+    "file": "MediaWiki_Sidebar.txt"
+  },
+  "MediaWiki:Common.css": {
+    "file": "faddon.css",
+    "mode": "append"
+  },
+  "MediaWiki:Common.js": {
+    "file": "faddon.js",
+    "mode": "append"
+  },
+  "Category:Faddon: done": {
+    "file": "Category_done.txt"
+  },
+  "Category:Faddon: in the game": {
+    "file": "Category_game.txt"
+  },
+  "Category:Faddon: basic enemies": {
+    "file": "Category_generic.txt"
+  },
+  "Category:Faddon: to do": {
+    "file": "Category_todo.txt"
+  },
+  "Category:Faddon: partly done": {
+    "file": "Category_partly.txt"
+  },
+  "Category:Fandom sprites": {
+    "file": "Category_fandom_sprites.txt"
+  },
+  "Category:Faddon sprites": {
+    "file": "Category_faddon_sprites.txt"
+  },
+  "Category:Faddon: not sorted": {
+    "file": "Category_unsorted.txt"
+  }
+}

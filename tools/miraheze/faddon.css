@@ -1,0 +1,181 @@
+/* ===================================================================================================
+   Calamity Faddon Wiki — added after the Fandom CSS by tools/miraheze_export.py (mod repository).
+   Dark theme for the Vector (legacy) skin, status banners, mode colours. Written for this wiki
+   (with AI assistance); the Fandom CSS above keeps its own attribution.
+   =================================================================================================== */
+
+/* Variables used by the Fandom templates (defined by Fandom's theme classes, absent here) */
+:root {
+	--theme-page-background-color: #1f1f23;
+	--theme-page-text-color: #e2e2e2;
+	--template-background-color-1: #4a4a50;
+	--template-background-color-2: #1f1f23;
+	--template-background-color-3: #2c2c31;
+	--template-heading-background-color-1: #373d40;
+	--template-heading-background-color-2: #28282c;
+	--template-heading-text-color-1: #fff;
+	--template-accent-color: #8b221b;
+	--note-color: #fff;
+
+	--faddon-bg: #141417;
+	--faddon-panel: #1f1f23;
+	--faddon-border: #3a3a41;
+	--faddon-link: #f0a05a;
+	--faddon-link-visited: #d98a4a;
+	--faddon-link-new: #ff6b6b;
+	--faddon-accent: #b3261e;
+	--faddon-todo: #ff9d3a;
+	--faddon-fandom: #c58cff;
+	--faddon-plus: #5ecbff;
+}
+
+/* ---------- Vector (legacy) dark theme ---------- */
+body.skin-vector-legacy {
+	background: var(--faddon-bg);
+	color: var(--theme-page-text-color);
+}
+.skin-vector-legacy #content {
+	background: var(--faddon-panel);
+	color: var(--theme-page-text-color);
+	border-color: var(--faddon-border);
+}
+.skin-vector-legacy #mw-head,
+.skin-vector-legacy #mw-panel,
+.skin-vector-legacy #footer {
+	color: #bbb;
+}
+.skin-vector-legacy #mw-panel .portal .body ul li a,
+.skin-vector-legacy #footer a {
+	color: var(--faddon-link);
+}
+.skin-vector-legacy #mw-panel .portal h3 {
+	color: #999;
+	background-image: none;
+	border-bottom: 1px solid var(--faddon-border);
+}
+.skin-vector-legacy .vector-menu-tabs,
+.skin-vector-legacy .vector-menu-tabs a,
+.skin-vector-legacy #mw-head .vector-menu-tabs li {
+	background-image: none !important;
+}
+.skin-vector-legacy .vector-menu-tabs li {
+	background: #2a2a30;
+	border: 1px solid var(--faddon-border);
+	border-bottom: none;
+	margin-right: 2px;
+}
+.skin-vector-legacy .vector-menu-tabs li.selected {
+	background: var(--faddon-panel);
+}
+.skin-vector-legacy .vector-menu-tabs li a,
+.skin-vector-legacy .vector-menu-dropdown h3,
+.skin-vector-legacy #p-personal a {
+	color: #ddd !important;
+}
+.skin-vector-legacy .vector-menu-dropdown .vector-menu-content {
+	background: #2a2a30;
+	border-color: var(--faddon-border);
+}
+.skin-vector-legacy #searchInput,
+.skin-vector-legacy .cdx-text-input__input {
+	background: #2a2a30;
+	color: #eee;
+	border-color: var(--faddon-border);
+}
+.skin-vector-legacy #p-logo a {
+	background-color: transparent;
+}
+
+/* Text and links */
+.mw-body h1, .mw-body h2, .mw-body h3, .mw-body h4, .mw-body h5, .mw-body h6,
+.mw-body-content h1, .mw-body-content h2 {
+	color: #f2f2f2;
+	border-color: var(--faddon-border);
+	font-family: 'Linux Libertine', 'Georgia', 'Times', serif;
+}
+.mw-body a:not(.new):not(.external),
+.mw-body-content a:not(.new):not(.external) {
+	color: var(--faddon-link);
+}
+.mw-body a:not(.new):visited { color: var(--faddon-link-visited); }
+.mw-body a.new, .mw-body a.new:visited { color: var(--faddon-link-new); }
+.mw-body a.external { color: #8fc3ff; }
+
+/* Tables, boxes, code */
+.mw-body table.wikitable {
+	background: #26262b;
+	color: var(--theme-page-text-color);
+	border-color: var(--faddon-border);
+}
+.mw-body table.wikitable > tr > th, .mw-body table.wikitable > * > tr > th {
+	background: #303036;
+	color: #fff;
+}
+.mw-body table.wikitable > tr > th, .mw-body table.wikitable > tr > td,
+.mw-body table.wikitable > * > tr > th, .mw-body table.wikitable > * > tr > td {
+	border-color: var(--faddon-border);
+}
+.mw-body pre, .mw-body code {
+	background: #2a2a30;
+	color: #e6e6e6;
+	border-color: var(--faddon-border);
+}
+.mw-body .toc, .mw-body #toc, .mw-body .thumbinner, .mw-body .catlinks {
+	background: #26262b;
+	border-color: var(--faddon-border);
+	color: var(--theme-page-text-color);
+}
+.mw-body .navbox, .mw-body .navbox-subgroup { background: #26262b; }
+#siteNotice { color: var(--theme-page-text-color); }
+
+/* ---------- Calamity Faddon ---------- */
+.faddon-sitenotice {
+	border: 1px solid var(--faddon-accent);
+	background: rgba(139, 34, 27, 0.15);
+	padding: 0.4em 0.8em;
+	font-size: 90%;
+	text-align: left;
+}
+.faddon-status {
+	border-left: 6px solid #888;
+	background: #26262b;
+	padding: 0.35em 0.8em;
+	margin: 0 0 0.8em 0;
+	font-size: 92%;
+}
+.faddon-status-done    { border-left-color: #3fbf6f; }
+.faddon-status-game,
+.faddon-status-terraria { border-left-color: #4f8fe6; }
+.faddon-status-generic { border-left-color: #e6c84f; }
+.faddon-status-unsorted { border-left-color: #777; }
+.faddon-status-todo {
+	border-left-color: var(--faddon-todo);
+	background: rgba(255, 157, 58, 0.12);
+}
+.faddon-status-links { font-size: 95%; color: #ccc; }
+.faddon-todo-sample, .faddon-todo {
+	color: var(--faddon-todo);
+}
+.faddon-todo {
+	background: rgba(255, 157, 58, 0.12);
+	border-bottom: 1px dotted var(--faddon-todo);
+}
+.faddon-attribution {
+	clear: both;
+	margin-top: 2em;
+	padding-top: 0.4em;
+	border-top: 1px solid var(--faddon-border);
+	font-size: 80%;
+	color: #999;
+}
+
+/* Values of the two modes ({{mode}}) and the mode switch (MediaWiki:Common.js) */
+.mode-fandom { color: var(--faddon-fandom); }
+.mode-plus { color: var(--faddon-plus); }
+body.faddon-mode-fandom .mode-plus,
+body.faddon-mode-fandom .mode-sep,
+body.faddon-mode-plus .mode-fandom,
+body.faddon-mode-plus .mode-sep {
+	display: none;
+}
+#faddon-mode-switch a { font-weight: bold; }

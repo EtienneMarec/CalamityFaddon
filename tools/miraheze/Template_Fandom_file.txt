@@ -1,0 +1,9 @@
+<includeonly>== Summary ==
+Image taken from the Calamity Mod Fandom wiki ([https://calamitymod.fandom.com/wiki/File:{{urlencode:{{{1|{{PAGENAME}}}}}|WIKI}} original file]).
+
+== Licensing ==
+Game sprite of the Calamity Mod or of Terraria. © Azafure, LLC / the Calamity Mod team, or Re-Logic. Used only to illustrate this wiki; it is not covered by the wiki's CC BY-SA license.
+[[Category:Fandom sprites]]</includeonly><noinclude>
+Description of the images taken from the Calamity Mod Fandom wiki (added by the sync bot).
+[[Category:Templates]]
+</noinclude>

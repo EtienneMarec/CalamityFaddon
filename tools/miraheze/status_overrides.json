@@ -1,0 +1,7 @@
+{
+ "_doc": "Statut forcé d'une page du wiki en ligne (tools/miraheze_export.py) : done, game, terraria, generic, todo, unsorted, ou null (pas de bandeau). Pour trier les pages « unsorted » (sans infobox).",
+ "Spy": "game",
+ "Charge": null,
+ "Vanilla changes": null,
+ "Item Upgrade System": null
+}

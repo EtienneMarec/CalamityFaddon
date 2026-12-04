@@ -78,4 +78,72 @@ Full Fandom (« le wiki à la lettre ») s'écrit `{{mode|valeur d'origine|nouve
   - Pas sur le wiki : les outils de debug.
 - [x] 4. `{{mode}}` lu par les stats, les recettes (et le Shimmer), le butin et les éléments ; tests dans
       `tools/test_modes.py`
-- [ ] 5. Le jour venu : export vers wiki.gg (les pages sont déjà en wikitexte MediaWiki)
+- [ ] 5. Wiki en ligne sur Miraheze (wiki.gg n'accepte plus de nouveaux wikis) : outils prêts le 04/12, voir ci-dessous
+
+## Wiki en ligne (Miraheze)
+
+Décision du 04/12 : le wiki du mod est hébergé sur **Miraheze** (https://calamityfaddon.miraheze.org, « Calamity Faddon
+Wiki », demande acceptée le 04/12), alimenté depuis `wiki/` par deux outils. Le mod sort sous le nom **Calamity Faddon**.
+
+```bash
+python tools/vanilla_names.py        # noms de Terraria (tModLoader.dll) -> data/vanilla_names.json (après une mise à jour de tML)
+python tools/miraheze_export.py      # wiki/ -> miraheze/ (pages.json, files.json, import/*.xml, report.md)
+python tools/miraheze_sync.py status # hors ligne : ce qui a changé depuis le dernier envoi
+python tools/miraheze_sync.py pages  # envoie les pages changées (mot de passe de bot : miraheze/bot.json, jamais commité)
+python tools/miraheze_sync.py files  # envoie les sprites (WebP du Fandom convertis en vrais PNG/GIF)
+```
+
+`miraheze/` est ignoré par git (généré, plus `bot.json` et `state.json`). Les pages propres au site sont dans
+`tools/miraheze/` (`pages.json` : titre -> fichier ; `append` = ajouté à la fin de la page du Fandom).
+
+### Ce que fait l'export
+
+- **Bandeau `{{Faddon status}}`** en tête de chaque page de contenu, d'après `data/wiki_index.json` :
+  `done` (contenu ajouté par le mod, classe avec `/// Wiki :` ou données générées), `game` (contenu de Calamity ajusté
+  à la page : pages officielles, renommées, groupes), `terraria` (nom présent dans Terraria, `data/vanilla_names.json`),
+  `generic` (ennemi générique de `WikiData/enemies.json` : stats, butin et zone de la page, comportement approché),
+  `todo` (page avec infobox, rien dans le mod), `unsorted` (page sans infobox que les outils ne savent pas classer).
+  Pas de bandeau : redirections, changelogs, sous-pages, homonymies, listes, catégories de recettes.
+  **[choix]** Tri à la main des pages `unsorted` (et toute correction) : `tools/miraheze/status_overrides.json`.
+- **Contenu pas fait dans les pages** : tout lien vers une page `todo` (ou une redirection vers elle) est en orange
+  pointillé (sélecteurs générés à la fin de `MediaWiki:Common.css`) ; le bandeau d'une page faite compte ses liens vers
+  du contenu à faire (catégorie « Faddon: partly done »). Pour une partie de texte qui n'est pas un lien :
+  `{{Todo|...}}` (à écrire dans `wiki/`).
+- **Attribution** (licence CC BY-SA du Fandom) : `{{Fandom source|Titre}}` en bas de chaque page reprise (dans
+  `<noinclude>` pour les modèles, en commentaire pour les modules Lua et le CSS/JS) ; `{{Fandom file}}` sur les images.
+- **Avis « non officiel »** sur toutes les pages (`MediaWiki:Sitenotice`), lien vers le wiki officiel de Calamity.
+- Espace `Calamity Mod Wiki:` -> `Calamity Faddon Wiki:` ; liens interlangues du Fandom retirés ; seules
+  `MediaWiki:Common.css` et `Common.js` du Fandom sont reprises (les autres sont propres à Fandom/Gamepedia).
+- **Accueil** : notre en-tête (présentation, les deux modes, avancement chiffré) au-dessus de la page d'accueil du
+  Fandom ; `Calamity Mod Wiki` redirige vers `Main Page`.
+- **Apparence** : **[choix]** thème sombre pour le skin Vector (legacy), proche de wiki.gg sans reprendre son logo ni
+  son nom ; valeurs des modes en couleur (violet Full Fandom, bleu Calamity++) et lien « Modes » dans la barre
+  latérale pour n'en afficher qu'un (`{{mode}}` met le « / » dans un `span.mode-sep`).
+
+### Envoi : sécurité
+
+Le bot n'écrase pas une page modifiée sur le wiki depuis son dernier envoi (`miraheze/conflicts.md` la liste) : reporter
+la modification dans `wiki/`, ou `--force --only "Titre"`. **[technique]** C'est l'utilisateur qui lance `pages` et
+`files` (connexion avec son mot de passe de bot) ; Claude ne lance que l'export et `status`.
+
+### Mise en place sur Miraheze (une fois, par l'administrateur du wiki)
+
+1. **Special:ManageWiki/extensions** : ParserFunctions, Variables, DynamicPageList3, LabeledSectionTransclusion,
+   Scribunto, TabberNeue, Loops, Arrays, Cite, Math, InputBox (facultatifs : PortableInfobox, EmbedVideo : 2
+   utilisations chacun). Le décompte est dans `miraheze/report.md`.
+2. **Special:ManageWiki/settings** : fonctions de chaînes de ParserFunctions activées (`#sub`, `#pos`, `#explode`,
+   `#replace`, `#len`) ; skin par défaut **Vector (legacy)** ; extensions de fichiers autorisées : ajouter `wav`, `ogg`,
+   `mp3`, `webp` ; wiki public quand on veut l'ouvrir.
+3. **Special:Interwiki** : `tgc` -> `https://terraria.wiki.gg/wiki/$1` (2800 liens vers le wiki de Terraria),
+   `thm` -> `https://thoriummod.wiki.gg/wiki/$1`.
+4. **Compte du bot** : de préférence un compte à part (ex. « Calamity Faddon Bot ») mis dans le groupe `bot` par
+   Special:UserRights (ses modifications ne remplissent pas les modifications récentes). Puis Special:BotPasswords :
+   droits « High-volume editing », « Edit existing pages », « Create, edit, and move pages », « Upload new files »,
+   « Upload, replace, and move files », « Edit the MediaWiki namespace and sitewide/user JSON », « Edit sitewide and
+   user CSS/JS ». Écrire `miraheze/bot.json` : `{"api": "https://calamityfaddon.miraheze.org/w/api.php",
+   "username": "Calamity Faddon Bot@sync", "password": "..."}`.
+5. **Premier envoi** : `python tools/miraheze_export.py`, puis `python tools/miraheze_sync.py pages` (~9700 pages,
+   quelques heures à 0,5 s par page ; relançable, le travail fait est gardé dans `miraheze/state.json`), puis `files`
+   (~8500 fichiers). Autre voie pour les pages : Special:Import avec `miraheze/import/pages-*.xml` (paquets de 1,5 Mo),
+   puis `pages` ne réenvoie que ce qui diffère.
+6. Ensuite, après chaque lot : `miraheze_export.py` puis `miraheze_sync.py pages` (et `files` si des sprites ont changé).

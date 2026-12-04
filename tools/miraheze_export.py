@@ -1,0 +1,348 @@
+"""Prépare le wiki en ligne du mod (Miraheze, calamityfaddon.miraheze.org) à partir de notre wiki (`wiki/`).
+
+Usage :
+  python tools/miraheze_export.py            # -> miraheze/ (ignoré par git)
+
+Sorties :
+  miraheze/pages.json   titre -> texte de chaque page à publier (lu par tools/miraheze_sync.py)
+  miraheze/files.json   titre de fichier (File:...) -> chemin du sprite source dans fandom_sprites/ (ou wiki_sprites_custom/)
+  miraheze/import/*.xml les mêmes pages au format d'export MediaWiki (Special:Import), par paquets
+  miraheze/report.md    chiffres, extensions et préfixes interwiki à activer, pages sans attribution...
+
+Transformations (voir docs/WIKI.md, « Wiki en ligne ») :
+  - bandeau {{Faddon status}} en tête des pages de contenu : fait (contenu du mod), présent dans Calamity (ajusté
+    à la page), ennemi générique (stats, butin et apparition de la page, comportement approché), à faire ;
+    les pages faites qui pointent vers du contenu à faire le disent (liens en orange) ;
+  - attribution Fandom (CC BY-SA) sur toutes les pages reprises du Fandom ;
+  - espace « Calamity Mod Wiki: » -> « Calamity Faddon Wiki: » ; page d'accueil, avis « non officiel », CSS et JS
+    du site depuis tools/miraheze/ ; liens vers les pages à faire colorés par MediaWiki:Common.css (généré).
+"""
+import datetime
+import hashlib
+import html
+import json
+import os
+import re
+from collections import Counter, defaultdict
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+WIKI = os.path.join(ROOT, "wiki")
+OVERLAY = os.path.join(ROOT, "tools", "miraheze")
+OUT = os.path.join(ROOT, "miraheze")
+SPRITES = os.path.join(ROOT, "fandom_sprites")
+CUSTOM_SPRITES = os.path.join(ROOT, "wiki_sprites_custom")
+
+FANDOM = "https://calamitymod.fandom.com/wiki/"
+OLD_PROJECT = "Calamity Mod Wiki"
+NEW_PROJECT = "Calamity Faddon Wiki"
+NAMESPACES = ["Main", "Category", "Template", "Module", "Guide", "Project", "Help", "MediaWiki"]
+# Pages MediaWiki: du Fandom reprises (les autres sont propres à Fandom/Gamepedia : habillage, pubs, gadgets)
+MEDIAWIKI_KEPT = {"MediaWiki:Common.css", "MediaWiki:Common.js"}
+IMAGE_EXT = {".png", ".gif", ".jpg", ".jpeg", ".webp"}
+MEDIA_EXT = {".ogg", ".mp3", ".wav"}
+CHUNK_BYTES = 1_500_000  # taille d'un paquet XML pour Special:Import
+
+TODO_MARK = ("/* === Pages à faire (généré par tools/miraheze_export.py) === */", "/* === fin des pages à faire === */")
+
+
+def read(path):
+    with open(path, encoding="utf-8") as f:
+        return f.read()
+
+
+def norm(title):
+    t = title.replace("_", " ").strip()
+    t = re.sub(r"\s+", " ", t)
+    return t[:1].upper() + t[1:] if t else t
+
+
+def project_rename(text):
+    return text.replace(OLD_PROJECT + ":", NEW_PROJECT + ":").replace(OLD_PROJECT + " talk:", NEW_PROJECT + " talk:")
+
+
+def fandom_original(rel):
+    """Chemin de la page d'origine du Fandom (None si la page est à nous)."""
+    ns, name = rel.split("/", 1)
+    candidates = [os.path.join(ROOT, "fandom_dump_extra", ns, name)]
+    if ns == "Main":
+        candidates.insert(0, os.path.join(ROOT, "fandom_dump_txt", name))
+    return next((c for c in candidates if os.path.isfile(c)), None)
+
+
+def load_pages():
+    index = json.load(open(os.path.join(WIKI, "index.json"), encoding="utf-8"))
+    data = json.load(open(os.path.join(ROOT, "data", "wiki_index.json"), encoding="utf-8"))
+    by_file = {v["file"]: v for v in data.values()}
+    pages = {}
+    for ns in NAMESPACES:
+        folder = os.path.join(WIKI, ns)
+        for name in sorted(os.listdir(folder)):
+            if not name.endswith(".txt"):
+                continue
+            rel = f"{ns}/{name}"
+            entry = by_file.get(name) if ns == "Main" else None
+            title = index.get(rel) or (entry or {}).get("title")
+            if not title and ns != "Main" and name.startswith(ns + "_"):
+                title = ("Calamity Mod Wiki" if ns == "Project" else ns) + ":" + name[len(ns) + 1:-4]
+            if not title:
+                print("Sans titre :", rel)
+                continue
+            pages[title] = {"rel": rel, "ns": ns, "text": read(os.path.join(folder, name)), "entry": entry,
+                            "fandom": fandom_original(rel)}
+    return pages
+
+
+# Liens interlangues du Fandom (wikis Calamity traduits) : pas d'équivalent ici
+INTERLANGUAGE = re.compile(r"^\[\[(?:zh|es|ru|en|fr|de|pt|pt-br|pl|ja|ko|uk|it|vi|tr):[^\]]*\]\][ \t]*\n?", re.M)
+REDIRECT = re.compile(r"^\s*#REDIRECT\s*\[\[([^\]|#]+)", re.I)
+LINK = re.compile(r"\[\[\s*([^\]|#{}<>\[]+)")
+TPL_LINK = re.compile(r"\{\{\s*(?:item|npc|buff|enemy)\s*\|\s*([^|}\n]+)", re.I)
+
+
+VANILLA = set()
+OVERRIDES = {}
+STRUCTURAL_CATEGORIES = {"Recipes", "Crafting trees", "DPL", "Formatting templates", "Calamity Mod Wiki"}
+
+
+def status_of(entry):
+    """Statut d'une page de contenu : done (ajouté par le mod), generic (ennemi générique), game (dans Calamity,
+    ajusté), terraria (dans Terraria), todo (à faire) ; None : pas de bandeau (redirection, changelog, page sans
+    infobox ni classe : liste, mécanique, classe d'armes...)."""
+    if not entry or entry.get("kind") != "content":
+        return None
+    if entry.get("title") in OVERRIDES:
+        return OVERRIDES[entry["title"]] or None
+    st = entry.get("status")
+    impl = entry.get("implemented")
+    if st == "new":
+        if impl:
+            return "generic" if impl == "WikiData/enemies.json" else "done"
+        if entry.get("title") in VANILLA:
+            return "terraria"
+        if entry.get("type") or entry.get("infobox"):
+            return "todo"
+        # Sans infobox : liste, mécanique, biome... ou objet décrit sans infobox ; les outils ne savent pas trancher
+        title = entry.get("title", "")
+        if "/" in title or "(disambiguation)" in title or title.startswith("List of")                 or STRUCTURAL_CATEGORIES & set(entry.get("categories", [])):
+            return None
+        return "unsorted"
+    if st in ("official", "renamed", "group"):
+        return "game"
+    return None
+
+
+def build():
+    vanilla = json.load(open(os.path.join(ROOT, "data", "vanilla_names.json"), encoding="utf-8"))
+    VANILLA.update(n for names in vanilla.values() for n in names)
+    OVERRIDES.update({k: v for k, v in json.load(open(os.path.join(OVERLAY, "status_overrides.json"), encoding="utf-8")).items()
+                      if not k.startswith("_")})
+    pages = load_pages()
+    titles = {norm(t): t for t in pages}
+    redirects = {}
+    for t, p in pages.items():
+        m = REDIRECT.match(p["text"])
+        if m:
+            redirects[norm(t)] = norm(m.group(1))
+
+    def resolve(target):
+        t = norm(target)
+        for _ in range(3):
+            if t in redirects:
+                t = redirects[t]
+        return titles.get(t)
+
+    status = {t: status_of(p["entry"]) for t, p in pages.items() if p["ns"] == "Main"}
+    todo = {t for t, s in status.items() if s == "todo"}
+
+    # Liens des pages faites vers des pages à faire
+    todo_links = {}
+    for t, p in pages.items():
+        if status.get(t) in ("done", "game", "generic", "terraria"):
+            targets = {resolve(x) for x in LINK.findall(p["text"]) + TPL_LINK.findall(p["text"])}
+            n = len({x for x in targets if x in todo and x != t})
+            if n:
+                todo_links[t] = n
+
+    out = {}
+    no_attrib = []
+    for t, p in pages.items():
+        title = project_rename(t)
+        text = INTERLANGUAGE.sub("", project_rename(p["text"]))
+        ns = p["ns"]
+        if ns == "MediaWiki" and t not in MEDIAWIKI_KEPT:
+            continue
+        if REDIRECT.match(text):
+            out[title] = text
+            continue
+        st = status.get(t)
+        if st:
+            args = st + (f"|links={todo_links[t]}" if t in todo_links else "")
+            text = "{{Faddon status|" + args + "}}\n" + text
+        if p["fandom"]:
+            src = FANDOM + t.replace(" ", "_")
+            if ns == "Module" and not t.endswith("/doc"):
+                text = f"-- Adapted from {src} (Calamity Mod Fandom wiki, CC BY-SA 3.0); see that page's history for authors.\n" + text
+            elif ns == "MediaWiki":
+                text = f"/* Adapted from {src} (Calamity Mod Fandom wiki, CC BY-SA 3.0) */\n" + text
+            elif ns == "Template":
+                text = text.rstrip("\n") + "<noinclude>{{Fandom source|" + t + "}}</noinclude>\n"
+            else:
+                text = text.rstrip("\n") + "\n{{Fandom source|" + t + "}}\n"
+        else:
+            no_attrib.append(title)
+        out[title] = text
+
+    # Pages du site (tools/miraheze/) : remplacent ou complètent les pages du wiki
+    overlay = json.load(open(os.path.join(OVERLAY, "pages.json"), encoding="utf-8"))
+    for title, spec in overlay.items():
+        text = read(os.path.join(OVERLAY, spec["file"]))
+        if spec.get("mode") == "append" and title in out:
+            out[title] = out[title].rstrip("\n") + "\n\n" + text
+        else:
+            out[title] = text
+
+    # Accueil : la page d'accueil du Fandom (« Calamity Mod Wiki ») sous notre en-tête
+    counts = Counter(s for s in status.values() if s)
+    portal = out.pop(OLD_PROJECT, "")
+    portal = re.sub(r"<span style=\"font-size: 180%; \">Welcome to the Fandom '''Calamity Mod''' Wiki</span>,<br/>"
+                    r"a comprehensive reference written and maintained by the players\.<br/>",
+                    "<span style=\"font-size: 180%; \">The '''Calamity Mod''' as described by its old Fandom wiki</span><br/>", portal)
+    header = read(os.path.join(OVERLAY, "Main_Page.txt"))
+    for key in ("done", "game", "generic", "todo", "terraria", "unsorted"):
+        header = header.replace("{{FADDON:" + key + "}}", f"{counts[key]:,}".replace(",", " "))
+    header = header.replace("{{FADDON:date}}", datetime.date.today().isoformat())
+    out["Main Page"] = header + "\n" + portal
+    out[OLD_PROJECT] = "#REDIRECT [[Main Page]]"
+
+    # MediaWiki:Common.css : CSS du Fandom + le nôtre + liens vers les pages à faire
+    css_targets = set()
+    for t in todo:
+        css_targets.add(t)
+    for r, target in redirects.items():
+        if titles.get(target) in todo:
+            css_targets.add(r)
+    sel = ",\n".join('.mw-parser-output a[title="' + x.replace("\\", "\\\\").replace('"', '\\"') + '"]'
+                     for x in sorted(css_targets))
+    css = out.get("MediaWiki:Common.css", "")
+    css += "\n\n" + TODO_MARK[0] + "\n" + sel + " {\n\tcolor: var(--faddon-todo, #ff9d3a) !important;\n\ttext-decoration: underline dotted;\n}\n" + TODO_MARK[1] + "\n"
+    out["MediaWiki:Common.css"] = css
+    # jQuery 3 : jqXHR.error() n'existe plus
+    out["MediaWiki:Common.js"] = out.get("MediaWiki:Common.js", "").replace("}).error(function", "}).fail(function")
+
+    files = collect_files()
+    write(out, files, counts, todo_links, no_attrib)
+
+
+def collect_files():
+    files = {}
+    for folder in (SPRITES, CUSTOM_SPRITES):  # les sprites faits à la main passent devant ceux du wiki
+        if not os.path.isdir(folder):
+            continue
+        for name in os.listdir(folder):
+            ext = os.path.splitext(name)[1].lower()
+            if ext in IMAGE_EXT or ext in MEDIA_EXT:
+                files["File:" + norm(name)] = os.path.relpath(os.path.join(folder, name), ROOT).replace("\\", "/")
+    return files
+
+
+def model_of(title):
+    if title.startswith("Module:") and not title.endswith("/doc"):
+        return "Scribunto", "text/plain"
+    if title.startswith("MediaWiki:") and title.endswith(".css"):
+        return "css", "text/css"
+    if title.startswith("MediaWiki:") and title.endswith(".js"):
+        return "javascript", "text/javascript"
+    return "wikitext", "text/x-wiki"
+
+
+def write(out, files, counts, todo_links, no_attrib):
+    os.makedirs(os.path.join(OUT, "import"), exist_ok=True)
+    json.dump(out, open(os.path.join(OUT, "pages.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+    json.dump(files, open(os.path.join(OUT, "files.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+
+    for old in os.listdir(os.path.join(OUT, "import")):
+        os.remove(os.path.join(OUT, "import", old))
+    stamp = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    head = '<mediawiki xmlns="http://www.mediawiki.org/xml/export-0.11/" version="0.11" xml:lang="en">'
+    chunks, current, size = [], [], 0
+    for t in sorted(out):
+        model, fmt = model_of(t)
+        text = out[t]
+        page = (f"<page><title>{html.escape(t, quote=False)}</title><revision><timestamp>{stamp}</timestamp>"
+                f"<contributor><username>Calamity Faddon export</username></contributor>"
+                f"<comment>Import from the mod repository</comment><model>{model}</model><format>{fmt}</format>"
+                f"<text xml:space=\"preserve\" bytes=\"{len(text.encode('utf-8'))}\">{html.escape(text, quote=False)}</text>"
+                f"<sha1>{hashlib.sha1(text.encode('utf-8')).hexdigest()}</sha1></revision></page>")
+        n = len(page.encode("utf-8"))
+        if current and size + n > CHUNK_BYTES:
+            chunks.append(current)
+            current, size = [], 0
+        current.append(page)
+        size += n
+    if current:
+        chunks.append(current)
+    for i, chunk in enumerate(chunks, 1):
+        with open(os.path.join(OUT, "import", f"pages-{i:02d}.xml"), "w", encoding="utf-8") as f:
+            f.write("\n".join([head] + chunk + ["</mediawiki>\n"]))
+
+    # Ce que le wiki doit savoir faire
+    allt = "\n".join(out.values())
+    funcs = Counter(re.findall(r"\{\{\s*#([a-z_]+)\s*:", allt))
+    tags = Counter(m.lower() for m in re.findall(r"<(tabber|gallery|dpl|math|templatestyles|poem|ref|references|inputbox|section|infobox|choose|syntaxhighlight|imagemap)\b", allt, re.I))
+    known_ns = {"file", "image", "category", "template", "module", "help", "mediawiki", "special", "user", "media",
+                "project", "guide", "talk", NEW_PROJECT.lower(), "user talk", "category talk", "template talk"}
+    prefixes = Counter(p.strip().lower() for p in re.findall(r"\[\[\s*:?\s*([A-Za-z][\w ]*?)\s*:", allt)
+                       if p.strip().lower() not in known_ns)
+    ext_of = {
+        "if": "ParserFunctions", "ifeq": "ParserFunctions", "switch": "ParserFunctions", "expr": "ParserFunctions",
+        "ifexpr": "ParserFunctions", "ifexist": "ParserFunctions", "iferror": "ParserFunctions", "time": "ParserFunctions",
+        "sub": "ParserFunctions (string functions)", "pos": "ParserFunctions (string functions)",
+        "explode": "ParserFunctions (string functions)", "replace": "ParserFunctions (string functions)",
+        "len": "ParserFunctions (string functions)", "rpos": "ParserFunctions (string functions)",
+        "var": "Variables", "vardefine": "Variables", "vardefineecho": "Variables", "varexists": "Variables",
+        "dpl": "DynamicPageList3", "dplvar": "DynamicPageList3", "dplreplace": "DynamicPageList3",
+        "lst": "DynamicPageList3 / LabeledSectionTransclusion", "lsth": "DynamicPageList3 / LabeledSectionTransclusion",
+        "invoke": "Scribunto", "forargs": "Loops", "fornumargs": "Loops", "loop": "Loops",
+        "arraydefine": "Arrays", "arrayprint": "Arrays", "arrayindex": "Arrays", "arrayslice": "Arrays",
+        "tag": "(core)", "or": "?", "trim": "?",
+    }
+    needed = defaultdict(int)
+    for f, n in funcs.items():
+        needed[ext_of.get(f, "? (#" + f + ")")] += n
+    for tag, ext in (("ref", "Cite"), ("references", "Cite"), ("math", "Math"), ("inputbox", "InputBox"),
+                     ("tabber", "TabberNeue"), ("templatestyles", "TemplateStyles"), ("infobox", "PortableInfobox"),
+                     ("poem", "Poem"), ("syntaxhighlight", "SyntaxHighlight"), ("section", "LabeledSectionTransclusion")):
+        if tags.get(tag):
+            needed[ext] += tags[tag]
+
+    total = Counter("redirect" if REDIRECT.match(v) else "page" for v in out.values())
+    lines = [
+        "# Export Miraheze",
+        "",
+        f"_Généré par `tools/miraheze_export.py` le {datetime.date.today().isoformat()}._",
+        "",
+        f"- {len(out)} pages ({total['page']} pages, {total['redirect']} redirections), {len(files)} fichiers",
+        f"- Contenu : {counts['done']} faites, {counts['game']} présentes dans Calamity, {counts['terraria']} dans Terraria, "
+        f"{counts['generic']} ennemis génériques, {counts['unsorted']} non classées (sans infobox), "
+        f"{counts['todo']} à faire ; {len(todo_links)} pages faites qui pointent vers du contenu à faire",
+        f"- {len(no_attrib)} pages sans attribution Fandom (pages à nous)",
+        "",
+        "## Extensions à activer (ManageWiki → Extensions)",
+        "",
+        "| Extension | Utilisations |",
+        "|---|---|",
+    ]
+    lines += [f"| {e} | {n} |" for e, n in sorted(needed.items(), key=lambda x: -x[1])]
+    lines += ["", "## Préfixes interwiki utilisés (Special:Interwiki)", "", "| Préfixe | Liens |", "|---|---|"]
+    lines += [f"| {p} | {n} |" for p, n in prefixes.most_common(30)]
+    lines += ["", "## Pages sans attribution (créées pour le mod)", ""]
+    lines += [f"- {t}" for t in sorted(no_attrib)[:300]]
+    if len(no_attrib) > 300:
+        lines.append(f"- ... et {len(no_attrib) - 300} autres")
+    with open(os.path.join(OUT, "report.md"), "w", encoding="utf-8") as f:
+        f.write("\n".join(lines) + "\n")
+    print("\n".join(lines[:8]))
+
+
+if __name__ == "__main__":
+    build()

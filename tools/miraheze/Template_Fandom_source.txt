@@ -1,0 +1,5 @@
+<includeonly><div class="faddon-attribution">This page is adapted from "[https://calamitymod.fandom.com/wiki/{{urlencode:{{{1|{{FULLPAGENAME}}}}}|WIKI}} {{{1|{{FULLPAGENAME}}}}}]" on the Calamity Mod Fandom wiki ([https://calamitymod.fandom.com/wiki/{{urlencode:{{{1|{{FULLPAGENAME}}}}}|WIKI}}?action=history authors]), licensed under [https://creativecommons.org/licenses/by-sa/3.0/ CC BY-SA 3.0].</div></includeonly><noinclude>
+Attribution of a page taken from the Calamity Mod Fandom wiki. Added by the export tool at the bottom of every such page.
+<pre>{{Fandom source|Original title}}</pre>
+[[Category:Templates]]
+</noinclude>

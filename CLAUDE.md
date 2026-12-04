@@ -44,6 +44,8 @@ python tools/old_tooltips.py                    # infobulles de Calamity par moi
 python tools/old_strings.py                     # toutes les phrases du code par date -> data/old_strings.json
 python tools/compare_wikigg.py                  # Fandom / officiel / historique -> reports/wikigg_diff.md (revue : tools/diff_review.json, docs/DIFF_FANDOM.md)
 python tools/legacy_risks.py                    # portages qui réutilisent une classe de Calamity refaite depuis -> reports/legacy_risks.md (~4 min)
+python tools/miraheze_export.py                 # wiki/ -> miraheze/ : wiki en ligne (calamityfaddon.miraheze.org), docs/WIKI.md
+python tools/miraheze_sync.py status            # ce qui a changé ; « pages » / « files » : envoi (lancé par l'utilisateur)
 python tools/selftest.py                        # serveur sans interface + Common/Debug/SelfTest.cs (jeu fermé :
                                                 # sinon TML003, le .tmod n'est pas réécrit et selftest.py refuse de tourner)
 ```

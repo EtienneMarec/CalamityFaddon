@@ -1,0 +1,6 @@
+<span class="faddon-todo" title="Not in Calamity Faddon yet">{{{1|}}}</span><noinclude>
+Marks part of a page that is not in the mod yet, for content that is not a link (links to unfinished pages are coloured automatically).
+<pre>{{Todo|The screen blur is not done.}}</pre>
+gives {{Todo|The screen blur is not done.}}
+[[Category:Templates]]
+</noinclude>

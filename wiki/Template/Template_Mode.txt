@@ -1,4 +1,4 @@
-<span class="mode-fandom" title="Full Fandom">{{{1|}}}</span>{{#if:{{{2|}}}| / <span class="mode-plus" title="Calamity++">{{{2}}}</span>}}<noinclude>
+<span class="mode-fandom" title="Full Fandom">{{{1|}}}</span>{{#if:{{{2|}}}|<span class="mode-sep"> / </span><span class="mode-plus" title="Calamity++">{{{2}}}</span>}}<noinclude>
 {{Documentation}}
 '''Mode''' shows a value that differs between the two accuracy modes of Calamity Fandom, the same way {{tl|dv}} shows values that differ between difficulties.
 
