@@ -688,12 +688,16 @@ l'effet, vulnérable = 200 %). Tout le reste est un choix, réglable dans `Commo
   Terraria est faite de quatre quarts de 8 px, pris au bloc de l'image qui a les mêmes côtés exposés (coin, bord ou
   milieu). Les blocs seuls, colonnes, lignes et trous ont donc leurs bordures. Une seule variante par case (l'image n'en
   montre qu'une) ; les motifs qui couvrent les 3 × 3 blocs (Aeroplate, Chaotic Brick) se répètent par quarts ; pas de
-  coins intérieurs ni de fusion avec la terre (cases du bloc du milieu). Les murs restent sans bordures.
+  coins intérieurs ni de fusion avec la terre (cases du bloc du milieu).
+- **[choix]** (04/12) **Bordures des murs** (`build_wall`) : même méthode avec l'image « (placed) » des murs (n × n murs
+  et leur débord de 8 px autour : 3 × 3, ou 2 × 2 pour Reinforced Acidplate ; Chaotic Brick Wall, 64 × 62, complétée
+  au milieu) : chaque case de 32 px (même disposition que les blocs) est faite de quatre quarts pris au mur de l'image
+  qui a le même côté exposé, le débord n'étant gardé que vers l'air (vers un voisin, c'est lui qui se dessine), comme les
+  planches de murs de Terraria et de Calamity. Couleur de carte = moyenne de l'intérieur de l'image (les 8 murs).
 
 - **[choix]** (02/11) **Murs du wiki** (`Content/Tiles/WikiWall.cs`, `Assets/WikiWalls/`) : tout mur dont le wiki montre
   l'image « (placed) » devient un objet qui pose un mur (8 : Abandoned Bronze Wall, Aeroplate Wall, Chaotic Brick Wall, Mossy Gravel Wall,
-  Reinforced Acidplate, Freezeplate, Noctiplate et Redplate Wall). La planche reprend le carré de 32 px du milieu de
-  l'image dans toutes ses cases (pas de variantes de bord, comme les blocs). Mossy Gravel Wall n'a pas d'icône d'objet sur
+  Reinforced Acidplate, Freezeplate, Noctiplate et Redplate Wall). Bordures : voir « Bordures des murs » (04/12). Mossy Gravel Wall n'a pas d'icône d'objet sur
   le wiki : carré de 24 px pris au milieu du mur posé.
 
 ## 7. Butin (`tools/gen_loot.py`, `Common/WikiData/WikiLoot.cs`)

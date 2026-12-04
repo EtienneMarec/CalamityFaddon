@@ -180,17 +180,48 @@ def build_tile(src, dest, bar):
     return [sum(p[i] for p in pixels) // len(pixels) for i in range(3)]
 
 
+def framed_wall(img, n, exposure):
+    """Case 32 × 32 d'un mur aux côtés exposés donnés. L'image du wiki montre n × n murs posés (16 px chacun) entourés de
+    leur débord de 8 px : chaque quart de 16 px de la case (8 px de débord + 8 px de mur) vient du mur de l'image qui a le
+    même côté exposé (bord) ou un voisin de ce côté (intérieur) ; le débord n'est gardé que du côté exposé (vers un voisin,
+    c'est lui qui se dessine), comme dans les planches de murs de Terraria."""
+    top, bottom, left, right = exposure
+    cell = Image.new("RGBA", (32, 32), (0, 0, 0, 0))
+    for qx, qy, vert, horiz in ((0, 0, top, left), (1, 0, top, right), (0, 1, bottom, left), (1, 1, bottom, right)):
+        gx = (0 if horiz else 1) if qx == 0 else (n - 1 if horiz else n - 2)
+        gy = (0 if vert else 1) if qy == 0 else (n - 1 if vert else n - 2)
+        x0, y0 = 16 * gx + 16 * qx, 16 * gy + 16 * qy
+        quad = img.crop((x0, y0, x0 + 16, y0 + 16))
+        for y in range(16):
+            for x in range(16):
+                overhang_y = y < 8 if qy == 0 else y >= 8
+                overhang_x = x < 8 if qx == 0 else x >= 8
+                if (overhang_y and not vert) or (overhang_x and not horiz):
+                    quad.putpixel((x, y), (0, 0, 0, 0))
+        cell.alpha_composite(quad, (qx * 16, qy * 16))
+    return cell
+
+
 def build_wall(src, dest):
-    """Planche de mur (468 × 180, cases de 32 px espacées de 36) dont chaque case reprend le carré de 32 px du milieu de
-    l'image « (placed) » du wiki (2 × 2 murs posés, 64 px). Renvoie la couleur moyenne (carte)."""
+    """Planche de mur (468 × 180, cases de 32 px espacées de 36, même disposition que les blocs : FRAME_EXPOSURE) tirée
+    de l'image « (placed) » du wiki (n × n murs posés + 8 px de débord autour : 64 px pour 3 × 3, 48 px pour 2 × 2) :
+    chaque case est recomposée avec les bords de l'image selon ses côtés exposés (framed_wall) ; les cases sans équivalent
+    reprennent un mur entouré. Renvoie la couleur moyenne (carte)."""
     img = next(ImageSequence.Iterator(Image.open(src))).convert("RGBA")
-    left, top = (img.width - 32) // 2, (img.height - 32) // 2
-    center = img.crop((left, top, left + 32, top + 32))
+    n = max(2, round((max(img.width, img.height) - 16) / 16))
+    size = 16 * n + 16
+    if img.size != (size, size):
+        padded = Image.new("RGBA", (size, size), (0, 0, 0, 0))
+        padded.alpha_composite(img, ((size - img.width) // 2, (size - img.height) // 2))
+        img = padded
+    center = framed_wall(img, n, (0, 0, 0, 0))
     sheet = Image.new("RGBA", (468, 180), (0, 0, 0, 0))
     for x in range(13):
         for y in range(5):
-            sheet.paste(center, (x * 36, y * 36))
+            exposure = FRAME_EXPOSURE.get((x, y))
+            sheet.paste(framed_wall(img, n, exposure) if exposure else center, (x * 36, y * 36))
     sheet.save(dest, "PNG")
+    center = img.crop((8, 8, size - 8, size - 8))
     pixels = [p for p in center.getdata() if p[3] > 128] or [(128, 128, 128, 255)]
     return [sum(p[i] for p in pixels) // len(pixels) for i in range(3)]
 

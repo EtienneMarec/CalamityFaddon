@@ -43,8 +43,8 @@ Chiffres : `reports/README.md`, `reports/recipes.md`, `reports/loot_applied.md` 
 - [x] Sources génériques de ces infobox (31/10 : 15 sur 27, les autres citent des lieux ou événements inventés)
 - [x] Variantes d'un même nom (31/10 : Zombie, Demon Eye... 5 pages)
 - [x] **Matériaux posables** (31/10) : 47 « Block » avec image posée sur le wiki (44 blocs sans bordures, 3 barres)
-- [x] Bordures des blocs posés (04/12, d'après les coins et bords de l'image 3 × 3 du wiki) ; reste : bordures des
-      murs, meubles du wiki
+- [x] Bordures des blocs posés (04/12, d'après les coins et bords de l'image 3 × 3 du wiki) , des murs le même jour ; reste :
+      meubles du wiki
 - [ ] Recettes vanilla modifiées par le wiki : 162 différences listées par l'auto-test (`reports/recipes.md`, 31/10), non appliquées — à trancher
 - [ ] Infobulles du wiki sur les objets officiels (quand le comportement correspond)
 

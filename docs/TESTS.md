@@ -1901,6 +1901,13 @@ Lot du 04/12 (90) : Martian Distress Beacon (après avoir vaincu The Starborn Mo
 - [ ] Boutique : Cheese 5 or ; Deep Brie 3 or seulement dans l'Abyss (Calamity++) ; Gouda Job 40 or après la Boss Rush
       (infobulle « it's a job that's a gouda job... ») ; se défend à l'épée (80 dégâts) contre les ennemis proches
 
+## 140. Lot du 04/12 (110) : bordures des murs du wiki
+
+`/wikigive Abandoned Bronze Wall, Aeroplate Wall, Chaotic Brick Wall, Mossy Gravel Wall, Reinforced Acidplate Wall`
+
+- [ ] Murs posés : bordure (contour sombre, orange pour Chaotic Brick) sur les côtés à l'air, comme l'image « placed » de
+      leur page ; pas de bordure entre deux murs du même type ; mur seul, ligne, colonne, trou au milieu
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (03/12) **Town Slimes** : la page dit « three / {{fantag}} six » sans dire lesquels sont d'un addon. Les six sont
