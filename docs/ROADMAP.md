@@ -72,6 +72,8 @@ Chiffres : `reports/README.md`, `reports/recipes.md`, `reports/loot_applied.md` 
       **Reste** : la Martian Madness d'après la Moth (12 vagues, renforts des Martiens, vague 12 = Empyreon) ; Rust Slime
 - [x] **Mechawyrm** (page Mechawyrm ; addon Deimos) : **04/12** mini-boss, Interplanetary Worm Food. **Reste** : vagues de
       la Martian Madness d'après la Moth
+- [x] **Distortion Essence Sphere** (page ; addon Deimos) : **04/12** vrai combat (remplace l'ennemi généré), Cosmic
+      Entangler, Cosmic Guardian porté (lot 88). **Reste** : vagues de la Martian Madness d'après la Moth
 - [ ] **Aetherial Guardian Olistene** : demande le Caelus (sous-monde), bloqué comme The Void
 - [x] **Slime Puppet Staff** (31/10, Full Fandom) : boules de slime qui servent de barrières reliées entre elles (0 dégât, 10 max)
 

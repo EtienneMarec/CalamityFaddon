@@ -126,6 +126,7 @@ de la Galileo Gladius (`CrescentMoonProj`), lames de Cosmic Shiv, Galileo Gladiu
 - [ ] **Mechawyrm** (04/12) — image du ver entier découpée (tête, un anneau, queue) ; pas d'image de la bouche ouverte
       (« Mechawyrm mouth.png » est identique). Deimian Fire, Holy Spear, Celestial Beam : images de Calamity / Terraria ;
       God Slayer Fireball en poussière.
+- [ ] **Distortion Essence Sphere** (04/12) — image fixe du wiki (162×108). Black Hole : cercle ; lasers teintés ; rayons en aplats.
 - [ ] **Goozmarie** (03/12) — image fixe du wiki (66×97) : pas d'animation de marche ni d'assise. Attendu : planche de PNJ de ville (marche, assise).
 - [ ] **Blocs posés sans bords** (49 matériaux du wiki qui se posent, plus 24 blocs fabriqués du 20/11 : briques, Flah Bricks,
       Compressed Stone Blocks : 44 blocs, 3 barres, minerais...,

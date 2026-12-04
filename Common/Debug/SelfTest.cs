@@ -1187,6 +1187,13 @@ namespace CalamityFandom.Common.Debug
                 Expect(WikiNames.FindNPCs("Cosmic Guardian").Contains(guardian), "Cosmic Guardian trouvé par sa page");
                 Expect(WikiLoot.Added.Any(a => a.npc == guardian && a.what.Contains("Cosmilite Slag")), "le Cosmic Guardian lâche de la Cosmilite Slag (après DoG)");
             }
+            // Distortion Essence Sphere (04/12) : vrai combat (plus l'ennemi généré), butin du wiki, recette du Cosmic Entangler
+            {
+                int des = ModContent.NPCType<Content.NPCs.DistortionEssenceSphere.DistortionEssenceSphere>();
+                Expect(WikiNames.FindNPCs("Distortion Essence Sphere").SequenceEqual(new[] { des }), "Distortion Essence Sphere : une seule, celle du combat");
+                Expect(WikiLoot.Added.Any(a => a.npc == des && a.what.Contains("Phantoplasm")), "la Distortion Essence Sphere lâche du Phantoplasm");
+                Expect(Main.recipe.Take(Recipe.numRecipes).Any(r => r.createItem.type == ModContent.ItemType<Content.Items.SummonItems.CosmicEntangler>()), "recette du Cosmic Entangler");
+            }
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");

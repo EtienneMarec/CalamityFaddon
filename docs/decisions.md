@@ -4784,6 +4784,23 @@ Page Cosmic Guardian (retiré de Calamity, sprites de 2022). Les deux modes.
 - Mode « autour d'un PNJ » prêt pour la Distortion Essence Sphere (lot suivant).
 - **[technique]** Paquet `GuardianFromPet` : le coup du familier se voit sur le client du joueur, le serveur fait venir le ver.
 
+### Distortion Essence Sphere, Cosmic Entangler (04/12, `Content/NPCs/DistortionEssenceSphere/`)
+
+Pages Distortion Essence Sphere et Martian Boss Summoning Items. Les deux modes. Remplace l'ennemi généré
+(`WikiData/enemies.json`, vol simple). Butin de la page par WikiLoot ; recette du wiki.
+- Valeurs de la page : vie (125 000 / 175 000 ; 70 000 / 100 000 après la vague 5, drapeau
+  `DistortionEssenceSphere.SpawnReduced`), 35 défense, 33,33 % DR, pas de contact, 15 platine, immunités, nombres de lasers,
+  de lignes, délai des Deathbeams (1,5 / 1 s), 2 Cosmic Guardians au plus, debuffs.
+- **[choix]** « 5 attacks » mais quatre décrites : les quatre, en boucle. Guardian : un Cosmic Guardian (mode « autour d'un
+  PNJ », 320 px) puis trois ruées à 22 px/image ; Lasers : cinq étoiles (une toutes les 0,75 s) en avançant à 6 px/image ;
+  Black Hole : recul 0,5 s, trou noir qui suit le joueur (jusqu'à 9 px/image) 3 s ; Deathbeams : lignes décalées d'un
+  demi-intervalle par rapport au joueur, rayons de 4 s qui tournent de 0,012 rad/image, approche à 2,5 px/image.
+- **[choix]** Dégâts « boost=0.25 » lus +25 % par difficulté (75 / 93 / 112 / 131 pour les Laser Beams...). God Slayer
+  Inferno 3 s sur les Laser Beams (seule source sans précision), Whispering Death 2 s sur les Deathbeams et le Black Hole.
+- **[choix]** Cosmic Entangler (pas d'infobox) : rareté 13, sans valeur, utilisable partout hors Martian Madness.
+- **[choix]** Pas de Taming : mini-boss d'événement. Musique Otherworldly Boss 1. Supreme Healing Potion.
+- **[technique]** Image fixe du wiki (162×108) qui « respire » ; Black Hole : cercle de Calamity ; lasers de Terraria teintés.
+
 ### Crabulon : apparition et phase passive (04/12, `Content/NPCs/MushroomElemental/`, `Common/NPCs/CrabulonPassive.cs`)
 
 Pages Crabulon (Spawn, Behavior), Mushroom Elemental et Mushy.

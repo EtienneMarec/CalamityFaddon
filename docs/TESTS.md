@@ -1630,6 +1630,17 @@ Lot du 04/12 (88) : `/wikispawn Cosmic Guardian` ; Cosmic Plushie (Chibii Devour
       phase ; trois à 30 % de la dernière phase ; ceux de DoG ne lâchent rien
 - [ ] Chibii Devourer : immobile dans le noir, son coup de couteau fait venir un Cosmic Guardian (sans butin)
 
+## 119. Lot du 04/12 (89) : Distortion Essence Sphere, Cosmic Entangler
+
+Lot du 04/12 (89) : Cosmic Entangler, Phantoplasm, Arean Conduit Plating
+
+- [ ] Cosmic Entangler : appelle la Distortion Essence Sphere (pas pendant la Martian Madness), pas consommé
+- [ ] Attaques : un Cosmic Guardian qui tourne autour d'elle (2 au plus) puis trois ruées ; étoiles de lasers violets en
+      avançant ; recul et trou noir qui suit le joueur 3 s puis éclate en lasers ; lignes qui deviennent des rayons
+      tournant dans le sens des aiguilles d'une montre (Whispering Death)
+- [ ] Butin : Arean Conduit Plating, Martian Conduit Plating, Cosmilite Slag, Phantoplasm ; plus d'ancienne version
+      « volante » de la sphère (ennemi généré retiré)
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (03/12) **Town Slimes** : la page dit « three / {{fantag}} six » sans dire lesquels sont d'un addon. Les six sont

@@ -6946,6 +6946,15 @@ Items: {
 			Not consumable
 			'''
 	}
+
+	CosmicEntangler: {
+		DisplayName: Cosmic Entangler
+		Tooltip:
+			'''
+			Summons the Distortion Essence Sphere outside of the Martian Madness event
+			Not consumable
+			'''
+	}
 }
 
 Projectiles: {
@@ -8346,6 +8355,18 @@ Projectiles: {
 
 	MechawyrmBeam: {
 		DisplayName: Celestial Beam
+	}
+
+	DistortionLaser: {
+		DisplayName: Laser Beam
+	}
+
+	DistortionBlackHole: {
+		DisplayName: Black Hole
+	}
+
+	DistortionDeathbeam: {
+		DisplayName: Deathbeam
 	}
 }
 
@@ -10342,6 +10363,11 @@ NPCs: {
 
 	CosmicGuardianTail: {
 		DisplayName: Cosmic Guardian
+	}
+
+	DistortionEssenceSphere: {
+		DisplayName: Distortion Essence Sphere
+		Bestiary: A sphere of distorted cosmic essence that guards the empowered Martian invasion, escorted by Cosmic Guardians.
 	}
 }
 

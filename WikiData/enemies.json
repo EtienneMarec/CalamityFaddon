@@ -588,26 +588,6 @@
    "night": false
   },
   {
-   "name": "DistortionEssenceSphere",
-   "displayName": "Distortion Essence Sphere",
-   "page": "Distortion Essence Sphere.txt",
-   "width": 162,
-   "height": 108,
-   "frames": 1,
-   "ai": "flier",
-   "life": 125000,
-   "damage": 0,
-   "defense": 35,
-   "knockBackResist": 0.0,
-   "money": 15000000,
-   "debuff": "God Slayer Inferno",
-   "debuffSeconds": 3,
-   "zones": [],
-   "hardmode": true,
-   "postml": true,
-   "night": false
-  },
-  {
    "name": "DivinerValkyrie",
    "displayName": "Diviner Valkyrie",
    "page": "Diviner Valkyrie.txt",
