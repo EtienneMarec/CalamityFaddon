@@ -144,7 +144,7 @@ _Généré par `tools/wiki_index.py`._ Détecté via les redirections nom offici
 | Thunderstorm | Volterion | Volterion |
 | Tome of Fates | Apathanull | Apathanull |
 | Tracking Disk | P-LSR: Aerial Tracker | AerialTracker |
-| Trash Can (pet | Danny Devito | DannyDevito |
+| Trash Can (pet) | Danny Devito | DannyDevito |
 | Triboluminescent Etomer | The Etomer | TheEtomer |
 | True Caustic Edge | Caustic Edge | TrueCausticEdge |
 | True Forbidden Oathblade | Exalted Oathblade | ExaltedOathblade |

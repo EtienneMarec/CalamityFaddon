@@ -68,6 +68,8 @@ Une page corrigée ou créée l'est directement dans `wiki/` (notre wiki, `docs/
   (nom de l'infobox et vrai titre de la page ; avant : « Jungle Dragon Yharon », titre reconstruit sans la virgule depuis
   le nom de fichier du dump ; titre corrigé dans `wiki/index.json`, les données sont maintenant rangées sous
   « Jungle Dragon, Yharon »).
+  Même correction (04/12) pour les autres pages de contenu dont une redirection donne le vrai titre : « On Fire! »,
+  « Drunk Princess' Drinks », « Trash Can (pet) », « 1.5.0.001 (music) » (rapports seulement, aucune donnée de jeu).
 - **[choix 26/10]** Fruits de vie : **Hemagrape** = Blood Orange de 2022 = Sanguine Tangerine de Calamity, **Sambucus
   Fruit** = Elderberry = Tainted Cloudberry (infobulles identiques mot pour mot ; un changelog cite `[[Hemagrape|Blood
   Orange]]`). Renommages ajoutés au glossaire. La page « Elder Berry » (redirection d'Elderberry) décrit un autre objet,

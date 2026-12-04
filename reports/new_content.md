@@ -919,7 +919,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Numbed — pas de sprite
 - [ ] Oiled — pas de sprite
 - [x] Omnislime — addon: Deimos, the Starborn Princess
-- [ ] On Fire — pas de sprite
+- [ ] On Fire! — pas de sprite
 - [ ] Poisoned — pas de sprite
 - [x] Punctured — pas de sprite
 - [x] Punishment
