@@ -2096,6 +2096,27 @@ Lot du 04/12 (114) : Flame Cube, Exo Box, Plague Station
       Seadragon 50 %, Firestorm 70 % (vérifier que le stock baisse). Infobulles de la page
 - [ ] Calamity++ : les cinq armes de Calamity 2.2.2, inchangées
 
+## 163. Lot du 04/12 (137) : Animosity, Svantechnical, Pearl God, version 2.0.1.005 en Full Fandom
+
+`/wikigive Animosity, Svantechnical, Pearl God, Musket Ball`
+
+- [ ] Full Fandom : Animosity, clic gauche lent (balle à haute vélocité, ~580 % des dégâts), clic droit rafale de trois
+      balles, la moitié des munitions économisée ; Svantechnical, flot de douze balles par usage plus une gerbe de deux ou
+      trois balles qui part du curseur (s'il est en vue), clic droit maintenu : la vue se décale vers le curseur
+      (lunette), 70 % de munitions économisées ; Pearl God, balle bleue qui éclate en onde de choc et soigne un peu,
+      avec deux à six balles en éventail qui s'élargit, le septième tir : trois grosses ondes. Infobulles de la page
+- [ ] Calamity++ : les trois armes de Calamity 2.2.2, inchangées
+
+## 164. Lot du 05/12 (138) : Polaris Parrotfish, version 2.0.1.005 en Full Fandom
+
+`/wikigive Polaris Parrotfish` (contre des ennemis qui font des dégâts : les mannequins ne donnent pas le buff)
+
+- [ ] Full Fandom : lasers violets sans munitions ; un laser qui touche donne le buff Polaris Boost 3 s (défense +2,
+      un peu de régénération) ; après 10 coups sans perdre le buff, lasers à spirale plus forts qui se divisent en
+      éclairs bleus rebondissants ; après 20, lasers à tête chercheuse qui explosent ; être touché ou changer d'objet
+      retire le buff et les paliers ; pas d'accélération près des ennemis. Infobulle de la page
+- [ ] Calamity++ : l'arme de Calamity 2.2.2, inchangée (pas de Polaris Boost)
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (04/12) **Giant Plantera Bulb en double** : Calamity 2.2.2 en a déjà une (tuile `GiantPlanteraBulb`, 5 × 5, qui

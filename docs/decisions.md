@@ -3944,6 +3944,32 @@ diffèrent du vieux code.
   choisie (Calamity remplaçait le type par son projectile tenu).
 - [technique] `StickyProjAI` / `ModifyHitNPCSticky` sont internes à Calamity 2.2.2 : copiés dans `LegacySticky`.
 
+### Lot du 04/12 (137) : Animosity, Svantechnical, Pearl God, version 2.0.1.005 en Full Fandom (`Common/Legacy/FullFandomRefontes.cs`)
+
+Même règle que le lot 133. Projectiles de Pearl God portés (`LegacyShockblastRound`, `LegacyShockblast` dans
+`Content/Legacy/Projectiles/Ranged/LegacyGunProjectiles1204.cs`) ; Animosity et Svantechnical tirent des balles de Terraria.
+
+- [choix] Animosity : temps fixes de 2.0.1.005, que décrivent les notes de la page (35 au clic gauche ; rafale de 12, 4
+  par balle, au clic droit), quel que soit le temps d'utilisation de l'infobox (12) ; Calamity ralentit son clic droit
+  de moitié, compensé.
+- [technique] Svantechnical : 2.0.1.005 lançait la balle du flot avec l'écart au curseur non normalisé (vitesse
+  énorme) : vitesse de l'arme ici ; munitions consommées à la main (Calamity en économise 80 %, la page 70 %).
+  Lunette : `Player.scope` quand on la tient (liste des armes à lunette de 2.0.1.005).
+- [technique] Pearl God : vol de vie par le système actuel de Calamity (5 % des dégâts, plafond et réserve de vol de
+  vie), traînée TransfusionTrail actuelle.
+
+### Lot du 05/12 (138) : Polaris Parrotfish, version 2.0.1.005 en Full Fandom (`Common/Legacy/FullFandomRefontes.cs`)
+
+Même règle que le lot 133. Laser (PolarStar) et éclairs (ChargedBlast2, retiré de Calamity) portés dans
+`LegacyGunProjectiles1204.cs` ; buff Polaris Boost retiré de Calamity, porté (`Content/Legacy/Buffs/StatBuffs/PolarisBoost.cs`).
+
+- [choix] Polaris Boost : défense +2, réduction des dégâts +1 % et régénération +1 (page ; le code de 2.0.1.005 ne
+  donnait que la régénération), 3 s (infobox ; 8 s dans le code).
+- [choix] Être touché retire le buff et les paliers (page : « Buffs are removed on hit » ; 2.0.1.005 retirait un
+  palier).
+- [technique] Calamity accélère le tir près des ennemis (UseSpeedMultiplier de l'arme) : compensé en Full Fandom ;
+  pénétration d'armure de Calamity (15) retirée.
+
 ### Antlion Bar (03/12)
 
 - [choix] La page dit « 25 Antlion Ore au Glass Kiln » mais aucun registre ne contient la recette : ajoutée à notre wiki

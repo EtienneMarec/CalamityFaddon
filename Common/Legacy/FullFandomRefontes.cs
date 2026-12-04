@@ -41,6 +41,17 @@ namespace CalamityFandom.Common.Legacy
     ///   chercheuse tous les 18 tirs (500 % des dégâts) qui éclate en éclats de feu (On Fire! 3 à 6 s).
     /// - Wiki : Firestorm Cannon.txt — un ou deux fusées éclairantes perçantes (3 ennemis) ; clic droit : gerbe de quatre ou
     ///   cinq fusées à 140 % des dégâts, trois fois plus lente ; 70 % de fusées économisées.
+    /// Lot du 04/12 (137) :
+    /// - Wiki : Animosity.txt — clic gauche lent (35) : balle à haute vélocité à 580 % des dégâts ; clic droit : rafale de
+    ///   trois balles (12, 4 par balle) ; 50 % de munitions économisées.
+    /// - Wiki : Svantechnical.txt — flot de balles (douze par usage) et gerbe de deux ou trois balles qui part du curseur ;
+    ///   clic droit : lunette (zoom) ; 70 % de munitions économisées.
+    /// - Wiki : Pearl God.txt — balle à onde de choc qui vole de la vie, avec des balles de plus en éventail qui s'élargit
+    ///   à chaque tir ; le septième tir : trois grosses ondes de choc à 200 % des dégâts.
+    /// Lot du 05/12 (138) :
+    /// - Wiki : Polaris Parrotfish.txt — lasers sans munitions ; chaque ennemi touché donne le Polaris Boost
+    ///   (Content/Legacy/Buffs/StatBuffs/PolarisBoost.cs) ; 10 coups de suite : lasers plus forts (125 %) qui se divisent,
+    ///   20 : lasers à tête chercheuse qui explosent ; tout se perd si le joueur est touché ou change d'objet.
     /// </summary>
     public class FullFandomRefontes : GlobalItem
     {
@@ -51,7 +62,9 @@ namespace CalamityFandom.Common.Legacy
                 || entity.type == ModContent.ItemType<CleansingBlaze>() || entity.type == ModContent.ItemType<Shadethrower>()
                 || entity.type == ModContent.ItemType<SparkSpreader>() || entity.type == ModContent.ItemType<Leviatitan>()
                 || entity.type == ModContent.ItemType<SulphuricAcidCannon>() || entity.type == ModContent.ItemType<FetidEmesis>()
-                || entity.type == ModContent.ItemType<Seadragon>() || entity.type == ModContent.ItemType<FirestormCannon>());
+                || entity.type == ModContent.ItemType<Seadragon>() || entity.type == ModContent.ItemType<FirestormCannon>()
+                || entity.type == ModContent.ItemType<Animosity>() || entity.type == ModContent.ItemType<Svantechnical>()
+                || entity.type == ModContent.ItemType<PearlGod>() || entity.type == ModContent.ItemType<PolarisParrotfish>());
 
         /// <summary>Armes à projectile tenu chez Calamity qui redeviennent des armes à tir direct (munitions consommées à la main).</summary>
         private static bool WasHoldout(int type) => type == ModContent.ItemType<FetidEmesis>() || type == ModContent.ItemType<Seadragon>()
@@ -66,6 +79,8 @@ namespace CalamityFandom.Common.Legacy
                 return 4;
             if (type == ModContent.ItemType<SparkSpreader>())
                 return 3;
+            if (type == ModContent.ItemType<Svantechnical>())
+                return 12;
             if (type == ModContent.ItemType<AuroraBlazer>() || type == ModContent.ItemType<Shadethrower>())
                 return 1;
             return 0;
@@ -84,6 +99,8 @@ namespace CalamityFandom.Common.Legacy
                 return 0.66f;
             if (type == ModContent.ItemType<SparkSpreader>())
                 return 0.7f;
+            if (type == ModContent.ItemType<Animosity>())
+                return 0.5f;
             return 0f;
         }
 
@@ -142,6 +159,23 @@ namespace CalamityFandom.Common.Legacy
                 item.useAmmo = AmmoID.None;
                 item.UseSound = SoundID.Item95;
             }
+            else if (item.type == ModContent.ItemType<Svantechnical>())
+            {
+                item.useLimitPerAnimation = null;
+                item.reuseDelay = 10;
+                item.shootSpeed = 12f;
+            }
+            else if (item.type == ModContent.ItemType<PearlGod>())
+            {
+                item.shoot = ModContent.ProjectileType<LegacyShockblastRound>();
+                item.UseSound = SoundID.Item41;
+            }
+            else if (item.type == ModContent.ItemType<PolarisParrotfish>())
+            {
+                item.shoot = ModContent.ProjectileType<LegacyPolarStar>();
+                item.UseSound = CalamityMod.Sounds.CommonCalamitySounds.LaserCannonSound;
+                item.ArmorPenetration = 0;
+            }
             else if (WasHoldout(item.type))
             {
                 // Calamity n'autorise l'usage que sans Item.shoot en vol et ne consomme des munitions que s'il y en a un :
@@ -159,7 +193,8 @@ namespace CalamityFandom.Common.Legacy
                 return new Vector2(-10, 0);
             if (type == ModContent.ItemType<Leviatitan>())
                 return new Vector2(-15, 0);
-            if (type == ModContent.ItemType<FetidEmesis>())
+            if (type == ModContent.ItemType<FetidEmesis>() || type == ModContent.ItemType<Animosity>() || type == ModContent.ItemType<Svantechnical>()
+                || type == ModContent.ItemType<PearlGod>())
                 return new Vector2(-5, 0);
             return null;
         }
@@ -167,8 +202,21 @@ namespace CalamityFandom.Common.Legacy
         // Clic droit du Firestorm Cannon : gerbe de fusées, trois fois plus lente
         public override bool AltFunctionUse(Item item, Player player) => item.type == ModContent.ItemType<FirestormCannon>();
 
-        public override float UseSpeedMultiplier(Item item, Player player) =>
-            item.type == ModContent.ItemType<FirestormCannon>() && player.altFunctionUse == 2 ? 1f / 3f : 1f;
+        public override float UseSpeedMultiplier(Item item, Player player)
+        {
+            if (item.type == ModContent.ItemType<FirestormCannon>() && player.altFunctionUse == 2)
+                return 1f / 3f;
+            // Animosity : Calamity ralentit de moitié son clic droit, les temps de 2.0.1.005 sont posés dans CanUseItem
+            if (item.type == ModContent.ItemType<Animosity>() && player.altFunctionUse == 2)
+                return 2f;
+            // Polaris Parrotfish : Calamity tire plus vite près des ennemis ; pas en 2.0.1.005
+            if (item.type == ModContent.ItemType<PolarisParrotfish>() && item.ModItem is not null)
+            {
+                float calamity = item.ModItem.UseSpeedMultiplier(player);
+                return calamity > 0f ? 1f / calamity : 1f;
+            }
+            return 1f;
+        }
 
         public override float UseTimeMultiplier(Item item, Player player)
         {
@@ -185,11 +233,25 @@ namespace CalamityFandom.Common.Legacy
                 item.UseSound = SoundID.Item92;
             else if (item.type == ModContent.ItemType<FirestormCannon>())
                 return true;
+            else if (item.type == ModContent.ItemType<Animosity>())
+            {
+                // Temps fixes de 2.0.1.005 (notes de la page) : rafale de trois balles ou tir de précision
+                bool burst = player.altFunctionUse == 2;
+                item.useTime = burst ? 4 : 35;
+                item.useAnimation = burst ? 12 : 35;
+                item.reuseDelay = burst ? 13 : 0;
+                item.UseSound = burst ? SoundID.Item31 : SoundID.Item40;
+                item.shootSpeed = burst ? 10f : 15f;
+                return true;
+            }
             return player.altFunctionUse != 2;
         }
 
         public override bool CanConsumeAmmo(Item weapon, Item ammo, Player player)
         {
+            // Munitions consommées à la main dans Shoot (Calamity économise plus que la page)
+            if (weapon.type == ModContent.ItemType<Svantechnical>())
+                return false;
             if (weapon.type == ModContent.ItemType<OverloadedBlaster>())
                 return Main.rand.NextFloat() < 0.67f / (1f - OverloadedBlaster.AmmoSavedPercent / 100f); // + les 25 % de Calamity = 33 %
             float saved = AmmoSaved(weapon.type);
@@ -328,6 +390,61 @@ namespace CalamityFandom.Common.Legacy
                     p.timeLeft = spread ? 600 : 200;
                 }
             }
+            else if (item.type == ModContent.ItemType<Animosity>())
+            {
+                if (player.altFunctionUse == 2)
+                {
+                    Vector2 v = velocity + new Vector2(Main.rand.Next(-10, 11), Main.rand.Next(-10, 11)) * 0.05f;
+                    Projectile.NewProjectile(source, position, v, type, damage, knockback, player.whoAmI);
+                }
+                else
+                    Projectile.NewProjectile(source, position, velocity, ProjectileID.BulletHighVelocity, (int)(damage * 5.8f), knockback, player.whoAmI);
+            }
+            else if (item.type == ModContent.ItemType<Svantechnical>())
+            {
+                ConsumeAmmo(player, item, 0.7f);
+                // [technique] 2.0.1.005 lançait la balle du flot avec l'écart au curseur non normalisé : vitesse de l'arme ici
+                Vector2 v = velocity + new Vector2(Main.rand.Next(-1, 2), Main.rand.Next(-1, 2)) * 0.5f;
+                Projectile.NewProjectile(source, position.X, position.Y - player.gravDir * 4f, v.X, v.Y, type, damage, knockback, player.whoAmI, 0f, Main.rand.Next(12) / 6f);
+                // Gerbe qui part du curseur, s'il est en vue
+                Vector2 from = Collision.CanHitLine(player.Center, 0, 0, Main.MouseWorld, 0, 0) ? Main.MouseWorld : player.RotatedRelativePoint(player.MountedCenter, true);
+                int count = Main.rand.Next(2, 4);
+                for (int i = 0; i < count; i++)
+                {
+                    Vector2 s = velocity + new Vector2(Main.rand.Next(-60, 61), Main.rand.Next(-60, 61)) * 0.05f;
+                    Projectile.NewProjectile(source, from, s, type, damage, knockback, player.whoAmI);
+                }
+            }
+            else if (item.type == ModContent.ItemType<PearlGod>())
+            {
+                FullFandomRefontesPlayer state = player.GetModPlayer<FullFandomRefontesPlayer>();
+                int shockblast = ModContent.ProjectileType<LegacyShockblastRound>();
+                if (state.PearlGodSpread > 6)
+                {
+                    // Septième tir : trois grosses ondes de choc
+                    state.PearlGodSpread = 1;
+                    for (int i = 0; i < 3; i++)
+                        Projectile.NewProjectileDirect(source, position, velocity, shockblast, damage * 2, knockback * 2f, player.whoAmI, 0f, 10f).extraUpdates += 9;
+                }
+                else
+                {
+                    int spread = state.PearlGodSpread;
+                    float rotation = MathHelper.ToRadians(spread);
+                    int loops = spread <= 2 ? 1 : spread <= 4 ? 2 : 3;
+                    for (int i = 0; i < loops; i++)
+                    {
+                        Projectile.NewProjectileDirect(source, position, velocity.RotatedBy(-rotation * (i + 1)), type, (int)(damage * 0.5), knockback * 0.5f, player.whoAmI).extraUpdates += spread;
+                        Projectile.NewProjectileDirect(source, position, velocity.RotatedBy(rotation * (i + 1)), type, (int)(damage * 0.5), knockback * 0.5f, player.whoAmI).extraUpdates += spread;
+                    }
+                    Projectile.NewProjectileDirect(source, position, velocity, shockblast, damage, knockback, player.whoAmI, 0f, spread).extraUpdates += spread;
+                    state.PearlGodSpread++;
+                }
+            }
+            else if (item.type == ModContent.ItemType<PolarisParrotfish>())
+            {
+                int level = player.GetModPlayer<FullFandomRefontesPlayer>().PolarisLevel;
+                Projectile.NewProjectile(source, position, velocity, item.shoot, level == 1 ? (int)(damage * 1.25) : damage, knockback, player.whoAmI, 0f, level);
+            }
             return false;
         }
 
@@ -369,6 +486,46 @@ namespace CalamityFandom.Common.Legacy
     public class FullFandomRefontesPlayer : ModPlayer
     {
         public int SeadragonShot = 1;
+        public int PearlGodSpread = 1;
+
+        /// <summary>Coups du Polaris Parrotfish depuis le dernier Polaris Boost perdu (10 : palier 1, 20 : palier 2).</summary>
+        public int PolarisHits;
+
+        public int PolarisLevel => PolarisHits >= 20 ? 2 : PolarisHits >= 10 ? 1 : 0;
+
+        public override void PostUpdateMiscEffects()
+        {
+            // Polaris Boost perdu (fin du buff ou autre objet en main) : paliers remis à zéro
+            int boost = ModContent.BuffType<Content.Legacy.Buffs.StatBuffs.PolarisBoost>();
+            if (!FandomMode.IsFull || !Player.HasBuff(boost) || Player.HeldItem.type != ModContent.ItemType<PolarisParrotfish>())
+            {
+                Player.ClearBuff(boost);
+                PolarisHits = 0;
+            }
+        }
+
+        public override void UpdateLifeRegen()
+        {
+            if (Player.HasBuff(ModContent.BuffType<Content.Legacy.Buffs.StatBuffs.PolarisBoost>()))
+            {
+                Player.lifeRegen += 1;
+                Player.lifeRegenTime += 1;
+            }
+        }
+
+        // Page : « Buffs are removed on hit » (2.0.1.005 ne retirait qu'un palier)
+        public override void OnHurt(Player.HurtInfo info)
+        {
+            Player.ClearBuff(ModContent.BuffType<Content.Legacy.Buffs.StatBuffs.PolarisBoost>());
+            PolarisHits = 0;
+        }
+
+        // Lunette du Svantechnical au clic droit (2.0.1.005 : liste des armes à lunette de Calamity)
+        public override void PostUpdateEquips()
+        {
+            if (FandomMode.IsFull && Player.HeldItem.type == ModContent.ItemType<Svantechnical>())
+                Player.scope = true;
+        }
 
         public override bool PreItemCheck()
         {

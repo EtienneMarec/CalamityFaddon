@@ -599,4 +599,299 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Ranged
             return false;
         }
     }
+
+    /// <summary>
+    /// Pearl God (ShockblastRound, lot 137) : balle qui éclate en onde de choc (Shockblast) contre un ennemi ou un bloc et
+    /// vole de la vie (5 % des dégâts, système de vol de vie actuel de Calamity). ai[1] = taille de l'onde.
+    /// </summary>
+    public class LegacyShockblastRound : ModProjectile
+    {
+        public override void SetStaticDefaults()
+        {
+            ProjectileID.Sets.TrailCacheLength[Type] = 3;
+            ProjectileID.Sets.TrailingMode[Type] = 0;
+        }
+
+        public override void SetDefaults()
+        {
+            Projectile.width = 4;
+            Projectile.height = 4;
+            Projectile.aiStyle = ProjAIStyleID.Arrow;
+            Projectile.friendly = true;
+            Projectile.DamageType = DamageClass.Ranged;
+            Projectile.penetrate = 1;
+            Projectile.timeLeft = 600;
+            Projectile.light = 0.5f;
+            Projectile.extraUpdates = 3;
+            AIType = ProjectileID.Bullet;
+        }
+
+        private void Blast()
+        {
+            if (Projectile.owner != Main.myPlayer)
+                return;
+            Projectile blast = Projectile.NewProjectileDirect(Projectile.GetSource_FromThis(), Projectile.Center, Vector2.Zero, ModContent.ProjectileType<LegacyShockblast>(),
+                Projectile.damage, 0f, Projectile.owner, 0f, Projectile.ai[1]);
+            blast.scale = Projectile.ai[1] * 0.5f + 1f;
+        }
+
+        public override bool OnTileCollide(Vector2 oldVelocity)
+        {
+            Blast();
+            return true;
+        }
+
+        public override bool PreAI()
+        {
+            Projectile.spriteDirection = Projectile.direction = (Projectile.velocity.X > 0).ToDirectionInt();
+            Projectile.rotation = Projectile.velocity.ToRotation() + (Projectile.spriteDirection == 1 ? 0f : MathHelper.Pi) + MathHelper.PiOver2 * Projectile.direction;
+            if (++Projectile.localAI[0] > 4f)
+            {
+                for (int i = 0; i < 2; i++)
+                {
+                    Vector2 at = Projectile.Center - Projectile.velocity / 10f * i;
+                    Dust dust = Dust.NewDustDirect(at, 1, 1, 185);
+                    dust.alpha = Projectile.alpha;
+                    dust.position = at;
+                    dust.velocity = -Projectile.velocity * Main.rand.NextFloat(0.5f, 0.7f);
+                    dust.noGravity = true;
+                }
+            }
+            return false;
+        }
+
+        public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone)
+        {
+            Blast();
+            Main.player[Projectile.owner].SpawnLifeStealProjectile(target, Projectile, ModContent.ProjectileType<CalamityMod.Projectiles.Healing.TransfusionTrail>(),
+                (int)System.Math.Round(hit.Damage * 0.05));
+        }
+
+        public override bool PreDraw(ref Color lightColor)
+        {
+            CalamityUtils.DrawAfterimagesCentered(Projectile, ProjectileID.Sets.TrailingMode[Type], lightColor, 1);
+            return false;
+        }
+    }
+
+    /// <summary>Pearl God (Shockblast) : onde de choc de poussière bleue, touche tout ce qui est autour pendant 10 images.</summary>
+    public class LegacyShockblast : ModProjectile
+    {
+        public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
+
+        public override void SetDefaults()
+        {
+            Projectile.width = 20;
+            Projectile.height = 20;
+            Projectile.friendly = true;
+            Projectile.ignoreWater = true;
+            Projectile.tileCollide = false;
+            Projectile.DamageType = DamageClass.Ranged;
+            Projectile.penetrate = -1;
+            Projectile.timeLeft = 10;
+            Projectile.usesLocalNPCImmunity = true;
+            Projectile.localNPCHitCooldown = 15;
+        }
+
+        public override void AI()
+        {
+            Lighting.AddLight(Projectile.Center, 0f, 0f, 0.25f);
+            float count = 25f;
+            if (Projectile.ai[0] > 180f)
+                count -= (Projectile.ai[0] - 180f) / 2f;
+            if (count <= 0f)
+            {
+                count = 0f;
+                Projectile.Kill();
+            }
+            count *= 0.7f;
+            Projectile.ai[0] += 4f;
+            float size = Projectile.ai[1] * 0.5f + 1f;
+            for (int i = 0; i < count; i++)
+            {
+                Vector2 v = new Vector2(Main.rand.Next(-10, 11), Main.rand.Next(-10, 11)) * size;
+                float speed = Main.rand.Next(3, 9) * size;
+                v = v == Vector2.Zero ? Vector2.Zero : v * (speed / v.Length());
+                Dust dust = Dust.NewDustDirect(Projectile.position, Projectile.width, Projectile.height, 185);
+                dust.scale = size;
+                dust.noGravity = true;
+                dust.position = Projectile.Center + new Vector2(Main.rand.Next(-10, 11), Main.rand.Next(-10, 11));
+                dust.velocity = v;
+            }
+        }
+    }
+
+    /// <summary>
+    /// Polaris Parrotfish (PolarStar, lot 138) : laser. ai[1] = palier : 0 normal, 1 se divise en deux à quatre éclairs qui
+    /// rebondissent (85 % des dégâts), 2 se dirige vers les ennemis et explose (moitié des dégâts autour). Chaque ennemi
+    /// touché donne le Polaris Boost et compte pour le palier (Full Fandom, FullFandomRefontesPlayer).
+    /// </summary>
+    public class LegacyPolarStar : ModProjectile
+    {
+        public override string Texture => "CalamityMod/Projectiles/LaserProj";
+        private const int Dust1 = 86;
+        private const int Dust2 = 91;
+
+        public override void SetDefaults()
+        {
+            Projectile.width = 10;
+            Projectile.height = 10;
+            Projectile.friendly = true;
+            Projectile.alpha = 255;
+            Projectile.penetrate = 1;
+            Projectile.extraUpdates = 1;
+            Projectile.timeLeft = 300;
+            Projectile.DamageType = DamageClass.Ranged;
+        }
+
+        public override void AI()
+        {
+            if (Projectile.ai[1] == 2f || Projectile.ai[1] == 1f)
+            {
+                Lighting.AddLight(Projectile.Center, 0.25f, 0f, 0.25f);
+                Projectile.localAI[0]++;
+                if (Projectile.localAI[0] == 48f)
+                    Projectile.localAI[0] = 0f;
+                else
+                {
+                    for (int d = 0; d < 2; d++)
+                    {
+                        int dustType = d == 0 ? Dust1 : Dust2;
+                        Vector2 offset = -Vector2.UnitY.RotatedBy(Projectile.localAI[0] * 0.1308997f + d * MathHelper.Pi) * new Vector2(5f, 10f);
+                        Dust spiral = Dust.NewDustDirect(Projectile.Center, 0, 0, dustType, 0f, 0f, 160);
+                        spiral.scale = dustType == Dust1 ? 1.5f : 1f;
+                        spiral.noGravity = true;
+                        spiral.position = Projectile.Center + offset;
+                        spiral.velocity = Projectile.velocity;
+                        Dust trail = Dust.NewDustDirect(Projectile.position, Projectile.width, Projectile.height, dustType, 0f, 0f, 100, default, 0.8f);
+                        trail.noGravity = true;
+                        trail.velocity *= 0f;
+                    }
+                }
+            }
+
+            if (Projectile.ai[1] == 2f)
+                CalamityUtils.HomeInOnNPC(Projectile, !Projectile.tileCollide, 200f, 12f, 20f);
+            else
+            {
+                if (Projectile.alpha > 0)
+                    Projectile.alpha = System.Math.Max(0, Projectile.alpha - 25);
+                float max = Projectile.ai[1] == 1f ? 30f : 40f;
+                Projectile.localAI[0] = System.Math.Min(max, Projectile.localAI[0] + (Projectile.ai[1] == 1f ? 1f : 1.5f));
+            }
+        }
+
+        public override Color? GetAlpha(Color lightColor) => new Color(255, 255, 255, Projectile.alpha);
+
+        public override bool PreDraw(ref Color lightColor) => Projectile.DrawBeam(40f, 1.5f, lightColor);
+
+        public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone)
+        {
+            if (Projectile.owner != Main.myPlayer)
+                return;
+            Player player = Main.player[Projectile.owner];
+            if ((target.damage > 5 || target.boss) && !target.SpawnedFromStatue)
+                player.AddBuff(ModContent.BuffType<Buffs.StatBuffs.PolarisBoost>(), 180);
+            player.GetModPlayer<Common.Legacy.FullFandomRefontesPlayer>().PolarisHits++;
+        }
+
+        public override bool OnTileCollide(Vector2 oldVelocity)
+        {
+            Collision.HitTiles(Projectile.position + Projectile.velocity, Projectile.velocity, Projectile.width, Projectile.height);
+            SoundEngine.PlaySound(SoundID.Dig, Projectile.position);
+            return true;
+        }
+
+        public override void OnKill(int timeLeft)
+        {
+            SoundEngine.PlaySound(SoundID.Item62 with { Volume = SoundID.Item62.Volume * 0.5f }, Projectile.position);
+            if (Projectile.ai[1] == 1f && Projectile.owner == Main.myPlayer)
+            {
+                int count = Main.rand.Next(2, 5);
+                for (int k = 0; k < count; k++)
+                    Projectile.NewProjectile(Projectile.GetSource_FromThis(), Projectile.position, new Vector2(Main.rand.Next(-10, 11), Main.rand.Next(-10, 11)) * 2f,
+                        ModContent.ProjectileType<LegacyChargedBlast>(), (int)(Projectile.damage * 0.85), (int)(Projectile.knockBack * 0.5), Projectile.owner);
+            }
+            if (Projectile.ai[1] == 2f)
+            {
+                Projectile.ExpandHitboxBy(150);
+                Projectile.maxPenetrate = -1;
+                Projectile.penetrate = -1;
+                Projectile.usesLocalNPCImmunity = true;
+                Projectile.localNPCHitCooldown = 10;
+                Projectile.damage /= 2;
+                Projectile.Damage();
+                const int ring = 36;
+                for (int d = 0; d < ring; d++)
+                {
+                    Vector2 at = (Vector2.Normalize(Projectile.velocity) * new Vector2(Projectile.width / 2f, Projectile.height) * 0.3f)
+                        .RotatedBy((d - (ring / 2 - 1)) * MathHelper.TwoPi / ring) + Projectile.Center;
+                    Vector2 v = at - Projectile.Center;
+                    foreach (float f in new[] { 0.3f, 0.2f, 0.1f })
+                        Dust.NewDustDirect(at + v, 0, 0, Main.rand.NextBool(2) ? Dust1 : Dust2, v.X * f, v.Y * f, 100, default, 2f).noGravity = true;
+                }
+                bool alt = Main.rand.NextBool();
+                float start = Main.rand.NextFloat(0f, MathHelper.TwoPi);
+                for (float angle = 0f; angle < MathHelper.TwoPi; angle += 0.05f)
+                {
+                    alt = !alt;
+                    Vector2 v = angle.ToRotationVector2() * (2f + (float)(System.Math.Sin(start + angle * 3f) + 1) * 2.5f) * Main.rand.NextFloat(0.95f, 1.05f);
+                    Dust d = Dust.NewDustPerfect(Projectile.Center, alt ? Dust1 : Dust2, v);
+                    d.noGravity = true;
+                    d.customData = 0.025f;
+                    d.scale = 2f;
+                }
+            }
+        }
+    }
+
+    /// <summary>Polaris Parrotfish (ChargedBlast2, retiré de Calamity) : éclair bleu qui rebondit deux fois et traverse trois ennemis.</summary>
+    public class LegacyChargedBlast : ModProjectile
+    {
+        public override string Texture => "CalamityMod/Projectiles/LaserProj";
+
+        public override void SetDefaults()
+        {
+            Projectile.width = 5;
+            Projectile.height = 5;
+            Projectile.friendly = true;
+            Projectile.DamageType = DamageClass.Ranged;
+            Projectile.penetrate = 3;
+            Projectile.extraUpdates = 2;
+            Projectile.alpha = 255;
+            Projectile.timeLeft = 200;
+        }
+
+        public override void AI()
+        {
+            if (Projectile.alpha > 0)
+                Projectile.alpha = System.Math.Max(0, Projectile.alpha - 25);
+            Lighting.AddLight(Projectile.Center, 0f, 0.3f, 0.7f);
+            Projectile.localAI[0] = System.Math.Min(30f, Projectile.localAI[0] + 1f);
+        }
+
+        public override Color? GetAlpha(Color lightColor) => new Color(100, 100, 255, 0);
+
+        public override bool PreDraw(ref Color lightColor) => Projectile.DrawBeam(100f, 3f, lightColor);
+
+        public override bool OnTileCollide(Vector2 oldVelocity)
+        {
+            SoundEngine.PlaySound(SoundID.Item10, Projectile.position);
+            if (--Projectile.penetrate <= 0)
+                Projectile.Kill();
+            else
+            {
+                if (Projectile.velocity.X != oldVelocity.X)
+                    Projectile.velocity.X = -oldVelocity.X;
+                if (Projectile.velocity.Y != oldVelocity.Y)
+                    Projectile.velocity.Y = -oldVelocity.Y;
+            }
+            return false;
+        }
+
+        public override void OnKill(int timeLeft) =>
+            Dust.NewDust(Projectile.position + Projectile.velocity, Projectile.width, Projectile.height, 160, Projectile.oldVelocity.X * 0.5f, Projectile.oldVelocity.Y * 0.5f);
+
+        public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.immune[Projectile.owner] = 3;
+    }
 }

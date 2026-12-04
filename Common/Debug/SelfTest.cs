@@ -1553,6 +1553,27 @@ namespace CalamityFandom.Common.Debug
                     && full == direct,
                     "Refontes (lot 136) : Leviatitan, Sulphuric Acid Cannon, Fetid Emesis, Seadragon et Firestorm Cannon de 2.0.1.005 en Full Fandom seulement");
             }
+            // Lot 137 (04/12) : Svantechnical et Pearl God de 2.0.1.005 en Full Fandom seulement
+            {
+                bool full = Common.Config.FandomMode.IsFull;
+                Item svan = ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Ranged.Svantechnical>()];
+                Item pearl = ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Ranged.PearlGod>()];
+                Expect(full == (svan.useLimitPerAnimation == null && svan.reuseDelay == 10)
+                    && full == (pearl.shoot == ModContent.ProjectileType<Content.Legacy.Projectiles.Ranged.LegacyShockblastRound>()),
+                    $"Refontes (lot 137) : Svantechnical et Pearl God de 2.0.1.005 en Full Fandom seulement ({svan.useLimitPerAnimation}, {pearl.shoot})");
+            }
+            // Lot 138 (05/12) : Polaris Parrotfish de 2.0.1.005 en Full Fandom seulement, Polaris Boost
+            {
+                bool full = Common.Config.FandomMode.IsFull;
+                Item polaris = ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Ranged.PolarisParrotfish>()];
+                Expect(full == (polaris.shoot == ModContent.ProjectileType<Content.Legacy.Projectiles.Ranged.LegacyPolarStar>() && polaris.ArmorPenetration == 0),
+                    $"Refontes (lot 138) : Polaris Parrotfish de 2.0.1.005 en Full Fandom seulement ({polaris.shoot})");
+                var polarisPlayer = new Common.Legacy.FullFandomRefontesPlayer();
+                polarisPlayer.PolarisHits = 10;
+                int l1 = polarisPlayer.PolarisLevel;
+                polarisPlayer.PolarisHits = 20;
+                Expect(l1 == 1 && polarisPlayer.PolarisLevel == 2, "Polaris Parrotfish : paliers à 10 et 20 coups");
+            }
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");

@@ -7429,6 +7429,10 @@ Projectiles: {
 	LegacyArcherfishShot.DisplayName: Water Round
 	LegacySeaDragonRocket.DisplayName: Seadragon Rocket
 	LegacyRocketFire.DisplayName: Fire
+	LegacyShockblastRound.DisplayName: Shockblast Round
+	LegacyShockblast.DisplayName: Shockblast
+	LegacyPolarStar.DisplayName: Polar Star
+	LegacyChargedBlast.DisplayName: Charged Blast
 	PlagueBalloonBee.DisplayName: Plague Bee
 	VoidBarrierBurst.DisplayName: Void Barrier
 	VoidDarkEnergy.DisplayName: Dark Energy
@@ -9516,6 +9520,11 @@ Buffs: {
 	ElysianGuard: {
 		DisplayName: Elysian Gar
 		Description: Movement speed reduced, other stats buffed
+	}
+
+	PolarisBoost: {
+		DisplayName: Polaris Boost
+		Description: The Northern Star empowers your weapon
 	}
 
 	PlagueCartBuff: {
@@ -11915,6 +11924,29 @@ FullFandomRefontes: {
 	Shadethrower.Tooltip: 66% chance to not consume gel
 	SparkSpreader.Tooltip: 70% chance to not consume gel
 	Leviatitan.Tooltip: Converts musket balls into toxic and normal water blasts
+	PolarisParrotfish.Tooltip:
+		'''
+		It carries the mark of the Northern Star
+		Projectile hits grant buffs to the weapon and the player
+		Buffs are removed on hit
+		'''
+	Animosity.Tooltip:
+		'''
+		50% chance to not consume ammo
+		Fires a powerful sniper round
+		Right click to fire a burst of bullets
+		'''
+	Svantechnical.Tooltip:
+		'''
+		Fires several barrages of bullets
+		Right click to zoom out
+		'''
+	PearlGod.Tooltip:
+		'''
+		Your life is mine...
+		Fires shockblast rounds that emit massive explosions and steal enemy life as well as additional bullets
+		Every seventh shot fires a massive shockblast
+		'''
 	SulphuricAcidCannon.Tooltip: Fires an acidic shot that sticks to enemies and dissolves them
 	FetidEmesis.Tooltip:
 		'''
