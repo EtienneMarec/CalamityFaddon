@@ -382,26 +382,6 @@
    "night": false
   },
   {
-   "name": "Clamitas",
-   "displayName": "Clamitas",
-   "page": "Clamitas.txt",
-   "width": 178,
-   "height": 220,
-   "frames": 1,
-   "ai": "fighter",
-   "life": 5000,
-   "damage": 70,
-   "defense": 9999,
-   "knockBackResist": 0.0,
-   "money": 250000,
-   "debuff": "Clamity",
-   "debuffSeconds": 0,
-   "zones": [],
-   "hardmode": false,
-   "postml": false,
-   "night": false
-  },
-  {
    "name": "ClockworkBat",
    "displayName": "Clockwork Bat",
    "page": "Clockwork Bat.txt",

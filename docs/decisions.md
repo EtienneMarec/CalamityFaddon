@@ -5281,6 +5281,25 @@ dans un monde Crimson (pages).
   seulement appelé par l'Ent ; flotte vers le joueur, s'arrête quand celui-ci est tourné vers lui ; invincible tant que
   son Ent vit (légèrement doré), meurt 1 s après lui. **[choix]** 4 px/image à travers les blocs.
 
+### Clamitas (04/12, `Content/NPCs/Clamitas/Clamitas.cs`)
+
+- Classe dédiée à la place de l'ennemi générique (qui marchait sans attaquer et n'apparaissait pas) ; les deux modes.
+  Valeurs de l'infobox (pré-Hardmode / Hardmode lus d'après `Main.hardMode`, « boost=0.2 » = +20 % par difficulté :
+  70 / 84 / 98 / 112 et 120 / 144 / 168 / 192). Passif et fermé (9 999 défense, pas de dégâts de contact) ; au 5e coup,
+  agressif et Clamity (le debuff de Calamity, celui de la Giant Clam : Clams agressifs, apparitions accélérées).
+  Butin et éléments par le nom (WikiLoot, ElementData).
+- **[choix]** Apparition : Brimstone Crag, poids 0,01, un seul à la fois. Une attaque toutes les 4 s : écrasement 2 fois
+  sur 3 (téléportation à 20 blocs au-dessus du joueur, 1 s à le suivre — 0,5 s en Hardmode —, chute à 12 px/image —
+  18 en Hardmode — à travers les blocs tant qu'il est au-dessus du joueur, fléchettes en éventail vers le haut à
+  l'impact), sinon il se ferme 1,5 s puis 9 Hellblasts arrivent d'un côté au hasard à 60 blocs, espacées de 4 blocs,
+  avec un trou de deux places. Hardmode, toutes les 3 s : une Gigablast tombe de 40 blocs au-dessus du joueur et éclate
+  à sa hauteur en 7 fléchettes vers le bas, ou deux Fireblasts horizontales (10 px/image, 2 s) qui éclatent en
+  4 fléchettes. Clamity donné aux joueurs à moins de 150 blocs tant qu'il est agressif ; pendant ce temps seuls des
+  Clams apparaissent autour d'eux. Il se referme si le joueur meurt ou s'éloigne à plus de 250 blocs.
+- **[technique]** Projectiles : BrimstoneBarrage (fléchettes) et BrimstoneHellblast de Calamity ; Gigablast et Fireblast
+  refaites en simple (textures et sons de Supreme Calamitas, dont les projectiles dépendent du boss). Pas d'image
+  fermée : coquille assombrie et tassée. L'immunité à Rancor Burn est ignorée (debuff inexistant).
+
 ### Plague Emperor (04/12, `Content/NPCs/PlagueEmperor/PlagueEmperor.cs`)
 
 - Classe dédiée à la place de l'ennemi générique (qui marchait sans attaquer) ; les deux modes. Valeurs de l'infobox,

@@ -8668,6 +8668,14 @@ Projectiles: {
 	EntThorn: {
 		DisplayName: Root
 	}
+
+	ClamitasGigablast: {
+		DisplayName: Brimstone Gigablast
+	}
+
+	ClamitasFireblast: {
+		DisplayName: Brimstone Fireblast
+	}
 }
 
 Stamina.Gauge: Stamina: {0}/{1}
@@ -10947,6 +10955,10 @@ NPCs: {
 
 	Crackling: {
 		DisplayName: Crackling
+	}
+
+	Clamitas: {
+		DisplayName: Clamitas
 	}
 }
 

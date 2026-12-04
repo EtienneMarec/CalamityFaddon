@@ -1981,6 +1981,15 @@ Lot du 04/12 (114) : Flame Cube, Exo Box, Plague Station
       Meteor Head ; Cuboid Curse et Frost Imp se téléportent et lancent des sphères ; Diviner Valkyrie vole et tire des
       plumes ; Sand Tortoise roule en carapace. Animation correcte (pas de sprite figé ni découpé de travers)
 
+## 150. Lot du 04/12 (125) : Clamitas
+
+`/wikispawn Clamitas` (avant puis après le Hardmode)
+
+- [ ] Fermé et sans dégâts ; au 5e coup il s'ouvre, debuff Clamity, seuls des Clams apparaissent et attaquent.
+      Toutes les 4 s : téléportation au-dessus de soi puis chute avec un éventail de fléchettes, ou il se ferme et un
+      mur de Hellblasts (avec un trou) arrive du bord de l'écran. En Hardmode, en plus : Gigablast qui tombe et éclate,
+      ou deux Fireblasts de chaque côté. Butin : Brimstone Sword, Brimstone Slag (+ objets Hardmode)
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (04/12) **Noms vandalisés des boss officiels** : les infobox de The Slime God nomment ses slimes « Red mothafucka »,
