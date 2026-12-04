@@ -1742,6 +1742,16 @@ Lot du 04/12 (90) : Martian Distress Beacon (après avoir vaincu The Starborn Mo
 - [ ] Provi's Blessing avec le Profaned Soul Artifact : +15 % / +16 / +4 et régénération, message dans l'infobulle ; avec
       le Profaned Soul Crystal : messages « too defiled » tant que les Exo Mechs et Supreme Calamitas ne sont pas vaincus
 
+## 129. Lot du 04/12 (99) : Light Wraith
+
+`/wikispawn Light Wraith` (ou : une maison libre, sans autre condition)
+
+- [ ] Toujours nommé Guarian ; répliques de la page (sans maison, nuit, neige, fête, Blood Moon avant/après le Moon Lord,
+      éclipse, Angler, Brimstone Witch, Profaned Birb ; avec un boss en vie : « I am not killing the boss for you »)
+- [ ] « Next Target » : réplique sur le premier boss pas encore vaincu de la liste (The Calamity, Inventors, Wulfrum
+      Excavator, King Slime... jusqu'au Wall of Flesh), puis une réplique de fin
+- [ ] Se défend avec des orbes de lumière qui tirent des traits dorés (Holy Flames)
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (03/12) **Town Slimes** : la page dit « three / {{fantag}} six » sans dire lesquels sont d'un addon. Les six sont

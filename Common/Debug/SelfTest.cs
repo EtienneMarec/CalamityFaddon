@@ -1261,6 +1261,11 @@ namespace CalamityFandom.Common.Debug
             Expect(WikiNames.FindNPCs("Profaned Birb").Contains(birb) && ContentSamples.NpcsByNetId[birb].townNPC && Language.Exists("UI.PetTheAnimal")
                 && Language.Exists("Mods.CalamityFandom.NPCs.ProfanedBirb.Dialogue.SameHouse3") && Language.Exists("Mods.CalamityFandom.Buffs.ProvisBlessing.CrystalHalf"),
                 "Profaned Birb et Provi's Blessing");
+            // Light Wraith (04/12) : PNJ de ville, réplique « Next Target » pour chaque boss de la liste
+            int wraith = ModContent.NPCType<Content.NPCs.LightWraith.LightWraith>();
+            Expect(WikiNames.FindNPCs("Light Wraith").Contains(wraith) && ContentSamples.NpcsByNetId[wraith].townNPC
+                && Language.Exists("Mods.CalamityFandom.NPCs.LightWraith.Dialogue.Target." + Content.NPCs.LightWraith.LightWraith.NextTarget()),
+                $"PNJ de ville Light Wraith (prochaine cible : {Content.NPCs.LightWraith.LightWraith.NextTarget()})");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");

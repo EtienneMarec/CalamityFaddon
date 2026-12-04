@@ -1231,7 +1231,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Drunk Princess
 - [ ] Falconer
 - [x] Goozmarie
-- [ ] Light Wraith — addon: Tranquility Mod
+- [x] Light Wraith — addon: Tranquility Mod
 - [x] Profaned Birb — addon: Profaned Birb
 - [x] Sloome
 - [x] Snowman

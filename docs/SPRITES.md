@@ -157,6 +157,7 @@ de la Galileo Gladius (`CrescentMoonProj`), lames de Cosmic Shiv, Galileo Gladiu
 - [ ] **The General** (PNJ) : le wiki n'a qu'une image fixe ; la feuille de 25 images de `Content/NPCs/TheGeneral/TheGeneral.png`
       est faite de cette image répétée (sans marche ni attaque). Une vraie feuille animée serait la bienvenue.
 
+- [ ] **Light Wraith** (PNJ, 04/12) : idem (image 32×52 répétée ; tête = icône de carte).
 - [ ] **Profaned Birb** (PNJ, 04/12) : idem (image 41×28 répétée ; tête = icône de carte).
 - [ ] **Wet Rat** (PNJ, 04/12) : idem (image 30×18 du wiki répétée ; tête = l'image entière).
 - [ ] **Zeratros** (PNJ, 04/12) : même cas que The Turtle et Arc ci-dessous (image fixe répétée sur 25 images ; tête = icône de carte).

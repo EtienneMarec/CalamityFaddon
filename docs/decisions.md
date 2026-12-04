@@ -4904,6 +4904,16 @@ Pages Crabulon (Spawn, « In Delicious Meat Ending route », Notes, Quotes) et D
 - **[choix]** Répliques dans le chat en bleu. Les deux modes : arrivée (1 % de chances le 1er avril : la publicité), 75 %,
   défaite ; Full Fandom : attaqué (fin de la phase passive), laissé tranquille (départ), seconde phase (enfouissement).
 
+### Light Wraith (04/12, `Content/NPCs/LightWraith/`)
+
+- PNJ de ville de la page (1 000 000 PV, 0 défense, pas de recul), toujours nommé Guarian, sans condition d'arrivée ;
+  répliques de la page ; bouton « Next Target » avec les répliques de la page, dans l'ordre de sa liste.
+- [choix] Next Target : saute Monstro et The Scrapyard Ensemble (pas faits) ; EoW/BoC et Hive Mind/Perforators selon le
+  mal du monde ; la liste s'arrête au Wall of Flesh (fin de la page) : réplique de fin écrite ici.
+- [choix] Purified n'a pas de page : les traits infligent Holy Flames 3 s. Orbe : 2 s, un trait de 60 dégâts toutes les
+  20 images vers l'ennemi le plus proche (moins de 600 px). Réplique Nightmare Mode non faite (mode absent).
+- Les deux modes.
+
 ### Profaned Birb et Provi's Blessing (04/12, `Content/NPCs/ProfanedBirb/`)
 
 - PNJ de la page (1 000 PV, 60 défense), toujours nommée Providence, après Providence ; Snacks = un Gummy Worm contre

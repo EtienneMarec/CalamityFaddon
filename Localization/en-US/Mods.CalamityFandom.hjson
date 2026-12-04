@@ -8442,6 +8442,13 @@ Projectiles: {
 	ZeratrosSoundWave: {
 		DisplayName: Sound Wave
 	}
+
+	LightWraithOrb: {
+		DisplayName: Light Orb
+	}
+	LightWraithBolt: {
+		DisplayName: Light Bolt
+	}
 }
 
 Stamina.Gauge: Stamina: {0}/{1}
@@ -10570,6 +10577,65 @@ NPCs: {
 			Petted: "*blushes* D-Don't even think about p-petting me... Hmph."
 			Fed: "*happy chirping* Very well, human. Accept my blessing."
 			NoSnack: A gummy worm, human. Bring me a gummy worm.
+		}
+	}
+
+	LightWraith: {
+		DisplayName: Light Wraith
+		NextTargetButton: Next Target
+
+		Dialogue: {
+			Homeless0: I don't have anywhere to practice my magic! That was a lie, but I like complaining.
+			Homeless1: You Terrarians always build hotels, right?.
+			Homeless2: I don't like being homeless.
+			Any0: All those wars were just happy little accidents.
+			Any1: I don't get why the Void Man hates me so much. Anyways, wanna go kill the Void Man?
+			Any2: Man, what does my boss even do all day?.
+			Any3: Yes, I'm the famous Light Wraith. How did you know?
+			Any4: Go away. I'm having some Calamitea.
+			Any5: Target practice is important. On people. Live people.
+			Any6: My boss created me for like, killing people, but he just makes me create Calamitea for him!
+			Any7: God of Light. God of Light. Sorry, that was a stroke.
+			Any8: Why is the Void Man the Void Man? There is no void!
+			Any9: K I T C H E N   G U N .
+			Any10: Why do I feel like my creator just took a picture and made it white as my body?
+			Night: Snore. Snore. Go away. Snore. Snore.
+			Snow0: Xeroc I love this place! So cold! So barren! It's perfect
+			Snow1: Dude, this place rocks. I fucking love winter!
+			Party0: That Party Girl sure does know how to throw a good party.
+			Party1: I tried to get some punch, but it phased right through me.
+			BloodMoon0: How did this happen?
+			BloodMoon1: Moon Lord, I swear to Xeroc I will END YOU!
+			BloodMoonML: My disappointment is immeasurable, and my day is ruined.
+			Eclipse0: Why is everyone entranced by that eclipse? Have they never seen a black hole?
+			Eclipse1: I'm trying to enjoy myself, and those creepy crawlies are disturbing me!
+			Angler: KILL. THAT. LITTLE. IEFJDFK. That's a swear, by the way!
+			Witch: WHAT DO YOU MEAN YOU DIDN'T KILL HER?
+			Birb: I don't even care if Providence isn't dead. This is funny as hell.
+			Boss: I am not killing the boss for you. Sorry.
+
+			Target: {
+				TheCalamity: So you really want to start killing? Talk to that big dark hand, you can use that brown orb thing to get it's attention.
+				Inventors: Ah, the Wulfrums. They would be useful if that metal wasn't so brittle. Use one of those Power Cells on a transmitter to contact them.
+				WulfrumExcavator: Draedon made a Wulfrum worm long ago. Barely came up to anything useful. Try to destroy one of those amplifiers while you have an Ogscule and it should appear.
+				KingSlime: The ultimate leader of the slimes. Except for a good few. Mash together some gel and a crown and wave it around to get it to come out.
+				DesertScourge: You want sandstorms, right? Then go kill this dry husk of a shell of a worm. Use a Desert Medallion to lure it to you.
+				EyeofCthulhu: Moon Lord causing problems, I see. His eye has been wandering for a long time now. Something suspicious will catch it's attention.
+				Crabulon: Ah, Crabulon. This guy owes me A TON. OF MONEY. LITERALLY. Bring a Mushroom Elemental near a Barocrab to summon it.
+				Acidsighter: The Moon Lord's other eye, somehow more powerful thanks to sulfuric acid. Get some sclera or something and use it in the poison sea to attract it.
+				EaterofWorlds: I got another worm for ya, one of two things the Corruption will spit at ya. Break those orbs or use some wormy food to attract and kill it.
+				BrainofCthulhu: A brain. With a heart inside of it. Surrounded by eyes. Break those hearts or use something boney and bloody to attract and kill it.
+				HiveMind: One of the most concentrated beings in the corruption. Find one of those tumors and kill it to anger it.
+				Perforators: You love worms, right? Then you're gonna love this target. There are 3 of them! Find one of those cysts and kill it to anger it.
+				QueenBee: NOT THE BEES! AAAAAAAAA! Anyways, break a larva for mash together bee parts to lure it near.
+				Skeletron: I don't really have any info on this guy, just go summon it at the dungeon. But beware, you many have a bad time.
+				Goozma: A being that could become beyond comprehension, but not yet. Try to figure something out to spawn it, cause I have nothing.
+				AquaticScourge: Something's wrong. You shouldn't be fighting this next target right now.
+				SlimeGod: A core broken off from Goozma itself, this being is protected by it's two vassals. Use some sludge or something to spawn it.
+				CeasingVoid: A shell of dark matter, empty as the wearer has gone on vacation. Use a Kos Fragment to slowly tear it apart.
+				WallofFlesh: I think you are ready to take the next step. Go to the Underworld and throw one of those Voodoo Dolls into the lava.  P r e p a r e .
+				Done: That's everything on my list. You're on your own now, killer.
+			}
 		}
 	}
 }
