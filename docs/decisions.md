@@ -823,6 +823,9 @@ l'effet, vulnérable = 200 %). Tout le reste est un choix, réglable dans `Commo
   Phantom Spirit (un seul Phantom Spirit en jeu). La liste des PNJ introuvables est maintenant dans
   `reports/loot_applied.md`. Conséquence en Full Fandom : la règle « drops hors wiki retirés » s'applique aussi à ces
   PNJ (4 drops de plus retirés).
+- **[technique]** (04/12) Éléments : les alias manuels du glossaire (`aliases`, nom du wiki → nom en jeu) servent aussi
+  dans ce sens pour les pages d'objets officiels (avant, seulement à l'envers) : la Genesis de Calamity reçoit les
+  éléments de la page « Genisis » (Magic).
 - **[choix]** (04/12) **The Magnificent Lightning Avian** : sa page liste « Magnificent Lightning Avian Mask / Trophy » et
   « The Magnificent Lightning Avian (Lore) », sans pages ; ce sont les Dragonfolly Mask / Trophy et le lore « The
   Dragonfolly » (le boss seul a changé de nom, `nameOnly`) : alias dans `glossary.json` → `aliases`. Avant, introuvables,

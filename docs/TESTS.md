@@ -1952,6 +1952,7 @@ Lot du 04/12 (114) : Flame Cube, Exo Box, Plague Station
 ## 146. Lot du 04/12 (118) : butin de The Magnificent Lightning Avian
 
 - [ ] Full Fandom : le Dragonfolly lâche toujours son masque (14 %), son trophée (10 %) et son lore au premier kill
+- [ ] (lot 119) Genesis (arme magique de Calamity) : infobulle « Elements: Magic »
 
 ## Décisions en attente (pas des tests)
 

@@ -132,6 +132,15 @@ def main():
         known = (target in items or target in npcs or target in full_items or target in full_npcs)
         if known and source not in items and source not in npcs:
             alias_map.setdefault(target, []).append(source)
+    # Alias manuels du glossaire (nom du wiki -> nom en jeu, 04/12) : aussi dans ce sens, pour une page dont l'objet porte
+    # un autre nom en jeu (« Genisis » = la Genesis de Calamity)
+    # Seulement pour les pages d'objets officiels (« Bundle o' Bones » -> Bone sert aux recettes, pas à l'arme du wiki)
+    status = {p["title"]: p.get("status") for p in index.values()}
+    for wiki_name, game_name in glossary.get("aliases", {}).items():
+        if status.get(wiki_name) not in ("official", "renamed", "group"):
+            continue
+        if (wiki_name in items or wiki_name in npcs) and game_name not in alias_map.get(wiki_name, []):
+            alias_map.setdefault(wiki_name, []).append(game_name)
     # Noms en jeu des PNJ que le wiki nomme autrement (glossary.json -> npcAliases ; servent aussi au butin, gen_loot.py)
     for wiki_name, game_names in glossary.get("npcAliases", {}).items():
         if not wiki_name.startswith("_"):
