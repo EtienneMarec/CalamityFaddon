@@ -847,6 +847,21 @@ ne tourne plus, Sans reste sur place (gravité normale) ; Calamity++ garde la ve
 - Pas encore faits (lots suivants) : attaques spéciales (boîtes, plateformes), dialogues après chaque coup et Listening,
   Aichmomania, phase 1.5 (discours, épargner, trahison et messages de mort), Megalovania.
 
+### Meatmetal Sans : dialogues et phase 1.5 (04/12, `Common/NPCs/MeatmetalSansTalk.cs`)
+
+Page Ravager (Spawn, Behavior, Phase 1.5, Tips). Full Fandom seulement, comme les attaques.
+- **[choix]** Boîte de dialogue noire bordée de blanc en haut de l'écran, une ligne toutes les 2,5 s, lettre par lettre.
+  La page ne donne pas les répliques d'après chaque coup : « ... », et au premier coup celle d'après Providence quand
+  elle est vaincue. Textes de la page tels quels (fautes voulues, d'après la page).
+- **[choix]** Listening : pas d'arme (dégâts > 0) tant qu'une ligne s'affiche. Aichmomania : seuls les objets sans dégâts,
+  les armes de mêlée directe (« true melee » de Calamity, ou mêlée qui frappe sans projectile) et de Spy (rogue). Tous deux à 3000 px de Sans.
+- **[choix]** Phase 1.5 = 12 coups comptés : pas d'attaques régulières ; le coup suivant ouvre la phase 2 (13e des 23).
+  Épargner : 15 s sans coup après le discours. Trahison : 3 anneaux de 40 os qui se referment sur chaque joueur, mort
+  immédiate avec un des messages de la page ; ensuite Sans n'attaque plus et part quand plus personne n'est là.
+- **[choix]** Rod of Discord (et Rod of Harmony) utilisée plus de 3 fois près de Sans : trahison (Tips). [technique] En
+  multijoueur, seul ce cas n'est vu que par le client (pas de trahison côté serveur).
+- **[technique]** Le discours et l'épargne sont suivis sur chaque machine à partir de la vie de Sans (synchronisée).
+
 ### Portages du 26/10 (`Content/Legacy/`, objets qui débloquent des recettes ou du butin)
 
 - **[choix]** **Psychotic Amulet** : retiré de Calamity en juin 2022, avant 2.0.1.005 (porté depuis le commit qui le

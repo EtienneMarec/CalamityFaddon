@@ -1131,6 +1131,9 @@ namespace CalamityFandom.Common.Debug
             Expect(ModContent.TryFind<ModProjectile>("CalamityFandom", "FungiBomb", out _), "Fungi Bomb chargée");
             // Meatmetal Sans, attaques du wiki (04/12, Full Fandom) : posées sur Sans ; Gaster Blaster chargé
             Expect(ModContent.TryFind<ModProjectile>("CalamityFandom", "SansBlaster", out _) && ModContent.TryFind<ModBuff>("CalamityFandom", "BlueDyedSoul", out _), "Gaster Blaster et BDSM chargés");
+            // Meatmetal Sans, dialogues (04/12, Full Fandom) : Aichmomania laisse la mêlée directe et le Spy
+            Expect(!Common.NPCs.SansPlayer.Allowed(new Item(ItemID.WoodenBow)) && Common.NPCs.SansPlayer.Allowed(new Item(ItemID.WoodenSword)) && Common.NPCs.SansPlayer.Allowed(new Item(ItemID.Torch)), "Aichmomania : arc refusé, épée et torche permises");
+            Expect(Language.Exists("Mods.CalamityFandom.MeatmetalSansTalk.Speech16") && Language.Exists("Mods.CalamityFandom.MeatmetalSansTalk.Death4"), "Meatmetal Sans : discours et messages de mort");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");

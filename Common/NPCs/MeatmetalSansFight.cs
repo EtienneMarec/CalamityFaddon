@@ -54,7 +54,8 @@ namespace CalamityFandom.Common.NPCs
                 return false;
             }
             npc.timeLeft = 1800;
-            if (Main.netMode == NetmodeID.MultiplayerClient)
+            // Phase 1.5 (discours) et trahison : plus d'attaques régulières (MeatmetalSansTalk)
+            if (Main.netMode == NetmodeID.MultiplayerClient || npc.GetGlobalNPC<MeatmetalSansTalk>().Paused(npc))
                 return false;
             timer++;
             bool two = !MeatmetalSans.InPhaseOne(npc);

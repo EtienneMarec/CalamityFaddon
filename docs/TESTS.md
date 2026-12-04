@@ -1486,6 +1486,17 @@ Lot du 04/12 (77) : Full Fandom ; invoquer Meatmetal Sans comme d'habitude (`/wi
       divisent au premier rebond, lasers à effet tiré au hasard, os géant qui fait 3 tours au centre de l'écran, os de métal
       qui explosent 5 s après être tombés, téléportation toutes les 10 s. Calamity++ : Sans de la version minimale
 
+## 108. Lot du 04/12 (78) : Meatmetal Sans (dialogues, phase 1.5)
+
+Lot du 04/12 (78) : Rod of Discord, Wooden Sword, Wooden Bow (Full Fandom, `/wikispawn Meatmetal Sans`)
+
+- [ ] Boîte de dialogue noire en haut de l'écran : « Terrarian... I remember you're genocides... » au début, « ... » après
+      chaque coup (la réplique d'après Providence au 1er coup si Providence est vaincue) ; pendant qu'il parle : Listening,
+      pas d'attaque. Tout le combat : Aichmomania (arc refusé, épée et armes de Spy permises)
+- [ ] 12e coup : plus d'attaques, discours de la page (17 lignes, celle sur Duke Fishron seulement s'il est vaincu) ; le
+      frapper ensuite → phase 2 ; ne rien faire 15 s → « your sparing me? »... puis l'écran se remplit d'os qui tuent, avec
+      un des 5 messages de mort de la page. Rod of Discord utilisée 4 fois pendant le combat : même chose (solo)
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (03/12) **Town Slimes** : la page dit « three / {{fantag}} six » sans dire lesquels sont d'un addon. Les six sont

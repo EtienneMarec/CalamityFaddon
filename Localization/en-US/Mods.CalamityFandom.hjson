@@ -8168,6 +8168,10 @@ Projectiles: {
 	SansMetalBone: {
 		DisplayName: Explosive Metal Bone
 	}
+
+	SansBetrayalBone: {
+		DisplayName: Bone
+	}
 }
 
 Stamina.Gauge: Stamina: {0}/{1}
@@ -9031,6 +9035,16 @@ Buffs: {
 	BlueDyedSoul: {
 		DisplayName: Blue Dyed Soul Mode
 		Description: Your soul is blue. You cannot fly
+	}
+
+	Listening: {
+		DisplayName: Listening
+		Description: Meatmetal Sans is talking. You cannot attack
+	}
+
+	Aichmomania: {
+		DisplayName: Aichmomania
+		Description: Only true melee and spy weapons can be used
 	}
 }
 
@@ -10886,6 +10900,42 @@ WulfrumFandom: {
 CrabulonPassive: {
 	Left: Crabulon left some Delicious Meat behind and burrowed away...
 	Mushy: Increased defense and life regen
+}
+
+MeatmetalSansTalk: {
+	Opener: "Terrarian... I remember you're genocides..."
+	Providence: "wait, wasn't that the kid that fell from the light and genocided us monsters? that's kinda messed up... the fact that they just kept going, genociding all in their path..."
+	Dots: "..."
+	Speech0: "will you choose to be a pacifist?"
+	Speech1: "or will you choose to use you're fists?"
+	Speech2: "i know your not truly evil, you don't need to kill us all."
+	Speech3: "i know you might be homicidal and have a taste..."
+	Speech4: "and maybe you might even want to wipe out the calamitous monster race..."
+	Speech5: "but i think you need some patience and resolve."
+	Speech6: "you don't have to slaughter or avoid the dialouge."
+	Speech7: "i know you slaughtered duke fishron, and you waste who you choose"
+	Speech8: "and with all those accessories there's no way that'd you loose..."
+	Speech9: "because i'd seen you move."
+	Speech10: "but i really think you should stop it's kinda rude."
+	Speech11: "Yharim is shaking, he hears you're approach."
+	Speech12: "he heard about how you squashed my bro skeletron like a roach..."
+	Speech13: "don't let calamity be you're coach."
+	Speech14: "there is no reason for you to poach."
+	Speech15: "i know that i may be hard to make the decision..."
+	Speech16: "but i know there is still some good in you"
+	Spare0: "..."
+	Spare1: "your sparing me?"
+	Spare2: "finally"
+	Spare3: "buddy chum pal friend buddy pal chum bud friend fella bruther amigo pal buddy friend chummy chum chum pal"
+	Spare4: "i know how hard it must be..."
+	Spare5: "to make that choice"
+	Spare6: "but..."
+	Spare7: "i still remember you're genocides"
+	Death0: "{0} was dunked on."
+	Death1: "{0} had their Genocides remembered."
+	Death2: "{0} was killed by an Intentional Game Design."
+	Death3: "{0} faced judgement for their crimes."
+	Death4: "{0} was flayed down to the bone."
 }
 
 Keybinds: {
