@@ -1266,6 +1266,16 @@ namespace CalamityFandom.Common.Debug
             Expect(WikiNames.FindNPCs("Light Wraith").Contains(wraith) && ContentSamples.NpcsByNetId[wraith].townNPC
                 && Language.Exists("Mods.CalamityFandom.NPCs.LightWraith.Dialogue.Target." + Content.NPCs.LightWraith.LightWraith.NextTarget()),
                 $"PNJ de ville Light Wraith (prochaine cible : {Content.NPCs.LightWraith.LightWraith.NextTarget()})");
+            // Objets de lore des boss du mod (04/12) : trouvés par le titre « X (Lore) », texte de la page quand il existe
+            foreach (var (title, type) in new[] { ("The Inventors (Lore)", ModContent.ItemType<Content.Items.Lore.LoreInventors>()),
+                ("The Wulfrum Excavator (Lore)", ModContent.ItemType<Content.Items.Lore.LoreWulfrumExcavator>()),
+                ("Destroyer of Sanity (Lore)", ModContent.ItemType<Content.Items.Lore.LoreDestroyerofSanity>()),
+                ("Pandora, the Hypnotized Witch (Lore)", ModContent.ItemType<Content.Items.Lore.LorePandora>()),
+                ("Goozma (Lore)", ModContent.ItemType<Content.Items.Lore.LoreGoozma>()), ("The Exosphere (Lore)", ModContent.ItemType<Content.Items.Lore.LoreExosphere>()),
+                ("Profusion (Lore)", ModContent.ItemType<Content.Items.Lore.LoreProfusion>()), ("The Starborn Moth (Lore)", ModContent.ItemType<Content.Items.Lore.LoreStarbornMoth>()),
+                ("False Deity God (Lore)", ModContent.ItemType<Content.Items.Lore.LoreFalseDeityGod>()) })
+                Expect(WikiRecipes.ResolveItem(title) == type, $"lore : {title}");
+            Expect(Language.GetTextValue("Mods.CalamityFandom.Items.Lore.LoreGoozma.Lore").StartsWith("A most chilling upset"), "lore : texte de Goozma");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");

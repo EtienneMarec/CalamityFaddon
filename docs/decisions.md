@@ -4904,6 +4904,18 @@ Pages Crabulon (Spawn, « In Delicious Meat Ending route », Notes, Quotes) et D
 - **[choix]** Répliques dans le chat en bleu. Les deux modes : arrivée (1 % de chances le 1er avril : la publicité), 75 %,
   défaite ; Full Fandom : attaqué (fin de la phase passive), laissé tranquille (départ), seconde phase (enfouissement).
 
+### Objets de lore des boss du mod (04/12, `Content/Items/Lore/WikiLore.cs`)
+
+- 15 objets dérivés du `LoreItem` de Calamity (même affichage) : nom = titre de la page sans « (Lore) » (le titre complet se
+  résout en enlevant la parenthèse) ; texte de la page Lore items pour Inventors, Wulfrum Excavator, Destroyer of Sanity,
+  The Forbidden Lantern, Pandora, The Derellect, The Wall of Bronze, Goozma et The Exosphere (raretés de la page).
+- [choix] Profusion, The Starborn Moth, Pyrogen, Phytogen, Cumulomenace, False Deity God : pas de texte sur le wiki (texte
+  vide) ; raretés choisies d'après la place du boss (Turquoise, Purple, Pink, Lime, Orange, CalamityRed).
+- Butin « Always on first kill » des infobox (loot.json) ; [choix] ajouté à la main pour The Forbidden Lantern, The Starborn
+  Moth (infobox non lues) et l'Exosphere (dernier Exo Mech tué, tant que les Exo Mechs n'ont jamais été vaincus).
+- Pas encore : lore des boss non faits (Goomageddon, Dihidrogen Monoxide, The Magnificent Lightning Avian sans image...).
+- Les deux modes.
+
 ### Light Wraith (04/12, `Content/NPCs/LightWraith/`)
 
 - PNJ de ville de la page (1 000 000 PV, 0 défense, pas de recul), toujours nommé Guarian, sans condition d'arrivée ;

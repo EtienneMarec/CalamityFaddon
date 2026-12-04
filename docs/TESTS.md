@@ -1752,6 +1752,18 @@ Lot du 04/12 (90) : Martian Distress Beacon (après avoir vaincu The Starborn Mo
       Excavator, King Slime... jusqu'au Wall of Flesh), puis une réplique de fin
 - [ ] Se défend avec des orbes de lumière qui tirent des traits dorés (Holy Flames)
 
+## 130. Lot du 04/12 (100) : objets de lore des boss du mod
+
+`/wikigive The Inventors (Lore), Goozma (Lore), The Exosphere (Lore), Profusion (Lore)`
+
+- [ ] Comme ceux de Calamity : flottent, ne s'utilisent pas, « Hold Shift » affiche le texte de la page Lore items (rien pour
+      Profusion, The Starborn Moth, Pyrogen, Phytogen, Cumulomenace et False Deity God : la page n'en donne pas)
+- [ ] Premier kill seulement : lâchés par leur boss (Inventors, Wulfrum Excavator, Destroyer of Sanity, The Forbidden Lantern,
+      Pandora, The Derellect, The Wall of Bronze, Goozma, Profusion, The Starborn Moth, Pyrogen, Phytogen, Cumulomenace) ;
+      l'Exosphere par le dernier Exo Mech tué ; False Deity God par Yald'xoroath (à chaque fois, la page ne dit rien)
+- [ ] Recettes du wiki au Bookcase (trophée + 10 Conquest Fragment) quand le trophée existe (pas encore de trophée pour
+      Profusion et The Starborn Moth) ; Innovation (Scroll Press) avec le lore du Wulfrum Excavator
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (03/12) **Town Slimes** : la page dit « three / {{fantag}} six » sans dire lesquels sont d'un addon. Les six sont

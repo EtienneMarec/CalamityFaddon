@@ -6965,6 +6965,131 @@ Items: {
 		DisplayName: Explosive Shotgun Shell
 		Tooltip: ""
 	}
+
+	Lore: {
+		LoreInventors: {
+			DisplayName: The Inventors
+			Tooltip: ""
+			Lore:
+				'''
+				The intelligent leaders of the Wulfrum Army.
+				John and Jane Wulfrum deeply care for each other and will fiercely protect their home.
+				Such a shame that they are no longer within my reach...
+				'''
+		}
+		LoreWulfrumExcavator: {
+			DisplayName: The Wulfrum Excavator
+			Tooltip: ""
+			Lore:
+				'''
+				The first big project of the legendary weaponsmith, Draedon.
+				Draedon always had an odd fascination with making serpentine drilling units, some of the later models can even be found in the caverns.
+				'''
+		}
+		LoreDestroyerofSanity: {
+			DisplayName: Destroyer of Sanity
+			Tooltip: ""
+			Lore:
+				'''
+				How wretched.
+				An abominable being beyond mortal comprehension who used to be part of a greater beast, with power comparable to a god.
+				Whatever the case, I have a gut feeling that it has siphoned the unwary and unfortunate souls it has found within its time in the Underworld.
+				Unfortunately, there is only so much soul it can consume before it runs out of its supply. At this time, the beast got desperate, and had to retreat to the surface of the living, where I then slayed it, spreading the guts of itself along with the eldritch brain itself.
+				As time passes on, more of its soul it had consumed and stored have been spent in sustaining itself, weakening it from its prime. Whatever you have fought was a far cry from its more lethal past.
+				'''
+		}
+		LoreForbiddenLantern: {
+			DisplayName: The Forbidden Lantern
+			Tooltip: ""
+			Lore:
+				'''
+				A false god that the Sunken Sea blindly worships.
+				It was originally a construct, a beacon of light and hope.
+				Yet once the kingdom fell, and Amidias disappeared, brimstone embers fused with the shards to create something new.
+				That feeling of hope has never once subsided, so now the construct wanders through these outskirts, the entire Sunken Sea behind it.
+				'''
+		}
+		LorePandora: {
+			DisplayName: Pandora, the Hypnotized Witch
+			Tooltip: ""
+			Lore:
+				'''
+				A peculiar magical girl.
+				Whoever hypnotized her and her friends must be really adept within that field, as she hasn't snapped out of it despite her powerful magics.
+				Despite that, I am not impressed with how she uses such dark magics...
+				'''
+		}
+		LoreDerellect: {
+			DisplayName: The Derellect
+			Tooltip: ""
+			Lore:
+				'''
+				A twisted mother computer created with lab-grown souls.
+				It showed much more promise than it's predecessors- I do not know why it was abandoned so soon.
+				'''
+		}
+		LoreWallofBronze: {
+			DisplayName: The Wall of Bronze
+			Tooltip: ""
+			Lore:
+				'''
+				The artificial core of the Underworld, and a marvel of ancient ingenuity.
+				This titanic bastion would carry on the task of maintaining Terraria's core if its organic counterpart were ever to expire.
+				'''
+		}
+		LoreGoozma: {
+			DisplayName: Goozma
+			Tooltip: ""
+			Lore:
+				'''
+				A most chilling upset in the hierarchy of all things living.
+				To think the culmination of the lowest echelon of creatures could nonetheless possess an Auric soul, despite lacking any draconic heritage... perhaps what truly makes a God will forever be unknown.
+				My apprehension towards your catalysis of this veritable harbinger of destruction's cultivation is outweighed by my curiosity towards it. What could have influenced the form that it took? Its appearance belied the finesse and sophistication in the manipulation of its subjects.
+				What a pity it is that the fruits of its efforts amounted to nothing, in the end. An unremitting pattern in the cyclic annals of history.
+				Perhaps, from the perspective of Terraria, our own achievements amount to little more than the impotent writhing of slimes.
+				'''
+		}
+		LoreExosphere: {
+			DisplayName: The Exosphere
+			Tooltip: ""
+			Lore:
+				'''
+				A land of eternal storm...
+				Once near identical to our own world, this dimension was extracted heavily for its resources
+				Eventually, all that remained was optimized terrain for combat.
+				'''
+		}
+		LoreProfusion: {
+			DisplayName: Profusion
+			Tooltip: ""
+			Lore: ""
+		}
+		LoreStarbornMoth: {
+			DisplayName: The Starborn Moth
+			Tooltip: ""
+			Lore: ""
+		}
+		LorePyrogen: {
+			DisplayName: Pyrogen
+			Tooltip: ""
+			Lore: ""
+		}
+		LorePhytogen: {
+			DisplayName: Phytogen
+			Tooltip: ""
+			Lore: ""
+		}
+		LoreCumulomenace: {
+			DisplayName: Cumulomenace
+			Tooltip: ""
+			Lore: ""
+		}
+		LoreFalseDeityGod: {
+			DisplayName: False Deity God
+			Tooltip: ""
+			Lore: ""
+		}
+	}
 }
 
 Projectiles: {
