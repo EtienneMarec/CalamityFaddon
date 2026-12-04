@@ -2177,6 +2177,37 @@ Lot du 04/12 (114) : Flame Cube, Exo Box, Plague Station
       Wingman, pistolet tenu (sprite actuel) qui tire 3 lasers superposés, détruits au premier ennemi. Infobulles des pages
 - [ ] Calamity++ : les quatre armes de Calamity 2.2.2, inchangées
 
+## 171. Lot du 05/12 (145) : armes magiques, version 2.0.1.005 en Full Fandom
+
+`/wikigive Ion Blaster, Apoctosis Array, Purge Guzzler, Vitriolic Viper`
+
+- [ ] Full Fandom : Ion Blaster et Apoctosis Array, pistolets tenus (sprites actuels, plus de clic droit) : boules rouges
+      qui accélèrent et explosent (Brimstone Flames 2 s), grosses et fortes mana pleine, petites mana vide (moins avec
+      Astral Injection) ; Purge Guzzler : trois rayons instantanés serrés (Holy Flames 3 s) qui traversent deux ennemis,
+      petite explosion de feu sur chaque ennemi touché ; la mana est bien dépensée ; Vitriolic Viper : neuf crachats
+      rapides et cinq crocs plus lents qui traversent trois ennemis (Sulphuric Poisoning 1 s / 3 s). Infobulles des pages
+- [ ] Calamity++ : les quatre armes de Calamity 2.2.2, inchangées
+
+## 172. Lot du 05/12 (146) : Primordial Ancient (2.0.1.005 en Full Fandom), Deathhail Staff (porté, renommé par Calamity)
+
+`/wikigive Primordial Ancient, Deathhail Staff`
+
+- [ ] Full Fandom : Primordial Ancient, énorme souffle de poussière animé (sprite de 2.0.1.005) qui traverse les blocs et
+      cinq ennemis, avec de petits souffles en éventail ; Deathhail Staff (sprite de 2.0.1.005, lueur) : deux fois par
+      usage, deux rayons de nébuleuse tombent du ciel vers le curseur (On Fire! 3 s, Frostburn 1,5 s, 8 ennemis au plus).
+      Infobulles des pages ; le Hyperdeath Rift Scepter de Calamity est masqué
+- [ ] Calamity++ : Primordial Ancient de Calamity 2.2.2 ; `/wikigive Deathhail Staff` donne le Hyperdeath Rift Scepter de
+      Calamity sous le nom du wiki ; notre portage est masqué
+
+## 173. Lot du 05/12 (147) : Thunderstorm (porté, renommé par Calamity)
+
+`/wikigive Thunderstorm`
+
+- [ ] Full Fandom : fusil magique (sprite de 2.0.1.005, 50 de mana) : tir invisible très rapide à traînée verte qui
+      explose sur les blocs et les ennemis (cercle vert), et cinq petites balles qui tombent autour et traversent les
+      blocs ~3 s ; infobulle « Make it rain » ; le Volterion de Calamity est masqué
+- [ ] Calamity++ : `/wikigive Thunderstorm` donne le Volterion de Calamity sous le nom du wiki ; notre portage est masqué
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (04/12) **Giant Plantera Bulb en double** : Calamity 2.2.2 en a déjà une (tuile `GiantPlanteraBulb`, 5 × 5, qui

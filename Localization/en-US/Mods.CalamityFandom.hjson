@@ -1042,6 +1042,20 @@ Items: {
 		Tooltip: 80% chance to not consume gel
 	}
 
+	DeathhailStaff: {
+		DisplayName: Deathhail Staff
+		Tooltip:
+			'''
+			Rain death upon your foes!
+			Casts a storm of nebula lasers from the sky
+			'''
+	}
+
+	Thunderstorm: {
+		DisplayName: Thunderstorm
+		Tooltip: Make it rain
+	}
+
 	Deathwind: {
 		DisplayName: Deathwind
 		Tooltip:
@@ -7456,6 +7470,15 @@ Projectiles: {
 	LegacyBrimstoneHomer.DisplayName: Homing Brimstone Fire
 	LegacySupremeDust.DisplayName: Dust
 	LegacySupremeDustBurst.DisplayName: Dust
+	LegacyIonBlast.DisplayName: Ion Blast
+	LegacyHolyLaser.DisplayName: Holy Laser
+	LegacyViperSpit.DisplayName: Viper Spit
+	LegacyViperFang.DisplayName: Viper Fang
+	LegacyDeathhailBeam.DisplayName: Deathhail
+	LegacyAncient.DisplayName: Ancient Dust Blast
+	LegacyAncientSmall.DisplayName: Ancient Dust Blast
+	LegacyThunderstormShot.DisplayName: Plasma Shot
+	LegacyThunderstormShotSplit.DisplayName: Plasma Shot
 	PlagueBalloonBee.DisplayName: Plague Bee
 	VoidBarrierBurst.DisplayName: Void Barrier
 	VoidDarkEnergy.DisplayName: Dark Energy
@@ -11947,6 +11970,25 @@ FullFandomRefontes: {
 	Shadethrower.Tooltip: 66% chance to not consume gel
 	SparkSpreader.Tooltip: 70% chance to not consume gel
 	Leviatitan.Tooltip: Converts musket balls into toxic and normal water blasts
+	PrimordialAncient.Tooltip:
+		'''
+		An ancient relic from an ancient land
+		Casts a gigantic blast of dust
+		'''
+	IonBlaster.Tooltip:
+		'''
+		Fires ion blasts that speed up and then explode
+		Damage scales with how full your mana is
+		Using Astral Injection reduces the effectiveness of the mana boost
+		'''
+	ApoctosisArray.Tooltip:
+		'''
+		Fires ion blasts that speed up and then explode
+		Damage scales with how full your mana is
+		Using Astral Injection reduces the effectiveness of the mana boost
+		'''
+	PurgeGuzzler.Tooltip: Emits three beams of holy energy in a tight spread
+	VitriolicViper.Tooltip: Releases a volley of venomous fangs and spit
 	Downpour.Tooltip: Fires a spray of water that drips extra trails of water
 	BurningSea.Tooltip: Fires a bouncing brimstone fireball that splits into homing fireballs upon collision with water
 	PrimordialEarth.Tooltip: Casts a large blast of dust

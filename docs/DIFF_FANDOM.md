@@ -75,7 +75,10 @@ Relancer : `python tools/old_tooltips.py`, `python tools/old_strings.py`, `pytho
    Firestorm Cannon ; lot 137 : Animosity, Svantechnical, Pearl God ; lot 138 :
    Polaris Parrotfish ; lot 139 : Nullification Pistol ; lot 140 (porté, renommé par Calamity) : Deathwind ;
    lot 141 : Dragon's Breath ; lot 142 : Hellborn, Flak Toxicannon ;
-   lot 143 : Flak Kraken ; lot 144 (`FullFandomRefontesMagic.cs`) : Downpour, Burning Sea, Primordial Earth, Wingman ; Shortstrike
+   lot 143 : Flak Kraken ; lot 144 (`FullFandomRefontesMagic.cs`) : Downpour, Burning Sea, Primordial Earth, Wingman ; lot 145 : Ion Blaster, Apoctosis Array,
+   Purge Guzzler, Vitriolic Viper ; lot 146 : Primordial
+   Ancient, Deathhail Staff (porté, renommé par Calamity) ; lot 147 :
+   Thunderstorm (porté, renommé par Calamity) ; Shortstrike
    (mécanique inventée, présente dans 6 infobulles).
 
 ## Buffs et debuffs officiels (33 pages)

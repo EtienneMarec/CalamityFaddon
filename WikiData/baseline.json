@@ -216,6 +216,7 @@
    "HostileWaterTurret",
    "HurriedVoucher",
    "HydrothermalCrate",
+   "HyperdeathRiftScepter",
    "IVDripOnTheRocks",
    "IceTurret",
    "IlmerisSpark",
@@ -434,6 +435,7 @@
    "VoidEdge",
    "VolcanicSand",
    "VolcanicSinker",
+   "Volterion",
    "Vulcan",
    "WarbanneroftheRighteous",
    "WaterTurret",
@@ -532,6 +534,7 @@
    "GodsBellows",
    "ShockGrenade",
    "EffluviumBow",
+   "DeathhailStaff",
    "AmidiasSpark",
    "Regenator",
    "EnergyStaff",
@@ -539,6 +542,7 @@
    "Starfall",
    "Deathwind",
    "NightsGaze",
+   "Thunderstorm",
    "TerraFlameburster"
   ],
   "npcs": []

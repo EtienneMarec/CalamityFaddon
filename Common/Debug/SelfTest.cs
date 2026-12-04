@@ -771,7 +771,7 @@ namespace CalamityFandom.Common.Debug
             var replacedByCalamity = new HashSet<string> { "Night's Gaze", "Seabound Staff", "Effluvium Bow", "Regenator", "Storm Spray",
                 "Solar Flare", "Corroslime Staff", "Shock Grenade", "Mana Jelly", "Amidias' Spark", "Energy Staff", "Starfall",
                 "Marnite Spear", "Cursed Capper", "Luminous Striker", "The Reaper", "Warbanner of the Sun", "Rusty Medallion",
-                "Alchemical Flask", "Red Bow", "Marnite Bayonet", "Elemental Eruption", "God's Bellows", "Terra Flameburster", "Deathwind" };
+                "Alchemical Flask", "Red Bow", "Marnite Bayonet", "Elemental Eruption", "God's Bellows", "Terra Flameburster", "Deathwind", "Deathhail Staff", "Thunderstorm" };
             string ExpectedOwner(string name) => replacedByCalamity.Contains(name) && !FandomMode.IsFull ? "CalamityMod" : Mod.Name;
             int gaze = WikiRecipes.ResolveItem("Night's Gaze");
             Expect(gaze > 0 && ItemLoader.GetItem(gaze)?.Mod.Name == ExpectedOwner("Night's Gaze"),
@@ -789,7 +789,7 @@ namespace CalamityFandom.Common.Debug
             Expect(WikiLoot.Added.Any(a => a.what.StartsWith("Sandy Angling Kit")), "le Desert Scourge lâche le Sandy Angling Kit");
             Expect(kit > 0 && Main.ItemDropsDB.GetRulesForItemID(kit).Count > 0, "le Sandy Angling Kit a un contenu");
             // Lot de portages du 22/10 : trouvables par leur nom du wiki, et lâchés là où le wiki le dit
-            foreach (string name in new[] { "Bleached Angling Kit", "Seabound Staff", "Effluvium Bow", "Regenator", "Storm Spray", "Aquatic Discharge", "Solar Flare", "Diseased Pike", "Crimslime Staff", "Corroslime Staff", "Gehenna", "Shock Grenade", "Mana Jelly", "Fungal Carapace", "Amidias' Spark", "Energy Staff", "Starfall", "Storm Dragoon", "Soul Edge", "Elemental Eruption", "God's Bellows", "Terra Flameburster", "Deathwind" })
+            foreach (string name in new[] { "Bleached Angling Kit", "Seabound Staff", "Effluvium Bow", "Regenator", "Storm Spray", "Aquatic Discharge", "Solar Flare", "Diseased Pike", "Crimslime Staff", "Corroslime Staff", "Gehenna", "Shock Grenade", "Mana Jelly", "Fungal Carapace", "Amidias' Spark", "Energy Staff", "Starfall", "Storm Dragoon", "Soul Edge", "Elemental Eruption", "God's Bellows", "Terra Flameburster", "Deathwind", "Deathhail Staff", "Thunderstorm" })
             {
                 int type = WikiRecipes.ResolveItem(name);
                 Expect(type > 0 && ItemLoader.GetItem(type)?.Mod.Name == ExpectedOwner(name), $"{name} : {ItemLoader.GetItem(type)?.FullName} ({ExpectedOwner(name)} attendu)");
@@ -1611,6 +1611,30 @@ namespace CalamityFandom.Common.Debug
                     && full == (Shoot(ModContent.ItemType<CalamityMod.Items.Weapons.Magic.Wingman>()) == proxy),
                     $"Refontes (lot 144) : Downpour, Burning Sea, Primordial Earth et Wingman de 2.0.1.005 en Full Fandom seulement ({sea.shoot})");
             }
+            // Lot 145 (05/12) : Ion Blaster, Apoctosis Array, Purge Guzzler et Vitriolic Viper de 2.0.1.005 en Full Fandom seulement
+            {
+                bool full = Common.Config.FandomMode.IsFull;
+                int proxy = ModContent.ProjectileType<Content.Legacy.Projectiles.Ranged.LegacyShootProxy>();
+                bool ok = true;
+                foreach (int type in new[] { ModContent.ItemType<CalamityMod.Items.Weapons.Magic.IonBlaster>(), ModContent.ItemType<CalamityMod.Items.Weapons.Magic.ApoctosisArray>(),
+                    ModContent.ItemType<CalamityMod.Items.Weapons.Magic.PurgeGuzzler>(), ModContent.ItemType<CalamityMod.Items.Weapons.Magic.VitriolicViper>() })
+                {
+                    Item weapon = ContentSamples.ItemsByType[type];
+                    ok &= full == (weapon.shoot == proxy && !weapon.channel && !weapon.noUseGraphic);
+                }
+                Expect(ok, "Refontes (lot 145) : Ion Blaster, Apoctosis Array, Purge Guzzler et Vitriolic Viper de 2.0.1.005 en Full Fandom seulement");
+            }
+            // Lot 146 (05/12) : Primordial Ancient de 2.0.1.005 en Full Fandom seulement ; Deathhail Staff porté (rayon de Calamity, effets de la page)
+            {
+                Item ancient = ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Magic.PrimordialAncient>()];
+                Item deathhail = ContentSamples.ItemsByType[ModContent.ItemType<Content.Legacy.Items.Weapons.Magic.DeathhailStaff>()];
+                Expect(Common.Config.FandomMode.IsFull == (ancient.shoot == ModContent.ProjectileType<Content.Legacy.Projectiles.Magic.LegacyAncient>())
+                    && deathhail.shoot == ModContent.ProjectileType<Content.Legacy.Projectiles.Magic.LegacyDeathhailBeam>() && deathhail.useTime * 2 == deathhail.useAnimation,
+                    $"Refontes (lot 146) : Primordial Ancient de 2.0.1.005 en Full Fandom seulement, Deathhail Staff ({deathhail.useTime}/{deathhail.useAnimation})");
+            }
+            // Lot 147 (05/12) : Thunderstorm porté (renommé Volterion par Calamity)
+            Expect(ContentSamples.ItemsByType[ModContent.ItemType<Content.Legacy.Items.Weapons.Magic.Thunderstorm>()].shoot
+                == ModContent.ProjectileType<Content.Legacy.Projectiles.Magic.LegacyThunderstormShot>(), "Refontes (lot 147) : Thunderstorm porté");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");

@@ -4029,6 +4029,34 @@ projectile tenu.
   42×22) faute de pouvoir changer la texture d'un objet par mode.
 - [technique] Immunité par projectile au lieu de `target.immune` (Burning Sea 8 images, poussières 6 images).
 
+### Lot du 05/12 (145) : Ion Blaster, Apoctosis Array, Purge Guzzler, Vitriolic Viper, version 2.0.1.005 en Full Fandom (`Common/Legacy/FullFandomRefontesMagic.cs`)
+
+Même règle que le lot 144. Projectiles portés à la suite (IonBlast avec son sprite de 2.0.1.005, HolyLaser,
+VitriolicViperSpit/Fang avec les sprites actuels, inchangés). Mana : formules de la page (= code de 2.0.1.005).
+
+- [choix] Vitriolic Viper : les crocs traversent trois ennemis (page ; 4 dans le code).
+- [technique] Purge Guzzler : l'explosion de 2.0.1.005 (FuckYou) est celle du Dragon's Breath (`LegacyDragonsBreathBlast`),
+  rendue magique ; Calamity rend la mana de l'arme quand son projectile tenu n'existe pas : on la reprend aussitôt.
+- [technique] Ion Blaster et Apoctosis Array gardent leurs sprites actuels (plus grands) avec les décalages de 2.0.1.005.
+
+### Lot du 05/12 (146) : Primordial Ancient (`Common/Legacy/FullFandomRefontesMagic.cs`), Deathhail Staff (`Content/Legacy/Items/Weapons/Magic/DeathhailStaff.cs`)
+
+Primordial Ancient : même règle que le lot 144 ; souffles Ancient/Ancient2 portés avec le sprite de 2.0.1.005 (retiré de
+Calamity). Deathhail Staff : renommé Hyperdeath Rift Scepter et refait par Calamity, même règle que Deathwind (lot 140) ;
+sprite et lueur de 2.0.1.005, valeurs de l'infobox (identiques au code, rareté 14 = Cosmic Purple, vente 28 or).
+
+- [technique] Le rayon de nébuleuse est celui de Calamity (`DeathhailBeam`, presque inchangé depuis 2.0.1.005) dont on
+  hérite (`LegacyDeathhailBeam`) pour remettre On Fire! 3 s et Frostburn 1,5 s (infobox et code de 2.0.1.005 ; Calamity
+  met God Slayer Inferno).
+- [choix] La page dit aussi « Frostburn 10 secondes » et « 80 % d'immunité en moins » : non repris (l'infobox dit 1,5 s ;
+  chaque rayon ne touche qu'une fois un ennemi). « Traverse huit cibles » : chaque rayon blesse au plus 8 ennemis.
+
+### Lot du 05/12 (147) : Thunderstorm (`Content/Legacy/Items/Weapons/Magic/Thunderstorm.cs`)
+
+Renommé Volterion et refait par Calamity : même règle que Deathwind (lot 140). Sprite de 2.0.1.005, tirs
+ThunderstormShot/ThunderstormShotSplit portés (retirés de Calamity) ; valeurs de l'infobox (identiques au code, rareté 12
+= Turquoise, vente 24 or) ; la page décrit exactement le code.
+
 ### Antlion Bar (03/12)
 
 - [choix] La page dit « 25 Antlion Ore au Glass Kiln » mais aucun registre ne contient la recette : ajoutée à notre wiki
