@@ -4627,6 +4627,35 @@ dans les lots suivants.
   celle du 19/11 est retirée) ; deux `OgsculianRay` (celui de l'Ogsculian Burrower devient `OgsculianBurrowerRay`) ; le
   Mushroom Elemental était aussi dans `enemies.json` (régénéré).
 
+### Goozma : phases 2 et 3 (04/12, `Content/NPCs/Goozma/GoozmaPhases.cs`)
+
+Page Goozma (Phase 2, Phase 3, Summons). Les deux modes.
+- **[choix]** Phase 2 quand les quatre vassaux sont morts et que Goozma est à 50 % ; phase 3 à 25 %. Un coup qui fait passer
+  les deux seuils enchaîne les deux phases.
+- **[choix]** Phase 2 : une attaque au hasard (jamais deux fois la même), 40 ticks de pause entre deux. Lasers : 6 lasers
+  depuis Goozma dans des directions au hasard, un tous les 15 ticks ; chaque laser est une ligne fine 45 ticks puis un
+  rayon de 2 400 px de long et 26 de large pendant 25 ticks. Homing Blobs : 5, un tous les 12 ticks, qui suivent le joueur
+  2 s. Servants : 3 à la fois (8 au plus). Ruée : deux ruées (22 de vitesse, 30 en Godseeker) après 0,5 s de
+  tremblement ; une Goozma Mine tous les 6 ticks sur le trajet ; 12 Chromatic Shards en étoile à la fin (« like Cryogen »).
+- **[choix]** Goozma Mines (ruée, rayon de la mort) : 6 cases, 1,5 s (la page ne donne que le rayon des mines de slime de la
+  phase 1, 20 cases).
+- **[choix]** Phase 3 : Goozma s'arrête (il revient vers le joueur s'il est à plus de 150 cases) ; anneau de 12 Neurons à
+  170 px (330 en Godseeker) qui tournent avec lui, reliés par un fil ; il est invulnérable tant qu'il en reste ; chaque
+  Neuron tire un laser signalé vers le joueur toutes les 1 à 4 s. Ensuite, en boucle : (1) 10 s : éventail de 7 blobs vers
+  le joueur toutes les 40 ticks, 2 Servants qui éclatent en 8 Entropic Shards (près du joueur ou au bout de 5 s) toutes les
+  2 s, un laser par seconde ; (2) rayon de la mort 10 s : part vers le joueur et balaie à 0,007 rad/tick, s'élargit en cône
+  (0,32 rad de chaque côté) au bout de 5 s ; une fois sur deux il repart dans l'autre sens à mi-chemin ; un Servant à
+  Chromatic Shards toutes les 1,5 s et une Goozma Mine près du joueur toutes les 0,75 s ; (3) 7 s : un laser tous les
+  20 ticks (« faster pace ») ; (4) rayon de la mort avec un Neuron (hors anneau) toutes les 100 ticks, 6 au plus. Il
+  meurt quand sa vie est épuisée, à n'importe quelle étape.
+- **[choix]** Dégâts : lasers, blobs, éclats de la ruée et rayon de la mort de Goozma = dégâts de Goozma de la page
+  ({{dv|10|20}} / {{dv|300|600}}). Servants : vie et dégâts de la page en Godseeker (75/150 contact, 50/100 éclats), au
+  dixième en Pre-Hardmode (même règle que les vassaux, la page ne donne pas les deux) ; vie Pre-Hardmode de la page
+  (10/15/20). Neurons : vie de la page (200/300/400 ou 20 000/30 000/40 000), DR 25 %, lasers 250/500 (au dixième en
+  Pre-Hardmode). Servants et Neurons : aucun butin, immunisés à tous les debuffs (« immuneall »).
+- **[technique]** Images de la page (Pre-Hardmode, Hardmode = Godseeker, Unfulfilled) pour les Servants et les Neurons ;
+  Chromatic / Entropic Shards : éclat de Crystal Storm du jeu teinté ; lasers et rayon dessinés en aplats.
+
 ### Crabulon : apparition et phase passive (04/12, `Content/NPCs/MushroomElemental/`, `Common/NPCs/CrabulonPassive.cs`)
 
 Pages Crabulon (Spawn, Behavior), Mushroom Elemental et Mushy.

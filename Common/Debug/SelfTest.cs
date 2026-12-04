@@ -1145,6 +1145,9 @@ namespace CalamityFandom.Common.Debug
                 .Any(r => { var l = new List<DropRateInfo>(); r.ReportDroprates(l, new DropRateInfoChainFeed(1f)); return l.Any(d => d.itemId == ModContent.ItemType<Content.Items.Materials.AuricSludgeRemnant>()); }), "Auric Sludge Remnant dans le butin de Goozma");
             Expect(Content.NPCs.Goozma.GoozmaBoss.VassalTypes.All(t => t > 0), "Goozma : quatre vassaux chargés");
             Expect(Common.Taming.TamingSystem.Entries.Any(e => e.Key == Content.NPCs.Goozma.GoozmaBoss.TamingKey), "Goozma : méthode de Taming");
+            // Goozma, phases 2 et 3 (04/12) : Servants, Neurons, lasers et rayon de la mort chargés
+            Expect(ModContent.TryFind<ModNPC>("CalamityFandom", "ServantOfGoozma", out _) && ModContent.TryFind<ModNPC>("CalamityFandom", "GoozmaNeuron", out _), "Servant of Goozma et Goozma Neuron chargés");
+            Expect(ModContent.TryFind<ModProjectile>("CalamityFandom", "GoozmaLaser", out _) && ModContent.TryFind<ModProjectile>("CalamityFandom", "GoozmaDeathray", out _), "lasers et rayon de la mort de Goozma chargés");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");

@@ -114,6 +114,8 @@ de la Galileo Gladius (`CrescentMoonProj`), lames de Cosmic Shiv, Galileo Gladiu
 - [ ] **Goozma** (04/12) — images fixes du wiki (Pre-Hardmode, Godseeker, Unfulfilled ; vassaux et leurs versions
       Unfulfilled) : pas d'animation. Mines, blobs, boules de lumière, trou noir : cercles teintés ; éclairs et lignes
       d'avertissement dessinés ; étoiles et météores du jeu.
+      Servants of Goozma et Goozma Neurons : images fixes du wiki. Lasers et rayon de la mort en aplats ; Chromatic /
+      Entropic Shards : éclat de Crystal Storm teinté.
 - [ ] **Auric Sludge Remnant** (04/12) — provisoire : la Quark-Gluon Sludge recolorée en or (pas d'image sur la page).
       Remplacer `Content/Items/Materials/AuricSludgeRemnant.png` (20×30 environ).
 - [ ] **Goozmarie** (03/12) — image fixe du wiki (66×97) : pas d'animation de marche ni d'assise. Attendu : planche de PNJ de ville (marche, assise).

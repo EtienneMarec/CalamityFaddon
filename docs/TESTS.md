@@ -1550,6 +1550,18 @@ Lot du 04/12 (82) : Tar Gar, Overloaded Sludge (×10, une par une), Slime Crown,
       Godseeker (grande, arc-en-ciel)
 - [ ] Taming : jeter 100 Gel sur Goozma pendant le combat (progression affichée), il repart apprivoisé
 
+## 113. Lot du 04/12 (83) : Goozma (phases 2 et 3)
+
+Lot du 04/12 (83) : `/wikispawn Goozma` (ou l'apparition du lot 82) ; tuer les quatre vassaux puis le descendre
+
+- [ ] À 50 % : attaques au hasard : 6 lasers signalés (ligne fine puis rayon), 5 Homing Blobs, 3 Servants of Goozma qui
+      foncent, deux ruées (il tremble, fonce en semant de petites mines, éclate en éclats arc-en-ciel)
+- [ ] À 25 % : il s'arrête, anneau de 12 Neurons reliés à lui qui tournent et tirent des lasers ; invulnérable tant
+      qu'il en reste
+- [ ] Ensuite en boucle : éventails de blobs + Servants qui éclatent en éclats violets + lasers ; rayon de la mort qui
+      balaie et s'élargit en cône au bout de 5 s (parfois demi-tour), Servants et mines ; lasers rapides ; second rayon
+      avec des Neurons. Il meurt et lâche son butin
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (03/12) **Town Slimes** : la page dit « three / {{fantag}} six » sans dire lesquels sont d'un addon. Les six sont

@@ -8240,6 +8240,26 @@ Projectiles: {
 	AsgeliathBlackHole: {
 		DisplayName: Black Hole
 	}
+
+	GoozmaLaser: {
+		DisplayName: Laser Beam
+	}
+
+	GoozmaHomingBlob: {
+		DisplayName: Homing Blob
+	}
+
+	ChromaticShard: {
+		DisplayName: Chromatic Shard
+	}
+
+	EntropicShard: {
+		DisplayName: Entropic Shard
+	}
+
+	GoozmaDeathray: {
+		DisplayName: Deathray
+	}
 }
 
 Stamina.Gauge: Stamina: {0}/{1}
@@ -10176,6 +10196,14 @@ NPCs: {
 
 	DivingoopVassal: {
 		DisplayName: Divingoop Vassal
+	}
+
+	ServantOfGoozma: {
+		DisplayName: Servant of Goozma
+	}
+
+	GoozmaNeuron: {
+		DisplayName: Goozma Neuron
 	}
 }
 

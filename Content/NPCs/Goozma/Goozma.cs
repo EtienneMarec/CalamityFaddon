@@ -47,6 +47,10 @@ namespace CalamityFandom.Content.NPCs.Goozma
 
         private bool initialized;
         private int mineTimer, blobTimer, blobSide = 1, lastSlot = -1, age;
+        // Phases 2 et 3 (GoozmaPhases.cs) : phase, attaque en cours (-1 : aucune), temps, étape du script de la phase 3
+        private int phase = 1, attack = -1, lastAttack = -1, attackTimer, step, stepTimer;
+        private Vector2 dashVelocity;
+        public int Phase => phase;
 
         public static readonly int[] VassalTypes = new int[4];
 
@@ -97,12 +101,24 @@ namespace CalamityFandom.Content.NPCs.Goozma
         {
             writer.Write(lastSlot);
             writer.Write(blobSide);
+            writer.Write((byte)phase);
+            writer.Write((sbyte)attack);
+            writer.Write(attackTimer);
+            writer.Write((byte)step);
+            writer.Write(stepTimer);
+            writer.WriteVector2(dashVelocity);
         }
 
         public override void ReceiveExtraAI(BinaryReader reader)
         {
             lastSlot = reader.ReadInt32();
             blobSide = reader.ReadInt32();
+            phase = reader.ReadByte();
+            attack = reader.ReadSByte();
+            attackTimer = reader.ReadInt32();
+            step = reader.ReadByte();
+            stepTimer = reader.ReadInt32();
+            dashVelocity = reader.ReadVector2();
         }
 
         /// <summary>Vie et taille selon la version (ai[3] n'est connu qu'après SetDefaults) ; même calcul partout.</summary>
@@ -169,11 +185,23 @@ namespace CalamityFandom.Content.NPCs.Goozma
             int alive = AliveVassals(out int mask);
             NPC.dontTakeDamage = alive > 0 || age < 30;
 
-            // Au-dessus du joueur
-            Vector2 want = p.Center + new Vector2(0f, Godseeker ? -420f : -300f);
-            Vector2 to = want - NPC.Center;
-            NPC.velocity = Vector2.Lerp(NPC.velocity, to.SafeNormalize(Vector2.Zero) * Math.Min(to.Length() / 12f, 16f), 0.08f);
-            NPC.rotation = NPC.velocity.X * 0.02f;
+            // « Triggers at 50% HP remaining » (une fois les vassaux morts) ; phase 3 à 25 %
+            if (Server)
+                CheckPhase(alive);
+            if (phase >= 2)
+            {
+                NPC.dontTakeDamage = RingNeurons() > 0;
+                if (Server && age % 10 == 0)
+                    AbsorbGel();
+                if (phase == 2)
+                    PhaseTwo(p);
+                else
+                    PhaseThree(p);
+                NPC.rotation = NPC.velocity.X * 0.02f;
+                return;
+            }
+
+            Hover(p);
 
             if (!Server)
                 return;
@@ -227,6 +255,227 @@ namespace CalamityFandom.Content.NPCs.Goozma
                 Projectile.NewProjectile(NPC.GetSource_FromAI(), NPC.Center, v, ModContent.ProjectileType<GoozmaBlob>(), ShotDamage, 0f, Main.myPlayer, Flags);
                 if (age % 3 == 0)
                     SoundEngine.PlaySound(SoundID.Item20 with { Volume = 0.5f }, NPC.Center);
+            }
+        }
+
+        /// <summary>Au-dessus du joueur.</summary>
+        private void Hover(Player p)
+        {
+            Vector2 want = p.Center + new Vector2(0f, Godseeker ? -420f : -300f);
+            Vector2 to = want - NPC.Center;
+            NPC.velocity = Vector2.Lerp(NPC.velocity, to.SafeNormalize(Vector2.Zero) * Math.Min(to.Length() / 12f, 16f), 0.08f);
+            NPC.rotation = NPC.velocity.X * 0.02f;
+        }
+
+        private void CheckPhase(int alive)
+        {
+            if (phase == 1 && alive == 0 && NPC.life <= NPC.lifeMax / 2)
+            {
+                phase = 2;
+                attack = -1;
+                attackTimer = 0;
+                SoundEngine.PlaySound(SoundID.Roar, NPC.Center);
+                NPC.netUpdate = true;
+            }
+            else if (phase == 2 && NPC.life <= NPC.lifeMax / 4)
+            {
+                // « remains stationary and summons an evenly spaced out ring of Goozma Neurons attatched to itself »
+                phase = 3;
+                step = stepTimer = 0;
+                attack = -1;
+                for (int i = 0; i < 12; i++)
+                    Neuron(MathHelper.TwoPi * i / 12f, true);
+                SoundEngine.PlaySound(SoundID.Roar, NPC.Center);
+                NPC.netUpdate = true;
+            }
+        }
+
+        private void Neuron(float angle, bool ring)
+        {
+            Vector2 at = NPC.Center + angle.ToRotationVector2() * GoozmaNeuron.RingRadius(Godseeker);
+            NPC.NewNPC(NPC.GetSource_FromAI(), (int)at.X, (int)at.Y, ModContent.NPCType<GoozmaNeuron>(), NPC.whoAmI + 1, NPC.whoAmI, ring ? 1f : 0f, angle);
+        }
+
+        /// <summary>Neurones de l'anneau encore vivants : Goozma reste invulnérable.</summary>
+        public int RingNeurons()
+        {
+            int type = ModContent.NPCType<GoozmaNeuron>(), count = 0;
+            foreach (NPC n in Main.ActiveNPCs)
+                if (n.type == type && (int)n.ai[0] == NPC.whoAmI && n.ai[1] == 1f)
+                    count++;
+            return count;
+        }
+
+        private void Servant(int kind)
+        {
+            int type = ModContent.NPCType<ServantOfGoozma>();
+            if (NPC.CountNPCS(type) >= 8)
+                return;
+            Vector2 at = NPC.Center + Main.rand.NextVector2Circular(60f, 60f);
+            NPC.NewNPC(NPC.GetSource_FromAI(), (int)at.X, (int)at.Y, type, NPC.whoAmI + 1, NPC.whoAmI, kind);
+        }
+
+        private void Laser(float angle) => Projectile.NewProjectile(NPC.GetSource_FromAI(), NPC.Center, Vector2.Zero,
+            ModContent.ProjectileType<GoozmaLaser>(), ShotDamage, 0f, Main.myPlayer, angle, Flags, NPC.whoAmI + 1);
+
+        private void Mine(Vector2 at, Vector2 velocity) => Projectile.NewProjectile(NPC.GetSource_FromAI(), at, velocity,
+            ModContent.ProjectileType<GoozmaSlimeMine>(), ShotDamage, 0f, Main.myPlayer, Flags, 1f);
+
+        private void EndAttack()
+        {
+            lastAttack = attack;
+            attack = -1;
+            attackTimer = 0;
+            NPC.netUpdate = true;
+        }
+
+        /// <summary>
+        /// Phase 2 : lasers signalés dans des directions au hasard, 5 Homing Blobs à la suite, Servants of Goozma, ruées qui
+        /// sèment des mines et finissent en éclats chromatiques (comme Cryogen). Une attaque au hasard à la fois.
+        /// </summary>
+        private void PhaseTwo(Player p)
+        {
+            const int Lasers = 0, Homing = 1, Servants = 2, Dash = 3;
+            if (attack < 0)
+            {
+                Hover(p);
+                if (Server && ++attackTimer >= 40)
+                {
+                    do
+                        attack = Main.rand.Next(4);
+                    while (attack == lastAttack);
+                    attackTimer = 0;
+                    NPC.netUpdate = true;
+                }
+                return;
+            }
+            attackTimer++;
+            switch (attack)
+            {
+                case Lasers:
+                    Hover(p);
+                    if (Server && attackTimer % 15 == 1 && attackTimer < 90)
+                        Laser(Main.rand.NextFloat(MathHelper.TwoPi));
+                    if (attackTimer >= 90 + GoozmaLaser.Warn + GoozmaLaser.Fire)
+                        EndAttack();
+                    break;
+                case Homing:
+                    Hover(p);
+                    if (Server && attackTimer % 12 == 1 && attackTimer <= 49)
+                    {
+                        Projectile.NewProjectile(NPC.GetSource_FromAI(), NPC.Center, NPC.SafeDirectionTo(p.Center) * 8f,
+                            ModContent.ProjectileType<GoozmaHomingBlob>(), ShotDamage, 0f, Main.myPlayer, Flags);
+                        SoundEngine.PlaySound(SoundID.Item20, NPC.Center);
+                    }
+                    if (attackTimer >= 120)
+                        EndAttack();
+                    break;
+                case Servants:
+                    Hover(p);
+                    if (Server && attackTimer == 20)
+                        for (int i = 0; i < 3; i++)
+                            Servant(ServantOfGoozma.Plain);
+                    if (attackTimer >= 80)
+                        EndAttack();
+                    break;
+                case Dash:
+                {
+                    int t = attackTimer % 75;
+                    if (attackTimer >= 150)
+                    {
+                        EndAttack();
+                        break;
+                    }
+                    if (t < 30)
+                    {
+                        // Il ralentit et tremble avant de foncer
+                        NPC.velocity *= 0.85f;
+                        NPC.position += Main.rand.NextVector2Circular(2f, 2f);
+                        if (Server && t == 29)
+                        {
+                            dashVelocity = NPC.SafeDirectionTo(p.Center) * (Godseeker ? 30f : 22f);
+                            NPC.netUpdate = true;
+                            SoundEngine.PlaySound(SoundID.ForceRoar, NPC.Center);
+                        }
+                        break;
+                    }
+                    NPC.velocity = dashVelocity;
+                    if (Server && t % 6 == 0)
+                        Mine(NPC.Center, Vector2.Zero);
+                    if (Server && t == 74)
+                    {
+                        for (int i = 0; i < 12; i++)
+                            Projectile.NewProjectile(NPC.GetSource_FromAI(), NPC.Center, (MathHelper.TwoPi * i / 12f).ToRotationVector2() * 8f,
+                                ModContent.ProjectileType<ChromaticShard>(), ShotDamage, 0f, Main.myPlayer, Flags);
+                        SoundEngine.PlaySound(SoundID.Item27, NPC.Center);
+                    }
+                    break;
+                }
+            }
+        }
+
+        /// <summary>
+        /// Phase 3 (immobile) : anneau de 12 Neurons à détruire, puis en boucle : salves de blobs en éventail avec des Servants
+        /// qui éclatent en Entropic Shards et des lasers ; rayon de la mort (Servants à éclats chromatiques et mines) ; lasers
+        /// plus rapides ; rayon de la mort avec des Neurons.
+        /// </summary>
+        private void PhaseThree(Player p)
+        {
+            NPC.velocity *= 0.9f;
+            if (NPC.Distance(p.Center) > 2400f)
+                NPC.velocity = NPC.SafeDirectionTo(p.Center) * 12f;
+            if (!Server || RingNeurons() > 0)
+                return;
+            int[] durations = { 600, GoozmaDeathray.Duration, 420, GoozmaDeathray.Duration };
+            stepTimer++;
+            switch (step % 4)
+            {
+                case 0:
+                    if (stepTimer % 40 == 0)
+                    {
+                        float aim = (p.Center - NPC.Center).ToRotation();
+                        for (int i = -3; i <= 3; i++)
+                            Projectile.NewProjectile(NPC.GetSource_FromAI(), NPC.Center, (aim + i * 0.12f).ToRotationVector2() * 11f,
+                                ModContent.ProjectileType<GoozmaBlob>(), ShotDamage, 0f, Main.myPlayer, Flags, 1f);
+                        SoundEngine.PlaySound(SoundID.Item20, NPC.Center);
+                    }
+                    if (stepTimer % 120 == 60)
+                        for (int i = 0; i < 2; i++)
+                            Servant(ServantOfGoozma.Entropic);
+                    if (stepTimer % 60 == 30)
+                        Laser(Main.rand.NextFloat(MathHelper.TwoPi));
+                    break;
+                case 1:
+                case 3:
+                    if (stepTimer == 1)
+                    {
+                        float dir = Main.rand.NextBool() ? 1f : -1f;
+                        // « It can start moving in the opposite direction halfway through » : une fois sur deux
+                        if (Main.rand.NextBool())
+                            dir *= 2f;
+                        Projectile.NewProjectile(NPC.GetSource_FromAI(), NPC.Center, Vector2.Zero, ModContent.ProjectileType<GoozmaDeathray>(),
+                            ShotDamage, 0f, Main.myPlayer, NPC.whoAmI, (p.Center - NPC.Center).ToRotation(), dir);
+                    }
+                    if (step % 4 == 1)
+                    {
+                        if (stepTimer % 90 == 45)
+                            Servant(ServantOfGoozma.Chromatic);
+                        if (stepTimer % 45 == 0)
+                            Mine(p.Center + new Vector2(Main.rand.NextFloat(-500f, 500f), Main.rand.NextFloat(-300f, 100f)), Vector2.Zero);
+                    }
+                    else if (stepTimer % 100 == 50 && NPC.CountNPCS(ModContent.NPCType<GoozmaNeuron>()) < 6)
+                        Neuron(Main.rand.NextFloat(MathHelper.TwoPi), false);
+                    break;
+                case 2:
+                    if (stepTimer % 20 == 0)
+                        Laser(Main.rand.NextFloat(MathHelper.TwoPi));
+                    break;
+            }
+            if (stepTimer >= durations[step % 4])
+            {
+                step++;
+                stepTimer = 0;
+                NPC.netUpdate = true;
             }
         }
 
@@ -732,11 +981,16 @@ namespace CalamityFandom.Content.NPCs.Goozma
         }
     }
 
-    /// <summary>Mine de slime : descend, s'arrête, explose au bout de 3 s sur 20 cases (cercle d'avertissement).</summary>
+    /// <summary>
+    /// Mine de slime : descend, s'arrête, explose au bout de 3 s sur 20 cases (cercle d'avertissement). ai[1] = 1 : Goozma
+    /// Mine des phases 2 et 3 ([choix] 6 cases, 1,5 s).
+    /// </summary>
     public class GoozmaSlimeMine : GoozmaOrb
     {
-        public const int Fuse = 180;
-        public const float Radius = 20 * 16f;
+        public const int Fuse = 180, SmallFuse = 90;
+        private bool Small => Projectile.ai[1] == 1f;
+        private float Radius => (Small ? 6 : 20) * 16f;
+        private int FuseTicks => Small ? SmallFuse : Fuse;
 
         public override void SetDefaults()
         {
@@ -748,6 +1002,8 @@ namespace CalamityFandom.Content.NPCs.Goozma
 
         public override void AI()
         {
+            if (Projectile.localAI[0]++ == 0f && Small)
+                Projectile.timeLeft = SmallFuse;
             Projectile.velocity *= 0.95f;
             if (Projectile.timeLeft == 1)
             {
@@ -770,12 +1026,12 @@ namespace CalamityFandom.Content.NPCs.Goozma
         public override bool PreDraw(ref Color lightColor)
         {
             Color tint = GoozmaBoss.Tint((int)Projectile.ai[0]);
-            float t = 1f - Projectile.timeLeft / (float)Fuse;
+            float t = 1f - Projectile.timeLeft / (float)FuseTicks;
             Texture2D ring = ModContent.Request<Texture2D>("CalamityMod/ExtraTextures/GreyscaleOpenCircle").Value;
             Main.EntitySpriteDraw(ring, Projectile.Center - Main.screenPosition, null, tint * (0.25f + 0.35f * t), 0f, ring.Size() / 2f,
                 Radius * 2f / ring.Width, SpriteEffects.None);
             float pulse = 1f + 0.15f * (float)Math.Sin(Projectile.timeLeft * (0.2f + t * 0.6f));
-            DrawOrb(tint, 26f * pulse);
+            DrawOrb(tint, (Small ? 18f : 26f) * pulse);
             return false;
         }
     }
@@ -795,7 +1051,8 @@ namespace CalamityFandom.Content.NPCs.Goozma
 
         public override void AI()
         {
-            Projectile.velocity.Y = Math.Min(Projectile.velocity.Y + Gravity, 14f);
+            if (Projectile.ai[1] == 0f)
+                Projectile.velocity.Y = Math.Min(Projectile.velocity.Y + Gravity, 14f);
             Projectile.alpha = Projectile.timeLeft < 20 ? (int)((20 - Projectile.timeLeft) * 12.75f) : 0;
         }
 
