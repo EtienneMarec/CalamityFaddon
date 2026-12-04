@@ -1194,6 +1194,11 @@ namespace CalamityFandom.Common.Debug
                 Expect(WikiLoot.Added.Any(a => a.npc == des && a.what.Contains("Phantoplasm")), "la Distortion Essence Sphere lâche du Phantoplasm");
                 Expect(Main.recipe.Take(Recipe.numRecipes).Any(r => r.createItem.type == ModContent.ItemType<Content.Items.SummonItems.CosmicEntangler>()), "recette du Cosmic Entangler");
             }
+            // Martian Madness d'après la Moth (04/12) : 12 vagues, chaque vague a des ennemis qui existent ; points des mini-boss
+            Expect(Enumerable.Range(1, 12).All(w => Common.Events.MartianWaves.WaveEnemies(w).Length > 0 && Common.Events.MartianWaves.WaveEnemies(w).All(t => t > 0))
+                && Common.Events.MartianWaves.Thresholds.Length == 12, "Martian Madness d'après la Moth : 12 vagues, ennemis chargés");
+            Expect(Common.Events.MartianWaves.PointsFor(Common.Events.MartianWaves.DES) == 18 && Common.Events.MartianWaves.PointsFor(Common.Events.MartianWaves.Mechawyrm) == 25,
+                "Martian Madness : la sphère vaut 18 points, le Mechawyrm 25 (vagues 5 et 8)");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");

@@ -4708,7 +4708,8 @@ Pages The Starborn Moth, Celestial Geode et Embers of Duality (avec l'infobox du
   de nuit dans la barre des buffs.
 - **[choix]** Celestial Spirit : IA du Dungeon Spirit, 2 500 PV (3 000 en Death), 80 / 105 dégâts, 0 défense ; Holy
   Flames (jour) ou Nightwither (nuit) 1,5 s, God Slayer Inferno 1 s ; image de nuit. Pas de butin.
-- Pas fait : « Martian Madness will become more powerful with many new enemies » (aucun ennemi nommé) ; Starborn Moth
+- « Martian Madness will become more powerful with many new enemies » : fait le 04/12 (lot 90, « Martian Madness d'après
+  la Moth »). Starborn Moth
   Trophy et The Starborn Moth (Lore) : objets cités sans page (`docs/OBJETS_CITES.md`).
 - **[technique]** Images fixes du wiki (496×318, dessinées à 0,75), sans animation des ailes ni des oreilles.
 
@@ -4722,7 +4723,7 @@ Beacon = Martian Distress Remote de Calamity).
   de traits, de flares et de Saucer Scraps par difficulté, Celestial Energy (PV, dégâts, Embers 3 s), musique Otherworldly
   Boss 1, sons de l'infobox quand Terraria les a.
 - **[choix]** Astral Communicator : à la surface (« on the Surface »), hors Martian Madness, s'il n'y a pas déjà un
-  Empyreon. La vague 12 de la Martian Madness d'après la Moth : lot suivant (système de vagues).
+  Empyreon. Vague 12 de la Martian Madness d'après la Moth : lot 90.
 - **[choix]** Ordre fixe des cinq attaques (celui de la page), en boucle. Traits : trois cercles (un par seconde) en
   tournant à 460 px du joueur ; roquettes (Martian Rockets = `SaucerMissile` de Terraria) toutes les 0,5 s en
   Revengeance. Téléportations : portail 1 s, au-dessus puis en dessous (380 px), Celestial Blasts à 11 px/image qui
@@ -4800,6 +4801,30 @@ Pages Distortion Essence Sphere et Martian Boss Summoning Items. Les deux modes.
 - **[choix]** Cosmic Entangler (pas d'infobox) : rareté 13, sans valeur, utilisable partout hors Martian Madness.
 - **[choix]** Pas de Taming : mini-boss d'événement. Musique Otherworldly Boss 1. Supreme Healing Potion.
 - **[technique]** Image fixe du wiki (162×108) qui « respire » ; Black Hole : cercle de Calamity ; lasers de Terraria teintés.
+
+### Martian Madness d'après la Moth (04/12, `Common/Events/MartianWaves.cs`)
+
+Page Martian Madness (addon Deimos). Les deux modes. Après The Starborn Moth seulement ; avant, l'événement de Terraria.
+- Valeurs de la page : 12 vagues et leurs seuils, vague 5 = Distortion Essence Sphere, 8 = Mechawyrm, 12 = Empyreon
+  (portail qui suit le joueur, 6 s), points de la sphère (18), du ver (25), de Cinderlamitas (10) ; 10 ennemis au plus,
+  un mini-boss à la fois ; pas d'apparitions pendant que la sphère ou le ver sont là ; fuite des autres pendant les
+  vagues de boss ; renforts (Martian Saucer, Cinderlamitas, les autres x1,5 PV et +10 / +20, pas les Tesla Turrets) ;
+  vie réduite de la sphère et du ver dans les vagues suivantes ; la mort d'Empyreon termine l'événement.
+- **[choix]** Points des ennemis absents du tableau (vandalisé) : Martian Saucer 10, les autres 1 (Shockskater : 1,
+  page), tourelles, canons, bulles et Scutlix sans cavalier 0. Seuils atteints dans l'ordre (un kill peut passer
+  plusieurs vagues). Annonce « Martian Madness, wave N » dans le chat ; barre de progression de Terraria (vague N).
+- **[choix]** Ennemis des vagues sans page (Old Shuttle, Arean Scrambler / Engineer / Probe / Gunner / Pyro / Drone /
+  Cannon / Pylon / Chaingunner, Celestial Turret, Shockskater, Cosmic Automaton, Sundial's Nimbus, Celestial Starfury /
+  Heavenfire) : pas faits, chaque vague garde ceux qui existent (Terraria, Profaned Energy de Calamity, Cinderlamitas,
+  mini-boss). Leurs points et leur butin (Strange Matter...) attendent ces ennemis.
+- **[choix]** Mini-boss dans les vagues ordinaires : poids 0,04 ; la sphère et le ver hors de leur vague seulement s'il y a
+  moins de trois ennemis (page) ; Martian Saucer et Cinderlamitas aussi un à la fois.
+- **[choix]** Fuite : plus de dégâts de contact, ils s'éloignent du joueur et disparaissent à 110 blocs.
+- **[choix]** « +30 » de la Martian Saucer lu 30 / 37 / 45 / 52 (boost 0,25) ; dégâts des tirs augmentés d'autant (« all
+  damage »). Vie totale de la Saucer : cœur, deux tourelles et deux canons multipliés pour faire 47 250 en normal.
+- **[technique]** La taille de l'invasion de Terraria est maintenue tant qu'Empyreon n'est pas mort (sinon elle
+  s'arrêterait aux kills) ; points et vague envoyés avec les données du monde.
+- Pas fait : le filtre rouge du ciel (Notes) ; la musique « Martian Madness » (Trivia, absente du jeu : celle de Terraria).
 
 ### Crabulon : apparition et phase passive (04/12, `Content/NPCs/MushroomElemental/`, `Common/NPCs/CrabulonPassive.cs`)
 

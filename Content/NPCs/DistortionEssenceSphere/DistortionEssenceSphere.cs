@@ -113,7 +113,7 @@ namespace CalamityFandom.Content.NPCs.DistortionEssenceSphere
         public override void OnSpawn(Terraria.DataStructures.IEntitySource source)
         {
             SoundEngine.PlaySound(SoundID.NPCDeath10, NPC.Center);
-            if (Server && SpawnReduced)
+            if (Server && (SpawnReduced || (Common.Events.MartianWaves.Active && Common.Events.MartianWaves.Wave > 5)))
             {
                 reduced = true;
                 SpawnReduced = false;

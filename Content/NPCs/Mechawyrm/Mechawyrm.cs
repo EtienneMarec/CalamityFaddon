@@ -120,7 +120,7 @@ namespace CalamityFandom.Content.NPCs.Mechawyrm
             SoundEngine.PlaySound(SoundID.Zombie100, NPC.Center);
             if (!Server)
                 return;
-            if (SpawnReduced)
+            if ((SpawnReduced || (Common.Events.MartianWaves.Active && Common.Events.MartianWaves.Wave > 8)))
             {
                 reduced = true;
                 SpawnReduced = false;

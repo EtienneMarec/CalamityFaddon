@@ -69,7 +69,8 @@ Chiffres : `reports/README.md`, `reports/recipes.md`, `reports/loot_applied.md` 
       (portails, Celestial Spirits ; remplace le God Slayer Inferno provisoire des armes), Taming. **Reste** : tests en
       jeu ; Martian Madness renforcée (aucun ennemi nommé) ; trophée et Lore (`docs/OBJETS_CITES.md`)
 - [x] **Empyreon** (page Empyreon ; addon Deimos) : **04/12** mini-boss, Astral Communicator, Celestial Energies.
-      **Reste** : la Martian Madness d'après la Moth (12 vagues, renforts des Martiens, vague 12 = Empyreon) ; Rust Slime
+      Martian Madness d'après la Moth (12 vagues) le même jour (lot 90). **Reste** : Rust Slime ; les ennemis des vagues
+      sans page (Arean..., voir `docs/decisions.md`)
 - [x] **Mechawyrm** (page Mechawyrm ; addon Deimos) : **04/12** mini-boss, Interplanetary Worm Food. **Reste** : vagues de
       la Martian Madness d'après la Moth
 - [x] **Distortion Essence Sphere** (page ; addon Deimos) : **04/12** vrai combat (remplace l'ennemi généré), Cosmic

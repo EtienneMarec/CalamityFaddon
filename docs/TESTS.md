@@ -1641,6 +1641,17 @@ Lot du 04/12 (89) : Cosmic Entangler, Phantoplasm, Arean Conduit Plating
 - [ ] Butin : Arean Conduit Plating, Martian Conduit Plating, Cosmilite Slag, Phantoplasm ; plus d'ancienne version
       « volante » de la sphère (ennemi généré retiré)
 
+## 120. Lot du 04/12 (90) : Martian Madness d'après la Moth (12 vagues)
+
+Lot du 04/12 (90) : Martian Distress Beacon (après avoir vaincu The Starborn Moth)
+
+- [ ] Avant la Moth : Martian Madness de Terraria, inchangée
+- [ ] Après la Moth : « Martian Madness, wave N » dans le chat, barre de progression par vague ; 10 ennemis au plus ;
+      Martiens plus résistants (x1,5) ; Martian Saucer bien plus solide
+- [ ] Vague 5 : la Distortion Essence Sphere seule (les autres s'enfuient) ; vague 8 : le Mechawyrm seul ; vague 12 :
+      portail au-dessus du joueur, Empyreon 6 s plus tard ; sa mort termine l'événement
+- [ ] Vagues 10 / 11 : la sphère et le ver reviennent avec moins de vie ; pas d'autres apparitions pendant qu'ils sont là
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (03/12) **Town Slimes** : la page dit « three / {{fantag}} six » sans dire lesquels sont d'un addon. Les six sont
@@ -1713,6 +1724,11 @@ Lot du 04/12 (89) : Cosmic Entangler, Phantoplasm, Arean Conduit Plating
 - [ ] (04/12) **The Starborn Moth** : (1) Taming proposé : lui faire absorber 5 fées (critters) relâchées près d'elle.
       (2) Phase finale à 50 % (la page ne le dit pas). (3) La Starborn Princess apparaît à sa mort (Trivia), en plus
       d'arriver après Providence : garder l'arrivée après Providence en Full Fandom (sa page le dit) ?
+
+- [ ] (04/12) **Martian Madness d'après la Moth** : (1) les 16 ennemis des vagues sans page (Arean..., Old Shuttle,
+      Shockskater...) : les inventer (versions renforcées des Martiens) dans les deux modes, en Calamity++ seulement, ou
+      pas du tout (`docs/OBJETS_CITES.md`) ? (2) Points proposés : Martian Saucer 10, les autres 1 (le tableau de la page
+      n'en donne que quatre). (3) Empyreon, Mechawyrm et la sphère sans Taming (mini-boss d'événement) : d'accord ?
 
 - [ ] (04/12) **Crabulon** : (1) phase passive (Mushy, départ avec la Delicious Meat) faite en Full Fandom seulement ;
       aussi en Calamity++ ? (2) Seconde phase et départ à 1 % (lot 76) : Full Fandom seulement aussi ? Pas encore faits : l'apparition avec 2 147 483 647 Delicious Meat et le

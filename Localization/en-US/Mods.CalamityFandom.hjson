@@ -11226,6 +11226,10 @@ MeatmetalSansTalk: {
 	Nuked: "{0} was caught in a Minuteman-III Intercontinental Ballistic Missile."
 }
 
+MartianWaves: {
+	Wave: Martian Madness, wave {0}
+}
+
 Keybinds: {
 	AbysscentGuard.DisplayName: Abysscent Guard
 	ScrollAbility.DisplayName: Scroll Ability
