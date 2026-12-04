@@ -1483,7 +1483,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [ ] Dried Seeker
 - [ ] Lav'e Rugamarius — addon: Polyphemalus
 - [x] Mechanical Leech
-- [ ] Mechawyrm — addon: Deimos, the Starborn Princess
+- [x] Mechawyrm — addon: Deimos, the Starborn Princess
 - [ ] Secretary
 - [ ] Ungodly Serpent
 

@@ -123,6 +123,9 @@ de la Galileo Gladius (`CrescentMoonProj`), lames de Cosmic Shiv, Galileo Gladiu
       traits célestes en poussière.
 - [ ] **Empyreon** (04/12) — image fixe du wiki (210×94) ; Celestial Energy : image du wiki. Celestial Blast / Flare /
       Bomb / Fire : projectiles de Providence (version de nuit) ; rayons en aplats.
+- [ ] **Mechawyrm** (04/12) — image du ver entier découpée (tête, un anneau, queue) ; pas d'image de la bouche ouverte
+      (« Mechawyrm mouth.png » est identique). Deimian Fire, Holy Spear, Celestial Beam : images de Calamity / Terraria ;
+      God Slayer Fireball en poussière.
 - [ ] **Goozmarie** (03/12) — image fixe du wiki (66×97) : pas d'animation de marche ni d'assise. Attendu : planche de PNJ de ville (marche, assise).
 - [ ] **Blocs posés sans bords** (49 matériaux du wiki qui se posent, plus 24 blocs fabriqués du 20/11 : briques, Flah Bricks,
       Compressed Stone Blocks : 44 blocs, 3 barres, minerais...,

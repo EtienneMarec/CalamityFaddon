@@ -1607,6 +1607,17 @@ Lot du 04/12 (86) : Astral Communicator, Martian Distress Beacon, Arean Conduit 
       d'Energies
 - [ ] Butin : Martian Conduit Plating, Arean Conduit Plating, Supreme Healing Potion, Strange Matter
 
+## 117. Lot du 04/12 (87) : Mechawyrm, Interplanetary Worm Food
+
+Lot du 04/12 (87) : Interplanetary Worm Food, Cosmilite Slag, Unholy Essence, Arean Conduit Plating
+
+- [ ] Interplanetary Worm Food : appelle le Mechawyrm (pas pendant la Martian Madness), pas consommé
+- [ ] Mechawyrm : 75 segments, aucun debuff ne prend ; tête : Embers of Duality 5 s au contact
+- [ ] Attaques : poursuite rapide avec charge toutes les 5 s ; poursuite lente et gerbes de flammes célestes près du
+      joueur ; au-dessus du joueur, pluie de lances sacrées et de boules de feu violettes ; cercle autour du joueur et
+      traits roses depuis les segments
+- [ ] Butin : Arean Conduit Plating, Martian Conduit Plating
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (03/12) **Town Slimes** : la page dit « three / {{fantag}} six » sans dire lesquels sont d'un addon. Les six sont

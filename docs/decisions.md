@@ -4742,6 +4742,25 @@ Beacon = Martian Distress Remote de Calamity).
 - **[technique]** Image fixe du wiki (210×94) ; Celestial Blast / Flare / Bomb / Fire : textures de nuit (cyan) des
   projectiles de Providence ; rayons dessinés en aplats ; portail de téléportation : celui des Embers of Duality.
 
+### Mechawyrm, Interplanetary Worm Food (04/12, `Content/NPCs/Mechawyrm/Mechawyrm.cs`)
+
+Pages Mechawyrm et Martian Boss Summoning Items. Les deux modes. Butin de la page par WikiLoot ; recette du wiki.
+- Valeurs de la page : 75 segments, vie commune (700 000 / 950 000 ; 450 000 / 600 500 après la vague 8 : drapeau
+  `MechawyrmHead.SpawnReduced` pour la Martian Madness), défense et DR par segment, insensible à tous les debuffs
+  (« immuneall »), 25 platine, Embers of Duality au contact de la tête (5 s), debuffs des projectiles.
+- **[choix]** « {{dv|150|boost=0.25}} » lu 150 / 187 / 225 / 262 (+25 % par difficulté au-dessus du normal) ; idem pour les
+  « boost=0.125 » (contact des segments, Deimian Fire, Fireball, Holy Spear, Celestial Beam).
+- **[choix]** Attaques en boucle : poursuite rapide 10 s (20 px/image, charge à 34 px/image toutes les 5 s) ; poursuite
+  lente 8 s (10 px/image), gerbe de onze Deimian Fire toutes les 50 images à moins de 30 blocs (pas de bouche ouverte :
+  les deux images du wiki sont identiques) ; pluie 8 s au-dessus du joueur (560 px, va-et-vient de 900 px), un segment
+  sur neuf tire à tour de rôle toutes les 12 images, Holy Spear ou God Slayer Fireball ; cercle 9 s (760 px), un segment
+  sur sept tire un Celestial Beam toutes les 45 images. Musique Otherworldly Boss 1. Supreme Healing Potion.
+- **[choix]** Interplanetary Worm Food (pas d'infobox) : rareté 13, sans valeur, utilisable partout hors Martian Madness.
+- **[choix]** Pas de Taming : mini-boss d'événement.
+- **[technique]** Image du wiki (ver entier, 436×106) découpée en tête (126 px), un anneau du corps (60 px) et queue (70 px),
+  tournés de 180° (ils regardent vers la gauche). Projectiles : Holy Spear de Calamity, flammes de nuit de Providence,
+  laser de Terraria teinté, boule de feu en poussière.
+
 ### Crabulon : apparition et phase passive (04/12, `Content/NPCs/MushroomElemental/`, `Common/NPCs/CrabulonPassive.cs`)
 
 Pages Crabulon (Spawn, Behavior), Mushroom Elemental et Mushy.

@@ -6937,6 +6937,15 @@ Items: {
 			Not consumable
 			'''
 	}
+
+	InterplanetaryWormFood: {
+		DisplayName: Interplanetary Worm Food
+		Tooltip:
+			'''
+			Summons the Mechawyrm outside of the Martian Madness event
+			Not consumable
+			'''
+	}
 }
 
 Projectiles: {
@@ -8320,6 +8329,22 @@ Projectiles: {
 	}
 
 	CelestialBeam: {
+		DisplayName: Celestial Beam
+	}
+
+	DeimianFire: {
+		DisplayName: Deimian Fire
+	}
+
+	MechawyrmHolySpear: {
+		DisplayName: Holy Spear
+	}
+
+	GodSlayerFireball: {
+		DisplayName: God Slayer Fireball
+	}
+
+	MechawyrmBeam: {
 		DisplayName: Celestial Beam
 	}
 }
@@ -10291,6 +10316,19 @@ NPCs: {
 
 	CelestialEnergy: {
 		DisplayName: Celestial Energy
+	}
+
+	MechawyrmHead: {
+		DisplayName: Mechawyrm
+		Bestiary: A colossal mechanical wyrm that joins the empowered Martian invasion once the Starborn Moth has fallen.
+	}
+
+	MechawyrmBody: {
+		DisplayName: Mechawyrm
+	}
+
+	MechawyrmTail: {
+		DisplayName: Mechawyrm
 	}
 }
 

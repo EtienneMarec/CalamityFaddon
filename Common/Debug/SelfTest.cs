@@ -1174,6 +1174,13 @@ namespace CalamityFandom.Common.Debug
                 Expect(Main.recipe.Take(Recipe.numRecipes).Any(r => r.createItem.type == ModContent.ItemType<Content.Items.SummonItems.AstralCommunicator>()), "recette de l'Astral Communicator");
                 Expect(ModContent.TryFind<ModNPC>("CalamityFandom", "CelestialEnergy", out _) && ModContent.TryFind<ModProjectile>("CalamityFandom", "CelestialBeam", out _), "Celestial Energy et Celestial Beam chargés");
             }
+            // Mechawyrm (04/12) : trouvé par sa page avec son butin du wiki, recette de l'Interplanetary Worm Food
+            {
+                int worm = ModContent.NPCType<Content.NPCs.Mechawyrm.MechawyrmHead>();
+                Expect(WikiNames.FindNPCs("Mechawyrm").Contains(worm), "Mechawyrm trouvé par sa page");
+                Expect(WikiLoot.Added.Any(a => a.npc == worm && a.what.Contains("Arean Conduit Plating")), "le Mechawyrm lâche de l'Arean Conduit Plating");
+                Expect(Main.recipe.Take(Recipe.numRecipes).Any(r => r.createItem.type == ModContent.ItemType<Content.Items.SummonItems.InterplanetaryWormFood>()), "recette de l'Interplanetary Worm Food");
+            }
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");
