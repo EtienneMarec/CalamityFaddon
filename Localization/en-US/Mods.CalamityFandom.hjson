@@ -7422,6 +7422,13 @@ Projectiles: {
 	LegacyCosmicFire.DisplayName: Cosmic Fire
 	LegacyTerraFireGreen.DisplayName: Terra Fire
 	LegacyTerraFireRainbow.DisplayName: Elemental Fire
+	LegacyAquaBlast.DisplayName: Aqua Blast
+	LegacyAquaBlastToxic.DisplayName: Toxic Aqua Blast
+	LegacySulphuricBlast.DisplayName: Sulphuric Blast
+	LegacyEmesisGore.DisplayName: Rotten Gore
+	LegacyArcherfishShot.DisplayName: Water Round
+	LegacySeaDragonRocket.DisplayName: Seadragon Rocket
+	LegacyRocketFire.DisplayName: Fire
 	PlagueBalloonBee.DisplayName: Plague Bee
 	VoidBarrierBurst.DisplayName: Void Barrier
 	VoidDarkEnergy.DisplayName: Dark Energy
@@ -11907,6 +11914,24 @@ FullFandomRefontes: {
 	CleansingBlaze.Tooltip: 90% chance to not use gel
 	Shadethrower.Tooltip: 66% chance to not consume gel
 	SparkSpreader.Tooltip: 70% chance to not consume gel
+	Leviatitan.Tooltip: Converts musket balls into toxic and normal water blasts
+	SulphuricAcidCannon.Tooltip: Fires an acidic shot that sticks to enemies and dissolves them
+	FetidEmesis.Tooltip:
+		'''
+		40% chance to not consume ammo
+		Has a chance to release rotten chunks instead of bullets
+		'''
+	Seadragon.Tooltip:
+		'''
+		50% chance to not consume ammo
+		Fires streams of water every other shot
+		Fires a homing rocket every 18 shots, which explodes into fire shards on death
+		'''
+	FirestormCannon.Tooltip:
+		'''
+		70% chance to not consume flares
+		Right click to fire a spread of flares
+		'''
 }
 
 FullFandomHydra: {

@@ -2082,6 +2082,20 @@ Lot du 04/12 (114) : Flame Cube, Exo Box, Plague Station
 - [ ] Calamity++ : `/wikigive` donne les armes de Calamity (Chromatic Eruption, Dead Sun's Wind, Wildfire Bloom) sous
       les noms du wiki ; nos portages n'existent pas
 
+## 162. Lot du 04/12 (136) : armes à feu refaites, version 2.0.1.005 en Full Fandom
+
+`/wikigive Leviatitan, Sulphuric Acid Cannon, Fetid Emesis, Seadragon, Musket Ball`
+`/wikigive Firestorm Cannon, Flare`
+
+- [ ] Full Fandom : Leviatitan, jets d'eau à la place des balles de mousquet (un sur quatre vert, Poisoned et Venom 5 s),
+      autres balles normales, pas de clic droit ; Sulphuric Acid Cannon, sans munitions, boules acides qui traversent
+      les blocs, suivent les ennemis et s'y collent 2 s ; Fetid Emesis, mitrailleuse tenue normalement, de temps en temps
+      un morceau pourri lent et collant (bruit de vomi) ; Seadragon, un tir sur deux un jet d'eau (ne consomme pas de
+      balle), une roquette tous les 18 tirs qui éclate en éclats de feu ; Firestorm Cannon, une ou deux fusées qui
+      traversent trois ennemis, clic droit gerbe de quatre ou cinq fusées plus lente. Munitions économisées : Fetid 40 %,
+      Seadragon 50 %, Firestorm 70 % (vérifier que le stock baisse). Infobulles de la page
+- [ ] Calamity++ : les cinq armes de Calamity 2.2.2, inchangées
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (04/12) **Giant Plantera Bulb en double** : Calamity 2.2.2 en a déjà une (tuile `GiantPlanteraBulb`, 5 × 5, qui

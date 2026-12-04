@@ -1540,6 +1540,19 @@ namespace CalamityFandom.Common.Debug
                     && full == Shoots<CalamityMod.Items.Weapons.Ranged.SparkSpreader, Content.Legacy.Projectiles.Ranged.LegacySparkSpreaderFire>(),
                     "Refontes (lot 134) : flammes de 2.0.1.005 des Aurora Blazer, Cleansing Blaze, Shadethrower et Spark Spreader en Full Fandom seulement");
             }
+            // Lot 136 (04/12) : armes à feu refaites, tirs de 2.0.1.005 en Full Fandom seulement
+            {
+                bool full = Common.Config.FandomMode.IsFull;
+                Item Sample<T>() where T : ModItem => ContentSamples.ItemsByType[ModContent.ItemType<T>()];
+                int proxy = ModContent.ProjectileType<Content.Legacy.Projectiles.Ranged.LegacyShootProxy>();
+                Item sac = Sample<CalamityMod.Items.Weapons.Ranged.SulphuricAcidCannon>();
+                bool direct = new[] { Sample<CalamityMod.Items.Weapons.Ranged.FetidEmesis>(), Sample<CalamityMod.Items.Weapons.Ranged.Seadragon>(),
+                    Sample<CalamityMod.Items.Weapons.Ranged.FirestormCannon>() }.All(i => i.shoot == proxy && !i.channel && !i.noUseGraphic);
+                Expect(full == (Sample<CalamityMod.Items.Weapons.Ranged.Leviatitan>().shoot == ModContent.ProjectileType<Content.Legacy.Projectiles.Ranged.LegacyAquaBlast>())
+                    && full == (sac.shoot == ModContent.ProjectileType<Content.Legacy.Projectiles.Ranged.LegacySulphuricBlast>() && sac.useAmmo == AmmoID.None)
+                    && full == direct,
+                    "Refontes (lot 136) : Leviatitan, Sulphuric Acid Cannon, Fetid Emesis, Seadragon et Firestorm Cannon de 2.0.1.005 en Full Fandom seulement");
+            }
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");

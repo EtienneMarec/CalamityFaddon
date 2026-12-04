@@ -71,7 +71,8 @@ Relancer : `python tools/old_tooltips.py`, `python tools/old_strings.py`, `pytho
 6. **Déjà faits** : Galileo Gladius, Cosmic Shiv et Spore Knife (anciennes versions en Full Fandom), Hydra ; lot 133
    (`Common/Legacy/FullFandomRefontes.cs`) : Magna Cannon, Speed Blaster, Overloaded Blaster, Meowthrower, Barinade ; lot 134 : Aurora Blazer,
    Cleansing Blaze, Shadethrower, Spark Spreader ; lot 135 (portés, renommés par Calamity) : Elemental Eruption,
-   God's Bellows, Terra Flameburster ; Shortstrike
+   God's Bellows, Terra Flameburster ; lot 136 : Leviatitan, Sulphuric Acid Cannon, Fetid Emesis, Seadragon,
+   Firestorm Cannon ; Shortstrike
    (mécanique inventée, présente dans 6 infobulles).
 
 ## Buffs et debuffs officiels (33 pages)

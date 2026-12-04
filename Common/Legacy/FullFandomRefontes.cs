@@ -30,6 +30,17 @@ namespace CalamityFandom.Common.Legacy
     /// - Wiki : Cleansing Blaze.txt — deux ou trois flammes cosmilite, God Slayer Inferno 4 s ; 90 % de gel économisé.
     /// - Wiki : Shadethrower.txt — flamme d'ombre qui traverse tout, courte portée ; 66 % de gel économisé.
     /// - Wiki : Spark Spreader.txt — flamme orange qui traverse trois ennemis, On Fire! 1 à 3 s ; 70 % de gel économisé.
+    /// Lot du 04/12 (136), armes à feu (projectiles dans LegacyGunProjectiles1204.cs) :
+    /// - Wiki : Leviatitan.txt — les balles de mousquet deviennent des jets d'eau, un sur quatre empoisonné (Poisoned et Venom
+    ///   5 s, 150 % des dégâts) ; plus de clic droit ni d'aberrations.
+    /// - Wiki : Sulphuric Acid Cannon.txt — boule acide sans munitions qui traverse les blocs, se dirige vers les ennemis et
+    ///   s'y colle deux secondes (lance-roquettes chez Calamity).
+    /// - Wiki : Fetid Emesis.txt — mitrailleuse (plus de projectile tenu) : une chance sur huit d'un morceau pourri collant
+    ///   (Sulphuric Poisoning 1 s) à la place de la balle ; 40 % de munitions économisées.
+    /// - Wiki : Seadragon.txt — un tir sur deux est un jet d'eau (Wet 4 s) qui ne consomme rien, une roquette à tête
+    ///   chercheuse tous les 18 tirs (500 % des dégâts) qui éclate en éclats de feu (On Fire! 3 à 6 s).
+    /// - Wiki : Firestorm Cannon.txt — un ou deux fusées éclairantes perçantes (3 ennemis) ; clic droit : gerbe de quatre ou
+    ///   cinq fusées à 140 % des dégâts, trois fois plus lente ; 70 % de fusées économisées.
     /// </summary>
     public class FullFandomRefontes : GlobalItem
     {
@@ -38,7 +49,13 @@ namespace CalamityFandom.Common.Legacy
                 || entity.type == ModContent.ItemType<OverloadedBlaster>() || entity.type == ModContent.ItemType<Meowthrower>()
                 || entity.type == ModContent.ItemType<Barinade>() || entity.type == ModContent.ItemType<AuroraBlazer>()
                 || entity.type == ModContent.ItemType<CleansingBlaze>() || entity.type == ModContent.ItemType<Shadethrower>()
-                || entity.type == ModContent.ItemType<SparkSpreader>());
+                || entity.type == ModContent.ItemType<SparkSpreader>() || entity.type == ModContent.ItemType<Leviatitan>()
+                || entity.type == ModContent.ItemType<SulphuricAcidCannon>() || entity.type == ModContent.ItemType<FetidEmesis>()
+                || entity.type == ModContent.ItemType<Seadragon>() || entity.type == ModContent.ItemType<FirestormCannon>());
+
+        /// <summary>Armes à projectile tenu chez Calamity qui redeviennent des armes à tir direct (munitions consommées à la main).</summary>
+        private static bool WasHoldout(int type) => type == ModContent.ItemType<FetidEmesis>() || type == ModContent.ItemType<Seadragon>()
+            || type == ModContent.ItemType<FirestormCannon>();
 
         /// <summary>Tirs par usage en 2.0.1.005 (useTime = useAnimation / tirs), quel que soit le temps d'utilisation de la page.</summary>
         private static int ShotsPerUse(int type)
@@ -114,9 +131,44 @@ namespace CalamityFandom.Common.Legacy
                 item.shoot = ModContent.ProjectileType<LegacyShadeFire>();
             else if (item.type == ModContent.ItemType<SparkSpreader>())
                 item.shoot = ModContent.ProjectileType<LegacySparkSpreaderFire>();
+            else if (item.type == ModContent.ItemType<Leviatitan>())
+            {
+                item.shoot = ModContent.ProjectileType<LegacyAquaBlast>();
+                item.UseSound = SoundID.Item92;
+            }
+            else if (item.type == ModContent.ItemType<SulphuricAcidCannon>())
+            {
+                item.shoot = ModContent.ProjectileType<LegacySulphuricBlast>();
+                item.useAmmo = AmmoID.None;
+                item.UseSound = SoundID.Item95;
+            }
+            else if (WasHoldout(item.type))
+            {
+                // Calamity n'autorise l'usage que sans Item.shoot en vol et ne consomme des munitions que s'il y en a un :
+                // tir mandataire jamais créé, munitions consommées dans Shoot
+                item.shoot = ModContent.ProjectileType<LegacyShootProxy>();
+                item.channel = false;
+                item.noUseGraphic = false;
+                item.UseSound = SoundID.Item11;
+            }
         }
 
-        public override Vector2? HoldoutOffset(int type) => type == ModContent.ItemType<MagnaCannon>() ? new Vector2(-10, 0) : null;
+        public override Vector2? HoldoutOffset(int type)
+        {
+            if (type == ModContent.ItemType<MagnaCannon>() || type == ModContent.ItemType<Seadragon>() || type == ModContent.ItemType<FirestormCannon>())
+                return new Vector2(-10, 0);
+            if (type == ModContent.ItemType<Leviatitan>())
+                return new Vector2(-15, 0);
+            if (type == ModContent.ItemType<FetidEmesis>())
+                return new Vector2(-5, 0);
+            return null;
+        }
+
+        // Clic droit du Firestorm Cannon : gerbe de fusées, trois fois plus lente
+        public override bool AltFunctionUse(Item item, Player player) => item.type == ModContent.ItemType<FirestormCannon>();
+
+        public override float UseSpeedMultiplier(Item item, Player player) =>
+            item.type == ModContent.ItemType<FirestormCannon>() && player.altFunctionUse == 2 ? 1f / 3f : 1f;
 
         public override float UseTimeMultiplier(Item item, Player player)
         {
@@ -129,6 +181,10 @@ namespace CalamityFandom.Common.Legacy
             // Pas de clic droit (ruée du Speed Blaster de Calamity) ; Calamity remet son son à chaque usage
             if (item.type == ModContent.ItemType<SpeedBlaster>())
                 item.UseSound = null;
+            else if (item.type == ModContent.ItemType<Leviatitan>())
+                item.UseSound = SoundID.Item92;
+            else if (item.type == ModContent.ItemType<FirestormCannon>())
+                return true;
             return player.altFunctionUse != 2;
         }
 
@@ -193,7 +249,104 @@ namespace CalamityFandom.Common.Legacy
                 int shot = CalamityUtils.CheckWoodenAmmo(type, player) ? ModContent.ProjectileType<LegacyBoltArrow>() : type;
                 Projectile.NewProjectile(source, position, velocity, shot, damage, knockback, player.whoAmI);
             }
+            else if (item.type == ModContent.ItemType<Leviatitan>())
+            {
+                Vector2 v = velocity + new Vector2(Main.rand.Next(-10, 11), Main.rand.Next(-10, 11)) * 0.05f;
+                if (type == ProjectileID.Bullet)
+                {
+                    // Page : une chance sur quatre d'un jet empoisonné (une sur trois dans le vieux code)
+                    if (Main.rand.NextBool(4))
+                        Projectile.NewProjectile(source, position, v, ModContent.ProjectileType<LegacyAquaBlastToxic>(), (int)(damage * 1.5), knockback, player.whoAmI);
+                    else
+                        Projectile.NewProjectile(source, position, v, ModContent.ProjectileType<LegacyAquaBlast>(), damage, knockback, player.whoAmI);
+                }
+                else
+                    Projectile.NewProjectile(source, position, v, type, damage, knockback, player.whoAmI);
+            }
+            else if (item.type == ModContent.ItemType<SulphuricAcidCannon>())
+                Projectile.NewProjectile(source, position, velocity, ModContent.ProjectileType<LegacySulphuricBlast>(), damage, knockback, player.whoAmI);
+            else if (item.type == ModContent.ItemType<FetidEmesis>())
+            {
+                ConsumeAmmo(player, item, 0.4f);
+                if (Main.rand.NextBool(8))
+                {
+                    Projectile.NewProjectile(source, position, velocity * 0.8f, ModContent.ProjectileType<LegacyEmesisGore>(), damage, knockback, player.whoAmI);
+                    for (int i = 0; i < 5; i++)
+                    {
+                        Dust dust = Dust.NewDustDirect(position, 10, 10, 27);
+                        dust.velocity = Vector2.Normalize(velocity).RotatedByRandom(MathHelper.ToRadians(15f));
+                        dust.noGravity = true;
+                    }
+                    if (player.Calamity().soundCooldown <= 0)
+                    {
+                        // Vomissement du Mur de chair
+                        Terraria.Audio.SoundEngine.PlaySound(SoundID.NPCDeath13 with { Volume = SoundID.NPCDeath13.Volume * 0.5f }, position);
+                        player.Calamity().soundCooldown = 120;
+                    }
+                }
+                else
+                    Projectile.NewProjectile(source, position, velocity, type, damage, knockback, player.whoAmI);
+            }
+            else if (item.type == ModContent.ItemType<Seadragon>())
+            {
+                FullFandomRefontesPlayer state = player.GetModPlayer<FullFandomRefontesPlayer>();
+                Vector2 v = velocity + new Vector2(Main.rand.Next(-10, 11), Main.rand.Next(-10, 11)) * 0.05f;
+                if (state.SeadragonShot > 17)
+                {
+                    // 18e tir : roquette, sans munition
+                    state.SeadragonShot = 1;
+                    Projectile.NewProjectile(source, position, v, ModContent.ProjectileType<LegacySeaDragonRocket>(), damage * 5, knockback, player.whoAmI);
+                }
+                else
+                {
+                    if (state.SeadragonShot % 2 == 1)
+                    {
+                        ConsumeAmmo(player, item, 0f);
+                        Projectile.NewProjectile(source, position, v, type, damage, knockback, player.whoAmI);
+                    }
+                    else
+                        Projectile.NewProjectile(source, position, v, ModContent.ProjectileType<LegacyArcherfishShot>(), damage, knockback, player.whoAmI);
+                    state.SeadragonShot++;
+                }
+            }
+            else if (item.type == ModContent.ItemType<FirestormCannon>())
+            {
+                ConsumeAmmo(player, item, 0.7f);
+                // Calamity remplace le type par son projectile tenu : la fusée vient de la munition
+                int flare = player.ChooseAmmo(item)?.shoot ?? ProjectileID.Flare;
+                if (flare <= ProjectileID.None || flare == ModContent.ProjectileType<LegacyShootProxy>())
+                    flare = ProjectileID.Flare;
+                bool spread = player.altFunctionUse == 2;
+                int count = spread ? Main.rand.Next(4, 6) : Main.rand.Next(1, 3);
+                for (int i = 0; i < count; i++)
+                {
+                    int r = spread ? 50 : 40;
+                    Vector2 v = (spread ? velocity * 2f : velocity) + new Vector2(Main.rand.Next(-r, r + 1), Main.rand.Next(-r, r + 1)) * 0.05f;
+                    Projectile p = Projectile.NewProjectileDirect(source, position, v, flare, spread ? (int)(damage * 1.4) : damage, knockback, player.whoAmI);
+                    p.DamageType = DamageClass.Ranged;
+                    p.penetrate = spread ? 1 : 3;
+                    p.timeLeft = spread ? 600 : 200;
+                }
+            }
             return false;
+        }
+
+        /// <summary>
+        /// [technique] Munition consommée à la main pour les anciennes armes à projectile tenu (leur CanConsumeAmmo ne
+        /// consomme qu'avec ce projectile en vol) : part économisée de la page, puis les réductions de Terraria.
+        /// </summary>
+        private static void ConsumeAmmo(Player player, Item weapon, float saved)
+        {
+            if (saved > 0f && Main.rand.NextFloat() < saved)
+                return;
+            Item ammo = player.ChooseAmmo(weapon);
+            if (ammo == null || ammo.IsAir || !ammo.consumable)
+                return;
+            if (player.ammoBox && Main.rand.NextBool(5) || player.ammoPotion && Main.rand.NextBool(5) || player.ammoCost80 && Main.rand.NextBool(5)
+                || player.ammoCost75 && Main.rand.NextBool(4) || player.huntressAmmoCost90 && Main.rand.NextBool(10) || player.chloroAmmoCost80 && Main.rand.NextBool(5))
+                return;
+            if (--ammo.stack <= 0)
+                ammo.TurnToAir();
         }
 
         // Infobulle de la page à la place de celle de Calamity
@@ -209,6 +362,21 @@ namespace CalamityFandom.Common.Legacy
             string[] lines = Language.GetTextValue(key).Split('\n');
             for (int i = 0; i < lines.Length; i++)
                 tooltips.Insert(at + i, new TooltipLine(Mod, "Tooltip" + i, lines[i]));
+        }
+    }
+
+    /// <summary>État des armes de 2.0.1.005 en Full Fandom : compteur du Seadragon, clic droit du Firestorm Cannon.</summary>
+    public class FullFandomRefontesPlayer : ModPlayer
+    {
+        public int SeadragonShot = 1;
+
+        public override bool PreItemCheck()
+        {
+            // Calamity refuse l'usage du Firestorm Cannon tant que le clic droit est enfoncé (son projectile tenu le gère) :
+            // le clic droit redevient la gerbe de fusées de la page
+            if (FandomMode.IsFull && Player.whoAmI == Main.myPlayer && Player.HeldItem.type == ModContent.ItemType<FirestormCannon>())
+                Player.Calamity().mouseRight = false;
+            return true;
         }
     }
 }

@@ -3925,6 +3925,25 @@ de dégâts, 55 dans le code) ; recettes du wiki.
 - [choix] Elemental Eruption : l'« Elemental Mix » de la page = les quatre debuffs du code (Plague 2 s, Brimstone Flames
   2 s, On Fire! 4 s, Frostburn 2 s), que la page décrit d'ailleurs ensemble.
 
+### Lot du 04/12 (136) : armes à feu refaites, version 2.0.1.005 en Full Fandom (`Common/Legacy/FullFandomRefontes.cs`)
+
+Même règle que le lot 133 : Leviatitan, Sulphuric Acid Cannon, Fetid Emesis, Seadragon, Firestorm Cannon. Projectiles de
+2.0.1.005 portés (`Content/Legacy/Projectiles/Ranged/LegacyGunProjectiles1204.cs`), valeurs des pages là où elles
+diffèrent du vieux code.
+
+- [choix] Leviatitan : jet empoisonné une fois sur quatre (page ; une sur trois dans le code), Poisoned et Venom 5 s
+  (infobox ; 3 s et 1,5 s dans le code), 150 % des dégâts (code). Clic droit (météore) et aberrations de Calamity retirés.
+- [choix] Sulphuric Acid Cannon : collée deux secondes (page ; ~2,7 s dans le code), deux boules au plus par ennemi.
+- [choix] Seadragon : éclats de feu On Fire! 3 à 6 s (infobox ; 2 s dans le code, Daybreak et Oiled chez Calamity
+  aujourd'hui) ; jet d'eau Wet 4 s (code). Les « 50 % » de la page = un tir sur deux sans munition (code).
+- [technique] Fetid Emesis, Seadragon, Firestorm Cannon sont des armes à projectile tenu chez Calamity, qui ne consomment
+  des munitions que si ce projectile existe : tir mandataire jamais créé et munition consommée à la main (part économisée
+  de la page, puis Ammo Box, Ammo Reservation Potion et réductions d'armure de Terraria).
+- [technique] Firestorm Cannon : Calamity refuse l'usage clic droit enfoncé ; en Full Fandom, son état « clic droit » est
+  remis à faux avant l'usage quand on tient l'arme (`FullFandomRefontesPlayer.PreItemCheck`). Fusées de la munition
+  choisie (Calamity remplaçait le type par son projectile tenu).
+- [technique] `StickyProjAI` / `ModifyHitNPCSticky` sont internes à Calamity 2.2.2 : copiés dans `LegacySticky`.
+
 ### Antlion Bar (03/12)
 
 - [choix] La page dit « 25 Antlion Ore au Glass Kiln » mais aucun registre ne contient la recette : ajoutée à notre wiki
