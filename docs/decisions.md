@@ -3884,6 +3884,23 @@ Debuff de Calamity ; sa page (« Astral Infection (debuff) ») : joueur -10 PV/s
 - [technique] Full Fandom : +4 de régénération rendus après Calamity (x1,25 en Death), sauf avec la Hide of Astrum Deus ;
   les réductions des dégâts dans le temps (Reaver, Tequila Sunrise) s'appliquent encore aux 24 de Calamity.
 
+### Lot du 04/12 (133) : armes refaites, version 2.0.1.005 en Full Fandom (`Common/Legacy/FullFandomRefontes.cs`)
+
+Suite de la règle du Galileo Gladius (validée le 28/10) pour les armes que Calamity a refaites après 2.0.1.005 sans les
+renommer (`docs/DIFF_FANDOM.md`, « Refontes ») : Magna Cannon, Speed Blaster, Overloaded Blaster, Meowthrower, Barinade.
+Full Fandom = fonctionnement de 2.0.1.005 décrit par la page, sur l'objet de Calamity ; Calamity++ = l'arme actuelle.
+Projectiles de 2.0.1.005 portés (`Content/Legacy/Projectiles/Ranged/LegacyRefonteProjectiles1204.cs`) : les classes de
+Calamity du même nom (SlimeBolt, MeowFire, BoltArrow) ont changé depuis.
+
+- [choix] Valeurs de la page plutôt que du vieux code : Meowthrower 50 % de gel économisé (85 % en 2.0.1.005), temps
+  d'utilisation des infobox (WikiStats) ; Speed Blaster : six tirs par usage quel que soit ce temps.
+- [technique] Infobulle de la page en Full Fandom (`FullFandomRefontes.<Classe>.Tooltip`), comme le Hydra.
+- [technique] Magna Cannon : Calamity n'autorise un tir que si aucun Item.shoot n'est en vol ; Item.shoot est un
+  projectile jamais créé (`LegacyShootProxy`), les trois charges partent de Shoot.
+- [technique] Speed Blaster : 2.0.1.005 lançait la balle avec l'écart au curseur non normalisé (bug) ; vitesse de l'arme
+  ici. Tir sans son (UseSound null en 2.0.1.005). Overloaded Blaster : 33 % de gel économisé = notre tirage combiné aux
+  25 % de Calamity. Le tir à bout portant (« point blank ») de la Barinade n'existe plus dans Calamity 2.2.2.
+
 ### Antlion Bar (03/12)
 
 - [choix] La page dit « 25 Antlion Ore au Glass Kiln » mais aucun registre ne contient la recette : ajoutée à notre wiki

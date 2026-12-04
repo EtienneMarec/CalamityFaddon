@@ -2050,6 +2050,17 @@ Lot du 04/12 (114) : Flame Cube, Exo Box, Plague Station
       -15 % de vitesse ; Hide of Astrum Deus : aucune perte de vie
 - [ ] Ennemi sous Astral Infection : -37,5 PV/s comme avant, et 6 de défense en moins (dégâts un peu plus forts)
 
+## 159. Lot du 04/12 (133) : armes refaites par Calamity, version 2.0.1.005 en Full Fandom
+
+`/wikigive Magna Cannon, Speed Blaster, Overloaded Blaster, Meowthrower, Barinade, Gel, Wooden Arrow`
+
+- [ ] Full Fandom : Magna Cannon magique (12 de mana), trois charges bleues superposées qui grossissent ; Speed Blaster :
+      rafales de six balles de peinture sans munitions, pas de ruée au clic droit (tir silencieux comme en 2.0.1.005) ;
+      Overloaded Blaster : cinq boulettes de slime en éventail, un rebond puis disparition, Slimed ; Meowthrower : flammes
+      bleues (Frostburn) et roses (On Fire!) qui traversent et miaulent ; Barinade : une flèche, les Wooden Arrows
+      deviennent des flèches électriques qui explosent (Electrified). Infobulles de la page
+- [ ] Calamity++ : les cinq armes de Calamity 2.2.2, inchangées (Magna Cannon chargée, ruée du Speed Blaster...)
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (04/12) **Giant Plantera Bulb en double** : Calamity 2.2.2 en a déjà une (tuile `GiantPlanteraBulb`, 5 × 5, qui

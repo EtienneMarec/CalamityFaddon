@@ -68,7 +68,8 @@ Relancer : `python tools/old_tooltips.py`, `python tools/old_strings.py`, `pytho
    Screwdriver (potions), Death Whistle (arme), Seafood et Forgotten Dragon Egg (aliments), Geyser Shell (munition),
    Warloks' Moon Fist, Baroclaw, Momentum Capacitor (autres effets)... En Full Fandom, ce sont des objets à refaire
    selon la page (liste complète ci-dessous).
-6. **Déjà faits** : Galileo Gladius, Cosmic Shiv et Spore Knife (anciennes versions en Full Fandom), Shortstrike
+6. **Déjà faits** : Galileo Gladius, Cosmic Shiv et Spore Knife (anciennes versions en Full Fandom), Hydra ; lot 133
+   (`Common/Legacy/FullFandomRefontes.cs`) : Magna Cannon, Speed Blaster, Overloaded Blaster, Meowthrower, Barinade ; Shortstrike
    (mécanique inventée, présente dans 6 infobulles).
 
 ## Buffs et debuffs officiels (33 pages)

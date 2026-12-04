@@ -1518,6 +1518,17 @@ namespace CalamityFandom.Common.Debug
                 Expect(def - p.statDefense == 6 && (Common.Config.FandomMode.IsFull ? speed - p.moveSpeed > 0.149f : p.moveSpeed == speed),
                     $"Astral Infection : -6 de défense, -15 % de vitesse en Full Fandom seulement ({def}→{(int)p.statDefense}, {speed}→{p.moveSpeed})");
             }
+            // Lot 133 (04/12) : armes refaites par Calamity, version 2.0.1.005 en Full Fandom seulement
+            {
+                Item magna = ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Ranged.MagnaCannon>()];
+                Item meow = ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Ranged.Meowthrower>()];
+                Item slime = ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Ranged.OverloadedBlaster>()];
+                bool full = Common.Config.FandomMode.IsFull;
+                Expect(full == (magna.DamageType == DamageClass.Magic && magna.mana > 0 && magna.shoot == ModContent.ProjectileType<Content.Legacy.Projectiles.Ranged.LegacyShootProxy>())
+                    && full == (meow.shoot == ModContent.ProjectileType<Content.Legacy.Projectiles.Ranged.LegacyMeowFire>())
+                    && full == (slime.shoot == ModContent.ProjectileType<Content.Legacy.Projectiles.Ranged.LegacySlimeBolt>()),
+                    $"Refontes (lot 133) : Magna Cannon magique, Meowthrower et Overloaded Blaster de 2.0.1.005 en Full Fandom seulement ({magna.DamageType.Name}, {magna.shoot}, {meow.shoot})");
+            }
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");
