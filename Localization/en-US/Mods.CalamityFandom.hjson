@@ -8368,6 +8368,22 @@ Projectiles: {
 	DistortionDeathbeam: {
 		DisplayName: Deathbeam
 	}
+
+	MushroomLaser: {
+		DisplayName: Mushroom Laser
+	}
+	MushySporeCloud: {
+		DisplayName: Spore Cloud
+	}
+	CrabMissile: {
+		DisplayName: Homing Missile
+	}
+	MushyDeathray: {
+		DisplayName: Mushy Deathray
+	}
+	MeatExplosion: {
+		DisplayName: Delicious Meat
+	}
 }
 
 Stamina.Gauge: Stamina: {0}/{1}
@@ -10403,6 +10419,10 @@ NPCs: {
 	LaveRugamariusTail: {
 		DisplayName: Lav'e Rugamarius
 	}
+
+	MushroomShield: {
+		DisplayName: Mushroom Shield
+	}
 }
 
 Proficiency: {
@@ -11262,6 +11282,18 @@ MeatmetalSansTalk: {
 
 MartianWaves: {
 	Wave: Martian Madness, wave {0}
+}
+
+CrabulonMeat: {
+	QuoteSummon: Hello, are you here to place a delivery for my world-famous Delicious Meat, made with Frosted Pigron and Blue Truffles (now 70% bluer)?
+	QuoteFools: Buy Delicious Meat! So Very Delicious! 20% Off! Buy Today!
+	QuoteAttacked: No? Please do be careful with that weapon, though, it looks kinda dangerous. Honestly, you seem quite... crabby. Get it?!
+	Quote75: You must be kidding. You're just another one of those desperate Delicious Meat fans that don't care to pay up for our hard work that was put into making these. For shame.
+	Phase2: You remind me of that giant mushroom pig flying fish thing. If it could, it would easily butcher you whole, while you're blinded by your depression or whatever.
+	QuoteDefeated: AAAAAAAAAh
+	Delight: Is that a Yharic Delight I see? What poor taste you have! Try my Delicious Meat instead!
+	Gone: Crabulon is gone for good.
+	QuoteLeft: Oh, you don't have any Shroom Coins? That's too bad, here's a free sample.
 }
 
 Keybinds: {

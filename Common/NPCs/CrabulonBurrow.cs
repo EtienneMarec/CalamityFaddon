@@ -65,7 +65,7 @@ namespace CalamityFandom.Common.NPCs
 
         public override bool PreAI(NPC npc)
         {
-            if (!FandomMode.IsFull || npc.GetGlobalNPC<CrabulonPassive>().Passive)
+            if (!FandomMode.IsFull || npc.GetGlobalNPC<CrabulonPassive>().Passive || npc.GetGlobalNPC<CrabulonIntoxicated>().Intoxicated)
                 return true;
             bool server = Main.netMode != NetmodeID.MultiplayerClient;
             // 1 % : il s'enfouit et part, en lâchant son butin (compte comme vaincu)

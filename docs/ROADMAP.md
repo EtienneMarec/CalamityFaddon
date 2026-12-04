@@ -53,14 +53,15 @@ Chiffres : `reports/README.md`, `reports/recipes.md`, `reports/loot_applied.md` 
       2 phases, apparence ; version minimale déjà en place
       **04/12** : attaques régulières des deux phases, dialogues, phase 1.5 (Full Fandom). Tout fait le 04/12 (attaques
       spéciales, plateformes, Handheld Tank, missile, modes) ; musiques non reprises. **Reste** : tests en jeu
-- [ ] **Crabulon** (page Crabulon, sections Spawn et Behavior ; noté le 31/10 à la demande de l'utilisateur) : apparition
+- [x] **Crabulon** (page Crabulon, sections Spawn et Behavior ; noté le 31/10 à la demande de l'utilisateur) : apparition
       inventée (un Mushroom Elemental amené près d'un Barocrab entre dans le crabe : petite animation) ; autre apparition
       avec 2 147 483 647 Delicious Meat près d'un Barocrab, seulement s'il a déjà été apprivoisé (Crabulon « intoxiqué »
       qui saute la phase passive, change de teinte) ; **phase passive** au début (immobile, sans dégâts, buff Mushy :
       +5 défense, +1 régénération), hostile si on l'attaque, sinon lâche 4-7 Delicious Meat et s'enfouit (une seule
       fois, sans victoire). À ce moment, revoir le Taming (« passive right after spawning » = cette phase, au lieu des 5 s)
       **Fait le 04/12** : apparition par le Mushroom Elemental, phase passive (Full Fandom), Taming. Seconde phase et départ à
-      1 % le même jour (Full Fandom). **Reste** : apparition à la Delicious Meat et Crabulon intoxiqué.
+      1 % le même jour (Full Fandom). Crabulon intoxiqué (route de la viande, `/wikimeat`) et répliques le même jour (lot 93).
+      **Reste** : tests en jeu ; Delicious Key et Shroom Garden (sans page)
 - [x] **Goozma** (page Goozma ; boss en trois versions, addon Calamity Hunt d'après le Fandom) : **04/12** apparition
       (Overloaded Sludge sur King Slime pendant une pluie du Tar Gar), versions, quatre vassaux et phase 1, Taming.
       Phases 2 et 3, plus de Gel après lui, résistance au Flahium, bonus par boss vaincu le même jour. **Reste** : tests

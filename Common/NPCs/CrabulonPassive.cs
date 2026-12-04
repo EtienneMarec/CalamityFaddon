@@ -65,6 +65,9 @@ namespace CalamityFandom.Common.NPCs
 
         public override bool PreAI(NPC npc)
         {
+            // Crabulon intoxiqué (route de la viande) : « skips the passive phase »
+            if (Passive && npc.GetGlobalNPC<CrabulonIntoxicated>().Intoxicated)
+                Passive = false;
             if (!Passive)
                 return true;
             bool server = Main.netMode != NetmodeID.MultiplayerClient;
@@ -99,6 +102,7 @@ namespace CalamityFandom.Common.NPCs
             int item = Item.NewItem(npc.GetSource_Loot(), npc.Hitbox, ModContent.ItemType<DeliciousMeat>(), meat);
             if (Main.netMode == NetmodeID.Server && item < Main.maxItems)
                 NetMessage.SendData(MessageID.SyncItem, number: item, number2: 1f);
+            CrabulonMeatSystem.Say("QuoteLeft", new Color(120, 160, 255));
             CrabulonSpawnSystem.CrabulonLeft = true;
             npc.active = false;
             if (Main.netMode == NetmodeID.Server)

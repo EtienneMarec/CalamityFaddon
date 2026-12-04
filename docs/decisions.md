@@ -4876,6 +4876,34 @@ Pages La Ruga et Lav'e Rugamarius (addon Polyphemalus). Les deux modes. La Ruga 
   les morsures. Défaites comptées dans les données du monde.
 - Pas fait : l'ambiance sonore (Trivia, fichier absent), la salle des moniteurs de l'Exosphere Lab (n'existe pas).
 
+### Crabulon intoxiqué et répliques (04/12, `Common/NPCs/CrabulonMeat.cs`)
+
+Pages Crabulon (Spawn, « In Delicious Meat Ending route », Notes, Quotes) et Delicious Meat Ending.
+- Valeurs des pages : appel à 15 cases d'un Barocrab dans un champ de champignons avec 2 147 483 647 Delicious Meat
+  (inventaire et coffres personnels), seulement si Crabulon a déjà été apprivoisé ; pas de phase passive ; vol ; teinte
+  changeante ; Pigrons ; cinq attaques au-dessus de 69 % (ordre de la page) ; pause et réplique sous 69 % ; Delicious
+  Meat pendant le combat = dégâts infligés et reçus x1,3 ; missile à 1 dégât avec Trippy qui déclenche les esquives ;
+  explosion en Glowing Mushrooms ; Crabulon ne peut plus être appelé ensuite ; Yharic Delight remplacés par de la
+  Delicious Meat (Notes) ; répliques.
+- **[choix]** Les deux modes pour la route de la viande (variante nouvelle, inaccessible sans tricher : même avec les
+  quatre coffres personnels, on tient au plus quelques centaines de milliers de Delicious Meat). Commande de test
+  `/wikimeat`. Le remplacement des Yharic Delight seulement en Full Fandom (Calamity++ garde l'objet de fin de jeu).
+- **[choix]** Progression : un palier par étape (Hardmode, un Mech, Plantera, Golem, Moon Lord, Providence, Polterghast,
+  Devourer of Gods, Yharon, Exo Mechs ou Calamitas) ; vie x(1 + 0,8 palier)², dégâts x(1 + 0,5 palier), +6 défense par
+  palier ; mêmes règles pour les Pigrons (vie et dégâts x(1 + 0,5 palier)) et le Mushroom Shield (2 000 PV, 20 défense).
+- **[choix]** Attaques : 14 Falling Mushrooms (+3 Fungi Bombs en Expert) puis trois ruées à 19 ; chute avec deux Mushroom
+  Shots toutes les 6 images, deux cercles de 16 lasers, il s'enfouit et ressort à 30 blocs ; 4 s de cercle (rayon 26
+  blocs, un Spore Cloud toutes les 0,25 s, trois Pigrons) puis Mushy Deathray de 3 s qui tourne de 1,5 radian avec des
+  salves de 5 Falling Mushrooms ; missile + 16 Spore Clouds qui reviennent vers le point de départ ; bouclier : Crabulon
+  invulnérable tant que le Mushroom Shield (anneau de Glowing Mushrooms) n'est pas détruit, cinq Pigrons qui tournent et
+  explosent (Delicious Meat). Sous 69 % (« cycles through new attacks: » vide sur la page) : les mêmes, 25 % plus vite.
+- **[choix]** La réplique de la seconde phase (« giant mushroom pig flying fish ») sert aussi à la pause sous 69 %.
+  Delicious Meat : x1,3 par Meat mangée, cumulable 5 fois, jusqu'à la fin du combat. Explosion : 40 à 80 Glowing
+  Mushrooms. Delicious Key, Shroom Garden, Sacred Meat et Heavenly Limbo pas faits (sans page ou trop destructeurs :
+  personnage enfermé pour toujours).
+- **[choix]** Répliques dans le chat en bleu. Les deux modes : arrivée (1 % de chances le 1er avril : la publicité), 75 %,
+  défaite ; Full Fandom : attaqué (fin de la phase passive), laissé tranquille (départ), seconde phase (enfouissement).
+
 ### Crabulon : apparition et phase passive (04/12, `Content/NPCs/MushroomElemental/`, `Common/NPCs/CrabulonPassive.cs`)
 
 Pages Crabulon (Spawn, Behavior), Mushroom Elemental et Mushy.

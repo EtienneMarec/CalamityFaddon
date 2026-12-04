@@ -1679,6 +1679,20 @@ Lot du 04/12 (90) : Martian Distress Beacon (après avoir vaincu The Starborn Mo
 - [ ] Lav'e : ver de 22 segments ; les bras du segment proche s'étendent puis giflent (5 % / 9,5 %) ; sous 50 % : cri,
       monde sombre, les bras attrapent et tirent dans la bouche, 22 morsures ; vaincu : tourne, plonge, disparaît
 
+## 123. Lot du 04/12 (93) : Crabulon intoxiqué, répliques de Crabulon
+
+`/wikispawn` : Crabulon ; puis `/wikimeat` (Crabulon intoxiqué)
+
+- [ ] Répliques : à l'arrivée, à 75 %, à la mort ; en Full Fandom aussi au premier coup, au départ (laissé tranquille)
+      et à l'enfouissement de la seconde phase
+- [ ] Manger un Yharic Delight pendant le combat (Full Fandom) : réplique, les autres Yharic Delight deviennent des Meat
+- [ ] Intoxiqué : couleurs qui changent, vole, attaque tout de suite ; Falling Mushrooms + 3 ruées ; chute + lasers ;
+      cercle avec spores et Pigrons puis rayon qui tourne ; missile qui suit (1 dégât, Trippy) ; bouclier de champignons
+      (invulnérable tant qu'il est là) et 5 Pigrons qui explosent
+- [ ] Sous 69 % : pause et réplique, attaques plus rapides ; manger une Delicious Meat : dégâts x1,3 (reçus aussi)
+- [ ] Mort : explosion de Glowing Mushrooms ; ensuite `/wikispawn Crabulon` ne fait plus rien (« gone for good ») :
+      **à faire dans un monde de test**, Crabulon ne revient plus jamais dans ce monde
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (03/12) **Town Slimes** : la page dit « three / {{fantag}} six » sans dire lesquels sont d'un addon. Les six sont
@@ -1760,6 +1774,9 @@ Lot du 04/12 (90) : Martian Distress Beacon (après avoir vaincu The Starborn Mo
 - [ ] (04/12) **Scorinfestation** (La Ruga) : la page dit « convertit les objets du joueur en objets Scoria jusqu'à la
       défaite de La Ruga ». J'ai fait une version réversible (originaux rendus à la défaite). Autres possibilités :
       définitive (objets perdus, fidèle mais dur), ou réversible en Calamity++ et définitive en Full Fandom.
+- [ ] (04/12) **Route de la viande** (Crabulon intoxiqué) : faite dans les deux modes, avec `/wikimeat` pour la tester
+      (les 2 147 483 647 Delicious Meat sont impossibles à réunir). Le remplacement des Yharic Delight par de la Meat
+      (Notes) seulement en Full Fandom. Autre possibilité : la route en Full Fandom seulement.
 - [ ] (04/12) **Crabulon** : (1) phase passive (Mushy, départ avec la Delicious Meat) faite en Full Fandom seulement ;
       aussi en Calamity++ ? (2) Seconde phase et départ à 1 % (lot 76) : Full Fandom seulement aussi ? Pas encore faits : l'apparition avec 2 147 483 647 Delicious Meat et le
       Crabulon « intoxiqué » de la Delicious Meat Ending. (3) Note de la page « manger un Yharic Delight pendant le combat

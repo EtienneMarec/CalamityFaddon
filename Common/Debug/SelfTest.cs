@@ -1229,6 +1229,11 @@ namespace CalamityFandom.Common.Debug
                     && Scoria(ItemID.Gel) == ModContent.ItemType<CalamityMod.Items.Materials.ScoriaBar>(),
                     "Scorinfestation : épée, arc, pioche, potion, bloc et matériau convertis comme sur la page");
             }
+            // Crabulon (04/12) : répliques de la page, route de la viande (Crabulon intoxiqué), monde où elle n'est pas finie
+            Expect(new[] { "QuoteSummon", "QuoteAttacked", "Quote75", "Phase2", "QuoteDefeated", "QuoteLeft", "Delight" }
+                .All(k => Language.Exists("Mods.CalamityFandom.CrabulonMeat." + k)), "Crabulon : toutes les répliques de la page");
+            Expect(Common.NPCs.CrabulonIntoxicated.MeatNeeded == int.MaxValue && !Common.NPCs.CrabulonMeatSystem.RouteDone
+                && Common.NPCs.CrabulonIntoxicated.Tier() >= 0, "Crabulon intoxiqué : 2 147 483 647 Delicious Meat, route pas encore finie");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");
