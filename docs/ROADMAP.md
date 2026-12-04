@@ -68,6 +68,8 @@ Chiffres : `reports/README.md`, `reports/recipes.md`, `reports/loot_applied.md` 
 - [x] **The Starborn Moth** (page The Starborn Moth ; addon Deimos) : **04/12** boss, Celestial Geode, Embers of Duality
       (portails, Celestial Spirits ; remplace le God Slayer Inferno provisoire des armes), Taming. **Reste** : tests en
       jeu ; Martian Madness renforcée (aucun ennemi nommé) ; trophée et Lore (`docs/OBJETS_CITES.md`)
+- [x] **Empyreon** (page Empyreon ; addon Deimos) : **04/12** mini-boss, Astral Communicator, Celestial Energies.
+      **Reste** : la Martian Madness d'après la Moth (12 vagues, renforts des Martiens, vague 12 = Empyreon) ; Rust Slime
 - [ ] **Aetherial Guardian Olistene** : demande le Caelus (sous-monde), bloqué comme The Void
 - [x] **Slime Puppet Staff** (31/10, Full Fandom) : boules de slime qui servent de barrières reliées entre elles (0 dégât, 10 max)
 

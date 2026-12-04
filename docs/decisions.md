@@ -4712,6 +4712,36 @@ Pages The Starborn Moth, Celestial Geode et Embers of Duality (avec l'infobox du
   Trophy et The Starborn Moth (Lore) : objets cités sans page (`docs/OBJETS_CITES.md`).
 - **[technique]** Images fixes du wiki (496×318, dessinées à 0,75), sans animation des ailes ni des oreilles.
 
+### Empyreon, Astral Communicator (04/12, `Content/NPCs/Empyreon/Empyreon.cs`)
+
+Pages Empyreon et Astral Communicator. Les deux modes. Butin de la page par WikiLoot (Martian Conduit Plating, Arean
+Conduit Plating, Supreme Healing Potion, Strange Matter ; Empyreon Trophy sans page). Recette du wiki (Martian Distress
+Beacon = Martian Distress Remote de Calamity).
+- Valeurs de la page : PV, 75 défense, 25 % DR, 35 platine, aucun dégât de contact, immunités (Moon Burnt = Nightwither),
+  dégâts de chaque projectile (« boost » de Celestial Fire lu +12,5 % par difficulté : 95 / 107 / 119 / 131), nombres
+  de traits, de flares et de Saucer Scraps par difficulté, Celestial Energy (PV, dégâts, Embers 3 s), musique Otherworldly
+  Boss 1, sons de l'infobox quand Terraria les a.
+- **[choix]** Astral Communicator : à la surface (« on the Surface »), hors Martian Madness, s'il n'y a pas déjà un
+  Empyreon. La vague 12 de la Martian Madness d'après la Moth : lot suivant (système de vagues).
+- **[choix]** Ordre fixe des cinq attaques (celui de la page), en boucle. Traits : trois cercles (un par seconde) en
+  tournant à 460 px du joueur ; roquettes (Martian Rockets = `SaucerMissile` de Terraria) toutes les 0,5 s en
+  Revengeance. Téléportations : portail 1 s, au-dessus puis en dessous (380 px), Celestial Blasts à 11 px/image qui
+  éclatent en 5 / 6 / 7 / 8 flares ; six roquettes en cercle en Expert. Lightning : portail 1 s à 520 px sur le côté,
+  orbes à 3,5 px/image qui lancent un éclair du Lunatic Cultist par seconde, puis 2,5 s de Celestial Fire. Lignes :
+  annonce 2 s, rayon 1/3 s, trois flares chercheuses le long de chaque rayon ; un trait toutes les 0,4 s en Expert.
+  Bombs : cinq bombes autour du joueur (une toutes les 1/3 s). Les Celestial Blasts appliquent aussi Embers of Duality
+  1,5 s (comme les Holy Blasts de Providence appliquent Holy Flames).
+- **[choix]** Phase 2 (Expert, sous 10 %) : huit lignes annoncées 1 s, Celestial Deathbeams 0,5 s, puis trois cercles de
+  douze traits ; toutes les 3 s (2 s en Death).
+- **[choix]** Enragé : l'attaque en cours avance deux fois par image (déplacements compris).
+- **[choix]** À sa mort, si la Martian Madness est en cours, elle s'arrête (et compte comme vaincue). Supreme Healing
+  Potion (déjà dans le butin de la page). Texte du bestiaire inventé (pas de citation sur la page).
+- **[choix]** Pas de Taming : mini-boss d'événement, comme ceux de Terraria (la page Taming n'en a aucun).
+- Pas fait : « Rust Slimes will begin to spawn in the Space layer » (pas de page Rust Slime : `docs/OBJETS_CITES.md`) ;
+  le drapeau `EmpyreonSystem.Downed` est prêt.
+- **[technique]** Image fixe du wiki (210×94) ; Celestial Blast / Flare / Bomb / Fire : textures de nuit (cyan) des
+  projectiles de Providence ; rayons dessinés en aplats ; portail de téléportation : celui des Embers of Duality.
+
 ### Crabulon : apparition et phase passive (04/12, `Content/NPCs/MushroomElemental/`, `Common/NPCs/CrabulonPassive.cs`)
 
 Pages Crabulon (Spawn, Behavior), Mushroom Elemental et Mushy.

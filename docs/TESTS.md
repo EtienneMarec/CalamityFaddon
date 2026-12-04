@@ -1591,6 +1591,22 @@ Lot du 04/12 (85) : Celestial Geode, Exodium Cluster, Solar Fragment, Nebula Fra
 - [ ] À sa mort : elle se brise, la Starborn Princess apparaît ; butin (Unholy Essence, Cosmilite Slag, Fae Dust, au
       moins une des 4 armes, Supreme Strange Brew) ; Taming : relâcher 5 fées près d'elle (filet à papillons)
 
+## 116. Lot du 04/12 (86) : Empyreon, Astral Communicator
+
+Lot du 04/12 (86) : Astral Communicator, Martian Distress Beacon, Arean Conduit Plating, Strange Matter
+
+- [ ] Astral Communicator : à la surface seulement, pas pendant la Martian Madness ; pas consommé
+- [ ] Empyreon : aucun dégât de contact ; une Celestial Energy toutes les 2 s (4 au plus) qui tourne autour de lui et
+      inflige Embers of Duality 3 s au contact
+- [ ] Les cinq attaques dans l'ordre : cercles de traits en tournant ; deux téléportations annoncées par un portail
+      (au-dessus puis en dessous) avec deux grosses boules qui éclatent en flammes ; téléportation sur le côté, deux
+      orbes à éclairs puis un jet de flammes ; quatre lignes qui deviennent des rayons (Embers 2 s) ; bombes autour du
+      joueur
+- [ ] S'éloigner à plus de 40 blocs : il attaque deux fois plus vite
+- [ ] Expert sous 10 % : immobile, huit rayons en étoile (Embers 3 s) et cercles de traits, toutes les 3 s ; plus
+      d'Energies
+- [ ] Butin : Martian Conduit Plating, Arean Conduit Plating, Supreme Healing Potion, Strange Matter
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (03/12) **Town Slimes** : la page dit « three / {{fantag}} six » sans dire lesquels sont d'un addon. Les six sont

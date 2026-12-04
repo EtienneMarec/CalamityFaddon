@@ -1166,6 +1166,14 @@ namespace CalamityFandom.Common.Debug
                     "butin de The Starborn Moth (Prominence, Supreme Strange Brew)");
                 Expect(ModContent.TryFind<ModBuff>("CalamityFandom", "EmbersOfDuality", out _) && ModContent.TryFind<ModNPC>("CalamityFandom", "CelestialSpirit", out _), "Embers of Duality et Celestial Spirit chargés");
             }
+            // Empyreon (04/12) : trouvé par sa page avec son butin du wiki (Strange Matter), recette de l'Astral Communicator
+            {
+                int emp = ModContent.NPCType<Content.NPCs.Empyreon.Empyreon>();
+                Expect(WikiNames.FindNPCs("Empyreon").Contains(emp), "Empyreon trouvé par sa page");
+                Expect(WikiLoot.Added.Any(a => a.npc == emp && a.what.Contains("Strange Matter")), "Empyreon lâche de la Strange Matter");
+                Expect(Main.recipe.Take(Recipe.numRecipes).Any(r => r.createItem.type == ModContent.ItemType<Content.Items.SummonItems.AstralCommunicator>()), "recette de l'Astral Communicator");
+                Expect(ModContent.TryFind<ModNPC>("CalamityFandom", "CelestialEnergy", out _) && ModContent.TryFind<ModProjectile>("CalamityFandom", "CelestialBeam", out _), "Celestial Energy et Celestial Beam chargés");
+            }
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");

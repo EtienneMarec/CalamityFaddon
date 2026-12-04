@@ -6928,6 +6928,15 @@ Items: {
 			Not consumable
 			'''
 	}
+
+	AstralCommunicator: {
+		DisplayName: Astral Communicator
+		Tooltip:
+			'''
+			Summons Empyreon outside of the Martian Madness event
+			Not consumable
+			'''
+	}
 }
 
 Projectiles: {
@@ -8288,6 +8297,30 @@ Projectiles: {
 
 	FaeDustShot: {
 		DisplayName: Fae Dust
+	}
+
+	CelestialBlast: {
+		DisplayName: Celestial Blast
+	}
+
+	CelestialFlare: {
+		DisplayName: Celestial Flare
+	}
+
+	CelestialBomb: {
+		DisplayName: Celestial Bomb
+	}
+
+	CelestialFire: {
+		DisplayName: Celestial Fire
+	}
+
+	EmpyreonLightningOrb: {
+		DisplayName: Lightning Orb
+	}
+
+	CelestialBeam: {
+		DisplayName: Celestial Beam
 	}
 }
 
@@ -10249,6 +10282,15 @@ NPCs: {
 
 	CelestialSpirit: {
 		DisplayName: Celestial Spirit
+	}
+
+	Empyreon: {
+		DisplayName: Empyreon
+		Bestiary: A celestial war machine that leads the empowered Martian invasion once the Starborn Moth has fallen.
+	}
+
+	CelestialEnergy: {
+		DisplayName: Celestial Energy
 	}
 }
 

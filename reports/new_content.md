@@ -953,7 +953,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Devil of Vehemence
 - [ ] Dihidrogen Monoxide — pas de sprite
 - [x] Dihydrogen Monoxide
-- [ ] Empyreon — addon: Deimos, the Starborn Princess
+- [x] Empyreon — addon: Deimos, the Starborn Princess
 - [ ] Fatal Circuit — pas de sprite
 - [ ] Garon — addon: Calamity: Community Remix
 - [ ] Godseeker, Yharim — stub; addon: Calamity: Community Remix, Calamity: Community Remix
@@ -1335,7 +1335,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 ## Summoning (23)
 
 - [ ] Artificial Reactive Matter — addon: Calamity: Tales of the Aquatic
-- [ ] Astral Communicator — addon: Deimos, the Starborn Princess
+- [x] Astral Communicator — addon: Deimos, the Starborn Princess
 - [x] Astralination — addon: Deimos, the Starborn Princess
 - [x] Blood Relic
 - [x] Calamitous Certificate EX — addon: Calamity: Community Remix
