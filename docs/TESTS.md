@@ -1707,6 +1707,15 @@ Lot du 04/12 (90) : Martian Distress Beacon (après avoir vaincu The Starborn Mo
 - [ ] Sous 10 % : grand rayon final, puis il clignote 4 s et meurt ; Abyssal Light (-60 PV/s) et Total Annihilation
       (-1000 PV/s) au contact de ses tirs
 
+## 125. Lot du 04/12 (95) : Hydra du wiki, Explosive Shotgun Shell
+
+`/wikigive Hydra` (Full Fandom), acheter les Explosive Shotgun Shells à l'Arms Dealer avec le Hydra dans l'inventaire
+
+- [ ] Full Fandom : infobulle de la page ; quinze balles très rapides qui explosent (feu) ; plus de têtes de serpent ni
+      de clic droit ; jamais de critique ; avec un boss en vie, un seul tir jusqu'à sa défaite (ou son départ)
+- [ ] Full Fandom : dégâts sur un boss nettement plus forts (0,25 % de ses PV max par balle et par explosion)
+- [ ] Calamity++ : Hydra de Calamity inchangé (balles, têtes) ; l'Arms Dealer ne vend pas les Explosive Shotgun Shells
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (03/12) **Town Slimes** : la page dit « three / {{fantag}} six » sans dire lesquels sont d'un addon. Les six sont
@@ -1791,6 +1800,10 @@ Lot du 04/12 (90) : Martian Distress Beacon (après avoir vaincu The Starborn Mo
 - [ ] (04/12) **Route de la viande** (Crabulon intoxiqué) : faite dans les deux modes, avec `/wikimeat` pour la tester
       (les 2 147 483 647 Delicious Meat sont impossibles à réunir). Le remplacement des Yharic Delight par de la Meat
       (Notes) seulement en Full Fandom. Autre possibilité : la route en Full Fandom seulement.
+- [ ] (04/12) **Hydra** : le Hydra de la page (sans classe, 15 balles explosives, un tir par combat de boss) est fait en
+      Full Fandom seulement (sa page met ses stats en `{{mode}}`) ; Calamity++ garde celui de Calamity et l'Arms Dealer
+      n'y vend pas les Explosive Shotgun Shells. À garder ainsi ?
+
 - [ ] (04/12) **Yald'xoroath** : fait dans les deux modes (superboss, pas de Taming). Sa page demande Xeroc **et Zeratros**
       vaincus : Zeratros n'existe pas dans le mod (pas de page jouable), seul Xeroc est demandé. Son butin (Falsehood, The
       Lightmare, Slithering Scepter, Abyssal Reaper, Staff Of Trapped Souls, Indignation, Unbelievable Orb, lore) n'a pas

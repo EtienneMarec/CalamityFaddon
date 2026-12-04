@@ -1313,7 +1313,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Arctic Arrow
 - [x] Cosmilite Coin — addon: Calamity: Community Remix
 - [x] Enhanced Nano Round
-- [ ] Explosive Shotgun Shell
+- [x] Explosive Shotgun Shell
 - [x] Exterminative Dart — addon: Calamity: Tales of the Aquatic
 - [x] Flah Round
 - [x] Flarrow

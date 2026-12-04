@@ -6960,6 +6960,11 @@ Items: {
 		DisplayName: Nameless Fish of Light
 		Tooltip: Right click to bring forth The End
 	}
+
+	ExplosiveShells: {
+		DisplayName: Explosive Shotgun Shell
+		Tooltip: ""
+	}
 }
 
 Projectiles: {
@@ -8428,6 +8433,10 @@ Projectiles: {
 	}
 	ArchonicDeathray: {
 		DisplayName: Archonic Deathray
+	}
+
+	ExplosiveShotgunShell: {
+		DisplayName: Explosive Shotgun Shell
 	}
 }
 
@@ -10602,6 +10611,7 @@ Conditions: {
 	DraedonsRemote: Summoned with Draedon's Remote
 	HasMagnum: When you carry a Magnum or a Lightning Hawk
 	HasBazooka: When you have a Bazooka
+	HasHydra: When you have a Hydra (Full Fandom)
 	BeforeWallOfFlesh: Before the Wall of Flesh is defeated
 	Catarachedrae: During a Blood Moon in Revengeance, after The Hive Mind or The Perforators
 	CalamityPlus: In Calamity++ mode
@@ -11362,6 +11372,14 @@ CrabulonMeat: {
 	Delight: Is that a Yharic Delight I see? What poor taste you have! Try my Delicious Meat instead!
 	Gone: Crabulon is gone for good.
 	QuoteLeft: Oh, you don't have any Shroom Coins? That's too bad, here's a free sample.
+}
+
+FullFandomHydra: {
+	Tooltip:
+		'''
+		Uses Explosive Shotgun Shells
+		Can be used once per boss battle
+		'''
 }
 
 Keybinds: {

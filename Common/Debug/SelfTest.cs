@@ -1241,6 +1241,11 @@ namespace CalamityFandom.Common.Debug
                 && !Content.NPCs.Yaldxoroath.YaldSystem.Downed, "Nameless Fish of Light trouvé par son nom");
             Expect(Content.NPCs.Yaldxoroath.Yaldxoroath.ShapePoints(0, 100f, 24).Count() == 24 && Content.NPCs.Yaldxoroath.Yaldxoroath.ShapePoints(1, 100f, 24).Count() == 24,
                 "Yald'xoroath : formes géométriques complètes (carré, triangle)");
+            // Hydra (04/12) : Explosive Shotgun Shells et sans classe en Full Fandom, balles de Calamity sinon
+            Item hydraSample = ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Ranged.Hydra>()];
+            Expect((hydraSample.useAmmo == ModContent.ItemType<Content.Legacy.Items.Ammo.ExplosiveShells>() && hydraSample.DamageType == DamageClass.Default) == FandomMode.IsFull
+                && (hydraSample.useAmmo == AmmoID.Bullet) == !FandomMode.IsFull, "Hydra : Explosive Shotgun Shells en Full Fandom seulement");
+            Expect(WikiRecipes.ResolveItem("Explosive Shotgun Shell") == ModContent.ItemType<Content.Legacy.Items.Ammo.ExplosiveShells>(), "Explosive Shotgun Shell trouvée par son nom");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");

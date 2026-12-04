@@ -4904,6 +4904,15 @@ Pages Crabulon (Spawn, « In Delicious Meat Ending route », Notes, Quotes) et D
 - **[choix]** Répliques dans le chat en bleu. Les deux modes : arrivée (1 % de chances le 1er avril : la publicité), 75 %,
   défaite ; Full Fandom : attaqué (fin de la phase passive), laissé tranquille (départ), seconde phase (enfouissement).
 
+### Hydra et Explosive Shotgun Shell (04/12, `Common/Legacy/FullFandomHydra.cs`, `Content/Legacy/Items/LegacyExplosiveShells.cs`)
+
+- [choix] Full Fandom seulement (à valider) : arme sans classe, Explosive Shotgun Shells (portées de 2.0.1.005), 15 balles
+  (Calamity en tire 3 avec `Item.shoot`, on ajoute les 12 autres avec la même dispersion), +0,25 % des PV max de la cible par
+  balle et par explosion (« up to 7.5% »), critique à 0, un tir par combat de boss (compteur remis à zéro quand plus aucun
+  boss n'est en vie). Têtes de serpent et clic droit de Calamity coupés. Infobulle de la page.
+- [technique] Les têtes ne naissent plus : le minuteur public `Hydra.HeadSpawnTimer` est remis à 0 à chaque image.
+- [choix] Les Explosive Shotgun Shells ne sont vendues qu'en Full Fandom (inutiles au Hydra de Calamity++).
+
 ### Yald'xoroath (04/12, `Content/NPCs/Yaldxoroath/`)
 
 - [choix] PV et dégâts de l'infobox (16 000 000 / 25 666 000 / 38 666 000 / 47 666 000 ; contact 380/500/620 ; DR 6,6 %,
