@@ -4904,6 +4904,15 @@ Pages Crabulon (Spawn, « In Delicious Meat Ending route », Notes, Quotes) et D
 - **[choix]** Répliques dans le chat en bleu. Les deux modes : arrivée (1 % de chances le 1er avril : la publicité), 75 %,
   défaite ; Full Fandom : attaqué (fin de la phase passive), laissé tranquille (départ), seconde phase (enfouissement).
 
+### Zeratros (04/12, `Content/NPCs/Zeratros/`)
+
+- PNJ vendeur de la page (2 000 PV, 90 défense), toujours nommé Zeratros ; après le Moon Lord avec un Ogscule chez un
+  joueur ; boutique : les lore de Calamity du Lunatic Cultist (`LorePrelude`, 20 or) et du Moon Lord (`LoreRequiem`, 50 or).
+- [choix] Onde sonore : 90 dégâts, traverse 3 ennemis, Crush Depth 15 s, toutes les 40 images (+0 à 20).
+- [choix] Répliques écrites ici (la page demande « fully written dialogue ») d'après le lore : roi des dragons réfugié sous
+  une forme inoffensive. Feuille d'animation = l'image du wiki répétée sur 25 images (comme The Turtle).
+- Les deux modes. Ce n'est pas le « Dragon God Zeratros » que la page de Yald'xoroath demande (boss futur, sans page).
+
 ### Hydra et Explosive Shotgun Shell (04/12, `Common/Legacy/FullFandomHydra.cs`, `Content/Legacy/Items/LegacyExplosiveShells.cs`)
 
 - [choix] Full Fandom seulement (à valider) : arme sans classe, Explosive Shotgun Shells (portées de 2.0.1.005), 15 balles

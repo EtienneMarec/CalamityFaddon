@@ -8438,6 +8438,10 @@ Projectiles: {
 	ExplosiveShotgunShell: {
 		DisplayName: Explosive Shotgun Shell
 	}
+
+	ZeratrosSoundWave: {
+		DisplayName: Sound Wave
+	}
 }
 
 Stamina.Gauge: Stamina: {0}/{1}
@@ -10499,6 +10503,18 @@ NPCs: {
 		Phase3: You Dare Defy me!?...YOU WILL PERISH FROM THIS WORLD FOR GOOD!
 		CannotEscape: YOU CANNOT ESCAPE
 		NotYet: The fish stays silent. Something greater must fall first.
+	}
+
+	Zeratros: {
+		DisplayName: Zeratros
+		Bestiary: Zeratros, an albatross who sells memories of the Moon. Some say a king of dragons once fled in a harmless form.
+
+		Dialogue: {
+			Any0: Squawk. Do not mind the wingspan, it is the only grand thing I have left.
+			Any1: The light used to answer my call. Now only the wind does.
+			Any2: That Ogscule of yours hums with a familiar power. Keep it close.
+			Any3: I remember the Moon before it had a Lord. Buy a page, and you may remember it too.
+		}
 	}
 }
 

@@ -157,6 +157,7 @@ de la Galileo Gladius (`CrescentMoonProj`), lames de Cosmic Shiv, Galileo Gladiu
 - [ ] **The General** (PNJ) : le wiki n'a qu'une image fixe ; la feuille de 25 images de `Content/NPCs/TheGeneral/TheGeneral.png`
       est faite de cette image répétée (sans marche ni attaque). Une vraie feuille animée serait la bienvenue.
 
+- [ ] **Zeratros** (PNJ, 04/12) : même cas que The Turtle et Arc ci-dessous (image fixe répétée sur 25 images ; tête = icône de carte).
 - [ ] **The Turtle** et **Arc** (PNJ, 03/12) : comme The General, une image fixe du wiki répétée sur 25 images
       (`Content/NPCs/Lot1203Town/`).
 

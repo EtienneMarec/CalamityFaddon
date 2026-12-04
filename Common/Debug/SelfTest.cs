@@ -1246,6 +1246,12 @@ namespace CalamityFandom.Common.Debug
             Expect((hydraSample.useAmmo == ModContent.ItemType<Content.Legacy.Items.Ammo.ExplosiveShells>() && hydraSample.DamageType == DamageClass.Default) == FandomMode.IsFull
                 && (hydraSample.useAmmo == AmmoID.Bullet) == !FandomMode.IsFull, "Hydra : Explosive Shotgun Shells en Full Fandom seulement");
             Expect(WikiRecipes.ResolveItem("Explosive Shotgun Shell") == ModContent.ItemType<Content.Legacy.Items.Ammo.ExplosiveShells>(), "Explosive Shotgun Shell trouvée par son nom");
+            // Zeratros (04/12) : PNJ de ville, boutique des deux lore (prises par leur classe)
+            int zeratros = ModContent.NPCType<Content.NPCs.Zeratros.Zeratros>();
+            Expect(WikiNames.FindNPCs("Zeratros").Contains(zeratros) && ContentSamples.NpcsByNetId[zeratros].townNPC, "PNJ de ville Zeratros");
+            Expect(NPCShopDatabase.TryGetNPCShop(NPCShopDatabase.GetShopName(zeratros), out var zeratrosShop)
+                && zeratrosShop.ActiveEntries.Any(e => e.Item.type == ModContent.ItemType<CalamityMod.Items.LoreItems.LorePrelude>())
+                && zeratrosShop.ActiveEntries.Any(e => e.Item.type == ModContent.ItemType<CalamityMod.Items.LoreItems.LoreRequiem>()), "boutique de Zeratros : les deux lore");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");

@@ -1716,6 +1716,13 @@ Lot du 04/12 (90) : Martian Distress Beacon (après avoir vaincu The Starborn Mo
 - [ ] Full Fandom : dégâts sur un boss nettement plus forts (0,25 % de ses PV max par balle et par explosion)
 - [ ] Calamity++ : Hydra de Calamity inchangé (balles, têtes) ; l'Arms Dealer ne vend pas les Explosive Shotgun Shells
 
+## 126. Lot du 04/12 (96) : Zeratros
+
+`/wikispawn Zeratros` (ou : Moon Lord vaincu, un Ogscule dans l'inventaire, une maison libre)
+
+- [ ] Toujours nommé Zeratros ; quatre répliques ; boutique : Lunatic Cultist (lore) 20 or, Moon Lord (lore) 50 or
+- [ ] Se défend avec des ondes sonores cyan qui traversent 3 ennemis et infligent Crush Depth
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (03/12) **Town Slimes** : la page dit « three / {{fantag}} six » sans dire lesquels sont d'un addon. Les six sont

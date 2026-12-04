@@ -1248,7 +1248,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Voidseer Mole
 - [ ] Wet Rat — addon: Calamity: Tales of the Aquatic
 - [ ] Youkai Miko — pas de sprite
-- [ ] Zeratros — addon: Calamity: Community Remix
+- [x] Zeratros — addon: Calamity: Community Remix
 
 ## Furniture (26)
 
