@@ -6919,6 +6919,15 @@ Items: {
 		DisplayName: Auric Sludge Remnant
 		Tooltip: ""
 	}
+
+	CelestialGeode: {
+		DisplayName: Celestial Geode
+		Tooltip:
+			'''
+			Summons the Starborn Moth when used in the hallow at day or in space at any time
+			Not consumable
+			'''
+	}
 }
 
 Projectiles: {
@@ -8260,6 +8269,26 @@ Projectiles: {
 	GoozmaDeathray: {
 		DisplayName: Deathray
 	}
+
+	CelestialPortal: {
+		DisplayName: Celestial Portal
+	}
+
+	CelestialPortalFriendly: {
+		DisplayName: Celestial Portal
+	}
+
+	PortalBolt: {
+		DisplayName: Celestial Bolt
+	}
+
+	PortalBoltFriendly: {
+		DisplayName: Celestial Bolt
+	}
+
+	FaeDustShot: {
+		DisplayName: Fae Dust
+	}
 }
 
 Stamina.Gauge: Stamina: {0}/{1}
@@ -9133,6 +9162,11 @@ Buffs: {
 	Aichmomania: {
 		DisplayName: Aichmomania
 		Description: Only true melee and spy weapons can be used
+	}
+
+	EmbersOfDuality: {
+		DisplayName: Embers of Duality
+		Description: Celestial voids are manifesting around you; defense and damage reduction reduced
 	}
 }
 
@@ -10204,6 +10238,17 @@ NPCs: {
 
 	GoozmaNeuron: {
 		DisplayName: Goozma Neuron
+	}
+
+	StarbornMoth: {
+		DisplayName: The Starborn Moth
+		Bestiary: A moth made out of stardust, capable of such livid things brought to her by her divine energy.
+		Quote75: How selfish of you to kill my mother off like that...
+		QuoteFinal: The ever living wrath of my holy flames will forever cleanse this sinful world!
+	}
+
+	CelestialSpirit: {
+		DisplayName: Celestial Spirit
 	}
 }
 

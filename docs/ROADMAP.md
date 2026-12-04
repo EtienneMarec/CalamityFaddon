@@ -65,6 +65,10 @@ Chiffres : `reports/README.md`, `reports/recipes.md`, `reports/loot_applied.md` 
       (Overloaded Sludge sur King Slime pendant une pluie du Tar Gar), versions, quatre vassaux et phase 1, Taming.
       Phases 2 et 3, plus de Gel après lui, résistance au Flahium, bonus par boss vaincu le même jour. **Reste** : tests
       en jeu ; butin sans page (`docs/OBJETS_CITES.md`)
+- [x] **The Starborn Moth** (page The Starborn Moth ; addon Deimos) : **04/12** boss, Celestial Geode, Embers of Duality
+      (portails, Celestial Spirits ; remplace le God Slayer Inferno provisoire des armes), Taming. **Reste** : tests en
+      jeu ; Martian Madness renforcée (aucun ennemi nommé) ; trophée et Lore (`docs/OBJETS_CITES.md`)
+- [ ] **Aetherial Guardian Olistene** : demande le Caelus (sous-monde), bloqué comme The Void
 - [x] **Slime Puppet Staff** (31/10, Full Fandom) : boules de slime qui servent de barrières reliées entre elles (0 dégât, 10 max)
 
 ## Portage du contenu retiré de Calamity (en cours)

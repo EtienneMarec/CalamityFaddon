@@ -110,7 +110,8 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1201
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone)
         {
             target.AddBuff(ModContent.BuffType<HolyFlames>(), 120);
-            target.AddBuff(ModContent.BuffType<GodSlayerInferno>(), 360);
+            target.AddBuff(ModContent.BuffType<GodSlayerInferno>(), 120);
+            target.AddBuff(ModContent.BuffType<global::CalamityFandom.Content.Buffs.EmbersOfDuality>(), 360);
         }
 
         public override Color? GetAlpha(Color lightColor) => Color.White;

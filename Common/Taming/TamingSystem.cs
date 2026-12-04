@@ -143,6 +143,10 @@ namespace CalamityFandom.Common.Taming
             Add(Content.NPCs.Polyphemalus.Polyphemalus.TamingKey, 70, 1, ModContent.NPCType<Content.NPCs.Polyphemalus.Polyphemalus>());
             // [choix] Grand Thunder Cnidrion (absent de la page Taming) : un Cnidrion craint l'eau ; le garder 15 s dans l'Océan
             Add(Content.NPCs.GrandThunderCnidrion.GrandThunderCnidrion.TamingKey, 15 * 60, 0, ModContent.NPCType<Content.NPCs.GrandThunderCnidrion.GrandThunderCnidrion>());
+            // [choix, à valider] The Starborn Moth (absente de la page Taming) : « half fae » : elle absorbe 5 fées (critters)
+            // relâchées à moins de 10 blocs d'elle (Content/NPCs/StarbornMoth)
+            Add(Content.NPCs.StarbornMoth.StarbornMoth.TamingKey, Content.NPCs.StarbornMoth.StarbornMoth.TamingFairies, 2,
+                ModContent.NPCType<Content.NPCs.StarbornMoth.StarbornMoth>());
             // [choix, à valider] Goozma (absent de la page Taming) : lui faire absorber 100 Gel jetées sur lui (dieu des slimes ;
             // après lui, les recettes n'ont plus besoin de Gel). Content/NPCs/Goozma/Goozma.cs
             Add(Content.NPCs.Goozma.GoozmaBoss.TamingKey, Content.NPCs.Goozma.GoozmaBoss.TamingGel, 0, ModContent.NPCType<Content.NPCs.Goozma.GoozmaBoss>(),

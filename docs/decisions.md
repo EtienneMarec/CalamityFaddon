@@ -1978,7 +1978,8 @@ Armes fabricables à l'enclume (recettes du wiki). Valeurs des infobox, sprites 
 ### Lot R du 19/11 (`Content/Items/Weapons/WikiWeapons1119n.cs`)
 
 Armes fabricables à l'Ancient Manipulator (recettes du wiki). Valeurs des infobox ; « Embers of Duality » = God Slayer
-Inferno de Calamity.
+Inferno de Calamity jusqu'au 04/12, puis le vrai debuff (lot 85 : Gamma Ray Burst 3 s, Prominence 1 s, Chrononimbus 3 s,
+Bolide Launcher 2 s ; la comète de la Galactica Singularity garde son God Slayer Inferno, d'après sa page).
 
 - Unloxcalibur, Aspect of the End : épées sans effet (pages).
 - **[choix]** Gamma Ray Burst : yoyo (texture du Kraken teintée), immunité locale de 4 images, portée 320 ; infobulle inventée
@@ -3425,7 +3426,9 @@ Taming.
 
 ### Lot du 01/12 (6) : Star Flare, Helios Partisan, Deicide, Chilled Soda Blade (`Content/Items/Weapons/Lot1201/EpilogueWeapons.cs`, `ChilledSodaBlade.cs`)
 
-Les deux modes ; recettes par WikiRecipes. « Embers of Duality » = God Slayer Inferno de Calamity (décision du lot BH).
+Les deux modes ; recettes par WikiRecipes. « Embers of Duality » = God Slayer Inferno de Calamity (décision du lot BH),
+remplacé par le vrai debuff le 04/12 (lot 85) : Star Flare = Holy Flames 2 s, God Slayer Inferno 2 s, Embers of Duality 6 s
+(page de l'arme).
 
 - **[choix]** Star Flare : portée de 50 blocs, durée infinie ; une tête céleste toutes les 20 images (2000 × les dégâts,
   toujours critique, traverse les blocs). Source absente : la Starborn Princess (après Umbrus).
@@ -3772,7 +3775,7 @@ Mode, Goopocalypse, Profaned Desert...) ne sont pas encore faites (utilisables a
 - [choix] Punishment : -1 PV max par seconde (au plus -90 %), vitesse ×0,5, plus de vol ; les PV max reviennent à 1 par
   seconde après (sauvegardé avec le joueur, remis à zéro à la mort).
 - Laissés de côté : Freezing Weather et Heat Exhaustion (mécanique de température du Death Mode d'avant, la liste de
-  l'équipement protecteur n'est pas sur le wiki), Embers of Duality (portails et esprits célestes : plus tard), Astral
+  l'équipement protecteur n'est pas sur le wiki), Embers of Duality (fait le 04/12 avec The Starborn Moth), Astral
   Infection (debuff de Calamity existant), cooldowns (système de Calamity).
 - Les deux modes.
 
@@ -4675,6 +4678,39 @@ Page Goozma (Aftermath, Resistances, Notes). Les deux modes.
   Calamitas, Leviathan, Astrum Aureus, Plaguebringer Goliath, Ravager, Astrum Deus). Goozma, vassaux, Servants, Neurons.
 - **[technique]** Les copies sans Gel sont faites en PostAddRecipes de `GoozmaGelRecipes` : les systèmes sont chargés par
   nom complet, `CalamityFandom.Content...` passe après `CalamityFandom.Common...` (donc après les recettes du wiki).
+
+### The Starborn Moth, Celestial Geode, Embers of Duality (04/12, `Content/NPCs/StarbornMoth/`, `Content/Buffs/EmbersOfDuality.cs`)
+
+Pages The Starborn Moth, Celestial Geode et Embers of Duality (avec l'infobox du Celestial Spirit). Les deux modes.
+- Valeurs des pages : 419 690 / 641 880 / 775 000 PV (Death = Revengeance), 50 défense, 30 % DR, immunités de l'infobox
+  (Moon Burnt = Nightwither), une pièce de cuivre ; Celestial Geode (rareté 12, 45, non consommée, Hallow de jour ou
+  espace) ; recette du wiki. Butin de l'infobox fait dans le boss (`WikiLoot` ne lit pas l'infobox à deux volets) :
+  Unholy Essence, Cosmilite Slag, Fae Dust, une arme au moins sur 4 (1/3 chacune, 1/2 en Expert, `DropHelper.CalamityStyle`),
+  Supreme Strange Brew 5-15, Deimos Plushie 10 %, Celestial Clump 10 %.
+- **[choix]** Rythme : vol au-dessus du joueur, puis au hasard : écoute (2 s sans attaquer, défense 50 → 10), souffle puis
+  charge (le joueur est repoussé ~1,2 s ; charge à 26 px/image), immobilité 0,8 s puis ailes déployées (Fae Dust des
+  deux ailes pendant 1,7 s). Joueur à plus de 100 blocs : il est freiné et attiré (1,2 px/image²) jusqu'à 37 blocs.
+- **[choix]** Dégâts : contact 360 / 480 / 560 / 640 (×1,5 pendant la charge en phase finale) ; Fae Dust 200 / 260 / 300 /
+  340, God Slayer Inferno 2 s. Phase 1 : contact seulement pendant la charge, Holy Flames 4 s de jour, Nightwither 4 s de
+  nuit. Phase finale à 50 % (la page ne dit pas quand) : image « Final Phase », contact permanent, Embers of Duality 2 s,
+  tout 35 % plus rapide, réplique de la page ; réplique des 75 % seulement si Providence est vaincue.
+- **[choix]** Mort : elle se brise (poussière de pierre et de cristal) et la Starborn Princess apparaît à sa place si elle
+  n'est pas déjà là ; la Princess arrive aussi après la Moth (en plus de Providence, condition déjà faite). Supreme
+  Healing Potion. Musique Boss 3 de Terraria (la musique « Starborn » d'Evobyte n'est pas sur le wiki). Son d'apparition :
+  le Holy Ray de Providence (infobox).
+- **[choix]** Taming (absente de la page Taming) : « half fae » : elle absorbe les fées (Fairy critters, les trois
+  couleurs) relâchées à moins de 10 blocs d'elle ; 5 au total. Palier « après le Moon Lord ».
+- **[choix]** Embers of Duality : -7 % de défense (de la défense du moment) et -7 points de DR pour le joueur ; un portail
+  à 260 × 200 px autour de lui toutes les 2 s, qui au bout de 0,5 s tire un trait lent (5 px/image, 65 dégâts) ou fait
+  sortir un Celestial Spirit (une chance sur deux, 4 esprits au plus). Ennemis : -35 PV/s (-44 avec Oiled), 10 points de
+  DR de Calamity en moins (compensé dans les dégâts reçus) ; un portail ami toutes les 2 s, trois traits (9 px/image,
+  70 dégâts sans classe, un par seconde). Flammes : poussière arc-en-ciel jaune/rose de jour, cyan/rose de nuit ; icône
+  de nuit dans la barre des buffs.
+- **[choix]** Celestial Spirit : IA du Dungeon Spirit, 2 500 PV (3 000 en Death), 80 / 105 dégâts, 0 défense ; Holy
+  Flames (jour) ou Nightwither (nuit) 1,5 s, God Slayer Inferno 1 s ; image de nuit. Pas de butin.
+- Pas fait : « Martian Madness will become more powerful with many new enemies » (aucun ennemi nommé) ; Starborn Moth
+  Trophy et The Starborn Moth (Lore) : objets cités sans page (`docs/OBJETS_CITES.md`).
+- **[technique]** Images fixes du wiki (496×318, dessinées à 0,75), sans animation des ailes ni des oreilles.
 
 ### Crabulon : apparition et phase passive (04/12, `Content/NPCs/MushroomElemental/`, `Common/NPCs/CrabulonPassive.cs`)
 

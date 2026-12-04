@@ -890,7 +890,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Discombobulated — pas de sprite
 - [ ] Electrified — pas de sprite
 - [x] Embers of Civilization
-- [ ] Embers of Duality — addon: Deimos, the Starborn Princess
+- [x] Embers of Duality — addon: Deimos, the Starborn Princess
 - [x] Envenomed — pas de sprite
 - [x] Envoidment — addon: Tranquility Mod
 - [x] Eradication — addon: Calamity: Tales of the Aquatic
@@ -987,7 +987,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [ ] The Rot — addon: Fargo’s Souls DLC (Fargo Souls Mod x Calamity), Catalyst
 - [ ] The Scrapyard Ensemble — pas de sprite; stub
 - [ ] The Sludge
-- [ ] The Starborn Moth — stub; addon: Deimos, the Starborn Princess
+- [x] The Starborn Moth — stub; addon: Deimos, the Starborn Princess
 - [x] The Wall of Bronze
 - [ ] The Wall of Gifts — pas de sprite
 - [x] Twisted Tyrant, Bizhaarim
@@ -1340,7 +1340,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Blood Relic
 - [x] Calamitous Certificate EX — addon: Calamity: Community Remix
 - [x] Canopic Jar — pas de sprite
-- [ ] Celestial Geode — addon: Deimos, the Starborn Princess
+- [x] Celestial Geode — addon: Deimos, the Starborn Princess
 - [ ] Disassembly Signal — addon: Sloome
 - [ ] Draedon Power Pie
 - [x] Draedon's Remote — addon: Calamity: Community Remix

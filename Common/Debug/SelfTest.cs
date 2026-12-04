@@ -372,7 +372,7 @@ namespace CalamityFandom.Common.Debug
                 && Common.Taming.TamingSystem.Get("Crabulon").Calm == (plus ? 3600 : 0) && Common.Taming.TamingSystem.TaxGap == (plus ? 60 : 0)
                 && Common.Taming.TamingBees.Goal == (plus ? 40 : 100) && Common.Taming.TamingBees.HiveOnly == plus,
                 "Taming : difficulté de Calamity++ (Destroyer 8, Skeletron 3 mini-jeux, calme de Crabulon, taxes espacées)");
-            Expect(tames.Count == 71 && tames.All(t => t.Types.All(type => type > 0)), $"Taming : {tames.Count} boss apprivoisables");
+            Expect(tames.Count == 72 && tames.All(t => t.Types.All(type => type > 0)), $"Taming : {tames.Count} boss apprivoisables");
             Expect(new[] { ItemID.SlimeGun, ItemID.GelBalloon, ItemID.GreenSolution }.All(i => Common.Taming.TamingMethods.Shoot(i) > 0),
                 "Taming : projectiles du Slime Gun, du Sparkle Slime Balloon et de la Green Solution : "
                 + string.Join(", ", new[] { ItemID.SlimeGun, ItemID.GelBalloon, ItemID.GreenSolution }.Select(i => Common.Taming.TamingMethods.Shoot(i))));
@@ -1153,6 +1153,19 @@ namespace CalamityFandom.Common.Debug
                 && r.requiredItem.All(i => i.type != ItemID.Gel) && r.Conditions.Any(c => c.Description.Key == "Mods.CalamityFandom.Conditions.GoozmaDowned")),
                 $"Goozma : {Content.NPCs.Goozma.GoozmaGelRecipes.Copies} recettes sans Gel après lui (dont la Torch)");
             Expect(Content.NPCs.Goozma.GoozmaFlahiumResistance.FlahiumItems.Count > 0, $"Goozma : {Content.NPCs.Goozma.GoozmaFlahiumResistance.FlahiumItems.Count} objets en Flahium Bar (1 % des dégâts)");
+            // The Starborn Moth (04/12) : trouvée par sa page, Taming, recette de la Celestial Geode, butin, Embers of Duality
+            {
+                int moth = ModContent.NPCType<Content.NPCs.StarbornMoth.StarbornMoth>();
+                Expect(WikiNames.FindNPCs("The Starborn Moth").Contains(moth), "The Starborn Moth trouvée par sa page");
+                Expect(Common.Taming.TamingSystem.Get(Content.NPCs.StarbornMoth.StarbornMoth.TamingKey) != null, "Taming de The Starborn Moth");
+                Expect(Main.recipe.Take(Recipe.numRecipes).Any(r => r.createItem.type == ModContent.ItemType<Content.Items.SummonItems.CelestialGeode>()), "recette de la Celestial Geode");
+                var drops = new List<DropRateInfo>();
+                foreach (var r in Main.ItemDropsDB.GetRulesForNPCID(moth, false))
+                    r.ReportDroprates(drops, new DropRateInfoChainFeed(1f));
+                Expect(drops.Any(d => d.itemId == ModContent.ItemType<Content.Items.Weapons.Magic.Prominence>()) && drops.Any(d => d.itemId == ModContent.ItemType<Content.Items.Potions.SupremeStrangeBrew>()),
+                    "butin de The Starborn Moth (Prominence, Supreme Strange Brew)");
+                Expect(ModContent.TryFind<ModBuff>("CalamityFandom", "EmbersOfDuality", out _) && ModContent.TryFind<ModNPC>("CalamityFandom", "CelestialSpirit", out _), "Embers of Duality et Celestial Spirit chargés");
+            }
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");

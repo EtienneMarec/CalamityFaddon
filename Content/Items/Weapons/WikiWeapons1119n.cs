@@ -322,7 +322,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119n
 
         public override Color? GetAlpha(Color lightColor) => new Color(220, 160, 255, 220);
 
-        public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(ModContent.BuffType<GodSlayerInferno>(), 180);
+        public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(ModContent.BuffType<global::CalamityFandom.Content.Buffs.EmbersOfDuality>(), 180);
     }
 
     /// <summary>Citrouille sombre : rebondit sur les blocs, perce un ennemi, se brise au second en 2 à 4 morceaux (20 %).</summary>
@@ -415,7 +415,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119n
                 Dust.NewDustPerfect(Projectile.Center, Projectile.ai[0] == 1f ? DustID.GoldFlame : DustID.PinkTorch, Vector2.Zero, 100, default, 1.3f).noGravity = true;
         }
 
-        public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(ModContent.BuffType<GodSlayerInferno>(), 60);
+        public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(ModContent.BuffType<global::CalamityFandom.Content.Buffs.EmbersOfDuality>(), 60);
     }
 
     /// <summary>Lame céleste de la Chrononimbus : Astral Infection 5 s, Embers of Duality ; un coup appelle 2 flammes de hors de l'écran (30 %).</summary>
@@ -441,7 +441,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119n
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone)
         {
             target.AddBuff(ModContent.BuffType<AstralInfectionDebuff>(), 300);
-            target.AddBuff(ModContent.BuffType<GodSlayerInferno>(), 120);
+            target.AddBuff(ModContent.BuffType<global::CalamityFandom.Content.Buffs.EmbersOfDuality>(), 180);
             if (Projectile.owner != Main.myPlayer)
                 return;
             for (int i = 0; i < 2; i++)
@@ -572,7 +572,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119n
                 Dust.NewDustPerfect(Projectile.Center, DustID.SolarFlare, -Projectile.velocity * 0.1f, 100, default, 1.3f).noGravity = true;
         }
 
-        public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(ModContent.BuffType<GodSlayerInferno>(), 120);
+        public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(ModContent.BuffType<global::CalamityFandom.Content.Buffs.EmbersOfDuality>(), 120);
     }
 
     /// <summary>Galactica Comet : God Slayer Inferno 3 s.</summary>

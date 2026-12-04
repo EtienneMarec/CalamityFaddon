@@ -118,6 +118,9 @@ de la Galileo Gladius (`CrescentMoonProj`), lames de Cosmic Shiv, Galileo Gladiu
       Entropic Shards : éclat de Crystal Storm teinté.
 - [ ] **Auric Sludge Remnant** (04/12) — provisoire : la Quark-Gluon Sludge recolorée en or (pas d'image sur la page).
       Remplacer `Content/Items/Materials/AuricSludgeRemnant.png` (20×30 environ).
+- [ ] **The Starborn Moth** (04/12) — images fixes du wiki (phase 1 et Final Phase, 496×318) : pas d'animation (ailes,
+      oreilles dressées). Celestial Portal / Celestial Spirit : images du wiki. Fae Dust (projectile) : image de l'objet ;
+      traits célestes en poussière.
 - [ ] **Goozmarie** (03/12) — image fixe du wiki (66×97) : pas d'animation de marche ni d'assise. Attendu : planche de PNJ de ville (marche, assise).
 - [ ] **Blocs posés sans bords** (49 matériaux du wiki qui se posent, plus 24 blocs fabriqués du 20/11 : briques, Flah Bricks,
       Compressed Stone Blocks : 44 blocs, 3 barres, minerais...,

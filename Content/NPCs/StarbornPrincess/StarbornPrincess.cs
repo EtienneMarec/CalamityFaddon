@@ -57,7 +57,7 @@ namespace CalamityFandom.Content.NPCs.StarbornPrincess
             AnimationType = NPCID.Guide;
         }
 
-        public override bool CanTownNPCSpawn(int numTownNPCs) => DownedBossSystem.downedProvidence;
+        public override bool CanTownNPCSpawn(int numTownNPCs) => DownedBossSystem.downedProvidence || StarbornMoth.StarbornMothSystem.Downed;
 
         public override List<string> SetNPCNameList() => new() { "Deimos" };
 

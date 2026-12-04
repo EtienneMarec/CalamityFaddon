@@ -1571,6 +1571,26 @@ Lot du 04/12 (84) : Wood, Gel, Torch ; une arme en Flahium Bar (Quantum Flahium 
 - [ ] Une arme faite avec des Flahium Bars ne fait que 1 % de ses dégâts à Goozma et à ses vassaux (et ses projectiles)
 - [ ] Version Pre-Hardmode : plus de vie à chaque boss vaincu (+10 % par boss : avec 5 boss, 4 000 → 6 000 PV en normal)
 
+## 115. Lot du 04/12 (85) : The Starborn Moth, Celestial Geode, Embers of Duality
+
+Lot du 04/12 (85) : Celestial Geode, Exodium Cluster, Solar Fragment, Nebula Fragment, Prominence, Star Flare
+
+- [ ] Celestial Geode : utilisable dans le Hallow de jour ou dans l'espace (à toute heure), pas ailleurs ; pas consommée ;
+      recette de la page (10 Exodium Cluster, 5 Solar Fragment, 5 Nebula Fragment, Ancient Manipulator)
+- [ ] The Starborn Moth : son du Holy Ray à l'apparition ; 419 690 PV en normal ; aucun dégât de contact en phase 1
+      sauf pendant la charge aux cornes (Holy Flames 4 s de jour, Moon Burnt 4 s de nuit)
+- [ ] Oreilles « dressées » (elle ne bouge plus ni n'attaque, 2 s) : elle prend nettement plus de dégâts (défense 10)
+- [ ] Souffle : elle recule en battant des ailes, le joueur est repoussé, puis elle charge
+- [ ] Immobile un instant, puis Fae Dust lâchée par les deux ailes (God Slayer Inferno 2 s)
+- [ ] S'éloigner à plus de 100 blocs : le joueur est freiné et attiré vers elle
+- [ ] Réplique à 75 % (si Providence est vaincue) ; à 50 % : réplique, image « Final Phase », dégâts de contact
+      permanents (Embers of Duality 2 s), attaques plus rapides
+- [ ] Embers of Duality sur le joueur : défense et DR un peu plus basses, portails toutes les 2 s qui tirent un trait lent
+      ou font sortir un Celestial Spirit (image différente la nuit) ; flammes jaune/rose de jour, cyan/rose de nuit
+- [ ] Embers of Duality sur un ennemi (Prominence, Star Flare) : -35 PV/s, portails amis qui tirent trois traits
+- [ ] À sa mort : elle se brise, la Starborn Princess apparaît ; butin (Unholy Essence, Cosmilite Slag, Fae Dust, au
+      moins une des 4 armes, Supreme Strange Brew) ; Taming : relâcher 5 fées près d'elle (filet à papillons)
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (03/12) **Town Slimes** : la page dit « three / {{fantag}} six » sans dire lesquels sont d'un addon. Les six sont
@@ -1639,6 +1659,10 @@ Lot du 04/12 (84) : Wood, Gel, Torch ; une arme en Flahium Bar (Quantum Flahium 
       à blesser avant le Hardmode) ? (2) Taming proposé : lui faire absorber 100 Gel. (3) Dégâts des vassaux au dixième
       en Pre-Hardmode (la page n'a qu'une valeur). (4) Apparition : sludges absorbées par King Slime pendant la pluie,
       transformation 3 s après la dernière.
+
+- [ ] (04/12) **The Starborn Moth** : (1) Taming proposé : lui faire absorber 5 fées (critters) relâchées près d'elle.
+      (2) Phase finale à 50 % (la page ne le dit pas). (3) La Starborn Princess apparaît à sa mort (Trivia), en plus
+      d'arriver après Providence : garder l'arrivée après Providence en Full Fandom (sa page le dit) ?
 
 - [ ] (04/12) **Crabulon** : (1) phase passive (Mushy, départ avec la Delicious Meat) faite en Full Fandom seulement ;
       aussi en Calamity++ ? (2) Seconde phase et départ à 1 % (lot 76) : Full Fandom seulement aussi ? Pas encore faits : l'apparition avec 2 147 483 647 Delicious Meat et le
