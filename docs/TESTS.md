@@ -1949,6 +1949,10 @@ Lot du 04/12 (114) : Flame Cube, Exo Box, Plague Station
       **Jungle Dragon, Yharon** (avec la virgule) dans la barre de vie et le message d'arrivée
 - [ ] `/wikispawn Crown Jewel` (Revengeance) : l'ennemi s'appelle **Crown Jewel** (plus « Crown Jewel (enemy) »)
 
+## 146. Lot du 04/12 (118) : butin de The Magnificent Lightning Avian
+
+- [ ] Full Fandom : le Dragonfolly lâche toujours son masque (14 %), son trophée (10 %) et son lore au premier kill
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (03/12) **Town Slimes** : la page dit « three / {{fantag}} six » sans dire lesquels sont d'un addon. Les six sont

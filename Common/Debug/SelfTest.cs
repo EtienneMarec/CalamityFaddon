@@ -1414,6 +1414,11 @@ namespace CalamityFandom.Common.Debug
             // Ennemis du wiki sans la parenthèse de leur titre (04/12) : Crown Jewel (enemy) -> Crown Jewel
             Expect(ModContent.TryFind<ModNPC>("CalamityFandom", "CrownJewelEnemy", out var crownJewel) && Lang.GetNPCNameValue(crownJewel.Type) == "Crown Jewel"
                 && !ElementData.UnresolvedNPCs.Contains("Crown Jewel (enemy)"), "Crown Jewel (ennemi) : nom sans « (enemy) », éléments trouvés");
+            // Butin de The Magnificent Lightning Avian (04/12) : ses masque, trophée et lore sont ceux du Dragonfolly (aliases) ;
+            // avant, introuvables, ils étaient retirés en Full Fandom
+            int folly = ModContent.NPCType<CalamityMod.NPCs.Bumblebirb.Dragonfolly>();
+            Expect(Drops(folly, "Dragonfolly Mask") && Drops(folly, "Dragonfolly Trophy") && Drops(folly, "The Dragonfolly"),
+                "The Magnificent Lightning Avian : masque, trophée et lore du Dragonfolly gardés");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");

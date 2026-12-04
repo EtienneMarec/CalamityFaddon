@@ -823,6 +823,10 @@ l'effet, vulnérable = 200 %). Tout le reste est un choix, réglable dans `Commo
   Phantom Spirit (un seul Phantom Spirit en jeu). La liste des PNJ introuvables est maintenant dans
   `reports/loot_applied.md`. Conséquence en Full Fandom : la règle « drops hors wiki retirés » s'applique aussi à ces
   PNJ (4 drops de plus retirés).
+- **[choix]** (04/12) **The Magnificent Lightning Avian** : sa page liste « Magnificent Lightning Avian Mask / Trophy » et
+  « The Magnificent Lightning Avian (Lore) », sans pages ; ce sont les Dragonfolly Mask / Trophy et le lore « The
+  Dragonfolly » (le boss seul a changé de nom, `nameOnly`) : alias dans `glossary.json` → `aliases`. Avant, introuvables,
+  ces trois drops étaient retirés en Full Fandom.
 - **[choix]** (04/12) **Boss en plusieurs PNJ** (`tools/glossary.json` → `lastStanding`) : The Twins (Retinazer,
   Spazmatism) et Leviathan and Anahita (The Leviathan, Anahita). Le butin de la page est ajouté aux deux PNJ, chaque drop
   conditionné à « aucun autre PNJ du groupe en vie » (`LastStandingCondition`, comme MissingTwin de Terraria et

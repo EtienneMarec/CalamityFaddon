@@ -62,7 +62,10 @@
     "Ancient Cultist Trophy": "Lunatic Cultist Trophy",
     "Fiery Greatsword": "Volcano",
     "Elemental Bars": "Elemental Bar",
-    "Genisis": "Genesis"
+    "Genisis": "Genesis",
+    "Magnificent Lightning Avian Mask": "Dragonfolly Mask",
+    "Magnificent Lightning Avian Trophy": "Dragonfolly Trophy",
+    "The Magnificent Lightning Avian (Lore)": "The Dragonfolly"
   },
   "nameOnly": {
   "_doc": "Nom d'une seule classe (PNJ) quand la page du wiki porte un autre nom mais que les objets liés gardent l'ancien (03/12)",
