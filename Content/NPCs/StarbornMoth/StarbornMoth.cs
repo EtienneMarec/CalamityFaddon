@@ -395,6 +395,8 @@ namespace CalamityFandom.Content.NPCs.StarbornMoth
             npcLoot.Add(ItemDropRule.Common(ModContent.ItemType<Items.Potions.SupremeStrangeBrew>(), 1, 5, 15));
             npcLoot.Add(ItemDropRule.Common(ModContent.ItemType<StarbornPrincess.DeimosPlushie>(), 10));
             npcLoot.Add(ItemDropRule.Common(ModContent.ItemType<Items.Pets.Lot1130.CelestialClump>(), 10));
+            if (Find("StarbornMothTrophy") > 0)
+                npcLoot.Add(ItemDropRule.Common(Find("StarbornMothTrophy"), 10));
         }
 
         public override void HitEffect(NPC.HitInfo hit)

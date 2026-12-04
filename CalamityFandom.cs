@@ -13,6 +13,7 @@ namespace CalamityFandom
             // Objets générés depuis les données du wiki (pas de classe C# par objet)
             WikiMaterial.LoadAll(this);
             WikiWings.LoadAll(this);
+            WikiTrophyItem.LoadAll(this);
             Content.NPCs.WikiEnemy.LoadAll(this);
             // Objets de debug pour les tests en jeu (docs/TESTS.md)
             TestSword.LoadAll(this);

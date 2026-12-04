@@ -1,0 +1,132 @@
+{
+	CarcinogenMask:
+	{
+		DisplayName: Carcinogen Mask
+		Tooltip: ""
+	}
+	CeasingVoidMask:
+	{
+		DisplayName: Ceasing Void Mask
+		Tooltip: ""
+	}
+	CeasingVoidTrophy:
+	{
+		DisplayName: Ceasing Void Trophy
+		Tooltip: ""
+	}
+	DerellectMask:
+	{
+		DisplayName: Derellect Mask
+		Tooltip: ""
+	}
+	DerellectTrophy:
+	{
+		DisplayName: Derellect Trophy
+		Tooltip: ""
+	}
+	GoozmaTrophy:
+	{
+		DisplayName: Goozma Trophy
+		Tooltip: ""
+	}
+	HydrogenMask:
+	{
+		DisplayName: Hydrogen Mask
+		Tooltip: ""
+	}
+	HypnosMask:
+	{
+		DisplayName: Hypnos Mask
+		Tooltip: ""
+	}
+	HypnosTrophy:
+	{
+		DisplayName: Hypnos Trophy
+		Tooltip: ""
+	}
+	IonogenMask:
+	{
+		DisplayName: Ionogen Mask
+		Tooltip: ""
+	}
+	JaneWulfrumMask:
+	{
+		DisplayName: Jane Wulfrum Mask
+		Tooltip: ""
+	}
+	JaneWulfrumTrophy:
+	{
+		DisplayName: Jane Wulfrum Trophy
+		Tooltip: ""
+	}
+	JohnWulfrumMask:
+	{
+		DisplayName: John Wulfrum Mask
+		Tooltip: ""
+	}
+	JohnWulfrumTrophy:
+	{
+		DisplayName: John Wulfrum Trophy
+		Tooltip: ""
+	}
+	OxygenMask:
+	{
+		DisplayName: Oxygen Mask
+		Tooltip: ""
+	}
+	PandoraTrophy:
+	{
+		DisplayName: Pandora Trophy
+		Tooltip: ""
+	}
+	PathogenMask:
+	{
+		DisplayName: Pathogen Mask
+		Tooltip: ""
+	}
+	PhytogenMask:
+	{
+		DisplayName: Phytogen Mask
+		Tooltip: ""
+	}
+	ProfusionTrophy:
+	{
+		DisplayName: Profusion Trophy
+		Tooltip: ""
+	}
+	PyrogenMask:
+	{
+		DisplayName: Pyrogen Mask
+		Tooltip: ""
+	}
+	PyrogenTrophy:
+	{
+		DisplayName: Pyrogen Trophy
+		Tooltip: ""
+	}
+	StarbornMothTrophy:
+	{
+		DisplayName: Starborn Moth Trophy
+		Tooltip: ""
+	}
+	TheForbiddenLanternTrophy:
+	{
+		DisplayName: The Forbidden Lantern Trophy
+		Tooltip: ""
+	}
+	WallofBronzeMask:
+	{
+		DisplayName: Wall of Bronze Mask
+		Tooltip: ""
+	}
+	WallofBronzeTrophy:
+	{
+		DisplayName: Wall of Bronze Trophy
+		Tooltip: ""
+	}
+	WulfrumExcavatorTrophy:
+	{
+		DisplayName: Wulfrum Excavator Trophy
+		Tooltip: ""
+	}
+}

@@ -1276,6 +1276,20 @@ namespace CalamityFandom.Common.Debug
                 ("False Deity God (Lore)", ModContent.ItemType<Content.Items.Lore.LoreFalseDeityGod>()) })
                 Expect(WikiRecipes.ResolveItem(title) == type, $"lore : {title}");
             Expect(Language.GetTextValue("Mods.CalamityFandom.Items.Lore.LoreGoozma.Lore").StartsWith("A most chilling upset"), "lore : texte de Goozma");
+            // Masques et trophées des boss du mod (04/12) : trouvés par leur nom, masque porté, trophée posable, recette du lore du Moth
+            foreach (string boss in Content.Items.WikiTrophyItem.Masks)
+            {
+                int mask = WikiRecipes.ResolveItem(boss + " Mask");
+                Expect(mask > 0 && ContentSamples.ItemsByType[mask].headSlot > 0 && ContentSamples.ItemsByType[mask].vanity, $"masque {boss} Mask");
+            }
+            foreach (string boss in Content.Items.WikiTrophyItem.Trophies)
+            {
+                int trophy = WikiRecipes.ResolveItem(boss + " Trophy");
+                Expect(trophy > 0 && ContentSamples.ItemsByType[trophy].createTile >= TileID.Count, $"trophée {boss} Trophy");
+            }
+            int mothTrophy = WikiRecipes.ResolveItem("Starborn Moth Trophy");
+            Expect(Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == ModContent.ItemType<Content.Items.Lore.LoreStarbornMoth>()
+                && r.requiredItem.Any(i => i.type == mothTrophy)), "recette du lore du Starborn Moth (trophée)");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");

@@ -223,6 +223,10 @@ namespace CalamityFandom.Content.NPCs.Inventors
             InventorsBag.AddContents(normal);
             last.OnSuccess(normal);
             last.OnSuccess(ItemDropRule.Common(ItemID.LesserHealingPotion, 1, 8, 14));
+            // Trophées (10 % chacun, page : « John/Jane Egbert Trophy », images « Wulfrum » de la page Trophies)
+            foreach (string trophy in new[] { "JohnWulfrumTrophy", "JaneWulfrumTrophy" })
+                if (ModContent.TryFind<ModItem>("CalamityFandom", trophy, out var t))
+                    last.OnSuccess(ItemDropRule.Common(t.Type, 10));
             npcLoot.Add(last);
             // Récompense du Taming (page Taming : Wulfrum Hardhat, « Pacifist Drop »)
             var tamed = new LeadingConditionRule(new TamedCondition());
@@ -523,6 +527,10 @@ namespace CalamityFandom.Content.NPCs.Inventors
             if (ModContent.TryFind<ModItem>("CalamityFandom", "EnergyOrb", out var orb))
                 rule.OnSuccess(ItemDropRule.Common(orb.Type));
             rule.OnSuccess(ItemDropRule.Common(ModContent.ItemType<CalamityMod.Items.Materials.PearlShard>()));
+            // Masques (1 sur 7 chacun, page : « John/Jane Egbert Mask » ; page Boss Masks : John/Jane Wulfrum Mask)
+            foreach (string mask in new[] { "JohnWulfrumMask", "JaneWulfrumMask" })
+                if (ModContent.TryFind<ModItem>("CalamityFandom", mask, out var m))
+                    rule.OnSuccess(ItemDropRule.Common(m.Type, 7));
             rule.OnSuccess(ItemDropRule.OneFromOptions(1, ModContent.ItemType<CalamityMod.Items.Weapons.Ranged.WulfrumBlunderbuss>(),
                 ModContent.ItemType<CalamityMod.Items.Weapons.Magic.WulfrumProsthesis>(), ModContent.ItemType<Items.Weapons.Rogue.WulfrumShockCutter>()));
         }

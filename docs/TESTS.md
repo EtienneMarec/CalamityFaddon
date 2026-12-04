@@ -1761,8 +1761,24 @@ Lot du 04/12 (90) : Martian Distress Beacon (après avoir vaincu The Starborn Mo
 - [ ] Premier kill seulement : lâchés par leur boss (Inventors, Wulfrum Excavator, Destroyer of Sanity, The Forbidden Lantern,
       Pandora, The Derellect, The Wall of Bronze, Goozma, Profusion, The Starborn Moth, Pyrogen, Phytogen, Cumulomenace) ;
       l'Exosphere par le dernier Exo Mech tué ; False Deity God par Yald'xoroath (à chaque fois, la page ne dit rien)
-- [ ] Recettes du wiki au Bookcase (trophée + 10 Conquest Fragment) quand le trophée existe (pas encore de trophée pour
-      Profusion et The Starborn Moth) ; Innovation (Scroll Press) avec le lore du Wulfrum Excavator
+- [ ] Recettes du wiki au Bookcase (trophée + 10 Conquest Fragment) quand le trophée existe (lot 101 : trophées de
+      Profusion et The Starborn Moth ajoutés) ; Innovation (Scroll Press) avec le lore du Wulfrum Excavator
+
+## 131. Lot du 04/12 (101) : masques et trophées des boss du mod
+
+`/wikigive Pyrogen Mask, Hypnos Mask, John Wulfrum Mask, Wall of Bronze Mask, Carcinogen Mask`
+
+`/wikigive Pyrogen Trophy, Goozma Trophy, Starborn Moth Trophy, Jane Wulfrum Trophy`
+
+- [ ] 13 masques (vanité de tête, rareté Blue, 75 pièces d'argent) : le masque se voit sur la tête du joueur dans toutes
+      les poses (marche, saut, la tête monte de 2 px aux mêmes cases que le corps), sans cheveux dessous ; planches faites
+      depuis l'icône du wiki : vérifier le placement (centré, sur le visage)
+- [ ] 13 trophées (rareté Blue, 1 pièce d'or, pile de 9999) : se posent sur un mur en 3 × 3, image du wiki agrandie à
+      la tuile, reviennent en objet quand on les casse ; « Trophy » sur la carte
+- [ ] Butin : masques 1 sur 7 (Derellect et Hypnos 2 sur 7), trophées 1 sur 10 (Goozma et Hypnos : toujours, valeurs de
+      la page) ; John/Jane Wulfrum Mask (1 sur 7, butin normal et sac) et Trophy (1 sur 10) par le second inventeur tué ;
+      Starborn Moth Trophy 1 sur 10
+- [ ] The Starborn Moth (Lore) et Profusion (Lore) se fabriquent au Bookcase (trophée + 10 Conquest Fragment)
 
 ## Décisions en attente (pas des tests)
 

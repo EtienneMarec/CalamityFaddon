@@ -4904,6 +4904,25 @@ Pages Crabulon (Spawn, « In Delicious Meat Ending route », Notes, Quotes) et D
 - **[choix]** Répliques dans le chat en bleu. Les deux modes : arrivée (1 % de chances le 1er avril : la publicité), 75 %,
   défaite ; Full Fandom : attaqué (fin de la phase passive), laissé tranquille (départ), seconde phase (enfouissement).
 
+### Masques et trophées des boss du mod (04/12, `Content/Items/WikiTrophies.cs`, `tools/gen_trophies.py`)
+
+- Pages Boss Masks (« rare = 1 », vanité de tête) et Trophies (« rare = 1 », « sell = 1 gold », « use = 14 », pile 9999,
+  3 × 3 sur un mur) : 13 masques (Carcinogen, Ceasing Void, Derellect, Hydrogen, Hypnos, Ionogen, Jane/John Wulfrum,
+  Oxygen, Pathogen, Phytogen, Pyrogen, Wall of Bronze) et 13 trophées (Ceasing Void, Derellect, Goozma, Hypnos,
+  Jane/John Wulfrum, Pandora, Profusion, Pyrogen, Starborn Moth, The Forbidden Lantern, Wall of Bronze, Wulfrum
+  Excavator) : ceux qui ont un sprite sur le wiki et sont cités par une page (butin, recette, liste).
+- [choix] Masques : 75 pièces d'argent (pas de prix sur la page, valeur des masques de Calamity), taille 28 × 20.
+- [technique] Planche de tête générée depuis l'icône du wiki (pas d'image portée) : centrée en x = 20, bas en y = 32,
+  remontée de 2 px aux cases 7-9 et 14-16, comme les masques de Calamity ; cheveux masqués. Tuile des trophées : l'icône
+  32 × 32 centrée dans 48 × 48 et découpée en 3 × 3 cases (pas d'image « placed »). À refaire si des sprites portés ou
+  posés sont dessinés (docs/SPRITES.md).
+- Butin : celui des infobox (loot.json, WikiLoot) ; [choix] Inventors : la page dit « John/Jane Egbert Mask/Trophy »
+  (même vandalisme que le reste de leur butin) : John/Jane Wulfrum Mask (1 sur 7, butin normal et sac) et Trophy (1 sur 10,
+  dernier inventeur tué), noms des pages Boss Masks et Trophies ; Starborn Moth Trophy 1 sur 10 ajouté à la main (butin
+  du Moth fait à la main).
+- Pas faits : masques et trophées sans sprite (Cumulomenace, Dihydrogen, Empyreon, Grand Thunder Cnidrion, Magnificent
+  Lightning Avian, Sigmund...), Goozma Mask (le wiki n'en parle pas).
+
 ### Objets de lore des boss du mod (04/12, `Content/Items/Lore/WikiLore.cs`)
 
 - 15 objets dérivés du `LoreItem` de Calamity (même affichage) : nom = titre de la page sans « (Lore) » (le titre complet se

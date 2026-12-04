@@ -158,6 +158,7 @@ de la Galileo Gladius (`CrescentMoonProj`), lames de Cosmic Shiv, Galileo Gladiu
       est faite de cette image répétée (sans marche ni attaque). Une vraie feuille animée serait la bienvenue.
 
 - [ ] **Light Wraith** (PNJ, 04/12) : idem (image 32×52 répétée ; tête = icône de carte).
+- **Masques et trophées des boss du mod** (04/12, `tools/gen_trophies.py`) : planches de tête et tuiles 3 × 3 générées depuis les icônes du wiki (aucune image portée ou posée) ; à redessiner si possible. Sans aucun sprite : Cumulomenace, Dihydrogen (Monoxide), Empyreon, Grand Thunder Cnidrion, Magnificent Lightning Avian, Sigmund.
 - [ ] **Profaned Birb** (PNJ, 04/12) : idem (image 41×28 répétée ; tête = icône de carte).
 - [ ] **Wet Rat** (PNJ, 04/12) : idem (image 30×18 du wiki répétée ; tête = l'image entière).
 - [ ] **Zeratros** (PNJ, 04/12) : même cas que The Turtle et Arc ci-dessous (image fixe répétée sur 25 images ; tête = icône de carte).
