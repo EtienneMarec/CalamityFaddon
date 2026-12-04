@@ -1152,28 +1152,6 @@
    "night": false
   },
   {
-   "name": "PhantomDebris",
-   "displayName": "Phantom Debris",
-   "page": "Phantom Debris.txt",
-   "width": 40,
-   "height": 24,
-   "frames": 1,
-   "ai": "fighter",
-   "life": 120,
-   "damage": 30,
-   "defense": 20,
-   "knockBackResist": 0.0,
-   "money": 200,
-   "debuff": "War Cleave",
-   "debuffSeconds": 2,
-   "zones": [
-    "underground"
-   ],
-   "hardmode": true,
-   "postml": false,
-   "night": false
-  },
-  {
    "name": "PrimalAspid",
    "displayName": "Primal Aspid",
    "page": "Primal Aspid.txt",

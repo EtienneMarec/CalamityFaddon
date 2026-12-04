@@ -9734,6 +9734,7 @@ NPCs: {
 	AquaticSeekerHead.DisplayName: Aquatic Seeker
 	AquaticSeekerBody.DisplayName: Aquatic Seeker
 	AquaticSeekerTail.DisplayName: Aquatic Seeker
+	PhantomDebris.DisplayName: Phantom Debris
 	EstrangedSonHead.DisplayName: Estranged Son
 
 	Pyrogen: {

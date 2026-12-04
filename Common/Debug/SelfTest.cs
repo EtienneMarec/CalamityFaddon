@@ -1497,6 +1497,12 @@ namespace CalamityFandom.Common.Debug
             Expect(spikedSample.TypeName == "Spiked Crimson Slime Spawn", $"Spiked Crimson Slime Spawn : nom affiché ({spikedSample.TypeName})");
             Expect(!ModContent.TryFind<ModNPC>("CalamityFandom", "SpikedCrimsonSlimeSpawn", out _) && !ElementData.UnresolvedNPCs.Contains("Spiked Crimson Slime Spawn"),
                 "Spiked Crimson Slime Spawn : plus d'ennemi générique, éléments");
+            // Phantom Debris (04/12, lot 131) : pierre fantôme de 2022 portée à la place de l'ennemi générique
+            int debris = ModContent.NPCType<Content.Legacy.NPCs.NormalNPCs.PhantomDebris>();
+            Expect(WikiNames.FindNPCs("Phantom Debris").Contains(debris) && WikiNames.FindNPCs("Phantom Debris").Count() == 1
+                && ContentSamples.NpcsByNetId[debris].BannerID() > 0 && Item.BannerToItem(Item.NPCtoBanner(ContentSamples.NpcsByNetId[debris].BannerID())) == WikiRecipes.ResolveItem("Phantom Debris Banner")
+                && !ElementData.UnresolvedNPCs.Contains("Phantom Debris") && Drops(debris, "Ancient Bone Dust") && Drops(debris, "Phantoplasm"),
+                "Phantom Debris : ennemi porté, bannière, éléments, Ancient Bone Dust et Phantoplasm");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");

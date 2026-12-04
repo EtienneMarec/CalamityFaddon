@@ -2027,6 +2027,14 @@ Lot du 04/12 (114) : Flame Cube, Exo Box, Plague Station
 - [ ] Les slimes à piques s'appellent « Spiked Crimson Slime Spawn » (les autres restent « Crimson Slime Spawn ») ;
       plus de slime générique de ce nom qui apparaît ailleurs
 
+## 156. Lot du 04/12 (131) : Phantom Debris
+
+`/wikispawn Phantom Debris` (dans les cavernes)
+
+- [ ] Pierre qui marche vers le joueur, très vite de loin puis de plus en plus lentement en approchant, lueur magenta ;
+      monte les marches et saute les murs ; 120 / 240 PV avant le Moon Lord (1600 / 3200 après), War Cleave au contact ;
+      lâche Ancient Bone Dust (et Phantoplasm après le Moon Lord) ; sa bannière s'obtient après 50 kills
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (04/12) **Giant Plantera Bulb en double** : Calamity 2.2.2 en a déjà une (tuile `GiantPlanteraBulb`, 5 × 5, qui

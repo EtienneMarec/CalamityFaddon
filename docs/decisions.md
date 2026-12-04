@@ -1215,6 +1215,20 @@ Page Ravager, sections Expert, Revengeance et Death. Full Fandom seulement.
 - **[choix]** Apparition de 2022 : eau du Sulphurous Sea, poids 0,01, un seul à la fois ; 3 corps (le code de 2022 en
   prévoyait 3 ou 4). **[technique]** Pas de morceaux à la mort (gores de 2022 non repris) ; bannière du mod.
 
+### Phantom Debris (04/12, `Content/Legacy/NPCs/NormalNPCs/PhantomDebris.cs`)
+
+Ennemi retiré de Calamity le 11/06/2022 (avant 2.0.1.005), porté depuis le code de cette date à la place de l'ennemi
+générique. Stats de la page : 120 / 240 PV et 30 / 60 de contact avant le Moon Lord, 1600 / 3200 et 60 / 120 après
+(le vieux code disait 1200) ; 20 défense, 10 % de DR, War Cleave 2 s (notre buff porté), immunisée à Kami Flu,
+2 pièces d'argent. Butin et éléments par le nom (WikiLoot : Phantoplasm seulement après le Moon Lord).
+- [choix] IA de 2022 : marche vers le joueur, vitesse max 1,2 + 0,005 × distance et accélération 0,12 + 0,0005 ×
+  distance (×1,5 en Death), ce que la page décrit (« très vite, puis plus lentement en approchant ») ; lueur magenta.
+  Condensée : marches par `Collision.StepUp`, saut de 5 / 6 / 8 devant un mur selon sa hauteur ; le code des portes
+  de 2022 ne s'exécutait jamais et n'est pas repris.
+- [choix] Apparition de 2022 : Underground et Cavern en Hardmode, 2 % du poids de base, hors Abyss et Sunken Sea.
+- [technique] Poussière violette de Terraria (ShadowbeamStaff) à la place de la poussière Phantoplasm de 2022, qui
+  n'existe plus.
+
 ### Armored Digger et Draedon's Remote (`Content/Legacy/`, 31/10, pour le Taming d'Astrum Aureus)
 
 - **[choix]** **Armored Digger** porté (retiré de Calamity en 2022, code de 3ec8f553ed) : ver de 30 segments, mini-boss
