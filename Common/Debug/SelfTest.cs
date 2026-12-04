@@ -1506,6 +1506,18 @@ namespace CalamityFandom.Common.Debug
             // Debug Stamina Disabler (04/12) : accessoire de debug qui coupe la Stamina
             Expect(WikiRecipes.ResolveItem("Debug Stamina Disabler") == ModContent.ItemType<Content.Items.Debug.DebugStaminaDisabler>()
                 && ContentSamples.ItemsByType[ModContent.ItemType<Content.Items.Debug.DebugStaminaDisabler>()].accessory, "Debug Stamina Disabler : accessoire, résolu par son nom");
+            // Astral Infection (04/12) : -6 de défense en jeu (joueur, tous les modes), -15 % de vitesse en Full Fandom
+            {
+                var p = new Player { moveSpeed = 1f };
+                p.statDefense = Player.DefenseStat.Default;
+                p.statDefense += 10;
+                int def = p.statDefense;
+                float speed = p.moveSpeed;
+                int idx = 0;
+                ModContent.GetInstance<Common.Debuffs.AstralInfectionWiki>().Update(ModContent.BuffType<CalamityMod.Buffs.DamageOverTime.AstralInfectionDebuff>(), p, ref idx);
+                Expect(def - p.statDefense == 6 && (Common.Config.FandomMode.IsFull ? speed - p.moveSpeed > 0.149f : p.moveSpeed == speed),
+                    $"Astral Infection : -6 de défense, -15 % de vitesse en Full Fandom seulement ({def}→{(int)p.statDefense}, {speed}→{p.moveSpeed})");
+            }
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");

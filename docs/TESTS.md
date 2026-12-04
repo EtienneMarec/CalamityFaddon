@@ -2042,6 +2042,14 @@ Lot du 04/12 (114) : Flame Cube, Exo Box, Plague Station
 - [ ] Équipé : la jauge de Stamina disparaît et ne baisse plus (ennemis proches, Stylist...), une Panic Attack en cours
       s'arrête ; retiré : la jauge revient pleine et la mécanique reprend
 
+## 158. Lot du 04/12 (132) : Astral Infection (debuff de Calamity selon sa page)
+
+`/wikigive Astral Pike, Hide of Astrum Deus` ; `/wikispawn Aries` (inflige Astral Infection au contact)
+
+- [ ] Joueur sous Astral Infection : -6 de défense dans les deux modes ; en Full Fandom, -10 PV/s (au lieu de -12) et
+      -15 % de vitesse ; Hide of Astrum Deus : aucune perte de vie
+- [ ] Ennemi sous Astral Infection : -37,5 PV/s comme avant, et 6 de défense en moins (dégâts un peu plus forts)
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (04/12) **Giant Plantera Bulb en double** : Calamity 2.2.2 en a déjà une (tuile `GiantPlanteraBulb`, 5 × 5, qui

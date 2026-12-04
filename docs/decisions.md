@@ -3873,6 +3873,17 @@ Mode, Goopocalypse, Profaned Desert...) ne sont pas encore faites (utilisables a
   Infection (debuff de Calamity existant), cooldowns (système de Calamity).
 - Les deux modes.
 
+### Lot du 04/12 (132) : Astral Infection (`Common/Debuffs/AstralInfectionWiki.cs`)
+
+Debuff de Calamity ; sa page (« Astral Infection (debuff) ») : joueur -10 PV/s, -6 défense, -15 % de vitesse ; ennemis
+-37,5 PV/s, -6 défense. Calamity 2.2.2 : joueur -12 PV/s seulement, ennemis -37,5 PV/s.
+
+- [choix] Règle des stats du 21/10 : -6 de défense (joueur et ennemis) propre au wiki → tous les modes ; -10 PV/s et -15 %
+  de vitesse = Calamity 2.0.1.005 → Full Fandom seulement. Le -10 % de dégâts du joueur de 2.0.1.005 n'est pas sur la
+  page : pas repris.
+- [technique] Full Fandom : +4 de régénération rendus après Calamity (x1,25 en Death), sauf avec la Hide of Astrum Deus ;
+  les réductions des dégâts dans le temps (Reaver, Tequila Sunrise) s'appliquent encore aux 24 de Calamity.
+
 ### Antlion Bar (03/12)
 
 - [choix] La page dit « 25 Antlion Ore au Glass Kiln » mais aucun registre ne contient la recette : ajoutée à notre wiki
