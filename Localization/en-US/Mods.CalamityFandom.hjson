@@ -11519,6 +11519,13 @@ Biomes: {
 		Bestiary: The biting cold chills you to the bone...
 		TownNPCDialogueName: the Frozen Hell Biome
 	}
+
+	BaronStraitBiome: {
+		DisplayName: Baron Strait
+		Bestiary: Tall crystals of tanzanite glass rise from the brine where Duke Fishron broke through the edge of the world.
+		TownNPCDialogueName: the Baron Strait
+		Formed: The ocean has been overtaken by the Baron Strait!
+	}
 }
 
 Blackjack: {

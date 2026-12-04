@@ -1339,6 +1339,11 @@ namespace CalamityFandom.Common.Debug
                 && supRates.Any(r => r.itemId == ModContent.ItemType<CalamityMod.Items.Weapons.Summon.CryogenicStaff>()), "Supreme Cryogen lâche Soul of Cryogen et Cryogenic Staff");
             Expect(Common.Taming.TamingSystem.Get(Content.NPCs.SupremeCryogen.SupremeCryogen.TamingKey) != null, "Supreme Cryogen apprivoisable (Underworld)");
             Expect(Common.Events.GenesisEvent.Completed || !Content.NPCs.SupremeCryogen.SupremeCryogenSystem.CanSummon(new Player()), "Supreme Cryogen : pas d'invocation avant l'Elemental Ending");
+            // Baron Strait (04/12) : blocs du biome trouvés, côtés de l'Océan
+            Expect(new[] { "Baronsand", "Brinerack", "TanzaniteGlass", "BaronBrine", "BaronauticalPlating" }.All(n => Content.Biomes.BaronStraitSystem.Tile(n) > 0)
+                && Content.Biomes.BaronStraitSystem.OceanSide(10) == -1 && Content.Biomes.BaronStraitSystem.OceanSide(Main.maxTilesX - 10) == 1
+                && Content.Biomes.BaronStraitSystem.OceanSide(Main.maxTilesX / 2) == 0 && ModContent.GetInstance<Content.Biomes.BaronStraitBiome>() != null,
+                "Baron Strait : blocs et côtés de l'Océan");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");

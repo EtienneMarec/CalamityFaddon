@@ -1828,6 +1828,17 @@ Lot du 04/12 (90) : Martian Distress Beacon (après avoir vaincu The Starborn Mo
       Super Healing Potion, ~150 pièces d'or ; premier kill : « Achievement unlocked: Its Freezing »
 - [ ] Taming (proposition) : sans le frapper, le mener dans l'Underworld
 
+## 135. Lot du 04/12 (105) : Baron Strait
+
+`/wikievent baron strait` (côté de l'Océan le plus proche ; dans un monde de test)
+
+- [ ] Message « The ocean has been overtaken by the Baron Strait! » ; tout l'Océan de ce côté (380 blocs depuis le bord,
+      jusqu'à 80 blocs sous la surface) : sable → Baronsand, roche/terre/grès/coquillages/corail → Brinerack ; colonnes de
+      Tanzanite Glass (2 de large, 8 à 24 de haut) sur le fond de la mer ; poches de Baron Brine dans le fond ; contre le
+      bord du monde, 16 colonnes en bandes de 2 (plaques, Brinerack, verre) du milieu du ciel jusqu'au fond
+- [ ] Dans le biome : nom « Baron Strait », musique de l'Océan ; rien d'autre (« no functional purpose »)
+- [ ] En vrai : Duke Fishron qui arrive à moins de 45 blocs du bord du monde crée le biome de ce côté (une fois par côté)
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (03/12) **Town Slimes** : la page dit « three / {{fantag}} six » sans dire lesquels sont d'un addon. Les six sont

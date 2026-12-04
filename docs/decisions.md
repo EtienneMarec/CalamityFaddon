@@ -4904,6 +4904,21 @@ Pages Crabulon (Spawn, « In Delicious Meat Ending route », Notes, Quotes) et D
 - **[choix]** Répliques dans le chat en bleu. Les deux modes : arrivée (1 % de chances le 1er avril : la publicité), 75 %,
   défaite ; Full Fandom : attaqué (fin de la phase passive), laissé tranquille (départ), seconde phase (enfouissement).
 
+### Baron Strait (04/12, `Content/Biomes/BaronStrait.cs`)
+
+- Page : biome de Hardmode créé quand Duke Fishron passe le bord du monde, qui recouvre aussitôt tout l'Océan ; grands
+  cristaux de Tanzanite Glass, petites poches de Baron Brine ; bandes verticales de blocs dans le coin supérieur contre le
+  bord ; décoratif ; musique Ocean Day sans l'addon. Blocs : Baron Brine, Baronautical Plating, Baronsand, Brinerack,
+  Tanzanite Glass (matériaux générés du wiki). Mêmes règles dans tous les modes.
+- [choix] « Passe le bord » = Duke Fishron à moins de 45 blocs du bord du monde ; une fois par côté (gardé par monde).
+  Zone : les 380 blocs de l'Océan (largeur de ZoneBeach), du haut du monde à 80 blocs sous la surface. Sable (toutes
+  couleurs) → Baronsand ; roche, terre, herbe, boue, sable durci, grès, coquillages, corail → Brinerack. Une colonne de
+  Tanzanite Glass (2 de large, 8 à 24 de haut, pointe d'un bloc) tous les 12 à 24 blocs sur le fond immergé ; 14 poches de
+  Baron Brine (rayon 2 à 4) dans le fond ; 16 colonnes contre le bord du monde en bandes de 2 (Baronautical Plating,
+  Brinerack, Tanzanite Glass) du milieu du ciel jusqu'au sol. Message « The ocean has been overtaken by the Baron Strait! ».
+- [choix] Biome actif dans l'Océan avec 250 blocs du biome à l'écran ; icône du bestiaire = Tanzanite Glass.
+- [technique] `/wikievent baron strait` le crée du côté le plus proche (tests).
+
 ### Supreme Cryogen (04/12, `Content/NPCs/SupremeCryogen/SupremeCryogen.cs`)
 
 - Pages Supreme Cryogen, Challenges et Endings : « dieu des Cryogen », boss final optionnel de la route élémentaire (après
