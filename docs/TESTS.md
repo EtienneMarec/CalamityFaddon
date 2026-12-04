@@ -1941,6 +1941,13 @@ Lot du 04/12 (114) : Flame Cube, Exo Box, Plague Station
       maintenue : accélère sans fin ; toucher un bloc au-delà de 80 mph tue. Exo Box au Brimstone Locus → Flame Cube
 - [ ] **Correction** Plague Station : 51 mph au chronomètre (la vitesse avait été doublée par erreur)
 
+## 145. Lot du 04/12 (115) : noms Hiveling et Jungle Dragon, Yharon
+
+`/wikispawn Hive` (Astral Infection souterraine) ; Jungle Dragon Egg
+
+- [ ] Les petites créatures de la Hive s'appellent **Hiveling** (plus « Hive (Enemy) ») ; Yharon s'affiche
+      **Jungle Dragon, Yharon** (avec la virgule) dans la barre de vie et le message d'arrivée
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (03/12) **Town Slimes** : la page dit « three / {{fantag}} six » sans dire lesquels sont d'un addon. Les six sont

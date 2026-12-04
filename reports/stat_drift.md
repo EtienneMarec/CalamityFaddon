@@ -722,7 +722,7 @@ _Généré par `tools/wiki_index.py`._ Comparaison des champs d'infobox avec les
 | Iron Francisca | IronFrancisca | use | 14 | 20 |
 | Jaws of Oblivion | JawsOfOblivion | use | 14 | 15 |
 | Jungle Dragon Egg | YharonEgg | use | 45 | 10 |
-| Jungle Dragon Yharon | Yharon | life | 1.085e+06 | 1e+06 |
+| Jungle Dragon, Yharon | Yharon | life | 1.085e+06 | 1e+06 |
 | Karasawa | Karasawa | damage | 900 | 2400 |
 | Keelhaul | Keelhaul | use | 29 | 30 |
 | Keelhaul | Keelhaul | mana | 50 | 40 |

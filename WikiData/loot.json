@@ -6301,7 +6301,7 @@
     }
    ]
   },
-  "Jungle Dragon Yharon": {
+  "Jungle Dragon, Yharon": {
    "page": "Jungle Dragon_ Yharon.txt",
    "boss": true,
    "drops": [
@@ -17943,6 +17943,14 @@
    "Glurpy Glop",
    "Gragathoth"
   ],
+  "Jungle Dragon, Yharon": [
+   "Dargon",
+   "Jungle Dragon Yharon",
+   "Jungle Dragon",
+   "Yharon",
+   "Yharon, Dragon of Rebirth",
+   "Yharon, Resplendent Phoenix"
+  ],
   "The Derellect": [
    "Derellect"
   ],
@@ -17997,9 +18005,6 @@
   ],
   "Hive (Enemy)": [
    "Hive"
-  ],
-  "Jungle Dragon Yharon": [
-   "Jungle Dragon, Yharon"
   ],
   "Mysterious Manager": [
    "Wing Ding Gaster"

@@ -28,6 +28,17 @@ REPORT = os.path.join(ROOT, "reports", "localization.md")
 PROTECTED_TAG = re.compile(r"\[c/[0-9A-Fa-f]{6}:|\[(?!c/)[^\]]*\]|\{[^}]*\}")
 
 
+
+def own_section(page, name):
+    """La page décrit `name` dans une infobox ou une section à lui (| name = Hiveling, == Hiveling ==)."""
+    path = os.path.join(ROOT, "wiki", "Main", page.get("file") or "")
+    if not page.get("file") or not os.path.isfile(path):
+        return False
+    text = open(path, encoding="utf-8", errors="replace").read()
+    n = re.escape(name)
+    return bool(re.search(r"^\|\s*name\s*=\s*" + n + r"\s*$", text, re.M | re.I)
+                or re.search(r"^=+\s*" + n + r"\s*=+\s*$", text, re.M | re.I))
+
 def load_calamity_strings():
     values = {}
 
@@ -151,6 +162,9 @@ def main():
         # Bag (Calamitas) » -> « Treasure Bag ») où l'ancien nom reste ; sans parenthèse de désambiguïsation « (weapon) »
         target = pages.get(re.sub(r"[^a-z0-9]", "", r["page"].lower()), {})
         group = target.get("status") == "group" or shared[r["page"]] > 1
+        # Ancien nom décrit dans sa propre section de la page (Hiveling -> page Hive (Enemy), section « Hiveling », 04/12) :
+        # il reste le nom de l'objet
+        group = group or own_section(target, r["oldName"])
         name = r["oldName"] if group else re.sub(r"\s*\([a-z][^)]*\)$", "", r["page"])
         changed[key] = (strings[key], name)
 

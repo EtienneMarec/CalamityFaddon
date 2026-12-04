@@ -87,7 +87,7 @@ Noms officiels conservés car ils ont encore leur page sur le wiki : Uelibloom B
 | `Items.Accessories.FragmentsOfAnotherWorld.DisplayName` | Fragments of Another World | Eldritch Soul Artifact |
 | `Items.Accessories.GhostBracelet.DisplayName` | Ghost Bracelet | Red Bow |
 | `Items.Weapons.Summon.GlacialEmbrace.DisplayName` | Glacial Embrace | Cold Divinity |
-| `NPCs.Glomerling.DisplayName` | Glomerling | Hive (Enemy) |
+| `NPCs.Glomerling.DisplayName` | Glomerling | Hiveling |
 | `Items.Weapons.Rogue.GodsParanoia.DisplayName` | Gods' Paranoia | God's Paranoia |
 | `Items.Fishing.Gorecodile.DisplayName` | Gorecodile | Xerocodile |
 | `Items.Materials.GrandScale.DisplayName` | Grand Scale | Parched Scale |
@@ -240,7 +240,7 @@ Noms officiels conservés car ils ont encore leur page sur le wiki : Uelibloom B
 | `Items.Weapons.Ranged.WildfireBloom.DisplayName` | Wildfire Bloom | Terra Flameburster |
 | `Items.Accessories.Wings.WingsofRebirth.DisplayName` | Wings of Rebirth | Drew's Wings |
 | `Items.Materials.WulfrumMetalScrap.DisplayName` | Wulfrum Metal Scrap | Wulfrum Bar |
-| `NPCs.Yharon.DisplayName` | Yharon, Dragon of Rebirth | Jungle Dragon Yharon |
+| `NPCs.Yharon.DisplayName` | Yharon, Dragon of Rebirth | Jungle Dragon, Yharon |
 | `Items.Lore.LoreYharon.DisplayName` | Yharon, Resplendent Phoenix | Jungle Dragon, Yharon |
 | `DamageClasses.RogueDamageClass.DisplayName` | rogue damage | spy damage |
 | `Items.Placeables.BurrowerBanner.DisplayName` | {$Items.Placeables.FormattedBannerName} | Armored Digger Banner |

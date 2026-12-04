@@ -6929,7 +6929,7 @@
     "Fire"
    ]
   },
-  "Jungle Dragon Yharon": {
+  "Jungle Dragon, Yharon": {
    "resistant": [
     "Holy",
     "Fire"
@@ -10173,6 +10173,14 @@
    "Dank Creeper (buff)",
    "Dank Creeper (minion)"
   ],
+  "Jungle Dragon, Yharon": [
+   "Dargon",
+   "Jungle Dragon Yharon",
+   "Jungle Dragon",
+   "Yharon",
+   "Yharon, Dragon of Rebirth",
+   "Yharon, Resplendent Phoenix"
+  ],
   "Cruel Jewel": [
    "Dark Spark"
   ],
@@ -10735,9 +10743,6 @@
   ],
   "Hive (Enemy)": [
    "Hive"
-  ],
-  "Jungle Dragon Yharon": [
-   "Jungle Dragon, Yharon"
   ],
   "Mysterious Manager": [
    "Wing Ding Gaster"

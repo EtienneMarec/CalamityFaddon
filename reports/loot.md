@@ -123,7 +123,7 @@ _Généré par `tools/gen_loot.py`._ Le bilan appliqué en jeu est dans `reports
 | Hydrogen | Cryogen (Lore) | (Always on first kill) |
 | Impious Immolator | Elder Berry | (Once the player has used all [[Stamina Meter |
 | Ionogen | Cryogen (Lore) | (Always on first kill) |
-| Jungle Dragon Yharon | Jungle Dragon, Yharon (Lore) | (Always on first kill) |
+| Jungle Dragon, Yharon | Jungle Dragon, Yharon (Lore) | (Always on first kill) |
 | Laserfish | Lumenyl | (After defeating Calamitas) |
 | Lava Squid | Depth Cells | (After defeating<br/>Calamitas) |
 | Luminous Corvina | Depth Cells | (After defeating<br/>Calamitas) |
@@ -361,7 +361,7 @@ Dung Defender Stagger.png, Staggered
 - Hardened Honeycomb (page d'objet) : Queen Bee | 30-50 /<br/>{{expert|50-75}} | {{dv|25%|33.33%}}
 - Hermit's Box of One Hundred Medicines (page d'objet) : Wall of Flesh | 1 | 100% (first time)<br/>10% (subsequent kills)
 - Hyperfish : -, Fries
-- Jungle Dragon Yharon : Yharim Bar, {{expert|100%}}
+- Jungle Dragon, Yharon : Yharim Bar, {{expert|100%}}
 - Leviathan and Anahita : Crocodile Scale, 71=20-40, 72=100%, 73=custom, 74={{item|The Ocean (Lore)|@@note:(Always on first kill)|wra, 75=100%, 76=custom, 77={{item|Leviathan and Anahita (Lore)|@@note:(Always on fir, 78=100%
 - Lumenyl (page d'objet) : Devil Fish<br/>Eidolist<br/>Adult Eidolon Wyrm<br/>Eidolon Wyrm<br/>Giant Squid<
 - Mechawyrm : -

@@ -88,7 +88,7 @@ _Généré par `tools/wiki_index.py`._ Détecté via les redirections nom offici
 | Hive Cyst | Hive Tumor | HiveTumor |
 | Icy Bullet | Hailstorm Bullet | HailstormBullet |
 | Jungle Dragon Egg | Blessed Phoenix Egg | YharonEgg |
-| Jungle Dragon Yharon | Yharon, Dragon of Rebirth | Yharon |
+| Jungle Dragon, Yharon | Yharon, Dragon of Rebirth | Yharon |
 | Lumenous Amulet | Diamond of the Deep | DiamondOfTheDeep |
 | Magical Conch | Enchanted Conch | EnchantedConch |
 | Mana Jelly | Cleansing Jelly | CleansingJelly |

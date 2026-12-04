@@ -1406,6 +1406,11 @@ namespace CalamityFandom.Common.Debug
             Expect(!WikiLoot.MissingNPCs.Contains("The Twins") && !WikiLoot.MissingNPCs.Contains("Leviathan and Anahita"), "butin : The Twins et Leviathan and Anahita trouvés");
             Expect(Main.ItemDropsDB.GetRulesForNPCID(NPCID.Retinazer, false).OfType<LeadingConditionRule>().Any(r => r.condition is WikiData.LastStandingCondition),
                 "The Twins : butin du wiki conditionné au dernier en vie");
+            // Noms (04/12) : un ancien nom décrit dans sa propre section garde ce nom (Hiveling, pas « Hive (Enemy) »)
+            Expect(Lang.GetNPCNameValue(ModContent.NPCType<CalamityMod.NPCs.Astral.Glomerling>()) == "Hiveling", "Glomerling = Hiveling");
+            Expect(Lang.GetNPCNameValue(ModContent.NPCType<CalamityMod.NPCs.Yharon.Yharon>()) == "Jungle Dragon, Yharon", "Yharon = Jungle Dragon, Yharon");
+            Expect(ElementData.UnresolvedNPCs.All(t => !t.StartsWith("Jungle Dragon")) && !WikiLoot.MissingNPCs.Any(t => t.StartsWith("Jungle Dragon")),
+                "Jungle Dragon, Yharon : éléments et butin trouvés");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");

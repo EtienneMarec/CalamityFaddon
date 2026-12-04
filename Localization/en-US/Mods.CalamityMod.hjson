@@ -1540,7 +1540,7 @@
 		}
 		Glomerling:
 		{
-			DisplayName: Hive (Enemy)
+			DisplayName: Hiveling
 		}
 		HiveTumor:
 		{
@@ -1605,7 +1605,7 @@
 		}
 		Yharon:
 		{
-			DisplayName: Jungle Dragon Yharon
+			DisplayName: Jungle Dragon, Yharon
 		}
 	}
 	Projectiles:

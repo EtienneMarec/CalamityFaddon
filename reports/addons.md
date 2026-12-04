@@ -152,7 +152,7 @@ _Généré par `tools/wiki_index.py`._
 - JOOZ
 - Jet Engine
 - Jungle
-- Jungle Dragon Yharon
+- Jungle Dragon, Yharon
 - King of Constellations, Tenryu
 - Klepticoin
 - La Ruga
@@ -878,7 +878,7 @@ _Généré par `tools/wiki_index.py`._
 - Cryogen
 - Desert Scourge
 - Goozma
-- Jungle Dragon Yharon
+- Jungle Dragon, Yharon
 - The Devourer of Gods
 - The Rot
 

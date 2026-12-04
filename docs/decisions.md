@@ -62,6 +62,12 @@ Une page corrigée ou créée l'est directement dans `wiki/` (notre wiki, `docs/
   « The Slime God ») ; (3) **ancien nom non déclaré** dans le vieux code : c'est le nom de classe découpé que tModLoader
   affichait (« Eutrophic Bathtub », « Big Sightseer Banner » ; avant : « EutrophicBathtub », « Banners ») ; (4) **nom de
   classe repris** par un autre objet (NavystoneWallSafe → NavystoneWall) : pas un changement de nom de la même classe.
+- **[technique 04/12]** (5) Ancien nom décrit dans **sa propre section** de la page cible (`| name = Hiveling` ou
+  `== Hiveling ==`) : il reste le nom (Glomerling = **Hiveling** ; avant : « Hive (Enemy) », la redirection Hiveling →
+  Hive (Enemy) visant la section). Effet de bord voulu : le boss Yharon s'appelle maintenant **Jungle Dragon, Yharon**
+  (nom de l'infobox et vrai titre de la page ; avant : « Jungle Dragon Yharon », titre reconstruit sans la virgule depuis
+  le nom de fichier du dump ; titre corrigé dans `wiki/index.json`, les données sont maintenant rangées sous
+  « Jungle Dragon, Yharon »).
 - **[choix 26/10]** Fruits de vie : **Hemagrape** = Blood Orange de 2022 = Sanguine Tangerine de Calamity, **Sambucus
   Fruit** = Elderberry = Tainted Cloudberry (infobulles identiques mot pour mot ; un changelog cite `[[Hemagrape|Blood
   Orange]]`). Renommages ajoutés au glossaire. La page « Elder Berry » (redirection d'Elderberry) décrit un autre objet,
