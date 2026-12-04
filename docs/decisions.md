@@ -4489,6 +4489,24 @@ Page Goozmarie : PNJ de ville « Godseeker Mode » qui prend la forme de n'impor
   Goozmarie est transformée, puis oubliés. Pendant une transformation : aucune apparition d'ennemi, objets d'invocation de
   boss (tri « boss spawns » du jeu) inutilisables.
 
+### Crabulon : apparition et phase passive (04/12, `Content/NPCs/MushroomElemental/`, `Common/NPCs/CrabulonPassive.cs`)
+
+Pages Crabulon (Spawn, Behavior), Mushroom Elemental et Mushy.
+- **[choix]** Mushroom Elemental : IA du Granite Elemental, image du wiki réduite de moitié (une seule image, pas
+  d'animation). Apparition 0,12 dans le biome champignon (surface ou souterrain) une fois qu'un joueur est entré dans
+  l'Océan dans ce monde (drapeau du monde). Spores : une toutes les 2,5 s quand le joueur est sous lui (moins de 15 cases
+  à côté), 1/4 des dégâts de contact, Confused 3 s. Bannière (« banner = yes ») : pas faite.
+- **[choix]** Fusion : un Mushroom Elemental à moins de 50 cases d'un Barocrab (vérifié deux fois par seconde) vole vers lui
+  sans attaquer, rétrécit et y entre (10 s au plus) ; le crabe disparaît et Crabulon apparaît à sa place, s'il n'y en a pas
+  déjà un. Les deux modes (apparition en plus de la Decapodita Sprout). Le Barocrab vit au fond de l'Océan : il faut
+  l'attraper au filet et le relâcher dans le biome champignon.
+- **[choix]** Phase passive (Full Fandom) : immobile, aucun dégât de contact, Mushy à 40 cases ; hostile au premier dégât
+  reçu. Délai avant de partir : 30 s (la page n'en donne pas) ; il lâche 4-7 Delicious Meat et disparaît, sans butin ni
+  victoire. « Only occurs once » : une fois par monde ; les fois suivantes, il reste passif jusqu'à ce qu'on le frappe.
+- **[choix]** Mushy (Full Fandom) : +5 défense (page ; Calamity +3) ; « life regen by 1 » lu comme +1 PV/s, la valeur de
+  Calamity (inchangée). Infobulle de la page.
+- **[choix]** Taming (Full Fandom) : le Yharic Delight compte pendant toute la phase passive, en plus des 5 premières secondes.
+
 ### The Fallen Ascended Master, Xeroc (03/12, `Content/NPCs/Xeroc/Xeroc.cs`)
 
 Superboss de la page (pas de Taming). Image du wiki (806×321) dessinée à 1/2, regard vers la gauche ; les deux modes.

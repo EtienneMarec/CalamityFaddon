@@ -8124,6 +8124,10 @@ Projectiles: {
 	XerocEyeManifest: {
 		DisplayName: Eye of Xeroc
 	}
+
+	MushroomSpore: {
+		DisplayName: Mushroom Spore
+	}
 }
 
 Stamina.Gauge: Stamina: {0}/{1}
@@ -10016,6 +10020,11 @@ NPCs: {
 	AngrySpirit: {
 		DisplayName: Angry Spirit
 	}
+
+	MushroomElemental: {
+		DisplayName: Mushroom Elemental
+		Bestiary: A living cluster of glowing fungus that hovers over intruders and sheds drifting spores. Near a Barocrab, it seeks a shell to call home.
+	}
 }
 
 Proficiency: {
@@ -10827,6 +10836,11 @@ WulfrumFandom: {
 	Hat: 10% increased minion damage
 	Jacket: 5% increased damage reduction
 	Overalls: Movement speed increased by 5%
+}
+
+CrabulonPassive: {
+	Left: Crabulon left some Delicious Meat behind and burrowed away...
+	Mushy: Increased defense and life regen
 }
 
 Keybinds: {

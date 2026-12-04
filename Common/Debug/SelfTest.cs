@@ -1122,6 +1122,10 @@ namespace CalamityFandom.Common.Debug
             Expect(WikiRecipes.ResolveItem("Infinity Orb") == ModContent.ItemType<Content.NPCs.Xeroc.InfinityOrb>(), "Infinity Orb trouvé par son nom");
             Expect(Main.ItemDropsDB.GetRulesForNPCID(ModContent.NPCType<Content.NPCs.Xeroc.XerocBoss>(), false)
                 .Any(r => { var l = new List<DropRateInfo>(); r.ReportDroprates(l, new DropRateInfoChainFeed(1f)); return l.Any(d => d.itemId == ModContent.ItemType<Content.NPCs.Xeroc.InfinityOrb>()); }), "Infinity Orb dans le butin de Xeroc");
+            // Crabulon (04/12) : Mushroom Elemental trouvé par sa page, avec son butin du wiki ; phase passive en Full Fandom
+            Expect(WikiNames.FindNPCs("Mushroom Elemental").Contains(ModContent.NPCType<Content.NPCs.MushroomElemental.MushroomElemental>()), "Mushroom Elemental trouvé par sa page");
+            Expect(Common.WikiData.WikiLoot.Added.Any(a => a.npc == ModContent.NPCType<Content.NPCs.MushroomElemental.MushroomElemental>()), "butin du wiki : Mushroom Elemental");
+            Expect(ContentSamples.NpcsByNetId[ModContent.NPCType<CalamityMod.NPCs.Crabulon.Crabulon>()].TryGetGlobalNPC<Common.NPCs.CrabulonPassive>(out _), "CrabulonPassive posé sur Crabulon");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");

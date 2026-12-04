@@ -1448,6 +1448,20 @@ Lot du 03/12 (74) : Terminus, Chalice (Terraria), Infinity Orb (`/wikispawn The 
       Infinity Orb (Expert, 10 %) : aura arc-en-ciel parfois ; un boss proche s'arrête un instant ou rit
 - [ ] Full Fandom : Terminus sans Chalice refuse la Boss Rush tant que Xeroc n'est pas vaincu (message) ; Calamity++ : non
 
+## 105. Lot du 04/12 (75) : Crabulon (apparition, phase passive), Mushroom Elemental
+
+Lot du 04/12 (75) : Barocrab, Delicious Meat, Yharic Delight (`/wikispawn Mushroom Elemental`, `/wikispawn Barocrab`)
+
+- [ ] Mushroom Elemental : biome champignon, seulement après être allé à l'Océan dans ce monde ; vole comme le Granite
+      Elemental, lâche des spores flottantes au-dessus du joueur ; Confused 3 s (contact et spores) ; butin du wiki
+      (Glowing Mushroom, Vicious/Vile Mushroom)
+- [ ] Barocrab relâché à moins de 50 cases d'un Mushroom Elemental : l'élémentaire file vers lui en tournoyant, rétrécit,
+      entre dans le crabe → Crabulon (« Crabulon has awoken! »), dans les deux modes
+- [ ] Full Fandom : Crabulon arrive immobile, sans dégâts de contact, buff Mushy (+5 défense) à 40 cases ; le frapper le
+      rend hostile (combat de Calamity). Laissé 30 s : il s'enfouit, laisse 4-7 Delicious Meat, pas de victoire (une
+      fois par monde ; ensuite il reste passif jusqu'au premier coup). Taming : Yharic Delight mangé pendant toute la
+      phase passive (et les 5 premières secondes, comme avant). Calamity++ : Crabulon de Calamity, Mushy +3
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (03/12) **Town Slimes** : la page dit « three / {{fantag}} six » sans dire lesquels sont d'un addon. Les six sont
@@ -1504,6 +1518,13 @@ Lot du 03/12 (74) : Terminus, Chalice (Terraria), Infinity Orb (`/wikispawn The 
       aussi en Calamity++ ? (2) butin sans page (Guan Dao, Primordial Soul, Ascension, Xeroc's Grand Rock, sac) : A/B dans
       `docs/OBJETS_CITES.md`, section 10. (3) « 120 blocks away » pour la ronde des Wisps : mis à 60 cases (bord de
       l'arène de 120 cases de large), sinon ils seraient hors de l'écran.
+
+- [ ] (04/12) **Crabulon** : (1) phase passive (Mushy, départ avec la Delicious Meat) faite en Full Fandom seulement ;
+      aussi en Calamity++ ? (2) Pas encore faits : la 2e phase de la page (à 10 % : il s'enfouit, Fungi Bombs, ruées, 30
+      Falling Mushrooms), le départ à 1 % qui compte comme victoire, l'apparition avec 2 147 483 647 Delicious Meat et le
+      Crabulon « intoxiqué » de la Delicious Meat Ending. (3) Note de la page « manger un Yharic Delight pendant le combat
+      change tous les Yharic Delights en Delicious Meat » : contredit le Taming (même geste) ; je propose de ne la faire
+      qu'en dehors de la phase passive.
 
 - [ ] (03/12) **Ceasing Void** : Taming proposé (le faire percuter 20 murs à pleine course ; 10 en Calamity++).
 

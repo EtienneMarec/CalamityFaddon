@@ -445,6 +445,7 @@ namespace CalamityFandom.Common.Taming
         /// <summary>
         /// Crabulon : « Consume a Yharic Delight while Crabulon is passive right after spawning ». [validé 31/10] Pendant
         /// les 5 premières secondes du combat (sa phase calme de Calamity ne dure que 1 à 2 s, trop court).
+        /// Full Fandom (03/12) : aussi pendant toute sa phase passive (page Crabulon, Behavior).
         /// </summary>
         public const int CrabulonWindow = 5 * 60;
 
@@ -471,7 +472,8 @@ namespace CalamityFandom.Common.Taming
                 return;
             }
             uint age = Terraria.Main.GameUpdateCount - f.Started;
-            if (key == "Crabulon" && age > CrabulonWindow)
+            // Full Fandom : toute la phase passive de Crabulon compte aussi (Common/NPCs/CrabulonPassive.cs)
+            if (key == "Crabulon" && age > CrabulonWindow && !Common.NPCs.CrabulonPassive.AnyPassive())
             {
                 Tell(player, "TooLate", key, age / 60f, CrabulonWindow / 60);
                 return;
