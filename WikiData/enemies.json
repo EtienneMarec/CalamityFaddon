@@ -1088,26 +1088,6 @@
    "night": false
   },
   {
-   "name": "LaRuga",
-   "displayName": "La Ruga",
-   "page": "La Ruga.txt",
-   "width": 206,
-   "height": 158,
-   "frames": 1,
-   "ai": "fighter",
-   "life": 110000,
-   "damage": 4,
-   "defense": 0,
-   "knockBackResist": 0.0,
-   "money": 0,
-   "debuff": "Scorinfestation",
-   "debuffSeconds": 300,
-   "zones": [],
-   "hardmode": false,
-   "postml": false,
-   "night": true
-  },
-  {
    "name": "LifeSlime",
    "displayName": "Life Slime",
    "page": "Life Slime.txt",

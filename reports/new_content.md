@@ -1481,7 +1481,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Cosmic Guardian — addon: Deimos, the Starborn Princess
 - [ ] Devourer Spawn
 - [ ] Dried Seeker
-- [ ] Lav'e Rugamarius — addon: Polyphemalus
+- [x] Lav'e Rugamarius — addon: Polyphemalus
 - [x] Mechanical Leech
 - [x] Mechawyrm — addon: Deimos, the Starborn Princess
 - [ ] Secretary

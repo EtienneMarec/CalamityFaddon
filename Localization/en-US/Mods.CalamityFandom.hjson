@@ -9247,6 +9247,11 @@ Buffs: {
 		DisplayName: Embers of Duality
 		Description: Celestial voids are manifesting around you; defense and damage reduction reduced
 	}
+
+	Scorinfestation: {
+		DisplayName: Scorinfestation
+		Description: Consumed by magma
+	}
 }
 
 Modes: {
@@ -10384,6 +10389,19 @@ NPCs: {
 	}
 	PrimordialLightSpawn: {
 		DisplayName: Primordial Light Spawn
+	}
+
+	LaRuga: {
+		DisplayName: La Ruga
+	}
+	LaveRugamariusHead: {
+		DisplayName: Lav'e Rugamarius
+	}
+	LaveRugamariusBody: {
+		DisplayName: Lav'e Rugamarius
+	}
+	LaveRugamariusTail: {
+		DisplayName: Lav'e Rugamarius
 	}
 }
 

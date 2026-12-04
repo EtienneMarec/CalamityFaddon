@@ -1211,6 +1211,24 @@ namespace CalamityFandom.Common.Debug
                 Expect(WikiLoot.Added.Any(a => a.npc == ice && a.what.Contains("Core of Eleum")), "le Primordial Ice Spawn lâche des Core of Eleum");
                 Expect(WikiLoot.Added.Any(a => a.npc == light && a.what.Contains("Orb of Law")), "le Primordial Light Spawn lâche des Orb of Law");
             }
+            // La Ruga et Lav'e Rugamarius (04/12) : vrai PNJ (plus l'ennemi généré), butin du wiki, tableau de Scorinfestation
+            {
+                int ruga = ModContent.NPCType<Content.NPCs.LaRuga.LaRuga>();
+                int lave = ModContent.NPCType<Content.NPCs.LaRuga.LaveRugamariusHead>();
+                Expect(WikiNames.FindNPCs("La Ruga").SequenceEqual(new[] { ruga }), "La Ruga : une seule, la vraie");
+                Expect(WikiLoot.Added.Any(a => a.npc == ruga && a.what.Contains("Terminus")), "La Ruga lâche le Terminus");
+                Expect(WikiNames.FindNPCs("Lav'e Rugamarius").Contains(lave), "Lav'e Rugamarius trouvé par son nom");
+                Expect(ElementData.NPCAffinity.TryGetValue(lave, out var laveRow) && laveRow[(int)Element.Holy] > 0 && laveRow[(int)Element.Unholy] < 0,
+                    "Lav'e Rugamarius : vulnérable au sacré, résiste à l'impie");
+                static int Scoria(int type) => Content.NPCs.LaRuga.ScorinfestationPlayer.ScoriaFor(new Item(type));
+                Expect(Scoria(ItemID.CopperBroadsword) == ModContent.ItemType<CalamityMod.Items.Weapons.Melee.HellfireFlamberge>()
+                    && Scoria(ItemID.WoodenBow) == ModContent.ItemType<CalamityMod.Items.Weapons.Ranged.ContinentalGreatbow>()
+                    && Scoria(ItemID.CopperPickaxe) == ModContent.ItemType<CalamityMod.Items.Tools.SeismicHampick>()
+                    && Scoria(ItemID.HealingPotion) == ModContent.ItemType<CalamityMod.Items.Placeables.Ores.ScoriaOre>()
+                    && Scoria(ItemID.DirtBlock) == WikiRecipes.ResolveItem("Chaotic Brick") && WikiRecipes.ResolveItem("Chaotic Brick") > 0
+                    && Scoria(ItemID.Gel) == ModContent.ItemType<CalamityMod.Items.Materials.ScoriaBar>(),
+                    "Scorinfestation : épée, arc, pioche, potion, bloc et matériau convertis comme sur la page");
+            }
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");

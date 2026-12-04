@@ -4847,6 +4847,35 @@ Page Elemental Spawns (addon Deimos), cinq variantes en infobox secondaires. Les
   l'immunité aux debuffs de statut des éléments résistés (règle du système). Les noms qui ne correspondent à aucun PNJ
   en jeu restent dans `reports/elements_missing.md`.
 
+### La Ruga, Lav'e Rugamarius, Scorinfestation (04/12, `Content/NPCs/LaRuga/LaRuga.cs`)
+
+Pages La Ruga et Lav'e Rugamarius (addon Polyphemalus). Les deux modes. La Ruga remplace l'ennemi généré.
+- Valeurs des pages : PV, défense, DR, immunité totale, dégâts en % de la vie du joueur (contact, morsures, gifle,
+  traction), queue à 22, Scorinfestation à 5 % pendant 5 min, 22 morsures, 22 segments, Obstructed 5 s, réveil à 20
+  blocs ou quand on le touche, accroche après 3 coups en 2 s, cri à 50 %, Lav'e qui tourne, plonge et disparaît au lieu
+  de mourir (pas de butin), tableau des conversions de Scorinfestation, transformation au Scoria Ore.
+- **[choix]** Apparition de La Ruga : 4e couche de l'Abyss après le Moon Lord (« Godseeker Mode », The Exosphere et
+  Caelus n'existent pas), poids 0,01 ; à la surface la nuit après sa première défaite ou The Hive Mind, poids 0,002,
+  passive tant qu'on ne la frappe pas ; une seule à la fois. La Deadflower bloque l'apparition quand elle est équipée
+  (choix du 03/12, la page dit « dans l'inventaire »).
+- **[choix]** La Ruga : course à 7 par à-coups, vol à 4 pendant Obstructed ; se craque le cou toutes les 10 s sous 50 %,
+  Obstructed jusqu'à 60 blocs ; ne fait pas de dégâts de contact quand elle est passive ou qu'elle crie. Dégâts en % de
+  la vie max, sans tenir compte de la défense (comme le Destroyer of Sanity). 22 cuivre.
+- **[choix]** Transformation : clic droit à moins de 25 blocs sur une La Ruga encore passive, un Scoria Ore consommé.
+- **[choix]** Lav'e : vitesse 15 (17 sous 50 %) ; bras dessinés repliés (60 % de largeur) puis étendus en 0,4 s avant
+  la frappe ; portée 9 blocs, une attaque toutes les 1,5 s, seulement si le joueur n'est pas collé à la tête ; prise :
+  40 instants de traction vers la bouche puis une morsure tous les 6 instants. Segments sans contact (bras seulement).
+  Sprite « Weak » des segments sous 50 %. « Light sources burn out » = luminosité réduite de 55 % et ciel assombri tant
+  qu'il est sous 50 % (les torches ne sont pas éteintes). Le Taming ne concerne pas les mini-boss.
+- **[choix]** Scorinfestation : un objet converti toutes les 10 s (inventaire et équipement porté, sauf pièces, objet
+  tenu et objets déjà Scoria). « Until La Ruga is defeated » lu comme réversible : les originaux sont sauvegardés avec
+  le personnage et rendus à la prochaine défaite de La Ruga ou de Lav'e dans ce monde (à leur place si l'objet Scoria
+  y est encore, sinon l'objet Scoria est repris ailleurs dans l'inventaire et l'original donné). Casque : un des cinq
+  Hydrothermic au hasard. Arme = dégâts, pas munition, pas consommable ; « Sword » = mêlée qui frappe en arc.
+- **[technique]** Prises gérées par le client du joueur pris (position et vie), dégâts directs sans invincibilité entre
+  les morsures. Défaites comptées dans les données du monde.
+- Pas fait : l'ambiance sonore (Trivia, fichier absent), la salle des moniteurs de l'Exosphere Lab (n'existe pas).
+
 ### Crabulon : apparition et phase passive (04/12, `Content/NPCs/MushroomElemental/`, `Common/NPCs/CrabulonPassive.cs`)
 
 Pages Crabulon (Spawn, Behavior), Mushroom Elemental et Mushy.
