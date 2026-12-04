@@ -1792,6 +1792,24 @@ Lot du 04/12 (90) : Martian Distress Beacon (après avoir vaincu The Starborn Mo
 - [ ] Sans le fragment, le Birb arrive quand même après Providence, mais après sa mort il ne revient plus tant que le
       fragment n'a pas été utilisé
 
+## 133. Lot du 04/12 (103) : Scramodogen
+
+`/wikispawn Scramodogen`
+
+`/wikigive Scramodogen's Soul, Cryo Key`
+
+- [ ] Invocation : la Cryo Key s'utilise aussi dans la forêt en surface (hors neige) une fois Cryogen, Pathogen et Pyrogen
+      vaincus, et fait apparaître Scramodogen (dans la neige : toujours Cryogen ; ailleurs ou avant : rien)
+- [ ] Noyau vert de 15 000 PV (toutes difficultés), 45 de défense, anneau d'éclats tournant = bouclier de 500 PV à briser
+      d'abord (le noyau est invulnérable tant qu'il tient) ; phase 1 : vole lentement au-dessus du joueur, 3 éclats en
+      éventail (45 dégâts) toutes les 1,5 s
+- [ ] Bouclier brisé (rugissement) : plus rapide, 5 flammes vertes (60, On Fire! 4 s) par seconde, anneau de 12 éclats
+      toutes les 3 s ; sous 5 000 PV : un peu plus petit, tourne vite, 3 ruées puis pause, 3 cartes (100) qui suivent un
+      peu le joueur toutes les 50 images
+- [ ] Butin : Scramodogen's Soul (+40 PV max, ailes vertes des Leaf Wings qui tiennent 15 s, pas de dégâts de chute et
+      poussière verte en tombant ; clic droit : « this soul is special a green esscence you feel », sans être consommée)
+- [ ] Taming (proposition) : sans le frapper, le mener dans la Jungle en surface (3 s Full Fandom, plus en Calamity++)
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (03/12) **Town Slimes** : la page dit « three / {{fantag}} six » sans dire lesquels sont d'un addon. Les six sont
@@ -1876,6 +1894,8 @@ Lot du 04/12 (90) : Martian Distress Beacon (après avoir vaincu The Starborn Mo
 - [ ] (04/12) **Route de la viande** (Crabulon intoxiqué) : faite dans les deux modes, avec `/wikimeat` pour la tester
       (les 2 147 483 647 Delicious Meat sont impossibles à réunir). Le remplacement des Yharic Delight par de la Meat
       (Notes) seulement en Full Fandom. Autre possibilité : la route en Full Fandom seulement.
+- [ ] (04/12) **Scramodogen** : Taming proposé (le mener dans la Jungle en surface : le Cryogen vert) ; PV fixes à 15 000
+      dans toutes les difficultés (« 15000 health to be exact ») ; même boss dans les deux modes. À trancher.
 - [ ] (04/12) **Hydra** : le Hydra de la page (sans classe, 15 balles explosives, un tir par combat de boss) est fait en
       Full Fandom seulement (sa page met ses stats en `{{mode}}`) ; Calamity++ garde celui de Calamity et l'Arms Dealer
       n'y vend pas les Explosive Shotgun Shells. À garder ainsi ?

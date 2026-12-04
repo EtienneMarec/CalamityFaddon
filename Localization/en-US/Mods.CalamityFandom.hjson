@@ -7099,6 +7099,18 @@ Items: {
 			...and surprisingly petty spite.
 			'''
 	}
+
+	ScramodogensSoul: {
+		DisplayName: Scramodogen's Soul
+		Tooltip:
+			'''
+			Increases max life by 40
+			Grants green wings that hold for 15 seconds
+			Green orbs protect your fall
+			Right click to feel its essence
+			'''
+		RightClick: this soul is special a green esscence you feel
+	}
 }
 
 Projectiles: {
@@ -8586,6 +8598,18 @@ Projectiles: {
 
 	ProfanedCoreFragmentProjectile: {
 		DisplayName: Profaned Core Fragment
+	}
+
+	ScramShard: {
+		DisplayName: Scram Shard
+	}
+
+	ScramoFlame: {
+		DisplayName: Scramo Flame
+	}
+
+	ScamCard: {
+		DisplayName: Scam Card
 	}
 }
 
@@ -10776,6 +10800,15 @@ NPCs: {
 				Done: That's everything on my list. You're on your own now, killer.
 			}
 		}
+	}
+
+	Scramodogen: {
+		DisplayName: Scramodogen
+		Bestiary: A green Cryogen surrounded by green shards. It flies slowly and shoots scram shards, then scramo flames and scam cards once its shield is broken.
+	}
+
+	ScramodogenShield: {
+		DisplayName: Scramodogen's Shield
 	}
 }
 

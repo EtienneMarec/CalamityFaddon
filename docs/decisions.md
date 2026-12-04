@@ -4904,6 +4904,24 @@ Pages Crabulon (Spawn, « In Delicious Meat Ending route », Notes, Quotes) et D
 - **[choix]** Répliques dans le chat en bleu. Les deux modes : arrivée (1 % de chances le 1er avril : la publicité), 75 %,
   défaite ; Full Fandom : attaqué (fin de la phase passive), laissé tranquille (départ), seconde phase (enfouissement).
 
+### Scramodogen (04/12, `Content/NPCs/Scramodogen/Scramodogen.cs`)
+
+- Pages Scramodogen, Scramodogens soul et Challenges : Cryogen vert entouré d'éclats verts, 15 000 PV, 45 de défense,
+  bouclier de 500 PV ; invoqué avec une Cryo Key dans la forêt en surface après Cryogen, Pathogen et Pyrogen ; phase 1
+  lente, scram shards (45) ; phase 2 (bouclier brisé) plus rapide, scramo flames (60, « fire debuff ») ; phase 3 (« health
+  lowered to 5000 ») bien plus rapide, un peu plus petit, scam cards (100) ; lâche son âme.
+- [choix] Phase 3 au tiers de la vie (5 000 sur 15 000) ; PV identiques dans toutes les difficultés ; 50 de dégâts au
+  contact (+ Frostburn 3 s) ; cadences : 3 éclats / 1,5 s, 5 flammes / s et anneau de 12 éclats / 3 s, 3 ruées puis pause et
+  3 cartes un peu guidées / 50 images ; « fire debuff » = On Fire! 4 s ; musique Boss 2 ; Greater Healing Potion.
+- [technique] Sprite du wiki découpé : noyau (PNJ), anneau d'éclats (bouclier, PNJ de 500 PV qui suit le noyau, rend le
+  noyau invulnérable), un éclat (projectile) ; cartes dessinées en rectangles (pas d'image) ; flammes en poussière verte.
+  Cryo Key : `CanUseItem` et `UseItem` de Calamity détournés (MonoModHooks) pour l'autoriser dans la forêt.
+- [choix, à valider] Taming (absent de la page) : le mener dans la Jungle en surface (le « Cryogen vert »).
+- **Scramodogen's Soul** : +40 PV max (« 2 extra hearts »), ailes vertes 15 s, orbes vertes qui protègent des chutes, texte
+  au clic droit. [choix] Ailes = celles des Leaf Wings (vertes) avec 15 s de vol ; « protect your fall » = pas de dégâts
+  de chute (poussière verte en chute) ; rareté Lime, 4 pièces d'or ; infobulle écrite d'après la page ; nom « Scramodogen's
+  Soul » (texte des pages) au lieu du titre « Scramodogens soul ».
+
 ### Profaned Core Fragment (04/12, `Content/NPCs/ProfanedBirb/ProfanedCoreFragment.cs`)
 
 - Page : lâché par Providence (infobox de Providence : « Always on first kill », loot.json), une utilisation par monde,

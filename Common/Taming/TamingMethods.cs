@@ -158,6 +158,11 @@ namespace CalamityFandom.Common.Taming
                     if (p != null && p.ZoneForest && p.ZoneOverworldHeight)
                         f.Progress++;
                     break;
+                // [choix, à valider] Scramodogen : le mener dans la Jungle en surface
+                case Content.NPCs.Scramodogen.Scramodogen.TamingKey:
+                    if (p != null && p.ZoneJungle && p.ZoneOverworldHeight)
+                        f.Progress++;
+                    break;
                 // [choix, à valider] Pathogen : le joueur reste à moins de 15 blocs de la Nurse
                 case Content.NPCs.Pathogen.Pathogen.TamingKey:
                     if (p != null && Main.npc.Any(n => n.active && n.type == NPCID.Nurse && n.Distance(p.Center) < 15 * 16f))

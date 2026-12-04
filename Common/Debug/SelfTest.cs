@@ -372,7 +372,7 @@ namespace CalamityFandom.Common.Debug
                 && Common.Taming.TamingSystem.Get("Crabulon").Calm == (plus ? 3600 : 0) && Common.Taming.TamingSystem.TaxGap == (plus ? 60 : 0)
                 && Common.Taming.TamingBees.Goal == (plus ? 40 : 100) && Common.Taming.TamingBees.HiveOnly == plus,
                 "Taming : difficulté de Calamity++ (Destroyer 8, Skeletron 3 mini-jeux, calme de Crabulon, taxes espacées)");
-            Expect(tames.Count == 72 && tames.All(t => t.Types.All(type => type > 0)), $"Taming : {tames.Count} boss apprivoisables");
+            Expect(tames.Count == 73 && tames.All(t => t.Types.All(type => type > 0)), $"Taming : {tames.Count} boss apprivoisables");
             Expect(new[] { ItemID.SlimeGun, ItemID.GelBalloon, ItemID.GreenSolution }.All(i => Common.Taming.TamingMethods.Shoot(i) > 0),
                 "Taming : projectiles du Slime Gun, du Sparkle Slime Balloon et de la Green Solution : "
                 + string.Join(", ", new[] { ItemID.SlimeGun, ItemID.GelBalloon, ItemID.GreenSolution }.Select(i => Common.Taming.TamingMethods.Shoot(i))));
@@ -1315,6 +1315,19 @@ namespace CalamityFandom.Common.Debug
                 Content.NPCs.ProfanedBirb.ProfanedBirbSystem.FragmentUsed = used;
                 Expect(blocked && back && first, "Profaned Birb : première venue libre, retour seulement avec le fragment");
             }
+            // Scramodogen (04/12) : boss trouvé par son nom, bouclier, âme lâchée, apprivoisable, Cryo Key détournée
+            int scram = ModContent.NPCType<Content.NPCs.Scramodogen.Scramodogen>();
+            Expect(WikiNames.FindNPCs("Scramodogen").Contains(scram) && ContentSamples.NpcsByNetId[scram].boss
+                && ContentSamples.NpcsByNetId[ModContent.NPCType<Content.NPCs.Scramodogen.ScramodogenShield>()].lifeMax == 500, "boss Scramodogen et son bouclier");
+            var scramRates = new List<DropRateInfo>();
+            foreach (var r in Main.ItemDropsDB.GetRulesForNPCID(scram, false))
+                r.ReportDroprates(scramRates, new DropRateInfoChainFeed(1f));
+            int scramSoul = ModContent.ItemType<Content.NPCs.Scramodogen.ScramodogensSoul>();
+            Expect(scramRates.Any(r => r.itemId == scramSoul) && WikiRecipes.ResolveItem("Scramodogen's Soul") == scramSoul
+                && ContentSamples.ItemsByType[scramSoul].wingSlot > 0, "Scramodogen lâche Scramodogen's Soul (ailes)");
+            Expect(Common.Taming.TamingSystem.Get(Content.NPCs.Scramodogen.Scramodogen.TamingKey) != null, "Scramodogen apprivoisable (Jungle)");
+            Expect(!Content.NPCs.Scramodogen.ScramodogenSummon.CanSummon(new Player()) || Content.NPCs.Pathogen.PathogenSystem.Downed,
+                "Scramodogen : pas d'invocation avant Pathogen");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");
