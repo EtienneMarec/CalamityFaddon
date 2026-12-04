@@ -1337,6 +1337,10 @@
 				{
 					DisplayName: Shock Grenade
 				}
+				GodsParanoia:
+				{
+					DisplayName: God's Paranoia
+				}
 				Malachite:
 				{
 					DisplayName: Garnet

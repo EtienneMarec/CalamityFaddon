@@ -28,7 +28,8 @@
     "Augur of the Void": "Augar of the Elements",
     "Skynamite": "Aero Dynamite",
     "Rogue Emblem": "Spy Emblem",
-    "Phantomic Artifact": "Phantomic Soul Artifact"
+    "Phantomic Artifact": "Phantomic Soul Artifact",
+    "Gods' Paranoia": "God's Paranoia"
   },
   "terms": {
     "rogues": "spies",
@@ -78,5 +79,14 @@
     "Red Bow": "GhostBracelet",
     "Marnite Spear": "MarniteDeconstructor",
     "Marnite Bayonet": "MarniteRepulsionShield"
+  },
+  "npcAliases": {
+    "_doc": "Noms de PNJ du wiki (infobox) -> noms des PNJ en jeu, quand ni le nom ni une redirection ne suffit (éléments des PNJ, tools/gen_elements.py).",
+    "Supreme Cataclysm": ["Cataclysm"],
+    "Supreme Catastrophe": ["Catastrophe"],
+    "The Proflamed Guardian": ["Guardian Commander"],
+    "The Guardian Defender": ["Guardian Defender"],
+    "The Guardian Healer": ["Guardian Healer"],
+    "Profaned Guardian": ["Providence Offense", "Providence Defender", "Providence Healer"]
   }
 }

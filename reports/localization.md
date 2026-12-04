@@ -2,7 +2,7 @@
 
 _Généré par `tools/gen_localization.py`._
 
-357 textes modifiés, dont 241 noms.
+358 textes modifiés, dont 242 noms.
 
 Noms officiels conservés car ils ont encore leur page sur le wiki : Uelibloom Brick Wall, Hide of Astrum Deus, Uelibloom Brick, Realm Ravager, going rogue, goes rogue, gone rogue, went rogue, go rogue.
 
@@ -88,6 +88,7 @@ Noms officiels conservés car ils ont encore leur page sur le wiki : Uelibloom B
 | `Items.Accessories.GhostBracelet.DisplayName` | Ghost Bracelet | Red Bow |
 | `Items.Weapons.Summon.GlacialEmbrace.DisplayName` | Glacial Embrace | Cold Divinity |
 | `NPCs.Glomerling.DisplayName` | Glomerling | Hive (Enemy) |
+| `Items.Weapons.Rogue.GodsParanoia.DisplayName` | Gods' Paranoia | God's Paranoia |
 | `Items.Fishing.Gorecodile.DisplayName` | Gorecodile | Xerocodile |
 | `Items.Materials.GrandScale.DisplayName` | Grand Scale | Parched Scale |
 | `Items.Ammo.HailstormBullet.DisplayName` | Hailstorm Bullet | Icy Bullet |

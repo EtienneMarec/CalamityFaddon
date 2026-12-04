@@ -1908,6 +1908,16 @@ Lot du 04/12 (90) : Martian Distress Beacon (après avoir vaincu The Starborn Mo
 - [ ] Murs posés : bordure (contour sombre, orange pour Chaotic Brick) sur les côtés à l'air, comme l'image « placed » de
       leur page ; pas de bordure entre deux murs du même type ; mur seul, ligne, colonne, trou au milieu
 
+## 141. Lot du 04/12 (111) : éléments des segments de vers
+
+`/wikispawn Desert Scourge`
+
+- [ ] Desert Scourge : la tête prend plus de dégâts des armes Stab, le corps et la queue des armes Slash (infobulle des
+      éléments / chiffres de dégâts) ; idem pour les autres vers dont la page a une infobox par segment (Aquatic Scourge,
+      The Devourer of Gods, XM-05 Thanatos, Oarfish, Sea Serpent, Gulper Eel, Eidolon Wyrm, Armored Digger...)
+- [ ] Éléments aussi sur Cataclysm / Catastrophe (Supreme Calamitas), les Profaned Guardians et les gardiens de Providence ;
+      l'arme de Spy « Gods' Paranoia » s'appelle maintenant **God's Paranoia** (éléments Magic, Cold, Stab)
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (03/12) **Town Slimes** : la page dit « three / {{fantag}} six » sans dire lesquels sont d'un addon. Les six sont

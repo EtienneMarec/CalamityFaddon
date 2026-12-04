@@ -1373,6 +1373,19 @@ namespace CalamityFandom.Common.Debug
             int brie = ModContent.ItemType<Content.NPCs.BigCheese.DeepBrie>();
             Expect(WikiRecipes.ResolveItem("Deep Brie") == brie && FullFandomHiding.HiddenItems.Contains(brie) == FandomMode.IsFull, "Deep Brie : Calamity++ seulement");
             Expect(WikiRecipes.ResolveItem("Gouda Job") == ModContent.ItemType<Content.NPCs.BigCheese.GoudaJob>(), "Gouda Job");
+            // Éléments des segments de vers (04/12) : infobox « X Head / Body / Tail » appliquées segment par segment
+            int dsHead = ModContent.NPCType<CalamityMod.NPCs.DesertScourge.DesertScourgeHead>();
+            int dsBody = ModContent.NPCType<CalamityMod.NPCs.DesertScourge.DesertScourgeBody>();
+            Expect(ElementData.NPCAffinity.TryGetValue(dsHead, out var dsHeadRow) && dsHeadRow[(int)Element.Stab] > 0
+                && ElementData.NPCAffinity.TryGetValue(dsBody, out var dsBodyRow) && dsBodyRow[(int)Element.Slash] > 0 && dsBodyRow[(int)Element.Stab] == 0,
+                "éléments par segment : Desert Scourge Head faible au Stab, Body au Slash");
+            Expect(!ElementData.UnresolvedNPCs.Any(t => t.StartsWith("Desert Scourge") || t.StartsWith("Sea Serpent") || t.StartsWith("The Devourer of Gods")
+                || t.StartsWith("Armored Digger") || t.StartsWith("XM-05 Thanatos")), "éléments : segments des vers trouvés");
+            Expect(ElementData.NPCAffinity.ContainsKey(ModContent.NPCType<CalamityMod.NPCs.SunkenSea.SeaSerpent3>()), "éléments : Sea Serpent Body 2 (SeaSerpent3)");
+            Expect(!ElementData.UnresolvedNPCs.Any(t => t.StartsWith("Supreme Cata") || t.StartsWith("The Proflamed") || t == "Profaned Guardian"
+                || t == "The Guardian Defender" || t == "The Guardian Healer" || t == "Wulfrum Excavator Head"), "éléments : Cataclysm, Catastrophe, gardiens profanés, Wulfrum Excavator Head");
+            Expect(WikiRecipes.ResolveItem("God's Paranoia") == ModContent.ItemType<CalamityMod.Items.Weapons.Rogue.GodsParanoia>()
+                && !ElementData.UnresolvedItems.Contains("God's Paranoia"), "God's Paranoia : nom du wiki, éléments appliqués");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");

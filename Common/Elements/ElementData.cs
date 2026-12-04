@@ -123,7 +123,8 @@ namespace CalamityFandom.Common.Elements
                 if (!string.IsNullOrEmpty(armor.Prefix))
                     ArmorAffinity.Add((armor.Prefix, Row(armor)));
 
-            foreach (var (title, affinity) in data.Npcs)
+            // Infobox du ver entier d'abord, puis celles de ses segments (« X Head », « X Body 2 »...), plus précises
+            foreach (var (title, affinity) in data.Npcs.OrderBy(kv => SegmentOf(kv.Key).segment != null ? 1 : 0))
             {
                 var row = new sbyte[ElementInfo.Count];
                 foreach (var e in Parse(affinity.Resistant))
@@ -132,6 +133,8 @@ namespace CalamityFandom.Common.Elements
                     row[(int)e] = 1;
                 data.Aliases.TryGetValue(title, out var npcAliases);
                 var npcTypes = WikiNames.FindNPCs(title, npcAliases);
+                if (npcTypes.Count == 0)
+                    npcTypes = FindSegments(title, data.Aliases);
                 if (npcTypes.Count == 0)
                     UnresolvedNPCs.Add(title);
                 foreach (int type in npcTypes)
@@ -143,6 +146,42 @@ namespace CalamityFandom.Common.Elements
                             NPCID.Sets.SpecificDebuffImmunity[type][StatusBuffs[e]] = true;
                 }
             }
+        }
+
+        private static readonly System.Text.RegularExpressions.Regex SegmentSuffix =
+            new(@"^(.+) (Head|Body|Tail)(?: (\d+))?$");
+
+        /// <summary>« Desert Scourge Body » → ("Desert Scourge", "Body", 0) ; « Sea Serpent Body 2 » → (…, "Body", 2).</summary>
+        private static (string name, string segment, int number) SegmentOf(string title)
+        {
+            var m = SegmentSuffix.Match(title);
+            return m.Success ? (m.Groups[1].Value, m.Groups[2].Value, m.Groups[3].Success ? int.Parse(m.Groups[3].Value) : 0) : (title, null, 0);
+        }
+
+        /// <summary>
+        /// Segments d'un ver nommés à part sur le wiki (infobox « X Head / Body / Tail ») : en jeu, tous les segments portent
+        /// le nom du ver. [technique] Le segment se reconnaît à son nom interne (…Head, …Body, …BodyAlt, …Body2, …Tail) ;
+        /// sans ces mots (Sea Serpent : SeaSerpent1 à 5), par ordre des noms internes : tête, corps 1, 2…, queue.
+        /// </summary>
+        public static List<int> FindSegments(string title, Dictionary<string, List<string>> aliases)
+        {
+            var (name, segment, number) = SegmentOf(title);
+            if (segment == null)
+                return new List<int>();
+            aliases.TryGetValue(name, out var baseAliases);
+            var all = WikiNames.FindNPCs(name, baseAliases).Distinct().OrderBy(t => NPCID.Search.GetName(t), StringComparer.Ordinal).ToList();
+            string Internal(int t) => NPCID.Search.GetName(t).Split('/').Last();
+            if (all.Any(t => Internal(t).Contains(segment)))
+                return all.Where(t => Internal(t).Contains(segment) && (number == 0 || Internal(t).EndsWith(segment + number))).ToList();
+            if (all.Count < 2)
+                return new List<int>();
+            return segment switch
+            {
+                "Head" => new List<int> { all[0] },
+                "Tail" => new List<int> { all[^1] },
+                _ when number > 0 => number < all.Count - 1 ? new List<int> { all[number] } : new List<int>(),
+                _ => all.Skip(1).Take(all.Count - 2).ToList(),
+            };
         }
 
         private static sbyte[] Row(AffinityData affinity)

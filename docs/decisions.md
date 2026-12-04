@@ -270,6 +270,19 @@ l'effet, vulnérable = 200 %). Tout le reste est un choix, réglable dans `Commo
   Desert Prowler, Fearmonger, Snow Ruffian, Statigel, Sulphurous, Victide, Wulfrum) ; 5 sont des armures inventées pas
   encore créées (Banana Clown, Corpulent, Gel, Grarble, Horseslime). Les debuffs élémentaires du joueur ne changent pas.
 
+- **[choix]** (04/12) **Segments des vers** : les pages de vers ont souvent une infobox pour le ver entier puis une par
+  segment (« Desert Scourge Head / Body / Tail », « Sea Serpent Body 1 »...) aux affinités différentes ; en jeu tous les
+  segments portent le nom du ver, donc ces infobox n'étaient pas appliquées. Maintenant : celle du ver entier d'abord,
+  puis celle de chaque segment par-dessus (la plus précise gagne). **[technique]** Segment reconnu à son nom interne
+  (…Head, …Body, …BodyAlt, …Body1/2, …Tail) ; sans ces mots (Sea Serpent : SeaSerpent1 à 5), par ordre des noms internes.
+- **[choix]** (04/12) Noms de PNJ du wiki retrouvés en jeu (`tools/glossary.json` → `npcAliases`) : Supreme Cataclysm /
+  Catastrophe = Cataclysm / Catastrophe ; The Proflamed Guardian, The Guardian Defender, The Guardian Healer = Guardian
+  Commander / Defender / Healer ; « Profaned Guardian » (invocations de Providence) = Providence Offense / Defender / Healer.
+  Pas d'équivalent : The Guardian Archer (gardien « en bois » inventé), Necroghast et Necroplasm (phases 2 et 3 de
+  Polterghast : un seul PNJ en jeu, affinités par phase non gérées), Hiveling, Plague Seeker, Plague Bee, Glacier.
+- (04/12) Gods' Paranoia renommé **God's Paranoia** (titre de la page ; `glossary.json` → `renames`) : son nom ne
+  correspondait pas, ses éléments du wiki (Magic, Cold, Stab) n'étaient pas appliqués.
+
 ## 5 bis. Proficiency (`tools/gen_proficiency.py`, `Common/Proficiency/`, pages Proficiency et Level Meters)
 
 - **[choix]** (31/10, phase 2) Mécanique retirée de Calamity le 18/09/2022 (avant 2.0.1.005), décrite par le wiki :
