@@ -1990,6 +1990,14 @@ Lot du 04/12 (114) : Flame Cube, Exo Box, Plague Station
       mur de Hellblasts (avec un trou) arrive du bord de l'écran. En Hardmode, en plus : Gigablast qui tombe et éclate,
       ou deux Fireblasts de chaque côté. Butin : Brimstone Sword, Brimstone Slag (+ objets Hardmode)
 
+## 151. Lot du 04/12 (126) : Aether Valkyrie (Cloud Elemental renommé)
+
+`/wikigive Torrential Tear` (dans l'espace, avant le Hardmode)
+
+- [ ] Le Cloud Elemental de Calamity s'appelle Aether Valkyrie (le buff de l'Eye of the Storm garde « Cloud Elemental ») ;
+      la Torrential Tear utilisée dans l'espace en fait apparaître une ; 10 000 PV ; butin : Aerialite Ore, Storm Saber,
+      Eye of the Storm. Universe Splitter : 18 000 dégâts
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (04/12) **Noms vandalisés des boss officiels** : les infobox de The Slime God nomment ses slimes « Red mothafucka »,

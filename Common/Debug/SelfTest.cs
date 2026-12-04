@@ -1461,6 +1461,12 @@ namespace CalamityFandom.Common.Debug
             int clamitas = ModContent.NPCType<Content.NPCs.Clamitas.Clamitas>();
             Expect(WikiNames.FindNPCs("Clamitas").SequenceEqual(new[] { clamitas }) && Drops(clamitas, "Brimstone Sword") && Drops(clamitas, "Brimstone Slag")
                 && !ElementData.UnresolvedNPCs.Contains("Clamitas"), "Clamitas : PNJ unique, Brimstone Sword et Brimstone Slag, éléments");
+            // Aether Valkyrie (04/12, lot 126) : le Cloud Elemental de Calamity renommé (classe PNJ seule, pas le buff)
+            int cloud = ModContent.NPCType<CalamityMod.NPCs.NormalNPCs.CloudElemental>();
+            Expect(Lang.GetNPCNameValue(cloud) == "Aether Valkyrie" && WikiNames.FindNPCs("Aether Valkyrie").SequenceEqual(new[] { cloud })
+                && Lang.GetBuffName(ModContent.BuffType<CalamityMod.Buffs.Summon.CloudElemental>()) == "Cloud Elemental"
+                && !ModContent.TryFind<ModNPC>("CalamityFandom", "AetherValkyrie", out _) && Drops(cloud, "Storm Saber")
+                && !ElementData.UnresolvedNPCs.Contains("Aether Valkyrie"), "Aether Valkyrie = Cloud Elemental : nom, buff intact, plus d'ennemi générique, Storm Saber, éléments");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");

@@ -204,15 +204,25 @@ def resolve_mod_types(declarations):
 
 def load_calamity_classes():
     """Nom de classe -> (chemin du .cs, type tModLoader : ModItem, ModNPC...), héritage indirect compris."""
-    declarations = {}
+    declarations, duplicates = {}, []
     for path in glob.glob(os.path.join(CALAMITY, "**", "*.cs"), recursive=True):
         try:
             text = open(path, encoding="utf-8-sig", errors="replace").read()
         except OSError:
             continue
         for m in CLASS_DECL.finditer(text):
-            declarations.setdefault(m.group(1), (m.group(2), os.path.relpath(path, ROOT)))
-    return resolve_mod_types(declarations)
+            decl = (m.group(2), os.path.relpath(path, ROOT))
+            if m.group(1) in declarations:
+                duplicates.append((m.group(1), decl))
+            else:
+                declarations[m.group(1)] = decl
+    resolved = resolve_mod_types(declarations)
+    # Deux classes du même nom (04/12 : le PNJ et le buff CloudElemental) : le PNJ ou l'objet l'emporte sur le reste
+    for cls, decl in duplicates:
+        alt = resolve_mod_types({**{k: v for k, v in declarations.items() if k != cls}, cls: decl}).get(cls)             if resolved.get(cls, (None, ""))[1] not in ("ModNPC", "ModItem") else None
+        if alt and alt[1] in ("ModNPC", "ModItem"):
+            resolved[cls] = alt
+    return resolved
 
 
 def code_stats(path, kind):
@@ -420,6 +430,19 @@ def main():
         if matches and target and target["status"] == "new":
             target["status"] = "renamed"
             target["renamed_from"] = [old]
+            attach_calamity(target, matches, cal_classes)
+    # Noms seuls (glossary.json → nameOnly) : page d'un PNJ officiel sous un autre nom, sans redirection (04/12 : Aether
+    # Valkyrie = Cloud Elemental, « NPCs.CloudElemental » : la catégorie évite le buff du même nom)
+    for title, classes in glossary.get("nameOnly", {}).items():
+        target = by_title.get(norm(title))
+        if title.startswith("_") or not target or target["status"] != "new":
+            continue
+        wanted = [c.rsplit(".", 1) if "." in c else [None, c] for c in ([classes] if isinstance(classes, str) else classes)]
+        matches = sorted({(cat, k) for lst in cal_names.values() for cat, k in lst
+                          if any(k == w and (wc is None or cat == wc) for wc, w in wanted)})
+        if matches:
+            target["status"] = "renamed"
+            target["renamed_from"] = [title]
             attach_calamity(target, matches, cal_classes)
     # Renommages de Calamity depuis 2.0.1.005 (historique git, tools/calamity_renames.py) : la page du wiki décrit
     # l'objet actuel sous son ancien nom (Essence of Chaos = Essence of Havoc)

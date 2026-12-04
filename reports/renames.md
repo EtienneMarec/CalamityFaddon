@@ -15,6 +15,7 @@ _Généré par `tools/wiki_index.py`._ Détecté via les redirections nom offici
 | Adrenaline Meter | Adrenaline Mode | AdrenalineMode |
 | Adult Eidolon Wyrm | Primordial Wyrm | PrimordialWyrmHead |
 | Aero Dynamite | Skynamite | Skynamite |
+| Aether Valkyrie | Aether Valkyrie | CloudElemental |
 | Alchemical Flask | Alchemical Decanter | AlchemicalDecanter |
 | Amidias' Spark | Ilmeris' Spark | IlmerisSpark |
 | Astral Arcanum | Radiance | Radiance |
@@ -141,6 +142,7 @@ _Généré par `tools/wiki_index.py`._ Détecté via les redirections nom offici
 | Terra Flameburster | Wildfire Bloom | WildfireBloom |
 | Terra Lance | Botanic Piercer | BotanicPiercer |
 | Terra Ray | Photosynthesis | Photosynthesis |
+| The Magnificent Lightning Avian | The Magnificent Lightning Avian | Dragonfolly |
 | Thunderstorm | Volterion | Volterion |
 | Tome of Fates | Apathanull | Apathanull |
 | Tracking Disk | P-LSR: Aerial Tracker | AerialTracker |

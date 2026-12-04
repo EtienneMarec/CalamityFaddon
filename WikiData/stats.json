@@ -576,6 +576,10 @@
    "rare": 9,
    "value": 950000
   },
+  "AstralIce": {
+   "page": "Astral Ice.txt",
+   "rare": 0
+  },
   "AstralIceWall": {
    "page": "Astral Ice Wall.txt",
    "rare": 0
@@ -3587,6 +3591,11 @@
    "rare": 14,
    "value": 1800000
   },
+  "InkBomb": {
+   "page": "Ink Bomb.txt",
+   "rare": 3,
+   "value": 40000
+  },
   "InsidiousImpaler": {
    "page": "Insidious Impaler.txt",
    "rare": 13,
@@ -4178,6 +4187,11 @@
    "page": "Nebulash.txt",
    "rare": 7,
    "value": 600000
+  },
+  "NebulousCore": {
+   "page": "Nebulous Core.txt",
+   "rare": 14,
+   "value": 1400000
   },
   "NecklaceofVexation": {
    "page": "Necklace of Vexation.txt",
@@ -5112,6 +5126,11 @@
   "TaintedCloudberry": {
    "page": "Sambucus Fruit.txt",
    "rare": 12
+  },
+  "SandCloak": {
+   "page": "Sand Cloak.txt",
+   "rare": 2,
+   "value": 20000
   },
   "SandDollar": {
    "page": "Sand Dollar.txt",
@@ -6715,6 +6734,13 @@
    "rare": 14,
    "value": 1400000
   },
+  "UniverseSplitter": {
+   "page": "Universe Splitter.txt",
+   "damage": 18000,
+   "useAnimation": 9,
+   "rare": 16,
+   "value": 2000000
+  },
   "EutrophicSandWall": {
    "page": "Unsafe Eutrophic Sand Wall.txt",
    "rare": 0
@@ -7175,6 +7201,10 @@
    "page": "Aero Slime.txt",
    "defense": 10
   },
+  "CloudElemental": {
+   "page": "Aether Valkyrie.txt",
+   "lifeRatio": 1.6667
+  },
   "AquaticAberration": {
    "page": "Aquatic Aberration.txt",
    "damageRatio": 1.44,
@@ -7295,6 +7325,10 @@
    "page": "The Hive Mind.txt",
    "lifeRatio": 1.56,
    "damageRatio": 0.5
+  },
+  "Dragonfolly": {
+   "page": "The Magnificent Lightning Avian.txt",
+   "lifeRatio": 1.0567
   },
   "OldDuke": {
    "page": "The Old Duke.txt",

@@ -3984,6 +3984,22 @@ Ceasing Void) ; marche vers le joueur et saute pour l'atteindre ; contact : Whis
   ne renomme que les classes données (PNJ `Dragonfolly`, ancienne clé `Bumblefuck`).
 - Son butin de la page (WikiLoot, additif) s'applique désormais au boss.
 
+### Aether Valkyrie = Cloud Elemental (04/12, `Common/Renames/AetherValkyrie.cs`)
+
+- **[choix]** La page « Aether Valkyrie » décrit le Cloud Elemental de Calamity sans le nommer : Trivia « ThiccWaifu »
+  (son ancienne classe), mêmes 38 dégâts de contact, Eye of the Storm et apparition dans le ciel sous la pluie. Comme
+  pour la Dragonfolly : le PNJ prend le nom de la page (`nameOnly`, avec la catégorie `NPCs.CloudElemental` pour ne pas
+  renommer le buff Cloud Elemental ni la Cloud Elemental Banner / Soul, qui gardent leurs pages), ses stats (vie × 1,67),
+  son butin et ses éléments viennent de la page ; l'ennemi générique « Aether Valkyrie » est retiré. Les deux modes.
+  `docs/DIFF_FANDOM.md` le classait comme ennemi inventé.
+- **[choix]** Invocation de la page : Torrential Tear utilisée à hauteur du ciel (pré-Hardmode compris), qu'elle lance ou
+  arrête la pluie, s'il n'y en a pas déjà une. L'apparition naturelle de Calamity (Hardmode, ciel, pluie) reste ; le
+  bonus après le Moon Lord (+37 % de vitesse, +24 % de cadence) n'est pas fait (l'IA reste celle de Calamity).
+- **[technique]** `wiki_index.py` : deux classes de Calamity du même nom (le PNJ et le buff CloudElemental) gardaient la
+  première trouvée ; le PNJ ou l'objet l'emporte désormais. Effet de bord : les stats de leur page s'appliquent enfin à
+  Astral Ice, Ink Bomb, Nebulous Core, Sand Cloak et Universe Splitter (9 000 → 18 000 dégâts, règles habituelles de
+  `gen_stats.py`), et la vie de The Magnificent Lightning Avian (× 1,06), qui passe de « nouveau » à « renommé ».
+
 ### Devil of Vehemence (03/12, `Content/NPCs/Vehemence/`)
 
 Boss de l'Epilogue de sa page : Vehement Prayer sacrifiée à l'Altar of the Accursed dans l'Underworld ; ailes et montures

@@ -2,7 +2,7 @@
 
 _Généré par `tools/gen_localization.py`._
 
-358 textes modifiés, dont 242 noms.
+359 textes modifiés, dont 243 noms.
 
 Noms officiels conservés car ils ont encore leur page sur le wiki : Uelibloom Brick Wall, Hide of Astrum Deus, Uelibloom Brick, Realm Ravager, going rogue, goes rogue, gone rogue, went rogue, go rogue.
 
@@ -54,6 +54,7 @@ Noms officiels conservés car ils ont encore leur page sur le wiki : Uelibloom B
 | `Items.Weapons.Ranged.ChromaticEruption.DisplayName` | Chromatic Eruption | Elemental Eruption |
 | `Items.Ammo.CinderArrow.DisplayName` | Cinder Arrow | Napalm Arrow |
 | `Items.Accessories.CleansingJelly.DisplayName` | Cleansing Jelly | Mana Jelly |
+| `NPCs.CloudElemental.DisplayName` | Cloud Elemental | Aether Valkyrie |
 | `NPCs.CrimulanPaladin.DisplayName` | Crimulan Paladin | Crimulan Slime God |
 | `NPCs.SplitCrimulanPaladin.DisplayName` | Crimulan Paladin | Crimulan Slime God |
 | `Items.Accessories.CrushingEgo.DisplayName` | Crushing Ego | Dimensional Soul Artifact |

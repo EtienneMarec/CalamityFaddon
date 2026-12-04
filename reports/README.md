@@ -8,14 +8,14 @@ _Généré par `tools/wiki_index.py`, ne pas éditer à la main._
 | content | 3626 |
 | changelog | 222 |
 | contenu correspondant à Calamity | 1365 |
-| contenu officiel renommé (via redirection) | 155 |
+| contenu officiel renommé (via redirection) | 157 |
 | pages regroupant plusieurs objets officiels | 76 |
-| officiel ou renommé avec stats divergentes | 814 |
-| contenu inconnu de Calamity avec infobox | 1494 |
-| dont avec sprite trouvé | 1391 |
+| officiel ou renommé avec stats divergentes | 818 |
+| contenu inconnu de Calamity avec infobox | 1492 |
+| dont avec sprite trouvé | 1389 |
 | pages marquées addon / fantag | 778 |
 | pages de wiki/ modifiées ou créées par rapport au Fandom | 574 |
-| **pages implémentées dans le mod** | **1408** |
+| **pages implémentées dans le mod** | **1407** |
 
 ## Types d'infobox (contenu nouveau)
 
@@ -26,11 +26,11 @@ _Généré par `tools/wiki_index.py`, ne pas éditer à la main._
 | Covering | 124 |
 | Block | 113 |
 | Debuff | 65 |
-| Boss | 62 |
+| Boss | 61 |
 | Potion | 60 |
 | Enemy | 58 |
 | Tool | 56 |
-| Flying Enemy | 33 |
+| Flying Enemy | 32 |
 | NPC | 27 |
 | Furniture | 26 |
 | ? | 24 |

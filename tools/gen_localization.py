@@ -179,7 +179,9 @@ def main():
     # « The Magnificent Lightning Avian »), mais ses objets gardent le leur (Dragonfolly Mask...) : seul le nom de la classe
     for title, classes in glossary.get("nameOnly", {}).items():
         for cls in ([classes] if isinstance(classes, str) else classes):
-            key = by_class.get(cls)
+            # « NPCs.CloudElemental » : clé exacte (le buff Cloud Elemental porte la même classe)
+            key = f"Mods.CalamityMod.{cls}.DisplayName" if "." in cls else by_class.get(cls)
+            key = key if key in strings else None
             if not title.startswith("_") and key:
                 changed[key] = (strings[key], title)
 

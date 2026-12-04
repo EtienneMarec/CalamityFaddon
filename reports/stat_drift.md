@@ -28,6 +28,7 @@ _Généré par `tools/wiki_index.py`._ Comparaison des champs d'infobox avec les
 | Aero Slime | AeroSlime | life | 50 | 75 |
 | Aero Slime | AeroSlime | defense | 10 | 6 |
 | Aestheticus | Aestheticus | damage | 8 | 11 |
+| Aether Valkyrie | CloudElemental | life | 10000 | 6000 |
 | Aether's Whisper | AethersWhisper | damage | 504 | 600 |
 | Aetherflux Cannon | AetherfluxCannon | damage | 247 | 315 |
 | Aetherflux Cannon | AetherfluxCannon | mana | 8 | 7 |
@@ -196,6 +197,7 @@ _Généré par `tools/wiki_index.py`._ Comparaison des champs d'infobox avec les
 | Brimrose Staff | BrimroseStaff | damage | 20 | 45 |
 | Brimrose Staff | BrimroseStaff | mana | 14 | 12 |
 | Brimstone Crate | BrimstoneCrate | use | 14 | 15 |
+| Brimstone Elemental | BrimstoneElemental | life | 41000 | 30000 |
 | Brimstone Fury | BrimstoneFury | damage | 39 | 21 |
 | Brimstone Sword | BrimstoneSword | damage | 100 | 70 |
 | Brimstone Sword | BrimstoneSword | velocity | 20 | 10 |
@@ -1304,6 +1306,8 @@ _Généré par `tools/wiki_index.py`._ Comparaison des champs d'infobox avec les
 | The Last Mourning | TheLastMourning | damage | 360 | 600 |
 | The Maelstrom | TheMaelstrom | damage | 397 | 550 |
 | The Maelstrom | TheMaelstrom | use | 46 | 45 |
+| The Magnificent Lightning Avian | Dragonfolly | life | 158500 | 150000 |
+| The Magnificent Lightning Avian | Dragonfolly | damage | 160 | 80 |
 | The Microwave | TheMicrowave | damage | 65 | 111 |
 | The Mutilator | TheMutilator | damage | 483 | 1005 |
 | The Mutilator | TheMutilator | use | 17 | 30 |
@@ -1394,6 +1398,7 @@ _Généré par `tools/wiki_index.py`._ Comparaison des champs d'infobox avec les
 | Ultra Liquidator | UltraLiquidator | critical | 34 | 30 |
 | Undine's Retribution | UndinesRetribution | damage | 30 | 44 |
 | Universal Genesis | UniversalGenesis | damage | 192 | 180 |
+| Universe Splitter | UniverseSplitter | damage | 18000 | 9000 |
 | Unsafe Eutrophic Sand Wall | EutrophicSandWall | use | 14 | 15 |
 | Urchin Mace | UrchinMace | damage | 20 | 15 |
 | Urchin Stinger | UrchinStinger | damage | 17 | 13 |

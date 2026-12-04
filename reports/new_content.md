@@ -937,7 +937,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Waterlogged — pas de sprite
 - [ ] Webbed — pas de sprite
 
-## Boss (62)
+## Boss (61)
 
 - [x] Acidsighter
 - [ ] Aetherial Guardian, Olistene — addon: Deimos, the Starborn Princess
@@ -984,7 +984,6 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] The Derellect — addon: Calamity: Community Remix
 - [x] The Forbidden Lantern — addon: Calamity: Tales of the Aquatic
 - [x] The Inventors — addon: Community Content Remix
-- [x] The Magnificent Lightning Avian
 - [ ] The Rot — addon: Fargo’s Souls DLC (Fargo Souls Mod x Calamity), Catalyst
 - [ ] The Scrapyard Ensemble — pas de sprite; stub
 - [ ] The Sludge
@@ -1185,9 +1184,8 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Wulfrum Hammer
 - [ ] XO-Tell — addon: Calamity: Distorted Memories
 
-## Flying Enemy (33)
+## Flying Enemy (32)
 
-- [x] Aether Valkyrie
 - [ ] Angery Flame
 - [x] Aquatic Seeker
 - [x] Astral Head

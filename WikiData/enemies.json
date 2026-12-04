@@ -22,26 +22,6 @@
    "night": false
   },
   {
-   "name": "AetherValkyrie",
-   "displayName": "Aether Valkyrie",
-   "page": "Aether Valkyrie.txt",
-   "width": 120,
-   "height": 156,
-   "frames": 1,
-   "ai": "flier",
-   "life": 10000,
-   "damage": 38,
-   "defense": 18,
-   "knockBackResist": 0.05,
-   "money": 15000,
-   "debuff": "Electrified",
-   "debuffSeconds": 3,
-   "zones": [],
-   "hardmode": false,
-   "postml": false,
-   "night": false
-  },
-  {
    "name": "AngryDog",
    "displayName": "Angry Dog",
    "page": "Angry Dog.txt",
