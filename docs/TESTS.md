@@ -1956,6 +1956,14 @@ Lot du 04/12 (114) : Flame Cube, Exo Box, Plague Station
 - [ ] (lot 120) Slime God (les deux slimes et le noyau) et Cataclysm de Calamitas : faiblesses et résistances affichées ;
       Cataclysm de Calamitas et de Supreme Calamitas : affinités différentes
 
+## 147. Lot du 04/12 (121) : Plague Emperor
+
+`/wikispawn Plague Emperor` (Jungle, après le Moon Lord)
+
+- [ ] Immobile, sans dégâts de contact ; des Plague Seekers tournent autour et attaquent les ennemis proches qui ne sont
+      pas de la Peste ; s'approcher à 10 blocs ou le frapper : il s'illumine en vert, les Seekers foncent sur le joueur,
+      Plague Bees et roquettes à tête chercheuse ; Plague au contact ; butin (Luminite Bar, Plague Cell Canister...)
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (04/12) **Noms vandalisés des boss officiels** : les infobox de The Slime God nomment ses slimes « Red mothafucka »,

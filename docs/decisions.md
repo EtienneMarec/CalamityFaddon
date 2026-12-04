@@ -5261,6 +5261,20 @@ dans un monde Crimson (pages).
   (Cheat Sheet). Pas les blocs d'anciennes versions (« Historical » : Frigid Bar, Cryoglass Brick) ni les tuiles à effet
   (Steam Geyser, Field Generator).
 
+### Plague Emperor (04/12, `Content/NPCs/PlagueEmperor/PlagueEmperor.cs`)
+
+- Classe dédiée à la place de l'ennemi générique (qui marchait sans attaquer) ; les deux modes. Valeurs de l'infobox,
+  sbires de la section Summons (Plague Seeker, Plague Bee). Butin et éléments par le nom (WikiLoot, ElementData).
+- **[choix]** Apparition : Jungle après le Moon Lord, poids 0,01, un seul à la fois. Immobile ; 1 Seeker par seconde
+  (10 au plus) qui tourne autour de lui et attaque les ennemis non « de la Peste » à moins de 10 blocs (dégâts du
+  Seeker + Plague 2 s, deux fois par seconde au plus ; sans dégâts au joueur tant qu'il est calme). En colère (joueur
+  à moins de 10 blocs ou coup reçu) : Seekers sur le joueur (9 px/image, virage doux), 1 Plague Bee toutes les 2,5 s
+  (6 au plus, 5 px/image), 1 roquette toutes les 1,7 s ; il se calme si le joueur meurt ou s'éloigne à plus de 250 blocs.
+  « De la Peste » : ces trois PNJ et les PNJ de Calamity dont l'espace de noms contient « Plague ».
+- **[technique]** Roquettes = PlagueHomingMissile de The Plaguebringer Goliath (140 / 280 dégâts) ; yeux allumés =
+  sprite repassé en vert qui pulse ; Seeker = sprite du Microbial Cluster (image de la page) agrandi × 1,5, Bee =
+  Plaguenade Bee × 1,6.
+
 ### Flame Cube (04/12, `Content/Items/Mounts/FlameCube.cs`)
 
 - Forme exhumée de l'Exo Box (Brimstone Locus, liste Exhume déjà en place) ; les deux modes. Brimthrone : chaise volante,

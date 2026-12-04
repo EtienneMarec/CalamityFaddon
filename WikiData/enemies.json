@@ -1280,28 +1280,6 @@
    "night": false
   },
   {
-   "name": "PlagueEmperor",
-   "displayName": "Plague Emperor",
-   "page": "Plague Emperor.txt",
-   "width": 262,
-   "height": 274,
-   "frames": 1,
-   "ai": "fighter",
-   "life": 420000,
-   "damage": 0,
-   "defense": 40,
-   "knockBackResist": 0.0,
-   "money": 400000,
-   "debuff": "Plague",
-   "debuffSeconds": 2,
-   "zones": [
-    "jungle"
-   ],
-   "hardmode": true,
-   "postml": true,
-   "night": false
-  },
-  {
    "name": "PrimalAspid",
    "displayName": "Primal Aspid",
    "page": "Primal Aspid.txt",

@@ -10924,6 +10924,18 @@ NPCs: {
 			Graveyard1: "I like these undead fellows, they have holes in their bodies just like me!"
 		}
 	}
+
+	PlagueEmperor: {
+		DisplayName: Plague Emperor
+	}
+
+	PlagueSeeker: {
+		DisplayName: Plague Seeker
+	}
+
+	PlagueBee: {
+		DisplayName: Plague Bee
+	}
 }
 
 Proficiency: {

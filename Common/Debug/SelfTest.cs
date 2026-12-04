@@ -1432,6 +1432,11 @@ namespace CalamityFandom.Common.Debug
                 && !cloneRow.SequenceEqual(scalRow), "Cataclysm de Calamitas et de Supreme Calamitas : éléments distincts");
             Expect(WikiNames.FindNPCs("Supreme Catastrophe", new[] { "class:CalamityMod/SupremeCatastrophe" }).SequenceEqual(new[] { ModContent.NPCType<CalamityMod.NPCs.SupremeCalamitas.SupremeCatastrophe>() }),
                 "alias class: résolu sur un seul PNJ");
+            // Plague Emperor (04/12) : classe dédiée (plus l'ennemi générique), butin et éléments par le nom, ses deux sbires
+            int emperor = ModContent.NPCType<Content.NPCs.PlagueEmperor.PlagueEmperor>();
+            Expect(WikiNames.FindNPCs("Plague Emperor").SequenceEqual(new[] { emperor }), "Plague Emperor : un seul PNJ de ce nom");
+            Expect(Drops(emperor, "Luminite Bar") && Drops(emperor, "Plague Cell Canister"), "Plague Emperor : butin du wiki");
+            Expect(new[] { "Plague Emperor", "Plague Seeker", "Plague Bee" }.All(t => !ElementData.UnresolvedNPCs.Contains(t)), "Plague Emperor, Seeker, Bee : éléments");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");
