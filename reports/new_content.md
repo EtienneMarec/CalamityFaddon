@@ -473,7 +473,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Yanmei's Knife
 - [x] Zweihandromeda
 
-## Crafting material (149)
+## Crafting material (150)
 
 - [x] Absolute Gel
 - [x] Absolute Spirit Essence
@@ -516,6 +516,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Crystal of the Dryad — addon: Calamity: Community Remix
 - [x] Crystal of the Wicked — addon: Calamity: Community Remix
 - [x] Crystallite
+- [x] Deep Brie — pas de sprite
 - [x] Demonic Bone Ash
 - [x] Desert Feather
 - [x] Diamond Dust
@@ -1237,7 +1238,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Snowman
 - [ ] Soul of the Eternal Intellect of Infinite Verboten Knowledge — pas de sprite; addon: Deimos, the Starborn Princess
 - [x] Starborn Princess — addon: Deimos, the Starborn Princess, Calamity Loot Swap
-- [ ] The Big Cheese
+- [x] The Big Cheese
 - [x] The General — addon: Apotheosis and Friends, Calamity: Community Remix, Catalyst
 - [ ] The Observer — pas de sprite
 - [ ] The True Jewel — addon: Calamity: Tales of the Aquatic

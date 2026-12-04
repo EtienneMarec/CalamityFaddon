@@ -1889,6 +1889,18 @@ Lot du 04/12 (90) : Martian Distress Beacon (après avoir vaincu The Starborn Mo
       colonne, coins, trou au milieu d'un mur de blocs ; les côtés collés à un autre bloc du même type n'en ont pas ;
       pentes et demi-blocs s'affichent sans trou (Brinerack et Baronsand du Baron Strait aussi, `/wikievent baron strait`)
 
+## 139. Lot du 04/12 (109) : The Big Cheese
+
+`/wikigive Cheese, Deep Brie, Gouda Job` puis `/wikispawn The Big Cheese`
+
+- [ ] Calamity++ : jeter un Cheese dans l'eau de la couche la plus profonde de l'Abyss (Voidstone) : il devient du Deep
+      Brie (même nombre, poussière bleue) ; avec 5 Deep Brie sur soi et une maison libre, The Big Cheese emménage
+- [ ] Full Fandom : pas de Deep Brie (le Cheese ne change pas), The Big Cheese ne vient jamais (seulement par commande)
+- [ ] PNJ : nom parmi Max, Alfa, Zech, Wallace, Colby, James, Jack, Gromit, Jeff, dave. ; bruit de bouche quand on le frappe ;
+      répliques selon la Party Girl, la nuit (après Astrum Aureus), pluie, orage, vent, Blood Moon, fête, cimetière
+- [ ] Boutique : Cheese 5 or ; Deep Brie 3 or seulement dans l'Abyss (Calamity++) ; Gouda Job 40 or après la Boss Rush
+      (infobulle « it's a job that's a gouda job... ») ; se défend à l'épée (80 dégâts) contre les ennemis proches
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (03/12) **Town Slimes** : la page dit « three / {{fantag}} six » sans dire lesquels sont d'un addon. Les six sont
@@ -1973,6 +1985,9 @@ Lot du 04/12 (90) : Martian Distress Beacon (après avoir vaincu The Starborn Mo
 - [ ] (04/12) **Route de la viande** (Crabulon intoxiqué) : faite dans les deux modes, avec `/wikimeat` pour la tester
       (les 2 147 483 647 Delicious Meat sont impossibles à réunir). Le remplacement des Yharic Delight par de la Meat
       (Notes) seulement en Full Fandom. Autre possibilité : la route en Full Fandom seulement.
+- [ ] (04/12) **The Big Cheese** : fait avec la proposition A de OBJETS_CITES (Deep Brie en Calamity++ seulement, donc pas
+      de Big Cheese en Full Fandom) ; pas de Culturing ni d'objet Cheese Cutters (pas d'image) ; deux répliques écartées
+      (« WHAT THE F... », parodie de Kraft). A ou B ?
 - [ ] (04/12) **Garon** : le Delicious Worm (invocation) n'a pas de page : fait en Calamity++ seulement, donc Garon ne
       s'invoque pas en Full Fandom (OBJETS_CITES : A appliqué, ou B = Delicious Worm dans les deux modes) ; Taming proposé (10
       Delicious Meat jetées sur lui) ; pas de condition « après The Devourer of Gods » (la page dit « intended ») ; Dragon

@@ -1,0 +1,17 @@
+{{Calamity++ only}}
+{{item infobox
+| type = Crafting material
+| stack = 9999
+| rare = 3
+| tooltip = Cheese that has sat at the very bottom of the Abyss<br/>The Big Cheese would love to meet whoever carries five of these
+| sell = {{value|0|0|30}}
+| hardmode = yes
+| postml = yes
+}}
+
+'''Deep Brie''' is a Godseeker Mode material obtained by throwing [[Cheese]] into the bottom layer of the [[Abyss]]: the Cheese turns into the same amount of Deep Brie once it sinks there. Having at least 5 Deep Brie in the inventory allows [[The Big Cheese]] to move in, who then sells it for {{gc|3}} while the player is in the Abyss.
+
+{{Master Template Consumables
+| show-main = yes
+| show-material = yes
+}}

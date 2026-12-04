@@ -1367,6 +1367,12 @@ namespace CalamityFandom.Common.Debug
             }
             Expect(Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == WikiRecipes.ResolveItem("Ogscule")
                 && r.requiredItem.Any(i => i.type == WikiRecipes.ResolveItem("Ogsculian Burrower Banner"))), "Ogscule : recette du wiki avec l'Ogsculian Burrower Banner");
+            // The Big Cheese (04/12) : PNJ trouvé par son nom ; Deep Brie (Calamity++ seulement) ; Gouda Job
+            int bigCheese = ModContent.NPCType<Content.NPCs.BigCheese.TheBigCheese>();
+            Expect(WikiNames.FindNPCs("The Big Cheese").Contains(bigCheese) && ContentSamples.NpcsByNetId[bigCheese].townNPC, "PNJ The Big Cheese");
+            int brie = ModContent.ItemType<Content.NPCs.BigCheese.DeepBrie>();
+            Expect(WikiRecipes.ResolveItem("Deep Brie") == brie && FullFandomHiding.HiddenItems.Contains(brie) == FandomMode.IsFull, "Deep Brie : Calamity++ seulement");
+            Expect(WikiRecipes.ResolveItem("Gouda Job") == ModContent.ItemType<Content.NPCs.BigCheese.GoudaJob>(), "Gouda Job");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");

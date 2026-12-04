@@ -161,6 +161,8 @@ de la Galileo Gladius (`CrescentMoonProj`), lames de Cosmic Shiv, Galileo Gladiu
 - **Masques et trophées des boss du mod** (04/12, `tools/gen_trophies.py`) : planches de tête et tuiles 3 × 3 générées depuis les icônes du wiki (aucune image portée ou posée) ; à redessiner si possible. Sans aucun sprite : Cumulomenace, Dihydrogen (Monoxide), Empyreon, Grand Thunder Cnidrion, Magnificent Lightning Avian, Sigmund.
 - [ ] **Profaned Birb** (PNJ, 04/12) : idem (image 41×28 répétée ; tête = icône de carte).
 - [ ] **Wet Rat** (PNJ, 04/12) : idem (image 30×18 du wiki répétée ; tête = l'image entière).
+- [ ] **The Big Cheese** (PNJ, 04/12) : image fixe du wiki répétée sur 25 images ; arme Cheese Cutters (image de la
+      Cutlass) ; **Deep Brie** (image du Cheese teintée de bleu).
 - [ ] **Zeratros** (PNJ, 04/12) : même cas que The Turtle et Arc ci-dessous (image fixe répétée sur 25 images ; tête = icône de carte).
 - [ ] **The Turtle** et **Arc** (PNJ, 03/12) : comme The General, une image fixe du wiki répétée sur 25 images
       (`Content/NPCs/Lot1203Town/`).

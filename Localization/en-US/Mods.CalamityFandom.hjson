@@ -7116,6 +7116,20 @@ Items: {
 		DisplayName: Delicious Worm
 		Tooltip: Something big in the Baron Strait would love a bite
 	}
+
+	DeepBrie: {
+		DisplayName: Deep Brie
+		Tooltip:
+			'''
+			Cheese that has sat at the very bottom of the Abyss
+			The Big Cheese would love to meet whoever carries five of these
+			'''
+	}
+
+	GoudaJob: {
+		DisplayName: Gouda Job
+		Tooltip: it's a job that's a gouda job... pretty scary word isn't it
+	}
 }
 
 Projectiles: {
@@ -10862,6 +10876,38 @@ NPCs: {
 		Bestiary: The loyal guardian of the Dark Sea. Incredibly fast and deadly, it charges relentlessly and fills the strait with acid and fish.
 		Phase2: The air is getting fishier around you.
 		Truce: Garon catches the scent of the meat and calms down...
+	}
+
+	TheBigCheese: {
+		DisplayName: The Big Cheese
+
+		Dialogue: {
+			Any0: "Cheesed to meet you!"
+			Any1: "What? No, I'm not deaf."
+			Any2: "There's more cheese to choose than I can see."
+			Any3: "Y'know, there sure are a lot of cheeses in the world!"
+			Any4: "I wish I could fly?"
+			Any5: "I'm not dabbing, I'm looking on the ground for cheese!"
+			Any6: "Cheese, amiright?"
+			PartyGirl: "{0} once served me the worst cheese platter I've ever tasted. I've never forgiven her since."
+			Night0: "I've heard that occasionally pieces of cheese fall from the heavens! I'd love to try some if you find any."
+			Night1: "Nighttime is a good time to focus on making cheese."
+			Rain0: "I hate the rain, it makes me all moldy..."
+			Rain1: "Moisture and darkness is the enemy of cheesemakers everywhere."
+			Storm0: "I've seen cheddar weather than this."
+			Storm1: "Why so bleu? Is it the dreary weather today?"
+			Windy0: "The wind feels nice whistling through my holes!"
+			Windy1: "'Breeze' rhymes with 'cheese', but I can't think of a suitable pun here..."
+			BloodMoon0: "Heyy, watch where you're going or I might just use your organs as a petri dish."
+			BloodMoon1: "I'm not really feeling it tonight, pretend I told you a cheese pun."
+			BloodMoon2: "Whatever I'm doing right now is nacho business."
+			BloodMoon3: "Blood moon, tonight? You've Gouda be kidding me!"
+			BloodMoon4: "A blood moon?! This can't brie!"
+			Party0: "I've come down with a queso party fever!"
+			Party1: "If only there was a cheese after-party..."
+			Graveyard0: "These zombie chaps know the true value of fermentation!"
+			Graveyard1: "I like these undead fellows, they have holes in their bodies just like me!"
+		}
 	}
 }
 

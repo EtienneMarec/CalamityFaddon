@@ -4909,6 +4909,21 @@ Pages Crabulon (Spawn, « In Delicious Meat Ending route », Notes, Quotes) et D
 - **[choix]** Répliques dans le chat en bleu. Les deux modes : arrivée (1 % de chances le 1er avril : la publicité), 75 %,
   défaite ; Full Fandom : attaqué (fin de la phase passive), laissé tranquille (départ), seconde phase (enfouissement).
 
+### The Big Cheese (04/12, `Content/NPCs/BigCheese/`)
+
+- Pages The Big Cheese, Cheese (Notes), Gouda Job, Town NPCs : PNJ vendeur (500 000 PV, 60 de défense, recul 20 %),
+  arrive avec 5 Deep Brie dans l'inventaire d'un joueur ; Cheese jeté dans la couche la plus profonde de l'Abyss → Deep
+  Brie ; boutique Cheese 5 or, Deep Brie 3 or (Abyss), Gouda Job 40 or (après la Boss Rush) ; noms et répliques de la page.
+- [choix] Deep Brie (sans page, Calamity++ seulement, proposition A de OBJETS_CITES, page écrite dans notre wiki) :
+  matériau, rareté 3 et 30 pièces d'argent, image du Cheese teintée de bleu ; « couche la plus profonde » = Cheese dans
+  l'eau avec au moins 20 Voidstone à moins de 10 blocs (bloc de la couche 4 de Calamity), vérifié toutes les 30 images.
+  En Full Fandom, The Big Cheese n'arrive donc jamais.
+- [choix] Défense : coups d'épée de 80 dégâts, recul 6, image de la Cutlass (Cheese Cutters sans image ni page) ;
+  l'objet Cheese Cutters n'est pas fait.
+- [choix] Répliques écartées : « WHAT THE FUCK???? » (Blood Moon) et « Buy Jraft mac n' cheese. » (parodie de marque).
+- [choix] Gouda Job : objet sans effet (la page n'a qu'une phrase, reprise en infobulle), rareté violette, empilable.
+- Pas faits : le Culturing (mini-jeu sans page) et ses fromages (Emmental Alloy, Charcoal Cheddar, Blue Cheese).
+
 ### Bannières des ennemis du mod (04/12, `Content/Items/WikiBanners.cs`, `tools/gen_banners.py`)
 
 - Page Banners : infobox commune (rare 1, 2 pièces d'argent, use 14, 1 × 3, « Nearby players get a bonus against: »),
