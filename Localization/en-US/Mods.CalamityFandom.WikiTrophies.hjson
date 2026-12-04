@@ -24,6 +24,11 @@
 		DisplayName: Derellect Trophy
 		Tooltip: ""
 	}
+	GaronTrophy:
+	{
+		DisplayName: Garon Trophy
+		Tooltip: ""
+	}
 	GoozmaTrophy:
 	{
 		DisplayName: Goozma Trophy

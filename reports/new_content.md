@@ -955,7 +955,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Dihydrogen Monoxide
 - [x] Empyreon — addon: Deimos, the Starborn Princess
 - [ ] Fatal Circuit — pas de sprite
-- [ ] Garon — addon: Calamity: Community Remix
+- [x] Garon — addon: Calamity: Community Remix
 - [ ] Godseeker, Yharim — stub; addon: Calamity: Community Remix, Calamity: Community Remix
 - [x] Goozma — addon: Fargo’s Souls DLC (Fargo Souls Mod x Calamity)
 - [ ] Goozmageldon — pas de sprite
@@ -1499,6 +1499,17 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Reinforced Noctiplate Wall — addon: Calamity: Tales of the Aquatic
 - [x] Reinforced Redplate Wall — addon: Calamity: Tales of the Aquatic
 
+## Bait (8)
+
+- [x] Arctic Lacewing
+- [x] Crocodile Herring — addon: Calamity: Community Remix
+- [x] Delicious Worm — pas de sprite
+- [x] Gullet Worm
+- [x] Minnows Prime — addon: Calamity: Community Remix
+- [x] Scaly Foot Snail
+- [x] Shimmer Skimmer
+- [x] Snow Fly
+
 ## Critter (7)
 
 - [x] Aerbunny
@@ -1508,16 +1519,6 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Enchanted Jellyfish — addon: Calamity: Tales of the Aquatic
 - [x] Phyg
 - [x] Weaverbug — addon: Calamity: Tales of the Aquatic
-
-## Bait (7)
-
-- [x] Arctic Lacewing
-- [x] Crocodile Herring — addon: Calamity: Community Remix
-- [x] Gullet Worm
-- [x] Minnows Prime — addon: Calamity: Community Remix
-- [x] Scaly Foot Snail
-- [x] Shimmer Skimmer
-- [x] Snow Fly
 
 ## Buff (6)
 

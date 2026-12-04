@@ -4904,6 +4904,28 @@ Pages Crabulon (Spawn, « In Delicious Meat Ending route », Notes, Quotes) et D
 - **[choix]** Répliques dans le chat en bleu. Les deux modes : arrivée (1 % de chances le 1er avril : la publicité), 75 %,
   défaite ; Full Fandom : attaqué (fin de la phase passive), laissé tranquille (départ), seconde phase (enfouissement).
 
+### Garon (04/12, `Content/NPCs/Garon/`)
+
+- Page Garon (infobox, Spawn, Behavior, Expert, Revengeance, Death) : boss du Baron Strait pêché avec un Delicious Worm ;
+  {{dv|1 085 000|1 736 000|2 080 000}} PV, 90 de défense, 22 % de réduction ; dégâts de chaque attaque de l'infobox ; Dragon
+  Acid 3 s (5 s Fishnado, 7 s Garnado) ; piliers d'arène à {{dv|218,75||187,5}} blocs, hauteur d'enrage 660 (555 Rev),
+  enrage = beaucoup plus vite et dégâts x5 ; Delicious Meat : trêve de 5 s une fois par combat (invulnérables, 5 % de vie
+  rendus) ; seuils des sous-phases de la page ; anneau d'Acid Bombs à la mort. Mêmes règles dans les deux modes.
+- [choix] Attaques simplifiées en 9 types : charge (vitesse selon la distance), charge lente, charge rapide (1 s de
+  préparation, réduction de 40 %, vitesse x2), ligne de 9 Acid Bombs, tornades (Fishnado / Garnado), bullet hell en cercle
+  (24 tirs par anneau avec une ouverture de 2 à 4, étoile à 5 branches en sous-phases 3 et 6), anneau d'Acid Dust à
+  retardement, éventail de 7 tirs pour le « Gun », vol horizontal (mur de Fish Dust ou Acidballs). Ordre des attaques de
+  chaque sous-phase d'après la page ; Death : délais x0,75 et départ en sous-phase 2 et 5 ; enrage x1,6 en vitesse ; piliers :
+  {{dv|600|900|1000|1100}} dégâts au contact (« massive damage ») ; Garnado de la phase 2 x1,4 et 10 s (« smaller, longer ») ;
+  musique Boss 4 ; Fishnado = image du Sharknado de Terraria teintée de vert, Acid Dust / Acidballs / tornades en poussière.
+- [choix] Dragon Acid (sans page, infobulle de l'infobox) : -20 PV/s, -15 % de vitesse, icône du Venom.
+- [choix] Delicious Worm (sans page, Calamity++ seulement, page écrite dans notre wiki) : appât 50 %, Master Bait + Delicious
+  Meat au Cooking Pot ; image du Master Bait teintée. Pas de condition « après The Devourer of Gods » pour la pêche.
+- [technique] La trêve est vue par l'animation d'utilisation de la Delicious Meat (synchronisée en multijoueur).
+- [choix, à valider] Taming (absent de la page) : lui faire manger 10 Delicious Meat jetées sur lui.
+- Garon Trophy : sprite du wiki, ajouté aux trophées générés (Content/Items/WikiTrophies.cs).
+- Pas faits : les armes et objets du butin sans page (OBJETS_CITES), Garon Mask (sans sprite), sac de trésor.
+
 ### Baron Strait (04/12, `Content/Biomes/BaronStrait.cs`)
 
 - Page : biome de Hardmode créé quand Duke Fishron passe le bord du monde, qui recouvre aussitôt tout l'Océan ; grands

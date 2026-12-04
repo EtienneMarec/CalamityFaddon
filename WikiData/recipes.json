@@ -23732,6 +23732,31 @@
    "page": "Recipes_Condenser_Register.txt"
   },
   {
+   "result": "Delicious Worm",
+   "amount": 1,
+   "stations": [
+    "Cooking Pot"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Master Bait"
+     ],
+     "stack": 1
+    },
+    {
+     "items": [
+      "Delicious Meat"
+     ],
+     "stack": 1
+    }
+   ],
+   "page": "Recipes_Cooking Pot_register.txt",
+   "modes": [
+    "plus"
+   ]
+  },
+  {
    "result": "Bacon",
    "amount": 1,
    "stations": [

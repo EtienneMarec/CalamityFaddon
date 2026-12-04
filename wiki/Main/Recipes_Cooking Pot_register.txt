@@ -4,6 +4,12 @@
 
 -->{{recipes/register
 | station = Cooking Pot
+| result = {{mode||Delicious Worm}} | amount = 1
+| Master Bait | 1
+| Delicious Meat | 1
+}}<!--
+-->{{recipes/register
+| station = Cooking Pot
 | result = Bacon | amount = 1
 | Piggy (item) | 1
 }}<!--

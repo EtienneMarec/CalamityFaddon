@@ -191,6 +191,9 @@ namespace CalamityFandom.Common.Taming
             // [choix, à valider] Supreme Cryogen (absent de la page Taming) : le mener dans l'Underworld (le dieu des Cryogen fond)
             Add(Content.NPCs.SupremeCryogen.SupremeCryogen.TamingKey, 180, 2, ModContent.NPCType<Content.NPCs.SupremeCryogen.SupremeCryogen>(),
                 ModContent.NPCType<Content.NPCs.SupremeCryogen.SupremeCryogenShard>());
+            // [choix, à valider] Garon (absent de la page Taming) : lui faire manger 10 Delicious Meat jetées sur lui (la viande
+            // le calme déjà pendant le combat, page Garon). Content/NPCs/Garon/Garon.cs
+            Add(Content.NPCs.Garon.Garon.TamingKey, Content.NPCs.Garon.Garon.TamingMeat, 2, ModContent.NPCType<Content.NPCs.Garon.Garon>());
             // [choix, à valider] Oxygen (absent de la page Taming) : le mener dans la forêt en surface (« air frais »)
             Add(Content.NPCs.Oxygen.Oxygen.TamingKey, 180, 1, ModContent.NPCType<Content.NPCs.Oxygen.Oxygen>());
             // [choix, à valider] Pathogen (absent de la page Taming) : rester près de la Nurse (« vaccin »)

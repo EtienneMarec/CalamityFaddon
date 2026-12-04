@@ -7111,6 +7111,11 @@ Items: {
 			'''
 		RightClick: this soul is special a green esscence you feel
 	}
+
+	DeliciousWorm: {
+		DisplayName: Delicious Worm
+		Tooltip: Something big in the Baron Strait would love a bite
+	}
 }
 
 Projectiles: {
@@ -8615,6 +8620,26 @@ Projectiles: {
 	SupremeIceShard: {
 		DisplayName: Ice Shard
 	}
+
+	GaronAcidBomb: {
+		DisplayName: Acid Bomb
+	}
+
+	AcidDust: {
+		DisplayName: Acid Dust
+	}
+
+	GaronAcidball: {
+		DisplayName: Garon Acidball
+	}
+
+	AcidTornado: {
+		DisplayName: Acid Tornado
+	}
+
+	Fishnado: {
+		DisplayName: Fishnado
+	}
 }
 
 Stamina.Gauge: Stamina: {0}/{1}
@@ -9520,6 +9545,11 @@ Buffs: {
 		Crystal: Thanks to the Soul Crystal becoming purified, the blessing has become even more powerful!
 		CrystalDefiled: The Soul Crystal is too defiled to even remotely affect this blessing...
 		CrystalHalf: The Soul Crystal is still too defiled to empower this blessing...
+	}
+
+	DragonAcid: {
+		DisplayName: Dragon Acid
+		Description: Losing life, reduced movement speed
 	}
 }
 
@@ -10825,6 +10855,13 @@ NPCs: {
 
 	SupremeCryogenShard: {
 		DisplayName: Supreme Cryogen's Shard
+	}
+
+	Garon: {
+		DisplayName: Garon
+		Bestiary: The loyal guardian of the Dark Sea. Incredibly fast and deadly, it charges relentlessly and fills the strait with acid and fish.
+		Phase2: The air is getting fishier around you.
+		Truce: Garon catches the scent of the meat and calms down...
 	}
 }
 

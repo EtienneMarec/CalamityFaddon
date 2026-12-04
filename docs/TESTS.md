@@ -1839,6 +1839,33 @@ Lot du 04/12 (90) : Martian Distress Beacon (après avoir vaincu The Starborn Mo
 - [ ] Dans le biome : nom « Baron Strait », musique de l'Océan ; rien d'autre (« no functional purpose »)
 - [ ] En vrai : Duke Fishron qui arrive à moins de 45 blocs du bord du monde crée le biome de ce côté (une fois par côté)
 
+## 136. Lot du 04/12 (106) : Garon
+
+`/wikispawn Garon`
+
+`/wikigive Delicious Worm, Delicious Meat, Garon Trophy`
+
+- [ ] Calamity++ : Delicious Worm (appât 50 %) au Cooking Pot (Master Bait + Delicious Meat) ; pêcher avec dans le Baron
+      Strait (`/wikievent baron strait`) fait venir Garon ; Full Fandom : pas de Delicious Worm (Garon par commande)
+- [ ] Arrivée : rugissement, deux piliers d'acide verts à 218,75 blocs de chaque côté (187,5 en Revengeance) : les toucher
+      fait très mal (+ Dragon Acid) ; en sortir ou monter à plus de 660 blocs (555 Rev) : Garon rougit, va 1,6 fois plus
+      vite et fait 5 fois plus de dégâts
+- [ ] Sous-phase 1 : 2 charges, ligne de 9 Acid Bombs (lentes puis accélèrent, suivent mal), charge, charge rapide (1 s
+      immobile + rugissement, 40 % de réduction de dégâts, puis deux fois plus vite), 2 Acid Tornadoes en diagonale qui
+      deviennent des Fishnadoes au sol ou après 1 s
+- [ ] Sous-phases 2 et 3 (75 % / 62,5 % en normal) : bullet hell en cercle au-dessus du joueur (anneaux d'Acid Dust avec
+      ouvertures, en étoile en sous-phase 3, pas de dégâts au contact), anneau d'Acid Dust qui file vers l'ancienne position
+      du joueur, tornade qui suit le joueur (Garnado sur lui), éventails de 7 tirs (« Gun »)
+- [ ] Phase 2 sous 55 % (« The air is getting fishier around you. ») : grosse tornade, mur de Fish Dust en vol horizontal,
+      Acidballs qui tombent et relancent 3 boules ; sous-phases 5 et 6 (27,5 % / 13,8 %) : charges rapides, téléportations
+      avant les charges en 6 ; Expert : 3 grands anneaux d'Acid Dust au début des sous-phases 4 à 6 ; Revengeance : 7e
+      sous-phase (11 %) téléportation sur le côté, 2 charges rapides, bullet hell
+- [ ] Manger une Delicious Meat pendant le combat : message, 5 s où Garon et les joueurs sont invulnérables, il ne fait
+      rien et regagne 5 % de sa vie ; une seule fois par combat
+- [ ] Mort : anneau de 24 Acid Bombs qui s'éloignent puis explosent ; butin de l'infobox (Garon Scale Fragment, Drew's Fins,
+      Omega Healing Potion, Garon Trophy 10 %...) ; Dragon Acid : perte de vie et -15 % de vitesse
+- [ ] Taming (proposition) : lui jeter 10 Delicious Meat qu'il mange, sans le frapper
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (03/12) **Town Slimes** : la page dit « three / {{fantag}} six » sans dire lesquels sont d'un addon. Les six sont
@@ -1923,6 +1950,13 @@ Lot du 04/12 (90) : Martian Distress Beacon (après avoir vaincu The Starborn Mo
 - [ ] (04/12) **Route de la viande** (Crabulon intoxiqué) : faite dans les deux modes, avec `/wikimeat` pour la tester
       (les 2 147 483 647 Delicious Meat sont impossibles à réunir). Le remplacement des Yharic Delight par de la Meat
       (Notes) seulement en Full Fandom. Autre possibilité : la route en Full Fandom seulement.
+- [ ] (04/12) **Garon** : le Delicious Worm (invocation) n'a pas de page : fait en Calamity++ seulement, donc Garon ne
+      s'invoque pas en Full Fandom (OBJETS_CITES : A appliqué, ou B = Delicious Worm dans les deux modes) ; Taming proposé (10
+      Delicious Meat jetées sur lui) ; pas de condition « après The Devourer of Gods » (la page dit « intended ») ; Dragon
+      Acid (sans page) faite d'après l'infobulle de l'infobox. À trancher.
+- [ ] (04/12) **Lore et trophées des boss du mod** (lots 100 et 101) : faits dans les deux modes (pages Lore items, Trophies
+      et Boss Masks) alors que OBJETS_CITES proposait A (Calamity++ seulement) ou B pour ceux de Profusion et de la Starborn
+      Moth. À confirmer.
 - [ ] (04/12) **Supreme Cryogen** : invocation choisie (Cryo Key dans la neige la nuit après l'Elemental Ending : la page
       ne dit pas comment) ; 4 éclats de 25 000 PV (la page ne dit pas combien ; l'image en montre 16) ; Taming proposé
       (le mener dans l'Underworld) ; même boss dans les deux modes. Supreme Calamitas « après Supreme Cryogen » (page

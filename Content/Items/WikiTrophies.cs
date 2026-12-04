@@ -28,7 +28,7 @@ namespace CalamityFandom.Content.Items
 
         public static readonly string[] Trophies =
         {
-            "Ceasing Void", "Derellect", "Goozma", "Hypnos", "Jane Wulfrum", "John Wulfrum", "Pandora",
+            "Ceasing Void", "Derellect", "Garon", "Goozma", "Hypnos", "Jane Wulfrum", "John Wulfrum", "Pandora",
             "Profusion", "Pyrogen", "Starborn Moth", "The Forbidden Lantern", "Wall of Bronze", "Wulfrum Excavator",
         };
 

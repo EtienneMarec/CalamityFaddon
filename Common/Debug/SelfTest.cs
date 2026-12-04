@@ -372,7 +372,7 @@ namespace CalamityFandom.Common.Debug
                 && Common.Taming.TamingSystem.Get("Crabulon").Calm == (plus ? 3600 : 0) && Common.Taming.TamingSystem.TaxGap == (plus ? 60 : 0)
                 && Common.Taming.TamingBees.Goal == (plus ? 40 : 100) && Common.Taming.TamingBees.HiveOnly == plus,
                 "Taming : difficulté de Calamity++ (Destroyer 8, Skeletron 3 mini-jeux, calme de Crabulon, taxes espacées)");
-            Expect(tames.Count == 74 && tames.All(t => t.Types.All(type => type > 0)), $"Taming : {tames.Count} boss apprivoisables");
+            Expect(tames.Count == 75 && tames.All(t => t.Types.All(type => type > 0)), $"Taming : {tames.Count} boss apprivoisables");
             Expect(new[] { ItemID.SlimeGun, ItemID.GelBalloon, ItemID.GreenSolution }.All(i => Common.Taming.TamingMethods.Shoot(i) > 0),
                 "Taming : projectiles du Slime Gun, du Sparkle Slime Balloon et de la Green Solution : "
                 + string.Join(", ", new[] { ItemID.SlimeGun, ItemID.GelBalloon, ItemID.GreenSolution }.Select(i => Common.Taming.TamingMethods.Shoot(i))));
@@ -1344,6 +1344,18 @@ namespace CalamityFandom.Common.Debug
                 && Content.Biomes.BaronStraitSystem.OceanSide(10) == -1 && Content.Biomes.BaronStraitSystem.OceanSide(Main.maxTilesX - 10) == 1
                 && Content.Biomes.BaronStraitSystem.OceanSide(Main.maxTilesX / 2) == 0 && ModContent.GetInstance<Content.Biomes.BaronStraitBiome>() != null,
                 "Baron Strait : blocs et côtés de l'Océan");
+            // Garon (04/12) : boss trouvé par son nom, butin de l'infobox, trophée, apprivoisable, Delicious Worm (Calamity++ seulement)
+            int garon = ModContent.NPCType<Content.NPCs.Garon.Garon>();
+            Expect(WikiNames.FindNPCs("Garon").Contains(garon) && ContentSamples.NpcsByNetId[garon].boss, "boss Garon");
+            var garonRates = new List<DropRateInfo>();
+            foreach (var r in Main.ItemDropsDB.GetRulesForNPCID(garon, false))
+                r.ReportDroprates(garonRates, new DropRateInfoChainFeed(1f));
+            Expect(garonRates.Any(r => r.itemId == WikiRecipes.ResolveItem("Garon Scale Fragment")) && garonRates.Any(r => r.itemId == WikiRecipes.ResolveItem("Garon Trophy")),
+                "Garon lâche Garon Scale Fragment et Garon Trophy");
+            Expect(Common.Taming.TamingSystem.Get(Content.NPCs.Garon.Garon.TamingKey) != null, "Garon apprivoisable (Delicious Meat)");
+            int deliciousWorm = ModContent.ItemType<Content.NPCs.Garon.DeliciousWorm>();
+            Expect(FullFandomHiding.HiddenItems.Contains(deliciousWorm) == FandomMode.IsFull
+                && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == deliciousWorm) == !FandomMode.IsFull, "Delicious Worm : Calamity++ seulement, recette du Cooking Pot");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");

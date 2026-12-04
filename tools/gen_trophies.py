@@ -21,7 +21,7 @@ OUT = os.path.join(ROOT, "Assets", "WikiTrophies")
 
 MASKS = ["Carcinogen", "Ceasing Void", "Derellect", "Hydrogen", "Hypnos", "Ionogen", "Jane Wulfrum",
          "John Wulfrum", "Oxygen", "Pathogen", "Phytogen", "Pyrogen", "Wall of Bronze"]
-TROPHIES = ["Ceasing Void", "Derellect", "Goozma", "Hypnos", "Jane Wulfrum", "John Wulfrum", "Pandora",
+TROPHIES = ["Ceasing Void", "Derellect", "Garon", "Goozma", "Hypnos", "Jane Wulfrum", "John Wulfrum", "Pandora",
             "Profusion", "Pyrogen", "Starborn Moth", "The Forbidden Lantern", "Wall of Bronze", "Wulfrum Excavator"]
 
 

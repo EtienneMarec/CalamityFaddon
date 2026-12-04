@@ -1,0 +1,23 @@
+{{Calamity++ only}}
+{{item infobox
+| type = Bait
+| stack = 9999
+| consumable = yes
+| rare = 10
+| bait = 50%
+| tooltip = Something big in the Baron Strait would love a bite
+| sell = {{value|0|1}}
+| hardmode = yes
+| postml = yes
+}}
+
+The '''Delicious Worm''' is a post-[[Moon Lord]] bait crafted from [[Master Bait]] and [[Delicious Meat]] at a [[Cooking Pot]]. Fishing with it in the [[Baron Strait]] summons [[Garon]].
+
+== Crafting ==
+=== Recipe ===
+{{recipes|view=infobox|result={{PAGENAME}}}}
+
+{{Master Template Consumables
+| show-main = yes
+| show-other = yes
+}}

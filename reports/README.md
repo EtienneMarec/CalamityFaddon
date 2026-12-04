@@ -5,17 +5,17 @@ _Généré par `tools/wiki_index.py`, ne pas éditer à la main._
 | Catégorie | Pages |
 |---|---|
 | redirect | 4818 |
-| content | 3624 |
+| content | 3625 |
 | changelog | 222 |
 | contenu correspondant à Calamity | 1365 |
 | contenu officiel renommé (via redirection) | 155 |
 | pages regroupant plusieurs objets officiels | 76 |
 | officiel ou renommé avec stats divergentes | 814 |
-| contenu inconnu de Calamity avec infobox | 1492 |
+| contenu inconnu de Calamity avec infobox | 1493 |
 | dont avec sprite trouvé | 1391 |
 | pages marquées addon / fantag | 778 |
-| pages de wiki/ modifiées ou créées par rapport au Fandom | 571 |
-| **pages implémentées dans le mod** | **1401** |
+| pages de wiki/ modifiées ou créées par rapport au Fandom | 573 |
+| **pages implémentées dans le mod** | **1403** |
 
 ## Types d'infobox (contenu nouveau)
 
@@ -45,8 +45,8 @@ _Généré par `tools/wiki_index.py`, ne pas éditer à la main._
 | Aquatic | 10 |
 | Burrowing Enemy | 10 |
 | Wall | 9 |
+| Bait | 8 |
 | Critter | 7 |
-| Bait | 7 |
 | Buff | 6 |
 | Soul | 6 |
 | Vanity | 5 |
