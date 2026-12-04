@@ -7450,6 +7450,12 @@ Projectiles: {
 	LegacyToxicannonDrop.DisplayName: Acid Droplet
 	LegacyFlakKrakenGun.DisplayName: Flak Kraken
 	LegacyFlakKrakenProj.DisplayName: Flak Reticle
+	LegacyWaterStream.DisplayName: Stream
+	LegacyWaterStreamDrip.DisplayName: Stream
+	LegacyBrimstoneFireball.DisplayName: Brimstone Fireball
+	LegacyBrimstoneHomer.DisplayName: Homing Brimstone Fire
+	LegacySupremeDust.DisplayName: Dust
+	LegacySupremeDustBurst.DisplayName: Dust
 	PlagueBalloonBee.DisplayName: Plague Bee
 	VoidBarrierBurst.DisplayName: Void Barrier
 	VoidDarkEnergy.DisplayName: Dark Energy
@@ -11941,6 +11947,10 @@ FullFandomRefontes: {
 	Shadethrower.Tooltip: 66% chance to not consume gel
 	SparkSpreader.Tooltip: 70% chance to not consume gel
 	Leviatitan.Tooltip: Converts musket balls into toxic and normal water blasts
+	Downpour.Tooltip: Fires a spray of water that drips extra trails of water
+	BurningSea.Tooltip: Fires a bouncing brimstone fireball that splits into homing fireballs upon collision with water
+	PrimordialEarth.Tooltip: Casts a large blast of dust
+	Wingman.Tooltip: Fires a concentrated laser beam
 	FlakKraken.Tooltip: Fires an energy reticle that becomes more powerful over time
 	Hellborn.Tooltip:
 		'''

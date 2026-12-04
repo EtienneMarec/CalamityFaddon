@@ -4012,6 +4012,23 @@ Même règle que le lot 133. Canon tenu et réticule portés (`Content/Legacy/Pr
 canon dessiné avec le sprite de l'arme en 2.0.1.005, que Calamity a changé) ; plus de roquettes. Le réticule commence à
 presque 0 % des dégâts et atteint 100 % en ~8 s (code de 2.0.1.005, « becomes more powerful over time » de la page).
 
+### Lot du 05/12 (144) : Downpour, Burning Sea, Primordial Earth, Wingman, version 2.0.1.005 en Full Fandom (`Common/Legacy/FullFandomRefontesMagic.cs`)
+
+Même règle que le lot 133, pour des armes magiques (GlobalItem à part). Projectiles portés dans
+`Content/Legacy/Projectiles/Magic/LegacyMagicRefontes1205.cs` (WaterStream/WaterStream2, BrimstoneFireball/BrimstoneHomer,
+SupremeDustProjectile/SupremeDustFlakProjectile, retirés de Calamity ; Wingman : trois LaserMachinegunLaser de Terraria).
+Burning Sea et Wingman tirent le projectile mandataire (`LegacyShootProxy`) car le CanUseItem de Calamity compte leur
+projectile tenu.
+
+- [choix] Burning Sea, valeurs de la page plutôt que du code : 3 ou 4 flammes (2 ou 3), 135 % des dégâts (85 %), 3 rebonds
+  et 2 ennemis comptés à part (une réserve commune de 4). « Ne tire pas sous l'eau » (note) : joueur dans l'eau (pas la lave
+  ni le miel).
+- [choix] Primordial Earth : l'éclat de poussière dure ~1 s (page ; 25 images dans le code). Les deux nuages sont
+  invisibles (sprites vides en 2.0.1.005) : seulement de la poussière.
+- [technique] Wingman : les lasers ne traversent pas (page) ; le sprite reste celui de Calamity 2.2.2 (44×42 au lieu de
+  42×22) faute de pouvoir changer la texture d'un objet par mode.
+- [technique] Immunité par projectile au lieu de `target.immune` (Burning Sea 8 images, poussières 6 images).
+
 ### Antlion Bar (03/12)
 
 - [choix] La page dit « 25 Antlion Ore au Glass Kiln » mais aucun registre ne contient la recette : ajoutée à notre wiki

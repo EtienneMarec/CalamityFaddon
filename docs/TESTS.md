@@ -2166,6 +2166,17 @@ Lot du 04/12 (114) : Flame Cube, Exo Box, Plague Station
       touche et suit le curseur ; relâcher : tout disparaît. Infobulle de la page
 - [ ] Calamity++ : le lance-obus de Calamity 2.2.2 (roquettes), inchangé
 
+## 170. Lot du 05/12 (144) : armes magiques, version 2.0.1.005 en Full Fandom
+
+`/wikigive Downpour, Burning Sea, Primordial Earth, Wingman`
+
+- [ ] Full Fandom : Downpour, jet d'eau en arc qui laisse tomber des gouttes et traverse 3 ennemis ; Burning Sea, tenu
+      comme un livre, boule de feu qui tombe, rebondit 3 fois, traverse 2 ennemis (Brimstone Flames 2 s) et, dans l'eau, se
+      change en 3 ou 4 flammes qui montent puis suivent les ennemis ; ne tire pas si le joueur est dans l'eau ; Primordial Earth,
+      grand nuage de sable lent qui traverse les blocs et 4 ennemis, avec un petit nuage (~1 s) sur chaque ennemi touché ;
+      Wingman, pistolet tenu (sprite actuel) qui tire 3 lasers superposés, détruits au premier ennemi. Infobulles des pages
+- [ ] Calamity++ : les quatre armes de Calamity 2.2.2, inchangées
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (04/12) **Giant Plantera Bulb en double** : Calamity 2.2.2 en a déjà une (tuile `GiantPlanteraBulb`, 5 × 5, qui

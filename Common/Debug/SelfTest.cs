@@ -1599,6 +1599,18 @@ namespace CalamityFandom.Common.Debug
                 Expect(Common.Config.FandomMode.IsFull == (kraken.shoot == ModContent.ProjectileType<Content.Legacy.Projectiles.Ranged.LegacyFlakKrakenGun>()
                     && kraken.useAmmo == AmmoID.None), $"Refontes (lot 143) : Flak Kraken de 2.0.1.005 en Full Fandom seulement ({kraken.shoot})");
             }
+            // Lot 144 (05/12) : Downpour, Burning Sea, Primordial Earth et Wingman de 2.0.1.005 en Full Fandom seulement
+            {
+                bool full = Common.Config.FandomMode.IsFull;
+                int Shoot(int type) => ContentSamples.ItemsByType[type].shoot;
+                int proxy = ModContent.ProjectileType<Content.Legacy.Projectiles.Ranged.LegacyShootProxy>();
+                Item sea = ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Magic.BurningSea>()];
+                Expect(full == (Shoot(ModContent.ItemType<CalamityMod.Items.Weapons.Magic.Downpour>()) == ModContent.ProjectileType<Content.Legacy.Projectiles.Magic.LegacyWaterStream>())
+                    && full == (sea.shoot == proxy && !sea.channel)
+                    && full == (Shoot(ModContent.ItemType<CalamityMod.Items.Weapons.Magic.PrimordialEarth>()) == ModContent.ProjectileType<Content.Legacy.Projectiles.Magic.LegacySupremeDust>())
+                    && full == (Shoot(ModContent.ItemType<CalamityMod.Items.Weapons.Magic.Wingman>()) == proxy),
+                    $"Refontes (lot 144) : Downpour, Burning Sea, Primordial Earth et Wingman de 2.0.1.005 en Full Fandom seulement ({sea.shoot})");
+            }
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");
