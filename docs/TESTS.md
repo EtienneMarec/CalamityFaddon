@@ -1519,6 +1519,16 @@ Lot du 04/12 (80) : Full Fandom, `/wikispawn Meatmetal Sans` dans chaque difficu
       moyenne) un missile tombe sur Sans : joueurs morts (« caught in a Minuteman-III... »), Sans et ennemis disparus,
       sans butin
 
+## 111. Lot du 04/12 (81) : Meatmetal Sans (attaques de plateformes)
+
+Lot du 04/12 (81) : Full Fandom, `/wikispawn Meatmetal Sans` ; les 7 attaques spéciales de phase 1 tirées au hasard
+
+- [ ] Boîte avec mer d'os : 3 plateformes qui arrivent de la gauche (3 os au-dessus de la 3e, puis un long os par le haut) ;
+      7 plateformes depuis la droite (os au-dessus des 4e à 6e, longs os autour de la dernière) ; longues plateformes en
+      bas depuis la droite et en haut depuis la gauche, avec des os ; 3 rangées de plateformes qui défilent avec des trous
+      et 10 Gaster Blasters horizontaux entre les rangées. On tient debout sur les plateformes vertes et on suit leur
+      mouvement ; bas pour les traverser
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (03/12) **Town Slimes** : la page dit « three / {{fantag}} six » sans dire lesquels sont d'un addon. Les six sont

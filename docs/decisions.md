@@ -869,9 +869,10 @@ Page Ravager, Special Attacks. Full Fandom seulement. Pas d'attaque spéciale pe
   grappins décrochés), pas les ennemis. Plateformes : on s'y tient en tombant dessus (bas pour traverser).
 - **[choix]** Faites en phase 1 : os à trou (10 os de 1 200 px, trou de 100 px, 6 px/image, espacés de 16 cases) ; « petite
   plateforme » (10 s : os de 46 px tous les 20 px en bas, plateforme de 100 px, trois os de 110 px) ; os par le bas et par
-  le haut (15 s : un petit toutes les 0,5 s, un grand toutes les 1,25 s). Les trois parcours de plateformes (3 et 7
-  plateformes, longues plateformes mobiles) et les plateformes qui défilent avec des Gaster Blasters horizontaux : pas
-  encore faits.
+  le haut (15 s : un petit toutes les 0,5 s, un grand toutes les 1,25 s). Parcours de plateformes (lot 81) : plateformes de
+  100 px (220 px pour les longues, 120 px pour les rangées) à 2-2,5 px/image ; 3 plateformes espacées de 55 images ; 7
+  plateformes espacées de 60 images sur 3 hauteurs ; longues plateformes toutes les 1,7 s (bas, puis haut) avec un os
+  chacune ; rangées à 90 px d'écart, 30 % de trous, un Gaster Blaster fixe (charge 2/3 s) toutes les 70 images.
 - **[choix]** Phase 2 : cercle = 8 Gaster Blasters par tour (rayon 330 px, un tous les 1/4 s ; charge 2/3 s, rayon 1/2 s) ;
   blackouts = noir 0,4 s toutes les 5 s pendant 1 min, chaque fois une attaque de phase 1 de 4,6 s autour du joueur ;
   chute en BDSM = lancers haut puis côté, puis 30 s d'os à trou et d'os horizontaux venant du côté du lancer (la gravité

@@ -25,7 +25,7 @@ namespace CalamityFandom.Common.NPCs
     /// </summary>
     public class MeatmetalSansSpecials : GlobalNPC
     {
-        private const int None = 0, Gaps = 1, Sea = 2, TopBottom = 3, Circle = 4, Blackouts = 5, Fall = 6;
+        private const int None = 0, Gaps = 1, Sea = 2, TopBottom = 3, Circle = 4, Blackouts = 5, Fall = 6, Climb = 7, Seven = 8, Lanes = 9, Rows = 10;
         public const int BoxW = 560, BoxH = 360;
 
         public override bool InstancePerEntity => true;
@@ -63,12 +63,14 @@ namespace CalamityFandom.Common.NPCs
             if (special == None && (hit || sinceLast >= 1800))
             {
                 bool two = !MeatmetalSans.InPhaseOne(npc);
-                Start(npc, p, two ? Main.rand.Next(Circle, Fall + 1) : Main.rand.Next(Gaps, TopBottom + 1));
+                Start(npc, p, two ? Main.rand.Next(Circle, Fall + 1) : PhaseOneSpecial());
             }
             if (special != None)
                 Run(npc, p);
             return true;
         }
+
+        private static int PhaseOneSpecial() => Main.rand.Next(new[] { Gaps, Sea, TopBottom, Climb, Seven, Lanes, Rows });
 
         private void Start(NPC npc, Player p, int which)
         {
@@ -95,7 +97,7 @@ namespace CalamityFandom.Common.NPCs
                     {
                         Blackout = 24;
                         npc.netUpdate = true;
-                        inner = Main.rand.Next(Gaps, TopBottom + 1);
+                        inner = PhaseOneSpecial();
                         innerTimer = 0;
                         center = p.Center;
                         side = Main.rand.NextBool() ? 1 : -1;
@@ -181,8 +183,115 @@ namespace CalamityFandom.Common.NPCs
                         Bone(npc, new Vector2(right, center.Y - BoxH / 2f), new Vector2(-4f, 0f), 220f, MathHelper.PiOver2, (int)(BoxW / 4f));
                     return t < dur;
                 }
+                case Climb:
+                {
+                    // Depuis la gauche : 3 plateformes au-dessus d'une mer d'os, 3 os près du haut de la 3e, un long os par le haut
+                    int dur = length > 0 ? length : 560;
+                    float left = center.X - BoxW / 2f - 60f, bottom = center.Y + BoxH / 2f;
+                    if (t == 1)
+                    {
+                        OpenBox(npc, p, dur);
+                        SeaOfBones(npc, dur);
+                    }
+                    for (int k = 0; k < 3; k++)
+                        if (t == 1 + k * 55)
+                        {
+                            float y = bottom - 80f - k * 50f;
+                            Platform(npc, new Vector2(left, y), 2.5f, 100, 320);
+                            if (k == 2)
+                                for (int b = 0; b < 3; b++)
+                                    Bone(npc, new Vector2(left - 30f + b * 30f, center.Y - BoxH / 2f), new Vector2(2.5f, 0f), 70f, MathHelper.PiOver2, 320);
+                        }
+                    if (t == 200)
+                        Bone(npc, new Vector2(left, center.Y - BoxH / 2f), new Vector2(2.5f, 0f), 250f, MathHelper.PiOver2, 320);
+                    return t < dur;
+                }
+                case Seven:
+                {
+                    // Depuis la droite : 7 plateformes ; un os au-dessus des 4e, 5e et 6e ; longs os en haut à gauche et en bas à droite de la dernière
+                    int dur = length > 0 ? length : 760;
+                    float right = center.X + BoxW / 2f + 60f, bottom = center.Y + BoxH / 2f, top = center.Y - BoxH / 2f;
+                    if (t == 1)
+                    {
+                        OpenBox(npc, p, dur);
+                        SeaOfBones(npc, dur);
+                    }
+                    for (int k = 0; k < 7; k++)
+                        if (t == 1 + k * 60)
+                        {
+                            float y = bottom - 90f - (k % 3) * 45f;
+                            Platform(npc, new Vector2(right, y), -2.5f, 100, 320);
+                            if (k >= 3 && k <= 5)
+                                Bone(npc, new Vector2(right + 50f, top), new Vector2(-2.5f, 0f), y - top - 70f, MathHelper.PiOver2, 320);
+                            if (k == 6)
+                            {
+                                Bone(npc, new Vector2(right - 20f, top), new Vector2(-2.5f, 0f), 200f, MathHelper.PiOver2, 320);
+                                Bone(npc, new Vector2(right + 120f, bottom), new Vector2(-2.5f, 0f), 170f, -MathHelper.PiOver2, 320);
+                            }
+                        }
+                    return t < dur;
+                }
+                case Lanes:
+                {
+                    // Longues plateformes mobiles : en bas depuis la droite, en haut depuis la gauche ; des os barrent le chemin
+                    int dur = length > 0 ? length : 600;
+                    float left = center.X - BoxW / 2f - 230f, right = center.X + BoxW / 2f + 10f, bottom = center.Y + BoxH / 2f;
+                    if (t == 1)
+                    {
+                        OpenBox(npc, p, dur);
+                        SeaOfBones(npc, dur);
+                    }
+                    if (t % 100 == 1 && t < dur - 100)
+                    {
+                        Platform(npc, new Vector2(right, bottom - 80f), -2f, 220, 400);
+                        Bone(npc, new Vector2(right + 200f, bottom - 80f), new Vector2(-2f, 0f), 90f, -MathHelper.PiOver2, 400);
+                    }
+                    if (t % 100 == 51 && t < dur - 100)
+                    {
+                        Platform(npc, new Vector2(left, bottom - 190f), 2f, 220, 400);
+                        Bone(npc, new Vector2(left + 20f, center.Y - BoxH / 2f), new Vector2(2f, 0f), 120f, MathHelper.PiOver2, 400);
+                    }
+                    return t < dur;
+                }
+                case Rows:
+                {
+                    // 3 rangées de plateformes qui défilent (avec des trous) ; Gaster Blasters horizontaux entre les rangées, 10 au total
+                    int dur = length > 0 ? length : 760;
+                    float left = center.X - BoxW / 2f - 120f, right = center.X + BoxW / 2f, bottom = center.Y + BoxH / 2f;
+                    if (t == 1)
+                        OpenBox(npc, p, dur);
+                    for (int row = 0; row < 3; row++)
+                        if (t % 48 == row * 16 + 1 && Main.rand.NextFloat() > 0.3f)
+                        {
+                            bool fromLeft = row % 2 == 0;
+                            Platform(npc, new Vector2(fromLeft ? left : right, bottom - 90f * (row + 1)), fromLeft ? 2.5f : -2.5f, 120, 290);
+                        }
+                    if (t % 70 == 40 && t <= 70 * 10)
+                    {
+                        int lane = Main.rand.Next(3);
+                        bool fromLeft = Main.rand.NextBool();
+                        Vector2 at = new(fromLeft ? center.X - BoxW / 2f - 70f : center.X + BoxW / 2f + 70f, bottom - 45f - 90f * lane);
+                        Projectile.NewProjectile(npc.GetSource_FromAI(), at, new Vector2(fromLeft ? 1f : -1f, 0f), ModContent.ProjectileType<SansBlaster>(), 1, 0f, Main.myPlayer, 3f, p.whoAmI);
+                    }
+                    return t < dur;
+                }
             }
             return false;
+        }
+
+        /// <summary>Mer d'os en bas de la boîte.</summary>
+        private void SeaOfBones(NPC npc, int dur)
+        {
+            float bottom = center.Y + BoxH / 2f;
+            for (float x = -BoxW / 2f + 10f; x < BoxW / 2f; x += 20f)
+                Bone(npc, new Vector2(center.X + x, bottom), Vector2.Zero, 46f, -MathHelper.PiOver2, dur);
+        }
+
+        /// <summary>Plateforme qui défile (sans aller-retour : ai[0] = ai[1] = 0), coin haut-gauche donné.</summary>
+        private static void Platform(NPC npc, Vector2 topLeft, float speed, int width, int life)
+        {
+            int type = width > 150 ? ModContent.ProjectileType<SansLongPlatform>() : width > 110 ? ModContent.ProjectileType<SansRowPlatform>() : ModContent.ProjectileType<SansPlatform>();
+            Projectile.NewProjectile(npc.GetSource_FromAI(), topLeft + new Vector2(width / 2f, 4f), new Vector2(speed, 0f), type, 0, 0f, Main.myPlayer, 0f, 0f, life);
         }
 
         private void OpenBox(NPC npc, Player p, int duration)
@@ -272,7 +381,7 @@ namespace CalamityFandom.Common.NPCs
     /// <summary>Petite plateforme qui va et vient entre ai[0] et ai[1] (x) pendant ai[2] images ; on peut se tenir dessus.</summary>
     public class SansPlatform : SansProjectile
     {
-        public const int Width = 100;
+        public virtual int Width => 100;
 
         public override void SetDefaults()
         {
@@ -285,7 +394,8 @@ namespace CalamityFandom.Common.NPCs
 
         public override void AI()
         {
-            if (Projectile.Center.X < Projectile.ai[0] && Projectile.velocity.X < 0f || Projectile.Center.X > Projectile.ai[1] && Projectile.velocity.X > 0f)
+            bool bounds = Projectile.ai[0] != 0f || Projectile.ai[1] != 0f;
+            if (bounds && (Projectile.Center.X < Projectile.ai[0] && Projectile.velocity.X < 0f || Projectile.Center.X > Projectile.ai[1] && Projectile.velocity.X > 0f))
                 Projectile.velocity.X = -Projectile.velocity.X;
             if (++Projectile.localAI[0] >= Projectile.ai[2])
                 Projectile.Kill();
@@ -299,19 +409,32 @@ namespace CalamityFandom.Common.NPCs
         }
     }
 
+    /// <summary>Longue plateforme (220 px) des attaques à plateformes mobiles.</summary>
+    public class SansLongPlatform : SansPlatform
+    {
+        public override int Width => 220;
+    }
+
+    /// <summary>Plateforme des rangées qui défilent (120 px).</summary>
+    public class SansRowPlatform : SansPlatform
+    {
+        public override int Width => 120;
+    }
+
     /// <summary>Le joueur dans une boîte de Sans ne peut pas en sortir ; il peut se tenir sur les plateformes de Sans.</summary>
     public class SansBoxPlayer : ModPlayer
     {
         public override void PreUpdateMovement()
         {
             int boxType = ModContent.ProjectileType<SansBox>(), platType = ModContent.ProjectileType<SansPlatform>();
+            int longType = ModContent.ProjectileType<SansLongPlatform>(), rowType = ModContent.ProjectileType<SansRowPlatform>();
             foreach (Projectile proj in Main.ActiveProjectiles)
             {
-                if (proj.type == platType && Player.velocity.Y >= 0f)
+                if ((proj.type == platType || proj.type == longType || proj.type == rowType) && Player.velocity.Y >= 0f)
                 {
                     // Pieds au niveau du dessus de la plateforme (ou sur le point de le traverser)
                     float feet = Player.Bottom.Y, top = proj.position.Y;
-                    if (Player.Right.X > proj.position.X && Player.Left.X < proj.position.X + SansPlatform.Width
+                    if (Player.Right.X > proj.position.X && Player.Left.X < proj.position.X + proj.width
                         && feet <= top + 2f && feet + Player.velocity.Y >= top - 2f && !Player.controlDown)
                     {
                         Player.position.Y = top - Player.height;

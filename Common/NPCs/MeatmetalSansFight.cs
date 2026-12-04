@@ -309,12 +309,14 @@ namespace CalamityFandom.Common.NPCs
         }
     }
 
-    /// <summary>Gaster Blaster (ai[0] = 1 : grand, 2 : rapide) : vise le joueur (ai[1]) en chargeant (2 s / 4 s), puis tire un rayon (5 s / 4 s).</summary>
+    /// <summary>Gaster Blaster (ai[0] = 1 : grand, 2 : rapide, 3 : rapide et horizontal) : vise le joueur (ai[1]) en chargeant (2 s / 4 s), puis tire un rayon (5 s / 4 s).</summary>
     public class SansBlaster : SansProjectile
     {
         private bool Big => Projectile.ai[0] == 1f;
         /// <summary>ai[0] = 2 : Gaster Blaster rapide du cercle (attaque spéciale de la phase 2).</summary>
-        private bool Quick => Projectile.ai[0] == 2f;
+        private bool Quick => Projectile.ai[0] >= 2f;
+        /// <summary>ai[0] = 3 : rapide et fixe, tourné dans le sens de sa vitesse (rangées de plateformes).</summary>
+        private bool Fixed => Projectile.ai[0] == 3f;
         private int Charge => Quick ? 40 : Big ? 240 : 120;
         private int Fire => Quick ? 30 : Big ? 240 : 300;
         private bool Firing => Projectile.localAI[0] >= Charge;
@@ -335,7 +337,9 @@ namespace CalamityFandom.Common.NPCs
         public override void AI()
         {
             Projectile.localAI[0]++;
-            if (!Firing)
+            if (Fixed)
+                Projectile.rotation = Projectile.velocity.ToRotation();
+            else if (!Firing)
             {
                 Player p = Main.player[(int)Projectile.ai[1]];
                 if (p.active)

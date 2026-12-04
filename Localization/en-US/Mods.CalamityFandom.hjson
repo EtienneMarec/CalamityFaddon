@@ -8192,6 +8192,14 @@ Projectiles: {
 	SansMinuteman: {
 		DisplayName: Minuteman-III Intercontinental Ballistic Missile
 	}
+
+	SansLongPlatform: {
+		DisplayName: Platform
+	}
+
+	SansRowPlatform: {
+		DisplayName: Platform
+	}
 }
 
 Stamina.Gauge: Stamina: {0}/{1}
