@@ -150,7 +150,14 @@ class Wiki:
             found = {}
             for p in data["query"]["pages"]:
                 rev = (p.get("revisions") or [None])[0]
-                found[p["title"]] = (rev["slots"]["main"]["sha1"], rev.get("user")) if rev else None
+                if rev:
+                    main = rev.get("slots", {}).get("main", {})
+                    sha = main.get("sha1") or rev.get("sha1")
+                    if not sha:
+                        print("  révision sans empreinte :", p["title"], json.dumps(rev)[:200])
+                    found[p["title"]] = (sha, rev.get("user"))
+                else:
+                    found[p["title"]] = None
             for t in chunk:
                 out[t] = found.get(names.get(t, t))
         return out
