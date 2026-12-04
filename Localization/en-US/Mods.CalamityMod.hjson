@@ -992,6 +992,14 @@
 			{
 				DisplayName: Cultist Assassin Banner
 			}
+			ScoriaBrick:
+			{
+				DisplayName: Chaotic Brick
+			}
+			ScoriaBrickWall:
+			{
+				DisplayName: Chaotic Brick Wall
+			}
 			ScoriaOre:
 			{
 				DisplayName: Abyss Ore

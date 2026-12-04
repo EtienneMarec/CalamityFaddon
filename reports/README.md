@@ -8,14 +8,14 @@ _Généré par `tools/wiki_index.py`, ne pas éditer à la main._
 | content | 3626 |
 | changelog | 222 |
 | contenu correspondant à Calamity | 1365 |
-| contenu officiel renommé (via redirection) | 159 |
+| contenu officiel renommé (via redirection) | 161 |
 | pages regroupant plusieurs objets officiels | 76 |
 | officiel ou renommé avec stats divergentes | 818 |
-| contenu inconnu de Calamity avec infobox | 1490 |
-| dont avec sprite trouvé | 1387 |
+| contenu inconnu de Calamity avec infobox | 1488 |
+| dont avec sprite trouvé | 1385 |
 | pages marquées addon / fantag | 778 |
 | pages de wiki/ modifiées ou créées par rapport au Fandom | 574 |
-| **pages implémentées dans le mod** | **1408** |
+| **pages implémentées dans le mod** | **1405** |
 
 ## Types d'infobox (contenu nouveau)
 
@@ -24,7 +24,7 @@ _Généré par `tools/wiki_index.py`, ne pas éditer à la main._
 | Weapon | 468 |
 | Crafting material | 150 |
 | Covering | 124 |
-| Block | 113 |
+| Block | 112 |
 | Debuff | 65 |
 | Boss | 61 |
 | Potion | 60 |
@@ -44,7 +44,7 @@ _Généré par `tools/wiki_index.py`, ne pas éditer à la main._
 | Item | 11 |
 | Aquatic | 10 |
 | Burrowing Enemy | 10 |
-| Wall | 9 |
+| Wall | 8 |
 | Bait | 8 |
 | Critter | 7 |
 | Buff | 6 |

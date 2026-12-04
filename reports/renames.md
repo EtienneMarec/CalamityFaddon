@@ -34,6 +34,8 @@ _Généré par `tools/wiki_index.py`._ Détecté via les redirections nom offici
 | Celestial Tracers | Seraph Tracers | SeraphTracers |
 | Chaosplate | Havocplate | Havocplate |
 | Chaosplate Wall | Havocplate Wall | HavocplateWall |
+| Chaotic Brick | Scoria Brick | ScoriaBrick |
+| Chaotic Brick Wall | Scoria Brick Wall | ScoriaBrickWall |
 | Chaotic Fish | Havocfish | Havocfish |
 | Charred Ore | Infernal Suevite | InfernalSuevite |
 | Charred Slime | Infernal Congealment | InfernalCongealment |

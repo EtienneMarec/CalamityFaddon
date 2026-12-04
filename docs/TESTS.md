@@ -2006,8 +2006,21 @@ Lot du 04/12 (114) : Flame Cube, Exo Box, Plague Station
       bannière « Angry Dog Banner », la monture de la Tundra Leash « Angry Dog » ; la Wulfrum Amplifier s'appelle Wulfrum
       Pylon ; la frapper avec une pioche invoque toujours le Wulfrum Excavator. Plus de doublons génériques
 
+## 153. Lot du 04/12 (128) : Chaotic Brick (Scoria Brick de Calamity)
+
+`/wikigive Chaotic Brick, Chaotic Brick Wall`
+
+- [ ] Ce sont les Scoria Brick de Calamity renommées (icône du wiki pour la brique) ; recette au Furnace et murs au Work
+      Bench ; la La Ruga transforme toujours les blocs en Chaotic Brick
+
 ## Décisions en attente (pas des tests)
 
+- [ ] (04/12) **Giant Plantera Bulb en double** : Calamity 2.2.2 en a déjà une (tuile `GiantPlanteraBulb`, 5 × 5, qui
+      pousse sur la Vernal Soil ; verte, rose en Hardmode, cassée près d'un joueur : Plantera, 10 Spores, 30 nuages de
+      spores) — la page la décrit, sans le stade doré. Notre version du 03/12 (8 × 9, 3 à 6 bulbes placés au chargement
+      du monde, stade doré après le Moon Lord) fait doublon. Proposé : retirer la nôtre et ajouter à celle de Calamity
+      le stade doré (10 Life Fruits + Rare Plantera Fruit après le Moon Lord) et l'image du wiki, dans les deux modes ;
+      les bulbes déjà posés dans les mondes disparaîtraient. Ou garder les deux ?
 - [ ] (04/12) **Noms vandalisés des boss officiels** : les infobox de The Slime God nomment ses slimes « Red mothafucka »,
       « Why He Ourple », « Slime LOSER » (et le boss « I would totally smash the slime god ») ; celle de Calamitas nomme
       Cataclysm « Spazmatyzm 2.0 ». Seuls leurs éléments sont appliqués pour l'instant. Renommer en jeu, en Full Fandom

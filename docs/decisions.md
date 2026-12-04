@@ -4015,6 +4015,16 @@ Ceasing Void) ; marche vers le joueur et saute pour l'atteindre ; contact : Whis
 - Repéré en cherchant les fichiers de PNJ renommés dans l'historique de Calamity avant 2.0.1.005 : le seul autre cas
   qui a une page est Astrageldon Slime (`AstrageldonSlime` → `AureusSpawn`, 2019), page historique laissée de côté.
 
+### Chaotic Brick = Scoria Brick (04/12)
+
+- **[choix]** Calamity a renommé `ChaoticBrick` / `ChaoticBrickWall` en `ScoriaBrick` / `ScoriaBrickWall` le 17/09/2022,
+  avant 2.0.1.005 : le wiki les connaît sous l'ancien nom (« crafted with Scoria Ore and Stone Blocks »), et
+  `gen_items.py` en faisait des objets en double. Renommage global du glossaire (`Scoria Brick (Wall)` → `Chaotic
+  Brick (Wall)`), les deux modes ; recettes du wiki (Furnace, Work Bench) appliquées aux objets de Calamity, sprite de la
+  page pour la brique (renommée : tous les modes), tuile et mur de Calamity. Les objets générés, leurs tuiles et leur mur
+  disparaissent (un monde qui en contenait perd ces blocs). Trouvé avec la même recherche que l'Angry Dog (fichiers
+  d'objets renommés avant 2.0.1.005) ; les autres cas étaient déjà des portages (The Reaper, Wulfrum Blade...).
+
 ### Devil of Vehemence (03/12, `Content/NPCs/Vehemence/`)
 
 Boss de l'Epilogue de sa page : Vehement Prayer sacrifiée à l'Altar of the Accursed dans l'Underworld ; ailes et montures

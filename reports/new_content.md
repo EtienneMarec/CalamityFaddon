@@ -753,7 +753,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Yharim's Curse — addon: Calamity: Community Remix
 - [x] Zenith Arcanum — addon: Calamity: Community Remix
 
-## Block (113)
+## Block (112)
 
 - [x] Abandoned Bronze Plating — addon: Calamity: Tales of the Aquatic
 - [x] Aegisalt Ore
@@ -778,7 +778,6 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Bloodstone Ore — addon: Calamity: Tales of the Aquatic
 - [x] Brinerack
 - [x] Catastrophe Clay Ore
-- [x] Chaotic Brick
 - [x] Compressed Mana — addon: Deimos, the Starborn Princess
 - [x] Compressed Stone Blocks — pas de sprite
 - [x] Cosmilite Slag — addon: Calamity Loot Swap, Deimos, the Starborn Princess
@@ -1484,11 +1483,10 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [ ] Secretary
 - [ ] Ungodly Serpent
 
-## Wall (9)
+## Wall (8)
 
 - [x] Abandoned Bronze Wall
 - [x] Aeroplate Wall — addon: Calamity: Community Remix
-- [x] Chaotic Brick Wall
 - [x] Dungeon Wall Unsafe — pas de sprite
 - [x] Mossy Gravel Wall — pas de sprite
 - [x] Reinforced Acidplate Wall — addon: Calamity: Tales of the Aquatic

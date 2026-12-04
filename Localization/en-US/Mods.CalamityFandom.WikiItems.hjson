@@ -277,16 +277,6 @@
 		DisplayName: Chaos Serpent Shard
 		Tooltip: ""
 	}
-	ChaoticBrick:
-	{
-		DisplayName: Chaotic Brick
-		Tooltip: ""
-	}
-	ChaoticBrickWall:
-	{
-		DisplayName: Chaotic Brick Wall
-		Tooltip: ""
-	}
 	CharMatter:
 	{
 		DisplayName: Char Matter

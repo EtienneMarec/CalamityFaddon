@@ -2,7 +2,7 @@
 
 _Généré par `tools/gen_localization.py`._
 
-363 textes modifiés, dont 246 noms.
+365 textes modifiés, dont 248 noms.
 
 Noms officiels conservés car ils ont encore leur page sur le wiki : Uelibloom Brick Wall, Hide of Astrum Deus, Uelibloom Brick, Realm Ravager, going rogue, goes rogue, gone rogue, went rogue, go rogue.
 
@@ -189,6 +189,8 @@ Noms officiels conservés car ils ont encore leur page sur le wiki : Uelibloom B
 | `Items.Misc.SanguineTangerine.DisplayName` | Sanguine Tangerine | Hemagrape |
 | `Items.Accessories.ScionsCurio.DisplayName` | Scions Curio | Rusty Medallion |
 | `Items.Materials.ScoriaBar.DisplayName` | Scoria Bar | Abyss Bar |
+| `Items.Placeables.ScoriaBrick.DisplayName` | Scoria Brick | Chaotic Brick |
+| `Items.Placeables.ScoriaBrickWall.DisplayName` | Scoria Brick Wall | Chaotic Brick Wall |
 | `Items.Placeables.ScoriaOre.DisplayName` | Scoria Ore | Abyss Ore |
 | `Items.Materials.SeaRemains.DisplayName` | Sea Remains | Victide Bar |
 | `Items.Accessories.SeaSpiritAmulet.DisplayName` | Sea Spirit Amulet | Abyssal Amulet |

@@ -1317,6 +1317,14 @@
    "page": "Chaosplate Wall.txt",
    "rare": 0
   },
+  "ScoriaBrick": {
+   "page": "Chaotic Brick.txt",
+   "rare": 1
+  },
+  "ScoriaBrickWall": {
+   "page": "Chaotic Brick Wall.txt",
+   "rare": 0
+  },
   "Havocfish": {
    "page": "Chaotic Fish.txt",
    "rare": 2,

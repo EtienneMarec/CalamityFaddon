@@ -755,42 +755,6 @@
    "value": 200000
   },
   {
-   "name": "ChaoticBrick",
-   "displayName": "Chaotic Brick",
-   "page": "Chaotic Brick.txt",
-   "width": 16,
-   "height": 16,
-   "frames": 1,
-   "ticksPerFrame": 5,
-   "rare": 1,
-   "maxStack": 9999,
-   "value": 0,
-   "tile": "block",
-   "mapColor": [
-    56,
-    25,
-    44
-   ]
-  },
-  {
-   "name": "ChaoticBrickWall",
-   "displayName": "Chaotic Brick Wall",
-   "page": "Chaotic Brick Wall.txt",
-   "width": 18,
-   "height": 18,
-   "frames": 1,
-   "ticksPerFrame": 5,
-   "rare": 0,
-   "maxStack": 9999,
-   "value": 0,
-   "wall": true,
-   "mapColor": [
-    51,
-    48,
-    50
-   ]
-  },
-  {
    "name": "CharMatter",
    "displayName": "Char Matter",
    "page": "Char Matter.txt",

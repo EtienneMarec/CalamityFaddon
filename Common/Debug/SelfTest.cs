@@ -1477,6 +1477,11 @@ namespace CalamityFandom.Common.Debug
                 && WikiRecipes.ResolveItem("Angry Dog Banner") == Item.BannerToItem(Item.NPCtoBanner(ContentSamples.NpcsByNetId[rimehound].BannerID()))
                 && ModContent.GetInstance<Content.NPCs.WulfrumExcavator.ExcavatorSummon>().AppliesToEntity(ContentSamples.NpcsByNetId[amplifier], false),
                 "Angry Dog = Rimehound, Wulfrum Pylon = Wulfrum Amplifier : noms, plus d'ennemis génériques, bannière de Calamity, invocation du Wulfrum Excavator");
+            // Chaotic Brick (04/12, lot 128) : la Scoria Brick de Calamity renommée en 2022 (et son mur), plus d'objets générés
+            Expect(WikiRecipes.ResolveItem("Chaotic Brick") == ModContent.ItemType<CalamityMod.Items.Placeables.ScoriaBrick>()
+                && WikiRecipes.ResolveItem("Chaotic Brick Wall") == ModContent.ItemType<CalamityMod.Items.Placeables.Walls.ScoriaBrickWall>()
+                && !ModContent.TryFind<ModItem>("CalamityFandom", "ChaoticBrick", out _) && !ModContent.TryFind<ModItem>("CalamityFandom", "ChaoticBrickWall", out _),
+                "Chaotic Brick = Scoria Brick de Calamity (et le mur) : plus de doublons générés");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");
