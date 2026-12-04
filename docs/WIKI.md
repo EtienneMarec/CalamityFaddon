@@ -123,8 +123,9 @@ python tools/miraheze_sync.py files  # envoie les sprites (WebP du Fandom conver
 ### Envoi : sécurité
 
 Le bot n'écrase pas une page modifiée sur le wiki depuis son dernier envoi (`miraheze/conflicts.md` la liste) : reporter
-la modification dans `wiki/`, ou `--force --only "Titre"`. **[technique]** C'est l'utilisateur qui lance `pages` et
-`files` (connexion avec son mot de passe de bot) ; Claude ne lance que l'export et `status`.
+la modification dans `wiki/`, ou `--force --only "Titre"`. **[validé]** (04/12) Compte « Calamity Faddon Bot » (groupes bot, sysop,
+interface-admin, member, bureaucrat pour ManageWiki), mot de passe de bot « sync » dans `miraheze/bot.json` écrit par
+l'utilisateur ; Claude lance l'export et l'envoi (`pages`, `files`) après chaque lot, sans lire ce fichier.
 
 ### Mise en place sur Miraheze (une fois, par l'administrateur du wiki)
 
