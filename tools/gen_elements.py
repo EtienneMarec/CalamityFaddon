@@ -132,9 +132,9 @@ def main():
         known = (target in items or target in npcs or target in full_items or target in full_npcs)
         if known and source not in items and source not in npcs:
             alias_map.setdefault(target, []).append(source)
-    # Noms en jeu des PNJ que le wiki nomme autrement (glossary.json -> npcAliases)
+    # Noms en jeu des PNJ que le wiki nomme autrement (glossary.json -> npcAliases ; servent aussi au butin, gen_loot.py)
     for wiki_name, game_names in glossary.get("npcAliases", {}).items():
-        if not wiki_name.startswith("_") and (wiki_name in npcs or wiki_name in full_npcs):
+        if not wiki_name.startswith("_"):
             alias_map.setdefault(wiki_name, []).extend(n for n in game_names if n not in alias_map.get(wiki_name, []))
 
     os.makedirs(os.path.dirname(OUT), exist_ok=True)

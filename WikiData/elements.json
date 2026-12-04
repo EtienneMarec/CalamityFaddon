@@ -10764,6 +10764,15 @@
    "Providence Offense",
    "Providence Defender",
    "Providence Healer"
+  ],
+  "Profaned Guardians": [
+   "Guardian Commander"
+  ],
+  "The Perforators": [
+   "The Perforator Hive"
+  ],
+  "Goblin Summoner": [
+   "Goblin Warlock"
   ]
  }
 }

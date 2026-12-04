@@ -1386,6 +1386,19 @@ namespace CalamityFandom.Common.Debug
                 || t == "The Guardian Defender" || t == "The Guardian Healer" || t == "Wulfrum Excavator Head"), "éléments : Cataclysm, Catastrophe, gardiens profanés, Wulfrum Excavator Head");
             Expect(WikiRecipes.ResolveItem("God's Paranoia") == ModContent.ItemType<CalamityMod.Items.Weapons.Rogue.GodsParanoia>()
                 && !ElementData.UnresolvedItems.Contains("God's Paranoia"), "God's Paranoia : nom du wiki, éléments appliqués");
+            // Butin des PNJ nommés autrement en jeu (04/12, glossary.json -> npcAliases) : Goblin Summoner = Goblin Warlock,
+            // Profaned Guardians = Guardian Commander
+            bool Drops(int npcType, string item)
+            {
+                int it = WikiRecipes.ResolveItem(item);
+                var rates = new List<DropRateInfo>();
+                foreach (var r in Main.ItemDropsDB.GetRulesForNPCID(npcType, false))
+                    r.ReportDroprates(rates, new DropRateInfoChainFeed(1f));
+                return it > 0 && rates.Any(r => r.itemId == it);
+            }
+            Expect(Drops(NPCID.GoblinSummoner, "Burning Strife"), "Goblin Warlock (Goblin Summoner du wiki) lâche Burning Strife");
+            Expect(Drops(ModContent.NPCType<CalamityMod.NPCs.ProfanedGuardians.ProfanedGuardianCommander>(), "Profaned Core"), "Guardian Commander (Profaned Guardians) lâche Profaned Core");
+            Expect(!WikiLoot.MissingNPCs.Contains("Goblin Summoner") && !WikiLoot.MissingNPCs.Contains("The Perforators"), "butin : Goblin Summoner et The Perforators trouvés");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");

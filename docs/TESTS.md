@@ -1918,6 +1918,14 @@ Lot du 04/12 (90) : Martian Distress Beacon (après avoir vaincu The Starborn Mo
 - [ ] Éléments aussi sur Cataclysm / Catastrophe (Supreme Calamitas), les Profaned Guardians et les gardiens de Providence ;
       l'arme de Spy « Gods' Paranoia » s'appelle maintenant **God's Paranoia** (éléments Magic, Cold, Stab)
 
+## 142. Lot du 04/12 (112) : butin des PNJ nommés autrement en jeu
+
+`/wikispawn Goblin Warlock` (Goblin Army) ; Profaned Guardians ; The Perforators
+
+- [ ] Goblin Warlock : Burning Strife et The First Shadowflame (20 %, 33 % en Expert), comme le « Goblin Summoner » du wiki
+- [ ] Profaned Guardians : butin de leur page sur le Guardian Commander (Profaned Core 90 %, Warbanner of the Sun 2 %...) ;
+      The Perforator Hive : butin de la page The Perforators ; Catastrophe : 100 à 260 Catastrophe Clay Ore
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (03/12) **Town Slimes** : la page dit « three / {{fantag}} six » sans dire lesquels sont d'un addon. Les six sont

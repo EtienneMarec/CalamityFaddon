@@ -805,6 +805,15 @@ l'effet, vulnérable = 200 %). Tout le reste est un choix, réglable dans `Commo
   (Expert, Revengeance, Death). Malice n'existe plus dans Calamity 2.2.2 : comptée comme Death. Avant, ces lignes étaient
   laissées de côté (`reports/loot.md`) ; 32 drops lus en plus, la plupart pour des objets pas encore faits.
 
+- **[choix]** (04/12) **PNJ nommés autrement en jeu** (`tools/glossary.json` → `npcAliases`, lu par `gen_elements.py`
+  puis `gen_loot.py`) : Goblin Summoner = Goblin Warlock (nom de Terraria 1.4.4 : Burning Strife et The First
+  Shadowflame ne tombaient pas) ; pages de groupe → le PNJ qui porte le butin dans Calamity : Profaned Guardians =
+  Guardian Commander, The Perforators = The Perforator Hive ; Supreme Catastrophe = Catastrophe. Pas faits : The Twins
+  et Leviathan and Anahita (butin au dernier des deux tués : il faudrait la condition du jeu), Sad / Angry / Happy
+  Phantom Spirit (un seul Phantom Spirit en jeu). La liste des PNJ introuvables est maintenant dans
+  `reports/loot_applied.md`. Conséquence en Full Fandom : la règle « drops hors wiki retirés » s'applique aussi à ces
+  PNJ (4 drops de plus retirés).
+
 ## 8. Contenu créé ou porté
 
 ### Tests en jeu des portages (`docs/TESTS.md`, `tools/legacy_risks.py`)

@@ -623,6 +623,8 @@ namespace CalamityFandom.Common.WikiData
                 sb.AppendLine($"- {line}");
             sb.AppendLine().AppendLine($"## Butin donné à toutes les variantes du même nom ({Variants.Count} pages)").AppendLine();
             sb.AppendLine(string.Join(", ", Variants));
+            sb.AppendLine().AppendLine("## PNJ du wiki introuvables (contenu à créer ou nom différent)").AppendLine();
+            sb.AppendLine(string.Join(", ", MissingNPCs.OrderBy(n => n)));
             sb.AppendLine().AppendLine("## Objets introuvables (contenu à créer)").AppendLine();
             foreach (var (item, count) in MissingItems.OrderByDescending(kv => kv.Value))
                 sb.AppendLine($"- {item} — {count}");
