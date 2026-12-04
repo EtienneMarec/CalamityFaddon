@@ -1129,6 +1129,8 @@ namespace CalamityFandom.Common.Debug
             // Crabulon, seconde phase (04/12, Full Fandom) : posée sur Crabulon ; Fungi Bomb chargée
             Expect(ContentSamples.NpcsByNetId[ModContent.NPCType<CalamityMod.NPCs.Crabulon.Crabulon>()].TryGetGlobalNPC<Common.NPCs.CrabulonBurrow>(out _), "CrabulonBurrow posé sur Crabulon");
             Expect(ModContent.TryFind<ModProjectile>("CalamityFandom", "FungiBomb", out _), "Fungi Bomb chargée");
+            // Meatmetal Sans, attaques du wiki (04/12, Full Fandom) : posées sur Sans ; Gaster Blaster chargé
+            Expect(ModContent.TryFind<ModProjectile>("CalamityFandom", "SansBlaster", out _) && ModContent.TryFind<ModBuff>("CalamityFandom", "BlueDyedSoul", out _), "Gaster Blaster et BDSM chargés");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");

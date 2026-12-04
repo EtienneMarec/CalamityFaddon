@@ -106,6 +106,7 @@ de la Galileo Gladius (`CrescentMoonProj`), lames de Cosmic Shiv, Galileo Gladiu
 
 ## 3. Améliorables
 
+- [ ] **Gaster Blaster** (04/12, Meatmetal Sans) — provisoire : tête de Skeletron du jeu ; os, lasers et rayons dessinés en aplats.
 - [ ] **The Fallen Ascended Master, Xeroc** (03/12) — image fixe du wiki (806×321, dessinée à 1/2), Guan Dao comprise :
       pas d'animation. Binding Wisp, Shadowspec Bolt/Meteor/Slash, éclairs, rayons statiques, trou noir : dessinés à la
       lueur (pas de sprite sur le wiki). Angry Spirit : Dungeon Spirit teinté.

@@ -8132,6 +8132,42 @@ Projectiles: {
 	FungiBomb: {
 		DisplayName: Fungi Bomb
 	}
+
+	SansWarning: {
+		DisplayName: Warning
+	}
+
+	SansGroundBone: {
+		DisplayName: Bone
+	}
+
+	SansThrow: {
+		DisplayName: Blue Dyed Soul Mode
+	}
+
+	SansBlaster: {
+		DisplayName: Gaster Blaster
+	}
+
+	SansCog: {
+		DisplayName: Metal Cog
+	}
+
+	SansLaser: {
+		DisplayName: Lazer
+	}
+
+	SansFireball: {
+		DisplayName: Fireball
+	}
+
+	SansSpinBone: {
+		DisplayName: Long Bone
+	}
+
+	SansMetalBone: {
+		DisplayName: Explosive Metal Bone
+	}
 }
 
 Stamina.Gauge: Stamina: {0}/{1}
@@ -8990,6 +9026,11 @@ Buffs: {
 	PutridAnnihilation: {
 		DisplayName: Putrid Annihilation
 		Description: You are decaying from this world
+	}
+
+	BlueDyedSoul: {
+		DisplayName: Blue Dyed Soul Mode
+		Description: Your soul is blue. You cannot fly
 	}
 }
 

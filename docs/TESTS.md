@@ -1472,6 +1472,20 @@ Lot du 04/12 (76) : Decapodita Sprout (Full Fandom)
       à côté du joueur et reprend ses attaques
 - [ ] À 1 % : il s'enfouit et part, butin lâché, compte comme vaincu. Calamity++ : rien de tout ça
 
+## 107. Lot du 04/12 (77) : Meatmetal Sans (attaques régulières)
+
+Lot du 04/12 (77) : Full Fandom ; invoquer Meatmetal Sans comme d'habitude (`/wikispawn Meatmetal Sans`)
+
+- [ ] Sans reste sur place (plus de sauts ni de piliers). Toutes les 3 s : « ! » rouges au sol sous le joueur, puis une
+      rangée d'os ; parfois le joueur est jeté (bas, haut, gauche, droite ; plus de vol) et les os sortent de la surface
+      qu'il touche. Gaster Blaster toutes les 20 s (tête de Skeletron provisoire) : vise 2 s, rayon blanc 5 s ; rarement un
+      grand (4 s / 4 s). Metal Cogs qui rebondissent 4 fois. Lasers lents : bleu (touche si on bouge), orange (si on reste
+      immobile), bordeaux, vert forêt, marron (au hasard) ; boules de feu (On Fire). Tout fait 1 dégât + Poisoned, et
+      les coups s'enchaînent presque sans invincibilité
+- [ ] Phase 2 (après 12 coups) : tout plus fréquent, grands Gaster Blasters 1 fois sur 2 toutes les 10 s, rouages qui se
+      divisent au premier rebond, lasers à effet tiré au hasard, os géant qui fait 3 tours au centre de l'écran, os de métal
+      qui explosent 5 s après être tombés, téléportation toutes les 10 s. Calamity++ : Sans de la version minimale
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (03/12) **Town Slimes** : la page dit « three / {{fantag}} six » sans dire lesquels sont d'un addon. Les six sont
@@ -1528,6 +1542,9 @@ Lot du 04/12 (76) : Decapodita Sprout (Full Fandom)
       aussi en Calamity++ ? (2) butin sans page (Guan Dao, Primordial Soul, Ascension, Xeroc's Grand Rock, sac) : A/B dans
       `docs/OBJETS_CITES.md`, section 10. (3) « 120 blocks away » pour la ronde des Wisps : mis à 60 cases (bord de
       l'arène de 120 cases de large), sinon ils seraient hors de l'écran.
+
+- [ ] (04/12) **Meatmetal Sans** : les attaques du wiki (lot 77) remplacent l'IA du Ravager en Full Fandom seulement ;
+      aussi en Calamity++ (la version minimale y est déjà dans les deux modes) ?
 
 - [ ] (04/12) **Crabulon** : (1) phase passive (Mushy, départ avec la Delicious Meat) faite en Full Fandom seulement ;
       aussi en Calamity++ ? (2) Seconde phase et départ à 1 % (lot 76) : Full Fandom seulement aussi ? Pas encore faits : l'apparition avec 2 147 483 647 Delicious Meat et le

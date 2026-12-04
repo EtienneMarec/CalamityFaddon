@@ -828,6 +828,25 @@ l'effet, vulnérable = 200 %). Tout le reste est un choix, réglable dans `Commo
   le faisait tomber à 0. Pas encore fait : ignorer
   l'invincibilité du joueur, os, Gaster Blasters, écran noir, Handheld Tank (`docs/ROADMAP.md`).
 
+### Meatmetal Sans : attaques (04/12, `Common/NPCs/MeatmetalSansFight.cs`)
+
+Page Ravager, Attacks (attaques régulières). Full Fandom seulement (décision en attente) : l'IA du Ravager de Calamity
+ne tourne plus, Sans reste sur place (gravité normale) ; Calamity++ garde la version minimale.
+- **[choix]** Fréquences (« every few seconds ») : os du sol toutes les 3 s (1,7 s en phase 2), dont 20 % (50 % en phase 2)
+  précédés d'un lancer BDSM (vitesse 18 dans une des 4 directions, 2 s au plus, puis os depuis la surface touchée) ;
+  rouages toutes les 4 s (2,5 s), lasers ou boules de feu (1 sur 3) toutes les 2,7 s (1,8 s) ; os géant toutes les 15 s ;
+  3 os de métal toutes les 3,3 s ; premier Gaster Blaster après 5 s. Marques « ! » 1 s, rangée de 9 os de 110 px.
+- **[choix]** Lasers : bordeaux = 1 chance sur 2 de suivre la règle du bleu, sinon inoffensif ; vert forêt = 1 chance sur 2
+  de toucher toujours, sinon règle de l'orange ; marron = une des quatre règles ; « bouger » = vitesse > 0,5. En phase 2,
+  la règle est celle d'une couleur tirée à part (la couleur affichée ne dit plus rien).
+- **[choix]** « ignore the player's invulnerability frames » : après un coup de ces attaques, l'invincibilité tombe à 6 images.
+- **[choix]** BDSM (buff Blue Dyed Soul Mode) : pas de vol, d'ailes ni de monture, gravité x1,5, tant que dure le lancer.
+- **[choix]** Gaster Blaster : tête de Skeletron du jeu en attendant un sprite (docs/SPRITES.md), placée à 24 cases (33 pour
+  un grand) du joueur ; rayon de 3000 px. Os dessinés en blanc (rectangles), Metal Cog = Cog du jeu, boules de feu du jeu.
+- **[choix]** Téléportation de la phase 2 : au sol, jusqu'à 56 cases à gauche ou à droite du joueur.
+- Pas encore faits (lots suivants) : attaques spéciales (boîtes, plateformes), dialogues après chaque coup et Listening,
+  Aichmomania, phase 1.5 (discours, épargner, trahison et messages de mort), Megalovania.
+
 ### Portages du 26/10 (`Content/Legacy/`, objets qui débloquent des recettes ou du butin)
 
 - **[choix]** **Psychotic Amulet** : retiré de Calamity en juin 2022, avant 2.0.1.005 (porté depuis le commit qui le
