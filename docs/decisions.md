@@ -4904,6 +4904,25 @@ Pages Crabulon (Spawn, « In Delicious Meat Ending route », Notes, Quotes) et D
 - **[choix]** Répliques dans le chat en bleu. Les deux modes : arrivée (1 % de chances le 1er avril : la publicité), 75 %,
   défaite ; Full Fandom : attaqué (fin de la phase passive), laissé tranquille (départ), seconde phase (enfouissement).
 
+### Yald'xoroath (04/12, `Content/NPCs/Yaldxoroath/`)
+
+- [choix] PV et dégâts de l'infobox (16 000 000 / 25 666 000 / 38 666 000 / 47 666 000 ; contact 380/500/620 ; DR 6,6 %,
+  défense 100). Dégâts des tirs : Blacklight Bolt 120/240/360, explosions 320/532/643, rayon 600/700/1000, failles 666/742/850,
+  trous noir/blanc 213/582/698 (les nombres de la page, attribués aux attaques qui leur ressemblent).
+- [choix] Phases à 70 % et 40 % (la page donne trois phases sans seuils) ; sous 10 %, le grand rayon final, puis il clignote
+  4 s avant de mourir (« fades away »). Attaques tirées au hasard dans la phase, sans répétition ; vol avec salves de 3 bolts
+  (1 sur 3 qui suivent) entre deux attaques. Phase 3 = ses quatre attaques + deux de la phase 2 au hasard.
+- [choix] Pas de système de parade : le pulsar se survit en s'éloignant. Formes de la phase 1 : carré, triangle ou cercle de
+  24 bolts qui se brisent vers le joueur.
+- [choix] Arène : mur à 240 blocs du point d'apparition (poussière blanche) ; 20 s dehors → mort « YOU CANNOT ESCAPE »
+  (la page parle d'une arène sans en donner la taille).
+- [choix] Abyssal Light : -60 PV/s, 50 % des tirs ; Total Annihilation : -1000 PV/s (rayon final, failles). Valeurs inventées,
+  les pages des debuffs ne donnent pas de chiffre.
+- [choix] Ciel teinté par phase (bleu nuit, violet, blanc), tonnerre ; aurore une fois vaincu (`YaldSystem.Aurora`).
+- [choix] Nameless Fish of Light : pêché 1/150 dans le Hallow souterrain en Hardmode ; appel seulement après Xeroc (la page
+  demande aussi Zeratros, absent du mod) ; non consommé si l'appel échoue. Superboss : pas de Taming. Butin sans page non
+  fait (section 10 de `docs/OBJETS_CITES.md`).
+
 ### Crabulon : apparition et phase passive (04/12, `Content/NPCs/MushroomElemental/`, `Common/NPCs/CrabulonPassive.cs`)
 
 Pages Crabulon (Spawn, Behavior), Mushroom Elemental et Mushy.

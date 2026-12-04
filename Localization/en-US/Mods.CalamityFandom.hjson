@@ -6955,6 +6955,11 @@ Items: {
 			Not consumable
 			'''
 	}
+
+	NamelessFishofLight: {
+		DisplayName: Nameless Fish of Light
+		Tooltip: Right click to bring forth The End
+	}
 }
 
 Projectiles: {
@@ -8384,6 +8389,46 @@ Projectiles: {
 	MeatExplosion: {
 		DisplayName: Delicious Meat
 	}
+
+	BlacklightBolt: {
+		DisplayName: Blacklight Bolt
+	}
+	YaldBlackHole: {
+		DisplayName: Black Hole
+	}
+	YaldWhiteHole: {
+		DisplayName: White Hole
+	}
+	PulsarExplosion: {
+		DisplayName: Darklight Burst
+	}
+	SlitheringBolt: {
+		DisplayName: Slithering Bolt
+	}
+	LightLine: {
+		DisplayName: Light Burst
+	}
+	RealityRift: {
+		DisplayName: Phantom Rift
+	}
+	LightBurst: {
+		DisplayName: Light Burst
+	}
+	DarkPlanet: {
+		DisplayName: Blacklight Planet
+	}
+	DistortedSphere: {
+		DisplayName: Distorted Sphere
+	}
+	LightCube: {
+		DisplayName: Glowing Cube
+	}
+	CubeShard: {
+		DisplayName: Cube Shard
+	}
+	ArchonicDeathray: {
+		DisplayName: Archonic Deathray
+	}
 }
 
 Stamina.Gauge: Stamina: {0}/{1}
@@ -9267,6 +9312,15 @@ Buffs: {
 	Scorinfestation: {
 		DisplayName: Scorinfestation
 		Description: Consumed by magma
+	}
+
+	TotalAnnihilation: {
+		DisplayName: Total Annihilation
+		Description: Your are being removed from reality
+	}
+	AbyssalLight: {
+		DisplayName: Abyssal Light
+		Description: You Feel Yourself Being Smited By Dark Light
 	}
 }
 
@@ -10422,6 +10476,20 @@ NPCs: {
 
 	MushroomShield: {
 		DisplayName: Mushroom Shield
+	}
+
+	Yaldxoroath: {
+		DisplayName: The Unimaginable Deity, Yald'xoroath
+		QuoteSpawn: Preposterous...You think you can defeat such an force such as me?...YOU WILL PERISH!
+		QuoteAgain: A mere mortal who denies his own regression! Why do you mere mortals still dare oppose me?!
+		Quote98: Hmph!
+		Quote92: Fine, so be it then, you shall suffer!
+		Quote85: I AM THE ONE WHO GOVERNS THIS WORLD!, And now that you and everyone have already proven their foolishness, it is my duty to PURGE YOUR WORLD!
+		Quote81: I shall rain down punishment from the heavens!
+		Quote77: YOU SHALL PERISH!
+		Phase3: You Dare Defy me!?...YOU WILL PERISH FROM THIS WORLD FOR GOOD!
+		CannotEscape: YOU CANNOT ESCAPE
+		NotYet: The fish stays silent. Something greater must fall first.
 	}
 }
 

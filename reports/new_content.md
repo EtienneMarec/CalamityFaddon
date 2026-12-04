@@ -1350,7 +1350,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [ ] Gooz Sayer's Coin — addon: Deimos, the Starborn Princess
 - [x] Kos Fragment
 - [x] Lantern Shard — addon: Calamity: Tales of the Aquatic
-- [ ] Nameless Fish of Light
+- [x] Nameless Fish of Light
 - [x] Oddest Mushroom
 - [x] Old Power Cell
 - [x] Poisoned Sclera
@@ -1430,7 +1430,7 @@ _Généré par `tools/wiki_index.py`._ Pages avec infobox dont le titre ne corre
 - [x] Purgatory Arbiter, Umbrus — addon: Calamity Loot Swap
 - [ ] Reactive Guardian, Sodis — addon: Calamity: Tales of the Aquatic
 - [x] The Fallen Ascended Master, Xeroc
-- [ ] The Unimaginable Deity, Yald'xoroath — addon: Wrath of the God's
+- [x] The Unimaginable Deity, Yald'xoroath — addon: Wrath of the God's
 - [ ] Vision of the Tyrant — addon: Calamity: Community Remix
 
 ## Pet Summon (11)

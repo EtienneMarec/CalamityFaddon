@@ -1693,6 +1693,20 @@ Lot du 04/12 (90) : Martian Distress Beacon (après avoir vaincu The Starborn Mo
 - [ ] Mort : explosion de Glowing Mushrooms ; ensuite `/wikispawn Crabulon` ne fait plus rien (« gone for good ») :
       **à faire dans un monde de test**, Crabulon ne revient plus jamais dans ce monde
 
+## 124. Lot du 04/12 (94) : Yald'xoroath, Nameless Fish of Light
+
+`/wikigive Nameless Fish of Light` puis `/wikispawn The Unimaginable Deity, Yald'xoroath`
+
+- [ ] Nameless Fish of Light : clic droit sans Xeroc vaincu → message, rien ne se passe ; après Xeroc → le boss apparaît
+      (poisson consommé) ; pêche : 1/150 dans le Hallow souterrain en Hardmode
+- [ ] Arrivée : réplique, mur de poussière à 240 blocs du centre ; 20 s dehors → mort « YOU CANNOT ESCAPE »
+- [ ] Phase 1 : salves de bolts entre les attaques ; formes (carré/triangle/cercle) qui se brisent ; pulsar (s'éloigner) ;
+      murs de lumière ; trou noir. Répliques à 98, 92, 85, 81 et 77 % (trou noir juste après 77 %)
+- [ ] Phase 2 (70 %) : planète sombre, trou blanc, explosions de lumière, cube qui éclate, lame ; ciel qui change
+- [ ] Phase 3 (40 %) : message bleu, spirales, bullet hell, rayon qui tourne, plus deux attaques de la phase 2
+- [ ] Sous 10 % : grand rayon final, puis il clignote 4 s et meurt ; Abyssal Light (-60 PV/s) et Total Annihilation
+      (-1000 PV/s) au contact de ses tirs
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (03/12) **Town Slimes** : la page dit « three / {{fantag}} six » sans dire lesquels sont d'un addon. Les six sont
@@ -1777,6 +1791,11 @@ Lot du 04/12 (90) : Martian Distress Beacon (après avoir vaincu The Starborn Mo
 - [ ] (04/12) **Route de la viande** (Crabulon intoxiqué) : faite dans les deux modes, avec `/wikimeat` pour la tester
       (les 2 147 483 647 Delicious Meat sont impossibles à réunir). Le remplacement des Yharic Delight par de la Meat
       (Notes) seulement en Full Fandom. Autre possibilité : la route en Full Fandom seulement.
+- [ ] (04/12) **Yald'xoroath** : fait dans les deux modes (superboss, pas de Taming). Sa page demande Xeroc **et Zeratros**
+      vaincus : Zeratros n'existe pas dans le mod (pas de page jouable), seul Xeroc est demandé. Son butin (Falsehood, The
+      Lightmare, Slithering Scepter, Abyssal Reaper, Staff Of Trapped Souls, Indignation, Unbelievable Orb, lore) n'a pas
+      de page : A = rien (comme maintenant), B = objets inventés en Calamity++ seulement (`docs/OBJETS_CITES.md`, section 10).
+
 - [ ] (04/12) **Crabulon** : (1) phase passive (Mushy, départ avec la Delicious Meat) faite en Full Fandom seulement ;
       aussi en Calamity++ ? (2) Seconde phase et départ à 1 % (lot 76) : Full Fandom seulement aussi ? Pas encore faits : l'apparition avec 2 147 483 647 Delicious Meat et le
       Crabulon « intoxiqué » de la Delicious Meat Ending. (3) Note de la page « manger un Yharic Delight pendant le combat
