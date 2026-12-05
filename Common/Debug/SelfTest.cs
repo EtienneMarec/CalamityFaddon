@@ -1653,6 +1653,18 @@ namespace CalamityFandom.Common.Debug
             // Lot 150 (05/12) : Plasma Rifle de 2.0.1.005 en Full Fandom seulement
             Expect(Common.Config.FandomMode.IsFull == (ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Magic.PlasmaRifle>()].shoot
                 == ModContent.ProjectileType<Content.Legacy.Projectiles.Magic.LegacyPlasmaShot>()), "Refontes (lot 150) : Plasma Rifle de 2.0.1.005 en Full Fandom seulement");
+            // Lot 151 (05/12) : Glaive, Blazing Star et Toxicant Twister de 2.0.1.005 en Full Fandom seulement
+            {
+                bool full = Common.Config.FandomMode.IsFull;
+                Item glaive = ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Rogue.Glaive>()];
+                Item star = ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Rogue.BlazingStar>()];
+                Item twister = ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Rogue.ToxicantTwister>()];
+                Expect(full == (glaive.shoot == ModContent.ProjectileType<Content.Legacy.Projectiles.Rogue.LegacyGlaive>())
+                    && full == (star.shoot == ModContent.ProjectileType<Content.Legacy.Projectiles.Rogue.LegacyBlazingStar>())
+                    && full == (twister.shoot == ModContent.ProjectileType<Content.Legacy.Projectiles.Rogue.LegacyToxicantTwister>())
+                    && (!full || glaive.maxStack == 3 && star.maxStack == 4),
+                    $"Refontes (lot 151) : Glaive, Blazing Star et Toxicant Twister de 2.0.1.005 en Full Fandom seulement (piles {glaive.maxStack}/{star.maxStack})");
+            }
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");

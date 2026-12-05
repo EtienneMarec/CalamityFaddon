@@ -4079,6 +4079,24 @@ sont annulés. Mana : 40, un quart au clic droit (déjà le cas chez Calamity).
 
 - [technique] Les nuages toxiques (ceux du Toxic Flask de Terraria) sont rendus magiques.
 
+### Lot du 05/12 (151) : Glaive, Blazing Star et Toxicant Twister, version 2.0.1.005 en Full Fandom (`Common/Legacy/FullFandomRefontesRogue.cs`)
+
+Même règle que le lot 144, pour les armes Rogue : nouveau GlobalItem `FullFandomRefontesRogue`. Les frappes furtives
+restent consommées par Calamity ; les multiplicateurs furtifs de l'arme actuelle (`RogueWeapon.ModifyShootStats`) sont
+annulés puis remplacés par ceux de 2.0.1.005 (Glaive : vitesse ×1,8 ; Blazing Star : dégâts ×1,55 ; Toxicant Twister :
+dégâts ×1,35). Projectiles portés dans `Content/Legacy/Projectiles/Rogue/LegacyRogueRefontes1205.cs` (sprite de l'arme,
+inchangé).
+
+- [choix] Glaive et Blazing Star : piles de 3 et 4 (`stack` des pages) ; on peut lancer autant de boomerangs que la pile
+  compte d'exemplaires (« The amount of boomerangs thrown is dependent on stack size »).
+- [choix] « Return to the player after hitting four enemies » : le boomerang traverse tout (pas de `penetrate` qui le
+  détruirait comme en 2.0.1.005) et revient au 4e ennemi touché ; il revient aussi en touchant un bloc (rebond), ou après
+  45 (Glaive) / 40 (Blazing Star) images, comme en 2.0.1.005. Frappe furtive : jamais de retour sur ennemi.
+- [choix] Blazing Star furtive : une étoile par exemplaire de la pile, en éventail de ±8° (2.0.1.005 lançait une étoile de
+  plus par exemplaire à des angles aléatoires) ; toutes marquées furtives. Pile de 1 : une seule étoile.
+- [technique] Toxicant Twister : ToxicantTwisterTwoPointZero (retiré de Calamity) et ToxicantTwisterDust (refait) portés ;
+  un seul boomerang (Calamity 2.2.2 en lance quatre). Les stats viennent de la page (WikiStats).
+
 ### Antlion Bar (03/12)
 
 - [choix] La page dit « 25 Antlion Ore au Glass Kiln » mais aucun registre ne contient la recette : ajoutée à notre wiki

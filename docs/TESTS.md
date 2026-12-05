@@ -2230,6 +2230,18 @@ Lot du 04/12 (114) : Flame Cube, Exo Box, Plague Station
       Infobulle de la page
 - [ ] Calamity++ : le Plasma Rifle de Calamity 2.2.2, inchangé
 
+## 176. Lot du 05/12 (151) : boomerangs Rogue, version 2.0.1.005 en Full Fandom
+
+`/wikigive Glaive, Blazing Star, Toxicant Twister` (piles pleines : 3 et 4)
+
+- [ ] Full Fandom : Glaive et Blazing Star s'empilent (3 et 4) ; autant de boomerangs en vol que d'exemplaires dans la pile ;
+      ils rebondissent sur les blocs puis reviennent, ou après 4 ennemis touchés. Frappe furtive : Glaive 80 % plus rapide
+      qui traverse tout ; Blazing Star, toutes les étoiles de la pile d'un coup en éventail, 155 % des dégâts, traversent
+      tout. Toxicant Twister : un boomerang qui ralentit puis fonce sur la cible la plus proche (un tiers des dégâts avant),
+      traverse blocs et ennemis, revient après l'avoir touchée (Sulphuric Poisoning 3 s) ; frappe furtive (135 %) : vise plus
+      vite et lâche du sable (Sulphuric Poisoning 2 s). Infobulles des pages
+- [ ] Calamity++ : les trois armes de Calamity 2.2.2, inchangées
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (04/12) **Giant Plantera Bulb en double** : Calamity 2.2.2 en a déjà une (tuile `GiantPlanteraBulb`, 5 × 5, qui

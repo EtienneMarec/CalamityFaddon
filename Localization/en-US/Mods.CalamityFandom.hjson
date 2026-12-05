@@ -7485,6 +7485,10 @@ Projectiles: {
 	LegacyShadecrystal.DisplayName: Shadecrystal
 	LegacyPlasmaShot.DisplayName: Plasma Blast
 	LegacyPlasmaBolt.DisplayName: Plasma Bolt
+	LegacyGlaive.DisplayName: Glaive
+	LegacyBlazingStar.DisplayName: Blazing Star
+	LegacyToxicantTwister.DisplayName: Toxicant Twister
+	LegacyToxicantDust.DisplayName: Toxicant Dust
 	PlagueBalloonBee.DisplayName: Plague Bee
 	VoidBarrierBurst.DisplayName: Void Barrier
 	VoidDarkEnergy.DisplayName: Dark Energy
@@ -11976,6 +11980,22 @@ FullFandomRefontes: {
 	Shadethrower.Tooltip: 66% chance to not consume gel
 	SparkSpreader.Tooltip: 70% chance to not consume gel
 	Leviatitan.Tooltip: Converts musket balls into toxic and normal water blasts
+	Glaive.Tooltip:
+		'''
+		Stacks up to 3
+		Stealth strikes are super fast and pierce infinitely
+		'''
+	BlazingStar.Tooltip:
+		'''
+		Stacks up to 4
+		Stealth strikes release all stars at once with infinite piercing
+		'''
+	ToxicantTwister.Tooltip:
+		'''
+		Throws a slow moving boomerang
+		After a few moments, the boomerang chooses a target and rapidly homes in
+		Stealth strikes home in faster and rapidly release sand
+		'''
 	PlasmaRifle.Tooltip:
 		'''
 		Fires a plasma blast that explodes
