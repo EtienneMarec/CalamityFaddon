@@ -7493,6 +7493,15 @@ Projectiles: {
 	LegacyDestructionBolt.DisplayName: Destruction Bolt
 	LegacyMoltenAmputator.DisplayName: Molten Amputator
 	LegacyMoltenBlob.DisplayName: Molten Blob
+	LegacySpearofDestiny.DisplayName: Spear of Destiny
+	LegacyIchorSpear.DisplayName: Ichor Spear
+	LegacyExorcism.DisplayName: Exorcism
+	LegacyExorcismShockwave.DisplayName: Exorcism
+	LegacyExorcismStar.DisplayName: Hallowed Star
+	LegacyCinquedea.DisplayName: Cinquedea
+	LegacyMeteorFist.DisplayName: Meteor Fist
+	LegacyDeepWounder.DisplayName: Deep Wounder
+	LegacyDeepWounderWater.DisplayName: Abyssal Water
 	PlagueBalloonBee.DisplayName: Plague Bee
 	VoidBarrierBurst.DisplayName: Void Barrier
 	VoidDarkEnergy.DisplayName: Dark Energy
@@ -11984,6 +11993,28 @@ FullFandomRefontes: {
 	Shadethrower.Tooltip: 66% chance to not consume gel
 	SparkSpreader.Tooltip: 70% chance to not consume gel
 	Leviatitan.Tooltip: Converts musket balls into toxic and normal water blasts
+	MeteorFist.Tooltip:
+		'''
+		Fires a fist that explodes
+		Stealth strikes make the fist ricochet between enemies up to 4 times
+		'''
+	DeepWounder.Tooltip:
+		'''
+		Throws an abyssal hatchet that inflicts Armor Crunch and Marked for Death to the enemies it hits
+		Stealth strikes cause the hatchet to be thrown faster and trail water, inflicting Crush Depth in addition to the other debuffs
+		'''
+	SpearofDestiny.Tooltip:
+		'''
+		Throws three spears with the outer two having homing capabilities
+		Stealth strikes cause all three spears to home in, ignore tiles, and pierce more
+		'''
+	Exorcism.Tooltip:
+		'''
+		Throws a hallowed cross which explodes into a flash of light that damages nearby enemies, closer enemies receiving more damage
+		As the cross travels downwards, the damage inflicted by both the cross and flash increases constantly
+		Stealth strikes cause the cross to be thrown with full damage immediately. Hallowed stars fall when the cross explodes
+		'''
+	Cinquedea.Tooltip: Stealth strikes home in after hitting an enemy
 	StarofDestruction.Tooltip:
 		'''
 		Fires a huge destructive mine that explodes into destruction bolts

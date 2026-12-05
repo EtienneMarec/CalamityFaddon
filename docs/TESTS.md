@@ -2253,6 +2253,28 @@ Lot du 04/12 (114) : Flame Cube, Exo Box, Plague Station
       « focus » qui vide la furtivité). Infobulles des pages
 - [ ] Calamity++ : les deux armes de Calamity 2.2.2, inchangées (clic droit de la Molten Amputator compris)
 
+## 178. Lot du 05/12 (153) : armes Rogue, version 2.0.1.005 en Full Fandom
+
+`/wikigive Spear of Destiny, Exorcism, Cinquedea`
+
+- [ ] Full Fandom : Spear of Destiny, trois lances (les deux extérieures visent fort les ennemis, celle du centre est une
+      Ichor Spear droite), Ichor 2 s, traversent une fois ; frappe furtive : les trois visent, traversent les blocs et
+      deux ennemis de plus, lueur dorée. Exorcism : croix qui tombe, de plus en plus lumineuse et forte, et explose en éclair
+      (plus fort près du centre) ; frappe furtive : chargée d'emblée, 4 à 6 étoiles tombent du ciel. Cinquedea : dague qui
+      file puis tombe, traverse un ennemi ; frappe furtive : vise les ennemis proches après en avoir touché un. Infobulles
+      des pages
+- [ ] Calamity++ : les trois armes de Calamity 2.2.2, inchangées
+
+## 179. Lot du 05/12 (154) : armes Rogue, version 2.0.1.005 en Full Fandom
+
+`/wikigive Meteor Fist, Deep Wounder`
+
+- [ ] Full Fandom : Meteor Fist, poing qui accélère, retombe un peu et explose (On Fire! 2 s) ; frappe furtive : sans
+      gravité, rebondit d'ennemi en ennemi jusqu'à 4 fois. Deep Wounder : hachette qui tourne, traverse les ennemis et se
+      brise sur les blocs (Armor Crunch, Marked for Death 2 s) ; frappe furtive 50 % plus rapide, traîne d'eau qui tombe,
+      Crush Depth en plus. Infobulles des pages
+- [ ] Calamity++ : les deux armes de Calamity 2.2.2, inchangées
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (04/12) **Giant Plantera Bulb en double** : Calamity 2.2.2 en a déjà une (tuile `GiantPlanteraBulb`, 5 × 5, qui

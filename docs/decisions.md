@@ -4110,6 +4110,25 @@ MoltenBlobThrown (retiré) portés ; multiplicateurs furtifs de 2.0.1.005 : dég
   Calamity (`mouseRight`) dans PreItemCheck quand on la tient en Full Fandom.
 - [technique] Sprite de 2.0.1.005 pour la faux lancée et les globes (l'objet garde le sprite du wiki).
 
+### Lot du 05/12 (153) : Spear of Destiny, Exorcism et Cinquedea, version 2.0.1.005 en Full Fandom (`Common/Legacy/FullFandomRefontesRogue.cs`)
+
+Même règle que le lot 151. Projectiles SpearofDestinyProjectile, IchorSpearProj, ExorcismProj, ExorcismShockwave,
+CinquedeaProj (refaits) et ExorcismStar (retiré) portés ; multiplicateur furtif de 2.0.1.005 : dégâts ×1,15 (Exorcism),
+aucun pour les deux autres.
+
+- [choix] Spear of Destiny furtive : « pierce two additional times » (page) ; 2.0.1.005 n'en ajoutait qu'une.
+- [technique] Sprites de 2.0.1.005 pour les lances (Spear of Destiny, Ichor Spear, lueur furtive), la croix et les étoiles
+  de l'Exorcism (sprites refaits depuis) ; la Cinquedea garde le sien (inchangé).
+
+### Lot du 05/12 (154) : Meteor Fist et Deep Wounder, version 2.0.1.005 en Full Fandom (`Common/Legacy/FullFandomRefontesRogue.cs`)
+
+Même règle que le lot 151. Projectiles MeteorFistProj, DeepWounderProjectile et DeepWounderWater (refaits) portés ;
+multiplicateur furtif de 2.0.1.005 : vitesse ×1,5 (Deep Wounder), aucun pour le Meteor Fist.
+
+- [technique] Sprite de 2.0.1.005 pour la hachette lancée (refait depuis) ; le poing et l'eau gardent les leurs (inchangés).
+- [technique] « 500% damage to Amazon and Amazon Prime » (Deep Wounder) : ces boss n'existent pas dans le mod ; à faire
+  avec eux.
+
 ### Antlion Bar (03/12)
 
 - [choix] La page dit « 25 Antlion Ore au Glass Kiln » mais aucun registre ne contient la recette : ajoutée à notre wiki

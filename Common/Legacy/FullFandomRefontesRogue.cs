@@ -29,13 +29,25 @@ namespace CalamityFandom.Common.Legacy
     ///   un par ennemi touché (jusqu'à 16) ; frappe furtive : toujours 16 éclairs.
     /// - Wiki : Molten Amputator.txt — faux boomerang qui lâche des globes de lave sur les ennemis touchés ; frappe furtive : des
     ///   globes en vol et davantage à l'impact. Le clic droit (« focus » de Calamity) est neutralisé.
+    /// Lot du 05/12 (153) :
+    /// - Wiki : Spear of Destiny.txt — trois lances (−7°, 0°, +7°) : les deux extérieures visent les ennemis, celle du centre
+    ///   est une Ichor Spear ; frappe furtive : les trois visent, traversent les blocs et deux ennemis de plus.
+    /// - Wiki : Exorcism.txt — croix qui tombe, de plus en plus forte, et explose en éclair (plus fort près du centre) ; frappe
+    ///   furtive (115 %) : chargée d'emblée, des étoiles tombent du ciel.
+    /// - Wiki : Cinquedea.txt — dague qui tombe, traverse un ennemi ; frappe furtive : vise les ennemis après en avoir touché un.
+    /// Lot du 05/12 (154) :
+    /// - Wiki : Meteor Fist.txt — poing qui explose ; frappe furtive : ricoche d'ennemi en ennemi jusqu'à 4 fois.
+    /// - Wiki : Deep Wounder.txt — hachette (Armor Crunch, Marked for Death) ; frappe furtive 50 % plus rapide avec traîne
+    ///   d'eau, Crush Depth en plus.
     /// </summary>
     public class FullFandomRefontesRogue : GlobalItem
     {
         public override bool AppliesToEntity(Item entity, bool lateInstantiation) =>
             FandomMode.IsFull && (entity.type == ModContent.ItemType<Glaive>() || entity.type == ModContent.ItemType<BlazingStar>()
             || entity.type == ModContent.ItemType<ToxicantTwister>() || entity.type == ModContent.ItemType<StarofDestruction>()
-            || entity.type == ModContent.ItemType<MoltenAmputator>());
+            || entity.type == ModContent.ItemType<MoltenAmputator>() || entity.type == ModContent.ItemType<SpearofDestiny>()
+            || entity.type == ModContent.ItemType<Exorcism>() || entity.type == ModContent.ItemType<Cinquedea>()
+            || entity.type == ModContent.ItemType<MeteorFist>() || entity.type == ModContent.ItemType<DeepWounder>());
 
         /// <summary>Multiplicateurs furtifs de 2.0.1.005 (dégâts, vitesse).</summary>
         private static (float damage, float velocity) OldStealth(int type)
@@ -50,6 +62,10 @@ namespace CalamityFandom.Common.Legacy
                 return (0.8f, 1f);
             if (type == ModContent.ItemType<MoltenAmputator>())
                 return (1.07f, 1f);
+            if (type == ModContent.ItemType<Exorcism>())
+                return (1.15f, 1f);
+            if (type == ModContent.ItemType<DeepWounder>())
+                return (1f, 1.5f);
             return (1f, 1f);
         }
 
@@ -74,6 +90,22 @@ namespace CalamityFandom.Common.Legacy
                 item.shoot = ModContent.ProjectileType<LegacyMoltenAmputator>();
                 item.UseSound = Terraria.ID.SoundID.Item1;
             }
+            else if (item.type == ModContent.ItemType<SpearofDestiny>())
+            {
+                item.shoot = ModContent.ProjectileType<LegacySpearofDestiny>();
+                item.UseSound = Terraria.ID.SoundID.Item1;
+            }
+            else if (item.type == ModContent.ItemType<Exorcism>())
+            {
+                item.shoot = ModContent.ProjectileType<LegacyExorcism>();
+                item.UseSound = Terraria.ID.SoundID.Item1;
+            }
+            else if (item.type == ModContent.ItemType<Cinquedea>())
+                item.shoot = ModContent.ProjectileType<LegacyCinquedea>();
+            else if (item.type == ModContent.ItemType<MeteorFist>())
+                item.shoot = ModContent.ProjectileType<LegacyMeteorFist>();
+            else if (item.type == ModContent.ItemType<DeepWounder>())
+                item.shoot = ModContent.ProjectileType<LegacyDeepWounder>();
         }
 
         // Autant de boomerangs en vol que d'exemplaires dans la pile
@@ -107,7 +139,29 @@ namespace CalamityFandom.Common.Legacy
                 }
                 return false;
             }
-            Projectile proj = Projectile.NewProjectileDirect(source, position, velocity, item.shoot, damage, knockback, player.whoAmI);
+            if (item.type == ModContent.ItemType<SpearofDestiny>())
+            {
+                // Trois lances ; celle du centre est une Ichor Spear, sauf en frappe furtive
+                for (int angle = -7; angle <= 7; angle += 7)
+                {
+                    int spear = angle != 0 || stealth ? item.shoot : ModContent.ProjectileType<LegacyIchorSpear>();
+                    Projectile.NewProjectileDirect(source, position, velocity.RotatedBy(MathHelper.ToRadians(angle)), spear, damage, knockback, player.whoAmI)
+                        .Calamity().stealthStrike = stealth;
+                }
+                return false;
+            }
+            // Exorcism : ai[0] = charge (1, ou 2 en frappe furtive), ai[1] = dégâts de base ; Cinquedea : ai[1] = 1 en frappe furtive
+            float ai0 = 0f, ai1 = 0f;
+            if (item.type == ModContent.ItemType<Exorcism>())
+            {
+                ai0 = stealth ? 2f : 1f;
+                ai1 = damage;
+            }
+            else if (item.type == ModContent.ItemType<Cinquedea>() && stealth)
+                ai1 = 1f;
+            else if (item.type == ModContent.ItemType<MeteorFist>() && stealth)
+                ai1 = 4f;
+            Projectile proj = Projectile.NewProjectileDirect(source, position, velocity, item.shoot, damage, knockback, player.whoAmI, ai0, ai1);
             proj.Calamity().stealthStrike = stealth;
             return false;
         }

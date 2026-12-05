@@ -615,4 +615,580 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
             }
         }
     }
+
+    /// <summary>
+    /// Spear of Destiny (SpearofDestinyProjectile de 2.0.1.005, refait) : javelot qui vise fortement les ennemis à 300 px
+    /// (visibles, sauf en frappe furtive), Ichor 2 s, traverse une fois ; frappe furtive : traverse les blocs et deux ennemis
+    /// de plus (page), lueur dorée. Sprites de 2.0.1.005.
+    /// </summary>
+    public class LegacySpearofDestiny : ModProjectile
+    {
+        private bool initialized;
+
+        public override void SetStaticDefaults()
+        {
+            ProjectileID.Sets.TrailCacheLength[Type] = 5;
+            ProjectileID.Sets.TrailingMode[Type] = 0;
+        }
+
+        public override void SetDefaults()
+        {
+            Projectile.width = 12;
+            Projectile.height = 12;
+            Projectile.friendly = true;
+            Projectile.ignoreWater = true;
+            Projectile.penetrate = 2;
+            Projectile.aiStyle = ProjAIStyleID.StickProjectile;
+            Projectile.timeLeft = 600;
+            AIType = ProjectileID.BoneJavelin;
+            Projectile.DamageType = ModContent.GetInstance<RogueDamageClass>();
+            Projectile.usesLocalNPCImmunity = true;
+            Projectile.localNPCHitCooldown = 10;
+        }
+
+        public override void AI()
+        {
+            if (!initialized)
+            {
+                if (Projectile.Calamity().stealthStrike)
+                {
+                    Projectile.penetrate += 2;
+                    Projectile.tileCollide = false;
+                }
+                initialized = true;
+            }
+            if (Main.rand.NextBool(4))
+                Dust.NewDust(Projectile.position + Projectile.velocity, Projectile.width, Projectile.height, 246, Projectile.velocity.X * 0.5f, Projectile.velocity.Y * 0.5f);
+            Projectile.rotation = Projectile.velocity.ToRotation() + MathHelper.PiOver4;
+            for (int i = 0; i < Main.maxNPCs; i++)
+            {
+                NPC npc = Main.npc[i];
+                if (!npc.CanBeChasedBy(Projectile))
+                    continue;
+                float extraDistance = npc.width / 2f + npc.height / 2f;
+                bool canHit = Projectile.Calamity().stealthStrike || Collision.CanHit(Projectile.Center, 1, 1, npc.Center, 1, 1);
+                if (Vector2.Distance(npc.Center, Projectile.Center) < 300f + extraDistance && canHit)
+                {
+                    Projectile.extraUpdates = 2;
+                    Vector2 direction = Projectile.SafeDirectionTo(npc.Center, Vector2.UnitY);
+                    Projectile.velocity = (Projectile.velocity * 20f + direction * 12f) / 21f;
+                    break;
+                }
+            }
+        }
+
+        public override bool PreDraw(ref Color lightColor)
+        {
+            CalamityUtils.DrawAfterimagesCentered(Projectile, ProjectileID.Sets.TrailingMode[Type], lightColor, 1);
+            return false;
+        }
+
+        public override void PostDraw(Color lightColor)
+        {
+            if (!Projectile.Calamity().stealthStrike)
+                return;
+            Texture2D tex = ModContent.Request<Texture2D>(Texture + "Glow").Value;
+            Main.EntitySpriteDraw(tex, Projectile.Center - Main.screenPosition, null, Color.White, Projectile.rotation, tex.Size() / 2, Projectile.scale, SpriteEffects.None, 0);
+        }
+
+        public override void OnKill(int timeLeft)
+        {
+            for (int i = 0; i <= 10; i++)
+                Dust.NewDust(Projectile.position + Projectile.velocity, Projectile.width, Projectile.height, 246, Projectile.oldVelocity.X * 0.5f, Projectile.oldVelocity.Y * 0.5f);
+        }
+
+        public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(BuffID.Ichor, 120);
+    }
+
+    /// <summary>Lance centrale de la Spear of Destiny hors frappe furtive (IchorSpearProj de 2.0.1.005) : javelot sans tête chercheuse, Ichor 2 s.</summary>
+    public class LegacyIchorSpear : ModProjectile
+    {
+        public override void SetDefaults()
+        {
+            Projectile.width = 12;
+            Projectile.height = 12;
+            Projectile.friendly = true;
+            Projectile.ignoreWater = true;
+            Projectile.penetrate = 2;
+            Projectile.aiStyle = ProjAIStyleID.StickProjectile;
+            Projectile.timeLeft = 600;
+            AIType = ProjectileID.BoneJavelin;
+            Projectile.DamageType = ModContent.GetInstance<RogueDamageClass>();
+        }
+
+        public override void AI()
+        {
+            if (Main.rand.NextBool(4))
+                Dust.NewDust(Projectile.position + Projectile.velocity, Projectile.width, Projectile.height, 246, Projectile.velocity.X * 0.5f, Projectile.velocity.Y * 0.5f);
+            Projectile.rotation = Projectile.velocity.ToRotation() + MathHelper.PiOver4;
+            if (Projectile.spriteDirection == -1)
+                Projectile.rotation -= MathHelper.PiOver2;
+        }
+
+        public override bool PreDraw(ref Color lightColor)
+        {
+            Texture2D tex = ModContent.Request<Texture2D>(Texture).Value;
+            Main.EntitySpriteDraw(tex, Projectile.Center - Main.screenPosition, null, Projectile.GetAlpha(lightColor), Projectile.rotation, tex.Size() / 2f, Projectile.scale, SpriteEffects.None, 0);
+            return false;
+        }
+
+        public override void OnKill(int timeLeft)
+        {
+            for (int i = 0; i <= 10; i++)
+                Dust.NewDust(Projectile.position + Projectile.velocity, Projectile.width, Projectile.height, 246, Projectile.oldVelocity.X * 0.5f, Projectile.oldVelocity.Y * 0.5f);
+        }
+
+        public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(BuffID.Ichor, 120);
+    }
+
+    /// <summary>
+    /// Exorcism (ExorcismProj de 2.0.1.005, refait) : croix soumise à la gravité dont les dégâts montent en tombant (×1 à ×2) ;
+    /// explose au contact en un éclair de lumière (LegacyExorcismShockwave). Frappe furtive : chargée d'emblée (ai[0] = 2) et
+    /// 4 à 6 étoiles (LegacyExorcismStar) tombent du ciel. ai[1] = dégâts de base. Sprite de 2.0.1.005.
+    /// </summary>
+    public class LegacyExorcism : ModProjectile
+    {
+        public override void SetDefaults()
+        {
+            Projectile.width = 20;
+            Projectile.height = 20;
+            Projectile.friendly = true;
+            Projectile.ignoreWater = true;
+            Projectile.penetrate = 1;
+            Projectile.tileCollide = true;
+            Projectile.timeLeft = 600;
+            Projectile.DamageType = ModContent.GetInstance<RogueDamageClass>();
+            Projectile.extraUpdates = 1;
+        }
+
+        public override void AI()
+        {
+            Projectile.velocity.Y += 0.1f;
+            Projectile.rotation += 0.05f * Projectile.direction;
+            if (Projectile.velocity.Y > 0 && Projectile.ai[0] < 2f)
+                Projectile.ai[0] += 0.015f;
+            if (Projectile.ai[0] > 2f)
+                Projectile.ai[0] = 2f;
+            Projectile.damage = (int)(Projectile.ai[1] * Projectile.ai[0]);
+            int dustCount = (int)(5 * (Projectile.ai[0] - 1f));
+            for (int i = 0; i < dustCount; i++)
+            {
+                for (int arm = 0; arm < 4; arm++)
+                {
+                    Vector2 direction = arm switch { 0 => -Vector2.UnitX, 1 => Vector2.UnitX, 2 => -Vector2.UnitY, _ => Vector2.UnitY * 2f };
+                    Dust d = Dust.NewDustDirect(Projectile.Center, 1, 1, 175, 0f, 0f);
+                    d.noGravity = true;
+                    d.position = Projectile.Center;
+                    d.velocity = direction.RotatedBy(Projectile.rotation) * Main.rand.NextFloat(1.5f, 5f) + Projectile.velocity;
+                    d.scale = Main.rand.NextFloat(0.8f, 1.4f);
+                }
+            }
+        }
+
+        public override bool PreDraw(ref Color lightColor)
+        {
+            Texture2D tex = ModContent.Request<Texture2D>(Texture).Value;
+            Main.EntitySpriteDraw(tex, Projectile.Center - Main.screenPosition, null, Projectile.GetAlpha(lightColor), Projectile.rotation, tex.Size() / 2f, Projectile.scale, SpriteEffects.None, 0);
+            return false;
+        }
+
+        public override bool OnTileCollide(Vector2 oldVelocity)
+        {
+            Collision.HitTiles(Projectile.position + Projectile.velocity, Projectile.velocity, Projectile.width, Projectile.height);
+            SoundEngine.PlaySound(SoundID.Dig, Projectile.Center);
+            return true;
+        }
+
+        public override void OnKill(int timeLeft)
+        {
+            SoundEngine.PlaySound(SoundID.Item27, Projectile.Center);
+            if (Projectile.owner != Main.myPlayer)
+                return;
+            Projectile.NewProjectileDirect(Projectile.GetSource_FromThis(), Projectile.Center, Vector2.Zero, ModContent.ProjectileType<LegacyExorcismShockwave>(),
+                (int)(Projectile.damage * 0.8f), 0f, Projectile.owner, Projectile.ai[0] - 1f).rotation = Projectile.rotation;
+            if (!Projectile.Calamity().stealthStrike)
+                return;
+            int stars = Main.rand.Next(4, 7);
+            for (int i = 0; i < stars; i++)
+            {
+                Vector2 pos = new Vector2(Projectile.Center.X + Projectile.width * 0.5f + Main.rand.Next(-201, 201), Main.screenPosition.Y - 600f - Main.rand.Next(50));
+                Vector2 velocity = (Projectile.Center - pos) / 20f;
+                Projectile.NewProjectile(Projectile.GetSource_FromThis(), pos, velocity, ModContent.ProjectileType<LegacyExorcismStar>(), Projectile.damage / 2, 3f,
+                    Projectile.owner, Main.rand.NextFloat(-3f, 3f));
+            }
+        }
+    }
+
+    /// <summary>Éclair de l'Exorcism (ExorcismShockwave de 2.0.1.005) : cercle de 100 px, dégâts plus forts près du centre ; ai[0] = charge.</summary>
+    public class LegacyExorcismShockwave : ModProjectile
+    {
+        public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
+        private const float Radius = 100f;
+        private static readonly int[] DustTypes = { 175, 229, 263 };
+
+        public override void SetDefaults()
+        {
+            Projectile.width = (int)Radius * 2;
+            Projectile.height = (int)Radius * 2;
+            Projectile.friendly = true;
+            Projectile.penetrate = -1;
+            Projectile.tileCollide = false;
+            Projectile.ignoreWater = true;
+            Projectile.timeLeft = 9;
+            Projectile.usesLocalNPCImmunity = true;
+            Projectile.localNPCHitCooldown = -1;
+            Projectile.DamageType = ModContent.GetInstance<RogueDamageClass>();
+        }
+
+        public override void AI()
+        {
+            if (Projectile.timeLeft < 5)
+                return;
+            int numDust = (int)(40 * Projectile.ai[0]) + 10;
+            for (int i = 0; i < numDust; i++)
+            {
+                Vector2 v = Main.rand.NextVector2Unit() * Radius / 10f;
+                Dust.NewDustDirect(Projectile.Center, 1, 1, DustTypes[Main.rand.Next(3)], v.X, v.Y, 0, default, 1.5f).noGravity = true;
+            }
+            const int dustScale = 7;
+            Vector2 dustPos = Projectile.Center - new Vector2((dustScale - 1) * 0.5f);
+            int dustCount = (int)(5 * Projectile.ai[0]);
+            for (int i = 0; i < dustCount; i++)
+            {
+                for (int arm = 0; arm < 4; arm++)
+                {
+                    Vector2 direction = arm switch { 0 => -Vector2.UnitX, 1 => Vector2.UnitX, 2 => -Vector2.UnitY, _ => Vector2.UnitY * 2f };
+                    Dust d = Dust.NewDustDirect(dustPos, dustScale, dustScale, DustTypes[Main.rand.Next(3)], 0f, 0f);
+                    d.noGravity = true;
+                    d.velocity = direction.RotatedBy(Projectile.rotation) * Main.rand.NextFloat(0f, 5f);
+                    d.scale = Main.rand.NextFloat(1.9f, 2.1f);
+                }
+            }
+        }
+
+        public override void ModifyHitNPC(NPC target, ref NPC.HitModifiers modifiers)
+        {
+            Rectangle box = target.Hitbox;
+            float distance = Math.Min(Math.Min(Vector2.Distance(Projectile.Center, box.TopLeft()), Vector2.Distance(Projectile.Center, box.TopRight())),
+                Math.Min(Vector2.Distance(Projectile.Center, box.BottomLeft()), Vector2.Distance(Projectile.Center, box.BottomRight())));
+            modifiers.SourceDamage *= Math.Max(1f - distance / Radius, 0f);
+        }
+
+        public override bool? Colliding(Rectangle projHitbox, Rectangle targetHitbox) => CalamityUtils.CircularHitboxCollision(Projectile.Center, Radius, targetHitbox);
+    }
+
+    /// <summary>Étoile des frappes furtives de l'Exorcism (ExorcismStar de 2.0.1.005, retirée) : tombe du ciel en tournant. Sprite de 2.0.1.005.</summary>
+    public class LegacyExorcismStar : ModProjectile
+    {
+        public override void SetDefaults()
+        {
+            Projectile.width = 32;
+            Projectile.height = 32;
+            Projectile.friendly = true;
+            Projectile.penetrate = 1;
+            Projectile.tileCollide = false;
+            Projectile.ignoreWater = true;
+            Projectile.timeLeft = 300;
+            Projectile.usesLocalNPCImmunity = true;
+            Projectile.localNPCHitCooldown = -1;
+            Projectile.DamageType = ModContent.GetInstance<RogueDamageClass>();
+        }
+
+        public override void AI()
+        {
+            Projectile.rotation += Projectile.ai[0];
+            if (Projectile.soundDelay == 0)
+            {
+                Projectile.soundDelay = 20 + Main.rand.Next(40);
+                if (Main.rand.NextBool(5))
+                    SoundEngine.PlaySound(SoundID.Item9, Projectile.position);
+            }
+        }
+
+        public override bool PreDraw(ref Color lightColor)
+        {
+            Texture2D tex = ModContent.Request<Texture2D>(Texture).Value;
+            Main.EntitySpriteDraw(tex, Projectile.Center - Main.screenPosition, null, new Color(255, 255, 255, 128), Projectile.rotation, tex.Size() / 2f, Projectile.scale, SpriteEffects.None, 0);
+            return false;
+        }
+    }
+
+    /// <summary>
+    /// Cinquedea (CinquedeaProj de 2.0.1.005, refait) : dague qui file droit puis tombe après 80 images ; traverse un ennemi.
+    /// Frappe furtive (ai[1] = 1) : après avoir touché un ennemi, vise les ennemis proches pendant 3 s.
+    /// </summary>
+    public class LegacyCinquedea : ModProjectile
+    {
+        public override string Texture => "CalamityMod/Items/Weapons/Rogue/Cinquedea";
+        private float gravspin;
+
+        public override void SetStaticDefaults()
+        {
+            ProjectileID.Sets.TrailCacheLength[Type] = 4;
+            ProjectileID.Sets.TrailingMode[Type] = 0;
+        }
+
+        public override void SetDefaults()
+        {
+            Projectile.width = 10;
+            Projectile.height = 10;
+            Projectile.friendly = true;
+            Projectile.penetrate = 2;
+            Projectile.tileCollide = false;
+            Projectile.extraUpdates = 1;
+            Projectile.DamageType = ModContent.GetInstance<RogueDamageClass>();
+        }
+
+        public override void AI()
+        {
+            DrawOriginOffsetY = 11;
+            DrawOffsetX = -22;
+            bool homing = Projectile.ai[1] == 1f && Projectile.penetrate == 1;
+            gravspin = Projectile.velocity.Y * 0.03f * Projectile.spriteDirection;
+            Projectile.ai[0]++;
+            if (Projectile.ai[0] > 2f)
+                Projectile.tileCollide = true;
+            if (Projectile.ai[0] <= 80 || homing || Projectile.velocity.Y <= 0)
+            {
+                Projectile.spriteDirection = Projectile.direction = (Projectile.velocity.X > 0).ToDirectionInt();
+                Projectile.rotation = Projectile.velocity.ToRotation() + (Projectile.spriteDirection == 1 ? 0f : MathHelper.Pi)
+                    + MathHelper.ToRadians(45f) * Projectile.spriteDirection;
+            }
+            if (homing)
+                CalamityUtils.HomeInOnNPC(Projectile, true, 250f, 7f, 20f);
+            else if (Projectile.ai[0] > 80)
+            {
+                Projectile.velocity.Y = Math.Min(Projectile.velocity.Y + 0.15f, 10f);
+                if (Projectile.velocity.Y > 0)
+                    Projectile.rotation += gravspin;
+            }
+        }
+
+        public override bool OnTileCollide(Vector2 oldVelocity)
+        {
+            Collision.HitTiles(Projectile.position + Projectile.velocity, Projectile.velocity, Projectile.width, Projectile.height);
+            SoundEngine.PlaySound(SoundID.Dig, Projectile.position);
+            return true;
+        }
+
+        public override bool PreDraw(ref Color lightColor)
+        {
+            CalamityUtils.DrawAfterimagesCentered(Projectile, ProjectileID.Sets.TrailingMode[Type], lightColor, 1);
+            return false;
+        }
+
+        public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone)
+        {
+            if (Projectile.ai[1] == 1f && Projectile.penetrate == 1)
+                Projectile.timeLeft = 180;
+        }
+    }
+
+    /// <summary>
+    /// Meteor Fist (MeteorFistProj de 2.0.1.005, refait) : poing qui accélère d'un coup, retombe puis explose (On Fire! 2 s).
+    /// Frappe furtive (ai[1] = 4) : pas de gravité ; à chaque ennemi touché, un nouveau poing part vers l'ennemi le plus proche,
+    /// jusqu'à 4 fois.
+    /// </summary>
+    public class LegacyMeteorFist : ModProjectile
+    {
+        public override string Texture => "CalamityMod/Projectiles/Rogue/MeteorFistProj";
+
+        public override void SetDefaults()
+        {
+            Projectile.width = 20;
+            Projectile.height = 20;
+            Projectile.friendly = true;
+            Projectile.penetrate = 1;
+            Projectile.extraUpdates = 1;
+            Projectile.timeLeft = 360;
+            Projectile.DamageType = ModContent.GetInstance<RogueDamageClass>();
+        }
+
+        public override void AI()
+        {
+            if (Projectile.velocity.Length() >= 4f)
+            {
+                for (int i = 0; i < 2; i++)
+                {
+                    Vector2 offset = i == 1 ? Projectile.velocity * 0.5f : Vector2.Zero;
+                    Dust d = Dust.NewDustDirect(Projectile.position + new Vector2(3f) + offset - Projectile.velocity * 0.5f, Projectile.width - 8, Projectile.height - 8, 6, 0f, 0f, 100, default, 0.5f);
+                    d.scale *= 2f + Main.rand.Next(10) * 0.1f;
+                    d.velocity *= 0.2f;
+                    d.noGravity = true;
+                }
+            }
+            if (Projectile.velocity.Length() < 12f)
+                Projectile.velocity *= 1.25f;
+            else if (Main.rand.NextBool())
+            {
+                Dust d = Dust.NewDustDirect(Projectile.position, Projectile.width, Projectile.height, 6, 0f, 0f, 100, default, 0.5f);
+                d.scale = 0.1f + Main.rand.Next(5) * 0.1f;
+                d.fadeIn = 1.5f + Main.rand.Next(5) * 0.1f;
+                d.noGravity = true;
+                d.position = Projectile.Center + new Vector2(0f, -Projectile.height / 2f).RotatedBy(Projectile.rotation) * 1.1f;
+                d = Dust.NewDustDirect(Projectile.position, Projectile.width, Projectile.height, 6, 0f, 0f, 100, default, 0.5f);
+                d.scale = 1f + Main.rand.Next(5) * 0.1f;
+                d.noGravity = true;
+                d.position = Projectile.Center + new Vector2(0f, -Projectile.height / 2f - 6f).RotatedBy(Projectile.rotation) * 1.1f;
+            }
+            Projectile.ai[0] += 1f;
+            Projectile.rotation = Projectile.velocity.ToRotation() + MathHelper.PiOver2;
+            if (Projectile.ai[0] > 5f)
+            {
+                Projectile.ai[0] = 10f;
+                if (Projectile.velocity.Y == 0f && Projectile.velocity.X != 0f)
+                {
+                    Projectile.velocity.X *= 0.97f;
+                    if (Math.Abs(Projectile.velocity.X) < 0.01f)
+                    {
+                        Projectile.velocity.X = 0f;
+                        Projectile.netUpdate = true;
+                    }
+                }
+                if (!Projectile.Calamity().stealthStrike)
+                    Projectile.velocity.Y += 0.1f;
+            }
+        }
+
+        public override void OnKill(int timeLeft)
+        {
+            Projectile.ExpandHitboxBy(32);
+            Projectile.maxPenetrate = Projectile.penetrate = -1;
+            Projectile.usesLocalNPCImmunity = true;
+            Projectile.localNPCHitCooldown = 10;
+            Projectile.Damage();
+            SoundEngine.PlaySound(SoundID.Item14, Projectile.position);
+            for (int i = 0; i < 40; i++)
+            {
+                Dust d = Dust.NewDustDirect(Projectile.position, Projectile.width, Projectile.height, 6, 0f, 0f, 100, default, 1f);
+                d.velocity *= 3f;
+                if (Main.rand.NextBool())
+                {
+                    d.scale = 0.5f;
+                    d.fadeIn = 1f + Main.rand.Next(10) * 0.1f;
+                }
+            }
+            for (int i = 0; i < 70; i++)
+            {
+                Dust d = Dust.NewDustDirect(Projectile.position, Projectile.width, Projectile.height, 6, 0f, 0f, 100, default, 2f);
+                d.noGravity = true;
+                d.velocity *= 5f;
+                Dust.NewDustDirect(Projectile.position, Projectile.width, Projectile.height, 6, 0f, 0f, 100, default, 1f).velocity *= 2f;
+            }
+        }
+
+        public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone)
+        {
+            target.AddBuff(BuffID.OnFire, 120);
+            if (!Projectile.Calamity().stealthStrike || Projectile.ai[1] <= 0f || Projectile.penetrate == -1 || Projectile.owner != Main.myPlayer)
+                return;
+            NPC next = null;
+            float minDist = 999f;
+            foreach (NPC npc in Main.ActiveNPCs)
+            {
+                float dist = Projectile.Distance(npc.Center);
+                if (npc != target && npc.CanBeChasedBy(Projectile) && dist < minDist)
+                {
+                    minDist = dist;
+                    next = npc;
+                }
+            }
+            Vector2 velocity = (next != null ? next.Center - Projectile.Center : -Projectile.velocity).SafeNormalize(Vector2.UnitY) * 10f;
+            Projectile.NewProjectileDirect(Projectile.GetSource_FromThis(), Projectile.position, velocity, Type, Projectile.damage, Projectile.knockBack,
+                Projectile.owner, 0f, Projectile.ai[1] - 1f).Calamity().stealthStrike = true;
+        }
+    }
+
+    /// <summary>
+    /// Deep Wounder (DeepWounderProjectile de 2.0.1.005, refait) : hachette qui tourne et se brise sur les blocs ; Armor Crunch
+    /// et Marked for Death 2 s. Frappe furtive : traîne d'eau (LegacyDeepWounderWater) et Crush Depth 2 s. Sprite de 2.0.1.005.
+    /// </summary>
+    public class LegacyDeepWounder : ModProjectile
+    {
+        public override void SetDefaults()
+        {
+            Projectile.width = 20;
+            Projectile.height = 20;
+            Projectile.friendly = true;
+            Projectile.ignoreWater = true;
+            Projectile.penetrate = -1;
+            Projectile.timeLeft = 600;
+            Projectile.DamageType = ModContent.GetInstance<RogueDamageClass>();
+        }
+
+        public override void AI()
+        {
+            Projectile.rotation += 0.2f * Projectile.direction;
+            if (!Projectile.Calamity().stealthStrike)
+                return;
+            Vector2 corner = Projectile.Center - new Vector2(26f, 24f);
+            for (int i = 0; i < 30; i++)
+                Dust.NewDustDirect(corner, 52, 48, 33, Projectile.velocity.X * 0.1f, Projectile.velocity.Y * 0.1f).noGravity = true;
+            if (Main.rand.NextBool(5) && Projectile.owner == Main.myPlayer)
+                Projectile.NewProjectile(Projectile.GetSource_FromThis(), corner, Main.rand.NextVector2Unit() * 3f, ModContent.ProjectileType<LegacyDeepWounderWater>(), 20, 1f, Projectile.owner);
+        }
+
+        public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone)
+        {
+            target.AddBuff(ModContent.BuffType<CalamityMod.Buffs.StatDebuffs.ArmorCrunch>(), 120);
+            target.AddBuff(ModContent.BuffType<CalamityMod.Buffs.StatDebuffs.MarkedforDeath>(), 120);
+            if (Projectile.Calamity().stealthStrike)
+                target.AddBuff(ModContent.BuffType<CrushDepth>(), 120);
+        }
+
+        public override bool PreDraw(ref Color lightColor)
+        {
+            Texture2D tex = ModContent.Request<Texture2D>(Texture).Value;
+            Main.EntitySpriteDraw(tex, Projectile.Center - Main.screenPosition, null, Projectile.GetAlpha(lightColor), Projectile.rotation, tex.Size() / 2f, Projectile.scale,
+                Projectile.direction > 0 ? SpriteEffects.None : SpriteEffects.FlipHorizontally, 0);
+            return false;
+        }
+
+        public override bool OnTileCollide(Vector2 oldVelocity)
+        {
+            Collision.HitTiles(Projectile.position + Projectile.velocity, Projectile.velocity, Projectile.width, Projectile.height);
+            SoundEngine.PlaySound(SoundID.Dig, Projectile.position);
+            Projectile.Kill();
+            return false;
+        }
+    }
+
+    /// <summary>Eau des frappes furtives de la Deep Wounder (DeepWounderWater de 2.0.1.005, refaite ; sprite inchangé) : 20 dégâts fixes.</summary>
+    public class LegacyDeepWounderWater : ModProjectile
+    {
+        public override string Texture => "CalamityMod/Projectiles/Rogue/DeepWounderWater";
+
+        public override void SetDefaults()
+        {
+            Projectile.width = 12;
+            Projectile.height = 12;
+            Projectile.friendly = true;
+            Projectile.ignoreWater = true;
+            Projectile.penetrate = 1;
+            Projectile.timeLeft = 50;
+            Projectile.DamageType = ModContent.GetInstance<RogueDamageClass>();
+        }
+
+        public override void AI()
+        {
+            for (int i = 0; i < 5; i++)
+                Dust.NewDustDirect(Projectile.position, Projectile.width, Projectile.height, 33, Projectile.velocity.X, Projectile.velocity.Y).noGravity = true;
+            Projectile.rotation += 0.2f;
+            Projectile.velocity.Y = Math.Min(Projectile.velocity.Y + 0.2f, 16f);
+        }
+
+        public override bool OnTileCollide(Vector2 oldVelocity)
+        {
+            Collision.HitTiles(Projectile.position + Projectile.velocity, Projectile.velocity, Projectile.width, Projectile.height);
+            Projectile.Kill();
+            return false;
+        }
+
+        public override bool PreDraw(ref Color lightColor)
+        {
+            Texture2D tex = ModContent.Request<Texture2D>(Texture).Value;
+            Main.EntitySpriteDraw(tex, Projectile.Center - Main.screenPosition, null, Projectile.GetAlpha(lightColor), Projectile.rotation, tex.Size() / 2f, Projectile.scale, SpriteEffects.None, 0);
+            return false;
+        }
+    }
 }

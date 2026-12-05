@@ -1671,6 +1671,21 @@ namespace CalamityFandom.Common.Debug
                 && Common.Config.FandomMode.IsFull == (ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Rogue.MoltenAmputator>()].shoot
                     == ModContent.ProjectileType<Content.Legacy.Projectiles.Rogue.LegacyMoltenAmputator>()),
                 "Refontes (lot 152) : Star of Destruction et Molten Amputator de 2.0.1.005 en Full Fandom seulement");
+            // Lot 153 (05/12) : Spear of Destiny, Exorcism et Cinquedea de 2.0.1.005 en Full Fandom seulement
+            {
+                bool full = Common.Config.FandomMode.IsFull;
+                int Shoot(int type) => ContentSamples.ItemsByType[type].shoot;
+                Expect(full == (Shoot(ModContent.ItemType<CalamityMod.Items.Weapons.Rogue.SpearofDestiny>()) == ModContent.ProjectileType<Content.Legacy.Projectiles.Rogue.LegacySpearofDestiny>())
+                    && full == (Shoot(ModContent.ItemType<CalamityMod.Items.Weapons.Rogue.Exorcism>()) == ModContent.ProjectileType<Content.Legacy.Projectiles.Rogue.LegacyExorcism>())
+                    && full == (Shoot(ModContent.ItemType<CalamityMod.Items.Weapons.Rogue.Cinquedea>()) == ModContent.ProjectileType<Content.Legacy.Projectiles.Rogue.LegacyCinquedea>()),
+                    "Refontes (lot 153) : Spear of Destiny, Exorcism et Cinquedea de 2.0.1.005 en Full Fandom seulement");
+            }
+            // Lot 154 (05/12) : Meteor Fist et Deep Wounder de 2.0.1.005 en Full Fandom seulement
+            Expect(Common.Config.FandomMode.IsFull == (ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Rogue.MeteorFist>()].shoot
+                    == ModContent.ProjectileType<Content.Legacy.Projectiles.Rogue.LegacyMeteorFist>())
+                && Common.Config.FandomMode.IsFull == (ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Rogue.DeepWounder>()].shoot
+                    == ModContent.ProjectileType<Content.Legacy.Projectiles.Rogue.LegacyDeepWounder>()),
+                "Refontes (lot 154) : Meteor Fist et Deep Wounder de 2.0.1.005 en Full Fandom seulement");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");
