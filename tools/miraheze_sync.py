@@ -9,7 +9,7 @@ Usage :
   python tools/miraheze_sync.py pages [--dry-run]      # envoie les pages changées
   python tools/miraheze_sync.py files [--dry-run]      # envoie les images et sons (convertis en vrais PNG/GIF)
   python tools/miraheze_sync.py functions              # fonctions {{#...}} utilisées mais absentes du wiki
-  options : --only "Titre" (plusieurs fois), --limit N, --delay S, --force (écrase aussi les pages modifiées sur le wiki)
+  options : --only "Titre" (plusieurs fois), --limit N, --delay S, --workers N (files), --max-mb M (files), --force (écrase aussi les pages modifiées sur le wiki)
 
 Sécurité des modifications faites sur le wiki : une page dont la dernière version en ligne n'est ni identique à
 l'export ni celle que le bot a envoyée la dernière fois (miraheze/state.json) a été modifiée à la main ; elle est
@@ -23,7 +23,9 @@ import io
 import json
 import os
 import sys
+import queue
 import time
+from concurrent.futures import ThreadPoolExecutor, as_completed
 
 import requests
 
@@ -99,6 +101,7 @@ def file_description(rel, title):
 class Wiki:
     def __init__(self, cfg):
         self.api = cfg["api"]
+        self.cfg = cfg  # pour ouvrir d'autres sessions (--workers)
         self.s = requests.Session()
         self.s.headers["User-Agent"] = USER_AGENT
         self.username = cfg["username"]
@@ -262,9 +265,24 @@ def cmd_files(args, wiki):
     todo = [t for t in source if state["files"].get(t) != source[t] or args.only]
     print(f"{len(todo)} fichiers à comparer avec le wiki")
     errors, done = [], 0
+    workers = max(1, args.workers)
+    free = queue.Queue()  # sessions libres : une session (requests.Session) ne sert qu'un envoi à la fois
+    for w in [wiki] + [Wiki(wiki.cfg) for _ in range(workers - 1)]:
+        free.put(w)
+
+    def send(t, data):
+        w = free.get()
+        try:
+            err = w.upload(t, data, file_description(files[t], t))
+            time.sleep(args.delay)
+            return err
+        finally:
+            free.put(w)
+
     for i in range(0, len(todo), BATCH):
         chunk = todo[i:i + BATCH]
         remote = wiki.file_sha1(chunk)
+        uploads = []
         for t in chunk:
             try:
                 data = file_bytes(t, files[t])
@@ -281,14 +299,19 @@ def cmd_files(args, wiki):
                 errors.append((t, f"trop gros ({len(data) / 1048576:.1f} Mo > --max-mb {args.max_mb}), non envoyé"))
                 print("  IGNORÉ (trop gros)", t)
                 continue
-            err = wiki.upload(t, data, file_description(files[t], t))
-            if err:
-                errors.append((t, err))
-                print("  ÉCHEC", t, err)
-            else:
-                state["files"][t] = source[t]
-                done += 1
-            time.sleep(args.delay)
+            uploads.append((t, data))
+        # envois en parallèle : une session connectée par fil (--workers)
+        with ThreadPoolExecutor(workers) as pool:
+            futures = {pool.submit(send, t, data): t for t, data in uploads}
+            for fut in as_completed(futures):
+                t = futures[fut]
+                err = fut.result()  # SystemExit (API muette) remonte ici
+                if err:
+                    errors.append((t, err))
+                    print("  ÉCHEC", t, err)
+                else:
+                    state["files"][t] = source[t]
+                    done += 1
         save_state(state)
         print(f"  {min(i + BATCH, len(todo))}/{len(todo)} ({done} envoyés)")
     report([], errors, "fichiers")
@@ -331,6 +354,7 @@ def main():
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--delay", type=float, default=0.5, help="pause entre deux envois (secondes)")
     ap.add_argument("--dry-run", action="store_true", help="compare avec le wiki sans rien envoyer")
+    ap.add_argument("--workers", type=int, default=1, help="fichiers envoyés en même temps (une session par envoi)")
     ap.add_argument("--max-mb", type=float, default=8, help="taille maximale d'un fichier envoyé (Mo) ; au-delà : signalé, pas envoyé")
     ap.add_argument("--force", action="store_true", help="écrase aussi les pages modifiées sur le wiki")
     args = ap.parse_args()

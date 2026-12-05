@@ -90,7 +90,8 @@ python tools/vanilla_names.py        # noms de Terraria (tModLoader.dll) -> data
 python tools/miraheze_export.py      # wiki/ -> miraheze/ (pages.json, files.json, import/*.xml, report.md)
 python tools/miraheze_sync.py status # hors ligne : ce qui a changé depuis le dernier envoi
 python tools/miraheze_sync.py pages  # envoie les pages changées (mot de passe de bot : miraheze/bot.json, jamais commité)
-python tools/miraheze_sync.py files  # envoie les sprites (WebP du Fandom convertis en vrais PNG/GIF)
+python tools/miraheze_sync.py files  # envoie les sprites (WebP du Fandom convertis en vrais PNG/GIF) ; --workers 3 : trois à la fois ;
+                                     # --max-mb 8 (défaut) : plus gros fichiers signalés, pas envoyés (Miraheze coupe la connexion)
 python tools/miraheze_sync.py functions  # fonctions {{#...}} des pages absentes du wiki (extension manquante)
 ```
 
