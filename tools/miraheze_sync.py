@@ -8,6 +8,7 @@ Usage :
   python tools/miraheze_sync.py status                 # hors ligne : pages et fichiers changés depuis le dernier envoi
   python tools/miraheze_sync.py pages [--dry-run]      # envoie les pages changées
   python tools/miraheze_sync.py files [--dry-run]      # envoie les images et sons (convertis en vrais PNG/GIF)
+  python tools/miraheze_sync.py functions              # fonctions {{#...}} utilisées mais absentes du wiki
   options : --only "Titre" (plusieurs fois), --limit N, --delay S, --force (écrase aussi les pages modifiées sur le wiki)
 
 Sécurité des modifications faites sur le wiki : une page dont la dernière version en ligne n'est ni identique à
@@ -15,6 +16,8 @@ l'export ni celle que le bot a envoyée la dernière fois (miraheze/state.json) 
 sautée et listée dans miraheze/conflicts.md (à reporter dans wiki/ du dépôt, ou --force pour l'écraser).
 """
 import argparse
+import re
+from collections import Counter
 import hashlib
 import io
 import json
@@ -295,9 +298,24 @@ def report(conflicts, errors, kind):
     print(f"{len(conflicts)} conflit(s), {len(errors)} échec(s) -> {os.path.relpath(path, ROOT)}")
 
 
+def cmd_functions(args, wiki):
+    """Fonctions d'analyseur ({{#nom:...}}) utilisées dans pages.json et absentes du wiki (extension non installée)."""
+    pages = load_json(os.path.join(OUT, "pages.json"), None) or {}
+    used = Counter()
+    for text in pages.values():
+        used.update(m.lower() for m in re.findall(r"\{\{\s*#([A-Za-z_]+)\s*:", text))
+    data = wiki.get(action="query", meta="siteinfo", siprop="functionhooks|extensions")["query"]
+    hooks = {h.lower() for h in data.get("functionhooks", [])}
+    missing = {f: n for f, n in used.items() if f not in hooks}
+    print(f"{len(used)} fonctions utilisées, {len(missing)} absentes du wiki :")
+    for f, n in sorted(missing.items(), key=lambda x: -x[1]):
+        print(f"  #{f} ({n})")
+    print("Extensions :", ", ".join(sorted(e.get("name", "?") for e in data.get("extensions", []))))
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("command", choices=["status", "pages", "files"])
+    ap.add_argument("command", choices=["status", "pages", "files", "functions"])
     ap.add_argument("--only", action="append", help="titre exact (plusieurs fois possible)")
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--delay", type=float, default=0.5, help="pause entre deux envois (secondes)")
@@ -310,7 +328,7 @@ def main():
     if not cfg:
         sys.exit("Créer miraheze/bot.json (voir l'aide : python tools/miraheze_sync.py -h)")
     wiki = Wiki(cfg)
-    (cmd_pages if args.command == "pages" else cmd_files)(args, wiki)
+    {"pages": cmd_pages, "files": cmd_files, "functions": cmd_functions}[args.command](args, wiki)
 
 
 if __name__ == "__main__":

@@ -91,7 +91,14 @@ python tools/miraheze_export.py      # wiki/ -> miraheze/ (pages.json, files.jso
 python tools/miraheze_sync.py status # hors ligne : ce qui a changé depuis le dernier envoi
 python tools/miraheze_sync.py pages  # envoie les pages changées (mot de passe de bot : miraheze/bot.json, jamais commité)
 python tools/miraheze_sync.py files  # envoie les sprites (WebP du Fandom convertis en vrais PNG/GIF)
+python tools/miraheze_sync.py functions  # fonctions {{#...}} des pages absentes du wiki (extension manquante)
 ```
+
+Extensions du Fandom absentes de Miraheze (ParserPower, Cargo, LuaCache) : l'export les contourne
+(`tools/miraheze_compat.py`) sans toucher à `wiki/` : `#or`/`#trim` réécrits en `#if`, `Module:Item` lit la taille des
+images sur le fichier, `Module:Recipes` interroge `Module:Recipes/data` (généré depuis les pages `Recipes_*_register`)
+avec un émulateur des requêtes Cargo (`tools/miraheze/RecipesCargoShim.lua`). Les images absentes du wiki sont
+remplacées par celles de Wikimedia Commons tant qu'InstantCommons est activé (réglage ManageWiki).
 
 `miraheze/` est ignoré par git (généré, plus `bot.json` et `state.json`). Les pages propres au site sont dans
 `tools/miraheze/` (`pages.json` : titre -> fichier ; `append` = ajouté à la fin de la page du Fandom).

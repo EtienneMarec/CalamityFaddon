@@ -25,6 +25,8 @@ import os
 import re
 from collections import Counter, defaultdict
 
+import miraheze_compat
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 WIKI = os.path.join(ROOT, "wiki")
 OVERLAY = os.path.join(ROOT, "tools", "miraheze")
@@ -228,6 +230,10 @@ def build():
     out["MediaWiki:Common.css"] = css
     # jQuery 3 : jqXHR.error() n'existe plus
     out["MediaWiki:Common.js"] = out.get("MediaWiki:Common.js", "").replace("}).error(function", "}).fail(function")
+
+    # Extensions du Fandom absentes de Miraheze (ParserPower, Cargo, LuaCache) : voir tools/miraheze_compat.py
+    n = miraheze_compat.apply(out, os.path.join(WIKI, "Main"))
+    print(f"Compatibilité Miraheze : {n} recettes dans Module:Recipes/data")
 
     files = collect_files()
     write(out, files, counts, todo_links, no_attrib)
