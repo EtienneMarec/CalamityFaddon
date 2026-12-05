@@ -85,6 +85,12 @@ body.skin-vector-legacy {
 .skin-vector-legacy #p-logo a {
 	background-color: transparent;
 }
+/* Logo of the wiki (drawn by the mod author; File:Calamity Faddon logo.png, from wiki_sprites_custom/ of the repository) */
+.mw-wiki-logo {
+	background-image: url(/wiki/Special:FilePath/Calamity_Faddon_logo.png) !important;
+	background-position: center center !important;
+	background-repeat: no-repeat !important;
+}
 
 /* Text and links */
 .mw-body h1, .mw-body h2, .mw-body h3, .mw-body h4, .mw-body h5, .mw-body h6,

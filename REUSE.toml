@@ -46,6 +46,13 @@ precedence = "closest"
 SPDX-FileCopyrightText = "Azafure, LLC"
 SPDX-License-Identifier = "LicenseRef-Calamity"
 
+# Logo du wiki : lettrage « Calamity » repris du logo de Calamity, « Faddon » dessiné par nous
+[[annotations]]
+path = "wiki_sprites_custom/Calamity Faddon logo.png"
+precedence = "closest"
+SPDX-FileCopyrightText = ["Azafure, LLC", "2026 Etienne Marec"]
+SPDX-License-Identifier = "LicenseRef-Calamity"
+
 # Sprites dessinés par nous
 [[annotations]]
 path = ["Assets/UI/ShortstrikeMeter.png", "wiki_sprites_custom/Shortstrike Meter (x6).png",

@@ -127,6 +127,9 @@ remplacées par celles de Wikimedia Commons tant qu'InstantCommons est activé (
 - **Apparence** : **[choix]** thème sombre pour le skin Vector (legacy), proche de wiki.gg sans reprendre son logo ni
   son nom ; valeurs des modes en couleur (violet Full Fandom, bleu Calamity++) et lien « Modes » dans la barre
   latérale pour n'en afficher qu'un (`{{mode}}` met le « / » dans un `span.mode-sep`).
+- **Logo** : dessiné par l'utilisateur (06/12), `wiki_sprites_custom/Calamity Faddon logo.png` (recadré, 160 px de haut,
+  pour le cadre 520×166 du CSS du Fandom), posé par `faddon.css` (`.mw-wiki-logo`, via Special:FilePath) plutôt que par
+  ManageWiki. **[technique]** Wiki privé : le fichier passe par img_auth, le logo n'apparaît qu'une fois connecté.
 
 ### Envoi : sécurité
 
