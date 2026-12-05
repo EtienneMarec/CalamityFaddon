@@ -125,7 +125,12 @@ class Wiki:
             if r.status_code in (429, 502, 503, 504):
                 time.sleep(int(r.headers.get("Retry-After", 15 * (attempt + 1))))
                 continue
-            data = r.json()
+            try:
+                data = r.json()
+            except ValueError:  # page d'erreur HTML du serveur (coupure, maintenance) : on réessaie
+                print(f"  réponse non JSON (HTTP {r.status_code}) - nouvel essai")
+                time.sleep(15 * (attempt + 1))
+                continue
             code = data.get("error", {}).get("code")
             if code == "maxlag":
                 time.sleep(int(r.headers.get("Retry-After", 5)))
