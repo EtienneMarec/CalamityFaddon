@@ -2275,6 +2275,16 @@ Lot du 04/12 (114) : Flame Cube, Exo Box, Plague Station
       Crush Depth en plus. Infobulles des pages
 - [ ] Calamity++ : les deux armes de Calamity 2.2.2, inchangées
 
+## 180. Lot du 05/12 (155) : armes Rogue, version 2.0.1.005 en Full Fandom
+
+`/wikigive Cranium Smasher, Contaminated Bile`
+
+- [ ] Full Fandom : Cranium Smasher, disques qui tombent et roulent sur le sol, traversent 4 ennemis ; un lancer sur 5
+      est un disque explosif (explose au premier contact) ; frappe furtive : disque qui explose sur chaque ennemi touché,
+      en traverse 9 et explose sur les blocs. Contaminated Bile : flacon qui file droit puis tombe, éclate en nuage de
+      bile verte (Irradiated 3 s) ; frappe furtive : nuage plus grand et plus long. Infobulles des pages
+- [ ] Calamity++ : les deux armes de Calamity 2.2.2, inchangées
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (04/12) **Giant Plantera Bulb en double** : Calamity 2.2.2 en a déjà une (tuile `GiantPlanteraBulb`, 5 × 5, qui

@@ -7502,6 +7502,12 @@ Projectiles: {
 	LegacyMeteorFist.DisplayName: Meteor Fist
 	LegacyDeepWounder.DisplayName: Deep Wounder
 	LegacyDeepWounderWater.DisplayName: Abyssal Water
+	LegacyCraniumDisk.DisplayName: Cranium Smasher
+	LegacyCraniumExplosive.DisplayName: Explosive Cranium Smasher
+	LegacyCraniumStealth.DisplayName: Explosive Cranium Smasher
+	LegacyCraniumSmash.DisplayName: Cranium Smash
+	LegacyContaminatedBile.DisplayName: Contaminated Bile
+	LegacyBileExplosion.DisplayName: Bile Explosion
 	PlagueBalloonBee.DisplayName: Plague Bee
 	VoidBarrierBurst.DisplayName: Void Barrier
 	VoidDarkEnergy.DisplayName: Dark Energy
@@ -11993,6 +11999,16 @@ FullFandomRefontes: {
 	Shadethrower.Tooltip: 66% chance to not consume gel
 	SparkSpreader.Tooltip: 70% chance to not consume gel
 	Leviatitan.Tooltip: Converts musket balls into toxic and normal water blasts
+	CraniumSmasher.Tooltip:
+		'''
+		Throws disks that roll on the ground, occasionally launches an explosive disk
+		Stealth strikes launch an explosive disk that can pierce several enemies
+		'''
+	ContaminatedBile.Tooltip:
+		'''
+		Throws a flask of sickly green, irradiated bile which explodes on collision
+		Stealth strikes make the explosion much more violent and powerful
+		'''
 	MeteorFist.Tooltip:
 		'''
 		Fires a fist that explodes

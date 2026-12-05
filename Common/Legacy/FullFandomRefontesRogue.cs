@@ -39,6 +39,11 @@ namespace CalamityFandom.Common.Legacy
     /// - Wiki : Meteor Fist.txt — poing qui explose ; frappe furtive : ricoche d'ennemi en ennemi jusqu'à 4 fois.
     /// - Wiki : Deep Wounder.txt — hachette (Armor Crunch, Marked for Death) ; frappe furtive 50 % plus rapide avec traîne
     ///   d'eau, Crush Depth en plus.
+    /// Lot du 05/12 (155) :
+    /// - Wiki : Cranium Smasher.txt — disques qui roulent (traversent 4 ennemis), un sur 5 explosif ; frappe furtive (175 %) :
+    ///   disque qui explose sur chaque ennemi, en traverse 9 et explose sur les blocs.
+    /// - Wiki : Contaminated Bile.txt — flacon qui éclate en explosion de bile (75 %) ; frappe furtive : explosion plus grande
+    ///   et plus longue.
     /// </summary>
     public class FullFandomRefontesRogue : GlobalItem
     {
@@ -47,7 +52,8 @@ namespace CalamityFandom.Common.Legacy
             || entity.type == ModContent.ItemType<ToxicantTwister>() || entity.type == ModContent.ItemType<StarofDestruction>()
             || entity.type == ModContent.ItemType<MoltenAmputator>() || entity.type == ModContent.ItemType<SpearofDestiny>()
             || entity.type == ModContent.ItemType<Exorcism>() || entity.type == ModContent.ItemType<Cinquedea>()
-            || entity.type == ModContent.ItemType<MeteorFist>() || entity.type == ModContent.ItemType<DeepWounder>());
+            || entity.type == ModContent.ItemType<MeteorFist>() || entity.type == ModContent.ItemType<DeepWounder>()
+            || entity.type == ModContent.ItemType<CraniumSmasher>() || entity.type == ModContent.ItemType<ContaminatedBile>());
 
         /// <summary>Multiplicateurs furtifs de 2.0.1.005 (dégâts, vitesse).</summary>
         private static (float damage, float velocity) OldStealth(int type)
@@ -66,6 +72,8 @@ namespace CalamityFandom.Common.Legacy
                 return (1.15f, 1f);
             if (type == ModContent.ItemType<DeepWounder>())
                 return (1f, 1.5f);
+            if (type == ModContent.ItemType<CraniumSmasher>())
+                return (1.75f, 1f);
             return (1f, 1f);
         }
 
@@ -106,6 +114,10 @@ namespace CalamityFandom.Common.Legacy
                 item.shoot = ModContent.ProjectileType<LegacyMeteorFist>();
             else if (item.type == ModContent.ItemType<DeepWounder>())
                 item.shoot = ModContent.ProjectileType<LegacyDeepWounder>();
+            else if (item.type == ModContent.ItemType<CraniumSmasher>())
+                item.shoot = ModContent.ProjectileType<LegacyCraniumDisk>();
+            else if (item.type == ModContent.ItemType<ContaminatedBile>())
+                item.shoot = ModContent.ProjectileType<LegacyContaminatedBile>();
         }
 
         // Autant de boomerangs en vol que d'exemplaires dans la pile
@@ -161,7 +173,19 @@ namespace CalamityFandom.Common.Legacy
                 ai1 = 1f;
             else if (item.type == ModContent.ItemType<MeteorFist>() && stealth)
                 ai1 = 4f;
-            Projectile proj = Projectile.NewProjectileDirect(source, position, velocity, item.shoot, damage, knockback, player.whoAmI, ai0, ai1);
+            int shoot = item.shoot;
+            if (item.type == ModContent.ItemType<CraniumSmasher>())
+            {
+                // Frappe furtive : disque furtif ; sinon un disque explosif sur 5, à 125 % des dégâts
+                if (stealth)
+                    shoot = ModContent.ProjectileType<LegacyCraniumStealth>();
+                else if (Main.rand.NextBool(5))
+                {
+                    shoot = ModContent.ProjectileType<LegacyCraniumExplosive>();
+                    damage = (int)(damage * 1.25f);
+                }
+            }
+            Projectile proj = Projectile.NewProjectileDirect(source, position, velocity, shoot, damage, knockback, player.whoAmI, ai0, ai1);
             proj.Calamity().stealthStrike = stealth;
             return false;
         }

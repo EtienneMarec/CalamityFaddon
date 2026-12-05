@@ -1191,4 +1191,231 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
             return false;
         }
     }
+
+    /// <summary>
+    /// Disques de la Cranium Smasher (CraniumSmasherProj/Explosive/Stealth de 2.0.1.005, refaits) : soumis à la gravité,
+    /// roulent sur le sol. Base commune ; ai[0] = images écoulées.
+    /// </summary>
+    public abstract class LegacyCraniumDiskBase : ModProjectile
+    {
+        protected virtual int TileCollideDelay => 5;
+
+        public override void SetDefaults()
+        {
+            Projectile.width = 50;
+            Projectile.height = 50;
+            Projectile.friendly = true;
+            Projectile.ignoreWater = true;
+            Projectile.timeLeft = 300;
+            Projectile.usesLocalNPCImmunity = true;
+            Projectile.localNPCHitCooldown = 15;
+            Projectile.tileCollide = false;
+            Projectile.DamageType = ModContent.GetInstance<RogueDamageClass>();
+        }
+
+        public override void AI()
+        {
+            if (++Projectile.ai[0] >= TileCollideDelay)
+                Projectile.tileCollide = true;
+            Projectile.rotation += Projectile.velocity.X * 0.02f;
+            Projectile.velocity.Y += 0.085f;
+            Projectile.velocity.X *= 0.99f;
+        }
+
+        /// <summary>Explosion de 192 px (disques explosifs) : dégâts, fumée et poussière.</summary>
+        protected void Explode()
+        {
+            Projectile.ExpandHitboxBy(192);
+            Projectile.maxPenetrate = Projectile.penetrate = -1;
+            Projectile.usesLocalNPCImmunity = true;
+            Projectile.localNPCHitCooldown = 10;
+            Projectile.Damage();
+            LegacyCraniumSmash.ExplosionEffects(Projectile);
+        }
+    }
+
+    /// <summary>Disque normal : traverse 4 ennemis et disparaît au suivant ; roule sur les blocs.</summary>
+    public class LegacyCraniumDisk : LegacyCraniumDiskBase
+    {
+        public override string Texture => "CalamityMod/Items/Weapons/Rogue/CraniumSmasher";
+        protected override int TileCollideDelay => 3;
+
+        public override void SetDefaults()
+        {
+            base.SetDefaults();
+            Projectile.penetrate = 5;
+        }
+
+        public override bool OnTileCollide(Vector2 oldVelocity) => false;
+
+        public override void OnKill(int timeLeft)
+        {
+            for (int i = 0; i < 5; i++)
+            {
+                Dust.NewDust(Projectile.position + Projectile.velocity, Projectile.width, Projectile.height, 5, Projectile.oldVelocity.X / 2, Projectile.oldVelocity.Y / 2, 0, default, 2f);
+                Dust.NewDust(Projectile.position + Projectile.velocity, Projectile.width, Projectile.height, 6, Projectile.oldVelocity.X / 2, Projectile.oldVelocity.Y / 2, 0, default, 1f);
+            }
+        }
+    }
+
+    /// <summary>Disque explosif (un lancer sur 5, 125 % des dégâts) : explose au premier ennemi ou bloc touché.</summary>
+    public class LegacyCraniumExplosive : LegacyCraniumDiskBase
+    {
+        public override string Texture => "CalamityMod/Projectiles/Rogue/CraniumSmasherExplosive";
+
+        public override void SetDefaults()
+        {
+            base.SetDefaults();
+            Projectile.penetrate = 1;
+            Projectile.usesLocalNPCImmunity = false;
+        }
+
+        public override void OnKill(int timeLeft) => Explode();
+    }
+
+    /// <summary>Disque des frappes furtives : explose sur chaque ennemi touché (LegacyCraniumSmash, demi-dégâts), en traverse 9
+    /// (page ; 4 en 2.0.1.005) et explose sur les blocs.</summary>
+    public class LegacyCraniumStealth : LegacyCraniumDiskBase
+    {
+        public override string Texture => "CalamityMod/Projectiles/Rogue/CraniumSmasherExplosive";
+
+        public override void SetDefaults()
+        {
+            base.SetDefaults();
+            Projectile.penetrate = 10;
+        }
+
+        public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone)
+        {
+            if (Projectile.owner == Main.myPlayer)
+                Projectile.NewProjectileDirect(Projectile.GetSource_FromThis(), Projectile.Center, Vector2.Zero, ModContent.ProjectileType<LegacyCraniumSmash>(),
+                    (int)(Projectile.damage * 0.5), Projectile.knockBack, Projectile.owner).Center = Projectile.Center;
+        }
+
+        public override void OnKill(int timeLeft) => Explode();
+    }
+
+    /// <summary>Explosion de 192 px du disque furtif à chaque ennemi touché (CraniumSMASH de 2.0.1.005, refait).</summary>
+    public class LegacyCraniumSmash : ModProjectile
+    {
+        public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
+
+        public override void SetDefaults()
+        {
+            Projectile.width = 192;
+            Projectile.height = 192;
+            Projectile.friendly = true;
+            Projectile.ignoreWater = true;
+            Projectile.tileCollide = false;
+            Projectile.penetrate = -1;
+            Projectile.timeLeft = 10;
+            Projectile.DamageType = ModContent.GetInstance<RogueDamageClass>();
+            Projectile.usesLocalNPCImmunity = true;
+            Projectile.localNPCHitCooldown = -2;
+        }
+
+        public override void AI()
+        {
+            if (Projectile.ai[0] == 0f)
+                ExplosionEffects(Projectile);
+            if (Projectile.ai[0] <= 1f)
+                Projectile.ai[0]++;
+        }
+
+        /// <summary>Son, fumée (gores 61 à 63) et poussière violette des explosions de la Cranium Smasher.</summary>
+        internal static void ExplosionEffects(Projectile projectile)
+        {
+            SoundEngine.PlaySound(SoundID.Item14, projectile.Center);
+            if (Main.netMode != NetmodeID.Server)
+            {
+                Vector2 source = projectile.Center - new Vector2(24f);
+                for (int i = 0; i < 3; i++)
+                {
+                    float mult = i == 0 ? 0.66f : i == 2 ? 1f : 0.33f;
+                    foreach (Vector2 push in new[] { new Vector2(1f, 1f), new Vector2(-1f, 1f), new Vector2(1f, -1f), new Vector2(-1f, -1f) })
+                    {
+                        Gore gore = Main.gore[Gore.NewGore(projectile.GetSource_FromAI(), source, default, Main.rand.Next(61, 64), 1f)];
+                        gore.velocity = gore.velocity * mult + push;
+                    }
+                }
+            }
+            for (int i = 0; i < 25; i++)
+            {
+                Dust d = Dust.NewDustDirect(projectile.position, projectile.width, projectile.height, 135, 0f, 0f, 100, default, 2f);
+                d.noGravity = true;
+                d.velocity *= 0f;
+            }
+        }
+    }
+
+    /// <summary>
+    /// Contaminated Bile (ContaminatedBileFlask de 2.0.1.005, refaite) : flacon qui file droit 45 images puis tombe, et éclate
+    /// au contact en une explosion de bile (LegacyBileExplosion, 75 % des dégâts). Frappe furtive : explosion plus grande et
+    /// trois fois plus longue. Sprite de 2.0.1.005.
+    /// </summary>
+    public class LegacyContaminatedBile : ModProjectile
+    {
+        public override void SetDefaults()
+        {
+            Projectile.width = Projectile.height = 24;
+            Projectile.friendly = true;
+            Projectile.penetrate = 1;
+            Projectile.timeLeft = 300;
+            Projectile.tileCollide = true;
+            Projectile.DamageType = ModContent.GetInstance<RogueDamageClass>();
+        }
+
+        public override void AI()
+        {
+            if (Projectile.ai[0]++ > 45f && Projectile.velocity.Y < 10f)
+                Projectile.velocity.Y += 0.15f;
+            Projectile.rotation += MathHelper.ToRadians(Projectile.velocity.Length());
+        }
+
+        public override void OnKill(int timeLeft)
+        {
+            SoundEngine.PlaySound(SoundID.Item107, Projectile.Bottom);
+            if (Projectile.owner != Main.myPlayer)
+                return;
+            Projectile explosion = Projectile.NewProjectileDirect(Projectile.GetSource_FromThis(), Projectile.Center, Vector2.Zero, ModContent.ProjectileType<LegacyBileExplosion>(),
+                (int)(Projectile.damage * 0.75), Projectile.knockBack, Projectile.owner);
+            explosion.Calamity().stealthStrike = Projectile.Calamity().stealthStrike;
+            explosion.timeLeft = explosion.Calamity().stealthStrike ? 60 : 20;
+        }
+    }
+
+    /// <summary>Explosion de la Contaminated Bile (BileExplosion de 2.0.1.005, refaite) : 70 px (120 en frappe furtive), Irradiated 3 s.</summary>
+    public class LegacyBileExplosion : ModProjectile
+    {
+        public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
+
+        public override void SetDefaults()
+        {
+            Projectile.friendly = true;
+            Projectile.ignoreWater = true;
+            Projectile.tileCollide = false;
+            Projectile.penetrate = -1;
+            Projectile.timeLeft = 60;
+            Projectile.DamageType = ModContent.GetInstance<RogueDamageClass>();
+            Projectile.usesLocalNPCImmunity = true;
+            Projectile.localNPCHitCooldown = 9;
+        }
+
+        public override void AI()
+        {
+            Projectile.position = Projectile.Center;
+            Projectile.width = Projectile.height = Projectile.Calamity().stealthStrike ? 120 : 70;
+            Projectile.position -= Projectile.Size / 2f;
+            for (int i = 0; i < 15; i++)
+            {
+                Dust dust = Dust.NewDustPerfect(Projectile.Center, (int)CalamityDusts.SulphurousSeaAcid);
+                dust.velocity = Projectile.width / 33.333f * Vector2.One.RotatedByRandom(MathHelper.TwoPi);
+                dust.scale = Projectile.width == 120 ? 3.1f : 2.2f;
+                dust.noGravity = true;
+            }
+        }
+
+        public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) =>
+            target.AddBuff(ModContent.BuffType<CalamityMod.Buffs.StatDebuffs.Irradiated>(), 180);
+    }
 }

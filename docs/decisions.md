@@ -4129,6 +4129,17 @@ multiplicateur furtif de 2.0.1.005 : vitesse ×1,5 (Deep Wounder), aucun pour le
 - [technique] « 500% damage to Amazon and Amazon Prime » (Deep Wounder) : ces boss n'existent pas dans le mod ; à faire
   avec eux.
 
+### Lot du 05/12 (155) : Cranium Smasher et Contaminated Bile, version 2.0.1.005 en Full Fandom (`Common/Legacy/FullFandomRefontesRogue.cs`)
+
+Même règle que le lot 151. Projectiles CraniumSmasherProj/Explosive/Stealth, CraniumSMASH, ContaminatedBileFlask et
+BileExplosion (refaits) portés ; multiplicateur furtif de 2.0.1.005 : dégâts ×1,75 (Cranium Smasher), aucun pour la
+Contaminated Bile.
+
+- [choix] Cranium Smasher furtive : « can pierce nine enemies » (page) ; 2.0.1.005 s'arrêtait à 4.
+- [choix] Disque explosif : un lancer sur 5 au hasard à 125 % des dégâts (2.0.1.005 ; Calamity 2.2.2 alterne un sur deux).
+- [technique] Explosion de bile : immunité locale de 9 images au lieu de l'immunité globale de 2.0.1.005 (même cadence,
+  sans bloquer les autres armes). Sprite de 2.0.1.005 pour le flacon lancé.
+
 ### Antlion Bar (03/12)
 
 - [choix] La page dit « 25 Antlion Ore au Glass Kiln » mais aucun registre ne contient la recette : ajoutée à notre wiki

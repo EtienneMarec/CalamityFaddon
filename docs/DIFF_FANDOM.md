@@ -81,7 +81,8 @@ Relancer : `python tools/old_tooltips.py`, `python tools/old_strings.py`, `pytho
    Thunderstorm (porté, renommé par Calamity) ; lot 148 : Sanguine Flare,
    Shadowbolt Staff, Viscera, Phantasmal Fury ; lot 149 : Shadecrystal Barrage ; lot 150 : Plasma Rifle ; lot 151 : Glaive,
    Blazing Star, Toxicant Twister ; lot 152 : Star of Destruction, Molten Amputator ; lot 153 : Spear of
-   Destiny, Exorcism, Cinquedea ; lot 154 : Meteor Fist, Deep Wounder ; Shortstrike
+   Destiny, Exorcism, Cinquedea ; lot 154 : Meteor Fist, Deep Wounder ; lot 155 : Cranium
+   Smasher, Contaminated Bile ; Shortstrike
    (mécanique inventée, présente dans 6 infobulles).
 
 ## Buffs et debuffs officiels (33 pages)
