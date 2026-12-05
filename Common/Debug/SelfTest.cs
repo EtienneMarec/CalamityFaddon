@@ -1665,6 +1665,12 @@ namespace CalamityFandom.Common.Debug
                     && (!full || glaive.maxStack == 3 && star.maxStack == 4),
                     $"Refontes (lot 151) : Glaive, Blazing Star et Toxicant Twister de 2.0.1.005 en Full Fandom seulement (piles {glaive.maxStack}/{star.maxStack})");
             }
+            // Lot 152 (05/12) : Star of Destruction et Molten Amputator de 2.0.1.005 en Full Fandom seulement
+            Expect(Common.Config.FandomMode.IsFull == (ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Rogue.StarofDestruction>()].shoot
+                    == ModContent.ProjectileType<Content.Legacy.Projectiles.Rogue.LegacyDestructionStar>())
+                && Common.Config.FandomMode.IsFull == (ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Rogue.MoltenAmputator>()].shoot
+                    == ModContent.ProjectileType<Content.Legacy.Projectiles.Rogue.LegacyMoltenAmputator>()),
+                "Refontes (lot 152) : Star of Destruction et Molten Amputator de 2.0.1.005 en Full Fandom seulement");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");

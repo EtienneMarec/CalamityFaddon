@@ -7489,6 +7489,10 @@ Projectiles: {
 	LegacyBlazingStar.DisplayName: Blazing Star
 	LegacyToxicantTwister.DisplayName: Toxicant Twister
 	LegacyToxicantDust.DisplayName: Toxicant Dust
+	LegacyDestructionStar.DisplayName: Star of Destruction
+	LegacyDestructionBolt.DisplayName: Destruction Bolt
+	LegacyMoltenAmputator.DisplayName: Molten Amputator
+	LegacyMoltenBlob.DisplayName: Molten Blob
 	PlagueBalloonBee.DisplayName: Plague Bee
 	VoidBarrierBurst.DisplayName: Void Barrier
 	VoidDarkEnergy.DisplayName: Dark Energy
@@ -11980,6 +11984,17 @@ FullFandomRefontes: {
 	Shadethrower.Tooltip: 66% chance to not consume gel
 	SparkSpreader.Tooltip: 70% chance to not consume gel
 	Leviatitan.Tooltip: Converts musket balls into toxic and normal water blasts
+	StarofDestruction.Tooltip:
+		'''
+		Fires a huge destructive mine that explodes into destruction bolts
+		Amount of bolts scales with enemies hit, up to 16
+		Stealth strikes always explode into the max amount of bolts
+		'''
+	MoltenAmputator.Tooltip:
+		'''
+		Throws a scythe that emits molten globs on enemy hits
+		Stealth strikes spawn molten globs periodically in flight and more on-hit
+		'''
 	Glaive.Tooltip:
 		'''
 		Stacks up to 3

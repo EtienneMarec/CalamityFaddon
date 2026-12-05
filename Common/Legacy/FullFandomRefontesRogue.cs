@@ -24,12 +24,18 @@ namespace CalamityFandom.Common.Legacy
     ///   des dégâts, traversent tout.
     /// - Wiki : Toxicant Twister.txt — un seul boomerang lent qui vise une cible au bout d'un moment (tiers des dégâts avant) ;
     ///   frappe furtive 135 % : vise plus vite et lâche du sable.
+    /// Lot du 05/12 (152) :
+    /// - Wiki : Star of Destruction.txt — une grosse mine lente qui traverse les blocs et éclate en éclairs à tête chercheuse,
+    ///   un par ennemi touché (jusqu'à 16) ; frappe furtive : toujours 16 éclairs.
+    /// - Wiki : Molten Amputator.txt — faux boomerang qui lâche des globes de lave sur les ennemis touchés ; frappe furtive : des
+    ///   globes en vol et davantage à l'impact. Le clic droit (« focus » de Calamity) est neutralisé.
     /// </summary>
     public class FullFandomRefontesRogue : GlobalItem
     {
         public override bool AppliesToEntity(Item entity, bool lateInstantiation) =>
             FandomMode.IsFull && (entity.type == ModContent.ItemType<Glaive>() || entity.type == ModContent.ItemType<BlazingStar>()
-            || entity.type == ModContent.ItemType<ToxicantTwister>());
+            || entity.type == ModContent.ItemType<ToxicantTwister>() || entity.type == ModContent.ItemType<StarofDestruction>()
+            || entity.type == ModContent.ItemType<MoltenAmputator>());
 
         /// <summary>Multiplicateurs furtifs de 2.0.1.005 (dégâts, vitesse).</summary>
         private static (float damage, float velocity) OldStealth(int type)
@@ -40,6 +46,10 @@ namespace CalamityFandom.Common.Legacy
                 return (1.55f, 1f);
             if (type == ModContent.ItemType<ToxicantTwister>())
                 return (1.35f, 1f);
+            if (type == ModContent.ItemType<StarofDestruction>())
+                return (0.8f, 1f);
+            if (type == ModContent.ItemType<MoltenAmputator>())
+                return (1.07f, 1f);
             return (1f, 1f);
         }
 
@@ -57,11 +67,19 @@ namespace CalamityFandom.Common.Legacy
             }
             else if (item.type == ModContent.ItemType<ToxicantTwister>())
                 item.shoot = ModContent.ProjectileType<LegacyToxicantTwister>();
+            else if (item.type == ModContent.ItemType<StarofDestruction>())
+                item.shoot = ModContent.ProjectileType<LegacyDestructionStar>();
+            else if (item.type == ModContent.ItemType<MoltenAmputator>())
+            {
+                item.shoot = ModContent.ProjectileType<LegacyMoltenAmputator>();
+                item.UseSound = Terraria.ID.SoundID.Item1;
+            }
         }
 
         // Autant de boomerangs en vol que d'exemplaires dans la pile
         public override bool CanUseItem(Item item, Player player) =>
-            item.type == ModContent.ItemType<ToxicantTwister>() || player.ownedProjectileCounts[item.shoot] < item.stack;
+            item.type != ModContent.ItemType<Glaive>() && item.type != ModContent.ItemType<BlazingStar>()
+            || player.ownedProjectileCounts[item.shoot] < item.stack;
 
         public override void ModifyShootStats(Item item, Player player, ref Vector2 position, ref Vector2 velocity, ref int type, ref int damage, ref float knockback)
         {
@@ -106,6 +124,20 @@ namespace CalamityFandom.Common.Legacy
             string[] lines = Language.GetTextValue(key).Split('\n');
             for (int i = 0; i < lines.Length; i++)
                 tooltips.Insert(at + i, new TooltipLine(Mod, "Tooltip" + i, lines[i]));
+        }
+    }
+
+    /// <summary>
+    /// Molten Amputator en Full Fandom : le clic droit de l'arme actuelle (« focus », qui consomme la furtivité) n'existe pas
+    /// en 2.0.1.005 ; on efface le clic droit lu par Calamity (PreUpdate) avant l'utilisation de l'objet (HoldItem).
+    /// </summary>
+    public class FullFandomRefontesRoguePlayer : ModPlayer
+    {
+        public override bool PreItemCheck()
+        {
+            if (FandomMode.IsFull && Player.HeldItem.type == ModContent.ItemType<MoltenAmputator>())
+                Player.Calamity().mouseRight = false;
+            return true;
         }
     }
 }

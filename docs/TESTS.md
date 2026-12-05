@@ -2242,6 +2242,17 @@ Lot du 04/12 (114) : Flame Cube, Exo Box, Plague Station
       vite et lâche du sable (Sulphuric Poisoning 2 s). Infobulles des pages
 - [ ] Calamity++ : les trois armes de Calamity 2.2.2, inchangées
 
+## 177. Lot du 05/12 (152) : armes Rogue, version 2.0.1.005 en Full Fandom
+
+`/wikigive Star of Destruction, Molten Amputator`
+
+- [ ] Full Fandom : Star of Destruction, une grosse étoile lente qui tourne, traverse les blocs et éclate au bout de 5 s
+      (ou à son 16e coup) en éclairs à tête chercheuse qui explosent : un par coup porté, 4 au minimum, 16 en frappe
+      furtive. Molten Amputator : faux qui revient vite, 2 globes de lave par ennemi touché (ils tombent et restent au sol
+      3 s), frappe furtive : un globe toutes les 8 images en vol et 4 par ennemi ; le clic droit ne fait rien (plus de
+      « focus » qui vide la furtivité). Infobulles des pages
+- [ ] Calamity++ : les deux armes de Calamity 2.2.2, inchangées (clic droit de la Molten Amputator compris)
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (04/12) **Giant Plantera Bulb en double** : Calamity 2.2.2 en a déjà une (tuile `GiantPlanteraBulb`, 5 × 5, qui

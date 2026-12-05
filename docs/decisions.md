@@ -4097,6 +4097,19 @@ inchangé).
 - [technique] Toxicant Twister : ToxicantTwisterTwoPointZero (retiré de Calamity) et ToxicantTwisterDust (refait) portés ;
   un seul boomerang (Calamity 2.2.2 en lance quatre). Les stats viennent de la page (WikiStats).
 
+### Lot du 05/12 (152) : Star of Destruction et Molten Amputator, version 2.0.1.005 en Full Fandom (`Common/Legacy/FullFandomRefontesRogue.cs`)
+
+Même règle que le lot 151. Projectiles DestructionStar, DestructionBolt et MoltenAmputatorProj (refaits) et
+MoltenBlobThrown (retiré) portés ; multiplicateurs furtifs de 2.0.1.005 : dégâts ×0,8 (Star of Destruction), ×1,07
+(Molten Amputator).
+
+- [choix] Star of Destruction : « the amount of bolts equal to the amount of enemies hit » ; on garde le minimum de
+  4 éclairs de 2.0.1.005 quand la mine ne touche presque rien (sinon l'arme ne ferait rien sans cible).
+- [technique] Molten Amputator : l'arme actuelle a un clic droit (« focus » : consomme la furtivité et accélère les
+  lancers) codé dans son HoldItem, qu'un GlobalItem ne peut pas sauter ; un ModPlayer efface le clic droit lu par
+  Calamity (`mouseRight`) dans PreItemCheck quand on la tient en Full Fandom.
+- [technique] Sprite de 2.0.1.005 pour la faux lancée et les globes (l'objet garde le sprite du wiki).
+
 ### Antlion Bar (03/12)
 
 - [choix] La page dit « 25 Antlion Ore au Glass Kiln » mais aucun registre ne contient la recette : ajoutée à notre wiki
