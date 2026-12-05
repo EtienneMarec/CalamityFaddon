@@ -44,6 +44,9 @@ namespace CalamityFandom.Common.Legacy
     ///   disque qui explose sur chaque ennemi, en traverse 9 et explose sur les blocs.
     /// - Wiki : Contaminated Bile.txt — flacon qui éclate en explosion de bile (75 %) ; frappe furtive : explosion plus grande
     ///   et plus longue.
+    /// Lot du 05/12 (156) :
+    /// - Wiki : Scourge of the Desert.txt — javelot qui accélère ; frappe furtive : traverse 19 ennemis, +20 % par ennemi touché.
+    /// - Wiki : Stormfront Razor.txt — dague qui sème des étincelles ; frappe furtive plus rapide, beaucoup plus d'étincelles.
     /// </summary>
     public class FullFandomRefontesRogue : GlobalItem
     {
@@ -53,7 +56,8 @@ namespace CalamityFandom.Common.Legacy
             || entity.type == ModContent.ItemType<MoltenAmputator>() || entity.type == ModContent.ItemType<SpearofDestiny>()
             || entity.type == ModContent.ItemType<Exorcism>() || entity.type == ModContent.ItemType<Cinquedea>()
             || entity.type == ModContent.ItemType<MeteorFist>() || entity.type == ModContent.ItemType<DeepWounder>()
-            || entity.type == ModContent.ItemType<CraniumSmasher>() || entity.type == ModContent.ItemType<ContaminatedBile>());
+            || entity.type == ModContent.ItemType<CraniumSmasher>() || entity.type == ModContent.ItemType<ContaminatedBile>()
+            || entity.type == ModContent.ItemType<ScourgeoftheDesert>() || entity.type == ModContent.ItemType<StormfrontRazor>());
 
         /// <summary>Multiplicateurs furtifs de 2.0.1.005 (dégâts, vitesse).</summary>
         private static (float damage, float velocity) OldStealth(int type)
@@ -74,6 +78,8 @@ namespace CalamityFandom.Common.Legacy
                 return (1f, 1.5f);
             if (type == ModContent.ItemType<CraniumSmasher>())
                 return (1.75f, 1f);
+            if (type == ModContent.ItemType<StormfrontRazor>())
+                return (1.1f, 1.6f);
             return (1f, 1f);
         }
 
@@ -118,6 +124,10 @@ namespace CalamityFandom.Common.Legacy
                 item.shoot = ModContent.ProjectileType<LegacyCraniumDisk>();
             else if (item.type == ModContent.ItemType<ContaminatedBile>())
                 item.shoot = ModContent.ProjectileType<LegacyContaminatedBile>();
+            else if (item.type == ModContent.ItemType<ScourgeoftheDesert>())
+                item.shoot = ModContent.ProjectileType<LegacyScourgeoftheDesert>();
+            else if (item.type == ModContent.ItemType<StormfrontRazor>())
+                item.shoot = ModContent.ProjectileType<LegacyStormfrontRazor>();
         }
 
         // Autant de boomerangs en vol que d'exemplaires dans la pile
@@ -173,6 +183,8 @@ namespace CalamityFandom.Common.Legacy
                 ai1 = 1f;
             else if (item.type == ModContent.ItemType<MeteorFist>() && stealth)
                 ai1 = 4f;
+            else if (item.type == ModContent.ItemType<StormfrontRazor>())
+                ai1 = stealth ? 10f : 1f;
             int shoot = item.shoot;
             if (item.type == ModContent.ItemType<CraniumSmasher>())
             {

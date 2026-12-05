@@ -2285,6 +2285,16 @@ Lot du 04/12 (114) : Flame Cube, Exo Box, Plague Station
       bile verte (Irradiated 3 s) ; frappe furtive : nuage plus grand et plus long. Infobulles des pages
 - [ ] Calamity++ : les deux armes de Calamity 2.2.2, inchangées
 
+## 181. Lot du 05/12 (156) : armes Rogue, version 2.0.1.005 en Full Fandom
+
+`/wikigive Scourge of the Desert, Stormfront Razor`
+
+- [ ] Full Fandom : Scourge of the Desert, javelot qui accélère à l'horizontale et traverse 2 ennemis ; frappe furtive :
+      sable en traîne, traverse jusqu'à 19 ennemis et gagne +20 % de dégâts par ennemi touché (+200 % au plus). Stormfront
+      Razor : dague animée qui traverse 4 ennemis et lâche quelques étincelles qui tombent ; frappe furtive 60 % plus
+      rapide, une pluie d'étincelles. Infobulles des pages
+- [ ] Calamity++ : les deux armes de Calamity 2.2.2, inchangées
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (04/12) **Giant Plantera Bulb en double** : Calamity 2.2.2 en a déjà une (tuile `GiantPlanteraBulb`, 5 × 5, qui

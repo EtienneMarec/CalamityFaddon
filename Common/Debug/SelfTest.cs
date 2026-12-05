@@ -1692,6 +1692,12 @@ namespace CalamityFandom.Common.Debug
                 && Common.Config.FandomMode.IsFull == (ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Rogue.ContaminatedBile>()].shoot
                     == ModContent.ProjectileType<Content.Legacy.Projectiles.Rogue.LegacyContaminatedBile>()),
                 "Refontes (lot 155) : Cranium Smasher et Contaminated Bile de 2.0.1.005 en Full Fandom seulement");
+            // Lot 156 (05/12) : Scourge of the Desert et Stormfront Razor de 2.0.1.005 en Full Fandom seulement
+            Expect(Common.Config.FandomMode.IsFull == (ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Rogue.ScourgeoftheDesert>()].shoot
+                    == ModContent.ProjectileType<Content.Legacy.Projectiles.Rogue.LegacyScourgeoftheDesert>())
+                && Common.Config.FandomMode.IsFull == (ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Rogue.StormfrontRazor>()].shoot
+                    == ModContent.ProjectileType<Content.Legacy.Projectiles.Rogue.LegacyStormfrontRazor>()),
+                "Refontes (lot 156) : Scourge of the Desert et Stormfront Razor de 2.0.1.005 en Full Fandom seulement");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");

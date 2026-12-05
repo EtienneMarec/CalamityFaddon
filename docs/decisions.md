@@ -4140,6 +4140,14 @@ Contaminated Bile.
 - [technique] Explosion de bile : immunité locale de 9 images au lieu de l'immunité globale de 2.0.1.005 (même cadence,
   sans bloquer les autres armes). Sprite de 2.0.1.005 pour le flacon lancé.
 
+### Lot du 05/12 (156) : Scourge of the Desert et Stormfront Razor, version 2.0.1.005 en Full Fandom (`Common/Legacy/FullFandomRefontesRogue.cs`)
+
+Même règle que le lot 151. Projectiles ScourgeoftheDesertProj, StormfrontRazorProjectile et Stormfrontspark (refaits)
+portés ; multiplicateurs furtifs de 2.0.1.005 : aucun (Scourge of the Desert), dégâts ×1,1 et vitesse ×1,6 (Stormfront
+Razor).
+
+- [technique] Sprites de 2.0.1.005 pour le javelot et la dague lancés (refaits depuis ; la dague a 4 images).
+
 ### Antlion Bar (03/12)
 
 - [choix] La page dit « 25 Antlion Ore au Glass Kiln » mais aucun registre ne contient la recette : ajoutée à notre wiki

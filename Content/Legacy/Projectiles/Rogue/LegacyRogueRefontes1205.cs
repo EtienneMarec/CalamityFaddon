@@ -1418,4 +1418,171 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) =>
             target.AddBuff(ModContent.BuffType<CalamityMod.Buffs.StatDebuffs.Irradiated>(), 180);
     }
+
+    /// <summary>
+    /// Scourge of the Desert (ScourgeoftheDesertProj de 2.0.1.005, refait) : javelot qui accélère, traverse 2 ennemis. Frappe
+    /// furtive : moins de gravité, traverse jusqu'à 19 ennemis, +20 % des dégâts de base par ennemi touché (+200 % au plus).
+    /// Sprite de 2.0.1.005.
+    /// </summary>
+    public class LegacyScourgeoftheDesert : ModProjectile
+    {
+        private int hits;
+        private int baseDamage;
+
+        public override void SetStaticDefaults()
+        {
+            ProjectileID.Sets.TrailCacheLength[Type] = 10;
+            ProjectileID.Sets.TrailingMode[Type] = 1;
+        }
+
+        public override void SetDefaults()
+        {
+            Projectile.width = 26;
+            Projectile.height = 26;
+            Projectile.friendly = true;
+            Projectile.aiStyle = ProjAIStyleID.StickProjectile;
+            AIType = ProjectileID.BoneJavelin;
+            Projectile.penetrate = 3;
+            Projectile.DamageType = ModContent.GetInstance<RogueDamageClass>();
+        }
+
+        public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone)
+        {
+            if (!Projectile.Calamity().stealthStrike)
+                return;
+            if (hits == 0)
+                baseDamage = Projectile.damage;
+            hits++;
+            Projectile.damage = baseDamage + baseDamage * Math.Min(hits, 10) * 20 / 100;
+        }
+
+        public override void AI()
+        {
+            if (Projectile.Calamity().stealthStrike)
+            {
+                Projectile.penetrate = 20 - hits;
+                Projectile.velocity.Y *= 1.025f;
+                Dust.NewDust(Projectile.position, Projectile.width, Projectile.height, 32);
+            }
+            Projectile.velocity.X *= 1.025f;
+            Projectile.rotation = Projectile.velocity.ToRotation() + MathHelper.PiOver4;
+            if (Projectile.spriteDirection == -1)
+                Projectile.rotation -= MathHelper.PiOver2;
+        }
+
+        public override bool PreDraw(ref Color lightColor)
+        {
+            CalamityUtils.DrawAfterimagesCentered(Projectile, ProjectileID.Sets.TrailingMode[Type], lightColor, 2);
+            return false;
+        }
+    }
+
+    /// <summary>
+    /// Stormfront Razor (StormfrontRazorProjectile de 2.0.1.005, refait) : dague animée qui traverse 4 ennemis et sème des
+    /// étincelles (LegacyStormfrontSpark) ; ai[1] = fréquence (1, ou 10 en frappe furtive). Sprite de 2.0.1.005 (4 images).
+    /// </summary>
+    public class LegacyStormfrontRazor : ModProjectile
+    {
+        public override void SetStaticDefaults()
+        {
+            Main.projFrames[Type] = 4;
+            ProjectileID.Sets.TrailCacheLength[Type] = 4;
+            ProjectileID.Sets.TrailingMode[Type] = 0;
+        }
+
+        public override void SetDefaults()
+        {
+            Projectile.width = 20;
+            Projectile.height = 20;
+            Projectile.friendly = true;
+            Projectile.ignoreWater = true;
+            Projectile.penetrate = 5;
+            Projectile.timeLeft = 300;
+            Projectile.extraUpdates = 1;
+            Projectile.DamageType = ModContent.GetInstance<RogueDamageClass>();
+        }
+
+        public override void AI()
+        {
+            if (++Projectile.frameCounter >= 6)
+            {
+                Projectile.frame = (Projectile.frame + 1) % 4;
+                Projectile.frameCounter = 0;
+            }
+            DrawOriginOffsetX = 50;
+            DrawOriginOffsetY = 20;
+            Projectile.ai[0]++;
+            Projectile.spriteDirection = Projectile.direction = (Projectile.velocity.X > 0).ToDirectionInt();
+            Projectile.rotation = Projectile.velocity.ToRotation() + (Projectile.spriteDirection == 1 ? 0f : MathHelper.Pi) + Projectile.spriteDirection * MathHelper.ToRadians(45f);
+            if (Projectile.ai[1] == 0)
+                Projectile.ai[1] = 1;
+            if (Projectile.ai[0] >= 125f / Projectile.ai[1])
+            {
+                if (Projectile.owner == Main.myPlayer)
+                    Projectile.NewProjectile(Projectile.GetSource_FromThis(), Projectile.Center, new Vector2(Main.rand.NextFloat(-14f, 14f), Main.rand.NextFloat(-14f, 14f)),
+                        ModContent.ProjectileType<LegacyStormfrontSpark>(), Projectile.damage, 3f, Projectile.owner);
+                Projectile.ai[0] = 0;
+            }
+            if (Main.rand.NextBool(10))
+            {
+                Dust d = Dust.NewDustDirect(Projectile.Center, Projectile.width, Projectile.height, 246, 0f, 0f, 100, new Color(255, Main.DiscoG, 53), 1f);
+                d.scale += Main.rand.Next(50) * 0.01f;
+                d.noGravity = true;
+                d.position = Projectile.Center;
+            }
+        }
+
+        public override bool OnTileCollide(Vector2 oldVelocity)
+        {
+            Collision.HitTiles(Projectile.position + Projectile.velocity, Projectile.velocity, Projectile.width, Projectile.height);
+            SoundEngine.PlaySound(SoundID.Dig, Projectile.position);
+            return true;
+        }
+
+        public override bool PreDraw(ref Color lightColor)
+        {
+            CalamityUtils.DrawAfterimagesCentered(Projectile, ProjectileID.Sets.TrailingMode[Type], lightColor, 1);
+            return false;
+        }
+    }
+
+    /// <summary>Étincelle de la Stormfront Razor (Stormfrontspark de 2.0.1.005, refaite) : tombe en traversant tout, 4 s.</summary>
+    public class LegacyStormfrontSpark : ModProjectile
+    {
+        public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
+
+        public override void SetDefaults()
+        {
+            Projectile.friendly = true;
+            Projectile.ignoreWater = true;
+            Projectile.width = 6;
+            Projectile.height = 12;
+            Projectile.timeLeft = 240;
+            Projectile.penetrate = -1;
+            Projectile.DamageType = ModContent.GetInstance<RogueDamageClass>();
+        }
+
+        public override void AI()
+        {
+            Dust d = Dust.NewDustDirect(Projectile.position, Projectile.width, Projectile.height, 246, 0f, 0f, 100, new Color(255, Main.DiscoG, 53), 1f);
+            d.position += new Vector2(-2f, 2f);
+            d.scale += Main.rand.Next(50) * 0.01f;
+            d.noGravity = true;
+            d.velocity.Y -= 2f;
+            if (Main.rand.NextBool())
+            {
+                d = Dust.NewDustDirect(Projectile.position, Projectile.width, Projectile.height, 246, 0f, 0f, 100, new Color(255, Main.DiscoG, 53), 1f);
+                d.position += new Vector2(-2f, 2f);
+                d.scale += 0.3f + Main.rand.Next(50) * 0.01f;
+                d.noGravity = true;
+                d.velocity *= 0.1f;
+            }
+            if (Projectile.velocity.Y < 0.25f && Projectile.velocity.Y > 0.15f)
+                Projectile.velocity.X *= 0.8f;
+            Projectile.rotation = -Projectile.velocity.X * 0.05f;
+            Projectile.velocity.Y = Math.Min(Projectile.velocity.Y + 0.15f, 16f);
+        }
+
+        public override bool OnTileCollide(Vector2 oldVelocity) => false;
+    }
 }

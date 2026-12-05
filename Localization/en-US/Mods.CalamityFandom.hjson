@@ -7508,6 +7508,9 @@ Projectiles: {
 	LegacyCraniumSmash.DisplayName: Cranium Smash
 	LegacyContaminatedBile.DisplayName: Contaminated Bile
 	LegacyBileExplosion.DisplayName: Bile Explosion
+	LegacyScourgeoftheDesert.DisplayName: Scourge of the Desert
+	LegacyStormfrontRazor.DisplayName: Stormfront Razor
+	LegacyStormfrontSpark.DisplayName: Stormfront Spark
 	PlagueBalloonBee.DisplayName: Plague Bee
 	VoidBarrierBurst.DisplayName: Void Barrier
 	VoidDarkEnergy.DisplayName: Dark Energy
@@ -11999,6 +12002,16 @@ FullFandomRefontes: {
 	Shadethrower.Tooltip: 66% chance to not consume gel
 	SparkSpreader.Tooltip: 70% chance to not consume gel
 	Leviatitan.Tooltip: Converts musket balls into toxic and normal water blasts
+	ScourgeoftheDesert.Tooltip:
+		'''
+		Gains velocity over time
+		Stealth strikes gain damage as they damage enemies
+		'''
+	StormfrontRazor.Tooltip:
+		'''
+		Throws a throwing knife that leaves sparks as it travels.
+		Stealth strikes cause the knife to be faster and leave a huge shower of sparks as it travels
+		'''
 	CraniumSmasher.Tooltip:
 		'''
 		Throws disks that roll on the ground, occasionally launches an explosive disk
