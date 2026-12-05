@@ -277,6 +277,10 @@ def cmd_files(args, wiki):
             if args.dry_run:
                 print("  à envoyer :", t)
                 continue
+            if len(data) > args.max_mb * 1024 * 1024:  # Miraheze coupe la connexion sur les très gros envois
+                errors.append((t, f"trop gros ({len(data) / 1048576:.1f} Mo > --max-mb {args.max_mb}), non envoyé"))
+                print("  IGNORÉ (trop gros)", t)
+                continue
             err = wiki.upload(t, data, file_description(files[t], t))
             if err:
                 errors.append((t, err))
@@ -327,6 +331,7 @@ def main():
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--delay", type=float, default=0.5, help="pause entre deux envois (secondes)")
     ap.add_argument("--dry-run", action="store_true", help="compare avec le wiki sans rien envoyer")
+    ap.add_argument("--max-mb", type=float, default=8, help="taille maximale d'un fichier envoyé (Mo) ; au-delà : signalé, pas envoyé")
     ap.add_argument("--force", action="store_true", help="écrase aussi les pages modifiées sur le wiki")
     args = ap.parse_args()
     if args.command == "status":
