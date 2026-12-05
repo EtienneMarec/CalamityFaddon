@@ -222,7 +222,9 @@ def cmd_pages(args, wiki):
             if rev and rev[0] == local[t]:
                 state["pages"][t] = local[t]
                 continue
-            if rev and not args.force and rev[0] != state["pages"].get(t):
+            # Dernière version envoyée par le bot lui-même : pas une modification à la main (MediaWiki normalise le texte
+            # envoyé, son empreinte diffère alors de celle de l'export gardée dans state.json)
+            if rev and not args.force and rev[0] != state["pages"].get(t) and rev[1] != wiki.user:
                 conflicts.append((t, rev[1]))
                 continue
             if args.dry_run:
