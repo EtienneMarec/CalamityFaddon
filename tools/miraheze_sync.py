@@ -112,15 +112,16 @@ class Wiki:
 
     def _call(self, method, params, files=None):
         params = dict(params, format="json", formatversion="2", maxlag="5")
-        for attempt in range(8):
+        # coupures de quelques minutes (SSL, DNS, 524) : jusqu'à ~40 min d'attente cumulée avant d'abandonner
+        for attempt in range(16):
             try:
                 if method == "GET":
                     r = self.s.get(self.api, params=params, timeout=60)
                 else:
                     r = self.s.post(self.api, data=params, files=files, timeout=300)
             except requests.RequestException as e:
-                print("  réseau :", e, "- nouvel essai")
-                time.sleep(10 * (attempt + 1))
+                print("  réseau :", str(e)[-120:], "- nouvel essai")
+                time.sleep(min(15 * (attempt + 1), 300))
                 continue
             if r.status_code in (429, 502, 503, 504):
                 time.sleep(int(r.headers.get("Retry-After", 15 * (attempt + 1))))
@@ -129,7 +130,7 @@ class Wiki:
                 data = r.json()
             except ValueError:  # page d'erreur HTML du serveur (coupure, maintenance) : on réessaie
                 print(f"  réponse non JSON (HTTP {r.status_code}) - nouvel essai")
-                time.sleep(15 * (attempt + 1))
+                time.sleep(min(15 * (attempt + 1), 300))
                 continue
             code = data.get("error", {}).get("code")
             if code == "maxlag":
@@ -191,7 +192,8 @@ class Wiki:
         name = title[len("File:"):]
         r = self.post(files={"file": (name, data)}, action="upload", filename=name, text=text, comment=SUMMARY,
                       ignorewarnings="1", token=self.csrf)
-        if r.get("upload", {}).get("result") != "Success":
+        # fileexists-no-change : l'envoi précédent est arrivé mais sa réponse s'est perdue (coupure, 524)
+        if r.get("upload", {}).get("result") != "Success" and r.get("error", {}).get("code") != "fileexists-no-change":
             return json.dumps(r.get("error", r))[:300]
         return None
 
