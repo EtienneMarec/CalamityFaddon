@@ -7550,6 +7550,10 @@ Projectiles: {
 	LegacyForbiddenScythe.DisplayName: Forbidden Scythe
 	LegacyOathblade.DisplayName: Devil's Scythe
 	LegacyDemonBlast.DisplayName: Devil's Pitchfork
+	LegacyGildedProboscis.DisplayName: Gilded Proboscis
+	LegacyInsidiousImpaler.DisplayName: Insidious Impaler
+	LegacyInsidiousHarpoon.DisplayName: Insidious Harpoon
+	LegacyLaceratorYoyo.DisplayName: Lacerator
 	PlagueBalloonBee.DisplayName: Plague Bee
 	VoidBarrierBurst.DisplayName: Void Barrier
 	VoidDarkEnergy.DisplayName: Dark Energy
@@ -12019,6 +12023,14 @@ CrabulonMeat: {
 }
 
 FullFandomRefontes: {
+	GildedProboscis.Tooltip: Heals the player on hit
+	InsidiousImpaler.Tooltip: Fires a harpoon that sticks to enemies and explodes
+	Lacerator.Tooltip:
+		'''
+		Enemies that are hit by the yoyo will have their life drained
+		A very agile yoyo
+		Someone thought this was a viable weapon against DoG at one point lol
+		'''
 	ForbiddenOathblade.Tooltip: Fires a demonic scythe and critical hits cause shadowflame explosions
 	ExaltedOathblade.Tooltip: Fires a spread of demonic scythes and critical hits cause shadowflame explosions
 	DevilsDevastation.Tooltip:

@@ -4351,6 +4351,20 @@ pages décrivent les marteaux-boomerangs de 2.0.1.005 (projectiles portés, base
 - [technique] HoldItem (posture) et CanUseItem (refus pendant la posture) des armes actuelles sautés par crochets MonoMod
   en Full Fandom. JcJ : Shadowflame de Calamity et On Fire!, sans effet critique (pas de critique en JcJ dans 1.4.4).
 
+### Lot du 06/12 (175) : Gilded Proboscis, Insidious Impaler, Lacerator, versions 2.0.1.005 en Full Fandom (`Common/Legacy/FullFandomRefontesMelee.cs`)
+
+- Gilded Proboscis : Calamity en a fait une épée tenue à clic droit (Vermillion Flux) ; page : lance qui soigne 1 PV par
+  coup. Lance de 2.0.1.005 portée (`LegacyGildedProboscis`, sprite resté dans Calamity), classe True Melee (2.2.2 :
+  True Melee sans vitesse). [technique] Ligne « dégâts critiques » de Calamity masquée en Full Fandom.
+- Insidious Impaler : Calamity lance désormais le harpon (nuages toxiques) ; page Full Fandom : vitesse 5, infobulle
+  « Fires a harpoon that sticks to enemies and explodes » = lance de 2.0.1.005 qui lance un harpon collant et explosif
+  (`LegacyInsidiousImpaler`, ancien sprite ; `LegacyInsidiousHarpoon`). [choix] Sulphuric Poisoning et Venom 6 s sur la
+  lance et le harpon (page) au lieu de 3 s (lance) et 2 s / 1 s (harpon) dans le code ; pas de nuages (la prose de la
+  page décrit l'arme actuelle, l'infobulle et les chiffres Full Fandom l'ancienne).
+- Lacerator : Calamity a ajouté la scie de sang (Laceration) et les orbes de soin ; page : yoyo « sans projectile »,
+  « +2 life regeneration » par coup, remis à zéro quand on est touché = code de 2.0.1.005 (`lifeRegenTime += 2`, le
+  compteur de régénération naturelle). Yoyo de 2.0.1.005 porté (`LegacyLaceratorYoyo`, sprite resté dans Calamity).
+
 ### Antlion Bar (03/12)
 
 - [choix] La page dit « 25 Antlion Ore au Glass Kiln » mais aucun registre ne contient la recette : ajoutée à notre wiki

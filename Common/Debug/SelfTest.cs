@@ -1790,6 +1790,14 @@ namespace CalamityFandom.Common.Debug
                 && Common.Config.FandomMode.IsFull == (trueOath.shoot == ModContent.ProjectileType<Content.Legacy.Projectiles.Melee.LegacyForbiddenScythe>() && trueOath.useStyle == ItemUseStyleID.Swing)
                 && Common.Config.FandomMode.IsFull == (devilsDev.shoot == ModContent.ProjectileType<Content.Legacy.Projectiles.Melee.LegacyOathblade>() && !devilsDev.channel),
                 "Refontes (lot 174) : Oathblades et Devil's Devastation de 2.0.1.005 en Full Fandom seulement");
+            // Lot 175 (06/12) : Gilded Proboscis et Insidious Impaler (lances), Lacerator (yoyo) de 2.0.1.005 en Full Fandom seulement
+            Item proboscis = ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Melee.GildedProboscis>()];
+            Item impaler = ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Melee.InsidiousImpaler>()];
+            Item lacerator = ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Melee.Lacerator>()];
+            Expect(Common.Config.FandomMode.IsFull == (proboscis.shoot == ModContent.ProjectileType<Content.Legacy.Projectiles.Melee.LegacyGildedProboscis>() && !proboscis.channel)
+                && Common.Config.FandomMode.IsFull == (impaler.shoot == ModContent.ProjectileType<Content.Legacy.Projectiles.Melee.LegacyInsidiousImpaler>() && impaler.useStyle == ItemUseStyleID.Shoot)
+                && Common.Config.FandomMode.IsFull == (lacerator.shoot == ModContent.ProjectileType<Content.Legacy.Projectiles.Melee.LegacyLaceratorYoyo>()),
+                "Refontes (lot 175) : Gilded Proboscis, Insidious Impaler et Lacerator de 2.0.1.005 en Full Fandom seulement");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");

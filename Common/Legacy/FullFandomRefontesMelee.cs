@@ -47,6 +47,10 @@ namespace CalamityFandom.Common.Legacy
     /// - Wiki : Forbidden Oathblade.txt — une faux démoniaque.
     /// - Wiki : True Forbidden Oathblade.txt — trois faux à 50 % des dégâts (ExaltedOathblade chez Calamity).
     /// - Wiki : Devil_s Devastation.txt — trois grandes faux et trois fourches qui montent de sous l'écran vers le curseur.
+    /// Lot du 06/12 (175) :
+    /// - Wiki : Gilded Proboscis.txt — lance (plus d'épée tenue ni de clic droit) qui rend 1 PV par coup.
+    /// - Wiki : Insidious Impaler.txt — lance (plus de harpon lancé) qui lance un harpon collant et explosif.
+    /// - Wiki : Lacerator.txt — yoyo sans scie de sang : chaque coup accélère la régénération naturelle.
     /// </summary>
     public class FullFandomRefontesMelee : GlobalItem
     {
@@ -58,7 +62,22 @@ namespace CalamityFandom.Common.Legacy
             || entity.type == ModContent.ItemType<GalaxySmasher>() || entity.type == ModContent.ItemType<FeralthornClaymore>()
             || entity.type == ModContent.ItemType<MantisClaws>() || entity.type == ModContent.ItemType<Greentide>()
             || entity.type == ModContent.ItemType<Hellkite>() || entity.type == ModContent.ItemType<MirrorBlade>()
-            || IsOathblade(entity.type));
+            || IsOathblade(entity.type) || entity.type == ModContent.ItemType<GildedProboscis>()
+            || entity.type == ModContent.ItemType<InsidiousImpaler>() || entity.type == ModContent.ItemType<Lacerator>());
+
+        /// <summary>Lance de 2.0.1.005 (useStyle Shoot, projectile tenu qui avance puis revient).</summary>
+        private static void Spear(Item item, int projectile, float speed)
+        {
+            item.useStyle = ItemUseStyleID.Shoot;
+            item.noMelee = true;
+            item.noUseGraphic = true;
+            item.useTurn = true;
+            item.channel = false;
+            item.autoReuse = true;
+            item.UseSound = SoundID.Item1;
+            item.shoot = projectile;
+            item.shootSpeed = speed;
+        }
 
         /// <summary>Forbidden Oathblade, True Forbidden Oathblade (ExaltedOathblade) et Devil's Devastation.</summary>
         public static bool IsOathblade(int type) => type == ModContent.ItemType<ForbiddenOathblade>()
@@ -111,6 +130,18 @@ namespace CalamityFandom.Common.Legacy
                 item.shoot = ModContent.ProjectileType<LegacyMirrorBlast>();
                 item.shootSpeed = 9f;
             }
+            else if (item.type == ModContent.ItemType<GildedProboscis>())
+            {
+                Spear(item, ModContent.ProjectileType<LegacyGildedProboscis>(), 13f);
+                item.DamageType = ModContent.GetInstance<TrueMeleeDamageClass>();
+            }
+            else if (item.type == ModContent.ItemType<InsidiousImpaler>())
+            {
+                Spear(item, ModContent.ProjectileType<LegacyInsidiousImpaler>(), 5f);
+                item.DamageType = DamageClass.Melee;
+            }
+            else if (item.type == ModContent.ItemType<Lacerator>())
+                item.shoot = ModContent.ProjectileType<LegacyLaceratorYoyo>();
             else if (IsOathblade(item.type))
             {
                 Swing(item);
@@ -144,6 +175,9 @@ namespace CalamityFandom.Common.Legacy
             // Mantis Claws : pas de clic droit (charge de l'arme actuelle)
             if (item.type == ModContent.ItemType<MantisClaws>() || item.type == ModContent.ItemType<Hellkite>() || item.type == ModContent.ItemType<MirrorBlade>())
                 return player.altFunctionUse != 2;
+            // Lances : une seule à la fois (2.0.1.005) ; Gilded Proboscis : pas de clic droit
+            if (item.type == ModContent.ItemType<GildedProboscis>() || item.type == ModContent.ItemType<InsidiousImpaler>())
+                return player.altFunctionUse != 2 && player.ownedProjectileCounts[item.shoot] <= 0;
             return true;
         }
 
@@ -162,6 +196,12 @@ namespace CalamityFandom.Common.Legacy
                     Projectile.NewProjectile(source, position, velocity.RotatedBy(MathHelper.ToRadians(angle)), type, devil ? damage : damage / 2, knockback, player.whoAmI);
                 if (devil)
                     DevilsPitchforks(item, player, source, damage, knockback);
+                return false;
+            }
+            // Insidious Impaler : la lance (le Shoot de l'arme actuelle lance le harpon de 2.2.2)
+            if (item.type == ModContent.ItemType<InsidiousImpaler>())
+            {
+                Projectile.NewProjectile(source, position, velocity, type, damage, knockback, player.whoAmI);
                 return false;
             }
             // Mirror Blade : un éclat (le Shoot de l'arme actuelle, qui gère son bouclier d'éclats, n'est pas appelé)
@@ -497,6 +537,10 @@ namespace CalamityFandom.Common.Legacy
             CalamityMod.Systems.Collections.CalamityItemSets.ExtraDebuffTooltip_Enemy[ModContent.ItemType<MantisClaws>()] = [];
             CalamityMod.Systems.Collections.CalamityItemSets.ExtraDebuffTooltip_Enemy[ModContent.ItemType<Greentide>()] = [BuffID.Poisoned, BuffID.Venom];
             CalamityMod.Systems.Collections.CalamityItemSets.ExtraDebuffTooltip_Enemy[ModContent.ItemType<MirrorBlade>()] = [];
+            CalamityMod.Systems.Collections.CalamityItemSets.ExtraDebuffTooltip_Enemy[ModContent.ItemType<GildedProboscis>()] = [];
+            CalamityMod.Systems.Collections.CalamityItemSets.ShowScalingCritDamageTooltip[ModContent.ItemType<GildedProboscis>()] = false;
+            CalamityMod.Systems.Collections.CalamityItemSets.ExtraDebuffTooltip_Enemy[ModContent.ItemType<InsidiousImpaler>()] = [ModContent.BuffType<SulphuricPoisoning>(), BuffID.Venom];
+            CalamityMod.Systems.Collections.CalamityItemSets.ExtraDebuffTooltip_Enemy[ModContent.ItemType<Lacerator>()] = [];
             foreach (int oath in new[] { ModContent.ItemType<ForbiddenOathblade>(), ModContent.ItemType<ExaltedOathblade>(), ModContent.ItemType<DevilsDevastation>() })
                 CalamityMod.Systems.Collections.CalamityItemSets.ExtraDebuffTooltip_Enemy[oath] = [BuffID.OnFire, BuffID.ShadowFlame];
         }

@@ -679,4 +679,232 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
             target.AddBuff(BuffID.OnFire, 180);
         }
     }
+
+    /// <summary>
+    /// Lance du Gilded Proboscis (GildedProboscisProj de 2.0.1.005 ; c'est aujourd'hui l'épée tenue) : lance classique qui
+    /// rend 1 PV à chaque coup (pas sur les ennemis qui ne soignent pas, ni sous Moon Bite). Sprite resté dans Calamity.
+    /// </summary>
+    public class LegacyGildedProboscis : CalamityMod.Projectiles.BaseProjectiles.BaseSpearProjectile
+    {
+        public override string Texture => "CalamityMod/Projectiles/Melee/Spears/GildedProboscisProj";
+
+        public override void SetDefaults()
+        {
+            Projectile.width = Projectile.height = 40;
+            Projectile.DamageType = ModContent.GetInstance<TrueMeleeDamageClass>();
+            Projectile.timeLeft = 90;
+            Projectile.friendly = true;
+            Projectile.tileCollide = false;
+            Projectile.ignoreWater = true;
+            Projectile.penetrate = -1;
+            Projectile.ownerHitCheck = true;
+            Projectile.usesLocalNPCImmunity = true;
+            Projectile.localNPCHitCooldown = 4;
+        }
+
+        public override float InitialSpeed => 3f;
+        public override float ReelbackSpeed => 2.4f;
+        public override float ForwardSpeed => 0.95f;
+
+        public override void ExtraBehavior()
+        {
+            if (Main.rand.NextBool(4))
+                Dust.NewDustDirect(Projectile.position + Projectile.velocity, Projectile.width, Projectile.height, 60, Projectile.direction * 2, 0f, 150).noGravity = true;
+        }
+
+        public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone)
+        {
+            Player player = Main.player[Projectile.owner];
+            if (!target.canGhostHeal || player.moonLeech)
+                return;
+            player.statLife = Math.Min(player.statLifeMax2, player.statLife + 1);
+            player.HealEffect(1);
+        }
+    }
+
+    /// <summary>
+    /// Lance de l'Insidious Impaler (InsidiousImpalerProj de 2.0.1.005, retiré) : lance classique qui lance un harpon (50 %
+    /// des dégâts) juste avant de revenir ; Sulphuric Poisoning et Venom 6 s (page). Ancien sprite.
+    /// </summary>
+    public class LegacyInsidiousImpaler : CalamityMod.Projectiles.BaseProjectiles.BaseSpearProjectile
+    {
+        public override void SetDefaults()
+        {
+            Projectile.width = Projectile.height = 40;
+            Projectile.DamageType = DamageClass.Melee;
+            Projectile.timeLeft = 90;
+            Projectile.friendly = true;
+            Projectile.tileCollide = false;
+            Projectile.ignoreWater = true;
+            Projectile.penetrate = -1;
+            Projectile.ownerHitCheck = true;
+            Projectile.usesLocalNPCImmunity = true;
+            Projectile.localNPCHitCooldown = 5;
+        }
+
+        public override float InitialSpeed => 3f;
+        public override float ReelbackSpeed => 1.1f;
+        public override float ForwardSpeed => 0.95f;
+
+        public override Action<Projectile> EffectBeforeReelback => proj =>
+        {
+            if (proj.owner == Main.myPlayer)
+                Projectile.NewProjectile(proj.GetSource_FromThis(), proj.Center + proj.velocity, proj.velocity * 3.5f, ModContent.ProjectileType<LegacyInsidiousHarpoon>(),
+                    (int)(proj.damage * 0.5f), proj.knockBack * 0.85f, proj.owner);
+        };
+
+        public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone)
+        {
+            target.AddBuff(ModContent.BuffType<SulphuricPoisoning>(), 360);
+            target.AddBuff(BuffID.Venom, 360);
+        }
+    }
+
+    /// <summary>
+    /// Harpon de l'Insidious Impaler (InsidiousHarpoon de 2.0.1.005, refait depuis en nuages toxiques) : se plante dans un
+    /// ennemi (8 coups) ou un bloc (5 s), puis explose (zone de 50 px) ; Sulphuric Poisoning et Venom 6 s (page). Sprite
+    /// resté dans Calamity.
+    /// </summary>
+    public class LegacyInsidiousHarpoon : ModProjectile
+    {
+        public override string Texture => "CalamityMod/Projectiles/Melee/InsidiousHarpoon";
+
+        public override void SetStaticDefaults()
+        {
+            ProjectileID.Sets.TrailCacheLength[Type] = 8;
+            ProjectileID.Sets.TrailingMode[Type] = 1;
+        }
+
+        public override void SetDefaults()
+        {
+            Projectile.width = Projectile.height = 20;
+            Projectile.friendly = true;
+            Projectile.penetrate = 8;
+            Projectile.alpha = 255;
+            Projectile.DamageType = DamageClass.Melee;
+            Projectile.extraUpdates = 2;
+            Projectile.usesLocalNPCImmunity = true;
+            Projectile.localNPCHitCooldown = 20 * Projectile.extraUpdates;
+            Projectile.tileCollide = true;
+        }
+
+        private static int RandomDust() => Main.rand.NextBool(3) ? 46 : 171;
+
+        public override void AI()
+        {
+            Projectile.alpha = Math.Max(0, Projectile.alpha - 25);
+            if (Main.rand.NextBool(9))
+                Dust.NewDust(Projectile.position + Projectile.velocity, Projectile.width, Projectile.height, RandomDust(), Projectile.velocity.X * 0.5f, Projectile.velocity.Y * 0.5f);
+            if (Projectile.ai[0] == 0f)
+            {
+                Projectile.spriteDirection = Projectile.direction = (Projectile.velocity.X > 0).ToDirectionInt();
+                Projectile.rotation = Projectile.velocity.ToRotation() + (Projectile.spriteDirection == 1 ? 0f : MathHelper.Pi);
+                Projectile.rotation += Projectile.spriteDirection * MathHelper.ToRadians(45f);
+            }
+            Projectiles.Ranged.LegacySticky.StickyProjAI(Projectile, 15);
+            if (Projectile.ai[0] == 2f)
+                Projectile.velocity = Vector2.Zero;
+        }
+
+        public override void ModifyHitNPC(NPC target, ref NPC.HitModifiers modifiers) => Projectiles.Ranged.LegacySticky.ModifyHitNPCSticky(Projectile, 20);
+
+        public override bool OnTileCollide(Vector2 oldVelocity)
+        {
+            Projectile.ai[0] = 2f;
+            Projectile.timeLeft = 300;
+            return false;
+        }
+
+        public override void OnKill(int timeLeft)
+        {
+            SoundEngine.PlaySound(SoundID.Item14, Projectile.position);
+            Projectile.position = Projectile.Center;
+            Projectile.width = Projectile.height = 50;
+            Projectile.Center = Projectile.position;
+            if (Projectile.owner == Main.myPlayer)
+                Projectile.Damage();
+            for (int i = 0; i < 15; i++)
+            {
+                Dust d = Dust.NewDustDirect(Projectile.position, Projectile.width, Projectile.height, RandomDust(), 0f, 0f, 100, default, 1.2f);
+                d.velocity *= 3f;
+                if (Main.rand.NextBool())
+                {
+                    d.scale = 0.5f;
+                    d.fadeIn = 1f + Main.rand.Next(10) * 0.1f;
+                }
+            }
+            for (int i = 0; i < 30; i++)
+            {
+                Dust d = Dust.NewDustDirect(Projectile.position, Projectile.width, Projectile.height, RandomDust(), 0f, 0f, 100, default, 1.7f);
+                d.noGravity = true;
+                d.velocity *= 5f;
+                d = Dust.NewDustDirect(Projectile.position, Projectile.width, Projectile.height, RandomDust(), 0f, 0f, 100, default, 1f);
+                d.velocity *= 2f;
+            }
+        }
+
+        public override bool PreDraw(ref Color lightColor)
+        {
+            CalamityUtils.DrawAfterimagesCentered(Projectile, ProjectileID.Sets.TrailingMode[Type], lightColor, 2);
+            return false;
+        }
+
+        public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone)
+        {
+            target.AddBuff(ModContent.BuffType<SulphuricPoisoning>(), 360);
+            target.AddBuff(BuffID.Venom, 360);
+        }
+    }
+
+    /// <summary>
+    /// Yoyo du Lacerator (LaceratorYoyo de 2.0.1.005 ; la scie de sang et les orbes de soin sont venues après) : durée
+    /// infinie, portée 35 cases, vitesse 18, sans projectile ; chaque coup avance le compteur de régénération naturelle du
+    /// joueur (+2, remis à zéro quand on est touché : « +2 life regeneration », page). Sprite resté dans Calamity.
+    /// </summary>
+    public class LegacyLaceratorYoyo : ModProjectile
+    {
+        public override string Texture => "CalamityMod/Projectiles/Melee/Yoyos/LaceratorYoyo";
+
+        public override void SetStaticDefaults()
+        {
+            ProjectileID.Sets.YoyosLifeTimeMultiplier[Type] = -1f;
+            ProjectileID.Sets.YoyosMaximumRange[Type] = 560f;
+            ProjectileID.Sets.YoyosTopSpeed[Type] = 18f;
+            ProjectileID.Sets.TrailCacheLength[Type] = 8;
+            ProjectileID.Sets.TrailingMode[Type] = 1;
+        }
+
+        public override void SetDefaults()
+        {
+            Projectile.aiStyle = ProjAIStyleID.Yoyo;
+            Projectile.width = Projectile.height = 16;
+            Projectile.scale = 1.1f;
+            Projectile.friendly = true;
+            Projectile.DamageType = DamageClass.MeleeNoSpeed;
+            Projectile.penetrate = -1;
+            Projectile.MaxUpdates = 2;
+            Projectile.usesLocalNPCImmunity = true;
+            Projectile.localNPCHitCooldown = 8;
+        }
+
+        public override void AI()
+        {
+            if ((Projectile.position - Main.player[Projectile.owner].position).Length() > 3200f)
+                Projectile.Kill();
+        }
+
+        public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone)
+        {
+            Player player = Main.player[Projectile.owner];
+            if (!target.canGhostHeal || player.moonLeech)
+                return;
+            player.lifeRegenTime += 2;
+        }
+
+        public override bool PreDraw(ref Color lightColor)
+        {
+            CalamityUtils.DrawAfterimagesCentered(Projectile, ProjectileID.Sets.TrailingMode[Type], lightColor, 1);
+            return false;
+        }
+    }
 }

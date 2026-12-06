@@ -2484,6 +2484,19 @@ Lot du 04/12 (114) : Flame Cube, Exo Box, Plague Station
       dégâts de base
 - [ ] Calamity++ : les trois armes de Calamity 2.2.2 (lames lancées, posture au clic droit), inchangées
 
+## 200. Lot du 06/12 (175) : Gilded Proboscis, Insidious Impaler, Lacerator (2.0.1.005, Full Fandom)
+
+`/wikigive Gilded Proboscis, Insidious Impaler, Lacerator`
+
+- [ ] Full Fandom : Gilded Proboscis = lance classique (plus d'épée tenue ni de clic droit), +1 PV à chaque coup (pas sur
+      un mannequin), poussière dorée ; ni Vermillion Flux ni ligne de dégâts critiques annoncés ; infobulle de la page
+- [ ] Full Fandom : Insidious Impaler = lance lente (vitesse 5) qui, juste avant de revenir, lance un harpon (50 %) qui se
+      plante dans l'ennemi ou un bloc puis explose ; Sulphuric Poisoning et Venom 6 s (lance et harpon), annoncés ;
+      infobulle de la page
+- [ ] Full Fandom : Lacerator = yoyo rapide sans scie de sang ni orbes de sang, durée infinie, portée 35 cases ; chaque
+      coup accélère la régénération naturelle (comme rester immobile) ; plus de Laceration annoncée ; infobulle de la page
+- [ ] Calamity++ : les trois armes de Calamity 2.2.2, inchangées
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (04/12) **Giant Plantera Bulb en double** : Calamity 2.2.2 en a déjà une (tuile `GiantPlanteraBulb`, 5 × 5, qui
