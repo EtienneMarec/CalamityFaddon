@@ -2317,6 +2317,15 @@ Lot du 04/12 (114) : Flame Cube, Exo Box, Plague Station
 - [ ] Calamity++ : Walking Cane de Calamity 2.2.2 (sous le nom Slick Cane, +20 % de vitesse), vendue elle aussi par le
       Bandit 25 or en Hardmode
 
+## 184. Lot du 06/12 (159) : Equanimity, version 2.0.1.005 en Full Fandom
+
+`/wikigive Equanimity`
+
+- [ ] Full Fandom : disque lancé très vite qui traverse tout, revient en touchant un bloc ou au-delà de 600 px
+      (Confused 0,5 s) ; à l'aller, 2 ou 3 éclats de lumière qui retombent sur chaque ennemi touché ; au retour, éclats
+      d'ombre qui visent les ennemis ; frappe furtive : les deux sortes d'éclats à chaque fois. Infobulle de la page
+- [ ] Calamity++ : Equanimity de Calamity 2.2.2, inchangée
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (04/12) **Giant Plantera Bulb en double** : Calamity 2.2.2 en a déjà une (tuile `GiantPlanteraBulb`, 5 × 5, qui

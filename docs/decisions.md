@@ -4176,6 +4176,15 @@ aucun multiplicateur furtif. Pièces lâchées : valeur de l'ennemi / 15 à 35, 
 - [choix] Le Bandit la vend 25 or en Hardmode (page du Bandit) **dans les deux modes** : en Calamity++, c'est la Walking
   Cane sous le nom du wiki (ajout, son butin de Deerclops reste).
 
+### Lot du 06/12 (159) : Equanimity, version 2.0.1.005 en Full Fandom (`Common/Legacy/FullFandomRefontesRogue.cs`)
+
+Même règle que le lot 151. Projectiles EquanimityProj, EquanimityLightShard, EquanimityDarkShard (refaits) portés ;
+aucun multiplicateur furtif.
+
+- [choix] Éclats de l'aller à 10 % des dégâts (la page et le code) ; éclats d'ombre du retour à 15 % comme dans le code
+  (la page ne chiffre que les premiers).
+- [technique] Sprites de 2.0.1.005 (disque et éclats, refaits depuis).
+
 ### Antlion Bar (03/12)
 
 - [choix] La page dit « 25 Antlion Ore au Glass Kiln » mais aucun registre ne contient la recette : ajoutée à notre wiki

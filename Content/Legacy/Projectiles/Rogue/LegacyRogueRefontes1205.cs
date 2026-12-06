@@ -2003,4 +2003,145 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
             }
         }
     }
+
+    /// <summary>
+    /// Equanimity (EquanimityProj de 2.0.1.005, refait) : disque lancé vite qui traverse tout et revient quand il touche un
+    /// bloc ou s'éloigne de 600 px ; Confused 0,5 s. À l'aller, chaque ennemi touché libère 2 ou 3 éclats de lumière (10 %
+    /// des dégâts) ; au retour, il sème des éclats d'ombre à tête chercheuse (15 %). Frappe furtive : les deux sortes
+    /// d'éclats à chaque fois. Sprites de 2.0.1.005.
+    /// </summary>
+    public class LegacyEquanimity : ModProjectile
+    {
+        private bool recall;
+
+        public override void SetStaticDefaults()
+        {
+            ProjectileID.Sets.TrailCacheLength[Type] = 8;
+            ProjectileID.Sets.TrailingMode[Type] = 1;
+        }
+
+        public override void SetDefaults()
+        {
+            Projectile.width = 28;
+            Projectile.height = 36;
+            Projectile.friendly = true;
+            Projectile.ignoreWater = true;
+            Projectile.penetrate = -1;
+            Projectile.timeLeft = 600;
+            Projectile.usesLocalNPCImmunity = true;
+            Projectile.localNPCHitCooldown = 15;
+            Projectile.DamageType = ModContent.GetInstance<RogueDamageClass>();
+        }
+
+        private void Shard(int type, Vector2 velocity, float damageFactor) =>
+            Projectile.NewProjectile(Projectile.GetSource_FromThis(), Projectile.Center, velocity, type, (int)(Projectile.damage * damageFactor), 0f, Projectile.owner);
+
+        private static Vector2 RandomShardVelocity() => new Vector2(Main.rand.NextFloat(-1f, 1f), Main.rand.NextFloat(-1f, 1f)).SafeNormalize(Vector2.UnitY) * 5f;
+
+        public override void AI()
+        {
+            Player owner = Main.player[Projectile.owner];
+            if ((owner.position - Projectile.position).Length() > 600f)
+            {
+                recall = true;
+                Projectile.tileCollide = false;
+            }
+            Projectile.rotation += 0.4f * Projectile.direction;
+            if (!recall)
+                return;
+            if (Projectile.owner == Main.myPlayer && Main.rand.NextBool(10))
+            {
+                Vector2 velocity = RandomShardVelocity();
+                Shard(ModContent.ProjectileType<LegacyEquanimityDarkShard>(), velocity, 0.15f);
+                if (Projectile.Calamity().stealthStrike)
+                    Shard(ModContent.ProjectileType<LegacyEquanimityLightShard>(), -velocity, 0.15f);
+            }
+            Vector2 toOwner = owner.position - Projectile.position;
+            if (toOwner.Length() > 30f)
+                Projectile.velocity = toOwner.SafeNormalize(Vector2.Zero) * 30f;
+            else
+                Projectile.Kill();
+        }
+
+        public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone)
+        {
+            target.AddBuff(BuffID.Confused, 30);
+            if (recall || Projectile.owner != Main.myPlayer)
+                return;
+            int shards = Main.rand.Next(1, 3);
+            for (int i = 0; i <= shards; i++)
+            {
+                Vector2 velocity = RandomShardVelocity();
+                Shard(ModContent.ProjectileType<LegacyEquanimityLightShard>(), velocity, 0.1f);
+                if (Projectile.Calamity().stealthStrike)
+                    Shard(ModContent.ProjectileType<LegacyEquanimityDarkShard>(), -velocity, 0.1f);
+            }
+        }
+
+        public override bool PreDraw(ref Color lightColor)
+        {
+            CalamityUtils.DrawAfterimagesCentered(Projectile, ProjectileID.Sets.TrailingMode[Type], lightColor, 3);
+            return false;
+        }
+
+        public override bool OnTileCollide(Vector2 oldVelocity)
+        {
+            if (recall)
+                return false;
+            Collision.HitTiles(Projectile.position + Projectile.velocity, Projectile.velocity, Projectile.width, Projectile.height);
+            SoundEngine.PlaySound(SoundID.Dig, Projectile.position);
+            recall = true;
+            Projectile.tileCollide = false;
+            return false;
+        }
+    }
+
+    /// <summary>Éclat de lumière de l'Equanimity (EquanimityLightShard de 2.0.1.005) : retombe, traverse 3 ennemis, 2 s.</summary>
+    public class LegacyEquanimityLightShard : ModProjectile
+    {
+        protected virtual bool Homing => false;
+
+        public override void SetDefaults()
+        {
+            Projectile.width = 12;
+            Projectile.height = 14;
+            Projectile.friendly = true;
+            Projectile.ignoreWater = true;
+            Projectile.penetrate = Homing ? 1 : 3;
+            Projectile.tileCollide = true;
+            Projectile.timeLeft = 120;
+            Projectile.DamageType = ModContent.GetInstance<RogueDamageClass>();
+        }
+
+        public override void AI()
+        {
+            Projectile.velocity.Y += 0.1f;
+            Projectile.rotation += 0.4f * Projectile.direction;
+            if (Homing)
+            {
+                NPC target = Projectile.Center.ClosestNPCAt(999f);
+                if (target != null)
+                {
+                    Projectile.velocity += (target.Center - Projectile.Center).SafeNormalize(Vector2.Zero);
+                    if (Projectile.velocity.Length() > 10f)
+                        Projectile.velocity = Projectile.velocity.SafeNormalize(Vector2.Zero) * 10f;
+                }
+            }
+            if (Projectile.timeLeft < 51)
+                Projectile.alpha += 5;
+        }
+
+        public override bool OnTileCollide(Vector2 oldVelocity)
+        {
+            Collision.HitTiles(Projectile.position + Projectile.velocity, Projectile.velocity, Projectile.width, Projectile.height);
+            SoundEngine.PlaySound(SoundID.Dig, Projectile.position);
+            return true;
+        }
+    }
+
+    /// <summary>Éclat d'ombre de l'Equanimity (EquanimityDarkShard de 2.0.1.005) : retombe en visant l'ennemi le plus proche, 2 s.</summary>
+    public class LegacyEquanimityDarkShard : LegacyEquanimityLightShard
+    {
+        protected override bool Homing => true;
+    }
 }

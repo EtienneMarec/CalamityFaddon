@@ -55,6 +55,9 @@ namespace CalamityFandom.Common.Legacy
     /// Lot du 06/12 (158) :
     /// - Wiki : Slick Cane.txt — (Walking Cane dans Calamity) canne balayée qui fait tomber des pièces à chaque coup ; frappe
     ///   furtive : 1 chance sur 15 d'y ajouter 1 à 3 or. Sans le bonus de vitesse de la Walking Cane.
+    /// Lot du 06/12 (159) :
+    /// - Wiki : Equanimity.txt — disque rapide qui revient (Confused) : éclats de lumière sur les ennemis touchés à l'aller,
+    ///   éclats d'ombre à tête chercheuse au retour ; frappe furtive : les deux sortes à chaque fois.
     /// </summary>
     public class FullFandomRefontesRogue : GlobalItem
     {
@@ -67,7 +70,7 @@ namespace CalamityFandom.Common.Legacy
             || entity.type == ModContent.ItemType<CraniumSmasher>() || entity.type == ModContent.ItemType<ContaminatedBile>()
             || entity.type == ModContent.ItemType<ScourgeoftheDesert>() || entity.type == ModContent.ItemType<StormfrontRazor>()
             || entity.type == ModContent.ItemType<Whitewater>() || entity.type == ModContent.ItemType<DuststormInABottle>()
-            || entity.type == ModContent.ItemType<WalkingCane>());
+            || entity.type == ModContent.ItemType<WalkingCane>() || entity.type == ModContent.ItemType<Equanimity>());
 
         /// <summary>Multiplicateurs furtifs de 2.0.1.005 (dégâts, vitesse).</summary>
         private static (float damage, float velocity) OldStealth(int type)
@@ -156,6 +159,8 @@ namespace CalamityFandom.Common.Legacy
                 item.useStyle = Terraria.ID.ItemUseStyleID.Swing;
                 item.shootSpeed = 22f;
             }
+            else if (item.type == ModContent.ItemType<Equanimity>())
+                item.shoot = ModContent.ProjectileType<LegacyEquanimity>();
         }
 
         // Autant de boomerangs en vol que d'exemplaires dans la pile
