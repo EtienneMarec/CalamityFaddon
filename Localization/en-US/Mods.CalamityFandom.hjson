@@ -7532,6 +7532,10 @@ Projectiles: {
 	LegacyPhantasmalRuin.DisplayName: Phantasmal Ruin
 	LegacyPhantasmalRuinGhost.DisplayName: Phantasmal Ruin Clone
 	LegacyLostSoul.DisplayName: Lost Soul
+	LegacySupernovaBomb.DisplayName: Supernova
+	LegacySupernovaBoom.DisplayName: Supernova Boom
+	LegacySupernovaEnergy.DisplayName: Supernova Energy
+	LegacySupernovaSpike.DisplayName: Supernova Spike
 	PlagueBalloonBee.DisplayName: Plague Bee
 	VoidBarrierBurst.DisplayName: Void Barrier
 	VoidDarkEnergy.DisplayName: Dark Energy
@@ -12001,6 +12005,12 @@ CrabulonMeat: {
 }
 
 FullFandomRefontes: {
+	Supernova.Tooltip:
+		'''
+		Creates a massive explosion on impact
+		Explodes into spikes and homing energy
+		Stealth strikes release energy as they fly
+		'''
 	PhantasmalRuin.Tooltip:
 		'''
 		Fires an enormous ghost lance that emits lost souls as it flies

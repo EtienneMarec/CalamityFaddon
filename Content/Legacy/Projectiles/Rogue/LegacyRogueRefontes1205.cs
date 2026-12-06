@@ -2701,4 +2701,326 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
             return false;
         }
     }
+
+    /// <summary>
+    /// Supernova (SupernovaBomb de 2.0.1.005, refaite) : bombe qui tombe et explose (bloc, ennemi ou au bout de 200 images) :
+    /// grande explosion animée (pleins dégâts, ignore l'invincibilité), 3 ou 4 pointes (60 %) et 6 énergies à tête
+    /// chercheuse (50 %). Frappe furtive : une énergie (48 %) toutes les 8 images en vol. Débuffs Exo de 2.0.1.005 (page :
+    /// Exo Freeze 0,5 s, Holy Flames 2 s, Frostburn 2,5 s, On Fire! 3 s). Sprite de l'arme de 2.0.1.005.
+    /// </summary>
+    public class LegacySupernovaBomb : ModProjectile
+    {
+        public static void ExoDebuffs(NPC target)
+        {
+            target.AddBuff(ModContent.BuffType<global::CalamityFandom.Content.Buffs.ExoFreeze>(), 30);
+            target.AddBuff(ModContent.BuffType<HolyFlames>(), 120);
+            target.AddBuff(BuffID.Frostburn, 150);
+            target.AddBuff(BuffID.OnFire, 180);
+        }
+
+        public static void ExoDebuffs(Player target)
+        {
+            target.AddBuff(ModContent.BuffType<global::CalamityFandom.Content.Buffs.ExoFreeze>(), 30);
+            target.AddBuff(ModContent.BuffType<HolyFlames>(), 120);
+            target.AddBuff(BuffID.Frostburn, 150);
+            target.AddBuff(BuffID.OnFire, 180);
+        }
+
+        public static int ExoDust() => Main.rand.NextBool(4) ? 269 : Main.rand.NextBool(2) ? 107 : 234;
+
+        public override void SetStaticDefaults()
+        {
+            ProjectileID.Sets.TrailCacheLength[Type] = 5;
+            ProjectileID.Sets.TrailingMode[Type] = 0;
+        }
+
+        public override void SetDefaults()
+        {
+            Projectile.width = 34;
+            Projectile.height = 34;
+            Projectile.friendly = true;
+            Projectile.penetrate = 1;
+            Projectile.timeLeft = 200;
+            Projectile.DamageType = ModContent.GetInstance<RogueDamageClass>();
+        }
+
+        public override void AI()
+        {
+            if (Main.rand.NextBool(6))
+                Dust.NewDust(Projectile.position + Projectile.velocity, Projectile.width, Projectile.height, ExoDust(), Projectile.velocity.X * 0.5f, Projectile.velocity.Y * 0.5f);
+            Lighting.AddLight(Projectile.Center, Main.DiscoR * 0.5f / 255f, Main.DiscoG * 0.5f / 255f, Main.DiscoB * 0.5f / 255f);
+
+            if (++Projectile.ai[0] > 10f)
+            {
+                Projectile.ai[0] = 10f;
+                if (Projectile.velocity.Y == 0f && Projectile.velocity.X != 0f)
+                {
+                    Projectile.velocity.X *= 0.97f;
+                    if (Math.Abs(Projectile.velocity.X) < 0.01f)
+                    {
+                        Projectile.velocity.X = 0f;
+                        Projectile.netUpdate = true;
+                    }
+                }
+                Projectile.velocity.Y += 0.2f;
+            }
+            Projectile.rotation += Projectile.velocity.X * 0.1f;
+
+            if (Projectile.Calamity().stealthStrike && Projectile.timeLeft % 8 == 0 && Projectile.owner == Main.myPlayer)
+                Projectile.NewProjectile(Projectile.GetSource_FromThis(), Projectile.Center, Vector2.UnitY * 2f, ModContent.ProjectileType<LegacySupernovaEnergy>(),
+                    (int)(Projectile.damage * 0.48f), Projectile.knockBack, Projectile.owner);
+        }
+
+        public override void OnKill(int timeLeft)
+        {
+            Projectile.position = Projectile.Center;
+            Projectile.width = Projectile.height = 128;
+            Projectile.Center = Projectile.position;
+            SoundEngine.PlaySound(SoundID.Item14, Projectile.Center);
+            if (Projectile.owner == Main.myPlayer)
+            {
+                var source = Projectile.GetSource_FromThis();
+                Projectile.NewProjectile(source, Projectile.Center, Vector2.Zero, ModContent.ProjectileType<LegacySupernovaBoom>(), Projectile.damage, Projectile.knockBack, Projectile.owner);
+                int spikes = Main.rand.Next(3, 5);
+                for (int i = 0; i < spikes; i++)
+                    Projectile.NewProjectile(source, Projectile.Center, CalamityUtils.RandomVelocity(100f, 70f, 100f), ModContent.ProjectileType<LegacySupernovaSpike>(), (int)(Projectile.damage * 0.6f), 0f, Projectile.owner);
+                // 3 paires d'énergies opposées (même répartition d'angles que le code d'origine)
+                float spread = MathHelper.Pi / 3f;
+                double startAngle = Math.Atan2(Projectile.velocity.X, Projectile.velocity.Y) - spread / 2;
+                double deltaAngle = spread / 6f;
+                for (int i = 0; i < 3; i++)
+                {
+                    double angle = startAngle + deltaAngle * (i + i * i) / 2f + 32f * i;
+                    Vector2 velocity = new Vector2((float)Math.Sin(angle), (float)Math.Cos(angle)) * 2f;
+                    int energy = ModContent.ProjectileType<LegacySupernovaEnergy>();
+                    Projectile.NewProjectile(source, Projectile.Center, velocity, energy, (int)(Projectile.damage * 0.5f), Projectile.knockBack, Projectile.owner);
+                    Projectile.NewProjectile(source, Projectile.Center, -velocity, energy, (int)(Projectile.damage * 0.5f), Projectile.knockBack, Projectile.owner);
+                }
+            }
+            for (int i = 0; i < 5; i++)
+            {
+                Dust d = Dust.NewDustDirect(Projectile.position, Projectile.width, Projectile.height, ExoDust(), 0f, 0f, 100, default, 2f);
+                d.velocity *= 3f;
+                if (Main.rand.NextBool(2))
+                {
+                    d.scale = 0.5f;
+                    d.fadeIn = 1f + Main.rand.Next(10) * 0.1f;
+                }
+            }
+            for (int i = 0; i < 9; i++)
+            {
+                Dust d = Dust.NewDustDirect(Projectile.position, Projectile.width, Projectile.height, DustID.Torch, 0f, 0f, 100, default, 3f);
+                d.noGravity = true;
+                d.velocity *= 5f;
+                Dust.NewDustDirect(Projectile.position, Projectile.width, Projectile.height, DustID.Torch, 0f, 0f, 100, default, 2f).velocity *= 2f;
+            }
+            if (Main.netMode != NetmodeID.Server)
+            {
+                Vector2 goreSource = Projectile.Center - new Vector2(24f);
+                for (int i = 0; i < 3; i++)
+                {
+                    float speed = i == 0 ? 0.33f : i == 1 ? 0.66f : 1f;
+                    for (int corner = 0; corner < 4; corner++)
+                    {
+                        Gore gore = Gore.NewGoreDirect(Projectile.GetSource_Death(), goreSource, default, Main.rand.Next(61, 64));
+                        gore.velocity *= speed;
+                        gore.velocity += new Vector2(corner % 2 == 0 ? 1f : -1f, corner < 2 ? 1f : -1f);
+                    }
+                }
+            }
+        }
+
+        public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => ExoDebuffs(target);
+
+        public override void OnHitPlayer(Player target, Player.HurtInfo info) => ExoDebuffs(target);
+
+        public override bool PreDraw(ref Color lightColor)
+        {
+            CalamityUtils.DrawAfterimagesCentered(Projectile, ProjectileID.Sets.TrailingMode[Type], lightColor, 1);
+            return false;
+        }
+    }
+
+    /// <summary>Explosion de la Supernova (SupernovaBoom de 2.0.1.005) : 20 images (5 × 4), rayon de 204,5 px, frappe 5 fois. Ancien sprite.</summary>
+    public class LegacySupernovaBoom : ModProjectile
+    {
+        private const int HorizontalFrames = 5;
+        private const int VerticalFrames = 4;
+        private const int FrameLength = 4;
+        private const float Radius = 204.5f;
+
+        public override void SetDefaults()
+        {
+            Projectile.width = 408;
+            Projectile.height = 410;
+            Projectile.scale = 2f;
+            Projectile.friendly = true;
+            Projectile.ignoreWater = true;
+            Projectile.tileCollide = false;
+            Projectile.penetrate = -1;
+            Projectile.usesLocalNPCImmunity = true;
+            Projectile.localNPCHitCooldown = FrameLength * HorizontalFrames * VerticalFrames / 5;
+            Projectile.DamageType = ModContent.GetInstance<RogueDamageClass>();
+        }
+
+        // ai[0] = image (colonne * 4 + ligne)
+        public override void AI()
+        {
+            if (++Projectile.frameCounter % FrameLength == FrameLength - 1 && ++Projectile.ai[0] >= HorizontalFrames * VerticalFrames)
+                Projectile.Kill();
+            Lighting.AddLight(Projectile.Center, Main.DiscoR * 0.5f / 255f, Main.DiscoG * 0.5f / 255f, Main.DiscoB * 0.5f / 255f);
+        }
+
+        public override bool? Colliding(Rectangle projHitbox, Rectangle targetHitbox) => CalamityUtils.CircularHitboxCollision(Projectile.Center, Radius, targetHitbox);
+
+        public override bool PreDraw(ref Color lightColor)
+        {
+            Texture2D texture = Terraria.GameContent.TextureAssets.Projectile[Type].Value;
+            int width = texture.Width / HorizontalFrames;
+            int height = texture.Height / VerticalFrames;
+            int frame = (int)Projectile.ai[0];
+            Rectangle source = new Rectangle(frame / VerticalFrames * width, frame % VerticalFrames * height, width, height);
+            Main.EntitySpriteDraw(texture, Projectile.Center - Main.screenPosition + new Vector2(0f, Projectile.gfxOffY), source, Color.White, Projectile.rotation,
+                new Vector2(width / 2f, height / 2f), Projectile.scale, SpriteEffects.None, 0);
+            return false;
+        }
+
+        public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => LegacySupernovaBomb.ExoDebuffs(target);
+
+        public override void OnHitPlayer(Player target, Player.HurtInfo info) => LegacySupernovaBomb.ExoDebuffs(target);
+    }
+
+    /// <summary>
+    /// Énergie de la Supernova (SupernovaHoming de 2.0.1.005, retirée) : ralentit 1,5 s sans faire de dégâts, puis fonce sur
+    /// un ennemi visible à moins de 500 px, ou disparaît s'il n'y en a pas. Invisible (traînée de poussière).
+    /// </summary>
+    public class LegacySupernovaEnergy : ModProjectile
+    {
+        public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
+
+        public override void SetDefaults()
+        {
+            Projectile.width = 8;
+            Projectile.height = 8;
+            Projectile.friendly = true;
+            Projectile.penetrate = 1;
+            Projectile.tileCollide = false;
+            Projectile.DamageType = ModContent.GetInstance<RogueDamageClass>();
+        }
+
+        public override void AI()
+        {
+            if (++Projectile.ai[0] % 2 == 0)
+            {
+                Dust d = Dust.NewDustDirect(Projectile.position, Projectile.width - 28, Projectile.height - 28, LegacySupernovaBomb.ExoDust(), 0f, 0f, 100, default, 1.5f);
+                d.noGravity = true;
+                d.velocity = d.velocity * 0.1f + Projectile.velocity * 0.5f;
+            }
+            if (Projectile.ai[0] < 90)
+                Projectile.velocity *= 0.98f;
+            else
+            {
+                Projectile.extraUpdates = 1;
+                NPC target = null;
+                foreach (NPC npc in Main.ActiveNPCs)
+                {
+                    if (npc.CanBeChasedBy(Projectile) && Vector2.Distance(npc.Center, Projectile.Center) < 500f + npc.width / 2f + npc.height / 2f
+                        && Collision.CanHit(Projectile.Center, 1, 1, npc.Center, 1, 1))
+                    {
+                        target = npc;
+                        break;
+                    }
+                }
+                if (target == null)
+                {
+                    Projectile.Kill();
+                    return;
+                }
+                Projectile.velocity = (Projectile.velocity * 20f + Projectile.SafeDirectionTo(target.Center, Vector2.UnitY) * 12f) / 21f;
+            }
+            Projectile.rotation += 0.25f;
+        }
+
+        public override bool? CanDamage() => Projectile.ai[0] >= 90 ? null : false;
+
+        public override void OnKill(int timeLeft)
+        {
+            Vector2 direction = Projectile.velocity.SafeNormalize(Vector2.UnitY) * new Vector2(12f, 24f) * 0.75f;
+            for (int i = 0; i < 36; i++)
+            {
+                Vector2 offset = direction.RotatedBy((i - 17) * MathHelper.TwoPi / 36f);
+                Dust d = Dust.NewDustDirect(Projectile.Center + offset * 2f, 0, 0, 234, offset.X * 0.5f, offset.Y * 0.5f, 100, default, 0.75f);
+                d.noGravity = true;
+            }
+        }
+
+        public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => LegacySupernovaBomb.ExoDebuffs(target);
+
+        public override void OnHitPlayer(Player target, Player.HurtInfo info) => LegacySupernovaBomb.ExoDebuffs(target);
+    }
+
+    /// <summary>
+    /// Pointe de la Supernova (SupernovaSpike de 2.0.1.005, retirée) : clou (IA des Nail) qui traverse 3 ennemis, aux couleurs
+    /// de l'arc-en-ciel. Sprite de la Ballistic Poison Bomb (inchangé).
+    /// </summary>
+    public class LegacySupernovaSpike : ModProjectile
+    {
+        public override string Texture => "CalamityMod/Projectiles/Rogue/BallisticPoisonBombSpike";
+
+        public override void SetDefaults()
+        {
+            Projectile.width = 10;
+            Projectile.height = 10;
+            Projectile.alpha = 255;
+            Projectile.friendly = true;
+            Projectile.ignoreWater = true;
+            Projectile.penetrate = 3;
+            Projectile.extraUpdates = 2;
+            Projectile.aiStyle = ProjAIStyleID.Nail;
+            AIType = ProjectileID.NailFriendly;
+            Projectile.usesLocalNPCImmunity = true;
+            Projectile.localNPCHitCooldown = 5;
+            Projectile.DamageType = ModContent.GetInstance<RogueDamageClass>();
+        }
+
+        private Color CurrentColor => Main.hslToRgb((Projectile.localAI[0] / 6f + Projectile.localAI[1] * 0.004f) % 1f, 1f, 0.5f);
+
+        public override void AI()
+        {
+            if (Projectile.localAI[1] == 0f)
+                Projectile.localAI[0] = Main.rand.Next(6);
+            Projectile.alpha = Math.Max(0, Projectile.alpha - 10);
+            if (++Projectile.localAI[1] > 4f)
+            {
+                Dust d = Dust.NewDustDirect(Projectile.position, Projectile.width, Projectile.height, LegacySupernovaBomb.ExoDust(), 0f, 0f, 100, default, 0.75f);
+                d.noGravity = true;
+                d.velocity = Vector2.Zero;
+            }
+            Lighting.AddLight(Projectile.Center, 0.1f * Vector3.One + 0.05f * CurrentColor.ToVector3());
+        }
+
+        public override Color? GetAlpha(Color lightColor) => CurrentColor * Projectile.Opacity;
+
+        public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => LegacySupernovaBomb.ExoDebuffs(target);
+
+        public override void OnHitPlayer(Player target, Player.HurtInfo info) => LegacySupernovaBomb.ExoDebuffs(target);
+
+        public override void OnKill(int timeLeft)
+        {
+            for (int i = 0; i < 2; i++)
+            {
+                Dust d = Dust.NewDustDirect(Projectile.Center - new Vector2(16f), 32, 32, LegacySupernovaBomb.ExoDust(), 0f, 0f, 100, default, 1.2f);
+                d.velocity *= 3f;
+                if (Main.rand.NextBool(2))
+                {
+                    d.scale = 0.5f;
+                    d.fadeIn = 1f + Main.rand.Next(10) * 0.1f;
+                }
+                Dust fire = Dust.NewDustDirect(Projectile.Center - new Vector2(16f), 32, 32, DustID.Torch, 0f, 0f, 100, new Color(Main.DiscoR, 203, 103), 1.7f);
+                fire.noGravity = true;
+                fire.velocity *= 5f;
+                Dust.NewDustDirect(Projectile.Center - new Vector2(16f), 32, 32, DustID.Torch, 0f, 0f, 100, new Color(Main.DiscoR, 203, 103), 1f).velocity *= 2f;
+            }
+        }
+    }
 }

@@ -4224,6 +4224,18 @@ paire d'esprits apparaît à 50 % : 0 à 4 en pratique).
 - La « cadence plus rapide » des clones (page) : même intervalle que les âmes dans le code (13 images), mais les clones
   vont 5 fois plus vite ; pas d'autre changement.
 
+### Lot du 06/12 (164) : Supernova, version 2.0.1.005 en Full Fandom (`Common/Legacy/FullFandomRefontesRogue.cs`)
+
+Même règle que le lot 151. Projectiles SupernovaBomb, SupernovaBoom (refaits), SupernovaHoming, SupernovaSpike (retirés)
+portés ; multiplicateur furtif de 2.0.1.005 : dégâts ×1,08. Chiffres de la page (pointes 60 %, énergies 50 %, 6
+énergies, durées des débuffs) = ceux du code ; « trois pointes » : 3 ou 4 dans le code (gardé).
+
+- [technique] Bombe et explosion : anciens sprites (ceux de Calamity ont changé) ; pointes : sprite de la Ballistic
+  Poison Bomb. Couleur des pointes : arc-en-ciel calculé (`hslToRgb`) au lieu de l'outil interne de Calamity, même rendu.
+  Débuffs Exo de 2.0.1.005 (Exo Freeze : notre buff, Calamity l'a retiré).
+- [technique] L'arme actuelle se charge (`channel`, retiré en Full), remet la furtivité à zéro sans son projectile tenu
+  (même contournement que le Duststorm in a Bottle) et a un clic droit (bloqué en Full : `CanUseItem`).
+
 ### Antlion Bar (03/12)
 
 - [choix] La page dit « 25 Antlion Ore au Glass Kiln » mais aucun registre ne contient la recette : ajoutée à notre wiki

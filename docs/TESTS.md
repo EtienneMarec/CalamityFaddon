@@ -2364,6 +2364,17 @@ Lot du 04/12 (114) : Flame Cube, Exo Box, Plague Station
       la lance, à tête chercheuse, à la place des âmes. Infobulle de la page
 - [ ] Calamity++ : Phantasmal Ruin de Calamity 2.2.2, inchangée
 
+## 189. Lot du 06/12 (164) : Supernova, version 2.0.1.005 en Full Fandom
+
+`/wikigive Supernova`
+
+- [ ] Full Fandom : clic simple (plus de charge, le clic droit ne fait rien), bombe (ancien sprite) qui retombe et
+      explose au contact d'un bloc ou d'un ennemi : grande explosion arc-en-ciel animée (≈ 25 blocs de diamètre, touche
+      plusieurs fois), 3 ou 4 pointes multicolores et 6 traînées d'énergie qui ralentissent puis foncent sur les ennemis
+      (ou disparaissent s'il n'y en a pas) ; débuffs Exo Freeze, Holy Flames, Frostburn, On Fire! ; la furtivité se
+      recharge normalement en la tenant ; frappe furtive : énergies semées tout au long du vol. Infobulle de la page
+- [ ] Calamity++ : Supernova de Calamity 2.2.2, inchangée
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (04/12) **Giant Plantera Bulb en double** : Calamity 2.2.2 en a déjà une (tuile `GiantPlanteraBulb`, 5 × 5, qui

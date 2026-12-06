@@ -71,6 +71,10 @@ namespace CalamityFandom.Common.Legacy
     /// Lot du 06/12 (163) :
     /// - Wiki : Phantasmal Ruin.txt — lance fantôme qui laisse des âmes perdues (25 %, s'arrêtent sur les blocs) et éclate en
     ///   esprits fantasmagoriques (10 %) ; frappe furtive (122 %) : des clones de la lance à tête chercheuse à la place des âmes.
+    /// Lot du 06/12 (164) :
+    /// - Wiki : Supernova.txt — bombe qui tombe et explose en grande explosion, 3 ou 4 pointes (60 %) et 6 énergies à tête
+    ///   chercheuse (50 %), débuffs Exo ; frappe furtive (108 %) : des énergies tout au long du vol. L'arme actuelle (tenue pour
+    ///   charger, clic droit) est neutralisée.
     /// </summary>
     public class FullFandomRefontesRogue : GlobalItem
     {
@@ -85,7 +89,7 @@ namespace CalamityFandom.Common.Legacy
             || entity.type == ModContent.ItemType<Whitewater>() || entity.type == ModContent.ItemType<DuststormInABottle>()
             || entity.type == ModContent.ItemType<WalkingCane>() || entity.type == ModContent.ItemType<Equanimity>()
             || entity.type == ModContent.ItemType<ProfanedPartisan>() || entity.type == ModContent.ItemType<ShardofAntumbra>()
-            || entity.type == ModContent.ItemType<SealedSingularity>() || entity.type == ModContent.ItemType<PhantasmalRuin>());
+            || entity.type == ModContent.ItemType<SealedSingularity>() || entity.type == ModContent.ItemType<PhantasmalRuin>() || entity.type == ModContent.ItemType<Supernova>());
 
         /// <summary>Multiplicateurs furtifs de 2.0.1.005 (dégâts, vitesse).</summary>
         private static (float damage, float velocity) OldStealth(int type)
@@ -116,6 +120,8 @@ namespace CalamityFandom.Common.Legacy
                 return (0.72f, 1f);
             if (type == ModContent.ItemType<PhantasmalRuin>())
                 return (1.22f, 1f);
+            if (type == ModContent.ItemType<Supernova>())
+                return (1.08f, 1f);
             return (1f, 1f);
         }
 
@@ -198,12 +204,22 @@ namespace CalamityFandom.Common.Legacy
             }
             else if (item.type == ModContent.ItemType<PhantasmalRuin>())
                 item.shoot = ModContent.ProjectileType<LegacyPhantasmalRuin>();
+            else if (item.type == ModContent.ItemType<Supernova>())
+            {
+                item.shoot = ModContent.ProjectileType<LegacySupernovaBomb>();
+                item.channel = false;
+                item.UseSound = Terraria.ID.SoundID.Item15;
+            }
         }
 
-        // Autant de boomerangs en vol que d'exemplaires dans la pile
-        public override bool CanUseItem(Item item, Player player) =>
-            item.type != ModContent.ItemType<Glaive>() && item.type != ModContent.ItemType<BlazingStar>()
-            || player.ownedProjectileCounts[item.shoot] < item.stack;
+        // Autant de boomerangs en vol que d'exemplaires dans la pile ; Supernova : pas de clic droit (charge de l'arme actuelle)
+        public override bool CanUseItem(Item item, Player player)
+        {
+            if (item.type == ModContent.ItemType<Supernova>())
+                return player.altFunctionUse != 2;
+            return item.type != ModContent.ItemType<Glaive>() && item.type != ModContent.ItemType<BlazingStar>()
+                || player.ownedProjectileCounts[item.shoot] < item.stack;
+        }
 
         public override void ModifyShootStats(Item item, Player player, ref Vector2 position, ref Vector2 velocity, ref int type, ref int damage, ref float knockback)
         {
@@ -292,7 +308,7 @@ namespace CalamityFandom.Common.Legacy
     /// <summary>
     /// Molten Amputator en Full Fandom : le clic droit de l'arme actuelle (« focus », qui consomme la furtivité) n'existe pas
     /// en 2.0.1.005 ; on efface le clic droit lu par Calamity (PreUpdate) avant l'utilisation de l'objet (HoldItem).
-    /// Duststorm in a Bottle, Sealed Singularity : l'arme actuelle remet la furtivité à zéro (HoldItem) tant que son
+    /// Duststorm in a Bottle, Sealed Singularity, Supernova : l'arme actuelle remet la furtivité à zéro (HoldItem) tant que son
     /// projectile tenu n'existe pas ; on compte un projectile pour ce test (le compte est refait à chaque mise à jour du joueur).
     /// Slick Cane : pas de bonus de vitesse (+20 % de Calamity quand on tient la Walking Cane, retiré après lui).
     /// </summary>
@@ -308,7 +324,8 @@ namespace CalamityFandom.Common.Legacy
         {
             if (FandomMode.IsFull && Player.HeldItem.type == ModContent.ItemType<MoltenAmputator>())
                 Player.Calamity().mouseRight = false;
-            if (FandomMode.IsFull && (Player.HeldItem.type == ModContent.ItemType<DuststormInABottle>() || Player.HeldItem.type == ModContent.ItemType<SealedSingularity>()))
+            if (FandomMode.IsFull && (Player.HeldItem.type == ModContent.ItemType<DuststormInABottle>() || Player.HeldItem.type == ModContent.ItemType<SealedSingularity>()
+                || Player.HeldItem.type == ModContent.ItemType<Supernova>()))
             {
                 int shoot = Player.HeldItem.shoot;
                 Player.ownedProjectileCounts[shoot] = System.Math.Max(1, Player.ownedProjectileCounts[shoot]);
