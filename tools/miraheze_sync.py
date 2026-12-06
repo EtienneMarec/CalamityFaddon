@@ -49,6 +49,11 @@ def load_json(path, default):
 
 
 def save_state(state):
+    # « pages » et « files » peuvent tourner en même temps : on fusionne avec l'état sur le disque au lieu de l'écraser
+    disk = load_json(STATE, {"pages": {}, "files": {}})
+    for kind in ("pages", "files"):
+        disk.setdefault(kind, {}).update(state.get(kind, {}))
+        state[kind] = disk[kind]
     tmp = STATE + ".tmp"
     with open(tmp, "w", encoding="utf-8") as f:
         json.dump(state, f, ensure_ascii=False, indent=0)
