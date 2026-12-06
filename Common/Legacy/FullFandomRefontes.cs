@@ -65,6 +65,10 @@ namespace CalamityFandom.Common.Legacy
     /// Lot du 05/12 (143) :
     /// - Wiki : Flak Kraken.txt — sans munitions : canon tenu tant qu'on maintient le tir et réticule jaune au curseur qui
     ///   blesse tout ce qu'il touche, de plus en plus gros et fort (lance-obus à roquettes chez Calamity).
+    /// Lot du 06/12 (182) (projectiles dans LegacyStarmada1206.cs) :
+    /// - Wiki : Starmada.txt — canon tenu tant qu'on maintient le tir : salves de cinq étoiles au hasard (Plasma Blast,
+    ///   Astral Star, Galactica Comet, Fallen Star, étoile de la Starfury), de plus en plus rapides (fusil à pompe tenu à
+    ///   deux tirs chez Calamity).
     /// </summary>
     public class FullFandomRefontes : GlobalItem
     {
@@ -80,7 +84,7 @@ namespace CalamityFandom.Common.Legacy
                 || entity.type == ModContent.ItemType<PearlGod>() || entity.type == ModContent.ItemType<PolarisParrotfish>()
                 || entity.type == ModContent.ItemType<NullificationPistol>() || entity.type == ModContent.ItemType<DragonsBreath>()
                 || entity.type == ModContent.ItemType<Hellborn>() || entity.type == ModContent.ItemType<FlakToxicannon>()
-                || entity.type == ModContent.ItemType<FlakKraken>());
+                || entity.type == ModContent.ItemType<FlakKraken>() || entity.type == ModContent.ItemType<Starmada>());
 
         /// <summary>Armes à projectile tenu chez Calamity qui redeviennent des armes à tir direct (munitions consommées à la main).</summary>
         private static bool WasHoldout(int type) => type == ModContent.ItemType<FetidEmesis>() || type == ModContent.ItemType<Seadragon>()
@@ -210,6 +214,17 @@ namespace CalamityFandom.Common.Legacy
                 item.channel = true;
                 item.noUseGraphic = true;
             }
+            else if (item.type == ModContent.ItemType<Starmada>())
+            {
+                // Canon tenu de 2.0.1.005 (il tire lui-même ; sons compris)
+                item.shoot = ModContent.ProjectileType<LegacyStarmadaGun>();
+                item.useTime = item.useAnimation = 27;
+                item.reuseDelay = 0;
+                item.channel = true;
+                item.noUseGraphic = true;
+                item.UseSound = SoundID.Item92;
+                item.shootSpeed = 16f;
+            }
             else if (WasHoldout(item.type))
             {
                 // Calamity n'autorise l'usage que sans Item.shoot en vol et ne consomme des munitions que s'il y en a un :
@@ -299,6 +314,8 @@ namespace CalamityFandom.Common.Legacy
                 item.UseSound = SoundID.Item92;
             else if (item.type == ModContent.ItemType<FirestormCannon>())
                 return true;
+            else if (item.type == ModContent.ItemType<Starmada>())
+                return player.altFunctionUse != 2 && player.ownedProjectileCounts[item.shoot] <= 0;
             else if (item.type == ModContent.ItemType<DragonsBreath>())
             {
                 // Clic droit : tir automatique sans pause entre les rafales
@@ -618,6 +635,8 @@ namespace CalamityFandom.Common.Legacy
             }
             else if (item.type == ModContent.ItemType<FlakKraken>())
                 Projectile.NewProjectile(source, position, velocity, item.shoot, damage, knockback, player.whoAmI);
+            else if (item.type == ModContent.ItemType<Starmada>())
+                Projectile.NewProjectile(source, position, velocity, item.shoot, 0, 0f, player.whoAmI);
             else if (item.type == ModContent.ItemType<FlakToxicannon>())
             {
                 // Seulement dans un cône de 45° au-dessus du joueur
@@ -729,6 +748,18 @@ namespace CalamityFandom.Common.Legacy
         }
     }
 
+    /// <summary>Starmada : le Starmada actuel refuse toute utilisation (tout passe par son fusil tenu) ; pas en Full Fandom.</summary>
+    public class FullFandomRefontesHooks : ModSystem
+    {
+        private delegate bool orig_StarmadaCanUseItem(Starmada self, Player player);
+
+        public override void Load()
+        {
+            MonoModHooks.Add(typeof(Starmada).GetMethod(nameof(Starmada.CanUseItem)),
+                (orig_StarmadaCanUseItem orig, Starmada self, Player player) => FandomMode.IsFull || orig(self, player));
+        }
+    }
+
     /// <summary>État des armes de 2.0.1.005 en Full Fandom : compteur du Seadragon, clic droit du Firestorm Cannon.</summary>
     public class FullFandomRefontesPlayer : ModPlayer
     {
@@ -779,6 +810,12 @@ namespace CalamityFandom.Common.Legacy
         {
             if (FandomMode.IsFull && Player.HeldItem.type == ModContent.ItemType<Svantechnical>())
                 Player.scope = true;
+            // Starmada : pas de fusil tenu de Calamity (créé dès qu'on tient l'arme s'il n'y en a pas)
+            if (FandomMode.IsFull && Player.HeldItem.type == ModContent.ItemType<Starmada>())
+            {
+                int holdout = ModContent.ProjectileType<CalamityMod.Projectiles.Ranged.StarmadaHoldout>();
+                Player.ownedProjectileCounts[holdout] = System.Math.Max(1, Player.ownedProjectileCounts[holdout]);
+            }
         }
 
         public override bool PreItemCheck()

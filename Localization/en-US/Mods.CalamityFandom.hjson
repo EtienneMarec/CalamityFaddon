@@ -7464,6 +7464,11 @@ Projectiles: {
 	LegacyToxicannonShot.DisplayName: Flak Shot
 	LegacyToxicannonDrop.DisplayName: Acid Droplet
 	LegacyFlakKrakenGun.DisplayName: Flak Kraken
+	LegacyStarmadaGun.DisplayName: Starmada
+	LegacyPlasmaBlast.DisplayName: Plasma Blast
+	LegacyPlasmaExplosion.DisplayName: Plasma Blast
+	LegacyAstralStar.DisplayName: Astral Star
+	LegacyGalacticaComet.DisplayName: Galactica Comet
 	LegacyFlakKrakenProj.DisplayName: Flak Reticle
 	LegacyBrimstoneFireball.DisplayName: Brimstone Fireball
 	LegacyBrimstoneHomer.DisplayName: Homing Brimstone Fire
@@ -12048,6 +12053,7 @@ CrabulonMeat: {
 }
 
 FullFandomRefontes: {
+	Starmada.Tooltip: Fires a barrage of stars and plasma blasts
 	BlightedCleaver.Tooltip:
 		'''
 		Fires homing blazing blades

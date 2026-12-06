@@ -1838,6 +1838,10 @@ namespace CalamityFandom.Common.Debug
             Expect(Common.Config.FandomMode.IsFull == (ultisword.shoot == tyrantBlade) && Common.Config.FandomMode.IsFull == (trueUltisword.shoot == tyrantBlade)
                 && ModContent.GetInstance<Content.Legacy.Buffs.StatBuffs.TyrantsFuryItem>().AppliesToEntity(trueUltisword, false),
                 "Refontes (lot 181) : Tyrant's Ultiswords de 2.0.1.005 en Full Fandom seulement");
+            // Lot 182 (06/12) : Starmada de 2.0.1.005 (canon tenu, salves d'étoiles) en Full Fandom seulement
+            Item starmada = ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Ranged.Starmada>()];
+            Expect(Common.Config.FandomMode.IsFull == (starmada.shoot == ModContent.ProjectileType<Content.Legacy.Projectiles.Ranged.LegacyStarmadaGun>() && starmada.useTime == 27),
+                "Refontes (lot 182) : Starmada de 2.0.1.005 en Full Fandom seulement");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");

@@ -4430,6 +4430,17 @@ pages décrivent les marteaux-boomerangs de 2.0.1.005 (projectiles portés, base
 - [choix] On Fire! de la Blazing Phantom Blade : 2 s tirée par la Tyrant Yharim's Ultisword (sa page), 3 s par la True
   (sa page, et le vieux code pour les deux).
 
+### Lot du 06/12 (182) : Starmada, version 2.0.1.005 en Full Fandom (`Common/Legacy/FullFandomRefontes.cs`)
+
+- Calamity 2.1.0 en a fait un fusil tenu à deux tirs (étoiles en éventail, salve courte au clic droit, bonus de cadence).
+  Page : barrage de cinq étoiles au hasard, de plus en plus rapide (anneau de particules au maximum, ~10 s) = code de
+  2.0.1.005 (`LegacyStarmadaGun` : cadence de 27 à 15 images, un cran toutes les 1,5 s ; projectiles portés
+  `LegacyPlasmaBlast`/`LegacyPlasmaExplosion`, `LegacyAstralStar`, `LegacyGalacticaComet` avec leurs anciens sprites ;
+  `FallenStarProj` de la Star Cannon EX réutilisé ; étoile de la Starfury de Terraria). Tous à un seul coup, 5 s.
+- [technique] Le fusil tenu de Calamity (créé dès qu'on tient l'arme) est bloqué et le `CanUseItem` du Starmada actuel
+  (toujours faux) sauté par MonoMod en Full Fandom. Infobulle de la page.
+- [choix] Comète : Frostburn et On Fire! 5 s (page du Starmada) au lieu de Holy Flames 3 s (vieux code).
+
 ### Antlion Bar (03/12)
 
 - [choix] La page dit « 25 Antlion Ore au Glass Kiln » mais aucun registre ne contient la recette : ajoutée à notre wiki

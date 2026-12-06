@@ -2574,6 +2574,17 @@ Lot du 04/12 (114) : Flame Cube, Exo Box, Plague Station
 - [ ] Deux modes : Tyrant's Fury une fois sur deux en frappant avec l'épée (3 s / 5 s)
 - [ ] Calamity++ : les armes de Calamity 2.2.2 (vagues tirées depuis le joueur), inchangées
 
+## 207. Lot du 06/12 (182) : Starmada (2.0.1.005, Full Fandom)
+
+`/wikigive Starmada, Fallen Star 99`
+
+- [ ] Full Fandom : Starmada = canon tenu tant qu'on maintient le clic (plus de fusil à deux tirs ni de clic droit) ;
+      salves de cinq projectiles au hasard (boule de plasma qui explose en grand, étoile astrale violette, comète, étoile
+      tombée, étoile de la Starfury), un ennemi chacun ; cadence de plus en plus rapide, au bout de ~9 s anneau de
+      poussière et bruit d'explosion ; une Fallen Star par salve ; infobulle de la page
+- [ ] Full Fandom : comète = Frostburn et On Fire! (petite explosion) ; étoile astrale = Astral Infection
+- [ ] Calamity++ : le Starmada de Calamity 2.2.2, inchangé
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (04/12) **Giant Plantera Bulb en double** : Calamity 2.2.2 en a déjà une (tuile `GiantPlanteraBulb`, 5 × 5, qui
