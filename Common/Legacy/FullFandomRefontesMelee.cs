@@ -1,0 +1,120 @@
+using System.Collections.Generic;
+using CalamityFandom.Common.Config;
+using CalamityFandom.Content.Legacy.Projectiles.Melee;
+using CalamityMod;
+using CalamityMod.Buffs.DamageOverTime;
+using CalamityMod.Items.Weapons.Melee;
+using Microsoft.Xna.Framework;
+using Terraria;
+using Terraria.DataStructures;
+using Terraria.ID;
+using Terraria.Localization;
+using Terraria.ModLoader;
+
+namespace CalamityFandom.Common.Legacy
+{
+    /// <summary>
+    /// Armes de mêlée que Calamity a refaites après 2.0.1.005 : même règle que <see cref="FullFandomRefontes"/> (Full Fandom
+    /// seulement, fonctionnement de 2.0.1.005 que décrit la page ; Calamity++ garde l'arme actuelle ; stats : WikiStats).
+    /// Projectiles dans Content/Legacy/Projectiles/Melee/LegacyMeleeRefontes1206.cs. Infobulle de la page.
+    /// Lot du 06/12 (168) :
+    /// - Wiki : Abyss Blade.txt — épée (plus d'épée lancée) qui tire des tridents courts (67 % des dégâts, Crush Depth 2 s,
+    ///   explosent) ; l'épée inflige Crush Depth 5 s.
+    /// - Wiki : Depth Crusher.txt — marteau (70 %) qu'on balance, Crush Depth 3 s ; clic droit : sans casser les murs.
+    /// </summary>
+    public class FullFandomRefontesMelee : GlobalItem
+    {
+        public const int DepthCrusherHammer = 70;
+
+        public override bool AppliesToEntity(Item entity, bool lateInstantiation) =>
+            FandomMode.IsFull && (entity.type == ModContent.ItemType<AbyssBlade>() || entity.type == ModContent.ItemType<DepthCrusher>());
+
+        /// <summary>Épée ou outil qu'on balance (2.0.1.005) à la place d'une arme lancée ou tenue.</summary>
+        private static void Swing(Item item)
+        {
+            item.useStyle = ItemUseStyleID.Swing;
+            item.noMelee = false;
+            item.noUseGraphic = false;
+            item.useTurn = true;
+            item.channel = false;
+            item.UseSound = SoundID.Item1;
+            item.shoot = ProjectileID.None;
+            item.shootSpeed = 0f;
+        }
+
+        public override void SetDefaults(Item item)
+        {
+            if (item.type == ModContent.ItemType<AbyssBlade>())
+            {
+                Swing(item);
+                item.shoot = ModContent.ProjectileType<LegacyDepthOrb>();
+                item.shootSpeed = 9f;
+            }
+            else if (item.type == ModContent.ItemType<DepthCrusher>())
+            {
+                Swing(item);
+                item.hammer = DepthCrusherHammer;
+            }
+        }
+
+        // Depth Crusher : clic droit pour frapper sans casser les murs
+        public override bool AltFunctionUse(Item item, Player player) => item.type == ModContent.ItemType<DepthCrusher>();
+
+        public override bool CanUseItem(Item item, Player player)
+        {
+            if (item.type == ModContent.ItemType<DepthCrusher>())
+                item.hammer = player.altFunctionUse == 2 ? 0 : DepthCrusherHammer;
+            return true;
+        }
+
+        public override bool Shoot(Item item, Player player, EntitySource_ItemUse_WithAmmo source, Vector2 position, Vector2 velocity, int type, int damage, float knockback)
+        {
+            if (item.type == ModContent.ItemType<AbyssBlade>())
+            {
+                Projectile.NewProjectile(source, position, velocity, type, (int)(damage * 0.67f), knockback, player.whoAmI);
+                return false;
+            }
+            return true;
+        }
+
+        public override void MeleeEffects(Item item, Player player, Rectangle hitbox)
+        {
+            if (Main.rand.NextBool(3))
+                Dust.NewDust(hitbox.TopLeft(), hitbox.Width, hitbox.Height, 33);
+        }
+
+        public override void OnHitNPC(Item item, Player player, NPC target, NPC.HitInfo hit, int damageDone) =>
+            target.AddBuff(ModContent.BuffType<CrushDepth>(), item.type == ModContent.ItemType<AbyssBlade>() ? 300 : 180);
+
+        public override void OnHitPvp(Item item, Player player, Player target, Player.HurtInfo hurtInfo) =>
+            target.AddBuff(ModContent.BuffType<CrushDepth>(), item.type == ModContent.ItemType<AbyssBlade>() ? 300 : 180);
+
+        public override void ModifyTooltips(Item item, List<TooltipLine> tooltips)
+        {
+            string key = "Mods.CalamityFandom.FullFandomRefontes." + item.ModItem.Name + ".Tooltip";
+            if (!Language.Exists(key))
+                return;
+            int at = tooltips.FindIndex(l => l.Mod == "Terraria" && l.Name.StartsWith("Tooltip"));
+            if (at < 0)
+                return;
+            tooltips.RemoveAll(l => l.Mod == "Terraria" && l.Name.StartsWith("Tooltip"));
+            string[] lines = Language.GetTextValue(key).Split('\n');
+            for (int i = 0; i < lines.Length; i++)
+                tooltips.Insert(at + i, new TooltipLine(Mod, "Tooltip" + i, lines[i]));
+        }
+    }
+
+    /// <summary>
+    /// Débuffs annoncés dans l'infobulle par Calamity (CalamityItemSets.ExtraDebuffTooltip_Enemy) : en Full Fandom, ceux des
+    /// armes de 2.0.1.005 (la config de mode demande un rechargement : réglé une fois au chargement).
+    /// </summary>
+    public class FullFandomRefontesMeleeSets : ModSystem
+    {
+        public override void PostSetupContent()
+        {
+            if (!FandomMode.IsFull)
+                return;
+            CalamityMod.Systems.Collections.CalamityItemSets.ExtraDebuffTooltip_Enemy[ModContent.ItemType<DepthCrusher>()] = [ModContent.BuffType<CrushDepth>()];
+        }
+    }
+}

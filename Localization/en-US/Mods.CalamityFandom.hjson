@@ -7540,6 +7540,7 @@ Projectiles: {
 	LegacyEclipsesStealth.DisplayName: Eclipse's Fall
 	LegacyEclipsesSmall.DisplayName: Eclipse's Small
 	LegacyDynamicPursuer.DisplayName: Dynamic Pursuer
+	LegacyDepthOrb.DisplayName: Depth Trident
 	PlagueBalloonBee.DisplayName: Plague Bee
 	VoidBarrierBurst.DisplayName: Void Barrier
 	VoidDarkEnergy.DisplayName: Dark Energy
@@ -12009,6 +12010,18 @@ CrabulonMeat: {
 }
 
 FullFandomRefontes: {
+	AbyssBlade.Tooltip:
+		'''
+		Fires short-range tridents
+		Hitting enemies will inflict the crush depth debuff
+		The lower the enemies' defense, the more damage they take from this debuff
+		'''
+	DepthCrusher.Tooltip:
+		'''
+		Hitting enemies will inflict the crush depth debuff
+		The lower the enemies' defense, the more damage they take from this debuff
+		Right click to use without hammering down walls
+		'''
 	ElephantKiller.Tooltip:
 		'''
 		Uses Magnum Rounds

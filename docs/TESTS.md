@@ -2407,6 +2407,16 @@ Lot du 04/12 (114) : Flame Cube, Exo Box, Plague Station
 - [ ] Calamity++ : Elephant Killer de Calamity 2.2.2 (arme Rogue lancée), inchangé ; l'Arms Dealer ne vend pas de
       Magnum Rounds pour lui
 
+## 193. Lot du 06/12 (168) : Abyss Blade et Depth Crusher, versions 2.0.1.005 en Full Fandom
+
+`/wikigive Abyss Blade, Depth Crusher`
+
+- [ ] Full Fandom : Abyss Blade = épée qu'on balance (plus d'épée lancée), qui tire un trident bleu court qui explose
+      (bloc ou fin de course) ; épée et trident infligent Crush Depth ; infobulle de la page
+- [ ] Full Fandom : Depth Crusher = marteau qu'on balance (70 %), gouttes d'eau, Crush Depth 3 s ; clic droit : frappe
+      sans casser les murs ; infobulle de la page (débuff annoncé : Crush Depth)
+- [ ] Calamity++ : les deux armes lancées de Calamity 2.2.2, inchangées
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (04/12) **Giant Plantera Bulb en double** : Calamity 2.2.2 en a déjà une (tuile `GiantPlanteraBulb`, 5 × 5, qui

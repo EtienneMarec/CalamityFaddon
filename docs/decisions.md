@@ -4273,6 +4273,17 @@ compteur de tirs ; Calamity++ garde l'arme actuelle (stats : `{{mode}}` de la pa
 - L'Arms Dealer vend les Magnum Rounds quand on a l'Elephant Killer (page des Magnum Rounds, note de version 1.5.0.001),
   en Full Fandom seulement (en Calamity++, l'arme n'en tire pas).
 
+### Lot du 06/12 (168) : Abyss Blade et Depth Crusher, versions 2.0.1.005 en Full Fandom (`Common/Legacy/FullFandomRefontesMelee.cs`)
+
+Même règle que les autres refontes (lot 133), pour la mêlée (nouveau fichier). Calamity 2.0.4.001 en a fait des armes
+lancées qui ricochent ; la page décrit les versions de 2.0.1.005 : épée à tridents (DepthOrb porté) et marteau.
+
+- [choix] Trident à 67 % des dégâts (page) au lieu de 75 % (code de 2.0.1.005).
+- [technique] Sprites des armes inchangés ; trident : ancien sprite du DepthOrb. Vitesse du Depth Crusher : `use` de la
+  page (21) pour `useTime` et `useAnimation` (`toolspeed = 22` de la page ignoré ; 17/22 dans le code).
+- [technique] Débuff annoncé par l'infobulle de Calamity (`ExtraDebuffTooltip_Enemy`) : Crush Depth au lieu de Riptide
+  pour le Depth Crusher en Full Fandom (réglé au chargement : le changement de mode recharge le mod).
+
 ### Antlion Bar (03/12)
 
 - [choix] La page dit « 25 Antlion Ore au Glass Kiln » mais aucun registre ne contient la recette : ajoutée à notre wiki

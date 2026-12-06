@@ -1751,6 +1751,12 @@ namespace CalamityFandom.Common.Debug
             Expect(Common.Config.FandomMode.IsFull == (elephant.useAmmo == ModContent.ItemType<Content.Legacy.Items.Ammo.MagnumRounds>())
                 && Common.Config.FandomMode.IsFull == (elephant.DamageType == DamageClass.Default),
                 "Refontes (lot 167) : Elephant Killer à Magnum Rounds, sans classe, en Full Fandom seulement");
+            // Lot 168 (06/12) : Abyss Blade (épée à tridents) et Depth Crusher (marteau 70 %) de 2.0.1.005 en Full Fandom seulement
+            Item abyssBlade = ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Melee.AbyssBlade>()];
+            Item depthCrusher = ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Melee.DepthCrusher>()];
+            Expect(Common.Config.FandomMode.IsFull == (abyssBlade.shoot == ModContent.ProjectileType<Content.Legacy.Projectiles.Melee.LegacyDepthOrb>() && !abyssBlade.noMelee)
+                && Common.Config.FandomMode.IsFull == (depthCrusher.hammer == 70 && !depthCrusher.noMelee),
+                "Refontes (lot 168) : Abyss Blade et Depth Crusher de 2.0.1.005 en Full Fandom seulement");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");
