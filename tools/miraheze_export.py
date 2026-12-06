@@ -239,6 +239,13 @@ def build():
     print(f"Compatibilité Miraheze : {n} recettes dans Module:Recipes/data")
 
     files = collect_files()
+    # Miraheze refuse d'envoyer un fichier dont le nom contient « .exe » (Baby Skeletron Head.exe.png...) : fichier envoyé
+    # sans le point, et l'ancien titre redirige vers lui (les modèles qui calculent le nom de l'image continuent de marcher)
+    for title in [t for t in files if ".exe." in t.lower()]:
+        i = title.lower().index(".exe.")
+        renamed = title[:i] + " exe" + title[i + 4:]
+        files[renamed] = files.pop(title)
+        out[title] = "#REDIRECT [[" + renamed + "]]"
     write(out, files, counts, todo_links, no_attrib)
 
 

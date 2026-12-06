@@ -85,6 +85,24 @@ def file_bytes(title, rel):
     return buf.getvalue()
 
 
+def shrink_gif(data, limit):
+    """GIF trop gros pour Miraheze : réenregistré optimisé, puis images de plus en plus petites jusqu'à passer sous la limite."""
+    from PIL import Image, ImageSequence
+    img = Image.open(io.BytesIO(data))
+    frames, durations = [], []
+    for frame in ImageSequence.Iterator(img):
+        frames.append(frame.convert("RGBA"))
+        durations.append(frame.info.get("duration", img.info.get("duration", 100)) or 100)
+    for scale in (1.0, 0.8, 0.65, 0.5, 0.4, 0.3):
+        size = (max(1, int(frames[0].width * scale)), max(1, int(frames[0].height * scale)))
+        small = [f if scale == 1.0 else f.resize(size, Image.BILINEAR) for f in frames]
+        buf = io.BytesIO()
+        small[0].save(buf, "GIF", save_all=True, append_images=small[1:], duration=durations, loop=0, disposal=2, optimize=True)
+        if buf.tell() <= limit:
+            return buf.getvalue()
+    return data
+
+
 def source_key(rel):
     """Empreinte du fichier source : un sprite remplacé est renvoyé."""
     return sha1(open(os.path.join(ROOT, rel), "rb").read())
@@ -286,6 +304,8 @@ def cmd_files(args, wiki):
         for t in chunk:
             try:
                 data = file_bytes(t, files[t])
+                if len(data) > args.max_mb * 1024 * 1024 and t.lower().endswith(".gif"):
+                    data = shrink_gif(data, int(args.max_mb * 1024 * 1024))
             except Exception as e:  # image illisible : on la signale et on continue
                 errors.append((t, f"conversion : {e}"))
                 continue
