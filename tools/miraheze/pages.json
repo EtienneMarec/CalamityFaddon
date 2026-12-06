@@ -51,5 +51,11 @@
   },
   "Category:Faddon: not sorted": {
     "file": "Category_unsorted.txt"
+  },
+  "Template:Terraria file": {
+    "file": "Template_Terraria_file.txt"
+  },
+  "Category:Terraria sprites": {
+    "file": "Category_terraria_sprites.txt"
   }
 }

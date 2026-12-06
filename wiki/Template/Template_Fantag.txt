@@ -1,1 +1,1 @@
-[[File:Community content icon.png|15px|link=Community modifications|{{#if:{{{1|}}}|This content originates from the '''{{{1|}}}''' addon.|}}]]<noinclude>{{doc}}</noinclude>
+<noinclude>Calamity Faddon : ce modèle n'affiche plus rien. Le Fandom marquait ce contenu comme venant d'un addon (flamme « community content »), ce qui est faux : il fait partie du mod (voir docs/decisions.md, « Wiki : marqueurs d'addon »).</noinclude>

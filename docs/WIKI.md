@@ -100,8 +100,15 @@ python tools/miraheze_sync.py functions  # fonctions {{#...}} des pages absentes
 Extensions du Fandom absentes de Miraheze (ParserPower, Cargo, LuaCache) : l'export les contourne
 (`tools/miraheze_compat.py`) sans toucher à `wiki/` : `#or`/`#trim` réécrits en `#if`, `Module:Item` lit la taille des
 images sur le fichier, `Module:Recipes` interroge `Module:Recipes/data` (généré depuis les pages `Recipes_*_register`)
-avec un émulateur des requêtes Cargo (`tools/miraheze/RecipesCargoShim.lua`). Les images absentes du wiki sont
-remplacées par celles de Wikimedia Commons tant qu'InstantCommons est activé (réglage ManageWiki).
+avec un émulateur des requêtes Cargo (`tools/miraheze/RecipesCargoShim.lua`).
+
+**Images.** Le Fandom affichait aussi des images qu'il n'hébergeait pas : celles du wiki Terraria de Fandom (dépôt
+partagé `terraria_gamepedia` : Pearlwood.png, Bestiary Snow.png...) et des redirections de fichiers (File:Wall of
+Bronze.png -> File:The Wall of Bronze.png). `python tools/fetch_shared_files.py` les récupère (`terraria_sprites/`, ignoré
+par git, et `fandom_dump_extra/file_redirects.json`) ; l'export les envoie (description `{{Terraria file}}`, priorité
+la plus basse) et crée les redirections. **InstantCommons est désactivé** (ManageWiki → Media, 06/12) : il remplaçait
+les images absentes par des photos homonymes de Wikimedia Commons sans rapport (pied gelé pour Frostbite.png...).
+`python tools/miraheze_sync.py missing` liste les fichiers utilisés mais absents (`miraheze/missing_files.md`).
 
 `miraheze/` est ignoré par git (généré, plus `bot.json` et `state.json`). Les pages propres au site sont dans
 `tools/miraheze/` (`pages.json` : titre -> fichier ; `append` = ajouté à la fin de la page du Fandom).
@@ -115,8 +122,8 @@ remplacées par celles de Wikimedia Commons tant qu'InstantCommons est activé (
   `todo` (page avec infobox, rien dans le mod), `unsorted` (page sans infobox que les outils ne savent pas classer).
   Pas de bandeau : redirections, changelogs, sous-pages, homonymies, listes, catégories de recettes.
   **[choix]** Tri à la main des pages `unsorted` (et toute correction) : `tools/miraheze/status_overrides.json`.
-- **Contenu pas fait dans les pages** : tout lien vers une page `todo` (ou une redirection vers elle) est en orange
-  pointillé (sélecteurs générés à la fin de `MediaWiki:Common.css`) ; le bandeau d'une page faite compte ses liens vers
+- **Contenu pas fait dans les pages** : tout lien vers une page `todo` (ou une redirection vers elle) est en gris-bleu
+  pointillé, couleur distincte de l'orange des liens normaux (sélecteurs générés à la fin de `MediaWiki:Common.css`) ; le bandeau d'une page faite compte ses liens vers
   du contenu à faire (catégorie « Faddon: partly done »). Pour une partie de texte qui n'est pas un lien :
   `{{Todo|...}}` (à écrire dans `wiki/`).
 - **Attribution** (licence CC BY-SA du Fandom) : `{{Fandom source|Titre}}` en bas de chaque page reprise (dans

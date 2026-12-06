@@ -34,6 +34,8 @@ OVERLAY = os.path.join(ROOT, "tools", "miraheze")
 OUT = os.path.join(ROOT, "miraheze")
 SPRITES = os.path.join(ROOT, "fandom_sprites")
 CUSTOM_SPRITES = os.path.join(ROOT, "wiki_sprites_custom")
+TERRARIA_SPRITES = os.path.join(ROOT, "terraria_sprites")  # tools/fetch_shared_files.py
+FILE_REDIRECTS = os.path.join(ROOT, "fandom_dump_extra", "file_redirects.json")
 
 FANDOM = "https://calamitymod.fandom.com/wiki/"
 OLD_PROJECT = "Calamity Mod Wiki"
@@ -227,7 +229,7 @@ def build():
     sel = ",\n".join('.mw-parser-output a[title="' + x.replace("\\", "\\\\").replace('"', '\\"') + '"]'
                      for x in sorted(css_targets))
     css = out.get("MediaWiki:Common.css", "")
-    css += "\n\n" + TODO_MARK[0] + "\n" + sel + " {\n\tcolor: var(--faddon-todo, #ff9d3a) !important;\n\ttext-decoration: underline dotted;\n}\n" + TODO_MARK[1] + "\n"
+    css += "\n\n" + TODO_MARK[0] + "\n" + sel + " {\n\tcolor: var(--faddon-todo, #8fa3bf) !important;\n\ttext-decoration: underline dotted;\n}\n" + TODO_MARK[1] + "\n"
     # logo en data URI : les fichiers d'un wiki privé passent par img_auth, illisibles pour un visiteur non connecté
     css = css.replace("{{FADDON:logo}}", logo_data_uri())
     out["MediaWiki:Common.css"] = css
@@ -239,6 +241,14 @@ def build():
     print(f"Compatibilité Miraheze : {n} recettes dans Module:Recipes/data")
 
     files = collect_files()
+    # redirections de fichiers du Fandom (File:Wall of Bronze.png -> File:The Wall of Bronze.png), absentes du dump
+    if os.path.exists(FILE_REDIRECTS):
+        n = 0
+        for src, dst in json.load(open(FILE_REDIRECTS, encoding="utf-8")).items():
+            if dst in files and src not in files and src not in out:
+                out[src] = "#REDIRECT [[" + dst + "]]"
+                n += 1
+        print(f"Redirections de fichiers du Fandom : {n}")
     # Miraheze refuse d'envoyer un fichier dont le nom contient « .exe » (Baby Skeletron Head.exe.png...) : fichier envoyé
     # sans le point, et l'ancien titre redirige vers lui (les modèles qui calculent le nom de l'image continuent de marcher)
     for title in [t for t in files if ".exe." in t.lower()]:
@@ -261,7 +271,8 @@ def logo_data_uri():
 
 def collect_files():
     files = {}
-    for folder in (SPRITES, CUSTOM_SPRITES):  # les sprites faits à la main passent devant ceux du wiki
+    # ordre de priorité croissante : images du wiki Terraria (dépôt partagé du Fandom), sprites du Fandom, sprites faits à la main
+    for folder in (TERRARIA_SPRITES, SPRITES, CUSTOM_SPRITES):
         if not os.path.isdir(folder):
             continue
         for name in os.listdir(folder):

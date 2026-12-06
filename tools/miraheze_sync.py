@@ -117,6 +117,8 @@ def file_description(rel, title):
     name = title[len("File:"):]
     if rel.startswith("wiki_sprites_custom/"):
         return "{{Faddon file}}"
+    if rel.startswith("terraria_sprites/"):
+        return "{{Terraria file|" + name + "}}"
     return "{{Fandom file|" + name + "}}"
 
 
@@ -372,9 +374,38 @@ def cmd_functions(args, wiki):
     print("Extensions :", ", ".join(sorted(e.get("name", "?") for e in data.get("extensions", []))))
 
 
+def cmd_missing(args, wiki):
+    """Fichiers utilisés par des pages mais absents du wiki (rouges), ou pris sur Wikimedia Commons (InstantCommons)."""
+    used, cont = [], {}
+    while True:
+        data = wiki.get(action="query", list="allfileusages", afunique=1, aflimit="max", **cont)
+        used += ["File:" + x["title"].split(":", 1)[1] for x in data["query"]["allfileusages"]]
+        if "continue" not in data:
+            break
+        cont = data["continue"]
+    missing, shared = [], []
+    for i in range(0, len(used), BATCH):
+        chunk = used[i:i + BATCH]
+        data = wiki.get(action="query", prop="imageinfo", iiprop="size", titles="|".join(chunk))
+        for pg in data["query"]["pages"]:
+            repo = pg.get("imagerepository", "")
+            if repo == "local":
+                continue
+            (shared if repo == "shared" else missing).append(pg["title"])
+    path = os.path.join(OUT, "missing_files.md")
+    with open(path, "w", encoding="utf-8") as f:
+        lines = [f"# Fichiers utilisés mais pas sur le wiki", "", f"{len(used)} fichiers utilisés.", "",
+                 f"## Pris sur Wikimedia Commons (InstantCommons) : {len(shared)}", ""]
+        lines += [f"- {t}" for t in sorted(shared)]
+        lines += ["", f"## Absents : {len(missing)}", ""]
+        lines += [f"- {t}" for t in sorted(missing)]
+        f.write("\n".join(lines) + "\n")
+    print(f"{len(used)} fichiers utilisés : {len(shared)} pris sur Commons, {len(missing)} absents -> {path}")
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("command", choices=["status", "pages", "files", "functions"])
+    ap.add_argument("command", choices=["status", "pages", "files", "functions", "missing"])
     ap.add_argument("--only", action="append", help="titre exact (plusieurs fois possible)")
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--delay", type=float, default=0.5, help="pause entre deux envois (secondes)")
@@ -389,7 +420,7 @@ def main():
     if not cfg:
         sys.exit("Créer miraheze/bot.json (voir l'aide : python tools/miraheze_sync.py -h)")
     wiki = Wiki(cfg)
-    {"pages": cmd_pages, "files": cmd_files, "functions": cmd_functions}[args.command](args, wiki)
+    {"pages": cmd_pages, "files": cmd_files, "functions": cmd_functions, "missing": cmd_missing}[args.command](args, wiki)
 
 
 if __name__ == "__main__":

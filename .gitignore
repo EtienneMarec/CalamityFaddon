@@ -7,6 +7,8 @@ obj/
 # Sources d'autres mods utiles au développement (dont OtherMods/CalamityModPublic/)
 OtherMods/
 fandom_sprites/
+# Images du wiki Terraria affichées par le Fandom (tools/fetch_shared_files.py)
+terraria_sprites/
 lib/
 
 # Généré par tools/wiki_index.py

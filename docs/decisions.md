@@ -6084,6 +6084,15 @@ dans un monde Crimson (pages).
   pour toutes ces classes (sinon la règle continue de s'appliquer, cas de Polterghast).
 - **[choix]** Dans `{{mode}}`, une valeur vide veut dire « absent dans ce mode » (ingrédient, recette entière, drop,
   élément). Une page dont les deux vues sont identiques produit une seule entrée de données, valable dans les deux modes.
+- **[validé 06/12]** Wiki Miraheze : les marqueurs d'addon du Fandom (`{{Fantag}}`, `{{Addon}}`, `{{Dei}}`, `{{Ccr}}`,
+  `{{Tota}}`, flamme « community content ») n'affichent plus rien : ils attribuaient à un addon du contenu qui fait partie
+  du mod (demande de l'utilisateur : « fausse » appartenance). Les modèles sont vidés dans `wiki/Template/`, les appels
+  restent dans les pages.
+- **[choix]** Wiki Miraheze : les liens vers du contenu pas encore fait sont en gris-bleu pointillé (`#8fa3bf`) et non
+  plus en orange, qui est la couleur normale des liens du thème du Fandom (tout paraissait « à faire »).
+- **[validé 06/12]** Wiki Miraheze : les images que le Fandom affichait depuis le wiki Terraria de Fandom sont reprises
+  telles quelles (« prends celles qui sont sur le wiki fandom »), pas celles de terraria.wiki.gg ; InstantCommons
+  désactivé (ManageWiki).
 
 ## 11. Addons (« community modifications », `reports/addons.md`) et sources de `OtherMods/`
 
