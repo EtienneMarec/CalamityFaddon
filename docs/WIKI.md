@@ -105,7 +105,7 @@ avec un émulateur des requêtes Cargo (`tools/miraheze/RecipesCargoShim.lua`).
 **Images.** Le Fandom affichait aussi des images qu'il n'hébergeait pas : celles du wiki Terraria de Fandom (dépôt
 partagé `terraria_gamepedia` : Pearlwood.png, Bestiary Snow.png...) et des redirections de fichiers (File:Wall of
 Bronze.png -> File:The Wall of Bronze.png). `python tools/fetch_shared_files.py` les récupère (`terraria_sprites/`, ignoré
-par git, et `fandom_dump_extra/file_redirects.json`), ainsi que les 7 images du Fandom homonymes d'une autre à la casse
+par git, et `fandom_dump_extra/file_redirects.json`), ainsi que les 13 images du Fandom homonymes d'une autre à la casse
 près (*Statigel armor.png* / *Statigel Armor.png*), dont Windows n'avait gardé qu'une (`fandom_sprites_case/`) ; l'export les envoie (description `{{Terraria file}}`, priorité
 la plus basse) et crée les redirections. **InstantCommons est désactivé** (ManageWiki → Media, 06/12) : il remplaçait
 les images absentes par des photos homonymes de Wikimedia Commons sans rapport (pied gelé pour Frostbite.png...).
