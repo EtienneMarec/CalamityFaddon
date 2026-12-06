@@ -4396,6 +4396,16 @@ pages décrivent les marteaux-boomerangs de 2.0.1.005 (projectiles portés, base
   bleue, On Fire! 4 s pour la rose) plutôt que la prose (« Frostburn pendant 10 s » pour tous). Lasers à 350 dégâts de base
   avec bonus de mêlée (code).
 
+### Lot du 06/12 (179) : Neptune's Bounty, Oblivion, Pandemic, versions 2.0.1.005 en Full Fandom (`Common/Legacy/FullFandomRefontesMelee.cs`)
+
+- Neptune's Bounty : Calamity en a fait un trident lancé (Hadopelagic Pressure) ; page : épée balancée qui tire un trident
+  semant de petits tridents chercheurs qui explosent en eau = code de 2.0.1.005 porté (`LegacyNeptuneOrb`,
+  `LegacyDepthOrb2`, sprite du trident de l'Abyss Blade comme en 2.0.1.005). Crush Depth 5 s (épée) / 3 s (tridents).
+- Oblivion et Pandemic : Calamity a refait leurs yoyos ; pages : yoyos qui tirent des lasers de soufre (50 %) / des Plague
+  Seekers (75 %) sur les ennemis proches = code de 2.0.1.005 porté (`LegacyOblivionYoyo` et `LegacyBrimstoneLaserFriendly`
+  avec l'ancien sprite du laser, `LegacyPandemicYoyo` qui lance le PlagueSeeker toujours présent dans Calamity).
+  [technique] Le temps de recharge de l'Oblivion de 2.2.2 (oblivionCooldown) n'est jamais déclenché par l'ancien yoyo.
+
 ### Antlion Bar (03/12)
 
 - [choix] La page dit « 25 Antlion Ore au Glass Kiln » mais aucun registre ne contient la recette : ajoutée à notre wiki

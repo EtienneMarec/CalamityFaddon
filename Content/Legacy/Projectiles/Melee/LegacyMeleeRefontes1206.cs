@@ -1459,4 +1459,233 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
             }
         }
     }
+
+    /// <summary>
+    /// Trident du Neptune's Bounty (NeptuneOrb de 2.0.1.005, retiré ; sprite du trident de l'Abyss Blade) : perce tout, 5 s ;
+    /// toutes les 20 images, lâche vers le bas un petit trident à 50 % des dégâts ; explose sur un bloc (64 px, mêmes
+    /// dégâts). Crush Depth 3 s.
+    /// </summary>
+    public class LegacyNeptuneOrb : ModProjectile
+    {
+        public override string Texture => "CalamityFandom/Content/Legacy/Projectiles/Melee/LegacyDepthOrb";
+        protected virtual int FadeIn => 295;
+
+        public override void SetDefaults()
+        {
+            Projectile.width = Projectile.height = 20;
+            Projectile.aiStyle = ProjAIStyleID.Beam;
+            Projectile.friendly = true;
+            Projectile.DamageType = DamageClass.Melee;
+            Projectile.penetrate = -1;
+            Projectile.timeLeft = 300;
+            Projectile.ignoreWater = true;
+        }
+
+        public override void AI()
+        {
+            Lighting.AddLight(Projectile.Center, 0f, 0f, 1f);
+            if (Projectile.timeLeft % 20 == 19 && Projectile.owner == Main.myPlayer)
+                Projectile.NewProjectile(Projectile.GetSource_FromThis(), Projectile.Center, new Vector2(0f, 15f), ModContent.ProjectileType<LegacyDepthOrb2>(), Projectile.damage / 2, Projectile.knockBack, Projectile.owner);
+            TrailDust(Projectile);
+        }
+
+        public static void TrailDust(Projectile projectile)
+        {
+            Dust d = Dust.NewDustDirect(projectile.position, projectile.width, projectile.height, 33, 0f, 0f, 100, default, 0.4f);
+            d.noGravity = true;
+            d.velocity = d.velocity * 0.5f + projectile.velocity * 0.1f;
+        }
+
+        public override bool PreDraw(ref Color lightColor)
+        {
+            if (Projectile.timeLeft > FadeIn)
+                return false;
+            Texture2D tex = Terraria.GameContent.TextureAssets.Projectile[Type].Value;
+            Main.EntitySpriteDraw(tex, Projectile.Center - Main.screenPosition, null, Projectile.GetAlpha(lightColor), Projectile.rotation, tex.Size() / 2f, Projectile.scale, SpriteEffects.None, 0);
+            return false;
+        }
+
+        public override Color? GetAlpha(Color lightColor) => new Color(50, 50, 255, Projectile.alpha);
+
+        /// <summary>Explosion d'eau (64 px, mêmes dégâts) des tridents du Neptune's Bounty.</summary>
+        public static void WaterBurst(Projectile projectile)
+        {
+            SoundEngine.PlaySound(SoundID.Item10, projectile.position);
+            projectile.position = projectile.Center;
+            projectile.width = projectile.height = 64;
+            projectile.Center = projectile.position;
+            for (int i = 0; i <= 30; i++)
+            {
+                Vector2 velocity = new Vector2(Main.rand.Next(-10, 11), Main.rand.Next(-10, 11)).SafeNormalize(Vector2.UnitY) * Main.rand.Next(3, 9);
+                Dust d = Dust.NewDustDirect(projectile.position, projectile.width, projectile.height, 33, 0f, 0f, 100, default, 1.2f);
+                d.noGravity = true;
+                d.position = projectile.Center + new Vector2(Main.rand.Next(-10, 11), Main.rand.Next(-10, 11));
+                d.velocity = velocity;
+            }
+            if (projectile.owner != Main.myPlayer)
+                return;
+            projectile.maxPenetrate = projectile.penetrate = -1;
+            projectile.usesLocalNPCImmunity = true;
+            projectile.localNPCHitCooldown = 10;
+            projectile.Damage();
+        }
+
+        public override void OnKill(int timeLeft) => WaterBurst(Projectile);
+
+        public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(ModContent.BuffType<CrushDepth>(), 180);
+    }
+
+    /// <summary>
+    /// Petit trident du Neptune's Bounty (DepthOrb2 de 2.0.1.005) : un ennemi, 1 s (2 mises à jour), cherche un ennemi à
+    /// 200 px, explose (64 px, mêmes dégâts) ; Crush Depth 3 s.
+    /// </summary>
+    public class LegacyDepthOrb2 : LegacyNeptuneOrb
+    {
+        protected override int FadeIn => 115;
+
+        public override void SetDefaults()
+        {
+            base.SetDefaults();
+            Projectile.penetrate = 1;
+            Projectile.timeLeft = 120;
+            Projectile.extraUpdates = 1;
+        }
+
+        public override void AI()
+        {
+            Lighting.AddLight(Projectile.Center, 0f, 0f, 0.5f);
+            TrailDust(Projectile);
+            CalamityUtils.HomeInOnNPC(Projectile, !Projectile.tileCollide, 200f, 12f, 20f);
+        }
+    }
+
+    /// <summary>
+    /// Yoyo de l'Oblivion (OblivionYoyo de 2.0.1.005, refait depuis) : durée infinie, portée 25 cases, vitesse 16,5 ; tire des
+    /// lasers de soufre (50 %) sur les ennemis à 300 px ; Brimstone Flames 4 s. Sprite resté dans Calamity.
+    /// </summary>
+    public class LegacyOblivionYoyo : ModProjectile
+    {
+        public override string Texture => "CalamityMod/Projectiles/Melee/Yoyos/OblivionYoyo";
+
+        public override void SetStaticDefaults()
+        {
+            ProjectileID.Sets.YoyosLifeTimeMultiplier[Type] = -1f;
+            ProjectileID.Sets.YoyosMaximumRange[Type] = 400f;
+            ProjectileID.Sets.YoyosTopSpeed[Type] = 16.5f;
+            ProjectileID.Sets.TrailCacheLength[Type] = 4;
+            ProjectileID.Sets.TrailingMode[Type] = 0;
+        }
+
+        public override void SetDefaults()
+        {
+            Projectile.aiStyle = ProjAIStyleID.Yoyo;
+            Projectile.width = Projectile.height = 16;
+            Projectile.scale = 1.1f;
+            Projectile.friendly = true;
+            Projectile.DamageType = DamageClass.MeleeNoSpeed;
+            Projectile.penetrate = -1;
+            Projectile.MaxUpdates = 2;
+            Projectile.usesLocalNPCImmunity = true;
+            Projectile.localNPCHitCooldown = 20;
+        }
+
+        public override void AI()
+        {
+            CalamityUtils.MagnetSphereHitscan(Projectile, 300f, 6f, 48f, 5, ModContent.ProjectileType<LegacyBrimstoneLaserFriendly>(), 0.5);
+            if ((Projectile.position - Main.player[Projectile.owner].position).Length() > 3200f)
+                Projectile.Kill();
+        }
+
+        public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(ModContent.BuffType<BrimstoneFlames>(), 240);
+
+        public override bool PreDraw(ref Color lightColor)
+        {
+            CalamityUtils.DrawAfterimagesCentered(Projectile, ProjectileID.Sets.TrailingMode[Type], lightColor, 1);
+            return false;
+        }
+    }
+
+    /// <summary>
+    /// Laser de soufre de l'Oblivion (BrimstoneLaserFriendly de 2.0.1.005, retiré) : IA du Death Laser, accélère, un ennemi ;
+    /// Brimstone Flames 1 s. Ancien sprite.
+    /// </summary>
+    public class LegacyBrimstoneLaserFriendly : ModProjectile
+    {
+        public override void SetDefaults()
+        {
+            Projectile.width = Projectile.height = 2;
+            Projectile.aiStyle = ProjAIStyleID.Arrow;
+            AIType = ProjectileID.DeathLaser;
+            Projectile.friendly = true;
+            Projectile.DamageType = DamageClass.MeleeNoSpeed;
+            Projectile.scale = 2f;
+            Projectile.ignoreWater = true;
+            Projectile.penetrate = 1;
+            Projectile.alpha = 120;
+            Projectile.timeLeft = 600;
+        }
+
+        public override void AI()
+        {
+            float light = (255 - Projectile.alpha) / 255f;
+            Lighting.AddLight(Projectile.Center, light * 0.5f, light * 0.05f, light * 0.05f);
+            Projectile.velocity *= 1.05f;
+            Projectile.rotation = Projectile.velocity.ToRotation() + MathHelper.PiOver2;
+            Projectile.velocity.Y += Projectile.ai[0];
+            if (Main.rand.NextBool())
+                Dust.NewDust(Projectile.position + Projectile.velocity, Projectile.width, Projectile.height, (int)CalamityMod.Dusts.CalamityDusts.Brimstone, Projectile.velocity.X * 0.5f, Projectile.velocity.Y * 0.5f);
+        }
+
+        public override bool PreDraw(ref Color lightColor)
+        {
+            Texture2D tex = Terraria.GameContent.TextureAssets.Projectile[Type].Value;
+            Main.EntitySpriteDraw(tex, Projectile.Center - Main.screenPosition, null, Projectile.GetAlpha(lightColor), Projectile.rotation, tex.Size() / 2f, Projectile.scale, SpriteEffects.None, 0);
+            return false;
+        }
+
+        public override void OnKill(int timeLeft)
+        {
+            for (int i = 0; i < 5; i++)
+                Dust.NewDust(Projectile.position + Projectile.velocity, Projectile.width, Projectile.height, (int)CalamityMod.Dusts.CalamityDusts.Brimstone, Projectile.oldVelocity.X * 0.5f, Projectile.oldVelocity.Y * 0.5f);
+        }
+
+        public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(ModContent.BuffType<BrimstoneFlames>(), 60);
+    }
+
+    /// <summary>
+    /// Yoyo de la Pandemic (PandemicYoyo de 2.0.1.005, refait depuis) : durée infinie, portée 28 cases, vitesse 16,5 ; lance
+    /// des Plague Seekers de Calamity (75 %) sur les ennemis à 300 px ; Plague 4 s. Sprite resté dans Calamity.
+    /// </summary>
+    public class LegacyPandemicYoyo : ModProjectile
+    {
+        public override string Texture => "CalamityMod/Projectiles/Melee/Yoyos/PandemicYoyo";
+
+        public override void SetStaticDefaults()
+        {
+            ProjectileID.Sets.YoyosLifeTimeMultiplier[Type] = -1f;
+            ProjectileID.Sets.YoyosMaximumRange[Type] = 450f;
+            ProjectileID.Sets.YoyosTopSpeed[Type] = 16.5f;
+        }
+
+        public override void SetDefaults()
+        {
+            Projectile.aiStyle = ProjAIStyleID.Yoyo;
+            Projectile.width = Projectile.height = 16;
+            Projectile.friendly = true;
+            Projectile.DamageType = DamageClass.MeleeNoSpeed;
+            Projectile.penetrate = -1;
+            Projectile.MaxUpdates = 2;
+            Projectile.usesLocalNPCImmunity = true;
+            Projectile.localNPCHitCooldown = 20;
+        }
+
+        public override void AI()
+        {
+            CalamityUtils.MagnetSphereHitscan(Projectile, 300f, 6f, 180f, 5, ModContent.ProjectileType<CalamityMod.Projectiles.Melee.PlagueSeeker>(), 0.75);
+            if ((Projectile.position - Main.player[Projectile.owner].position).Length() > 3200f)
+                Projectile.Kill();
+        }
+
+        public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(ModContent.BuffType<Plague>(), 240);
+    }
 }

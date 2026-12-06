@@ -7568,6 +7568,11 @@ Projectiles: {
 	LegacyExcelsusBlue.DisplayName: Excelsus Blue Blade
 	LegacyExcelsusPink.DisplayName: Excelsus Pink Blade
 	LegacyLaserFountain.DisplayName: Fountain
+	LegacyNeptuneOrb.DisplayName: Depth Trident
+	LegacyDepthOrb2.DisplayName: Depth Trident
+	LegacyOblivionYoyo.DisplayName: Oblivion
+	LegacyBrimstoneLaserFriendly.DisplayName: Brimstone Laser
+	LegacyPandemicYoyo.DisplayName: Pandemic
 	PlagueBalloonBee.DisplayName: Plague Bee
 	VoidBarrierBurst.DisplayName: Void Barrier
 	VoidDarkEnergy.DisplayName: Dark Energy
@@ -12037,6 +12042,22 @@ CrabulonMeat: {
 }
 
 FullFandomRefontes: {
+	NeptunesBounty.Tooltip:
+		'''
+		Fires a trident that rains additional tridents as it travels
+		Hitting enemies will inflict the crush depth debuff
+		The lower the enemies' defense, the more damage they take from this debuff
+		'''
+	Oblivion.Tooltip:
+		'''
+		Fires brimstone lasers when enemies are near
+		A very agile yoyo
+		'''
+	Pandemic.Tooltip:
+		'''
+		Fires plague seekers when enemies are near
+		A very agile yoyo
+		'''
 	MawOfInfinity.Tooltip:
 		'''
 		Fires a spread of spinning blades

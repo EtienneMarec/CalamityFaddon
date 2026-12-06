@@ -2534,6 +2534,20 @@ Lot du 04/12 (114) : Flame Cube, Exo Box, Plague Station
       On Fire! et Frostburn annoncés ; infobulle de la page
 - [ ] Calamity++ : Maw of Infinity de Calamity 2.2.2, inchangée
 
+## 204. Lot du 06/12 (179) : Neptune's Bounty, Oblivion, Pandemic (2.0.1.005, Full Fandom)
+
+`/wikigive Neptune's Bounty, Oblivion, Pandemic`
+
+- [ ] Full Fandom : Neptune's Bounty = grande épée qu'on balance (plus de trident lancé ni d'Hadopelagic Pressure) ; tire
+      un trident bleu qui perce tout et lâche vers le bas un petit trident toutes les 1/3 s (50 %, cherche les ennemis,
+      explose en eau au contact) ; les tridents explosent sur les blocs ; Crush Depth 5 s à l'épée, 3 s aux tridents,
+      annoncé ; infobulle de la page
+- [ ] Full Fandom : Oblivion = yoyo à durée infinie (portée 25 cases) qui tire des lasers de soufre rouges (moitié des
+      dégâts, Brimstone Flames 1 s) vers les ennemis proches ; plus de temps de recharge ; infobulle de la page
+- [ ] Full Fandom : Pandemic = yoyo à durée infinie (portée 28 cases) qui lance des Plague Seekers (75 %) vers les
+      ennemis proches ; Plague 4 s (yoyo), annoncé ; infobulle de la page
+- [ ] Calamity++ : les trois armes de Calamity 2.2.2, inchangées
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (04/12) **Giant Plantera Bulb en double** : Calamity 2.2.2 en a déjà une (tuile `GiantPlanteraBulb`, 5 × 5, qui

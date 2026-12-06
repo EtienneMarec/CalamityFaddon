@@ -61,6 +61,10 @@ namespace CalamityFandom.Common.Legacy
     /// Lot du 06/12 (178) :
     /// - Wiki : Excelsus.txt — épée balancée (plus d'épée tenue) qui lance trois lames tournoyantes (principale, bleue, rose)
     ///   et fait jaillir une fontaine de cinq lasers sur l'ennemi frappé (MawOfInfinity chez Calamity).
+    /// Lot du 06/12 (179) :
+    /// - Wiki : Neptune_s Bounty.txt — épée balancée (plus de trident lancé) qui tire un trident semant de petits tridents
+    ///   chercheurs ; Crush Depth 5 s.
+    /// - Wiki : Oblivion.txt, Pandemic.txt — yoyos de 2.0.1.005 qui tirent des lasers de soufre / des Plague Seekers.
     /// </summary>
     public class FullFandomRefontesMelee : GlobalItem
     {
@@ -76,7 +80,8 @@ namespace CalamityFandom.Common.Legacy
             || entity.type == ModContent.ItemType<InsidiousImpaler>() || entity.type == ModContent.ItemType<Lacerator>()
             || entity.type == ModContent.ItemType<GreatswordofJudgement>() || entity.type == ModContent.ItemType<Orderbringer>()
             || entity.type == ModContent.ItemType<CrescentMoon>() || entity.type == ModContent.ItemType<EvilSmasher>()
-            || entity.type == ModContent.ItemType<MawOfInfinity>());
+            || entity.type == ModContent.ItemType<MawOfInfinity>() || entity.type == ModContent.ItemType<NeptunesBounty>()
+            || entity.type == ModContent.ItemType<Oblivion>() || entity.type == ModContent.ItemType<Pandemic>());
 
         public const int EvilSmasherMaxBoost = 10;
 
@@ -157,6 +162,16 @@ namespace CalamityFandom.Common.Legacy
             }
             else if (item.type == ModContent.ItemType<Lacerator>())
                 item.shoot = ModContent.ProjectileType<LegacyLaceratorYoyo>();
+            else if (item.type == ModContent.ItemType<NeptunesBounty>())
+            {
+                Swing(item);
+                item.shoot = ModContent.ProjectileType<LegacyNeptuneOrb>();
+                item.shootSpeed = 12f;
+            }
+            else if (item.type == ModContent.ItemType<Oblivion>())
+                item.shoot = ModContent.ProjectileType<LegacyOblivionYoyo>();
+            else if (item.type == ModContent.ItemType<Pandemic>())
+                item.shoot = ModContent.ProjectileType<LegacyPandemicYoyo>();
             else if (item.type == ModContent.ItemType<MawOfInfinity>())
             {
                 Swing(item);
@@ -274,7 +289,8 @@ namespace CalamityFandom.Common.Legacy
                 Dust.NewDust(hitbox.TopLeft(), hitbox.Width, hitbox.Height, 174);
             if (IsOathblade(item.type) && Main.rand.NextBool(3))
                 Dust.NewDust(hitbox.TopLeft(), hitbox.Width, hitbox.Height, 173);
-            if ((item.type == ModContent.ItemType<AbyssBlade>() || item.type == ModContent.ItemType<DepthCrusher>()) && Main.rand.NextBool(3))
+            if ((item.type == ModContent.ItemType<AbyssBlade>() || item.type == ModContent.ItemType<DepthCrusher>()
+                || item.type == ModContent.ItemType<NeptunesBounty>()) && Main.rand.NextBool(3))
                 Dust.NewDust(hitbox.TopLeft(), hitbox.Width, hitbox.Height, 33);
         }
 
@@ -292,6 +308,8 @@ namespace CalamityFandom.Common.Legacy
         {
             if (item.type == ModContent.ItemType<MawOfInfinity>() && player.whoAmI == Main.myPlayer)
                 Projectile.NewProjectile(player.GetSource_ItemUse(item), target.Center, Vector2.Zero, ModContent.ProjectileType<LegacyLaserFountain>(), 0, 0f, player.whoAmI);
+            if (item.type == ModContent.ItemType<NeptunesBounty>())
+                target.AddBuff(ModContent.BuffType<CrushDepth>(), 300);
             if (item.type == ModContent.ItemType<EvilSmasher>() && target.life <= 0)
             {
                 var modPlayer = player.GetModPlayer<FullFandomRefontesMeleePlayer>();
@@ -364,6 +382,8 @@ namespace CalamityFandom.Common.Legacy
                 GreentideTeeth(item, player, 4);
             if (item.type == ModContent.ItemType<MawOfInfinity>() && player.whoAmI == Main.myPlayer)
                 Projectile.NewProjectile(player.GetSource_ItemUse(item), target.Center, Vector2.Zero, ModContent.ProjectileType<LegacyLaserFountain>(), 0, 0f, player.whoAmI);
+            if (item.type == ModContent.ItemType<NeptunesBounty>())
+                target.AddBuff(ModContent.BuffType<CrushDepth>(), 300);
             // Oathblades : Shadowflame (débuff de Calamity pour les joueurs) et On Fire! (pas de coup critique en JcJ dans 1.4.4)
             if (IsOathblade(item.type))
             {
@@ -643,6 +663,8 @@ namespace CalamityFandom.Common.Legacy
             CalamityMod.Systems.Collections.CalamityItemSets.ExtraDebuffTooltip_Enemy[ModContent.ItemType<Lacerator>()] = [];
             CalamityMod.Systems.Collections.CalamityItemSets.ExtraDebuffTooltip_Enemy[ModContent.ItemType<Orderbringer>()] = [];
             CalamityMod.Systems.Collections.CalamityItemSets.ExtraDebuffTooltip_Enemy[ModContent.ItemType<MawOfInfinity>()] = [BuffID.OnFire, BuffID.Frostburn];
+            CalamityMod.Systems.Collections.CalamityItemSets.ExtraDebuffTooltip_Enemy[ModContent.ItemType<NeptunesBounty>()] = [ModContent.BuffType<CrushDepth>()];
+            CalamityMod.Systems.Collections.CalamityItemSets.ExtraDebuffTooltip_Enemy[ModContent.ItemType<Pandemic>()] = [ModContent.BuffType<CalamityMod.Buffs.DamageOverTime.Plague>()];
             foreach (int oath in new[] { ModContent.ItemType<ForbiddenOathblade>(), ModContent.ItemType<ExaltedOathblade>(), ModContent.ItemType<DevilsDevastation>() })
                 CalamityMod.Systems.Collections.CalamityItemSets.ExtraDebuffTooltip_Enemy[oath] = [BuffID.OnFire, BuffID.ShadowFlame];
         }
