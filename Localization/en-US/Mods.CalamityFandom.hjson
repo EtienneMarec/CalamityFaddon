@@ -12010,6 +12010,7 @@ CrabulonMeat: {
 }
 
 FullFandomRefontes: {
+	Basher.Tooltip: Inflicts irradiated on enemy hits
 	AbyssBlade.Tooltip:
 		'''
 		Fires short-range tridents

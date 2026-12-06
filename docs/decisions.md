@@ -4284,6 +4284,16 @@ lancées qui ricochent ; la page décrit les versions de 2.0.1.005 : épée à t
 - [technique] Débuff annoncé par l'infobulle de Calamity (`ExtraDebuffTooltip_Enemy`) : Crush Depth au lieu de Riptide
   pour le Depth Crusher en Full Fandom (réglé au chargement : le changement de mode recharge le mod).
 
+### Lot du 06/12 (169) : Basher, version 2.0.1.005 en Full Fandom (`Common/Legacy/FullFandomRefontesMelee.cs`)
+
+Calamity 2.1.0 en a fait une massue tenue (projectile `BasherHoldout`, clic droit pour frapper plus fort) ; la page
+décrit l'épée de 2.0.1.005 : balancée, Irradiated 5 s, mêlée ordinaire (Calamity : True Melee), taille 1,05.
+
+- [technique] L'arme actuelle refuse toute utilisation (`CanUseItem => false`) : crochet MonoMod sur sa méthode
+  (`MonoModHooks.Add`), qui l'autorise en Full Fandom. Calamity fait apparaître le projectile tenu dès qu'on tient l'arme
+  (`CalamityPlayer.PostUpdateMiscEffects`) : on en compte un plus tôt (`PostUpdateEquips`) pour qu'il ne vienne pas.
+- Grand Dad (même mécanisme) : page historique (« was », absent de 2.0.1.005), laissé de côté.
+
 ### Antlion Bar (03/12)
 
 - [choix] La page dit « 25 Antlion Ore au Glass Kiln » mais aucun registre ne contient la recette : ajoutée à notre wiki

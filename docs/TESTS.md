@@ -2417,6 +2417,14 @@ Lot du 04/12 (114) : Flame Cube, Exo Box, Plague Station
       sans casser les murs ; infobulle de la page (débuff annoncé : Crush Depth)
 - [ ] Calamity++ : les deux armes lancées de Calamity 2.2.2, inchangées
 
+## 194. Lot du 06/12 (169) : Basher, version 2.0.1.005 en Full Fandom
+
+`/wikigive Basher`
+
+- [ ] Full Fandom : épée ordinaire qu'on balance en continu (plus de massue tenue qui va et vient, plus de clic droit),
+      Irradiated 5 s au toucher ; aucun projectile tenu n'apparaît en la tenant. Infobulle de la page
+- [ ] Calamity++ : Basher de Calamity 2.2.2, inchangé
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (04/12) **Giant Plantera Bulb en double** : Calamity 2.2.2 en a déjà une (tuile `GiantPlanteraBulb`, 5 × 5, qui

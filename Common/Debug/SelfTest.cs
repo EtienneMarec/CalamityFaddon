@@ -1757,6 +1757,10 @@ namespace CalamityFandom.Common.Debug
             Expect(Common.Config.FandomMode.IsFull == (abyssBlade.shoot == ModContent.ProjectileType<Content.Legacy.Projectiles.Melee.LegacyDepthOrb>() && !abyssBlade.noMelee)
                 && Common.Config.FandomMode.IsFull == (depthCrusher.hammer == 70 && !depthCrusher.noMelee),
                 "Refontes (lot 168) : Abyss Blade et Depth Crusher de 2.0.1.005 en Full Fandom seulement");
+            // Lot 169 (06/12) : Basher de 2.0.1.005 (épée qu'on balance) en Full Fandom seulement
+            Item basher = ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Melee.Basher>()];
+            Expect(Common.Config.FandomMode.IsFull == (!basher.noMelee && basher.shoot == ProjectileID.None && basher.useStyle == ItemUseStyleID.Swing),
+                "Refontes (lot 169) : Basher de 2.0.1.005 en Full Fandom seulement");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");

@@ -21,13 +21,16 @@ namespace CalamityFandom.Common.Legacy
     /// - Wiki : Abyss Blade.txt — épée (plus d'épée lancée) qui tire des tridents courts (67 % des dégâts, Crush Depth 2 s,
     ///   explosent) ; l'épée inflige Crush Depth 5 s.
     /// - Wiki : Depth Crusher.txt — marteau (70 %) qu'on balance, Crush Depth 3 s ; clic droit : sans casser les murs.
+    /// Lot du 06/12 (169) :
+    /// - Wiki : Basher.txt — épée qu'on balance (plus de projectile tenu ni de clic droit), Irradiated 5 s.
     /// </summary>
     public class FullFandomRefontesMelee : GlobalItem
     {
         public const int DepthCrusherHammer = 70;
 
         public override bool AppliesToEntity(Item entity, bool lateInstantiation) =>
-            FandomMode.IsFull && (entity.type == ModContent.ItemType<AbyssBlade>() || entity.type == ModContent.ItemType<DepthCrusher>());
+            FandomMode.IsFull && (entity.type == ModContent.ItemType<AbyssBlade>() || entity.type == ModContent.ItemType<DepthCrusher>()
+            || entity.type == ModContent.ItemType<Basher>());
 
         /// <summary>Épée ou outil qu'on balance (2.0.1.005) à la place d'une arme lancée ou tenue.</summary>
         private static void Swing(Item item)
@@ -55,6 +58,12 @@ namespace CalamityFandom.Common.Legacy
                 Swing(item);
                 item.hammer = DepthCrusherHammer;
             }
+            else if (item.type == ModContent.ItemType<Basher>())
+            {
+                Swing(item);
+                item.DamageType = DamageClass.Melee;
+                item.scale = 1.05f;
+            }
         }
 
         // Depth Crusher : clic droit pour frapper sans casser les murs
@@ -79,15 +88,23 @@ namespace CalamityFandom.Common.Legacy
 
         public override void MeleeEffects(Item item, Player player, Rectangle hitbox)
         {
-            if (Main.rand.NextBool(3))
+            if (item.type != ModContent.ItemType<Basher>() && Main.rand.NextBool(3))
                 Dust.NewDust(hitbox.TopLeft(), hitbox.Width, hitbox.Height, 33);
         }
 
-        public override void OnHitNPC(Item item, Player player, NPC target, NPC.HitInfo hit, int damageDone) =>
-            target.AddBuff(ModContent.BuffType<CrushDepth>(), item.type == ModContent.ItemType<AbyssBlade>() ? 300 : 180);
+        public override void OnHitNPC(Item item, Player player, NPC target, NPC.HitInfo hit, int damageDone)
+        {
+            if (item.type == ModContent.ItemType<Basher>())
+                target.AddBuff(ModContent.BuffType<CalamityMod.Buffs.StatDebuffs.Irradiated>(), 300);
+            else
+                target.AddBuff(ModContent.BuffType<CrushDepth>(), item.type == ModContent.ItemType<AbyssBlade>() ? 300 : 180);
+        }
 
-        public override void OnHitPvp(Item item, Player player, Player target, Player.HurtInfo hurtInfo) =>
-            target.AddBuff(ModContent.BuffType<CrushDepth>(), item.type == ModContent.ItemType<AbyssBlade>() ? 300 : 180);
+        public override void OnHitPvp(Item item, Player player, Player target, Player.HurtInfo hurtInfo)
+        {
+            if (item.type != ModContent.ItemType<Basher>())
+                target.AddBuff(ModContent.BuffType<CrushDepth>(), item.type == ModContent.ItemType<AbyssBlade>() ? 300 : 180);
+        }
 
         public override void ModifyTooltips(Item item, List<TooltipLine> tooltips)
         {
@@ -110,11 +127,34 @@ namespace CalamityFandom.Common.Legacy
     /// </summary>
     public class FullFandomRefontesMeleeSets : ModSystem
     {
+        private delegate bool orig_BasherCanUseItem(Basher self, Player player);
+
+        // Le Basher actuel refuse toute utilisation (CanUseItem => false : tout passe par son projectile tenu)
+        public override void Load() =>
+            MonoModHooks.Add(typeof(Basher).GetMethod(nameof(Basher.CanUseItem)),
+                (orig_BasherCanUseItem orig, Basher self, Player player) => FandomMode.IsFull || orig(self, player));
+
         public override void PostSetupContent()
         {
             if (!FandomMode.IsFull)
                 return;
             CalamityMod.Systems.Collections.CalamityItemSets.ExtraDebuffTooltip_Enemy[ModContent.ItemType<DepthCrusher>()] = [ModContent.BuffType<CrushDepth>()];
+        }
+    }
+
+    /// <summary>
+    /// Basher en Full Fandom : Calamity fait apparaître son projectile tenu (BasherHoldout) dès qu'on tient l'arme et qu'il
+    /// n'y en a pas (CalamityPlayer.PostUpdateMiscEffects) ; on en compte un avant (PostUpdateEquips) pour qu'il ne vienne pas.
+    /// </summary>
+    public class FullFandomRefontesMeleePlayer : ModPlayer
+    {
+        public override void PostUpdateEquips()
+        {
+            if (FandomMode.IsFull && Player.HeldItem.type == ModContent.ItemType<Basher>())
+            {
+                int holdout = ModContent.ProjectileType<CalamityMod.Projectiles.Melee.BasherHoldout>();
+                Player.ownedProjectileCounts[holdout] = System.Math.Max(1, Player.ownedProjectileCounts[holdout]);
+            }
         }
     }
 }
