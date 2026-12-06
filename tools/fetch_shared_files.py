@@ -2,7 +2,9 @@
 
 - images du wiki Terraria de Fandom (dépôt partagé « terraria_gamepedia ») : sprites de Terraria (Pearlwood.png,
   Bestiary Snow.png, Frostburn.png...) -> terraria_sprites/ (ignoré par git, comme fandom_sprites/) ;
-- redirections de fichiers (File:Wall of Bronze.png -> File:The Wall of Bronze.png) -> fandom_dump_extra/file_redirects.json.
+- redirections de fichiers (File:Wall of Bronze.png -> File:The Wall of Bronze.png) -> fandom_dump_extra/file_redirects.json ;
+- images du Fandom dont le nom ne diffère d'une autre que par la casse (Statigel armor.png / Statigel Armor.png) :
+  Windows n'en a gardé qu'une dans fandom_sprites/ -> fandom_sprites_case/ (ignoré par git).
 
 tools/miraheze_export.py envoie les premiers comme les sprites du Fandom et crée les redirections sur le wiki Miraheze.
 
@@ -12,6 +14,7 @@ tools/miraheze_export.py envoie les premiers comme les sprites du Fandom et cré
 import argparse
 import json
 import os
+import subprocess
 import time
 import urllib.parse
 
@@ -20,6 +23,8 @@ import requests
 API = "https://calamitymod.fandom.com/api.php"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "terraria_sprites")
+SPRITES = os.path.join(ROOT, "fandom_sprites")
+CASE_OUT = os.path.join(ROOT, "fandom_sprites_case")
 REDIRECTS = os.path.join(ROOT, "fandom_dump_extra", "file_redirects.json")
 SESSION = requests.Session()
 SESSION.headers["User-Agent"] = "CalamityFandom-dump/1.0"
@@ -55,7 +60,8 @@ def main():
         cont = d["continue"]
     print(len(used), "fichiers utilisés sur le Fandom")
 
-    shared, redirects = {}, {}
+    shared, redirects, case = {}, {}, {}
+    on_disk = set(os.listdir(SPRITES)) if os.path.isdir(SPRITES) else set()  # noms exacts (Windows ignore la casse)
     for i in range(0, len(used), 50):
         chunk = used[i:i + 50]
         d = api(action="query", titles="|".join(chunk), redirects=1, prop="imageinfo", iiprop="url|size")
@@ -66,29 +72,34 @@ def main():
             if p.get("imagerepository") == "shared" and p.get("imageinfo"):
                 info = p["imageinfo"][0]
                 shared[p["title"]] = (info["url"], info.get("size", 0))
+            elif p.get("imagerepository") == "local" and p.get("imageinfo") and file_name(p["title"]) not in on_disk                     and file_name(p["title"]).lower() in {n.lower() for n in on_disk}:
+                info = p["imageinfo"][0]
+                case[p["title"]] = (info["url"], info.get("size", 0))
     total = sum(s for _, s in shared.values())
-    print(f"{len(shared)} images du wiki Terraria ({total / 1048576:.1f} Mo), {len(redirects)} redirections de fichiers")
+    print(f"{len(shared)} images du wiki Terraria ({total / 1048576:.1f} Mo), {len(redirects)} redirections de fichiers, "
+          f"{len(case)} images du Fandom homonymes à la casse près")
 
     os.makedirs(os.path.dirname(REDIRECTS), exist_ok=True)
     json.dump(dict(sorted(redirects.items())), open(REDIRECTS, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     if args.dry_run:
         return
     os.makedirs(OUT, exist_ok=True)
+    os.makedirs(CASE_OUT, exist_ok=True)
     done = 0
-    for title, (url, _) in sorted(shared.items()):
-        path = os.path.join(OUT, file_name(title))
-        if os.path.exists(path):
+    jobs = [(t, u, OUT) for t, (u, _) in sorted(shared.items())] + [(t, u, CASE_OUT) for t, (u, _) in sorted(case.items())]
+    for title, url, folder in jobs:
+        path = os.path.join(folder, file_name(title))
+        if file_name(title) in set(os.listdir(folder)):
             continue
-        for attempt in range(5):
-            try:
-                r = SESSION.get(url, timeout=120)
-                if r.status_code == 200:
-                    open(path, "wb").write(r.content)
-                    done += 1
-                    break
-            except requests.RequestException:
-                pass
-            time.sleep(3 + 5 * attempt)
+        # le CDN de Fandom (static.wikia.nocookie.net) répond 403 à requests (empreinte TLS), pas à curl
+        for attempt in range(4):
+            r = subprocess.run(["curl", "-s", "-f", "-A", SESSION.headers["User-Agent"], "--max-time", "120", "-o", path, url])
+            if r.returncode == 0 and os.path.getsize(path) > 0:
+                done += 1
+                break
+            if os.path.exists(path):
+                os.remove(path)
+            time.sleep(2 + 3 * attempt)
         else:
             print("  ÉCHEC", title, urllib.parse.unquote(url))
         if done and done % 200 == 0:

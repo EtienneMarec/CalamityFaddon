@@ -9,6 +9,7 @@ OtherMods/
 fandom_sprites/
 # Images du wiki Terraria affichées par le Fandom (tools/fetch_shared_files.py)
 terraria_sprites/
+fandom_sprites_case/
 lib/
 
 # Généré par tools/wiki_index.py

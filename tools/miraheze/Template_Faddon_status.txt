@@ -6,7 +6,7 @@
 |unsorted='''Not sorted yet.''' This page has no infobox, so the mod's tools cannot tell whether what it describes is in Calamity Faddon.
 |todo='''Not in the mod yet.''' Calamity Faddon does not add what this page describes yet.
 |#default='''Status unknown.'''
-}}{{#if:{{{links|}}}|<br/><span class="faddon-status-links">{{{links}}} linked {{#ifeq:{{{links}}}|1|page describes|pages describe}} content that is not in the mod yet: those links are <span class="faddon-todo-sample">in orange</span>.</span>}}{{#if:{{{note|}}}|<br/>{{{note}}}}}</div>{{#ifeq:{{NAMESPACE}}||{{#switch:{{{1|}}}
+}}{{#if:{{{links|}}}|<br/><span class="faddon-status-links">{{{links}}} linked {{#ifeq:{{{links}}}|1|page describes|pages describe}} content that is not in the mod yet: those links are <span class="faddon-todo-sample">in gray-blue, dotted</span>.</span>}}{{#if:{{{note|}}}|<br/>{{{note}}}}}</div>{{#ifeq:{{NAMESPACE}}||{{#switch:{{{1|}}}
 |done=[[Category:Faddon: done]]
 |game|terraria=[[Category:Faddon: in the game]]
 |generic=[[Category:Faddon: basic enemies]]

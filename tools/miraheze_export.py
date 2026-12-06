@@ -12,7 +12,7 @@ Sorties :
 Transformations (voir docs/WIKI.md, « Wiki en ligne ») :
   - bandeau {{Faddon status}} en tête des pages de contenu : fait (contenu du mod), présent dans Calamity (ajusté
     à la page), ennemi générique (stats, butin et apparition de la page, comportement approché), à faire ;
-    les pages faites qui pointent vers du contenu à faire le disent (liens en orange) ;
+    les pages faites qui pointent vers du contenu à faire le disent (liens en gris-bleu pointillé) ;
   - attribution Fandom (CC BY-SA) sur toutes les pages reprises du Fandom ;
   - espace « Calamity Mod Wiki: » -> « Calamity Faddon Wiki: » ; page d'accueil, avis « non officiel », CSS et JS
     du site depuis tools/miraheze/ ; liens vers les pages à faire colorés par MediaWiki:Common.css (généré).
@@ -35,6 +35,7 @@ OUT = os.path.join(ROOT, "miraheze")
 SPRITES = os.path.join(ROOT, "fandom_sprites")
 CUSTOM_SPRITES = os.path.join(ROOT, "wiki_sprites_custom")
 TERRARIA_SPRITES = os.path.join(ROOT, "terraria_sprites")  # tools/fetch_shared_files.py
+CASE_SPRITES = os.path.join(ROOT, "fandom_sprites_case")  # idem : homonymes à la casse près, écrasés par Windows
 FILE_REDIRECTS = os.path.join(ROOT, "fandom_dump_extra", "file_redirects.json")
 
 FANDOM = "https://calamitymod.fandom.com/wiki/"
@@ -272,7 +273,7 @@ def logo_data_uri():
 def collect_files():
     files = {}
     # ordre de priorité croissante : images du wiki Terraria (dépôt partagé du Fandom), sprites du Fandom, sprites faits à la main
-    for folder in (TERRARIA_SPRITES, SPRITES, CUSTOM_SPRITES):
+    for folder in (TERRARIA_SPRITES, SPRITES, CASE_SPRITES, CUSTOM_SPRITES):
         if not os.path.isdir(folder):
             continue
         for name in os.listdir(folder):

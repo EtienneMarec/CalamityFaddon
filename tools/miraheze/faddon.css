@@ -24,7 +24,7 @@
 	--faddon-link-visited: #d98a4a;
 	--faddon-link-new: #ff6b6b;
 	--faddon-accent: #b3261e;
-	--faddon-todo: #ff9d3a;
+	--faddon-todo: #8fa3bf; /* gris-bleu : l'orange est la couleur des liens normaux */
 	--faddon-fandom: #c58cff;
 	--faddon-plus: #5ecbff;
 }

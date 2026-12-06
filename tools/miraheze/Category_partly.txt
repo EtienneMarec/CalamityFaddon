@@ -1,3 +1,3 @@
-Pages whose content is in the mod but that link to content that is not there yet (orange links).
+Pages whose content is in the mod but that link to content that is not there yet (gray-blue dotted links).
 
 This category is filled automatically by {{tl|Faddon status}}.
