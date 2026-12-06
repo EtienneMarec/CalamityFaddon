@@ -1719,6 +1719,11 @@ namespace CalamityFandom.Common.Debug
             Expect(Common.Config.FandomMode.IsFull == (ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Rogue.ProfanedPartisan>()].shoot
                     == ModContent.ProjectileType<Content.Legacy.Projectiles.Rogue.LegacyProfanedPartisan>()),
                 "Refontes (lot 160) : Profaned Partisan de 2.0.1.005 en Full Fandom seulement");
+            // Lot 161 (06/12) : Shard of Antumbra de 2.0.1.005 (javelots consommables) en Full Fandom seulement
+            Item antumbra = ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Rogue.ShardofAntumbra>()];
+            Expect(Common.Config.FandomMode.IsFull == (antumbra.shoot == ModContent.ProjectileType<Content.Legacy.Projectiles.Rogue.LegacyAntumbraShard>())
+                && Common.Config.FandomMode.IsFull == (antumbra.consumable && antumbra.maxStack == 9999),
+                "Refontes (lot 161) : Shard of Antumbra de 2.0.1.005 (consommable, pile de 9999) en Full Fandom seulement");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");

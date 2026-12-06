@@ -61,6 +61,9 @@ namespace CalamityFandom.Common.Legacy
     /// Lot du 06/12 (160) :
     /// - Wiki : Profaned Partisan.txt — lance qui traverse 5 ennemis et explose (Holy Flames 3 s) ; frappe furtive : petites
     ///   Profaned Spears qui l'accompagnent, rebondissent puis visent les ennemis.
+    /// Lot du 06/12 (161) :
+    /// - Wiki : Shard of Antumbra.txt — javelots consommables (pile de 9999) qui traversent tout en perdant la moitié de leurs
+    ///   dégâts par ennemi, récupérés une fois sur deux ; frappe furtive (150 %) : étoiles à tête chercheuse.
     /// </summary>
     public class FullFandomRefontesRogue : GlobalItem
     {
@@ -74,7 +77,7 @@ namespace CalamityFandom.Common.Legacy
             || entity.type == ModContent.ItemType<ScourgeoftheDesert>() || entity.type == ModContent.ItemType<StormfrontRazor>()
             || entity.type == ModContent.ItemType<Whitewater>() || entity.type == ModContent.ItemType<DuststormInABottle>()
             || entity.type == ModContent.ItemType<WalkingCane>() || entity.type == ModContent.ItemType<Equanimity>()
-            || entity.type == ModContent.ItemType<ProfanedPartisan>());
+            || entity.type == ModContent.ItemType<ProfanedPartisan>() || entity.type == ModContent.ItemType<ShardofAntumbra>());
 
         /// <summary>Multiplicateurs furtifs de 2.0.1.005 (dégâts, vitesse).</summary>
         private static (float damage, float velocity) OldStealth(int type)
@@ -99,6 +102,8 @@ namespace CalamityFandom.Common.Legacy
                 return (1.1f, 1.6f);
             if (type == ModContent.ItemType<Whitewater>())
                 return (0.85f, 1f);
+            if (type == ModContent.ItemType<ShardofAntumbra>())
+                return (1.5f, 1f);
             return (1f, 1f);
         }
 
@@ -167,6 +172,12 @@ namespace CalamityFandom.Common.Legacy
                 item.shoot = ModContent.ProjectileType<LegacyEquanimity>();
             else if (item.type == ModContent.ItemType<ProfanedPartisan>())
                 item.shoot = ModContent.ProjectileType<LegacyProfanedPartisan>();
+            else if (item.type == ModContent.ItemType<ShardofAntumbra>())
+            {
+                item.shoot = ModContent.ProjectileType<LegacyAntumbraShard>();
+                item.consumable = true;
+                item.maxStack = 9999;
+            }
         }
 
         // Autant de boomerangs en vol que d'exemplaires dans la pile

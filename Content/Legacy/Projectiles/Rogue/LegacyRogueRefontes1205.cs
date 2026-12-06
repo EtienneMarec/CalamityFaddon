@@ -2325,4 +2325,66 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
             return false;
         }
     }
+
+    /// <summary>
+    /// Shard of Antumbra (AntumbraShardProjectile de 2.0.1.005, refait) : javelot consommable qui traverse tout, dégâts
+    /// divisés par deux à chaque ennemi touché, récupéré une fois sur deux. Frappe furtive (150 %) : sème des étoiles
+    /// d'Empyrean à tête chercheuse (Empyrean Stellar Detritus de Calamity, 50 %). Sprite de l'arme (inchangé).
+    /// </summary>
+    public class LegacyAntumbraShard : ModProjectile
+    {
+        public override string Texture => "CalamityMod/Items/Weapons/Rogue/ShardofAntumbra";
+
+        public override void SetStaticDefaults()
+        {
+            ProjectileID.Sets.TrailCacheLength[Type] = 5;
+            ProjectileID.Sets.TrailingMode[Type] = 0;
+        }
+
+        public override void SetDefaults()
+        {
+            Projectile.width = Projectile.height = 20;
+            Projectile.friendly = true;
+            Projectile.ignoreWater = true;
+            Projectile.penetrate = -1;
+            Projectile.extraUpdates = 1;
+            Projectile.aiStyle = ProjAIStyleID.StickProjectile;
+            AIType = ProjectileID.BoneJavelin;
+            Projectile.timeLeft = 600;
+            Projectile.DamageType = ModContent.GetInstance<RogueDamageClass>();
+        }
+
+        public override void AI()
+        {
+            Projectile.rotation = Projectile.velocity.ToRotation() + MathHelper.ToRadians(45f);
+            if (Projectile.spriteDirection == -1)
+                Projectile.rotation -= 1.57f;
+            if (Main.rand.NextBool(3))
+                Dust.NewDust(Projectile.position + Projectile.velocity, Projectile.width, Projectile.height, 62, Projectile.velocity.X * 0.5f, Projectile.velocity.Y * 0.5f);
+            if (Projectile.timeLeft % 12 == 0 && Projectile.owner == Main.myPlayer && Projectile.Calamity().stealthStrike)
+            {
+                Projectile star = Projectile.NewProjectileDirect(Projectile.GetSource_FromThis(), Projectile.Center, Projectile.velocity * 0.25f,
+                    ModContent.ProjectileType<CalamityMod.Projectiles.Typeless.EmpyreanStellarDetritus>(), (int)(Projectile.damage * 0.5), Projectile.knockBack, Projectile.owner);
+                star.DamageType = ModContent.GetInstance<RogueDamageClass>();
+            }
+        }
+
+        public override bool PreDraw(ref Color lightColor)
+        {
+            CalamityUtils.DrawAfterimagesCentered(Projectile, ProjectileID.Sets.TrailingMode[Type], lightColor, 1);
+            return false;
+        }
+
+        public override void OnKill(int timeLeft)
+        {
+            if (Projectile.owner == Main.myPlayer && Main.rand.NextBool(2))
+                Item.NewItem(Projectile.GetSource_DropAsItem(), Projectile.Hitbox, ModContent.ItemType<CalamityMod.Items.Weapons.Rogue.ShardofAntumbra>());
+        }
+
+        public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone)
+        {
+            Projectile.damage = Math.Max(1, Projectile.damage / 2);
+            target.immune[Projectile.owner] = 2;
+        }
+    }
 }

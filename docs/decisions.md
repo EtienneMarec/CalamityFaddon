@@ -4194,6 +4194,14 @@ PartisanExplosion recopiée ; aucun multiplicateur furtif.
   les projectiles (page ; l'explosion donnait 2 s, d'où sa copie au lieu de celle de Calamity).
 - [technique] Sprite de la lance de 2.0.1.005 (refait) ; petites lances avec le sprite de Calamity (inchangé).
 
+### Lot du 06/12 (161) : Shard of Antumbra, version 2.0.1.005 en Full Fandom (`Common/Legacy/FullFandomRefontesRogue.cs`)
+
+Même règle que le lot 151. Projectile AntumbraShardProjectile (refait) porté, étoiles EmpyreanStellarDetritus de
+Calamity (toujours là) ; multiplicateur furtif de 2.0.1.005 : dégâts ×1,5. En Full, l'arme redevient consommable (pile
+de 9999 de la page ; 999 dans le code de l'époque), récupérée une fois sur deux comme le dit la page.
+
+- [technique] Sprite de l'arme inchangé depuis 2.0.1.005 : celui de Calamity.
+
 ### Antlion Bar (03/12)
 
 - [choix] La page dit « 25 Antlion Ore au Glass Kiln » mais aucun registre ne contient la recette : ajoutée à notre wiki

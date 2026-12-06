@@ -7525,6 +7525,7 @@ Projectiles: {
 	LegacyProfanedPartisan.DisplayName: Profaned Partisan
 	LegacyPartisanExplosion.DisplayName: Profaned Explosion
 	LegacyProfanedPartisanSpear.DisplayName: Profaned Spear
+	LegacyAntumbraShard.DisplayName: Shard of Antumbra
 	PlagueBalloonBee.DisplayName: Plague Bee
 	VoidBarrierBurst.DisplayName: Void Barrier
 	VoidDarkEnergy.DisplayName: Dark Energy
@@ -11994,6 +11995,7 @@ CrabulonMeat: {
 }
 
 FullFandomRefontes: {
+	ShardofAntumbra.Tooltip: Stealth strikes leave homing stars in their wake
 	ProfanedPartisan.Tooltip:
 		'''
 		Fires an unholy spear that explodes on death

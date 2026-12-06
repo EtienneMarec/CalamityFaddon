@@ -2335,6 +2335,15 @@ Lot du 04/12 (114) : Flame Cube, Exo Box, Plague Station
       ennemi puis visent les ennemis proches. Infobulle de la page
 - [ ] Calamity++ : Profaned Partisan de Calamity 2.2.2, inchangée
 
+## 186. Lot du 06/12 (161) : Shard of Antumbra, version 2.0.1.005 en Full Fandom
+
+`/wikigive Shard of Antumbra 50`
+
+- [ ] Full Fandom : javelots consommables (pile de 9999) lancés loin avant de retomber, traversent tout en perdant la
+      moitié de leurs dégâts à chaque ennemi, un sur deux retombe en objet ; frappe furtive (150 %) : sème des étoiles
+      qui avancent lentement puis visent les ennemis. Infobulle de la page
+- [ ] Calamity++ : Shard of Antumbra de Calamity 2.2.2, inchangé
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (04/12) **Giant Plantera Bulb en double** : Calamity 2.2.2 en a déjà une (tuile `GiantPlanteraBulb`, 5 × 5, qui
