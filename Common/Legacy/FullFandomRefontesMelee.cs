@@ -23,6 +23,10 @@ namespace CalamityFandom.Common.Legacy
     /// - Wiki : Depth Crusher.txt — marteau (70 %) qu'on balance, Crush Depth 3 s ; clic droit : sans casser les murs.
     /// Lot du 06/12 (169) :
     /// - Wiki : Basher.txt — épée qu'on balance (plus de projectile tenu ni de clic droit), Irradiated 5 s.
+    /// Lot du 06/12 (170) :
+    /// - Wiki : Fallen Paladin_s Hammer.txt — marteau-boomerang à courte portée qui traverse les blocs, Brimstone Flames 4 s,
+    ///   petite explosion (On Fire! 3 s) à chaque coup.
+    /// - Wiki : Galaxy Smasher.txt — marteau-boomerang très rapide, God Slayer Inferno 8 s et 5 lasers Nebula à chaque coup.
     /// </summary>
     public class FullFandomRefontesMelee : GlobalItem
     {
@@ -30,7 +34,8 @@ namespace CalamityFandom.Common.Legacy
 
         public override bool AppliesToEntity(Item entity, bool lateInstantiation) =>
             FandomMode.IsFull && (entity.type == ModContent.ItemType<AbyssBlade>() || entity.type == ModContent.ItemType<DepthCrusher>()
-            || entity.type == ModContent.ItemType<Basher>());
+            || entity.type == ModContent.ItemType<Basher>() || entity.type == ModContent.ItemType<FallenPaladinsHammer>()
+            || entity.type == ModContent.ItemType<GalaxySmasher>());
 
         /// <summary>Épée ou outil qu'on balance (2.0.1.005) à la place d'une arme lancée ou tenue.</summary>
         private static void Swing(Item item)
@@ -64,6 +69,10 @@ namespace CalamityFandom.Common.Legacy
                 item.DamageType = DamageClass.Melee;
                 item.scale = 1.05f;
             }
+            else if (item.type == ModContent.ItemType<FallenPaladinsHammer>())
+                item.shoot = ModContent.ProjectileType<LegacyFallenPaladinsHammer>();
+            else if (item.type == ModContent.ItemType<GalaxySmasher>())
+                item.shoot = ModContent.ProjectileType<LegacyGalaxySmasher>();
         }
 
         // Depth Crusher : clic droit pour frapper sans casser les murs
@@ -88,12 +97,14 @@ namespace CalamityFandom.Common.Legacy
 
         public override void MeleeEffects(Item item, Player player, Rectangle hitbox)
         {
-            if (item.type != ModContent.ItemType<Basher>() && Main.rand.NextBool(3))
+            if ((item.type == ModContent.ItemType<AbyssBlade>() || item.type == ModContent.ItemType<DepthCrusher>()) && Main.rand.NextBool(3))
                 Dust.NewDust(hitbox.TopLeft(), hitbox.Width, hitbox.Height, 33);
         }
 
         public override void OnHitNPC(Item item, Player player, NPC target, NPC.HitInfo hit, int damageDone)
         {
+            if (item.type == ModContent.ItemType<FallenPaladinsHammer>() || item.type == ModContent.ItemType<GalaxySmasher>())
+                return;
             if (item.type == ModContent.ItemType<Basher>())
                 target.AddBuff(ModContent.BuffType<CalamityMod.Buffs.StatDebuffs.Irradiated>(), 300);
             else
@@ -102,7 +113,7 @@ namespace CalamityFandom.Common.Legacy
 
         public override void OnHitPvp(Item item, Player player, Player target, Player.HurtInfo hurtInfo)
         {
-            if (item.type != ModContent.ItemType<Basher>())
+            if (item.type == ModContent.ItemType<AbyssBlade>() || item.type == ModContent.ItemType<DepthCrusher>())
                 target.AddBuff(ModContent.BuffType<CrushDepth>(), item.type == ModContent.ItemType<AbyssBlade>() ? 300 : 180);
         }
 

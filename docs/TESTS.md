@@ -2425,6 +2425,16 @@ Lot du 04/12 (114) : Flame Cube, Exo Box, Plague Station
       Irradiated 5 s au toucher ; aucun projectile tenu n'apparaît en la tenant. Infobulle de la page
 - [ ] Calamity++ : Basher de Calamity 2.2.2, inchangé
 
+## 195. Lot du 06/12 (170) : Fallen Paladin's Hammer et Galaxy Smasher, versions 2.0.1.005 en Full Fandom
+
+`/wikigive Fallen Paladin's Hammer, Galaxy Smasher`
+
+- [ ] Full Fandom : Fallen Paladin's Hammer = marteau lancé en rafale qui tourne, traverse blocs et ennemis et revient
+      vite (courte portée) ; à chaque coup Brimstone Flames et petite explosion de feu (On Fire!) ; infobulle de la page
+- [ ] Full Fandom : Galaxy Smasher = marteau violet (ancien sprite) très rapide, même trajet ; à chaque coup God Slayer
+      Inferno, gerbe de poussière violette, explosion sonore et 5 lasers qui convergent sur la cible ; infobulle de la page
+- [ ] Calamity++ : les deux marteaux de Calamity 2.2.2, inchangés
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (04/12) **Giant Plantera Bulb en double** : Calamity 2.2.2 en a déjà une (tuile `GiantPlanteraBulb`, 5 × 5, qui

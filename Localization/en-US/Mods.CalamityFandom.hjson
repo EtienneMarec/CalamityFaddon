@@ -7541,6 +7541,8 @@ Projectiles: {
 	LegacyEclipsesSmall.DisplayName: Eclipse's Small
 	LegacyDynamicPursuer.DisplayName: Dynamic Pursuer
 	LegacyDepthOrb.DisplayName: Depth Trident
+	LegacyFallenPaladinsHammer.DisplayName: Fallen Paladin's Hammer
+	LegacyGalaxySmasher.DisplayName: Galaxy Smasher
 	PlagueBalloonBee.DisplayName: Plague Bee
 	VoidBarrierBurst.DisplayName: Void Barrier
 	VoidDarkEnergy.DisplayName: Dark Energy
@@ -12010,6 +12012,8 @@ CrabulonMeat: {
 }
 
 FullFandomRefontes: {
+	FallenPaladinsHammer.Tooltip: Explodes on enemy hits
+	GalaxySmasher.Tooltip: Explodes and summons death lasers on enemy hits
 	Basher.Tooltip: Inflicts irradiated on enemy hits
 	AbyssBlade.Tooltip:
 		'''

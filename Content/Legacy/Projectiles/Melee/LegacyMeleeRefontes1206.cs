@@ -3,6 +3,7 @@
 // SPDX-FileCopyrightText: 2026 Etienne Marec (adaptation)
 // SPDX-License-Identifier: LicenseRef-Calamity
 using System;
+using CalamityMod;
 using CalamityMod.Buffs.DamageOverTime;
 using Microsoft.Xna.Framework;
 using Microsoft.Xna.Framework.Graphics;
@@ -13,7 +14,7 @@ using Terraria.ModLoader;
 
 namespace CalamityFandom.Content.Legacy.Projectiles.Melee
 {
-    // Projectiles de 2.0.1.005 des armes de mêlée que Calamity a refaites depuis (lot du 06/12, 168 ; Full Fandom,
+    // Projectiles de 2.0.1.005 des armes de mêlée que Calamity a refaites depuis (lots du 06/12, 168 et suivants ; Full Fandom,
     // Common/Legacy/FullFandomRefontesMelee.cs).
 
     /// <summary>
@@ -77,5 +78,257 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
         }
 
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(ModContent.BuffType<CrushDepth>(), 120);
+    }
+
+    /// <summary>
+    /// Marteaux-boomerangs de 2.0.1.005 (FallenPaladinsHammerProj, GalaxySmasherHammer ; refaits) : tournent, traversent les
+    /// blocs et les ennemis, reviennent au joueur après un temps fixe (accélération 3,2, disparaissent à plus de 3000 px).
+    /// </summary>
+    public abstract class LegacyReturningHammer : ModProjectile
+    {
+        protected abstract float ReboundTime { get; }
+        protected abstract float ReturnSpeed { get; }
+        protected abstract float RotationIncrement { get; }
+
+        public override void AI()
+        {
+            if (Projectile.soundDelay == 0)
+            {
+                Projectile.soundDelay = 8;
+                SoundEngine.PlaySound(SoundID.Item7, Projectile.position);
+            }
+            if (Projectile.ai[0] == 0f)
+            {
+                if (++Projectile.ai[1] >= ReboundTime)
+                {
+                    Projectile.ai[0] = 1f;
+                    Projectile.ai[1] = 0f;
+                    Projectile.netUpdate = true;
+                }
+            }
+            else
+            {
+                Player owner = Main.player[Projectile.owner];
+                Vector2 toPlayer = owner.Center - Projectile.Center;
+                float distance = toPlayer.Length();
+                if (distance > 3000f)
+                {
+                    Projectile.Kill();
+                    return;
+                }
+                Vector2 ideal = toPlayer * (ReturnSpeed / Math.Max(distance, 1f));
+                const float acceleration = 3.2f;
+                if (Projectile.velocity.X < ideal.X)
+                    Projectile.velocity.X += Projectile.velocity.X < 0f && ideal.X > 0f ? 2f * acceleration : acceleration;
+                else if (Projectile.velocity.X > ideal.X)
+                    Projectile.velocity.X -= Projectile.velocity.X > 0f && ideal.X < 0f ? 2f * acceleration : acceleration;
+                if (Projectile.velocity.Y < ideal.Y)
+                    Projectile.velocity.Y += Projectile.velocity.Y < 0f && ideal.Y > 0f ? 2f * acceleration : acceleration;
+                else if (Projectile.velocity.Y > ideal.Y)
+                    Projectile.velocity.Y -= Projectile.velocity.Y > 0f && ideal.Y < 0f ? 2f * acceleration : acceleration;
+                if (Main.myPlayer == Projectile.owner && Projectile.Hitbox.Intersects(owner.Hitbox))
+                    Projectile.Kill();
+            }
+            Projectile.rotation += RotationIncrement;
+            Effects();
+        }
+
+        protected virtual void Effects()
+        {
+        }
+    }
+
+    /// <summary>
+    /// Fallen Paladin's Hammer (FallenPaladinsHammerProj de 2.0.1.005) : revient après 30 mises à jour ; Brimstone Flames 4 s
+    /// et petite explosion (FuckYou de Calamity, mêmes dégâts, On Fire! 3 s comme en 2.0.1.005) à chaque coup. Sprite de l'arme.
+    /// </summary>
+    public class LegacyFallenPaladinsHammer : LegacyReturningHammer
+    {
+        public override string Texture => "CalamityMod/Items/Weapons/Melee/FallenPaladinsHammer";
+        protected override float ReboundTime => 30f;
+        protected override float ReturnSpeed => 16f;
+        protected override float RotationIncrement => 0.5f;
+
+        public override void SetStaticDefaults()
+        {
+            ProjectileID.Sets.TrailCacheLength[Type] = 10;
+            ProjectileID.Sets.TrailingMode[Type] = 0;
+        }
+
+        public override void SetDefaults()
+        {
+            Projectile.width = 62;
+            Projectile.height = 62;
+            Projectile.friendly = true;
+            Projectile.DamageType = DamageClass.MeleeNoSpeed;
+            Projectile.tileCollide = false;
+            Projectile.penetrate = -1;
+            Projectile.extraUpdates = 2;
+        }
+
+        protected override void Effects() => Lighting.AddLight(Projectile.Center, 0.35f, 0.35f, 0f);
+
+        public override Color? GetAlpha(Color lightColor) => new Color(250, 250, 250, 50);
+
+        public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone)
+        {
+            target.AddBuff(ModContent.BuffType<BrimstoneFlames>(), 240);
+            Explode();
+        }
+
+        public override void OnHitPlayer(Player target, Player.HurtInfo info)
+        {
+            target.AddBuff(ModContent.BuffType<BrimstoneFlames>(), 240);
+            Explode();
+        }
+
+        private void Explode()
+        {
+            if (Projectile.owner != Main.myPlayer)
+                return;
+            Projectile explosion = Projectile.NewProjectileDirect(Projectile.GetSource_FromThis(), Projectile.Center, Vector2.Zero, ModContent.ProjectileType<CalamityMod.Projectiles.Typeless.FuckYou>(),
+                Projectile.damage, Projectile.knockBack, Projectile.owner, 0f, 0.85f + Main.rand.NextFloat() * 1.15f);
+            explosion.DamageType = DamageClass.MeleeNoSpeed;
+            explosion.GetGlobalProjectile<LegacyHitDebuffs>().Add(BuffID.OnFire, 180);
+        }
+
+        public override bool PreDraw(ref Color lightColor)
+        {
+            CalamityUtils.DrawAfterimagesCentered(Projectile, ProjectileID.Sets.TrailingMode[Type], lightColor, 1);
+            return false;
+        }
+    }
+
+    /// <summary>
+    /// Galaxy Smasher (GalaxySmasherHammer de 2.0.1.005) : très rapide (3 mises à jour de plus), revient après 26 ; à chaque
+    /// coup, God Slayer Inferno 8 s (page ; 4 s dans le code), explosion de poussière violette et 5 lasers Nebula (page ; 3
+    /// dans le code) à 20 % des dégâts qui convergent sur la cible (On Fire! 3 s, Frostburn 1,5 s comme en 2.0.1.005). Ancien
+    /// sprite de l'arme.
+    /// </summary>
+    public class LegacyGalaxySmasher : LegacyReturningHammer
+    {
+        protected override float ReboundTime => 26f;
+        protected override float ReturnSpeed => 18f;
+        protected override float RotationIncrement => 0.22f;
+
+        public override void SetStaticDefaults()
+        {
+            ProjectileID.Sets.TrailCacheLength[Type] = 8;
+            ProjectileID.Sets.TrailingMode[Type] = 1;
+        }
+
+        public override void SetDefaults()
+        {
+            Projectile.width = 62;
+            Projectile.height = 62;
+            Projectile.friendly = true;
+            Projectile.DamageType = DamageClass.MeleeNoSpeed;
+            Projectile.ignoreWater = true;
+            Projectile.tileCollide = false;
+            Projectile.penetrate = -1;
+            Projectile.extraUpdates = 3;
+            Projectile.timeLeft = 240;
+            Projectile.usesLocalNPCImmunity = true;
+            Projectile.localNPCHitCooldown = 8;
+        }
+
+        protected override void Effects()
+        {
+            DrawOffsetX = -12;
+            DrawOriginOffsetY = -5;
+            for (int i = 0; i < 2; i++)
+            {
+                Dust d = Dust.NewDustDirect(Projectile.position, Projectile.width, Projectile.height, Main.rand.NextBool(6) ? 112 : 173);
+                d.noGravity = true;
+                d.velocity = Vector2.Zero;
+                d.scale = 0.8f + Main.rand.NextFloat(0.6f);
+            }
+        }
+
+        public override bool PreDraw(ref Color lightColor)
+        {
+            CalamityUtils.DrawAfterimagesCentered(Projectile, ProjectileID.Sets.TrailingMode[Type], lightColor, 1);
+            return false;
+        }
+
+        public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone)
+        {
+            target.AddBuff(ModContent.BuffType<GodSlayerInferno>(), 480);
+            Strike(target.Center);
+        }
+
+        public override void OnHitPlayer(Player target, Player.HurtInfo info)
+        {
+            target.AddBuff(ModContent.BuffType<GodSlayerInferno>(), 480);
+            Strike(target.Center);
+        }
+
+        private void Strike(Vector2 targetPos)
+        {
+            Vector2 corner = targetPos - new Vector2(6f);
+            int sets = Main.rand.Next(5, 8);
+            for (int i = 0; i < sets; i++)
+            {
+                Dust orb = Dust.NewDustDirect(corner, 12, 12, 112);
+                orb.noGravity = true;
+                orb.velocity *= 4f;
+                orb.scale = 1.2f + Main.rand.NextFloat(1f);
+                for (int j = 0; j < 6; j++)
+                {
+                    Dust sparkle = Dust.NewDustDirect(corner, 12, 12, 173);
+                    sparkle.noGravity = true;
+                    sparkle.velocity = Main.rand.NextVector2Unit() * Main.rand.NextFloat(10f, 18f);
+                    sparkle.scale = 0.8f + Main.rand.NextFloat(1.1f);
+                }
+            }
+            SoundEngine.PlaySound(SoundID.Item14, Projectile.position);
+            if (Projectile.owner != Main.myPlayer)
+                return;
+            for (int i = 0; i < 5; i++)
+            {
+                Vector2 direction = Main.rand.NextVector2Unit();
+                Projectile laser = Projectile.NewProjectileDirect(Projectile.GetSource_FromThis(), targetPos + direction * Main.rand.NextFloat(260f, 270f), direction * -Main.rand.NextFloat(15f, 18f),
+                    ModContent.ProjectileType<CalamityMod.Projectiles.Melee.NebulaShot>(), (int)(0.2f * Projectile.damage), 2.5f, Projectile.owner);
+                laser.DamageType = DamageClass.MeleeNoSpeed;
+                laser.tileCollide = false;
+                laser.timeLeft = 30;
+                laser.GetGlobalProjectile<LegacyHitDebuffs>().Add(BuffID.OnFire, 180).Add(BuffID.Frostburn, 90);
+            }
+        }
+    }
+
+    /// <summary>
+    /// Débuffs de 2.0.1.005 ajoutés aux projectiles de Calamity réutilisés qui ne les infligent plus (explosion FuckYou,
+    /// lasers NebulaShot), seulement quand nos armes de 2.0.1.005 les lancent.
+    /// </summary>
+    public class LegacyHitDebuffs : GlobalProjectile
+    {
+        private System.Collections.Generic.List<(int buff, int time)> buffs;
+
+        public override bool InstancePerEntity => true;
+
+        public override bool AppliesToEntity(Projectile entity, bool lateInstantiation) =>
+            entity.type == ModContent.ProjectileType<CalamityMod.Projectiles.Typeless.FuckYou>()
+            || entity.type == ModContent.ProjectileType<CalamityMod.Projectiles.Melee.NebulaShot>();
+
+        public LegacyHitDebuffs Add(int buff, int time)
+        {
+            (buffs ??= new()).Add((buff, time));
+            return this;
+        }
+
+        public override void OnHitNPC(Projectile projectile, NPC target, NPC.HitInfo hit, int damageDone)
+        {
+            if (buffs != null)
+                foreach (var (buff, time) in buffs)
+                    target.AddBuff(buff, time);
+        }
+
+        public override void OnHitPlayer(Projectile projectile, Player target, Player.HurtInfo info)
+        {
+            if (buffs != null)
+                foreach (var (buff, time) in buffs)
+                    target.AddBuff(buff, time);
+        }
     }
 }

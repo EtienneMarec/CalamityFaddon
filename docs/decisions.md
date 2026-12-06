@@ -4294,6 +4294,18 @@ décrit l'épée de 2.0.1.005 : balancée, Irradiated 5 s, mêlée ordinaire (Ca
   (`CalamityPlayer.PostUpdateMiscEffects`) : on en compte un plus tôt (`PostUpdateEquips`) pour qu'il ne vienne pas.
 - Grand Dad (même mécanisme) : page historique (« was », absent de 2.0.1.005), laissé de côté.
 
+### Lot du 06/12 (170) : Fallen Paladin's Hammer et Galaxy Smasher, versions 2.0.1.005 en Full Fandom (`Common/Legacy/FullFandomRefontesMelee.cs`)
+
+Calamity (2.0.3.001 et après) en a fait des marteaux lourds qui ralentissent et invoquent un marteau spectral ; les
+pages décrivent les marteaux-boomerangs de 2.0.1.005 (projectiles portés, base commune `LegacyReturningHammer`).
+
+- [choix] Galaxy Smasher : 5 lasers et God Slayer Inferno 8 s (page) au lieu de 3 et 4 s (code de 2.0.1.005).
+- [technique] Explosion (`FuckYou`) et lasers (`NebulaShot`) : projectiles actuels de Calamity, qui n'infligent plus les
+  débuffs de 2.0.1.005 (On Fire! 3 s ; On Fire! 3 s et Frostburn 1,5 s) : ajoutés par `LegacyHitDebuffs` quand nos
+  marteaux les lancent. Les lasers actuels infligent en plus God Slayer Inferno 1,5 s (gardé, sans effet face aux 8 s
+  du marteau).
+- [technique] Fallen Paladin's Hammer : sprite de Calamity (inchangé) ; Galaxy Smasher : ancien sprite (changé depuis).
+
 ### Antlion Bar (03/12)
 
 - [choix] La page dit « 25 Antlion Ore au Glass Kiln » mais aucun registre ne contient la recette : ajoutée à notre wiki

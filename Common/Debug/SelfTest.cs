@@ -1761,6 +1761,12 @@ namespace CalamityFandom.Common.Debug
             Item basher = ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Melee.Basher>()];
             Expect(Common.Config.FandomMode.IsFull == (!basher.noMelee && basher.shoot == ProjectileID.None && basher.useStyle == ItemUseStyleID.Swing),
                 "Refontes (lot 169) : Basher de 2.0.1.005 en Full Fandom seulement");
+            // Lot 170 (06/12) : Fallen Paladin's Hammer et Galaxy Smasher de 2.0.1.005 en Full Fandom seulement
+            Expect(Common.Config.FandomMode.IsFull == (ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Melee.FallenPaladinsHammer>()].shoot
+                    == ModContent.ProjectileType<Content.Legacy.Projectiles.Melee.LegacyFallenPaladinsHammer>())
+                && Common.Config.FandomMode.IsFull == (ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Melee.GalaxySmasher>()].shoot
+                    == ModContent.ProjectileType<Content.Legacy.Projectiles.Melee.LegacyGalaxySmasher>()),
+                "Refontes (lot 170) : Fallen Paladin's Hammer et Galaxy Smasher de 2.0.1.005 en Full Fandom seulement");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");
