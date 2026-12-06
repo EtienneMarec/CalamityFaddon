@@ -92,6 +92,8 @@ python tools/miraheze_sync.py status # hors ligne : ce qui a changé depuis le d
 python tools/miraheze_sync.py pages  # envoie les pages changées (mot de passe de bot : miraheze/bot.json, jamais commité)
 python tools/miraheze_sync.py files  # envoie les sprites (WebP du Fandom convertis en vrais PNG/GIF) ; --workers 3 : trois à la fois ;
                                      # --max-mb 8 (défaut) : plus gros fichiers signalés, pas envoyés (Miraheze coupe la connexion)
+                                     # (GIF trop gros : réduits jusqu'à passer, --max-mb 16 conseillé ; noms en « .exe. »,
+                                     # refusés par Miraheze : envoyés en « exe. » et l'ancien titre redirige, fait par l'export)
 python tools/miraheze_sync.py functions  # fonctions {{#...}} des pages absentes du wiki (extension manquante)
 ```
 
