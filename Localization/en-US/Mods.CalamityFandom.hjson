@@ -7564,6 +7564,10 @@ Projectiles: {
 	LegacyWhiterainBlah.DisplayName: Rain
 	LegacyCrescentMoonFlail.DisplayName: Crescent Moon Flail
 	LegacyCrescentMoonProj.DisplayName: Crescent
+	LegacyExcelsusMain.DisplayName: Excelsus Main Blade
+	LegacyExcelsusBlue.DisplayName: Excelsus Blue Blade
+	LegacyExcelsusPink.DisplayName: Excelsus Pink Blade
+	LegacyLaserFountain.DisplayName: Fountain
 	PlagueBalloonBee.DisplayName: Plague Bee
 	VoidBarrierBurst.DisplayName: Void Barrier
 	VoidDarkEnergy.DisplayName: Dark Energy
@@ -12033,6 +12037,11 @@ CrabulonMeat: {
 }
 
 FullFandomRefontes: {
+	MawOfInfinity.Tooltip:
+		'''
+		Fires a spread of spinning blades
+		Summons laser fountains on hit
+		'''
 	CrescentMoon.Tooltip:
 		'''
 		People wanted the moon, let's bring the moon to them.

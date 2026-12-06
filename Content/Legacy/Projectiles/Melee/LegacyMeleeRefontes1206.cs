@@ -1318,4 +1318,145 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
 
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(ModContent.BuffType<Nightwither>(), 180);
     }
+
+    /// <summary>
+    /// Lames tournoyantes de l'Excelsus (ExcelsusMain / Blue / Pink de 2.0.1.005, retirées) : accélèrent jusqu'à une vitesse
+    /// propre à chaque couleur, 3 ennemis ; au premier coup ou sur un bloc, ralentissent et s'effacent (85 images). Anciens
+    /// sprites et halos.
+    /// </summary>
+    public abstract class LegacyExcelsusBlade : ModProjectile
+    {
+        protected abstract float MaxSpeed { get; }
+        protected abstract int DustType();
+        protected abstract void Debuffs(NPC target);
+
+        public override void SetDefaults()
+        {
+            Projectile.width = Projectile.height = 34;
+            Projectile.friendly = true;
+            Projectile.DamageType = DamageClass.Melee;
+            Projectile.ignoreWater = true;
+            Projectile.penetrate = 3;
+            Projectile.timeLeft = 300;
+            Projectile.alpha = 100;
+            Projectile.usesLocalNPCImmunity = true;
+            Projectile.localNPCHitCooldown = 10;
+        }
+
+        private float Speed => Math.Abs(Projectile.velocity.X) + Math.Abs(Projectile.velocity.Y);
+
+        public override void AI()
+        {
+            if (Speed < MaxSpeed && Projectile.timeLeft > 85)
+                Projectile.velocity *= 1.05f;
+            if (Speed > 0f && Projectile.timeLeft <= 85)
+                Projectile.velocity *= 0.98f;
+            Projectile.rotation += Speed * 0.02f;
+            if (Main.rand.NextBool(8))
+                Dust.NewDust(Projectile.position + Projectile.velocity, Projectile.width, Projectile.height, DustType(), Projectile.velocity.X * 0.5f, Projectile.velocity.Y * 0.5f);
+        }
+
+        public override bool OnTileCollide(Vector2 oldVelocity)
+        {
+            Projectile.tileCollide = false;
+            if (Projectile.timeLeft > 85)
+                Projectile.timeLeft = 85;
+            return false;
+        }
+
+        private Color FadeColor(Color full)
+        {
+            if (Projectile.timeLeft >= 85)
+                return full;
+            byte b = (byte)(Projectile.timeLeft * 3);
+            return new Color(b, b, b, (byte)(100f * (b / 255f)));
+        }
+
+        public override Color? GetAlpha(Color lightColor) => FadeColor(default);
+
+        public override bool PreDraw(ref Color lightColor)
+        {
+            Texture2D tex = Terraria.GameContent.TextureAssets.Projectile[Type].Value;
+            Main.EntitySpriteDraw(tex, Projectile.Center - Main.screenPosition, null, Projectile.GetAlpha(lightColor), Projectile.rotation, tex.Size() / 2f, Projectile.scale, SpriteEffects.None, 0);
+            return false;
+        }
+
+        public override void PostDraw(Color lightColor)
+        {
+            Texture2D glow = ModContent.Request<Texture2D>(Texture + "Glow").Value;
+            Main.EntitySpriteDraw(glow, Projectile.Center - Main.screenPosition, null, FadeColor(new Color(255, 255, 255, 100)), Projectile.rotation, new Vector2(39f, 46f), Projectile.scale, SpriteEffects.None, 0);
+        }
+
+        public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone)
+        {
+            if (Projectile.timeLeft > 85)
+                Projectile.timeLeft = 85;
+            Debuffs(target);
+        }
+    }
+
+    /// <summary>Lame principale : vitesse 20, On Fire! 3 s et Frostburn 1,5 s.</summary>
+    public class LegacyExcelsusMain : LegacyExcelsusBlade
+    {
+        protected override float MaxSpeed => 20f;
+        protected override int DustType() => Main.rand.NextBool(3) ? 56 : 242;
+        protected override void Debuffs(NPC target)
+        {
+            target.AddBuff(BuffID.OnFire, 180);
+            target.AddBuff(BuffID.Frostburn, 90);
+        }
+    }
+
+    /// <summary>Lame bleue : vitesse 16, Frostburn 3 s.</summary>
+    public class LegacyExcelsusBlue : LegacyExcelsusBlade
+    {
+        protected override float MaxSpeed => 16f;
+        protected override int DustType() => 56;
+        protected override void Debuffs(NPC target) => target.AddBuff(BuffID.Frostburn, 180);
+    }
+
+    /// <summary>Lame rose : vitesse 24, On Fire! 4 s.</summary>
+    public class LegacyExcelsusPink : LegacyExcelsusBlade
+    {
+        protected override float MaxSpeed => 24f;
+        protected override int DustType() => 242;
+        protected override void Debuffs(NPC target) => target.AddBuff(BuffID.OnFire, 240);
+    }
+
+    /// <summary>
+    /// Fontaine de lasers de l'Excelsus (LaserFountain de 2.0.1.005) : invisible, 1 s ; toutes les 12 images, un laser Nebula
+    /// (350 dégâts de base modifiés par les bonus de mêlée, trajectoire en flèche) jaillit vers le haut, cinq en tout.
+    /// </summary>
+    public class LegacyLaserFountain : ModProjectile
+    {
+        public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
+        public const int LaserBaseDamage = 350;
+
+        public override void SetDefaults()
+        {
+            Projectile.width = Projectile.height = 4;
+            Projectile.alpha = 255;
+            Projectile.penetrate = -1;
+            Projectile.tileCollide = false;
+            Projectile.timeLeft = 60;
+            Projectile.DamageType = DamageClass.Melee;
+        }
+
+        public override void AI()
+        {
+            if (++Projectile.localAI[0] < 12f)
+                return;
+            Projectile.localAI[0] = 0f;
+            if (Projectile.owner != Main.myPlayer)
+                return;
+            int damage = (int)Main.player[Projectile.owner].GetTotalDamage<MeleeDamageClass>().ApplyTo(LaserBaseDamage);
+            Vector2 velocity = new(Main.rand.Next(-15, 15), Main.rand.Next(-20, -10));
+            int p = Projectile.NewProjectile(Projectile.GetSource_FromThis(), Projectile.Center, velocity, ModContent.ProjectileType<CalamityMod.Projectiles.Melee.NebulaShot>(), damage, Projectile.knockBack, Projectile.owner);
+            if (p.WithinBounds(Main.maxProjectiles))
+            {
+                Main.projectile[p].DamageType = DamageClass.Melee;
+                Main.projectile[p].aiStyle = ProjAIStyleID.Arrow;
+            }
+        }
+    }
 }

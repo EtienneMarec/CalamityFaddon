@@ -4387,6 +4387,15 @@ pages décrivent les marteaux-boomerangs de 2.0.1.005 (projectiles portés, base
   `FullFandomRefontesMeleePlayer`, perdus aussi à la mort ; un autel sur trois en Hardmode via `FullFandomEvilSmasherAltar`).
   [choix] Le sacrifice du Pwnhammer de 2.2.2 reste possible en Full Fandom (la page ne l'interdit pas, et il ne gêne pas).
 
+### Lot du 06/12 (178) : Excelsus, version 2.0.1.005 en Full Fandom (`Common/Legacy/FullFandomRefontesMelee.cs`)
+
+- Calamity l'a renommée Maw of Infinity et en a fait une épée tenue (God Slayer Inferno) ; page : épée balancée qui lance
+  trois lames tournoyantes et fait jaillir une fontaine de cinq lasers sur l'ennemi frappé = code de 2.0.1.005 porté
+  (`LegacyExcelsusMain/Blue/Pink` avec anciens sprites et halos, `LegacyLaserFountain` qui tire des NebulaShot de Calamity).
+- [choix] Débuffs de l'infobox (= code : On Fire! 3 s / Frostburn 1,5 s pour la lame principale, Frostburn 3 s pour la
+  bleue, On Fire! 4 s pour la rose) plutôt que la prose (« Frostburn pendant 10 s » pour tous). Lasers à 350 dégâts de base
+  avec bonus de mêlée (code).
+
 ### Antlion Bar (03/12)
 
 - [choix] La page dit « 25 Antlion Ore au Glass Kiln » mais aucun registre ne contient la recette : ajoutée à notre wiki

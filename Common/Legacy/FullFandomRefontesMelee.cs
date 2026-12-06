@@ -58,6 +58,9 @@ namespace CalamityFandom.Common.Legacy
     /// - Wiki : Crescent Moon.txt — fléau de 2.0.1.005 qui laisse des lunes chercheuses (40 % des dégâts).
     /// - Wiki : Evil Smasher.txt — marteau-épée balancé (plus d'arme tenue) : +10 % de dégâts, vitesse et recul par ennemi tué
     ///   (10 fois au plus), perdu en changeant d'objet, -1 quand on est touché ; tombe d'un autel démoniaque sur trois.
+    /// Lot du 06/12 (178) :
+    /// - Wiki : Excelsus.txt — épée balancée (plus d'épée tenue) qui lance trois lames tournoyantes (principale, bleue, rose)
+    ///   et fait jaillir une fontaine de cinq lasers sur l'ennemi frappé (MawOfInfinity chez Calamity).
     /// </summary>
     public class FullFandomRefontesMelee : GlobalItem
     {
@@ -72,7 +75,8 @@ namespace CalamityFandom.Common.Legacy
             || IsOathblade(entity.type) || entity.type == ModContent.ItemType<GildedProboscis>()
             || entity.type == ModContent.ItemType<InsidiousImpaler>() || entity.type == ModContent.ItemType<Lacerator>()
             || entity.type == ModContent.ItemType<GreatswordofJudgement>() || entity.type == ModContent.ItemType<Orderbringer>()
-            || entity.type == ModContent.ItemType<CrescentMoon>() || entity.type == ModContent.ItemType<EvilSmasher>());
+            || entity.type == ModContent.ItemType<CrescentMoon>() || entity.type == ModContent.ItemType<EvilSmasher>()
+            || entity.type == ModContent.ItemType<MawOfInfinity>());
 
         public const int EvilSmasherMaxBoost = 10;
 
@@ -153,6 +157,12 @@ namespace CalamityFandom.Common.Legacy
             }
             else if (item.type == ModContent.ItemType<Lacerator>())
                 item.shoot = ModContent.ProjectileType<LegacyLaceratorYoyo>();
+            else if (item.type == ModContent.ItemType<MawOfInfinity>())
+            {
+                Swing(item);
+                item.shoot = ModContent.ProjectileType<LegacyExcelsusMain>();
+                item.shootSpeed = 12f;
+            }
             else if (item.type == ModContent.ItemType<CrescentMoon>())
                 item.shoot = ModContent.ProjectileType<LegacyCrescentMoonFlail>();
             else if (item.type == ModContent.ItemType<EvilSmasher>())
@@ -229,6 +239,14 @@ namespace CalamityFandom.Common.Legacy
                     DevilsPitchforks(item, player, source, damage, knockback);
                 return false;
             }
+            // Excelsus : trois lames (principale, bleue, rose) à vitesse légèrement aléatoire
+            if (item.type == ModContent.ItemType<MawOfInfinity>())
+            {
+                int[] blades = [ModContent.ProjectileType<LegacyExcelsusMain>(), ModContent.ProjectileType<LegacyExcelsusBlue>(), ModContent.ProjectileType<LegacyExcelsusPink>()];
+                foreach (int blade in blades)
+                    Projectile.NewProjectile(source, position, velocity + new Vector2(Main.rand.NextFloat(-1.5f, 1.5f), Main.rand.NextFloat(-1.5f, 1.5f)), blade, damage, knockback, player.whoAmI);
+                return false;
+            }
             // Insidious Impaler : la lance (le Shoot de l'arme actuelle lance le harpon de 2.2.2) ; Greatswords : le Shoot des
             // armes actuelles ne tire rien (leurs vagues partent pendant le coup)
             if (item.type == ModContent.ItemType<InsidiousImpaler>() || item.type == ModContent.ItemType<GreatswordofJudgement>()
@@ -272,6 +290,8 @@ namespace CalamityFandom.Common.Legacy
 
         public override void OnHitNPC(Item item, Player player, NPC target, NPC.HitInfo hit, int damageDone)
         {
+            if (item.type == ModContent.ItemType<MawOfInfinity>() && player.whoAmI == Main.myPlayer)
+                Projectile.NewProjectile(player.GetSource_ItemUse(item), target.Center, Vector2.Zero, ModContent.ProjectileType<LegacyLaserFountain>(), 0, 0f, player.whoAmI);
             if (item.type == ModContent.ItemType<EvilSmasher>() && target.life <= 0)
             {
                 var modPlayer = player.GetModPlayer<FullFandomRefontesMeleePlayer>();
@@ -342,6 +362,8 @@ namespace CalamityFandom.Common.Legacy
                 MantisExplosion(item, player, target.Center);
             if (item.type == ModContent.ItemType<Greentide>())
                 GreentideTeeth(item, player, 4);
+            if (item.type == ModContent.ItemType<MawOfInfinity>() && player.whoAmI == Main.myPlayer)
+                Projectile.NewProjectile(player.GetSource_ItemUse(item), target.Center, Vector2.Zero, ModContent.ProjectileType<LegacyLaserFountain>(), 0, 0f, player.whoAmI);
             // Oathblades : Shadowflame (débuff de Calamity pour les joueurs) et On Fire! (pas de coup critique en JcJ dans 1.4.4)
             if (IsOathblade(item.type))
             {
@@ -620,6 +642,7 @@ namespace CalamityFandom.Common.Legacy
             CalamityMod.Systems.Collections.CalamityItemSets.ExtraDebuffTooltip_Enemy[ModContent.ItemType<InsidiousImpaler>()] = [ModContent.BuffType<SulphuricPoisoning>(), BuffID.Venom];
             CalamityMod.Systems.Collections.CalamityItemSets.ExtraDebuffTooltip_Enemy[ModContent.ItemType<Lacerator>()] = [];
             CalamityMod.Systems.Collections.CalamityItemSets.ExtraDebuffTooltip_Enemy[ModContent.ItemType<Orderbringer>()] = [];
+            CalamityMod.Systems.Collections.CalamityItemSets.ExtraDebuffTooltip_Enemy[ModContent.ItemType<MawOfInfinity>()] = [BuffID.OnFire, BuffID.Frostburn];
             foreach (int oath in new[] { ModContent.ItemType<ForbiddenOathblade>(), ModContent.ItemType<ExaltedOathblade>(), ModContent.ItemType<DevilsDevastation>() })
                 CalamityMod.Systems.Collections.CalamityItemSets.ExtraDebuffTooltip_Enemy[oath] = [BuffID.OnFire, BuffID.ShadowFlame];
         }

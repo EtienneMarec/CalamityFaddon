@@ -2524,6 +2524,16 @@ Lot du 04/12 (114) : Flame Cube, Exo Box, Plague Station
       un autel marche toujours)
 - [ ] Calamity++ : les deux armes de Calamity 2.2.2, inchangées ; pas d'Evil Smasher sur les autels
 
+## 203. Lot du 06/12 (178) : Excelsus (2.0.1.005, Full Fandom)
+
+`/wikigive Excelsus`
+
+- [ ] Full Fandom : épée qu'on balance (plus d'épée tenue ni de God Slayer Inferno) ; chaque coup lance trois lames
+      tournoyantes (principale, bleue, rose, vitesses différentes) qui accélèrent, percent 3 ennemis et ralentissent en
+      s'effaçant après le premier coup ou un bloc ; frapper un ennemi avec la lame fait jaillir 5 lasers roses retombants ;
+      On Fire! et Frostburn annoncés ; infobulle de la page
+- [ ] Calamity++ : Maw of Infinity de Calamity 2.2.2, inchangée
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (04/12) **Giant Plantera Bulb en double** : Calamity 2.2.2 en a déjà une (tuile `GiantPlanteraBulb`, 5 × 5, qui

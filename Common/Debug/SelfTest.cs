@@ -1810,6 +1810,10 @@ namespace CalamityFandom.Common.Debug
             Expect(Common.Config.FandomMode.IsFull == (crescent.shoot == ModContent.ProjectileType<Content.Legacy.Projectiles.Melee.LegacyCrescentMoonFlail>())
                 && Common.Config.FandomMode.IsFull == (!evilSmasher.noMelee && evilSmasher.useStyle == ItemUseStyleID.Swing && !evilSmasher.channel),
                 "Refontes (lot 177) : Crescent Moon et Evil Smasher de 2.0.1.005 en Full Fandom seulement");
+            // Lot 178 (06/12) : Excelsus (MawOfInfinity) de 2.0.1.005 (épée balancée, trois lames) en Full Fandom seulement
+            Item excelsus = ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Melee.MawOfInfinity>()];
+            Expect(Common.Config.FandomMode.IsFull == (!excelsus.noMelee && excelsus.shoot == ModContent.ProjectileType<Content.Legacy.Projectiles.Melee.LegacyExcelsusMain>()),
+                "Refontes (lot 178) : Excelsus de 2.0.1.005 en Full Fandom seulement");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");
