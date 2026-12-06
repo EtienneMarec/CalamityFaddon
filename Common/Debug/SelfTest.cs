@@ -1782,6 +1782,14 @@ namespace CalamityFandom.Common.Debug
             Expect(Common.Config.FandomMode.IsFull == (!mirror.noMelee && mirror.useStyle == ItemUseStyleID.Swing
                 && mirror.shoot == ModContent.ProjectileType<Content.Legacy.Projectiles.Melee.LegacyMirrorBlast>()),
                 "Refontes (lot 173) : Mirror Blade de 2.0.1.005 en Full Fandom seulement");
+            // Lot 174 (06/12) : Forbidden Oathblade, True Forbidden Oathblade (ExaltedOathblade) et Devil's Devastation de 2.0.1.005
+            Item forbiddenOath = ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Melee.ForbiddenOathblade>()];
+            Item trueOath = ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Melee.ExaltedOathblade>()];
+            Item devilsDev = ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Melee.DevilsDevastation>()];
+            Expect(Common.Config.FandomMode.IsFull == (forbiddenOath.shoot == ModContent.ProjectileType<Content.Legacy.Projectiles.Melee.LegacyForbiddenScythe>() && !forbiddenOath.noMelee)
+                && Common.Config.FandomMode.IsFull == (trueOath.shoot == ModContent.ProjectileType<Content.Legacy.Projectiles.Melee.LegacyForbiddenScythe>() && trueOath.useStyle == ItemUseStyleID.Swing)
+                && Common.Config.FandomMode.IsFull == (devilsDev.shoot == ModContent.ProjectileType<Content.Legacy.Projectiles.Melee.LegacyOathblade>() && !devilsDev.channel),
+                "Refontes (lot 174) : Oathblades et Devil's Devastation de 2.0.1.005 en Full Fandom seulement");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");

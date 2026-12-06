@@ -533,4 +533,150 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
             return false;
         }
     }
+
+    /// <summary>
+    /// Faux démoniaque des Forbidden et True Forbidden Oathblade (ForbiddenOathbladeProjectile de 2.0.1.005, retiré ; son
+    /// sprite est resté dans Calamity) : IA de la Demon Scythe, bloquée par les blocs, 3 ennemis (perce « deux cibles » de
+    /// plus, page), On Fire! 3 s et Shadowflame 1,5 s.
+    /// </summary>
+    public class LegacyForbiddenScythe : ModProjectile
+    {
+        public override string Texture => "CalamityMod/Projectiles/Melee/ForbiddenOathbladeProjectile";
+
+        public override void SetStaticDefaults()
+        {
+            ProjectileID.Sets.TrailCacheLength[Type] = 10;
+            ProjectileID.Sets.TrailingMode[Type] = 1;
+        }
+
+        public override void SetDefaults()
+        {
+            Projectile.width = 46;
+            Projectile.height = 46;
+            Projectile.aiStyle = ProjAIStyleID.Sickle;
+            AIType = ProjectileID.DemonScythe;
+            Projectile.alpha = 100;
+            Projectile.friendly = true;
+            Projectile.DamageType = DamageClass.Melee;
+            Projectile.tileCollide = true;
+            Projectile.penetrate = 3;
+            Projectile.usesIDStaticNPCImmunity = true;
+            Projectile.idStaticNPCHitCooldown = 10;
+        }
+
+        public override void AI()
+        {
+            Lighting.AddLight(Projectile.Center, 0.35f, 0f, 0.35f);
+            if (Main.rand.NextBool(3))
+                Dust.NewDust(Projectile.position + Projectile.velocity, Projectile.width, Projectile.height, 173, Projectile.velocity.X * 0.25f, Projectile.velocity.Y * 0.25f);
+        }
+
+        public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone)
+        {
+            target.AddBuff(BuffID.OnFire, 180);
+            target.AddBuff(BuffID.ShadowFlame, 90);
+        }
+
+        public override bool PreDraw(ref Color lightColor)
+        {
+            CalamityUtils.DrawAfterimagesCentered(Projectile, ProjectileID.Sets.TrailingMode[Type], lightColor, 2);
+            return false;
+        }
+    }
+
+    /// <summary>
+    /// Faux du Devil's Devastation (« Devil's Scythe » sur la page ; Oathblade de 2.0.1.005, retiré) : comme la faux des
+    /// Oathblades, mais plus grande et un seul ennemi. Ancien sprite.
+    /// </summary>
+    public class LegacyOathblade : LegacyForbiddenScythe
+    {
+        public override string Texture => "CalamityFandom/Content/Legacy/Projectiles/Melee/LegacyOathblade";
+
+        public override void SetDefaults()
+        {
+            base.SetDefaults();
+            Projectile.width = 58;
+            Projectile.height = 58;
+            Projectile.penetrate = 1;
+            Projectile.usesIDStaticNPCImmunity = false;
+        }
+    }
+
+    /// <summary>
+    /// Fourche du Devil's Devastation (« Devil's Pitchfork » sur la page ; DemonBlast de 2.0.1.005, retiré) : très rapide (5
+    /// mises à jour par image), traverse les blocs, un ennemi, Shadowflame 1,5 s et On Fire! 3 s. Ancien sprite.
+    /// </summary>
+    public class LegacyDemonBlast : ModProjectile
+    {
+        private static int RandomDust() => Utils.SelectRandom(Main.rand, 173, (int)CalamityMod.Dusts.CalamityDusts.Brimstone, 172);
+
+        public override void SetStaticDefaults()
+        {
+            ProjectileID.Sets.TrailCacheLength[Type] = 8;
+            ProjectileID.Sets.TrailingMode[Type] = 1;
+        }
+
+        public override void SetDefaults()
+        {
+            Projectile.width = 30;
+            Projectile.height = 30;
+            Projectile.friendly = true;
+            Projectile.penetrate = 1;
+            Projectile.extraUpdates = 5;
+            Projectile.tileCollide = false;
+            Projectile.DamageType = DamageClass.Melee;
+            Projectile.alpha = 180;
+            Projectile.timeLeft = 300;
+        }
+
+        private bool InTile() => WorldGen.SolidTile(Framing.GetTileSafely((int)Projectile.position.X / 16, (int)Projectile.position.Y / 16));
+
+        public override void AI()
+        {
+            if (Projectile.position.HasNaNs())
+            {
+                Projectile.Kill();
+                return;
+            }
+            Dust d = Dust.NewDustDirect(Projectile.position, Projectile.width, Projectile.height, RandomDust());
+            d.position = Projectile.Center;
+            d.velocity = Vector2.Zero;
+            d.noGravity = true;
+            d.noLight = InTile();
+            Projectile.rotation = Projectile.velocity.ToRotation() + MathHelper.PiOver4;
+        }
+
+        public override void OnKill(int timeLeft)
+        {
+            SoundEngine.PlaySound(SoundID.Item14, Projectile.Center);
+            bool inTile = InTile();
+            for (int i = 0; i < 4; i++)
+                Dust.NewDust(Projectile.position, Projectile.width, Projectile.height, RandomDust(), 0f, 0f, 100, default, 1.5f);
+            for (int i = 0; i < 4; i++)
+            {
+                Dust d = Dust.NewDustDirect(Projectile.position, Projectile.width, Projectile.height, RandomDust(), 0f, 0f, 0, default, 2.5f);
+                d.noGravity = true;
+                d.velocity *= 3f;
+                d.noLight = inTile;
+                d = Dust.NewDustDirect(Projectile.position, Projectile.width, Projectile.height, RandomDust(), 0f, 0f, 100, default, 1.5f);
+                d.velocity *= 2f;
+                d.noGravity = true;
+                d.noLight = inTile;
+            }
+        }
+
+        public override Color? GetAlpha(Color lightColor) => new Color(200, 200, 200, Projectile.alpha);
+
+        public override bool PreDraw(ref Color lightColor)
+        {
+            CalamityUtils.DrawAfterimagesCentered(Projectile, ProjectileID.Sets.TrailingMode[Type], lightColor, 1);
+            return false;
+        }
+
+        public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone)
+        {
+            target.AddBuff(BuffID.ShadowFlame, 90);
+            target.AddBuff(BuffID.OnFire, 180);
+        }
+    }
 }

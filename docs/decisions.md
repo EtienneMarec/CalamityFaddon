@@ -4336,6 +4336,21 @@ pages décrivent les marteaux-boomerangs de 2.0.1.005 (projectiles portés, base
   reste jusqu'au coup suivant ou au rechargement (comme en 2.0.1.005, qui modifiait `Item.damage`). Infobulle « Maj » et
   texte d'ambiance de l'arme actuelle retirés (absents de la page) ; sprite de l'objet actuel.
 
+### Lot du 06/12 (174) : Forbidden Oathblade, True Forbidden Oathblade, Devil's Devastation, versions 2.0.1.005 en Full Fandom (`Common/Legacy/FullFandomRefontesMelee.cs`)
+
+- Calamity en a fait des lames lancées qui s'empalent, avec une posture « Kill Mode » au clic droit ; pages : épées
+  balancées qui tirent des faux démoniaques (et des fourches pour le Devil's Devastation), explosions d'ombre sur coup
+  critique, On Fire! et Shadowflame. Code de 2.0.1.005 porté : `LegacyForbiddenScythe` (sprite resté dans Calamity),
+  `LegacyOathblade` et `LegacyDemonBlast` (anciens sprites). Durées des débuffs : celles des pages (= code).
+- [choix] Explosion critique : Forbidden Oathblade 2 x dégâts de l'arme avec bonus de mêlée (code ; la page ne dit rien) ;
+  True Forbidden Oathblade 2 x et Devil's Devastation 4 x les dégâts de base, non modifiables (pages, alors que le code
+  prenait les dégâts du joueur).
+- [choix] Devil's Devastation : trois fourches par coup (« three pitchforks », page) au lieu de neuf (trois par rangée
+  dans le code). Bonus de vitesse de mêlée à 33 % de 2.0.1.005 non repris (absent de l'infobulle de la page).
+- [choix] Chance de critique de l'objet ramenée à 0 (21/31/41 chez Calamity, rien dans les infobox ni en 2.0.1.005).
+- [technique] HoldItem (posture) et CanUseItem (refus pendant la posture) des armes actuelles sautés par crochets MonoMod
+  en Full Fandom. JcJ : Shadowflame de Calamity et On Fire!, sans effet critique (pas de critique en JcJ dans 1.4.4).
+
 ### Antlion Bar (03/12)
 
 - [choix] La page dit « 25 Antlion Ore au Glass Kiln » mais aucun registre ne contient la recette : ajoutée à notre wiki

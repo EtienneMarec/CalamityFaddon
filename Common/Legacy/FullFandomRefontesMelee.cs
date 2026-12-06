@@ -7,6 +7,7 @@ using CalamityMod.Buffs.DamageOverTime;
 using CalamityMod.Items.Weapons.Melee;
 using Microsoft.Xna.Framework;
 using Terraria;
+using Terraria.Audio;
 using Terraria.DataStructures;
 using Terraria.ID;
 using Terraria.Localization;
@@ -41,6 +42,11 @@ namespace CalamityFandom.Common.Legacy
     /// Lot du 06/12 (173) :
     /// - Wiki : Mirror Blade.txt — épée qu'on balance (plus d'épée tenue ni de clic droit) qui tire des éclats s'incurvant
     ///   vers le joueur ; chaque coup d'épée fixe ses dégâts à dégâts de base + dégâts de contact de l'ennemi (750 au plus).
+    /// Lot du 06/12 (174) : épées qu'on balance (plus de lame lancée ni de posture au clic droit) ; coups critiques : explosion
+    /// d'ombre sur la cible (dégâts directs) ; On Fire! et Shadowflame.
+    /// - Wiki : Forbidden Oathblade.txt — une faux démoniaque.
+    /// - Wiki : True Forbidden Oathblade.txt — trois faux à 50 % des dégâts (ExaltedOathblade chez Calamity).
+    /// - Wiki : Devil_s Devastation.txt — trois grandes faux et trois fourches qui montent de sous l'écran vers le curseur.
     /// </summary>
     public class FullFandomRefontesMelee : GlobalItem
     {
@@ -51,7 +57,12 @@ namespace CalamityFandom.Common.Legacy
             || entity.type == ModContent.ItemType<Basher>() || entity.type == ModContent.ItemType<FallenPaladinsHammer>()
             || entity.type == ModContent.ItemType<GalaxySmasher>() || entity.type == ModContent.ItemType<FeralthornClaymore>()
             || entity.type == ModContent.ItemType<MantisClaws>() || entity.type == ModContent.ItemType<Greentide>()
-            || entity.type == ModContent.ItemType<Hellkite>() || entity.type == ModContent.ItemType<MirrorBlade>());
+            || entity.type == ModContent.ItemType<Hellkite>() || entity.type == ModContent.ItemType<MirrorBlade>()
+            || IsOathblade(entity.type));
+
+        /// <summary>Forbidden Oathblade, True Forbidden Oathblade (ExaltedOathblade) et Devil's Devastation.</summary>
+        public static bool IsOathblade(int type) => type == ModContent.ItemType<ForbiddenOathblade>()
+            || type == ModContent.ItemType<ExaltedOathblade>() || type == ModContent.ItemType<DevilsDevastation>();
 
         public const int MirrorBladeMaxDamage = 750;
 
@@ -100,6 +111,27 @@ namespace CalamityFandom.Common.Legacy
                 item.shoot = ModContent.ProjectileType<LegacyMirrorBlast>();
                 item.shootSpeed = 9f;
             }
+            else if (IsOathblade(item.type))
+            {
+                Swing(item);
+                item.crit = 0;
+                if (item.type == ModContent.ItemType<ForbiddenOathblade>())
+                {
+                    item.scale = 1.5f;
+                    item.shoot = ModContent.ProjectileType<LegacyForbiddenScythe>();
+                    item.shootSpeed = 10f;
+                }
+                else if (item.type == ModContent.ItemType<ExaltedOathblade>())
+                {
+                    item.shoot = ModContent.ProjectileType<LegacyForbiddenScythe>();
+                    item.shootSpeed = 3f;
+                }
+                else
+                {
+                    item.shoot = ModContent.ProjectileType<LegacyOathblade>();
+                    item.shootSpeed = 28f;
+                }
+            }
         }
 
         // Depth Crusher : clic droit pour frapper sans casser les murs
@@ -122,6 +154,16 @@ namespace CalamityFandom.Common.Legacy
                 Projectile.NewProjectile(source, position, velocity, type, (int)(damage * 0.67f), knockback, player.whoAmI);
                 return false;
             }
+            // True Forbidden Oathblade : trois faux (-8°, 0°, 8°) à 50 % ; Devil's Devastation : trois faux à 100 % et trois fourches
+            if (item.type == ModContent.ItemType<ExaltedOathblade>() || item.type == ModContent.ItemType<DevilsDevastation>())
+            {
+                bool devil = item.type == ModContent.ItemType<DevilsDevastation>();
+                for (int angle = -8; angle <= 8; angle += 8)
+                    Projectile.NewProjectile(source, position, velocity.RotatedBy(MathHelper.ToRadians(angle)), type, devil ? damage : damage / 2, knockback, player.whoAmI);
+                if (devil)
+                    DevilsPitchforks(item, player, source, damage, knockback);
+                return false;
+            }
             // Mirror Blade : un éclat (le Shoot de l'arme actuelle, qui gère son bouclier d'éclats, n'est pas appelé)
             if (item.type == ModContent.ItemType<MirrorBlade>())
             {
@@ -139,12 +181,31 @@ namespace CalamityFandom.Common.Legacy
                 Dust.NewDust(hitbox.TopLeft(), hitbox.Width, hitbox.Height, Main.rand.NextBool() ? 33 : 89);
             if (item.type == ModContent.ItemType<Hellkite>() && Main.rand.NextBool(4))
                 Dust.NewDust(hitbox.TopLeft(), hitbox.Width, hitbox.Height, 174);
+            if (IsOathblade(item.type) && Main.rand.NextBool(3))
+                Dust.NewDust(hitbox.TopLeft(), hitbox.Width, hitbox.Height, 173);
             if ((item.type == ModContent.ItemType<AbyssBlade>() || item.type == ModContent.ItemType<DepthCrusher>()) && Main.rand.NextBool(3))
                 Dust.NewDust(hitbox.TopLeft(), hitbox.Width, hitbox.Height, 33);
         }
 
         public override void OnHitNPC(Item item, Player player, NPC target, NPC.HitInfo hit, int damageDone)
         {
+            if (IsOathblade(item.type))
+            {
+                bool forbidden = item.type == ModContent.ItemType<ForbiddenOathblade>();
+                int fire = forbidden ? 240 : 300;
+                int shadow = forbidden ? 120 : 150;
+                target.AddBuff(BuffID.ShadowFlame, hit.Crit ? shadow * 3 : shadow);
+                target.AddBuff(BuffID.OnFire, hit.Crit ? fire * 3 : fire);
+                if (hit.Crit)
+                {
+                    // Explosion : 200 % (Forbidden : dégâts de mêlée du joueur, code ; True : dégâts de base, page) ou 400 % des
+                    // dégâts de base (Devil's Devastation, page), sans critique ni recul
+                    int burst = forbidden ? player.CalcIntDamage<MeleeDamageClass>(2 * item.damage)
+                        : item.type == ModContent.ItemType<ExaltedOathblade>() ? 2 * item.damage : 4 * item.damage;
+                    player.ApplyDamageToNPC(target, burst, 0f, 0, false);
+                    ShadowflameBurst(target);
+                }
+            }
             // Mirror Blade (2.0.1.005) : dégâts de l'arme = dégâts de base + dégâts de contact de l'ennemi touché, 750 au plus
             // (jusqu'au prochain coup ; base = valeur de l'infobox, WikiStats)
             if (item.type == ModContent.ItemType<MirrorBlade>())
@@ -193,6 +254,13 @@ namespace CalamityFandom.Common.Legacy
                 MantisExplosion(item, player, target.Center);
             if (item.type == ModContent.ItemType<Greentide>())
                 GreentideTeeth(item, player, 4);
+            // Oathblades : Shadowflame (débuff de Calamity pour les joueurs) et On Fire! (pas de coup critique en JcJ dans 1.4.4)
+            if (IsOathblade(item.type))
+            {
+                bool forbidden = item.type == ModContent.ItemType<ForbiddenOathblade>();
+                target.AddBuff(ModContent.BuffType<Shadowflame>(), forbidden ? 120 : 150);
+                target.AddBuff(BuffID.OnFire, forbidden ? 240 : 300);
+            }
             if (item.type == ModContent.ItemType<Hellkite>())
             {
                 target.AddBuff(BuffID.OnFire, 300);
@@ -244,6 +312,63 @@ namespace CalamityFandom.Common.Legacy
                 Vector2 velocity = toMouse.SafeNormalize(Vector2.UnitY) * speed;
                 velocity.Y += Main.rand.Next(-180, 181) * 0.02f;
                 Projectile.NewProjectile(player.GetSource_ItemUse(item), spawn, velocity, ModContent.ProjectileType<LegacyGreenWater>(), damage, knockback, player.whoAmI, 0f, Main.rand.Next(10));
+            }
+        }
+
+        /// <summary>
+        /// Devil's Devastation : trois fourches qui partent de 600 px sous le joueur (une par rangée, 100 px d'écart), autour du
+        /// milieu entre le joueur et le curseur, et montent vers le curseur (2.0.1.005 en tirait trois par rangée ; la page dit
+        /// « three pitchforks »).
+        /// </summary>
+        private static void DevilsPitchforks(Item item, Player player, EntitySource_ItemUse_WithAmmo source, int damage, float knockback)
+        {
+            if (player.whoAmI != Main.myPlayer)
+                return;
+            Vector2 mouse = Main.MouseWorld;
+            for (int i = 0; i < 3; i++)
+            {
+                Vector2 from = new(player.Center.X + Main.rand.Next(201) * -player.direction + (mouse.X - player.position.X), player.MountedCenter.Y + 600f);
+                from.X = (from.X + player.Center.X) / 2f + Main.rand.Next(-200, 201);
+                from.Y += 100f * i;
+                Vector2 direction = mouse - from;
+                direction.Y = Math.Max(Math.Abs(direction.Y), 20f);
+                direction = direction.SafeNormalize(Vector2.UnitY) * item.shootSpeed;
+                direction += new Vector2(Main.rand.NextFloat(-40f, 40f), Main.rand.NextFloat(-40f, 40f)) * 0.02f;
+                direction.Y *= -1f;
+                Projectile.NewProjectile(source, from, direction, ModContent.ProjectileType<LegacyDemonBlast>(), damage, knockback, player.whoAmI);
+            }
+        }
+
+        /// <summary>Explosion d'ombre des coups critiques des Oathblades (poussière 173 de 2.0.1.005).</summary>
+        private static void ShadowflameBurst(NPC target)
+        {
+            SoundEngine.PlaySound(SoundID.Item14, target.Center);
+            Vector2 drift = (target.rotation - MathHelper.PiOver2).ToRotationVector2() * target.velocity.Length();
+            for (int i = 0; i < 40; i++)
+            {
+                Dust d = Dust.NewDustDirect(target.position, target.width, target.height, 173, 0f, 0f, 200, default, 1.7f);
+                d.position = target.Center + Vector2.UnitY.RotatedByRandom(MathHelper.Pi) * Main.rand.NextFloat() * target.width / 2f;
+                d.noGravity = true;
+                d.velocity.Y -= 4.5f;
+                d.velocity *= 3f;
+                d.velocity += drift * Main.rand.NextFloat();
+                d = Dust.NewDustDirect(target.position, target.width, target.height, 173, 0f, 0f, 100, default, 0.8f);
+                d.position = target.Center + Vector2.UnitY.RotatedByRandom(MathHelper.Pi) * Main.rand.NextFloat() * target.width / 2f;
+                d.velocity.Y -= 3f;
+                d.velocity *= 2f;
+                d.noGravity = true;
+                d.fadeIn = 1f;
+                d.color = Color.Crimson * 0.5f;
+                d.velocity += drift * Main.rand.NextFloat();
+            }
+            for (int i = 0; i < 20; i++)
+            {
+                Dust d = Dust.NewDustDirect(target.position, target.width, target.height, 173, 0f, 0f, 0, default, 2f);
+                d.position = target.Center + Vector2.UnitX.RotatedByRandom(MathHelper.Pi).RotatedBy(target.velocity.ToRotation()) * target.width / 3f;
+                d.noGravity = true;
+                d.velocity.Y -= 1.5f;
+                d.velocity *= 0.5f;
+                d.velocity += drift * (0.6f + 0.6f * Main.rand.NextFloat());
             }
         }
 
@@ -313,8 +438,26 @@ namespace CalamityFandom.Common.Legacy
         private delegate void orig_GreentideOnHitNPC(Greentide self, Player player, NPC target, NPC.HitInfo hit, int damageDone);
         private delegate void orig_GreentideOnHitPvp(Greentide self, Player player, Player target, Player.HurtInfo hurtInfo);
 
+        /// <summary>
+        /// Oathblades : la posture au clic droit (HoldItem fait apparaître la lame tenue) et le refus d'utilisation (lame tenue
+        /// présente, clic droit enfoncé) de l'arme actuelle sont sautés en Full Fandom.
+        /// </summary>
+        private static void SkipOathbladeStance<T>() where T : ModItem
+        {
+            MonoModHooks.Add(typeof(T).GetMethod(nameof(ModItem.HoldItem)), (Action<Action<T, Player>, T, Player>)((orig, self, player) =>
+            {
+                if (!FandomMode.IsFull)
+                    orig(self, player);
+            }));
+            MonoModHooks.Add(typeof(T).GetMethod(nameof(ModItem.CanUseItem)), (Func<Func<T, Player, bool>, T, Player, bool>)((orig, self, player) =>
+                FandomMode.IsFull || orig(self, player)));
+        }
+
         public override void Load()
         {
+            SkipOathbladeStance<ForbiddenOathblade>();
+            SkipOathbladeStance<ExaltedOathblade>();
+            SkipOathbladeStance<DevilsDevastation>();
             // Le Basher actuel refuse toute utilisation (CanUseItem => false : tout passe par son projectile tenu)
             MonoModHooks.Add(typeof(Basher).GetMethod(nameof(Basher.CanUseItem)),
                 (orig_BasherCanUseItem orig, Basher self, Player player) => FandomMode.IsFull || orig(self, player));
@@ -354,6 +497,8 @@ namespace CalamityFandom.Common.Legacy
             CalamityMod.Systems.Collections.CalamityItemSets.ExtraDebuffTooltip_Enemy[ModContent.ItemType<MantisClaws>()] = [];
             CalamityMod.Systems.Collections.CalamityItemSets.ExtraDebuffTooltip_Enemy[ModContent.ItemType<Greentide>()] = [BuffID.Poisoned, BuffID.Venom];
             CalamityMod.Systems.Collections.CalamityItemSets.ExtraDebuffTooltip_Enemy[ModContent.ItemType<MirrorBlade>()] = [];
+            foreach (int oath in new[] { ModContent.ItemType<ForbiddenOathblade>(), ModContent.ItemType<ExaltedOathblade>(), ModContent.ItemType<DevilsDevastation>() })
+                CalamityMod.Systems.Collections.CalamityItemSets.ExtraDebuffTooltip_Enemy[oath] = [BuffID.OnFire, BuffID.ShadowFlame];
         }
     }
 

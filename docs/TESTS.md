@@ -2467,6 +2467,23 @@ Lot du 04/12 (114) : Flame Cube, Exo Box, Plague Station
       dans l'infobulle ; plus de Nightwither annoncé ni de texte « Maj » ; infobulle de la page
 - [ ] Calamity++ : l'arme de Calamity 2.2.2, inchangée
 
+## 199. Lot du 06/12 (174) : Forbidden Oathblade, True Forbidden Oathblade, Devil's Devastation (2.0.1.005, Full Fandom)
+
+`/wikigive Forbidden Oathblade, True Forbidden Oathblade, Devil's Devastation`
+
+- [ ] Full Fandom, les trois : épées qu'on balance (plus de lame lancée, plus de posture au clic droit ni de cooldown
+      Kill Mode), autoswing, poussière violette ; coup d'épée : On Fire! et Shadowflame ; coup critique : débuffs trois
+      fois plus longs, explosion violette avec un second nombre de dégâts ; débuffs annoncés : On Fire!, Shadowflame ;
+      infobulles de la page
+- [ ] Forbidden Oathblade : grande épée (taille x1,5), une faux violette qui tourne, s'arrête sur les blocs et perce 3
+      ennemis ; explosion critique = 2 x les dégâts (avec les bonus de mêlée)
+- [ ] True Forbidden Oathblade : trois faux en éventail (moitié des dégâts chacune), lentes au départ puis accélèrent ;
+      explosion critique = 2 x les dégâts de base
+- [ ] Devil's Devastation : trois grandes faux rapides en éventail (un ennemi chacune) et trois fourches qui montent de
+      sous l'écran vers le curseur en traversant les blocs (petite explosion de poussière) ; explosion critique = 4 x les
+      dégâts de base
+- [ ] Calamity++ : les trois armes de Calamity 2.2.2 (lames lancées, posture au clic droit), inchangées
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (04/12) **Giant Plantera Bulb en double** : Calamity 2.2.2 en a déjà une (tuile `GiantPlanteraBulb`, 5 × 5, qui

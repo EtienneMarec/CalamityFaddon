@@ -7547,6 +7547,9 @@ Projectiles: {
 	LegacyThornTip.DisplayName: Thorn
 	LegacyGreenWater.DisplayName: Teeth
 	LegacyMirrorBlast.DisplayName: Mirror Blast
+	LegacyForbiddenScythe.DisplayName: Forbidden Scythe
+	LegacyOathblade.DisplayName: Devil's Scythe
+	LegacyDemonBlast.DisplayName: Devil's Pitchfork
 	PlagueBalloonBee.DisplayName: Plague Bee
 	VoidBarrierBurst.DisplayName: Void Barrier
 	VoidDarkEnergy.DisplayName: Dark Energy
@@ -12016,6 +12019,14 @@ CrabulonMeat: {
 }
 
 FullFandomRefontes: {
+	ForbiddenOathblade.Tooltip: Fires a demonic scythe and critical hits cause shadowflame explosions
+	ExaltedOathblade.Tooltip: Fires a spread of demonic scythes and critical hits cause shadowflame explosions
+	DevilsDevastation.Tooltip:
+		'''
+		Fires a spread of demonic scythes
+		Pitchforks rise from the underworld to skewer your foes
+		Critical hits cause shadowflame explosions
+		'''
 	MirrorBlade.Tooltip:
 		'''
 		The amount of contact damage an enemy does is added to this weapons' damage
