@@ -69,6 +69,9 @@ namespace CalamityFandom.Common.Legacy
     /// - Wiki : Starmada.txt — canon tenu tant qu'on maintient le tir : salves de cinq étoiles au hasard (Plasma Blast,
     ///   Astral Star, Galactica Comet, Fallen Star, étoile de la Starfury), de plus en plus rapides (fusil à pompe tenu à
     ///   deux tirs chez Calamity).
+    /// Lot du 06/12 (183) (projectiles dans LegacyPhotoviscerator1206.cs) :
+    /// - Wiki : Photoviscerator.txt — lance-flammes : flammes Exo et bombes de lumière qui tournent au curseur puis éclatent
+    ///   en étincelles chercheuses ; clic droit : grappe de fusées qui se colle aux ennemis (rayon tenu chez Calamity).
     /// </summary>
     public class FullFandomRefontes : GlobalItem
     {
@@ -84,7 +87,8 @@ namespace CalamityFandom.Common.Legacy
                 || entity.type == ModContent.ItemType<PearlGod>() || entity.type == ModContent.ItemType<PolarisParrotfish>()
                 || entity.type == ModContent.ItemType<NullificationPistol>() || entity.type == ModContent.ItemType<DragonsBreath>()
                 || entity.type == ModContent.ItemType<Hellborn>() || entity.type == ModContent.ItemType<FlakToxicannon>()
-                || entity.type == ModContent.ItemType<FlakKraken>() || entity.type == ModContent.ItemType<Starmada>());
+                || entity.type == ModContent.ItemType<FlakKraken>() || entity.type == ModContent.ItemType<Starmada>()
+                || entity.type == ModContent.ItemType<Photoviscerator>());
 
         /// <summary>Armes à projectile tenu chez Calamity qui redeviennent des armes à tir direct (munitions consommées à la main).</summary>
         private static bool WasHoldout(int type) => type == ModContent.ItemType<FetidEmesis>() || type == ModContent.ItemType<Seadragon>()
@@ -124,6 +128,8 @@ namespace CalamityFandom.Common.Legacy
                 return 0.7f;
             if (type == ModContent.ItemType<Animosity>())
                 return 0.5f;
+            if (type == ModContent.ItemType<Photoviscerator>())
+                return 0.9f;
             return 0f;
         }
 
@@ -214,6 +220,18 @@ namespace CalamityFandom.Common.Legacy
                 item.channel = true;
                 item.noUseGraphic = true;
             }
+            else if (item.type == ModContent.ItemType<Photoviscerator>())
+            {
+                // Lance-flammes de 2.0.1.005 (temps fixes posés dans CanUseItem)
+                item.shoot = ModContent.ProjectileType<LegacyExoFire>();
+                item.useTime = PhotoLeftUseTime;
+                item.useAnimation = PhotoLeftUseAnimation;
+                item.channel = false;
+                item.noUseGraphic = false;
+                item.autoReuse = true;
+                item.UseSound = SoundID.Item34;
+                item.shootSpeed = 18f;
+            }
             else if (item.type == ModContent.ItemType<Starmada>())
             {
                 // Canon tenu de 2.0.1.005 (il tire lui-même ; sons compris)
@@ -254,6 +272,11 @@ namespace CalamityFandom.Common.Legacy
             }
         }
 
+        // Photoviscerator de 2.0.1.005 : temps fixes (aucun modificateur ne change la cadence, notes de la page)
+        private const int PhotoLeftUseTime = 2;
+        private const int PhotoLeftUseAnimation = 10;
+        private const int PhotoRightUseTime = 27;
+
         // Dragon's Breath de 2.0.1.005
         private const int DragonsBreathPause = 15;
         private const int DragonsBreathPellets = 6;
@@ -264,7 +287,7 @@ namespace CalamityFandom.Common.Legacy
             if (type == ModContent.ItemType<MagnaCannon>() || type == ModContent.ItemType<Seadragon>() || type == ModContent.ItemType<FirestormCannon>()
                 || type == ModContent.ItemType<Hellborn>())
                 return new Vector2(-10, 0);
-            if (type == ModContent.ItemType<Leviatitan>())
+            if (type == ModContent.ItemType<Leviatitan>() || type == ModContent.ItemType<Photoviscerator>())
                 return new Vector2(-15, 0);
             if (type == ModContent.ItemType<FetidEmesis>() || type == ModContent.ItemType<Animosity>() || type == ModContent.ItemType<Svantechnical>()
                 || type == ModContent.ItemType<PearlGod>() || type == ModContent.ItemType<NullificationPistol>())
@@ -274,7 +297,8 @@ namespace CalamityFandom.Common.Legacy
 
         // Clic droit du Firestorm Cannon : gerbe de fusées, trois fois plus lente
         public override bool AltFunctionUse(Item item, Player player) =>
-            item.type == ModContent.ItemType<FirestormCannon>() || item.type == ModContent.ItemType<DragonsBreath>();
+            item.type == ModContent.ItemType<FirestormCannon>() || item.type == ModContent.ItemType<DragonsBreath>()
+            || item.type == ModContent.ItemType<Photoviscerator>();
 
         public override float UseSpeedMultiplier(Item item, Player player)
         {
@@ -316,6 +340,14 @@ namespace CalamityFandom.Common.Legacy
                 return true;
             else if (item.type == ModContent.ItemType<Starmada>())
                 return player.altFunctionUse != 2 && player.ownedProjectileCounts[item.shoot] <= 0;
+            else if (item.type == ModContent.ItemType<Photoviscerator>())
+            {
+                bool flares = player.altFunctionUse == 2;
+                item.shoot = flares ? ModContent.ProjectileType<LegacyExoFlareCluster>() : ModContent.ProjectileType<LegacyExoFire>();
+                item.useTime = flares ? PhotoRightUseTime : PhotoLeftUseTime;
+                item.useAnimation = flares ? PhotoRightUseTime : PhotoLeftUseAnimation;
+                return true;
+            }
             else if (item.type == ModContent.ItemType<DragonsBreath>())
             {
                 // Clic droit : tir automatique sans pause entre les rafales
@@ -637,6 +669,33 @@ namespace CalamityFandom.Common.Legacy
                 Projectile.NewProjectile(source, position, velocity, item.shoot, damage, knockback, player.whoAmI);
             else if (item.type == ModContent.ItemType<Starmada>())
                 Projectile.NewProjectile(source, position, velocity, item.shoot, 0, 0f, player.whoAmI);
+            else if (item.type == ModContent.ItemType<Photoviscerator>())
+            {
+                if (player.altFunctionUse == 2)
+                {
+                    // Grappe de fusées (17 de vitesse), un peu devant le canon
+                    Vector2 start = position + velocity.SafeNormalize(Vector2.UnitX) * 80f;
+                    Projectile.NewProjectile(source, start, velocity.SafeNormalize(Vector2.UnitX) * 17f, ModContent.ProjectileType<LegacyExoFlareCluster>(), damage, knockback, player.whoAmI);
+                }
+                else
+                {
+                    for (int i = 0; i < 2; i++)
+                        Projectile.NewProjectile(source, position, velocity, ModContent.ProjectileType<LegacyExoFire>(), damage, knockback, player.whoAmI);
+                    // [choix] Deux bombes de lumière une fois sur huit par tir (page : 12,5 % ; le vieux code : au dernier tir de
+                    // chaque utilisation, une fois sur cinq)
+                    if (Main.rand.NextBool(8))
+                    {
+                        for (int i = 0; i < 2; i++)
+                        {
+                            int yDirection = (i == 0).ToDirectionInt();
+                            Vector2 start = position + velocity.SafeNormalize(Vector2.UnitX) * 64f * (i + 1);
+                            Projectile bomb = Projectile.NewProjectileDirect(source, start, velocity.RotatedBy(0.2f * yDirection), ModContent.ProjectileType<LegacyExoLight>(), damage, knockback, player.whoAmI);
+                            bomb.localAI[1] = yDirection;
+                            bomb.netUpdate = true;
+                        }
+                    }
+                }
+            }
             else if (item.type == ModContent.ItemType<FlakToxicannon>())
             {
                 // Seulement dans un cône de 45° au-dessus du joueur
@@ -748,15 +807,22 @@ namespace CalamityFandom.Common.Legacy
         }
     }
 
-    /// <summary>Starmada : le Starmada actuel refuse toute utilisation (tout passe par son fusil tenu) ; pas en Full Fandom.</summary>
+    /// <summary>
+    /// Starmada : le Starmada actuel refuse toute utilisation (tout passe par son fusil tenu) ; Photoviscerator : il ne consomme
+    /// des munitions qu'avec son rayon tenu en vol. Sautés en Full Fandom.
+    /// </summary>
     public class FullFandomRefontesHooks : ModSystem
     {
         private delegate bool orig_StarmadaCanUseItem(Starmada self, Player player);
+        private delegate bool orig_PhotoCanConsumeAmmo(Photoviscerator self, Item ammo, Player player);
 
         public override void Load()
         {
             MonoModHooks.Add(typeof(Starmada).GetMethod(nameof(Starmada.CanUseItem)),
                 (orig_StarmadaCanUseItem orig, Starmada self, Player player) => FandomMode.IsFull || orig(self, player));
+            // Photoviscerator actuel : pas de munitions pour créer son rayon tenu ; en Full Fandom, 90 % d'économie (FullFandomRefontes)
+            MonoModHooks.Add(typeof(Photoviscerator).GetMethod(nameof(Photoviscerator.CanConsumeAmmo)),
+                (orig_PhotoCanConsumeAmmo orig, Photoviscerator self, Item ammo, Player player) => FandomMode.IsFull || orig(self, ammo, player));
         }
     }
 

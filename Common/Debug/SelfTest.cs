@@ -1842,6 +1842,10 @@ namespace CalamityFandom.Common.Debug
             Item starmada = ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Ranged.Starmada>()];
             Expect(Common.Config.FandomMode.IsFull == (starmada.shoot == ModContent.ProjectileType<Content.Legacy.Projectiles.Ranged.LegacyStarmadaGun>() && starmada.useTime == 27),
                 "Refontes (lot 182) : Starmada de 2.0.1.005 en Full Fandom seulement");
+            // Lot 183 (06/12) : Photoviscerator de 2.0.1.005 (flammes Exo, fusées collantes) en Full Fandom seulement
+            Item photo = ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Ranged.Photoviscerator>()];
+            Expect(Common.Config.FandomMode.IsFull == (photo.shoot == ModContent.ProjectileType<Content.Legacy.Projectiles.Ranged.LegacyExoFire>() && !photo.channel),
+                "Refontes (lot 183) : Photoviscerator de 2.0.1.005 en Full Fandom seulement");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");

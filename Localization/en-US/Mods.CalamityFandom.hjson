@@ -7469,6 +7469,11 @@ Projectiles: {
 	LegacyPlasmaExplosion.DisplayName: Plasma Blast
 	LegacyAstralStar.DisplayName: Astral Star
 	LegacyGalacticaComet.DisplayName: Galactica Comet
+	LegacyExoFire.DisplayName: Exo Flames
+	LegacyExoLight.DisplayName: Exo Light
+	LegacyExoSpark.DisplayName: Exo Spark
+	LegacyExoFlareCluster.DisplayName: Exo Flare Cluster
+	LegacyExoFlare.DisplayName: Exo Flare
 	LegacyFlakKrakenProj.DisplayName: Flak Reticle
 	LegacyBrimstoneFireball.DisplayName: Brimstone Fireball
 	LegacyBrimstoneHomer.DisplayName: Homing Brimstone Fire
@@ -12053,6 +12058,12 @@ CrabulonMeat: {
 }
 
 FullFandomRefontes: {
+	Photoviscerator.Tooltip:
+		'''
+		90% chance to not consume gel
+		Fires a stream of exo flames and light that explodes into homing sparks
+		Right click to fire homing flares which stick to enemies and incinerate them
+		'''
 	Starmada.Tooltip: Fires a barrage of stars and plasma blasts
 	BlightedCleaver.Tooltip:
 		'''

@@ -4441,6 +4441,18 @@ pages décrivent les marteaux-boomerangs de 2.0.1.005 (projectiles portés, base
   (toujours faux) sauté par MonoMod en Full Fandom. Infobulle de la page.
 - [choix] Comète : Frostburn et On Fire! 5 s (page du Starmada) au lieu de Holy Flames 3 s (vieux code).
 
+### Lot du 06/12 (183) : Photoviscerator, version 2.0.1.005 en Full Fandom (`Common/Legacy/FullFandomRefontes.cs`)
+
+- Calamity en a fait un rayon tenu (Miracle Blight). Page : flammes Exo, bombes de lumière en étincelles chercheuses,
+  fusées collantes au clic droit = code de 2.0.1.005 (`LegacyPhotoviscerator1206.cs` : `LegacyExoFire`, `LegacyExoLight`,
+  `LegacyExoSpark` avec son ancien sprite, `LegacyExoFlareCluster`, `LegacyExoFlare`). Temps fixes 2/10 et 27 images,
+  90 % de chances de ne pas consommer de gel ; débuffs Exo (Exo Freeze de `Content/Buffs/ExoFreeze.cs`).
+- [choix] Bombes de lumière : deux, une fois sur huit par tir (page : « 12.5% chance per set ») au lieu du dernier tir de
+  chaque utilisation (vieux code, une fois sur cinq).
+- [technique] Exo Freeze seulement sur les PNJ (notre débuff n'agit pas sur les joueurs) ; les fusées sont créées par le
+  propriétaire seul (le vieux code les créait sur chaque client) ; étincelles toujours absentes en multijoueur (page,
+  vieux code). `CanConsumeAmmo` de l'arme actuelle sauté par MonoMod.
+
 ### Antlion Bar (03/12)
 
 - [choix] La page dit « 25 Antlion Ore au Glass Kiln » mais aucun registre ne contient la recette : ajoutée à notre wiki

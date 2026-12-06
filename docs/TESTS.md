@@ -2585,6 +2585,18 @@ Lot du 04/12 (114) : Flame Cube, Exo Box, Plague Station
 - [ ] Full Fandom : comète = Frostburn et On Fire! (petite explosion) ; étoile astrale = Astral Infection
 - [ ] Calamity++ : le Starmada de Calamity 2.2.2, inchangé
 
+## 208. Lot du 06/12 (183) : Photoviscerator (2.0.1.005, Full Fandom)
+
+`/wikigive Photoviscerator, Gel 999`
+
+- [ ] Full Fandom : Photoviscerator = lance-flammes tenu normalement (plus de rayon tenu ; le réservoir dessiné dans le dos vient de Calamity) :
+      flammes Exo (poussière violette, verte, parfois jaune) qui vont loin et traversent tout ; de temps en temps deux
+      bombes de lumière qui ondulent jusqu'au curseur, y tournent puis éclatent (bloc, ennemi ou au bout de 3 s) en trois
+      étincelles chercheuses ; Exo Freeze (ennemi immobile), Holy Flames, Frostburn, On Fire! ; ~1 Gel sur 10 consommé
+- [ ] Full Fandom : clic droit = grappe invisible entourée de quatre fusées lumineuses, qui vire vers l'ennemi proche à
+      travers les blocs et s'y colle (3 s) ; cadence fixe des deux tirs ; infobulle de la page
+- [ ] Calamity++ : le Photoviscerator de Calamity 2.2.2, inchangé
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (04/12) **Giant Plantera Bulb en double** : Calamity 2.2.2 en a déjà une (tuile `GiantPlanteraBulb`, 5 × 5, qui
