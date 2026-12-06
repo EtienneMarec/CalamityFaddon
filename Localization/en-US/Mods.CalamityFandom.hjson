@@ -7529,6 +7529,9 @@ Projectiles: {
 	LegacySealedSingularity.DisplayName: Sealed Singularity
 	LegacySingularityBlackhole.DisplayName: Black Hole
 	LegacySingularityShard.DisplayName: Singularity Shard
+	LegacyPhantasmalRuin.DisplayName: Phantasmal Ruin
+	LegacyPhantasmalRuinGhost.DisplayName: Phantasmal Ruin Clone
+	LegacyLostSoul.DisplayName: Lost Soul
 	PlagueBalloonBee.DisplayName: Plague Bee
 	VoidBarrierBurst.DisplayName: Void Barrier
 	VoidDarkEnergy.DisplayName: Dark Energy
@@ -11998,6 +12001,12 @@ CrabulonMeat: {
 }
 
 FullFandomRefontes: {
+	PhantasmalRuin.Tooltip:
+		'''
+		Fires an enormous ghost lance that emits lost souls as it flies
+		Explodes into tormented souls on enemy hits
+		Stealth strikes continuously leave spectral clones in their wake
+		'''
 	SealedSingularity.Tooltip:
 		'''
 		Shatters on impact, summoning a black hole that sucks in nearby enemies

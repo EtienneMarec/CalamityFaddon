@@ -4211,6 +4211,19 @@ code.
 - [technique] Sprites de Calamity, inchangés depuis 2.0.1.005. Comme pour le Duststorm in a Bottle, l'arme actuelle se
   charge (`channel`, retiré en Full) et remet la furtivité à zéro sans son projectile tenu : même contournement.
 
+### Lot du 06/12 (163) : Phantasmal Ruin, version 2.0.1.005 en Full Fandom (`Common/Legacy/FullFandomRefontesRogue.cs`)
+
+Même règle que le lot 151. Projectiles PhantasmalRuinProj (refait), PhantasmalRuinGhost (retiré) et LostSoulFriendly
+portés ; PhantasmalSoul de Calamity réutilisé (seul écart : traque après 35 images au lieu de 40). Multiplicateur
+furtif de 2.0.1.005 : dégâts ×1,22. Chiffres de la page (âmes 25 %, esprits 10 %, 4 esprits) = ceux du code (chaque
+paire d'esprits apparaît à 50 % : 0 à 4 en pratique).
+
+- [technique] La lance utilise l'ancien sprite de l'arme (celui de Calamity a changé) ; le clone, l'ancien sprite du
+  PhantasmalRuinGhost. Les âmes perdues de Calamity traversent désormais les blocs : la nôtre s'y arrête, comme dans
+  2.0.1.005 et la vidéo de la page.
+- La « cadence plus rapide » des clones (page) : même intervalle que les âmes dans le code (13 images), mais les clones
+  vont 5 fois plus vite ; pas d'autre changement.
+
 ### Antlion Bar (03/12)
 
 - [choix] La page dit « 25 Antlion Ore au Glass Kiln » mais aucun registre ne contient la recette : ajoutée à notre wiki

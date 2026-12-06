@@ -2525,4 +2525,180 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
             return false;
         }
     }
+
+    /// <summary>
+    /// Phantasmal Ruin (PhantasmalRuinProj de 2.0.1.005, refait) : lance fantôme qui ignore les blocs et laisse toutes les
+    /// 13 images une âme perdue (25 % des dégâts) ; en frappe furtive, un clone de la lance à la place (25 %, plus rapide).
+    /// À l'impact : 4 esprits fantasmagoriques (10 %, chacun avec 50 % de chances par paire) qui reviennent vers le joueur
+    /// s'il s'éloigne puis traquent les ennemis (PhantasmalSoul de Calamity, inchangé). Sprite de l'arme de 2.0.1.005.
+    /// </summary>
+    public class LegacyPhantasmalRuin : ModProjectile
+    {
+        private const int Lifetime = 600;
+        private const int FramesPerSubProjectile = 13;
+
+        public override void SetStaticDefaults()
+        {
+            ProjectileID.Sets.TrailCacheLength[Type] = 12;
+            ProjectileID.Sets.TrailingMode[Type] = 1;
+        }
+
+        public override void SetDefaults()
+        {
+            Projectile.width = 30;
+            Projectile.height = 30;
+            Projectile.friendly = true;
+            Projectile.ignoreWater = true;
+            Projectile.penetrate = 1;
+            Projectile.tileCollide = false;
+            Projectile.timeLeft = Lifetime;
+            Projectile.extraUpdates = 1;
+            Projectile.DamageType = ModContent.GetInstance<RogueDamageClass>();
+        }
+
+        public override bool PreDraw(ref Color lightColor)
+        {
+            CalamityUtils.DrawAfterimagesCentered(Projectile, ProjectileID.Sets.TrailingMode[Type], lightColor, 3);
+            return false;
+        }
+
+        public override void AI()
+        {
+            Projectile.rotation = Projectile.velocity.ToRotation() + MathHelper.PiOver4;
+            Dust d = Dust.NewDustDirect(Projectile.position + Projectile.velocity, Projectile.width, Projectile.height, 175, Projectile.velocity.X * 0.25f, Projectile.velocity.Y * 0.25f, 0, default, 0.85f);
+            d.noLight = true;
+            Lighting.AddLight(Projectile.Center + Projectile.velocity * 0.1f, 0.4f, 0.7f, 0.9f);
+
+            bool fire = (Lifetime - Projectile.timeLeft) % (Projectile.MaxUpdates * FramesPerSubProjectile) == 8;
+            if (Projectile.owner == Main.myPlayer && fire)
+            {
+                bool stealth = Projectile.Calamity().stealthStrike;
+                int type = stealth ? ModContent.ProjectileType<LegacyPhantasmalRuinGhost>() : ModContent.ProjectileType<LegacyLostSoul>();
+                Vector2 velocity = stealth
+                    ? (Projectile.velocity * 0.4f).RotatedBy(Main.rand.NextFloat(-0.04f, 0.04f))
+                    : Projectile.velocity * 0.08f + Main.rand.NextVector2Circular(0.4f, 0.4f);
+                Projectile.NewProjectile(Projectile.GetSource_FromThis(), Projectile.Center, velocity, type, (int)(Projectile.damage * 0.25f),
+                    Projectile.knockBack * (stealth ? 1f : 0.25f), Projectile.owner);
+            }
+        }
+
+        public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => Burst();
+
+        public override void OnHitPlayer(Player target, Player.HurtInfo info) => Burst();
+
+        private void Burst()
+        {
+            if (Projectile.owner != Main.myPlayer)
+                return;
+            const int souls = 4;
+            int type = ModContent.ProjectileType<CalamityMod.Projectiles.Rogue.PhantasmalSoul>();
+            int damage = (int)(Projectile.damage * 0.1f);
+            Vector2 velocity = (Vector2.UnitX * 5f).RotatedBy(Main.rand.NextFloat(-0.07f, 0.07f) + MathHelper.PiOver4);
+            for (int i = 0; i < souls; i += 2)
+            {
+                // Chaque paire a sa propre force de retour vers le joueur (ai[1] de PhantasmalSoul)
+                float homing = Main.rand.NextFloat() + 0.5f;
+                if (Main.rand.NextBool(2))
+                    Projectile.NewProjectile(Projectile.GetSource_FromThis(), Projectile.Center, velocity, type, damage, 0f, Projectile.owner, 0f, homing);
+                if (Main.rand.NextBool(2))
+                    Projectile.NewProjectile(Projectile.GetSource_FromThis(), Projectile.Center, -velocity, type, damage, 0f, Projectile.owner, 0f, homing);
+                velocity = velocity.RotatedBy(MathHelper.TwoPi / souls);
+            }
+        }
+    }
+
+    /// <summary>Clone translucide de la Phantasmal Ruin (PhantasmalRuinGhost de 2.0.1.005) : apparaît en fondu, traque à 300 px, 4 s.</summary>
+    public class LegacyPhantasmalRuinGhost : ModProjectile
+    {
+        public override void SetDefaults()
+        {
+            Projectile.width = 30;
+            Projectile.height = 30;
+            Projectile.friendly = true;
+            Projectile.ignoreWater = true;
+            Projectile.penetrate = 1;
+            Projectile.tileCollide = false;
+            Projectile.timeLeft = 240;
+            Projectile.extraUpdates = 1;
+            Projectile.DamageType = ModContent.GetInstance<RogueDamageClass>();
+        }
+
+        public override void AI()
+        {
+            Projectile.rotation = Projectile.velocity.ToRotation() + MathHelper.PiOver4;
+            if (Projectile.timeLeft >= 207)
+                Projectile.alpha += 6;
+            CalamityUtils.HomeInOnNPC(Projectile, true, 300f, 12f, 40f);
+        }
+
+        public override Color? GetAlpha(Color lightColor) => new Color(100, 200, 255, 100);
+
+        public override bool PreDraw(ref Color lightColor)
+        {
+            if (Projectile.timeLeft > 239)
+                return false;
+            Texture2D texture = Terraria.GameContent.TextureAssets.Projectile[Type].Value;
+            Main.EntitySpriteDraw(texture, Projectile.Center - Main.screenPosition, null, Projectile.GetAlpha(lightColor), Projectile.rotation, texture.Size() / 2f, Projectile.scale, SpriteEffects.None, 0);
+            return false;
+        }
+    }
+
+    /// <summary>
+    /// Âme perdue de la Phantasmal Ruin (LostSoulFriendly de 2.0.1.005) : flotte, ne touche rien pendant 1/2 s puis traque
+    /// à 600 px ; contrairement à l'actuelle, s'arrête sur les blocs (vidéo de la page). Sprite de Calamity (inchangé).
+    /// </summary>
+    public class LegacyLostSoul : ModProjectile
+    {
+        public override string Texture => "CalamityMod/Projectiles/Rogue/LostSoulFriendly";
+
+        public override void SetStaticDefaults()
+        {
+            Main.projFrames[Type] = 4;
+            ProjectileID.Sets.TrailCacheLength[Type] = 4;
+            ProjectileID.Sets.TrailingMode[Type] = 0;
+        }
+
+        public override void SetDefaults()
+        {
+            Projectile.width = 16;
+            Projectile.height = 16;
+            Projectile.friendly = true;
+            Projectile.ignoreWater = true;
+            Projectile.penetrate = 1;
+            Projectile.timeLeft = 240;
+            Projectile.extraUpdates = 1;
+            Projectile.alpha = 150;
+            Projectile.DamageType = ModContent.GetInstance<RogueDamageClass>();
+        }
+
+        public override bool? CanHitNPC(NPC target) => Projectile.timeLeft < 210 && target.CanBeChasedBy(Projectile) ? null : false;
+
+        public override void AI()
+        {
+            if (++Projectile.frameCounter > 8)
+            {
+                Projectile.frame = (Projectile.frame + 1) % Main.projFrames[Type];
+                Projectile.frameCounter = 0;
+            }
+            Lighting.AddLight(Projectile.Center, 0.25f, 0.25f, 0.25f);
+            Projectile.spriteDirection = Projectile.direction = (Projectile.velocity.X > 0).ToDirectionInt();
+            Projectile.rotation = Projectile.velocity.ToRotation() + (Projectile.spriteDirection == 1 ? 0f : MathHelper.Pi);
+            if (Projectile.timeLeft < 210)
+                CalamityUtils.HomeInOnNPC(Projectile, false, 600f, 12f, 20f);
+        }
+
+        public override void OnKill(int timeLeft)
+        {
+            for (int i = 0; i <= 10; i++)
+                Dust.NewDust(Projectile.position, Projectile.width, Projectile.height, 175, 0f, 0f, 100, default, 1f);
+        }
+
+        public override Color? GetAlpha(Color lightColor) => new Color(150, 150, 150, 150);
+
+        public override bool PreDraw(ref Color lightColor)
+        {
+            CalamityUtils.DrawAfterimagesCentered(Projectile, ProjectileID.Sets.TrailingMode[Type], lightColor, 1);
+            return false;
+        }
+    }
 }

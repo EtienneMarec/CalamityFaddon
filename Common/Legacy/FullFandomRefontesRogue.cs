@@ -68,6 +68,9 @@ namespace CalamityFandom.Common.Legacy
     /// - Wiki : Sealed Singularity.txt — flacon qui se brise en trou noir (5 s) qui attire les ennemis, et 3 éclats ; frappe
     ///   furtive (72 %) : trou noir de 8 s qui attire de plus loin et plus fort. L'arme actuelle (tenue pour charger) est
     ///   neutralisée comme le Duststorm in a Bottle.
+    /// Lot du 06/12 (163) :
+    /// - Wiki : Phantasmal Ruin.txt — lance fantôme qui laisse des âmes perdues (25 %, s'arrêtent sur les blocs) et éclate en
+    ///   esprits fantasmagoriques (10 %) ; frappe furtive (122 %) : des clones de la lance à tête chercheuse à la place des âmes.
     /// </summary>
     public class FullFandomRefontesRogue : GlobalItem
     {
@@ -82,7 +85,7 @@ namespace CalamityFandom.Common.Legacy
             || entity.type == ModContent.ItemType<Whitewater>() || entity.type == ModContent.ItemType<DuststormInABottle>()
             || entity.type == ModContent.ItemType<WalkingCane>() || entity.type == ModContent.ItemType<Equanimity>()
             || entity.type == ModContent.ItemType<ProfanedPartisan>() || entity.type == ModContent.ItemType<ShardofAntumbra>()
-            || entity.type == ModContent.ItemType<SealedSingularity>());
+            || entity.type == ModContent.ItemType<SealedSingularity>() || entity.type == ModContent.ItemType<PhantasmalRuin>());
 
         /// <summary>Multiplicateurs furtifs de 2.0.1.005 (dégâts, vitesse).</summary>
         private static (float damage, float velocity) OldStealth(int type)
@@ -111,6 +114,8 @@ namespace CalamityFandom.Common.Legacy
                 return (1.5f, 1f);
             if (type == ModContent.ItemType<SealedSingularity>())
                 return (0.72f, 1f);
+            if (type == ModContent.ItemType<PhantasmalRuin>())
+                return (1.22f, 1f);
             return (1f, 1f);
         }
 
@@ -191,6 +196,8 @@ namespace CalamityFandom.Common.Legacy
                 item.channel = false;
                 item.UseSound = Terraria.ID.SoundID.Item106;
             }
+            else if (item.type == ModContent.ItemType<PhantasmalRuin>())
+                item.shoot = ModContent.ProjectileType<LegacyPhantasmalRuin>();
         }
 
         // Autant de boomerangs en vol que d'exemplaires dans la pile

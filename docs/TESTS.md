@@ -2354,6 +2354,16 @@ Lot du 04/12 (114) : Flame Cube, Exo Box, Plague Station
       Infobulle de la page
 - [ ] Calamity++ : Sealed Singularity de Calamity 2.2.2, inchangée
 
+## 188. Lot du 06/12 (163) : Phantasmal Ruin, version 2.0.1.005 en Full Fandom
+
+`/wikigive Phantasmal Ruin`
+
+- [ ] Full Fandom : lance fantôme (ancien sprite) qui traverse les blocs et sème régulièrement des âmes perdues grises
+      qui flottent, s'arrêtent sur les blocs et visent les ennemis après 1/2 s ; à l'impact, 0 à 4 esprits violets qui
+      reviennent vers le joueur s'il s'éloigne puis visent les ennemis ; frappe furtive : des clones bleus translucides de
+      la lance, à tête chercheuse, à la place des âmes. Infobulle de la page
+- [ ] Calamity++ : Phantasmal Ruin de Calamity 2.2.2, inchangée
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (04/12) **Giant Plantera Bulb en double** : Calamity 2.2.2 en a déjà une (tuile `GiantPlanteraBulb`, 5 × 5, qui
