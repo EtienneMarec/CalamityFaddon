@@ -3215,4 +3215,234 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
             return false;
         }
     }
+
+    /// <summary>
+    /// Dynamic Pursuer (DynamicPursuerProjectile de 2.0.1.005, retouché depuis : vitesses, cadences, dégâts des éclairs,
+    /// lasers pendant les ricochets) : disque rapide qui revient au premier coup, sur un bloc ou après 45 mises à jour, en
+    /// accélérant ; au retour, éclair (25 %, cible la plus proche à 30 blocs) tous les 300 px parcourus. Frappe furtive :
+    /// ricoche vers l'ennemi le plus proche (62,5 blocs) en lançant des éclairs, explosion de plasma au 4e coup, puis deux
+    /// lasers au hasard (30 %) avec les éclairs au retour. Éclairs et lasers de Calamity (la zone d'effet des éclairs de
+    /// 2.0.1.005 est rendue par <see cref="LegacyDynamicPursuerBolts"/>). Sprite et masque lumineux de Calamity (inchangés).
+    /// </summary>
+    public class LegacyDynamicPursuer : ModProjectile
+    {
+        public override string Texture => "CalamityMod/Projectiles/Rogue/DynamicPursuerProjectile";
+
+        private const float MaxTargetSearchDistance = 480f;
+        private float electricCharge;
+        private float laserCharge;
+        private bool ricochet;
+        private NPC nextTarget;
+        private int glowmaskFrame;
+
+        private bool ReturningToPlayer
+        {
+            get => Projectile.ai[0] == 1f;
+            set => Projectile.ai[0] = value ? 1f : 0f;
+        }
+
+        private ref float Time => ref Projectile.ai[1];
+
+        public override void SetStaticDefaults()
+        {
+            ProjectileID.Sets.TrailCacheLength[Type] = 4;
+            ProjectileID.Sets.TrailingMode[Type] = 0;
+        }
+
+        public override void SetDefaults()
+        {
+            Projectile.width = 30;
+            Projectile.height = 30;
+            Projectile.friendly = true;
+            Projectile.penetrate = -1;
+            Projectile.extraUpdates = 1;
+            Projectile.DamageType = ModContent.GetInstance<RogueDamageClass>();
+        }
+
+        public override void AI()
+        {
+            Lighting.AddLight(Projectile.Center, Color.Blue.ToVector3());
+            Player player = Main.player[Projectile.owner];
+            if (++Projectile.frameCounter > 8)
+            {
+                glowmaskFrame = (glowmaskFrame + 1) % 9;
+                Projectile.frameCounter = 0;
+            }
+            Time++;
+            if (!ReturningToPlayer)
+            {
+                if (Time >= 45f && !ricochet)
+                {
+                    ReturningToPlayer = true;
+                    Projectile.tileCollide = false;
+                    Projectile.netUpdate = true;
+                }
+                else if (ricochet)
+                {
+                    if (nextTarget != null && nextTarget.active)
+                        Projectile.velocity = (float)Math.Pow(Math.E, Time / 100) * (nextTarget.Center - Projectile.Center).SafeNormalize(Vector2.One);
+                    electricCharge += Projectile.velocity.Length();
+                    if (electricCharge >= 300f)
+                    {
+                        electricCharge -= 300f;
+                        FireElectricity((int)(Projectile.damage * 0.25f));
+                    }
+                }
+            }
+            else
+            {
+                float distance = Projectile.Distance(player.Center);
+                if (distance > 3000f)
+                {
+                    Projectile.Kill();
+                    return;
+                }
+                float maxSpeed = (float)Math.Pow(Math.E, Time / (Projectile.Calamity().stealthStrike ? 125f : 175f));
+                Vector2 ideal = (player.Center - Projectile.Center) / Math.Max(distance, 1f) * maxSpeed;
+                float acceleration = (float)Math.Pow(Math.E, Time / 300);
+                Projectile.velocity.X += Math.Sign(ideal.X - Projectile.velocity.X) * acceleration;
+                Projectile.velocity.Y += Math.Sign(ideal.Y - Projectile.velocity.Y) * acceleration;
+                electricCharge += Projectile.velocity.Length();
+                laserCharge = electricCharge;
+                if (electricCharge >= 300f)
+                {
+                    electricCharge -= 300f;
+                    FireElectricity((int)(Projectile.damage * 0.25f));
+                }
+                if (Projectile.Calamity().stealthStrike && laserCharge >= 300f)
+                {
+                    laserCharge -= 300f;
+                    Projectile.velocity = Vector2.Zero;
+                    FireLasers((int)(Projectile.damage * 0.3f));
+                }
+                if (Main.myPlayer == Projectile.owner && Projectile.Hitbox.Intersects(player.Hitbox))
+                    Projectile.Kill();
+            }
+            Projectile.rotation += 0.25f;
+        }
+
+        private void FireElectricity(int damage)
+        {
+            if (Main.myPlayer != Projectile.owner)
+                return;
+            NPC target = Projectile.Center.ClosestNPCAt(MaxTargetSearchDistance);
+            if (target == null)
+                return;
+            Vector2 gem = (Vector2.UnitY * -12f).RotatedBy(Projectile.rotation);
+            Vector2 initialVelocity = Projectile.SafeDirectionTo(target.Center) * 2f;
+            if (Main.rand.NextBool(2))
+                initialVelocity = initialVelocity.RotatedByRandom(0.4f);
+            Projectile bolt = Projectile.NewProjectileDirect(Projectile.GetSource_FromThis(), Projectile.Center + gem, Projectile.SafeDirectionTo(target.Center) * 3f,
+                ModContent.ProjectileType<CalamityMod.Projectiles.Rogue.DynamicPursuerElectricity>(), damage, Projectile.knockBack, Projectile.owner, initialVelocity.ToRotation(), Main.rand.Next(100));
+            bolt.GetGlobalProjectile<LegacyDynamicPursuerBolts>().Legacy = true;
+        }
+
+        private void FireLasers(int damage)
+        {
+            if (Main.myPlayer != Projectile.owner)
+                return;
+            int type = ModContent.ProjectileType<CalamityMod.Projectiles.Rogue.DynamicPursuerLaser>();
+            for (int side = -1; side <= 1; side += 2)
+            {
+                Vector2 direction = new Vector2(Main.rand.Next(-10, 10), Main.rand.Next(-10, 10));
+                SoundEngine.PlaySound(SoundID.Item12 with { Volume = SoundID.Item12.Volume * 0.4f }, Projectile.Center);
+                Projectile.NewProjectile(Projectile.GetSource_FromThis(), Projectile.Center + new Vector2(27 * side, 7).RotatedBy(Projectile.rotation), direction * 3f, type, damage, Projectile.knockBack, Projectile.owner);
+            }
+        }
+
+        public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone)
+        {
+            bool stealth = Projectile.Calamity().stealthStrike;
+            if ((stealth && Projectile.numHits == 4 || !stealth) && !ReturningToPlayer)
+            {
+                if (stealth && Projectile.numHits == 4)
+                {
+                    if (Main.myPlayer == Projectile.owner)
+                        Projectile.NewProjectile(Projectile.GetSource_FromThis(), Projectile.Center, Vector2.Zero, ModContent.ProjectileType<CalamityMod.Projectiles.DraedonsArsenal.MassivePlasmaExplosion>(),
+                            Projectile.damage, Projectile.knockBack * 2f, Projectile.owner);
+                    if (!Main.dedServ)
+                    {
+                        for (int i = 0; i < 220; i++)
+                        {
+                            int type = Main.rand.NextBool(2) ? 261 : 107;
+                            Dust dust = Dust.NewDustPerfect(Projectile.Center + Main.rand.NextVector2Circular(10f, 10f), type);
+                            dust.scale = Main.rand.NextFloat(1.6f, 2.2f);
+                            dust.velocity = Main.rand.NextVector2CircularEdge(75f, 75f) * (type == 261 ? 1.5f : 1f);
+                            dust.noGravity = true;
+                        }
+                    }
+                }
+                ReturningToPlayer = true;
+                ricochet = false;
+                return;
+            }
+            // Ricochet vers l'ennemi le plus proche (hors cible actuelle) à moins de 1000 px
+            ricochet = true;
+            nextTarget = null;
+            float closest = 1000f;
+            foreach (NPC npc in Main.ActiveNPCs)
+            {
+                if (npc.whoAmI == target.whoAmI || !npc.CanBeChasedBy(Projectile))
+                    continue;
+                float d = Projectile.Distance(npc.Center);
+                if (d < closest)
+                {
+                    closest = d;
+                    nextTarget = npc;
+                }
+            }
+            if (nextTarget == null)
+                ReturningToPlayer = true;
+        }
+
+        public override bool OnTileCollide(Vector2 oldVelocity)
+        {
+            ReturningToPlayer = true;
+            Projectile.tileCollide = false;
+            Projectile.netUpdate = true;
+            if (Projectile.velocity.X != oldVelocity.X)
+                Projectile.velocity.X = -oldVelocity.X;
+            if (Projectile.velocity.Y != oldVelocity.Y)
+                Projectile.velocity.Y = -oldVelocity.Y;
+            return false;
+        }
+
+        public override bool PreDraw(ref Color lightColor)
+        {
+            CalamityUtils.DrawAfterimagesCentered(Projectile, ProjectileID.Sets.TrailingMode[Type], lightColor, ProjectileID.Sets.TrailCacheLength[Type]);
+            Texture2D texture = Terraria.GameContent.TextureAssets.Projectile[Type].Value;
+            Texture2D glowmask = ModContent.Request<Texture2D>("CalamityMod/Projectiles/Rogue/DynamicPursuerProjectileGlowmask").Value;
+            Rectangle frame = glowmask.Frame(1, 9, 0, glowmaskFrame);
+            Vector2 origin = frame.Size() / 2f;
+            Vector2 drawPosition = Projectile.Center - Main.screenPosition;
+            Main.EntitySpriteDraw(texture, drawPosition, null, Projectile.GetAlpha(lightColor), Projectile.rotation, origin, Projectile.scale, SpriteEffects.None, 0);
+            Main.EntitySpriteDraw(glowmask, drawPosition, frame, Color.White, Projectile.rotation, origin, Projectile.scale, SpriteEffects.None, 0);
+            return false;
+        }
+    }
+
+    /// <summary>
+    /// Éclairs du Dynamic Pursuer lancés par <see cref="LegacyDynamicPursuer"/> : en 2.0.1.005 ils frappaient tout autour
+    /// d'eux (zone de 60 px) en disparaissant (page : « small area of effect ») ; l'éclair actuel ne le fait plus.
+    /// </summary>
+    public class LegacyDynamicPursuerBolts : GlobalProjectile
+    {
+        public bool Legacy;
+
+        public override bool InstancePerEntity => true;
+
+        public override bool AppliesToEntity(Projectile entity, bool lateInstantiation) =>
+            entity.type == ModContent.ProjectileType<CalamityMod.Projectiles.Rogue.DynamicPursuerElectricity>();
+
+        public override void OnKill(Projectile projectile, int timeLeft)
+        {
+            if (!Legacy || projectile.owner != Main.myPlayer)
+                return;
+            projectile.ExpandHitboxBy(60);
+            projectile.maxPenetrate = projectile.penetrate = -1;
+            projectile.usesLocalNPCImmunity = true;
+            projectile.localNPCHitCooldown = 10;
+            projectile.Damage();
+        }
+    }
 }

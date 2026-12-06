@@ -78,6 +78,9 @@ namespace CalamityFandom.Common.Legacy
     /// Lot du 06/12 (165) :
     /// - Wiki : Eclipse_s Fall.txt — javelot qui traverse tout et fait tomber 3 à 5 petites lances à chaque coup ; frappe
     ///   furtive : se plante 10 s dans l'ennemi et fait tomber des lances en continu.
+    /// Lot du 06/12 (166) :
+    /// - Wiki : Dynamic Pursuer.txt — disque rapide qui revient en accélérant et lance des éclairs (25 %, petite zone
+    ///   d'effet) ; frappe furtive (15 % des dégâts, 120 % de la vitesse) : ricoche 4 fois, explosion de plasma, lasers au retour.
     /// </summary>
     public class FullFandomRefontesRogue : GlobalItem
     {
@@ -92,7 +95,7 @@ namespace CalamityFandom.Common.Legacy
             || entity.type == ModContent.ItemType<Whitewater>() || entity.type == ModContent.ItemType<DuststormInABottle>()
             || entity.type == ModContent.ItemType<WalkingCane>() || entity.type == ModContent.ItemType<Equanimity>()
             || entity.type == ModContent.ItemType<ProfanedPartisan>() || entity.type == ModContent.ItemType<ShardofAntumbra>()
-            || entity.type == ModContent.ItemType<SealedSingularity>() || entity.type == ModContent.ItemType<PhantasmalRuin>() || entity.type == ModContent.ItemType<Supernova>() || entity.type == ModContent.ItemType<EclipsesFall>());
+            || entity.type == ModContent.ItemType<SealedSingularity>() || entity.type == ModContent.ItemType<PhantasmalRuin>() || entity.type == ModContent.ItemType<Supernova>() || entity.type == ModContent.ItemType<EclipsesFall>() || entity.type == ModContent.ItemType<DynamicPursuer>());
 
         /// <summary>Multiplicateurs furtifs de 2.0.1.005 (dégâts, vitesse).</summary>
         private static (float damage, float velocity) OldStealth(int type)
@@ -125,6 +128,8 @@ namespace CalamityFandom.Common.Legacy
                 return (1.22f, 1f);
             if (type == ModContent.ItemType<Supernova>())
                 return (1.08f, 1f);
+            if (type == ModContent.ItemType<DynamicPursuer>())
+                return (0.15f, 1.2f);
             return (1f, 1f);
         }
 
@@ -215,6 +220,8 @@ namespace CalamityFandom.Common.Legacy
             }
             else if (item.type == ModContent.ItemType<EclipsesFall>())
                 item.shoot = ModContent.ProjectileType<LegacyEclipsesFall>();
+            else if (item.type == ModContent.ItemType<DynamicPursuer>())
+                item.shoot = ModContent.ProjectileType<LegacyDynamicPursuer>();
         }
 
         // Autant de boomerangs en vol que d'exemplaires dans la pile ; Supernova : pas de clic droit (charge de l'arme actuelle)

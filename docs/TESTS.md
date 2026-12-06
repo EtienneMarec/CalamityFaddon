@@ -2385,6 +2385,17 @@ Lot du 04/12 (114) : Flame Cube, Exo Box, Plague Station
       toutes les ~1/6 s. Infobulle de la page
 - [ ] Calamity++ : Eclipse's Fall de Calamity 2.2.2 (fragments de lumière), inchangée
 
+## 191. Lot du 06/12 (166) : Dynamic Pursuer, version 2.0.1.005 en Full Fandom
+
+`/wikigive Dynamic Pursuer`
+
+- [ ] Full Fandom : disque rapide qui revient au premier coup, sur un bloc ou après ~0,4 s, lentement puis de plus en
+      plus vite ; au retour, éclairs bleus vers l'ennemi le plus proche (30 blocs), d'autant plus fréquents qu'il va
+      vite, qui touchent tout autour d'eux en disparaissant ; frappe furtive (beaucoup moins de dégâts) : ricoche d'ennemi
+      en ennemi en lançant des éclairs, grosse explosion de plasma au 4e coup, puis au retour deux lasers rouges au
+      hasard avec les éclairs (le disque s'arrête un instant à chaque salve). Infobulle de la page
+- [ ] Calamity++ : Dynamic Pursuer de Calamity 2.2.2, inchangé
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (04/12) **Giant Plantera Bulb en double** : Calamity 2.2.2 en a déjà une (tuile `GiantPlanteraBulb`, 5 × 5, qui

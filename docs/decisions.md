@@ -4248,6 +4248,19 @@ ceux du code.
   de 2.0.1.005 les faisait viser à travers.
 - « toutes les 1/12 s » (page) : 8 à 13 images dans le code (≈ 1/6 s), alternativement 1 et 2 lances ; gardé.
 
+### Lot du 06/12 (166) : Dynamic Pursuer, version 2.0.1.005 en Full Fandom (`Common/Legacy/FullFandomRefontesRogue.cs`)
+
+Même règle que le lot 151. DynamicPursuerProjectile de 2.0.1.005 porté (Calamity l'a retouché : vitesses de retour,
+cadences, éclairs à 40 %, lasers pendant les ricochets, frappe une fois toutes les 160 images) ; multiplicateurs furtifs
+de 2.0.1.005 : dégâts ×0,15, vitesse ×1,2. Éclairs et lasers : projectiles actuels de Calamity (seuls la traînée, la
+durée et le temps entre deux coups des lasers ont changé), plus la zone d'effet de 60 px des éclairs à leur disparition
+(2.0.1.005 et page, `LegacyDynamicPursuerBolts`, pour les seuls éclairs de notre disque).
+
+- [technique] L'arme de 2.0.1.005 utilisait la charge de l'arsenal de Draedon (320) ; la page n'en parle pas (« non
+  consumable ») et l'arme actuelle n'en a plus : pas de charge.
+- Pourcentages furtifs de la page (éclairs 3 %, lasers 3,6 %, disque et explosion 12 %) : environ ceux du code (15 % des
+  dégâts × 25 % / 30 %) ; on garde le code.
+
 ### Antlion Bar (03/12)
 
 - [choix] La page dit « 25 Antlion Ore au Glass Kiln » mais aucun registre ne contient la recette : ajoutée à notre wiki
