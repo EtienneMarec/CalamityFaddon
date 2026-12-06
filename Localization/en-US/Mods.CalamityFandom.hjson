@@ -7522,6 +7522,9 @@ Projectiles: {
 	LegacyEquanimity.DisplayName: Equanimity
 	LegacyEquanimityLightShard.DisplayName: Light Shard
 	LegacyEquanimityDarkShard.DisplayName: Dark Shard
+	LegacyProfanedPartisan.DisplayName: Profaned Partisan
+	LegacyPartisanExplosion.DisplayName: Profaned Explosion
+	LegacyProfanedPartisanSpear.DisplayName: Profaned Spear
 	PlagueBalloonBee.DisplayName: Plague Bee
 	VoidBarrierBurst.DisplayName: Void Barrier
 	VoidDarkEnergy.DisplayName: Dark Energy
@@ -11991,6 +11994,11 @@ CrabulonMeat: {
 }
 
 FullFandomRefontes: {
+	ProfanedPartisan.Tooltip:
+		'''
+		Fires an unholy spear that explodes on death
+		Stealth strikes spawn smaller spears to fly along side it
+		'''
 	Equanimity.Tooltip:
 		'''
 		Throws a dark/light boomerang that confuses enemies

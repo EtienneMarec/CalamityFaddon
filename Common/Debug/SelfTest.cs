@@ -1715,6 +1715,10 @@ namespace CalamityFandom.Common.Debug
             Expect(Common.Config.FandomMode.IsFull == (ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Rogue.Equanimity>()].shoot
                     == ModContent.ProjectileType<Content.Legacy.Projectiles.Rogue.LegacyEquanimity>()),
                 "Refontes (lot 159) : Equanimity de 2.0.1.005 en Full Fandom seulement");
+            // Lot 160 (06/12) : Profaned Partisan de 2.0.1.005 en Full Fandom seulement
+            Expect(Common.Config.FandomMode.IsFull == (ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Rogue.ProfanedPartisan>()].shoot
+                    == ModContent.ProjectileType<Content.Legacy.Projectiles.Rogue.LegacyProfanedPartisan>()),
+                "Refontes (lot 160) : Profaned Partisan de 2.0.1.005 en Full Fandom seulement");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");

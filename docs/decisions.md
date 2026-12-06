@@ -4185,6 +4185,15 @@ aucun multiplicateur furtif.
   (la page ne chiffre que les premiers).
 - [technique] Sprites de 2.0.1.005 (disque et éclats, refaits depuis).
 
+### Lot du 06/12 (160) : Profaned Partisan, version 2.0.1.005 en Full Fandom (`Common/Legacy/FullFandomRefontesRogue.cs`)
+
+Même règle que le lot 151. Projectiles ProfanedPartisanProj et ProfanedPartisanSpear (refaits) portés, explosion
+PartisanExplosion recopiée ; aucun multiplicateur furtif.
+
+- [choix] La lance traverse 5 ennemis (page : « after piercing 5 enemies » ; 9 dans le code) ; Holy Flames 3 s pour tous
+  les projectiles (page ; l'explosion donnait 2 s, d'où sa copie au lieu de celle de Calamity).
+- [technique] Sprite de la lance de 2.0.1.005 (refait) ; petites lances avec le sprite de Calamity (inchangé).
+
 ### Antlion Bar (03/12)
 
 - [choix] La page dit « 25 Antlion Ore au Glass Kiln » mais aucun registre ne contient la recette : ajoutée à notre wiki

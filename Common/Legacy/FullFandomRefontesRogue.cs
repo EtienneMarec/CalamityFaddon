@@ -58,6 +58,9 @@ namespace CalamityFandom.Common.Legacy
     /// Lot du 06/12 (159) :
     /// - Wiki : Equanimity.txt — disque rapide qui revient (Confused) : éclats de lumière sur les ennemis touchés à l'aller,
     ///   éclats d'ombre à tête chercheuse au retour ; frappe furtive : les deux sortes à chaque fois.
+    /// Lot du 06/12 (160) :
+    /// - Wiki : Profaned Partisan.txt — lance qui traverse 5 ennemis et explose (Holy Flames 3 s) ; frappe furtive : petites
+    ///   Profaned Spears qui l'accompagnent, rebondissent puis visent les ennemis.
     /// </summary>
     public class FullFandomRefontesRogue : GlobalItem
     {
@@ -70,7 +73,8 @@ namespace CalamityFandom.Common.Legacy
             || entity.type == ModContent.ItemType<CraniumSmasher>() || entity.type == ModContent.ItemType<ContaminatedBile>()
             || entity.type == ModContent.ItemType<ScourgeoftheDesert>() || entity.type == ModContent.ItemType<StormfrontRazor>()
             || entity.type == ModContent.ItemType<Whitewater>() || entity.type == ModContent.ItemType<DuststormInABottle>()
-            || entity.type == ModContent.ItemType<WalkingCane>() || entity.type == ModContent.ItemType<Equanimity>());
+            || entity.type == ModContent.ItemType<WalkingCane>() || entity.type == ModContent.ItemType<Equanimity>()
+            || entity.type == ModContent.ItemType<ProfanedPartisan>());
 
         /// <summary>Multiplicateurs furtifs de 2.0.1.005 (dégâts, vitesse).</summary>
         private static (float damage, float velocity) OldStealth(int type)
@@ -161,6 +165,8 @@ namespace CalamityFandom.Common.Legacy
             }
             else if (item.type == ModContent.ItemType<Equanimity>())
                 item.shoot = ModContent.ProjectileType<LegacyEquanimity>();
+            else if (item.type == ModContent.ItemType<ProfanedPartisan>())
+                item.shoot = ModContent.ProjectileType<LegacyProfanedPartisan>();
         }
 
         // Autant de boomerangs en vol que d'exemplaires dans la pile

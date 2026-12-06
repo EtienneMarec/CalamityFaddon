@@ -2326,6 +2326,15 @@ Lot du 04/12 (114) : Flame Cube, Exo Box, Plague Station
       d'ombre qui visent les ennemis ; frappe furtive : les deux sortes d'éclats à chaque fois. Infobulle de la page
 - [ ] Calamity++ : Equanimity de Calamity 2.2.2, inchangée
 
+## 185. Lot du 06/12 (160) : Profaned Partisan, version 2.0.1.005 en Full Fandom
+
+`/wikigive Profaned Partisan`
+
+- [ ] Full Fandom : lance très rapide à traînée jaune qui traverse 5 ennemis et explose contre un bloc ou au 5e ennemi
+      (Holy Flames 3 s partout) ; frappe furtive : de petites lances l'accompagnent, rebondissent sur le premier bloc ou
+      ennemi puis visent les ennemis proches. Infobulle de la page
+- [ ] Calamity++ : Profaned Partisan de Calamity 2.2.2, inchangée
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (04/12) **Giant Plantera Bulb en double** : Calamity 2.2.2 en a déjà une (tuile `GiantPlanteraBulb`, 5 × 5, qui

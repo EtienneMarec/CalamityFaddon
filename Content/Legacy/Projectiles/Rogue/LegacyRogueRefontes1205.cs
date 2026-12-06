@@ -2144,4 +2144,185 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
     {
         protected override bool Homing => true;
     }
+
+    /// <summary>
+    /// Profaned Partisan (ProfanedPartisanProj de 2.0.1.005, refait) : lance rapide (4 mises à jour par image) qui traverse
+    /// 5 ennemis (page ; 9 dans le code) et explose (80 %) contre un bloc ou à la fin ; Holy Flames 3 s. Frappe furtive :
+    /// sème de petites Profaned Spears (40 %) qui l'accompagnent. Sprite de l'arme de 2.0.1.005.
+    /// </summary>
+    public class LegacyProfanedPartisan : ModProjectile
+    {
+        public override void SetStaticDefaults()
+        {
+            ProjectileID.Sets.TrailCacheLength[Type] = 6;
+            ProjectileID.Sets.TrailingMode[Type] = 0;
+        }
+
+        public override void SetDefaults()
+        {
+            Projectile.width = Projectile.height = 20;
+            Projectile.friendly = true;
+            Projectile.penetrate = 5;
+            Projectile.timeLeft = 600;
+            Projectile.extraUpdates = 3;
+            Projectile.tileCollide = false;
+            Projectile.ignoreWater = true;
+            Projectile.DamageType = ModContent.GetInstance<RogueDamageClass>();
+            Projectile.usesLocalNPCImmunity = true;
+            Projectile.localNPCHitCooldown = 12;
+        }
+
+        public override void AI()
+        {
+            if (Projectile.ai[0] < 0.4f)
+                Projectile.ai[0] += 0.1f;
+            else
+                Projectile.tileCollide = true;
+            Projectile.spriteDirection = Projectile.direction = (Projectile.velocity.X > 0).ToDirectionInt();
+            Projectile.rotation = Projectile.velocity.ToRotation() + (Projectile.spriteDirection == 1 ? 0f : MathHelper.Pi)
+                + MathHelper.ToRadians(45f) * Projectile.spriteDirection;
+            if (Projectile.spriteDirection == 1)
+            {
+                DrawOffsetX = -26;
+                DrawOriginOffsetX = 13;
+            }
+            else
+            {
+                DrawOffsetX = 2;
+                DrawOriginOffsetX = -13;
+            }
+            DrawOriginOffsetY = 2;
+            if (Main.rand.NextBool(3))
+            {
+                Dust dust = Dust.NewDustDirect(Projectile.position, Projectile.width, Projectile.height, (int)CalamityDusts.ProfanedFire, Projectile.velocity.X, Projectile.velocity.Y, 100, default, 1.1f);
+                dust.position = Projectile.Center;
+                dust.velocity = dust.velocity * 0.3f + Projectile.velocity * 0.85f;
+            }
+            Lighting.AddLight(Projectile.Center, 1f, 0.8f, 0.2f);
+            if (Projectile.Calamity().stealthStrike && Projectile.timeLeft % 18 == 0 && Projectile.owner == Main.myPlayer)
+            {
+                Vector2 position = Projectile.Center + new Vector2(Main.rand.NextFloat(-15f, 15f), Main.rand.NextFloat(-15f, 15f));
+                Projectile.NewProjectile(Projectile.GetSource_FromThis(), position, Projectile.velocity, ModContent.ProjectileType<LegacyProfanedPartisanSpear>(),
+                    (int)(Projectile.damage * 0.4f), 1f, Projectile.owner);
+            }
+        }
+
+        public override void OnKill(int timeLeft)
+        {
+            for (int i = 0; i < 20; i++)
+                Dust.NewDust(Projectile.position, Projectile.width, Projectile.height, (int)CalamityDusts.ProfanedFire, 0f, 0f, 50, default, 2.6f);
+            SoundEngine.PlaySound(SoundID.Item45, Projectile.position);
+            if (Projectile.owner == Main.myPlayer)
+                Projectile.NewProjectile(Projectile.GetSource_FromThis(), Projectile.Center, Vector2.Zero, ModContent.ProjectileType<LegacyPartisanExplosion>(),
+                    (int)(Projectile.damage * 0.8f), 8f, Projectile.owner);
+        }
+
+        public override bool PreDraw(ref Color lightColor)
+        {
+            CalamityUtils.DrawAfterimagesCentered(Projectile, ProjectileID.Sets.TrailingMode[Type], lightColor, 1);
+            return false;
+        }
+
+        public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(ModContent.BuffType<HolyFlames>(), 180);
+    }
+
+    /// <summary>Explosion de la Profaned Partisan (PartisanExplosion de Calamity, avec Holy Flames 3 s de la page au lieu de 2 s).</summary>
+    public class LegacyPartisanExplosion : ModProjectile
+    {
+        public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
+
+        public override void SetDefaults()
+        {
+            Projectile.width = Projectile.height = 100;
+            Projectile.DamageType = ModContent.GetInstance<RogueDamageClass>();
+            Projectile.friendly = true;
+            Projectile.timeLeft = 10;
+            Projectile.penetrate = -1;
+            Projectile.tileCollide = false;
+            Projectile.ignoreWater = true;
+            Projectile.usesLocalNPCImmunity = true;
+            Projectile.localNPCHitCooldown = -1;
+        }
+
+        public override void AI()
+        {
+            for (int i = 0; i < 7; i++)
+            {
+                Dust dust = Dust.NewDustDirect(Projectile.position, 33, 33, DustID.CopperCoin, Main.rand.NextFloat(-0.9f, 0.9f), Main.rand.NextFloat(-0.9f, 0.9f), 120, default, 2.6f);
+                dust.position = Projectile.Center;
+            }
+        }
+
+        public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(ModContent.BuffType<HolyFlames>(), 180);
+    }
+
+    /// <summary>
+    /// Petite Profaned Spear de la frappe furtive (ProfanedPartisanSpear de 2.0.1.005, refaite) : file avec la lance, rebondit
+    /// sur le premier bloc ou ennemi puis vise les ennemis proches ; Holy Flames 3 s. Sprite de Calamity (inchangé).
+    /// </summary>
+    public class LegacyProfanedPartisanSpear : ModProjectile
+    {
+        public override string Texture => "CalamityMod/Projectiles/Rogue/ProfanedPartisanSpear";
+        private int timer;
+
+        public override void SetDefaults()
+        {
+            Projectile.width = Projectile.height = 10;
+            Projectile.friendly = true;
+            Projectile.ignoreWater = true;
+            Projectile.DamageType = ModContent.GetInstance<RogueDamageClass>();
+            Projectile.penetrate = -1;
+            Projectile.extraUpdates = 3;
+            Projectile.usesLocalNPCImmunity = true;
+            Projectile.localNPCHitCooldown = 10;
+            Projectile.timeLeft = 600;
+        }
+
+        private void Rebound(Vector2 newVelocity)
+        {
+            if (Projectile.ai[1] == 1f)
+                return;
+            Projectile.velocity = newVelocity;
+            Projectile.ai[1] = 1f;
+            Projectile.ai[0] = 1f;
+            Projectile.extraUpdates = 2;
+            if (Projectile.timeLeft > 280)
+                Projectile.timeLeft = 280;
+        }
+
+        public override bool OnTileCollide(Vector2 oldVelocity)
+        {
+            Vector2 v = Projectile.velocity;
+            if (v.X != oldVelocity.X)
+                v.X = -oldVelocity.X;
+            if (v.Y != oldVelocity.Y)
+                v.Y = -oldVelocity.Y;
+            Rebound(v);
+            return false;
+        }
+
+        public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone)
+        {
+            target.AddBuff(ModContent.BuffType<HolyFlames>(), 180);
+            Rebound(-Projectile.velocity);
+        }
+
+        public override void AI()
+        {
+            Projectile.rotation = Projectile.velocity.ToRotation() + MathHelper.PiOver2;
+            if (Projectile.ai[0] == 1f)
+                timer++;
+            if (timer >= 5)
+                Projectile.penetrate = 1;
+            if (timer >= 10)
+                CalamityUtils.HomeInOnNPC(Projectile, !Projectile.tileCollide, 300f, 7f, 20f);
+        }
+
+        public override bool PreDraw(ref Color lightColor)
+        {
+            Texture2D tex = ModContent.Request<Texture2D>(Texture).Value;
+            Main.EntitySpriteDraw(tex, Projectile.Center - Main.screenPosition, null, Projectile.GetAlpha(lightColor), Projectile.rotation, tex.Size() / 2f, Projectile.scale, SpriteEffects.None, 0);
+            return false;
+        }
+    }
 }
