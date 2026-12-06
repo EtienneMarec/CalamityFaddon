@@ -75,6 +75,9 @@ namespace CalamityFandom.Common.Legacy
     /// - Wiki : Supernova.txt — bombe qui tombe et explose en grande explosion, 3 ou 4 pointes (60 %) et 6 énergies à tête
     ///   chercheuse (50 %), débuffs Exo ; frappe furtive (108 %) : des énergies tout au long du vol. L'arme actuelle (tenue pour
     ///   charger, clic droit) est neutralisée.
+    /// Lot du 06/12 (165) :
+    /// - Wiki : Eclipse_s Fall.txt — javelot qui traverse tout et fait tomber 3 à 5 petites lances à chaque coup ; frappe
+    ///   furtive : se plante 10 s dans l'ennemi et fait tomber des lances en continu.
     /// </summary>
     public class FullFandomRefontesRogue : GlobalItem
     {
@@ -89,7 +92,7 @@ namespace CalamityFandom.Common.Legacy
             || entity.type == ModContent.ItemType<Whitewater>() || entity.type == ModContent.ItemType<DuststormInABottle>()
             || entity.type == ModContent.ItemType<WalkingCane>() || entity.type == ModContent.ItemType<Equanimity>()
             || entity.type == ModContent.ItemType<ProfanedPartisan>() || entity.type == ModContent.ItemType<ShardofAntumbra>()
-            || entity.type == ModContent.ItemType<SealedSingularity>() || entity.type == ModContent.ItemType<PhantasmalRuin>() || entity.type == ModContent.ItemType<Supernova>());
+            || entity.type == ModContent.ItemType<SealedSingularity>() || entity.type == ModContent.ItemType<PhantasmalRuin>() || entity.type == ModContent.ItemType<Supernova>() || entity.type == ModContent.ItemType<EclipsesFall>());
 
         /// <summary>Multiplicateurs furtifs de 2.0.1.005 (dégâts, vitesse).</summary>
         private static (float damage, float velocity) OldStealth(int type)
@@ -210,6 +213,8 @@ namespace CalamityFandom.Common.Legacy
                 item.channel = false;
                 item.UseSound = Terraria.ID.SoundID.Item15;
             }
+            else if (item.type == ModContent.ItemType<EclipsesFall>())
+                item.shoot = ModContent.ProjectileType<LegacyEclipsesFall>();
         }
 
         // Autant de boomerangs en vol que d'exemplaires dans la pile ; Supernova : pas de clic droit (charge de l'arme actuelle)
@@ -285,6 +290,8 @@ namespace CalamityFandom.Common.Legacy
                     damage = (int)(damage * 1.25f);
                 }
             }
+            else if (item.type == ModContent.ItemType<EclipsesFall>() && stealth)
+                shoot = ModContent.ProjectileType<LegacyEclipsesStealth>();
             Projectile proj = Projectile.NewProjectileDirect(source, position, velocity, shoot, damage, knockback, player.whoAmI, ai0, ai1);
             proj.Calamity().stealthStrike = stealth;
             return false;

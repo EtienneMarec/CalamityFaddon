@@ -3023,4 +3023,196 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
             }
         }
     }
+
+    /// <summary>
+    /// Eclipse's Fall (EclipsesFallMain de 2.0.1.005, refait) : javelot rapide qui traverse tout (ennemis et blocs) ; chaque
+    /// coup fait tomber du ciel 3 à 5 petites lances (32 à 56 % des dégâts, 70 à 100 % du recul). Sprite de l'arme de 2.0.1.005.
+    /// </summary>
+    public class LegacyEclipsesFall : ModProjectile
+    {
+        public override void SetStaticDefaults()
+        {
+            ProjectileID.Sets.TrailCacheLength[Type] = 6;
+            ProjectileID.Sets.TrailingMode[Type] = 0;
+        }
+
+        public override void SetDefaults()
+        {
+            Projectile.width = 26;
+            Projectile.height = 26;
+            Projectile.friendly = true;
+            Projectile.penetrate = -1;
+            Projectile.usesLocalNPCImmunity = true;
+            Projectile.localNPCHitCooldown = 10;
+            Projectile.extraUpdates = 1;
+            Projectile.ignoreWater = true;
+            Projectile.tileCollide = false;
+            Projectile.timeLeft = 300;
+            Projectile.DamageType = ModContent.GetInstance<RogueDamageClass>();
+        }
+
+        public override void AI()
+        {
+            if (Main.rand.NextBool(8))
+                Dust.NewDust(Projectile.position + Projectile.velocity, Projectile.width, Projectile.height, 138, Projectile.velocity.X * 0.5f, Projectile.velocity.Y * 0.5f);
+            Projectile.rotation = Projectile.velocity.ToRotation() + MathHelper.PiOver4;
+        }
+
+        public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => SpawnSpears(target.Center);
+
+        public override void OnHitPlayer(Player target, Player.HurtInfo info) => SpawnSpears(target.Center);
+
+        private void SpawnSpears(Vector2 targetPos)
+        {
+            if (Projectile.owner != Main.myPlayer)
+                return;
+            int spears = Main.rand.Next(3, 6);
+            for (int i = 0; i < spears; i++)
+            {
+                float damage = 0.08f * Main.rand.NextFloat(4f, 7f);
+                float knockback = 0.1f * Main.rand.NextFloat(7f, 10f);
+                CalamityUtils.ProjectileRain(Projectile.GetSource_FromThis(), targetPos, 400f, 100f, 500f, 800f, 29f, ModContent.ProjectileType<LegacyEclipsesSmall>(),
+                    (int)(Projectile.damage * damage), Projectile.knockBack * knockback, Projectile.owner);
+            }
+        }
+
+        public override bool PreDraw(ref Color lightColor)
+        {
+            CalamityUtils.DrawAfterimagesCentered(Projectile, ProjectileID.Sets.TrailingMode[Type], lightColor, 1);
+            return false;
+        }
+    }
+
+    /// <summary>
+    /// Frappe furtive de l'Eclipse's Fall (EclipsesStealth de 2.0.1.005, retirée) : se plante dans le premier ennemi touché
+    /// pendant 10 s (sans le frapper de nouveau) et fait tomber 1 puis 2 lances (22 %, recul 3) toutes les 8 à 13 images.
+    /// </summary>
+    public class LegacyEclipsesStealth : ModProjectile
+    {
+        public override string Texture => "CalamityFandom/Content/Legacy/Projectiles/Rogue/LegacyEclipsesFall";
+
+        private bool spawnTwoSpears = true;
+        private bool changedTimeLeft;
+
+        public override void SetStaticDefaults()
+        {
+            ProjectileID.Sets.TrailCacheLength[Type] = 6;
+            ProjectileID.Sets.TrailingMode[Type] = 0;
+        }
+
+        public override void SetDefaults()
+        {
+            Projectile.width = 25;
+            Projectile.height = 25;
+            Projectile.friendly = true;
+            Projectile.penetrate = -1;
+            Projectile.timeLeft = 300;
+            Projectile.ignoreWater = true;
+            Projectile.tileCollide = false;
+            Projectile.usesLocalNPCImmunity = true;
+            Projectile.localNPCHitCooldown = -1;
+            Projectile.DamageType = ModContent.GetInstance<RogueDamageClass>();
+        }
+
+        public override void AI()
+        {
+            if (Projectile.ai[0] == 0f)
+            {
+                Projectile.rotation = Projectile.velocity.ToRotation() + MathHelper.PiOver4;
+                if (Main.rand.NextBool(8))
+                    Dust.NewDust(Projectile.position + Projectile.velocity, Projectile.width, Projectile.height, 138, Projectile.velocity.X * 0.5f, Projectile.velocity.Y * 0.5f);
+            }
+            else
+            {
+                if (!changedTimeLeft)
+                {
+                    Projectile.timeLeft = 600;
+                    changedTimeLeft = true;
+                }
+                if (Projectile.owner == Main.myPlayer && --Projectile.localAI[1] <= 0f)
+                {
+                    Projectile.localAI[1] = Main.rand.Next(8, 14);
+                    int spears = spawnTwoSpears ? 2 : 1;
+                    spawnTwoSpears = !spawnTwoSpears;
+                    for (int i = 0; i < spears; i++)
+                        CalamityUtils.ProjectileRain(Projectile.GetSource_FromThis(), Projectile.Center, 400f, 100f, 500f, 800f, 29f, ModContent.ProjectileType<LegacyEclipsesSmall>(),
+                            (int)(Projectile.damage * 0.22f), 3f, Projectile.owner);
+                }
+            }
+            Projectiles.Ranged.LegacySticky.StickyProjAI(Projectile, 10);
+        }
+
+        public override void ModifyHitNPC(NPC target, ref NPC.HitModifiers modifiers) => Projectiles.Ranged.LegacySticky.ModifyHitNPCSticky(Projectile, 1);
+
+        public override bool? Colliding(Rectangle projHitbox, Rectangle targetHitbox)
+        {
+            if (targetHitbox.Width > 8 && targetHitbox.Height > 8)
+                targetHitbox.Inflate(-targetHitbox.Width / 8, -targetHitbox.Height / 8);
+            return null;
+        }
+
+        public override bool PreDraw(ref Color lightColor)
+        {
+            CalamityUtils.DrawAfterimagesCentered(Projectile, ProjectileID.Sets.TrailingMode[Type], lightColor, 1);
+            return false;
+        }
+
+        public override bool? CanHitNPC(NPC target) => Projectile.ai[0] == 1f ? false : null;
+
+        public override bool CanHitPvp(Player target) => Projectile.ai[0] != 1f;
+    }
+
+    /// <summary>
+    /// Petite lance de l'Eclipse's Fall (EclipsesSmol de 2.0.1.005, retirée) : tombe du ciel, vise brièvement un ennemi à moins
+    /// de 200 px s'il n'est pas caché derrière des blocs (page et vidéo), explose à la fin. Ancien sprite.
+    /// </summary>
+    public class LegacyEclipsesSmall : ModProjectile
+    {
+        public override void SetDefaults()
+        {
+            Projectile.width = 20;
+            Projectile.height = 20;
+            Projectile.friendly = true;
+            Projectile.tileCollide = false;
+            Projectile.ignoreWater = true;
+            Projectile.timeLeft = 150;
+            Projectile.extraUpdates = 1;
+            Projectile.DamageType = ModContent.GetInstance<RogueDamageClass>();
+        }
+
+        public override void AI()
+        {
+            Projectile.rotation = Projectile.velocity.ToRotation() + MathHelper.PiOver4;
+            CalamityUtils.HomeInOnNPC(Projectile, false, 200f, 12f, 20f);
+        }
+
+        public override void OnKill(int timeLeft)
+        {
+            SoundEngine.PlaySound(SoundID.Item14, Projectile.Center);
+            for (int i = 0; i < 2; i++)
+            {
+                Dust d = Dust.NewDustDirect(Projectile.position, Projectile.width, Projectile.height, 138, 0f, 0f, 100, default, 1.2f);
+                d.velocity *= 3f;
+                if (Main.rand.NextBool(2))
+                {
+                    d.scale = 0.5f;
+                    d.fadeIn = 1f + Main.rand.Next(10) * 0.1f;
+                }
+            }
+            for (int i = 0; i < 3; i++)
+            {
+                Dust d = Dust.NewDustDirect(Projectile.position, Projectile.width, Projectile.height, 138, 0f, 0f, 100, default, 1.7f);
+                d.noGravity = true;
+                d.velocity *= 5f;
+                Dust.NewDustDirect(Projectile.position, Projectile.width, Projectile.height, 138, 0f, 0f, 100, default, 1f).velocity *= 2f;
+            }
+        }
+
+        public override bool PreDraw(ref Color lightColor)
+        {
+            Texture2D texture = Terraria.GameContent.TextureAssets.Projectile[Type].Value;
+            Main.EntitySpriteDraw(texture, Projectile.Center - Main.screenPosition, null, Projectile.GetAlpha(lightColor), Projectile.rotation, texture.Size() / 2f, Projectile.scale, SpriteEffects.None, 0);
+            return false;
+        }
+    }
 }

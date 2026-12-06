@@ -1738,6 +1738,10 @@ namespace CalamityFandom.Common.Debug
             Expect(Common.Config.FandomMode.IsFull == (supernova.shoot == ModContent.ProjectileType<Content.Legacy.Projectiles.Rogue.LegacySupernovaBomb>())
                 && Common.Config.FandomMode.IsFull != supernova.channel,
                 "Refontes (lot 164) : Supernova de 2.0.1.005 (sans charge) en Full Fandom seulement");
+            // Lot 165 (06/12) : Eclipse's Fall de 2.0.1.005 en Full Fandom seulement
+            Expect(Common.Config.FandomMode.IsFull == (ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Rogue.EclipsesFall>()].shoot
+                == ModContent.ProjectileType<Content.Legacy.Projectiles.Rogue.LegacyEclipsesFall>()),
+                "Refontes (lot 165) : Eclipse's Fall de 2.0.1.005 en Full Fandom seulement");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");

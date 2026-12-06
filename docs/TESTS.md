@@ -2375,6 +2375,16 @@ Lot du 04/12 (114) : Flame Cube, Exo Box, Plague Station
       recharge normalement en la tenant ; frappe furtive : énergies semées tout au long du vol. Infobulle de la page
 - [ ] Calamity++ : Supernova de Calamity 2.2.2, inchangée
 
+## 190. Lot du 06/12 (165) : Eclipse's Fall, version 2.0.1.005 en Full Fandom
+
+`/wikigive Eclipse's Fall`
+
+- [ ] Full Fandom : javelot rapide (ancien sprite) qui traverse ennemis et blocs ; chaque coup fait tomber 3 à 5 petites
+      lances qui visent brièvement un ennemi proche s'il n'est pas derrière des blocs et explosent ; frappe furtive : le
+      javelot se plante dans le premier ennemi pendant 10 s (sans le frapper de nouveau) et fait tomber 1 ou 2 lances
+      toutes les ~1/6 s. Infobulle de la page
+- [ ] Calamity++ : Eclipse's Fall de Calamity 2.2.2 (fragments de lumière), inchangée
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (04/12) **Giant Plantera Bulb en double** : Calamity 2.2.2 en a déjà une (tuile `GiantPlanteraBulb`, 5 × 5, qui

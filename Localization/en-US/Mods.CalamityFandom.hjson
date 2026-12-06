@@ -7536,6 +7536,9 @@ Projectiles: {
 	LegacySupernovaBoom.DisplayName: Supernova Boom
 	LegacySupernovaEnergy.DisplayName: Supernova Energy
 	LegacySupernovaSpike.DisplayName: Supernova Spike
+	LegacyEclipsesFall.DisplayName: Eclipse's Fall
+	LegacyEclipsesStealth.DisplayName: Eclipse's Fall
+	LegacyEclipsesSmall.DisplayName: Eclipse's Small
 	PlagueBalloonBee.DisplayName: Plague Bee
 	VoidBarrierBurst.DisplayName: Void Barrier
 	VoidDarkEnergy.DisplayName: Dark Energy
@@ -12005,6 +12008,12 @@ CrabulonMeat: {
 }
 
 FullFandomRefontes: {
+	EclipsesFall.Tooltip:
+		'''
+		When the sun goes dark, you will know judgement
+		Summons spears from the sky on hit
+		Stealth strikes impale enemies and summon a constant barrage of spears over time
+		'''
 	Supernova.Tooltip:
 		'''
 		Creates a massive explosion on impact

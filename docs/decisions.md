@@ -4236,6 +4236,18 @@ portés ; multiplicateur furtif de 2.0.1.005 : dégâts ×1,08. Chiffres de la p
 - [technique] L'arme actuelle se charge (`channel`, retiré en Full), remet la furtivité à zéro sans son projectile tenu
   (même contournement que le Duststorm in a Bottle) et a un clic droit (bloqué en Full : `CanUseItem`).
 
+### Lot du 06/12 (165) : Eclipse's Fall, version 2.0.1.005 en Full Fandom (`Common/Legacy/FullFandomRefontesRogue.cs`)
+
+Même règle que le lot 151. Projectiles EclipsesFallMain, EclipsesStealth, EclipsesSmol (retirés en 2.2.0) portés ; pas
+de multiplicateur furtif en 2.0.1.005. Chiffres de la page (3 à 5 lances, 32 à 56 %, recul 70 à 100 %, 10 s, 22 %) =
+ceux du code.
+
+- [technique] Anciens sprites de l'arme et de la petite lance (celui de l'arme a changé). Collage : copie interne de
+  `StickyProjAI` / `ModifyHitNPCSticky` (`LegacySticky`, lot 136).
+- [choix] Les petites lances ne visent pas un ennemi caché derrière des blocs (page et légende de la vidéo) ; le code
+  de 2.0.1.005 les faisait viser à travers.
+- « toutes les 1/12 s » (page) : 8 à 13 images dans le code (≈ 1/6 s), alternativement 1 et 2 lances ; gardé.
+
 ### Antlion Bar (03/12)
 
 - [choix] La page dit « 25 Antlion Ore au Glass Kiln » mais aucun registre ne contient la recette : ajoutée à notre wiki
