@@ -4315,6 +4315,17 @@ pages décrivent les marteaux-boomerangs de 2.0.1.005 (projectiles portés, base
 - Mantis Claws : Calamity 2.1.0 en a fait des griffes tenues (entailles, Heavy Bleeding, clic droit) ; page : griffes
   qu'on balance avec une explosion visuelle sans dégâts. Clic droit bloqué ; débuff annoncé (Heavy Bleeding) retiré.
 
+### Lot du 06/12 (172) : Greentide et Hellkite, versions 2.0.1.005 en Full Fandom (`Common/Legacy/FullFandomRefontesMelee.cs`)
+
+- Greentide : Calamity tire des dents en éventail au clic et fait apparaître des rangées de dents autour de la cible ;
+  page : épée dont les coups font tomber des dents du ciel vers le curseur (GreenWater porté). [choix] Poisoned et Venom
+  5 s (page) au lieu de 3 s et 1,5 s (code). Dégâts de chaque dent : ceux de l'arme (code). [technique] Coup de l'arme
+  actuelle sauté par crochet MonoMod comme la Feralthorn Claymore ; débuffs annoncés : Poisoned et Venom.
+- Hellkite : Calamity 2.1.0 en a fait une épée tenue (va-et-vient, clic droit) ; page : grande épée balancée, geyser de
+  flammes sur l'ennemi (`ApplyDamageToNPC`, 100 % des dégâts de base, sans critique, code et page), On Fire! 5 s.
+  [technique] Sprite actuel de Calamity (refait depuis 2.0.1.005), comme pour les autres objets refaits : seuls les
+  projectiles reprennent l'ancien sprite.
+
 ### Antlion Bar (03/12)
 
 - [choix] La page dit « 25 Antlion Ore au Glass Kiln » mais aucun registre ne contient la recette : ajoutée à notre wiki

@@ -1,3 +1,4 @@
+using System;
 using System.Collections.Generic;
 using CalamityFandom.Common.Config;
 using CalamityFandom.Content.Legacy.Projectiles.Melee;
@@ -32,6 +33,11 @@ namespace CalamityFandom.Common.Legacy
     ///   depuis l'ennemi chez Calamity), Venom 5 s.
     /// - Wiki : Mantis Claws.txt — griffes qu'on balance très vite (plus de projectile tenu ni de clic droit), petite
     ///   explosion visuelle à chaque coup.
+    /// Lot du 06/12 (172) :
+    /// - Wiki : Greentide.txt — épée sans projectile ; à chaque coup, des dents tombent du ciel vers le curseur (Poisoned et
+    ///   Venom 5 s).
+    /// - Wiki : Hellkite.txt — grande épée qu'on balance (plus d'épée tenue ni de clic droit) ; geyser de flammes sur chaque
+    ///   ennemi touché (100 % des dégâts de base), On Fire! 5 s.
     /// </summary>
     public class FullFandomRefontesMelee : GlobalItem
     {
@@ -41,7 +47,8 @@ namespace CalamityFandom.Common.Legacy
             FandomMode.IsFull && (entity.type == ModContent.ItemType<AbyssBlade>() || entity.type == ModContent.ItemType<DepthCrusher>()
             || entity.type == ModContent.ItemType<Basher>() || entity.type == ModContent.ItemType<FallenPaladinsHammer>()
             || entity.type == ModContent.ItemType<GalaxySmasher>() || entity.type == ModContent.ItemType<FeralthornClaymore>()
-            || entity.type == ModContent.ItemType<MantisClaws>());
+            || entity.type == ModContent.ItemType<MantisClaws>() || entity.type == ModContent.ItemType<Greentide>()
+            || entity.type == ModContent.ItemType<Hellkite>());
 
         /// <summary>Épée ou outil qu'on balance (2.0.1.005) à la place d'une arme lancée ou tenue.</summary>
         private static void Swing(Item item)
@@ -79,7 +86,7 @@ namespace CalamityFandom.Common.Legacy
                 item.shoot = ModContent.ProjectileType<LegacyFallenPaladinsHammer>();
             else if (item.type == ModContent.ItemType<GalaxySmasher>())
                 item.shoot = ModContent.ProjectileType<LegacyGalaxySmasher>();
-            else if (item.type == ModContent.ItemType<MantisClaws>())
+            else if (item.type == ModContent.ItemType<MantisClaws>() || item.type == ModContent.ItemType<Greentide>() || item.type == ModContent.ItemType<Hellkite>())
                 Swing(item);
         }
 
@@ -91,7 +98,7 @@ namespace CalamityFandom.Common.Legacy
             if (item.type == ModContent.ItemType<DepthCrusher>())
                 item.hammer = player.altFunctionUse == 2 ? 0 : DepthCrusherHammer;
             // Mantis Claws : pas de clic droit (charge de l'arme actuelle)
-            if (item.type == ModContent.ItemType<MantisClaws>())
+            if (item.type == ModContent.ItemType<MantisClaws>() || item.type == ModContent.ItemType<Hellkite>())
                 return player.altFunctionUse != 2;
             return true;
         }
@@ -110,6 +117,10 @@ namespace CalamityFandom.Common.Legacy
         {
             if (item.type == ModContent.ItemType<MantisClaws>() && Main.rand.NextBool(4))
                 Dust.NewDust(hitbox.TopLeft(), hitbox.Width, hitbox.Height, 33);
+            if (item.type == ModContent.ItemType<Greentide>() && Main.rand.NextBool(4))
+                Dust.NewDust(hitbox.TopLeft(), hitbox.Width, hitbox.Height, Main.rand.NextBool() ? 33 : 89);
+            if (item.type == ModContent.ItemType<Hellkite>() && Main.rand.NextBool(4))
+                Dust.NewDust(hitbox.TopLeft(), hitbox.Width, hitbox.Height, 174);
             if ((item.type == ModContent.ItemType<AbyssBlade>() || item.type == ModContent.ItemType<DepthCrusher>()) && Main.rand.NextBool(3))
                 Dust.NewDust(hitbox.TopLeft(), hitbox.Width, hitbox.Height, 33);
         }
@@ -129,6 +140,17 @@ namespace CalamityFandom.Common.Legacy
                 MantisExplosion(item, player, target.Center);
                 return;
             }
+            if (item.type == ModContent.ItemType<Greentide>())
+            {
+                GreentideTeeth(item, player, 3);
+                return;
+            }
+            if (item.type == ModContent.ItemType<Hellkite>())
+            {
+                target.AddBuff(BuffID.OnFire, 300);
+                HellkiteGeyser(item, player, target);
+                return;
+            }
             if (item.type == ModContent.ItemType<Basher>())
                 target.AddBuff(ModContent.BuffType<CalamityMod.Buffs.StatDebuffs.Irradiated>(), 300);
             else
@@ -144,6 +166,13 @@ namespace CalamityFandom.Common.Legacy
             }
             if (item.type == ModContent.ItemType<MantisClaws>())
                 MantisExplosion(item, player, target.Center);
+            if (item.type == ModContent.ItemType<Greentide>())
+                GreentideTeeth(item, player, 4);
+            if (item.type == ModContent.ItemType<Hellkite>())
+            {
+                target.AddBuff(BuffID.OnFire, 300);
+                Terraria.Audio.SoundEngine.PlaySound(SoundID.Item14, target.position);
+            }
             if (item.type == ModContent.ItemType<AbyssBlade>() || item.type == ModContent.ItemType<DepthCrusher>())
                 target.AddBuff(ModContent.BuffType<CrushDepth>(), item.type == ModContent.ItemType<AbyssBlade>() ? 300 : 180);
         }
@@ -166,6 +195,68 @@ namespace CalamityFandom.Common.Legacy
             if (player.whoAmI == Main.myPlayer)
                 Projectile.NewProjectile(player.GetSource_ItemUse(item), position, Vector2.Zero, ModContent.ProjectileType<CalamityMod.Projectiles.Typeless.FuckYou>(), 0, 0f,
                     player.whoAmI, 0f, 0.85f + Main.rand.NextFloat() * 1.15f);
+        }
+
+        /// <summary>
+        /// Greentide : dents qui tombent du ciel (600 px au-dessus, de plus en plus haut) vers le curseur, chacune aux dégâts
+        /// pleins de l'arme (3 au toucher d'un ennemi, 4 d'un joueur, comme dans le code de 2.0.1.005).
+        /// </summary>
+        private static void GreentideTeeth(Item item, Player player, int count)
+        {
+            if (player.whoAmI != Main.myPlayer)
+                return;
+            Vector2 mouse = Main.MouseWorld;
+            float speed = 18f;
+            float knockback = player.GetWeaponKnockback(item, item.knockBack);
+            int damage = player.CalcIntDamage<MeleeDamageClass>(item.damage);
+            for (int i = 0; i < count; i++)
+            {
+                Vector2 spawn = new Vector2(player.Center.X + Main.rand.Next(201) * -player.direction + (mouse.X - player.position.X), player.MountedCenter.Y - 600f);
+                spawn.X = (spawn.X + player.Center.X) / 2f + Main.rand.Next(-200, 201);
+                spawn.Y -= 100 * i;
+                Vector2 toMouse = mouse - spawn;
+                toMouse.Y = Math.Max(Math.Abs(toMouse.Y), 20f);
+                Vector2 velocity = toMouse.SafeNormalize(Vector2.UnitY) * speed;
+                velocity.Y += Main.rand.Next(-180, 181) * 0.02f;
+                Projectile.NewProjectile(player.GetSource_ItemUse(item), spawn, velocity, ModContent.ProjectileType<LegacyGreenWater>(), damage, knockback, player.whoAmI, 0f, Main.rand.Next(10));
+            }
+        }
+
+        /// <summary>
+        /// Hellkite : geyser de flammes sur l'ennemi touché, qui lui inflige 100 % des dégâts de base (sans critique ni recul,
+        /// page et code de 2.0.1.005).
+        /// </summary>
+        private static void HellkiteGeyser(Item item, Player player, NPC target)
+        {
+            player.ApplyDamageToNPC(target, player.CalcIntDamage<MeleeDamageClass>(item.damage), 0f, 0, false);
+            Terraria.Audio.SoundEngine.PlaySound(SoundID.Item14, target.position);
+            Vector2 drift = (target.rotation - MathHelper.PiOver2).ToRotationVector2() * target.velocity.Length();
+            for (int i = 0; i < 40; i++)
+            {
+                Dust d = Dust.NewDustDirect(target.position, target.width, target.height, 174, 0f, 0f, 200, default, 1.7f);
+                d.position = target.Center + Vector2.UnitY.RotatedByRandom(MathHelper.Pi) * Main.rand.NextFloat() * target.width / 2f;
+                d.noGravity = true;
+                d.velocity.Y -= 6f;
+                d.velocity *= 3f;
+                d.velocity += drift * Main.rand.NextFloat();
+                Dust d2 = Dust.NewDustDirect(target.position, target.width, target.height, 174, 0f, 0f, 100, default, 0.8f);
+                d2.position = target.Center + Vector2.UnitY.RotatedByRandom(MathHelper.Pi) * Main.rand.NextFloat() * target.width / 2f;
+                d2.velocity.Y -= 6f;
+                d2.velocity *= 2f;
+                d2.noGravity = true;
+                d2.fadeIn = 1f;
+                d2.color = Color.Crimson * 0.5f;
+                d2.velocity += drift * Main.rand.NextFloat();
+            }
+            for (int i = 0; i < 20; i++)
+            {
+                Dust d = Dust.NewDustDirect(target.position, target.width, target.height, 174, 0f, 0f, 0, default, 2f);
+                d.position = target.Center + Vector2.UnitX.RotatedByRandom(MathHelper.Pi).RotatedBy(target.velocity.ToRotation()) * target.width / 3f;
+                d.noGravity = true;
+                d.velocity.Y -= 6f;
+                d.velocity *= 0.5f;
+                d.velocity += drift * (0.6f + 0.6f * Main.rand.NextFloat());
+            }
         }
 
         public override void ModifyTooltips(Item item, List<TooltipLine> tooltips)
@@ -192,6 +283,8 @@ namespace CalamityFandom.Common.Legacy
         private delegate bool orig_BasherCanUseItem(Basher self, Player player);
         private delegate void orig_FeralthornOnHitNPC(FeralthornClaymore self, Player player, NPC target, NPC.HitInfo hit, int damageDone);
         private delegate void orig_FeralthornOnHitPvp(FeralthornClaymore self, Player player, Player target, Player.HurtInfo hurtInfo);
+        private delegate void orig_GreentideOnHitNPC(Greentide self, Player player, NPC target, NPC.HitInfo hit, int damageDone);
+        private delegate void orig_GreentideOnHitPvp(Greentide self, Player player, Player target, Player.HurtInfo hurtInfo);
 
         public override void Load()
         {
@@ -211,6 +304,19 @@ namespace CalamityFandom.Common.Legacy
                     if (!FandomMode.IsFull)
                         orig(self, player, target, hurtInfo);
                 });
+            // Greentide : en Full Fandom, ses dents de 2.0.1.005 remplacent les rangées de dents de l'arme actuelle
+            MonoModHooks.Add(typeof(Greentide).GetMethod(nameof(Greentide.OnHitNPC)),
+                (orig_GreentideOnHitNPC orig, Greentide self, Player player, NPC target, NPC.HitInfo hit, int damageDone) =>
+                {
+                    if (!FandomMode.IsFull)
+                        orig(self, player, target, hit, damageDone);
+                });
+            MonoModHooks.Add(typeof(Greentide).GetMethod(nameof(Greentide.OnHitPvp)),
+                (orig_GreentideOnHitPvp orig, Greentide self, Player player, Player target, Player.HurtInfo hurtInfo) =>
+                {
+                    if (!FandomMode.IsFull)
+                        orig(self, player, target, hurtInfo);
+                });
         }
 
         public override void PostSetupContent()
@@ -219,6 +325,7 @@ namespace CalamityFandom.Common.Legacy
                 return;
             CalamityMod.Systems.Collections.CalamityItemSets.ExtraDebuffTooltip_Enemy[ModContent.ItemType<DepthCrusher>()] = [ModContent.BuffType<CrushDepth>()];
             CalamityMod.Systems.Collections.CalamityItemSets.ExtraDebuffTooltip_Enemy[ModContent.ItemType<MantisClaws>()] = [];
+            CalamityMod.Systems.Collections.CalamityItemSets.ExtraDebuffTooltip_Enemy[ModContent.ItemType<Greentide>()] = [BuffID.Poisoned, BuffID.Venom];
         }
     }
 

@@ -83,7 +83,7 @@ Relancer : `python tools/old_tooltips.py`, `python tools/old_strings.py`, `pytho
    Blazing Star, Toxicant Twister ; lot 152 : Star of Destruction, Molten Amputator ; lot 153 : Spear of
    Destiny, Exorcism, Cinquedea ; lot 154 : Meteor Fist, Deep Wounder ; lot 155 : Cranium
    Smasher, Contaminated Bile ; lot 156 : Scourge of the Desert, Stormfront Razor ; lot 157 : Brackish Flask,
-   Duststorm in a Bottle (Shock Grenade : déjà portée) ; lot 158 : Slick Cane ; lot 159 : Equanimity ; lot 160 : Profaned Partisan ; lot 161 : Shard of Antumbra ; lot 162 : Sealed Singularity ; lot 163 : Phantasmal Ruin ; lot 164 : Supernova ; lot 165 : Eclipse's Fall ; lot 166 : Dynamic Pursuer ; lot 167 : Elephant Killer ; lot 168 (`FullFandomRefontesMelee.cs`) : Abyss Blade, Depth Crusher ; lot 169 : Basher ; lot 170 : Fallen Paladin's Hammer, Galaxy Smasher ; lot 171 : Feralthorn Claymore, Mantis Claws ; Shortstrike
+   Duststorm in a Bottle (Shock Grenade : déjà portée) ; lot 158 : Slick Cane ; lot 159 : Equanimity ; lot 160 : Profaned Partisan ; lot 161 : Shard of Antumbra ; lot 162 : Sealed Singularity ; lot 163 : Phantasmal Ruin ; lot 164 : Supernova ; lot 165 : Eclipse's Fall ; lot 166 : Dynamic Pursuer ; lot 167 : Elephant Killer ; lot 168 (`FullFandomRefontesMelee.cs`) : Abyss Blade, Depth Crusher ; lot 169 : Basher ; lot 170 : Fallen Paladin's Hammer, Galaxy Smasher ; lot 171 : Feralthorn Claymore, Mantis Claws ; lot 172 : Greentide, Hellkite ; Shortstrike
    (mécanique inventée, présente dans 6 infobulles).
 
 ## Buffs et debuffs officiels (33 pages)

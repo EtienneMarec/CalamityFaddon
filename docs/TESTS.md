@@ -2445,6 +2445,18 @@ Lot du 04/12 (114) : Flame Cube, Exo Box, Plague Station
       petite explosion sans dégâts à chaque coup, pas de débuff annoncé ; infobulle de la page
 - [ ] Calamity++ : les deux armes de Calamity 2.2.2, inchangées
 
+## 197. Lot du 06/12 (172) : Greentide et Hellkite, versions 2.0.1.005 en Full Fandom
+
+`/wikigive Greentide, Hellkite`
+
+- [ ] Full Fandom : Greentide = épée sans projectile au clic ; à chaque coup, 3 dents vertes tombent du ciel vers le
+      curseur (Poisoned et Venom 5 s), plus de rangées de dents autour de la cible ; débuffs annoncés : Poisoned, Venom ;
+      infobulle de la page
+- [ ] Full Fandom : Hellkite = grande épée qu'on balance (plus d'épée tenue qui va et vient ni de clic droit) ; à chaque
+      coup, geyser de flammes rouges sur l'ennemi avec un second nombre de dégâts (100 % des dégâts de base), On Fire! 5 s ;
+      infobulle de la page
+- [ ] Calamity++ : les deux armes de Calamity 2.2.2, inchangées
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (04/12) **Giant Plantera Bulb en double** : Calamity 2.2.2 en a déjà une (tuile `GiantPlanteraBulb`, 5 × 5, qui

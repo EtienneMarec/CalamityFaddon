@@ -7545,6 +7545,7 @@ Projectiles: {
 	LegacyGalaxySmasher.DisplayName: Galaxy Smasher
 	LegacyThornBase.DisplayName: Thorn
 	LegacyThornTip.DisplayName: Thorn
+	LegacyGreenWater.DisplayName: Teeth
 	PlagueBalloonBee.DisplayName: Plague Bee
 	VoidBarrierBurst.DisplayName: Void Barrier
 	VoidDarkEnergy.DisplayName: Dark Energy
@@ -12014,6 +12015,12 @@ CrabulonMeat: {
 }
 
 FullFandomRefontes: {
+	Greentide.Tooltip: Summons teeth from the sky on hit
+	Hellkite.Tooltip:
+		'''
+		Contains the power of an ancient drake
+		Summons flame geyser explosions on enemy hits
+		'''
 	FeralthornClaymore.Tooltip: Summons thorns on enemy hits
 	MantisClaws.Tooltip: Explodes on enemy hits
 	FallenPaladinsHammer.Tooltip: Explodes on enemy hits

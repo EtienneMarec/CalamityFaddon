@@ -409,4 +409,78 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
             Projectile.DamageType = DamageClass.Melee;
         }
     }
+
+    /// <summary>
+    /// Dent de la Greentide (GreenWater de 2.0.1.005, refaite) : tombe du ciel vers le curseur, traverse les blocs, un
+    /// ennemi ; Poisoned et Venom 5 s (page ; 3 s et 1,5 s dans le code). Sprite de Calamity (inchangé).
+    /// </summary>
+    public class LegacyGreenWater : ModProjectile
+    {
+        public override string Texture => "CalamityMod/Projectiles/Melee/GreenWater";
+
+        public override void SetStaticDefaults()
+        {
+            ProjectileID.Sets.TrailCacheLength[Type] = 4;
+            ProjectileID.Sets.TrailingMode[Type] = 0;
+        }
+
+        public override void SetDefaults()
+        {
+            Projectile.width = 20;
+            Projectile.height = 20;
+            Projectile.friendly = true;
+            Projectile.ignoreWater = true;
+            Projectile.tileCollide = false;
+            Projectile.penetrate = 1;
+            Projectile.timeLeft = 150;
+            Projectile.DamageType = DamageClass.Melee;
+        }
+
+        public override void AI()
+        {
+            Lighting.AddLight(Projectile.Center, 0f, 0.25f, 0.5f);
+            Projectile.rotation = Projectile.velocity.ToRotation() + 0.785f;
+            if (Projectile.localAI[0] == 0f)
+            {
+                SoundEngine.PlaySound(SoundID.Item21, Projectile.position);
+                Projectile.localAI[0] = 1f;
+            }
+            Dust d = Dust.NewDustDirect(Projectile.position, Projectile.width, Projectile.height, 5, 0f, 0f, 100, default, 1f);
+            d.noGravity = true;
+            d.velocity = d.velocity * 0.5f + Projectile.velocity * 0.1f;
+        }
+
+        public override bool PreDraw(ref Color lightColor)
+        {
+            if (Projectile.timeLeft > 145)
+                return false;
+            CalamityUtils.DrawAfterimagesCentered(Projectile, ProjectileID.Sets.TrailingMode[Type], lightColor, 1);
+            return false;
+        }
+
+        public override void OnKill(int timeLeft)
+        {
+            SoundEngine.PlaySound(SoundID.Item10, Projectile.Center);
+            for (int i = 4; i < 31; i++)
+            {
+                Vector2 offset = Projectile.oldVelocity * (30f / i);
+                Dust d = Dust.NewDustDirect(Projectile.oldPosition - offset, 8, 8, 5, Projectile.oldVelocity.X, Projectile.oldVelocity.Y, 100, default, 1.8f);
+                d.noGravity = true;
+                d.velocity *= 0.5f;
+                Dust.NewDustDirect(Projectile.oldPosition - offset, 8, 8, 5, Projectile.oldVelocity.X, Projectile.oldVelocity.Y, 100, default, 1.4f).velocity *= 0.05f;
+            }
+        }
+
+        public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone)
+        {
+            target.AddBuff(BuffID.Venom, 300);
+            target.AddBuff(BuffID.Poisoned, 300);
+        }
+
+        public override void OnHitPlayer(Player target, Player.HurtInfo info)
+        {
+            target.AddBuff(BuffID.Venom, 300);
+            target.AddBuff(BuffID.Poisoned, 300);
+        }
+    }
 }

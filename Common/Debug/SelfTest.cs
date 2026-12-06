@@ -1771,6 +1771,12 @@ namespace CalamityFandom.Common.Debug
             Item mantis = ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Melee.MantisClaws>()];
             Expect(Common.Config.FandomMode.IsFull == (!mantis.noMelee && mantis.useStyle == ItemUseStyleID.Swing && mantis.shoot == ProjectileID.None),
                 "Refontes (lot 171) : Mantis Claws de 2.0.1.005 en Full Fandom seulement");
+            // Lot 172 (06/12) : Greentide (sans projectile) et Hellkite (épée qu'on balance) de 2.0.1.005 en Full Fandom seulement
+            Item greentide = ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Melee.Greentide>()];
+            Item hellkite = ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Melee.Hellkite>()];
+            Expect(Common.Config.FandomMode.IsFull == (greentide.shoot == ProjectileID.None)
+                && Common.Config.FandomMode.IsFull == (!hellkite.noMelee && hellkite.useStyle == ItemUseStyleID.Swing && hellkite.shoot == ProjectileID.None),
+                "Refontes (lot 172) : Greentide et Hellkite de 2.0.1.005 en Full Fandom seulement");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");
