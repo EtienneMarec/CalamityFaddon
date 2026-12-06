@@ -6088,6 +6088,12 @@ dans un monde Crimson (pages).
   `{{Tota}}`, flamme « community content ») n'affichent plus rien : ils attribuaient à un addon du contenu qui fait partie
   du mod (demande de l'utilisateur : « fausse » appartenance). Les modèles sont vidés dans `wiki/Template/`, les appels
   restent dans les pages.
+- **[validé 07/12]** Wiki Miraheze : une page sans infobox est « à faire » par défaut (avant : « non classée », en orange
+  comme les liens normaux, d'où trop de pages qui semblaient faites). Exceptions relevées à la main dans
+  `tools/miraheze/status_overrides.json` : listes, classes d'armes, biomes et mécaniques de Calamity → « dans le jeu » ;
+  Proficiency, Delicious Meat Ending, Fandom Accuracy, The Voidlands → « fait » ; pages méta (Community Modifications,
+  Concept Art, Latest Versions...) et contenu retiré au passé (Ice Tomb, Rare item variants, Prepare to Die\Cry) → sans
+  bandeau. Les pages de blague (Hatred, Verity...) restent « à faire ».
 - **[choix]** Wiki Miraheze : les liens vers du contenu pas encore fait sont en gris-bleu pointillé (`#8fa3bf`) et non
   plus en orange, qui est la couleur normale des liens du thème du Fandom (tout paraissait « à faire »).
 - **[validé 06/12]** Wiki Miraheze : les images que le Fandom affichait depuis le wiki Terraria de Fandom sont reprises

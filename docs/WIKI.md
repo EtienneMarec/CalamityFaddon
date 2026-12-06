@@ -124,9 +124,10 @@ Icône d'onglet (ManageWiki, `$wgFavicon`, 07/12) : `wiki_sprites_custom/Calamit
   `done` (contenu ajouté par le mod, classe avec `/// Wiki :` ou données générées), `game` (contenu de Calamity ajusté
   à la page : pages officielles, renommées, groupes), `terraria` (nom présent dans Terraria, `data/vanilla_names.json`),
   `generic` (ennemi générique de `WikiData/enemies.json` : stats, butin et zone de la page, comportement approché),
-  `todo` (page avec infobox, rien dans le mod), `unsorted` (page sans infobox que les outils ne savent pas classer).
+  `todo` (rien dans le mod : page avec infobox, et par défaut toute page sans infobox).
   Pas de bandeau : redirections, changelogs, sous-pages, homonymies, listes, catégories de recettes.
-  **[choix]** Tri à la main des pages `unsorted` (et toute correction) : `tools/miraheze/status_overrides.json`.
+  **[validé 07/12]** Page sans infobox = `todo` par défaut ; les exceptions (listes et mécaniques de Calamity → `game`,
+  contenu du mod → `done`, pages méta ou historiques → pas de bandeau) et toute correction : `tools/miraheze/status_overrides.json`.
 - **Contenu pas fait dans les pages** : tout lien vers une page `todo` (ou une redirection vers elle) est en gris-bleu
   pointillé, couleur distincte de l'orange des liens normaux (sélecteurs générés à la fin de `MediaWiki:Common.css`) ; le bandeau d'une page faite compte ses liens vers
   du contenu à faire (catégorie « Faddon: partly done »). Pour une partie de texte qui n'est pas un lien :

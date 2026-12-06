@@ -129,11 +129,11 @@ def status_of(entry):
             return "terraria"
         if entry.get("type") or entry.get("infobox"):
             return "todo"
-        # Sans infobox : liste, mécanique, biome... ou objet décrit sans infobox ; les outils ne savent pas trancher
+        # Sans infobox : liste, mécanique, biome... ou objet décrit sans infobox ; à faire sauf exception (overrides)
         title = entry.get("title", "")
         if "/" in title or "(disambiguation)" in title or title.startswith("List of")                 or STRUCTURAL_CATEGORIES & set(entry.get("categories", [])):
             return None
-        return "unsorted"
+        return "todo"  # sans infobox : à faire par défaut, exceptions relevées à la main dans status_overrides.json
     if st in ("official", "renamed", "group"):
         return "game"
     return None
@@ -217,7 +217,7 @@ def build():
                     r"a comprehensive reference written and maintained by the players\.<br/>",
                     "<span style=\"font-size: 180%; \">The '''Calamity Mod''' as described by its old Fandom wiki</span><br/>", portal)
     header = read(os.path.join(OVERLAY, "Main_Page.txt"))
-    for key in ("done", "game", "generic", "todo", "terraria", "unsorted"):
+    for key in ("done", "game", "generic", "todo", "terraria"):
         header = header.replace("{{FADDON:" + key + "}}", f"{counts[key]:,}".replace(",", " "))
     header = header.replace("{{FADDON:date}}", datetime.date.today().isoformat())
     out["Main Page"] = header + "\n" + portal
@@ -386,7 +386,7 @@ def write(out, files, counts, todo_links, no_attrib):
         "",
         f"- {len(out)} pages ({total['page']} pages, {total['redirect']} redirections), {len(files)} fichiers",
         f"- Contenu : {counts['done']} faites, {counts['game']} présentes dans Calamity, {counts['terraria']} dans Terraria, "
-        f"{counts['generic']} ennemis génériques, {counts['unsorted']} non classées (sans infobox), "
+        f"{counts['generic']} ennemis génériques, "
         f"{counts['todo']} à faire ; {len(todo_links)} pages faites qui pointent vers du contenu à faire",
         f"- {len(no_attrib)} pages sans attribution Fandom (pages à nous)",
         "",
