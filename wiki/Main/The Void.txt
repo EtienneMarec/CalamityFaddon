@@ -32,41 +32,16 @@ If [[Chasm Beast]] or [[Secretary]] is nearby, the Rare Creatures informational 
 '''The Overgrowth:'''
 :{{item|Glowflies}}
 
-'''The Rock Pools:'''
-:{{item|}}
-
 '''The Cliffs:'''
 :{{item|Chasm Beast|size=90px}}
 
-'''The pure dark:'''
-:{{item|}}
-
 '''All Previous Sub-Biomes:'''
 :{{item|Secretary|size=165px}}
-
-'''The Nest:'''
-:{{item|}}
-
-'''Bosses:'''
-:{{item|}}
-
-|drop=<nowiki />
-'''From [[]]s:'''
 
 |drop2=<nowiki />
 '''From terrain:'''
 :{{item|Sallowrack}}
 :{{item|Pale Moss}}
-
-'''From [[Fishing]]:'''
-:{{item|}}
-
-|treasures=
-'''From [[Chest]]s:'''
-:{{item|}}
-
-'''From [[Pot]]s:'''
-:{{item|}}
 
 |music=
 '''The Overgrowth, The Rock Pools & The Cliffs'''
