@@ -2457,6 +2457,16 @@ Lot du 04/12 (114) : Flame Cube, Exo Box, Plague Station
       infobulle de la page
 - [ ] Calamity++ : les deux armes de Calamity 2.2.2, inchangées
 
+## 198. Lot du 06/12 (173) : Mirror Blade, version 2.0.1.005 en Full Fandom
+
+`/wikigive Mirror Blade`
+
+- [ ] Full Fandom : épée qu'on balance (plus d'épée tenue ni de clic droit pour le bouclier d'éclats), autoswing ; chaque
+      coup tire un éclat bleu qui accélère et s'incurve vers le joueur au bout d'1/2 s (un ennemi) ; frapper un ennemi
+      avec la lame fixe les dégâts de l'arme à 180 + ses dégâts de contact (750 au plus ; ex. Devourer of Gods), visible
+      dans l'infobulle ; plus de Nightwither annoncé ni de texte « Maj » ; infobulle de la page
+- [ ] Calamity++ : l'arme de Calamity 2.2.2, inchangée
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (04/12) **Giant Plantera Bulb en double** : Calamity 2.2.2 en a déjà une (tuile `GiantPlanteraBulb`, 5 × 5, qui

@@ -1777,6 +1777,11 @@ namespace CalamityFandom.Common.Debug
             Expect(Common.Config.FandomMode.IsFull == (greentide.shoot == ProjectileID.None)
                 && Common.Config.FandomMode.IsFull == (!hellkite.noMelee && hellkite.useStyle == ItemUseStyleID.Swing && hellkite.shoot == ProjectileID.None),
                 "Refontes (lot 172) : Greentide et Hellkite de 2.0.1.005 en Full Fandom seulement");
+            // Lot 173 (06/12) : Mirror Blade de 2.0.1.005 (épée qu'on balance, éclats LegacyMirrorBlast) en Full Fandom seulement
+            Item mirror = ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Melee.MirrorBlade>()];
+            Expect(Common.Config.FandomMode.IsFull == (!mirror.noMelee && mirror.useStyle == ItemUseStyleID.Swing
+                && mirror.shoot == ModContent.ProjectileType<Content.Legacy.Projectiles.Melee.LegacyMirrorBlast>()),
+                "Refontes (lot 173) : Mirror Blade de 2.0.1.005 en Full Fandom seulement");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");

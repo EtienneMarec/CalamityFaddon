@@ -38,6 +38,9 @@ namespace CalamityFandom.Common.Legacy
     ///   Venom 5 s).
     /// - Wiki : Hellkite.txt — grande épée qu'on balance (plus d'épée tenue ni de clic droit) ; geyser de flammes sur chaque
     ///   ennemi touché (100 % des dégâts de base), On Fire! 5 s.
+    /// Lot du 06/12 (173) :
+    /// - Wiki : Mirror Blade.txt — épée qu'on balance (plus d'épée tenue ni de clic droit) qui tire des éclats s'incurvant
+    ///   vers le joueur ; chaque coup d'épée fixe ses dégâts à dégâts de base + dégâts de contact de l'ennemi (750 au plus).
     /// </summary>
     public class FullFandomRefontesMelee : GlobalItem
     {
@@ -48,7 +51,9 @@ namespace CalamityFandom.Common.Legacy
             || entity.type == ModContent.ItemType<Basher>() || entity.type == ModContent.ItemType<FallenPaladinsHammer>()
             || entity.type == ModContent.ItemType<GalaxySmasher>() || entity.type == ModContent.ItemType<FeralthornClaymore>()
             || entity.type == ModContent.ItemType<MantisClaws>() || entity.type == ModContent.ItemType<Greentide>()
-            || entity.type == ModContent.ItemType<Hellkite>());
+            || entity.type == ModContent.ItemType<Hellkite>() || entity.type == ModContent.ItemType<MirrorBlade>());
+
+        public const int MirrorBladeMaxDamage = 750;
 
         /// <summary>Épée ou outil qu'on balance (2.0.1.005) à la place d'une arme lancée ou tenue.</summary>
         private static void Swing(Item item)
@@ -88,6 +93,13 @@ namespace CalamityFandom.Common.Legacy
                 item.shoot = ModContent.ProjectileType<LegacyGalaxySmasher>();
             else if (item.type == ModContent.ItemType<MantisClaws>() || item.type == ModContent.ItemType<Greentide>() || item.type == ModContent.ItemType<Hellkite>())
                 Swing(item);
+            else if (item.type == ModContent.ItemType<MirrorBlade>())
+            {
+                Swing(item);
+                item.DamageType = DamageClass.Melee;
+                item.shoot = ModContent.ProjectileType<LegacyMirrorBlast>();
+                item.shootSpeed = 9f;
+            }
         }
 
         // Depth Crusher : clic droit pour frapper sans casser les murs
@@ -98,7 +110,7 @@ namespace CalamityFandom.Common.Legacy
             if (item.type == ModContent.ItemType<DepthCrusher>())
                 item.hammer = player.altFunctionUse == 2 ? 0 : DepthCrusherHammer;
             // Mantis Claws : pas de clic droit (charge de l'arme actuelle)
-            if (item.type == ModContent.ItemType<MantisClaws>() || item.type == ModContent.ItemType<Hellkite>())
+            if (item.type == ModContent.ItemType<MantisClaws>() || item.type == ModContent.ItemType<Hellkite>() || item.type == ModContent.ItemType<MirrorBlade>())
                 return player.altFunctionUse != 2;
             return true;
         }
@@ -108,6 +120,12 @@ namespace CalamityFandom.Common.Legacy
             if (item.type == ModContent.ItemType<AbyssBlade>())
             {
                 Projectile.NewProjectile(source, position, velocity, type, (int)(damage * 0.67f), knockback, player.whoAmI);
+                return false;
+            }
+            // Mirror Blade : un éclat (le Shoot de l'arme actuelle, qui gère son bouclier d'éclats, n'est pas appelé)
+            if (item.type == ModContent.ItemType<MirrorBlade>())
+            {
+                Projectile.NewProjectile(source, position, velocity, type, damage, knockback, player.whoAmI);
                 return false;
             }
             return true;
@@ -127,6 +145,13 @@ namespace CalamityFandom.Common.Legacy
 
         public override void OnHitNPC(Item item, Player player, NPC target, NPC.HitInfo hit, int damageDone)
         {
+            // Mirror Blade (2.0.1.005) : dégâts de l'arme = dégâts de base + dégâts de contact de l'ennemi touché, 750 au plus
+            // (jusqu'au prochain coup ; base = valeur de l'infobox, WikiStats)
+            if (item.type == ModContent.ItemType<MirrorBlade>())
+            {
+                int baseDamage = ContentSamples.ItemsByType[item.type].damage;
+                item.damage = Math.Clamp(target.damage + baseDamage, baseDamage, Math.Max(baseDamage, MirrorBladeMaxDamage));
+            }
             if (item.type == ModContent.ItemType<FallenPaladinsHammer>() || item.type == ModContent.ItemType<GalaxySmasher>())
                 return;
             if (item.type == ModContent.ItemType<FeralthornClaymore>())
@@ -268,6 +293,8 @@ namespace CalamityFandom.Common.Legacy
             if (at < 0)
                 return;
             tooltips.RemoveAll(l => l.Mod == "Terraria" && l.Name.StartsWith("Tooltip"));
+            // Infobulle « Maj » et texte d'ambiance de l'arme actuelle (Mirror Blade) : absents de la page
+            tooltips.RemoveAll(l => l.Mod == "CalamityMod" && (l.Name.StartsWith("CalamityMod:HoldShift") || l.Name == "CalamityMod:FlavorTooltip"));
             string[] lines = Language.GetTextValue(key).Split('\n');
             for (int i = 0; i < lines.Length; i++)
                 tooltips.Insert(at + i, new TooltipLine(Mod, "Tooltip" + i, lines[i]));
@@ -326,6 +353,7 @@ namespace CalamityFandom.Common.Legacy
             CalamityMod.Systems.Collections.CalamityItemSets.ExtraDebuffTooltip_Enemy[ModContent.ItemType<DepthCrusher>()] = [ModContent.BuffType<CrushDepth>()];
             CalamityMod.Systems.Collections.CalamityItemSets.ExtraDebuffTooltip_Enemy[ModContent.ItemType<MantisClaws>()] = [];
             CalamityMod.Systems.Collections.CalamityItemSets.ExtraDebuffTooltip_Enemy[ModContent.ItemType<Greentide>()] = [BuffID.Poisoned, BuffID.Venom];
+            CalamityMod.Systems.Collections.CalamityItemSets.ExtraDebuffTooltip_Enemy[ModContent.ItemType<MirrorBlade>()] = [];
         }
     }
 

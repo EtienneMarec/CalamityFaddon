@@ -4326,6 +4326,16 @@ pages décrivent les marteaux-boomerangs de 2.0.1.005 (projectiles portés, base
   [technique] Sprite actuel de Calamity (refait depuis 2.0.1.005), comme pour les autres objets refaits : seuls les
   projectiles reprennent l'ancien sprite.
 
+### Lot du 06/12 (173) : Mirror Blade, version 2.0.1.005 en Full Fandom (`Common/Legacy/FullFandomRefontesMelee.cs`)
+
+- Calamity en a fait une épée tenue dont les coups font naître jusqu'à 10 éclats en orbite (bouclier au clic droit,
+  Nightwither) ; page : épée balancée qui tire des « mirror » projectiles qui « se déplacent selon les mouvements du
+  joueur », et dont les dégâts deviennent base + dégâts de contact de l'ennemi frappé (750 au plus). Code de 2.0.1.005
+  porté (MirrorBlast → `LegacyMirrorBlast`, ancien sprite). [choix] L'éclat s'incurve vers son propriétaire (le joueur le
+  plus proche en 2.0.1.005 : identique en solo). [technique] Base = dégâts de l'objet après WikiStats (180) ; la valeur
+  reste jusqu'au coup suivant ou au rechargement (comme en 2.0.1.005, qui modifiait `Item.damage`). Infobulle « Maj » et
+  texte d'ambiance de l'arme actuelle retirés (absents de la page) ; sprite de l'objet actuel.
+
 ### Antlion Bar (03/12)
 
 - [choix] La page dit « 25 Antlion Ore au Glass Kiln » mais aucun registre ne contient la recette : ajoutée à notre wiki

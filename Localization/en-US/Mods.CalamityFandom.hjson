@@ -7546,6 +7546,7 @@ Projectiles: {
 	LegacyThornBase.DisplayName: Thorn
 	LegacyThornTip.DisplayName: Thorn
 	LegacyGreenWater.DisplayName: Teeth
+	LegacyMirrorBlast.DisplayName: Mirror Blast
 	PlagueBalloonBee.DisplayName: Plague Bee
 	VoidBarrierBurst.DisplayName: Void Barrier
 	VoidDarkEnergy.DisplayName: Dark Energy
@@ -12015,6 +12016,11 @@ CrabulonMeat: {
 }
 
 FullFandomRefontes: {
+	MirrorBlade.Tooltip:
+		'''
+		The amount of contact damage an enemy does is added to this weapons' damage
+		You must hit an enemy with the blade to trigger this effect
+		'''
 	Greentide.Tooltip: Summons teeth from the sky on hit
 	Hellkite.Tooltip:
 		'''

@@ -483,4 +483,54 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
             target.AddBuff(BuffID.Poisoned, 300);
         }
     }
+
+    /// <summary>
+    /// Éclat du Mirror Blade (MirrorBlast de 2.0.1.005, refait depuis en éclats-boucliers) : part à 9, accélère jusqu'à 18 et,
+    /// entre la 1/2 s et la 2 s, s'incurve vers le joueur (« se déplace selon les mouvements du joueur », page) ; un ennemi,
+    /// 5 s. Ancien sprite.
+    /// </summary>
+    public class LegacyMirrorBlast : ModProjectile
+    {
+        public override void SetStaticDefaults()
+        {
+            ProjectileID.Sets.TrailCacheLength[Type] = 10;
+            ProjectileID.Sets.TrailingMode[Type] = 1;
+        }
+
+        public override void SetDefaults()
+        {
+            Projectile.width = 12;
+            Projectile.height = 12;
+            Projectile.friendly = true;
+            Projectile.ignoreWater = true;
+            Projectile.DamageType = DamageClass.Melee;
+            Projectile.penetrate = 1;
+            Projectile.timeLeft = 300;
+        }
+
+        public override void AI()
+        {
+            // 2.0.1.005 : vers le joueur le plus proche ; ici le propriétaire (identique en solo, docs/decisions.md)
+            Player owner = Main.player[Projectile.owner];
+            Projectile.ai[1] += 1f;
+            if (Projectile.ai[1] < 110f && Projectile.ai[1] > 30f && owner.active && !owner.dead)
+            {
+                float speed = Projectile.velocity.Length();
+                Vector2 toward = (owner.Center - Projectile.Center).SafeNormalize(Vector2.Zero) * speed;
+                Projectile.velocity = ((Projectile.velocity * 24f + toward) / 25f).SafeNormalize(Vector2.UnitY) * speed;
+            }
+            if (Projectile.velocity.Length() < 18f)
+                Projectile.velocity *= 1.02f;
+            Projectile.rotation = Projectile.velocity.ToRotation() + MathHelper.PiOver2;
+            Lighting.AddLight(Projectile.Center, 0f, 0.35f, 0.35f);
+        }
+
+        public override bool PreDraw(ref Color lightColor)
+        {
+            if (Projectile.timeLeft > 295)
+                return false;
+            CalamityUtils.DrawAfterimagesCentered(Projectile, ProjectileID.Sets.TrailingMode[Type], lightColor, 2);
+            return false;
+        }
+    }
 }
