@@ -4375,6 +4375,18 @@ pages décrivent les marteaux-boomerangs de 2.0.1.005 (projectiles portés, base
   Fandom (UseAnimation et ModifyItemScale, sans effet visible, laissés). Les pages décrivent la pluie « toutes les 1/10 s » :
   le code en fait tomber une toutes les 13 images, gardé.
 
+### Lot du 06/12 (177) : Crescent Moon, Evil Smasher, versions 2.0.1.005 en Full Fandom (`Common/Legacy/FullFandomRefontesMelee.cs`)
+
+- Crescent Moon : Calamity a refait son fléau (vagues de lunes, constellation de Scorpius) ; page : fléau façon Solar
+  Eruption qui laisse des lunes chercheuses = code de 2.0.1.005 porté (`LegacyCrescentMoonFlail`, `LegacyCrescentMoonProj`,
+  sprites restés dans Calamity), avec sa base de fléau retirée depuis (`Content/Legacy/Projectiles/BaseProjectiles/
+  LegacyWhipProjectile.cs`, BaseWhipProjectile de 2.0.1.005). [choix] Lunes à 40 % des dégâts (page) au lieu de 18 % (code).
+- Evil Smasher : Calamity en a fait un coup chargé tenu (Smashed Evil, toutes classes) obtenu en sacrifiant un Pwnhammer ;
+  page : arme balancée à crans (+10 % dégâts / vitesse / recul par ennemi tué, 10 au plus, remis à zéro en changeant
+  d'objet, -1 quand on est touché), obtenue en brisant 3 autels = code de 2.0.1.005 (crans dans
+  `FullFandomRefontesMeleePlayer`, perdus aussi à la mort ; un autel sur trois en Hardmode via `FullFandomEvilSmasherAltar`).
+  [choix] Le sacrifice du Pwnhammer de 2.2.2 reste possible en Full Fandom (la page ne l'interdit pas, et il ne gêne pas).
+
 ### Antlion Bar (03/12)
 
 - [choix] La page dit « 25 Antlion Ore au Glass Kiln » mais aucun registre ne contient la recette : ajoutée à notre wiki

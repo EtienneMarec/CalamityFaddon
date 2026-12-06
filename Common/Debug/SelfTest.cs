@@ -1804,6 +1804,12 @@ namespace CalamityFandom.Common.Debug
             Expect(Common.Config.FandomMode.IsFull == (judgement.shoot == ModContent.ProjectileType<Content.Legacy.Projectiles.Melee.LegacyJudgementOrb>())
                 && Common.Config.FandomMode.IsFull == (blah.shoot == ModContent.ProjectileType<Content.Legacy.Projectiles.Melee.LegacyJudgementBlah>()),
                 "Refontes (lot 176) : Greatswords of Judgement et of Blah de 2.0.1.005 en Full Fandom seulement");
+            // Lot 177 (06/12) : Crescent Moon (fléau de 2.0.1.005) et Evil Smasher (balancé, crans par ennemi tué) en Full Fandom seulement
+            Item crescent = ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Melee.CrescentMoon>()];
+            Item evilSmasher = ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Melee.EvilSmasher>()];
+            Expect(Common.Config.FandomMode.IsFull == (crescent.shoot == ModContent.ProjectileType<Content.Legacy.Projectiles.Melee.LegacyCrescentMoonFlail>())
+                && Common.Config.FandomMode.IsFull == (!evilSmasher.noMelee && evilSmasher.useStyle == ItemUseStyleID.Swing && !evilSmasher.channel),
+                "Refontes (lot 177) : Crescent Moon et Evil Smasher de 2.0.1.005 en Full Fandom seulement");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");

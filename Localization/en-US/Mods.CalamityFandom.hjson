@@ -7562,6 +7562,8 @@ Projectiles: {
 	LegacyWhiteBoltAuraBlah.DisplayName: Aura
 	LegacyWhiterain.DisplayName: Rain
 	LegacyWhiterainBlah.DisplayName: Rain
+	LegacyCrescentMoonFlail.DisplayName: Crescent Moon Flail
+	LegacyCrescentMoonProj.DisplayName: Crescent
 	PlagueBalloonBee.DisplayName: Plague Bee
 	VoidBarrierBurst.DisplayName: Void Barrier
 	VoidDarkEnergy.DisplayName: Dark Energy
@@ -12031,6 +12033,19 @@ CrabulonMeat: {
 }
 
 FullFandomRefontes: {
+	CrescentMoon.Tooltip:
+		'''
+		People wanted the moon, let's bring the moon to them.
+		Fires a whip sword that summons homing crescent moons
+		'''
+	EvilSmasher.Tooltip:
+		'''
+		EViL! sMaSH eVIL! SmAsh...ER!
+		For every enemy you kill this hammer gains stat bonuses
+		These bonuses stack until a cap is reached
+		The bonus stacks will reset if you select a different item
+		The bonus stacks will be reduced by 1 every time you get hit
+		'''
 	GreatswordofJudgement.Tooltip:
 		'''
 		A pale white sword from a forgotten land

@@ -1207,4 +1207,115 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
     {
         protected override bool Rainbow => true;
     }
+
+    /// <summary>
+    /// Fléau de la Crescent Moon (CrescentMoonFlail de 2.0.1.005, refait depuis) : fouet façon Solar Eruption qui traverse les
+    /// blocs, Nightwither 4 s ; toutes les 6 images, laisse une lune à 40 % des dégâts (page ; 18 % dans le code). Sprite resté
+    /// dans Calamity.
+    /// </summary>
+    public class LegacyCrescentMoonFlail : BaseProjectiles.LegacyWhipProjectile
+    {
+        public override string Texture => "CalamityMod/Projectiles/Melee/CrescentMoonFlail";
+        private int moonCounter = 6;
+
+        public override void SetDefaults()
+        {
+            Projectile.width = Projectile.height = 16;
+            Projectile.friendly = true;
+            Projectile.alpha = 255;
+            Projectile.penetrate = -1;
+            Projectile.tileCollide = false;
+            Projectile.DamageType = DamageClass.MeleeNoSpeed;
+            Projectile.ignoreWater = true;
+            Projectile.usesLocalNPCImmunity = true;
+            Projectile.localNPCHitCooldown = 8;
+        }
+
+        public override Color SpecialDrawColor => default;
+        public override int ExudeDustType => 176;
+        public override int WhipDustType => 176;
+        public override int HandleHeight => 56;
+        public override int BodyType1StartY => 60;
+        public override int BodyType1SectionHeight => 22;
+        public override int BodyType2StartY => 86;
+        public override int BodyType2SectionHeight => 18;
+        public override int TailStartY => 108;
+        public override int TailHeight => 50;
+
+        public override void ExtraBehavior()
+        {
+            if (moonCounter > 0)
+                moonCounter--;
+            if (moonCounter > 0 || Projectile.owner != Main.myPlayer)
+                return;
+            Player player = Main.player[Projectile.owner];
+            Vector2 hand = Main.OffsetsPlayerOnhand[player.bodyFrame.Y / 56] * 2f;
+            if (player.direction != 1)
+                hand.X = player.bodyFrame.Width - hand.X;
+            if (player.gravDir != 1f)
+                hand.Y = player.bodyFrame.Height - hand.Y;
+            hand -= new Vector2(player.bodyFrame.Width - player.width, player.bodyFrame.Height - 42) / 2f;
+            Vector2 at = player.RotatedRelativePoint(player.position + hand, true) + Projectile.velocity;
+            Projectile.NewProjectile(Projectile.GetSource_FromThis(), at, Vector2.Zero, ModContent.ProjectileType<LegacyCrescentMoonProj>(), (int)(Projectile.damage * 0.4f), 0f, Projectile.owner);
+            moonCounter = 6;
+        }
+
+        public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone)
+        {
+            target.AddBuff(ModContent.BuffType<Nightwither>(), 240);
+            Projectile.localAI[1] = 4f;
+        }
+    }
+
+    /// <summary>
+    /// Lune de la Crescent Moon (CrescentMoonProj de 2.0.1.005) : IA de la Death Sickle, traverse les blocs, 5 ennemis, 3 s,
+    /// cherche un ennemi à 375 px ; Nightwither 3 s. Sprite resté dans Calamity.
+    /// </summary>
+    public class LegacyCrescentMoonProj : ModProjectile
+    {
+        public override string Texture => "CalamityMod/Projectiles/Melee/CrescentMoonProj";
+
+        public override void SetStaticDefaults()
+        {
+            ProjectileID.Sets.TrailCacheLength[Type] = 6;
+            ProjectileID.Sets.TrailingMode[Type] = 0;
+        }
+
+        public override void SetDefaults()
+        {
+            Projectile.width = Projectile.height = 50;
+            Projectile.alpha = 100;
+            Projectile.friendly = true;
+            Projectile.DamageType = DamageClass.MeleeNoSpeed;
+            Projectile.tileCollide = false;
+            Projectile.penetrate = 5;
+            Projectile.timeLeft = 180;
+            Projectile.ignoreWater = true;
+            Projectile.usesLocalNPCImmunity = true;
+            Projectile.localNPCHitCooldown = 10;
+            Projectile.extraUpdates = 1;
+            Projectile.aiStyle = ProjAIStyleID.Sickle;
+            AIType = ProjectileID.DeathSickle;
+        }
+
+        public override void AI()
+        {
+            Lighting.AddLight(Projectile.Center, 0f, 0f, 0.6f);
+            if (Projectile.soundDelay == 0)
+            {
+                Projectile.soundDelay = 30 + Main.rand.Next(50);
+                if (Main.rand.NextBool(10))
+                    SoundEngine.PlaySound(SoundID.Item9, Projectile.position);
+            }
+            CalamityUtils.HomeInOnNPC(Projectile, true, 375f, 12f, 20f);
+        }
+
+        public override bool PreDraw(ref Color lightColor)
+        {
+            CalamityUtils.DrawAfterimagesCentered(Projectile, ProjectileID.Sets.TrailingMode[Type], lightColor, 1);
+            return false;
+        }
+
+        public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(ModContent.BuffType<Nightwither>(), 180);
+    }
 }

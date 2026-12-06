@@ -54,6 +54,10 @@ namespace CalamityFandom.Common.Legacy
     /// Lot du 06/12 (176) : épées balancées classiques (plus de grand coup ralenti ni de projectiles au coup d'épée).
     /// - Wiki : Greatsword of Judgement.txt — orbe blanche qui tire des orbes de côté puis laisse une pluie blanche 10 s.
     /// - Wiki : Greatsword of Blah.txt — épée arc-en-ciel, même principe, pluie arc-en-ciel 20 s (Orderbringer chez Calamity).
+    /// Lot du 06/12 (177) :
+    /// - Wiki : Crescent Moon.txt — fléau de 2.0.1.005 qui laisse des lunes chercheuses (40 % des dégâts).
+    /// - Wiki : Evil Smasher.txt — marteau-épée balancé (plus d'arme tenue) : +10 % de dégâts, vitesse et recul par ennemi tué
+    ///   (10 fois au plus), perdu en changeant d'objet, -1 quand on est touché ; tombe d'un autel démoniaque sur trois.
     /// </summary>
     public class FullFandomRefontesMelee : GlobalItem
     {
@@ -67,7 +71,10 @@ namespace CalamityFandom.Common.Legacy
             || entity.type == ModContent.ItemType<Hellkite>() || entity.type == ModContent.ItemType<MirrorBlade>()
             || IsOathblade(entity.type) || entity.type == ModContent.ItemType<GildedProboscis>()
             || entity.type == ModContent.ItemType<InsidiousImpaler>() || entity.type == ModContent.ItemType<Lacerator>()
-            || entity.type == ModContent.ItemType<GreatswordofJudgement>() || entity.type == ModContent.ItemType<Orderbringer>());
+            || entity.type == ModContent.ItemType<GreatswordofJudgement>() || entity.type == ModContent.ItemType<Orderbringer>()
+            || entity.type == ModContent.ItemType<CrescentMoon>() || entity.type == ModContent.ItemType<EvilSmasher>());
+
+        public const int EvilSmasherMaxBoost = 10;
 
         /// <summary>Lance de 2.0.1.005 (useStyle Shoot, projectile tenu qui avance puis revient).</summary>
         private static void Spear(Item item, int projectile, float speed)
@@ -146,6 +153,14 @@ namespace CalamityFandom.Common.Legacy
             }
             else if (item.type == ModContent.ItemType<Lacerator>())
                 item.shoot = ModContent.ProjectileType<LegacyLaceratorYoyo>();
+            else if (item.type == ModContent.ItemType<CrescentMoon>())
+                item.shoot = ModContent.ProjectileType<LegacyCrescentMoonFlail>();
+            else if (item.type == ModContent.ItemType<EvilSmasher>())
+            {
+                Swing(item);
+                item.DamageType = DamageClass.Melee;
+                item.scale = 2f;
+            }
             else if (item.type == ModContent.ItemType<GreatswordofJudgement>())
             {
                 Swing(item);
@@ -245,8 +260,23 @@ namespace CalamityFandom.Common.Legacy
                 Dust.NewDust(hitbox.TopLeft(), hitbox.Width, hitbox.Height, 33);
         }
 
+        // Evil Smasher : +10 % de vitesse, de dégâts et de recul par cran
+        private static float EvilSmasherBonus(Item item, Player player) =>
+            item.type == ModContent.ItemType<EvilSmasher>() ? 1f + player.GetModPlayer<FullFandomRefontesMeleePlayer>().EvilSmasherBoost * 0.1f : 1f;
+
+        public override float UseSpeedMultiplier(Item item, Player player) => EvilSmasherBonus(item, player);
+
+        public override void ModifyWeaponDamage(Item item, Player player, ref StatModifier damage) => damage *= EvilSmasherBonus(item, player);
+
+        public override void ModifyWeaponKnockback(Item item, Player player, ref StatModifier knockback) => knockback *= EvilSmasherBonus(item, player);
+
         public override void OnHitNPC(Item item, Player player, NPC target, NPC.HitInfo hit, int damageDone)
         {
+            if (item.type == ModContent.ItemType<EvilSmasher>() && target.life <= 0)
+            {
+                var modPlayer = player.GetModPlayer<FullFandomRefontesMeleePlayer>();
+                modPlayer.EvilSmasherBoost = Math.Min(EvilSmasherMaxBoost, modPlayer.EvilSmasherBoost + 1);
+            }
             if (IsOathblade(item.type))
             {
                 bool forbidden = item.type == ModContent.ItemType<ForbiddenOathblade>();
@@ -601,6 +631,24 @@ namespace CalamityFandom.Common.Legacy
     /// </summary>
     public class FullFandomRefontesMeleePlayer : ModPlayer
     {
+        /// <summary>Crans de l'Evil Smasher (Full Fandom) : evilSmasherBoost de CalamityPlayer en 2.0.1.005.</summary>
+        public int EvilSmasherBoost;
+
+        public override void UpdateDead() => EvilSmasherBoost = 0;
+
+        public override void OnHurt(Player.HurtInfo info)
+        {
+            if (EvilSmasherBoost > 0)
+                EvilSmasherBoost--;
+        }
+
+        public override void PostUpdate()
+        {
+            // Perdu dès qu'on tient un autre objet
+            if (EvilSmasherBoost > 0 && Player.HeldItem.type != ModContent.ItemType<EvilSmasher>())
+                EvilSmasherBoost = 0;
+        }
+
         public override void PostUpdateEquips()
         {
             if (FandomMode.IsFull && Player.HeldItem.type == ModContent.ItemType<Basher>())
@@ -608,6 +656,21 @@ namespace CalamityFandom.Common.Legacy
                 int holdout = ModContent.ProjectileType<CalamityMod.Projectiles.Melee.BasherHoldout>();
                 Player.ownedProjectileCounts[holdout] = System.Math.Max(1, Player.ownedProjectileCounts[holdout]);
             }
+        }
+    }
+
+    /// <summary>
+    /// Evil Smasher en Full Fandom : tombe d'un autel démoniaque (ou carmin) sur trois brisés en Hardmode, comme en
+    /// 2.0.1.005 (CalamityGlobalTile.Drop) ; le sacrifice d'un Pwnhammer sur un autel de Calamity 2.2.2 reste possible.
+    /// </summary>
+    public class FullFandomEvilSmasherAltar : GlobalTile
+    {
+        public override void Drop(int i, int j, int type)
+        {
+            if (!FandomMode.IsFull || type != TileID.DemonAltar || !Main.hardMode || Main.netMode == NetmodeID.MultiplayerClient)
+                return;
+            if (WorldGen.altarCount % 3 == 0 && WorldGen.altarCount > 1)
+                Item.NewItem(new EntitySource_TileBreak(i, j), new Vector2(i, j) * 16f, ModContent.ItemType<EvilSmasher>());
         }
     }
 }

@@ -2510,6 +2510,20 @@ Lot du 04/12 (114) : Flame Cube, Exo Box, Plague Station
       côté ; à sa disparition, pluie arc-en-ciel pendant 20 s ; plus d'Elemental Mix annoncé
 - [ ] Calamity++ : les deux armes de Calamity 2.2.2 (Orderbringer), inchangées
 
+## 202. Lot du 06/12 (177) : Crescent Moon, Evil Smasher (2.0.1.005, Full Fandom)
+
+`/wikigive Crescent Moon, Evil Smasher`
+
+- [ ] Full Fandom : Crescent Moon = fléau façon Solar Eruption (poignée, chaîne, bout) qui traverse les blocs,
+      Nightwither ; il sème des lunes bleues qui tournent puis cherchent les ennemis (40 % des dégâts, Nightwither 3 s) ;
+      plus de vagues de lunes ni de constellation ; infobulle de la page
+- [ ] Full Fandom : Evil Smasher = grand marteau-épée (taille x2) qu'on balance (plus de coup chargé ni de Smashed Evil) ;
+      chaque ennemi tué ajoute +10 % de dégâts, de vitesse et de recul (10 fois au plus, visible dans l'infobulle) ; changer
+      d'objet remet à zéro, être touché retire un cran ; infobulle de la page (5 lignes)
+- [ ] Full Fandom : en Hardmode, briser un autel démoniaque sur trois fait tomber un Evil Smasher (le Pwnhammer sacrifié sur
+      un autel marche toujours)
+- [ ] Calamity++ : les deux armes de Calamity 2.2.2, inchangées ; pas d'Evil Smasher sur les autels
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (04/12) **Giant Plantera Bulb en double** : Calamity 2.2.2 en a déjà une (tuile `GiantPlanteraBulb`, 5 × 5, qui
