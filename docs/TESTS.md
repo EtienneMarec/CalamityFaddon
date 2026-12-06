@@ -2562,6 +2562,18 @@ Lot du 04/12 (114) : Flame Cube, Exo Box, Plague Station
       doublés) ; infobulle de la page
 - [ ] Calamity++ : les trois armes de Calamity 2.2.2, inchangées
 
+## 206. Lot du 06/12 (181) : Tyrant Yharim's Ultisword, True Tyrant's Ultisword (2.0.1.005, Full Fandom)
+
+`/wikigive Tyrant Yharim's Ultisword, True Tyrant's Ultisword`
+
+- [ ] Full Fandom : Tyrant Yharim's Ultisword = épée balancée qui tire une lame rouge (Blazing Phantom Blade) : ralentit
+      jusqu'à s'arrêter, traverse les blocs, 5 coups, poursuit un peu les ennemis visibles (pas derrière un mur), On Fire!
+      2 s ; l'épée inflige Poisoned et Venom (plus Hellfire) ; infobulle de la page
+- [ ] Full Fandom : True Tyrant's Ultisword = une lame au hasard par coup : rouge (On Fire! 3 s), verte (Hyper Blade,
+      poursuite forte, Cursed Inferno) ou jaune (Sunlight Blade, pas de poursuite, Holy Flames) ; mêmes débuffs d'épée
+- [ ] Deux modes : Tyrant's Fury une fois sur deux en frappant avec l'épée (3 s / 5 s)
+- [ ] Calamity++ : les armes de Calamity 2.2.2 (vagues tirées depuis le joueur), inchangées
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (04/12) **Giant Plantera Bulb en double** : Calamity 2.2.2 en a déjà une (tuile `GiantPlanteraBulb`, 5 × 5, qui

@@ -1921,4 +1921,111 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
 
         public override void OnKill(int timeLeft) => LegacyTumbleweedFlail.TumbleDust(Projectile);
     }
+
+    /// <summary>
+    /// Lames des Tyrant's Ultiswords (BlazingPhantomBlade, HyperBlade, SunlightBlade de 2.0.1.005) : faux de la Death Sickle
+    /// (ralentissent puis s'arrêtent), traversent les blocs, 5 coups. Les pages : pas de poursuite d'un ennemi derrière un mur
+    /// ni depuis un mur (le vieux code poursuivait à travers les blocs).
+    /// </summary>
+    public abstract class LegacyTyrantBlade : ModProjectile
+    {
+        protected abstract int Lifetime { get; }
+
+        public override void SetStaticDefaults()
+        {
+            ProjectileID.Sets.TrailCacheLength[Type] = 6;
+            ProjectileID.Sets.TrailingMode[Type] = 0;
+        }
+
+        public override void SetDefaults()
+        {
+            Projectile.width = 50;
+            Projectile.height = 50;
+            Projectile.aiStyle = ProjAIStyleID.Sickle;
+            AIType = ProjectileID.DeathSickle;
+            Projectile.alpha = 100;
+            Projectile.friendly = true;
+            Projectile.DamageType = DamageClass.Melee;
+            Projectile.tileCollide = false;
+            Projectile.penetrate = 5;
+            Projectile.timeLeft = Lifetime;
+            Projectile.ignoreWater = true;
+        }
+
+        public override Color? GetAlpha(Color lightColor)
+        {
+            if (Projectile.timeLeft < 85)
+            {
+                byte b = (byte)(Projectile.timeLeft * 3);
+                return new Color(b, b, b, (byte)(100f * (b / 255f)));
+            }
+            return new Color(255, 255, 255, 100);
+        }
+
+        public override bool PreDraw(ref Color lightColor)
+        {
+            CalamityUtils.DrawAfterimagesCentered(Projectile, ProjectileID.Sets.TrailingMode[Type], lightColor, 1);
+            return false;
+        }
+    }
+
+    /// <summary>
+    /// Blazing Phantom Blade (rouge) : poursuite légère, On Fire! (ai[0] = 1 : tirée par la True Tyrant's Ultisword, 3 s
+    /// d'après sa page ; 2 s pour la Tyrant Yharim's Ultisword d'après la sienne ; 3 s dans le vieux code).
+    /// </summary>
+    public class LegacyBlazingPhantomBlade : LegacyTyrantBlade
+    {
+        protected override int Lifetime => 180;
+
+        public override void AI()
+        {
+            Lighting.AddLight(Projectile.Center, 0.6f, 0f, 0f);
+            CalamityUtils.HomeInOnNPC(Projectile, false, 250f, 8f, 20f);
+        }
+
+        public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone)
+        {
+            target.immune[Projectile.owner] = 5;
+            target.AddBuff(BuffID.OnFire, Projectile.ai[0] == 1f ? 180 : 120);
+        }
+    }
+
+    /// <summary>Hyper Blade (verte) : poursuite forte, recharge de 4 par ennemi, Cursed Inferno 2 s.</summary>
+    public class LegacyHyperBlade : LegacyTyrantBlade
+    {
+        protected override int Lifetime => 300;
+
+        public override void SetDefaults()
+        {
+            base.SetDefaults();
+            Projectile.usesLocalNPCImmunity = true;
+            Projectile.localNPCHitCooldown = 4;
+            Projectile.extraUpdates = 1;
+        }
+
+        public override void AI()
+        {
+            Lighting.AddLight(Projectile.Center, 0f, 0.5f, 0f);
+            CalamityUtils.HomeInOnNPC(Projectile, false, 300f, 10f, 10f);
+        }
+
+        public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(BuffID.CursedInferno, 120);
+    }
+
+    /// <summary>Sunlight Blade (jaune) : pas de poursuite, recharge de 3 par ennemi, Holy Flames 3 s.</summary>
+    public class LegacySunlightBlade : LegacyTyrantBlade
+    {
+        protected override int Lifetime => 180;
+
+        public override void SetDefaults()
+        {
+            base.SetDefaults();
+            Projectile.usesLocalNPCImmunity = true;
+            Projectile.localNPCHitCooldown = 3;
+        }
+
+        public override void AI() => Lighting.AddLight(Projectile.Center, 0.25f, 0.25f, 0f);
+
+        public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(ModContent.BuffType<HolyFlames>(), 180);
+    }
 }

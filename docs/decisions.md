@@ -4418,6 +4418,18 @@ pages décrivent les marteaux-boomerangs de 2.0.1.005 (projectiles portés, base
   gravité et disparaît sur un bloc (le code de rebond de 2.0.1.005 ne se déclenchait jamais) ; immunité locale de 5 images
   au lieu de `target.immune[owner] = 5`.
 
+### Lot du 06/12 (181) : Tyrant Yharim's Ultisword, True Tyrant's Ultisword, versions 2.0.1.005 en Full Fandom (`Common/Legacy/FullFandomRefontesMelee.cs`)
+
+- Blighted Cleaver / Defiled Greatsword de Calamity (renommés). Calamity 2.2.2 : vagues tirées depuis le joueur, Venom et
+  Hellfire. Pages : une lame chercheuse (Blazing Phantom Blade) / une lame au hasard parmi trois, Poisoned 5 s et Venom
+  2,5 s = code de 2.0.1.005 (lames portées : `LegacyBlazingPhantomBlade`, `LegacyHyperBlade`, `LegacySunlightBlade`,
+  anciens sprites ; une mise à jour de plus pour celles de la True). Débuffs, poussière et Shoot de 2.2.2 sautés
+  (MonoMod). Tyrant's Fury (50 %) : déjà en place dans les deux modes (`TyrantsFury.cs`).
+- [choix] Les lames ne poursuivent pas un ennemi derrière un mur (page de la True Tyrant's Ultisword) alors que le vieux
+  code les faisait chercher à travers les blocs.
+- [choix] On Fire! de la Blazing Phantom Blade : 2 s tirée par la Tyrant Yharim's Ultisword (sa page), 3 s par la True
+  (sa page, et le vieux code pour les deux).
+
 ### Antlion Bar (03/12)
 
 - [choix] La page dit « 25 Antlion Ore au Glass Kiln » mais aucun registre ne contient la recette : ajoutée à notre wiki

@@ -70,6 +70,11 @@ namespace CalamityFandom.Common.Legacy
     ///   « bloodsplosion » qui fait tomber des cœurs.
     /// - Wiki : The Obliterator.txt — yoyo de 2.0.1.005 qui tire des lasers Nebula par ses quatre coins.
     /// - Wiki : Tumbleweed.txt — fléau de 2.0.1.005 qui lâche un buisson roulant au premier ennemi touché.
+    /// Lot du 06/12 (181) :
+    /// - Wiki : Tyrant Yharim_s Ultisword.txt — épée qui tire une Blazing Phantom Blade chercheuse (Blighted Cleaver chez
+    ///   Calamity) ; l'épée inflige Poisoned 5 s et Venom 2,5 s.
+    /// - Wiki : True Tyrant_s Ultisword.txt — une lame au hasard par coup : Blazing Phantom, Hyper ou Sunlight Blade
+    ///   (Defiled Greatsword) ; mêmes débuffs. Tyrant's Fury : Content/Legacy/Buffs/StatBuffs/TyrantsFury.cs (deux modes).
     /// </summary>
     public class FullFandomRefontesMelee : GlobalItem
     {
@@ -88,7 +93,10 @@ namespace CalamityFandom.Common.Legacy
             || entity.type == ModContent.ItemType<MawOfInfinity>() || entity.type == ModContent.ItemType<NeptunesBounty>()
             || entity.type == ModContent.ItemType<Oblivion>() || entity.type == ModContent.ItemType<Pandemic>()
             || entity.type == ModContent.ItemType<TheMutilator>() || entity.type == ModContent.ItemType<TheObliterator>()
-            || entity.type == ModContent.ItemType<Tumbleweed>());
+            || entity.type == ModContent.ItemType<Tumbleweed>() || IsUltisword(entity.type));
+
+        /// <summary>Tyrant Yharim's Ultisword (BlightedCleaver) et True Tyrant's Ultisword (DefiledGreatsword).</summary>
+        public static bool IsUltisword(int type) => type == ModContent.ItemType<BlightedCleaver>() || type == ModContent.ItemType<DefiledGreatsword>();
 
         public const int EvilSmasherMaxBoost = 10;
 
@@ -185,6 +193,8 @@ namespace CalamityFandom.Common.Legacy
                 item.shoot = ModContent.ProjectileType<LegacyObliteratorYoyo>();
             else if (item.type == ModContent.ItemType<Tumbleweed>())
                 item.shoot = ModContent.ProjectileType<LegacyTumbleweedFlail>();
+            else if (IsUltisword(item.type))
+                item.shoot = ModContent.ProjectileType<LegacyBlazingPhantomBlade>();
             else if (item.type == ModContent.ItemType<Oblivion>())
                 item.shoot = ModContent.ProjectileType<LegacyOblivionYoyo>();
             else if (item.type == ModContent.ItemType<Pandemic>())
@@ -271,6 +281,21 @@ namespace CalamityFandom.Common.Legacy
                     DevilsPitchforks(item, player, source, damage, knockback);
                 return false;
             }
+            // Ultiswords : une Blazing Phantom Blade ; True Tyrant's Ultisword : une des trois lames au hasard, une mise à jour
+            // de plus (les armes actuelles tirent plusieurs vagues depuis le joueur)
+            if (IsUltisword(item.type))
+            {
+                if (item.type == ModContent.ItemType<DefiledGreatsword>())
+                {
+                    int[] blades = [ModContent.ProjectileType<LegacyBlazingPhantomBlade>(), ModContent.ProjectileType<LegacyHyperBlade>(), ModContent.ProjectileType<LegacySunlightBlade>()];
+                    int proj = Projectile.NewProjectile(source, position, velocity, blades[Main.rand.Next(3)], damage, knockback, player.whoAmI, 1f);
+                    if (proj.WithinBounds(Main.maxProjectiles))
+                        Main.projectile[proj].extraUpdates += 1;
+                }
+                else
+                    Projectile.NewProjectile(source, position, velocity, type, damage, knockback, player.whoAmI);
+                return false;
+            }
             // Excelsus : trois lames (principale, bleue, rose) à vitesse légèrement aléatoire
             if (item.type == ModContent.ItemType<MawOfInfinity>())
             {
@@ -306,6 +331,8 @@ namespace CalamityFandom.Common.Legacy
                 Dust.NewDust(hitbox.TopLeft(), hitbox.Width, hitbox.Height, 174);
             if (IsOathblade(item.type) && Main.rand.NextBool(3))
                 Dust.NewDust(hitbox.TopLeft(), hitbox.Width, hitbox.Height, 173);
+            if (IsUltisword(item.type) && Main.rand.NextBool(5))
+                Dust.NewDust(hitbox.TopLeft(), hitbox.Width, hitbox.Height, 106);
             if ((item.type == ModContent.ItemType<AbyssBlade>() || item.type == ModContent.ItemType<DepthCrusher>()
                 || item.type == ModContent.ItemType<NeptunesBounty>()) && Main.rand.NextBool(3))
                 Dust.NewDust(hitbox.TopLeft(), hitbox.Width, hitbox.Height, 33);
@@ -327,6 +354,11 @@ namespace CalamityFandom.Common.Legacy
                 Projectile.NewProjectile(player.GetSource_ItemUse(item), target.Center, Vector2.Zero, ModContent.ProjectileType<LegacyLaserFountain>(), 0, 0f, player.whoAmI);
             if (item.type == ModContent.ItemType<NeptunesBounty>())
                 target.AddBuff(ModContent.BuffType<CrushDepth>(), 300);
+            if (IsUltisword(item.type))
+            {
+                target.AddBuff(BuffID.Poisoned, 300);
+                target.AddBuff(BuffID.Venom, 150);
+            }
             if (item.type == ModContent.ItemType<TheMutilator>() && target.life <= target.lifeMax * 0.2f && target.canGhostHeal)
                 Bloodsplosion(player, target);
             if (item.type == ModContent.ItemType<EvilSmasher>() && target.life <= 0)
@@ -403,6 +435,11 @@ namespace CalamityFandom.Common.Legacy
                 Projectile.NewProjectile(player.GetSource_ItemUse(item), target.Center, Vector2.Zero, ModContent.ProjectileType<LegacyLaserFountain>(), 0, 0f, player.whoAmI);
             if (item.type == ModContent.ItemType<NeptunesBounty>())
                 target.AddBuff(ModContent.BuffType<CrushDepth>(), 300);
+            if (IsUltisword(item.type))
+            {
+                target.AddBuff(BuffID.Poisoned, 300);
+                target.AddBuff(BuffID.Venom, 150);
+            }
             // Oathblades : Shadowflame (débuff de Calamity pour les joueurs) et On Fire! (pas de coup critique en JcJ dans 1.4.4)
             if (IsOathblade(item.type))
             {
@@ -664,8 +701,33 @@ namespace CalamityFandom.Common.Legacy
             }));
         }
 
+        /// <summary>
+        /// Ultiswords : les débuffs (Venom et Hellfire) et la poussière des armes actuelles sont sautés en Full Fandom (ceux de
+        /// 2.0.1.005 sont dans FullFandomRefontesMelee).
+        /// </summary>
+        private static void SkipHitEffects<T>() where T : ModItem
+        {
+            MonoModHooks.Add(typeof(T).GetMethod(nameof(ModItem.MeleeEffects)), (Action<Action<T, Player, Rectangle>, T, Player, Rectangle>)((orig, self, player, hitbox) =>
+            {
+                if (!FandomMode.IsFull)
+                    orig(self, player, hitbox);
+            }));
+            MonoModHooks.Add(typeof(T).GetMethod(nameof(ModItem.OnHitNPC)), (Action<Action<T, Player, NPC, NPC.HitInfo, int>, T, Player, NPC, NPC.HitInfo, int>)((orig, self, player, target, hit, damageDone) =>
+            {
+                if (!FandomMode.IsFull)
+                    orig(self, player, target, hit, damageDone);
+            }));
+            MonoModHooks.Add(typeof(T).GetMethod(nameof(ModItem.OnHitPvp)), (Action<Action<T, Player, Player, Player.HurtInfo>, T, Player, Player, Player.HurtInfo>)((orig, self, player, target, hurtInfo) =>
+            {
+                if (!FandomMode.IsFull)
+                    orig(self, player, target, hurtInfo);
+            }));
+        }
+
         public override void Load()
         {
+            SkipHitEffects<BlightedCleaver>();
+            SkipHitEffects<DefiledGreatsword>();
             SkipGreatswordSwing<GreatswordofJudgement>();
             SkipGreatswordSwing<Orderbringer>();
             SkipOathbladeStance<ForbiddenOathblade>();
@@ -721,6 +783,8 @@ namespace CalamityFandom.Common.Legacy
             CalamityMod.Systems.Collections.CalamityItemSets.ExtraDebuffTooltip_Enemy[ModContent.ItemType<TheObliterator>()] = [BuffID.OnFire, BuffID.Frostburn];
             // Tumbleweed : Calamity 2.2.2 double les dégâts affichés pour sa masse ; pas pour le fléau de 2.0.1.005
             ItemID.Sets.ToolTipDamageMultiplier[ModContent.ItemType<Tumbleweed>()] = 1f;
+            CalamityMod.Systems.Collections.CalamityItemSets.ExtraDebuffTooltip_Enemy[ModContent.ItemType<BlightedCleaver>()] = [BuffID.Poisoned, BuffID.Venom];
+            CalamityMod.Systems.Collections.CalamityItemSets.ExtraDebuffTooltip_Enemy[ModContent.ItemType<DefiledGreatsword>()] = [BuffID.Poisoned, BuffID.Venom];
             CalamityMod.Systems.Collections.CalamityItemSets.ExtraDebuffTooltip_Enemy[ModContent.ItemType<Pandemic>()] = [ModContent.BuffType<CalamityMod.Buffs.DamageOverTime.Plague>()];
             foreach (int oath in new[] { ModContent.ItemType<ForbiddenOathblade>(), ModContent.ItemType<ExaltedOathblade>(), ModContent.ItemType<DevilsDevastation>() })
                 CalamityMod.Systems.Collections.CalamityItemSets.ExtraDebuffTooltip_Enemy[oath] = [BuffID.OnFire, BuffID.ShadowFlame];

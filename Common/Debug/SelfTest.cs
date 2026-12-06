@@ -1830,6 +1830,14 @@ namespace CalamityFandom.Common.Debug
                 && Common.Config.FandomMode.IsFull == (obliterator.shoot == ModContent.ProjectileType<Content.Legacy.Projectiles.Melee.LegacyObliteratorYoyo>())
                 && Common.Config.FandomMode.IsFull == (tumbleweed.shoot == ModContent.ProjectileType<Content.Legacy.Projectiles.Melee.LegacyTumbleweedFlail>()),
                 "Refontes (lot 180) : The Mutilator, The Obliterator et Tumbleweed de 2.0.1.005 en Full Fandom seulement");
+            // Lot 181 (06/12) : Tyrant Yharim's Ultisword (BlightedCleaver) et True Tyrant's Ultisword (DefiledGreatsword) tirent
+            // les lames de 2.0.1.005 en Full Fandom seulement ; Tyrant's Fury dans les deux modes
+            Item ultisword = ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Melee.BlightedCleaver>()];
+            Item trueUltisword = ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Melee.DefiledGreatsword>()];
+            int tyrantBlade = ModContent.ProjectileType<Content.Legacy.Projectiles.Melee.LegacyBlazingPhantomBlade>();
+            Expect(Common.Config.FandomMode.IsFull == (ultisword.shoot == tyrantBlade) && Common.Config.FandomMode.IsFull == (trueUltisword.shoot == tyrantBlade)
+                && ModContent.GetInstance<Content.Legacy.Buffs.StatBuffs.TyrantsFuryItem>().AppliesToEntity(trueUltisword, false),
+                "Refontes (lot 181) : Tyrant's Ultiswords de 2.0.1.005 en Full Fandom seulement");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");

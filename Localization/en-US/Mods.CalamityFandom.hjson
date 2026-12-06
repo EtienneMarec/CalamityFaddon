@@ -7576,6 +7576,9 @@ Projectiles: {
 	LegacyObliteratorYoyo.DisplayName: The Obliterator
 	LegacyTumbleweedFlail.DisplayName: Tumbleweed
 	LegacyTumbleweedRolling.DisplayName: Tumbleweed
+	LegacyBlazingPhantomBlade.DisplayName: Blazing Phantom Blade
+	LegacyHyperBlade.DisplayName: Hyper Blade
+	LegacySunlightBlade.DisplayName: Sunlight Blade
 	PlagueBalloonBee.DisplayName: Plague Bee
 	VoidBarrierBurst.DisplayName: Void Barrier
 	VoidDarkEnergy.DisplayName: Dark Energy
@@ -12045,6 +12048,18 @@ CrabulonMeat: {
 }
 
 FullFandomRefontes: {
+	BlightedCleaver.Tooltip:
+		'''
+		Fires homing blazing blades
+		Gives the player the tyrant's fury buff on enemy hits
+		This buff increases melee damage by 30% and melee crit chance by 10%
+		'''
+	DefiledGreatsword.Tooltip:
+		'''
+		Fires blazing, hyper, and sunlight blades
+		Gives the player the tyrant's fury buff on enemy hits
+		This buff increases melee damage by 30% and melee crit chance by 10%
+		'''
 	TheMutilator.Tooltip:
 		'''
 		Striking an enemy below 20% life will trigger a bloodsplosion
