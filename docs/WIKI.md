@@ -128,8 +128,10 @@ remplacées par celles de Wikimedia Commons tant qu'InstantCommons est activé (
   son nom ; valeurs des modes en couleur (violet Full Fandom, bleu Calamity++) et lien « Modes » dans la barre
   latérale pour n'en afficher qu'un (`{{mode}}` met le « / » dans un `span.mode-sep`).
 - **Logo** : dessiné par l'utilisateur (06/12), `wiki_sprites_custom/Calamity Faddon logo.png` (recadré, 160 px de haut,
-  pour le cadre 520×166 du CSS du Fandom), posé par `faddon.css` (`.mw-wiki-logo`, via Special:FilePath) plutôt que par
-  ManageWiki. **[technique]** Wiki privé : le fichier passe par img_auth, le logo n'apparaît qu'une fois connecté.
+  pour le cadre 520×166 du CSS du Fandom), posé par `faddon.css` (`.mw-wiki-logo`) plutôt que par ManageWiki.
+  **[technique]** Wiki privé : ses fichiers passent par img_auth (illisibles sans connexion), donc `miraheze_export.py`
+  intègre le logo au CSS en data URI (`{{FADDON:logo}}`). Le contenu commence sous les onglets, que le CSS du Fandom
+  descend à 186 px.
 
 ### Envoi : sécurité
 

@@ -85,9 +85,19 @@ body.skin-vector-legacy {
 .skin-vector-legacy #p-logo a {
 	background-color: transparent;
 }
-/* Logo of the wiki (drawn by the mod author; File:Calamity Faddon logo.png, from wiki_sprites_custom/ of the repository) */
+/* The Fandom CSS centres a 175 px logo above the page and moves the tabs down to 186 px: the content starts below them */
+.skin-vector-legacy #mw-page-base {
+	height: 226px;
+	background: var(--faddon-bg);
+}
+.skin-vector-legacy #mw-head-base {
+	margin-top: -226px;
+	height: 226px;
+}
+/* Logo of the wiki (File:Calamity Faddon logo.png, from wiki_sprites_custom/ of the repository), inlined by
+   tools/miraheze_export.py: files of a private wiki cannot be read by visitors who are not logged in */
 .mw-wiki-logo {
-	background-image: url(/wiki/Special:FilePath/Calamity_Faddon_logo.png) !important;
+	background-image: url({{FADDON:logo}}) !important;
 	background-position: center center !important;
 	background-repeat: no-repeat !important;
 }

@@ -21,6 +21,7 @@ import datetime
 import hashlib
 import html
 import json
+import io
 import os
 import re
 from collections import Counter, defaultdict
@@ -227,6 +228,8 @@ def build():
                      for x in sorted(css_targets))
     css = out.get("MediaWiki:Common.css", "")
     css += "\n\n" + TODO_MARK[0] + "\n" + sel + " {\n\tcolor: var(--faddon-todo, #ff9d3a) !important;\n\ttext-decoration: underline dotted;\n}\n" + TODO_MARK[1] + "\n"
+    # logo en data URI : les fichiers d'un wiki privé passent par img_auth, illisibles pour un visiteur non connecté
+    css = css.replace("{{FADDON:logo}}", logo_data_uri())
     out["MediaWiki:Common.css"] = css
     # jQuery 3 : jqXHR.error() n'existe plus
     out["MediaWiki:Common.js"] = out.get("MediaWiki:Common.js", "").replace("}).error(function", "}).fail(function")
@@ -237,6 +240,16 @@ def build():
 
     files = collect_files()
     write(out, files, counts, todo_links, no_attrib)
+
+
+def logo_data_uri():
+    """Logo du wiki (wiki_sprites_custom/Calamity Faddon logo.png) en PNG 256 couleurs, encodé pour le CSS."""
+    import base64
+    from PIL import Image
+    buf = io.BytesIO()
+    Image.open(os.path.join(CUSTOM_SPRITES, "Calamity Faddon logo.png")).quantize(256, method=Image.FASTOCTREE).save(
+        buf, "PNG", optimize=True)
+    return "data:image/png;base64," + base64.b64encode(buf.getvalue()).decode("ascii")
 
 
 def collect_files():
