@@ -29,3 +29,31 @@ $(function () {
 		apply(current);
 	});
 });
+
+/* Sons ({{Sound}}) : bouton haut-parleur comme sur le Fandom (gadget « sound » du wiki Terraria), sans le lecteur de
+   TimedMediaHandler. Le fichier est joué directement (source de la balise audio). */
+mw.hook('wikipage.content').add(function ($content) {
+	var current = null;
+	$content.find('.sound').each(function () {
+		var $s = $(this);
+		var src = $s.find('audio source').attr('src') || $s.find('audio').attr('src') || $s.find('audio').attr('data-mwprovider-src');
+		if (!src) { return; }
+		$s.addClass('faddon-sound').attr('title', 'Click to play');
+		var audio = new Audio(src);
+		audio.preload = 'none';
+		audio.addEventListener('ended', function () { $s.removeClass('sound-playing').attr('title', 'Click to play'); });
+		$s.on('click', function (e) {
+			if (e.target.tagName === 'A' && !$(e.target).closest('.mw-default-size, [typeof^="mw:File"]').length) { return; }
+			e.preventDefault();
+			if (!audio.paused) {
+				audio.pause(); audio.currentTime = 0;
+				$s.removeClass('sound-playing').attr('title', 'Click to play');
+				return;
+			}
+			if (current && current !== audio) { current.pause(); current.currentTime = 0; $('.sound-playing').removeClass('sound-playing'); }
+			current = audio;
+			audio.play();
+			$s.addClass('sound-playing').attr('title', 'Click to stop');
+		});
+	});
+});

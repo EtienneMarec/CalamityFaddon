@@ -5,6 +5,8 @@
 - redirections de fichiers (File:Wall of Bronze.png -> File:The Wall of Bronze.png) -> fandom_dump_extra/file_redirects.json ;
 - images du Fandom dont le nom ne diffère d'une autre que par la casse (Statigel armor.png / Statigel Armor.png) :
   Windows n'en a gardé qu'une dans fandom_sprites/ -> fandom_sprites_case/ (ignoré par git).
+- pages du Fandom absentes de wiki/ (homonymes à la casse près : Death prevention / Death Prevention, et quelques
+  redirections) -> fandom_dump_extra/lost_pages.json.
 
 tools/miraheze_export.py envoie les premiers comme les sprites du Fandom et crée les redirections sur le wiki Miraheze.
 
@@ -26,6 +28,7 @@ OUT = os.path.join(ROOT, "terraria_sprites")
 SPRITES = os.path.join(ROOT, "fandom_sprites")
 CASE_OUT = os.path.join(ROOT, "fandom_sprites_case")
 REDIRECTS = os.path.join(ROOT, "fandom_dump_extra", "file_redirects.json")
+LOST_PAGES = os.path.join(ROOT, "fandom_dump_extra", "lost_pages.json")
 SESSION = requests.Session()
 SESSION.headers["User-Agent"] = "CalamityFandom-dump/1.0"
 
@@ -46,10 +49,33 @@ def file_name(title):
     return title.split(":", 1)[1].replace(" ", "_")
 
 
+def lost_pages():
+    """Pages du Fandom absentes de wiki/ : surtout des homonymes à la casse près (Death prevention / Death Prevention),
+    que Windows a écrasés dans le dump. Wikitexte -> fandom_dump_extra/lost_pages.json ; l'export en fait des redirections."""
+    titles, cont = [], {}
+    while True:
+        d = api(action="query", list="allpages", apnamespace=0, aplimit="max", **cont)
+        titles += [p["title"] for p in d["query"]["allpages"]]
+        if "continue" not in d:
+            break
+        cont = d["continue"]
+    ours = set(json.load(open(os.path.join(ROOT, "wiki", "index.json"), encoding="utf-8")).values())
+    lost = [t for t in titles if t not in ours]
+    texts = {}
+    for i in range(0, len(lost), 50):
+        d = api(action="query", titles="|".join(lost[i:i + 50]), prop="revisions", rvprop="content", rvslots="main")
+        for p in d["query"]["pages"]:
+            if p.get("revisions"):
+                texts[p["title"]] = p["revisions"][0]["slots"]["main"]["content"]
+    json.dump(dict(sorted(texts.items())), open(LOST_PAGES, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    print(f"{len(titles)} pages du Fandom, {len(texts)} absentes de wiki/ -> {LOST_PAGES}")
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true")
     args = ap.parse_args()
+    lost_pages()
 
     used, cont = [], {}
     while True:

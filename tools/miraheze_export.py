@@ -37,6 +37,7 @@ CUSTOM_SPRITES = os.path.join(ROOT, "wiki_sprites_custom")
 TERRARIA_SPRITES = os.path.join(ROOT, "terraria_sprites")  # tools/fetch_shared_files.py
 CASE_SPRITES = os.path.join(ROOT, "fandom_sprites_case")  # idem : homonymes à la casse près, écrasés par Windows
 FILE_REDIRECTS = os.path.join(ROOT, "fandom_dump_extra", "file_redirects.json")
+LOST_PAGES = os.path.join(ROOT, "fandom_dump_extra", "lost_pages.json")
 
 FANDOM = "https://calamitymod.fandom.com/wiki/"
 OLD_PROJECT = "Calamity Mod Wiki"
@@ -183,7 +184,8 @@ def build():
         st = status.get(t)
         if st:
             args = st + (f"|links={todo_links[t]}" if t in todo_links else "")
-            text = "{{Faddon status|" + args + "}}\n" + text
+            # <noinclude> : une page incluse dans une autre ({{:Shortswords/dpl}}...) ne répète pas ses bandeaux
+            text = "<noinclude>{{Faddon status|" + args + "}}\n</noinclude>" + text
         if p["fandom"]:
             src = FANDOM + t.replace(" ", "_")
             if ns == "Module" and not t.endswith("/doc"):
@@ -193,7 +195,7 @@ def build():
             elif ns == "Template":
                 text = text.rstrip("\n") + "<noinclude>{{Fandom source|" + t + "}}</noinclude>\n"
             else:
-                text = text.rstrip("\n") + "\n{{Fandom source|" + t + "}}\n"
+                text = text.rstrip("\n") + "\n<noinclude>{{Fandom source|" + t + "}}</noinclude>\n"
         else:
             no_attrib.append(title)
         out[title] = text
@@ -250,6 +252,23 @@ def build():
                 out[src] = "#REDIRECT [[" + dst + "]]"
                 n += 1
         print(f"Redirections de fichiers du Fandom : {n}")
+    # pages du Fandom perdues dans le dump (tools/fetch_shared_files.py) : un homonyme à la casse près redirige vers la
+    # page gardée (Death prevention -> Death Prevention) ; les autres sont des redirections du Fandom, reprises telles quelles
+    if os.path.exists(LOST_PAGES):
+        lower = {t.lower(): t for t in out if not REDIRECT.match(out[t])}
+        n = 0
+        for t, text in json.load(open(LOST_PAGES, encoding="utf-8")).items():
+            if t in out:
+                continue
+            if t.lower() in lower:
+                out[t] = "#REDIRECT [[" + lower[t.lower()] + "]]"
+            elif REDIRECT.match(text):
+                out[t] = text
+            else:
+                print("  page perdue sans homonyme (non reprise) :", t)
+                continue
+            n += 1
+        print(f"Pages du Fandom perdues dans le dump (redirections) : {n}")
     # Miraheze refuse d'envoyer un fichier dont le nom contient « .exe » (Baby Skeletron Head.exe.png...) : fichier envoyé
     # sans le point, et l'ancien titre redirige vers lui (les modèles qui calculent le nom de l'image continuent de marcher)
     for title in [t for t in files if ".exe." in t.lower()]:

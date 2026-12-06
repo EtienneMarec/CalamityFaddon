@@ -1,1 +1,1 @@
-<includeonly>{{{1|}}} <span style="font-size:80%">'''({{knockback|{{{1|}}}}})'''</span></includeonly><noinclude>{{doc}}</noinclude>
+<includeonly>{{{1|}}}{{#iferror:{{#expr:{{{1|}}}}}||<!-- valeur qui n'est pas un nombre ({{mode|4|3}}...) : pas de qualificatif --> <span style="font-size:80%">'''({{knockback|{{{1|}}}}})'''</span>}}</includeonly><noinclude>{{doc}}</noinclude>

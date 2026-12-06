@@ -195,3 +195,20 @@ body.faddon-mode-plus .mode-sep {
 	display: none;
 }
 #faddon-mode-switch a { font-weight: bold; }
+
+/* ---------- Sons ({{Sound}}) : bouton haut-parleur (voir faddon.js) ---------- */
+.client-js .sound [typeof^="mw:File"], .client-js .sound .mw-default-size, .client-js .sound audio,
+.client-js .sound .mw-tmh-player { display: none !important; }
+.sound { cursor: pointer; }
+.client-js .sound-title::after {
+	content: '';
+	display: inline-block;
+	width: 1.143em;
+	height: 1.143em;
+	margin-left: 0.286em;
+	vertical-align: text-top;
+	background: currentColor;
+	-webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M3 9v6h4l5 5V4L7 9H3zm13.5 3A4.5 4.5 0 0 0 14 7.97v8.05A4.5 4.5 0 0 0 16.5 12zM14 3.23v2.06a7 7 0 0 1 0 13.42v2.06A9 9 0 0 0 14 3.23z'/%3E%3C/svg%3E") center / contain no-repeat;
+	mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M3 9v6h4l5 5V4L7 9H3zm13.5 3A4.5 4.5 0 0 0 14 7.97v8.05A4.5 4.5 0 0 0 16.5 12zM14 3.23v2.06a7 7 0 0 1 0 13.42v2.06A9 9 0 0 0 14 3.23z'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+.sound-playing > .sound-title::after { background: #80b640; }
