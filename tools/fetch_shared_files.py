@@ -4,7 +4,8 @@
   Bestiary Snow.png, Frostburn.png...) -> terraria_sprites/ (ignoré par git, comme fandom_sprites/) ;
 - redirections de fichiers (File:Wall of Bronze.png -> File:The Wall of Bronze.png) -> fandom_dump_extra/file_redirects.json ;
 - images du Fandom dont le nom ne diffère d'une autre que par la casse (Statigel armor.png / Statigel Armor.png) :
-  Windows n'en a gardé qu'une dans fandom_sprites/ -> fandom_sprites_case/ (ignoré par git).
+  Windows n'en a gardé qu'une dans fandom_sprites/ -> fandom_sprites_case/ (ignoré par git) ;
+- images du dépôt commun à tout Fandom (Icon-stub.png du modèle {{Stub}}...) -> fandom_commons_sprites/ (ignoré par git) ;
 - pages du Fandom absentes de wiki/ (homonymes à la casse près : Death prevention / Death Prevention, et quelques
   redirections) -> fandom_dump_extra/lost_pages.json.
 
@@ -27,6 +28,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "terraria_sprites")
 SPRITES = os.path.join(ROOT, "fandom_sprites")
 CASE_OUT = os.path.join(ROOT, "fandom_sprites_case")
+COMMONS_OUT = os.path.join(ROOT, "fandom_commons_sprites")  # dépôt commun à tout Fandom (Icon-stub.png...)
 REDIRECTS = os.path.join(ROOT, "fandom_dump_extra", "file_redirects.json")
 LOST_PAGES = os.path.join(ROOT, "fandom_dump_extra", "lost_pages.json")
 SESSION = requests.Session()
@@ -86,7 +88,7 @@ def main():
         cont = d["continue"]
     print(len(used), "fichiers utilisés sur le Fandom")
 
-    shared, redirects, case = {}, {}, {}
+    shared, redirects, case, commons = {}, {}, {}, {}
     on_disk = set(os.listdir(SPRITES)) if os.path.isdir(SPRITES) else set()  # noms exacts (Windows ignore la casse)
     for i in range(0, len(used), 50):
         chunk = used[i:i + 50]
@@ -98,12 +100,16 @@ def main():
             if p.get("imagerepository") == "shared" and p.get("imageinfo"):
                 info = p["imageinfo"][0]
                 shared[p["title"]] = (info["url"], info.get("size", 0))
-            elif p.get("imagerepository") == "local" and p.get("imageinfo") and file_name(p["title"]) not in on_disk                     and file_name(p["title"]).lower() in {n.lower() for n in on_disk}:
+            elif p.get("imagerepository") not in ("local", "shared", "", None) and p.get("imageinfo"):
+                info = p["imageinfo"][0]
+                commons[p["title"]] = (info["url"], info.get("size", 0))
+            elif p.get("imagerepository") == "local" and p.get("imageinfo") and file_name(p["title"]) not in on_disk \
+                    and file_name(p["title"]).lower() in {n.lower() for n in on_disk}:
                 info = p["imageinfo"][0]
                 case[p["title"]] = (info["url"], info.get("size", 0))
     total = sum(s for _, s in shared.values())
     print(f"{len(shared)} images du wiki Terraria ({total / 1048576:.1f} Mo), {len(redirects)} redirections de fichiers, "
-          f"{len(case)} images du Fandom homonymes à la casse près")
+          f"{len(case)} images du Fandom homonymes à la casse près, {len(commons)} du dépôt commun de Fandom")
 
     os.makedirs(os.path.dirname(REDIRECTS), exist_ok=True)
     json.dump(dict(sorted(redirects.items())), open(REDIRECTS, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
@@ -111,8 +117,11 @@ def main():
         return
     os.makedirs(OUT, exist_ok=True)
     os.makedirs(CASE_OUT, exist_ok=True)
+    os.makedirs(COMMONS_OUT, exist_ok=True)
     done = 0
-    jobs = [(t, u, OUT) for t, (u, _) in sorted(shared.items())] + [(t, u, CASE_OUT) for t, (u, _) in sorted(case.items())]
+    jobs = ([(t, u, OUT) for t, (u, _) in sorted(shared.items())]
+            + [(t, u, CASE_OUT) for t, (u, _) in sorted(case.items())]
+            + [(t, u, COMMONS_OUT) for t, (u, _) in sorted(commons.items())])
     for title, url, folder in jobs:
         path = os.path.join(folder, file_name(title))
         if file_name(title) in set(os.listdir(folder)):

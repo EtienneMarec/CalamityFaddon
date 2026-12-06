@@ -10,6 +10,7 @@ fandom_sprites/
 # Images du wiki Terraria affichées par le Fandom (tools/fetch_shared_files.py)
 terraria_sprites/
 fandom_sprites_case/
+fandom_commons_sprites/
 lib/
 
 # Généré par tools/wiki_index.py

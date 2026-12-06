@@ -110,6 +110,10 @@ près (*Statigel armor.png* / *Statigel Armor.png*), dont Windows n'avait gardé
 la plus basse) et crée les redirections. **InstantCommons est désactivé** (ManageWiki → Media, 06/12) : il remplaçait
 les images absentes par des photos homonymes de Wikimedia Commons sans rapport (pied gelé pour Frostbite.png...).
 `python tools/miraheze_sync.py missing` liste les fichiers utilisés mais absents (`miraheze/missing_files.md`).
+`python tools/miraheze_sync.py audit` compare le rendu de chaque page à celui du Fandom (erreurs, liens et images
+rouges, wikitexte brut que le Fandom n'a pas) -> `miraheze/audit.md` (reprise possible : `miraheze/audit.json`).
+Icône d'onglet (ManageWiki, `$wgFavicon`, 07/12) : `wiki_sprites_custom/Calamity Faddon favicon.png`, appelée par
+`Special:Redirect/file/...` (adresse valable que le wiki soit privé ou public).
 
 `miraheze/` est ignoré par git (généré, plus `bot.json` et `state.json`). Les pages propres au site sont dans
 `tools/miraheze/` (`pages.json` : titre -> fichier ; `append` = ajouté à la fin de la page du Fandom).

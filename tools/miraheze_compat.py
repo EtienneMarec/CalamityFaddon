@@ -2,6 +2,7 @@
 
 Le Fandom avait des extensions que calamityfaddon.miraheze.org n'a pas (liste : python tools/miraheze_sync.py functions) :
 - ParserPower : {{#or:a|b}} -> {{#if:a|a|b}} ; {{#trim:x}} -> {{#if:1|x}} (#if renvoie sa branche sans espaces) ;
+  balises <esc></esc> retirées ;
 - Cargo : {{#cargo_declare}} / {{#cargo_attach}} retirés ; Module:Item n'interroge plus son cache de tailles d'images
   (Cargo + #imgw/#imgh) mais lit la taille sur le fichier (mw.title) ; Module:Recipes interroge Module:Recipes/data (généré ici depuis les pages Recipes_*_register)
   au lieu de la table Cargo, avec l'émulateur tools/miraheze/RecipesCargoShim.lua ;
@@ -88,6 +89,9 @@ def _or(args):
 
 
 def fix_wikitext(text):
+    # ParserPower : <esc>...</esc> protège | et = dans un argument ; aucun texte protégé du wiki n'en contient au premier
+    # niveau (vérifié le 07/12 : Modifier/l10n, Schematic/l10n), les balises sont donc simplement retirées
+    text = text.replace("<esc>", "").replace("</esc>", "")
     if "{{#" not in text and "{{ #" not in text:
         return text
     text = _rewrite_function(text, "or", _or)

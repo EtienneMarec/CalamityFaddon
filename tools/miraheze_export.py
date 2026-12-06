@@ -36,6 +36,7 @@ SPRITES = os.path.join(ROOT, "fandom_sprites")
 CUSTOM_SPRITES = os.path.join(ROOT, "wiki_sprites_custom")
 TERRARIA_SPRITES = os.path.join(ROOT, "terraria_sprites")  # tools/fetch_shared_files.py
 CASE_SPRITES = os.path.join(ROOT, "fandom_sprites_case")  # idem : homonymes à la casse près, écrasés par Windows
+COMMONS_SPRITES = os.path.join(ROOT, "fandom_commons_sprites")  # idem : dépôt commun de Fandom (Icon-stub.png...)
 FILE_REDIRECTS = os.path.join(ROOT, "fandom_dump_extra", "file_redirects.json")
 LOST_PAGES = os.path.join(ROOT, "fandom_dump_extra", "lost_pages.json")
 
@@ -45,7 +46,7 @@ NEW_PROJECT = "Calamity Faddon Wiki"
 NAMESPACES = ["Main", "Category", "Template", "Module", "Guide", "Project", "Help", "MediaWiki"]
 # Pages MediaWiki: du Fandom reprises (les autres sont propres à Fandom/Gamepedia : habillage, pubs, gadgets)
 MEDIAWIKI_KEPT = {"MediaWiki:Common.css", "MediaWiki:Common.js"}
-IMAGE_EXT = {".png", ".gif", ".jpg", ".jpeg", ".webp"}
+IMAGE_EXT = {".png", ".gif", ".jpg", ".jpeg", ".webp", ".svg"}
 MEDIA_EXT = {".ogg", ".mp3", ".wav"}
 CHUNK_BYTES = 1_500_000  # taille d'un paquet XML pour Special:Import
 
@@ -244,6 +245,11 @@ def build():
     print(f"Compatibilité Miraheze : {n} recettes dans Module:Recipes/data")
 
     files = collect_files()
+    # dépôt commun de Fandom : seulement les fichiers que nos pages utilisent (d'autres ne servaient qu'à des pages
+    # d'utilisateurs, non reprises)
+    alltext = "\n".join(out.values()).replace("_", " ")
+    files = {t: r for t, r in files.items()
+             if not r.startswith("fandom_commons_sprites/") or t[len("File:"):] in alltext}
     # redirections de fichiers du Fandom (File:Wall of Bronze.png -> File:The Wall of Bronze.png), absentes du dump
     if os.path.exists(FILE_REDIRECTS):
         n = 0
@@ -292,7 +298,7 @@ def logo_data_uri():
 def collect_files():
     files = {}
     # ordre de priorité croissante : images du wiki Terraria (dépôt partagé du Fandom), sprites du Fandom, sprites faits à la main
-    for folder in (TERRARIA_SPRITES, SPRITES, CASE_SPRITES, CUSTOM_SPRITES):
+    for folder in (COMMONS_SPRITES, TERRARIA_SPRITES, SPRITES, CASE_SPRITES, CUSTOM_SPRITES):
         if not os.path.isdir(folder):
             continue
         for name in os.listdir(folder):

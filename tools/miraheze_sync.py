@@ -87,7 +87,16 @@ def file_bytes(title, rel):
     else:
         img.seek(0)
         img.convert("RGBA").save(buf, "PNG", optimize=True)
-    return buf.getvalue()
+    return fix_gif(buf.getvalue()) if want == "GIF" else buf.getvalue()
+
+
+def fix_gif(data):
+    """Pillow écrit parfois un octet 0x00 de trop juste après la palette globale (palette pleine, couleur de fond 255) :
+    les navigateurs l'ignorent, mais MediaWiki ne lit alors pas le fichier (largeur 0, image affichée comme un lien rouge)."""
+    if data[:3] != b"GIF" or not data[10] & 0x80:
+        return data
+    end = 13 + 3 * 2 ** ((data[10] & 7) + 1)
+    return data[:end] + data[end + 1:] if data[end:end + 1] == b"\x00" else data
 
 
 def shrink_gif(data, limit):
@@ -104,7 +113,7 @@ def shrink_gif(data, limit):
         buf = io.BytesIO()
         small[0].save(buf, "GIF", save_all=True, append_images=small[1:], duration=durations, loop=0, disposal=2, optimize=True)
         if buf.tell() <= limit:
-            return buf.getvalue()
+            return fix_gif(buf.getvalue())
     return data
 
 
@@ -403,9 +412,112 @@ def cmd_missing(args, wiki):
     print(f"{len(used)} fichiers utilisés : {len(shared)} pris sur Commons, {len(missing)} absents -> {path}")
 
 
+FANDOM_API = "https://calamitymod.fandom.com/api.php"
+A_TAG = re.compile(r"<(?:a|span)\s[^>]*>", re.S)  # le Fandom rend ses liens rouges en <span class="new">
+NOT_COMPARED = re.compile(r"^(?:Template talk|Talk|User|User talk|Category talk):")  # liens « talk » des navbox
+ERROR = re.compile(r'<(strong|span|div|p)\b[^>]*class="[^"]*\b(?:error|scribunto-error)\b[^"]*"[^>]*>(.*?)</\1>', re.S)
+TAGS = re.compile(r"<[^>]+>")
+RAW = re.compile(r"\{\{\{?[^{}\n]{0,60}|\[\[[^\[\]\n]{0,60}")
+
+
+def html_signature(html):
+    """Ce qui casse visiblement dans une page rendue : erreurs (modèles, Lua, #expr), liens rouges (pages et fichiers),
+    wikitexte resté brut dans le texte."""
+    sig = {"errors": set(), "red_pages": set(), "red_files": set(), "raw": set()}
+    for m in ERROR.finditer(html):
+        sig["errors"].add(TAGS.sub("", m.group(2)).strip()[:120])
+    for tag in A_TAG.findall(html):
+        if 'class="new' not in tag and "redlink=1" not in tag and "wpDestFile=" not in tag:
+            continue
+        t = re.search(r'title="([^"]*)"', tag)
+        if not t:
+            continue
+        title = re.sub(r"\s*\((?:page|file) does not exist\)$", "", t.group(1).replace("&amp;", "&").replace("&#039;", "'")
+                       .replace("&#39;", "'").replace("&quot;", '"'))
+        if NOT_COMPARED.match(title):
+            continue
+        (sig["red_files"] if title.startswith("File:") or "wpDestFile=" in tag else sig["red_pages"]).add(title)
+    text = re.sub(r"<(pre|code|script|style|textarea)\b.*?</\1>", "", html, flags=re.S)
+    text = TAGS.sub(" ", text).replace("&#123;", "{").replace("&#91;", "[").replace("&#125;", "}").replace("&#93;", "]")
+    for m in RAW.finditer(text):
+        sig["raw"].add(re.sub(r"\s+", " ", m.group(0)).strip()[:60])
+    return sig
+
+
+def cmd_audit(args, wiki):
+    """Compare le rendu de chaque page de contenu avec celui du Fandom : ce qui casse chez nous et pas là-bas.
+    Reprise possible (miraheze/audit.json) ; rapport : miraheze/audit.md."""
+    pages = load_json(os.path.join(OUT, "pages.json"), {})
+    skip = ("File:", "Template:", "Module:", "MediaWiki:", "Category:", "Calamity Faddon Wiki:")
+    titles = [t for t, v in pages.items() if not t.startswith(skip) and not re.match(r"\s*#REDIRECT", v, re.I)]
+    if args.only:
+        titles = args.only
+    path = os.path.join(OUT, "audit.json")
+    done = load_json(path, {}) if not args.only else {}
+    todo = [t for t in titles if t not in done]
+    if args.limit:
+        todo = todo[:args.limit]
+    print(f"{len(titles)} pages, {len(todo)} à auditer")
+    fandom = requests.Session()
+    fandom.headers["User-Agent"] = "CalamityFandom-dump/1.0"
+
+    def fandom_html(title):
+        for attempt in range(5):
+            try:
+                d = fandom.get(FANDOM_API, params=dict(action="parse", page=title, prop="text", redirects=1,
+                                                       format="json", formatversion=2), timeout=90).json()
+                return d.get("parse", {}).get("text")
+            except (requests.RequestException, ValueError):
+                time.sleep(5 + 10 * attempt)
+        return None
+
+    def one(title):
+        ours = wiki.get(action="parse", page=title, prop="text").get("parse", {}).get("text") or ""
+        theirs = fandom_html(title)
+        a = html_signature(ours)
+        b = html_signature(theirs) if theirs is not None else {k: set() for k in a}
+        diff = {k: sorted(a[k] - b[k]) for k in a}
+        diff["no_fandom"] = theirs is None
+        return title, {k: v for k, v in diff.items() if v}
+
+    n = 0
+    with ThreadPoolExecutor(max_workers=args.workers) as ex:
+        for fut in as_completed([ex.submit(one, t) for t in todo]):
+            title, diff = fut.result()
+            done[title] = diff
+            n += 1
+            if n % 100 == 0:
+                json.dump(done, open(path, "w", encoding="utf-8"), ensure_ascii=False)
+                print(f"  {n}/{len(todo)}")
+    if not args.only:
+        json.dump(done, open(path, "w", encoding="utf-8"), ensure_ascii=False)
+    else:
+        print(json.dumps(done, ensure_ascii=False, indent=1))
+        return
+
+    # Rapport : par type de problème, du plus fréquent au plus rare
+    lines = ["# Audit du rendu : notre wiki comparé au Fandom", "",
+             f"{len(done)} pages comparées. Seul ce qui casse chez nous et pas sur le Fandom est compté.", ""]
+    for kind, label in (("errors", "Erreurs (modèles, Lua, expressions)"), ("raw", "Wikitexte brut visible"),
+                        ("red_files", "Images manquantes"), ("red_pages", "Liens rouges vers des pages")):
+        c = Counter(x for d in done.values() for x in d.get(kind, []))
+        where = {}
+        for t, d in done.items():
+            for x in d.get(kind, []):
+                where.setdefault(x, []).append(t)
+        lines += [f"## {label} : {sum(c.values())} sur {sum(1 for d in done.values() if d.get(kind))} pages", ""]
+        for x, k in c.most_common(300):
+            lines.append(f"- `{x}` ×{k} : " + ", ".join(sorted(where[x])[:5]) + (" ..." if k > 5 else ""))
+        lines.append("")
+    lines += ["## Pages absentes du Fandom (non comparées)", "",
+              ", ".join(sorted(t for t, d in done.items() if d.get("no_fandom"))), ""]
+    open(os.path.join(OUT, "audit.md"), "w", encoding="utf-8").write("\n".join(lines))
+    print("-> miraheze/audit.md")
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("command", choices=["status", "pages", "files", "functions", "missing"])
+    ap.add_argument("command", choices=["status", "pages", "files", "functions", "missing", "audit"])
     ap.add_argument("--only", action="append", help="titre exact (plusieurs fois possible)")
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--delay", type=float, default=0.5, help="pause entre deux envois (secondes)")
@@ -420,7 +532,7 @@ def main():
     if not cfg:
         sys.exit("Créer miraheze/bot.json (voir l'aide : python tools/miraheze_sync.py -h)")
     wiki = Wiki(cfg)
-    {"pages": cmd_pages, "files": cmd_files, "functions": cmd_functions, "missing": cmd_missing}[args.command](args, wiki)
+    {"pages": cmd_pages, "files": cmd_files, "functions": cmd_functions, "missing": cmd_missing, "audit": cmd_audit}[args.command](args, wiki)
 
 
 if __name__ == "__main__":
