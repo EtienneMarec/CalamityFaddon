@@ -7573,6 +7573,9 @@ Projectiles: {
 	LegacyOblivionYoyo.DisplayName: Oblivion
 	LegacyBrimstoneLaserFriendly.DisplayName: Brimstone Laser
 	LegacyPandemicYoyo.DisplayName: Pandemic
+	LegacyObliteratorYoyo.DisplayName: The Obliterator
+	LegacyTumbleweedFlail.DisplayName: Tumbleweed
+	LegacyTumbleweedRolling.DisplayName: Tumbleweed
 	PlagueBalloonBee.DisplayName: Plague Bee
 	VoidBarrierBurst.DisplayName: Void Barrier
 	VoidDarkEnergy.DisplayName: Dark Energy
@@ -12042,6 +12045,17 @@ CrabulonMeat: {
 }
 
 FullFandomRefontes: {
+	TheMutilator.Tooltip:
+		'''
+		Striking an enemy below 20% life will trigger a bloodsplosion
+		Bloodsplosions cause hearts to drop that can be picked up to heal you
+		'''
+	TheObliterator.Tooltip:
+		'''
+		Ruins nearby enemies with death lasers
+		An exceptionally agile yoyo
+		'''
+	Tumbleweed.Tooltip: Releases a rolling tumbleweed on hit
 	NeptunesBounty.Tooltip:
 		'''
 		Fires a trident that rains additional tridents as it travels

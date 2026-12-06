@@ -1688,4 +1688,237 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
 
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(ModContent.BuffType<Plague>(), 240);
     }
+
+    /// <summary>
+    /// Yoyo de The Obliterator (ObliteratorYoyo de 2.0.1.005, refait depuis) : durée infinie, portée 40 cases, vitesse 13 ;
+    /// toutes les 5 images, un laser Nebula (50 %) part d'un de ses quatre coins vers un ennemi à 300 px (les boss sont
+    /// visés de préférence) ; On Fire! 3 s et Frostburn 1,5 s. Sprite et halo restés dans Calamity.
+    /// </summary>
+    public class LegacyObliteratorYoyo : ModProjectile
+    {
+        public override string Texture => "CalamityMod/Projectiles/Melee/Yoyos/ObliteratorYoyo";
+        private const int FramesPerShot = 5;
+        private const int UpdatesPerFrame = 2;
+        private int extraUpdateCounter;
+
+        public override void SetStaticDefaults()
+        {
+            ProjectileID.Sets.YoyosLifeTimeMultiplier[Type] = -1f;
+            ProjectileID.Sets.YoyosMaximumRange[Type] = 640f;
+            ProjectileID.Sets.YoyosTopSpeed[Type] = 13f;
+            ProjectileID.Sets.TrailCacheLength[Type] = 8;
+            ProjectileID.Sets.TrailingMode[Type] = 1;
+        }
+
+        public override void SetDefaults()
+        {
+            Projectile.aiStyle = ProjAIStyleID.Yoyo;
+            Projectile.width = Projectile.height = 16;
+            Projectile.scale = 1.6f;
+            Projectile.friendly = true;
+            Projectile.DamageType = DamageClass.MeleeNoSpeed;
+            Projectile.penetrate = -1;
+            Projectile.MaxUpdates = UpdatesPerFrame;
+            Projectile.usesLocalNPCImmunity = true;
+            Projectile.localNPCHitCooldown = 3 * UpdatesPerFrame;
+        }
+
+        public override void AI()
+        {
+            if ((Projectile.position - Main.player[Projectile.owner].position).Length() > 3200f)
+                Projectile.Kill();
+            // Une seule fois par image malgré les mises à jour supplémentaires
+            extraUpdateCounter = (extraUpdateCounter + 1) % UpdatesPerFrame;
+            if (extraUpdateCounter != UpdatesPerFrame - 1)
+                return;
+            Lighting.AddLight(Projectile.Center, 0.8f, 0.3f, 1f);
+            if (++Projectile.localAI[1] >= 4 * FramesPerShot)
+                Projectile.localAI[1] = 0f;
+            if (Projectile.localAI[1] % FramesPerShot != 0f)
+                return;
+            System.Collections.Generic.List<int> targets = [];
+            foreach (NPC n in Main.ActiveNPCs)
+            {
+                if (n.CanBeChasedBy(Projectile) && n.Distance(Projectile.Center) <= 300f && Collision.CanHit(Projectile.Center, 1, 1, n.Center, 1, 1))
+                {
+                    targets.Add(n.whoAmI);
+                    if (n.boss)
+                        for (int j = 0; j < 4; j++)
+                            targets.Add(n.whoAmI);
+                }
+            }
+            if (targets.Count == 0 || Projectile.owner != Main.myPlayer)
+                return;
+            Vector2 offset = Projectile.localAI[1] < FramesPerShot ? new Vector2(7, 7) : Projectile.localAI[1] < 2 * FramesPerShot ? new Vector2(-7, 7)
+                : Projectile.localAI[1] < 3 * FramesPerShot ? new Vector2(-7, -7) : new Vector2(7, -7);
+            NPC target = Main.npc[targets[Main.rand.Next(targets.Count)]];
+            Vector2 velocity = (target.Center - Projectile.Center).SafeNormalize(Vector2.Zero) * 6f;
+            int p = Projectile.NewProjectile(Projectile.GetSource_FromThis(), Projectile.Center + offset.RotatedBy(Projectile.rotation), velocity,
+                ModContent.ProjectileType<CalamityMod.Projectiles.Melee.NebulaShot>(), (int)(Projectile.damage * 0.5f), 3f, Projectile.owner);
+            if (p.WithinBounds(Main.maxProjectiles))
+                Main.projectile[p].DamageType = DamageClass.MeleeNoSpeed;
+        }
+
+        public override bool PreDraw(ref Color lightColor)
+        {
+            CalamityUtils.DrawAfterimagesCentered(Projectile, ProjectileID.Sets.TrailingMode[Type], lightColor, 1);
+            return false;
+        }
+
+        public override void PostDraw(Color lightColor)
+        {
+            Texture2D glow = ModContent.Request<Texture2D>("CalamityMod/Projectiles/Melee/Yoyos/ObliteratorYoyoGlow").Value;
+            Main.EntitySpriteDraw(glow, Projectile.Center - Main.screenPosition, null, Color.White, Projectile.rotation, new Vector2(10f, 10f), 2f, SpriteEffects.None, 0);
+        }
+
+        public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone)
+        {
+            target.AddBuff(BuffID.OnFire, 180);
+            target.AddBuff(BuffID.Frostburn, 90);
+        }
+    }
+
+    /// <summary>
+    /// Fléau Tumbleweed (TumbleweedFlail de 2.0.1.005, refait depuis en masse) : fléau classique qui revient au-delà de 400 px
+    /// ou contre un bloc ; au premier ennemi touché, la chaîne casse et lâche un buisson qui roule (mêmes dégâts). Ancien
+    /// sprite, chaîne restée dans Calamity.
+    /// </summary>
+    public class LegacyTumbleweedFlail : ModProjectile
+    {
+        public override void SetDefaults()
+        {
+            Projectile.width = Projectile.height = 34;
+            Projectile.friendly = true;
+            Projectile.ignoreWater = true;
+            Projectile.penetrate = -1;
+            Projectile.DamageType = DamageClass.MeleeNoSpeed;
+            Projectile.alpha = 255;
+        }
+
+        public override void AI()
+        {
+            Player player = Main.player[Projectile.owner];
+            Vector2 toPlayer = player.Center - Projectile.Center;
+            Projectile.rotation += (Math.Abs(Projectile.velocity.X) + Math.Abs(Projectile.velocity.Y)) * 0.01f * Projectile.direction;
+            if (player.dead)
+            {
+                Projectile.Kill();
+                return;
+            }
+            player.itemAnimation = 10;
+            player.itemTime = 10;
+            Projectile.direction = toPlayer.X < 0f ? 1 : -1;
+            player.ChangeDir(Projectile.direction);
+            player.itemRotation = (toPlayer * -1f * Projectile.direction).ToRotation();
+            Projectile.spriteDirection = toPlayer.X > 0f ? -1 : 1;
+            if (Projectile.ai[0] == 0f && toPlayer.Length() > 400f)
+                Projectile.ai[0] = 1f;
+            if (Projectile.ai[0] == 1f || Projectile.ai[0] == 2f)
+            {
+                float distance = toPlayer.Length();
+                if (distance > 1500f)
+                {
+                    Projectile.Kill();
+                    return;
+                }
+                if (distance > 600f)
+                    Projectile.ai[0] = 2f;
+                Projectile.tileCollide = false;
+                float speed = Projectile.ai[0] == 2f ? 40f : 20f;
+                Projectile.velocity = Vector2.Normalize(toPlayer) * speed;
+                if (distance < speed)
+                {
+                    Projectile.Kill();
+                    return;
+                }
+            }
+            if (++Projectile.ai[1] > 5f)
+                Projectile.alpha = 0;
+        }
+
+        public override bool OnTileCollide(Vector2 oldVelocity)
+        {
+            Collision.HitTiles(Projectile.position, Projectile.velocity, Projectile.width, Projectile.height);
+            Projectile.ai[0] = 1f;
+            Projectile.netUpdate = true;
+            SoundEngine.PlaySound(SoundID.NPCHit11, Projectile.position);
+            return false;
+        }
+
+        public override bool PreDraw(ref Color lightColor)
+        {
+            Vector2 mountedCenter = Main.player[Projectile.owner].MountedCenter;
+            Texture2D chain = ModContent.Request<Texture2D>("CalamityMod/Projectiles/Melee/MaceFlails/TumbleweedFlailChain").Value;
+            Vector2 position = Projectile.Center;
+            Vector2 origin = chain.Size() / 2f;
+            float step = chain.Height;
+            Vector2 toPlayer = mountedCenter - position;
+            float rotation = toPlayer.ToRotation() - MathHelper.PiOver2;
+            if (toPlayer.HasNaNs() || position.HasNaNs())
+                return true;
+            while (toPlayer.Length() >= step + 1f)
+            {
+                position += Vector2.Normalize(toPlayer) * step;
+                toPlayer = mountedCenter - position;
+                Main.spriteBatch.Draw(chain, position - Main.screenPosition, null, Lighting.GetColor((int)position.X / 16, (int)(position.Y / 16f)), rotation, origin, 1f, SpriteEffects.None, 0);
+            }
+            return true;
+        }
+
+        public static void TumbleDust(Projectile projectile)
+        {
+            SoundEngine.PlaySound(SoundID.NPCDeath15, projectile.position);
+            for (int i = 0; i < 20; i++)
+            {
+                Dust d = Dust.NewDustDirect(projectile.position, projectile.width, projectile.height, 32, 0f, 0f, 100, default, 1.2f);
+                d.velocity *= 3f;
+                if (Main.rand.NextBool())
+                {
+                    d.scale = 0.5f;
+                    d.fadeIn = 1f + Main.rand.Next(10) * 0.1f;
+                }
+            }
+            for (int i = 0; i < 30; i++)
+            {
+                Dust d = Dust.NewDustDirect(projectile.position, projectile.width, projectile.height, 85, 0f, 0f, 100, default, 1.7f);
+                d.noGravity = true;
+                d.velocity *= 5f;
+                d = Dust.NewDustDirect(projectile.position, projectile.width, projectile.height, 85, 0f, 0f, 100, default, 1f);
+                d.velocity *= 2f;
+            }
+        }
+
+        public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone)
+        {
+            TumbleDust(Projectile);
+            if (Projectile.owner == Main.myPlayer)
+                Projectile.NewProjectile(Projectile.GetSource_FromThis(), Projectile.Center, Projectile.velocity, ModContent.ProjectileType<LegacyTumbleweedRolling>(), Projectile.damage, Projectile.knockBack, Projectile.owner);
+            Projectile.Kill();
+        }
+    }
+
+    /// <summary>
+    /// Buisson qui roule du Tumbleweed (TumbleweedRolling de 2.0.1.005, refait depuis) : file en ligne droite en tournant,
+    /// 8 ennemis, 5 s. Ancien sprite du fléau.
+    /// </summary>
+    public class LegacyTumbleweedRolling : ModProjectile
+    {
+        public override string Texture => "CalamityFandom/Content/Legacy/Projectiles/Melee/LegacyTumbleweedFlail";
+
+        public override void SetDefaults()
+        {
+            Projectile.width = Projectile.height = 44;
+            Projectile.friendly = true;
+            Projectile.ignoreWater = true;
+            Projectile.penetrate = 8;
+            Projectile.timeLeft = 300;
+            Projectile.DamageType = DamageClass.MeleeNoSpeed;
+            Projectile.usesLocalNPCImmunity = true;
+            Projectile.localNPCHitCooldown = 5;
+        }
+
+        public override void AI() => Projectile.rotation += Projectile.velocity.X * 0.05f;
+
+        public override void OnKill(int timeLeft) => LegacyTumbleweedFlail.TumbleDust(Projectile);
+    }
 }

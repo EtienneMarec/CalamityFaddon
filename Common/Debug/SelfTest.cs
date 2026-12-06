@@ -1822,6 +1822,14 @@ namespace CalamityFandom.Common.Debug
                 && Common.Config.FandomMode.IsFull == (oblivion.shoot == ModContent.ProjectileType<Content.Legacy.Projectiles.Melee.LegacyOblivionYoyo>())
                 && Common.Config.FandomMode.IsFull == (pandemic.shoot == ModContent.ProjectileType<Content.Legacy.Projectiles.Melee.LegacyPandemicYoyo>()),
                 "Refontes (lot 179) : Neptune's Bounty, Oblivion et Pandemic de 2.0.1.005 en Full Fandom seulement");
+            // Lot 180 (06/12) : The Mutilator (épée balancée), The Obliterator (yoyo), Tumbleweed (fléau) de 2.0.1.005 en Full Fandom seulement
+            Item mutilator = ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Melee.TheMutilator>()];
+            Item obliterator = ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Melee.TheObliterator>()];
+            Item tumbleweed = ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Melee.Tumbleweed>()];
+            Expect(Common.Config.FandomMode.IsFull == (!mutilator.noMelee && mutilator.useStyle == ItemUseStyleID.Swing && mutilator.shoot == ProjectileID.None)
+                && Common.Config.FandomMode.IsFull == (obliterator.shoot == ModContent.ProjectileType<Content.Legacy.Projectiles.Melee.LegacyObliteratorYoyo>())
+                && Common.Config.FandomMode.IsFull == (tumbleweed.shoot == ModContent.ProjectileType<Content.Legacy.Projectiles.Melee.LegacyTumbleweedFlail>()),
+                "Refontes (lot 180) : The Mutilator, The Obliterator et Tumbleweed de 2.0.1.005 en Full Fandom seulement");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");

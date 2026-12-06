@@ -2548,6 +2548,20 @@ Lot du 04/12 (114) : Flame Cube, Exo Box, Plague Station
       ennemis proches ; Plague 4 s (yoyo), annoncé ; infobulle de la page
 - [ ] Calamity++ : les trois armes de Calamity 2.2.2, inchangées
 
+## 205. Lot du 06/12 (180) : The Mutilator, The Obliterator, Tumbleweed (2.0.1.005, Full Fandom)
+
+`/wikigive The Mutilator, The Obliterator, Tumbleweed`
+
+- [ ] Full Fandom : The Mutilator = grande épée (taille x1,5) qu'on balance (plus d'épée tenue, de jauge ni de
+      Laceration) ; frapper un ennemi sous 20 % de vie : explosion de sang et 1 ou 2 cœurs (pendant un boss : 1 cœur une
+      fois sur deux) ; infobulle de la page
+- [ ] Full Fandom : The Obliterator = yoyo à durée infinie (portée 40 cases) entouré d'un halo, qui tire des lasers roses
+      par ses quatre coins vers les ennemis proches (boss de préférence) ; On Fire! et Frostburn annoncés ; infobulle de la page
+- [ ] Full Fandom : Tumbleweed = fléau classique (chaîne) qui revient sur un bloc ou au loin ; au premier ennemi touché, la
+      chaîne casse et un buisson roule tout droit (8 ennemis, disparaît sur un bloc) ; dégâts affichés normaux (plus
+      doublés) ; infobulle de la page
+- [ ] Calamity++ : les trois armes de Calamity 2.2.2, inchangées
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (04/12) **Giant Plantera Bulb en double** : Calamity 2.2.2 en a déjà une (tuile `GiantPlanteraBulb`, 5 × 5, qui

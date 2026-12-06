@@ -65,6 +65,11 @@ namespace CalamityFandom.Common.Legacy
     /// - Wiki : Neptune_s Bounty.txt — épée balancée (plus de trident lancé) qui tire un trident semant de petits tridents
     ///   chercheurs ; Crush Depth 5 s.
     /// - Wiki : Oblivion.txt, Pandemic.txt — yoyos de 2.0.1.005 qui tirent des lasers de soufre / des Plague Seekers.
+    /// Lot du 06/12 (180) :
+    /// - Wiki : The Mutilator.txt — grande épée balancée (plus d'épée tenue à jauge) : coup sur un ennemi sous 20 % de vie =
+    ///   « bloodsplosion » qui fait tomber des cœurs.
+    /// - Wiki : The Obliterator.txt — yoyo de 2.0.1.005 qui tire des lasers Nebula par ses quatre coins.
+    /// - Wiki : Tumbleweed.txt — fléau de 2.0.1.005 qui lâche un buisson roulant au premier ennemi touché.
     /// </summary>
     public class FullFandomRefontesMelee : GlobalItem
     {
@@ -81,7 +86,9 @@ namespace CalamityFandom.Common.Legacy
             || entity.type == ModContent.ItemType<GreatswordofJudgement>() || entity.type == ModContent.ItemType<Orderbringer>()
             || entity.type == ModContent.ItemType<CrescentMoon>() || entity.type == ModContent.ItemType<EvilSmasher>()
             || entity.type == ModContent.ItemType<MawOfInfinity>() || entity.type == ModContent.ItemType<NeptunesBounty>()
-            || entity.type == ModContent.ItemType<Oblivion>() || entity.type == ModContent.ItemType<Pandemic>());
+            || entity.type == ModContent.ItemType<Oblivion>() || entity.type == ModContent.ItemType<Pandemic>()
+            || entity.type == ModContent.ItemType<TheMutilator>() || entity.type == ModContent.ItemType<TheObliterator>()
+            || entity.type == ModContent.ItemType<Tumbleweed>());
 
         public const int EvilSmasherMaxBoost = 10;
 
@@ -168,6 +175,16 @@ namespace CalamityFandom.Common.Legacy
                 item.shoot = ModContent.ProjectileType<LegacyNeptuneOrb>();
                 item.shootSpeed = 12f;
             }
+            else if (item.type == ModContent.ItemType<TheMutilator>())
+            {
+                Swing(item);
+                item.DamageType = DamageClass.Melee;
+                item.scale = 1.5f;
+            }
+            else if (item.type == ModContent.ItemType<TheObliterator>())
+                item.shoot = ModContent.ProjectileType<LegacyObliteratorYoyo>();
+            else if (item.type == ModContent.ItemType<Tumbleweed>())
+                item.shoot = ModContent.ProjectileType<LegacyTumbleweedFlail>();
             else if (item.type == ModContent.ItemType<Oblivion>())
                 item.shoot = ModContent.ProjectileType<LegacyOblivionYoyo>();
             else if (item.type == ModContent.ItemType<Pandemic>())
@@ -310,6 +327,8 @@ namespace CalamityFandom.Common.Legacy
                 Projectile.NewProjectile(player.GetSource_ItemUse(item), target.Center, Vector2.Zero, ModContent.ProjectileType<LegacyLaserFountain>(), 0, 0f, player.whoAmI);
             if (item.type == ModContent.ItemType<NeptunesBounty>())
                 target.AddBuff(ModContent.BuffType<CrushDepth>(), 300);
+            if (item.type == ModContent.ItemType<TheMutilator>() && target.life <= target.lifeMax * 0.2f && target.canGhostHeal)
+                Bloodsplosion(player, target);
             if (item.type == ModContent.ItemType<EvilSmasher>() && target.life <= 0)
             {
                 var modPlayer = player.GetModPlayer<FullFandomRefontesMeleePlayer>();
@@ -466,6 +485,40 @@ namespace CalamityFandom.Common.Legacy
                 direction += new Vector2(Main.rand.NextFloat(-40f, 40f), Main.rand.NextFloat(-40f, 40f)) * 0.02f;
                 direction.Y *= -1f;
                 Projectile.NewProjectile(source, from, direction, ModContent.ProjectileType<LegacyDemonBlast>(), damage, knockback, player.whoAmI);
+            }
+        }
+
+        /// <summary>
+        /// The Mutilator (2.0.1.005) : « bloodsplosion » sur un ennemi sous 20 % de vie : 1 ou 2 cœurs (pendant un boss : 1 cœur,
+        /// une fois sur deux) et une gerbe de sang.
+        /// </summary>
+        private static void Bloodsplosion(Player player, NPC target)
+        {
+            bool boss = CalamityMod.CalPlayer.CalamityPlayer.areThereAnyDamnBosses;
+            if (Main.netMode != NetmodeID.MultiplayerClient && (!boss || Main.rand.NextBool()))
+            {
+                int hearts = boss ? 1 : Main.rand.Next(1, 3);
+                for (int i = 0; i < hearts; i++)
+                    Item.NewItem(player.GetSource_OnHit(target), target.Hitbox, ItemID.Heart);
+            }
+            SoundEngine.PlaySound(SoundID.Item14, target.position);
+            for (int i = 0; i < 30; i++)
+            {
+                Dust d = Dust.NewDustDirect(target.position, target.width, target.height, DustID.Blood, 0f, 0f, 100, default, 2f);
+                d.velocity *= 3f;
+                if (Main.rand.NextBool())
+                {
+                    d.scale = 0.5f;
+                    d.fadeIn = 1f + Main.rand.Next(10) * 0.1f;
+                }
+            }
+            for (int i = 0; i < 50; i++)
+            {
+                Dust d = Dust.NewDustDirect(target.position, target.width, target.height, DustID.Blood, 0f, 0f, 100, default, 3f);
+                d.noGravity = true;
+                d.velocity *= 5f;
+                d = Dust.NewDustDirect(target.position, target.width, target.height, DustID.Blood, 0f, 0f, 100, default, 2f);
+                d.velocity *= 2f;
             }
         }
 
@@ -664,6 +717,10 @@ namespace CalamityFandom.Common.Legacy
             CalamityMod.Systems.Collections.CalamityItemSets.ExtraDebuffTooltip_Enemy[ModContent.ItemType<Orderbringer>()] = [];
             CalamityMod.Systems.Collections.CalamityItemSets.ExtraDebuffTooltip_Enemy[ModContent.ItemType<MawOfInfinity>()] = [BuffID.OnFire, BuffID.Frostburn];
             CalamityMod.Systems.Collections.CalamityItemSets.ExtraDebuffTooltip_Enemy[ModContent.ItemType<NeptunesBounty>()] = [ModContent.BuffType<CrushDepth>()];
+            CalamityMod.Systems.Collections.CalamityItemSets.ExtraDebuffTooltip_Enemy[ModContent.ItemType<TheMutilator>()] = [];
+            CalamityMod.Systems.Collections.CalamityItemSets.ExtraDebuffTooltip_Enemy[ModContent.ItemType<TheObliterator>()] = [BuffID.OnFire, BuffID.Frostburn];
+            // Tumbleweed : Calamity 2.2.2 double les dégâts affichés pour sa masse ; pas pour le fléau de 2.0.1.005
+            ItemID.Sets.ToolTipDamageMultiplier[ModContent.ItemType<Tumbleweed>()] = 1f;
             CalamityMod.Systems.Collections.CalamityItemSets.ExtraDebuffTooltip_Enemy[ModContent.ItemType<Pandemic>()] = [ModContent.BuffType<CalamityMod.Buffs.DamageOverTime.Plague>()];
             foreach (int oath in new[] { ModContent.ItemType<ForbiddenOathblade>(), ModContent.ItemType<ExaltedOathblade>(), ModContent.ItemType<DevilsDevastation>() })
                 CalamityMod.Systems.Collections.CalamityItemSets.ExtraDebuffTooltip_Enemy[oath] = [BuffID.OnFire, BuffID.ShadowFlame];

@@ -4406,6 +4406,18 @@ pages décrivent les marteaux-boomerangs de 2.0.1.005 (projectiles portés, base
   avec l'ancien sprite du laser, `LegacyPandemicYoyo` qui lance le PlagueSeeker toujours présent dans Calamity).
   [technique] Le temps de recharge de l'Oblivion de 2.2.2 (oblivionCooldown) n'est jamais déclenché par l'ancien yoyo.
 
+### Lot du 06/12 (180) : The Mutilator, The Obliterator, Tumbleweed, versions 2.0.1.005 en Full Fandom (`Common/Legacy/FullFandomRefontesMelee.cs`)
+
+- The Mutilator : Calamity en a fait une épée tenue à jauge (Laceration) ; page : épée balancée, « bloodsplosion » qui fait
+  tomber des cœurs sur un ennemi sous 20 % de vie = code de 2.0.1.005 (1 ou 2 cœurs, pendant un boss 1 cœur une fois sur
+  deux ; pas sur les ennemis qui ne soignent pas). La jauge de 2.2.2 ne se remplit jamais (elle venait de l'épée tenue).
+- The Obliterator : yoyo de 2.0.1.005 porté (`LegacyObliteratorYoyo` : lasers NebulaShot à 50 % par ses quatre coins,
+  boss visés 5 fois plus souvent), au lieu de celui de 2.2.2 (God Slayer Inferno).
+- Tumbleweed : fléau de 2.0.1.005 porté (`LegacyTumbleweedFlail`, ancien sprite ; `LegacyTumbleweedRolling`) au lieu de la
+  masse de 2.2.2. [technique] Multiplicateur de dégâts affichés x2 de la masse remis à 1 ; le buisson roulant n'a pas de
+  gravité et disparaît sur un bloc (le code de rebond de 2.0.1.005 ne se déclenchait jamais) ; immunité locale de 5 images
+  au lieu de `target.immune[owner] = 5`.
+
 ### Antlion Bar (03/12)
 
 - [choix] La page dit « 25 Antlion Ore au Glass Kiln » mais aucun registre ne contient la recette : ajoutée à notre wiki
