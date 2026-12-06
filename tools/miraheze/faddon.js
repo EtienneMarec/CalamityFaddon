@@ -57,3 +57,10 @@ mw.hook('wikipage.content').add(function ($content) {
 		});
 	});
 });
+
+/* Favicon as a data URI (filled in by the export): files of this private wiki go through img_auth, which Firefox does
+   not always reload for the tab icon. */
+$(function () {
+	$('link[rel~="icon"]').remove();
+	$('<link rel="icon" type="image/png">').attr('href', '{{FADDON:favicon}}').appendTo('head');
+});

@@ -238,7 +238,7 @@ def build():
     css = css.replace("{{FADDON:logo}}", logo_data_uri())
     out["MediaWiki:Common.css"] = css
     # jQuery 3 : jqXHR.error() n'existe plus
-    out["MediaWiki:Common.js"] = out.get("MediaWiki:Common.js", "").replace("}).error(function", "}).fail(function")
+    out["MediaWiki:Common.js"] = out.get("MediaWiki:Common.js", "").replace("}).error(function", "}).fail(function")         .replace("{{FADDON:favicon}}", favicon_data_uri())
 
     # Extensions du Fandom absentes de Miraheze (ParserPower, Cargo, LuaCache) : voir tools/miraheze_compat.py
     n = miraheze_compat.apply(out, os.path.join(WIKI, "Main"))
@@ -283,6 +283,17 @@ def build():
         files[renamed] = files.pop(title)
         out[title] = "#REDIRECT [[" + renamed + "]]"
     write(out, files, counts, todo_links, no_attrib)
+
+
+def favicon_data_uri():
+    """Favicon (wiki_sprites_custom/Calamity Faddon favicon.png) en PNG 64 x 64 : le fichier envoyé sur le wiki passe par
+    img_auth (wiki privé), que Firefox ne relit pas toujours pour l'icône d'onglet ; /favicon.ico reste celui de Miraheze."""
+    import base64
+    from PIL import Image
+    buf = io.BytesIO()
+    Image.open(os.path.join(CUSTOM_SPRITES, "Calamity Faddon favicon.png")).convert("RGBA").resize(
+        (64, 64), Image.LANCZOS).save(buf, "PNG", optimize=True)
+    return "data:image/png;base64," + base64.b64encode(buf.getvalue()).decode("ascii")
 
 
 def logo_data_uri():
