@@ -7543,6 +7543,8 @@ Projectiles: {
 	LegacyDepthOrb.DisplayName: Depth Trident
 	LegacyFallenPaladinsHammer.DisplayName: Fallen Paladin's Hammer
 	LegacyGalaxySmasher.DisplayName: Galaxy Smasher
+	LegacyThornBase.DisplayName: Thorn
+	LegacyThornTip.DisplayName: Thorn
 	PlagueBalloonBee.DisplayName: Plague Bee
 	VoidBarrierBurst.DisplayName: Void Barrier
 	VoidDarkEnergy.DisplayName: Dark Energy
@@ -12012,6 +12014,8 @@ CrabulonMeat: {
 }
 
 FullFandomRefontes: {
+	FeralthornClaymore.Tooltip: Summons thorns on enemy hits
+	MantisClaws.Tooltip: Explodes on enemy hits
 	FallenPaladinsHammer.Tooltip: Explodes on enemy hits
 	GalaxySmasher.Tooltip: Explodes and summons death lasers on enemy hits
 	Basher.Tooltip: Inflicts irradiated on enemy hits

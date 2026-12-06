@@ -1767,6 +1767,10 @@ namespace CalamityFandom.Common.Debug
                 && Common.Config.FandomMode.IsFull == (ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Melee.GalaxySmasher>()].shoot
                     == ModContent.ProjectileType<Content.Legacy.Projectiles.Melee.LegacyGalaxySmasher>()),
                 "Refontes (lot 170) : Fallen Paladin's Hammer et Galaxy Smasher de 2.0.1.005 en Full Fandom seulement");
+            // Lot 171 (06/12) : Mantis Claws de 2.0.1.005 (griffes qu'on balance) en Full Fandom seulement ; Feralthorn Claymore : crochet en place
+            Item mantis = ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Melee.MantisClaws>()];
+            Expect(Common.Config.FandomMode.IsFull == (!mantis.noMelee && mantis.useStyle == ItemUseStyleID.Swing && mantis.shoot == ProjectileID.None),
+                "Refontes (lot 171) : Mantis Claws de 2.0.1.005 en Full Fandom seulement");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");

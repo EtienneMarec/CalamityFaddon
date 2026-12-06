@@ -2435,6 +2435,16 @@ Lot du 04/12 (114) : Flame Cube, Exo Box, Plague Station
       Inferno, gerbe de poussière violette, explosion sonore et 5 lasers qui convergent sur la cible ; infobulle de la page
 - [ ] Calamity++ : les deux marteaux de Calamity 2.2.2, inchangés
 
+## 196. Lot du 06/12 (171) : Feralthorn Claymore et Mantis Claws, versions 2.0.1.005 en Full Fandom
+
+`/wikigive Feralthorn Claymore, Mantis Claws`
+
+- [ ] Full Fandom : Feralthorn Claymore = à chaque coup, deux piliers d'épines poussent du sol de part et d'autre du
+      joueur (plus d'épine lancée depuis l'ennemi), Venom 5 s ; infobulle de la page
+- [ ] Full Fandom : Mantis Claws = griffes qu'on balance très vite, de près (plus de projectile tenu ni de clic droit),
+      petite explosion sans dégâts à chaque coup, pas de débuff annoncé ; infobulle de la page
+- [ ] Calamity++ : les deux armes de Calamity 2.2.2, inchangées
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (04/12) **Giant Plantera Bulb en double** : Calamity 2.2.2 en a déjà une (tuile `GiantPlanteraBulb`, 5 × 5, qui

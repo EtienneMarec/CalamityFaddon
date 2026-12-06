@@ -4306,6 +4306,15 @@ pages décrivent les marteaux-boomerangs de 2.0.1.005 (projectiles portés, base
   du marteau).
 - [technique] Fallen Paladin's Hammer : sprite de Calamity (inchangé) ; Galaxy Smasher : ancien sprite (changé depuis).
 
+### Lot du 06/12 (171) : Feralthorn Claymore et Mantis Claws, versions 2.0.1.005 en Full Fandom (`Common/Legacy/FullFandomRefontesMelee.cs`)
+
+- Feralthorn Claymore : épée inchangée, mais Calamity lance une épine depuis l'ennemi au lieu des deux piliers d'épines
+  de 2.0.1.005 qui sortent du sol près du joueur (page). [technique] Le coup de l'arme actuelle est sauté en Full Fandom
+  par un crochet MonoMod (`OnHitNPC` / `OnHitPvp`), nos piliers (ThornBase / ThornTip portés, sprites de Calamity) et le
+  Venom 5 s le remplacent. Dégâts des piliers : 25 % des dégâts infligés (code).
+- Mantis Claws : Calamity 2.1.0 en a fait des griffes tenues (entailles, Heavy Bleeding, clic droit) ; page : griffes
+  qu'on balance avec une explosion visuelle sans dégâts. Clic droit bloqué ; débuff annoncé (Heavy Bleeding) retiré.
+
 ### Antlion Bar (03/12)
 
 - [choix] La page dit « 25 Antlion Ore au Glass Kiln » mais aucun registre ne contient la recette : ajoutée à notre wiki
