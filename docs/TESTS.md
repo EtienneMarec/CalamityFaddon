@@ -2295,6 +2295,18 @@ Lot du 04/12 (114) : Flame Cube, Exo Box, Plague Station
       rapide, une pluie d'étincelles. Infobulles des pages
 - [ ] Calamity++ : les deux armes de Calamity 2.2.2, inchangées
 
+## 182. Lot du 06/12 (157) : armes Rogue, version 2.0.1.005 en Full Fandom
+
+`/wikigive Brackish Flask, Duststorm in a Bottle`
+
+- [ ] Full Fandom : Brackish Flask, flacon lancé en cloche qui éclate en nuage d'eau et 8 jets d'eau saumâtre qui
+      éclatent à leur tour en nuages (Venom + Poisoned 5 s) ; frappe furtive : une lance d'Atlantis pousse vers le haut à
+      travers les blocs (Venom + Poisoned 10 s). Duststorm in a Bottle : clic simple (plus de charge), bouteille lancée en
+      cloche qui éclate en 20 à 30 nuages de sable qui dérivent à travers les blocs et s'effacent en 2 s environ ; la
+      furtivité se recharge normalement en la tenant ; frappe furtive : deux fois plus de nuages, plus durables.
+      Infobulles des pages
+- [ ] Calamity++ : Whitewater (sous le nom Brackish Flask) et Duststorm in a Bottle de Calamity 2.2.2, inchangés
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (04/12) **Giant Plantera Bulb en double** : Calamity 2.2.2 en a déjà une (tuile `GiantPlanteraBulb`, 5 × 5, qui

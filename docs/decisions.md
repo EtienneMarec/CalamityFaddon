@@ -4148,6 +4148,22 @@ Razor).
 
 - [technique] Sprites de 2.0.1.005 pour le javelot et la dague lancés (refaits depuis ; la dague a 4 images).
 
+### Lot du 06/12 (157) : Brackish Flask et Duststorm in a Bottle, version 2.0.1.005 en Full Fandom (`Common/Legacy/FullFandomRefontesRogue.cs`)
+
+Même règle que le lot 151. Projectiles BrackishFlaskProj, BrackishWater, BrackishWaterBlast, BrackishSpear(2) (retirés :
+l'arme est devenue Whitewater en 2.1.0) et DuststormInABottleProj, DuststormCloud(Stealth) (refaits en 2.2.0) portés ;
+multiplicateurs furtifs de 2.0.1.005 : dégâts ×0,85 (Brackish Flask), aucun (Duststorm in a Bottle).
+
+- [choix] Brackish Flask : Venom et Poisoned 5 s pour le flacon, les jets et les nuages, 10 s pour la lance (page ; le
+  code donnait 1,5 s et 3 s partout). La page ne parle pas de l'explosion d'eau au point d'impact du flacon : gardée
+  comme dans le code, à 100 % des dégâts (les 8 jets et leurs nuages à 50 %, comme le dit la page).
+- [technique] Lance d'Atlantis : code de 2.0.1.005 tel quel (IA « Vilethorn » de Terraria + IA propre), sprite de la
+  lance d'Atlantis de Calamity (toujours là) ; flacon, jets et nuages de Duststorm avec les sprites de 2.0.1.005.
+- [technique] Duststorm in a Bottle : l'arme actuelle se tient pour charger (`channel`, retiré en Full) et remet la
+  furtivité à zéro tant que son projectile tenu n'existe pas (son HoldItem, qu'on ne peut pas sauter) : en Full, un
+  ModPlayer compte une bouteille en vol juste avant ce test, la furtivité se recharge donc normalement.
+- La Shock Grenade de la même liste était déjà portée (objet à part, 23/10) : rien à faire.
+
 ### Antlion Bar (03/12)
 
 - [choix] La page dit « 25 Antlion Ore au Glass Kiln » mais aucun registre ne contient la recette : ajoutée à notre wiki

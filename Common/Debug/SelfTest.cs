@@ -1698,6 +1698,13 @@ namespace CalamityFandom.Common.Debug
                 && Common.Config.FandomMode.IsFull == (ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Rogue.StormfrontRazor>()].shoot
                     == ModContent.ProjectileType<Content.Legacy.Projectiles.Rogue.LegacyStormfrontRazor>()),
                 "Refontes (lot 156) : Scourge of the Desert et Stormfront Razor de 2.0.1.005 en Full Fandom seulement");
+            // Lot 157 (06/12) : Brackish Flask (Whitewater) et Duststorm in a Bottle de 2.0.1.005 en Full Fandom seulement
+            Item duststorm = ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Rogue.DuststormInABottle>()];
+            Expect(Common.Config.FandomMode.IsFull == (ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Rogue.Whitewater>()].shoot
+                    == ModContent.ProjectileType<Content.Legacy.Projectiles.Rogue.LegacyBrackishFlask>())
+                && Common.Config.FandomMode.IsFull == (duststorm.shoot == ModContent.ProjectileType<Content.Legacy.Projectiles.Rogue.LegacyDuststormBottle>())
+                && Common.Config.FandomMode.IsFull != duststorm.channel,
+                "Refontes (lot 157) : Brackish Flask et Duststorm in a Bottle (sans charge) de 2.0.1.005 en Full Fandom seulement");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");

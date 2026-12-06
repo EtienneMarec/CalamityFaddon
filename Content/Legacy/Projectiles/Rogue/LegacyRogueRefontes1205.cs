@@ -1585,4 +1585,336 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
 
         public override bool OnTileCollide(Vector2 oldVelocity) => false;
     }
+
+    /// <summary>
+    /// Brackish Flask (BrackishFlaskProj de 2.0.1.005 ; l'arme est devenue Whitewater) : flacon lancé en cloche qui éclate
+    /// en une explosion d'eau et 8 jets d'eau saumâtre à 50 % des dégâts (page). Venom et Poisoned 5 s (page ; 1,5 s / 3 s
+    /// dans le code). Frappe furtive : une lance d'Atlantis jaillit vers le haut. Sprite de l'arme de 2.0.1.005.
+    /// </summary>
+    public class LegacyBrackishFlask : ModProjectile
+    {
+        public override void SetDefaults()
+        {
+            Projectile.width = Projectile.height = 24;
+            Projectile.friendly = true;
+            Projectile.penetrate = 1;
+            Projectile.aiStyle = ProjAIStyleID.ThrownProjectile;
+            AIType = ProjectileID.ThrowingKnife;
+            Projectile.timeLeft = 180;
+            Projectile.ignoreWater = true;
+            Projectile.DamageType = ModContent.GetInstance<RogueDamageClass>();
+        }
+
+        internal static void Poison(NPC target, int seconds)
+        {
+            target.AddBuff(BuffID.Venom, seconds * 60);
+            target.AddBuff(BuffID.Poisoned, seconds * 60);
+        }
+
+        public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => Poison(target, 5);
+
+        public override void OnKill(int timeLeft)
+        {
+            SoundEngine.PlaySound(SoundID.Item107, Projectile.Center);
+            for (int k = 0; k < 5; k++)
+                Dust.NewDust(Projectile.position + Projectile.velocity, Projectile.width, Projectile.height, Main.rand.NextBool() ? 33 : 89,
+                    Projectile.oldVelocity.X, Projectile.oldVelocity.Y);
+            if (Projectile.owner != Main.myPlayer)
+                return;
+            var source = Projectile.GetSource_FromThis();
+            if (Projectile.Calamity().stealthStrike)
+                Projectile.NewProjectile(source, Projectile.Center, new Vector2(0f, -32f), ModContent.ProjectileType<LegacyBrackishSpear>(), Projectile.damage, Projectile.knockBack, Projectile.owner);
+            Projectile.NewProjectile(source, Projectile.Center, Vector2.Zero, ModContent.ProjectileType<LegacyBrackishWaterBlast>(), Projectile.damage, Projectile.knockBack, Projectile.owner);
+            // 8 jets : 4 angles du code de 2.0.1.005, chacun dans les deux sens
+            float spread = 45f * 0.0174f;
+            double startAngle = Math.Atan2(Projectile.velocity.X, Projectile.velocity.Y) - spread / 2;
+            double deltaAngle = spread / 8f;
+            for (int i = 0; i < 4; i++)
+            {
+                double angle = startAngle + deltaAngle * (i + i * i) / 2f + 32f * i;
+                Vector2 v = new((float)Math.Sin(angle) * 5f, (float)Math.Cos(angle) * 5f);
+                Projectile.NewProjectile(source, Projectile.Center, v, ModContent.ProjectileType<LegacyBrackishWater>(), Projectile.damage / 2, Projectile.knockBack * 0.5f, Projectile.owner);
+                Projectile.NewProjectile(source, Projectile.Center, -v, ModContent.ProjectileType<LegacyBrackishWater>(), Projectile.damage / 2, Projectile.knockBack * 0.5f, Projectile.owner, 1f);
+            }
+        }
+    }
+
+    /// <summary>Jet d'eau saumâtre du Brackish Flask (BrackishWater de 2.0.1.005) : 1 s, éclate en nuage d'eau au contact.</summary>
+    public class LegacyBrackishWater : ModProjectile
+    {
+        public override void SetDefaults()
+        {
+            Projectile.width = Projectile.height = 12;
+            Projectile.friendly = true;
+            Projectile.ignoreWater = true;
+            Projectile.penetrate = 1;
+            Projectile.timeLeft = 60;
+            Projectile.DamageType = ModContent.GetInstance<RogueDamageClass>();
+        }
+
+        public override void AI()
+        {
+            float light = (255 - Projectile.alpha) / 255f;
+            Lighting.AddLight(Projectile.Center, 0f, 0.25f * light, 0.5f * light);
+            if (Projectile.localAI[0] == 0f && Projectile.ai[0] == 1f)
+            {
+                SoundEngine.PlaySound(SoundID.Item21, Projectile.position);
+                Projectile.localAI[0] = 1f;
+            }
+            if (Projectile.timeLeft % 2 == 0)
+            {
+                Dust water = Dust.NewDustDirect(Projectile.position, Projectile.width, Projectile.height, Main.rand.NextBool() ? 33 : 89, 0f, 0f, 100, default, 1.2f);
+                water.noGravity = true;
+                water.velocity = water.velocity * 0.5f + Projectile.velocity * 0.1f;
+            }
+        }
+
+        public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => LegacyBrackishFlask.Poison(target, 5);
+
+        public override void OnKill(int timeLeft)
+        {
+            if (Projectile.owner == Main.myPlayer)
+                Projectile.NewProjectile(Projectile.GetSource_FromThis(), Projectile.Center, Vector2.Zero, ModContent.ProjectileType<LegacyBrackishWaterBlast>(), Projectile.damage, Projectile.knockBack, Projectile.owner);
+        }
+    }
+
+    /// <summary>Nuage d'eau du Brackish Flask (BrackishWaterBlast de 2.0.1.005) : 130 px, environ 1 s, frappe toutes les 6 images.</summary>
+    public class LegacyBrackishWaterBlast : ModProjectile
+    {
+        public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
+
+        public override void SetDefaults()
+        {
+            Projectile.width = Projectile.height = 130;
+            Projectile.friendly = true;
+            Projectile.ignoreWater = true;
+            Projectile.tileCollide = false;
+            Projectile.penetrate = -1;
+            Projectile.timeLeft = 60;
+            Projectile.DamageType = ModContent.GetInstance<RogueDamageClass>();
+        }
+
+        public override void AI()
+        {
+            float light = (255 - Projectile.alpha) / 255f;
+            Lighting.AddLight(Projectile.Center, 0f, 0.5f * light, 0.75f * light);
+            if (Projectile.localAI[0] == 0f)
+            {
+                SoundEngine.PlaySound(SoundID.Item21, Projectile.position);
+                Projectile.localAI[0] = 1f;
+            }
+            // nuage qui s'éteint après 45 images (ai[0] : compteur du code d'origine)
+            float amount = 25f;
+            if (Projectile.ai[0] > 180f)
+                amount -= (Projectile.ai[0] - 180f) / 2f;
+            if (amount <= 0f)
+            {
+                Projectile.Kill();
+                return;
+            }
+            amount *= 0.7f;
+            Projectile.ai[0] += 4f;
+            for (int i = 0; i < amount; i++)
+            {
+                Vector2 velocity = new Vector2(Main.rand.Next(-10, 11), Main.rand.Next(-10, 11)).SafeNormalize(Vector2.UnitY) * Main.rand.Next(3, 9);
+                Dust dust = Dust.NewDustDirect(Projectile.position, Projectile.width, Projectile.height, Main.rand.NextBool() ? 33 : 89, 0f, 0f, 100, default, 0.5f);
+                dust.noGravity = true;
+                dust.position = Projectile.Center + new Vector2(Main.rand.Next(-10, 11), Main.rand.Next(-10, 11));
+                dust.velocity = velocity;
+            }
+        }
+
+        public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone)
+        {
+            target.immune[Projectile.owner] = 6;
+            LegacyBrackishFlask.Poison(target, 5);
+        }
+    }
+
+    /// <summary>
+    /// Lance d'Atlantis de la frappe furtive du Brackish Flask (BrackishSpear de 2.0.1.005) : pique qui pousse vers le haut à
+    /// travers les blocs (12 à 13 segments, comme Atlantis), chaque segment lâche deux pointes en s'éteignant. Venom et
+    /// Poisoned 10 s (page). Sprite de la lance d'Atlantis de Calamity.
+    /// </summary>
+    public class LegacyBrackishSpear : ModProjectile
+    {
+        public override string Texture => "CalamityMod/Projectiles/Magic/AtlantisSpear";
+        protected virtual bool Tip => false;
+
+        public override void SetDefaults()
+        {
+            Projectile.width = Projectile.height = 52;
+            Projectile.aiStyle = ProjAIStyleID.Vilethorn;
+            AIType = Tip ? ProjectileID.CrystalVileShardShaft : ProjectileID.CrystalVileShardHead;
+            Projectile.friendly = true;
+            Projectile.ignoreWater = true;
+            Projectile.alpha = 255;
+            Projectile.penetrate = -1;
+            Projectile.tileCollide = false;
+            Projectile.DamageType = ModContent.GetInstance<RogueDamageClass>();
+            Projectile.usesIDStaticNPCImmunity = true;
+            Projectile.idStaticNPCHitCooldown = Tip ? 10 : 6;
+        }
+
+        public override void AI()
+        {
+            Projectile.rotation = Projectile.velocity.ToRotation() + 0.785f;
+            if (Projectile.ai[0] == 0f)
+            {
+                Projectile.alpha -= 50;
+                if (Projectile.alpha <= 0)
+                {
+                    Projectile.alpha = 0;
+                    Projectile.ai[0] = 1f;
+                    if (Projectile.ai[1] == 0f)
+                    {
+                        Projectile.ai[1] += 1f;
+                        Projectile.position += Projectile.velocity;
+                    }
+                    if (!Tip && Main.myPlayer == Projectile.owner)
+                    {
+                        int next = Projectile.ai[1] >= 12 + Main.rand.Next(2) ? ModContent.ProjectileType<LegacyBrackishSpearTip>() : Type;
+                        int n = Projectile.NewProjectile(Projectile.GetSource_FromThis(), Projectile.Center + Projectile.velocity, Projectile.velocity, next, Projectile.damage,
+                            Projectile.knockBack, Projectile.owner, 0f, Projectile.ai[1] + 1f);
+                        NetMessage.SendData(MessageID.SyncProjectile, -1, -1, null, n);
+                    }
+                }
+            }
+            else
+            {
+                if (Projectile.alpha < 170 && Projectile.alpha + 5 >= 170)
+                {
+                    for (int i = 0; i < 8; i++)
+                    {
+                        Dust dust = Dust.NewDustDirect(Projectile.position, Projectile.width, Projectile.height, 206, Projectile.velocity.X * 0.005f,
+                            Projectile.velocity.Y * 0.005f, 200);
+                        dust.noGravity = true;
+                        dust.velocity *= 0.5f;
+                    }
+                }
+                Projectile.alpha += 7;
+                if (Projectile.alpha >= 255)
+                    Projectile.Kill();
+            }
+            if (Main.rand.NextBool(4))
+                Dust.NewDust(Projectile.position + Projectile.velocity, Projectile.width, Projectile.height, 206, Projectile.velocity.X * 0.005f, Projectile.velocity.Y * 0.005f);
+        }
+
+        public override Color? GetAlpha(Color lightColor) => new Color(200, 200, 200, Projectile.alpha);
+
+        public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => LegacyBrackishFlask.Poison(target, 10);
+
+        public override void OnKill(int timeLeft)
+        {
+            if (!Tip && Projectile.owner == Main.myPlayer)
+            {
+                // deux pointes à ±20°
+                for (int i = 0; i < 2; i++)
+                {
+                    Vector2 v = Projectile.velocity.RotatedBy(MathHelper.ToRadians(i == 0 ? -20f : 20f));
+                    Projectile tip = Projectile.NewProjectileDirect(Projectile.GetSource_FromThis(), Projectile.Center, v, ModContent.ProjectileType<LegacyBrackishSpearTip>(),
+                        Projectile.damage, Projectile.knockBack, Projectile.owner);
+                    tip.penetrate = 1;
+                }
+            }
+            for (int k = 0; k < 3; k++)
+                Dust.NewDust(Projectile.position + Projectile.velocity, Projectile.width, Projectile.height, 206, Projectile.oldVelocity.X * 0.005f,
+                    Projectile.oldVelocity.Y * 0.005f);
+        }
+    }
+
+    /// <summary>Pointe de la lance d'Atlantis du Brackish Flask (BrackishSpear2 de 2.0.1.005) : dernier segment, ne pousse plus.</summary>
+    public class LegacyBrackishSpearTip : LegacyBrackishSpear
+    {
+        protected override bool Tip => true;
+    }
+
+    /// <summary>
+    /// Duststorm in a Bottle (DuststormInABottleProj de 2.0.1.005, refait) : bouteille lancée en cloche qui éclate en 20 à 30
+    /// nuages de poussière (le double en frappe furtive, nuages plus durables). Sprite de l'arme de 2.0.1.005.
+    /// </summary>
+    public class LegacyDuststormBottle : ModProjectile
+    {
+        public override void SetDefaults()
+        {
+            Projectile.width = Projectile.height = 20;
+            Projectile.friendly = true;
+            Projectile.ignoreWater = true;
+            Projectile.penetrate = 1;
+            Projectile.aiStyle = ProjAIStyleID.ThrownProjectile;
+            AIType = ProjectileID.ThrowingKnife;
+            Projectile.timeLeft = 180;
+            Projectile.DamageType = ModContent.GetInstance<RogueDamageClass>();
+        }
+
+        public override void OnKill(int timeLeft)
+        {
+            bool stealth = Projectile.Calamity().stealthStrike;
+            SoundEngine.PlaySound(SoundID.Item107, Projectile.Center);
+            for (int k = 0; k < 15; k++)
+                Dust.NewDust(Projectile.position + Projectile.velocity, Projectile.width, Projectile.height, 85, Projectile.oldVelocity.X, Projectile.oldVelocity.Y);
+            if (Projectile.owner != Main.myPlayer)
+                return;
+            int clouds = Main.rand.Next(20, 31) * (stealth ? 2 : 1);
+            for (int i = 0; i < clouds; i++)
+            {
+                Projectile cloud = Projectile.NewProjectileDirect(Projectile.GetSource_FromThis(), Projectile.Center, CalamityUtils.RandomVelocity(100f, 10f, 200f, 0.01f),
+                    ModContent.ProjectileType<LegacyDuststormCloud>(), Projectile.damage, Projectile.knockBack * 0.5f, Projectile.owner, stealth ? 1f : 0f, Main.rand.Next(-45, 1));
+                cloud.Calamity().stealthStrike = stealth;
+            }
+        }
+    }
+
+    /// <summary>
+    /// Nuage du Duststorm in a Bottle (DuststormCloud / DuststormCloudStealth de 2.0.1.005, refaits) : dérive à travers les
+    /// blocs, disparaît après environ 2 s (ai[0] = 1 : frappe furtive, ralentit et s'efface moins vite, frappe toutes les
+    /// 4 images au lieu de 5). Sprite de 2.0.1.005 (4 images).
+    /// </summary>
+    public class LegacyDuststormCloud : ModProjectile
+    {
+        private bool Stealth => Projectile.ai[0] == 1f;
+
+        public override void SetStaticDefaults() => Main.projFrames[Type] = 4;
+
+        public override void SetDefaults()
+        {
+            Projectile.width = 38;
+            Projectile.height = 14;
+            Projectile.friendly = true;
+            Projectile.alpha = 255;
+            Projectile.penetrate = -1;
+            Projectile.tileCollide = false;
+            Projectile.ignoreWater = true;
+            Projectile.timeLeft = 3600;
+            Projectile.DamageType = ModContent.GetInstance<RogueDamageClass>();
+            Projectile.usesIDStaticNPCImmunity = true;
+            Projectile.idStaticNPCHitCooldown = 5;
+        }
+
+        public override void OnSpawn(Terraria.DataStructures.IEntitySource source)
+        {
+            if (Stealth)
+                Projectile.idStaticNPCHitCooldown = 4;
+        }
+
+        public override void AI()
+        {
+            if (++Projectile.frameCounter > 6)
+            {
+                Projectile.frame = (Projectile.frame + 1) % Main.projFrames[Type];
+                Projectile.frameCounter = 0;
+            }
+            Projectile.velocity *= Stealth ? 0.998f : 0.995f;
+            Projectile.ai[1] += 1f;
+            if (Projectile.ai[1] >= 120f)
+            {
+                if (Projectile.alpha < 255)
+                    Projectile.alpha = Math.Min(255, Projectile.alpha + (Stealth ? 3 : 5));
+                else if (Projectile.owner == Main.myPlayer)
+                    Projectile.Kill();
+            }
+            else if (Projectile.alpha > 80)
+                Projectile.alpha = Math.Max(80, Projectile.alpha - 30);
+        }
+    }
 }

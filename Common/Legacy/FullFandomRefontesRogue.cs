@@ -47,6 +47,11 @@ namespace CalamityFandom.Common.Legacy
     /// Lot du 05/12 (156) :
     /// - Wiki : Scourge of the Desert.txt — javelot qui accélère ; frappe furtive : traverse 19 ennemis, +20 % par ennemi touché.
     /// - Wiki : Stormfront Razor.txt — dague qui sème des étincelles ; frappe furtive plus rapide, beaucoup plus d'étincelles.
+    /// Lot du 06/12 (157) :
+    /// - Wiki : Brackish Flask.txt — (Whitewater dans Calamity) flacon qui éclate en eau saumâtre (8 jets et nuages à 50 %,
+    ///   Venom + Poisoned 5 s) ; frappe furtive (85 %) : une lance d'Atlantis jaillit vers le haut (Venom + Poisoned 10 s).
+    /// - Wiki : Duststorm in a Bottle.txt — bouteille qui éclate en nuages de poussière ; frappe furtive : deux fois plus de
+    ///   nuages, plus durables. L'arme actuelle (tenue pour charger, sans furtivité ordinaire) est neutralisée.
     /// </summary>
     public class FullFandomRefontesRogue : GlobalItem
     {
@@ -57,7 +62,8 @@ namespace CalamityFandom.Common.Legacy
             || entity.type == ModContent.ItemType<Exorcism>() || entity.type == ModContent.ItemType<Cinquedea>()
             || entity.type == ModContent.ItemType<MeteorFist>() || entity.type == ModContent.ItemType<DeepWounder>()
             || entity.type == ModContent.ItemType<CraniumSmasher>() || entity.type == ModContent.ItemType<ContaminatedBile>()
-            || entity.type == ModContent.ItemType<ScourgeoftheDesert>() || entity.type == ModContent.ItemType<StormfrontRazor>());
+            || entity.type == ModContent.ItemType<ScourgeoftheDesert>() || entity.type == ModContent.ItemType<StormfrontRazor>()
+            || entity.type == ModContent.ItemType<Whitewater>() || entity.type == ModContent.ItemType<DuststormInABottle>());
 
         /// <summary>Multiplicateurs furtifs de 2.0.1.005 (dégâts, vitesse).</summary>
         private static (float damage, float velocity) OldStealth(int type)
@@ -80,6 +86,8 @@ namespace CalamityFandom.Common.Legacy
                 return (1.75f, 1f);
             if (type == ModContent.ItemType<StormfrontRazor>())
                 return (1.1f, 1.6f);
+            if (type == ModContent.ItemType<Whitewater>())
+                return (0.85f, 1f);
             return (1f, 1f);
         }
 
@@ -128,6 +136,16 @@ namespace CalamityFandom.Common.Legacy
                 item.shoot = ModContent.ProjectileType<LegacyScourgeoftheDesert>();
             else if (item.type == ModContent.ItemType<StormfrontRazor>())
                 item.shoot = ModContent.ProjectileType<LegacyStormfrontRazor>();
+            else if (item.type == ModContent.ItemType<Whitewater>())
+            {
+                item.shoot = ModContent.ProjectileType<LegacyBrackishFlask>();
+                item.UseSound = Terraria.ID.SoundID.Item106;
+            }
+            else if (item.type == ModContent.ItemType<DuststormInABottle>())
+            {
+                item.shoot = ModContent.ProjectileType<LegacyDuststormBottle>();
+                item.channel = false;
+            }
         }
 
         // Autant de boomerangs en vol que d'exemplaires dans la pile
@@ -220,6 +238,8 @@ namespace CalamityFandom.Common.Legacy
     /// <summary>
     /// Molten Amputator en Full Fandom : le clic droit de l'arme actuelle (« focus », qui consomme la furtivité) n'existe pas
     /// en 2.0.1.005 ; on efface le clic droit lu par Calamity (PreUpdate) avant l'utilisation de l'objet (HoldItem).
+    /// Duststorm in a Bottle : l'arme actuelle remet la furtivité à zéro (HoldItem) tant que son projectile tenu n'existe pas ;
+    /// on compte une bouteille pour ce test (le compte est refait à chaque mise à jour du joueur).
     /// </summary>
     public class FullFandomRefontesRoguePlayer : ModPlayer
     {
@@ -227,6 +247,11 @@ namespace CalamityFandom.Common.Legacy
         {
             if (FandomMode.IsFull && Player.HeldItem.type == ModContent.ItemType<MoltenAmputator>())
                 Player.Calamity().mouseRight = false;
+            if (FandomMode.IsFull && Player.HeldItem.type == ModContent.ItemType<DuststormInABottle>())
+            {
+                int bottle = ModContent.ProjectileType<LegacyDuststormBottle>();
+                Player.ownedProjectileCounts[bottle] = System.Math.Max(1, Player.ownedProjectileCounts[bottle]);
+            }
             return true;
         }
     }

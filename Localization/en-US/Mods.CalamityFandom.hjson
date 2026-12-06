@@ -7511,6 +7511,13 @@ Projectiles: {
 	LegacyScourgeoftheDesert.DisplayName: Scourge of the Desert
 	LegacyStormfrontRazor.DisplayName: Stormfront Razor
 	LegacyStormfrontSpark.DisplayName: Stormfront Spark
+	LegacyBrackishFlask.DisplayName: Brackish Flask
+	LegacyBrackishWater.DisplayName: Brackish Water Bubble
+	LegacyBrackishWaterBlast.DisplayName: Water
+	LegacyBrackishSpear.DisplayName: Atlantis Spear
+	LegacyBrackishSpearTip.DisplayName: Atlantis Spear
+	LegacyDuststormBottle.DisplayName: Duststorm
+	LegacyDuststormCloud.DisplayName: Duststorm Cloud
 	PlagueBalloonBee.DisplayName: Plague Bee
 	VoidBarrierBurst.DisplayName: Void Barrier
 	VoidDarkEnergy.DisplayName: Dark Energy
@@ -11980,6 +11987,16 @@ CrabulonMeat: {
 }
 
 FullFandomRefontes: {
+	Whitewater.Tooltip:
+		'''
+		Explodes into poisonous seawater blasts
+		Stealth strikes summon a brackish spear spike
+		'''
+	DuststormInABottle.Tooltip:
+		'''
+		Explodes into a dust cloud
+		Stealth strikes form a more intense and longer lasting dust cloud
+		'''
 	MagnaCannon.Tooltip: Fires a concentrated blast of energy
 	SpeedBlaster.Tooltip: Shoots a string of paint blasts
 	OverloadedBlaster.Tooltip:
