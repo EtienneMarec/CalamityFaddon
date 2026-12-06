@@ -1746,6 +1746,11 @@ namespace CalamityFandom.Common.Debug
             Expect(Common.Config.FandomMode.IsFull == (ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Rogue.DynamicPursuer>()].shoot
                 == ModContent.ProjectileType<Content.Legacy.Projectiles.Rogue.LegacyDynamicPursuer>()),
                 "Refontes (lot 166) : Dynamic Pursuer de 2.0.1.005 en Full Fandom seulement");
+            // Lot 167 (06/12) : Elephant Killer de 2.0.1.005 (pistolet sans classe à Magnum Rounds) en Full Fandom seulement
+            Item elephant = ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Rogue.ElephantKiller>()];
+            Expect(Common.Config.FandomMode.IsFull == (elephant.useAmmo == ModContent.ItemType<Content.Legacy.Items.Ammo.MagnumRounds>())
+                && Common.Config.FandomMode.IsFull == (elephant.DamageType == DamageClass.Default),
+                "Refontes (lot 167) : Elephant Killer à Magnum Rounds, sans classe, en Full Fandom seulement");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");

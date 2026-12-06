@@ -2396,6 +2396,17 @@ Lot du 04/12 (114) : Flame Cube, Exo Box, Plague Station
       hasard avec les éclairs (le disque s'arrête un instant à chaque salve). Infobulle de la page
 - [ ] Calamity++ : Dynamic Pursuer de Calamity 2.2.2, inchangé
 
+## 192. Lot du 06/12 (167) : Elephant Killer, version 2.0.1.005 en Full Fandom
+
+`/wikigive Elephant Killer, Magnum Rounds`
+
+- [ ] Full Fandom : pistolet tenu en main (sans classe, sans furtivité) qui tire une Magnum Round par coup (balle rapide
+      qui ne traverse pas, + 1,33 % des PV max de la cible) ; clic droit sans effet ; pendant un combat de boss, 3 tirs
+      seulement jusqu'à sa défaite ; l'Arms Dealer vend les Magnum Rounds quand on l'a dans l'inventaire. Infobulle de
+      la page
+- [ ] Calamity++ : Elephant Killer de Calamity 2.2.2 (arme Rogue lancée), inchangé ; l'Arms Dealer ne vend pas de
+      Magnum Rounds pour lui
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (04/12) **Giant Plantera Bulb en double** : Calamity 2.2.2 en a déjà une (tuile `GiantPlanteraBulb`, 5 × 5, qui

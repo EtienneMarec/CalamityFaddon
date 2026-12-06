@@ -12009,6 +12009,11 @@ CrabulonMeat: {
 }
 
 FullFandomRefontes: {
+	ElephantKiller.Tooltip:
+		'''
+		Uses Magnum Rounds
+		Can be used thrice per boss battle
+		'''
 	DynamicPursuer.Tooltip:
 		'''
 		A weapon that, as it flies, processes calculations and fires electricity

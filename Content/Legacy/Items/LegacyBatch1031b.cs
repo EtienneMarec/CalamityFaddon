@@ -322,7 +322,8 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Typeless
 
     /// <summary>
     /// Wiki : Magnum Rounds.txt — munition du Magnum et de la Lightning Hawk (pile de 12), vendue par l'Arms Dealer quand
-    /// le joueur a l'un des deux pistolets dans son inventaire.
+    /// le joueur a l'un des deux pistolets dans son inventaire (ou l'Elephant Killer en Full Fandom, lot 167 : il n'en tire
+    /// qu'en Full Fandom).
     /// </summary>
     public class MagnumRoundsShop : GlobalNPC
     {
@@ -331,7 +332,8 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Typeless
             if (shop.NpcType != NPCID.ArmsDealer)
                 return;
             var hasGun = new Condition("Mods.CalamityFandom.Conditions.HasMagnum",
-                () => Main.LocalPlayer.HasItem(ModContent.ItemType<Magnum>()) || Main.LocalPlayer.HasItem(ModContent.ItemType<LightningHawk>()));
+                () => Main.LocalPlayer.HasItem(ModContent.ItemType<Magnum>()) || Main.LocalPlayer.HasItem(ModContent.ItemType<LightningHawk>())
+                    || Common.Config.FandomMode.IsFull && Main.LocalPlayer.HasItem(ModContent.ItemType<CalamityMod.Items.Weapons.Rogue.ElephantKiller>()));
             shop.Add<Ammo.MagnumRounds>(hasGun);
         }
     }

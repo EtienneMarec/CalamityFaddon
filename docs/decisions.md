@@ -4261,6 +4261,18 @@ durée et le temps entre deux coups des lasers ont changé), plus la zone d'effe
 - Pourcentages furtifs de la page (éclairs 3 %, lasers 3,6 %, disque et explosion 12 %) : environ ceux du code (15 % des
   dégâts × 25 % / 30 %) ; on garde le code.
 
+### Lot du 06/12 (167) : Elephant Killer, version 2.0.1.005 en Full Fandom (`Common/Legacy/FullFandomRefontesRogue.cs`)
+
+Page : arme sans classe de la famille du Magnum (Magnum Rounds, 3 tirs par combat de boss) ; Calamity en a fait une arme
+Rogue lancée qui tire au clic droit. En Full Fandom, l'objet de Calamity devient un pistolet comme notre Magnum et
+notre Lightning Hawk (lot du 31/10, `FiniteUseGun`) : classe par défaut, Magnum Rounds, critique fixe de 66 %, même
+compteur de tirs ; Calamity++ garde l'arme actuelle (stats : `{{mode}}` de la page).
+
+- [technique] Le tir est celui de la munition ; `Item.shoot` reste une balle ordinaire jamais tirée, parce que l'arme
+  actuelle refuse de servir tant qu'un de ses projectiles `Item.shoot` est en vol. Clic droit bloqué (`CanUseItem`).
+- L'Arms Dealer vend les Magnum Rounds quand on a l'Elephant Killer (page des Magnum Rounds, note de version 1.5.0.001),
+  en Full Fandom seulement (en Calamity++, l'arme n'en tire pas).
+
 ### Antlion Bar (03/12)
 
 - [choix] La page dit « 25 Antlion Ore au Glass Kiln » mais aucun registre ne contient la recette : ajoutée à notre wiki

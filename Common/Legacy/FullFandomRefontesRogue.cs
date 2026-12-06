@@ -347,4 +347,72 @@ namespace CalamityFandom.Common.Legacy
             return true;
         }
     }
+
+    /// <summary>
+    /// Wiki : Elephant Killer.txt — (lot du 06/12, 167) en Full Fandom, l'Elephant Killer de 2.0.1.005 : pistolet sans classe
+    /// de la famille du Magnum (<see cref="Content.Legacy.Items.Weapons.Typeless.FiniteUseGun"/>) qui tire des Magnum Rounds,
+    /// 3 tirs seulement par combat de boss, coups critiques fixes (66 %). Calamity en a fait une arme Rogue lancée (clic
+    /// droit pour tirer) : en Full Fandom, l'objet de Calamity est transformé (classe, munitions, tir, infobulle de la page) ;
+    /// Calamity++ garde l'arme actuelle. Stats : WikiStats ({{mode}} de la page).
+    /// </summary>
+    public class FullFandomElephantKiller : GlobalItem
+    {
+        public int TimesUsed;
+
+        public override bool InstancePerEntity => true;
+
+        public override bool AppliesToEntity(Item entity, bool lateInstantiation) =>
+            FandomMode.IsFull && entity.type == ModContent.ItemType<ElephantKiller>();
+
+        public override void SetDefaults(Item item)
+        {
+            item.DamageType = DamageClass.Default;
+            item.useStyle = Terraria.ID.ItemUseStyleID.Shoot;
+            item.noUseGraphic = false;
+            item.noMelee = true;
+            item.autoReuse = true;
+            item.UseSound = Terraria.ID.SoundID.Item41;
+            // Le tir réel est celui de la munition (MagnumRound) ; Item.shoot ne sert qu'au test de l'arme actuelle
+            // (CanUseItem : aucun projectile Item.shoot du joueur en vol), d'où une balle ordinaire qu'elle ne tire jamais.
+            item.shoot = Terraria.ID.ProjectileID.Bullet;
+            item.useAmmo = ModContent.ItemType<Content.Legacy.Items.Ammo.MagnumRounds>();
+        }
+
+        public override void ModifyWeaponCrit(Item item, Player player, ref float crit) => crit = 66f;
+
+        // Pas de clic droit (tir de l'arme actuelle) ; 3 tirs par combat de boss
+        public override bool CanUseItem(Item item, Player player) =>
+            player.altFunctionUse != 2 && (!CalamityMod.CalPlayer.CalamityPlayer.areThereAnyDamnBosses || TimesUsed < Content.Legacy.Items.Weapons.Typeless.FiniteUseGun.UsesPerBoss);
+
+        public override void UpdateInventory(Item item, Player player)
+        {
+            if (!CalamityMod.CalPlayer.CalamityPlayer.areThereAnyDamnBosses)
+                TimesUsed = 0;
+        }
+
+        public override bool Shoot(Item item, Player player, EntitySource_ItemUse_WithAmmo source, Vector2 position, Vector2 velocity, int type, int damage, float knockback)
+        {
+            if (CalamityMod.CalPlayer.CalamityPlayer.areThereAnyDamnBosses)
+            {
+                foreach (Item other in player.inventory)
+                    if (other.type == item.type && other.TryGetGlobalItem(out FullFandomElephantKiller gun))
+                        gun.TimesUsed++;
+            }
+            Projectile.NewProjectile(source, position, velocity, type, damage, knockback, player.whoAmI);
+            return false;
+        }
+
+        public override Vector2? HoldoutOffset(int type) => new Vector2(-5f, 0f);
+
+        public override void ModifyTooltips(Item item, List<TooltipLine> tooltips)
+        {
+            int at = tooltips.FindIndex(l => l.Mod == "Terraria" && l.Name.StartsWith("Tooltip"));
+            if (at < 0)
+                return;
+            tooltips.RemoveAll(l => l.Mod == "Terraria" && l.Name.StartsWith("Tooltip"));
+            string[] lines = Language.GetTextValue("Mods.CalamityFandom.FullFandomRefontes.ElephantKiller.Tooltip").Split('\n');
+            for (int i = 0; i < lines.Length; i++)
+                tooltips.Insert(at + i, new TooltipLine(Mod, "Tooltip" + i, lines[i]));
+        }
+    }
 }
