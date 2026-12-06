@@ -1724,6 +1724,11 @@ namespace CalamityFandom.Common.Debug
             Expect(Common.Config.FandomMode.IsFull == (antumbra.shoot == ModContent.ProjectileType<Content.Legacy.Projectiles.Rogue.LegacyAntumbraShard>())
                 && Common.Config.FandomMode.IsFull == (antumbra.consumable && antumbra.maxStack == 9999),
                 "Refontes (lot 161) : Shard of Antumbra de 2.0.1.005 (consommable, pile de 9999) en Full Fandom seulement");
+            // Lot 162 (06/12) : Sealed Singularity de 2.0.1.005 (sans charge) en Full Fandom seulement
+            Item singularity = ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Rogue.SealedSingularity>()];
+            Expect(Common.Config.FandomMode.IsFull == (singularity.shoot == ModContent.ProjectileType<Content.Legacy.Projectiles.Rogue.LegacySealedSingularity>())
+                && Common.Config.FandomMode.IsFull != singularity.channel,
+                "Refontes (lot 162) : Sealed Singularity de 2.0.1.005 (sans charge) en Full Fandom seulement");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");

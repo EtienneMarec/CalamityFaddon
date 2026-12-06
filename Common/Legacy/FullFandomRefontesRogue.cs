@@ -64,6 +64,10 @@ namespace CalamityFandom.Common.Legacy
     /// Lot du 06/12 (161) :
     /// - Wiki : Shard of Antumbra.txt — javelots consommables (pile de 9999) qui traversent tout en perdant la moitié de leurs
     ///   dégâts par ennemi, récupérés une fois sur deux ; frappe furtive (150 %) : étoiles à tête chercheuse.
+    /// Lot du 06/12 (162) :
+    /// - Wiki : Sealed Singularity.txt — flacon qui se brise en trou noir (5 s) qui attire les ennemis, et 3 éclats ; frappe
+    ///   furtive (72 %) : trou noir de 8 s qui attire de plus loin et plus fort. L'arme actuelle (tenue pour charger) est
+    ///   neutralisée comme le Duststorm in a Bottle.
     /// </summary>
     public class FullFandomRefontesRogue : GlobalItem
     {
@@ -77,7 +81,8 @@ namespace CalamityFandom.Common.Legacy
             || entity.type == ModContent.ItemType<ScourgeoftheDesert>() || entity.type == ModContent.ItemType<StormfrontRazor>()
             || entity.type == ModContent.ItemType<Whitewater>() || entity.type == ModContent.ItemType<DuststormInABottle>()
             || entity.type == ModContent.ItemType<WalkingCane>() || entity.type == ModContent.ItemType<Equanimity>()
-            || entity.type == ModContent.ItemType<ProfanedPartisan>() || entity.type == ModContent.ItemType<ShardofAntumbra>());
+            || entity.type == ModContent.ItemType<ProfanedPartisan>() || entity.type == ModContent.ItemType<ShardofAntumbra>()
+            || entity.type == ModContent.ItemType<SealedSingularity>());
 
         /// <summary>Multiplicateurs furtifs de 2.0.1.005 (dégâts, vitesse).</summary>
         private static (float damage, float velocity) OldStealth(int type)
@@ -104,6 +109,8 @@ namespace CalamityFandom.Common.Legacy
                 return (0.85f, 1f);
             if (type == ModContent.ItemType<ShardofAntumbra>())
                 return (1.5f, 1f);
+            if (type == ModContent.ItemType<SealedSingularity>())
+                return (0.72f, 1f);
             return (1f, 1f);
         }
 
@@ -177,6 +184,12 @@ namespace CalamityFandom.Common.Legacy
                 item.shoot = ModContent.ProjectileType<LegacyAntumbraShard>();
                 item.consumable = true;
                 item.maxStack = 9999;
+            }
+            else if (item.type == ModContent.ItemType<SealedSingularity>())
+            {
+                item.shoot = ModContent.ProjectileType<LegacySealedSingularity>();
+                item.channel = false;
+                item.UseSound = Terraria.ID.SoundID.Item106;
             }
         }
 
@@ -272,8 +285,8 @@ namespace CalamityFandom.Common.Legacy
     /// <summary>
     /// Molten Amputator en Full Fandom : le clic droit de l'arme actuelle (« focus », qui consomme la furtivité) n'existe pas
     /// en 2.0.1.005 ; on efface le clic droit lu par Calamity (PreUpdate) avant l'utilisation de l'objet (HoldItem).
-    /// Duststorm in a Bottle : l'arme actuelle remet la furtivité à zéro (HoldItem) tant que son projectile tenu n'existe pas ;
-    /// on compte une bouteille pour ce test (le compte est refait à chaque mise à jour du joueur).
+    /// Duststorm in a Bottle, Sealed Singularity : l'arme actuelle remet la furtivité à zéro (HoldItem) tant que son
+    /// projectile tenu n'existe pas ; on compte un projectile pour ce test (le compte est refait à chaque mise à jour du joueur).
     /// Slick Cane : pas de bonus de vitesse (+20 % de Calamity quand on tient la Walking Cane, retiré après lui).
     /// </summary>
     public class FullFandomRefontesRoguePlayer : ModPlayer
@@ -288,10 +301,10 @@ namespace CalamityFandom.Common.Legacy
         {
             if (FandomMode.IsFull && Player.HeldItem.type == ModContent.ItemType<MoltenAmputator>())
                 Player.Calamity().mouseRight = false;
-            if (FandomMode.IsFull && Player.HeldItem.type == ModContent.ItemType<DuststormInABottle>())
+            if (FandomMode.IsFull && (Player.HeldItem.type == ModContent.ItemType<DuststormInABottle>() || Player.HeldItem.type == ModContent.ItemType<SealedSingularity>()))
             {
-                int bottle = ModContent.ProjectileType<LegacyDuststormBottle>();
-                Player.ownedProjectileCounts[bottle] = System.Math.Max(1, Player.ownedProjectileCounts[bottle]);
+                int shoot = Player.HeldItem.shoot;
+                Player.ownedProjectileCounts[shoot] = System.Math.Max(1, Player.ownedProjectileCounts[shoot]);
             }
             return true;
         }

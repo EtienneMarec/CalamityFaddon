@@ -2344,6 +2344,16 @@ Lot du 04/12 (114) : Flame Cube, Exo Box, Plague Station
       qui avancent lentement puis visent les ennemis. Infobulle de la page
 - [ ] Calamity++ : Shard of Antumbra de Calamity 2.2.2, inchangé
 
+## 187. Lot du 06/12 (162) : Sealed Singularity, version 2.0.1.005 en Full Fandom
+
+`/wikigive Sealed Singularity`
+
+- [ ] Full Fandom : clic simple (plus de charge), flacon qui tourne, ralentit et se brise (bloc, ennemi ou au bout de
+      3 s) en trou noir animé qui attire les ennemis proches pendant 5 s, plus 3 éclats qui retombent ; la furtivité se
+      recharge normalement en le tenant ; frappe furtive : trou noir de 8 s qui attire de plus loin et plus fort.
+      Infobulle de la page
+- [ ] Calamity++ : Sealed Singularity de Calamity 2.2.2, inchangée
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (04/12) **Giant Plantera Bulb en double** : Calamity 2.2.2 en a déjà une (tuile `GiantPlanteraBulb`, 5 × 5, qui

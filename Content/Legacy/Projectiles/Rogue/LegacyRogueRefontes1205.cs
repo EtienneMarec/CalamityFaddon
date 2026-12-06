@@ -2387,4 +2387,142 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
             target.immune[Projectile.owner] = 2;
         }
     }
+
+    /// <summary>
+    /// Sealed Singularity (SealedSingularityProj de 2.0.1.005, refait) : flacon qui tourne, ralentit au bout d'un peu plus
+    /// d'1 s et se brise (bloc, ennemi ou au bout de 3 s) en un trou noir et 3 éclats qui retombent (25 %). Sprite de l'arme.
+    /// </summary>
+    public class LegacySealedSingularity : ModProjectile
+    {
+        public override string Texture => "CalamityMod/Items/Weapons/Rogue/SealedSingularity";
+
+        public override void SetDefaults()
+        {
+            Projectile.width = Projectile.height = 34;
+            Projectile.friendly = true;
+            Projectile.DamageType = ModContent.GetInstance<RogueDamageClass>();
+            Projectile.penetrate = 1;
+            Projectile.timeLeft = 180;
+        }
+
+        public override void AI()
+        {
+            if (++Projectile.ai[0] >= 70f)
+                Projectile.velocity *= 0.96f;
+            else
+                Projectile.rotation += 0.3f * Projectile.direction;
+        }
+
+        public override void OnKill(int timeLeft)
+        {
+            if (Projectile.owner != Main.myPlayer)
+                return;
+            SoundEngine.PlaySound(SoundID.Shatter, Projectile.position);
+            bool stealth = Projectile.Calamity().stealthStrike;
+            Projectile hole = Projectile.NewProjectileDirect(Projectile.GetSource_FromThis(), Projectile.Center, Vector2.Zero, ModContent.ProjectileType<LegacySingularityBlackhole>(),
+                Projectile.damage, Projectile.knockBack, Projectile.owner, stealth ? -180f : 0f);
+            hole.Center = Projectile.Center;
+            hole.Calamity().stealthStrike = stealth;
+            for (int i = 0; i < 3; i++)
+            {
+                Vector2 v = new(-Projectile.velocity.X * Main.rand.Next(40, 70) * 0.01f + Main.rand.Next(-20, 21) * 0.4f,
+                    -Projectile.velocity.Y * Main.rand.Next(40, 70) * 0.01f + Main.rand.Next(-20, 21) * 0.4f);
+                Projectile.NewProjectile(Projectile.GetSource_FromThis(), Projectile.Center + v, v, ModContent.ProjectileType<LegacySingularityShard>(),
+                    (int)(Projectile.damage * 0.25), 0f, Projectile.owner, i);
+            }
+        }
+    }
+
+    /// <summary>
+    /// Trou noir de la Sealed Singularity (SealedSingularityBlackhole de 2.0.1.005, refait) : 5 s (8 s en frappe furtive) puis
+    /// rétrécit ; attire les ennemis à moins de 500 px (1000 px et 2,5 fois plus fort en frappe furtive) ; plusieurs trous
+    /// noirs s'additionnent. Sprite de Calamity (inchangé, 7 images).
+    /// </summary>
+    public class LegacySingularityBlackhole : ModProjectile
+    {
+        public override string Texture => "CalamityMod/Projectiles/Rogue/SealedSingularityBlackhole";
+
+        public override void SetStaticDefaults() => Main.projFrames[Type] = 7;
+
+        public override void SetDefaults()
+        {
+            Projectile.width = Projectile.height = 40;
+            Projectile.friendly = true;
+            Projectile.penetrate = -1;
+            Projectile.DamageType = ModContent.GetInstance<RogueDamageClass>();
+            Projectile.tileCollide = false;
+            Projectile.usesIDStaticNPCImmunity = true;
+            Projectile.idStaticNPCHitCooldown = 10;
+        }
+
+        public override bool PreDraw(ref Color lightColor)
+        {
+            CalamityUtils.DrawAfterimagesCentered(Projectile, ProjectileID.Sets.TrailingMode[Type], lightColor);
+            return false;
+        }
+
+        public override void AI()
+        {
+            if (Projectile.timeLeft % 5 == 0)
+                Projectile.frame = (Projectile.frame + 1) % Main.projFrames[Type];
+            bool stealth = Projectile.Calamity().stealthStrike;
+            float maxDistance = stealth ? 1000f : 500f;
+            float pull = stealth ? 0.25f : 0.1f;
+            foreach (NPC npc in Main.ActiveNPCs)
+            {
+                if (!npc.CanBeChasedBy(Projectile) || !Collision.CanHit(Projectile.Center, 1, 1, npc.Center, 1, 1))
+                    continue;
+                if (!CalamityMod.NPCs.CalamityGlobalNPC.ShouldAffectNPC(npc) && npc.type != ModContent.NPCType<CalamityMod.NPCs.NormalNPCs.SuperDummyNPC>())
+                    continue;
+                if (Vector2.Distance(npc.Center, Projectile.Center) >= maxDistance + npc.width / 2 + npc.height / 2)
+                    continue;
+                npc.velocity.X += npc.position.X < Projectile.Center.X ? pull : -pull;
+                npc.velocity.Y += npc.position.Y < Projectile.Center.Y ? pull : -pull;
+            }
+            if (++Projectile.ai[0] > 300f)
+            {
+                Projectile.scale *= 0.95f;
+                Projectile.Opacity *= 0.95f;
+                Projectile.height = (int)(Projectile.height * Projectile.scale);
+                Projectile.width = (int)(Projectile.width * Projectile.scale);
+            }
+            if (Projectile.scale <= 0.05f)
+                Projectile.Kill();
+        }
+    }
+
+    /// <summary>Éclat de la Sealed Singularity (SealedSingularityGore de 2.0.1.005) : retombe en tournant ; trois sprites de Calamity.</summary>
+    public class LegacySingularityShard : ModProjectile
+    {
+        public override string Texture => "CalamityMod/Projectiles/Rogue/SealedSingularityGore";
+
+        public override void SetDefaults()
+        {
+            Projectile.friendly = true;
+            Projectile.width = Projectile.height = 25;
+            Projectile.DamageType = ModContent.GetInstance<RogueDamageClass>();
+            Projectile.timeLeft = 300;
+        }
+
+        public override void AI()
+        {
+            Projectile.rotation += 0.6f * Projectile.direction;
+            Projectile.velocity.Y = Math.Min(16f, Projectile.velocity.Y + 0.27f);
+        }
+
+        public override void OnKill(int timeLeft)
+        {
+            SoundEngine.PlaySound(SoundID.Dig, Projectile.position);
+            for (int i = 0; i < 4; i++)
+                Dust.NewDust(Projectile.position, Projectile.width, Projectile.height, 31, -Projectile.velocity.X * 0.15f, -Projectile.velocity.Y * 0.10f, 150, default, 0.9f);
+        }
+
+        public override bool PreDraw(ref Color lightColor)
+        {
+            string path = Projectile.ai[0] switch { 1f => Texture + "2", 2f => Texture + "3", _ => Texture };
+            Texture2D texture = ModContent.Request<Texture2D>(path).Value;
+            Main.EntitySpriteDraw(texture, Projectile.Center - Main.screenPosition, null, Projectile.GetAlpha(lightColor), Projectile.rotation, texture.Size() / 2f, Projectile.scale, SpriteEffects.None, 0);
+            return false;
+        }
+    }
 }

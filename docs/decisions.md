@@ -4202,6 +4202,15 @@ de 9999 de la page ; 999 dans le code de l'époque), récupérée une fois sur d
 
 - [technique] Sprite de l'arme inchangé depuis 2.0.1.005 : celui de Calamity.
 
+### Lot du 06/12 (162) : Sealed Singularity, version 2.0.1.005 en Full Fandom (`Common/Legacy/FullFandomRefontesRogue.cs`)
+
+Même règle que le lot 151. Projectiles SealedSingularityProj, SealedSingularityBlackhole, SealedSingularityGore (refaits)
+portés ; multiplicateur furtif de 2.0.1.005 : dégâts ×0,72. Durées de la page (5 s, 8 s en frappe furtive) = celles du
+code.
+
+- [technique] Sprites de Calamity, inchangés depuis 2.0.1.005. Comme pour le Duststorm in a Bottle, l'arme actuelle se
+  charge (`channel`, retiré en Full) et remet la furtivité à zéro sans son projectile tenu : même contournement.
+
 ### Antlion Bar (03/12)
 
 - [choix] La page dit « 25 Antlion Ore au Glass Kiln » mais aucun registre ne contient la recette : ajoutée à notre wiki
