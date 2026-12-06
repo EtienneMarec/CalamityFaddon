@@ -4365,6 +4365,16 @@ pages décrivent les marteaux-boomerangs de 2.0.1.005 (projectiles portés, base
   « +2 life regeneration » par coup, remis à zéro quand on est touché = code de 2.0.1.005 (`lifeRegenTime += 2`, le
   compteur de régénération naturelle). Yoyo de 2.0.1.005 porté (`LegacyLaceratorYoyo`, sprite resté dans Calamity).
 
+### Lot du 06/12 (176) : Greatsword of Judgement, Greatsword of Blah, versions 2.0.1.005 en Full Fandom (`Common/Legacy/FullFandomRefontesMelee.cs`)
+
+- Calamity en a fait de grandes épées à coup ralenti qui tirent une vague pendant le coup (étoiles / rayons du ciel au
+  premier coup porté, Elemental Mix pour l'Orderbringer) ; pages : épées qui tirent une orbe blanche (Judgement) ou une
+  épée arc-en-ciel (Blah), avec orbes latérales et pluie à leur disparition. Code de 2.0.1.005 porté (`LegacyJudgementOrb`,
+  `LegacyJudgementBlah` avec son ancien sprite, orbes, nuages et pluies invisibles à traînée de poussière).
+- [technique] UseItemHitbox, CanHitNPC, MeleeEffects et OnHitNPC des armes actuelles sautés par crochets MonoMod en Full
+  Fandom (UseAnimation et ModifyItemScale, sans effet visible, laissés). Les pages décrivent la pluie « toutes les 1/10 s » :
+  le code en fait tomber une toutes les 13 images, gardé.
+
 ### Antlion Bar (03/12)
 
 - [choix] La page dit « 25 Antlion Ore au Glass Kiln » mais aucun registre ne contient la recette : ajoutée à notre wiki

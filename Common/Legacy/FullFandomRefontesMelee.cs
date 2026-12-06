@@ -51,6 +51,9 @@ namespace CalamityFandom.Common.Legacy
     /// - Wiki : Gilded Proboscis.txt — lance (plus d'épée tenue ni de clic droit) qui rend 1 PV par coup.
     /// - Wiki : Insidious Impaler.txt — lance (plus de harpon lancé) qui lance un harpon collant et explosif.
     /// - Wiki : Lacerator.txt — yoyo sans scie de sang : chaque coup accélère la régénération naturelle.
+    /// Lot du 06/12 (176) : épées balancées classiques (plus de grand coup ralenti ni de projectiles au coup d'épée).
+    /// - Wiki : Greatsword of Judgement.txt — orbe blanche qui tire des orbes de côté puis laisse une pluie blanche 10 s.
+    /// - Wiki : Greatsword of Blah.txt — épée arc-en-ciel, même principe, pluie arc-en-ciel 20 s (Orderbringer chez Calamity).
     /// </summary>
     public class FullFandomRefontesMelee : GlobalItem
     {
@@ -63,7 +66,8 @@ namespace CalamityFandom.Common.Legacy
             || entity.type == ModContent.ItemType<MantisClaws>() || entity.type == ModContent.ItemType<Greentide>()
             || entity.type == ModContent.ItemType<Hellkite>() || entity.type == ModContent.ItemType<MirrorBlade>()
             || IsOathblade(entity.type) || entity.type == ModContent.ItemType<GildedProboscis>()
-            || entity.type == ModContent.ItemType<InsidiousImpaler>() || entity.type == ModContent.ItemType<Lacerator>());
+            || entity.type == ModContent.ItemType<InsidiousImpaler>() || entity.type == ModContent.ItemType<Lacerator>()
+            || entity.type == ModContent.ItemType<GreatswordofJudgement>() || entity.type == ModContent.ItemType<Orderbringer>());
 
         /// <summary>Lance de 2.0.1.005 (useStyle Shoot, projectile tenu qui avance puis revient).</summary>
         private static void Spear(Item item, int projectile, float speed)
@@ -142,6 +146,18 @@ namespace CalamityFandom.Common.Legacy
             }
             else if (item.type == ModContent.ItemType<Lacerator>())
                 item.shoot = ModContent.ProjectileType<LegacyLaceratorYoyo>();
+            else if (item.type == ModContent.ItemType<GreatswordofJudgement>())
+            {
+                Swing(item);
+                item.shoot = ModContent.ProjectileType<LegacyJudgementOrb>();
+                item.shootSpeed = 10f;
+            }
+            else if (item.type == ModContent.ItemType<Orderbringer>())
+            {
+                Swing(item);
+                item.shoot = ModContent.ProjectileType<LegacyJudgementBlah>();
+                item.shootSpeed = 6f;
+            }
             else if (IsOathblade(item.type))
             {
                 Swing(item);
@@ -198,8 +214,10 @@ namespace CalamityFandom.Common.Legacy
                     DevilsPitchforks(item, player, source, damage, knockback);
                 return false;
             }
-            // Insidious Impaler : la lance (le Shoot de l'arme actuelle lance le harpon de 2.2.2)
-            if (item.type == ModContent.ItemType<InsidiousImpaler>())
+            // Insidious Impaler : la lance (le Shoot de l'arme actuelle lance le harpon de 2.2.2) ; Greatswords : le Shoot des
+            // armes actuelles ne tire rien (leurs vagues partent pendant le coup)
+            if (item.type == ModContent.ItemType<InsidiousImpaler>() || item.type == ModContent.ItemType<GreatswordofJudgement>()
+                || item.type == ModContent.ItemType<Orderbringer>())
             {
                 Projectile.NewProjectile(source, position, velocity, type, damage, knockback, player.whoAmI);
                 return false;
@@ -493,8 +511,38 @@ namespace CalamityFandom.Common.Legacy
                 FandomMode.IsFull || orig(self, player)));
         }
 
+        private delegate void orig_UseItemHitbox<T>(T self, Player player, ref Rectangle hitbox, ref bool noHitbox);
+        private delegate void hook_UseItemHitbox<T>(orig_UseItemHitbox<T> orig, T self, Player player, ref Rectangle hitbox, ref bool noHitbox);
+
+        /// <summary>
+        /// Greatswords : le grand coup des armes actuelles (zone de coup agrandie et limitée à une partie du coup, rotation et
+        /// vague tirée pendant le coup, étoiles ou rayons au premier coup porté) est sauté en Full Fandom.
+        /// </summary>
+        private static void SkipGreatswordSwing<T>() where T : ModItem
+        {
+            MonoModHooks.Add(typeof(T).GetMethod(nameof(ModItem.UseItemHitbox)), (hook_UseItemHitbox<T>)((orig_UseItemHitbox<T> orig, T self, Player player, ref Rectangle hitbox, ref bool noHitbox) =>
+            {
+                if (!FandomMode.IsFull)
+                    orig(self, player, ref hitbox, ref noHitbox);
+            }));
+            MonoModHooks.Add(typeof(T).GetMethod(nameof(ModItem.CanHitNPC)), (Func<Func<T, Player, NPC, bool?>, T, Player, NPC, bool?>)((orig, self, player, target) =>
+                FandomMode.IsFull ? null : orig(self, player, target)));
+            MonoModHooks.Add(typeof(T).GetMethod(nameof(ModItem.MeleeEffects)), (Action<Action<T, Player, Rectangle>, T, Player, Rectangle>)((orig, self, player, hitbox) =>
+            {
+                if (!FandomMode.IsFull)
+                    orig(self, player, hitbox);
+            }));
+            MonoModHooks.Add(typeof(T).GetMethod(nameof(ModItem.OnHitNPC)), (Action<Action<T, Player, NPC, NPC.HitInfo, int>, T, Player, NPC, NPC.HitInfo, int>)((orig, self, player, target, hit, damageDone) =>
+            {
+                if (!FandomMode.IsFull)
+                    orig(self, player, target, hit, damageDone);
+            }));
+        }
+
         public override void Load()
         {
+            SkipGreatswordSwing<GreatswordofJudgement>();
+            SkipGreatswordSwing<Orderbringer>();
             SkipOathbladeStance<ForbiddenOathblade>();
             SkipOathbladeStance<ExaltedOathblade>();
             SkipOathbladeStance<DevilsDevastation>();
@@ -541,6 +589,7 @@ namespace CalamityFandom.Common.Legacy
             CalamityMod.Systems.Collections.CalamityItemSets.ShowScalingCritDamageTooltip[ModContent.ItemType<GildedProboscis>()] = false;
             CalamityMod.Systems.Collections.CalamityItemSets.ExtraDebuffTooltip_Enemy[ModContent.ItemType<InsidiousImpaler>()] = [ModContent.BuffType<SulphuricPoisoning>(), BuffID.Venom];
             CalamityMod.Systems.Collections.CalamityItemSets.ExtraDebuffTooltip_Enemy[ModContent.ItemType<Lacerator>()] = [];
+            CalamityMod.Systems.Collections.CalamityItemSets.ExtraDebuffTooltip_Enemy[ModContent.ItemType<Orderbringer>()] = [];
             foreach (int oath in new[] { ModContent.ItemType<ForbiddenOathblade>(), ModContent.ItemType<ExaltedOathblade>(), ModContent.ItemType<DevilsDevastation>() })
                 CalamityMod.Systems.Collections.CalamityItemSets.ExtraDebuffTooltip_Enemy[oath] = [BuffID.OnFire, BuffID.ShadowFlame];
         }

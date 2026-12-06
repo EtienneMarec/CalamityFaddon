@@ -2497,6 +2497,19 @@ Lot du 04/12 (114) : Flame Cube, Exo Box, Plague Station
       coup accélère la régénération naturelle (comme rester immobile) ; plus de Laceration annoncée ; infobulle de la page
 - [ ] Calamity++ : les trois armes de Calamity 2.2.2, inchangées
 
+## 201. Lot du 06/12 (176) : Greatsword of Judgement, Greatsword of Blah (2.0.1.005, Full Fandom)
+
+`/wikigive Greatsword of Judgement, Greatsword of Blah`
+
+- [ ] Full Fandom, les deux : épées balancées normalement (plus de grand coup ralenti avec traînée, ni de vague tirée
+      pendant le coup, ni d'étoiles ou de rayons du ciel au premier coup porté) ; infobulles de la page (5 lignes)
+- [ ] Greatsword of Judgement : traînée blanche qui file vers un ennemi proche (perce tout) et lâche des orbes blanches
+      de chaque côté ; au bout d'1 s, une pluie blanche tombe 10 s de l'endroit où elle a disparu (gouttes qui
+      cherchent les ennemis à travers les blocs) ; un nouveau tir déplace la pluie (un seul nuage)
+- [ ] Greatsword of Blah : épée arc-en-ciel qui clignote et file vers un ennemi (un seul coup), orbes arc-en-ciel de chaque
+      côté ; à sa disparition, pluie arc-en-ciel pendant 20 s ; plus d'Elemental Mix annoncé
+- [ ] Calamity++ : les deux armes de Calamity 2.2.2 (Orderbringer), inchangées
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (04/12) **Giant Plantera Bulb en double** : Calamity 2.2.2 en a déjà une (tuile `GiantPlanteraBulb`, 5 × 5, qui

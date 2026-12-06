@@ -907,4 +907,304 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
             return false;
         }
     }
+
+    /// <summary>
+    /// Projectiles des Greatswords of Judgement et of Blah (2.0.1.005 : JudgementProj, JudgementBlah, WhiteOrb(Blah),
+    /// WhiteBoltAura(Blah), Whiterain(Blah), retirés). Version blanche (Judgement) ou arc-en-ciel (Blah).
+    /// </summary>
+    public static class LegacyJudgement
+    {
+        public static Color Disco => new(Main.DiscoR, Main.DiscoG, Main.DiscoB);
+
+        public static void Light(Projectile projectile, bool rainbow)
+        {
+            if (rainbow)
+                Lighting.AddLight(projectile.Center, Main.DiscoR / 200f, Main.DiscoG / 200f, Main.DiscoB / 200f);
+            else
+                Lighting.AddLight(projectile.Center, 0.2f, 0.2f, 0.2f);
+        }
+
+        public static void TrailDust(Projectile projectile, bool rainbow, int count = 2)
+        {
+            for (int i = 0; i < count; i++)
+            {
+                Dust d = rainbow ? Dust.NewDustDirect(projectile.position, projectile.width, projectile.height, 66, 0f, 0f, 100, Disco, 1f)
+                    : Dust.NewDustDirect(projectile.position, projectile.width, projectile.height, 91, 0f, 0f, 100, default, 1.25f);
+                d.noGravity = true;
+                d.velocity *= 0.5f;
+                d.velocity += projectile.velocity * 0.1f;
+            }
+        }
+
+        /// <summary>Toutes les 5 images, deux orbes de part et d'autre du projectile (perpendiculaires à sa course).</summary>
+        public static void SideOrbs(Projectile projectile, ref int timer, int orbType, float speed)
+        {
+            if (--timer > 0)
+                return;
+            timer = 5;
+            if (projectile.owner != Main.myPlayer)
+                return;
+            double angle = Math.Atan2(projectile.velocity.X, projectile.velocity.Y) - MathHelper.ToRadians(90f);
+            Vector2 side = new((float)Math.Sin(angle) * speed, (float)Math.Cos(angle) * speed);
+            Projectile.NewProjectile(projectile.GetSource_FromThis(), projectile.Center, side, orbType, projectile.damage, projectile.knockBack, projectile.owner);
+            Projectile.NewProjectile(projectile.GetSource_FromThis(), projectile.Center, -side, orbType, projectile.damage, projectile.knockBack, projectile.owner);
+        }
+    }
+
+    /// <summary>Greatsword of Judgement : petite orbe invisible (traînée blanche), perce tout, 1 s, cherche un ennemi à 200 px.</summary>
+    public class LegacyJudgementOrb : ModProjectile
+    {
+        public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
+        private int orbTimer = 5;
+
+        public override void SetDefaults()
+        {
+            Projectile.width = Projectile.height = 12;
+            Projectile.friendly = true;
+            Projectile.ignoreWater = true;
+            Projectile.penetrate = -1;
+            Projectile.timeLeft = 60;
+            Projectile.DamageType = DamageClass.Melee;
+        }
+
+        public override void AI()
+        {
+            // 2.0.1.005 : vitesse 5 x 0,1 pour les orbes latérales
+            LegacyJudgement.SideOrbs(Projectile, ref orbTimer, ModContent.ProjectileType<LegacyWhiteOrb>(), 0.5f);
+            Lighting.AddLight(Projectile.Center, 0.5f, 0.5f, 0.5f);
+            LegacyJudgement.TrailDust(Projectile, false);
+            CalamityUtils.HomeInOnNPC(Projectile, !Projectile.tileCollide, 200f, 9f, 20f);
+        }
+
+        public override void OnKill(int timeLeft)
+        {
+            SoundEngine.PlaySound(SoundID.Item122, Projectile.position);
+            if (Projectile.owner == Main.myPlayer)
+                Projectile.NewProjectile(Projectile.GetSource_FromThis(), Projectile.Center - new Vector2(0f, 100f), Vector2.Zero, ModContent.ProjectileType<LegacyWhiteBoltAura>(), Projectile.damage, Projectile.knockBack, Projectile.owner);
+        }
+    }
+
+    /// <summary>Greatsword of Blah : épée arc-en-ciel (Blah Beam), un ennemi, 2 s (4 mises à jour), cherche un ennemi à 200 px.</summary>
+    public class LegacyJudgementBlah : ModProjectile
+    {
+        private int orbTimer = 5;
+
+        public override void SetStaticDefaults()
+        {
+            ProjectileID.Sets.TrailCacheLength[Type] = 4;
+            ProjectileID.Sets.TrailingMode[Type] = 0;
+        }
+
+        public override void SetDefaults()
+        {
+            Projectile.width = Projectile.height = 20;
+            Projectile.extraUpdates = 3;
+            Projectile.friendly = true;
+            Projectile.ignoreWater = true;
+            Projectile.penetrate = 1;
+            Projectile.timeLeft = 120;
+            Projectile.DamageType = DamageClass.Melee;
+        }
+
+        public override void AI()
+        {
+            Projectile.rotation = Projectile.velocity.ToRotation() + MathHelper.PiOver4;
+            if (Projectile.ai[1] == 0f)
+            {
+                Projectile.ai[1] = 1f;
+                SoundEngine.PlaySound(SoundID.Item60, Projectile.position);
+            }
+            // Pulsation (taille et transparence)
+            if (Projectile.localAI[0] == 0f)
+            {
+                Projectile.scale -= 0.02f;
+                Projectile.alpha += 30;
+                if (Projectile.alpha >= 250)
+                {
+                    Projectile.alpha = 255;
+                    Projectile.localAI[0] = 1f;
+                }
+            }
+            else
+            {
+                Projectile.scale += 0.02f;
+                Projectile.alpha -= 30;
+                if (Projectile.alpha <= 0)
+                {
+                    Projectile.alpha = 0;
+                    Projectile.localAI[0] = 0f;
+                }
+            }
+            LegacyJudgement.Light(Projectile, true);
+            LegacyJudgement.SideOrbs(Projectile, ref orbTimer, ModContent.ProjectileType<LegacyWhiteOrbBlah>(), 0.6f);
+            Dust d = Dust.NewDustDirect(Projectile.position, Projectile.width, Projectile.height, 66, 0f, 0f, 100, LegacyJudgement.Disco, 0.6f);
+            d.noGravity = true;
+            d.velocity = d.velocity * 0.5f + Projectile.velocity * 0.1f;
+            CalamityUtils.HomeInOnNPC(Projectile, !Projectile.tileCollide, 200f, 10f, 20f);
+        }
+
+        public override Color? GetAlpha(Color lightColor) => new Color(Main.DiscoR, Main.DiscoG, Main.DiscoB, Projectile.alpha);
+
+        public override bool PreDraw(ref Color lightColor)
+        {
+            if (Projectile.timeLeft > 115)
+                return false;
+            CalamityUtils.DrawAfterimagesCentered(Projectile, ProjectileID.Sets.TrailingMode[Type], lightColor, 1);
+            return false;
+        }
+
+        public override void OnKill(int timeLeft)
+        {
+            SoundEngine.PlaySound(SoundID.Item122, Projectile.Center);
+            for (int i = 0; i < 2; i++)
+                Dust.NewDustDirect(Projectile.position, Projectile.width, Projectile.height, 66, 0f, 0f, 100, LegacyJudgement.Disco, 1.5f).noGravity = true;
+            for (int i = 0; i < 20; i++)
+            {
+                Dust d = Dust.NewDustDirect(Projectile.position, Projectile.width, Projectile.height, 66, 0f, 0f, 100, LegacyJudgement.Disco, 2.5f);
+                d.noGravity = true;
+                d.velocity *= 3f;
+                d = Dust.NewDustDirect(Projectile.position, Projectile.width, Projectile.height, 66, 0f, 0f, 100, LegacyJudgement.Disco, 1.5f);
+                d.velocity *= 2f;
+                d.noGravity = true;
+            }
+            if (Projectile.owner == Main.myPlayer)
+                Projectile.NewProjectile(Projectile.GetSource_FromThis(), Projectile.Center - new Vector2(0f, 100f), Vector2.Zero, ModContent.ProjectileType<LegacyWhiteBoltAuraBlah>(), Projectile.damage, Projectile.knockBack, Projectile.owner);
+        }
+    }
+
+    /// <summary>Orbe latérale : invisible (traînée), un ennemi, 1 s.</summary>
+    public class LegacyWhiteOrb : ModProjectile
+    {
+        public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
+        protected virtual bool Rainbow => false;
+
+        public override void SetDefaults()
+        {
+            Projectile.width = Projectile.height = 8;
+            Projectile.friendly = true;
+            Projectile.extraUpdates = Rainbow ? 2 : 1;
+            Projectile.penetrate = 1;
+            Projectile.ignoreWater = true;
+            Projectile.timeLeft = 60;
+            Projectile.DamageType = DamageClass.Melee;
+        }
+
+        public override void AI()
+        {
+            LegacyJudgement.Light(Projectile, Rainbow);
+            LegacyJudgement.TrailDust(Projectile, Rainbow);
+        }
+    }
+
+    public class LegacyWhiteOrbBlah : LegacyWhiteOrb
+    {
+        protected override bool Rainbow => true;
+    }
+
+    /// <summary>
+    /// Nuage invisible (100 px de large) à 100 px au-dessus de l'endroit où l'orbe a disparu : fait tomber une goutte toutes
+    /// les 13 images pendant 10 s (Blah : 20 s). Un seul par joueur : le plus ancien s'efface quand un autre apparaît.
+    /// </summary>
+    public class LegacyWhiteBoltAura : ModProjectile
+    {
+        public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
+        protected virtual bool Rainbow => false;
+
+        public override void SetDefaults()
+        {
+            Projectile.width = 100;
+            Projectile.height = 2;
+            Projectile.tileCollide = false;
+            Projectile.ignoreWater = true;
+            Projectile.penetrate = -1;
+            Projectile.timeLeft = Rainbow ? 1200 : 600;
+        }
+
+        public override void AI()
+        {
+            Projectile.ai[1] += 1f;
+            if (Projectile.ai[1] >= 7200f)
+            {
+                Projectile.alpha += 5;
+                if (Projectile.alpha > 255)
+                    Projectile.Kill();
+            }
+            else if (++Projectile.ai[0] > 12f)
+            {
+                Projectile.ai[0] = 0f;
+                if (Projectile.owner == Main.myPlayer)
+                {
+                    float x = Projectile.position.X + 14f + Main.rand.Next(Projectile.width - 28);
+                    float y = Projectile.position.Y + Projectile.height + 4f;
+                    Projectile.NewProjectile(Projectile.GetSource_FromThis(), x, y, 0f, Rainbow ? 10f : 5f,
+                        Rainbow ? ModContent.ProjectileType<LegacyWhiterainBlah>() : ModContent.ProjectileType<LegacyWhiterain>(), Projectile.damage, 0f, Projectile.owner);
+                }
+            }
+            // Un seul nuage par joueur : le plus ancien passe en fin de vie
+            if (++Projectile.localAI[0] >= 10f)
+            {
+                Projectile.localAI[0] = 0f;
+                int count = 0, oldest = -1;
+                float oldestAge = 0f;
+                foreach (Projectile p in Main.ActiveProjectiles)
+                {
+                    if (p.owner == Projectile.owner && p.type == Type && p.ai[1] < 3600f)
+                    {
+                        count++;
+                        if (p.ai[1] > oldestAge)
+                        {
+                            oldest = p.whoAmI;
+                            oldestAge = p.ai[1];
+                        }
+                    }
+                }
+                if (count > 1 && oldest >= 0)
+                {
+                    Main.projectile[oldest].ai[1] = 36000f;
+                    Main.projectile[oldest].netUpdate = true;
+                }
+            }
+        }
+    }
+
+    public class LegacyWhiteBoltAuraBlah : LegacyWhiteBoltAura
+    {
+        protected override bool Rainbow => true;
+    }
+
+    /// <summary>Goutte de pluie : invisible (traînée), traverse les blocs, 2 ennemis, 2 s (Blah : 3 s), cherche un ennemi à 200 px.</summary>
+    public class LegacyWhiterain : ModProjectile
+    {
+        public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
+        protected virtual bool Rainbow => false;
+
+        public override void SetDefaults()
+        {
+            Projectile.width = Projectile.height = 4;
+            Projectile.friendly = true;
+            Projectile.extraUpdates = Rainbow ? 2 : 1;
+            Projectile.penetrate = 2;
+            Projectile.ignoreWater = true;
+            Projectile.tileCollide = false;
+            Projectile.timeLeft = Rainbow ? 180 : 120;
+            Projectile.DamageType = DamageClass.Melee;
+        }
+
+        public override void AI()
+        {
+            if (Projectile.ai[1] == 0f)
+            {
+                Projectile.ai[1] = 1f;
+                SoundEngine.PlaySound(SoundID.Item125, Projectile.Center);
+            }
+            LegacyJudgement.Light(Projectile, Rainbow);
+            LegacyJudgement.TrailDust(Projectile, Rainbow);
+            CalamityUtils.HomeInOnNPC(Projectile, true, 200f, 12f, 20f);
+        }
+    }
+
+    public class LegacyWhiterainBlah : LegacyWhiterain
+    {
+        protected override bool Rainbow => true;
+    }
 }

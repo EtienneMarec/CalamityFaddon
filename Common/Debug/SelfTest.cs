@@ -1798,6 +1798,12 @@ namespace CalamityFandom.Common.Debug
                 && Common.Config.FandomMode.IsFull == (impaler.shoot == ModContent.ProjectileType<Content.Legacy.Projectiles.Melee.LegacyInsidiousImpaler>() && impaler.useStyle == ItemUseStyleID.Shoot)
                 && Common.Config.FandomMode.IsFull == (lacerator.shoot == ModContent.ProjectileType<Content.Legacy.Projectiles.Melee.LegacyLaceratorYoyo>()),
                 "Refontes (lot 175) : Gilded Proboscis, Insidious Impaler et Lacerator de 2.0.1.005 en Full Fandom seulement");
+            // Lot 176 (06/12) : Greatswords of Judgement et of Blah (Orderbringer) de 2.0.1.005 en Full Fandom seulement
+            Item judgement = ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Melee.GreatswordofJudgement>()];
+            Item blah = ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Melee.Orderbringer>()];
+            Expect(Common.Config.FandomMode.IsFull == (judgement.shoot == ModContent.ProjectileType<Content.Legacy.Projectiles.Melee.LegacyJudgementOrb>())
+                && Common.Config.FandomMode.IsFull == (blah.shoot == ModContent.ProjectileType<Content.Legacy.Projectiles.Melee.LegacyJudgementBlah>()),
+                "Refontes (lot 176) : Greatswords of Judgement et of Blah de 2.0.1.005 en Full Fandom seulement");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");
