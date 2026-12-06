@@ -2307,6 +2307,16 @@ Lot du 04/12 (114) : Flame Cube, Exo Box, Plague Station
       Infobulles des pages
 - [ ] Calamity++ : Whitewater (sous le nom Brackish Flask) et Duststorm in a Bottle de Calamity 2.2.2, inchangés
 
+## 183. Lot du 06/12 (158) : Slick Cane, version 2.0.1.005 en Full Fandom
+
+`/wikigive Slick Cane`
+
+- [ ] Full Fandom : canne balayée devant le joueur, touche très souvent (ignore l'invulnérabilité) ; chaque coup sur un
+      ennemi qui vaut quelque chose fait tomber des pièces (50 argent au plus par coup) ; frappe furtive : parfois 1 à 3
+      or en plus ; pas de bonus de vitesse en la tenant. Infobulle de la page. Le Bandit la vend 25 or en Hardmode
+- [ ] Calamity++ : Walking Cane de Calamity 2.2.2 (sous le nom Slick Cane, +20 % de vitesse), vendue elle aussi par le
+      Bandit 25 or en Hardmode
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (04/12) **Giant Plantera Bulb en double** : Calamity 2.2.2 en a déjà une (tuile `GiantPlanteraBulb`, 5 × 5, qui

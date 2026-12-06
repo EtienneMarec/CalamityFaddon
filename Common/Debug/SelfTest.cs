@@ -861,6 +861,8 @@ namespace CalamityFandom.Common.Debug
                 Expect(banditShop.ActiveEntries.Any(e => e.Item.type == sylvan && e.Item.shopCustomPrice == Item.buyPrice(platinum: 5)), "le Bandit vend la Sylvan Slasher (5 platine)");
                 Expect(banditShop.ActiveEntries.Any(e => e.Item.type == ModContent.ItemType<Content.Legacy.Items.Weapons.Rogue.BouncingBetty>()), "le Bandit vend la Bouncing Betty");
                 Expect(banditShop.ActiveEntries.Any(e => e.Item.type == ModContent.ItemType<Content.Legacy.Items.Weapons.Rogue.LatcherMine>()), "le Bandit vend la Latcher Mine");
+                Expect(banditShop.ActiveEntries.Any(e => e.Item.type == ModContent.ItemType<CalamityMod.Items.Weapons.Rogue.WalkingCane>() && e.Item.shopCustomPrice == Item.buyPrice(gold: 25)),
+                    "le Bandit vend la Slick Cane (25 or)");
             }
             else
                 Expect(false, "boutique du Bandit introuvable");
@@ -1705,6 +1707,10 @@ namespace CalamityFandom.Common.Debug
                 && Common.Config.FandomMode.IsFull == (duststorm.shoot == ModContent.ProjectileType<Content.Legacy.Projectiles.Rogue.LegacyDuststormBottle>())
                 && Common.Config.FandomMode.IsFull != duststorm.channel,
                 "Refontes (lot 157) : Brackish Flask et Duststorm in a Bottle (sans charge) de 2.0.1.005 en Full Fandom seulement");
+            // Lot 158 (06/12) : Slick Cane (Walking Cane) de 2.0.1.005 en Full Fandom seulement
+            Expect(Common.Config.FandomMode.IsFull == (ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Rogue.WalkingCane>()].shoot
+                    == ModContent.ProjectileType<Content.Legacy.Projectiles.Rogue.LegacySlickCane>()),
+                "Refontes (lot 158) : Slick Cane de 2.0.1.005 en Full Fandom seulement");
             // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");

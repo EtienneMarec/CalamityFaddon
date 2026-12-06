@@ -7316,6 +7316,7 @@ Projectiles: {
 		WulfrumLeechDaggerProj.DisplayName: Wulfrum Leech Dagger
 		MarniteSpearProjectile.DisplayName: Marnite Spear
 		FulgurationHalberdProj.DisplayName: Fulguration Halberd
+		LegacySlickCane.DisplayName: Slick Cane
 		ExoGladiusProj.DisplayName: Exo Gladius
 		UrchinSpearProjectile.DisplayName: Urchin Spear
 		CaliburnProj.DisplayName: Caliburn
@@ -11987,6 +11988,12 @@ CrabulonMeat: {
 }
 
 FullFandomRefontes: {
+	WalkingCane.Tooltip:
+		'''
+		Swipes a cane that steals money from enemies.
+		Stealth strikes gives a 1 in 15 chance for enemies to drop 1-3 gold coins when hit
+		'Economy at its finest'
+		'''
 	Whitewater.Tooltip:
 		'''
 		Explodes into poisonous seawater blasts

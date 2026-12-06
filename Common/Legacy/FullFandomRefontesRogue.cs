@@ -52,6 +52,9 @@ namespace CalamityFandom.Common.Legacy
     ///   Venom + Poisoned 5 s) ; frappe furtive (85 %) : une lance d'Atlantis jaillit vers le haut (Venom + Poisoned 10 s).
     /// - Wiki : Duststorm in a Bottle.txt — bouteille qui éclate en nuages de poussière ; frappe furtive : deux fois plus de
     ///   nuages, plus durables. L'arme actuelle (tenue pour charger, sans furtivité ordinaire) est neutralisée.
+    /// Lot du 06/12 (158) :
+    /// - Wiki : Slick Cane.txt — (Walking Cane dans Calamity) canne balayée qui fait tomber des pièces à chaque coup ; frappe
+    ///   furtive : 1 chance sur 15 d'y ajouter 1 à 3 or. Sans le bonus de vitesse de la Walking Cane.
     /// </summary>
     public class FullFandomRefontesRogue : GlobalItem
     {
@@ -63,7 +66,8 @@ namespace CalamityFandom.Common.Legacy
             || entity.type == ModContent.ItemType<MeteorFist>() || entity.type == ModContent.ItemType<DeepWounder>()
             || entity.type == ModContent.ItemType<CraniumSmasher>() || entity.type == ModContent.ItemType<ContaminatedBile>()
             || entity.type == ModContent.ItemType<ScourgeoftheDesert>() || entity.type == ModContent.ItemType<StormfrontRazor>()
-            || entity.type == ModContent.ItemType<Whitewater>() || entity.type == ModContent.ItemType<DuststormInABottle>());
+            || entity.type == ModContent.ItemType<Whitewater>() || entity.type == ModContent.ItemType<DuststormInABottle>()
+            || entity.type == ModContent.ItemType<WalkingCane>());
 
         /// <summary>Multiplicateurs furtifs de 2.0.1.005 (dégâts, vitesse).</summary>
         private static (float damage, float velocity) OldStealth(int type)
@@ -146,6 +150,12 @@ namespace CalamityFandom.Common.Legacy
                 item.shoot = ModContent.ProjectileType<LegacyDuststormBottle>();
                 item.channel = false;
             }
+            else if (item.type == ModContent.ItemType<WalkingCane>())
+            {
+                item.shoot = ModContent.ProjectileType<LegacySlickCane>();
+                item.useStyle = Terraria.ID.ItemUseStyleID.Swing;
+                item.shootSpeed = 22f;
+            }
         }
 
         // Autant de boomerangs en vol que d'exemplaires dans la pile
@@ -203,6 +213,8 @@ namespace CalamityFandom.Common.Legacy
                 ai1 = 4f;
             else if (item.type == ModContent.ItemType<StormfrontRazor>())
                 ai1 = stealth ? 10f : 1f;
+            else if (item.type == ModContent.ItemType<WalkingCane>())
+                ai0 = Main.rand.NextFloat() * item.shootSpeed * 0.75f * player.direction; // amplitude du balayage
             int shoot = item.shoot;
             if (item.type == ModContent.ItemType<CraniumSmasher>())
             {
@@ -240,9 +252,16 @@ namespace CalamityFandom.Common.Legacy
     /// en 2.0.1.005 ; on efface le clic droit lu par Calamity (PreUpdate) avant l'utilisation de l'objet (HoldItem).
     /// Duststorm in a Bottle : l'arme actuelle remet la furtivité à zéro (HoldItem) tant que son projectile tenu n'existe pas ;
     /// on compte une bouteille pour ce test (le compte est refait à chaque mise à jour du joueur).
+    /// Slick Cane : pas de bonus de vitesse (+20 % de Calamity quand on tient la Walking Cane, retiré après lui).
     /// </summary>
     public class FullFandomRefontesRoguePlayer : ModPlayer
     {
+        public override void PostUpdateMiscEffects()
+        {
+            if (FandomMode.IsFull && Player.HeldItem.type == ModContent.ItemType<WalkingCane>())
+                Player.moveSpeed -= WalkingCane.MoveSpeedBoost;
+        }
+
         public override bool PreItemCheck()
         {
             if (FandomMode.IsFull && Player.HeldItem.type == ModContent.ItemType<MoltenAmputator>())

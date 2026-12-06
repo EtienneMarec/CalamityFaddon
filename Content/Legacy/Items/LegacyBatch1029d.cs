@@ -157,7 +157,8 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Rogue
 
     /// <summary>
     /// Objets portés vendus par le Bandit (pages des objets) : Sylvan Slasher après Providence (5 platine), Bouncing Betty
-    /// et Latcher Mine après un boss mécanique (4 et 3 argent, leur prix).
+    /// et Latcher Mine après un boss mécanique (4 et 3 argent, leur prix). Slick Cane (Walking Cane de Calamity, page du
+    /// Bandit, lot 158) : 25 or en Hardmode, dans les deux modes.
     /// </summary>
     public class LegacyBanditShop : GlobalNPC
     {
@@ -169,6 +170,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Rogue
                 CalamityMod.CalamityConditions.DownedProvidence);
             shop.Add(ModContent.ItemType<BouncingBetty>(), Condition.DownedMechBossAny);
             shop.Add(ModContent.ItemType<LatcherMine>(), Condition.DownedMechBossAny);
+            shop.Add(new Item(ModContent.ItemType<CalamityMod.Items.Weapons.Rogue.WalkingCane>()) { shopCustomPrice = Item.buyPrice(gold: 25) }, Condition.Hardmode);
         }
     }
 }

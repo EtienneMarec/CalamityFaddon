@@ -1917,4 +1917,90 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
                 Projectile.alpha = Math.Max(80, Projectile.alpha - 30);
         }
     }
+
+    /// <summary>
+    /// Slick Cane (SlickCaneProjectile de 2.0.1.005 ; l'arme est devenue la Walking Cane) : canne balayée devant le joueur
+    /// (lance « Ghastly Glaive » de Calamity), ignore les temps d'invulnérabilité ; chaque coup fait tomber des pièces selon
+    /// la valeur de l'ennemi (1/15 à 1/35, 50 argent au plus) ; frappe furtive : 1 chance sur 15 d'y ajouter 1 à 3 or.
+    /// Sprites de 2.0.1.005.
+    /// </summary>
+    public class LegacySlickCane : CalamityMod.Projectiles.BaseProjectiles.BaseSpearProjectile
+    {
+        public override string Texture => "CalamityFandom/Content/Legacy/Projectiles/Rogue/LegacySlickCane";
+        public override SpearType SpearAiType => SpearType.GhastlyGlaiveSpear;
+        public override float TravelSpeed => 8f;
+
+        public override void SetDefaults()
+        {
+            Projectile.width = 42;
+            Projectile.height = 36;
+            Projectile.DamageType = ModContent.GetInstance<RogueDamageClass>();
+            Projectile.timeLeft = 90;
+            Projectile.friendly = true;
+            Projectile.tileCollide = false;
+            Projectile.ignoreWater = true;
+            Projectile.penetrate = -1;
+            Projectile.ownerHitCheck = true;
+            Projectile.hide = true;
+            Projectile.usesLocalNPCImmunity = true;
+            Projectile.localNPCHitCooldown = 2;
+            Projectile.alpha = 180;
+        }
+
+        public override bool PreDraw(ref Color lightColor)
+        {
+            Vector2 drawPosition = Projectile.Center + Vector2.UnitY * Projectile.gfxOffY - Main.screenPosition;
+            Texture2D texture = ModContent.Request<Texture2D>(Projectile.spriteDirection == -1 ? Texture + "Alt" : Texture).Value;
+            Vector2 origin = new(Projectile.spriteDirection == 1 ? texture.Width + 8f : -8f, -8f);
+            Main.EntitySpriteDraw(texture, drawPosition, null, lightColor, Projectile.rotation, origin, Projectile.scale, SpriteEffects.None, 0);
+            return false;
+        }
+
+        public override bool? Colliding(Rectangle projHitbox, Rectangle targetHitbox)
+        {
+            float angle = Projectile.rotation - MathHelper.PiOver4 * Math.Sign(Projectile.velocity.X) + (Projectile.spriteDirection == -1).ToInt() * MathHelper.Pi;
+            float collisionPoint = 0f;
+            return Collision.CheckAABBvLineCollision(targetHitbox.TopLeft(), targetHitbox.Size(), Projectile.Center, Projectile.Center + angle.ToRotationVector2() * 35f,
+                (TravelSpeed + 1f) * Projectile.scale, ref collisionPoint);
+        }
+
+        public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone)
+        {
+            if ((target.damage <= 5 && !target.boss) || Projectile.owner != Main.myPlayer || target.SpawnedFromStatue)
+                return;
+            // 50 argent au plus, sans compter la frappe furtive
+            float money = MathHelper.Clamp((int)(target.value / Main.rand.NextFloat(15f, 35f)), 0f, 5000f);
+            if (Projectile.Calamity().stealthStrike && Main.rand.NextBool(15))
+                money += Item.buyPrice(0, Main.rand.Next(1, 4), Main.rand.Next(0, 100), Main.rand.Next(0, 100));
+            DropCoins(target, ref money, 10000f, ItemID.GoldCoin, 3);
+            DropCoins(target, ref money, 100f, ItemID.SilverCoin, 3);
+            while (money > 0f)
+            {
+                int amount = (int)money;
+                if (amount > 50 && Main.rand.NextBool(5))
+                    amount /= Main.rand.Next(3) + 1;
+                if (Main.rand.NextBool(5))
+                    amount /= Main.rand.Next(4) + 1;
+                amount = Math.Max(1, amount);
+                money -= amount;
+                Item.NewItem(target.GetSource_Loot(), target.Hitbox, ItemID.CopperCoin, amount);
+            }
+        }
+
+        // Pièces d'une valeur : même découpage aléatoire que le code de 2.0.1.005
+        private static void DropCoins(NPC target, ref float money, float unit, int coin, int divisor)
+        {
+            while (money > unit)
+            {
+                int amount = (int)(money / unit);
+                if (amount > 50 && Main.rand.NextBool(5))
+                    amount /= Main.rand.Next(divisor) + 1;
+                if (Main.rand.NextBool(5))
+                    amount /= Main.rand.Next(divisor) + 1;
+                money -= unit * amount;
+                if (amount > 0)
+                    Item.NewItem(target.GetSource_Loot(), target.Hitbox, coin, amount);
+            }
+        }
+    }
 }

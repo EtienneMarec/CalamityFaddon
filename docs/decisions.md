@@ -4164,6 +4164,18 @@ multiplicateurs furtifs de 2.0.1.005 : dégâts ×0,85 (Brackish Flask), aucun (
   ModPlayer compte une bouteille en vol juste avant ce test, la furtivité se recharge donc normalement.
 - La Shock Grenade de la même liste était déjà portée (objet à part, 23/10) : rien à faire.
 
+### Lot du 06/12 (158) : Slick Cane, version 2.0.1.005 en Full Fandom (`Common/Legacy/FullFandomRefontesRogue.cs`)
+
+Même règle que le lot 151. Projectile SlickCaneProjectile porté (l'arme est devenue la Walking Cane en 2.2.2, refaite) ;
+aucun multiplicateur furtif. Pièces lâchées : valeur de l'ennemi / 15 à 35, 50 argent au plus, +1 à 3 or une fois sur
+15 en frappe furtive (code de 2.0.1.005, que résume la page).
+
+- [technique] La canne reste une lance « Ghastly Glaive » de Calamity (`BaseSpearProjectile`, toujours là) ; sprites de
+  2.0.1.005 (deux sens). Le bonus de vitesse de la Walking Cane (+20 %, ajouté par Calamity quand on la tient) est retiré
+  en Full.
+- [choix] Le Bandit la vend 25 or en Hardmode (page du Bandit) **dans les deux modes** : en Calamity++, c'est la Walking
+  Cane sous le nom du wiki (ajout, son butin de Deerclops reste).
+
 ### Antlion Bar (03/12)
 
 - [choix] La page dit « 25 Antlion Ore au Glass Kiln » mais aucun registre ne contient la recette : ajoutée à notre wiki
