@@ -72,7 +72,8 @@ def template_params(tpl):
     params = {}
     for n, part in enumerate(parts[1:], 1):
         k, eq, v = part.partition("=")
-        if eq:
+        # « {{item|X|note=...}} » positionnel : le = est dans un modèle imbriqué, pas un nom de paramètre
+        if eq and "{{" not in k and "[[" not in k:
             params[k.strip().lower()] = v.strip()
         else:
             params[str(n)] = part.strip()
@@ -100,7 +101,9 @@ def sections(text):
     parts = HEADING.split(text)
     out, seen = [("", parts[0])], Counter()
     for i in range(1, len(parts), 3):
-        name = BOLD.sub("", LINK_TEXT.sub(r"\1", parts[i + 1])).strip()
+        # titre lisible dans le bandeau : sans balises (<section begin=... />, <big>) ni guillemets, raccourci
+        name = re.sub(r"<[^>]*>", "", BOLD.sub("", LINK_TEXT.sub(r"\1", parts[i + 1]))).replace('"', "").strip()
+        name = name if len(name) <= 50 else name[:47].rstrip() + "..."
         seen[name] += 1
         out.append((name if seen[name] == 1 else f"{name} ({seen[name]})", parts[i + 2]))
     return out
@@ -125,6 +128,9 @@ def changed_parts(old, new):
                 # valeur du Fandom gardée en Full Fandom, valeur Calamity++ ajoutée : {{mode|<valeur du Fandom>|...}}
                 modes = [k for k in keys if pa.get(k) is not None and mode_first(pb.get(k, "")) == pa[k]]
                 values = [k for k in keys if k not in modes]
+                # paramètres positionnels (lignes de butin de l'infobox de PNJ) : « drops » plutôt que leur numéro
+                values = list(dict.fromkeys("drops" if k.isdigit() else k for k in values))
+                modes = list(dict.fromkeys("drops" if k.isdigit() else k for k in modes))
                 if values:
                     out.append("Infobox (" + ", ".join(values[:6]) + (", ..." if len(values) > 6 else "") + ")")
                 if modes:

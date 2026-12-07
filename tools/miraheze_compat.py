@@ -88,7 +88,26 @@ def _or(args):
     return "{{#if:" + first + "|" + first + "|" + _or(rest) + "}}"
 
 
+def _loot_mode_line(line):
+    """Ligne de butin d'infobox écrite en {{mode|Full Fandom|Calamity++}} champ par champ (Abyss Bar du Desert Scourge,
+    lue ainsi par tools/gen_loot.py) : l'infobox ne sait pas afficher {{mode}} dans un nom d'objet (noms d'images cassés).
+    Le wiki en ligne montre la version Calamity++ (mode par défaut), champs vides retirés."""
+    fields = _split_args(line.strip()[1:])
+    out = []
+    for f in fields:
+        v = f.strip()
+        if v.lower().startswith("{{mode|") and _template_end(v, 0) == len(v):
+            args = _split_args(v[2:-2])
+            v = args[2].strip() if len(args) > 2 else ""
+        if v:
+            out.append(v)
+    return "| " + "|".join(out)
+
+
 def fix_wikitext(text):
+    if "\n| {{mode|" in text or "\n|{{mode|" in text:
+        text = "\n".join(_loot_mode_line(l) if re.match(r"\|\s*\{\{mode\|", l) else l
+                          for l in text.split("\n"))
     # ParserPower : <esc>...</esc> protège | et = dans un argument ; aucun texte protégé du wiki n'en contient au premier
     # niveau (vérifié le 07/12 : Modifier/l10n, Schematic/l10n), les balises sont donc simplement retirées
     text = text.replace("<esc>", "").replace("</esc>", "")

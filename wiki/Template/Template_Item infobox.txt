@@ -206,7 +206,7 @@
 			-->{{#if:{{{velocity|}}}|<!-- 
 				--><tr><!-- 
 					--><th>[[Velocity]]</th><!-- 
-					--><td>{{#if:{{{extraupdates|}}}|{{#expr:{{{velocity|}}} * ({{{extraupdates|}}} + 1)}} <small>[[Velocity Multiplier|effective]]</small>|{{{velocity|}}}}}</td><!--  
+					--><td>{{#if:{{{extraupdates|}}}|{{#iferror:{{#expr:{{{velocity|}}} * ({{{extraupdates|}}} + 1)}}|{{{velocity|}}}<!-- valeur qui n'est pas un nombre ({{mode|5|4}}...) : vitesse effective non calculée -->|{{#expr:{{{velocity|}}} * ({{{extraupdates|}}} + 1)}} <small>[[Velocity Multiplier|effective]]</small>}}|{{{velocity|}}}}}</td><!--  
 				--></tr><!--
 			-->}}<!--  
 			-->{{#if:{{{velocitymult|}}}|<!-- 
