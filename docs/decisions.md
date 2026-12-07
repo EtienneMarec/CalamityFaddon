@@ -6152,6 +6152,10 @@ dans un monde Crimson (pages).
   nous) redirigent vers le wiki Terraria (`tgc:`, `tools/miraheze/mod_redirects.json`) ; Rogue redirige vers Spy. Page
   Weapons (`tools/gen_weapons_page.py`) : une arme sans sprite ni image exportée est listée par son nom
   (`{{item|X|mode=text}}`) plutôt qu'avec une image cassée (Bloodinator 1, Vehicle-Borne Improvised Explosive Device).
+- **[technique 07/12]** `Template:Value total` (clé de tri de la colonne de prix des tableaux DPL) : chaque champ est
+  préfixé par 0 (`0{{#invoke:String|match...}}`), sinon un prix au champ vide (`{{value|0|15|30||0|0}}`) donnait une
+  erreur `#expr` dans la cellule (Bombs, Melee weapons) ; prix absent → 0 (`#if`), `String|match` refusant une chaîne vide
+  (Elusive Feather, Dirt Clump...).
 
 ## 11. Addons (« community modifications », `reports/addons.md`) et sources de `OtherMods/`
 
