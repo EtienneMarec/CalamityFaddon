@@ -1512,7 +1512,7 @@ Boomerangs are [[weapons]] that return to the player after being thrown.
 ==== [[Pre-Hardmode]] ====
 {{itemlist
 |{{item|Blobfish Plushie}}
-|{{item|Bloodinator 1}}
+|{{item|Bloodinator 1|mode=text}}
 |{{item|Bouncing Eyeball}}
 |{{item|Bundle o' Bones}}
 |{{item|Demon Core}}
@@ -1623,7 +1623,7 @@ Boomerangs are [[weapons]] that return to the player after being thrown.
 ==== Rarity not given ====
 {{itemlist
 |{{item|Death Whistle}}
-|{{item|Vehicle-Borne Improvised Explosive Device}}
+|{{item|Vehicle-Borne Improvised Explosive Device|mode=text}}
 }}
 
 == See Also ==

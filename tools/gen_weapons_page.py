@@ -96,7 +96,10 @@ def first_sentence(title):
 def main():
     index = json.load(open(os.path.join(ROOT, "data", "wiki_index.json"), encoding="utf-8"))
     groups = defaultdict(lambda: defaultdict(list))  # (classe, type) -> stade -> [noms]
-    count = 0
+    # images du wiki en ligne (sprites du mod compris, tools/miraheze_export.py) : une page sans sprite du Fandom peut en avoir une
+    path = os.path.join(ROOT, "miraheze", "files.json")
+    exported = json.load(open(path, encoding="utf-8")) if os.path.exists(path) else {}
+    count, no_sprite = 0, set()  # pages sans sprite (Bloodinator 1...) : nom seul, pas d'image rouge
     for page in index.values():
         f = page.get("fields") or {}
         if page.get("kind") != "content" or not f.get("type", "").strip().lower().startswith("weapon"):
@@ -110,6 +113,8 @@ def main():
         kinds = sorted(dict((c[0], c) for c in CLASSES)[cls][2], key=lambda k: k[0] == "Swords")
         kind = next((label for cat, _, label in kinds if cat in cats), None)
         groups[(cls, kind or OTHER[cls])][stage_of(f.get("rare"))].append(title)
+        if not page.get("sprite") and f"File:{title}.png" not in exported:
+            no_sprite.add(title)
         count += 1
 
     old = open(OUT, encoding="utf-8").read() if os.path.exists(OUT) else ""
@@ -137,7 +142,7 @@ def main():
                     continue
                 lines.append(f"==== {heading} ====")
                 lines.append("{{itemlist")
-                lines += [f"|{{{{item|{n}}}}}" for n in names]
+                lines += [f"|{{{{item|{n}|mode=text}}}}" if n in no_sprite else f"|{{{{item|{n}}}}}" for n in names]
                 lines.append("}}")
                 lines.append("")
     lines += ["== See Also ==", "*[[tgc:Weapons|Weapons]] on the vanilla wiki.", "", "{{Master Template Weapons}}",

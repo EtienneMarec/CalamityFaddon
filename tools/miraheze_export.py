@@ -338,10 +338,10 @@ def build():
     n = 0
     for src, dst in json.load(open(os.path.join(OVERLAY, "mod_redirects.json"), encoding="utf-8")).items():
         # « File:X.png » -> image de Terraria que l'objet emprunte en jeu (texture de la Featherfall Potion...)
-        if not src.startswith("_") and src not in out and src not in files and (dst in out or dst in files):
+        if not src.startswith("_") and src not in out and src not in files and (dst in out or dst in files or dst.startswith("tgc:")):
             out[src] = "#REDIRECT [[" + dst + "]]"
             n += 1
-        elif not src.startswith("_") and dst not in out and dst not in files:
+        elif not src.startswith("_") and dst not in out and dst not in files and not dst.startswith("tgc:"):
             print("  redirection du mod vers une page absente :", src, "->", dst)
     print(f"Redirections des noms du mod : {n}")
     # Miraheze refuse d'envoyer un fichier dont le nom contient « .exe » (Baby Skeletron Head.exe.png...) : fichier envoyé
