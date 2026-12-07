@@ -18,28 +18,41 @@ local function cargoLoadRows()
 		end
 		return v
 	end
+	-- champs d'ingrédients (normalisés, triés) calculés seulement si une requête les lit : une page qui appelle
+	-- {{recipes/extract}} 80 fois (Crafting materials) dépassait sinon le temps alloué aux scripts
+	local lazy = {
+		__index = function(row, key)
+			if key ~= 'ingredients' and key ~= 'ings' and key ~= 'args' then
+				return nil
+			end
+			local ingredients = {}
+			for j, pair in ipairs(row._raw.ings) do
+				ingredients[j] = {ex(pair[1]), ex(pair[2])}
+			end
+			local serialized = ''
+			for _, v in ipairs(ingredients) do
+				serialized = serialized .. '^' .. v[1] .. '‡' .. v[2]
+			end
+			local sorted = {}
+			for j, v in ipairs(ingredients) do
+				sorted[j] = v
+			end
+			table.sort(sorted, function(a, b) return a[1] < b[1] end)
+			local list, full = {}, ''
+			for _, v in ipairs(sorted) do
+				local s = normalize(v[1])
+				list[#list + 1] = s
+				full = full .. '^' .. s .. v[2]
+			end
+			rawset(row, 'ingredients', list)
+			rawset(row, 'ings', mw.ustring.sub(full, 2))
+			rawset(row, 'args', mw.ustring.sub(serialized, 2))
+			return rawget(row, key)
+		end
+	}
 	cargoRows = {}
 	for i, r in ipairs(mw.loadData('Module:Recipes/data')) do
-		local ingredients = {}
-		for j, pair in ipairs(r.ings) do
-			ingredients[j] = {ex(pair[1]), ex(pair[2])}
-		end
-		local serialized = ''
-		for _, v in ipairs(ingredients) do
-			serialized = serialized .. '^' .. v[1] .. '‡' .. v[2]
-		end
-		local sorted = {}
-		for j, v in ipairs(ingredients) do
-			sorted[j] = v
-		end
-		table.sort(sorted, function(a, b) return a[1] < b[1] end)
-		local list, full = {}, ''
-		for _, v in ipairs(sorted) do
-			local s = normalize(v[1])
-			list[#list + 1] = s
-			full = full .. '^' .. s .. v[2]
-		end
-		cargoRows[i] = {
+		cargoRows[i] = setmetatable({
 			-- comme Cargo : chaînes vides pour les champs texte vides, nil (NULL) pour historical
 			result = ex(r.result),
 			resultimage = ex(r.image),
@@ -47,11 +60,9 @@ local function cargoLoadRows()
 			amount = ex(r.amount),
 			historical = r.historical and '1' or nil,
 			station = normalizeStation(ex(r.station)),
-			ingredients = list,
-			ings = mw.ustring.sub(full, 2),
-			args = mw.ustring.sub(serialized, 2),
+			_raw = r,
 			_i = i,
-		}
+		}, lazy)
 	end
 	return cargoRows
 end
