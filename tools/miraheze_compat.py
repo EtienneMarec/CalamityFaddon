@@ -170,6 +170,16 @@ def _lua(s):
     return '"' + s.replace("\\", "\\\\").replace('"', '\\"').replace("\n", "\\n").replace("\r", "") + '"'
 
 
+def _mode_value(v):
+    """« {{mode|Full Fandom|Calamity++}} » -> une seule valeur pour Module:Recipes/data (un nom d'objet, pas du HTML) :
+    celle de Calamity++ (mode par défaut), ou celle du Full Fandom si la recette n'existe qu'en Full Fandom."""
+    v = v.strip()
+    if v.lower().startswith("{{mode|") and _template_end(v, 0) == len(v):
+        args = [a.strip() for a in _split_args(v[2:-2])] + ["", ""]
+        return args[2] or args[1]
+    return v
+
+
 def recipes_data(wiki_main):
     """Module:Recipes/data : un enregistrement par {{recipes/register}} des pages Recipes_*_register, dans l'ordre."""
     lines = ["-- Généré par tools/miraheze_compat.py depuis les pages Recipes_*_register (ne pas modifier à la main).",
@@ -180,6 +190,8 @@ def recipes_data(wiki_main):
         text = re.sub(r"<!--.*?-->", "", text, flags=re.S)
         for m in REGISTER.finditer(text):
             positional, named = split_all(extract_template(text, m.start()))
+            positional = [_mode_value(x) for x in positional]
+            named = {k: _mode_value(v) for k, v in named.items()}
             if len(positional) % 2:
                 positional.append("")
             ings = ", ".join("{" + _lua(positional[i]) + ", " + _lua(positional[i + 1]) + "}"
