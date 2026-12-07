@@ -6084,6 +6084,15 @@ dans un monde Crimson (pages).
   sur le Fandom : l'ancien titre y est la redirection). Les anciens titres redirigent (`fandom_dump_extra/lost_pages.json`).
   Effet en jeu : aucun (noms résolus sans tenir compte de la casse) ; données régénérées sous les bons titres. Le
   sprite de la page Bohldohr, introuvable sous « BOHLDOHR.png », s'affiche désormais.
+- **[technique 07/12]** Valeurs `{{mode|a|b}}` dans les modèles (`wiki/`) : l'infobox d'objet et les 17 modèles de
+  lignes DPL (`*_dpl.txt` : Spy weapons, Melee weapons...) ne calculent plus la vitesse effective d'une valeur qui n'est
+  pas un nombre, et la trient comme 0 (`data-sort-value`), au lieu d'afficher « Expression error » et de casser le
+  tableau (Meteor Fist sur Bombs). Même règle que Kb/Knockback/Use time (06/12).
+- **[technique 07/12]** Wiki Miraheze (export seulement, `wiki/` inchangé) : la ligne de butin du Desert Scourge écrite en
+  `{{mode}}` champ par champ (lue ainsi par `tools/gen_loot.py`) s'affiche sous sa forme Calamity++ ; un résultat ou
+  ingrédient de recette en `{{mode}}` (Delicious Worm, Death Candle, Canopic Jar) prend une seule valeur dans
+  `Module:Recipes/data` (Calamity++, ou Full Fandom si la recette n'existe qu'en Full Fandom). Les objets du mod sans
+  image sur le Fandom prennent leur texture du mod, ou redirigent vers l'image de Terraria qu'ils empruntent.
 - **[technique 07/12]** Les 3 images du Fandom au nom entre guillemets (`AAMG "Disperse".png`...) sont gardées dans
   `fandom_sprites/` avec des guillemets pleine chasse (＂), seuls acceptés par Windows ; l'export remet les vrais.
 - **[choix]** Un `{{mode}}` sur une page passe avant les règles automatiques des stats.

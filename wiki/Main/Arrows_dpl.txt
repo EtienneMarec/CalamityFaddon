@@ -6,9 +6,9 @@ Bullets
 {{!}}-
 {{!}} {{item|{{{name|{{{%PAGE%}}}}}}|image={{{name|{{{%PAGE%}}}}}}.png}}
 {{!}} align=center {{!}} '''{{{damage|0}}}'''
-{{!}} align=center {{!}} {{#if:{{{extraupdates|}}}|{{#expr:{{{velocity|}}}*({{{extraupdates|}}}+1)}}|{{{velocity|0}}}}}
+{{!}} align=center {{!}} {{#if:{{{extraupdates|}}}|{{#iferror:{{#expr:{{{velocity|}}}*({{{extraupdates|}}}+1)}}|{{{velocity|}}}|{{#expr:{{{velocity|}}}*({{{extraupdates|}}}+1)}}}}|{{{velocity|0}}}}}
 {{!}} align=center {{!}} {{{velocitymult|1}}}
-{{!}} data-sort-value={{{knockback|0}}} align=center style="line-height:15px" {{!}} {{{knockback|0}}} <br/> <small>({{knockback|{{{knockback|0}}}}})</small>
+{{!}} data-sort-value={{#iferror:{{#expr:{{{knockback|0}}}}}|0|{{{knockback|0}}}}} align=center style="line-height:15px" {{!}} {{{knockback|0}}} <br/> <small>({{knockback|{{{knockback|0}}}}})</small>
 {{!}} {{rare|{{{rare|0}}}|sort=yes}}
 {{!}} align=center {{!}} {{{{{hardmode|no}}}}}
 {{!}} align=center {{!}} {{{{{postml|no}}}}}

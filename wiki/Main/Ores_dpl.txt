@@ -3,7 +3,7 @@
 {{!}} style="text-align:left;" {{!}} {{item|mode=table|{{{name|{{{%PAGE%}}}}}}|link={{{%PAGE%}}}|image={{#ifeq:{{{noimagetransclude|}}}|yes|{{{name|{{{%PAGE%}}}}}}.png|{{{imagealt|{{{image|{{{name|{{{%PAGE%}}}}}}.png}}}}}}}}}}
 {{!}} {{rare|{{{rare|0}}}|sort=yes}}
 {{!}} data-sort-value={{value total|{{{sell|}}}}} {{!}} {{{sell|}}}
-{{!}} data-sort-value={{{value|0}}} {{!}} {{{value|{{na}}}}}
+{{!}} data-sort-value={{#iferror:{{#expr:{{{value|0}}}}}|0|{{{value|0}}}}} {{!}} {{{value|{{na}}}}}
 {{!}}-
 }}
 </includeonly>

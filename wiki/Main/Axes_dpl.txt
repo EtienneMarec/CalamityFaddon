@@ -7,9 +7,9 @@
 {{!}} align=center {{!}} {{{pick|0}}}%
 {{!}} align=center {{!}} '''{{{damage|0}}}'''
 {{!}} align=center {{!}} {{{bonus|{{na}}}}}
-{{!}} data-sort-value={{{use|0}}} align=center style="line-height:15px" {{!}} {{{use|0}}} <br/> <small>({{use time|{{{use|0}}}}})</small>
+{{!}} data-sort-value={{#iferror:{{#expr:{{{use|0}}}}}|0|{{{use|0}}}}} align=center style="line-height:15px" {{!}} {{{use|0}}} <br/> <small>({{use time|{{{use|0}}}}})</small>
 {{!}} align=center style="line-height:15px" {{!}} {{{toolspeed|0}}}
-{{!}} data-sort-value={{{knockback|0}}} align=center style="line-height:15px" {{!}} {{{knockback|0}}} <br/> <small>({{knockback|{{{knockback|0}}}}})</small>
+{{!}} data-sort-value={{#iferror:{{#expr:{{{knockback|0}}}}}|0|{{{knockback|0}}}}} align=center style="line-height:15px" {{!}} {{{knockback|0}}} <br/> <small>({{knockback|{{{knockback|0}}}}})</small>
 {{!}} align=center {{!}} {{{{{auto|no}}}}}
 {{!}} {{rare|{{{rare|0}}}|sort=yes}}
 {{!}} align=right data-sort-value={{value total|{{{sell|}}}}} {{!}} {{{sell|}}}
