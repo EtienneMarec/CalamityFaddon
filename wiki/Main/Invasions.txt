@@ -2,7 +2,7 @@ The Calamity Mod adds new drops and mechanics to existing vanilla invasions, as 
 
 ==Blood Moon==
 [[File:Blood Relic.png|right|link=Blood Relic]]
-[[tgc:Blood Moon|Blood Moon]]s can be summoned using the [[Blood Relic]]. All enemies during blood moons have a chance to drop [[Blood Orb]]s, which are used as an alternative method to craft all vanilla [[potion]]s as well as most of Calamity's. A blood moon must be active in order for the [[Drunk Princess]] to sell the [[Bloody Mary]] and for it to grant its beneficial effects. Killing the [[Lunatic Cultist]] during this invasion causes it to drop a unique [[Lore|Lore item]].
+[[tgc:Blood Moon|Blood Moon]]s can be summoned using the [[Blood Relic]]. All enemies during blood moons have a chance to drop [[Blood Orb]]s, which are used as an alternative method to craft all vanilla [[potion]]s as well as most of Calamity's. A blood moon must be active in order for the [[Drunk Princess]] to sell the [[Bloody Mary]] and for it to grant its beneficial effects. Killing the [[Lunatic Cultist]] during this invasion causes it to drop a unique [[Lore items|Lore item]].
 {{biome
 |name=Blood Moon
 |monsters=
@@ -248,7 +248,7 @@ The Boss Rush is a special invasion activated by using [[Terminus]], an item obt
 [[File:Awakening.png|right|link=Awakening]]
 {{dablink|Main article: [[Ultimate Boss Rush]]}}
 
-The Ultimate Boss Rush is a special invasion activated by left-clicking with the [[Lore items|Awakening]] lore item. During the invasion, all new bosses will spawn in a unique sequence, each with their own unique behaviors and extreme stats.
+The Ultimate Boss Rush is a special invasion activated by left-clicking with the [[Awakening]] lore item. During the invasion, all new bosses will spawn in a unique sequence, each with their own unique behaviors and extreme stats.
 {{biome
 |name=Boss Rush
 |drop=

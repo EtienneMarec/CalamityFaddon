@@ -134,6 +134,10 @@ Icône d'onglet (ManageWiki, `$wgFavicon`, 07/12) : `wiki_sprites_custom/Calamit
   Pas de bandeau : redirections, changelogs, sous-pages, homonymies, listes, catégories de recettes.
   **[validé 07/12]** Page sans infobox = `todo` par défaut ; les exceptions (listes et mécaniques de Calamity → `game`,
   contenu du mod → `done`, pages méta ou historiques → pas de bandeau) et toute correction : `tools/miraheze/status_overrides.json`.
+  Pages qu'aucune classe ne relie au code : ce que le mod change (`changes`) et ce qui manque (`partial`) s'écrivent à la
+  main dans `tools/miraheze/page_notes.json` (07/12). Les listes et mécaniques `game` de `status_overrides.json` disent
+  que leurs détails n'ont pas tous été comparés au jeu (`overview`). Pages `history` et contenu de Calamity inchangé :
+  lien vers la page du wiki officiel (`wikigg`, d'après `wikigg_dump/` de `tools/fetch_wikigg.py`, local).
 - **Contenu pas fait dans les pages** : tout lien vers une page `todo` (ou une redirection vers elle) est en gris-bleu
   pointillé, couleur distincte de l'orange des liens normaux (sélecteurs générés à la fin de `MediaWiki:Common.css`) ; le bandeau d'une page faite compte ses liens vers
   du contenu à faire (catégorie « Faddon: partly done »). Pour une partie de texte qui n'est pas un lien :
@@ -143,7 +147,8 @@ Icône d'onglet (ManageWiki, `$wgFavicon`, 07/12) : `wiki_sprites_custom/Calamit
   l'infobox lue) ; image d'un objet du mod sans image sur le Fandom = sa texture dans `Content/` (nom de l'objet si le
   commentaire est « Wiki : Page de groupe.txt (Nom) ») ou redirection vers l'image de Terraria qu'il emprunte
   (`File:` dans `tools/miraheze/mod_redirects.json`) ; `{{mode}}` dans une ligne de butin d'infobox ou une recette :
-  valeur Calamity++ (`tools/miraheze_compat.py`). `python tools/miraheze_sync.py present` vérifie que toutes les pages
+  valeur Calamity++ (`tools/miraheze_compat.py`) ; lien « X coverings » absent (vandalisme de « armor ») → « X armor »
+  (notre page, sinon le wiki Terraria), image « X coverings.png » → « X armor.png ». `python tools/miraheze_sync.py present` vérifie que toutes les pages
   et tous les fichiers de l'export sont en ligne.
 - **Attribution** (licence CC BY-SA du Fandom) : `{{Fandom source|Titre}}` en bas de chaque page reprise (dans
   `<noinclude>` pour les modèles, en commentaire pour les modules Lua et le CSS/JS) ; `{{Fandom file}}` sur les images.

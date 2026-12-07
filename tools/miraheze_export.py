@@ -67,7 +67,9 @@ def norm(title):
 
 
 def project_rename(text):
-    return text.replace(OLD_PROJECT + ":", NEW_PROJECT + ":").replace(OLD_PROJECT + " talk:", NEW_PROJECT + " talk:")
+    # forme à soulignés aussi : wgPageName du Recipe Finder dans MediaWiki:Common.js (« Calamity_Mod_Wiki:Recipe_Finder »)
+    text = text.replace(OLD_PROJECT + ":", NEW_PROJECT + ":").replace(OLD_PROJECT + " talk:", NEW_PROJECT + " talk:")
+    return text.replace(OLD_PROJECT.replace(" ", "_") + ":", NEW_PROJECT.replace(" ", "_") + ":")
 
 
 def fandom_original(rel):
@@ -113,6 +115,26 @@ TPL_LINK = re.compile(r"\{\{\s*(?:item|npc|buff|enemy)\s*\|\s*([^|}\n]+)", re.I)
 
 VANILLA = set()
 OVERRIDES = {}
+PAGE_NOTES = {}  # tools/miraheze/page_notes.json : titre -> {changes, partial} notés à la main
+WIKIGG = {}  # titre du wiki officiel (calamitymod.wiki.gg) -> titre de sa page, redirections suivies
+
+
+def wikigg_title(title):
+    """Titre de la page du wiki officiel pour ce titre (même titre ou redirection), sinon None. Vide si wikigg_dump/
+    (local, tools/fetch_wikigg.py) n'a pas été téléchargé."""
+    if not WIKIGG:
+        folder = os.path.join(ROOT, "wikigg_dump")
+        if not os.path.exists(os.path.join(folder, "index.json")):
+            WIKIGG[None] = None
+            return None
+        for t in json.load(open(os.path.join(folder, "index.json"), encoding="utf-8")):
+            WIKIGG[t] = t
+        redirects = json.load(open(os.path.join(folder, "redirects.json"), encoding="utf-8"))
+        for src, dst in redirects.items():
+            dst = dst.split("#")[0]
+            if dst in WIKIGG and src not in WIKIGG:
+                WIKIGG[src] = dst
+    return WIKIGG.get(title)
 STRUCTURAL_CATEGORIES = {"Recipes", "Crafting trees", "DPL", "Formatting templates", "Calamity Mod Wiki"}
 
 
@@ -148,13 +170,17 @@ def build():
     VANILLA.update(n for names in vanilla.values() for n in names)
     OVERRIDES.update({k: v for k, v in json.load(open(os.path.join(OVERLAY, "status_overrides.json"), encoding="utf-8")).items()
                       if not k.startswith("_")})
+    PAGE_NOTES.update({k: v for k, v in json.load(open(os.path.join(OVERLAY, "page_notes.json"), encoding="utf-8")).items()
+                       if not k.startswith("_")})
     pages = load_pages()
     titles = {norm(t): t for t in pages}
     redirects = {}
+    aliases_of = {}  # cible -> titres qui redirigent vers elle (lien vers le wiki officiel)
     for t, p in pages.items():
         m = REDIRECT.match(p["text"])
         if m:
             redirects[norm(t)] = norm(m.group(1))
+            aliases_of.setdefault(norm(m.group(1)), set()).add(t)
 
     def resolve(target):
         t = norm(target)
@@ -199,6 +225,24 @@ def build():
                 d["changes"] = ", ".join(changes[t])
         if st in ("done", "game", "generic", "terraria") and t in partial:
             d["partial"] = 1
+        # Listes et mécaniques classées « dans le jeu » à la main (status_overrides.json) : rien ne relie leur contenu
+        # au code, le bandeau ne dit pas « comme la page le décrit » (overview) ; écarts connus et changements du mod
+        # notés à la main (page_notes.json, 07/12 : Lore, Mod Calls)
+        if st == "game" and t in OVERRIDES and origin == "calamity":
+            d["overview"] = 1
+        note = PAGE_NOTES.get(t, {})
+        if note.get("changes"):
+            d.pop("overview", None)
+            d["origin"], d["changes"] = "modified", note["changes"]
+        if note.get("partial"):
+            d["partial"] = note["partial"]
+        # Lien vers le wiki officiel (07/12) : pages gardées pour l'histoire et contenu de Calamity que le mod ne change
+        # pas (même titre, ou redirection, sur calamitymod.wiki.gg ; wikigg_dump/ de tools/fetch_wikigg.py)
+        if st == "history" or d.get("origin") == "calamity":
+            # titre de la page, sinon une redirection vers elle (The Fabricational Quartet <- Exo Mechs)
+            gg = next((wikigg_title(x) for x in [t] + sorted(aliases_of.get(norm(t), [])) if wikigg_title(x)), None)
+            if gg:
+                d["wikigg"] = gg
         if st in ("done", "game", "generic") and t in untested:
             d["untested"] = 1
         if t in todo_links:
@@ -344,6 +388,7 @@ def build():
         elif not src.startswith("_") and dst not in out and dst not in files and not dst.startswith("tgc:"):
             print("  redirection du mod vers une page absente :", src, "->", dst)
     print(f"Redirections des noms du mod : {n}")
+    print(f"Ensembles « X coverings » (vandalisme de « armor ») : {coverings_redirects(out, files)}")
     # Miraheze refuse d'envoyer un fichier dont le nom contient « .exe » (Baby Skeletron Head.exe.png...) : fichier envoyé
     # sans le point, et l'ancien titre redirige vers lui (les modèles qui calculent le nom de l'image continuent de marcher)
     for title in [t for t in files if ".exe." in t.lower()]:
@@ -354,6 +399,46 @@ def build():
     print(f"Doubles redirections raccourcies : {fix_double_redirects(out)}")
     print(f"Modèles DPL « .default » vides : {dpl_defaults(out)}")
     write(out, files, counts, todo_links, no_attrib)
+
+
+COVERINGS_LINK = re.compile(r"\[\[\s*([^\]|#:{}]+?\s+[Cc]overings)\s*[|\]]")
+COVERINGS_FILE = re.compile(r"([^\[\]|=:{}\n]+?\s+[Cc]overings((?:\s+(?:female|male))?)\.(png|gif))")
+
+
+def coverings_redirects(out, files):
+    """Le Fandom a remplacé « armor » par « coverings » partout (Coverings : « Meteor coverings », « File:Meteor
+    coverings.png ») : un lien ou une image « X coverings » absent redirige vers « X armor » (notre page, sinon celle du
+    wiki Terraria pour un ensemble de Terraria) et vers l'image « X armor.png ». Nombre de redirections créées."""
+    lower = {t.lower(): t for t in out}
+    flower = {t.lower(): t for t in files}
+    vanilla_prefixes = {n.rsplit(" ", 1)[0].lower() for n in VANILLA if " " in n}
+    n = 0
+    texts = [v for v in out.values() if not REDIRECT.match(v)]
+    for text in texts:
+        for src in COVERINGS_LINK.findall(text):
+            src = norm(src)
+            if src in out:
+                continue
+            base = src[:-len("coverings")].strip()
+            # homonyme à la casse près (« Statigel Coverings » existe, le lien dit « Statigel coverings »)
+            dst = lower.get(src.lower()) or lower.get((base + " armor").lower())
+            if not dst and base.lower() in vanilla_prefixes:
+                dst = "tgc:" + base + " armor"
+            if dst:
+                out[src] = "#REDIRECT [[" + dst + "]]"
+                lower[src.lower()] = src
+                n += 1
+        for name, gender, ext in COVERINGS_FILE.findall(text):
+            src = "File:" + norm(name.strip())
+            if src in files or src in out or src.lower() in flower:
+                continue
+            base = name.strip()[:-len(f"coverings{gender}.{ext}")].strip()
+            dst = flower.get(f"file:{base} armor{gender}.{ext}".lower()) or flower.get(f"file:{base} armor.{ext}".lower())
+            if dst:
+                out[src] = "#REDIRECT [[" + dst + "]]"
+                flower[src.lower()] = src
+                n += 1
+    return n
 
 
 def dpl_defaults(out):

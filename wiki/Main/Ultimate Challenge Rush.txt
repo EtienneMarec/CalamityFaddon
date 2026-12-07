@@ -4,7 +4,7 @@
 
 |{{float file box|[[File:The Calamity Eye.png|100px]]|The eye that appears in the background}}
 
-}}The '''Ultimate Boss Rush''' is a special Epilogue [[Events|event]] acting as the "second tier" of the [[Boss Rush]] that is activated by left-clicking with the [[Lore items|Awakening]] lore item and can only be done so after defeating [[The Fallen Ascended Master, Xeroc]], [[The Unimaginable Deity, Yald'xoroath]], and [[The Avatar Of Emptiness, Umbrus]]. The Boss Rush can also be deactivated at any time by using the [[Lore items|Awakening]] lore item again. Unlike the normal Boss Rush, the event features new bosses never fought before. The bosses summoned have extremely high HP and damage and use attacks and gimmicks that are more difficult to track than even those of the [[Superbosses]]. The event punctuates with the sole boss of Tier 6: [[Earthrending Universemover, XO-182 Andromeda Prime]].
+}}The '''Ultimate Boss Rush''' is a special Epilogue [[Events|event]] acting as the "second tier" of the [[Boss Rush]] that is activated by left-clicking with the [[Awakening]] lore item and can only be done so after defeating [[The Fallen Ascended Master, Xeroc]], [[The Unimaginable Deity, Yald'xoroath]], and [[The Avatar Of Emptiness, Umbrus]]. The Boss Rush can also be deactivated at any time by using the [[Awakening]] lore item again. Unlike the normal Boss Rush, the event features new bosses never fought before. The bosses summoned have extremely high HP and damage and use attacks and gimmicks that are more difficult to track than even those of the [[Superbosses]]. The event punctuates with the sole boss of Tier 6: [[Earthrending Universemover, XO-182 Andromeda Prime]].
 
 Defeating the Boss Rush rewards the player with the [[Otherworldly Log]].
 

@@ -1940,7 +1940,7 @@ Some [[NPC|town NPC]]s sell boss or event summoning items after that boss or eve
 
 ==See Also==
 *[[tgc:Bosses|Bosses]] on the vanilla wiki.
-*The [[Lore#Lore Items|lore]] associated with these bosses.
+*The [[Lore items|lore]] associated with these bosses.
 *[[Boss Rush]]
 {{Master Template Characters
 | show-main = yes

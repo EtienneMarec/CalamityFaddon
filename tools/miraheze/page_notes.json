@@ -1,0 +1,14 @@
+{
+  "_doc": "Bandeau {{Faddon status}} : notes écrites à la main pour les pages qu'aucune classe ne relie au code (listes, mécaniques). 'changes' : ce que le mod change pour suivre la page (bandeau « From the Calamity Mod, changed »). 'partial' : ce que la page décrit et qui n'est pas (ou plus) dans le jeu (« Partly done »). Lu par tools/miraheze_export.py.",
+  "Lore": {
+    "changes": "lore item names and texts from the Lore items table",
+    "partial": "the canon story is not told in the game; the item tooltips of the Item Tooltips section are not applied"
+  },
+  "Lore items": {
+    "changes": "names and texts from this table; The Eater of Ireland and Awakening keep the Calamity Mod's text",
+    "partial": "lore items of bosses that are not in the mod yet"
+  },
+  "Vanilla item recipes": {
+    "changes": "the recipes of this page are applied in game (added, or replacing a vanilla recipe that shares an ingredient)"
+  }
+}

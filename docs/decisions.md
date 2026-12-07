@@ -89,10 +89,18 @@ Une page corrigée ou créée l'est directement dans `wiki/` (notre wiki, `docs/
   modes, puis le glossaire (Meatmetal Sans) : The Desert Scourge, Old Duke, Jungle Dragon, Yharon... Quand Calamity a
   réécrit le lore sous un autre nom ([LegacyName]), l'objet reprend le nom de 2022 : The Archmage → Cryogen, Requiem → Moon
   Lord, Prelude → Lunatic Cultist, Azafure → Brimstone Crag, The Abyss → The Ocean, Blood Moon → The Red Moon, Ceaseless
-  Void → The Sentinels of the Devourer (le lore commun des trois sentinelles en 2022). Le texte reste celui de Calamity.
-  Objets de lore absents du tableau (Signus, Storm Weaver, Empress of Light, Queen Slime, Awakening, Cynosure) : masqués
-  en Full Fandom. Les lignes vandalisées « The Eater of Ireland » / « The Destroyer of Ireland » (paroles de chanson à la
-  place du texte) ne renomment rien : les redirections « The Eater of Worlds (Lore) » / « The Destroyer (Lore) » existent.
+  Void → The Sentinels of the Devourer (le lore commun des trois sentinelles en 2022). ~~Le texte reste celui de
+  Calamity.~~ Objets de lore absents du tableau (Signus, Storm Weaver, Empress of Light, Queen Slime, Cynosure) : masqués
+  en Full Fandom. ~~Les lignes vandalisées « The Eater of Ireland » / « The Destroyer of Ireland » ne renomment rien.~~
+- **[validé 07/12]** Objets de lore, suite (demande du 07/12) : les lignes vandalisées renomment l'objet, comme les
+  autres : **The Eater of Ireland** (Eater of Worlds ; ligne sans source, rattachée à la main : `VANDALIZED` de
+  `tools/lore_items.py`) et **The Destroyer of Ireland** (rattachée par sa source, The Destroyer). Les recettes et le butin
+  qui citent « The Eater of Worlds (Lore) » / « The Destroyer (Lore) » suivent le nouveau nom. **Texte du lore** (affiché
+  par Calamity avec Maj) : celui du tableau, dans les deux modes (**[choix]** comme les noms), pour les 45 objets reliés.
+  **[choix]** Exceptions : The Eater of Ireland et Awakening, dont le texte du tableau est une chanson (paroles sous droit
+  d'auteur, jamais recopiées dans le mod) : ils gardent le texte de Calamity. The Destroyer of Ireland reçoit « Paisley »
+  (texte du tableau). **Awakening** est désormais reconnu dans le tableau (ligne sans « (Lore) ») : il n'est plus masqué
+  en Full Fandom (il l'était, alors qu'il appelle l'Unstable Calamity).
 - **[technique]** Recettes : « Silver/Tungsten Bar » = Silver Bar ou Tungsten Bar (un mot seul reprend la fin du dernier
   nom). Alias ajoutés : Any Quivers / Any Mana Flowers → groupes de Calamity au singulier (le changelog 2.0.0.003 dit que
   le pluriel était une faute), Dirt → Dirt Block, Ancient Cultist Trophy → Lunatic Cultist Trophy (nom de vanilla 1.4).
@@ -6156,6 +6164,30 @@ dans un monde Crimson (pages).
   préfixé par 0 (`0{{#invoke:String|match...}}`), sinon un prix au champ vide (`{{value|0|15|30||0|0}}`) donnait une
   erreur `#expr` dans la cellule (Bombs, Melee weapons) ; prix absent → 0 (`#if`), `String|match` refusant une chaîne vide
   (Elusive Feather, Dirt Clump...).
+- **[validé 07/12]** Wiki, objets de lore (demande du 07/12) : toutes les pages « X (Lore) » redirigent vers **Lore
+  items** (avant : Lore, Lore#Lore Items, Lore items selon la page) ; les 7 titres du tableau sans page (The Eater of
+  Ireland, Destroyer of Sanity, The Destroyer of Ireland, The Forbidden Lantern, Pandora, Fatal Circuit, The
+  Fabricational Quartet) ont maintenant leur redirection ; un objet de lore qui a sa page (Awakening) est lié vers elle.
+  Images : The Eater/Destroyer of Ireland reprennent celles de The Eater of Worlds / The Destroyer, The Fabricational
+  Quartet celle des Exo Mechs (`mod_redirects.json`). Ligne du Destroyer of Ireland réparée (accolade manquante).
+- **[validé 07/12]** Wiki, bandeaux : **Mod Calls** est « Kept for history » (17 de ses fonctions n'existent pas dans
+  Calamity 2.2.2 : celles « Spy », que Calamity nomme Rogue, et d'autres retirées depuis ; le mod ne les ajoute pas).
+  Les pages gardées pour l'histoire et le contenu de Calamity que le mod ne change pas renvoient à la page du **wiki
+  officiel** (calamitymod.wiki.gg) quand elle existe : même titre, ou titre d'une redirection vers la page (The
+  Fabricational Quartet → Exo Mechs) ; lu dans `wikigg_dump/` (local).
+- **[choix 07/12]** Wiki, bandeaux : « From the Calamity Mod » ne dit plus « as this page describes it » (rien ne
+  vérifiait que la page décrit le jeu) mais « Calamity Faddon does not change it ». Les 135 listes et mécaniques classées
+  « dans le jeu » à la main ajoutent que leurs détails, venus du Fandom, n'ont pas tous été comparés au jeu. Notes par
+  page écrites à la main (`tools/miraheze/page_notes.json` : ce que le mod change, ce qui manque) : Lore, Lore items,
+  Vanilla item recipes. Une passe complète page par page reste à faire (comparaison avec le wiki officiel).
+- **[technique 07/12]** Wiki : le **Recipe Finder** ne marchait pas (le script de `MediaWiki:Common.js` ne se lançait
+  que sur « Calamity_Mod_Wiki:Recipe_Finder » ; l'export renomme aussi la forme à soulignés). **Vanilla item recipes**
+  (lien rouge sur le Fandom aussi : la page n'y existe plus) : page refaite par `tools/gen_vanilla_recipes_page.py`
+  (recettes des objets de Terraria de nos pages « Recipes_*_register », rangées comme sur le wiki officiel).
+- **[technique 07/12]** Wiki : le Fandom a remplacé « armor » par « coverings » (page Coverings : « Meteor coverings »,
+  « File:Meteor coverings.png ») ; à l'export, un lien « X coverings » absent redirige vers « X armor » (notre page, sinon
+  celle du wiki Terraria) et l'image vers « X armor.png » quand nous l'avons (84 redirections). 23 images d'ensembles de
+  Terraria manquent encore (Meteor, Cobalt, Molten...).
 
 ## 11. Addons (« community modifications », `reports/addons.md`) et sources de `OtherMods/`
 

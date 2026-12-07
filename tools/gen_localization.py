@@ -188,12 +188,18 @@ def main():
     # Objets de lore : nom du tableau de la page « Lore items » (tools/lore_items.py), y compris quand Calamity a
     # réécrit le lore sous un autre nom (LoreArchmage -> « Cryogen »). Les renommages du glossaire passent ensuite
     # (lore du Ravager : « Meatmetal Sans », décision du 21/10)
-    from lore_items import lore_map
+    from lore_items import lore_map, lore_texts
     for cls, name in lore_map().items():
         name = transform(name, rules, protected)
         key = by_class.get(cls)
         if key and strings[key] != name:
             changed[key] = (strings[key], name)
+    # Texte du lore (07/12) : celui du tableau, tel quel (sans le glossaire : c'est déjà le texte du wiki), affiché par
+    # Calamity en maintenant Maj ; les lignes dont le texte est une chanson gardent celui de Calamity (lore_items.py)
+    for cls, text in lore_texts().items():
+        key = by_class.get(cls, "")[:-len("DisplayName")] + "Lore"
+        if key in strings and strings[key].strip() != text:
+            changed[key] = (strings[key], text)
 
     prefix ="Mods.CalamityMod."
     wanted = {k[len(prefix):]: v[1] for k, v in sorted(changed.items())}
