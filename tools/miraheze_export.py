@@ -381,7 +381,9 @@ def collect_files():
         for name in os.listdir(folder):
             ext = os.path.splitext(name)[1].lower()
             if ext in IMAGE_EXT or ext in MEDIA_EXT:
-                files["File:" + norm(name)] = os.path.relpath(os.path.join(folder, name), ROOT).replace("\\", "/")
+                # caractères interdits par Windows remplacés à l'enregistrement (tools/fetch_shared_files.py, WINDOWS_SAFE)
+                real = name.translate({0xFF02: '"', 0xFF1F: "?", 0xFF0A: "*", 0xFF1C: "<", 0xFF1E: ">", 0xFF5C: "|", 0xFF1A: ":"})
+                files["File:" + norm(real)] = os.path.relpath(os.path.join(folder, name), ROOT).replace("\\", "/")
     return files
 
 

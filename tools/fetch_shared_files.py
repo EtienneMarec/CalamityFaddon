@@ -6,6 +6,8 @@
 - images du Fandom dont le nom ne diffère d'une autre que par la casse (Statigel armor.png / Statigel Armor.png) :
   Windows n'en a gardé qu'une dans fandom_sprites/ -> fandom_sprites_case/ (ignoré par git) ;
 - images du dépôt commun à tout Fandom (Icon-stub.png du modèle {{Stub}}...) -> fandom_commons_sprites/ (ignoré par git) ;
+- images du Fandom dont le nom porte un caractère interdit par Windows (AAMG "Disperse".png) : guillemets remplacés
+  par U+FF02 (＂) dans fandom_sprites/, remis par tools/miraheze_export.py ; le CDN ne les sert qu'avec &format=original ;
 - pages du Fandom absentes de wiki/ (homonymes à la casse près : Death prevention / Death Prevention, et quelques
   redirections) -> fandom_dump_extra/lost_pages.json.
 
@@ -73,6 +75,37 @@ def lost_pages():
     print(f"{len(titles)} pages du Fandom, {len(texts)} absentes de wiki/ -> {LOST_PAGES}")
 
 
+WINDOWS_SAFE = {'"': "＂", "?": "？", "*": "＊", "<": "＜", ">": "＞", "|": "｜", ":": "："}
+
+
+def unsafe_names():
+    """Images du Fandom au nom interdit par Windows -> fandom_sprites/ (caractères remplacés, voir WINDOWS_SAFE)."""
+    cont, done = {}, 0
+    while True:
+        d = api(action="query", list="allimages", aiprop="url", ailimit="max", **cont)
+        for img in d["query"]["allimages"]:
+            name = img["name"]
+            if not any(c in name for c in WINDOWS_SAFE):
+                continue
+            path = os.path.join(SPRITES, "".join(WINDOWS_SAFE.get(c, c) for c in name))
+            if os.path.exists(path):
+                continue
+            url = img["url"] + ("&" if "?" in img["url"] else "?") + "format=original"  # sinon 403 (guillemets)
+            tmp = os.path.join(SPRITES, "_download.tmp")  # curl sous Windows ne sait pas écrire un nom non ANSI
+            r = subprocess.run(["curl", "-s", "-f", "-A", SESSION.headers["User-Agent"], "--max-time", "120", "-o", tmp, url])
+            if r.returncode == 0 and os.path.exists(tmp) and os.path.getsize(tmp) > 0:
+                os.replace(tmp, path)
+                done += 1
+            else:
+                print("  ÉCHEC", name)
+                if os.path.exists(tmp):
+                    os.remove(tmp)
+        if "continue" not in d:
+            break
+        cont = d["continue"]
+    print(done, "images au nom interdit par Windows ->", SPRITES)
+
+
 def our_references():
     """Noms de fichiers cités par l'export (miraheze/pages.json : [[File:...]], {{item|X}} -> X.png) et images des
     stations des recettes du wiki (WikiData/recipes.json), absents de fandom_sprites/."""
@@ -96,6 +129,8 @@ def main():
     ap.add_argument("--dry-run", action="store_true")
     args = ap.parse_args()
     lost_pages()
+    if not args.dry_run:
+        unsafe_names()
 
     used, cont = [], {}
     while True:
