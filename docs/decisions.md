@@ -6090,6 +6090,11 @@ dans un monde Crimson (pages).
   restent dans les pages.
 - **[choix 07/12]** Page The Void (`wiki/`) : retrait des entrées vides du tableau de contenu (`{{item|}}` sans nom et
   « From [[]]s », affichés en « File:.png » et lien vide, déjà cassés sur le Fandom) ; texte et autres entrées inchangés.
+- **[choix 07/12]** Page Weapons (`wiki/`, générée par `tools/gen_weapons_page.py`) rangée comme celle du wiki officiel
+  (demande du 07/12) : classe, type d'arme (catégories des pages : Swords, Bows...), stade d'après la rareté de l'infobox
+  (0-3 pré-Hardmode, 4-10 Hardmode, 11+ « Godseeker Mode », nom du post-Moon Lord sur le Fandom ; « a » = Draedon's
+  Arsenal, C1-C4 et rainbow à part). Introduction du Fandom gardée ; phrases de présentation tirées de nos pages de type.
+  Remplace les listes DPL par catégorie, sans ordre.
 - **[validé 07/12]** Wiki Miraheze, bandeaux (demande du 07/12) : les pages hors sujet (Community Modifications,
   Community Games, Concept Art, Latest Versions, Caeles Mod, Voidmaster's Threnody) et le contenu retiré décrit au passé
   (Ice Tomb, Prepare to Die\Cry, Rare item variants), ainsi que les 222 changelogs, sont gardés avec un bandeau « Kept

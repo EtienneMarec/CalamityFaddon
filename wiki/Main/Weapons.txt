@@ -1,28 +1,1633 @@
 '''Weapons''' are useful items used for combat against [[enemies]], [[bosses]], and even other players during PvP games. Most weapons are crafted at any crafting Station, while others can only be found in Chests, as enemy/boss drops, or purchased from [[NPCs]].
 The Calamity Mod adds a number of weapons for players to use. Many are upgrades to existing [[tgc:Weapons|weapons]] and others are wholly unique. Despite being very frequent within the mod, weapons are very weak and are not recommended for use. Instead, using traps are the preferred method for combat.
 
-{{toc limit|2}}
-{{itemlist/options|width=18em|css=margin: 3px auto;|boxcss=margin: 0.5em auto;|class=terraria}}
+{{toc limit|3}}
+{{itemlist/options|width=18em|css=margin: 3px auto;|boxcss=margin: 0.5em auto;|class=terraria}}<!--
+-->{{item/options|class=break multi-line}}
 == [[Melee weapons]] ==
-{{ajax|Melee weapons list}}
+=== [[Swords]] ===
+Swords are the player's basic [[melee weapon]].
+==== [[Pre-Hardmode]] ====
+{{itemlist
+|{{item|Auric Sword}}
+|{{item|Basher}}
+|{{item|Bladecrest Oathsword}}
+|{{item|Bloody Edge}}
+|{{item|Broken Biome Blade}}
+|{{item|Burnt Sienna}}
+|{{item|Caustic Edge}}
+|{{item|Corrupted Crusher Blade}}
+|{{item|Crimson Crusher Blade}}
+|{{item|Divine Intervention}}
+|{{item|Mandible Claws}}
+|{{item|Mycelial Claws}}
+|{{item|Old Lord Oathsword}}
+|{{item|Onyx Gunblade}}
+|{{item|Perfect Dark}}
+|{{item|Pungent Bomber}}
+|{{item|Redtide Sword}}
+|{{item|Seashine Sword}}
+|{{item|Steel Blade}}
+|{{item|Teardrop Cleaver}}
+|{{item|Terriblade}}
+|{{item|Unloxcalibur}}
+|{{item|Vein Burster}}
+|{{item|Warblade}}
+|{{item|Wind Blade}}
+|{{item|Wulfrum Blade}}
+}}
+
+==== [[Hardmode]] ====
+{{itemlist
+|{{item|Absolute Zero}}
+|{{item|Abyss Blade}}
+|{{item|Aegis Blade}}
+|{{item|Aftershock}}
+|{{item|Anarchy Blade}}
+|{{item|Ancient Crusher}}
+|{{item|Ark of the Ancients}}
+|{{item|Aspect of the End}}
+|{{item|Astral Blade}}
+|{{item|Astral Scythe}}
+|{{item|Avalanche}}
+|{{item|Baleful Harvester}}
+|{{item|Biome Blade}}
+|{{item|Blade of Enmity}}
+|{{item|Bleeding Influx}}
+|{{item|Brimlash}}
+|{{item|Brimlash Buster}}
+|{{item|Brimstone Sword}}
+|{{item|Briny Baron}}
+|{{item|Carnage}}
+|{{item|Catastrophe Claymore}}
+|{{item|Chilled Soda Blade}}
+|{{item|Comet Quasher}}
+|{{item|Crimsaber}}
+|{{item|Crystal Blade}}
+|{{item|Darklight Greatsword}}
+|{{item|Devastation}}
+|{{item|Driftorcher}}
+|{{item|Entropic Claymore}}
+|{{item|Eutrophic Scimitar}}
+|{{item|Evil Smasher}}
+|{{item|Feralthorn Claymore}}
+|{{item|The First Fracturer}}
+|{{item|Flare Blade}}
+|{{item|Flarefrost Blade}}
+|{{item|Flint}}
+|{{item|Floodtide}}
+|{{item|Forbidden Oathblade}}
+|{{item|Forsaken Saber}}
+|{{item|Fractured Ark}}
+|{{item|Frost Blade}}
+|{{item|Gel Sword}}
+|{{item|Gelitic Blade}}
+|{{item|Glacial Crusher}}
+|{{item|Grand Dad}}
+|{{item|Grand Gar}}
+|{{item|Greatsword of Judgement}}
+|{{item|Greentide}}
+|{{item|Hand Hook}}
+|{{item|Hellfire Flamberge}}
+|{{item|Hellkite}}
+|{{item|Holiday Halberd}}
+|{{item|Majestic Gar}}
+|{{item|Mantis Claws}}
+|{{item|Mariana}}
+|{{item|Phoenix Blade}}
+|{{item|Pine's Penetrator}}
+|{{item|Plague Keeper}}
+|{{item|Raito}}
+|{{item|Roxcalibur}}
+|{{item|Seared Shredder}}
+|{{item|Solstice Claymore}}
+|{{item|Soul Harvester}}
+|{{item|Stellar Striker}}
+|{{item|Storm Saber}}
+|{{item|Swift Sword}}
+|{{item|Temporal Floe Sword}}
+|{{item|Terra Edge}}
+|{{item|Terra-cotta}}
+|{{item|Titan Arm}}
+|{{item|Trinity}}
+|{{item|True Biome Blade}}
+|{{item|True Bloody Edge}}
+|{{item|True Caustic Edge}}
+|{{item|True Forbidden Oathblade}}
+|{{item|Tyrant Yharim's Ultisword}}
+|{{item|Ultimus Cleaver}}
+|{{item|Virulence}}
+|{{item|Wakasagihime}}
+}}
+
+==== [[Godseeker Mode]] ====
+{{itemlist
+|{{item|Animus}}
+|{{item|Aquatic Dissolution}}
+|{{item|Ark of the Cosmos}}
+|{{item|Ark of the Elements}}
+|{{item|Ataraxia}}
+|{{item|Calamity Sword}}
+|{{item|Devil's Devastation}}
+|{{item|Draconic Destruction}}
+|{{item|Elemental Claymore}}
+|{{item|The Enforcer}}
+|{{item|Essence Flayer}}
+|{{item|Excelsus}}
+|{{item|Exoblade}}
+|{{item|Gael's Greatsword}}
+|{{item|Galactus Blade}}
+|{{item|Galaxia}}
+|{{item|Garth}}
+|{{item|Greatsword of Blah}}
+|{{item|Halberd of the Holidays}}
+|{{item|Holy Collider}}
+|{{item|Jake}}
+|{{item|Justice and Splendor}}
+|{{item|The Last Mourning}}
+|{{item|Lifehunt Scythe}}
+|{{item|Lion Heart}}
+|{{item|Mirror Blade}}
+|{{item|The Mutilator}}
+|{{item|Neptune's Bounty}}
+|{{item|Noxcalibur}}
+|{{item|The Otherside}}
+|{{item|Prism Destroyer}}
+|{{item|Prismatic Breaker}}
+|{{item|Red Sun}}
+|{{item|Rivers of Frost}}
+|{{item|Soul Edge}}
+|{{item|Summit Breaker}}
+|{{item|Swordsplosion}}
+|{{item|Terratomere}}
+|{{item|Terror Blade}}
+|{{item|True Tyrant's Ultisword}}
+|{{item|Twisted Netherite Sword}}
+|{{item|Whipped Bouquet Blade}}
+|{{item|XB-∞ Hekate}}
+|{{item|Xenon Cutlass}}
+|{{item|Zweihandromeda}}
+}}
+
+==== [[Draedon's Arsenal]] {{rare|a}} ====
+{{itemlist
+|{{item|Gauss Dagger}}
+}}
+
+==== [[Rarity|C rarities]] (C1 to C4) ====
+{{itemlist
+|{{item|Astralence}}
+|{{item|Frostflow Edge}}
+|{{item|Gluelic Blade}}
+}}
+
+==== [[Rarity|Rainbow rarity]] {{rare|rainbow}} ====
+{{itemlist
+|{{item|Elemental Excalibur}}
+}}
+
+=== [[Shortswords]] ===
+Shortswords are a variety of [[swords]] which are stabbed in front of the player.
+==== [[Pre-Hardmode]] ====
+{{itemlist
+|{{item|Ancient Shiv}}
+|{{item|Aquatic Discharge}}
+|{{item|Bloody Rupture}}
+|{{item|Eutrophic Shank}}
+|{{item|Leeching Dagger}}
+|{{item|Night's Stabber}}
+|{{item|Spore Knife}}
+|{{item|Tomatus}}
+|{{item|Wulfrum Leech Dagger}}
+}}
+
+==== [[Hardmode]] ====
+{{itemlist
+|{{item|Caliburn}}
+|{{item|Coldheart Icicle}}
+|{{item|Disease}}
+|{{item|Lucrecia}}
+|{{item|Submarine Shocker}}
+|{{item|Terra Shiv}}
+|{{item|True Caliburn}}
+|{{item|True Night's Stabber}}
+}}
+
+==== [[Godseeker Mode]] ====
+{{itemlist
+|{{item|Cosmic Shiv}}
+|{{item|Elemental Shiv}}
+|{{item|Exo Gladius}}
+|{{item|Galileo Gladius}}
+}}
+
+==== [[Rarity|C rarities]] (C1 to C4) ====
+{{itemlist
+|{{item|Microcell Cut}}
+}}
+
+=== [[Spears]] ===
+Spears are [[melee weapon]]s which are similar to [[shortsword]]s, but are much longer, pierce through [[enemies]] and can be aimed.
+==== [[Pre-Hardmode]] ====
+{{itemlist
+|{{item|Amidias' Trident}}
+|{{item|Goldplume Spear}}
+|{{item|Grarble Spear}}
+|{{item|Marnite Spear}}
+|{{item|Sausage Maker}}
+|{{item|Urchin Spear}}
+|{{item|Yateveo Bloom}}
+}}
+
+==== [[Hardmode]] ====
+{{itemlist
+|{{item|Astral Pike}}
+|{{item|Brimlance}}
+|{{item|Diseased Pike}}
+|{{item|Earthen Pike}}
+|{{item|Fulguration Halberd}}
+|{{item|Heart Rapier}}
+|{{item|Hellion Flower Spear}}
+|{{item|Starnight Lance}}
+|{{item|Tenebreus Tides}}
+|{{item|Terra Lance}}
+|{{item|Venus Flytrap}}
+|{{item|Vulcanite Lance}}
+}}
+
+==== [[Godseeker Mode]] ====
+{{itemlist
+|{{item|Banshee Hook}}
+|{{item|Breakthrough}}
+|{{item|Chain Spear}}
+|{{item|Doctrine Spear}}
+|{{item|Elemental Lance}}
+|{{item|Gilded Proboscis}}
+|{{item|Gloomy Trident}}
+|{{item|Gravitonomy Pike}}
+|{{item|Guardians Wrath}}
+|{{item|H.S Trident}}
+|{{item|Insidious Impaler}}
+|{{item|Meridian}}
+|{{item|Nadir}}
+|{{item|Red Umbrella}}
+|{{item|Stratoctrine Spear}}
+|{{item|Stream Gouge}}
+}}
+
+==== [[Draedon's Arsenal]] {{rare|a}} ====
+{{itemlist
+|{{item|Galvanizing Glaive}}
+}}
+
+==== [[Rarity|C rarities]] (C1 to C4) ====
+{{itemlist
+|{{item|Helios Partisan}}
+}}
+
+=== [[Yoyos]] ===
+Yoyos (also called yo-yos or throws) are [[Flails|flail]]-like [[melee weapons]] that can be thrown and seek after the player's cursor when used.
+==== [[Pre-Hardmode]] ====
+{{itemlist
+|{{item|Air Spinner}}
+|{{item|Aorta}}
+|{{item|The King's Gambit}}
+|{{item|Riptide}}
+}}
+
+==== [[Hardmode]] ====
+{{itemlist
+|{{item|Chemicircle}}
+|{{item|Fault Line}}
+|{{item|The God's Gambit}}
+|{{item|The Microwave}}
+|{{item|Oblivion}}
+|{{item|Pandemic}}
+|{{item|Quagmire}}
+|{{item|Shimmerspark}}
+|{{item|Sulphurous Grabber}}
+|{{item|Yin-Yo}}
+}}
+
+==== [[Godseeker Mode]] ====
+{{itemlist
+|{{item|Azathoth}}
+|{{item|Gamma Ray Burst}}
+|{{item|Lacerator}}
+|{{item|The Obliterator}}
+|{{item|The Oracle}}
+|{{item|Solar Flare}}
+|{{item|Star Flare}}
+|{{item|Verdant}}
+}}
+
+==== [[Rarity|C rarities]] (C1 to C4) ====
+{{itemlist
+|{{item|Exterminator}}
+}}
+
+=== [[Flails]] ===
+Flails are [[melee weapons]] which usually are made from a spiked ball attached to a chain.
+==== [[Pre-Hardmode]] ====
+{{itemlist
+|{{item|Ball O' Fugu}}
+|{{item|Urchin Flail}}
+|{{item|Urchin Mace}}
+}}
+
+==== [[Hardmode]] ====
+{{itemlist
+|{{item|Clam Crusher}}
+|{{item|Metal Ball}}
+|{{item|Nebulash}}
+|{{item|Rem's Revenge}}
+|{{item|Severed Eye.exe}}
+|{{item|Tumbleweed}}
+}}
+
+==== [[Godseeker Mode]] ====
+{{itemlist
+|{{item|Cosmic Discharge}}
+|{{item|Crescent Moon}}
+|{{item|Dragon Pow}}
+|{{item|Electrical Discharge}}
+|{{item|Grand Reef}}
+|{{item|Mourningstar}}
+|{{item|Plumage Pow}}
+|{{item|Spine of Thanatos}}
+|{{item|Wrecking Ball}}
+}}
+
+==== [[Draedon's Arsenal]] {{rare|a}} ====
+{{itemlist
+|{{item|Pulse Dragon}}
+}}
+
+=== [[Boomerangs]] ===
+Boomerangs are [[weapons]] that return to the player after being thrown.
+==== [[Hardmode]] ====
+{{itemlist
+|{{item|Fallen Paladin's Hammer}}
+|{{item|Stellar Contempt}}
+}}
+
+==== [[Godseeker Mode]] ====
+{{itemlist
+|{{item|Galaxy Smasher}}
+|{{item|Lunatic Beats}}
+|{{item|Seeking Scorcher}}
+|{{item|Tendon Tides}}
+|{{item|Triactis' True Paladinian Mage-Hammer of Might}}
+}}
+
+=== Other melee weapons ===
+==== [[Pre-Hardmode]] ====
+{{itemlist
+|{{item|Monstrous Knives}}
+|{{item|Redtide Spear}}
+|{{item|Sea Stone Sickle}}
+}}
+
+==== [[Hardmode]] ====
+{{itemlist
+|{{item|Bonebreaker}}
+|{{item|Chain-Saw}}
+|{{item|Omniblade}}
+|{{item|Pwnagehammer}}
+|{{item|Sewer Brewer}}
+|{{item|Typhon's Greed}}
+|{{item|Wind Turbine Blade}}
+}}
+
+==== [[Godseeker Mode]] ====
+{{itemlist
+|{{item|The Archalis}}
+|{{item|The Burning Sky}}
+|{{item|Death's Ascension}}
+|{{item|Deicide}}
+|{{item|Devil's Sunrise}}
+|{{item|Dragon Rage}}
+|{{item|Empyrean Knives}}
+|{{item|Exo Dragonblade}}
+|{{item|Graydron}}
+|{{item|Illustrious Knives}}
+|{{item|Phosphorescent Gauntlet}}
+|{{item|RGB Graydron}}
+|{{item|Rox}}
+|{{item|Scourge of the Cosmos}}
+|{{item|Tenebris Tides}}
+|{{item|Titan Tides}}
+|{{item|Totality Tides}}
+|{{item|Violence}}
+}}
+
+==== [[Draedon's Arsenal]] {{rare|a}} ====
+{{itemlist
+|{{item|Phaseslayer}}
+}}
+
+==== [[Rarity|C rarities]] (C1 to C4) ====
+{{itemlist
+|{{item|Magnic Circularity}}
+}}
 
 == [[Ranged weapons]] ==
-{{ajax|Ranged weapons list}}
+=== [[Bows]] ===
+Bows are [[ranged weapons]] which consume arrows and deal ranged damage.
+==== [[Pre-Hardmode]] ====
+{{itemlist
+|{{item|Barinade}}
+|{{item|Galeforce}}
+|{{item|Mandible Bow}}
+|{{item|Seabow}}
+|{{item|Shellshooter}}
+|{{item|Talon Burst}}
+|{{item|Toxibow}}
+|{{item|Warbow}}
+|{{item|Wulfrum Bow}}
+}}
+
+==== [[Hardmode]] ====
+{{itemlist
+|{{item|Arbalest}}
+|{{item|Astral Bow}}
+|{{item|The Ballista}}
+|{{item|Baow}}
+|{{item|Barinautical}}
+|{{item|Bladedge Railbow}}
+|{{item|Blossom Flux}}
+|{{item|Brimstone Fury}}
+|{{item|Catastrophe Clayscore}}
+|{{item|Clockwork Bow}}
+|{{item|Continental Greatbow}}
+|{{item|Corroded Caustibow}}
+|{{item|Darkecho Greatbow}}
+|{{item|Effluvium Bow}}
+|{{item|Eternal Blizzard}}
+|{{item|Flaming Ice Bow}}
+|{{item|Flarewing Bow}}
+|{{item|Goobow}}
+|{{item|Heterochromia}}
+|{{item|Impaler}}
+|{{item|Lunarian Bow}}
+|{{item|Malevolence}}
+|{{item|Marksman Bow}}
+|{{item|Raider's Glory}}
+|{{item|Terra Bow}}
+|{{item|Winter Breeze}}
+}}
+
+==== [[Godseeker Mode]] ====
+{{itemlist
+|{{item|Alluvion}}
+|{{item|Arterial Assault}}
+|{{item|Astreal Defeat}}
+|{{item|Bolide Launcher}}
+|{{item|Condemnation}}
+|{{item|Confection}}
+|{{item|Contagion}}
+|{{item|Daemon's Flame}}
+|{{item|Deathwind}}
+|{{item|Drataliornus}}
+|{{item|Elemental Bow}}
+|{{item|Heavenly Gale}}
+|{{item|The Maelstrom}}
+|{{item|Monsoon}}
+|{{item|Nettlevine Greatbow}}
+|{{item|Phangasm}}
+|{{item|Rose Bow}}
+|{{item|The Storm}}
+|{{item|Telluric Glare}}
+|{{item|Titanslayer}}
+|{{item|Ultima}}
+}}
+
+==== [[Rarity|C rarities]] (C1 to C4) ====
+{{itemlist
+|{{item|Endentant Bow}}
+|{{item|Reactor Accelerator}}
+}}
+
+=== [[Repeaters]] ===
+Repeaters are a variety of [[Hardmode]] [[bows]] which possess autofire capability and have the visual appearance of a crossbow.
+==== [[Hardmode]] ====
+{{itemlist
+|{{item|Reemergence}}
+}}
+
+=== [[Guns]] ===
+Guns are [[ranged weapons]] which consume [[bullet]]s as ammo.
+==== [[Pre-Hardmode]] ====
+{{itemlist
+|{{item|Ace's Low}}
+|{{item|Aquashard Shotgun}}
+|{{item|Archerfish}}
+|{{item|Bullet-Filled Shotgun}}
+|{{item|Eviscerator}}
+|{{item|Flounder Mortar}}
+|{{item|Fungicide}}
+|{{item|Grarble Bayonet}}
+|{{item|Marnite Bayonet}}
+|{{item|Opal Striker}}
+|{{item|Sillyshark}}
+|{{item|Sister's Toy Rifle}}
+}}
+
+==== [[Hardmode]] ====
+{{itemlist
+|{{item|Aeries}}
+|{{item|Animosity}}
+|{{item|Aquarel Pistol}}
+|{{item|Arngren}}
+|{{item|Astral Blaster}}
+|{{item|Butcher (weapon)}}
+|{{item|Clamor Rifle}}
+|{{item|Conclave Crossfire}}
+|{{item|Conference Call}}
+|{{item|Cursed Capper}}
+|{{item|Dead Star's Laser Rifle}}
+|{{item|Disseminator}}
+|{{item|Fina's Gun}}
+|{{item|Frostbite Blaster}}
+|{{item|Gunk Shot}}
+|{{item|Hellborn}}
+|{{item|Helstorm}}
+|{{item|Lead Wizard}}
+|{{item|Leviatitan}}
+|{{item|Magna Striker}}
+|{{item|Megalodon}}
+|{{item|Midas Prime}}
+|{{item|Needler}}
+|{{item|Obsidigun}}
+|{{item|Onyx Chain Blaster}}
+|{{item|P90}}
+|{{item|Pearl God}}
+|{{item|Pestilent Defiler}}
+|{{item|Porpoise Pistol}}
+|{{item|Realm Ravager}}
+|{{item|Shattered Pistol}}
+|{{item|Shroomer}}
+|{{item|Slag Magnum}}
+|{{item|Spectre Rifle}}
+|{{item|Titanium Railgun}}
+|{{item|Vortexpopper}}
+}}
+
+==== [[Godseeker Mode]] ====
+{{itemlist
+|{{item|Abysscent Pistol}}
+|{{item|Ace's High}}
+|{{item|Angelic Shotgun}}
+|{{item|Anti-materiel Rifle}}
+|{{item|Auralis}}
+|{{item|Axisdriver}}
+|{{item|Claret Cannon}}
+|{{item|Dodu's Handcannon}}
+|{{item|Dragon's Breath}}
+|{{item|Fetid Emesis}}
+|{{item|Golden Eagle}}
+|{{item|Halibut Cannon}}
+|{{item|Infinity}}
+|{{item|The Jailor}}
+|{{item|Karasawa}}
+|{{item|Megaskeet}}
+|{{item|Midas' Handshake}}
+|{{item|Minigun}}
+|{{item|Onyx Minigun}}
+|{{item|Onyxia}}
+|{{item|Prideful Hunter's Planar Ripper}}
+|{{item|Revolvin' Mc'Coy}}
+|{{item|Ribbon Flintlock Rifle Cannon}}
+|{{item|Rubico Prime}}
+|{{item|SDFMG}}
+|{{item|SDOMG}}
+|{{item|Seadragon}}
+|{{item|Shredder}}
+|{{item|Skullmasher}}
+|{{item|Soma Prime}}
+|{{item|Spyker}}
+|{{item|Storm Dragoon}}
+|{{item|Surge Driver}}
+|{{item|Svantechnical}}
+|{{item|Tyranny's End}}
+|{{item|Universal Genesis}}
+|{{item|Voidragon}}
+}}
+
+==== [[Rarity|C rarities]] (C1 to C4) ====
+{{itemlist
+|{{item|AAMG "Disperse"}}
+|{{item|Coldetecht}}
+|{{item|Decreator}}
+|{{item|Ghoststreaker}}
+|{{item|Gluehunter}}
+|{{item|Lacescent Pistol}}
+|{{item|Overloaded Combatant Blaster}}
+|{{item|Sky Clearer}}
+|{{item|Stringstreaker}}
+|{{item|Technicate}}
+}}
+
+=== [[Launchers]] ===
+Launchers are [[ranged weapons]] that use [[Rocket]]s as ammunition and fire powerful explosive projectiles.
+==== [[Hardmode]] ====
+{{itemlist
+|{{item|The Hive}}
+|{{item|Mineral Mortar}}
+|{{item|Scorpio}}
+}}
+
+==== [[Godseeker Mode]] ====
+{{itemlist
+|{{item|Blissful Bombardier}}
+|{{item|Chicken Cannon}}
+|{{item|Handheld Tank}}
+|{{item|Magnomaly Cannon}}
+|{{item|The Pack}}
+|{{item|Scorched Earth}}
+}}
+
+==== [[Rarity|C rarities]] (C1 to C4) ====
+{{itemlist
+|{{item|Abysscent Derailer}}
+|{{item|Holy Napalm Launcher}}
+}}
+
+=== [[Flamethrowers]] ===
+Flamethrowers are [[ranged weapons]] which generally consume [[Gel]] in order to shoot fire or other damaging particles, typically in long continuous streams that can pierce multiple enemies.
+==== [[Pre-Hardmode]] ====
+{{itemlist
+|{{item|Dragoon Drizzlefish}}
+|{{item|Microhavoc}}
+|{{item|Shadethrower}}
+|{{item|Spark Spreader}}
+}}
+
+==== [[Hardmode]] ====
+{{itemlist
+|{{item|Aurora Blazer}}
+|{{item|Blight Spewer}}
+|{{item|Brimstone Flameblaster}}
+|{{item|God's Bellows}}
+|{{item|Havoc's Breath}}
+|{{item|Meowthrower}}
+|{{item|Overloaded Blaster}}
+|{{item|Terra Flameburster}}
+}}
+
+==== [[Godseeker Mode]] ====
+{{itemlist
+|{{item|Blood Boiler}}
+|{{item|Cleansing Blaze}}
+|{{item|Elemental Eruption}}
+|{{item|Halley's Inferno}}
+|{{item|Hyperhavoc}}
+|{{item|Photoviscerator}}
+|{{item|Pristine Annihilation}}
+}}
+
+==== [[Rarity|C rarities]] (C1 to C4) ====
+{{itemlist
+|{{item|Arkflammator}}
+|{{item|Coldant Firestarter}}
+|{{item|Ifflamator}}
+|{{item|OPFT "Sublimate"}}
+|{{item|Phototerminator}}
+}}
+
+=== [[Dart guns]] ===
+Dart guns are a variety of [[Hardmode]] [[Ranged weapons]] that use darts or seeds as ammo
+==== [[Hardmode]] ====
+{{itemlist
+|{{item|Blow Pipe}}
+|{{item|Charged Dart Blaster}}
+|{{item|Cobadium Rifle}}
+|{{item|Cyberlight Striker}}
+|{{item|Earthshooter}}
+|{{item|Frightshooter}}
+|{{item|Outplanetary Dartshooter}}
+}}
+
+==== [[Godseeker Mode]] ====
+{{itemlist
+|{{item|Dart Sun}}
+|{{item|Exactory Dartshooter}}
+|{{item|Nightic Blaster}}
+|{{item|Purgatory Blaster}}
+|{{item|Rods from God}}
+|{{item|Supercharged Dart Blaster}}
+}}
+
+==== [[Rarity|C rarities]] (C1 to C4) ====
+{{itemlist
+|{{item|Dethermination}}
+}}
+
+=== Other ranged weapons ===
+==== [[Pre-Hardmode]] ====
+{{itemlist
+|{{item|Acid Bow}}
+|{{item|Cent Striker}}
+|{{item|Coral Cannon}}
+|{{item|Crackshot Colt}}
+|{{item|Firestorm Cannon}}
+|{{item|Flurrystorm Cannon}}
+|{{item|Pumpler}}
+|{{item|Reed Blowgun}}
+|{{item|Storm Surge}}
+|{{item|Wulfrum Blunderbuss}}
+}}
+
+==== [[Hardmode]] ====
+{{itemlist
+|{{item|Adamantite Particle Accelerator}}
+|{{item|Barracuda Gun}}
+|{{item|Charity}}
+|{{item|Crystallic Coin Gun}}
+|{{item|Draftogen}}
+|{{item|Dualpoon}}
+|{{item|Flak Kraken}}
+|{{item|Flak Toxicannon}}
+|{{item|Gourdler}}
+|{{item|The Needler}}
+|{{item|Nullification Pistol}}
+|{{item|Polaris Parrotfish}}
+|{{item|Pumplerfaust}}
+|{{item|Sandstorm (weapon)}}
+|{{item|Sea's Searing}}
+|{{item|Skull Fracture}}
+|{{item|Spectralstorm Cannon}}
+|{{item|Speed Blaster}}
+|{{item|Star Cannon EX}}
+|{{item|Star Sputter}}
+|{{item|Starfleet}}
+|{{item|Stellar Cannon}}
+|{{item|Triploon}}
+}}
+
+==== [[Godseeker Mode]] ====
+{{itemlist
+|{{item|The Anomaly's Nanogun}}
+|{{item|Elemental Saw Launcher}}
+|{{item|Hailstorm}}
+|{{item|Holy Purge}}
+|{{item|Molecular Manipulator}}
+|{{item|Norfleet}}
+|{{item|The Ones Striker}}
+|{{item|P.G.D.R.}}
+|{{item|Septic Skewer}}
+|{{item|The Sevens Striker}}
+|{{item|Slime Gun EX}}
+|{{item|Starmada}}
+|{{item|Sulphuric Acid Cannon}}
+|{{item|Twentloon}}
+|{{item|Twenty-Twloon}}
+}}
+
+==== [[Draedon's Arsenal]] {{rare|a}} ====
+{{itemlist
+|{{item|Gauss Rifle}}
+|{{item|Heavy Laser Rifle}}
+|{{item|Matter Modulator}}
+|{{item|Pulse Rifle}}
+|{{item|Rusty Flamethrower}}
+|{{item|Taser}}
+}}
 
 == [[Magic weapons]] ==
-{{ajax|Magic weapons list}}
+=== [[Wands]] ===
+Wands are [[magic weapons]] which consume [[mana]] to fire projectiles.
+==== [[Pre-Hardmode]] ====
+{{itemlist
+|{{item|Aflaming Crystalliser}}
+|{{item|Aquamarine Staff}}
+|{{item|Blood Bath}}
+|{{item|Harvest Staff}}
+|{{item|Hellwing Staff}}
+|{{item|Hyphae Rod}}
+|{{item|Icicle Staff}}
+|{{item|Mana Rose}}
+|{{item|Parasitic Scepter}}
+|{{item|Plasma Rod}}
+|{{item|Shaderain Staff}}
+|{{item|Shadowdrop Staff}}
+|{{item|Sky Glaze}}
+|{{item|Storm Spray}}
+|{{item|War Staff}}
+|{{item|Wulfrum Staff}}
+}}
+
+==== [[Hardmode]] ====
+{{itemlist
+|{{item|Alula Australis}}
+|{{item|Arch Amaryllis}}
+|{{item|Art Attack}}
+|{{item|Asteroid Staff}}
+|{{item|Astral Staff}}
+|{{item|Astralachnea Staff}}
+|{{item|Atlantis}}
+|{{item|Bittercold Staff}}
+|{{item|Brimrose Staff}}
+|{{item|Carnage Ray}}
+|{{item|Catastrophe Clayspore}}
+|{{item|Crystal Flare Staff}}
+|{{item|Dark Harvest Staff}}
+|{{item|Demonic Pitchfork}}
+|{{item|Downpour}}
+|{{item|Dual Cane}}
+|{{item|Gleaming Magnolia}}
+|{{item|Glorious End}}
+|{{item|Heavenwing Staff}}
+|{{item|Hell Burst}}
+|{{item|Hematemesis}}
+|{{item|Icicle Trident}}
+|{{item|Infernal Rift}}
+|{{item|Keelhaul}}
+|{{item|Miasma}}
+|{{item|Night's Ray}}
+|{{item|Onyx Staff}}
+|{{item|Plague Staff}}
+|{{item|Ram's Revenge}}
+|{{item|Shifting Sands}}
+|{{item|Snowstorm Staff}}
+|{{item|Terra Ray}}
+|{{item|Undine's Retribution}}
+|{{item|Valkyrie Ray}}
+|{{item|Vesuvius}}
+|{{item|Wyvern's Call}}
+}}
+
+==== [[Godseeker Mode]] ====
+{{itemlist
+|{{item|Chrononimbus}}
+|{{item|Clamor Noctus}}
+|{{item|Clamor Noxus}}
+|{{item|Deathhail Staff}}
+|{{item|Divine Retribution}}
+|{{item|Dragon Flame Barrage}}
+|{{item|Eidolon Staff}}
+|{{item|Elemental Ray}}
+|{{item|Fate's Reveal}}
+|{{item|First Crescent}}
+|{{item|Grand Purification}}
+|{{item|Hailberd}}
+|{{item|Helium Flash}}
+|{{item|Ice Barrage}}
+|{{item|Interfacer Staff}}
+|{{item|Magnetic Meltdown}}
+|{{item|Mistlestorm}}
+|{{item|Phantasmal Fury}}
+|{{item|Phoenix Flame Barrage}}
+|{{item|Planetarium}}
+|{{item|The Prince}}
+|{{item|The Princess}}
+|{{item|Prominence}}
+|{{item|Sanguine Flare}}
+|{{item|Shadowbolt Staff}}
+|{{item|Soul Piercer}}
+|{{item|Staff of Blushie}}
+|{{item|Thorn Blossom}}
+|{{item|Ultra Liquidator}}
+|{{item|Vehemence}}
+|{{item|Venusian Trident}}
+|{{item|Viscera}}
+|{{item|Vitriolic Viper}}
+|{{item|Vivid Clarity}}
+|{{item|Void Vortex}}
+|{{item|Voltaic Climax}}
+|{{item|The Wand}}
+}}
+
+==== [[Rarity|C rarities]] (C1 to C4) ====
+{{itemlist
+|{{item|Lacelinous Nocturne}}
+|{{item|Noctic Weaver}}
+}}
+
+=== [[Spell tomes]] ===
+Spell Tomes are [[magic weapons]] which consume [[mana]] to fire projectiles.
+==== [[Pre-Hardmode]] ====
+{{itemlist
+|{{item|Caustic Claw}}
+|{{item|Coral Spout}}
+|{{item|Flare Bolt}}
+|{{item|Frost Bolt}}
+|{{item|The Insacred Texts}}
+|{{item|Salt Booklet}}
+|{{item|Salt Water Bolt}}
+|{{item|Smoldering Seahorses}}
+|{{item|Tradewinds}}
+|{{item|Waywasher}}
+}}
+
+==== [[Hardmode]] ====
+{{itemlist
+|{{item|Abyssal Tome}}
+|{{item|Aero Bolt}}
+|{{item|Burning Sea}}
+|{{item|Death Valley Duster}}
+|{{item|Eldritch Tome}}
+|{{item|Everglade Spray}}
+|{{item|Forbidden Sun}}
+|{{item|Frigidflash Bolt}}
+|{{item|The Generator}}
+|{{item|Lashes of Chaos}}
+|{{item|Nuclear Fury}}
+|{{item|Plasmaflash Bolt}}
+|{{item|Poseidon}}
+|{{item|Primordial Earth}}
+|{{item|Seething Discharge}}
+|{{item|Serpentine}}
+|{{item|Shadecrystal Barrage}}
+|{{item|Slithering Eels}}
+|{{item|Snowgrave}}
+|{{item|Starfall}}
+|{{item|Tears of Heaven}}
+|{{item|Thunder Bolt}}
+|{{item|Tome of Fates}}
+|{{item|Toxic Wisdom}}
+|{{item|Winter's Fury}}
+|{{item|Wrath of the Ancients}}
+}}
+
+==== [[Godseeker Mode]] ====
+{{itemlist
+|{{item|Apotheosis}}
+|{{item|Augar of the Elements}}
+|{{item|Biofusillade}}
+|{{item|Calamitous Vortex}}
+|{{item|The Dance of Light}}
+|{{item|Eternity}}
+|{{item|Event Horizon}}
+|{{item|Light God's Brilliance}}
+|{{item|Primordial Ancient}}
+|{{item|Recitation of the Beast}}
+|{{item|Rouge Slash}}
+|{{item|Subsuming Vortex}}
+|{{item|Twin Cranes}}
+|{{item|Unending Void}}
+|{{item|Wrath of the Cosmos}}
+|{{item|Wrath of the Dragons}}
+|{{item|Wrath of the Eldritch}}
+|{{item|Wrath of the Gods}}
+}}
+
+==== [[Rarity|C rarities]] (C1 to C4) ====
+{{itemlist
+|{{item|HPST "Malign"}}
+|{{item|Nocturnal Odyssey}}
+|{{item|Shading Manual}}
+|{{item|Technomagica}}
+|{{item|Waterfrosia}}
+|{{item|Wisdom of Survival}}
+}}
+
+=== [[Magic guns]] ===
+Magic guns are [[magic weapons]] that are similar to [[guns]] in their design, but instead of consuming [[bullet|bullets]] or other [[ammunition]], they use [[mana]] to produce a projectile inflicting magic damage.
+==== [[Pre-Hardmode]] ====
+{{itemlist
+|{{item|Abyss Shocker}}
+|{{item|Acid Gun}}
+|{{item|Magna Cannon}}
+}}
+
+==== [[Hardmode]] ====
+{{itemlist
+|{{item|Apoctosis Array}}
+|{{item|Aspid Blaster}}
+|{{item|Cryophobia}}
+|{{item|Effervescence}}
+|{{item|Fleshly Megaphone}}
+|{{item|Genisis}}
+|{{item|Ion Blaster}}
+|{{item|Lazhar}}
+|{{item|Lazinator}}
+|{{item|Nano Purge}}
+|{{item|SHPC}}
+|{{item|The Swarmer}}
+|{{item|The Watered Pew Pew}}
+|{{item|Wingman}}
+}}
+
+==== [[Godseeker Mode]] ====
+{{itemlist
+|{{item|Aether's Whisper}}
+|{{item|Aetherflux Cannon}}
+|{{item|Alpha Ray}}
+|{{item|Crius Prime}}
+|{{item|Eidolic Wail}}
+|{{item|Hadopelagic Echo}}
+|{{item|Neuraze}}
+|{{item|Omega Ray}}
+|{{item|Onyx Purge}}
+|{{item|Plasma Rifle}}
+|{{item|Purge Guzzler}}
+|{{item|Rainbow Party Cannon}}
+|{{item|Thunderstorm}}
+}}
+
+==== [[Draedon's Arsenal]] {{rare|a}} ====
+{{itemlist
+|{{item|Gatling Laser}}
+|{{item|Gauss Pistol}}
+|{{item|Plasma Caster}}
+|{{item|Pulse Pistol}}
+|{{item|Tesla Cannon}}
+}}
+
+=== Staves and other magic weapons ===
+==== [[Pre-Hardmode]] ====
+{{itemlist
+|{{item|Black Anurian}}
+|{{item|Moonstone Knives}}
+|{{item|Sparkling Empress}}
+|{{item|Worst Prism}}
+|{{item|Wulfrum Prosthesis}}
+}}
+
+==== [[Hardmode]] ====
+{{itemlist
+|{{item|Anahita's Arpeggio}}
+|{{item|Arctic Bear Paw}}
+|{{item|Belching Saxophone}}
+|{{item|Clothier's Wrath}}
+|{{item|Corrupt Hypno Flute}}
+|{{item|Cosmic Rainbow}}
+|{{item|Hadal Urn}}
+|{{item|Nystagmus}}
+|{{item|Plaguecom Tablet}}
+|{{item|Xemilumeniscent Staff}}
+}}
+
+==== [[Godseeker Mode]] ====
+{{itemlist
+|{{item|A M S}}
+|{{item|Cruel Jewel}}
+|{{item|Ethereal Knives}}
+|{{item|Face Melter}}
+|{{item|Ghastly Visage}}
+|{{item|Gruesome Eminence}}
+|{{item|Heresy}}
+|{{item|Mad Alchemist's Cocktail Glove}}
+|{{item|Pearl Gloves}}
+|{{item|Pizza Wheel}}
+|{{item|Quintessence Cannon}}
+|{{item|Rancor}}
+|{{item|Stratus Sphere}}
+|{{item|Tactician's Trump Card}}
+|{{item|Yharim's Crystal}}
+}}
+
+==== [[Rarity|C rarities]] (C1 to C4) ====
+{{itemlist
+|{{item|Vehement Gemstone}}
+}}
 
 == [[Summon weapons]] ==
-{{ajax|Summon weapons list}}
+=== [[Whips]] ===
+==== [[Hardmode]] ====
+{{itemlist
+|{{item|Cirrhotipede}}
+|{{item|Duet Hit}}
+|{{item|Neural Whipper-Snapper}}
+}}
 
-== [[Spy weapons|Spy Weapons]] ==
-{{ajax|Spy weapons list}}
+==== [[Godseeker Mode]] ====
+{{itemlist
+|{{item|The Food Chain}}
+|{{item|Miracle Smacker}}
+|{{item|Profaned Whiplash}}
+|{{item|Sign of the Operator}}
+}}
+
+==== [[Rarity|C rarities]] (C1 to C4) ====
+{{itemlist
+|{{item|Cored Line}}
+}}
+
+==== Rarity not given ====
+{{itemlist
+|{{item|Wrenching whip}}
+}}
+
+=== Minions and sentries ===
+==== [[Pre-Hardmode]] ====
+{{itemlist
+|{{item|Belladonna Spirit Staff}}
+|{{item|Blood Clot Staff}}
+|{{item|Caustic Croaker Staff}}
+|{{item|Cinder Blossom Staff}}
+|{{item|Cnidarian}}
+|{{item|Corrosive Eye Staff}}
+|{{item|Dank Staff}}
+|{{item|Deathstare Rod}}
+|{{item|Eye of Night}}
+|{{item|Fakenado Staff}}
+|{{item|Flesh of Infidelity}}
+|{{item|Frost Blossom Staff}}
+|{{item|Herring Staff}}
+|{{item|Magical Conch}}
+|{{item|Ore Spawner Staff}}
+|{{item|Polyp Launcher}}
+|{{item|Puff Shroom}}
+|{{item|Rusty Beacon Prototype}}
+|{{item|Scab Ripper}}
+|{{item|Seabound Staff}}
+|{{item|Squirrel Baron Staff}}
+|{{item|Squirrel Knight Staff}}
+|{{item|Squirrel Squire Staff}}
+|{{item|Staff of Necrosteocytes}}
+|{{item|Stormjaw Staff}}
+|{{item|Sun Spirit Staff}}
+|{{item|Vile Feeder}}
+|{{item|Warbell}}
+|{{item|Wooden Butterfly Staff}}
+|{{item|Wulfrum Controller}}
+|{{item|Wulfrum Fusion Array}}
+}}
+
+==== [[Hardmode]] ====
+{{itemlist
+|{{item|Abandoned Slime Staff}}
+|{{item|Ancient Ice Chunk}}
+|{{item|Angel's Thesis}}
+|{{item|Bad Apple}}
+|{{item|Black Hawk Remote}}
+|{{item|Borealis Bomber}}
+|{{item|Catastrophe Claysiphonophore}}
+|{{item|Caustic Staff}}
+|{{item|Christmas Carol}}
+|{{item|Cold Divinity}}
+|{{item|Corroslime Staff}}
+|{{item|Crimslime Staff}}
+|{{item|Daedalus Golem Staff}}
+|{{item|Decomposition}}
+|{{item|Deepsea Staff}}
+|{{item|Dormant Brimseeker}}
+|{{item|Dreadmine Staff}}
+|{{item|Entropy's Vigil}}
+|{{item|Eye of Light}}
+|{{item|Forgotten Apex Wand}}
+|{{item|Fracture Staff}}
+|{{item|Fuel Cell Bundle}}
+|{{item|Gastric Belcher Staff}}
+|{{item|Godspawn Helix Staff}}
+|{{item|Haunted Scroll}}
+|{{item|Hell's Bells}}
+|{{item|Hive Pod}}
+|{{item|Holy Mackerel Staff}}
+|{{item|Igneous Exaltation}}
+|{{item|Infernum Kris}}
+|{{item|The Inflator's Controller}}
+|{{item|Jet Engine}}
+|{{item|Oracle Headphones}}
+|{{item|Orthocera Shell}}
+|{{item|Pandora's Chest}}
+|{{item|Plantation Staff}}
+|{{item|Planterror Staff}}
+|{{item|Resurrection Butterfly}}
+|{{item|Sand Sharknado Staff}}
+|{{item|Shellfish Staff}}
+|{{item|Slime Puppet Staff}}
+|{{item|Spikecrag Staff}}
+|{{item|Squirrel Count Staff}}
+|{{item|Squirrel Viscount Staff}}
+|{{item|Sun God Staff}}
+|{{item|Tactical Plague Engine}}
+|{{item|Terreye Staff}}
+|{{item|Tetrachromancy}}
+|{{item|Tundra Flame Blossoms Staff}}
+|{{item|Viral Sprout}}
+|{{item|Wither Blossoms Staff}}
+}}
+
+==== [[Godseeker Mode]] ====
+{{itemlist
+|{{item|Aergian Technistaff}}
+|{{item|Ares' Exoskeleton}}
+|{{item|Atlas Munitions Beacon}}
+|{{item|Cadaverous Carrion}}
+|{{item|Calamari's Lament}}
+|{{item|Cinders of Lament}}
+|{{item|Cirnogenic Staff}}
+|{{item|Consequences of Power}}
+|{{item|Corvid Harbinger Staff}}
+|{{item|Cosmic Immaterializer}}
+|{{item|Cosmic Viper Engine}}
+|{{item|Cosmilamp}}
+|{{item|Cryogenic Staff}}
+|{{item|Dark Energy Staff}}
+|{{item|Dazzling Stabber Staff}}
+|{{item|Dragonblood Disgorger}}
+|{{item|The Dreaming Ghost}}
+|{{item|Elemental Axe}}
+|{{item|Endo Hydra Staff}}
+|{{item|Endogenesis}}
+|{{item|Energy Staff}}
+|{{item|Ethereal Subjugator}}
+|{{item|EXO-LOTL Staff}}
+|{{item|Flamsteed Ring}}
+|{{item|Flowers of Mortality}}
+|{{item|Gamma Heart}}
+|{{item|Gel Wand}}
+|{{item|Guidelight of Oblivion}}
+|{{item|Metastasis}}
+|{{item|Midnight Sun Beacon}}
+|{{item|Morpho Doomblade}}
+|{{item|Perdition}}
+|{{item|Plague Caller MK III}}
+|{{item|Quadlens Staff}}
+|{{item|Saros Possession}}
+|{{item|Sirius}}
+|{{item|Squirrel Duke Staff}}
+|{{item|Squirrel King Staff}}
+|{{item|Squirrel Prince Staff}}
+|{{item|Staff of the Mechworm}}
+|{{item|Temporal Umbrella}}
+|{{item|Universe Splitter}}
+|{{item|Vigilance}}
+|{{item|Virid Vangar}}
+|{{item|Vitreomance}}
+|{{item|Void Concentration Staff}}
+|{{item|Yharon's Kindle Staff}}
+}}
+
+==== [[Draedon's Arsenal]] {{rare|a}} ====
+{{itemlist
+|{{item|Mounted Scanner}}
+|{{item|Pole Warper}}
+|{{item|Pulse Turret Remote}}
+|{{item|Snake Eyes}}
+|{{item|Star Swallower Containment Unit}}
+}}
+
+==== [[Rarity|C rarities]] (C1 to C4) ====
+{{itemlist
+|{{item|Evercoldance}}
+}}
+
+== [[Spy weapons]] ==
+=== [[Daggers]] ===
+Daggers are [[weapons]] belonging to the [[spy]] class.
+==== [[Pre-Hardmode]] ====
+{{itemlist
+|{{item|Ashen Stalactite}}
+|{{item|Cinquedea}}
+|{{item|Crustalline}}
+|{{item|Crystalline}}
+|{{item|Feather Knife}}
+|{{item|Gilded Dagger}}
+|{{item|Gleaming Dagger}}
+|{{item|Infernal Kris}}
+|{{item|Mycoroot}}
+|{{item|Shinobi Blade}}
+|{{item|Wulfrum Knife}}
+|{{item|Wulfrum Shock Cutter}}
+}}
+
+==== [[Hardmode]] ====
+{{itemlist
+|{{item|Cobalt Kunai}}
+|{{item|Corpus Avertor}}
+|{{item|Cursed Dagger}}
+|{{item|Garnet}}
+|{{item|Gel Dart}}
+|{{item|Ichor Dagger}}
+|{{item|Infected Dagger Misses No Skeptics}}
+|{{item|Leviathan Teeth}}
+|{{item|Mambel-Jambo}}
+|{{item|Molten Piercer}}
+|{{item|Monkey Darts}}
+|{{item|Mythril Knife}}
+|{{item|Orichalcum Spiked Gemstone}}
+|{{item|Prismalline}}
+|{{item|Quasar}}
+|{{item|Radiant Star}}
+|{{item|Steel Kunai}}
+|{{item|Stellar Knife}}
+|{{item|Stellar Kunai}}
+|{{item|Stormfront Razor}}
+}}
+
+==== [[Godseeker Mode]] ====
+{{itemlist
+|{{item|Cosmic Kunai}}
+|{{item|Deific Thunderbolt}}
+|{{item|Exodimus}}
+|{{item|Jaws of Oblivion}}
+|{{item|Sacrifice}}
+|{{item|Seraphim}}
+|{{item|Shattered Sun}}
+|{{item|Tarragon Throwing Dart}}
+|{{item|Time Bolt}}
+|{{item|Utensil Poker}}
+}}
+
+=== [[Javelins]] ===
+Javelins are [[weapons]] belonging to the [[spy]] class.
+==== [[Pre-Hardmode]] ====
+{{itemlist
+|{{item|Scourge of the Desert}}
+|{{item|Turbulance}}
+}}
+
+==== [[Hardmode]] ====
+{{itemlist
+|{{item|Crystal Piercer}}
+|{{item|Cursed Spear}}
+|{{item|Ichor Spear}}
+|{{item|Incandescent Nox}}
+|{{item|Luminous Striker}}
+|{{item|Palladium Javelin}}
+|{{item|Phantom Lance}}
+|{{item|Phlegm}}
+|{{item|Scourge of the Seas}}
+|{{item|Shard of Antumbra}}
+|{{item|Spear of Destiny}}
+|{{item|Spear of Liberty}}
+|{{item|Spear of Paleolith}}
+|{{item|Wave Skipper}}
+}}
+
+==== [[Godseeker Mode]] ====
+{{itemlist
+|{{item|The Atom Splitter}}
+|{{item|Eclipse's Fall}}
+|{{item|Night's Gaze}}
+|{{item|Phantasmal Ruin}}
+|{{item|Profaned Partisan}}
+|{{item|Vermillion Angel}}
+|{{item|Wrathwing}}
+}}
+
+==== [[Draedon's Arsenal]] {{rare|a}} ====
+{{itemlist
+|{{item|Frequency Manipulator}}
+}}
+
+=== [[Spiky Balls]] ===
+Spiky balls are [[weapons]] belonging to the [[spy]] class.
+==== [[Pre-Hardmode]] ====
+{{itemlist
+|{{item|Bouncy Spiky Ball}}
+|{{item|Dirt Clump}}
+|{{item|Metal Monstrosity}}
+|{{item|Nasty Cholla}}
+|{{item|Poison Pack}}
+|{{item|Sky Stabber}}
+|{{item|Sticky Spiky Ball}}
+|{{item|Web Ball}}
+}}
+
+==== [[Hardmode]] ====
+{{itemlist
+|{{item|Burning Strife}}
+|{{item|Li'l Mine}}
+|{{item|Nychthemeron}}
+}}
+
+==== [[Godseeker Mode]] ====
+{{itemlist
+|{{item|Ecological Collapse}}
+|{{item|God's Paranoia}}
+|{{item|Hell's Sun}}
+|{{item|Shadow's Descent}}
+}}
+
+==== [[Draedon's Arsenal]] {{rare|a}} ====
+{{itemlist
+|{{item|System Bane}}
+}}
+
+=== [[Bombs]] ===
+Bombs are [[weapons]] belonging to the [[Spy]] class.
+==== [[Pre-Hardmode]] ====
+{{itemlist
+|{{item|Contaminated Bile}}
+|{{item|Meteor Fist}}
+|{{item|Seafoam Bomb}}
+}}
+
+==== [[Hardmode]] ====
+{{itemlist
+|{{item|Acidic Rain Barrel}}
+|{{item|Ballistic Poison Bomb}}
+|{{item|Blast Barrel}}
+|{{item|Bouncing Betty}}
+|{{item|Brackish Flask}}
+|{{item|Bucket of Coal}}
+|{{item|Catastrophe Claycore}}
+|{{item|Consecrated Water}}
+|{{item|Contaminated Dish}}
+|{{item|Cranium Smasher}}
+|{{item|Desecrated Water}}
+|{{item|Duststorm in a Bottle}}
+|{{item|Exif Fist}}
+|{{item|Exorcism}}
+|{{item|Fracturing Fist}}
+|{{item|Latcher Mine}}
+|{{item|Plaguenade}}
+|{{item|Shock Grenade}}
+|{{item|Skyfin Bombers}}
+|{{item|Spent Fuel Container}}
+|{{item|Star of Destruction}}
+|{{item|Totality Breakers}}
+}}
+
+==== [[Godseeker Mode]] ====
+{{itemlist
+|{{item|Celestial Nuke}}
+|{{item|Creature Capsule}}
+|{{item|Hand of God}}
+|{{item|Penumbra}}
+|{{item|Profaned Nucleus}}
+|{{item|Sealed Singularity}}
+|{{item|Supernova}}
+|{{item|Unsealed Singularity}}
+}}
+
+==== [[Draedon's Arsenal]] {{rare|a}} ====
+{{itemlist
+|{{item|Plasma Grenade}}
+|{{item|Wave Pounder}}
+}}
+
+=== [[Boomerangs]] ===
+Boomerangs are [[weapons]] that return to the player after being thrown.
+==== [[Pre-Hardmode]] ====
+{{itemlist
+|{{item|Enchanted Axe}}
+|{{item|Glaive}}
+|{{item|Infested Clawmerang}}
+|{{item|Kylie}}
+|{{item|Sand Dollar}}
+|{{item|Seashell Boomerang}}
+|{{item|Shroomerang}}
+}}
+
+==== [[Hardmode]] ====
+{{itemlist
+|{{item|Blazing Star}}
+|{{item|Brimblade}}
+|{{item|Defective Sphere}}
+|{{item|Epidemic Shredder}}
+|{{item|Equanimity}}
+|{{item|Frostcrush Valari}}
+|{{item|Hemorr-Rang}}
+|{{item|Icebreaker}}
+|{{item|Kelvin Catalyst}}
+|{{item|Mangrove Chakram}}
+|{{item|Poison I-Bee}}
+|{{item|Subduction Slicer}}
+|{{item|Terra Disk}}
+}}
+
+==== [[Godseeker Mode]] ====
+{{itemlist
+|{{item|Celestus}}
+|{{item|Diminishing Victory}}
+|{{item|Elemental Disk}}
+|{{item|Eradicator}}
+|{{item|Gearwork Shield}}
+|{{item|Ghoulish Gouger}}
+|{{item|Molten Amputator}}
+|{{item|Nanoblack Reaper}}
+|{{item|The Reaper}}
+|{{item|Toxicant Twister}}
+|{{item|Valediction}}
+}}
+
+==== [[Draedon's Arsenal]] {{rare|a}} ====
+{{itemlist
+|{{item|Dynamic Pursuer}}
+|{{item|Tracking Disk}}
+}}
+
+==== [[Rarity|C rarities]] (C1 to C4) ====
+{{itemlist
+|{{item|Dissfusion Disk}}
+}}
+
+=== Other spy weapons ===
+==== [[Pre-Hardmode]] ====
+{{itemlist
+|{{item|Blobfish Plushie}}
+|{{item|Bloodinator 1}}
+|{{item|Bouncing Eyeball}}
+|{{item|Bundle o' Bones}}
+|{{item|Demon Core}}
+|{{item|Fishbone Boomerang}}
+|{{item|Hardened Honeycomb}}
+|{{item|Iron Francisca}}
+|{{item|Lead Tomahawk}}
+|{{item|Lionfish}}
+|{{item|Rot Ball}}
+|{{item|Sea Stone Shuriken}}
+|{{item|Sludge Splotch}}
+|{{item|Snap Clam}}
+|{{item|Throwing Brick}}
+|{{item|Tooth Ball}}
+|{{item|Urchin Stinger}}
+|{{item|Warglaive}}
+}}
+
+==== [[Hardmode]] ====
+{{itemlist
+|{{item|Adamantite Throwing Axe}}
+|{{item|Apoctolith}}
+|{{item|Auroradical Throw}}
+|{{item|Celestial Reaper}}
+|{{item|Crushsaw Crasher}}
+|{{item|Death-Needle Stinger}}
+|{{item|Deck of Souls}}
+|{{item|Deep Wounder}}
+|{{item|Duke's Decapitator}}
+|{{item|Fantasy Talisman}}
+|{{item|Frosty Flare}}
+|{{item|Gacruxian Mollusk}}
+|{{item|Grave Grimreaver}}
+|{{item|Heavenfallen Stardisk}}
+|{{item|Ice Star}}
+|{{item|The Last Lightice}}
+|{{item|Leonid Progenitor}}
+|{{item|Regulus Riot}}
+|{{item|Sandslasher}}
+|{{item|Slick Cane}}
+|{{item|Terror Talons}}
+|{{item|Titanium Shuriken}}
+|{{item|Wreath of Belial}}
+}}
+
+==== [[Godseeker Mode]] ====
+{{itemlist
+|{{item|Alpha Virus}}
+|{{item|Bloodsoaked Crasher}}
+|{{item|Deep Sea Dumbbell}}
+|{{item|Digital Cheese Spear}}
+|{{item|Executioner's Blade}}
+|{{item|The Final Dawn}}
+|{{item|Flame Boy Popsicle}}
+|{{item|Hypothermia}}
+|{{item|Pastranion}}
+|{{item|Refraction Rotor}}
+|{{item|Sylvan Slasher}}
+|{{item|Tiny Planet}}
+}}
+
+==== Rarity not given ====
+{{itemlist
+|{{item|Razor Teeth}}
+}}
 
 == [[Classless weapons]] ==
-{{ajax|Classless weapons list}}
+==== [[Pre-Hardmode]] ====
+{{itemlist
+|{{item|Aero Dynamite}}
+|{{item|Aestheticus}}
+|{{item|Celesticus}}
+|{{item|Deeepscale Bomb}}
+|{{item|Golden Gun}}
+|{{item|Magnum}}
+|{{item|Marked Magnum}}
+|{{item|Star Struck Water}}
+|{{item|Wulfrum Digging Turtle}}
+}}
+
+==== [[Hardmode]] ====
+{{itemlist
+|{{item|Bazooka}}
+|{{item|Earthen Clicker}}
+|{{item|Elephant Killer}}
+|{{item|Elusive Feather}}
+|{{item|Eye of Magnus}}
+|{{item|Hi-Scan Camera}}
+|{{item|Hydra}}
+|{{item|Lightning Hawk}}
+|{{item|Lunic Eye}}
+|{{item|Trash of Magnus}}
+|{{item|Varroa Hack}}
+|{{item|Yanmei's Knife}}
+}}
+
+==== [[Godseeker Mode]] ====
+{{itemlist
+|{{item|Devious Aestheticus}}
+|{{item|Neutron Star}}
+|{{item|Ogscule}}
+|{{item|Relic of Deliverance}}
+|{{item|Relic of Ruin}}
+|{{item|Twisted Netherite Scythe}}
+|{{item|Tyrant Shield}}
+}}
+
+==== Rarity not given ====
+{{itemlist
+|{{item|Death Whistle}}
+|{{item|Vehicle-Borne Improvised Explosive Device}}
+}}
 
 == See Also ==
-*[[tgc:Weapons|Weapons]] on the vanilla wiki. 
+*[[tgc:Weapons|Weapons]] on the vanilla wiki.
 
 {{Master Template Weapons}}
 [[Category:Weapon items|*]]
