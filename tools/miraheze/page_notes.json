@@ -10,5 +10,24 @@
   },
   "Vanilla item recipes": {
     "changes": "the recipes of this page are applied in game (added, or replacing a vanilla recipe that shares an ingredient)"
+  },
+  "Elemental Mix": {
+    "changes": "inflicted by new weapons (Elemental Claymore...)",
+    "partial": "effects (in the Calamity Mod, Elemental Mix is a single debuff: -25 health per second on the player, -200 on enemies; it does not inflict the four debuffs of this page)"
+  },
+  "Extreme Gravity": {
+    "partial": "effects (in the Calamity Mod, only infinite flight is disabled and flight time is reduced by 25%; Bee Wings are not spared)"
+  },
+  "Temporal Sadness": {
+    "partial": "effects (in the Calamity Mod, the debuff only slows enemies down, by about 17%; their damage is not reduced)"
+  },
+  "Vaporfied": {
+    "partial": "effects (in the Calamity Mod: -4 health per second on the player, -15 on enemies with a small slowdown; no defense or movement speed loss)"
+  },
+  "Crumbling": {
+    "partial": "the page is empty; in the Calamity Mod, Crumbling lowers damage reduction (x0.92 on enemies; -10 defense and x0.7 damage reduction on the player)"
+  },
+  "Dyes": {
+    "partial": "Galactic Dye is not in the game"
   }
 }

@@ -25,10 +25,12 @@ import json
 import io
 import os
 import re
+import sys
 from collections import Counter, defaultdict
 
 import miraheze_compat
-from miraheze_banner import calamity_changes, changed_parts, origin_of, partial_pages, status_module, untested_pages
+from miraheze_banner import (calamity_changes, changed_parts, known_gaps, origin_of, partial_pages, status_module,
+                              untested_pages, value_gaps, DRIFT_STATS)
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 WIKI = os.path.join(ROOT, "wiki")
@@ -116,7 +118,27 @@ TPL_LINK = re.compile(r"\{\{\s*(?:item|npc|buff|enemy)\s*\|\s*([^|}\n]+)", re.I)
 VANILLA = set()
 OVERRIDES = {}
 PAGE_NOTES = {}  # tools/miraheze/page_notes.json : titre -> {changes, partial} notés à la main
+WIKIGG_FILES = {}  # titre du wiki officiel -> fichier dans wikigg_dump/
 WIKIGG = {}  # titre du wiki officiel (calamitymod.wiki.gg) -> titre de sa page, redirections suivies
+
+
+def in_game_names():
+    """Noms affichés en jeu (en minuscules) : Calamity (localisation), nos réécritures (Mods.CalamityMod.hjson), Terraria."""
+    sys.path.insert(0, os.path.join(ROOT, "tools"))
+    import hjson
+    from gen_localization import load_calamity_strings
+    names = {v.lower() for k, v in load_calamity_strings().items() if k.endswith(".DisplayName")}
+
+    def walk(obj, key=""):
+        if isinstance(obj, dict):
+            for k, v in obj.items():
+                walk(v, k)
+        elif isinstance(obj, str) and key.endswith("DisplayName"):
+            names.add(obj.lower())
+    path = os.path.join(ROOT, "Localization", "en-US", "Mods.CalamityMod.hjson")
+    if os.path.exists(path):
+        walk(hjson.load(open(path, encoding="utf-8-sig")))
+    return names | {n.lower() for n in VANILLA}
 
 
 def wikigg_title(title):
@@ -127,8 +149,9 @@ def wikigg_title(title):
         if not os.path.exists(os.path.join(folder, "index.json")):
             WIKIGG[None] = None
             return None
-        for t in json.load(open(os.path.join(folder, "index.json"), encoding="utf-8")):
+        for t, f in json.load(open(os.path.join(folder, "index.json"), encoding="utf-8")).items():
             WIKIGG[t] = t
+            WIKIGG_FILES[t] = f
         redirects = json.load(open(os.path.join(folder, "redirects.json"), encoding="utf-8"))
         for src, dst in redirects.items():
             dst = dst.split("#")[0]
@@ -205,11 +228,32 @@ def build():
     wiki_index = json.load(open(os.path.join(ROOT, "data", "wiki_index.json"), encoding="utf-8"))
     by_file = {v["file"]: v for v in wiki_index.values()}
     changes = calamity_changes(wiki_index)
+    gaps = known_gaps(wiki_index, changes)
+    game_names = in_game_names()
     legacy_titles = {v["title"] for v in wiki_index.values()
                      if (v.get("implemented") or "").startswith(("Content/Legacy", "Common/Legacy"))}
     partial = partial_pages(by_file)
     untested = untested_pages([t for t, s in status.items() if s in ("done", "generic")],  # contenu ajouté par le mod
                               [t for t, s in status.items() if s == "game" and (t in changes or t in legacy_titles)])
+    # Contenu ajouté par le mod (07/12) : une page de Calamity qui le cite hors Trivia / See also / Gallery (ennemis
+    # d'un événement, source d'un debuff, objet d'un sac) décrit le jeu tel que le mod le modifie
+    added = {t for t, s in status.items() if s in ("done", "generic")}
+    redirect_to = {t: m.group(1).strip() for t, p in pages.items() if p["ns"] == "Main"
+                   for m in [REDIRECT.match(p["text"])] if m}
+
+    def cited_added(text):
+        text = re.split(r"^==+\s*(?:Trivia|See [Aa]lso|Gallery|History|References)\s*==+\s*$", text, flags=re.M)[0]
+        refs = re.findall(r"\[\[([^\]|#]+)", text)
+        # {{item|mode=table|Rainbow Rod}} : premier paramètre sans « = »
+        for args in re.findall(r"\{\{(?:item|i|npc|cbuff|buff)\|([^{}]+)\}\}", text):
+            refs += [a for a in args.split("|") if "=" not in a][:1]
+        found = []
+        for r in refs:
+            r = r.strip()
+            r = redirect_to.get(r, r)
+            if r in added and r not in found:
+                found.append(r)
+        return found
     banner = {}
     for t, p in pages.items():
         if p["ns"] != "Main" or REDIRECT.match(p["text"]):
@@ -225,11 +269,22 @@ def build():
                 d["changes"] = ", ".join(changes[t])
         if st in ("done", "game", "generic", "terraria") and t in partial:
             d["partial"] = 1
+        # Contenu de Calamity : ce que la page décrit et que le jeu ne fait pas (stats non appliquées, fonctionnement
+        # différent d'après le wiki officiel), 07/12
+        if st == "game" and origin in ("calamity", "modified") and gaps.get(t):
+            d["partial"] = "; ".join(gaps[t])
         # Listes et mécaniques classées « dans le jeu » à la main (status_overrides.json) : rien ne relie leur contenu
         # au code, le bandeau ne dit pas « comme la page le décrit » (overview) ; écarts connus et changements du mod
         # notés à la main (page_notes.json, 07/12 : Lore, Mod Calls)
         if st == "game" and t in OVERRIDES and origin == "calamity":
             d["overview"] = 1
+        if st == "game" and d.get("origin") == "calamity":
+            found = cited_added(p["text"])
+            if found:
+                d.pop("overview", None)
+                d["origin"] = "modified"
+                d["changes"] = "new content: " + ", ".join(found[:3]) \
+                    + (f" and {len(found) - 3} more" if len(found) > 3 else "")
         note = PAGE_NOTES.get(t, {})
         if note.get("changes"):
             d.pop("overview", None)
@@ -238,11 +293,32 @@ def build():
             d["partial"] = note["partial"]
         # Lien vers le wiki officiel (07/12) : pages gardées pour l'histoire et contenu de Calamity que le mod ne change
         # pas (même titre, ou redirection, sur calamitymod.wiki.gg ; wikigg_dump/ de tools/fetch_wikigg.py)
-        if st == "history" or d.get("origin") == "calamity":
-            # titre de la page, sinon une redirection vers elle (The Fabricational Quartet <- Exo Mechs)
+        # titre de la page, sinon une redirection vers elle (The Fabricational Quartet <- Exo Mechs)
+        gg = None
+        if st in ("history", "game"):
             gg = next((wikigg_title(x) for x in [t] + sorted(aliases_of.get(norm(t), [])) if wikigg_title(x)), None)
-            if gg:
-                d["wikigg"] = gg
+        if gg and (st == "history" or d.get("origin") == "calamity"):
+            d["wikigg"] = gg
+        entry = p["entry"] or {}
+        # nom : le wiki officiel ne connaît la page que sous un autre nom, et le mod ne renomme rien (07/12)
+        # (sauf titre qui est un nom du jeu : Signus, Envoy of the Devourer ; ensembles d'armure, que le wiki officiel
+        # appelle « set »)
+        if gg and st == "game" and gg.lower() != t.lower() and "name" not in changes.get(t, []) \
+                and d.get("origin") in ("calamity", "modified") and t not in OVERRIDES \
+                and t.lower() not in game_names and not t.endswith(" armor") and entry.get("infobox") \
+                and (entry.get("status") != "group" or "boss" in str(entry.get("type", "")).lower()):
+            gap = f"name ({gg} in the Calamity Mod)"
+            d["partial"] = gap if d.get("partial") in (None, 1) else f"{d['partial']}; {gap}"
+        # valeurs de l'infobox qui diffèrent du wiki officiel (07/12, l'utilisateur : « refaire une vérification pour
+        # toutes ») : seulement si le mod n'applique pas les stats de la page
+        if gg and st == "game" and d.get("origin") in ("calamity", "modified") and "stats" not in changes.get(t, [])                 and t not in OVERRIDES:
+            path = os.path.join(ROOT, "wikigg_dump", WIKIGG_FILES.get(gg, ""))
+            # objet ou PNJ seul : ses stats sont déjà comparées au code (known_gaps), plus fiable
+            skip = () if entry.get("status") == "group" else DRIFT_STATS
+            fields = value_gaps(p["text"], read(path), skip) if WIKIGG_FILES.get(gg) and os.path.isfile(path) else []
+            if fields:
+                gap = f"values ({', '.join(fields)} are different in the Calamity Mod)"
+                d["partial"] = gap if d.get("partial") in (None, 1) else f"{d['partial']}; {gap}"
         if st in ("done", "game", "generic") and t in untested:
             d["untested"] = 1
         if t in todo_links:

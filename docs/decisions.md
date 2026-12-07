@@ -6134,8 +6134,8 @@ dans un monde Crimson (pages).
   inchangé (bleu), de Calamity changé (cyan : stats de `WikiData/stats.json`, recette de « Recettes changées » de
   `reports/recipes.md`, butin des « Ajouts » de `reports/loot_applied.md`, nom renommé, comportement codé dans `Common/`),
   ancien contenu de Calamity remis (ambre : code dans `Content/Legacy` ou `Common/Legacy` ; le bandeau dit qu'il existait
-  quand le wiki a été écrit), ajouté par le mod (vert). **[choix]** Les éléments (toutes les armes) ne comptent pas comme
-  un changement. Couleur des liens selon l'origine : à faire plus tard (« à terme »).
+  quand le wiki a été écrit), ajouté par le mod (vert). ~~**[choix]** Les éléments (toutes les armes) ne comptent pas comme
+  un changement.~~ (renversé le 07/12, voir plus bas : éléments, résistances, sprite, Taming et textes comptent.) Couleur des liens selon l'origine : à faire plus tard (« à terme »).
 - **[validé 07/12]** Wiki Miraheze, bandeaux (demande du 07/12) : les pages hors sujet (Community Modifications,
   Community Games, Concept Art, Latest Versions, Caeles Mod, Voidmaster's Threnody) et le contenu retiré décrit au passé
   (Ice Tomb, Prepare to Die\Cry, Rare item variants), ainsi que les 222 changelogs, sont gardés avec un bandeau « Kept
@@ -6186,8 +6186,30 @@ dans un monde Crimson (pages).
   (recettes des objets de Terraria de nos pages « Recipes_*_register », rangées comme sur le wiki officiel).
 - **[technique 07/12]** Wiki : le Fandom a remplacé « armor » par « coverings » (page Coverings : « Meteor coverings »,
   « File:Meteor coverings.png ») ; à l'export, un lien « X coverings » absent redirige vers « X armor » (notre page, sinon
-  celle du wiki Terraria) et l'image vers « X armor.png » quand nous l'avons (84 redirections). 23 images d'ensembles de
-  Terraria manquent encore (Meteor, Cobalt, Molten...).
+  celle du wiki Terraria) et l'image vers « X armor.png » quand nous l'avons (106 redirections). Les 22 images d'ensembles
+  de Terraria qui manquaient (Meteor, Cobalt, Molten...) ont été téléchargées dans `terraria_sprites/` (accord de
+  l'utilisateur, 07/12).
+- **[validé 07/12]** Wiki, bandeaux « From the Calamity Mod » revérifiés (demande du 07/12 : « pour les exo mech le nom
+  est changé, le sprite est changé, il y a maintenant le système de résistances »). Comptent comme un changement du mod
+  (bandeau cyan, `tools/miraheze_banner.py`, `calamity_changes`) : stats, recette, butin, nom (page renommée, ou objet
+  renommé en jeu dont le nom du wiki redirige vers la page de groupe : Phantoplasm Dye → Dyes), comportement codé dans
+  `Common/`, **élément** d'arme et **résistances** de PNJ ou d'armure (`WikiData/elements.json`), **sprite** du wiki
+  (`Assets/Overrides/Generated/`), méthode de **Taming** propre au boss, **textes** de Calamity réécrits en jeu
+  (`Mods.CalamityMod.hjson` : Spy, coverings...), objets à nous ajoutés à une page de groupe (trophées), et
+  **nouveau contenu** : la page cite (hors Trivia, See also, Gallery, History, References) une page de contenu ajouté
+  par le mod (ennemis de l'Acid Rain, sources d'un debuff, objets d'un sac...). **[choix]** Ce qui manque (`partial`) :
+  stats de l'infobox qui diffèrent du code et ne sont pas appliquées ; fonctionnement différent d'après
+  `data/wikigg_diff.json` ; nom (le wiki officiel ne connaît la page que sous un autre nom) ; **valeurs** de l'infobox
+  dont les nombres diffèrent de la page du wiki officiel (`value_gaps` : set bonus, durées, effets de debuff, prix,
+  temps d'utilisation... ; pour un objet ou un PNJ seul, seulement les champs que la comparaison au code ne couvre pas) ;
+  notes écrites à la main d'après le code de Calamity (`tools/miraheze/page_notes.json` : Extreme Gravity, Temporal
+  Sadness, Vaporfied, Elemental Mix, Crumbling, Dyes). Résultat : 94 pages restent « From the Calamity Mod » sans
+  écart, dont 62 listes ou mécaniques (`overview`) et 14 pages vérifiées une à une (Daybroken, Tarra Life, Frozen
+  Lungs, Modifiers, Hair Dyes...). Limite : un sprite de PNJ différent du wiki (Exo Mechs) n'est pas détectable
+  automatiquement, seuls les sprites d'objets remplacés le sont.
+- **[technique 07/12]** `build.txt` : `terraria_sprites/`, `fandom_commons_sprites/` et `fandom_sprites_case/` ajoutés à
+  `buildIgnore`. Les images du wiki partaient dans le `.tmod` (38 Mo, 2164 avertissements « unknown image type », un
+  empaquetage de plusieurs heures) ; il fait maintenant 7,8 Mo et se construit en 17 s.
 
 ## 11. Addons (« community modifications », `reports/addons.md`) et sources de `OtherMods/`
 

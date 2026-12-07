@@ -8,8 +8,10 @@ changer un statut, une note de test ou une différence avec le Fandom ne réécr
 - changed_parts : parties d'une page de wiki/ qui diffèrent de la page d'origine du Fandom.
 """
 import glob
+import json
 import os
 import re
+import sys
 from collections import Counter
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -210,7 +212,7 @@ def status_module(data):
 def calamity_changes(index):
     """Titre -> ce que le mod change à un contenu de Calamity : stats (WikiData/stats.json), recette (reports/recipes.md,
     « Recettes changées »), butin (reports/loot_applied.md, « Ajouts »), nom (page renommée), comportement (code dans
-    Common/). Les éléments (appliqués à toutes les armes) ne comptent pas."""
+    Common/), éléments et résistances, sprite, Taming, textes réécrits (glossary.json), objets ajoutés au groupe."""
     import json
     by_file = {v["file"]: v["title"] for v in index.values() if v.get("file")}
     out = {}
@@ -237,15 +239,111 @@ def calamity_changes(index):
         part = text.split("## Ajouts", 1)[-1].split("\n## ", 1)[0]
         for m in re.finditer(r"^- \*\*(.+?)\*\* :", part, re.M):
             add(m.group(1).strip(), "drops")
+    titles = {v["title"] for v in index.values() if v.get("kind") == "content"}
+    by_class = {}
     for v in index.values():
         if v.get("kind") != "content":
             continue
+        for c in v.get("calamity") or []:
+            by_class.setdefault(c.get("class"), v["title"])
         if v.get("status") == "renamed":
             add(v["title"], "name")
         impl = v.get("implemented") or ""
         if v.get("status") in ("official", "renamed", "group") and impl.startswith("Common/") \
                 and not impl.startswith(("Common/Elements", "Common/Legacy")):
             add(v["title"], "behaviour")
+        # page officielle complétée par du contenu à nous (trophées et masques des boss du mod...)
+        if v.get("status") in ("official", "renamed", "group") and impl.startswith("Content/"):
+            add(v["title"], "new items")
+    # Éléments (07/12, l'utilisateur : « il y a maintenant le système de résistances ») : élément d'arme, affinités de
+    # PNJ, résistances d'armure (WikiData/elements.json, par nom ; les alias renvoient au titre de la page)
+    elements = json.load(open(os.path.join(ROOT, "WikiData", "elements.json"), encoding="utf-8"))
+    alias_page = {n: page for page, names in elements.get("aliases", {}).items() for n in names}
+    # nom d'un membre de la page (XF-09 Ares, XM-05 Thanatos Head, Titan Heart Mask) : redirection du wiki vers elle
+    redirect = {v["title"]: v["target"].split("#")[0] for v in index.values() if v.get("kind") == "redirect"}
+
+    def page_of(name):
+        base = re.sub(r"\s+(Head|Body|Tail|Body\d*)$", "", name or "")
+        return next((x for x in (name if name in titles else None, alias_page.get(name), redirect.get(name),
+                                 redirect.get(base)) if x in titles), None)
+    sys.path.insert(0, os.path.join(ROOT, "tools"))
+    from gen_localization import load_calamity_strings
+    cal_name = {k.split(".")[-2]: v for k, v in load_calamity_strings().items() if k.endswith(".DisplayName")}
+
+    def page_of_class(cls):
+        return by_class.get(cls) or page_of(cal_name.get(cls))
+    for key, what in (("items", "element"), ("npcs", "resistances"), ("armors", "resistances")):
+        for name in elements.get(key, {}):
+            add(page_of(name), what)
+    # Textes de Calamity réécrits en jeu (tools/glossary.json : Spy, coverings...) : clé Items.X.Classe.Tooltip,
+    # Buffs.Classe.Description...
+    path = os.path.join(ROOT, "Localization", "en-US", "Mods.CalamityMod.hjson")
+    if os.path.exists(path):
+        import hjson
+
+        def walk(d, prefix=()):
+            for k, x in d.items():
+                if isinstance(x, dict):
+                    yield from walk(x, prefix + (k,))
+                else:
+                    yield prefix + (k,)
+        ours = hjson.load(open(path, encoding="utf-8-sig"))
+        for key in walk(ours):
+            if len(key) < 3 or key[0] not in ("Items", "NPCs", "Buffs", "Projectiles", "Tiles"):
+                continue
+            if key[-1] != "DisplayName":
+                add(page_of_class(key[-2]), "text")
+                continue
+            # objet renommé dont le nom du wiki mène à une page de groupe (Phantoplasm Dye -> Dyes)
+            node = ours
+            for k in key:
+                node = node[k]
+            add(page_of_class(key[-2]) or page_of(node), "name")
+    # Sprite du wiki à la place de celui de Calamity (tools/gen_sprites.py : tous les modes ou Full Fandom seulement)
+    for sub in ("Items", os.path.join("Full", "Items")):
+        folder = os.path.join(ROOT, "Assets", "Overrides", "Generated", sub)
+        for name in os.listdir(folder) if os.path.isdir(folder) else []:
+            add(page_of_class(name[:-4]), "sprite")
+    # Taming (Common/Taming : méthode propre à un boss, citée par le titre de sa page)
+    for path in glob.glob(os.path.join(ROOT, "Common", "Taming", "**", "*.cs"), recursive=True):
+        for name in re.findall(r'(?:case\s+|^\s*)"([^"\n]+)"\s*(?::|=>)', open(path, encoding="utf-8-sig").read(), re.M):
+            if name in titles:
+                add(name, "taming")
+    return out
+
+
+# Verdicts de tools/compare_wikigg.py (data/wikigg_diff.json) : l'infobulle du Fandom décrit un autre fonctionnement que
+# Calamity 2.2.2 (les autres verdicts ne sont que de la formulation)
+DIFFERENT_VERDICTS = {"inventée", "mélange", "ancienne version", "refonte", "modifiée", "valeurs", "mélange de versions",
+                      "homonyme", "addon"}
+DRIFT_STATS = {"damage": ("damage", "damageRatio"), "use": ("useAnimation",), "velocity": ("shootSpeed",),
+               "knockback": ("knockBack",), "mana": ("mana",), "life": ("lifeRatio",), "defense": ("defense",),
+               "critical": ("crit",)}
+
+
+def known_gaps(index, changes):
+    """Titre -> ce que la page décrit et que le jeu ne fait pas (07/12) : stats de l'infobox qui diffèrent du code et que
+    WikiData/stats.json n'applique pas ; fonctionnement différent d'après la comparaison avec le wiki officiel
+    (data/wikigg_diff.json), sauf si le mod a codé le comportement de la page."""
+    stats = json.load(open(os.path.join(ROOT, "WikiData", "stats.json"), encoding="utf-8"))
+    applied = {}
+    for key in ("items", "npcs", "fullItems", "fullNpcs"):
+        for entry in stats.get(key, {}).values():
+            applied.setdefault(entry.get("page"), set()).update(entry)
+    out = {}
+    for v in index.values():
+        # page de groupe (ensemble d'armure, boss à plusieurs parties) : l'infobox donne le total, le code une pièce
+        if v.get("kind") != "content" or not v.get("drift") or v.get("status") == "group":
+            continue
+        done = applied.get(v.get("file"), set())
+        missing = [f for f in v["drift"] if not done & set(DRIFT_STATS.get(f, (f,)))]
+        if missing:
+            out.setdefault(v["title"], []).append("stats (" + ", ".join(missing) + ")")
+    path = os.path.join(ROOT, "data", "wikigg_diff.json")
+    if os.path.exists(path):
+        for d in json.load(open(path, encoding="utf-8")):
+            if d.get("verdict") in DIFFERENT_VERDICTS and "behaviour" not in changes.get(d["title"], []):
+                out.setdefault(d["title"], []).append("effects (the Calamity Mod works differently now)")
     return out
 
 
@@ -262,3 +360,45 @@ def origin_of(entry, status, changes):
     if status == "terraria":
         return "terraria"
     return None
+
+
+# Champs d'infobox comparés au wiki officiel (07/12) : nom affiché dans le bandeau ; playereffects (wiki officiel) =
+# effects (Fandom)
+VALUE_FIELDS = {"defense": "defense", "damage": "damage", "use": "use time", "duration": "duration",
+                "effects": "effects", "setbonus": "set bonus", "life": "life", "knockback": "knockback",
+                "velocity": "velocity", "mana": "mana", "critical": "critical chance", "buffduration": "buff duration",
+                "debuffduration": "debuff duration", "dr": "damage reduction", "rare": "rarity", "buy": "buy price",
+                "sell": "sell value"}
+COIN = {"cc": 1, "sc": 100, "gc": 10000, "pc": 1000000}
+
+
+def _infobox_values(text):
+    m = re.search(r"\{\{\s*[^{}|]*infobox", text or "", re.I)
+    if not m:
+        return {}
+    out = {}
+    for k, v in template_params(template_at(text, m.start())).items():
+        k = "effects" if k == "playereffects" else k
+        if k in VALUE_FIELDS:
+            out[k] = out.get(k, "") + " " + v
+    return out
+
+
+def _numbers(v):
+    """Nombres d'un champ (prix ramenés en pièces de cuivre, {{dv}} réduit au mode normal, liens et images ignorés)."""
+    v = re.sub(r"(?<=\d),(?=\d{3})", "", v)
+    v = re.sub(r"\{\{dv\|([^|}]*)[^}]*\}\}", lambda m: m.group(1), v)
+    v = re.sub(r"\{\{value\|([^}]*)\}\}", lambda m: str(sum(int(x or 0) * 100 ** (3 - i) for i, x in enumerate(
+        (m.group(1).split("|") + ["0"] * 4)[:4]) if x.strip().isdigit())), v)
+    v = re.sub(r"\{\{(cc|sc|gc|pc)\|(\d+)\}\}", lambda m: str(int(m.group(2)) * COIN[m.group(1)]), v)
+    v = re.sub(r"\[\[File:[^\]]*\]\]|\{\{(?:item|cbuff|buff|key|sound)\|[^}]*\}\}|<[^>]+>", " ", v)
+    return sorted(re.findall(r"\d+(?:\.\d+)?", v))
+
+
+def value_gaps(ours, official, skip=()):
+    """Champs de l'infobox dont les nombres diffèrent entre notre page et celle du wiki officiel (qui décrit Calamity
+    2.2.2) : la page donne des valeurs que le jeu n'a pas. « Varies » et champs absents d'un côté : pas comparés ;
+    `skip` : champs déjà comparés au code (stats d'un objet ou d'un PNJ, known_gaps)."""
+    a, b = _infobox_values(ours), _infobox_values(official)
+    return [VALUE_FIELDS[k] for k in VALUE_FIELDS
+            if k in a and k in b and k not in skip and _numbers(a[k]) and _numbers(a[k]) != _numbers(b[k])]

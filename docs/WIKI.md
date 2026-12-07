@@ -138,6 +138,9 @@ Icône d'onglet (ManageWiki, `$wgFavicon`, 07/12) : `wiki_sprites_custom/Calamit
   main dans `tools/miraheze/page_notes.json` (07/12). Les listes et mécaniques `game` de `status_overrides.json` disent
   que leurs détails n'ont pas tous été comparés au jeu (`overview`). Pages `history` et contenu de Calamity inchangé :
   lien vers la page du wiki officiel (`wikigg`, d'après `wikigg_dump/` de `tools/fetch_wikigg.py`, local).
+  Changements et écarts détectés automatiquement (`calamity_changes`, `known_gaps`, `value_gaps` de
+  `tools/miraheze_banner.py`, nouveau contenu cité par la page dans `tools/miraheze_export.py`) : liste et règles dans
+  `docs/decisions.md`, section 10 (07/12).
 - **Contenu pas fait dans les pages** : tout lien vers une page `todo` (ou une redirection vers elle) est en gris-bleu
   pointillé, couleur distincte de l'orange des liens normaux (sélecteurs générés à la fin de `MediaWiki:Common.css`) ; le bandeau d'une page faite compte ses liens vers
   du contenu à faire (catégorie « Faddon: partly done »). Pour une partie de texte qui n'est pas un lien :
