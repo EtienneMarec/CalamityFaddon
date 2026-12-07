@@ -1,0 +1,31 @@
+{{item infobox
+| type = Weapon
+| damagetype = {{mode||Melee}}
+| damage = {{mode||666}}
+| knockback = {{mode||6.5}}
+| use = {{mode||8}}
+| auto = {{mode||yes}}
+| stack = 1
+| rare = 15
+| hardmode = yes
+| postml = yes
+| debuff = {{mode||War Cleave}}
+| duration = {{mode||5 seconds}}
+| tooltip = {{mode|Has no known effect|Stabs inflict War Cleave<br/>Killing an enemy calls down three blades of War on nearby foes}}
+| sell = {{value|0|48}}
+}}
+
+'''War, Horseman of the Apocalypse''' is a [[Godseeker Mode]] item crafted at the [[Cosmic Anvil]] from an [[tgc:Iron Shortsword|Iron Shortsword]], [[Auric Bar]]s, [[Cosmilite Bar]]s and a large amount of [[Bloodbath Dye]]. It looks like a blood-red Iron Shortsword.
+
+The old wiki only lists its recipe: {{mode|in Full Fandom, it has no effect.|it is an endgame [[shortsword]]. Its stabs inflict [[War Cleave]] for 5 seconds, and each enemy killed calls down three red blades of War from the sky, which home in on nearby enemies for half of the damage and also inflict War Cleave.}}
+
+== Crafting ==
+=== Recipe ===
+{{recipes|view=infobox|result={{PAGENAME}}}}
+
+== Notes ==
+* The old wiki had no page for this item: it only appeared in the recipes of the Cosmic Anvil. This page was written for Calamity Faddon.
+{{mode||* Like other shortswords, it charges [[Shortstrike]].}}
+
+== Trivia ==
+* Its name refers to War, the red rider among the Four Horsemen of the Apocalypse, also referenced by [[Polyphemalus]]' Astigmageddon.

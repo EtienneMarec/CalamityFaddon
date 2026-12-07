@@ -6240,6 +6240,24 @@ dans un monde Crimson (pages).
   (Shadows of Abaddon, 4 redirections) à déclarer dans Special:Interwiki ; Scarlet Devil -> Scarlet Angel et Virid
   Vanguard (buff) -> Virid Vanguard (objets de Calamity sans page) ; War, Horseman of the Apocalypse (Weapon) (objet
   du Fandom cité dans une recette, sans page).
+- **[validé 07/12]** **Scarlet Devil = Vermillion Angel** et **Virid Vanguard = Virid Vangar** : le Fandom a renommé
+  ces deux objets de Calamity (Scarlet Devil -> Scarlet Angel -> Vermillion Angel, redirection jamais mise à jour ;
+  Virid Vanguard déplacé sans redirection, ses listes le citent encore). Leurs pages décrivent la version de
+  2.0.1.005 : Vermillion Angel = infobulle, recette (Wrathwing, Phantasmal Ruin, Shadowspec Bar) et +20 % de critique de
+  Scarlet Devil ; Virid Vangar = Ancient Manipulator, 8 barres, mana 10, use 14, recul 5, Turquoise de Virid Vanguard
+  (Empress Blade -> Blade Staff, Rear Gar et le gar : vandalisme). Nos deux objets (`WikiWeapons1119c.cs`, écrits
+  d'après les pages) faisaient doublon. Règle commune des objets renommés et refaits (23/10, 29/10) par
+  `tools/glossary.json` -> `replacements` : Full Fandom = notre objet, celui de Calamity masqué ; Calamity++ = l'objet
+  de Calamity sous le nom du wiki, le nôtre masqué. **[technique]** `gen_baseline.py` cherche l'objet au nom de la page
+  dans tout `Content/` pour ces remplacements (avant : `Content/Legacy/` seulement). Redirections de `wiki/` : Scarlet
+  Devil -> Vermillion Angel, Virid Vanguard et Virid Vanguard (buff) -> Virid Vangar.
+- **[validé 07/12]** **War, Horseman of the Apocalypse** (cité seulement par une recette de la Cosmic Anvil) : proposition
+  A, mais dans **les deux modes** (règle du 29/10, rappelée le 07/12 : un objet que le wiki connaît sans lui donner
+  d'effet n'en a pas en Full Fandom, seulement en Calamity++). Full Fandom : objet sans attaque, infobulle « Has no known
+  effect », fabricable par la recette du wiki. Calamity++ **[choix]** : épée courte (estoc, true melee) 666 dégâts, use
+  8, recul 6,5, rareté 15, War Cleave 5 s ; chaque ennemi tué fait tomber 3 lames rouges du ciel (à 10 blocs au-dessus,
+  tête chercheuse 700 px, moitié des dégâts, War Cleave). Image : Iron Shortsword du jeu teintée rouge sang au dessin
+  (pas de sprite). Page créée dans `wiki/` (`{{mode}}`).
 - **[technique 07/12]** `build.txt` : `terraria_sprites/`, `fandom_commons_sprites/` et `fandom_sprites_case/` ajoutés à
   `buildIgnore`. Les images du wiki partaient dans le `.tmod` (38 Mo, 2164 avertissements « unknown image type », un
   empaquetage de plusieurs heures) ; il fait maintenant 7,8 Mo et se construit en 17 s.

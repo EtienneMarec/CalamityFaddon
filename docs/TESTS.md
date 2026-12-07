@@ -2607,6 +2607,19 @@ Lot du 04/12 (114) : Flame Cube, Exo Box, Plague Station
       travers les blocs et s'y colle (3 s) ; cadence fixe des deux tirs ; infobulle de la page
 - [ ] Calamity++ : le Photoviscerator de Calamity 2.2.2, inchangé
 
+## 209. Lot du 07/12 : objets renommés par le Fandom, War, Horseman of the Apocalypse
+
+`/wikigive Vermillion Angel, Virid Vangar, War, Horseman of the Apocalypse`
+
+- [ ] Full Fandom : une seule Vermillion Angel et un seul Virid Vangar dans la recherche (les nôtres : lance vermillon,
+      gar dans le dos) ; Scarlet Devil et Virid Vanguard de Calamity introuvables (recettes et guide)
+- [ ] Calamity++ : Vermillion Angel = la Scarlet Devil de Calamity (lance Gungnir, balles chercheuses), Virid Vangar = le
+      Virid Vanguard de Calamity (haches et épées), sous les noms du wiki ; nos deux objets introuvables
+- [ ] War, Horseman (épée courte rouge sang, l'Iron Shortsword teintée) : Full Fandom = ne s'utilise pas, infobulle
+      « Has no known effect » ; Calamity++ = estoc rapide (666), War Cleave, 3 lames rouges tombent du ciel sur les
+      ennemis proches quand un ennemi meurt ; jauge de Shortstrike. Recette dans les deux modes (Cosmic Anvil : Iron
+      Shortsword, 13 Auric Bar, 17 Cosmilite Bar, 300 Bloodbath Dye)
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (04/12) **Giant Plantera Bulb en double** : Calamity 2.2.2 en a déjà une (tuile `GiantPlanteraBulb`, 5 × 5, qui

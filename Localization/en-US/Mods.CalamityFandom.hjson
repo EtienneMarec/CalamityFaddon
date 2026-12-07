@@ -1646,6 +1646,17 @@ Items: {
 			'''
 	}
 
+	WarHorsemanoftheApocalypse: {
+		DisplayName: War, Horseman of the Apocalypse
+		Tooltip:
+			'''
+			Stabs inflict War Cleave
+			Killing an enemy calls down three blades of War on nearby foes
+			'''
+
+		FullTooltip: Has no known effect
+	}
+
 	MicrocellCut: {
 		DisplayName: Microcell Cut
 		Tooltip: fires homing astral stars everytime you kill an enemy
@@ -7594,6 +7605,7 @@ Projectiles: {
 	VoidDarkEnergy.DisplayName: Dark Energy
 	ExoGladiusExplosion.DisplayName: Exo Gladius Explosion
 	ExoGladComet.DisplayName: Exo Comet
+	WarHorsemanBlade.DisplayName: Blade of War
 	MicrocellStar.DisplayName: Star
 	SandWater.DisplayName: Water Blast
 	LegacyRedtideWhirlpool.DisplayName: Whirlpool

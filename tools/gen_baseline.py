@@ -77,10 +77,10 @@ def legacy_display_names(commit):
     return names
 
 
-def ported_classes():
-    """Classes de notre mod portées depuis 2.0.1.005 (Content/Legacy)."""
+def ported_classes(folder="Legacy"):
+    """Classes de notre mod portées depuis 2.0.1.005 (Content/Legacy), ou de tout Content/ (folder="")."""
     classes = set()
-    for folder, _, files in os.walk(os.path.join(ROOT, "Content", "Legacy")):
+    for folder, _, files in os.walk(os.path.join(ROOT, "Content", folder)):
         for f in files:
             if f.endswith(".cs"):
                 classes |= set(re.findall(r"\bclass (\w+)\b", open(os.path.join(folder, f), encoding="utf-8-sig").read()))
@@ -155,9 +155,11 @@ def main():
     # Remplacements que le wiki ne connaît pas (tools/glossary.json -> replacements, décision du 30/10) : le portage au
     # nom de la page remplace l'objet actuel en Full Fandom, l'objet actuel (renommé) remplace le portage en Calamity++
     glossary = json.load(open(os.path.join(ROOT, "tools", "glossary.json"), encoding="utf-8"))
+    # (07/12) l'objet au nom de la page peut aussi être écrit d'après la page, hors de Content/Legacy (Vermillion Angel)
+    ours = ported_classes("")
     for title, cls in glossary.get("replacements", {}).items():
         port = re.sub(r"[^A-Za-z0-9]", "", title)
-        if title.startswith("_") or cls not in new or port not in ported:
+        if title.startswith("_") or cls not in new or port not in ours:
             continue
         key = "items" if new[cls][0] == "ModItem" else "npcs"
         hidden[key].append(cls)

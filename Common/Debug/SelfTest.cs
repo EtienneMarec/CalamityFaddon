@@ -501,7 +501,9 @@ namespace CalamityFandom.Common.Debug
                 ModContent.ItemType<Content.Items.Armor.FrozenGreaves>(), ModContent.ItemType<Content.Items.Armor.ArchangelHelm>(), ModContent.ItemType<Content.Items.Armor.ArchangelChestplate>(),
                 ModContent.ItemType<Content.Items.Armor.ArchangelGreaves>(), ModContent.ItemType<Content.Items.Armor.CatarachedraeHeadset>(), ModContent.ItemType<Content.Items.Armor.CatarachedraeDress>(),
                 ModContent.ItemType<Content.Items.Armor.CatarachedraeBoots>() })
-                Expect(Main.recipe.Take(Recipe.numRecipes).Any(r => r.createItem.type == ported && !r.Disabled),
+                // masqué dans ce mode (Vermillion Angel, Virid Vangar en Calamity++ : l'objet de Calamity le remplace, 07/12)
+                Expect(Common.Modes.FullFandomHiding.HiddenItems.Contains(ported)
+                    || Main.recipe.Take(Recipe.numRecipes).Any(r => r.createItem.type == ported && !r.Disabled),
                     $"recette du wiki de {Lang.GetItemNameValue(ported)}");
             // Ensemble « War » (31/10) : armes de l'armée gobeline, butin des pages d'objets
             var archerRates = new List<DropRateInfo>();
@@ -771,7 +773,8 @@ namespace CalamityFandom.Common.Debug
             var replacedByCalamity = new HashSet<string> { "Night's Gaze", "Seabound Staff", "Effluvium Bow", "Regenator", "Storm Spray",
                 "Solar Flare", "Corroslime Staff", "Shock Grenade", "Mana Jelly", "Amidias' Spark", "Energy Staff", "Starfall",
                 "Marnite Spear", "Cursed Capper", "Luminous Striker", "The Reaper", "Warbanner of the Sun", "Rusty Medallion",
-                "Alchemical Flask", "Red Bow", "Marnite Bayonet", "Elemental Eruption", "God's Bellows", "Terra Flameburster", "Deathwind", "Deathhail Staff", "Thunderstorm" };
+                "Alchemical Flask", "Red Bow", "Marnite Bayonet", "Elemental Eruption", "God's Bellows", "Terra Flameburster", "Deathwind", "Deathhail Staff", "Thunderstorm",
+                "Vermillion Angel", "Virid Vangar" };
             string ExpectedOwner(string name) => replacedByCalamity.Contains(name) && !FandomMode.IsFull ? "CalamityMod" : Mod.Name;
             int gaze = WikiRecipes.ResolveItem("Night's Gaze");
             Expect(gaze > 0 && ItemLoader.GetItem(gaze)?.Mod.Name == ExpectedOwner("Night's Gaze"),
@@ -789,7 +792,7 @@ namespace CalamityFandom.Common.Debug
             Expect(WikiLoot.Added.Any(a => a.what.StartsWith("Sandy Angling Kit")), "le Desert Scourge lâche le Sandy Angling Kit");
             Expect(kit > 0 && Main.ItemDropsDB.GetRulesForItemID(kit).Count > 0, "le Sandy Angling Kit a un contenu");
             // Lot de portages du 22/10 : trouvables par leur nom du wiki, et lâchés là où le wiki le dit
-            foreach (string name in new[] { "Bleached Angling Kit", "Seabound Staff", "Effluvium Bow", "Regenator", "Storm Spray", "Aquatic Discharge", "Solar Flare", "Diseased Pike", "Crimslime Staff", "Corroslime Staff", "Gehenna", "Shock Grenade", "Mana Jelly", "Fungal Carapace", "Amidias' Spark", "Energy Staff", "Starfall", "Storm Dragoon", "Soul Edge", "Elemental Eruption", "God's Bellows", "Terra Flameburster", "Deathwind", "Deathhail Staff", "Thunderstorm" })
+            foreach (string name in new[] { "Bleached Angling Kit", "Seabound Staff", "Effluvium Bow", "Regenator", "Storm Spray", "Aquatic Discharge", "Solar Flare", "Diseased Pike", "Crimslime Staff", "Corroslime Staff", "Gehenna", "Shock Grenade", "Mana Jelly", "Fungal Carapace", "Amidias' Spark", "Energy Staff", "Starfall", "Storm Dragoon", "Soul Edge", "Elemental Eruption", "God's Bellows", "Terra Flameburster", "Deathwind", "Deathhail Staff", "Thunderstorm", "Vermillion Angel", "Virid Vangar" })
             {
                 int type = WikiRecipes.ResolveItem(name);
                 Expect(type > 0 && ItemLoader.GetItem(type)?.Mod.Name == ExpectedOwner(name), $"{name} : {ItemLoader.GetItem(type)?.FullName} ({ExpectedOwner(name)} attendu)");
@@ -1873,6 +1876,11 @@ namespace CalamityFandom.Common.Debug
             Expect(Common.Modes.FullFandomHiding.PlusOnlyItems.Contains(deathCandle), "Death Candle marquée Calamity++ seulement");
             Expect(Common.Modes.FullFandomHiding.HiddenItems.Contains(deathCandle) == FandomMode.IsFull, "Death Candle masquée en Full Fandom seulement");
             Expect(Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == deathCandle) == !FandomMode.IsFull, "recette de la Death Candle hors Full Fandom");
+            // War, Horseman of the Apocalypse (07/12) : cité par une recette du wiki, dans les deux modes ; sans attaque en Full Fandom
+            int warHorseman = ModContent.ItemType<Content.Items.Weapons.Melee.WarHorsemanoftheApocalypse>();
+            Expect(WikiRecipes.ResolveItem("War, Horseman of the Apocalypse") == warHorseman, "War, Horseman of the Apocalypse trouvable par son nom");
+            Expect(Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == warHorseman), "War, Horseman a sa recette du wiki");
+            Expect((ContentSamples.ItemsByType[warHorseman].damage > 0) == !FandomMode.IsFull, "War, Horseman : attaque hors Full Fandom seulement");
             // Lot 20 (03/12) : Wrath of the Machines (recette du Draedon's Forge)
             int wrath = ModContent.ItemType<Content.Items.Accessories.Lot1203.WrathOfTheMachines>();
             Expect(WikiRecipes.ResolveItem("Wrath of the Machines") == wrath, "Wrath of the Machines trouvable par son nom");

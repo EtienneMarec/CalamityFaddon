@@ -77,7 +77,7 @@
     "Aether Valkyrie": ["NPCs.CloudElemental"]
  },
  "replacements": {
-    "_doc": "Objets que Calamity a remplacés par un autre que le wiki ne connaît pas (décision du 30/10) : nom de la page du wiki -> classe actuelle de Calamity. Le portage (Content/Legacy, classe au nom de la page) remplace l'objet actuel en Full Fandom ; en Calamity++, l'objet actuel prend le nom du wiki et le portage est masqué (gen_baseline.py, gen_localization.py).",
+    "_doc": "Objets que Calamity a remplacés par un autre que le wiki ne connaît pas (décision du 30/10), ou que le Fandom a renommés et décrits dans leur version de 2.0.1.005 (07/12 : Scarlet Devil -> Vermillion Angel, Virid Vanguard -> Virid Vangar) : nom de la page du wiki -> classe actuelle de Calamity. Le portage (Content/Legacy, classe au nom de la page) remplace l'objet actuel en Full Fandom ; en Calamity++, l'objet actuel prend le nom du wiki et le portage est masqué (gen_baseline.py, gen_localization.py).",
     "Cursed Capper": "ThermoclineBlaster",
     "Luminous Striker": "RealityRupture",
     "The Reaper": "TheOldReaper",
@@ -86,7 +86,9 @@
     "Alchemical Flask": "AlchemicalDecanter",
     "Red Bow": "GhostBracelet",
     "Marnite Spear": "MarniteDeconstructor",
-    "Marnite Bayonet": "MarniteRepulsionShield"
+    "Marnite Bayonet": "MarniteRepulsionShield",
+    "Vermillion Angel": "ScarletDevil",
+    "Virid Vangar": "ViridVanguard"
   },
   "npcAliases": {
     "_doc": "Noms de PNJ du wiki (infobox, pages de groupe) -> noms des PNJ en jeu, quand ni le nom ni une redirection ne suffit (éléments et butin des PNJ, tools/gen_elements.py puis gen_loot.py). Groupe : le PNJ qui porte le butin dans Calamity. « class:Mod/Classe » : ce PNJ seul, prioritaire sur le nom (deux PNJ du même nom en jeu : Cataclysm et Catastrophe de Calamitas et de Supreme Calamitas).",

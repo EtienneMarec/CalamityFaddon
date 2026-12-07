@@ -36,14 +36,21 @@ namespace CalamityFandom.Common.Debug
             }
             var missing = new List<string>();
             int given = 0;
-            foreach (string raw in names)
+            for (int i = 0; i < names.Count; i++)
             {
                 // « Blood Relic (la nuit) » → « Blood Relic »
+                string raw = names[i];
                 string name = raw;
                 int paren = name.IndexOf(" (", StringComparison.Ordinal);
                 int type = WikiRecipes.ResolveItem(name);
                 if (type <= 0 && paren > 0)
                     type = WikiRecipes.ResolveItem(name[..paren]);
+                // Nom avec une virgule (« War, Horseman of the Apocalypse », 07/12) : morceau recollé au suivant
+                if (type <= 0 && i + 1 < names.Count && WikiRecipes.ResolveItem(raw + ", " + names[i + 1]) is > 0 and var joined)
+                {
+                    type = joined;
+                    i++;
+                }
                 if (type <= 0)
                 {
                     missing.Add(raw);

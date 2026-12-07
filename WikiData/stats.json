@@ -6838,6 +6838,13 @@
    "rare": 3,
    "value": 60
   },
+  "ScarletDevil": {
+   "page": "Vermillion Angel.txt",
+   "useAnimation": 80,
+   "knockBack": 9.0,
+   "rare": 16,
+   "value": 2000000
+  },
   "VerstaltiteFishingRod": {
    "page": "Verstaltite Fishing Rod.txt",
    "useAnimation": 7,
@@ -6877,6 +6884,11 @@
    "page": "Viral Sprout.txt",
    "rare": 7,
    "value": 480000
+  },
+  "ViridVanguard": {
+   "page": "Virid Vangar.txt",
+   "rare": 12,
+   "value": 1200000
   },
   "Virulence": {
    "page": "Virulence.txt",
@@ -9550,6 +9562,10 @@
    "shootSpeed": 19.0,
    "mana": 20
   },
+  "ScarletDevil": {
+   "page": "Vermillion Angel.txt",
+   "damage": 800
+  },
   "Vesuvius": {
    "page": "Vesuvius.txt",
    "damage": 60
@@ -9562,6 +9578,11 @@
   "ViralSprout": {
    "page": "Viral Sprout.txt",
    "useAnimation": 19
+  },
+  "ViridVanguard": {
+   "page": "Virid Vangar.txt",
+   "damage": 280,
+   "useAnimation": 14
   },
   "Virulence": {
    "page": "Virulence.txt",

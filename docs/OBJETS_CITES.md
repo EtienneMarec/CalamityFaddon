@@ -14,7 +14,7 @@ débloque en Calamity++. Liste brute des noms : `reports/mentioned_missing.md` (
   wiki, dans les deux modes. Seuls les 8 marqués « WIP » sur cette page ont besoin d'une proposition (section 5).
 - Les **anciens objets de Calamity** cités seulement par des listes (Cosmic Bolter, Fabstaff, Proporse Pistol, Seared Pan,
   True Excalibur Shortsword, Planetary Annihilation, Augur of the Elements, Rogue Level Meter, Grand Guardian, Majestic
-  Guard, Virid Vanguard, Celestial Claymore, Lunar Kunai, Rogue Emblem, Excalibur Shortsword...) : leur vrai code existe
+  Guard, Celestial Claymore, Lunar Kunai, Rogue Emblem, Excalibur Shortsword...) : leur vrai code existe
   (`tools/legacy_extract.py`) ; question à part en section 7.
 - Ennemis, projectiles, attaques de boss, icônes : ce ne sont pas des objets (ennemis cités sans page : question en
   section 8).
@@ -27,6 +27,7 @@ débloque en Calamity++. Liste brute des noms : `reports/mentioned_missing.md` (
 | Objet | Cité par | Img | A (fait) | B |
 |---|---|---|---|---|
 | Death Candle | Demon Potion (« sert à fabriquer ») | ✘ | bougie posée : près d'elle, effet de l'Evil (apparitions ×11) ; Water Candle + Demon Potion | potion-bougie consommable : 10 min d'Evil plus fort (×15), mais +10 % de dégâts subis |
+| War, Horseman of the Apocalypse | recette de la Cosmic Anvil (Iron Shortsword + Auric/Cosmilite + 300 Bloodbath Dye) | ✘ (Iron Shortsword du jeu teintée) | **les deux modes** (07/12) : sans effet en Full Fandom, épée courte de fin de jeu en Calamity++ (666, War Cleave, 3 lames du ciel à chaque ennemi tué) | invocation : cavalier rouge |
 
 ## 1. Matériaux qui débloquent des recettes
 
@@ -79,7 +80,6 @@ débloque en Calamity++. Liste brute des noms : `reports/mentioned_missing.md` (
 | Square Striker | The Food Chain + Cored Line + Hyperian | ✘ | arme de mêlée : carrés d'énergie | yoyo carré |
 | Staff of Lethality | Plague Staff + Lethal Disease Canister | ✔ | bâton magique de peste (Plague) | invocation de peste |
 | Relative Hook | Anti-Gravity Hook + Static Hook | ✔ | grappin : anti-gravité, 3 crochets | grappin qui ralentit le temps autour |
-| War, Horseman of the Apocalypse | Iron Shortsword + Auric/Cosmilite + 300 Bloodbath Dye | ✘ | épée courte de fin de jeu (Shortstrike) | invocation : cavalier rouge |
 | Acid Engine Code / Axidance Staff / Preaccider Staff | 20 Accidated Reactive Essence | ✔ | trois armes acides (Code : outil qui fait tomber l'Acid Rain ; Axidance : bâton ; Preaccider : invocation) | trois armes acides au hasard de classe (à décider une par une) |
 | Bloodseeker | 20 Bloodred Reactive Essence | ✔ | arc : flèches de sang à tête chercheuse | pistolet : balles vampiriques |
 | Darkvision / Somniphobia | 20 Noctic Reactive Essence | ✔ | Darkvision : accessoire (voir dans le noir, ennemis révélés) ; Somniphobia : arme de cauchemar | les deux armes |
@@ -144,8 +144,11 @@ groupe « Objets Lore » (section 4), ou les faire tomber du boss quand il exist
 
 ## 7. Anciens objets de Calamity cités seulement par des listes
 
+(07/12) Virid Vanguard retiré de cette liste : il est toujours dans Calamity 2.2.2, et c'est l'objet que le Fandom a
+renommé Virid Vangar (remplacement, `tools/glossary.json`).
+
 Cosmic Bolter, Fabstaff, Proporse Pistol, Seared Pan (✔ image), True Excalibur Shortsword, Excalibur Shortsword,
-Planetary Annihilation, Augur of the Elements, Rogue Level Meter, Grand Guardian, Majestic Guard, Virid Vanguard,
+Planetary Annihilation, Augur of the Elements, Rogue Level Meter, Grand Guardian, Majestic Guard,
 Celestial Claymore, Lunar Kunai, Rogue Emblem, Blood Fountain of Revengeance, Satanic Scepter of Death...
 
 - **A** : les porter depuis le vieux code de Calamity (comme les autres portages), en Calamity++ seulement.

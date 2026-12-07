@@ -10239,6 +10239,12 @@
   "The Enforcer": [
    "Enforcer"
   ],
+  "Purgatory Arbiter, Umbrus": [
+   "Entropic God, Noxus",
+   "Noxus",
+   "The Entropic God, Noxus",
+   "Umbrus"
+  ],
   "Eradicator": [
    "Eradicator (Melee)"
   ],
@@ -10580,6 +10586,9 @@
   "Saros Possession": [
    "Saros Possession (buff)"
   ],
+  "Vermillion Angel": [
+   "Scarlet Devil"
+  ],
   "La Ruga": [
    "Scorinfestation"
   ],
@@ -10714,14 +10723,15 @@
    "Tundra Flame Blossom (buff)",
    "Tundra Flame Blossom"
   ],
-  "Purgatory Arbiter, Umbrus": [
-   "Umbrus"
-  ],
   "Universe Splitter": [
    "Universe Splitter Cooldown"
   ],
   "Vile Feeder": [
    "Vile Feeder (buff)"
+  ],
+  "Virid Vangar": [
+   "Virid Vanguard (buff)",
+   "Virid Vanguard"
   ],
   "Virulence": [
    "Virulent Katana"
