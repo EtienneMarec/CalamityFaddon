@@ -3,11 +3,14 @@
 ** recentchanges-url|recentchanges
 ** randompage-url|randompage
 * Calamity Faddon
-** :Category:Faddon: done|Done
+** :Category:Faddon: created content|Added by the mod
+** :Category:Faddon: old Calamity content|Old Calamity content
+** :Category:Faddon: changed Calamity content|Changed Calamity content
 ** :Category:Faddon: to do|To do
 ** :Category:Faddon: partly done|Partly done
-** :Category:Faddon: basic enemies|Basic enemies
-** :Category:Faddon: not sorted|Not sorted
+** :Category:Faddon: not tested yet|Not tested yet
+** :Category:Faddon: edited pages|Edited pages
+** :Category:Faddon: kept for history|Kept for history
 ** https://calamitymod.wiki.gg|Official Calamity wiki
 ** https://calamitymod.fandom.com|Original Fandom wiki
 * Items
