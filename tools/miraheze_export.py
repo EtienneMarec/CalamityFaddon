@@ -352,7 +352,25 @@ def build():
         files[renamed] = files.pop(title)
         out[title] = "#REDIRECT [[" + renamed + "]]"
     print(f"Doubles redirections raccourcies : {fix_double_redirects(out)}")
+    print(f"Modèles DPL « .default » vides : {dpl_defaults(out)}")
     write(out, files, counts, todo_links, no_attrib)
+
+
+def dpl_defaults(out):
+    """« include = {npc infobox¦:NPC resistances/dpl} » : pour une page sans ce modèle, DPL appelle
+    « NPC resistances/dpl.default », absent du Fandom aussi (lien rouge dans le tableau chez nous seulement) : page vide."""
+    n = 0
+    for title, text in list(out.items()):
+        for m in re.finditer(r"\{[^{}¦\n]*¦([^{}\n]+)\}", text):
+            name = m.group(1).strip()
+            if name.startswith("/"):
+                name = title + name
+            name = norm(name.lstrip(":"))
+            if name in out and not name.startswith(("Template:", "Module:")) and name + ".default" not in out:
+                out[name + ".default"] = ("<includeonly></includeonly><noinclude>Empty row for pages without the template "
+                                          f"read by [[{name}]] (DPL <code>.default</code>).</noinclude>")
+                n += 1
+    return n
 
 
 def fix_double_redirects(out):
