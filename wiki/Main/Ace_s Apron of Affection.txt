@@ -8,7 +8,7 @@
 | sell = {{value|0|2}}
 }}
 
-'''Ace's Apron of Affection''' is a [[vanity item]] that can be crafted in [https://calamitymod.fandom.com/wiki/Hardmode Hardmode]. It can be equipped in the social shirt slot.
+'''Ace's Apron of Affection''' is a [[vanity item]] that can be crafted in [[Hardmode]]. It can be equipped in the social shirt slot.
 
 == Crafting ==
 === Recipe ===

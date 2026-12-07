@@ -6230,6 +6230,16 @@ dans un monde Crimson (pages).
   non Accessories, page absente), section World (Biomes, Events, Challenges). Redirections de noms renommés par le
   Fandom (`mod_redirects.json` : Rogue weapons -> Spy weapons, Corpulent armor -> Corpulent coverings, Ultimate Boss
   Rush -> Ultimate Challenge Rush...). Catégories de suivi DPL4 cachées (`__HIDDENCAT__`).
+- **[choix 07/12]** Redirections cassées corrigées dans `wiki/` : Noxus, Entropic God, Noxus et Chaos Construct visaient
+  « The Entropic God, Noxus », page absente (le Fandom a renommé le boss Purgatory Arbiter, Umbrus : mêmes Chaos
+  Constructs, Umbren Sprayer pour Noxus Sprayer) -> Purgatory Arbiter, Umbrus, plus une redirection depuis l'ancien
+  nom ; Ash Block (`tgc : Ash Block`, espaces). 32 pages avaient des liens externes vers calamitymod.fandom.com :
+  liens internes quand la page existe (script ponctuel, `?so=search` / `?veaction=edit` retirés). Liens externes
+  entre doubles crochets (Ancient Console, Divine Intervention) réparés ; `gphelp:` (Gamepedia) -> `mw:` dans 3 docs
+  de modèles. Table des matières d'Events à deux niveaux (un type d'événement du mod = une section). Restent : `soa:`
+  (Shadows of Abaddon, 4 redirections) à déclarer dans Special:Interwiki ; Scarlet Devil -> Scarlet Angel et Virid
+  Vanguard (buff) -> Virid Vanguard (objets de Calamity sans page) ; War, Horseman of the Apocalypse (Weapon) (objet
+  du Fandom cité dans une recette, sans page).
 - **[technique 07/12]** `build.txt` : `terraria_sprites/`, `fandom_commons_sprites/` et `fandom_sprites_case/` ajoutés à
   `buildIgnore`. Les images du wiki partaient dans le `.tmod` (38 Mo, 2164 avertissements « unknown image type », un
   empaquetage de plusieurs heures) ; il fait maintenant 7,8 Mo et se construit en 17 s.

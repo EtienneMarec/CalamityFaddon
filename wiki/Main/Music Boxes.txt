@@ -141,7 +141,7 @@ The Calamity Mod currently adds 50 new '''Music Boxes''' into the game, should i
 | class="small" | [https://www.youtube.com/watch?v=1NbQFGnQaCE YouTube]
 |-
 |{{item|css=font-weight:bold|image=HypnosMusicBox.png}} '''Hypnos'''
-|[https://calamitymod.fandom.com/wiki/XP-00_Hypnos XP-00 Hypnos]
+|[[XP-00 Hypnos]]
 |[https://www.youtube.com/watch?v=9Ce6GF44luU YouTube]
 |-
 | {{item|Music Box (Infernal Catharsis)|Infernal Catharsis|css=font-weight:bold}}

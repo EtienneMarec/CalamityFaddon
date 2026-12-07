@@ -1,4 +1,4 @@
-'''Superbosses''' are a unique form of Godseeker Mode [[bosses]] that the Calamity Mod adds to the game. All Superbosses are housed within the [https://calamitymod.fandom.com/wiki/Bosses#Epilogue_(Superbosses) Epilogue] point of progression. They are exceedingly difficult, boasting overwhelmingly high stats, mainly immense health and ludicrous amounts of damage. In certain cases Superbosses also represent a significant departure from Terraria's typical boss formula. Not all of the planned Superbosses have been introduced yet, and will be coming in the future.
+'''Superbosses''' are a unique form of Godseeker Mode [[bosses]] that the Calamity Mod adds to the game. All Superbosses are housed within the [[Bosses#Epilogue (Superbosses)|Epilogue]] point of progression. They are exceedingly difficult, boasting overwhelmingly high stats, mainly immense health and ludicrous amounts of damage. In certain cases Superbosses also represent a significant departure from Terraria's typical boss formula. Not all of the planned Superbosses have been introduced yet, and will be coming in the future.
 
 == Current Superbosses ==
 === [[Adult Eidolon Wyrm]] ===
@@ -25,7 +25,7 @@ Vision of the Tyrant drops the [[Rock]] and [[Genesis]], the summoning item for 
 ===[[Disgusting Creature: Dron]]===
 {| style="width:100%"
 | align="center" width="25%" |[[File:Disgusting Creature- Dron.png|center|223x223px]]
-| width="75%" |[[File:Draedon Power Pie.png|right|link=Draedon Power Pie]]The '''Disgusting Creature: Dron''' (Japanese: 嫌な生き物：ドローン ''Iyana ikimono: Dorōn'') is a Draedon-esque post-[https://calamitymod.fandom.com/wiki/Purgatory Arbiter, Umbrus] Superboss that can be summoned, having 3,000,000 health, {{expert|4,000,000}} in [[Expert Mode]], and {{revengeance|4,230,003}} in [[Revengeance Mode]]. It is intended to be one of the final bosses fought by the player and is considered to be one of the hardest bosses added by the Calamity Mod but is also a joke character, being a caricature of Draedon.
+| width="75%" |[[File:Draedon Power Pie.png|right|link=Draedon Power Pie]]The '''Disgusting Creature: Dron''' (Japanese: 嫌な生き物：ドローン ''Iyana ikimono: Dorōn'') is a Draedon-esque post-[[Purgatory Arbiter, Umbrus]] Superboss that can be summoned, having 3,000,000 health, {{expert|4,000,000}} in [[Expert Mode]], and {{revengeance|4,230,003}} in [[Revengeance Mode]]. It is intended to be one of the final bosses fought by the player and is considered to be one of the hardest bosses added by the Calamity Mod but is also a joke character, being a caricature of Draedon.
 
 Dron does not spawn on its own and spawns only if the player uses the [[Draedon Power Pie]].
 |}
@@ -42,7 +42,7 @@ Defeating this boss generates [[Stiriatic Ore]] in the Cavern Layer.
 ===[[Reactive Guardian, Sodis|Reactive Guardian. Sodis]] <big>'''{{fantag|Calamity: Tales of the Aquatic}}'''</big>===
 {| style="width:100%"
 | align="center" width="25%" |[[File:Reactive Guardian, Sodis.png|158x200px|center]]
-| width="75%" |[[File:Artifitial Reactive Matter.png|right|81x81px]]The '''Reactive Guardian, Sodis''' (Japanese: リアクティブガーディアン、ソディス ''Riakutibugādian, sodisu'') is a post-[https://calamitymod.fandom.com/wiki/Purgatory_Arbiter,_Umbrus Umbrus] Superboss that looks to be a mix between a human and a mantis, the boss has 6,400,000 health, {{expert|8,400,000}} in [[Expert Mode]], and {{revengeance|10,400,000}} in [[Revengeance Mode]]. The boss is one of the six current Superbosses added by the mod and its addons.
+| width="75%" |[[File:Artifitial Reactive Matter.png|right|81x81px]]The '''Reactive Guardian, Sodis''' (Japanese: リアクティブガーディアン、ソディス ''Riakutibugādian, sodisu'') is a post-[[Purgatory Arbiter, Umbrus|Umbrus]] Superboss that looks to be a mix between a human and a mantis, the boss has 6,400,000 health, {{expert|8,400,000}} in [[Expert Mode]], and {{revengeance|10,400,000}} in [[Revengeance Mode]]. The boss is one of the six current Superbosses added by the mod and its addons.
 Sodis does not spawn on its own and will spawn if player throws the Artificial Reactive Matter onto a fully completed [[Aquatic Hypercomputer]] When spawned, a glowing sphere will appear above the computer, and the boss will jump from the ground and steal it.
 |}
 ===[[Nihil, the Fathomless Seeker]]===

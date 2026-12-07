@@ -51,7 +51,7 @@ Uniquely amongst other melee weapons, the Divine Intervention is able to perform
 
 == Trivia ==
 *The Hell Judgement debuff is likely a reference to the character Gabriel from the game ''[[wikipedia:ULTRAKILL|ULTRAKILL]]'' who is known as the apostate of hate.
-*Continuing from the last point, one of Gabriels themes are called ''[[https://www.youtube.com/watch?v=HZY-9V1YX_U|| Divine Intervention]]'', so that may be a further reference.
+*Continuing from the last point, one of Gabriels themes are called ''[https://www.youtube.com/watch?v=HZY-9V1YX_U Divine Intervention]'', so that may be a further reference.
 {{Master Template Weapons
 | show-main = yes
 | show-melee = yes

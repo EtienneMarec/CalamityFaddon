@@ -11,7 +11,7 @@
 |}
 {{distinguish|Cosmilite Bar|a [[crafting material]] dropped by [[The Devourer of Gods]]}}
 
-The '''Cosmolight''' is a [https://calamitymod.fandom.com/wiki/Hardmode Hardmode] tool. Upon use, it instantly changes the time to Dawn, Noon, Dusk and Midnight. One at a time
+The '''Cosmolight''' is a [[Hardmode]] tool. Upon use, it instantly changes the time to Dawn, Noon, Dusk and Midnight. One at a time
 
 == Crafting ==
 === Recipe ===

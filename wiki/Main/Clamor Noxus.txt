@@ -44,7 +44,7 @@
 
 == Trivia ==
 *"Clamor Umbrus" translated roughly from Latin is "cry of the dark".
-*The tooltip is a reference to the [https://calamitymod.fandom.com/wiki/Umbrus_Eclipse?so=search Umbrus Eclipse].
+*The tooltip is a reference to the [[Umbrus Eclipse]].
 {{-}}
 {{Argentum}}
 {{Master Template Weapons

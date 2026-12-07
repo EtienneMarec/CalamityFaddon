@@ -17,7 +17,7 @@ While most vanilla events stay the same gameplay-wise, many of them gain new dro
 After the player has killed the [[King Slime]] will find these bosses and events to be spectacularly difficult, but if proper preparations are made, all of them can be defeated at their respective level of progression. Players are advised to make use of arenas, [[potions]] and any other kind of aid they can muster before confronting these challenges.
 
 == Pre-Hardmode Bosses ==
-=== [https://calamitymod.fandom.com/wiki/The_Inventors The Inventors] ===
+=== [[The Inventors]] ===
 [[File:John Wulfrum Trophy.png|left]]
 {{dablink|For elaborate strategies on defeating The Inventors, including [[Weapon]] and Arena recommendations, see [[Guide:The Inventors strategies]].}}
 {| style="width:100%"
@@ -404,7 +404,7 @@ The Derellect will rarely directly attack the player until all it's Signal Drone
 The Derellect drops weapons and items themed around brains and neurosurgery, as well as [[Soul of Plight|Souls of Plight]], which can be combined with other materials to craft a variety of powerful mage and summoner weapons.
 |}
 
-=== [https://calamitymod.fandom.com/wiki/Polyphemalus?so=search Polyphemalus] {{fantag|Polyphemalus}}===
+=== [[Polyphemalus]] {{fantag|Polyphemalus}}===
 [[File:Fused Eye.png|left|link=Fused Eye]]
 {{dablink|For elaborate strategies on defeating Polyphemalus, including [[Weapon]] and Arena recommendations, see [[Guide:Polyphemalus strategies]].}}
 {| style="width:100%"
@@ -887,7 +887,7 @@ The Wyrm drops mainly [[Subnautical Plate]]s (after the player defeats the [[Moo
 Vision of the Tyrant drops the [[Rock]] and [[Genesis]], the summoning item for [[Purgatory Arbiter, Umbrus]].
 |}
 
-===[https://calamitymod.fandom.com/wiki/The_Entropic_God,_Noxus Purgatory Arbiter, Umbrus] {{fantag|Catalyst}}===
+===[[Purgatory Arbiter, Umbrus]] {{fantag|Catalyst}}===
 {| style="width:100%"
 | width="25%" align="center" |[[File:Purgatory Arbiter, Umbrus.png|link=Purgatory Arbiter, Umbrus|368x368px]]
 | width="75%" |
@@ -904,7 +904,7 @@ Noxus drops [[Shadowspec Bar]]s ready-made (if the player doesn't want to craft 
 {| style="width:100%"
 | width="25%" align="center" |[[File:Disgusting Creature- Dron.png|frameless|223x223px|link=Disgusting Creature: Dron]]
 |[[File:Draedon Power Pie.png|right|link=Draedon Power Pie]] 
-The '''Disgusting Creature: Dron''' (Japanese: 嫌な生き物：ドローン ''Iyana ikimono: Dorōn'') is a Draedon-esque post-[https://calamitymod.fandom.com/wiki/The_Entropic_God,_Noxus Noxus] Superboss that can be summoned, having 3,000,000 health, {{expert|4,000,000}} in [[Expert Mode]], and {{revengeance|4,230,003}} in [[Revengeance Mode]]. It is intended to be one of the final bosses fought by the player and is considered to be one of the hardest bosses added by the Calamity Mod but is also a joke character, being a caricature of Draedon.
+The '''Disgusting Creature: Dron''' (Japanese: 嫌な生き物：ドローン ''Iyana ikimono: Dorōn'') is a Draedon-esque post-[[Purgatory Arbiter, Umbrus|Noxus]] Superboss that can be summoned, having 3,000,000 health, {{expert|4,000,000}} in [[Expert Mode]], and {{revengeance|4,230,003}} in [[Revengeance Mode]]. It is intended to be one of the final bosses fought by the player and is considered to be one of the hardest bosses added by the Calamity Mod but is also a joke character, being a caricature of Draedon.
 
 Dron does not spawn on its own and spawns only if the player uses the [[Draedon Power Pie]].
 |}
@@ -945,7 +945,7 @@ Defeating this boss generates [[Stiriatic Ore]] in the Cavern Layer.
 {| style="width:100%"
 | width="25%" align="center" |[[File:Reactive Guardian, Sodis.png|158x200px|center|link=Reactive Guardian, Sodis]]
 |[[File:Artifitial Reactive Matter.png|right|81x81px]] 
-The '''Reactive Guardian, Sodis''' (Japanese: リアクティブガーディアン、ソディス ''Riakutibugādian, sodisu'') is a post-[https://calamitymod.fandom.com/wiki/The_Entropic_God,_Noxus Noxus] human-mantis hybrid Superboss, with 6,400,000 health, {{expert|8,400,000}} in [[Expert Mode]], and {{revengeance|10,400,000}} in [[Revengeance Mode]].
+The '''Reactive Guardian, Sodis''' (Japanese: リアクティブガーディアン、ソディス ''Riakutibugādian, sodisu'') is a post-[[Purgatory Arbiter, Umbrus|Noxus]] human-mantis hybrid Superboss, with 6,400,000 health, {{expert|8,400,000}} in [[Expert Mode]], and {{revengeance|10,400,000}} in [[Revengeance Mode]].
 
 Sodis does not spawn on its own and will spawn if the player throws the Artificial Reactive Matter onto a fully completed [[Aquatic Hypercomputer]].
 When spawned, a glowing sphere will appear above the computer, and the boss will jump from the ground and steal it.
@@ -1381,7 +1381,7 @@ Upon his defeat, he dropped 1-15 [[Omega Healing Potion]]s.
 {| style="width:100%"
 | width="25%" align="center" |[[File:Abyssal Jewel.png|frameless|link=Abyssal Jewel]]
 |[[File:Expensive Jewelery.png|right|link=Expensive Jewelry]] 
-The '''Abyssal Jewel''' (Japanese: 深淵の宝石 ''Shin'en no hōseki'') was a massive post [https://calamitymod.fandom.com/wiki/The_Entropic_God,_Noxus Noxus] Superboss that can be summoned in the Sky Abyss biome; the boss has 4,100,000 health, {{expert|6,500,000}} in [[Expert Mode]], and {{revengeance|8,500,000}} in [[Revengeance Mode]]. The boss drops various Abysscent weapons. It was one of six Superbosses in the Calamity Mod and thus one of the mod's most challenging opponents so far.
+The '''Abyssal Jewel''' (Japanese: 深淵の宝石 ''Shin'en no hōseki'') was a massive post [[Purgatory Arbiter, Umbrus|Noxus]] Superboss that can be summoned in the Sky Abyss biome; the boss has 4,100,000 health, {{expert|6,500,000}} in [[Expert Mode]], and {{revengeance|8,500,000}} in [[Revengeance Mode]]. The boss drops various Abysscent weapons. It was one of six Superbosses in the Calamity Mod and thus one of the mod's most challenging opponents so far.
 
 Abyssal Jewel does not spawn on its own and spawns in the Sky Abyss biome if the player uses the [[Expensive Jewelry]].
 

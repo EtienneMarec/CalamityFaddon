@@ -96,7 +96,7 @@ Abyssal Jewel doesn't spawn on its own and requires the player to use [[Expensiv
 == Trivia ==
 * The Boss's trophy shows his pauldron, that he wears despite not having shoulders.
 * Abyssal Jewel was a "'''Superboss'''" in this mod. In some RPG games, Superbosses are extremely powerful enemies that are very challenging even if the player has endgame equipment.
-**It shared this trait with [[Adult Eidolon Wyrm]], [[Vision of the Tyrant]], [[Purgatory Arbiter, Umbrus]], [https://calamitymod.fandom.com/wiki/Disgusting_Creature:_Dron Dron], [[Esserwyrm]], [[Reactive Guardian, Sodis]], [[Nihil, the Fathomless Seeker]] and [[Exodygen]].
+**It shared this trait with [[Adult Eidolon Wyrm]], [[Vision of the Tyrant]], [[Purgatory Arbiter, Umbrus]], [[Disgusting Creature: Dron|Dron]], [[Esserwyrm]], [[Reactive Guardian, Sodis]], [[Nihil, the Fathomless Seeker]] and [[Exodygen]].
 {{Master Template Characters
 | show-main = yes
 | show-boss = yes

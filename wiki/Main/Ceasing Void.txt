@@ -59,7 +59,7 @@ Each Rune of Kos boss defeated in the For The Worthy seed will make 2 more Ceasi
 * A Ceasing Void will reduce damage from grenade-type projectiles by 80%. A list of affected projectiles is below.
 {{ajax|List of resisted grenades|head=Resisted grenades|width=15%}}
 *50% damage from [[Parasitic Scepter]] and [[Glaive]].
-*3% damage from [https://calamitymod.fandom.com/wiki/Boss_Masks Ceaseless Void Mask].
+*3% damage from [[Boss Masks|Ceaseless Void Mask]].
 
 == Trivia ==
 *The Ceasing Void's [[Music|theme]] is a segment from [https://www.youtube.com/watch?v=dt30jWRMjLk '''Servants of the Scourge'''], which was composed by the artist [https://www.youtube.com/user/SUPEREMERALD123 DM DOKURO], notably void of any guitar.

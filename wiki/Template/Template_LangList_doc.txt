@@ -13,7 +13,7 @@ One of the following functions:
 |-
 | {{code|isEn}} || Returns {{code|yes}} if the <code>''&lt;target lang&gt;''</code> is neither on-wiki nor off-wiki, i.e. English.
 |-
-| {{code|onWiki}} || Lists all languages for which <code>isOnWiki</code> is true. See [[gphelp:Extension:ParserPower/List handling functions|Extension:ParserPower]] for parser functions for handling this list.
+| {{code|onWiki}} || Lists all languages for which <code>isOnWiki</code> is true. See [[mw:Extension:ParserPower/List handling functions|Extension:ParserPower]] for parser functions for handling this list.
 |-
 | {{code|offWiki}} || Lists all languages for which <code>isOffWiki</code> is true.
 |}

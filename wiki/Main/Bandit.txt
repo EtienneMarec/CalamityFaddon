@@ -172,7 +172,7 @@ The Bandit may have any of the following names:
 *The Bandit's name ''Rowan'' is related to developer Lord Metarex. It is a nod to his real name if he were a girl.
 *The quote "Don’t tell [Name of Merchant], but I took some of his stuff and replaced it with Angel Statues." is a continuing reference to the well-known Angel Statue being absolutely useless.
 **The Merchant selling Angel Statues while the Bandit is present is also a reference to this line.
-*The quote "the eyrs, the-th-their-... ANGER!!!1!" is a reference to [https://calamitymod.fandom.com/wiki/Polyphemalus Polyphemalus]' [[Music|theme]], [https://youtu.be/eBliz_IvFDo| the eyes are anger], which was composed by the artist [https://www.youtube.com/@gummyleeches GummyLeeches.]
+*The quote "the eyrs, the-th-their-... ANGER!!!1!" is a reference to [[Polyphemalus]]' [[Music|theme]], [https://youtu.be/eBliz_IvFDo| the eyes are anger], which was composed by the artist [https://www.youtube.com/@gummyleeches GummyLeeches.]
 *The Bandit's name-specific quotes are references to members of the Calamity dev team and community.
 *During a Party, the Bandit will wear no hat.
 *In the mod's source files, the Bandit is referred to as 'THIEF'.

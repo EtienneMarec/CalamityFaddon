@@ -94,7 +94,7 @@
 |-
 | {{item|Music Box (Void)}} || Recording background music ||  Will play the recorded song when equipped. Can also be placed as [[furniture]].
 |-
-|{{item|css=font-weight:bold|image=HypnosMusicBox.png}}[https://calamitymod.fandom.com/wiki/Music_Boxes Music Box (XP-00 Hypnos)]
+|{{item|css=font-weight:bold|image=HypnosMusicBox.png}}[[Music Boxes|Music Box (XP-00 Hypnos)]]
 |Recording background music
 |Will play the recorded song when equipped. Can also be placed as [[furniture]].
 |-

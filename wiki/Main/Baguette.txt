@@ -16,7 +16,7 @@
 | sell = {{value|0|0|1}}
 }}
 
-La '''Baguette''' est [https://calamitymod.fandom.com/wiki/Food_and_Drink_Potions un aliment]. Lorsqu'elle est consommée, elle confère le [[Buffs|buff]] Baguette pendant 5 minutes. Le buff Baguette augmente les effets du [[Red Wine|Vin Rouge]], augmentant ses soins de 200 à 250, mais renforçant également la réduction de la régénération de vie de 1 à 4.
+La '''Baguette''' est [[Food and Drink Potions|un aliment]]. Lorsqu'elle est consommée, elle confère le [[Buffs|buff]] Baguette pendant 5 minutes. Le buff Baguette augmente les effets du [[Red Wine|Vin Rouge]], augmentant ses soins de 200 à 250, mais renforçant également la réduction de la régénération de vie de 1 à 4.
 
 == Crafting ==
 === Recipe ===

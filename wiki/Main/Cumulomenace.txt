@@ -36,8 +36,8 @@ Phase 2= [[File:cumulomenace_2.png]]
 |-|
 Phase 3= [[File:cumulomenace_3.png]]
 </Tabber>}}
-The '''Cumulomenace''' (Japanese: 積乱雲 ''Sekiran'un'') is an optional [[Hardmode]] [[boss]] that is intended to be fought right before [[Cryogen]] and [[Pyrogen]]. Along with [https://calamitymod.fandom.com/wiki/Queen_Slime Queen Slime], it serves as an introductory boss to Hardmode and is considered the harder option. 
-Defeating it rewards the player with [https://calamitymod.fandom.com/wiki/Aerialite_Ore Aerialite Ore], a few weapons of varying classes, as well as a covering.
+The '''Cumulomenace''' (Japanese: 積乱雲 ''Sekiran'un'') is an optional [[Hardmode]] [[boss]] that is intended to be fought right before [[Cryogen]] and [[Pyrogen]]. Along with [[Queen Slime]], it serves as an introductory boss to Hardmode and is considered the harder option. 
+Defeating it rewards the player with [[Aerialite Ore]], a few weapons of varying classes, as well as a covering.
 ==Spawn==
 The Cumulomenace does not spawn on its own, and requires the player to use a [[Puffy Abomination]] while at the altitude [[Floating Island]]s are found. The boss does not enrage nor will it despawn when the player descends to [[tgc:Layers#Surface|surface]] level.
 == Behavior ==

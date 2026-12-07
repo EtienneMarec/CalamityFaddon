@@ -13,7 +13,7 @@
 | auto = true
 }}
 
-'''Elemental Bars''' are Godseeker Mode [[bars]] made with 5 [https://calamitymod.fandom.com/wiki/Galactica_Singularity Galactica Singularities] at an [[Ancient Manipulator]]. They are used to craft various post-moon lord weapons themed around space and the [[Celestial Pillars]], particularly the elemental set.
+'''Elemental Bars''' are Godseeker Mode [[bars]] made with 5 [[Galactica Singularity|Galactica Singularities]] at an [[Ancient Manipulator]]. They are used to craft various post-moon lord weapons themed around space and the [[Celestial Pillars]], particularly the elemental set.
 === Recipe ===
 {{recipes|view=infobox|result={{PAGENAME}}}}
 

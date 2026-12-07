@@ -22,7 +22,7 @@ VANILLA = ["Blood Moon", "Goblin Army", "Rain", "Sandstorm", "Pirate Invasion", 
 ANCHORS = {"Lunar Invasions": ["Lunar Events"], "Martian Madness": ["Martian Invasion"]}
 # événements propres au mod, par type : titre de la page
 UNIQUE = [
-    ("Weather", ["Acid Rain", "Jelly Monsoon"]),
+    ("Weather events", ["Acid Rain", "Jelly Monsoon"]),
     ("Random events", ["Ogswarm", "Hydrabots Invasion", "Umbrus Eclipse"]),
     ("Summoned events", ["Genesis (event)", "Mechanical Horde", "22 Bullet Theory"]),
     ("Boss rushes", ["Challenge Rush", "Ultimate Challenge Rush", "Super Ultimate Final Challenge Rush"]),
@@ -83,16 +83,16 @@ def main():
         if os.path.exists(path) and not open(path, encoding="utf-8").read().lstrip().upper().startswith("#REDIRECT"):
             lines.append(f"''Main article: [[{name}]]''")
         lines += ["{{clear}}", ""]
-    lines.append("== Unique events ==")
+    # table des matières à deux niveaux (07/12, demande de l'utilisateur) : un type d'événement du mod = une section,
+    # comme « Vanilla events »
     for kind, titles in UNIQUE:
-        lines.append(f"=== {kind} ===")
+        lines.append(f"== {kind} ==")
         for title in titles:
-            text = page_text(title)
-            lines += [section(title, text, title).replace("=== ", "==== ", 1).replace(" ===", " ====", 1), ""]
+            lines += [section(title, page_text(title), title), ""]
     lines += ["== See Also ==", "*[[Invasions]]", "*[[Biomes]]", "*[[Challenges]]", "", "{{Game mechanics}}",
               "[[Category:Events]]", "[[Category:Game mechanics]]"]
     open(OUT, "w", encoding="utf-8").write("\n".join(lines) + "\n")
-    print("wiki/Main/Events.txt :", sum(1 for x in lines if x.startswith(("=== ", "==== "))) - len(UNIQUE), "événements")
+    print("wiki/Main/Events.txt :", sum(1 for x in lines if x.startswith(("=== ", "==== "))), "événements")
 
 
 if __name__ == "__main__":

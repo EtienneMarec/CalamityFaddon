@@ -36,7 +36,7 @@ It's a metal-like track with tropical elements that plays during the battle with
 An exotic and relaxing track that plays whilst the player is in the [[Sunken Sea]] biome.
 
 ==== [https://youtu.be/61gimTCetUg Engineer's Sanctum] ====
-A sombre techno theme that plays whilst the player is in any of the [https://calamitymod.fandom.com/wiki/Arsenal_Labs#Bio-center_Labs Bio-center Labs]. It was created by Heart Plus Up! and it was one of the two tracks originally created for [https://steamcommunity.com/sharedfiles/filedetails/?id=2816188633 Vanilla Calamity Mod Music].
+A sombre techno theme that plays whilst the player is in any of the [[Arsenal Labs#Bio-center Labs|Bio-center Labs]]. It was created by Heart Plus Up! and it was one of the two tracks originally created for [https://steamcommunity.com/sharedfiles/filedetails/?id=2816188633 Vanilla Calamity Mod Music].
 
 ==== Vajrabhairava's Rest {{Fantag}} ====
 A slow, peaceful theme consisting of a bansuri and sitar, as well as a piano and strings that plays in the [[Vernal Pass]], composed by Jteoh.
@@ -307,7 +307,7 @@ Termina/Type Ε, heard while fighting [[XM-05 Thanatos]].<br/>
 Duella/Type Δ, heard while fighting [[XF-09 Ares]].
 
 ==== [https://www.youtube.com/watch?v=9Ce6GF44luU Cerebral Augmentations] {{Fantag}} ====
-This theme is heard during the battle with [https://calamitymod.fandom.com/wiki/XP-00_Hypnos XP-00 Hypnos], and was composed by The ExiIed FeIIow. It is a powerful, fast-paced, and at times hectic metal track accompanied with robotic, bitcrushed/chiptune synths and effects with an intense orchestral section situated in the middle. It contains motifs from [https://www.youtube.com/watch?v=wpt4TFZV0QE Signal Interruption] at 0:23 and 2:31, a motif from Infernal Catharsis at 1:43, a motif from Catastrophes before the calamity at 2:31, a motif universally associated with [[The Fabricational Quartet|Draedon]] at 2:04 and 3:14, a motif that is shared with some post-Moon Lord boss tracks at 3:53, a motif from Raw, Unfiltered Calamity at 4:32 and a motif from Stained, Brutal Calamity at 4:55. 
+This theme is heard during the battle with [[XP-00 Hypnos]], and was composed by The ExiIed FeIIow. It is a powerful, fast-paced, and at times hectic metal track accompanied with robotic, bitcrushed/chiptune synths and effects with an intense orchestral section situated in the middle. It contains motifs from [https://www.youtube.com/watch?v=wpt4TFZV0QE Signal Interruption] at 0:23 and 2:31, a motif from Infernal Catharsis at 1:43, a motif from Catastrophes before the calamity at 2:31, a motif universally associated with [[The Fabricational Quartet|Draedon]] at 2:04 and 3:14, a motif that is shared with some post-Moon Lord boss tracks at 3:53, a motif from Raw, Unfiltered Calamity at 4:32 and a motif from Stained, Brutal Calamity at 4:55. 
 
 ==== [https://www.youtube.com/watch?v=MT6HTpY_OyE Stained, Brutal Calamity] ====
 A variable track: in Grief, it is slow and menacing but then fast and frantic; during Lament, it's a little calmer and slower, then gets faster and more hectic; for Epiphany, the song climaxes into a dramatic and intense finish, with a brief choir-exclusive section; finally, Acceptance is somber and monotonic. The track plays during the battle with [[Supreme Calamitas]]. Different sections of the song play as the fight progresses. Each section is meant to represent a specific viewpoint (Grief represents Supreme Calamitas' perspective, Lament represents the player's perspective, Epiphany represents an unknown third voice's perspective, and Acceptance, fittingly enough, represents Supreme Calamitas accepting that her defeat is drawing close). This theme has lyrics sung by a choir as well as DM DOKURO himself.
@@ -390,7 +390,7 @@ This is a remix by lilquail of the theme [https://musescore.com/stormgem/tyranny
 However this, like the previous theme, is also a placeholder, and is subject to change.
 
 ==== [https://cdn.discordapp.com/attachments/1021557465776672799/1107935399596281916/Introspective_Lament_of_an_Oppressor.wav Introspective Lament of an Oppressor] {{Fantag}} ====
-This is a heavily emotional and solemn piece that plays during the [https://calamitymod.fandom.com/wiki/Endings#Neutral_Ending Neutral Ending]. It was composed by The ExiIed FeIIow.
+This is a heavily emotional and solemn piece that plays during the [[Endings#Neutral Ending|Neutral Ending]]. It was composed by The ExiIed FeIIow.
 
 ==== [https://www.youtube.com/watch?v=O_zPaC5xqns Threats of the Ocean Floor] ====
 It's a menacing remixed version of Hadopelagic Pressure that plays while fighting the [[Adult Eidolon Wyrm]].

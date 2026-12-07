@@ -19,7 +19,7 @@
 {{recipes|ingredient={{PAGENAME}}}}
 
 == Trivia ==
-*Along with its corresponding [https://calamitymod.fandom.com/wiki/Archangel_set Vanity set], this item and its tooltip are a reference to the angel [https://ultrakill.fandom.com/wiki/Gabriel Gabriel] from [https://en.wikipedia.org/wiki/Ultrakill Ultrakill].
+*Along with its corresponding [[Archangel set|Vanity set]], this item and its tooltip are a reference to the angel [https://ultrakill.fandom.com/wiki/Gabriel Gabriel] from [https://en.wikipedia.org/wiki/Ultrakill Ultrakill].
 ,
 {{-}}
 {{Master Template Equipables

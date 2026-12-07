@@ -126,7 +126,7 @@ Exodygen will teleport above the player once again. this time, Exodygen becomes 
 *Exodygen in the game files is called ExoSlimeGod.
 *Omega Sighter in the game files is called BABYBIGBOIBEANBOSS.
 *Exodygen makes an appearance in 3D as the final boss in the yet to release game "Battle Sloomes"
-*Its boss [https://calamitymod.fandom.com/wiki/Music theme] is '''[https://www.youtube.com/watch?v=fB-Ay-VXyeg Nightmare Machine]''' from the artist [https://www.youtube.com/@TheTrester TheTrester]. The theme is still not official and the theme is still temporary and will change.
+*Its boss [[Music|theme]] is '''[https://www.youtube.com/watch?v=fB-Ay-VXyeg Nightmare Machine]''' from the artist [https://www.youtube.com/@TheTrester TheTrester]. The theme is still not official and the theme is still temporary and will change.
 **[https://www.youtube.com/channel/UCv09yfb04NjlowE7ZsUUYQQ The ExiIed FeIIow] has confirmed that he, in collaboration with [https://www.youtube.com/@TheTrester TheTrester], will make the actual theme for Exodygen at an unknown future date.
 **If MGR:R music is installed, [https://www.youtube.com/watch?v=N72U-NFu44k It Has To Be This Way] will play instead.
 *Exodygen is a "'''Superboss'''" in this mod. In some RPG games, Superbosses are extremely powerful enemies that are very challenging even if the player has endgame equipment.

@@ -27,7 +27,7 @@ The '''Ancient Console''' is a [[Hardmode]] [[furniture]] item that can be found
 *A new Ancient Console can be obtained via fishing in the [[Brimstone Crag]]s post [[Jungle Dragon, Yharon|Yharon]].
 
 == Trivia ==
-*The ancient console may be a reference to the videogame [[https://ultrakill.fandom.com/wiki/Home ULTRAKILL]], as it is a machine found in hell that is powered by blood.
+*The ancient console may be a reference to the videogame [https://ultrakill.fandom.com/wiki/Home ULTRAKILL], as it is a machine found in hell that is powered by blood.
 
 {{Master Template Tiles
 |show-main = yes

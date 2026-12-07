@@ -37,7 +37,7 @@
 | {{item|Overloaded Sludge}} || [[The Slime God]] ||
 *{{na}}
 |-
-|[[File:Puffy Abomination.png]] [https://calamitymod.fandom.com/wiki/Puffy_Abomination Puffy Abomination]
+|[[File:Puffy Abomination.png]] [[Puffy Abomination]]
 |[[Cumulomenace]]
 |
 * When the player is at any height where [[Floating Island|Floating Islands]] can be found.

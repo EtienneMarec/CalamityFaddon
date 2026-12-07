@@ -105,7 +105,7 @@ Upon reaching {{Dv|30%|40%|45%|50%}} health, the boss will roar again, the green
 
 ==Trivia==
 
-*The Acidsighter's [https://calamitymod.fandom.com/wiki/Music theme] is '''Opticatalysis''', which was composed by the artist [https://www.soundcloud.com/demongirlfriend/ DEMON GIRLFRIEND].
+*The Acidsighter's [[Music|theme]] is '''Opticatalysis''', which was composed by the artist [https://www.soundcloud.com/demongirlfriend/ DEMON GIRLFRIEND].
 **If the Calamity Music add-on mod was disabled, '''Boss 1''' plays instead.
 **If the Boss Checklist Mod is installed, its unique despawn message is "The acidic eye swims back into the seas."
 **The boss resembles the "[[Blighted Eye]]" enemy.

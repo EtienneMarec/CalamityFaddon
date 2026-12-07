@@ -218,68 +218,67 @@ The Celestial Pillars also require {{expert|100}} enemies to be defeated in Expe
 }}
 {{clear}}
 
-== Unique events ==
-=== Weather ===
-==== Acid Rain ====
+== Weather events ==
+=== Acid Rain ===
 [[File:BiomeBannerAcidRain.png|right|x50px|link=Acid Rain]]
 The '''Acid Rain''' is a weather [[Challenges|event]] added by the Calamity Mod that occurs in the [[Sulphurous Sea]] [[biome]]. It has a 1/360,000 chance of occurring every frame (1/6000 every second) once the [[Acidsighter]] has been defeated, or can be [[Summoning items|summoned]] manually through the use of a [[Caustic Tear]].
 ''Main article: [[Acid Rain]]''
 {{clear}}
 
-==== Jelly Monsoon ====
+=== Jelly Monsoon ===
 The '''Jelly Monsoon''' is a weather [[event]] added by the Calamity Mod. It has a 1/3,600 chance of occurring every frame (1/60 every second) once the [[King Slime]] has been defeated, or can be [[Summoning items|summoned]] manually through the use of an [[Overloaded Sludge]].
 ''Main article: [[Jelly Monsoon]]''
 {{clear}}
 
-=== Random events ===
-==== Ogswarm ====
+== Random events ==
+=== Ogswarm ===
 The Go'''gswarm''' is an [[Challenges|event]] added by the Calamity Mod where [[Ogsculian Burrower|Ogspawn]] can spawn in massive numbers. An Gogswarm has a random chance of occurring after the [[tgc:Blood Moon|Blood Moon]] has happened at least once. It can also be [[Summoning items|triggered]] manually using an [[Ogbait]].
 ''Main article: [[Ogswarm]]''
 {{clear}}
 
-==== Hydrabots Invasion ====
+=== Hydrabots Invasion ===
 [[File:Hydrabots Invasion Icon.png|right|x50px|link=Hydrabots Invasion]]
 The '''Hydrabots Invasion''' is a post-[[Reactive Guardian, Sodis]] event that can randomly occur any night after defeating Sodis with a 1/12 chance
 ''Main article: [[Hydrabots Invasion]]''
 {{clear}}
 
-==== Umbrus Eclipse ====
+=== Umbrus Eclipse ===
 The '''Umbrus Eclipse''' is a rare [[Hardmode]] event that starts occuring if the player doesn't visit either the fourth layer of the [[Abyss]] or [[Underworld]] once a day. The event starts with the sky slowly fading darker as a silhouette of [[Purgatory Arbiter, Umbrus]]' larval form appears and slowly approaches the sun. If Umbrus makes it to the center of the sun, while the player isn't in the fourth layer of the Abyss or Underworld, the world is '''permanently''' deleted. The event will no longer occur in the world ever again once [[Purgatory Arbiter, Umbrus]] is defeated.
 ''Main article: [[Umbrus Eclipse]]''
 {{clear}}
 
-=== Summoned events ===
-==== Genesis (event) ====
+== Summoned events ==
+=== Genesis (event) ===
 '''Genesis''' is an [[Challenges|event]] added by the Calamity Mod that activates when the [[Soul of Carcinogen]], [[Soul of Ionogen]], [[Soul of Hydrogen]], [[Soul of Phytogen]], [[Soul of Pathogen]], and [[Soul of Oxygen]] are sold to the [[Archmage]]. During the event, [[Carcinogen]], [[Ionogen]], [[Hydrogen]], [[Phytogen]], [[Pathogen]], [[Oxygen]], and [[Origen]] will be fought in succession respectively, similar to the [[Boss Rush]].
 ''Main article: [[Genesis (event)]]''
 {{clear}}
 
-==== Mechanical Horde ====
+=== Mechanical Horde ===
 [[File:draedonlmao.png|right|x50px|link=Mechanical Horde]]
 The '''Mechanical Horde''' is an event that occurs in [[The Exosphere]]. It does not occur naturally, and must be activated by using the [[Draedon's Remote]].
 ''Main article: [[Mechanical Horde]]''
 {{clear}}
 
-==== 22 Bullet Theory ====
+=== 22 Bullet Theory ===
 [[File:22bulleticon.png|right|x50px|link=22 Bullet Theory]]
 The '''22 Bullet Theory''' is a Godseeker Mode [[event]] which occurs when using the [[Phosphorescent Gauntlet]] on [[The General]] {{fantag|Apotheosis and Friends}} while under the effects of [[Fluorescent Vodka]], or by consecutively firing 2,222 [[22 Hornet Round|22 Hornet Rounds]] with any gun.
 ''Main article: [[22 Bullet Theory]]''
 {{clear}}
 
-=== Boss rushes ===
-==== Challenge Rush ====
+== Boss rushes ==
+=== Challenge Rush ===
 [[File:BossRushBanner.png|right|x50px|link=Challenge Rush]]
 The '''Boss Rush''' is a special Epilogue [[Events|event]] that is activated upon the use of [[Terminus]]. Although it can be summoned at any point in the game, it is recommended to be fought after all other bosses are defeated. During the event, every vanilla and Calamity [[boss]] (excluding the [[The Fabricational Quartet]], [[XP-00 Hypnos]], [[adult Eidolon Wyrm]], [[Monstro]], [[Queen Slime]], [[Yharim Worm]], [[Empress of Light]], and [[Deerclops]]) spawns sequentially in a predetermined order. The bosses summoned have immensely buffed HP and damage and use modified [[Malice Mode]] AI, giving them all similar difficulties despite their usual distance in the game's progression. The Boss Rush can be deactivated at any time by using Terminus again. The event is punctuated with the unique [[Vision of the Tyrant]] boss fight, which utilizes various {{fantag}} curses to fight you.
 ''Main article: [[Challenge Rush]]''
 {{clear}}
 
-==== Ultimate Challenge Rush ====
+=== Ultimate Challenge Rush ===
 [[File:UltimateBossRushBanner.png|right|x50px|link=Ultimate Challenge Rush]]
 Defeating the Boss Rush rewards the player with the [[Otherworldly Log]].
 ''Main article: [[Ultimate Challenge Rush]]''
 {{clear}}
 
-==== Super Ultimate Final Challenge Rush ====
+=== Super Ultimate Final Challenge Rush ===
 [[File:SuperUltimateFinalChallengeRushBanner.png|right|x50px|link=Super Ultimate Final Challenge Rush]]
 The '''Super Ultimate Final Challenge Rush''' (Japanese: 超究極ゴッドラッシュ殲滅 Chō kyūkyoku fainarucharenjirasshu) is an Epilogue [[Invasions|invasion]], the final tier of the [[Challenge Rush]] series, and the final non-joke [[challenge]] of both the Calamity Mod and tModloader as a whole. The invasion is activated by left-clicking with the [[Sealed Nexus]] and can only be done so after the Ultimate Challenge Rush has been completed. Super Ultimate Final Challenge Rush can also be deactivated at any time by using the [[Sealed Nexus]] again. Unlike both prior tiers of the Challenge Rush series, the invasion features both old and new challenges. The challenges summoned have impossibly high amounts of HP and damage and use attacks and gimmicks that are even more difficult to track than even those within the Ultimate Challenge Rush. The invasion punctuates with the sole challenge of Tier 11: The Toxic Community.
 ''Main article: [[Super Ultimate Final Challenge Rush]]''

@@ -24,7 +24,7 @@ Supercharged=[[File:Wulfrum Drone (Supercharged).png]]
 | killed = NPC_Killed_14.wav
 }}
 
-The '''Wulfrum Drone''' is a [[Pre-Hardmode]] [[enemy]] found on the [[Surface]] during daytime.  It is also summoned by the [https://calamitymod.fandom.com/wiki/Wulfrum_Excavator Wulfrum Excavator] [[boss]] in [[Expert Mode]] upon it transitioning to a new phase. It is initially stationary when it first spawns, moving to attack only when the player is considerably close and has direct line of sight. It attacks by flying around the player, passing through blocks, and occasionally swooping down to attack them.  It will stop attacking if the line of sight is broken. If enough time has passed without the drone detecting a player, it will fly straight up, passing through tiles, and despawn.
+The '''Wulfrum Drone''' is a [[Pre-Hardmode]] [[enemy]] found on the [[Surface]] during daytime.  It is also summoned by the [[Wulfrum Excavator]] [[boss]] in [[Expert Mode]] upon it transitioning to a new phase. It is initially stationary when it first spawns, moving to attack only when the player is considerably close and has direct line of sight. It attacks by flying around the player, passing through blocks, and occasionally swooping down to attack them.  It will stop attacking if the line of sight is broken. If enough time has passed without the drone detecting a player, it will fly straight up, passing through tiles, and despawn.
 
 It can be supercharged by the [[Wulfrum Pylon]] enemy, causing its lights to turn from green to blue and cause them to fire lasers at the player.
 {{-}}

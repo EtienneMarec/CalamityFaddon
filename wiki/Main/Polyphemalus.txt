@@ -36,7 +36,7 @@
 | boxwidth = 30em
 }}<section end="npc" infobox="" />
 
-'''Polyphemalus''' (Japanese: ポリフェマルス ''Porifemarusu'') is a [[Hardmode]] [https://calamitymod.fandom.com/wiki/Boss boss]. Each of the four eyes has a different coloured iris (1 grey, 1 green, 1 blue and 1 red), each corresponding with their attacks. While this boss is able to be summoned after the Mechanical Bosses, it is intended to be fought after [[Plantera]] and [[Calamitas]] have been defeated.
+'''Polyphemalus''' (Japanese: ポリフェマルス ''Porifemarusu'') is a [[Hardmode]] [[Boss|boss]]. Each of the four eyes has a different coloured iris (1 grey, 1 green, 1 blue and 1 red), each corresponding with their attacks. While this boss is able to be summoned after the Mechanical Bosses, it is intended to be fought after [[Plantera]] and [[Calamitas]] have been defeated.
 
 ==Spawn==
 The boss can be summoned manually using the [[Fused Eye]] at [[Night]]. It can also spawn naturally using the same conditions originally followed by the Eye of Cthulhu. 
@@ -163,7 +163,7 @@ When his first phase is defeated in Challenge mode, Polyphemalus does not split 
 ==Trivia==
 *Polyphemalus has no contact damage for a brief time after spawning. Additionally, none of the four solo eyes have contact damage at all, except for Conjunctivirus while dashing.
 *Polyphemalus' [[Music|theme]] is [https://youtu.be/eBliz_IvFDo| '''the eyes are anger'''], which was composed by the artist [https://www.youtube.com/@gummyleeches GummyLeeches.]
-**The theme is referenced in several mod-exclusive [https://calamitymod.fandom.com/wiki/Town_NPCs town NPC] dialogue (as well as the [https://calamitymod.fandom.com/wiki/Sea_King?so=search Sea King] NPC's dialogue when the Help option is selected) after defeating either [[tgc:Plantera|Plantera]], [[Calamitas|The Calamitas Clone]] or [[The Derellect]]  prior to Polyphemalus' defeat. Namely those who can move in before Polyphemalus is bested.
+**The theme is referenced in several mod-exclusive [[Town NPCs|town NPC]] dialogue (as well as the [[Sea King]] NPC's dialogue when the Help option is selected) after defeating either [[tgc:Plantera|Plantera]], [[Calamitas|The Calamitas Clone]] or [[The Derellect]]  prior to Polyphemalus' defeat. Namely those who can move in before Polyphemalus is bested.
 *The name "Polyphemalus" is a combination of Polyphemus, a cyclops in Greek mythology (he's the one who appeared in Book 9 of Homer's ''Odyssey''), and polycephalus, a medical condition involving having multiple heads.
 * Each Eye's names are based off of one of the Four Horseman of the Apocalypse and an eye disease.
 **Astigmageddon - A combination of Astigmatism and Armageddon, represents the Horseman of War.
