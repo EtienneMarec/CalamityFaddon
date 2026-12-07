@@ -18,6 +18,11 @@ gauche : l'appliquer à soi et à l'ennemi le plus proche).
 
 ## 1. Corrections à revérifier
 
+- [ ] (07/12) **Archangel Greaves** : recette 3 Divine Bar + 1 Profaned Core à l'Ancient Manipulator (faute de frappe du
+      wiki corrigée : la Profaned Core manquait) — `/wikigive Divine Bar, Profaned Core`
+- [ ] (07/12) **Bohldohr, Hive (enemy), Gel armor** : titres du wiki corrigés (les données y étaient rangées sous
+      « BOHLDOHR », « Hive (Enemy) », « Gel Armor ») ; rien ne doit changer en jeu : butin de Bohldohr (Lihzahrd Brick),
+      éléments, armure Gel (`/wikispawn Bohldohr`)
 - [ ] (04/12) **Le mod se charge à nouveau** : deux classes en double l'en empêchaient (XB-∞ Hekate codée deux fois ;
       rayon de l'Ogsculian Burrower) ; Mirage Mallah : les Medjed ont leur image (elle était introuvable)
 - [ ] (03/12) **Sprites du wiki** (tous les modes), lot : `/wikigive Purified Jam, Calamitas' Brew, Astral Blade, Shadowdrop Staff`

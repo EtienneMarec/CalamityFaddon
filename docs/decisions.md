@@ -188,6 +188,10 @@ Une page corrigée ou créée l'est directement dans `wiki/` (notre wiki, `docs/
   Cursed Flame / Ichor...). Un groupe que le jeu connaît déjà n'est pas touché.
 - **[choix]** Rien n'est changé si un ingrédient ou une station du wiki n'existe pas encore en jeu.
 - **[choix]** Recettes vandalisées illisibles (« sqrt(-1) » Alloy Bars, « -1 ») : ignorées, le jeu garde la sienne.
+- **[choix 07/12]** Faute de frappe du Fandom corrigée dans `wiki/` : la recette des **Archangel Greaves**
+  (`Recipes_Ancient Manipulator_register`) écrivait « Profaned Core 1 » sans séparateur ; `gen_recipes.py` l'ignorait
+  sans le signaler (recette en jeu : 3 Divine Bar seulement). Maintenant 3 Divine Bar + 1 Profaned Core, comme les
+  autres pièces Archangel. Seule ligne de ce genre dans les recettes (vérifié).
 - **[choix]** Recette en double sur deux pages du wiki : comptée une fois.
 - **[choix]** « A/B » = au choix (groupe de recettes, réutilise un groupe existant s'il contient exactement ces objets).
 - **[choix]** Stations : « Iron Anvil » = enclumes fer/plomb, « Mythril Anvil » = enclumes Hardmode, « Alchemy Table only »

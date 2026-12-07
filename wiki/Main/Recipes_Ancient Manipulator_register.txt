@@ -141,7 +141,7 @@
 | station = Ancient Manipulator
 | result = Archangel Greaves| amount = 1
 | Divine Bar | 3
-| Profaned Core 1
+| Profaned Core | 1
 }}<!--
 -->{{recipes/register
 | station = Ancient Manipulator

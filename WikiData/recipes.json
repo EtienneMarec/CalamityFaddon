@@ -3944,6 +3944,12 @@
       "Divine Bar"
      ],
      "stack": 3
+    },
+    {
+     "items": [
+      "Profaned Core"
+     ],
+     "stack": 1
     }
    ],
    "page": "Recipes_Ancient Manipulator_register.txt"
