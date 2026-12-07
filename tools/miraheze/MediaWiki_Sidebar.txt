@@ -14,7 +14,7 @@
 ** https://calamitymod.wiki.gg|Official Calamity wiki
 ** https://calamitymod.fandom.com|Original Fandom wiki
 * Items
-** Accessories|Accessories
+** Coverings|Coverings
 ** Armor|Armor
 ** Drops|Drops
 ** Tools|Tools
@@ -26,6 +26,10 @@
 ** Enemies|Enemies
 ** Enemy list|Enemy list
 ** Town NPCs|Town NPCs
+* World
+** Biomes|Biomes
+** Events|Events
+** Challenges|Challenges
 * SEARCH
 * TOOLBOX
 * LANGUAGES

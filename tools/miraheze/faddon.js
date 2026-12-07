@@ -64,3 +64,18 @@ $(function () {
 	$('link[rel~="icon"]').remove();
 	$('<link rel="icon" type="image/png">').attr('href', '{{FADDON:favicon}}').appendTo('head');
 });
+
+/* Infobox image wider than the infobox (Mars Bars: 360 px in a 266 px box): the infobox grows to show it whole,
+   up to 600 px; smaller images and other infoboxes keep their width. */
+mw.hook('wikipage.content').add(function ($content) {
+	$content.find('.infobox').each(function () {
+		var box = this, extra = 0;
+		$(box).find('.section.images').each(function () {
+			extra = Math.max(extra, this.scrollWidth - this.clientWidth);
+		});
+		if (extra > 0) {
+			box.style.width = Math.min(box.offsetWidth + extra + 8, 600, $(box).parent().width()) + 'px';
+			box.style.maxWidth = 'none';
+		}
+	});
+});

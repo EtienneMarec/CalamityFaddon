@@ -1,3 +1,0 @@
-#REDIRECT[[:gphelp:Project:Users]]
-
-[[Category:User groups]]

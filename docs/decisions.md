@@ -6214,6 +6214,22 @@ dans un monde Crimson (pages).
   calamitymod.wiki.gg. Inventions du Fandom qui n'existent pas en jeu : Malice Mode, l'Aether dans le ciel et son rituel
   de Shimmer (Astral Ore), les Weak Points. Bandeau : « game », changé (recettes de Vanilla item recipes, objets
   Revengeance et Death, Spy), partiel pour ces inventions et les détails datés (`page_notes.json`).
+- **[choix 07/12]** Wiki, passe de relecture (demande du 07/12 : « tous les textes qui décrivent Calamity », pages à
+  retirer, page Events, image de Mars Bars). Accueil (`mainpage_fixes` de `tools/miraheze_export.py`) : liens de la
+  communauté du Fandom retirés (forum, YouTube, Discord, panneaux d'administration, classement `Special:WikiPoints`)
+  au profit du wiki officiel et du Fandom d'origine ; « The Mod » dit que la description est celle du wiki et ce
+  qu'ajoute Calamity Faddon ; `<metadesc>` réécrit ; versions (`wiki/Main/Latest Versions.txt`, 1.5.1.006 sur le
+  Fandom) : Calamity 2.2.4 (version chargée par le jeu), Music 2.1.0, tModLoader 2026.6.3.4, Terraria 1.4.4.9.
+  34 pages de gestion du Fandom/Gamepedia retirées de `wiki/` (noticeboards, administrateurs, bureaucrates, Version
+  History, Help:Gadget-HotCat..., copie de l'accueil `Calamity Mod Wiki/editcopy`) ; le bot n'a pas le droit de
+  supprimer : à supprimer à la main sur Miraheze. Gardées pour décision : About, Copyrights, General disclaimer,
+  Rules and guidelines, Sandbox. Page **Events** créée (`tools/gen_events_page.py`, modèle du wiki officiel) : les
+  redirections du Fandom (Blood Moon -> Events#Blood Moon...) la visaient déjà ; sections vanilla reprises d'Invasions,
+  événements du mod résumés avec lien. Infobox dont l'image est plus large qu'elle : élargie par `faddon.js` (600 px
+  au plus) ; images des tableaux de recettes limitées à 64 px de haut (`faddon.css`). Barre latérale : Coverings (et
+  non Accessories, page absente), section World (Biomes, Events, Challenges). Redirections de noms renommés par le
+  Fandom (`mod_redirects.json` : Rogue weapons -> Spy weapons, Corpulent armor -> Corpulent coverings, Ultimate Boss
+  Rush -> Ultimate Challenge Rush...). Catégories de suivi DPL4 cachées (`__HIDDENCAT__`).
 - **[technique 07/12]** `build.txt` : `terraria_sprites/`, `fandom_commons_sprites/` et `fandom_sprites_case/` ajoutés à
   `buildIgnore`. Les images du wiki partaient dans le `.tmod` (38 Mo, 2164 avertissements « unknown image type », un
   empaquetage de plusieurs heures) ; il fait maintenant 7,8 Mo et se construit en 17 s.

@@ -92,7 +92,7 @@ def load_pages():
     pages = {}
     for ns in NAMESPACES:
         folder = os.path.join(WIKI, ns)
-        for name in sorted(os.listdir(folder)):
+        for name in sorted(os.listdir(folder) if os.path.isdir(folder) else []):
             if not name.endswith(".txt"):
                 continue
             rel = f"{ns}/{name}"
@@ -139,6 +139,42 @@ def in_game_names():
     if os.path.exists(path):
         walk(hjson.load(open(path, encoding="utf-8-sig")))
     return names | {n.lower() for n in VANILLA}
+
+
+def mainpage_fixes(portal):
+    """Accueil du Fandom (07/12, l'utilisateur : « tous les textes qui décrivent Calamity ») : liens de la communauté du
+    Fandom (forum, YouTube, Discord, panneaux d'administration, classement) retirés, présentation du mod et versions à
+    jour, description de la page pour les moteurs de recherche."""
+    fixes = [
+        (r'<span class="plainlinks">\[https://forums\.terraria\.org.*?\[\[Special:WikiPoints\|Leaderboard\]\]',
+         '<span class="plainlinks">[https://calamitymod.wiki.gg \'\'\'Official Calamity Mod wiki\'\'\'] • '
+         '[https://calamitymod.fandom.com \'\'\'Old Fandom wiki\'\'\']</span><hr>'
+         '[[Special:RecentChanges|Recent Changes]] • [[Calamity Faddon Wiki:Recipe Finder|Recipe Finder]] • '
+         '[[Calamity Faddon Wiki:Sandbox|Sandbox]] • [[Special:Random|Random page]]'),
+        (r"<p>Note: '''Much of the communication regarding the Calamity Mod Wiki.*?</p>", ""),
+        (r"<p>The Calamity Mod is a large content mod for .*?</p>",
+         "<p>The Calamity Mod is a large content mod for [[tgc:Terraria|Terraria]] which adds many hours of endgame "
+         "content and dozens of [[enemies]] and [[challenges]] dispersed throughout the vanilla game's progression. As "
+         "this wiki describes it, it also features several harder difficulty modes, new [[biomes]] and structures, a new "
+         "[[Spy|class]], a [[Proficiency|leveling mechanic]], more than forty new [[Music|songs]], and other assorted "
+         "changes to vanilla gameplay.</p><p>'''Calamity Faddon''' adds to the Calamity Mod what this wiki describes and "
+         "the game lacks: every page says, in its banner, what comes from the Calamity Mod and what the addon adds or "
+         "changes.</p>"),
+        (r"\[https://github\.com/MountainDrew8/CalamityMod/releases/latest (<section begin=\"number\" />.*?"
+         r"<section end=\"number\" />)\] [•—] \[\[\{\{#dplvar:_version:mainmod\}\}\|Changelog\]\]",
+         r"[https://calamitymod.wiki.gg/wiki/Version_history \1]"),
+        (r"\[https://github\.com/CalamityTeam/CalamityModMusicPublic/releases/latest (\{\{#dplvar:_version:musicmod\}\})\]"
+         r" [•—] \[\[\{\{#dplvar:_version:musicmod\}\} \(music\)\|Changelog\]\]", r"\1"),
+        (r"\[https://discord\.gg/RMZCqq6 tModLoader\]", "tModLoader"),
+        (r"<metadesc>.*?</metadesc>",
+         "<metadesc>The Calamity Faddon Wiki documents Calamity Faddon, an addon that makes the Calamity Mod for "
+         "Terraria match its old Fandom wiki: items, enemies, bosses, crafting and mechanics.</metadesc>"),
+    ]
+    for pattern, repl in fixes:
+        portal, n = re.subn(pattern, repl, portal, flags=re.S)
+        if not n:
+            print("  accueil : motif introuvable :", pattern[:60])
+    return portal
 
 
 def wikigg_title(title):
@@ -385,6 +421,7 @@ def build():
     portal = re.sub(r"<span style=\"font-size: 180%; \">Welcome to the Fandom '''Calamity Mod''' Wiki</span>,<br/>"
                     r"a comprehensive reference written and maintained by the players\.<br/>",
                     "<span style=\"font-size: 180%; \">The '''Calamity Mod''' as described by its old Fandom wiki</span><br/>", portal)
+    portal = mainpage_fixes(portal)
     header = read(os.path.join(OVERLAY, "Main_Page.txt"))
     counts.update(Counter(d.get("origin") for d in banner.values() if d.get("origin")))
     for key in ("done", "game", "generic", "todo", "terraria", "created", "legacy", "modified", "calamity"):
@@ -408,7 +445,8 @@ def build():
     css = css.replace("{{FADDON:logo}}", logo_data_uri())
     out["MediaWiki:Common.css"] = css
     # jQuery 3 : jqXHR.error() n'existe plus
-    out["MediaWiki:Common.js"] = out.get("MediaWiki:Common.js", "").replace("}).error(function", "}).fail(function")         .replace("{{FADDON:favicon}}", favicon_data_uri())
+    out["MediaWiki:Common.js"] = out.get("MediaWiki:Common.js", "").replace("}).error(function", "}).fail(function") \
+        .replace("{{FADDON:favicon}}", favicon_data_uri())
 
     # Extensions du Fandom absentes de Miraheze (ParserPower, Cargo, LuaCache) : voir tools/miraheze_compat.py
     n = miraheze_compat.apply(out, os.path.join(WIKI, "Main"))
@@ -419,7 +457,9 @@ def build():
     # d'utilisateurs, non reprises)
     alltext = "\n".join(out.values()).replace("_", " ")
     files = {t: r for t, r in files.items()
-             if not r.startswith("fandom_commons_sprites/") or t[len("File:"):] in alltext}
+             if not r.startswith("fandom_commons_sprites/") or t[len("File:"):] in alltext
+             # Template-info.svg / Template-noinfo.svg : nom composé par {{Documentation}}, absent du texte
+             or t.startswith("File:Template-")}
     print(f"Sprites du mod pour les pages sans image : {mod_sprites(files, out)}")
     # redirections de fichiers du Fandom (File:Wall of Bronze.png -> File:The Wall of Bronze.png), absentes du dump
     if os.path.exists(FILE_REDIRECTS):
@@ -458,10 +498,11 @@ def build():
     n = 0
     for src, dst in json.load(open(os.path.join(OVERLAY, "mod_redirects.json"), encoding="utf-8")).items():
         # « File:X.png » -> image de Terraria que l'objet emprunte en jeu (texture de la Featherfall Potion...)
-        if not src.startswith("_") and src not in out and src not in files and (dst in out or dst in files or dst.startswith("tgc:")):
+        page = dst.split("#")[0]  # Spy#Stealth : la page doit exister, la section suit
+        if not src.startswith("_") and src not in out and src not in files and (page in out or dst in files or dst.startswith("tgc:")):
             out[src] = "#REDIRECT [[" + dst + "]]"
             n += 1
-        elif not src.startswith("_") and dst not in out and dst not in files and not dst.startswith("tgc:"):
+        elif not src.startswith("_") and page not in out and dst not in files and not dst.startswith("tgc:"):
             print("  redirection du mod vers une page absente :", src, "->", dst)
     print(f"Redirections des noms du mod : {n}")
     print(f"Ensembles « X coverings » (vandalisme de « armor ») : {coverings_redirects(out, files)}")

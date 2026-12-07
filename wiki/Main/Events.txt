@@ -1,0 +1,295 @@
+The Calamity Mod adds new drops and mechanics to existing vanilla events, as well as new unique events.
+
+== Vanilla events ==
+=== Blood Moon ===
+[[File:Blood Relic.png|right|link=Blood Relic]]
+[[tgc:Blood Moon|Blood Moon]]s can be summoned using the [[Blood Relic]]. All enemies during blood moons have a chance to drop [[Blood Orb]]s, which are used as an alternative method to craft all vanilla [[potion]]s as well as most of Calamity's. A blood moon must be active in order for the [[Drunk Princess]] to sell the [[Bloody Mary]] and for it to grant its beneficial effects. Killing the [[Lunatic Cultist]] during this invasion causes it to drop a unique [[Lore items|Lore item]].
+{{biome
+|name=Blood Moon
+|monsters=
+{{item|Gullet Worm|wrap=y}}
+
+|drop=
+'''From all enemies:'''
+:{{item|Blood Orb}}
+:{{item|Catarachedrae}}
+'''From [[Blood Zombie]]s:'''
+:{{item|Dread Bone}}
+'''From [[Drippler]]s:'''
+:{{item|Bouncing Eyeball}}
+
+|drop2=
+'''From [[Fishing]]:'''
+:{{item|Xerocodile}}
+
+'''From [[Lunatic Cultist]]:'''
+:{{item|The Red Moon (Lore)}}
+
+}}
+{{clear}}
+
+=== Goblin Army ===
+[[File:Goblin Battle Standard.png|right|link=Goblin Battle Standard]]
+A variety of new loot is dropped by the enemies during a [[tgc:Goblin Army|Goblin Army]]. In [[Hardmode]], the [[Goblin Sorcerer]], [[Goblin Summoner]], and the [[Shadowflame Apparation]] are able to inflict the [[Shadowflame]] debuff onto the player in [[Revengeance Mode]].
+{{biome
+|name=Goblin Army
+|drop=
+'''From [[Goblin Thief|Goblin Thieves]]:'''
+:{{item|Warglaive}}
+'''From [[Goblin Peon]]s:'''
+:{{item|Warbell}}
+'''From [[Goblin Archer]]s:'''
+:{{item|Warbow}}
+:{{item|War Arrow}}
+|drop2=
+'''From [[Goblin Warrior]]s:'''
+:{{item|Warblade}}
+'''From [[Goblin Sorcerer]]s:'''
+:{{item|Plasma Rod}}
+:{{item|War Staff}}
+'''From [[Goblin Summoner]]s:'''
+:{{item|Burning Strife}}
+:{{item|The First Shadowflame}}
+}}
+{{clear}}
+
+=== Rain ===
+[[File:Torrential Tear.png|right|link=Torrential Tear]]
+[[tgc:Rain|Rain]] can be toggled using the [[Torrential Tear]] tool in [[Space]]. It will also begin to rain upon summoning [[Storm Weaver]] when outside of the [[Boss Rush]].
+
+In [[Death Mode]], several additional effects may occur:
+*Lightning strikes on the [[Surface]].
+*Icicles fall down in the [[Snow biome]].
+*[[tgc:Duke Fishron#Attacks|Cthulhunadoes]] spawn instead of [[tgc:Duke Fishron#Attacks|Sharknadoes]] on the [[Ocean]] surface.
+
+{{biome
+|name=Rain
+|monsters=
+{{item|Fearless Goldfish Warrior}}
+
+|drop=
+'''From [[Fearless Goldfish Warrior]]s:'''
+:{{item|Tin Helmet}}
+
+'''From [[Fearless Goldfish Warrior]]s in [[Hardmode]]:'''
+:{{item|Magic Dagger}}
+
+'''From [[Angry Nimbus]]es:'''
+:{{item|Essence of Sunlight}}
+}}
+{{clear}}
+
+=== Sandstorm ===
+[[File:Arid Artifact.png|right|link=Arid Artifact]]
+[[tgc:Sandstorm|Sandstorm]]s are summonable in Hardmode using the [[Arid Artifact]]. In Pre-Hardmode, sandstorms can only begin naturally once the [[Desert Scourge]] has been defeated. The [[Mighty Wind]] debuff is disabled whenever a [[boss]] is alive. Several new drops have been added to the invasion, and [[Forbidden Fragment]]s are included in multiple new recipes as well. Furthermore, a new [[mini boss]], the [[Great Sand Shark]], can be summoned using the [[Sandstorm's Core]] after [[Plantera]] has been defeated.
+{{biome
+|name=Sandstorm
+|monsters=
+'''After defeating [[Plantera]]:'''
+:{{item|Great Sand Shark|size=110px|note=(miniboss)|wrap=y}}
+
+|drop=
+'''From [[Antlion Charger]]s and [[Antlion Swarmer]]s:'''
+:{{item|Mandible Bow}}
+:{{item|Mandible Claws}}
+'''From [[Sand Elemental]]s:'''
+:{{item|Elemental in a Bottle}}
+:{{item|Rare Elemental in a Bottle}}
+'''From [[Dune Splicer]]s after defeating [[Plantera]]:'''
+:{{item|Terra-cotta}}
+'''From [[Great Sand Shark]]s:'''
+:{{item|Grand Scale}}
+:{{item|Forbidden Fragment}}
+}}
+{{clear}}
+
+=== Pirate Invasion ===
+[[File:Pirate Map.png|right|link=Pirate Map]]
+Two new [[ranged weapon]]s are dropped during the [[tgc:Pirate Invasion|Pirate Invasion]], by [[Pirate Crossbower]]s and [[Pirate Deadeye]]s.
+{{biome
+|name=Pirate Invasion
+|drop=
+'''From [[Pirate Crossbower]]s:'''
+:{{item|Raider's Glory}}
+'''From [[Pirate Deadeye]]s:'''
+:{{item|Proporse Pistol}}
+}}
+{{clear}}
+
+=== Frost Legion ===
+[[File:Snow Globe.png|right|link=Snow Globe]]
+The [[tgc:Frost Legion|Frost Legion]] invasion gains a single new drop in the form of [[The Last Lightice]] {{fantag|Calamity: Community Remix}}.
+{{biome
+|name=Frost Legion
+|drop=
+'''From [[Snow Balla]]s:'''
+:{{item|The Last Lightice}} {{fantag|Calamity: Community Remix}}
+}}
+{{clear}}
+
+=== Solar Eclipse ===
+[[File:Solar Tablet.png|right|link=Solar Tablet]]
+[[tgc:Solar Eclipse|Solar Eclipse]]s become significantly more difficult after The Devourer of Gods has been defeated. All enemies have their health increased by 5x and all damage increased by {{dv|30|60}}. All enemies slain during a buffed Solar Eclipse will drop [[Darksun Fragment]]s.
+{{biome
+|name=Solar Eclipse
+|drop=
+'''From [[Deadly Sphere]]s:'''
+:{{item|Defective Sphere}}
+'''From [[tgc:Reaper|Reaper]]s and [[Psycho]]s after [[Calamitas]] or [[Plantera]] have been defeated:'''
+:{{item|Solar Veil}}
+'''From [[Green Demon]]s after [[Leviathan and Anahita]] have been defeated:'''
+:{{item|Green Demon Head}}
+'''From all enemies after [[The Devourer of Gods]] has been defeated:'''
+:{{item|Darksun Fragment}}
+}}
+''Main article: [[Solar Eclipse]]''
+{{clear}}
+
+=== Frost Moon ===
+[[File:Naughty Present.png|right|link=Naughty Present]]
+The [[tgc:Frost Moon|Frost Moon]] invasion becomes significantly more difficult after The Devourer of Gods has been defeated.  All enemies have their health increased by 2.5x and all damage increased by {{dv|30|60}}. During the buffed invasion, [[Ice Queen]]s have a more difficult AI and some enemies will drop [[Endothermic Energy]] when slain.
+{{biome
+|name=Frost Moon
+|drop=
+'''From most enemies after [[The Devourer of Gods]] has been defeated:'''
+:{{item|Endothermic Energy}}
+}}
+{{clear}}
+
+=== Pumpkin Moon ===
+[[File:Pumpkin Moon Medallion.png|right|link=Pumpkin Moon Medallion]]
+The [[tgc:Pumpkin Moon|Pumpkin Moon]] invasion becomes significantly more difficult after [[The Devourer of Gods]] has been defeated.  All enemies have their health increased by 3.5x and all damage increased by {{dv|30|60}}. During the buffed invasion, [[Pumpking]]s have a more difficult AI and some enemies will drop [[Nightmare Fuel]] when slain.
+{{biome
+|name=Pumpkin Moon
+|drop=
+'''From most enemies after [[The Devourer of Gods]] has been defeated:'''
+:{{item|Nightmare Fuel}}
+}}
+{{clear}}
+
+=== Old One's Army ===
+[[File:Eternia Crystal.png|right|link=tgc:Eternia Crystal]]
+The [[Eternia Crystal]] can be right-clicked to skip waves and increase the spawn rate of enemies from portals during the invasion. All enemies from the [[tgc:Old One's Army|Old One's Army]] except for [[Etherian Goblin]]s, [[Etherian Goblin Bomber]]s, [[Etherian Javelin Thrower]]s and [[Etherian Lightning Bug]]s are immune to [[Glacial State]], [[Temporal Sadness]], [[Time Distortion]] and [[Webbed]].
+{{clear}}
+
+=== Martian Madness ===
+<span id="Martian Invasion"></span>
+[[File:Martian Probe.png|right|link=tgc:Martian Probe]]
+A [[magic gun]], a [[spy]] [[Bombs|bomb]], and a unique [[ranged weapon]] are dropped by various enemies during the [[tgc:Martian Madness|Martian Madness]] invasion. {{fantag|Deimos, the Starborn Princess}} The [[Martian Madness]] invasion becomes significantly more difficult after [[The Starborn Moth]] has been defeated. New stronger enemies and minibosses can spawn and the new minibosses can drop [[Strange Matter]] and the invasion begins to consist of waves.
+{{biome
+|name=Martian Madness
+|drop=
+'''From [[tgc:Martian Officer|Martian Officer]]s, [[tgc:Brain Scrambler|Brain Scrambler]]s,<br/>[[tgc:Gray Grunt|Gray Grunt]]s, [[tgc:Giga Zapper|Giga Zapper]]s, [[tgc:Martian Engineer|Martian Engineer]]s,<br/>[[tgc:Ray Gunner|Ray Gunner]]s, and [[tgc:Scutlix Rider|Scutlix Rider]]s:'''
+:{{item|Shock Grenade}}
+'''From [[Martian Walker]]s:'''
+:{{item|Wingman}}
+'''From [[Martian Saucer]]s:'''
+:{{item|Nullification Pistol}}
+'''From [[Mechawyrm]]s, [[Distortion Essence Sphere]]s,<br/> and [[Empyreon]]:'''
+:{{item|Strange Matter}}
+}}
+''Main article: [[Martian Madness]]''
+{{clear}}
+
+=== Lunar Invasions ===
+<span id="Lunar Events"></span>
+[[File:Lunatic Cultist.png|right|link=Lunatic Cultist]]
+All invasion enemies spawned during the invasion have a chance to drop [[Lunar Fragment]]s from their respective pillars as well as [[Meld Blob]]s, a crafting material used for [[Meld Construct]]s.
+
+The Celestial Pillars also require {{expert|100}} enemies to be defeated in Expert Mode before their shields go down, as compared to the original {{expert|150}}. This can be reverted through the [[configuration options]].
+{{biome
+|name=Lunar Invasions
+|drop=
+'''From all exclusive enemies:'''
+:{{item|Meld Blob}}
+:{{item|Meld Chip Ice Cream}}
+
+'''From all [[Nebula Pillar]] enemies:'''
+:{{item|Nebula Fragment}}
+
+'''From all [[Solar Pillar]] enemies:'''
+:{{item|Solar Fragment}}
+
+'''From all [[Vortex Pillar]] enemies:'''
+:{{item|Vortex Fragment}}
+
+'''From all [[Stardust Pillar]] enemies:'''
+:{{item|Stardust Fragment}}
+}}
+{{clear}}
+
+== Unique events ==
+=== Weather ===
+==== Acid Rain ====
+[[File:BiomeBannerAcidRain.png|right|x50px|link=Acid Rain]]
+The '''Acid Rain''' is a weather [[Challenges|event]] added by the Calamity Mod that occurs in the [[Sulphurous Sea]] [[biome]]. It has a 1/360,000 chance of occurring every frame (1/6000 every second) once the [[Acidsighter]] has been defeated, or can be [[Summoning items|summoned]] manually through the use of a [[Caustic Tear]].
+''Main article: [[Acid Rain]]''
+{{clear}}
+
+==== Jelly Monsoon ====
+The '''Jelly Monsoon''' is a weather [[event]] added by the Calamity Mod. It has a 1/3,600 chance of occurring every frame (1/60 every second) once the [[King Slime]] has been defeated, or can be [[Summoning items|summoned]] manually through the use of an [[Overloaded Sludge]].
+''Main article: [[Jelly Monsoon]]''
+{{clear}}
+
+=== Random events ===
+==== Ogswarm ====
+The Go'''gswarm''' is an [[Challenges|event]] added by the Calamity Mod where [[Ogsculian Burrower|Ogspawn]] can spawn in massive numbers. An Gogswarm has a random chance of occurring after the [[tgc:Blood Moon|Blood Moon]] has happened at least once. It can also be [[Summoning items|triggered]] manually using an [[Ogbait]].
+''Main article: [[Ogswarm]]''
+{{clear}}
+
+==== Hydrabots Invasion ====
+[[File:Hydrabots Invasion Icon.png|right|x50px|link=Hydrabots Invasion]]
+The '''Hydrabots Invasion''' is a post-[[Reactive Guardian, Sodis]] event that can randomly occur any night after defeating Sodis with a 1/12 chance
+''Main article: [[Hydrabots Invasion]]''
+{{clear}}
+
+==== Umbrus Eclipse ====
+The '''Umbrus Eclipse''' is a rare [[Hardmode]] event that starts occuring if the player doesn't visit either the fourth layer of the [[Abyss]] or [[Underworld]] once a day. The event starts with the sky slowly fading darker as a silhouette of [[Purgatory Arbiter, Umbrus]]' larval form appears and slowly approaches the sun. If Umbrus makes it to the center of the sun, while the player isn't in the fourth layer of the Abyss or Underworld, the world is '''permanently''' deleted. The event will no longer occur in the world ever again once [[Purgatory Arbiter, Umbrus]] is defeated.
+''Main article: [[Umbrus Eclipse]]''
+{{clear}}
+
+=== Summoned events ===
+==== Genesis (event) ====
+'''Genesis''' is an [[Challenges|event]] added by the Calamity Mod that activates when the [[Soul of Carcinogen]], [[Soul of Ionogen]], [[Soul of Hydrogen]], [[Soul of Phytogen]], [[Soul of Pathogen]], and [[Soul of Oxygen]] are sold to the [[Archmage]]. During the event, [[Carcinogen]], [[Ionogen]], [[Hydrogen]], [[Phytogen]], [[Pathogen]], [[Oxygen]], and [[Origen]] will be fought in succession respectively, similar to the [[Boss Rush]].
+''Main article: [[Genesis (event)]]''
+{{clear}}
+
+==== Mechanical Horde ====
+[[File:draedonlmao.png|right|x50px|link=Mechanical Horde]]
+The '''Mechanical Horde''' is an event that occurs in [[The Exosphere]]. It does not occur naturally, and must be activated by using the [[Draedon's Remote]].
+''Main article: [[Mechanical Horde]]''
+{{clear}}
+
+==== 22 Bullet Theory ====
+[[File:22bulleticon.png|right|x50px|link=22 Bullet Theory]]
+The '''22 Bullet Theory''' is a Godseeker Mode [[event]] which occurs when using the [[Phosphorescent Gauntlet]] on [[The General]] {{fantag|Apotheosis and Friends}} while under the effects of [[Fluorescent Vodka]], or by consecutively firing 2,222 [[22 Hornet Round|22 Hornet Rounds]] with any gun.
+''Main article: [[22 Bullet Theory]]''
+{{clear}}
+
+=== Boss rushes ===
+==== Challenge Rush ====
+[[File:BossRushBanner.png|right|x50px|link=Challenge Rush]]
+The '''Boss Rush''' is a special Epilogue [[Events|event]] that is activated upon the use of [[Terminus]]. Although it can be summoned at any point in the game, it is recommended to be fought after all other bosses are defeated. During the event, every vanilla and Calamity [[boss]] (excluding the [[The Fabricational Quartet]], [[XP-00 Hypnos]], [[adult Eidolon Wyrm]], [[Monstro]], [[Queen Slime]], [[Yharim Worm]], [[Empress of Light]], and [[Deerclops]]) spawns sequentially in a predetermined order. The bosses summoned have immensely buffed HP and damage and use modified [[Malice Mode]] AI, giving them all similar difficulties despite their usual distance in the game's progression. The Boss Rush can be deactivated at any time by using Terminus again. The event is punctuated with the unique [[Vision of the Tyrant]] boss fight, which utilizes various {{fantag}} curses to fight you.
+''Main article: [[Challenge Rush]]''
+{{clear}}
+
+==== Ultimate Challenge Rush ====
+[[File:UltimateBossRushBanner.png|right|x50px|link=Ultimate Challenge Rush]]
+Defeating the Boss Rush rewards the player with the [[Otherworldly Log]].
+''Main article: [[Ultimate Challenge Rush]]''
+{{clear}}
+
+==== Super Ultimate Final Challenge Rush ====
+[[File:SuperUltimateFinalChallengeRushBanner.png|right|x50px|link=Super Ultimate Final Challenge Rush]]
+The '''Super Ultimate Final Challenge Rush''' (Japanese: 超究極ゴッドラッシュ殲滅 Chō kyūkyoku fainarucharenjirasshu) is an Epilogue [[Invasions|invasion]], the final tier of the [[Challenge Rush]] series, and the final non-joke [[challenge]] of both the Calamity Mod and tModloader as a whole. The invasion is activated by left-clicking with the [[Sealed Nexus]] and can only be done so after the Ultimate Challenge Rush has been completed. Super Ultimate Final Challenge Rush can also be deactivated at any time by using the [[Sealed Nexus]] again. Unlike both prior tiers of the Challenge Rush series, the invasion features both old and new challenges. The challenges summoned have impossibly high amounts of HP and damage and use attacks and gimmicks that are even more difficult to track than even those within the Ultimate Challenge Rush. The invasion punctuates with the sole challenge of Tier 11: The Toxic Community.
+''Main article: [[Super Ultimate Final Challenge Rush]]''
+{{clear}}
+
+== See Also ==
+*[[Invasions]]
+*[[Biomes]]
+*[[Challenges]]
+
+{{Game mechanics}}
+[[Category:Events]]
+[[Category:Game mechanics]]
