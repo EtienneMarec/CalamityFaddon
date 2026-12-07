@@ -303,6 +303,13 @@ def build():
     if os.path.exists(FILE_REDIRECTS):
         n = 0
         for src, dst in json.load(open(FILE_REDIRECTS, encoding="utf-8")).items():
+            if dst not in files:
+                # cible absente du Fandom aussi (Victory Shard.png -> Pearl Shard.png) : image de la page vers laquelle
+                # redirige le nom de la cible (Pearl Shard -> Conquest Fragment -> File:Conquest Fragment.png)
+                base, ext = os.path.splitext(dst[len("File:"):])
+                m = REDIRECT.match(out.get(base, ""))
+                if m and f"File:{m.group(1).strip()}{ext}" in files:
+                    dst = f"File:{m.group(1).strip()}{ext}"
             if dst in files and src not in files and src not in out:
                 out[src] = "#REDIRECT [[" + dst + "]]"
                 n += 1
