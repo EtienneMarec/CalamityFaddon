@@ -72,9 +72,11 @@ def project_rename(text):
 def fandom_original(rel):
     """Chemin de la page d'origine du Fandom (None si la page est à nous)."""
     ns, name = rel.split("/", 1)
+    # fandom_dump_extra/Main d'abord : les pages que Windows avait écrasées dans fandom_dump_txt (Death Mode, dont le
+    # fichier y contient la redirection « Death mode »)
     candidates = [os.path.join(ROOT, "fandom_dump_extra", ns, name)]
     if ns == "Main":
-        candidates.insert(0, os.path.join(ROOT, "fandom_dump_txt", name))
+        candidates.append(os.path.join(ROOT, "fandom_dump_txt", name))
     return next((c for c in candidates if os.path.isfile(c)), None)
 
 

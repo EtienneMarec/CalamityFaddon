@@ -36,7 +36,7 @@ CLASSES = [
 OTHER = {"Melee": "Other melee weapons", "Ranged": "Other ranged weapons", "Magic": "Staves and other magic weapons",
          "Summon": "Minions and sentries", "Spy": "Other spy weapons", "Classless": "Classless weapons"}
 STAGES = [("pre", "[[Pre-Hardmode]]"), ("hm", "[[Hardmode]]"), ("gs", "[[Godseeker Mode]]"),
-          ("arsenal", "[[Draedon's Arsenal]] {{rare|a}}"), ("c", "[[Rarity|C rarities]] (C1 to C4)"),
+          ("arsenal", "Draedon's Arsenal {{rare|a}}"), ("c", "[[Rarity|C rarities]] (C1 to C4)"),
           ("rainbow", "[[Rarity|Rainbow rarity]] {{rare|rainbow}}"), ("special", "Rarity not given")]
 
 
@@ -63,6 +63,15 @@ def stage_of(rare):
         return "special"
     r = int(m.group(1))
     return "pre" if r <= 3 else "hm" if r <= 10 else "gs"
+
+
+def page_exists(title):
+    """Page de wiki/Main qui existe et ne redirige pas vers une page absente (Whips n'existe pas : Whip y redirige)."""
+    path = os.path.join(WIKI_MAIN, title + ".txt")
+    if not os.path.exists(path):
+        return False
+    m = re.match(r"\s*#redirect\s*\[\[([^\]|#]+)", open(path, encoding="utf-8").read(), re.I)
+    return not m or os.path.exists(os.path.join(WIKI_MAIN, m.group(1).strip() + ".txt"))
 
 
 def sort_key(name):
@@ -112,13 +121,13 @@ def main():
         labels = [label for _, _, label in kinds] + [OTHER[cls]]
         if not any(groups.get((cls, label)) for label in labels):
             continue
-        lines.append(f"== [[{page}]] ==")
+        lines.append(f"== [[{page}]] ==" if page_exists(page) else f"== {page} ==")
         for cat, kind_page, label in kinds + [(None, None, OTHER[cls])]:
             stages = groups.get((cls, label))
             if not stages:
                 continue
             if cls != "Classless" or label != OTHER[cls]:
-                lines.append(f"=== [[{kind_page}]] ===" if kind_page else f"=== {label} ===")
+                lines.append(f"=== [[{kind_page}]] ===" if kind_page and page_exists(kind_page) else f"=== {label} ===")
                 sentence = first_sentence(kind_page) if kind_page else None
                 if sentence:
                     lines.append(sentence)

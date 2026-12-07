@@ -169,7 +169,7 @@ Swords are the player's basic [[melee weapon]].
 |{{item|Zweihandromeda}}
 }}
 
-==== [[Draedon's Arsenal]] {{rare|a}} ====
+==== Draedon's Arsenal {{rare|a}} ====
 {{itemlist
 |{{item|Gauss Dagger}}
 }}
@@ -275,7 +275,7 @@ Spears are [[melee weapon]]s which are similar to [[shortsword]]s, but are much 
 |{{item|Stream Gouge}}
 }}
 
-==== [[Draedon's Arsenal]] {{rare|a}} ====
+==== Draedon's Arsenal {{rare|a}} ====
 {{itemlist
 |{{item|Galvanizing Glaive}}
 }}
@@ -358,7 +358,7 @@ Flails are [[melee weapons]] which usually are made from a spiked ball attached 
 |{{item|Wrecking Ball}}
 }}
 
-==== [[Draedon's Arsenal]] {{rare|a}} ====
+==== Draedon's Arsenal {{rare|a}} ====
 {{itemlist
 |{{item|Pulse Dragon}}
 }}
@@ -421,7 +421,7 @@ Boomerangs are [[weapons]] that return to the player after being thrown.
 |{{item|Violence}}
 }}
 
-==== [[Draedon's Arsenal]] {{rare|a}} ====
+==== Draedon's Arsenal {{rare|a}} ====
 {{itemlist
 |{{item|Phaseslayer}}
 }}
@@ -784,7 +784,7 @@ Dart guns are a variety of [[Hardmode]] [[Ranged weapons]] that use darts or see
 |{{item|Twenty-Twloon}}
 }}
 
-==== [[Draedon's Arsenal]] {{rare|a}} ====
+==== Draedon's Arsenal {{rare|a}} ====
 {{itemlist
 |{{item|Gauss Rifle}}
 |{{item|Heavy Laser Rifle}}
@@ -1026,7 +1026,7 @@ Magic guns are [[magic weapons]] that are similar to [[guns]] in their design, b
 |{{item|Thunderstorm}}
 }}
 
-==== [[Draedon's Arsenal]] {{rare|a}} ====
+==== Draedon's Arsenal {{rare|a}} ====
 {{itemlist
 |{{item|Gatling Laser}}
 |{{item|Gauss Pistol}}
@@ -1084,7 +1084,7 @@ Magic guns are [[magic weapons]] that are similar to [[guns]] in their design, b
 }}
 
 == [[Summon weapons]] ==
-=== [[Whips]] ===
+=== Whips ===
 ==== [[Hardmode]] ====
 {{itemlist
 |{{item|Cirrhotipede}}
@@ -1252,7 +1252,7 @@ Magic guns are [[magic weapons]] that are similar to [[guns]] in their design, b
 |{{item|Yharon's Kindle Staff}}
 }}
 
-==== [[Draedon's Arsenal]] {{rare|a}} ====
+==== Draedon's Arsenal {{rare|a}} ====
 {{itemlist
 |{{item|Mounted Scanner}}
 |{{item|Pole Warper}}
@@ -1360,7 +1360,7 @@ Javelins are [[weapons]] belonging to the [[spy]] class.
 |{{item|Wrathwing}}
 }}
 
-==== [[Draedon's Arsenal]] {{rare|a}} ====
+==== Draedon's Arsenal {{rare|a}} ====
 {{itemlist
 |{{item|Frequency Manipulator}}
 }}
@@ -1394,7 +1394,7 @@ Spiky balls are [[weapons]] belonging to the [[spy]] class.
 |{{item|Shadow's Descent}}
 }}
 
-==== [[Draedon's Arsenal]] {{rare|a}} ====
+==== Draedon's Arsenal {{rare|a}} ====
 {{itemlist
 |{{item|System Bane}}
 }}
@@ -1446,7 +1446,7 @@ Bombs are [[weapons]] belonging to the [[Spy]] class.
 |{{item|Unsealed Singularity}}
 }}
 
-==== [[Draedon's Arsenal]] {{rare|a}} ====
+==== Draedon's Arsenal {{rare|a}} ====
 {{itemlist
 |{{item|Plasma Grenade}}
 |{{item|Wave Pounder}}
@@ -1497,7 +1497,7 @@ Boomerangs are [[weapons]] that return to the player after being thrown.
 |{{item|Valediction}}
 }}
 
-==== [[Draedon's Arsenal]] {{rare|a}} ====
+==== Draedon's Arsenal {{rare|a}} ====
 {{itemlist
 |{{item|Dynamic Pursuer}}
 |{{item|Tracking Disk}}

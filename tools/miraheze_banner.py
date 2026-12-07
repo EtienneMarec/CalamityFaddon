@@ -139,6 +139,11 @@ def changed_parts(old, new):
             out.append(f"{n} (removed)")
         elif a[n].strip() != b[n].strip():
             out.append(n)
+    if len(out) > 8:  # page refaite (Weapons...) : un bandeau lisible plutôt que toutes ses sections
+        new = sum(1 for x in out if x.endswith("(new section)"))
+        if new > len(out) / 2:
+            return f"rewritten ({new} new sections" + (f", {len(out) - new} other change{'s' if len(out) - new > 1 else ''})" if len(out) > new else ")")
+        return ", ".join(out[:6]) + f", and {len(out) - 6} other parts"
     return ", ".join(out) or "formatting"
 
 

@@ -9,6 +9,7 @@ Usage :
   python tools/miraheze_sync.py pages [--dry-run]      # envoie les pages changées
   python tools/miraheze_sync.py files [--dry-run]      # envoie les images et sons (convertis en vrais PNG/GIF)
   python tools/miraheze_sync.py functions              # fonctions {{#...}} utilisées mais absentes du wiki
+  python tools/miraheze_sync.py present                # pages et fichiers de l'export absents du wiki en ligne
   options : --only "Titre" (plusieurs fois), --limit N, --delay S, --workers N (files), --max-mb M (files), --force (écrase aussi les pages modifiées sur le wiki)
 
 Sécurité des modifications faites sur le wiki : une page dont la dernière version en ligne n'est ni identique à
@@ -412,6 +413,19 @@ def cmd_missing(args, wiki):
     print(f"{len(used)} fichiers utilisés : {len(shared)} pris sur Commons, {len(missing)} absents -> {path}")
 
 
+def cmd_present(args, wiki):
+    """Pages et fichiers de l'export absents du wiki en ligne (envoi interrompu, page effacée à la main)."""
+    pages = load_json(os.path.join(OUT, "pages.json"), {})
+    files = load_json(os.path.join(OUT, "files.json"), {})
+    absent_pages = [t for t, rev in wiki.revisions(list(pages)).items() if rev is None]
+    absent_files = [t for t, sha in wiki.file_sha1(list(files)).items() if not sha]
+    print(f"{len(pages)} pages, {len(absent_pages)} absentes ; {len(files)} fichiers, {len(absent_files)} absents")
+    for t in sorted(absent_pages)[:100]:
+        print("  page :", t)
+    for t in sorted(absent_files)[:100]:
+        print("  fichier :", t)
+
+
 FANDOM_API = "https://calamitymod.fandom.com/api.php"
 A_TAG = re.compile(r"<(?:a|span)\s[^>]*>", re.S)  # le Fandom rend ses liens rouges en <span class="new">
 NOT_COMPARED = re.compile(r"^(?:Template talk|Talk|User|User talk|Category talk):")  # liens « talk » des navbox
@@ -517,7 +531,7 @@ def cmd_audit(args, wiki):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("command", choices=["status", "pages", "files", "functions", "missing", "audit"])
+    ap.add_argument("command", choices=["status", "pages", "files", "functions", "missing", "present", "audit"])
     ap.add_argument("--only", action="append", help="titre exact (plusieurs fois possible)")
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--delay", type=float, default=0.5, help="pause entre deux envois (secondes)")
@@ -532,7 +546,7 @@ def main():
     if not cfg:
         sys.exit("Créer miraheze/bot.json (voir l'aide : python tools/miraheze_sync.py -h)")
     wiki = Wiki(cfg)
-    {"pages": cmd_pages, "files": cmd_files, "functions": cmd_functions, "missing": cmd_missing, "audit": cmd_audit}[args.command](args, wiki)
+    {"pages": cmd_pages, "files": cmd_files, "functions": cmd_functions, "missing": cmd_missing, "present": cmd_present, "audit": cmd_audit}[args.command](args, wiki)
 
 
 if __name__ == "__main__":
