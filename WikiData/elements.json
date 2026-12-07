@@ -5531,7 +5531,7 @@
     "Machine"
    ]
   },
-  "BOHLDOHR": {
+  "Bohldohr": {
    "resistant": [
     "Holy",
     "Fire"
@@ -6863,7 +6863,7 @@
     "Holy"
    ]
   },
-  "Hive (Enemy)": {
+  "Hive (enemy)": {
    "resistant": [
     "Poison",
     "Magic",
@@ -8101,7 +8101,7 @@
     "Fire"
    ]
   },
-  "XC-39 \"Oizys\"": {
+  "XC-39 Oizys": {
    "resistant": [
     "Fire",
     "Unholy",
@@ -9777,7 +9777,7 @@
    ],
    "vulnerable": []
   },
-  "Gel Armor": {
+  "Gel armor": {
    "prefix": "Gel",
    "resistant": [
     "Water",
@@ -10151,7 +10151,7 @@
   ],
   "Crimslime Staff": [
    "Crim slime (buff)",
-   "Crim slime (buff)"
+   "Crimslime (buff)"
   ],
   "Goozma": [
    "Crimuwular Slom",
@@ -10198,6 +10198,9 @@
   ],
   "Pulse Rifle": [
    "Draedon's Pulse Rifle"
+  ],
+  "Dragon's Breath": [
+   "Dragons Breath"
   ],
   "Disgusting Creature: Dron": [
    "Dron"
@@ -10301,6 +10304,9 @@
   ],
   "Great Sand Shark": [
    "GSS"
+  ],
+  "Gael's Greatsword": [
+   "Gaels Greatsword"
   ],
   "Galactus Blade": [
    "Galactica Blade"
@@ -10582,6 +10588,9 @@
    "Scourge of the Cosmos (Rogue)",
    "Scourge of the Cosmos (Throwing)"
   ],
+  "Sea's Searing": [
+   "Seas Searing"
+  ],
   "Seashell Boomerang": [
    "Seashell Boomerang (Melee)",
    "Seashell Boomerang (Rogue)",
@@ -10729,11 +10738,17 @@
   "Wulfrum Controller": [
    "Wulfrum Droid (buff)"
   ],
+  "XC-39 Oizys": [
+   "XC-39 \"Oizys\""
+  ],
   "Entropic Claymore": [
    "Xeroc Greatsword"
   ],
   "Shard of Antumbra": [
    "Xeroc Pitchfork"
+  ],
+  "Yin-Yo": [
+   "YinYo"
   ],
   "Catfish (enemy)": [
    "Catfish"
@@ -10741,7 +10756,7 @@
   "Crown Jewel (enemy)": [
    "Crown Jewel"
   ],
-  "Hive (Enemy)": [
+  "Hive (enemy)": [
    "Hive"
   ],
   "Mysterious Manager": [

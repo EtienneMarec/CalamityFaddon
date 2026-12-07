@@ -1323,7 +1323,7 @@
     }
    ]
   },
-  "BOHLDOHR": {
+  "Bohldohr": {
    "page": "BOHLDOHR.txt",
    "boss": false,
    "drops": [
@@ -6018,7 +6018,7 @@
     }
    ]
   },
-  "Hive (Enemy)": {
+  "Hive (enemy)": {
    "page": "Hive _Enemy_.txt",
    "boss": false,
    "drops": [
@@ -12783,7 +12783,7 @@
     }
    ]
   },
-  "XC-39 \"Oizys\"": {
+  "XC-39 Oizys": {
    "page": "XC-39 Oizys.txt",
    "boss": true,
    "drops": [
@@ -18000,10 +18000,13 @@
   "Purgatory Arbiter, Umbrus": [
    "Umbrus"
   ],
+  "XC-39 Oizys": [
+   "XC-39 \"Oizys\""
+  ],
   "Catfish (enemy)": [
    "Catfish"
   ],
-  "Hive (Enemy)": [
+  "Hive (enemy)": [
    "Hive"
   ],
   "Mysterious Manager": [

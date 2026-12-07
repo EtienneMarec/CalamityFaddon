@@ -348,7 +348,30 @@ def build():
         renamed = title[:i] + " exe" + title[i + 4:]
         files[renamed] = files.pop(title)
         out[title] = "#REDIRECT [[" + renamed + "]]"
+    print(f"Doubles redirections raccourcies : {fix_double_redirects(out)}")
     write(out, files, counts, todo_links, no_attrib)
+
+
+def fix_double_redirects(out):
+    """Redirection vers une redirection (Fishing rod -> Fishing Poles -> Fishing poles, souvent déjà sur le Fandom) :
+    MediaWiki n'en suit qu'une, la page s'arrêterait sur la seconde. Pointe vers la cible finale (ancre gardée)."""
+    full = re.compile(r"^(\s*#REDIRECT\s*\[\[)([^\]|#]+)(#[^\]|]*)?((?:\|[^\]]*)?\]\].*)$", re.I | re.S)
+    n = 0
+    for title in list(out):
+        m = full.match(out[title])
+        if not m:
+            continue
+        target, anchor, seen = norm(m.group(2)), m.group(3) or "", {title}
+        while target in out and target not in seen:
+            nxt = full.match(out[target])
+            if not nxt:
+                break
+            seen.add(target)
+            target, anchor = norm(nxt.group(2)), nxt.group(3) or anchor
+        if target != norm(m.group(2)) and target not in seen:
+            out[title] = m.group(1) + target + anchor + m.group(4)
+            n += 1
+    return n
 
 
 def favicon_data_uri():

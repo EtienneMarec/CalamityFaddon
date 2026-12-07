@@ -9668,14 +9668,14 @@
    "page": "Aurora Spirit.txt",
    "lifeRatio": 0.25
   },
-  "Bohldohr": {
-   "page": "BOHLDOHR.txt",
-   "lifeRatio": 0.5
-  },
   "BloomSlime": {
    "page": "Bloom Slime.txt",
    "lifeRatio": 0.5,
    "defense": 25
+  },
+  "Bohldohr": {
+   "page": "BOHLDOHR.txt",
+   "lifeRatio": 0.5
   },
   "BoxJellyfish": {
    "page": "Box Jellyfish.txt",

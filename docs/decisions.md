@@ -6077,6 +6077,15 @@ dans un monde Crimson (pages).
 - **[validé 21/10]** Notre wiki décrit les deux modes, avec `{{mode|Full Fandom|Calamity++}}` quand ils diffèrent.
 - **[choix]** Pas copiés : discussions et pages utilisateur. Les 18 pages écrasées par Windows remplacent leur
   redirection homonyme (la redirection à la casse près est perdue).
+- **[choix 07/12]** Correction de 8 titres de `wiki/index.json` : les fichiers du dump écrasés par Windows contenaient
+  la vraie page sous le titre de sa redirection homonyme. **BOHLDOHR** → Bohldohr, Community Modifications → Community
+  modifications, Crafting Stations → Crafting stations, Death Prevention → Death prevention, Fishing Poles → Fishing
+  poles, Gel Armor → Gel armor, Hive (Enemy) → Hive (enemy), Hydrothermic Armor → Hydrothermic armor (titres vérifiés
+  sur le Fandom : l'ancien titre y est la redirection). Les anciens titres redirigent (`fandom_dump_extra/lost_pages.json`).
+  Effet en jeu : aucun (noms résolus sans tenir compte de la casse) ; données régénérées sous les bons titres. Le
+  sprite de la page Bohldohr, introuvable sous « BOHLDOHR.png », s'affiche désormais.
+- **[technique 07/12]** Les 3 images du Fandom au nom entre guillemets (`AAMG "Disperse".png`...) sont gardées dans
+  `fandom_sprites/` avec des guillemets pleine chasse (＂), seuls acceptés par Windows ; l'export remet les vrais.
 - **[choix]** Un `{{mode}}` sur une page passe avant les règles automatiques des stats.
 - **[choix]** Les pages des debuffs d'éléments et la section « Status effects » sont générées depuis le code ; les
   autres pages de notre wiki s'éditent à la main.
