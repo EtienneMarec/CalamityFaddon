@@ -6147,6 +6147,12 @@ dans un monde Crimson (pages).
   telles quelles (« prends celles qui sont sur le wiki fandom »), pas celles de terraria.wiki.gg ; InstantCommons
   désactivé (ManageWiki).
 
+- **[choix 07/12]** Wiki, liens morts relevés par l'audit final : Stratus Star (Zweihandromeda) et Sahara Slicers
+  (Shortstrike), sans page, ne sont plus des liens ; Glass Kiln et Gray Zapinator (objets de Terraria sans page chez
+  nous) redirigent vers le wiki Terraria (`tgc:`, `tools/miraheze/mod_redirects.json`) ; Rogue redirige vers Spy. Page
+  Weapons (`tools/gen_weapons_page.py`) : une arme sans sprite ni image exportée est listée par son nom
+  (`{{item|X|mode=text}}`) plutôt qu'avec une image cassée (Bloodinator 1, Vehicle-Borne Improvised Explosive Device).
+
 ## 11. Addons (« community modifications », `reports/addons.md`) et sources de `OtherMods/`
 
 - **[validé 29/10]** Règle générale : ce que le Fandom attribue à un addon est **faux ou erroné**. Soit c'est inventé de
