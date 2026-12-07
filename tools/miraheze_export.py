@@ -176,8 +176,11 @@ def build():
     wiki_index = json.load(open(os.path.join(ROOT, "data", "wiki_index.json"), encoding="utf-8"))
     by_file = {v["file"]: v for v in wiki_index.values()}
     changes = calamity_changes(wiki_index)
+    legacy_titles = {v["title"] for v in wiki_index.values()
+                     if (v.get("implemented") or "").startswith(("Content/Legacy", "Common/Legacy"))}
     partial = partial_pages(by_file)
-    untested = untested_pages([t for t, s in status.items() if s in ("done", "generic")])  # contenu ajouté par le mod
+    untested = untested_pages([t for t, s in status.items() if s in ("done", "generic")],  # contenu ajouté par le mod
+                              [t for t, s in status.items() if s == "game" and (t in changes or t in legacy_titles)])
     banner = {}
     for t, p in pages.items():
         if p["ns"] != "Main" or REDIRECT.match(p["text"]):
@@ -193,7 +196,7 @@ def build():
                 d["changes"] = ", ".join(changes[t])
         if st in ("done", "game", "generic", "terraria") and t in partial:
             d["partial"] = 1
-        if st in ("done", "game", "generic", "terraria") and t in untested:
+        if st in ("done", "game", "generic") and t in untested:
             d["untested"] = 1
         if t in todo_links:
             d["links"] = todo_links[t]

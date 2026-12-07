@@ -166,12 +166,17 @@ def partial_pages(by_file):
     return out
 
 
-def untested_pages(titles):
-    """Titres cités dans docs/TESTS.md (mot entier, au moins 4 caractères)."""
+def untested_pages(titles, lot_titles=()):
+    """Titres cités dans docs/TESTS.md (mot entier, au moins 4 caractères) ; pour lot_titles (contenu de Calamity changé
+    ou remis), seulement dans une ligne de lot (« Lot du... », /wikigive) : un ingrédient cité ne compte pas."""
     if not os.path.exists(TESTS):
         return set()
     text = open(TESTS, encoding="utf-8").read()
-    return {t for t in titles if len(t) >= 4 and re.search(r"(?<![\w'])" + re.escape(t) + r"(?![\w'])", text)}
+    lots = "\n".join(line for line in text.splitlines() if "Lot du" in line or "/wikigive" in line)
+
+    def cited(t, where):
+        return len(t) >= 4 and re.search(r"(?<![\w'])" + re.escape(t) + r"(?![\w'])", where)
+    return {t for t in titles if cited(t, text)} | {t for t in lot_titles if cited(t, lots)}
 
 
 def lua_string(s):

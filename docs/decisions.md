@@ -6111,7 +6111,8 @@ dans un monde Crimson (pages).
   (Ice Tomb, Prepare to Die\Cry, Rare item variants), ainsi que les 222 changelogs, sont gardés avec un bandeau « Kept
   for history ». Chaque page dit en quoi elle diffère du Fandom, si elle est nouvelle, partielle ou pas encore testée.
   **[choix]** Partiel = TODO dans le commentaire `/// Wiki :` de la classe ; pas testé = titre d'un contenu ajouté par le
-  mod (fait ou ennemi basique) cité dans `docs/TESTS.md` (qui ne garde que ce qui reste à tester).
+  mod (fait ou ennemi basique) cité dans `docs/TESTS.md` (qui ne garde que ce qui reste à tester), ou contenu de Calamity
+  changé ou remis cité dans une ligne de lot (`Lot du...`, `/wikigive`).
 - **[validé 07/12]** Wiki Miraheze : une page sans infobox est « à faire » par défaut (avant : « non classée », en orange
   comme les liens normaux, d'où trop de pages qui semblaient faites). Exceptions relevées à la main dans
   `tools/miraheze/status_overrides.json` : listes, classes d'armes, biomes et mécaniques de Calamity → « dans le jeu » ;
