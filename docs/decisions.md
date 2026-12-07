@@ -6090,6 +6090,12 @@ dans un monde Crimson (pages).
   restent dans les pages.
 - **[choix 07/12]** Page The Void (`wiki/`) : retrait des entrées vides du tableau de contenu (`{{item|}}` sans nom et
   « From [[]]s », affichés en « File:.png » et lien vide, déjà cassés sur le Fandom) ; texte et autres entrées inchangés.
+- **[validé 07/12]** Wiki Miraheze, bandeaux (demande du 07/12) : les pages hors sujet (Community Modifications,
+  Community Games, Concept Art, Latest Versions, Caeles Mod, Voidmaster's Threnody) et le contenu retiré décrit au passé
+  (Ice Tomb, Prepare to Die\Cry, Rare item variants), ainsi que les 222 changelogs, sont gardés avec un bandeau « Kept
+  for history ». Chaque page dit en quoi elle diffère du Fandom, si elle est nouvelle, partielle ou pas encore testée.
+  **[choix]** Partiel = TODO dans le commentaire `/// Wiki :` de la classe ; pas testé = titre d'un contenu ajouté par le
+  mod (fait ou ennemi basique) cité dans `docs/TESTS.md` (qui ne garde que ce qui reste à tester).
 - **[validé 07/12]** Wiki Miraheze : une page sans infobox est « à faire » par défaut (avant : « non classée », en orange
   comme les liens normaux, d'où trop de pages qui semblaient faites). Exceptions relevées à la main dans
   `tools/miraheze/status_overrides.json` : listes, classes d'armes, biomes et mécaniques de Calamity → « dans le jeu » ;

@@ -163,12 +163,16 @@ body.skin-vector-legacy {
 .faddon-status-game,
 .faddon-status-terraria { border-left-color: #4f8fe6; }
 .faddon-status-generic { border-left-color: #e6c84f; }
-.faddon-status-unsorted { border-left-color: #777; }
+.faddon-status-history { border-left-color: #777; color: #bbb; }
+.faddon-status-edited { border-left-color: #b07fe0; }
 .faddon-status-todo {
 	border-left-color: var(--faddon-todo);
-	background: rgba(255, 157, 58, 0.12);
+	background: rgba(143, 163, 191, 0.12);
 }
 .faddon-status-links { font-size: 95%; color: #ccc; }
+.faddon-status-partial { color: #e6c84f; }
+.faddon-status-untested { color: #e0a060; }
+.faddon-status .faddon-status-edited { font-size: 95%; color: #c9a8ee; }
 .faddon-todo-sample, .faddon-todo {
 	color: var(--faddon-todo);
 }

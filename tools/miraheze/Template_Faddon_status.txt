@@ -1,34 +1,24 @@
-<includeonly><div class="faddon-status faddon-status-{{{1|}}}">{{#switch:{{{1|}}}
-|done='''In Calamity Faddon.''' The mod adds what this page describes.
-|game='''In the game.''' This exists in the Calamity Mod; Calamity Faddon changes it to match this page (name, stats, recipes, drops).
-|terraria='''In the game.''' This exists in Terraria; Calamity Faddon changes it where this page differs (recipes, drops, effects).
-|generic='''Basic version.''' Calamity Faddon adds this enemy with the stats, drops and spawn area of this page, but its behaviour is only a generic approximation.
-|unsorted='''Not sorted yet.''' This page has no infobox, so the mod's tools cannot tell whether what it describes is in Calamity Faddon.
-|todo='''Not in the mod yet.''' Calamity Faddon does not add what this page describes yet.
-|#default='''Status unknown.'''
-}}{{#if:{{{links|}}}|<br/><span class="faddon-status-links">{{{links}}} linked {{#ifeq:{{{links}}}|1|page describes|pages describe}} content that is not in the mod yet: those links are <span class="faddon-todo-sample">in gray-blue, dotted</span>.</span>}}{{#if:{{{note|}}}|<br/>{{{note}}}}}</div>{{#ifeq:{{NAMESPACE}}||{{#switch:{{{1|}}}
-|done=[[Category:Faddon: done]]
-|game|terraria=[[Category:Faddon: in the game]]
-|generic=[[Category:Faddon: basic enemies]]
-|todo=[[Category:Faddon: to do]]
-|unsorted=[[Category:Faddon: not sorted]]
-}}{{#if:{{{links|}}}|[[Category:Faddon: partly done]]}}}}</includeonly><noinclude>
-Banner added at the top of every content page by the export tool (<code>tools/miraheze_export.py</code> in the mod repository). Do not add it by hand: it is regenerated from the mod's code.
+<includeonly>{{#invoke:Faddon status|main}}</includeonly><noinclude>
+Banner at the top of every content page, added by the export tool (<code>tools/miraheze_export.py</code> in the mod repository). Do not add it by hand.
 
-<pre>{{Faddon status|done|links=3}}</pre>
+Without parameters, the banner reads the page's status in [[Module:Faddon status/data]] (generated from the mod's code, its test list and the differences with the old Fandom wiki): changing a status only rewrites that module. The box itself is [[Template:Faddon status/box]].
+
 * <code>done</code>: content added by Calamity Faddon.
 * <code>game</code>: content of the Calamity Mod, changed by Calamity Faddon to match the page.
 * <code>terraria</code>: content of Terraria, changed by Calamity Faddon where the page differs.
 * <code>generic</code>: enemy added with the page's stats, drops and spawn area, with a generic behaviour.
-* <code>unsorted</code>: page without infobox, not sorted yet.
 * <code>todo</code>: not in the mod yet.
+* <code>history</code>: page kept from the Fandom for its history (community projects, removed features...).
+* <code>partial</code>: part of the page is not in the mod yet. <code>untested</code>: not checked in game yet.
 * <code>links</code>: number of linked pages that are not in the mod yet.
-* <code>note</code>: extra text.
+* <code>modified</code>: parts of the page that differ from the Fandom. <code>new</code>: page written for Calamity Faddon.
 
-{{Faddon status|done|links=3}}
-{{Faddon status|game}}
+Examples (explicit parameters):
+
+{{Faddon status|done|links=3|untested=1}}
+{{Faddon status|game|modified=Infobox (damage, sell), Notes}}
+{{Faddon status|done|partial=drop source}}
 {{Faddon status|generic}}
 {{Faddon status|todo}}
-{{Faddon status|unsorted}}
-[[Category:Templates]]
+{{Faddon status|history}}
 </noinclude>

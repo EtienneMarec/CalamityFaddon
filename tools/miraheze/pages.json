@@ -49,13 +49,28 @@
   "Category:Faddon sprites": {
     "file": "Category_faddon_sprites.txt"
   },
-  "Category:Faddon: not sorted": {
-    "file": "Category_unsorted.txt"
-  },
   "Template:Terraria file": {
     "file": "Template_Terraria_file.txt"
   },
   "Category:Terraria sprites": {
     "file": "Category_terraria_sprites.txt"
+  },
+  "Template:Faddon status/box": {
+    "file": "Template_Faddon_status_box.txt"
+  },
+  "Module:Faddon status": {
+    "file": "Module_Faddon_status.lua"
+  },
+  "Category:Faddon: kept for history": {
+    "file": "Category_history.txt"
+  },
+  "Category:Faddon: edited pages": {
+    "file": "Category_edited.txt"
+  },
+  "Category:Faddon: new pages": {
+    "file": "Category_new_pages.txt"
+  },
+  "Category:Faddon: not tested yet": {
+    "file": "Category_untested.txt"
   }
 }

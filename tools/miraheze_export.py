@@ -27,6 +27,7 @@ import re
 from collections import Counter, defaultdict
 
 import miraheze_compat
+from miraheze_banner import changed_parts, partial_pages, status_module, untested_pages
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 WIKI = os.path.join(ROOT, "wiki")
@@ -171,6 +172,35 @@ def build():
             if n:
                 todo_links[t] = n
 
+    # Bandeaux : statut, partiel, pas encore testé, différences avec le Fandom (Module:Faddon status/data)
+    by_file = {v["file"]: v for v in json.load(open(os.path.join(ROOT, "data", "wiki_index.json"), encoding="utf-8")).values()}
+    partial = partial_pages(by_file)
+    untested = untested_pages([t for t, s in status.items() if s in ("done", "generic")])  # contenu ajouté par le mod
+    banner = {}
+    for t, p in pages.items():
+        if p["ns"] != "Main" or REDIRECT.match(p["text"]):
+            continue
+        d = {}
+        st = status.get(t)
+        if not st and p["entry"] and p["entry"].get("kind") == "changelog":
+            st = "history"
+        if st in ("done", "game", "generic", "terraria") and t in partial:
+            d["partial"] = 1
+        if st in ("done", "game", "generic", "terraria") and t in untested:
+            d["untested"] = 1
+        if t in todo_links:
+            d["links"] = todo_links[t]
+        if p["fandom"]:
+            diff = changed_parts(read(p["fandom"]), p["text"])
+            if diff:
+                d["modified"] = diff
+        else:
+            d["new"] = 1
+        if not st and ("modified" in d or "new" in d):
+            st = "edited"
+        if st:
+            banner[t] = {"status": st, **d}
+
     out = {}
     no_attrib = []
     for t, p in pages.items():
@@ -182,11 +212,10 @@ def build():
         if REDIRECT.match(text):
             out[title] = text
             continue
-        st = status.get(t)
-        if st:
-            args = st + (f"|links={todo_links[t]}" if t in todo_links else "")
+        if ns == "Main":
+            # Bandeau sans paramètre : il lit Module:Faddon status/data (changer un statut ne réécrit que ce module).
             # <noinclude> : une page incluse dans une autre ({{:Shortswords/dpl}}...) ne répète pas ses bandeaux
-            text = "<noinclude>{{Faddon status|" + args + "}}\n</noinclude>" + text
+            text = "<noinclude>{{Faddon status}}\n</noinclude>" + text
         if p["fandom"]:
             src = FANDOM + t.replace(" ", "_")
             if ns == "Module" and not t.endswith("/doc"):
@@ -209,6 +238,12 @@ def build():
             out[title] = out[title].rstrip("\n") + "\n\n" + text
         else:
             out[title] = text
+
+    out["Module:Faddon status/data"] = status_module(banner)
+    print(f"Bandeaux : {sum(1 for d in banner.values() if 'modified' in d)} pages modifiées, "
+          f"{sum(1 for d in banner.values() if 'new' in d)} nouvelles, {sum(1 for d in banner.values() if 'partial' in d)} "
+          f"partielles, {sum(1 for d in banner.values() if 'untested' in d)} pas encore testées, "
+          f"{sum(1 for d in banner.values() if d.get('status') == 'history')} gardées pour l'histoire")
 
     # Accueil : la page d'accueil du Fandom (« Calamity Mod Wiki ») sous notre en-tête
     counts = Counter(s for s in status.values() if s)
