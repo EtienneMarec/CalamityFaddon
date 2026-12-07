@@ -73,6 +73,24 @@ def lost_pages():
     print(f"{len(titles)} pages du Fandom, {len(texts)} absentes de wiki/ -> {LOST_PAGES}")
 
 
+def our_references():
+    """Noms de fichiers cités par l'export (miraheze/pages.json : [[File:...]], {{item|X}} -> X.png) et images des
+    stations des recettes du wiki (WikiData/recipes.json), absents de fandom_sprites/."""
+    import re
+    out = set()
+    path = os.path.join(ROOT, "miraheze", "pages.json")
+    if os.path.exists(path):
+        for text in json.load(open(path, encoding="utf-8")).values():
+            out.update(m.strip() for m in re.findall(r"\[\[\s*(?:File|Image):([^|\]\n{}]+)", text, re.I))
+            out.update(m.strip() + ".png" for m in re.findall(r"\{\{\s*(?:item|npc|buff)\s*\|\s*([^|}\n{]+)", text, re.I))
+    path = os.path.join(ROOT, "WikiData", "recipes.json")
+    if os.path.exists(path):
+        for r in json.load(open(path, encoding="utf-8")).get("recipes", []):
+            out.update(s.replace(" only", "").strip() + ".png" for s in r.get("stations", []))
+    on_disk = {n.lower() for n in os.listdir(SPRITES)} if os.path.isdir(SPRITES) else set()
+    return {f[:1].upper() + f[1:] for f in out if f and "." in f and f.replace(" ", "_").lower() not in on_disk}
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true")
@@ -87,6 +105,10 @@ def main():
             break
         cont = d["continue"]
     print(len(used), "fichiers utilisés sur le Fandom")
+    # images que seules nos pages demandent (recettes ajoutées : « Glass Kiln.png »...) : fichiers cités, {{item|X}}, stations
+    ours = our_references()
+    used = sorted(set(used) | {"File:" + f for f in ours})
+    print(len(ours), "fichiers cités par nos pages (miraheze/pages.json, WikiData/recipes.json)")
 
     shared, redirects, case, commons = {}, {}, {}, {}
     on_disk = set(os.listdir(SPRITES)) if os.path.isdir(SPRITES) else set()  # noms exacts (Windows ignore la casse)
