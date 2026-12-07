@@ -13,4 +13,7 @@ It is used to craft [[Shadowspec Bar]]s and the [[Writings of the Creator]], and
 === Used in ===
 {{recipes|ingredient={{PAGENAME}}}}
 
-{{Master Template Crafting Materials}}
+{{Master Template Consumables
+| show-main = yes
+| show-drop = yes
+}}
