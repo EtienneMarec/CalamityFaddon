@@ -28,7 +28,7 @@ LORE_HJSON = os.path.join(CALAMITY, "Localization", "en-US", "Mods.CalamityMod.I
 VANDALIZED = {"The Eater of Ireland": "LoreEaterofWorlds"}
 # Lignes dont le texte est une chanson (paroles sous droit d'auteur) : le nom est repris, pas le texte (celui de Calamity
 # reste). The Eater of Ireland : chanson irlandaise ; Awakening : poème d'un album de rap, à peine adapté.
-TEXT_EXCLUDED = {"The Eater of Ireland", "Awakening"}
+TEXT_EXCLUDED = {}
 
 ITEM = re.compile(r"\{\{item\|([^|}]+?)(?:\|([^|}]+))?\}?\}")
 LINK = re.compile(r"\[\[([^\]|#]+)")

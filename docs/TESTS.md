@@ -20,8 +20,8 @@ gauche : l'appliquer à soi et à l'ennemi le plus proche).
 
 - [ ] (07/12) **Objets de lore** : nom et texte (Maj) du tableau « Lore items » — Lot du 07/12 : `/wikigive The Eater of
       Ireland, The Destroyer of Ireland, Crabulon, King Slime, Awakening`. Attendu : Eater of Worlds renommé « The Eater
-      of Ireland » (texte de Calamity gardé), Destroyer « The Destroyer of Ireland » (texte « Paisley »), Crabulon « A crab
-      and its mushrooms, a love story... », Awakening présent en Full Fandom (texte de Calamity). Recettes des deux
+      of Ireland » (texte du tableau), Destroyer « The Destroyer of Ireland » (texte « Paisley »), Crabulon « A crab
+      and its mushrooms, a love story... », Awakening présent en Full Fandom (texte du tableau). Recettes des deux
       objets renommés toujours là (recherche par l'objet dans le guide).
 - [ ] (07/12) **Archangel Greaves** : recette 3 Divine Bar + 1 Profaned Core à l'Ancient Manipulator (faute de frappe du
       wiki corrigée : la Profaned Core manquait) — `/wikigive Divine Bar, Profaned Core`

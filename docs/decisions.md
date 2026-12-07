@@ -97,8 +97,10 @@ Une page corrigée ou créée l'est directement dans `wiki/` (notre wiki, `docs/
   `tools/lore_items.py`) et **The Destroyer of Ireland** (rattachée par sa source, The Destroyer). Les recettes et le butin
   qui citent « The Eater of Worlds (Lore) » / « The Destroyer (Lore) » suivent le nouveau nom. **Texte du lore** (affiché
   par Calamity avec Maj) : celui du tableau, dans les deux modes (**[choix]** comme les noms), pour les 45 objets reliés.
-  **[choix]** Exceptions : The Eater of Ireland et Awakening, dont le texte du tableau est une chanson (paroles sous droit
-  d'auteur, jamais recopiées dans le mod) : ils gardent le texte de Calamity. The Destroyer of Ireland reçoit « Paisley »
+  ~~**[choix]** Exceptions : The Eater of Ireland et Awakening, dont le texte du tableau est une chanson (paroles sous droit
+  d'auteur, jamais recopiées dans le mod) : ils gardent le texte de Calamity.~~ **[validé 07/12]** L'utilisateur a vidé
+  `TEXT_EXCLUDED` (paroles modifiées pour Calamity, « au pire cas on backtrack ») : ces deux objets prennent aussi le
+  texte du tableau (47 textes). The Destroyer of Ireland reçoit « Paisley »
   (texte du tableau). **Awakening** est désormais reconnu dans le tableau (ligne sans « (Lore) ») : il n'est plus masqué
   en Full Fandom (il l'était, alors qu'il appelle l'Unstable Calamity).
 - **[technique]** Recettes : « Silver/Tungsten Bar » = Silver Bar ou Tungsten Bar (un mot seul reprend la fin du dernier
