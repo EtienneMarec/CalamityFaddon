@@ -1,5 +1,5 @@
 {
- "_doc": "Noms en jeu des objets, PNJ et buffs du mod sans page à eux -> page qui les décrit (redirections créées par tools/miraheze_export.py si le titre n'existe pas).",
+ "_doc": "Noms en jeu des objets, PNJ et buffs du mod sans page à eux -> page qui les décrit, et images (File:) des objets du mod qui empruntent une texture de Terraria -> cette image (redirections créées par tools/miraheze_export.py si le titre n'existe pas).",
  "Innovation": "Scrolls",
  "Aeroscript": "Scrolls",
  "Sticky Parchment": "Scrolls",
@@ -52,5 +52,9 @@
  "Fandom Test Vial": "Calamity Faddon debug tools",
  "Fandom Time Dial": "Calamity Faddon debug tools",
  "Test Sword": "Calamity Faddon debug tools",
- "Debug Stamina Disabler": "Calamity Faddon debug tools"
+ "Debug Stamina Disabler": "Calamity Faddon debug tools",
+ "File:Stamina Draught.png": "File:Featherfall Potion.png",
+ "File:Stamina Sickness.png": "File:Potion Sickness.png",
+ "File:Accursed Artifact.png": "File:Forbidden Fragment.png",
+ "File:Canopic Jar.png": "File:Clay Pot.png"
 }

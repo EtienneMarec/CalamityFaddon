@@ -18,6 +18,7 @@ Transformations (voir docs/WIKI.md, « Wiki en ligne ») :
     du site depuis tools/miraheze/ ; liens vers les pages à faire colorés par MediaWiki:Common.css (généré).
 """
 import datetime
+import glob
 import hashlib
 import html
 import json
@@ -299,6 +300,7 @@ def build():
     alltext = "\n".join(out.values()).replace("_", " ")
     files = {t: r for t, r in files.items()
              if not r.startswith("fandom_commons_sprites/") or t[len("File:"):] in alltext}
+    print(f"Sprites du mod pour les pages sans image : {mod_sprites(files, out)}")
     # redirections de fichiers du Fandom (File:Wall of Bronze.png -> File:The Wall of Bronze.png), absentes du dump
     if os.path.exists(FILE_REDIRECTS):
         n = 0
@@ -335,10 +337,11 @@ def build():
     # le décrit (tools/miraheze/mod_redirects.json) ; jamais à la place d'une page existante
     n = 0
     for src, dst in json.load(open(os.path.join(OVERLAY, "mod_redirects.json"), encoding="utf-8")).items():
-        if not src.startswith("_") and src not in out and dst in out:
+        # « File:X.png » -> image de Terraria que l'objet emprunte en jeu (texture de la Featherfall Potion...)
+        if not src.startswith("_") and src not in out and src not in files and (dst in out or dst in files):
             out[src] = "#REDIRECT [[" + dst + "]]"
             n += 1
-        elif not src.startswith("_") and dst not in out:
+        elif not src.startswith("_") and dst not in out and dst not in files:
             print("  redirection du mod vers une page absente :", src, "->", dst)
     print(f"Redirections des noms du mod : {n}")
     # Miraheze refuse d'envoyer un fichier dont le nom contient « .exe » (Baby Skeletron Head.exe.png...) : fichier envoyé
@@ -393,6 +396,34 @@ def logo_data_uri():
     Image.open(os.path.join(CUSTOM_SPRITES, "Calamity Faddon logo.png")).quantize(256, method=Image.FASTOCTREE).save(
         buf, "PNG", optimize=True)
     return "data:image/png;base64," + base64.b64encode(buf.getvalue()).decode("ascii")
+
+
+def mod_sprites(files, titles):
+    """Pages d'objets du mod sans image sur le Fandom (pages à nous, objets sans sprite) : texture de la classe dans le mod
+    (Content/**/Items/<Classe>.png, après le commentaire « Wiki : Page.txt »). Planches d'animation ignorées."""
+    from PIL import Image
+    index = json.load(open(os.path.join(ROOT, "data", "wiki_index.json"), encoding="utf-8"))
+    by_file = {v["file"]: v["title"] for v in index.values() if v.get("file")}
+    added = 0
+    for path in glob.glob(os.path.join(ROOT, "Content", "**", "*.cs"), recursive=True):
+        if os.sep + "Items" + os.sep not in path:
+            continue
+        text = open(path, encoding="utf-8-sig").read()
+        # « Wiki : Page de groupe.txt (Nom de l'objet) » : l'image porte le nom de l'objet ({{item|Cosmic Entangler}})
+        for m in re.finditer(r"Wiki\s*:\s*([^\n]+?\.txt)(?:[ \t]*\(([^)\n]+)\))?[\s\S]*?\bclass\s+(\w+)", text):
+            title = by_file.get(m.group(1).strip())
+            png = os.path.join(os.path.dirname(path), m.group(3) + ".png")
+            # la parenthèse est parfois une note (« contenu historique ») : nom d'objet seulement s'il est sur la page
+            item = (m.group(2) or "").strip()
+            name = f"File:{item if item and title in titles and item in titles[title] else title}.png"
+            if not title or title not in titles or name in files or not os.path.exists(png):
+                continue
+            with Image.open(png) as img:
+                if img.height > img.width * 2:  # planche d'animation
+                    continue
+            files[name] = os.path.relpath(png, ROOT).replace("\\", "/")
+            added += 1
+    return added
 
 
 def collect_files():
