@@ -6,6 +6,7 @@ using Terraria.ModLoader;
 
 namespace CalamityFandom.Content.Items.Potions
 {
+    /// Wiki : Stamina Draught.txt
     /// <summary>
     /// Potion inventée pour Calamity++ (sans page ; demandée le 30/11, 2e retour) : rend la moitié de la Stamina maximale
     /// (et arrête donc une Panic Attack), en échange de Stamina Sickness 60 s, pendant laquelle on ne peut pas en reboire.

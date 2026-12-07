@@ -1,0 +1,17 @@
+'''Calamity Faddon debug tools''' are items of the mod meant for testing, not for normal play. They have no recipe and can be taken from cheat mods such as Cheat Sheet or Hero's Mod.
+
+{| class="terraria"
+! Item !! Use
+|-
+| '''Fandom Dummy Spawner''' || Places a giant target dummy that never moves and shows the debuffs it has.
+|-
+| '''Test Sword''' || One sword per [[Elemental System|element]], to check resistances and weaknesses.
+|-
+| '''Fandom Test Vial''' || Right click: choose a debuff; left click: apply it to the player and to the nearest enemy.
+|-
+| '''Fandom Time Dial''' || Left click: skip to dawn (4:30 AM) or dusk (7:30 PM); right click: one hour later.
+|-
+| '''Debug Stamina Disabler''' || While equipped, turns the [[Stamina Meter|stamina meter]] off: hidden and always full.
+|}
+
+The chat commands <code>/wikigive</code>, <code>/wikispawn</code> and <code>/wikievent</code> give items, spawn NPCs and start events by their name on this wiki.

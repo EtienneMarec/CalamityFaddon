@@ -1,0 +1,27 @@
+{{Calamity++ only}}
+{{item infobox
+| type = Potion
+| consumable = yes
+| stack = 9999
+| use = 17
+| rare = 3
+| buff = Stamina Sickness | bufflink = no
+| bufftip = Cannot drink another Stamina Draught
+| tooltip = Restores half of your maximum stamina
+| sell = {{value|0|0|4}}
+}}
+
+The '''Stamina Draught''' is a [[Pre-Hardmode]] potion that restores half of the player's maximum stamina (see [[Stamina Meter]]). It is crafted from a Bottled Water, a Feather and a Blinkroot at a Placed Bottle.
+
+Drinking it gives the '''Stamina Sickness''' debuff for 60 seconds, during which another Stamina Draught cannot be drunk. It can only be used while the stamina meter is active.
+
+== Crafting ==
+=== Recipe ===
+{| class="terraria"
+! Result !! Ingredients !! Crafting station
+|-
+| [[Stamina Draught]] || Bottled Water<br/>Feather<br/>Blinkroot || Placed Bottle
+|}
+
+== Notes ==
+* This potion is not on the old Fandom wiki: it was added by Calamity Faddon so that stamina can be restored outside of resting, and it can only be crafted in the Calamity++ mode.

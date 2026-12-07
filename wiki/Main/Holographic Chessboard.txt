@@ -1,0 +1,25 @@
+{{item infobox
+| type = Tool
+| stack = 1
+| rare = 1
+| tooltip = Starts a game of chess with a nearby boss or town NPC
+| sell = {{value|0|0|20}}
+}}
+
+The '''Holographic Chessboard''' is a [[Pre-Hardmode]] tool used to [[Taming|tame]] bosses by beating them at chess. It is crafted from 10 Glass, 10 Wood and a Fallen Star at a Work Bench, so that this taming method can be done without killing any boss.
+
+When used near the [[Brain of Cthulhu]], it shows three chess problems picked at random, each a checkmate in one move; solving all three tames the boss. Near [[XP-00 Hypnos]], the problems are checkmates in two moves, which are harder. Everything else is frozen while the problems are on screen.
+
+Used near another town NPC (within 10 blocks), it starts the same game just for fun. Used alone, it works as training.
+
+== Crafting ==
+=== Recipe ===
+{| class="terraria"
+! Result !! Ingredients !! Crafting station
+|-
+| [[Holographic Chessboard]] || Glass (10)<br/>Any Wood (10)<br/>Fallen Star || Work Bench
+|}
+
+== Notes ==
+* The [[Taming]] page asks to beat these bosses "at chess using the Holographic Chessboard", without a page for the item: this page describes the version made by Calamity Faddon.
+* Each set holds 45 problems, checked automatically so that every problem has a single solution.

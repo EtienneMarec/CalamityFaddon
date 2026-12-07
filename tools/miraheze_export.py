@@ -319,6 +319,16 @@ def build():
                 continue
             n += 1
         print(f"Pages du Fandom perdues dans le dump (redirections) : {n}")
+    # noms en jeu du contenu du mod sans page à lui (parchemins, pièces d'armure, buffs, outils de debug...) -> page qui
+    # le décrit (tools/miraheze/mod_redirects.json) ; jamais à la place d'une page existante
+    n = 0
+    for src, dst in json.load(open(os.path.join(OVERLAY, "mod_redirects.json"), encoding="utf-8")).items():
+        if not src.startswith("_") and src not in out and dst in out:
+            out[src] = "#REDIRECT [[" + dst + "]]"
+            n += 1
+        elif not src.startswith("_") and dst not in out:
+            print("  redirection du mod vers une page absente :", src, "->", dst)
+    print(f"Redirections des noms du mod : {n}")
     # Miraheze refuse d'envoyer un fichier dont le nom contient « .exe » (Baby Skeletron Head.exe.png...) : fichier envoyé
     # sans le point, et l'ancien titre redirige vers lui (les modèles qui calculent le nom de l'image continuent de marcher)
     for title in [t for t in files if ".exe." in t.lower()]:

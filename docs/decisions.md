@@ -6095,6 +6095,11 @@ dans un monde Crimson (pages).
   (0-3 pré-Hardmode, 4-10 Hardmode, 11+ « Godseeker Mode », nom du post-Moon Lord sur le Fandom ; « a » = Draedon's
   Arsenal, C1-C4 et rainbow à part). Introduction du Fandom gardée ; phrases de présentation tirées de nos pages de type.
   Remplace les listes DPL par catégorie, sans ordre.
+- **[choix 07/12]** Pages écrites pour le contenu du mod qui n'en avait pas (`wiki/`) : Stamina Draught, Holographic
+  Chessboard, Calamity Faddon debug tools (outils de test). Les autres noms en jeu sans page à eux (22 parchemins, pièces
+  des armures Abyssal / Hadopelagic / Cyber, objets de lore sans texte, Town Slimes, quelques buffs : Stamina Sickness,
+  Panic Attack, Gar Mana Boost, Weapon Imbue: Plague...) redirigent vers la page qui les décrit
+  (`tools/miraheze/mod_redirects.json`). Les buffs de sbires et de familiers restent sans page (rattachement incertain).
 - **[validé 07/12]** Wiki Miraheze, origine du contenu (demande du 07/12), couleur du bandeau et catégorie : de Calamity
   inchangé (bleu), de Calamity changé (cyan : stats de `WikiData/stats.json`, recette de « Recettes changées » de
   `reports/recipes.md`, butin des « Ajouts » de `reports/loot_applied.md`, nom renommé, comportement codé dans `Common/`),

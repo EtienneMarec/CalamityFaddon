@@ -6,6 +6,7 @@ using Terraria.ModLoader;
 
 namespace CalamityFandom.Content.Debug
 {
+    /// Wiki : Calamity Faddon debug tools.txt
     /// <summary>
     /// Objet de test (sans recette, à prendre via Cheat Sheet) : clic gauche, passe au lever du jour (4 h 30) ou à la
     /// tombée de la nuit (19 h 30) ; clic droit, avance d'une heure (le jeu gère le passage jour/nuit). Sert aux tests

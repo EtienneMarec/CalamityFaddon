@@ -6,6 +6,7 @@ using Terraria.ModLoader;
 
 namespace CalamityFandom.Content.Items.Taming
 {
+    /// Wiki : Holographic Chessboard.txt
     /// <summary>
     /// Holographic Chessboard : cité par la page Taming (« Beat the Brain of Cthulhu at chess using the Holographic
     /// Chessboard »), sans page. [validé 31/10] Lance des problèmes d'échecs : 3 mats en un tirés parmi 45 contre le Brain
