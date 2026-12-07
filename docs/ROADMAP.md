@@ -108,6 +108,18 @@ Aquatic, Fargo's DLC... dont certains existent vraiment. État de chaque addon, 
 et règle générale (le Fandom se trompe sur les addons) : `docs/decisions.md`, section 11. Reste à trancher : comment
 intégrer leurs pages (ici, ou en sous-mods), et les addons pas encore classés.
 
+## Phase finale — Polir les pages de guide du wiki (demande du 07/12, « à la fin »)
+
+- [ ] **Arbres de craft** (37 pages `* Crafting tree`, ex. Alluvion) : ils datent du Fandom et ne suivent plus
+      toutes les recettes appliquées (`WikiData/recipes.json`, Calamity++ `Balance/recipes.json`) ni les noms du mod.
+      Idée : les comparer automatiquement aux recettes du jeu (ingrédients, quantités, station), lister les écarts,
+      puis corriger la page ou la générer (`{{mode}}` si les deux modes diffèrent).
+- [ ] **Un guide de stratégie par boss** (`Guide:<Boss> strategies`) : 36 guides existent (Fandom), environ 60 boss
+      du wiki n'en ont pas (comptage par l'infobox, à affiner : boss inventés, de blague ou d'addon compris), d'où des
+      liens « manquants ». Écrire au moins un guide court (apparition, attaques, conseils, équipement) pour chaque boss
+      implémenté ; mettre à jour les guides existants dont le combat a changé (Meatmetal Sans / Ravager, Crabulon...).
+- [ ] Relire les autres pages `Guide:` (progression, classes) une fois le contenu stabilisé.
+
 ## Idées de l'utilisateur à placer
 
 À reprendre dès qu'une page du wiki (objet sans effet clair, objet « troll », objet cité sans page) peut les accueillir :
