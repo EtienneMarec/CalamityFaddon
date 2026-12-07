@@ -29,5 +29,9 @@
   },
   "Dyes": {
     "partial": "Galactic Dye is not in the game"
+  },
+  "Vanilla changes": {
+    "changes": "the recipes of Vanilla item recipes are applied; the Revengeance and Death items and Spy are in the game",
+    "partial": "Malice Mode, the Aether in the sky and its Shimmer ritual (Astral Ore) and Weak Points are not in the game; the other changes are those of the Calamity Mod when the Fandom wiki was written and were not all checked against the game"
   }
 }

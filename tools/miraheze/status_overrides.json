@@ -2,7 +2,7 @@
  "_doc": "Statut forcé d'une page du wiki en ligne (tools/miraheze_export.py) : done, game, terraria, generic, todo, history (page gardée pour l'histoire : projets de la communauté, contenu retiré...), ou null (pas de bandeau). Une page sans infobox est « todo » par défaut : ici les exceptions relevées à la main (07/12).",
  "Spy": "game",
  "Charge": null,
- "Vanilla changes": null,
+ "Vanilla changes": "game",
  "Item Upgrade System": null,
  "The Void": "todo",
  "Aggro": "game",

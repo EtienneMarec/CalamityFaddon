@@ -6207,6 +6207,11 @@ dans un monde Crimson (pages).
   écart, dont 62 listes ou mécaniques (`overview`) et 14 pages vérifiées une à une (Daybroken, Tarra Life, Frozen
   Lungs, Modifiers, Hair Dyes...). Limite : un sprite de PNJ différent du wiki (Exo Mechs) n'est pas détectable
   automatiquement, seuls les sprites d'objets remplacés le sont.
+- **[choix 07/12]** Page **Vanilla changes** comparée au wiki officiel (demande du 07/12) : c'est la page du Fandom telle
+  quelle (Calamity ~2.0.x, aucune modification depuis `f7063a5`), plus courte et rangée autrement que celle de
+  calamitymod.wiki.gg. Inventions du Fandom qui n'existent pas en jeu : Malice Mode, l'Aether dans le ciel et son rituel
+  de Shimmer (Astral Ore), les Weak Points. Bandeau : « game », changé (recettes de Vanilla item recipes, objets
+  Revengeance et Death, Spy), partiel pour ces inventions et les détails datés (`page_notes.json`).
 - **[technique 07/12]** `build.txt` : `terraria_sprites/`, `fandom_commons_sprites/` et `fandom_sprites_case/` ajoutés à
   `buildIgnore`. Les images du wiki partaient dans le `.tmod` (38 Mo, 2164 avertissements « unknown image type », un
   empaquetage de plusieurs heures) ; il fait maintenant 7,8 Mo et se construit en 17 s.
