@@ -189,3 +189,60 @@ def status_module(data):
         lines.append(f"[{lua_string(t)}] = {{ {', '.join(fields)} }},")
     lines.append("}")
     return "\n".join(lines) + "\n"
+
+
+def calamity_changes(index):
+    """Titre -> ce que le mod change à un contenu de Calamity : stats (WikiData/stats.json), recette (reports/recipes.md,
+    « Recettes changées »), butin (reports/loot_applied.md, « Ajouts »), nom (page renommée), comportement (code dans
+    Common/). Les éléments (appliqués à toutes les armes) ne comptent pas."""
+    import json
+    by_file = {v["file"]: v["title"] for v in index.values() if v.get("file")}
+    out = {}
+
+    def add(title, what):
+        if title:
+            out.setdefault(title, [])
+            if what not in out[title]:
+                out[title].append(what)
+
+    stats = json.load(open(os.path.join(ROOT, "WikiData", "stats.json"), encoding="utf-8"))
+    for key in ("items", "npcs", "fullItems", "fullNpcs"):
+        for entry in stats.get(key, {}).values():
+            add(by_file.get(entry.get("page")), "stats")
+    path = os.path.join(ROOT, "reports", "recipes.md")
+    if os.path.exists(path):
+        text = open(path, encoding="utf-8").read()
+        part = text.split("## Recettes changées", 1)[-1].split("\n## ", 1)[0]
+        for m in re.finditer(r"^\| ([^|]+?) \|", part, re.M):
+            add(m.group(1).strip(), "recipe")
+    path = os.path.join(ROOT, "reports", "loot_applied.md")
+    if os.path.exists(path):
+        text = open(path, encoding="utf-8").read()
+        part = text.split("## Ajouts", 1)[-1].split("\n## ", 1)[0]
+        for m in re.finditer(r"^- \*\*(.+?)\*\* :", part, re.M):
+            add(m.group(1).strip(), "drops")
+    for v in index.values():
+        if v.get("kind") != "content":
+            continue
+        if v.get("status") == "renamed":
+            add(v["title"], "name")
+        impl = v.get("implemented") or ""
+        if v.get("status") in ("official", "renamed", "group") and impl.startswith("Common/") \
+                and not impl.startswith(("Common/Elements", "Common/Legacy")):
+            add(v["title"], "behaviour")
+    return out
+
+
+def origin_of(entry, status, changes):
+    """Origine du contenu d'une page : legacy (ancien contenu de Calamity remis : Content/Legacy, Common/Legacy),
+    created (ajouté par le mod), modified (contenu de Calamity changé), calamity (inchangé), terraria ; None sinon."""
+    impl = (entry or {}).get("implemented") or ""
+    if impl.startswith(("Content/Legacy", "Common/Legacy")):
+        return "legacy"
+    if status in ("done", "generic"):
+        return "created"
+    if status == "game":
+        return "modified" if changes else "calamity"
+    if status == "terraria":
+        return "terraria"
+    return None

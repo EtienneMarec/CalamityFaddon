@@ -72,5 +72,17 @@
   },
   "Category:Faddon: not tested yet": {
     "file": "Category_untested.txt"
+  },
+  "Category:Faddon: Calamity content": {
+    "file": "Category_origin_calamity.txt"
+  },
+  "Category:Faddon: changed Calamity content": {
+    "file": "Category_origin_changed.txt"
+  },
+  "Category:Faddon: old Calamity content": {
+    "file": "Category_origin_old.txt"
+  },
+  "Category:Faddon: created content": {
+    "file": "Category_origin_created.txt"
   }
 }

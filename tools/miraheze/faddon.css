@@ -164,6 +164,12 @@ body.skin-vector-legacy {
 .faddon-status-terraria { border-left-color: #4f8fe6; }
 .faddon-status-generic { border-left-color: #e6c84f; }
 .faddon-status-history { border-left-color: #777; color: #bbb; }
+/* origine du contenu (bandeau) : Calamity inchangé, Calamity changé, ancien Calamity remis, ajouté par le mod */
+.faddon-status.faddon-origin-calamity { border-left-color: #4f8fe6; }
+.faddon-status.faddon-origin-modified { border-left-color: #3fc4c4; }
+.faddon-status.faddon-origin-legacy   { border-left-color: #c9884a; }
+.faddon-status.faddon-origin-created  { border-left-color: #3fbf6f; }
+.faddon-status.faddon-status-generic  { border-left-color: #e6c84f; }
 .faddon-status-edited { border-left-color: #b07fe0; }
 .faddon-status-todo {
 	border-left-color: var(--faddon-todo);

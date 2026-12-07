@@ -6095,6 +6095,12 @@ dans un monde Crimson (pages).
   (0-3 pré-Hardmode, 4-10 Hardmode, 11+ « Godseeker Mode », nom du post-Moon Lord sur le Fandom ; « a » = Draedon's
   Arsenal, C1-C4 et rainbow à part). Introduction du Fandom gardée ; phrases de présentation tirées de nos pages de type.
   Remplace les listes DPL par catégorie, sans ordre.
+- **[validé 07/12]** Wiki Miraheze, origine du contenu (demande du 07/12), couleur du bandeau et catégorie : de Calamity
+  inchangé (bleu), de Calamity changé (cyan : stats de `WikiData/stats.json`, recette de « Recettes changées » de
+  `reports/recipes.md`, butin des « Ajouts » de `reports/loot_applied.md`, nom renommé, comportement codé dans `Common/`),
+  ancien contenu de Calamity remis (ambre : code dans `Content/Legacy` ou `Common/Legacy` ; le bandeau dit qu'il existait
+  quand le wiki a été écrit), ajouté par le mod (vert). **[choix]** Les éléments (toutes les armes) ne comptent pas comme
+  un changement. Couleur des liens selon l'origine : à faire plus tard (« à terme »).
 - **[validé 07/12]** Wiki Miraheze, bandeaux (demande du 07/12) : les pages hors sujet (Community Modifications,
   Community Games, Concept Art, Latest Versions, Caeles Mod, Voidmaster's Threnody) et le contenu retiré décrit au passé
   (Ice Tomb, Prepare to Die\Cry, Rare item variants), ainsi que les 222 changelogs, sont gardés avec un bandeau « Kept

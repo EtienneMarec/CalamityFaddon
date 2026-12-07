@@ -27,7 +27,7 @@ import re
 from collections import Counter, defaultdict
 
 import miraheze_compat
-from miraheze_banner import changed_parts, partial_pages, status_module, untested_pages
+from miraheze_banner import calamity_changes, changed_parts, origin_of, partial_pages, status_module, untested_pages
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 WIKI = os.path.join(ROOT, "wiki")
@@ -173,7 +173,9 @@ def build():
                 todo_links[t] = n
 
     # Bandeaux : statut, partiel, pas encore testé, différences avec le Fandom (Module:Faddon status/data)
-    by_file = {v["file"]: v for v in json.load(open(os.path.join(ROOT, "data", "wiki_index.json"), encoding="utf-8")).values()}
+    wiki_index = json.load(open(os.path.join(ROOT, "data", "wiki_index.json"), encoding="utf-8"))
+    by_file = {v["file"]: v for v in wiki_index.values()}
+    changes = calamity_changes(wiki_index)
     partial = partial_pages(by_file)
     untested = untested_pages([t for t, s in status.items() if s in ("done", "generic")])  # contenu ajouté par le mod
     banner = {}
@@ -184,6 +186,11 @@ def build():
         st = status.get(t)
         if not st and p["entry"] and p["entry"].get("kind") == "changelog":
             st = "history"
+        origin = origin_of(p["entry"], st, changes.get(t))
+        if origin:
+            d["origin"] = origin
+            if origin == "modified":
+                d["changes"] = ", ".join(changes[t])
         if st in ("done", "game", "generic", "terraria") and t in partial:
             d["partial"] = 1
         if st in ("done", "game", "generic", "terraria") and t in untested:
@@ -243,7 +250,8 @@ def build():
     print(f"Bandeaux : {sum(1 for d in banner.values() if 'modified' in d)} pages modifiées, "
           f"{sum(1 for d in banner.values() if 'new' in d)} nouvelles, {sum(1 for d in banner.values() if 'partial' in d)} "
           f"partielles, {sum(1 for d in banner.values() if 'untested' in d)} pas encore testées, "
-          f"{sum(1 for d in banner.values() if d.get('status') == 'history')} gardées pour l'histoire")
+          f"{sum(1 for d in banner.values() if d.get('status') == 'history')} gardées pour l'histoire ; origine : "
+          + ", ".join(f"{k} {v}" for k, v in Counter(d.get("origin") for d in banner.values() if d.get("origin")).items()))
 
     # Accueil : la page d'accueil du Fandom (« Calamity Mod Wiki ») sous notre en-tête
     counts = Counter(s for s in status.values() if s)
@@ -252,7 +260,8 @@ def build():
                     r"a comprehensive reference written and maintained by the players\.<br/>",
                     "<span style=\"font-size: 180%; \">The '''Calamity Mod''' as described by its old Fandom wiki</span><br/>", portal)
     header = read(os.path.join(OVERLAY, "Main_Page.txt"))
-    for key in ("done", "game", "generic", "todo", "terraria"):
+    counts.update(Counter(d.get("origin") for d in banner.values() if d.get("origin")))
+    for key in ("done", "game", "generic", "todo", "terraria", "created", "legacy", "modified", "calamity"):
         header = header.replace("{{FADDON:" + key + "}}", f"{counts[key]:,}".replace(",", " "))
     header = header.replace("{{FADDON:date}}", datetime.date.today().isoformat())
     out["Main Page"] = header + "\n" + portal

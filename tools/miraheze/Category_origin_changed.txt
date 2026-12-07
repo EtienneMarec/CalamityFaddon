@@ -1,0 +1,3 @@
+Content of the Calamity Mod that Calamity Faddon changes to match this wiki (stats, recipes, drops, name or behaviour; the banner of each page says which).
+
+This category is filled automatically by {{tl|Faddon status}}.
