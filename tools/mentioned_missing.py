@@ -17,6 +17,9 @@ MAIN = os.path.join(ROOT, "wiki", "Main")
 LINK = re.compile(r"\[\[([^\]\|#:]+)(?:#[^\]\|]*)?(?:\|[^\]]*)?\]\]")
 ITEM = re.compile(r"\{\{\s*item\s*\|([^}\|]+)", re.I)
 REGISTER_LINE = re.compile(r"^\|\s*(?:result\s*=\s*)?([^|=\n]+?)\s*\|", re.M)
+# butin des infobox de PNJ : « | Objet|quantité|chance » (08/12 : les objets « Egbert » des Inventors n'étaient pas lus)
+DROP_LINE = re.compile(r"^\|\s*([^|={}\[\]\n]+?)\s*\|[^|\n]*\|", re.M)
+NPC_INFOBOX = re.compile(r"\{\{\s*npc infobox(.*?)^\}\}", re.I | re.S | re.M)
 
 
 def main():
@@ -45,6 +48,9 @@ def main():
             continue
         is_register = stem.startswith("Recipes_")
         names = [m.group(1) for m in LINK.finditer(text)] + [m.group(1) for m in ITEM.finditer(text)]
+        for box in NPC_INFOBOX.finditer(text):
+            names += [m.group(1) for m in DROP_LINE.finditer(box.group(1))
+                      if m.group(1).strip().lower() not in ("group", "custom")]
         if is_register:
             names += [m.group(1) for m in REGISTER_LINE.finditer(text) if not m.group(1).strip().startswith(("station", "{{"))]
         for raw in names:

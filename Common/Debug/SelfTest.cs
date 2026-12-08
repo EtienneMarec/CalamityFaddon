@@ -367,6 +367,17 @@ namespace CalamityFandom.Common.Debug
                 foreach (var r in Main.ItemDropsDB.GetRulesForItemID(ModContent.ItemType<Content.NPCs.Inventors.InventorsBag>()))
                     r.ReportDroprates(bagRates, new DropRateInfoChainFeed(1f));
                 Expect(bagRates.Any(r => r.itemId == converter), "le sac de The Inventors contient le Metabolic Converter");
+                // 08/12 : une arme parmi les 5 de la page (Screwdriver et Fusion Array ajoutés), 20 % chacune, pas de doublon WikiLoot
+                foreach (int weapon in new[] { ModContent.ItemType<CalamityMod.Items.Weapons.Melee.WulfrumScrewdriver>(),
+                    ModContent.ItemType<CalamityMod.Items.Weapons.Ranged.WulfrumBlunderbuss>(),
+                    ModContent.ItemType<CalamityMod.Items.Weapons.Magic.WulfrumProsthesis>(),
+                    ModContent.ItemType<Content.Items.Weapons.Summon.WulfrumFusionArray>(),
+                    ModContent.ItemType<Content.Items.Weapons.Rogue.WulfrumShockCutter>() })
+                {
+                    var rates = bagRates.Where(r => r.itemId == weapon).ToList();
+                    Expect(rates.Count == 1 && Math.Abs(rates[0].dropRate - 0.2f) < 0.01f,
+                        $"sac de The Inventors : {Lang.GetItemNameValue(weapon)} une fois, 20 % ({rates.Count} entrée(s))");
+                }
             }
             // Taming (31/10) : 42 boss avec leur méthode, PNJ résolus, projectiles des méthodes trouvés
             var tames = Common.Taming.TamingSystem.Entries;

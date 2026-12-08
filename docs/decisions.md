@@ -6300,6 +6300,20 @@ dans un monde Crimson (pages).
     (`wiki_sprites_custom/Estranged Son*.png` : ver entier à l'horizontale, tête à droite, segments espacés de 20 px).
   - Page `AI` créée (redirection vers `tgc:AI`) : l'en-tête « AI Type » de l'infobox de PNJ y renvoie, lien rouge sur
     toutes les pages d'ennemis (absente du Fandom aussi).
+- **[validé 08/12] Retour de tests du 08/12 (2)** :
+  - Ligne « In the Community Content Remix Mod, the Wulfrum Excavator acts as an alternative boss fight » retirée de The
+    Inventors et de son guide (demande de l'utilisateur ; le Wulfrum Excavator est un boss du mod).
+  - **The Inventors** : les noms « Egbert » de l'infobox (vandalisme) sont remplacés dans `wiki/` par les vrais noms, ceux
+    de la page Treasure Bag (Wulfrum Grappling Gun, Metal Scrap, Energy Core, Energy Orb, Screwdriver, Blunderbuss,
+    Prosthesis, Fusion Array, Shock Cutter, John/Jane Wulfrum Mask/Trophy). **[choix]** Butin : une arme parmi les 5 de
+    la page (Screwdriver et Fusion Array manquaient ; WikiLoot les ajoutait au sac à 33 % chacun, à part). Le Wulfrum
+    Grappling Gun (100 %) attend son sprite (`docs/SPRITES.md`).
+  - `tools/mentioned_missing.py` lit aussi le butin des infobox de PNJ (148 noms de plus) ; tri et propositions dans
+    `docs/OBJETS_CITES.md`, section 11.
+  - **À trancher** : le Fandom fait du **Wulfrum Screwdriver** une potion (copie de la page Screwdriver), alors que celui
+    de Calamity est une épée courte (ex-Wulfrum Blade, refaite en 2.0.1.001). La rareté 6, le prix et la recette de la
+    potion (5 Screwdriver + 30 Blood Orb, Alchemy Table) s'appliquent aujourd'hui à l'épée courte. Règle des objets
+    refaits proposée : potion en Full Fandom, épée courte en Calamity++.
 - **[technique 07/12]** `build.txt` : `terraria_sprites/`, `fandom_commons_sprites/` et `fandom_sprites_case/` ajoutés à
   `buildIgnore`. Les images du wiki partaient dans le `.tmod` (38 Mo, 2164 avertissements « unknown image type », un
   empaquetage de plusieurs heures) ; il fait maintenant 7,8 Mo et se construit en 17 s.

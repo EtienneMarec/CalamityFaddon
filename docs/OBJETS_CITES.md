@@ -210,3 +210,44 @@ Calamity++ seulement », le boss ne pourrait être appelé qu'en Calamity++.
 | Martian Madness d'après la Moth (04/12, 12 vagues faites dans les deux modes) | 16 ennemis des vagues : Old Shuttle, Arean Scrambler / Engineer / Probe / Gunner / Pyro / Drone / Cannon / Pylon / Chaingunner, Celestial Turret, Shockskater, Cosmic Automaton, Sundial's Nimbus, Celestial Starfury, Celestial Heavenfire (sprites sur le wiki pour quelques-uns ; butin cité : Strange Matter, The Transformer, Essence of Sunlight...) | aucun (chaque vague garde les ennemis qui existent) | tous dans les deux modes, versions renforcées des Martiens de Terraria (Arean = Martiens améliorés, IA de leur modèle ; Celestial = tirs célestes), 1 point chacun |
 | Garon (04/12, boss fait dans les deux modes ; butin de l'infobox qui a une page : Garon Scale Fragment, Drew's Fins, Omega Healing Potion, Garon Trophy, Yharim Bar...) | Delicious Worm (invocation : pêché dans le Baron Strait), Garon's Fishnado Staff, The Final Dusk, Gar Breath, Gar Splash Barrage, The Burning Gar, Wrathfin, Gar Rage, Gar Cannon, Gar Fin Barrage (sprites sur le wiki pour certains), Garon's Gift, Crystalized Gar, Forgotten Gar Egg, Garon Mask, Garon (Lore), Treasure Bag (Garon), Fish Drive | Delicious Worm et butin sans page en Calamity++ seulement (appliqué pour le Delicious Worm : en Full Fandom, Garon ne s'invoque pas) | Delicious Worm dans les deux modes (sinon Garon est inaccessible en Full Fandom) |
 | The Big Cheese (PNJ, 03/12 ; fait le 04/12 avec A, sans le Culturing ni l'objet Cheese Cutters) | Deep Brie (condition d'arrivée : 5 dans l'inventaire ; « Cheese jeté au fond de l'Abyss »), Cheese Cutters (son arme), Culturing (mini-jeu à la Cookie Clicker), Bacteria Samples, Emmental Alloy, Charcoal Cheddar, Blue Cheese | PNJ dans les deux modes ; Deep Brie (Cheese jeté dans la couche 4 de l'Abyss) et Cheese Cutters en Calamity++ seulement ; boutique : Cheese, Gouda Job (après la Boss Rush), Deep Brie (dans l'Abyss) ; pas de Culturing (en Full Fandom, il n'arrive jamais) | tout dans les deux modes sauf le Culturing et ses trois fromages (à part, plus tard) |
+
+## 11. Butin des infobox de PNJ (08/12)
+
+Ces noms manquaient : `tools/mentioned_missing.py` ne lisait que les liens, les `{{item}}` et les recettes, pas les lignes
+de butin des infobox de PNJ (`| Objet|quantité|chance`). Corrigé le 08/12 : 148 noms de plus dans
+`reports/mentioned_missing.md`. Tri :
+
+- **The Inventors** : les noms « Egbert » sont du vandalisme des objets Wulfrum. La page *Treasure Bag* donne les vrais
+  noms (Wulfrum Grappling Gun, Wulfrum Metal Scrap, Energy Core, Energy Orb, Wulfrum Screwdriver / Blunderbuss /
+  Prosthesis / Fusion Array / Shock Cutter, John/Jane Wulfrum Mask/Trophy) : l'infobox de notre page les reprend, et le
+  butin donne maintenant une arme parmi les 5 (Screwdriver et Fusion Array manquaient). Reste le **Wulfrum Grappling
+  Gun** (100 %, ligne de la page *Hooks* : portée 17,5, vitesse 26, 1 crochet, 10 argent, rareté 2) : objet des deux
+  modes (le wiki le décrit), **sprite à dessiner**.
+- **Objets de Terraria**, déjà donnés par WikiLoot : Carton of Milk (Green Phantom), Torch God's Favor (Lava Squid).
+- **Masques et trophées sans sprite** de boss déjà faits (règle des trophées : faits quand le sprite existe,
+  `docs/SPRITES.md`) : Carcinogen, Hydrogen, Ionogen, Oxygen, Pathogen, Phytogen Trophy ; Ceasing Void, Dihydrogen
+  Monoxide, Grand Thunder Cnidrion, Magnificent Lightning Avian, Sigmund Mask et Trophy.
+- **PNJ pas encore dans le mod** (attendent leur PNJ ; voir aussi la section 10) : butin de The Cauldron, Monstro,
+  Amazon / Amazon Prime (écartés le 03/12), Wulfrum Megamechwyrm, Nihil, Sodis, Olistene, Cyrogen, Dron, Abyssal Jewel,
+  Poobis Prime, The True Jewel, The Wall of Gifts, The Scrapyard Ensemble, Disassembly Drone...
+- **Erreurs de la page** : « A » (Serial Designation N), « Wing Ding Gaster » (le Mysterious Manager « lâche » 6 fois
+  son propre nom), « Sloome PaintIng » (vendu par Sloome, pas lâché), « Treasure Bag(Abyssal Jewel) » (espace manquant).
+
+Objets lâchés par des PNJ **déjà dans le mod**, sans page (règle du 03/12 : page + objet en Calamity++ seulement ; aucun
+n'a de sprite sur le wiki, tous ✘) :
+
+| Objet | Lâché par | A | B |
+|---|---|---|---|
+| A Lamp | Sigmund (une arme parmi 4, avec Steel Kunai) | arme magique : lampe tenue qui projette un cône de lumière brûlante (Nether, comme son butin) | accessoire : lampe portée qui éclaire autour du joueur et révèle les ennemis invisibles |
+| Better Sea Prism | Dihydrogen Monoxide (4-8 / 5-9) | matériau : vaut une Sea Prism dans toutes ses recettes (groupe « Any Sea Prism ») | bloc de lumière posable, deux fois plus lumineux que la Sea Prism, qui donne l'effet de Sea Prism aux PNJ proches |
+| Surf Clam but Better | Dihydrogen Monoxide (100 %) | poisson de quête amélioré : rendu à l'Angler, il compte pour 3 quêtes | consommable : 2 min de respiration sous l'eau et de nage rapide |
+| Soul of Dihydrogen Monoxide | Dihydrogen Monoxide (100 % ; « doit être vendue à l'Archmage », partie secrète de sa quête) | accessoire de la famille des Souls (Soul of Hydrogen...) : l'eau touchée autour du joueur soigne 1 PV/s, et vendue à l'Archmage elle valide la quête | objet de quête seul : sans effet, l'Archmage l'achète cher (5 or) |
+| Didgeridoo | Grand Thunder Cnidrion (25 %, une arme parmi 4) | arme magique : souffle une onde sonore qui traverse et repousse | sbire : invoque un petit Cnidrion qui suit le joueur et frappe en rythme |
+| Storm-Cnidriling Staff | Grand Thunder Cnidrion (25 %) | bâton d'invocation : petit Cnidrion d'orage qui tire des éclairs | bâton magique : appelle un éclair sur le curseur |
+| Thunder Talon | Grand Thunder Cnidrion (25 %) | arme de mêlée (griffe) : chaque coup électrocute (Electrified) | lancer (rogue) : griffe qui revient et fait tomber un éclair en frappe furtive |
+| Eye of Excavator | Armored Digger (une arme parmi 3) | bâton d'invocation : œil mécanique qui fore vers les ennemis | arme magique : rayon de forage continu |
+| Reloadable Rapid-Fire Shooter | Armored Digger | arme à distance : rafale rapide, à recharger tous les 30 tirs | idem A sans rechargement, plus lente |
+| Energized Scrap Spikes | Armored Digger | lancer (rogue) : pointes de ferraille électrifiées qui restent au sol (piège) | arme de mêlée : gantelet à pointes, coups électrifiés |
+| Exo Dogtooth | Blockhound (12,5 %) | accessoire : morsure, les coups critiques infligent Bleeding | matériau : 3 Exo Dogtooth + Bone → sifflet qui invoque un petit Blockhound familier |
+| Onyx Shiv | Onyx Kinsman (50 % / 100 %) | dague (rogue) qui traverse 2 ennemis, frappe furtive : éclats d'onyx | épée courte (Shortstrike) qui baisse la défense de la cible |
+| Squidbeak Shotgun | Depressed Cephalopod (12 %) | fusil à pompe qui tire de l'encre (Confused, aveugle les ennemis) | fusil à pompe : salve de 5 balles et une flaque d'encre qui ralentit |

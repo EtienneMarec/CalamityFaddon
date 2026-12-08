@@ -60,6 +60,9 @@ section Taming. Fichiers : `wiki_sprites_custom/<Nom>.png`.
 ### Contenu bloqué par un sprite
 
 - (Gel Armor implémentée le 18/11 avec les planches Statigel : voir section 2.)
+- [ ] **Wulfrum Grappling Gun** (08/12) : grappin lâché à 100 % par The Inventors (ligne de la page *Hooks*, pas de
+  page ni d'image). Il faut l'objet (pistolet-grappin Wulfrum, vert et gris) ; la chaîne et le crochet peuvent reprendre
+  le `WulfrumHook` de Calamity (Wulfrum Acrobatics Pack).
 
 ## 2. Repris ailleurs (texture d'autre chose)
 

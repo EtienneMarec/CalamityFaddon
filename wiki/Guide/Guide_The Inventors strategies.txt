@@ -31,8 +31,6 @@
 
 '''The Inventors''' are a duo of [[Pre-Hardmode]] [[boss|bosses]]. They are intended to be the first boss the player fights, even before the [[King Slime]].
 
-{{Fantag|Community Content Remix}} In the Community Content Remix Mod, the [[Wulfrum Excavator]] acts as an alternative boss fight.
-
 This guide will mention items exclusive to Expert Mode with no special formatting and will follow the intended progression. Revengeance Mode exclusive items are not included, as the Rage and Adrenaline mechanics are locked behind defeating The Inventors.
 
 ==Terrain Preperation==

@@ -126,9 +126,15 @@ intégrer leurs pages (ici, ou en sous-mods), et les addons pas encore classés.
 
 - (03/12) **Objet troll de fin de jeu** (un covering plutôt) : permet d'attraper le soleil ou la lune avec le pointeur et
   de les déplacer dans le ciel, comme dans le menu principal de Terraria.
-- (03/12) **Objet troll qui change de mode** : passe de Full Fandom à Calamity++ et inversement, si possible.
-  **[technique]** Faisable a priori : changer `FandomConfig.Accuracy` puis recharger le mod (le mode demande un
-  rechargement ; le monde retient son mode, `WorldModeLock`, qui prévient en cas d'écart : à adapter).
+- ~~(03/12) **Objet troll qui change de mode**~~ : **abandonné le 08/12** par l'utilisateur. Le mode est fixé au
+  chargement (il faut recharger les mods), donc pas de bascule « à chaud » : l'idée perd son intérêt.
+
+## Ennemis d'addons imaginaires (08/12)
+
+Les navbox du Fandom (*Master Template Characters*...) listent beaucoup d'ennemis d'addons inventés, sans page ou avec
+une page minimale (liens rouges en bas des pages d'ennemis : Moa, Ogscule, Arean..., Aether). Décision de l'utilisateur :
+les **faire de zéro en Calamity++**, en y réfléchissant **ensemble** au moment de les faire. Gros blocs repérés : les
+événements (plusieurs sprites déjà sur les pages), l'Aether (quelques ennemis manquants), et des trous un peu partout.
 
 ## Décisions en attente (pour l'utilisateur)
 

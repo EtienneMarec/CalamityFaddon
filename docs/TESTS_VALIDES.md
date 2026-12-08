@@ -8,6 +8,18 @@ détail » de `docs/TESTS.md`).
 
 ## Retour du 08/12 (validé le 08/12)
 
+- [x] (08/12) **Level Meters et Stat Meter** en vente chez le Goblin Tinkerer : ni niveau ni bonus ni statistiques dans
+      l'infobulle de la boutique ; une fois achetés, tout s'affiche
+- [x] (08/12) **Redirections vers un autre wiki** : ouvrir Traveling Merchant (ou une autre page qui renvoie au wiki de
+      Terraria, de Thorium ou de Shadows of Abaddon) mène directement à la page de ce wiki (réglage « Forward » des
+      interwikis tgc, thm, soa), plus de page « Redirect page »
+- [x] (08/12) **{{mode}} sans valeur Full Fandom** : plus de « / » devant le texte bleu de Calamity++ (ex. Taming,
+      Crabulon) ; une ligne de liste propre à Calamity++ disparaît entière avec le lien « Modes » → Full Fandom (War,
+      Horseman, Yharic Delight)
+- [x] (08/12) **Yharic Delight** : la phrase « Yo, I'm Hungary !! » est dans les Notes de sa page (Calamity++), plus sur
+      la page Taming
+- [x] (08/12) **Estranged Son** : page créée (modèle du Giant Worm, format du Fandom), image du ver entier et des trois
+      segments ; le lien de la page Taming n'est plus rouge
 - [x] (08/12) **Calamitas' Brew** : sprite du wiki (et non plus l'actuel de Calamity). Même correctif pour 11 portages dont
       l'image du wiki allait à l'objet de Calamity qui les remplace (la recherche par classe suivait ses anciens noms) :
       `/wikigive Calamitas' Brew, Starfall, Deathwind, Seabound Staff, Thunderstorm, Gehenna` (Full Fandom : leur icône

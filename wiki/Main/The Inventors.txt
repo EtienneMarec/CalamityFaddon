@@ -4,22 +4,22 @@
 | type = Boss
 | life = {{dv|900|1040|1128|1280}} (Total)
 | money = {{value|0|10}}
-| Egbert Grappling Gun|1|100%
-| Egbert Metal Scrap|{{dv|16-20|20-26}}|100%
-| Egbert Core|1-2|100%
-| Egbert Orb|1|100%
+| Wulfrum Grappling Gun|1|100%
+| Wulfrum Metal Scrap|{{dv|16-20|20-26}}|100%
+| Energy Core|1-2|100%
+| Energy Orb|1|100%
 | Lesser Healing Potion|8-14|100%
 | Conquest Fragment |1|100%
 |group|At least one of the following 5 weapons will always drop:|5
-| Wulfrum Egbert|1|{{dv|25%|33.33%}}
-| Wulfrum Blunderbert|1|{{dv|25%|33.33%}}
-| Wulfrum Egthesis|1|{{dv|25%|33.33%}}
-| Wulfrum Egbert Array|1|{{dv|25%|33.33%}}
-| Wulfrum Shock Egbert|1|{{dv|25%|33.33%}}
-| John Egbert Mask|1|14.29%
-| Jane Egbert Mask|1|14.29%
-| John Egbert Trophy|1|10%
-| Jane Egbert Trophy|1|10%
+| Wulfrum Screwdriver|1|{{dv|25%|33.33%}}
+| Wulfrum Blunderbuss|1|{{dv|25%|33.33%}}
+| Wulfrum Prosthesis|1|{{dv|25%|33.33%}}
+| Wulfrum Fusion Array|1|{{dv|25%|33.33%}}
+| Wulfrum Shock Cutter|1|{{dv|25%|33.33%}}
+| John Wulfrum Mask|1|14.29%
+| Jane Wulfrum Mask|1|14.29%
+| John Wulfrum Trophy|1|10%
+| Jane Wulfrum Trophy|1|10%
 | custom| {{item|The Inventors (Lore)|note=(Always on first kill)|wrap=y}}|100%
 | custom| {{item|Wulfrum Hardhat|note=(Pacifist Drop)|wrap=y}}|100%
 | custom| {{item|Treasure Bag (The Inventors)|wrap=y}}
@@ -33,8 +33,6 @@
 [[File:John Wulfrum Trophy.png]] <big>''"The dumb leaders of the Wulfrum Army. Why would they make such mistake?”''</big> [[File:Jane Wulfrum Trophy.png]]
 
 '''The Inventors''' (Japanese: 発明者たち ''Hatsumei-sha-tachi'') are a duo of [[Pre-Hardmode]] [[boss|bosses]]. They are intended to be the first boss the player fights, even before the [[King Slime]].
-
-{{Fantag|Community Content Remix}} In the Community Content Remix Mod, the [[Wulfrum Excavator]] acts as an alternative boss fight.
 
 ==Spawn==
 The Inventors are summoned by using a [[Draedon Power Cell]] on a [[Wulfrum Signal Transmitter]]. Doing this will send out transmission waves and the Inventors will appear.

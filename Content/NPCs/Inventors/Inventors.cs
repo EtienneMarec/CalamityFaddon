@@ -515,8 +515,9 @@ namespace CalamityFandom.Content.NPCs.Inventors
 
         /// <summary>
         /// Contenu commun au sac et au butin normal. [choix] Les noms « Egbert » de la page (vandalisme) sont remplacés par
-        /// les objets Wulfrum qu'ils déforment : Metal Scrap, Energy Core, Energy Orb, et une arme parmi Blunderbuss,
-        /// Prosthesis, Shock Cutter (les Egbert Grappling Gun et Fusion Array n'existent pas en jeu).
+        /// les objets Wulfrum qu'ils déforment (noms de la page Treasure Bag) : Metal Scrap, Energy Core, Energy Orb, et une
+        /// arme parmi Screwdriver, Blunderbuss, Prosthesis, Fusion Array, Shock Cutter (08/12 : les deux premières manquaient).
+        /// TODO Wulfrum Grappling Gun (100 %, ligne de la page Hooks) : pas encore d'objet, sprite à dessiner.
         /// </summary>
         public static void AddContents(IItemDropRule rule)
         {
@@ -531,8 +532,11 @@ namespace CalamityFandom.Content.NPCs.Inventors
             foreach (string mask in new[] { "JohnWulfrumMask", "JaneWulfrumMask" })
                 if (ModContent.TryFind<ModItem>("CalamityFandom", mask, out var m))
                     rule.OnSuccess(ItemDropRule.Common(m.Type, 7));
-            rule.OnSuccess(ItemDropRule.OneFromOptions(1, ModContent.ItemType<CalamityMod.Items.Weapons.Ranged.WulfrumBlunderbuss>(),
-                ModContent.ItemType<CalamityMod.Items.Weapons.Magic.WulfrumProsthesis>(), ModContent.ItemType<Items.Weapons.Rogue.WulfrumShockCutter>()));
+            // une arme parmi les 5 de la page (Treasure Bag : Screwdriver, Blunderbuss, Prosthesis, Fusion Array, Shock Cutter)
+            rule.OnSuccess(ItemDropRule.OneFromOptions(1, ModContent.ItemType<CalamityMod.Items.Weapons.Melee.WulfrumScrewdriver>(),
+                ModContent.ItemType<CalamityMod.Items.Weapons.Ranged.WulfrumBlunderbuss>(),
+                ModContent.ItemType<CalamityMod.Items.Weapons.Magic.WulfrumProsthesis>(),
+                ModContent.ItemType<Items.Weapons.Summon.WulfrumFusionArray>(), ModContent.ItemType<Items.Weapons.Rogue.WulfrumShockCutter>()));
         }
     }
 

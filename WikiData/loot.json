@@ -10543,13 +10543,13 @@
    "boss": true,
    "drops": [
     {
-     "item": "Egbert Grappling Gun",
+     "item": "Wulfrum Grappling Gun",
      "min": 1,
      "max": 1,
      "chance": 1.0
     },
     {
-     "item": "Egbert Metal Scrap",
+     "item": "Wulfrum Metal Scrap",
      "min": 16,
      "max": 20,
      "chance": 1.0,
@@ -10557,13 +10557,13 @@
      "maxExpert": 26
     },
     {
-     "item": "Egbert Core",
+     "item": "Energy Core",
      "min": 1,
      "max": 2,
      "chance": 1.0
     },
     {
-     "item": "Egbert Orb",
+     "item": "Energy Orb",
      "min": 1,
      "max": 1,
      "chance": 1.0
@@ -10581,7 +10581,7 @@
      "chance": 1.0
     },
     {
-     "item": "Wulfrum Egbert",
+     "item": "Wulfrum Screwdriver",
      "min": 1,
      "max": 1,
      "chance": 0.25,
@@ -10590,7 +10590,7 @@
      "groupAlways": true
     },
     {
-     "item": "Wulfrum Blunderbert",
+     "item": "Wulfrum Blunderbuss",
      "min": 1,
      "max": 1,
      "chance": 0.25,
@@ -10599,7 +10599,7 @@
      "groupAlways": true
     },
     {
-     "item": "Wulfrum Egthesis",
+     "item": "Wulfrum Prosthesis",
      "min": 1,
      "max": 1,
      "chance": 0.25,
@@ -10608,7 +10608,7 @@
      "groupAlways": true
     },
     {
-     "item": "Wulfrum Egbert Array",
+     "item": "Wulfrum Fusion Array",
      "min": 1,
      "max": 1,
      "chance": 0.25,
@@ -10617,7 +10617,7 @@
      "groupAlways": true
     },
     {
-     "item": "Wulfrum Shock Egbert",
+     "item": "Wulfrum Shock Cutter",
      "min": 1,
      "max": 1,
      "chance": 0.25,
@@ -10626,25 +10626,25 @@
      "groupAlways": true
     },
     {
-     "item": "John Egbert Mask",
+     "item": "John Wulfrum Mask",
      "min": 1,
      "max": 1,
      "chance": 0.1429
     },
     {
-     "item": "Jane Egbert Mask",
+     "item": "Jane Wulfrum Mask",
      "min": 1,
      "max": 1,
      "chance": 0.1429
     },
     {
-     "item": "John Egbert Trophy",
+     "item": "John Wulfrum Trophy",
      "min": 1,
      "max": 1,
      "chance": 0.1
     },
     {
-     "item": "Jane Egbert Trophy",
+     "item": "Jane Wulfrum Trophy",
      "min": 1,
      "max": 1,
      "chance": 0.1
@@ -10687,38 +10687,6 @@
       "difficulty": "revengeance"
      },
      "conditionText": "Revengeance"
-    },
-    {
-     "item": "Wulfrum Blunderbuss",
-     "min": 1,
-     "max": 1,
-     "chance": 0.25,
-     "itemPage": "Wulfrum Blunderbuss.txt",
-     "chanceExpert": 0.33
-    },
-    {
-     "item": "Wulfrum Fusion Array",
-     "min": 1,
-     "max": 1,
-     "chance": 0.25,
-     "itemPage": "Wulfrum Fusion Array.txt",
-     "chanceExpert": 0.33
-    },
-    {
-     "item": "Wulfrum Prosthesis",
-     "min": 1,
-     "max": 1,
-     "chance": 0.25,
-     "itemPage": "Wulfrum Prosthesis.txt",
-     "chanceExpert": 0.33
-    },
-    {
-     "item": "Wulfrum Shock Cutter",
-     "min": 1,
-     "max": 1,
-     "chance": 0.25,
-     "itemPage": "Wulfrum Shock Cutter.txt",
-     "chanceExpert": 0.33
     }
    ]
   },
@@ -18127,7 +18095,9 @@
   "Hypnos Trophy": "Trophies",
   "Ionogen Mask": "Boss Masks",
   "Jane Wulfrum Mask": "Boss Masks",
+  "Jane Wulfrum Trophy": "Trophies",
   "John Wulfrum Mask": "Boss Masks",
+  "John Wulfrum Trophy": "Trophies",
   "Jungle Dragon, Yharon (Lore)": "Jungle Dragon, Yharon",
   "Leviathan Mask": "Boss Masks",
   "Leviathan Trophy": "Trophies",
