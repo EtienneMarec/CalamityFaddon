@@ -246,8 +246,8 @@ namespace CalamityFandom.Common.Taming
             if (s.Result == 0)
                 return;
             endTimer = 90;
-            // Le résultat s'affiche encore 1,5 s, mais le monde repart tout de suite
-            TamingSystem.ReportWrestling(false);
+            // Le résultat s'affiche encore 1,5 s ; le monde ne repart qu'à la fermeture de la fenêtre (retour du 08/12 :
+            // le combat reprenait sous la fenêtre)
             if (s is WrestleSession)
                 SoundEngine.PlaySound(s.Result > 0 ? SoundID.Item4 : SoundID.NPCHit2);
             Finish(s.Result > 0);

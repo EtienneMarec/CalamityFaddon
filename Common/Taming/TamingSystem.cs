@@ -30,6 +30,7 @@ using CalamityMod.NPCs.Yharon;
 using CalamityMod.Items.Materials;
 using Microsoft.Xna.Framework;
 using Terraria;
+using Terraria.Audio;
 using Terraria.Chat;
 using Terraria.GameContent.UI;
 using Terraria.ID;
@@ -308,6 +309,7 @@ namespace CalamityFandom.Common.Taming
             public int SkeletronFightGap { get; set; } = 30;
             public int QueenBeeGoal { get; set; } = 100;
             public bool QueenBeeHiveOnly { get; set; }
+            public bool SlimeGodBothBlights { get; set; }
         }
 
         /// <summary>Calamity++ : objectifs de Balance/taming.json (King Slime : 3 min au lieu de 5).</summary>
@@ -316,6 +318,7 @@ namespace CalamityFandom.Common.Taming
             HungaryDelight = false;
             EaterDistinctFoods = false;
             ChessMateInTwo = ChessMissPenalty = TaxGap = WallGuideDelay = 0;
+            SlimeGodBothBlights = false;
             BrimstoneTownCheck = 5;
             TamingBees.Goal = 100;
             TamingBees.HiveOnly = false;
@@ -337,6 +340,7 @@ namespace CalamityFandom.Common.Taming
             WallGuideDelay = balance.WallGuideDelay;
             BrimstoneTownCheck = balance.BrimstoneTownCheck;
             SkeletronFightGap = balance.SkeletronFightGap;
+            SlimeGodBothBlights = balance.SlimeGodBothBlights;
             TamingBees.Goal = balance.QueenBeeGoal;
             TamingBees.HiveOnly = balance.QueenBeeHiveOnly;
         }
@@ -479,6 +483,10 @@ namespace CalamityFandom.Common.Taming
         /// sans retour du Guide après l'invocation du Wall of Flesh, secondes entre deux arrivées de PNJ (Brimstone Elemental).
         /// </summary>
         public static int ChessMateInTwo, ChessMissPenalty, TaxGap, WallGuideDelay, BrimstoneTownCheck = 5;
+
+        /// <summary>[choix 08/12, à valider] Calamity++ : les deux sortes de Blight Slime viennent dans n'importe quel biome du
+        /// mal pendant le Slime God (avant le Hardmode, un monde n'a qu'un seul mal).</summary>
+        public static bool SlimeGodBothBlights;
 
         /// <param name="player">Joueur à prévenir quand le geste ne compte pas (Crabulon), -1 sinon.</param>
         public static void AddProgress(string key, float amount, int player = -1)
@@ -626,6 +634,55 @@ namespace CalamityFandom.Common.Taming
             f.A = 0f;
             if (won)
                 f.Progress += 1f;
+            // Retour du 08/12 : les temps de combat alternent Skeletron avec ses bras et sa tête seule (bras qui partent
+            // après un jeu sur deux, puis reviennent) ; venu par la malédiction : tête+bras, tête, tête+bras, tête (calme)
+            f.Ints[1]++;
+            SkeletronHands(f, f.Ints[1] % 2 == 0);
+        }
+
+        /// <summary>Fait partir (sans les tuer : pas de butin, pas de « coup ») ou revenir les deux mains de Skeletron.</summary>
+        private static void SkeletronHands(Fight f, bool present)
+        {
+            NPC head = Terraria.Main.npc.FirstOrDefault(n => n.active && n.type == NPCID.SkeletronHead);
+            if (head == null)
+                return;
+            bool any = false;
+            foreach (var hand in Terraria.Main.ActiveNPCs)
+            {
+                if (hand.type != NPCID.SkeletronHand)
+                    continue;
+                any = true;
+                if (present)
+                    continue;
+                for (int d = 0; d < 20; d++)
+                    Dust.NewDust(hand.position, hand.width, hand.height, DustID.Smoke, 0f, 0f, 100, default, 1.5f);
+                hand.active = false;
+                hand.netUpdate = true;
+                f.LastLife.Remove(hand.whoAmI);
+                if (Terraria.Main.netMode == NetmodeID.Server)
+                    NetMessage.SendData(MessageID.SyncNPC, number: hand.whoAmI);
+            }
+            if (!present || any)
+                return;
+            // Comme Calamity (NPCs/VanillaNPCAIOverrides/Bosses/SkeletronAI.cs, SpawnHands) : une main de chaque côté
+            for (int side = -1; side <= 1; side += 2)
+            {
+                int i = NPC.NewNPC(head.GetSource_FromAI(), (int)head.Center.X, (int)head.Center.Y, NPCID.SkeletronHand, head.whoAmI);
+                if (i >= Terraria.Main.maxNPCs)
+                    continue;
+                NPC hand = Terraria.Main.npc[i];
+                f.LastLife.Remove(i);
+                hand.ai[0] = side;
+                hand.ai[1] = head.whoAmI;
+                if (side > 0)
+                {
+                    hand.ai[3] = 150f;
+                    hand.Calamity().newAI[2] = 150f;
+                }
+                hand.target = head.target;
+                hand.netUpdate = true;
+            }
+            SoundEngine.PlaySound(SoundID.ForceRoar, head.Center);
         }
 
         /// <summary>[validé 31/10] Bras de fer en cours : le monde est figé comme pendant une partie d'échecs.</summary>

@@ -16,7 +16,7 @@ Soothing is a new option presented by the Zoologist. If a boss has become untama
 ! style = "width: 10%" | Reward
 ! style = "width: 5%"| Reward Name
 |-
-| {{item|The Inventors|size=80px}}||Give the Inventors a [[Diamond Ring]].||{{item|Wulfrum Hardhat}}
+| {{item|The Inventors|size=80px}}||Give the Inventors a [[Diamond Ring]]. {{mode||Once done, they keep fighting for 60 seconds and must not be attacked before they are tamed.}}||{{item|Wulfrum Hardhat}}
 |-
 | {{item|Wulfrum Excavator|size=200px}}||Lead the Wulfrum Excavator to 10 veins of naturally spawning ore, which it will dig up automatically.||{{item|Wulfrum Lenses}}
 |-
@@ -30,7 +30,7 @@ Soothing is a new option presented by the Zoologist. If a boss has become untama
 |-
 | {{item|Eater of Worlds|size=180px}}||Consume 3 {{mode||different }}[[Food and Drink Potions|Food]] items throughout the fight. Note that the [[Well Fed]] buff must run out before another food item can be counted as eaten: a food only counts once its Well Fed buff has run out on its own (cancelling the buff does not count). ||{{item|Worm Platter}}
 |-
-| {{item|Brain of Cthulhu|size=80px}}||Beat the Brain of Cthulhu at chess using the [[Holographic Chessboard]]{{mode|| (5 problems, the last 2 being mates in two; a wrong move loses one solved problem)}}.||{{item|En Passant}}
+| {{item|Brain of Cthulhu|size=80px}}||Beat the Brain of Cthulhu at chess using the [[Holographic Chessboard]]{{mode|| (5 problems; a wrong move loses one solved problem)}}.||{{item|En Passant}}
 |-
 | {{item|The Hive Mind|size=80px}}||Place 100 books during the fight. {{mode||Once done, it keeps fighting for 40 seconds and must not be attacked before it is tamed.}}||{{item|Blighted Tome}}
 |-
@@ -38,9 +38,9 @@ Soothing is a new option presented by the Zoologist. If a boss has become untama
 |-
 | {{item|Queen Bee|size=80px}}||Bring {{mode|100|40}} bees into a hive biome.{{mode|| Only the small bees released by broken Hive blocks and falling Bee Hives count; tools do not hurt them.}} Upon doing so, Queen Bee will spawn, and will instantly be tamed.||{{item|Motherbrain}}
 |-
-| {{item|Skeletron|size=140px}}||Arm Wrestle the [[Old Man]]. The 'Arm Wrestle' option can be accessed by going down 3 options, permanently revealing it.{{mode|| Skeletron then appears: every 30 seconds of fight, the Old Man challenges you again, first to a shell game, then to a memory game. Win all three to tame Skeletron.}}||{{item|Skeletron's Fist}}
+| {{item|Skeletron|size=140px}}||Arm Wrestle the [[Old Man]]. The 'Arm Wrestle' option can be accessed by going down 3 options, permanently revealing it.{{mode|| Skeletron then appears: every 30 seconds of fight, the Old Man challenges you again, first to a shell game, then to a memory game. Skeletron's hands leave after one game and come back after the next. Win all three to tame Skeletron; it keeps fighting for 30 more seconds and must not be attacked before it is tamed.}}||{{item|Skeletron's Fist}}
 |-
-| {{item|The Slime God|size=160px}}||Have both slime gods absorb 20 of their respective [[Blight Slime]]. Note that blight slimes will ignore boss zen while the Slime God is alive.||{{item|}}
+| {{item|The Slime God|size=160px}}||Have both slime gods absorb 20 of their respective [[Blight Slime]]. Note that blight slimes will ignore boss zen while the Slime God is alive.{{mode|| Both kinds of Blight Slime appear in any [[Corruption]] or [[Crimson]] biome during the fight.}}||{{item|}}
 |-
 | {{item|Wall of Flesh|size=100px}}||Lead the Wall of Flesh to the [[Guide]]. They must be at most 50 blocks from each other for this to count, and it must be the eyes and/or the mouth.{{mode|| The Guide cannot come back during the first 3 minutes of the fight.}}||{{item|Fate}}
 |}

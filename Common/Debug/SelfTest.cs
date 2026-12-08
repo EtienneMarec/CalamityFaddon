@@ -390,6 +390,14 @@ namespace CalamityFandom.Common.Debug
                 && Common.Taming.TamingSystem.Get("Crabulon").Calm == (plus ? 3600 : 0) && Common.Taming.TamingSystem.TaxGap == (plus ? 60 : 0)
                 && Common.Taming.TamingBees.Goal == (plus ? 40 : 100) && Common.Taming.TamingBees.HiveOnly == plus,
                 "Taming : difficulté de Calamity++ (Destroyer 8, Skeletron 3 mini-jeux, calme de Crabulon, taxes espacées)");
+            // Retour du 08/12 : calmes des Inventors (60 s) et de Skeletron (30 s), Brain sans mats en deux, les deux Blight
+            // Slimes en Calamity++ ; le Guide revient la nuit (méthode privée de Terraria appelée par réflexion)
+            Expect(Common.Taming.TamingSystem.Get(Content.NPCs.Inventors.InventorsDiamondRing.Key).Calm == (plus ? 3600 : 0)
+                && Common.Taming.TamingSystem.Get("Skeletron").Calm == (plus ? 1800 : 0) && Common.Taming.TamingSystem.ChessMateInTwo == 0
+                && Common.Taming.TamingSystem.SlimeGodBothBlights == plus,
+                "Taming : calmes des Inventors et de Skeletron, Brain en mats en un, Blight Slimes (08/12)");
+            Expect(typeof(Main).GetMethod("UpdateTime_SpawnTownNPCs", System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Static) != null,
+                "Taming du Wall of Flesh : Main.UpdateTime_SpawnTownNPCs existe (arrivées de PNJ la nuit)");
             Expect(tames.Count == 75 && tames.All(t => t.Types.All(type => type > 0)), $"Taming : {tames.Count} boss apprivoisables");
             Expect(new[] { ItemID.SlimeGun, ItemID.GelBalloon, ItemID.GreenSolution }.All(i => Common.Taming.TamingMethods.Shoot(i) > 0),
                 "Taming : projectiles du Slime Gun, du Sparkle Slime Balloon et de la Green Solution : "

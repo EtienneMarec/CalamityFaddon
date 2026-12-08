@@ -412,15 +412,42 @@ l'effet, vulnérable = 200 %). Tout le reste est un choix, réglable dans `Commo
     vite ; un essai) et un **Simon** (4 dalles de couleur, une suite de 6 à refaire ; une erreur et c'est perdu). Un jeu
     perdu revient 30 s plus tard ; le monde est figé pendant chaque jeu ; toucher Skeletron fait échouer, comme avant.
     **[choix]** Les deux nouveaux jeux et leurs réglages (Claude) ; Échap pendant le combat = jeu perdu.
+    **[validé 08/12]** Le monde reste figé jusqu'à ce que la fenêtre du jeu disparaisse (1,5 s après le résultat ; avant,
+    le combat reprenait dessous). Les temps de combat alternent tête+bras et tête seule : à chaque jeu terminé (gagné ou
+    perdu), les bras partent en fumée (sans mourir : ni butin ni « coup ») ou reviennent (deux mains, comme Calamity les
+    fait apparaître). Venu par la malédiction : tête+bras, tête, tête+bras, tête (calme) ; après le bras de fer :
+    tête+bras, tête, tête+bras (calme). Pas de nouveau jeu pendant le calme final.
+  - **The Slime God** (**[choix 08/12, à valider]**, Calamity++) : les deux sortes de Blight Slime viennent dans n'importe
+    quel biome du mal pendant la tentative (`slimeGodBothBlights`), car avant le Hardmode un monde n'a qu'un seul mal (la
+    seule autre voie : les graines de l'autre mal que la Dryad vend dans un Graveyard, puis 300 blocs à faire pousser).
+    Full Fandom : seulement celle du biome, comme la page. **[technique 08/12]** Le noyau du Slime God compte pour
+    10 ennemis (`npcSlots`) : le plafond d'apparitions était atteint et aucune Blight Slime ne venait. Les deux modes :
+    pendant une tentative, `BlightSlimeSpawner` en fait apparaître une toutes les 1,5 s à 35-55 blocs d'un joueur dans
+    un biome du mal, tant qu'il y en a moins de 4 de cette sorte autour de lui.
   - **Calme final** : Crabulon 60 s, The Hive Mind 40 s (proposition de l'utilisateur), The Dragonfolly 60 s, Lunatic
-    Cultist 60 s, Polterghast 60 s ; The Inventors 60 s quand le boss existera. Message « Calming down... don't attack
-    (x s) » toutes les 5 s.
+    Cultist 60 s, Polterghast 60 s, The Inventors 60 s (**[validé 08/12]**), Skeletron 30 s après le Simon
+    (**[validé 08/12]**). Message « Calming down... don't attack (x s) » toutes les 5 s.
   - **Fabricational Quartet** : 3 taxes, au moins 60 s entre deux (« Not so fast! ... » sinon, sans payer).
   - **Desert Scourge** 40 s à la plage, **Cryogen** 20 s dans la Crag, **Skeletron Prime** 2 min, **The Destroyer** 8
     ruées, **Astrum Deus** 3 étoiles (chaque étoile compte, dans les deux modes ; 1 en Full Fandom).
-  - **Brain of Cthulhu** : 5 problèmes, les 2 derniers en mats en deux ; un mauvais coup retire un problème résolu.
+  - **Brain of Cthulhu** : 5 problèmes ; un mauvais coup retire un problème résolu. ~~Les 2 derniers en mats en deux~~ :
+    **[choix 08/12, à valider]** plus de mats en deux (`chessMateInTwo` 0) après le retour « trop compliqués, ou ne
+    fonctionnent pas ». Vérifié : le jeu acceptait déjà tout coup qui force le mat (pas une solution unique), et aucun
+    problème n'exige de sous-promotion (`dotnet run --project tools/chess_puzzles -- check`) ; mais le générateur ne
+    garde que les positions à un seul coup clé silencieux, donc des problèmes durs. XP-00 Hypnos garde ses mats en deux.
+    **[choix 08/12]** Les deux modes : après un mauvais coup, la position revient et un coup gagnant est surligné en vert
+    3 s ; un mat immédiat règle aussi un problème « en deux ».
   - **Wall of Flesh** : le Guide ne peut pas revenir pendant les 3 premières minutes (le mur avance : un peu plus d'un
-    demi petit monde à traverser) ; ensuite, contrôle toutes les 5 s comme avant.
+    demi petit monde à traverser) ; ensuite, contrôle toutes les 5 s comme avant. **[technique 08/12]** Terraria ne
+    cherche les arrivées de PNJ que de jour (`Main.UpdateTime_SpawnTownNPCs`, appelé seulement dans la branche du jour
+    de `UpdateTime`) : le Guide ne revenait jamais la nuit. Pendant la tentative (et pendant la Brimstone Elemental), la
+    nuit, `TamingProgression` appelle cette méthode privée par réflexion, chaque tick (elle a son propre compteur).
+    **[technique 08/12]** Crash pendant ce test (milieu du monde) : une porte ouverte automatiquement près du joueur a
+    laissé des tuiles d'un type inexistant, puis tout ce qui lit ces tuiles a planté (fusion des tuiles de Calamity,
+    carte, dégâts des tuiles, dessin). `WorldGen.OpenDoor` relit le type de porte ouverte après avoir cassé les tuiles
+    voisines (type 65535 si la porte a disparu entre-temps). Cause exacte non trouvée : notre code ne pose ni ne casse
+    de tuile pendant ce combat. `Common/Systems/DoorGuard.cs` répare, après chaque ouverture (même interrompue par une
+    exception), les tuiles invalides autour de la porte, et écrit dans le journal quelle porte c'était.
   - **Brimstone Elemental** (proposition de l'utilisateur) : un PNJ au plus toutes les 30 s (contrôle des arrivées toutes
     les 30 s au lieu de 5).
   - **Aquatic Scourge** (les deux modes, sens de la page) : la mer « classique », pas la Sulphurous Sea où il apparaît ;

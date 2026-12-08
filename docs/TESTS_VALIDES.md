@@ -31,6 +31,8 @@ détail » de `docs/TESTS.md`).
       titres supprimés). TitleKey activé : « astral bl » propose Astral Blade (suggestions insensibles à la casse ;
       l'index se reconstruisait encore juste après l'activation). Plus de paires à la casse près (« wulfrum a » : un seul
       Wulfrum armor ; « spell t » : Spell Tome, objet de Terraria, et Spell tomes, la classe)
+- [x] (08/12) **Taming du Wulfrum Excavator** : le guider dans 10 filons de minerai (il les creuse) → apprivoisé, Wulfrum
+      Lenses (le reste de la ligne du boss reste à tester)
 
 ## Retour du 07/12 (validé le 08/12)
 

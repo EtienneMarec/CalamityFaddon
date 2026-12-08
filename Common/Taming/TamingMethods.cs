@@ -107,7 +107,8 @@ namespace CalamityFandom.Common.Taming
                 // a gagné le bras de fer (sinon le plus proche) : 1 bonneteau, 2 Simon (0 bras de fer, si Skeletron est venu
                 // autrement). f.Flag : jeu ouvert ; f.A : temps de combat depuis le dernier.
                 case OldManWrestle.Key:
-                    if (e.Goal <= 1)
+                    // Pas de nouveau jeu pendant le calme final
+                    if (e.Goal <= 1 || f.Progress >= e.Goal)
                         break;
                     if (f.Flag)
                     {

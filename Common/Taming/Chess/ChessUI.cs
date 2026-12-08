@@ -36,6 +36,8 @@ namespace CalamityFandom.Common.Taming.Chess
         public int Phase;
         public int Selected = -1;
         public int ReplyTimer;
+        /// <summary>Coup gagnant montré après une erreur.</summary>
+        public ChessMove? Hint;
         public string Status = "";
         public Color StatusColor = Color.White;
         private readonly HashSet<int> used = new();
@@ -58,6 +60,7 @@ namespace CalamityFandom.Common.Taming.Chess
             Player = Position.Side;
             Phase = 0;
             Selected = -1;
+            Hint = null;
         }
 
         public bool Waiting => nextTimer > 0 || ReplyTimer > 0;
@@ -71,7 +74,10 @@ namespace CalamityFandom.Common.Taming.Chess
                     found = m;
             if (found is not ChessMove move)
                 return;
-            bool good = MateInTwo && Phase == 0 ? Position.ForcesMateInTwo(move) : Position.Play(move).IsCheckmate();
+            // Un mat immédiat règle aussi un problème de mat en deux
+            bool mates = Position.Play(move).IsCheckmate();
+            bool good = mates || MateInTwo && Phase == 0 && Position.ForcesMateInTwo(move);
+            var start = Position;
             Position = Position.Play(move);
             Selected = -1;
             SoundEngine.PlaySound(SoundID.MenuTick);
@@ -84,11 +90,15 @@ namespace CalamityFandom.Common.Taming.Chess
                     Solved -= lost;
                     TamingSystem.Report(Boss, -lost);
                 }
+                // Retour du 08/12 : la position revient avant le coup et un coup gagnant est surligné en vert (3 s)
+                var answers = MateInTwo && Phase == 0 ? start.MatesInTwo() : start.MatesInOne();
+                Position = start;
+                Hint = answers.Count > 0 ? answers[0] : null;
                 Say("Failed", Color.OrangeRed);
-                nextTimer = 90;
+                nextTimer = 180;
                 return;
             }
-            if (MateInTwo && Phase == 0)
+            if (MateInTwo && Phase == 0 && !mates)
             {
                 Phase = 1;
                 ReplyTimer = 40;
@@ -213,7 +223,9 @@ namespace CalamityFandom.Common.Taming.Chess
                 var rect = new Rectangle((int)pos.X, (int)pos.Y, Square, Square);
                 bool light = (ChessPosition.File(sq) + ChessPosition.Rank(sq)) % 2 == 1;
                 Color color = light ? new Color(120, 200, 255, 210) : new Color(35, 85, 160, 210);
-                if (sq == s.Selected)
+                if (s.Hint is ChessMove hint && (sq == hint.From || sq == hint.To))
+                    color = new Color(90, 220, 110, 230);
+                else if (sq == s.Selected)
                     color = new Color(255, 220, 90, 230);
                 else if (sq == hovered)
                     color = Color.Lerp(color, Color.White, 0.25f);

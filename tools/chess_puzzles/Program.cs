@@ -30,6 +30,30 @@ if (args.Length > 0 && args[0] == "perft")
     return;
 }
 
+if (args.Length > 0 && args[0] == "check")
+{
+    // Mats en deux du fichier : après le coup clé, chaque réponse laisse-t-elle un mat jouable par l'interface (dame) ?
+    string file = Path.GetFullPath(Path.Combine(AppContext.BaseDirectory, "..", "..", "..", "..", "..", "Common", "Taming", "Chess", "puzzles.json"));
+    using var doc = JsonDocument.Parse(File.ReadAllText(file));
+    int bad = 0;
+    foreach (var pz in doc.RootElement.GetProperty("mate2").EnumerateArray())
+    {
+        var pos = ChessPosition.FromFen(pz.GetProperty("fen").GetString());
+        foreach (var key in pos.MatesInTwo())
+        {
+            var after = pos.Play(key);
+            foreach (var r in after.LegalMoves())
+                if (!after.Play(r).MatesInOne().Any(m => m.Promotion is 0 or ChessPosition.Queen))
+                {
+                    bad++;
+                    Console.WriteLine($"sous-promotion seule : {pz.GetProperty("fen").GetString()} {key.Uci} {r.Uci}");
+                }
+        }
+    }
+    Console.WriteLine($"{bad} réponse(s) sans mat jouable");
+    return;
+}
+
 static long Perft(ChessPosition pos, int depth)
 {
     if (depth == 0)

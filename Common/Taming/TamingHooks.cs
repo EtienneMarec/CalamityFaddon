@@ -485,3 +485,64 @@ namespace CalamityFandom.Common.Taming
         }
     }
 }
+
+namespace CalamityFandom.Common.Taming
+{
+    /// <summary>
+    /// The Slime God : « blight slimes will ignore boss zen while the Slime God is alive ». Le noyau du Slime God compte
+    /// pour 10 ennemis (npcSlots) : le plafond d'apparitions de Terraria était toujours atteint et aucune Blight Slime ne
+    /// venait (retour du 08/12). [technique] Pendant une tentative, toutes les 1,5 s, une Blight Slime apparaît à 35-55
+    /// blocs d'un joueur qui est dans un biome du mal, tant qu'il y en a moins de 4 de cette sorte autour de lui : celle
+    /// du biome ; en Calamity++, les deux sortes (TamingSystem.SlimeGodBothBlights).
+    /// </summary>
+    public class BlightSlimeSpawner : ModSystem
+    {
+        public const int MaxNearby = 4;
+
+        public override void PostUpdateNPCs()
+        {
+            if (Main.netMode == NetmodeID.MultiplayerClient || Main.GameUpdateCount % 90 != 0
+                || TamingSystem.Active(TamingGlobalNPC.SlimeGodKey) == null)
+                return;
+            int ebonian = ModContent.NPCType<CalamityMod.NPCs.NormalNPCs.EbonianBlightSlime>();
+            int crimulan = ModContent.NPCType<CalamityMod.NPCs.NormalNPCs.CrimulanBlightSlime>();
+            foreach (var player in Main.ActivePlayers)
+            {
+                if (player.dead || !player.ZoneCorrupt && !player.ZoneCrimson)
+                    continue;
+                if (player.ZoneCorrupt || TamingSystem.SlimeGodBothBlights)
+                    TrySpawn(player, ebonian);
+                if (player.ZoneCrimson || TamingSystem.SlimeGodBothBlights)
+                    TrySpawn(player, crimulan);
+            }
+        }
+
+        private static void TrySpawn(Player player, int type)
+        {
+            if (Main.npc.Count(n => n.active && n.type == type && n.WithinRange(player.Center, 2400f)) >= MaxNearby)
+                return;
+            Point center = player.Center.ToTileCoordinates();
+            for (int attempt = 0; attempt < 20; attempt++)
+            {
+                int x = center.X + (Main.rand.NextBool() ? 1 : -1) * Main.rand.Next(35, 56);
+                for (int y = center.Y - 25; y <= center.Y + 25; y++)
+                {
+                    if (!WorldGen.InWorld(x, y - 2, 10) || !WorldGen.InWorld(x, y + 1, 10) || !WorldGen.SolidTile(x, y + 1))
+                        continue;
+                    bool free = true;
+                    for (int dy = -2; dy <= 0 && free; dy++)
+                    {
+                        Tile t = Main.tile[x, y + dy];
+                        free = !WorldGen.SolidTile(x, y + dy) && !(t.LiquidAmount > 0 && t.LiquidType == LiquidID.Lava);
+                    }
+                    if (!free)
+                        continue;
+                    int i = NPC.NewNPC(new EntitySource_WorldEvent(), x * 16 + 8, y * 16, type);
+                    if (i < Main.maxNPCs && Main.netMode == NetmodeID.Server)
+                        NetMessage.SendData(MessageID.SyncNPC, number: i);
+                    return;
+                }
+            }
+        }
+    }
+}

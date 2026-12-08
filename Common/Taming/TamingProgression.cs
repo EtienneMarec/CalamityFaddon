@@ -24,7 +24,7 @@ namespace CalamityFandom.Common.Taming
 
         // Wall of Flesh : le Guide meurt en l'invoquant. Le jeu le fait revenir pendant les combats de boss (seulement les
         // invasions et les éclipses bloquent les arrivées), mais au contrôle suivant (jusqu'à 2 min) : pendant une
-        // tentative, contrôle toutes les 5 s. Même chose pour la Brimstone Elemental (PNJ qui emménagent).
+        // tentative, contrôle toutes les 5 s, de jour comme de nuit. Même chose pour la Brimstone Elemental (PNJ qui emménagent).
         public override void PostUpdateWorld()
         {
             if (Main.netMode == NetmodeID.MultiplayerClient)
@@ -45,8 +45,15 @@ namespace CalamityFandom.Common.Taming
                 double rate = WorldGen.GetWorldUpdateRate();
                 if (rate > 0)
                     Main.checkForSpawns = System.Math.Max(Main.checkForSpawns, (int)(7200 / rate) - every);
+                // [technique] Terraria ne cherche les arrivées de PNJ que de jour (Main.UpdateTime) : la nuit, le Guide ne
+                // revenait jamais (retour du 08/12). Pendant une tentative, on lance la même recherche la nuit.
+                if (!Main.dayTime)
+                    SpawnTownNPCs?.Invoke(null, null);
             }
         }
+
+        private static readonly System.Reflection.MethodInfo SpawnTownNPCs = typeof(Main).GetMethod("UpdateTime_SpawnTownNPCs",
+            System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Static);
     }
 
     /// <summary>

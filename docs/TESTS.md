@@ -18,6 +18,22 @@ gauche : l'appliquer à soi et à l'ennemi le plus proche).
 
 ## 1. Corrections à revérifier
 
+- [ ] (08/12) **Wall of Flesh (Taming)** : invoqué la nuit, avec une maison libre : après les 3 min sans Guide
+      (Calamity++ ; tout de suite en Full Fandom), le Guide revient en quelques secondes même de nuit ; le mener à moins
+      de 50 blocs du mur l'apprivoise. Crash du 08/12 (porte qui s'ouvre près du joueur) : s'il se reproduit, le journal
+      (client.log) contient une ligne « Porte (x, y) ... réparée » qui dit quelle porte : me l'envoyer
+- [ ] (08/12) **Inventors (Calamity++)** : après la Diamond Ring, « Calming down... » 60 s (les frapper fait échouer),
+      puis apprivoisés. Full Fandom : tout de suite
+- [ ] (08/12) **Brain of Cthulhu (Calamity++)** : 5 problèmes, tous des mats en un (plus de mats en deux) ; une erreur en
+      retire un. Après un mauvais coup, la position revient et un coup gagnant est surligné en vert 3 s, puis un autre
+      problème. Mat immédiat dans un problème « en deux » (échiquier d'entraînement après le Moon Lord) : accepté
+- [ ] (08/12) **Skeletron (Calamity++)** : après chaque mini-jeu, la fenêtre reste 1,5 s et tout reste figé jusqu'à ce
+      qu'elle disparaisse, puis le combat reprend. Les temps de combat alternent : bras de fer → tête+bras ; bonneteau →
+      les bras partent en fumée (tête seule) ; Simon → les bras reviennent, puis « Calming down... » 30 s, puis apprivoisé.
+      Venu par la malédiction (sans bras de fer) : tête+bras, tête, tête+bras, tête (calme). Un jeu perdu change aussi
+- [ ] (08/12) **The Slime God** : dans la Corruption ou le Crimson, pendant la tentative, des Blight Slimes arrivent
+      toutes les 1,5 s (jusqu'à 4 de chaque sorte autour du joueur). Calamity++ : les deux couleurs dans n'importe quel
+      biome du mal ; Full Fandom : seulement celle du biome
 - [ ] (08/12) **Butin des Inventors** : une arme parmi 5 (Wulfrum Screwdriver, Blunderbuss, Prosthesis, Fusion Array,
       Shock Cutter), dans le butin normal comme dans le sac ; le sac ne donne plus le Screwdriver et la Fusion Array en
       plus (33 % chacun). Page du wiki : plus de noms « Egbert » en rouge, plus la ligne du Community Content Remix
@@ -109,13 +125,13 @@ risque relevé par `legacy_risks.py` est écrit dans la ligne du lot (règle du 
       plus tard. Crabulon, Dragonfolly, Lunatic Cultist, Polterghast : « Calming down... (60 s) » avant d'être apprivoisés
       (40 s pour le Hive Mind), le toucher pendant ce temps fait échouer. Quartet : 3 taxes, « Not so fast! » avant 60 s.
       Desert Scourge 40 s à la plage, Cryogen 20 s, Prime 2 min, Destroyer 8 ruées, Astrum Deus 3 étoiles. Brain : 5
-      problèmes (les 2 derniers en deux coups), une erreur en retire un. Wall of Flesh : pas de Guide pendant 3 min.
+      problèmes (en un coup depuis le 08/12), une erreur en retire un. Wall of Flesh : pas de Guide pendant 3 min.
       Brimstone Elemental : un PNJ toutes les 30 s. Les deux modes : Aquatic Scourge ramené à la vraie mer (pas la
       Sulphurous Sea), Ravager dans un bassin naturel de l'Aether seulement. Queen Bee : casser des blocs de ruche (et
       faire tomber des ruches suspendues) : les abeilles libérées comptent, pas celles du Bee Gun ; la pioche ne les tue
       pas ; à 40, la Queen Bee arrive. Full Fandom : tout comme avant
 - [ ] (31/10 soir) **Bras de fer (Skeletron)** : pendant le bras de fer, rien ne bouge et aucun ennemi n'apparaît ; un coup
-      raté fait reculer de 3 (barre rouge, petit son) ; le monde repart dès la victoire ou la défaite ; le clic gauche
+      raté fait reculer de 3 (barre rouge, petit son) ; le monde repart quand la fenêtre se ferme (08/12) ; le clic gauche
       marche comme Espace
 - [ ] (31/10 soir) **Message du Taming** : seulement « X has been tamed! », plus de « X has been defeated! » avant
 - [ ] (31/10 soir) **The Insacred Texts** (Zombie / Demon Eye, 5 %) : clic gauche sur un groupe : portails rouges sous 3
@@ -260,8 +276,8 @@ risque relevé par `legacy_risks.py` est écrit dans la ligne du lot (règle du 
 - [ ] **Wulfrum Excavator** : frapper une Wulfrum Pylon avec une pioche → le ver sort du sol et la mange. Lasers du
       corps ; sous 60 % : cercle autour du joueur + hexagones ; sous 40 % : rectangle au bord de l'écran, salves aux coins ;
       sous 15 % : huit couché au-dessus du joueur, anneaux de lasers. En Expert, ennemis Wulfrum à chaque changement ; près
-      d'une Wulfrum Pylon il brille en cyan (plus dur) et lâche une Wulfrum Lure s'il meurt ainsi. Taming : le guider dans
-      10 filons de minerai (il les creuse) → Wulfrum Lenses ; puis le Wulfrum Mining Helmet se fabrique. Après lui : Energy
+      d'une Wulfrum Pylon il brille en cyan (plus dur) et lâche une Wulfrum Lure s'il meurt ainsi. Taming validé le 08/12 ;
+      avec les Wulfrum Lenses, le Wulfrum Mining Helmet se fabrique. Après lui : Energy
       Orbs sur les ennemis Wulfrum, Desert Medallions sur les Cnidrions. Wulfrum Fusion Array (Inventors, Excavator) :
       rafales vertes, les sbires visent l'ennemi touché.
 - [ ] Lot J (`WikiWeapons1119g.cs`, avec Cheat Sheet : leurs sources n'existent pas encore) : Acid Bow (2 flèches,
