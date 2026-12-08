@@ -6,6 +6,20 @@ détail » de `docs/TESTS.md`).
 
 ---
 
+## Retour du 08/12 (validé le 08/12)
+
+- [x] (08/12) **Calamitas' Brew** : sprite du wiki (et non plus l'actuel de Calamity). Même correctif pour 11 portages dont
+      l'image du wiki allait à l'objet de Calamity qui les remplace (la recherche par classe suivait ses anciens noms) :
+      `/wikigive Calamitas' Brew, Starfall, Deathwind, Seabound Staff, Thunderstorm, Gehenna` (Full Fandom : leur icône
+      est celle du wiki ; en Calamity++, Flask of Brimstone, Star Shower... gardent leur image de Calamity)
+- [x] (08/12) **Microcell Cut** : icône deux fois plus grande (60×80, réduite pour tenir dans la case) ; l'estoc garde
+      sa taille
+- [x] (08/12) **Metabolic Converter** : plus dans le sac de Crabulon (Revengeance) ; toujours dans celui de The Inventors
+- [x] (08/12) **Recherche du wiki** : « BOHLDOHR », « Hive (Enemy) » et « Gel Armor » ne sont plus proposés (anciens
+      titres supprimés). TitleKey activé : « astral bl » propose Astral Blade (suggestions insensibles à la casse ;
+      l'index se reconstruisait encore juste après l'activation). Plus de paires à la casse près (« wulfrum a » : un seul
+      Wulfrum armor ; « spell t » : Spell Tome, objet de Terraria, et Spell tomes, la classe)
+
 ## Retour du 07/12 (validé le 08/12)
 
 - [x] (07/12) **Objets de lore** : nom et texte (Maj) du tableau « Lore items » — Lot du 07/12 : `/wikigive The Eater of

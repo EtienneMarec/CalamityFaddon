@@ -1,0 +1,65 @@
+{{npc infobox
+| type = Burrowing Enemy
+| ai = Worm AI
+| life = {{dv|60|120}}
+| damage = {{dv|14|28}}
+| defense = 2
+| knockback = 100
+| money = {{sc|1}}
+| listexclude = yes
+| hurt = NPC_Hit_1.wav
+| killed = NPC_Killed_1.wav
+}}
+The '''Estranged Son''' is a [[Pre-Hardmode]] [[Worm AI|worm]] [[enemy]] that only appears while trying to [[Taming|tame]] [[The Perforators]]. Each [[tgc:Worm|Worm]] released during the fight turns into an Estranged Son after around 5 seconds. Like the [[tgc:Giant Worm|Giant Worm]], it tunnels through [[tgc:Blocks|blocks]] towards the player to deal contact damage, but it is faster and hits harder.
+
+== Segments ==
+The Estranged Son consists of 8 segments in total: a head, 6 body segments and a tail. All segments share the same life and can all hurt the player.
+{{infobox wrapper|direction = row|float = none
+|{{npc infobox
+| type = Burrowing Enemy
+| name = Estranged Son Head
+| ai = Worm AI
+| life = {{dv|60|120}}
+| damage = {{dv|14|28}}
+| defense = 2
+| knockback = 100
+}}
+|{{npc infobox
+| type = Burrowing Enemy
+| name = Estranged Son Body
+| ai = Worm AI
+| life = {{dv|60|120}}
+| damage = {{dv|10|20}}
+| defense = 2
+| knockback = 100
+}}
+|{{npc infobox
+| type = Burrowing Enemy
+| name = Estranged Son Tail
+| ai = Worm AI
+| life = {{dv|60|120}}
+| damage = {{dv|8|16}}
+| defense = 2
+| knockback = 100
+}}
+}}
+
+== Notes ==
+* Estranged Sons never spawn naturally: the Worms that turn into them can be released by hand or come from a [[tgc:Worm Statue|Worm Statue]], as long as the Perforators are alive.
+* Worms cannot be killed while the Perforators are alive, so the bosses' attacks cannot destroy them before they transform.
+* Each Estranged Son counts towards the 50 worms needed to tame the Perforators.
+* Killing an Estranged Son makes the taming attempt fail. They disappear once the Perforators are tamed.
+* If no player is nearby, an Estranged Son burrows down and despawns.
+* It does not drop any items.
+
+== Tips ==
+* Avoid [[tgc:Spears|spears]], piercing projectiles, [[minion]]s and other weapons that can hit many targets during a taming attempt: hitting an Estranged Son too often will kill it and fail the tame.
+* Fighting the Perforators far from blocks makes the Estranged Sons easier to keep track of, since they are only hidden while they are underground.
+
+== Trivia ==
+* The old wiki only mentioned Estranged Sons on the [[Taming]] page. This page was written for Calamity Faddon.
+* Its sprite is a reworked Giant Worm.
+
+{{Master Template Characters
+| show-main = yes
+}}

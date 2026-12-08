@@ -6287,6 +6287,19 @@ dans un monde Crimson (pages).
     Dans `wiki/` : les 56 `[[spell tome]]` (classe d'armes) visent `[[Spell tomes|...]]` et les 3 « Spell Tome » des
     pages de versions (objet de Terraria) `tgc:Spell Tome`, « Spell Tome » restant l'objet de Terraria ; le lien « Music
     Boxes on the vanilla wiki » de Music Boxes vise `tgc:`.
+- **[validé 08/12] Retour de tests du 08/12** (wiki) :
+  - Interwikis tgc, thm, soa marqués « Forward » (`iw_local`, Special:Interwiki) : MediaWiki ne suit une redirection
+    vers un autre wiki que pour un préfixe local ; avant, Traveling Merchant affichait une page « Redirect page ».
+  - Template:Mode : le « / » n'apparaît que si les deux valeurs existent ; une valeur seule porte la classe `mode-only`
+    et `faddon.css` masque la ligne de liste entière (`li:has(> .mode-only:first-child)`) quand l'autre mode est choisi.
+    Écriture d'une ligne propre à un mode : `* {{mode||texte}}` (et non `{{mode||* texte}}`, qui cassait la liste).
+  - Phrase « Yo, I'm Hungary !! » (Calamity++) déplacée de la page Taming vers les Notes de Yharic Delight.
+  - **Estranged Son** : page créée (`wiki/Main/Estranged Son.txt`) d'après celle du Giant Worm du wiki de Terraria, au
+    format des pages de vers du Fandom (Dried Seeker : infobox + segments). Valeurs du code (`EstrangedSon.cs`) ;
+    Expert = double des PV et des dégâts (règle de Terraria). Images composées depuis les sprites du mod
+    (`wiki_sprites_custom/Estranged Son*.png` : ver entier à l'horizontale, tête à droite, segments espacés de 20 px).
+  - Page `AI` créée (redirection vers `tgc:AI`) : l'en-tête « AI Type » de l'infobox de PNJ y renvoie, lien rouge sur
+    toutes les pages d'ennemis (absente du Fandom aussi).
 - **[technique 07/12]** `build.txt` : `terraria_sprites/`, `fandom_commons_sprites/` et `fandom_sprites_case/` ajoutés à
   `buildIgnore`. Les images du wiki partaient dans le `.tmod` (38 Mo, 2164 avertissements « unknown image type », un
   empaquetage de plusieurs heures) ; il fait maintenant 7,8 Mo et se construit en 17 s.

@@ -18,19 +18,18 @@ gauche : l'appliquer à soi et à l'ennemi le plus proche).
 
 ## 1. Corrections à revérifier
 
-- [ ] (08/12) **Calamitas' Brew** : sprite du wiki (et non plus l'actuel de Calamity). Même correctif pour 11 portages dont
-      l'image du wiki allait à l'objet de Calamity qui les remplace (la recherche par classe suivait ses anciens noms) :
-      `/wikigive Calamitas' Brew, Starfall, Deathwind, Seabound Staff, Thunderstorm, Gehenna` (Full Fandom : leur icône
-      est celle du wiki ; en Calamity++, Flask of Brimstone, Star Shower... gardent leur image de Calamity)
-- [ ] (08/12) **Microcell Cut** : icône deux fois plus grande (60×80, réduite pour tenir dans la case) ; l'estoc garde
-      sa taille
 - [ ] (08/12) **Level Meters et Stat Meter** en vente chez le Goblin Tinkerer : ni niveau ni bonus ni statistiques dans
       l'infobulle de la boutique ; une fois achetés, tout s'affiche
-- [ ] (08/12) **Metabolic Converter** : plus dans le sac de Crabulon (Revengeance) ; toujours dans celui de The Inventors
-- [ ] (08/12) **Recherche du wiki** : « BOHLDOHR », « Hive (Enemy) » et « Gel Armor » ne sont plus proposés (anciens
-      titres supprimés). TitleKey activé : « astral bl » propose Astral Blade (suggestions insensibles à la casse ;
-      l'index se reconstruisait encore juste après l'activation). Plus de paires à la casse près (« wulfrum a » : un seul
-      Wulfrum armor ; « spell t » : Spell Tome, objet de Terraria, et Spell tomes, la classe)
+- [ ] (08/12) **Redirections vers un autre wiki** : ouvrir Traveling Merchant (ou une autre page qui renvoie au wiki de
+      Terraria, de Thorium ou de Shadows of Abaddon) mène directement à la page de ce wiki (réglage « Forward » des
+      interwikis tgc, thm, soa), plus de page « Redirect page »
+- [ ] (08/12) **{{mode}} sans valeur Full Fandom** : plus de « / » devant le texte bleu de Calamity++ (ex. Taming,
+      Crabulon) ; une ligne de liste propre à Calamity++ disparaît entière avec le lien « Modes » → Full Fandom (War,
+      Horseman, Yharic Delight)
+- [ ] (08/12) **Yharic Delight** : la phrase « Yo, I'm Hungary !! » est dans les Notes de sa page (Calamity++), plus sur
+      la page Taming
+- [ ] (08/12) **Estranged Son** : page créée (modèle du Giant Worm, format du Fandom), image du ver entier et des trois
+      segments ; le lien de la page Taming n'est plus rouge
 - [ ] Plus tard : **Draedon's Remote de jour** → la page appelle la Mechanical Horde, événement pas encore créé (de jour,
       il ne fait rien pour l'instant)
 

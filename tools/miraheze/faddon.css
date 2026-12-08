@@ -204,6 +204,11 @@ body.faddon-mode-plus .mode-fandom,
 body.faddon-mode-plus .mode-sep {
 	display: none;
 }
+/* ligne de liste propre à un mode (« * {{mode||texte}} ») : masquée entière, pas de puce vide */
+body.faddon-mode-fandom li:has(> .mode-plus.mode-only:first-child),
+body.faddon-mode-plus li:has(> .mode-fandom.mode-only:first-child) {
+	display: none;
+}
 #faddon-mode-switch a { font-weight: bold; }
 
 /* ---------- Sons ({{Sound}}) : bouton haut-parleur (voir faddon.js) ---------- */

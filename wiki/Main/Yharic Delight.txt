@@ -26,6 +26,7 @@ Consuming a Yharic Delight while Yharon is alive will cause him to instantly exp
 == Notes ==
 * Consuming the Yharic Delight while [[Godseeker, Yharim|Yharim]] is alive will cause him to enrage, increasing his damage and movement speed by 1%.
 * Attempting to consume the Yharic Delight while [[Crabulon]] is alive will cause it to replace all Yharic Delights in your inventory with [[Delicious Meat]].
+* {{mode||Saying exactly "Yo, I'm Hungary !!" in chat in front of the [[Traveling Merchant]] makes him give a Yharic Delight, once per visit. This makes it possible to [[Taming|tame]] [[Crabulon]] before defeating Yharon.}}
 
 == Tips ==
 

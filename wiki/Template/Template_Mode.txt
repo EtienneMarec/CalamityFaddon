@@ -1,4 +1,4 @@
-<span class="mode-fandom" title="Full Fandom">{{{1|}}}</span>{{#if:{{{2|}}}|<span class="mode-sep"> / </span><span class="mode-plus" title="Calamity++">{{{2}}}</span>}}<noinclude>
+{{#if:{{{1|}}}|<span class="mode-fandom{{#if:{{{2|}}}||&#32;mode-only}}" title="Full Fandom">{{{1}}}</span>}}{{#if:{{{1|}}}|{{#if:{{{2|}}}|<span class="mode-sep"> / </span>}}}}{{#if:{{{2|}}}|<span class="mode-plus{{#if:{{{1|}}}||&#32;mode-only}}" title="Calamity++">{{{2}}}</span>}}<noinclude>
 {{Documentation}}
 '''Mode''' shows a value that differs between the two accuracy modes of Calamity Fandom, the same way {{tl|dv}} shows values that differ between difficulties.
 
@@ -12,5 +12,6 @@ Example: <code>| damage = <nowiki>{{mode|68|3170}}</nowiki></code> gives {{mode|
 
 The mod's data tools read this template directly: the first value is used in Full Fandom, the second in Calamity++.
 A field without this template has the same value in both modes.
+An empty value means "absent in this mode": <code><nowiki>{{mode||text}}</nowiki></code> shows the text in Calamity++ only, without the separator. For a list item that only exists in one mode, write <code><nowiki>* {{mode||text}}</nowiki></code>: the whole item is hidden when the other mode is selected.
 [[Category:Templates]]
 </noinclude>

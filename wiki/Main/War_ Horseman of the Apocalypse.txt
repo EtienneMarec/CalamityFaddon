@@ -25,7 +25,7 @@ The old wiki only lists its recipe: {{mode|in Full Fandom, it has no effect.|it 
 
 == Notes ==
 * The old wiki had no page for this item: it only appeared in the recipes of the Cosmic Anvil. This page was written for Calamity Faddon.
-{{mode||* Like other shortswords, it charges [[Shortstrike]].}}
+* {{mode||Like other shortswords, it charges [[Shortstrike]].}}
 
 == Trivia ==
 * Its name refers to War, the red rider among the Four Horsemen of the Apocalypse, also referenced by [[Polyphemalus]]' Astigmageddon.

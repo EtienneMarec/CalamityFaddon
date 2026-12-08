@@ -10,7 +10,8 @@ namespace CalamityFandom.Content.NPCs.Perforators
 {
     /// <summary>
     /// Estranged Son (page Taming, méthode des Perforators : « Each worm will transform into an Estranged Son after around 5
-    /// seconds ») : pas de page. [validé 31/10] Resprite du Giant Worm par l'utilisateur ; IA de ver fouisseur du Giant
+    /// seconds ») ; pas de page sur le Fandom, la nôtre est écrite d'après celle du Giant Worm (08/12) :
+    /// Wiki : Estranged Son.txt. [validé 31/10] Resprite du Giant Worm par l'utilisateur ; IA de ver fouisseur du Giant
     /// Worm, plus rapide et qui frappe plus fort. Tête + 6 segments + queue. [validé 31/10] Sprites réduits de moitié
     /// (ils paraissaient deux fois trop gros) : pixels de 1 au lieu des blocs de 2 habituels.
     /// [technique] Un seul PNJ qui dessine lui-même ses segments (positions gardées en mémoire) : avec un PNJ par segment,
