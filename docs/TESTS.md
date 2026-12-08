@@ -21,7 +21,7 @@ gauche : l'appliquer à soi et à l'ennemi le plus proche).
 - [ ] (08/12, 2) **Calme final** (Calamity++ : Inventors, Crabulon, Hive Mind, Skeletron...) : plus aucun message
       « Calming down... » ; le boss se bat comme avant, le toucher fait toujours échouer, puis il est apprivoisé
 - [ ] (08/12, 2) **Skeletron (Calamity++)** : bras de fer plus dur (l'Old Man tire deux fois plus fort, zone plus étroite
-      d'un quart, cran 30 % plus rapide ; Full Fandom inchangé). Le Simon attend 1,5 s avant d'allumer la première dalle.
+      d'un quart, cran 30 % plus rapide au départ, mais au plus 0,7 fois la vitesse maximale d'avant ; Full Fandom inchangé). Le Simon attend 1,5 s avant d'allumer la première dalle.
       En Death : quand les bras reviennent, 4 mains (comme à l'apparition) ; sinon 2
 - [ ] (08/12, 2) **The Slime God** : une Blight Slime toutes les 4 s (au lieu de 1,5 s) ; Calamity++ : une de chaque
       couleur à tour de rôle

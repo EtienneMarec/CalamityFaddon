@@ -423,7 +423,8 @@ l'effet, vulnérable = 200 %). Tout le reste est un choix, réglable dans `Commo
     Rush), les bras reviennent à 4, comme Calamity les fait apparaître (deux mains de plus aux attaques décalées).
     **[validé 08/12]** Le Simon attend 1,5 s avant d'allumer sa première dalle. **[validé 08/12]** Bras de fer plus dur en
     Calamity++ (`wrestle` de `Balance/taming.json`) : **[choix]** l'Old Man tire de 2 par demi-seconde (1), zone de
-    demi-largeur 0,075 (0,1), cran 1,3 fois plus rapide ; Full Fandom inchangé (le bras de fer y apprivoise seul).
+    demi-largeur 0,075 (0,1), cran 1,3 fois plus rapide ; **[validé 08/12]** vitesse maximale du cran 1,82/60 par tick (au lieu de
+    2 × 1,3 = 2,6 : × 0,7, trop rapide) ; Full Fandom inchangé (maximum 2) (le bras de fer y apprivoise seul).
   - **The Slime God** (**[validé 08/12]**, Calamity++) : les deux sortes de Blight Slime viennent dans n'importe
     quel biome du mal pendant la tentative (`slimeGodBothBlights`), car avant le Hardmode un monde n'a qu'un seul mal (la
     seule autre voie : les graines de l'autre mal que la Dryad vend dans un Graveyard, puis 300 blocs à faire pousser).

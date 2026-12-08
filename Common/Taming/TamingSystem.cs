@@ -318,6 +318,7 @@ namespace CalamityFandom.Common.Taming
             public int Pull { get; set; } = 1;
             public float Zone { get; set; } = 0.1f;
             public float Speed { get; set; } = 1f;
+            public float MaxSpeed { get; set; } = 2f;
         }
 
         /// <summary>Calamity++ : objectifs de Balance/taming.json (King Slime : 3 min au lieu de 5).</summary>
@@ -330,6 +331,7 @@ namespace CalamityFandom.Common.Taming
             WrestlePull = 1;
             WrestleZone = 0.1f;
             WrestleSpeed = 1f;
+            WrestleMaxSpeed = 2f;
             BrimstoneTownCheck = 5;
             TamingBees.Goal = 100;
             TamingBees.HiveOnly = false;
@@ -355,6 +357,7 @@ namespace CalamityFandom.Common.Taming
             WrestlePull = balance.Wrestle.Pull;
             WrestleZone = balance.Wrestle.Zone;
             WrestleSpeed = balance.Wrestle.Speed;
+            WrestleMaxSpeed = balance.Wrestle.MaxSpeed;
             TamingBees.Goal = balance.QueenBeeGoal;
             TamingBees.HiveOnly = balance.QueenBeeHiveOnly;
         }
@@ -505,7 +508,7 @@ namespace CalamityFandom.Common.Taming
         /// <summary>Bras de fer de l'Old Man (OldManWrestle.cs) : recul par demi-seconde, demi-largeur de la zone, vitesse
         /// du cran (×1/60 par tick). [validé 08/12] Plus dur en Calamity++.</summary>
         public static int WrestlePull = 1;
-        public static float WrestleZone = 0.1f, WrestleSpeed = 1f;
+        public static float WrestleZone = 0.1f, WrestleSpeed = 1f, WrestleMaxSpeed = 2f;
 
         /// <param name="player">Joueur à prévenir quand le geste ne compte pas (Crabulon), -1 sinon.</param>
         public static void AddProgress(string key, float amount, int player = -1)

@@ -82,6 +82,8 @@ namespace CalamityFandom.Common.Taming
         public static int OldManPull => TamingSystem.WrestlePull;
         public static float ZoneHalf => TamingSystem.WrestleZone;
         public static float BaseSpeed => TamingSystem.WrestleSpeed / 60f;
+        /// <summary>Vitesse maximale du cran (×1/60 par tick) : 2 ; [validé 08/12] Calamity++ 1,82 (2,6 × 0,7).</summary>
+        public static float MaxSpeed => TamingSystem.WrestleMaxSpeed / 60f;
 
         public int Meter;
         public float Cursor, Speed = BaseSpeed, Zone = 0.5f;
@@ -132,7 +134,7 @@ namespace CalamityFandom.Common.Taming
             FlashColor = gain == DoubleHit ? Color.Orange : Color.Yellow;
             SoundEngine.PlaySound(gain == DoubleHit ? SoundID.Item37 : SoundID.Item1);
             Zone = Main.rand.NextFloat(ZoneHalf, 1f - ZoneHalf);
-            Speed = Math.Min(Speed * 1.05f, BaseSpeed * 2f);
+            Speed = Math.Min(Speed * 1.05f, MaxSpeed);
         }
 
         public override void Draw(SpriteBatch sb, Rectangle panel)
