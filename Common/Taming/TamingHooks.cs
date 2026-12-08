@@ -491,17 +491,19 @@ namespace CalamityFandom.Common.Taming
     /// <summary>
     /// The Slime God : « blight slimes will ignore boss zen while the Slime God is alive ». Le noyau du Slime God compte
     /// pour 10 ennemis (npcSlots) : le plafond d'apparitions de Terraria était toujours atteint et aucune Blight Slime ne
-    /// venait (retour du 08/12). [technique] Pendant une tentative, toutes les 1,5 s, une Blight Slime apparaît à 35-55
-    /// blocs d'un joueur qui est dans un biome du mal, tant qu'il y en a moins de 4 de cette sorte autour de lui : celle
-    /// du biome ; en Calamity++, les deux sortes (TamingSystem.SlimeGodBothBlights).
+    /// venait (retour du 08/12). [technique] Pendant une tentative, [validé 08/12] toutes les 4 s, une Blight Slime apparaît
+    /// à 35-55 blocs d'un joueur qui est dans un biome du mal, tant qu'il y en a moins de 4 de cette sorte autour de lui :
+    /// celle du biome ; en Calamity++, les deux sortes, une de chaque couleur à tour de rôle (TamingSystem.SlimeGodBothBlights).
     /// </summary>
     public class BlightSlimeSpawner : ModSystem
     {
-        public const int MaxNearby = 4;
+        public const int MaxNearby = 4, EveryTicks = 240;
+        /// <summary>Couleur de la prochaine Blight Slime, par joueur, quand les deux sont possibles (0 ébène, 1 crimulan).</summary>
+        private static readonly int[] next = new int[Main.maxPlayers];
 
         public override void PostUpdateNPCs()
         {
-            if (Main.netMode == NetmodeID.MultiplayerClient || Main.GameUpdateCount % 90 != 0
+            if (Main.netMode == NetmodeID.MultiplayerClient || Main.GameUpdateCount % EveryTicks != 0
                 || TamingSystem.Active(TamingGlobalNPC.SlimeGodKey) == null)
                 return;
             int ebonian = ModContent.NPCType<CalamityMod.NPCs.NormalNPCs.EbonianBlightSlime>();
@@ -510,10 +512,11 @@ namespace CalamityFandom.Common.Taming
             {
                 if (player.dead || !player.ZoneCorrupt && !player.ZoneCrimson)
                     continue;
-                if (player.ZoneCorrupt || TamingSystem.SlimeGodBothBlights)
-                    TrySpawn(player, ebonian);
-                if (player.ZoneCrimson || TamingSystem.SlimeGodBothBlights)
-                    TrySpawn(player, crimulan);
+                bool ebon = player.ZoneCorrupt || TamingSystem.SlimeGodBothBlights;
+                bool crim = player.ZoneCrimson || TamingSystem.SlimeGodBothBlights;
+                int kind = ebon && crim ? next[player.whoAmI] : ebon ? 0 : 1;
+                next[player.whoAmI] = 1 - kind;
+                TrySpawn(player, kind == 0 ? ebonian : crimulan);
             }
         }
 

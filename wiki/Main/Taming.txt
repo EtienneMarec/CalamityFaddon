@@ -38,7 +38,7 @@ Soothing is a new option presented by the Zoologist. If a boss has become untama
 |-
 | {{item|Queen Bee|size=80px}}||Bring {{mode|100|40}} bees into a hive biome.{{mode|| Only the small bees released by broken Hive blocks and falling Bee Hives count; tools do not hurt them.}} Upon doing so, Queen Bee will spawn, and will instantly be tamed.||{{item|Motherbrain}}
 |-
-| {{item|Skeletron|size=140px}}||Arm Wrestle the [[Old Man]]. The 'Arm Wrestle' option can be accessed by going down 3 options, permanently revealing it.{{mode|| Skeletron then appears: every 30 seconds of fight, the Old Man challenges you again, first to a shell game, then to a memory game. Skeletron's hands leave after one game and come back after the next. Win all three to tame Skeletron; it keeps fighting for 30 more seconds and must not be attacked before it is tamed.}}||{{item|Skeletron's Fist}}
+| {{item|Skeletron|size=140px}}||Arm Wrestle the [[Old Man]]. The 'Arm Wrestle' option can be accessed by going down 3 options, permanently revealing it.{{mode|| The Old Man pulls harder. Skeletron then appears: every 30 seconds of fight, the Old Man challenges you again, first to a shell game, then to a memory game. Skeletron's hands leave after one game and come back after the next. Win all three to tame Skeletron; it keeps fighting for 30 more seconds and must not be attacked before it is tamed.}}||{{item|Skeletron's Fist}}
 |-
 | {{item|The Slime God|size=160px}}||Have both slime gods absorb 20 of their respective [[Blight Slime]]. Note that blight slimes will ignore boss zen while the Slime God is alive.{{mode|| Both kinds of Blight Slime appear in any [[Corruption]] or [[Crimson]] biome during the fight.}}||{{item|}}
 |-

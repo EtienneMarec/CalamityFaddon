@@ -345,6 +345,9 @@ l'effet, vulnérable = 200 %). Tout le reste est un choix, réglable dans `Commo
 - 43 boss sur 50 ont leur méthode (The Inventors le 18/11) ; les 7 autres attendent leur boss, inventé par le wiki (Wulfrum
   Excavator, Cumulomenace, Pyrogen, The Derellect, Polyphemalus, Yharim Worm, The Wall of Bronze ; XP-00 Hypnos a déjà
   sa méthode, les échecs, prête pour son boss). Liste en TODO dans `TamingSystem.PostSetupContent`.
+- **[validé 08/12]** Toutes les méthodes du pré-Hardmode sont validées en jeu, **sur le fonctionnement seulement** :
+  les réglages de difficulté (objectifs, calmes, mini-jeux) sont imaginés, et la difficulté comme le temps que prend
+  chaque méthode seront jugés plus tard, pendant une partie de test complète.
 - **[validé 31/10]** **Départ du boss apprivoisé** (`Common/Taming/TamingLeave.cs`) : au lieu de disparaître d'un coup, le
   boss et ses morceaux jouent leur animation d'abandon (celle du jeu ou de Calamity : le Eye of Cthulhu s'envole, les vers
   s'enfouissent...) : pendant leur mise à jour, ils croient tous les joueurs morts. Ils ne blessent plus et ne prennent
@@ -416,22 +419,28 @@ l'effet, vulnérable = 200 %). Tout le reste est un choix, réglable dans `Commo
     le combat reprenait dessous). Les temps de combat alternent tête+bras et tête seule : à chaque jeu terminé (gagné ou
     perdu), les bras partent en fumée (sans mourir : ni butin ni « coup ») ou reviennent (deux mains, comme Calamity les
     fait apparaître). Venu par la malédiction : tête+bras, tête, tête+bras, tête (calme) ; après le bras de fer :
-    tête+bras, tête, tête+bras (calme). Pas de nouveau jeu pendant le calme final.
-  - **The Slime God** (**[choix 08/12, à valider]**, Calamity++) : les deux sortes de Blight Slime viennent dans n'importe
+    tête+bras, tête, tête+bras (calme). Pas de nouveau jeu pendant le calme final. **[validé 08/12]** En Death (ou Boss
+    Rush), les bras reviennent à 4, comme Calamity les fait apparaître (deux mains de plus aux attaques décalées).
+    **[validé 08/12]** Le Simon attend 1,5 s avant d'allumer sa première dalle. **[validé 08/12]** Bras de fer plus dur en
+    Calamity++ (`wrestle` de `Balance/taming.json`) : **[choix]** l'Old Man tire de 2 par demi-seconde (1), zone de
+    demi-largeur 0,075 (0,1), cran 1,3 fois plus rapide ; Full Fandom inchangé (le bras de fer y apprivoise seul).
+  - **The Slime God** (**[validé 08/12]**, Calamity++) : les deux sortes de Blight Slime viennent dans n'importe
     quel biome du mal pendant la tentative (`slimeGodBothBlights`), car avant le Hardmode un monde n'a qu'un seul mal (la
     seule autre voie : les graines de l'autre mal que la Dryad vend dans un Graveyard, puis 300 blocs à faire pousser).
     Full Fandom : seulement celle du biome, comme la page. **[technique 08/12]** Le noyau du Slime God compte pour
     10 ennemis (`npcSlots`) : le plafond d'apparitions était atteint et aucune Blight Slime ne venait. Les deux modes :
-    pendant une tentative, `BlightSlimeSpawner` en fait apparaître une toutes les 1,5 s à 35-55 blocs d'un joueur dans
-    un biome du mal, tant qu'il y en a moins de 4 de cette sorte autour de lui.
+    pendant une tentative, `BlightSlimeSpawner` en fait apparaître une toutes les 4 s (**[validé 08/12]**, 1,5 s était
+    trop rapide) à 35-55 blocs d'un joueur dans un biome du mal, tant qu'il y en a moins de 4 de cette sorte autour de
+    lui ; en Calamity++, une de chaque couleur à tour de rôle.
   - **Calme final** : Crabulon 60 s, The Hive Mind 40 s (proposition de l'utilisateur), The Dragonfolly 60 s, Lunatic
     Cultist 60 s, Polterghast 60 s, The Inventors 60 s (**[validé 08/12]**), Skeletron 30 s après le Simon
-    (**[validé 08/12]**). Message « Calming down... don't attack (x s) » toutes les 5 s.
+    (**[validé 08/12]**). ~~Message « Calming down... don't attack (x s) » toutes les 5 s~~ : **[validé 08/12]** plus
+    aucun message, comme si le combat continuait.
   - **Fabricational Quartet** : 3 taxes, au moins 60 s entre deux (« Not so fast! ... » sinon, sans payer).
   - **Desert Scourge** 40 s à la plage, **Cryogen** 20 s dans la Crag, **Skeletron Prime** 2 min, **The Destroyer** 8
     ruées, **Astrum Deus** 3 étoiles (chaque étoile compte, dans les deux modes ; 1 en Full Fandom).
   - **Brain of Cthulhu** : 5 problèmes ; un mauvais coup retire un problème résolu. ~~Les 2 derniers en mats en deux~~ :
-    **[choix 08/12, à valider]** plus de mats en deux (`chessMateInTwo` 0) après le retour « trop compliqués, ou ne
+    **[validé 08/12]** plus de mats en deux (`chessMateInTwo` 0) après le retour « trop compliqués, ou ne
     fonctionnent pas ». Vérifié : le jeu acceptait déjà tout coup qui force le mat (pas une solution unique), et aucun
     problème n'exige de sous-promotion (`dotnet run --project tools/chess_puzzles -- check`) ; mais le générateur ne
     garde que les positions à un seul coup clé silencieux, donc des problèmes durs. XP-00 Hypnos garde ses mats en deux.

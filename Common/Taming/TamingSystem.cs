@@ -310,6 +310,14 @@ namespace CalamityFandom.Common.Taming
             public int QueenBeeGoal { get; set; } = 100;
             public bool QueenBeeHiveOnly { get; set; }
             public bool SlimeGodBothBlights { get; set; }
+            public WrestleBalance Wrestle { get; set; } = new();
+        }
+
+        private class WrestleBalance
+        {
+            public int Pull { get; set; } = 1;
+            public float Zone { get; set; } = 0.1f;
+            public float Speed { get; set; } = 1f;
         }
 
         /// <summary>Calamity++ : objectifs de Balance/taming.json (King Slime : 3 min au lieu de 5).</summary>
@@ -319,6 +327,9 @@ namespace CalamityFandom.Common.Taming
             EaterDistinctFoods = false;
             ChessMateInTwo = ChessMissPenalty = TaxGap = WallGuideDelay = 0;
             SlimeGodBothBlights = false;
+            WrestlePull = 1;
+            WrestleZone = 0.1f;
+            WrestleSpeed = 1f;
             BrimstoneTownCheck = 5;
             TamingBees.Goal = 100;
             TamingBees.HiveOnly = false;
@@ -341,6 +352,9 @@ namespace CalamityFandom.Common.Taming
             BrimstoneTownCheck = balance.BrimstoneTownCheck;
             SkeletronFightGap = balance.SkeletronFightGap;
             SlimeGodBothBlights = balance.SlimeGodBothBlights;
+            WrestlePull = balance.Wrestle.Pull;
+            WrestleZone = balance.Wrestle.Zone;
+            WrestleSpeed = balance.Wrestle.Speed;
             TamingBees.Goal = balance.QueenBeeGoal;
             TamingBees.HiveOnly = balance.QueenBeeHiveOnly;
         }
@@ -487,6 +501,11 @@ namespace CalamityFandom.Common.Taming
         /// <summary>[choix 08/12, à valider] Calamity++ : les deux sortes de Blight Slime viennent dans n'importe quel biome du
         /// mal pendant le Slime God (avant le Hardmode, un monde n'a qu'un seul mal).</summary>
         public static bool SlimeGodBothBlights;
+
+        /// <summary>Bras de fer de l'Old Man (OldManWrestle.cs) : recul par demi-seconde, demi-largeur de la zone, vitesse
+        /// du cran (×1/60 par tick). [validé 08/12] Plus dur en Calamity++.</summary>
+        public static int WrestlePull = 1;
+        public static float WrestleZone = 0.1f, WrestleSpeed = 1f;
 
         /// <param name="player">Joueur à prévenir quand le geste ne compte pas (Crabulon), -1 sinon.</param>
         public static void AddProgress(string key, float amount, int player = -1)
@@ -640,6 +659,23 @@ namespace CalamityFandom.Common.Taming
             SkeletronHands(f, f.Ints[1] % 2 == 0);
         }
 
+        private static void SpawnHand(NPC head, Fight f, float side, float ai3, float timer, bool extra = false)
+        {
+            int i = NPC.NewNPC(head.GetSource_FromAI(), (int)head.Center.X, (int)head.Center.Y, NPCID.SkeletronHand, head.whoAmI);
+            if (i >= Terraria.Main.maxNPCs)
+                return;
+            NPC hand = Terraria.Main.npc[i];
+            f.LastLife.Remove(i);
+            hand.ai[0] = side;
+            hand.ai[1] = head.whoAmI;
+            hand.ai[3] = ai3;
+            hand.Calamity().newAI[2] = timer;
+            if (extra)
+                hand.Calamity().newAI[0] = -1f;
+            hand.target = head.target;
+            hand.netUpdate = true;
+        }
+
         /// <summary>Fait partir (sans les tuer : pas de butin, pas de « coup ») ou revenir les deux mains de Skeletron.</summary>
         private static void SkeletronHands(Fight f, bool present)
         {
@@ -664,23 +700,16 @@ namespace CalamityFandom.Common.Taming
             }
             if (!present || any)
                 return;
-            // Comme Calamity (NPCs/VanillaNPCAIOverrides/Bosses/SkeletronAI.cs, SpawnHands) : une main de chaque côté
-            for (int side = -1; side <= 1; side += 2)
+            // Comme Calamity (NPCs/VanillaNPCAIOverrides/Bosses/SkeletronAI.cs, SpawnHands) : une main de chaque côté ;
+            // [validé 08/12] en Death (ou Boss Rush), deux de plus aux attaques décalées, soit 4 mains
+            bool death = CalamityMod.World.CalamityWorld.death || CalamityMod.Events.BossRushEvent.BossRushActive;
+            float reach = death ? 1.3f : 1f;
+            SpawnHand(head, f, -reach, 0f, 0f);
+            SpawnHand(head, f, reach, 150f, 150f);
+            if (death)
             {
-                int i = NPC.NewNPC(head.GetSource_FromAI(), (int)head.Center.X, (int)head.Center.Y, NPCID.SkeletronHand, head.whoAmI);
-                if (i >= Terraria.Main.maxNPCs)
-                    continue;
-                NPC hand = Terraria.Main.npc[i];
-                f.LastLife.Remove(i);
-                hand.ai[0] = side;
-                hand.ai[1] = head.whoAmI;
-                if (side > 0)
-                {
-                    hand.ai[3] = 150f;
-                    hand.Calamity().newAI[2] = 150f;
-                }
-                hand.target = head.target;
-                hand.netUpdate = true;
+                SpawnHand(head, f, -1.3f, 0f, 0f, extra: true);
+                SpawnHand(head, f, 1.3f, 150f, 150f, extra: true);
             }
             SoundEngine.PlaySound(SoundID.ForceRoar, head.Center);
         }
@@ -868,10 +897,8 @@ namespace CalamityFandom.Common.Taming
                     continue;
                 if (f.CalmTicks < e.Calm)
                 {
-                    // Calme final : le boss se bat encore, il ne faut toujours pas le toucher ; reste affiché toutes les 5 s
-                    if (f.CalmTicks % 300 == 0)
-                        CombatText.NewText(npc.Hitbox, Color.HotPink, Language.GetTextValue("Mods.CalamityFandom.Taming.Calming",
-                            (e.Calm - f.CalmTicks + 59) / 60), true);
+                    // Calme final : le boss se bat encore, il ne faut toujours pas le toucher ; [validé 08/12] sans message,
+                    // comme si le combat continuait
                     f.CalmTicks++;
                     continue;
                 }

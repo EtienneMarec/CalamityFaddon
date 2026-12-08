@@ -394,8 +394,9 @@ namespace CalamityFandom.Common.Debug
             // Slimes en Calamity++ ; le Guide revient la nuit (méthode privée de Terraria appelée par réflexion)
             Expect(Common.Taming.TamingSystem.Get(Content.NPCs.Inventors.InventorsDiamondRing.Key).Calm == (plus ? 3600 : 0)
                 && Common.Taming.TamingSystem.Get("Skeletron").Calm == (plus ? 1800 : 0) && Common.Taming.TamingSystem.ChessMateInTwo == 0
-                && Common.Taming.TamingSystem.SlimeGodBothBlights == plus,
-                "Taming : calmes des Inventors et de Skeletron, Brain en mats en un, Blight Slimes (08/12)");
+                && Common.Taming.TamingSystem.SlimeGodBothBlights == plus
+                && Common.Taming.TamingSystem.WrestlePull == (plus ? 2 : 1) && Common.Taming.TamingSystem.WrestleZone == (plus ? 0.075f : 0.1f),
+                "Taming : calmes des Inventors et de Skeletron, Brain en mats en un, Blight Slimes, bras de fer (08/12)");
             Expect(typeof(Main).GetMethod("UpdateTime_SpawnTownNPCs", System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Static) != null,
                 "Taming du Wall of Flesh : Main.UpdateTime_SpawnTownNPCs existe (arrivées de PNJ la nuit)");
             Expect(tames.Count == 75 && tames.All(t => t.Types.All(type => type > 0)), $"Taming : {tames.Count} boss apprivoisables");

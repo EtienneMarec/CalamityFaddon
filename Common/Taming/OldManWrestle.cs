@@ -75,8 +75,13 @@ namespace CalamityFandom.Common.Taming
     /// </summary>
     public class WrestleSession : OldManGame
     {
-        public const int Goal = 50, OldManPull = 1, PullTicks = 30, Hit = 5, DoubleHit = 10, Miss = 3, Cooldown = 20;
-        public const float ZoneHalf = 0.1f, BaseSpeed = 1f / 60f;
+        public const int Goal = 50, PullTicks = 30, Hit = 5, DoubleHit = 10, Miss = 3, Cooldown = 20;
+
+        /// <summary>Recul imposé par l'Old Man toutes les demi-secondes, demi-largeur de la zone, vitesse du cran : 1, 0,1 et
+        /// 1/60 par tick ; [validé 08/12] plus dur en Calamity++ (Balance/taming.json, « wrestle »).</summary>
+        public static int OldManPull => TamingSystem.WrestlePull;
+        public static float ZoneHalf => TamingSystem.WrestleZone;
+        public static float BaseSpeed => TamingSystem.WrestleSpeed / 60f;
 
         public int Meter;
         public float Cursor, Speed = BaseSpeed, Zone = 0.5f;

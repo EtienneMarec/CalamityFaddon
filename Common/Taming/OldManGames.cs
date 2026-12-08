@@ -165,7 +165,9 @@ namespace CalamityFandom.Common.Taming
         private static readonly Color[] Colors = { new(220, 60, 60), new(70, 130, 230), new(80, 190, 90), new(230, 200, 60) };
 
         private readonly int[] sequence = new int[Length];
-        private int shown, entered, timer, flashPad = -1, flashTimer;
+        /// <summary>[validé 08/12] 1,5 s avant le premier élément (la suite commençait dès l'ouverture de la fenêtre).</summary>
+        private const int StartDelay = 90;
+        private int shown, entered, timer = -StartDelay, flashPad = -1, flashTimer;
         private bool showing = true, ended, won;
 
         public SimonGame()

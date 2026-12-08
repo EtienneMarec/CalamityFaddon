@@ -18,22 +18,13 @@ gauche : l'appliquer à soi et à l'ennemi le plus proche).
 
 ## 1. Corrections à revérifier
 
-- [ ] (08/12) **Wall of Flesh (Taming)** : invoqué la nuit, avec une maison libre : après les 3 min sans Guide
-      (Calamity++ ; tout de suite en Full Fandom), le Guide revient en quelques secondes même de nuit ; le mener à moins
-      de 50 blocs du mur l'apprivoise. Crash du 08/12 (porte qui s'ouvre près du joueur) : s'il se reproduit, le journal
-      (client.log) contient une ligne « Porte (x, y) ... réparée » qui dit quelle porte : me l'envoyer
-- [ ] (08/12) **Inventors (Calamity++)** : après la Diamond Ring, « Calming down... » 60 s (les frapper fait échouer),
-      puis apprivoisés. Full Fandom : tout de suite
-- [ ] (08/12) **Brain of Cthulhu (Calamity++)** : 5 problèmes, tous des mats en un (plus de mats en deux) ; une erreur en
-      retire un. Après un mauvais coup, la position revient et un coup gagnant est surligné en vert 3 s, puis un autre
-      problème. Mat immédiat dans un problème « en deux » (échiquier d'entraînement après le Moon Lord) : accepté
-- [ ] (08/12) **Skeletron (Calamity++)** : après chaque mini-jeu, la fenêtre reste 1,5 s et tout reste figé jusqu'à ce
-      qu'elle disparaisse, puis le combat reprend. Les temps de combat alternent : bras de fer → tête+bras ; bonneteau →
-      les bras partent en fumée (tête seule) ; Simon → les bras reviennent, puis « Calming down... » 30 s, puis apprivoisé.
-      Venu par la malédiction (sans bras de fer) : tête+bras, tête, tête+bras, tête (calme). Un jeu perdu change aussi
-- [ ] (08/12) **The Slime God** : dans la Corruption ou le Crimson, pendant la tentative, des Blight Slimes arrivent
-      toutes les 1,5 s (jusqu'à 4 de chaque sorte autour du joueur). Calamity++ : les deux couleurs dans n'importe quel
-      biome du mal ; Full Fandom : seulement celle du biome
+- [ ] (08/12, 2) **Calme final** (Calamity++ : Inventors, Crabulon, Hive Mind, Skeletron...) : plus aucun message
+      « Calming down... » ; le boss se bat comme avant, le toucher fait toujours échouer, puis il est apprivoisé
+- [ ] (08/12, 2) **Skeletron (Calamity++)** : bras de fer plus dur (l'Old Man tire deux fois plus fort, zone plus étroite
+      d'un quart, cran 30 % plus rapide ; Full Fandom inchangé). Le Simon attend 1,5 s avant d'allumer la première dalle.
+      En Death : quand les bras reviennent, 4 mains (comme à l'apparition) ; sinon 2
+- [ ] (08/12, 2) **The Slime God** : une Blight Slime toutes les 4 s (au lieu de 1,5 s) ; Calamity++ : une de chaque
+      couleur à tour de rôle
 - [ ] (08/12) **Butin des Inventors** : une arme parmi 5 (Wulfrum Screwdriver, Blunderbuss, Prosthesis, Fusion Array,
       Shock Cutter), dans le butin normal comme dans le sac ; le sac ne donne plus le Screwdriver et la Fusion Array en
       plus (33 % chacun). Page du wiki : plus de noms « Egbert » en rouge, plus la ligne du Community Content Remix
@@ -52,7 +43,9 @@ risque relevé par `legacy_risks.py` est écrit dans la ligne du lot (règle du 
 ## 4. Phase 2, Taming, route sans tuer et divers (30-31/10)
 
 - [ ] (31/10, phase 2) **Taming** (en cours : validés King Slime, Desert Scourge, Eye of Cthulhu, Crabulon, Eater of Worlds,
-      Brain of Cthulhu, The Hive Mind, The Perforators, Queen Bee ; liste dans `docs/decisions.md`) (nouveau monde, les deux modes) : King Slime arrosé au Slime Gun grossit, cœurs et
+      Brain of Cthulhu, The Hive Mind, The Perforators, Queen Bee, puis le 08/12 tout le pré-Hardmode : Skeletron, The
+      Slime God, Wall of Flesh, The Inventors, Wulfrum Excavator — fonctionnement seulement, l'équilibre sera vu pendant
+      une partie de test complète ; liste dans `docs/decisions.md`) (nouveau monde, les deux modes) : King Slime arrosé au Slime Gun grossit, cœurs et
       « ♥ 25 % » ; sans le blesser 5 min → « King Slime has been tamed! », il disparaît et laisse son butin. Plus simples
       à tester : Desert Scourge mené à la plage, Eye of Cthulhu (30 tours), Ravager dans le Shimmer, Duke Fishron près
       d'un Truffle Worm. Blesser le boss : plus aucun progrès. Tuer un boss puis aller voir le Zoologist : « Soothe:
@@ -100,8 +93,6 @@ risque relevé par `legacy_risks.py` est écrit dans la ligne du lot (règle du 
 - [ ] (31/10) **Butin générique** : les ennemis de la jungle lâchent parfois (10 %) une Accidated Reactive Essence, ceux
       de la neige une Waterfreeze, de la Corruption une Noctic... ; chaque boss lâche un Conquest Fragment ; les bestioles
       et PNJ de statue ne lâchent rien
-- [ ] (31/10) **The Slime God** : pendant le combat, des Blight Slimes apparaissent malgré le boss (Corruption/Crimson) ;
-      une Blight Slime qui touche le Paladin de sa couleur disparaît ; 20 de chaque couleur → apprivoisé (butin du noyau)
 - [ ] (31/10) **Brimstone Elemental** : préparer des maisons libres dans la Brimstone Crag ; pendant le combat, chaque PNJ qui
       y emménage (ou y revient après sa mort) fait avancer ; 5 → apprivoisé
 - [ ] (31/10) **Leviathan and Anahita** : relâcher un Goldfish pendant le combat fait venir Leviathan tout de suite ; chaque
@@ -109,10 +100,6 @@ risque relevé par `legacy_risks.py` est écrit dans la ligne du lot (règle du 
 - [ ] (31/10) **Golem (ballon de plage)** : pendant le combat, lancer un Beach Ball : chaque contact du ballon avec un
       joueur ou avec Golem fait avancer (« ♥ 25 % » vers 13) ; posé immobile 3 s, il saute en l'air ; il ne disparaît
       pas ; à 50, Golem est apprivoisé (temple ouvert pour la suite : le Lunatic Cultist peut apparaître)
-- [ ] (31/10) **Skeletron (bras de fer)** : parler 3 fois à l'Old Man → texte qui propose un bras de fer, bouton « Arm
-      Wrestle » (ensuite toujours là) ; le mini-jeu : la barre verte recule seule, cliquer quand le cran est dans la zone
-      jaune (+5) ou orange (+10) ; spammer le clic ne marche pas. Gagné : Skeletron apparaît et est apprivoisé (donjon
-      ouvert, l'Old Man devient le Clothier) ; perdu : on peut recommencer ; Échap abandonne
 - [ ] (31/10) **Exo Mechs** : pendant le combat, parler au Tax Collector : texte sur les impôts de Draedon et bouton
       « File Draedon's taxes » ; payer 1 platine les apprivoise (pas de bouton hors combat ; sans 1 platine, refus)
 - [ ] (31/10) **Supreme Calamitas** (monde où tous les autres boss apprivoisables le sont) : sa vie baisse seule si on ne
@@ -130,9 +117,6 @@ risque relevé par `legacy_risks.py` est écrit dans la ligne du lot (règle du 
       Sulphurous Sea), Ravager dans un bassin naturel de l'Aether seulement. Queen Bee : casser des blocs de ruche (et
       faire tomber des ruches suspendues) : les abeilles libérées comptent, pas celles du Bee Gun ; la pioche ne les tue
       pas ; à 40, la Queen Bee arrive. Full Fandom : tout comme avant
-- [ ] (31/10 soir) **Bras de fer (Skeletron)** : pendant le bras de fer, rien ne bouge et aucun ennemi n'apparaît ; un coup
-      raté fait reculer de 3 (barre rouge, petit son) ; le monde repart quand la fenêtre se ferme (08/12) ; le clic gauche
-      marche comme Espace
 - [ ] (31/10 soir) **Message du Taming** : seulement « X has been tamed! », plus de « X has been defeated! » avant
 - [ ] (31/10 soir) **The Insacred Texts** (Zombie / Demon Eye, 5 %) : clic gauche sur un groupe : portails rouges sous 3
       ennemis, bras qui monte et les tire vers le bas (450 dégâts) ; 25 s de recharge (affichée dans l'infobulle) ;

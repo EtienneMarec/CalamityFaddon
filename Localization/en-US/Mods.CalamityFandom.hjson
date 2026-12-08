@@ -11274,7 +11274,6 @@ Taming: {
 	Soothed: The Zoologist has soothed {0}: it can be tamed again.
 	SootheName: Soothe: {0}
 	Bees: "{0}/{1} bees"
-	Calming: Calming down... don't attack ({0} s)
 	BeesResting: The Queen Bee is resting ({0} min)
 
 	Food: {
