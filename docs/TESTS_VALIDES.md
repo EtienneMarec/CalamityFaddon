@@ -11,6 +11,11 @@ détail » de `docs/TESTS.md`).
 Tout le pré-Hardmode qui a une méthode est validé, sur le fonctionnement seulement : la difficulté et le temps que prend
 chaque méthode seront vus pendant une partie de test complète.
 
+- [x] (08/12, 2) **Skeletron (Calamity++)** : bras de fer plus dur (l'Old Man tire deux fois plus fort, zone plus étroite
+      d'un quart, cran 30 % plus rapide au départ, mais au plus 0,7 fois la vitesse maximale d'avant ; Full Fandom inchangé). Le Simon attend 1,5 s avant d'allumer la première dalle.
+      En Death : quand les bras reviennent, 4 mains (comme à l'apparition) ; sinon 2
+- [x] (08/12, 2) **The Slime God** : une Blight Slime toutes les 4 s (au lieu de 1,5 s) ; Calamity++ : une de chaque
+      couleur à tour de rôle
 - [x] (08/12) **Wall of Flesh (Taming)** : invoqué la nuit, avec une maison libre : après les 3 min sans Guide
       (Calamity++ ; tout de suite en Full Fandom), le Guide revient en quelques secondes même de nuit ; le mener à moins
       de 50 blocs du mur l'apprivoise. Crash du 08/12 (porte qui s'ouvre près du joueur) : s'il se reproduit, le journal

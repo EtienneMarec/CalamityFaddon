@@ -398,6 +398,12 @@ namespace CalamityFandom.Common.Debug
                 && Common.Taming.TamingSystem.WrestlePull == (plus ? 2 : 1) && Common.Taming.TamingSystem.WrestleZone == (plus ? 0.075f : 0.1f)
                 && Common.Taming.TamingSystem.WrestleMaxSpeed == (plus ? 1.82f : 2f),
                 "Taming : calmes des Inventors et de Skeletron, Brain en mats en un, Blight Slimes, bras de fer (08/12)");
+            // Fate (Taming du Wall of Flesh, 08/12) : réduction de la Rage de 35 % à 60 %, butin du mur apprivoisé
+            Expect(System.Math.Abs(Content.Items.Taming.FatePlayer.RageDR(0.35f) - 0.35f) < 0.001f
+                && System.Math.Abs(Content.Items.Taming.FatePlayer.RageDR(1.10f) - 0.60f) < 0.001f
+                && Main.ItemDropsDB.GetRulesForNPCID(NPCID.WallofFlesh, false).OfType<LeadingConditionRule>()
+                    .Any(r => r.ChainedRules.Any(c => c.RuleToChain is CommonDrop d && d.itemId == ModContent.ItemType<Content.Items.Taming.Fate>())),
+                "Fate : Rage 35-60 % de réduction, lâché par le Wall of Flesh apprivoisé");
             Expect(typeof(Main).GetMethod("UpdateTime_SpawnTownNPCs", System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Static) != null,
                 "Taming du Wall of Flesh : Main.UpdateTime_SpawnTownNPCs existe (arrivées de PNJ la nuit)");
             Expect(tames.Count == 75 && tames.All(t => t.Types.All(type => type > 0)), $"Taming : {tames.Count} boss apprivoisables");

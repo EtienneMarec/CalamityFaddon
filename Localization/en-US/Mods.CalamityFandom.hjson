@@ -1881,6 +1881,17 @@ Items: {
 			'''
 	}
 
+	Fate: {
+		DisplayName: Fate
+		Tooltip:
+			'''
+			Rage no longer boosts damage: while active, it reduces damage taken by 35% instead
+			Stronger Rage reduces it further, up to 60%
+			Adrenaline no longer boosts damage: while active, its damage bonus goes to movement speed and flight time instead
+			'''
+		Souvenir: A keepsake of the Wall of Flesh, led to the Guide instead of fought
+	}
+
 	SoothingService: {
 		DisplayName: Soothing
 		Tooltip: The Zoologist soothes this boss so it can be tamed again

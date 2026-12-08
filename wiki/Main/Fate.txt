@@ -1,0 +1,18 @@
+{{item infobox
+| type = Accessory
+| rare = 4
+| tooltip = {{mode|A keepsake of the Wall of Flesh, led to the Guide instead of fought|Rage no longer boosts damage: while active, it reduces damage taken by 35% instead<br/>Stronger Rage reduces it further, up to 60%<br/>Adrenaline no longer boosts damage: while active, its damage bonus goes to movement speed and flight time instead}}
+| sell = {{value|0|2|0|0}}
+}}
+'''Fate''' is an [[accessory]] obtained by [[Taming|taming]] the [[Wall of Flesh]]: leading it to the [[Guide]] makes it leave and drop Fate along with its usual loot.{{mode|| It changes [[Rage]] and [[Adrenaline]] so that they help with taming bosses instead of killing them.}}
+
+== Effects ==
+* {{mode|None: Fate is a souvenir.|While [[Rage Mode]] is active, damage taken is reduced instead of damage dealt being increased. The reduction is 35% with the base Rage bonus, and rises linearly with every Rage damage upgrade, up to 60% with the strongest possible Rage (Shattered Community at its highest level, Potato Cat and the Shimmer upgrade).}}
+* {{mode||While [[Adrenaline Mode]] is active, its damage bonus (150%, more with Adrenaline upgrades) is turned into the same bonus to movement speed, and wings wear out that much slower.}}
+* {{mode||Rage keeps its duration and Adrenaline keeps its damage reduction when full; neither boosts damage while Fate is worn.}}
+
+== Notes ==
+* {{mode||Most taming methods ask to lead a boss somewhere or to survive without hitting it: Rage fills by staying close to the boss, and Adrenaline makes it easy to outrun it.}}
+
+== Trivia ==
+* The old wiki only named Fate in the rewards of the [[Taming]] page. This page was written for Calamity Faddon.

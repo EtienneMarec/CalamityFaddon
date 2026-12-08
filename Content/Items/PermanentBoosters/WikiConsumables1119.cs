@@ -64,7 +64,7 @@ namespace CalamityFandom.Content.Items.PermanentBoosters
 
         private bool Has(string name) => Player.GetModPlayer<WikiBoosterPlayer>().Used.Contains(name);
 
-        private float ExtraAdrenalineDamage => (Has(nameof(YashBrowns)) ? 0.25f : 0f) + (Has(nameof(AdrenalineoftheGods)) ? 0.45f : 0f)
+        public float ExtraAdrenalineDamage => (Has(nameof(YashBrowns)) ? 0.25f : 0f) + (Has(nameof(AdrenalineoftheGods)) ? 0.45f : 0f)
             + (Has(nameof(Sunwitch)) ? 0.46f : 0f);
         private float ExtraAdrenalineDR => (Has(nameof(YashBrowns)) ? 0.07f : 0f) + (Has(nameof(AdrenalineoftheGods)) ? 0.15f : 0f)
             + (Has(nameof(Sunwitch)) ? 0.151f : 0f);
@@ -120,7 +120,8 @@ namespace CalamityFandom.Content.Items.PermanentBoosters
         {
             var cal = Player.Calamity();
             float extra = ExtraAdrenalineDamage;
-            if (extra > 0f && cal.adrenalineModeActive && !cal.draedonsHeart)
+            // Fate (Taming du Wall of Flesh) : l'Adrénaline ne donne plus de dégâts
+            if (extra > 0f && cal.adrenalineModeActive && !cal.draedonsHeart && !Player.GetModPlayer<Taming.FatePlayer>().Active)
                 modifiers.SourceDamage *= 1f + extra / (1f + cal.GetAdrenalineDamage());
         }
     }

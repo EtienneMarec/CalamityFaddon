@@ -18,13 +18,12 @@ gauche : l'appliquer à soi et à l'ennemi le plus proche).
 
 ## 1. Corrections à revérifier
 
+- [ ] (08/12, 3) **Fate** (Taming du Wall of Flesh ; `/wikigive Fate`) : le mur apprivoisé la lâche. Calamity++ (Revengeance) :
+      Rage active → plus de bonus de dégâts, dégâts subis réduits de 35 % (60 % avec Shattered Community niveau 25, Potato
+      Cat et le bonus de Shimmer) ; Adrénaline active → plus de bonus de dégâts, course 2,5 fois plus rapide 5 s, ailes
+      qui s'usent 2,5 fois moins vite. Full Fandom : infobulle « A keepsake... », aucun effet. Page Fate du wiki
 - [ ] (08/12, 2) **Calme final** (Calamity++ : Inventors, Crabulon, Hive Mind, Skeletron...) : plus aucun message
       « Calming down... » ; le boss se bat comme avant, le toucher fait toujours échouer, puis il est apprivoisé
-- [ ] (08/12, 2) **Skeletron (Calamity++)** : bras de fer plus dur (l'Old Man tire deux fois plus fort, zone plus étroite
-      d'un quart, cran 30 % plus rapide au départ, mais au plus 0,7 fois la vitesse maximale d'avant ; Full Fandom inchangé). Le Simon attend 1,5 s avant d'allumer la première dalle.
-      En Death : quand les bras reviennent, 4 mains (comme à l'apparition) ; sinon 2
-- [ ] (08/12, 2) **The Slime God** : une Blight Slime toutes les 4 s (au lieu de 1,5 s) ; Calamity++ : une de chaque
-      couleur à tour de rôle
 - [ ] (08/12) **Butin des Inventors** : une arme parmi 5 (Wulfrum Screwdriver, Blunderbuss, Prosthesis, Fusion Array,
       Shock Cutter), dans le butin normal comme dans le sac ; le sac ne donne plus le Screwdriver et la Fusion Array en
       plus (33 % chacun). Page du wiki : plus de noms « Egbert » en rouge, plus la ligne du Community Content Remix

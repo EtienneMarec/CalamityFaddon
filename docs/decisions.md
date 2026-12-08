@@ -522,11 +522,24 @@ l'effet, vulnérable = 200 %). Tout le reste est un choix, réglable dans `Commo
   | Ball of Worms | The Perforators | familier : un petit Estranged Son suit le joueur | arme d'invocation : un Estranged Son sbire qui creuse vers les ennemis |
   | Motherbrain | Queen Bee | accessoire : les abeilles du joueur deviennent des Giant Bees ; +1 abeille par essaim | accessoire : les abeilles du joueur vivent 2 fois plus longtemps et infligent Confused |
   | Skeletron's Fist | Skeletron | arme de mêlée : gant qui lance une main osseuse qui revient | accessoire : +12 % de vitesse de mêlée et de recul ; vrai corps-à-corps +10 % de dégâts |
-  | Fate | Wall of Flesh | accessoire : toutes les 3 min, survit à un coup mortel avec 1 PV | accessoire : sous 25 % de vie, +10 % de dégâts et 10 % d'esquive |
+  | Fate | Wall of Flesh | accessoire : toutes les 3 min, survit à un coup mortel avec 1 PV | accessoire : sous 25 % de vie, +10 % de dégâts et 10 % d'esquive ; **C retenu [validé 08/12, idée de l'utilisateur]** : voir sous le tableau |
   | Melting Ice Cube | Cryogen | accessoire : immunité à Chilled, Frozen et Frostburn ; les attaques infligent Frostburn | accessoire : aura de froid qui ralentit de 15 % les ennemis proches ; +10 % de vitesse dans la chaleur (enfer, Crag) |
   | Frozen Heater | Pyrogen | accessoire : immunité à On Fire!, Burning et 2 s de lave ; les attaques infligent Brimstone Flames | accessoire : +2 PV/s dans la neige et immunité à Chilled ; dégâts de lave divisés par 2 |
   | Shiny Lipstick | The Destroyer | accessoire : aura, les ennemis à moins de 15 blocs font 10 % de dégâts en moins | accessoire : les dashs rendent invincible 0,5 s de plus ; les ennemis traversés sont Lovestruck |
   | Worship 101 | Lunatic Cultist | accessoire : +1 sbire et +10 % de dégâts d'invocation | accessoire : +1 tourelle et les sbires attaquent 15 % plus vite |
+
+  **Fate [validé 08/12]** (`Content/Items/Taming/Fate.cs`, page `wiki/Main/Fate.txt` créée) : accessoire, **Calamity++
+  seulement** (Full Fandom : souvenir sans effet). La Rage et l'Adrénaline ne donnent plus de dégâts (crochet sur
+  `CalamityUtils.ApplyRippersToDamage`, et le bonus d'Adrénaline du wiki de `RipperBoosterPlayer`), pour servir au Taming :
+  - **Rage** : même durée ; réduction des dégâts subis **linéaire de 35 % à 60 %** (plutôt qu'un plafond, pour que chaque
+    amélioration compte) : 35 % au bonus de base (+35 %), 60 % au bonus le plus fort possible (+110 % : Shattered
+    Community niveau 25 +25 %, Potato Cat +45 %, bonus de Shimmer +5 %). **[choix]** Bornée à 95 % si un autre mod en
+    ajoute.
+  - **Adrénaline** (**[validé 08/12]** la vitesse, « si j'ai d'autres idées on changera plus tard ») : son bonus de dégâts
+    (+150 %, +20 % par amélioration de Calamity, + ceux du wiki) devient autant de vitesse de course (vitesse max,
+    accessoires de course, accélération) et de temps de vol (les ailes s'usent 1 + bonus fois moins vite). Sa réduction
+    des dégâts quand elle est pleine reste.
+  - **[choix]** Rareté 4 (Light Red), vente 2 or ; sprite provisoire de Claude (pendentif de chair à l'œil).
 
   **Les 34 boss dont la case est vide** (objet à inventer : nom, type, effet ; le nom rappelle la méthode) :
 
