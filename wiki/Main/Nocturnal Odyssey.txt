@@ -20,7 +20,7 @@
 | element1 = Unholy
 }}
 
-'''Nocturnal Odyssey''' is a craftable post-[[Purgatory Arbiter, Umbrus|umbrus]] [[spell tome]]. When used, it creates 5 orbs that circle around your enemies, one orbs explodes every seconds, damaging your enemy and making the circle smaller, if your enemy is bigger than the circle all the circles explode at once dealing 50% of the damage, You cant summon a new circle of orbs if the previous circle isnt destroyed yet. The orbs cant circle around different enemies. It should be used with other weapons.
+'''Nocturnal Odyssey''' is a craftable post-[[Purgatory Arbiter, Umbrus|umbrus]] [[Spell tomes|spell tome]]. When used, it creates 5 orbs that circle around your enemies, one orbs explodes every seconds, damaging your enemy and making the circle smaller, if your enemy is bigger than the circle all the circles explode at once dealing 50% of the damage, You cant summon a new circle of orbs if the previous circle isnt destroyed yet. The orbs cant circle around different enemies. It should be used with other weapons.
 
 == Crafting ==
 === Recipe ===

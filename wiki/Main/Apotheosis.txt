@@ -36,7 +36,7 @@
 |}
 [[File:Apotheosis (demo).gif|frame|right|Apotheosis's main attack being used against a [[Super Dummy]].]]
 
-'''Apotheosis''' is a craftable Epilogue [[Developer items|developer]] [[spell tome]]. It summons a cosmic portal that released a mini [[Devourer of Gods]] that will swarm an enemy and fire lasers, before disappearing 5 seconds later.
+'''Apotheosis''' is a craftable Epilogue [[Developer items|developer]] [[Spell tomes|spell tome]]. It summons a cosmic portal that released a mini [[Devourer of Gods]] that will swarm an enemy and fire lasers, before disappearing 5 seconds later.
 
 The Devourer of Gods inflicts several debuffs:
 *[[God Slayer Inferno]] (10 seconds)

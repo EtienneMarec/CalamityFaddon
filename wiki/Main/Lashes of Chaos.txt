@@ -28,7 +28,7 @@
 }}
 }}
 
-The '''Lashes of Chaos''' is a [[Hardmode]] [[spell tome]] that is dropped by [[Calamitas]]. It shoots out a blast of brimstone, which pierces once and inflicts the [[Brimstone Flames]] [[debuff]]. On impact with an object, the brimstone blast explodes, lasting for about 1 second.
+The '''Lashes of Chaos''' is a [[Hardmode]] [[Spell tomes|spell tome]] that is dropped by [[Calamitas]]. It shoots out a blast of brimstone, which pierces once and inflicts the [[Brimstone Flames]] [[debuff]]. On impact with an object, the brimstone blast explodes, lasting for about 1 second.
 
 {{Modifier|magic}}
 

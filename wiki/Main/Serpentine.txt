@@ -22,7 +22,7 @@
 }}
 }}
 
-The '''Serpentine''' is a [[Hardmode]] [[spell tome]] that is dropped by [[Sea Serpent]]s with a 1/4 (25%) chance. It casts a serpent projectile that homes in on the mouse cursor and is not affected by gravity. The projectile propels itself forward, dissipating on contact with tiles, and propels itself back to the area of the mouse cursor. It can pierce up to 4 enemies, dissipating upon contact with the fifth.
+The '''Serpentine''' is a [[Hardmode]] [[Spell tomes|spell tome]] that is dropped by [[Sea Serpent]]s with a 1/4 (25%) chance. It casts a serpent projectile that homes in on the mouse cursor and is not affected by gravity. The projectile propels itself forward, dissipating on contact with tiles, and propels itself back to the area of the mouse cursor. It can pierce up to 4 enemies, dissipating upon contact with the fifth.
 
 {{Modifier|magic}}
 {{-}}

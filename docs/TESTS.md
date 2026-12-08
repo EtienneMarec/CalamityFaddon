@@ -27,8 +27,10 @@ gauche : l'appliquer à soi et à l'ennemi le plus proche).
 - [ ] (08/12) **Level Meters et Stat Meter** en vente chez le Goblin Tinkerer : ni niveau ni bonus ni statistiques dans
       l'infobulle de la boutique ; une fois achetés, tout s'affiche
 - [ ] (08/12) **Metabolic Converter** : plus dans le sac de Crabulon (Revengeance) ; toujours dans celui de The Inventors
-- [ ] (08/12) **Recherche du wiki** : « BOHLDOHR » et « Hive (Enemy) » ne sont plus proposés (anciens titres supprimés).
-      « Gel Armor » reste : c'est le nom du plastron, qui mène à la page Gel armor
+- [ ] (08/12) **Recherche du wiki** : « BOHLDOHR », « Hive (Enemy) » et « Gel Armor » ne sont plus proposés (anciens
+      titres supprimés). TitleKey activé : « astral bl » propose Astral Blade (suggestions insensibles à la casse ;
+      l'index se reconstruisait encore juste après l'activation). Plus de paires à la casse près (« wulfrum a » : un seul
+      Wulfrum armor ; « spell t » : Spell Tome, objet de Terraria, et Spell tomes, la classe)
 - [ ] Plus tard : **Draedon's Remote de jour** → la page appelle la Mechanical Horde, événement pas encore créé (de jour,
       il ne fait rien pour l'instant)
 

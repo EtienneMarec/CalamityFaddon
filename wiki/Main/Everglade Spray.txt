@@ -23,7 +23,7 @@
 | element1 = Poison
 }}
 
-The '''Everglade Spray''' is a craftable [[Hardmode]] [[spell tome]] that is an upgrade to the [[Golden Shower]] and the [[Cursed Flames]]. It shoots out a stream similar to the Golden Shower, but inflicting the [[Cursed Inferno]] [[debuff]] as well as the [[Ichor (debuff)|Ichor]] [[debuff]].
+The '''Everglade Spray''' is a craftable [[Hardmode]] [[Spell tomes|spell tome]] that is an upgrade to the [[Golden Shower]] and the [[Cursed Flames]]. It shoots out a stream similar to the Golden Shower, but inflicting the [[Cursed Inferno]] [[debuff]] as well as the [[Ichor (debuff)|Ichor]] [[debuff]].
 
 {{Modifier|magic}}
 

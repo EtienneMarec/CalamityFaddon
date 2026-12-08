@@ -6273,9 +6273,20 @@ dans un monde Crimson (pages).
     ([choix] du 31/10) ; pour chacun, x0,5 si l'ensemble y résiste, x2 s'il y est vulnérable ; produit, borné entre
     x0,25 et x4. Une résistance et une vulnérabilité s'annulent (x1) ; deux résistances : x0,25 ; deux vulnérabilités : x4.
   - Recherche du wiki : liens à l'ancienne casse corrigés (`[[BOHLDOHR]]` -> `[[Bohldohr]]`, `[[Hive (Enemy)|...]]`),
-    les redirections que l'export créait pour eux sont supprimées en ligne. « Gel Armor » reste (nom du plastron).
-    Suggestions sensibles à la casse après la première lettre (recherche de base de MediaWiki) : TitleKey (ManageWiki,
-    Extensions) les rendrait insensibles ; CirrusSearch demande un steward de Miraheze.
+    les redirections que l'export créait pour eux (et « Gel Armor ») sont supprimées en ligne (`CASE_FIXED` de
+    `miraheze_export.py`). **[validé 08/12]** Suggestions sensibles à la casse après la première lettre (recherche de
+    base de MediaWiki) : extension TitleKey activée dans ManageWiki → Extensions (incompatible avec CirrusSearch, qui
+    demande de toute façon un steward de Miraheze). Index reconstruit par Miraheze à l'activation.
+  - **[validé 08/12]** Doublons à la casse près (57 paires, ex. « Wulfrum Armor » / « Wulfrum armor », redirections du
+    Fandom, pages perdues, « X coverings ») : avec TitleKey, ils s'affichaient côte à côte dans les suggestions. L'export
+    (`dedupe_case` de `miraheze_export.py`, remplace la liste `CASE_FIXED`) n'en garde qu'un : la vraie page s'il y en a
+    une ; entre deux redirections, la plus utilisée (liens et paramètres de modèles, textes affichés exclus), puis celle
+    dont la casse suit sa cible, puis celle qui a le moins de majuscules. Les liens vers les titres retirés sont réécrits
+    (texte affiché conservé) et Template:Tr reçoit une table titre retiré → titre gardé pour les liens calculés
+    (`{{item}}`, `{{trl}}`, recettes). Titres retirés : `miraheze/case_removed.json`, supprimés en ligne par le bot.
+    Dans `wiki/` : les 56 `[[spell tome]]` (classe d'armes) visent `[[Spell tomes|...]]` et les 3 « Spell Tome » des
+    pages de versions (objet de Terraria) `tgc:Spell Tome`, « Spell Tome » restant l'objet de Terraria ; le lien « Music
+    Boxes on the vanilla wiki » de Music Boxes vise `tgc:`.
 - **[technique 07/12]** `build.txt` : `terraria_sprites/`, `fandom_commons_sprites/` et `fandom_sprites_case/` ajoutés à
   `buildIgnore`. Les images du wiki partaient dans le `.tmod` (38 Mo, 2164 avertissements « unknown image type », un
   empaquetage de plusieurs heures) ; il fait maintenant 7,8 Mo et se construit en 17 s.

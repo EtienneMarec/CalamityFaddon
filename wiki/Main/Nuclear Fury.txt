@@ -26,7 +26,7 @@
 }}
 [[File:Nuclear Fury (demo).gif|200px|frame|right|The Nuclear Fury being used against a [[Super Dummy]]. Note the projectiles' inability to home through solid tiles.]]
 
-The '''Nuclear Fury''' is a craftable Godseeker Mode [[spell tome]] that is a direct upgrade to the [[Razorblade Typhoon]]. It shoots out 8 cosmic typhoons evenly distributed in a circle around the player. These projectiles can pass through walls and home in on any enemy in range, though they will not actively target enemies behind walls or when the projectile itself is in a wall.
+The '''Nuclear Fury''' is a craftable Godseeker Mode [[Spell tomes|spell tome]] that is a direct upgrade to the [[Razorblade Typhoon]]. It shoots out 8 cosmic typhoons evenly distributed in a circle around the player. These projectiles can pass through walls and home in on any enemy in range, though they will not actively target enemies behind walls or when the projectile itself is in a wall.
 
 {{Modifier|magic}}
 

@@ -35,7 +35,7 @@ The '''Atlantis''' is a [[Hardmode]] [[wand]] which is dropped by the [[Leviatha
 == Trivia ==
 *The name "Atlantis" originates from a [[wikipedia:Atlantis|fictional island of the same name]] from dialogues written by the Athenian philosopher, [[Wikipedia:Plato|Plato]].
 *This weapon appears to be a [[wikipedia:Halberd|halberd]], the same type of weapon that [[Anahita]] wields.
-*This weapon previously resembled a Trident, and before that, a [[spell tome]].
+*This weapon previously resembled a Trident, and before that, a [[Spell tomes|spell tome]].
 {{-}}
 {{Master Template Weapons
 | show-main = yes

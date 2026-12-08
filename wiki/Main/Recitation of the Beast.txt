@@ -32,7 +32,7 @@
 | element2 = Holy
 }}
 
-The '''Recitation of the Beast''' is a craftable Godseeker Mode [[spell tome]] that is a direct upgrade to the [[Demon Scythe]]. It causes a ring of six homing Beast Scythes to appear around the player that then fly off in the direction of the player's cursor. Beast Scythes inflict several [[debuffs]]:
+The '''Recitation of the Beast''' is a craftable Godseeker Mode [[Spell tomes|spell tome]] that is a direct upgrade to the [[Demon Scythe]]. It causes a ring of six homing Beast Scythes to appear around the player that then fly off in the direction of the player's cursor. Beast Scythes inflict several [[debuffs]]:
 *[[On Fire!]] (3 seconds)
 *[[Shadowflame]] (33.33% chance for 1.5 seconds)
 *[[Brimstone Flames]] (33.33% chance for 2 seconds)

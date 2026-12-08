@@ -481,7 +481,7 @@ The '''1.4.2.106''' update added a variety of new [[weapons]] and [[coverings]] 
 *[[Titan Scale Potion]]s now provide 25 defense and 10% damage reduction while holding a true melee weapon.
 *Nerfed [[True Tyrant's Ultisword]]'s damage from 200 to 185.
 *Nerfed [[Verdant]]'s damage from 247 to 218.
-*[[Water Bolt]] can now be crafted with a [[Spell Tome]], a [[Water Candle]], and 3 [[Waterleaf]] at a [[Bookcase]].
+*[[Water Bolt]] can now be crafted with a [[tgc:Spell Tome|Spell Tome]], a [[Water Candle]], and 3 [[Waterleaf]] at a [[Bookcase]].
 *Most [[Wings]] now have special effects:
 **[[Angel Wings]] provide +20 max life, 15 defense and +3 life regeneration.
 **[[Aureate Booster]] provides 15% movement speed if worn with [[Reaver armor]].

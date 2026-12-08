@@ -121,7 +121,7 @@ The '''1.4.5.006''' (or '''1.4.5.6''') update is the first of two prelude versio
 **All crafting instances of Fetid Essences have been replaced with [[Vile Powder]], this includes the Blood Relic and Guide Voodoo Doll. [[Corrupt Flask]] now requires 15 Vile Powder instead of 3 Fetid Essences to be crafted.
 **All crafting instances of Maneater Bulbs have been replaced with [[Vine]]s, this includes [[Bounding Potion]]s, [[Living Dew]], [[Photosynthesis Potion]]s, and [[Portabulb]].
 **All crafting instances of Gypsy Powder have been replaced with [[Butterfly Dust]], this includes [[Honey Dew]]. This however does not include the [[Resurrection Butterfly]], which still requires 2 Butterfly Dust to be crafted.
-*[[Apotheosis]] now requires a [[Spell Tome]] to be crafted instead of [[Subsuming Vortex]].
+*[[Apotheosis]] now requires a [[tgc:Spell Tome|Spell Tome]] to be crafted instead of [[Subsuming Vortex]].
 *[[Coin of Deceit]] now additionally requires 5 [[Acidwood]] to craft.
 
 === Renames ===

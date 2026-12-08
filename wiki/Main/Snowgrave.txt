@@ -26,7 +26,7 @@
 | element2 = Dark
 }}
 
-'''Snowgrave''' is a [[Hardmode]] [[spell tome]] sold by [[The General]] NPC for {{gc|80}}. When used it slowly charges up a snowflake sigil below the player's cursor. After 3 seconds, a colossal fountain of snow and ice blows upwards, instantly killing any normal enemies that touch it, and dealing devastating damage to bosses. The fountain lasts for 10 seconds and then goes on cooldown for a minute.
+'''Snowgrave''' is a [[Hardmode]] [[Spell tomes|spell tome]] sold by [[The General]] NPC for {{gc|80}}. When used it slowly charges up a snowflake sigil below the player's cursor. After 3 seconds, a colossal fountain of snow and ice blows upwards, instantly killing any normal enemies that touch it, and dealing devastating damage to bosses. The fountain lasts for 10 seconds and then goes on cooldown for a minute.
 
 {{Modifier|magic}}
 

@@ -1,7 +1,7 @@
 {{disambig}}
 '''Chaos''' or '''Chaotic''' may refer to:
 *{{item|Essence of Chaos}}, a [[crafting material]] dropped by [[enemies]] related to fire or evil.
-*{{item|Lashes of Chaos}}, a [[spell tome]] dropped by [[Calamitas]].
+*{{item|Lashes of Chaos}}, a [[Spell tomes|spell tome]] dropped by [[Calamitas]].
 *{{item|Chaos Ball}}, an [[enemy]] spawned by [[Goblin Sorcerer]], [[Goblin Summoner]]s, and [[Tim]].
 *{{item|Chaos Candle}}, a Hardmode upgrade to the [[Water Candle]].
 *{{item|Chaos Elemental}}, a Hardmode enemy found in [[The Hallow]].

@@ -18,7 +18,7 @@
 | element2=  Stab
 }}
 
-The '''Tradewinds''' is a craftable [[Pre-Hardmode]] [[spell tome]] that casts fast moving feather-like projectiles. These projectiles emit light particles and are capable of piercing a single enemy or ricocheting once, disappearing on its second impact.
+The '''Tradewinds''' is a craftable [[Pre-Hardmode]] [[Spell tomes|spell tome]] that casts fast moving feather-like projectiles. These projectiles emit light particles and are capable of piercing a single enemy or ricocheting once, disappearing on its second impact.
 
 {{Modifier|magic}}
 

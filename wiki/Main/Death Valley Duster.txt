@@ -18,7 +18,7 @@
 | element1 = Fire
 }}
 
-The '''Death Valley Duster''' is a craftable [[Hardmode]] [[spell tome]]. It casts a large blast of damaging dust particles, which extend a short distance past the player, and are about as tall as the player. The particles can travel through tiles and pierce enemies infinitely.
+The '''Death Valley Duster''' is a craftable [[Hardmode]] [[Spell tomes|spell tome]]. It casts a large blast of damaging dust particles, which extend a short distance past the player, and are about as tall as the player. The particles can travel through tiles and pierce enemies infinitely.
 
 {{Modifier|magic}}
 

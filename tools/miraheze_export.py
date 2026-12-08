@@ -43,7 +43,6 @@ CASE_SPRITES = os.path.join(ROOT, "fandom_sprites_case")  # idem : homonymes à 
 COMMONS_SPRITES = os.path.join(ROOT, "fandom_commons_sprites")  # idem : dépôt commun de Fandom (Icon-stub.png...)
 FILE_REDIRECTS = os.path.join(ROOT, "fandom_dump_extra", "file_redirects.json")
 LOST_PAGES = os.path.join(ROOT, "fandom_dump_extra", "lost_pages.json")
-CASE_FIXED = {"BOHLDOHR", "Hive (Enemy)", "Gel Armor"}  # voir plus bas (pages perdues)
 
 FANDOM = "https://calamitymod.fandom.com/wiki/"
 OLD_PROJECT = "Calamity Mod Wiki"
@@ -483,9 +482,7 @@ def build():
         lower = {t.lower(): t for t in out if not REDIRECT.match(out[t])}
         n = 0
         for t, text in json.load(open(LOST_PAGES, encoding="utf-8")).items():
-            # titres dont la casse a été corrigée dans wiki/ (07/12) : l'ancien doublonnait les suggestions de recherche
-            # (retour du 08/12) ; aucun lien ne l'utilise plus
-            if t in out or t in CASE_FIXED:
+            if t in out:
                 continue
             if t.lower() in lower:
                 out[t] = "#REDIRECT [[" + lower[t.lower()] + "]]"
@@ -516,6 +513,7 @@ def build():
         renamed = title[:i] + " exe" + title[i + 4:]
         files[renamed] = files.pop(title)
         out[title] = "#REDIRECT [[" + renamed + "]]"
+    print(f"Homonymes à la casse près retirés (suggestions de recherche) : {dedupe_case(out)}")
     print(f"Doubles redirections raccourcies : {fix_double_redirects(out)}")
     print(f"Modèles DPL « .default » vides : {dpl_defaults(out)}")
     write(out, files, counts, todo_links, no_attrib)
@@ -576,6 +574,80 @@ def dpl_defaults(out):
                                           f"read by [[{name}]] (DPL <code>.default</code>).</noinclude>")
                 n += 1
     return n
+
+
+CASE_LINK = re.compile(r"\[\[(\s*)([^\]|#{}\n]+?)(\s*)(#[^\]|\n]*)?(\|[^\]\n]*)?\]\]")
+
+
+def dedupe_case(out):
+    """Titres qui ne diffèrent que par la casse (« Wulfrum Armor » / « Wulfrum armor », redirections du Fandom, pages
+    perdues, « X coverings »...) : TitleKey (08/12) rend les suggestions de recherche insensibles à la casse, les deux
+    s'y affichaient côte à côte. Seul un titre reste : la vraie page s'il y en a une ; entre deux redirections, la plus
+    utilisée (liens et paramètres de modèles : « station = Aquatic Hypercomputer Capsules »), puis celle dont la casse
+    suit celle de sa cible, puis celle qui a le moins de majuscules. Les liens vers les titres retirés sont réécrits vers
+    le titre gardé, avec le texte affiché d'origine. miraheze_sync.py ne supprime rien : les titres retirés sont listés dans
+    miraheze/case_removed.json pour être supprimés en ligne. Nombre de titres retirés."""
+    groups = {}
+    for title in out:
+        groups.setdefault(title.lower(), []).append(title)
+    # usages : liens, mais aussi paramètres de modèles ({{item|X}}, « station = X » des recettes)
+    candidates = [x for titles in groups.values() if len(titles) > 1 for x in titles]
+    uses = {}
+    if candidates:
+        # première lettre indifférente, comme dans MediaWiki (« [[spell tome]] » = Spell tome)
+        alternatives = (f"[{x[0].upper()}{x[0].lower()}]" + re.escape(x[1:]) for x in sorted(candidates, key=len, reverse=True))
+        used = re.compile(r"(\[\[|\||=)[ \t]*(" + "|".join(alternatives) + r")[ \t]*(\]\]|\||\}\}|\n|#)")
+        for text in out.values():
+            for m in used.finditer(text):
+                if m.group(1) == "|" and m.group(3) == "]]":
+                    continue  # texte affiché d'un lien ([[Spell tomes|spell tome]]), pas un usage du titre
+                uses[norm(m.group(2))] = uses.get(norm(m.group(2)), 0) + 1
+
+    def pattern(title):
+        return [w[:1].isupper() for w in re.split(r"[\s(]+", title) if w]
+
+    def score(title):
+        m = REDIRECT.match(out[title])
+        target = re.split(r"[#|]", m.group(1))[0].split(":")[-1] if m else ""
+        same = pattern(title)[1:] == pattern(target)[1:len(pattern(title))]
+        return (uses.get(title, 0), same, -sum(c.isupper() for c in title))
+
+    removed = {}
+    for titles in groups.values():
+        if len(titles) < 2:
+            continue
+        pages = [x for x in titles if not REDIRECT.match(out[x])]
+        if len(pages) > 1:
+            print("  homonymes à la casse près, deux vraies pages (gardées) :", pages)
+            continue
+        keep = pages[0] if pages else max(sorted(titles), key=score)
+        for x in titles:
+            if x != keep:
+                removed[x] = keep
+    for x in removed:
+        del out[x]
+
+    def relink(m):
+        target = norm(m.group(2))
+        if target not in removed:
+            return m.group(0)
+        label = m.group(5) or ("" if REDIRECT.match(m.string) else "|" + m.group(2).strip())
+        return "[[" + removed[target] + (m.group(4) or "") + label + "]]"
+
+    for title, text in out.items():
+        out[title] = CASE_LINK.sub(relink, text)
+    # modèles qui calculent leur lien ({{item}}, {{trl}}, recettes : {{tr|X|link=y}}) : le titre retiré renvoie au gardé
+    en = "-->{{{1}}}<!-- en, no need to translate"
+    if removed and en in out.get("Template:Tr", ""):
+        table = "|".join(f"{x}={k}" for x, k in sorted(removed.items()) if "=" not in x + k)
+        out["Template:Tr"] = out["Template:Tr"].replace(
+            en, "-->{{#if:{{{link|}}}|{{#switch:{{{1}}}|" + table + "|#default={{{1}}}}}|{{{1}}}}}<!-- en, no need to translate"
+            + " (link : titres retirés à la casse près, tools/miraheze_export.py)")
+    else:
+        print("  Template:Tr sans branche anglaise attendue : liens des modèles non redirigés")
+    json.dump(dict(sorted(removed.items())), open(os.path.join(OUT, "case_removed.json"), "w", encoding="utf-8"),
+              ensure_ascii=False, indent=0)
+    return len(removed)
 
 
 def fix_double_redirects(out):

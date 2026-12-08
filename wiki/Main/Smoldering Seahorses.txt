@@ -17,7 +17,7 @@
  |element1 = Fire
 }}
 
-The '''Smoldering Seahorses''' is a craftable [[Pre-Hardmode]] [[spell tome]]. It casts several flaming seahorses which home in onto enemies. If no enemies are close by, the seahorses will be effected by gravity, and will fall to the ground and disappear.
+The '''Smoldering Seahorses''' is a craftable [[Pre-Hardmode]] [[Spell tomes|spell tome]]. It casts several flaming seahorses which home in onto enemies. If no enemies are close by, the seahorses will be effected by gravity, and will fall to the ground and disappear.
 
 {{Modifier|magic}}
 

@@ -22,7 +22,7 @@
 | element3 = Electricity
 }}
 
-'''Technomagica''' is a craftable post-[[Purgatory Arbiter, Umbrus|umbrus]] [[spell tome]]. When used, casts fast flying electric arks that damage your enemies and iflict the Electrified debuff
+'''Technomagica''' is a craftable post-[[Purgatory Arbiter, Umbrus|umbrus]] [[Spell tomes|spell tome]]. When used, casts fast flying electric arks that damage your enemies and iflict the Electrified debuff
 
 == Crafting ==
 === Recipe ===

@@ -22,7 +22,7 @@
 | element3 = Machine
 }}
 
-The '''Toxic Wisdom''' is a  [[Hardmode]] [[spell tome]] that drops from the [[Plaguebringer Goliath]]. It fires poisonous hieroglyphs and wisps of [[Pigron]]s which inflict [[Plague]]. 
+The '''Toxic Wisdom''' is a  [[Hardmode]] [[Spell tomes|spell tome]] that drops from the [[Plaguebringer Goliath]]. It fires poisonous hieroglyphs and wisps of [[Pigron]]s which inflict [[Plague]]. 
 
 {{Modifier|magic}}
 

@@ -30,7 +30,7 @@
 }}
 }}
 
-The '''Burning Sea''' is a craftable [[Hardmode]] [[spell tome]] that, when used, automatically fires fast brimstone fireballs which are affected by gravity and bounce off of tiles. The fireballs can bounce 3 times and pierce 2 enemies, and each last 5 seconds before disappearing. Upon contact with water, the fireballs transform into 3 or 4 small homing flares which shoot upward at random angles, dealing 1.35x the weapon's damage and dissipate upon impact with tiles or enemies.
+The '''Burning Sea''' is a craftable [[Hardmode]] [[Spell tomes|spell tome]] that, when used, automatically fires fast brimstone fireballs which are affected by gravity and bounce off of tiles. The fireballs can bounce 3 times and pierce 2 enemies, and each last 5 seconds before disappearing. Upon contact with water, the fireballs transform into 3 or 4 small homing flares which shoot upward at random angles, dealing 1.35x the weapon's damage and dissipate upon impact with tiles or enemies.
 
 {{Modifier|magic}}
 

@@ -19,7 +19,7 @@
 | element1 = Poison
 }}
 
-The '''Biofusillade''' is a craftable Godseeker Mode [[spell tome]]. It rapidly shoots green laser projectiles that can pierce twice.
+The '''Biofusillade''' is a craftable Godseeker Mode [[Spell tomes|spell tome]]. It rapidly shoots green laser projectiles that can pierce twice.
 
 {{modifier|magicalt2}}
 

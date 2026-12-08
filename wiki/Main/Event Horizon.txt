@@ -24,7 +24,7 @@
 | proj2caption = Event Horizon Blackhole
 |element1=Magic|element2=dark}}
 [[File:Event Horizon (demo).gif|frame|right|The Event Horizon's homing and orbiting stars. Notice how the stars spawn black holes when contacting the [[Target Dummy|Target Dummies]] and the [[Super Dummy]].]]
-The '''Event Horizon''' is a craftable Godseeker Mode [[spell tome]] that is the direct upgrade to the [[Relic of Ruin]]. It fires a ring of stars around the player that orbit their location at the time it was used, and home in on nearby enemies. If no enemies are nearby, the stars expand outwards, go back inwards again and finally drift off. Upon contact with enemies, they transform into lingering black holes with half damage and infinite piercing, rapidly dealing damage while stationary before dissipating after 1.5 seconds.
+The '''Event Horizon''' is a craftable Godseeker Mode [[Spell tomes|spell tome]] that is the direct upgrade to the [[Relic of Ruin]]. It fires a ring of stars around the player that orbit their location at the time it was used, and home in on nearby enemies. If no enemies are nearby, the stars expand outwards, go back inwards again and finally drift off. Upon contact with enemies, they transform into lingering black holes with half damage and infinite piercing, rapidly dealing damage while stationary before dissipating after 1.5 seconds.
 
 {{Modifier|magic}}
 

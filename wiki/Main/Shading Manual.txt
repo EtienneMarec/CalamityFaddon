@@ -30,7 +30,7 @@
 | projcaption = Orb
 }}
 
-'''Shading Manual''' is a craftable post-[[Purgatory Arbiter, Umbrus|umbrus]] [[spell tome]]. When used, it creates an orbitting circle that shoots beams at your enemies, it completes a full orbit every 2 seconds and needs to be reloaded. This Weapon should be used together with other weapons.
+'''Shading Manual''' is a craftable post-[[Purgatory Arbiter, Umbrus|umbrus]] [[Spell tomes|spell tome]]. When used, it creates an orbitting circle that shoots beams at your enemies, it completes a full orbit every 2 seconds and needs to be reloaded. This Weapon should be used together with other weapons.
 
 == Crafting ==
 === Recipe ===

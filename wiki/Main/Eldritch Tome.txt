@@ -21,7 +21,7 @@
 }}
 }}
 
-The '''Eldritch Tome''' is a [[Pre-Hardmode]] [[spell tome]] that drops from [[The Slime God]]. When used, it fires three red tendrils which bend in random directions, similarly to the [[Shadowflame Hex Doll]]. It is the [[Crimson]] counterpart to the [[Abyssal Tome]].
+The '''Eldritch Tome''' is a [[Pre-Hardmode]] [[Spell tomes|spell tome]] that drops from [[The Slime God]]. When used, it fires three red tendrils which bend in random directions, similarly to the [[Shadowflame Hex Doll]]. It is the [[Crimson]] counterpart to the [[Abyssal Tome]].
 
 {{Modifier|magic}}
 

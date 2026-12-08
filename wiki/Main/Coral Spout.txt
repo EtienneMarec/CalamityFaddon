@@ -16,7 +16,7 @@
 | element1 = Water
 }}
 
-The '''Coral Spout''' is a craftable [[Pre-Hardmode]] [[spell tome]]. It fires relatively large balls of coral that lay on the ground and damage enemies in a similar fashion to [[Spiky Ball]]s. These balls of coral will almost immediately halt all horizontal movement after being fired. They can attain large amounts of vertical speed, though, allowing the player to shoot at things above them.
+The '''Coral Spout''' is a craftable [[Pre-Hardmode]] [[Spell tomes|spell tome]]. It fires relatively large balls of coral that lay on the ground and damage enemies in a similar fashion to [[Spiky Ball]]s. These balls of coral will almost immediately halt all horizontal movement after being fired. They can attain large amounts of vertical speed, though, allowing the player to shoot at things above them.
 
 {{Modifier|magiclow}}
 

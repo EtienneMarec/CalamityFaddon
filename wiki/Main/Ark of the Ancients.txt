@@ -20,7 +20,7 @@
 | element1 = Magic
 | element2 = Slash
 }}
-{{distinguish|Wrath of the Ancients|a [[Hardmode]] [[spell tome]]}}
+{{distinguish|Wrath of the Ancients|a [[Hardmode]] [[Spell tomes|spell tome]]}}
 
 The '''Ark of the Ancients''' is a craftable [[Hardmode]] [[broadsword]] that autoswings. It is a direct upgrade to the [[Fractured Ark]]. Unlike most broadswords, it uses a custom swing animation and performs a simple combo of a downwards slash followed by an upwards one that shoots an arc of three homing ancient stars, which deal 40% of the weapon's base damage. 
 

@@ -22,7 +22,7 @@
 | element2 = Fire
 }}
 
-The '''Tome of Fates''' is a craftable [[Hardmode]] [[spell tome]]. It acts like the [[Shadowflame Hex Doll]], firing curving 'tentacles' at a close range. It has a 14.29% chance to fire a brimstone tentacle instead that deals 150% damage.
+The '''Tome of Fates''' is a craftable [[Hardmode]] [[Spell tomes|spell tome]]. It acts like the [[Shadowflame Hex Doll]], firing curving 'tentacles' at a close range. It has a 14.29% chance to fire a brimstone tentacle instead that deals 150% damage.
 
 {{Modifier|magic}}
 

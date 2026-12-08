@@ -17,7 +17,7 @@
 | element1 = Water
 }}
 
-The Waywasher is a [[Pre-Hardmode]] [[spell tome]] sold by the [[Sea King]] NPC. The spell tome rapidly fires water bolts within a small spread that pierce once before being destroyed.
+The Waywasher is a [[Pre-Hardmode]] [[Spell tomes|spell tome]] sold by the [[Sea King]] NPC. The spell tome rapidly fires water bolts within a small spread that pierce once before being destroyed.
 
 {{Modifier|magiclow}}
 

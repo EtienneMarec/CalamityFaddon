@@ -267,7 +267,7 @@ The Calamity Mod currently adds 50 new '''Music Boxes''' into the game, should i
 
 == See also ==
 *[[Music]]
-*[[Music Box]]es on the vanilla wiki
+*[[tgc:Music Boxes|Music Boxes]] on the vanilla wiki
 
 {{Master Template Tiles
 |show-main = yes

@@ -331,7 +331,7 @@ The '''1.4.2.102''' update retiered [[Astrum Deus]] from post-[[Plantera]] to po
 **Now uses [[Raider's Talisman]] and [[Rogue Emblem]] in its recipe and inherits their effects.
 *Plague Hive now randomly adds 20-30 damage to all player bees instead of 10-20 if the player is using [[The Swarmer]], [[Plague Keeper]], or [[Plaguenade]]s and 70-100 with other items.
 *Nerfed [[Rampart of Deities]]' armor penetration boost from 50 to 25, and it now inherits the Charm of Myths effect instead of the Celestial Cuffs effect.
-*[[Sigil of Calamitas]] is now crafted with and inherits the effects of Celestial Cuffs instead of Charm of Myths, and replaced the [[Spell Tome]] in its recipe with 2 Chaotic Bars.
+*[[Sigil of Calamitas]] is now crafted with and inherits the effects of Celestial Cuffs instead of Charm of Myths, and replaced the [[tgc:Spell Tome|Spell Tome]] in its recipe with 2 Chaotic Bars.
 
 ==== Weapons ====
 *Decreased the summon damage nerf from -40% to -25%.

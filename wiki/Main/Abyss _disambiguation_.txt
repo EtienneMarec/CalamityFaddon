@@ -11,7 +11,7 @@
 *{{Item|Abyssal Diving Suit}}, a Godseeker Mode covering that allows for deeper exploration of the Abyss.
 *{{Item|Abyssal Crate}}, a [[crate]] which contains items obtainable from the Abyss and Sulphurous Sea.
 *{{Item|Abyssal Treasure}}, a [[grab bag]] found by breaking [[Pot]]s in the Abyss.
-*{{Item|Abyssal Tome}}, a Pre-Hardmode [[spell tome]].
+*{{Item|Abyssal Tome}}, a Pre-Hardmode [[Spell tomes|spell tome]].
 *{{Item|Abyssal Warhammer}}, a Hardmode [[hammer]].
 *{{Item|Abyss Shocker}}, a pre-Hardmode [[magic gun]].
 *{{Item|Abyss Blade}}, a Hardmode [[broadsword]].

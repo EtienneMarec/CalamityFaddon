@@ -20,7 +20,7 @@
 | element2 = Cold
 | element3 = Wind
 }}
-The '''Aero Bolt''' is a craftable [[Hardmode]] [[spell tome]]. It fires a slow-moving ball of air that can be autofired. The projectile travels in a straight line, emits a bit of light, is unaffected by gravity, can pierce through 3 enemies and can bounce off 3 walls.
+The '''Aero Bolt''' is a craftable [[Hardmode]] [[Spell tomes|spell tome]]. It fires a slow-moving ball of air that can be autofired. The projectile travels in a straight line, emits a bit of light, is unaffected by gravity, can pierce through 3 enemies and can bounce off 3 walls.
 
 {{Modifier|magic}}
 

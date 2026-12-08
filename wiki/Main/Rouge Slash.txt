@@ -24,7 +24,7 @@
 }}
 }}
 
-The '''Rouge Slash''' is a Godseeker Mode [[spell tome]] dropped by [[The Dragonfolly]]. It fires three curved projectiles out from the player, which each vary in their size and speed and will pass through blocks. The projectiles will each pierce an enemy one time and will disappear upon contact with a second.
+The '''Rouge Slash''' is a Godseeker Mode [[Spell tomes|spell tome]] dropped by [[The Dragonfolly]]. It fires three curved projectiles out from the player, which each vary in their size and speed and will pass through blocks. The projectiles will each pierce an enemy one time and will disappear upon contact with a second.
 
 {{Modifier|magic}}
 

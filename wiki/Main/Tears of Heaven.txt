@@ -24,7 +24,7 @@
 }}
 [[File:Tears of Heaven (demo).gif|frame|right|The Tears of Heaven attacking [[Super Dummy|Super Dummies]] through tiles.]]
 
-The '''Tears of Heaven''' is a craftable [[Hardmode]] [[spell tome]] that autofires two slow-moving balls of heavenly light that inflict the [[Holy Flames]] [[debuff]]. The projectiles spread out randomly, travel through walls, and accelerate significantly to home onto enemies.
+The '''Tears of Heaven''' is a craftable [[Hardmode]] [[Spell tomes|spell tome]] that autofires two slow-moving balls of heavenly light that inflict the [[Holy Flames]] [[debuff]]. The projectiles spread out randomly, travel through walls, and accelerate significantly to home onto enemies.
 
 {{Modifier|magic}}
 

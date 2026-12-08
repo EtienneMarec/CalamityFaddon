@@ -21,7 +21,7 @@
 }}
 [[File:Primordial Ancient (demo).gif|frame|right|The Primordial Ancient being used in the air and then against [[Target Dummy|Target Dummies]], both times passing through a wall of tiles.]]
 
-The '''Primordial Ancient''' is a craftable Godseeker Mode [[spell tome]]. As a direct upgrade to the [[Primordial Earth]], it fires large blasts of dust at an incredibly high velocity and rate, and to a relatively far distance. The dust blasts can pass through tiles and will pierce five enemies before bursting upon hitting the sixth.
+The '''Primordial Ancient''' is a craftable Godseeker Mode [[Spell tomes|spell tome]]. As a direct upgrade to the [[Primordial Earth]], it fires large blasts of dust at an incredibly high velocity and rate, and to a relatively far distance. The dust blasts can pass through tiles and will pierce five enemies before bursting upon hitting the sixth.
 
 {{Modifier|magic}}
 

@@ -22,7 +22,7 @@
 | element3 = Dark
 }}
 
-'''Waterfrosia''' is a craftable post-[[Purgatory Arbiter, Umbrus|umbrus]] [[spell tome]]. When used, it creates rain projectiles that fall from the sky, the projectiles curve around and go up right before hitting the ground, the projectiles dissapear once they hit the roof.
+'''Waterfrosia''' is a craftable post-[[Purgatory Arbiter, Umbrus|umbrus]] [[Spell tomes|spell tome]]. When used, it creates rain projectiles that fall from the sky, the projectiles curve around and go up right before hitting the ground, the projectiles dissapear once they hit the roof.
 
 == Crafting ==
 === Recipe ===
