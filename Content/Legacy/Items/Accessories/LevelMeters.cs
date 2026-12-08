@@ -31,6 +31,9 @@ namespace CalamityFandom.Content.Legacy.Items.Accessories
 
         public override void ModifyTooltips(List<TooltipLine> tooltips)
         {
+            // En vente (Goblin Tinkerer) : pas de niveau ni de bonus, sinon l'acheter ne servirait à rien (retour du 07/12)
+            if (Item.isAShopItem)
+                return;
             var prof = Main.LocalPlayer.GetModPlayer<ProficiencyPlayer>();
             int level = prof.Level[(int)Class], value = prof.Value[(int)Class];
             int next = level < ProficiencyData.Levels.Length ? ProficiencyData.Levels[level].Required : -1;

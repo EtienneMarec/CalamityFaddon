@@ -811,7 +811,7 @@ The '''1.4.2.001''' update introduced the [[Sunken Sea]] biome, along with vario
 *The player now gains increased life regeneration while in warm [[Water]].
 
 === Resprites ===
-*Resprited [[???]], [[Amber Crawler]], [[Amethyst Crawler]], [[BOHLDOHR]], [[Crystal Crawler]], [[Diamond Crawler]], [[Emerald Crawler]], [[Pestilent Slime]], [[Ruby Crawler]], [[Sand Tortoise]], [[Sapphire Crawler]], [[Siren]]<!---Also lost alt blue skin--->, [[Siren Clone]], [[Topaz Crawler]], and [[Viruling]]. 
+*Resprited [[???]], [[Amber Crawler]], [[Amethyst Crawler]], [[Bohldohr]], [[Crystal Crawler]], [[Diamond Crawler]], [[Emerald Crawler]], [[Pestilent Slime]], [[Ruby Crawler]], [[Sand Tortoise]], [[Sapphire Crawler]], [[Siren]]<!---Also lost alt blue skin--->, [[Siren Clone]], [[Topaz Crawler]], and [[Viruling]]. 
 *Resprited [[Chaotic Bar]], [[Ectoblood]], and [[Gypsy Powder]].
 *Resprited [[Ancient Shiv]], [[Astral Scythe]], [[Atlantis]], Celestus, [[Chaotrix]], [[Clock Gatlignum]], [[Crystalline]], [[Cursed Capper]], Deathhail Staff, Deathwind, [[Eidolon Staff]], [[Elephant Killer]], Eradicator, [[Excalibur Shortsword]], [[Exsanguination Lance]], [[Flame Scythe]], [[Flarewing Bow]], [[Forbidden Sun]], [[Greatbow of Turmoil]], [[Hellfire Flamberge]], [[Hellkite]], [[Helstorm]], [[Lightning Hawk]], [[Lunic Eye]], [[Magnum]], [[Meowthrower]], [[Nebulash]], The Obliterator, [[Plasma Rod]], [[Scourge of the Cosmos]], [[Soul Harvester]], [[Spectre Rifle]], Staff of the Mechworm, [[Star Cannon EX]], Svantechnical, [[True Excalibur Shortsword]], and [[Yharim's Crystal]].
 *Resprited Grenade Shells.

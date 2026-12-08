@@ -477,7 +477,7 @@ The '''1.3.2.001''' update contained a large amount of balance changes to the mo
 *Nerfed [[Astral Slime]]'s health from {{dv|350|591}} to {{dv|150|300}}, contact damage from {{dv|90|152}} to {{dv|40|80}}, and its laser damage from {{dv|18-20|36-40|0|54-60}} to {{dv|13-15|26-30|0|39-45}}.
 *Nerfed [[Blighted Eye]]'s health from {{dv|200|400}} to {{dv|120|240}}, and damage from {{dv|52|104}} to {{dv|32|64}}.
 *Nerfed [[Bloom Slime]]'s health from {{dv|3000|6000}} to {{dv|1000|2000}}, and damage from {{dv|150|300}} to {{dv|80|160}}.
-*Nerfed [[BOHLDOHR]]'s base health from {{dv|600|1200}} to {{dv|300|600}}, and damage from {{dv|250|500}} to {{dv|150|300}}.
+*Nerfed [[Bohldohr]]'s base health from {{dv|600|1200}} to {{dv|300|600}}, and damage from {{dv|250|500}} to {{dv|150|300}}.
 *Nerfed [[Box Jellyfish]]'s health from {{dv|150|300}} to {{dv|85|170}}, and damage from {{dv|40|80}} to {{dv|22|44}}.
 *Nerfed [[Calamity Eye]]'s health from {{dv|250|500}} to {{dv|140|280}}, and damage from {{dv|72|144}} to {{dv|40|80}}.
 *Nerfed [[Catfish]]'s health from {{dv|400|800}} to {{dv|200|400}}, and damage from {{dv|60|120}} to {{dv|30|60}}.

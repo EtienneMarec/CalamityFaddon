@@ -6258,6 +6258,24 @@ dans un monde Crimson (pages).
   8, recul 6,5, rareté 15, War Cleave 5 s ; chaque ennemi tué fait tomber 3 lames rouges du ciel (à 10 blocs au-dessus,
   tête chercheuse 700 px, moitié des dégâts, War Cleave). Image : Iron Shortsword du jeu teintée rouge sang au dessin
   (pas de sprite). Page créée dans `wiki/` (`{{mode}}`).
+- **[validé 08/12]** Retour de tests du 07/12 :
+  - **[technique]** Sprites du wiki de nos objets : `TextureOverrides` cherchait d'abord un objet de Calamity par
+    `ModContent.TryFind`, qui suit les `[LegacyName]` ; la Flask of Brimstone (« CalamitasBrew ») et 11 objets de Calamity
+    qui remplacent nos portages (Star Shower pour Starfall, Thread of Eradication pour Deathwind...) prenaient l'image du
+    wiki de nos objets. Nom de classe exact exigé.
+  - **[validé]** Microcell Cut : icône agrandie x2 (60×80, image faite à la main dans `Assets/Overrides/Items/`, qui
+    passe avant l'image générée) ; l'estoc garde l'image du wiki (30×40).
+  - **[validé]** Level Meters et Stat Meter de Calamity : en vente (`Item.isAShopItem`), l'infobulle ne montre ni niveau,
+    ni bonus, ni statistiques (`Common/Shops/StatMeterShopTooltip.cs`).
+  - **[validé]** Metabolic Converter retiré du sac de Crabulon (ajouté dans notre page Treasure Bag en attendant The
+    Inventors, qui existent) ; la page de l'objet lie [[The Inventors]] (le Fandom écrivait `[[Crabulon|The Inventors]]`).
+  - Éléments d'armure (question de l'utilisateur) : les attaques d'un ennemi ont pour éléments ceux auxquels il résiste
+    ([choix] du 31/10) ; pour chacun, x0,5 si l'ensemble y résiste, x2 s'il y est vulnérable ; produit, borné entre
+    x0,25 et x4. Une résistance et une vulnérabilité s'annulent (x1) ; deux résistances : x0,25 ; deux vulnérabilités : x4.
+  - Recherche du wiki : liens à l'ancienne casse corrigés (`[[BOHLDOHR]]` -> `[[Bohldohr]]`, `[[Hive (Enemy)|...]]`),
+    les redirections que l'export créait pour eux sont supprimées en ligne. « Gel Armor » reste (nom du plastron).
+    Suggestions sensibles à la casse après la première lettre (recherche de base de MediaWiki) : TitleKey (ManageWiki,
+    Extensions) les rendrait insensibles ; CirrusSearch demande un steward de Miraheze.
 - **[technique 07/12]** `build.txt` : `terraria_sprites/`, `fandom_commons_sprites/` et `fandom_sprites_case/` ajoutés à
   `buildIgnore`. Les images du wiki partaient dans le `.tmod` (38 Mo, 2164 avertissements « unknown image type », un
   empaquetage de plusieurs heures) ; il fait maintenant 7,8 Mo et se construit en 17 s.

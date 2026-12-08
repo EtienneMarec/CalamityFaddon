@@ -165,7 +165,7 @@ The '''1.2.1.001''' update overhauled the [[Supreme Calamitas]] fight and added 
 
 === Enemies ===
 *All enemies and most bosses can no longer drop legendary weapons.
-*Buffed [[BOHLDOHR]]'s damage from {{dv|120|204}} to {{dv|300|510}}.
+*Buffed [[Bohldohr]]'s damage from {{dv|120|204}} to {{dv|300|510}}.
 *[[Ice Golem]] frost beams now inflict Glacial State.
 *Reworked Plaguebringer Shade:
 **Renamed to [[Plaguebringer]].

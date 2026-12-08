@@ -18,7 +18,7 @@ The '''1.1.7.5''' update added two new bosses known as [[Brimstone Elemental]], 
 
 == Changes ==
 === Bosses and Enemies ===
-*[[???]], [[Amber Crawler]]s, [[Blighted Eye]]s, [[BOHLDOHR]]s, [[Calamitas]], [[Calamity Eye]]s, [[Cloud Elemental]]s, [[Crimulan Blight Slime]]s, [[Cryogen]], [[Crystal Crawler]]s, [[Desert Scourge]], [[Ebonian Blight Slime]]s, [[The Hive Mind]], [[Ice Clasper]]s, [[Perforator Cyst]]s, [[The Perforators]], [[Pitbull]]s, [[Plague Charger]]s, [[The Plaguebringer Goliath]], [[Sand Tortoise]]s, [[Scorn Eater]]s, [[Shockstorm Shuttle]]s, [[Stormlion]]s, and [[Ungodly Serpent]]s no longer spawn if the player is near a Celestial Pillar.
+*[[???]], [[Amber Crawler]]s, [[Blighted Eye]]s, [[Bohldohr]]s, [[Calamitas]], [[Calamity Eye]]s, [[Cloud Elemental]]s, [[Crimulan Blight Slime]]s, [[Cryogen]], [[Crystal Crawler]]s, [[Desert Scourge]], [[Ebonian Blight Slime]]s, [[The Hive Mind]], [[Ice Clasper]]s, [[Perforator Cyst]]s, [[The Perforators]], [[Pitbull]]s, [[Plague Charger]]s, [[The Plaguebringer Goliath]], [[Sand Tortoise]]s, [[Scorn Eater]]s, [[Shockstorm Shuttle]]s, [[Stormlion]]s, and [[Ungodly Serpent]]s no longer spawn if the player is near a Celestial Pillar.
 *???, Cloud Elementals, [[Earth Elemental]]s, and Perforator Cysts can now be detected by the [[Lifeform Analyzer]].
 *Calamitas now drops {{dv|1-2|1-3}} [[Blighted Lens]]es instead of {{dv|1|1-2}}.
 *The [[Expert Mode]] [[The Destroyer|Destroyer]] now makes all non-minion projectiles pierce 3 times at most instead of taking reduced damage based on how many times a projectile pierces.

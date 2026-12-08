@@ -351,7 +351,8 @@ namespace CalamityFandom.Common.Debug
                 Expect(false, "Aero Slime introuvable");
 
             Expect(ElementData.ItemElements.Count > 600, $"objets avec éléments : {ElementData.ItemElements.Count}");
-            // Metabolic Converter (31/10) : trouvable, dans le sac de Crabulon (page Treasure Bag) dans tous les modes
+            // Metabolic Converter (31/10) : trouvable ; dans le sac de The Inventors seulement depuis le 07/12 (plus dans celui de
+            // Crabulon, qui le remplaçait en attendant ce boss)
             int converter = WikiRecipes.ResolveItem("Metabolic Converter");
             Expect(converter > 0 && ItemLoader.GetItem(converter)?.Mod == Mod, "Metabolic Converter créé");
             if (ModContent.TryFind<ModItem>("CalamityMod", "CrabulonBag", out var crabBag))
@@ -359,7 +360,13 @@ namespace CalamityFandom.Common.Debug
                 var crabRates = new List<DropRateInfo>();
                 foreach (var r in Main.ItemDropsDB.GetRulesForItemID(crabBag.Type))
                     r.ReportDroprates(crabRates, new DropRateInfoChainFeed(1f));
-                Expect(crabRates.Any(r => r.itemId == converter), "le sac de Crabulon contient le Metabolic Converter");
+                Expect(!crabRates.Any(r => r.itemId == converter), "le sac de Crabulon ne contient plus le Metabolic Converter");
+            }
+            {
+                var bagRates = new List<DropRateInfo>();
+                foreach (var r in Main.ItemDropsDB.GetRulesForItemID(ModContent.ItemType<Content.NPCs.Inventors.InventorsBag>()))
+                    r.ReportDroprates(bagRates, new DropRateInfoChainFeed(1f));
+                Expect(bagRates.Any(r => r.itemId == converter), "le sac de The Inventors contient le Metabolic Converter");
             }
             // Taming (31/10) : 42 boss avec leur méthode, PNJ résolus, projectiles des méthodes trouvés
             var tames = Common.Taming.TamingSystem.Entries;

@@ -6,6 +6,45 @@ détail » de `docs/TESTS.md`).
 
 ---
 
+## Retour du 07/12 (validé le 08/12)
+
+- [x] (07/12) **Objets de lore** : nom et texte (Maj) du tableau « Lore items » — Lot du 07/12 : `/wikigive The Eater of
+      Ireland, The Destroyer of Ireland, Crabulon, King Slime, Awakening`. Attendu : Eater of Worlds renommé « The Eater
+      of Ireland » (texte du tableau), Destroyer « The Destroyer of Ireland » (texte « Paisley »), Crabulon « A crab
+      and its mushrooms, a love story... », Awakening présent en Full Fandom (texte du tableau). Recettes des deux
+      objets renommés toujours là (recherche par l'objet dans le guide).
+- [x] (07/12) **Archangel Greaves** : recette 3 Divine Bar + 1 Profaned Core à l'Ancient Manipulator (faute de frappe du
+      wiki corrigée : la Profaned Core manquait) — `/wikigive Divine Bar, Profaned Core`
+- [x] (07/12) **Bohldohr, Hive (enemy), Gel armor** : titres du wiki corrigés (les données y étaient rangées sous
+      « BOHLDOHR », « Hive (Enemy) », « Gel Armor ») ; rien ne doit changer en jeu : butin de Bohldohr (Lihzahrd Brick),
+      éléments, armure Gel (`/wikispawn Bohldohr`)
+- [x] (04/12) **Le mod se charge à nouveau** : deux classes en double l'en empêchaient (XB-∞ Hekate codée deux fois ;
+      rayon de l'Ogsculian Burrower) ; Mirage Mallah : les Medjed ont leur image (elle était introuvable)
+- [x] (03/12) **Sprites du wiki** (tous les modes), lot : `/wikigive Purified Jam, Calamitas' Brew, Astral Blade, Shadowdrop Staff`
+      puis `/wikigive Corrupted Crusher Blade, Crimson Crusher Blade, Star Cannon EX` : icônes identiques à celles du wiki
+- [x] (03/12) **Jauge de Shortstrike** : par défaut à la hauteur de la rage (Stamina Meter juste en dessous) ; une position
+      déplacée à la main est gardée
+- [x] (30/10) **Microcell Cut** (créée, sans recette : station Aquatic Hypercomputer pas encore faite) : un ennemi tué
+      libère 3 étoiles à tête chercheuse (Ancient Astral Blight : particules jaunes et violettes, -52 PV/s) ; rareté C4
+      violette ; Shortflurry : une étoile astrale par coup. Retour du 30/10 : sprite trop petit → image du wiki à sa
+      taille d'origine (30×40, comme la Disease)
+- [x] (31/10, phase 2) **Éléments des armures** : avec l'ensemble Victide complet (résiste à Water, Fire, Slash ;
+      vulnérable à Unholy, Cold, Poison), un ennemi qui résiste au feu (Impious Immolator...) fait moitié moins de dégâts,
+      un ennemi de glace le double ; une pièce seule ne change rien. Idem Aerospec, Desert Prowler, Statigel, Wulfrum...
+- [x] (31/10, phase 2) **Wind** : un ennemi projeté par une arme de vent prend un second chiffre de dégâts en retombant au
+      sol (petit nuage), plus gros après une longue chute ; rien sur les boss ni les ennemis volants
+- [x] (31/10, phase 2) **Proficiency** : le Goblin Tinkerer vend 5 Level Meters (5 or) ; taper des ennemis fait monter la
+      proficiency de la classe (une fois toutes les 2 s, plus vite avec la Level Meter) ; au niveau 1 (100 points),
+      message « ... proficiency level up! » et feu d'artifice ; l'infobulle de la Level Meter montre niveau et bonus ;
+      les mannequins ne comptent pas ; la proficiency reste après avoir quitté et relancé le personnage
+- [x] (31/10, phase 2) **Spy (Full Fandom)** : avec une armure Spy, la jauge de discrétion pleine donne +67 % de dégâts
+      Spy (+25 % à moitié de jauge, 0,5 % par point) ; les ennemis ciblent moins le joueur discret.
+      En Calamity++, bonus de discrétion habituel de Calamity
+- [x] (31/10, phase 2) **Metabolic Converter (Revengeance, les deux modes)** : nouveau personnage sans converter → pas de
+      jauges de Rage ni d'Adrenaline ; utiliser le converter (sac de Crabulon) les débloque, définitivement pour ce
+      personnage ; pareil en Calamity++ (validé 31/10)
+      Réponse sur les éléments d'armure : voir `docs/decisions.md` (produit par élément, borné à ×0,25 / ×4).
+
 ## Portages : à tester en détail (validés le 03/12)
 
 **Classes de Calamity refaites depuis** (`python tools/legacy_risks.py`, liste complète dans `reports/legacy_risks.md`) :

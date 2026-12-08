@@ -77,7 +77,7 @@ Two [[bosses]], [[Astrum Aureus]] and [[Astrum Deus]], can be summoned in this b
 :'''From [[Hadarian]]s:'''
 ::{{item|Hadarian Membrane|size=15px}}
 
-:'''From [[Hive (Enemy)|Hives]]:'''
+:'''From [[Hive (enemy)|Hives]]:'''
 ::{{item|Hive Pod|size=27px}}
 
 :'''From [[Mantis]]es:'''

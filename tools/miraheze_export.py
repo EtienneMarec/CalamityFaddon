@@ -43,6 +43,7 @@ CASE_SPRITES = os.path.join(ROOT, "fandom_sprites_case")  # idem : homonymes à 
 COMMONS_SPRITES = os.path.join(ROOT, "fandom_commons_sprites")  # idem : dépôt commun de Fandom (Icon-stub.png...)
 FILE_REDIRECTS = os.path.join(ROOT, "fandom_dump_extra", "file_redirects.json")
 LOST_PAGES = os.path.join(ROOT, "fandom_dump_extra", "lost_pages.json")
+CASE_FIXED = {"BOHLDOHR", "Hive (Enemy)", "Gel Armor"}  # voir plus bas (pages perdues)
 
 FANDOM = "https://calamitymod.fandom.com/wiki/"
 OLD_PROJECT = "Calamity Mod Wiki"
@@ -482,7 +483,9 @@ def build():
         lower = {t.lower(): t for t in out if not REDIRECT.match(out[t])}
         n = 0
         for t, text in json.load(open(LOST_PAGES, encoding="utf-8")).items():
-            if t in out:
+            # titres dont la casse a été corrigée dans wiki/ (07/12) : l'ancien doublonnait les suggestions de recherche
+            # (retour du 08/12) ; aucun lien ne l'utilise plus
+            if t in out or t in CASE_FIXED:
                 continue
             if t.lower() in lower:
                 out[t] = "#REDIRECT [[" + lower[t.lower()] + "]]"

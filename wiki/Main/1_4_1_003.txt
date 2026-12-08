@@ -87,7 +87,7 @@ The '''1.4.1.003''' update cleaned up most [[item]] [[rarity|rarities]] and sell
 | {{gc|1}}
 | {{sc|50}}
 |-
-| [[BOHLDOHR]]
+| [[Bohldohr]]
 | {{gc|3}}
 | {{sc|10}}
 |-

@@ -12,12 +12,12 @@
 }}
 |{{item drops infobox
 | boxwidth = 31em
-| [[BOHLDOHR]] (After defeating [[Supreme Calamitas]])|1|100%
+| [[Bohldohr]] (After defeating [[Supreme Calamitas]])|1|100%
 }}
 }}
 {{dablink|NO redirects here. For the removed [[debuff]], see [[NO U]].}}
 
-'''SYNTAX ERROR''' was a Godseeker Mode item that was originally used to [[Summoning items|summon]] [[THE LORDE]]. It was dropped by [[BOHLDOHR]]s in the [[Jungle Temple]] after [[Supreme Calamitas]] had been defeated.
+'''SYNTAX ERROR''' was a Godseeker Mode item that was originally used to [[Summoning items|summon]] [[THE LORDE]]. It was dropped by [[Bohldohr]]s in the [[Jungle Temple]] after [[Supreme Calamitas]] had been defeated.
 
 THE LORDE was removed from the mod, and this item proceded to do nothing up until its own removal from the mod.
 

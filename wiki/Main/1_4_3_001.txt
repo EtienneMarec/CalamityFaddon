@@ -1078,7 +1078,7 @@ The '''1.4.3.001''' (or '''1.4.3.1''') update added numerous equipment, especial
 
 === Renames ===
 *Renamed BOHLDOHR to [[Bohldohr]].
-*Renamed BOHLDOHR Banner to [[Bohldohr Banner]].
+*Renamed BOHLDOHR Banner to [[BOHLDOHR Banner]].
 *Renamed Defensive Guardian to [[The Profaned Soul]].
 *Renamed "[[Fetid Essence|Fetid]] or [[Bloodletting Essence]]" recipe group to "[[Any Evil Essence]]".
 *Renamed Stratus Bricks to [[Stratus Brick]].

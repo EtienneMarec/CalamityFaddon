@@ -355,7 +355,7 @@ The '''1.4.2.106''' update added a variety of new [[weapons]] and [[coverings]] 
 *Nerfed [[Aquatic Aberration]]'s defense from 18 to 14.
 *Nerfed [[Blighted Eye]]'s defense from 18 to 8.
 *Nerfed [[Bloom Slime]]'s defense from 50 to 25.
-*Nerfed [[BOHLDOHR]]'s defense from 28 to 18.
+*Nerfed [[Bohldohr]]'s defense from 28 to 18.
 *Nerfed [[Calamity Eye]]'s defense from 24 to 12.
 *Nerfed [[Charred Slime]]'s defense from 20 to 10.
 *Nerfed [[Cloud Elemental]]'s defense from 40 to 18.

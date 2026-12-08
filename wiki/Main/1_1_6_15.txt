@@ -9,7 +9,7 @@ The '''1.1.6.15''' update added a new duo of bosses known as [[Siren Lure and Le
 
 == Additions ==
 *Added [[The Leviathan]] and [[Siren Lure]].
-*Added [[???]], [[Aquatic Aberration]], [[BOHLDOHR]], and [[Parasea]].
+*Added [[???]], [[Aquatic Aberration]], [[Bohldohr]], and [[Parasea]].
 *Added [[Astral Blaster]], [[Atlantis]], [[Brackish Flask]], [[Brimlash]], [[Dragon Rage]], [[Flarefrost Blade]], [[Grax]], [[Greentide]], [[Leviatitan]], [[Lure of Enthrallment]], [[Profaned Trident]], [[Shroomer]], [[Siren's Song]], and [[Titanium Railgun]].
 *Added [[Alchemical Flask]], [[Enchanted Pearl]], and [[Leviathan Ambergris]].
 *Added [[Leviathan Mask]].

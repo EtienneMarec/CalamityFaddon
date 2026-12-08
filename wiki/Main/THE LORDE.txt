@@ -24,7 +24,7 @@
 Due to its unusual properties, it is considered the most difficult [[boss|Superboss]] in the Calamity Mod.
 
 == Summoning ==
-It was summoned by using [[NO]], which was dropped by [[BOHLDOHR]]s in the [[Jungle Temple]] after [[Supreme Calamitas]] had been defeated.
+It was summoned by using [[NO]], which was dropped by [[Bohldohr]]s in the [[Jungle Temple]] after [[Supreme Calamitas]] had been defeated.
 
 == Behavior ==
 The boss may use a different AI in every frame. This means it can potentially boss minions, or even despawn immediately depending on the AI in question.

@@ -49,7 +49,7 @@ The '''1.2.3.008''' update added a new boss known as [[THE LORDE]] and made some
 *Now inflicts NO U in [[Death Mode]].
 
 === [[Enemies]] ===
-*[[BOHLDOHR]]s now spawn 2x more often and can now drop NO.
+*[[Bohldohr]]s now spawn 2x more often and can now drop NO.
 *Buffed [[Parasea]]'s health from {{dv|500|700}} to {{dv|1000|1400}}, and its damage from {{dv|60|84|105|126}} to {{dv|90|126|157|189}}.
 
 === Items ===

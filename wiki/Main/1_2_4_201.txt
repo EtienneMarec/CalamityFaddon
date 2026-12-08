@@ -166,7 +166,7 @@ The '''1.2.4.201''' update added the [[Evil Island]] and [[Ice Tomb]] structures
 *Buffed [[Armored Digger]]'s health from {{dv|4000|6000}} to {{dv|4000|8000}}, but nerfed its head damage from {{dv|100|170}} to {{dv|70|140}}.
 *Changed [[Blighted Eye]]'s health from {{dv|250|300}} to {{dv|200|400}}, and buffed its damage from {{dv|52|67}} to {{dv|52|104}}.
 *Nerfed [[Bloom Slime]]'s health from {{dv|5000|7500}} to {{dv|3000|6000}}, and its damage from {{dv|215|322}} to {{dv|150|300}}.
-*Changed [[BOHLDOHR]]'s health from {{dv|750|900}} to {{dv|600|1200}}, and nerfed its damage from {{dv|300|510}} to {{dv|250|500}}.
+*Changed [[Bohldohr]]'s health from {{dv|750|900}} to {{dv|600|1200}}, and nerfed its damage from {{dv|300|510}} to {{dv|250|500}}.
 *Changed [[Calamity Eye]]'s health from {{dv|350|455}} to {{dv|250|500}}, and its damage from {{dv|82|106}} to {{dv|72|144}}.
 *Nerfed [[Chaos Slime]]'s health from {{dv|1000|1500}} to {{dv|700|1400}}, and its damage from {{dv|110|165}} to {{dv|60|160}}.
 *Nerfed [[Charred Slime]]'s health from {{dv|750|1125}} to {{dv|550|1100}}, and its damage from {{dv|80|120}} to {{dv|60|120}}.

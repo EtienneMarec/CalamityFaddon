@@ -18,22 +18,17 @@ gauche : l'appliquer à soi et à l'ennemi le plus proche).
 
 ## 1. Corrections à revérifier
 
-- [ ] (07/12) **Objets de lore** : nom et texte (Maj) du tableau « Lore items » — Lot du 07/12 : `/wikigive The Eater of
-      Ireland, The Destroyer of Ireland, Crabulon, King Slime, Awakening`. Attendu : Eater of Worlds renommé « The Eater
-      of Ireland » (texte du tableau), Destroyer « The Destroyer of Ireland » (texte « Paisley »), Crabulon « A crab
-      and its mushrooms, a love story... », Awakening présent en Full Fandom (texte du tableau). Recettes des deux
-      objets renommés toujours là (recherche par l'objet dans le guide).
-- [ ] (07/12) **Archangel Greaves** : recette 3 Divine Bar + 1 Profaned Core à l'Ancient Manipulator (faute de frappe du
-      wiki corrigée : la Profaned Core manquait) — `/wikigive Divine Bar, Profaned Core`
-- [ ] (07/12) **Bohldohr, Hive (enemy), Gel armor** : titres du wiki corrigés (les données y étaient rangées sous
-      « BOHLDOHR », « Hive (Enemy) », « Gel Armor ») ; rien ne doit changer en jeu : butin de Bohldohr (Lihzahrd Brick),
-      éléments, armure Gel (`/wikispawn Bohldohr`)
-- [ ] (04/12) **Le mod se charge à nouveau** : deux classes en double l'en empêchaient (XB-∞ Hekate codée deux fois ;
-      rayon de l'Ogsculian Burrower) ; Mirage Mallah : les Medjed ont leur image (elle était introuvable)
-- [ ] (03/12) **Sprites du wiki** (tous les modes), lot : `/wikigive Purified Jam, Calamitas' Brew, Astral Blade, Shadowdrop Staff`
-      puis `/wikigive Corrupted Crusher Blade, Crimson Crusher Blade, Star Cannon EX` : icônes identiques à celles du wiki
-- [ ] (03/12) **Jauge de Shortstrike** : par défaut à la hauteur de la rage (Stamina Meter juste en dessous) ; une position
-      déplacée à la main est gardée
+- [ ] (08/12) **Calamitas' Brew** : sprite du wiki (et non plus l'actuel de Calamity). Même correctif pour 11 portages dont
+      l'image du wiki allait à l'objet de Calamity qui les remplace (la recherche par classe suivait ses anciens noms) :
+      `/wikigive Calamitas' Brew, Starfall, Deathwind, Seabound Staff, Thunderstorm, Gehenna` (Full Fandom : leur icône
+      est celle du wiki ; en Calamity++, Flask of Brimstone, Star Shower... gardent leur image de Calamity)
+- [ ] (08/12) **Microcell Cut** : icône deux fois plus grande (60×80, réduite pour tenir dans la case) ; l'estoc garde
+      sa taille
+- [ ] (08/12) **Level Meters et Stat Meter** en vente chez le Goblin Tinkerer : ni niveau ni bonus ni statistiques dans
+      l'infobulle de la boutique ; une fois achetés, tout s'affiche
+- [ ] (08/12) **Metabolic Converter** : plus dans le sac de Crabulon (Revengeance) ; toujours dans celui de The Inventors
+- [ ] (08/12) **Recherche du wiki** : « BOHLDOHR » et « Hive (Enemy) » ne sont plus proposés (anciens titres supprimés).
+      « Gel Armor » reste : c'est le nom du plastron, qui mène à la page Gel armor
 - [ ] Plus tard : **Draedon's Remote de jour** → la page appelle la Mechanical Horde, événement pas encore créé (de jour,
       il ne fait rien pour l'instant)
 
@@ -48,25 +43,6 @@ risque relevé par `legacy_risks.py` est écrit dans la ligne du lot (règle du 
 
 ## 4. Phase 2, Taming, route sans tuer et divers (30-31/10)
 
-- [ ] (30/10) **Microcell Cut** (créée, sans recette : station Aquatic Hypercomputer pas encore faite) : un ennemi tué
-      libère 3 étoiles à tête chercheuse (Ancient Astral Blight : particules jaunes et violettes, -52 PV/s) ; rareté C4
-      violette ; Shortflurry : une étoile astrale par coup. Retour du 30/10 : sprite trop petit → image du wiki à sa
-      taille d'origine (30×40, comme la Disease)
-- [ ] (31/10, phase 2) **Éléments des armures** : avec l'ensemble Victide complet (résiste à Water, Fire, Slash ;
-      vulnérable à Unholy, Cold, Poison), un ennemi qui résiste au feu (Impious Immolator...) fait moitié moins de dégâts,
-      un ennemi de glace le double ; une pièce seule ne change rien. Idem Aerospec, Desert Prowler, Statigel, Wulfrum...
-- [ ] (31/10, phase 2) **Wind** : un ennemi projeté par une arme de vent prend un second chiffre de dégâts en retombant au
-      sol (petit nuage), plus gros après une longue chute ; rien sur les boss ni les ennemis volants
-- [ ] (31/10, phase 2) **Proficiency** : le Goblin Tinkerer vend 5 Level Meters (5 or) ; taper des ennemis fait monter la
-      proficiency de la classe (une fois toutes les 2 s, plus vite avec la Level Meter) ; au niveau 1 (100 points),
-      message « ... proficiency level up! » et feu d'artifice ; l'infobulle de la Level Meter montre niveau et bonus ;
-      les mannequins ne comptent pas ; la proficiency reste après avoir quitté et relancé le personnage
-- [ ] (31/10, phase 2) **Spy (Full Fandom)** : avec une armure Spy, la jauge de discrétion pleine donne +67 % de dégâts
-      Spy (+25 % à moitié de jauge, 0,5 % par point) ; les ennemis ciblent moins le joueur discret.
-      En Calamity++, bonus de discrétion habituel de Calamity
-- [ ] (31/10, phase 2) **Metabolic Converter (Revengeance, les deux modes)** : nouveau personnage sans converter → pas de
-      jauges de Rage ni d'Adrenaline ; utiliser le converter (sac de Crabulon) les débloque, définitivement pour ce
-      personnage ; pareil en Calamity++ (validé 31/10)
 - [ ] (31/10, phase 2) **Taming** (en cours : validés King Slime, Desert Scourge, Eye of Cthulhu, Crabulon, Eater of Worlds,
       Brain of Cthulhu, The Hive Mind, The Perforators, Queen Bee ; liste dans `docs/decisions.md`) (nouveau monde, les deux modes) : King Slime arrosé au Slime Gun grossit, cœurs et
       « ♥ 25 % » ; sans le blesser 5 min → « King Slime has been tamed! », il disparaît et laisse son butin. Plus simples

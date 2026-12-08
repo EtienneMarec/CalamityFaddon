@@ -700,7 +700,7 @@ The '''1.4.5.001''' (or '''1.4.5.1''') update, also known as '''"Rust and Dust"'
 *[[Blast Barrel]], [[Napalm Arrow]], and [[Seadragon]]'s rocket fire projectile now uses Totality Breakers' fire projectiles instead of [[Molotov Cocktail]]'s.
 
 ==== Furnitures ====
-*Resprited [[Angry Dog Banner]], [[Atlas Banner]], [[Bohldohr Banner]], [[Botanic Planter]], [[Effulgent Manipulator]], [[Heat Spirit Banner]], [[Impious Immolator Banner]], [[Profaned Energy Banner]], [[Static Refiner]], [[Stormlion Banner]], [[Viperfish Banner]], and [[Wulfrum Drone Banner]].
+*Resprited [[Angry Dog Banner]], [[Atlas Banner]], [[BOHLDOHR Banner]], [[Botanic Planter]], [[Effulgent Manipulator]], [[Heat Spirit Banner]], [[Impious Immolator Banner]], [[Profaned Energy Banner]], [[Static Refiner]], [[Stormlion Banner]], [[Viperfish Banner]], and [[Wulfrum Drone Banner]].
 *Resprited [[Astrum Aureus Trophy]], [[Calamitas Trophy]], [[Cataclysm Trophy]], [[Catastrophe Trophy]], [[Desert Scourge Trophy]], [[Providence Trophy]], and [[Slime God Trophy]].
 
 ==== NPCs ====

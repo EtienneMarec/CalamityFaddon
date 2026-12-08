@@ -113,10 +113,12 @@ namespace CalamityFandom.Common.WikiData
             {
                 (Asset<Texture2D>[] array, int index) target = kind switch
                 {
-                    "Buffs" when ModContent.TryFind<ModBuff>("CalamityMod", cls, out var b) => (TextureAssets.Buff, b.Type),
-                    "Items" when ModContent.TryFind<ModItem>("CalamityMod", cls, out var i) => (TextureAssets.Item, i.Type),
-                    "NPCs" when ModContent.TryFind<ModNPC>("CalamityMod", cls, out var n) => (TextureAssets.Npc, n.Type),
-                    "Projectiles" when ModContent.TryFind<ModProjectile>("CalamityMod", cls, out var p) => (TextureAssets.Projectile, p.Type),
+                    "Buffs" when ModContent.TryFind<ModBuff>("CalamityMod", cls, out var b) && b.Name == cls => (TextureAssets.Buff, b.Type),
+                    "Items" when ModContent.TryFind<ModItem>("CalamityMod", cls, out var i) && i.Name == cls => (TextureAssets.Item, i.Type),
+                    "NPCs" when ModContent.TryFind<ModNPC>("CalamityMod", cls, out var n) && n.Name == cls => (TextureAssets.Npc, n.Type),
+                    "Projectiles" when ModContent.TryFind<ModProjectile>("CalamityMod", cls, out var p) && p.Name == cls => (TextureAssets.Projectile, p.Type),
+                    // Nom de classe exact : TryFind suit aussi les [LegacyName] (la Flask of Brimstone de Calamity se déclare
+                    // « CalamitasBrew » et prenait l'image de notre Calamitas' Brew, retour du 07/12)
                     // Objets de ce mod (portages, créations) : resprites du wiki, tous les modes (décision du 30/10)
                     "Items" when Mod.TryFind<ModItem>(cls, out var own) => (TextureAssets.Item, own.Type),
                     _ => (null, -1),
