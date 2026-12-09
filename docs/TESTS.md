@@ -18,6 +18,12 @@ gauche : l'appliquer à soi et à l'ennemi le plus proche).
 
 ## 1. Corrections à revérifier
 
+- [ ] (09/12) **Bloated Gel** (Taming de King Slime ; `/wikigive Bloated Gel`, à tester à deux en multijoueur, Calamity++) :
+      King Slime apprivoisé la lâche. Avec la gelée : un boss ne vous cible pas, ne vous touche pas (corps, sbires,
+      projectiles), et vous ne pouvez pas le toucher ; seul avec la gelée, le boss repart ; ennemis ordinaires et
+      événements normaux. Pendant le combat, la retirer ou la mettre ne change rien avant la fin (+5 s) ; le porteur passe
+      sans couleur d'équipe et ne peut plus en changer, puis retrouve la sienne. Soin du Spectre : ne va plus entre porteur
+      et combattant. Full Fandom : infobulle « A keepsake... », aucun effet. Pages Bloated Gel et Aggro du wiki
 - [ ] (08/12, 3) **Fate** (Taming du Wall of Flesh ; `/wikigive Fate`) : le mur apprivoisé la lâche. Calamity++ (Revengeance) :
       Rage active → plus de bonus de dégâts, dégâts subis réduits de 35 % (60 % avec Shattered Community niveau 25, Potato
       Cat et le bonus de Shimmer) ; Adrénaline active → plus de bonus de dégâts, course 2,5 fois plus rapide 5 s, ailes

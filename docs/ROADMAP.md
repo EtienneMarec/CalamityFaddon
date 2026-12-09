@@ -130,7 +130,7 @@ récompenses du Taming sans effet...), pas sur de nouveaux objets : il y en a d�
   de les déplacer dans le ciel, comme dans le menu principal de Terraria.
 - ~~(03/12) **Objet troll qui change de mode**~~ : **abandonné le 08/12** par l'utilisateur. Le mode est fixé au
   chargement (il faut recharger les mods), donc pas de bascule « à chaud » : l'idée perd son intérêt.
-- (09/12) **Accessoire « spectateur » (multijoueur)** : les boss ne ciblent plus le joueur, le considèrent comme absent,
+- ~~(09/12) **Accessoire « spectateur » (multijoueur)**~~ : **fait le 09/12** sur la Bloated Gel (King Slime).  : les boss ne ciblent plus le joueur, le considèrent comme absent,
   et il ne peut pas leur faire de dégâts (pour faire autre chose pendant que les amis combattent). Pas pour les
   événements ni les ennemis ordinaires. À vérifier : qu'on ne puisse pas s'en servir pour faire du « support » pendant
   les combats. **Réponses du 09/12** : Calamity++ seulement ; **pas un nouvel objet** : le mettre sur un objet du wiki

@@ -1,7 +1,7 @@
 <section begin="npc" infobox="" />{{npc infobox
 | name = Amazon Prime
 
-| imagealt = [[File:Amazon Prime.png|thumb]]|<nowiki>280px]]</nowiki>
+| imagealt = [[File:Amazon Prime.png|280px]]
 | type = Boss
 | environment = Jungle
 | ai = Amazon AI

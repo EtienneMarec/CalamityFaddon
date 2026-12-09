@@ -1,0 +1,23 @@
+{{item infobox
+| type = Accessory
+| rare = 1
+| tooltip = {{mode|A keepsake of King Slime, tamed with the Slime Gun instead of fought|Bosses, their minions and their attacks act as if you were not there, and you cannot hurt them<br/>Does not apply to events or ordinary enemies<br/>During a boss fight you leave your team: you cannot help the players fighting it, nor be helped by them<br/>Putting it on or taking it off during a boss fight only takes effect once the fight is over}}
+| sell = {{value|0|0|50|0}}
+}}
+'''Bloated Gel''' is an [[accessory]] obtained by [[Taming|taming]] [[King Slime]]: keeping him [[Slimed]] with the [[Slime Gun]] long enough makes him leave and drop the Bloated Gel along with his usual loot.{{mode|| It is meant for multiplayer: a player wearing it can do something else while their friends fight a boss.}}
+
+== Effects ==
+* {{mode|None: the Bloated Gel is a souvenir.|[[Bosses]] never target the wearer and behave as if they were not in the world: a boss with only Bloated Gel wearers left around leaves, as if every player were dead. This includes the parts of a boss (worm segments, Skeletron's hands...), the creatures it summons and its projectiles, which go through the wearer.}}
+* {{mode||The wearer cannot damage bosses, their parts or their summons in any way (weapons, minions, projectiles).}}
+* {{mode||[[Events]] (including their mini-bosses, such as the Pumpking or Betsy, and the [[Boss Rush]]) and ordinary enemies are not affected.}}
+
+== Notes ==
+* {{mode||The effect is locked for the whole fight, and for 5 seconds after the last boss is gone (phase changes, a boss calling another one): putting the Bloated Gel on or taking it off during a fight only takes effect afterwards.}}
+* {{mode||To prevent wearers from supporting the fighters, they are moved to a separate, invisible team while a boss is alive: team effects such as Nebula boosters or the buffs and heals of other mods no longer go between wearers and fighters. [[tgc:Spectre armor|Spectre]] healing, which ignores teams when nobody has PvP enabled, is blocked separately. Wearers cannot take part in PvP while a boss is alive.}}
+* {{mode||Wearers are not counted when a boss's health is scaled to the number of players.}}
+* {{mode||Wearers do not count as being in a boss fight for Calamity's mechanics (adrenaline, respawn time).}}
+* {{mode||In single player, a boss summoned by a Bloated Gel wearer simply leaves.}}
+
+== Trivia ==
+* The old wiki only named the Bloated Gel in the rewards of the [[Taming]] page. This page was written for Calamity Faddon.
+* Its effect follows the idea of the [[tgc:Royal Gel|Royal Gel]], which makes slimes friendly: the Bloated Gel makes bosses ignore you.

@@ -1892,6 +1892,18 @@ Items: {
 		Souvenir: A keepsake of the Wall of Flesh, led to the Guide instead of fought
 	}
 
+	BloatedGel: {
+		DisplayName: Bloated Gel
+		Tooltip:
+			'''
+			Bosses, their minions and their attacks act as if you were not there, and you cannot hurt them
+			Does not apply to events or ordinary enemies
+			During a boss fight you leave your team: you cannot help the players fighting it, nor be helped by them
+			Putting it on or taking it off during a boss fight only takes effect once the fight is over
+			'''
+		Souvenir: A keepsake of King Slime, tamed with the Slime Gun instead of fought
+	}
+
 	SoothingService: {
 		DisplayName: Soothing
 		Tooltip: The Zoologist soothes this boss so it can be tamed again

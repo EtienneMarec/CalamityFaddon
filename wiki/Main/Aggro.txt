@@ -22,6 +22,8 @@ All enemies target the player based on criteria set in their [[AI]]. Most will c
 |-
 | {{item|Mirage Mirror}} || '''-200'''
 |-
+| {{item|Bloated Gel}} || {{mode|None|Bosses ignore the wearer entirely (multiplayer; see its page)}}
+|-
 | {{item|Wulfrum armor}}|| '''+100''' ([[Wulfrum Helm]])
 |-
 | {{item|Victide armor}}|| '''+200''' ([[Victide Helm]])

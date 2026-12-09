@@ -2,7 +2,7 @@
 <section begin="npc" infobox="" />{{npc infobox
 | name = Amazon
 
-| imagealt = [[[[File:Amazon.png|thumb]]|280px]]
+| imagealt = [[File:Amazon.png|280px]]
 | type = Boss
 | environment = Jungle
 | ai = Amazon AI

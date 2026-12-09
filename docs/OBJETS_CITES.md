@@ -186,10 +186,11 @@ aussi pour eux ?
 | Honey Splashers | The Plaguebringer Goliath (conseil) | accessoire : bottes qui laissent du miel (comme les Honey Balloons) | rien |
 | Suspicious Crate | Town Slimes (l'ouvrir dans le Sulphurous Sea après l'Aquatic Scourge libère le Toxic Slime) | caisse de pêche rare du Sulphurous Sea (après l'Aquatic Scourge), butin de l'Abyssal Crate + le Toxic Slime | pas d'objet : n'importe quelle Abyssal Crate ouverte là-bas suffit (fait ainsi en attendant) |
 
-Écartés (référence à une autre œuvre) : Defender's Crest et Isma's Grove (Dung Defender = Hollow Knight).
-
-Écartés (03/12, à confirmer) : Amazon et Amazon Prime (pastiche de marques réelles : Alexa, Kindle Fire, Walmart, produits
-de ménage ; contenu grossier) ; Astrageldon Slime (boss retiré, page marquée {{Historical}}).
+**[validé 09/12]** Références à d'autres œuvres : Defender's Crest et Isma's Grove (Dung Defender = Hollow Knight) **se
+font**, comme les autres références à d'autres jeux, adaptées à Terraria (sprites à nous : les images de la page Dung
+Defender viennent de Hollow Knight). **[validé 09/12]** Amazon et Amazon Prime **se font** aussi (pastiche de marques
+réelles : Alexa, Kindle Fire, Walmart, produits de ménage ; à adapter : butin Golden Shower et Poo, « gyatt », Skibidi Toilets, Yharim's Bodypillow, Pride Flag et
+Pronoun Badge en butin moqueur, phase 3 avec de vraies personnes, Jeff Bezos et Elon Musk). **[validé 09/12]** Astrageldon Slime **se fait** (voir section 13).
 
 ## 10. Boss dont l'invocation et le butin n'ont pas de page
 
@@ -260,7 +261,7 @@ deux modes) et viennent avec leurs boss. A = proposition du 31/10, B = propositi
 
 | Récompense | Boss | A | B |
 |---|---|---|---|
-| Bloated Gel | King Slime | accessoire : pas de dégâts de chute ; une chute de haut fait rebondir | accessoire : bouclier de gelée qui absorbe un coup toutes les 30 s et rend l'agresseur Slimed |
+| Bloated Gel | King Slime | accessoire : pas de dégâts de chute ; une chute de haut fait rebondir | accessoire : bouclier de gelée qui absorbe un coup toutes les 30 s et rend l'agresseur Slimed ; **C retenu [validé 09/12, idée de l'utilisateur]** : accessoire « spectateur », fait, voir `docs/decisions.md` (section Taming) |
 | Hydrated Pendant | Desert Scourge | accessoire : souffle ×2 ; immunité à On Fire! et aux tempêtes de sable ; +10 % de vitesse dans le désert | accessoire : toujours Wet (immunité au feu) ; +1 PV/s dans l'eau ; les attaques mouillent (Wet) |
 | Dizzy Lens | Eye of Cthulhu | accessoire : les ennemis qui vous touchent sont Confused 3 s ; +3 % de critique | accessoire : tourner autour d'un ennemi (rester près de lui en bougeant) monte le critique jusqu'à +10 % |
 | Blessed Fungus | Crabulon | accessoire : +1 PV/s (+2 dans le biome champignon) | accessoire : les potions de soin rendent 15 % de plus et font pousser un champignon qui soigne 10 PV |
@@ -275,3 +276,25 @@ deux modes) et viennent avec leurs boss. A = proposition du 31/10, B = propositi
 | Frozen Heater | Pyrogen | accessoire : immunité à On Fire!, Burning et 2 s de lave ; les attaques infligent Brimstone Flames | accessoire : +2 PV/s dans la neige et immunité à Chilled ; dégâts de lave divisés par 2 |
 | Shiny Lipstick | The Destroyer | accessoire : aura, les ennemis à moins de 15 blocs font 10 % de dégâts en moins | accessoire : les dashs rendent invincible 0,5 s de plus ; les ennemis traversés sont Lovestruck |
 | Worship 101 | Lunatic Cultist | accessoire : +1 sbire et +10 % de dégâts d'invocation | accessoire : +1 tourelle et les sbires attaquent 15 % plus vite |
+
+## 13. Pages marquées « old content » (bandeau {{historical content}}, 09/12)
+
+141 pages du Fandom portent le bandeau. Classées avec l'historique du code de Calamity (`data/old_tooltips.json`,
+`data/old_strings.json`, depuis 2018-12) et, pour les pages introuvables dans le code, la date de création de la page sur
+le Fandom (API) : les pages créées à partir d'avril 2023 (après le départ de la communauté vers wiki.gg) sont inventées,
+même avec le bandeau. **[validé 09/12]** Une page inventée marquée « old content » se fait quand même, comme le reste
+du contenu inventé (exemple de l'utilisateur : Abyssal Jewel). Sans bandeau mais avec la seule navbox `{{Historical}}` en
+bas : Astrageldon Slime, Goozmageldon, Holiday Halberd, Malice Mode, Tormented Mind of Malice, Unobtainable features.
+
+- **Vrai contenu retiré avant 2.0.1.005** (objets, trouvés dans le code) : 29 pages — Aeries (2018-12→2021-03); Ancient Crusher (2018-12→2018-12); Armageddon (2018-12→2021-12); Astral Bulwark (2018-12→2019-09); Bloodletting Essence (2018-12→2018-12); Burden Breaker (2018-12→2021-05); Charger Test Item (2020-08→2020-10); Cloaking Gland (2018-12→2018-12); Conclave Crossfire (2018-12→2019-08); Crimsaber (2018-12→2018-12); Daylight (2018-12→2018-12); Defiled Feather (2021-03→2022-01); Demonic Pitchfork (2018-12→2018-12); Determination Breaker (2018-12→2018-12); Ectoblood (2018-12→2018-12); Fetid Essence (2018-12→2018-12); Frigid Bar (2018-12→2018-12); Frostspark Bullet (2018-12→2018-12); Gypsy Powder (2018-12→2018-12); Heart Rapier (2018-12→2019-08); IOU an item (2018-12→2018-12); Iron Heart (2018-12→2020-12); Lead Wizard (2019-06→2021-05); Maneater Bulb (2018-12→2018-12); Moonlight (2018-12→2018-12); Murky Sludge (2018-12→2018-12); Reaver Helmet (2018-12→2019-02); Reaver Mask (2018-12→2019-08); Skullmasher (2019-06→2021-05).
+- **Noms trouvés dans le code** (PNJ, debuffs, projectiles, tuiles) : 15 pages — Absolute Rage; Angery Flame; Astrum Deus Probe; Defense damage; Detonating Flame; Dried Seeker; Drunk Princess; Field Generator; Freezing Weather; Heat Exhaustion; Life Seeker; Silva Stun; Siren Clone; Spectral Feather; Stasis Probe.
+- **Encore dans Calamity 2.2.2** (bandeau faux ou ancienne version d'un objet qui existe) : 11 pages — Abyssal Diving Gear; Abyssal Diving Suit; Grand Dad; NO U; Resilient Candle; SYNTAX ERROR; Spiteful Candle; THE LORDE; The Old Duke; Vigorous Candle; Weightless Candle.
+- **Absentes du code depuis 2018-12, pages créées de 2017 à 2021** (vrai contenu plus ancien, ou mécaniques) : 24 pages — Ancient Feather; Ashen Key; Brimstone Key; Calamity Spawner; Challenges; Crystallite; Devourer Spawn; Diamond Dust; Horror; Ice Tomb; Living Dew Droplet; Mossy Gravel Wall; Particle Accelerator; Perforator Mini; Phantom Turret; Planetoid; Prepare to Die\Cry; Rare item variants; Rusty Lockpick; Stress; Superbosses; Town NPCs; Ungodly Serpent; Wyvern Feather.
+- **Inventées** (pages créées en 2023, absentes du code) : 63 pages — Abyssal Jelly; Abyssal Jewel; Allies; Anahita's Soul; Apocalyptic Jewel; Arid Temple; Brain of the Legendary; Brimstone Elemental (Town NPC); Brimstone Elemental Soul Container; Brimstone Elemental's Soul; Cloud Elemental's Soul; Cloud Outpost; Compressed Void Chunk; Crazed Mechanic; Cryoglass Brick; Cutscenes; Darksand; Dead Star's Laser Rifle; Deadlock; Deathwish; Dialogues; Elemental Souls; Envoidment; Esserfish; Esseric Slime; Flashing Light Essence; Flight Curse; Holy Purge; Jewel Core; Laceline; Lacoplasm; Lost Shrine; Nightmare Mode; Omnislime; Portative Forging Station; Profaned Domain; Profaned Whiplash; Protective Shield; Providence's Soul; Reinforced Acidplate; Reinforced Acidplate Wall; Reinforced Freezeplate Wall; Reinforced Noctiplate; Reinforced Noctiplate Wall; Reinforced Redplate Wall; Royal Palace; Sand Elemental's Soul; Sealed One; Seasons; Shattered Court; Sigil of the Nightmare; Skylac Crystal; Skyline Tooth; Soul Container; Stratostone; The True Jewel; Ultimate Soul; Void Artifact; Void Man; Voidant Substance; Voidwave Ink; Weaver Lac; Xemilumeniscent Staff.
+
+**Astrageldon Slime** : ce n'est pas un boss retiré, c'est l'**ancien nom d'Astrum Aureus** (commit « RIP Astrageldon »
+du 17/10/2019 : `NPCs/Astrageldon/Astrageldon.cs` → `AstrumAureus.cs`, même boss). Le vieux code est donc celui
+d'Astrum Aureus, qui existe toujours. La page décrit autre chose (deux phases, Nova Slimes, Metanova Ore, Astral
+Communicator, Interstellar Corruption) : c'est l'Astrageldon du mod Catalyst (sans dépôt public, et pas de code d'autres
+mods de toute façon). **[validé 09/12]** On le fait ; **[choix]** comme un boss inventé, écrit d'après la page, puisqu'il n'y a rien à
+porter (à confirmer).

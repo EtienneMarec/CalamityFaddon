@@ -404,6 +404,17 @@ namespace CalamityFandom.Common.Debug
                 && Main.ItemDropsDB.GetRulesForNPCID(NPCID.WallofFlesh, false).OfType<LeadingConditionRule>()
                     .Any(r => r.ChainedRules.Any(c => c.RuleToChain is CommonDrop d && d.itemId == ModContent.ItemType<Content.Items.Taming.Fate>())),
                 "Fate : Rage 35-60 % de réduction, lâché par le Wall of Flesh apprivoisé");
+            // Bloated Gel (Taming de King Slime, 09/12) : butin du roi apprivoisé, équipe 6 des spectateurs, PNJ de boss
+            static NPC Fake(int type) { var n = new NPC(); n.SetDefaults(type); n.active = true; n.whoAmI = Main.maxNPCs - 1; return n; }
+            Expect(Main.ItemDropsDB.GetRulesForNPCID(NPCID.KingSlime, false).OfType<LeadingConditionRule>()
+                    .Any(r => r.ChainedRules.Any(c => c.RuleToChain is CommonDrop d && d.itemId == ModContent.ItemType<Content.Items.Taming.BloatedGel>()))
+                && Main.teamColor.Length == Content.Items.Taming.SpectatorSystem.Team + 1
+                && Content.Items.Taming.SpectatorSystem.IsBossNPC(Fake(NPCID.KingSlime))
+                && Content.Items.Taming.SpectatorSystem.IsBossNPC(Fake(NPCID.SkeletronHead))
+                && !Content.Items.Taming.SpectatorSystem.IsBossNPC(Fake(NPCID.BlueSlime))
+                && !Content.Items.Taming.SpectatorSystem.IsBossNPC(Fake(NPCID.Pumpking))
+                && !Content.Items.Taming.SpectatorSystem.IsBossNPC(Fake(NPCID.DD2Betsy)),
+                "Bloated Gel : lâchée par King Slime apprivoisé, équipe 6, boss reconnus (pas les ennemis ni les événements)");
             Expect(typeof(Main).GetMethod("UpdateTime_SpawnTownNPCs", System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Static) != null,
                 "Taming du Wall of Flesh : Main.UpdateTime_SpawnTownNPCs existe (arrivées de PNJ la nuit)");
             Expect(tames.Count == 75 && tames.All(t => t.Types.All(type => type > 0)), $"Taming : {tames.Count} boss apprivoisables");

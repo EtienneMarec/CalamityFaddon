@@ -524,6 +524,36 @@ l'effet, vulnérable = 200 %). Tout le reste est un choix, réglable dans `Commo
     des dégâts quand elle est pleine reste.
   - **[choix]** Rareté 4 (Light Red), vente 2 or ; sprite provisoire de Claude (pendentif de chair à l'œil).
 
+  **Bloated Gel [validé 09/12, idée de l'utilisateur]** (`Content/Items/Taming/BloatedGel.cs`, page
+  `wiki/Main/Bloated Gel.txt` créée, ligne dans le tableau de la page Aggro) : accessoire « spectateur » pour le
+  multijoueur, **Calamity++ seulement** (Full Fandom : souvenir sans effet). Placé sur la récompense de King Slime parce
+  qu'une idée « à chaud » va sur un objet du wiki qui n'existe pas encore, obtenu tôt (règle du 09/12), et dans l'esprit
+  de la Royal Gel.
+  - **[validé 09/12]** Les boss, leurs morceaux, leurs sbires et leurs projectiles font comme si le porteur n'existait pas ;
+    il ne peut pas les toucher. Pas les événements (ni leurs mini-boss, ni la Boss Rush), pas les ennemis ordinaires.
+  - **[validé 09/12]** État figé pendant tout le combat, même avec un délai ou une animation d'apparition ; **[choix]** le
+    verrou dure encore 5 s après le dernier boss (changements de phase, boss qui en appelle un autre ; Draedon compte comme
+    boss pour les Exo Mechs).
+  - **[validé 09/12]** Équipe à part pendant le combat : équipe 6 (Terraria en a 6, de 0 à 5 ; `Main.teamColor` agrandi,
+    blanche comme « aucune équipe », donc invisible). Elle coupe les effets d'équipe (boosters Nebula, effets des autres
+    mods qui suivent l'équipe) entre porteurs et combattants ; l'équipe d'avant revient après. Changer d'équipe est
+    bloqué pendant ce temps. **[technique]** Le soin du Spectre ne regarde pas les équipes quand personne n'a le PvP
+    (`(!owner.hostile && !target.hostile) || même équipe`) : le soin (Spirit Heal) entre un porteur et un combattant
+    revient à celui qui l'a produit. PvP coupé pour le porteur.
+  - **[validé 09/12]** Le porteur n'est pas compté dans la vie des boss en multijoueur (`NPC.GetActivePlayerCount`
+    pendant `ScaleStats` d'un boss).
+  - **[validé 09/12]** Les objets qui absorbent les dégâts des coéquipiers (Paladin's Shield...) restent permis : une
+    stratégie, non signalée.
+  - **[technique]** Pendant la mise à jour d'un PNJ de boss ou d'un de ses projectiles, les porteurs sont marqués morts
+    (puis remis) : toutes les IA savent ignorer un joueur mort (ciblage, debuffs de zone comme la brûlure de Providence,
+    départ du boss s'il ne reste personne). « Né d'un boss » : source `EntitySource_Parent` d'un PNJ ou projectile de
+    boss, synchronisé avec le PNJ ou projectile (un bit). Pour Calamity, le porteur n'est pas en combat de boss
+    (`areThereAnyDamnBosses` faux pendant sa mise à jour : adrénaline, temps de réapparition, plancher de défense).
+  - **[choix]** Mini-boss d'événements exclus : Mourning Wood, Pumpking, Headless Horseman, Everscream, Santa-NK1, Ice
+    Queen, Martian Saucer, Betsy, Dark Mage, Ogre, Flying Dutchman, Goblin Warlock, et tout ce qui appartient à une
+    invasion (`NPCID.Sets.BelongsToInvasion*`).
+  - **[choix]** Rareté 1 (Blue), vente 50 argent ; sprite provisoire de Claude (gelée bleue gonflée).
+
   **Les 34 boss dont la case est vide** (objet à inventer : nom, type, effet ; le nom rappelle la méthode) :
 
   | Boss | A | B |
@@ -6362,6 +6392,10 @@ dans un monde Crimson (pages).
   Scutlix Rider → Scutlix Gunner, Slowness → Slow, Giga Zapper → Gigazapper, Night%27s Edge, Coverings →
   Accessories), les « Lunar Hamaxe » vers la page de chaque hamaxe. Restent sans page : Confetti Grenade (redirection
   du Fandom vers un objet qui n'existe pas), Poobium Bar (inventé), Template:Hint.
+- **[technique 09/12]** Amazon Prime : `imagealt = [[File:...|thumb]]|<nowiki>280px]]</nowiki>` ajoutait un paramètre sans
+  nom à l'infobox, ce qui décalait toutes les lignes de butin (images cassées, quantités et chances mélangées, retour de
+  l'utilisateur). Remplacé par `[[File:Amazon Prime.png|280px]]` ; même nettoyage sur Amazon (`[[[[File:...]]|280px]]`).
+  Aucune autre page n'a de lien déséquilibré dans un champ d'infobox.
 
 ## 11. Addons (« community modifications », `reports/addons.md`) et sources de `OtherMods/`
 
