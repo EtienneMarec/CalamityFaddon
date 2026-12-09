@@ -1904,6 +1904,16 @@ Items: {
 		Souvenir: A keepsake of King Slime, tamed with the Slime Gun instead of fought
 	}
 
+	HeavensCrown: {
+		DisplayName: Heaven's Crown
+		Tooltip:
+			'''
+			Lets you grab the sun or the moon with the cursor and drag them across the sky
+			Time follows: dragging right moves time forward, dragging left moves it back
+			Cannot be used while a boss is alive
+			'''
+	}
+
 	SoothingService: {
 		DisplayName: Soothing
 		Tooltip: The Zoologist soothes this boss so it can be tamed again

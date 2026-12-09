@@ -415,6 +415,11 @@ namespace CalamityFandom.Common.Debug
                 && !Content.Items.Taming.SpectatorSystem.IsBossNPC(Fake(NPCID.Pumpking))
                 && !Content.Items.Taming.SpectatorSystem.IsBossNPC(Fake(NPCID.DD2Betsy)),
                 "Bloated Gel : lâchée par King Slime apprivoisé, équipe 6, boss reconnus (pas les ennemis ni les événements)");
+            // Heaven's Crown (09/12) : objet cité sans page (Calamity++ seulement), butin du Heavenly Ogsculite
+            int crown = ModContent.ItemType<Content.Items.CalamityPlus.HeavensCrown>();
+            Expect(WikiRecipes.ResolveItem("Heaven's Crown") == crown && Common.Modes.FullFandomHiding.PlusOnlyItems.Contains(crown)
+                && Common.Modes.FullFandomHiding.HiddenItems.Contains(crown) == !plus,
+                "Heaven's Crown : résolue par son nom, Calamity++ seulement");
             Expect(typeof(Main).GetMethod("UpdateTime_SpawnTownNPCs", System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Static) != null,
                 "Taming du Wall of Flesh : Main.UpdateTime_SpawnTownNPCs existe (arrivées de PNJ la nuit)");
             Expect(tames.Count == 75 && tames.All(t => t.Types.All(type => type > 0)), $"Taming : {tames.Count} boss apprivoisables");

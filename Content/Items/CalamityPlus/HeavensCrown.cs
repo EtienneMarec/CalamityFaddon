@@ -1,0 +1,145 @@
+using System;
+using System.IO;
+using CalamityFandom.Common.Modes;
+using Microsoft.Xna.Framework;
+using Terraria;
+using Terraria.GameContent;
+using Terraria.ID;
+using Terraria.ModLoader;
+
+namespace CalamityFandom.Content.Items.CalamityPlus
+{
+    /// <summary>
+    /// Wiki : Heaven's Crown.txt — page écrite pour le mod (butin du Heavenly Ogsculite, 10 %, sans page sur le Fandom) :
+    /// Calamity++ seulement. [validé 09/12, idée de l'utilisateur] Covering « troll » de fin de jeu : en la portant, on
+    /// attrape le soleil ou la lune avec le pointeur et on les déplace dans le ciel, comme dans le menu principal de
+    /// Terraria ; [validé 09/12, choix A] l'heure suit (vers la droite le temps avance, vers la gauche il recule, sans
+    /// passer du jour à la nuit), pour tout le monde en multijoueur. [choix] Impossible pendant un combat de boss.
+    /// Sprite du wiki (Heaven's_Crown.png). Butin : WikiLoot (infobox du Heavenly Ogsculite).
+    /// </summary>
+    public class HeavensCrown : ModItem, ICalamityPlusOnly
+    {
+        public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;
+
+        public override void SetDefaults()
+        {
+            Item.width = 40;
+            Item.height = 30;
+            Item.accessory = true;
+            Item.rare = ModContent.RarityType<CalamityMod.Rarities.Turquoise>();
+            Item.value = Item.sellPrice(gold: 15);
+        }
+
+        public override void UpdateAccessory(Player player, bool hideVisual) =>
+            player.GetModPlayer<HeavensCrownPlayer>().Active = true;
+    }
+
+    public class HeavensCrownPlayer : ModPlayer
+    {
+        public bool Active;
+
+        public override void ResetEffects() => Active = false;
+
+        // Cliquer sur le soleil ou la lune ne sert pas l'objet en main
+        public override bool CanUseItem(Item item) => !(Player.whoAmI == Main.myPlayer && HeavensCrownSystem.Busy);
+    }
+
+    public class HeavensCrownSystem : ModSystem
+    {
+        /// <summary>Pointeur sur le soleil ou la lune, ou astre tenu (joueur local).</summary>
+        public static bool Busy => hovering || grabbing;
+        private static bool hovering, grabbing;
+        private static uint lastSend;
+        private static double pending = -1;
+
+        public override void Load() => On_Main.DrawSunAndMoon += DrawSunAndMoon;
+
+        public static bool CanGrab()
+        {
+            if (Main.gameMenu || Main.dedServ || !Main.hasFocus || Main.LocalPlayer.dead)
+                return false;
+            if (!Main.LocalPlayer.GetModPlayer<HeavensCrownPlayer>().Active)
+                return false;
+            // [choix] Pas pendant un combat de boss (garder la nuit pour un boss de nuit, fuir le jour de l'Empress...)
+            return !Main.CurrentFrameFlags.AnyActiveBossNPC;
+        }
+
+        // Même calcul que Main.DrawSunAndMoon (position de l'astre selon l'heure) et que la prise au menu
+        private static void DrawSunAndMoon(On_Main.orig_DrawSunAndMoon orig, Main self, Main.SceneArea sceneArea, Color moonColor, Color sunColor, float tempMushroomInfluence)
+        {
+            orig(self, sceneArea, moonColor, sunColor, tempMushroomInfluence);
+            if (!CanGrab() || (Main.dayTime && Main.remixWorld))
+            {
+                if (grabbing)
+                    Release();
+                hovering = grabbing = false;
+                return;
+            }
+            bool day = Main.dayTime;
+            double length = day ? Main.dayLength : Main.nightLength;
+            int moon = Utils.Clamp(Main.moonType, 0, TextureAssets.Moon.Length - 1);
+            int width = day ? TextureAssets.Sun.Width() : TextureAssets.Moon[moon].Width();
+            int x = (int)(Main.time / length * (sceneArea.totalWidth + width * 2)) - width;
+            double curve = Main.time < length / 2 ? Math.Pow(1.0 - Main.time / length * 2.0, 2.0) : Math.Pow((Main.time / length - 0.5) * 2.0, 2.0);
+            int y = (int)(sceneArea.bgTopY + curve * 250.0 + 180.0);
+            float scale = (float)(1.2 - curve * 0.4) * Main.ForcedMinimumZoom * (day ? 1.1f : 1f);
+            int size = (int)(width * scale);
+            var rect = new Rectangle(x - size / 2, y - size / 2 + (day ? Main.sunModY : Main.moonModY), size, size);
+            rect.Offset((int)sceneArea.SceneLocalScreenPositionOffset.X, (int)sceneArea.SceneLocalScreenPositionOffset.Y);
+
+            hovering = rect.Contains(Main.mouseX, Main.mouseY);
+            if (hovering || grabbing)
+                Main.LocalPlayer.mouseInterface = true;
+            if (!Main.mouseLeft || !(hovering || grabbing))
+            {
+                if (grabbing)
+                    Release();
+                grabbing = false;
+                return;
+            }
+            grabbing = true;
+            double time = (day ? Main.dayLength : Main.nightLength) * ((Main.mouseX + width) / (float)(Main.screenWidth + width * 2));
+            time = Math.Clamp(time, 10.0, length - 10.0);
+            if (day)
+                Main.sunModY = (short)(Main.mouseY - y);
+            else
+                Main.moonModY = (short)(Main.mouseY - y);
+            Main.time = time;
+            pending = time;
+            // En multijoueur : l'heure part au serveur 10 fois par seconde au plus, et au lâcher
+            if (Main.netMode == NetmodeID.MultiplayerClient && Main.GameUpdateCount - lastSend >= 6)
+                Send();
+        }
+
+        private static void Release()
+        {
+            if (Main.netMode == NetmodeID.MultiplayerClient && pending >= 0)
+                Send();
+            pending = -1;
+        }
+
+        private static void Send()
+        {
+            lastSend = Main.GameUpdateCount;
+            var packet = ModContent.GetInstance<CalamityFandom>().GetPacket();
+            packet.Write((byte)CalamityFandom.ExtraPacket.SetClock);
+            packet.Write(Main.dayTime);
+            packet.Write(pending);
+            packet.Send();
+        }
+
+        /// <summary>Serveur : applique l'heure demandée (même période de jour ou de nuit, pas pendant un boss).</summary>
+        public static void Receive(BinaryReader reader, int whoAmI)
+        {
+            bool day = reader.ReadBoolean();
+            double time = reader.ReadDouble();
+            if (Main.netMode != NetmodeID.Server || day != Main.dayTime || Main.CurrentFrameFlags.AnyActiveBossNPC)
+                return;
+            Player p = Main.player[whoAmI];
+            if (!p.active || !p.GetModPlayer<HeavensCrownPlayer>().Active)
+                return;
+            Main.time = Math.Clamp(time, 10.0, (day ? Main.dayLength : Main.nightLength) - 10.0);
+            NetMessage.SendData(MessageID.WorldData);
+        }
+    }
+}

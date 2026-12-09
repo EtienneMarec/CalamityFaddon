@@ -3870,6 +3870,16 @@ Rat, Xun'Bakyr de l'Eternal Pillow) avec leurs pouvoirs d'origine, à 550 dégâ
 - **Death Candle** [choix] : bougie (image de la Water Candle teintée de rouge) ; posée, près d'elle, buff « Death Candle »
   = l'Evil de la Demon Potion (apparitions ×11, sans cumul) ; Water Candle + Demon Potion à la Demon Altar ; 20 argent,
   rareté 4.
+- **Heaven's Crown [validé 09/12, idée de l'utilisateur]** (`Content/Items/CalamityPlus/HeavensCrown.cs`, page
+  `wiki/Main/Heaven_s Crown.txt` créée) : citée sans page (butin à 10 % du Heavenly Ogsculite, Ogswarm après
+  Providence), donc Calamity++ seulement ; reçoit l'idée « attraper le soleil et la lune » (règle : idée « à chaud »
+  sur un objet du wiki qui n'existe pas encore). Covering : en la portant, on attrape le soleil (ou la lune) au pointeur
+  comme au menu de Terraria. **[validé 09/12, choix A]** L'heure suit : vers la droite le temps avance, vers la gauche il
+  recule (même formule que le menu : position horizontale = heure), sans passer du jour à la nuit ; pour tout le monde
+  en multijoueur (paquet au serveur 10 fois par seconde au plus et au lâcher, puis `WorldData`). La hauteur ne change que
+  le dessin, pour celui qui tient l'astre (`sunModY` / `moonModY`, comme au menu). **[choix]** Impossible pendant un
+  combat de boss (garder la nuit pour un boss de nuit, éviter le jour de l'Empress...) ; cliquer l'astre ne sert pas
+  l'objet en main ; rareté 12 (Turquoise), vente 15 or ; image du wiki (`Heaven's_Crown.png`).
 
 ### Parchemins (03/12, page *Scrolls*, `Content/Items/Scrolls/Scrolls.cs`)
 

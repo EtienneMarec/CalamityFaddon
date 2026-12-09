@@ -126,7 +126,7 @@ intégrer leurs pages (ici, ou en sous-mods), et les addons pas encore classés.
 **Règle du 09/12** : ces idées vont d'abord sur les objets du wiki qui n'existent pas encore en jeu (pages sans objet,
 récompenses du Taming sans effet...), pas sur de nouveaux objets : il y en a déjà assez sans page.
 
-- (03/12) **Objet troll de fin de jeu** (un covering plutôt) : permet d'attraper le soleil ou la lune avec le pointeur et
+- ~~(03/12) **Objet troll de fin de jeu**~~ : **fait le 09/12** sur la Heaven's Crown (choix A, l'heure suit).  (un covering plutôt) : permet d'attraper le soleil ou la lune avec le pointeur et
   de les déplacer dans le ciel, comme dans le menu principal de Terraria. **Proposé le 09/12 : Heaven's Crown** (cité
   sans page, butin à 10 % du Heavenly Ogsculite, mini-boss de l'Ogswarm après Providence ; Calamity++ seulement, règle
   des objets cités), en attente de réponse (objet et : temps changé ou seulement visuel).
