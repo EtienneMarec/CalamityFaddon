@@ -127,7 +127,9 @@ intégrer leurs pages (ici, ou en sous-mods), et les addons pas encore classés.
 récompenses du Taming sans effet...), pas sur de nouveaux objets : il y en a déjà assez sans page.
 
 - (03/12) **Objet troll de fin de jeu** (un covering plutôt) : permet d'attraper le soleil ou la lune avec le pointeur et
-  de les déplacer dans le ciel, comme dans le menu principal de Terraria.
+  de les déplacer dans le ciel, comme dans le menu principal de Terraria. **Proposé le 09/12 : Heaven's Crown** (cité
+  sans page, butin à 10 % du Heavenly Ogsculite, mini-boss de l'Ogswarm après Providence ; Calamity++ seulement, règle
+  des objets cités), en attente de réponse (objet et : temps changé ou seulement visuel).
 - ~~(03/12) **Objet troll qui change de mode**~~ : **abandonné le 08/12** par l'utilisateur. Le mode est fixé au
   chargement (il faut recharger les mods), donc pas de bascule « à chaud » : l'idée perd son intérêt.
 - ~~(09/12) **Accessoire « spectateur » (multijoueur)**~~ : **fait le 09/12** sur la Bloated Gel (King Slime).  : les boss ne ciblent plus le joueur, le considèrent comme absent,
