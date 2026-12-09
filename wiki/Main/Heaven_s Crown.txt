@@ -9,14 +9,14 @@
 {{mode|'''Heaven's Crown''' is an item that only exists in Calamity++.|'''Heaven's Crown''' is a [[Godseeker Mode]] [[covering]] dropped by the [[Heavenly Ogsculite]] during the [[Ogswarm]]. While worn, the sun and the moon can be grabbed and moved across the sky, like on Terraria's main menu.}}
 
 == Effects ==
-* {{mode|None.|Hovering over the sun (or the moon at night) and holding the left mouse button grabs it; it follows the cursor until the button is released.}}
+* {{mode|None.|Clicking on the sun (or the moon at night) and holding the left mouse button grabs it; it follows the cursor until the button is released. The click has to start on the sun or the moon: holding the button while attacking and moving the cursor over it keeps attacking.}}
 * {{mode||The time of day follows the sun or the moon: moving it to the right makes time go forward, moving it to the left makes time go back. It cannot be dragged past sunset or sunrise: day stays day and night stays night.}}
 * {{mode||In multiplayer, the new time applies to everyone.}}
 
 == Notes ==
 * {{mode||It cannot be used while a boss is alive, so that a night boss cannot be kept at night, or a daytime enrage avoided, by moving the sun.}}
 * {{mode||Moving the sun or the moon up and down only changes where it is drawn for the player holding it, like on the main menu.}}
-* {{mode||Clicking the sun or the moon does not use the held item.}}
+* {{mode||Clicking the sun or the moon does not use the held item. Only the bright disc can be grabbed, not its glow.}}
 * {{mode||It does not work in a Don't dig up world during the day, where the sun is not drawn.}}
 
 == Trivia ==

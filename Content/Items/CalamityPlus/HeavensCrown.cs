@@ -40,19 +40,35 @@ namespace CalamityFandom.Content.Items.CalamityPlus
 
         public override void ResetEffects() => Active = false;
 
-        // Cliquer sur le soleil ou la lune ne sert pas l'objet en main
+        // Un clic commencé sur le soleil ou la lune ne sert pas l'objet en main (une attaque commencée ailleurs continue)
         public override bool CanUseItem(Item item) => !(Player.whoAmI == Main.myPlayer && HeavensCrownSystem.Busy);
     }
 
     public class HeavensCrownSystem : ModSystem
     {
-        /// <summary>Pointeur sur le soleil ou la lune, ou astre tenu (joueur local).</summary>
-        public static bool Busy => hovering || grabbing;
-        private static bool hovering, grabbing;
+        /// <summary>[choix 09/12] Rayon d'attrape : disque de 40 % de la taille de l'astre dessiné (le menu prend tout le
+        /// carré de l'image, halo compris : trop large, retour de l'utilisateur).</summary>
+        public const float GrabRadius = 0.4f;
+
+        /// <summary>Clic commencé sur le soleil ou la lune et toujours tenu (joueur local) : l'astre est attrapé.</summary>
+        public static bool Busy => pressOnSky;
+        private static bool hovering, grabbing, pressOnSky, prevLeft;
         private static uint lastSend;
         private static double pending = -1;
 
         public override void Load() => On_Main.DrawSunAndMoon += DrawSunAndMoon;
+
+        // [validé 09/12] On n'attrape l'astre que si le clic commence dessus : un clic commencé ailleurs (attaque en cours)
+        // qui passe sur le soleil continue l'attaque. Lu avant la mise à jour des joueurs, donc avant l'usage de l'objet.
+        public override void PostUpdateInput()
+        {
+            bool left = Main.mouseLeft && Main.hasFocus;
+            if (left && !prevLeft)
+                pressOnSky = hovering && CanGrab();
+            else if (!left)
+                pressOnSky = false;
+            prevLeft = left;
+        }
 
         public static bool CanGrab()
         {
@@ -72,7 +88,7 @@ namespace CalamityFandom.Content.Items.CalamityPlus
             {
                 if (grabbing)
                     Release();
-                hovering = grabbing = false;
+                hovering = grabbing = pressOnSky = false;
                 return;
             }
             bool day = Main.dayTime;
@@ -84,13 +100,11 @@ namespace CalamityFandom.Content.Items.CalamityPlus
             int y = (int)(sceneArea.bgTopY + curve * 250.0 + 180.0);
             float scale = (float)(1.2 - curve * 0.4) * Main.ForcedMinimumZoom * (day ? 1.1f : 1f);
             int size = (int)(width * scale);
-            var rect = new Rectangle(x - size / 2, y - size / 2 + (day ? Main.sunModY : Main.moonModY), size, size);
-            rect.Offset((int)sceneArea.SceneLocalScreenPositionOffset.X, (int)sceneArea.SceneLocalScreenPositionOffset.Y);
-
-            hovering = rect.Contains(Main.mouseX, Main.mouseY);
-            if (hovering || grabbing)
+            var center = new Vector2(x, y + (day ? Main.sunModY : Main.moonModY)) + sceneArea.SceneLocalScreenPositionOffset;
+            hovering = Vector2.Distance(center, new Vector2(Main.mouseX, Main.mouseY)) <= size * GrabRadius;
+            if (pressOnSky)
                 Main.LocalPlayer.mouseInterface = true;
-            if (!Main.mouseLeft || !(hovering || grabbing))
+            if (!Main.mouseLeft || !pressOnSky)
             {
                 if (grabbing)
                     Release();

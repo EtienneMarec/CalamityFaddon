@@ -20,7 +20,8 @@ gauche : l'appliquer à soi et à l'ennemi le plus proche).
 
 - [ ] (09/12) **Heaven's Crown** (`/wikigive Heaven's Crown`, Calamity++, à porter) : au pointeur, le soleil (ou la lune la
       nuit) s'attrape en maintenant le clic gauche et suit la souris ; vers la droite l'heure avance, vers la gauche elle
-      recule, sans passer du jour à la nuit ; l'arme en main ne sert pas en cliquant l'astre. Rien pendant un boss. En
+      recule, sans passer du jour à la nuit ; l'arme en main ne sert pas en cliquant l'astre ; seul le disque s'attrape (pas
+      le halo) ; une attaque commencée ailleurs qui passe sur le soleil continue sans l'attraper. Rien pendant un boss. En
       multijoueur, l'heure change pour les autres. Full Fandom : l'objet n'existe pas. Butin du Heavenly Ogsculite (10 %)
 - [ ] (09/12) **Bloated Gel** (Taming de King Slime ; `/wikigive Bloated Gel`, à tester à deux en multijoueur, Calamity++) :
       King Slime apprivoisé la lâche. Avec la gelée : un boss ne vous cible pas, ne vous touche pas (corps, sbires,

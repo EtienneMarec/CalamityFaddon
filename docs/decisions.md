@@ -3878,8 +3878,12 @@ Rat, Xun'Bakyr de l'Eternal Pillow) avec leurs pouvoirs d'origine, à 550 dégâ
   recule (même formule que le menu : position horizontale = heure), sans passer du jour à la nuit ; pour tout le monde
   en multijoueur (paquet au serveur 10 fois par seconde au plus et au lâcher, puis `WorldData`). La hauteur ne change que
   le dessin, pour celui qui tient l'astre (`sunModY` / `moonModY`, comme au menu). **[choix]** Impossible pendant un
-  combat de boss (garder la nuit pour un boss de nuit, éviter le jour de l'Empress...) ; cliquer l'astre ne sert pas
-  l'objet en main ; rareté 12 (Turquoise), vente 15 or ; image du wiki (`Heaven's_Crown.png`).
+  combat de boss (garder la nuit pour un boss de nuit, éviter le jour de l'Empress...) ; rareté 12 (Turquoise), vente
+  15 or ; image du wiki (`Heaven's_Crown.png`).
+  - **[validé 09/12]** L'astre ne s'attrape que si le clic commence dessus : un clic commencé ailleurs (attaque en cours)
+    qui passe sur le soleil continue l'attaque et n'attrape rien. Un clic commencé sur l'astre ne sert pas l'objet en main.
+  - **[validé 09/12]** Rayon d'attrape réduit : **[choix]** disque de 40 % de la taille de l'astre dessiné (le menu de
+    Terraria prend tout le carré de l'image, halo compris).
 
 ### Parchemins (03/12, page *Scrolls*, `Content/Items/Scrolls/Scrolls.cs`)
 
