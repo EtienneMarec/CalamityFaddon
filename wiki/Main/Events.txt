@@ -179,7 +179,7 @@ A [[magic gun]], a [[spy]] [[Bombs|bomb]], and a unique [[ranged weapon]] are dr
 {{biome
 |name=Martian Madness
 |drop=
-'''From [[tgc:Martian Officer|Martian Officer]]s, [[tgc:Brain Scrambler|Brain Scrambler]]s,<br/>[[tgc:Gray Grunt|Gray Grunt]]s, [[tgc:Giga Zapper|Giga Zapper]]s, [[tgc:Martian Engineer|Martian Engineer]]s,<br/>[[tgc:Ray Gunner|Ray Gunner]]s, and [[tgc:Scutlix Rider|Scutlix Rider]]s:'''
+'''From [[tgc:Martian Officer|Martian Officer]]s, [[tgc:Brain Scrambler|Brain Scrambler]]s,<br/>[[tgc:Gray Grunt|Gray Grunt]]s, [[tgc:Gigazapper|Giga Zapper]]s, [[tgc:Martian Engineer|Martian Engineer]]s,<br/>[[tgc:Ray Gunner|Ray Gunner]]s, and [[tgc:Scutlix Gunner|Scutlix Rider]]s:'''
 :{{item|Shock Grenade}}
 '''From [[Martian Walker]]s:'''
 :{{item|Wingman}}

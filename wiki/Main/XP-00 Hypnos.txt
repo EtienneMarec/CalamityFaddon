@@ -97,7 +97,7 @@ When spawned, XP-00 Hypnos will appear above the player who initiated the encoun
 *The cooldown between attacks is reduced.
 *Attack speeds are increased.
 
-=== On the [[Tgc:For the worthy|For the worthy]] seed ===
+=== On the [[Tgc:For the Worthy|For the worthy]] seed ===
 *Is 75% larger.
 *Moves faster.
 *Each Plug has two Aergia Neurons connected to it.

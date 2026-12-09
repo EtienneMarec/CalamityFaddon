@@ -25,7 +25,7 @@
 
 == Notes ==
 *Bloodfire Bullets increase the player's <code>lifeRegenTime</code> variable by 2 frames per enemy hit.
-**The variable represents the number of frames since the last time the player has been hit, with a maximum of 3600 frames, or 60 seconds. The higher the number, the higher the regeneration. An exact formula of the regeneration rate which depends on this variable can be found [[tgc:Health Regeneration|here]].
+**The variable represents the number of frames since the last time the player has been hit, with a maximum of 3600 frames, or 60 seconds. The higher the number, the higher the regeneration. An exact formula of the regeneration rate which depends on this variable can be found [[tgc:Health regeneration|here]].
 *The amount of damage boosted by the Bloodfire Bullet is equal to <code>(1 + 0.1 * lifeRegen) * lifeRegenTime / 100</code>
 **This does ''not'' apply if the player's life regeneration is less than zero.
 **Since the damage application only occurs when the enemy has been hit, this damage addition is flat and is therefore calculated after all other damage bonuses.

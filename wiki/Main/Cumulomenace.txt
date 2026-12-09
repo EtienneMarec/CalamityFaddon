@@ -104,13 +104,13 @@ When spawned, the Cumulomenace will descend from the sky accompanied with the ty
 *For Attack C, volleys of cloud bullets [[File:Cloud bullet 2.gif]] are fired in three directions in Phase 2 while volleys of blue lightning bolts are fired in four directions in Phase 3.
 *For Attack D, the spread of projectiles following the final charge attack fly through much faster and after 3 seconds, redirect themselves back to the point from where they were fired.
 *For Attack F, the lightning orbs [[File:Lightning Orb.gif]] spawned around Cumulomenace will no longer slowly chase after the player. However, a row of lightning orbs [[File:Lightning Orb.gif]] spawns above a player spacing out from one another shooting a single blue lightning bolt both upwards and downwards before disappearing. The next row appears three seconds later.
-===On the [[Tgc:For the worthy|For the worthy]] seed===
+===On the [[Tgc:For the Worthy|For the worthy]] seed===
 *Cumulomenace becomes 50% smaller.
 *All of Cumulomenace's projectiles explode on contact.
 *Any [[File:Shocktelegraph.gif]] that doesn't move will regularly fire blue lightning bolts towards the nearest player every second.
 *The world is plunged into a [[tgc:Thunderstorm|Thunderstorm]] no matter the phase and will last even up until a few minutes after the Cumulomenace has been defeated. 
 *For every attack that involves the Cumulomenace itself to move, it moves 75% faster.
-===Simultaneously in [[Malice Mode]] and on the [[Tgc:For the worthy|For the worthy]] seed=== 
+===Simultaneously in [[Malice Mode]] and on the [[Tgc:For the Worthy|For the worthy]] seed=== 
 *Cumulomenace is 75% smaller.
 *All cloud bullets [[File:Cloud bullet 2.gif]] are replaced with blue lightning bolts.
 *The beam of blue lightning bolts during Cumulomenace's desperation phase lasts a full minute.

@@ -64,7 +64,7 @@ Monstro will spawn shortly after the Bloody Vein is inserted. He starts off daze
 ===In [[Death Mode]]===
 *Slams are now predictive.
 
-===On the [[tgc:For_the_worthy|For the worthy]] seed===  
+===On the [[tgc:For the Worthy|For the worthy]] seed===  
 *Summons Wandering Eyes instead of Demon Eyes.
 ==Aftermath==   
 *Once Monstro is defeated for the first time, either [[tgc:Copper_Ore|Copper]] or [[tgc:Tin_Ore|Tin]] ore will spawn in the world.

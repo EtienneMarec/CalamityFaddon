@@ -69,7 +69,7 @@ When the player selects the Sea King's "Help" option, they will be granted the '
 '''During [[Hardmode]]:'''
 *"Have you heard of the story of [[Archmage|Archmage Permafrost]]? Rumor has it he's been locked away in an icy prison by Lord Yharim. Perhaps you would be able to free him if [[Cryogen]] was destroyed." (only if Cryogen has not been defeated)
 *"I would recommend saving some of your old items. You never know if you can engineer them into stronger weapons in the future."
-*"Once those [[tgc:Mechanical Bosses|mechanical creation]]s have been defeated you would do well to seek out the crippled clone of the witch, [[Calamitas]]. It might provide some useful weaponry."
+*"Once those [[tgc:Mechanical bosses|mechanical creation]]s have been defeated you would do well to seek out the crippled clone of the witch, [[Calamitas]]. It might provide some useful weaponry."
 *"If you take an [[Charred Idol|idol]] down to the Brimstone Crags you might be able to see just [[Brimstone Elemental|what is lurking in the shadows]]."
 *"The Brimstone Crags...Yharim despised that place, and did everything he could to raze it to the ground. It might explain a few things about him."
 *"If you've gathered the souls used to power those automatons head once more to the jungle. You will find a [[tgc:Plantera|powerful enemy]] to fight, which will unleash the full [[Perennial Ore|fervor of the jungle]] once defeated. Do not underestimate it!"

@@ -61,7 +61,7 @@ When spawned, XB-10 HuY will appear in the background and charge into the foregr
 *Performs a random Phase 2 attack every 5 attacks in Phase 1, and performs a random Phase 3 attack every 3 attacks below 50% health.
 *The cooldown between attacks is decreased.
 *Attack speed is increased.
-===On the [[Tgc:For the worthy|For the worthy]] seed===
+===On the [[Tgc:For the Worthy|For the worthy]] seed===
 *Is 25% larger.
 *Moves faster.
 *Projectiles are 50% larger.

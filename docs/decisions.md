@@ -6368,6 +6368,18 @@ dans un monde Crimson (pages).
   `buildIgnore`. Les images du wiki partaient dans le `.tmod` (38 Mo, 2164 avertissements « unknown image type », un
   empaquetage de plusieurs heures) ; il fait maintenant 7,8 Mo et se construit en 17 s.
 
+### Liens vers le wiki de Terraria (09/12)
+
+- **[technique 09/12]** Le Fandom écrit des liens et redirections `tgc:` avec une casse que terraria.wiki.gg ne
+  connaît pas (`[[tgc:Nebula Armor]]`, la page s'appelle « Nebula armor ») : on arrivait sur une page vide du wiki de
+  Terraria. `tools/fix_tgc_links.py` relève les 2188 cibles, demande à l'API de terraria.wiki.gg lesquelles existent
+  (cache `data/tgc_titles.json`), corrige la casse (casse « phrase » puis recherche de titres) et réécrit `wiki/`.
+  12 cibles corrigées ainsi, 9 à la main (fautes de frappe et anciens noms du Fandom : Hermes Boot, Red Admrial
+  Butterfly, Magic Regeneration Potion → Mana Regeneration Potion, Underground Mushroom → Glowing Mushroom biome,
+  Scutlix Rider → Scutlix Gunner, Slowness → Slow, Giga Zapper → Gigazapper, Night%27s Edge, Coverings →
+  Accessories), les « Lunar Hamaxe » vers la page de chaque hamaxe. Restent sans page : Confetti Grenade (redirection
+  du Fandom vers un objet qui n'existe pas), Poobium Bar (inventé), Template:Hint.
+
 ## 11. Addons (« community modifications », `reports/addons.md`) et sources de `OtherMods/`
 
 - **[validé 29/10]** Règle générale : ce que le Fandom attribue à un addon est **faux ou erroné**. Soit c'est inventé de

@@ -160,7 +160,7 @@ He Then dashes at you and you become one with the Poo.
 * Arena hazards are permanently active during Phase 3 and Phase 4
 * Getting hit by a Poobis Coin spawns an additional delayed coin at the hit location
 
-=== On the [[Tgc:For the worthy|For the worthy]] seed ===
+=== On the [[Tgc:For the Worthy|For the worthy]] seed ===
 
 * All Poobis Coin projectiles are affected by increased gravity, causing steeper arcs and faster ground rebounds
 * Poobis Coins shatter into two smaller coins on their first impact
@@ -171,7 +171,7 @@ He Then dashes at you and you become one with the Poo.
 * Mini-Poobis Deployment spawns drones that bounce once before activating
 * Poobis Prime is Permanently Twice as Fast in his dashes.
 
-=== Simultaneously in [[Malice Mode]] and on the [[Tgc:For the worthy|For the worthy]] seed ===
+=== Simultaneously in [[Malice Mode]] and on the [[Tgc:For the Worthy|For the worthy]] seed ===
 
 * All Poobis Coins have strong gravity plus post-bounce acceleration
 * Poobis Coin Scatter becomes Poobis Coin Deluge: massive downward coin waves with fragment splits

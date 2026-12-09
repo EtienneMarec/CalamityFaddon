@@ -31,7 +31,7 @@
 
 == See Also ==
 *The [[Vanilla changes#Mechanics|changes]] the mod makes to vanilla coverings.
-*[[tgc:Coverings|Coverings]] on the vanilla wiki.
+*[[tgc:Accessories|Coverings]] on the vanilla wiki.
 
 {{Master Template Equipables
 | show-main = yes

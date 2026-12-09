@@ -128,7 +128,7 @@ Crabulon enrages outside of the Glowing Mushroom biome and on the [[Surface]], i
 *Fungal Blasts travel 3 times as fast.
 *Inflicts Distorted for 5 seconds on contact.
 
-=== On the [[tgc:For_the_worthy|For the worthy]] seed ===
+=== On the [[tgc:For the Worthy|For the worthy]] seed ===
 *Defense increased to 25.
 *Moves faster.
 *Is 150% larger.

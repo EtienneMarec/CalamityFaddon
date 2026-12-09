@@ -51,6 +51,7 @@ python tools/gen_vanilla_recipes_page.py        # page Vanilla item recipes de w
 python tools/miraheze_export.py                 # wiki/ -> miraheze/ : wiki en ligne (calamityfaddon.miraheze.org), docs/WIKI.md
 python tools/miraheze_sync.py status            # ce qui a changé ; « pages » / « files » : envoi (lancé par l'utilisateur)
 python tools/fetch_shared_files.py              # images du wiki Terraria affichées par le Fandom -> terraria_sprites/ (+ redirections)
+python tools/fix_tgc_links.py                   # liens tgc: de wiki/ dont la casse n'existe pas sur terraria.wiki.gg (réseau ; --dry-run)
 python tools/selftest.py                        # serveur sans interface + Common/Debug/SelfTest.cs (jeu fermé :
                                                 # sinon TML003, le .tmod n'est pas réécrit et selftest.py refuse de tourner)
 ```

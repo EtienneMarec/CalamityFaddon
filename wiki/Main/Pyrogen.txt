@@ -118,7 +118,7 @@ Leaving the Underworld will cause Pyrogen to enrage, causing it's attack speeds 
 ===In [[Death Mode]]===
 *Now teleports regardless of phase.
 
-===On the [[tgc:For_the_worthy|For the worthy]] seed===
+===On the [[tgc:For the Worthy|For the worthy]] seed===
 *Pyrogen is 50% smaller.
 *Pyrogen's shield is 100% bigger.
 **The amount of shards comprising Pyrogen's shield is doubled in order to make up for this.

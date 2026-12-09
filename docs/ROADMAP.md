@@ -122,12 +122,25 @@ intégrer leurs pages (ici, ou en sous-mods), et les addons pas encore classés.
 
 ## Idées de l'utilisateur à placer
 
-À reprendre dès qu'une page du wiki (objet sans effet clair, objet « troll », objet cité sans page) peut les accueillir :
+À reprendre dès qu'une page du wiki (objet sans effet clair, objet « troll », objet cité sans page) peut les accueillir.
+**Règle du 09/12** : ces idées vont d'abord sur les objets du wiki qui n'existent pas encore en jeu (pages sans objet,
+récompenses du Taming sans effet...), pas sur de nouveaux objets : il y en a déjà assez sans page.
 
 - (03/12) **Objet troll de fin de jeu** (un covering plutôt) : permet d'attraper le soleil ou la lune avec le pointeur et
   de les déplacer dans le ciel, comme dans le menu principal de Terraria.
 - ~~(03/12) **Objet troll qui change de mode**~~ : **abandonné le 08/12** par l'utilisateur. Le mode est fixé au
   chargement (il faut recharger les mods), donc pas de bascule « à chaud » : l'idée perd son intérêt.
+- (09/12) **Accessoire « spectateur » (multijoueur)** : les boss ne ciblent plus le joueur, le considèrent comme absent,
+  et il ne peut pas leur faire de dégâts (pour faire autre chose pendant que les amis combattent). Pas pour les
+  événements ni les ennemis ordinaires. À vérifier : qu'on ne puisse pas s'en servir pour faire du « support » pendant
+  les combats. **Réponses du 09/12** : Calamity++ seulement ; **pas un nouvel objet** : le mettre sur un objet du wiki
+  qui n'existe pas encore en jeu et qui s'obtient tôt (proposé : Bloated Gel, récompense du Taming de King Slime, dans
+  l'esprit de la Royal Gel ; sinon En Passant, Brain of Cthulhu ; Dracula's Charm écarté : page vide mais recette de fin
+  de jeu) ; état verrouillé pendant tout un combat, même avec un délai ou une animation
+  d'apparition du boss ; le joueur ne compte pas dans la vie du boss ; soins et buffs d'équipe (Nebula, healers et bardes
+  de Thorium) bloqués en changeant l'équipe du joueur sans que ça se voie ; les objets qui absorbent les dégâts des
+  coéquipiers (Paladin's Shield...) restent permis (une stratégie). Place sur le wiki : page de l'objet + tableau de la
+  page Aggro.
 
 ## Ennemis d'addons imaginaires (08/12)
 

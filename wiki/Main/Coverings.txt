@@ -1401,7 +1401,7 @@ The Calamity Mod adds 28 new covering sets. 12 sets can be obtained [[Pre-Hardmo
 **Effect of the Life Boosters is halved to increase life regeneration by 2.5/5/7.5 per second.
 |}
 ==See also==
-*[[tgc:Coverings|Coverings]] on the vanilla Terraria wiki
+*[[tgc:Accessories|Coverings]] on the vanilla Terraria wiki
 *The [[Minions#Coverings Set Minions|minions]] summoned by certain covering sets.
 {{Master Template Equipables
 |show-main = yes

@@ -112,7 +112,7 @@ When spawned, the Derellect will rise from the ground below its summoner, sputte
 *Drones not included in a particular attack aggressively ram the player rather than remaining idle.
 *Attack speeds are significantly increased.
 
-=== On the [[Tgc:For the worthy|For the worthy]] seed ===
+=== On the [[Tgc:For the Worthy|For the worthy]] seed ===
 *Is 75% larger.
 *Signal Drones actively attempt to position behind the boss when idle.
 *Signal Drones will go through their plug phase regardless of difficulty and continue to use their plugged attacks while unplugged.
@@ -120,7 +120,7 @@ When spawned, the Derellect will rise from the ground below its summoner, sputte
 *Moves 50% faster while firing the Signal Beam.
 *Three mirror images of Derellect appear around the player between attacks in Phase 3. These mirror the boss's movements and become more opaque as the boss loses health.
 
-=== Simultaneously in [[Malice Mode]] and on the [[Tgc:For the worthy|For the worthy]] seed ===
+=== Simultaneously in [[Malice Mode]] and on the [[Tgc:For the Worthy|For the worthy]] seed ===
 
 * Signal Drones will not die at all, becoming invincible permanently when reaching 1HP.
 ** When all 12 Drones are invincible, the fight will proceed normally, however they will continue to attack in tandem with the Derellect until it is defeated.
