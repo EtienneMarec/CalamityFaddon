@@ -9,7 +9,6 @@ Colonnes : **Img** = image sur le wiki (✔) ou à dessiner (✘, liste `docs/SP
 débloque en Calamity++. Liste brute des noms : `reports/mentioned_missing.md` (`tools/mentioned_missing.py`).
 
 **Pas dans ce fichier** (déjà ailleurs ou autre règle) :
-- Les 15 récompenses de Taming : propositions A/B déjà dans `docs/decisions.md` (section Taming, « Récompenses »).
 - Les **parchemins** (Abzu, Aeroscript, Scroll of Night...) : la page de groupe *Scrolls* les décrit → contenu normal du
   wiki, dans les deux modes. Seuls les 8 marqués « WIP » sur cette page ont besoin d'une proposition (section 5).
 - Les **anciens objets de Calamity** cités seulement par des listes (Cosmic Bolter, Fabstaff, Proporse Pistol, Seared Pan,
@@ -251,3 +250,28 @@ n'a de sprite sur le wiki, tous ✘) :
 | Exo Dogtooth | Blockhound (12,5 %) | accessoire : morsure, les coups critiques infligent Bleeding | matériau : 3 Exo Dogtooth + Bone → sifflet qui invoque un petit Blockhound familier |
 | Onyx Shiv | Onyx Kinsman (50 % / 100 %) | dague (rogue) qui traverse 2 ennemis, frappe furtive : éclats d'onyx | épée courte (Shortstrike) qui baisse la défense de la cible |
 | Squidbeak Shotgun | Depressed Cephalopod (12 %) | fusil à pompe qui tire de l'encre (Confused, aveugle les ennemis) | fusil à pompe : salve de 5 balles et une flaque d'encre qui ralentit |
+
+## 12. Récompenses du Taming (page *Taming*)
+
+Déplacées ici le 09/12 depuis `docs/decisions.md` (section Taming, proposées le 31/10). Règle **[validé 31/10]** : même
+objet dans les deux modes, souvenir sans effet en Full Fandom (infobulle « A keepsake... »), vrai effet en Calamity++.
+Aucun sprite sur le wiki (✘, `docs/SPRITES.md`). Wulfrum Hardhat et Wulfrum Lenses ont une page (effets décrits, dans les
+deux modes) et viennent avec leurs boss. A = proposition du 31/10, B = proposition suivante.
+
+| Récompense | Boss | A | B |
+|---|---|---|---|
+| Bloated Gel | King Slime | accessoire : pas de dégâts de chute ; une chute de haut fait rebondir | accessoire : bouclier de gelée qui absorbe un coup toutes les 30 s et rend l'agresseur Slimed |
+| Hydrated Pendant | Desert Scourge | accessoire : souffle ×2 ; immunité à On Fire! et aux tempêtes de sable ; +10 % de vitesse dans le désert | accessoire : toujours Wet (immunité au feu) ; +1 PV/s dans l'eau ; les attaques mouillent (Wet) |
+| Dizzy Lens | Eye of Cthulhu | accessoire : les ennemis qui vous touchent sont Confused 3 s ; +3 % de critique | accessoire : tourner autour d'un ennemi (rester près de lui en bougeant) monte le critique jusqu'à +10 % |
+| Blessed Fungus | Crabulon | accessoire : +1 PV/s (+2 dans le biome champignon) | accessoire : les potions de soin rendent 15 % de plus et font pousser un champignon qui soigne 10 PV |
+| Worm Platter | Eater of Worlds | nourriture qui ne se consomme pas : Exquisitely Stuffed 30 min, recharge 30 min | nourriture : chaque aliment mangé ensuite allonge le buff au lieu de le remplacer (3 fois au plus) |
+| En Passant | Brain of Cthulhu | accessoire : esquive un coup toutes les 20 s par un pas de côté | accessoire : riposte, +10 % de dégâts contre un ennemi qui vous a touché dans les 5 dernières secondes |
+| Blighted Tome | The Hive Mind | arme magique : nuages de Shade (zone, Brain Rot), ~18 dégâts | accessoire : +5 % de dégâts magiques, les sorts ont 10 % de chances d'infliger Brain Rot |
+| Ball of Worms | The Perforators | familier : un petit Estranged Son suit le joueur | arme d'invocation : un Estranged Son sbire qui creuse vers les ennemis |
+| Motherbrain | Queen Bee | accessoire : les abeilles du joueur deviennent des Giant Bees ; +1 abeille par essaim | accessoire : les abeilles du joueur vivent 2 fois plus longtemps et infligent Confused |
+| Skeletron's Fist | Skeletron | arme de mêlée : gant qui lance une main osseuse qui revient | accessoire : +12 % de vitesse de mêlée et de recul ; vrai corps-à-corps +10 % de dégâts |
+| Fate | Wall of Flesh | accessoire : toutes les 3 min, survit à un coup mortel avec 1 PV | accessoire : sous 25 % de vie, +10 % de dégâts et 10 % d'esquive ; **C retenu [validé 08/12, idée de l'utilisateur]** : fait, voir `docs/decisions.md` (section Taming) |
+| Melting Ice Cube | Cryogen | accessoire : immunité à Chilled, Frozen et Frostburn ; les attaques infligent Frostburn | accessoire : aura de froid qui ralentit de 15 % les ennemis proches ; +10 % de vitesse dans la chaleur (enfer, Crag) |
+| Frozen Heater | Pyrogen | accessoire : immunité à On Fire!, Burning et 2 s de lave ; les attaques infligent Brimstone Flames | accessoire : +2 PV/s dans la neige et immunité à Chilled ; dégâts de lave divisés par 2 |
+| Shiny Lipstick | The Destroyer | accessoire : aura, les ennemis à moins de 15 blocs font 10 % de dégâts en moins | accessoire : les dashs rendent invincible 0,5 s de plus ; les ennemis traversés sont Lovestruck |
+| Worship 101 | Lunatic Cultist | accessoire : +1 sbire et +10 % de dégâts d'invocation | accessoire : +1 tourelle et les sbires attaquent 15 % plus vite |
