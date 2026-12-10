@@ -3,6 +3,8 @@ using System.Collections.Generic;
 using CalamityFandom.Common.Config;
 using CalamityFandom.Content.NPCs.Inventors;
 using Microsoft.Xna.Framework;
+using Microsoft.Xna.Framework.Graphics;
+using Terraria.GameContent;
 using Terraria;
 using Terraria.Audio;
 using Terraria.GameContent.ItemDropRules;
@@ -117,6 +119,9 @@ namespace CalamityFandom.Content.Items.Taming
     {
         /// <summary>[choix 10/12] Accélération par tick, vitesse max, freinage sans touche.</summary>
         public const float Accel = 0.45f, MaxSpeed = 11f, Drag = 0.94f;
+        /// <summary>[validé 10/12] Taille : un peu moins de 2 blocs (32 px) de haut et de long. Dessin de 30 px, collision de
+        /// 28 px (passe dans un tunnel de 2 blocs).</summary>
+        public const int DrawSize = 30, HitboxSize = 28;
 
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.GiantBee;
 
@@ -124,8 +129,7 @@ namespace CalamityFandom.Content.Items.Taming
 
         public override void SetDefaults()
         {
-            Projectile.width = Projectile.height = 22;
-            Projectile.scale = 1.6f;
+            Projectile.width = Projectile.height = HitboxSize;
             Projectile.friendly = Projectile.hostile = false;
             Projectile.penetrate = -1;
             Projectile.tileCollide = true;
@@ -168,8 +172,7 @@ namespace CalamityFandom.Content.Items.Taming
             if (Main.netMode == NetmodeID.Server)
                 Terraria.RemoteClient.CheckSection(Projectile.owner, Projectile.Center);
 
-            // Léger flottement, lumière de miel, battements d'ailes
-            Projectile.position.Y += (float)Math.Sin(Main.GameUpdateCount * 0.15f) * 0.15f;
+            // Lumière de miel, battements d'ailes (le flottement n'est que dessiné : il ne déplace pas la collision)
             Lighting.AddLight(Projectile.Center, 0.9f, 0.7f, 0.25f);
             if (Math.Abs(Projectile.velocity.X) > 0.2f)
                 Projectile.spriteDirection = Projectile.direction = Math.Sign(Projectile.velocity.X);
@@ -183,6 +186,21 @@ namespace CalamityFandom.Content.Items.Taming
 
         // Se cogne aux blocs sans disparaître
         public override bool OnTileCollide(Vector2 oldVelocity) => false;
+
+        // Dessin centré sur la collision, à la taille voulue (le dessin par défaut à ×1,6 débordait dans les sols et
+        // plafonds plats : retour du 10/12)
+        public override bool PreDraw(ref Color lightColor)
+        {
+            Texture2D tex = TextureAssets.Projectile[Type].Value;
+            int frameHeight = tex.Height / Main.projFrames[Type];
+            var frame = new Rectangle(0, frameHeight * Projectile.frame, tex.Width, frameHeight);
+            float scale = DrawSize / (float)Math.Max(tex.Width, frameHeight);
+            float bob = (float)Math.Sin(Main.GameUpdateCount * 0.15f) * 1.5f;
+            Main.EntitySpriteDraw(tex, Projectile.Center + new Vector2(0f, bob) - Main.screenPosition, frame,
+                Projectile.GetAlpha(lightColor), Projectile.rotation, frame.Size() / 2f, scale,
+                Projectile.spriteDirection == -1 ? SpriteEffects.FlipHorizontally : SpriteEffects.None, 0);
+            return false;
+        }
 
         public override void OnKill(int timeLeft)
         {

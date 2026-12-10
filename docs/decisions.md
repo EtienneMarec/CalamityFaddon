@@ -563,7 +563,10 @@ l'effet, vulnérable = 200 %). Tout le reste est un choix, réglable dans `Commo
   - **[validé 10/12]** Pour l'instant ni explosion, ni limite de portée, ni batterie.
   - **[choix]** Vol libre avec inertie (accélération 0,45/tick, vitesse max 11, freinage ×0,94 sans touche), se cogne aux
     blocs sans disparaître, lumière de miel (pour regarder dans les grottes), léger flottement ; ne touche rien et ne
-    peut pas être touchée. Image de la Giant Bee de Terraria agrandie ×1,6.
+    peut pas être touchée. Image de la Giant Bee de Terraria. **[validé 10/12]** Un peu moins de 2 blocs de haut et de
+    long (dessin 30 px, collision 28 px : passe dans un tunnel de 2 blocs). **[technique]** Dessinée centrée sur sa
+    collision et flottement seulement dessiné : à ×1,6, le dessin débordait de la collision et l'abeille semblait
+    traverser les sols et plafonds plats (retour du 10/12).
   - **[technique]** En multijoueur, le serveur envoie au pilote le terrain autour de l'abeille
     (`RemoteClient.CheckSection`), sinon il ne le reçoit qu'autour du personnage.
   - **[choix]** Outil, rareté 3 (Orange), vente 1 or ; sprite provisoire de Claude (cerveau rayé de miel).
