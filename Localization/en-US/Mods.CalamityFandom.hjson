@@ -1914,6 +1914,17 @@ Items: {
 			'''
 	}
 
+	Motherbrain: {
+		DisplayName: Motherbrain
+		Tooltip:
+			'''
+			Releases a big bee drone that you fly around with the movement keys
+			The camera follows the bee while you stay still
+			Right click to call it back
+			'''
+		Souvenir: A keepsake of the Queen Bee, tamed by bringing her bees home instead of fought
+	}
+
 	SoothingService: {
 		DisplayName: Soothing
 		Tooltip: The Zoologist soothes this boss so it can be tamed again
@@ -7238,6 +7249,7 @@ Items: {
 }
 
 Projectiles: {
+	MotherbrainDrone.DisplayName: Motherbrain Bee
 	VangarBlades.DisplayName: Vangar Blades
 	PastranionBowl.DisplayName: Pastranion
 	PastranionStrand.DisplayName: Strand

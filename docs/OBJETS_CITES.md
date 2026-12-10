@@ -27,6 +27,10 @@ débloque en Calamity++. Liste brute des noms : `reports/mentioned_missing.md` (
 |---|---|---|---|---|
 | Death Candle | Demon Potion (« sert à fabriquer ») | ✘ | bougie posée : près d'elle, effet de l'Evil (apparitions ×11) ; Water Candle + Demon Potion | potion-bougie consommable : 10 min d'Evil plus fort (×15), mais +10 % de dégâts subis |
 | War, Horseman of the Apocalypse | recette de la Cosmic Anvil (Iron Shortsword + Auric/Cosmilite + 300 Bloodbath Dye) | ✘ (Iron Shortsword du jeu teintée) | **les deux modes** (07/12) : sans effet en Full Fandom, épée courte de fin de jeu en Calamity++ (666, War Cleave, 3 lames du ciel à chaque ennemi tué) | invocation : cavalier rouge |
+| Fate | Taming (Wall of Flesh) | ✘ (provisoire) | **C** (08/12, idée de l'utilisateur) : souvenir en Full Fandom ; Calamity++ : la Rage réduit les dégâts subis (35 à 60 %) et l'Adrénaline donne de la vitesse au lieu des dégâts | non retenus : A accessoire : toutes les 3 min, survit à un coup mortel avec 1 PV ; B accessoire : sous 25 % de vie, +10 % de dégâts et 10 % d'esquive |
+| Bloated Gel | Taming (King Slime) | ✘ (provisoire) | **C** (09/12, idée de l'utilisateur) : souvenir en Full Fandom ; Calamity++ : accessoire « spectateur » (les boss ignorent le porteur, qui ne peut pas les toucher ; équipe à part pendant le combat) | non retenus : A accessoire : pas de dégâts de chute ; une chute de haut fait rebondir ; B accessoire : bouclier de gelée qui absorbe un coup toutes les 30 s et rend l'agresseur Slimed |
+| Heaven's Crown | Heavenly Ogsculite (butin, 10 %) | ✔ | (09/12, idée de l'utilisateur, choix A) Calamity++ seulement : covering, on attrape le soleil ou la lune au pointeur comme au menu, l'heure suit (pas pendant un boss) | B : seulement visuel (l'heure ne change pas) |
+| Motherbrain | Taming (Queen Bee) | ✘ (provisoire) | **C** (10/12, idée de l'utilisateur) : souvenir en Full Fandom ; Calamity++ : drone « FPV », une grosse abeille pilotée aux touches de déplacement, caméra qui la suit (explorer, s'amuser) | non retenus : A accessoire : les abeilles du joueur deviennent des Giant Bees ; +1 abeille par essaim ; B accessoire : les abeilles du joueur vivent 2 fois plus longtemps et infligent Confused |
 
 ## 1. Matériaux qui débloquent des recettes
 
@@ -257,11 +261,11 @@ n'a de sprite sur le wiki, tous ✘) :
 Déplacées ici le 09/12 depuis `docs/decisions.md` (section Taming, proposées le 31/10). Règle **[validé 31/10]** : même
 objet dans les deux modes, souvenir sans effet en Full Fandom (infobulle « A keepsake... »), vrai effet en Calamity++.
 Aucun sprite sur le wiki (✘, `docs/SPRITES.md`). Wulfrum Hardhat et Wulfrum Lenses ont une page (effets décrits, dans les
-deux modes) et viennent avec leurs boss. A = proposition du 31/10, B = proposition suivante.
+deux modes) et viennent avec leurs boss. A = proposition du 31/10, B = proposition suivante. Les récompenses faites
+(Fate, Bloated Gel, Motherbrain) sont passées en section 0, « Déjà fait » (10/12).
 
 | Récompense | Boss | A | B |
 |---|---|---|---|
-| Bloated Gel | King Slime | accessoire : pas de dégâts de chute ; une chute de haut fait rebondir | accessoire : bouclier de gelée qui absorbe un coup toutes les 30 s et rend l'agresseur Slimed ; **C retenu [validé 09/12, idée de l'utilisateur]** : accessoire « spectateur », fait, voir `docs/decisions.md` (section Taming) |
 | Hydrated Pendant | Desert Scourge | accessoire : souffle ×2 ; immunité à On Fire! et aux tempêtes de sable ; +10 % de vitesse dans le désert | accessoire : toujours Wet (immunité au feu) ; +1 PV/s dans l'eau ; les attaques mouillent (Wet) |
 | Dizzy Lens | Eye of Cthulhu | accessoire : les ennemis qui vous touchent sont Confused 3 s ; +3 % de critique | accessoire : tourner autour d'un ennemi (rester près de lui en bougeant) monte le critique jusqu'à +10 % |
 | Blessed Fungus | Crabulon | accessoire : +1 PV/s (+2 dans le biome champignon) | accessoire : les potions de soin rendent 15 % de plus et font pousser un champignon qui soigne 10 PV |
@@ -269,9 +273,7 @@ deux modes) et viennent avec leurs boss. A = proposition du 31/10, B = propositi
 | En Passant | Brain of Cthulhu | accessoire : esquive un coup toutes les 20 s par un pas de côté | accessoire : riposte, +10 % de dégâts contre un ennemi qui vous a touché dans les 5 dernières secondes |
 | Blighted Tome | The Hive Mind | arme magique : nuages de Shade (zone, Brain Rot), ~18 dégâts | accessoire : +5 % de dégâts magiques, les sorts ont 10 % de chances d'infliger Brain Rot |
 | Ball of Worms | The Perforators | familier : un petit Estranged Son suit le joueur | arme d'invocation : un Estranged Son sbire qui creuse vers les ennemis |
-| Motherbrain | Queen Bee | accessoire : les abeilles du joueur deviennent des Giant Bees ; +1 abeille par essaim | accessoire : les abeilles du joueur vivent 2 fois plus longtemps et infligent Confused |
 | Skeletron's Fist | Skeletron | arme de mêlée : gant qui lance une main osseuse qui revient | accessoire : +12 % de vitesse de mêlée et de recul ; vrai corps-à-corps +10 % de dégâts |
-| Fate | Wall of Flesh | accessoire : toutes les 3 min, survit à un coup mortel avec 1 PV | accessoire : sous 25 % de vie, +10 % de dégâts et 10 % d'esquive ; **C retenu [validé 08/12, idée de l'utilisateur]** : fait, voir `docs/decisions.md` (section Taming) |
 | Melting Ice Cube | Cryogen | accessoire : immunité à Chilled, Frozen et Frostburn ; les attaques infligent Frostburn | accessoire : aura de froid qui ralentit de 15 % les ennemis proches ; +10 % de vitesse dans la chaleur (enfer, Crag) |
 | Frozen Heater | Pyrogen | accessoire : immunité à On Fire!, Burning et 2 s de lave ; les attaques infligent Brimstone Flames | accessoire : +2 PV/s dans la neige et immunité à Chilled ; dégâts de lave divisés par 2 |
 | Shiny Lipstick | The Destroyer | accessoire : aura, les ennemis à moins de 15 blocs font 10 % de dégâts en moins | accessoire : les dashs rendent invincible 0,5 s de plus ; les ennemis traversés sont Lovestruck |

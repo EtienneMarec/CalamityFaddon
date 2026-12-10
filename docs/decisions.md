@@ -554,6 +554,20 @@ l'effet, vulnérable = 200 %). Tout le reste est un choix, réglable dans `Commo
     invasion (`NPCID.Sets.BelongsToInvasion*`).
   - **[choix]** Rareté 1 (Blue), vente 50 argent ; sprite provisoire de Claude (gelée bleue gonflée).
 
+  **Motherbrain [validé 10/12, idée de l'utilisateur]** (`Content/Items/Taming/Motherbrain.cs`, page
+  `wiki/Main/Motherbrain.txt` créée) : drone « FPV » pour explorer et s'amuser (« comme le golf »), **Calamity++
+  seulement** (Full Fandom : souvenir sans effet). L'utilisateur a choisi l'objet (récompense de la Queen Bee) et la
+  forme (une grosse abeille).
+  - **[validé 10/12]** Utiliser l'objet lâche l'abeille ; les touches de déplacement (et le saut pour monter) la
+    pilotent, la caméra la suit, le joueur reste immobile et n'utilise rien. **[choix]** Clic droit pour la rappeler.
+  - **[validé 10/12]** Pour l'instant ni explosion, ni limite de portée, ni batterie.
+  - **[choix]** Vol libre avec inertie (accélération 0,45/tick, vitesse max 11, freinage ×0,94 sans touche), se cogne aux
+    blocs sans disparaître, lumière de miel (pour regarder dans les grottes), léger flottement ; ne touche rien et ne
+    peut pas être touchée. Image de la Giant Bee de Terraria agrandie ×1,6.
+  - **[technique]** En multijoueur, le serveur envoie au pilote le terrain autour de l'abeille
+    (`RemoteClient.CheckSection`), sinon il ne le reçoit qu'autour du personnage.
+  - **[choix]** Outil, rareté 3 (Orange), vente 1 or ; sprite provisoire de Claude (cerveau rayé de miel).
+
   **Les 34 boss dont la case est vide** (objet à inventer : nom, type, effet ; le nom rappelle la méthode) :
 
   | Boss | A | B |

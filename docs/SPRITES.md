@@ -52,6 +52,9 @@ section Taming. Fichiers : `wiki_sprites_custom/<Nom>.png`.
       `wiki_sprites_custom/Fate.png`). Attendu : accessoire ~28×28 (pendentif de chair à l'œil, idée libre).
 - [ ] **Bloated Gel** (King Slime, fait le 09/12) — provisoire 26×24 de Claude (`Content/Items/Taming/BloatedGel.png`, copié
       dans `wiki_sprites_custom/Bloated Gel.png`). Attendu : accessoire ~26×24 (gelée bleue gonflée, idée libre).
+- [ ] **Motherbrain** (Queen Bee, fait le 10/12) — provisoire 28×24 de Claude (`Content/Items/Taming/Motherbrain.png`, copié
+      dans `wiki_sprites_custom/Motherbrain.png`). Attendu : objet ~28×24 (cerveau de ruche, idée libre). L'abeille pilotée
+      reprend la Giant Bee de Terraria ; une abeille à elle serait mieux (4 images d'animation).
 - [ ] Les ~33 boss dont la case est vide sur la page : objet à choisir d'abord (propositions dans `docs/decisions.md`)
 - [ ] **Wulfrum Hardhat** et **Wulfrum Lenses** (casques ; ont une page mais pas d'image ; viendront avec leurs boss inventés)
 

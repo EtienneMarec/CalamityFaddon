@@ -1,0 +1,22 @@
+{{item infobox
+| type = Tool
+| rare = 3
+| use = 20
+| tooltip = {{mode|A keepsake of the Queen Bee, tamed by bringing her bees home instead of fought|Releases a big bee drone that you fly around with the movement keys<br/>The camera follows the bee while you stay still<br/>Right click to call it back}}
+| sell = {{value|0|1|0|0}}
+}}
+'''Motherbrain''' is an item obtained by [[Taming|taming]] the [[Queen Bee]]: bringing enough bees into a hive makes her appear tamed, and she drops the Motherbrain along with her usual loot.{{mode|| It releases a big bee that can be flown around like a drone, to explore and have fun.}}
+
+== Effects ==
+* {{mode|None: the Motherbrain is a souvenir.|Using it releases a big bee. While it flies, the movement keys (and jump, to go up) steer the bee instead of the player, and the camera follows it. The player stays where they are and cannot use items.}}
+* {{mode||The bee flies freely in every direction with some inertia, bumps into blocks and lights its surroundings with a honey glow, which makes it handy to look into caves. Since the camera follows it, the map is revealed where it goes.}}
+* {{mode||Right click calls the bee back and gives control back to the player.}}
+
+== Notes ==
+* {{mode||The bee does not attack and cannot be hurt. It has no range limit and no battery.}}
+* {{mode||The player's body stays vulnerable while the bee flies: better find a safe spot first.}}
+* {{mode||In multiplayer, the world around the bee is sent to its pilot, so it can fly far from the player.}}
+
+== Trivia ==
+* The old wiki only named the Motherbrain in the rewards of the [[Taming]] page. This page was written for Calamity Faddon.
+* The bee works like an FPV drone, flown through its own camera.

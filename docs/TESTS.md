@@ -18,6 +18,11 @@ gauche : l'appliquer à soi et à l'ennemi le plus proche).
 
 ## 1. Corrections à revérifier
 
+- [ ] (10/12) **Motherbrain** (Taming de la Queen Bee ; `/wikigive Motherbrain`, Calamity++) : la reine apprivoisée le lâche.
+      L'utiliser lâche une grosse abeille : touches de déplacement (saut = monter) pour la piloter, caméra qui la suit,
+      personnage immobile, clic gauche sans effet ; elle se cogne aux blocs, éclaire, révèle la carte ; clic droit la
+      rappelle. En multijoueur : terrain chargé loin du personnage, les autres voient l'abeille bouger. Full Fandom :
+      infobulle « A keepsake... », inutilisable. Page Motherbrain du wiki
 - [ ] (09/12) **Heaven's Crown** (`/wikigive Heaven's Crown`, Calamity++, à porter) : au pointeur, le soleil (ou la lune la
       nuit) s'attrape en maintenant le clic gauche et suit la souris ; vers la droite l'heure avance, vers la gauche elle
       recule, sans passer du jour à la nuit ; l'arme en main ne sert pas en cliquant l'astre ; seul le disque s'attrape (pas

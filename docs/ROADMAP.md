@@ -143,7 +143,7 @@ récompenses du Taming sans effet...), pas sur de nouveaux objets : il y en a d�
   de Thorium) bloqués en changeant l'équipe du joueur sans que ça se voie ; les objets qui absorbent les dégâts des
   coéquipiers (Paladin's Shield...) restent permis (une stratégie). Place sur le wiki : page de l'objet + tableau de la
   page Aggro.
-- (10/12) **Drone FPV** : objet qui fait piloter un drone (le joueur reste immobile, la caméra suit le drone, affichage
+- ~~(10/12) **Drone FPV**~~ : **fait le 10/12** sur le Motherbrain (Queen Bee), une grosse abeille, sans explosion ni portée.  objet qui fait piloter un drone (le joueur reste immobile, la caméra suit le drone, affichage
   façon FPV : signal, batterie, neige à la limite de portée). Faisable. Usage à choisir (kamikaze qui explose à
   l'impact, reconnaissance, ou les deux) et objet à choisir : proposé Eye of Excavator (arme du Armored Digger, cité sans
   page), sinon Cannon Remote (schéma de l'Exosphere, fin de jeu, tag d'addon). En attente de réponse.
