@@ -20,7 +20,8 @@ gauche : l'appliquer à soi et à l'ennemi le plus proche).
 
 - [ ] (10/12) **Motherbrain** (Taming de la Queen Bee ; `/wikigive Motherbrain`, Calamity++) : la reine apprivoisée le lâche.
       **Revérifier (10/12)** : un peu moins de 2 blocs, ne rentre plus dans les sols et plafonds plats, passe dans un
-      tunnel de 2 blocs. L'utiliser lâche une grosse abeille : touches de déplacement (saut = monter) pour la piloter, caméra qui la suit,
+      tunnel de 2 blocs ; poussée contre un bloc, elle le casse lentement (terre ~1,5 s, rien sur ce que la meilleure
+      pioche ne mine pas) ; elle ouvre les portes et les referme à 4 blocs. L'utiliser lâche une grosse abeille : touches de déplacement (saut = monter) pour la piloter, caméra qui la suit,
       personnage immobile, clic gauche sans effet ; elle se cogne aux blocs, éclaire, révèle la carte ; clic droit la
       rappelle. En multijoueur : terrain chargé loin du personnage, les autres voient l'abeille bouger. Full Fandom :
       infobulle « A keepsake... », inutilisable. Page Motherbrain du wiki

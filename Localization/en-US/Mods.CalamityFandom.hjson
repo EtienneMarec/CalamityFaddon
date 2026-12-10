@@ -1920,6 +1920,7 @@ Items: {
 			'''
 			Releases a big bee drone that you fly around with the movement keys
 			The camera follows the bee while you stay still
+			Pushing against a block slowly breaks it, and doors open in front of it
 			Right click to call it back
 			'''
 		Souvenir: A keepsake of the Queen Bee, tamed by bringing her bees home instead of fought

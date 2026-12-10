@@ -122,6 +122,14 @@ namespace CalamityFandom.Content.Items.Taming
         /// <summary>[validé 10/12] Taille : un peu moins de 2 blocs (32 px) de haut et de long. Dessin de 30 px, collision de
         /// 28 px (passe dans un tunnel de 2 blocs).</summary>
         public const int DrawSize = 30, HitboxSize = 28;
+        /// <summary>[choix 10/12] Minage lent : un coup de pioche toutes les 30 ticks sur le bloc qu'elle pousse, avec la
+        /// meilleure pioche du joueur (35 au moins, comme la Copper Pickaxe) : la terre cède en ~1,5 s.</summary>
+        public const int MineEvery = 30, MinPickPower = 35;
+        /// <summary>[choix 10/12] Une porte ouverte par l'abeille se referme quand elle s'en éloigne de 4 blocs.</summary>
+        public const float DoorCloseDistance = 4 * 16f;
+
+        private int mineTimer;
+        private readonly System.Collections.Generic.List<Point> openedDoors = new();
 
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.GiantBee;
 
@@ -165,6 +173,8 @@ namespace CalamityFandom.Content.Items.Taming
                 }
                 else
                     Projectile.velocity *= Drag;
+                PushBlocks(owner, dir);
+                CloseDoorsBehind();
                 if (Main.GameUpdateCount % 6 == 0)
                     Projectile.netUpdate = true;
             }
@@ -186,6 +196,70 @@ namespace CalamityFandom.Content.Items.Taming
 
         // Se cogne aux blocs sans disparaître
         public override bool OnTileCollide(Vector2 oldVelocity) => false;
+
+        /// <summary>Bloc devant l'abeille dans le sens où on la pousse : porte fermée → ouverte ; bloc solide → miné
+        /// lentement. [validé 10/12, demande de l'utilisateur]</summary>
+        private void PushBlocks(Player owner, Vector2 dir)
+        {
+            Point? target = null;
+            int doorDir = 0;
+            foreach (Point t in FrontTiles(dir))
+            {
+                Tile tile = Framing.GetTileSafely(t);
+                if (!tile.HasTile)
+                    continue;
+                if (dir.X != 0 && (tile.TileType == TileID.ClosedDoor || TileLoader.OpenDoorID(tile) >= 0))
+                {
+                    doorDir = Math.Sign(dir.X);
+                    if (WorldGen.OpenDoor(t.X, t.Y, doorDir))
+                    {
+                        openedDoors.Add(t);
+                        if (Main.netMode == NetmodeID.MultiplayerClient)
+                            NetMessage.SendData(MessageID.ToggleDoorState, -1, -1, null, 0, t.X, t.Y, doorDir);
+                    }
+                    return;
+                }
+                if (target == null && Main.tileSolid[tile.TileType] && !Main.tileSolidTop[tile.TileType] && !tile.IsActuated)
+                    target = t;
+            }
+            if (target == null)
+            {
+                mineTimer = 0;
+                return;
+            }
+            if (++mineTimer < MineEvery)
+                return;
+            mineTimer = 0;
+            int power = Math.Max(MinPickPower, owner.GetBestPickaxe()?.pick ?? 0);
+            owner.PickTile(target.Value.X, target.Value.Y, power);
+        }
+
+        /// <summary>Cases juste devant le bord de la collision, dans chaque axe où l'on pousse.</summary>
+        private System.Collections.Generic.IEnumerable<Point> FrontTiles(Vector2 dir)
+        {
+            Vector2 c = Projectile.Center;
+            float edge = HitboxSize / 2f + 4f;
+            foreach (float side in new[] { -HitboxSize / 2f + 2f, 0f, HitboxSize / 2f - 2f })
+            {
+                if (dir.X != 0)
+                    yield return new Vector2(c.X + Math.Sign(dir.X) * edge, c.Y + side).ToTileCoordinates();
+                if (dir.Y != 0)
+                    yield return new Vector2(c.X + side, c.Y + Math.Sign(dir.Y) * edge).ToTileCoordinates();
+            }
+        }
+
+        private void CloseDoorsBehind()
+        {
+            for (int i = openedDoors.Count - 1; i >= 0; i--)
+            {
+                Point d = openedDoors[i];
+                if (Vector2.Distance(d.ToWorldCoordinates(), Projectile.Center) < DoorCloseDistance)
+                    continue;
+                if (WorldGen.CloseDoor(d.X, d.Y) && Main.netMode == NetmodeID.MultiplayerClient)
+                    NetMessage.SendData(MessageID.ToggleDoorState, -1, -1, null, 1, d.X, d.Y);
+                openedDoors.RemoveAt(i);
+            }
+        }
 
         // Dessin centré sur la collision, à la taille voulue (le dessin par défaut à ×1,6 débordait dans les sols et
         // plafonds plats : retour du 10/12)

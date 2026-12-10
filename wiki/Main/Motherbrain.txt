@@ -2,7 +2,7 @@
 | type = Tool
 | rare = 3
 | use = 20
-| tooltip = {{mode|A keepsake of the Queen Bee, tamed by bringing her bees home instead of fought|Releases a big bee drone that you fly around with the movement keys<br/>The camera follows the bee while you stay still<br/>Right click to call it back}}
+| tooltip = {{mode|A keepsake of the Queen Bee, tamed by bringing her bees home instead of fought|Releases a big bee drone that you fly around with the movement keys<br/>The camera follows the bee while you stay still<br/>Pushing against a block slowly breaks it, and doors open in front of it<br/>Right click to call it back}}
 | sell = {{value|0|1|0|0}}
 }}
 '''Motherbrain''' is an item obtained by [[Taming|taming]] the [[Queen Bee]]: bringing enough bees into a hive makes her appear tamed, and she drops the Motherbrain along with her usual loot.{{mode|| It releases a big bee that can be flown around like a drone, to explore and have fun.}}
@@ -10,6 +10,8 @@
 == Effects ==
 * {{mode|None: the Motherbrain is a souvenir.|Using it releases a big bee. While it flies, the movement keys (and jump, to go up) steer the bee instead of the player, and the camera follows it. The player stays where they are and cannot use items.}}
 * {{mode||The bee flies freely in every direction with some inertia, bumps into blocks and lights its surroundings with a honey glow, which makes it handy to look into caves. Since the camera follows it, the map is revealed where it goes.}}
+* {{mode||Pushing the bee against a block slowly breaks it, with the power of the best pickaxe in the player's inventory (at least that of a Copper Pickaxe): one hit every half second, so dirt takes about a second and a half. Blocks that this pickaxe cannot mine stay.}}
+* {{mode||Doors open in front of the bee when it flies into them, and close again once it is 4 blocks away.}}
 * {{mode||Right click calls the bee back and gives control back to the player.}}
 
 == Notes ==

@@ -567,6 +567,10 @@ l'effet, vulnérable = 200 %). Tout le reste est un choix, réglable dans `Commo
     long (dessin 30 px, collision 28 px : passe dans un tunnel de 2 blocs). **[technique]** Dessinée centrée sur sa
     collision et flottement seulement dessiné : à ×1,6, le dessin débordait de la collision et l'abeille semblait
     traverser les sols et plafonds plats (retour du 10/12).
+  - **[validé 10/12]** Elle casse les blocs lentement et passe les portes. **[choix]** Le bloc qu'elle pousse reçoit un
+    coup de pioche toutes les 30 ticks, avec la meilleure pioche de l'inventaire (35 au moins, Copper Pickaxe) : la
+    terre cède en ~1,5 s, ce que la pioche ne peut pas miner reste. Une porte fermée (de Terraria ou d'un mod) s'ouvre
+    quand elle fonce dedans, et se referme quand elle est à 4 blocs. Pas les trappes ni les grandes portes (Tall Gate).
   - **[technique]** En multijoueur, le serveur envoie au pilote le terrain autour de l'abeille
     (`RemoteClient.CheckSection`), sinon il ne le reçoit qu'autour du personnage.
   - **[choix]** Outil, rareté 3 (Orange), vente 1 or ; sprite provisoire de Claude (cerveau rayé de miel).
