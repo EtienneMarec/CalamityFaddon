@@ -133,6 +133,9 @@ A-->{{flexstart|itembox|class=main-title|justify=center|alignlines=center|aligni
 						--><div> {{item|The Perforators|image=Perforator Hive map.png|size=25px}}</div><!--
 						--><div> [[File:Ebonian Slime God map.png|link=The Slime God|25px]][[File:Slime God Core map.png|link=The Slime God|20px]]{{item|The Slime God|image=Crimulan Slime God map.png|size=25px}}</div><!--
 						--><div> {{item|Ceasing Void|image=Ceasing Void map.png|size=25px}}</div><!--
+						--><div> {{item|The Sludge|image=The_Sludge.png|size=25px}}</div><!--
+						--><div> {{item|Destroyer of Sanity|image=Destroyer Of Sanity Phase 1 (mapicon).png|size=25px}} {{fantag|Calamity: Community Remix}}</div><!--
+						--><div> {{item|The Scrapyard Ensemble}}</div><!--
 					-->{{flexend}}<!--
 					-->{{flexstart|item|grow=1|css={{#var:listbox}}{{#var:listcolumn}}}}<!--
 
@@ -165,6 +168,13 @@ A-->{{flexstart|itembox|class=main-title|justify=center|alignlines=center|aligni
                         			--><div> {{item|The Dragonfolly|image=Dragonfolly map.png|size=20px}}</div><!--
 						--><div> {{item|Artificial Sentience System, AX-P03|image=Laboratory Plating.png|size=25px}}</div><!--
 						--><div> {{item|Astrum Deus|image=Astrum Deus map.png|size=25px}}</div><!--
+						--><div> {{item|Astrageldon Slime|image=Astrageldon map.png|size=25px}}</div><!--
+						--><div> {{item|Cyrogen}} {{fantag|Catalyst}}</div><!--
+						--><div> {{item|Dihydrogen Monoxide|image=Dihydrogen_Monoxide.png|size=25px}}</div><!--
+						--><div> {{item|Necron}}</div><!--
+						--><div> {{item|The Cauldron|image=The Cauldron map.png|size=25px}}</div><!--
+						--><div> {{item|The Rot|image=Rot Map.png|size=25px}} {{fantag|Fargo’s Souls DLC (Fargo Souls Mod x Calamity)}} {{fantag|Catalyst}}</div><!--
+						--><div> {{item|Xernocaloxusatros|image=Xernocaloxusatros.png|size=25px}} {{fantag|Wrath of the Mammoth}}</div><!--
 					-->{{flexend}}<!--
 					-->{{flexstart|item|grow=1|css={{#var:listbox}}{{#var:listcolumn}}}}<!--
 
@@ -183,6 +193,7 @@ A-->{{flexstart|itembox|class=main-title|justify=center|alignlines=center|aligni
 						--><div> {{item|Solar Eclipse|image=Animatronic Head.png}}</div><!--
 						--><div> [[File:Conquest HS map.png|link=Horseslimes of the Goopocalypse|22px]] [[File:War HS map.png|link=Horseslimes of the Goopocalypse|22px]] [[File:Goopocalypse Core map.png|link=Horseslimes of the Goopocalypse|26px]] [[File:Famine HS map.png|link=Horseslimes of the Goopocalypse|22px]] {{item|Horseslimes of the Goopocalypse|image=Death HS map.png|size=22px}} {{fantag|Calamity: Community Remix}}</div><!--
 						--><div> {{item|Jungle Dragon, Yharon|image=Yharon map.png|size=25px}}</div><!--
+						--><div> {{item|Genesis (event)|Genesis|image=Genesis.png|size=20px}}</div><!--
 						--><div> {{item|22 Bullet Theory|image=22 Hornet Round.png}} {{fantag|Calamity: Community Remix}}</div><!--
 						--><div> {{item|Mechanical Horde|image=Draedon's Remote.png|size=16px}} {{fantag|Calamity: Community Remix}}</div><!--
 						--><div> {{item|The Wall of Bronze|image=Wall of Bronze map.png|size=25px}}</div><!--
@@ -195,6 +206,19 @@ A-->{{flexstart|itembox|class=main-title|justify=center|alignlines=center|aligni
 						--><div> {{item|XC-39 Oizys|image=XC-39 Oizys map.png|size=25px}}</div><!--
 						--><div> {{item|Goozma|image=Goozma map.png|size=25px}}</div><!--
 						--><div> {{item|Godseeker, Yharim|image=Godseeker Yharim map.png|size=25px}} {{fantag|Catalyst}}</div><!--					
+						--><div> {{item|Amazon|image=Yharon map.png|size=25px}}</div><!--
+						--><div> {{item|Amazon Prime|image=Yharon map.png|size=25px}}</div><!--
+						--><div> {{item|Cinder|image=Cinder map.png|size=25px}}</div><!--
+						--><div> {{item|Garon|image=Garon.png|size=25px}} {{fantag|Calamity: Community Remix}}</div><!--
+						--><div> {{item|Goozmageldon|image=Astrageldon map.png|size=25px}}</div><!--
+						--><div> {{item|Seeker}}</div><!--
+						--><div> {{item|Sigmund|image=Sigmund.png|size=25px}} {{fantag|Catalyst}}</div><!--
+						--><div> {{item|THE LORDE|image=THE_LORDE.png|size=25px}}</div><!--
+						--><div> {{item|The Old Duke|image=The Old Duke map.png|size=25px}}</div><!--
+						--><div> {{item|The Wall of Gifts}}</div><!--
+						--><div> {{item|Twisted Tyrant, Bizhaarim|image=Twisted_Tyrant,_Bizhaarim.png|size=25px}}</div><!--
+						--><div> {{item|Void Hydra}}</div><!--
+						--><div> {{item|Wulfrum Megamechwyrm|image=Wulfrum_Megamechwyrm.png|size=25px}} {{fantag|Calamity: Community Remix}}</div><!--
 					-->{{flexend}}<!--
 					-->{{flexstart|item|grow=1|css={{#var:listbox}}{{#var:listcolumn}}}}<!--
 						--><div style="margin-bottom: 0.25em">'''Epilogue Challenges'''</div><!--						
@@ -216,6 +240,12 @@ A-->{{flexstart|itembox|class=main-title|justify=center|alignlines=center|aligni
 						--><div> {{item|The Fallen Ascended Master, Xeroc|image=40432█████████ ██████████ ██ ███ ████ █████.png}}</div><!--
 						--><div> {{item|Ultimate Challenge Rush|image=Ultimate Challenge Rush Icon.png}}</div><!--
 						--><div> {{item|Super Ultimate Final Challenge Rush|image=Super Ultimate Final Challenge Rush Icon.png}}</div><!--
+						--><div> {{item|Abyssal Jewel|image=Abyssal Jewel map.png|size=25px}} {{tota}}</div><!--
+						--><div> {{item|DWN-∞, Zero|image=Zero Map.png|size=25px}}</div><!--
+						--><div> {{item|Disgusting Creature: Dron|image=Disgusting_Creature-_Dron.png|size=25px}}</div><!--
+						--><div> {{item|Poobis Prime|image=Lilpoob.png|size=25px}} {{fantag|Buh Deez}}</div><!--
+						--><div> {{item|Provig|image=Provig_map.png|size=25px}} {{fantag|Wrath of the Gods}}</div><!--
+						--><div> {{item|The Unimaginable Deity, Yald'xoroath|image=The Unimaginable Deity, Yald'xoroath Map ICON.webp|size=25px}} {{fantag|Wrath of the God's}}</div><!--
 					-->{{flexend}}<!--
 				-->{{flexend}}<!--
 			-->{{flexend}}<!--
@@ -278,6 +308,7 @@ A-->{{flexstart|itembox|class=main-title|justify=center|alignlines=center|aligni
 					-->{{flexend}}<!--
 					-->{{flexstart|item|grow=1|shrink=1|css={{#var:listcolumn}}}}<!--
 						--><div> {{item|Enchanting|image=Enchantment Rune Aflame.png|size=20px}}</div><!--
+						--><div> {{item|Events|image=Goblin Battle Standard.png|size=20px}}</div><!--
 						--><div> {{item|Endings|image=Rock.png|size=20px}}</div><!--
 						--><div> {{item|Fishing|image=Supreme Bait Tackle Box Fishing Station.png|size=20px}}</div><!--
 						--><div> {{item|Immunity frames|image=Eclipse Mirror.png|size=20px}}</div><!--
@@ -307,6 +338,7 @@ A-->{{flexstart|itembox|class=main-title|justify=center|alignlines=center|aligni
 				-->{{flexstart|item|grow=1|basis=190px|css={{#var:listcolumn}}}}<!--
 				--><div style="margin-bottom: 0.25em">'''Biomes'''</div><!--
 				--><div> {{item|Abyss|image=Voidstone.png}}</div><!--
+				--><div> {{item|Baron Strait|image=Baron Brine.png}}</div><!--
 				--><div> {{item|Astral Infection|image=Astral Sandstone.png}}</div><!--
 				--><div> {{item|Bloody Corn Maze|image=Carnal Corn.png|size=20px}} {{fantag|Calamity: Community Remix}}</div><!--
 				--><div> {{item|Brimstone Crag|image=Brimstone Slag.png|size=16px}}</div><!--
@@ -318,6 +350,8 @@ A-->{{flexstart|itembox|class=main-title|justify=center|alignlines=center|aligni
 				--><div> {{item|Jungle|image=Bestiary The Jungle.png|size=24px}}</div><!--
 				--><div> {{item|Jungle Temple|image=Bestiary The Temple.png|size=24px}}</div><!--
 				--><div> {{item|Ocean|image=Bestiary Ocean.png|size=18px}}</div><!--
+				--><div> {{item|Plagued Jungle|image=Plague Cell Canister.png|size=18px}}</div><!--
+				--><div> {{item|Profaned Desert|image=Profaned Crystal.png}}</div><!--
 				-->{{flexend}}<!--
 				-->{{flexstart|item|grow=1|basis=180px|css={{#var:listcolumn}}}}<!--
 				--><div style="margin-bottom: 0.25em"><br/></div><!--
@@ -327,6 +361,7 @@ A-->{{flexstart|itembox|class=main-title|justify=center|alignlines=center|aligni
 				--><div> {{item|Sulphurous Sea|image=Sulphurous Sand.png}}</div><!--
 				--><div> {{item|Sunken Sea|image=Prism Shard.png}}</div><!--
 				--><div> {{item|Surface|image=Bestiary Surface.png|size=22px}}</div><!--
+				--><div> {{item|Tarragon Remains|image=Tarragon Bar.png}}</div><!--
 				--><div> {{item|The Aether|image=Bestiary Rank Light.png|size=22px}}</div><!--
 				--><div> {{item|The Corruption|image=Bestiary The Corruption.png|size=26px}}</div><!--
 				--><div> {{item|The Crimson|image=Bestiary The Crimson.png|size=22px}}</div><!--
@@ -344,8 +379,10 @@ A-->{{flexstart|itembox|class=main-title|justify=center|alignlines=center|aligni
 				-->{{flexstart|item|grow=1|basis=180px|css={{#var:listcolumn}}}}<!--
 				--><div style="margin-bottom: 0.25em">'''Subworlds'''</div><!--
 				--><div> {{item|Caelus|image=Mana Crystal.png|size=18px}} {{dei}}</div><!--
+				--><div> {{item|Dragon's Aerie|image=Yharon Soul Fragment.png|size=18px}} {{fantag|Calamity: Community Remix}}</div><!--
 				--><div> {{item|Pot of Pain|image=Bohldohr.png|size=16px}}</div><!--
 				--><div> {{item|The Exosphere|image=Exo Cube.png|size=22px}} {{fantag|Calamity: Community Remix}}</div><!--
+				--><div> {{item|Profaned Domain|image=Profaned Crystal.png}} {{fantag|Tranquility Mod}}</div><!--
 				--><div> {{item|The Void|image=Sallowrack.png|}}</div><!--
 				-->{{flexend}}<!--
 			-->{{flexend}}<!--
