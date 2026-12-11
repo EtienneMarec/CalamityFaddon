@@ -2,6 +2,38 @@
  "_generated_by": "tools/gen_recipes.py",
  "recipes": [
   {
+   "result": "Skylac Work Bench",
+   "amount": 1,
+   "stations": [
+    "Advanced Void Condenser"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Smooth Skylac Stone"
+     ],
+     "stack": 10
+    }
+   ],
+   "page": "Recipes_Advanced Void Condenser_register.txt"
+  },
+  {
+   "result": "Skylac Table",
+   "amount": 1,
+   "stations": [
+    "Advanced Void Condenser"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Smooth Skylac Stone"
+     ],
+     "stack": 8
+    }
+   ],
+   "page": "Recipes_Advanced Void Condenser_register.txt"
+  },
+  {
    "result": "Sugars of Calamity",
    "amount": 1,
    "stations": [
@@ -22650,6 +22682,166 @@
     }
    ],
    "page": "Recipes_Bronze Smelter_register.txt"
+  },
+  {
+   "result": "Meld Work Bench",
+   "amount": 1,
+   "stations": [
+    "By Hand"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Meld Brick"
+     ],
+     "stack": 10
+    }
+   ],
+   "page": "Recipes_By Hand_register.txt"
+  },
+  {
+   "result": "Aeroplate Work Bench",
+   "amount": 1,
+   "stations": [
+    "By Hand"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Aeroplate"
+     ],
+     "stack": 10
+    }
+   ],
+   "page": "Recipes_By Hand_register.txt"
+  },
+  {
+   "result": "Chaosplate Work Bench",
+   "amount": 1,
+   "stations": [
+    "By Hand"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Chaosplate"
+     ],
+     "stack": 10
+    }
+   ],
+   "page": "Recipes_By Hand_register.txt"
+  },
+  {
+   "result": "Cinderplate Work Bench",
+   "amount": 1,
+   "stations": [
+    "By Hand"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Cinderplate"
+     ],
+     "stack": 10
+    }
+   ],
+   "page": "Recipes_By Hand_register.txt"
+  },
+  {
+   "result": "Crystalplate Work Bench",
+   "amount": 1,
+   "stations": [
+    "By Hand"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Crystalplate"
+     ],
+     "stack": 10
+    }
+   ],
+   "page": "Recipes_By Hand_register.txt"
+  },
+  {
+   "result": "Elumplate Work Bench",
+   "amount": 1,
+   "stations": [
+    "By Hand"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Elumplate"
+     ],
+     "stack": 10
+    }
+   ],
+   "page": "Recipes_By Hand_register.txt"
+  },
+  {
+   "result": "Lawplate Work Bench",
+   "amount": 1,
+   "stations": [
+    "By Hand"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Lawplate"
+     ],
+     "stack": 10
+    }
+   ],
+   "page": "Recipes_By Hand_register.txt"
+  },
+  {
+   "result": "Mystplate Work Bench",
+   "amount": 1,
+   "stations": [
+    "By Hand"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Mystplate"
+     ],
+     "stack": 10
+    }
+   ],
+   "page": "Recipes_By Hand_register.txt"
+  },
+  {
+   "result": "Zotplate Work Bench",
+   "amount": 1,
+   "stations": [
+    "By Hand"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Zotplate"
+     ],
+     "stack": 10
+    }
+   ],
+   "page": "Recipes_By Hand_register.txt"
+  },
+  {
+   "result": "Shatterite Work Bench",
+   "amount": 1,
+   "stations": [
+    "By Hand"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Shatterite Brick"
+     ],
+     "stack": 10
+    }
+   ],
+   "page": "Recipes_By Hand_register.txt"
   },
   {
    "result": "Salt Water Bolt",
@@ -70323,6 +70515,166 @@
    "page": "Recipes_Water_register.txt"
   },
   {
+   "result": "Meld Table",
+   "amount": 1,
+   "stations": [
+    "Work Bench"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Meld Brick"
+     ],
+     "stack": 8
+    }
+   ],
+   "page": "Recipes_Work Bench_register.txt"
+  },
+  {
+   "result": "Aeroplate Table",
+   "amount": 1,
+   "stations": [
+    "Work Bench"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Aeroplate"
+     ],
+     "stack": 8
+    }
+   ],
+   "page": "Recipes_Work Bench_register.txt"
+  },
+  {
+   "result": "Chaosplate Table",
+   "amount": 1,
+   "stations": [
+    "Work Bench"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Chaosplate"
+     ],
+     "stack": 8
+    }
+   ],
+   "page": "Recipes_Work Bench_register.txt"
+  },
+  {
+   "result": "Cinderplate Table",
+   "amount": 1,
+   "stations": [
+    "Work Bench"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Cinderplate"
+     ],
+     "stack": 8
+    }
+   ],
+   "page": "Recipes_Work Bench_register.txt"
+  },
+  {
+   "result": "Crystalplate Table",
+   "amount": 1,
+   "stations": [
+    "Work Bench"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Crystalplate"
+     ],
+     "stack": 8
+    }
+   ],
+   "page": "Recipes_Work Bench_register.txt"
+  },
+  {
+   "result": "Elumplate Table",
+   "amount": 1,
+   "stations": [
+    "Work Bench"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Elumplate"
+     ],
+     "stack": 8
+    }
+   ],
+   "page": "Recipes_Work Bench_register.txt"
+  },
+  {
+   "result": "Lawplate Table",
+   "amount": 1,
+   "stations": [
+    "Work Bench"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Lawplate"
+     ],
+     "stack": 8
+    }
+   ],
+   "page": "Recipes_Work Bench_register.txt"
+  },
+  {
+   "result": "Mystplate Table",
+   "amount": 1,
+   "stations": [
+    "Work Bench"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Mystplate"
+     ],
+     "stack": 8
+    }
+   ],
+   "page": "Recipes_Work Bench_register.txt"
+  },
+  {
+   "result": "Zotplate Table",
+   "amount": 1,
+   "stations": [
+    "Work Bench"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Zotplate"
+     ],
+     "stack": 8
+    }
+   ],
+   "page": "Recipes_Work Bench_register.txt"
+  },
+  {
+   "result": "Shatterite Table",
+   "amount": 1,
+   "stations": [
+    "Work Bench"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Shatterite Brick"
+     ],
+     "stack": 8
+    }
+   ],
+   "page": "Recipes_Work Bench_register.txt"
+  },
+  {
    "result": "Floral Wall",
    "amount": 4,
    "stations": [
@@ -73154,6 +73506,7 @@
   "Acidwood Work Bench": "Work Benches",
   "Advanced Display": "The Codebreaker",
   "Aerialite Dye": "Dyes",
+  "Aeroplate Work Bench": "Work Benches (CTotA)",
   "Aerospec Breastplate": "Aerospec armor",
   "Aerospec Hat": "Aerospec armor",
   "Aerospec Headgear": "Aerospec armor",
@@ -73329,8 +73682,8 @@
   "Clock Gatlignum": "Clockwork Bar",
   "Codebreaker Base": "The Codebreaker",
   "Compressed Stone Block": "Compressed Stone Blocks",
-  "Cooked Fish": "Fishing Foods",
-  "Cooked Shrimp": "Fishing Foods",
+  "Cooked Fish": "Fishing foods",
+  "Cooked Shrimp": "Fishing foods",
   "Copper Coin": "Coins",
   "Corpulent Chestplate": "Corpulent armor",
   "Corpulent Mask": "Corpulent armor",
@@ -73547,9 +73900,9 @@
   "Mollusk Shelleggings": "Mollusk armor",
   "Mollusk Shellmet": "Mollusk armor",
   "Mollusk Shellplate": "Mollusk armor",
-  "Molten Breastplate": "Molten Armor",
-  "Molten Greaves": "Molten Armor",
-  "Molten Helmet": "Molten Armor",
+  "Molten Breastplate": "Molten armor",
+  "Molten Greaves": "Molten armor",
+  "Molten Helmet": "Molten armor",
   "Monolith Bathtub": "Bathtubs",
   "Monolith Bed": "Beds",
   "Monolith Bench": "Sofas",
@@ -73574,7 +73927,6 @@
   "Murasama": "Graydron",
   "Music Box (The Tale of a Cruel World)": "Music Boxes",
   "Necro Helmet": "Necro armor",
-  "Night's Edge": "Night%27s_Edge",
   "Nightmare Dye": "Dyes",
   "Octuple Compressed Stone Block": "Compressed Stone Blocks",
   "Ogsculian Burrower Banner": "Banners",
@@ -73697,7 +74049,6 @@
   "Reaver Helm": "Reaver armor",
   "Reaver Scale Mail": "Reaver armor",
   "Reaver Visage": "Reaver armor",
-  "Red Admiral Butterfly": "Red Admrial Butterfly",
   "Red Flah Brick": "Flah Bricks",
   "Red Seeking Mechanism": "Seeking Mechanisms",
   "Reinforced Crate": "Laboratory Furniture",
@@ -73748,6 +74099,8 @@
   "Skeletron Prime (Lore)": "Skeletron Prime",
   "Skeletron Prime Trophy": "Trophies",
   "Skeletron Trophy": "Trophies",
+  "Skylac Table": "Tables (CTotA)",
+  "Skylac Work Bench": "Work Benches (CTotA)",
   "Slime God Dye": "Dyes",
   "Slime God Trophy": "Trophies",
   "Smooth Abyss Gravel Platform": "Platforms",
@@ -73887,7 +74240,7 @@
   "The Twins (Lore)": "The Twins",
   "The Underworld (Lore)": "The Underworld",
   "The Wulfrum Excavator (Lore)": "The Wulfrum Excavator",
-  "Tiger Skin": "Animal Skins",
+  "Tiger Skin": "Animal skins",
   "Titan Heart Boots": "Titan Heart armor",
   "Titan Heart Mantle": "Titan Heart armor",
   "Titan Heart Mask": "Titan Heart armor",
@@ -73931,7 +74284,7 @@
   "Voltage Regulation System": "The Codebreaker",
   "Wall of Flesh (Lore)": "Wall of Flesh",
   "Wall of Flesh Trophy": "Trophies",
-  "Wood Fishing Pole": "Fishing Poles",
+  "Wood Fishing Pole": "Fishing poles",
   "Work Bench": "Work Benches",
   "Wulfrum Headgear": "Wulfrum armor",
   "Wulfrum Helm": "Wulfrum armor",

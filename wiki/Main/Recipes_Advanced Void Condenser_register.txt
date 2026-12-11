@@ -1,0 +1,14 @@
+{{recipes/register/note}}<!--
+
+ ============ Advanced Void Condenser ============
+
+-->{{recipes/register
+| station = Advanced Void Condenser
+| result = Skylac Work Bench | amount = 1
+| Smooth Skylac Stone | 10
+}}<!--
+-->{{recipes/register
+| station = Advanced Void Condenser
+| result = Skylac Table | amount = 1
+| Smooth Skylac Stone | 8
+}}

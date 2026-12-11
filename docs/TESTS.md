@@ -2613,6 +2613,14 @@ Lot du 04/12 (114) : Flame Cube, Exo Box, Plague Station
       pioche 350) ; l'Illuminal Crystalfish lâche 2-5 Skylac Crystal ; un nouveau Sky Abyss (`/wikiskyabyss` dans un
       monde neuf, après Umbrus) a des grappes de Skylac Crystal dans la pierre du fond
 
+## 212. Lot du 11/12 (3) : tables et établis de Tales of the Aquatic
+
+`/wikigive Skylac Table, Bronze Table, Meld Table, Shatterite Table, Skylac Work Bench, Bronze Work Bench`
+
+- [ ] Ils se posent (table 3 × 2, établi 2 × 1) avec l'image du wiki, on peut marcher et poser des objets dessus ; ils
+      comptent comme table pour une maison et comme Table / Work Bench pour fabriquer ; recettes : Bronze au Bronze
+      Smelter, Skylac à l'Advanced Void Condenser, Meld/Shatterite au Work Bench (table) et à la main (établi)
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (04/12) **Giant Plantera Bulb en double** : Calamity 2.2.2 en a déjà une (tuile `GiantPlanteraBulb`, 5 × 5, qui

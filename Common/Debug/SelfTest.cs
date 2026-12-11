@@ -435,6 +435,15 @@ namespace CalamityFandom.Common.Debug
                 && WikiRecipes.ResolveItem("Reinforced Noctiplate") > 0
                 && fishRates.Any(r => r.itemId == skylacCrystal),
                 "Skylac Crystal, Darksand, Reinforced Acidplate/Noctiplate créés ; Skylac Crystal lâchée par l'Illuminal Crystalfish");
+            // Tables et établis de Tales of the Aquatic (11/12) : 32 meubles, 24 avec recette (wiki pour le Bronze, [choix] sinon)
+            var ctotaRecipes = Content.Tiles.Furniture.CTotAFurniture.Sets
+                .SelectMany(set => new[] { set + " Table", set + " Work Bench" })
+                .Select(n => (name: n, type: WikiRecipes.ResolveItem(n))).ToList();
+            int skylacTable = WikiRecipes.ResolveItem("Skylac Table");
+            Expect(ctotaRecipes.All(f => f.type > 0)
+                && ctotaRecipes.Count(f => Main.recipe.Take(Recipe.numRecipes).Any(r => r.createItem.type == f.type && !r.Disabled)) == 24
+                && skylacTable > 0 && TileID.Sets.RoomNeeds.CountsAsTable.Contains(ContentSamples.ItemsByType[skylacTable].createTile),
+                "Tables et Work Benches de Tales of the Aquatic : 32 meubles, 24 recettes, comptent comme tables");
             // Armes « Mindustry » (11/12) : noms du wiki avec guillemets résolus
             Expect(WikiRecipes.ResolveItem("AAMG \"Disperse\"") == ModContent.ItemType<Content.Items.Weapons.Ranged.AAMGDisperse>()
                 && WikiRecipes.ResolveItem("HPST \"Malign\"") == ModContent.ItemType<Content.Items.Weapons.Magic.HPSTMalign>()

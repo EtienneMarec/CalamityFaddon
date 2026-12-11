@@ -4,6 +4,56 @@
 
 -->{{recipes/register
 | station = Work Bench
+| result = Meld Table | amount = 1
+| Meld Brick | 8
+}}<!--
+-->{{recipes/register
+| station = Work Bench
+| result = Aeroplate Table | amount = 1
+| Aeroplate | 8
+}}<!--
+-->{{recipes/register
+| station = Work Bench
+| result = Chaosplate Table | amount = 1
+| Chaosplate | 8
+}}<!--
+-->{{recipes/register
+| station = Work Bench
+| result = Cinderplate Table | amount = 1
+| Cinderplate | 8
+}}<!--
+-->{{recipes/register
+| station = Work Bench
+| result = Crystalplate Table | amount = 1
+| Crystalplate | 8
+}}<!--
+-->{{recipes/register
+| station = Work Bench
+| result = Elumplate Table | amount = 1
+| Elumplate | 8
+}}<!--
+-->{{recipes/register
+| station = Work Bench
+| result = Lawplate Table | amount = 1
+| Lawplate | 8
+}}<!--
+-->{{recipes/register
+| station = Work Bench
+| result = Mystplate Table | amount = 1
+| Mystplate | 8
+}}<!--
+-->{{recipes/register
+| station = Work Bench
+| result = Zotplate Table | amount = 1
+| Zotplate | 8
+}}<!--
+-->{{recipes/register
+| station = Work Bench
+| result = Shatterite Table | amount = 1
+| Shatterite Brick | 8
+}}<!--
+-->{{recipes/register
+| station = Work Bench
 | result = Floral Wall | amount = 4
 | Perennial Brick | 1
 }}<!--

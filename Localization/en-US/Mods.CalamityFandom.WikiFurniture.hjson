@@ -1,0 +1,161 @@
+# Tables et établis de « Furniture Sets (CTotA) » (Content/Tiles/Furniture/CTotAFurniture.cs)
+
+SkylacTable: {
+	DisplayName: Skylac Table
+	Tooltip: ""
+}
+
+SkylacWorkBench: {
+	DisplayName: Skylac Work Bench
+	Tooltip: ""
+}
+
+BronzeTable: {
+	DisplayName: Bronze Table
+	Tooltip: ""
+}
+
+BronzeWorkBench: {
+	DisplayName: Bronze Work Bench
+	Tooltip: ""
+}
+
+MeldTable: {
+	DisplayName: Meld Table
+	Tooltip: ""
+}
+
+MeldWorkBench: {
+	DisplayName: Meld Work Bench
+	Tooltip: ""
+}
+
+AeroplateTable: {
+	DisplayName: Aeroplate Table
+	Tooltip: ""
+}
+
+AeroplateWorkBench: {
+	DisplayName: Aeroplate Work Bench
+	Tooltip: ""
+}
+
+ChaosplateTable: {
+	DisplayName: Chaosplate Table
+	Tooltip: ""
+}
+
+ChaosplateWorkBench: {
+	DisplayName: Chaosplate Work Bench
+	Tooltip: ""
+}
+
+CinderplateTable: {
+	DisplayName: Cinderplate Table
+	Tooltip: ""
+}
+
+CinderplateWorkBench: {
+	DisplayName: Cinderplate Work Bench
+	Tooltip: ""
+}
+
+CrystalplateTable: {
+	DisplayName: Crystalplate Table
+	Tooltip: ""
+}
+
+CrystalplateWorkBench: {
+	DisplayName: Crystalplate Work Bench
+	Tooltip: ""
+}
+
+ElumplateTable: {
+	DisplayName: Elumplate Table
+	Tooltip: ""
+}
+
+ElumplateWorkBench: {
+	DisplayName: Elumplate Work Bench
+	Tooltip: ""
+}
+
+LawplateTable: {
+	DisplayName: Lawplate Table
+	Tooltip: ""
+}
+
+LawplateWorkBench: {
+	DisplayName: Lawplate Work Bench
+	Tooltip: ""
+}
+
+MystplateTable: {
+	DisplayName: Mystplate Table
+	Tooltip: ""
+}
+
+MystplateWorkBench: {
+	DisplayName: Mystplate Work Bench
+	Tooltip: ""
+}
+
+ZotplateTable: {
+	DisplayName: Zotplate Table
+	Tooltip: ""
+}
+
+ZotplateWorkBench: {
+	DisplayName: Zotplate Work Bench
+	Tooltip: ""
+}
+
+MiracleTable: {
+	DisplayName: Miracle Table
+	Tooltip: ""
+}
+
+MiracleWorkBench: {
+	DisplayName: Miracle Work Bench
+	Tooltip: ""
+}
+
+HypermonolithTable: {
+	DisplayName: Hypermonolith Table
+	Tooltip: ""
+}
+
+HypermonolithWorkBench: {
+	DisplayName: Hypermonolith Work Bench
+	Tooltip: ""
+}
+
+StiriaticTable: {
+	DisplayName: Stiriatic Table
+	Tooltip: ""
+}
+
+StiriaticWorkBench: {
+	DisplayName: Stiriatic Work Bench
+	Tooltip: ""
+}
+
+ShatteriteTable: {
+	DisplayName: Shatterite Table
+	Tooltip: ""
+}
+
+ShatteriteWorkBench: {
+	DisplayName: Shatterite Work Bench
+	Tooltip: ""
+}
+
+RepairedShatteriteTable: {
+	DisplayName: Repaired Shatterite Table
+	Tooltip: ""
+}
+
+RepairedShatteriteWorkBench: {
+	DisplayName: Repaired Shatterite Work Bench
+	Tooltip: ""
+}

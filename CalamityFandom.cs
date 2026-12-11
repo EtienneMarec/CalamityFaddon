@@ -12,6 +12,7 @@ namespace CalamityFandom
         {
             // Objets générés depuis les données du wiki (pas de classe C# par objet)
             WikiMaterial.LoadAll(this);
+            Content.Tiles.Furniture.CTotAFurniture.LoadAll(this);
             WikiWings.LoadAll(this);
             WikiTrophyItem.LoadAll(this);
             Content.Items.WikiBannerItem.LoadAll(this);

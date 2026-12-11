@@ -44,7 +44,7 @@ Chiffres : `reports/README.md`, `reports/recipes.md`, `reports/loot_applied.md` 
 - [x] Variantes d'un même nom (31/10 : Zombie, Demon Eye... 5 pages)
 - [x] **Matériaux posables** (31/10) : 47 « Block » avec image posée sur le wiki (44 blocs sans bordures, 3 barres)
 - [x] Bordures des blocs posés (04/12, d'après les coins et bords de l'image 3 × 3 du wiki) , des murs le même jour ; reste :
-      meubles du wiki
+      meubles du wiki (tables et établis de Tales of the Aquatic faits le 11/12 ; les autres n'ont pas d'image posée)
 - [ ] Recettes vanilla modifiées par le wiki : 162 différences listées par l'auto-test (`reports/recipes.md`, 31/10), non appliquées — à trancher
 - [ ] Infobulles du wiki sur les objets officiels (quand le comportement correspond)
 

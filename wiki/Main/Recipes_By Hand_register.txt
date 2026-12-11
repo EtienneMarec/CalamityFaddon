@@ -4,6 +4,56 @@
 
 -->{{recipes/register
 | station = By Hand
+| result = Meld Work Bench | amount = 1
+| Meld Brick | 10
+}}<!--
+-->{{recipes/register
+| station = By Hand
+| result = Aeroplate Work Bench | amount = 1
+| Aeroplate | 10
+}}<!--
+-->{{recipes/register
+| station = By Hand
+| result = Chaosplate Work Bench | amount = 1
+| Chaosplate | 10
+}}<!--
+-->{{recipes/register
+| station = By Hand
+| result = Cinderplate Work Bench | amount = 1
+| Cinderplate | 10
+}}<!--
+-->{{recipes/register
+| station = By Hand
+| result = Crystalplate Work Bench | amount = 1
+| Crystalplate | 10
+}}<!--
+-->{{recipes/register
+| station = By Hand
+| result = Elumplate Work Bench | amount = 1
+| Elumplate | 10
+}}<!--
+-->{{recipes/register
+| station = By Hand
+| result = Lawplate Work Bench | amount = 1
+| Lawplate | 10
+}}<!--
+-->{{recipes/register
+| station = By Hand
+| result = Mystplate Work Bench | amount = 1
+| Mystplate | 10
+}}<!--
+-->{{recipes/register
+| station = By Hand
+| result = Zotplate Work Bench | amount = 1
+| Zotplate | 10
+}}<!--
+-->{{recipes/register
+| station = By Hand
+| result = Shatterite Work Bench | amount = 1
+| Shatterite Brick | 10
+}}<!--
+-->{{recipes/register
+| station = By Hand
 | result = Salt Water Bolt | amount = 1
 | Water Bolt | 1
 | Water Bucket| 1

@@ -6068,6 +6068,26 @@ dans un monde Crimson (pages).
   cases de largeur. **[technique]** Un Sky Abyss déjà généré n'en reçoit pas : la Skylac Crystal y vient alors de
   l'Illuminal Crystalfish (2-5, son infobox), dont le butin se résout maintenant.
 
+### Tables et établis de Tales of the Aquatic (11/12, `Content/Tiles/Furniture/CTotAFurniture.cs`)
+
+Pages « Tables (CTotA) » et « Work Benches (CTotA) » : 16 ensembles (Skylac, Bronze, Meld, Aeroplate, Chaosplate,
+Cinderplate, Crystalplate, Elumplate, Lawplate, Mystplate, Zotplate, Miracle, Hypermonolith, Stiriatic, Shatterite,
+Repaired Shatterite), table 3 × 2 et établi 2 × 1, use 14, sans valeur ; ce sont les seuls meubles de la page « Furniture
+Sets (CTotA) » dont le wiki montre l'image posée (les autres attendent leur sprite posé).
+
+- [technique] Tuiles tirées des images « Placed ... » du wiki (`tools/gen_ctota_furniture.py`, découpe en cases de 16 px).
+  Comme les tables et établis du jeu : dessus solide, comptent comme table pour les maisons et comme station Table /
+  Work Bench.
+- Recettes du Bronze : celles du wiki (Bronze Smelter, 8 et 10 Abandoned Bronze Plating).
+- [choix] Recettes des autres ensembles, sur le modèle du Bronze et du jeu : établi = 10 blocs de l'ensemble à la main,
+  table = 8 blocs au Work Bench (Meld Brick, Aeroplate, Chaosplate, Cinderplate, Crystalplate, Elumplate, Lawplate,
+  Mystplate, Zotplate, Shatterite Brick) ; Skylac : 10 / 8 Smooth Skylac Stone à l'Advanced Void Condenser (sa station de
+  meubles d'après la page). Ajoutées aux registres du wiki (By Hand, Work Bench, nouvelle page Advanced Void Condenser).
+  Les stations propres aux ensembles (Meld Constructory, Essence Reformational Station, Shatterite Crucible...) ne sont
+  pas faites : elles reprendront ces recettes quand elles existeront.
+- Miracle, Hypermonolith, Stiriatic, Repaired Shatterite : leur bloc n'existe pas (pas d'image posée), donc pas de recette.
+- [choix] Rareté « Varies » : blanc.
+
 ### Yggdrasil Ent (04/12, `Content/NPCs/YggdrasilEnt/YggdrasilEnt.cs`)
 
 - Classe dédiée à la place de l'ennemi générique ; les deux modes. Valeurs de l'infobox ; immobile, en colère quand on le
