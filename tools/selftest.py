@@ -84,6 +84,29 @@ def duplicate_classes():
     return [f"{n} ({fam}) : {', '.join(fs)}" for (n, fam), fs in groups.items() if len(fs) > 1]
 
 
+def oversized_numbers():
+    """Entiers hors des 32 bits dans WikiData/*.json : System.Text.Json refuse de les lire en int et le mod ne se charge
+    pas (12/12 : quantité vandalisée de la page Amazon Prime)."""
+    import json
+    data = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "WikiData")
+    found = []
+
+    def walk(o, path):
+        if isinstance(o, dict):
+            for k, v in o.items():
+                walk(v, path + [str(k)])
+        elif isinstance(o, list):
+            for v in o:
+                walk(v, path)
+        elif isinstance(o, int) and not isinstance(o, bool) and abs(o) > 2**31 - 1:
+            found.append("/".join(path))
+
+    for name in sorted(os.listdir(data)):
+        if name.endswith(".json"):
+            walk(json.load(open(os.path.join(data, name), encoding="utf-8")), [name])
+    return found
+
+
 def main():
     enabled = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))), "Mods", "enabled.json")
     if os.path.exists(enabled) and "CalamityFandom" not in open(enabled, encoding="utf-8").read():
@@ -93,6 +116,9 @@ def main():
     bad = broken_localization()
     if bad:
         sys.exit("Fichier de localisation invalide (le mod ne se chargerait pas, le serveur attendrait 10 min) : " + bad)
+    big = oversized_numbers()
+    if big:
+        sys.exit("Entiers trop grands pour un int (le mod ne se chargerait pas) : " + " ; ".join(big[:5]))
     dups = duplicate_classes()
     if dups:
         sys.exit("Classes en double (le mod ne se chargerait pas) : " + " ; ".join(dups))

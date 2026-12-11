@@ -46,13 +46,17 @@ def first_dv(raw, expert=False):
     return values[1] if expert and len(values) > 1 and values[1] else values[0]
 
 
+INT_MAX = 2**31 - 1
+
 def parse_qty(raw, expert=False):
     v = first_dv(raw, expert).replace(",", "")
     m = re.fullmatch(r"(\d+)\s*(?:[-–]\s*(\d+))?", v)
     if not m:
         return None
-    lo = int(m.group(1))
-    return lo, int(m.group(2) or lo)
+    # Bornées à un entier 32 bits (WikiLoot lit des int) : une page vandalisée (Amazon Prime : 22 milliards de Delicious
+    # Meat) empêchait le mod de se charger (12/12)
+    lo = min(int(m.group(1)), INT_MAX)
+    return lo, min(int(m.group(2) or lo), INT_MAX)
 
 
 def parse_chance(raw, expert=False):

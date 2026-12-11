@@ -956,6 +956,14 @@ l'effet, vulnérable = 200 %). Tout le reste est un choix, réglable dans `Commo
   `LastAnLStanding` de Calamity) : il tombe une seule fois, sur le dernier tué. Le sac au trésor reste celui du jeu. En Full Fandom, les drops du Leviathan et d'Anahita absents de
   la page sont retirés comme ailleurs (6 de plus) ; The Twins n'a pas de page (butin tiré des pages d'objets) : rien retiré.
 
+- (11/12) Butin du Cyber Draedon : « Encrypted Schematic (Hell) » et « Schematic » (Sunken Sea) renvoyaient à la page
+  Schematics ; ce sont les schémas de Calamity « Encrypted Schematic (Underworld) » et « Schematic (Sunken Sea) »
+  (`tools/glossary.json` → aliases). « God Slayer Helm » (Sigmund, 5 %) reste introuvable : la page God Slayer armor a
+  trois casques, aucun ne porte ce nom.
+- **[technique]** (12/12) Quantités bornées à 2 147 483 647 (entier 32 bits) par `gen_loot.py` : la page Amazon Prime
+  (22 milliards de Delicious Meat en Expert) empêchait le mod de se charger. `tools/selftest.py` refuse désormais de
+  lancer le serveur si un fichier de `WikiData/` contient un entier trop grand.
+
 ## 8. Contenu créé ou porté
 
 ### Tests en jeu des portages (`docs/TESTS.md`, `tools/legacy_risks.py`)

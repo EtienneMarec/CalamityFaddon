@@ -378,6 +378,135 @@
     }
    ]
   },
+  "Amazon Prime": {
+   "page": "Amazon Prime.txt",
+   "boss": true,
+   "drops": [
+    {
+     "item": "Delicious Meat",
+     "min": 42800,
+     "max": 65000,
+     "chance": 1.0,
+     "minExpert": 2147483647,
+     "maxExpert": 2147483647
+    },
+    {
+     "item": "Kindling Blaze",
+     "min": 1,
+     "max": 1,
+     "chance": 0.25,
+     "chanceExpert": 0.3333,
+     "group": 1,
+     "groupAlways": true
+    },
+    {
+     "item": "Alexa the Great",
+     "min": 1,
+     "max": 1,
+     "chance": 0.25,
+     "chanceExpert": 0.3333,
+     "group": 1,
+     "groupAlways": true
+    },
+    {
+     "item": "Echo of Worlds",
+     "min": 1,
+     "max": 1,
+     "chance": 0.25,
+     "chanceExpert": 0.3333,
+     "group": 1,
+     "groupAlways": true
+    },
+    {
+     "item": "Stardust Drops - The Purple Stuff - The Miracle All Purpose Cleaning Paste",
+     "min": 1,
+     "max": 1,
+     "chance": 0.25,
+     "chanceExpert": 0.3333
+    },
+    {
+     "item": "Yharim's Bodypillow",
+     "min": 1,
+     "max": 1,
+     "chance": 0.1
+    },
+    {
+     "item": "Budget Healing Potion",
+     "min": 5,
+     "max": 15,
+     "chance": 1.0
+    },
+    {
+     "item": "Pride Flag",
+     "min": 1,
+     "max": 1,
+     "chance": 0.1
+    },
+    {
+     "item": "Pronoun Badge",
+     "min": 1,
+     "max": 1,
+     "chance": 0.1
+    },
+    {
+     "item": "Golden Shower",
+     "min": 200,
+     "max": 200,
+     "chance": 1.0
+    },
+    {
+     "item": "Poo",
+     "min": 50000,
+     "max": 50000,
+     "chance": 1.0
+    },
+    {
+     "item": "Master Bait",
+     "min": 50000,
+     "max": 50000,
+     "chance": 1.0
+    },
+    {
+     "item": "Crystal Serpent",
+     "min": 50000,
+     "max": 50000,
+     "chance": 1.0
+    },
+    {
+     "item": "Draedon's Forge",
+     "min": 50000,
+     "max": 50000,
+     "chance": 1.0
+    },
+    {
+     "item": "Copper Shortsword",
+     "min": 2147483647,
+     "max": 2147483647,
+     "chance": 1.0
+    },
+    {
+     "item": "Auric Bar",
+     "min": 650000,
+     "max": 650000,
+     "chance": 1.0
+    },
+    {
+     "item": "Amazon Prime (Lore)",
+     "min": 1,
+     "max": 1,
+     "chance": 1.0,
+     "note": "(Always on first kill)",
+     "condition": {
+      "firstKill": true
+     },
+     "conditionText": "Always on first kill"
+    },
+    {
+     "item": "Treasure Bag (Amazon Prime)",
+     "listed": true
+    }
+   ]
+  },
   "Amazon": {
    "page": "Amazon.txt",
    "boss": true,
@@ -18073,7 +18202,7 @@
   "Divine Geode": "Divine Bar",
   "Draedon Mask": "Boss Masks",
   "Dragonfolly Mask": "Boss Masks",
-  "Encrypted Schematic (Hell)": "Schematics",
+  "Encrypted Schematic (Hell)": "Encrypted Schematic (Underworld)",
   "Encrypted Schematic (Ice)": "Schematics",
   "Encrypted Schematic (Jungle)": "Schematics",
   "Encrypted Schematic (Planetoid)": "Schematics",
@@ -18131,7 +18260,7 @@
   "Pyrogen Trophy": "Trophies",
   "Ravager Mask": "Meatmetal Sans Mask",
   "Robes of Calamity": "Set of Calamity",
-  "Schematic": "Schematics",
+  "Schematic": "Schematic (Sunken Sea)",
   "Scoria Ore": "Abyss Ore",
   "Signus Mask": "Boss Masks",
   "Signus Trophy": "Trophies",

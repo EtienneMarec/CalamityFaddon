@@ -444,6 +444,15 @@ namespace CalamityFandom.Common.Debug
                 && ctotaRecipes.Count(f => Main.recipe.Take(Recipe.numRecipes).Any(r => r.createItem.type == f.type && !r.Disabled)) == 24
                 && skylacTable > 0 && TileID.Sets.RoomNeeds.CountsAsTable.Contains(ContentSamples.ItemsByType[skylacTable].createTile),
                 "Tables et Work Benches de Tales of the Aquatic : 32 meubles, 24 recettes, comptent comme tables");
+            // Schémas du Cyber Draedon (11/12) : « Encrypted Schematic (Hell) » et « Schematic » = noms de Calamity
+            var draedonRates = new List<DropRateInfo>();
+            foreach (int t in WikiNames.FindNPCs("Cyber Draedon"))
+                foreach (var r in Main.ItemDropsDB.GetRulesForNPCID(t, false))
+                    r.ReportDroprates(draedonRates, new DropRateInfoChainFeed(1f));
+            Expect(!ModContent.TryFind<ModItem>("CalamityMod", "EncryptedSchematicHell", out var schemHell)
+                || !ModContent.TryFind<ModItem>("CalamityMod", "EncryptedSchematicSunkenSea", out var schemSea)
+                || (draedonRates.Any(r => r.itemId == schemHell.Type) && draedonRates.Any(r => r.itemId == schemSea.Type)),
+                "le Cyber Draedon lâche les schémas de l'Underworld et du Sunken Sea");
             // Armes « Mindustry » (11/12) : noms du wiki avec guillemets résolus
             Expect(WikiRecipes.ResolveItem("AAMG \"Disperse\"") == ModContent.ItemType<Content.Items.Weapons.Ranged.AAMGDisperse>()
                 && WikiRecipes.ResolveItem("HPST \"Malign\"") == ModContent.ItemType<Content.Items.Weapons.Magic.HPSTMalign>()

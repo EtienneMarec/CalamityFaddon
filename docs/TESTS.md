@@ -2621,7 +2621,20 @@ Lot du 04/12 (114) : Flame Cube, Exo Box, Plague Station
       comptent comme table pour une maison et comme Table / Work Bench pour fabriquer ; recettes : Bronze au Bronze
       Smelter, Skylac à l'Advanced Void Condenser, Meld/Shatterite au Work Bench (table) et à la main (établi)
 
+## 213. Correction du 11/12 : schémas du Cyber Draedon
+
+- [ ] Vaincu dans le Sunken Sea, le Cyber Draedon lâche le Schematic (Sunken Sea) ; dans l'Underworld après Providence,
+      l'Encrypted Schematic (Underworld)
+
 ## Décisions en attente (pas des tests)
+
+- [ ] (11/12) **Nightmare Mode** (addon inventé « Tranquility Mod ») : deux objets inventés à bandeau « old content »
+      n'existent que dans ce mode (Xemilumeniscent Staff, 1/250 en cassant les Bulb Trees de l'Abyss ; Deathwish, 0,05 %
+      sur tout ennemi, choix d'un « cadeau » permanent avec un malus). Le mode n'existe pas dans le mod : le créer (une
+      difficulté de plus, à concevoir ensemble), donner ces objets sans le mode, ou les laisser de côté (proposé pour
+      l'instant) ?
+- [ ] (11/12) **God Slayer Helm** (butin de Sigmund, 5 %) : la page God Slayer armor a trois casques (Horned Greathelm,
+      Helmet, Mask) ; lequel, ou un au hasard ?
 
 - [ ] (04/12) **Giant Plantera Bulb en double** : Calamity 2.2.2 en a déjà une (tuile `GiantPlanteraBulb`, 5 × 5, qui
       pousse sur la Vernal Soil ; verte, rose en Hardmode, cassée près d'un joueur : Plantera, 10 Spores, 30 nuages de
