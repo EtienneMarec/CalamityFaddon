@@ -4882,7 +4882,8 @@ l'Astro Slime.
   Abyssal Crate (Sulphurous Crate de Calamity) ouverte dans le Sulphurous Sea après l'Aquatic Scourge.
 - [choix] Stiriatic Slime : une Stiriatic Bar au sol (jetée) qui touche un Stiriatic Walkie, consommée.
 - [choix] Threatening Slime : Eradication sur un slime de ville, quelle qu'en soit la source ; aucune arme du wiki faite
-  ne l'inflige pour l'instant (AAMG « Disperse », OPFT « Sublimate » : pas de sprite).
+  ne l'inflige pour l'instant (AAMG « Disperse », OPFT « Sublimate » : pas de sprite). Mise à jour 11/12 : les trois
+  armes « Mindustry » (AAMG, HPST, OPFT) sont faites et infligent Eradication.
 - [choix] Strange Meteorite : 1 chance sur 20 000 par image et par joueur dans l'Astral Infection la nuit, un seul en vol,
   aucun autre posé à moins de 200 blocs ; tombe à 40-70 blocs du joueur ; se pose en tuile 2×2 lumineuse (sans objet,
   cassable à la main) ; s'il ne trouve pas de place, il disparaît.
@@ -6106,6 +6107,26 @@ dans un monde Crimson (pages).
 - **[choix]** Speed Up : × 1,02 par image (80 mph après ~0,4 s), retour à 51 mph à × 0,95 par image une fois lâchée.
 - **[technique]** Plafond réel de 200 px par image (~1 000 mph) pour que le jeu suive ; le crash est vérifié sur tout le
   trajet de l'image, pour qu'on ne traverse pas un mur à grande vitesse.
+
+### Armes « Mindustry » (11/12, `Content/Items/Weapons/WikiWeapons1211.cs`)
+
+AAMG « Disperse », HPST « Malign », OPFT « Sublimate » (addon Tales of the Aquatic, dernière étape de l'Aquatic
+Hypercomputer), laissées de côté faute d'image jusqu'à la récupération des fichiers au nom entre guillemets. Stats des
+infobox ; rareté « C4 » (`RarityC4`) ; prix `{{value|0|0|0|0|5}}` : 5e pièce inconnue, **[choix]** vente 0 (lecture de
+`gen_stats.py`). Recettes du wiki.
+- **AAMG** : croix de tungstène (image du wiki) qui traversent les blocs, ×2,5 sur une cible qui ne touche aucun bloc
+  solide (hitbox élargie de 2 px), Eradication 5 s. **[choix]** Sans munitions (la page n'en donne pas) ; dispersion
+  0,04 rad ; son une fois sur trois (utilisation de 1 image).
+- **HPST** : tenu, anneau du joueur (GIF du wiki, 82 px) : contact aux dégâts de l'arme ; Malicious Ring (dégâts magiques
+  ×2, régénération ×2 : bonus et naturelle) à chaque joueur dont le centre est dans l'anneau (chaque client se l'applique).
+  Utilisé : anneau au curseur (GIF du wiki, 54 px) qui suit la souris. **[choix]** Contact toutes les 20 images par
+  ennemi ; l'anneau du curseur dure 2 s (jusqu'à l'utilisation suivante), tire un éclair toutes les 20 images vers
+  l'ennemi le plus proche (50 blocs), à 1/4 des dégâts (400 sur 1600) ; éclairs chercheurs qui traversent les blocs.
+- **OPFT** : rayon (image du wiki) qui traverse 8 blocs solides et 8 ennemis ; clic droit : Cyanocharged 10 s (image
+  Cyanocharged dans la main et l'inventaire), rayon qui traverse tout, 500 % ; Eradication 5 s. **[choix]** Consomme du
+  gel ; le Cyanocharge Cooldown (1 min) commence à la fin de la charge ; « plus dur à orienter » = la visée chargée
+  tourne vers le curseur à 0,035 rad par image ; lueur verte = yeux verts, lumière et poussière vertes. Le « tank
+  équipé » de la page est une capture du joueur : pas repris.
 
 ## 8 bis. Shortstrike (`tools/gen_shortstrike.py`, `Common/Shortstrike/`, page Shortstrike)
 

@@ -419,6 +419,7 @@ Boomerangs are [[weapons]] that return to the player after being thrown.
 |{{item|Titan Tides}}
 |{{item|Totality Tides}}
 |{{item|Violence}}
+|{{item|War, Horseman of the Apocalypse|mode=text}}
 }}
 
 ==== Draedon's Arsenal {{rare|a}} ====

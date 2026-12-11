@@ -425,6 +425,11 @@ namespace CalamityFandom.Common.Debug
             Expect(WikiRecipes.ResolveItem("Heaven's Crown") == crown && Common.Modes.FullFandomHiding.PlusOnlyItems.Contains(crown)
                 && Common.Modes.FullFandomHiding.HiddenItems.Contains(crown) == FandomMode.IsFull,
                 "Heaven's Crown : résolue par son nom, Calamity++ seulement");
+            // Armes « Mindustry » (11/12) : noms du wiki avec guillemets résolus
+            Expect(WikiRecipes.ResolveItem("AAMG \"Disperse\"") == ModContent.ItemType<Content.Items.Weapons.Ranged.AAMGDisperse>()
+                && WikiRecipes.ResolveItem("HPST \"Malign\"") == ModContent.ItemType<Content.Items.Weapons.Magic.HPSTMalign>()
+                && WikiRecipes.ResolveItem("OPFT \"Sublimate\"") == ModContent.ItemType<Content.Items.Weapons.Ranged.OPFTSublimate>(),
+                "AAMG, HPST et OPFT : résolus par leur nom du wiki");
             // Motherbrain (Taming de la Queen Bee, 10/12) : butin de la reine apprivoisée, abeille pilotée
             Expect(Main.ItemDropsDB.GetRulesForNPCID(NPCID.QueenBee, false).OfType<LeadingConditionRule>()
                     .Any(r => r.ChainedRules.Any(c => c.RuleToChain is CommonDrop d && d.itemId == ModContent.ItemType<Content.Items.Taming.Motherbrain>()))
@@ -560,7 +565,9 @@ namespace CalamityFandom.Common.Debug
                 ModContent.ItemType<Content.Items.Armor.ElderstoneLegplate>(), ModContent.ItemType<Content.Items.Armor.FrozenVisor>(), ModContent.ItemType<Content.Items.Armor.FrozenChestplate>(),
                 ModContent.ItemType<Content.Items.Armor.FrozenGreaves>(), ModContent.ItemType<Content.Items.Armor.ArchangelHelm>(), ModContent.ItemType<Content.Items.Armor.ArchangelChestplate>(),
                 ModContent.ItemType<Content.Items.Armor.ArchangelGreaves>(), ModContent.ItemType<Content.Items.Armor.CatarachedraeHeadset>(), ModContent.ItemType<Content.Items.Armor.CatarachedraeDress>(),
-                ModContent.ItemType<Content.Items.Armor.CatarachedraeBoots>() })
+                ModContent.ItemType<Content.Items.Armor.CatarachedraeBoots>() ,
+                ModContent.ItemType<Content.Items.Weapons.Ranged.AAMGDisperse>(), ModContent.ItemType<Content.Items.Weapons.Ranged.OPFTSublimate>(),
+                ModContent.ItemType<Content.Items.Weapons.Magic.HPSTMalign>() })
                 // masqué dans ce mode (Vermillion Angel, Virid Vangar en Calamity++ : l'objet de Calamity le remplace, 07/12)
                 Expect(Common.Modes.FullFandomHiding.HiddenItems.Contains(ported)
                     || Main.recipe.Take(Recipe.numRecipes).Any(r => r.createItem.type == ported && !r.Disabled),

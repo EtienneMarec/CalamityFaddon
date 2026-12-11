@@ -201,7 +201,8 @@ de la Galileo Gladius (`CrescentMoonProj`), lames de Cosmic Shiv, Galileo Gladiu
 
 ## Images du wiki impossibles à récupérer
 
-- [ ] `AAMG "Disperse"`, `HPST "Malign"`, `OPFT "Sublimate"` (refusées par le CDN de Fandom) et `Moai.jpg` (sans fichier).
+- [x] `AAMG "Disperse"`, `HPST "Malign"`, `OPFT "Sublimate"` : récupérées (guillemets pleine chasse), armes faites le 11/12.
+- [ ] `Moai.jpg` (sans fichier).
       Pas encore utilisées : à faire si on implémente les pages qui les montrent.
 
 ## Contenu du wiki sans sprite (82 pages, à faire quand on l'implémentera)

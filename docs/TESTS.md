@@ -2592,6 +2592,19 @@ Lot du 04/12 (114) : Flame Cube, Exo Box, Plague Station
       ennemis proches quand un ennemi meurt ; jauge de Shortstrike. Recette dans les deux modes (Cosmic Anvil : Iron
       Shortsword, 13 Auric Bar, 17 Cosmilite Bar, 300 Bloodbath Dye)
 
+## 210. Lot du 11/12 : armes « Mindustry » de l'Aquatic Hypercomputer
+
+`/wikigive AAMG "Disperse", HPST "Malign", OPFT "Sublimate"`
+
+- [ ] AAMG « Disperse » : tir continu très rapide de petites croix qui traversent les blocs ; dégâts bien plus forts sur
+      un ennemi en l'air (×2,5) que posé au sol ; Eradication ; sans munitions
+- [ ] HPST « Malign » : tenu, anneau rose animé autour du joueur, qui blesse les ennemis qui le touchent ; buff Malicious
+      Ring (dégâts magiques et régénération doublés), aussi pour un autre joueur dans l'anneau ; utilisé (120 de mana),
+      anneau au curseur qui suit la souris 2 s et tire des éclairs roses chercheurs (Eradication)
+- [ ] OPFT « Sublimate » (gel) : long rayon rose qui traverse 8 blocs/ennemis ; clic droit : image verte dans la main,
+      yeux et lueur verts, rayon vert 5× plus fort qui traverse tout, visée qui suit le curseur lentement ; après 10 s,
+      Cyanocharge Cooldown 1 min (clic droit impossible). Recettes des trois à l'Aquatic Hypercomputer (fini)
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (04/12) **Giant Plantera Bulb en double** : Calamity 2.2.2 en a déjà une (tuile `GiantPlanteraBulb`, 5 × 5, qui

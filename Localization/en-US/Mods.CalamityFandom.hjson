@@ -3282,6 +3282,35 @@ Items: {
 			'''
 	}
 
+	AAMGDisperse: {
+		DisplayName: AAMG "Disperse"
+		Tooltip:
+			'''
+			Threat: Eradication
+			Rapidly fires crosses
+			Deals 150% more damage to targets that aren't touching a solid block
+			'''
+	}
+
+	OPFTSublimate: {
+		DisplayName: OPFT "Sublimate"
+		Tooltip:
+			'''
+			Fires a long beam of ozone gas
+			Right click to charge it with cyanogen and fire an infinitely piercing beam that's harder to navigate
+			'''
+	}
+
+	HPSTMalign: {
+		DisplayName: HPST "Malign"
+		Tooltip:
+			'''
+			Creates a Ring around the player and around the cursor
+			The one around the player deals contact damage and buffs the players inside
+			The one around the cursor fires homing bolts that damage your enemies and inflict Eradication
+			'''
+	}
+
 	Ifflamator: {
 		DisplayName: Ifflamator
 		Tooltip: Shoots flames that orbit around your cursor
@@ -7253,6 +7282,11 @@ Items: {
 }
 
 Projectiles: {
+	TungstenCross.DisplayName: Tungsten Cross
+	SublimateBeam.DisplayName: Beam
+	MalignPlayerRing.DisplayName: Player Ring
+	MalignCursorRing.DisplayName: Cursor Ring
+	MalignBolt.DisplayName: Bolt
 	MotherbrainDrone.DisplayName: Motherbrain Bee
 	VangarBlades.DisplayName: Vangar Blades
 	PastranionBowl.DisplayName: Pastranion
@@ -8975,6 +9009,21 @@ Elements: {
 }
 
 Buffs: {
+	MaliciousRing: {
+		DisplayName: Malicious Ring
+		Description: Doubled Regeneration and Magic Damage
+	}
+
+	Cyanocharged: {
+		DisplayName: Cyanocharged
+		Description: Vivid green light is flowing through your weapon
+	}
+
+	CyanochargeCooldown: {
+		DisplayName: Cyanocharge Cooldown
+		Description: Cannot Cyanocharge
+	}
+
 	ViridVangarBuff: {
 		DisplayName: Virid Vangar
 		Description: The gar will slash at your foes
