@@ -21,7 +21,9 @@ gauche : l'appliquer à soi et à l'ennemi le plus proche).
 - [ ] (11/12) **Motherbrain, mode FPV** (Options du mod → Fandom Client Config → Motherbrain bee controls → FPV) :
       gauche/droite inclinent l'abeille (elle revient à plat quand on lâche), haut/saut = plus de poussée, bas = moins ;
       sans touche, elle tient en l'air à plat et, inclinée, avance en descendant doucement. Minage et portes : dans le sens
-      de l'inclinaison et de la poussée. Le mode Simple reste comme avant. Infobulle : ligne sur les réglages
+      de l'inclinaison et de la poussée. Le mode Simple reste comme avant. Infobulle : ligne sur les réglages.
+      **Acro** (2e choix) : gauche/droite la font tourner sans revenir à plat, saltos possibles ; à l'envers, haut la
+      pousse vers le bas
 - [ ] (09/12) **Bloated Gel** — **revérifier (11/12)** : la mettre ou la retirer hors combat agit tout de suite,
       même s'il reste des slimes de King Slime ; pendant un combat, l'infobulle dit si vous êtes spectateur ou non.
       (Taming de King Slime ; `/wikigive Bloated Gel`, à tester à deux en multijoueur, Calamity++) :

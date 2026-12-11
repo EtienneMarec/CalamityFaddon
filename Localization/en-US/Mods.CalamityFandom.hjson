@@ -1923,7 +1923,7 @@ Items: {
 			Releases a big bee drone that you fly around with the movement keys
 			The camera follows the bee while you stay still
 			Pushing against a block slowly breaks it, and doors open in front of it
-			FPV flight controls can be chosen in the mod settings
+			FPV and acro flight controls can be chosen in the mod settings
 			Right click to call it back
 			'''
 		Souvenir: A keepsake of the Queen Bee, tamed by bringing her bees home instead of fought
@@ -9948,7 +9948,8 @@ Configs: {
 			Tooltip:
 				'''
 				Simple: the movement keys push the bee in their direction
-				FPV: left and right tilt the bee, up and down set its thrust, and gravity pulls it down
+				Acro: like FPV, but the bee keeps its angle when you let go and can flip over
+				FPV: left and right tilt the bee, up and down set its thrust, and gravity pulls it down; the bee levels out when you let go
 				'''
 		}
 	}
@@ -9958,6 +9959,11 @@ Configs: {
 
 		Simple: {
 			Label: Simple
+			Tooltip: ""
+		}
+
+		Acro: {
+			Label: Acro
 			Tooltip: ""
 		}
 

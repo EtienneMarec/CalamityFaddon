@@ -2,7 +2,7 @@
 | type = Tool
 | rare = 3
 | use = 20
-| tooltip = {{mode|A keepsake of the Queen Bee, tamed by bringing her bees home instead of fought|Releases a big bee drone that you fly around with the movement keys<br/>The camera follows the bee while you stay still<br/>Pushing against a block slowly breaks it, and doors open in front of it<br/>FPV flight controls can be chosen in the mod settings<br/>Right click to call it back}}
+| tooltip = {{mode|A keepsake of the Queen Bee, tamed by bringing her bees home instead of fought|Releases a big bee drone that you fly around with the movement keys<br/>The camera follows the bee while you stay still<br/>Pushing against a block slowly breaks it, and doors open in front of it<br/>FPV and acro flight controls can be chosen in the mod settings<br/>Right click to call it back}}
 | sell = {{value|0|1|0|0}}
 }}
 '''Motherbrain''' is an item obtained by [[Taming|taming]] the [[Queen Bee]]: bringing enough bees into a hive makes her appear tamed, and she drops the Motherbrain along with her usual loot.{{mode|| It releases a big bee that can be flown around like a drone, to explore and have fun.}}
@@ -12,7 +12,8 @@
 * {{mode||The bee flies freely in every direction with some inertia, bumps into blocks and lights its surroundings with a honey glow, which makes it handy to look into caves. Since the camera follows it, the map is revealed where it goes.}}
 * {{mode||Two flight modes can be chosen in the mod settings (''Motherbrain bee controls''):
 ** '''Simple''' (default): the movement keys push the bee in their direction.
-** '''FPV''': flown like a real FPV drone. Left and right tilt the bee, which levels out again when they are released; up (or jump) gives more thrust and down less. The thrust comes from the top of the bee and gravity pulls it down: with no key held, a level bee hovers in place, and a tilted bee moves sideways while slowly losing height, so more thrust is needed to keep it up.}}
+** '''FPV''': flown like a real FPV drone. Left and right tilt the bee, which levels out again when they are released; up (or jump) gives more thrust and down less. The thrust comes from the top of the bee and gravity pulls it down: with no key held, a level bee hovers in place, and a tilted bee moves sideways while slowly losing height, so more thrust is needed to keep it up.
+** '''Acro''': like FPV, but left and right spin the bee instead of tilting it: it keeps its angle when they are released, with no limit, so it can flip over. Thrust always comes from the top of the bee, even upside down.}}
 * {{mode||Pushing the bee against a block slowly breaks it, with the power of the best pickaxe in the player's inventory (at least that of a Copper Pickaxe): one hit every half second, so dirt takes about a second and a half. Blocks that this pickaxe cannot mine stay.}}
 * {{mode||Doors open in front of the bee when it flies into them, and close again once it is 4 blocks away.}}
 * {{mode||Right click calls the bee back and gives control back to the player.}}

@@ -66,6 +66,7 @@ namespace CalamityFandom.Common.Config
         public enum DroneControls
         {
             Simple,
+            Acro,
             FPV,
         }
 

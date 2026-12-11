@@ -580,6 +580,9 @@ l'effet, vulnérable = 200 %). Tout le reste est un choix, réglable dans `Commo
     remet à plat quand on lâche, inclinaison max ~57°, 0,06 rad/tick, retour 0,08), gravité 0,25, poussée 0,55 en haut,
     0,25 sans touche (vol stationnaire à plat), 0,08 en bas, freinage de l'air ×0,985, vitesse max 16. Minage et portes
     dans le sens de l'inclinaison (au-delà de ~11°) et de la poussée.
+  - **[validé 11/12]** Mode **Acro** (2e choix de la liste : Simple, Acro, FPV) : comme FPV, mais gauche/droite font
+    tourner l'abeille sans limite ni retour à plat (saltos). **[choix]** 0,09 rad/tick ; poussée toujours depuis le
+    dessus de l'abeille, même à l'envers.
   - **[technique]** En multijoueur, le serveur envoie au pilote le terrain autour de l'abeille
     (`RemoteClient.CheckSection`), sinon il ne le reçoit qu'autour du personnage.
   - **[choix]** Outil, rareté 3 (Orange), vente 1 or ; sprite provisoire de Claude (cerveau rayé de miel).
