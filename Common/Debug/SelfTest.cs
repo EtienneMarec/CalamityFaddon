@@ -423,7 +423,7 @@ namespace CalamityFandom.Common.Debug
             // Heaven's Crown (09/12) : objet cité sans page (Calamity++ seulement), butin du Heavenly Ogsculite
             int crown = ModContent.ItemType<Content.Items.CalamityPlus.HeavensCrown>();
             Expect(WikiRecipes.ResolveItem("Heaven's Crown") == crown && Common.Modes.FullFandomHiding.PlusOnlyItems.Contains(crown)
-                && Common.Modes.FullFandomHiding.HiddenItems.Contains(crown) == !plus,
+                && Common.Modes.FullFandomHiding.HiddenItems.Contains(crown) == FandomMode.IsFull,
                 "Heaven's Crown : résolue par son nom, Calamity++ seulement");
             // Motherbrain (Taming de la Queen Bee, 10/12) : butin de la reine apprivoisée, abeille pilotée
             Expect(Main.ItemDropsDB.GetRulesForNPCID(NPCID.QueenBee, false).OfType<LeadingConditionRule>()

@@ -39,7 +39,7 @@ namespace CalamityFandom.Content.Items.Taming
         }
 
         public override bool CanUseItem(Player player) =>
-            FandomMode.IsPlus && player.GetModPlayer<MotherbrainPlayer>().DroneProjectile == null;
+            !FandomMode.IsFull && player.GetModPlayer<MotherbrainPlayer>().DroneProjectile == null;
 
         public override bool? UseItem(Player player)
         {
@@ -52,7 +52,7 @@ namespace CalamityFandom.Content.Items.Taming
         // Full Fandom : souvenir (règle des récompenses du Taming sans page, 31/10)
         public override void ModifyTooltips(List<TooltipLine> tooltips)
         {
-            if (FandomMode.IsPlus)
+            if (!FandomMode.IsFull)
                 return;
             tooltips.RemoveAll(l => l.Mod == "Terraria" && l.Name.StartsWith("Tooltip"));
             tooltips.Add(new TooltipLine(Mod, "Souvenir", Language.GetTextValue("Mods.CalamityFandom.Items.Motherbrain.Souvenir")));

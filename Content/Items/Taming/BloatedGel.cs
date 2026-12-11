@@ -41,14 +41,14 @@ namespace CalamityFandom.Content.Items.Taming
 
         public override void UpdateAccessory(Player player, bool hideVisual)
         {
-            if (FandomMode.IsPlus)
+            if (!FandomMode.IsFull)
                 player.GetModPlayer<SpectatorPlayer>().Wants = true;
         }
 
         // Full Fandom : souvenir (règle des récompenses du Taming sans page, 31/10)
         public override void ModifyTooltips(List<TooltipLine> tooltips)
         {
-            if (FandomMode.IsPlus)
+            if (!FandomMode.IsFull)
             {
                 // [choix 11/12] État affiché pendant un combat, pour savoir si la gelée agit (retour du 11/12)
                 if (SpectatorSystem.Locked)

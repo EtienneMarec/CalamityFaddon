@@ -558,6 +558,9 @@ l'effet, vulnérable = 200 %). Tout le reste est un choix, réglable dans `Commo
     boss figeaient l'état pour de bon. Ils ne comptent comme « du boss » que pendant le combat. L'état est recalculé à
     chaque tick hors combat. **[choix]** Pendant un combat, l'infobulle de la gelée dit si l'on est spectateur ou non.
 
+  **[technique, 11/12]** Les effets des récompenses du Taming (Fate, Bloated Gel, Motherbrain) agissent hors Full
+  Fandom, donc aussi en Minimal (Calamity++ sans `Balance/`), comme les objets « Calamity++ seulement ».
+
   **Motherbrain [validé 10/12, idée de l'utilisateur]** (`Content/Items/Taming/Motherbrain.cs`, page
   `wiki/Main/Motherbrain.txt` créée) : drone « FPV » pour explorer et s'amuser (« comme le golf »), **Calamity++
   seulement** (Full Fandom : souvenir sans effet). L'utilisateur a choisi l'objet (récompense de la Queen Bee) et la
