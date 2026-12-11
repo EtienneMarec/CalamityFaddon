@@ -214,6 +214,16 @@ namespace CalamityFandom.Content.Biomes
                 }
             }
 
+            // 2 bis. Skylac Crystal (page du bloc, 11/12) : [choix] petites grappes lumineuses dans la Skylac Stone du fond, une
+            // pour 20 cases de largeur. Les Sky Abyss déjà générés n'en ont pas (Illuminal Crystalfish seulement).
+            int crystal = TileOf("SkylacCrystal");
+            if (crystal >= 0)
+                for (int v = 0; v < w / 20; v++)
+                {
+                    int dx = rand.Next(6, w - 6);
+                    Blob(x0 + dx, Math.Min(y1 - 4, floor[dx] + 3 + rand.Next(3)), rand.Next(1, 3), 1f, crystal, onlyOver: stone);
+                }
+
             // 3. Couche haute : petits îlots d'Esseric Ore
             for (int i = 0; i < Math.Max(6, w / 28); i++)
                 Blob(x0 + rand.Next(12, w - 12), y0 + rand.Next(10, Math.Max(12, mid - y0 - 8)), rand.Next(3, 7), 0.55f, ore);

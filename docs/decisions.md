@@ -4585,9 +4585,10 @@ pages décrivent les marteaux-boomerangs de 2.0.1.005 (projectiles portés, base
 - [choix] La page dit « 25 Antlion Ore au Glass Kiln » mais aucun registre ne contient la recette : ajoutée à notre wiki
   (`wiki/Main/Recipes_Glass Kiln_register.txt`, nouveau registre). [technique] `gen_items.py` prend aussi les barres
   fabriquées sans image posée (matériau qui ne se pose pas).
-- Steam Geyser : tuile de Calamity (`Tiles/Abyss/SteamGeyser`), déjà dans le jeu. Darksand, Skylac Crystal, Reinforced
-  Acidplate/Noctiplate, Field Generator : pages historiques sans source ni recette, laissés de côté. Primordial Ore : avec
-  le Caelus.
+- Steam Geyser : tuile de Calamity (`Tiles/Abyss/SteamGeyser`), déjà dans le jeu. Field Generator : page historique
+  sans source ni recette, laissé de côté. Primordial Ore : avec le Caelus. Darksand, Skylac Crystal, Reinforced
+  Acidplate/Noctiplate : faits le 11/12 (pages inventées marquées « old content », voir « Blocs inventés marqués old
+  content »).
 
 ### Armes du 03/12 (`Content/Items/Weapons/Lot1203/WeaponsLot1203.cs`)
 
@@ -6051,6 +6052,21 @@ dans un monde Crimson (pages).
   Dragon's Aerie, Profaned Desert, Frozen Hell...) : 25 blocs posables, sans source tant que leur biome n'existe pas
   (Cheat Sheet). Pas les blocs d'anciennes versions (« Historical » : Frigid Bar, Cryoglass Brick) ni les tuiles à effet
   (Steam Geyser, Field Generator).
+
+### Blocs inventés marqués « old content » (11/12, `tools/gen_items.py`, `tools/historical_invented.json`)
+
+- **[technique]** `gen_items.py` écartait tout bloc à bandeau {{historical content}}. Les pages inventées en 2023 (liste
+  de la section 13 de `docs/OBJETS_CITES.md`, copiée dans `tools/historical_invented.json`) se font quand même
+  **[validé 09/12]** : 4 blocs de plus (Darksand, Reinforced Acidplate, Reinforced Noctiplate, Skylac Crystal). Les
+  Reinforced plates (« craftable » mais sans recette sur le wiki) et la Darksand (Stained Mountains pas encore générées)
+  sont posables sans source pour l'instant, comme les autres blocs de biomes. Cryoglass Brick et les murs « Reinforced » :
+  pas d'image posée sur le wiki, pas générés.
+- Pioches des pages : Skylac Crystal 250 (Blossom Pickaxe), Darksand 350 (Reactive Pickaxe) ; Skylac Crystal insensible
+  aux explosifs et lumineuse (couleur de l'infobox #00aaff, **[choix]** intensité 0,8). **[choix]** Darksand sans gravité
+  (comme la Skylac Sand).
+- **[choix]** Skylac Crystal générée dans le Sky Abyss : grappes de rayon 1 à 2 dans la Skylac Stone du fond, une pour 20
+  cases de largeur. **[technique]** Un Sky Abyss déjà généré n'en reçoit pas : la Skylac Crystal y vient alors de
+  l'Illuminal Crystalfish (2-5, son infobox), dont le butin se résout maintenant.
 
 ### Yggdrasil Ent (04/12, `Content/NPCs/YggdrasilEnt/YggdrasilEnt.cs`)
 

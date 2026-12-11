@@ -39,6 +39,9 @@ def duration_seconds(raw):
     return int(float(m.group(1)) * DURATION_UNITS[m.group(2).lower()]) if m else None
 
 
+# Pages marquées « old content » mais inventées (créées en 2023) : traitées comme du contenu normal [validé 09/12]
+INVENTED_HISTORICAL = set(json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "historical_invented.json"),
+                                         encoding="utf-8"))["pages"])
 MATERIAL_TYPES = {"crafting material", "crafting materials", "bar", "soul", "energy source"}  # Char Matter : énergie de Draedon
 MAX_SPRITE = 96  # au-delà, réduction par un facteur entier (illustrations du wiki, ex. « Mars Bars »)
 # Objets dessinés (et ramassables) en plus grand au sol, d'après une image du wiki (décision du 22/10, docs/decisions.md).
@@ -297,7 +300,8 @@ def main():
         # Blocs de biomes que le mod ne génère pas encore (Plagued Jungle, Baron Strait..., 20/11) : posables, sans source
         # pour l'instant ; pas les blocs d'anciennes versions
         page_text = open(os.path.join(ROOT, "wiki", "Main", page["file"]), encoding="utf-8", errors="replace").read().lower()
-        historical = "{{historical" in page_text
+        # Bandeau « old content » sur une page inventée en 2023 (Skylac Crystal, Darksand...) : se fait quand même (09/12)
+        historical = "{{historical" in page_text and page["title"] not in INVENTED_HISTORICAL
         biome_block = kind == "block" and not historical and placed_sprite(re.sub(r"\s*\([^)]*\)$", "", page["title"])) is not None
         if kind not in MATERIAL_TYPES and not food and not (kind == "block" and title_lower in ingredients) and not from_loot and not wall and not plain_item and not crafted_block and not crafted_bar and not biome_block:
             continue

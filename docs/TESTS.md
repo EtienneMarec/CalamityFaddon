@@ -2605,6 +2605,14 @@ Lot du 04/12 (114) : Flame Cube, Exo Box, Plague Station
       yeux et lueur verts, rayon vert 5× plus fort qui traverse tout, visée qui suit le curseur lentement ; après 10 s,
       Cyanocharge Cooldown 1 min (clic droit impossible). Recettes des trois à l'Aquatic Hypercomputer (fini)
 
+## 211. Lot du 11/12 (2) : blocs inventés marqués « old content »
+
+`/wikigive Skylac Crystal, Darksand, Reinforced Acidplate, Reinforced Noctiplate`
+
+- [ ] Les quatre blocs se posent et se cassent (Skylac Crystal : pioche 250, pas aux explosifs, lumière bleue ; Darksand :
+      pioche 350) ; l'Illuminal Crystalfish lâche 2-5 Skylac Crystal ; un nouveau Sky Abyss (`/wikiskyabyss` dans un
+      monde neuf, après Umbrus) a des grappes de Skylac Crystal dans la pierre du fond
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (04/12) **Giant Plantera Bulb en double** : Calamity 2.2.2 en a déjà une (tuile `GiantPlanteraBulb`, 5 × 5, qui

@@ -139,11 +139,6 @@
 		DisplayName: Auric Soul
 		Tooltip: ""
 	}
-	BabyFlakCrab:
-	{
-		DisplayName: Baby Flak Crab
-		Tooltip: ""
-	}
 	Barolegs:
 	{
 		DisplayName: Barolegs
@@ -419,6 +414,11 @@
 	{
 		DisplayName: Cyberlight Brick
 		Tooltip: It resonates with cybernetic energy.
+	}
+	Darksand:
+	{
+		DisplayName: Darksand
+		Tooltip: ""
 	}
 	DebrisOre:
 	{
@@ -1036,11 +1036,6 @@
 		DisplayName: Overgrown Plagued Stone
 		Tooltip: ""
 	}
-	Piggy:
-	{
-		DisplayName: Piggy
-		Tooltip: ""
-	}
 	PinkFlahBrick:
 	{
 		DisplayName: Pink Flah Brick
@@ -1156,6 +1151,11 @@
 		DisplayName: Refined Violium
 		Tooltip: Its geometric perfection mesmerizes you
 	}
+	ReinforcedAcidplate:
+	{
+		DisplayName: Reinforced Acidplate
+		Tooltip: Contains Acid Energy.
+	}
 	ReinforcedAcidplateWall:
 	{
 		DisplayName: Reinforced Acidplate Wall
@@ -1165,6 +1165,11 @@
 	{
 		DisplayName: Reinforced Freezeplate Wall
 		Tooltip: ""
+	}
+	ReinforcedNoctiplate:
+	{
+		DisplayName: Reinforced Noctiplate
+		Tooltip: Contains Chaos Energy.
 	}
 	ReinforcedNoctiplateWall:
 	{
@@ -1265,6 +1270,11 @@
 	{
 		DisplayName: Silicon Ore
 		Tooltip: Reacts strongly when exposed to Shimmer.
+	}
+	SkylacCrystal:
+	{
+		DisplayName: Skylac Crystal
+		Tooltip: ""
 	}
 	SkylacSand:
 	{

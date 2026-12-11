@@ -34,10 +34,19 @@ namespace CalamityFandom.Content.Tiles
             ["ShatteriteOre"] = 200, ["FrozenHellstone"] = 280,
             // Sky Abyss (03/12, pages des blocs)
             ["SkylacStone"] = 250, ["SkylacSand"] = 250, ["Stratostone"] = 250, ["EssericOre"] = 300,
+            // Pages inventées marquées « old content », faites quand même (11/12) : Skylac Crystal (Blossom Pickaxe),
+            // Darksand (Reactive Pickaxe, Stained Mountains pas encore générées)
+            ["SkylacCrystal"] = 250, ["Darksand"] = 350,
+        };
+
+        /// <summary>« It emits light » : couleur de l'infobox (Skylac Crystal, #00aaff), intensité [choix] 0,8.</summary>
+        private static readonly System.Collections.Generic.Dictionary<string, Vector3> Lights = new()
+        {
+            ["SkylacCrystal"] = new Vector3(0f, 0.67f, 1f) * 0.8f,
         };
 
         /// <summary>« It cannot be destroyed with explosives » (pages des blocs).</summary>
-        private static readonly System.Collections.Generic.HashSet<string> NoExplode = new() { "SkylacStone" };
+        private static readonly System.Collections.Generic.HashSet<string> NoExplode = new() { "SkylacStone", "SkylacCrystal" };
 
         public override void SetStaticDefaults()
         {
@@ -70,5 +79,11 @@ namespace CalamityFandom.Content.Tiles
         }
 
         public override bool CanExplode(int i, int j) => !NoExplode.Contains(data.Name);
+
+        public override void ModifyLight(int i, int j, ref float r, ref float g, ref float b)
+        {
+            if (Lights.TryGetValue(data.Name, out Vector3 light))
+                (r, g, b) = (light.X, light.Y, light.Z);
+        }
     }
 }

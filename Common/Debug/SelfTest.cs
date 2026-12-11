@@ -425,6 +425,16 @@ namespace CalamityFandom.Common.Debug
             Expect(WikiRecipes.ResolveItem("Heaven's Crown") == crown && Common.Modes.FullFandomHiding.PlusOnlyItems.Contains(crown)
                 && Common.Modes.FullFandomHiding.HiddenItems.Contains(crown) == FandomMode.IsFull,
                 "Heaven's Crown : résolue par son nom, Calamity++ seulement");
+            // Blocs inventés marqués « old content » (11/12) : faits quand même ; Skylac Crystal dans le butin du Crystalfish
+            int skylacCrystal = WikiRecipes.ResolveItem("Skylac Crystal");
+            var fishRates = new List<DropRateInfo>();
+            foreach (int t in WikiNames.FindNPCs("Illuminal Crystalfish"))
+                foreach (var r in Main.ItemDropsDB.GetRulesForNPCID(t, false))
+                    r.ReportDroprates(fishRates, new DropRateInfoChainFeed(1f));
+            Expect(skylacCrystal > 0 && WikiRecipes.ResolveItem("Darksand") > 0 && WikiRecipes.ResolveItem("Reinforced Acidplate") > 0
+                && WikiRecipes.ResolveItem("Reinforced Noctiplate") > 0
+                && fishRates.Any(r => r.itemId == skylacCrystal),
+                "Skylac Crystal, Darksand, Reinforced Acidplate/Noctiplate créés ; Skylac Crystal lâchée par l'Illuminal Crystalfish");
             // Armes « Mindustry » (11/12) : noms du wiki avec guillemets résolus
             Expect(WikiRecipes.ResolveItem("AAMG \"Disperse\"") == ModContent.ItemType<Content.Items.Weapons.Ranged.AAMGDisperse>()
                 && WikiRecipes.ResolveItem("HPST \"Malign\"") == ModContent.ItemType<Content.Items.Weapons.Magic.HPSTMalign>()

@@ -1124,6 +1124,24 @@
    ]
   },
   {
+   "name": "Darksand",
+   "displayName": "Darksand",
+   "page": "Darksand.txt",
+   "width": 16,
+   "height": 16,
+   "frames": 1,
+   "ticksPerFrame": 5,
+   "rare": 0,
+   "maxStack": 9999,
+   "value": 0,
+   "tile": "block",
+   "mapColor": [
+    51,
+    51,
+    45
+   ]
+  },
+  {
    "name": "DebrisOre",
    "displayName": "Debris Ore",
    "page": "Debris Ore.txt",
@@ -3125,6 +3143,24 @@
    "value": 125000
   },
   {
+   "name": "ReinforcedAcidplate",
+   "displayName": "Reinforced Acidplate",
+   "page": "Reinforced Acidplate.txt",
+   "width": 16,
+   "height": 16,
+   "frames": 1,
+   "ticksPerFrame": 5,
+   "rare": 0,
+   "maxStack": 9999,
+   "value": 1500,
+   "tile": "block",
+   "mapColor": [
+    67,
+    135,
+    91
+   ]
+  },
+  {
    "name": "ReinforcedAcidplateWall",
    "displayName": "Reinforced Acidplate Wall",
    "page": "Reinforced Acidplate Wall.txt",
@@ -3158,6 +3194,24 @@
     20,
     63,
     91
+   ]
+  },
+  {
+   "name": "ReinforcedNoctiplate",
+   "displayName": "Reinforced Noctiplate",
+   "page": "Reinforced Noctiplate.txt",
+   "width": 16,
+   "height": 16,
+   "frames": 1,
+   "ticksPerFrame": 5,
+   "rare": 0,
+   "maxStack": 9999,
+   "value": 1000000,
+   "tile": "block",
+   "mapColor": [
+    167,
+    143,
+    196
    ]
   },
   {
@@ -3464,6 +3518,24 @@
     74,
     70,
     65
+   ]
+  },
+  {
+   "name": "SkylacCrystal",
+   "displayName": "Skylac Crystal",
+   "page": "Skylac Crystal.txt",
+   "width": 16,
+   "height": 16,
+   "frames": 1,
+   "ticksPerFrame": 5,
+   "rare": 0,
+   "maxStack": 9999,
+   "value": 0,
+   "tile": "block",
+   "mapColor": [
+    35,
+    78,
+    147
    ]
   },
   {
