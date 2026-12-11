@@ -61,6 +61,19 @@ namespace CalamityFandom.Common.Config
         [DrawTicks]
         public FlurrySound ShortflurrySound { get; set; } = FlurrySound.SilvaActivation;
 
+        /// <summary>Pilotage de l'abeille du Motherbrain (retour du 11/12) : simple (les touches la poussent) ou FPV (gauche
+        /// et droite l'inclinent, haut et bas règlent la poussée, la gravité agit).</summary>
+        public enum DroneControls
+        {
+            Simple,
+            FPV,
+        }
+
+        [Header("Motherbrain")]
+        [DefaultValue(DroneControls.Simple)]
+        [DrawTicks]
+        public DroneControls MotherbrainControls { get; set; } = DroneControls.Simple;
+
         public override void OnLoaded()
         {
             Instance = this;

@@ -49,7 +49,16 @@ namespace CalamityFandom.Content.Items.Taming
         public override void ModifyTooltips(List<TooltipLine> tooltips)
         {
             if (FandomMode.IsPlus)
+            {
+                // [choix 11/12] État affiché pendant un combat, pour savoir si la gelée agit (retour du 11/12)
+                if (SpectatorSystem.Locked)
+                {
+                    bool on = Main.LocalPlayer.GetModPlayer<SpectatorPlayer>().Spectating;
+                    tooltips.Add(new TooltipLine(Mod, "SpectatorState", Language.GetTextValue(
+                        "Mods.CalamityFandom.Items.BloatedGel." + (on ? "LockedOn" : "LockedOff"))) { OverrideColor = Color.LightGray });
+                }
                 return;
+            }
             tooltips.RemoveAll(l => l.Mod == "Terraria" && l.Name.StartsWith("Tooltip"));
             tooltips.Add(new TooltipLine(Mod, "Souvenir", Language.GetTextValue("Mods.CalamityFandom.Items.BloatedGel.Souvenir")));
         }
@@ -246,19 +255,26 @@ namespace CalamityFandom.Content.Items.Taming
                 draedonType = draedon.Type;
         }
 
-        /// <summary>PNJ de boss : boss, compté comme boss, morceau (realLife) ou né d'un boss ; jamais pendant la Boss Rush
-        /// ni pour les événements.</summary>
-        public static bool IsBossNPC(NPC npc) => IsBossNPC(npc, 0);
+        /// <summary>PNJ de boss : boss, compté comme boss, morceau (realLife) ou, pendant le combat seulement, né d'un boss ;
+        /// jamais pendant la Boss Rush ni pour les événements.</summary>
+        public static bool IsBossNPC(NPC npc) => IsBossNPC(npc, 0, Locked);
 
-        private static bool IsBossNPC(NPC npc, int depth)
+        /// <summary>
+        /// Ce qui fait durer le combat : les boss eux-mêmes et leurs morceaux, pas les PNJ qu'ils ont fait naître. [technique,
+        /// retour du 11/12] Avant, les slimes de King Slime restés après sa mort comptaient : le combat ne finissait jamais,
+        /// et l'état du porteur restait figé (actif après avoir retiré la gelée, inactif après l'avoir mise).
+        /// </summary>
+        public static bool IsFightNPC(NPC npc) => IsBossNPC(npc, 0, false);
+
+        private static bool IsBossNPC(NPC npc, int depth, bool children)
         {
             if (npc == null || !npc.active || BossRushEvent.BossRushActive || IsEventNPC(npc.type))
                 return false;
             if (npc.boss || NPCID.Sets.ShouldBeCountedAsBoss[npc.type] || npc.type == draedonType)
                 return true;
-            if (npc.TryGetGlobalNPC(out SpectatorNPC g) && g.FromBoss)
+            if (children && npc.TryGetGlobalNPC(out SpectatorNPC g) && g.FromBoss)
                 return true;
-            return depth < 3 && npc.realLife >= 0 && npc.realLife != npc.whoAmI && IsBossNPC(Main.npc[npc.realLife], depth + 1);
+            return depth < 3 && npc.realLife >= 0 && npc.realLife != npc.whoAmI && IsBossNPC(Main.npc[npc.realLife], depth + 1, children);
         }
 
         private static bool IsEventNPC(int type) =>
@@ -279,7 +295,7 @@ namespace CalamityFandom.Content.Items.Taming
         {
             bool fight = false;
             foreach (NPC npc in Main.ActiveNPCs)
-                if (IsBossNPC(npc)) { fight = true; break; }
+                if (IsFightNPC(npc)) { fight = true; break; }
             graceTimer = fight ? GraceTicks : Math.Max(0, graceTimer - 1);
         }
 

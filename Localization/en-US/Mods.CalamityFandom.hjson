@@ -1902,6 +1902,8 @@ Items: {
 			Putting it on or taking it off during a boss fight only takes effect once the fight is over
 			'''
 		Souvenir: A keepsake of King Slime, tamed with the Slime Gun instead of fought
+		LockedOn: Boss fight in progress: you are a spectator until it ends
+		LockedOff: Boss fight in progress: you take part in it until it ends
 	}
 
 	HeavensCrown: {
@@ -1921,6 +1923,7 @@ Items: {
 			Releases a big bee drone that you fly around with the movement keys
 			The camera follows the bee while you stay still
 			Pushing against a block slowly breaks it, and doors open in front of it
+			FPV flight controls can be chosen in the mod settings
 			Right click to call it back
 			'''
 		Souvenir: A keepsake of the Queen Bee, tamed by bringing her bees home instead of fought
@@ -9937,6 +9940,30 @@ Configs: {
 		ShortflurrySound: {
 			Label: Shortflurry Sound
 			Tooltip: Sound played when a Shortflurry starts
+		}
+
+		Headers.Motherbrain: Motherbrain
+		MotherbrainControls: {
+			Label: Motherbrain bee controls
+			Tooltip:
+				'''
+				Simple: the movement keys push the bee in their direction
+				FPV: left and right tilt the bee, up and down set its thrust, and gravity pulls it down
+				'''
+		}
+	}
+
+	DroneControls: {
+		Tooltip: ""
+
+		Simple: {
+			Label: Simple
+			Tooltip: ""
+		}
+
+		FPV: {
+			Label: FPV
+			Tooltip: ""
 		}
 	}
 

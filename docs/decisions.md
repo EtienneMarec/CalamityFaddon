@@ -553,6 +553,10 @@ l'effet, vulnérable = 200 %). Tout le reste est un choix, réglable dans `Commo
     Queen, Martian Saucer, Betsy, Dark Mage, Ogre, Flying Dutchman, Goblin Warlock, et tout ce qui appartient à une
     invasion (`NPCID.Sets.BelongsToInvasion*`).
   - **[choix]** Rareté 1 (Blue), vente 50 argent ; sprite provisoire de Claude (gelée bleue gonflée).
+  - **[technique, retour du 11/12]** Le combat (qui fige l'état) ne dure que tant qu'un vrai boss ou un de ses morceaux
+    est en vie (+5 s) : les PNJ nés d'un boss (slimes de King Slime) n'en font plus partie, sinon ceux qui survivaient au
+    boss figeaient l'état pour de bon. Ils ne comptent comme « du boss » que pendant le combat. L'état est recalculé à
+    chaque tick hors combat. **[choix]** Pendant un combat, l'infobulle de la gelée dit si l'on est spectateur ou non.
 
   **Motherbrain [validé 10/12, idée de l'utilisateur]** (`Content/Items/Taming/Motherbrain.cs`, page
   `wiki/Main/Motherbrain.txt` créée) : drone « FPV » pour explorer et s'amuser (« comme le golf »), **Calamity++
@@ -571,6 +575,11 @@ l'effet, vulnérable = 200 %). Tout le reste est un choix, réglable dans `Commo
     coup de pioche toutes les 30 ticks, avec la meilleure pioche de l'inventaire (35 au moins, Copper Pickaxe) : la
     terre cède en ~1,5 s, ce que la pioche ne peut pas miner reste. Une porte fermée (de Terraria ou d'un mod) s'ouvre
     quand elle fonce dedans, et se referme quand elle est à 4 blocs. Pas les trappes ni les grandes portes (Tall Gate).
+  - **[validé 11/12]** Mode de pilotage **FPV** au choix (réglage client `MotherbrainControls`, Simple par défaut) :
+    gauche/droite inclinent l'abeille, haut/bas règlent la poussée, la gravité agit. **[choix]** Mode « angle » (elle se
+    remet à plat quand on lâche, inclinaison max ~57°, 0,06 rad/tick, retour 0,08), gravité 0,25, poussée 0,55 en haut,
+    0,25 sans touche (vol stationnaire à plat), 0,08 en bas, freinage de l'air ×0,985, vitesse max 16. Minage et portes
+    dans le sens de l'inclinaison (au-delà de ~11°) et de la poussée.
   - **[technique]** En multijoueur, le serveur envoie au pilote le terrain autour de l'abeille
     (`RemoteClient.CheckSection`), sinon il ne le reçoit qu'autour du personnage.
   - **[choix]** Outil, rareté 3 (Orange), vente 1 or ; sprite provisoire de Claude (cerveau rayé de miel).

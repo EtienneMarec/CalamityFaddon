@@ -415,6 +415,11 @@ namespace CalamityFandom.Common.Debug
                 && !Content.Items.Taming.SpectatorSystem.IsBossNPC(Fake(NPCID.Pumpking))
                 && !Content.Items.Taming.SpectatorSystem.IsBossNPC(Fake(NPCID.DD2Betsy)),
                 "Bloated Gel : lâchée par King Slime apprivoisé, équipe 6, boss reconnus (pas les ennemis ni les événements)");
+            // Retour du 11/12 : un slime né de King Slime ne fait pas durer le combat (sinon l'état du porteur restait figé)
+            NPC child = Fake(NPCID.BlueSlime);
+            child.GetGlobalNPC<Content.Items.Taming.SpectatorNPC>().FromBoss = true;
+            Expect(!Content.Items.Taming.SpectatorSystem.IsFightNPC(child) && Content.Items.Taming.SpectatorSystem.IsFightNPC(Fake(NPCID.KingSlime)),
+                "Bloated Gel : les PNJ nés d'un boss ne prolongent pas le combat");
             // Heaven's Crown (09/12) : objet cité sans page (Calamity++ seulement), butin du Heavenly Ogsculite
             int crown = ModContent.ItemType<Content.Items.CalamityPlus.HeavensCrown>();
             Expect(WikiRecipes.ResolveItem("Heaven's Crown") == crown && Common.Modes.FullFandomHiding.PlusOnlyItems.Contains(crown)

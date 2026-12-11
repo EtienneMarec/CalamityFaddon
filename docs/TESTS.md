@@ -18,33 +18,18 @@ gauche : l'appliquer à soi et à l'ennemi le plus proche).
 
 ## 1. Corrections à revérifier
 
-- [ ] (10/12) **Motherbrain** (Taming de la Queen Bee ; `/wikigive Motherbrain`, Calamity++) : la reine apprivoisée le lâche.
-      **Revérifier (10/12)** : un peu moins de 2 blocs, ne rentre plus dans les sols et plafonds plats, passe dans un
-      tunnel de 2 blocs ; poussée contre un bloc, elle le casse lentement (terre ~1,5 s, rien sur ce que la meilleure
-      pioche ne mine pas) ; elle ouvre les portes et les referme à 4 blocs. L'utiliser lâche une grosse abeille : touches de déplacement (saut = monter) pour la piloter, caméra qui la suit,
-      personnage immobile, clic gauche sans effet ; elle se cogne aux blocs, éclaire, révèle la carte ; clic droit la
-      rappelle. En multijoueur : terrain chargé loin du personnage, les autres voient l'abeille bouger. Full Fandom :
-      infobulle « A keepsake... », inutilisable. Page Motherbrain du wiki
-- [ ] (09/12) **Heaven's Crown** (`/wikigive Heaven's Crown`, Calamity++, à porter) : au pointeur, le soleil (ou la lune la
-      nuit) s'attrape en maintenant le clic gauche et suit la souris ; vers la droite l'heure avance, vers la gauche elle
-      recule, sans passer du jour à la nuit ; l'arme en main ne sert pas en cliquant l'astre ; seul le disque s'attrape (pas
-      le halo) ; une attaque commencée ailleurs qui passe sur le soleil continue sans l'attraper. Rien pendant un boss. En
-      multijoueur, l'heure change pour les autres. Full Fandom : l'objet n'existe pas. Butin du Heavenly Ogsculite (10 %)
-- [ ] (09/12) **Bloated Gel** (Taming de King Slime ; `/wikigive Bloated Gel`, à tester à deux en multijoueur, Calamity++) :
+- [ ] (11/12) **Motherbrain, mode FPV** (Options du mod → Fandom Client Config → Motherbrain bee controls → FPV) :
+      gauche/droite inclinent l'abeille (elle revient à plat quand on lâche), haut/saut = plus de poussée, bas = moins ;
+      sans touche, elle tient en l'air à plat et, inclinée, avance en descendant doucement. Minage et portes : dans le sens
+      de l'inclinaison et de la poussée. Le mode Simple reste comme avant. Infobulle : ligne sur les réglages
+- [ ] (09/12) **Bloated Gel** — **revérifier (11/12)** : la mettre ou la retirer hors combat agit tout de suite,
+      même s'il reste des slimes de King Slime ; pendant un combat, l'infobulle dit si vous êtes spectateur ou non.
+      (Taming de King Slime ; `/wikigive Bloated Gel`, à tester à deux en multijoueur, Calamity++) :
       King Slime apprivoisé la lâche. Avec la gelée : un boss ne vous cible pas, ne vous touche pas (corps, sbires,
       projectiles), et vous ne pouvez pas le toucher ; seul avec la gelée, le boss repart ; ennemis ordinaires et
       événements normaux. Pendant le combat, la retirer ou la mettre ne change rien avant la fin (+5 s) ; le porteur passe
       sans couleur d'équipe et ne peut plus en changer, puis retrouve la sienne. Soin du Spectre : ne va plus entre porteur
       et combattant. Full Fandom : infobulle « A keepsake... », aucun effet. Pages Bloated Gel et Aggro du wiki
-- [ ] (08/12, 3) **Fate** (Taming du Wall of Flesh ; `/wikigive Fate`) : le mur apprivoisé la lâche. Calamity++ (Revengeance) :
-      Rage active → plus de bonus de dégâts, dégâts subis réduits de 35 % (60 % avec Shattered Community niveau 25, Potato
-      Cat et le bonus de Shimmer) ; Adrénaline active → plus de bonus de dégâts, course 2,5 fois plus rapide 5 s, ailes
-      qui s'usent 2,5 fois moins vite. Full Fandom : infobulle « A keepsake... », aucun effet. Page Fate du wiki
-- [ ] (08/12, 2) **Calme final** (Calamity++ : Inventors, Crabulon, Hive Mind, Skeletron...) : plus aucun message
-      « Calming down... » ; le boss se bat comme avant, le toucher fait toujours échouer, puis il est apprivoisé
-- [ ] (08/12) **Butin des Inventors** : une arme parmi 5 (Wulfrum Screwdriver, Blunderbuss, Prosthesis, Fusion Array,
-      Shock Cutter), dans le butin normal comme dans le sac ; le sac ne donne plus le Screwdriver et la Fusion Array en
-      plus (33 % chacun). Page du wiki : plus de noms « Egbert » en rouge, plus la ligne du Community Content Remix
 - [ ] Plus tard : **Draedon's Remote de jour** → la page appelle la Mechanical Horde, événement pas encore créé (de jour,
       il ne fait rien pour l'instant)
 

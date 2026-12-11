@@ -122,6 +122,14 @@ namespace CalamityFandom.Content.Items.Taming
         /// <summary>[validé 10/12] Taille : un peu moins de 2 blocs (32 px) de haut et de long. Dessin de 30 px, collision de
         /// 28 px (passe dans un tunnel de 2 blocs).</summary>
         public const int DrawSize = 30, HitboxSize = 28;
+        /// <summary>[choix 11/12] Mode FPV : vitesse d'inclinaison et retour à plat (rad/tick), inclinaison max (~57°),
+        /// gravité, poussée (haut / sans touche = vol stationnaire à plat / bas), freinage de l'air, vitesse max.</summary>
+        public const float TiltRate = 0.06f, LevelRate = 0.08f, MaxTilt = 1f, Gravity = 0.25f,
+            ThrustUp = 0.55f, ThrustDown = 0.08f, AirDrag = 0.985f, FpvMaxSpeed = 16f;
+
+        /// <summary>Inclinaison du mode FPV (envoyée avec le projectile pour que les autres la voient).</summary>
+        private ref float Tilt => ref Projectile.ai[0];
+        private bool Fpv => Projectile.ai[1] == 1f;
         /// <summary>[choix 10/12] Minage lent : un coup de pioche toutes les 30 ticks sur le bloc qu'elle pousse, avec la
         /// meilleure pioche du joueur (35 au moins, comme la Copper Pickaxe) : la terre cède en ~1,5 s.</summary>
         public const int MineEvery = 30, MinPickPower = 35;
@@ -164,15 +172,8 @@ namespace CalamityFandom.Content.Items.Taming
                     Projectile.Kill();
                     return;
                 }
-                var dir = new Vector2((input.Right ? 1 : 0) - (input.Left ? 1 : 0), (input.Down ? 1 : 0) - (input.Up ? 1 : 0));
-                if (dir != Vector2.Zero)
-                {
-                    Projectile.velocity += Vector2.Normalize(dir) * Accel;
-                    if (Projectile.velocity.Length() > MaxSpeed)
-                        Projectile.velocity = Vector2.Normalize(Projectile.velocity) * MaxSpeed;
-                }
-                else
-                    Projectile.velocity *= Drag;
+                Projectile.ai[1] = FandomClientConfig.Instance.MotherbrainControls == FandomClientConfig.DroneControls.FPV ? 1f : 0f;
+                Vector2 dir = Fpv ? FlyFpv(input) : FlySimple(input);
                 PushBlocks(owner, dir);
                 CloseDoorsBehind();
                 if (Main.GameUpdateCount % 6 == 0)
@@ -184,14 +185,48 @@ namespace CalamityFandom.Content.Items.Taming
 
             // Lumière de miel, battements d'ailes (le flottement n'est que dessiné : il ne déplace pas la collision)
             Lighting.AddLight(Projectile.Center, 0.9f, 0.7f, 0.25f);
-            if (Math.Abs(Projectile.velocity.X) > 0.2f)
-                Projectile.spriteDirection = Projectile.direction = Math.Sign(Projectile.velocity.X);
+            if (Fpv ? Math.Abs(Tilt) > 0.05f : Math.Abs(Projectile.velocity.X) > 0.2f)
+                Projectile.spriteDirection = Projectile.direction = Math.Sign(Fpv ? Tilt : Projectile.velocity.X);
             if (++Projectile.frameCounter >= 3)
             {
                 Projectile.frameCounter = 0;
                 Projectile.frame = (Projectile.frame + 1) % Main.projFrames[Type];
             }
-            Projectile.rotation = Projectile.velocity.X * 0.04f;
+            Projectile.rotation = Fpv ? Tilt : Projectile.velocity.X * 0.04f;
+        }
+
+        /// <summary>Pilotage simple : les touches poussent l'abeille dans leur direction. Renvoie le sens poussé.</summary>
+        private Vector2 FlySimple(MotherbrainPlayer input)
+        {
+            var dir = new Vector2((input.Right ? 1 : 0) - (input.Left ? 1 : 0), (input.Down ? 1 : 0) - (input.Up ? 1 : 0));
+            if (dir != Vector2.Zero)
+            {
+                Projectile.velocity += Vector2.Normalize(dir) * Accel;
+                if (Projectile.velocity.Length() > MaxSpeed)
+                    Projectile.velocity = Vector2.Normalize(Projectile.velocity) * MaxSpeed;
+            }
+            else
+                Projectile.velocity *= Drag;
+            return dir;
+        }
+
+        /// <summary>Pilotage FPV [validé 11/12, demande de l'utilisateur] : gauche/droite inclinent l'abeille (elle revient à
+        /// plat quand on lâche), haut/bas règlent la poussée, qui part du dessus de l'abeille ; la gravité agit. Sans touche,
+        /// la poussée tient l'abeille en l'air à plat, et inclinée elle avance en perdant de l'altitude.</summary>
+        private Vector2 FlyFpv(MotherbrainPlayer input)
+        {
+            int roll = (input.Right ? 1 : 0) - (input.Left ? 1 : 0);
+            if (roll != 0)
+                Tilt = MathHelper.Clamp(Tilt + roll * TiltRate, -MaxTilt, MaxTilt);
+            else
+                Tilt -= Math.Sign(Tilt) * Math.Min(Math.Abs(Tilt), LevelRate);
+            float thrust = input.Up ? ThrustUp : input.Down ? ThrustDown : Gravity;
+            Projectile.velocity += new Vector2((float)Math.Sin(Tilt), -(float)Math.Cos(Tilt)) * thrust;
+            Projectile.velocity.Y += Gravity;
+            Projectile.velocity *= AirDrag;
+            if (Projectile.velocity.Length() > FpvMaxSpeed)
+                Projectile.velocity = Vector2.Normalize(Projectile.velocity) * FpvMaxSpeed;
+            return new Vector2(Math.Abs(Tilt) > 0.2f ? Math.Sign(Tilt) : 0, input.Up ? -1 : input.Down ? 1 : 0);
         }
 
         // Se cogne aux blocs sans disparaître
