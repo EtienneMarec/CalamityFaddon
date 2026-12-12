@@ -144,6 +144,58 @@ namespace CalamityFandom.Common.Debug
         /// <summary>Vérifications ajoutées par d'autres systèmes (recettes, éléments...).</summary>
         public static readonly List<Action<SelfTest>> ExtraChecks = new();
 
+        /// <summary>Pose une Evil Island dans la grille vide, vérifie ses blocs, sa porte et son coffre verrouillé, puis efface.</summary>
+        private static bool EvilIslandCheck(bool crimson, out string report)
+        {
+            double surface = Main.worldSurface;
+            int chest = -1;
+            try
+            {
+                Main.worldSurface = 600;
+                chest = Content.Biomes.EvilIslandSystem.Generate(crimson, Main.rand);
+                if (chest < 0)
+                {
+                    report = (crimson ? "Crimson" : "Corruption") + " : pas de place";
+                    return false;
+                }
+                Chest c = Main.chest[chest];
+                int sandType = crimson ? TileID.CrimsonSandstone : TileID.CorruptSandstone, ore = crimson ? TileID.Crimtane : TileID.Demonite;
+                int sand = 0, ores = 0, doors = 0, clouds = 0;
+                for (int x = c.x - 60; x < c.x + 60; x++)
+                    for (int y = c.y - 20; y < c.y + 40; y++)
+                    {
+                        Tile t = Main.tile[x, y];
+                        if (!t.HasTile) continue;
+                        if (t.TileType == sandType) sand++;
+                        else if (t.TileType == ore) ores++;
+                        else if (t.TileType == TileID.ClosedDoor) doors++;
+                        else if (t.TileType == TileID.Cloud) clouds++;
+                    }
+                int weapon = crimson ? ItemID.VampireKnives : ItemID.ScourgeoftheCorruptor;
+                bool locked = Chest.IsLocked(c.x, c.y), half = crimson ? c.x > Main.maxTilesX / 2 : c.x < Main.maxTilesX / 2;
+                report = $"{(crimson ? "Crimson" : "Corruption")} : {sand} sandstone, {ores} minerai, {clouds} nuages, porte {doors}, coffre verrouillé {locked}, "
+                    + $"arme {c.item[0].type == weapon}, bonne moitié {half}";
+                return sand > 300 && ores > 0 && clouds > 40 && doors == 3 && locked && c.item[0].type == weapon && half;
+            }
+            catch (Exception e)
+            {
+                report = "en erreur : " + e;
+                return false;
+            }
+            finally
+            {
+                if (chest >= 0)
+                {
+                    int cx = Main.chest[chest].x, cy = Main.chest[chest].y;
+                    Main.chest[chest] = null;
+                    for (int x = Math.Max(0, cx - 80); x < Math.Min(Main.maxTilesX, cx + 80); x++)
+                        for (int y = Math.Max(0, cy - 40); y < Math.Min(Main.maxTilesY, cy + 60); y++)
+                            Main.tile[x, y].ClearEverything();
+                }
+                Main.worldSurface = surface;
+            }
+        }
+
         /// <summary>Remplit une bande de boue et d'herbe de la Jungle, y pose les taches de la Plagued Jungle et des Tarragon
         /// Remains, compte leurs blocs, puis efface tout.</summary>
         private static bool JunglePatchCheck(out string report)
@@ -746,6 +798,12 @@ namespace CalamityFandom.Common.Debug
             // Plagued Jungle / Tarragon Remains (12/12) : taches posées dans une Jungle de test
             Expect(JunglePatchCheck(out string patchReport), "Biomes de la Jungle : " + patchReport);
             Report("Biomes de la Jungle : " + patchReport);
+            // Evil Island (12/12) : les deux îles, coffre verrouillé et arme
+            foreach (bool crimson in new[] { true, false })
+            {
+                Expect(EvilIslandCheck(crimson, out string islandReport), "Evil Island : " + islandReport);
+                Report("Evil Island : " + islandReport);
+            }
             // Armes « Mindustry » (11/12) : noms du wiki avec guillemets résolus
             Expect(WikiRecipes.ResolveItem("AAMG \"Disperse\"") == ModContent.ItemType<Content.Items.Weapons.Ranged.AAMGDisperse>()
                 && WikiRecipes.ResolveItem("HPST \"Malign\"") == ModContent.ItemType<Content.Items.Weapons.Magic.HPSTMalign>()

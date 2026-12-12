@@ -2676,7 +2676,19 @@ Lot du 04/12 (114) : Flame Cube, Exo Box, Plague Station
 - [ ] Des taches de Tarraground avec du Tarragon Ore dans la Jungle souterraine ; Bloom Slime y apparaît ; on y pêche
       des Rear Gar
 
+## 218. Lot du 12/12 (5) : Evil Island
+
+`/wikiisland` (dans un monde existant), ou un monde neuf avec un évil choisi
+
+- [ ] Une île du ciel de l'autre évil (moitié droite si le monde est Corruption, gauche s'il est Crimson) : sandstone et
+      minerai de cet évil, bord de nuages, maison avec porte, table, chaise et coffre verrouillé (clé de biome) contenant
+      Vampire Knives / Scourge of the Corruptor ; un monde neuf en évil aléatoire n'en a pas
+
 ## Décisions en attente (pas des tests)
+
+- [ ] (12/12) **Profaned Desert** : d'après le wiki, perdre contre Providence change le monde entier en Torrefied Tephra
+      et détruit tous les blocs posés (fin de partie). Proposition : en Full Fandom seulement, et derrière une option de
+      config désactivée par défaut (destruction du monde du joueur) ; pas en Calamity++. À trancher.
 
 - [ ] (12/12) **Exo Mechs** : le wiki les fait combattre dans The Exosphere (portail de Rusted Pipes). Le Codebreaker de
       Calamity les appelle toujours dans le monde, dans les deux modes. Proposition : en Full Fandom, le Codebreaker ne

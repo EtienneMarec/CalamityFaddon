@@ -6721,3 +6721,14 @@ Page Caelus (addon « Deimos, the Starborn Princess »), entrée par le Q.C.S.T.
   couche des cavernes). Bloom Slime × 4 (poids minimum 0,4). Pêche : une prise sur quatre est un Rear Gar. Pas encore :
   Tarragon Trapper, Tarragon Eater, Tarragon Hopper (sans page), Fossilized Acorn, Tarragrass, Tarrablossom, Tarravine,
   Tarragon Carp.
+
+### Evil Island (12/12, `Content/Biomes/EvilIsland.cs`)
+
+- Île du ciel de l'évil non choisi, à la création du monde, seulement si l'évil a été choisi (pas aléatoire) : Crimson à
+  droite si Corruption choisie, Corruption à gauche si Crimson. Sandstone et Hardened Sand de l'évil, minerai (Crimtane /
+  Demonite), nuages au bord et dessous ; maison de briques (Crimtane / Ebonstone) avec murs de verre, porte, table et
+  chaise (Shadewood / Ebonwood), coffre verrouillé (Crimson / Corruption Chest) avec Vampire Knives / Scourge of the
+  Corruptor.
+- [choix] Dans les deux modes ; mondes existants : pas d'île (on ne sait plus si l'évil était aléatoire ;
+  `/wikiisland` en pose une pour tester). Île de 56 × 18 cases, 6 veines de minerai, maison de 13 × 8, entre 110 cases
+  sous le haut du monde et 45 % de la surface.
