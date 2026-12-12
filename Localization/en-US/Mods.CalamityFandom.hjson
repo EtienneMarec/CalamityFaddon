@@ -12678,6 +12678,7 @@ Keybinds: {
 }
 
 CornMaze.Explode: "{0} exploded into blood."
+Caelus.Locked: This Security Chest unlocks after {0}.
 Subworlds: {
 	TheExosphere.DisplayName: The Exosphere
 	Caelus.DisplayName: Caelus

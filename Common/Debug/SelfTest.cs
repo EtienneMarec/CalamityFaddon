@@ -395,9 +395,10 @@ namespace CalamityFandom.Common.Debug
         /// tModLoader/caelus_preview.ppm, puis efface tout.</summary>
         private static bool CaelusGenCheck(out string report)
         {
-            const int W = Content.Subworlds.Caelus.Caelus.W, H = Content.Subworlds.Caelus.Caelus.H;
+            // Monde moyen : 4200 de large, 90 % de 1200 de haut
+            const int W = 4200, H = 1080;
             double surface = Main.worldSurface, rock = Main.rockLayer;
-            int sx = Main.spawnTileX, sy = Main.spawnTileY;
+            int sx = Main.spawnTileX, sy = Main.spawnTileY, maxY = Main.maxTilesY;
             try
             {
                 if (Main.tile.Width < W || Main.tile.Height < H)
@@ -405,27 +406,43 @@ namespace CalamityFandom.Common.Debug
                     report = "non testée (grille trop petite)";
                     return true;
                 }
+                Main.maxTilesY = H;
                 var watch = System.Diagnostics.Stopwatch.StartNew();
-                Content.Subworlds.Caelus.CaelusGen.Generate(new Terraria.WorldBuilding.GenerationProgress());
+                Content.Subworlds.Caelus.CaelusGen.Generate(new Terraria.WorldBuilding.GenerationProgress(), W, H);
                 int more = Content.Subworlds.Caelus.CaelusGen.AddStructures(new Terraria.Utilities.UnifiedRandom(1), 10);
+                // Entrée en Hardmode : des orbes (blocs de matériau) s'ajoutent
+                bool hardMode = Main.hardMode;
+                Main.hardMode = true;
+                int hm = Content.Subworlds.Caelus.CaelusGen.AddStructures(new Terraria.Utilities.UnifiedRandom(2), 60);
+                Main.hardMode = hardMode;
                 long ms = watch.ElapsedMilliseconds;
-                int solid = 0, liquid = 0;
+                int solid = 0, liquid = 0, hearts = 0, aether = 0, lab = 0, materials = 0, cloudsHigh = 0, shimmer = 0;
+                int plating = Content.Subworlds.Caelus.CaelusGen.TileOf("Laboratory Plating"), cloud = Content.Subworlds.Caelus.CaelusGen.TileOf("Cloud");
+                var materialTypes = Content.Subworlds.Caelus.CaelusMaterialTile.Materials.Select(m => Content.Subworlds.Caelus.CaelusMaterialTile.TypeOf(m.name)).ToHashSet();
                 var kinds = new HashSet<int>();
                 for (int x = 0; x < W; x++)
                     for (int y = 0; y < H; y++)
                     {
                         Tile t = Main.tile[x, y];
-                        if (t.HasTile) { solid++; kinds.Add(t.TileType); }
-                        if (t.LiquidAmount > 0) liquid++;
+                        if (t.LiquidAmount > 0) { liquid++; if (t.LiquidType == LiquidID.Shimmer) shimmer++; }
+                        if (!t.HasTile) continue;
+                        solid++;
+                        kinds.Add(t.TileType);
+                        if (t.TileType == TileID.Heart) hearts++;
+                        else if (t.TileType == TileID.ShimmerBrick) aether++;
+                        else if (t.TileType == plating) lab++;
+                        else if (materialTypes.Contains(t.TileType)) materials++;
+                        else if (t.TileType == cloud && y < H * 0.85f) cloudsHigh++;
                     }
                 int chests = Main.chest.Count(c => c != null && c.x < W && c.y < H);
-                bool spawnFloor = Main.tile[Main.spawnTileX, Main.spawnTileY].HasTile;
+                int locked = Content.Subworlds.Caelus.CaelusSecurity.Pending.Count;
+                bool spawnFloor = Main.tile[Main.spawnTileX, Main.spawnTileY + 1].HasTile && !Main.tile[Main.spawnTileX, Main.spawnTileY].HasTile;
                 using (var f = new System.IO.FileStream(System.IO.Path.Combine(Main.SavePath, "caelus_preview.ppm"), System.IO.FileMode.Create))
                 {
-                    byte[] header = System.Text.Encoding.ASCII.GetBytes($"P6 {W / 2} {H / 2} 255\n");
+                    byte[] header = System.Text.Encoding.ASCII.GetBytes($"P6 {W / 4} {H / 4} 255\n");
                     f.Write(header, 0, header.Length);
-                    for (int y = 0; y < H; y += 2)
-                        for (int x = 0; x < W; x += 2)
+                    for (int y = 0; y < H; y += 4)
+                        for (int x = 0; x < W; x += 4)
                         {
                             Tile t = Main.tile[x, y];
                             Color c = t.HasTile ? Main.hslToRgb(t.TileType * 0.137f % 1f, 0.55f, 0.55f)
@@ -433,8 +450,12 @@ namespace CalamityFandom.Common.Debug
                             f.WriteByte(c.R); f.WriteByte(c.G); f.WriteByte(c.B);
                         }
                 }
-                report = $"en {ms} ms : {solid} blocs de {kinds.Count} sortes, {liquid} cases de liquide, {chests} coffres, +{more} structures à l'entrée, sol d'arrivée {spawnFloor}";
-                return solid > 30000 && kinds.Count >= 15 && chests >= 3 && more > 0 && spawnFloor;
+                report = $"en {ms} ms : {solid} blocs de {kinds.Count} sortes, {liquid} cases de liquide ({shimmer} shimmer), {hearts / 4} Life Crystals, "
+                    + $"{aether} Aetherium Brick, {lab} placage de labo, {chests} coffres dont {locked} Security Chests verrouillés, {materials} blocs de "
+                    + $"matériau, {cloudsHigh} nuages au-dessus de 15 %, +{more} structures à l'entrée (+{hm} en Hardmode), sol d'arrivée {spawnFloor}";
+                // Sans boss vaincu : 1 coffre ouvert et 5 verrouillés ; pas de nuage en hauteur
+                return solid > 60000 && hearts >= 4 && aether > 50 && shimmer > 100 && lab > 300 && chests == 6 && locked == 5
+                    && materials > 0 && cloudsHigh == 0 && more > 0 && spawnFloor;
             }
             catch (Exception e)
             {
@@ -448,6 +469,8 @@ namespace CalamityFandom.Common.Debug
                         Main.tile[x, y].ClearEverything();
                 for (int i = 0; i < Main.maxChests; i++)
                     Main.chest[i] = null;
+                Content.Subworlds.Caelus.CaelusSecurity.Pending.Clear();
+                Main.maxTilesY = maxY;
                 Main.worldSurface = surface;
                 Main.rockLayer = rock;
                 Main.spawnTileX = sx;

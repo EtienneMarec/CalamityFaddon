@@ -2648,14 +2648,20 @@ Lot du 04/12 (114) : Flame Cube, Exo Box, Plague Station
 
 `/wikigive Q.C.S.T.T., Bygone Chassis, Mana Screen Unit, Q.C.S.T.T. Power Supply` ; dans Caelus : `/wikicaelus structures 10`
 
+Caelus refait d'après la section Structures de la page (12/12) : tester dans un **monde neuf** (un Caelus déjà créé garde
+sa taille et ses anciennes structures).
+
 - [ ] Un ennemi Wulfrum de Calamity lâche parfois une pièce ; le Q.C.S.T.T. se fabrique à l'Iron Anvil avec les sept
       pièces (et rien d'autre ne le fabrique) ; utilisé, il ouvre Caelus (génération), utilisé dans Caelus il ramène
-- [ ] Caelus : ciel vide plein de structures flottantes (astéroïdes de minerai, îles de nuages et de terre, glace,
-      Hellstone et lave, ruines dorées avec coffre, ruine d'Aetherium sur du shimmer, laboratoires de Draedon, amas de
-      mana, bassins) ; gravité faible ; un objet lâché reste en l'air ; tomber tout en bas ou le Magic Mirror ramène au
-      monde principal ; en revenant, de nouvelles structures sont apparues
-- [ ] Ennemis : Harpy, Cosmic Elemental, Meteor Head, Wulfrum Amplifier (et ceux du Hardmode si le monde y est) ; à la
-      pêche, des Enchanted Starfish
+- [ ] Caelus (aussi large que le monde, un peu moins haut) : arrivée sur un nuage en bas ; en montant, planétoïdes de
+      minerai et de Life Crystal, météores (lave), comètes à traîne, étoiles ; un losange d'Aetherium plein de shimmer au
+      centre, une grande station de Draedon vers les deux tiers (portes, lave, mobilier ; un Security Chest ouvert, les
+      autres se referment avec « unlocks after ... ») ; gravité faible ; un objet lâché reste en l'air ; tomber tout en
+      bas ou le Magic Mirror ramène au monde principal ; en revenant, de nouvelles structures sont apparues
+- [ ] Au-dessus du nuage d'arrivée, le souffle baisse (même avec une Gills Potion) jusqu'à la noyade ; dans une pièce
+      fermée et murée il remonte ; vol illimité avec des ailes ; Harpies seulement en bas, Cosmic Elementals plus haut ;
+      à la pêche, des Enchanted Starfish
+- [ ] En Hardmode, en revenant : des orbes d'un seul matériau (essences...) dont les blocs donnent ce matériau
 
 ## 216. Lot du 12/12 (3) : The Exosphere
 

@@ -6645,32 +6645,52 @@ Ver de The Void : 5 000 000 PV partagés (toutes difficultés), défense 45, 20 
 
 Page Caelus (addon « Deimos, the Starborn Princess »), entrée par le Q.C.S.T.T.
 
-- Monde vide (le ciel), 2100 × 900 cases, en plein jour ; [choix] île de nuages d'arrivée au centre, en haut ;
-  140 structures à la création, 10 de plus à chaque entrée (« various structures will be spawned in empty spaces ») dans
-  un espace vide de 100 × 70 cases, de sortes débloquées par l'avancement du monde principal (« new structures being able
-  to generate as you progress »). Générée une fois, jamais regénérée.
-- [choix] Sortes de structures (d'après « From terrain » et ses conditions) : astéroïdes de pierre (minerais de Terraria
-  pré-Hardmode, démonite / crimtane, météorite, gemmes, parfois un Life Crystal) ; îles de nuages (Cloud, cœur de Rain ou
-  Snow Cloud, mur de nuage, parfois une mare) ; îles de terre ou de boue gazonnées ; blocs de glace ; Hellstone autour
-  d'une poche de lave ; ruines de Gold / Platinum Brick (coffre) ; ruine d'Aetherium sur un bassin de shimmer ;
-  laboratoires de Draedon (blocs et murs de laboratoire de Calamity, Endoplate sur le toit, coffre) ; amas de
-  Compressed Mana dans une coquille d'Endoplate ; bassins d'eau, de lave, de shimmer. Débloqués ensuite : Aerialite (Hive
-  Mind / Perforators), Arsenic (Skeletron), Astral Ore dans l'Astral Stone et Cobalt / Palladium (Hardmode), Cryonic Ore
-  (Cryogen), Brimstone Slag et Charred Ore (un boss mécanique ; Charred Ore = Infernal Suevite), Mythril / Orichalcum
-  (un boss mécanique), Adamantite / Titanium (deux), Abyss Gravel et Scoria (Golem), Life Ore (Ravager), blocs de
-  fragments lunaires (Lunatic Cultist), Exodium et Luminite (Moon Lord). Rendplate : pas d'objet, absent.
-- [choix] Ce qui n'est pas un bloc (Mana Crystal, Life Crystal ; essences et Stardust en Hardmode ; Depth Cells, Lumenyl,
-  Tenebris après Calamitas ; Meld Blob après le Lunatic Cultist ; Bloodstone après Providence ; Darksun Fragment,
-  Endothermic Energy après le Devourer of Gods) est dans les coffres des ruines et laboratoires (5 piles : les trois
-  dernières étapes débloquées et deux au hasard), avec Meteorite Bar et Fallen Star.
+- Même largeur que le monde principal, 90 % de sa hauteur (« the same width as the main world and is roughly 10%
+  shorter ») ; [technique] taille recopiée en entrant, lue par SubworldLibrary avant la génération (4200 × 1080 à
+  défaut). Un Caelus déjà créé garde sa taille. Plein jour. Générée une fois, jamais regénérée.
+- [choix] Arrivée : île de nuages au centre, à 75 cases du bas (sous 7,5 % d'altitude : on y respire).
+- Structures de la section Structures, à leurs altitudes (0 en bas, 1 en haut, tableau des Notes) : nuages sous 10 %
+  (Cloud, cœur de Rain / Snow Cloud, Cloud Wall, parfois de l'eau ; Aerialite Ore après Hive Mind / Perforators) ;
+  planétoïdes de Life Crystal (pierre couverte d'une mousse au hasard, Life Crystal dans une loge de Gold ou Platinum
+  Brick et leur mur, amas d'une gemme 85 % du temps) et de minerai (terre et pierre, beaucoup de veines, minerais de la
+  page selon l'avancement) jusqu'à 35 % ; météores (Meteorite, Hellstone, poche de lave, mur de pierre ; Bloodstone après
+  Providence) et comètes (glace, Ice Wall, cœur d'eau, traîne ; Cryonic Ore une fois sur deux après Cryogen ; Lumenyl,
+  Depth Cells ou Tenebris au centre après Calamitas Clone) de 12,5 à 90 % ; étoiles à 5 branches (croûte / remplissage :
+  Meteorite / Compressed Mana, Stardust / Astral Ore en Hardmode, Brimstone Slag / Charred Ore après un boss mécanique,
+  Abyss Gravel / Scoria Ore et eau après Golem, Astral Ore / Meld Blob après le Lunatic Cultist) et orbes (Hardmode : un
+  seul matériau, Astral Ore, essences, Stardust ; Meld Blob et fragments lunaires après le Cultist ; Darksun Fragment,
+  Endothermic Energy, Nightmare Fuel après le Devourer of Gods) au-dessus de 20 % ; planétoïdes de Luminite (Moon Lord :
+  Cosmilite Slag, Meld Blob, Exodium, fragments lunaires) jusqu'à 45 %. Uniques : Aetherial Diamond au centre (losange
+  creux d'Aetherium Brick, mur, shimmer) et Caelus Bio-center Space Station vers 65 %.
+- [choix] Bornes basses non données : planétoïdes dès 10 %, Luminite dès 15 % ; tailles et poids ; une structure pour
+  13 000 cases à la création (environ 330 dans un monde moyen), un quatorzième de plus à chaque entrée (au moins 10).
+- [choix] Blocs de matériau (`CaelusMaterialTile`) : les matériaux qui ne se posent pas (Meld Blob, Bloodstone, essences,
+  Stardust, Depth Cells, Lumenyl, Tenebris, Darksun Fragment, Endothermic Energy, Nightmare Fuel, Cosmilite Slag...) ont
+  un bloc chacun, texture de la pierre teintée, qui donne le matériau.
+- [choix] Station : 96 × 36 cases sur trois étages reliés par des trappes, placage, panneaux, chevrons, tuyaux, poutres,
+  piliers, Endoplate sur le toit, portes de laboratoire, salle de lave fermée, mobilier de laboratoire et Reinforced
+  Crates au hasard. Six Security Chests en six paliers (toujours, Hardmode, un boss mécanique, Moon Lord, Providence,
+  Devourer of Gods) : un coffre encore verrouillé se referme dès qu'on l'ouvre (« This Security Chest unlocks after X. ») ;
+  il se remplit en entrant dans Caelus une fois le palier atteint (contenus : `CaelusSecurity.Tiers`). Rendplate : sans
+  page, absent.
+- Pas encore : Luminous Altar et Aetherial Guardian, Olistene ; planétoïdes de Pitchblende et Primordial Ore ; le soleil
+  qui blanchit, la Depth Hair Dye, Martian Madness ; La Ruga au sommet.
 - Gravité du haut de la couche de l'espace (facteur 0,25) ; objets lâchés sans gravité (« items ... will stay in place »).
   [technique] Les liquides et les blocs qui tombent ne sont pas figés.
 - Toucher le bas du monde (60 dernières lignes) ou un Magic Mirror : retour au monde principal.
 - Faune (rien d'autre n'y apparaît, [choix] poids relatifs) : Cosmic Elemental, Harpy, Meteor Head, Wulfrum Pylon (Wulfrum
   Amplifier) ; Aero Slime (Hive Mind / Perforators) ; Astral Probe, Astral Slime, Aether Valkyrie, Shockstorm Shuttle,
   Sunskater, Wyvern (Hardmode) ; Asura, les cinq Primordial Spawns, Side Mollusk (Moon Lord) ; Exo Obelisk (Exo Mechs).
-  Pas encore en jeu : Wulfrum Scouter, Rust Slime, Exo Scouter, Cosmilite Slime (addon), Primordial Rainbow Slime, La
-  Ruga d'après The Exosphere, le boss Aetherial Guardian, Olistene.
+  Altitudes du tableau : Harpy, Wyvern, Sunskater, Aether Valkyrie sous 7,5 %, Aero Slime sous 10 %, Wulfrum Pylon et
+  Side Mollusk sous 45 %, Cosmic Elemental, Astral Probe, Astral Slime, Asura, Shockstorm Shuttle, Exo Obelisk sous 90 %,
+  Primordial Spawns au-dessus de 80 %. Pas encore en jeu : Wulfrum Scouter, Rust Slime, Exo Scouter, Cosmilite Slime
+  (addon), Primordial Rainbow Slime, La Ruga d'après The Exosphere, le boss Aetherial Guardian, Olistene.
+- Vol illimité (ailes et bottes rechargées en permanence). Distorted, Effigy of Decay, Frozen Lungs, Gravity Normalizer
+  ne s'appliquent plus (joueur et ennemis) ; l'effet des Gills est retiré.
+- Souffle : au-dessus de 7,5 % d'altitude on le perd comme sous l'eau, malgré les Gills. [choix] Une bulle toutes les
+  7 images + bonus du tableau que le mod lit (Diving Helmet, Diving Gear, Jellyfish Diving Gear +10 ; Arctic et Abyssal
+  Diving Gear +20) ; à zéro, -2 PV par perte (noyade). Les autres objets du tableau ne comptent pas encore. Dans une
+  pièce fermée et murée (test du logement des PNJ : 60 à 750 cases, refait toutes les 30 images), on le reprend.
 - [choix] Pêche : une prise sur trois est une Enchanted Starfish ; après le Moon Lord, une sur six un Side Gar.
 - [technique] Pas encore : le soleil propre à Caelus (image « Caelus Sun »).
 

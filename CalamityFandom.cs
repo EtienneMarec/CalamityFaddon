@@ -14,6 +14,7 @@ namespace CalamityFandom
             WikiMaterial.LoadAll(this);
             Content.Tiles.Furniture.CTotAFurniture.LoadAll(this);
             Content.Subworlds.Caelus.QCSTTPart.LoadAll(this);
+            Content.Subworlds.Caelus.CaelusMaterialTile.LoadAll(this);
             WikiWings.LoadAll(this);
             WikiTrophyItem.LoadAll(this);
             Content.Items.WikiBannerItem.LoadAll(this);
