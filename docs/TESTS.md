@@ -2640,6 +2640,9 @@ Lot du 04/12 (114) : Flame Cube, Exo Box, Plague Station
 - [ ] Une torche, une bougie, un feu de camp posés s'éteignent au bout de 8 s ; un bloc lumineux posé se casse ; la lave
       et le shimmer versés durcissent ; le Magic Mirror ramène dans le monde principal ; on revient dans The Void sans
       qu'il soit regénéré (sauvegardé)
+- [ ] Secretary (`/wikispawn Secretary` dans The Void) : grand ver pâle presque immobile ; miner un bloc loin de lui
+      l'attire à toute vitesse vers ce bloc ; une torche en main en vue directe : il rugit et poursuit ; 1000 au contact,
+      aucun debuff ne prend ; bannière
 
 ## Décisions en attente (pas des tests)
 

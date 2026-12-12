@@ -84,4 +84,9 @@
 		DisplayName: Wulfrum Slime Banner
 		Tooltip: "{$CommonItemTooltip.BannerBonus}Wulfrum Slime"
 	}
+	SecretaryBanner:
+	{
+		DisplayName: Secretary Banner
+		Tooltip: "{$CommonItemTooltip.BannerBonus}Secretary"
+	}
 }

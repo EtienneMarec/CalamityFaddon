@@ -255,7 +255,7 @@ namespace CalamityFandom.Content.Subworlds.TheVoid
     /// Faune de The Void (page The Void, The pure dark) : rien d'autre n'y apparaît.
     /// Overgrowth : Glowflies ; Cliffs : Chasm Beast ; The pure dark : Angry Bones, Skeleton Archer, Skeleton Sniper,
     /// Skeleton Commando (des zombies à la place avant Skeletron), PV x 2 (Angry Bones x 4) ; The Nest : rien (salle
-    /// du boss). [choix] Rock Pools : aucun ennemi tant que le wiki n'en nomme pas. Secretary : TODO (pas encore créé).
+    /// du boss). [choix] Rock Pools : aucun ennemi tant que le wiki n'en nomme pas. Secretary : rare partout sauf le Nest (Content/NPCs/Secretary/).
     /// Les drapeaux Hardmode / après le Moon Lord des pages ne s'appliquent pas ici (accessible dès le début).
     /// </summary>
     public class VoidGlobalNPC : GlobalNPC
@@ -269,7 +269,16 @@ namespace CalamityFandom.Content.Subworlds.TheVoid
             if (!TheVoid.Active)
                 return;
             pool.Clear();
-            switch (TheVoid.ZoneAt(spawnInfo.SpawnTileY))
+            VoidZone zone = TheVoid.ZoneAt(spawnInfo.SpawnTileY);
+            // Secretary : rare, un seul à la fois, partout sauf le Nest ; tirée au sort à chaque tentative (une zone sans
+            // autre ennemi, comme les Rock Pools, ne la ferait sinon apparaître à coup sûr)
+            int secretary = ModContent.NPCType<NPCs.Secretary.SecretaryHead>();
+            if (zone != VoidZone.Nest && !NPC.AnyNPCs(secretary) && Main.rand.NextFloat() < (zone == VoidZone.PureDark ? 0.05f : 0.015f))
+            {
+                pool[secretary] = 1f;
+                return;
+            }
+            switch (zone)
             {
                 case VoidZone.Overgrowth:
                     if (ModContent.TryFind<ModNPC>("CalamityFandom/Glowflies", out var glow))
@@ -314,7 +323,7 @@ namespace CalamityFandom.Content.Subworlds.TheVoid
 
         public override void SetDefaults(NPC npc)
         {
-            // « Rare Creatures » : le Lifeform Analyzer signale la Chasm Beast (et la Secretary, quand elle existera)
+            // « Rare Creatures » : le Lifeform Analyzer signale la Chasm Beast (la Secretary a sa rareté dans sa classe)
             if (npc.ModNPC?.Mod == Mod && npc.ModNPC.Name == "ChasmBeast")
                 npc.rarity = 1;
         }

@@ -24,6 +24,7 @@ namespace CalamityFandom.Content.Items
             "Angry Dog", "Aquatic Parasite", "Aquatic Seeker", "Armored Digger", "Blighted Eye", "Chasm Beast",
             "Cosmic Elemental", "Ogsculian Burrower", "Parasea", "Phantom Debris", "Sand Tortoise", "Sea Urchin",
             "Side Mollusk", "Sun Bat", "Wulfrum Mine", "Wulfrum Pylon", "Wulfrum Slime",
+            "Secretary",
         };
 
         private readonly string name;

@@ -6619,9 +6619,22 @@ généré), Glowflies et Chasm Beast (ennemis générés).
   Bones (PV × 4), Skeleton Archer, et après Plantera Skeleton Sniper / Commando (PV × 2), ou rarement des zombies avant
   Skeletron. Les drapeaux Hardmode / Moon Lord des pages d'ennemis ne s'appliquent pas ici (« accessed from the very
   beginning »). [choix] Rock Pools : aucun ennemi tant que le wiki n'en nomme pas ; « higher drop rates » des squelettes
-  non appliqué (sans chiffre). Secretary : TODO (pas encore créée).
+  non appliqué (sans chiffre). Secretary : voir plus bas.
 - La Chasm Beast compte comme créature rare (Lifeform Analyzer), comme l'image « RAREDETECTED » de la page.
 - [technique] Non fait : l'éclairage propre à The Void (un bloc arrête la lumière, noir complet hors de la lumière directe
   même avec la luminosité au maximum) ; les boîtes à musique (sans page).
 - [technique] Auto-test : la génération tourne dans la grille du serveur de test, vérifie que l'arrivée mène au Nest
   (cases libres, liquides compris), compte eau / sable / mousse / coffres et écrit un aperçu `tModLoader/void_preview.ppm`.
+
+### Secretary (12/12, `Content/NPCs/Secretary/Secretary.cs`)
+
+Ver de The Void : 5 000 000 PV partagés (toutes difficultés), défense 45, 20 % de réduction, immunisé à tout ; contact
+1000 (tête, corps) et 100 (queue) ; 15 cuivre ; bannière (sprite du wiki) ; signalé comme créature rare.
+
+- Vibrations : chaque coup de pioche sur un bloc de The Void (pas les murs), n'importe où, devient sa destination ; il y
+  file puis s'y arrête. Il voit un joueur éclairé sans bloc entre eux et le poursuit (rugissement au début de la chasse).
+- [choix] 24 segments ; repos presque immobile ; vitesse 16 vers une vibration, 13 en chasse ; vue jusqu'à 90 cases ;
+  perdu de vue 3 s : il s'arrête. « Éclairé » : torche ou bâton lumineux en main, familier lumineux, ou (hors serveur)
+  lumière vive sur le joueur. Ne disparaît pas tant qu'on est dans The Void.
+- [choix] Apparition : 1,5 % des tentatives d'apparition dans The Void (5 % dans The pure dark, « highest spawn rate »),
+  jamais dans le Nest, un seul à la fois.

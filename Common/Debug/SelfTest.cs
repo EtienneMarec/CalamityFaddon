@@ -548,6 +548,10 @@ namespace CalamityFandom.Common.Debug
                 && Main.tileMerge[ModContent.TileType<Content.Subworlds.TheVoid.PaleMossTile>()][ModContent.Find<ModTile>("CalamityFandom/SallowrackTile").Type]
                 && Terraria.ObjectData.TileObjectData.GetTileData(ModContent.TileType<Content.Subworlds.TheVoid.CaveEntranceTile>(), 0)?.Width == 4,
                 "The Void : dimension enregistrée, Sallowrack, Glowflies, Chasm Beast, Pale Moss sur la Sallowrack, Cave Entrance 4 × 4");
+            int secretary = ModContent.NPCType<Content.NPCs.Secretary.SecretaryHead>();
+            Expect(NPCLoader.GetNPC(secretary).BannerItem > 0 && ContentSamples.NpcsByNetId[secretary].lifeMax == 5000000
+                && NPCID.Sets.ImmuneToAllBuffs[secretary] && ContentSamples.NpcsByNetId[ModContent.NPCType<Content.NPCs.Secretary.SecretaryTail>()].damage == 100,
+                "Secretary : bannière, 5 000 000 PV, immunisée à tout, queue à 100 de contact");
             Expect(VoidGenCheck(out string voidReport), "The Void : génération " + voidReport);
             Report("The Void : génération " + voidReport);
             // Armes « Mindustry » (11/12) : noms du wiki avec guillemets résolus

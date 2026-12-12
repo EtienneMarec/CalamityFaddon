@@ -10063,6 +10063,13 @@ Configs: {
 }
 
 NPCs: {
+	SecretaryHead: {
+		DisplayName: Secretary
+		Bestiary: A pale worm of The Void, attracted to vibrations. It rushes toward any block mined with a pickaxe, wherever it is, and chases those who carry a light.
+	}
+
+	SecretaryBody.DisplayName: Secretary
+	SecretaryTail.DisplayName: Secretary
 	JohnWulfrum: {
 		DisplayName: John Wulfrum
 		Bestiary: The one who made the Wulfrum robots, or so he claims. He walks, jumps, dashes and slams with his wife's inventions.

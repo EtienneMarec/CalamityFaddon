@@ -22,7 +22,7 @@ OUT = os.path.join(ROOT, "Assets", "WikiBanners")
 
 ENEMIES = ["Angry Dog", "Aquatic Parasite", "Aquatic Seeker", "Armored Digger", "Blighted Eye", "Chasm Beast",
            "Cosmic Elemental", "Ogsculian Burrower", "Parasea", "Phantom Debris", "Sand Tortoise", "Sea Urchin",
-           "Side Mollusk", "Sun Bat", "Wulfrum Mine", "Wulfrum Pylon", "Wulfrum Slime"]
+           "Side Mollusk", "Sun Bat", "Wulfrum Mine", "Wulfrum Pylon", "Wulfrum Slime", "Secretary"]
 
 
 def ident(name):
