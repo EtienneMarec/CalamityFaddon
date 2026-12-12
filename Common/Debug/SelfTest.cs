@@ -144,6 +144,65 @@ namespace CalamityFandom.Common.Debug
         /// <summary>Vérifications ajoutées par d'autres systèmes (recettes, éléments...).</summary>
         public static readonly List<Action<SelfTest>> ExtraChecks = new();
 
+        /// <summary>Génère The Exosphere dans Main.tile, compte plateformes et Aeroplate, puis construit un cadre de Rusted
+        /// Pipes de 4 × 5 et vérifie que son intérieur (et seulement lui) est reconnu comme portail ; efface tout.</summary>
+        private static bool ExosphereCheck(out string report)
+        {
+            const int W = Content.Subworlds.Exosphere.TheExosphere.W, H = Content.Subworlds.Exosphere.TheExosphere.H;
+            double surface = Main.worldSurface, rock = Main.rockLayer;
+            int sx = Main.spawnTileX, sy = Main.spawnTileY;
+            try
+            {
+                Content.Subworlds.Exosphere.TheExosphere.Generate(new Terraria.WorldBuilding.GenerationProgress());
+                int platform = ModContent.Find<ModTile>("CalamityMod/ExoPlatformTile").Type, aero = Content.Subworlds.Caelus.CaelusGen.TileOf("Aeroplate");
+                int platforms = 0, aeroplate = 0, scoria = 0, scoriaType = Content.Subworlds.Caelus.CaelusGen.TileOf("Scoria Ore");
+                for (int x = 0; x < W; x++)
+                    for (int y = 0; y < H; y++)
+                    {
+                        Tile t = Main.tile[x, y];
+                        if (!t.HasTile) continue;
+                        if (t.TileType == platform) platforms++;
+                        else if (t.TileType == aero) aeroplate++;
+                        else if (t.TileType == scoriaType) scoria++;
+                    }
+                bool spawnOnPlatform = Main.tile[Main.spawnTileX, Main.spawnTileY].TileType == platform;
+                // Cadre de portail (et un cadre incomplet à côté)
+                int pipes = ModContent.Find<ModTile>("CalamityMod/RustedPipes").Type;
+                void FrameAt(int x0, int y0, bool complete)
+                {
+                    for (int dx = 0; dx < 4; dx++)
+                        for (int dy = 0; dy < 5; dy++)
+                            if ((dx == 0 || dx == 3 || dy == 0 || dy == 4) && (complete || dy != 0 || dx != 1))
+                            {
+                                Tile t = Main.tile[x0 + dx, y0 + dy];
+                                t.HasTile = true;
+                                t.TileType = (ushort)pipes;
+                            }
+                }
+                FrameAt(100, 450, true);
+                FrameAt(120, 450, false);
+                bool portal = Content.Subworlds.Exosphere.ExospherePortal.InPortal(101, 453) && Content.Subworlds.Exosphere.ExospherePortal.InPortal(102, 451)
+                    && !Content.Subworlds.Exosphere.ExospherePortal.InPortal(104, 452) && !Content.Subworlds.Exosphere.ExospherePortal.InPortal(121, 452);
+                report = $"{platforms} Exo Platforms, {aeroplate} Aeroplate, {scoria} Scoria Ore, arrivée sur une plateforme {spawnOnPlatform}, portail reconnu {portal}";
+                return platforms > 7000 && aeroplate > 0 && scoria > 0 && spawnOnPlatform && portal;
+            }
+            catch (Exception e)
+            {
+                report = "en erreur : " + e;
+                return false;
+            }
+            finally
+            {
+                for (int x = 0; x < W; x++)
+                    for (int y = 0; y < H; y++)
+                        Main.tile[x, y].ClearEverything();
+                Main.worldSurface = surface;
+                Main.rockLayer = rock;
+                Main.spawnTileX = sx;
+                Main.spawnTileY = sy;
+            }
+        }
+
         /// <summary>Génère Caelus dans Main.tile (comme The Void), compte les blocs, coffres et liquides, écrit un aperçu
         /// tModLoader/caelus_preview.ppm, puis efface tout.</summary>
         private static bool CaelusGenCheck(out string report)
@@ -632,6 +691,9 @@ namespace CalamityFandom.Common.Debug
                 "Caelus : dimension, Q.C.S.T.T. fabricable, 7 pièces, lâchées par le Wulfrum Drone");
             Expect(CaelusGenCheck(out string caelusReport), "Caelus : génération " + caelusReport);
             Report("Caelus : génération " + caelusReport);
+            // The Exosphere (12/12) : plateformes, portail de Rusted Pipes reconnu
+            Expect(ExosphereCheck(out string exoReport), "The Exosphere : " + exoReport);
+            Report("The Exosphere : " + exoReport);
             // Armes « Mindustry » (11/12) : noms du wiki avec guillemets résolus
             Expect(WikiRecipes.ResolveItem("AAMG \"Disperse\"") == ModContent.ItemType<Content.Items.Weapons.Ranged.AAMGDisperse>()
                 && WikiRecipes.ResolveItem("HPST \"Malign\"") == ModContent.ItemType<Content.Items.Weapons.Magic.HPSTMalign>()

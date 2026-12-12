@@ -42,6 +42,8 @@ namespace CalamityFandom.Content.Subworlds.TheVoid
         /// <summary>Avancement du monde principal (SubworldProgress) : utile aux apparitions de The pure dark.</summary>
         public override void CopyMainWorldData() => SubworldProgress.Copy();
         public override void ReadCopiedMainWorldData() => SubworldProgress.Read();
+        public override void CopySubworldData() => SubworldProgress.CopyBack();
+        public override void ReadCopiedSubworldData() => SubworldProgress.ReadBack();
 
         public static bool Active => SubworldSystem.IsActive<TheVoid>();
 

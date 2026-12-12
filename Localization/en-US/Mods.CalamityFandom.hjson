@@ -12660,6 +12660,7 @@ Keybinds: {
 }
 
 Subworlds: {
+	TheExosphere.DisplayName: The Exosphere
 	Caelus.DisplayName: Caelus
 	TheVoid.DisplayName: The Void
 }

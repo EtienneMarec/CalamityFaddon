@@ -6580,8 +6580,10 @@ infobox ; rareté « C4 » (`RarityC4`) ; prix `{{value|0|0|0|0|5}}` : 5e pièce
   passent par **SubworldLibrary** (2.3.0.1, Workshop), ajoutée aux `modReferences` : le mod en dépend désormais. C'est
   une bibliothèque (son API seulement, pas de code repris). DLL de compilation : `python tools/extract_calamity_dll.py
   --mod SubworldLibrary` → `lib/`. À valider (alternative : dimensions faites à la main, beaucoup plus lourd).
-- [technique] Une dimension est un monde à part, sauvegardé à côté du monde principal ; l'avancement (Hardmode, boss
-  vaincus de Terraria) y est recopié en entrant. Les drapeaux de Calamity ne le sont pas (Calamity ignore les dimensions).
+- [technique] Une dimension est un monde à part, sauvegardé à côté du monde principal (sauf The Exosphere). L'avancement
+  est recopié en entrant : drapeaux de Terraria et tous ceux de `DownedBossSystem` de Calamity (par réflexion), plus
+  `TalkedToDraedon`. En sortant, l'inverse : un drapeau passé à vrai dans la dimension (Exo Mechs vaincus dans The
+  Exosphere) l'est aussi dans le monde principal (`Content/Subworlds/SubworldShared.cs`, SubworldProgress).
 
 ### The Void (12/12, `Content/Subworlds/TheVoid/`)
 
@@ -6684,3 +6686,21 @@ Page Caelus (addon « Deimos, the Starborn Princess »), entrée par le Q.C.S.T.
 - [technique] Les pages « Q.C.S.T.T. Blueprint (...) » et « Mana Blueprint » redirigent vers le Q.C.S.T.T. : leurs
   recettes devenaient des recettes du Q.C.S.T.T. `tools/glossary.json` → `noRedirect` : `gen_recipes.py` ne suit pas
   leur redirection.
+
+### The Exosphere (12/12, `Content/Subworlds/Exosphere/TheExosphere.cs`)
+
+- Entrée : une Auric Bar jetée au milieu d'un cadre de Rusted Pipes de 4 × 5 cases (intérieur libre de 2 × 3), avec une
+  Flint dans l'inventaire : la barre est consommée, le joueur entre. Jamais sauvegardée (« will go back to its default
+  state »).
+- [choix] 1400 × 520 cases ; 8 rangées d'Exo Platforms de 1000 cases, toutes les 28 lignes ; ancres d'Aeroplate (3 × 3)
+  aux bouts de chaque rangée (« From terrain : Aeroplate ») ; petite veine de Scoria Ore en bas à gauche (fantag
+  Polyphemalus ; La Ruga n'y est pas posée : d'après la page Mechanical Horde, il vient après l'événement).
+- Orage éternel : pluie et nuages permanents. Liquides : Electrified (celui de Terraria) même immunisé.
+- Draedon (le PNJ de Calamity, son dialogue et son choix d'Exo Mech) apparaît 3 s après l'entrée, une fois par visite.
+  La victoire sur les Exo Mechs est renvoyée au monde principal en sortant.
+- Tous les joueurs morts : retour au monde principal. [choix] Le Magic Mirror et le Q.C.S.T.T. font aussi sortir.
+- PNJ : seuls Draedon, les Exo Mechs (tout `CalamityMod.NPCs.ExoMechs`), Asura et les ennemis Exo de la page restent ;
+  les autres disparaissent aussitôt. [choix] Apparitions : Asura dès le début (poids 0,3), les ennemis Exo (Blockhound,
+  Exo Landmaster, Exo Sentry, Exo Sphere, Exo Armada, Exo Obelisk, Exo Cube, Exo Mine, Exoquartz) après les Exo Mechs ;
+  rien pendant un combat de boss. Mechanical Horde, Wulfrum Megamechwyrm, Abyssphere (addon) : pas faits.
+- [technique] La musique de la page (morceau de la Calamity Music) n'est pas jouée.

@@ -29,29 +29,49 @@ namespace CalamityFandom.Content.Subworlds
             ("downedGolemBoss", () => NPC.downedGolemBoss, v => NPC.downedGolemBoss = v),
             ("downedAncientCultist", () => NPC.downedAncientCultist, v => NPC.downedAncientCultist = v),
             ("downedMoonlord", () => NPC.downedMoonlord, v => NPC.downedMoonlord = v),
-            ("cal.HiveMind", () => DownedBossSystem.downedHiveMind, v => DownedBossSystem.downedHiveMind = v),
-            ("cal.Perforator", () => DownedBossSystem.downedPerforator, v => DownedBossSystem.downedPerforator = v),
-            ("cal.Cryogen", () => DownedBossSystem.downedCryogen, v => DownedBossSystem.downedCryogen = v),
-            ("cal.CalamitasClone", () => DownedBossSystem.downedCalamitasClone, v => DownedBossSystem.downedCalamitasClone = v),
-            ("cal.Ravager", () => DownedBossSystem.downedRavager, v => DownedBossSystem.downedRavager = v),
-            ("cal.AstrumDeus", () => DownedBossSystem.downedAstrumDeus, v => DownedBossSystem.downedAstrumDeus = v),
-            ("cal.Providence", () => DownedBossSystem.downedProvidence, v => DownedBossSystem.downedProvidence = v),
-            ("cal.DoG", () => DownedBossSystem.downedDoG, v => DownedBossSystem.downedDoG = v),
-            ("cal.Yharon", () => DownedBossSystem.downedYharon, v => DownedBossSystem.downedYharon = v),
-            ("cal.ExoMechs", () => DownedBossSystem.downedExoMechs, v => DownedBossSystem.downedExoMechs = v),
-            ("cal.Calamitas", () => DownedBossSystem.downedCalamitas, v => DownedBossSystem.downedCalamitas = v),
         };
 
+        /// <summary>Tous les drapeaux booléens de DownedBossSystem (boss et événements de Calamity) et TalkedToDraedon.</summary>
+        private static IEnumerable<(string key, Func<bool> get, Action<bool> set)> AllFlags()
+        {
+            foreach (var f in Flags)
+                yield return f;
+            const System.Reflection.BindingFlags all = System.Reflection.BindingFlags.Public | System.Reflection.BindingFlags.Static;
+            foreach (var prop in typeof(DownedBossSystem).GetProperties(all))
+                if (prop.PropertyType == typeof(bool) && prop.CanRead && prop.CanWrite)
+                    yield return ("cal." + prop.Name, () => (bool)prop.GetValue(null), v => prop.SetValue(null, v));
+            foreach (var field in typeof(DownedBossSystem).GetFields(all))
+                if (field.FieldType == typeof(bool) && !field.IsInitOnly)
+                    yield return ("cal." + field.Name, () => (bool)field.GetValue(null), v => field.SetValue(null, v));
+            yield return ("cal.TalkedToDraedon", () => CalamityMod.World.CalamityWorld.TalkedToDraedon, v => CalamityMod.World.CalamityWorld.TalkedToDraedon = v);
+        }
+
+        /// <summary>Monde principal -> dimension (en entrant).</summary>
         public static void Copy()
         {
-            foreach (var (key, get, _) in Flags)
+            foreach (var (key, get, _) in AllFlags())
                 SubworldSystem.CopyWorldData("CalamityFandom." + key, get());
         }
 
         public static void Read()
         {
-            foreach (var (key, _, set) in Flags)
+            foreach (var (key, _, set) in AllFlags())
                 set(SubworldSystem.ReadCopiedWorldData<bool>("CalamityFandom." + key));
+        }
+
+        /// <summary>Dimension -> monde principal (en sortant) : un boss vaincu dans une dimension (Exo Mechs dans The
+        /// Exosphere) l'est aussi dans le monde. Seulement des drapeaux qui passent à vrai.</summary>
+        public static void CopyBack()
+        {
+            foreach (var (key, get, _) in AllFlags())
+                SubworldSystem.CopyWorldData("CalamityFandom.back." + key, get());
+        }
+
+        public static void ReadBack()
+        {
+            foreach (var (key, get, set) in AllFlags())
+                if (SubworldSystem.ReadCopiedWorldData<bool>("CalamityFandom.back." + key) && !get())
+                    set(true);
         }
     }
 
@@ -59,7 +79,7 @@ namespace CalamityFandom.Content.Subworlds
     public class SubworldPlayer : ModPlayer
     {
         /// <summary>Dimensions dont on sort avec le Magic Mirror et ses améliorations (et la Recall Potion, [choix]).</summary>
-        public static bool MirrorExits => SubworldSystem.Current is TheVoid.TheVoid or Caelus.Caelus;
+        public static bool MirrorExits => SubworldSystem.Current is TheVoid.TheVoid or Caelus.Caelus or Exosphere.TheExosphere;
 
         public override void Load() => On_Player.Spawn += OnSpawn;
 

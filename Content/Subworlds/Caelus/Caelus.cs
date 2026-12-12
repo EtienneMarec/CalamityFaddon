@@ -36,6 +36,8 @@ namespace CalamityFandom.Content.Subworlds.Caelus
 
         public override void CopyMainWorldData() => SubworldProgress.Copy();
         public override void ReadCopiedMainWorldData() => SubworldProgress.Read();
+        public override void CopySubworldData() => SubworldProgress.CopyBack();
+        public override void ReadCopiedSubworldData() => SubworldProgress.ReadBack();
 
         /// <summary>« When the subworld is entered various structures will be spawned in empty spaces ».</summary>
         public override void OnLoad()

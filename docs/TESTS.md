@@ -2657,7 +2657,21 @@ Lot du 04/12 (114) : Flame Cube, Exo Box, Plague Station
 - [ ] Ennemis : Harpy, Cosmic Elemental, Meteor Head, Wulfrum Amplifier (et ceux du Hardmode si le monde y est) ; à la
       pêche, des Enchanted Starfish
 
+## 216. Lot du 12/12 (3) : The Exosphere
+
+`/wikigive Rusted Pipes, Auric Bar, Flint` (ou `/wikiexo`)
+
+- [ ] Un cadre de Rusted Pipes de 4 × 5 (vide au milieu), une Auric Bar jetée dedans avec la Flint dans l'inventaire :
+      la barre disparaît, on entre ; rangées d'Exo Platforms sous la pluie ; Draedon arrive au bout de 3 s et propose les
+      Exo Mechs ; après leur défaite et la sortie, le monde principal les compte comme vaincus
+- [ ] De l'eau versée donne Electrified ; mort (seul joueur) : retour au monde ; en revenant, la dimension est neuve ;
+      après les Exo Mechs, des ennemis Exo y apparaissent
+
 ## Décisions en attente (pas des tests)
+
+- [ ] (12/12) **Exo Mechs** : le wiki les fait combattre dans The Exosphere (portail de Rusted Pipes). Le Codebreaker de
+      Calamity les appelle toujours dans le monde, dans les deux modes. Proposition : en Full Fandom, le Codebreaker ne
+      les appelle plus (seulement The Exosphere) ; en Calamity++, les deux. À trancher.
 
 - [ ] (11/12) **Nightmare Mode** (addon inventé « Tranquility Mod ») : deux objets inventés à bandeau « old content »
       n'existent que dans ce mode (Xemilumeniscent Staff, 1/250 en cassant les Bulb Trees de l'Abyss ; Deathwish, 0,05 %
