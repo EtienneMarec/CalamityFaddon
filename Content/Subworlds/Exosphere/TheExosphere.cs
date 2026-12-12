@@ -20,6 +20,7 @@ namespace CalamityFandom.Content.Subworlds.Exosphere
     /// éternel ; peu après l'entrée, le Draedon de Calamity apparaît, parle et fait choisir l'Exo Mech. Jamais sauvegardée.
     /// Liquides : Electrified même immunisé. Tous les joueurs morts : retour au monde principal. Tout autre PNJ que Draedon,
     /// les Exo Mechs et la faune de la page disparaît aussitôt.
+    /// TODO : Mechanical Horde, Wulfrum Megamechwyrm, La Ruga sur la veine de Scoria, la musique.
     /// Wiki : The Exosphere.txt
     /// </summary>
     public class TheExosphere : Subworld

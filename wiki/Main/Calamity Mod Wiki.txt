@@ -317,6 +317,7 @@ A-->{{flexstart|itembox|class=main-title|justify=center|alignlines=center|aligni
 						--><div> {{item|Malice Mode|image=Malice Indicator.png|size=20px}}</div><!--
 					-->{{flexend}}<!--
 					-->{{flexstart|item|grow=1|shrink=1|css={{#var:listcolumn}}}}<!--
+						--><div> [[Other content]]</div><!--
 						--><div> {{item|Proficiency|image=Melee Level Meter.png|size=20px}}</div><!--
 						--><div> {{item|Rarity|image=The Transformer.png|size=20px}}</div><!--
 						--><div> {{item|Revengeance Mode|image=Revengeance Indicator.png|size=20px}}</div><!--

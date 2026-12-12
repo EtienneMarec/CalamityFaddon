@@ -162,7 +162,7 @@ Cosmichids can be use to inflict [[God Slayer Inferno]] on players, NPCs, and en
 Flah can be used to craft various Godseeker Mode potions.
 
 == Blood Corn Stalks ==
-'''Blood Corn''' randomly grows on Crimson Grass in the [[Bloody Corn Maze]]. Breaking the stalks (which can be done with any attack) will ocassionally yeild edible [[Carnal Corn]]. Blood Corn Stalks aren't plantable, and instead will regrow on Crimson Grass that is located in the Bloody Corn Maze over time.
+'''Blood Corn''' randomly grows on Crimson Grass in the [[Bloody Corn Maze]]. Breaking the stalks (which can be done with any attack) will ocassionally (1 in 5 chance) yeild edible [[Carnal Corn]]. Blood Corn Stalks aren't plantable, and instead will regrow on Crimson Grass that is located in the Bloody Corn Maze over time.
 
 {| class="terraria" style="float:right; text-align:center; margin-left:1em"
 ! Bloody Corn Stalk

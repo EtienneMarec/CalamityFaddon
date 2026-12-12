@@ -55,4 +55,5 @@ If the player chose [[The Crimson]], the island will generate in the ''left'' ha
 *Meteors may land on the edges of these islands. They will not land in the middle, however, due to the presence of the chest.
 *Because the ore is above ground, it can be mined with any pickaxe at any point in time.
 *It will not spawn if the player chose '''random evil biome''', only if they actually selected one of the 2 options.
+*It only generates in worlds created with the mod; older worlds do not get one.
 {{Biomes}}

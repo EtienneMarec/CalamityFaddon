@@ -1,1 +1,4 @@
-Idk what to put here, i just wanted to add a page. I guess play the mod to learn about this item.
+The '''Bygone Chassis''' is a crafting material used to make the [[Q.C.S.T.T.]]. Like the other parts of the Q.C.S.T.T., it is dropped by [[Wulfrum Drone]]s, [[Wulfrum Gyrator]]s, [[Wulfrum Hovercraft]]s, [[Wulfrum Rover]]s and [[Wulfrum Pylon]]s, which each have a 1 in 3 chance to drop one random part.
+
+==Trivia==
+*The original page only said: ''"Idk what to put here, i just wanted to add a page. I guess play the mod to learn about this item."''

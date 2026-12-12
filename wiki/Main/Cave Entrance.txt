@@ -6,6 +6,10 @@
 
 The '''Cave Entrance''' is a special tile that can be found hidden behind blocks underground. It can be detected by [[Potions|Dangersense Potions]]. Right clicking it will teleport the player to a Cave Entrance in [[The Void]], and vice versa. It cannot be destroyed.
 
+==Notes==
+*Every world has one Cave Entrance, generated in the [[Cavern]] layer inside solid rock. The one in [[The Void]] is at the top of The Overgrowth, where the player arrives.
+*Right clicking the Cave Entrance in The Void brings the player back next to the Cave Entrance of the main world.
+
 {{Master Template Tiles
 |show-main = yes
 |show-furniture = yes

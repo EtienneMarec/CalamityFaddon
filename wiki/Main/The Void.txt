@@ -53,7 +53,7 @@ If [[Chasm Beast]] or [[Secretary]] is nearby, the Rare Creatures informational 
 ==Light==
 All sources of light placed in the Void will be put out exactly 8 seconds after being placed. Torches, Campfires, Candles, Lamps, Lanterns, Candelabras, and Chandeliers will all be turned off, as if toggled by [[Wire|Wires]]. Light generating blocks, on the other hand, will be destroyed.
 
-Light its self works differently in the subworld. Any non-transparent block with collision will block light from penetrating past it, leaving the area behind it shrouded in shadow. Any tile that is not directly lit by a light source will remain pitch black, even if the global brightness of the game is raised. Glowmasks will still be visible in the darkness, allowing for certain enemies to be identified.
+Light its self works differently in the subworld. Any non-transparent block with collision will block light from penetrating past it, leaving the area behind it shrouded in shadow. {{Todo|1=Any tile that is not directly lit by a light source will remain pitch black, even if the global brightness of the game is raised.}} Glowmasks will still be visible in the darkness, allowing for certain enemies to be identified.
 
 ==Notes==
 *Although the Void can be accessed from the very beginning of the game, the difficulty of enemies found within encourages players to have at least close to endgame tier equipment before entering.

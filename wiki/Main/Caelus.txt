@@ -417,7 +417,7 @@ Orbs are small circular structures that can generate in Caelus in Hardmode. They
 {{-}}
 ====Luminite Planetoids====
 [[File:Pitchblende Caelus.png|300px|thumb|A [[Pitchblende]] Planetoid]]
-Luminite Planetoids can generate in Caelus in Godseeker Mode. They can also include [[Cosmilite Slag]], [[Meld Blob]]s, and Lunar Fragment Blocks. After defeating the [[Vision of the Tyrant]], smaller planetoids can rarely generate towards the top of the subworld made up of a crust of [[Pitchblende]] filled with [[Primordial Ore]]. [[Primordial Rainbow Slime]]s can spawn at these planetoids.
+Luminite Planetoids can generate in Caelus in Godseeker Mode. They can also include [[Cosmilite Slag]], [[Meld Blob]]s, and Lunar Fragment Blocks. {{Todo|1=After defeating the [[Vision of the Tyrant]], smaller planetoids can rarely generate towards the top of the subworld made up of a crust of [[Pitchblende]] filled with [[Primordial Ore]]. [[Primordial Rainbow Slime]]s can spawn at these planetoids.}}
 {{biome
 |monsters=<nowiki />
 '''After defeating the [[Vision of the Tyrant]]:'''
@@ -505,9 +505,10 @@ The following items reduce how frequently Caelus takes breath away from the play
 *A full set of [[God Slayer armor]] or [[Silva armor]]: +55/{{death|40}}
 *[[The Sponge]]: +25
 *A full set of [[Auric Tesla armor]]: +75/{{death|65}}
+{{Todo|For now, only the diving gear accessories of this list change the rate (base: one bubble every 7 frames).}}
 
 ===Housing===
-If the player is within a closed perimeter of solid [[Blocks]] that is completely filled with background [[Walls]], they will stop drowning and will begin to regain breath. The player can sleep and set their spawn in the subworld and various light sources including normal [[Torch]]es and most [[Lamp]]s, [[Lanterns]], and [[Candles]] will only work in breathable housing.
+If the player is within a closed perimeter of solid [[Blocks]] that is completely filled with background [[Walls]], they will stop drowning and will begin to regain breath. {{Todo|1=The player can sleep and set their spawn in the subworld and various light sources including normal [[Torch]]es and most [[Lamp]]s, [[Lanterns]], and [[Candles]] will only work in breathable housing.}}
 
 ==Notes==
 *The player is granted unlimited flight while in the subworld.
@@ -526,6 +527,9 @@ If the player is within a closed perimeter of solid [[Blocks]] that is completel
 | align = center | {{item|Gravity Normalizer}}
 |-
 |}
+*The player arrives on a cloud at the bottom center of the subworld, below the altitude where breath is lost.
+*The Security Chests of the [[Arsenal Labs#Caelus Bio-center Station|Caelus Bio-center Station]] each open after a stage of progression: one from the start, then [[Hardmode]], one [[mechanical bosses|mechanical boss]], the [[Moon Lord]], [[Providence, the Profaned Goddess]] and [[The Devourer of Gods]]. A locked chest closes as soon as it is opened, and is filled the next time the player enters Caelus after the stage.
+*Crafting materials that cannot be placed (such as [[Meld Blob]]s, [[Bloodstone]] or essences) form blocks in the structures; mining them gives the material.
 *The subworld will transition as your altitude increases. Caelus is the same width as the main world and is roughly 10% shorter.
 : {| class="terraria lined"
 ! Altitude !! Notes
@@ -561,12 +565,12 @@ If the player is within a closed perimeter of solid [[Blocks]] that is completel
 | Clouds will stop generating and [[Aero Slime]]s will stop spawing.
 |-
 | 7.5%
-| The sun fully fades to white, the player begins losing breath, [[Harpy|Harpies]], [[Wyvern]]s, [[Sunskater]]s, and [[Cloud Elemental]]s will stop spawning, and [[tgc:Hair Dyes#Types|Depth Hair Dye]] starts dying the player's hair black.
+| {{Todo|The sun fully fades to white}}, the player begins losing breath, [[Harpy|Harpies]], [[Wyvern]]s, [[Sunskater]]s, and [[Cloud Elemental]]s will stop spawning, {{Todo|1=and [[tgc:Hair Dyes#Types|Depth Hair Dye]] starts dying the player's hair black}}.
 |-
 | 0%
 | Bottom of the subworld.
 |}
-*[[Martian Madness]] [[event]]s will occur in Caelus and the main world.
+*{{Todo|1=[[Martian Madness]] [[event]]s will occur in Caelus and the main world.}}
 
 ==Trivia==
 *The [[Music|theme]] that is heard while in Caelus is [[tgc:Music#Volume_2|Space]].

@@ -6778,3 +6778,21 @@ Page Caelus (addon « Deimos, the Starborn Princess »), entrée par le Q.C.S.T.
 - [choix] Ravager désactivé : décor indestructible qui dessine le corps du Ravager de Calamity, assombri ; pas de combat.
 - Ennemis : la liste d'apparition est vidée dans le biome (surface) ; [choix] Province Pilferer (poids 0,25) et
   Perforator Cyst (0,15, un seul à la fois). Musique : celle de la Crimson.
+
+### Wiki : dimensions et biomes (12/12)
+
+- Pages mises à jour pour décrire le mod (les deux modes) : notes ajoutées à The Exosphere (arrivée de Draedon, boss
+  comptés dans le monde principal, sorties, apparitions), Caelus (arrivée, Security Chests, blocs de matériau), Q.C.S.T.T.
+  (usage, pièces lâchées par les ennemis Wulfrum), Cave Entrance, Plagued Jungle, Tarragon Remains, Bloody Corn Maze,
+  Evil Island (mondes créés avec le mod seulement), Plants (Blood Corn : 1 chance sur 5).
+- Ce que le mod ne fait pas encore est entouré de `{{Todo}}` (lumière de The Void, La Ruga dans The Exosphere,
+  planétoïdes de Pitchblende, logement et lumières, soleil, Depth Hair Dye, Martian Madness, objets du souffle dans
+  Caelus, plans et améliorations du Q.C.S.T.T., blocs de la Plagued Jungle, caisses et silence des Tarragon Remains) ; les
+  classes ont le `TODO` correspondant (bandeau « partly done »).
+- Bygone Chassis : la page du Fandom ne disait rien (« Idk what to put here... ») ; remplacée par sa description, la
+  phrase d'origine gardée en Trivia.
+- Surcharges de statut retirées (`tools/miraheze/status_overrides.json`) : The Void (« todo ») et Plagued Jungle
+  (« game ») sont maintenant faites par le mod.
+- Nouvelle page **Other content** (`tools/gen_other_content_page.py`), reliée depuis l'accueil : les pages de contenu
+  qu'aucun lien ne relie à l'accueil, rangées par type d'infobox (sous-pages, homonymies et pages d'utilisateurs exclues).
+  Pas de bandeau.

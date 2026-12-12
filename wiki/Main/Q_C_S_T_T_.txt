@@ -8,9 +8,9 @@
 | tooltip = Cannot be sold, trashed, or decrafted
 | sell = No value
 |}}
-The '''Q.C.S.T.T.''' is a valuable [[Tool]] in the Deimos, the Starborn Princess addon that is made from the [[Bygone Chassis]]. It is used to access the various [[Subworld]]s in the addon, as well as projecting various [[Q.C.S.T.T.#Blueprints|Blueprints]] when it is placed for building various important structures. 
+The '''Q.C.S.T.T.''' is a valuable [[Tool]] in the Deimos, the Starborn Princess addon that is made from the [[Bygone Chassis]]. It is used to access the various [[Subworld]]s in the addon, {{Todo|1=as well as projecting various [[Q.C.S.T.T.#Blueprints|Blueprints]] when it is placed for building various important structures}}. 
 
-The Q.C.S.T.T. can be upgraded as you progress through the mod through the upgrade slots found around the top of the UI. It is also able to hold all [[Lore items]] and [[Schematics|Texts from Encrypted Schematics]] within it.
+{{Todo|1=The Q.C.S.T.T. can be upgraded as you progress through the mod through the upgrade slots found around the top of the UI. It is also able to hold all [[Lore items]] and [[Schematics|Texts from Encrypted Schematics]] within it.}}
 
 If the Deimos, the Starborn Princess addon is enabled while in Calamity: Distorted Memories {{fantag|Calamity: Distorted Memories}}, the tool will also have all of the effects of the [[XO-Tell]].
 
@@ -60,6 +60,8 @@ If the Deimos, the Starborn Princess addon is enabled while in Calamity: Distort
 ==Notes==
 *The Q.C.S.T.T. in the inventory or as a dropped item cannot be trashed, despawned, sold, or decrafted in any way.
 *Only one Q.C.S.T.T. can be obtained per player.
+*Using it opens [[Caelus]]; using it inside a subworld brings the player back to the main world.
+*The [[Bygone Chassis]] and the other parts of its recipe are dropped by [[Wulfrum Drone]]s, [[Wulfrum Gyrator]]s, [[Wulfrum Hovercraft]]s, [[Wulfrum Rover]]s and [[Wulfrum Pylon]]s: each has a 1 in 3 chance to drop one random part.
 ==Trivia==
 *What ''Q.C.S.T.T.'' means is unknown.
 {{-}}

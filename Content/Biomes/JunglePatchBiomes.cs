@@ -137,6 +137,7 @@ namespace CalamityFandom.Content.Biomes
     /// [choix] 8 taches (taille du monde), rayon 28 à 45, de la surface de la Jungle au début des cavernes ; plantes et
     /// lianes de la Jungle retirées des taches ; 150 blocs à l'écran pour y être ; ennemis de la peste × 4 dans le biome ;
     /// Plague 2 s par image dans l'eau en Death. Pas de Plagued Firefly (pas de page).
+    /// TODO : Plagued Stone, Clay, Sand, Silt, Hive, Overgrown Plagued Stone et Sporezol dans les taches.
     /// </summary>
     public class PlaguedJungleSystem : JunglePatchSystem
     {
@@ -185,6 +186,7 @@ namespace CalamityFandom.Content.Biomes
     /// deviennent du Tarraground, avec des veines de Tarragon Ore ; 100 blocs à l'écran pour y être ; Bloom Slime × 4 ;
     /// pêche : une prise sur quatre est un Rear Gar. Pas encore : Tarragon Trapper, Tarragon Eater, Tarragon Hopper,
     /// Fossilized Acorn, Tarragrass (sans page), Tarragon Carp.
+    /// TODO : caisses pêchées remplacées par des Bramble Crates ; biome silencieux.
     /// </summary>
     public class TarragonRemainsSystem : JunglePatchSystem
     {

@@ -1,0 +1,256 @@
+This page lists the pages of the wiki that no other page links to from the [[Calamity Mod Wiki|main page]], sorted by the type of their infobox, so that they can still be found without the search bar.
+
+== Bosses ==
+<div style="column-width: 16em;">
+* [[Dihidrogen Monoxide]]
+* [[XC-39 Oizys]]
+</div>
+
+== Enemies ==
+<div style="column-width: 16em;">
+* [[Blue Demon]]
+* [[Cannonball Jellyfish]]
+* [[Exo Sphere]]
+* [[Irate Bones]]
+</div>
+
+== Weapons ==
+<div style="column-width: 16em;">
+* [[Blow Pipe]]
+* [[Dragon's Breath]]
+* [[Gael's Greatsword]]
+* [[Sea's Searing]]
+* [[Yin-Yo]]
+</div>
+
+== Ammunition ==
+<div style="column-width: 16em;">
+* [[Exterminative Dart]]
+* [[Jellyfish Cannonball]]
+* [[Nighterrial Dart]]
+* [[Profaned Crystal Dart]]
+* [[Profaned Fire Dart]]
+* [[Terrestrial Dart]]
+* [[Vortex Dart]]
+* [[Waterfrost Dart]]
+</div>
+
+== Tools ==
+<div style="column-width: 16em;">
+* [[Holographic Chessboard]]
+* [[Protective Shield]]
+* [[Sigil of the Nightmare]]
+* [[Skyline Attractor]]
+</div>
+
+== Armor ==
+<div style="column-width: 16em;">
+* [[Abyssal armor]]
+* [[Cyber Armor]]
+* [[Frozen Armor]]
+* [[Prototype Armor]]
+</div>
+
+== Coverings ==
+<div style="column-width: 16em;">
+* [[Arcanoid Orb]]
+* [[Assortegelatin]]
+* [[Babil Destruction Core]]
+* [[Banana Clown armor]]
+* [[Bellwings]]
+* [[Blazing Powder]]
+* [[Blood Element]]
+* [[Butcher's Glove]]
+* [[Calamitous Orbit]]
+* [[Cobalt Night Circuit]]
+* [[Dreamy Belt]]
+* [[Drew's Fins]]
+* [[Enchanted Tumor]]
+* [[Eternal Pillow]]
+* [[Exotic Beacon]]
+* [[Jewel Core]]
+* [[Nameless Rat]]
+* [[Oil Bottle]]
+* [[Palladium Light Circuit]]
+* [[Ravenous Soul Artifact]]
+* [[Sea Shell]]
+* [[Silver Heart]]
+* [[Slimelgamation]]
+* [[Socratic Sapphire]]
+* [[The Everquartz]]
+* [[Treasured Family Pendant]]
+* [[Tree-Crown Wings]]
+* [[Universal Stone]]
+* [[Wrath of the Machines]]
+</div>
+
+== Potions ==
+<div style="column-width: 16em;">
+* [[Demon Potion]]
+* [[Elder Berry]]
+* [[Potion of Triboluminescence]]
+* [[Stamina Draught]]
+</div>
+
+== Buffs and debuffs ==
+<div style="column-width: 16em;">
+* [[Accelerated Photosynthesis]]
+* [[Lunar Aura]]
+* [[Umbric Fumes]]
+</div>
+
+== Summons ==
+<div style="column-width: 16em;">
+* [[Canopic Jar]]
+* [[Heavy Metal Trash Can]]
+* [[Mantis Leg Plate]]
+* [[Nameless Fish of Light]]
+</div>
+
+== Crafting materials ==
+<div style="column-width: 16em;">
+* [[Absolute Spirit Essence]]
+* [[Accursed Artifact]]
+* [[Architect Whirlhammer]]
+* [[Astral Arcanoid Base]]
+* [[Auric Soul]]
+* [[Blooming Bulb]]
+* [[Condensed Energy]]
+* [[Crystal of the Cyborg]]
+* [[Crystal of the Dryad]]
+* [[Crystal of the Wicked]]
+* [[Deep Brie]]
+* [[Eldritch Pie Recipe]]
+* [[Essence Core]]
+* [[Exoplasm]]
+* [[Eye of Architectory]]
+* [[Flahium Component]]
+* [[Floral Biomass]]
+* [[Fungal Chunk]]
+* [[Glittering Astral Eye]]
+* [[Godterminal Arcanoid Base]]
+* [[Grandiose Gland]]
+* [[Hardened Chitin]]
+* [[Herbal Mixture]]
+* [[Illucenic Eye]]
+* [[Lacoplasm]]
+* [[Lunar Arcanoid Base]]
+* [[Lush Fruit Mix]]
+* [[Mars Bars]]
+* [[Mulch]]
+* [[Primordial Life]]
+* [[Providence's Soul]]
+* [[Rare Plantera Fruit]]
+* [[Raw Miracle]]
+* [[Sand Elemental's Soul]]
+* [[Seed Bag]]
+* [[Something]]
+* [[Soul Flux]]
+* [[The sword is inside the core]]
+* [[Unholy Blood Cells]]
+</div>
+
+== Blocks and walls ==
+<div style="column-width: 16em;">
+* [[Abandoned Bronze Wall]]
+* [[Aeroplate Wall]]
+* [[Angelinite Ore]]
+* [[Compressed Stone Blocks]]
+* [[Cyberlight Brick]]
+* [[Lightly Weathered Waxed Copper Brick]]
+* [[Pew]]
+* [[Reinforced Acidplate Wall]]
+* [[Reinforced Freezeplate Wall]]
+* [[Reinforced Noctiplate Wall]]
+* [[Reinforced Redplate Wall]]
+* [[Scalar Esseric Brick]]
+* [[Stratus Star Brick]]
+</div>
+
+== Furniture ==
+<div style="column-width: 16em;">
+* [[Anomaly 109]]
+* [[Condenser]]
+* [[Death Candle]]
+* [[Emergency Door]]
+* [[Giant Plantera Bulb]]
+* [[Plague Torch]]
+</div>
+
+== Other items ==
+<div style="column-width: 16em;">
+* [[Delicious Worm]]
+* [[Divine Core]]
+* [[Greedy Chest]]
+* [[Sea Stone Bar]]
+* [[Supreme Barrier]]
+* [[The Melter]]
+</div>
+
+== Lists ==
+<div style="column-width: 16em;">
+* [[Classless weapons list]]
+* [[List of fire weapons]]
+* [[List of ice weapons]]
+* [[List of resisted grenades]]
+* [[List of slow-immune NPCs]]
+* [[Magic weapons list]]
+* [[Melee weapons list]]
+* [[Ranged weapons list]]
+* [[Spy weapons list]]
+* [[Summon weapons list]]
+</div>
+
+== Other pages ==
+<div style="column-width: 16em;">
+* [[Added Immunity Frame Items]]
+* [[Blue Demon Head]]
+* [[Calamity Faddon debug tools]]
+* [[CanGhostHeal False NPCs]]
+* [[Concept Art]]
+* [[CooldownSlot Non-defaults]]
+* [[Creation Bar]]
+* [[Crumbling]]
+* [[Darts]]
+* [[Darukum, Tormented Plane]]
+* [[Death Mode]]
+* [[Death Mode Coverings]]
+* [[Dialogues]]
+* [[Divine Hunters Staff]]
+* [[Dracula's Charm]]
+* [[Dragon]]
+* [[Dung Defender]]
+* [[Exo Avalon]]
+* [[Expert Mode Coverings]]
+* [[Eye of Cthuwu]]
+* [[Freitre]]
+* [[Frozen Axe or maybe Hammer]]
+* [[Giant Skeleton]]
+* [[Gouda Job]]
+* [[Green Phantom]]
+* [[Hatred]]
+* [[IDStaticNPCImmunity Items]]
+* [[Immunity item debuffs]]
+* [[John Infernum]]
+* [[Latest Versions]]
+* [[Lifestealing Items]]
+* [[LocalNPCImmunity Items]]
+* [[Mega Flocko]]
+* [[Mud Cannon]]
+* [[Nightmare-Tier Items]]
+* [[Npc.immune Items]]
+* [[Paintings]]
+* [[Polterghast Mine]]
+* [[Royal Palace]]
+* [[Seasons]]
+* [[Secret player names]]
+* [[Slimy Stick]]
+* [[Soul of the universe]]
+* [[Super saiyan armour]]
+* [[The Creeper]]
+* [[TINY THANATOS]]
+* [[Vacuillium Armor]]
+* [[Voidmaster's Threnody]]
+</div>
+
+[[Category:Lists]]

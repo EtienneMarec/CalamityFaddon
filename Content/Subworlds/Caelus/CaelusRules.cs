@@ -220,7 +220,7 @@ namespace CalamityFandom.Content.Subworlds.Caelus
     /// Q.C.S.T.T. : outil qui ouvre les dimensions de l'addon (Caelus pour l'instant) ; utilisé dans Caelus, il ramène au
     /// monde principal. Recette du wiki (Iron Anvil : Bygone Chassis, Meteorite Bar, Mana Crystal, Mana Screen Unit et
     /// les cinq pièces Q.C.S.T.T.). « Cannot be sold » : sans valeur.
-    /// [choix] Pas encore posable (les plans « Blueprints » ne sont pas faits), ni l'interface d'améliorations.
+    /// TODO : posable avec ses plans (Blueprints), interface d'améliorations, rangement des Lore items et Schematics.
     /// Wiki : Q.C.S.T.T..txt
     /// </summary>
     public class QCSTT : ModItem

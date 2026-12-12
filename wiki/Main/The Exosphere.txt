@@ -6,7 +6,7 @@
 
 Liquids can be placed in The Exosphere by players, but will inflict the [[Electrified]] debuff onto them when entered, regardless of any immunities.
 
-{{fantag|Polyphemalus}} In the bottom left corner of the world is a very small vein of [[Scoria Ore]] with [[La Ruga]] on top of it, eating some of the ore.
+{{fantag|Polyphemalus}} In the bottom left corner of the world is a very small vein of [[Scoria Ore]] {{Todo|1=with [[La Ruga]] on top of it, eating some of the ore}}.
 
 {{tota}} The bottom border of the exosphere is moved a lot deeper, with the [[Abyssphere]] biome generating in the new area.
 
@@ -55,6 +55,10 @@ Liquids can be placed in The Exosphere by players, but will inflict the [[Electr
 *The subworld will ''not'' save when exited, and will go back to its default state the next time it is entered.
 *The high amount of Exo Platforms can allow the player to access [[Exo Plating]] before the The Fabricational Quartet have been defeated.
 *Any NPCs aside from Draedon, and the The Fabricational Quartet that are spawned in the subworld will be instantly despawned.
+*Draedon appears about 3 seconds after the player enters, once per visit.
+*Bosses defeated in The Exosphere, such as The Fabricational Quartet, also count as defeated in the main world.
+*Using a [[Magic Mirror]] (or any of its upgrades) or the [[Q.C.S.T.T.]] sends the player back to the main world.
+*[[Asura]]s can spawn from the start, while the Exo enemies only spawn once The Fabricational Quartet have been defeated. No enemy spawns while a boss is alive.
 [[File:Exosphere Portal.jpeg|right]]
 
 ==Trivia==

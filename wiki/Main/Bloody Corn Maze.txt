@@ -48,4 +48,10 @@ Near the end of the biome there will always be a much larger silo that can be cl
 :{{item|Music Box (Bloody Corn Maze)|link=tgc:Music Boxes|image=Music Box (Crimson).png}}
 }}
 
+==Notes==
+*The Bloody Corn Maze is created once, as soon as [[Golem]] has been defeated (also when loading a world where it already is), with the message ''"One must wonder why the farmers left in such a hurry..."'' It is not created over the player's buildings; if no free place is found, the world has none.
+*Blood Corn Stalks have a 1 in 5 chance to drop a [[Carnal Corn]] and grow back on the biome's Crimson Grass.
+*Silo chests contain bars, Healing Potions, Hay, gold coins and [[Carnal Corn]]; the chests of the Judgement Hall contain a [[Fleshy Geode]], Rage, Wrath or Lifeforce Potions, Greater Healing Potions, gold coins and Carnal Corn.
+*Only the large silo, its shaft and the Judgement Hall make intruders explode, about 3 seconds after they get in.
+
 {{Biomes}}
