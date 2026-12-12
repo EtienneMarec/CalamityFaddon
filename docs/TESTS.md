@@ -2667,6 +2667,15 @@ Lot du 04/12 (114) : Flame Cube, Exo Box, Plague Station
 - [ ] De l'eau versée donne Electrified ; mort (seul joueur) : retour au monde ; en revenant, la dimension est neuve ;
       après les Exo Mechs, des ennemis Exo y apparaissent
 
+## 217. Lot du 12/12 (4) : Plagued Jungle, Tarragon Remains
+
+`/wikipatch plagued` puis `/wikipatch tarragon` (ou vaincre Golem / Providence : message dans le chat)
+
+- [ ] Des taches de Plagued Mud / Plagued Grass dans la Jungle ; dedans, beaucoup d'ennemis de la peste (Hardmode) ;
+      en Death Mode, l'eau du biome donne Plague
+- [ ] Des taches de Tarraground avec du Tarragon Ore dans la Jungle souterraine ; Bloom Slime y apparaît ; on y pêche
+      des Rear Gar
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (12/12) **Exo Mechs** : le wiki les fait combattre dans The Exosphere (portail de Rusted Pipes). Le Codebreaker de

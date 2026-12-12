@@ -144,6 +144,55 @@ namespace CalamityFandom.Common.Debug
         /// <summary>Vérifications ajoutées par d'autres systèmes (recettes, éléments...).</summary>
         public static readonly List<Action<SelfTest>> ExtraChecks = new();
 
+        /// <summary>Remplit une bande de boue et d'herbe de la Jungle, y pose les taches de la Plagued Jungle et des Tarragon
+        /// Remains, compte leurs blocs, puis efface tout.</summary>
+        private static bool JunglePatchCheck(out string report)
+        {
+            double surface = Main.worldSurface, rock = Main.rockLayer;
+            int x1 = Math.Min(Main.maxTilesX - 100, 2600), y0 = 100, y1 = Math.Min(Main.maxTilesY - 100, 1300);
+            try
+            {
+                Main.worldSurface = 300;
+                Main.rockLayer = 500;
+                for (int x = 100; x < x1; x++)
+                    for (int y = y0; y < y1; y++)
+                    {
+                        Tile t = Main.tile[x, y];
+                        t.HasTile = true;
+                        t.TileType = (y % 7 == 0) ? TileID.JungleGrass : TileID.Mud;
+                    }
+                int Count(params string[] names)
+                {
+                    var types = names.Select(Content.Subworlds.Caelus.CaelusGen.TileOf).Where(t => t >= 0).ToHashSet();
+                    int n = 0;
+                    for (int x = 100; x < x1; x++)
+                        for (int y = y0; y < y1; y++)
+                            if (Main.tile[x, y].HasTile && types.Contains(Main.tile[x, y].TileType))
+                                n++;
+                    return n;
+                }
+                int plagued = ModContent.GetInstance<Content.Biomes.PlaguedJungleSystem>().Generate();
+                int plaguedTiles = Count("Plagued Mud", "Plagued Grass");
+                int tarra = ModContent.GetInstance<Content.Biomes.TarragonRemainsSystem>().Generate();
+                int tarraTiles = Count("Tarraground"), ore = Count("Tarragon Ore");
+                report = $"Plagued Jungle {plagued} cases changées ({plaguedTiles} blocs), Tarragon Remains {tarra} ({tarraTiles} Tarraground, {ore} Tarragon Ore)";
+                return plaguedTiles > 1000 && tarraTiles > 300 && ore > 0;
+            }
+            catch (Exception e)
+            {
+                report = "en erreur : " + e;
+                return false;
+            }
+            finally
+            {
+                for (int x = 0; x < x1 + 60; x++)
+                    for (int y = 0; y < y1 + 60; y++)
+                        Main.tile[x, y].ClearEverything();
+                Main.worldSurface = surface;
+                Main.rockLayer = rock;
+            }
+        }
+
         /// <summary>Génère The Exosphere dans Main.tile, compte plateformes et Aeroplate, puis construit un cadre de Rusted
         /// Pipes de 4 × 5 et vérifie que son intérieur (et seulement lui) est reconnu comme portail ; efface tout.</summary>
         private static bool ExosphereCheck(out string report)
@@ -694,6 +743,9 @@ namespace CalamityFandom.Common.Debug
             // The Exosphere (12/12) : plateformes, portail de Rusted Pipes reconnu
             Expect(ExosphereCheck(out string exoReport), "The Exosphere : " + exoReport);
             Report("The Exosphere : " + exoReport);
+            // Plagued Jungle / Tarragon Remains (12/12) : taches posées dans une Jungle de test
+            Expect(JunglePatchCheck(out string patchReport), "Biomes de la Jungle : " + patchReport);
+            Report("Biomes de la Jungle : " + patchReport);
             // Armes « Mindustry » (11/12) : noms du wiki avec guillemets résolus
             Expect(WikiRecipes.ResolveItem("AAMG \"Disperse\"") == ModContent.ItemType<Content.Items.Weapons.Ranged.AAMGDisperse>()
                 && WikiRecipes.ResolveItem("HPST \"Malign\"") == ModContent.ItemType<Content.Items.Weapons.Magic.HPSTMalign>()

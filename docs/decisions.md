@@ -6704,3 +6704,20 @@ Page Caelus (addon « Deimos, the Starborn Princess »), entrée par le Q.C.S.T.
   Exo Landmaster, Exo Sentry, Exo Sphere, Exo Armada, Exo Obelisk, Exo Cube, Exo Mine, Exoquartz) après les Exo Mechs ;
   rien pendant un combat de boss. Mechanical Horde, Wulfrum Megamechwyrm, Abyssphere (addon) : pas faits.
 - [technique] La musique de la page (morceau de la Calamity Music) n'est pas jouée.
+
+### Plagued Jungle et Tarragon Remains (12/12, `Content/Biomes/JunglePatchBiomes.cs`)
+
+- [choix] Les deux biomes existent dans les deux modes (contenu nouveau, sans équivalent dans Calamity).
+- Taches posées une seule fois dans le monde principal quand le boss est vaincu (Golem / Providence), aussi au chargement
+  d'un monde où il l'est déjà, avec un message (celui de la page pour les Tarragon Remains, [choix] « The jungle festers
+  with a mechanical plague... » pour la Plagued Jungle). `/wikipatch plagued|tarragon` les pose pour tester.
+- [choix] Plagued Jungle : 8 taches (grand monde ; 4 au moins), rayon 28 à 45, de 120 lignes au-dessus de la surface au
+  début des cavernes +150 ; la boue devient Plagued Mud, l'herbe Plagued Grass, plantes et lianes retirées. 150 blocs à
+  l'écran (et être dans la Jungle) pour y être. Ennemis de la peste (Plague Charger, Plagueshell, Melter, Viruling,
+  Pestilent Slime, Plaguebringer, Plague Emperor) × 4 dans le biome. Death Mode : l'eau donne Plague (2 s, renouvelé).
+  Pas de Plagued Firefly (sans page). Plaguebringer Goliath : appelé comme dans Calamity (pas limité au biome).
+- [choix] Tarragon Remains : 4 taches (grand monde ; 2 au moins), rayon 18 à 30, dans les cavernes de la Jungle ; boue,
+  herbe et pierre deviennent du Tarraground, avec des veines de Tarragon Ore (Uelibloom). 100 blocs à l'écran (Jungle,
+  couche des cavernes). Bloom Slime × 4 (poids minimum 0,4). Pêche : une prise sur quatre est un Rear Gar. Pas encore :
+  Tarragon Trapper, Tarragon Eater, Tarragon Hopper (sans page), Fossilized Acorn, Tarragrass, Tarrablossom, Tarravine,
+  Tarragon Carp.
