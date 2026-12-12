@@ -1,4 +1,9 @@
 Items: {
+	CaveEntranceItem: {
+		DisplayName: Cave Entrance
+		Tooltip: Right click the placed entrance to travel to and from The Void
+	}
+
 	FrontGar: {
 		DisplayName: Front Gar
 		Tooltip: Right click to extract reaper teeth
@@ -12075,6 +12080,7 @@ Scrolls: {
 }
 
 Tiles: {
+	CaveEntranceTile.MapEntry: Cave Entrance
 	ForgottenChestTile: {
 		MapEntry0: Forgotten Chest
 		MapEntry1: Locked Forgotten Chest
@@ -12604,4 +12610,8 @@ Keybinds: {
 	BloodElementConsume.DisplayName: Consume
 	PiezoelectricityMode.DisplayName: Piezoelectricity Mode
 	ElysianGuard.DisplayName: Elysian Gar
+}
+
+Subworlds: {
+	TheVoid.DisplayName: The Void
 }

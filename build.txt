@@ -1,7 +1,7 @@
 displayName = Calamity Fandom
 author = Etienne Marec
 version = 0.0.1
-modReferences = CalamityMod
+modReferences = CalamityMod, SubworldLibrary
 sortAfter = CalamityMod
 hideCode = false
 hideResources = false

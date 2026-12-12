@@ -2626,6 +2626,21 @@ Lot du 04/12 (114) : Flame Cube, Exo Box, Plague Station
 - [ ] Vaincu dans le Sunken Sea, le Cyber Draedon lâche le Schematic (Sunken Sea) ; dans l'Underworld après Providence,
       l'Encrypted Schematic (Underworld)
 
+## 214. Lot du 12/12 : The Void (dimension, SubworldLibrary)
+
+`/wikivoid entrance` (Cave Entrance du monde), puis clic droit ; dans The Void : `/wikivoid overgrowth|pools|cliffs|dark|nest|exit`
+
+- [ ] Le mod demande SubworldLibrary et se charge ; un Cave Entrance existe dans les cavernes (y compris d'un ancien
+      monde), caché dans la roche, indestructible (pioche, explosifs), visible avec Dangersense / Spelunker ; le clic droit
+      génère puis ouvre The Void : on arrive devant son Cave Entrance, dans le noir ; son clic droit ramène devant celui
+      du monde
+- [ ] Zones : Overgrowth (Sallowrack couverte de Pale Moss, Glowflies), Rock Pools noyés avec des poches d'air, Cliffs
+      (grand ravin, corniches, pointes ; Chasm Beast signalée comme créature rare), The pure dark (sable, maisons en ruine
+      avec coffre, Angry Bones à 4 × PV), The Nest (grande salle vide) ; un chemin mène de l'arrivée au Nest
+- [ ] Une torche, une bougie, un feu de camp posés s'éteignent au bout de 8 s ; un bloc lumineux posé se casse ; la lave
+      et le shimmer versés durcissent ; le Magic Mirror ramène dans le monde principal ; on revient dans The Void sans
+      qu'il soit regénéré (sauvegardé)
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (11/12) **Nightmare Mode** (addon inventé « Tranquility Mod ») : deux objets inventés à bandeau « old content »

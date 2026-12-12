@@ -1,7 +1,8 @@
 """Extrait CalamityMod.dll (+ .xml/.pdb si présents) du .tmod installé via le Workshop vers lib/.
 
 Usage : python tools/extract_calamity_dll.py [chemin/vers/CalamityMod.tmod]
-Sans argument, prend la version la plus récente dans le dossier Workshop de Steam.
+        python tools/extract_calamity_dll.py --mod SubworldLibrary   (autre mod référencé, 12/12 : dimensions)
+Sans chemin, prend la version la plus récente dans le dossier Workshop de Steam.
 """
 import io
 import os
@@ -9,9 +10,13 @@ import struct
 import sys
 import zlib
 
-WORKSHOP = r"C:\Program Files (x86)\Steam\steamapps\workshop\content\1281930\2824688072"
+STEAM = r"C:\Program Files (x86)\Steam\steamapps\workshop\content\1281930"
+# Identifiants Workshop des mods dont on extrait la DLL
+WORKSHOP_IDS = {"CalamityMod": "2824688072", "SubworldLibrary": "2785100219"}
+MOD = sys.argv[sys.argv.index("--mod") + 1] if "--mod" in sys.argv else "CalamityMod"
+WORKSHOP = os.path.join(STEAM, WORKSHOP_IDS[MOD])
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-WANTED = {"CalamityMod.dll", "CalamityMod.xml", "CalamityMod.pdb"}
+WANTED = {MOD + ".dll", MOD + ".xml", MOD + ".pdb"}
 
 
 def read_string(f):
@@ -30,11 +35,12 @@ def latest_tmod():
     def key(v):
         return tuple(int(p) for p in v.split(".") if p.isdigit())
     versions = sorted((d for d in os.listdir(WORKSHOP) if os.path.isdir(os.path.join(WORKSHOP, d))), key=key)
-    return os.path.join(WORKSHOP, versions[-1], "CalamityMod.tmod")
+    return os.path.join(WORKSHOP, versions[-1], MOD + ".tmod")
 
 
 def main():
-    path = sys.argv[1] if len(sys.argv) > 1 else latest_tmod()
+    args = [a for i, a in enumerate(sys.argv[1:], 1) if a != "--mod" and sys.argv[i - 1] != "--mod"]
+    path = args[0] if args else latest_tmod()
     with open(path, "rb") as f:
         if f.read(4) != b"TMOD":
             sys.exit("Pas un fichier .tmod")

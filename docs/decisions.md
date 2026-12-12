@@ -6573,3 +6573,55 @@ infobox ; rareté « C4 » (`RarityC4`) ; prix `{{value|0|0|0|0|5}}` : 5e pièce
 - **[validé 29/10]** Des pages du wiki n'apparaissent dans aucune liste de la page principale (exemple : le biome
   **Aether**). Pour savoir ce que le wiki contient, ne jamais s'en tenir aux navbox ni aux listes de la page d'accueil :
   partir de l'index de toutes les pages (`data/wiki_index.json`).
+
+## 12. Dimensions (`Content/Subworlds/`, SubworldLibrary)
+
+- [choix] (12/12) Les dimensions du wiki (« subworld » : The Void, Dragon's Aerie, Caelus, Pot of Pain, The Exosphere...)
+  passent par **SubworldLibrary** (2.3.0.1, Workshop), ajoutée aux `modReferences` : le mod en dépend désormais. C'est
+  une bibliothèque (son API seulement, pas de code repris). DLL de compilation : `python tools/extract_calamity_dll.py
+  --mod SubworldLibrary` → `lib/`. À valider (alternative : dimensions faites à la main, beaucoup plus lourd).
+- [technique] Une dimension est un monde à part, sauvegardé à côté du monde principal ; l'avancement (Hardmode, boss
+  vaincus de Terraria) y est recopié en entrant. Les drapeaux de Calamity ne le sont pas (Calamity ignore les dimensions).
+
+### The Void (12/12, `Content/Subworlds/TheVoid/`)
+
+Pages The Void, Cave Entrance, The pure dark, Plants (Pale Moss). Contenu existant réutilisé : Sallowrack (matériau
+généré), Glowflies et Chasm Beast (ennemis générés).
+
+- Entrée : un **Cave Entrance** (4 × 4, indestructible, repéré par la Dangersense, visible au Spelunker) caché dans la
+  roche ; clic droit : on entre dans The Void devant son Cave Entrance ; celui de The Void ramène devant celui du monde.
+- [choix] Monde principal : **un** Cave Entrance par monde, posé au premier chargement (anciens mondes compris), dans les
+  cavernes (sous la couche de roche + 60, au-dessus de l'Underworld - 260), au milieu d'un carré de 8 × 8 presque plein de
+  roche, hors Dungeon, temple, minerais et structures ; les trous du carré sont bouchés à la pierre (« hidden behind
+  blocks »). Position gardée dans le monde.
+- [choix] Objet Cave Entrance : sans recette ni butin (pour les tests et l'icône du curseur), un par pile.
+- [choix] Taille : 1200 × 1800 cases, tout souterrain (aucun ciel). Zones de haut en bas : Overgrowth (lignes 40-400),
+  Rock Pools (400-760), Cliffs (760-1120), The pure dark (1120-1530), The Nest (1560-1690, 360 cases de large).
+- Génération : roche pleine de Sallowrack ; **un seul chemin** sinueux de l'arrivée au Nest, qui traverse les quatre
+  zones ; des grottes accrochées au chemin par des branches, dont beaucoup finissent en impasse (« occasionally branch
+  off into other biomes or dead ends »).
+  - Overgrowth : la Sallowrack exposée se couvre de Pale Moss (65 %). [choix] Pas encore de vignes ni de plantes
+    lumineuses (pas de sprite ni de page).
+  - Rock Pools : toute la zone est noyée, sauf le haut de chaque grotte (les « coves » pour respirer).
+  - Cliffs : un ravin vertical de 4 à 130 cases de large, corniches accrochées à une paroi, stalagmites et stalactites
+    (pointes de roche).
+  - The pure dark : grottes, taches de sable sur le sol, jusqu'à 7 maisons en ruine (Gray Brick, bois, murs troués)
+    avec un coffre ; [choix] butin du coffre : 4 tirages parmi Night Owl, Shine, Spelunker, Trapsight, Greater Healing
+    Potion, Gold Coin, Glowstick, Bone.
+  - The Nest : grande salle vide (l'arène du boss de The Void : la page ne le décrit pas, donc pas de boss).
+- Lumières : toute source de lumière posée dans The Void s'éteint 8 s plus tard, comme par un fil (torches, bougies,
+  lampes, lanternes, candélabres, lustres, feux de camp, cheminées, lampadaires, guirlandes ; meubles lumineux des mods :
+  leur propre réaction au fil) ; [choix] un bloc lumineux est cassé et rend son objet.
+- Lave et shimmer durcissent aussitôt (obsidienne, Aetherium), dans un rayon de 70 × 50 cases autour des joueurs.
+- Magic Mirror et ses améliorations : on sort de The Void (au point d'apparition du monde) ; [choix] la Recall Potion
+  aussi (même effet de rappel). L'Escape Rope n'existe pas dans le jeu : rien.
+- Faune (rien d'autre n'y apparaît) : Glowflies dans l'Overgrowth, Chasm Beast dans les Cliffs ; The pure dark : Angry
+  Bones (PV × 4), Skeleton Archer, et après Plantera Skeleton Sniper / Commando (PV × 2), ou rarement des zombies avant
+  Skeletron. Les drapeaux Hardmode / Moon Lord des pages d'ennemis ne s'appliquent pas ici (« accessed from the very
+  beginning »). [choix] Rock Pools : aucun ennemi tant que le wiki n'en nomme pas ; « higher drop rates » des squelettes
+  non appliqué (sans chiffre). Secretary : TODO (pas encore créée).
+- La Chasm Beast compte comme créature rare (Lifeform Analyzer), comme l'image « RAREDETECTED » de la page.
+- [technique] Non fait : l'éclairage propre à The Void (un bloc arrête la lumière, noir complet hors de la lumière directe
+  même avec la luminosité au maximum) ; les boîtes à musique (sans page).
+- [technique] Auto-test : la génération tourne dans la grille du serveur de test, vérifie que l'arrivée mène au Nest
+  (cases libres, liquides compris), compte eau / sable / mousse / coffres et écrit un aperçu `tModLoader/void_preview.ppm`.

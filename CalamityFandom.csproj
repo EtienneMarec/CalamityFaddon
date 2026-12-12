@@ -15,6 +15,11 @@
 			<HintPath>lib\CalamityMod.dll</HintPath>
 			<Private>false</Private>
 		</Reference>
+		<!-- SubworldLibrary.dll (dimensions du wiki, 12/12) : tools/extract_calamity_dll.py avec l option mod SubworldLibrary -->
+		<Reference Include="SubworldLibrary">
+			<HintPath>lib\SubworldLibrary.dll</HintPath>
+			<Private>false</Private>
+		</Reference>
 	</ItemGroup>
 
 	<!-- tMLMod.targets ajoute tous les .txt/.png/.hjson comme AdditionalFiles : on retire le dump -->

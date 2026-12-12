@@ -143,6 +143,94 @@ namespace CalamityFandom.Common.Debug
         /// <summary>Vérifications ajoutées par d'autres systèmes (recettes, éléments...).</summary>
         public static readonly List<Action<SelfTest>> ExtraChecks = new();
 
+        /// <summary>Génère The Void dans Main.tile (le serveur de test n'a pas de monde ; la grille est allouée à la taille
+        /// maximale), vérifie qu'un chemin libre relie l'arrivée au Nest, compte les zones, puis efface tout.</summary>
+        private static bool VoidGenCheck(out string report)
+        {
+            const int W = Content.Subworlds.TheVoid.TheVoid.W, H = Content.Subworlds.TheVoid.TheVoid.H;
+            double surface = Main.worldSurface, rock = Main.rockLayer;
+            int sx = Main.spawnTileX, sy = Main.spawnTileY;
+            try
+            {
+                if (Main.tile.Width < W || Main.tile.Height < H)
+                {
+                    report = "non testée (grille trop petite)";
+                    return true;
+                }
+                var watch = System.Diagnostics.Stopwatch.StartNew();
+                Content.Subworlds.TheVoid.VoidGen.Generate(new Terraria.WorldBuilding.GenerationProgress());
+                long ms = watch.ElapsedMilliseconds;
+                int entrance = ModContent.TileType<Content.Subworlds.TheVoid.CaveEntranceTile>(), moss = ModContent.TileType<Content.Subworlds.TheVoid.PaleMossTile>();
+                int water = 0, sand = 0, mossCount = 0, entranceCount = 0;
+                for (int x = 0; x < W; x++)
+                    for (int y = 0; y < H; y++)
+                    {
+                        Tile t = Main.tile[x, y];
+                        if (t.LiquidAmount > 0 && t.LiquidType == LiquidID.Water) water++;
+                        if (t.HasTile && t.TileType == TileID.Sand) sand++;
+                        if (t.HasTile && t.TileType == moss) mossCount++;
+                        if (t.HasTile && t.TileType == entrance) entranceCount++;
+                    }
+                int chests = Main.chest.Count(c => c != null && c.x < W && c.y < H);
+                // Aperçu (1 pixel = 2 × 2 cases) : tModLoader/void_preview.ppm, converti par python si besoin
+                using (var f = new System.IO.FileStream(System.IO.Path.Combine(Main.SavePath, "void_preview.ppm"), System.IO.FileMode.Create))
+                {
+                    byte[] header = System.Text.Encoding.ASCII.GetBytes($"P6 {W / 2} {H / 2} 255\n");
+                    f.Write(header, 0, header.Length);
+                    for (int y = 0; y < H; y += 2)
+                        for (int x = 0; x < W; x += 2)
+                        {
+                            Tile t = Main.tile[x, y];
+                            (byte r, byte g, byte b) c = !t.HasTile ? (t.LiquidAmount > 0 ? ((byte)30, (byte)60, (byte)160) : ((byte)10, (byte)10, (byte)14))
+                                : t.TileType == moss ? ((byte)150, (byte)170, (byte)120) : t.TileType == entrance ? ((byte)255, (byte)0, (byte)255)
+                                : t.TileType == TileID.Sand ? ((byte)200, (byte)180, (byte)100) : t.TileType == TileID.GrayBrick ? ((byte)200, (byte)60, (byte)60)
+                                : ((byte)110, (byte)104, (byte)100);
+                            f.WriteByte(c.r); f.WriteByte(c.g); f.WriteByte(c.b);
+                        }
+                }
+                // Chemin libre de l'arrivée au Nest (largeur 1, liquides compris)
+                var seen = new bool[W, H];
+                var queue = new Queue<Microsoft.Xna.Framework.Point>();
+                queue.Enqueue(new Microsoft.Xna.Framework.Point(Main.spawnTileX, Main.spawnTileY - 1));
+                bool nest = false;
+                int reached = 0, deepest = 0;
+                while (queue.Count > 0 && !nest)
+                {
+                    var q = queue.Dequeue();
+                    if (q.X < 1 || q.Y < 1 || q.X >= W - 1 || q.Y >= H - 1 || seen[q.X, q.Y])
+                        continue;
+                    Tile t = Main.tile[q.X, q.Y];
+                    if (t.HasTile && Main.tileSolid[t.TileType])
+                        continue;
+                    seen[q.X, q.Y] = true;
+                    reached++;
+                    deepest = Math.Max(deepest, q.Y);
+                    nest = q.Y >= Content.Subworlds.TheVoid.TheVoid.NestTop + 20 && Math.Abs(q.X - W / 2) < 40;
+                    queue.Enqueue(new Microsoft.Xna.Framework.Point(q.X + 1, q.Y)); queue.Enqueue(new Microsoft.Xna.Framework.Point(q.X - 1, q.Y));
+                    queue.Enqueue(new Microsoft.Xna.Framework.Point(q.X, q.Y + 1)); queue.Enqueue(new Microsoft.Xna.Framework.Point(q.X, q.Y - 1));
+                }
+                report = $"en {ms} ms : Nest atteint {nest}, {reached} cases parcourues (jusqu'à la ligne {deepest}), Cave Entrance {entranceCount}/16, eau {water}, sable {sand}, Pale Moss {mossCount}, coffres {chests}";
+                return nest && entranceCount == 16 && water > 10000 && sand > 100 && mossCount > 1000 && chests > 0;
+            }
+            catch (Exception e)
+            {
+                report = "en erreur : " + e;
+                return false;
+            }
+            finally
+            {
+                for (int x = 0; x < W; x++)
+                    for (int y = 0; y < H; y++)
+                        Main.tile[x, y].ClearEverything();
+                for (int i = 0; i < Main.maxChests; i++)
+                    Main.chest[i] = null;
+                Main.worldSurface = surface;
+                Main.rockLayer = rock;
+                Main.spawnTileX = sx;
+                Main.spawnTileY = sy;
+            }
+        }
+
         /// <summary>Les rapports de reports/ décrivent le mode par défaut (Calamity++) : rien n'est écrit dans les autres modes.</summary>
         private static string ReportsFolder => FandomMode.Current == FandomAccuracy.CalamityPlus
             ? Environment.GetEnvironmentVariable("CALFANDOM_REPORTS") : null;
@@ -453,6 +541,15 @@ namespace CalamityFandom.Common.Debug
                 || !ModContent.TryFind<ModItem>("CalamityMod", "EncryptedSchematicSunkenSea", out var schemSea)
                 || (draedonRates.Any(r => r.itemId == schemHell.Type) && draedonRates.Any(r => r.itemId == schemSea.Type)),
                 "le Cyber Draedon lâche les schémas de l'Underworld et du Sunken Sea");
+            // The Void (12/12) : dimension SubworldLibrary, Cave Entrance, Pale Moss, faune
+            Expect(SubworldLibrary.SubworldSystem.GetIndex<Content.Subworlds.TheVoid.TheVoid>() >= 0
+                && ModContent.TryFind<ModTile>("CalamityFandom/SallowrackTile", out _)
+                && ModContent.TryFind<ModNPC>("CalamityFandom/Glowflies", out _) && ModContent.TryFind<ModNPC>("CalamityFandom/ChasmBeast", out _)
+                && Main.tileMerge[ModContent.TileType<Content.Subworlds.TheVoid.PaleMossTile>()][ModContent.Find<ModTile>("CalamityFandom/SallowrackTile").Type]
+                && Terraria.ObjectData.TileObjectData.GetTileData(ModContent.TileType<Content.Subworlds.TheVoid.CaveEntranceTile>(), 0)?.Width == 4,
+                "The Void : dimension enregistrée, Sallowrack, Glowflies, Chasm Beast, Pale Moss sur la Sallowrack, Cave Entrance 4 × 4");
+            Expect(VoidGenCheck(out string voidReport), "The Void : génération " + voidReport);
+            Report("The Void : génération " + voidReport);
             // Armes « Mindustry » (11/12) : noms du wiki avec guillemets résolus
             Expect(WikiRecipes.ResolveItem("AAMG \"Disperse\"") == ModContent.ItemType<Content.Items.Weapons.Ranged.AAMGDisperse>()
                 && WikiRecipes.ResolveItem("HPST \"Malign\"") == ModContent.ItemType<Content.Items.Weapons.Magic.HPSTMalign>()

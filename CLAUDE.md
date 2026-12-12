@@ -14,7 +14,7 @@ spécification ; le code de Calamity est le point de départ.
 | `fandom_sprites/` | ~8500 médias. **Les `.png`/`.gif` sont en réalité du WebP** : passer par `tools/import_sprite.py` |
 | `OtherMods/` | Sources d'autres mods utiles au développement (ignoré par git, jamais compilé ni empaqueté) |
 | `OtherMods/CalamityModPublic/` | Source de Calamity, même version que la DLL de `lib/` (chemin : `CALAMITY` de `tools/wiki_index.py`) |
-| `lib/CalamityMod.dll` | Extraite du `.tmod` du Workshop (`tools/extract_calamity_dll.py`), référencée par le `.csproj` |
+| `lib/CalamityMod.dll` | Extraite du `.tmod` du Workshop (`tools/extract_calamity_dll.py`), référencée par le `.csproj` ; de même `lib/SubworldLibrary.dll` (dimensions, `Content/Subworlds/`) |
 
 Couverture vérifiée le 2026-10-20 avec l'API du wiki (19 082 pages) : tout est présent sauf `Moai.jpg` (sans fichier).
 Les 3 images au nom entre guillemets (`AAMG "Disperse"`...) sont dans `fandom_sprites/` avec des guillemets pleine
@@ -29,6 +29,7 @@ dotnet build CalamityFandom.csproj              # compile + empaquette Mods/Cala
 python tools/wiki_index.py                      # régénère data/wiki_index.json et reports/*.md
 python tools/import_sprite.py "Nom.png" Content/.../Nom.png [--strip] [--scale 2]
 python tools/extract_calamity_dll.py            # après une mise à jour de Calamity sur le Workshop
+python tools/extract_calamity_dll.py --mod SubworldLibrary   # DLL de SubworldLibrary (dimensions) -> lib/
 python tools/fetch_missing_pages.py             # (re)télécharge fandom_dump_extra/ depuis l'API Fandom
 python tools/gen_localization.py                # glossary.json -> textes de Calamity réécrits
 python tools/gen_stats.py                       # infobox -> WikiData/stats.json (stats appliquées en jeu)
@@ -37,6 +38,7 @@ python tools/gen_element_pages.py               # code des éléments -> pages d
 python tools/gen_sprites.py                     # sprites du wiki -> Assets/Overrides/Generated/ (renommés ; Full Fandom)
 python tools/gen_trophies.py                    # masques et trophées des boss du mod -> Assets/WikiTrophies/ + textes
 python tools/gen_banners.py                     # bannières des ennemis du mod -> Assets/WikiBanners/ + textes
+python tools/gen_void_assets.py                 # textures de The Void (Cave Entrance, Pale Moss) -> Assets/TheVoid/
 python tools/calamity_renames.py                # objets renommés par Calamity depuis 2022 (historique git)
 python tools/apply_modes.py                     # stats « Full Fandom seulement » -> {{mode}} sur les pages (à la main)
 python tools/test_modes.py                      # tests de {{mode}} dans les générateurs (lancé par build_data.py)
