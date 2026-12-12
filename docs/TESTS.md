@@ -2684,6 +2684,16 @@ Lot du 04/12 (114) : Flame Cube, Exo Box, Plague Station
       minerai de cet évil, bord de nuages, maison avec porte, table, chaise et coffre verrouillé (clé de biome) contenant
       Vampire Knives / Scourge of the Corruptor ; un monde neuf en évil aléatoire n'en a pas
 
+## 219. Lot du 12/12 (6) : Bloody Corn Maze
+
+`/wikicornmaze` (donne la position de la porte du grand silo)
+
+- [ ] Côté Jungle : herbe rouge couverte de Blood Corn (casser une tige donne parfois une Carnal Corn ; elles
+      repoussent) ; silos de fer avec foin et coffre, parfois une grange de chair ; seuls Province Pilferer et Perforator
+      Cyst apparaissent ; musique de la Crimson
+- [ ] Le grand silo se grimpe par la porte ; son puits descend au Judgement Hall (4 coffres avec une Fleshy Geode, un
+      Ravager éteint) ; y entrer en creusant ou à la Rod of Discord : le joueur rougit puis explose en sang
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (12/12) **Profaned Desert** : d'après le wiki, perdre contre Providence change le monde entier en Torrefied Tephra

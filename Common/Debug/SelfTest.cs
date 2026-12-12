@@ -144,6 +144,93 @@ namespace CalamityFandom.Common.Debug
         /// <summary>Vérifications ajoutées par d'autres systèmes (recettes, éléments...).</summary>
         public static readonly List<Action<SelfTest>> ExtraChecks = new();
 
+        /// <summary>Remplit un sol de terre sur toute la largeur, pose le Bloody Corn Maze, compte ses structures et cherche un
+        /// chemin (cases non solides) de la porte du grand silo au Judgement Hall ; efface tout.</summary>
+        private static bool CornMazeCheck(out string report)
+        {
+            double surface = Main.worldSurface;
+            int dungeonX = Main.dungeonX, y0 = 300, y1 = 720;
+            var sys = Content.Biomes.CornMazeSystem.Instance;
+            try
+            {
+                Main.worldSurface = 450;
+                Main.dungeonX = 200;
+                for (int x = 40; x < Main.maxTilesX - 40; x++)
+                    for (int y = y0; y < y1; y++)
+                    {
+                        Tile t = Main.tile[x, y];
+                        t.HasTile = true;
+                        t.TileType = y == y0 ? TileID.Grass : y < 330 ? TileID.Dirt : TileID.Stone;
+                    }
+                if (!sys.Generate(Main.rand))
+                {
+                    report = "pas de place";
+                    return false;
+                }
+                int corn = ModContent.TileType<Content.Biomes.BloodCornTile>(), ravager = ModContent.TileType<Content.Biomes.DeactivatedRavagerTile>();
+                int stalks = 0, ravagers = 0, hay = 0, iron = 0;
+                for (int x = sys.X0 - 5; x <= sys.X1 + 5; x++)
+                    for (int y = 150; y < y1; y++)
+                    {
+                        Tile t = Main.tile[x, y];
+                        if (!t.HasTile) continue;
+                        if (t.TileType == corn && t.TileFrameY == 0) stalks++;
+                        else if (t.TileType == ravager) ravagers++;
+                        else if (t.TileType == TileID.HayBlock) hay++;
+                        else if (t.TileType == TileID.IronBrick) iron++;
+                    }
+                int geode = ModContent.Find<ModItem>("CalamityMod/FleshyGeode").Type;
+                var chests = Main.chest.Where(c => c != null && (c.x >= sys.X0 - 5 && c.x <= sys.X1 + 5 || sys.Hall.Contains(c.x, c.y))).ToList();
+                int hallChests = chests.Count(c => sys.Hall.Contains(c.x, c.y) && c.item[0].type == geode);
+                // Chemin de la porte au Judgement Hall
+                var seen = new HashSet<Point>();
+                var queue = new Queue<Point>();
+                Point start = sys.Door.Center, goal = sys.Hall.Center;
+                queue.Enqueue(start);
+                seen.Add(start);
+                bool reached = false;
+                while (queue.Count > 0 && !reached && seen.Count < 400000)
+                {
+                    Point p = queue.Dequeue();
+                    foreach (Point d in new[] { new Point(1, 0), new Point(-1, 0), new Point(0, 1), new Point(0, -1) })
+                    {
+                        Point n = new(p.X + d.X, p.Y + d.Y);
+                        if (seen.Contains(n) || n.X < Math.Min(sys.X0, sys.Hall.X) - 10 || n.X > Math.Max(sys.X1, sys.Hall.Right) + 10 || n.Y < 150 || n.Y >= y1)
+                            continue;
+                        Tile t = Main.tile[n.X, n.Y];
+                        if (t.HasTile && Main.tileSolid[t.TileType] && !Main.tileSolidTop[t.TileType])
+                            continue;
+                        if (sys.Hall.Contains(n) && n.Y > sys.Hall.Y + 3)
+                            reached = true;
+                        seen.Add(n);
+                        queue.Enqueue(n);
+                    }
+                }
+                Point siloMid = sys.Silo.Center;
+                bool guard = sys.Protected(siloMid.X, siloMid.Y) && !sys.Protected(start.X, start.Y) && sys.Door.Intersects(new Rectangle(sys.Silo.X - 1, sys.Silo.Y, sys.Silo.Width + 2, sys.Silo.Height));
+                report = $"{sys.X1 - sys.X0 + 1} cases de large, {stalks} Blood Corn, {hay} foin, {iron} briques de fer, {chests.Count} coffres dont "
+                    + $"{hallChests} au Judgement Hall [{string.Join(" ", chests.Where(c => c.y > sys.Hall.Y - 5).Select(c => $"{c.x - sys.Hall.X},{c.y - sys.Hall.Y}:{c.item[0].type}"))}], Ravager {ravagers}, porte → Hall {reached}, garde {guard}";
+                return stalks > 60 && hay > 0 && iron > 100 && chests.Count >= 5 && hallChests == 4 && ravagers == 1 && reached && guard;
+            }
+            catch (Exception e)
+            {
+                report = "en erreur : " + e;
+                return false;
+            }
+            finally
+            {
+                for (int i = 0; i < Main.chest.Length; i++)
+                    if (Main.chest[i] != null && Main.chest[i].y >= 100 && Main.chest[i].y < y1 + 10)
+                        Main.chest[i] = null;
+                for (int x = 0; x < Main.maxTilesX; x++)
+                    for (int y = 100; y < y1 + 10; y++)
+                        Main.tile[x, y].ClearEverything();
+                sys.ClearWorld();
+                Main.worldSurface = surface;
+                Main.dungeonX = dungeonX;
+            }
+        }
+
         /// <summary>Pose une Evil Island dans la grille vide, vérifie ses blocs, sa porte et son coffre verrouillé, puis efface.</summary>
         private static bool EvilIslandCheck(bool crimson, out string report)
         {
@@ -798,6 +885,9 @@ namespace CalamityFandom.Common.Debug
             // Plagued Jungle / Tarragon Remains (12/12) : taches posées dans une Jungle de test
             Expect(JunglePatchCheck(out string patchReport), "Biomes de la Jungle : " + patchReport);
             Report("Biomes de la Jungle : " + patchReport);
+            // Bloody Corn Maze (12/12) : sol de test, structures, chemin de la porte au Judgement Hall
+            Expect(CornMazeCheck(out string mazeReport), "Bloody Corn Maze : " + mazeReport);
+            Report("Bloody Corn Maze : " + mazeReport);
             // Evil Island (12/12) : les deux îles, coffre verrouillé et arme
             foreach (bool crimson in new[] { true, false })
             {

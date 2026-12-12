@@ -6732,3 +6732,29 @@ Page Caelus (addon « Deimos, the Starborn Princess »), entrée par le Q.C.S.T.
 - [choix] Dans les deux modes ; mondes existants : pas d'île (on ne sait plus si l'évil était aléatoire ;
   `/wikiisland` en pose une pour tester). Île de 56 × 18 cases, 6 veines de minerai, maison de 13 × 8, entre 110 cases
   sous le haut du monde et 45 % de la surface.
+
+### Bloody Corn Maze (12/12, `Content/Biomes/BloodyCornMaze.cs`)
+
+- Posé une fois dans le monde principal après Golem (aussi au chargement d'un monde où il l'est), avec la phrase de la
+  page. `/wikicornmaze` le pose pour tester. [choix] Dans les deux modes.
+- [choix] Emplacement : tiers extérieur du côté de la Jungle (côté opposé au Dungeon), à 380 cases du bord ; largeur =
+  largeur du monde / 14 (260 à 600). Zone refusée si elle a plus de 15 murs de maison ou un coffre, un lit ou un panneau
+  au-dessus du sol (constructions du joueur) ; 40 essais, sinon pas de biome.
+- [choix] Sol : plus rien au-dessus (arbres, plantes, murs), herbe de la Crimson, terre sur 5 cases, pierre/boue/sable
+  → Crimstone sur 30 cases (le biome compte donc aussi comme Crimson). Blood Corn sur 60 % des cases d'herbe.
+- Blood Corn (`Plants.txt`) : tige 1 × 3 (sprite du wiki), cassée par toute attaque ; [choix] Carnal Corn 1 fois sur 5 ;
+  repousse sur l'herbe de la Crimson du biome (1 chance sur 30 par mise à jour aléatoire).
+- [choix] Silos : largeur / 90 (au moins 2), 10 × 24, briques de fer, toit de briques de plomb, foin, plateforme de
+  Shadewood, chaînes, table et chaise de chair, un coffre de Shadewood (barres de fer ou de plomb 5-12, Healing Potion
+  2-5, Hay 20-50, 1-3 or, Carnal Corn 2-5). Granges : 0 à 2, 18 × 9, Flesh Block, mur de chair, sol de Stone Slab, lit,
+  table, bougie et chaise de chair, un coffre une fois sur deux. Pas de Flesh Prison (n'existe pas dans Terraria).
+- [choix] Grand silo au bout extérieur : 14 × 70, murs doubles, plateformes en quinconce toutes les 7 lignes, chaîne au
+  milieu, porte au ras du sol côté biome ; un puits de 4 cases (chaîne) descend jusqu'au Judgement Hall, à 70 cases sous le
+  sol (au moins 40 sous la surface) : salle de 70 × 22 en chair, sol de Stone Slab, 4 coffres (Fleshy Geode, 2-4 Rage /
+  Wrath / Lifeforce Potion, 4-8 Greater Healing Potion, 5-12 or, 5-10 Carnal Corn), tables et bougies de chair.
+- Entrée interdite : l'intérieur du grand silo, du puits et du Hall est protégé ; un joueur qui y est sans être passé
+  par la porte rougit puis, [choix] au bout de 3 s, explose en sang (« X exploded into blood. »). Ressortir efface
+  le passage par la porte.
+- [choix] Ravager désactivé : décor indestructible qui dessine le corps du Ravager de Calamity, assombri ; pas de combat.
+- Ennemis : la liste d'apparition est vidée dans le biome (surface) ; [choix] Province Pilferer (poids 0,25) et
+  Perforator Cyst (0,15, un seul à la fois). Musique : celle de la Crimson.

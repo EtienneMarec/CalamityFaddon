@@ -12045,6 +12045,23 @@ Genesis: {
 }
 
 Biomes: {
+	PlaguedJungleBiome: {
+		DisplayName: Plagued Jungle
+		TownNPCDialogueName: the Plagued Jungle
+	}
+
+	TarragonRemainsBiome: {
+		DisplayName: Tarragon Remains
+		Bestiary: Fossilized tree bark is bursting through the jungle's mud
+		TownNPCDialogueName: the Tarragon Remains
+	}
+
+	BloodyCornMazeBiome: {
+		DisplayName: Bloody Corn Maze
+		Bestiary: One must wonder why the farmers left in such a hurry...
+		TownNPCDialogueName: the Bloody Corn Maze
+	}
+
 	SkyAbyssLowerBiome: {
 		DisplayName: Sky Abyss (Lower Layer)
 		TownNPCDialogueName: Sky Abyss
@@ -12127,6 +12144,7 @@ Scrolls: {
 }
 
 Tiles: {
+	DeactivatedRavagerTile.MapEntry: Deactivated Ravager
 	CaveEntranceTile.MapEntry: Cave Entrance
 	ForgottenChestTile: {
 		MapEntry0: Forgotten Chest
@@ -12659,6 +12677,7 @@ Keybinds: {
 	ElysianGuard.DisplayName: Elysian Gar
 }
 
+CornMaze.Explode: "{0} exploded into blood."
 Subworlds: {
 	TheExosphere.DisplayName: The Exosphere
 	Caelus.DisplayName: Caelus
