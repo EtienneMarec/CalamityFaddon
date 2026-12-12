@@ -225,20 +225,6 @@ namespace CalamityFandom.Content.Subworlds.TheVoid
 
     public class VoidPlayer : ModPlayer
     {
-        public override void Load() => On_Player.Spawn += OnSpawn;
-
-        /// <summary>Magic Mirror et améliorations (rappel) dans The Void : on sort de la dimension.</summary>
-        private static void OnSpawn(On_Player.orig_Spawn orig, Player self, PlayerSpawnContext context)
-        {
-            if (context == PlayerSpawnContext.RecallFromItem && TheVoid.Active && self.whoAmI == Main.myPlayer)
-            {
-                VoidSystem.ReturnToEntrance = false;
-                SubworldSystem.Exit();
-                return;
-            }
-            orig(self, context);
-        }
-
         public override void OnEnterWorld()
         {
             if (!VoidSystem.ReturnToEntrance || SubworldSystem.AnyActive())

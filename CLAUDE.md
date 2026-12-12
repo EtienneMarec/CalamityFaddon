@@ -39,6 +39,7 @@ python tools/gen_sprites.py                     # sprites du wiki -> Assets/Over
 python tools/gen_trophies.py                    # masques et trophées des boss du mod -> Assets/WikiTrophies/ + textes
 python tools/gen_banners.py                     # bannières des ennemis du mod -> Assets/WikiBanners/ + textes
 python tools/gen_void_assets.py                 # textures de The Void (Cave Entrance, Pale Moss) -> Assets/TheVoid/
+python tools/gen_caelus_assets.py               # sprites du Q.C.S.T.T. et de ses pièces (provisoires) -> Assets/Caelus/
 python tools/calamity_renames.py                # objets renommés par Calamity depuis 2022 (historique git)
 python tools/apply_modes.py                     # stats « Full Fandom seulement » -> {{mode}} sur les pages (à la main)
 python tools/test_modes.py                      # tests de {{mode}} dans les générateurs (lancé par build_data.py)

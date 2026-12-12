@@ -39,22 +39,9 @@ namespace CalamityFandom.Content.Subworlds.TheVoid
         public override void OnEnter() => SubworldSystem.hideUnderworld = true;
         public override void OnExit() => SubworldSystem.hideUnderworld = false;
 
-        /// <summary>Avancement du monde principal (Hardmode, boss vaincus) : utile aux apparitions de The pure dark.</summary>
-        public override void CopyMainWorldData()
-        {
-            SubworldSystem.CopyWorldData("hardMode", Main.hardMode);
-            SubworldSystem.CopyWorldData("downedBoss3", NPC.downedBoss3);
-            SubworldSystem.CopyWorldData("downedPlantBoss", NPC.downedPlantBoss);
-            SubworldSystem.CopyWorldData("downedMoonlord", NPC.downedMoonlord);
-        }
-
-        public override void ReadCopiedMainWorldData()
-        {
-            Main.hardMode = SubworldSystem.ReadCopiedWorldData<bool>("hardMode");
-            NPC.downedBoss3 = SubworldSystem.ReadCopiedWorldData<bool>("downedBoss3");
-            NPC.downedPlantBoss = SubworldSystem.ReadCopiedWorldData<bool>("downedPlantBoss");
-            NPC.downedMoonlord = SubworldSystem.ReadCopiedWorldData<bool>("downedMoonlord");
-        }
+        /// <summary>Avancement du monde principal (SubworldProgress) : utile aux apparitions de The pure dark.</summary>
+        public override void CopyMainWorldData() => SubworldProgress.Copy();
+        public override void ReadCopiedMainWorldData() => SubworldProgress.Read();
 
         public static bool Active => SubworldSystem.IsActive<TheVoid>();
 

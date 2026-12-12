@@ -1,5 +1,5 @@
 {
-  "_doc": "Substitutions appliquées aux textes de Calamity par tools/gen_localization.py. 'renames' : noms propres renommés par le wiki (vérifiés page par page, source : reports/renames.md). 'terms' : vocabulaire du wiki, appliqué mot entier en respectant la casse (minuscule, Capitale, MAJUSCULES). Un nom officiel qui a encore sa propre page de contenu sur le wiki n'est jamais modifié (ex. Hide of Astrum Deus, Uelibloom Brick). 'keep' : expressions laissées telles quelles (idiomes). 'aliases' : noms utilisés par les recettes du wiki -> nom de l'objet en jeu, quand la redirection du wiki ne suffit pas.",
+  "_doc": "Substitutions appliquées aux textes de Calamity par tools/gen_localization.py. 'renames' : noms propres renommés par le wiki (vérifiés page par page, source : reports/renames.md). 'terms' : vocabulaire du wiki, appliqué mot entier en respectant la casse (minuscule, Capitale, MAJUSCULES). Un nom officiel qui a encore sa propre page de contenu sur le wiki n'est jamais modifié (ex. Hide of Astrum Deus, Uelibloom Brick). 'keep' : expressions laissées telles quelles (idiomes). 'aliases' : noms utilisés par les recettes du wiki -> nom de l'objet en jeu, quand la redirection du wiki ne suffit pas. 'noRedirect' : noms dont la redirection du wiki mène à un autre objet (tools/gen_recipes.py ne la suit pas).",
   "renames": {
     "Scoria Bar": "Abyss Bar",
     "Scoria Ore": "Abyss Ore",
@@ -117,5 +117,6 @@
   "lastStanding": {
     "_doc": "Pages de boss en plusieurs PNJ (npcAliases) dont le butin tombe sur le dernier tué, comme dans le jeu (tools/gen_loot.py -> WikiLoot).",
     "pages": ["The Twins", "Leviathan and Anahita"]
-  }
+  },
+  "noRedirect": ["Q.C.S.T.T. Blueprint (Exosphere Transporter)", "Q.C.S.T.T. Blueprint (Apocalyptic Slime Statue)", "Mana Blueprint"]
 }

@@ -1,4 +1,44 @@
 Items: {
+	QCSTT: {
+		DisplayName: Q.C.S.T.T.
+		Tooltip: Cannot be sold, trashed, or decrafted
+	}
+
+	BygoneChassis: {
+		DisplayName: Bygone Chassis
+		Tooltip: ""
+	}
+
+	ManaScreenUnit: {
+		DisplayName: Mana Screen Unit
+		Tooltip: ""
+	}
+
+	QCSTTCoolingUnit: {
+		DisplayName: Q.C.S.T.T. Cooling Unit
+		Tooltip: ""
+	}
+
+	QCSTTManaDataReclaimer: {
+		DisplayName: Q.C.S.T.T. Mana Data Reclaimer
+		Tooltip: ""
+	}
+
+	QCSTTManaSupplyReclaimer: {
+		DisplayName: Q.C.S.T.T. Mana Supply Reclaimer
+		Tooltip: ""
+	}
+
+	QCSTTPowerSupply: {
+		DisplayName: Q.C.S.T.T. Power Supply
+		Tooltip: ""
+	}
+
+	QCSTTProcessorReclaimer: {
+		DisplayName: Q.C.S.T.T. Processor Reclaimer
+		Tooltip: ""
+	}
+
 	CaveEntranceItem: {
 		DisplayName: Cave Entrance
 		Tooltip: Right click the placed entrance to travel to and from The Void
@@ -12620,5 +12660,6 @@ Keybinds: {
 }
 
 Subworlds: {
+	Caelus.DisplayName: Caelus
 	TheVoid.DisplayName: The Void
 }

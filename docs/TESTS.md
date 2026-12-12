@@ -2644,6 +2644,19 @@ Lot du 04/12 (114) : Flame Cube, Exo Box, Plague Station
       l'attire à toute vitesse vers ce bloc ; une torche en main en vue directe : il rugit et poursuit ; 1000 au contact,
       aucun debuff ne prend ; bannière
 
+## 215. Lot du 12/12 (2) : Caelus et le Q.C.S.T.T.
+
+`/wikigive Q.C.S.T.T., Bygone Chassis, Mana Screen Unit, Q.C.S.T.T. Power Supply` ; dans Caelus : `/wikicaelus structures 10`
+
+- [ ] Un ennemi Wulfrum de Calamity lâche parfois une pièce ; le Q.C.S.T.T. se fabrique à l'Iron Anvil avec les sept
+      pièces (et rien d'autre ne le fabrique) ; utilisé, il ouvre Caelus (génération), utilisé dans Caelus il ramène
+- [ ] Caelus : ciel vide plein de structures flottantes (astéroïdes de minerai, îles de nuages et de terre, glace,
+      Hellstone et lave, ruines dorées avec coffre, ruine d'Aetherium sur du shimmer, laboratoires de Draedon, amas de
+      mana, bassins) ; gravité faible ; un objet lâché reste en l'air ; tomber tout en bas ou le Magic Mirror ramène au
+      monde principal ; en revenant, de nouvelles structures sont apparues
+- [ ] Ennemis : Harpy, Cosmic Elemental, Meteor Head, Wulfrum Amplifier (et ceux du Hardmode si le monde y est) ; à la
+      pêche, des Enchanted Starfish
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (11/12) **Nightmare Mode** (addon inventé « Tranquility Mod ») : deux objets inventés à bandeau « old content »

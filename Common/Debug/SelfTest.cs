@@ -1,6 +1,7 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.Linq;
+using Microsoft.Xna.Framework;
 using CalamityFandom.Common.Config;
 using CalamityFandom.Common.Elements;
 using CalamityFandom.Common.Modes;
@@ -142,6 +143,70 @@ namespace CalamityFandom.Common.Debug
 
         /// <summary>Vérifications ajoutées par d'autres systèmes (recettes, éléments...).</summary>
         public static readonly List<Action<SelfTest>> ExtraChecks = new();
+
+        /// <summary>Génère Caelus dans Main.tile (comme The Void), compte les blocs, coffres et liquides, écrit un aperçu
+        /// tModLoader/caelus_preview.ppm, puis efface tout.</summary>
+        private static bool CaelusGenCheck(out string report)
+        {
+            const int W = Content.Subworlds.Caelus.Caelus.W, H = Content.Subworlds.Caelus.Caelus.H;
+            double surface = Main.worldSurface, rock = Main.rockLayer;
+            int sx = Main.spawnTileX, sy = Main.spawnTileY;
+            try
+            {
+                if (Main.tile.Width < W || Main.tile.Height < H)
+                {
+                    report = "non testée (grille trop petite)";
+                    return true;
+                }
+                var watch = System.Diagnostics.Stopwatch.StartNew();
+                Content.Subworlds.Caelus.CaelusGen.Generate(new Terraria.WorldBuilding.GenerationProgress());
+                int more = Content.Subworlds.Caelus.CaelusGen.AddStructures(new Terraria.Utilities.UnifiedRandom(1), 10);
+                long ms = watch.ElapsedMilliseconds;
+                int solid = 0, liquid = 0;
+                var kinds = new HashSet<int>();
+                for (int x = 0; x < W; x++)
+                    for (int y = 0; y < H; y++)
+                    {
+                        Tile t = Main.tile[x, y];
+                        if (t.HasTile) { solid++; kinds.Add(t.TileType); }
+                        if (t.LiquidAmount > 0) liquid++;
+                    }
+                int chests = Main.chest.Count(c => c != null && c.x < W && c.y < H);
+                bool spawnFloor = Main.tile[Main.spawnTileX, Main.spawnTileY].HasTile;
+                using (var f = new System.IO.FileStream(System.IO.Path.Combine(Main.SavePath, "caelus_preview.ppm"), System.IO.FileMode.Create))
+                {
+                    byte[] header = System.Text.Encoding.ASCII.GetBytes($"P6 {W / 2} {H / 2} 255\n");
+                    f.Write(header, 0, header.Length);
+                    for (int y = 0; y < H; y += 2)
+                        for (int x = 0; x < W; x += 2)
+                        {
+                            Tile t = Main.tile[x, y];
+                            Color c = t.HasTile ? Main.hslToRgb(t.TileType * 0.137f % 1f, 0.55f, 0.55f)
+                                : t.LiquidAmount > 0 ? new Color(40, 80, 200) : t.WallType > 0 ? new Color(50, 50, 60) : new Color(12, 14, 30);
+                            f.WriteByte(c.R); f.WriteByte(c.G); f.WriteByte(c.B);
+                        }
+                }
+                report = $"en {ms} ms : {solid} blocs de {kinds.Count} sortes, {liquid} cases de liquide, {chests} coffres, +{more} structures à l'entrée, sol d'arrivée {spawnFloor}";
+                return solid > 30000 && kinds.Count >= 15 && chests >= 3 && more > 0 && spawnFloor;
+            }
+            catch (Exception e)
+            {
+                report = "en erreur : " + e;
+                return false;
+            }
+            finally
+            {
+                for (int x = 0; x < W; x++)
+                    for (int y = 0; y < H; y++)
+                        Main.tile[x, y].ClearEverything();
+                for (int i = 0; i < Main.maxChests; i++)
+                    Main.chest[i] = null;
+                Main.worldSurface = surface;
+                Main.rockLayer = rock;
+                Main.spawnTileX = sx;
+                Main.spawnTileY = sy;
+            }
+        }
 
         /// <summary>Génère The Void dans Main.tile (le serveur de test n'a pas de monde ; la grille est allouée à la taille
         /// maximale), vérifie qu'un chemin libre relie l'arrivée au Nest, compte les zones, puis efface tout.</summary>
@@ -554,6 +619,19 @@ namespace CalamityFandom.Common.Debug
                 "Secretary : bannière, 5 000 000 PV, immunisée à tout, queue à 100 de contact");
             Expect(VoidGenCheck(out string voidReport), "The Void : génération " + voidReport);
             Report("The Void : génération " + voidReport);
+            // Caelus (12/12) : dimension, Q.C.S.T.T. fabricable (pièces créées), pièces lâchées par les Wulfrum
+            int qcstt = ModContent.ItemType<Content.Subworlds.Caelus.QCSTT>();
+            var wulfrumRates = new List<DropRateInfo>();
+            if (ModContent.TryFind<ModNPC>("CalamityMod/WulfrumDrone", out var drone))
+                foreach (var r in Main.ItemDropsDB.GetRulesForNPCID(drone.Type, false))
+                    r.ReportDroprates(wulfrumRates, new DropRateInfoChainFeed(1f));
+            Expect(SubworldLibrary.SubworldSystem.GetIndex<Content.Subworlds.Caelus.Caelus>() >= 0
+                && Main.recipe.Take(Recipe.numRecipes).Count(r => r.createItem.type == qcstt && !r.Disabled) == 1
+                && Content.Subworlds.Caelus.QCSTTPart.Parts.All(n => WikiRecipes.ResolveItem(n) > 0)
+                && wulfrumRates.Any(d => d.itemId == WikiRecipes.ResolveItem("Bygone Chassis")),
+                "Caelus : dimension, Q.C.S.T.T. fabricable, 7 pièces, lâchées par le Wulfrum Drone");
+            Expect(CaelusGenCheck(out string caelusReport), "Caelus : génération " + caelusReport);
+            Report("Caelus : génération " + caelusReport);
             // Armes « Mindustry » (11/12) : noms du wiki avec guillemets résolus
             Expect(WikiRecipes.ResolveItem("AAMG \"Disperse\"") == ModContent.ItemType<Content.Items.Weapons.Ranged.AAMGDisperse>()
                 && WikiRecipes.ResolveItem("HPST \"Malign\"") == ModContent.ItemType<Content.Items.Weapons.Magic.HPSTMalign>()

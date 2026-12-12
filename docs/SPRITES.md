@@ -27,6 +27,11 @@ Mise à jour : 31/10.
 - [ ] **Bellwings (portées)** — pas d'image « (equipped) » sur le wiki : invisibles une fois portées. Attendu : planche
       verticale de 4 images (battement), comme les ailes de Terraria. Fichier : `wiki_sprites_custom/Bellwings (equipped).png`
 
+- [ ] **Pièces du Q.C.S.T.T.** (12/12, Caelus) — provisoires 24×24 de Claude (`tools/gen_caelus_assets.py`, couleurs du
+      Q.C.S.T.T.) : Mana Screen Unit, Q.C.S.T.T. Cooling Unit, Q.C.S.T.T. Mana Data Reclaimer, Q.C.S.T.T. Mana Supply
+      Reclaimer, Q.C.S.T.T. Power Supply, Q.C.S.T.T. Processor Reclaimer. Attendu : matériaux ~24×24, pièces de machine
+      sombres à reflets violets. Fichiers : `wiki_sprites_custom/<titre>.png`, puis `python tools/gen_caelus_assets.py`
+
 ### Projectiles sans image sur le wiki (en poussière pour l'instant)
 
 Rendus avec des particules : jouables tels quels, mais un sprite serait plus lisible.

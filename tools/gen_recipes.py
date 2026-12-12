@@ -71,7 +71,10 @@ def redirect_aliases(names):
     norm = lambda t: re.sub(r"\s+", " ", t.replace("_", " ")).strip().lower()
     redirects = {norm(p["title"]): p["target"].split("#")[0].strip() for p in index.values() if p["kind"] == "redirect"}
     aliases = {}
-    for name in sorted(names):
+    # Noms dont la redirection mène à un autre objet (12/12 : les Blueprints du Q.C.S.T.T. redirigent vers le Q.C.S.T.T. :
+    # suivre la redirection en ferait des recettes du Q.C.S.T.T.) : glossary.json -> noRedirect
+    no_redirect = set(json.load(open(os.path.join(ROOT, "tools", "glossary.json"), encoding="utf-8")).get("noRedirect", []))
+    for name in sorted(names - no_redirect):
         target, hops = name, 0
         while norm(target) in redirects and hops < 4:
             target = redirects[norm(target)]

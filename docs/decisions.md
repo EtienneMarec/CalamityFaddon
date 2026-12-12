@@ -6613,7 +6613,7 @@ généré), Glowflies et Chasm Beast (ennemis générés).
   lampes, lanternes, candélabres, lustres, feux de camp, cheminées, lampadaires, guirlandes ; meubles lumineux des mods :
   leur propre réaction au fil) ; [choix] un bloc lumineux est cassé et rend son objet.
 - Lave et shimmer durcissent aussitôt (obsidienne, Aetherium), dans un rayon de 70 × 50 cases autour des joueurs.
-- Magic Mirror et ses améliorations : on sort de The Void (au point d'apparition du monde) ; [choix] la Recall Potion
+- Magic Mirror et ses améliorations : on sort de The Void (règle commune aux dimensions, `Content/Subworlds/SubworldShared.cs`) (au point d'apparition du monde) ; [choix] la Recall Potion
   aussi (même effet de rappel). L'Escape Rope n'existe pas dans le jeu : rien.
 - Faune (rien d'autre n'y apparaît) : Glowflies dans l'Overgrowth, Chasm Beast dans les Cliffs ; The pure dark : Angry
   Bones (PV × 4), Skeleton Archer, et après Plantera Skeleton Sniper / Commando (PV × 2), ou rarement des zombies avant
@@ -6638,3 +6638,49 @@ Ver de The Void : 5 000 000 PV partagés (toutes difficultés), défense 45, 20 
   lumière vive sur le joueur. Ne disparaît pas tant qu'on est dans The Void.
 - [choix] Apparition : 1,5 % des tentatives d'apparition dans The Void (5 % dans The pure dark, « highest spawn rate »),
   jamais dans le Nest, un seul à la fois.
+
+### Caelus (12/12, `Content/Subworlds/Caelus/`)
+
+Page Caelus (addon « Deimos, the Starborn Princess »), entrée par le Q.C.S.T.T.
+
+- Monde vide (le ciel), 2100 × 900 cases, en plein jour ; [choix] île de nuages d'arrivée au centre, en haut ;
+  140 structures à la création, 10 de plus à chaque entrée (« various structures will be spawned in empty spaces ») dans
+  un espace vide de 100 × 70 cases, de sortes débloquées par l'avancement du monde principal (« new structures being able
+  to generate as you progress »). Générée une fois, jamais regénérée.
+- [choix] Sortes de structures (d'après « From terrain » et ses conditions) : astéroïdes de pierre (minerais de Terraria
+  pré-Hardmode, démonite / crimtane, météorite, gemmes, parfois un Life Crystal) ; îles de nuages (Cloud, cœur de Rain ou
+  Snow Cloud, mur de nuage, parfois une mare) ; îles de terre ou de boue gazonnées ; blocs de glace ; Hellstone autour
+  d'une poche de lave ; ruines de Gold / Platinum Brick (coffre) ; ruine d'Aetherium sur un bassin de shimmer ;
+  laboratoires de Draedon (blocs et murs de laboratoire de Calamity, Endoplate sur le toit, coffre) ; amas de
+  Compressed Mana dans une coquille d'Endoplate ; bassins d'eau, de lave, de shimmer. Débloqués ensuite : Aerialite (Hive
+  Mind / Perforators), Arsenic (Skeletron), Astral Ore dans l'Astral Stone et Cobalt / Palladium (Hardmode), Cryonic Ore
+  (Cryogen), Brimstone Slag et Charred Ore (un boss mécanique ; Charred Ore = Infernal Suevite), Mythril / Orichalcum
+  (un boss mécanique), Adamantite / Titanium (deux), Abyss Gravel et Scoria (Golem), Life Ore (Ravager), blocs de
+  fragments lunaires (Lunatic Cultist), Exodium et Luminite (Moon Lord). Rendplate : pas d'objet, absent.
+- [choix] Ce qui n'est pas un bloc (Mana Crystal, Life Crystal ; essences et Stardust en Hardmode ; Depth Cells, Lumenyl,
+  Tenebris après Calamitas ; Meld Blob après le Lunatic Cultist ; Bloodstone après Providence ; Darksun Fragment,
+  Endothermic Energy après le Devourer of Gods) est dans les coffres des ruines et laboratoires (5 piles : les trois
+  dernières étapes débloquées et deux au hasard), avec Meteorite Bar et Fallen Star.
+- Gravité du haut de la couche de l'espace (facteur 0,25) ; objets lâchés sans gravité (« items ... will stay in place »).
+  [technique] Les liquides et les blocs qui tombent ne sont pas figés.
+- Toucher le bas du monde (60 dernières lignes) ou un Magic Mirror : retour au monde principal.
+- Faune (rien d'autre n'y apparaît, [choix] poids relatifs) : Cosmic Elemental, Harpy, Meteor Head, Wulfrum Pylon (Wulfrum
+  Amplifier) ; Aero Slime (Hive Mind / Perforators) ; Astral Probe, Astral Slime, Aether Valkyrie, Shockstorm Shuttle,
+  Sunskater, Wyvern (Hardmode) ; Asura, les cinq Primordial Spawns, Side Mollusk (Moon Lord) ; Exo Obelisk (Exo Mechs).
+  Pas encore en jeu : Wulfrum Scouter, Rust Slime, Exo Scouter, Cosmilite Slime (addon), Primordial Rainbow Slime, La
+  Ruga d'après The Exosphere, le boss Aetherial Guardian, Olistene.
+- [choix] Pêche : une prise sur trois est une Enchanted Starfish ; après le Moon Lord, une sur six un Side Gar.
+- [technique] Pas encore : le soleil propre à Caelus (image « Caelus Sun »).
+
+### Q.C.S.T.T. et ses pièces (12/12, `Content/Subworlds/Caelus/CaelusRules.cs`)
+
+- Q.C.S.T.T. : utilisé, il ouvre Caelus ; utilisé dans une dimension du mod, il ramène au monde principal. Recette du
+  wiki (Iron Anvil). Sans valeur (« cannot be sold »), rareté Expert (-12). [choix] Pas encore posable ni améliorable
+  (plans « Blueprints » et interface non faits) ; ne pas pouvoir le jeter ni le décrafter n'est pas fait.
+- [choix] **Source des pièces** (le wiki n'en donne aucune : page Bygone Chassis vide, les cinq pièces redirigent vers
+  le Q.C.S.T.T., la Mana Screen Unit aussi) : les ennemis Wulfrum de Calamity (Drone, Gyrator, Hovercraft, Rover,
+  Amplifier) lâchent une des sept pièces au hasard une fois sur trois. Matériaux, pile de 9999, rareté bleue, 20 argent.
+  À valider.
+- [technique] Les pages « Q.C.S.T.T. Blueprint (...) » et « Mana Blueprint » redirigent vers le Q.C.S.T.T. : leurs
+  recettes devenaient des recettes du Q.C.S.T.T. `tools/glossary.json` → `noRedirect` : `gen_recipes.py` ne suit pas
+  leur redirection.
