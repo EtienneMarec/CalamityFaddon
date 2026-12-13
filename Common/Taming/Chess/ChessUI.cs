@@ -201,12 +201,17 @@ namespace CalamityFandom.Common.Taming.Chess
                 return;
             Texture2D pixel = TextureAssets.MagicPixel.Value;
             Rectangle panel = GetDimensions().ToRectangle();
-            sb.Draw(pixel, panel, new Color(10, 20, 45, 230));
+            sb.Draw(pixel, panel, PanelColor);
+            // Cadre vert comme le sprite de l'objet, bord du haut plus clair
+            Vector2 origin = BoardOrigin;
+            var frame = new Rectangle((int)origin.X - 4, (int)origin.Y - 4, Square * 8 + 8, Square * 8 + 8);
+            sb.Draw(pixel, frame, FrameColor);
+            sb.Draw(pixel, new Rectangle(frame.X, frame.Y, frame.Width, 4), EdgeColor);
 
             string title = s.Boss != null
                 ? Language.GetTextValue("Mods.CalamityFandom.Taming.Chess.Title", s.Boss, s.Solved, s.Needed)
                 : Language.GetTextValue("Mods.CalamityFandom.Taming.Chess.Practice");
-            Utils.DrawBorderString(sb, title, panel.TopLeft() + new Vector2(10, 6), Color.Cyan);
+            Utils.DrawBorderString(sb, title, panel.TopLeft() + new Vector2(10, 6), EdgeColor);
             string side = Language.GetTextValue("Mods.CalamityFandom.Taming.Chess." + (s.Player > 0 ? "White" : "Black"));
             string goal = Language.GetTextValue("Mods.CalamityFandom.Taming.Chess." + (s.MateInTwo ? "MateIn2" : "MateIn1"), side);
             Utils.DrawBorderString(sb, goal, panel.TopLeft() + new Vector2(10, 28), Color.White, 0.9f);
@@ -222,16 +227,16 @@ namespace CalamityFandom.Common.Taming.Chess
                 Vector2 pos = ScreenOf(sq);
                 var rect = new Rectangle((int)pos.X, (int)pos.Y, Square, Square);
                 bool light = (ChessPosition.File(sq) + ChessPosition.Rank(sq)) % 2 == 1;
-                Color color = light ? new Color(120, 200, 255, 210) : new Color(35, 85, 160, 210);
+                Color color = light ? LightSquare : DarkSquare;
                 if (s.Hint is ChessMove hint && (sq == hint.From || sq == hint.To))
-                    color = new Color(90, 220, 110, 230);
-                else if (sq == s.Selected)
                     color = new Color(255, 220, 90, 230);
+                else if (sq == s.Selected)
+                    color = new Color(EdgeColor.R, EdgeColor.G, EdgeColor.B, 200);
                 else if (sq == hovered)
                     color = Color.Lerp(color, Color.White, 0.25f);
                 sb.Draw(pixel, rect, color);
                 if (legalTargets.Contains(sq))
-                    sb.Draw(pixel, new Rectangle(rect.X + Square / 2 - 5, rect.Y + Square / 2 - 5, 10, 10), new Color(255, 230, 120, 220));
+                    sb.Draw(pixel, new Rectangle(rect.X + Square / 2 - 5, rect.Y + Square / 2 - 5, 10, 10), new Color(EdgeColor.R, EdgeColor.G, EdgeColor.B, 220));
                 DrawPiece(sb, s.Position.Board[sq], rect);
             }
             if (s.Status.Length > 0)
@@ -242,20 +247,26 @@ namespace CalamityFandom.Common.Taming.Chess
         }
 
         /// <summary>
-        /// Pièce provisoire : lettre (K Q R B N P) cerclée, blanche ou noire. TODO : sprites des pièces (docs/SPRITES.md).
+        /// Pièces de l'utilisateur (14/12) : des slimes, bleus pour les « blancs » et roses pour les « noirs » ([choix] le
+        /// rose pour le camp des adversaires, comme le Brain of Cthulhu), Assets/Chess/&lt;Pièce&gt;_B|P.png, centrées dans
+        /// la case à leur taille (28 à 32 px de large, 30 à 36 de haut).
         /// </summary>
+        private static readonly string[] PieceNames = { "Pawn", "Knight", "Bishop", "Rook", "Queen", "King" };
+
         private static void DrawPiece(SpriteBatch sb, int piece, Rectangle rect)
         {
             if (piece == 0)
                 return;
-            string letter = "PNBRQK"[System.Math.Abs(piece) - 1].ToString();
-            bool white = piece > 0;
-            var font = FontAssets.DeathText.Value;
-            Vector2 size = font.MeasureString(letter) * 0.55f;
-            Vector2 at = rect.Center.ToVector2() - size / 2f + new Vector2(0, 2);
-            Utils.DrawBorderStringFourWay(sb, font, letter, at.X, at.Y, white ? Color.White : new Color(25, 25, 35),
-                white ? new Color(25, 25, 35) : new Color(220, 220, 230), Vector2.Zero, 0.55f);
+            string path = "CalamityFandom/Assets/Chess/" + PieceNames[System.Math.Abs(piece) - 1] + (piece > 0 ? "_B" : "_P");
+            Texture2D tex = ModContent.Request<Texture2D>(path, ReLogic.Content.AssetRequestMode.ImmediateLoad).Value;
+            Vector2 at = rect.Center.ToVector2() - tex.Size() / 2f;
+            sb.Draw(tex, new Vector2((int)at.X, (int)at.Y), Color.White);
         }
+
+        /// <summary>[validé 14/12] Couleurs du sprite de l'objet (fait par l'utilisateur) : cases vert sombre et noires, cadre
+        /// vert, bord clair ; un peu transparentes (hologramme).</summary>
+        private static readonly Color LightSquare = new(27, 74, 19, 220), DarkSquare = new(0, 0, 0, 220),
+            FrameColor = new(28, 119, 33, 235), EdgeColor = new(122, 248, 92), PanelColor = new(4, 14, 4, 230);
     }
 
     /// <summary>Ouvre et ferme l'échiquier ; signale au serveur que le joueur joue (le boss attend la fin de la partie).</summary>

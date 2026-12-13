@@ -46,12 +46,11 @@ Mise à jour : 31/10.
 
 ### En jeu avec un provisoire (priorité)
 
-- [ ] **Holographic Chessboard** (Taming du Brain of Cthulhu et de XP-00 Hypnos) — provisoire 32×32 de Claude
-      (`Content/Items/Taming/HolographicChessboard.png`). Attendu : objet ~32×32, échiquier holographique.
-      Fichier : `wiki_sprites_custom/Holographic Chessboard.png`
-- [ ] **Pièces d'échecs du Holographic Chessboard** — dessinées comme des lettres (K Q R B N P). Attendu : planche de 6
-      colonnes (pion, cavalier, fou, tour, dame, roi) sur 2 lignes (blanc, noir), cases de 32×32, style hologramme.
-      Fichier : `wiki_sprites_custom/Holographic Chessboard (pieces).png` (le code est à brancher)
+- [x] **Holographic Chessboard** (Taming du Brain of Cthulhu et de XP-00 Hypnos) — sprite de l'utilisateur (14/12,
+      32×32, échiquier vert) dans `Content/Items/Taming/HolographicChessboard.png` et `wiki_sprites_custom/` ; le grand
+      échiquier de la partie reprend ses couleurs.
+- [x] **Pièces d'échecs du Holographic Chessboard** — slimes de l'utilisateur (14/12), bleus (`_B`, les « blancs ») et
+      roses (`_P`, les « noirs »), un fichier par pièce dans `Assets/Chess/<Pièce>_B|P.png` (28-32 × 30-36).
 - [ ] **The Food Chain (fouet en action)** — planche provisoire de Claude (`Content/Projectiles/Summon/TheFoodChainProj.png`,
       10 × 92 : manche 26 px, 3 maillons de 16 px, pointe 18 px, format de l'ExampleWhip). Attendu : même format,
       chaîne d'anneaux de calamar comme l'icône du wiki. Fichier : `wiki_sprites_custom/The Food Chain (whip).png`
@@ -141,7 +140,6 @@ section Taming. Fichiers : `wiki_sprites_custom/<Nom>.png`.
 | Microcell Cut : étoiles | Hallow Star vanilla | à garder (c'est l'image de la page) |
 | Glacial Crusher : icebergs | Ice Bomb de Cryogen | iceberg ~30×30 |
 | Profaned Energy Turret | ennemi Impious Immolator de Calamity | tourelle profanée |
-| Holographic Chessboard : pièces | lettres | voir partie 1 |
 | Outils de debug (mannequin, fiole, cadran, épée) | sprites vanilla | rien à faire |
 
 | Canopic Jar, Accursed Artifact (03/12, Calamity++) | Clay Pot teinté d'or, Forbidden Fragment teintée de violet | objets ~24×28 : `wiki_sprites_custom/Canopic Jar.png`, `Accursed Artifact.png` |

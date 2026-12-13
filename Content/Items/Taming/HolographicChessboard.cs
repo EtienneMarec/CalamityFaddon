@@ -11,7 +11,7 @@ namespace CalamityFandom.Content.Items.Taming
     /// Holographic Chessboard : cité par la page Taming (« Beat the Brain of Cthulhu at chess using the Holographic
     /// Chessboard »), sans page. [validé 31/10] Lance des problèmes d'échecs : 3 mats en un tirés parmi 45 contre le Brain
     /// of Cthulhu, mats en deux contre XP-00 Hypnos (plus dur). Sans boss : entraînement. [choix] Fabriqué à l'établi
-    /// (verre, bois, étoile filante) pour que la méthode soit faisable sans tuer de boss ; sprite provisoire.
+    /// (verre, bois, étoile filante) pour que la méthode soit faisable sans tuer de boss ; sprite de l'utilisateur (14/12).
     /// [validé 31/10] Près d'un autre PNJ (10 blocs, hors boss) : même mise en scène, partie pour le plaisir.
     /// </summary>
     public class HolographicChessboard : ModItem

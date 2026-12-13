@@ -11435,8 +11435,8 @@ Taming: {
 	Chess: {
 		Title: "{0}: problem {1}/{2} solved"
 		Practice: Holographic Chessboard: practice
-		White: White
-		Black: Black
+		White: Blue
+		Black: Pink
 		MateIn1: "{0} to play and mate in 1"
 		MateIn2: "{0} to play and mate in 2"
 		Failed: Wrong move! A winning move is shown in green.

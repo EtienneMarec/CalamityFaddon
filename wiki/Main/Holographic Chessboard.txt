@@ -23,3 +23,4 @@ Used near another town NPC (within 10 blocks), it starts the same game just for 
 == Notes ==
 * The [[Taming]] page asks to beat these bosses "at chess using the Holographic Chessboard", without a page for the item: this page describes the version made by Calamity Faddon.
 * Each set holds 45 problems, checked automatically so that every problem has a single solution.
+* The pieces are slimes: blue for one side and pink for the other, on a green and black holographic board.

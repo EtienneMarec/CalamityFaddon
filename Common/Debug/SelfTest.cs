@@ -821,6 +821,11 @@ namespace CalamityFandom.Common.Debug
                 && Common.Taming.TamingSystem.WrestlePull == (plus ? 2 : 1) && Common.Taming.TamingSystem.WrestleZone == (plus ? 0.075f : 0.1f)
                 && Common.Taming.TamingSystem.WrestleMaxSpeed == (plus ? 1.82f : 2f),
                 "Taming : calmes des Inventors et de Skeletron, Brain en mats en un, Blight Slimes, bras de fer (08/12)");
+            // Pièces d'échecs de l'utilisateur (14/12) : 6 pièces en bleu et en rose
+            int chessPieces = new[] { "Pawn", "Knight", "Bishop", "Rook", "Queen", "King" }
+                .Sum(n => (Mod.FileExists("Assets/Chess/" + n + "_B.rawimg") ? 1 : 0) + (Mod.FileExists("Assets/Chess/" + n + "_P.rawimg") ? 1 : 0));
+            // (le serveur ne charge pas les textures : fichiers du .tmod, PNG convertis en .rawimg)
+            Expect(chessPieces == 12, $"Holographic Chessboard : {chessPieces}/12 sprites de pièces");
             // Retour du 13/12 : Twins au curseur (Calamity++ 40 s, 3 s de répit, premier œil enragé), calmes de Cryogen et
             // Pyrogen (60 s), Slime Gun et Sparkle Slime Balloons fabricables hors Full Fandom seulement
             bool slimeGun = Main.recipe.Take(Recipe.numRecipes).Any(r => r.createItem.type == ItemID.SlimeGun);
