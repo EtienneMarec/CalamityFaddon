@@ -681,7 +681,7 @@ l'effet, vulnérable = 200 %). Tout le reste est un choix, réglable dans `Commo
   - **[validé 13/12]** Slime Gun (King Slime) : recette de **Calamity++ seulement**, écrite sur la page Vanilla item recipes
     (`Recipes_Iron Anvil_register`, `result = {{mode||Slime Gun}}`). En Full Fandom, il ne tombe que de King Slime : le
     Taming de King Slime n'y a plus de route sans tuer (décision de l'utilisateur).
-  - **[choix, à valider]** Sparkle Slime Balloons (Queen Slime : ils ne tombent que d'elle) : 10 pour 2 Pink Gel + 1
+  - **[validé 13/12]** Sparkle Slime Balloons (Queen Slime : ils ne tombent que d'elle) : 10 pour 2 Pink Gel + 1
     Crystal Shard à l'enclume, Calamity++ seulement comme le Slime Gun.
   - **[technique]** Queen Slime : à 50 ballons, sa vie est mise juste sous la moitié (son IA, de Terraria ou de Calamity,
     passe en vol à la moitié), sans compter comme une blessure.
@@ -690,11 +690,13 @@ l'effet, vulnérable = 200 %). Tout le reste est un choix, réglable dans `Commo
   - **[validé 13/12]** Cryogen et Pyrogen : calme final de 60 s en Calamity++ (`Balance/taming.json`).
   - **[validé 13/12]** The Twins : « stare » = garder le curseur de la souris sur l'œil (marge d'un bloc) ; Full Fandom
     1 min chacun, compteur remis à zéro après 1 s sans le regarder ; Calamity++ 40 s chacun, 3 s de répit, et le premier
-    œil fini devient enragé. Un œil fini le reste. **[choix]** Enragé : 40 % plus rapide, dégâts de contact +25 %, teinte
-    rouge (`TwinEnrageNPC`). **[technique]** Le curseur n'existe que chez le client : chaque client envoie au serveur les
+    œil fini passe aussitôt en phase 2 (« enragé » = phase 2, précision de l'utilisateur) : sa vie est mise juste sous
+    40 % (seuil de Terraria ; l'IA de Calamity change de phase plus tôt, donc aussi), sans compter comme une blessure.
+    Un œil fini le reste. **[technique]** Le curseur n'existe que chez le client : chaque client envoie au serveur les
     yeux qu'il survole (paquet `Stare`).
-  - **[technique]** Skeletron Prime : le Skull est un casque ; seules les cases d'accessoires étaient regardées. Toutes
-    les cases d'armure et d'apparence comptent.
+  - **[validé 13/12]** Skeletron Prime : le Skull compte seulement porté en vrai casque (case de tête de l'armure), pas
+    en apparence : il faut se séparer du bonus d'ensemble de son armure. (Avant : seules les cases d'accessoires étaient
+    regardées, il n'était jamais vu.)
   - **[choix]** Aquatic Scourge : Calamity le fait apparaître passif, il ne devient hostile qu'une fois touché (ce qui
     fait échouer le Taming), et passif il repart hors de l'océan. Pendant une tentative, il se réveille (poursuite,
     dégâts de contact) dès qu'un joueur est à moins de 25 blocs de sa tête (`AquaticScourgeTaming`), dans les deux modes.

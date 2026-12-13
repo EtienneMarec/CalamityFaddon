@@ -64,11 +64,11 @@ Soothing is a new option presented by the Zoologist. If a boss has become untama
 |-
 | {{item|Pyrogen|size=120px}}||Lead Pyrogen into the Surface [[Snow biome]]{{mode||, for 20 seconds in total}}.{{mode|| Once done, it keeps fighting for 60 seconds and must not be attacked before it is tamed.}}||{{item|Frozen Heater}}
 |-
-| {{item|The Twins|size=110px}}||Stare at each twin (keep the mouse cursor on it) for at least {{mode|1 minute|40 seconds}}. You cannot break line of sight for more then {{mode|1 second|3 seconds}}, or the counter will reset. A twin stared at long enough stays done.{{mode|| The first twin stared at long enough becomes enraged: faster, and its contact damage is higher.}}||{{item|}}
+| {{item|The Twins|size=110px}}||Stare at each twin (keep the mouse cursor on it) for at least {{mode|1 minute|40 seconds}}. You cannot break line of sight for more then {{mode|1 second|3 seconds}}, or the counter will reset. A twin stared at long enough stays done.{{mode|| The first twin stared at long enough enters its second phase at once.}}||{{item|}}
 |-
 | {{item|The Destroyer|size=190px}}||Dash directly into the Destroyers head segment with a dash {{mode|5|8}} times. Note that the dash must not deal damage to the boss.||{{item|Shiny Lipstick}}
 |-
-| {{item|Skeletron Prime|size=60px}}||Have the [[Skull]] equipped (as a helmet or a vanity helmet) for {{mode|1|2}} minute{{mode||s}}.||{{item|}}
+| {{item|Skeletron Prime|size=60px}}||Have the [[Skull]] equipped as a helmet (not as vanity, so the armor set bonus is lost) for {{mode|1|2}} minute{{mode||s}}.||{{item|}}
 |-
 | {{item|Aquatic Scourge|size=180px}}||Bring Aquatic Scourge into the [[Ocean]]. The [[Sulphurous Sea]] does not count. It wakes up and chases the player as soon as one comes within 25 blocks of it, without having to be hit.||{{item|}}
 |-

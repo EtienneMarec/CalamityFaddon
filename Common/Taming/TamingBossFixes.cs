@@ -1,12 +1,9 @@
-using System.IO;
 using CalamityMod;
 using CalamityMod.NPCs.AquaticScourge;
 using Microsoft.Xna.Framework;
 using Terraria;
-using Terraria.Audio;
 using Terraria.ID;
 using Terraria.ModLoader;
-using Terraria.ModLoader.IO;
 
 namespace CalamityFandom.Common.Taming
 {
@@ -34,13 +31,8 @@ namespace CalamityFandom.Common.Taming
             return false;
         }
 
-        /// <summary>Calamity++ [validé 13/12] : le premier œil regardé jusqu'au bout devient enragé.</summary>
-        public static void Enrage(NPC twin)
-        {
-            twin.GetGlobalNPC<TwinEnrageNPC>().Enraged = true;
-            twin.netUpdate = true;
-            SoundEngine.PlaySound(SoundID.Roar, twin.Center);
-        }
+        /// <summary>Calamity++ [validé 13/12] : le premier œil regardé jusqu'au bout passe en phase 2 (vie sous 40 %).</summary>
+        public const float Phase2Life = 0.4f;
     }
 
     public class TwinStarePlayer : ModPlayer
@@ -73,43 +65,6 @@ namespace CalamityFandom.Common.Taming
                 TamingSystem.ReportStare(mask);
             }
         }
-    }
-
-    /// <summary>[choix 13/12] Œil enragé (Calamity++) : 40 % plus rapide, 25 % de dégâts de contact en plus, teinte rouge.</summary>
-    public class TwinEnrageNPC : GlobalNPC
-    {
-        public const float ExtraSpeed = 0.4f, ExtraDamage = 1.25f;
-
-        public override bool InstancePerEntity => true;
-        public bool Enraged;
-
-        public override bool AppliesToEntity(NPC entity, bool lateInstantiation) =>
-            entity.type == NPCID.Retinazer || entity.type == NPCID.Spazmatism;
-
-        public override void PostAI(NPC npc)
-        {
-            if (!Enraged)
-                return;
-            npc.position += npc.velocity * ExtraSpeed;
-            if (Main.rand.NextBool(4))
-                Dust.NewDust(npc.position, npc.width, npc.height, DustID.RedTorch, 0f, 0f, 100, default, 1.6f);
-        }
-
-        public override void ModifyHitPlayer(NPC npc, Player target, ref Player.HurtModifiers modifiers)
-        {
-            if (Enraged)
-                modifiers.SourceDamage *= ExtraDamage;
-        }
-
-        public override void DrawEffects(NPC npc, ref Color drawColor)
-        {
-            if (Enraged)
-                drawColor = Color.Lerp(drawColor, new Color(255, 70, 70), 0.45f);
-        }
-
-        public override void SendExtraAI(NPC npc, BitWriter bitWriter, BinaryWriter binaryWriter) => bitWriter.WriteBit(Enraged);
-
-        public override void ReceiveExtraAI(NPC npc, BitReader bitReader, BinaryReader binaryReader) => Enraged = bitReader.ReadBit();
     }
 
     /// <summary>

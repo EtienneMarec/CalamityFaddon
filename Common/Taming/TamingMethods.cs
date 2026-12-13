@@ -230,7 +230,8 @@ namespace CalamityFandom.Common.Taming
                     break;
                 // « Stare at each twin for at least 1 minute. You cannot break line of sight for more then 1 second » :
                 // [validé 13/12] regarder = garder le curseur de la souris sur l'œil (TwinStare). Un œil fini le reste.
-                // Calamity++ : 40 s chacun, 3 s de répit, et le premier fini devient enragé (TwinsEnrage)
+                // Calamity++ : 40 s chacun, 3 s de répit, et [validé 13/12] le premier fini passe en phase 2 (TwinsEnrage) : sa
+                // vie est mise juste sous 40 % (seuil de Terraria ; Calamity change d'œil plus tôt), sans compter comme une blessure
                 case "The Twins":
                     for (int i = 0; i < 2; i++)
                     {
@@ -247,7 +248,13 @@ namespace CalamityFandom.Common.Taming
                                 if (TamingSystem.TwinsEnrage && f.A == 0f)
                                 {
                                     f.A = i + 1;
-                                    TwinStare.Enrage(twin);
+                                    int life = (int)(twin.lifeMax * TwinStare.Phase2Life) - 1;
+                                    if (twin.life > life)
+                                    {
+                                        twin.life = life;
+                                        f.LastLife[twin.whoAmI] = life;
+                                        twin.netUpdate = true;
+                                    }
                                 }
                             }
                         }
@@ -477,15 +484,9 @@ namespace CalamityFandom.Common.Taming
             return false;
         }
 
-        /// <summary>[technique, retour du 13/12] Le Skull est un casque (case de tête ou de tête d'apparence) : seules les cases
-        /// d'accessoires étaient regardées, il n'était jamais vu.</summary>
-        private static bool HasSkull(Player p)
-        {
-            for (int i = 0; i < 20; i++)
-                if (p.armor[i].type == ItemID.Skull)
-                    return true;
-            return false;
-        }
+        /// <summary>[validé 13/12] Le Skull porté en vrai casque (case de tête de l'armure), pas en apparence : il faut se
+        /// séparer du bonus d'ensemble de son armure. (Avant : seules les cases d'accessoires étaient regardées.)</summary>
+        private static bool HasSkull(Player p) => p.armor[0].type == ItemID.Skull;
 
         /// <summary>Coin du monde (0 haut gauche, 1 haut droit, 2 bas gauche, 3 bas droit) où se trouve la position, ou -1.</summary>
         public static int Corner(Vector2 pos)

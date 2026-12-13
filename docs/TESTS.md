@@ -24,8 +24,8 @@ gauche : l'appliquer à soi et à l'ennemi le plus proche).
       (Calamity++) ; à 50 ballons elle passe en vol (phase 2) sans échec. Cumulomenace : en ruée dans un tas de nuages,
       il rebondit et s'arrête. Cryogen / Pyrogen (Calamity++) : 60 s de combat après la réussite. Twins : garder le
       curseur sur chaque œil, 1 min (Full Fandom, remise à zéro après 1 s ailleurs) ou 40 s (Calamity++, 3 s ; « ♥ »
-      quand un œil est fini, « ↺ » quand un compteur repart) ; en Calamity++, le premier fini rugit, devient rouge et plus
-      rapide. Skeletron Prime : Skull en casque ou en casque d'apparence 1 min (2 min en Calamity++). Aquatic Scourge :
+      quand un œil est fini, « ↺ » quand un compteur repart) ; en Calamity++, le premier fini passe aussitôt en phase 2,
+      sans échec. Skeletron Prime : Skull en vrai casque 1 min (2 min en Calamity++) ; en casque d'apparence, rien. Aquatic Scourge :
       s'approcher à 25 blocs le réveille ; il poursuit et ne repart plus ; le mener à l'Océan propre
 - [ ] Plus tard : **Draedon's Remote de jour** → la page appelle la Mechanical Horde, événement pas encore créé (de jour,
       il ne fait rien pour l'instant)
