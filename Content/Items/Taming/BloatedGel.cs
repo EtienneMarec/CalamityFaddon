@@ -25,7 +25,7 @@ namespace CalamityFandom.Content.Items.Taming
     /// peut pas les toucher. Pas les événements ni les ennemis ordinaires. Garde-fous contre le « support » : état figé
     /// pendant tout un combat, équipe à part (6, invisible) pendant le combat, soin du Spectre bloqué entre spectateurs et
     /// combattants, PvP coupé, le spectateur ne compte pas dans la vie des boss. Voir SpectatorSystem.
-    /// Sprite provisoire (docs/SPRITES.md).
+    /// Sprite de l'utilisateur (13/12, 38×36, pas de rendu porté).
     /// </summary>
     public class BloatedGel : ModItem
     {
@@ -33,8 +33,8 @@ namespace CalamityFandom.Content.Items.Taming
 
         public override void SetDefaults()
         {
-            Item.width = 26;
-            Item.height = 24;
+            Item.width = 38;
+            Item.height = 36;
             Item.accessory = true;
             Item.rare = ItemRarityID.Blue;
             Item.value = Item.sellPrice(silver: 50);

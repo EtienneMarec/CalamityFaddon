@@ -80,7 +80,7 @@ Rendus avec des particules : jouables tels quels, mais un sprite serait plus lis
 Même objet dans les deux modes (sans effet en Full Fandom). Propositions de noms et d'effets : `docs/decisions.md`,
 section Taming. Fichiers : `wiki_sprites_custom/<Nom>.png`.
 
-- [ ] Les 15 nommées par la page : **Bloated Gel** (King Slime), **Hydrated Pendant** (Desert Scourge), **Dizzy Lens**
+- [ ] Les 15 nommées par la page : ~~Bloated Gel~~ (fait), **Hydrated Pendant** (Desert Scourge), **Dizzy Lens**
       (Eye of Cthulhu), **Blessed Fungus** (Crabulon), **Worm Platter** (Eater of Worlds, nourriture), **En Passant**
       (Brain of Cthulhu), **Blighted Tome** (Hive Mind), **Ball of Worms** (Perforators ; le familier peut reprendre
       l'Estranged Son), **Motherbrain** (Queen Bee), **Skeletron's Fist** (Skeletron), **Fate** (Wall of Flesh),
@@ -88,8 +88,8 @@ section Taming. Fichiers : `wiki_sprites_custom/<Nom>.png`.
       **Worship 101** (Lunatic Cultist)
 - [ ] **Fate** (Wall of Flesh, fait le 08/12) — provisoire 28×28 de Claude (`Content/Items/Taming/Fate.png`, copié dans
       `wiki_sprites_custom/Fate.png`). Attendu : accessoire ~28×28 (pendentif de chair à l'œil, idée libre).
-- [ ] **Bloated Gel** (King Slime, fait le 09/12) — provisoire 26×24 de Claude (`Content/Items/Taming/BloatedGel.png`, copié
-      dans `wiki_sprites_custom/Bloated Gel.png`). Attendu : accessoire ~26×24 (gelée bleue gonflée, idée libre).
+- [x] **Bloated Gel** (King Slime) — sprite de l'utilisateur (13/12, 38×36) dans `Content/Items/Taming/BloatedGel.png`
+      et `wiki_sprites_custom/Bloated Gel.png` ; pas de rendu porté (choix de l'utilisateur).
 - [ ] **Motherbrain** (Queen Bee, fait le 10/12) — provisoire 28×24 de Claude (`Content/Items/Taming/Motherbrain.png`, copié
       dans `wiki_sprites_custom/Motherbrain.png`). Attendu : objet ~28×24 (cerveau de ruche, idée libre). L'abeille pilotée
       reprend la Giant Bee de Terraria ; une abeille à elle serait mieux (4 images d'animation).
