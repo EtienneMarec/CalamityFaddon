@@ -20,7 +20,7 @@ namespace CalamityFandom.Content.Items.Taming
     /// l'utilisateur] Calamity++ seulement (Full Fandom : souvenir sans effet) : drone « FPV » en forme de grosse abeille,
     /// pour explorer et s'amuser (comme le golf). Utiliser l'objet lâche l'abeille : les touches de déplacement la pilotent,
     /// la caméra la suit, le joueur reste immobile ; clic droit pour la rappeler. Pas d'attaque, pas de limite de portée ni
-    /// de batterie (pour l'instant). Sprite de l'objet provisoire (docs/SPRITES.md) ; l'abeille reprend la Giant Bee.
+    /// de batterie (pour l'instant). Sprite de l'objet de l'utilisateur (13/12, télécommande) ; l'abeille reprend la Giant Bee.
     /// </summary>
     public class Motherbrain : ModItem
     {
@@ -28,8 +28,8 @@ namespace CalamityFandom.Content.Items.Taming
 
         public override void SetDefaults()
         {
-            Item.width = 28;
-            Item.height = 24;
+            Item.width = 40;
+            Item.height = 40;
             Item.useStyle = ItemUseStyleID.HoldUp;
             Item.useTime = Item.useAnimation = 20;
             Item.noMelee = true;
