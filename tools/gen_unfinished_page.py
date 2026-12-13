@@ -161,6 +161,11 @@ def main():
         for n in ITEM.findall(m.group(0)):
             if resolve(n.strip()):
                 biome_pages.add(resolve(n.strip()))
+    # Pages qui se présentent comme un biome ou une dimension (« '''Five Pebbles''' is an surface [[biome]] »)
+    intro = re.compile(r"'''[^'\n]+''' is an? [^.\n]{0,60}?\[\[(?:biome|subworld|dimension)s?[\]|]", re.I)
+    for t, page in text.items():
+        if entry_of.get(t, {}).get("kind") == "content" and not entry_of[t].get("type") and intro.search(page[:3000]):
+            biome_pages.add(t)
     biome_rows = []
     for t in sorted(biome_pages, key=str.lower):
         st = state(t)

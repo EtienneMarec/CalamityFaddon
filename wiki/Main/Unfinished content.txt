@@ -210,8 +210,10 @@ All the bosses of the [[Super Ultimate Final Challenge Rush]], in order.
 
 == Biomes and places ==
 Biomes, subworlds and places described by the wiki that the mod does not make yet, or only in part.
+* [[Abyssphere]] — to do
 * [[Caelus]] — partly done
 * [[Dragon's Aerie]] — to do
+* [[Five Pebbles]] — to do
 * [[Plagued Jungle]] — partly done
 * [[Pot of Pain]] — to do
 * [[Profaned Desert]] — to do
@@ -219,6 +221,7 @@ Biomes, subworlds and places described by the wiki that the mod does not make ye
 * [[Tarragon Remains]] — partly done
 * [[The Aether]] — to do
 * [[The Exosphere]] — partly done
+* [[The Swamp]] — to do
 * [[The Void]] — partly done
 
 Places named as the home of enemies or bosses, without a page of their own:
@@ -934,7 +937,6 @@ Pages whose content the mod makes, except for the parts marked like {{Todo|this}
 == Other pages to do ==
 Pages without an infobox (mechanics, places, groups...) that the mod does not make yet.
 <div style="column-width: 18em;">
-* [[Abyssphere]]
 * [[Achievements]]
 * [[Allies]]
 * [[Anomaly-109]]
@@ -963,7 +965,6 @@ Pages without an infobox (mechanics, places, groups...) that the mod does not ma
 * [[Exo Enemies]]
 * [[Exo Mech Summoning Items]]
 * [[Eye of Cthuwu]]
-* [[Five Pebbles]]
 * [[Five Pebbles (boss)]]
 * [[Freitre]]
 * [[Frozen Axe or maybe Hammer]]
@@ -1000,7 +1001,6 @@ Pages without an infobox (mechanics, places, groups...) that the mod does not ma
 * [[Super saiyan armour]]
 * [[Superbosses]]
 * [[The Creeper]]
-* [[The Swamp]]
 * [[The Toxic Community]]
 * [[TINY THANATOS]]
 * [[Unknown Space]]
