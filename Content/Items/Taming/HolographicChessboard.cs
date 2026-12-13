@@ -58,12 +58,6 @@ namespace CalamityFandom.Content.Items.Taming
             return true;
         }
 
-        public override void AddRecipes() =>
-            CreateRecipe()
-                .AddIngredient(ItemID.Glass, 10)
-                .AddRecipeGroup(RecipeGroupID.Wood, 10)
-                .AddIngredient(ItemID.FallenStar)
-                .AddTile(TileID.WorkBenches)
-                .Register();
+        // Recette : page Recipes_Work Bench_register du wiki (10 Glass, 10 Any Wood, 1 Fallen Star), appliquée par WikiRecipes
     }
 }

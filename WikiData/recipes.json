@@ -64244,6 +64244,37 @@
    "page": "Recipes_Monolith Amalgam_register.txt"
   },
   {
+   "result": "Stamina Draught",
+   "amount": 1,
+   "stations": [
+    "Placed Bottle"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Bottled Water"
+     ],
+     "stack": 1
+    },
+    {
+     "items": [
+      "Feather"
+     ],
+     "stack": 1
+    },
+    {
+     "items": [
+      "Blinkroot"
+     ],
+     "stack": 1
+    }
+   ],
+   "page": "Recipes_Placed Bottle_register.txt",
+   "modes": [
+    "plus"
+   ]
+  },
+  {
    "result": "Archery Potion",
    "amount": 1,
    "stations": [
@@ -70563,6 +70594,34 @@
     }
    ],
    "page": "Recipes_Water_register.txt"
+  },
+  {
+   "result": "Holographic Chessboard",
+   "amount": 1,
+   "stations": [
+    "Work Bench"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Glass"
+     ],
+     "stack": 10
+    },
+    {
+     "items": [
+      "Any Wood"
+     ],
+     "stack": 10
+    },
+    {
+     "items": [
+      "Fallen Star"
+     ],
+     "stack": 1
+    }
+   ],
+   "page": "Recipes_Work Bench_register.txt"
   },
   {
    "result": "Meld Table",

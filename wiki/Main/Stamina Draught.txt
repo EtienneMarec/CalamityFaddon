@@ -17,11 +17,7 @@ Drinking it gives the '''Stamina Sickness''' debuff for 60 seconds, during which
 
 == Crafting ==
 === Recipe ===
-{| class="terraria"
-! Result !! Ingredients !! Crafting station
-|-
-| [[Stamina Draught]] || Bottled Water<br/>Feather<br/>Blinkroot || Placed Bottle
-|}
+{{recipes|view=infobox|result={{PAGENAME}}}}
 
 == Notes ==
 * This potion is not on the old Fandom wiki: it was added by Calamity Faddon so that stamina can be restored outside of resting, and it can only be crafted in the Calamity++ mode.

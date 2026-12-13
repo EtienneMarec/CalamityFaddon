@@ -4,6 +4,13 @@
 
 -->{{recipes/register
 | station = Placed Bottle
+| result = {{mode||Stamina Draught}} | amount = 1
+| Bottled Water | 1
+| Feather | 1
+| Blinkroot | 1
+}}<!--
+-->{{recipes/register
+| station = Placed Bottle
 | result = Archery Potion | amount = 1
 | Bottled Water | 1
 | Lens | 2

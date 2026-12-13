@@ -4,6 +4,13 @@
 
 -->{{recipes/register
 | station = Work Bench
+| result = Holographic Chessboard | amount = 1
+| Glass | 10
+| Any Wood | 10
+| Fallen Star | 1
+}}<!--
+-->{{recipes/register
+| station = Work Bench
 | result = Meld Table | amount = 1
 | Meld Brick | 8
 }}<!--

@@ -14,11 +14,7 @@ Used near another town NPC (within 10 blocks), it starts the same game just for 
 
 == Crafting ==
 === Recipe ===
-{| class="terraria"
-! Result !! Ingredients !! Crafting station
-|-
-| [[Holographic Chessboard]] || Glass (10)<br/>Any Wood (10)<br/>Fallen Star || Work Bench
-|}
+{{recipes|view=infobox|result={{PAGENAME}}}}
 
 == Notes ==
 * The [[Taming]] page asks to beat these bosses "at chess using the Holographic Chessboard", without a page for the item: this page describes the version made by Calamity Faddon.
