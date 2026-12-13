@@ -311,6 +311,8 @@ namespace CalamityFandom.Common.Taming
             public bool QueenBeeHiveOnly { get; set; }
             public bool SlimeGodBothBlights { get; set; }
             public WrestleBalance Wrestle { get; set; } = new();
+            public int TwinsResetSeconds { get; set; } = 1;
+            public bool TwinsEnrage { get; set; }
         }
 
         private class WrestleBalance
@@ -335,6 +337,8 @@ namespace CalamityFandom.Common.Taming
             BrimstoneTownCheck = 5;
             TamingBees.Goal = 100;
             TamingBees.HiveOnly = false;
+            TwinsResetTicks = 60;
+            TwinsEnrage = false;
             if (!Config.FandomMode.IsPlus || !Mod.FileExists("Balance/taming.json"))
                 return;
             var balance = System.Text.Json.JsonSerializer.Deserialize<BalanceFile>(Mod.GetFileBytes("Balance/taming.json"),
@@ -358,6 +362,8 @@ namespace CalamityFandom.Common.Taming
             WrestleZone = balance.Wrestle.Zone;
             WrestleSpeed = balance.Wrestle.Speed;
             WrestleMaxSpeed = balance.Wrestle.MaxSpeed;
+            TwinsResetTicks = balance.TwinsResetSeconds * 60;
+            TwinsEnrage = balance.TwinsEnrage;
             TamingBees.Goal = balance.QueenBeeGoal;
             TamingBees.HiveOnly = balance.QueenBeeHiveOnly;
         }
@@ -464,7 +470,26 @@ namespace CalamityFandom.Common.Taming
 
         // ---------- événements ----------
 
-        private enum Packet : byte { Progress, Hurt, Soothe, Tamed, Grave, Chess, Wrestle, Wrestling, OldManGame }
+        private enum Packet : byte { Progress, Hurt, Soothe, Tamed, Grave, Chess, Wrestle, Wrestling, OldManGame, Stare }
+
+        /// <summary>The Twins : yeux sous le curseur de ce client (bit 0 Retinazer, bit 1 Spazmatism), envoyés au serveur.</summary>
+        public static void ReportStare(byte mask)
+        {
+            if (Terraria.Main.netMode == NetmodeID.MultiplayerClient)
+            {
+                var p = ModContent.GetInstance<CalamityFandom>().GetPacket();
+                p.Write((byte)Packet.Stare);
+                p.Write(mask);
+                p.Send();
+            }
+            else
+                TwinStare.Set(Terraria.Main.myPlayer, mask);
+        }
+
+        /// <summary>The Twins : ticks sans regarder un œil avant que son compteur reparte de zéro (1 s ; Calamity++ : 3 s).</summary>
+        public static int TwinsResetTicks = 60;
+        /// <summary>The Twins, Calamity++ : le premier œil regardé jusqu'au bout devient enragé.</summary>
+        public static bool TwinsEnrage;
 
         /// <summary>Progrès vu par ce client (nourriture, chat, ruée...) : appliqué ici en solo, envoyé au serveur sinon.</summary>
         public static void Report(string key, float amount)
@@ -780,6 +805,11 @@ namespace CalamityFandom.Common.Taming
             var type = (Packet)reader.ReadByte();
             switch (type)
             {
+                case Packet.Stare:
+                    byte mask = reader.ReadByte();
+                    if (Terraria.Main.netMode == NetmodeID.Server)
+                        TwinStare.Set(whoAmI, mask);
+                    break;
                 case Packet.Progress:
                     string key = reader.ReadString();
                     float amount = reader.ReadSingle();

@@ -15,16 +15,19 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MAIN = os.path.join(ROOT, "wiki", "Main")
 OUT = os.path.join(MAIN, "Vanilla item recipes.txt")
 WIKIGG = os.path.join(ROOT, "wikigg_dump", "Vanilla item recipes.txt")
-RESULT = re.compile(r"^\s*\|\s*result\s*=\s*([^|\n}]+)", re.M)
+RESULT = re.compile(r"^\s*\|\s*result\s*=\s*(\{\{mode\|[^}]*\}\}|[^|\n}]+)", re.M)
 
 
 def register_results():
     out = set()
     for path in glob.glob(os.path.join(MAIN, "Recipes_*_register.txt")):
-        for name in RESULT.findall(open(path, encoding="utf-8").read()):
-            name = re.sub(r"\{\{mode\|([^|}]*)\|[^}]*\}\}", r"\1", name).strip()
-            if name and "{{" not in name:
-                out.add(name)
+        for raw in RESULT.findall(open(path, encoding="utf-8").read()):
+            # {{mode|Full Fandom|Calamity++}} : les deux valeurs (recette d'un seul mode, ex. Slime Gun en Calamity++)
+            m = re.search(r"\{\{mode\|([^|}]*)\|([^}]*)\}\}", raw)
+            for name in ([m.group(1), m.group(2)] if m else [raw]):
+                name = name.strip()
+                if name and "{{" not in name:
+                    out.add(name)
     return out
 
 

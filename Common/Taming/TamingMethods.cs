@@ -35,6 +35,9 @@ namespace CalamityFandom.Common.Taming
         /// <summary>Golem : délai minimal entre deux coups comptés pour un même ballon (une demi-seconde).</summary>
         public const int BeachBallCooldown = 30;
 
+        /// <summary>Queen Slime : nombre de ballons qui la font passer en phase 2 (page Taming).</summary>
+        public const int QueenSlimePhase2 = 50;
+
         /// <summary>[choix] Durée minimale du Slimed posé par un jet de Slime Gun sur King Slime (3 s).</summary>
         public const int SlimedTicks = 3 * 60;
 
@@ -213,26 +216,46 @@ namespace CalamityFandom.Common.Taming
                         if (guide.type == NPCID.Guide && Main.npc.Any(w => w.active && e.Types.Contains(w.type) && w.Distance(guide.Center) <= 50 * 16))
                             f.Progress = e.Goal;
                     break;
-                // « Throw 100 Sparkle Slime Balloons at Queen Slime »
+                // « Throw 100 Sparkle Slime Balloons at Queen Slime ... At 50 balloons, she will enter phase 2 »
                 case "Queen Slime":
                     f.Progress += Touching(npc, Shoot(ItemID.GelBalloon), countOnce: true, kill: true);
+                    // [technique, retour du 13/12] Son IA (Terraria et Calamity) passe en vol sous la moitié de sa vie : elle
+                    // est mise juste sous la moitié, sans que ça compte comme une blessure (vie retenue mise à jour)
+                    if (f.Progress >= QueenSlimePhase2 && npc.life >= npc.lifeMax / 2)
+                    {
+                        npc.life = npc.lifeMax / 2 - 1;
+                        f.LastLife[npc.whoAmI] = npc.life;
+                        npc.netUpdate = true;
+                    }
                     break;
-                // « Stare at each twin for at least 1 minute. You cannot break line of sight for more then 1 second »
+                // « Stare at each twin for at least 1 minute. You cannot break line of sight for more then 1 second » :
+                // [validé 13/12] regarder = garder le curseur de la souris sur l'œil (TwinStare). Un œil fini le reste.
+                // Calamity++ : 40 s chacun, 3 s de répit, et le premier fini devient enragé (TwinsEnrage)
                 case "The Twins":
-                    if (p == null)
-                        break;
                     for (int i = 0; i < 2; i++)
                     {
                         NPC twin = Main.npc.FirstOrDefault(n => n.active && n.type == e.Types[i]);
-                        bool sees = twin != null && p.direction == Math.Sign(twin.Center.X - p.Center.X)
-                            && Collision.CanHitLine(p.position, p.width, p.height, twin.position, twin.width, twin.height);
-                        if (sees)
+                        if (f.Ints[i] >= (int)e.Goal || twin == null)
+                            continue;
+                        if (TwinStare.Seen(i))
                         {
                             f.Ints[i] = Math.Min(f.Ints[i] + 1, (int)e.Goal);
                             f.Ints[i + 2] = 0;
+                            if (f.Ints[i] >= (int)e.Goal)
+                            {
+                                CombatText.NewText(twin.Hitbox, Color.HotPink, "♥", true);
+                                if (TamingSystem.TwinsEnrage && f.A == 0f)
+                                {
+                                    f.A = i + 1;
+                                    TwinStare.Enrage(twin);
+                                }
+                            }
                         }
-                        else if (++f.Ints[i + 2] > 60)
+                        else if (++f.Ints[i + 2] > TamingSystem.TwinsResetTicks && f.Ints[i] > 0)
+                        {
                             f.Ints[i] = 0;
+                            CombatText.NewText(twin.Hitbox, Color.OrangeRed, "↺", true);
+                        }
                     }
                     f.Progress = Math.Min(f.Ints[0], f.Ints[1]);
                     break;
@@ -454,10 +477,12 @@ namespace CalamityFandom.Common.Taming
             return false;
         }
 
+        /// <summary>[technique, retour du 13/12] Le Skull est un casque (case de tête ou de tête d'apparence) : seules les cases
+        /// d'accessoires étaient regardées, il n'était jamais vu.</summary>
         private static bool HasSkull(Player p)
         {
-            for (int i = 3; i < 10; i++)
-                if (p.armor[i].type == ItemID.Skull || p.armor[i + 10].type == ItemID.Skull)
+            for (int i = 0; i < 20; i++)
+                if (p.armor[i].type == ItemID.Skull)
                     return true;
             return false;
         }

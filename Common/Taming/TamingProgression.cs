@@ -12,15 +12,10 @@ namespace CalamityFandom.Common.Taming
     /// </summary>
     public class TamingProgression : ModSystem
     {
-        // King Slime : le Slime Gun ne tombe que de lui. [choix] Fabriqué à l'enclume.
-        public override void AddRecipes()
-        {
-            Recipe.Create(ItemID.SlimeGun)
-                .AddIngredient(ItemID.Gel, 30)
-                .AddRecipeGroup(RecipeGroupID.IronBar, 4)
-                .AddTile(TileID.Anvils)
-                .Register();
-        }
+        // King Slime : le Slime Gun ne tombe que de lui ; Queen Slime : les Sparkle Slime Balloons ne tombent que d'elle.
+        // [validé 13/12] Recettes de Calamity++ seulement, sur la page Vanilla item recipes (Recipes_Iron Anvil_register :
+        // Slime Gun = 30 Gel + 4 barres de fer/plomb ; [choix] 10 Sparkle Slime Balloons = 2 Pink Gel + 1 Crystal Shard),
+        // appliquées par WikiRecipes.
 
         // Wall of Flesh : le Guide meurt en l'invoquant. Le jeu le fait revenir pendant les combats de boss (seulement les
         // invasions et les éclipses bloquent les arrivées), mais au contrôle suivant (jusqu'à 2 min) : pendant une

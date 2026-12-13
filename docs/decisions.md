@@ -677,8 +677,29 @@ l'effet, vulnérable = 200 %). Tout le reste est un choix, réglable dans `Commo
   plus vive. **[choix]** Valeurs : tête + 6 segments + queue, 60 PV partagés, dégâts 14/10/8, défense 2/4/6, vitesse 8
   et accélération 0,1 (Giant Worm ≈ 6 et 0,07). Tuer un Estranged Son fait échouer la tentative ; ils disparaissent
   avec les Perforators apprivoisés.
-- **Route sans tuer** (`Common/Taming/TamingProgression.cs`) : **[choix]** Slime Gun (King Slime) fabriqué à l'enclume :
-  30 Gel + 4 Iron/Lead Bar. **[technique]** Wall of Flesh : le jeu de base fait revenir les PNJ pendant les combats de
+- **Retour du 13/12** (tests du Taming en Hardmode) :
+  - **[validé 13/12]** Slime Gun (King Slime) : recette de **Calamity++ seulement**, écrite sur la page Vanilla item recipes
+    (`Recipes_Iron Anvil_register`, `result = {{mode||Slime Gun}}`). En Full Fandom, il ne tombe que de King Slime : le
+    Taming de King Slime n'y a plus de route sans tuer (décision de l'utilisateur).
+  - **[choix, à valider]** Sparkle Slime Balloons (Queen Slime : ils ne tombent que d'elle) : 10 pour 2 Pink Gel + 1
+    Crystal Shard à l'enclume, Calamity++ seulement comme le Slime Gun.
+  - **[technique]** Queen Slime : à 50 ballons, sa vie est mise juste sous la moitié (son IA, de Terraria ou de Calamity,
+    passe en vol à la moitié), sans compter comme une blessure.
+  - **[validé 13/12]** Cumulomenace : un tas d'au moins 12 blocs de nuage l'arrête pendant une ruée : il rebondit (vitesse
+    renvoyée à 30 %), dans toutes les phases ; seules les phases 1 et 2 comptent pour le Taming.
+  - **[validé 13/12]** Cryogen et Pyrogen : calme final de 60 s en Calamity++ (`Balance/taming.json`).
+  - **[validé 13/12]** The Twins : « stare » = garder le curseur de la souris sur l'œil (marge d'un bloc) ; Full Fandom
+    1 min chacun, compteur remis à zéro après 1 s sans le regarder ; Calamity++ 40 s chacun, 3 s de répit, et le premier
+    œil fini devient enragé. Un œil fini le reste. **[choix]** Enragé : 40 % plus rapide, dégâts de contact +25 %, teinte
+    rouge (`TwinEnrageNPC`). **[technique]** Le curseur n'existe que chez le client : chaque client envoie au serveur les
+    yeux qu'il survole (paquet `Stare`).
+  - **[technique]** Skeletron Prime : le Skull est un casque ; seules les cases d'accessoires étaient regardées. Toutes
+    les cases d'armure et d'apparence comptent.
+  - **[choix]** Aquatic Scourge : Calamity le fait apparaître passif, il ne devient hostile qu'une fois touché (ce qui
+    fait échouer le Taming), et passif il repart hors de l'océan. Pendant une tentative, il se réveille (poursuite,
+    dégâts de contact) dès qu'un joueur est à moins de 25 blocs de sa tête (`AquaticScourgeTaming`), dans les deux modes.
+- **Route sans tuer** (`Common/Taming/TamingProgression.cs`) : ~~**[choix]** Slime Gun (King Slime) fabriqué à l'enclume :
+  30 Gel + 4 Iron/Lead Bar~~ (Calamity++ seulement depuis le 13/12, voir plus haut). **[technique]** Wall of Flesh : le jeu de base fait revenir les PNJ pendant les combats de
   boss (seules les invasions et éclipses bloquent les arrivées, vérifié dans le code de tModLoader), mais au contrôle
   suivant (jusqu'à 2 min) : pendant une tentative (Wall of Flesh, et Brimstone Elemental plus tard), contrôle toutes
   les 5 s. Il faut une maison libre près du passage du Wall of Flesh pour que le Guide y revienne. **[choix]** The

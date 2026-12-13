@@ -4,6 +4,18 @@
 
 -->{{recipes/register
 | station = Iron Anvil
+| result = {{mode||Slime Gun}} | amount = 1
+| Gel | 30
+| Any Iron Bar | 4
+}}<!--
+-->{{recipes/register
+| station = Iron Anvil
+| result = {{mode||Sparkle Slime Balloon}} | amount = 10
+| Pink Gel | 2
+| Crystal Shard | 1
+}}<!--
+-->{{recipes/register
+| station = Iron Anvil
 | result = Condenser | amount = 1
 | Any Iron Bar | 8
 | Glass | 5

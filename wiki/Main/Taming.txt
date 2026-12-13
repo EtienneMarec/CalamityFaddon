@@ -20,7 +20,7 @@ Soothing is a new option presented by the Zoologist. If a boss has become untama
 |-
 | {{item|Wulfrum Excavator|size=200px}}||Lead the Wulfrum Excavator to 10 veins of naturally spawning ore, which it will dig up automatically.||{{item|Wulfrum Lenses}}
 |-
-| {{item|King Slime|size=100px}}||Keep King Slime [[Slimed]] with the [[Slime Gun]] for a combined total of {{mode|5|3}} minutes. He will grow larger as he is sprayed, reaching a maximum size of 50% larger then his initial state.||{{item|Bloated Gel}}
+| {{item|King Slime|size=100px}}||Keep King Slime [[Slimed]] with the [[Slime Gun]] for a combined total of {{mode|5|3}} minutes. He will grow larger as he is sprayed, reaching a maximum size of 50% larger then his initial state.{{mode|| The [[Slime Gun]] can be crafted at an anvil (see [[Vanilla item recipes]]).}}||{{item|Bloated Gel}}
 |-
 | {{item|Desert Scourge|size=170px}}||Lead Desert Scourge to the [[Ocean]]{{mode||, for 40 seconds in total}}. The [[Sulphurous Sea]] does not count.||{{item|Hydrated Pendant}}
 |-
@@ -56,21 +56,21 @@ Soothing is a new option presented by the Zoologist. If a boss has become untama
 ! style = "width: 10%" | Reward
 ! style = "width: 5%"| Reward Name
 |-
-| {{item|Queen Slime|size=80px}}||Throw 100 [[Sparkle Slime Balloon]]s at Queen Slime. She will grow 1% larger with each balloon, adding up to a maximum of 100% larger then her initial size. At 50 balloons, she will enter phase 2.||{{item|}}
+| {{item|Queen Slime|size=80px}}||Throw 100 [[Sparkle Slime Balloon]]s at Queen Slime. She will grow 1% larger with each balloon, adding up to a maximum of 100% larger then her initial size. At 50 balloons, she will enter phase 2.{{mode|| Sparkle Slime Balloons can be crafted at an anvil before fighting her (see [[Vanilla item recipes]]).}}||{{item|}}
 |-
-| {{item|Cumulomenace|size=120px}}||Lure Cumulomenace into a heap of cloud blocks of any type ten times when it is charging towards a player. No longer works once it enters phase 3.||{{item|}}
+| {{item|Cumulomenace|size=120px}}||Lure Cumulomenace into a heap of cloud blocks of any type ten times when it is charging towards a player. It bounces off the clouds, which stop its charge. No longer works once it enters phase 3.||{{item|}}
 |-
-| {{item|Cryogen|size=100px}}||Lead Cryogen into the [[Brimstone Crag]]s{{mode||, for 20 seconds in total}}.||{{item|Melting Ice Cube}}
+| {{item|Cryogen|size=100px}}||Lead Cryogen into the [[Brimstone Crag]]s{{mode||, for 20 seconds in total}}.{{mode|| Once done, it keeps fighting for 60 seconds and must not be attacked before it is tamed.}}||{{item|Melting Ice Cube}}
 |-
-| {{item|Pyrogen|size=120px}}||Lead Pyrogen into the Surface [[Snow biome]].||{{item|Frozen Heater}}
+| {{item|Pyrogen|size=120px}}||Lead Pyrogen into the Surface [[Snow biome]]{{mode||, for 20 seconds in total}}.{{mode|| Once done, it keeps fighting for 60 seconds and must not be attacked before it is tamed.}}||{{item|Frozen Heater}}
 |-
-| {{item|The Twins|size=110px}}||Stare at each twin for at least 1 minute. You cannot break line of sight for more then 1 second, or the counter will reset.||{{item|}}
+| {{item|The Twins|size=110px}}||Stare at each twin (keep the mouse cursor on it) for at least {{mode|1 minute|40 seconds}}. You cannot break line of sight for more then {{mode|1 second|3 seconds}}, or the counter will reset. A twin stared at long enough stays done.{{mode|| The first twin stared at long enough becomes enraged: faster, and its contact damage is higher.}}||{{item|}}
 |-
 | {{item|The Destroyer|size=190px}}||Dash directly into the Destroyers head segment with a dash {{mode|5|8}} times. Note that the dash must not deal damage to the boss.||{{item|Shiny Lipstick}}
 |-
-| {{item|Skeletron Prime|size=60px}}||Have the [[Skull]] equipped for {{mode|1|2}} minute{{mode||s}}.||{{item|}}
+| {{item|Skeletron Prime|size=60px}}||Have the [[Skull]] equipped (as a helmet or a vanity helmet) for {{mode|1|2}} minute{{mode||s}}.||{{item|}}
 |-
-| {{item|Aquatic Scourge|size=180px}}||Bring Aquatic Scourge into the [[Ocean]]. The [[Sulphurous Sea]] does not count.||{{item|}}
+| {{item|Aquatic Scourge|size=180px}}||Bring Aquatic Scourge into the [[Ocean]]. The [[Sulphurous Sea]] does not count. It wakes up and chases the player as soon as one comes within 25 blocks of it, without having to be hit.||{{item|}}
 |-
 | {{item|Brimstone Elemental|size=60px}}||Have five new [[Town NPCs]] move into the brimstone crag while the Brimstone Elemental is alive.{{mode|| At most one NPC can arrive every 30 seconds.}} Note that if the player doesn't have any remaining npcs that have not moved in yet, that respawning npcs will count towards this goal as well.||{{item|}}
 |-

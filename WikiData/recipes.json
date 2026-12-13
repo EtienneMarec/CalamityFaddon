@@ -54838,6 +54838,56 @@
    "page": "Recipes_Imbuing Station_register.txt"
   },
   {
+   "result": "Slime Gun",
+   "amount": 1,
+   "stations": [
+    "Iron Anvil"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Gel"
+     ],
+     "stack": 30
+    },
+    {
+     "items": [
+      "Any Iron Bar"
+     ],
+     "stack": 4
+    }
+   ],
+   "page": "Recipes_Iron Anvil_register.txt",
+   "modes": [
+    "plus"
+   ]
+  },
+  {
+   "result": "Sparkle Slime Balloon",
+   "amount": 10,
+   "stations": [
+    "Iron Anvil"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Pink Gel"
+     ],
+     "stack": 2
+    },
+    {
+     "items": [
+      "Crystal Shard"
+     ],
+     "stack": 1
+    }
+   ],
+   "page": "Recipes_Iron Anvil_register.txt",
+   "modes": [
+    "plus"
+   ]
+  },
+  {
    "result": "Condenser",
    "amount": 1,
    "stations": [

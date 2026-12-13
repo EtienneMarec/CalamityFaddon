@@ -821,6 +821,15 @@ namespace CalamityFandom.Common.Debug
                 && Common.Taming.TamingSystem.WrestlePull == (plus ? 2 : 1) && Common.Taming.TamingSystem.WrestleZone == (plus ? 0.075f : 0.1f)
                 && Common.Taming.TamingSystem.WrestleMaxSpeed == (plus ? 1.82f : 2f),
                 "Taming : calmes des Inventors et de Skeletron, Brain en mats en un, Blight Slimes, bras de fer (08/12)");
+            // Retour du 13/12 : Twins au curseur (Calamity++ 40 s, 3 s de répit, premier œil enragé), calmes de Cryogen et
+            // Pyrogen (60 s), Slime Gun et Sparkle Slime Balloons fabricables hors Full Fandom seulement
+            bool slimeGun = Main.recipe.Take(Recipe.numRecipes).Any(r => r.createItem.type == ItemID.SlimeGun);
+            bool balloons = Main.recipe.Take(Recipe.numRecipes).Any(r => r.createItem.type == ItemID.GelBalloon);
+            Expect(Common.Taming.TamingSystem.Get("The Twins").Goal == (plus ? 2400 : 3600)
+                && Common.Taming.TamingSystem.TwinsResetTicks == (plus ? 180 : 60) && Common.Taming.TamingSystem.TwinsEnrage == plus
+                && Common.Taming.TamingSystem.Get("Cryogen").Calm == (plus ? 3600 : 0) && Common.Taming.TamingSystem.Get("Pyrogen").Calm == (plus ? 3600 : 0)
+                && slimeGun == !FandomMode.IsFull && balloons == !FandomMode.IsFull,
+                $"Taming (13/12) : Twins, calmes de Cryogen et Pyrogen, recettes Slime Gun {slimeGun} / Sparkle Slime Balloon {balloons} (hors Full Fandom)");
             // Fate (Taming du Wall of Flesh, 08/12) : réduction de la Rage de 35 % à 60 %, butin du mur apprivoisé
             Expect(System.Math.Abs(Content.Items.Taming.FatePlayer.RageDR(0.35f) - 0.35f) < 0.001f
                 && System.Math.Abs(Content.Items.Taming.FatePlayer.RageDR(1.10f) - 0.60f) < 0.001f
@@ -843,12 +852,13 @@ namespace CalamityFandom.Common.Debug
             NPC child = Fake(NPCID.BlueSlime);
             child.GetGlobalNPC<Content.Items.Taming.SpectatorNPC>().FromBoss = true;
             NPC king = Fake(NPCID.KingSlime);
-            Player fighter = Main.player[0];
-            bool wasActive = fighter.active, wasDead = fighter.dead;
-            Vector2 wasPos = fighter.position;
+            // [technique] Joueur neuf (le joueur 0 du serveur, créé avant le chargement des mods, n'a pas de ModPlayer)
+            Player saved = Main.player[0];
+            Player fighter = new Player { whoAmI = 0 };
             bool alone = Content.Items.Taming.SpectatorSystem.IsFightNPC(king), near, far, childFight;
             try
             {
+                Main.player[0] = fighter;
                 fighter.active = true;
                 fighter.dead = false;
                 fighter.Center = king.Center + new Vector2(800f, 0f);
@@ -859,9 +869,7 @@ namespace CalamityFandom.Common.Debug
             }
             finally
             {
-                fighter.active = wasActive;
-                fighter.dead = wasDead;
-                fighter.position = wasPos;
+                Main.player[0] = saved;
             }
             Expect(!childFight && near && !far && !alone,
                 $"Bloated Gel : nés d'un boss hors combat {!childFight}, boss près d'un combattant {near}, loin {!far}, sans joueur {!alone}");
@@ -959,8 +967,8 @@ namespace CalamityFandom.Common.Debug
             // King Slime : 5 min en Full Fandom (page), 3 min en Calamity++ (Balance/taming.json)
             float slimeGoal = Common.Taming.TamingSystem.Get("King Slime").Goal;
             Expect(slimeGoal == (FandomMode.IsPlus ? 3 : 5) * 60 * 60, $"Taming : objectif de King Slime ({slimeGoal / 3600f} min)");
-            // Route sans tuer : Slime Gun fabriqué, Yharon Soul Fragment chez les ennemis du Solar Pillar
-            Expect(Main.recipe.Take(Recipe.numRecipes).Any(r => r.createItem.type == ItemID.SlimeGun), "Taming : recette du Slime Gun");
+            // Route sans tuer : Yharon Soul Fragment chez les ennemis du Solar Pillar (Slime Gun : contrôle du 13/12 plus haut,
+            // recette de Calamity++ seulement)
             var solarRates = new List<DropRateInfo>();
             foreach (var r in Main.ItemDropsDB.GetRulesForNPCID(NPCID.SolarSolenian, false))
                 r.ReportDroprates(solarRates, new DropRateInfoChainFeed(1f));

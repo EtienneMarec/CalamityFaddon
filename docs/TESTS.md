@@ -18,6 +18,15 @@ gauche : l'appliquer à soi et à l'ennemi le plus proche).
 
 ## 1. Corrections à revérifier
 
+- [ ] (13/12) **Taming, retour du 13/12** (nouveau monde Hardmode) :
+      King Slime : Slime Gun fabricable à l'enclume en Calamity++ seulement (absent de la liste en Full Fandom) ; page
+      Vanilla item recipes. Queen Slime : 10 Sparkle Slime Balloons pour 2 Pink Gel + 1 Crystal Shard à l'enclume
+      (Calamity++) ; à 50 ballons elle passe en vol (phase 2) sans échec. Cumulomenace : en ruée dans un tas de nuages,
+      il rebondit et s'arrête. Cryogen / Pyrogen (Calamity++) : 60 s de combat après la réussite. Twins : garder le
+      curseur sur chaque œil, 1 min (Full Fandom, remise à zéro après 1 s ailleurs) ou 40 s (Calamity++, 3 s ; « ♥ »
+      quand un œil est fini, « ↺ » quand un compteur repart) ; en Calamity++, le premier fini rugit, devient rouge et plus
+      rapide. Skeletron Prime : Skull en casque ou en casque d'apparence 1 min (2 min en Calamity++). Aquatic Scourge :
+      s'approcher à 25 blocs le réveille ; il poursuit et ne repart plus ; le mener à l'Océan propre
 - [ ] Plus tard : **Draedon's Remote de jour** → la page appelle la Mechanical Horde, événement pas encore créé (de jour,
       il ne fait rien pour l'instant)
 
@@ -34,7 +43,8 @@ risque relevé par `legacy_risks.py` est écrit dans la ligne du lot (règle du 
 
 - [ ] (31/10, phase 2) **Taming** (en cours : validés King Slime, Desert Scourge, Eye of Cthulhu, Crabulon, Eater of Worlds,
       Brain of Cthulhu, The Hive Mind, The Perforators, Queen Bee, puis le 08/12 tout le pré-Hardmode : Skeletron, The
-      Slime God, Wall of Flesh, The Inventors, Wulfrum Excavator — fonctionnement seulement, l'équilibre sera vu pendant
+      Slime God, Wall of Flesh, The Inventors, Wulfrum Excavator, puis le 13/12 Cryogen, Pyrogen, The Destroyer
+      — fonctionnement seulement, l'équilibre sera vu pendant
       une partie de test complète ; liste dans `docs/decisions.md`) (nouveau monde, les deux modes) : King Slime arrosé au Slime Gun grossit, cœurs et
       « ♥ 25 % » ; sans le blesser 5 min → « King Slime has been tamed! », il disparaît et laisse son butin. Plus simples
       à tester : Desert Scourge mené à la plage, Eye of Cthulhu (30 tours), Ravager dans le Shimmer, Duke Fishron près

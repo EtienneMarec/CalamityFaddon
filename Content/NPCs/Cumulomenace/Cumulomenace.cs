@@ -504,10 +504,16 @@ namespace CalamityFandom.Content.NPCs.Cumulomenace
             Puffs(NPC.life <= 0 ? 60 : 3);
         }
 
-        /// <summary>Taming (page) : pendant une ruée, traverser un tas d'au moins 12 blocs de nuage compte une fois ; pas en phase 3.</summary>
+        /// <summary>
+        /// Taming (page) : pendant une ruée, entrer dans un tas d'au moins 12 blocs de nuage compte une fois ; pas en phase 3.
+        /// [validé 13/12, retour de l'utilisateur] Le tas de nuages l'arrête : il rebondit dessus (vitesse renvoyée à 30 %,
+        /// assez lent pour que la ruée s'arrête), dans toutes les phases.
+        /// </summary>
+        public const float CloudBounce = 0.3f;
+
         public override void PostAI()
         {
-            if (!Charging || chargeCounted || Phase >= 3f || Main.netMode == NetmodeID.MultiplayerClient)
+            if (!Charging || Main.netMode == NetmodeID.MultiplayerClient)
                 return;
             int clouds = 0;
             Point topLeft = NPC.position.ToTileCoordinates();
@@ -516,6 +522,13 @@ namespace CalamityFandom.Content.NPCs.Cumulomenace
                     if (WorldGen.InWorld(x, y) && Main.tile[x, y].HasTile && Main.tile[x, y].TileType is TileID.Cloud or TileID.RainCloud or TileID.SnowCloud)
                         clouds++;
             if (clouds < 12)
+                return;
+            // Rebond : la partie de la vitesse qui entre dans le tas est renvoyée
+            NPC.position -= NPC.velocity;
+            NPC.velocity = -NPC.velocity * CloudBounce;
+            NPC.netUpdate = true;
+            SoundEngine.PlaySound(SoundID.Item56, NPC.Center);
+            if (chargeCounted || Phase >= 3f)
                 return;
             chargeCounted = true;
             TamingSystem.AddProgress(TamingKey, 1f);
