@@ -5,6 +5,39 @@ ici et l'utilisateur essaie de le faire. **Déposer le PNG dans `wiki_sprites_cu
 (ex. `wiki_sprites_custom/Mars Bars.png`), puis cocher : les outils le prennent en priorité sur l'image du wiki.
 Format Terraria : pixel art en blocs de 2×2 pixels, fond transparent ; animation = images empilées verticalement.
 
+## Tailles attendues
+
+Tailles en pixels réels du fichier (un « pixel » du dessin = un bloc de 2×2). Pour les planches, on dessine **tourné
+vers la droite** (le jeu retourne l'image) ; le plus simple est de décalquer une texture de Terraria du même type.
+
+**Tailles fixes**
+
+| Élément | Taille du fichier | Détail |
+|---|---|---|
+| Icône de buff / debuff | **32 × 32** | une seule image |
+| Casque, masque porté (`_Head`) | **40 × 1120** | 20 images de 40 × 56 l'une sous l'autre (poses du corps) |
+| Plastron porté (`_Body`) | **360 × 224** | 9 colonnes × 4 lignes d'images de 40 × 56 (torse, bras, épaules) |
+| Jambières portées (`_Legs`) | **40 × 1120** | 20 images de 40 × 56 |
+| Accessoire porté (`_Back`, `_Front`, `_Neck`, `_Face`, `_Waist`, `_Shoes`, `_HandsOn`, `_HandsOff`, `_Shield`) | **40 × 1120** | 20 images de 40 × 56 : 0 debout, 1-4 utilisation, 5 saut, 6-19 marche |
+| Bloc (tuile qui se raccorde) | **288 × 270** | planche de raccords : 16 × 15 cases de 16 × 16, séparées de 2 px |
+| Mur | **468 × 180** | planche de raccords : 13 × 5 cases de 32 × 32, séparées de 4 px |
+| Objet posé (meuble) | **18 px par case** | chaque case de 16 × 16 + 2 px d'écart ; ex. 2 × 3 cases = 36 × 54 par style |
+| Bannière posée | **18 × 54** | 1 × 3 cases (image visible 16 × 48) |
+| Trophée posé | **54 × 54** | 3 × 3 cases |
+| Boîte à musique posée | **36 × 36** par image | 2 × 2 cases |
+
+**Tailles libres, avec un ordre de grandeur**
+
+| Élément | Habituel | Détail |
+|---|---|---|
+| Objet (inventaire et en main) | 20 à 40 px de côté (accessoires ~28 × 28, matériaux ~22 × 22, épées 40 à 60, fusils ~50 × 24) | au-delà de ~32 px, l'inventaire le réduit pour qu'il tienne dans la case |
+| Trophée, masque, bannière (objet) | ~32 × 32, ~24 × 24, ~12 × 28 | |
+| Icône de carte d'un boss (`_Head_Boss`) | ~26 à 32 px de côté | une seule image |
+| Tête de PNJ de ville (`_Head`, carte et logement) | ~26 × 26 | une seule image |
+| Ailes portées (`_Wings`) | ~ 80 × 60 par image | 4 images l'une sous l'autre (battement) |
+| Ballon porté (`_Balloon`) | ~ 20 × 30 | une seule image, au-dessus du joueur |
+| Ennemi, boss, projectile | selon le dessin | animation : images de même taille l'une sous l'autre |
+
 Trois listes : **1. inexistants** (rien sur le wiki : provisoire de Claude ou rien du tout), **2. repris ailleurs**
 (on affiche la texture d'autre chose), **3. améliorables** (le sprite du wiki est utilisé mais il manque quelque chose).
 Mise à jour : 31/10.
