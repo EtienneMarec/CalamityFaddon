@@ -19,7 +19,7 @@ namespace CalamityFandom.Content.Items.Taming
     /// Calamity++ seulement (Full Fandom : souvenir sans effet) : la Rage et l'Adrénaline ne donnent plus de dégâts, pour
     /// servir aux autres Taming. Rage : même durée, son bonus de dégâts devient une réduction des dégâts subis, de 35 % à
     /// 60 % (linéaire entre le bonus de base et le bonus le plus fort possible). Adrénaline : son bonus de dégâts devient
-    /// autant de vitesse de déplacement et de temps de vol. Sprite provisoire (docs/SPRITES.md).
+    /// autant de vitesse de déplacement et de temps de vol. Sprite de l'utilisateur (13/12, ankh, 40×40).
     /// </summary>
     public class Fate : ModItem
     {
@@ -27,7 +27,7 @@ namespace CalamityFandom.Content.Items.Taming
 
         public override void SetDefaults()
         {
-            Item.width = Item.height = 28;
+            Item.width = Item.height = 40;
             Item.accessory = true;
             Item.rare = ItemRarityID.LightRed;
             Item.value = Item.sellPrice(gold: 2);

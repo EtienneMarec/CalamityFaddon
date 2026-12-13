@@ -83,11 +83,11 @@ section Taming. Fichiers : `wiki_sprites_custom/<Nom>.png`.
 - [ ] Les 15 nommées par la page : ~~Bloated Gel~~ (fait), **Hydrated Pendant** (Desert Scourge), **Dizzy Lens**
       (Eye of Cthulhu), **Blessed Fungus** (Crabulon), **Worm Platter** (Eater of Worlds, nourriture), **En Passant**
       (Brain of Cthulhu), **Blighted Tome** (Hive Mind), **Ball of Worms** (Perforators ; le familier peut reprendre
-      l'Estranged Son), ~~Motherbrain~~ (fait), **Skeletron's Fist** (Skeletron), **Fate** (Wall of Flesh),
+      l'Estranged Son), ~~Motherbrain~~ (fait), **Skeletron's Fist** (Skeletron), ~~Fate~~ (fait),
       **Melting Ice Cube** (Cryogen), **Frozen Heater** (Pyrogen, boss inventé), **Shiny Lipstick** (Destroyer),
       **Worship 101** (Lunatic Cultist)
-- [ ] **Fate** (Wall of Flesh, fait le 08/12) — provisoire 28×28 de Claude (`Content/Items/Taming/Fate.png`, copié dans
-      `wiki_sprites_custom/Fate.png`). Attendu : accessoire ~28×28 (pendentif de chair à l'œil, idée libre).
+- [x] **Fate** (Wall of Flesh) — sprite de l'utilisateur (13/12, 40×40, ankh) dans `Content/Items/Taming/Fate.png` et
+      `wiki_sprites_custom/Fate.png`.
 - [x] **Bloated Gel** (King Slime) — sprite de l'utilisateur (13/12, 38×36) dans `Content/Items/Taming/BloatedGel.png`
       et `wiki_sprites_custom/Bloated Gel.png` ; pas de rendu porté (choix de l'utilisateur).
 - [x] **Motherbrain** (Queen Bee) — sprite de l'utilisateur (13/12, 40×40, télécommande) dans
