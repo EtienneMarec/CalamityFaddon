@@ -839,10 +839,32 @@ namespace CalamityFandom.Common.Debug
                 && !Content.Items.Taming.SpectatorSystem.IsBossNPC(Fake(NPCID.DD2Betsy)),
                 "Bloated Gel : lâchée par King Slime apprivoisé, équipe 6, boss reconnus (pas les ennemis ni les événements)");
             // Retour du 11/12 : un slime né de King Slime ne fait pas durer le combat (sinon l'état du porteur restait figé)
+            // Retour du 13/12 : un boss ne tient le combat que près d'un combattant vivant (joueur 0 prêté le temps du test)
             NPC child = Fake(NPCID.BlueSlime);
             child.GetGlobalNPC<Content.Items.Taming.SpectatorNPC>().FromBoss = true;
-            Expect(!Content.Items.Taming.SpectatorSystem.IsFightNPC(child) && Content.Items.Taming.SpectatorSystem.IsFightNPC(Fake(NPCID.KingSlime)),
-                "Bloated Gel : les PNJ nés d'un boss ne prolongent pas le combat");
+            NPC king = Fake(NPCID.KingSlime);
+            Player fighter = Main.player[0];
+            bool wasActive = fighter.active, wasDead = fighter.dead;
+            Vector2 wasPos = fighter.position;
+            bool alone = Content.Items.Taming.SpectatorSystem.IsFightNPC(king), near, far, childFight;
+            try
+            {
+                fighter.active = true;
+                fighter.dead = false;
+                fighter.Center = king.Center + new Vector2(800f, 0f);
+                near = Content.Items.Taming.SpectatorSystem.IsFightNPC(king);
+                childFight = Content.Items.Taming.SpectatorSystem.IsFightNPC(child);
+                fighter.Center = king.Center + new Vector2(Content.Items.Taming.SpectatorSystem.EngageRange + 500f, 0f);
+                far = Content.Items.Taming.SpectatorSystem.IsFightNPC(king);
+            }
+            finally
+            {
+                fighter.active = wasActive;
+                fighter.dead = wasDead;
+                fighter.position = wasPos;
+            }
+            Expect(!childFight && near && !far && !alone,
+                $"Bloated Gel : nés d'un boss hors combat {!childFight}, boss près d'un combattant {near}, loin {!far}, sans joueur {!alone}");
             // Heaven's Crown (09/12) : objet cité sans page (Calamity++ seulement), butin du Heavenly Ogsculite
             int crown = ModContent.ItemType<Content.Items.CalamityPlus.HeavensCrown>();
             Expect(WikiRecipes.ResolveItem("Heaven's Crown") == crown && Common.Modes.FullFandomHiding.PlusOnlyItems.Contains(crown)

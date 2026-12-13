@@ -104,9 +104,10 @@ Soothing is a new option presented by the Zoologist. If a boss has become untama
 |-
 | {{item|Moon Lord|size=160px}}||Bring Moon Lord to the 4th layer of the abyss, and wait for a [[Colossal Squid]] to spawn. Note that colossal squids will ignore the boss zen buff while Moon Lord is alive.||{{item|}}
 |}
+
 {{item/options|mode=table}}
 {| class="terraria lined sortable" style="margin:0; width:100%"
-! colspan="7" | Hardmode
+! colspan="7" | Godseeker
 |-
 ! style = "width: 15%"| Boss
 ! style = "width: 5%"| Name
@@ -140,6 +141,19 @@ Soothing is a new option presented by the Zoologist. If a boss has become untama
 |-
 | {{item|Supreme Calamitas|size=40px}}||Tame all previous bosses, and then press alt-f4 once Calamitas is at 5% HP.||{{item|}}
 |-
+|}
+
+{{item/options|mode=table}}
+{| class="terraria lined sortable" style="margin:0; width:100%"
+! colspan="7" | Epilogue
+|-
+! style = "width: 15%"| Boss
+! style = "width: 5%"| Name
+! style = "width: 65%" | Method
+! style = "width: 10%" | Reward
+! style = "width: 5%"| Reward Name
+|-
+| colspan="5" | {{Todo|1=The taming methods of the Epilogue bosses (the "Epilogue Challenges" of the [[Calamity Mod Wiki|main page]]) are not written yet.}}
 |}
 {{item/options|reset}}
 

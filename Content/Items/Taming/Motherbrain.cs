@@ -122,18 +122,15 @@ namespace CalamityFandom.Content.Items.Taming
         /// <summary>[validé 10/12] Taille : un peu moins de 2 blocs (32 px) de haut et de long. Dessin de 30 px, collision de
         /// 28 px (passe dans un tunnel de 2 blocs).</summary>
         public const int DrawSize = 30, HitboxSize = 28;
-        /// <summary>[choix 11/12] Mode FPV : vitesse d'inclinaison et retour à plat (rad/tick), inclinaison max (~57°),
-        /// gravité, poussée (haut / sans touche = vol stationnaire à plat / bas), freinage de l'air, vitesse max.</summary>
-        public const float TiltRate = 0.06f, LevelRate = 0.08f, MaxTilt = 1f, Gravity = 0.25f,
+        /// <summary>[choix 11/12] Mode FPV : vitesse de rotation (rad/tick, sans limite ni retour à plat), gravité, poussée
+        /// (haut / sans touche = vol stationnaire à plat / bas), freinage de l'air, vitesse max.</summary>
+        public const float RollRate = 0.09f, Gravity = 0.25f,
             ThrustUp = 0.55f, ThrustDown = 0.08f, AirDrag = 0.985f, FpvMaxSpeed = 16f;
-        /// <summary>[choix 11/12] Mode acro : vitesse de rotation (rad/tick), sans limite ni retour à plat.</summary>
-        public const float AcroRate = 0.09f;
 
         /// <summary>Inclinaison du mode FPV (envoyée avec le projectile pour que les autres la voient).</summary>
         private ref float Tilt => ref Projectile.ai[0];
-        /// <summary>Mode de pilotage (envoyé avec le projectile) : 0 simple, 1 FPV (angle), 2 acro.</summary>
+        /// <summary>Mode de pilotage (envoyé avec le projectile) : 0 simple, 1 FPV.</summary>
         private bool Fpv => Projectile.ai[1] != 0f;
-        private bool Acro => Projectile.ai[1] == 2f;
         /// <summary>[choix 10/12] Minage lent : un coup de pioche toutes les 30 ticks sur le bloc qu'elle pousse, avec la
         /// meilleure pioche du joueur (35 au moins, comme la Copper Pickaxe) : la terre cède en ~1,5 s.</summary>
         public const int MineEvery = 30, MinPickPower = 35;
@@ -179,7 +176,6 @@ namespace CalamityFandom.Content.Items.Taming
                 Projectile.ai[1] = FandomClientConfig.Instance.MotherbrainControls switch
                 {
                     FandomClientConfig.DroneControls.FPV => 1f,
-                    FandomClientConfig.DroneControls.Acro => 2f,
                     _ => 0f,
                 };
                 Vector2 dir = Fpv ? FlyFpv(input) : FlySimple(input);
@@ -220,19 +216,14 @@ namespace CalamityFandom.Content.Items.Taming
             return dir;
         }
 
-        /// <summary>Pilotage FPV [validé 11/12, demande de l'utilisateur] : gauche/droite inclinent l'abeille (elle revient à
-        /// plat quand on lâche), haut/bas règlent la poussée, qui part du dessus de l'abeille ; la gravité agit. Sans touche,
-        /// la poussée tient l'abeille en l'air à plat, et inclinée elle avance en perdant de l'altitude. Acro [validé 11/12] :
-        /// gauche/droite la font tourner sans limite ni retour à plat (saltos possibles).</summary>
+        /// <summary>Pilotage FPV [validé 13/12, demande de l'utilisateur : l'ancien mode Acro, sous le nom FPV ; le mode
+        /// « angle » qui remettait l'abeille à plat est retiré] : gauche/droite la font tourner sans limite ni retour à plat
+        /// (saltos possibles), haut/bas règlent la poussée, qui part du dessus de l'abeille ; la gravité agit. Sans touche, la
+        /// poussée tient l'abeille en l'air à plat, et inclinée elle avance en perdant de l'altitude.</summary>
         private Vector2 FlyFpv(MotherbrainPlayer input)
         {
             int roll = (input.Right ? 1 : 0) - (input.Left ? 1 : 0);
-            if (Acro)
-                Tilt = MathHelper.WrapAngle(Tilt + roll * AcroRate);
-            else if (roll != 0)
-                Tilt = MathHelper.Clamp(Tilt + roll * TiltRate, -MaxTilt, MaxTilt);
-            else
-                Tilt -= Math.Sign(Tilt) * Math.Min(Math.Abs(Tilt), LevelRate);
+            Tilt = MathHelper.WrapAngle(Tilt + roll * RollRate);
             float thrust = input.Up ? ThrustUp : input.Down ? ThrustDown : Gravity;
             Projectile.velocity += new Vector2((float)Math.Sin(Tilt), -(float)Math.Cos(Tilt)) * thrust;
             Projectile.velocity.Y += Gravity;

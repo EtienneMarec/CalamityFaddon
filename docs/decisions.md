@@ -532,8 +532,8 @@ l'effet, vulnérable = 200 %). Tout le reste est un choix, réglable dans `Commo
   - **[validé 09/12]** Les boss, leurs morceaux, leurs sbires et leurs projectiles font comme si le porteur n'existait pas ;
     il ne peut pas les toucher. Pas les événements (ni leurs mini-boss, ni la Boss Rush), pas les ennemis ordinaires.
   - **[validé 09/12]** État figé pendant tout le combat, même avec un délai ou une animation d'apparition ; **[choix]** le
-    verrou dure encore 5 s après le dernier boss (changements de phase, boss qui en appelle un autre ; Draedon compte comme
-    boss pour les Exo Mechs).
+    verrou dure encore 2 s après le dernier boss (5 s jusqu'au 13/12 ; changements de phase, boss qui en appelle un autre ;
+    Draedon compte comme boss pour les Exo Mechs).
   - **[validé 09/12]** Équipe à part pendant le combat : équipe 6 (Terraria en a 6, de 0 à 5 ; `Main.teamColor` agrandi,
     blanche comme « aucune équipe », donc invisible). Elle coupe les effets d'équipe (boosters Nebula, effets des autres
     mods qui suivent l'équipe) entre porteurs et combattants ; l'équipe d'avant revient après. Changer d'équipe est
@@ -557,6 +557,11 @@ l'effet, vulnérable = 200 %). Tout le reste est un choix, réglable dans `Commo
     est en vie (+5 s) : les PNJ nés d'un boss (slimes de King Slime) n'en font plus partie, sinon ceux qui survivaient au
     boss figeaient l'état pour de bon. Ils ne comptent comme « du boss » que pendant le combat. L'état est recalculé à
     chaque tick hors combat. **[choix]** Pendant un combat, l'infobulle de la gelée dit si l'on est spectateur ou non.
+  - **[technique, retour du 13/12]** Le combat durait encore bien après sa fin : un boss apprivoisé qui part (jusqu'à 6 s
+    d'animation, `TamingLeave`), ou un boss qui fuit ou attend loin, le faisait durer. Un boss ne tient plus le combat
+    que s'il ne part pas (Taming) et qu'un combattant (vivant, sans la gelée) est à moins de 6000 px (375 blocs) ; délai
+    ramené à 2 s. **[choix]** L'infobulle donne ce qui tient le combat : le nom du boss, ou « ends in N s » pendant le
+    délai (pour trouver la cause si le problème revient).
 
   **[technique, 11/12]** Les effets des récompenses du Taming (Fate, Bloated Gel, Motherbrain) agissent hors Full
   Fandom, donc aussi en Minimal (Calamity++ sans `Balance/`), comme les objets « Calamity++ seulement ».
@@ -578,14 +583,12 @@ l'effet, vulnérable = 200 %). Tout le reste est un choix, réglable dans `Commo
     coup de pioche toutes les 30 ticks, avec la meilleure pioche de l'inventaire (35 au moins, Copper Pickaxe) : la
     terre cède en ~1,5 s, ce que la pioche ne peut pas miner reste. Une porte fermée (de Terraria ou d'un mod) s'ouvre
     quand elle fonce dedans, et se referme quand elle est à 4 blocs. Pas les trappes ni les grandes portes (Tall Gate).
-  - **[validé 11/12]** Mode de pilotage **FPV** au choix (réglage client `MotherbrainControls`, Simple par défaut) :
-    gauche/droite inclinent l'abeille, haut/bas règlent la poussée, la gravité agit. **[choix]** Mode « angle » (elle se
-    remet à plat quand on lâche, inclinaison max ~57°, 0,06 rad/tick, retour 0,08), gravité 0,25, poussée 0,55 en haut,
-    0,25 sans touche (vol stationnaire à plat), 0,08 en bas, freinage de l'air ×0,985, vitesse max 16. Minage et portes
-    dans le sens de l'inclinaison (au-delà de ~11°) et de la poussée.
-  - **[validé 11/12]** Mode **Acro** (2e choix de la liste : Simple, Acro, FPV) : comme FPV, mais gauche/droite font
-    tourner l'abeille sans limite ni retour à plat (saltos). **[choix]** 0,09 rad/tick ; poussée toujours depuis le
-    dessus de l'abeille, même à l'envers.
+  - **[validé 13/12]** Mode de pilotage **FPV** au choix (réglage client `MotherbrainControls` : Simple, par défaut, ou
+    FPV) : gauche/droite font tourner l'abeille sans limite ni retour à plat (saltos), haut/bas règlent la poussée, la
+    gravité agit. C'est l'ancien mode Acro sous le nom FPV ; le mode FPV « angle » du 11/12 (retour à plat quand on lâche)
+    est retiré à la demande de l'utilisateur. **[choix]** 0,09 rad/tick, gravité 0,25, poussée 0,55 en haut, 0,25 sans
+    touche (vol stationnaire à plat), 0,08 en bas, toujours depuis le dessus de l'abeille (même à l'envers), freinage de
+    l'air ×0,985, vitesse max 16. Minage et portes dans le sens de l'inclinaison (au-delà de ~11°) et de la poussée.
   - **[technique]** En multijoueur, le serveur envoie au pilote le terrain autour de l'abeille
     (`RemoteClient.CheckSection`), sinon il ne le reçoit qu'autour du personnage.
   - **[choix]** Outil, rareté 3 (Orange), vente 1 or ; sprite provisoire de Claude (cerveau rayé de miel).

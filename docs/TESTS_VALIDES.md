@@ -6,6 +6,14 @@ détail » de `docs/TESTS.md`).
 
 ---
 
+## Retour du 11/12 (validé le 13/12)
+
+- [x] (11/12) **Motherbrain, modes de pilotage** (Options du mod → Fandom Client Config → Motherbrain bee controls) :
+      le mode Acro (gauche/droite la font tourner sans revenir à plat, saltos, à l'envers haut la pousse vers le bas ;
+      haut/saut = plus de poussée, bas = moins ; sans touche elle tient en l'air à plat), minage et portes dans le sens de
+      l'inclinaison et de la poussée, mode Simple inchangé. Le mode FPV « angle » (retour à plat) est retiré : l'Acro prend
+      son nom (à revérifier dans `TESTS.md`)
+
 ## Retour du 10/12 (validé le 11/12)
 
 - [x] (10/12) **Motherbrain** (Taming de la Queen Bee ; `/wikigive Motherbrain`, Calamity++) : la reine apprivoisée le lâche.

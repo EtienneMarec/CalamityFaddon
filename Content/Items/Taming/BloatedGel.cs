@@ -2,6 +2,7 @@ using System;
 using System.Collections.Generic;
 using System.IO;
 using CalamityFandom.Common.Config;
+using CalamityFandom.Common.Taming;
 using CalamityFandom.Content.NPCs.Inventors;
 using CalamityMod.CalPlayer;
 using CalamityMod.Events;
@@ -51,11 +52,14 @@ namespace CalamityFandom.Content.Items.Taming
             if (!FandomMode.IsFull)
             {
                 // [choix 11/12] État affiché pendant un combat, pour savoir si la gelée agit (retour du 11/12)
+                // [choix 13/12] avec ce qui tient le combat : le boss, ou le temps qui reste après son départ (retour du 13/12)
                 if (SpectatorSystem.Locked)
                 {
                     bool on = Main.LocalPlayer.GetModPlayer<SpectatorPlayer>().Spectating;
+                    string cause = SpectatorSystem.FightCause ?? Language.GetTextValue("Mods.CalamityFandom.Items.BloatedGel.Ending",
+                        (SpectatorSystem.GraceLeft + 59) / 60);
                     tooltips.Add(new TooltipLine(Mod, "SpectatorState", Language.GetTextValue(
-                        "Mods.CalamityFandom.Items.BloatedGel." + (on ? "LockedOn" : "LockedOff"))) { OverrideColor = Color.LightGray });
+                        "Mods.CalamityFandom.Items.BloatedGel." + (on ? "LockedOn" : "LockedOff"), cause)) { OverrideColor = Color.LightGray });
                 }
                 return;
             }
@@ -206,10 +210,18 @@ namespace CalamityFandom.Content.Items.Taming
     {
         /// <summary>[validé 09/12] Équipe à part des spectateurs (Terraria en a 6, de 0 à 5) ; blanche comme « aucune ».</summary>
         public const int Team = 6;
-        /// <summary>[choix] Le verrou dure encore 5 s après le dernier boss (phases, boss qui en appelle un autre).</summary>
-        public const int GraceTicks = 300;
+        /// <summary>[choix 13/12] Le verrou dure encore 2 s après le dernier boss (phases, boss qui en appelle un autre) ;
+        /// 5 s avant le retour du 13/12, qui trouvait la fin trop lente.</summary>
+        public const int GraceTicks = 120;
+        /// <summary>[choix 13/12] Un boss ne tient le combat que si un combattant (vivant, sans la gelée) est à moins de
+        /// 6000 px (375 blocs) : un boss qui s'en va (jour, joueurs morts, joueurs partis loin) ne bloque plus.</summary>
+        public const float EngageRange = 6000f;
 
         public static bool Locked => graceTimer > 0;
+        /// <summary>Ticks restants du verrou (infobulle).</summary>
+        public static int GraceLeft => graceTimer;
+        /// <summary>Nom du boss qui tient le combat ce tick, null pendant le délai qui suit (infobulle).</summary>
+        public static string FightCause;
         private static int graceTimer;
         private static int spectators;
         private static NPC scaling;
@@ -249,6 +261,13 @@ namespace CalamityFandom.Content.Items.Taming
                 Array.Resize(ref Main.teamColor, Team);
         }
 
+        // Pas de combat hérité d'un autre monde
+        public override void ClearWorld()
+        {
+            graceTimer = 0;
+            FightCause = null;
+        }
+
         public override void PostSetupContent()
         {
             if (ModContent.TryFind<ModNPC>("CalamityMod", "Draedon", out var draedon))
@@ -264,7 +283,20 @@ namespace CalamityFandom.Content.Items.Taming
         /// retour du 11/12] Avant, les slimes de King Slime restés après sa mort comptaient : le combat ne finissait jamais,
         /// et l'état du porteur restait figé (actif après avoir retiré la gelée, inactif après l'avoir mise).
         /// </summary>
-        public static bool IsFightNPC(NPC npc) => IsBossNPC(npc, 0, false);
+        public static bool IsFightNPC(NPC npc) => IsBossNPC(npc, 0, false) && !TamingLeave.IsLeaving(npc) && Engaged(npc);
+
+        /// <summary>
+        /// [technique, retour du 13/12] Un boss apprivoisé qui part (jusqu'à 6 s d'animation), ou un boss qui fuit ou attend
+        /// loin de tout combattant, faisait durer le combat bien après sa vraie fin.
+        /// </summary>
+        private static bool Engaged(NPC npc)
+        {
+            foreach (Player p in Main.ActivePlayers)
+                if (!p.dead && !p.GetModPlayer<SpectatorPlayer>().Spectating
+                    && p.DistanceSQ(npc.Center) < EngageRange * EngageRange)
+                    return true;
+            return false;
+        }
 
         private static bool IsBossNPC(NPC npc, int depth, bool children)
         {
@@ -293,10 +325,13 @@ namespace CalamityFandom.Content.Items.Taming
 
         public override void PostUpdateNPCs()
         {
-            bool fight = false;
+            NPC holder = null;
             foreach (NPC npc in Main.ActiveNPCs)
-                if (IsFightNPC(npc)) { fight = true; break; }
-            graceTimer = fight ? GraceTicks : Math.Max(0, graceTimer - 1);
+                if (IsFightNPC(npc)) { holder = npc; break; }
+            if (holder != null && holder.realLife >= 0 && holder.realLife < Main.maxNPCs && Main.npc[holder.realLife].active)
+                holder = Main.npc[holder.realLife];
+            FightCause = holder?.FullName;
+            graceTimer = holder != null ? GraceTicks : Math.Max(0, graceTimer - 1);
         }
 
         public override void PostUpdatePlayers()

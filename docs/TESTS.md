@@ -18,18 +18,17 @@ gauche : l'appliquer à soi et à l'ennemi le plus proche).
 
 ## 1. Corrections à revérifier
 
-- [ ] (11/12) **Motherbrain, mode FPV** (Options du mod → Fandom Client Config → Motherbrain bee controls → FPV) :
-      gauche/droite inclinent l'abeille (elle revient à plat quand on lâche), haut/saut = plus de poussée, bas = moins ;
-      sans touche, elle tient en l'air à plat et, inclinée, avance en descendant doucement. Minage et portes : dans le sens
-      de l'inclinaison et de la poussée. Le mode Simple reste comme avant. Infobulle : ligne sur les réglages.
-      **Acro** (2e choix) : gauche/droite la font tourner sans revenir à plat, saltos possibles ; à l'envers, haut la
-      pousse vers le bas
-- [ ] (09/12) **Bloated Gel** — **revérifier (11/12)** : la mettre ou la retirer hors combat agit tout de suite,
-      même s'il reste des slimes de King Slime ; pendant un combat, l'infobulle dit si vous êtes spectateur ou non.
+- [ ] (13/12) **Motherbrain, mode FPV** (Options du mod → Fandom Client Config → Motherbrain bee controls) : la liste
+      n'a plus que Simple et FPV ; FPV se pilote comme l'ancien Acro (gauche/droite la font tourner sans revenir à plat,
+      saltos possibles, à l'envers haut la pousse vers le bas). Infobulle : « FPV flight controls can be chosen... »
+- [ ] (09/12) **Bloated Gel** — **revérifier (13/12)** : le combat finit 2 s après la mort (ou le départ, Taming) du
+      boss, ou dès que le boss est à plus de 375 blocs de tout combattant ; l'infobulle donne entre parenthèses ce qui
+      tient le combat (nom du boss, puis « ends in 2 s ») : si ça dure encore, me dire ce qu'elle affiche.
+      (11/12) : la mettre ou la retirer hors combat agit tout de suite, même s'il reste des slimes de King Slime.
       (Taming de King Slime ; `/wikigive Bloated Gel`, à tester à deux en multijoueur, Calamity++) :
       King Slime apprivoisé la lâche. Avec la gelée : un boss ne vous cible pas, ne vous touche pas (corps, sbires,
       projectiles), et vous ne pouvez pas le toucher ; seul avec la gelée, le boss repart ; ennemis ordinaires et
-      événements normaux. Pendant le combat, la retirer ou la mettre ne change rien avant la fin (+5 s) ; le porteur passe
+      événements normaux. Pendant le combat, la retirer ou la mettre ne change rien avant la fin (+2 s) ; le porteur passe
       sans couleur d'équipe et ne peut plus en changer, puis retrouve la sienne. Soin du Spectre : ne va plus entre porteur
       et combattant. Full Fandom : infobulle « A keepsake... », aucun effet. Pages Bloated Gel et Aggro du wiki
 - [ ] Plus tard : **Draedon's Remote de jour** → la page appelle la Mechanical Horde, événement pas encore créé (de jour,

@@ -12,7 +12,7 @@
 * {{mode||[[Events]] (including their mini-bosses, such as the Pumpking or Betsy, and the [[Boss Rush]]) and ordinary enemies are not affected.}}
 
 == Notes ==
-* {{mode||The effect is locked for the whole fight, and for 5 seconds after the last boss is gone (phase changes, a boss calling another one): putting the Bloated Gel on or taking it off during a fight only takes effect afterwards.}}
+* {{mode||The effect is locked for the whole fight, and for 2 seconds after the last boss is gone (phase changes, a boss calling another one). A boss only keeps the fight going while a fighter (a living player without the Bloated Gel) is within 375 blocks of it: a boss that flees, or that is leaving after being [[Taming|tamed]], does not: putting the Bloated Gel on or taking it off during a fight only takes effect afterwards.}}
 * {{mode||To prevent wearers from supporting the fighters, they are moved to a separate, invisible team while a boss is alive: team effects such as Nebula boosters or the buffs and heals of other mods no longer go between wearers and fighters. [[tgc:Spectre armor|Spectre]] healing, which ignores teams when nobody has PvP enabled, is blocked separately. Wearers cannot take part in PvP while a boss is alive.}}
 * {{mode||Wearers are not counted when a boss's health is scaled to the number of players.}}
 * {{mode||Wearers do not count as being in a boss fight for Calamity's mechanics (adrenaline, respawn time).}}
