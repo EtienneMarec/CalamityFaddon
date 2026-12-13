@@ -299,7 +299,7 @@ def cmd_files(args, wiki):
     source = {t: source_key(files[t]) for t in selected(files, args)}
     todo = [t for t in source if state["files"].get(t) != source[t] or args.only]
     print(f"{len(todo)} fichiers à comparer avec le wiki")
-    errors, done = [], 0
+    errors, done, sent = [], 0, []
     workers = max(1, args.workers)
     free = queue.Queue()  # sessions libres : une session (requests.Session) ne sert qu'un envoi à la fois
     for w in [wiki] + [Wiki(wiki.cfg) for _ in range(workers - 1)]:
@@ -349,9 +349,29 @@ def cmd_files(args, wiki):
                 else:
                     state["files"][t] = source[t]
                     done += 1
+                    sent.append(t)
         save_state(state)
         print(f"  {min(i + BATCH, len(todo))}/{len(todo)} ({done} envoyés)")
+    purge_users(wiki, sent)
     report([], errors, "fichiers")
+
+
+def purge_users(wiki, titles):
+    """Nouvelle version d'une image (13/12, retour de l'utilisateur) : le wiki garde en cache les pages qui l'affichent
+    avec l'ancienne. On purge le fichier et les pages qui l'utilisent (forcelinkupdate), par lots."""
+    if not titles:
+        return
+    pages = set(titles)
+    for t in titles:
+        try:
+            data = wiki.get(action="query", list="imageusage", iutitle=t, iulimit="500")
+            pages.update(p["title"] for p in data["query"]["imageusage"])
+        except Exception as e:  # une page de plus ou de moins : on n'arrête pas l'envoi pour ça
+            print("  imageusage", t, e)
+    pages = sorted(pages)
+    for i in range(0, len(pages), 50):
+        wiki.post(action="purge", titles="|".join(pages[i:i + 50]), forcelinkupdate="1")
+    print(f"  {len(pages)} pages purgées (images envoyées et pages qui les affichent)")
 
 
 def report(conflicts, errors, kind):
