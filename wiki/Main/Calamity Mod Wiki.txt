@@ -326,6 +326,7 @@ A-->{{flexstart|itembox|class=main-title|justify=center|alignlines=center|aligni
 						--><div> {{item|Spy|image=Spy Emblem.png|size=20px}}</div><!--
 						--><div> {{item|Status messages|image=Stat Meter.png|size=20px}}</div><!--
 						--><div> {{item|Taming|image=Heart.png|size=20px}}</div><!--
+						--><div> [[Unfinished content]]</div><!--
 						--><div> {{item|Starborn Princess|Transmogrification|image=Yharim Bar.png|size=20px}} {{fantag|Calamity: Community Remix}}</div><!--
 					-->{{flexend}}<!--
 				-->{{flexend}}<!--

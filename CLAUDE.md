@@ -52,6 +52,7 @@ python tools/legacy_risks.py                    # portages qui réutilisent une 
 python tools/gen_weapons_page.py                # page Weapons de wiki/ rangée par classe, type et stade
 python tools/gen_events_page.py                 # page Events de wiki/ (sections d'Invasions + événements du mod)
 python tools/gen_other_content_page.py         # page Other content de wiki/ (pages de contenu qu'aucun lien ne relie à l'accueil)
+python tools/gen_unfinished_page.py            # page Unfinished content de wiki/ (tout ce qui n'est pas fait ou que le wiki laisse inachevé)
 python tools/gen_vanilla_recipes_page.py        # page Vanilla item recipes de wiki/ (recettes du wiki pour Terraria)
 python tools/check_crafting_trees.py            # arbres de craft du wiki / recettes appliquées -> reports/crafting_trees.md
 python tools/miraheze_export.py                 # wiki/ -> miraheze/ : wiki en ligne (calamityfaddon.miraheze.org), docs/WIKI.md

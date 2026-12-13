@@ -6799,3 +6799,16 @@ Page Caelus (addon « Deimos, the Starborn Princess »), entrée par le Q.C.S.T.
 - Nouvelle page **Other content** (`tools/gen_other_content_page.py`), reliée depuis l'accueil : les pages de contenu
   qu'aucun lien ne relie à l'accueil, rangées par type d'infobox (sous-pages, homonymies et pages d'utilisateurs exclues).
   Pas de bandeau.
+- **[validé 13/12, demande de l'utilisateur]** Nouvelle page **Unfinished content** (`tools/gen_unfinished_page.py`),
+  reliée depuis l'accueil, sans bandeau : tout ce que le wiki décrit et que le mod ne fait pas, ou que le wiki laisse
+  inachevé, pour préparer ce qui demandera de la réflexion. Sections : boss (Future bosses ; tous les boss de l'Ultimate
+  et de la Super Ultimate Final Challenge Rush avec leur état ; autres boss à faire), biomes et lieux (pages à faire ou
+  en partie faites de la navbox Biomes et de l'accueil ; lieux du champ environment/biome sans page, ex. The Melt de The
+  Cauldron), événements, ennemis et objets (pages à faire ; noms cités sans page, avec un sprite dans `fandom_sprites/`
+  ou seulement un nom, objets groupés par la page qui les cite), travail en cours (pages `{{stub}}`, parchemins « WIP »,
+  valeurs WIP/TBA), pages en partie faites (`{{Todo}}` ou TODO dans la classe), autres pages à faire. État = celui du
+  bandeau en ligne. **[choix]** Repérage des noms cités : ennemi si nommé dans une infobox de PNJ d'une autre page,
+  dans une liste d'ennemis (Enemies, Master Template Items/*NPCs), dans le paramètre `monsters=` d'un biome, une section
+  « Enemies/Creatures » ou une phrase « spawns/summons {{item|...}} » ; objet sinon ({{item}} ou ligne de butin).
+  Écartés : noms de Terraria, messages de statut, sons, noms internes (BrimstoneBarrage), morceaux et icônes d'un PNJ
+  qui a sa page. Les pages Other content et Unfinished content sont ignorées du parcours d'Other content.

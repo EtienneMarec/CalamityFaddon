@@ -4,7 +4,7 @@ trouvent que par la recherche.
 
 Ne sont pas listées : sous-pages (« X/dpl », « Recipes/... », « Master Template Items/... »), homonymies, pages
 d'utilisateurs. La page elle-même est reliée depuis l'accueil (section Mechanics) ; elle est ignorée du parcours, pour
-que la relancer donne la même liste.
+que la relancer donne la même liste, comme Unfinished content (tools/gen_unfinished_page.py).
 
 Usage : python tools/gen_other_content_page.py   (réécrit wiki/Main/Other content.txt)
 """
@@ -71,7 +71,7 @@ def main():
         cache[t] = links
         return links
 
-    seen = {START, TITLE}
+    seen = {START, TITLE, "Unfinished content"}  # cette page lie tout ce qui est à faire : ignorée aussi
     queue = collections.deque([START])
     while queue:
         t = queue.popleft()
