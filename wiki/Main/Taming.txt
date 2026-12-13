@@ -20,7 +20,7 @@ Soothing is a new option presented by the Zoologist. If a boss has become untama
 |-
 | {{item|Wulfrum Excavator|size=200px}}||Lead the Wulfrum Excavator to 10 veins of naturally spawning ore, which it will dig up automatically.||{{item|Wulfrum Lenses}}
 |-
-| {{item|King Slime|size=100px}}||Keep King Slime [[Slimed]] with the [[Slime Gun]] for a combined total of {{mode|5|3}} minutes. He will grow larger as he is sprayed, reaching a maximum size of 50% larger then his initial state.{{mode|| The [[Slime Gun]] can be crafted at an anvil (see [[Vanilla item recipes]]).}}||{{item|Bloated Gel}}
+| {{item|King Slime|size=100px}}||Keep King Slime [[Slimed]] with the [[Slime Gun]] for a combined total of {{mode|5|3}} minutes. He will grow larger as he is sprayed, reaching a maximum size of 50% larger then his initial state.{{mode|| The [[Slime Gun]] can be crafted at an anvil (see [[Vanilla item recipes]]).}}||{{item|Bloated Gel|size=19px}}
 |-
 | {{item|Desert Scourge|size=170px}}||Lead Desert Scourge to the [[Ocean]]{{mode||, for 40 seconds in total}}. The [[Sulphurous Sea]] does not count.||{{item|Hydrated Pendant}}
 |-
@@ -36,13 +36,13 @@ Soothing is a new option presented by the Zoologist. If a boss has become untama
 |-
 | {{item|The Perforators|size=170px}}||Spawn 50 worms during the fight. Each worm will transform into an [[Estranged Son]] after around 5 seconds. The Estranged Sons cannot be killed for the tame to work.||{{item|Ball of Worms}}
 |-
-| {{item|Queen Bee|size=80px}}||Bring {{mode|100|40}} bees into a hive biome.{{mode|| Only the small bees released by broken Hive blocks and falling Bee Hives count; tools do not hurt them.}} Upon doing so, Queen Bee will spawn, and will instantly be tamed.||{{item|Motherbrain}}
+| {{item|Queen Bee|size=80px}}||Bring {{mode|100|40}} bees into a hive biome.{{mode|| Only the small bees released by broken Hive blocks and falling Bee Hives count; tools do not hurt them.}} Upon doing so, Queen Bee will spawn, and will instantly be tamed.||{{item|Motherbrain|size=20px}}
 |-
 | {{item|Skeletron|size=140px}}||Arm Wrestle the [[Old Man]]. The 'Arm Wrestle' option can be accessed by going down 3 options, permanently revealing it.{{mode|| The Old Man pulls harder. Skeletron then appears: every 30 seconds of fight, the Old Man challenges you again, first to a shell game, then to a memory game. Skeletron's hands leave after one game and come back after the next. Win all three to tame Skeletron; it keeps fighting for 30 more seconds and must not be attacked before it is tamed.}}||{{item|Skeletron's Fist}}
 |-
 | {{item|The Slime God|size=160px}}||Have both slime gods absorb 20 of their respective [[Blight Slime]]. Note that blight slimes will ignore boss zen while the Slime God is alive.{{mode|| Both kinds of Blight Slime appear in any [[Corruption]] or [[Crimson]] biome during the fight.}}||{{item|}}
 |-
-| {{item|Wall of Flesh|size=100px}}||Lead the Wall of Flesh to the [[Guide]]. They must be at most 50 blocks from each other for this to count, and it must be the eyes and/or the mouth.{{mode|| The Guide cannot come back during the first 3 minutes of the fight.}}||{{item|Fate}}
+| {{item|Wall of Flesh|size=100px}}||Lead the Wall of Flesh to the [[Guide]]. They must be at most 50 blocks from each other for this to count, and it must be the eyes and/or the mouth.{{mode|| The Guide cannot come back during the first 3 minutes of the fight.}}||{{item|Fate|size=20px}}
 |}
 {{item/options|reset}}
 
