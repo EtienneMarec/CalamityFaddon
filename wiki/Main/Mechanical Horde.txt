@@ -6,7 +6,7 @@ The '''Mechanical Horde''' is an event that occurs in [[The Exosphere]]. It does
 
 The event consists of 9 waves of buffed mechanical enemies from throughout the game's progression, with most waves requiring specific [[challenges]] to be defeated before progressing to the next wave. All enemies in the event have massively increased health and damage. After the 9th wave, the event ends with a fight against [[Mechdusa]], a combination of the three mechanical challenges usually exclusive to [[Get fixed boi]] worlds.
 
-Upon reaching the end of the event, [[Draedon]] appears to give the player the {{item|Encrypted Schematic (Exosphere)}}, allowing them to craft the {{item|Auric Quantum Cooling Cell}} and complete [[The Codebreaker]]. After completion of the event, Draedon's Remote will become unusable in the Exosphere, preventing the event from being restarted. Completion also allows [[La Ruga]] to spawn in the Exosphere.
+{{Todo|1=Upon reaching the end of the event, [[Draedon]] appears to give the player the {{item|Encrypted Schematic (Exosphere)}}, allowing them to craft the {{item|Auric Quantum Cooling Cell}} and complete [[The Codebreaker]].}} After completion of the event, Draedon's Remote will become unusable in the Exosphere, preventing the event from being restarted. Completion also allows [[La Ruga]] to spawn in the Exosphere.
 
 ==Waves==
 {| class = "terraria sortable lined" style = "text-align: center"
@@ -53,7 +53,7 @@ Upon reaching the end of the event, [[Draedon]] appears to give the player the {
 | {{item|Mechdusa}}
 |}
 ==Notes==
-* Draedon appears in the event, though only for a short time at its tail end. {{npc infobox
+* {{Todo|1=Draedon appears in the event, though only for a short time at its tail end.}} For now, he only talks in the chat. {{npc infobox
 | type = Boss
 | name = Draedon
 | life = 16,000
@@ -72,7 +72,11 @@ Upon reaching the end of the event, [[Draedon]] appears to give the player the {
 | sound4 = DraedonLaugh.wav
 | sound4text = Laugh
 |image=draedonlmao.png}}
-* No enemies spawned during the Mechanical Horde drop loot other than coins.
+* No enemies spawned during the Mechanical Horde drop loot other than coins. The challenge bosses keep their usual drops.
+* Each wave ends once 10 + 5 × the wave number enemies have been killed (15 on wave 1, 55 on wave 9) and its challenge, if any, has been defeated. The challenge is summoned a few seconds after the wave starts, once Draedon has finished talking.
+* Enemies of the event have 3 times their usual health and deal twice their usual damage, projectiles included. At most 12 of them are alive at once.
+* The Exosphere turns to night during the event, so that the mechanical bosses do not leave.
+* Using the Draedon's Remote during the day outside of the Exosphere only shows a message: Draedon cannot be reached from there.
 * If all players die during the event, it is automatically canceled.
 * If a wave boss despawns before the wave is completed, it will automatically spawn back in.
 ==Tips==

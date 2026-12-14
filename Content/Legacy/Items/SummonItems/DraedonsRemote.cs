@@ -20,7 +20,9 @@ namespace CalamityFandom.Content.Legacy.Items.SummonItems
     /// <summary>
     /// Wiki : Draedon_s Remote.txt — non consommé ; la nuit avant Plantera, fait apparaître les trois boss mécaniques à la
     /// fois, renforcés (DraedonMayhem). Lâché par l'Armored Digger (1 sur 3, infobox). Utilisé pendant qu'Astrum Aureus est
-    /// en vie, il l'apprivoise (page Taming). TODO : de jour, la « Mechanical Horde » (événement inventé, à créer).
+    /// en vie, il l'apprivoise (page Taming). De jour, dans The Exosphere, il lance la Mechanical Horde (Common/Events/
+    /// MechanicalHorde.cs) ; de jour ailleurs, un message (« Your signal cannot reach Draedon from here ») ; plus rien dans
+    /// The Exosphere une fois l'événement fini.
     /// </summary>
     public class DraedonsRemote : ModItem
     {
@@ -45,7 +47,9 @@ namespace CalamityFandom.Content.Legacy.Items.SummonItems
 
         // « Attempting to use the item while any of the three Mechanical Bosses are still alive will do nothing »
         public override bool CanUseItem(Player player) =>
-            AureusTamable() || !Main.dayTime && !NPC.downedPlantBoss && !DraedonMayhem.AnyMech() && !BossRushEvent.BossRushActive;
+            AureusTamable() || !Main.dayTime && !NPC.downedPlantBoss && !DraedonMayhem.AnyMech() && !BossRushEvent.BossRushActive
+            || Main.dayTime && !Common.Events.MechanicalHorde.Active
+                && !(Content.Subworlds.Exosphere.TheExosphere.Active && Common.Events.MechanicalHorde.Done);
 
         public override bool? UseItem(Player player)
         {
@@ -54,6 +58,27 @@ namespace CalamityFandom.Content.Legacy.Items.SummonItems
             {
                 if (player.whoAmI == Main.myPlayer)
                     TamingSystem.Report("Astrum Aureus", 1f);
+                return true;
+            }
+            // De jour : la Mechanical Horde, seulement dans The Exosphere
+            if (Main.dayTime)
+            {
+                if (player.whoAmI != Main.myPlayer)
+                    return true;
+                if (!Common.Events.MechanicalHorde.CanStart(player))
+                {
+                    Main.NewText(Language.GetTextValue("Mods.CalamityFandom.MechanicalHorde.NotHere"), Common.Events.MechanicalHorde.DraedonColor);
+                    return true;
+                }
+                SoundEngine.PlaySound(SoundID.Item122, player.Center);
+                if (Main.netMode == NetmodeID.MultiplayerClient)
+                {
+                    var packet = Mod.GetPacket();
+                    packet.Write((byte)CalamityFandom.ExtraPacket.MechanicalHordeStart);
+                    packet.Send();
+                }
+                else
+                    Common.Events.MechanicalHorde.Start(player);
                 return true;
             }
             SoundEngine.PlaySound(SoundID.Roar, player.Center);

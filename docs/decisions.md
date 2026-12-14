@@ -6845,3 +6845,21 @@ Page Caelus (addon « Deimos, the Starborn Princess »), entrée par le Q.C.S.T.
   corrigé en « Sporezol » dans `wiki/`.
 - Tarragon Remains : toute caisse pêchée dans le biome devient une Bramble Crate (`JungleFishingCrateHard`), avant le
   tirage du Rear Gar.
+
+### Mechanical Horde (`Common/Events/MechanicalHorde.cs`, 14/12)
+
+- Lancée par le Draedon's Remote utilisé de jour dans The Exosphere (page du Remote et page de l'événement) ; de jour
+  ailleurs : message « Your signal cannot reach Draedon from here » ; plus utilisable dans The Exosphere une fois finie.
+- Vagues et boss de défi du tableau de la page (Inventors, Wulfrum Excavator x1,5 PV, Twins, Destroyer, Skeletron Prime
+  x1,5 PV, The Derellect, Astrum Aureus, Plaguebringer Goliath, puis Mechdusa avec `NPC.SpawnMechQueen` de Terraria).
+  Répliques de Draedon de la page (sans « I see you have already defeated this once... », Mechdusa n'étant pas suivie, ni
+  « Now, please take this », le schéma n'étant pas fait).
+- **[choix]** 10 + 5 × vague ennemis à tuer par vague (15 à 55), et le boss de défi ; le boss arrive 3 s après les
+  répliques. Ennemis x3 PV, x2 dégâts (tirs compris), 12 au plus, posés à 700-1100 px du joueur, en hauteur. La
+  dimension passe à la nuit pendant l'événement (les boss mécaniques partent de jour). Les boss de défi gardent leur butin
+  (« No enemies ... drop loot other than coins » appliqué aux ennemis des vagues seulement). Barre de progression : celle
+  des invasions de Terraria (icône de la Martian Madness).
+- **[choix]** Fini : drapeau du monde, copié entre le monde et The Exosphere (`SubworldProgress`). La Ruga apparaît alors
+  une fois par visite sur la veine de Scoria (« with La Ruga on top of it »).
+- TODO : Encrypted Schematic (Exosphere) et Auric Quantum Cooling Cell, Draedon présent à la fin, La Ruga qui mange le
+  minerai.

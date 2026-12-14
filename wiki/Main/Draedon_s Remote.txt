@@ -16,7 +16,7 @@
 {{dablink|If you were looking for something other than the Draedon's Remote, see [[Draedon]].}}
 
 '''Draedon's Remote''' is a non-consumable [[Pre-Hardmode]] item, which drops from [[Wulfrum Enemies]]. When used at [[night]] pre-plantera, it will [[Summoning items|summon]] all three [[Mechanical Bosses]] at once. The bosses are much stronger (and larger) than in their original fights.
-When used in [[day]] in different parts of the playtrought, it will summon the [[Mechanical Horde]].
+When used in [[day]] in different parts of the playtrought, it will summon the [[Mechanical Horde]]. The event only takes place in [[The Exosphere]]: used during the day anywhere else, the remote only shows a message, and it does nothing in the Exosphere once the event has been completed.
 
 The summoned bosses have the following stats changed:
 *Both of [[The Twins|The Twins']] health have been raised by x1.8.

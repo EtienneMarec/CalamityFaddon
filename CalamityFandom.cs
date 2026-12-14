@@ -24,12 +24,18 @@ namespace CalamityFandom
         }
 
         /// <summary>Paquets hors Taming (numéros hauts pour ne pas croiser ceux du Taming).</summary>
-        public enum ExtraPacket : byte { WulfrumSignal = 200, SlimeRain = 201, WikiBoosters = 202, ExcavatorSummon = 203, HoneyCell = 204, GenesisSoul = 205, SnowmanBeaten = 206, SetTime = 207, WorldToggle = 208, GreedyChest = 209, GoozmarieTransform = 210, GuardianFromPet = 211, LaRugaTransform = 212, CrabulonMeat = 213, Spectator = 214, SetClock = 215 }
+        public enum ExtraPacket : byte { WulfrumSignal = 200, SlimeRain = 201, WikiBoosters = 202, ExcavatorSummon = 203, HoneyCell = 204, GenesisSoul = 205, SnowmanBeaten = 206, SetTime = 207, WorldToggle = 208, GreedyChest = 209, GoozmarieTransform = 210, GuardianFromPet = 211, LaRugaTransform = 212, CrabulonMeat = 213, Spectator = 214, SetClock = 215, MechanicalHordeStart = 216 }
 
         public override void HandlePacket(BinaryReader reader, int whoAmI)
         {
             long start = reader.BaseStream.Position;
             byte kind = reader.ReadByte();
+            if (kind == (byte)ExtraPacket.MechanicalHordeStart)
+            {
+                if (Terraria.Main.netMode == Terraria.ID.NetmodeID.Server && Common.Events.MechanicalHorde.CanStart(Terraria.Main.player[whoAmI]))
+                    Common.Events.MechanicalHorde.Start(Terraria.Main.player[whoAmI]);
+                return;
+            }
             if (kind == (byte)ExtraPacket.SetTime)
             {
                 Content.Items.Tools.Lot1201.ToolsSystem1201.SetDay(reader.ReadBoolean());

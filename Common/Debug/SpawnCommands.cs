@@ -64,6 +64,8 @@ namespace CalamityFandom.Common.Debug
             ["giant skeletons"] = () => Content.NPCs.Lot1203.GiantSkeletonEvent.Start(),
             ["ogswarm"] = () => Content.NPCs.Ogswarm.OgswarmEvent.Start(Math.Max(1, Content.NPCs.Ogswarm.OgswarmEvent.Unlocked)),
             // Baron Strait du côté de l'Océan le plus proche du joueur (sans Duke Fishron)
+            // Mechanical Horde : dans The Exosphere (de jour ou de nuit pour le test)
+            ["mechanical horde"] = () => Common.Events.MechanicalHorde.Start(Main.LocalPlayer),
             ["baron strait"] = () => Content.Biomes.BaronStraitSystem.Generate(Main.LocalPlayer.Center.X < Main.maxTilesX * 8f ? -1 : 1),
         };
 

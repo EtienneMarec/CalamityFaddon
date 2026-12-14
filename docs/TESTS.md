@@ -18,6 +18,13 @@ gauche : l'appliquer à soi et à l'ennemi le plus proche).
 
 ## 1. Corrections à revérifier
 
+- [ ] (14/12) **Mechanical Horde** (`/wikigive Draedon's Remote`, entrer dans The Exosphere, utiliser le Remote de
+      jour ; ou `/wikievent mechanical horde` dans The Exosphere) : « Your signal has been received. », la nuit tombe, barre
+      de progression ; vague 1 : Wulfrum renforcés (x3 PV) qui ne lâchent que des pièces ; 15 kills → vague 2, les
+      Inventors arrivent ; chaque vague demande ses kills et son boss (un boss qui part revient) ; répliques de Draedon aux
+      vagues 3, 5, 7, 8 et 10 ; vague 10 : Mechdusa ; à la fin, ses quatre répliques. Ensuite : le Remote ne marche plus
+      dans The Exosphere, et La Ruga apparaît sur la veine de Scoria en bas à gauche à chaque visite. De jour hors de The
+      Exosphere : message « Your signal cannot reach Draedon from here. » ; tous morts : « cancelled »
 - [ ] (14/12) **Plagued Jungle / Tarragon Remains** (`/wikipatch plagued` puis `/wikipatch tarragon`, dans la Jungle) :
       dans les taches, la pierre devient Plagued Stone, la mousse Overgrown Plagued Stone, l'argile, le sable et la vase
       leur version Plagued, les minerais (Chlorophyte...) du Sporezol impossible à casser (pioche, bombes). Pêcher dans les

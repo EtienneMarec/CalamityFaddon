@@ -828,6 +828,13 @@ namespace CalamityFandom.Common.Debug
                 && Common.Taming.TamingSystem.WrestlePull == (plus ? 2 : 1) && Common.Taming.TamingSystem.WrestleZone == (plus ? 0.075f : 0.1f)
                 && Common.Taming.TamingSystem.WrestleMaxSpeed == (plus ? 1.82f : 2f),
                 "Taming : calmes des Inventors et de Skeletron, Brain en mats en un, Blight Slimes, bras de fer (08/12)");
+            // Mechanical Horde (14/12) : ennemis et boss de chaque vague trouvés (tableau de la page)
+            int[] hordeEnemies = { 3, 4, 5, 5, 7, 6, 7, 6, 4, 0 }, hordeBosses = { 0, 2, 1, 2, 1, 1, 1, 1, 1, 4 };
+            string hordeFound = string.Join(" ", Enumerable.Range(1, 10).Select(w =>
+                $"{w}:{Common.Events.MechanicalHorde.WaveEnemies(w).Length}/{Common.Events.MechanicalHorde.WaveBoss(w).Length}"));
+            Expect(Enumerable.Range(1, 10).All(w => Common.Events.MechanicalHorde.WaveEnemies(w).Length == hordeEnemies[w - 1]
+                    && Common.Events.MechanicalHorde.WaveBoss(w).Length == hordeBosses[w - 1]),
+                "Mechanical Horde : ennemis/boss par vague " + hordeFound);
             // Pièces d'échecs de l'utilisateur (14/12) : 6 pièces en bleu et en rose
             int chessPieces = new[] { "Pawn", "Knight", "Bishop", "Rook", "Queen", "King" }
                 .Sum(n => (Mod.FileExists("Assets/Chess/" + n + "_B.rawimg") ? 1 : 0) + (Mod.FileExists("Assets/Chess/" + n + "_P.rawimg") ? 1 : 0));

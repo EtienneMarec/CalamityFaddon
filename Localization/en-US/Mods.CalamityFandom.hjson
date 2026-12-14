@@ -12679,3 +12679,33 @@ Subworlds: {
 	Caelus.DisplayName: Caelus
 	TheVoid.DisplayName: The Void
 }
+
+MechanicalHorde: {
+	NotHere: Your signal cannot reach Draedon from here.
+	Wave: Mechanical Horde, wave {0}
+	Final: Mechanical Horde, final wave
+	Failed: The Mechanical Horde has been cancelled.
+	Quote: {
+		Start1: Your signal has been received.
+		Start2: Let us begin.
+		Wave3_1: These wulfrum machines were some of my earliest attempts at creating synthetic life.
+		Wave3_2: While I no longer wish to maintain them, I appreciate that a certain two have continued their development.
+		Wave5_1: The plague. Bioengineered steel counterparts to some of your world's most fearsome foes.
+		Wave5_2: While it certainly was a shame that Yharim did not approve of my methods, one cannot deny its versatility.
+		Wave7_1: Ah, yes, the brain. At the time of its creation, I failed to realize I lacked the experience to weave a proper recreation of organic structures.
+		Wave7_2: I intended to take it offline many years ago, ripping out its plating and core systems for use in other projects, which later became the trio you just battled.
+		Wave7_3: Yet, despite my efforts, its additional units have both kept it running and optimized its construction far beyond any of its successors.
+		Wave7_4: Perhaps I could have benefited from its potential if I had been more patient.
+		Wave8_1: The titanic cyborg.
+		Wave8_2: It being infected certainly was a surprise, yet was enough information to satiate my initial curiosities.
+		Wave8_3: I have built another. Let us see how it fares.
+		Final1: Very, very good.
+		Final2: Your final opponent will be my ultimate experiment with those creatures of steel.
+		Final3: An attempt at artificially recreating a god, this was once my magnum opus.
+		Final4: I trust you will give this final battle everything you have.
+		End1: You are indeed even more powerful than I had anticipated.
+		End2: So much of my previous work, defeated so readily.
+		End3: However, you have yet to face my strongest machines. Those are orders of magnitude more powerful than what you have defeated here.
+		End4: Contact me again once you are ready.
+	}
+}

@@ -20,7 +20,8 @@ namespace CalamityFandom.Content.Subworlds.Exosphere
     /// éternel ; peu après l'entrée, le Draedon de Calamity apparaît, parle et fait choisir l'Exo Mech. Jamais sauvegardée.
     /// Liquides : Electrified même immunisé. Tous les joueurs morts : retour au monde principal. Tout autre PNJ que Draedon,
     /// les Exo Mechs et la faune de la page disparaît aussitôt.
-    /// TODO : Mechanical Horde, Wulfrum Megamechwyrm, La Ruga sur la veine de Scoria, la musique.
+    /// Mechanical Horde : Common/Events/MechanicalHorde.cs ; La Ruga sur la veine de Scoria une fois la Horde finie.
+    /// TODO : Wulfrum Megamechwyrm, La Ruga qui mange le minerai, la musique.
     /// Wiki : The Exosphere.txt
     /// </summary>
     public class TheExosphere : Subworld
@@ -122,6 +123,11 @@ namespace CalamityFandom.Content.Subworlds.Exosphere
                     NPC.NewNPC(new Terraria.DataStructures.EntitySource_WorldEvent(), (int)player.Center.X - 8, (int)player.Center.Y - 100, draedon);
                 }
             }
+            // « Completion also allows La Ruga to spawn in the Exosphere » : [choix] une fois par visite, sur la veine de
+            // Scoria du coin en bas à gauche (« with La Ruga on top of it »)
+            if (timer == 240 && Common.Events.MechanicalHorde.Done && Main.netMode != NetmodeID.MultiplayerClient
+                && ModContent.TryFind("CalamityFandom", "LaRuga", out ModNPC ruga) && !NPC.AnyNPCs(ruga.Type))
+                NPC.NewNPC(new Terraria.DataStructures.EntitySource_WorldEvent(), 66 * 16, (TheExosphere.H - 84) * 16, ruga.Type);
         }
     }
 
@@ -149,11 +155,14 @@ namespace CalamityFandom.Content.Subworlds.Exosphere
 
         public static bool Allowed(NPC npc) =>
             (npc.ModNPC?.Mod.Name == "CalamityMod" && (npc.ModNPC.GetType().Namespace ?? "").StartsWith("CalamityMod.NPCs.ExoMechs", StringComparison.Ordinal))
-            || ExoTypes.Contains(npc.type) || npc.type == Asura;
+            || ExoTypes.Contains(npc.type) || npc.type == Asura || npc.type == LaRugaType;
+
+        private static int LaRugaType => ModContent.TryFind("CalamityFandom", "LaRuga", out ModNPC n) ? n.Type : -1;
 
         public override bool PreAI(NPC npc)
         {
-            if (TheExosphere.Active && !Allowed(npc))
+            // Pendant la Mechanical Horde, ses ennemis, ses boss et leurs sbires restent
+            if (TheExosphere.Active && !Common.Events.MechanicalHorde.Active && !Allowed(npc))
             {
                 npc.active = false;
                 if (Main.netMode == NetmodeID.Server)

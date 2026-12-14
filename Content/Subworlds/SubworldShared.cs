@@ -29,6 +29,7 @@ namespace CalamityFandom.Content.Subworlds
             ("downedGolemBoss", () => NPC.downedGolemBoss, v => NPC.downedGolemBoss = v),
             ("downedAncientCultist", () => NPC.downedAncientCultist, v => NPC.downedAncientCultist = v),
             ("downedMoonlord", () => NPC.downedMoonlord, v => NPC.downedMoonlord = v),
+            ("fandom.mechanicalHorde", () => Common.Events.MechanicalHorde.Done, v => Common.Events.MechanicalHorde.Done = v),
         };
 
         /// <summary>Tous les drapeaux booléens de DownedBossSystem (boss et événements de Calamity) et TalkedToDraedon.</summary>
