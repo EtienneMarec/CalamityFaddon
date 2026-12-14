@@ -20,7 +20,7 @@ namespace CalamityFandom.Content.Subworlds.TheVoid
     /// quatre zones reliées par des tunnels sinueux (Overgrowth, Rock Pools, Cliffs, The pure dark), avec de nombreuses
     /// impasses et un seul chemin vers The Nest, la salle vide du fond. Génération : <see cref="VoidGen"/> ; règles
     /// (lumières éteintes, liquides, miroirs, ennemis) : VoidRules.cs.
-    /// TODO : le noir total hors de la lumière directe (même luminosité relevée), l'Escape Rope, la Void Queen.
+    /// TODO : le noir total hors de la lumière directe (même luminosité relevée), la Void Queen.
     /// Wiki : The Void.txt
     /// Wiki : The pure dark.txt
     /// </summary>

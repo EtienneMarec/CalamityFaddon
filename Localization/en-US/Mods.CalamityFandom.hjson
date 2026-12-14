@@ -12729,3 +12729,5 @@ NPCs.LightCluster.DisplayName: Light Cluster
 Items.LuminousAltar.DisplayName: Luminous Altar
 Items.LuminousAltar.Tooltip: Insert a Rotting Eyeball to summon Aetherial Guardian, Olistene
 Tiles.LuminousAltarTile.MapEntry: Luminous Altar
+Items.EscapeRope.DisplayName: Escape Rope
+Items.EscapeRope.Tooltip: Climbs back to the Cave Entrance of The Void

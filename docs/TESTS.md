@@ -18,6 +18,9 @@ gauche : l'appliquer à soi et à l'ennemi le plus proche).
 
 ## 1. Corrections à revérifier
 
+- [ ] (14/12) **Escape Rope** (Calamity++, `/wikigive Escape Rope`) : dans The Void, l'utiliser ramène devant la Cave
+      Entrance (arrivée) ; ailleurs, inutilisable ; recette 30 Rope + Recall Potion à l'établi (absente en Full Fandom).
+      **La Ruga dans Caelus** : après la Mechanical Horde et une La Ruga vaincue, elle apparaît parfois tout en haut
 - [ ] (14/12) **Noms secrets** (créer un personnage) : « Jharim » : Auric Ore sous les pieds en marchant, Auric Tesla
       armor en apparence qui revient si on l'enlève, coffre ouvert rempli d'Auric Bars ; « YuH » : un Aero Slime, 100 PV
       max, vole en maintenant le saut, pas de double saut ; « Dron » : moitié des PV, court et saute très vite, lumière

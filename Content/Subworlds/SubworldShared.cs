@@ -31,6 +31,8 @@ namespace CalamityFandom.Content.Subworlds
             ("downedMoonlord", () => NPC.downedMoonlord, v => NPC.downedMoonlord = v),
             ("fandom.mechanicalHorde", () => Common.Events.MechanicalHorde.Done, v => Common.Events.MechanicalHorde.Done = v),
             ("fandom.olistene", () => NPCs.Olistene.OlisteneSystem.Downed, v => NPCs.Olistene.OlisteneSystem.Downed = v),
+            // La Ruga vaincue au moins une fois (le nombre exact reste dans le monde principal)
+            ("fandom.laruga", () => NPCs.LaRuga.LaRugaSystem.Defeats > 0, v => { if (v && NPCs.LaRuga.LaRugaSystem.Defeats == 0) NPCs.LaRuga.LaRugaSystem.Defeats = 1; }),
         };
 
         /// <summary>Tous les drapeaux booléens de DownedBossSystem (boss et événements de Calamity) et TalkedToDraedon.</summary>

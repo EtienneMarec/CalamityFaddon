@@ -70596,6 +70596,31 @@
    "page": "Recipes_Water_register.txt"
   },
   {
+   "result": "Escape Rope",
+   "amount": 1,
+   "stations": [
+    "Work Bench"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Rope"
+     ],
+     "stack": 30
+    },
+    {
+     "items": [
+      "Recall Potion"
+     ],
+     "stack": 1
+    }
+   ],
+   "page": "Recipes_Work Bench_register.txt",
+   "modes": [
+    "plus"
+   ]
+  },
+  {
    "result": "Holographic Chessboard",
    "amount": 1,
    "stations": [

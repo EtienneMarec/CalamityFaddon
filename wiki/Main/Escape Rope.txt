@@ -1,0 +1,17 @@
+{{Calamity++ only}}
+{{item infobox
+| type = Tool
+| consumable = yes
+| stack = 30
+| use = 30
+| rare = 1
+| tooltip = Climbs back to the Cave Entrance of [[The Void]]
+| sell = {{value|0|0|10}}
+}}
+The '''Escape Rope''' is a consumable [[tool]] used in [[The Void]]: using it teleports the player back to the [[Cave Entrance]] of the subworld, where they arrived. It cannot be used anywhere else.
+
+This item is mentioned by the page of [[The Void]] but has no page on the old Fandom wiki: it was added by Calamity Faddon, and only exists in the Calamity++ mode.
+
+== Crafting ==
+=== Recipe ===
+{{recipes|view=infobox|result={{PAGENAME}}}}

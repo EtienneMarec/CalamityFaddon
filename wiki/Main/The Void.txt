@@ -58,7 +58,7 @@ Light its self works differently in the subworld. Any non-transparent block with
 ==Notes==
 *Although the Void can be accessed from the very beginning of the game, the difficulty of enemies found within encourages players to have at least close to endgame tier equipment before entering.
 *Any lava or shimmer placed within the subworld will harden instantly.
-*Using an [[Escape Rope]] will teleport the player to the Cave Entrance, while using a Magic Mirror, or any of its upgrades, will cause the player to exit the subworld entirely.
+*Using an [[Escape Rope]] {{mode||(Calamity++)}} will teleport the player to the Cave Entrance, while using a Magic Mirror, or any of its upgrades, will cause the player to exit the subworld entirely.
 
 ==Trivia==
 *The Void is based on a once unused concept for a biome of the same name.

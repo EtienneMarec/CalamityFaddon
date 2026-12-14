@@ -973,6 +973,11 @@ namespace CalamityFandom.Common.Debug
             // Abyssal Flames (14/12) : tirs de Supreme Calamitas trouvés
             Expect(new[] { "BrimstoneBarrage", "BrimstoneHellblast", "SCalBrimstoneFireblast", "SCalBrimstoneGigablast", "BrimstoneMonster" }
                 .All(n => ModContent.TryFind("CalamityMod", n, out ModProjectile _)), "Abyssal Flames : tirs de Supreme Calamitas trouvés");
+            // Escape Rope (14/12) : objet cité sans page, Calamity++ seulement, recette hors Full Fandom
+            int rope = ModContent.ItemType<Content.Items.CalamityPlus.EscapeRope>();
+            bool ropeRecipe = Main.recipe.Take(Recipe.numRecipes).Any(r => r.createItem.type == rope);
+            Expect(WikiRecipes.ResolveItem("Escape Rope") == rope && Common.Modes.FullFandomHiding.PlusOnlyItems.Contains(rope) && ropeRecipe == !FandomMode.IsFull,
+                $"Escape Rope : Calamity++ seulement, recette {ropeRecipe}");
             // Noms secrets (14/12) : objets et tuiles de Calamity utilisés
             Expect(new[] { "Exoblade", "HeavenlyGale", "MagnomalyCannon", "Photoviscerator", "Celestus", "Supernova", "VividClarity", "SubsumingVortex",
                     "CosmicImmaterializer", "AuricTeslaHeadMagic", "AuricTeslaBodyArmor", "AuricTeslaCuisses", "AuricBar" }.All(n => ModContent.TryFind("CalamityMod", n, out ModItem _))

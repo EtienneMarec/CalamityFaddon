@@ -22,7 +22,8 @@ namespace CalamityFandom.Content.Subworlds.Caelus
     /// Cosmilite Slime, Primordial Rainbow Slime) sont ignorés. Altitudes du tableau des Notes (0 en bas, 1 en haut) :
     /// Harpy, Wyvern, Sunskater et Cloud Elemental sous 7,5 %, Aero Slime sous 10 %, Wulfrum Pylon et Side Mollusk sous
     /// 45 %, Cosmic Elemental, Astral Probe, Astral Slime, Asura, Shockstorm Shuttle et Exo Obelisk sous 90 %, Elemental
-    /// Spawns au-dessus de 80 %. [choix] Poids relatifs.
+    /// Spawns au-dessus de 80 %, La Ruga en haut (au-dessus de 90 %, après la Mechanical Horde et une La Ruga vaincue).
+    /// [choix] Poids relatifs.
     /// </summary>
     public class CaelusGlobalNPC : GlobalNPC
     {
@@ -46,6 +47,8 @@ namespace CalamityFandom.Content.Subworlds.Caelus
             ("Primordial Wither Spawn", null, 0.15f, () => NPC.downedMoonlord, 0.8f, 1f),
             ("Side Mollusk", null, 0.4f, () => NPC.downedMoonlord, 0f, 0.45f),
             ("Exo Obelisk", null, 0.4f, () => DownedBossSystem.downedExoMechs, 0f, 0.9f),
+            // « After defeating the Mechanical Horde and La Ruga from The Exosphere » : en haut du monde (14/12, [choix] rare)
+            ("La Ruga", null, 0.03f, () => Common.Events.MechanicalHorde.Done && NPCs.LaRuga.LaRugaSystem.Defeats > 0, 0.9f, 1f),
         };
 
         private static Dictionary<string, int> resolved;

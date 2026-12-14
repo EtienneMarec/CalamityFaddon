@@ -4,6 +4,12 @@
 
 -->{{recipes/register
 | station = Work Bench
+| result = {{mode||Escape Rope}} | amount = 1
+| Rope | 30
+| Recall Potion | 1
+}}<!--
+-->{{recipes/register
+| station = Work Bench
 | result = Holographic Chessboard | amount = 1
 | Glass | 10
 | Any Wood | 10

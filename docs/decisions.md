@@ -6950,3 +6950,12 @@ Page Caelus (addon « Deimos, the Starborn Princess »), entrée par le Q.C.S.T.
 - **En attente de l'utilisateur** : « Crab secret » (mort définitive du personnage), « Fanny » (une IA joue à la place du
   joueur), « Xeroc » (le jeu se ferme, le personnage est supprimé, le fond d'écran de Windows change) : pas faits ; corps
   sans torse de Dron : pas fait.
+
+### Escape Rope et La Ruga dans Caelus (14/12)
+
+- Escape Rope (citée par la page The Void, sans page) : page écrite et objet en Calamity++ seulement (règle du 03/12).
+  **[choix]** Consommée (piles de 30), seulement dans The Void, ramène devant sa Cave Entrance (point d'arrivée) ;
+  recette 30 Rope + 1 Recall Potion à l'établi (`Recipes_Work Bench_register`, `{{mode||Escape Rope}}`) ; image du Rope
+  Coil de Terraria teintée.
+- La Ruga dans le haut de Caelus (au-dessus de 90 %) une fois la Mechanical Horde finie et une La Ruga vaincue (page
+  Caelus). **[choix]** Poids 0,03 ; « vaincue au moins une fois » copié entre le monde et les dimensions.
