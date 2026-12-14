@@ -341,6 +341,48 @@ namespace CalamityFandom.Common.Debug
 
         /// <summary>Génère The Exosphere dans Main.tile, compte plateformes et Aeroplate, puis construit un cadre de Rusted
         /// Pipes de 4 × 5 et vérifie que son intérieur (et seulement lui) est reconnu comme portail ; efface tout.</summary>
+        /// <summary>Sanctuaires du Hallow et de l'Astral (14/12) : bande de pierre (et de Pearlstone) en bas du monde, les deux
+        /// sanctuaires posés, coffres et effigies, puis tout est effacé.</summary>
+        private static bool ShrinesCheck(out string report)
+        {
+            double rock = Main.rockLayer;
+            int y0 = Main.maxTilesY - 330, y1 = Main.maxTilesY - 240;
+            try
+            {
+                Main.rockLayer = y0;
+                for (int x = 100; x < Main.maxTilesX - 100; x++)
+                    for (int y = y0 - 5; y < y1; y++)
+                    {
+                        Tile t = Main.tile[x, y];
+                        t.HasTile = true;
+                        t.TileType = x > Main.maxTilesX / 2 && x < Main.maxTilesX / 2 + 300 ? TileID.Pearlstone : TileID.Stone;
+                    }
+                bool hallow = Content.Biomes.HardmodeShrines.Place(true, out Point h), astral = Content.Biomes.HardmodeShrines.Place(false, out Point a);
+                bool Effigy(Point p, int item) => Main.chest.Any(c => c != null && c.x >= p.X && c.x < p.X + 15 && c.y >= p.Y && c.y < p.Y + 9
+                    && c.item[0].type == item);
+                bool hallowChest = Effigy(h, ModContent.ItemType<Content.Tiles.Furniture.HallowEffigy>());
+                bool astralChest = Effigy(a, ModContent.ItemType<Content.Tiles.Furniture.AstralEffigy>());
+                bool inPearl = Main.tile[h.X, h.Y].TileType == TileID.CrystalBlock && h.X > Main.maxTilesX / 2 - 20 && h.X < Main.maxTilesX / 2 + 300;
+                report = $"Hallow {hallow} (coffre et effigie {hallowChest}, dans la Pearlstone {inPearl}), Astral {astral} (coffre et effigie {astralChest})";
+                return hallow && astral && hallowChest && astralChest && inPearl;
+            }
+            catch (Exception e)
+            {
+                report = "en erreur : " + e;
+                return false;
+            }
+            finally
+            {
+                for (int i = 0; i < Main.chest.Length; i++)
+                    if (Main.chest[i] != null && Main.chest[i].y >= y0 - 5 && Main.chest[i].y < y1)
+                        Main.chest[i] = null;
+                for (int x = 100; x < Main.maxTilesX - 100; x++)
+                    for (int y = y0 - 5; y < y1; y++)
+                        Main.tile[x, y].ClearEverything();
+                Main.rockLayer = rock;
+            }
+        }
+
         /// <summary>Dragon's Aerie (14/12) : îles, grotte d'arrivée avec son portail, pont, forêt, ruines, arène.</summary>
         private static bool AerieCheck(out string report)
         {
@@ -1040,6 +1082,9 @@ namespace CalamityFandom.Common.Debug
             // The Exosphere (12/12) : plateformes, portail de Rusted Pipes reconnu
             Expect(ExosphereCheck(out string exoReport), "The Exosphere : " + exoReport);
             Report("The Exosphere : " + exoReport);
+            // Sanctuaires du Hallow et de l'Astral (14/12)
+            Expect(ShrinesCheck(out string shrineReport), "Sanctuaires : " + shrineReport);
+            Report("Sanctuaires : " + shrineReport);
             // Dragon's Aerie (14/12) : génération
             Expect(AerieCheck(out string aerieReport), "Dragon's Aerie : " + aerieReport);
             Report("Dragon's Aerie : " + aerieReport);

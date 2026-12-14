@@ -6889,3 +6889,13 @@ Page Caelus (addon « Deimos, the Starborn Princess »), entrée par le Q.C.S.T.
 - **[choix]** Rusty Medallion (« can be found in Rusty Chests ») : Calamity l'a remplacé par le Scion's Curio dans le
   coffre rouillé des eaux profondes de la Sulphurous Sea ; une passe de génération le remet dans ce coffre (première case
   libre), dans les deux modes ; mondes déjà créés : rien.
+
+### Sanctuaires du Hallow et de l'Astral (`Content/Biomes/HardmodeShrines.cs`, 14/12)
+
+- Page Shrine : générés au passage en Hardmode, dans les cavernes ; Hallow : Crystal Block, Crystal Chest, Hallow Effigy ;
+  Astral : Celestial Remains, Monolith Chest, Astral Effigy.
+- **[choix]** Salle de 15 × 9 (coquille du matériau, mur de fond : Pearlstone Brick / Celestial Remains Wall), coffre au
+  milieu du sol ; posés 10 s après le passage en Hardmode (aussi sur un monde déjà en Hardmode) ; de préférence dans le
+  Hallow souterrain / l'Astral Infection, enfouis (40 % de blocs autour), loin du donjon, du temple, du Sunken Sea, des
+  liquides et des autres coffres. Contenu : l'effigie ; Hallowed Key et Crystal Shards (Hallow), Stardust (Astral) ;
+  torches du biome ; 8-10 or ; 5-8 Greater Healing Potions ; 3-5 Lifeforce, Endurance ou Rage Potions.

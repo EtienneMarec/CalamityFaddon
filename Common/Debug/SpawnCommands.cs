@@ -66,6 +66,13 @@ namespace CalamityFandom.Common.Debug
             // Baron Strait du côté de l'Océan le plus proche du joueur (sans Duke Fishron)
             // Mechanical Horde : dans The Exosphere (de jour ou de nuit pour le test)
             ["mechanical horde"] = () => Common.Events.MechanicalHorde.Start(Main.LocalPlayer),
+            // Sanctuaires du Hallow et de l'Astral : posés maintenant, coordonnées dans le chat (en cases)
+            ["shrines"] = () =>
+            {
+                Content.Biomes.HardmodeShrines.Place(true, out Point h);
+                Content.Biomes.HardmodeShrines.Place(false, out Point a);
+                Main.NewText($"Hallow shrine: {h.X}, {h.Y} / Astral shrine: {a.X}, {a.Y} (you: {(int)(Main.LocalPlayer.Center.X / 16)}, {(int)(Main.LocalPlayer.Center.Y / 16)})", Color.LightGreen);
+            },
             ["baron strait"] = () => Content.Biomes.BaronStraitSystem.Generate(Main.LocalPlayer.Center.X < Main.maxTilesX * 8f ? -1 : 1),
         };
 

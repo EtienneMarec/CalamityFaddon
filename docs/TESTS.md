@@ -18,6 +18,9 @@ gauche : l'appliquer à soi et à l'ennemi le plus proche).
 
 ## 1. Corrections à revérifier
 
+- [ ] (14/12) **Sanctuaires du Hallow et de l'Astral** (`/wikievent shrines` donne leurs coordonnées ; ou passer en
+      Hardmode et attendre 10 s) : salle de Crystal Block avec un Crystal Chest (Hallow Effigy, Hallowed Key, Crystal
+      Shards, torches, or, potions) ; salle de Celestial Remains avec un Monolith Chest (Astral Effigy, Stardust...)
 - [ ] (14/12) **Abyssal Flames / Rusty Medallion** : les tirs de Supreme Calamitas (dards, Hellblasts, Fireblasts,
       Gigablasts, Brimstone Monster) donnent Abyssal Flames (3, 4 ou 15 s) en plus de leurs debuffs ; nouveau monde : le
       coffre rouillé du Scion's Curio (eaux profondes de la Sulphurous Sea) contient aussi un Rusty Medallion
