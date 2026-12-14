@@ -2752,6 +2752,10 @@ sa taille et ses anciennes structures).
       (supprime le monde), Five Pebbles (biome sans gravité, ennemis absents, construction bloquée jusqu'à un boss absent),
       les quatre Biomass de la Primordial Life (une recette de 8 matériaux chacune à inventer), Malice Mode et Nightmare
       Mode (Legendary items, Sanity).
+- [ ] (14/12) **Void Queen** (boss du Nest de The Void, cité par les pages The Void et Subworlds, sans page) : à concevoir
+      ensemble (rien de fait). **Exo Mech Summoning Items** (Crystal Skull, Jet Rec Radio, Seismometer, Neural Activation
+      Flare, Stellar Locus, Shady Gazing Skull : chaque Exo Mech séparément) : liés à la décision Codebreaker / Exosphere
+      ci-dessous, et Oizys et Nortazzo n'existent pas ; en attente.
 
 - [ ] (12/12) **Profaned Desert** : d'après le wiki, perdre contre Providence change le monde entier en Torrefied Tephra
       et détruit tous les blocs posés (fin de partie). Proposition : en Full Fandom seulement, et derrière une option de
