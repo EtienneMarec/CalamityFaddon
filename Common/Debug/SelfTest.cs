@@ -341,6 +341,72 @@ namespace CalamityFandom.Common.Debug
 
         /// <summary>Génère The Exosphere dans Main.tile, compte plateformes et Aeroplate, puis construit un cadre de Rusted
         /// Pipes de 4 × 5 et vérifie que son intérieur (et seulement lui) est reconnu comme portail ; efface tout.</summary>
+        /// <summary>Dragon's Aerie (14/12) : îles, grotte d'arrivée avec son portail, pont, forêt, ruines, arène.</summary>
+        private static bool AerieCheck(out string report)
+        {
+            const int W = Content.Subworlds.DragonsAerie.DragonsAerie.W, H = Content.Subworlds.DragonsAerie.DragonsAerie.H;
+            double surface = Main.worldSurface, rock = Main.rockLayer;
+            int sx = Main.spawnTileX, sy = Main.spawnTileY;
+            try
+            {
+                Content.Subworlds.DragonsAerie.DragonsAerie.Generate(new Terraria.WorldBuilding.GenerationProgress());
+                int dirtType = Content.Subworlds.Caelus.CaelusGen.TileOf("Auric Dirt"), oreType = Content.Subworlds.Caelus.CaelusGen.TileOf("Auric Ore");
+                int gateType = ModContent.TileType<Content.Subworlds.DragonsAerie.AerieGatewayTile>();
+                int dirt = 0, grass = 0, ore = 0, gold = 0, platforms = 0, trees = 0, gate = 0, graves = 0;
+                for (int x = 0; x < W; x++)
+                    for (int y = 0; y < H; y++)
+                    {
+                        Tile t = Main.tile[x, y];
+                        if (!t.HasTile) continue;
+                        if (t.TileType == dirtType) dirt++;
+                        else if (t.TileType == TileID.Grass) grass++;
+                        else if (t.TileType == oreType) ore++;
+                        else if (t.TileType == TileID.GoldBrick) gold++;
+                        else if (t.TileType == TileID.Platforms) platforms++;
+                        else if (t.TileType == TileID.Trees) trees++;
+                        else if (t.TileType == gateType) gate++;
+                        else if (t.TileType == TileID.Tombstones) graves++;
+                    }
+                // Aperçu (1 pixel = 2 × 2 cases, bande des îles) : tModLoader/aerie_preview.ppm
+                using (var f = new System.IO.FileStream(System.IO.Path.Combine(Main.SavePath, "aerie_preview.ppm"), System.IO.FileMode.Create))
+                {
+                    const int top = 300, bottom = 520;
+                    byte[] header = System.Text.Encoding.ASCII.GetBytes($"P6 {W / 2} {(bottom - top) / 2} 255\n");
+                    f.Write(header, 0, header.Length);
+                    for (int y = top; y < bottom; y += 2)
+                        for (int x = 0; x < W; x += 2)
+                        {
+                            Tile t = Main.tile[x, y];
+                            Color c = t.HasTile ? (t.TileType == TileID.Grass ? new Color(60, 180, 60) : t.TileType == TileID.GoldBrick ? new Color(230, 180, 60)
+                                    : t.TileType == TileID.Trees ? new Color(120, 80, 40) : t.TileType == oreType ? new Color(255, 230, 120)
+                                    : t.TileType == TileID.Platforms ? new Color(200, 140, 90) : t.TileType == gateType ? new Color(255, 90, 30) : new Color(140, 90, 50))
+                                : t.WallType > 0 ? new Color(50, 40, 35) : new Color(120, 170, 230);
+                            f.WriteByte(c.R); f.WriteByte(c.G); f.WriteByte(c.B);
+                        }
+                }
+                Tile floor = Main.tile[Main.spawnTileX, Main.spawnTileY], above = Main.tile[Main.spawnTileX, Main.spawnTileY - 2];
+                bool arrival = floor.HasTile && Main.tileSolid[floor.TileType] && !above.HasTile;
+                report = $"{dirt} Auric Dirt, {grass} herbe, {ore} Auric Ore, {gold} briques d'or, {platforms} planches du pont, {trees} cases d'arbre, "
+                    + $"portail {gate}/24, Grave of Light {graves > 0}, arrivée {arrival}";
+                return dirt > 20000 && grass > 600 && ore > 0 && gold > 500 && platforms > 100 && trees > 0 && gate == 24 && graves > 0 && arrival;
+            }
+            catch (Exception e)
+            {
+                report = "en erreur : " + e;
+                return false;
+            }
+            finally
+            {
+                for (int x = 0; x < W; x++)
+                    for (int y = 0; y < H; y++)
+                        Main.tile[x, y].ClearEverything();
+                Main.worldSurface = surface;
+                Main.rockLayer = rock;
+                Main.spawnTileX = sx;
+                Main.spawnTileY = sy;
+            }
+        }
+
         private static bool ExosphereCheck(out string report)
         {
             const int W = Content.Subworlds.Exosphere.TheExosphere.W, H = Content.Subworlds.Exosphere.TheExosphere.H;
@@ -954,6 +1020,9 @@ namespace CalamityFandom.Common.Debug
             // The Exosphere (12/12) : plateformes, portail de Rusted Pipes reconnu
             Expect(ExosphereCheck(out string exoReport), "The Exosphere : " + exoReport);
             Report("The Exosphere : " + exoReport);
+            // Dragon's Aerie (14/12) : génération
+            Expect(AerieCheck(out string aerieReport), "Dragon's Aerie : " + aerieReport);
+            Report("Dragon's Aerie : " + aerieReport);
             // Plagued Jungle / Tarragon Remains (12/12) : taches posées dans une Jungle de test
             Expect(JunglePatchCheck(out string patchReport), "Biomes de la Jungle : " + patchReport);
             Report("Biomes de la Jungle : " + patchReport);

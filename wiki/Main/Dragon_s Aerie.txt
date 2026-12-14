@@ -17,4 +17,10 @@ The subworld is mostly barren of all NPCs with the occasional critter and under 
 :{{item|Auric Dirt}}
 '''From Godseeker, Yharim:'''
 :{{item|Primordial Light Shard}}}}
+== Notes ==
+* The gateway appears on the surface of the [[Jungle]], near its middle, as soon as [[Jungle Dragon, Yharon|Yharon]] has been defeated (also when loading a world where he already is), with the message ''"The pathway to the Dragon's Aerie has opened..."'' Right clicking it enters the Aerie; the gateway in the arrival cave leads back to it, and a [[Magic Mirror]] also brings the player back.
+* The second island of the description is the east part of the main island: the forest is on its west side and the small ruins on its east side. Floating golden stones lead from it to the arena.
+* The ruins are made of gold bricks; the Grave of Light is a golden cross at the far end of the arena.
+* {{Todo|1=[[Godseeker, Yharim]] is not in the game yet, so the island cannot be locked during his fight, and the ruins do not teach anything about the dragons yet. The music is not changed.}}
+
 [[Category:Environments]]

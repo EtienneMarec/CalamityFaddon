@@ -46,6 +46,9 @@ Mise à jour : 31/10.
 
 ### En jeu avec un provisoire (priorité)
 
+- [ ] **Dragon's Aerie Gateway** (portail de la Dragon's Aerie, 14/12) — provisoire de Claude (`Assets/DragonsAerie/`,
+      `tools/gen_aerie_assets.py` : arche d'or et flammes). Attendu : tuile 4 × 6 cases (planche 72 × 108, cases de 16 px
+      séparées de 2 px) et icône 32 × 32. Fichier : `wiki_sprites_custom/Dragon's Aerie Gateway.png`
 - [x] **Holographic Chessboard** (Taming du Brain of Cthulhu et de XP-00 Hypnos) — sprite de l'utilisateur (14/12,
       32×32, échiquier vert) dans `Content/Items/Taming/HolographicChessboard.png` et `wiki_sprites_custom/` ; le grand
       échiquier de la partie reprend ses couleurs.

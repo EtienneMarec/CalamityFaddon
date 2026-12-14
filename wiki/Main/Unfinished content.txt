@@ -211,7 +211,7 @@ All the bosses of the [[Super Ultimate Final Challenge Rush]], in order.
 Biomes, subworlds and places described by the wiki that the mod does not make yet, or only in part.
 * [[Abyssphere]] — to do
 * [[Caelus]] — partly done
-* [[Dragon's Aerie]] — to do
+* [[Dragon's Aerie]] — partly done
 * [[Five Pebbles]] — to do
 * [[Plagued Jungle]] — partly done
 * [[Pot of Pain]] — to do
@@ -896,6 +896,7 @@ Pages whose content the mod makes, except for the parts marked like {{Todo|this}
 * [[Caelus]]
 * [[Corrupt Hypno Flute]]
 * [[Cosmic Elemental]]
+* [[Dragon's Aerie]]
 * [[Electrical Discharge]]
 * [[Entropic Armor]]
 * [[Eternal Pillow]]

@@ -6863,3 +6863,19 @@ Page Caelus (addon « Deimos, the Starborn Princess »), entrée par le Q.C.S.T.
   une fois par visite sur la veine de Scoria (« with La Ruga on top of it »).
 - TODO : Encrypted Schematic (Exosphere) et Auric Quantum Cooling Cell, Draedon présent à la fin, La Ruga qui mange le
   minerai.
+
+### Dragon's Aerie (`Content/Subworlds/DragonsAerie/`, 14/12)
+
+- Dimension de la page (addon Calamity: Community Remix sur le Fandom) : îles flottantes, grotte d'arrivée sur une île
+  à part reliée par un grand pont en ruine, île principale (forêt calme, flore jaune, Auric Ore et Auric Dirt, petites
+  ruines), arène de ruines géantes avec Creative Shock ; Auric Slime et quelques bestioles seulement.
+- **[choix]** 2000 × 800 cases, sauvegardée ; îles à la même hauteur ; les deux premières grandes îles de la page n'en
+  font qu'une (forêt à l'ouest, ruines à l'est) ; le pont a des trous d'une ou deux cases et monte de la grotte au sol de
+  l'île ; pierres d'or flottantes vers l'arène (on peut y aller sans ailes) ; ruines en Gold Brick ; Grave of Light =
+  croix d'or au bout de l'arène ; herbe de Terraria sur l'Auric Dirt, arbres, tournesols. Apparitions : Auric Slime
+  0,5, Bird et Butterfly 0,15, Gold Butterfly 0,01, taux ÷3, 4 au plus.
+- **[choix]** « the gateway, which opens up after defeating Yharon » : portail 4 × 6 posé une fois au milieu de la Jungle
+  en surface quand Yharon est vaincu (aussi sur un ancien monde), avec le message « The pathway to the Dragon's Aerie has
+  opened... » ; clic droit pour entrer ; le portail de la grotte ramène devant lui ; Magic Mirror aussi. Objet « Dragon's
+  Aerie Gateway » (sans recette, pour les tests et l'icône du curseur). Sprite provisoire (`tools/gen_aerie_assets.py`).
+- TODO : Godseeker, Yharim et l'île fermée pendant son combat, musique « Where it started », lore des ruines.

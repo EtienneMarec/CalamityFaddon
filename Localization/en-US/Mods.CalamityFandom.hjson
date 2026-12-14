@@ -1,4 +1,8 @@
 Items: {
+	AerieGatewayItem: {
+		DisplayName: Dragon's Aerie Gateway
+		Tooltip: The pathway to the Dragon's Aerie, which opens up after defeating Yharon
+	}
 	QCSTT: {
 		DisplayName: Q.C.S.T.T.
 		Tooltip: Cannot be sold, trashed, or decrafted
@@ -12139,6 +12143,7 @@ Scrolls: {
 }
 
 Tiles: {
+	AerieGatewayTile.MapEntry: Dragon's Aerie Gateway
 	DeactivatedRavagerTile.MapEntry: Deactivated Ravager
 	CaveEntranceTile.MapEntry: Cave Entrance
 	ForgottenChestTile: {
@@ -12678,6 +12683,7 @@ Subworlds: {
 	TheExosphere.DisplayName: The Exosphere
 	Caelus.DisplayName: Caelus
 	TheVoid.DisplayName: The Void
+	DragonsAerie.DisplayName: Dragon's Aerie
 }
 
 MechanicalHorde: {
@@ -12708,4 +12714,8 @@ MechanicalHorde: {
 		End3: However, you have yet to face my strongest machines. Those are orders of magnitude more powerful than what you have defeated here.
 		End4: Contact me again once you are ready.
 	}
+}
+
+DragonsAerie: {
+	Opened: The pathway to the Dragon's Aerie has opened...
 }

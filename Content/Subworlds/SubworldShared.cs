@@ -80,7 +80,7 @@ namespace CalamityFandom.Content.Subworlds
     public class SubworldPlayer : ModPlayer
     {
         /// <summary>Dimensions dont on sort avec le Magic Mirror et ses améliorations (et la Recall Potion, [choix]).</summary>
-        public static bool MirrorExits => SubworldSystem.Current is TheVoid.TheVoid or Caelus.Caelus or Exosphere.TheExosphere;
+        public static bool MirrorExits => SubworldSystem.Current is TheVoid.TheVoid or Caelus.Caelus or Exosphere.TheExosphere or DragonsAerie.DragonsAerie;
 
         public override void Load() => On_Player.Spawn += OnSpawn;
 

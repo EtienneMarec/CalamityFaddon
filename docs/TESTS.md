@@ -18,6 +18,11 @@ gauche : l'appliquer à soi et à l'ennemi le plus proche).
 
 ## 1. Corrections à revérifier
 
+- [ ] (14/12) **Dragon's Aerie** (`/wikigive Dragon's Aerie Gateway`, le poser, clic droit ; ou vaincre Yharon : message
+      « The pathway to the Dragon's Aerie has opened... » et portail au milieu de la Jungle en surface) : arrivée dans une
+      grotte avec un portail ; pont en ruine vers l'île principale (arbres, tournesols, Auric Ore, petites ruines d'or) ;
+      pierres d'or vers l'arène (sol d'or, piliers, croix d'or au bout) où l'on a Creative Shock ; Auric Slime et
+      bestioles seulement ; le portail de la grotte (ou un Magic Mirror) ramène devant celui du monde
 - [ ] (14/12) **Mechanical Horde** (`/wikigive Draedon's Remote`, entrer dans The Exosphere, utiliser le Remote de
       jour ; ou `/wikievent mechanical horde` dans The Exosphere) : « Your signal has been received. », la nuit tombe, barre
       de progression ; vague 1 : Wulfrum renforcés (x3 PV) qui ne lâchent que des pièces ; 15 kills → vague 2, les
