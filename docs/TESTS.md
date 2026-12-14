@@ -18,6 +18,9 @@ gauche : l'appliquer à soi et à l'ennemi le plus proche).
 
 ## 1. Corrections à revérifier
 
+- [ ] (14/12) **Abyssal Flames / Rusty Medallion** : les tirs de Supreme Calamitas (dards, Hellblasts, Fireblasts,
+      Gigablasts, Brimstone Monster) donnent Abyssal Flames (3, 4 ou 15 s) en plus de leurs debuffs ; nouveau monde : le
+      coffre rouillé du Scion's Curio (eaux profondes de la Sulphurous Sea) contient aussi un Rusty Medallion
 - [ ] (14/12) **Dragon's Aerie** (`/wikigive Dragon's Aerie Gateway`, le poser, clic droit ; ou vaincre Yharon : message
       « The pathway to the Dragon's Aerie has opened... » et portail au milieu de la Jungle en surface) : arrivée dans une
       grotte avec un portail ; pont en ruine vers l'île principale (arbres, tournesols, Auric Ore, petites ruines d'or) ;

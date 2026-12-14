@@ -6879,3 +6879,13 @@ Page Caelus (addon « Deimos, the Starborn Princess »), entrée par le Q.C.S.T.
   opened... » ; clic droit pour entrer ; le portail de la grotte ramène devant lui ; Magic Mirror aussi. Objet « Dragon's
   Aerie Gateway » (sans recette, pour les tests et l'icône du curseur). Sprite provisoire (`tools/gen_aerie_assets.py`).
 - TODO : Godseeker, Yharim et l'île fermée pendant son combat, musique « Where it started », lore des ruines.
+
+### Abyssal Flames et Rusty Medallion : sources (14/12)
+
+- **[choix, à valider]** Abyssal Flames infligé au joueur par les tirs de Supreme Calamitas et de sa suite (infobox des
+  pages Supreme Calamitas, Sepulcher, Soul Seeker) : Brimstone Dart (BrimstoneBarrage) et Hellblast 3 s, Fireblast et
+  Gigablast 4 s, Brimstone Monster 15 s ; dans les deux modes, en plus des debuffs de Calamity (Vulnerability Hex,
+  Brimstone Flames). Brimstone Flame Skull : n'existe plus dans Calamity.
+- **[choix]** Rusty Medallion (« can be found in Rusty Chests ») : Calamity l'a remplacé par le Scion's Curio dans le
+  coffre rouillé des eaux profondes de la Sulphurous Sea ; une passe de génération le remet dans ce coffre (première case
+  libre), dans les deux modes ; mondes déjà créés : rien.

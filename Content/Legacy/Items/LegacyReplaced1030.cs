@@ -197,7 +197,7 @@ namespace CalamityFandom.Content.Legacy.Items.Accessories
     /// Wiki : Rusty Medallion.txt — covering pré-Hardmode : les armes à distance ont 20 % de chances de faire tomber du ciel
     /// 3 gouttes d'acide (celles du Flak Toxicannon de 2022) à 30 % des dégâts de base de l'arme, adoucies au-delà de 30
     /// (90 % moins efficaces), Irradiated 3 s. [choix] Gouttes tombant vers le curseur comme dans le code de 2022.
-    /// TODO : coffres rouillés (« can be found in Rusty Chests »), génération du monde.
+    /// « can be found in Rusty Chests » : <see cref="RustyMedallionChest"/>.
     /// </summary>
     public class RustyMedallion : ModItem
     {
@@ -577,6 +577,40 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
                 dust.noGravity = true;
                 dust.velocity *= 5f;
             }
+        }
+    }
+
+    /// <summary>
+    /// [choix 14/12] « can be found in Rusty Chests » : Calamity a remplacé le Rusty Medallion par le Scion's Curio dans son
+    /// coffre rouillé des eaux profondes de la Sulphurous Sea ; à la création du monde, le médaillon y est remis (première
+    /// case libre), dans les deux modes. Les mondes déjà créés n'en ont pas.
+    /// </summary>
+    public class RustyMedallionChest : ModSystem
+    {
+        public override void ModifyWorldGenTasks(System.Collections.Generic.List<Terraria.WorldBuilding.GenPass> tasks, ref double totalWeight)
+        {
+            tasks.Add(new Terraria.GameContent.Generation.PassLegacy("Rusty Medallion", (progress, _) => Fill()));
+        }
+
+        /// <summary>Ajoute le médaillon aux coffres rouillés qui contiennent un Scion's Curio ; renvoie leur nombre.</summary>
+        public static int Fill()
+        {
+            if (!ModContent.TryFind("CalamityMod", "RustyChestTile", out ModTile rusty) || !ModContent.TryFind("CalamityMod", "ScionsCurio", out ModItem curio))
+                return 0;
+            int filled = 0;
+            foreach (Chest chest in Main.chest)
+            {
+                if (chest == null || !WorldGen.InWorld(chest.x, chest.y) || Main.tile[chest.x, chest.y].TileType != rusty.Type
+                    || !System.Array.Exists(chest.item, i => i != null && i.type == curio.Type)
+                    || System.Array.Exists(chest.item, i => i != null && i.type == ModContent.ItemType<global::CalamityFandom.Content.Legacy.Items.Accessories.RustyMedallion>()))
+                    continue;
+                int slot = System.Array.FindIndex(chest.item, i => i == null || i.IsAir);
+                if (slot < 0)
+                    continue;
+                chest.item[slot] = new Item(ModContent.ItemType<global::CalamityFandom.Content.Legacy.Items.Accessories.RustyMedallion>());
+                filled++;
+            }
+            return filled;
         }
     }
 }

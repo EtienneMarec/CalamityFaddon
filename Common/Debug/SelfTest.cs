@@ -894,6 +894,26 @@ namespace CalamityFandom.Common.Debug
                 && Common.Taming.TamingSystem.WrestlePull == (plus ? 2 : 1) && Common.Taming.TamingSystem.WrestleZone == (plus ? 0.075f : 0.1f)
                 && Common.Taming.TamingSystem.WrestleMaxSpeed == (plus ? 1.82f : 2f),
                 "Taming : calmes des Inventors et de Skeletron, Brain en mats en un, Blight Slimes, bras de fer (08/12)");
+            // Rusty Medallion (14/12) : remis dans le coffre rouillé qui a le Scion's Curio (faux coffre, puis effacé)
+            if (ModContent.TryFind("CalamityMod", "RustyChestTile", out ModTile rustyTile) && ModContent.TryFind("CalamityMod", "ScionsCurio", out ModItem curioItem))
+            {
+                int slot = Array.FindIndex(Main.chest, c => c == null);
+                Tile chestTile = Main.tile[300, 300];
+                chestTile.HasTile = true;
+                chestTile.TileType = rustyTile.Type;
+                Main.chest[slot] = new Chest { x = 300, y = 300 };
+                for (int i = 0; i < Main.chest[slot].item.Length; i++)
+                    Main.chest[slot].item[i] = new Item();
+                Main.chest[slot].item[0] = new Item(curioItem.Type);
+                int filled = Content.Legacy.Projectiles.Rogue.RustyMedallionChest.Fill();
+                bool medallion = Main.chest[slot].item[1].type == ModContent.ItemType<Content.Legacy.Items.Accessories.RustyMedallion>();
+                Main.chest[slot] = null;
+                chestTile.ClearEverything();
+                Expect(filled == 1 && medallion, "Rusty Medallion dans le coffre rouillé du Scion's Curio");
+            }
+            // Abyssal Flames (14/12) : tirs de Supreme Calamitas trouvés
+            Expect(new[] { "BrimstoneBarrage", "BrimstoneHellblast", "SCalBrimstoneFireblast", "SCalBrimstoneGigablast", "BrimstoneMonster" }
+                .All(n => ModContent.TryFind("CalamityMod", n, out ModProjectile _)), "Abyssal Flames : tirs de Supreme Calamitas trouvés");
             // Mechanical Horde (14/12) : ennemis et boss de chaque vague trouvés (tableau de la page)
             int[] hordeEnemies = { 3, 4, 5, 5, 7, 6, 7, 6, 4, 0 }, hordeBosses = { 0, 2, 1, 2, 1, 1, 1, 1, 1, 4 };
             string hordeFound = string.Join(" ", Enumerable.Range(1, 10).Select(w =>

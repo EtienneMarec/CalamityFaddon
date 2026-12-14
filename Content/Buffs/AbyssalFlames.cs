@@ -10,7 +10,8 @@ namespace CalamityFandom.Content.Buffs
     /// <summary>
     /// Wiki : Abyssal Flames.txt — distinct des Brimstone Flames : pas de régénération, -6 défense ; joueur : -8 PV/s et
     /// particules rouges ; ennemi : -62,5 PV/s (78,5 s'il est Oiled), teinté de noir, crache des particules rouge sang.
-    /// TODO : la page le fait aussi infliger au joueur par Supreme Calamitas, ses frères, Sepulcher et les Soul Seekers.
+    /// Infligé au joueur par Supreme Calamitas, ses frères, Sepulcher et les Soul Seekers (page ; durées de leurs infobox) :
+    /// <see cref="AbyssalFlamesProjectile"/>.
     /// </summary>
     public class AbyssalFlames : ModBuff
     {
@@ -95,6 +96,40 @@ namespace CalamityFandom.Content.Buffs
                 d.noGravity = true;
                 d.velocity *= 1.5f;
             }
+        }
+    }
+
+    /// <summary>
+    /// Tirs de Supreme Calamitas et de sa suite (14/12, infobox des pages Supreme Calamitas, Sepulcher, Soul Seeker) :
+    /// Brimstone Dart (BrimstoneBarrage) et Brimstone Hellblast 3 s, Brimstone Fireblast et Gigablast 4 s, Brimstone Monster
+    /// 15 s. [choix, à valider] Les deux modes (au plus près de la page), en plus des debuffs de Calamity (Vulnerability Hex,
+    /// Brimstone Flames). La Brimstone Flame Skull de la page n'existe plus dans Calamity.
+    /// </summary>
+    public class AbyssalFlamesProjectile : GlobalProjectile
+    {
+        private static System.Collections.Generic.Dictionary<int, int> durations;
+
+        private static System.Collections.Generic.Dictionary<int, int> Durations
+        {
+            get
+            {
+                if (durations != null)
+                    return durations;
+                durations = new();
+                foreach (var (name, ticks) in new[] { ("BrimstoneBarrage", 180), ("BrimstoneHellblast", 180), ("BrimstoneHellblast2", 180),
+                    ("SCalBrimstoneFireblast", 240), ("SCalBrimstoneGigablast", 240), ("BrimstoneMonster", 900) })
+                    if (ModContent.TryFind("CalamityMod", name, out ModProjectile p))
+                        durations[p.Type] = ticks;
+                return durations;
+            }
+        }
+
+        public override void Unload() => durations = null;
+
+        public override void OnHitPlayer(Projectile projectile, Player target, Player.HurtInfo info)
+        {
+            if (info.Damage > 0 && Durations.TryGetValue(projectile.type, out int ticks))
+                target.AddBuff(ModContent.BuffType<AbyssalFlames>(), ticks);
         }
     }
 }
