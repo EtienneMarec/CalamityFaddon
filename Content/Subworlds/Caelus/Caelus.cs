@@ -23,7 +23,7 @@ namespace CalamityFandom.Content.Subworlds.Caelus
     /// de nouvelles sortes selon l'avancement. Même largeur que le monde principal, 10 % moins haute. Gravité du haut de la
     /// couche de l'espace ; objets lâchés immobiles ; toucher le bas du monde ou un Magic Mirror ramène au monde
     /// principal. Souffle, vol, effets annulés, faune par altitude, Q.C.S.T.T. : CaelusRules.cs.
-    /// TODO : Luminous Altar et Aetherial Guardian, Olistene ; planétoïdes de Pitchblende et Primordial Ore (Vision of the
+    /// Luminous Altar et Aetherial Guardian, Olistene : Content/NPCs/Olistene/. TODO : planétoïdes de Pitchblende et Primordial Ore (Vision of the
     /// Tyrant) ; Rendplate ; le soleil qui blanchit, la Depth Hair Dye, Martian Madness ; La Ruga au sommet.
     /// Wiki : Caelus.txt
     /// </summary>
