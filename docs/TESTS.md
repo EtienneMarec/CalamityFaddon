@@ -18,6 +18,10 @@ gauche : l'appliquer à soi et à l'ennemi le plus proche).
 
 ## 1. Corrections à revérifier
 
+- [ ] (14/12) **Noms secrets** (créer un personnage) : « Jharim » : Auric Ore sous les pieds en marchant, Auric Tesla
+      armor en apparence qui revient si on l'enlève, coffre ouvert rempli d'Auric Bars ; « YuH » : un Aero Slime, 100 PV
+      max, vole en maintenant le saut, pas de double saut ; « Dron » : moitié des PV, court et saute très vite, lumière
+      autour de lui, une arme de Miracle Matter à l'arrivée, faible au début
 - [ ] (14/12) **Aetherial Guardian, Olistene** (nouveau monde, Caelus ; `/wikigive Rotting Eyeball`) : au centre de Caelus,
       l'Aetherial Diamond porte le Luminous Altar ; clic droit avec l'œil : Olistene arrive ; elle vole autour, fonce en
       semant des mines, puis lances qui se divisent, coups d'épée, orbe d'éclairs, sphères autour du joueur, portail de

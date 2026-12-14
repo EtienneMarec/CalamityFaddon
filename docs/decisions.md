@@ -6935,3 +6935,18 @@ Page Caelus (addon « Deimos, the Starborn Princess »), entrée par le Q.C.S.T.
 - **[choix, à valider]** Taming (absente de la page) : 45 s cumulées dans une pièce fermée (logement valide) de Caelus
   pendant le combat, sans la blesser.
 - TODO : Radiant Paladin (PNJ sans page), trophée, objet de lore, Bloody Vein.
+
+### Noms secrets (`Common/Systems/SecretPlayerNames.cs`, 14/12)
+
+- Page Secret player names, les deux modes : « Jungle Jyrant Jharim » / « Jharim » (traînée d'Auric Ore, coffres remplis
+  d'Auric Bars, Auric Tesla armor en apparence, impossible à retirer), « YuH » (Aero Slime : vol infini, peu de PV,
+  accessoires de mouvement sans effet), « Dron » (PV ÷ 2, très rapide, lueur de 10 cases, arme de Miracle Matter qui
+  gagne en puissance avec les boss).
+- **[choix]** Jharim : une case d'Auric Ore sous les pieds si elle est vide, pas dans les dimensions ; casque de mage ;
+  coffres remplis à l'ouverture ; un vêtement d'apparence remplacé revient dans l'inventaire. YuH : PV max 100, vol en
+  maintenant le saut (vitesse de montée 7), doubles sauts, dash et Rocket Boots bloqués, pas de dégâts de chute ; sprite
+  de l'Aero Slime à la place du joueur. Dron : vitesse et saut x2 ; arme donnée une fois par personnage (au hasard parmi
+  9 armes de Miracle Matter de Calamity), dégâts de 10 % à 100 % selon la part de 20 boss principaux vaincus.
+- **En attente de l'utilisateur** : « Crab secret » (mort définitive du personnage), « Fanny » (une IA joue à la place du
+  joueur), « Xeroc » (le jeu se ferme, le personnage est supprimé, le fond d'écran de Windows change) : pas faits ; corps
+  sans torse de Dron : pas fait.

@@ -973,6 +973,11 @@ namespace CalamityFandom.Common.Debug
             // Abyssal Flames (14/12) : tirs de Supreme Calamitas trouvés
             Expect(new[] { "BrimstoneBarrage", "BrimstoneHellblast", "SCalBrimstoneFireblast", "SCalBrimstoneGigablast", "BrimstoneMonster" }
                 .All(n => ModContent.TryFind("CalamityMod", n, out ModProjectile _)), "Abyssal Flames : tirs de Supreme Calamitas trouvés");
+            // Noms secrets (14/12) : objets et tuiles de Calamity utilisés
+            Expect(new[] { "Exoblade", "HeavenlyGale", "MagnomalyCannon", "Photoviscerator", "Celestus", "Supernova", "VividClarity", "SubsumingVortex",
+                    "CosmicImmaterializer", "AuricTeslaHeadMagic", "AuricTeslaBodyArmor", "AuricTeslaCuisses", "AuricBar" }.All(n => ModContent.TryFind("CalamityMod", n, out ModItem _))
+                && ModContent.TryFind("CalamityMod", "AuricOre", out ModTile _) && ModContent.TryFind("CalamityMod", "AeroSlime", out ModNPC _),
+                "Noms secrets : objets de Calamity trouvés (Jharim, YuH, Dron)");
             // Aetherial Guardian, Olistene (14/12) : nom du wiki, butin de l'infobox, Taming, autel posé dans Caelus
             int olistene = ModContent.NPCType<Content.NPCs.Olistene.Olistene>();
             bool olisteneLoot = Main.ItemDropsDB.GetRulesForNPCID(olistene, false).Count > 0;
