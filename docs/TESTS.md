@@ -18,46 +18,6 @@ gauche : l'appliquer à soi et à l'ennemi le plus proche).
 
 ## 1. Corrections à revérifier
 
-- [ ] (14/12) **Escape Rope** (Calamity++, `/wikigive Escape Rope`) : dans The Void, l'utiliser ramène devant la Cave
-      Entrance (arrivée) ; ailleurs, inutilisable ; recette 30 Rope + Recall Potion à l'établi (absente en Full Fandom).
-      **La Ruga dans Caelus** : après la Mechanical Horde et une La Ruga vaincue, elle apparaît parfois tout en haut
-- [ ] (14/12) **Noms secrets** (créer un personnage) : « Jharim » : Auric Ore sous les pieds en marchant, Auric Tesla
-      armor en apparence qui revient si on l'enlève, coffre ouvert rempli d'Auric Bars ; « YuH » : un Aero Slime, 100 PV
-      max, vole en maintenant le saut, pas de double saut ; « Dron » : moitié des PV, court et saute très vite, lumière
-      autour de lui, une arme de Miracle Matter à l'arrivée, faible au début
-- [ ] (14/12) **Aetherial Guardian, Olistene** (nouveau monde, Caelus ; `/wikigive Rotting Eyeball`) : au centre de Caelus,
-      l'Aetherial Diamond porte le Luminous Altar ; clic droit avec l'œil : Olistene arrive ; elle vole autour, fonce en
-      semant des mines, puis lances qui se divisent, coups d'épée, orbe d'éclairs, sphères autour du joueur, portail de
-      sbires (elle n'attaque plus tant qu'il vit), et sous 15 % seulement épée et lances ; à 1 % elle devient un
-      planétoïde qui fonce et meurt au premier bloc (butin) ; ensuite l'autel se casse à la pioche. Taming : rester 45 s
-      dans une maison fermée de Caelus pendant le combat
-- [ ] (14/12) **The Devourer of Gods** : écrire « providence » dans le chat pendant le combat → rugissement, le ver
-      devient rouge, plus rapide et frappe plus fort pendant 10 s (et le Taming avance de 5)
-- [ ] (14/12) **Sanguine Shimmer, pièces** (`/wikigive Catarachedrae` jetée dans le Shimmer, puis des pièces) : 1 platine
-      → « +20 max HP » (5 or le PV jusqu'à 20), la vie max monte de 20 et reste après sauvegarde ; ensuite 50 or le PV ;
-      Cosmilite Coins à partir de 100 PV, Klepticoins à partir de 350 ; la monnaie en trop est rendue
-- [ ] (14/12) **Sanctuaires du Hallow et de l'Astral** (`/wikievent shrines` donne leurs coordonnées ; ou passer en
-      Hardmode et attendre 10 s) : salle de Crystal Block avec un Crystal Chest (Hallow Effigy, Hallowed Key, Crystal
-      Shards, torches, or, potions) ; salle de Celestial Remains avec un Monolith Chest (Astral Effigy, Stardust...)
-- [ ] (14/12) **Abyssal Flames / Rusty Medallion** : les tirs de Supreme Calamitas (dards, Hellblasts, Fireblasts,
-      Gigablasts, Brimstone Monster) donnent Abyssal Flames (3, 4 ou 15 s) en plus de leurs debuffs ; nouveau monde : le
-      coffre rouillé du Scion's Curio (eaux profondes de la Sulphurous Sea) contient aussi un Rusty Medallion
-- [ ] (14/12) **Dragon's Aerie** (`/wikigive Dragon's Aerie Gateway`, le poser, clic droit ; ou vaincre Yharon : message
-      « The pathway to the Dragon's Aerie has opened... » et portail au milieu de la Jungle en surface) : arrivée dans une
-      grotte avec un portail ; pont en ruine vers l'île principale (arbres, tournesols, Auric Ore, petites ruines d'or) ;
-      pierres d'or vers l'arène (sol d'or, piliers, croix d'or au bout) où l'on a Creative Shock ; Auric Slime et
-      bestioles seulement ; le portail de la grotte (ou un Magic Mirror) ramène devant celui du monde
-- [ ] (14/12) **Mechanical Horde** (`/wikigive Draedon's Remote`, entrer dans The Exosphere, utiliser le Remote de
-      jour ; ou `/wikievent mechanical horde` dans The Exosphere) : « Your signal has been received. », la nuit tombe, barre
-      de progression ; vague 1 : Wulfrum renforcés (x3 PV) qui ne lâchent que des pièces ; 15 kills → vague 2, les
-      Inventors arrivent ; chaque vague demande ses kills et son boss (un boss qui part revient) ; répliques de Draedon aux
-      vagues 3, 5, 7, 8 et 10 ; vague 10 : Mechdusa ; à la fin, ses quatre répliques. Ensuite : le Remote ne marche plus
-      dans The Exosphere, et La Ruga apparaît sur la veine de Scoria en bas à gauche à chaque visite. De jour hors de The
-      Exosphere : message « Your signal cannot reach Draedon from here. » ; tous morts : « cancelled »
-- [ ] (14/12) **Plagued Jungle / Tarragon Remains** (`/wikipatch plagued` puis `/wikipatch tarragon`, dans la Jungle) :
-      dans les taches, la pierre devient Plagued Stone, la mousse Overgrown Plagued Stone, l'argile, le sable et la vase
-      leur version Plagued, les minerais (Chlorophyte...) du Sporezol impossible à casser (pioche, bombes). Pêcher dans les
-      Tarragon Remains : les caisses deviennent des Bramble Crates
 - [ ] (13/12) **Taming, retour du 13/12** (nouveau monde Hardmode) :
       King Slime : Slime Gun fabricable à l'enclume en Calamity++ seulement (absent de la liste en Full Fandom) ; page
       Vanilla item recipes. Queen Slime : 10 Sparkle Slime Balloons pour 2 Pink Gel + 1 Crystal Shard à l'enclume
@@ -67,8 +27,6 @@ gauche : l'appliquer à soi et à l'ennemi le plus proche).
       quand un œil est fini, « ↺ » quand un compteur repart) ; en Calamity++, le premier fini passe aussitôt en phase 2,
       sans échec. Skeletron Prime : Skull en vrai casque 1 min (2 min en Calamity++) ; en casque d'apparence, rien. Aquatic Scourge :
       s'approcher à 25 blocs le réveille ; il poursuit et ne repart plus ; le mener à l'Océan propre
-- [ ] Plus tard : **Draedon's Remote de jour** → la page appelle la Mechanical Horde, événement pas encore créé (de jour,
-      il ne fait rien pour l'instant)
 
 ## 2. Portages : à tester en détail
 
@@ -2735,6 +2693,97 @@ sa taille et ses anciennes structures).
       Cyst apparaissent ; musique de la Crimson
 - [ ] Le grand silo se grimpe par la porte ; son puits descend au Judgement Hall (4 coffres avec une Fleshy Geode, un
       Ravager éteint) ; y entrer en creusant ou à la Rod of Discord : le joueur rougit puis explose en sang
+
+## 220. Lot du 14/12 (1) : Plagued Jungle (blocs), Tarragon Remains (caisses)
+
+`/wikipatch plagued` puis `/wikipatch tarragon`, dans la Jungle
+
+- [ ] **Plagued Jungle / Tarragon Remains** (`/wikipatch plagued` puis `/wikipatch tarragon`, dans la Jungle) :
+      dans les taches, la pierre devient Plagued Stone, la mousse Overgrown Plagued Stone, l'argile, le sable et la vase
+      leur version Plagued, les minerais (Chlorophyte...) du Sporezol impossible à casser (pioche, bombes). Pêcher dans les
+      Tarragon Remains : les caisses deviennent des Bramble Crates
+
+## 221. Lot du 14/12 (2) : Mechanical Horde
+
+`/wikigive Draedon's Remote` ; dans The Exosphere : `/wikievent mechanical horde`
+
+- [ ] **Mechanical Horde** (`/wikigive Draedon's Remote`, entrer dans The Exosphere, utiliser le Remote de
+      jour ; ou `/wikievent mechanical horde` dans The Exosphere) : « Your signal has been received. », la nuit tombe, barre
+      de progression ; vague 1 : Wulfrum renforcés (x3 PV) qui ne lâchent que des pièces ; 15 kills → vague 2, les
+      Inventors arrivent ; chaque vague demande ses kills et son boss (un boss qui part revient) ; répliques de Draedon aux
+      vagues 3, 5, 7, 8 et 10 ; vague 10 : Mechdusa ; à la fin, ses quatre répliques. Ensuite : le Remote ne marche plus
+      dans The Exosphere, et La Ruga apparaît sur la veine de Scoria en bas à gauche à chaque visite. De jour hors de The
+      Exosphere : message « Your signal cannot reach Draedon from here. » ; tous morts : « cancelled »
+
+## 222. Lot du 14/12 (3) : Dragon's Aerie
+
+`/wikigive Dragon's Aerie Gateway`
+
+- [ ] **Dragon's Aerie** (`/wikigive Dragon's Aerie Gateway`, le poser, clic droit ; ou vaincre Yharon : message
+      « The pathway to the Dragon's Aerie has opened... » et portail au milieu de la Jungle en surface) : arrivée dans une
+      grotte avec un portail ; pont en ruine vers l'île principale (arbres, tournesols, Auric Ore, petites ruines d'or) ;
+      pierres d'or vers l'arène (sol d'or, piliers, croix d'or au bout) où l'on a Creative Shock ; Auric Slime et
+      bestioles seulement ; le portail de la grotte (ou un Magic Mirror) ramène devant celui du monde
+
+## 223. Lot du 14/12 (4) : Abyssal Flames de Supreme Calamitas, Rusty Medallion
+
+`/wikispawn Supreme Calamitas` ; monde neuf pour le Rusty Medallion
+
+- [ ] **Abyssal Flames / Rusty Medallion** : les tirs de Supreme Calamitas (dards, Hellblasts, Fireblasts,
+      Gigablasts, Brimstone Monster) donnent Abyssal Flames (3, 4 ou 15 s) en plus de leurs debuffs ; nouveau monde : le
+      coffre rouillé du Scion's Curio (eaux profondes de la Sulphurous Sea) contient aussi un Rusty Medallion
+
+## 224. Lot du 14/12 (5) : Sanctuaires du Hallow et de l'Astral
+
+`/wikievent shrines`
+
+- [ ] **Sanctuaires du Hallow et de l'Astral** (`/wikievent shrines` donne leurs coordonnées ; ou passer en
+      Hardmode et attendre 10 s) : salle de Crystal Block avec un Crystal Chest (Hallow Effigy, Hallowed Key, Crystal
+      Shards, torches, or, potions) ; salle de Celestial Remains avec un Monolith Chest (Astral Effigy, Stardust...)
+
+## 225. Lot du 14/12 (6) : Sanguine Shimmer (pièces)
+
+`/wikigive Catarachedrae`
+
+- [ ] **Sanguine Shimmer, pièces** (`/wikigive Catarachedrae` jetée dans le Shimmer, puis des pièces) : 1 platine
+      → « +20 max HP » (5 or le PV jusqu'à 20), la vie max monte de 20 et reste après sauvegarde ; ensuite 50 or le PV ;
+      Cosmilite Coins à partir de 100 PV, Klepticoins à partir de 350 ; la monnaie en trop est rendue
+
+## 226. Lot du 14/12 (7) : The Devourer of Gods, « providence »
+
+`/wikispawn The Devourer of Gods`
+
+- [ ] **The Devourer of Gods** : écrire « providence » dans le chat pendant le combat → rugissement, le ver
+      devient rouge, plus rapide et frappe plus fort pendant 10 s (et le Taming avance de 5)
+
+## 227. Lot du 14/12 (8) : Aetherial Guardian, Olistene
+
+`/wikigive Rotting Eyeball` (monde neuf, Caelus)
+
+- [ ] **Aetherial Guardian, Olistene** (nouveau monde, Caelus ; `/wikigive Rotting Eyeball`) : au centre de Caelus,
+      l'Aetherial Diamond porte le Luminous Altar ; clic droit avec l'œil : Olistene arrive ; elle vole autour, fonce en
+      semant des mines, puis lances qui se divisent, coups d'épée, orbe d'éclairs, sphères autour du joueur, portail de
+      sbires (elle n'attaque plus tant qu'il vit), et sous 15 % seulement épée et lances ; à 1 % elle devient un
+      planétoïde qui fonce et meurt au premier bloc (butin) ; ensuite l'autel se casse à la pioche. Taming : rester 45 s
+      dans une maison fermée de Caelus pendant le combat
+
+## 228. Lot du 14/12 (9) : noms secrets Jharim, YuH, Dron
+
+Créer un personnage avec ce nom
+
+- [ ] **Noms secrets** (créer un personnage) : « Jharim » : Auric Ore sous les pieds en marchant, Auric Tesla
+      armor en apparence qui revient si on l'enlève, coffre ouvert rempli d'Auric Bars ; « YuH » : un Aero Slime, 100 PV
+      max, vole en maintenant le saut, pas de double saut ; « Dron » : moitié des PV, court et saute très vite, lumière
+      autour de lui, une arme de Miracle Matter à l'arrivée, faible au début
+
+## 229. Lot du 14/12 (10) : Escape Rope, La Ruga dans Caelus
+
+`/wikigive Escape Rope`
+
+- [ ] **Escape Rope** (Calamity++, `/wikigive Escape Rope`) : dans The Void, l'utiliser ramène devant la Cave
+      Entrance (arrivée) ; ailleurs, inutilisable ; recette 30 Rope + Recall Potion à l'établi (absente en Full Fandom).
+      **La Ruga dans Caelus** : après la Mechanical Horde et une La Ruga vaincue, elle apparaît
+      parfois (rarement) tout en haut de Caelus, dans le dernier dixième de la hauteur
 
 ## Décisions en attente (pas des tests)
 
