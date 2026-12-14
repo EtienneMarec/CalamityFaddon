@@ -14,6 +14,7 @@ using Terraria.DataStructures;
 using Terraria.ID;
 using Terraria.Localization;
 using Terraria.ModLoader;
+using Terraria.ModLoader.IO;
 
 namespace CalamityFandom.Common.Taming
 {
@@ -388,7 +389,7 @@ namespace CalamityFandom.Common.Taming
     /// <summary>
     /// « Send 150 messages in chat » (The Devourer of Gods) : les mots « DoG », « sucks », « stupid », « bad boss » et
     /// « worm boss » comptent un point de plus chacun, « providence » compte 5 points. Lu là où les messages sont traités
-    /// (serveur, ou solo). TODO : « providence » doit aussi enrager le Devourer of Gods.
+    /// (serveur, ou solo). « The word "providence" will enrage the Devourer of Gods » : <see cref="DevourerEnrage"/>.
     /// </summary>
     public class TamingChat : ModSystem
     {
@@ -401,6 +402,8 @@ namespace CalamityFandom.Common.Taming
         {
             orig(self, message, clientId);
             HungaryDelight(message.Text, clientId);
+            if (!string.IsNullOrWhiteSpace(message.Text) && Providence.IsMatch(message.Text))
+                DevourerEnrage.Enrage();
             const string key = "The Devourer of Gods";
             if (string.IsNullOrWhiteSpace(message.Text) || TamingSystem.Active(key) == null)
                 return;
@@ -547,5 +550,72 @@ namespace CalamityFandom.Common.Taming
                 }
             }
         }
+    }
+
+    /// <summary>
+    /// [choix 14/12] « providence » enrage The Devourer of Gods (page Taming) : Calamity n'a pas d'enragement à déclencher, il
+    /// est fait ici. 10 s (chaque nouveau « providence » relance le compte) : la tête va 35 % plus vite, contact +25 %, tout
+    /// le ver est teinté de rouge. Dans les deux modes, avec ou sans tentative de Taming.
+    /// </summary>
+    public class DevourerEnrage : GlobalNPC
+    {
+        public const int Duration = 600;
+        public const float ExtraSpeed = 0.35f, ExtraDamage = 1.25f;
+
+        public override bool InstancePerEntity => true;
+        public int Timer;
+
+        private static bool IsDevourer(int type) => type == ModContent.NPCType<CalamityMod.NPCs.DevourerofGods.DevourerofGodsHead>()
+            || type == ModContent.NPCType<CalamityMod.NPCs.DevourerofGods.DevourerofGodsBody>()
+            || type == ModContent.NPCType<CalamityMod.NPCs.DevourerofGods.DevourerofGodsTail>();
+
+        public override bool AppliesToEntity(NPC entity, bool lateInstantiation) => IsDevourer(entity.type);
+
+        /// <summary>Serveur ou solo : enrage la tête.</summary>
+        public static void Enrage()
+        {
+            int head = ModContent.NPCType<CalamityMod.NPCs.DevourerofGods.DevourerofGodsHead>();
+            foreach (NPC npc in Main.ActiveNPCs)
+                if (npc.type == head)
+                {
+                    bool already = npc.GetGlobalNPC<DevourerEnrage>().Timer > 0;
+                    npc.GetGlobalNPC<DevourerEnrage>().Timer = Duration;
+                    npc.netUpdate = true;
+                    if (!already)
+                        Terraria.Audio.SoundEngine.PlaySound(SoundID.Roar, npc.Center);
+                }
+        }
+
+        /// <summary>Le ver est enragé (tête, ou segment dont la tête l'est).</summary>
+        public static bool Enraged(NPC npc)
+        {
+            NPC head = npc.realLife >= 0 && npc.realLife < Main.maxNPCs ? Main.npc[npc.realLife] : npc;
+            return head.active && head.TryGetGlobalNPC(out DevourerEnrage g) && g.Timer > 0;
+        }
+
+        public override void PostAI(NPC npc)
+        {
+            if (Timer <= 0)
+                return;
+            Timer--;
+            if (npc.type == ModContent.NPCType<CalamityMod.NPCs.DevourerofGods.DevourerofGodsHead>())
+                npc.position += npc.velocity * ExtraSpeed;
+        }
+
+        public override void ModifyHitPlayer(NPC npc, Player target, ref Player.HurtModifiers modifiers)
+        {
+            if (Enraged(npc))
+                modifiers.SourceDamage *= ExtraDamage;
+        }
+
+        public override void DrawEffects(NPC npc, ref Color drawColor)
+        {
+            if (Enraged(npc))
+                drawColor = Color.Lerp(drawColor, new Color(255, 60, 60), 0.4f);
+        }
+
+        public override void SendExtraAI(NPC npc, BitWriter bitWriter, System.IO.BinaryWriter binaryWriter) => binaryWriter.Write((short)Timer);
+
+        public override void ReceiveExtraAI(NPC npc, BitReader bitReader, System.IO.BinaryReader binaryReader) => Timer = binaryReader.ReadInt16();
     }
 }

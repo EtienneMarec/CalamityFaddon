@@ -6910,3 +6910,9 @@ Page Caelus (addon « Deimos, the Starborn Princess »), entrée par le Q.C.S.T.
   telle quelle (le Shimmer de Terraria fait son effet habituel) ; PV donnés au lanceur (sinon au joueur le plus proche),
   sauvegardés avec le personnage, « +N max HP » au-dessus de lui. Les deux modes. Entités : la page n'en donne aucune
   transformation (TODO).
+
+### Taming de The Devourer of Gods : « providence » l'enrage (14/12)
+
+- **[choix]** Calamity n'a pas d'enragement à déclencher : écrire « providence » dans le chat (5 points de Taming) enrage
+  le ver 10 s (relancé par chaque nouveau « providence ») : tête 35 % plus rapide, contact +25 %, teinte rouge. Les deux
+  modes, tentative de Taming ou non (`Common/Taming/TamingHooks.cs`, DevourerEnrage).

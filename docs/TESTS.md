@@ -18,6 +18,8 @@ gauche : l'appliquer à soi et à l'ennemi le plus proche).
 
 ## 1. Corrections à revérifier
 
+- [ ] (14/12) **The Devourer of Gods** : écrire « providence » dans le chat pendant le combat → rugissement, le ver
+      devient rouge, plus rapide et frappe plus fort pendant 10 s (et le Taming avance de 5)
 - [ ] (14/12) **Sanguine Shimmer, pièces** (`/wikigive Catarachedrae` jetée dans le Shimmer, puis des pièces) : 1 platine
       → « +20 max HP » (5 or le PV jusqu'à 20), la vie max monte de 20 et reste après sauvegarde ; ensuite 50 or le PV ;
       Cosmilite Coins à partir de 100 PV, Klepticoins à partir de 350 ; la monnaie en trop est rendue
