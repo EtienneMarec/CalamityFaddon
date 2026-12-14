@@ -54,6 +54,7 @@ In [[Death Mode]], the player will be inflicted with the [[Plague]] debuff when 
 ==Notes==
 *The patches of Plagued Jungle are created once, as soon as [[Golem]] has been defeated (also when loading a world where it already is), with the message ''"The jungle festers with a mechanical plague..."''
 *Plague enemies spawn 4 times more often in the biome.
-*{{Todo|1=For now, only Plagued Mud and Plagued Grass are generated: stone, clay, sand, silt, hives and ores of the patches are not converted.}}
+*In the patches, Stone, Moss, Clay, Sand and Silt become [[Plagued Stone]], [[Overgrown Plagued Stone]], [[Plagued Clay]], [[Plagued Sand]] and [[Plagued Silt]], and ores become unbreakable [[Sporezol]].
+*{{Todo|1=Hives are not converted into Plagued Hive.}}
 
 {{Biomes}}

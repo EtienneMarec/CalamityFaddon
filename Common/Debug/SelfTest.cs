@@ -298,7 +298,10 @@ namespace CalamityFandom.Common.Debug
                     {
                         Tile t = Main.tile[x, y];
                         t.HasTile = true;
-                        t.TileType = (y % 7 == 0) ? TileID.JungleGrass : TileID.Mud;
+                        // Quelques blocs d'autres sortes (14/12) : pierre, pierre moussue, argile, sable, vase, minerai
+                        t.TileType = y % 7 == 0 ? TileID.JungleGrass : (x + y) % 11 == 0 ? TileID.Stone : (x + 2 * y) % 23 == 0 ? TileID.GreenMoss
+                            : (3 * x + y) % 13 == 0 ? TileID.ClayBlock : x % 17 == 0 ? TileID.Sand : y % 19 == 0 ? TileID.Silt
+                            : (x * 7 + y * 3) % 29 == 0 ? TileID.Chlorophyte : TileID.Mud;
                     }
                 int Count(params string[] names)
                 {
@@ -312,10 +315,14 @@ namespace CalamityFandom.Common.Debug
                 }
                 int plagued = ModContent.GetInstance<Content.Biomes.PlaguedJungleSystem>().Generate();
                 int plaguedTiles = Count("Plagued Mud", "Plagued Grass");
+                var plaguedBlocks = new[] { "Plagued Stone", "Overgrown Plagued Stone", "Plagued Clay", "Plagued Sand", "Plagued Silt", "Sporezol" }
+                    .ToDictionary(n => n, n => Count(n));
                 int tarra = ModContent.GetInstance<Content.Biomes.TarragonRemainsSystem>().Generate();
                 int tarraTiles = Count("Tarraground"), ore = Count("Tarragon Ore");
-                report = $"Plagued Jungle {plagued} cases changées ({plaguedTiles} blocs), Tarragon Remains {tarra} ({tarraTiles} Tarraground, {ore} Tarragon Ore)";
-                return plaguedTiles > 1000 && tarraTiles > 300 && ore > 0;
+                report = $"Plagued Jungle {plagued} cases changées ({plaguedTiles} boue et herbe, "
+                    + string.Join(", ", plaguedBlocks.Select(kv => $"{kv.Value} {kv.Key}"))
+                    + $"), Tarragon Remains {tarra} ({tarraTiles} Tarraground, {ore} Tarragon Ore)";
+                return plaguedTiles > 1000 && plaguedBlocks.Values.All(n => n > 0) && tarraTiles > 300 && ore > 0;
             }
             catch (Exception e)
             {

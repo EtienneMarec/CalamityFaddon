@@ -46,7 +46,12 @@ namespace CalamityFandom.Content.Tiles
         };
 
         /// <summary>« It cannot be destroyed with explosives » (pages des blocs).</summary>
-        private static readonly System.Collections.Generic.HashSet<string> NoExplode = new() { "SkylacStone", "SkylacCrystal" };
+        private static readonly System.Collections.Generic.HashSet<string> NoExplode = new() { "SkylacStone", "SkylacCrystal", "Sporezol" };
+
+        /// <summary>« It is impossible to break » (Sporezol, 14/12).</summary>
+        private static readonly System.Collections.Generic.HashSet<string> Unbreakable = new() { "Sporezol" };
+
+        public override bool CanKillTile(int i, int j, ref bool blockDamaged) => !Unbreakable.Contains(data.Name);
 
         public override void SetStaticDefaults()
         {

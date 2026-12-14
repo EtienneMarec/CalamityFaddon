@@ -12,7 +12,7 @@
 | pickreq = {{infinity}}
 }}
 
-'''Plagued Stone''' is an [[Unobtainable features|unobtainable]] [[Hardmode]] [[block]] which replaces ore in the [[Plagued Jungle]] [[biome]] upon its creation. It is impossible to break.
+'''Sporezol''' is an [[Unobtainable features|unobtainable]] [[Hardmode]] [[block]] which replaces ore in the [[Plagued Jungle]] [[biome]] upon its creation. It is impossible to break.
 
 {{Master Template Tiles
 | show-main = yes

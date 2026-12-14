@@ -34,7 +34,7 @@ The '''Tarragon Remains''' are a small biome added by the Calamity Mod that gene
 }}
 
 ==Notes==
-*{{Todo|Any crates caught in the Tarragon Remains will be instantly replaced by Bramble Crates.}}
+*Any crates caught in the Tarragon Remains will be instantly replaced by Bramble Crates.
 *The Tarragon Remains are created once, as soon as [[Providence, the Profaned Goddess]] has been defeated (also when loading a world where she already is), with the message ''"Fossilized tree bark is bursting through the jungle's mud"''.
 *One catch in four while fishing in the biome is a [[Rear Gar]].
 

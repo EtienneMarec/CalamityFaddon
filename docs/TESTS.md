@@ -18,6 +18,10 @@ gauche : l'appliquer à soi et à l'ennemi le plus proche).
 
 ## 1. Corrections à revérifier
 
+- [ ] (14/12) **Plagued Jungle / Tarragon Remains** (`/wikipatch plagued` puis `/wikipatch tarragon`, dans la Jungle) :
+      dans les taches, la pierre devient Plagued Stone, la mousse Overgrown Plagued Stone, l'argile, le sable et la vase
+      leur version Plagued, les minerais (Chlorophyte...) du Sporezol impossible à casser (pioche, bombes). Pêcher dans les
+      Tarragon Remains : les caisses deviennent des Bramble Crates
 - [ ] (13/12) **Taming, retour du 13/12** (nouveau monde Hardmode) :
       King Slime : Slime Gun fabricable à l'enclume en Calamity++ seulement (absent de la liste en Full Fandom) ; page
       Vanilla item recipes. Queen Slime : 10 Sparkle Slime Balloons pour 2 Pink Gel + 1 Crystal Shard à l'enclume

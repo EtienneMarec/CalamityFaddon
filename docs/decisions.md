@@ -6835,3 +6835,13 @@ Page Caelus (addon « Deimos, the Starborn Princess »), entrée par le Q.C.S.T.
   « Enemies/Creatures » ou une phrase « spawns/summons {{item|...}} » ; objet sinon ({{item}} ou ligne de butin).
   Écartés : noms de Terraria, messages de statut, sons, noms internes (BrimstoneBarrage), morceaux et icônes d'un PNJ
   qui a sa page. Les pages Other content et Unfinished content sont ignorées du parcours d'Other content.
+
+### Plagued Jungle et Tarragon Remains : compléments (14/12)
+
+- Plagued Jungle : dans les taches, Stone → Plagued Stone, pierres moussues → Overgrown Plagued Stone, Clay → Plagued Clay,
+  Sand → Plagued Sand, Silt → Plagued Silt, minerais (tous, Chlorophyte compris) → Sporezol (pages des blocs). Sporezol :
+  incassable et insensible aux explosifs (« impossible to break »). Pas de Plagued Hive (sans page) : les ruches restent.
+  **[technique]** La page Sporezol commençait par « '''Plagued Stone''' is an unobtainable... » (copié de la page voisine) :
+  corrigé en « Sporezol » dans `wiki/`.
+- Tarragon Remains : toute caisse pêchée dans le biome devient une Bramble Crate (`JungleFishingCrateHard`), avant le
+  tirage du Rear Gar.

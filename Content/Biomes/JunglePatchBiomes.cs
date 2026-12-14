@@ -137,7 +137,9 @@ namespace CalamityFandom.Content.Biomes
     /// [choix] 8 taches (taille du monde), rayon 28 à 45, de la surface de la Jungle au début des cavernes ; plantes et
     /// lianes de la Jungle retirées des taches ; 150 blocs à l'écran pour y être ; ennemis de la peste × 4 dans le biome ;
     /// Plague 2 s par image dans l'eau en Death. Pas de Plagued Firefly (pas de page).
-    /// TODO : Plagued Stone, Clay, Sand, Silt, Hive, Overgrown Plagued Stone et Sporezol dans les taches.
+    /// Blocs (pages des blocs, 14/12) : Stone → Plagued Stone, pierre moussue → Overgrown Plagued Stone (« replaces Moss »),
+    /// Clay → Plagued Clay, Sand → Plagued Sand, Silt → Plagued Silt, minerais → Sporezol (« replaces ore », incassable).
+    /// Pas de Plagued Hive (citée sur la page, sans page à elle) : les ruches restent.
     /// </summary>
     public class PlaguedJungleSystem : JunglePatchSystem
     {
@@ -148,7 +150,15 @@ namespace CalamityFandom.Content.Biomes
         protected override string Message => "The jungle festers with a mechanical plague...";
         protected override Color MessageColor => new(120, 200, 60);
         public override int Threshold => 150;
-        protected override int[] BiomeTiles => new[] { TileOf("Plagued Mud"), TileOf("Plagued Grass") };
+        protected override int[] BiomeTiles => new[] { TileOf("Plagued Mud"), TileOf("Plagued Grass"), TileOf("Plagued Stone"),
+            TileOf("Overgrown Plagued Stone"), TileOf("Plagued Clay"), TileOf("Plagued Sand"), TileOf("Plagued Silt") };
+
+        /// <summary>Pierres moussues de Terraria (« replaces Moss »).</summary>
+        private static readonly HashSet<ushort> Moss = new()
+        {
+            TileID.GreenMoss, TileID.BrownMoss, TileID.RedMoss, TileID.BlueMoss, TileID.PurpleMoss, TileID.LavaMoss,
+            TileID.ArgonMoss, TileID.KryptonMoss, TileID.XenonMoss, TileID.VioletMoss, TileID.RainbowMoss,
+        };
         protected override (int top, int bottom) Depth => ((int)Main.worldSurface - 120, (int)Main.rockLayer + 150);
         protected override int PatchCount => Math.Max(4, Main.maxTilesX / 525);
         protected override (int min, int max) Radius => (28, 45);
@@ -161,10 +171,23 @@ namespace CalamityFandom.Content.Biomes
                 t.HasTile = false;
                 return true;
             }
-            int mud = TileOf("Plagued Mud"), grass = TileOf("Plagued Grass");
-            if (!IsJungle(t) || mud < 0 || grass < 0)
+            if (!t.HasTile)
                 return false;
-            t.TileType = (ushort)(t.TileType == TileID.JungleGrass ? grass : mud);
+            int to = t.TileType switch
+            {
+                TileID.JungleGrass => TileOf("Plagued Grass"),
+                TileID.Mud => TileOf("Plagued Mud"),
+                TileID.Stone => TileOf("Plagued Stone"),
+                TileID.ClayBlock => TileOf("Plagued Clay"),
+                TileID.Sand => TileOf("Plagued Sand"),
+                TileID.Silt => TileOf("Plagued Silt"),
+                _ when Moss.Contains(t.TileType) => TileOf("Overgrown Plagued Stone"),
+                _ when TileID.Sets.Ore[t.TileType] && Main.tileSolid[t.TileType] => TileOf("Sporezol"),
+                _ => -1,
+            };
+            if (to < 0 || to == t.TileType)
+                return false;
+            t.TileType = (ushort)to;
             return true;
         }
     }
@@ -186,7 +209,7 @@ namespace CalamityFandom.Content.Biomes
     /// deviennent du Tarraground, avec des veines de Tarragon Ore ; 100 blocs à l'écran pour y être ; Bloom Slime × 4 ;
     /// pêche : une prise sur quatre est un Rear Gar. Pas encore : Tarragon Trapper, Tarragon Eater, Tarragon Hopper,
     /// Fossilized Acorn, Tarragrass (sans page), Tarragon Carp.
-    /// TODO : caisses pêchées remplacées par des Bramble Crates ; biome silencieux.
+    /// Caisses pêchées remplacées par des Bramble Crates (14/12). TODO : biome silencieux (musique).
     /// </summary>
     public class TarragonRemainsSystem : JunglePatchSystem
     {
@@ -276,10 +299,18 @@ namespace CalamityFandom.Content.Biomes
                 Player.AddBuff(ModContent.BuffType<CalamityMod.Buffs.DamageOverTime.Plague>(), 120);
         }
 
-        /// <summary>Tarragon Remains : une prise sur quatre est un Rear Gar.</summary>
+        /// <summary>Tarragon Remains : une prise sur quatre est un Rear Gar ; « Any crates caught in the Tarragon Remains will
+        /// be instantly replaced by Bramble Crates » (page, 14/12).</summary>
         public override void CatchFish(FishingAttempt attempt, ref int itemDrop, ref int npcSpawn, ref AdvancedPopupRequest sonar, ref Vector2 sonarPosition)
         {
-            if (npcSpawn > 0 || attempt.inLava || attempt.inHoney || !Player.InModBiome<TarragonRemainsBiome>() || !Main.rand.NextBool(4))
+            if (npcSpawn > 0 || attempt.inLava || attempt.inHoney || !Player.InModBiome<TarragonRemainsBiome>())
+                return;
+            if (itemDrop > 0 && ItemID.Sets.IsFishingCrate[itemDrop])
+            {
+                itemDrop = ItemID.JungleFishingCrateHard;
+                return;
+            }
+            if (!Main.rand.NextBool(4))
                 return;
             int gar = WikiRecipes.ResolveItem("Rear Gar");
             if (gar > 0)
