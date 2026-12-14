@@ -341,6 +341,9 @@ namespace CalamityFandom.Common.Debug
 
         /// <summary>Génère The Exosphere dans Main.tile, compte plateformes et Aeroplate, puis construit un cadre de Rusted
         /// Pipes de 4 × 5 et vérifie que son intérieur (et seulement lui) est reconnu comme portail ; efface tout.</summary>
+        /// <summary>Cases du Luminous Altar trouvées par le contrôle de Caelus (6 attendues).</summary>
+        private static int caelusAltar = -1;
+
         /// <summary>Sanctuaires du Hallow et de l'Astral (14/12) : bande de pierre (et de Pearlstone) en bas du monde, les deux
         /// sanctuaires posés, coffres et effigies, puis tout est effacé.</summary>
         private static bool ShrinesCheck(out string report)
@@ -531,7 +534,8 @@ namespace CalamityFandom.Common.Debug
                 int hm = Content.Subworlds.Caelus.CaelusGen.AddStructures(new Terraria.Utilities.UnifiedRandom(2), 60);
                 Main.hardMode = hardMode;
                 long ms = watch.ElapsedMilliseconds;
-                int solid = 0, liquid = 0, hearts = 0, aether = 0, lab = 0, materials = 0, cloudsHigh = 0, shimmer = 0;
+                int solid = 0, liquid = 0, hearts = 0, aether = 0, lab = 0, materials = 0, cloudsHigh = 0, shimmer = 0, altar = 0;
+                int altarType = ModContent.TileType<Content.NPCs.Olistene.LuminousAltarTile>();
                 int plating = Content.Subworlds.Caelus.CaelusGen.TileOf("Laboratory Plating"), cloud = Content.Subworlds.Caelus.CaelusGen.TileOf("Cloud");
                 var materialTypes = Content.Subworlds.Caelus.CaelusMaterialTile.Materials.Select(m => Content.Subworlds.Caelus.CaelusMaterialTile.TypeOf(m.name)).ToHashSet();
                 var kinds = new HashSet<int>();
@@ -548,7 +552,9 @@ namespace CalamityFandom.Common.Debug
                         else if (t.TileType == plating) lab++;
                         else if (materialTypes.Contains(t.TileType)) materials++;
                         else if (t.TileType == cloud && y < H * 0.85f) cloudsHigh++;
+                        else if (t.TileType == altarType) altar++;
                     }
+                caelusAltar = altar;
                 int chests = Main.chest.Count(c => c != null && c.x < W && c.y < H);
                 int locked = Content.Subworlds.Caelus.CaelusSecurity.Pending.Count;
                 bool spawnFloor = Main.tile[Main.spawnTileX, Main.spawnTileY + 1].HasTile && !Main.tile[Main.spawnTileX, Main.spawnTileY].HasTile;
@@ -570,7 +576,7 @@ namespace CalamityFandom.Common.Debug
                     + $"matériau, {cloudsHigh} nuages au-dessus de 15 %, +{more} structures à l'entrée (+{hm} en Hardmode), sol d'arrivée {spawnFloor}";
                 // Sans boss vaincu : 1 coffre ouvert et 5 verrouillés ; pas de nuage en hauteur
                 return solid > 60000 && hearts >= 4 && aether > 50 && shimmer > 100 && lab > 300 && chests == 6 && locked == 5
-                    && materials > 0 && cloudsHigh == 0 && more > 0 && spawnFloor;
+                    && materials > 0 && cloudsHigh == 0 && more > 0 && spawnFloor && altar == 6;
             }
             catch (Exception e)
             {
@@ -967,6 +973,12 @@ namespace CalamityFandom.Common.Debug
             // Abyssal Flames (14/12) : tirs de Supreme Calamitas trouvés
             Expect(new[] { "BrimstoneBarrage", "BrimstoneHellblast", "SCalBrimstoneFireblast", "SCalBrimstoneGigablast", "BrimstoneMonster" }
                 .All(n => ModContent.TryFind("CalamityMod", n, out ModProjectile _)), "Abyssal Flames : tirs de Supreme Calamitas trouvés");
+            // Aetherial Guardian, Olistene (14/12) : nom du wiki, butin de l'infobox, Taming, autel posé dans Caelus
+            int olistene = ModContent.NPCType<Content.NPCs.Olistene.Olistene>();
+            bool olisteneLoot = Main.ItemDropsDB.GetRulesForNPCID(olistene, false).Count > 0;
+            Expect(WikiNames.FindNPCs("Aetherial Guardian, Olistene").Contains(olistene) && olisteneLoot
+                && Common.Taming.TamingSystem.Get(Content.NPCs.Olistene.Olistene.TamingKey) != null,
+                $"Olistene : nom résolu, butin {olisteneLoot}, Taming");
             // Mechanical Horde (14/12) : ennemis et boss de chaque vague trouvés (tableau de la page)
             int[] hordeEnemies = { 3, 4, 5, 5, 7, 6, 7, 6, 4, 0 }, hordeBosses = { 0, 2, 1, 2, 1, 1, 1, 1, 1, 4 };
             string hordeFound = string.Join(" ", Enumerable.Range(1, 10).Select(w =>
@@ -1123,7 +1135,7 @@ namespace CalamityFandom.Common.Debug
                 "Motherbrain : lâché par la Queen Bee apprivoisée, abeille-drone animée");
             Expect(typeof(Main).GetMethod("UpdateTime_SpawnTownNPCs", System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Static) != null,
                 "Taming du Wall of Flesh : Main.UpdateTime_SpawnTownNPCs existe (arrivées de PNJ la nuit)");
-            Expect(tames.Count == 75 && tames.All(t => t.Types.All(type => type > 0)), $"Taming : {tames.Count} boss apprivoisables");
+            Expect(tames.Count == 76 && tames.All(t => t.Types.All(type => type > 0)), $"Taming : {tames.Count} boss apprivoisables");
             Expect(new[] { ItemID.SlimeGun, ItemID.GelBalloon, ItemID.GreenSolution }.All(i => Common.Taming.TamingMethods.Shoot(i) > 0),
                 "Taming : projectiles du Slime Gun, du Sparkle Slime Balloon et de la Green Solution : "
                 + string.Join(", ", new[] { ItemID.SlimeGun, ItemID.GelBalloon, ItemID.GreenSolution }.Select(i => Common.Taming.TamingMethods.Shoot(i))));

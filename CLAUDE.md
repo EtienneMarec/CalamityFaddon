@@ -41,6 +41,7 @@ python tools/gen_banners.py                     # bannières des ennemis du mod 
 python tools/gen_void_assets.py                 # textures de The Void (Cave Entrance, Pale Moss) -> Assets/TheVoid/
 python tools/gen_corn_maze_assets.py           # sprites du Bloody Corn Maze (Blood Corn, ancre du Ravager) -> Assets/CornMaze/
 python tools/gen_caelus_assets.py               # sprites du Q.C.S.T.T. et de ses pièces (provisoires) -> Assets/Caelus/
+python tools/gen_olistene_assets.py              # textures d'Olistene (wiki + provisoires) -> Content/NPCs/Olistene/
 python tools/gen_aerie_assets.py                # portail de la Dragon's Aerie (provisoire) -> Assets/DragonsAerie/
 python tools/calamity_renames.py                # objets renommés par Calamity depuis 2022 (historique git)
 python tools/apply_modes.py                     # stats « Full Fandom seulement » -> {{mode}} sur les pages (à la main)

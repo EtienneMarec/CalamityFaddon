@@ -173,7 +173,6 @@ All the bosses of the [[Super Ultimate Final Challenge Rush]], in order.
 === Other bosses ===
 <div style="column-width: 18em;">
 * [[Abyssal Jewel]]
-* [[Aetherial Guardian, Olistene]]
 * [[Amazon Prime]]
 * [[Artificial Sentience System, AX-P03]]
 * [[Astrageldon Slime]]
@@ -598,7 +597,6 @@ Enemies named by the wiki, whose sprite was uploaded to the Fandom wiki, but wit
 * [[Horseslime armor]]
 * [[Ichor (debuff)]]
 * [[Invincible Titanic Snow]]
-* [[Luminous Altar]]
 * [[Mantis Leg Plate]]
 * [[Music Boxes]]
 * [[Onyx Overlord's Gunsaw]]
@@ -891,8 +889,7 @@ Other pages with a value left as WIP, TBA or « coming soon »:
 == Partly done ==
 Pages whose content the mod makes, except for the parts marked like {{Todo|this}} on the page.
 <div style="column-width: 18em;">
-* [[Abyssal Flames]]
-* [[Astral Effigy]]
+* [[Aetherial Guardian, Olistene]]
 * [[Caelus]]
 * [[Corrupt Hypno Flute]]
 * [[Cosmic Elemental]]
@@ -903,11 +900,11 @@ Pages whose content the mod makes, except for the parts marked like {{Todo|this}
 * [[Exo Dragonblade]]
 * [[Exo Gladius]]
 * [[Hailstorm]]
-* [[Hallow Effigy]]
 * [[Icicle Ring]]
 * [[Incandescent Nox]]
 * [[Jellyfish Cannonball]]
 * [[Jewel Core]]
+* [[Luminous Altar]]
 * [[Mechanical Horde]]
 * [[Microcell Cut]]
 * [[Midas' Handshake]]
@@ -918,7 +915,6 @@ Pages whose content the mod makes, except for the parts marked like {{Todo|this}
 * [[Q.C.S.T.T.]]
 * [[Raggedy Plush]]
 * [[Regeterrence]]
-* [[Rusty Medallion]]
 * [[Sanguine Shimmer]]
 * [[Shattered Pistol]]
 * [[Star Flare]]

@@ -12719,3 +12719,13 @@ MechanicalHorde: {
 DragonsAerie: {
 	Opened: The pathway to the Dragon's Aerie has opened...
 }
+
+NPCs.Olistene.DisplayName: Aetherial Guardian, Olistene
+NPCs.Olistene.Bestiary: A guardian of the skies of Caelus, summoned by offering a Rotting Eyeball to the Luminous Altar.
+NPCs.LightPortal.DisplayName: Light Portal
+NPCs.LightPod.DisplayName: Light Pod
+NPCs.LightFloater.DisplayName: Light Floater
+NPCs.LightCluster.DisplayName: Light Cluster
+Items.LuminousAltar.DisplayName: Luminous Altar
+Items.LuminousAltar.Tooltip: Insert a Rotting Eyeball to summon Aetherial Guardian, Olistene
+Tiles.LuminousAltarTile.MapEntry: Luminous Altar

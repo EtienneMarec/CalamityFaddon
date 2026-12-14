@@ -22,5 +22,7 @@ The '''Luminous Altar''' is a [[Pre-Hardmode]] [[furniture]] item that can be fo
 == Notes ==
 *Luminous Altars cannot be broken until [[Aetherial Guardian, Olistene]] has been defeated.
 *Luminous Altars cannot be destroyed by [[explosive]]s.
+*Right clicking the altar while holding a [[Rotting Eyeball]] in the inventory consumes it and summons Olistene. The altar cannot be crafted: the only one is on top of the Aetherial Diamond.
+*{{Todo|1=Inserting a Bloody Vein does nothing yet.}}
 {{-}}
 {{DeimosMod}}

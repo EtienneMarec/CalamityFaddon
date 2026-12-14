@@ -540,7 +540,7 @@ namespace CalamityFandom.Content.Subworlds.Caelus
         }
 
         /// <summary>Aetherial Diamond : losange creux d'Aetherium Brick (et leur mur) rempli de shimmer, au centre du monde.
-        /// Le Luminous Altar du sommet n'est pas fait.</summary>
+        /// Le Luminous Altar (Olistene) est posé au sommet, sur un petit palier de briques.</summary>
         public static bool AetherialDiamond(Point p, UnifiedRandom r)
         {
             int brick = TileOf("Aetherium Brick"), wall = WallOf("Aetherium Brick Wall");
@@ -562,6 +562,10 @@ namespace CalamityFandom.Content.Subworlds.Caelus
                     }
                     SetWall(p.X + dx, p.Y + dy, wall);
                 }
+            // Palier de 5 briques au sommet et Luminous Altar (3 × 2) dessus
+            for (int dx = -2; dx <= 2; dx++)
+                Set(p.X + dx, p.Y - R, brick);
+            NPCs.Olistene.LuminousAltarTile.PlaceAt(p.X - 1, p.Y - R - 2);
             Frame(p, R, R);
             return true;
         }

@@ -181,6 +181,10 @@ namespace CalamityFandom.Common.Taming
             Add(Content.NPCs.Derellect.TheDerellect.TamingKey, 100, 1, ModContent.NPCType<Content.NPCs.Derellect.TheDerellect>(),
                 ModContent.NPCType<Content.NPCs.Derellect.SignalDrone>());
             Add("Queen Slime", 100, 1, NPCID.QueenSlimeBoss);
+            // [choix, à valider] Aetherial Guardian, Olistene (absente de la page Taming) : la « gardienne » de Caelus est
+            // apaisée quand on s'abrite : 45 s cumulées dans une pièce fermée (logement valide) de Caelus pendant le combat
+            Add(Content.NPCs.Olistene.Olistene.TamingKey, Content.NPCs.Olistene.Olistene.TamingSeconds * 60, 1,
+                ModContent.NPCType<Content.NPCs.Olistene.Olistene>());
             Add("Cryogen", 180, 1, ModContent.NPCType<Cryogen>());
             // « Lead Pyrogen into the Surface Snow biome » (Content/NPCs/Pyrogen, boss inventé)
             Add("Pyrogen", 180, 1, ModContent.NPCType<Content.NPCs.Pyrogen.Pyrogen>());

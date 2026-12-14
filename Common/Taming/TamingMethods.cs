@@ -228,6 +228,13 @@ namespace CalamityFandom.Common.Taming
                         npc.netUpdate = true;
                     }
                     break;
+                // [choix, à valider] Olistene : un joueur dans une pièce fermée (logement valide) de Caelus, contrôle toutes les
+                // 30 images (comme le souffle de Caelus)
+                case Content.NPCs.Olistene.Olistene.TamingKey:
+                    if (Main.GameUpdateCount % 30 == 0 && Content.Subworlds.Caelus.Caelus.Active
+                        && Main.player.Any(pl => pl.active && !pl.dead && InRoom(pl)))
+                        f.Progress += 30;
+                    break;
                 // « Stare at each twin for at least 1 minute. You cannot break line of sight for more then 1 second » :
                 // [validé 13/12] regarder = garder le curseur de la souris sur l'œil (TwinStare). Un œil fini le reste.
                 // Calamity++ : 40 s chacun, 3 s de répit, et [validé 13/12] le premier fini passe en phase 2 (TwinsEnrage) : sa
@@ -487,6 +494,12 @@ namespace CalamityFandom.Common.Taming
         /// <summary>[validé 13/12] Le Skull porté en vrai casque (case de tête de l'armure), pas en apparence : il faut se
         /// séparer du bonus d'ensemble de son armure. (Avant : seules les cases d'accessoires étaient regardées.)</summary>
         private static bool HasSkull(Player p) => p.armor[0].type == ItemID.Skull;
+
+        private static bool InRoom(Player p)
+        {
+            Point t = p.Center.ToTileCoordinates();
+            return WorldGen.InWorld(t.X, t.Y, 10) && Main.tile[t.X, t.Y].WallType > 0 && WorldGen.StartRoomCheck(t.X, t.Y);
+        }
 
         /// <summary>Coin du monde (0 haut gauche, 1 haut droit, 2 bas gauche, 3 bas droit) où se trouve la position, ou -1.</summary>
         public static int Corner(Vector2 pos)

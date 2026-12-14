@@ -46,6 +46,9 @@ Mise à jour : 31/10.
 
 ### En jeu avec un provisoire (priorité)
 
+- [ ] **Olistene : projectiles et sbires** (14/12) — provisoires de Claude (`Content/NPCs/Olistene/`, `tools/gen_olistene_assets.py`) :
+      Light Bolt, mine, Incandescent Light Spear et ses lances, Light Spear, coup d'épée, Lightning Orb, Light Sphere,
+      Light Portal, Light Pod (2 images), Light Floater, Light Cluster. Le boss, sa tête de carte et l'autel viennent du wiki.
 - [ ] **Dragon's Aerie Gateway** (portail de la Dragon's Aerie, 14/12) — provisoire de Claude (`Assets/DragonsAerie/`,
       `tools/gen_aerie_assets.py` : arche d'or et flammes). Attendu : tuile 4 × 6 cases (planche 72 × 108, cases de 16 px
       séparées de 2 px) et icône 32 × 32. Fichier : `wiki_sprites_custom/Dragon's Aerie Gateway.png`

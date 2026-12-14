@@ -6916,3 +6916,22 @@ Page Caelus (addon « Deimos, the Starborn Princess »), entrée par le Q.C.S.T.
 - **[choix]** Calamity n'a pas d'enragement à déclencher : écrire « providence » dans le chat (5 points de Taming) enrage
   le ver 10 s (relancé par chaque nouveau « providence ») : tête 35 % plus rapide, contact +25 %, teinte rouge. Les deux
   modes, tentative de Taming ou non (`Common/Taming/TamingHooks.cs`, DevourerEnrage).
+
+### Aetherial Guardian, Olistene (`Content/NPCs/Olistene/`, 14/12)
+
+- Boss de la page (addon Deimos sur le Fandom) : Rotting Eyeball dans le Luminous Altar, posé au sommet de l'Aetherial
+  Diamond au centre de Caelus (palier de 5 briques). Valeurs et phases de la page : 30 000 / 50 000 / 60 000 PV, défense
+  15, 15 % de RD, contact Vaporfied 2 s et Holy Flames 0,5 s ; phases à 80 / 60 / 40 / 15 % (85 / 70 / 55 / 30 % en
+  Revengeance) ; vol 3 s (1,5 s en Rev.) ; mines (3 Light Bolts après 3 / 2 s) ; Incandescent Light Spear (4 / 6 lances
+  chercheuses après 1,5 s) ; Lightning Orb (3 éclairs ; Rev. : deux orbes de 2) ; 3 / 4 Light Spheres ; Light Portal
+  (elle n'attaque plus) ; phase 5 : coups d'épée moyenne portée et deux salves de 3 Light Spears ; à 1 % : planétoïde qui
+  fonce, fin au premier bloc. Expert : salves de Light Spears pendant le vol (1 / 0,75 / 0,5 s), portail qui éclate en 6
+  / 8 / 14 Light Bolts, +15 % de vitesse (+30 % en Rev.) ; Rev. : le portail tire 5 Light Bolts toutes les 2,5 s (2 s en
+  Death). Butin : WikiLoot (infobox). L'autel ne se casse qu'après sa mort (pioche 100), jamais aux explosifs.
+- **[choix]** Vitesses, cadences et portées ; sbires du portail (100 PV) : Light Pod (IA du Demon Eye), Light Floater (à
+  distance, lance toutes les 2 s), Light Cluster (boule qui fonce, sans corps : la page dit « Worm AI ») ; 6 sbires au
+  plus ; sprites provisoires sauf Olistene, sa tête de carte et l'autel (`tools/gen_olistene_assets.py`) ; phase de
+  désespoir dessinée avec la météorite de Terraria ; la vie s'arrête à 1 % (CheckDead) ; musique Boss 3.
+- **[choix, à valider]** Taming (absente de la page) : 45 s cumulées dans une pièce fermée (logement valide) de Caelus
+  pendant le combat, sans la blesser.
+- TODO : Radiant Paladin (PNJ sans page), trophée, objet de lore, Bloody Vein.

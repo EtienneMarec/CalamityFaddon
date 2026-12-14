@@ -18,6 +18,12 @@ gauche : l'appliquer à soi et à l'ennemi le plus proche).
 
 ## 1. Corrections à revérifier
 
+- [ ] (14/12) **Aetherial Guardian, Olistene** (nouveau monde, Caelus ; `/wikigive Rotting Eyeball`) : au centre de Caelus,
+      l'Aetherial Diamond porte le Luminous Altar ; clic droit avec l'œil : Olistene arrive ; elle vole autour, fonce en
+      semant des mines, puis lances qui se divisent, coups d'épée, orbe d'éclairs, sphères autour du joueur, portail de
+      sbires (elle n'attaque plus tant qu'il vit), et sous 15 % seulement épée et lances ; à 1 % elle devient un
+      planétoïde qui fonce et meurt au premier bloc (butin) ; ensuite l'autel se casse à la pioche. Taming : rester 45 s
+      dans une maison fermée de Caelus pendant le combat
 - [ ] (14/12) **The Devourer of Gods** : écrire « providence » dans le chat pendant le combat → rugissement, le ver
       devient rouge, plus rapide et frappe plus fort pendant 10 s (et le Taming avance de 5)
 - [ ] (14/12) **Sanguine Shimmer, pièces** (`/wikigive Catarachedrae` jetée dans le Shimmer, puis des pièces) : 1 platine

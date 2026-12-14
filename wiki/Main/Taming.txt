@@ -58,6 +58,8 @@ Soothing is a new option presented by the Zoologist. If a boss has become untama
 |-
 | {{item|Queen Slime|size=80px}}||Throw 100 [[Sparkle Slime Balloon]]s at Queen Slime. She will grow 1% larger with each balloon, adding up to a maximum of 100% larger then her initial size. At 50 balloons, she will enter phase 2.{{mode|| Sparkle Slime Balloons can be crafted at an anvil before fighting her (see [[Vanilla item recipes]]).}}||{{item|}}
 |-
+| {{item|Aetherial Guardian, Olistene|size=90px}}||Stay inside a closed room (valid housing) in [[Caelus]] for 45 seconds in total while Olistene is alive.||{{item|}}
+|-
 | {{item|Cumulomenace|size=120px}}||Lure Cumulomenace into a heap of cloud blocks of any type ten times when it is charging towards a player. It bounces off the clouds, which stop its charge. No longer works once it enters phase 3.||{{item|}}
 |-
 | {{item|Cryogen|size=100px}}||Lead Cryogen into the [[Brimstone Crag]]s{{mode||, for 20 seconds in total}}.{{mode|| Once done, it keeps fighting for 60 seconds and must not be attacked before it is tamed.}}||{{item|Melting Ice Cube}}
