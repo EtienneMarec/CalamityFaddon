@@ -25,7 +25,8 @@ namespace CalamityFandom.Common.Shimmer
     /// [choix, à valider] « 10 in-game minutes » : 10 minutes réelles (10 minutes de l'horloge du jeu ne font que 10 s) ;
     /// tout le Shimmer du monde est sanguin à la fois (le mod ne peut pas ajouter de liquide) : gouttes de sang au-dessus du
     /// Shimmer visible ; messages de début et de fin écrits ici ; objets qui posent un bloc ou un mur : rien ; Blood Orbs par
-    /// objet de la pile. TODO : pièces (PV max permanents, tableau de la page) et entités.
+    /// objet de la pile. Pièces : PV max permanents (<see cref="SanguinePlayer"/>, 14/12). TODO : entités (la page n'en
+    /// donne aucune transformation).
     /// </summary>
     public class SanguineShimmer : ModSystem
     {
@@ -167,6 +168,12 @@ namespace CalamityFandom.Common.Shimmer
                 Transform(item, to, item.stack);
                 return;
             }
+            // Pièces : PV max permanents pour le joueur qui les a jetées
+            if (SanguinePlayer.IsSanguineCoin(item))
+            {
+                SanguinePlayer.Sanguinate(item);
+                return;
+            }
             // [choix] Les Blood Orbs ne se multiplient pas elles-mêmes
             int orbs = item.createTile >= TileID.Dirt || item.createWall > WallID.None || item.IsACoin || item.type == ModContent.ItemType<BloodOrb>()
                 ? 0 : SanguineShimmer.Orbs(item.rare);
@@ -197,6 +204,149 @@ namespace CalamityFandom.Common.Shimmer
             SoundEngine.PlaySound(SoundID.NPCDeath13, center);
             if (Main.netMode == NetmodeID.Server)
                 NetMessage.SendData(MessageID.SyncItemsWithShimmer, number: item.whoAmI, number2: 1f);
+        }
+    }
+
+    /// <summary>
+    /// « Coin sanguinations » (page, 14/12) : des pièces jetées dans la Sanguine Shimmer donnent des PV max permanents au
+    /// joueur qui les a jetées. Prix d'1 PV, par palier de PV déjà gagnés : jusqu'à 20 : 5 or ; 40 : 50 or ; 60 : 1 platine ;
+    /// 80 : 15 platine ; 100 : 75 platine ; 200 : 1 Cosmilite Coin ; 350 : 50 Cosmilite Coins ; 500 : 1 Klepticoin. Ensuite,
+    /// les pièces ne sont plus touchées. [choix] Les pièces de Terraria paient les paliers jusqu'à 100, les Cosmilite Coins
+    /// de 100 à 350, les Klepticoins de 350 à 500 (chaque palier a sa monnaie) ; ce qui reste d'une pile est rendu (la
+    /// monnaie en pièces de Terraria) ; une pile qui ne peut rien payer n'est pas touchée. Joueur : celui à qui l'objet est
+    /// réservé (le lanceur), sinon le plus proche.
+    /// </summary>
+    public class SanguinePlayer : ModPlayer
+    {
+        public const int Max = 500;
+        /// <summary>(PV atteints à la fin du palier, prix d'1 PV en pièces de cuivre) pour les pièces de Terraria.</summary>
+        private static readonly (int upTo, long price)[] CoinTiers =
+        {
+            (20, 5 * 10000L), (40, 50 * 10000L), (60, 1000000L), (80, 15 * 1000000L), (100, 75 * 1000000L),
+        };
+
+        public int Bonus;
+
+        private static int Cosmilite => ModContent.TryFind("CalamityFandom", "CosmiliteCoin", out ModItem i) ? i.Type : -1;
+        private static int Klepticoin => ModContent.TryFind("CalamityFandom", "Klepticoin", out ModItem i) ? i.Type : -1;
+
+        public static bool IsSanguineCoin(Item item) => item.type is ItemID.CopperCoin or ItemID.SilverCoin or ItemID.GoldCoin or ItemID.PlatinumCoin
+            || item.type == Cosmilite || item.type == Klepticoin;
+
+        private static long CopperOf(int type) => type switch
+        {
+            ItemID.CopperCoin => 1, ItemID.SilverCoin => 100, ItemID.GoldCoin => 10000, ItemID.PlatinumCoin => 1000000, _ => 0,
+        };
+
+        /// <summary>PV que paie <paramref name="amount"/> d'une monnaie, à partir de <paramref name="bonus"/> ; renvoie le reste.</summary>
+        public static long Pay(int type, long amount, ref int bonus)
+        {
+            if (CopperOf(type) > 0)
+            {
+                long copper = amount * CopperOf(type);
+                foreach (var (upTo, price) in CoinTiers)
+                    while (bonus < upTo && copper >= price)
+                    {
+                        copper -= price;
+                        bonus++;
+                    }
+                return copper;
+            }
+            if (type == Cosmilite)
+            {
+                while (bonus >= 100 && bonus < 200 && amount >= 1) { amount--; bonus++; }
+                while (bonus >= 200 && bonus < 350 && amount >= 50) { amount -= 50; bonus++; }
+                return amount;
+            }
+            if (type == Klepticoin)
+                while (bonus >= 350 && bonus < Max && amount >= 1) { amount--; bonus++; }
+            return amount;
+        }
+
+        /// <summary>Serveur ou solo : la pile touche la Sanguine Shimmer.</summary>
+        public static void Sanguinate(Item item)
+        {
+            int owner = item.playerIndexTheItemIsReservedFor;
+            Player p = owner >= 0 && owner < Main.maxPlayers && Main.player[owner].active ? Main.player[owner]
+                : Main.player[Player.FindClosest(item.position, item.width, item.height)];
+            if (!p.active)
+                return;
+            var sp = p.GetModPlayer<SanguinePlayer>();
+            int bonus = sp.Bonus;
+            long rest = Pay(item.type, item.stack, ref bonus);
+            if (bonus == sp.Bonus)
+                return;
+            int gained = bonus - sp.Bonus;
+            sp.Bonus = bonus;
+            Vector2 center = item.Center;
+            int type = item.type;
+            item.TurnToAir();
+            if (Main.netMode == NetmodeID.Server)
+                NetMessage.SendData(MessageID.SyncItem, number: item.whoAmI);
+            // Rendu de la monnaie
+            if (CopperOf(type) > 0)
+                foreach (var (coin, unit) in new[] { (ItemID.PlatinumCoin, 1000000L), (ItemID.GoldCoin, 10000L), (ItemID.SilverCoin, 100L), (ItemID.CopperCoin, 1L) })
+                {
+                    long n = rest / unit;
+                    rest %= unit;
+                    if (n > 0)
+                        Main.item[Item.NewItem(item.GetSource_Misc("SanguineShimmer"), center, coin, (int)n)].shimmered = true;
+                }
+            else if (rest > 0)
+                Main.item[Item.NewItem(item.GetSource_Misc("SanguineShimmer"), center, type, (int)rest)].shimmered = true;
+            CombatText.NewText(p.Hitbox, new Color(220, 40, 70), $"+{gained} max HP");
+            for (int i = 0; i < 20; i++)
+                Dust.NewDust(center - new Vector2(10f), 20, 20, DustID.Blood, 0f, -2f);
+            SoundEngine.PlaySound(SoundID.Item4, center);
+            if (Main.netMode == NetmodeID.Server)
+                sp.SyncPlayer(-1, -1, false);
+        }
+
+        public override void ModifyMaxStats(out StatModifier health, out StatModifier mana)
+        {
+            health = StatModifier.Default;
+            health.Base = Bonus;
+            mana = StatModifier.Default;
+        }
+
+        public override void SaveData(Terraria.ModLoader.IO.TagCompound tag)
+        {
+            if (Bonus > 0)
+                tag["sanguineHP"] = Bonus;
+        }
+
+        public override void LoadData(Terraria.ModLoader.IO.TagCompound tag) => Bonus = Math.Min(Max, tag.GetInt("sanguineHP"));
+
+        public override void SyncPlayer(int toWho, int fromWho, bool newPlayer)
+        {
+            ModPacket packet = Mod.GetPacket();
+            packet.Write((byte)CalamityFandom.ExtraPacket.SanguineHealth);
+            packet.Write((byte)Player.whoAmI);
+            packet.Write((short)Bonus);
+            packet.Send(toWho, fromWho);
+        }
+
+        public override void CopyClientState(ModPlayer targetCopy) => ((SanguinePlayer)targetCopy).Bonus = Bonus;
+
+        public override void SendClientChanges(ModPlayer clientPlayer)
+        {
+            if (((SanguinePlayer)clientPlayer).Bonus != Bonus)
+                SyncPlayer(-1, Main.myPlayer, false);
+        }
+
+        /// <summary>Paquet reçu : serveur -> clients (gain), ou client -> serveur (à l'arrivée).</summary>
+        public static void Receive(BinaryReader reader, int whoAmI)
+        {
+            int who = reader.ReadByte();
+            int bonus = reader.ReadInt16();
+            if (Main.netMode == NetmodeID.Server)
+            {
+                who = whoAmI;
+                Main.player[who].GetModPlayer<SanguinePlayer>().Bonus = bonus;
+                Main.player[who].GetModPlayer<SanguinePlayer>().SyncPlayer(-1, whoAmI, false);
+            }
+            else
+                Main.player[who].GetModPlayer<SanguinePlayer>().Bonus = bonus;
         }
     }
 }

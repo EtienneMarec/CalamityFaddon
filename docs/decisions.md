@@ -6899,3 +6899,14 @@ Page Caelus (addon « Deimos, the Starborn Princess »), entrée par le Q.C.S.T.
   Hallow souterrain / l'Astral Infection, enfouis (40 % de blocs autour), loin du donjon, du temple, du Sunken Sea, des
   liquides et des autres coffres. Contenu : l'effigie ; Hallowed Key et Crystal Shards (Hallow), Stardust (Astral) ;
   torches du biome ; 8-10 or ; 5-8 Greater Healing Potions ; 3-5 Lifeforce, Endurance ou Rage Potions.
+
+### Sanguine Shimmer : pièces (`Common/Shimmer/SanguineShimmer.cs`, 14/12)
+
+- Tableau de la page : PV max permanents achetés en jetant des pièces, par paliers (5 or l'unité jusqu'à 20, 50 or
+  jusqu'à 40, 1 platine jusqu'à 60, 15 platine jusqu'à 80, 75 platine jusqu'à 100, 1 Cosmilite Coin jusqu'à 200, 50
+  Cosmilite Coins jusqu'à 350, 1 Klepticoin jusqu'à 500), puis plus rien.
+- **[choix]** Chaque palier a sa monnaie (pièces de Terraria jusqu'à 100, Cosmilite Coins de 100 à 350, Klepticoins de
+  350 à 500) ; le reste de la pile est rendu (en pièces de Terraria pour celles-ci) ; une pile qui ne paie rien reste
+  telle quelle (le Shimmer de Terraria fait son effet habituel) ; PV donnés au lanceur (sinon au joueur le plus proche),
+  sauvegardés avec le personnage, « +N max HP » au-dessus de lui. Les deux modes. Entités : la page n'en donne aucune
+  transformation (TODO).

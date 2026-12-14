@@ -936,6 +936,17 @@ namespace CalamityFandom.Common.Debug
                 && Common.Taming.TamingSystem.WrestlePull == (plus ? 2 : 1) && Common.Taming.TamingSystem.WrestleZone == (plus ? 0.075f : 0.1f)
                 && Common.Taming.TamingSystem.WrestleMaxSpeed == (plus ? 1.82f : 2f),
                 "Taming : calmes des Inventors et de Skeletron, Brain en mats en un, Blight Slimes, bras de fer (08/12)");
+            // Sanguine Shimmer (14/12) : paliers de prix des PV max (tableau de la page)
+            {
+                int b1 = 0, b2 = 20, b3 = 100, b4 = 360, b5 = 500;
+                long r1 = Common.Shimmer.SanguinePlayer.Pay(ItemID.GoldCoin, 100, ref b1);
+                long r2 = Common.Shimmer.SanguinePlayer.Pay(ItemID.PlatinumCoin, 1, ref b2);
+                long r3 = Common.Shimmer.SanguinePlayer.Pay(ModContent.Find<ModItem>("CalamityFandom/CosmiliteCoin").Type, 3, ref b3);
+                long r4 = Common.Shimmer.SanguinePlayer.Pay(ModContent.Find<ModItem>("CalamityFandom/Klepticoin").Type, 5, ref b4);
+                long r5 = Common.Shimmer.SanguinePlayer.Pay(ItemID.PlatinumCoin, 99, ref b5);
+                Expect(b1 == 20 && r1 == 0 && b2 == 22 && r2 == 0 && b3 == 103 && r3 == 0 && b4 == 365 && b5 == 500 && r5 == 99000000,
+                    $"Sanguine Shimmer : PV max des pièces ({b1}, {b2}, {b3}, {b4}, {b5})");
+            }
             // Rusty Medallion (14/12) : remis dans le coffre rouillé qui a le Scion's Curio (faux coffre, puis effacé)
             if (ModContent.TryFind("CalamityMod", "RustyChestTile", out ModTile rustyTile) && ModContent.TryFind("CalamityMod", "ScionsCurio", out ModItem curioItem))
             {
