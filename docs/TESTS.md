@@ -2735,6 +2735,21 @@ sa taille et ses anciennes structures).
 
 ## Décisions en attente (pas des tests)
 
+- [ ] (14/12) **Abyssal Flames sur Supreme Calamitas** : la page fait infliger Abyssal Flames par ses tirs (3 à 15 s) ;
+      Calamity y met déjà Vulnerability Hex / Brimstone Flames. Fait dans les deux modes, en plus. Garder ainsi, ou Full
+      Fandom seulement (Calamity++ plus facile) ?
+- [ ] (14/12) **Taming d'Olistene** (absente de la page Taming) : proposé et fait : rester 45 s cumulées dans une maison
+      fermée de Caelus pendant le combat. D'accord, ou une autre idée ?
+- [ ] (14/12) **Noms secrets restants** : « Crab secret » (un Barocrab invincible poursuit le joueur ; s'il le touche, le
+      personnage meurt définitivement), « Fanny » (une IA joue à la place du joueur, qui la guide par le chat), « Xeroc »
+      (le jeu se ferme à la mort et le fichier du personnage est supprimé, le fond d'écran de Windows change). Proposé :
+      Crab secret avec une mort « définitive » qui laisse un fantôme (pas de fichier supprimé), et rien pour les deux autres.
+- [ ] (14/12) **Contenu en attente de conception** (repéré cette nuit, rien de fait) : Jelly Monsoon (sa page la fait arriver
+      une fois par minute en moyenne et l'invoque avec l'Overloaded Sludge, qui appelle déjà le Slime God), Umbrus Eclipse
+      (supprime le monde), Five Pebbles (biome sans gravité, ennemis absents, construction bloquée jusqu'à un boss absent),
+      les quatre Biomass de la Primordial Life (une recette de 8 matériaux chacune à inventer), Malice Mode et Nightmare
+      Mode (Legendary items, Sanity).
+
 - [ ] (12/12) **Profaned Desert** : d'après le wiki, perdre contre Providence change le monde entier en Torrefied Tephra
       et détruit tous les blocs posés (fin de partie). Proposition : en Full Fandom seulement, et derrière une option de
       config désactivée par défaut (destruction du monde du joueur) ; pas en Calamity++. À trancher.
