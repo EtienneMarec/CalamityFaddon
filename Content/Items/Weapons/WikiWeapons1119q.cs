@@ -15,7 +15,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki : Doctrine Spear.txt — lance qui crée 4 orbes chercheurs aux debuffs différents (3 s chacun) : Plague, Brimstone
+    /// Wiki: Doctrine Spear.txt — lance qui crée 4 orbes chercheurs aux debuffs différents (3 s chacun) : Plague, Brimstone
     /// Flames, Frostburn et un 4e (coupé sur la page). [choix] 4e orbe : Ichor ; orbes à 50 %, créés à chaque coup d'estoc.
     /// </summary>
     public class DoctrineSpear : ModItem
@@ -56,7 +56,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
     }
 
     /// <summary>
-    /// Wiki : Chemicircle.txt — yoyo qui lâche sans arrêt des gaz (120 % des dégâts) qui infligent « Cancer ».
+    /// Wiki: Chemicircle.txt — yoyo qui lâche sans arrêt des gaz (120 % des dégâts) qui infligent « Cancer ».
     /// [choix] Un nuage de gaz toutes les 20 images ; « Cancer » (moitié d'une statistique au hasard, 550 à 900 dégâts au
     /// hasard) n'existe pas : Poisoned 5 s à la place. Les règles de chance et de critique de l'infobulle ne sont pas faites.
     /// </summary>
@@ -93,7 +93,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
 namespace CalamityFandom.Content.Items.Weapons.Ranged
 {
     /// <summary>
-    /// Wiki : Nightic Blaster.txt — fléchette qui fait tomber des étoiles du ciel (200 %), qui se brisent au premier contact ;
+    /// Wiki: Nightic Blaster.txt — fléchette qui fait tomber des étoiles du ciel (200 %), qui se brisent au premier contact ;
     /// la nuit, elles traversent les blocs. [choix] 2 étoiles par tir sur le curseur.
     /// </summary>
     public class NighticBlaster : ModItem
@@ -133,7 +133,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
     }
 
     /// <summary>
-    /// Wiki : Cyberlight Striker.txt — fléchette très rapide qui tire une balle dans un sens au hasard toutes les 0,1 s ; clic
+    /// Wiki: Cyberlight Striker.txt — fléchette très rapide qui tire une balle dans un sens au hasard toutes les 0,1 s ; clic
     /// droit : une cible ; une balle qui touche la cible devient 5 fléchettes chercheuses (80 %). [choix] Balles à 30 %,
     /// cible de 5 s au curseur (une à la fois).
     /// </summary>
@@ -188,7 +188,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
 namespace CalamityFandom.Content.Items.Accessories
 {
     /// <summary>
-    /// Wiki : Phantasmal Rune.txt — à chaque coup de sbire, 5 % de chances : un fantôme qui poursuit et traverse les ennemis
+    /// Wiki: Phantasmal Rune.txt — à chaque coup de sbire, 5 % de chances : un fantôme qui poursuit et traverse les ennemis
     /// (100 dégâts par seconde), ou un feu (15 dégâts par seconde) qui lance des orbes qui propagent le feu. Amélioration de
     /// la Ghast Relic. [choix] Feu = debuff « Phantasmal Fire » de ce mod, 10 s (infobox) ; un orbe toutes les 2 s vers un ennemi proche à 25 blocs.
     /// </summary>

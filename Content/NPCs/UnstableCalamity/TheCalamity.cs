@@ -15,7 +15,7 @@ using OgsculeItem = CalamityFandom.Content.Items.Weapons.Typeless.Ogscule;
 namespace CalamityFandom.Content.NPCs.UnstableCalamity
 {
     /// <summary>
-    /// Wiki : The Calamity.txt — premier « challenge » (avant le Hardmode), appelé n'importe où par un clic droit sur
+    /// Wiki: The Calamity.txt — premier « challenge » (avant le Hardmode), appelé n'importe où par un clic droit sur
     /// l'Awakening : 22 PV, insensible à tout, immobile ; vaincu quand les joueurs ont survécu 1:30. Contact sans dégâts,
     /// lasers mortels (à travers les frames d'invincibilité, la prévention de mort et le mode dieu). Phase 1 : 2 Dark Veins
     /// à des endroits au hasard tirent un éventail de Death Lasers. Phase 2 : des Calamity Lasers annoncés (plus rapides)

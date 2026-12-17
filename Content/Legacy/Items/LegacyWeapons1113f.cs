@@ -1,4 +1,4 @@
-// Adapté de Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
+// Adapted from Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
 // SPDX-FileCopyrightText: Azafure, LLC
 // SPDX-FileCopyrightText: 2026 Etienne Marec (adaptation)
 // SPDX-License-Identifier: LicenseRef-Calamity
@@ -18,7 +18,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Weapons.DraedonsArsenal
 {
     /// <summary>
-    /// Wiki : Gatling Laser.txt — canon tenu : un temps de chargement, puis une rafale de lasers rouges rapides et imprécis
+    /// Wiki: Gatling Laser.txt — canon tenu : un temps de chargement, puis une rafale de lasers rouges rapides et imprécis
     /// (un toutes les deux images), petite explosion, On Fire! 1,5 s ; 0,0075 de charge par image tenue, charge max 135.
     /// </summary>
     public class GatlingLaser : ModItem

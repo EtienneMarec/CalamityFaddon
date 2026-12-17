@@ -23,7 +23,7 @@ using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 namespace CalamityFandom.Content.NPCs.Hypnos
 {
     /// <summary>
-    /// Wiki : XP-00 Hypnos.txt — Exo Mech optionnel (cerveau cybernétique) : 12 Aergia Neurons reliés par 3 à 4 Plugs (2 de
+    /// Wiki: XP-00 Hypnos.txt — Exo Mech optionnel (cerveau cybernétique) : 12 Aergia Neurons reliés par 3 à 4 Plugs (2 de
     /// chaque côté) ; tant qu'un Plug vit, un champ de force protège le cerveau. Phase 1 (sous le joueur) : éventail de
     /// lasers bleus, mur de neurones qui tire vers le haut en balayant, neurones en cercle pendant ses ruées (une ruée
     /// prédictive sur 3, 2 en Revengeance), neurones qui foncent un à un depuis un coin ; neurones débranchés : lasers rouges

@@ -21,7 +21,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Accessories.Lot1201
 {
     /// <summary>
-    /// Wiki : Determination Breaker.txt (contenu historique, recette du wiki) — plus d'invincibilité après un coup ; toucher la
+    /// Wiki: Determination Breaker.txt (contenu historique, recette du wiki) — plus d'invincibilité après un coup ; toucher la
     /// lave tue d'un coup.
     /// </summary>
     public class DeterminationBreaker : ModItem
@@ -40,7 +40,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1201
     }
 
     /// <summary>
-    /// Wiki : Brain of the Legendary.txt (contenu historique) — +25 défense, +20 % dégâts, +25 % réduction des dégâts, Rage +2 s,
+    /// Wiki: Brain of the Legendary.txt (contenu historique) — +25 défense, +20 % dégâts, +25 % réduction des dégâts, Rage +2 s,
     /// +20 % vie max, +50 % vitesse de minage, +4 sbires, les sbires ont 5 % de chances de Confused, +40 % dégâts d'invocation,
     /// des Little Blood Demons (40 dégâts de contact) pour chaque place de sbire, dégâts de l'Adrénaline +20 %.
     /// [choix] Un Little Blood Demon par place de sbire maximale (« for every minion slot »), qui ne prend pas de place ; ils tournent autour du joueur et foncent sur l'ennemi le plus proche.
@@ -77,7 +77,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1201
         }
     }
 
-    /// <summary>Wiki : Jewel Core.txt (contenu historique) — 20 % de chances d'Evercold 3 s à chaque attaque. Lâché par l'Esserwyrm (TODO).</summary>
+    /// <summary>Wiki: Jewel Core.txt (contenu historique) — 20 % de chances d'Evercold 3 s à chaque attaque. Lâché par l'Esserwyrm (TODO).</summary>
     public class JewelCore : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;
@@ -94,7 +94,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1201
     }
 
     /// <summary>
-    /// Wiki : Void Artifact.txt (contenu historique) — +100 % vie max, les « elementals » ne l'attaquent plus, un allié (Void Man)
+    /// Wiki: Void Artifact.txt (contenu historique) — +100 % vie max, les « elementals » ne l'attaquent plus, un allié (Void Man)
     /// lance des orbes du vide qui infligent Nullified (= Envoidment) 3 s. [choix] « Elementals » : les Granite Elementals, Sand
     /// Elementals et Cosmic Elementals ne lui font plus de dégâts ; le « double xp » de la prose ne correspond à rien dans
     /// Terraria (pas fait) ; orbe toutes les 40 images à 200 dégâts.
@@ -120,7 +120,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1201
     }
 
     /// <summary>
-    /// Wiki : Butcher's Glove.txt — un coup de mêlée fait saigner 3 s (30 PV/s) ; chaque coup ajoute au saignement jusqu'à un
+    /// Wiki: Butcher's Glove.txt — un coup de mêlée fait saigner 3 s (30 PV/s) ; chaque coup ajoute au saignement jusqu'à un
     /// seuil (150 de base) ; au seuil, explosion sanguine (8 blocs, traverse tout, 150 dégâts fixes, puis le reste du saignement
     /// × 1,5 d'un coup) ; plus l'arme est lente, plus le saignement est fort et le seuil bas. Touche « Machete » : machette sur
     /// une chaîne (peu de gravité, ne blesse pas) ; elle tire le joueur vers ce qu'elle touche ; sur un ennemi, il le traverse et
@@ -513,7 +513,7 @@ namespace CalamityFandom.Content.Buffs
     }
 
     /// <summary>
-    /// Wiki : Envoidment.txt (« Nullified » du Void Artifact) — défense et réduction des dégâts à 0 ; après 3 s, perte de vie
+    /// Wiki: Envoidment.txt (« Nullified » du Void Artifact) — défense et réduction des dégâts à 0 ; après 3 s, perte de vie
     /// qui monte d'un point par image (1 PV/s au départ, 900 PV/s au plus après 15 s).
     /// </summary>
     public class Envoidment : WikiDebuff

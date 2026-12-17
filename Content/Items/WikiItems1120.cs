@@ -11,7 +11,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Ammo
 {
     /// <summary>
-    /// Wiki : Klepticoin.txt — pièce qui vaut 100 Cosmilite Coins ; munition du Coin Gun (6000 dégâts de base).
+    /// Wiki: Klepticoin.txt — pièce qui vaut 100 Cosmilite Coins ; munition du Coin Gun (6000 dégâts de base).
     /// [technique] Valeur plafonnée au maximum du jeu (10 000 platine dépasse un entier).
     /// </summary>
     public class Klepticoin : ModItem
@@ -40,7 +40,7 @@ namespace CalamityFandom.Content.Items.Ammo
 namespace CalamityFandom.Content.Items.Materials
 {
     /// <summary>
-    /// Wiki : Exo Avalon.txt — objet sans usage (« It has no use »), vendu {{value|2147|48|36|47}} = le maximum du jeu.
+    /// Wiki: Exo Avalon.txt — objet sans usage (« It has no use »), vendu {{value|2147|48|36|47}} = le maximum du jeu.
     /// [technique] Valeur d'achat au maximum (prix de vente : un cinquième).
     /// </summary>
     public class ExoAvalon : ModItem
@@ -61,7 +61,7 @@ namespace CalamityFandom.Content.Items.Materials
 namespace CalamityFandom.Content.Items.Tools
 {
     /// <summary>
-    /// Wiki : Dialup.txt — « The dialup is a hammer i think », sans chiffres. [choix] Marteau de fin de jeu : 250 % de
+    /// Wiki: Dialup.txt — « The dialup is a hammer i think », sans chiffres. [choix] Marteau de fin de jeu : 250 % de
     /// puissance, 300 dégâts de mêlée, 8 images, recul 8 ; rareté et prix de Calamity Red.
     /// </summary>
     public class Dialup : ModItem

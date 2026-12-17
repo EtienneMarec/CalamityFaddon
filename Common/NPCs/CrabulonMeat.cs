@@ -24,23 +24,23 @@ using Terraria.ModLoader.IO;
 namespace CalamityFandom.Common.NPCs
 {
     /// <summary>
-    /// Wiki : Crabulon.txt (Spawn, « In Delicious Meat Ending route », Notes) et Delicious Meat Ending.txt — Crabulon
-    /// « intoxiqué » : appelé en se tenant à 15 cases d'un Barocrab dans un champ de champignons avec 2 147 483 647 Delicious
-    /// Meat (inventaire et coffres personnels), seulement s'il a déjà été apprivoisé. Pas de phase passive, il vole, change
-    /// la teinte de lui-même et des alentours, invoque des Pigrons ; vie, défense et dégâts selon la progression. Au-dessus
-    /// de 69 % : Falling Mushrooms puis trois ruées ; chute avec Mushroom Shots horizontaux puis deux cercles de lasers et il
-    /// s'enfouit ; cercle autour du joueur avec Spore Clouds et Pigrons puis Mushy Deathray tournant ; missile à tête
-    /// chercheuse impossible à semer (1 dégât, Trippy) avec des Spore Clouds qui reviennent vers le centre ; Mushroom Shield
-    /// et cinq Pigrons qui tournent et explosent en Delicious Meat. Sous 69 % : pause et réplique. Manger de la Delicious
-    /// Meat pendant le combat : dégâts infligés et reçus x1,3. Vaincu, il explose en Glowing Mushrooms ; ensuite, Crabulon
-    /// ne peut plus être appelé dans ce monde.
-    /// Choix (attaques sous 69 % vides sur la page, chiffres, Delicious Key sans page...) : docs/decisions.md,
-    /// « Crabulon intoxiqué ».
+    /// Wiki: Crabulon.txt (Spawn, "In Delicious Meat Ending route", Notes) and Delicious Meat Ending.txt — "intoxicated"
+    /// Crabulon: summoned by standing within 15 tiles of a Barocrab in a mushroom field with 2,147,483,647 Delicious
+    /// Meat (inventory and personal chests), only if it has already been tamed. No passive phase, it flies, changes
+    /// the hue of itself and its surroundings, summons Pigrons; life, defense and damage depend on progression. Above
+    /// 69%: Falling Mushrooms then three dashes; fall with horizontal Mushroom Shots then two circles of lasers and it
+    /// burrows; circle around the player with Spore Clouds and Pigrons then a rotating Mushy Deathray; homing missile
+    /// impossible to shake off (1 damage, Trippy) with Spore Clouds that come back towards the center; Mushroom Shield
+    /// and five Pigrons that circle and explode into Delicious Meat. Below 69%: pause and a line. Eating Delicious
+    /// Meat during the fight: damage dealt and taken x1.3. Defeated, it explodes into Glowing Mushrooms; afterwards, Crabulon
+    /// can no longer be summoned in this world.
+    /// Choices (attacks below 69% empty on the page, numbers, Delicious Key without a page...): docs/decisions.md,
+    /// "Crabulon intoxiqué".
     /// </summary>
     public class CrabulonIntoxicated : GlobalNPC
     {
         public const long MeatNeeded = int.MaxValue;
-        /// <summary>Le prochain Crabulon qui apparaît est intoxiqué (posé juste avant l'appel).</summary>
+        /// <summary>The next Crabulon to appear is intoxicated (set just before the summon).</summary>
         public static bool SpawnNext;
 
         private const int Volley = 0, Slam = 1, Circle = 2, Missile = 3, Shield = 4, Pause = 5, Count = 5;
@@ -68,9 +68,9 @@ namespace CalamityFandom.Common.NPCs
         }
 
         /// <summary>
-        /// [choix] Progression : un palier par étape franchie (Hardmode, un Mech, Plantera, Golem, Moon Lord, Providence,
-        /// Polterghast, Devourer of Gods, Yharon, Exo Mechs / Calamitas) ; vie x(1 + 0,8 palier)², dégâts x(1 + 0,5
-        /// palier), +6 défense par palier.
+        /// [choix] Progression: one tier per milestone passed (Hardmode, one Mech, Plantera, Golem, Moon Lord, Providence,
+        /// Polterghast, Devourer of Gods, Yharon, Exo Mechs / Calamitas); life x(1 + 0.8 tier)², damage x(1 + 0.5
+        /// tier), +6 defense per tier.
         /// </summary>
         public static int Tier()
         {
@@ -94,7 +94,7 @@ namespace CalamityFandom.Common.NPCs
                 return;
             if (CrabulonMeatSystem.RouteDone)
             {
-                // « After defeating Crabulon in the meat route, it will not be possible to summon the boss again »
+                // "After defeating Crabulon in the meat route, it will not be possible to summon the boss again"
                 npc.active = false;
                 CrabulonMeatSystem.Say("Gone", new Color(120, 160, 255));
                 if (Main.netMode == NetmodeID.Server)
@@ -237,7 +237,7 @@ namespace CalamityFandom.Common.NPCs
             npc.velocity = Vector2.Lerp(npc.velocity, want, 0.08f);
         }
 
-        // Falling Mushrooms tirés vers le ciel (et Fungi Bombs en Expert), puis trois ruées
+        // Falling Mushrooms shot towards the sky (and Fungi Bombs in Expert), then three dashes
         private void DoVolley(NPC npc, Player p, bool server)
         {
             if (Step == 0)
@@ -264,7 +264,7 @@ namespace CalamityFandom.Common.NPCs
                 }
                 return;
             }
-            // Ruées : 15 images de préparation, ruée, ralentissement
+            // Dashes: 15 frames of wind-up, dash, slowdown
             int t = Timer;
             if (t < 15)
                 npc.velocity *= 0.85f;
@@ -283,7 +283,7 @@ namespace CalamityFandom.Common.NPCs
             }
         }
 
-        // Au-dessus du joueur, chute avec Mushroom Shots horizontaux ; en bas, deux cercles de lasers, puis il s'enfouit
+        // Above the player, fall with horizontal Mushroom Shots; at the bottom, two circles of lasers, then it burrows
         private void DoSlam(NPC npc, Player p, bool server)
         {
             switch (Step)
@@ -326,7 +326,7 @@ namespace CalamityFandom.Common.NPCs
                         npc.Opacity = Math.Max(0f, npc.Opacity - 0.05f);
                     if (Timer >= 60)
                     {
-                        // Ressort ailleurs, à 30 blocs du joueur
+                        // Comes out elsewhere, 30 blocks from the player
                         if (server)
                             npc.Center = p.Center + Main.rand.NextVector2Unit(-MathHelper.Pi, MathHelper.Pi) * 480f + new Vector2(0f, -200f);
                         Step = 3;
@@ -345,7 +345,7 @@ namespace CalamityFandom.Common.NPCs
                 Dust.NewDust(npc.BottomLeft - new Vector2(0f, 12f), npc.width, 12, DustID.GlowingMushroom, Main.rand.NextFloat(-3f, 3f), -3f);
         }
 
-        // Tourne autour du joueur (Spore Clouds, Pigrons), puis Mushy Deathray tournant avec des salves de Falling Mushrooms
+        // Circles the player (Spore Clouds, Pigrons), then a rotating Mushy Deathray with volleys of Falling Mushrooms
         private void DoCircle(NPC npc, Player p, bool server)
         {
             if (Step == 0)
@@ -379,7 +379,7 @@ namespace CalamityFandom.Common.NPCs
                 Next(npc);
         }
 
-        /// <summary>Pigron (corruption, carmin ou sacré) à vie et dégâts selon la progression ; angle = tourne autour de Crabulon.</summary>
+        /// <summary>Pigron (corruption, crimson or hallowed) with life and damage based on progression; angle = circles Crabulon.</summary>
         private static void SpawnPigron(NPC crab, float orbitAngle)
         {
             int type = Main.rand.Next(new[] { (int)NPCID.PigronCorruption, NPCID.PigronCrimson, NPCID.PigronHallow });
@@ -400,7 +400,7 @@ namespace CalamityFandom.Common.NPCs
 
         public override bool CanHitPlayer(NPC npc, Player target, ref int cooldownSlot) => !Intoxicated || npc.Opacity > 0.8f;
 
-        // « Aggressively changes the hue of itself and its surroundings »
+        // "Aggressively changes the hue of itself and its surroundings"
         public override void DrawEffects(NPC npc, ref Color drawColor)
         {
             if (Intoxicated)
@@ -411,7 +411,7 @@ namespace CalamityFandom.Common.NPCs
         {
             if (!Intoxicated)
                 return;
-            // Explose en Glowing Mushrooms ; la route de la viande est finie
+            // Explodes into Glowing Mushrooms; the meat route is over
             for (int i = 0; i < 60 && !Main.dedServ; i++)
                 Dust.NewDustPerfect(npc.Center, DustID.GlowingMushroom, Main.rand.NextVector2Circular(12f, 12f), 0, default, 2f).noGravity = true;
             if (Main.netMode != NetmodeID.MultiplayerClient)
@@ -425,7 +425,7 @@ namespace CalamityFandom.Common.NPCs
         }
     }
 
-    /// <summary>Pigron appelé par le Crabulon intoxiqué : tourne autour de lui (bouclier) et explose en Delicious Meat à sa mort.</summary>
+    /// <summary>Pigron summoned by the intoxicated Crabulon: circles it (shield) and explodes into Delicious Meat on death.</summary>
     public class CrabulonPigron : GlobalNPC
     {
         public int Crab = -1;
@@ -487,7 +487,7 @@ namespace CalamityFandom.Common.NPCs
         }
     }
 
-    /// <summary>Mushroom Shield : Crabulon ne prend pas de dégâts tant qu'il est là. [choix] Vie 2 000 et 20 défense, x palier.</summary>
+    /// <summary>Mushroom Shield: Crabulon takes no damage while it is there. [choix] 2,000 life and 20 defense, x tier.</summary>
     public class MushroomShield : ModNPC
     {
         public override string Texture => "Terraria/Images/Item_" + ItemID.GlowingMushroom;
@@ -551,7 +551,7 @@ namespace CalamityFandom.Common.NPCs
         }
     }
 
-    /// <summary>Laser de champignon (cercles de la chute) : trait bleu en ligne droite.</summary>
+    /// <summary>Mushroom laser (circles of the fall): blue line in a straight line.</summary>
     public class MushroomLaser : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.EyeLaser;
@@ -575,8 +575,8 @@ namespace CalamityFandom.Common.NPCs
     }
 
     /// <summary>
-    /// Spore Cloud : nuage qui reste sur place (ai[0] = NaN), ou qui part vers l'extérieur puis revient lentement vers le
-    /// centre (ai[0], ai[1]) pendant l'attaque du missile.
+    /// Spore Cloud: cloud that stays in place (ai[0] = NaN), or that goes outwards then slowly comes back towards the
+    /// center (ai[0], ai[1]) during the missile attack.
     /// </summary>
     public class MushySporeCloud : ModProjectile
     {
@@ -612,7 +612,7 @@ namespace CalamityFandom.Common.NPCs
         public override Color? GetAlpha(Color lightColor) => new Color(120, 170, 255, 100) * Projectile.Opacity;
     }
 
-    /// <summary>Missile : suit parfaitement le joueur (on ne peut pas le semer), 1 dégât, Trippy ; déclenche les esquives.</summary>
+    /// <summary>Missile: follows the player perfectly (cannot be shaken off), 1 damage, Trippy; triggers the dodges.</summary>
     public class CrabMissile : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.RocketI;
@@ -645,7 +645,7 @@ namespace CalamityFandom.Common.NPCs
         public override void OnHitPlayer(Player target, Player.HurtInfo info) => target.AddBuff(ModContent.BuffType<Trippy>(), 600);
     }
 
-    /// <summary>Mushy Deathray : rayon qui part de Crabulon (ai[0]) et tourne de 1,5 radian pendant 3 s.</summary>
+    /// <summary>Mushy Deathray: beam starting from Crabulon (ai[0]) that turns 1.5 radians over 3 s.</summary>
     public class MushyDeathray : ModProjectile
     {
         public const int Duration = 180;
@@ -704,7 +704,7 @@ namespace CalamityFandom.Common.NPCs
         }
     }
 
-    /// <summary>Explosion de Delicious Meat (Pigron du bouclier tué).</summary>
+    /// <summary>Delicious Meat explosion (shield Pigron killed).</summary>
     public class MeatExplosion : ModProjectile
     {
         public override string Texture => "CalamityMod/Items/Potions/Food/DeliciousMeat";
@@ -727,8 +727,8 @@ namespace CalamityFandom.Common.NPCs
     }
 
     /// <summary>
-    /// Route de la viande : appel du Crabulon intoxiqué, répliques, Delicious Meat x1,3, Yharic Delight remplacés ; monde :
-    /// route terminée (Crabulon ne peut plus revenir).
+    /// Meat route: summon of the intoxicated Crabulon, lines, Delicious Meat x1.3, Yharic Delights replaced; world:
+    /// route finished (Crabulon cannot come back).
     /// </summary>
     public class CrabulonMeatSystem : ModSystem
     {
@@ -767,7 +767,7 @@ namespace CalamityFandom.Common.NPCs
             return n;
         }
 
-        /// <summary>Appel (serveur ou solo) : Crabulon intoxiqué au-dessus du joueur.</summary>
+        /// <summary>Summon (server or single player): intoxicated Crabulon above the player.</summary>
         public static void Summon(int player)
         {
             if (Main.netMode == NetmodeID.MultiplayerClient || NPC.AnyNPCs(ModContent.NPCType<Crabulon>()) || RouteDone)
@@ -792,7 +792,7 @@ namespace CalamityFandom.Common.NPCs
 
     public class CrabulonMeatPlayer : ModPlayer
     {
-        /// <summary>Delicious Meat mangées pendant le combat (dégâts x1,3 chacune, 5 au plus).</summary>
+        /// <summary>Delicious Meat eaten during the fight (damage x1.3 each, 5 at most).</summary>
         public int Frenzy;
 
         public override void PostUpdate()
@@ -826,7 +826,7 @@ namespace CalamityFandom.Common.NPCs
         }
     }
 
-    /// <summary>Delicious Meat (Frenzy) et Yharic Delight (« replace all Yharic Delights ... with Delicious Meat »).</summary>
+    /// <summary>Delicious Meat (Frenzy) and Yharic Delight ("replace all Yharic Delights ... with Delicious Meat").</summary>
     public class CrabulonMeatItems : GlobalItem
     {
         public override void OnConsumeItem(Item item, Player player)
@@ -855,8 +855,8 @@ namespace CalamityFandom.Common.NPCs
     }
 
     /// <summary>
-    /// Répliques de Crabulon (section Quotes). Les deux modes : arrivée, 75 %, défaite ; Full Fandom (phase passive et
-    /// seconde phase de la page) : attaqué, laissé tranquille, seconde phase. [choix] Dites dans le chat, en bleu.
+    /// Crabulon's lines (Quotes section). Both modes: arrival, 75%, defeat; Full Fandom (passive phase and the
+    /// page's second phase): attacked, left alone, second phase. [choix] Said in the chat, in blue.
     /// </summary>
     public class CrabulonQuotes : GlobalNPC
     {

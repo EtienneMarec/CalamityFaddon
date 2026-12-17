@@ -5,7 +5,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.SummonItems
 {
     /// <summary>
-    /// Wiki : Oddest Mushroom.txt — appelle Profusion, the Viral God dans un biome de champignons lumineux, à toute heure ;
+    /// Wiki: Oddest Mushroom.txt — appelle Profusion, the Viral God dans un biome de champignons lumineux, à toute heure ;
     /// pas consommé. Rareté 13 (Pure Green), sans valeur. Recette du wiki (Ancient Manipulator, WikiRecipes).
     /// </summary>
     public class OddestMushroom : ModItem

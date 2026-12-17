@@ -13,17 +13,17 @@ using Terraria.ModLoader.IO;
 namespace CalamityFandom.Common.Events
 {
     /// <summary>
-    /// Wiki : Genesis _event_.txt — l'événement Genesis commence quand les âmes de Carcinogen, Ionogen, Hydrogen, Phytogen,
-    /// Pathogen et Oxygen ont été vendues à l'Archmage : ces six boss se suivent, puis Origen. Le vaincre débloque l'Elemental
-    /// Ending (page Endings). [choix] Origen n'a pas de page : l'événement s'arrête après Oxygen ; chaque boss arrive 5 s
-    /// après la mort du précédent, sur le joueur le plus proche du point d'apparition ; si tous les joueurs meurent ou que le
-    /// boss part, il revient au bout de 10 s. Supreme Cryogen (boss final optionnel) : Content/NPCs/SupremeCryogen, invoqué ensuite.
+    /// Wiki: Genesis _event_.txt — the Genesis event starts once the souls of Carcinogen, Ionogen, Hydrogen, Phytogen,
+    /// Pathogen and Oxygen have been sold to the Archmage: these six bosses follow one another, then Origen. Beating it unlocks the Elemental
+    /// Ending (Endings page). [choix] Origen has no page: the event stops after Oxygen; each boss arrives 5 s
+    /// after the previous one dies, on the player closest to the spawn point; if all players die or the
+    /// boss leaves, it comes back after 10 s. Supreme Cryogen (optional final boss): Content/NPCs/SupremeCryogen, summoned afterwards.
     /// </summary>
     public class GenesisEvent : ModSystem
     {
-        /// <summary>Âmes vendues (bit i = Order[i]).</summary>
+        /// <summary>Souls sold (bit i = Order[i]).</summary>
         public static int SoldSouls;
-        /// <summary>-1 : pas commencé ; 0 à 5 : boss en cours ; 6 : fini.</summary>
+        /// <summary>-1: not started; 0 to 5: boss in progress; 6: finished.</summary>
         public static int Stage = -1;
         public static bool Completed;
         private static int delay;
@@ -83,7 +83,7 @@ namespace CalamityFandom.Common.Events
             Completed = reader.ReadBoolean();
         }
 
-        /// <summary>Une âme vendue (serveur ou solo).</summary>
+        /// <summary>A soul sold (server or single player).</summary>
         public static void Sold(int index)
         {
             if (index < 0 || (SoldSouls & (1 << index)) != 0)
@@ -111,7 +111,7 @@ namespace CalamityFandom.Common.Events
                 return;
             if (--delay > 0)
                 return;
-            // Le boss précédent est mort (vaincu) : on passe au suivant ; sinon on le fait revenir
+            // The previous boss is dead (defeated): move to the next one; otherwise bring it back
             if (bossSpawned)
             {
                 bossSpawned = false;
@@ -151,7 +151,7 @@ namespace CalamityFandom.Common.Events
         private static bool DefeatedSinceSpawn(int type) => BossKills(type) > killsAtSpawn;
     }
 
-    /// <summary>Morts des boss de l'événement (vrais kills, pas les départs).</summary>
+    /// <summary>Deaths of the event's bosses (real kills, not departures).</summary>
     public class GenesisKills : GlobalNPC
     {
         public static readonly System.Collections.Generic.Dictionary<int, int> Kills = new();
@@ -177,7 +177,7 @@ namespace CalamityFandom.Common.Events
         }
     }
 
-    /// <summary>Vente d'une âme élémentaire à l'Archmage.</summary>
+    /// <summary>Sale of an elemental soul to the Archmage.</summary>
     public class GenesisSale : ModPlayer
     {
         public override void PostSellItem(NPC vendor, Item[] shopInventory, Item item)

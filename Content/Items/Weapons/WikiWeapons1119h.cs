@@ -18,7 +18,7 @@ using Terraria.ModLoader;
 
 namespace CalamityFandom.Content.Items.Weapons.Ranged
 {
-    /// <summary>Wiki : Arngren.txt — cadence très élevée, dispersion de 45° au hasard ; 80 % de ne pas consommer. Amélioration du Clock Gatlignum.</summary>
+    /// <summary>Wiki: Arngren.txt — cadence très élevée, dispersion de 45° au hasard ; 80 % de ne pas consommer. Amélioration du Clock Gatlignum.</summary>
     public class Arngren : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;
@@ -51,7 +51,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
     }
 
     /// <summary>
-    /// Wiki : Flounder Mortar.txt — les Musket Balls deviennent un jet d'acide rapide qui traverse un ennemi et disparaît au
+    /// Wiki: Flounder Mortar.txt — les Musket Balls deviennent un jet d'acide rapide qui traverse un ennemi et disparaît au
     /// second (Sulphuric Poisoning 12 s). Butin des Flounders.
     /// </summary>
     public class FlounderMortar : ModItem
@@ -85,7 +85,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
     }
 
     /// <summary>
-    /// Wiki : Megaskeet.txt — tir rapide ; un tir sur deux devient un jet de lumière solaire qui traverse tout et ne consomme
+    /// Wiki: Megaskeet.txt — tir rapide ; un tir sur deux devient un jet de lumière solaire qui traverse tout et ne consomme
     /// rien ; tous les 17 tirs, un Sunskater chercheur (prédictif) qui éclate en 2-3 éclats de braise (Holy Flames 3 à 6 s) ;
     /// 50 % de ne pas consommer. Amélioration du SDOMG.
     /// </summary>
@@ -132,7 +132,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
     }
 
     /// <summary>
-    /// Wiki : Confection.txt — lentement, des morceaux de gâteau qui éclatent en globes de glaçage soumis à la gravité ; les
+    /// Wiki: Confection.txt — lentement, des morceaux de gâteau qui éclatent en globes de glaçage soumis à la gravité ; les
     /// globes percent à l'infini, durent 10 s, 40 au plus à la fois.
     /// </summary>
     public class Confection : ModItem
@@ -165,7 +165,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
 
 namespace CalamityFandom.Content.Items.Weapons.Magic
 {
-    /// <summary>Wiki : Dual Cane.txt — un orbe noir et un orbe blanc qui avancent en hélice (assez large).</summary>
+    /// <summary>Wiki: Dual Cane.txt — un orbe noir et un orbe blanc qui avancent en hélice (assez large).</summary>
     public class DualCane : ModItem
     {
         public override void SetStaticDefaults()
@@ -204,7 +204,7 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
 namespace CalamityFandom.Content.Items.Weapons.Rogue
 {
     /// <summary>
-    /// Wiki : Ichor Dagger.txt — dague non consommable qui rebondit : traverse 2 ennemis ou rebondit 2 fois, disparaît au
+    /// Wiki: Ichor Dagger.txt — dague non consommable qui rebondit : traverse 2 ennemis ou rebondit 2 fois, disparaît au
     /// troisième impact ; très soumise à la gravité ; Ichor 2 s ; frappe furtive : arrosée de jets d'ichor. Butin des Ichor Stickers.
     /// </summary>
     public class IchorDagger : RogueWeapon
@@ -242,7 +242,7 @@ namespace CalamityFandom.Content.Items.Weapons.Rogue
 namespace CalamityFandom.Content.Items.Tools
 {
     /// <summary>
-    /// Wiki : Heaven Piercer.txt — foreuse-hache (280 dégâts, pioche 275 %, hache 180 %) qui casse presque tous les blocs
+    /// Wiki: Heaven Piercer.txt — foreuse-hache (280 dégâts, pioche 275 %, hache 180 %) qui casse presque tous les blocs
     /// touchés ; clic droit : laser en hélice qui casse aussitôt les blocs qu'il traverse.
     /// [choix] Le laser casse ce que la pioche peut casser (pas les coffres), 40 blocs de portée.
     /// </summary>

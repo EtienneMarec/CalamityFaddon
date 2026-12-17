@@ -14,11 +14,11 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Common.Legacy
 {
     /// <summary>
-    /// Wiki : Hydra.txt — en Full Fandom, le Hydra de la page : arme sans classe qui tire quinze balles très rapides
-    /// (Explosive Shotgun Shells seulement) qui explosent ; chaque balle et chaque explosion ajoutent 0,25 % des PV max de la
-    /// cible ; jamais de critique ; un seul tir par combat de boss (jusqu'à la défaite du boss ou son départ).
-    /// Calamity++ garde le Hydra de Calamity (balles, têtes de serpent). Stats : WikiStats ({{mode}} de la page).
-    /// [technique] Calamity tire 3 balles avec Item.shoot : on en ajoute 12, même dispersion ; ses têtes ne naissent plus.
+    /// Wiki: Hydra.txt — in Full Fandom, the page's Hydra: classless weapon that fires fifteen very fast bullets
+    /// (Explosive Shotgun Shells only) that explode; each bullet and each explosion adds 0.25% of the target's max
+    /// HP; never crits; a single shot per boss fight (until the boss is defeated or leaves).
+    /// Calamity++ keeps Calamity's Hydra (bullets, snake heads). Stats: WikiStats ({{mode}} of the page).
+    /// [technique] Calamity fires 3 bullets with Item.shoot: we add 12, same spread; its heads no longer spawn.
     /// </summary>
     public class FullFandomHydra : GlobalItem
     {
@@ -38,7 +38,7 @@ namespace CalamityFandom.Common.Legacy
 
         public override bool AltFunctionUse(Item item, Player player) => false;
 
-        // Infobulle de la page (« Uses Explosive Shotgun Shells », « Can be used once per boss battle »)
+        // Tooltip of the page ("Uses Explosive Shotgun Shells", "Can be used once per boss battle")
         public override void ModifyTooltips(Item item, List<TooltipLine> tooltips)
         {
             int at = tooltips.FindIndex(l => l.Mod == "Terraria" && l.Name.StartsWith("Tooltip"));
@@ -53,7 +53,7 @@ namespace CalamityFandom.Common.Legacy
 
         public override void UpdateInventory(Item item, Player player)
         {
-            // Pas de têtes de serpent : le minuteur de Calamity ne monte jamais
+            // No snake heads: Calamity's timer never goes up
             if (item.ModItem is Hydra hydra)
                 hydra.HeadSpawnTimer = 0;
         }
@@ -77,11 +77,11 @@ namespace CalamityFandom.Common.Legacy
                 Vector2 v = dir.RotatedByRandom(MathHelper.ToRadians(Hydra.ShotSpread / 2f)) * item.shootSpeed * Main.rand.NextFloat(1f, 1.4f);
                 Projectile.NewProjectile(source, player.MountedCenter + dir * 50f, v, item.shoot, damage, knockback, player.whoAmI);
             }
-            return true; // Calamity tire les 3 autres
+            return true; // Calamity fires the other 3
         }
     }
 
-    /// <summary>Tirs de Hydra pendant le combat de boss en cours (remis à zéro quand il n'y a plus de boss).</summary>
+    /// <summary>Hydra shots during the current boss fight (reset when there is no boss anymore).</summary>
     public class HydraPlayer : ModPlayer
     {
         public int BossShots;

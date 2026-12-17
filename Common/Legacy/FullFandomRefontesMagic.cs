@@ -16,37 +16,37 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Common.Legacy
 {
     /// <summary>
-    /// Armes magiques que Calamity a refaites après 2.0.1.005 : même règle que <see cref="FullFandomRefontes"/> (Full Fandom
-    /// seulement, fonctionnement de 2.0.1.005 que décrit la page ; Calamity++ garde l'arme actuelle ; stats : WikiStats).
-    /// Projectiles dans Content/Legacy/Projectiles/Magic/LegacyMagicRefontes1205.cs. Infobulle de la page
-    /// (Mods.CalamityFandom.FullFandomRefontes.&lt;Nom&gt;.Tooltip). Les armes tenues de Calamity tirent un projectile
-    /// mandataire jamais créé (<see cref="LegacyShootProxy"/>) : leur CanUseItem compte ce projectile.
-    /// Lot du 05/12 (144) :
-    /// - Wiki : Downpour.txt — jet d'eau qui laisse tomber des gouttes (jet de sable explosif chez Calamity) ; même
-    ///   projectile que notre Storm Spray (Content/Legacy/Projectiles/Magic/WaterStream.cs), comme en 2.0.1.005.
-    /// - Wiki : Burning Sea.txt — boule de feu qui rebondit et se change en flammes à tête chercheuse dans l'eau (boule de
-    ///   feu géante tenue chez Calamity) ; inutilisable sous l'eau (note de la page).
-    /// - Wiki : Primordial Earth.txt — grand nuage de poussière qui traverse les blocs et éclate sur les ennemis (deux
-    ///   souffles de sable qui se rejoignent chez Calamity).
-    /// - Wiki : Wingman.txt — pistolet : trois lasers superposés qui ne traversent pas (deux Wingmen en orbite chez Calamity).
-    /// Lot du 05/12 (145) :
-    /// - Wiki : Ion Blaster.txt et Apoctosis Array.txt — boules d'ions qui accélèrent et explosent (Brimstone Flames 2 s) ;
-    ///   dégâts de 20 % à 160 % et taille de 75 % à 150 % selon la mana, au plus 111 % et 123,75 % avec Astral Injection
-    ///   (armes tenues à charge chez Calamity).
-    /// - Wiki : Purge Guzzler.txt — trois rayons sacrés serrés qui traversent deux ennemis, explosion de feu sur chaque ennemi.
-    /// - Wiki : Vitriolic Viper.txt — neuf crachats rapides et cinq crocs perçants (trois ennemis) en éventail serré.
-    /// Lot du 05/12 (146) :
-    /// - Wiki : Primordial Ancient.txt — énorme souffle de poussière qui traverse les blocs et cinq ennemis, avec de petits
-    ///   souffles en éventail (pierres qui donnent des bonus chez Calamity).
-    /// Lot du 05/12 (148) ; Calamity leur a donné des rafales (useTime &lt; useAnimation, reuseDelay) : un tir par usage :
-    /// - Wiki : Sanguine Flare.txt — six à huit orbes rouges qui traversent les blocs, ondulent et soignent de 1 PV.
-    /// - Wiki : Shadowbolt Staff.txt — rayon violet qui rebondit 8 fois, plus fort à chaque rebond et ennemi.
-    /// - Wiki : Viscera.txt — rayon de sang qui rebondit et soigne de plus en plus.
-    /// - Wiki : Phantasmal Fury.txt — âme fantôme qui sème des fantômes à tête chercheuse et en libère 8 en éclatant.
-    /// - Wiki : Shadecrystal Barrage.txt (149) — un ou deux cristaux imprécis à chaque tir, Frostburn 2 s, sans ricochet.
-    /// Lot du 05/12 (150) :
-    /// - Wiki : Plasma Rifle.txt — clic gauche (5 fois plus lent) : tir de plasma qui explose en nuages toxiques, 88 % des
-    ///   dégâts ; clic droit (quart de la mana) : traits de plasma rapides, 115 % (tirs refaits chez Calamity).
+    /// Magic weapons that Calamity remade after 2.0.1.005: same rule as <see cref="FullFandomRefontes"/> (Full Fandom
+    /// only, behavior of 2.0.1.005 that the page describes; Calamity++ keeps the current weapon; stats: WikiStats).
+    /// Projectiles in Content/Legacy/Projectiles/Magic/LegacyMagicRefontes1205.cs. Page tooltip
+    /// (Mods.CalamityFandom.FullFandomRefontes.&lt;Name&gt;.Tooltip). Calamity's held weapons fire a proxy
+    /// projectile that is never created (<see cref="LegacyShootProxy"/>): their CanUseItem counts that projectile.
+    /// Batch of 05/12 (144):
+    /// - Wiki: Downpour.txt — water stream that drops droplets (explosive sand stream in Calamity); same
+    ///   projectile as our Storm Spray (Content/Legacy/Projectiles/Magic/WaterStream.cs), as in 2.0.1.005.
+    /// - Wiki: Burning Sea.txt — fireball that bounces and turns into homing flames in water (held giant
+    ///   fireball in Calamity); unusable underwater (page note).
+    /// - Wiki: Primordial Earth.txt — large dust cloud that goes through blocks and bursts on enemies (two
+    ///   sand blasts that join in Calamity).
+    /// - Wiki: Wingman.txt — pistol: three stacked lasers that do not pierce (two Wingmen in orbit in Calamity).
+    /// Batch of 05/12 (145):
+    /// - Wiki: Ion Blaster.txt and Apoctosis Array.txt — ion balls that speed up and explode (Brimstone Flames 2 s);
+    ///   damage from 20% to 160% and size from 75% to 150% depending on mana, at most 111% and 123.75% with Astral Injection
+    ///   (held charge weapons in Calamity).
+    /// - Wiki: Purge Guzzler.txt — three tight holy beams that pierce two enemies, fire explosion on each enemy.
+    /// - Wiki: Vitriolic Viper.txt — nine fast spits and five piercing fangs (three enemies) in a tight fan.
+    /// Batch of 05/12 (146):
+    /// - Wiki: Primordial Ancient.txt — huge dust blast that goes through blocks and five enemies, with small
+    ///   blasts in a fan (stones that give buffs in Calamity).
+    /// Batch of 05/12 (148); Calamity gave them bursts (useTime &lt; useAnimation, reuseDelay): one shot per use:
+    /// - Wiki: Sanguine Flare.txt — six to eight red orbs that go through blocks, wave and heal 1 HP.
+    /// - Wiki: Shadowbolt Staff.txt — purple beam that bounces 8 times, stronger with each bounce and enemy.
+    /// - Wiki: Viscera.txt — blood beam that bounces and heals more and more.
+    /// - Wiki: Phantasmal Fury.txt — phantom soul that leaves homing phantoms and releases 8 when it bursts.
+    /// - Wiki: Shadecrystal Barrage.txt (149) — one or two inaccurate crystals per shot, Frostburn 2 s, no ricochet.
+    /// Batch of 05/12 (150):
+    /// - Wiki: Plasma Rifle.txt — left click (5 times slower): plasma shot that explodes into toxic clouds, 88%
+    ///   damage; right click (a quarter of the mana): fast plasma bolts, 115% (shots remade in Calamity).
     /// </summary>
     public class FullFandomRefontesMagic : GlobalItem
     {
@@ -60,14 +60,14 @@ namespace CalamityFandom.Common.Legacy
         private static readonly SoundStyle PlasmaBlast = new("CalamityMod/Sounds/Item/PlasmaBlast");
         private static readonly SoundStyle PlasmaBolt = new("CalamityMod/Sounds/Item/PlasmaBolt");
 
-        /// <summary>Armes du lot 148, à rafales chez Calamity.</summary>
+        /// <summary>Weapons of batch 148, with bursts in Calamity.</summary>
         private static bool IsBurst(int type) => type == ModContent.ItemType<SanguineFlare>() || type == ModContent.ItemType<ShadowboltStaff>()
             || type == ModContent.ItemType<Viscera>() || type == ModContent.ItemType<PhantasmalFury>()
             || type == ModContent.ItemType<ShadecrystalBarrage>();
 
         private static bool IsIon(int type) => type == ModContent.ItemType<IonBlaster>() || type == ModContent.ItemType<ApoctosisArray>();
 
-        /// <summary>Ion Blaster : part de mana, plafonnée à 65 % avec Astral Injection (2.0.1.005).</summary>
+        /// <summary>Ion Blaster: share of mana, capped at 65% with Astral Injection (2.0.1.005).</summary>
         private static float IonManaRatio(Player player)
         {
             float ratio = player.statManaMax2 > 0 ? (float)player.statMana / player.statManaMax2 : 0f;
@@ -82,7 +82,7 @@ namespace CalamityFandom.Common.Legacy
             item.noMelee = true;
             if (item.type == ModContent.ItemType<Downpour>())
             {
-                item.shoot = ModContent.ProjectileType<WaterStream>(); // jet d'eau du Storm Spray porté
+                item.shoot = ModContent.ProjectileType<WaterStream>(); // water stream of the ported Storm Spray
                 item.UseSound = SoundID.Item13;
             }
             else if (item.type == ModContent.ItemType<BurningSea>())
@@ -127,7 +127,7 @@ namespace CalamityFandom.Common.Legacy
             }
             else if (IsBurst(item.type))
             {
-                // Un tir par usage (WikiStats garde useTime = useAnimation, dans les deux ordres d'exécution)
+                // One shot per use (WikiStats keeps useTime = useAnimation, in both execution orders)
                 item.useTime = item.useAnimation;
                 item.reuseDelay = 0;
                 item.useLimitPerAnimation = null;
@@ -168,7 +168,7 @@ namespace CalamityFandom.Common.Legacy
             return null;
         }
 
-        // Purge Guzzler : Calamity rend la mana quand son projectile tenu n'existe pas (toujours, avec le mandataire)
+        // Purge Guzzler: Calamity refunds the mana when its held projectile does not exist (always, with the proxy)
         public override void OnConsumeMana(Item item, Player player, int manaConsumed)
         {
             if (item.type == ModContent.ItemType<PurgeGuzzler>() && player.ownedProjectileCounts[item.shoot] <= 0)
@@ -180,15 +180,15 @@ namespace CalamityFandom.Common.Legacy
             if (IsIon(item.type))
                 damage = (int)(damage * (0.2f + 1.4f * IonManaRatio(player)));
             else if (item.type == ModContent.ItemType<PlasmaRifle>())
-                position -= velocity.SafeNormalize(Vector2.UnitX) * 56f; // Calamity avance le point de tir
+                position -= velocity.SafeNormalize(Vector2.UnitX) * 56f; // Calamity moves the firing point forward
         }
 
-        // Burning Sea : pas de tir sous l'eau (note de la page) ; plus de clic droit (Ion Blaster, Apoctosis Array)
+        // Burning Sea: no shooting underwater (page note); no more right click (Ion Blaster, Apoctosis Array)
         public override bool CanUseItem(Item item, Player player)
         {
             if (item.type == ModContent.ItemType<PlasmaRifle>())
             {
-                // Après le CanUseItem de Calamity, qui pose ses propres sons
+                // After Calamity's CanUseItem, which sets its own sounds
                 item.UseSound = player.altFunctionUse == 2 ? PlasmaBolt : PlasmaBlast;
                 return true;
             }
@@ -196,8 +196,8 @@ namespace CalamityFandom.Common.Legacy
                 && (item.type != ModContent.ItemType<BurningSea>() || !(player.wet && !player.lavaWet && !player.honeyWet));
         }
 
-        // Plasma Rifle : clic gauche 5 fois plus lent que le temps de la page, clic droit au temps de la page (2.0.1.005) ;
-        // annule le ×5 de Calamity au clic droit
+        // Plasma Rifle: left click 5 times slower than the page's time, right click at the page's time (2.0.1.005);
+        // cancels Calamity's ×5 on right click
         public override float UseSpeedMultiplier(Item item, Player player) => item.type == ModContent.ItemType<PlasmaRifle>() ? 0.2f : 1f;
 
         public override bool Shoot(Item item, Player player, EntitySource_ItemUse_WithAmmo source, Vector2 position, Vector2 velocity, int type, int damage, float knockback)
@@ -206,7 +206,7 @@ namespace CalamityFandom.Common.Legacy
                 Projectile.NewProjectile(source, position, velocity, ModContent.ProjectileType<LegacyBrimstoneFireball>(), damage, knockback, player.whoAmI);
             else if (item.type == ModContent.ItemType<Wingman>())
             {
-                // Trois lasers superposés qui ne traversent pas
+                // Three stacked lasers that do not pierce
                 for (int i = 0; i < 3; i++)
                 {
                     Projectile laser = Projectile.NewProjectileDirect(source, position, velocity, ProjectileID.LaserMachinegunLaser, damage, knockback, player.whoAmI);
@@ -218,13 +218,13 @@ namespace CalamityFandom.Common.Legacy
                     = 0.75f + 0.75f * IonManaRatio(player);
             else if (item.type == ModContent.ItemType<PurgeGuzzler>())
             {
-                // Rayon central et deux rayons à ±0,025 rad
+                // Central beam and two beams at ±0.025 rad
                 for (int i = -1; i <= 1; i++)
                     Projectile.NewProjectile(source, position, velocity.RotatedBy(0.025f * i), ModContent.ProjectileType<LegacyHolyLaser>(), damage, knockback, player.whoAmI);
             }
             else if (item.type == ModContent.ItemType<SanguineFlare>())
             {
-                // Six à huit orbes, vitesse un peu dispersée
+                // Six to eight orbs, slightly spread speed
                 int count = Main.rand.Next(6, 9);
                 for (int i = 0; i < count; i++)
                     Projectile.NewProjectile(source, position, velocity + new Vector2(Main.rand.Next(-20, 21), Main.rand.Next(-20, 21)) * 0.05f, type, damage, knockback, player.whoAmI);
@@ -238,14 +238,14 @@ namespace CalamityFandom.Common.Legacy
             }
             else if (item.type == ModContent.ItemType<ShadecrystalBarrage>())
             {
-                // Un ou deux cristaux, vitesse dispersée de ±2
+                // One or two crystals, speed spread by ±2
                 int count = Main.rand.Next(1, 3);
                 for (int i = 0; i < count; i++)
                     Projectile.NewProjectile(source, position, velocity + new Vector2(Main.rand.Next(-40, 41), Main.rand.Next(-40, 41)) * 0.05f, type, damage, knockback, player.whoAmI);
             }
             else if (item.type == ModContent.ItemType<VitriolicViper>())
             {
-                // Neuf crachats (165 % de vitesse, 70 % des dégâts et du recul) puis cinq crocs, un degré d'écart
+                // Nine spits (165% speed, 70% damage and knockback) then five fangs, one degree apart
                 for (int i = -4; i <= 4; i++)
                     Projectile.NewProjectile(source, position, velocity.RotatedBy(MathHelper.ToRadians(i)) * 1.65f, ModContent.ProjectileType<LegacyViperSpit>(),
                         (int)(damage * 0.7f), knockback * 0.7f, player.whoAmI);

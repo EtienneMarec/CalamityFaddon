@@ -15,7 +15,7 @@ using Terraria.UI;
 namespace CalamityFandom.Content.Items.Weapons.Ranged
 {
     /// <summary>
-    /// Wiki : Rusty Flamethrower.txt — lance-flammes de Hardmode fabriqué (Mythril Anvil) : 60 dégâts, use 10, vitesse 7,
+    /// Wiki: Rusty Flamethrower.txt — lance-flammes de Hardmode fabriqué (Mythril Anvil) : 60 dégâts, use 10, vitesse 7,
     /// On Fire! 1 s ; utilisé trop longtemps, il surchauffe : inutilisable 15 s et 150 dégâts au joueur. Charge de Calamity :
     /// 0,025 par tir, 90 au plus. 4 or 80 argent.
     /// [choix] Rareté « a » sur la page → Pink (5, niveau des âmes des boss mécaniques de la recette) ; pas de munition (il

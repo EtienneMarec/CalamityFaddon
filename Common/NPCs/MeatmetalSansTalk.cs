@@ -16,12 +16,12 @@ using Terraria.UI;
 namespace CalamityFandom.Common.NPCs
 {
     /// <summary>
-    /// Wiki : Ravager.txt (Behavior, Phase 1.5) — Full Fandom : Meatmetal Sans parle (boîte de dialogue en haut de l'écran)
-    /// au début et après chaque coup ; pendant qu'il parle, le joueur a Listening (aucune attaque). Tout le combat :
-    /// Aichmomania (seulement les armes de mêlée directe et de Spy). Au 12e coup, les attaques cessent et il fait son
-    /// discours ; le frapper ensuite lance la phase 2, l'épargner 15 s lui fait dire qu'on a fait le bon choix... puis il
-    /// couvre l'écran de projectiles qui tuent (messages de mort de la page). Rod of Discord utilisée plus de 3 fois pendant
-    /// le combat : même trahison. Choix : docs/decisions.md, « Meatmetal Sans : dialogues et phase 1.5 ».
+    /// Wiki: Ravager.txt (Behavior, Phase 1.5) — Full Fandom: Meatmetal Sans talks (dialogue box at the top of the screen)
+    /// at the start and after each hit; while it talks, the player has Listening (no attacks). The whole fight:
+    /// Aichmomania (only true melee and Spy weapons). On the 12th hit, the attacks stop and it gives its
+    /// speech; hitting it afterwards starts phase 2, sparing it for 15 s makes it say you made the right choice... then it
+    /// covers the screen with projectiles that kill (the page's death messages). Rod of Discord used more than 3 times during
+    /// the fight: same betrayal. Choices: docs/decisions.md, "Meatmetal Sans : dialogues et phase 1.5".
     /// </summary>
     public class MeatmetalSansTalk : GlobalNPC
     {
@@ -37,17 +37,17 @@ namespace CalamityFandom.Common.NPCs
         private int lastHits = -1;
         private bool speechQueued, spareQueued;
         private int spareTimer;
-        /// <summary>Trahison en cours (ou faite) : plus d'attaques, plus de discours.</summary>
+        /// <summary>Betrayal in progress (or done): no more attacks, no more speech.</summary>
         public bool Betrayed;
 
         public override bool AppliesToEntity(NPC entity, bool lateInstantiation) => lateInstantiation && MeatmetalSans.IsSans(entity);
 
         public static int Hits(NPC npc) => MeatmetalSans.HitsToKill - npc.life;
 
-        /// <summary>Phase 1.5 : 12 coups, ni frappé à nouveau, ni trahison.</summary>
+        /// <summary>Phase 1.5: 12 hits, neither hit again, nor betrayal.</summary>
         public static bool InPhaseOneAndHalf(NPC npc) => Hits(npc) == MeatmetalSans.PhaseOneHits;
 
-        /// <summary>Les attaques régulières s'arrêtent pendant la phase 1.5 et la trahison.</summary>
+        /// <summary>Regular attacks stop during phase 1.5 and the betrayal.</summary>
         public bool Paused(NPC npc) => InPhaseOneAndHalf(npc) || Betrayed;
 
         public bool Talking => current != null;
@@ -69,7 +69,7 @@ namespace CalamityFandom.Common.NPCs
             int hits = Hits(npc);
             if (lastHits < 0)
             {
-                // « He will begin by saying "Terrarian... I remember you're genocides..." »
+                // "He will begin by saying "Terrarian... I remember you're genocides...""
                 Say("Opener");
                 lastHits = hits;
             }
@@ -77,7 +77,7 @@ namespace CalamityFandom.Common.NPCs
             {
                 lastHits = hits;
                 if (hits < MeatmetalSans.PhaseOneHits)
-                    // [choix] les seules répliques de combat de la page : celle d'après Providence, sinon « ... »
+                    // [choix] the page's only fight lines: the post-Providence one, otherwise "..."
                     Say(hits == 1 && CalamityMod.DownedBossSystem.downedProvidence ? "Providence" : "Dots");
                 else if (hits == MeatmetalSans.PhaseOneHits && !speechQueued)
                 {
@@ -87,7 +87,7 @@ namespace CalamityFandom.Common.NPCs
                             Say("Speech" + i);
                 }
             }
-            // Ligne en cours
+            // Current line
             if (current == null && lines.Count > 0)
             {
                 current = lines.Dequeue();
@@ -98,7 +98,7 @@ namespace CalamityFandom.Common.NPCs
             if (current != null && ++lineTimer >= LineTicks)
                 current = null;
 
-            // Phase 1.5 : après le discours, 15 s sans le frapper = l'épargner
+            // Phase 1.5: after the speech, 15 s without hitting it = sparing it
             if (InPhaseOneAndHalf(npc) && speechQueued && !Talking && lines.Count == 0 && !Betrayed)
             {
                 if (!spareQueued && ++spareTimer >= SpareTicks)
@@ -111,7 +111,7 @@ namespace CalamityFandom.Common.NPCs
                     Betray(npc);
             }
 
-            // Listening tant qu'il parle ; Aichmomania tout le combat (chaque client pour son joueur)
+            // Listening while it talks; Aichmomania the whole fight (each client for its player)
             if (Main.netMode != NetmodeID.Server && !Main.LocalPlayer.dead && Main.LocalPlayer.Distance(npc.Center) < Range)
             {
                 Main.LocalPlayer.AddBuff(ModContent.BuffType<Aichmomania>(), 2);
@@ -125,7 +125,7 @@ namespace CalamityFandom.Common.NPCs
             return true;
         }
 
-        /// <summary>« he will cover the entire screen with projectiles, which quickly kill the player ».</summary>
+        /// <summary>"he will cover the entire screen with projectiles, which quickly kill the player".</summary>
         public void Betray(NPC npc)
         {
             Betrayed = true;
@@ -146,7 +146,7 @@ namespace CalamityFandom.Common.NPCs
         }
     }
 
-    /// <summary>Os de la trahison : tue sur le coup, avec un des messages de mort de la page.</summary>
+    /// <summary>Betrayal bone: kills instantly, with one of the page's death messages.</summary>
     public class SansBetrayalBone : SansProjectile
     {
         public override void SetDefaults()
@@ -177,7 +177,7 @@ namespace CalamityFandom.Common.NPCs
         }
     }
 
-    /// <summary>Listening : Meatmetal Sans parle, on ne peut pas attaquer.</summary>
+    /// <summary>Listening: Meatmetal Sans is talking, you cannot attack.</summary>
     public class Listening : ModBuff
     {
         public override string Texture => "Terraria/Images/Buff_" + BuffID.Silenced;
@@ -192,7 +192,7 @@ namespace CalamityFandom.Common.NPCs
         public override void Update(Player player, ref int buffIndex) => player.GetModPlayer<SansPlayer>().Listening = true;
     }
 
-    /// <summary>Aichmomania : seulement les armes de mêlée directe (true melee) et de Spy.</summary>
+    /// <summary>Aichmomania: only true melee and Spy weapons.</summary>
     public class Aichmomania : ModBuff
     {
         public override string Texture => "Terraria/Images/Buff_" + BuffID.Cursed;
@@ -210,7 +210,7 @@ namespace CalamityFandom.Common.NPCs
     public class SansPlayer : ModPlayer
     {
         public bool Listening, Aichmomania;
-        /// <summary>Sans à portée (-1 : aucun), pour compter les Rod of Discord.</summary>
+        /// <summary>Sans in range (-1: none), to count the Rod of Discord uses.</summary>
         public int Near = -1;
         public int DiscordUses;
 
@@ -224,7 +224,7 @@ namespace CalamityFandom.Common.NPCs
             }
         }
 
-        /// <summary>Mêlée directe : classe « true melee » de Calamity, ou arme de mêlée qui frappe sans projectile.</summary>
+        /// <summary>True melee: Calamity's "true melee" class, or a melee weapon that hits without a projectile.</summary>
         public static bool Allowed(Item item) => item.damage <= 0 || item.IsTrueMelee() || item.CountsAsClass<CalamityMod.RogueDamageClass>()
             || item.CountsAsClass(DamageClass.Melee) && !item.noMelee && item.shoot <= ProjectileID.None;
     }
@@ -241,7 +241,7 @@ namespace CalamityFandom.Common.NPCs
             return true;
         }
 
-        // « a Rod of Discord can be used to teleport out of said box. Doing this more than 3 times ... betrayal kill »
+        // "a Rod of Discord can be used to teleport out of said box. Doing this more than 3 times ... betrayal kill"
         public override bool? UseItem(Item item, Player player)
         {
             if ((item.type == ItemID.RodofDiscord || item.type == ItemID.RodOfHarmony) && player.whoAmI == Main.myPlayer && player.GetModPlayer<SansPlayer>().Near >= 0)
@@ -250,7 +250,7 @@ namespace CalamityFandom.Common.NPCs
         }
     }
 
-    /// <summary>Boîte de dialogue de Sans en haut de l'écran (texte qui s'écrit lettre par lettre).</summary>
+    /// <summary>Sans' dialogue box at the top of the screen (text typed letter by letter).</summary>
     public class SansDialogueUI : ModSystem
     {
         public override void ModifyInterfaceLayers(List<GameInterfaceLayer> layers)

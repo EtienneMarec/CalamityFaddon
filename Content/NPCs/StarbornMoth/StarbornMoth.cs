@@ -22,7 +22,7 @@ using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 namespace CalamityFandom.Content.NPCs.StarbornMoth
 {
     /// <summary>
-    /// Wiki : The Starborn Moth.txt — boss Godseeker (après les Sentinelles), appelé par la Celestial Geode dans le Hallow de
+    /// Wiki: The Starborn Moth.txt — boss Godseeker (après les Sentinelles), appelé par la Celestial Geode dans le Hallow de
     /// jour ou dans l'espace. 419 690 / 641 880 / 775 000 PV, 50 défense, 30 % DR ; immunisée à Confused, Pearl Aura, God
     /// Slayer Inferno, Holy Flames, Moon Burnt (Nightwither), Embers of Duality. Attaques de la page, dans les deux phases :
     /// oreilles dressées (elle écoute : pas d'attaque, défense très basse), souffle de ses ailes qui repousse le joueur puis
@@ -459,7 +459,7 @@ namespace CalamityFandom.Content.NPCs.StarbornMoth
     }
 
     /// <summary>
-    /// Wiki : Embers of Duality.txt (infobox Celestial Spirit) — esprit sorti d'un Celestial Portal : IA du Dungeon Spirit,
+    /// Wiki: Embers of Duality.txt (infobox Celestial Spirit) — esprit sorti d'un Celestial Portal : IA du Dungeon Spirit,
     /// 2 500 PV (3 000 en Death), 80 / 105 dégâts, 0 défense ; Holy Flames 1,5 s de jour, Moon Burnt 1,5 s de nuit, et God
     /// Slayer Inferno 1 s. Sprite de nuit.
     /// </summary>

@@ -1,4 +1,4 @@
-// Adapté de Calamity Mod (versions mensuelles de 2022, legacy_extract.py), © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
+// Adapted from Calamity Mod (monthly 2022 builds, legacy_extract.py), © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
 // SPDX-FileCopyrightText: Azafure, LLC
 // SPDX-FileCopyrightText: 2026 Etienne Marec (adaptation)
 // SPDX-License-Identifier: LicenseRef-Calamity
@@ -30,7 +30,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
         }
     }
 
-    /// <summary>Wiki : Bloody Edge.txt — Burning Blood 1 s ; 50 % de chances de rendre 2 à 3 PV (page ; le code soignait à chaque coup).</summary>
+    /// <summary>Wiki: Bloody Edge.txt — Burning Blood 1 s ; 50 % de chances de rendre 2 à 3 PV (page ; le code soignait à chaque coup).</summary>
     public class BloodyEdge : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;
@@ -66,7 +66,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
     }
 
     /// <summary>
-    /// Wiki : True Bloody Edge.txt — lame jaune qui traverse 2 ennemis ; l'épée et la lame infligent Ichor et Burning Blood
+    /// Wiki: True Bloody Edge.txt — lame jaune qui traverse 2 ennemis ; l'épée et la lame infligent Ichor et Burning Blood
     /// 1 s ; l'épée a 50 % de chances de rendre 1 à 6 PV (page ; 3 à 5 dans le code).
     /// </summary>
     public class TrueBloodyEdge : ModItem
@@ -106,7 +106,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
     }
 
     /// <summary>
-    /// Wiki : Terra Edge.txt — rayon à 75 % des dégâts (Ichor 0,75 s) ; l'épée rend 2 à 3 PV et inflige Ichor 1,5 s.
+    /// Wiki: Terra Edge.txt — rayon à 75 % des dégâts (Ichor 0,75 s) ; l'épée rend 2 à 3 PV et inflige Ichor 1,5 s.
     /// </summary>
     public class TerraEdge : ModItem
     {
@@ -286,7 +286,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Typeless
         public override Vector2? HoldoutOffset() => new Vector2(-5f, 0f);
     }
 
-    /// <summary>Wiki : Magnum.txt</summary>
+    /// <summary>Wiki: Magnum.txt</summary>
     public class Magnum : FiniteUseGun
     {
         protected override int Crit => 46;
@@ -303,7 +303,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Typeless
         }
     }
 
-    /// <summary>Wiki : Lightning Hawk.txt</summary>
+    /// <summary>Wiki: Lightning Hawk.txt</summary>
     public class LightningHawk : FiniteUseGun
     {
         protected override int Crit => 56;
@@ -321,7 +321,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Typeless
     }
 
     /// <summary>
-    /// Wiki : Magnum Rounds.txt — munition du Magnum et de la Lightning Hawk (pile de 12), vendue par l'Arms Dealer quand
+    /// Wiki: Magnum Rounds.txt — munition du Magnum et de la Lightning Hawk (pile de 12), vendue par l'Arms Dealer quand
     /// le joueur a l'un des deux pistolets dans son inventaire (ou l'Elephant Killer en Full Fandom, lot 167 : il n'en tire
     /// qu'en Full Fandom).
     /// </summary>
@@ -341,7 +341,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Typeless
 
 namespace CalamityFandom.Content.Legacy.Items.Ammo
 {
-    /// <summary>Wiki : Magnum Rounds.txt</summary>
+    /// <summary>Wiki: Magnum Rounds.txt</summary>
     public class MagnumRounds : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 20;
@@ -388,7 +388,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Typeless
 namespace CalamityFandom.Content.Legacy.Items.Accessories
 {
     /// <summary>
-    /// Wiki : Plague Hive.txt — toutes les attaques infligent Plague et font naître des Plague Seekers (effet de
+    /// Wiki: Plague Hive.txt — toutes les attaques infligent Plague et font naître des Plague Seekers (effet de
     /// l'Alchemical Decanter de Calamity, alchFlask) ; des abeilles sortent quand on est touché (Hive Pack : abeilles
     /// plus fortes) ; aura de Plague d'environ 40 blocs de diamètre. [choix] « 20 damage per tick » de l'aura : lu comme
     /// les dégâts de Plague (l'aura l'inflige toutes les demi-secondes) ; immunité à Plague du code de 2022 gardée.

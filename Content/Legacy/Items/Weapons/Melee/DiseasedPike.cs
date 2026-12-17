@@ -1,4 +1,4 @@
-// Adapté de Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
+// Adapted from Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
 // SPDX-FileCopyrightText: Azafure, LLC
 // SPDX-FileCopyrightText: 2026 Etienne Marec (adaptation)
 // SPDX-License-Identifier: LicenseRef-Calamity
@@ -11,7 +11,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki : Diseased Pike.txt — lance de la Plaguebringer Goliath, retirée de Calamity : 4 Plague Seekers (75 % des
+    /// Wiki: Diseased Pike.txt — lance de la Plaguebringer Goliath, retirée de Calamity : 4 Plague Seekers (75 % des
     /// dégâts) à chaque coup, Plague 5 s. Valeurs de l'infobox (identiques au vieux code ; vente 16 or, rareté 8).
     /// Lâchée par la Plaguebringer Goliath (butin du wiki), éléments Poison/Stab/Machine par le système d'éléments.
     /// </summary>

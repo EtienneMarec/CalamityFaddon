@@ -20,7 +20,7 @@ using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 namespace CalamityFandom.Content.NPCs.PlagueEmperor
 {
     /// <summary>
-    /// Wiki : Plague Emperor.txt — mini-boss rare de la Jungle (Godseeker Mode = après le Moon Lord), contrepartie de la
+    /// Wiki: Plague Emperor.txt — mini-boss rare de la Jungle (Godseeker Mode = après le Moon Lord), contrepartie de la
     /// Plague du Yggdrasil Ent : 420 000 / 840 000 PV, 40 défense, 20 % de DR, aucun dégât de contact, immunisé à Confused,
     /// Poisoned et Plague. Immobile au début, il fait naître des Plague Seekers passifs qui attaquent les ennemis qui ne
     /// sont pas de la Peste dans un rayon de 10 blocs. Si le joueur entre dans ce rayon (ou le touche : « a stray
@@ -181,7 +181,7 @@ namespace CalamityFandom.Content.NPCs.PlagueEmperor
     }
 
     /// <summary>
-    /// Wiki : Plague Emperor.txt (section Summons) — Plague Seeker : 100 PV, 50 / 100 dégâts, immunisé à tout, Plague 2 s.
+    /// Wiki: Plague Emperor.txt (section Summons) — Plague Seeker : 100 PV, 50 / 100 dégâts, immunisé à tout, Plague 2 s.
     /// Passif : tourne autour de l'empereur et attaque les ennemis qui ne sont pas de la Peste dans son rayon ; empereur
     /// en colère : fonce en courbe sur le joueur. [choix] Passif : aucun dégât au joueur ; un ennemi touché prend les
     /// dégâts du Seeker et Plague 2 s (une fois par demi-seconde) ; il meurt avec l'empereur.
@@ -288,7 +288,7 @@ namespace CalamityFandom.Content.NPCs.PlagueEmperor
     }
 
     /// <summary>
-    /// Wiki : Plague Emperor.txt (section Summons) — Plague Bee : 100 / 200 PV et dégâts, 0 défense, immunisée à Confused,
+    /// Wiki: Plague Emperor.txt (section Summons) — Plague Bee : 100 / 200 PV et dégâts, 0 défense, immunisée à Confused,
     /// Pearl Aura et Plague ; Plague 6 s au contact ; « plus forte mais plus lente » qu'un Seeker, et on peut la tuer.
     /// [choix] 5 px/image vers le joueur, virage doux ; elle continue sans l'empereur.
     /// </summary>

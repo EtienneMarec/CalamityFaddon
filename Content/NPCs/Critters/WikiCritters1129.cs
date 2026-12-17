@@ -67,7 +67,7 @@ namespace CalamityFandom.Content.NPCs.Critters
         }
     }
 
-    /// <summary>Wiki : Arctic Lacewing.txt — papillon rare du Frozen Hell (appât 200).</summary>
+    /// <summary>Wiki: Arctic Lacewing.txt — papillon rare du Frozen Hell (appât 200).</summary>
     public class ArcticLacewing : WikiCritter
     {
         protected override int Clone => NPCID.Butterfly;
@@ -78,7 +78,7 @@ namespace CalamityFandom.Content.NPCs.Critters
         public override float SpawnChance(NPCSpawnInfo spawnInfo) => spawnInfo.Player.InModBiome<Biomes.FrozenHellBiome>() ? 0.05f : 0f;
     }
 
-    /// <summary>Wiki : Snow Fly.txt — luciole du Frozen Hell, en masse pendant les blizzards (appât 90).</summary>
+    /// <summary>Wiki: Snow Fly.txt — luciole du Frozen Hell, en masse pendant les blizzards (appât 90).</summary>
     public class SnowFly : WikiCritter
     {
         protected override int Clone => NPCID.Firefly;
@@ -90,7 +90,7 @@ namespace CalamityFandom.Content.NPCs.Critters
         public override float SpawnChance(NPCSpawnInfo spawnInfo) => spawnInfo.Player.InModBiome<Biomes.FrozenHellBiome>() ? (Main.raining ? 0.5f : 0.15f) : 0f;
     }
 
-    /// <summary>Wiki : Scaly Foot Snail.txt — escargot du Frozen Hell, défense 50 (appât 120).</summary>
+    /// <summary>Wiki: Scaly Foot Snail.txt — escargot du Frozen Hell, défense 50 (appât 120).</summary>
     public class ScalyFootSnail : WikiCritter
     {
         protected override int Clone => NPCID.Snail;
@@ -102,7 +102,7 @@ namespace CalamityFandom.Content.NPCs.Critters
         public override float SpawnChance(NPCSpawnInfo spawnInfo) => spawnInfo.Player.InModBiome<Biomes.FrozenHellBiome>() ? 0.15f : 0f;
     }
 
-    /// <summary>Wiki : Shimmer Skimmer.txt — gerris de l'Aether (appât 22).</summary>
+    /// <summary>Wiki: Shimmer Skimmer.txt — gerris de l'Aether (appât 22).</summary>
     public class ShimmerSkimmer : WikiCritter
     {
         protected override int Clone => NPCID.WaterStrider;
@@ -111,7 +111,7 @@ namespace CalamityFandom.Content.NPCs.Critters
     }
 
     /// <summary>
-    /// Wiki : Crocodile Herring.txt — poisson de l'Océan après Leviathan et Anahita (appât 20), lâche des Crocodile Scales.
+    /// Wiki: Crocodile Herring.txt — poisson de l'Océan après Leviathan et Anahita (appât 20), lâche des Crocodile Scales.
     /// [choix] Apparition 0,1 dans l'eau de l'Océan.
     /// </summary>
     public class CrocodileHerring : WikiCritter
@@ -125,7 +125,7 @@ namespace CalamityFandom.Content.NPCs.Critters
     }
 
     /// <summary>
-    /// Wiki : Minnows Prime.txt — poisson du Dungeon après le Moon Lord (appât 1, 500 PV), lâche Ectoplasm et Phantoplasm.
+    /// Wiki: Minnows Prime.txt — poisson du Dungeon après le Moon Lord (appât 1, 500 PV), lâche Ectoplasm et Phantoplasm.
     /// [choix] Apparition 0,05 dans l'eau du Dungeon.
     /// </summary>
     public class MinnowsPrime : WikiCritter
@@ -137,14 +137,14 @@ namespace CalamityFandom.Content.NPCs.Critters
         public override float SpawnChance(NPCSpawnInfo spawnInfo) => spawnInfo.Water && spawnInfo.Player.ZoneDungeon && NPC.downedMoonlord ? 0.05f : 0f;
     }
 
-    /// <summary>Wiki : Aerbunny.txt — lapin de l'Aether, le jour ; White String (2,5 %), pas d'argent.</summary>
+    /// <summary>Wiki: Aerbunny.txt — lapin de l'Aether, le jour ; White String (2,5 %), pas d'argent.</summary>
     public class Aerbunny : WikiCritter
     {
         protected override int Clone => NPCID.Bunny;
         protected override int Life => 5;
     }
 
-    /// <summary>Wiki : Aerwhale.txt — baleine du ciel de l'Aether, trop grande pour être attrapée : décor. [choix] Dérive lentement.</summary>
+    /// <summary>Wiki: Aerwhale.txt — baleine du ciel de l'Aether, trop grande pour être attrapée : décor. [choix] Dérive lentement.</summary>
     public class Aerwhale : WikiCritter
     {
         protected override int Clone => NPCID.Bunny;
@@ -170,7 +170,7 @@ namespace CalamityFandom.Content.NPCs.Critters
     }
 
     /// <summary>
-    /// Wiki : Barocrab.txt — crabe rare du fond de l'Océan, 2000 PV, 2 or ; Baroclaw (50 %) ; on peut l'attraper.
+    /// Wiki: Barocrab.txt — crabe rare du fond de l'Océan, 2000 PV, 2 or ; Baroclaw (50 %) ; on peut l'attraper.
     /// [choix] Apparition 0,005 sous l'eau de l'Océan ; la fin « Delicious Meat » n'est pas faite.
     /// </summary>
     public class Barocrab : WikiCritter
@@ -193,7 +193,7 @@ namespace CalamityFandom.Content.NPCs.Critters
         public override float SpawnChance(NPCSpawnInfo spawnInfo) => spawnInfo.Water && spawnInfo.Player.ZoneBeach && !spawnInfo.Player.Calamity().ZoneSulphur ? 0.005f : 0f;
     }
 
-    /// <summary>Wiki : Dust Mite.txt — minuscule créature des cavernes qui vole autour de la terre ; 1 cuivre. [choix] Apparition 0,05.</summary>
+    /// <summary>Wiki: Dust Mite.txt — minuscule créature des cavernes qui vole autour de la terre ; 1 cuivre. [choix] Apparition 0,05.</summary>
     public class DustMite : WikiCritter
     {
         protected override int Clone => NPCID.Firefly;
@@ -206,7 +206,7 @@ namespace CalamityFandom.Content.NPCs.Critters
     }
 
     /// <summary>
-    /// Wiki : Enchanted Jellyfish.txt — méduse du Sky Abyss ; en Death, sa mort lâche de l'Abyssal Jelly qui inflige Jellified
+    /// Wiki: Enchanted Jellyfish.txt — méduse du Sky Abyss ; en Death, sa mort lâche de l'Abyssal Jelly qui inflige Jellified
     /// (-10 défense, 10 s) à son tueur. [choix] Jellified = Broken Armor 10 s.
     /// </summary>
     public class EnchantedJellyfish : WikiCritter
@@ -226,7 +226,7 @@ namespace CalamityFandom.Content.NPCs.Critters
         }
     }
 
-    /// <summary>Wiki : Phyg.txt — cochon volant rare de l'Aether, s'envole quand on approche ; Bacon 1-3, Feather 1-2, 5-10 or.</summary>
+    /// <summary>Wiki: Phyg.txt — cochon volant rare de l'Aether, s'envole quand on approche ; Bacon 1-3, Feather 1-2, 5-10 or.</summary>
     public class Phyg : WikiCritter
     {
         protected override int Clone => NPCID.Bird;
@@ -234,7 +234,7 @@ namespace CalamityFandom.Content.NPCs.Critters
         protected override int Money => Item.buyPrice(gold: 7);
     }
 
-    /// <summary>Wiki : Weaverbug.txt — insecte du Sky Abyss qui marche sur les îles et s'envole quand un ennemi approche.</summary>
+    /// <summary>Wiki: Weaverbug.txt — insecte du Sky Abyss qui marche sur les îles et s'envole quand un ennemi approche.</summary>
     public class Weaverbug : WikiCritter
     {
         protected override int Clone => NPCID.Bird;

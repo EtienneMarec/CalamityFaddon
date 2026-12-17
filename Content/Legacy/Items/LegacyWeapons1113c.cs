@@ -1,4 +1,4 @@
-// Adapté de Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
+// Adapted from Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
 // SPDX-FileCopyrightText: Azafure, LLC
 // SPDX-FileCopyrightText: 2026 Etienne Marec (adaptation)
 // SPDX-License-Identifier: LicenseRef-Calamity
@@ -26,7 +26,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Potions
 {
     /// <summary>
-    /// Wiki : Tesla Potion.txt — aura électrique (celle du Tesla's Amulet de Calamity) : Electrified 3 s et Galvanic
+    /// Wiki: Tesla Potion.txt — aura électrique (celle du Tesla's Amulet de Calamity) : Electrified 3 s et Galvanic
     /// Corrosion 0,5 s aux ennemis touchés ; réduit la durée d'Electrified sur le joueur.
     /// </summary>
     public class TeslaPotion : LegacyBuffPotion
@@ -38,7 +38,7 @@ namespace CalamityFandom.Content.Legacy.Items.Potions
     }
 
     /// <summary>
-    /// Wiki : Yharim_s Stimulants.txt — +6 % de dégâts, +2 % de critique, +5 % de vitesse de minage, +100 % de recul des
+    /// Wiki: Yharim_s Stimulants.txt — +6 % de dégâts, +2 % de critique, +5 % de vitesse de minage, +100 % de recul des
     /// sbires, +15 % de vitesse de déplacement, +6 % de réduction des dégâts, +8 défense ; 30 minutes.
     /// </summary>
     public class YharimsStimulants : LegacyBuffPotion
@@ -93,7 +93,7 @@ namespace CalamityFandom.Content.Legacy.Buffs.Potions
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Magic
 {
     /// <summary>
-    /// Wiki : Divine Retribution.txt — cinq lances divines surgissent d'en dessous vers le curseur, traversent les blocs,
+    /// Wiki: Divine Retribution.txt — cinq lances divines surgissent d'en dessous vers le curseur, traversent les blocs,
     /// cherchent les ennemis (Holy Flames et Crush Depth 3 s) et reviennent vers le joueur si elles s'en éloignent trop.
     /// </summary>
     public class DivineRetribution : ModItem
@@ -146,7 +146,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Magic
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Rogue
 {
     /// <summary>
-    /// Wiki : Hell_s Sun.txt — boule qui défie la gravité et traverse les blocs (autant que la pile, 10 au plus), s'arrête,
+    /// Wiki: Hell_s Sun.txt — boule qui défie la gravité et traverse les blocs (autant que la pile, 10 au plus), s'arrête,
     /// puis lâche de petits soleils qui explosent (Holy Flames : 3 s par la boule, 2 s par les soleils) ; 20 coups au
     /// plus ; frappe furtive : soleils deux fois plus fréquents, boule qui dure et perce davantage ; clic droit : supprime
     /// toutes les boules.

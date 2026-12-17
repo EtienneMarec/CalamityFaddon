@@ -1,4 +1,4 @@
-// Adapté de Calamity Mod (version mensuelle de 2022, legacy_extract.py), © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
+// Adapted from Calamity Mod (monthly 2022 build, legacy_extract.py), © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
 // SPDX-FileCopyrightText: Azafure, LLC
 // SPDX-FileCopyrightText: 2026 Etienne Marec (adaptation)
 // SPDX-License-Identifier: LicenseRef-Calamity
@@ -14,7 +14,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Rogue
 {
     /// <summary>
-    /// Wiki : Alpha Virus.txt — cellule de peste géante à aura mortelle (dégâts à travers les blocs), qui se divise en 6
+    /// Wiki: Alpha Virus.txt — cellule de peste géante à aura mortelle (dégâts à travers les blocs), qui se divise en 6
     /// plague seekers ; frappe furtive : la cellule ralentit et accumule des seekers autour d'elle. Valeurs du wiki
     /// (242 dégâts, use 30, rareté 11, vente 24 or) ; recette du wiki (Epidemic Shredder, 5 Luminite Bar, 25 Plague Cell
     /// Canister) par WikiRecipes : le Bloodstone Core n'était que dans la recette du vieux code.

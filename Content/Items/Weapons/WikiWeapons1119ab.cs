@@ -20,7 +20,7 @@ using Dart = CalamityFandom.Content.Projectiles.WikiDarts.WikiDartProj;
 namespace CalamityFandom.Content.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki : Titan Tides.txt — tenue : une aura cosmique qui tourne autour du joueur, grandit (jusqu'à x3) et tourne plus
+    /// Wiki: Titan Tides.txt — tenue : une aura cosmique qui tourne autour du joueur, grandit (jusqu'à x3) et tourne plus
     /// vite (jusqu'à x5) ; ses dégâts montent aussi ; les ennemis touchés reçoivent une volée de lames de God Slayer ; Shred
     /// (10 %, 6 s) à partir de ~4,5 s. [choix] Pleine puissance en 6 s ; dégâts x1 à x3 ; 3 lames à 20 % par coup.
     /// </summary>
@@ -53,7 +53,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
 namespace CalamityFandom.Content.Items.Weapons.Rogue
 {
     /// <summary>
-    /// Wiki : Gearwork Shield.txt — clic droit : photo de l'état de tous les ennemis ; clic gauche : ils reviennent à la
+    /// Wiki: Gearwork Shield.txt — clic droit : photo de l'état de tous les ennemis ; clic gauche : ils reviennent à la
     /// photo (recharge 1 min) ; pendant la recharge, le bouclier se lance comme un boomerang, et chaque coup retire 1 s de
     /// recharge. Frappe furtive : les ennemis remis en arrière prennent 20 fois les dégâts de l'arme.
     /// [choix] La photo garde la position, la vitesse, les PV et les ai[] ; frappe furtive = la furtivité pleine au moment du
@@ -153,7 +153,7 @@ namespace CalamityFandom.Content.Items.Weapons.Rogue
 namespace CalamityFandom.Content.Items.Weapons.Typeless
 {
     /// <summary>
-    /// Wiki : Tyrant Shield.txt — tenu : le cadavre de Yharim devant le joueur ; un ennemi qui fonce dessus à l'horizontale
+    /// Wiki: Tyrant Shield.txt — tenu : le cadavre de Yharim devant le joueur ; un ennemi qui fonce dessus à l'horizontale
     /// prend 5980 dégâts (sans classe, avec les bonus de dégâts) ; un projectile qui arrive à l'horizontale est renvoyé,
     /// devient ami et fait 5980 dégâts ; après un renvoi, plus utilisable pendant 1 min. Les rayons ne sont pas renvoyés.
     /// [choix] « Rayon » = projectile immobile ou de plus de 64 px.
@@ -187,7 +187,7 @@ namespace CalamityFandom.Content.Items.Weapons.Typeless
 namespace CalamityFandom.Content.Items.Weapons.Ranged
 {
     /// <summary>
-    /// Wiki : The Ones Striker.txt — tire des chaînes de pièces (comme un Coin Gun), y compris des pièces que les Coin Guns
+    /// Wiki: The Ones Striker.txt — tire des chaînes de pièces (comme un Coin Gun), y compris des pièces que les Coin Guns
     /// ne prennent pas (Cosmilite Coin). Par pièce : cuivre 60 x3, argent 100 x4, or 180 x5, platine 260 x6, Cosmilite 380
     /// x8 ; Midas : argent 1 s, or 10 s, platine 100 s, Cosmilite 1000 s. [technique] Klepticoin et Miracle Coin n'existent
     /// pas encore. [choix] Les pièces d'une chaîne se suivent à 0,05 s d'écart ; dégâts de distance.
@@ -256,7 +256,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
 namespace CalamityFandom.Content.Items.Ammo
 {
     /// <summary>
-    /// Wiki : Cosmilite Coin.txt — pièce qui vaut 100 Platinum Coins ; munition de The Ones Striker seulement (la page le dit
+    /// Wiki: Cosmilite Coin.txt — pièce qui vaut 100 Platinum Coins ; munition de The Ones Striker seulement (la page le dit
     /// avec l'addon Tales of the Aquatic, traité comme le reste du wiki). [choix] Pas d'échange automatique avec les pièces
     /// de platine (la recette du wiki suffit).
     /// </summary>
@@ -279,7 +279,7 @@ namespace CalamityFandom.Content.Items.Ammo
 
 namespace CalamityFandom.Content.Items.Potions
 {
-    /// <summary>Wiki : Esseric Skin Potion.txt — Esseric Skin 8 min : +30 défense ; rareté « C1 » → 0.</summary>
+    /// <summary>Wiki: Esseric Skin Potion.txt — Esseric Skin 8 min : +30 défense ; rareté « C1 » → 0.</summary>
     public class EssericSkinPotion : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 20;
@@ -322,7 +322,7 @@ namespace CalamityFandom.Content.Items.Materials
         }
     }
 
-    /// <summary>Wiki : Lunar Flah.txt — obtenue en fabriquant avec la Meld Flah ; « No value ».</summary>
+    /// <summary>Wiki: Lunar Flah.txt — obtenue en fabriquant avec la Meld Flah ; « No value ».</summary>
     public class LunarFlah : WikiPlainItem
     {
         protected override int Rarity => ItemRarityID.Red;
@@ -330,7 +330,7 @@ namespace CalamityFandom.Content.Items.Materials
     }
 
     /// <summary>
-    /// Wiki : Merge Flah.txt — obtenue avec la Cosmic Flah ; jetée dans la lave avec un Energy Core, un Yharon Soul Fragment,
+    /// Wiki: Merge Flah.txt — obtenue avec la Cosmic Flah ; jetée dans la lave avec un Energy Core, un Yharon Soul Fragment,
     /// une Alloy Bar et une Meld Bar, elle donne une Desolate Flah (DesolateFlahLava, lot BD).
     /// </summary>
     public class MergeFlah : WikiPlainItem
@@ -340,7 +340,7 @@ namespace CalamityFandom.Content.Items.Materials
     }
 
     /// <summary>
-    /// Wiki : Uncharged Flahium.txt — après 60 minutes de jeu sans servir, devient une Flahium Bar. [choix] 60 minutes de
+    /// Wiki: Uncharged Flahium.txt — après 60 minutes de jeu sans servir, devient une Flahium Bar. [choix] 60 minutes de
     /// jeu = 60 s réelles, comptées dans l'inventaire ; tout le paquet se transforme d'un coup.
     /// </summary>
     public class UnchargedFlahium : WikiPlainItem
@@ -364,7 +364,7 @@ namespace CalamityFandom.Content.Items.Materials
     }
 
     /// <summary>
-    /// Wiki : Soul Container.txt — sert à garder l'âme d'un élémentaire et à l'emporter dans un autre monde.
+    /// Wiki: Soul Container.txt — sert à garder l'âme d'un élémentaire et à l'emporter dans un autre monde.
     /// [technique] Les âmes d'élémentaires n'existent pas encore : aucun effet.
     /// </summary>
     public class SoulContainer : WikiPlainItem

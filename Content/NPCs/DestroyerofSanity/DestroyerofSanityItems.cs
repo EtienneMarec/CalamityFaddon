@@ -17,7 +17,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki : Bleeding Influx.txt — chaque coup lance une épée rouge qui cherche l'ennemi le plus proche ; au contact d'un
+    /// Wiki: Bleeding Influx.txt — chaque coup lance une épée rouge qui cherche l'ennemi le plus proche ; au contact d'un
     /// ennemi ou d'un tir ennemi, jusqu'à six dents se téléportent et plongent dans trois ennemis proches (la cible d'abord,
     /// 85 % des dégâts), 25 % de Hemorrhaging 2,5 s.
     /// </summary>
@@ -46,7 +46,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
 namespace CalamityFandom.Content.Items.Weapons.Ranged
 {
     /// <summary>
-    /// Wiki : Draftogen.txt — chaque tir pompe une bouffée de gaz vert qui grossit et reste 20 s (Suffocation) ; clic droit :
+    /// Wiki: Draftogen.txt — chaque tir pompe une bouffée de gaz vert qui grossit et reste 20 s (Suffocation) ; clic droit :
     /// une étincelle (75 %, Hellfire). Un tir de feu du joueur qui touche le gaz le fait exploser, avec tout le gaz voisin.
     /// [choix] Explosion à 300 % des dégâts de l'arme, 120 px ; « tirs de feu » = l'étincelle et les projectiles qui infligent
     /// du feu connus (flèches de feu, Flamethrower...) ; 12 bouffées au plus.
@@ -94,7 +94,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
 namespace CalamityFandom.Content.Items.Weapons.Magic
 {
     /// <summary>
-    /// Wiki : Fleshly Megaphone.txt — un « A » qui rebondit sur les blocs, perce 10 fois, dure un moment, ralentit de 5 % à
+    /// Wiki: Fleshly Megaphone.txt — un « A » qui rebondit sur les blocs, perce 10 fois, dure un moment, ralentit de 5 % à
     /// chaque ennemi et inflige Irritated (l'ennemi reçoit et inflige 50 % de dégâts en plus) ; deux fois moins
     /// d'invulnérabilité. [choix] Irritated 3 s (infobox) ; 2 s de vie.
     /// </summary>
@@ -126,7 +126,7 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
 namespace CalamityFandom.Content.Items.Weapons.Summon
 {
     /// <summary>
-    /// Wiki : Neural Whipper-Snapper.txt — fouet : 25 de marque ; un sbire qui frappe l'ennemi marqué lui retire 3 défense et
+    /// Wiki: Neural Whipper-Snapper.txt — fouet : 25 de marque ; un sbire qui frappe l'ennemi marqué lui retire 3 défense et
     /// déclenche un choc à 175 % du coup, 5 fois avant de remettre la marque ; le fouet sur un ennemi à 0 défense ou moins
     /// rend 10 PV ; chaque coup du fouet remplit l'excitation (150 au plus), qui donne Manic Seeker (+70 % de vitesse de fouet,
     /// 13 s) et se vide.
@@ -147,7 +147,7 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
 namespace CalamityFandom.Content.Items.Weapons.Rogue
 {
     /// <summary>
-    /// Wiki : Hemorr-Rang.txt — boomerang : un ennemi touché est marqué ; le boomerang fonce souvent sur lui (150 %) et
+    /// Wiki: Hemorr-Rang.txt — boomerang : un ennemi touché est marqué ; le boomerang fonce souvent sur lui (150 %) et
     /// arrache une pointe à chaque coup, qui reste plantée (50 % par seconde) ; sans pointe, il revient. Frappe furtive : 3
     /// boomerangs de plus tournent autour du premier et tous sont surchargés 10 s (plus rapides, ne perdent pas de pointes),
     /// puis les trois partent un moment avant de foncer sur l'ennemi marqué.

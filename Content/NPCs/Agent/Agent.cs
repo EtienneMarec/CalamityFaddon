@@ -15,7 +15,7 @@ using Terraria.Utilities;
 namespace CalamityFandom.Content.NPCs.Agent
 {
     /// <summary>
-    /// Wiki : Agent.txt — marchand qui vient une nuit près de The Codebreaker (avec le Long Ranged Sensor Array) : 5 % de
+    /// Wiki: Agent.txt — marchand qui vient une nuit près de The Codebreaker (avec le Long Ranged Sensor Array) : 5 % de
     /// chances chaque nuit à 20 h (10 % pendant une Blood Moon, aucune pendant un autre événement), repart à 2 h. Ce n'est
     /// pas un PNJ de la ville. « Receive Items » : le meilleur harpon de la progression et un autre objet de la liste.
     /// [choix] Une fois par visite et par joueur ; se défend avec un javelot (dégâts selon le harpon du moment) ; image

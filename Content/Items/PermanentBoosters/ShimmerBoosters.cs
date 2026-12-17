@@ -38,7 +38,7 @@ namespace CalamityFandom.Content.Items.PermanentBoosters
     }
 
     /// <summary>
-    /// Wiki : Coco's Feather.txt — « Permanently increases the duration of Adrenaline Mode by 0.5 seconds » ; Shimmer de
+    /// Wiki: Coco's Feather.txt — « Permanently increases the duration of Adrenaline Mode by 0.5 seconds » ; Shimmer de
     /// l'Electrolyte Gel Pack, de la Starlight Fuel Cell ou de l'Ectoheart (WikiRecipes). Rareté -12 (Expert), sans valeur.
     /// [choix] Une seule fois par joueur.
     /// </summary>
@@ -49,7 +49,7 @@ namespace CalamityFandom.Content.Items.PermanentBoosters
     }
 
     /// <summary>
-    /// Wiki : Ha-pu Fruit.txt — « Permanently increases Rage Mode damage by 5% » ; Shimmer de la Mushroom Plasma Root, de
+    /// Wiki: Ha-pu Fruit.txt — « Permanently increases Rage Mode damage by 5% » ; Shimmer de la Mushroom Plasma Root, de
     /// l'Infernal Blood ou du Red Lightning Container (WikiRecipes). Rareté -12 (Expert), sans valeur.
     /// [choix] Une seule fois par joueur.
     /// </summary>

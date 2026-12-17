@@ -10,7 +10,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.PermanentBoosters
 {
     /// <summary>
-    /// Wiki : JOOZ.txt — Adrénaline qui se charge 10 % plus vite ; en combat de boss, les coups ne font perdre que la moitié
+    /// Wiki: JOOZ.txt — Adrénaline qui se charge 10 % plus vite ; en combat de boss, les coups ne font perdre que la moitié
     /// de l'Adrénaline qu'ils retireraient.
     /// </summary>
     public class JOOZ : WikiBooster
@@ -19,14 +19,14 @@ namespace CalamityFandom.Content.Items.PermanentBoosters
         protected override int SellCopper => 300000;
     }
 
-    /// <summary>Wiki : SAUS.txt — +10 % de dégâts, pour toujours.</summary>
+    /// <summary>Wiki: SAUS.txt — +10 % de dégâts, pour toujours.</summary>
     public class SAUS : WikiBooster
     {
         protected override int Rarity => ItemRarityID.Red;
         protected override int SellCopper => 1000000;
     }
 
-    /// <summary>Wiki : Potato Cat.txt — +45 % de dégâts du mode Rage, pour toujours (rareté « a » → 0).</summary>
+    /// <summary>Wiki: Potato Cat.txt — +45 % de dégâts du mode Rage, pour toujours (rareté « a » → 0).</summary>
     public class PotatoCat : WikiBooster
     {
         protected override int Rarity => ItemRarityID.White;
@@ -34,7 +34,7 @@ namespace CalamityFandom.Content.Items.PermanentBoosters
     }
 
     /// <summary>
-    /// Wiki : YashBrowns.txt — Rage +2 s, dégâts du mode Adrénaline +25 %, réduction des dégâts de l'Adrénaline pleine +7 %.
+    /// Wiki: YashBrowns.txt — Rage +2 s, dégâts du mode Adrénaline +25 %, réduction des dégâts de l'Adrénaline pleine +7 %.
     /// Endurance +250 : Stamina Meter (`Common/Stamina/`, 30/11).
     /// </summary>
     public class YashBrowns : WikiBooster
@@ -43,14 +43,14 @@ namespace CalamityFandom.Content.Items.PermanentBoosters
         protected override int SellCopper => 300000;
     }
 
-    /// <summary>Wiki : Adrenaline of the Gods.txt — dégâts du mode Adrénaline +45 %, réduction des dégâts de l'Adrénaline pleine +15 %.</summary>
+    /// <summary>Wiki: Adrenaline of the Gods.txt — dégâts du mode Adrénaline +45 %, réduction des dégâts de l'Adrénaline pleine +15 %.</summary>
     public class AdrenalineoftheGods : WikiBooster
     {
         protected override int Rarity => ModContent.RarityType<BurnishedAuric>();
         protected override int SellCopper => 0;
     }
 
-    /// <summary>Wiki : Rage of the Cosmos.txt — mode Rage +3 s.</summary>
+    /// <summary>Wiki: Rage of the Cosmos.txt — mode Rage +3 s.</summary>
     public class RageoftheCosmos : WikiBooster
     {
         protected override int Rarity => ModContent.RarityType<CosmicPurple>();
@@ -129,7 +129,7 @@ namespace CalamityFandom.Content.Items.PermanentBoosters
 
 namespace CalamityFandom.Content.Items.Potions
 {
-    /// <summary>Wiki : Active Healing Potion.txt — soigne 600 PV ; Potion Sickness 40 s.</summary>
+    /// <summary>Wiki: Active Healing Potion.txt — soigne 600 PV ; Potion Sickness 40 s.</summary>
     public class ActiveHealingPotion : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 30;
@@ -174,7 +174,7 @@ namespace CalamityFandom.Content.Items.Potions
         }
     }
 
-    /// <summary>Wiki : Cobalt Skin Potion.txt — Cobalt Skin 8 min : +14 défense.</summary>
+    /// <summary>Wiki: Cobalt Skin Potion.txt — Cobalt Skin 8 min : +14 défense.</summary>
     public class CobaltSkinPotion : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 20;
@@ -197,7 +197,7 @@ namespace CalamityFandom.Content.Items.Potions
     }
 
     /// <summary>
-    /// Wiki : Sugars of Calamity.txt — Calamitous Euphoria 10 min (+30 % de vitesse, +50 % de dégâts, -30 % de critique,
+    /// Wiki: Sugars of Calamity.txt — Calamitous Euphoria 10 min (+30 % de vitesse, +50 % de dégâts, -30 % de critique,
     /// -10 défense) ; à la fin : Calamitous Dysphoria 45 min (-10 % de vitesse, -20 % de dégâts, -20 % de critique, -40 % de
     /// vitesse de minage, -10 défense). Plus de 2 prises d'affilée (pendant l'Euphoria ou la Dysphoria) : Calamitous Anxiety
     /// 20 min (+15 % de vitesse, +5 défense, -50 % de dégâts, -90 % de critique). En reprendre retire la Dysphoria, qui revient

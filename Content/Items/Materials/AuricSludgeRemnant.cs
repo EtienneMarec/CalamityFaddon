@@ -4,7 +4,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Materials
 {
     /// <summary>
-    /// Wiki : Auric Sludge Remnant.txt — matériau lâché par Goozma (24-32, 30-40 en Expert ; infobox de Goozma, ajouté
+    /// Wiki: Auric Sludge Remnant.txt — matériau lâché par Goozma (24-32, 30-40 en Expert ; infobox de Goozma, ajouté
     /// par WikiLoot). Sert à la Shadowspec Bar, aux Writings of the Creator, et devient une Quark-Gluon Sludge au Shimmer
     /// (recettes du wiki). La page d'origine ne contenait que « meow » : infobox réécrite (docs/decisions.md, « Goozma »).
     /// Sprite provisoire (Quark-Gluon Sludge recolorée en or) : docs/SPRITES.md.

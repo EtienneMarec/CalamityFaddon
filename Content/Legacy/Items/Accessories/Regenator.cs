@@ -1,4 +1,4 @@
-// Adapté de Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
+// Adapted from Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
 // SPDX-FileCopyrightText: Azafure, LLC
 // SPDX-FileCopyrightText: 2026 Etienne Marec (adaptation)
 // SPDX-License-Identifier: LicenseRef-Calamity
@@ -9,7 +9,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Accessories
 {
     /// <summary>
-    /// Wiki : Regenator.txt — covering retiré de Calamity : vie max divisée par deux, régénération bien plus forte.
+    /// Wiki: Regenator.txt — covering retiré de Calamity : vie max divisée par deux, régénération bien plus forte.
     /// L'effet a disparu du CalamityPlayer actuel : repris ici tel qu'en 2.0.1.005 (vie max x0,5, lifeRegen +12,
     /// lifeRegenTime +6). Défense 10, rareté 7, vente 9 or 60 argent (infobox). Lâché par Calamitas (wiki).
     /// </summary>

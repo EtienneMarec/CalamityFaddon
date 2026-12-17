@@ -45,7 +45,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1130
     }
 
     /// <summary>
-    /// Wiki : Slimy Wisdom Tooth.txt — +25 % de dégâts de spy, +50 de pénétration d'armure ; une frappe furtive lance 4 dents
+    /// Wiki: Slimy Wisdom Tooth.txt — +25 % de dégâts de spy, +50 de pénétration d'armure ; une frappe furtive lance 4 dents
     /// de sagesse (150 % des dégâts de l'arme) qui infligent Infectious Breaks 6 s (dégâts sur la durée x2, +15 % de dégâts
     /// subis) et Exo Annihilate 2 s, et rendent 25 % de leurs dégâts (120 PV au plus).
     /// </summary>
@@ -62,7 +62,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1130
         }
     }
 
-    /// <summary>Wiki : Yharim_s Curse.txt — 90 % de dégâts subis en plus, 20 % de dégâts infligés en plus.</summary>
+    /// <summary>Wiki: Yharim_s Curse.txt — 90 % de dégâts subis en plus, 20 % de dégâts infligés en plus.</summary>
     public class YharimsCurse : Covering1130
     {
         protected override int Rarity => ModContent.RarityType<BurnishedAuric>();
@@ -76,7 +76,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1130
     }
 
     /// <summary>
-    /// Wiki : Calamitous Soul Artifact.txt — les quatre soul artifacts réunis : +20 % de vitesse de mêlée, +35 % de vitesse
+    /// Wiki: Calamitous Soul Artifact.txt — les quatre soul artifacts réunis : +20 % de vitesse de mêlée, +35 % de vitesse
     /// des tirs à distance, +45 % de dégâts de spy, +8 sbires, -75 % de mana ; un emplacement de sbire de plus par sbire qui
     /// en prend 2 ou plus ; dégâts en hausse près des ennemis (à partir de 40 blocs, jusqu'à 700 %) ; un ennemi tué laisse un
     /// Brimstone Heart (explose en 10 s : 6666 dégâts ; arrête 3 projectiles ; le toucher rend 10 PV).
@@ -102,7 +102,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1130
     }
 
     /// <summary>
-    /// Wiki : Catarachedrae.txt — +5 % de réduction des dégâts ; aura de 3 blocs autour du curseur : -5 défense aux ennemis
+    /// Wiki: Catarachedrae.txt — +5 % de réduction des dégâts ; aura de 3 blocs autour du curseur : -5 défense aux ennemis
     /// dedans ; cliquer sur un ennemi lui fait 1 dégât (sans classe, traverse 3 ennemis, recul) et 1 s d'Hemophilia de plus
     /// (10 s au plus, 3 ennemis par joueur, 3 clics par seconde et par ennemi) ; le joueur gagne autant de défense que les
     /// ennemis en perdent. Lâchée (1 %) par les ennemis de la Blood Moon après le Hive Mind ou les Perforators, en
@@ -127,7 +127,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1130
     }
 
     /// <summary>
-    /// Wiki : Drained Catarachedrae.txt — aura de 4 blocs autour du curseur ; chaque clic (30 par seconde au plus) fait 12
+    /// Wiki: Drained Catarachedrae.txt — aura de 4 blocs autour du curseur ; chaque clic (30 par seconde au plus) fait 12
     /// dégâts sans type (avec le bonus de la meilleure classe) à chaque ennemi dedans et Slow 2 s. Le Shimmer ne la change pas.
     /// </summary>
     public class DrainedCatarachedrae : Covering1130
@@ -139,7 +139,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1130
     }
 
     /// <summary>
-    /// Wiki : Sanguined Catarachedrae.txt — un ennemi touché saigne 4 s (6 dégâts par seconde, 5 fois au plus) ; au 6e coup,
+    /// Wiki: Sanguined Catarachedrae.txt — un ennemi touché saigne 4 s (6 dégâts par seconde, 5 fois au plus) ; au 6e coup,
     /// explosion de sang de 2 blocs (50 dégâts, 80 en vraie mêlée, 20 par un sbire, bonus de la meilleure classe), Slow et
     /// Obstructed 5 s. Le saignement n'est pas un debuff (il touche même les ennemis immunisés). Source : la Sanguine
     /// Shimmer (Common/Shimmer/SanguineShimmer.cs).
@@ -153,7 +153,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1130
     }
 
     /// <summary>
-    /// Wiki : Eternal Pillow.txt — Xun'Bakyr, élémentale nécron : son aura Phaerakh baisse la défense des ennemis proches ;
+    /// Wiki: Eternal Pillow.txt — Xun'Bakyr, élémentale nécron : son aura Phaerakh baisse la défense des ennemis proches ;
     /// immunité au recul ; elle tire des orbes qui soignent le joueur. Pêchée dans la Sulphurous Sea après Providence (TODO).
     /// [choix] Aura de 20 blocs (-5 défense, comme la Catarachedrae), un orbe de 5 PV toutes les 3 s.
     /// </summary>
@@ -170,7 +170,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1130
     }
 
     /// <summary>
-    /// Wiki : Nameless Rat.txt — Ash, élémentale de phase : donne un dash de phase (1 s sans aucun dégât subi) et taillade les
+    /// Wiki: Nameless Rat.txt — Ash, élémentale de phase : donne un dash de phase (1 s sans aucun dégât subi) et taillade les
     /// ennemis en les étourdissant 0,5 s. Lâché parfois en frappant un ennemi à IA de « fighter » après Golem.
     /// [choix] Dash du Tabi (double appui), invincible 1 s après son départ ; Ash fonce sur un ennemi toutes les 2 s
     /// (100 dégâts d'invocation) ; chute : 1 sur 1000 par coup.
@@ -190,7 +190,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1130
     }
 
     /// <summary>
-    /// Wiki : Silver Heart.txt — Eleanor, élémentale d'agonie : toutes les 15 s elle absorbe les debuffs d'un ennemi ; pour
+    /// Wiki: Silver Heart.txt — Eleanor, élémentale d'agonie : toutes les 15 s elle absorbe les debuffs d'un ennemi ; pour
     /// chacun, un bonus au hasard pendant 20 s (régénération +6, réduction des dégâts +3 %, +15 dégâts, +4 % de dégâts, +2 %
     /// de critique, +10 % de dégâts critiques), différent de ceux déjà actifs. 0,1 % de chances en ramassant une âme ou
     /// une essence (pas celles qu'un joueur a lâchées). [choix] « Defense Reduction by 3% » lu comme +3 % de réduction des
@@ -205,7 +205,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1130
     }
 
     /// <summary>
-    /// Wiki : Quantum Flahium Transcendental Device.txt — +40 % de dégâts magiques, +15 % de critique magique (infobulle ; le
+    /// Wiki: Quantum Flahium Transcendental Device.txt — +40 % de dégâts magiques, +15 % de critique magique (infobulle ; le
     /// texte dit 20), -35 % de mana, +250 mana ; ramassage des étoiles de loin ; régénération de mana plus forte quand la vie
     /// baisse ; potions de mana automatiques si l'objet est visible ; Mana Burn à la place du Mana Sickness (Chaos Stone de
     /// Calamity). [choix] Les coups magiques infligent Flahmes 3 s (debuff de l'infobox).
@@ -231,7 +231,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1130
     }
 
     /// <summary>
-    /// Wiki : Thrower_s Gauntlet.txt — +30 % de vitesse et de dégâts de mêlée, +25 % de critique de mêlée, +100 % de dégâts
+    /// Wiki: Thrower_s Gauntlet.txt — +30 % de vitesse et de dégâts de mêlée, +25 % de critique de mêlée, +100 % de dégâts
     /// de vraie mêlée, recul de mêlée, immunité temporaire à la lave, effets du Yoyo Bag ; les coups de mêlée infligent
     /// Demon Flames, On Fire!, Frostburn et Holy Flames 5 s. [technique] Yoyos : ceux du Yoyo Bag (2 yoyos, un contrepoids,
     /// portée de la Yoyo String), pas 3 yoyos, 5 contrepoids et une portée x4.
@@ -893,7 +893,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1130
 namespace CalamityFandom.Content.Buffs
 {
     /// <summary>
-    /// Wiki : Slimy Wisdom Tooth.txt (debuff Infectious Breaks) — les dégâts sur la durée font deux fois plus mal, +15 % de
+    /// Wiki: Slimy Wisdom Tooth.txt (debuff Infectious Breaks) — les dégâts sur la durée font deux fois plus mal, +15 % de
     /// dégâts subis. [technique] Icône : celle de Rabies (pas d'image sur le wiki).
     /// </summary>
     public class InfectiousBreaks : WikiDebuff
@@ -916,7 +916,7 @@ namespace CalamityFandom.Content.Buffs
         }
     }
 
-    /// <summary>Wiki : Slimy Wisdom Tooth.txt (debuff Exo Annihilate, « Your existence is quickly fading »). [choix] -100 PV/s.</summary>
+    /// <summary>Wiki: Slimy Wisdom Tooth.txt (debuff Exo Annihilate, « Your existence is quickly fading »). [choix] -100 PV/s.</summary>
     public class ExoAnnihilate : WikiDebuff
     {
         protected override int PlayerLoss => 100;

@@ -1,4 +1,4 @@
-// Adapté de Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
+// Adapted from Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
 // SPDX-FileCopyrightText: Azafure, LLC
 // SPDX-FileCopyrightText: 2026 Etienne Marec (adaptation)
 // SPDX-License-Identifier: LicenseRef-Calamity
@@ -21,7 +21,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Weapons.DraedonsArsenal
 {
     /// <summary>
-    /// Wiki : Gauss Dagger.txt — dague électrique (charge) : frapper deux fois le même ennemi l'enveloppe d'un flux magnétique
+    /// Wiki: Gauss Dagger.txt — dague électrique (charge) : frapper deux fois le même ennemi l'enveloppe d'un flux magnétique
     /// (GaussFlux de Calamity). [technique] Le compteur de flux de Calamity n'existe plus : remplacé par GaussFluxCounter.
     /// </summary>
     public class GaussDagger : ModItem
@@ -78,7 +78,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.DraedonsArsenal
     }
 
     /// <summary>
-    /// Wiki : Gauss Pistol.txt — pistolet magique (charge) : un tir chargé d'une demi-seconde, très rapide et au recul énorme.
+    /// Wiki: Gauss Pistol.txt — pistolet magique (charge) : un tir chargé d'une demi-seconde, très rapide et au recul énorme.
     /// </summary>
     public class GaussPistol : ModItem
     {
@@ -111,7 +111,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.DraedonsArsenal
 
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Ranged
 {
-    /// <summary>Wiki : Magna Striker.txt — rafales d'éclats d'opale (75 % des dégâts) et de frappes magna, au hasard.</summary>
+    /// <summary>Wiki: Magna Striker.txt — rafales d'éclats d'opale (75 % des dégâts) et de frappes magna, au hasard.</summary>
     public class MagnaStriker : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;

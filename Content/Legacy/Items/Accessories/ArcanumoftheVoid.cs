@@ -12,7 +12,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Accessories
 {
     /// <summary>
-    /// Wiki : Arcanum of the Void.txt — covering Expert du sac du Ceaseless Void : une barrière du vide entoure le joueur
+    /// Wiki: Arcanum of the Void.txt — covering Expert du sac du Ceaseless Void : une barrière du vide entoure le joueur
     /// et bloque un coup ; elle se brise alors en une explosion et libère des énergies sombres à tête chercheuse (4 s,
     /// ~200 DPS au total). 90 s de recharge partagée avec les autres esquives (recharge GlobalDodge de Calamity). Sac du Ceaseless Void : ajouté à la page Treasure Bag de notre wiki.
     /// [choix] Chiffres : explosion 200 dégâts sur 160 px ; 4 énergies de 25 dégâts qui touchent toutes les 0,5 s

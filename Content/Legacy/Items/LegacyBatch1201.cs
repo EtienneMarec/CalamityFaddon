@@ -1,4 +1,4 @@
-// Adapté de Calamity Mod (objets retirés avant 2.0.1.005), © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
+// Adapted from Calamity Mod (items removed before 2.0.1.005), © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
 // SPDX-FileCopyrightText: Azafure, LLC
 // SPDX-FileCopyrightText: 2026 Etienne Marec (adaptation)
 // SPDX-License-Identifier: LicenseRef-Calamity
@@ -26,7 +26,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Ranged
 {
     /// <summary>
-    /// Wiki : Aeries.txt — fusil automatique (amélioration du Cursed Capper) : avec des Musket Balls, des shockblast rounds
+    /// Wiki: Aeries.txt — fusil automatique (amélioration du Cursed Capper) : avec des Musket Balls, des shockblast rounds
     /// (projectile de Calamity, deux coups, vol de vie de 5 %). Valeurs du wiki.
     /// </summary>
     public class Aeries : ModItem
@@ -62,7 +62,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Ranged
     }
 
     /// <summary>
-    /// Wiki : Skullmasher.txt — 4 balles très rapides en éventail (AMRShot de Calamity) qui, sur un ennemi, en appellent
+    /// Wiki: Skullmasher.txt — 4 balles très rapides en éventail (AMRShot de Calamity) qui, sur un ennemi, en appellent
     /// d'autres ; Marked 10 s (infobox). Lâché par The Devourer of Gods en Malice Mode (Malice n'existe pas dans Calamity
     /// 2.2.2 : recette du wiki seulement, s'il y en a).
     /// </summary>
@@ -122,7 +122,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Ranged
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki : Ancient Crusher.txt — chaque coup fait sortir des pointes fossiles là où l'ennemi a été touché ; les pointes d'un
+    /// Wiki: Ancient Crusher.txt — chaque coup fait sortir des pointes fossiles là où l'ennemi a été touché ; les pointes d'un
     /// coup critique font 50 % des dégâts.
     /// </summary>
     public class AncientCrusher : ModItem
@@ -154,7 +154,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
     }
 
     /// <summary>
-    /// Wiki : Crimsaber.txt — un coup inflige Ichor 1 s et fait pleuvoir du ciel des jets d'ichor vers le curseur (Ichor 10 s,
+    /// Wiki: Crimsaber.txt — un coup inflige Ichor 1 s et fait pleuvoir du ciel des jets d'ichor vers le curseur (Ichor 10 s,
     /// traversent 5 ennemis, pas les blocs). Code de 2019-04 : 4 jets (Golden Shower du jeu) ; valeurs du wiki.
     /// </summary>
     public class Crimsaber : ModItem
@@ -214,7 +214,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
         }
     }
 
-    /// <summary>Wiki : Heart Rapier.txt — lance (IA de lance de Calamity) qui soigne de 5 PV à chaque ennemi touché.</summary>
+    /// <summary>Wiki: Heart Rapier.txt — lance (IA de lance de Calamity) qui soigne de 5 PV à chaque ennemi touché.</summary>
     public class HeartRapier : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;
@@ -243,7 +243,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
 
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Magic
 {
-    /// <summary>Wiki : Demonic Pitchfork.txt — baguette qui tire une fourche démoniaque qui traverse 2 ennemis.</summary>
+    /// <summary>Wiki: Demonic Pitchfork.txt — baguette qui tire une fourche démoniaque qui traverse 2 ennemis.</summary>
     public class DemonicPitchfork : ModItem
     {
         public override void SetStaticDefaults()
@@ -278,7 +278,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Magic
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Rogue
 {
     /// <summary>
-    /// Wiki : Shroomerang.txt — boomerang lent à longue portée qui traverse tout ; frappe furtive : Mushy 12 s au joueur quand
+    /// Wiki: Shroomerang.txt — boomerang lent à longue portée qui traverse tout ; frappe furtive : Mushy 12 s au joueur quand
     /// il touche, et des spores qui cherchent (ShroomerangSpore de Calamity). Lâché par Crabulon (WikiLoot).
     /// </summary>
     public class Shroomerang : ModItem

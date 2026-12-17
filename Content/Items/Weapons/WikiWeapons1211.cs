@@ -20,7 +20,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Weapons.Ranged
 {
     /// <summary>
-    /// Wiki : AAMG _Disperse_.txt — mitrailleuse antiaérienne : croix de tungstène rapides qui traversent les blocs,
+    /// Wiki: AAMG _Disperse_.txt — mitrailleuse antiaérienne : croix de tungstène rapides qui traversent les blocs,
     /// +150 % de dégâts aux cibles qui ne touchent pas un bloc solide, Eradication 5 s. [choix] Sans munitions (la page n'en
     /// donne pas), légère dispersion, son une fois sur trois (un tir par image).
     /// </summary>
@@ -62,7 +62,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
     }
 
     /// <summary>
-    /// Wiki : OPFT _Sublimate_.txt — lance-flammes à ozone : long rayon qui traverse 8 blocs ou ennemis, Eradication 5 s.
+    /// Wiki: OPFT _Sublimate_.txt — lance-flammes à ozone : long rayon qui traverse 8 blocs ou ennemis, Eradication 5 s.
     /// Clic droit : Cyanocharged 10 s (autre image, contour et yeux verts) : rayon qui traverse tout, 500 % des dégâts, plus
     /// dur à orienter vers le haut et le bas ; Cyanocharge Cooldown 1 min. [choix] Consomme du gel (lance-flammes) ; le
     /// temps de recharge commence à la fin de la charge ; « plus dur à orienter » = la visée tourne lentement (0,035 rad par
@@ -182,7 +182,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
 namespace CalamityFandom.Content.Items.Weapons.Magic
 {
     /// <summary>
-    /// Wiki : HPST _Malign_.txt — tome de sort chauffé : tenu, un anneau autour du joueur blesse au contact (1600) et donne
+    /// Wiki: HPST _Malign_.txt — tome de sort chauffé : tenu, un anneau autour du joueur blesse au contact (1600) et donne
     /// Malicious Ring aux joueurs dedans (régénération et dégâts magiques doublés) ; utilisé, un anneau autour du curseur
     /// tire des éclairs à tête chercheuse (400, Eradication 5 s). [choix] Anneaux à la taille des GIF du wiki ; l'anneau du
     /// curseur dure jusqu'à l'utilisation suivante (2 s) et tire un éclair toutes les 20 images vers l'ennemi le plus
@@ -233,7 +233,7 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
 
 namespace CalamityFandom.Content.Buffs
 {
-    /// <summary>Wiki : HPST _Malign_.txt (buff Malicious Ring, sans page) — régénération et dégâts magiques doublés.</summary>
+    /// <summary>Wiki: HPST _Malign_.txt (buff Malicious Ring, sans page) — régénération et dégâts magiques doublés.</summary>
     public class MaliciousRing : ModBuff
     {
         public override void SetStaticDefaults()
@@ -249,7 +249,7 @@ namespace CalamityFandom.Content.Buffs
         }
     }
 
-    /// <summary>Wiki : OPFT _Sublimate_.txt (buff Cyanocharged, sans page) — 10 s.</summary>
+    /// <summary>Wiki: OPFT _Sublimate_.txt (buff Cyanocharged, sans page) — 10 s.</summary>
     public class Cyanocharged : ModBuff
     {
         public const int Duration = 600;
@@ -257,7 +257,7 @@ namespace CalamityFandom.Content.Buffs
         public override void SetStaticDefaults() => Main.buffNoSave[Type] = true;
     }
 
-    /// <summary>Wiki : OPFT _Sublimate_.txt (debuff Cyanocharge Cooldown, sans page) — 1 min sans Cyanocharge.</summary>
+    /// <summary>Wiki: OPFT _Sublimate_.txt (debuff Cyanocharge Cooldown, sans page) — 1 min sans Cyanocharge.</summary>
     public class CyanochargeCooldown : ModBuff
     {
         public const int Duration = 3600;

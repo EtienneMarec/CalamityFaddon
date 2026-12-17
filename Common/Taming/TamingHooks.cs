@@ -18,24 +18,24 @@ using Terraria.ModLoader.IO;
 
 namespace CalamityFandom.Common.Taming
 {
-    /// <summary>Projectiles des méthodes (Taming) : comptés une seule fois, sans blesser le boss.</summary>
+    /// <summary>Projectiles of the (Taming) methods: counted only once, without hurting the boss.</summary>
     public class TamingGlobalProjectile : GlobalProjectile
     {
         public override bool InstancePerEntity => true;
         public bool Counted;
-        /// <summary>Ballon de plage (Golem) : contacts du tick précédent, délai avant le prochain coup compté, immobilité.</summary>
+        /// <summary>Beach ball (Golem): contacts of the previous tick, delay before the next counted hit, stillness.</summary>
         public bool TouchedPlayer, TouchedGolem;
         public int HitCooldown, StillTicks;
 
-        /// <summary>Golem vivant et apprivoisable (vu aussi des clients : la liste des boss tués est synchronisée).</summary>
+        /// <summary>Golem alive and tamable (seen by clients too: the list of defeated bosses is synchronized).</summary>
         public static bool GolemTamable()
         {
             var e = TamingSystem.Get("Golem");
             return e != null && !TamingSystem.Untamable.Contains(e.Key) && TamingSystem.FindMain(e) != null;
         }
 
-        // [validé 31/10] Le ballon ne doit pas rester bloqué : pendant une tentative, il ne disparaît pas et, immobile 3 s,
-        // il est relancé en l'air (côté propriétaire du projectile, qui le simule)
+        // [validé 31/10] The ball must not get stuck: during an attempt, it does not disappear and, still for 3 s,
+        // it is thrown back into the air (on the projectile owner's side, which simulates it)
         public override void PostAI(Projectile projectile)
         {
             if (projectile.type != ProjectileID.BeachBall || projectile.owner != Main.myPlayer || !GolemTamable())
@@ -53,7 +53,7 @@ namespace CalamityFandom.Common.Taming
             projectile.netUpdate = true;
         }
 
-        // Les combats ne sont suivis que par le serveur : ici, seulement « le boss est apprivoisable » (liste synchronisée)
+        // Fights are only tracked by the server: here, only "the boss is tamable" (synchronized list)
         public override bool? CanHitNPC(Projectile projectile, NPC target) =>
             TamingSystem.EntryOf(target.type) is { } e && !TamingSystem.Untamable.Contains(e.Key) && TamingMethods.IsMethodProjectile(projectile.type, target.type)
                 ? false : null;
@@ -65,23 +65,23 @@ namespace CalamityFandom.Common.Taming
         public const string LeviathanKey = "Leviathan and Anahita";
         public const string SlimeGodKey = "The Slime God";
         /// <summary>
-        /// Agrandissement (King Slime, Queen Slime), calculé par le serveur et envoyé aux clients. [technique] Appliqué au
-        /// dessin (PreDraw/PostDraw) et à la hitbox après l'IA, sans toucher à NPC.scale : l'IA de King Slime de Calamity
-        /// recalcule scale à chaque tick dans son PreAI, qui passe avant le nôtre.
+        /// Growth (King Slime, Queen Slime), computed by the server and sent to the clients. [technique] Applied to the
+        /// drawing (PreDraw/PostDraw) and to the hitbox after the AI, without touching NPC.scale: Calamity's King Slime AI
+        /// recomputes scale on each tick in its PreAI, which runs before ours.
         /// </summary>
         private float grown = 1f;
         private float drawnScale;
         public const float MaxGrowth = 0.5f;
 
-        // [validé 31/10] Apprivoisé, pas vaincu : pas de « ... has been defeated! » quand son butin tombe (le jeu l'annonce
-        // au moment du butin), seulement « ... has been tamed! »
+        // [validé 31/10] Tamed, not defeated: no "... has been defeated!" when its loot drops (the game announces it
+        // when the loot drops), only "... has been tamed!"
         public override bool ModifyDeathMessage(NPC npc, ref Terraria.Localization.NetworkText customText, ref Color color) =>
             !TamingSystem.TamingNow;
 
-        // « Killing a boss will make it untamable »
+        // "Killing a boss will make it untamable"
         public override void OnKill(NPC npc)
         {
-            // « The Estranged Sons cannot be killed for the tame to work »
+            // "The Estranged Sons cannot be killed for the tame to work"
             if (npc.type == ModContent.NPCType<EstrangedSonHead>() && TamingSystem.Fights.TryGetValue("The Perforators", out var perf))
                 perf.Harmed = true;
             if (TamingSystem.TamingNow || TamingLeave.IsLeaving(npc) || TamingSystem.EntryOf(npc.type) is not { } e || !TamingSystem.Untamable.Add(e.Key))
@@ -94,15 +94,15 @@ namespace CalamityFandom.Common.Taming
         {
             if (Main.netMode == NetmodeID.MultiplayerClient)
                 return;
-            // « Summon Providence, the Profaned Goddess while the Profaned Guardians are alive »
+            // "Summon Providence, the Profaned Goddess while the Profaned Guardians are alive"
             if (npc.type == ModContent.NPCType<Providence>())
                 TamingSystem.AddProgress("Profaned Guardians", 1f);
-            // « Spawn 50 worms during the fight. Each worm will transform into an Estranged Son after around 5 seconds »
-            // (ver relâché, ou sorti d'une Worm Statue)
+            // "Spawn 50 worms during the fight. Each worm will transform into an Estranged Son after around 5 seconds"
+            // (worm released, or out of a Worm Statue)
             if (npc.type == NPCID.Worm && TamingSystem.Active("The Perforators") != null)
                 wormTransform = 5 * 60;
-            // « Spawning a goldfish during the fight will cause Leviathan to awaken early » : Anahita appelle Leviathan
-            // comme à 40 % de vie (projectile LeviathanSpawner de Calamity)
+            // "Spawning a goldfish during the fight will cause Leviathan to awaken early": Anahita calls Leviathan
+            // as at 40% life (Calamity's LeviathanSpawner projectile)
             if ((npc.type == NPCID.Goldfish || npc.type == NPCID.GoldfishWalker) && TamingSystem.Active(LeviathanKey) != null)
                 foreach (var ana in Main.ActiveNPCs)
                     if (ana.ModNPC is Anahita anahita && !anahita.HasBegunSummoningLeviathan && !NPC.AnyNPCs(ModContent.NPCType<CalamityMod.NPCs.Leviathan.Leviathan>()))
@@ -111,7 +111,7 @@ namespace CalamityFandom.Common.Taming
                         anahita.HasBegunSummoningLeviathan = true;
                         ana.netUpdate = true;
                     }
-            // Colossal Squid apparu pendant le combat du Moon Lord
+            // Colossal Squid spawned during the Moon Lord fight
             if (npc.type == ModContent.NPCType<ColossalSquid>() && TamingSystem.Active("Moon Lord") is { } ml)
                 ml.Flag = true;
         }
@@ -120,8 +120,8 @@ namespace CalamityFandom.Common.Taming
 
         public override bool PreAI(NPC npc)
         {
-            // [validé 31/10] Les vers ne meurent pas pendant le combat des Perforators (leurs attaques les tuaient avant qu'ils
-            // deviennent des Estranged Sons) ; vérifié partout, les clients aussi frappent les PNJ
+            // [validé 31/10] Worms do not die during the Perforators fight (their attacks killed them before they
+            // became Estranged Sons); checked everywhere, clients also hit NPCs
             if (npc.type == NPCID.Worm && NPC.AnyNPCs(ModContent.NPCType<CalamityMod.NPCs.Perforator.PerforatorHive>()))
                 npc.dontTakeDamage = true;
             if (wormTransform > 0 && --wormTransform == 0 && Main.netMode != NetmodeID.MultiplayerClient)
@@ -141,9 +141,9 @@ namespace CalamityFandom.Common.Taming
             return true;
         }
 
-        // King Slime « will grow larger as he is sprayed, reaching a maximum size of 100% larger » ; Queen Slime « will grow
-        // 1% larger with each balloon ». [validé 31/10] Plafonné à ×1,5 : King Slime est déjà grand (Calamity le dessine
-        // jusqu'à ×1,5 selon sa vie), ×2 en plus était bien trop gros à l'écran.
+        // King Slime "will grow larger as he is sprayed, reaching a maximum size of 100% larger"; Queen Slime "will grow
+        // 1% larger with each balloon". [validé 31/10] Capped at ×1.5: King Slime is already big (Calamity draws him
+        // up to ×1.5 depending on his life), ×2 on top of that was far too big on screen.
         public override void PostAI(NPC npc)
         {
             if (npc.type != NPCID.KingSlime && npc.type != NPCID.QueenSlimeBoss)
@@ -158,7 +158,7 @@ namespace CalamityFandom.Common.Taming
                     npc.netUpdate = true;
                 }
             }
-            // Hitbox de King Slime (formule de Calamity : 98 × 92 × scale), agrandie par le bas, comme le fait son IA
+            // King Slime's hitbox (Calamity's formula: 98 × 92 × scale), grown from the bottom, as its AI does
             if (npc.type == NPCID.KingSlime)
             {
                 int width = (int)(98f * npc.scale * grown), height = (int)(92f * npc.scale * grown);
@@ -195,14 +195,14 @@ namespace CalamityFandom.Common.Taming
                 grown = binaryReader.ReadSingle();
         }
 
-        // Colossal Squid (Moon Lord) et wyvernes (Storm Weaver) « will ignore boss zen » : on annule la réduction de Calamity
+        // Colossal Squid (Moon Lord) and wyverns (Storm Weaver) "will ignore boss zen": Calamity's reduction is cancelled
         private static int ZenException(Player player)
         {
             if (TamingSystem.Active("Moon Lord") != null && (player.Calamity().ZoneAbyssLayer3 || player.Calamity().ZoneAbyssLayer4))
                 return ModContent.NPCType<ColossalSquid>();
             if (TamingSystem.Active("Storm Weaver") != null && player.ZoneSkyHeight)
                 return 0;
-            // « Blight slimes will ignore boss zen while the Slime God is alive »
+            // "Blight slimes will ignore boss zen while the Slime God is alive"
             if (TamingSystem.Active(SlimeGodKey) != null && (player.ZoneCorrupt || player.ZoneCrimson))
                 return player.ZoneCorrupt ? ModContent.NPCType<CalamityMod.NPCs.NormalNPCs.EbonianBlightSlime>()
                     : ModContent.NPCType<CalamityMod.NPCs.NormalNPCs.CrimulanBlightSlime>();
@@ -227,7 +227,7 @@ namespace CalamityFandom.Common.Taming
                     pool.Remove(key);
         }
 
-        // Zoologist : « Soothing » (un boss par jour), à la suite de sa boutique
+        // Zoologist: "Soothing" (one boss per day), after her shop
         public override void ModifyActiveShop(NPC npc, string shopName, Item[] items)
         {
             if (npc.type != NPCID.BestiaryGirl || TamingSystem.SoothedToday)
@@ -244,7 +244,7 @@ namespace CalamityFandom.Common.Taming
         }
     }
 
-    /// <summary>« Place 100 books during the fight » (Hive Mind) ; « Place 100 graves in the dungeon » (Polterghast).</summary>
+    /// <summary>"Place 100 books during the fight" (Hive Mind); "Place 100 graves in the dungeon" (Polterghast).</summary>
     public class TamingGlobalTile : GlobalTile
     {
         public override void PlaceInWorld(int i, int j, int type, Item item)
@@ -256,24 +256,24 @@ namespace CalamityFandom.Common.Taming
         }
     }
 
-    /// <summary>Nourriture (Eater of Worlds) et Yharic Delight (Crabulon).</summary>
+    /// <summary>Food (Eater of Worlds) and Yharic Delight (Crabulon).</summary>
     public class TamingGlobalItem : GlobalItem
     {
         public override void OnConsumeItem(Item item, Player player)
         {
             if (player.whoAmI != Main.myPlayer)
                 return;
-            // « Consume 3 Food items throughout the fight » : l'aliment compte quand son Well Fed s'achève (TamingPlayer)
+            // "Consume 3 Food items throughout the fight": the food counts when its Well Fed ends (TamingPlayer)
             if (TamingPlayer.IsWellFed(item.buffType) && TamingSystem.Get(TamingPlayer.EaterKey) is { } eow && TamingSystem.FindMain(eow) != null)
             {
                 var taming = player.GetModPlayer<TamingPlayer>();
                 taming.PendingFood = item.type;
-                // [validé 31/10] Calamity++ : prévenu dès qu'on le mange (et encore à la fin du Well Fed)
+                // [validé 31/10] Calamity++: notified as soon as it is eaten (and again at the end of Well Fed)
                 if (TamingSystem.EaterDistinctFoods && taming.AlreadyEaten(item.type))
                     TamingPlayer.TellSameFood(item.type);
             }
-            // « Consume a Yharic Delight while Crabulon is passive right after spawning » : la fenêtre de 5 s est
-            // vérifiée là où le combat est suivi (TamingSystem.AddProgress)
+            // "Consume a Yharic Delight while Crabulon is passive right after spawning": the 5 s window is
+            // checked where the fight is tracked (TamingSystem.AddProgress)
             if (item.type == WikiData.WikiRecipes.ResolveItem("Yharic Delight") && NPC.AnyNPCs(ModContent.NPCType<Crabulon>()))
                 TamingSystem.Report("Crabulon", 1f);
         }
@@ -284,11 +284,11 @@ namespace CalamityFandom.Common.Taming
         private bool dashCounted;
 
         public const string EaterKey = "Eater of Worlds";
-        /// <summary>Dernier aliment mangé pendant le combat contre l'Eater of Worlds, en attente de la fin de son Well Fed.</summary>
+        /// <summary>Last food eaten during the fight against the Eater of Worlds, waiting for its Well Fed to end.</summary>
         public int PendingFood;
-        /// <summary>Durée restante du Well Fed au tick précédent (-1 : pas de Well Fed).</summary>
+        /// <summary>Well Fed time left on the previous tick (-1: no Well Fed).</summary>
         private int lastWellFedTime = -1;
-        /// <summary>Aliments déjà comptés pendant ce combat (Calamity++ : 3 différents).</summary>
+        /// <summary>Foods already counted during this fight (Calamity++: 3 different ones).</summary>
         private readonly HashSet<int> eatenFoods = new();
 
         public static bool IsWellFed(int buff) => buff is BuffID.WellFed or BuffID.WellFed2 or BuffID.WellFed3;
@@ -299,10 +299,10 @@ namespace CalamityFandom.Common.Taming
             Main.NewText(Language.GetTextValue("Mods.CalamityFandom.Taming.Food.Same", Lang.GetItemNameValue(food)), Color.LightPink);
 
         /// <summary>
-        /// Eater of Worlds : « Consume 3 Food items throughout the fight. Note that the Well Fed buff must run out before
-        /// another food item can be counted as eaten ». [validé 31/10] Un aliment mangé pendant le combat compte quand son
-        /// Well Fed s'achève de lui-même : le retirer d'un clic droit l'annule. Calamity++ (Balance/taming.json) : 3
-        /// aliments différents. [choix] Si on remange pendant un Well Fed, c'est le dernier aliment qui compte.
+        /// Eater of Worlds: "Consume 3 Food items throughout the fight. Note that the Well Fed buff must run out before
+        /// another food item can be counted as eaten". [validé 31/10] A food eaten during the fight counts when its
+        /// Well Fed ends by itself: removing it with a right click cancels it. Calamity++ (Balance/taming.json): 3
+        /// different foods. [choix] If food is eaten again during a Well Fed, the last food counts.
         /// </summary>
         public override void PostUpdateBuffs()
         {
@@ -320,7 +320,7 @@ namespace CalamityFandom.Common.Taming
                     time = Player.buffTime[i];
             if (time < 0 && lastWellFedTime >= 0 && PendingFood > 0)
             {
-                // Le buff a disparu : fin normale (il restait 1 ou 2 ticks), ou retiré d'un clic droit
+                // The buff is gone: normal end (1 or 2 ticks were left), or removed with a right click
                 if (lastWellFedTime > 2)
                     Main.NewText(Language.GetTextValue("Mods.CalamityFandom.Taming.Food.Cancelled"), Color.LightPink);
                 else if (TamingSystem.EaterDistinctFoods && !eatenFoods.Add(PendingFood))
@@ -337,7 +337,7 @@ namespace CalamityFandom.Common.Taming
             lastWellFedTime = time;
         }
 
-        // « Dash directly into the Destroyers head segment with a dash 5 times. Note that the dash must not deal damage »
+        // "Dash directly into the Destroyers head segment with a dash 5 times. Note that the dash must not deal damage"
         public override void PostUpdate()
         {
             if (Player.whoAmI != Main.myPlayer)
@@ -377,8 +377,8 @@ namespace CalamityFandom.Common.Taming
             item.TurnToAir();
             if (Main.mouseItem.ModItem is SoothingService)
                 Main.mouseItem.TurnToAir();
-            // [validé 31/10] « Only one boss can be soothed per day » : toutes les offres disparaissent de la boutique
-            // ouverte jusqu'au prochain jour (le serveur confirme ensuite par la synchronisation du monde)
+            // [validé 31/10] "Only one boss can be soothed per day": every offer disappears from the open shop
+            // until the next day (the server then confirms through the world synchronization)
             TamingSystem.SoothedToday = true;
             for (int i = 0; i < shopInventory.Length; i++)
                 if (shopInventory[i]?.ModItem is SoothingService)
@@ -387,9 +387,9 @@ namespace CalamityFandom.Common.Taming
     }
 
     /// <summary>
-    /// « Send 150 messages in chat » (The Devourer of Gods) : les mots « DoG », « sucks », « stupid », « bad boss » et
-    /// « worm boss » comptent un point de plus chacun, « providence » compte 5 points. Lu là où les messages sont traités
-    /// (serveur, ou solo). « The word "providence" will enrage the Devourer of Gods » : <see cref="DevourerEnrage"/>.
+    /// "Send 150 messages in chat" (The Devourer of Gods): the words "DoG", "sucks", "stupid", "bad boss" and
+    /// "worm boss" each count one more point, "providence" counts 5 points. Read where messages are handled
+    /// (server, or single player). "The word "providence" will enrage the Devourer of Gods": <see cref="DevourerEnrage"/>.
     /// </summary>
     public class TamingChat : ModSystem
     {
@@ -413,14 +413,14 @@ namespace CalamityFandom.Common.Taming
         }
 
         public const string HungaryLine = "Yo, I'm Hungary !!";
-        /// <summary>Yharic Delight déjà donné pendant la visite actuelle du Traveling Merchant.</summary>
+        /// <summary>Yharic Delight already given during the Traveling Merchant's current visit.</summary>
         private static bool served;
 
         /// <summary>
-        /// [validé 31/10] Calamity++ (Balance/taming.json) : taper exactement « Yo, I'm Hungary !! » à moins de 10 blocs du
-        /// Traveling Merchant ; il répond et donne un Yharic Delight (Taming de Crabulon avant la fin du jeu). [validé 31/10]
-        /// Un seul par passage en ville (tous joueurs confondus). [choix] Apostrophe typographique acceptée, espaces autour
-        /// ignorés, majuscules exigées.
+        /// [validé 31/10] Calamity++ (Balance/taming.json): type exactly "Yo, I'm Hungary !!" within 10 blocks of the
+        /// Traveling Merchant; he answers and gives a Yharic Delight (Crabulon's Taming before the end of the game). [validé 31/10]
+        /// Only one per visit to town (all players together). [choix] Typographic apostrophe accepted, surrounding spaces
+        /// ignored, capitals required.
         /// </summary>
         private static void HungaryDelight(string text, int clientId)
         {
@@ -448,7 +448,7 @@ namespace CalamityFandom.Common.Taming
                 Main.NewText(reply.ToString(), Color.LightGreen);
         }
 
-        // Le marchand est reparti : le prochain passage redonne droit à un Yharic Delight
+        // The merchant has left: the next visit gives a right to a Yharic Delight again
         public override void PostUpdateNPCs()
         {
             if (served && !NPC.AnyNPCs(NPCID.TravellingMerchant))
@@ -458,7 +458,7 @@ namespace CalamityFandom.Common.Taming
         public override void ClearWorld() => served = false;
     }
 
-    /// <summary>Apaisement d'un boss vendu par le Zoologist (page Taming, section Soothing) : rien ne reste dans l'inventaire.</summary>
+    /// <summary>Soothing of a boss sold by the Zoologist (Taming page, Soothing section): nothing stays in the inventory.</summary>
     public class SoothingService : ModItem
     {
         public string Key = "";
@@ -472,10 +472,10 @@ namespace CalamityFandom.Common.Taming
             Item.rare = ItemRarityID.Pink;
         }
 
-        // Acheté en clic droit ou sans passer par la souris : ne reste jamais dans l'inventaire
+        // Bought with a right click or without the mouse: never stays in the inventory
         public override void UpdateInventory(Player player) => Item.TurnToAir();
 
-        /// <summary>Prix choisis (la page n'en donne pas) : 2 or avant le Hardmode, 10 or en Hardmode, 50 or après le Moon Lord.</summary>
+        /// <summary>Chosen prices (the page gives none): 2 gold before Hardmode, 10 gold in Hardmode, 50 gold after the Moon Lord.</summary>
         public static readonly int[] Prices = { Item.buyPrice(gold: 2), Item.buyPrice(gold: 10), Item.buyPrice(gold: 50) };
 
         public static Item Create(TamingSystem.Entry e)
@@ -492,16 +492,16 @@ namespace CalamityFandom.Common.Taming
 namespace CalamityFandom.Common.Taming
 {
     /// <summary>
-    /// The Slime God : « blight slimes will ignore boss zen while the Slime God is alive ». Le noyau du Slime God compte
-    /// pour 10 ennemis (npcSlots) : le plafond d'apparitions de Terraria était toujours atteint et aucune Blight Slime ne
-    /// venait (retour du 08/12). [technique] Pendant une tentative, [validé 08/12] toutes les 4 s, une Blight Slime apparaît
-    /// à 35-55 blocs d'un joueur qui est dans un biome du mal, tant qu'il y en a moins de 4 de cette sorte autour de lui :
-    /// celle du biome ; en Calamity++, les deux sortes, une de chaque couleur à tour de rôle (TamingSystem.SlimeGodBothBlights).
+    /// The Slime God: "blight slimes will ignore boss zen while the Slime God is alive". The Slime God's core counts
+    /// as 10 enemies (npcSlots): Terraria's spawn cap was always reached and no Blight Slime
+    /// came (feedback of 08/12). [technique] During an attempt, [validé 08/12] every 4 s, a Blight Slime spawns
+    /// 35-55 blocks from a player who is in an evil biome, as long as there are fewer than 4 of that kind around them:
+    /// the biome's own; in Calamity++, both kinds, one of each color in turn (TamingSystem.SlimeGodBothBlights).
     /// </summary>
     public class BlightSlimeSpawner : ModSystem
     {
         public const int MaxNearby = 4, EveryTicks = 240;
-        /// <summary>Couleur de la prochaine Blight Slime, par joueur, quand les deux sont possibles (0 ébène, 1 crimulan).</summary>
+        /// <summary>Color of the next Blight Slime, per player, when both are possible (0 ebonian, 1 crimulan).</summary>
         private static readonly int[] next = new int[Main.maxPlayers];
 
         public override void PostUpdateNPCs()
@@ -553,9 +553,9 @@ namespace CalamityFandom.Common.Taming
     }
 
     /// <summary>
-    /// [choix 14/12] « providence » enrage The Devourer of Gods (page Taming) : Calamity n'a pas d'enragement à déclencher, il
-    /// est fait ici. 10 s (chaque nouveau « providence » relance le compte) : la tête va 35 % plus vite, contact +25 %, tout
-    /// le ver est teinté de rouge. Dans les deux modes, avec ou sans tentative de Taming.
+    /// [choix 14/12] "providence" enrages The Devourer of Gods (Taming page): Calamity has no enrage to trigger, it
+    /// is done here. 10 s (each new "providence" restarts the count): the head goes 35% faster, contact +25%, the whole
+    /// worm is tinted red. In both modes, with or without a Taming attempt.
     /// </summary>
     public class DevourerEnrage : GlobalNPC
     {
@@ -571,7 +571,7 @@ namespace CalamityFandom.Common.Taming
 
         public override bool AppliesToEntity(NPC entity, bool lateInstantiation) => IsDevourer(entity.type);
 
-        /// <summary>Serveur ou solo : enrage la tête.</summary>
+        /// <summary>Server or single player: enrages the head.</summary>
         public static void Enrage()
         {
             int head = ModContent.NPCType<CalamityMod.NPCs.DevourerofGods.DevourerofGodsHead>();
@@ -586,7 +586,7 @@ namespace CalamityFandom.Common.Taming
                 }
         }
 
-        /// <summary>Le ver est enragé (tête, ou segment dont la tête l'est).</summary>
+        /// <summary>The worm is enraged (head, or segment whose head is).</summary>
         public static bool Enraged(NPC npc)
         {
             NPC head = npc.realLife >= 0 && npc.realLife < Main.maxNPCs ? Main.npc[npc.realLife] : npc;

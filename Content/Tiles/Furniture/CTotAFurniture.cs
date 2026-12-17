@@ -13,8 +13,8 @@ namespace CalamityFandom.Content.Tiles.Furniture
     /// Tables et établis des ensembles de meubles de « Calamity: Tales of the Aquatic » : les seuls meubles de ces
     /// ensembles dont le wiki montre l'image posée. Une instance d'objet et de tuile par meuble (pas de classe par meuble).
     /// Textures : tools/gen_ctota_furniture.py -> Assets/WikiFurniture/. Recettes : WikiRecipes (registres du wiki).
-    /// Wiki : Tables _CTotA_.txt
-    /// Wiki : Work Benches _CTotA_.txt
+    /// Wiki: Tables _CTotA_.txt
+    /// Wiki: Work Benches _CTotA_.txt
     /// </summary>
     public static class CTotAFurniture
     {

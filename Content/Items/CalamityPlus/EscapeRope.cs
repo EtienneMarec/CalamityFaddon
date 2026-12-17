@@ -8,7 +8,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.CalamityPlus
 {
     /// <summary>
-    /// Wiki : Escape Rope.txt — page écrite pour le mod (citée par la page The Void, sans page sur le Fandom) : Calamity++
+    /// Wiki: Escape Rope.txt — page écrite pour le mod (citée par la page The Void, sans page sur le Fandom) : Calamity++
     /// seulement. « Using an Escape Rope will teleport the player to the Cave Entrance » : dans The Void, ramène devant sa
     /// Cave Entrance (l'arrivée). [choix] Consommée, 30 par pile, utilisable seulement dans The Void ; recette 30 Rope + 1
     /// Recall Potion à l'établi ; image du Rope Coil de Terraria teintée (pas d'image sur le wiki).

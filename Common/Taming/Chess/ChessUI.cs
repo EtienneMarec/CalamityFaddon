@@ -13,30 +13,30 @@ using Terraria.UI;
 namespace CalamityFandom.Common.Taming.Chess
 {
     /// <summary>
-    /// Séance d'échecs du Holographic Chessboard : 3 problèmes réussis apprivoisent le boss (« Beat the Brain of Cthulhu at
-    /// chess using the Holographic Chessboard », « Defeat Hypnos at chess »). [choix] Un mauvais coup fait perdre le
-    /// problème (un autre est tiré, sans compter) ; sans boss, la séance sert d'entraînement.
+    /// Chess session of the Holographic Chessboard: 3 solved puzzles tame the boss ("Beat the Brain of Cthulhu at
+    /// chess using the Holographic Chessboard", "Defeat Hypnos at chess"). [choix] A wrong move loses the
+    /// puzzle (another one is drawn, not counted); without a boss, the session is practice.
     /// </summary>
     public class ChessSession
     {
-        /// <summary>Problèmes à résoudre d'après la page (« 3 » : choix validé) ; Calamity++ : objectif du Brain (5).</summary>
+        /// <summary>Puzzles to solve according to the page ("3": validated choice); Calamity++: the Brain's goal (5).</summary>
         public const int DefaultNeeded = 3;
         public readonly int Needed;
 
-        /// <summary>Boss à apprivoiser (clé de la page Taming), ou null à l'entraînement.</summary>
+        /// <summary>Boss to tame (key of the Taming page), or null in practice.</summary>
         public readonly string Boss;
         private readonly bool mateInTwo;
-        /// <summary>[validé 31/10] Calamity++ : les derniers problèmes contre le boss sont des mats en deux.</summary>
+        /// <summary>[validé 31/10] Calamity++: the last puzzles against the boss are mates in two.</summary>
         public bool MateInTwo => mateInTwo || Boss != null && Solved >= Needed - TamingSystem.ChessMateInTwo;
         public int Solved;
         public ChessPosition Position;
-        /// <summary>Camp du joueur dans le problème en cours (1 Blancs, -1 Noirs).</summary>
+        /// <summary>The player's side in the current puzzle (1 White, -1 Black).</summary>
         public int Player;
-        /// <summary>0 : premier coup du joueur ; 1 : réponse de l'adversaire en attente ; 2 : coup du mat.</summary>
+        /// <summary>0: the player's first move; 1: opponent's reply pending; 2: mating move.</summary>
         public int Phase;
         public int Selected = -1;
         public int ReplyTimer;
-        /// <summary>Coup gagnant montré après une erreur.</summary>
+        /// <summary>Winning move shown after a mistake.</summary>
         public ChessMove? Hint;
         public string Status = "";
         public Color StatusColor = Color.White;
@@ -65,7 +65,7 @@ namespace CalamityFandom.Common.Taming.Chess
 
         public bool Waiting => nextTimer > 0 || ReplyTimer > 0;
 
-        /// <summary>Le joueur joue de <paramref name="from"/> vers <paramref name="to"/> (promotion en dame).</summary>
+        /// <summary>The player moves from <paramref name="from"/> to <paramref name="to"/> (promotion to queen).</summary>
         public void Play(int from, int to)
         {
             ChessMove? found = null;
@@ -74,7 +74,7 @@ namespace CalamityFandom.Common.Taming.Chess
                     found = m;
             if (found is not ChessMove move)
                 return;
-            // Un mat immédiat règle aussi un problème de mat en deux
+            // An immediate mate also solves a mate-in-two puzzle
             bool mates = Position.Play(move).IsCheckmate();
             bool good = mates || MateInTwo && Phase == 0 && Position.ForcesMateInTwo(move);
             var start = Position;
@@ -83,14 +83,14 @@ namespace CalamityFandom.Common.Taming.Chess
             SoundEngine.PlaySound(SoundID.MenuTick);
             if (!good)
             {
-                // [validé 31/10] Calamity++ : un mauvais coup fait perdre un problème déjà résolu
+                // [validé 31/10] Calamity++: a wrong move loses an already solved puzzle
                 if (Boss != null && TamingSystem.ChessMissPenalty > 0 && Solved > 0)
                 {
                     int lost = System.Math.Min(Solved, TamingSystem.ChessMissPenalty);
                     Solved -= lost;
                     TamingSystem.Report(Boss, -lost);
                 }
-                // Retour du 08/12 : la position revient avant le coup et un coup gagnant est surligné en vert (3 s)
+                // Feedback of 08/12: the position goes back to before the move and a winning move is highlighted in green (3 s)
                 var answers = MateInTwo && Phase == 0 ? start.MatesInTwo() : start.MatesInOne();
                 Position = start;
                 Hint = answers.Count > 0 ? answers[0] : null;
@@ -118,7 +118,7 @@ namespace CalamityFandom.Common.Taming.Chess
             StatusColor = color;
         }
 
-        /// <summary>Renvoie faux quand la séance est finie.</summary>
+        /// <summary>Returns false when the session is over.</summary>
         public bool Update()
         {
             if (ReplyTimer > 0 && --ReplyTimer == 0)
@@ -139,7 +139,7 @@ namespace CalamityFandom.Common.Taming.Chess
         }
     }
 
-    /// <summary>Échiquier affiché au centre de l'écran.</summary>
+    /// <summary>Chessboard shown in the middle of the screen.</summary>
     public class ChessBoardElement : UIElement
     {
         public const int Square = 44;
@@ -156,7 +156,7 @@ namespace CalamityFandom.Common.Taming.Chess
 
         private Vector2 BoardOrigin => GetDimensions().Position() + new Vector2(10, Header);
 
-        /// <summary>Case sous la souris (échiquier vu du côté du joueur), ou -1.</summary>
+        /// <summary>Square under the mouse (board seen from the player's side), or -1.</summary>
         private int SquareAt(Vector2 mouse)
         {
             Vector2 local = mouse - BoardOrigin;
@@ -202,7 +202,7 @@ namespace CalamityFandom.Common.Taming.Chess
             Texture2D pixel = TextureAssets.MagicPixel.Value;
             Rectangle panel = GetDimensions().ToRectangle();
             sb.Draw(pixel, panel, PanelColor);
-            // Cadre vert comme le sprite de l'objet, bord du haut plus clair
+            // Green frame like the item's sprite, lighter top edge
             Vector2 origin = BoardOrigin;
             var frame = new Rectangle((int)origin.X - 4, (int)origin.Y - 4, Square * 8 + 8, Square * 8 + 8);
             sb.Draw(pixel, frame, FrameColor);
@@ -247,9 +247,9 @@ namespace CalamityFandom.Common.Taming.Chess
         }
 
         /// <summary>
-        /// Pièces de l'utilisateur (14/12) : des slimes, bleus pour les « blancs » et roses pour les « noirs » ([choix] le
-        /// rose pour le camp des adversaires, comme le Brain of Cthulhu), Assets/Chess/&lt;Pièce&gt;_B|P.png, centrées dans
-        /// la case à leur taille (28 à 32 px de large, 30 à 36 de haut).
+        /// The user's pieces (14/12): slimes, blue for "white" and pink for "black" ([choix] pink
+        /// for the opponents' side, like the Brain of Cthulhu), Assets/Chess/&lt;Piece&gt;_B|P.png, centered in
+        /// the square at their own size (28 to 32 px wide, 30 to 36 high).
         /// </summary>
         private static readonly string[] PieceNames = { "Pawn", "Knight", "Bishop", "Rook", "Queen", "King" };
 
@@ -263,13 +263,13 @@ namespace CalamityFandom.Common.Taming.Chess
             sb.Draw(tex, new Vector2((int)at.X, (int)at.Y), Color.White);
         }
 
-        /// <summary>[validé 14/12] Couleurs du sprite de l'objet (fait par l'utilisateur) : cases vert sombre et noires, cadre
-        /// vert, bord clair ; un peu transparentes (hologramme).</summary>
+        /// <summary>[validé 14/12] Colors of the item's sprite (made by the user): dark green and black squares, green
+        /// frame, light edge; slightly transparent (hologram).</summary>
         private static readonly Color LightSquare = new(27, 74, 19, 220), DarkSquare = new(0, 0, 0, 220),
             FrameColor = new(28, 119, 33, 235), EdgeColor = new(122, 248, 92), PanelColor = new(4, 14, 4, 230);
     }
 
-    /// <summary>Ouvre et ferme l'échiquier ; signale au serveur que le joueur joue (le boss attend la fin de la partie).</summary>
+    /// <summary>Opens and closes the chessboard; tells the server the player is playing (the boss waits for the game to end).</summary>
     [Autoload(Side = ModSide.Client)]
     public class ChessUISystem : ModSystem
     {
@@ -292,8 +292,8 @@ namespace CalamityFandom.Common.Taming.Chess
         }
 
         /// <summary>
-        /// Ouvre le plateau : la mise en scène de ChessScene se joue d'abord (face à <paramref name="opponent"/>, ou à une
-        /// chaise vide), et le plateau s'ouvre après.
+        /// Opens the board: ChessScene's staging plays first (against <paramref name="opponent"/>, or an
+        /// empty chair), and the board opens afterwards.
         /// </summary>
         public static void Open(string boss, bool mateInTwo, NPC opponent)
         {
@@ -319,7 +319,7 @@ namespace CalamityFandom.Common.Taming.Chess
                 Close();
                 return;
             }
-            // Le plateau s'ouvre après la mise en scène
+            // The board opens after the staging
             if (!ChessScene.IntroDone(Main.LocalPlayer))
                 return;
             if (!Session.Update())

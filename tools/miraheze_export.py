@@ -695,7 +695,7 @@ def logo_data_uri():
 
 def mod_sprites(files, titles):
     """Pages d'objets du mod sans image sur le Fandom (pages à nous, objets sans sprite) : texture de la classe dans le mod
-    (Content/**/Items/<Classe>.png, après le commentaire « Wiki : Page.txt »). Planches d'animation ignorées."""
+    (Content/**/Items/<Classe>.png, après le commentaire « Wiki: Page.txt »). Planches d'animation ignorées."""
     from PIL import Image
     index = json.load(open(os.path.join(ROOT, "data", "wiki_index.json"), encoding="utf-8"))
     by_file = {v["file"]: v["title"] for v in index.values() if v.get("file")}
@@ -704,7 +704,7 @@ def mod_sprites(files, titles):
         if os.sep + "Items" + os.sep not in path:
             continue
         text = open(path, encoding="utf-8-sig").read()
-        # « Wiki : Page de groupe.txt (Nom de l'objet) » : l'image porte le nom de l'objet ({{item|Cosmic Entangler}})
+        # « Wiki: Page de groupe.txt (Nom de l'objet) » : l'image porte le nom de l'objet ({{item|Cosmic Entangler}})
         for m in re.finditer(r"Wiki\s*:\s*([^\n]+?\.txt)(?:[ \t]*\(([^)\n]+)\))?[\s\S]*?\bclass\s+(\w+)", text):
             title = by_file.get(m.group(1).strip())
             png = os.path.join(os.path.dirname(path), m.group(3) + ".png")

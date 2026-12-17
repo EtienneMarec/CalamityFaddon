@@ -11,7 +11,7 @@ using Terraria.ObjectData;
 namespace CalamityFandom.Content.Items.CalamityPlus
 {
     /// <summary>
-    /// Wiki : Death Candle.txt — page écrite pour le mod (citée par la page Demon Potion, sans page sur le Fandom) :
+    /// Wiki: Death Candle.txt — page écrite pour le mod (citée par la page Demon Potion, sans page sur le Fandom) :
     /// Calamity++ seulement. Bougie posée : près d'elle, buff « Death Candle » = effet de l'Evil de la Demon Potion
     /// (apparitions ×11). [choix] Effet, recette (Water Candle + Demon Potion, Demon Altar), prix ; image de la Water Candle
     /// teintée de rouge (pas d'image sur le wiki).

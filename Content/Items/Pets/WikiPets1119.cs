@@ -40,7 +40,7 @@ namespace CalamityFandom.Content.Items.Pets
         }
     }
 
-    /// <summary>Wiki : Batfly Bait.txt — un lézard vert presque apprivoisé qui suit le joueur (au sol).</summary>
+    /// <summary>Wiki: Batfly Bait.txt — un lézard vert presque apprivoisé qui suit le joueur (au sol).</summary>
     public class BatflyBait : WikiPetItem
     {
         protected override int PetType => ModContent.ProjectileType<Projectiles.Pets.GreenLizard>();
@@ -49,7 +49,7 @@ namespace CalamityFandom.Content.Items.Pets
         protected override int SellCopper => 120000;
     }
 
-    /// <summary>Wiki : Cool Item.txt — InxieRatZey, qui suit le joueur sans voler mais saute et fonce. [choix] Ruée quand il est loin.</summary>
+    /// <summary>Wiki: Cool Item.txt — InxieRatZey, qui suit le joueur sans voler mais saute et fonce. [choix] Ruée quand il est loin.</summary>
     public class CoolItem : WikiPetItem
     {
         protected override int PetType => ModContent.ProjectileType<Projectiles.Pets.InxieRatZey>();
@@ -58,7 +58,7 @@ namespace CalamityFandom.Content.Items.Pets
         protected override int SellCopper => 220000;
     }
 
-    /// <summary>Wiki : Elemental Delight.txt — un serpent cynthien qui vole autour du joueur.</summary>
+    /// <summary>Wiki: Elemental Delight.txt — un serpent cynthien qui vole autour du joueur.</summary>
     public class ElementalDelight : WikiPetItem
     {
         protected override int PetType => ModContent.ProjectileType<Projectiles.Pets.CynthianSerpent>();
@@ -71,7 +71,7 @@ namespace CalamityFandom.Content.Items.Pets
 namespace CalamityFandom.Content.Items.SummonItems
 {
     /// <summary>
-    /// Wiki : Astralination.txt — invoque Astrum Aureus dans l'Astral Infection la nuit ; non consommé.
+    /// Wiki: Astralination.txt — invoque Astrum Aureus dans l'Astral Infection la nuit ; non consommé.
     /// (Comme l'Astral Chunk de Calamity, avec la nuit en plus.)
     /// </summary>
     public class Astralination : ModItem

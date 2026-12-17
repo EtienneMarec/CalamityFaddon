@@ -12,7 +12,7 @@ using Terraria.Utilities;
 namespace CalamityFandom.Content.NPCs.ProfanedBirb
 {
     /// <summary>
-    /// Wiki : Profaned Birb.txt — animal de ville de Godseeker Mode (1 000 PV, 60 de défense) toujours nommé Providence :
+    /// Wiki: Profaned Birb.txt — animal de ville de Godseeker Mode (1 000 PV, 60 de défense) toujours nommé Providence :
     /// arrive dans une maison libre après Providence (ou tout de suite avec le Profaned Core Fragment ; après sa mort, ne
     /// revient que si le fragment a été utilisé). Bouton « Snacks » : lui donner un Gummy Worm donne Provi's Blessing
     /// 20 min (le timer repart à chaque fois) ; « Pet » la fait rougir. Plumes au coup et à la mort. Répliques de la page,
@@ -124,7 +124,7 @@ namespace CalamityFandom.Content.NPCs.ProfanedBirb
     }
 
     /// <summary>
-    /// Wiki : Provi's Blessing.txt — +10 % de dégâts, +8 défense, +2 serviteurs, +4 de temps de vol ; avec le Profaned Soul
+    /// Wiki: Provi's Blessing.txt — +10 % de dégâts, +8 défense, +2 serviteurs, +4 de temps de vol ; avec le Profaned Soul
     /// Artifact : +5 %, +8, +2 et régénération ; avec le Profaned Soul Crystal une fois les Exo Mechs et Supreme Calamitas
     /// vaincus : +15 %, +16, +4 et régénération (cumulés avec la base). Messages de l'infobulle selon l'état du Crystal.
     /// [choix] « +4 wing time » = 4 secondes ; régénération +2 PV/s ; Artifact et Crystal ne se cumulent pas (le Crystal

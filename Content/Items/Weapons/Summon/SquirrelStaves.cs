@@ -66,7 +66,7 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
         }
     }
 
-    /// <summary>Wiki : Squirrel Knight Staff.txt — un écureuil chevalier qui lance des couteaux (percent une fois).</summary>
+    /// <summary>Wiki: Squirrel Knight Staff.txt — un écureuil chevalier qui lance des couteaux (percent une fois).</summary>
     public class SquirrelKnightStaff : SquirrelStaff
     {
         protected override int Damage => 17;
@@ -75,7 +75,7 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
         protected override int Sentry => ModContent.ProjectileType<SquirrelKnightSentry>();
     }
 
-    /// <summary>Wiki : Squirrel Baron Staff.txt — lance des Prism Shards qui percent une fois puis éclatent en 2 ou 3 éclats.</summary>
+    /// <summary>Wiki: Squirrel Baron Staff.txt — lance des Prism Shards qui percent une fois puis éclatent en 2 ou 3 éclats.</summary>
     public class SquirrelBaronStaff : SquirrelStaff
     {
         protected override int Damage => 25;
@@ -84,7 +84,7 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
         protected override int Sentry => ModContent.ProjectileType<SquirrelBaronSentry>();
     }
 
-    /// <summary>Wiki : Squirrel Viscount Staff.txt — lance des pieux qui percent sans fin.</summary>
+    /// <summary>Wiki: Squirrel Viscount Staff.txt — lance des pieux qui percent sans fin.</summary>
     public class SquirrelViscountStaff : SquirrelStaff
     {
         protected override int Damage => 42;
@@ -93,7 +93,7 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
         protected override int Sentry => ModContent.ProjectileType<SquirrelViscountSentry>();
     }
 
-    /// <summary>Wiki : Squirrel Count Staff.txt — boules de feu à tête chercheuse qui explosent.</summary>
+    /// <summary>Wiki: Squirrel Count Staff.txt — boules de feu à tête chercheuse qui explosent.</summary>
     public class SquirrelCountStaff : SquirrelStaff
     {
         protected override int Damage => 68;
@@ -102,7 +102,7 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
         protected override int Sentry => ModContent.ProjectileType<SquirrelCountSentry>();
     }
 
-    /// <summary>Wiki : Squirrel Duke Staff.txt — flots continus de bulles à tête chercheuse.</summary>
+    /// <summary>Wiki: Squirrel Duke Staff.txt — flots continus de bulles à tête chercheuse.</summary>
     public class SquirrelDukeStaff : SquirrelStaff
     {
         protected override int Damage => 168;
@@ -111,7 +111,7 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
         protected override int Sentry => ModContent.ProjectileType<SquirrelDukeSentry>();
     }
 
-    /// <summary>Wiki : Squirrel Prince Staff.txt — boules de feu qui explosent fort et se séparent en boules chercheuses.</summary>
+    /// <summary>Wiki: Squirrel Prince Staff.txt — boules de feu qui explosent fort et se séparent en boules chercheuses.</summary>
     public class SquirrelPrinceStaff : SquirrelStaff
     {
         protected override int Damage => 325;
@@ -120,7 +120,7 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
         protected override int Sentry => ModContent.ProjectileType<SquirrelPrinceSentry>();
     }
 
-    /// <summary>Wiki : Squirrel King Staff.txt — fait tomber des rayons de lumière sacrée sur les ennemis.</summary>
+    /// <summary>Wiki: Squirrel King Staff.txt — fait tomber des rayons de lumière sacrée sur les ennemis.</summary>
     public class SquirrelKingStaff : SquirrelStaff
     {
         protected override int Damage => 604;

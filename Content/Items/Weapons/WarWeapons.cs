@@ -15,7 +15,7 @@ using Terraria.ModLoader;
 
 namespace CalamityFandom.Content.Items.Ammo
 {
-    /// <summary>Wiki : War Arrow.txt — flèche qui inflige War Cleave 4 s (Goblin Archer).</summary>
+    /// <summary>Wiki: War Arrow.txt — flèche qui inflige War Cleave 4 s (Goblin Archer).</summary>
     public class WarArrow : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 99;
@@ -41,7 +41,7 @@ namespace CalamityFandom.Content.Items.Ammo
 
 namespace CalamityFandom.Content.Items.Weapons.Ranged
 {
-    /// <summary>Wiki : Warbow.txt — « Converts wooden arrows into war arrows which crumble enemy defenses » (War Cleave 10 s).</summary>
+    /// <summary>Wiki: Warbow.txt — « Converts wooden arrows into war arrows which crumble enemy defenses » (War Cleave 10 s).</summary>
     public class Warbow : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;
@@ -79,7 +79,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
 
 namespace CalamityFandom.Content.Items.Weapons.Magic
 {
-    /// <summary>Wiki : War Staff.txt — boule d'énergie grise, vitesse moyenne, War Cleave 10 s.</summary>
+    /// <summary>Wiki: War Staff.txt — boule d'énergie grise, vitesse moyenne, War Cleave 10 s.</summary>
     public class WarStaff : ModItem
     {
         public override void SetStaticDefaults() => Item.staff[Type] = true;
@@ -108,7 +108,7 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
 namespace CalamityFandom.Content.Items.Weapons.Summon
 {
     /// <summary>
-    /// Wiki : Warbell.txt — se manie comme une épée (dégâts d'invocation) ; un coup fait sonner une cloche, donne 10 % de
+    /// Wiki: Warbell.txt — se manie comme une épée (dégâts d'invocation) ; un coup fait sonner une cloche, donne 10 % de
     /// dégâts aux sbires pendant 5 s et inflige War Cleave 5 s. [choix] Le bonus n'a pas d'icône de buff (la page n'en
     /// nomme pas).
     /// </summary>
@@ -158,7 +158,7 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
 namespace CalamityFandom.Content.Items.Weapons.Rogue
 {
     /// <summary>
-    /// Wiki : Warglaive.txt — glaive lancée, soumise à la gravité, qui traverse 3 ennemis et disparaît au 4e en infligeant
+    /// Wiki: Warglaive.txt — glaive lancée, soumise à la gravité, qui traverse 3 ennemis et disparaît au 4e en infligeant
     /// War Cleave 5 s ; en frappe furtive, elle se plante dans les blocs et reste 10 s ou jusqu'à 4 coups.
     /// </summary>
     public class Warglaive : RogueWeapon

@@ -1,4 +1,4 @@
-// Adapté de Calamity Mod (version d'avril 2022, 187bad450b), © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
+// Adapted from Calamity Mod (April 2022 version, 187bad450b), © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
 // SPDX-FileCopyrightText: Azafure, LLC
 // SPDX-FileCopyrightText: 2026 Etienne Marec (adaptation)
 // SPDX-License-Identifier: LicenseRef-Calamity
@@ -18,7 +18,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.SummonItems
 {
     /// <summary>
-    /// Wiki : Draedon_s Remote.txt — non consommé ; la nuit avant Plantera, fait apparaître les trois boss mécaniques à la
+    /// Wiki: Draedon_s Remote.txt — non consommé ; la nuit avant Plantera, fait apparaître les trois boss mécaniques à la
     /// fois, renforcés (DraedonMayhem). Lâché par l'Armored Digger (1 sur 3, infobox). Utilisé pendant qu'Astrum Aureus est
     /// en vie, il l'apprivoise (page Taming). De jour, dans The Exosphere, il lance la Mechanical Horde (Common/Events/
     /// MechanicalHorde.cs) ; de jour ailleurs, un message (« Your signal cannot reach Draedon from here ») ; plus rien dans

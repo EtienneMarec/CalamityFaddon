@@ -11,7 +11,7 @@ using Terraria.ModLoader.IO;
 namespace CalamityFandom.Content.Biomes
 {
     /// <summary>
-    /// Wiki : Baron Strait.txt — biome de Hardmode créé quand Duke Fishron passe le bord du monde : il recouvre aussitôt tout
+    /// Wiki: Baron Strait.txt — biome de Hardmode créé quand Duke Fishron passe le bord du monde : il recouvre aussitôt tout
     /// l'Océan de ce côté. Grands cristaux de Tanzanite Glass, petites poches de Baron Brine ; dans le coin supérieur, contre le
     /// bord du monde, des bandes verticales de blocs (les Far Lands de Minecraft). Purement décoratif ; musique : Ocean Day
     /// (sans l'addon de musique). Blocs du biome : matériaux générés du wiki (WikiTile).

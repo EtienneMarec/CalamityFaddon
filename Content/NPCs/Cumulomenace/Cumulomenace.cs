@@ -18,7 +18,7 @@ using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 namespace CalamityFandom.Content.NPCs.Cumulomenace
 {
     /// <summary>
-    /// Wiki : Cumulomenace.txt — boss optionnel du début du Hardmode (avant Cryogen et Pyrogen), nuage à un œil. Arrive avec la
+    /// Wiki: Cumulomenace.txt — boss optionnel du début du Hardmode (avant Cryogen et Pyrogen), nuage à un œil. Arrive avec la
     /// Puffy Abomination à l'altitude des îles flottantes ; ne se met pas en colère et ne part pas si le joueur redescend.
     /// Attaques A (téléportations et balles de nuage), B (ruée annoncée par une ligne, gerbe en étoile), C (volée en spirale
     /// pendant qu'il tourne), D (ruées horizontales puis éventail), E (nuages de pluie, phase 2), F (nuages ou orbes en orbite
@@ -563,7 +563,7 @@ namespace CalamityFandom.Content.NPCs.Cumulomenace
         public override void NetReceive(BinaryReader reader) => Downed = reader.ReadBoolean();
     }
 
-    /// <summary>Wiki : Puffy Abomination.txt — invoque Cumulomenace à l'altitude des îles flottantes, en Hardmode ; pas consommée.</summary>
+    /// <summary>Wiki: Puffy Abomination.txt — invoque Cumulomenace à l'altitude des îles flottantes, en Hardmode ; pas consommée.</summary>
     public class PuffyAbomination : ModItem
     {
         public override string Texture => "CalamityFandom/Content/NPCs/Cumulomenace/PuffyAbomination";

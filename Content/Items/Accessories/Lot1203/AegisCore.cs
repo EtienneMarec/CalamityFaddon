@@ -12,7 +12,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Accessories.Lot1203
 {
     /// <summary>
-    /// Wiki : Aegis Core.txt — covering défensif d'après Umbrus : 34 défense (+40 dans un liquide), immunité au recul et à
+    /// Wiki: Aegis Core.txt — covering défensif d'après Umbrus : 34 défense (+40 dans un liquide), immunité au recul et à
     /// la plupart des debuffs (liste des Notes), +50 PV max, +1 PV/s, +20 % de vitesse de saut, grimpe aux murs, saut
     /// constant ; esquive (recharge 40 s) ; ruée de 50 blocs qui fait 400 dégâts et laisse des faux (Reactive Flames et
     /// Evercold 5 s) ; touche « Abysscent Guard » : bonus de dégâts, critique et défense, mais moins de vitesse et plus

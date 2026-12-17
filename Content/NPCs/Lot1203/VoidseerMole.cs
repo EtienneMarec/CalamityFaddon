@@ -13,7 +13,7 @@ using Terraria.Utilities;
 namespace CalamityFandom.Content.NPCs.Lot1203
 {
     /// <summary>
-    /// Wiki : Voidseer Mole.txt — PNJ amical du Void (4e couche de l'Abysse) : 7500 PV, 25 défense, pas de recul, pas
+    /// Wiki: Voidseer Mole.txt — PNJ amical du Void (4e couche de l'Abysse) : 7500 PV, 25 défense, pas de recul, pas
     /// d'IA. Insensible à tout sauf aux marteaux (tout outil qui casse les murs, Fallen Paladin's Hammer, Pwnagehammer,
     /// Triactis' True Paladinian Mage-Hammer of Might, Paladin's Hammer). Clic droit : une réplique, pas de service. Tuée,
     /// elle lâche le Void Biscuit et ne revient plus.

@@ -17,15 +17,15 @@ using Terraria.ModLoader.IO;
 namespace CalamityFandom.Common.Events
 {
     /// <summary>
-    /// Wiki : Mechanical Horde.txt — événement de The Exosphere lancé par le Draedon's Remote utilisé de jour (page du Remote :
-    /// « When used in day ... it will summon the Mechanical Horde »). 9 vagues d'ennemis mécaniques renforcés, chacune (sauf
-    /// la 1re) avec un boss de défi à vaincre ; vague finale : Mechdusa. Pas d'autre butin que des pièces ; tous les joueurs
-    /// morts : annulé ; un boss de vague parti revient. Fini : le Remote ne sert plus dans The Exosphere, et La Ruga y apparaît
-    /// (sur la veine de Scoria, ExosphereSystem). Répliques de Draedon de la page (vagues 1, 3, 5, 7, 8, finale, fin).
-    /// [choix] 10 + 5 × vague ennemis à tuer par vague (et le boss) ; ennemis x3 PV, x2 dégâts (tirs compris) ; 12 au plus à
-    /// la fois, posés hors de l'écran ; la dimension passe à la nuit pendant l'événement (les boss mécaniques partent de jour) ;
-    /// les boss de vague gardent leur butin. TODO : Encrypted Schematic (Exosphere) donnée par Draedon à la fin (et la
-    /// Auric Quantum Cooling Cell qu'elle débloque), Draedon présent à la fin.
+    /// Wiki: Mechanical Horde.txt — event of The Exosphere started by the Draedon's Remote used during the day (Remote's page:
+    /// "When used in day ... it will summon the Mechanical Horde"). 9 waves of strengthened mechanical enemies, each (except
+    /// the 1st) with a challenge boss to defeat; final wave: Mechdusa. No loot other than coins; all players
+    /// dead: cancelled; a wave boss that left comes back. Finished: the Remote no longer works in The Exosphere, and La Ruga appears there
+    /// (on the Scoria vein, ExosphereSystem). Draedon's lines from the page (waves 1, 3, 5, 7, 8, final, end).
+    /// [choix] 10 + 5 × wave enemies to kill per wave (and the boss); enemies x3 HP, x2 damage (shots included); 12 at most at
+    /// once, placed off screen; the dimension switches to night during the event (mechanical bosses leave by day);
+    /// wave bosses keep their loot. TODO: Encrypted Schematic (Exosphere) given by Draedon at the end (and the
+    /// Auric Quantum Cooling Cell it unlocks), Draedon present at the end.
     /// </summary>
     public class MechanicalHorde : ModSystem
     {
@@ -36,7 +36,7 @@ namespace CalamityFandom.Common.Events
         public static bool Active;
         public static int Wave;
         public static int Kills;
-        /// <summary>Événement fini une fois (monde principal, copié dans la dimension) : plus de Remote dans The Exosphere, La Ruga.</summary>
+        /// <summary>Event finished once (main world, copied into the dimension): no more Remote in The Exosphere, La Ruga.</summary>
         public static bool Done;
 
         private static bool bossSpawned, bossDefeated, bossHit;
@@ -48,7 +48,7 @@ namespace CalamityFandom.Common.Events
         private static int Calamity(string name) => ModContent.TryFind("CalamityMod", name, out ModNPC n) ? n.Type : 0;
         private static int Ours(string name) => ModContent.TryFind("CalamityFandom", name, out ModNPC n) ? n.Type : 0;
 
-        /// <summary>Ennemis de chaque vague (tableau de la page).</summary>
+        /// <summary>Enemies of each wave (the page's table).</summary>
         public static int[] WaveEnemies(int wave)
         {
             int gyrator = Calamity("WulfrumGyrator"), hover = Calamity("WulfrumHovercraft"), rover = Calamity("WulfrumRover"),
@@ -72,7 +72,7 @@ namespace CalamityFandom.Common.Events
             return list.Where(t => t > 0).ToArray();
         }
 
-        /// <summary>PNJ qui forment le boss de défi de la vague (vide : pas de boss).</summary>
+        /// <summary>NPCs that make up the wave's challenge boss (empty: no boss).</summary>
         public static int[] WaveBoss(int wave) => (wave switch
         {
             1 => Array.Empty<int>(),
@@ -88,14 +88,14 @@ namespace CalamityFandom.Common.Events
             _ => Array.Empty<int>(),
         }).Where(t => t > 0).ToArray();
 
-        /// <summary>« 1.5x health » : Wulfrum Excavator (vague 3) et Skeletron Prime (vague 6).</summary>
+        /// <summary>"1.5x health": Wulfrum Excavator (wave 3) and Skeletron Prime (wave 6).</summary>
         public static bool ChallengeBoost(int type) =>
             (Wave == 3 && type == Ours("WulfrumExcavatorHead")) || (Wave == 6 && type == NPCID.SkeletronPrime);
 
         public static bool CanStart(Player player) => TheExosphere.Active && Main.dayTime && !Active && !Done
             && !Main.npc.Any(n => n.active && n.boss);
 
-        /// <summary>Lancé par le Draedon's Remote (serveur ou solo).</summary>
+        /// <summary>Started by the Draedon's Remote (server or single player).</summary>
         public static bool Start(Player player)
         {
             if (!TheExosphere.Active || Active || Done)
@@ -185,7 +185,7 @@ namespace CalamityFandom.Common.Events
             Kills = reader.ReadInt16();
         }
 
-        /// <summary>Un ennemi de l'événement est mort (serveur ou solo).</summary>
+        /// <summary>An event enemy died (server or single player).</summary>
         public static void CountKill()
         {
             if (!Active || Wave >= FinalWave)
@@ -194,7 +194,7 @@ namespace CalamityFandom.Common.Events
             Sync();
         }
 
-        /// <summary>Un PNJ du boss de la vague est mort (ou part apprivoisé).</summary>
+        /// <summary>An NPC of the wave boss died (or leaves tamed).</summary>
         public static void BossHit(int type)
         {
             if (Active && WaveBoss(Wave).Contains(type))
@@ -210,7 +210,7 @@ namespace CalamityFandom.Common.Events
                 Reset();
                 return;
             }
-            // « If all players die during the event, it is automatically canceled »
+            // "If all players die during the event, it is automatically canceled"
             if (!Main.player.Any(p => p.active && !p.dead))
             {
                 Say("Mods.CalamityFandom.MechanicalHorde.Failed", new Color(255, 120, 80));
@@ -218,7 +218,7 @@ namespace CalamityFandom.Common.Events
                 Sync();
                 return;
             }
-            // Nuit pendant l'événement (les boss mécaniques partent de jour)
+            // Night during the event (mechanical bosses leave by day)
             if (Main.dayTime)
             {
                 Main.dayTime = false;
@@ -245,7 +245,7 @@ namespace CalamityFandom.Common.Events
             }
         }
 
-        /// <summary>Boss de la vague : appelé après les répliques ; parti sans être vaincu, il revient.</summary>
+        /// <summary>Wave boss: called after the lines; if it left without being defeated, it comes back.</summary>
         private static void UpdateBoss()
         {
             int[] boss = WaveBoss(Wave);
@@ -263,7 +263,7 @@ namespace CalamityFandom.Common.Events
                     bossDefeated = true;
                     return;
                 }
-                // « If a wave boss despawns before the wave is completed, it will automatically spawn back in »
+                // "If a wave boss despawns before the wave is completed, it will automatically spawn back in"
                 bossSpawned = false;
                 bossTimer = 0;
             }
@@ -326,14 +326,14 @@ namespace CalamityFandom.Common.Events
         }
     }
 
-    /// <summary>Ennemis de l'événement : renforcés, seulement des pièces, comptés.</summary>
+    /// <summary>Event enemies: strengthened, coins only, counted.</summary>
     public class MechanicalHordeNPC : GlobalNPC
     {
         public override bool InstancePerEntity => true;
         public bool Horde;
         private bool applied;
 
-        /// <summary>Renforce un ennemi posé par l'événement (serveur ou solo ; les clients le refont en recevant le PNJ).</summary>
+        /// <summary>Strengthens an enemy placed by the event (server or single player; clients redo it when receiving the NPC).</summary>
         public static void Empower(NPC npc)
         {
             var g = npc.GetGlobalNPC<MechanicalHordeNPC>();
@@ -356,10 +356,10 @@ namespace CalamityFandom.Common.Events
         {
             if (!MechanicalHorde.Active)
                 return;
-            // Segments d'un ver de l'événement (Armored Digger) : renforcés comme la tête
+            // Segments of an event worm (Armored Digger): strengthened like the head
             if (source is EntitySource_Parent { Entity: NPC parent } && parent.TryGetGlobalNPC(out MechanicalHordeNPC p) && p.Horde)
                 Empower(npc);
-            // « 1.5x health » des boss de défi
+            // "1.5x health" of the challenge bosses
             if (MechanicalHorde.ChallengeBoost(npc.type))
             {
                 npc.lifeMax = (int)(npc.lifeMax * MechanicalHorde.ChallengeLife);
@@ -376,7 +376,7 @@ namespace CalamityFandom.Common.Events
                 Apply(npc);
         }
 
-        /// <summary>« No enemies spawned during the Mechanical Horde drop loot other than coins ».</summary>
+        /// <summary>"No enemies spawned during the Mechanical Horde drop loot other than coins".</summary>
         public override bool PreKill(NPC npc)
         {
             if (!Horde)
@@ -403,7 +403,7 @@ namespace CalamityFandom.Common.Events
             }
         }
 
-        // Pendant l'événement, seuls ses propres ennemis viennent
+        // During the event, only its own enemies come
         public override void EditSpawnPool(IDictionary<int, float> pool, NPCSpawnInfo spawnInfo)
         {
             if (MechanicalHorde.Active && TheExosphere.Active)
@@ -411,7 +411,7 @@ namespace CalamityFandom.Common.Events
         }
     }
 
-    /// <summary>« All enemies in the event have massively increased ... damage » : leurs tirs aussi.</summary>
+    /// <summary>"All enemies in the event have massively increased ... damage": their shots too.</summary>
     public class MechanicalHordeProjectile : GlobalProjectile
     {
         public override void OnSpawn(Projectile projectile, IEntitySource source)

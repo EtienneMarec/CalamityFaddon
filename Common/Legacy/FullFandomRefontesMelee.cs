@@ -16,65 +16,65 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Common.Legacy
 {
     /// <summary>
-    /// Armes de mêlée que Calamity a refaites après 2.0.1.005 : même règle que <see cref="FullFandomRefontes"/> (Full Fandom
-    /// seulement, fonctionnement de 2.0.1.005 que décrit la page ; Calamity++ garde l'arme actuelle ; stats : WikiStats).
-    /// Projectiles dans Content/Legacy/Projectiles/Melee/LegacyMeleeRefontes1206.cs. Infobulle de la page.
-    /// Lot du 06/12 (168) :
-    /// - Wiki : Abyss Blade.txt — épée (plus d'épée lancée) qui tire des tridents courts (67 % des dégâts, Crush Depth 2 s,
-    ///   explosent) ; l'épée inflige Crush Depth 5 s.
-    /// - Wiki : Depth Crusher.txt — marteau (70 %) qu'on balance, Crush Depth 3 s ; clic droit : sans casser les murs.
-    /// Lot du 06/12 (169) :
-    /// - Wiki : Basher.txt — épée qu'on balance (plus de projectile tenu ni de clic droit), Irradiated 5 s.
-    /// Lot du 06/12 (170) :
-    /// - Wiki : Fallen Paladin_s Hammer.txt — marteau-boomerang à courte portée qui traverse les blocs, Brimstone Flames 4 s,
-    ///   petite explosion (On Fire! 3 s) à chaque coup.
-    /// - Wiki : Galaxy Smasher.txt — marteau-boomerang très rapide, God Slayer Inferno 8 s et 5 lasers Nebula à chaque coup.
-    /// Lot du 06/12 (171) :
-    /// - Wiki : Feralthorn Claymore.txt — deux piliers d'épines sortent du sol près du joueur à chaque coup (une épine lancée
-    ///   depuis l'ennemi chez Calamity), Venom 5 s.
-    /// - Wiki : Mantis Claws.txt — griffes qu'on balance très vite (plus de projectile tenu ni de clic droit), petite
-    ///   explosion visuelle à chaque coup.
-    /// Lot du 06/12 (172) :
-    /// - Wiki : Greentide.txt — épée sans projectile ; à chaque coup, des dents tombent du ciel vers le curseur (Poisoned et
+    /// Melee weapons that Calamity remade after 2.0.1.005: same rule as <see cref="FullFandomRefontes"/> (Full Fandom
+    /// only, behavior of 2.0.1.005 that the page describes; Calamity++ keeps the current weapon; stats: WikiStats).
+    /// Projectiles in Content/Legacy/Projectiles/Melee/LegacyMeleeRefontes1206.cs. Page tooltip.
+    /// Batch of 06/12 (168):
+    /// - Wiki: Abyss Blade.txt — sword (no more thrown sword) that fires short tridents (67% damage, Crush Depth 2 s,
+    ///   they explode); the sword inflicts Crush Depth 5 s.
+    /// - Wiki: Depth Crusher.txt — swung hammer (70%), Crush Depth 3 s; right click: without breaking walls.
+    /// Batch of 06/12 (169):
+    /// - Wiki: Basher.txt — swung sword (no more held projectile nor right click), Irradiated 5 s.
+    /// Batch of 06/12 (170):
+    /// - Wiki: Fallen Paladin_s Hammer.txt — short-range boomerang hammer that goes through blocks, Brimstone Flames 4 s,
+    ///   small explosion (On Fire! 3 s) on each hit.
+    /// - Wiki: Galaxy Smasher.txt — very fast boomerang hammer, God Slayer Inferno 8 s and 5 Nebula lasers on each hit.
+    /// Batch of 06/12 (171):
+    /// - Wiki: Feralthorn Claymore.txt — two thorn pillars come out of the ground near the player on each hit (a thorn thrown
+    ///   from the enemy in Calamity), Venom 5 s.
+    /// - Wiki: Mantis Claws.txt — claws swung very fast (no more held projectile nor right click), small
+    ///   visual explosion on each hit.
+    /// Batch of 06/12 (172):
+    /// - Wiki: Greentide.txt — sword without projectile; on each hit, teeth fall from the sky towards the cursor (Poisoned and
     ///   Venom 5 s).
-    /// - Wiki : Hellkite.txt — grande épée qu'on balance (plus d'épée tenue ni de clic droit) ; geyser de flammes sur chaque
-    ///   ennemi touché (100 % des dégâts de base), On Fire! 5 s.
-    /// Lot du 06/12 (173) :
-    /// - Wiki : Mirror Blade.txt — épée qu'on balance (plus d'épée tenue ni de clic droit) qui tire des éclats s'incurvant
-    ///   vers le joueur ; chaque coup d'épée fixe ses dégâts à dégâts de base + dégâts de contact de l'ennemi (750 au plus).
-    /// Lot du 06/12 (174) : épées qu'on balance (plus de lame lancée ni de posture au clic droit) ; coups critiques : explosion
-    /// d'ombre sur la cible (dégâts directs) ; On Fire! et Shadowflame.
-    /// - Wiki : Forbidden Oathblade.txt — une faux démoniaque.
-    /// - Wiki : True Forbidden Oathblade.txt — trois faux à 50 % des dégâts (ExaltedOathblade chez Calamity).
-    /// - Wiki : Devil_s Devastation.txt — trois grandes faux et trois fourches qui montent de sous l'écran vers le curseur.
-    /// Lot du 06/12 (175) :
-    /// - Wiki : Gilded Proboscis.txt — lance (plus d'épée tenue ni de clic droit) qui rend 1 PV par coup.
-    /// - Wiki : Insidious Impaler.txt — lance (plus de harpon lancé) qui lance un harpon collant et explosif.
-    /// - Wiki : Lacerator.txt — yoyo sans scie de sang : chaque coup accélère la régénération naturelle.
-    /// Lot du 06/12 (176) : épées balancées classiques (plus de grand coup ralenti ni de projectiles au coup d'épée).
-    /// - Wiki : Greatsword of Judgement.txt — orbe blanche qui tire des orbes de côté puis laisse une pluie blanche 10 s.
-    /// - Wiki : Greatsword of Blah.txt — épée arc-en-ciel, même principe, pluie arc-en-ciel 20 s (Orderbringer chez Calamity).
-    /// Lot du 06/12 (177) :
-    /// - Wiki : Crescent Moon.txt — fléau de 2.0.1.005 qui laisse des lunes chercheuses (40 % des dégâts).
-    /// - Wiki : Evil Smasher.txt — marteau-épée balancé (plus d'arme tenue) : +10 % de dégâts, vitesse et recul par ennemi tué
-    ///   (10 fois au plus), perdu en changeant d'objet, -1 quand on est touché ; tombe d'un autel démoniaque sur trois.
-    /// Lot du 06/12 (178) :
-    /// - Wiki : Excelsus.txt — épée balancée (plus d'épée tenue) qui lance trois lames tournoyantes (principale, bleue, rose)
-    ///   et fait jaillir une fontaine de cinq lasers sur l'ennemi frappé (MawOfInfinity chez Calamity).
-    /// Lot du 06/12 (179) :
-    /// - Wiki : Neptune_s Bounty.txt — épée balancée (plus de trident lancé) qui tire un trident semant de petits tridents
-    ///   chercheurs ; Crush Depth 5 s.
-    /// - Wiki : Oblivion.txt, Pandemic.txt — yoyos de 2.0.1.005 qui tirent des lasers de soufre / des Plague Seekers.
-    /// Lot du 06/12 (180) :
-    /// - Wiki : The Mutilator.txt — grande épée balancée (plus d'épée tenue à jauge) : coup sur un ennemi sous 20 % de vie =
-    ///   « bloodsplosion » qui fait tomber des cœurs.
-    /// - Wiki : The Obliterator.txt — yoyo de 2.0.1.005 qui tire des lasers Nebula par ses quatre coins.
-    /// - Wiki : Tumbleweed.txt — fléau de 2.0.1.005 qui lâche un buisson roulant au premier ennemi touché.
-    /// Lot du 06/12 (181) :
-    /// - Wiki : Tyrant Yharim_s Ultisword.txt — épée qui tire une Blazing Phantom Blade chercheuse (Blighted Cleaver chez
-    ///   Calamity) ; l'épée inflige Poisoned 5 s et Venom 2,5 s.
-    /// - Wiki : True Tyrant_s Ultisword.txt — une lame au hasard par coup : Blazing Phantom, Hyper ou Sunlight Blade
-    ///   (Defiled Greatsword) ; mêmes débuffs. Tyrant's Fury : Content/Legacy/Buffs/StatBuffs/TyrantsFury.cs (deux modes).
+    /// - Wiki: Hellkite.txt — swung greatsword (no more held sword nor right click); flame geyser on each
+    ///   enemy hit (100% of base damage), On Fire! 5 s.
+    /// Batch of 06/12 (173):
+    /// - Wiki: Mirror Blade.txt — swung sword (no more held sword nor right click) that fires shards curving
+    ///   towards the player; each sword hit sets its damage to base damage + the enemy's contact damage (750 at most).
+    /// Batch of 06/12 (174): swung swords (no more thrown blade nor right-click stance); critical hits: shadow
+    /// explosion on the target (direct damage); On Fire! and Shadowflame.
+    /// - Wiki: Forbidden Oathblade.txt — one demon scythe.
+    /// - Wiki: True Forbidden Oathblade.txt — three scythes at 50% damage (ExaltedOathblade in Calamity).
+    /// - Wiki: Devil_s Devastation.txt — three large scythes and three pitchforks that rise from below the screen towards the cursor.
+    /// Batch of 06/12 (175):
+    /// - Wiki: Gilded Proboscis.txt — spear (no more held sword nor right click) that restores 1 HP per hit.
+    /// - Wiki: Insidious Impaler.txt — spear (no more thrown harpoon) that launches a sticky, explosive harpoon.
+    /// - Wiki: Lacerator.txt — yoyo without blood saw: each hit speeds up natural regeneration.
+    /// Batch of 06/12 (176): classic swung swords (no more slowed big swing nor projectiles on sword hits).
+    /// - Wiki: Greatsword of Judgement.txt — white orb that fires orbs sideways then leaves a white rain for 10 s.
+    /// - Wiki: Greatsword of Blah.txt — rainbow sword, same principle, rainbow rain for 20 s (Orderbringer in Calamity).
+    /// Batch of 06/12 (177):
+    /// - Wiki: Crescent Moon.txt — flail of 2.0.1.005 that leaves homing moons (40% damage).
+    /// - Wiki: Evil Smasher.txt — swung hammer-sword (no more held weapon): +10% damage, speed and knockback per enemy killed
+    ///   (10 times at most), lost when switching items, -1 when hit; drops from one demon altar in three.
+    /// Batch of 06/12 (178):
+    /// - Wiki: Excelsus.txt — swung sword (no more held sword) that throws three spinning blades (main, blue, pink)
+    ///   and makes a fountain of five lasers spring on the enemy hit (MawOfInfinity in Calamity).
+    /// Batch of 06/12 (179):
+    /// - Wiki: Neptune_s Bounty.txt — swung sword (no more thrown trident) that fires a trident leaving small homing
+    ///   tridents; Crush Depth 5 s.
+    /// - Wiki: Oblivion.txt, Pandemic.txt — yoyos of 2.0.1.005 that fire brimstone lasers / Plague Seekers.
+    /// Batch of 06/12 (180):
+    /// - Wiki: The Mutilator.txt — swung greatsword (no more held sword with a gauge): hit on an enemy under 20% life =
+    ///   "bloodsplosion" that drops hearts.
+    /// - Wiki: The Obliterator.txt — yoyo of 2.0.1.005 that fires Nebula lasers from its four corners.
+    /// - Wiki: Tumbleweed.txt — flail of 2.0.1.005 that releases a tumbleweed on the first enemy hit.
+    /// Batch of 06/12 (181):
+    /// - Wiki: Tyrant Yharim_s Ultisword.txt — sword that fires a homing Blazing Phantom Blade (Blighted Cleaver in
+    ///   Calamity); the sword inflicts Poisoned 5 s and Venom 2.5 s.
+    /// - Wiki: True Tyrant_s Ultisword.txt — one random blade per hit: Blazing Phantom, Hyper or Sunlight Blade
+    ///   (Defiled Greatsword); same debuffs. Tyrant's Fury: Content/Legacy/Buffs/StatBuffs/TyrantsFury.cs (both modes).
     /// </summary>
     public class FullFandomRefontesMelee : GlobalItem
     {
@@ -95,12 +95,12 @@ namespace CalamityFandom.Common.Legacy
             || entity.type == ModContent.ItemType<TheMutilator>() || entity.type == ModContent.ItemType<TheObliterator>()
             || entity.type == ModContent.ItemType<Tumbleweed>() || IsUltisword(entity.type));
 
-        /// <summary>Tyrant Yharim's Ultisword (BlightedCleaver) et True Tyrant's Ultisword (DefiledGreatsword).</summary>
+        /// <summary>Tyrant Yharim's Ultisword (BlightedCleaver) and True Tyrant's Ultisword (DefiledGreatsword).</summary>
         public static bool IsUltisword(int type) => type == ModContent.ItemType<BlightedCleaver>() || type == ModContent.ItemType<DefiledGreatsword>();
 
         public const int EvilSmasherMaxBoost = 10;
 
-        /// <summary>Lance de 2.0.1.005 (useStyle Shoot, projectile tenu qui avance puis revient).</summary>
+        /// <summary>Spear of 2.0.1.005 (useStyle Shoot, held projectile that goes forward then comes back).</summary>
         private static void Spear(Item item, int projectile, float speed)
         {
             item.useStyle = ItemUseStyleID.Shoot;
@@ -114,13 +114,13 @@ namespace CalamityFandom.Common.Legacy
             item.shootSpeed = speed;
         }
 
-        /// <summary>Forbidden Oathblade, True Forbidden Oathblade (ExaltedOathblade) et Devil's Devastation.</summary>
+        /// <summary>Forbidden Oathblade, True Forbidden Oathblade (ExaltedOathblade) and Devil's Devastation.</summary>
         public static bool IsOathblade(int type) => type == ModContent.ItemType<ForbiddenOathblade>()
             || type == ModContent.ItemType<ExaltedOathblade>() || type == ModContent.ItemType<DevilsDevastation>();
 
         public const int MirrorBladeMaxDamage = 750;
 
-        /// <summary>Épée ou outil qu'on balance (2.0.1.005) à la place d'une arme lancée ou tenue.</summary>
+        /// <summary>Swung sword or tool (2.0.1.005) instead of a thrown or held weapon.</summary>
         private static void Swing(Item item)
         {
             item.useStyle = ItemUseStyleID.Swing;
@@ -248,17 +248,17 @@ namespace CalamityFandom.Common.Legacy
             }
         }
 
-        // Depth Crusher : clic droit pour frapper sans casser les murs
+        // Depth Crusher: right click to strike without breaking walls
         public override bool AltFunctionUse(Item item, Player player) => item.type == ModContent.ItemType<DepthCrusher>();
 
         public override bool CanUseItem(Item item, Player player)
         {
             if (item.type == ModContent.ItemType<DepthCrusher>())
                 item.hammer = player.altFunctionUse == 2 ? 0 : DepthCrusherHammer;
-            // Mantis Claws : pas de clic droit (charge de l'arme actuelle)
+            // Mantis Claws: no right click (charge of the current weapon)
             if (item.type == ModContent.ItemType<MantisClaws>() || item.type == ModContent.ItemType<Hellkite>() || item.type == ModContent.ItemType<MirrorBlade>())
                 return player.altFunctionUse != 2;
-            // Lances : une seule à la fois (2.0.1.005) ; Gilded Proboscis : pas de clic droit
+            // Spears: only one at a time (2.0.1.005); Gilded Proboscis: no right click
             if (item.type == ModContent.ItemType<GildedProboscis>() || item.type == ModContent.ItemType<InsidiousImpaler>())
                 return player.altFunctionUse != 2 && player.ownedProjectileCounts[item.shoot] <= 0;
             return true;
@@ -271,7 +271,7 @@ namespace CalamityFandom.Common.Legacy
                 Projectile.NewProjectile(source, position, velocity, type, (int)(damage * 0.67f), knockback, player.whoAmI);
                 return false;
             }
-            // True Forbidden Oathblade : trois faux (-8°, 0°, 8°) à 50 % ; Devil's Devastation : trois faux à 100 % et trois fourches
+            // True Forbidden Oathblade: three scythes (-8°, 0°, 8°) at 50%; Devil's Devastation: three scythes at 100% and three pitchforks
             if (item.type == ModContent.ItemType<ExaltedOathblade>() || item.type == ModContent.ItemType<DevilsDevastation>())
             {
                 bool devil = item.type == ModContent.ItemType<DevilsDevastation>();
@@ -281,8 +281,8 @@ namespace CalamityFandom.Common.Legacy
                     DevilsPitchforks(item, player, source, damage, knockback);
                 return false;
             }
-            // Ultiswords : une Blazing Phantom Blade ; True Tyrant's Ultisword : une des trois lames au hasard, une mise à jour
-            // de plus (les armes actuelles tirent plusieurs vagues depuis le joueur)
+            // Ultiswords: one Blazing Phantom Blade; True Tyrant's Ultisword: one of the three blades at random, one extra
+            // update (the current weapons fire several waves from the player)
             if (IsUltisword(item.type))
             {
                 if (item.type == ModContent.ItemType<DefiledGreatsword>())
@@ -296,7 +296,7 @@ namespace CalamityFandom.Common.Legacy
                     Projectile.NewProjectile(source, position, velocity, type, damage, knockback, player.whoAmI);
                 return false;
             }
-            // Excelsus : trois lames (principale, bleue, rose) à vitesse légèrement aléatoire
+            // Excelsus: three blades (main, blue, pink) at slightly random speed
             if (item.type == ModContent.ItemType<MawOfInfinity>())
             {
                 int[] blades = [ModContent.ProjectileType<LegacyExcelsusMain>(), ModContent.ProjectileType<LegacyExcelsusBlue>(), ModContent.ProjectileType<LegacyExcelsusPink>()];
@@ -304,15 +304,15 @@ namespace CalamityFandom.Common.Legacy
                     Projectile.NewProjectile(source, position, velocity + new Vector2(Main.rand.NextFloat(-1.5f, 1.5f), Main.rand.NextFloat(-1.5f, 1.5f)), blade, damage, knockback, player.whoAmI);
                 return false;
             }
-            // Insidious Impaler : la lance (le Shoot de l'arme actuelle lance le harpon de 2.2.2) ; Greatswords : le Shoot des
-            // armes actuelles ne tire rien (leurs vagues partent pendant le coup)
+            // Insidious Impaler: the spear (the current weapon's Shoot throws the harpoon of 2.2.2); Greatswords: the Shoot of the
+            // current weapons fires nothing (their waves leave during the swing)
             if (item.type == ModContent.ItemType<InsidiousImpaler>() || item.type == ModContent.ItemType<GreatswordofJudgement>()
                 || item.type == ModContent.ItemType<Orderbringer>())
             {
                 Projectile.NewProjectile(source, position, velocity, type, damage, knockback, player.whoAmI);
                 return false;
             }
-            // Mirror Blade : un éclat (le Shoot de l'arme actuelle, qui gère son bouclier d'éclats, n'est pas appelé)
+            // Mirror Blade: one shard (the current weapon's Shoot, which handles its shard shield, is not called)
             if (item.type == ModContent.ItemType<MirrorBlade>())
             {
                 Projectile.NewProjectile(source, position, velocity, type, damage, knockback, player.whoAmI);
@@ -338,7 +338,7 @@ namespace CalamityFandom.Common.Legacy
                 Dust.NewDust(hitbox.TopLeft(), hitbox.Width, hitbox.Height, 33);
         }
 
-        // Evil Smasher : +10 % de vitesse, de dégâts et de recul par cran
+        // Evil Smasher: +10% speed, damage and knockback per stack
         private static float EvilSmasherBonus(Item item, Player player) =>
             item.type == ModContent.ItemType<EvilSmasher>() ? 1f + player.GetModPlayer<FullFandomRefontesMeleePlayer>().EvilSmasherBoost * 0.1f : 1f;
 
@@ -375,16 +375,16 @@ namespace CalamityFandom.Common.Legacy
                 target.AddBuff(BuffID.OnFire, hit.Crit ? fire * 3 : fire);
                 if (hit.Crit)
                 {
-                    // Explosion : 200 % (Forbidden : dégâts de mêlée du joueur, code ; True : dégâts de base, page) ou 400 % des
-                    // dégâts de base (Devil's Devastation, page), sans critique ni recul
+                    // Explosion: 200% (Forbidden: player's melee damage, code; True: base damage, page) or 400% of
+                    // base damage (Devil's Devastation, page), without crit or knockback
                     int burst = forbidden ? player.CalcIntDamage<MeleeDamageClass>(2 * item.damage)
                         : item.type == ModContent.ItemType<ExaltedOathblade>() ? 2 * item.damage : 4 * item.damage;
                     player.ApplyDamageToNPC(target, burst, 0f, 0, false);
                     ShadowflameBurst(target);
                 }
             }
-            // Mirror Blade (2.0.1.005) : dégâts de l'arme = dégâts de base + dégâts de contact de l'ennemi touché, 750 au plus
-            // (jusqu'au prochain coup ; base = valeur de l'infobox, WikiStats)
+            // Mirror Blade (2.0.1.005): weapon damage = base damage + contact damage of the enemy hit, 750 at most
+            // (until the next hit; base = infobox value, WikiStats)
             if (item.type == ModContent.ItemType<MirrorBlade>())
             {
                 int baseDamage = ContentSamples.ItemsByType[item.type].damage;
@@ -440,7 +440,7 @@ namespace CalamityFandom.Common.Legacy
                 target.AddBuff(BuffID.Poisoned, 300);
                 target.AddBuff(BuffID.Venom, 150);
             }
-            // Oathblades : Shadowflame (débuff de Calamity pour les joueurs) et On Fire! (pas de coup critique en JcJ dans 1.4.4)
+            // Oathblades: Shadowflame (Calamity's debuff for players) and On Fire! (no critical hits in PvP in 1.4.4)
             if (IsOathblade(item.type))
             {
                 bool forbidden = item.type == ModContent.ItemType<ForbiddenOathblade>();
@@ -456,7 +456,7 @@ namespace CalamityFandom.Common.Legacy
                 target.AddBuff(ModContent.BuffType<CrushDepth>(), item.type == ModContent.ItemType<AbyssBlade>() ? 300 : 180);
         }
 
-        /// <summary>Feralthorn Claymore : deux piliers d'épines (25 % des dégâts infligés) qui sortent du sol de part et d'autre du joueur.</summary>
+        /// <summary>Feralthorn Claymore: two thorn pillars (25% of the damage dealt) that come out of the ground on each side of the player.</summary>
         private static void FeralthornThorns(Item item, Player player, int damageDone)
         {
             if (player.whoAmI != Main.myPlayer)
@@ -468,7 +468,7 @@ namespace CalamityFandom.Common.Legacy
             Projectile.NewProjectile(source, player.position.X - 40f + Main.rand.Next(-150, 1), player.position.Y + 36f, 0f, -18f, type, damage, 0f, player.whoAmI);
         }
 
-        /// <summary>Mantis Claws : petite explosion purement visuelle (FuckYou sans dégâts) sur l'ennemi touché.</summary>
+        /// <summary>Mantis Claws: small purely visual explosion (FuckYou without damage) on the enemy hit.</summary>
         private static void MantisExplosion(Item item, Player player, Vector2 position)
         {
             if (player.whoAmI == Main.myPlayer)
@@ -477,8 +477,8 @@ namespace CalamityFandom.Common.Legacy
         }
 
         /// <summary>
-        /// Greentide : dents qui tombent du ciel (600 px au-dessus, de plus en plus haut) vers le curseur, chacune aux dégâts
-        /// pleins de l'arme (3 au toucher d'un ennemi, 4 d'un joueur, comme dans le code de 2.0.1.005).
+        /// Greentide: teeth that fall from the sky (600 px above, higher and higher) towards the cursor, each with the full
+        /// damage of the weapon (3 when hitting an enemy, 4 a player, as in the code of 2.0.1.005).
         /// </summary>
         private static void GreentideTeeth(Item item, Player player, int count)
         {
@@ -502,9 +502,9 @@ namespace CalamityFandom.Common.Legacy
         }
 
         /// <summary>
-        /// Devil's Devastation : trois fourches qui partent de 600 px sous le joueur (une par rangée, 100 px d'écart), autour du
-        /// milieu entre le joueur et le curseur, et montent vers le curseur (2.0.1.005 en tirait trois par rangée ; la page dit
-        /// « three pitchforks »).
+        /// Devil's Devastation: three pitchforks that start 600 px below the player (one per row, 100 px apart), around the
+        /// midpoint between the player and the cursor, and rise towards the cursor (2.0.1.005 fired three per row; the page says
+        /// "three pitchforks").
         /// </summary>
         private static void DevilsPitchforks(Item item, Player player, EntitySource_ItemUse_WithAmmo source, int damage, float knockback)
         {
@@ -526,8 +526,8 @@ namespace CalamityFandom.Common.Legacy
         }
 
         /// <summary>
-        /// The Mutilator (2.0.1.005) : « bloodsplosion » sur un ennemi sous 20 % de vie : 1 ou 2 cœurs (pendant un boss : 1 cœur,
-        /// une fois sur deux) et une gerbe de sang.
+        /// The Mutilator (2.0.1.005): "bloodsplosion" on an enemy under 20% life: 1 or 2 hearts (during a boss: 1 heart,
+        /// one time in two) and a spray of blood.
         /// </summary>
         private static void Bloodsplosion(Player player, NPC target)
         {
@@ -559,7 +559,7 @@ namespace CalamityFandom.Common.Legacy
             }
         }
 
-        /// <summary>Explosion d'ombre des coups critiques des Oathblades (poussière 173 de 2.0.1.005).</summary>
+        /// <summary>Shadow explosion of the Oathblades' critical hits (dust 173 of 2.0.1.005).</summary>
         private static void ShadowflameBurst(NPC target)
         {
             SoundEngine.PlaySound(SoundID.Item14, target.Center);
@@ -593,8 +593,8 @@ namespace CalamityFandom.Common.Legacy
         }
 
         /// <summary>
-        /// Hellkite : geyser de flammes sur l'ennemi touché, qui lui inflige 100 % des dégâts de base (sans critique ni recul,
-        /// page et code de 2.0.1.005).
+        /// Hellkite: flame geyser on the enemy hit, which deals it 100% of base damage (without crit or knockback,
+        /// page and code of 2.0.1.005).
         /// </summary>
         private static void HellkiteGeyser(Item item, Player player, NPC target)
         {
@@ -638,7 +638,7 @@ namespace CalamityFandom.Common.Legacy
             if (at < 0)
                 return;
             tooltips.RemoveAll(l => l.Mod == "Terraria" && l.Name.StartsWith("Tooltip"));
-            // Infobulle « Maj » et texte d'ambiance de l'arme actuelle (Mirror Blade) : absents de la page
+            // "Shift" tooltip and flavor text of the current weapon (Mirror Blade): missing from the page
             tooltips.RemoveAll(l => l.Mod == "CalamityMod" && (l.Name.StartsWith("CalamityMod:HoldShift") || l.Name == "CalamityMod:FlavorTooltip"));
             string[] lines = Language.GetTextValue(key).Split('\n');
             for (int i = 0; i < lines.Length; i++)
@@ -647,8 +647,8 @@ namespace CalamityFandom.Common.Legacy
     }
 
     /// <summary>
-    /// Débuffs annoncés dans l'infobulle par Calamity (CalamityItemSets.ExtraDebuffTooltip_Enemy) : en Full Fandom, ceux des
-    /// armes de 2.0.1.005 (la config de mode demande un rechargement : réglé une fois au chargement).
+    /// Debuffs listed in the tooltip by Calamity (CalamityItemSets.ExtraDebuffTooltip_Enemy): in Full Fandom, those of the
+    /// weapons of 2.0.1.005 (the mode config requires a reload: set once at load time).
     /// </summary>
     public class FullFandomRefontesMeleeSets : ModSystem
     {
@@ -659,8 +659,8 @@ namespace CalamityFandom.Common.Legacy
         private delegate void orig_GreentideOnHitPvp(Greentide self, Player player, Player target, Player.HurtInfo hurtInfo);
 
         /// <summary>
-        /// Oathblades : la posture au clic droit (HoldItem fait apparaître la lame tenue) et le refus d'utilisation (lame tenue
-        /// présente, clic droit enfoncé) de l'arme actuelle sont sautés en Full Fandom.
+        /// Oathblades: the right-click stance (HoldItem spawns the held blade) and the refusal of use (held blade
+        /// present, right click held) of the current weapon are skipped in Full Fandom.
         /// </summary>
         private static void SkipOathbladeStance<T>() where T : ModItem
         {
@@ -677,8 +677,8 @@ namespace CalamityFandom.Common.Legacy
         private delegate void hook_UseItemHitbox<T>(orig_UseItemHitbox<T> orig, T self, Player player, ref Rectangle hitbox, ref bool noHitbox);
 
         /// <summary>
-        /// Greatswords : le grand coup des armes actuelles (zone de coup agrandie et limitée à une partie du coup, rotation et
-        /// vague tirée pendant le coup, étoiles ou rayons au premier coup porté) est sauté en Full Fandom.
+        /// Greatswords: the big swing of the current weapons (hit area enlarged and limited to part of the swing, rotation and
+        /// wave fired during the swing, stars or beams on the first hit) is skipped in Full Fandom.
         /// </summary>
         private static void SkipGreatswordSwing<T>() where T : ModItem
         {
@@ -702,8 +702,8 @@ namespace CalamityFandom.Common.Legacy
         }
 
         /// <summary>
-        /// Ultiswords : les débuffs (Venom et Hellfire) et la poussière des armes actuelles sont sautés en Full Fandom (ceux de
-        /// 2.0.1.005 sont dans FullFandomRefontesMelee).
+        /// Ultiswords: the debuffs (Venom and Hellfire) and the dust of the current weapons are skipped in Full Fandom (those of
+        /// 2.0.1.005 are in FullFandomRefontesMelee).
         /// </summary>
         private static void SkipHitEffects<T>() where T : ModItem
         {
@@ -733,10 +733,10 @@ namespace CalamityFandom.Common.Legacy
             SkipOathbladeStance<ForbiddenOathblade>();
             SkipOathbladeStance<ExaltedOathblade>();
             SkipOathbladeStance<DevilsDevastation>();
-            // Le Basher actuel refuse toute utilisation (CanUseItem => false : tout passe par son projectile tenu)
+            // The current Basher refuses any use (CanUseItem => false: everything goes through its held projectile)
             MonoModHooks.Add(typeof(Basher).GetMethod(nameof(Basher.CanUseItem)),
                 (orig_BasherCanUseItem orig, Basher self, Player player) => FandomMode.IsFull || orig(self, player));
-            // Feralthorn Claymore : en Full Fandom, ses épines de 2.0.1.005 remplacent celle de l'arme actuelle (FullFandomRefontesMelee)
+            // Feralthorn Claymore: in Full Fandom, its thorns of 2.0.1.005 replace the current weapon's (FullFandomRefontesMelee)
             MonoModHooks.Add(typeof(FeralthornClaymore).GetMethod(nameof(FeralthornClaymore.OnHitNPC)),
                 (orig_FeralthornOnHitNPC orig, FeralthornClaymore self, Player player, NPC target, NPC.HitInfo hit, int damageDone) =>
                 {
@@ -749,7 +749,7 @@ namespace CalamityFandom.Common.Legacy
                     if (!FandomMode.IsFull)
                         orig(self, player, target, hurtInfo);
                 });
-            // Greentide : en Full Fandom, ses dents de 2.0.1.005 remplacent les rangées de dents de l'arme actuelle
+            // Greentide: in Full Fandom, its teeth of 2.0.1.005 replace the rows of teeth of the current weapon
             MonoModHooks.Add(typeof(Greentide).GetMethod(nameof(Greentide.OnHitNPC)),
                 (orig_GreentideOnHitNPC orig, Greentide self, Player player, NPC target, NPC.HitInfo hit, int damageDone) =>
                 {
@@ -781,7 +781,7 @@ namespace CalamityFandom.Common.Legacy
             CalamityMod.Systems.Collections.CalamityItemSets.ExtraDebuffTooltip_Enemy[ModContent.ItemType<NeptunesBounty>()] = [ModContent.BuffType<CrushDepth>()];
             CalamityMod.Systems.Collections.CalamityItemSets.ExtraDebuffTooltip_Enemy[ModContent.ItemType<TheMutilator>()] = [];
             CalamityMod.Systems.Collections.CalamityItemSets.ExtraDebuffTooltip_Enemy[ModContent.ItemType<TheObliterator>()] = [BuffID.OnFire, BuffID.Frostburn];
-            // Tumbleweed : Calamity 2.2.2 double les dégâts affichés pour sa masse ; pas pour le fléau de 2.0.1.005
+            // Tumbleweed: Calamity 2.2.2 doubles the displayed damage for its mace; not for the flail of 2.0.1.005
             ItemID.Sets.ToolTipDamageMultiplier[ModContent.ItemType<Tumbleweed>()] = 1f;
             CalamityMod.Systems.Collections.CalamityItemSets.ExtraDebuffTooltip_Enemy[ModContent.ItemType<BlightedCleaver>()] = [BuffID.Poisoned, BuffID.Venom];
             CalamityMod.Systems.Collections.CalamityItemSets.ExtraDebuffTooltip_Enemy[ModContent.ItemType<DefiledGreatsword>()] = [BuffID.Poisoned, BuffID.Venom];
@@ -792,12 +792,12 @@ namespace CalamityFandom.Common.Legacy
     }
 
     /// <summary>
-    /// Basher en Full Fandom : Calamity fait apparaître son projectile tenu (BasherHoldout) dès qu'on tient l'arme et qu'il
-    /// n'y en a pas (CalamityPlayer.PostUpdateMiscEffects) ; on en compte un avant (PostUpdateEquips) pour qu'il ne vienne pas.
+    /// Basher in Full Fandom: Calamity spawns its held projectile (BasherHoldout) as soon as the weapon is held and there
+    /// is none (CalamityPlayer.PostUpdateMiscEffects); we count one beforehand (PostUpdateEquips) so that it does not come.
     /// </summary>
     public class FullFandomRefontesMeleePlayer : ModPlayer
     {
-        /// <summary>Crans de l'Evil Smasher (Full Fandom) : evilSmasherBoost de CalamityPlayer en 2.0.1.005.</summary>
+        /// <summary>Evil Smasher stacks (Full Fandom): CalamityPlayer's evilSmasherBoost in 2.0.1.005.</summary>
         public int EvilSmasherBoost;
 
         public override void UpdateDead() => EvilSmasherBoost = 0;
@@ -810,7 +810,7 @@ namespace CalamityFandom.Common.Legacy
 
         public override void PostUpdate()
         {
-            // Perdu dès qu'on tient un autre objet
+            // Lost as soon as another item is held
             if (EvilSmasherBoost > 0 && Player.HeldItem.type != ModContent.ItemType<EvilSmasher>())
                 EvilSmasherBoost = 0;
         }
@@ -826,8 +826,8 @@ namespace CalamityFandom.Common.Legacy
     }
 
     /// <summary>
-    /// Evil Smasher en Full Fandom : tombe d'un autel démoniaque (ou carmin) sur trois brisés en Hardmode, comme en
-    /// 2.0.1.005 (CalamityGlobalTile.Drop) ; le sacrifice d'un Pwnhammer sur un autel de Calamity 2.2.2 reste possible.
+    /// Evil Smasher in Full Fandom: drops from one demon (or crimson) altar in three broken in Hardmode, as in
+    /// 2.0.1.005 (CalamityGlobalTile.Drop); sacrificing a Pwnhammer on an altar of Calamity 2.2.2 remains possible.
     /// </summary>
     public class FullFandomEvilSmasherAltar : GlobalTile
     {

@@ -14,8 +14,8 @@ namespace CalamityFandom.Content.Items
     /// recettes du wiki (Starborn Moth Trophy pour son objet de lore).
     /// Masque : vanité de tête (« rare = 1 », sans prix sur la page : 75 pièces d'argent comme ceux de Calamity).
     /// Trophée : « rare = 1 », « sell = 1 gold », « use = 14 », 3 × 3 sur un mur, comme ceux de Calamity.
-    /// Wiki : Boss Masks.txt
-    /// Wiki : Trophies.txt
+    /// Wiki: Boss Masks.txt
+    /// Wiki: Trophies.txt
     /// </summary>
     [Autoload(false)]
     public class WikiTrophyItem : ModItem

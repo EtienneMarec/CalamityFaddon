@@ -7,7 +7,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Buffs
 {
     /// <summary>
-    /// Wiki : Fungal Clump _buff_.txt — le sbire du Fungal Clump (accessoire de Calamity) : 10 dégâts de base que les bonus
+    /// Wiki: Fungal Clump _buff_.txt — le sbire du Fungal Clump (accessoire de Calamity) : 10 dégâts de base que les bonus
     /// de dégâts du joueur ne changent pas, orbes de soin de 2 PV chacun (Calamity : dégâts de la meilleure classe, 1 PV).
     /// Dans les deux modes (valeurs propres au wiki : en 2.0.1.005, le soin valait 25 % des dégâts).
     /// The Amalgam (250 de base sur la page) n'invoque plus le sbire dans Calamity 2.2.2 : non fait.

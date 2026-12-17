@@ -29,7 +29,7 @@ namespace CalamityFandom.Content.Items.Placeables
         }
     }
 
-    /// <summary>Wiki : Bronze Smelter.txt — station 3 × 3 (mobilier Bronze), source de lumière ; « No value ».</summary>
+    /// <summary>Wiki: Bronze Smelter.txt — station 3 × 3 (mobilier Bronze), source de lumière ; « No value ».</summary>
     public class BronzeSmelter : WikiStation
     {
         protected override int TileType => ModContent.TileType<Tiles.BronzeSmelterTile>();
@@ -37,7 +37,7 @@ namespace CalamityFandom.Content.Items.Placeables
     }
 
     /// <summary>
-    /// Wiki : Scroll Press.txt — station 3 × 2 pour les parchemins, qui sert aussi de Loom, Sawmill, Dye Vat et de source
+    /// Wiki: Scroll Press.txt — station 3 × 2 pour les parchemins, qui sert aussi de Loom, Sawmill, Dye Vat et de source
     /// d'eau.
     /// </summary>
     public class ScrollPress : WikiStation
@@ -47,7 +47,7 @@ namespace CalamityFandom.Content.Items.Placeables
     }
 
     /// <summary>
-    /// Wiki : Entropic Refiner.txt — station pour la Quark-Gluon Sludge et les Omnicidal Sludge Bars, qui sert aussi de Static
+    /// Wiki: Entropic Refiner.txt — station pour la Quark-Gluon Sludge et les Omnicidal Sludge Bars, qui sert aussi de Static
     /// Refiner, de Crystal Ball et de source d'eau, de lave, de miel et de Shimmer. [technique] 4 × 4 cases comme l'image du
     /// bloc posé (la page dit 3 × 3).
     /// </summary>
@@ -57,7 +57,7 @@ namespace CalamityFandom.Content.Items.Placeables
         protected override int Rarity => ItemRarityID.Blue;
     }
 
-    /// <summary>Wiki : Advanced Void Condenser.txt — station 3 × 3 (mobilier Skylac), source de lumière ; rareté « C1 » → 0.</summary>
+    /// <summary>Wiki: Advanced Void Condenser.txt — station 3 × 3 (mobilier Skylac), source de lumière ; rareté « C1 » → 0.</summary>
     public class AdvancedVoidCondenser : WikiStation
     {
         protected override int TileType => ModContent.TileType<Tiles.AdvancedVoidCondenserTile>();

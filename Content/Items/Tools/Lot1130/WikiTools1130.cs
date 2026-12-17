@@ -21,7 +21,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Tools.Lot1130
 {
     /// <summary>
-    /// Wiki : Rod of Harmony.txt — forme « Exhume » de la Rod of Discord (Brimstone Locus de Calamity) : téléporte au curseur,
+    /// Wiki: Rod of Harmony.txt — forme « Exhume » de la Rod of Discord (Brimstone Locus de Calamity) : téléporte au curseur,
     /// seulement après la Boss Rush ; Chaos State 15 s (pas d'autre téléportation, -30 % de dégâts, chute accélérée) ; une
     /// fois sur cinq, un effet au hasard parmi les 15 de la page ; dans l'Abysse, tue sur le coup.
     /// </summary>
@@ -65,7 +65,7 @@ namespace CalamityFandom.Content.Items.Tools.Lot1130
     }
 
     /// <summary>
-    /// Wiki : Umbren Sprayer.txt — jet de brume du chaos (40 blocs, très rapide, à travers les blocs et les ennemis) qui ne
+    /// Wiki: Umbren Sprayer.txt — jet de brume du chaos (40 blocs, très rapide, à travers les blocs et les ennemis) qui ne
     /// blesse pas : tout PNJ touché (ennemi, bestiole, PNJ de ville, boss) disparaît en fumée violette, sans butin, et un boss
     /// n'est pas compté comme vaincu. Sans munitions ni mana. Lâché par Umbrus (TODO).
     /// </summary>
@@ -92,7 +92,7 @@ namespace CalamityFandom.Content.Items.Tools.Lot1130
     }
 
     /// <summary>
-    /// Wiki : Aurikia-5220.txt — réunit le Shellphone, l'Asgardian Aegis, les Seeking Mechanisms, le XO-Tell, le Q.C.S.T.T. et
+    /// Wiki: Aurikia-5220.txt — réunit le Shellphone, l'Asgardian Aegis, les Seeking Mechanisms, le XO-Tell, le Q.C.S.T.T. et
     /// le Stat Meter. Dans l'inventaire : toutes les informations du Shellphone ; mis en favori : effets de l'Asgardian Aegis
     /// (dont son dash). Utilisé : retour au point d'apparition. [technique] Le menu de téléportation (laboratoires,
     /// sous-mondes) et le journal de messages (XO-Tell, pas encore fait) ne sont pas là ; un exemplaire par joueur et l'interdiction de

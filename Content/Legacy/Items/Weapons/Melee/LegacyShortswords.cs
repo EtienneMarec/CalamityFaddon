@@ -1,4 +1,4 @@
-// Adapté de Calamity Mod (épées courtes retirées en 2022), © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
+// Adapted from Calamity Mod (shortswords removed in 2022), © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
 // SPDX-FileCopyrightText: Azafure, LLC
 // SPDX-FileCopyrightText: 2026 Etienne Marec (adaptation)
 // SPDX-License-Identifier: LicenseRef-Calamity
@@ -45,7 +45,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
         }
     }
 
-    /// <summary>Wiki : Leeching Dagger.txt — un ennemi touché libère une sangsue qui cherche un ennemi et soigne de 2 PV.</summary>
+    /// <summary>Wiki: Leeching Dagger.txt — un ennemi touché libère une sangsue qui cherche un ennemi et soigne de 2 PV.</summary>
     public class LeechingDagger : LegacyShortsword
     {
         protected override int Damage => 33;
@@ -56,7 +56,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
         protected override int StabProjectile => ModContent.ProjectileType<LeechingDaggerProj>();
     }
 
-    /// <summary>Wiki : Bloody Rupture.txt — un ennemi tué libère un orbe de sang qui cherche un ennemi et soigne de 2 PV.</summary>
+    /// <summary>Wiki: Bloody Rupture.txt — un ennemi tué libère un orbe de sang qui cherche un ennemi et soigne de 2 PV.</summary>
     public class BloodyRupture : LegacyShortsword
     {
         protected override int Damage => 33;
@@ -67,7 +67,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
         protected override int StabProjectile => ModContent.ProjectileType<BloodyRuptureProj>();
     }
 
-    /// <summary>Wiki : Ancient Shiv.txt — un ennemi tué libère un nuage d'aura bleue (5 s, moitié des dégâts, perce sans fin).</summary>
+    /// <summary>Wiki: Ancient Shiv.txt — un ennemi tué libère un nuage d'aura bleue (5 s, moitié des dégâts, perce sans fin).</summary>
     public class AncientShiv : LegacyShortsword
     {
         protected override int Damage => 35;
@@ -79,7 +79,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
     }
 
     /// <summary>
-    /// Wiki : Tomatus.txt — ancienne Flameburst Shortsword de Calamity (renommée Tomutus puis Tomatus par le Fandom) : un ennemi
+    /// Wiki: Tomatus.txt — ancienne Flameburst Shortsword de Calamity (renommée Tomutus puis Tomatus par le Fandom) : un ennemi
     /// touché explose (explosion de Calamity, 75 % des dégâts, On Fire! 3 s).
     /// </summary>
     public class Tomatus : LegacyShortsword
@@ -92,7 +92,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
         protected override int StabProjectile => ModContent.ProjectileType<TomatusProj>();
     }
 
-    /// <summary>Wiki : Night_s Stabber.txt — un ennemi touché libère une énergie sombre qui cherche un autre ennemi (pleins dégâts).</summary>
+    /// <summary>Wiki: Night_s Stabber.txt — un ennemi touché libère une énergie sombre qui cherche un autre ennemi (pleins dégâts).</summary>
     public class NightsStabber : LegacyShortsword
     {
         protected override int Damage => 60;
@@ -103,7 +103,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
         protected override int StabProjectile => ModContent.ProjectileType<NightsStabberProj>();
     }
 
-    /// <summary>Wiki : Eutrophic Shank.txt — chaque estoc projette une étincelle électrique qui reste au sol (40 % des dégâts).</summary>
+    /// <summary>Wiki: Eutrophic Shank.txt — chaque estoc projette une étincelle électrique qui reste au sol (40 % des dégâts).</summary>
     public class EutrophicShank : LegacyShortsword
     {
         protected override int Damage => 35;

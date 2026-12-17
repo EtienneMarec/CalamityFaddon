@@ -1,4 +1,4 @@
-// Adapté de Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
+// Adapted from Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
 // SPDX-FileCopyrightText: Azafure, LLC
 // SPDX-FileCopyrightText: 2026 Etienne Marec (adaptation)
 // SPDX-License-Identifier: LicenseRef-Calamity
@@ -11,7 +11,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki : Aquatic Discharge.txt — épée courte du Desert Scourge, retirée de Calamity. Valeurs du wiki : use 12 (18 dans
+    /// Wiki: Aquatic Discharge.txt — épée courte du Desert Scourge, retirée de Calamity. Valeurs du wiki : use 12 (18 dans
     /// le vieux code), vente 40 argent. Comportement de la page : étincelles électriques quand un ennemi meurt (le vieux
     /// code en lançait à chaque coup). Shortflurry (Electrified 5 s) : Common/Shortstrike, données de la page Shortstrike.
     /// Lâchée par le Desert Scourge (butin du wiki), éléments Water/Stab par le système d'éléments.

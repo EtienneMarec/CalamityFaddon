@@ -14,17 +14,17 @@ using Terraria.ModLoader.IO;
 namespace CalamityFandom.Common.Systems
 {
     /// <summary>
-    /// Wiki : Secret player names.txt — noms de personnage secrets (14/12) ; les deux modes.
-    /// « Jungle Jyrant Jharim » / « Jharim » : traînée permanente d'Auric Ore sous le joueur ; les coffres qu'il ouvre sont
-    /// remplis d'Auric Bars (contenu écrasé) ; Auric Tesla armor en apparence, impossible à retirer.
-    /// « YuH » : le joueur est un Aero Slime : vol infini, peu de PV, la plupart des accessoires de mouvement sans effet.
-    /// « Dron » : PV max divisés par 2, déplacement et saut très rapides, lueur de 10 cases ; une arme de Miracle Matter au
-    /// hasard au départ, très affaiblie, qui gagne en puissance avec les boss vaincus.
-    /// [choix] Jharim : une case d'Auric Ore sous les pieds quand elle est vide (pas dans les dimensions) ; casque de mage.
-    /// YuH : PV max 100 ; vol en maintenant le saut (comme des ailes sans fin) ; dessiné avec le sprite de l'Aero Slime de
-    /// Calamity. Dron : vitesse et saut x2 ; arme donnée une fois par personnage, dégâts de 10 % à 100 % selon la part des
-    /// boss principaux vaincus. Pas faits : le corps sans torse de 2 cases de haut (Dron), et les noms « Crab secret »
-    /// (mort définitive), « Fanny » (IA qui joue) et « Xeroc » (fermeture du jeu, personnage supprimé, fond d'écran).
+    /// Wiki: Secret player names.txt — secret character names (14/12); both modes.
+    /// "Jungle Jyrant Jharim" / "Jharim": permanent trail of Auric Ore under the player; the chests they open are
+    /// filled with Auric Bars (content overwritten); Auric Tesla armor as vanity, impossible to remove.
+    /// "YuH": the player is an Aero Slime: infinite flight, little HP, most movement accessories have no effect.
+    /// "Dron": max HP halved, very fast movement and jumps, 10-tile glow; a random Miracle Matter weapon at
+    /// the start, heavily weakened, which grows stronger with the bosses defeated.
+    /// [choix] Jharim: one Auric Ore tile under the feet when it is empty (not in dimensions); mage helmet.
+    /// YuH: max HP 100; flight by holding jump (like endless wings); drawn with Calamity's Aero Slime
+    /// sprite. Dron: speed and jump x2; weapon given once per character, damage from 10% to 100% depending on the share of
+    /// main bosses defeated. Not done: the torso-less body 2 tiles tall (Dron), and the names "Crab secret"
+    /// (permanent death), "Fanny" (AI that plays) and "Xeroc" (game closing, character deleted, wallpaper).
     /// </summary>
     public class SecretPlayerNames : ModPlayer
     {
@@ -32,7 +32,7 @@ namespace CalamityFandom.Common.Systems
         public bool YuH => Player.name == "YuH";
         public bool Dron => Player.name == "Dron";
 
-        /// <summary>Arme de Miracle Matter déjà donnée (Dron).</summary>
+        /// <summary>Miracle Matter weapon already given (Dron).</summary>
         public bool DronGift;
 
         private static readonly string[] MiracleWeapons = { "Exoblade", "HeavenlyGale", "MagnomalyCannon", "Photoviscerator", "Celestus", "Supernova",
@@ -67,7 +67,7 @@ namespace CalamityFandom.Common.Systems
             for (int i = 0; i < 3; i++)
                 if (ModContent.TryFind("CalamityMod", set[i], out ModItem piece) && Player.armor[10 + i].type != piece.Type)
                 {
-                    // Le vêtement d'avant revient dans l'inventaire (sinon perdu)
+                    // The previous clothing goes back into the inventory (otherwise lost)
                     if (!Player.armor[10 + i].IsAir && Player.whoAmI == Main.myPlayer)
                         Player.QuickSpawnItem(Player.GetSource_Misc("Jharim"), Player.armor[10 + i].Clone(), Player.armor[10 + i].stack);
                     Player.armor[10 + i] = new Item(piece.Type);
@@ -87,7 +87,7 @@ namespace CalamityFandom.Common.Systems
                 NetMessage.SendTileSquare(-1, below.X, below.Y, 1);
         }
 
-        /// <summary>Coffre ouvert par Jharim : rempli d'Auric Bars.</summary>
+        /// <summary>Chest opened by Jharim: filled with Auric Bars.</summary>
         private void JharimChest()
         {
             if (Player.chest < 0 || Player.whoAmI != Main.myPlayer || !ModContent.TryFind("CalamityMod", "AuricBar", out ModItem bar))
@@ -114,7 +114,7 @@ namespace CalamityFandom.Common.Systems
                 JharimArmor();
             if (YuH)
             {
-                // « Most movement accessories won't work »
+                // "Most movement accessories won't work"
                 Player.accRunSpeed = Player.maxRunSpeed;
                 Player.rocketBoots = Player.vanityRocketBoots = 0;
                 Player.blockExtraJumps = true;
@@ -155,7 +155,7 @@ namespace CalamityFandom.Common.Systems
 
         public override void PostUpdateRunSpeeds()
         {
-            // YuH : vol sans fin en maintenant le saut
+            // YuH: endless flight by holding jump
             if (!YuH || Player.dead || Player.mount.Active)
                 return;
             if (Player.controlJump)
@@ -172,7 +172,7 @@ namespace CalamityFandom.Common.Systems
             damage *= 0.1f + 0.9f * BossProgress();
         }
 
-        /// <summary>Part des boss principaux vaincus (Dron : puissance de l'arme de Miracle Matter).</summary>
+        /// <summary>Share of main bosses defeated (Dron: power of the Miracle Matter weapon).</summary>
         private static float BossProgress()
         {
             bool[] downed =
@@ -190,14 +190,14 @@ namespace CalamityFandom.Common.Systems
         {
             if (!YuH)
                 return;
-            // L'Aero Slime remplace le joueur (dessiné par AeroSlimeLayer)
+            // The Aero Slime replaces the player (drawn by AeroSlimeLayer)
             foreach (var layer in PlayerDrawLayerLoader.Layers)
                 if (layer is not AeroSlimeLayer)
                     layer.Hide();
         }
     }
 
-    /// <summary>« YuH » : sprite de l'Aero Slime de Calamity (4 images) à la place du joueur.</summary>
+    /// <summary>"YuH": Calamity's Aero Slime sprite (4 frames) instead of the player.</summary>
     public class AeroSlimeLayer : PlayerDrawLayer
     {
         public override Position GetDefaultPosition() => new AfterParent(PlayerDrawLayers.FrontAccFront);

@@ -1,4 +1,4 @@
-// Adapté de Calamity Mod (objets retirés en 2022), © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
+// Adapted from Calamity Mod (items removed in 2022), © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
 // SPDX-FileCopyrightText: Azafure, LLC
 // SPDX-FileCopyrightText: 2026 Etienne Marec (adaptation)
 // SPDX-License-Identifier: LicenseRef-Calamity
@@ -18,7 +18,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Typeless
 {
     /// <summary>
-    /// Wiki : Marked Magnum.txt — arme sans classe (tous les bonus de dégâts à la fois), sans munitions ni mana, jamais de
+    /// Wiki: Marked Magnum.txt — arme sans classe (tous les bonus de dégâts à la fois), sans munitions ni mana, jamais de
     /// critique ; ses tirs infligent Marked 8 s.
     /// </summary>
     public class MarkedMagnum : ModItem
@@ -52,7 +52,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Typeless
 namespace CalamityFandom.Content.Legacy.Items.Potions
 {
     /// <summary>
-    /// Wiki : Purified Jam.txt — buff Invincible 10 s (5 s en Death Mode et pendant le Boss Rush), Potion Sickness 30 s
+    /// Wiki: Purified Jam.txt — buff Invincible 10 s (5 s en Death Mode et pendant le Boss Rush), Potion Sickness 30 s
     /// (25 s avec la Philosopher's Stone) ; inutilisable sous Potion Sickness. Lâchée par The Slime God (butin du wiki).
     /// </summary>
     public class PurifiedJam : ModItem
@@ -95,7 +95,7 @@ namespace CalamityFandom.Content.Legacy.Items.Potions
     }
 
     /// <summary>
-    /// Wiki : Revivify Potion.txt — buff Revivify 3 min : les attaques ennemies soignent du 1/15 de leurs dégâts, après
+    /// Wiki: Revivify Potion.txt — buff Revivify 3 min : les attaques ennemies soignent du 1/15 de leurs dégâts, après
     /// coup (sans effet sur un coup mortel).
     /// </summary>
     public class RevivifyPotion : ModItem

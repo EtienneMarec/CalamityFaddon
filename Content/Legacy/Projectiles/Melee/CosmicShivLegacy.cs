@@ -1,4 +1,4 @@
-// Adapté de Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
+// Adapted from Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
 // SPDX-FileCopyrightText: Azafure, LLC
 // SPDX-FileCopyrightText: 2026 Etienne Marec (adaptation)
 // SPDX-License-Identifier: LicenseRef-Calamity
@@ -15,7 +15,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Projectiles.Melee
 {
     /// <summary>
-    /// Wiki : Cosmic Shiv.txt — estoc du Cosmic Shiv de 2.0.1.005 (Full Fandom, Common/Legacy/FullFandomLegacyWeapons) : tire un
+    /// Wiki: Cosmic Shiv.txt — estoc du Cosmic Shiv de 2.0.1.005 (Full Fandom, Common/Legacy/FullFandomLegacyWeapons) : tire un
     /// orbe cosmique à tête chercheuse (moitié des dégâts) ; contact : Brimstone Flames, Frostburn, Holy Flames et God Slayer
     /// Inferno 2 s (page).
     /// </summary>

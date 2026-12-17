@@ -1,4 +1,4 @@
-// Adapté de Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
+// Adapted from Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
 // SPDX-FileCopyrightText: Azafure, LLC
 // SPDX-FileCopyrightText: 2026 Etienne Marec (adaptation)
 // SPDX-License-Identifier: LicenseRef-Calamity
@@ -12,7 +12,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Magic
 {
     /// <summary>
-    /// Wiki : Starfall.txt — tome retiré de Calamity : 5 étoiles astrales tombent sur le curseur (projectile encore dans
+    /// Wiki: Starfall.txt — tome retiré de Calamity : 5 étoiles astrales tombent sur le curseur (projectile encore dans
     /// Calamity). Valeurs du wiki : 50 dégâts (57 dans le vieux code), critique 29 % (4 + 25), vente 19 or, rareté 9.
     /// </summary>
     public class Starfall : ModItem

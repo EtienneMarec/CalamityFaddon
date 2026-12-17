@@ -20,7 +20,7 @@ using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 namespace CalamityFandom.Content.NPCs.SupremeCryogen
 {
     /// <summary>
-    /// Wiki : Supreme Cryogen.txt — « le dieu des Cryogen », boss final optionnel de la route élémentaire (Endings, après le
+    /// Wiki: Supreme Cryogen.txt — « le dieu des Cryogen », boss final optionnel de la route élémentaire (Endings, après le
     /// Genesis event), après le Moon Lord et avant Providence (Challenges) : l'ancien Cryogen (image 1.1.5) entouré d'éclats,
     /// {{dv|110 000|130 000|140 880}} PV. Il fait venir deux clones de Cryogen à la fois, Pathogen et Scramodogen (Challenges) ;
     /// une fois les deux morts, on l'affronte : chaque éclat a 25 000 PV, et quand ils sont tous détruits il vole très vite.

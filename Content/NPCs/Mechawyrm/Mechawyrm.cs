@@ -16,7 +16,7 @@ using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 namespace CalamityFandom.Content.NPCs.Mechawyrm
 {
     /// <summary>
-    /// Wiki : Mechawyrm.txt — mini-boss Godseeker de la Martian Madness d'après The Starborn Moth (vague 8, puis vagues
+    /// Wiki: Mechawyrm.txt — mini-boss Godseeker de la Martian Madness d'après The Starborn Moth (vague 8, puis vagues
     /// suivantes avec moins de vie), appelable hors de l'événement par l'Interplanetary Worm Food (page Martian Boss
     /// Summoning Items). Ver volant de 75 segments, vie commune 700 000 / 950 000 (450 000 / 600 500 après la vague 8),
     /// insensible à tous les debuffs, 25 platine. Tête : 15 défense, 25 % DR, contact 150 (dégâts à la défense, Embers of

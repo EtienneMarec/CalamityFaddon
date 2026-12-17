@@ -82,7 +82,7 @@ namespace CalamityFandom.Content.NPCs.Lot1130
         public override void ModifyNPCLoot(NPCLoot npcLoot) => npcLoot.Add(ItemDropRule.Common(ModContent.ItemType<EssenceofEleum>(), EleumDenominator));
     }
 
-    /// <summary>Wiki : Cryocore.txt — petit Cryocore (220 PV, 35 dégâts, 6 défense, Essence of Eleum 33 %).</summary>
+    /// <summary>Wiki: Cryocore.txt — petit Cryocore (220 PV, 35 dégâts, 6 défense, Essence of Eleum 33 %).</summary>
     public class CryocoreSmall : Cryocore
     {
         protected override int Life => 220;
@@ -119,7 +119,7 @@ namespace CalamityFandom.Content.NPCs.Lot1130
     }
 
     /// <summary>
-    /// Wiki : Gilded Spirit.txt — après Polterghast, dans le Donjon : chaque ennemi tué a 0,25 % (1 % en Expert) de chances
+    /// Wiki: Gilded Spirit.txt — après Polterghast, dans le Donjon : chaque ennemi tué a 0,25 % (1 % en Expert) de chances
     /// d'en faire apparaître un ; il fuit le joueur pour disparaître hors de l'écran et lâche énormément de pièces et des
     /// Phantoplasm. 10 % de Glistening Spirits, deux fois plus rapides et plus riches.
     /// </summary>
@@ -179,7 +179,7 @@ namespace CalamityFandom.Content.NPCs.Lot1130
         public override Color? GetAlpha(Color drawColor) => Color.Lerp(drawColor, Color.White, 0.5f) * NPC.Opacity;
     }
 
-    /// <summary>Wiki : Gilded Spirit.txt (Glistening Spirit) — 2000 PV (4000 en Expert), deux fois plus rapide, plus riche.</summary>
+    /// <summary>Wiki: Gilded Spirit.txt (Glistening Spirit) — 2000 PV (4000 en Expert), deux fois plus rapide, plus riche.</summary>
     public class GlisteningSpirit : GildedSpirit
     {
         protected override float Speed => 12f;
@@ -220,7 +220,7 @@ namespace CalamityFandom.Content.NPCs.Lot1130
     }
 
     /// <summary>
-    /// Wiki : Aquatic Parasite.txt — Sulphurous Sea : nage vers le joueur et saute très haut hors de l'eau pour l'attraper ;
+    /// Wiki: Aquatic Parasite.txt — Sulphurous Sea : nage vers le joueur et saute très haut hors de l'eau pour l'attraper ;
     /// Irradiated 2 s. 30 PV / 15 dégâts avant le Hardmode, 200 / 35 en Hardmode (doublés en Expert).
     /// </summary>
     public class AquaticParasite : ModNPC
@@ -289,7 +289,7 @@ namespace CalamityFandom.Content.NPCs.Lot1130
     }
 
     /// <summary>
-    /// Wiki : Lava Squid.txt — Abysse, près de la Scoria Ore : nage lentement au hasard (comme un calmar), lance des boules de
+    /// Wiki: Lava Squid.txt — Abysse, près de la Scoria Ore : nage lentement au hasard (comme un calmar), lance des boules de
     /// feu quand il voit un joueur ; bioluminescent. Butin par WikiLoot (infobox).
     /// </summary>
     public class LavaSquid : ModNPC

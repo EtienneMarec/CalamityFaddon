@@ -16,10 +16,10 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Common.NPCs
 {
     /// <summary>
-    /// Wiki : Ravager.txt (Revengeance Mode, Death Mode) — Full Fandom. Revengeance : 10 % de chances, à chaque tir des yeux,
-    /// de tirer un obus-flèche (APFSDS) au Handheld Tank : invincibilité normale, pas de poison, mais il coupe la vie
-    /// actuelle en deux. Death : 0,01 % de chances par image qu'un Minuteman-III s'abatte : il tue les joueurs, Sans et
-    /// tous les ennemis, sans butin ni victoire. Choix : docs/decisions.md, « Meatmetal Sans : modes ».
+    /// Wiki: Ravager.txt (Revengeance Mode, Death Mode) — Full Fandom. Revengeance: 10% chance, on each eye shot,
+    /// to fire an arrow shell (APFSDS) from the Handheld Tank: normal invincibility, no poison, but it cuts the current
+    /// life in half. Death: 0.01% chance per frame that a Minuteman-III strikes: it kills the players, Sans and
+    /// all enemies, with no loot or victory. Choices: docs/decisions.md, "Meatmetal Sans : modes".
     /// </summary>
     public class MeatmetalSansModes : GlobalNPC
     {
@@ -39,7 +39,7 @@ namespace CalamityFandom.Common.NPCs
                 return true;
             timer++;
             bool two = !MeatmetalSans.InPhaseOne(npc);
-            // Même cadence que les lasers (MeatmetalSansFight), décalée
+            // Same rate as the lasers (MeatmetalSansFight), offset
             if (CalamityWorld.revenge && (timer + 70) % MeatmetalSansFight.Every(npc, two ? 110 : 160, true) == 0 && Main.rand.NextFloat() < 0.1f)
             {
                 Vector2 from = npc.Top + new Vector2(0f, two ? 60f : 14f);
@@ -55,7 +55,7 @@ namespace CalamityFandom.Common.NPCs
         }
     }
 
-    /// <summary>Obus APFSDS du Handheld Tank : coupe la vie actuelle du joueur en deux (invincibilité normale, pas de poison).</summary>
+    /// <summary>Handheld Tank APFSDS shell: cuts the player's current life in half (normal invincibility, no poison).</summary>
     public class SansTankShell : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/Ranged/HandheldTankShell";
@@ -78,7 +78,7 @@ namespace CalamityFandom.Common.NPCs
         }
     }
 
-    /// <summary>Minuteman-III : tombe sur Sans (ai[0]) puis tout disparaît dans l'explosion.</summary>
+    /// <summary>Minuteman-III: falls on Sans (ai[0]) then everything disappears in the explosion.</summary>
     public class SansMinuteman : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.RocketIII;
@@ -109,13 +109,13 @@ namespace CalamityFandom.Common.NPCs
             if (!Main.dedServ)
                 for (int i = 0; i < 200; i++)
                     Dust.NewDustPerfect(Projectile.Center, DustID.Torch, Main.rand.NextVector2Circular(30f, 30f), 0, default, 3f).noGravity = true;
-            // Chaque client tue son propre joueur
+            // Each client kills its own player
             Player me = Main.LocalPlayer;
             if (Main.netMode != NetmodeID.Server && me.active && !me.dead)
                 me.KillMe(PlayerDeathReason.ByCustomReason(NetworkText.FromKey("Mods.CalamityFandom.MeatmetalSansTalk.Nuked", me.name)), 99999, 0);
             if (Main.netMode == NetmodeID.MultiplayerClient)
                 return;
-            // Sans et tous les ennemis : retirés sans butin (« does not count as defeating the boss »)
+            // Sans and all enemies: removed without loot ("does not count as defeating the boss")
             foreach (NPC n in Main.ActiveNPCs)
             {
                 if (n.townNPC || NPCID.Sets.CountsAsCritter[n.type] || n.friendly && !MeatmetalSans.IsSans(n))

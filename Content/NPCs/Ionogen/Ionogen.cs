@@ -19,7 +19,7 @@ using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 namespace CalamityFandom.Content.NPCs.Ionogen
 {
     /// <summary>
-    /// Wiki : Ionogen.txt — boss Hardmode de la Sulphurous Sea (route élémentaire). Mécanique de « capacité » : les dégâts reçus
+    /// Wiki: Ionogen.txt — boss Hardmode de la Sulphurous Sea (route élémentaire). Mécanique de « capacité » : les dégâts reçus
     /// pendant chaque fenêtre de 2 s (1,33 s en Expert) fixent sa réduction des dégâts pour la suivante (0, 20, 40 ou
     /// 100 %) et débloquent ses attaques ; à 100 % il tombe mort. Pendant tout le combat, l'eau électrifiée tue les joueurs
     /// et PNJ qui la touchent. Batteries en orbite tirées sur le joueur, éclairs au sol ; à 20 % : gerbes d'acide de

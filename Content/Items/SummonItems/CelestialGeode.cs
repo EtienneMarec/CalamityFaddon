@@ -5,7 +5,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.SummonItems
 {
     /// <summary>
-    /// Wiki : Celestial Geode.txt — appelle The Starborn Moth dans le Hallow de jour, ou dans l'espace à toute heure ; pas
+    /// Wiki: Celestial Geode.txt — appelle The Starborn Moth dans le Hallow de jour, ou dans l'espace à toute heure ; pas
     /// consommé. Rareté 12 (Turquoise), sans valeur. Recette du wiki (Ancient Manipulator, WikiRecipes).
     /// </summary>
     public class CelestialGeode : ModItem

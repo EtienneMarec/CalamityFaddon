@@ -8,7 +8,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Potions
 {
     /// <summary>
-    /// Wiki : Ashes of the Sunken Sea.txt — Sunken Power 2 min (+20 % de vitesse, +10 % de dégâts, -50 % de critique,
+    /// Wiki: Ashes of the Sunken Sea.txt — Sunken Power 2 min (+20 % de vitesse, +10 % de dégâts, -50 % de critique,
     /// -20 défense), puis Sunken Withdrawal (+10 défense, -30 % de vitesse, -20 % de dégâts, -30 % de critique, minage
     /// deux fois plus lent). En reprendre retire le manque, qui revient entier à la fin du nouvel effet. Lâchées par les
     /// ennemis du Sunken Sea en Hardmode. Choix : `docs/decisions.md`, lot du 30/11.
@@ -64,7 +64,7 @@ namespace CalamityFandom.Content.Buffs
     using global::CalamityFandom.Content.Items.Potions;
 
     /// <summary>
-    /// Wiki : Ashes of the Sunken Sea.txt (buff Sunken Power). [technique] Le flou d'écran de la page n'est pas fait
+    /// Wiki: Ashes of the Sunken Sea.txt (buff Sunken Power). [technique] Le flou d'écran de la page n'est pas fait
     /// (pas de shader de flou dans tModLoader sans en écrire un).
     /// </summary>
     public class SunkenPower : ModBuff
@@ -84,7 +84,7 @@ namespace CalamityFandom.Content.Buffs
     }
 
     /// <summary>
-    /// Wiki : Ashes of the Sunken Sea.txt (debuff Sunken Withdrawal). [choix] 1 heure (infobox ; le texte dit 2 heures).
+    /// Wiki: Ashes of the Sunken Sea.txt (debuff Sunken Withdrawal). [choix] 1 heure (infobox ; le texte dit 2 heures).
     /// </summary>
     public class SunkenWithdrawal : ModBuff
     {
@@ -107,7 +107,7 @@ namespace CalamityFandom.Content.Buffs
     }
 
     /// <summary>
-    /// Wiki : Stamina Meter.txt (Panic Attack, 9 s) : glisse plus (frottement horizontal très réduit), plus de dash ; écran
+    /// Wiki: Stamina Meter.txt (Panic Attack, 9 s) : glisse plus (frottement horizontal très réduit), plus de dash ; écran
     /// violet fissuré (Common/Stamina/StaminaUI.cs). Les dashs sont coupés dans StaminaPlayer.PostUpdateEquips.
     /// </summary>
     public class PanicAttack : ModBuff

@@ -17,7 +17,7 @@ using Terraria.ModLoader.IO;
 
 namespace CalamityFandom.Content.Items.Taming
 {
-    /// Wiki : Bloated Gel.txt
+    /// Wiki: Bloated Gel.txt
     /// <summary>
     /// Bloated Gel : récompense du Taming de King Slime (page Taming, sans page à elle). [validé 09/12, idée de
     /// l'utilisateur] Calamity++ seulement (Full Fandom : souvenir sans effet) : accessoire « spectateur » pour le

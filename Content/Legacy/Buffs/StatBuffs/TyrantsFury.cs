@@ -1,4 +1,4 @@
-// Adapté de Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
+// Adapted from Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
 // SPDX-FileCopyrightText: Azafure, LLC
 // SPDX-FileCopyrightText: 2026 Etienne Marec (adaptation)
 // SPDX-License-Identifier: LicenseRef-Calamity
@@ -10,7 +10,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Buffs.StatBuffs
 {
     /// <summary>
-    /// Wiki : Tyrant_s Fury.txt — +30 % de dégâts de mêlée et +10 % de chances de critique de mêlée ; 50 % de chances à
+    /// Wiki: Tyrant_s Fury.txt — +30 % de dégâts de mêlée et +10 % de chances de critique de mêlée ; 50 % de chances à
     /// chaque coup de la Tyrant Yharim's Ultisword (3 s ; Blighted Cleaver de Calamity) ou de la True Tyrant's Ultisword
     /// (5 s ; Defiled Greatsword). Le vieux code le donnait à chaque coup : 50 % d'après la page.
     /// </summary>

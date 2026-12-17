@@ -19,7 +19,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Accessories
 {
     /// <summary>
-    /// Wiki : Arcanoid Orb.txt — une orbe immobile qui blesse au contact (120) et rend Confused (3 s) ; touche « Arcanoid
+    /// Wiki: Arcanoid Orb.txt — une orbe immobile qui blesse au contact (120) et rend Confused (3 s) ; touche « Arcanoid
     /// Orb » : l'orbe se replace au curseur pour 5 mana ; maintenue : elle suit le curseur en vidant le mana (Cosmic
     /// Elemental, Expert 5 %). [choix] 1 mana toutes les 3 images en suivant ; dégâts d'invocation.
     /// </summary>
@@ -45,7 +45,7 @@ namespace CalamityFandom.Content.Items.Accessories
     }
 
     /// <summary>
-    /// Wiki : Astral Bulwark.txt — ancien objet Expert d'Astrum Deus : être touché fait tomber cinq étoiles astrales du ciel
+    /// Wiki: Astral Bulwark.txt — ancien objet Expert d'Astrum Deus : être touché fait tomber cinq étoiles astrales du ciel
     /// (Astral Infection 2 s) ; immunité à Astral Infection. [choix] Étoiles à 50 dégâts, vers l'ennemi le plus proche.
     /// </summary>
     public class AstralBulwark : WikiCovering
@@ -67,7 +67,7 @@ namespace CalamityFandom.Content.Items.Accessories
     }
 
     /// <summary>
-    /// Wiki : Blood Element.txt — +12 % de dégâts magiques, +100 mana ; un coup magique fait tomber un morceau de viande
+    /// Wiki: Blood Element.txt — +12 % de dégâts magiques, +100 mana ; un coup magique fait tomber un morceau de viande
     /// gelée (Confused et Burning Blood 3 s aux ennemis touchés) ; le ramasser donne un morceau ; touche « Consume » : tous
     /// les morceaux renforcent la prochaine attaque magique (Dreadnautilus après Calamitas, Revengeance).
     /// [choix] 10 morceaux au plus, +15 % de dégâts par morceau ; un morceau tombe au plus toutes les 30 images.
@@ -93,7 +93,7 @@ namespace CalamityFandom.Content.Items.Accessories
     }
 
     /// <summary>
-    /// Wiki : Burden Breaker.txt — ancien objet de Skeletron Prime : au-delà de 25 mph de vitesse horizontale, accélère de
+    /// Wiki: Burden Breaker.txt — ancien objet de Skeletron Prime : au-delà de 25 mph de vitesse horizontale, accélère de
     /// 2,5 % par image jusqu'à un mur (ou la vitesse maximale, qui remet à zéro) ; inactif pendant un boss.
     /// [choix] Vitesse maximale ramenée à 60 px par image (≈ 300 mph) pour que les blocs arrêtent encore le joueur.
     /// </summary>
@@ -106,7 +106,7 @@ namespace CalamityFandom.Content.Items.Accessories
     }
 
     /// <summary>
-    /// Wiki : Dread Bone.txt — +10 % de dégâts d'invocation ; les sbires ont 20 % de chances d'un critique à 300 % ; après 5
+    /// Wiki: Dread Bone.txt — +10 % de dégâts d'invocation ; les sbires ont 20 % de chances d'un critique à 300 % ; après 5
     /// attaques ou un critique, le sbire explose en sang et revient quelques secondes plus tard (Blood Zombie après l'Eater
     /// of Worlds ou le Brain of Cthulhu, Expert 1 %). [choix] Absent 3 s (ni dégâts ni dessin).
     /// </summary>
@@ -123,7 +123,7 @@ namespace CalamityFandom.Content.Items.Accessories
     }
 
     /// <summary>
-    /// Wiki : Fancy Flesh Skull.txt — l'Adrénaline met deux fois plus de temps à se remplir mais dure quatre fois plus
+    /// Wiki: Fancy Flesh Skull.txt — l'Adrénaline met deux fois plus de temps à se remplir mais dure quatre fois plus
     /// (Wall of Flesh, Death 10 %).
     /// </summary>
     public class FancyFleshSkull : WikiCovering
@@ -273,7 +273,7 @@ namespace CalamityFandom.Content.Items.Accessories
 namespace CalamityFandom.Content.Items.Weapons.Ranged
 {
     /// <summary>
-    /// Wiki : Lead Wizard.txt — ancien fusil de Golem : les balles deviennent des balles jaunes à grande vitesse qui partent
+    /// Wiki: Lead Wizard.txt — ancien fusil de Golem : les balles deviennent des balles jaunes à grande vitesse qui partent
     /// au-dessus et en dessous du curseur (environ 30° entre les deux) ; 33 % de chances de ne pas consommer de munition.
     /// </summary>
     public class LeadWizard : ModItem

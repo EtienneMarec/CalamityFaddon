@@ -224,7 +224,7 @@ namespace CalamityFandom.Content.Subworlds.Caelus
     /// monde principal. Recette du wiki (Iron Anvil : Bygone Chassis, Meteorite Bar, Mana Crystal, Mana Screen Unit et
     /// les cinq pièces Q.C.S.T.T.). « Cannot be sold » : sans valeur.
     /// TODO : posable avec ses plans (Blueprints), interface d'améliorations, rangement des Lore items et Schematics.
-    /// Wiki : Q.C.S.T.T..txt
+    /// Wiki: Q.C.S.T.T..txt
     /// </summary>
     public class QCSTT : ModItem
     {
@@ -263,7 +263,7 @@ namespace CalamityFandom.Content.Subworlds.Caelus
     /// Bygone Chassis, Mana Screen Unit et les cinq pièces du Q.C.S.T.T. : ingrédients de sa recette, sans source sur le
     /// wiki. [choix] Lâchés par les ennemis Wulfrum de Calamity (Drone, Gyrator, Hovercraft, Rover, Amplifier) : une
     /// chance sur trois par ennemi d'une des sept pièces au hasard. Provisoires (docs/SPRITES.md) sauf le Bygone Chassis.
-    /// Wiki : Bygone Chassis.txt
+    /// Wiki: Bygone Chassis.txt
     /// </summary>
     [Autoload(false)]
     public class QCSTTPart : ModItem

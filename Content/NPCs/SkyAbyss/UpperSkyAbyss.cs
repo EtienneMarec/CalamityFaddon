@@ -19,7 +19,7 @@ using EvercoldBuff = CalamityFandom.Content.Buffs.Evercold;
 namespace CalamityFandom.Content.NPCs.SkyAbyss
 {
     /// <summary>
-    /// Wiki : Skyline Shark.txt — requin de la couche haute qui cherche à gagner la couche basse ; attaque d'abord les petits
+    /// Wiki: Skyline Shark.txt — requin de la couche haute qui cherche à gagner la couche basse ; attaque d'abord les petits
     /// poissons, puis le joueur : 3 ruées, Evercold 10 s. Les ennemis de la couche basse l'attaquent. Hors de l'eau, il
     /// continue de chasser en volant (sans ailes). Revengeance : attrape avec ses mains (200). S'il voit un Baby Skyline
     /// Shark, il enchaîne les ruées sur tout le monde autour. 22 000 → 30 000 PV, défense 120, insensible aux débuffs.
@@ -189,7 +189,7 @@ namespace CalamityFandom.Content.NPCs.SkyAbyss
     }
 
     /// <summary>
-    /// Wiki : Hyperfish.txt — aide de l'Esserwyrm dans la couche haute : Wyrm Alert à moins de 10 cases (l'Esserwyrm vient
+    /// Wiki: Hyperfish.txt — aide de l'Esserwyrm dans la couche haute : Wyrm Alert à moins de 10 cases (l'Esserwyrm vient
     /// trois fois plus souvent, jusqu'à la mort des Hyperfish voisins) ; se bat contre tous les ennemis sauf l'Esserwyrm,
     /// chasse rarement le joueur. Hors de l'eau, des ailes lui poussent et il fuit le Sky Abyss sans attaquer. 10 000 /
     /// 12 000 / 14 000 PV, contact 200 / 240 / 280, défense 12.
@@ -332,7 +332,7 @@ namespace CalamityFandom.Content.NPCs.SkyAbyss
     }
 
     /// <summary>
-    /// Wiki : Baby Skyline Shark.txt — pêché dans la couche haute du Sky Abyss ; lâché dans le Sky Abyss, il devient une
+    /// Wiki: Baby Skyline Shark.txt — pêché dans la couche haute du Sky Abyss ; lâché dans le Sky Abyss, il devient une
     /// bestiole que tous les ennemis qui attaquent les Skyline Sharks visent en premier (utile contre les Stratosouls en
     /// Death) ; un Skyline Shark qui le voit enchaîne les ruées sur les joueurs autour.
     /// </summary>

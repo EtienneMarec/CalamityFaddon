@@ -16,7 +16,7 @@ using Dart = CalamityFandom.Content.Projectiles.WikiDarts.WikiDartProj;
 namespace CalamityFandom.Content.Items.Tools
 {
     /// <summary>
-    /// Wiki : Braxaxe.txt — pioche 299 %, hache 3001 %, marteau 3001 % ; clic gauche : blocs et arbres ; clic droit : arbres
+    /// Wiki: Braxaxe.txt — pioche 299 %, hache 3001 %, marteau 3001 % ; clic gauche : blocs et arbres ; clic droit : arbres
     /// et murs ; +20 de portée. [choix] Marteau ramené à 300 % (au-delà rien ne change) ; cadence 1 comme sur l'infobox.
     /// [technique] « Le Primordial Ore tombe sous sa forme d'objet » : pas encore de Primordial Ore dans ce mod.
     /// </summary>
@@ -55,7 +55,7 @@ namespace CalamityFandom.Content.Items.Tools
     }
 
     /// <summary>
-    /// Wiki : Destinary.txt — tronçonneuse (hache infinie) qui lance des disques exo vers le curseur ; ils reviennent après
+    /// Wiki: Destinary.txt — tronçonneuse (hache infinie) qui lance des disques exo vers le curseur ; ils reviennent après
     /// le curseur ou une certaine distance, ignorent l'invulnérabilité des ennemis (10 %) et coupent les arbres d'un coup.
     /// [choix] Hache 600 (« infinie ») ; un disque toutes les 20 images ; retour à 600 px ou au curseur.
     /// </summary>
@@ -86,7 +86,7 @@ namespace CalamityFandom.Content.Items.Tools
         public override bool CanUseItem(Player player) => player.ownedProjectileCounts[Item.shoot] < 1;
     }
 
-    /// <summary>Wiki : Grarble Obliterator.txt — foreuse-hache d'avant les boss : pioche 50 %, hache 30 %.</summary>
+    /// <summary>Wiki: Grarble Obliterator.txt — foreuse-hache d'avant les boss : pioche 50 %, hache 30 %.</summary>
     public class GrarbleObliterator : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;
@@ -136,7 +136,7 @@ namespace CalamityFandom.Content.Items.Tools
         public override void OnHitNPC(Player player, NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(ModContent.BuffType<Buffs.Wither>(), WitherSeconds * 60);
     }
 
-    /// <summary>Wiki : Twisted Netherite Axe.txt — hache 260 %, Wither 5 s.</summary>
+    /// <summary>Wiki: Twisted Netherite Axe.txt — hache 260 %, Wither 5 s.</summary>
     public class TwistedNetheriteAxe : TwistedNetheriteTool
     {
         protected override int WitherSeconds => 5;
@@ -152,7 +152,7 @@ namespace CalamityFandom.Content.Items.Tools
         }
     }
 
-    /// <summary>Wiki : Twisted Netherite Pickaxe.txt — pioche 260 % (jusqu'à l'Auric Ore), Wither 3 s.</summary>
+    /// <summary>Wiki: Twisted Netherite Pickaxe.txt — pioche 260 % (jusqu'à l'Auric Ore), Wither 3 s.</summary>
     public class TwistedNetheritePickaxe : TwistedNetheriteTool
     {
         protected override int WitherSeconds => 3;
@@ -169,7 +169,7 @@ namespace CalamityFandom.Content.Items.Tools
     }
 
     /// <summary>
-    /// Wiki : Twisted Netherite Shovel.txt — creuse un carré de 10 x 10 blocs autour du curseur, avec une pioche de 60 %
+    /// Wiki: Twisted Netherite Shovel.txt — creuse un carré de 10 x 10 blocs autour du curseur, avec une pioche de 60 %
     /// seulement (les blocs plus durs restent) ; Wither 3 s. [choix] Portée habituelle d'un outil (le curseur doit être à
     /// portée) ; un carré par coup.
     /// </summary>
@@ -214,7 +214,7 @@ namespace CalamityFandom.Content.Items.Tools
 
 namespace CalamityFandom.Content.Items.Potions
 {
-    /// <summary>Wiki : Meld Skin Potion.txt — Meld Skin 8 min : +22 défense.</summary>
+    /// <summary>Wiki: Meld Skin Potion.txt — Meld Skin 8 min : +22 défense.</summary>
     public class MeldSkinPotion : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 20;
@@ -237,7 +237,7 @@ namespace CalamityFandom.Content.Items.Potions
     }
 
     /// <summary>
-    /// Wiki : Supreme Strange Brew.txt — soigne 200 à 325 PV et donne 40 à 70 s de Potion Sickness (au hasard) ; lâchée par
+    /// Wiki: Supreme Strange Brew.txt — soigne 200 à 325 PV et donne 40 à 70 s de Potion Sickness (au hasard) ; lâchée par
     /// The Starborn Moth (butin de la page).
     /// </summary>
     public class SupremeStrangeBrew : ModItem

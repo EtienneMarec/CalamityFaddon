@@ -14,7 +14,7 @@ using Terraria.ModLoader.IO;
 namespace CalamityFandom.Content.NPCs.ProfanedBirb
 {
     /// <summary>
-    /// Wiki : Profaned Core Fragment.txt — lâché par Providence au premier kill (infobox de Providence, loot.json). Une
+    /// Wiki: Profaned Core Fragment.txt — lâché par Providence au premier kill (infobox de Providence, loot.json). Une
     /// seule utilisation par monde, seulement après Providence : le fragment s'envole en brillant puis fait apparaître le
     /// Profaned Birb, qui peut alors emménager. Si le Birb est arrivé autrement avant (la page du Birb : Providence vaincue
     /// et une maison suffisent), il ne revient plus après sa mort tant que le fragment n'a pas été utilisé (Trivia).

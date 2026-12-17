@@ -61,7 +61,7 @@ namespace CalamityFandom.Content.Items.Tools
         }
     }
 
-    /// <summary>Wiki : Windslasher.txt</summary>
+    /// <summary>Wiki: Windslasher.txt</summary>
     public class Windslasher : WikiTool
     {
         protected override int AxeShown => 125;
@@ -73,7 +73,7 @@ namespace CalamityFandom.Content.Items.Tools
         protected override int Sell => Item.sellPrice(silver: 80);
     }
 
-    /// <summary>Wiki : Gusthammer.txt</summary>
+    /// <summary>Wiki: Gusthammer.txt</summary>
     public class Gusthammer : WikiTool
     {
         protected override int Hammer => 70;
@@ -85,7 +85,7 @@ namespace CalamityFandom.Content.Items.Tools
         protected override int Sell => Item.sellPrice(silver: 80);
     }
 
-    /// <summary>Wiki : Lithos Pickaxe.txt — mine les Lihzahrd Bricks ; particules de feu, On Fire! au contact.</summary>
+    /// <summary>Wiki: Lithos Pickaxe.txt — mine les Lihzahrd Bricks ; particules de feu, On Fire! au contact.</summary>
     public class LithosPickaxe : WikiTool
     {
         protected override int Pick => 210;
@@ -99,7 +99,7 @@ namespace CalamityFandom.Content.Items.Tools
         protected override int ContactDebuff => BuffID.OnFire;
     }
 
-    /// <summary>Wiki : Impact Adjuster.txt — particules de feu, On Fire! au contact.</summary>
+    /// <summary>Wiki: Impact Adjuster.txt — particules de feu, On Fire! au contact.</summary>
     public class ImpactAdjuster : WikiTool
     {
         protected override int Hammer => 95;
@@ -113,7 +113,7 @@ namespace CalamityFandom.Content.Items.Tools
         protected override int ContactDebuff => BuffID.OnFire;
     }
 
-    /// <summary>Wiki : Crayfish Pickaxe.txt — malgré son nom, hache et marteau (infobox).</summary>
+    /// <summary>Wiki: Crayfish Pickaxe.txt — malgré son nom, hache et marteau (infobox).</summary>
     public class CrayfishPickaxe : WikiTool
     {
         protected override int AxeShown => 55;
@@ -126,7 +126,7 @@ namespace CalamityFandom.Content.Items.Tools
         protected override int Sell => Item.sellPrice(silver: 40);
     }
 
-    /// <summary>Wiki : Carapace Hammer.txt</summary>
+    /// <summary>Wiki: Carapace Hammer.txt</summary>
     public class CarapaceHammer : WikiTool
     {
         protected override int Hammer => 60;
@@ -138,7 +138,7 @@ namespace CalamityFandom.Content.Items.Tools
         protected override int Sell => Item.sellPrice(silver: 40);
     }
 
-    /// <summary>Wiki : Astral Hammer.txt — un bloc de portée de moins que les Lunar Hamaxes ; particules violettes.</summary>
+    /// <summary>Wiki: Astral Hammer.txt — un bloc de portée de moins que les Lunar Hamaxes ; particules violettes.</summary>
     public class AstralHammer : WikiTool
     {
         protected override int Hammer => 100;
@@ -152,7 +152,7 @@ namespace CalamityFandom.Content.Items.Tools
         protected override int SwingDust => DustID.PurpleTorch;
     }
 
-    /// <summary>Wiki : Astral Axe.txt — particules violettes.</summary>
+    /// <summary>Wiki: Astral Axe.txt — particules violettes.</summary>
     public class AstralAxe : WikiTool
     {
         protected override int AxeShown => 165;

@@ -1,4 +1,4 @@
-// Adapté de Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
+// Adapted from Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
 // SPDX-FileCopyrightText: Azafure, LLC
 // SPDX-FileCopyrightText: 2026 Etienne Marec (adaptation)
 // SPDX-License-Identifier: LicenseRef-Calamity
@@ -12,7 +12,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Magic
 {
     /// <summary>
-    /// Wiki : Thunderstorm.txt — fusil magique : flot de balles de plasma vertes qui explosent sur les blocs et les ennemis ;
+    /// Wiki: Thunderstorm.txt — fusil magique : flot de balles de plasma vertes qui explosent sur les blocs et les ennemis ;
     /// chaque explosion fait pleuvoir cinq petites balles (pleins dégâts, traversent les blocs quelques secondes). Renommé
     /// Volterion et refait par Calamity : règle du 30/10, notre portage en Full Fandom, l'objet de Calamity sous le nom du
     /// wiki en Calamity++ (WikiData/baseline.json). Valeurs de l'infobox ; butin (Storm Weaver) par les données du wiki.

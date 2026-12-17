@@ -16,7 +16,7 @@ using Terraria.UI;
 namespace CalamityFandom.Content.NPCs.StarbornPrincess
 {
     /// <summary>
-    /// Wiki : Starborn Princess.txt (Transmogrification) — un objet principal et un matériau secondaire deviennent un autre objet
+    /// Wiki: Starborn Princess.txt (Transmogrification) — un objet principal et un matériau secondaire deviennent un autre objet
     /// au bout d'un temps réel qu'on ne peut pas accélérer (table de la page). [choix] Pas d'emplacement : la liste des
     /// transmogrifications possibles, une ligne cliquable par recette (vert si on a tout) ; une seule à la fois par joueur ;
     /// le résultat se récupère auprès d'elle une fois le temps écoulé (horloge réelle, conservée en quittant le jeu) ; les

@@ -74,7 +74,7 @@ namespace CalamityFandom.Content.NPCs.Ogswarm
     }
 
     /// <summary>
-    /// Wiki : Ogsculian Burrower.txt — ennemi peu commun du Désert (avant le Hardmode), en masse pendant l'Ogswarm. Dans le
+    /// Wiki: Ogsculian Burrower.txt — ennemi peu commun du Désert (avant le Hardmode), en masse pendant l'Ogswarm. Dans le
     /// désert, caché sous la forme d'un trou à peine visible ; quand on s'approche, il sort et tire vers le haut un rayon rouge
     /// qui traverse les blocs et tourne à l'opposé du joueur. Pendant l'Ogswarm, toujours visible et tire quelle que soit la
     /// distance. 70 / 140 PV, 10 défense, 5 % DR, 25 / 50 dégâts (Unholy), Vulnerability Hex 2 s, 1 argent.
@@ -208,7 +208,7 @@ namespace CalamityFandom.Content.NPCs.Ogswarm
     }
 
     /// <summary>
-    /// Wiki : Nightmare Burrower.txt — Ogswarm d'un monde Corruption (avant le Hardmode) : creuse vers le joueur à travers les
+    /// Wiki: Nightmare Burrower.txt — Ogswarm d'un monde Corruption (avant le Hardmode) : creuse vers le joueur à travers les
     /// blocs en faisant du bruit, comme le Giant Worm ; en l'air, crache des Vile Spits (Weak 10 s, 25 %). 100 / 180 PV,
     /// 15 défense, 5 % DR, 30 / 60 dégâts (Unholy), Weak 10 s (25 %), 1 argent.
     /// [choix] Une seule pièce (le sprite n'a pas de corps) : vitesse 7 dans les blocs, chute en l'air ; crachat 1 chance sur
@@ -301,7 +301,7 @@ namespace CalamityFandom.Content.NPCs.Ogswarm
     }
 
     /// <summary>
-    /// Wiki : Bloody Burrower.txt — Ogswarm d'un monde Crimson (avant le Hardmode) : flotte lentement vers le joueur et se
+    /// Wiki: Bloody Burrower.txt — Ogswarm d'un monde Crimson (avant le Hardmode) : flotte lentement vers le joueur et se
     /// téléporte au hasard, comme le Brain of Cthulhu ; tire parfois un laser lent. 100 / 180 PV, 15 défense, 5 % DR,
     /// 30 / 60 dégâts (Unholy), Slow 10 s (25 %), 1 argent.
     /// [choix] 1,5 px/image ; téléportation toutes les 3 à 5 s à 8-20 blocs du joueur ; laser 1 chance sur 90 par image,

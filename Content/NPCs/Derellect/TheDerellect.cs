@@ -19,7 +19,7 @@ using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 namespace CalamityFandom.Content.NPCs.Derellect
 {
     /// <summary>
-    /// Wiki : The Derellect.txt — boss mécanique optionnel (avec Plantera et Calamitas), cerveau robotique. Il suit le joueur
+    /// Wiki: The Derellect.txt — boss mécanique optionnel (avec Plantera et Calamitas), cerveau robotique. Il suit le joueur
     /// en calant souvent et crache des étincelles ; ses Signal Drones le soignent tant qu'il est blessé et attaquent : rangées
     /// reliées par une impulsion puis ruée du boss, lasers depuis le drone le plus solide, salves depuis le bas de l'écran,
     /// ligne qui tourne et fonce. Phase 2 (la moitié des drones détruits) : lasers plus rapides, un drone à 1 PV fonce et

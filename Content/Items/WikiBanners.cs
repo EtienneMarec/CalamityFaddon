@@ -14,7 +14,7 @@ namespace CalamityFandom.Content.Items
     /// Infobox : « rare = 1 », « sell = 2 silver », « use = 14 », 1 × 3, « Nearby players get a bonus against: [enemy] ».
     /// Chaque ennemi la lâche toutes les 50 victimes (règle de Terraria) via <see cref="Apply"/> dans son SetDefaults.
     /// Les ennemis de Calamity ont déjà les leurs ; ici seulement ceux du mod qui ont un sprite de bannière sur le wiki.
-    /// Wiki : Banners.txt
+    /// Wiki: Banners.txt
     /// </summary>
     [Autoload(false)]
     public class WikiBannerItem : ModItem

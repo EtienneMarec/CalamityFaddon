@@ -12,12 +12,12 @@ using Terraria.GameContent;
 using Terraria.ID;
 using Terraria.ModLoader;
 
-// Lot du 30/11 : armes de Goozma (pages du wiki). Goozma n'existe pas encore : Cheat Sheet (TODO : son butin). Elles
-// changent après Supreme Calamitas (infobulles « Pre-SCal » / « Post-SCal » des pages), sauf la Tiny Planet.
+// Batch of 30/11: Goozma's weapons (wiki pages). Goozma does not exist yet: Cheat Sheet (TODO: its loot). They
+// change after Supreme Calamitas ("Pre-SCal" / "Post-SCal" tooltips of the pages), except the Tiny Planet.
 
 namespace CalamityFandom.Content.Items.Weapons.Lot1130
 {
-    /// <summary>Arme de Goozma : dégâts et comportement différents avant et après Supreme Calamitas.</summary>
+    /// <summary>Goozma weapon: different damage and behavior before and after Supreme Calamitas.</summary>
     public abstract class GoozmaWeapon : ModItem
     {
         public static bool PostSCal => DownedBossSystem.downedCalamitas;
@@ -33,7 +33,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
                 damage *= PostDamage / (float)PreDamage;
         }
 
-        /// <summary>Ligne propre à l'étape (clés PreSCal / PostSCal), après l'infobulle commune.</summary>
+        /// <summary>Stage-specific line (PreSCal / PostSCal keys), after the shared tooltip.</summary>
         public override void ModifyTooltips(List<TooltipLine> tooltips)
         {
             int last = tooltips.FindLastIndex(t => t.Mod == "Terraria" && (t.Name.StartsWith("Tooltip")
@@ -56,9 +56,9 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
     }
 
     /// <summary>
-    /// Wiki : Gel Wand.txt — parasite de gel qui ne prend pas de place de sbire : il suit le joueur, fonce sur un ennemi à
-    /// moins de 43 blocs en vue et éclate en 3 bulles chercheuses (5 % des dégâts) ; Poisoned 2 s ; explose seul au bout de
-    /// 10 s. Après Supreme Calamitas : parasite plus gros qui libère 4 ou 5 petits parasites chercheurs.
+    /// Wiki: Gel Wand.txt — gel parasite that takes no minion slot: it follows the player, rushes at an enemy
+    /// within 43 blocks in sight and bursts into 3 homing bubbles (5% of the damage); Poisoned 2 s; explodes on its own after
+    /// 10 s. After Supreme Calamitas: bigger parasite that releases 4 or 5 small homing parasites.
     /// </summary>
     public class GelWand : GoozmaWeapon
     {
@@ -93,9 +93,9 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
     }
 
     /// <summary>
-    /// Wiki : Pearl Gloves.txt — gants spectraux qui se plantent dans les ennemis (plantés, ils ne blessent plus). Après
-    /// Supreme Calamitas : deux gants par tir qui restent près de l'ennemi et le frappent vite ; clic droit : les paires
-    /// se rejoignent en claquant et l'onde étourdit les ennemis 5 s (boss 2 s).
+    /// Wiki: Pearl Gloves.txt — spectral gloves that stick into enemies (once stuck, they no longer hurt). After
+    /// Supreme Calamitas: two gloves per shot that stay near the enemy and hit it quickly; right click: the pairs
+    /// come together with a clap and the shockwave stuns enemies for 5 s (bosses 2 s).
     /// </summary>
     public class PearlGloves : GoozmaWeapon
     {
@@ -121,7 +121,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
         {
             if (player.altFunctionUse != 2)
                 return true;
-            // Clap : toutes les paires de gants se rejoignent
+            // Clap: all pairs of gloves come together
             if (player.whoAmI == Main.myPlayer)
             {
                 foreach (var glove in Main.ActiveProjectiles)
@@ -150,9 +150,9 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
     }
 
     /// <summary>
-    /// Wiki : Red Umbrella.txt — lance : un ennemi touché fait tomber 5 à 7 gouttes de sang (20 % des dégâts, On Fire! 3 s)
-    /// ; On Fire! 4 s. Après Supreme Calamitas : clic droit, à la portée maximale, l'ombrelle s'ouvre et lâche 20 à 30
-    /// gouttes.
+    /// Wiki: Red Umbrella.txt — spear: an enemy hit makes 5 to 7 blood drops fall (20% of the damage, On Fire! 3 s)
+    /// ; On Fire! 4 s. After Supreme Calamitas: right click, at maximum reach, the umbrella opens and drops 20 to 30
+    /// drops.
     /// </summary>
     public class RedUmbrella : GoozmaWeapon
     {
@@ -190,9 +190,9 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
     }
 
     /// <summary>
-    /// Wiki : Slime Gun EX.txt — lentes boules de gelée ébonienne qui explosent au contact d'un ennemi ou d'un bloc. Après
-    /// Supreme Calamitas : tir rapide, les boules se collent aux ennemis et les blessent peu à peu ; clic droit : toutes
-    /// les boules collées explosent (2 fois les dégâts de l'arme, +5 % par boule collée).
+    /// Wiki: Slime Gun EX.txt — slow balls of ebonian gel that explode on contact with an enemy or a block. After
+    /// Supreme Calamitas: fast fire, the balls stick to enemies and hurt them over time; right click: all
+    /// stuck balls explode (2 times the weapon's damage, +5% per stuck ball).
     /// </summary>
     public class SlimeGunEX : GoozmaWeapon
     {
@@ -211,7 +211,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
             Item.shootSpeed = 5f;
         }
 
-        /// <summary>Après Supreme Calamitas : 13 images au lieu de 67.</summary>
+        /// <summary>After Supreme Calamitas: 13 frames instead of 67.</summary>
         public override float UseSpeedMultiplier(Player player) => PostSCal ? 67f / 13f : 1f;
 
         public override bool AltFunctionUse(Player player) => PostSCal;
@@ -240,9 +240,9 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
     }
 
     /// <summary>
-    /// Wiki : Tiny Planet.txt — planète qui se met en orbite autour de l'ennemi touché (assez loin pour ne pas le toucher) ;
-    /// toucher un ennemi qui a déjà sa planète l'accélère de 50 % (5 fois sa vitesse au plus) ; frappe furtive : deux
-    /// petites planètes en plus. Ne change pas après Supreme Calamitas.
+    /// Wiki: Tiny Planet.txt — planet that goes into orbit around the enemy hit (far enough not to touch it);
+    /// hitting an enemy that already has its planet speeds it up by 50% (5 times its speed at most); stealth strike: two
+    /// extra small planets. Does not change after Supreme Calamitas.
     /// </summary>
     public class TinyPlanet : ModItem
     {
@@ -285,7 +285,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
 
 namespace CalamityFandom.Content.Items.Weapons.Lot1130
 {
-    /// <summary>Parasite de la Gel Wand. ai[0] = 1 après Supreme Calamitas ; ai[1] = 1 pour un petit parasite libéré.</summary>
+    /// <summary>Gel Wand parasite. ai[0] = 1 after Supreme Calamitas; ai[1] = 1 for a small released parasite.</summary>
     public class GelParasite : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.VolatileGelatinBall;
@@ -310,7 +310,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
 
         public override void OnSpawn(IEntitySource source)
         {
-            // [choix] « quadrupled in size » : 4 fois la surface (2 fois en largeur)
+            // [choix] "quadrupled in size": 4 times the area (2 times the width)
             if (Mature)
             {
                 Projectile.scale = 2f;
@@ -334,7 +334,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
             Projectile.rotation += 0.05f * Math.Sign(Projectile.velocity.X == 0f ? 1f : Projectile.velocity.X);
             if (Main.rand.NextBool(4))
                 Dust.NewDustDirect(Projectile.position, Projectile.width, Projectile.height, DustID.t_Slime, 0f, 0f, 150, new Color(120, 180, 255), 1f).noGravity = true;
-            // Cible : la plus proche à moins de 43 blocs, en vue (petits parasites : 60 blocs, plus agressifs)
+            // Target: the closest within 43 blocks, in sight (small parasites: 60 blocks, more aggressive)
             float range = Child ? 60 * 16f : 43 * 16f;
             NPC target = null;
             foreach (var npc in Main.ActiveNPCs)
@@ -351,7 +351,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
                 Projectile.velocity = Vector2.Lerp(Projectile.velocity, Projectile.DirectionTo(target.Center) * speed, Child ? 0.15f : 0.08f);
                 return;
             }
-            // Sans cible : flotte au-dessus du joueur
+            // No target: floats above the player
             Vector2 idle = owner.Center + new Vector2(-owner.direction * 30f, -60f);
             Vector2 toIdle = idle - Projectile.Center;
             Projectile.velocity = Vector2.Lerp(Projectile.velocity, toIdle.SafeNormalize(Vector2.Zero) * Math.Min(10f, toIdle.Length() / 8f), 0.1f);
@@ -372,7 +372,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
                 return;
             if (Mature)
             {
-                // [choix] Petits parasites à la moitié des dégâts
+                // [choix] Small parasites at half damage
                 for (int i = Main.rand.Next(4, 6); i > 0; i--)
                     Projectile.NewProjectile(Projectile.GetSource_FromThis(), Projectile.Center, Main.rand.NextVector2CircularEdge(8f, 8f), Type,
                         Projectile.damage / 2, Projectile.knockBack, Projectile.owner, 1f, 1f);
@@ -384,7 +384,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
         }
     }
 
-    /// <summary>Bulle de gel chercheuse de la Gel Wand (5 % des dégâts), Poisoned 2 s.</summary>
+    /// <summary>Homing gel bubble of the Gel Wand (5% of the damage), Poisoned 2 s.</summary>
     public class GelBubble : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.Bubble;
@@ -412,8 +412,8 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
     }
 
     /// <summary>
-    /// Gant des Pearl Gloves. ai[0] = 0 : gant planté (avant Supreme Calamitas) ; 1 : gant d'une paire, ai[1] = côté (-1/1),
-    /// ai[2] = 1 pendant le claquement. localAI[0] = ennemi planté ou suivi + 1.
+    /// Pearl Gloves glove. ai[0] = 0: stuck glove (before Supreme Calamitas); 1: glove of a pair, ai[1] = side (-1/1),
+    /// ai[2] = 1 during the clap. localAI[0] = stuck or followed enemy + 1.
     /// </summary>
     public class PearlGlove : ModProjectile
     {
@@ -451,7 +451,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
             }
             if (Projectile.ai[0] == 0f)
             {
-                // Planté : suit l'ennemi sans le blesser
+                // Stuck: follows the enemy without hurting it
                 if (target != null)
                 {
                     Projectile.friendly = false;
@@ -473,7 +473,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
             Vector2 side = new(Projectile.ai[1] * (target.width / 2f + 34f), 0f);
             if (Projectile.ai[2] >= 1f)
             {
-                // Claquement : les deux gants se rejoignent au centre de l'ennemi
+                // Clap: the two gloves come together at the enemy's center
                 Projectile.velocity = Vector2.Zero;
                 Projectile.Center = Vector2.Lerp(Projectile.Center, target.Center, 0.35f);
                 if (++Projectile.ai[2] >= 12f)
@@ -484,7 +484,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
                 }
                 return;
             }
-            // Coups rapides : va-et-vient entre le côté de l'ennemi et son centre
+            // Fast hits: back and forth between the enemy's side and its center
             float cycle = (Projectile.timeLeft % PunchCycle) / (float)PunchCycle;
             float reach = (float)Math.Sin(cycle * MathHelper.Pi);
             Projectile.velocity = Vector2.Zero;
@@ -509,7 +509,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
         public override Color? GetAlpha(Color lightColor) => new Color(220, 230, 255, 150) * Projectile.Opacity;
     }
 
-    /// <summary>Onde du claquement des Pearl Gloves : sans dégâts, étourdit 5 s les ennemis à moins de 15 blocs (boss 2 s).</summary>
+    /// <summary>Pearl Gloves clap shockwave: no damage, stuns enemies within 15 blocks for 5 s (bosses 2 s).</summary>
     public class PearlClap : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -540,7 +540,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
         }
     }
 
-    /// <summary>Étourdissement des Pearl Gloves : l'ennemi ne fait plus rien (vitesse nulle, IA arrêtée).</summary>
+    /// <summary>Pearl Gloves stun: the enemy does nothing anymore (zero speed, AI stopped).</summary>
     public class PearlStunNPC : GlobalNPC
     {
         public override bool InstancePerEntity => true;
@@ -566,7 +566,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
         }
     }
 
-    /// <summary>Lance de la Red Umbrella (IA de lance vanilla) ; ai[2] = 1 : ouverture au clic droit (20 à 30 gouttes).</summary>
+    /// <summary>Red Umbrella spear (vanilla spear AI); ai[2] = 1: opening on right click (20 to 30 drops).</summary>
     public class RedUmbrellaSpear : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Items/Weapons/Lot1130/RedUmbrella";
@@ -587,7 +587,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
         public override void AI()
         {
             Player owner = Main.player[Projectile.owner];
-            // Portée maximale : début du retour (dernier tiers de l'animation)
+            // Maximum reach: start of the return (last third of the animation)
             if (Projectile.ai[2] == 1f && Projectile.localAI[0] == 0f && owner.itemAnimation < owner.itemAnimationMax / 3)
             {
                 Projectile.localAI[0] = 1f;
@@ -618,7 +618,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
         public override void DrawBehind(int index, List<int> behindNPCsAndTiles, List<int> behindNPCs, List<int> behindProjectiles, List<int> overPlayers, List<int> overWiresUI)
             => overPlayers.Add(index);
 
-        /// <summary>Sprite de l'objet (pointe en haut à droite), dessiné le long de la vitesse, la poignée vers le joueur.</summary>
+        /// <summary>Item sprite (tip at the top right), drawn along the velocity, handle towards the player.</summary>
         public override bool PreDraw(ref Color lightColor)
         {
             Texture2D texture = TextureAssets.Projectile[Type].Value;
@@ -630,7 +630,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
         }
     }
 
-    /// <summary>Goutte de sang de la Red Umbrella : tombe, On Fire! 3 s.</summary>
+    /// <summary>Red Umbrella blood drop: falls, On Fire! 3 s.</summary>
     public class BloodGloplet : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -648,7 +648,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
         {
             Projectile.velocity.Y = Math.Min(Projectile.velocity.Y + 0.25f, 14f);
             Projectile.rotation = Projectile.velocity.ToRotation() - MathHelper.PiOver2;
-            // Goutte faite de poussière de sang (pas de sprite sur le wiki)
+            // Drop made of blood dust (no sprite on the wiki)
             for (int i = 0; i < 2; i++)
             {
                 var dust = Dust.NewDustPerfect(Projectile.Center - Projectile.velocity * 0.5f * i, DustID.Blood, Vector2.Zero, 0, default, 1.5f);
@@ -666,8 +666,8 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
     }
 
     /// <summary>
-    /// Boule de la Slime Gun EX. ai[1] = 1 après Supreme Calamitas (se colle) ; ai[0] = ennemi collé + 1. [choix] Collée :
-    /// 20 % des dégâts toutes les 20 images, 10 s ; explosion : 80 px de rayon.
+    /// Slime Gun EX ball. ai[1] = 1 after Supreme Calamitas (sticks); ai[0] = stuck enemy + 1. [choix] Stuck:
+    /// 20% of the damage every 20 frames, 10 s; explosion: 80 px radius.
     /// </summary>
     public class EbonianGoop : ModProjectile
     {
@@ -736,7 +736,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
             return false;
         }
 
-        /// <summary>Explosion de 80 px de rayon (une seule fois par boule).</summary>
+        /// <summary>80 px radius explosion (only once per ball).</summary>
         public static void Detonate(Projectile glob, int damage)
         {
             if (glob.localAI[2] > 0f)
@@ -762,8 +762,8 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
     }
 
     /// <summary>
-    /// Planète de la Tiny Planet. ai[0] = ennemi en orbite + 1, ai[1] = 1 pour une petite planète (frappe furtive),
-    /// ai[2] = multiplicateur de vitesse d'orbite. [choix] Orbite de 20 s, 0,06 rad par image au départ.
+    /// Tiny Planet planet. ai[0] = orbited enemy + 1, ai[1] = 1 for a small planet (stealth strike),
+    /// ai[2] = orbit speed multiplier. [choix] 20 s orbit, 0.06 rad per frame at the start.
     /// </summary>
     public class TinyPlanetProj : ModProjectile
     {
@@ -809,7 +809,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
             Projectile.rotation += 0.1f;
         }
 
-        // L'orbite est assez large pour ne jamais toucher l'ennemi orbité
+        // The orbit is wide enough never to touch the orbited enemy
         public override bool? CanHitNPC(NPC target) => Orbited == target ? false : null;
 
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone)
@@ -820,7 +820,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
                 && p.ai[0] == target.whoAmI + 1 && p.ai[1] == Projectile.ai[1]);
             if (existing != null)
             {
-                // Déjà une planète : elle accélère de 50 % (5 fois au plus)
+                // Already a planet: it speeds up by 50% (5 times at most)
                 existing.ai[2] = Math.Min(5f, Math.Max(1f, existing.ai[2]) * 1.5f);
                 existing.netUpdate = true;
                 Projectile.Kill();

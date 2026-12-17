@@ -22,7 +22,7 @@ using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 namespace CalamityFandom.Content.NPCs.Polyphemalus
 {
     /// <summary>
-    /// Wiki : Polyphemalus.txt — boss Hardmode (Fused Eye la nuit, ou comme l'Eye of Cthulhu). Phase 1 : les quatre yeux
+    /// Wiki: Polyphemalus.txt — boss Hardmode (Fused Eye la nuit, ou comme l'Eye of Cthulhu). Phase 1 : les quatre yeux
     /// soudés attaquent tour à tour (lasers rouges prédictifs, gerbes de glace, flèches en arc, boules d'ombre chercheuses),
     /// puis 4 charges (la dernière prédictive, avec une explosion de lasers et de glace), puis un « bullet hell » (en orbite
     /// en tirant vers le joueur, ou en tournant sur place dans toutes les directions). Vide, il se sépare en quatre yeux
@@ -695,7 +695,7 @@ namespace CalamityFandom.Content.NPCs.Polyphemalus
 
 namespace CalamityFandom.Content.Items.SummonItems
 {
-    /// <summary>Wiki : Fused Eye.txt — invoque Polyphemalus la nuit ; non consommé.</summary>
+    /// <summary>Wiki: Fused Eye.txt — invoque Polyphemalus la nuit ; non consommé.</summary>
     public class FusedEye : ModItem
     {
         public override void SetStaticDefaults()

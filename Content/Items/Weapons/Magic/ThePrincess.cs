@@ -8,7 +8,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Weapons.Magic
 {
     /// <summary>
-    /// Wiki : The Princess.txt — même arme que The Prince de Calamity (boule de feu sacrée qui éclate en 6 flammes à tête
+    /// Wiki: The Princess.txt — même arme que The Prince de Calamity (boule de feu sacrée qui éclate en 6 flammes à tête
     /// chercheuse), avec les valeurs de sa propre page ; inflige en plus Moon Burnt (Nightwither) : 3 s par la boule,
     /// 1 s par les flammes. [choix] Projectiles de The Prince réutilisés (même comportement que la page).
     /// </summary>

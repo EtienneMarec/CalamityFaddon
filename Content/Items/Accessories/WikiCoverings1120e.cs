@@ -17,7 +17,7 @@ using Terraria.UI;
 namespace CalamityFandom.Content.Items.Accessories
 {
     /// <summary>
-    /// Wiki : The Everquartz.txt — 50 défense, plus de dégâts de défense, -25 % de dégâts de contact ; à l'arrêt : régénération
+    /// Wiki: The Everquartz.txt — 50 défense, plus de dégâts de défense, -25 % de dégâts de contact ; à l'arrêt : régénération
     /// rapide et +75 % de défense ; barre de piézoélectricité qui se remplit en 30 s : touche « Piezoelectricity Mode » quand
     /// elle est pleine, 500 PV rendus en 2 s et -75 % de dégâts reçus pendant ce temps (Everquartz, 1 %).
     /// [choix] « Régénération rapide » = +10 ; barre dessinée sous le joueur (image de la page).

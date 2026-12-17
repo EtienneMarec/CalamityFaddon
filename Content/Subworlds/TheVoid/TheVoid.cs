@@ -21,8 +21,8 @@ namespace CalamityFandom.Content.Subworlds.TheVoid
     /// impasses et un seul chemin vers The Nest, la salle vide du fond. Génération : <see cref="VoidGen"/> ; règles
     /// (lumières éteintes, liquides, miroirs, ennemis) : VoidRules.cs.
     /// TODO : le noir total hors de la lumière directe (même luminosité relevée), la Void Queen.
-    /// Wiki : The Void.txt
-    /// Wiki : The pure dark.txt
+    /// Wiki: The Void.txt
+    /// Wiki: The pure dark.txt
     /// </summary>
     public class TheVoid : Subworld
     {

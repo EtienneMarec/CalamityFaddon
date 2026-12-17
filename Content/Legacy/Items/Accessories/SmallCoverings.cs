@@ -1,4 +1,4 @@
-// Adapté de Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
+// Adapted from Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
 // SPDX-FileCopyrightText: Azafure, LLC
 // SPDX-FileCopyrightText: 2026 Etienne Marec (adaptation)
 // SPDX-License-Identifier: LicenseRef-Calamity
@@ -14,7 +14,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Accessories
 {
     /// <summary>
-    /// Wiki : Mana Jelly.txt — covering retiré de Calamity : +20 mana max, régénération de mana accrue à l'arrêt.
+    /// Wiki: Mana Jelly.txt — covering retiré de Calamity : +20 mana max, régénération de mana accrue à l'arrêt.
     /// Rareté 1, vente 20 argent (infobox).
     /// </summary>
     public class ManaJelly : ModItem
@@ -39,7 +39,7 @@ namespace CalamityFandom.Content.Legacy.Items.Accessories
     }
 
     /// <summary>
-    /// Wiki : Fungal Carapace.txt — covering retiré de Calamity : défense 6, explosion de spores de champignon quand on est
+    /// Wiki: Fungal Carapace.txt — covering retiré de Calamity : défense 6, explosion de spores de champignon quand on est
     /// touché (effet repris du vieux CalamityPlayer : 8 Truffle Spores, 70 dégâts selon la meilleure classe). Rareté 4,
     /// vente 2 or 40 argent.
     /// </summary>
@@ -61,7 +61,7 @@ namespace CalamityFandom.Content.Legacy.Items.Accessories
     }
 
     /// <summary>
-    /// Wiki : Amidias_ Spark.txt — covering retiré de Calamity : être touché libère une gerbe d'étincelles (effet repris du
+    /// Wiki: Amidias_ Spark.txt — covering retiré de Calamity : être touché libère une gerbe d'étincelles (effet repris du
     /// vieux CalamityPlayer : 8 étincelles, 6 dégâts selon la meilleure classe). Rareté 1, vente 20 argent.
     /// </summary>
     public class AmidiasSpark : ModItem

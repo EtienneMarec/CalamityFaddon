@@ -8,7 +8,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Armor
 {
     /// <summary>
-    /// Wiki : Wulfrum Armor.txt — l'armure Wulfrum actuelle de Calamity, telle qu'elle était peu après 2.0.1.005 : Hat &amp;
+    /// Wiki: Wulfrum Armor.txt — l'armure Wulfrum actuelle de Calamity, telle qu'elle était peu après 2.0.1.005 : Hat &amp;
     /// Goggles 0 défense et +10 % de dégâts des sbires, Jacket +5 % de réduction des dégâts, Overalls +5 % de vitesse ;
     /// ensemble +1 sbire ; Wulfrum Bastion +13 défense ; canon de 10 dégâts d'invocation.
     /// Full Fandom seulement (Calamity++ garde l'armure de Calamity). Choix : docs/decisions.md, « Wulfrum Armor ».

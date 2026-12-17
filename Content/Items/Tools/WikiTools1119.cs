@@ -10,11 +10,11 @@ using Terraria.ID;
 using Terraria.ModLoader;
 
 // Outils et objets inventés par le wiki (19/11) : sprites et valeurs des pages, recettes du wiki.
-// Wiki : Spawn Blockers.txt — page de groupe : les 8 objets existent (6 dans Calamity, Anti-Moth et Anti-Starspawn ici).
+// Wiki: Spawn Blockers.txt — page de groupe : les 8 objets existent (6 dans Calamity, Anti-Moth et Anti-Starspawn ici).
 
 namespace CalamityFandom.Content.Items.Tools
 {
-    /// <summary>Wiki : Anti-Moth Ointment.txt — en favori dans l'inventaire : pas de Prismatic Lacewing autour du joueur.</summary>
+    /// <summary>Wiki: Anti-Moth Ointment.txt — en favori dans l'inventaire : pas de Prismatic Lacewing autour du joueur.</summary>
     public class AntiMothOintment : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;
@@ -29,7 +29,7 @@ namespace CalamityFandom.Content.Items.Tools
     }
 
     /// <summary>
-    /// Wiki : Anti-Starspawn Ointment.txt — en favori : les ennemis de l'Astral Infection ne lâchent plus d'armes ni
+    /// Wiki: Anti-Starspawn Ointment.txt — en favori : les ennemis de l'Astral Infection ne lâchent plus d'armes ni
     /// d'accessoires. [choix] Vérifié sur le joueur le plus proche de l'ennemi tué, s'il est dans l'Astral Infection.
     /// </summary>
     public class AntiStarspawnOintment : ModItem
@@ -69,7 +69,7 @@ namespace CalamityFandom.Content.Items.Tools
         }
     }
 
-    /// <summary>Wiki : Catastrophe Claybore.txt — foreuse en Catastrophe Clay, pioche 190.</summary>
+    /// <summary>Wiki: Catastrophe Claybore.txt — foreuse en Catastrophe Clay, pioche 190.</summary>
     public class CatastropheClaybore : ModItem
     {
         public override void SetStaticDefaults()
@@ -122,7 +122,7 @@ namespace CalamityFandom.Content.Items.Tools
         }
     }
 
-    /// <summary>Wiki : Dusty Axe.txt — hache d'avant Hardmode (148 %), 10 % de critique, sans effet.</summary>
+    /// <summary>Wiki: Dusty Axe.txt — hache d'avant Hardmode (148 %), 10 % de critique, sans effet.</summary>
     public class DustyAxe : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;
@@ -147,7 +147,7 @@ namespace CalamityFandom.Content.Items.Tools
     }
 
     /// <summary>
-    /// Wiki : Rod of Misery.txt — téléporte à l'opposé du curseur : symétrique en X, en Y ou les deux, au hasard ; Chaos State
+    /// Wiki: Rod of Misery.txt — téléporte à l'opposé du curseur : symétrique en X, en Y ou les deux, au hasard ; Chaos State
     /// 15 s, pendant lequel la téléportation ne marche pas.
     /// </summary>
     public class RodofMisery : ModItem
@@ -193,7 +193,7 @@ namespace CalamityFandom.Content.Items.Tools
 namespace CalamityFandom.Content.Items.Ammo
 {
     /// <summary>
-    /// Wiki : Jellyfish Cannonball.txt — en la fabriquant, on n'obtient rien : un Cannonball Jellyfish apparaît à la place.
+    /// Wiki: Jellyfish Cannonball.txt — en la fabriquant, on n'obtient rien : un Cannonball Jellyfish apparaît à la place.
     /// TODO : munition du Cannon vanilla (boulet chercheur qui explose) : le canon placé n'accepte que ses boulets.
     /// </summary>
     public class JellyfishCannonball : ModItem
@@ -231,7 +231,7 @@ namespace CalamityFandom.Content.Items.Ammo
 namespace CalamityFandom.Content.Items.Armor
 {
     /// <summary>
-    /// Wiki : Wulfrum Mining Helmet.txt — 3 défense, effets du Wulfrum Hardhat (immunité aux pièges) et des Wulfrum Lenses
+    /// Wiki: Wulfrum Mining Helmet.txt — 3 défense, effets du Wulfrum Hardhat (immunité aux pièges) et des Wulfrum Lenses
     /// (un faisceau de lumière bleue devant le joueur qui montre les trésors). [choix] Faisceau = lumière bleue devant le
     /// joueur et effet de la Spelunker Potion.
     /// </summary>

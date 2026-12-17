@@ -20,7 +20,7 @@ using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 namespace CalamityFandom.Content.NPCs.MirageMallah
 {
     /// <summary>
-    /// Wiki : Mirage Mallah.txt — boss d'après Golem, appelé dans le désert (Canopic Jar, sans page : Calamity++ seulement).
+    /// Wiki: Mirage Mallah.txt — boss d'après Golem, appelé dans le désert (Canopic Jar, sans page : Calamity++ seulement).
     /// 125 000 / 150 000 / 175 000 / 200 000 PV, 40 défense, 25 % DR, poings {{dv|80|155|195|230}} + Holy Flames 2,5 / 4 s,
     /// immunisé à Confused, 60 or. Deux tornades de sable bornent l'arène (dégâts sur la durée dedans ; au-delà, le boss
     /// enrage, comme hors du désert : vitesse et défense en forte hausse).

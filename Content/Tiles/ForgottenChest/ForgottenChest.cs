@@ -16,7 +16,7 @@ using Terraria.ObjectData;
 namespace CalamityFandom.Content.Tiles.SunkenSea
 {
     /// <summary>
-    /// Wiki : Forgotten Chest.txt — coffre du centre du Sunken Sea, sous la plus grande géode ; fermé, il s'ouvre avec une
+    /// Wiki: Forgotten Chest.txt — coffre du centre du Sunken Sea, sous la plus grande géode ; fermé, il s'ouvre avec une
     /// Sea-Imbued Key (consommée). Contient toujours une Chilled Soda Blade et le butin de la page. Objet : rareté 0,
     /// revente 1 argent, se pose (style ouvert).
     /// [choix] Feuille de tuile tirée des deux icônes du wiki (pas d'animation d'ouverture).
@@ -37,7 +37,7 @@ namespace CalamityFandom.Content.Tiles.SunkenSea
     }
 
     /// <summary>
-    /// Wiki : Sea-Imbued Key.txt — ouvre le Forgotten Chest (consommée). Rareté 9, revente 5 or ; recette du wiki à
+    /// Wiki: Sea-Imbued Key.txt — ouvre le Forgotten Chest (consommée). Rareté 9, revente 5 or ; recette du wiki à
     /// l'Eutrophic Shelf (données).
     /// </summary>
     public class SeaImbuedKey : ModItem

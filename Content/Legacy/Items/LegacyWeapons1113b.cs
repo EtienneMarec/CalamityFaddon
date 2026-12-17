@@ -1,4 +1,4 @@
-// Adapté de Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
+// Adapted from Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
 // SPDX-FileCopyrightText: Azafure, LLC
 // SPDX-FileCopyrightText: 2026 Etienne Marec (adaptation)
 // SPDX-License-Identifier: LicenseRef-Calamity
@@ -22,7 +22,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki : Plague Keeper.txt — chaque coup lance un nuage de peste qui traverse tout et sème 25 abeilles, puis ralentit
+    /// Wiki: Plague Keeper.txt — chaque coup lance un nuage de peste qui traverse tout et sème 25 abeilles, puis ralentit
     /// et s'efface au bout d'une seconde (dégâts -40 %) ; trois abeilles au contact ; abeilles à un tiers des dégâts ;
     /// Plague 5 s au contact, 3 s par le nuage.
     /// </summary>
@@ -60,7 +60,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
     }
 
     /// <summary>
-    /// Wiki : The Enforcer.txt — chaque coup fait apparaître des flammes d'essence près de l'ennemi, qui foncent sur les
+    /// Wiki: The Enforcer.txt — chaque coup fait apparaître des flammes d'essence près de l'ennemi, qui foncent sur les
     /// ennemis proches (25 % des dégâts, God Slayer Inferno 5 s).
     /// [choix] Cinq flammes (vieux code), autour de l'ennemi touché plutôt qu'au-dessus du curseur (« near the enemy »).
     /// </summary>
@@ -115,7 +115,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Rogue
 {
     /// <summary>
-    /// Wiki : Poison Pack.txt — boules à pointes empoisonnées (Poisoned 4 s), autant que la pile (3 au plus) ; frappe furtive :
+    /// Wiki: Poison Pack.txt — boules à pointes empoisonnées (Poisoned 4 s), autant que la pile (3 au plus) ; frappe furtive :
     /// la boule relâche des nuages de spores ; clic droit : supprime toutes les boules.
     /// </summary>
     public class PoisonPack : RogueWeapon

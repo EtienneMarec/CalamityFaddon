@@ -1,4 +1,4 @@
-// Adapté de Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
+// Adapted from Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
 // SPDX-FileCopyrightText: Azafure, LLC
 // SPDX-FileCopyrightText: 2026 Etienne Marec (adaptation)
 // SPDX-License-Identifier: LicenseRef-Calamity
@@ -12,7 +12,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Ranged
 {
     /// <summary>
-    /// Wiki : Storm Dragoon.txt — mitrailleuse retirée de Calamity : rafale de balles dispersées, 90 % de chance de ne
+    /// Wiki: Storm Dragoon.txt — mitrailleuse retirée de Calamity : rafale de balles dispersées, 90 % de chance de ne
     /// pas consommer de munition. Valeurs de l'infobox (identiques au vieux code ; rareté 12, vente 24 or).
     /// </summary>
     public class StormDragoon : ModItem

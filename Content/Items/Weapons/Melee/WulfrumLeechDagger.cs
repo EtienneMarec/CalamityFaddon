@@ -7,7 +7,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki : Wulfrum Leech Dagger.txt — épée courte consommable inventée par le Fandom (pile de 999) : toujours 1 dégât, pas de
+    /// Wiki: Wulfrum Leech Dagger.txt — épée courte consommable inventée par le Fandom (pile de 999) : toujours 1 dégât, pas de
     /// critique, et chaque coup retire 0,5 % de la vie max de l'ennemi sans défense ni réduction (comme la Coldheart Icicle
     /// de Calamity) ; seulement la tête des vers, pas les mannequins. Shortflurry : non consommable 3 s (effet
     /// « unconsumable » de la page Shortstrike).

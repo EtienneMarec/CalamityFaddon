@@ -62,7 +62,7 @@ namespace CalamityFandom.Content.Buffs
         }
     }
 
-    /// <summary>Wiki : Demon Flames.txt — -1250 PV par seconde.</summary>
+    /// <summary>Wiki: Demon Flames.txt — -1250 PV par seconde.</summary>
     public class DemonFlames : WikiDebuff
     {
         protected override int PlayerLoss => 1250;
@@ -76,7 +76,7 @@ namespace CalamityFandom.Content.Buffs
     }
 
     /// <summary>
-    /// Wiki : Embers of Civilization.txt — joueur : -15 PV/s, -15 % de dégâts, +30 % de coût en mana, -3 sbires ; ennemi :
+    /// Wiki: Embers of Civilization.txt — joueur : -15 PV/s, -15 % de dégâts, +30 % de coût en mana, -3 sbires ; ennemi :
     /// -50 PV/s, -15 % de réduction des dégâts. [choix] La réduction en moins = +15 % de dégâts reçus.
     /// </summary>
     public class EmbersofCivilization : WikiDebuff
@@ -94,7 +94,7 @@ namespace CalamityFandom.Content.Buffs
     }
 
     /// <summary>
-    /// Wiki : Hemophilia.txt — -10 PV/s ; la défense de la cible baisse d'un point par seconde restante sur le debuff.
+    /// Wiki: Hemophilia.txt — -10 PV/s ; la défense de la cible baisse d'un point par seconde restante sur le debuff.
     /// [technique] Le gain de défense du joueur qui l'a infligé n'est pas fait (le jeu ne garde pas qui a posé le debuff).
     /// </summary>
     public class Hemophilia : WikiDebuff
@@ -108,7 +108,7 @@ namespace CalamityFandom.Content.Buffs
     }
 
     /// <summary>
-    /// Wiki : Umbric Fumes.txt — plus de régénération, -21 PV/s, -35 défense, -5 % de réduction des dégâts, -20 % de vitesse ;
+    /// Wiki: Umbric Fumes.txt — plus de régénération, -21 PV/s, -35 défense, -5 % de réduction des dégâts, -20 % de vitesse ;
     /// vision très déformée. [technique] La déformation de la vision n'est pas faite.
     /// </summary>
     public class UmbricFumes : WikiDebuff
@@ -126,7 +126,7 @@ namespace CalamityFandom.Content.Buffs
         }
     }
 
-    /// <summary>Wiki : Lunar Aura.txt — -60 PV/s, -20 % de dégâts (le joueur, ou les coups de l'ennemi).</summary>
+    /// <summary>Wiki: Lunar Aura.txt — -60 PV/s, -20 % de dégâts (le joueur, ou les coups de l'ennemi).</summary>
     public class LunarAura : WikiDebuff
     {
         protected override int PlayerLoss => 60;
@@ -136,7 +136,7 @@ namespace CalamityFandom.Content.Buffs
         protected override void UpdatePlayer(Player player) => player.GetDamage<GenericDamageClass>() *= 0.8f;
     }
 
-    /// <summary>Wiki : Accelerated Photosynthesis.txt — -90 % de vitesse.</summary>
+    /// <summary>Wiki: Accelerated Photosynthesis.txt — -90 % de vitesse.</summary>
     public class AcceleratedPhotosynthesis : WikiDebuff
     {
         protected override void UpdatePlayer(Player player)
@@ -153,7 +153,7 @@ namespace CalamityFandom.Content.Buffs
     }
 
     /// <summary>
-    /// Wiki : Hemorrhaging.txt — joueur : plus de régénération, -25 % de vitesse et d'accélération, -1 % de la vie max par
+    /// Wiki: Hemorrhaging.txt — joueur : plus de régénération, -25 % de vitesse et d'accélération, -1 % de la vie max par
     /// seconde (-2,5 % en se déplaçant) ; ennemi : -0,3 % de la vie max par seconde.
     /// </summary>
     public class Hemorrhaging : WikiDebuff
@@ -177,7 +177,7 @@ namespace CalamityFandom.Content.Buffs
         }
     }
 
-    /// <summary>Wiki : Horror.txt — -15 défense, -15 % de vitesse et d'accélération, vision assombrie (comme Darkness).</summary>
+    /// <summary>Wiki: Horror.txt — -15 défense, -15 % de vitesse et d'accélération, vision assombrie (comme Darkness).</summary>
     public class Horror : WikiDebuff
     {
         public override int NPCDefenseLoss(NPC npc, int buffTime) => 15;
@@ -191,7 +191,7 @@ namespace CalamityFandom.Content.Buffs
         }
     }
 
-    /// <summary>Wiki : Silva Stun.txt — la cible ne peut plus bouger (pas les boss).</summary>
+    /// <summary>Wiki: Silva Stun.txt — la cible ne peut plus bouger (pas les boss).</summary>
     public class SilvaStun : WikiDebuff
     {
         protected override void UpdatePlayer(Player player)

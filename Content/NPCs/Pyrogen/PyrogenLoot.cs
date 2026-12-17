@@ -16,7 +16,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Accessories
 {
     /// <summary>
-    /// Wiki : Soul of Pyrogen.txt — +20 % de dégâts de mêlée ; les coups de vraie mêlée font sortir 5 lances du sol (50 % des
+    /// Wiki: Soul of Pyrogen.txt — +20 % de dégâts de mêlée ; les coups de vraie mêlée font sortir 5 lances du sol (50 % des
     /// dégâts de l'arme tenue, Dragon Fire 2 s). Objet Expert (rare -11). [choix] Au plus une salve de lances toutes les 20 images.
     /// </summary>
     public class SoulofPyrogen : ModItem
@@ -76,7 +76,7 @@ namespace CalamityFandom.Content.Items.Accessories
 namespace CalamityFandom.Content.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki : Seared Shredder.txt — épée qui lance des faux de flammes comme la Death Sickle : elles s'arrêtent et tournent
+    /// Wiki: Seared Shredder.txt — épée qui lance des faux de flammes comme la Death Sickle : elles s'arrêtent et tournent
     /// sur place, traversent les blocs et les ennemis, éclairent ; Brimstone Flames et On Fire! (3 et 5 s au contact, 2 et
     /// 3 s par la faux). Butin de Pyrogen.
     /// </summary>
@@ -112,7 +112,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
 namespace CalamityFandom.Content.Items.Weapons.Summon
 {
     /// <summary>
-    /// Wiki : Hell's Bells.txt — invoque une cloche d'obsidienne qui suit le curseur et lâche des carillons circulaires qui
+    /// Wiki: Hell's Bells.txt — invoque une cloche d'obsidienne qui suit le curseur et lâche des carillons circulaires qui
     /// traversent tout autour d'elle (On Fire! 1 s). Butin de Pyrogen.
     /// </summary>
     public class HellsBells : ModItem

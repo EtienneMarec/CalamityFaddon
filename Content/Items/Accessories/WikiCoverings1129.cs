@@ -20,7 +20,7 @@ using Terraria.ModLoader;
 
 namespace CalamityFandom.Content.Items.Accessories
 {
-    /// <summary>Wiki : The Progression.txt — +10 % de mana max ; chaque dégât reçu rend la moitié en mana (Storm Weaver, 10 %).</summary>
+    /// <summary>Wiki: The Progression.txt — +10 % de mana max ; chaque dégât reçu rend la moitié en mana (Storm Weaver, 10 %).</summary>
     public class TheProgression : WikiCovering
     {
         protected override int Rarity => ModContent.RarityType<Turquoise>();
@@ -80,7 +80,7 @@ namespace CalamityFandom.Content.Items.Accessories
     }
 
     /// <summary>
-    /// Wiki : Elementary Orbit.txt — +10 % de vie et de mana max ; 5 sbires d'essence (1 emplacement chacun), traits rapides,
+    /// Wiki: Elementary Orbit.txt — +10 % de vie et de mana max ; 5 sbires d'essence (1 emplacement chacun), traits rapides,
     /// ~55 DPS sans défense, Vaporfied 1,5 s (10 %). [choix] 11 dégâts toutes les 12 images par sbire.
     /// </summary>
     public class ElementaryOrbit : EssenceOrbitCovering
@@ -100,7 +100,7 @@ namespace CalamityFandom.Content.Items.Accessories
     }
 
     /// <summary>
-    /// Wiki : Calamitous Orbit.txt — 5 sbires d'essence (1 emplacement chacun), ~44 DPS, Vaporfied 10 % (1 s dans l'infobox,
+    /// Wiki: Calamitous Orbit.txt — 5 sbires d'essence (1 emplacement chacun), ~44 DPS, Vaporfied 10 % (1 s dans l'infobox,
     /// 4 s dans le texte : infobox). [choix] 11 dégâts toutes les 15 images. Recette en modèle `Crafting recipe` (Ancient
     /// Minipulator) : pas dans les registres, pas de source.
     /// </summary>
@@ -116,7 +116,7 @@ namespace CalamityFandom.Content.Items.Accessories
     }
 
     /// <summary>
-    /// Wiki : Bloodred Alliance.txt — 15 défense, +20 % de dégâts, +2 sbires, +25 % de régénération, de vie et de mana max,
+    /// Wiki: Bloodred Alliance.txt — 15 défense, +20 % de dégâts, +2 sbires, +25 % de régénération, de vie et de mana max,
     /// -25 % de dégâts de contact reçus, potions de soin +20 % ; un Blood Demon qui frappe vite (200 par coup, Bleeding).
     /// [choix] Un coup toutes les 10 images ; Bleeding des ennemis = Heavy Bleeding de Calamity. Rareté « C2 » → 0.
     /// </summary>
@@ -143,7 +143,7 @@ namespace CalamityFandom.Content.Items.Accessories
     }
 
     /// <summary>
-    /// Wiki : Exo Gel.txt — Expert (Exodygen) : +50 défense, +200 PV, +2 sbires, +1 chance, +50 furtivité, vol infini,
+    /// Wiki: Exo Gel.txt — Expert (Exodygen) : +50 défense, +200 PV, +2 sbires, +1 chance, +50 furtivité, vol infini,
     /// respiration infinie sous l'eau, -25 % de coût en mana, un peu de lumière. [choix] « +50 stealth » = +50 % de
     /// furtivité max ; vol infini = ailes toujours pleines (il faut des ailes).
     /// </summary>
@@ -173,7 +173,7 @@ namespace CalamityFandom.Content.Items.Accessories
     }
 
     /// <summary>
-    /// Wiki : Treasured Family Pendant.txt — +50 % d'accélération et de décélération, +8 % de réduction des dégâts appliquée
+    /// Wiki: Treasured Family Pendant.txt — +50 % d'accélération et de décélération, +8 % de réduction des dégâts appliquée
     /// après tout le reste, un peu de lumière ; 1 coffre d'or souterrain sur 30. [choix] Ajouté aux coffres d'or à la
     /// génération du monde (mondes neufs seulement).
     /// </summary>
@@ -190,7 +190,7 @@ namespace CalamityFandom.Content.Items.Accessories
     }
 
     /// <summary>
-    /// Wiki : Lul.txt — « lul » : invulnérable à presque tout (pas à la noyade ni aux Infernadoes de Yharon). Sans source.
+    /// Wiki: Lul.txt — « lul » : invulnérable à presque tout (pas à la noyade ni aux Infernadoes de Yharon). Sans source.
     /// [technique] Les dégâts passés par Player.Hurt sont annulés ; la noyade ne passe pas par là.
     /// </summary>
     public class Lul : WikiCovering
@@ -202,7 +202,7 @@ namespace CalamityFandom.Content.Items.Accessories
     }
 
     /// <summary>
-    /// Wiki : Shattered Module.txt — -8 % de dégâts ; toutes les attaques infligent Shattered Mechanism 1 s (pas avant qu'il
+    /// Wiki: Shattered Module.txt — -8 % de dégâts ; toutes les attaques infligent Shattered Mechanism 1 s (pas avant qu'il
     /// finisse) : -50 % de résistance au recul et l'ennemi est immobilisé ; plus faible contre les boss (pas de changement de
     /// recul). [choix] Les boss ne sont pas immobilisés, seulement ralentis ; « -50 % de résistance » = recul x1,5.
     /// </summary>
@@ -226,7 +226,7 @@ namespace CalamityFandom.Content.Items.Accessories
     }
 
     /// <summary>
-    /// Wiki : Soul of Pathogen.txt — un filet de sang draine le joueur ou le PNJ de ville le plus proche et soigne le porteur,
+    /// Wiki: Soul of Pathogen.txt — un filet de sang draine le joueur ou le PNJ de ville le plus proche et soigne le porteur,
     /// jusqu'à sa mort. [choix] PNJ de ville seulement (pas d'autres joueurs), à moins de 50 blocs : 2 PV toutes les 20 images.
     /// </summary>
     public class SoulofPathogen : ElementalSoul
@@ -234,7 +234,7 @@ namespace CalamityFandom.Content.Items.Accessories
         public override void UpdateAccessory(Player player, bool hideVisual) => player.GetModPlayer<WikiCoverings1129Player>().Pathogen = true;
     }
 
-    /// <summary>Wiki : Soul of Carcinogen.txt — le joueur a une cigarette à la bouche. [choix] De la fumée près de la tête.</summary>
+    /// <summary>Wiki: Soul of Carcinogen.txt — le joueur a une cigarette à la bouche. [choix] De la fumée près de la tête.</summary>
     public class SoulofCarcinogen : ElementalSoul
     {
         public override void UpdateAccessory(Player player, bool hideVisual)
@@ -244,7 +244,7 @@ namespace CalamityFandom.Content.Items.Accessories
         }
     }
 
-    /// <summary>Wiki : Soul of Hydrogen.txt — la lave et le miel que touche le joueur deviennent de l'eau.</summary>
+    /// <summary>Wiki: Soul of Hydrogen.txt — la lave et le miel que touche le joueur deviennent de l'eau.</summary>
     public class SoulofHydrogen : ElementalSoul
     {
         public override void UpdateAccessory(Player player, bool hideVisual)
@@ -270,7 +270,7 @@ namespace CalamityFandom.Content.Items.Accessories
     }
 
     /// <summary>
-    /// Wiki : Soul of Oxygen.txt — utiliser une arme d'invocation lance des rafales de vent qui repoussent fort, sans dégâts.
+    /// Wiki: Soul of Oxygen.txt — utiliser une arme d'invocation lance des rafales de vent qui repoussent fort, sans dégâts.
     /// [choix] 3 rafales vers le curseur ; pas les boss.
     /// </summary>
     public class SoulofOxygen : ElementalSoul
@@ -279,7 +279,7 @@ namespace CalamityFandom.Content.Items.Accessories
     }
 
     /// <summary>
-    /// Wiki : Soul of Ionogen.txt — en vol, la foudre frappe parfois le joueur et blesse les PNJ à l'écran autour de lui (dégâts
+    /// Wiki: Soul of Ionogen.txt — en vol, la foudre frappe parfois le joueur et blesse les PNJ à l'écran autour de lui (dégâts
     /// de base de l'objet tenu) ; pas sous terre. [choix] Une fois toutes les 3 s de vol ; le joueur n'est pas blessé.
     /// </summary>
     public class SoulofIonogen : ElementalSoul
@@ -287,7 +287,7 @@ namespace CalamityFandom.Content.Items.Accessories
         public override void UpdateAccessory(Player player, bool hideVisual) => player.GetModPlayer<WikiCoverings1129Player>().Ionogen = true;
     }
 
-    /// <summary>Wiki : Soul of Phytogen.txt — miner un minerai donne +20 % de dégâts à la pioche pendant 10 s.</summary>
+    /// <summary>Wiki: Soul of Phytogen.txt — miner un minerai donne +20 % de dégâts à la pioche pendant 10 s.</summary>
     public class SoulofPhytogen : ElementalSoul
     {
         public override void UpdateAccessory(Player player, bool hideVisual) => player.GetModPlayer<WikiCoverings1129Player>().Phytogen = true;

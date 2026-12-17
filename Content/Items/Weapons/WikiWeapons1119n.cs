@@ -17,7 +17,7 @@ using Terraria.ModLoader;
 
 namespace CalamityFandom.Content.Items.Weapons.Melee
 {
-    /// <summary>Wiki : Unloxcalibur.txt — une épée ordinaire, sans projectile.</summary>
+    /// <summary>Wiki: Unloxcalibur.txt — une épée ordinaire, sans projectile.</summary>
     public class Unloxcalibur : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;
@@ -38,7 +38,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
         }
     }
 
-    /// <summary>Wiki : Aspect of the End.txt — épée (infobulle « hi pixel », pas d'autre effet décrit).</summary>
+    /// <summary>Wiki: Aspect of the End.txt — épée (infobulle « hi pixel », pas d'autre effet décrit).</summary>
     public class AspectoftheEnd : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;
@@ -59,7 +59,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
     }
 
     /// <summary>
-    /// Wiki : Gamma Ray Burst.txt — yoyo qui ignore l'invincibilité des ennemis : il rebondit vite et fait bien plus que ses
+    /// Wiki: Gamma Ray Burst.txt — yoyo qui ignore l'invincibilité des ennemis : il rebondit vite et fait bien plus que ses
     /// dégâts affichés ; Embers of Duality 3 s. [choix] 4 images entre deux coups sur un même ennemi.
     /// </summary>
     public class GammaRayBurst : ModItem
@@ -95,7 +95,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
 namespace CalamityFandom.Content.Items.Weapons.Magic
 {
     /// <summary>
-    /// Wiki : Dark Harvest Staff.txt — citrouilles sombres qui rebondissent sur les blocs, percent un ennemi et se brisent au
+    /// Wiki: Dark Harvest Staff.txt — citrouilles sombres qui rebondissent sur les blocs, percent un ennemi et se brisent au
     /// suivant en 2 à 4 morceaux soumis à la gravité (20 %). Amélioration du Harvest Staff.
     /// </summary>
     public class DarkHarvestStaff : ModItem
@@ -127,7 +127,7 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
     }
 
     /// <summary>
-    /// Wiki : Prominence.txt — une tempête céleste autour du curseur : lasers de nébuleuse et lances divines chercheuses
+    /// Wiki: Prominence.txt — une tempête céleste autour du curseur : lasers de nébuleuse et lances divines chercheuses
     /// (Embers of Duality 1 s). Butin de The Starborn Moth, recette du wiki. [choix] 4 lasers et 2 lances depuis 500 px autour.
     /// </summary>
     public class Prominence : ModItem
@@ -170,7 +170,7 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
     }
 
     /// <summary>
-    /// Wiki : Chrononimbus.txt — 5 lames célestes ; chaque coup appelle de petites flammes de hors de l'écran (comme Fate's
+    /// Wiki: Chrononimbus.txt — 5 lames célestes ; chaque coup appelle de petites flammes de hors de l'écran (comme Fate's
     /// Reveal). Lames : Astral Infection 5 s et Embers of Duality. Butin de The Starborn Moth, recette du wiki.
     /// [choix] 2 flammes par coup, à 30 %.
     /// </summary>
@@ -210,7 +210,7 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
     }
 
     /// <summary>
-    /// Wiki : Crius Prime.txt — clic gauche : petit laser ; clic droit maintenu : charge un gros laser rouge (mana dépensé
+    /// Wiki: Crius Prime.txt — clic gauche : petit laser ; clic droit maintenu : charge un gros laser rouge (mana dépensé
     /// pendant la charge) qui part en relâchant et rebondit sur les blocs ; Holy Flames 1,5 s. Amélioration de l'Abyss
     /// Shocker et du Plasma Rifle. [choix] Charge de 2 s maximum (x1 à x5 dégâts), 2 mana par 10 images, 5 rebonds.
     /// </summary>
@@ -256,7 +256,7 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
 namespace CalamityFandom.Content.Items.Weapons.Ranged
 {
     /// <summary>
-    /// Wiki : Bolide Launcher.txt — les Wooden Arrows deviennent des bolides qui percent 4 ennemis et traversent les blocs ;
+    /// Wiki: Bolide Launcher.txt — les Wooden Arrows deviennent des bolides qui percent 4 ennemis et traversent les blocs ;
     /// tire aussi deux Galactica Comets (God Slayer Inferno). Butin de The Starborn Moth, recette du wiki.
     /// [choix] Comètes à 250 % (la page est coupée là), bolides : Embers of Duality 2 s.
     /// </summary>

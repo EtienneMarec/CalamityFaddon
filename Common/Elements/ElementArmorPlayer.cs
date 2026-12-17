@@ -4,13 +4,13 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Common.Elements
 {
     /// <summary>
-    /// Affinités élémentaires du joueur (WikiData/elements.json -> armors) : l'ensemble d'armure complet (casque, plastron
-    /// et jambières dont la classe commence par le préfixe de l'ensemble) donne ses résistances (50 % des dégâts) et
-    /// vulnérabilités (200 %) contre les attaques élémentaires des ennemis (ElementData.AttackElements).
+    /// Elemental affinities of the player (WikiData/elements.json -> armors): the full armor set (helmet, chestplate
+    /// and leggings whose class starts with the set's prefix) gives its resistances (50% damage) and
+    /// vulnerabilities (200%) against enemies' elemental attacks (ElementData.AttackElements).
     /// </summary>
     public class ElementArmorPlayer : ModPlayer
     {
-        /// <summary>Affinité courante (-1 résistant, +1 vulnérable), null sans ensemble élémentaire.</summary>
+        /// <summary>Current affinity (-1 resistant, +1 vulnerable), null without an elemental set.</summary>
         public sbyte[] Affinity;
 
         public override void PostUpdateEquips()

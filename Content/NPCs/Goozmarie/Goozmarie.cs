@@ -27,7 +27,7 @@ using Terraria.UI;
 namespace CalamityFandom.Content.NPCs.Goozmarie
 {
     /// <summary>
-    /// Wiki : Goozmarie.txt — PNJ de ville (Godseeker Mode : après la Moon Lord) qui arrive quand tous les Town Slimes sont
+    /// Wiki: Goozmarie.txt — PNJ de ville (Godseeker Mode : après la Moon Lord) qui arrive quand tous les Town Slimes sont
     /// dans le monde. Se défend avec un rayon chromatique tiré de son œil. Se transforme en l'ennemi ou le boss choisi (sans
     /// butin, sans bannière ni Tally Counter), avec des buffs et débuffs choisis appliqués au joueur pendant la
     /// transformation ; elle revient quand la créature est vaincue ou disparaît. Pendant ce temps, aucun ennemi n'apparaît et

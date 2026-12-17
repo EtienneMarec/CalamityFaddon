@@ -1,4 +1,4 @@
-// Adapté de Calamity Mod (versions mensuelles de 2022, legacy_extract.py), © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
+// Adapted from Calamity Mod (monthly 2022 builds, legacy_extract.py), © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
 // SPDX-FileCopyrightText: Azafure, LLC
 // SPDX-FileCopyrightText: 2026 Etienne Marec (adaptation)
 // SPDX-License-Identifier: LicenseRef-Calamity
@@ -16,7 +16,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki : Catastrophe Claymore.txt — tire un de trois éclairs d'énergie explosifs (rouge : On Fire! 2 s, bleu :
+    /// Wiki: Catastrophe Claymore.txt — tire un de trois éclairs d'énergie explosifs (rouge : On Fire! 2 s, bleu :
     /// Frostburn 1,5 s, jaune : Ichor 1 s) ; la lame a 1 chance sur 3 d'infliger les trois (3 s, 2 s, 1 s).
     /// </summary>
     public class CatastropheClaymore : ModItem
@@ -69,7 +69,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
     }
 
     /// <summary>
-    /// Wiki : Devastation.txt — tire une décharge galactique depuis la lame et 4 salves de trois depuis le ciel vers le
+    /// Wiki: Devastation.txt — tire une décharge galactique depuis la lame et 4 salves de trois depuis le ciel vers le
     /// curseur (moitié des dégâts) ; elles explosent près d'un ennemi (rouge : On Fire! 3 s, bleue : Frostburn 2 s,
     /// jaune : Ichor 1 s). La lame inflige les trois debuffs à chaque coup.
     /// </summary>

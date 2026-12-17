@@ -1,4 +1,4 @@
-// Adapté de Calamity Mod (objets retirés avant 2.0.1.005), © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
+// Adapted from Calamity Mod (items removed before 2.0.1.005), © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
 // SPDX-FileCopyrightText: Azafure, LLC
 // SPDX-FileCopyrightText: 2026 Etienne Marec (adaptation)
 // SPDX-License-Identifier: LicenseRef-Calamity
@@ -18,7 +18,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Mounts
 {
     /// <summary>
-    /// Wiki : Discordian Sigil.txt — invoque l'Alicorn : court à 107 mph, vole 8,33 s (61 mph à la verticale), pas de
+    /// Wiki: Discordian Sigil.txt — invoque l'Alicorn : court à 107 mph, vole 8,33 s (61 mph à la verticale), pas de
     /// double saut, plane avec Bas + Saut ; charge les ennemis à pleine vitesse au sol (800 dégâts, bonus d'invocateur).
     /// Lâché par The Devourer of Gods quand le joueur a le Permafrost's Concoction (ou la Fluorescent Vodka, page du boss).
     /// Reprend le mount « Princess Spirit in a Bottle » du code d'origine (Cirrus, la Drunk Princess, se transforme).

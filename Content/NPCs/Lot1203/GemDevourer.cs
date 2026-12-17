@@ -13,7 +13,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.NPCs.Lot1203
 {
     /// <summary>
-    /// Wiki : Gem Devourer.txt — mini-boss près du Shimmer (13 % de chances), 550 / 880 / 1220 PV (classique / Expert /
+    /// Wiki: Gem Devourer.txt — mini-boss près du Shimmer (13 % de chances), 550 / 880 / 1220 PV (classique / Expert /
     /// « Legendary » = Master). Ruée vers le joueur puis retour (15 dégâts), gemmes tirées vers le joueur (25 dégâts) ;
     /// lâche la Gem Sword.
     /// [choix] Un seul à la fois ; « 13 % » = part des apparitions près du Shimmer (biome du Shimmer de Terraria) ; corps

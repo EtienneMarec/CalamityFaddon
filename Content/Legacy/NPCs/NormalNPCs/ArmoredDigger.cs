@@ -1,4 +1,4 @@
-// Adapté de Calamity Mod (version de 2022, 3ec8f553ed), © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
+// Adapted from Calamity Mod (2022 version, 3ec8f553ed), © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
 // SPDX-FileCopyrightText: Azafure, LLC
 // SPDX-FileCopyrightText: 2026 Etienne Marec (adaptation)
 // SPDX-License-Identifier: LicenseRef-Calamity
@@ -16,7 +16,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.NPCs.NormalNPCs
 {
     /// <summary>
-    /// Wiki : Armored Digger.txt — ver mécanique, mini-boss des cavernes après Plantera (retiré de Calamity en 2022).
+    /// Wiki: Armored Digger.txt — ver mécanique, mini-boss des cavernes après Plantera (retiré de Calamity en 2022).
     /// Stats des infobox du wiki (défense et réduction de dégâts de chaque segment) ; IA de 2022. Butin : infobox du wiki
     /// (WikiLoot : Draedon's Remote, Demonic Bone Ash, Mysterious Circuitry, Dubious Plating ; les 3 armes du groupe n'ont
     /// pas de page). Pas de bannière (celle de 2022 dépend de la table des bannières de Calamity).

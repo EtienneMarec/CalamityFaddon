@@ -20,7 +20,7 @@ using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 namespace CalamityFandom.Content.NPCs.Profusion
 {
     /// <summary>
-    /// Wiki : Profusion_ the Viral God.txt — boss Godseeker (après The Starborn Moth, avant The Devourer of Gods), appelé par
+    /// Wiki: Profusion_ the Viral God.txt — boss Godseeker (après The Starborn Moth, avant The Devourer of Gods), appelé par
     /// l'Oddest Mushroom dans un biome de champignons lumineux. 777 000 / 888 360 / 1 300 000 PV, 40 défense, 25 % DR, pas de
     /// dégâts de contact, Spore Soul 200 / 300 / 400 / 1000 ; immunisé à Confused, Poisoned, Venom. Pendant le combat : effet
     /// de l'Odd Mushroom sans le bonus de dégâts, moitié du temps de vol (plus du tout en phase 2), pas de monture.

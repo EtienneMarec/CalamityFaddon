@@ -1,4 +1,4 @@
-// Adapté de Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
+// Adapted from Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
 // SPDX-FileCopyrightText: Azafure, LLC
 // SPDX-FileCopyrightText: 2026 Etienne Marec (adaptation)
 // SPDX-License-Identifier: LicenseRef-Calamity
@@ -15,7 +15,7 @@ using Terraria.ModLoader.Utilities;
 namespace CalamityFandom.Content.Legacy.NPCs.NormalNPCs
 {
     /// <summary>
-    /// Wiki : Sea Urchin.txt — ennemi de l'océan avant Hardmode qui bondit vers le joueur, dans l'eau comme hors de l'eau ;
+    /// Wiki: Sea Urchin.txt — ennemi de l'océan avant Hardmode qui bondit vers le joueur, dans l'eau comme hors de l'eau ;
     /// 15 à 25 Urchin Stingers ; Venom 2 s au contact (vieux code) ; insensible à Kami Flu.
     /// [technique] Pas de bannière : celle de 2.0.1.005 utilisait une tuile de bannières de Calamity qui a changé.
     /// </summary>

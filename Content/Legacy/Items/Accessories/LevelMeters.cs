@@ -9,7 +9,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Accessories
 {
     /// <summary>
-    /// Wiki : Level Meters.txt — coverings vendus 5 or par le Goblin Tinkerer : montrent le niveau de proficiency de leur
+    /// Wiki: Level Meters.txt — coverings vendus 5 or par le Goblin Tinkerer : montrent le niveau de proficiency de leur
     /// classe et ses bonus ; équipés, recharge du gain divisée par deux et 10 % de chances de double gain.
     /// </summary>
     public abstract class LevelMeter : ModItem
@@ -58,19 +58,19 @@ namespace CalamityFandom.Content.Legacy.Items.Accessories
         }
     }
 
-    /// <summary>Wiki : Melee Level Meter.txt</summary>
+    /// <summary>Wiki: Melee Level Meter.txt</summary>
     public class MeleeLevelMeter : LevelMeter { public override ProficiencyClass Class => ProficiencyClass.Melee; }
 
-    /// <summary>Wiki : Ranged Level Meter.txt</summary>
+    /// <summary>Wiki: Ranged Level Meter.txt</summary>
     public class RangedLevelMeter : LevelMeter { public override ProficiencyClass Class => ProficiencyClass.Ranged; }
 
-    /// <summary>Wiki : Magic Level Meter.txt</summary>
+    /// <summary>Wiki: Magic Level Meter.txt</summary>
     public class MagicLevelMeter : LevelMeter { public override ProficiencyClass Class => ProficiencyClass.Magic; }
 
-    /// <summary>Wiki : Summon Level Meter.txt</summary>
+    /// <summary>Wiki: Summon Level Meter.txt</summary>
     public class SummonLevelMeter : LevelMeter { public override ProficiencyClass Class => ProficiencyClass.Summon; }
 
-    /// <summary>Wiki : Spy Level Meter.txt</summary>
+    /// <summary>Wiki: Spy Level Meter.txt</summary>
     public class SpyLevelMeter : LevelMeter { public override ProficiencyClass Class => ProficiencyClass.Spy; }
 
     /// <summary>Le Goblin Tinkerer vend les Level Meters (page Level Meters).</summary>

@@ -10,7 +10,7 @@ using Terraria.ObjectData;
 namespace CalamityFandom.Content.Tiles.Furniture
 {
     /// <summary>
-    /// Wiki : Particle Accelerator.txt — ancienne station de fabrication de Hardmode (3 × 2), qui compte comme une forge et
+    /// Wiki: Particle Accelerator.txt — ancienne station de fabrication de Hardmode (3 × 2), qui compte comme une forge et
     /// une enclume de Hardmode. Sert à fabriquer le Draedon's Forge (recette du wiki).
     /// [choix] Recette : celle du registre historique (seule existante), recopiée dans notre wiki. Les recettes
     /// historiques faites sur cette station ne sont pas reprises (registre historique ignoré).

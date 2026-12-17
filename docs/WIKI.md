@@ -148,7 +148,7 @@ Icône d'onglet (ManageWiki, `$wgFavicon`, 07/12) : `wiki_sprites_custom/Calamit
 - **Réparations faites à l'export** (07/12, `wiki/` inchangé) : doubles redirections pointées vers la cible finale ;
   pages vides `X/dpl.default` pour les modèles de lignes DPL (sinon lien rouge dans le tableau pour une page sans
   l'infobox lue) ; image d'un objet du mod sans image sur le Fandom = sa texture dans `Content/` (nom de l'objet si le
-  commentaire est « Wiki : Page de groupe.txt (Nom) ») ou redirection vers l'image de Terraria qu'il emprunte
+  commentaire est « Wiki: Page de groupe.txt (Nom) ») ou redirection vers l'image de Terraria qu'il emprunte
   (`File:` dans `tools/miraheze/mod_redirects.json`) ; `{{mode}}` dans une ligne de butin d'infobox ou une recette :
   valeur Calamity++ (`tools/miraheze_compat.py`) ; lien « X coverings » absent (vandalisme de « armor ») → « X armor »
   (notre page, sinon le wiki Terraria), image « X coverings.png » → « X armor.png ». `python tools/miraheze_sync.py present` vérifie que toutes les pages

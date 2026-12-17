@@ -13,7 +13,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.NPCs.Secretary
 {
     /// <summary>
-    /// Wiki : Secretary.txt — ver de The Void (5 000 000 PV partagés, défense 45, 20 % de réduction, immunisé à tout,
+    /// Wiki: Secretary.txt — ver de The Void (5 000 000 PV partagés, défense 45, 20 % de réduction, immunisé à tout,
     /// tête et corps 1000 au contact, queue 100). Presque immobile ; attiré par les vibrations : tout bloc frappé avec
     /// une pioche dans The Void, où que ce soit (pas les murs), l'attire à toute vitesse ; il voit aussi un joueur éclairé
     /// sans bloc entre eux et le poursuit.

@@ -22,7 +22,7 @@ using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 namespace CalamityFandom.Content.NPCs.Olistene
 {
     /// <summary>
-    /// Wiki : Aetherial Guardian_ Olistene.txt — boss de Caelus, d'avant le premier boss mécanique, invoqué en mettant un Rotting
+    /// Wiki: Aetherial Guardian_ Olistene.txt — boss de Caelus, d'avant le premier boss mécanique, invoqué en mettant un Rotting
     /// Eyeball dans le Luminous Altar (au centre de Caelus, sur l'Aetherial Diamond). Vole autour du joueur. Phase 1 : vol,
     /// ruée en semant des mines (3 Light Bolts) ; phase 2 (80 %, 85 % en Rev.) : Incandescent Light Spear (se divise en 4 / 6
     /// lances à tête chercheuse) et coups d'épée de près ; phase 3 (60 / 70 %) : Lightning Orb (3 / 2 éclairs), Light Spheres
@@ -755,7 +755,7 @@ namespace CalamityFandom.Content.NPCs.Olistene
     // ------------------------------------------------------------------ autel
 
     /// <summary>
-    /// Wiki : Luminous Altar.txt — meuble 3 × 2 (lumière) au centre de Caelus, sur l'Aetherial Diamond ; un Rotting Eyeball
+    /// Wiki: Luminous Altar.txt — meuble 3 × 2 (lumière) au centre de Caelus, sur l'Aetherial Diamond ; un Rotting Eyeball
     /// mis dedans (clic droit en l'ayant) invoque Olistene. Incassable tant qu'Olistene n'a pas été vaincue (pioche 100
     /// ensuite), insensible aux explosifs. [choix] Pas de recette : on le trouve dans Caelus ; le Bloody Vein (Monstro)
     /// n'est pas fait.

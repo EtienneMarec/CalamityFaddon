@@ -46,7 +46,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
         public override void OnHitNPC(Player player, NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(Debuff, 3 * 60);
     }
 
-    /// <summary>Wiki : Frost Blade.txt — « Fires a homing frost orb » (Frostburn).</summary>
+    /// <summary>Wiki: Frost Blade.txt — « Fires a homing frost orb » (Frostburn).</summary>
     public class FrostBlade : ElementBlade
     {
         protected override int Debuff => BuffID.Frostburn;
@@ -54,7 +54,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
         protected override int SwingDust => 67;
     }
 
-    /// <summary>Wiki : Flare Blade.txt — « Fires a homing flare orb » (On Fire!).</summary>
+    /// <summary>Wiki: Flare Blade.txt — « Fires a homing flare orb » (On Fire!).</summary>
     public class FlareBlade : ElementBlade
     {
         protected override int Debuff => BuffID.OnFire;

@@ -21,7 +21,7 @@ using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 namespace CalamityFandom.Content.NPCs.Oxygen
 {
     /// <summary>
-    /// Wiki : Oxygen.txt — boss Hardmode de l'Espace (route élémentaire), cinq phases comme Cryogen (par tranche de 20 % de
+    /// Wiki: Oxygen.txt — boss Hardmode de l'Espace (route élémentaire), cinq phases comme Cryogen (par tranche de 20 % de
     /// vie) : 1) satellites qui foncent un par un sur le joueur (invulnérables), vents froids (Chilled), blocs de glace qui
     /// tombent ; 2) + deux Diviner Valkyries (parfois une Aether Valkyrie, des Sunskaters) ; 3) illusions qui absorbent les
     /// projectiles, déplacement par téléportations comme le Brain of Cthulhu ; 4) reprend tout avec un vent qui couvre le

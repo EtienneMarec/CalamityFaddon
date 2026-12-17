@@ -1,4 +1,4 @@
-// Adapté de Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
+// Adapted from Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
 // SPDX-FileCopyrightText: Azafure, LLC
 // SPDX-FileCopyrightText: 2026 Etienne Marec (adaptation)
 // SPDX-License-Identifier: LicenseRef-Calamity
@@ -25,7 +25,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Rogue
 {
     /// <summary>
-    /// Wiki : Monkey Darts.txt — fléchettes (Venom 3 s) ; frappe furtive : 3 fléchettes rapides qui rebondissent une fois.
+    /// Wiki: Monkey Darts.txt — fléchettes (Venom 3 s) ; frappe furtive : 3 fléchettes rapides qui rebondissent une fois.
     /// Vendues 4 argent par le Bandit après Plantera ; une chance sur deux de casser (vieux code : trois sur quatre).
     /// </summary>
     public class MonkeyDarts : RogueWeapon
@@ -83,7 +83,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Rogue
     }
 
     /// <summary>
-    /// Wiki : Sky Stabber.txt — boule à pointes qui défie la gravité ; 4 au plus (pile de 4) ; frappe furtive : pluie de
+    /// Wiki: Sky Stabber.txt — boule à pointes qui défie la gravité ; 4 au plus (pile de 4) ; frappe furtive : pluie de
     /// plumes sur les ennemis touchés ; clic droit : supprime toutes les boules.
     /// </summary>
     public class SkyStabber : RogueWeapon
@@ -136,7 +136,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Rogue
         }
     }
 
-    /// <summary>Wiki : Sticky Spiky Ball.txt — boule qui colle à tout (Slimed 5 s) ; frappe furtive : sept à la fois, qui durent bien plus.</summary>
+    /// <summary>Wiki: Sticky Spiky Ball.txt — boule qui colle à tout (Slimed 5 s) ; frappe furtive : sept à la fois, qui durent bien plus.</summary>
     public class StickySpikyBall : RogueWeapon
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 99;
@@ -182,7 +182,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Rogue
     }
 
     /// <summary>
-    /// Wiki : Bouncy Spiky Ball.txt — ballon qui ricoche sur les murs et les ennemis (vers l'ennemi le plus proche), un peu plus
+    /// Wiki: Bouncy Spiky Ball.txt — ballon qui ricoche sur les murs et les ennemis (vers l'ennemi le plus proche), un peu plus
     /// fort et rapide après chaque ennemi ; frappe furtive : un plus gros bonus.
     /// </summary>
     public class BouncySpikyBall : RogueWeapon
@@ -220,7 +220,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Rogue
 
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
 {
-    /// <summary>Wiki : Verdant.txt — yoyo très agile qui lance des feuilles de cristal (80 % des dégâts) quand des ennemis sont proches.</summary>
+    /// <summary>Wiki: Verdant.txt — yoyo très agile qui lance des feuilles de cristal (80 % des dégâts) quand des ennemis sont proches.</summary>
     public class Verdant : ModItem
     {
         public override void SetStaticDefaults()
@@ -254,7 +254,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
 
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Typeless
 {
-    /// <summary>Wiki : Golden Gun.txt — tire une ligne droite d'ichor (Ichor 8 s) ; sans classe de dégâts.</summary>
+    /// <summary>Wiki: Golden Gun.txt — tire une ligne droite d'ichor (Ichor 8 s) ; sans classe de dégâts.</summary>
     public class GoldenGun : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;

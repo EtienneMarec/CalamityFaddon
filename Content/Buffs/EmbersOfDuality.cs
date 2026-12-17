@@ -13,7 +13,7 @@ using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 namespace CalamityFandom.Content.Buffs
 {
     /// <summary>
-    /// Wiki : Embers of Duality.txt — joueur : -7 % de défense et de DR ; toutes les 2 s un Celestial Portal s'ouvre près
+    /// Wiki: Embers of Duality.txt — joueur : -7 % de défense et de DR ; toutes les 2 s un Celestial Portal s'ouvre près
     /// de lui et tire un trait (65) ou fait sortir un Celestial Spirit. Ennemi : -35 PV/s (-44 avec Oiled), -10 % de DR ;
     /// toutes les 2 s un portail ami tire trois traits (70, sans classe), un par seconde. Flammes jaune/rose le jour,
     /// cyan/rose la nuit (icône de nuit). Choix : docs/decisions.md, « The Starborn Moth ».

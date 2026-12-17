@@ -16,16 +16,16 @@ using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 namespace CalamityFandom.Common.Events
 {
     /// <summary>
-    /// Wiki : Martian Madness.txt — après The Starborn Moth, la Martian Madness a 12 vagues (points requis de la page :
-    /// 0, 125, 250, 375, 500, 518, 625, 750, 775, 875, 900, 1150). Vague 5 : la Distortion Essence Sphere seule ; vague 8 : le
-    /// Mechawyrm seul ; vague 12 : Empyreon, qui sort d'un portail qui suit le joueur 6 s après le début de la vague (sa mort
-    /// termine l'événement). 10 ennemis au plus ; un seul mini-boss à la fois, hors de sa vague seulement s'il y a moins de
-    /// trois ennemis ; pendant les vagues de boss, les autres ennemis n'attaquent plus et s'enfuient. Ennemis de la Martian
-    /// Madness d'avant la Moth renforcés : Martian Saucer 47 250 / 94 500 PV au total et +30 dégâts, Cinderlamitas 60 000 /
-    /// 120 000 PV et 75 dégâts, les autres x1,5 PV et +10 / +20 dégâts (pas les Tesla Turrets).
-    /// [choix] Points : Mechawyrm 25, Distortion Essence Sphere 18, Cinderlamitas 10 (page), Martian Saucer 10, les autres 1.
-    /// Les ennemis des vagues sans page (Arean..., Old Shuttle, Shockskater...) ne sont pas faits : chaque vague garde ceux qui
-    /// existent. Choix : docs/decisions.md, « Martian Madness d'après la Moth ».
+    /// Wiki: Martian Madness.txt — after The Starborn Moth, the Martian Madness has 12 waves (points required from the page:
+    /// 0, 125, 250, 375, 500, 518, 625, 750, 775, 875, 900, 1150). Wave 5: the Distortion Essence Sphere alone; wave 8: the
+    /// Mechawyrm alone; wave 12: Empyreon, coming out of a portal that follows the player 6 s after the wave starts (its death
+    /// ends the event). 10 enemies at most; one mini-boss at a time, outside its wave only if there are fewer than
+    /// three enemies; during boss waves, the other enemies stop attacking and flee. Martian
+    /// Madness enemies from before the Moth strengthened: Martian Saucer 47,250 / 94,500 HP in total and +30 damage, Cinderlamitas 60,000 /
+    /// 120,000 HP and 75 damage, the others x1.5 HP and +10 / +20 damage (not the Tesla Turrets).
+    /// [choix] Points: Mechawyrm 25, Distortion Essence Sphere 18, Cinderlamitas 10 (page), Martian Saucer 10, the others 1.
+    /// Wave enemies without a page (Arean..., Old Shuttle, Shockskater...) are not made: each wave keeps those that
+    /// exist. Choices: docs/decisions.md, "Martian Madness d'après la Moth".
     /// </summary>
     public class MartianWaves : ModSystem
     {
@@ -36,7 +36,7 @@ namespace CalamityFandom.Common.Events
         private static int bossWaveTimer;
         private static bool bossSpawned;
 
-        /// <summary>La Martian Madness renforcée est en cours.</summary>
+        /// <summary>The strengthened Martian Madness is in progress.</summary>
         public static bool Active => StarbornMothSystem.Downed && Main.invasionType == InvasionID.MartianMadness;
         public static bool BossWave => Active && (Wave == 5 || Wave == 8 || Wave == 12);
 
@@ -47,7 +47,7 @@ namespace CalamityFandom.Common.Events
         public static int Empyreon => Find("Empyreon");
         public static int ProfanedEnergy => ModContent.NPCType<CalamityMod.NPCs.NormalNPCs.ProfanedEnergyBody>();
 
-        /// <summary>Ennemis de la Martian Madness de Terraria (renforcés).</summary>
+        /// <summary>Terraria's Martian Madness enemies (strengthened).</summary>
         public static readonly HashSet<int> Vanilla = new()
         {
             NPCID.BrainScrambler, NPCID.GrayGrunt, NPCID.RayGunner, NPCID.MartianOfficer, NPCID.MartianEngineer, NPCID.MartianTurret,
@@ -55,7 +55,7 @@ namespace CalamityFandom.Common.Events
             NPCID.MartianSaucerCore, NPCID.MartianSaucerTurret, NPCID.MartianSaucerCannon, NPCID.ForceBubble,
         };
 
-        /// <summary>Ennemis de chaque vague (1 à 12) qui existent dans le jeu.</summary>
+        /// <summary>Enemies of each wave (1 to 12) that exist in the game.</summary>
         public static int[] WaveEnemies(int wave) => wave switch
         {
             1 => new int[] { NPCID.BrainScrambler, NPCID.GrayGrunt, NPCID.RayGunner, NPCID.MartianOfficer, NPCID.MartianEngineer, NPCID.GigaZapper, NPCID.MartianDrone, NPCID.MartianWalker, NPCID.ScutlixRider },
@@ -75,7 +75,7 @@ namespace CalamityFandom.Common.Events
         public static bool IsMiniboss(int type) => type > 0 && (type == DES || type == Mechawyrm || type == Cinderlamitas || type == Empyreon
             || type == NPCID.MartianSaucerCore || type == NPCID.MartianSaucer);
 
-        /// <summary>Ennemi qui compte pour l'événement (vagues et limite de 10).</summary>
+        /// <summary>Enemy that counts for the event (waves and limit of 10).</summary>
         public static bool IsEventEnemy(NPC npc) => npc.active && !npc.friendly && !npc.dontCountMe && npc.realLife < 0
             && (Vanilla.Contains(npc.type) || npc.type == ProfanedEnergy || IsMiniboss(npc.type));
 
@@ -153,14 +153,14 @@ namespace CalamityFandom.Common.Events
                     Reset();
                 return;
             }
-            // L'événement ne s'arrête plus aux kills de Terraria : seule la mort d'Empyreon le termine
+            // The event no longer stops on Terraria's kills: only Empyreon's death ends it
             if (Main.netMode != NetmodeID.MultiplayerClient && Main.invasionSize < 10)
                 Main.invasionSize = Math.Max(10, Main.invasionSizeStart);
             if (Main.netMode != NetmodeID.MultiplayerClient && BossWave && !bossSpawned)
                 SpawnBossWave();
         }
 
-        /// <summary>Le mini-boss de la vague 5 / 8 arrive tout de suite ; Empyreon, 6 s après le début de la vague 12.</summary>
+        /// <summary>The mini-boss of wave 5 / 8 arrives right away; Empyreon, 6 s after wave 12 starts.</summary>
         private static void SpawnBossWave()
         {
             Player p = Main.player[Player.FindClosest(new Vector2((float)Main.invasionX * 16f, (float)Main.worldSurface * 16f), 1, 1)];
@@ -169,7 +169,7 @@ namespace CalamityFandom.Common.Events
             if (Wave == 12)
             {
                 bossWaveTimer++;
-                // Portail qui suit le joueur
+                // Portal that follows the player
                 if (bossWaveTimer % 4 == 0)
                     for (int i = 0; i < 3; i++)
                     {
@@ -202,7 +202,7 @@ namespace CalamityFandom.Common.Events
         }
     }
 
-    /// <summary>Apparitions, renforts, fuite pendant les vagues de boss, points des kills.</summary>
+    /// <summary>Spawns, reinforcements, fleeing during boss waves, kill points.</summary>
     public class MartianWavesNPC : GlobalNPC
     {
         public override void EditSpawnPool(IDictionary<int, float> pool, NPCSpawnInfo spawnInfo)
@@ -220,7 +220,7 @@ namespace CalamityFandom.Common.Events
                     count++;
                     miniboss |= MartianWaves.IsMiniboss(n.type);
                 }
-            // « Martian Madness enemies cannot spawn while the Boss is alive » (sphère, ver)
+            // "Martian Madness enemies cannot spawn while the Boss is alive" (sphere, worm)
             if (count >= 10 || NPC.AnyNPCs(MartianWaves.DES) || NPC.AnyNPCs(MartianWaves.Mechawyrm))
                 return;
             foreach (int type in MartianWaves.WaveEnemies(MartianWaves.Wave))
@@ -229,7 +229,7 @@ namespace CalamityFandom.Common.Events
                     continue;
                 if (MartianWaves.IsMiniboss(type))
                 {
-                    // Un seul à la fois ; hors de sa vague (vagues 10 et 11 pour la sphère et le ver), moins de trois ennemis
+                    // One at a time; outside its wave (waves 10 and 11 for the sphere and the worm), fewer than three enemies
                     bool ownWave = (type == MartianWaves.DES && MartianWaves.Wave == 5) || (type == MartianWaves.Mechawyrm && MartianWaves.Wave == 8);
                     if (miniboss || (!ownWave && (type == MartianWaves.DES || type == MartianWaves.Mechawyrm) && count >= 3))
                         continue;
@@ -261,7 +261,7 @@ namespace CalamityFandom.Common.Events
                 npc.damage += saucer ? Content.NPCs.Mechawyrm.MechawyrmHead.Boost(30, 0.25f) : Dv.Dv(10, 20, 20, 20);
         }
 
-        /// <summary>Vie totale de la Martian Saucer en normal (cœur, deux tourelles, deux canons).</summary>
+        /// <summary>Total life of the Martian Saucer in normal mode (core, two turrets, two cannons).</summary>
         private static float SaucerTotal
         {
             get
@@ -274,7 +274,7 @@ namespace CalamityFandom.Common.Events
 
         public override void PostAI(NPC npc)
         {
-            // « During Boss waves, other enemies will stop attacking the player and will flee »
+            // "During Boss waves, other enemies will stop attacking the player and will flee"
             if (!MartianWaves.BossWave || !MartianWaves.IsEventEnemy(npc) || MartianWaves.IsMiniboss(npc.type) || npc.boss)
                 return;
             npc.damage = 0;
@@ -293,7 +293,7 @@ namespace CalamityFandom.Common.Events
         public override void OnKill(NPC npc) => MartianWaves.AddPoints(npc.type);
     }
 
-    /// <summary>« all damage increased » : les tirs des ennemis renforcés aussi.</summary>
+    /// <summary>"all damage increased": the strengthened enemies' shots too.</summary>
     public class MartianWavesProjectile : GlobalProjectile
     {
         public override void OnSpawn(Projectile projectile, IEntitySource source)

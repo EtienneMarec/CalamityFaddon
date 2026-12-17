@@ -12,7 +12,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Weapons.Summon.Inflator
 {
     /// <summary>
-    /// Wiki : The Inflator_s Controller.txt — arme d'invocation de Hardmode lâchée par The Plaguebringer Goliath (butin de
+    /// Wiki: The Inflator_s Controller.txt — arme d'invocation de Hardmode lâchée par The Plaguebringer Goliath (butin de
     /// la page). Tenue, Bloonarius flotte au-dessus du joueur ; maintenir le clic charge 30 bloons (Bloonarius tremble une
     /// fois plein) qui sont crachés au relâchement. Le type des bloons dépend de la vie du joueur (tableau de la page).
     /// [choix] Un bloon stocké toutes les 10 images (temps d'utilisation) : charge complète en 5 s ; relâché avant, il

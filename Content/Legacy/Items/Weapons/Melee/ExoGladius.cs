@@ -14,7 +14,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki : Exo Gladius.txt — épée courte finale (Draedon's Forge, recette du wiki) : estoc omnidirectionnel qui fait
+    /// Wiki: Exo Gladius.txt — épée courte finale (Draedon's Forge, recette du wiki) : estoc omnidirectionnel qui fait
     /// exploser l'ennemi touché (Miracle Blight 0,5 s). Valeurs du wiki : 690 dégâts, use 8, recul 9,9, rareté 15, vente
     /// 30 or. Sprite du wiki, à sa taille (64×68).
     /// [validé 30/10] Pas d'attaque au clic droit (la parade de la page) : le renvoi des projectiles ennemis vers le

@@ -15,13 +15,13 @@ using Terraria.UI;
 namespace CalamityFandom.Common.NPCs
 {
     /// <summary>
-    /// Wiki : Ravager.txt (Special Attacks) — Full Fandom : une attaque spéciale à la fois, après chaque coup compté ou 30 s
-    /// après la précédente. Phase 1 : longs os verticaux à trou qui arrivent de côté (10 trous à passer) ; boîte avec une
-    /// mer d'os, une petite plateforme qui va et vient et trois os qui montent et descendent ; boîte avec des os par le bas
-    /// depuis la gauche et de grands os par le haut depuis la droite (15 s). Phase 2 : boîte entourée de Gaster Blasters
-    /// qui tournent (5 tours) ; blackouts suivis d'une attaque spéciale de phase 1 (5 s chacune, pendant 1 min) ; lancer en
-    /// BDSM vers le haut puis de côté, et 30 s d'os qui arrivent de face. Choix : docs/decisions.md, « Meatmetal Sans :
-    /// attaques spéciales ».
+    /// Wiki: Ravager.txt (Special Attacks) — Full Fandom: one special attack at a time, after each counted hit or 30 s
+    /// after the previous one. Phase 1: long vertical bones with a hole coming from the side (10 holes to pass through); box with a
+    /// sea of bones, a small platform going back and forth and three bones going up and down; box with bones from below
+    /// from the left and large bones from above from the right (15 s). Phase 2: box surrounded by Gaster Blasters
+    /// that spin (5 turns); blackouts followed by a phase 1 special attack (5 s each, for 1 min); BDSM throw
+    /// upwards then sideways, and 30 s of bones coming head-on. Choices: docs/decisions.md, "Meatmetal Sans :
+    /// attaques spéciales".
     /// </summary>
     public class MeatmetalSansSpecials : GlobalNPC
     {
@@ -32,7 +32,7 @@ namespace CalamityFandom.Common.NPCs
 
         private int special, timer, sinceLast, lastHits = -1, inner, innerTimer, side = 1, box = -1;
         private Vector2 center;
-        /// <summary>Images de noir restantes (dessinées par SansBlackoutUI).</summary>
+        /// <summary>Remaining black frames (drawn by SansBlackoutUI).</summary>
         public int Blackout;
 
         public override bool AppliesToEntity(NPC entity, bool lateInstantiation) => lateInstantiation && MeatmetalSans.IsSans(entity);
@@ -59,7 +59,7 @@ namespace CalamityFandom.Common.NPCs
             sinceLast++;
             bool hit = lastHits >= 0 && hits != lastHits;
             lastHits = hits;
-            // « only triggered after a player attempts to attack Meatmetal Sans or 30 seconds after the last Special Attack »
+            // "only triggered after a player attempts to attack Meatmetal Sans or 30 seconds after the last Special Attack"
             if (special == None && (hit || sinceLast >= 1800))
             {
                 bool two = !MeatmetalSans.InPhaseOne(npc);
@@ -92,7 +92,7 @@ namespace CalamityFandom.Common.NPCs
             switch (special)
             {
                 case Blackouts:
-                    // 1 min : toutes les 5 s, un instant de noir, puis une attaque spéciale de phase 1 autour du joueur
+                    // 1 min: every 5 s, a moment of black, then a phase 1 special attack around the player
                     if ((timer - 1) % 300 == 0)
                     {
                         Blackout = 24;
@@ -110,7 +110,7 @@ namespace CalamityFandom.Common.NPCs
                 case Circle:
                     if (timer == 1)
                         OpenBox(npc, p, 640);
-                    // 5 tours de 8 Gaster Blasters, un toutes les 15 images, visant le centre de la boîte
+                    // 5 turns of 8 Gaster Blasters, one every 15 frames, aiming at the center of the box
                     if (timer % 15 == 0 && timer <= 600)
                     {
                         float a = timer / 15 * MathHelper.TwoPi / 8f;
@@ -121,7 +121,7 @@ namespace CalamityFandom.Common.NPCs
                         special = None;
                     break;
                 case Fall:
-                    // Lancé vers le haut, puis de côté ; 30 s d'os qui arrivent de face, sans vol
+                    // Thrown upwards, then sideways; 30 s of bones coming head-on, without flight
                     if (timer == 1)
                         Projectile.NewProjectile(npc.GetSource_FromAI(), p.Center, Vector2.Zero, ModContent.ProjectileType<SansThrow>(), 1, 0f, Main.myPlayer, p.whoAmI, 1);
                     if (timer == 50)
@@ -142,13 +142,13 @@ namespace CalamityFandom.Common.NPCs
             }
         }
 
-        /// <summary>Une attaque spéciale de phase 1 ; length = -1 : durée normale. Renvoie false quand elle est finie.</summary>
+        /// <summary>A phase 1 special attack; length = -1: normal duration. Returns false when it is over.</summary>
         private bool Phase1(NPC npc, Player p, int which, int t, int length)
         {
             switch (which)
             {
                 case Gaps:
-                    // 10 longs os verticaux, un trou au hasard dans chacun, qui arrivent du côté choisi
+                    // 10 long vertical bones, a random hole in each, coming from the chosen side
                     if (t == 1)
                         for (int i = 0; i < 10; i++)
                             GapBone(npc, p.Center + new Vector2(side * (700f + i * 260f), Main.rand.NextFloat(-120f, 120f)), -side * 6f, length > 0 ? length : 620);
@@ -164,7 +164,7 @@ namespace CalamityFandom.Common.NPCs
                             Bone(npc, new Vector2(center.X + x, bottom), Vector2.Zero, 46f, -MathHelper.PiOver2, dur);
                         Projectile.NewProjectile(npc.GetSource_FromAI(), new Vector2(center.X, bottom - 90f), new Vector2(2.5f, 0f),
                             ModContent.ProjectileType<SansPlatform>(), 0, 0f, Main.myPlayer, center.X - BoxW / 2f + 50f, center.X + BoxW / 2f - 50f, dur);
-                        // Trois os suspendus : celui du milieu descend, les deux autres montent
+                        // Three hanging bones: the middle one goes down, the other two go up
                         for (int k = -1; k <= 1; k++)
                             Bone(npc, new Vector2(center.X + k * 130f, center.Y + (k == 0 ? -170f : 20f)), new Vector2(0f, k == 0 ? 0.35f : -0.35f), 110f, MathHelper.PiOver2, dur);
                     }
@@ -176,7 +176,7 @@ namespace CalamityFandom.Common.NPCs
                     if (t == 1)
                         OpenBox(npc, p, dur);
                     float left = center.X - BoxW / 2f, right = center.X + BoxW / 2f;
-                    // Petits os par le bas depuis la gauche, grands os par le haut depuis la droite
+                    // Small bones from below from the left, large bones from above from the right
                     if (t % 32 == 0 && t < dur - 60)
                         Bone(npc, new Vector2(left, center.Y + BoxH / 2f), new Vector2(5f, 0f), 60f, -MathHelper.PiOver2, (int)(BoxW / 5f));
                     if (t % 75 == 20 && t < dur - 60)
@@ -185,7 +185,7 @@ namespace CalamityFandom.Common.NPCs
                 }
                 case Climb:
                 {
-                    // Depuis la gauche : 3 plateformes au-dessus d'une mer d'os, 3 os près du haut de la 3e, un long os par le haut
+                    // From the left: 3 platforms above a sea of bones, 3 bones near the top of the 3rd, a long bone from above
                     int dur = length > 0 ? length : 560;
                     float left = center.X - BoxW / 2f - 60f, bottom = center.Y + BoxH / 2f;
                     if (t == 1)
@@ -208,7 +208,7 @@ namespace CalamityFandom.Common.NPCs
                 }
                 case Seven:
                 {
-                    // Depuis la droite : 7 plateformes ; un os au-dessus des 4e, 5e et 6e ; longs os en haut à gauche et en bas à droite de la dernière
+                    // From the right: 7 platforms; a bone above the 4th, 5th and 6th; long bones at the top left and bottom right of the last one
                     int dur = length > 0 ? length : 760;
                     float right = center.X + BoxW / 2f + 60f, bottom = center.Y + BoxH / 2f, top = center.Y - BoxH / 2f;
                     if (t == 1)
@@ -233,7 +233,7 @@ namespace CalamityFandom.Common.NPCs
                 }
                 case Lanes:
                 {
-                    // Longues plateformes mobiles : en bas depuis la droite, en haut depuis la gauche ; des os barrent le chemin
+                    // Long moving platforms: at the bottom from the right, at the top from the left; bones block the way
                     int dur = length > 0 ? length : 600;
                     float left = center.X - BoxW / 2f - 230f, right = center.X + BoxW / 2f + 10f, bottom = center.Y + BoxH / 2f;
                     if (t == 1)
@@ -255,7 +255,7 @@ namespace CalamityFandom.Common.NPCs
                 }
                 case Rows:
                 {
-                    // 3 rangées de plateformes qui défilent (avec des trous) ; Gaster Blasters horizontaux entre les rangées, 10 au total
+                    // 3 rows of scrolling platforms (with holes); horizontal Gaster Blasters between the rows, 10 in total
                     int dur = length > 0 ? length : 760;
                     float left = center.X - BoxW / 2f - 120f, right = center.X + BoxW / 2f, bottom = center.Y + BoxH / 2f;
                     if (t == 1)
@@ -279,7 +279,7 @@ namespace CalamityFandom.Common.NPCs
             return false;
         }
 
-        /// <summary>Mer d'os en bas de la boîte.</summary>
+        /// <summary>Sea of bones at the bottom of the box.</summary>
         private void SeaOfBones(NPC npc, int dur)
         {
             float bottom = center.Y + BoxH / 2f;
@@ -287,7 +287,7 @@ namespace CalamityFandom.Common.NPCs
                 Bone(npc, new Vector2(center.X + x, bottom), Vector2.Zero, 46f, -MathHelper.PiOver2, dur);
         }
 
-        /// <summary>Plateforme qui défile (sans aller-retour : ai[0] = ai[1] = 0), coin haut-gauche donné.</summary>
+        /// <summary>Scrolling platform (no back and forth: ai[0] = ai[1] = 0), top-left corner given.</summary>
         private static void Platform(NPC npc, Vector2 topLeft, float speed, int width, int life)
         {
             int type = width > 150 ? ModContent.ProjectileType<SansLongPlatform>() : width > 110 ? ModContent.ProjectileType<SansRowPlatform>() : ModContent.ProjectileType<SansPlatform>();
@@ -303,7 +303,7 @@ namespace CalamityFandom.Common.NPCs
         private static void Bone(NPC npc, Vector2 at, Vector2 velocity, float length, float angle, int life)
             => Projectile.NewProjectile(npc.GetSource_FromAI(), at, velocity, ModContent.ProjectileType<SansBone>(), 1, 0f, Main.myPlayer, length, angle, life);
 
-        /// <summary>Long os vertical (1 200 px) avec un trou de 100 px centré sur la hauteur donnée.</summary>
+        /// <summary>Long vertical bone (1,200 px) with a 100 px hole centered on the given height.</summary>
         private static void GapBone(NPC npc, Vector2 gapCenter, float speedX, int life)
         {
             Vector2 v = new(speedX, 0f);
@@ -312,7 +312,7 @@ namespace CalamityFandom.Common.NPCs
         }
     }
 
-    /// <summary>Os droit : part de sa position dans la direction ai[1] sur ai[0] px, se déplace, vit ai[2] images.</summary>
+    /// <summary>Straight bone: starts from its position in direction ai[1] over ai[0] px, moves, lives ai[2] frames.</summary>
     public class SansBone : SansProjectile
     {
         public override void SetDefaults()
@@ -344,7 +344,7 @@ namespace CalamityFandom.Common.NPCs
         }
     }
 
-    /// <summary>Boîte autour du joueur ai[0] (560 x 360 px) pendant ai[2] images : on ne peut pas en sortir.</summary>
+    /// <summary>Box around player ai[0] (560 x 360 px) for ai[2] frames: it cannot be left.</summary>
     public class SansBox : SansProjectile
     {
         public override void SetDefaults()
@@ -378,7 +378,7 @@ namespace CalamityFandom.Common.NPCs
         }
     }
 
-    /// <summary>Petite plateforme qui va et vient entre ai[0] et ai[1] (x) pendant ai[2] images ; on peut se tenir dessus.</summary>
+    /// <summary>Small platform going back and forth between ai[0] and ai[1] (x) for ai[2] frames; it can be stood on.</summary>
     public class SansPlatform : SansProjectile
     {
         public virtual int Width => 100;
@@ -409,19 +409,19 @@ namespace CalamityFandom.Common.NPCs
         }
     }
 
-    /// <summary>Longue plateforme (220 px) des attaques à plateformes mobiles.</summary>
+    /// <summary>Long platform (220 px) of the moving platform attacks.</summary>
     public class SansLongPlatform : SansPlatform
     {
         public override int Width => 220;
     }
 
-    /// <summary>Plateforme des rangées qui défilent (120 px).</summary>
+    /// <summary>Platform of the scrolling rows (120 px).</summary>
     public class SansRowPlatform : SansPlatform
     {
         public override int Width => 120;
     }
 
-    /// <summary>Le joueur dans une boîte de Sans ne peut pas en sortir ; il peut se tenir sur les plateformes de Sans.</summary>
+    /// <summary>The player in a Sans box cannot leave it; they can stand on Sans' platforms.</summary>
     public class SansBoxPlayer : ModPlayer
     {
         public override void PreUpdateMovement()
@@ -432,7 +432,7 @@ namespace CalamityFandom.Common.NPCs
             {
                 if ((proj.type == platType || proj.type == longType || proj.type == rowType) && Player.velocity.Y >= 0f)
                 {
-                    // Pieds au niveau du dessus de la plateforme (ou sur le point de le traverser)
+                    // Feet level with the top of the platform (or about to pass through it)
                     float feet = Player.Bottom.Y, top = proj.position.Y;
                     if (Player.Right.X > proj.position.X && Player.Left.X < proj.position.X + proj.width
                         && feet <= top + 2f && feet + Player.velocity.Y >= top - 2f && !Player.controlDown)
@@ -466,7 +466,7 @@ namespace CalamityFandom.Common.NPCs
         }
     }
 
-    /// <summary>Blackouts de Sans : écran noir.</summary>
+    /// <summary>Sans' blackouts: black screen.</summary>
     public class SansBlackoutUI : ModSystem
     {
         public override void ModifyInterfaceLayers(List<GameInterfaceLayer> layers)

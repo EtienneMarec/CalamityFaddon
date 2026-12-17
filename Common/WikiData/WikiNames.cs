@@ -7,8 +7,8 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Common.WikiData
 {
     /// <summary>
-    /// Résolution des noms du wiki vers les types de PNJ en jeu, par nom anglais. Les noms traduits n'existent qu'à
-    /// partir de AddRecipeGroups : n'appeler qu'à partir de là (PostAddRecipes en pratique).
+    /// Resolves wiki names to in-game NPC types, by English name. Translated names only exist
+    /// from AddRecipeGroups on: only call from there (PostAddRecipes in practice).
     /// </summary>
     public static class WikiNames
     {
@@ -36,11 +36,11 @@ namespace CalamityFandom.Common.WikiData
             }
         }
 
-        /// <summary>Types de PNJ pour un titre de page ; à défaut, par les noms qui y redirigent.</summary>
+        /// <summary>NPC types for a page title; otherwise, by the names redirecting to it.</summary>
         public static List<int> FindNPCs(string title, IEnumerable<string> aliases = null)
         {
-            // Alias « class:Mod/Classe » (glossary.json -> npcAliases) : prioritaire sur le nom, pour deux PNJ du même nom
-            // en jeu (Cataclysm de Calamitas et de Supreme Calamitas)
+            // "class:Mod/Class" aliases (glossary.json -> npcAliases): take precedence over the name, for two NPCs with the
+            // same in-game name (Cataclysm of Calamitas and of Supreme Calamitas)
             var classes = aliases?.Where(a => a.StartsWith("class:", StringComparison.Ordinal)).ToList();
             if (classes != null && classes.Count > 0)
                 return classes.Select(a => ModContent.TryFind<ModNPC>(a[6..], out var npc) ? npc.Type : -1).Where(t => t > 0).Distinct().ToList();
@@ -55,7 +55,7 @@ namespace CalamityFandom.Common.WikiData
             string n = WikiRecipes.Normalize(title);
             if (NPCs.TryGetValue(n, out var list))
                 return list;
-            // « Hive (Enemy) » : désambiguïsation du wiki
+            // "Hive (Enemy)": wiki disambiguation
             int paren = n.LastIndexOf(" (", StringComparison.Ordinal);
             if (paren > 0 && n.EndsWith(')') && NPCs.TryGetValue(n[..paren], out list))
                 return list;
@@ -63,7 +63,7 @@ namespace CalamityFandom.Common.WikiData
         }
     }
 
-    /// <summary>Vide le cache des noms à chaque déchargement.</summary>
+    /// <summary>Clears the name cache on every unload.</summary>
     public class WikiNamesSystem : ModSystem
     {
         public override void Unload() => WikiNames.Reset();

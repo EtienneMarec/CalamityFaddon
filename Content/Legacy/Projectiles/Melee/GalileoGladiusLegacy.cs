@@ -1,4 +1,4 @@
-// Adapté de Calamity Mod 2.0.1.005 et 2.2.2 (GalileoGladiusProj), © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
+// Adapted from Calamity Mod 2.0.1.005 and 2.2.2 (GalileoGladiusProj), © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
 // SPDX-FileCopyrightText: Azafure, LLC
 // SPDX-FileCopyrightText: 2026 Etienne Marec (adaptation)
 // SPDX-License-Identifier: LicenseRef-Calamity
@@ -20,7 +20,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Projectiles.Melee
 {
     /// <summary>
-    /// Wiki : Galileo Gladius.txt — estoc du Galileo Gladius en Full Fandom (Common/Legacy/FullFandomLegacyWeapons) : animation
+    /// Wiki: Galileo Gladius.txt — estoc du Galileo Gladius en Full Fandom (Common/Legacy/FullFandomLegacyWeapons) : animation
     /// de l'arme actuelle de Calamity (épée tenue, GalileoGladiusProj de 2.2.2), lame lumineuse et portée réduites de plus de
     /// moitié (retour de test du 28/10), avec le fonctionnement de 2.0.1.005 : un estoc qui touche fait pleuvoir une planète
     /// et inflige Moon Burnt 5 s ; un estoc dans le vide tire un croissant de lune à tête chercheuse (un tiers des dégâts).

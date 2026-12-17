@@ -35,7 +35,7 @@ namespace CalamityFandom.Content.Items.Armor.Seashatter
     }
 
     /// <summary>
-    /// Wiki : Seashatter Armor.txt — ensemble (défense 45 avec la poitrine et les jambières, +15 % de dégâts, +13 % de
+    /// Wiki: Seashatter Armor.txt — ensemble (défense 45 avec la poitrine et les jambières, +15 % de dégâts, +13 % de
     /// critique, +12 % de vitesse, nage libre, respiration infinie) ; touche du bonus d'ensemble : Sunken Lantern (sbire)
     /// qui fait agir comme sous l'eau, onde de lumière toutes les 2-3 s (130 dégâts sans type, Shine 1 s), lumière d'une
     /// Wisp in a Bottle mais vue réduite à un cercle d'environ 6 cases.

@@ -12,7 +12,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Weapons.Magic
 {
     /// <summary>
-    /// Wiki : The Insacred Texts.txt — un grand portail rouge s'ouvre sous 3 ennemis au plus ; après une demi-seconde, un
+    /// Wiki: The Insacred Texts.txt — un grand portail rouge s'ouvre sous 3 ennemis au plus ; après une demi-seconde, un
     /// bras en sort, les attrape et les entraîne dedans (450 dégâts). Recharge de 25 s. [validé 31/10] Le clic droit
     /// n'ouvre pas de fanfiction (AO3) : il affiche en rose dans le chat une phrase au hasard qui finit par
     /// « ...then they kissed ». Lâché par les Zombies et les Demon Eyes (5 %, WikiLoot).

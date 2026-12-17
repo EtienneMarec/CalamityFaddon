@@ -1,4 +1,4 @@
-// Adapté de Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
+// Adapted from Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
 // SPDX-FileCopyrightText: Azafure, LLC
 // SPDX-FileCopyrightText: 2026 Etienne Marec (adaptation)
 // SPDX-License-Identifier: LicenseRef-Calamity
@@ -24,7 +24,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki : Astral Blade.txt — dégâts, recul et chance de critique multipliés par 1 à 2 selon la vie restante de la cible ;
+    /// Wiki: Astral Blade.txt — dégâts, recul et chance de critique multipliés par 1 à 2 selon la vie restante de la cible ;
     /// au-dessus de 50 % de vie, explosion de poussière (visuelle) ; Astral Infection 5 s ; seulement 25 % des bonus de
     /// vitesse de mêlée.
     /// </summary>
@@ -108,7 +108,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Ranged
 {
     /// <summary>
-    /// Wiki : Coral Cannon.txt — tire un petit corail sans munitions ; une chance sur cinq d'un gros corail (dégâts et recul
+    /// Wiki: Coral Cannon.txt — tire un petit corail sans munitions ; une chance sur cinq d'un gros corail (dégâts et recul
     /// doublés, un peu plus lent) qui étourdit (Eutrophication 0,25 s). Vendu 2 or par le Sea King, à tout moment.
     /// </summary>
     public class CoralCannon : ModItem
@@ -161,7 +161,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Ranged
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Magic
 {
     /// <summary>
-    /// Wiki : Clamor Noctus.txt — trois projectiles tombent du ciel vers le curseur : des étoiles (15 % des dégâts, Moon
+    /// Wiki: Clamor Noctus.txt — trois projectiles tombent du ciel vers le curseur : des étoiles (15 % des dégâts, Moon
     /// Burnt 3 s) qui se collent aux ennemis et aux blocs 2 s puis explosent (135 %), ou des Night Wyverns (375 %).
     /// [choix] Une chance sur dix d'un Night Wyvern par projectile (vieux code).
     /// </summary>

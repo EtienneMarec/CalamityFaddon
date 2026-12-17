@@ -13,7 +13,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Weapons.Lot1203
 {
     /// <summary>
-    /// Wiki : Li_l Mine.txt — boule à pointes (Spy) de The Plaguebringer Goliath : mine qui s'arme au bout de 2 s (son,
+    /// Wiki: Li_l Mine.txt — boule à pointes (Spy) de The Plaguebringer Goliath : mine qui s'arme au bout de 2 s (son,
     /// éclair rouge) et explose sous un ennemi (250 % des dégâts, Plague 3 s) ; frappe furtive : 3 mines, éclair rose,
     /// 1000 %. [choix] Mine posée 30 s au plus, 10 mines au plus par joueur ; rayon d'explosion 4 blocs.
     /// </summary>
@@ -163,7 +163,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1203
     }
 
     /// <summary>
-    /// Wiki : Bundle o_ Bones.txt — arme Rogue consommable des Shadow Chests : grappe d'os qui rebondit sur 3 ennemis ou
+    /// Wiki: Bundle o_ Bones.txt — arme Rogue consommable des Shadow Chests : grappe d'os qui rebondit sur 3 ennemis ou
     /// blocs puis tombe en os qui restent (5 % des dégâts) ; frappe furtive : à chaque rebond, un os vers l'ennemi le plus
     /// proche (30 %). [choix] 4 os qui restent 3 s ; 1 Shadow Chest sur 3 en contient 15 à 30 (mondes neufs).
     /// </summary>
@@ -325,7 +325,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1203
     }
 
     /// <summary>
-    /// Wiki : Pine_s Penetrator.txt — épée de Hardmode vendue par The General (80 or) : comme la Christmas Tree Sword (tire des
+    /// Wiki: Pine_s Penetrator.txt — épée de Hardmode vendue par The General (80 or) : comme la Christmas Tree Sword (tire des
     /// ornements qui tombent au bout de 2 s, mêmes dégâts que l'épée). [technique] Projectile de la Christmas Tree Sword.
     /// </summary>
     public class PinesPenetrator : ModItem

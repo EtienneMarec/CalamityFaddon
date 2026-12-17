@@ -31,7 +31,7 @@ namespace CalamityFandom.Content.Items.Accessories
     }
 
     /// <summary>
-    /// Wiki : Blazing Powder.txt — une attaque à distance sur deux crée une boule de feu astrale (25 dégâts, Hellfire 5 s).
+    /// Wiki: Blazing Powder.txt — une attaque à distance sur deux crée une boule de feu astrale (25 dégâts, Hellfire 5 s).
     /// [choix] Les 25 dégâts suivent les bonus de dégâts à distance ; la boule part vers le curseur.
     /// </summary>
     public class BlazingPowder : WikiCovering
@@ -43,7 +43,7 @@ namespace CalamityFandom.Content.Items.Accessories
     }
 
     /// <summary>
-    /// Wiki : BFB.txt — « The Brutal Floating Behemoth » : quadruple saut, puis 5 s de vol une fois les sauts épuisés ; pas de
+    /// Wiki: BFB.txt — « The Brutal Floating Behemoth » : quadruple saut, puis 5 s de vol une fois les sauts épuisés ; pas de
     /// dégâts de chute, sauts plus hauts et plus rapides, saut automatique ; compte comme des ailes.
     /// [technique] Sans image d'ailes portée : le vol est une poussée vers le haut tant qu'on tient Saut (5 s, rendus au sol).
     /// </summary>
@@ -66,7 +66,7 @@ namespace CalamityFandom.Content.Items.Accessories
     }
 
     /// <summary>
-    /// Wiki : Magna Core.txt — +30 % de dégâts et +25 % de critique magiques, -100 % de mana dépensé, +250 de mana max, ramasse
+    /// Wiki: Magna Core.txt — +30 % de dégâts et +25 % de critique magiques, -100 % de mana dépensé, +250 de mana max, ramasse
     /// les étoiles de mana de plus loin ; boire une potion de mana lance 8 sphères de granite chercheuses (20 000 dégâts,
     /// 5 ennemis chacune), 20 s d'attente.
     /// </summary>
@@ -87,7 +87,7 @@ namespace CalamityFandom.Content.Items.Accessories
     }
 
     /// <summary>
-    /// Wiki : Quiver of Madness.txt — +30 % de dégâts et +25 % de critique à distance, effets de la Deadshot Brooch (munitions
+    /// Wiki: Quiver of Madness.txt — +30 % de dégâts et +25 % de critique à distance, effets de la Deadshot Brooch (munitions
     /// non consommées, 15 défense, +2 de régénération, +35 % de vitesse de minage) ; 4 portails de soufre tournent autour du
     /// joueur : un projectile à distance qui en traverse un fait x3 et cherche les ennemis.
     /// [choix] Portails à 90 px ; les cibles en forme de crâne (+500 %) ne sont pas faites.
@@ -109,7 +109,7 @@ namespace CalamityFandom.Content.Items.Accessories
     }
 
     /// <summary>
-    /// Wiki : Socratic Sapphire.txt — chance de critique et réduction des dégâts divisées par deux ; 10 % de chances qu'un
+    /// Wiki: Socratic Sapphire.txt — chance de critique et réduction des dégâts divisées par deux ; 10 % de chances qu'un
     /// critique devienne un « coup sauvage » (x5), jusqu'à 75 % avec les bonus de critique et de réduction des dégâts ; durée
     /// des debuffs -70 %. [choix] Chance = 10 % + (bonus de critique + réduction des dégâts x 100) / 2, au plus 75 %.
     /// </summary>
@@ -122,7 +122,7 @@ namespace CalamityFandom.Content.Items.Accessories
     }
 
     /// <summary>
-    /// Wiki : Cobalt Night Circuit.txt — « mech de nuit » : +40 PV max, +10 défense, flotte jusqu'à 5 blocs au-dessus du sol,
+    /// Wiki: Cobalt Night Circuit.txt — « mech de nuit » : +40 PV max, +10 défense, flotte jusqu'à 5 blocs au-dessus du sol,
     /// +50 % de vitesse, aura de 5 blocs (120 dégâts par seconde). [choix] Flotter = tenir Saut en l'air à moins de 5 blocs
     /// du sol ; aura : 60 dégâts toutes les 30 images. [technique] Pas d'apparence de mech (pas d'image).
     /// </summary>
@@ -140,7 +140,7 @@ namespace CalamityFandom.Content.Items.Accessories
         }
     }
 
-    /// <summary>Wiki : Palladium Light Circuit.txt — « mech de lumière » : +100 PV max, +30 défense, +25 % de hauteur de saut, -50 % de vitesse.</summary>
+    /// <summary>Wiki: Palladium Light Circuit.txt — « mech de lumière » : +100 PV max, +30 défense, +25 % de hauteur de saut, -50 % de vitesse.</summary>
     public class PalladiumLightCircuit : WikiCovering
     {
         protected override int Rarity => ItemRarityID.Pink;
@@ -155,7 +155,7 @@ namespace CalamityFandom.Content.Items.Accessories
         }
     }
 
-    /// <summary>Wiki : Terraformance.txt — +25 % de mana maximum (de jour comme de nuit : amélioration de la Nightform).</summary>
+    /// <summary>Wiki: Terraformance.txt — +25 % de mana maximum (de jour comme de nuit : amélioration de la Nightform).</summary>
     public class Terraformance : WikiCovering
     {
         protected override int Rarity => ItemRarityID.LightPurple;
@@ -165,7 +165,7 @@ namespace CalamityFandom.Content.Items.Accessories
     }
 
     /// <summary>
-    /// Wiki : Earth Destruction Core.txt — après chaque coup reçu, pendant 5 s : +150 % de vitesse de minage, +50 % de vitesse
+    /// Wiki: Earth Destruction Core.txt — après chaque coup reçu, pendant 5 s : +150 % de vitesse de minage, +50 % de vitesse
     /// de déplacement, -25 % de réduction des dégâts. Amélioration de la Babil Destruction Core.
     /// </summary>
     public class EarthDestructionCore : WikiCovering

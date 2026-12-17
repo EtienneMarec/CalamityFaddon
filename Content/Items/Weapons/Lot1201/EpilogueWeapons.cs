@@ -18,7 +18,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Weapons.Lot1201
 {
     /// <summary>
-    /// Wiki : Star Flare.txt — yoyo de l'Épilogue (portée 50, durée infinie) qui lâche sans arrêt des têtes célestes rapides
+    /// Wiki: Star Flare.txt — yoyo de l'Épilogue (portée 50, durée infinie) qui lâche sans arrêt des têtes célestes rapides
     /// qui cherchent les ennemis à travers les blocs : 200 000 % des dégâts du yoyo, toujours critiques ; Holy Flames et God
     /// Slayer Inferno 2 s, Embers of Duality 6 s. Lâché par la Starborn Princess après Umbrus (TODO). [choix] Une tête toutes
     /// les 20 images.
@@ -118,7 +118,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1201
     }
 
     /// <summary>
-    /// Wiki : Helios Partisan.txt — lance de l'Épilogue : coup vers le bas puis vers le haut, chacun lâchant des diapasons qui
+    /// Wiki: Helios Partisan.txt — lance de l'Épilogue : coup vers le bas puis vers le haut, chacun lâchant des diapasons qui
     /// cherchent (Sunscreamed 1 s), puis estoc qui tire un rayon solaire (Sunscreamed 2 s, contact aussi). Tenue, elle inflige
     /// Irradiated au porteur. Rareté « C1 » inventée : 0 (règle des stats). [choix] 3 diapasons par coup, rayon de 1200 px
     /// pendant 30 images qui traverse tout ; le coup « vers le haut » est un coup normal (animation propre non faite).
@@ -254,7 +254,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1201
     }
 
     /// <summary>
-    /// Wiki : Deicide.txt — poings lents qui accélèrent vite (environ 20 par seconde après 8 s de coups sans arrêt) ; après
+    /// Wiki: Deicide.txt — poings lents qui accélèrent vite (environ 20 par seconde après 8 s de coups sans arrêt) ; après
     /// 10 s, chaque coup lance aussi un poing sacrilège qui cherche (20 % des dégâts) ; après 30 s, une couronne sombre
     /// augmente les dégâts de mêlée ; le joueur rougit, fume après 50 s et meurt d'un coup à 60 s (il éclate en liquide
     /// orange, « SoupDrop ») ; il faut arrêter toute arme pour que la rougeur parte. La Rage activée avec l'arme en main tire

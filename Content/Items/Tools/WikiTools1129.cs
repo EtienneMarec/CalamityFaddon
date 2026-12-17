@@ -23,7 +23,7 @@ using Terraria.ModLoader.IO;
 namespace CalamityFandom.Content.Items.Tools
 {
     /// <summary>
-    /// Wiki : Gem of Exodygen.txt — rend 50 PV et 50 mana à chaque utilisation, sans être consommée ni recharge ; pas
+    /// Wiki: Gem of Exodygen.txt — rend 50 PV et 50 mana à chaque utilisation, sans être consommée ni recharge ; pas
     /// utilisable par les soins rapides. [choix] use 20 (absent de l'infobox).
     /// </summary>
     public class GemofExodygen : ModItem
@@ -54,7 +54,7 @@ namespace CalamityFandom.Content.Items.Tools
     }
 
     /// <summary>
-    /// Wiki : Psy Rod.txt — téléporte au curseur comme la Rod of Discord (Chaos State 5 s) et fait jaillir un grand cercle de
+    /// Wiki: Psy Rod.txt — téléporte au curseur comme la Rod of Discord (Chaos State 5 s) et fait jaillir un grand cercle de
     /// champignons lumineux qui infligent 2 % de la vie de l'ennemi touché. [choix] 16 champignons ; 2 % de la vie max,
     /// au plus 1000 contre les boss ; pas d'utilisation sous Chaos State.
     /// </summary>
@@ -98,7 +98,7 @@ namespace CalamityFandom.Content.Items.Tools
     }
 
     /// <summary>
-    /// Wiki : Abysscent Pickaxe.txt — pioche 325 % (de quoi miner la Stiriatic Ore), +5 de portée. Rareté « C2 » → 0.
+    /// Wiki: Abysscent Pickaxe.txt — pioche 325 % (de quoi miner la Stiriatic Ore), +5 de portée. Rareté « C2 » → 0.
     /// </summary>
     public class AbysscentPickaxe : WikiTool
     {
@@ -113,7 +113,7 @@ namespace CalamityFandom.Content.Items.Tools
     }
 
     /// <summary>
-    /// Wiki : Ripper Shark.txt — pioche rare de pré-Hardmode, pêchée dans la couche la plus basse de l'Abyss ; Crush Depth
+    /// Wiki: Ripper Shark.txt — pioche rare de pré-Hardmode, pêchée dans la couche la plus basse de l'Abyss ; Crush Depth
     /// 9 s (50 %). [choix] Puissance 59 (« relativement faible », comme la Reaver Shark) ; 1 prise sur 50 dans la couche 4.
     /// </summary>
     public class RipperShark : WikiTool
@@ -140,7 +140,7 @@ namespace CalamityFandom.Content.Items.Tools
     }
 
     /// <summary>
-    /// Wiki : The Codseeker.txt — canne à pêche (puissance 95) dont le bouchon est un cadavre de Yharim ; pêche dans la lave ;
+    /// Wiki: The Codseeker.txt — canne à pêche (puissance 95) dont le bouchon est un cadavre de Yharim ; pêche dans la lave ;
     /// la ligne ne casse pas, mais à chaque lancer (1 sur 222) elle redevient une Wood Fishing Pole avec un cri.
     /// </summary>
     public class TheCodseeker : ModItem
@@ -185,7 +185,7 @@ namespace CalamityFandom.Content.Items.Tools
     }
 
     /// <summary>
-    /// Wiki : Romulus.txt — canne à pêche (puissance 20, Plaguebringer Goliath) : posé, il quitte l'inventaire, s'assoit et
+    /// Wiki: Romulus.txt — canne à pêche (puissance 20, Plaguebringer Goliath) : posé, il quitte l'inventaire, s'assoit et
     /// pêche seul, sans appât, dans l'eau la plus proche ; clic gauche : on le reprend ; clic droit : on retire ses poissons ;
     /// 500 dégâts au total et il meurt. [choix] Eau cherchée à moins de 25 blocs ; une prise toutes les 15 s ; 99 au plus ;
     /// poissons communs selon la profondeur de l'eau ; on récupère aussi ses poissons en le reprenant.
@@ -214,7 +214,7 @@ namespace CalamityFandom.Content.Items.Tools
     }
 
     /// <summary>
-    /// Wiki : Honey Cooling Cell.txt — se pose sur The Codebreaker ; des abeilles, guêpes et abeilles de la peste amies
+    /// Wiki: Honey Cooling Cell.txt — se pose sur The Codebreaker ; des abeilles, guêpes et abeilles de la peste amies
     /// (10, 20 et 35 de dégâts fixes) apparaissent près de lui quand des ennemis sont proches : une toutes les 20 images par
     /// ennemi présent. [choix] Ennemis à moins de 50 blocs, 30 abeilles au plus ; la cellule est perdue si on casse la
     /// machine.

@@ -1,4 +1,4 @@
-// Adapté de Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
+// Adapted from Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
 // SPDX-FileCopyrightText: Azafure, LLC
 // SPDX-FileCopyrightText: 2026 Etienne Marec (adaptation)
 // SPDX-License-Identifier: LicenseRef-Calamity
@@ -14,7 +14,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.SummonItems
 {
     /// <summary>
-    /// Wiki : Old Power Cell.txt — invoque Golem quand on l'utilise dans le temple de la jungle (pas à l'autel), même avant
+    /// Wiki: Old Power Cell.txt — invoque Golem quand on l'utilise dans le temple de la jungle (pas à l'autel), même avant
     /// Plantera ; non consommé.
     /// </summary>
     public class OldPowerCell : ModItem
@@ -63,7 +63,7 @@ namespace CalamityFandom.Content.Legacy.Items.SummonItems
 namespace CalamityFandom.Content.Legacy.Items.Armor
 {
     /// <summary>
-    /// Wiki : Shroomite Visage.txt — casque en shroomite : 11 défense, +25 % de dégâts à distance pour les lance-flammes
+    /// Wiki: Shroomite Visage.txt — casque en shroomite : 11 défense, +25 % de dégâts à distance pour les lance-flammes
     /// (armes qui utilisent du gel) ; ensemble avec le plastron et les jambières en shroomite : furtivité à l'arrêt.
     /// </summary>
     [AutoloadEquip(EquipType.Head)]

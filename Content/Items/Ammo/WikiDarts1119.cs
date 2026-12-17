@@ -45,7 +45,7 @@ namespace CalamityFandom.Content.Items.Ammo
     }
 
     /// <summary>
-    /// Wiki : Exterminative Dart.txt — traverse les blocs, cherche les ennemis, God Slayer Inferno 2 s ; à l'impact :
+    /// Wiki: Exterminative Dart.txt — traverse les blocs, cherche les ennemis, God Slayer Inferno 2 s ; à l'impact :
     /// explosion (30 %) et 4 fléchettes planétaires (10 %, percent une fois, cherchent les ennemis, 1,5 s) qui affaiblissent la
     /// cible : solaire -1 % de réduction des dégâts, vortex -2 % de vitesse, nébuleuse -1 % de dégâts, poussière d'étoile
     /// 50 PV/s ; 4 cumuls au plus chacun, un cumul perdu toutes les 2 s.
@@ -60,7 +60,7 @@ namespace CalamityFandom.Content.Items.Ammo
     }
 
     /// <summary>
-    /// Wiki : Nighterrial Dart.txt — avec un ennemi à moins de 12 blocs, la fléchette s'arrête et lance un crochet spectral qui
+    /// Wiki: Nighterrial Dart.txt — avec un ennemi à moins de 12 blocs, la fléchette s'arrête et lance un crochet spectral qui
     /// l'agrippe (-30 % de vitesse), 150 % toutes les 2 s, Moon Burnt (= Nightwither) 3 s ; 4 s plus tard le crochet disparaît
     /// et la fléchette tombe. 3 crochets par fléchette (pas deux sur le même ennemi), 3 par ennemi.
     /// </summary>
@@ -74,7 +74,7 @@ namespace CalamityFandom.Content.Items.Ammo
     }
 
     /// <summary>
-    /// Wiki : Profaned Crystal Dart.txt — ricoche 6 fois sur les blocs et les ennemis (en les perçant) ; à chaque ricochet, une
+    /// Wiki: Profaned Crystal Dart.txt — ricoche 6 fois sur les blocs et les ennemis (en les perçant) ; à chaque ricochet, une
     /// petite roche profanée qui cherche l'ennemi le plus proche (10 %, Holy Flames 2 s). La fléchette inflige Holy Flames 2 s.
     /// </summary>
     public class ProfanedCrystalDart : WikiDart
@@ -87,7 +87,7 @@ namespace CalamityFandom.Content.Items.Ammo
     }
 
     /// <summary>
-    /// Wiki : Profaned Fire Dart.txt — perce à l'infini sans chercher ; après 7 blocs, se divise en 2 à 4 boules de feu (50 %,
+    /// Wiki: Profaned Fire Dart.txt — perce à l'infini sans chercher ; après 7 blocs, se divise en 2 à 4 boules de feu (50 %,
     /// cherchent fort, percent 3 fois) qui laissent des étincelles toutes les 0,33 s (5 %, cherchent un peu). Holy Flames 2 s
     /// (fléchette, boules), 1 s (étincelles).
     /// </summary>
@@ -101,7 +101,7 @@ namespace CalamityFandom.Content.Items.Ammo
     }
 
     /// <summary>
-    /// Wiki : Terrestrial Dart.txt — se plante dans l'ennemi : 10 % toutes les 0,5 s, tous les 3 coups une énergie de vie
+    /// Wiki: Terrestrial Dart.txt — se plante dans l'ennemi : 10 % toutes les 0,5 s, tous les 3 coups une énergie de vie
     /// (30 %) ; disparaît au bout de 3 s. [choix] L'énergie de vie cherche l'ennemi le plus proche.
     /// </summary>
     public class TerrestrialDart : WikiDart
@@ -114,7 +114,7 @@ namespace CalamityFandom.Content.Items.Ammo
     }
 
     /// <summary>
-    /// Wiki : Vortex Dart.txt — sans ennemi à moins de 10 blocs, tourne autour du joueur ; sinon fonce dessus. 20 au plus (la
+    /// Wiki: Vortex Dart.txt — sans ennemi à moins de 10 blocs, tourne autour du joueur ; sinon fonce dessus. 20 au plus (la
     /// plus ancienne disparaît). [choix] 10 s de vie.
     /// </summary>
     public class VortexDart : WikiDart
@@ -127,7 +127,7 @@ namespace CalamityFandom.Content.Items.Ammo
     }
 
     /// <summary>
-    /// Wiki : Waterfrost Dart.txt — ralentit jusqu'à s'arrêter (~16 blocs), puis bondit toutes les 1,5 s (~12 blocs) vers
+    /// Wiki: Waterfrost Dart.txt — ralentit jusqu'à s'arrêter (~16 blocs), puis bondit toutes les 1,5 s (~12 blocs) vers
     /// l'endroit où sera l'ennemi le plus proche, en laissant une stalactite ; à l'impact : explosion de glace (30 %,
     /// Glacial State 2 s) et ses stalactites sont lancées sur l'ennemi touché (10 %) ; après 5 bonds, explose de même (les
     /// stalactites visent l'ennemi le plus proche). Traverse les blocs, pas les stalactites. Rareté « C1 » → 0.

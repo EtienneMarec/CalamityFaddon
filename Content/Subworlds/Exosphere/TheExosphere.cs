@@ -22,7 +22,7 @@ namespace CalamityFandom.Content.Subworlds.Exosphere
     /// les Exo Mechs et la faune de la page disparaît aussitôt.
     /// Mechanical Horde : Common/Events/MechanicalHorde.cs ; La Ruga sur la veine de Scoria une fois la Horde finie.
     /// TODO : Wulfrum Megamechwyrm, La Ruga qui mange le minerai, la musique.
-    /// Wiki : The Exosphere.txt
+    /// Wiki: The Exosphere.txt
     /// </summary>
     public class TheExosphere : Subworld
     {

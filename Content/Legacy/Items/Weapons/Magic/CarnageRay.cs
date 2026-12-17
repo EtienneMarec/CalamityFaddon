@@ -1,4 +1,4 @@
-// Adapté de Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
+// Adapted from Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
 // SPDX-FileCopyrightText: Azafure, LLC
 // SPDX-FileCopyrightText: 2026 Etienne Marec (adaptation)
 // SPDX-License-Identifier: LicenseRef-Calamity
@@ -10,7 +10,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Magic
 {
     /// <summary>
-    /// Wiki : Carnage Ray.txt — bâton qui tire un rayon de sang (BloodRay, encore dans Calamity) ; plus l'ennemi est loin
+    /// Wiki: Carnage Ray.txt — bâton qui tire un rayon de sang (BloodRay, encore dans Calamity) ; plus l'ennemi est loin
     /// sur le rayon, plus il prend de dégâts. Retiré de Calamity après 2.0.1.005. Valeurs du wiki : rareté 4, vente 2 or
     /// 40 argent ; recette (Blood Sample, matériau généré) et élément par les données du wiki.
     /// </summary>

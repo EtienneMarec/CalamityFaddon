@@ -7,9 +7,9 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Common.Debug
 {
     /// <summary>
-    /// Commande de test (solo) : « /wikimeat » appelle le Crabulon intoxiqué de la route de la viande, sans les
-    /// 2 147 483 647 Delicious Meat (impossibles à réunir : coffres personnels compris, il en tient au plus quelques
-    /// centaines de milliers).
+    /// Test command (single player): "/wikimeat" summons the intoxicated Crabulon of the meat route, without the
+    /// 2,147,483,647 Delicious Meat (impossible to gather: personal chests included, a player holds a few hundred
+    /// thousand at most).
     /// </summary>
     public class MeatCommand : ModCommand
     {

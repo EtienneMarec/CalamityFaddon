@@ -12,7 +12,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Ammo
 {
     /// <summary>
-    /// Wiki : Flah Round.txt — balle lourde qui explose et rebondit sur un ennemi ou un obstacle (9 fois), petites explosions
+    /// Wiki: Flah Round.txt — balle lourde qui explose et rebondit sur un ennemi ou un obstacle (9 fois), petites explosions
     /// à 33 % des dégâts, puis grande explosion à 150 % (Flahmes 3 s). [choix] Rayons : 3 et 8 blocs.
     /// </summary>
     public class FlahRound : ModItem
@@ -36,7 +36,7 @@ namespace CalamityFandom.Content.Items.Ammo
     }
 
     /// <summary>
-    /// Wiki : Flarrow.txt — flèche qui cherche lentement les ennemis pendant 2 s puis fonce sur eux à grande vitesse, à travers
+    /// Wiki: Flarrow.txt — flèche qui cherche lentement les ennemis pendant 2 s puis fonce sur eux à grande vitesse, à travers
     /// les blocs. [choix] Vitesse de la charge : 30 ; sans cible au bout de 2 s, elle continue tout droit.
     /// </summary>
     public class Flarrow : ModItem

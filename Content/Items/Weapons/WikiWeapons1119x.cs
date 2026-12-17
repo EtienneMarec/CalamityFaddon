@@ -17,7 +17,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Weapons.Magic
 {
     /// <summary>
-    /// Wiki : Quintessence Cannon.txt — comme le Last Prism : deux faisceaux de 6 rayons pastel, l'un serré, l'autre écarté ;
+    /// Wiki: Quintessence Cannon.txt — comme le Last Prism : deux faisceaux de 6 rayons pastel, l'un serré, l'autre écarté ;
     /// tenus, ils s'inversent en 3 s ; plus un faisceau est serré, plus il fait mal ; à chaque fois qu'un faisceau se resserre
     /// complètement : explosions (350 %, debuffs exo) au bout du rayon, sur les ennemis touchés et sur l'arme ; aucun recul.
     /// [choix] Dégâts x0,5 (écarté) à x1,5 (serré) ; rayons de 1200 px ; l'explosion sur l'arme ne blesse pas le joueur.
@@ -52,7 +52,7 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
 namespace CalamityFandom.Content.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki : Justice and Splendor.txt — combo de 3 coups alternés (lame bleue, lame dorée), qui donne Holy Flame (+15 % de
+    /// Wiki: Justice and Splendor.txt — combo de 3 coups alternés (lame bleue, lame dorée), qui donne Holy Flame (+15 % de
     /// vitesse de mêlée, furtivité 5 % plus rapide) 5 s aux coups de vraie mêlée ; juste après le 3e coup, clic droit : ruée
     /// (300 %) qui, si elle touche, renforce les lames 10 s (+25 %) ; furtivité pleine : l'épée est lancée, cherche les
     /// ennemis et explose (500 %) ; renforcée, une copie spectrale reste en main pendant le lancer.
@@ -161,7 +161,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
     }
 
     /// <summary>
-    /// Wiki : Divine Intervention.txt — épée pré-Hardmode lâchée par les Meteor Heads (5 %, butin de la page) : chaque coup fait
+    /// Wiki: Divine Intervention.txt — épée pré-Hardmode lâchée par les Meteor Heads (5 %, butin de la page) : chaque coup fait
     /// jaillir 3 à 5 étincelles soumises à la gravité (10 %) et appelle une tête de météore hors de l'écran qui cherche les
     /// ennemis (200 %) ; Holy Flame aux coups ; Hell Judgement (3 PV/s, -3 de défense) sur tout ce qu'elle touche ;
     /// furtivité pleine : l'épée est lancée vers le curseur.

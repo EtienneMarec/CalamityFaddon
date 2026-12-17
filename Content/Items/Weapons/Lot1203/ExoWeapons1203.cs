@@ -21,7 +21,7 @@ using CalamityFandom.Content.Buffs;
 namespace CalamityFandom.Content.Items.Weapons.Lot1203
 {
     /// <summary>
-    /// Wiki : XB-_ Hekate.txt — épée de mêlée (1060, 16 d'usage, recul 6, automatique), amélioration de la Hellkite. Chaque
+    /// Wiki: XB-_ Hekate.txt — épée de mêlée (1060, 16 d'usage, recul 6, automatique), amélioration de la Hellkite. Chaque
     /// coup inflige Exo Freeze et fait jaillir un geyser de flammes exo sur la cible : 120 % des dégâts de base de l'arme,
     /// jamais critique, la cible seule, non modifiable.
     /// </summary>
@@ -108,7 +108,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1203
     }
 
     /// <summary>
-    /// Wiki : P_G_D_R_.txt — Portable Gamma Disintegration Ray : arme à distance (100, 60 d'usage, 4 % de critique) qui
+    /// Wiki: P_G_D_R_.txt — Portable Gamma Disintegration Ray : arme à distance (100, 60 d'usage, 4 % de critique) qui
     /// charge un rayon mortel ; plus la charge est longue, plus il fait mal (3000 % au bout de 3 s, tiré tout seul et
     /// toujours critique) ; relâché plus tôt, le rayon est plus fin et bien plus faible.
     /// Butin des Exo Mechs quand Thanatos est vaincu en dernier.

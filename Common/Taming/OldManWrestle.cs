@@ -15,10 +15,10 @@ using Terraria.UI;
 namespace CalamityFandom.Common.Taming
 {
     /// <summary>
-    /// Skeletron (page Taming : « Arm Wrestle the Old Man. The 'Arm Wrestle' option can be accessed by going down 3 options,
-    /// permanently revealing it »). [choix] Le bouton « Arm Wrestle » apparaît après 3 conversations avec l'Old Man, pour
-    /// toujours (par personnage). Gagner le bras de fer fait apparaître Skeletron, apprivoisé aussitôt (comme la
-    /// malédiction, mais sans combat : donjon ouvert, Clothier).
+    /// Skeletron (Taming page: "Arm Wrestle the Old Man. The 'Arm Wrestle' option can be accessed by going down 3 options,
+    /// permanently revealing it"). [choix] The "Arm Wrestle" button appears after 3 conversations with the Old Man, for
+    /// good (per character). Winning the arm wrestle spawns Skeletron, tamed at once (like the
+    /// curse, but without a fight: dungeon open, Clothier).
     /// </summary>
     public class OldManWrestle : GlobalNPC
     {
@@ -34,7 +34,7 @@ namespace CalamityFandom.Common.Taming
                 && Main.LocalPlayer.GetModPlayer<WrestlePlayer>().Talks >= TalksToReveal;
         }
 
-        /// <summary>Second bouton de l'Old Man (TamingChatButtons).</summary>
+        /// <summary>The Old Man's second button (TamingChatButtons).</summary>
         public static string SecondButton() => Available() ? Language.GetTextValue("Mods.CalamityFandom.Taming.Wrestle.Button") : null;
 
         public override void GetChat(NPC npc, ref string chat)
@@ -55,7 +55,7 @@ namespace CalamityFandom.Common.Taming
         }
     }
 
-    /// <summary>Conversations avec l'Old Man (le bouton se révèle à la troisième), gardées par personnage.</summary>
+    /// <summary>Conversations with the Old Man (the button is revealed at the third), kept per character.</summary>
     public class WrestlePlayer : ModPlayer
     {
         public int Talks;
@@ -66,23 +66,23 @@ namespace CalamityFandom.Common.Taming
     }
 
     /// <summary>
-    /// Bras de fer (idée de l'utilisateur, validée le 31/10) : un cran fait des allers-retours sur une barre ; cliquer (ou
-    /// Espace) quand il est dans la zone fait avancer le bras de fer de 5, de 10 dans la zone ×2 (deux fois plus étroite,
-    /// au milieu). L'Old Man tire de 1 toutes les demi-secondes. Gagné à +50, perdu à -50.
-    /// [choix] Après un coup, 1/3 s sans pouvoir recliquer (sinon cliquer en continu gagne à coup sûr) ; après chaque coup
-    /// réussi, la zone change de place et le cran accélère de 5 % (jusqu'à ×2). [validé 31/10] Un coup raté fait reculer de
-    /// 3 ([choix] dans les 3-4 demandés) ; tout est figé pendant le bras de fer, comme aux échecs.
+    /// Arm wrestle (the user's idea, validated on 31/10): a notch moves back and forth on a bar; clicking (or
+    /// Space) while it is in the zone moves the arm wrestle forward by 5, by 10 in the ×2 zone (twice as narrow,
+    /// in the middle). The Old Man pulls by 1 every half second. Won at +50, lost at -50.
+    /// [choix] After a hit, 1/3 s without being able to click again (otherwise clicking nonstop wins for sure); after each
+    /// successful hit, the zone moves and the notch speeds up by 5% (up to ×2). [validé 31/10] A missed hit moves back
+    /// by 3 ([choix] within the 3-4 asked); everything is frozen during the arm wrestle, as in chess.
     /// </summary>
     public class WrestleSession : OldManGame
     {
         public const int Goal = 50, PullTicks = 30, Hit = 5, DoubleHit = 10, Miss = 3, Cooldown = 20;
 
-        /// <summary>Recul imposé par l'Old Man toutes les demi-secondes, demi-largeur de la zone, vitesse du cran : 1, 0,1 et
-        /// 1/60 par tick ; [validé 08/12] plus dur en Calamity++ (Balance/taming.json, « wrestle »).</summary>
+        /// <summary>Push-back by the Old Man every half second, half-width of the zone, notch speed: 1, 0.1 and
+        /// 1/60 per tick; [validé 08/12] harder in Calamity++ (Balance/taming.json, "wrestle").</summary>
         public static int OldManPull => TamingSystem.WrestlePull;
         public static float ZoneHalf => TamingSystem.WrestleZone;
         public static float BaseSpeed => TamingSystem.WrestleSpeed / 60f;
-        /// <summary>Vitesse maximale du cran (×1/60 par tick) : 2 ; [validé 08/12] Calamity++ 1,82 (2,6 × 0,7).</summary>
+        /// <summary>Maximum notch speed (×1/60 per tick): 2; [validé 08/12] Calamity++ 1.82 (2.6 × 0.7).</summary>
         public static float MaxSpeed => TamingSystem.WrestleMaxSpeed / 60f;
 
         public int Meter;
@@ -141,7 +141,7 @@ namespace CalamityFandom.Common.Taming
         {
             Texture2D pixel = TextureAssets.MagicPixel.Value;
             string key = "Mods.CalamityFandom.Taming.Wrestle.";
-            // Bras de fer : à gauche l'Old Man, à droite le joueur
+            // Arm wrestle: the Old Man on the left, the player on the right
             var tug = new Rectangle(panel.X + 20, panel.Y + 40, panel.Width - 40, 18);
             sb.Draw(pixel, tug, new Color(90, 70, 60));
             float ratio = (Meter + Goal) / (2f * Goal);
@@ -151,7 +151,7 @@ namespace CalamityFandom.Common.Taming
             string you = Language.GetTextValue(key + "You");
             Utils.DrawBorderString(sb, you, new Vector2(tug.Right - FontAssets.MouseText.Value.MeasureString(you).X * 0.75f, tug.Bottom + 2), Color.LightGray, 0.75f);
 
-            // Barre du cran : zone (jaune), zone x2 (orange), cran (blanc)
+            // Notch bar: zone (yellow), x2 zone (orange), notch (white)
             var bar = new Rectangle(panel.X + 20, panel.Y + 90, panel.Width - 40, 22);
             sb.Draw(pixel, bar, Flash > 0 ? Color.Lerp(new Color(30, 30, 30), FlashColor, Flash / 30f) : new Color(30, 30, 30));
             int zoneX = bar.X + (int)(bar.Width * (Zone - ZoneHalf)), zoneW = (int)(bar.Width * ZoneHalf * 2f);
@@ -162,17 +162,17 @@ namespace CalamityFandom.Common.Taming
     }
 
     /// <summary>
-    /// Fenêtre des mini-jeux de l'Old Man (bras de fer avant Skeletron ; en Calamity++, bonneteau puis Simon pendant le
-    /// combat). Le monde est figé tant qu'un jeu est ouvert (TamingSystem.ReportWrestling).
+    /// Window of the Old Man minigames (arm wrestle before Skeletron; in Calamity++, shell game then Simon during the
+    /// fight). The world is frozen while a game is open (TamingSystem.ReportWrestling).
     /// </summary>
     [Autoload(Side = ModSide.Client)]
     public class WrestleUISystem : ModSystem
     {
         private static OldManGame session;
-        /// <summary>Jeu lancé pendant le combat contre Skeletron (le résultat va au combat, pas à l'apparition du boss).</summary>
+        /// <summary>Game started during the fight against Skeletron (the result goes to the fight, not to the boss's spawn).</summary>
         private static bool inFight;
 
-        /// <summary>Partie en cours ; l'ouvrir ou la fermer fige ou relance le monde (TamingSystem.ReportWrestling).</summary>
+        /// <summary>Game in progress; opening or closing it freezes or restarts the world (TamingSystem.ReportWrestling).</summary>
         public static OldManGame Session
         {
             get => session;
@@ -187,11 +187,11 @@ namespace CalamityFandom.Common.Taming
         private static bool mouseWasDown;
         private const int PanelWidth = 440, PanelHeight = 170;
 
-        /// <summary>Panneau, en coordonnées d'interface (centré malgré l'échelle de l'interface).</summary>
+        /// <summary>Panel, in interface coordinates (centered despite the interface scale).</summary>
         public static Rectangle Panel =>
             new((int)(Main.screenWidth / Main.UIScale / 2f) - PanelWidth / 2, (int)(Main.screenHeight / Main.UIScale / 2f) - PanelHeight / 2, PanelWidth, PanelHeight);
 
-        /// <summary>0 : bras de fer, 1 : bonneteau, 2 : Simon ; <paramref name="duringFight"/> : pendant le combat contre Skeletron.</summary>
+        /// <summary>0: arm wrestle, 1: shell game, 2: Simon; <paramref name="duringFight"/>: during the fight against Skeletron.</summary>
         public static void Open(int kind = 0, bool duringFight = false)
         {
             if (Session != null)
@@ -199,7 +199,7 @@ namespace CalamityFandom.Common.Taming
             Session = OldManGame.Create(kind);
             inFight = duringFight;
             endTimer = 0;
-            // Le clic qui a lancé le jeu (bouton « Arm Wrestle ») ne compte pas comme un premier coup
+            // The click that started the game ("Arm Wrestle" button) does not count as a first hit
             mouseWasDown = true;
         }
 
@@ -224,7 +224,7 @@ namespace CalamityFandom.Common.Taming
                 return;
             if (Main.LocalPlayer.dead || Main.keyState.IsKeyDown(Keys.Escape))
             {
-                // Abandon pendant le combat : compte comme une défaite (le jeu reviendra 30 s plus tard)
+                // Giving up during the fight: counts as a loss (the game comes back 30 s later)
                 if (endTimer == 0 && inFight)
                     Finish(false);
                 Session = null;
@@ -237,8 +237,8 @@ namespace CalamityFandom.Common.Taming
                     Session = null;
                 return;
             }
-            // [validé 31/10] Clic gauche ou Espace : on repère nous-mêmes le moment où le bouton s'enfonce (mouseLeftRelease
-            // est déjà remis à faux quand l'interface se met à jour, le clic ne passait pas)
+            // [validé 31/10] Left click or Space: we detect the moment the button goes down ourselves (mouseLeftRelease
+            // is already reset to false when the interface updates, the click did not get through)
             bool mouse = Main.mouseLeft;
             var input = new OldManInput
             {
@@ -253,8 +253,8 @@ namespace CalamityFandom.Common.Taming
             if (s.Result == 0)
                 return;
             endTimer = 90;
-            // Le résultat s'affiche encore 1,5 s ; le monde ne repart qu'à la fermeture de la fenêtre (retour du 08/12 :
-            // le combat reprenait sous la fenêtre)
+            // The result stays shown for 1.5 s; the world only restarts when the window closes (feedback of 08/12:
+            // the fight resumed under the window)
             if (s is WrestleSession)
                 SoundEngine.PlaySound(s.Result > 0 ? SoundID.Item4 : SoundID.NPCHit2);
             Finish(s.Result > 0);

@@ -23,7 +23,7 @@ using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 namespace CalamityFandom.Content.NPCs.WulfrumExcavator
 {
     /// <summary>
-    /// Wiki : Wulfrum Excavator.txt — premier boss pré-Hardmode (avec The Inventors), ver de Wulfrum. Apparaît quand on frappe
+    /// Wiki: Wulfrum Excavator.txt — premier boss pré-Hardmode (avec The Inventors), ver de Wulfrum. Apparaît quand on frappe
     /// une Wulfrum Pylon avec une pioche (<see cref="ExcavatorSummon"/>) : il surgit du sol et la mange. Ver qui tire des
     /// lasers de son corps ; sous des seuils de vie : cercle de 20 blocs autour du joueur (hexagone de lasers), rectangle au
     /// bord de l'écran (salves aux coins), lemniscate au-dessus du joueur (anneaux de lasers). « Supercharged » près d'une
@@ -706,7 +706,7 @@ namespace CalamityFandom.Content.NPCs.WulfrumExcavator
 namespace CalamityFandom.Content.Items.Armor
 {
     /// <summary>
-    /// Wiki : Wulfrum Lenses.txt — casque (1 défense) : un petit faisceau de lumière bleue devant le joueur et les trésors
+    /// Wiki: Wulfrum Lenses.txt — casque (1 défense) : un petit faisceau de lumière bleue devant le joueur et les trésors
     /// montrés dans une grande zone devant lui. Récompense du Taming du Wulfrum Excavator.
     /// [choix] Faisceau = lumière bleue devant le joueur ; trésors = effet de la Spelunker Potion (comme le Wulfrum Mining
     /// Helmet). [technique] Rendu porté provisoire (l'icône réduite sur les yeux) : sprite demandé (docs/SPRITES.md).
@@ -737,7 +737,7 @@ namespace CalamityFandom.Content.Items.Armor
 namespace CalamityFandom.Content.Items.Weapons.Summon
 {
     /// <summary>
-    /// Wiki : Wulfrum Fusion Array.txt — rafales rapides de projectiles à portée moyenne qui traversent plusieurs ennemis ;
+    /// Wiki: Wulfrum Fusion Array.txt — rafales rapides de projectiles à portée moyenne qui traversent plusieurs ennemis ;
     /// l'ennemi touché devient la cible des sbires et reçoit 4 dégâts de « tag » (comme un fouet) ; 6 de pénétration d'armure.
     /// Butin des Inventors et du Wulfrum Excavator. [choix] Rafale de 3 tirs, portée de 25 blocs, 3 ennemis traversés.
     /// </summary>

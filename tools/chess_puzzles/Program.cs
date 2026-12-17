@@ -5,17 +5,17 @@ using System.Linq;
 using System.Text.Json;
 using CalamityFandom.Common.Taming.Chess;
 
-// Génère les problèmes d'échecs du Holographic Chessboard (Taming du Brain of Cthulhu et de XP-00 Hypnos) :
-//   dotnet run --project tools/chess_puzzles -- [graine]
-// Positions tirées au hasard (roi en défense sur ses deux dernières rangées, pions devant lui) puis gardées si :
-//   mate1 : un seul coup mate ;
-//   mate2 : pas de mat en un, un seul coup clé, silencieux (pas un échec), au moins deux réponses possibles ;
-//   pas de sous-promotion (l'interface promeut en dame), position possible sans promotion (ChessPosition.IsPlausible :
-//   pas plus de pièces qu'au départ, deux fous sur des couleurs différentes, pas de pion sur les rangées 1 et 8).
-// La moitié des problèmes est retournée pour que les Noirs jouent. Le jeu revérifie tout avec le même moteur.
+// Generates the chess puzzles of the Holographic Chessboard (Taming of the Brain of Cthulhu and XP-00 Hypnos):
+//   dotnet run --project tools/chess_puzzles -- [seed]
+// Positions drawn at random (defending king on its last two ranks, pawns in front of it) then kept if:
+//   mate1: a single move mates;
+//   mate2: no mate in one, a single key move, quiet (not a check), at least two possible replies;
+//   no underpromotion (the interface promotes to a queen), position possible without promotion (ChessPosition.IsPlausible:
+//   no more pieces than at the start, two bishops on different colors, no pawn on ranks 1 and 8).
+// Half of the puzzles are flipped so that Black plays. The game checks everything again with the same engine.
 if (args.Length > 0 && args[0] == "perft")
 {
-    // Valeurs de référence (chessprogramming.org) : position initiale, « Kiwipete », position 3
+    // Reference values (chessprogramming.org): initial position, "Kiwipete", position 3
     (string fen, int depth, long nodes)[] cases =
     {
         ("rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1", 4, 197281),
@@ -32,7 +32,7 @@ if (args.Length > 0 && args[0] == "perft")
 
 if (args.Length > 0 && args[0] == "check")
 {
-    // Mats en deux du fichier : après le coup clé, chaque réponse laisse-t-elle un mat jouable par l'interface (dame) ?
+    // Mates in two from the file: after the key move, does each reply leave a mate the interface can play (queen)?
     string file = Path.GetFullPath(Path.Combine(AppContext.BaseDirectory, "..", "..", "..", "..", "..", "Common", "Taming", "Chess", "puzzles.json"));
     using var doc = JsonDocument.Parse(File.ReadAllText(file));
     int bad = 0;
@@ -97,7 +97,7 @@ while (mate1.Count < PerPool || mate2.Count < PerPool)
         if (keys.Count > 1)
             break;
     }
-    // Un seul coup gagnant (échecs compris), et c'est un coup silencieux qui laisse au moins deux réponses
+    // A single winning move (checks included), and it is a quiet move that leaves at least two replies
     if (keys.Count == 1)
     {
         var after = pos.Play(keys[0]);
@@ -108,7 +108,7 @@ while (mate1.Count < PerPool || mate2.Count < PerPool)
 
 bool Add(List<Dictionary<string, object>> pool, ChessPosition pos, ChessMove solution)
 {
-    // L'interface promeut toujours en dame
+    // The interface always promotes to a queen
     if (solution.Promotion != 0 && solution.Promotion != ChessPosition.Queen)
         return false;
     bool flip = pool.Count % 2 == 1;
@@ -124,7 +124,7 @@ bool Add(List<Dictionary<string, object>> pool, ChessPosition pos, ChessMove sol
 
 static int Flip(int sq) => (7 - ChessPosition.Rank(sq)) * 8 + ChessPosition.File(sq);
 
-// Blancs : roi + 2 à 5 pièces (pas plus qu'au départ) ; Noirs : roi sur les rangées 7-8, pions devant lui, 1 à 3 pièces.
+// White: king + 2 to 5 pieces (no more than at the start); Black: king on ranks 7-8, pawns in front of it, 1 to 3 pieces.
 static ChessPosition Random(Random rng, bool rich)
 {
     var p = new ChessPosition { Side = 1 };
@@ -145,7 +145,7 @@ static ChessPosition Random(Random rng, bool rich)
     if (wk < 0 || Math.Abs(ChessPosition.File(wk) - ChessPosition.File(bk)) <= 1 && Math.Abs(ChessPosition.Rank(wk) - ChessPosition.Rank(bk)) <= 1)
         return null;
     board[wk] = ChessPosition.King;
-    // Abri du roi noir : 1 à 3 pions devant lui
+    // Black king's shelter: 1 to 3 pawns in front of it
     int shelter = rng.Next(1, 4);
     for (int i = 0; i < shelter; i++)
     {
@@ -160,7 +160,7 @@ static ChessPosition Random(Random rng, bool rich)
     for (int i = 0; i < whiteCount; i++)
     {
         int type = whiteSet[rng.Next(whiteSet.Length)];
-        // Pas plus de pièces qu'au départ (une dame, deux tours/fous/cavaliers) : sinon on prend un pion
+        // No more pieces than at the start (one queen, two rooks/bishops/knights): otherwise a pawn is taken
         if (board.Count(x => x == type) >= (type == ChessPosition.Queen ? 1 : 2))
             type = ChessPosition.Pawn;
         int sq = type == ChessPosition.Pawn ? Free(1, 6) : Free(0, 7);
@@ -180,7 +180,7 @@ static ChessPosition Random(Random rng, bool rich)
             return null;
         board[sq] = -type;
     }
-    // Position légale : les Noirs (qui ne jouent pas) ne sont pas en échec, les Blancs non plus au départ
+    // Legal position: Black (who does not move) is not in check, and neither is White at the start
     if (p.InCheck(-1) || p.InCheck(1) || !p.IsPlausible(out _))
         return null;
     return p;

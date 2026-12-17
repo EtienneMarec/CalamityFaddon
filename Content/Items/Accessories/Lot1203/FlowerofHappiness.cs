@@ -8,7 +8,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Accessories.Lot1203
 {
     /// <summary>
-    /// Wiki : Flower of Happiness.txt — covering d'avant le Hardmode : +5 % de PV max et Happy! permanent. Bleu, 20 argent.
+    /// Wiki: Flower of Happiness.txt — covering d'avant le Hardmode : +5 % de PV max et Happy! permanent. Bleu, 20 argent.
     /// « crafted from Sunflowers and Fallen stars » : recette ajoutée à notre wiki ([choix] 1 Sunflower + 5 Fallen Stars, à
     /// la main). Dans la Sanguine Shimmer : Deadflower (Common/Shimmer).
     /// </summary>
@@ -33,7 +33,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1203
     }
 
     /// <summary>
-    /// Wiki : Deadflower.txt — variante de la Flower of Happiness (Sanguine Shimmer) : +5 % de dégâts, Happy! permanent ;
+    /// Wiki: Deadflower.txt — variante de la Flower of Happiness (Sanguine Shimmer) : +5 % de dégâts, Happy! permanent ;
     /// toucher un ennemi en fait sortir une goutte de sang qui revient sur lui (33 % des dégâts du coup, ne perce pas, ne
     /// traverse pas les blocs). Empêche La Ruga d'apparaître naturellement (Notes). Vert, 50 argent. Shimmer : redevient une
     /// Flower of Happiness (WikiRecipes).

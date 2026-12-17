@@ -65,7 +65,7 @@ namespace CalamityFandom.Content.Tiles.Furniture
     }
 
     /// <summary>
-    /// Wiki : Condenser.txt — station de fabrication d'avant le Hardmode (2 × 4) qui « condense » des matériaux (recettes de
+    /// Wiki: Condenser.txt — station de fabrication d'avant le Hardmode (2 × 4) qui « condense » des matériaux (recettes de
     /// `Recipes/Condenser`). [choix] La page n'a pas de recette : 8 Iron/Lead Bar, 5 Glass et 1 Bottle à l'enclume (ajoutée à
     /// notre wiki).
     /// </summary>
@@ -83,7 +83,7 @@ namespace CalamityFandom.Content.Tiles.Furniture
     }
 
     /// <summary>
-    /// Wiki : Astral Effigy.txt — posée, les joueurs proches ne subissent plus la faible gravité de l'espace (buff « Astral
+    /// Wiki: Astral Effigy.txt — posée, les joueurs proches ne subissent plus la faible gravité de l'espace (buff « Astral
     /// Effigy »). Trouvée dans le sanctuaire de l'Astral Infection (Content/Biomes/HardmodeShrines.cs). [choix] « Proche » = à l'écran.
     /// </summary>
     public class AstralEffigy : Furniture2x4Item
@@ -106,7 +106,7 @@ namespace CalamityFandom.Content.Tiles.Furniture
     }
 
     /// <summary>
-    /// Wiki : Hallow Effigy.txt — posée, les joueurs proches ont +25 % de dégâts, de critique et de vitesse, +20 défense, 8 %
+    /// Wiki: Hallow Effigy.txt — posée, les joueurs proches ont +25 % de dégâts, de critique et de vitesse, +20 défense, 8 %
     /// de réduction des dégâts et +20 % de PV, mais Chaos State en permanence. Trouvée dans le sanctuaire du Hallow (Content/Biomes/HardmodeShrines.cs).
     /// [choix] « Proche » = à l'écran.
     /// </summary>
@@ -175,7 +175,7 @@ namespace CalamityFandom.Content.Tiles.Furniture
     }
 
     /// <summary>
-    /// Wiki : Plague Torch.txt — torche de Hardmode à la lumière vert citron, étincelles vertes posée ou tenue ; 3 Torch +
+    /// Wiki: Plague Torch.txt — torche de Hardmode à la lumière vert citron, étincelles vertes posée ou tenue ; 3 Torch +
     /// 1 Plague Cell Canister → 3 (recette du wiki). [technique] Tuile : la torche du jeu teintée de vert (pas d'image posée
     /// sur le wiki).
     /// </summary>

@@ -19,7 +19,7 @@ paths:
    jamais compilé) et `PORTAGE.md` (classes référencées : encore dans Calamity → réutiliser, retirées → porter aussi).
 <!-- REUSE-IgnoreStart -->
 3. Porter dans `Content/Legacy/` (même arborescence que Calamity) ; en tête de chaque fichier :
-   `// Adapté de Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic`
+   `// Adapted from Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic`
    puis `// SPDX-FileCopyrightText: Azafure, LLC`, `// SPDX-FileCopyrightText: 2026 Etienne Marec (adaptation)`,
    `// SPDX-License-Identifier: LicenseRef-Calamity` (exigé par la licence ; les sprites restent propriété d'Azafure,
    voir `LICENSE.md`).
@@ -29,7 +29,7 @@ paths:
    `OnHitPvp` → `OnHitPlayer(Player, Player.HurtInfo)` ; `Kill` → `OnKill` ; membres `internal` de Calamity
    (`RogueDamageClass.Instance`...) → `ModContent.GetInstance<T>()` ; prix privés → `Item.sellPrice` du wiki.
 5. Valeurs du wiki là où elles diffèrent du vieux code ; **pas d'`AddRecipes`** si le wiki a une recette (WikiRecipes
-   s'en charge), pas d'éléments en dur (système d'éléments). `/// Wiki : Page.txt` sur la classe principale.
+   s'en charge), pas d'éléments en dur (système d'éléments). `/// Wiki: Page.txt` sur la classe principale.
 6. Ajouter un contrôle à l'auto-test si le contenu sert ailleurs (recette, butin). Exemple complet : Night's Gaze.
 7. Tests en jeu : une ligne « Lot du ... : noms » (collable dans `/wikigive`, moins de ~120 caractères : le chat de
    Terraria coupe au-delà ; plusieurs lignes sinon ; `/wikispawn` pour les PNJ, `/wikievent` pour les événements) dans la

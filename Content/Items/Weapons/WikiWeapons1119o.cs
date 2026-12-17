@@ -17,7 +17,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Weapons.Magic
 {
     /// <summary>
-    /// Wiki : First Crescent.txt — un petit croissant qui tire de petits fragments de lune dans tous les sens (50 %) ;
+    /// Wiki: First Crescent.txt — un petit croissant qui tire de petits fragments de lune dans tous les sens (50 %) ;
     /// Moon Burnt 5 s. [choix] Croissant de 2 s, un fragment toutes les 8 images.
     /// </summary>
     public class FirstCrescent : ModItem
@@ -48,7 +48,7 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
     }
 
     /// <summary>
-    /// Wiki : Wrath of the Dragons.txt — une pulsation draconique au curseur lance régulièrement deux anneaux de 32 poussières
+    /// Wiki: Wrath of the Dragons.txt — une pulsation draconique au curseur lance régulièrement deux anneaux de 32 poussières
     /// de feu chercheuses (Dragonfire 3 s) et parfois deux Flare Tornadoes chercheuses (200 %) qui laissent une Flarenado
     /// (150 %, Dragonfire 4 s) au contact. Amélioration du Wrath of the Cosmos.
     /// [choix] Tornades toutes les 3 salves (la page dit 7, mais la pulsation n'en fait que 4).
@@ -86,7 +86,7 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
 namespace CalamityFandom.Content.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki : Rivers of Frost.txt — fait toujours 1 dégât, sans critique ; chaque coup retire 1 % de la vie max de l'ennemi
+    /// Wiki: Rivers of Frost.txt — fait toujours 1 dégât, sans critique ; chaque coup retire 1 % de la vie max de l'ennemi
     /// (en ignorant défense et réduction) ; clic droit : coûte 6,5 % de la vie max et tout le mana, imprègne l'épée 1 minute :
     /// les coups lancent une longue lame de givre (-0,5 % de vie) et les coups d'épée retirent 2 %. Providence : 0,5 % et
     /// immunisée aux lames (notes).
@@ -168,7 +168,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
     }
 
     /// <summary>
-    /// Wiki : The Otherside.txt — chaque coup laisse une déchirure de la réalité (environ 10 s, 5 au plus) qui blesse ; deux
+    /// Wiki: The Otherside.txt — chaque coup laisse une déchirure de la réalité (environ 10 s, 5 au plus) qui blesse ; deux
     /// déchirures qui se touchent fusionnent, plus grandes et plus fortes : 25 % des dégâts pour une, +15 % par déchirure en
     /// plus, jusqu'à 100 %. [choix] Déchirure de 60 px (+30 par fusion) au bout de la lame, un coup toutes les 15 images.
     /// </summary>
@@ -219,7 +219,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
 namespace CalamityFandom.Content.Items.Weapons.Rogue
 {
     /// <summary>
-    /// Wiki : Ecological Collapse.txt — jusqu'à 10 mines lumineuses qui ralentissent jusqu'à l'arrêt, puis font une aura
+    /// Wiki: Ecological Collapse.txt — jusqu'à 10 mines lumineuses qui ralentissent jusqu'à l'arrêt, puis font une aura
     /// électrique de 20 blocs qui ignore l'invincibilité des ennemis ; au bout de 20 s, elles éclatent en 8 à 10 éclats de
     /// Lumenyl ; frappe furtive : une mine en plus du maximum, 20 à 30 éclats, mais seulement 8 s.
     /// [choix] Aura : 10 % des dégâts toutes les 10 images ; éclats à 50 %.

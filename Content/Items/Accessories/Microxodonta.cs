@@ -7,7 +7,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Accessories
 {
     /// <summary>
-    /// Wiki : Microxodonta.txt — covering inventé par le wiki, lâché par le Nuclear Terror (WikiLoot) : +92 % de vitesse de
+    /// Wiki: Microxodonta.txt — covering inventé par le wiki, lâché par le Nuclear Terror (WikiLoot) : +92 % de vitesse de
     /// déplacement ; en vol, une Microbial Cluster toutes les 0,5 s, qui inflige 300 dégâts fixes aux ennemis qui la
     /// touchent. Rareté 13, vente 9 or 60 argent ; éléments par les données du wiki.
     /// [choix] « En vol » = ailes en cours d'utilisation (saut tenu en l'air, temps de vol restant) ; la grappe reprend la

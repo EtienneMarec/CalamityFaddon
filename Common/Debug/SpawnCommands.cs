@@ -10,8 +10,8 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Common.Debug
 {
     /// <summary>
-    /// Commande de test (solo) : « /wikispawn Mega Flocko, Green Phantom » fait apparaître les PNJ nommés (titres des pages du
-    /// wiki, redirections comprises) à 20 blocs du joueur. Même format que /wikigive (préfixe « Lot ... : » ignoré).
+    /// Test command (single player): "/wikispawn Mega Flocko, Green Phantom" spawns the named NPCs (wiki page titles,
+    /// redirects included) 20 blocks from the player. Same format as /wikigive ("Lot ... :" prefix ignored).
     /// </summary>
     public class SpawnCommand : ModCommand
     {
@@ -56,17 +56,17 @@ namespace CalamityFandom.Common.Debug
         }
     }
 
-    /// <summary>Commande de test (solo) : « /wikievent giant skeletons » lance un événement du mod.</summary>
+    /// <summary>Test command (single player): "/wikievent giant skeletons" starts one of the mod's events.</summary>
     public class EventCommand : ModCommand
     {
         private static readonly Dictionary<string, Action> Events = new(StringComparer.OrdinalIgnoreCase)
         {
             ["giant skeletons"] = () => Content.NPCs.Lot1203.GiantSkeletonEvent.Start(),
             ["ogswarm"] = () => Content.NPCs.Ogswarm.OgswarmEvent.Start(Math.Max(1, Content.NPCs.Ogswarm.OgswarmEvent.Unlocked)),
-            // Baron Strait du côté de l'Océan le plus proche du joueur (sans Duke Fishron)
-            // Mechanical Horde : dans The Exosphere (de jour ou de nuit pour le test)
+            // Baron Strait on the Ocean side nearest the player (without Duke Fishron)
+            // Mechanical Horde: in The Exosphere (by day or night for the test)
             ["mechanical horde"] = () => Common.Events.MechanicalHorde.Start(Main.LocalPlayer),
-            // Sanctuaires du Hallow et de l'Astral : posés maintenant, coordonnées dans le chat (en cases)
+            // Hallow and Astral sanctuaries: placed now, coordinates in the chat (in tiles)
             ["shrines"] = () =>
             {
                 Content.Biomes.HardmodeShrines.Place(true, out Point h);

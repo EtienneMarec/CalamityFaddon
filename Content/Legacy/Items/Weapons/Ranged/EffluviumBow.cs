@@ -1,4 +1,4 @@
-// Adapté de Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
+// Adapted from Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
 // SPDX-FileCopyrightText: Azafure, LLC
 // SPDX-FileCopyrightText: 2026 Etienne Marec (adaptation)
 // SPDX-License-Identifier: LicenseRef-Calamity
@@ -14,7 +14,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Ranged
 {
     /// <summary>
-    /// Wiki : Effluvium Bow.txt — arc qui tire deux flèches ; les flèches en bois deviennent des Mist Arrow (celles de
+    /// Wiki: Effluvium Bow.txt — arc qui tire deux flèches ; les flèches en bois deviennent des Mist Arrow (celles de
     /// 2.0.1.005 : Frostburn 3 s, Glacial State 0,5 s ; celles de Calamity 2.2.2 se divisent en brumes). Retiré de Calamity
     /// après 2.0.1.005. Valeurs du wiki : rareté 5, vente 7 or 20 argent.
     /// Recette et éléments (Cold/Water) par les données du wiki.

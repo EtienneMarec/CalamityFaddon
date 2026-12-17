@@ -19,7 +19,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Weapons.Summon
 {
     /// <summary>
-    /// Wiki : Catastrophe Claysiphonophore.txt — lance un des trois siphonophores d'énergie (rouge On Fire! 2 s, bleu
+    /// Wiki: Catastrophe Claysiphonophore.txt — lance un des trois siphonophores d'énergie (rouge On Fire! 2 s, bleu
     /// Frostburn 1,5 s, jaune Ichor 1 s) qui ne prennent pas de place de sbire mais disparaissent avec le temps.
     /// [technique] Les éclairs de couleur de la Catastrophe Clay (mêmes projectiles que la Clayspore), en dégâts d'invocation.
     /// </summary>
@@ -60,7 +60,7 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
     }
 
     /// <summary>
-    /// Wiki : Virid Vangar.txt — un gar collé au dos du joueur qui taillade les ennemis à moins de 10 blocs devant lui
+    /// Wiki: Virid Vangar.txt — un gar collé au dos du joueur qui taillade les ennemis à moins de 10 blocs devant lui
     /// (Poisoned). [choix] Un coup toutes les 20 images, Poisoned 4 s.
     /// </summary>
     public class ViridVangar : ModItem
@@ -106,7 +106,7 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
 namespace CalamityFandom.Content.Items.Weapons.Rogue
 {
     /// <summary>
-    /// Wiki : Pastranion.txt — lance un bol d'Argentum d'où partent des filaments d'énergie qui fouettent les ennemis à moins
+    /// Wiki: Pastranion.txt — lance un bol d'Argentum d'où partent des filaments d'énergie qui fouettent les ennemis à moins
     /// de 20 blocs ; frappe furtive : filaments bien plus longs et plus rapides.
     /// </summary>
     public class Pastranion : RogueWeapon
@@ -141,7 +141,7 @@ namespace CalamityFandom.Content.Items.Weapons.Rogue
     }
 
     /// <summary>
-    /// Wiki : Vermillion Angel.txt — lance très rapide qui traverse les blocs et sème des projectiles qui cherchent les
+    /// Wiki: Vermillion Angel.txt — lance très rapide qui traverse les blocs et sème des projectiles qui cherchent les
     /// ennemis ; au premier ennemi, une Vermillion Blast qui frappe tout autour plusieurs fois ; frappe furtive : un
     /// hexagramme de projectiles en plus. 24 % de critique.
     /// </summary>
@@ -180,7 +180,7 @@ namespace CalamityFandom.Content.Items.Weapons.Rogue
 namespace CalamityFandom.Content.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki : Breakthrough.txt — lance ; clic droit : souffle d'air glacé qui gèle les ennemis (Frozen) ; frapper un ennemi
+    /// Wiki: Breakthrough.txt — lance ; clic droit : souffle d'air glacé qui gèle les ennemis (Frozen) ; frapper un ennemi
     /// gelé le libère, lui inflige de lourds dégâts (x3) et fait une petite explosion de glace.
     /// [choix] « Frozen » = Glacial State porté ; dégâts x3.
     /// </summary>
@@ -230,7 +230,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
     }
 
     /// <summary>
-    /// Wiki : Summit Breaker.txt — épée ; clic droit : la lancer, elle se plante dans ce qu'elle touche ; clic droit près
+    /// Wiki: Summit Breaker.txt — épée ; clic droit : la lancer, elle se plante dans ce qu'elle touche ; clic droit près
     /// d'elle : l'arracher (gros dégâts si elle était plantée dans un ennemi), puis 20 s avant de pouvoir la relancer.
     /// [choix] Arracher = x4 dégâts ; la traînée de plasma de l'animation n'est pas faite.
     /// </summary>

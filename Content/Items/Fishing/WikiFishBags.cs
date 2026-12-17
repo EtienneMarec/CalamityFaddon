@@ -38,7 +38,7 @@ namespace CalamityFandom.Content.Items.Fishing
         public override bool CanRightClick() => true;
     }
 
-    /// <summary>Wiki : Front Gar.txt — Sulphurous Sea après Polterghast, 10 % ; 5 à 15 Reaper Teeth.</summary>
+    /// <summary>Wiki: Front Gar.txt — Sulphurous Sea après Polterghast, 10 % ; 5 à 15 Reaper Teeth.</summary>
     public class FrontGar : WikiFishBag
     {
         protected override int Rarity => ModContent.RarityType<CalamityMod.Rarities.PureGreen>();
@@ -47,7 +47,7 @@ namespace CalamityFandom.Content.Items.Fishing
         public override void ModifyItemLoot(ItemLoot itemLoot) => itemLoot.Add(ItemDropRule.Common(ModContent.ItemType<ReaperTooth>(), 1, 5, 15));
     }
 
-    /// <summary>Wiki : Rear Gar.txt — Jungle après Providence, 10 % ; 5 à 15 Tarragon Ore (Uelibloom Ore).</summary>
+    /// <summary>Wiki: Rear Gar.txt — Jungle après Providence, 10 % ; 5 à 15 Tarragon Ore (Uelibloom Ore).</summary>
     public class RearGar : WikiFishBag
     {
         protected override int Rarity => ModContent.RarityType<CalamityMod.Rarities.Turquoise>();
@@ -56,7 +56,7 @@ namespace CalamityFandom.Content.Items.Fishing
         public override void ModifyItemLoot(ItemLoot itemLoot) => itemLoot.Add(ItemDropRule.Common(ModContent.ItemType<UelibloomOre>(), 1, 5, 15));
     }
 
-    /// <summary>Wiki : Side Gar.txt — Planetoids et îles du ciel après le Moon Lord, 10 % ; 5 à 15 Galactica Singularities.</summary>
+    /// <summary>Wiki: Side Gar.txt — Planetoids et îles du ciel après le Moon Lord, 10 % ; 5 à 15 Galactica Singularities.</summary>
     public class SideGar : WikiFishBag
     {
         protected override int Rarity => ItemRarityID.Red;
@@ -70,7 +70,7 @@ namespace CalamityFandom.Content.Items.Fishing
     }
 
     /// <summary>
-    /// Wiki : Flahr.txt — eau du Brimstone Crag après Calamitas et Plantera, pendant une Blood Moon ou une éclipse, 10 % ;
+    /// Wiki: Flahr.txt — eau du Brimstone Crag après Calamitas et Plantera, pendant une Blood Moon ou une éclipse, 10 % ;
     /// 1 à 5 Flah et 5 à 15 Flah Seeds.
     /// </summary>
     public class Flahr : WikiFishBag
@@ -86,7 +86,7 @@ namespace CalamityFandom.Content.Items.Fishing
         }
     }
 
-    /// <summary>Wiki : Tar Gar.txt — pêché souvent dans la Corruption ou le Crimson la nuit ; clic droit : lance une Slime Rain.</summary>
+    /// <summary>Wiki: Tar Gar.txt — pêché souvent dans la Corruption ou le Crimson la nuit ; clic droit : lance une Slime Rain.</summary>
     public class TarGar : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 3;

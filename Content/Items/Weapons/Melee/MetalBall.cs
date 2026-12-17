@@ -9,7 +9,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki : Metal Ball.txt — fléau inventé par le wiki, lâché par le Plaguebringer Goliath (WikiLoot) : une boule de
+    /// Wiki: Metal Ball.txt — fléau inventé par le wiki, lâché par le Plaguebringer Goliath (WikiLoot) : une boule de
     /// nanométal pesante, retenue par une chaîne, qui suit les mouvements du joueur (Samson's Chains de The Binding of
     /// Isaac, Trivia) ; immobile, elle finit sous le joueur. Plague 3 s. Valeurs du wiki : 162 dégâts, recul 6, use 25,
     /// vélocité 3, rareté 8, vente 6 or. [choix] Boule maintenue tant que le bouton est tenu ; chaîne de 160 px ; pendule

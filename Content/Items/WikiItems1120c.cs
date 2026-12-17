@@ -17,7 +17,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Ammo
 {
     /// <summary>
-    /// Wiki : Miracle Coin.txt — pièce qui vaut 100 Klepticoins ; seulement munition de The Ones Striker (9999 dégâts,
+    /// Wiki: Miracle Coin.txt — pièce qui vaut 100 Klepticoins ; seulement munition de The Ones Striker (9999 dégâts,
     /// 14 pièces) ; aucun marchand ne l'accepte. [technique] Valeur au maximum du jeu.
     /// </summary>
     public class MiracleCoin : ModItem
@@ -40,7 +40,7 @@ namespace CalamityFandom.Content.Items.Ammo
 namespace CalamityFandom.Content.Items.Weapons.Magic
 {
     /// <summary>
-    /// Wiki : Salt Booklet.txt — livre : un cube de sel qui va un peu tout droit, retombe, disparaît au contact d'un bloc ou
+    /// Wiki: Salt Booklet.txt — livre : un cube de sel qui va un peu tout droit, retombe, disparaît au contact d'un bloc ou
     /// d'un ennemi ; trouvé en passant du Sulphurous Sand à l'Extractinator. [choix] 1 chance sur 50 par sable.
     /// </summary>
     public class SaltBooklet : ModItem
@@ -68,7 +68,7 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
     }
 
     /// <summary>
-    /// Wiki : Salt Water Bolt.txt — Water Bolt abîmée : boule d'eau salée qui retombe au bout de 2 s et ne rebondit pas,
+    /// Wiki: Salt Water Bolt.txt — Water Bolt abîmée : boule d'eau salée qui retombe au bout de 2 s et ne rebondit pas,
     /// Electrified 1 s.
     /// </summary>
     public class SaltWaterBolt : ModItem
@@ -116,7 +116,7 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
 namespace CalamityFandom.Content.Items.Weapons.Rogue
 {
     /// <summary>
-    /// Wiki : Demon Core.txt — arme de spy consommable : un cœur sombre qui inflige Shadowflame (3 s) à tout ennemi à moins de
+    /// Wiki: Demon Core.txt — arme de spy consommable : un cœur sombre qui inflige Shadowflame (3 s) à tout ennemi à moins de
     /// 4 blocs ; frappe furtive : le cœur laisse un nuage de gaz qui inflige aussi Shadowflame.
     /// [choix] Le cœur traverse 2 ennemis et vit 2 s ; aura toutes les 10 images ; nuage de 3 s.
     /// </summary>
@@ -161,7 +161,7 @@ namespace CalamityFandom.Content.Items.Weapons.Rogue
 namespace CalamityFandom.Content.Items.Tools
 {
     /// <summary>
-    /// Wiki : World Breaker.txt — pioche 280 % et hache 185 %, +3 de portée ; clic droit : une lente boule « Armageddon »
+    /// Wiki: World Breaker.txt — pioche 280 % et hache 185 %, +3 de portée ; clic droit : une lente boule « Armageddon »
     /// qui traverse les blocs en ralentissant jusqu'à s'arrêter et casse aussitôt tout bloc qu'elle touche.
     /// [choix] « Tout bloc » = ce qu'une pioche peut casser (pas les meubles, coffres, ni ce que le jeu protège) ; la boule
     /// vit 5 s.

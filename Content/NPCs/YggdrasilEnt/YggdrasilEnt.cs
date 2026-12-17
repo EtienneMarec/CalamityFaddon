@@ -18,7 +18,7 @@ using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 namespace CalamityFandom.Content.NPCs.YggdrasilEnt
 {
     /// <summary>
-    /// Wiki : Yggdrasil Ent.txt — 38 000 / 76 000 PV, 20 défense, 10 % de DR, 180 dégâts de contact, Holy Flames 2 s,
+    /// Wiki: Yggdrasil Ent.txt — 38 000 / 76 000 PV, 20 défense, 10 % de DR, 180 dégâts de contact, Holy Flames 2 s,
     /// immunisé à Confused, Poisoned et Holy Flames. Immobile ; il attaque quand on le frappe ou si le joueur a une Bloody
     /// Vein équipée : de longues épines (racines, 120 / 240) arrivent de directions au hasard hors de l'écran vers le
     /// joueur. Sous 50 % de vie, il appelle trois Crackling. Lâche la Profaned Shard (WikiLoot).

@@ -1,4 +1,4 @@
-// Adapté de Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
+// Adapted from Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
 // SPDX-FileCopyrightText: Azafure, LLC
 // SPDX-FileCopyrightText: 2026 Etienne Marec (adaptation)
 // SPDX-License-Identifier: LicenseRef-Calamity
@@ -14,7 +14,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Rogue
 {
     /// <summary>
-    /// Wiki : Sandslasher.txt — grand shuriken de sable sans gravité qui accélère à l'horizontale et frappe de plus en plus
+    /// Wiki: Sandslasher.txt — grand shuriken de sable sans gravité qui accélère à l'horizontale et frappe de plus en plus
     /// fort ; attaque furtive : sème des nuages de sable (DuststormCloud de Calamity, 40 % des dégâts). Retiré de Calamity
     /// après 2.0.1.005. Valeurs du wiki : use 19, rareté 7, vente 12 or ; recette et éléments par les données du wiki.
     /// </summary>

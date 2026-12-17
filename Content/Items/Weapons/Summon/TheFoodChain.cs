@@ -9,7 +9,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Weapons.Summon
 {
     /// <summary>
-    /// Wiki : The Food Chain.txt — fouet lâché par les Colossal Squids : frapper un ennemi donne Well Fed 10 s au joueur.
+    /// Wiki: The Food Chain.txt — fouet lâché par les Colossal Squids : frapper un ennemi donne Well Fed 10 s au joueur.
     /// Le fouet fait de la nourriture (« raw squid rings ») : planche des segments provisoire (docs/SPRITES.md).
     /// </summary>
     public class TheFoodChain : ModItem

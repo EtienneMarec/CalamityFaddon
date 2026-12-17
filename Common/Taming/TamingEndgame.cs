@@ -12,15 +12,15 @@ using Fight = CalamityFandom.Common.Taming.TamingSystem.Fight;
 namespace CalamityFandom.Common.Taming
 {
     /// <summary>
-    /// Supreme Calamitas (page Taming : « Tame all previous bosses, and then press alt-f4 once Calamitas is at 5% HP »).
-    /// [validé 31/10] Si tous les autres boss apprivoisables sont apprivoisés dans ce monde, sa vie baisse d'elle-même tant
-    /// qu'on ne la touche pas, jusqu'à 5 %. Quitter le jeu à ce moment (alt-f4, ou Save &amp; Exit) l'apprivoise : au
-    /// chargement suivant du monde, elle apparaît et est apprivoisée aussitôt (butin, Brimstone Witch).
-    /// Le « quitter » est noté dans un fichier à part, écrit dès les 5 % et effacé si le combat finit autrement.
+    /// Supreme Calamitas (Taming page: "Tame all previous bosses, and then press alt-f4 once Calamitas is at 5% HP").
+    /// [validé 31/10] If every other tamable boss is tamed in this world, her life drops by itself as long as
+    /// she is not hit, down to 5%. Quitting the game at that moment (alt-f4, or Save &amp; Exit) tames her: on
+    /// the next load of the world, she appears and is tamed at once (loot, Brimstone Witch).
+    /// The "quit" is recorded in a separate file, written as soon as 5% is reached and deleted if the fight ends otherwise.
     /// </summary>
     public class SupremeCalamitasQuit : ModSystem
     {
-        /// <summary>[choix] De 100 % à 5 % en 5 minutes.</summary>
+        /// <summary>[choix] From 100% to 5% in 5 minutes.</summary>
         public const int DrainTicks = 5 * 60 * 60;
         public const float Floor = 0.05f;
         private static bool pending;
@@ -79,7 +79,7 @@ namespace CalamityFandom.Common.Taming
             }
         }
 
-        /// <summary>Appelé à chaque tick du combat (serveur ou solo).</summary>
+        /// <summary>Called on each tick of the fight (server or single player).</summary>
         public static void Tick(Fight f, NPC scal)
         {
             if (!TamingSystem.AllOthersTamed())
@@ -87,12 +87,12 @@ namespace CalamityFandom.Common.Taming
             int floor = (int)(scal.lifeMax * Floor);
             if (scal.life > floor)
             {
-                // Perte fractionnaire cumulée dans f.A
+                // Fractional loss accumulated in f.A
                 f.A += scal.lifeMax * (1f - Floor) / DrainTicks;
                 int loss = (int)f.A;
                 f.A -= loss;
                 scal.life = Math.Max(floor, scal.life - loss);
-                // Ce n'est pas le joueur qui la blesse
+                // It is not the player who hurts her
                 f.LastLife[scal.whoAmI] = scal.life;
                 if (Main.netMode == NetmodeID.Server && Main.GameUpdateCount % 30 == 0)
                     scal.netUpdate = true;
@@ -112,8 +112,8 @@ namespace CalamityFandom.Common.Taming
     }
 
     /// <summary>
-    /// The Fabricational Quartet (Exo Mechs) : « File Draedons Taxes ». [validé 31/10] Pendant le combat seulement, le Tax
-    /// Collector a un second bouton qui fait payer 1 platine : les impôts de Draedon sont déclarés, les mechs apprivoisés.
+    /// The Fabricational Quartet (Exo Mechs): "File Draedons Taxes". [validé 31/10] During the fight only, the Tax
+    /// Collector has a second button that charges 1 platinum: Draedon's taxes are filed, the mechs tamed.
     /// </summary>
     public class TamingTaxCollector : GlobalNPC
     {
@@ -123,14 +123,14 @@ namespace CalamityFandom.Common.Taming
 
         public override bool AppliesToEntity(NPC entity, bool lateInstantiation) => entity.type == NPCID.TaxCollector;
 
-        /// <summary>Un Exo Mech apprivoisable se bat (vu du client : la liste des boss tués est synchronisée).</summary>
+        /// <summary>A tamable Exo Mech is fighting (seen from the client: the list of defeated bosses is synchronized).</summary>
         private static bool FightOn()
         {
             var e = TamingSystem.Get(Key);
             return e != null && !TamingSystem.Untamable.Contains(Key) && TamingSystem.FindMain(e) != null;
         }
 
-        /// <summary>Second bouton (TamingChatButtons) : seulement pendant le combat.</summary>
+        /// <summary>Second button (TamingChatButtons): only during the fight.</summary>
         public static string SecondButton() => FightOn() ? Language.GetTextValue("Mods.CalamityFandom.Taming.Taxes.Button") : null;
 
         public override void GetChat(NPC npc, ref string chat)
@@ -144,7 +144,7 @@ namespace CalamityFandom.Common.Taming
             if (firstButton || !FightOn())
                 return true;
             var player = Main.LocalPlayer;
-            // [validé 31/10] Calamity++ : une taxe par Exo Mech (3), la suivante au moins 60 s après
+            // [validé 31/10] Calamity++: one tax per Exo Mech (3), the next one at least 60 s later
             if (lastPaid != 0 && Main.GameUpdateCount - lastPaid < TamingSystem.TaxGap * 60)
             {
                 Main.npcChatText = Language.GetTextValue("Mods.CalamityFandom.Taming.Taxes.Wait",

@@ -18,7 +18,7 @@ using EvercoldBuff = CalamityFandom.Content.Buffs.Evercold;
 namespace CalamityFandom.Content.NPCs.SkyAbyss
 {
     /// <summary>
-    /// Wiki : Esserwyrm.txt — superboss-ver de la couche haute du Sky Abyss. Apparaît près des carrés 8 × 8 d'Esseric Ore,
+    /// Wiki: Esserwyrm.txt — superboss-ver de la couche haute du Sky Abyss. Apparaît près des carrés 8 × 8 d'Esseric Ore,
     /// en fait deux fois le tour, puis chasse les créatures du Sky Abyss (cycle : tour du carré, pause de 5 s, ruée, tour
     /// d'une cible, retour au carré, 10 s d'attente) sans toucher le joueur tant qu'il ne l'a pas frappé ; les sbires ne le
     /// visent pas. Frappé : il finit son cycle, puis le combat commence (barre de vie). Phase 1 : poursuite lente avec du feu

@@ -20,7 +20,7 @@ using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 namespace CalamityFandom.Content.NPCs.Clamitas
 {
     /// <summary>
-    /// Wiki : Clamitas.txt — 5 000 / 10 000 PV (30 000 / 60 000 en Hardmode), contact 70 (120 en Hardmode, +20 % par
+    /// Wiki: Clamitas.txt — 5 000 / 10 000 PV (30 000 / 60 000 en Hardmode), contact 70 (120 en Hardmode, +20 % par
     /// difficulté), projectiles 80 / 120 / 160 / 200, défense 9 999 fermé, 15 ouvert (40 en Hardmode), 35 % de DR, 5 or
     /// (20 or en Hardmode). Passif et fermé ; au 5e coup, il s'ouvre, devient agressif et donne au joueur le debuff Clamity
     /// (celui de Calamity : les Clams deviennent agressifs) tant qu'il vit. Toutes les 4 s : téléportation au-dessus du

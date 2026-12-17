@@ -6,7 +6,7 @@ using Terraria.ModLoader;
 
 namespace CalamityFandom.Content.Projectiles.Melee
 {
-    /// <summary>Wiki : « Stratus Star » (projectile de la Zweihandromeda). Tombe du ciel et inflige Moon Burnt.</summary>
+    /// <summary>Wiki: « Stratus Star » (projectile de la Zweihandromeda). Tombe du ciel et inflige Moon Burnt.</summary>
     public class StratusStar : ModProjectile
     {
         public override void SetDefaults()

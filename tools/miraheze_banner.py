@@ -3,7 +3,7 @@
 Les pages portent un bandeau sans paramètre ; Module:Faddon status lit Module:Faddon status/data, écrit ici :
 changer un statut, une note de test ou une différence avec le Fandom ne réécrit que ce module.
 
-- partial_pages : classe du mod dont le commentaire « Wiki : Page.txt » porte un TODO dans le même bloc ;
+- partial_pages : classe du mod dont le commentaire « Wiki: Page.txt » porte un TODO dans le même bloc ;
 - untested_pages : titre cité dans docs/TESTS.md (qui ne garde que ce qui reste à tester en jeu) ;
 - changed_parts : parties d'une page de wiki/ qui diffèrent de la page d'origine du Fandom.
 """
@@ -156,7 +156,7 @@ def changed_parts(old, new):
 
 
 def partial_pages(by_file):
-    """Titres des pages dont la classe porte un TODO dans le bloc de commentaire de son « Wiki : Page.txt »."""
+    """Titres des pages dont la classe porte un TODO dans le bloc de commentaire de son « Wiki: Page.txt »."""
     out = set()
     paths = glob.glob(os.path.join(ROOT, "Content", "**", "*.cs"), recursive=True) + \
         glob.glob(os.path.join(ROOT, "Common", "**", "*.cs"), recursive=True)

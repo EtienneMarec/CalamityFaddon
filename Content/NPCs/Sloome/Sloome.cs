@@ -15,7 +15,7 @@ using Terraria.Utilities;
 namespace CalamityFandom.Content.NPCs.Sloome
 {
     /// <summary>
-    /// Wiki : Sloome.txt — PNJ de Godseeker Mode (10 000 PV, 10 000 de défense), toujours nommé Bloop ; arrive après Exodygen
+    /// Wiki: Sloome.txt — PNJ de Godseeker Mode (10 000 PV, 10 000 de défense), toujours nommé Bloop ; arrive après Exodygen
     /// (Exodygen « turns into the Sloome » à sa mort : il apparaît là où le boss est mort). Se défend avec une boule de sloome.
     /// Boutique de la page (Infinity Egg, Exodygen Music Box, Sloome Plush et Sloome Painting n'ont pas de page : sautés).
     /// [choix] Feuille d'animation faite de l'image unique du wiki ; boules de 200 dégâts ; répliques rares 10 fois moins
@@ -196,7 +196,7 @@ namespace CalamityFandom.Content.NPCs.Sloome
     }
 
     /// <summary>
-    /// Wiki : Sloome Totem.txt — vêtement : dans un emplacement d'apparence, le joueur prend l'apparence du Sloome (image
+    /// Wiki: Sloome Totem.txt — vêtement : dans un emplacement d'apparence, le joueur prend l'apparence du Sloome (image
     /// « Sloome Vanity » du wiki). [technique] Le joueur n'est plus dessiné ; seule l'image l'est, tournée vers où il regarde.
     /// </summary>
     public class SloomeTotem : ModItem

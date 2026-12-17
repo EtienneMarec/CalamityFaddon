@@ -1,4 +1,4 @@
-// Adapté de Calamity Mod (objets retirés avant 2.0.1.005), © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
+// Adapted from Calamity Mod (items removed before 2.0.1.005), © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
 // SPDX-FileCopyrightText: Azafure, LLC
 // SPDX-FileCopyrightText: 2026 Etienne Marec (adaptation)
 // SPDX-License-Identifier: LicenseRef-Calamity
@@ -9,7 +9,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Placeables.Walls
 {
     /// <summary>
-    /// Wiki : Dungeon Wall Unsafe.txt — 9 murs de Donjon « dangereux » (brique, dalle, carrelage ; bleu, vert, rose),
+    /// Wiki: Dungeon Wall Unsafe.txt — 9 murs de Donjon « dangereux » (brique, dalle, carrelage ; bleu, vert, rose),
     /// vendus par le Clothier 10 pièces de cuivre. Ils posent le mur naturel du Donjon (mêmes ID) : les ennemis du Donjon
     /// y apparaissent. Cassés, ils rendent le mur normal (comportement de Terraria, comme le dit la page).
     /// [technique] Icônes : celles des murs normaux de Terraria (le wiki montre les mêmes images).

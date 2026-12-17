@@ -17,7 +17,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Weapons.Rogue
 {
     /// <summary>
-    /// Wiki : Digital Cheese Spear.txt — javelot très rapide ; à l'impact, 12 mini-lances en barrage (65 %) ; frappe furtive :
+    /// Wiki: Digital Cheese Spear.txt — javelot très rapide ; à l'impact, 12 mini-lances en barrage (65 %) ; frappe furtive :
     /// en plus, 12 lances identiques très chercheuses, qui appellent chacune 6 mini-lances de plus (56 %). [choix] Mini-lances
     /// depuis 600 px autour de l'ennemi.
     /// </summary>
@@ -52,7 +52,7 @@ namespace CalamityFandom.Content.Items.Weapons.Rogue
     }
 
     /// <summary>
-    /// Wiki : Exodimus.txt — 5 dagues en éventail qui percent à l'infini ; après 0,5 s elles foncent vers les ennemis (ou le
+    /// Wiki: Exodimus.txt — 5 dagues en éventail qui percent à l'infini ; après 0,5 s elles foncent vers les ennemis (ou le
     /// curseur) et s'y plantent (dégâts continus, 20 au plus par ennemi) ; au bout de 10 s, chacune explose en croix de
     /// lasers (4) ; frappe furtive : étoile de 8 lasers. Amélioration du Seraphim. [choix] Vulnerability Hex (après Supreme
     /// Calamitas) non fait ; un coup toutes les 20 images plantée ; lasers à 50 %.
@@ -95,7 +95,7 @@ namespace CalamityFandom.Content.Items.Weapons.Rogue
 namespace CalamityFandom.Content.Items.Weapons.Ranged
 {
     /// <summary>
-    /// Wiki : Endentant Bow.txt — la flèche qui touche fait venir 3 flèches de derrière l'ennemi, qui en font venir 3 autres
+    /// Wiki: Endentant Bow.txt — la flèche qui touche fait venir 3 flèches de derrière l'ennemi, qui en font venir 3 autres
     /// en touchant, etc., jusqu'à ce qu'aucune ne touche ; les copies disparaissent au tir suivant. [choix] 4 générations au plus.
     /// </summary>
     public class EndentantBow : ModItem
@@ -133,7 +133,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
     }
 
     /// <summary>
-    /// Wiki : Dethermination.txt — fléchette extrêmement rapide (recul énorme) qui laisse des entailles sur son chemin (200 %,
+    /// Wiki: Dethermination.txt — fléchette extrêmement rapide (recul énorme) qui laisse des entailles sur son chemin (200 %,
     /// à travers les blocs, 5 s). [choix] Une entaille toutes les 8 images de vol.
     /// </summary>
     public class Dethermination : ModItem
@@ -167,7 +167,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
 namespace CalamityFandom.Content.Items.Weapons.Magic
 {
     /// <summary>
-    /// Wiki : Clamor Noxus.txt — 3 projectiles tombent du ciel : des étoiles (25 %, Moon Burnt) qui se plantent 2 s puis
+    /// Wiki: Clamor Noxus.txt — 3 projectiles tombent du ciel : des étoiles (25 %, Moon Burnt) qui se plantent 2 s puis
     /// explosent (135 %), ou des Noxlings qui foncent sur les ennemis puis explosent en traits d'énergie Exo et un trou noir
     /// qui attire. Amélioration de la Clamor Noctus. [choix] Une chance sur deux ; Noxling : 4 traits à 50 %, trou noir de 2 s.
     /// </summary>
@@ -217,7 +217,7 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
 namespace CalamityFandom.Content.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki : Lunatic Beats.txt — boomerang qui perce 10 fois avant de revenir ; en vol, il fait naître des pouvoirs célestes
+    /// Wiki: Lunatic Beats.txt — boomerang qui perce 10 fois avant de revenir ; en vol, il fait naître des pouvoirs célestes
     /// (boules de feu solaires chercheuses qui explosent, portails Vortex qui tirent des éclairs, 3 nébuleuses, lumières
     /// Stardust qui tombent sur les ennemis touchés) ; plus de dégâts au retour. [choix] Un pouvoir au hasard toutes les 12
     /// images (40 %) ; x1,5 au retour ; projectiles vanilla des armes lunaires.

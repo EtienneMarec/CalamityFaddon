@@ -82,7 +82,7 @@ Tester les trois couches : `python tools/selftest.py --mode all`. Référence «
    - `official` / `renamed` → modifier l'objet existant depuis `Common/` (GlobalItem/GlobalNPC, recettes,
      localisation), **jamais** en recopiant la classe de Calamity.
    - `group` → page qui regroupe plusieurs objets officiels (Beds, armures) : traiter chaque objet.
-5. Mettre `/// Wiki : <Fichier>.txt` dans le commentaire de la classe : c'est ce qui coche la page dans les rapports.
+5. Mettre `/// Wiki: <Fichier>.txt` dans le commentaire de la classe : c'est ce qui coche la page dans les rapports.
 6. Relancer `wiki_index.py`, puis `dotnet build` (pour vérifier la compilation C# : l'erreur TML003 quand le jeu est
    ouvert est normale, l'utilisateur fait lui-même ses Build + Reload).
 7. Ajouter les vérifications à faire en jeu dans `docs/TESTS.md`, dans la section de la passe en cours. `TESTS.md` ne
@@ -117,7 +117,7 @@ Calamity++ diffèrent : `{{mode|valeur Full Fandom|valeur Calamity++}}` (`docs/W
 - **Licences** : notre code est en GPL v3 ou ultérieure ; tout code repris garde sa licence dans un en-tête SPDX
   (`.claude/rules/code-cs.md`). **Jamais de code de CalRemix ni de Wrath of the Gods** (sans licence).
 - Namespace racine `CalamityFandom`, sous-dossiers `Content/` (nouveau contenu) et `Common/` (systèmes, Global*,
-  modifications de Calamity). Commentaires en français, identifiants en anglais (nom de la page sans espaces).
+  modifications de Calamity). Commentaires et identifiants en anglais (nom de la page sans espaces).
 - Localisation dans `Localization/en-US/` ; le nom affiché = titre exact de la page du wiki.
 
 ## Glossaire Fandom → Calamity

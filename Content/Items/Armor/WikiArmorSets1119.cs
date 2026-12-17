@@ -67,7 +67,7 @@ namespace CalamityFandom.Content.Items.Armor
     // ------------------------------------------------------------------ Twisted Netherite
 
     /// <summary>
-    /// Wiki : Twisted Netherite armor.txt — 4 pièces (la 4e, des bottes, se porte en accessoire) : +50 % de dégâts et +12,5 %
+    /// Wiki: Twisted Netherite armor.txt — 4 pièces (la 4e, des bottes, se porte en accessoire) : +50 % de dégâts et +12,5 %
     /// de réduction des dégâts chacune ; bottes +2 % de vitesse. Ensemble complet : toutes les attaques infligent Wither 10 s.
     /// « Les objets lâchés ne disparaissent plus » : la page dit que ça ne marche pas (bug) : non fait.
     /// </summary>
@@ -142,7 +142,7 @@ namespace CalamityFandom.Content.Items.Armor
     // ------------------------------------------------------------------ Elderstone
 
     /// <summary>
-    /// Wiki : Elderstone Armor.txt — ensemble multiclasse en pierre : Headplate 60 défense, +60 % de dégâts, -40 % de vitesse ;
+    /// Wiki: Elderstone Armor.txt — ensemble multiclasse en pierre : Headplate 60 défense, +60 % de dégâts, -40 % de vitesse ;
     /// Chestplate 80, +20 %, -40 %, immunité au recul ; Legplate 60, +20 %, +30 % de vitesse. Ensemble : un clone de l'œil de
     /// Xeroc combat pour le joueur. [choix] L'œil (sans emplacement de sbire) tire un rayon (1000 dégâts d'invocation) toutes
     /// les 40 images sur l'ennemi le plus proche.
@@ -205,7 +205,7 @@ namespace CalamityFandom.Content.Items.Armor
     // ------------------------------------------------------------------ Frozen
 
     /// <summary>
-    /// Wiki : Frozen Armor.txt — ensemble de mêlée : Visor 60 défense, +60 % de vitesse de mêlée, +25 PV max ; Chestplate 65,
+    /// Wiki: Frozen Armor.txt — ensemble de mêlée : Visor 60 défense, +60 % de vitesse de mêlée, +25 PV max ; Chestplate 65,
     /// +20 % de taille en vraie mêlée, Frostburn sur les coups, les ennemis vous visent plus, +25 PV ; Greaves 75, immunité aux
     /// debuffs de froid, +25 PV. Ensemble : touche de bonus d'armure (celle de Calamity) : bouclier de glace qui pare ; parer
     /// un ennemi : 100 dégâts de mêlée et 1 s d'invulnérabilité ; parer un projectile : dégâts divisés par deux ; ne rien
@@ -282,7 +282,7 @@ namespace CalamityFandom.Content.Items.Armor
 
     // ------------------------------------------------------------------ Vanité
 
-    /// <summary>Wiki : Archangel set.txt — tenue de vanité (Helm, Chestplate, Greaves), « No value ».</summary>
+    /// <summary>Wiki: Archangel set.txt — tenue de vanité (Helm, Chestplate, Greaves), « No value ».</summary>
     public abstract class ArchangelPiece : StandInArmor
     {
         protected override int Defense => 0;
@@ -310,7 +310,7 @@ namespace CalamityFandom.Content.Items.Armor
     }
 
     /// <summary>
-    /// Wiki : Catarachedrae Vanity Outfit.txt — tenue de vanité (Headset 1 or, Dress 1 or, Boots 9 or).
+    /// Wiki: Catarachedrae Vanity Outfit.txt — tenue de vanité (Headset 1 or, Dress 1 or, Boots 9 or).
     /// [technique] « Fabricable seulement en Revengeance » : les recettes du wiki n'ont pas de condition, non fait.
     /// </summary>
     public abstract class CatarachedraePiece : StandInArmor

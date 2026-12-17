@@ -10,7 +10,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Armor.Vanity
 {
     /// <summary>
-    /// Wiki : Blank Stare.txt — casque de vanité post-Moon Lord lâché par le Tall Man (5 %, WikiLoot) : remplace le visage
+    /// Wiki: Blank Stare.txt — casque de vanité post-Moon Lord lâché par le Tall Man (5 %, WikiLoot) : remplace le visage
     /// et les cheveux du joueur par une tête chauve sans traits. Rareté 14, 32 or.
     /// [technique] Le casque n'a pas d'image : on cache la tête, les yeux et les cheveux, et un calque redessine la peau de
     /// la tête de Terraria (sans les yeux) à la couleur de peau du joueur.

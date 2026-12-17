@@ -27,7 +27,7 @@ namespace CalamityFandom.Content.Items.Scrolls
     }
 
     /// <summary>
-    /// Wiki : Scrolls.txt — outils fabriqués à la Scroll Press (Blank Scroll + objet de lore) : effet permanent activé ou
+    /// Wiki: Scrolls.txt — outils fabriqués à la Scroll Press (Blank Scroll + objet de lore) : effet permanent activé ou
     /// coupé à l'usage ; deux au plus à la fois (indicateurs près de la barre de vie). À deux, les effets positifs valent
     /// 85 % et les négatifs 130 % (valeurs entre crochets de la page). Les 8 parchemins « WIP » de la page n'ont pas encore
     /// d'effet (propositions dans docs/OBJETS_CITES.md, section 5). Choix : docs/decisions.md, « Parchemins ».

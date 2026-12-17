@@ -8,7 +8,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Weapons.Magic
 {
     /// <summary>
-    /// Wiki : Toxic Wisdom.txt — tome inventé par le wiki, lâché par le Plaguebringer Goliath (WikiLoot) : tire des
+    /// Wiki: Toxic Wisdom.txt — tome inventé par le wiki, lâché par le Plaguebringer Goliath (WikiLoot) : tire des
     /// hiéroglyphes empoisonnés et des volutes de Pigron qui infligent la Plague 5 s. Valeurs du wiki : 64 dégâts, recul
     /// 5,5, mana 18, vitesse 15, vélocité 5,5, rareté 8, vente 16 or. [choix] Les deux tirs alternent : hiéroglyphe vert
     /// qui file droit, volute rose qui ondule ; ni l'un ni l'autre n'a d'image sur le wiki (poussière).

@@ -27,7 +27,7 @@ using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 namespace CalamityFandom.Content.NPCs.Xeroc
 {
     /// <summary>
-    /// Wiki : The Fallen Ascended Master_ Xeroc.txt — superboss (Godseeker Mode) invoqué par la Terminus la nuit avec un
+    /// Wiki: The Fallen Ascended Master_ Xeroc.txt — superboss (Godseeker Mode) invoqué par la Terminus la nuit avec un
     /// Chalice dans la barre. Arène : cercle de flammes de 120 cases (en sortir fait très mal), vol infini. Phase 1 : un
     /// Binding Wisp ; ruées, téléportations, coups de Guan Dao et Shadowspec Slashes, puis 25 Angry Spirits (95 % de
     /// réduction des dégâts tant qu'ils vivent). Phase 2 (67 %) : deuxième Wisp ; ruée en croix qui sème des Shadowspec
@@ -1393,7 +1393,7 @@ namespace CalamityFandom.Content.NPCs.Xeroc
     }
 
     /// <summary>
-    /// Wiki : Infinity Orb.txt — « Orb of Infinity » (texte de la page) : accessoire dont personne ne connaît l'effet. Il dégage parfois une
+    /// Wiki: Infinity Orb.txt — « Orb of Infinity » (texte de la page) : accessoire dont personne ne connaît l'effet. Il dégage parfois une
     /// aura indéfinissable ; pendant un combat de boss, le boss s'arrête parfois un instant ou laisse échapper un rire.
     /// Butin de Xeroc (Expert, 10 %). Sprite provisoire : l'œil de Xeroc réduit (docs/SPRITES.md).
     /// </summary>

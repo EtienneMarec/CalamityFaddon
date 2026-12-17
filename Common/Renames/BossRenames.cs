@@ -1,8 +1,8 @@
-// Boss officiels de Calamity que le wiki a renommés (03/12) : seul le nom change (tools/glossary.json -> nameOnly,
-// appliqué par tools/gen_localization.py). Ce fichier ne contient pas de code : il relie les pages aux rapports.
+// Official Calamity bosses renamed by the wiki (03/12): only the name changes (tools/glossary.json -> nameOnly,
+// applied by tools/gen_localization.py). This file contains no code: it links the pages to the reports.
 //
-// Wiki : The Magnificent Lightning Avian.txt — la Dragonfolly de Calamity (« The Dragonfolly » redirige vers cette page) ;
-// masque, trophée, relique et lore gardent le nom « Dragonfolly » (leurs pages).
+// Wiki: The Magnificent Lightning Avian.txt — Calamity's Dragonfolly ("The Dragonfolly" redirects to this page);
+// mask, trophy, relic and lore keep the name "Dragonfolly" (their pages).
 //
-// Wiki : Profaned Guardians.txt — page de groupe des trois Profaned Guardians de Calamity (déjà dans le jeu ; butin de la
-// page par WikiLoot).
+// Wiki: Profaned Guardians.txt — group page of Calamity's three Profaned Guardians (already in the game; the
+// page's loot through WikiLoot).

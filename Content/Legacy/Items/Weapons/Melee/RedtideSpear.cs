@@ -1,4 +1,4 @@
-// Adapté de Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
+// Adapted from Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
 // SPDX-FileCopyrightText: Azafure, LLC
 // SPDX-FileCopyrightText: 2026 Etienne Marec (adaptation)
 // SPDX-License-Identifier: LicenseRef-Calamity
@@ -19,7 +19,7 @@ using static CalamityMod.CalamityUtils;
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki : Redtide Spear.txt — lance pré-Hardmode retirée de Calamity après 2.0.1.005 : estoc normal ; en courant dans la
+    /// Wiki: Redtide Spear.txt — lance pré-Hardmode retirée de Calamity après 2.0.1.005 : estoc normal ; en courant dans la
     /// direction visée, le joueur tient la lance devant lui (recul +35 %) ; en relâchant, coup vers le haut qui projette les
     /// ennemis, jusqu'à 50 dégâts de plus à leur chute ; Poisoned 3 s. Valeurs du wiki (33 dégâts, vente 40 argent).
     /// [choix] Recette de 2.0.1.005 (4 Sea Remains, enclume) : le registre du wiki n'en a pas.

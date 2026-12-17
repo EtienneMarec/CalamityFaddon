@@ -19,7 +19,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Weapons.Lot1201
 {
     /// <summary>
-    /// Wiki : Severed Eye_exe.txt — fléau : en tournant, l'œil crache des jets de sang (50 % des dégâts) ; lancé, l'œil se
+    /// Wiki: Severed Eye_exe.txt — fléau : en tournant, l'œil crache des jets de sang (50 % des dégâts) ; lancé, l'œil se
     /// détache : il traverse les ennemis, rebondit sur les blocs et crache ses jets sur les ennemis proches un moment
     /// (85 % des dégâts de base). [choix] Jet toutes les 20 images vers l'ennemi le plus proche (500 px) ; œil détaché 4 s.
     /// </summary>
@@ -164,7 +164,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1201
     }
 
     /// <summary>
-    /// Wiki : Fina_s Gun.txt — tire 3 à 5 balles bien parallèles très vite (comme le P90) pour une seule munition ; 25 % de
+    /// Wiki: Fina_s Gun.txt — tire 3 à 5 balles bien parallèles très vite (comme le P90) pour une seule munition ; 25 % de
     /// chances de ne pas consommer de munition. [choix] Balles espacées de 6 px.
     /// </summary>
     public class FinasGun : ModItem
@@ -205,7 +205,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1201
     }
 
     /// <summary>
-    /// Wiki : Pandora_s Chest.txt — 4 places de sbire, un seul : un coffre ouvert au-dessus du joueur crache des apparitions
+    /// Wiki: Pandora_s Chest.txt — 4 places de sbire, un seul : un coffre ouvert au-dessus du joueur crache des apparitions
     /// maudites sur les ennemis proches ; une chance sur 400 d'un oiseau bleu qui soigne de 10 % de la vie maximale.
     /// Poupées : Whispering Death 2 s ; mains : Exo Freeze et Frostburn 1 s ; sauterelles : Plague et Venom 3 s ; fantômes :
     /// Cursed Inferno, Shadowflame et Temporal Sadness 5 s. [choix] Une apparition toutes les 20 images, à 25 blocs ;

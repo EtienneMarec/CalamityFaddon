@@ -16,7 +16,7 @@ using Terraria.ModLoader.IO;
 namespace CalamityFandom.Content.NPCs.Sigmund
 {
     /// <summary>
-    /// Wiki : Sigmund.txt — boss d'après la Moon Lord, appelé par le Kos Fragment dans l'Underworld : marche vers le joueur
+    /// Wiki: Sigmund.txt — boss d'après la Moon Lord, appelé par le Kos Fragment dans l'Underworld : marche vers le joueur
     /// (contact, Whispering Death 7 s) et saute pour l'atteindre. 297 000 / 475 200 / 570 240 PV, 60 défense ; immunisé à
     /// Confused, Pearl Aura et Whispering Death ; Steel Kunai : 90 % des dégâts. Butin de la page (WikiLoot).
     /// [choix] 150 dégâts de contact (pas dans la page), vitesse 6 ; Death = valeur Revengeance. Image fixe du wiki.

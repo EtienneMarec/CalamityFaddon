@@ -48,7 +48,7 @@ namespace CalamityFandom.Content.NPCs.Lot1203
     }
 
     /// <summary>
-    /// Wiki : Dragon.txt — ennemi de la surface avant le Hardmode : 100 / 400 PV, 0 défense, 20 / 30 dégâts (Cold),
+    /// Wiki: Dragon.txt — ennemi de la surface avant le Hardmode : 100 / 400 PV, 0 défense, 20 / 30 dégâts (Cold),
     /// immunisé à Kami Flu ; marche vers le joueur à travers les blocs ; sert surtout à lâcher des Auric Souls (WikiLoot).
     /// 1 argent 3 cuivre. [choix] 2 px/image ; apparition : surface, poids 0,05, jour comme nuit.
     /// </summary>
@@ -102,7 +102,7 @@ namespace CalamityFandom.Content.NPCs.Lot1203
     }
 
     /// <summary>
-    /// Wiki : Giant Skeleton.txt — Hardmode, souterrain, seulement pendant un événement rare (« A terrible chill runs up
+    /// Wiki: Giant Skeleton.txt — Hardmode, souterrain, seulement pendant un événement rare (« A terrible chill runs up
     /// your spine! ») où elles déferlent 2 à 5 min : 2000 / 4000 PV, 20 défense, 200 / 300 dégâts (Poison), immunisé à
     /// Kami Flu ; vole lentement vers le joueur à travers les blocs. Os et cuir (WikiLoot). 5 cuivre.
     /// [choix] 1,5 px/image ; pendant l'événement : apparitions x4 sous la surface, Giant Skeleton à poids 1.

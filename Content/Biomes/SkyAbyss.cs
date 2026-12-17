@@ -16,7 +16,7 @@ using Terraria.Utilities;
 namespace CalamityFandom.Content.Biomes
 {
     /// <summary>
-    /// Wiki : Sky Abyss.txt — biome d'Epilogue dans le ciel au-dessus de l'Abyss, visible après Purgatory Arbiter, Umbrus :
+    /// Wiki: Sky Abyss.txt — biome d'Epilogue dans le ciel au-dessus de l'Abyss, visible après Purgatory Arbiter, Umbrus :
     /// tous les blocs de cette partie du ciel sont détruits, elle se remplit d'eau, bordée de Skylac Sand. Couche basse :
     /// structures comme la Sunken Sea, en Skylac Stone et Skylac Sand, eau bleu ciel ; couche haute : petits îlots
     /// d'Esseric Ore, eau bleu nuit. Pas d'ailes dans le biome. Souffle et lumière : comme la couche 2 de l'Abyss (bas) et la

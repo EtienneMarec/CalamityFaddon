@@ -8,7 +8,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Weapons.Ranged
 {
     /// <summary>
-    /// Wiki : Blow Pipe.txt — sarbacane inventée par le wiki, lâchée par le Plaguebringer Goliath (WikiLoot) : tire des
+    /// Wiki: Blow Pipe.txt — sarbacane inventée par le wiki, lâchée par le Plaguebringer Goliath (WikiLoot) : tire des
     /// fléchettes ou des graines (munition Dart, comme le Blowgun de vanilla), 70 % de chances de ne pas consommer de
     /// munition ; clic droit : dard de peste (Plague 10 s), vitesse doublée (28). Valeurs du wiki : 36 dégâts, recul 1,5,
     /// vélocité 10, use 14, rareté 8, vente 16 or.

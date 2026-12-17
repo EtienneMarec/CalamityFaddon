@@ -10,7 +10,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.CalamityPlus
 {
     /// <summary>
-    /// Wiki : Heaven's Crown.txt — page écrite pour le mod (butin du Heavenly Ogsculite, 10 %, sans page sur le Fandom) :
+    /// Wiki: Heaven's Crown.txt — page écrite pour le mod (butin du Heavenly Ogsculite, 10 %, sans page sur le Fandom) :
     /// Calamity++ seulement. [validé 09/12, idée de l'utilisateur] Covering « troll » de fin de jeu : en la portant, on
     /// attrape le soleil ou la lune avec le pointeur et on les déplace dans le ciel, comme dans le menu principal de
     /// Terraria ; [validé 09/12, choix A] l'heure suit (vers la droite le temps avance, vers la gauche il recule, sans

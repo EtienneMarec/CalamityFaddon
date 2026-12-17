@@ -24,7 +24,7 @@ using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 namespace CalamityFandom.Content.NPCs.Yaldxoroath
 {
     /// <summary>
-    /// Wiki : The Unimaginable Deity_ Yald_xoroath.txt — 16 000 000 / 25 666 000 / 38 666 000 / 47 666 000 PV, 6,6 % de
+    /// Wiki: The Unimaginable Deity_ Yald_xoroath.txt — 16 000 000 / 25 666 000 / 38 666 000 / 47 666 000 PV, 6,6 % de
     /// DR, immunisé à tout ; contact 380 / 500 / 620, projectiles 120 / 240 / 360, Darklight Burst 320 / 532 / 643,
     /// Archonic Deathray 600 / 700 / 1000, Phantom Rift 666 / 742 / 850, Black Hole 213 / 582 / 698 ; Abyssal Light
     /// (50 %, 1,1 s) sur les projectiles ; mur cosmique à 240 blocs : en sortir donne Total Annihilation, et 20 s dehors
@@ -1400,7 +1400,7 @@ namespace CalamityFandom.Content.NPCs.Yaldxoroath
     // ---------------------------------------------------------------------- Invocation
 
     /// <summary>
-    /// Wiki : Nameless Fish of Light.txt — « Right click to bring forth The End » : pêché dans le Hallow souterrain en
+    /// Wiki: Nameless Fish of Light.txt — « Right click to bring forth The End » : pêché dans le Hallow souterrain en
     /// Hardmode, invoque Yald'xoroath. Rareté 16, 1 or à la revente, non empilable.
     /// [choix] 1 chance sur 150 par prise dans le Hallow souterrain en Hardmode ; l'appel ne marche qu'après Xeroc (page du
     /// boss ; « Dragon God Zeratros » n'existe pas) et n'est pas consommé sinon.

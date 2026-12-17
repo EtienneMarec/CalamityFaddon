@@ -20,7 +20,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Weapons.Rogue
 {
     /// <summary>
-    /// Wiki : Bucket of Coal.txt — seau soumis à la gravité qui tourne et lance un morceau de charbon toutes les 20 images
+    /// Wiki: Bucket of Coal.txt — seau soumis à la gravité qui tourne et lance un morceau de charbon toutes les 20 images
     /// (10 % des dégâts) ; petite explosion noire au contact d'un ennemi ; frappe furtive : les morceaux grossissent (x1,05)
     /// et gagnent 1 dégât par bloc parcouru.
     /// </summary>
@@ -56,7 +56,7 @@ namespace CalamityFandom.Content.Items.Weapons.Rogue
     }
 
     /// <summary>
-    /// Wiki : Fracturing Fist.txt — poing rapide (traînée de particules, un peu de gravité) qui explose au contact d'un ennemi
+    /// Wiki: Fracturing Fist.txt — poing rapide (traînée de particules, un peu de gravité) qui explose au contact d'un ennemi
     /// ou d'un bloc en deux moitiés chercheuses (40 %) ; l'explosion ignore l'invincibilité des ennemis ; frappe furtive : le
     /// poing rebondit 4 fois entre les ennemis en lâchant des éclats de cristal (10 %) avant d'exploser.
     /// </summary>
@@ -92,7 +92,7 @@ namespace CalamityFandom.Content.Items.Weapons.Rogue
     }
 
     /// <summary>
-    /// Wiki : Contaminated Dish.txt — vieille boîte de Petri qui explose sur un ennemi ou un bloc : éclats de verre sans
+    /// Wiki: Contaminated Dish.txt — vieille boîte de Petri qui explose sur un ennemi ou un bloc : éclats de verre sans
     /// dégâts et nuages de nanorobots (65 %, invincibilité de 5 images au lieu de 10, Plague 5 s) ; frappe furtive : lancée
     /// plus fort, les éclats de verre se plantent (Bleeding 5 s). Butin du Plaguebringer Goliath.
     /// </summary>
@@ -132,7 +132,7 @@ namespace CalamityFandom.Content.Items.Weapons.Rogue
 namespace CalamityFandom.Content.Items.Weapons.Ranged
 {
     /// <summary>
-    /// Wiki : Flaming Ice Bow.txt — toutes les flèches infligent Frostburn 3 s ; le joueur perd 1 PV par image tant qu'il le
+    /// Wiki: Flaming Ice Bow.txt — toutes les flèches infligent Frostburn 3 s ; le joueur perd 1 PV par image tant qu'il le
     /// tient (ses mains touchent le feu), sans protection possible.
     /// </summary>
     public class FlamingIceBow : ModItem
@@ -192,7 +192,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
     }
 
     /// <summary>
-    /// Wiki : Baow.txt — deux flèches : l'une part de l'arc, l'autre du côté opposé du curseur, et elles se rejoignent au
+    /// Wiki: Baow.txt — deux flèches : l'une part de l'arc, l'autre du côté opposé du curseur, et elles se rejoignent au
     /// curseur (yin et yang). [choix] La seconde part du point symétrique du joueur par rapport au curseur.
     /// </summary>
     public class Baow : ModItem
@@ -232,7 +232,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
 namespace CalamityFandom.Content.Items.Ammo
 {
     /// <summary>
-    /// Wiki : 22 Hornet Round.txt — balle qui, à chaque ennemi touché, repart vers l'ennemi le plus proche, jusqu'au 22e
+    /// Wiki: 22 Hornet Round.txt — balle qui, à chaque ennemi touché, repart vers l'ennemi le plus proche, jusqu'au 22e
     /// (21 ricochets) ; sinon continue tout droit.
     /// </summary>
     public class TwentyTwoHornetRound : ModItem

@@ -15,15 +15,15 @@ using Terraria.ModLoader.IO;
 namespace CalamityFandom.Common.NPCs
 {
     /// <summary>
-    /// Wiki : Ravager.txt (Attacks, attaques régulières) — Full Fandom : Meatmetal Sans ne fait plus les sauts et piliers du
-    /// Ravager de Calamity. Il reste sur place et : fait jaillir des os du sol sous des « ! » (parfois après avoir jeté le
-    /// joueur contre un mur, le sol ou le plafond en BDSM : les os sortent de cette surface), invoque des Gaster Blasters
-    /// (toutes les 20 s, 10 s en phase 2 ; grands : 6,25 %, 50 % en phase 2), crache des Metal Cogs qui rebondissent 4 fois
-    /// (qui se divisent en deux en phase 2), tire des lasers colorés lents (bleu : touche si on bouge ; orange : si on ne
-    /// bouge pas ; bordeaux : peut-être si on bouge ; vert forêt : peut-être pas si on bouge ; marron : règles mélangées ;
-    /// phase 2 : effet tiré au hasard) ou des boules de feu (On Fire). Phase 2 : os géant qui tourne 3 fois au centre de
-    /// l'écran, téléportation toutes les 10 s, os de métal explosifs. Toutes les attaques : 1 dégât, Poisoned, et elles
-    /// passent presque à travers l'invincibilité. Choix : docs/decisions.md, « Meatmetal Sans : attaques ».
+    /// Wiki: Ravager.txt (Attacks, regular attacks) — Full Fandom: Meatmetal Sans no longer does the jumps and pillars of
+    /// Calamity's Ravager. It stays in place and: makes bones burst from the ground under "!" marks (sometimes after throwing
+    /// the player against a wall, the floor or the ceiling in BDSM: the bones come out of that surface), summons Gaster Blasters
+    /// (every 20 s, 10 s in phase 2; large ones: 6.25%, 50% in phase 2), spits Metal Cogs that bounce 4 times
+    /// (which split in two in phase 2), fires slow colored lasers (blue: hits if you move; orange: if you don't
+    /// move; burgundy: maybe if you move; forest green: maybe not if you move; brown: mixed rules;
+    /// phase 2: random effect) or fireballs (On Fire). Phase 2: giant bone that spins 3 times at the center of
+    /// the screen, teleport every 10 s, explosive metal bones. All attacks: 1 damage, Poisoned, and they
+    /// almost go through invincibility. Choices: docs/decisions.md, "Meatmetal Sans : attaques".
     /// </summary>
     public class MeatmetalSansFight : GlobalNPC
     {
@@ -42,7 +42,7 @@ namespace CalamityFandom.Common.NPCs
         {
             if (!FandomMode.IsFull)
                 return true;
-            // « Meatmetal Sans will stand in place » : plus d'IA du Ravager
+            // "Meatmetal Sans will stand in place": no more Ravager AI
             npc.noGravity = false;
             npc.noTileCollide = false;
             npc.velocity.X = 0f;
@@ -54,7 +54,7 @@ namespace CalamityFandom.Common.NPCs
                 return false;
             }
             npc.timeLeft = 1800;
-            // Phase 1.5 (discours) et trahison : plus d'attaques régulières (MeatmetalSansTalk)
+            // Phase 1.5 (speech) and betrayal: no more regular attacks (MeatmetalSansTalk)
             if (Main.netMode == NetmodeID.MultiplayerClient || npc.GetGlobalNPC<MeatmetalSansTalk>().Paused(npc))
                 return false;
             timer++;
@@ -62,7 +62,7 @@ namespace CalamityFandom.Common.NPCs
             var src = npc.GetSource_FromAI();
             Vector2 eyes = npc.Top + new Vector2(0f, two ? 60f : 14f);
 
-            // Os du sol : une marque « ! » sous le joueur, puis les os ; parfois après un lancer en BDSM
+            // Ground bones: a "!" mark under the player, then the bones; sometimes after a BDSM throw
             if (timer % Every(npc, two ? 100 : 180) == 0)
             {
                 if (Main.rand.NextFloat() < (two ? 0.5f : 0.2f))
@@ -70,7 +70,7 @@ namespace CalamityFandom.Common.NPCs
                 else
                     SansWarning.Spawn(src, Ground(p.Center) , -Vector2.UnitY);
             }
-            // Gaster Blasters : toutes les 20 s (10 s en phase 2), 2 s de charge, 5 s de rayon ; grands : 4 s et 4 s
+            // Gaster Blasters: every 20 s (10 s in phase 2), 2 s of charge, 5 s of beam; large ones: 4 s and 4 s
             if (--nextBlaster <= 0)
             {
                 nextBlaster = Every(npc, two ? 600 : 1200);
@@ -78,10 +78,10 @@ namespace CalamityFandom.Common.NPCs
                 Vector2 at = p.Center + Main.rand.NextVector2CircularEdge(1f, 1f) * (big ? 520f : 380f);
                 Projectile.NewProjectile(src, at, Vector2.Zero, ModContent.ProjectileType<SansBlaster>(), 1, 0f, Main.myPlayer, big ? 1f : 0f, p.whoAmI);
             }
-            // Metal Cog craché par la bouche
+            // Metal Cog spat from the mouth
             if ((timer + 60) % Every(npc, two ? 150 : 240) == 0)
                 Projectile.NewProjectile(src, eyes, npc.SafeDirectionTo(p.Center).RotatedByRandom(0.3) * 8f, ModContent.ProjectileType<SansCog>(), 1, 0f, Main.myPlayer, two ? 1f : 0f);
-            // Lasers des yeux, ou boules de feu
+            // Eye lasers, or fireballs
             if ((timer + 30) % Every(npc, two ? 110 : 160, true) == 0)
             {
                 Vector2 v = npc.SafeDirectionTo(p.Center) * 3.5f;
@@ -95,15 +95,15 @@ namespace CalamityFandom.Common.NPCs
             }
             if (two)
             {
-                // Os géant qui tourne 3 fois au centre de l'écran (celui du joueur)
+                // Giant bone that spins 3 times at the center of the screen (the player's)
                 if ((timer + 450) % Every(npc, 900) == 0)
                     Projectile.NewProjectile(src, p.Center, Vector2.Zero, ModContent.ProjectileType<SansSpinBone>(), 1, 0f, Main.myPlayer);
-                // Os de métal explosifs lancés en l'air
+                // Explosive metal bones thrown in the air
                 if ((timer + 100) % Every(npc, 200) == 0)
                     for (int i = 0; i < 3; i++)
                         Projectile.NewProjectile(src, eyes, new Vector2(Main.rand.NextFloat(-6f, 6f), Main.rand.NextFloat(-12f, -8f)), ModContent.ProjectileType<SansMetalBone>(), 1, 0f, Main.myPlayer);
-                // Téléportation toutes les 10 s, n'importe où autour du joueur
-                // Revengeance : « teleports more frequently » (7,5 s)
+                // Teleport every 10 s, anywhere around the player
+                // Revengeance: "teleports more frequently" (7.5 s)
                 if (timer % (CalamityMod.World.CalamityWorld.revenge ? 450 : 600) == 0)
                 {
                     for (int i = 0; i < 30; i++)
@@ -117,8 +117,8 @@ namespace CalamityFandom.Common.NPCs
         }
 
         /// <summary>
-        /// Intervalle d'une attaque selon le mode : Expert, phase 2 « plus rapide » (x1,2) ; Death, phase 2 à moitié faite
-        /// (18 coups) : +25 % ; lasers et boules de feu en Expert : cadence x1,3.
+        /// Interval of an attack depending on the mode: Expert, phase 2 "faster" (x1.2); Death, phase 2 half done
+        /// (18 hits): +25%; lasers and fireballs in Expert: rate x1.3.
         /// </summary>
         public static int Every(NPC npc, int ticks, bool lasers = false)
         {
@@ -133,7 +133,7 @@ namespace CalamityFandom.Common.NPCs
             return Math.Max(1, (int)(ticks / rate));
         }
 
-        /// <summary>Sol sous un point (60 cases au plus), sinon le point.</summary>
+        /// <summary>Ground below a point (60 tiles at most), otherwise the point.</summary>
         public static Vector2 Ground(Vector2 from)
         {
             Point t = from.ToTileCoordinates();
@@ -144,7 +144,7 @@ namespace CalamityFandom.Common.NPCs
         }
     }
 
-    /// <summary>Base des attaques de Sans : 1 dégât, Poisoned 5 s, et l'invincibilité réduite à 1/10 s après le coup.</summary>
+    /// <summary>Base of Sans' attacks: 1 damage, Poisoned for 5 s, and invincibility reduced to 1/10 s after the hit.</summary>
     public abstract class SansProjectile : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -154,7 +154,7 @@ namespace CalamityFandom.Common.NPCs
         public override void OnHitPlayer(Player target, Player.HurtInfo info)
         {
             target.AddBuff(BuffID.Poisoned, 300);
-            // « ignore the player's invulnerability frames » : [choix] 6 images seulement
+            // "ignore the player's invulnerability frames": [choix] only 6 frames
             target.immuneTime = Math.Min(target.immuneTime, 6);
             for (int i = 0; i < target.hurtCooldowns.Length; i++)
                 target.hurtCooldowns[i] = Math.Min(target.hurtCooldowns[i], 6);
@@ -169,7 +169,7 @@ namespace CalamityFandom.Common.NPCs
             Vector2 d = b - a;
             float rot = d.ToRotation();
             Main.EntitySpriteDraw(px, a - Main.screenPosition, new Rectangle(0, 0, 1, 1), color, rot, new Vector2(0f, 0.5f), new Vector2(d.Length(), width), SpriteEffects.None);
-            // Bouts arrondis de l'os (deux bosses à chaque extrémité)
+            // Rounded ends of the bone (two bumps at each end)
             Vector2 n = d.SafeNormalize(Vector2.UnitY).RotatedBy(MathHelper.PiOver2) * width * 0.45f;
             foreach (Vector2 end in new[] { a, b })
                 foreach (int s in new[] { -1, 1 })
@@ -177,7 +177,7 @@ namespace CalamityFandom.Common.NPCs
         }
     }
 
-    /// <summary>« ! » au sol pendant 1 s (ai[0], ai[1] = direction des os), puis une rangée d'os qui en jaillit.</summary>
+    /// <summary>"!" on the ground for 1 s (ai[0], ai[1] = direction of the bones), then a row of bones bursting from it.</summary>
     public class SansWarning : SansProjectile
     {
         public static void Spawn(IEntitySource src, Vector2 at, Vector2 up)
@@ -217,7 +217,7 @@ namespace CalamityFandom.Common.NPCs
         }
     }
 
-    /// <summary>Os qui sort du sol (direction = velocity), reste 1/2 s puis rentre.</summary>
+    /// <summary>Bone that comes out of the ground (direction = velocity), stays 1/2 s then goes back in.</summary>
     public class SansGroundBone : SansProjectile
     {
         private const float Length = 110f;
@@ -249,8 +249,8 @@ namespace CalamityFandom.Common.NPCs
         }
     }
 
-    /// <summary>BDSM : le joueur (ai[0]) est jeté dans une direction (ai[1] : 0 bas, 1 haut, 2 gauche, 3 droite), sans vol ;
-    /// contre la surface touchée, des os jaillissent.</summary>
+    /// <summary>BDSM: the player (ai[0]) is thrown in a direction (ai[1]: 0 down, 1 up, 2 left, 3 right), without flight;
+    /// bones burst from the surface hit.</summary>
     public class SansThrow : SansProjectile
     {
         public override void SetDefaults()
@@ -275,7 +275,7 @@ namespace CalamityFandom.Common.NPCs
             p.AddBuff(ModContent.BuffType<BlueDyedSoul>(), 30);
             if (p.whoAmI == Main.myPlayer)
                 p.velocity = Dir * 18f;
-            // Contre une surface : les os en sortent (vers le joueur)
+            // Against a surface: the bones come out of it (towards the player)
             Vector2 probe = p.Center + Dir * (Dir.X != 0 ? p.width / 2f + 6f : p.height / 2f + 6f);
             if (Projectile.localAI[0] == 0 && WorldGen.SolidTile(probe.ToTileCoordinates()) && Main.netMode != NetmodeID.MultiplayerClient)
             {
@@ -289,7 +289,7 @@ namespace CalamityFandom.Common.NPCs
         public override bool PreDraw(ref Color lightColor) => false;
     }
 
-    /// <summary>Blue Dyed Soul Mode : âme bleue, pas de vol ni d'ailes.</summary>
+    /// <summary>Blue Dyed Soul Mode: blue soul, no flight or wings.</summary>
     public class BlueDyedSoul : ModBuff
     {
         public override string Texture => "Terraria/Images/Buff_" + BuffID.Slow;
@@ -309,13 +309,13 @@ namespace CalamityFandom.Common.NPCs
         }
     }
 
-    /// <summary>Gaster Blaster (ai[0] = 1 : grand, 2 : rapide, 3 : rapide et horizontal) : vise le joueur (ai[1]) en chargeant (2 s / 4 s), puis tire un rayon (5 s / 4 s).</summary>
+    /// <summary>Gaster Blaster (ai[0] = 1: large, 2: fast, 3: fast and horizontal): aims at the player (ai[1]) while charging (2 s / 4 s), then fires a beam (5 s / 4 s).</summary>
     public class SansBlaster : SansProjectile
     {
         private bool Big => Projectile.ai[0] == 1f;
-        /// <summary>ai[0] = 2 : Gaster Blaster rapide du cercle (attaque spéciale de la phase 2).</summary>
+        /// <summary>ai[0] = 2: fast Gaster Blaster of the circle (phase 2 special attack).</summary>
         private bool Quick => Projectile.ai[0] >= 2f;
-        /// <summary>ai[0] = 3 : rapide et fixe, tourné dans le sens de sa vitesse (rangées de plateformes).</summary>
+        /// <summary>ai[0] = 3: fast and fixed, facing its velocity (platform rows).</summary>
         private bool Fixed => Projectile.ai[0] == 3f;
         private int Charge => Quick ? 40 : Big ? 240 : 120;
         private int Fire => Quick ? 30 : Big ? 240 : 300;
@@ -360,7 +360,7 @@ namespace CalamityFandom.Common.NPCs
 
         public override bool PreDraw(ref Color lightColor)
         {
-            // Image provisoire : la tête de Skeletron (docs/SPRITES.md), bouche vers la cible
+            // Placeholder image: Skeletron's head (docs/SPRITES.md), mouth towards the target
             Main.instance.LoadNPC(NPCID.SkeletronHead);
             Texture2D skull = TextureAssets.Npc[NPCID.SkeletronHead].Value;
             Rectangle frame = new(0, 0, skull.Width, skull.Height / 2);
@@ -380,7 +380,7 @@ namespace CalamityFandom.Common.NPCs
         }
     }
 
-    /// <summary>Metal Cog : rebondit 4 fois sur les blocs ; ai[0] = 1 (phase 2) : se divise en deux petits au premier rebond.</summary>
+    /// <summary>Metal Cog: bounces 4 times on blocks; ai[0] = 1 (phase 2): splits into two small ones on the first bounce.</summary>
     public class SansCog : SansProjectile
     {
         public override string Texture => "Terraria/Images/Item_" + ItemID.Cog;
@@ -433,14 +433,14 @@ namespace CalamityFandom.Common.NPCs
     }
 
     /// <summary>
-    /// Laser lent des yeux (ai[0] = couleur : 0 orange, 1 bleu, 2 bordeaux, 3 vert forêt, 4 marron ; ai[1] = règle tirée à
-    /// la création : 0 touche si on bouge, 1 si on ne bouge pas, 2 jamais, 3 toujours).
+    /// Slow eye laser (ai[0] = color: 0 orange, 1 blue, 2 burgundy, 3 forest green, 4 brown; ai[1] = rule rolled at
+    /// creation: 0 hits if you move, 1 if you don't move, 2 never, 3 always).
     /// </summary>
     public class SansLaser : SansProjectile
     {
         private static readonly Color[] Colors = { new(255, 150, 30), new(40, 160, 255), new(128, 0, 32), new(34, 110, 34), new(130, 80, 40) };
 
-        /// <summary>Règle d'une couleur (bordeaux / vert forêt : « might », 1 chance sur 2 ; marron : une des règles au hasard).</summary>
+        /// <summary>Rule of a color (burgundy / forest green: "might", 1 chance in 2; brown: one of the rules at random).</summary>
         public static float RuleFor(int color) => color switch
         {
             0 => 1f,
@@ -475,7 +475,7 @@ namespace CalamityFandom.Common.NPCs
         }
     }
 
-    /// <summary>Boule de feu des yeux : On Fire 3 s.</summary>
+    /// <summary>Eye fireball: On Fire for 3 s.</summary>
     public class SansFireball : SansProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.Fireball;
@@ -499,7 +499,7 @@ namespace CalamityFandom.Common.NPCs
         protected override void ExtraHit(Player target) => target.AddBuff(BuffID.OnFire, 180);
     }
 
-    /// <summary>Phase 2 : os géant au centre de l'écran qui fait 3 tours (6 s) puis disparaît.</summary>
+    /// <summary>Phase 2: giant bone at the center of the screen that makes 3 turns (6 s) then disappears.</summary>
     public class SansSpinBone : SansProjectile
     {
         private const float Half = 420f;
@@ -518,7 +518,7 @@ namespace CalamityFandom.Common.NPCs
 
         public override void AI()
         {
-            // 1 s d'apparition immobile, puis 3 tours en 6 s
+            // 1 s of motionless appearance, then 3 turns in 6 s
             if (Projectile.timeLeft <= 360)
                 Projectile.rotation += MathHelper.TwoPi * 3f / 360f;
         }
@@ -538,7 +538,7 @@ namespace CalamityFandom.Common.NPCs
         }
     }
 
-    /// <summary>Phase 2 : os de métal lancé en l'air ; posé au sol, il explose 5 s plus tard.</summary>
+    /// <summary>Phase 2: metal bone thrown in the air; once on the ground, it explodes 5 s later.</summary>
     public class SansMetalBone : SansProjectile
     {
         public override void SetDefaults()
@@ -555,7 +555,7 @@ namespace CalamityFandom.Common.NPCs
             if (Projectile.localAI[0] > 0)
             {
                 Projectile.velocity = Vector2.Zero;
-                // Les 4 dernières images : explosion de 6 cases (les joueurs testent eux-mêmes le contact)
+                // Last 4 frames: 6-tile explosion (players test contact themselves)
                 if (Projectile.localAI[0] == 4)
                 {
                     Projectile.Resize(96, 96);

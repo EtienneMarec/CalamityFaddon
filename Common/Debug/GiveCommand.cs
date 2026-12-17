@@ -10,9 +10,9 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Common.Debug
 {
     /// <summary>
-    /// Commande de test : « /wikigive Leeching Dagger, Bloody Rupture, ... » donne tous les objets nommés (noms anglais du
-    /// wiki, redirections comprises). On peut coller une ligne de docs/TESTS.md telle quelle : le préfixe « Lot ... : »,
-    /// le point final et le texte entre parenthèses sont ignorés. Les objets empilables sont donnés par 99.
+    /// Test command: "/wikigive Leeching Dagger, Bloody Rupture, ..." gives every named item (English wiki
+    /// names, redirects included). A line of docs/TESTS.md can be pasted as is: the "Lot ... :" prefix,
+    /// the final period and the text in parentheses are ignored. Stackable items are given by 99.
     /// </summary>
     public class GiveCommand : ModCommand
     {
@@ -24,7 +24,7 @@ namespace CalamityFandom.Common.Debug
         public override void Action(CommandCaller caller, string input, string[] args)
         {
             string text = input.Length > Command.Length + 1 ? input[(Command.Length + 2)..] : "";
-            // « - [ ] Lot du 29/10 : A, B » → « A, B »
+            // "- [ ] Lot du 29/10 : A, B" → "A, B"
             int colon = text.IndexOf(" : ", StringComparison.Ordinal);
             if (colon >= 0 && colon < 40)
                 text = text[(colon + 3)..];
@@ -38,14 +38,14 @@ namespace CalamityFandom.Common.Debug
             int given = 0;
             for (int i = 0; i < names.Count; i++)
             {
-                // « Blood Relic (la nuit) » → « Blood Relic »
+                // "Blood Relic (la nuit)" → "Blood Relic"
                 string raw = names[i];
                 string name = raw;
                 int paren = name.IndexOf(" (", StringComparison.Ordinal);
                 int type = WikiRecipes.ResolveItem(name);
                 if (type <= 0 && paren > 0)
                     type = WikiRecipes.ResolveItem(name[..paren]);
-                // Nom avec une virgule (« War, Horseman of the Apocalypse », 07/12) : morceau recollé au suivant
+                // Name with a comma ("War, Horseman of the Apocalypse", 07/12): piece joined back to the next one
                 if (type <= 0 && i + 1 < names.Count && WikiRecipes.ResolveItem(raw + ", " + names[i + 1]) is > 0 and var joined)
                 {
                     type = joined;

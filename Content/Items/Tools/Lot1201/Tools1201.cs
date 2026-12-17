@@ -128,7 +128,7 @@ namespace CalamityFandom.Content.Items.Tools.Lot1201
     }
 
     /// <summary>
-    /// Wiki : Armageddon.txt (contenu historique) — active / désactive Armageddon : tout coup reçu pendant qu'un boss est en vie
+    /// Wiki: Armageddon.txt (contenu historique) — active / désactive Armageddon : tout coup reçu pendant qu'un boss est en vie
     /// tue ; un boss vaincu pour la première fois dans ce mode lâche 5 sacs au trésor de plus (même hors Expert) ; clic droit :
     /// active / désactive les esquives (indépendant d'Armageddon). [choix] Armageddon vaut pour tout le monde (comme dans
     /// Calamity) ; les esquives sont propres au joueur.
@@ -162,7 +162,7 @@ namespace CalamityFandom.Content.Items.Tools.Lot1201
     }
 
     /// <summary>
-    /// Wiki : Iron Heart.txt (contenu historique) — en Expert : pas de régénération naturelle au-dessus de 0, pas de potions de
+    /// Wiki: Iron Heart.txt (contenu historique) — en Expert : pas de régénération naturelle au-dessus de 0, pas de potions de
     /// soin, et chaque coup direct fait au moins 40 + 10 % de la vie maximale. Se désactive en le réutilisant.
     /// </summary>
     public class IronHeart : ToggleTool
@@ -185,7 +185,7 @@ namespace CalamityFandom.Content.Items.Tools.Lot1201
         }
     }
 
-    /// <summary>Wiki : Daylight.txt (contenu historique) — la nuit, fait passer au jour ; pas pendant un boss.</summary>
+    /// <summary>Wiki: Daylight.txt (contenu historique) — la nuit, fait passer au jour ; pas pendant un boss.</summary>
     public class Daylight : ToggleTool
     {
         public override void SetDefaults()
@@ -207,7 +207,7 @@ namespace CalamityFandom.Content.Items.Tools.Lot1201
         }
     }
 
-    /// <summary>Wiki : Moonlight.txt (contenu historique) — le jour, fait passer à la nuit ; pas pendant un boss.</summary>
+    /// <summary>Wiki: Moonlight.txt (contenu historique) — le jour, fait passer à la nuit ; pas pendant un boss.</summary>
     public class Moonlight : ToggleTool
     {
         public override void SetDefaults()
@@ -229,7 +229,7 @@ namespace CalamityFandom.Content.Items.Tools.Lot1201
         }
     }
 
-    /// <summary>Wiki : Defiled Feather.txt (contenu historique) — mis en favori dans l'inventaire, les ailes ne marchent plus.</summary>
+    /// <summary>Wiki: Defiled Feather.txt (contenu historique) — mis en favori dans l'inventaire, les ailes ne marchent plus.</summary>
     public class DefiledFeather : ModItem
     {
         public override void SetStaticDefaults()
@@ -254,7 +254,7 @@ namespace CalamityFandom.Content.Items.Tools.Lot1201
         }
     }
 
-    /// <summary>Wiki : Charger Test Item.txt (contenu historique, objet de test) — remplit la charge des armes du Draedon's Arsenal de l'inventaire.</summary>
+    /// <summary>Wiki: Charger Test Item.txt (contenu historique, objet de test) — remplit la charge des armes du Draedon's Arsenal de l'inventaire.</summary>
     public class ChargerTestItem : ToggleTool
     {
         public override void SetDefaults()

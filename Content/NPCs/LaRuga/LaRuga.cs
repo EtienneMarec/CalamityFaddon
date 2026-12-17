@@ -34,7 +34,7 @@ using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 namespace CalamityFandom.Content.NPCs.LaRuga
 {
     /// <summary>
-    /// Wiki : La Ruga.txt — mini-boss Godseeker : 110 000 / 220 000 PV, 0 défense, immunisé à tout, 22 cuivre ; contact
+    /// Wiki: La Ruga.txt — mini-boss Godseeker : 110 000 / 220 000 PV, 0 défense, immunisé à tout, 22 cuivre ; contact
     /// 4 % / 8 % de la vie du joueur. Passif au départ ; à 20 blocs ou s'il est touché, il crie puis court vers le joueur
     /// sans gravité. Trois coups en 2 s : il s'accroche et frappe 22 fois (1 % / 1,5 %). Sous 50 % : il se craque le cou et
     /// crie, Obstructed 5 s ; pendant Obstructed il flotte vers le joueur au lieu de courir, et son contact a 5 % de chances
@@ -216,7 +216,7 @@ namespace CalamityFandom.Content.NPCs.LaRuga
     }
 
     /// <summary>
-    /// Wiki : Lav_e Rugamarius.txt — ver de 22 segments, 600 000 / 645 000 PV (Revengeance), 22 défense, 20 % de DR,
+    /// Wiki: Lav_e Rugamarius.txt — ver de 22 segments, 600 000 / 645 000 PV (Revengeance), 22 défense, 20 % de DR,
     /// immunisé à tout. Rampe vers le joueur sans gravité avec des virages serrés. Si le joueur l'évite de peu mais reste à
     /// portée des bras, les bras du segment le plus proche craquent et s'étendent, puis giflent (5 % / 9,5 % de la vie).
     /// À 50 % : grand cri, écran assombri jusqu'à la fin ; les bras attrapent alors le joueur et le tirent dans la bouche,
@@ -617,7 +617,7 @@ namespace CalamityFandom.Content.NPCs.LaRuga
     }
 
     /// <summary>
-    /// Wiki : La Ruga.txt (« Scorinfestation transformations ») — « gradually converts the player's items into equivalent
+    /// Wiki: La Ruga.txt (« Scorinfestation transformations ») — « gradually converts the player's items into equivalent
     /// Scoria items until La Ruga is defeated » : épées → Hellfire Flamberge, autres armes de mêlée → Vulcanite Lance, arcs
     /// → Continental Greatbow, autres armes à distance → Helstorm, magie → Forbidden Sun, Spy → Subduction Slicer, invocation
     /// et sans classe → Fault Line, blocs → Chaotic Brick, murs → Chaotic Brick Wall, pioches et marteaux → Seismic

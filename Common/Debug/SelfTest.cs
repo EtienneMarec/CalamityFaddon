@@ -16,9 +16,9 @@ using Terraria.ObjectData;
 namespace CalamityFandom.Common.Debug
 {
     /// <summary>
-    /// Auto-test lancé par tools/selftest.py (serveur dédié, variable CALFANDOM_SELFTEST=1) : vérifie après le
-    /// chargement complet (recettes comprises) que les fondations s'appliquent, écrit « [SELFTEST] ... » dans la console puis quitte.
-    /// Sans la variable, ne fait rien.
+    /// Self-test started by tools/selftest.py (dedicated server, variable CALFANDOM_SELFTEST=1): checks after the
+    /// full load (recipes included) that the foundations apply, writes "[SELFTEST] ..." to the console then quits.
+    /// Without the variable, does nothing.
     /// </summary>
     public class SelfTest : ModSystem
     {
@@ -27,7 +27,7 @@ namespace CalamityFandom.Common.Debug
         private readonly List<string> failures = new();
         private int passed;
 
-        // Échantillon de renommages attendus (tools/glossary.json) : (type de contenu, nom interne, nom attendu)
+        // Sample of expected renames (tools/glossary.json): (content type, internal name, expected name)
         private static readonly (string kind, string name, string expected)[] NameChecks =
         {
             ("item", "Murasama", "Graydron"),
@@ -42,13 +42,13 @@ namespace CalamityFandom.Common.Debug
             ("item", "TheEtomer", "Triboluminescent Etomer"),
             ("item", "MartianDistressRemote", "Martian Distress Beacon"),
             ("item", "StarspawnHelixStaff", "Godspawn Helix Staff"),
-            // Lore : nom de la page « Lore items », y compris quand Calamity l'a réécrit sous un autre nom
+            // Lore: name from the "Lore items" page, including when Calamity rewrote it under another name
             ("item", "LoreArchmage", "Cryogen"),
             ("item", "LoreDesertScourge", "The Desert Scourge"),
             ("item", "LoreYharon", "Jungle Dragon, Yharon"),
             ("item", "LoreRavager", "Meatmetal Sans"),
-            // Chaîne de renommages (Caustic Edge -> Tainted Blade, True Caustic Edge -> Caustic Edge), page de groupe
-            // (Draedon's Logs), nom par défaut de tModLoader en 2022 (EutrophicChair -> « Eutrophic Chair »)
+            // Chain of renames (Caustic Edge -> Tainted Blade, True Caustic Edge -> Caustic Edge), group page
+            // (Draedon's Logs), tModLoader's default name in 2022 (EutrophicChair -> "Eutrophic Chair")
             ("item", "TrueCausticEdge", "True Caustic Edge"),
             ("item", "TaintedBlade", "Caustic Edge"),
             ("item", "DraedonsLogHell", "Draedon's Log - Hell"),
@@ -90,8 +90,8 @@ namespace CalamityFandom.Common.Debug
         }
 
         /// <summary>
-        /// Taming de Crabulon joué pour de vrai (31/10) : joueur factice, Crabulon apparu, Yharic Delight mangé par le
-        /// chemin du jeu (ItemLoader.OnConsumeItem). Compte dans les 5 s, plus après. Tout est remis en place ensuite.
+        /// Crabulon's Taming played for real (31/10): dummy player, Crabulon spawned, Yharic Delight eaten through the
+        /// game's path (ItemLoader.OnConsumeItem). Counts within 5 s, not after. Everything is restored afterwards.
         /// </summary>
         private void CheckCrabulonTame()
         {
@@ -106,7 +106,7 @@ namespace CalamityFandom.Common.Debug
             player.active = true;
             player.dead = false;
             player.position = new Microsoft.Xna.Framework.Vector2(1600f, 1600f);
-            // PNJ placé à la main : NPC.NewNPC appelle les OnSpawn des autres mods, qui plantent sans monde (Boss Checklist)
+            // NPC placed by hand: NPC.NewNPC calls the other mods' OnSpawn, which crash without a world (Boss Checklist)
             int crab = Main.maxNPCs - 1;
             Main.npc[crab] = new NPC();
             Main.npc[crab].SetDefaults(ModContent.NPCType<CalamityMod.NPCs.Crabulon.Crabulon>());
@@ -141,11 +141,11 @@ namespace CalamityFandom.Common.Debug
             }
         }
 
-        /// <summary>Vérifications ajoutées par d'autres systèmes (recettes, éléments...).</summary>
+        /// <summary>Checks added by other systems (recipes, elements...).</summary>
         public static readonly List<Action<SelfTest>> ExtraChecks = new();
 
-        /// <summary>Remplit un sol de terre sur toute la largeur, pose le Bloody Corn Maze, compte ses structures et cherche un
-        /// chemin (cases non solides) de la porte du grand silo au Judgement Hall ; efface tout.</summary>
+        /// <summary>Fills a dirt floor across the whole width, places the Bloody Corn Maze, counts its structures and looks for a
+        /// path (non-solid tiles) from the big silo's door to the Judgement Hall; clears everything.</summary>
         private static bool CornMazeCheck(out string report)
         {
             double surface = Main.worldSurface;
@@ -182,7 +182,7 @@ namespace CalamityFandom.Common.Debug
                 int geode = ModContent.Find<ModItem>("CalamityMod/FleshyGeode").Type;
                 var chests = Main.chest.Where(c => c != null && (c.x >= sys.X0 - 5 && c.x <= sys.X1 + 5 || sys.Hall.Contains(c.x, c.y))).ToList();
                 int hallChests = chests.Count(c => sys.Hall.Contains(c.x, c.y) && c.item[0].type == geode);
-                // Chemin de la porte au Judgement Hall
+                // Path from the door to the Judgement Hall
                 var seen = new HashSet<Point>();
                 var queue = new Queue<Point>();
                 Point start = sys.Door.Center, goal = sys.Hall.Center;
@@ -231,7 +231,7 @@ namespace CalamityFandom.Common.Debug
             }
         }
 
-        /// <summary>Pose une Evil Island dans la grille vide, vérifie ses blocs, sa porte et son coffre verrouillé, puis efface.</summary>
+        /// <summary>Places an Evil Island in the empty grid, checks its blocks, its door and its locked chest, then clears.</summary>
         private static bool EvilIslandCheck(bool crimson, out string report)
         {
             double surface = Main.worldSurface;
@@ -283,8 +283,8 @@ namespace CalamityFandom.Common.Debug
             }
         }
 
-        /// <summary>Remplit une bande de boue et d'herbe de la Jungle, y pose les taches de la Plagued Jungle et des Tarragon
-        /// Remains, compte leurs blocs, puis efface tout.</summary>
+        /// <summary>Fills a strip of Jungle mud and grass, places the Plagued Jungle and Tarragon Remains patches on it,
+        /// counts their blocks, then clears everything.</summary>
         private static bool JunglePatchCheck(out string report)
         {
             double surface = Main.worldSurface, rock = Main.rockLayer;
@@ -298,7 +298,7 @@ namespace CalamityFandom.Common.Debug
                     {
                         Tile t = Main.tile[x, y];
                         t.HasTile = true;
-                        // Quelques blocs d'autres sortes (14/12) : pierre, pierre moussue, argile, sable, vase, minerai
+                        // A few blocks of other kinds (14/12): stone, mossy stone, clay, sand, silt, ore
                         t.TileType = y % 7 == 0 ? TileID.JungleGrass : (x + y) % 11 == 0 ? TileID.Stone : (x + 2 * y) % 23 == 0 ? TileID.GreenMoss
                             : (3 * x + y) % 13 == 0 ? TileID.ClayBlock : x % 17 == 0 ? TileID.Sand : y % 19 == 0 ? TileID.Silt
                             : (x * 7 + y * 3) % 29 == 0 ? TileID.Chlorophyte : TileID.Mud;
@@ -339,13 +339,13 @@ namespace CalamityFandom.Common.Debug
             }
         }
 
-        /// <summary>Génère The Exosphere dans Main.tile, compte plateformes et Aeroplate, puis construit un cadre de Rusted
-        /// Pipes de 4 × 5 et vérifie que son intérieur (et seulement lui) est reconnu comme portail ; efface tout.</summary>
-        /// <summary>Cases du Luminous Altar trouvées par le contrôle de Caelus (6 attendues).</summary>
+        /// <summary>Generates The Exosphere in Main.tile, counts platforms and Aeroplate, then builds a 4 × 5 frame of Rusted
+        /// Pipes and checks that its inside (and only that) is recognized as a portal; clears everything.</summary>
+        /// <summary>Luminous Altar tiles found by the Caelus check (6 expected).</summary>
         private static int caelusAltar = -1;
 
-        /// <summary>Sanctuaires du Hallow et de l'Astral (14/12) : bande de pierre (et de Pearlstone) en bas du monde, les deux
-        /// sanctuaires posés, coffres et effigies, puis tout est effacé.</summary>
+        /// <summary>Hallow and Astral sanctuaries (14/12): strip of stone (and Pearlstone) at the bottom of the world, both
+        /// sanctuaries placed, chests and effigies, then everything is cleared.</summary>
         private static bool ShrinesCheck(out string report)
         {
             double rock = Main.rockLayer;
@@ -386,7 +386,7 @@ namespace CalamityFandom.Common.Debug
             }
         }
 
-        /// <summary>Dragon's Aerie (14/12) : îles, grotte d'arrivée avec son portail, pont, forêt, ruines, arène.</summary>
+        /// <summary>Dragon's Aerie (14/12): islands, arrival cave with its portal, bridge, forest, ruins, arena.</summary>
         private static bool AerieCheck(out string report)
         {
             const int W = Content.Subworlds.DragonsAerie.DragonsAerie.W, H = Content.Subworlds.DragonsAerie.DragonsAerie.H;
@@ -412,7 +412,7 @@ namespace CalamityFandom.Common.Debug
                         else if (t.TileType == gateType) gate++;
                         else if (t.TileType == TileID.Tombstones) graves++;
                     }
-                // Aperçu (1 pixel = 2 × 2 cases, bande des îles) : tModLoader/aerie_preview.ppm
+                // Preview (1 pixel = 2 × 2 tiles, island strip): tModLoader/aerie_preview.ppm
                 using (var f = new System.IO.FileStream(System.IO.Path.Combine(Main.SavePath, "aerie_preview.ppm"), System.IO.FileMode.Create))
                 {
                     const int top = 300, bottom = 520;
@@ -472,7 +472,7 @@ namespace CalamityFandom.Common.Debug
                         else if (t.TileType == scoriaType) scoria++;
                     }
                 bool spawnOnPlatform = Main.tile[Main.spawnTileX, Main.spawnTileY].TileType == platform;
-                // Cadre de portail (et un cadre incomplet à côté)
+                // Portal frame (and an incomplete frame next to it)
                 int pipes = ModContent.Find<ModTile>("CalamityMod/RustedPipes").Type;
                 void FrameAt(int x0, int y0, bool complete)
                 {
@@ -509,11 +509,11 @@ namespace CalamityFandom.Common.Debug
             }
         }
 
-        /// <summary>Génère Caelus dans Main.tile (comme The Void), compte les blocs, coffres et liquides, écrit un aperçu
-        /// tModLoader/caelus_preview.ppm, puis efface tout.</summary>
+        /// <summary>Generates Caelus in Main.tile (like The Void), counts blocks, chests and liquids, writes a preview
+        /// tModLoader/caelus_preview.ppm, then clears everything.</summary>
         private static bool CaelusGenCheck(out string report)
         {
-            // Monde moyen : 4200 de large, 90 % de 1200 de haut
+            // Medium world: 4200 wide, 90% of 1200 high
             const int W = 4200, H = 1080;
             double surface = Main.worldSurface, rock = Main.rockLayer;
             int sx = Main.spawnTileX, sy = Main.spawnTileY, maxY = Main.maxTilesY;
@@ -528,7 +528,7 @@ namespace CalamityFandom.Common.Debug
                 var watch = System.Diagnostics.Stopwatch.StartNew();
                 Content.Subworlds.Caelus.CaelusGen.Generate(new Terraria.WorldBuilding.GenerationProgress(), W, H);
                 int more = Content.Subworlds.Caelus.CaelusGen.AddStructures(new Terraria.Utilities.UnifiedRandom(1), 10);
-                // Entrée en Hardmode : des orbes (blocs de matériau) s'ajoutent
+                // Entering Hardmode: orbs (blocks of material) are added
                 bool hardMode = Main.hardMode;
                 Main.hardMode = true;
                 int hm = Content.Subworlds.Caelus.CaelusGen.AddStructures(new Terraria.Utilities.UnifiedRandom(2), 60);
@@ -574,7 +574,7 @@ namespace CalamityFandom.Common.Debug
                 report = $"en {ms} ms : {solid} blocs de {kinds.Count} sortes, {liquid} cases de liquide ({shimmer} shimmer), {hearts / 4} Life Crystals, "
                     + $"{aether} Aetherium Brick, {lab} placage de labo, {chests} coffres dont {locked} Security Chests verrouillés, {materials} blocs de "
                     + $"matériau, {cloudsHigh} nuages au-dessus de 15 %, +{more} structures à l'entrée (+{hm} en Hardmode), sol d'arrivée {spawnFloor}";
-                // Sans boss vaincu : 1 coffre ouvert et 5 verrouillés ; pas de nuage en hauteur
+                // No boss defeated: 1 open chest and 5 locked ones; no cloud high up
                 return solid > 60000 && hearts >= 4 && aether > 50 && shimmer > 100 && lab > 300 && chests == 6 && locked == 5
                     && materials > 0 && cloudsHigh == 0 && more > 0 && spawnFloor && altar == 6;
             }
@@ -599,8 +599,8 @@ namespace CalamityFandom.Common.Debug
             }
         }
 
-        /// <summary>Génère The Void dans Main.tile (le serveur de test n'a pas de monde ; la grille est allouée à la taille
-        /// maximale), vérifie qu'un chemin libre relie l'arrivée au Nest, compte les zones, puis efface tout.</summary>
+        /// <summary>Generates The Void in Main.tile (the test server has no world; the grid is allocated at the maximum
+        /// size), checks that a free path links the arrival to the Nest, counts the zones, then clears everything.</summary>
         private static bool VoidGenCheck(out string report)
         {
             const int W = Content.Subworlds.TheVoid.TheVoid.W, H = Content.Subworlds.TheVoid.TheVoid.H;
@@ -628,7 +628,7 @@ namespace CalamityFandom.Common.Debug
                         if (t.HasTile && t.TileType == entrance) entranceCount++;
                     }
                 int chests = Main.chest.Count(c => c != null && c.x < W && c.y < H);
-                // Aperçu (1 pixel = 2 × 2 cases) : tModLoader/void_preview.ppm, converti par python si besoin
+                // Preview (1 pixel = 2 × 2 tiles): tModLoader/void_preview.ppm, converted by python if needed
                 using (var f = new System.IO.FileStream(System.IO.Path.Combine(Main.SavePath, "void_preview.ppm"), System.IO.FileMode.Create))
                 {
                     byte[] header = System.Text.Encoding.ASCII.GetBytes($"P6 {W / 2} {H / 2} 255\n");
@@ -644,7 +644,7 @@ namespace CalamityFandom.Common.Debug
                             f.WriteByte(c.r); f.WriteByte(c.g); f.WriteByte(c.b);
                         }
                 }
-                // Chemin libre de l'arrivée au Nest (largeur 1, liquides compris)
+                // Free path from the arrival to the Nest (width 1, liquids included)
                 var seen = new bool[W, H];
                 var queue = new Queue<Microsoft.Xna.Framework.Point>();
                 queue.Enqueue(new Microsoft.Xna.Framework.Point(Main.spawnTileX, Main.spawnTileY - 1));
@@ -687,31 +687,31 @@ namespace CalamityFandom.Common.Debug
             }
         }
 
-        /// <summary>Les rapports de reports/ décrivent le mode par défaut (Calamity++) : rien n'est écrit dans les autres modes.</summary>
+        /// <summary>The reports in reports/ describe the default mode (Calamity++): nothing is written in the other modes.</summary>
         private static string ReportsFolder => FandomMode.Current == FandomAccuracy.CalamityPlus
             ? Environment.GetEnvironmentVariable("CALFANDOM_REPORTS") : null;
 
         private void CheckModes()
         {
             bool full = FandomMode.IsFull;
-            // Écart extrême validé par l'utilisateur : dans tous les modes
+            // Extreme gap validated by the user: in all modes
             WikiStats.NPCs.TryGetValue("DesertScourgeHead", out var scourge);
             Expect(scourge?.LifeRatio == 87.5f, $"vie du Desert Scourge (x87,5 dans tous les modes) : {scourge?.LifeRatio}");
-            // Valeur qui n'est que celle de Calamity 2.0.1.005 : Full Fandom seulement
+            // Value that is only Calamity 2.0.1.005's: Full Fandom only
             WikiStats.Items.TryGetValue("Starfleet", out var starfleet);
             Expect((starfleet?.Damage == 68) == full, $"Starfleet à 68 dégâts (valeur 2022, Full seulement) : {starfleet?.Damage}");
-            // Éléments : tous les effets à chaque coup en Full (et Minimal, sans équilibrage), chance en Calamity++
+            // Elements: every effect on each hit in Full (and Minimal, without balancing), chance in Calamity++
             float coldChance = ElementData.ProcChance[(int)Element.Cold];
             Expect(FandomMode.IsPlus ? coldChance == 0.15f : coldChance == 1f, $"chance de l'effet Cold : {coldChance}");
-            // Ravager = Meatmetal Sans : 23 coups pour le tuer, dans tous les modes
+            // Ravager = Meatmetal Sans: 23 hits to kill it, in all modes
             if (ModContent.TryFind<ModNPC>("CalamityMod", "RavagerBody", out var ravager))
                 Expect(ContentSamples.NpcsByNetId[ravager.Type].lifeMax == Common.NPCs.MeatmetalSans.HitsToKill,
                     $"vie de Meatmetal Sans : {ContentSamples.NpcsByNetId[ravager.Type].lifeMax}");
             Expect((FullFandomHiding.HiddenItems.Count > 400) == full, $"objets masqués : {FullFandomHiding.HiddenItems.Count}");
-            // Contenu ancien : masqué s'il n'est cité nulle part (The Old Reaper), gardé s'il est cité en texte (Acidwood Wall)
+            // Old content: hidden if cited nowhere (The Old Reaper), kept if cited in text (Acidwood Wall)
             if (ModContent.TryFind<ModItem>("CalamityMod", "TheOldReaper", out var reaper))
                 Expect(FullFandomHiding.HiddenItems.Contains(reaper.Type) == full, "The Old Reaper masqué en Full Fandom seulement");
-            // Lore absent de la page « Lore items » : masqué en Full Fandom ; lore cité sous « X (Lore) » : résolu
+            // Lore missing from the "Lore items" page: hidden in Full Fandom; lore cited under "X (Lore)": resolved
             if (ModContent.TryFind<ModItem>("CalamityMod", "LoreSignus", out var signusLore))
                 Expect(FullFandomHiding.HiddenItems.Contains(signusLore.Type) == full, "lore de Signus masqué en Full Fandom seulement");
             if (ModContent.TryFind<ModItem>("CalamityMod", "LoreArchmage", out var cryogenLore))
@@ -739,8 +739,8 @@ namespace CalamityFandom.Common.Debug
         }
 
         /// <summary>
-        /// Textures de tout le contenu du mod (19/11) : le serveur ne charge pas les images, une texture mal placée ne
-        /// plante qu'en jeu (« Expected resource not found », ex. InventorsBag). On vérifie les fichiers dans les .tmod.
+        /// Textures of all the mod's content (19/11): the server does not load images, a misplaced texture only
+        /// crashes in game ("Expected resource not found", e.g. InventorsBag). The files are checked in the .tmod files.
         /// </summary>
         private void CheckTextures()
         {
@@ -837,15 +837,15 @@ namespace CalamityFandom.Common.Debug
         {
             foreach (var (result, wanted) in WikiRecipes.Applied)
             {
-                // Chaque recette du wiki doit exister telle quelle (les recettes absentes du wiki sont conservées)
+                // Every wiki recipe must exist as is (recipes missing from the wiki are kept)
                 var actual = Main.recipe.Take(Recipe.numRecipes)
                     .Where(r => r.createItem.type == result && !r.Disabled)
                     .Select(WikiRecipes.Signature).ToHashSet();
                 foreach (var w in wanted)
                     Expect(actual.Contains(WikiRecipes.Signature(w)), $"recette de {Lang.GetItemNameValue(result)} absente ({w.Page})");
             }
-            // Objets de Terraria (31/10) : recettes du wiki ajoutées ou remplaçantes dans tous les modes, anciennes
-            // gardées en Calamity++ au cas par cas (Balance/recipes.json), recettes de base jamais retirées
+            // Terraria items (31/10): wiki recipes added or replacing in all modes, old ones
+            // kept in Calamity++ case by case (Balance/recipes.json), base recipes never removed
             var recipes = Main.recipe.Take(Recipe.numRecipes).Where(r => !r.Disabled).ToList();
             bool Has(int result, int ingredient, int stack) =>
                 recipes.Any(r => r.createItem.type == result && r.requiredItem.Any(i => i.type == ingredient && i.stack == stack));
@@ -882,7 +882,7 @@ namespace CalamityFandom.Common.Debug
                 Expect((ElementData.StatusBuffs[e] >= 0) == hasStatus, $"statut de l'élément {(Element)e} : buff {ElementData.StatusBuffs[e]}");
             }
 
-            // Aero Slime : résistant Poison/Holy, vulnérable Fire/Dark
+            // Aero Slime: resistant to Poison/Holy, vulnerable to Fire/Dark
             if (ModContent.TryFind<ModNPC>("CalamityMod", "AeroSlime", out var slime))
             {
                 Expect(ElementData.Multiplier(new[] { Element.Fire }, slime.Type) == 2f, "Aero Slime vulnérable au feu");
@@ -895,8 +895,8 @@ namespace CalamityFandom.Common.Debug
                 Expect(false, "Aero Slime introuvable");
 
             Expect(ElementData.ItemElements.Count > 600, $"objets avec éléments : {ElementData.ItemElements.Count}");
-            // Metabolic Converter (31/10) : trouvable ; dans le sac de The Inventors seulement depuis le 07/12 (plus dans celui de
-            // Crabulon, qui le remplaçait en attendant ce boss)
+            // Metabolic Converter (31/10): findable; in The Inventors' bag only since 07/12 (no longer in
+            // Crabulon's, which replaced it while waiting for this boss)
             int converter = WikiRecipes.ResolveItem("Metabolic Converter");
             Expect(converter > 0 && ItemLoader.GetItem(converter)?.Mod == Mod, "Metabolic Converter créé");
             if (ModContent.TryFind<ModItem>("CalamityMod", "CrabulonBag", out var crabBag))
@@ -911,7 +911,7 @@ namespace CalamityFandom.Common.Debug
                 foreach (var r in Main.ItemDropsDB.GetRulesForItemID(ModContent.ItemType<Content.NPCs.Inventors.InventorsBag>()))
                     r.ReportDroprates(bagRates, new DropRateInfoChainFeed(1f));
                 Expect(bagRates.Any(r => r.itemId == converter), "le sac de The Inventors contient le Metabolic Converter");
-                // 08/12 : une arme parmi les 5 de la page (Screwdriver et Fusion Array ajoutés), 20 % chacune, pas de doublon WikiLoot
+                // 08/12: one weapon among the page's 5 (Screwdriver and Fusion Array added), 20% each, no WikiLoot duplicate
                 foreach (int weapon in new[] { ModContent.ItemType<CalamityMod.Items.Weapons.Melee.WulfrumScrewdriver>(),
                     ModContent.ItemType<CalamityMod.Items.Weapons.Ranged.WulfrumBlunderbuss>(),
                     ModContent.ItemType<CalamityMod.Items.Weapons.Magic.WulfrumProsthesis>(),
@@ -923,26 +923,26 @@ namespace CalamityFandom.Common.Debug
                         $"sac de The Inventors : {Lang.GetItemNameValue(weapon)} une fois, 20 % ({rates.Count} entrée(s))");
                 }
             }
-            // Taming (31/10) : 42 boss avec leur méthode, PNJ résolus, projectiles des méthodes trouvés
+            // Taming (31/10): 42 bosses with their method, NPCs resolved, method projectiles found
             var tames = Common.Taming.TamingSystem.Entries;
             Expect(Common.Taming.TamingSystem.EaterDistinctFoods == FandomMode.IsPlus, "Taming de l'Eater of Worlds : 3 aliments différents en Calamity++ seulement");
             Expect(Common.Taming.TamingSystem.CrabulonWindow == 300 && Common.Taming.TamingSystem.HungaryDelight == FandomMode.IsPlus,
                 "Taming de Crabulon : 5 s ; Yharic Delight du Traveling Merchant en Calamity++ seulement");
-            // Difficulté du Taming (31/10) : Calamity++ plus dur, Full Fandom et Minimal comme la page
+            // Taming difficulty (31/10): Calamity++ harder, Full Fandom and Minimal as on the page
             bool plus = FandomMode.IsPlus;
             Expect(Common.Taming.TamingSystem.Get("The Destroyer").Goal == (plus ? 8 : 5) && Common.Taming.TamingSystem.Get("Skeletron").Goal == (plus ? 3 : 1)
                 && Common.Taming.TamingSystem.Get("Crabulon").Calm == (plus ? 3600 : 0) && Common.Taming.TamingSystem.TaxGap == (plus ? 60 : 0)
                 && Common.Taming.TamingBees.Goal == (plus ? 40 : 100) && Common.Taming.TamingBees.HiveOnly == plus,
                 "Taming : difficulté de Calamity++ (Destroyer 8, Skeletron 3 mini-jeux, calme de Crabulon, taxes espacées)");
-            // Retour du 08/12 : calmes des Inventors (60 s) et de Skeletron (30 s), Brain sans mats en deux, les deux Blight
-            // Slimes en Calamity++ ; le Guide revient la nuit (méthode privée de Terraria appelée par réflexion)
+            // Feedback of 08/12: calm periods of the Inventors (60 s) and Skeletron (30 s), Brain without mats in two, both Blight
+            // Slimes in Calamity++; the Guide comes back at night (private Terraria method called through reflection)
             Expect(Common.Taming.TamingSystem.Get(Content.NPCs.Inventors.InventorsDiamondRing.Key).Calm == (plus ? 3600 : 0)
                 && Common.Taming.TamingSystem.Get("Skeletron").Calm == (plus ? 1800 : 0) && Common.Taming.TamingSystem.ChessMateInTwo == 0
                 && Common.Taming.TamingSystem.SlimeGodBothBlights == plus
                 && Common.Taming.TamingSystem.WrestlePull == (plus ? 2 : 1) && Common.Taming.TamingSystem.WrestleZone == (plus ? 0.075f : 0.1f)
                 && Common.Taming.TamingSystem.WrestleMaxSpeed == (plus ? 1.82f : 2f),
                 "Taming : calmes des Inventors et de Skeletron, Brain en mats en un, Blight Slimes, bras de fer (08/12)");
-            // Sanguine Shimmer (14/12) : paliers de prix des PV max (tableau de la page)
+            // Sanguine Shimmer (14/12): max HP price tiers (the page's table)
             {
                 int b1 = 0, b2 = 20, b3 = 100, b4 = 360, b5 = 500;
                 long r1 = Common.Shimmer.SanguinePlayer.Pay(ItemID.GoldCoin, 100, ref b1);
@@ -953,7 +953,7 @@ namespace CalamityFandom.Common.Debug
                 Expect(b1 == 20 && r1 == 0 && b2 == 22 && r2 == 0 && b3 == 103 && r3 == 0 && b4 == 365 && b5 == 500 && r5 == 99000000,
                     $"Sanguine Shimmer : PV max des pièces ({b1}, {b2}, {b3}, {b4}, {b5})");
             }
-            // Rusty Medallion (14/12) : remis dans le coffre rouillé qui a le Scion's Curio (faux coffre, puis effacé)
+            // Rusty Medallion (14/12): put back in the rusty chest holding the Scion's Curio (fake chest, then cleared)
             if (ModContent.TryFind("CalamityMod", "RustyChestTile", out ModTile rustyTile) && ModContent.TryFind("CalamityMod", "ScionsCurio", out ModItem curioItem))
             {
                 int slot = Array.FindIndex(Main.chest, c => c == null);
@@ -970,39 +970,39 @@ namespace CalamityFandom.Common.Debug
                 chestTile.ClearEverything();
                 Expect(filled == 1 && medallion, "Rusty Medallion dans le coffre rouillé du Scion's Curio");
             }
-            // Abyssal Flames (14/12) : tirs de Supreme Calamitas trouvés
+            // Abyssal Flames (14/12): Supreme Calamitas' projectiles found
             Expect(new[] { "BrimstoneBarrage", "BrimstoneHellblast", "SCalBrimstoneFireblast", "SCalBrimstoneGigablast", "BrimstoneMonster" }
                 .All(n => ModContent.TryFind("CalamityMod", n, out ModProjectile _)), "Abyssal Flames : tirs de Supreme Calamitas trouvés");
-            // Escape Rope (14/12) : objet cité sans page, Calamity++ seulement, recette hors Full Fandom
+            // Escape Rope (14/12): item cited without a page, Calamity++ only, recipe outside Full Fandom
             int rope = ModContent.ItemType<Content.Items.CalamityPlus.EscapeRope>();
             bool ropeRecipe = Main.recipe.Take(Recipe.numRecipes).Any(r => r.createItem.type == rope);
             Expect(WikiRecipes.ResolveItem("Escape Rope") == rope && Common.Modes.FullFandomHiding.PlusOnlyItems.Contains(rope) && ropeRecipe == !FandomMode.IsFull,
                 $"Escape Rope : Calamity++ seulement, recette {ropeRecipe}");
-            // Noms secrets (14/12) : objets et tuiles de Calamity utilisés
+            // Secret names (14/12): Calamity items and tiles used
             Expect(new[] { "Exoblade", "HeavenlyGale", "MagnomalyCannon", "Photoviscerator", "Celestus", "Supernova", "VividClarity", "SubsumingVortex",
                     "CosmicImmaterializer", "AuricTeslaHeadMagic", "AuricTeslaBodyArmor", "AuricTeslaCuisses", "AuricBar" }.All(n => ModContent.TryFind("CalamityMod", n, out ModItem _))
                 && ModContent.TryFind("CalamityMod", "AuricOre", out ModTile _) && ModContent.TryFind("CalamityMod", "AeroSlime", out ModNPC _),
                 "Noms secrets : objets de Calamity trouvés (Jharim, YuH, Dron)");
-            // Aetherial Guardian, Olistene (14/12) : nom du wiki, butin de l'infobox, Taming, autel posé dans Caelus
+            // Aetherial Guardian, Olistene (14/12): wiki name, infobox loot, Taming, altar placed in Caelus
             int olistene = ModContent.NPCType<Content.NPCs.Olistene.Olistene>();
             bool olisteneLoot = Main.ItemDropsDB.GetRulesForNPCID(olistene, false).Count > 0;
             Expect(WikiNames.FindNPCs("Aetherial Guardian, Olistene").Contains(olistene) && olisteneLoot
                 && Common.Taming.TamingSystem.Get(Content.NPCs.Olistene.Olistene.TamingKey) != null,
                 $"Olistene : nom résolu, butin {olisteneLoot}, Taming");
-            // Mechanical Horde (14/12) : ennemis et boss de chaque vague trouvés (tableau de la page)
+            // Mechanical Horde (14/12): enemies and bosses of each wave found (the page's table)
             int[] hordeEnemies = { 3, 4, 5, 5, 7, 6, 7, 6, 4, 0 }, hordeBosses = { 0, 2, 1, 2, 1, 1, 1, 1, 1, 4 };
             string hordeFound = string.Join(" ", Enumerable.Range(1, 10).Select(w =>
                 $"{w}:{Common.Events.MechanicalHorde.WaveEnemies(w).Length}/{Common.Events.MechanicalHorde.WaveBoss(w).Length}"));
             Expect(Enumerable.Range(1, 10).All(w => Common.Events.MechanicalHorde.WaveEnemies(w).Length == hordeEnemies[w - 1]
                     && Common.Events.MechanicalHorde.WaveBoss(w).Length == hordeBosses[w - 1]),
                 "Mechanical Horde : ennemis/boss par vague " + hordeFound);
-            // Pièces d'échecs de l'utilisateur (14/12) : 6 pièces en bleu et en rose
+            // The user's chess pieces (14/12): 6 pieces in blue and in pink
             int chessPieces = new[] { "Pawn", "Knight", "Bishop", "Rook", "Queen", "King" }
                 .Sum(n => (Mod.FileExists("Assets/Chess/" + n + "_B.rawimg") ? 1 : 0) + (Mod.FileExists("Assets/Chess/" + n + "_P.rawimg") ? 1 : 0));
-            // (le serveur ne charge pas les textures : fichiers du .tmod, PNG convertis en .rawimg)
+            // (the server does not load textures: files of the .tmod, PNGs converted to .rawimg)
             Expect(chessPieces == 12, $"Holographic Chessboard : {chessPieces}/12 sprites de pièces");
-            // Retour du 13/12 : Twins au curseur (Calamity++ 40 s, 3 s de répit, premier œil enragé), calmes de Cryogen et
-            // Pyrogen (60 s), Slime Gun et Sparkle Slime Balloons fabricables hors Full Fandom seulement
+            // Feedback of 13/12: Twins at the cursor (Calamity++ 40 s, 3 s of respite, first eye enraged), calm periods of Cryogen and
+            // Pyrogen (60 s), Slime Gun and Sparkle Slime Balloons craftable outside Full Fandom only
             bool slimeGun = Main.recipe.Take(Recipe.numRecipes).Any(r => r.createItem.type == ItemID.SlimeGun);
             bool balloons = Main.recipe.Take(Recipe.numRecipes).Any(r => r.createItem.type == ItemID.GelBalloon);
             Expect(Common.Taming.TamingSystem.Get("The Twins").Goal == (plus ? 2400 : 3600)
@@ -1010,13 +1010,13 @@ namespace CalamityFandom.Common.Debug
                 && Common.Taming.TamingSystem.Get("Cryogen").Calm == (plus ? 3600 : 0) && Common.Taming.TamingSystem.Get("Pyrogen").Calm == (plus ? 3600 : 0)
                 && slimeGun == !FandomMode.IsFull && balloons == !FandomMode.IsFull,
                 $"Taming (13/12) : Twins, calmes de Cryogen et Pyrogen, recettes Slime Gun {slimeGun} / Sparkle Slime Balloon {balloons} (hors Full Fandom)");
-            // Fate (Taming du Wall of Flesh, 08/12) : réduction de la Rage de 35 % à 60 %, butin du mur apprivoisé
+            // Fate (Wall of Flesh Taming, 08/12): Rage reduction from 35% to 60%, loot of the tamed wall
             Expect(System.Math.Abs(Content.Items.Taming.FatePlayer.RageDR(0.35f) - 0.35f) < 0.001f
                 && System.Math.Abs(Content.Items.Taming.FatePlayer.RageDR(1.10f) - 0.60f) < 0.001f
                 && Main.ItemDropsDB.GetRulesForNPCID(NPCID.WallofFlesh, false).OfType<LeadingConditionRule>()
                     .Any(r => r.ChainedRules.Any(c => c.RuleToChain is CommonDrop d && d.itemId == ModContent.ItemType<Content.Items.Taming.Fate>())),
                 "Fate : Rage 35-60 % de réduction, lâché par le Wall of Flesh apprivoisé");
-            // Bloated Gel (Taming de King Slime, 09/12) : butin du roi apprivoisé, équipe 6 des spectateurs, PNJ de boss
+            // Bloated Gel (King Slime Taming, 09/12): loot of the tamed king, spectators' team 6, boss NPC
             static NPC Fake(int type) { var n = new NPC(); n.SetDefaults(type); n.active = true; n.whoAmI = Main.maxNPCs - 1; return n; }
             Expect(Main.ItemDropsDB.GetRulesForNPCID(NPCID.KingSlime, false).OfType<LeadingConditionRule>()
                     .Any(r => r.ChainedRules.Any(c => c.RuleToChain is CommonDrop d && d.itemId == ModContent.ItemType<Content.Items.Taming.BloatedGel>()))
@@ -1027,12 +1027,12 @@ namespace CalamityFandom.Common.Debug
                 && !Content.Items.Taming.SpectatorSystem.IsBossNPC(Fake(NPCID.Pumpking))
                 && !Content.Items.Taming.SpectatorSystem.IsBossNPC(Fake(NPCID.DD2Betsy)),
                 "Bloated Gel : lâchée par King Slime apprivoisé, équipe 6, boss reconnus (pas les ennemis ni les événements)");
-            // Retour du 11/12 : un slime né de King Slime ne fait pas durer le combat (sinon l'état du porteur restait figé)
-            // Retour du 13/12 : un boss ne tient le combat que près d'un combattant vivant (joueur 0 prêté le temps du test)
+            // Feedback of 11/12: a slime born from King Slime does not prolong the fight (otherwise the holder's state stayed frozen)
+            // Feedback of 13/12: a boss only keeps the fight going near a living fighter (player 0 lent for the test)
             NPC child = Fake(NPCID.BlueSlime);
             child.GetGlobalNPC<Content.Items.Taming.SpectatorNPC>().FromBoss = true;
             NPC king = Fake(NPCID.KingSlime);
-            // [technique] Joueur neuf (le joueur 0 du serveur, créé avant le chargement des mods, n'a pas de ModPlayer)
+            // [technique] Fresh player (the server's player 0, created before mods load, has no ModPlayer)
             Player saved = Main.player[0];
             Player fighter = new Player { whoAmI = 0 };
             bool alone = Content.Items.Taming.SpectatorSystem.IsFightNPC(king), near, far, childFight;
@@ -1053,12 +1053,12 @@ namespace CalamityFandom.Common.Debug
             }
             Expect(!childFight && near && !far && !alone,
                 $"Bloated Gel : nés d'un boss hors combat {!childFight}, boss près d'un combattant {near}, loin {!far}, sans joueur {!alone}");
-            // Heaven's Crown (09/12) : objet cité sans page (Calamity++ seulement), butin du Heavenly Ogsculite
+            // Heaven's Crown (09/12): item cited without a page (Calamity++ only), loot of the Heavenly Ogsculite
             int crown = ModContent.ItemType<Content.Items.CalamityPlus.HeavensCrown>();
             Expect(WikiRecipes.ResolveItem("Heaven's Crown") == crown && Common.Modes.FullFandomHiding.PlusOnlyItems.Contains(crown)
                 && Common.Modes.FullFandomHiding.HiddenItems.Contains(crown) == FandomMode.IsFull,
                 "Heaven's Crown : résolue par son nom, Calamity++ seulement");
-            // Blocs inventés marqués « old content » (11/12) : faits quand même ; Skylac Crystal dans le butin du Crystalfish
+            // Invented blocks marked "old content" (11/12): made anyway; Skylac Crystal in the Crystalfish's loot
             int skylacCrystal = WikiRecipes.ResolveItem("Skylac Crystal");
             var fishRates = new List<DropRateInfo>();
             foreach (int t in WikiNames.FindNPCs("Illuminal Crystalfish"))
@@ -1068,7 +1068,7 @@ namespace CalamityFandom.Common.Debug
                 && WikiRecipes.ResolveItem("Reinforced Noctiplate") > 0
                 && fishRates.Any(r => r.itemId == skylacCrystal),
                 "Skylac Crystal, Darksand, Reinforced Acidplate/Noctiplate créés ; Skylac Crystal lâchée par l'Illuminal Crystalfish");
-            // Tables et établis de Tales of the Aquatic (11/12) : 32 meubles, 24 avec recette (wiki pour le Bronze, [choix] sinon)
+            // Tables and workbenches of Tales of the Aquatic (11/12): 32 furniture pieces, 24 with a recipe (wiki for Bronze, [choix] otherwise)
             var ctotaRecipes = Content.Tiles.Furniture.CTotAFurniture.Sets
                 .SelectMany(set => new[] { set + " Table", set + " Work Bench" })
                 .Select(n => (name: n, type: WikiRecipes.ResolveItem(n))).ToList();
@@ -1077,7 +1077,7 @@ namespace CalamityFandom.Common.Debug
                 && ctotaRecipes.Count(f => Main.recipe.Take(Recipe.numRecipes).Any(r => r.createItem.type == f.type && !r.Disabled)) == 24
                 && skylacTable > 0 && TileID.Sets.RoomNeeds.CountsAsTable.Contains(ContentSamples.ItemsByType[skylacTable].createTile),
                 "Tables et Work Benches de Tales of the Aquatic : 32 meubles, 24 recettes, comptent comme tables");
-            // Schémas du Cyber Draedon (11/12) : « Encrypted Schematic (Hell) » et « Schematic » = noms de Calamity
+            // Cyber Draedon schematics (11/12): "Encrypted Schematic (Hell)" and "Schematic" = Calamity's names
             var draedonRates = new List<DropRateInfo>();
             foreach (int t in WikiNames.FindNPCs("Cyber Draedon"))
                 foreach (var r in Main.ItemDropsDB.GetRulesForNPCID(t, false))
@@ -1086,7 +1086,7 @@ namespace CalamityFandom.Common.Debug
                 || !ModContent.TryFind<ModItem>("CalamityMod", "EncryptedSchematicSunkenSea", out var schemSea)
                 || (draedonRates.Any(r => r.itemId == schemHell.Type) && draedonRates.Any(r => r.itemId == schemSea.Type)),
                 "le Cyber Draedon lâche les schémas de l'Underworld et du Sunken Sea");
-            // The Void (12/12) : dimension SubworldLibrary, Cave Entrance, Pale Moss, faune
+            // The Void (12/12): SubworldLibrary dimension, Cave Entrance, Pale Moss, fauna
             Expect(SubworldLibrary.SubworldSystem.GetIndex<Content.Subworlds.TheVoid.TheVoid>() >= 0
                 && ModContent.TryFind<ModTile>("CalamityFandom/SallowrackTile", out _)
                 && ModContent.TryFind<ModNPC>("CalamityFandom/Glowflies", out _) && ModContent.TryFind<ModNPC>("CalamityFandom/ChasmBeast", out _)
@@ -1099,7 +1099,7 @@ namespace CalamityFandom.Common.Debug
                 "Secretary : bannière, 5 000 000 PV, immunisée à tout, queue à 100 de contact");
             Expect(VoidGenCheck(out string voidReport), "The Void : génération " + voidReport);
             Report("The Void : génération " + voidReport);
-            // Caelus (12/12) : dimension, Q.C.S.T.T. fabricable (pièces créées), pièces lâchées par les Wulfrum
+            // Caelus (12/12): dimension, Q.C.S.T.T. craftable (parts created), parts dropped by the Wulfrum
             int qcstt = ModContent.ItemType<Content.Subworlds.Caelus.QCSTT>();
             var wulfrumRates = new List<DropRateInfo>();
             if (ModContent.TryFind<ModNPC>("CalamityMod/WulfrumDrone", out var drone))
@@ -1112,33 +1112,33 @@ namespace CalamityFandom.Common.Debug
                 "Caelus : dimension, Q.C.S.T.T. fabricable, 7 pièces, lâchées par le Wulfrum Drone");
             Expect(CaelusGenCheck(out string caelusReport), "Caelus : génération " + caelusReport);
             Report("Caelus : génération " + caelusReport);
-            // The Exosphere (12/12) : plateformes, portail de Rusted Pipes reconnu
+            // The Exosphere (12/12): platforms, Rusted Pipes portal recognized
             Expect(ExosphereCheck(out string exoReport), "The Exosphere : " + exoReport);
             Report("The Exosphere : " + exoReport);
-            // Sanctuaires du Hallow et de l'Astral (14/12)
+            // Hallow and Astral sanctuaries (14/12)
             Expect(ShrinesCheck(out string shrineReport), "Sanctuaires : " + shrineReport);
             Report("Sanctuaires : " + shrineReport);
-            // Dragon's Aerie (14/12) : génération
+            // Dragon's Aerie (14/12): generation
             Expect(AerieCheck(out string aerieReport), "Dragon's Aerie : " + aerieReport);
             Report("Dragon's Aerie : " + aerieReport);
-            // Plagued Jungle / Tarragon Remains (12/12) : taches posées dans une Jungle de test
+            // Plagued Jungle / Tarragon Remains (12/12): patches placed in a test Jungle
             Expect(JunglePatchCheck(out string patchReport), "Biomes de la Jungle : " + patchReport);
             Report("Biomes de la Jungle : " + patchReport);
-            // Bloody Corn Maze (12/12) : sol de test, structures, chemin de la porte au Judgement Hall
+            // Bloody Corn Maze (12/12): test floor, structures, path from the door to the Judgement Hall
             Expect(CornMazeCheck(out string mazeReport), "Bloody Corn Maze : " + mazeReport);
             Report("Bloody Corn Maze : " + mazeReport);
-            // Evil Island (12/12) : les deux îles, coffre verrouillé et arme
+            // Evil Island (12/12): both islands, locked chest and weapon
             foreach (bool crimson in new[] { true, false })
             {
                 Expect(EvilIslandCheck(crimson, out string islandReport), "Evil Island : " + islandReport);
                 Report("Evil Island : " + islandReport);
             }
-            // Armes « Mindustry » (11/12) : noms du wiki avec guillemets résolus
+            // "Mindustry" weapons (11/12): wiki names with quotes resolved
             Expect(WikiRecipes.ResolveItem("AAMG \"Disperse\"") == ModContent.ItemType<Content.Items.Weapons.Ranged.AAMGDisperse>()
                 && WikiRecipes.ResolveItem("HPST \"Malign\"") == ModContent.ItemType<Content.Items.Weapons.Magic.HPSTMalign>()
                 && WikiRecipes.ResolveItem("OPFT \"Sublimate\"") == ModContent.ItemType<Content.Items.Weapons.Ranged.OPFTSublimate>(),
                 "AAMG, HPST et OPFT : résolus par leur nom du wiki");
-            // Motherbrain (Taming de la Queen Bee, 10/12) : butin de la reine apprivoisée, abeille pilotée
+            // Motherbrain (Queen Bee Taming, 10/12): loot of the tamed queen, piloted bee
             Expect(Main.ItemDropsDB.GetRulesForNPCID(NPCID.QueenBee, false).OfType<LeadingConditionRule>()
                     .Any(r => r.ChainedRules.Any(c => c.RuleToChain is CommonDrop d && d.itemId == ModContent.ItemType<Content.Items.Taming.Motherbrain>()))
                 && Main.projFrames[ModContent.ProjectileType<Content.Items.Taming.MotherbrainDrone>()] == 4,
@@ -1150,25 +1150,25 @@ namespace CalamityFandom.Common.Debug
                 "Taming : projectiles du Slime Gun, du Sparkle Slime Balloon et de la Green Solution : "
                 + string.Join(", ", new[] { ItemID.SlimeGun, ItemID.GelBalloon, ItemID.GreenSolution }.Select(i => Common.Taming.TamingMethods.Shoot(i))));
             Expect(Common.Taming.TamingSystem.EntryOf(NPCID.Spazmatism)?.Key == "The Twins", "Taming : Spazmatism fait partie des Twins");
-            // King Slime : 5 min en Full Fandom (page), 3 min en Calamity++ (Balance/taming.json)
+            // King Slime: 5 min in Full Fandom (page), 3 min in Calamity++ (Balance/taming.json)
             float slimeGoal = Common.Taming.TamingSystem.Get("King Slime").Goal;
             Expect(slimeGoal == (FandomMode.IsPlus ? 3 : 5) * 60 * 60, $"Taming : objectif de King Slime ({slimeGoal / 3600f} min)");
-            // Route sans tuer : Yharon Soul Fragment chez les ennemis du Solar Pillar (Slime Gun : contrôle du 13/12 plus haut,
-            // recette de Calamity++ seulement)
+            // No-kill route: Yharon Soul Fragment from the Solar Pillar's enemies (Slime Gun: check of 13/12 above,
+            // Calamity++-only recipe)
             var solarRates = new List<DropRateInfo>();
             foreach (var r in Main.ItemDropsDB.GetRulesForNPCID(NPCID.SolarSolenian, false))
                 r.ReportDroprates(solarRates, new DropRateInfoChainFeed(1f));
             Expect(solarRates.Any(r => r.itemId == ModContent.ItemType<CalamityMod.Items.Materials.YharonSoulFragment>()),
                 "Taming : Yharon Soul Fragment lâché par les Selenians");
             Expect(ModContent.NPCType<Content.NPCs.Perforators.EstrangedSonHead>() > 0, "Taming : Estranged Son");
-            // Portages du 31/10 : leurs recettes du wiki s'appliquent (Terra Edge, Lightning Hawk, Plague Hive)
+            // Ports of 31/10: their wiki recipes apply (Terra Edge, Lightning Hawk, Plague Hive)
             foreach (int ported in new[] { ModContent.ItemType<Content.Legacy.Items.Weapons.Melee.TerraEdge>(),
                 ModContent.ItemType<Content.Legacy.Items.Weapons.Typeless.LightningHawk>(), ModContent.ItemType<Content.Legacy.Items.Accessories.PlagueHive>(),
                 ModContent.ItemType<Content.Legacy.Items.Weapons.Melee.Devastation>(), ModContent.ItemType<Content.Items.Tools.AstralHammer>(),
                 ModContent.ItemType<Content.Items.Weapons.Melee.FrostBlade>(), ModContent.ItemType<Content.Items.Weapons.Melee.ElementalClaymore>(),
                 ModContent.ItemType<Content.Items.Weapons.Rogue.CatastropheClaycore>(), ModContent.ItemType<Content.Items.Weapons.Magic.ThePrincess>(),
                 ModContent.ItemType<Content.Legacy.Items.Weapons.Rogue.AlphaVirus>(),
-                // 02/11 : Gravitonomy Pike, accessoires, munitions
+                // 02/11: Gravitonomy Pike, accessories, ammunition
                 ModContent.ItemType<Content.Items.Weapons.Melee.GravitonomyPike>(), ModContent.ItemType<Content.Items.Accessories.DisorderfulSoulArtifact>(),
                 ModContent.ItemType<Content.Items.Accessories.WormMeal>(), ModContent.ItemType<Content.Legacy.Items.Ammo.ArcticArrow>(),
                 ModContent.ItemType<Content.Legacy.Items.Ammo.EnhancedNanoRound>(), ModContent.ItemType<Content.Legacy.Items.Ammo.SuperballBullet>(),
@@ -1276,11 +1276,11 @@ namespace CalamityFandom.Common.Debug
                 ModContent.ItemType<Content.Items.Armor.CatarachedraeBoots>() ,
                 ModContent.ItemType<Content.Items.Weapons.Ranged.AAMGDisperse>(), ModContent.ItemType<Content.Items.Weapons.Ranged.OPFTSublimate>(),
                 ModContent.ItemType<Content.Items.Weapons.Magic.HPSTMalign>() })
-                // masqué dans ce mode (Vermillion Angel, Virid Vangar en Calamity++ : l'objet de Calamity le remplace, 07/12)
+                // hidden in this mode (Vermillion Angel, Virid Vangar in Calamity++: Calamity's item replaces it, 07/12)
                 Expect(Common.Modes.FullFandomHiding.HiddenItems.Contains(ported)
                     || Main.recipe.Take(Recipe.numRecipes).Any(r => r.createItem.type == ported && !r.Disabled),
                     $"recette du wiki de {Lang.GetItemNameValue(ported)}");
-            // Ensemble « War » (31/10) : armes de l'armée gobeline, butin des pages d'objets
+            // "War" set (31/10): goblin army weapons, loot from item pages
             var archerRates = new List<DropRateInfo>();
             foreach (var r in Main.ItemDropsDB.GetRulesForNPCID(NPCID.GoblinArcher, false))
                 r.ReportDroprates(archerRates, new DropRateInfoChainFeed(1f));
@@ -1289,20 +1289,20 @@ namespace CalamityFandom.Common.Debug
             int alphaVirus = ModContent.ItemType<Content.Legacy.Items.Weapons.Rogue.AlphaVirus>();
             Expect(Main.recipe.Take(Recipe.numRecipes).Any(r => r.createItem.type == ModContent.ItemType<CalamityMod.Items.Weapons.Rogue.Celestus>()
                 && r.HasIngredient(alphaVirus)), "recette du wiki de Celestus (avec l'Alpha Virus)");
-            // 02/11 : Augur of the Void de Calamity sous le nom du wiki, murs du wiki qui se posent
+            // 02/11: Calamity's Augur of the Void under the wiki name, wiki walls that can be placed
             if (ModContent.TryFind<ModItem>("CalamityMod", "AuguroftheVoid", out var augur))
                 Expect(WikiRecipes.ResolveItem("Augar of the Elements") == augur.Type, "Augur of the Void renommé Augar of the Elements");
-            // 18/11 : la Statigel s'améliore depuis la Gel armor (recette du wiki)
+            // 18/11: Statigel upgrades from the Gel armor (wiki recipe)
             Expect(Main.recipe.Take(Recipe.numRecipes).Any(r => r.createItem.type == ModContent.ItemType<CalamityMod.Items.Armor.Statigel.StatigelArmor>()
                 && r.HasIngredient(ModContent.ItemType<Content.Items.Armor.GelArmor>())), "recette du wiki de la Statigel Armor (avec la Gel Armor)");
-            // 18/11 : la Rogue Emblem de Calamity est la Spy Emblem du wiki
+            // 18/11: Calamity's Rogue Emblem is the wiki's Spy Emblem
             if (ModContent.TryFind<ModItem>("CalamityMod", "RogueEmblem", out var rogueEmblem))
                 Expect(WikiRecipes.ResolveItem("Spy Emblem") == rogueEmblem.Type, "Rogue Emblem renommée Spy Emblem");
-            // 18/11 : The Inventors (boss inventé) : émetteur fabricable, apprivoisement, butin
+            // 18/11: The Inventors (invented boss): craftable emitter, taming, loot
             Expect(Main.recipe.Take(Recipe.numRecipes).Any(r => r.createItem.type == ModContent.ItemType<Content.Items.Placeables.WulfrumSignalTransmitter>() && !r.Disabled),
                 "recette du wiki du Wulfrum Signal Transmitter");
             Expect(Common.Taming.TamingSystem.Get(Content.NPCs.Inventors.InventorsDiamondRing.Key) != null, "The Inventors apprivoisables (Diamond Ring)");
-            // 19/11 : ennemis générés depuis les infobox, poissons-sacs, butin des ennemis du wiki
+            // 19/11: enemies generated from the infoboxes, bag fish, loot of the wiki's enemies
             int wikiEnemies = Content.NPCs.WikiEnemy.All.Count(e => ModContent.TryFind<ModNPC>("CalamityFandom", e.Name, out _));
             Expect(wikiEnemies >= 60 && wikiEnemies == Content.NPCs.WikiEnemy.All.Count, $"ennemis du wiki générés : {wikiEnemies}/{Content.NPCs.WikiEnemy.All.Count}");
             Expect(Content.NPCs.WikiEnemy.FindBuff("On Fire!") == BuffID.OnFire, "ennemis du wiki : debuff trouvé par son nom");
@@ -1311,7 +1311,7 @@ namespace CalamityFandom.Common.Debug
             foreach (string looted in new[] { "Creature Capsule", "Guardians Wrath", "Hailberd", "Pizza Wheel", "Sign of the Operator", "Elder Berry", "Metamorphic Stone" })
                 Expect(!WikiLoot.MissingItems.ContainsKey(looted) && WikiRecipes.ResolveItem(looted) > 0, $"{looted} trouvé par le butin");
             Expect(Main.ItemDropsDB.GetRulesForNPCID(ModContent.NPCType<Content.NPCs.Inventors.JohnWulfrum>()).Count > 0, "butin des Inventors");
-            // 19/11 : Pyrogen (boss inventé) : butin de la page, apprivoisement, invocation par la Cryo Key
+            // 19/11: Pyrogen (invented boss): the page's loot, taming, summoned by the Cryo Key
             var pyroRates = new List<DropRateInfo>();
             foreach (var r in Main.ItemDropsDB.GetRulesForNPCID(ModContent.NPCType<Content.NPCs.Pyrogen.Pyrogen>(), false))
                 r.ReportDroprates(pyroRates, new DropRateInfoChainFeed(1f));
@@ -1327,7 +1327,7 @@ namespace CalamityFandom.Common.Debug
             foreach (var r in Main.ItemDropsDB.GetRulesForItemID(dishBag))
                 r.ReportDroprates(pbgRates, new DropRateInfoChainFeed(1f));
             Expect(pbgRates.Any(r => r.itemId == ModContent.ItemType<Content.Items.Weapons.Rogue.ContaminatedDish>()), "le Plaguebringer Goliath lâche la Contaminated Dish");
-            // 19/11 : Wulfrum Excavator (boss inventé) : butin de la page, apprivoisement, Wulfrum Lenses et Fusion Array
+            // 19/11: Wulfrum Excavator (invented boss): the page's loot, taming, Wulfrum Lenses and Fusion Array
             var excavatorRates = new List<DropRateInfo>();
             foreach (var r in Main.ItemDropsDB.GetRulesForNPCID(ModContent.NPCType<Content.NPCs.WulfrumExcavator.WulfrumExcavatorHead>(), false))
                 r.ReportDroprates(excavatorRates, new DropRateInfoChainFeed(1f));
@@ -1337,7 +1337,7 @@ namespace CalamityFandom.Common.Debug
             Expect(Common.Taming.TamingSystem.Get(Content.NPCs.WulfrumExcavator.WulfrumExcavatorHead.TamingKey) != null, "Wulfrum Excavator apprivoisable (filons)");
             Expect(Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == ModContent.ItemType<Content.Items.Armor.WulfrumMiningHelmet>()),
                 "recette du wiki du Wulfrum Mining Helmet (avec les Wulfrum Lenses)");
-            // 19/11 : Acidsighter (boss inventé) : butin de la page, sac, invocation
+            // 19/11: Acidsighter (invented boss): the page's loot, bag, summon
             var acidRates = new List<DropRateInfo>();
             foreach (var r in Main.ItemDropsDB.GetRulesForNPCID(ModContent.NPCType<Content.NPCs.Acidsighter.Acidsighter>(), false))
                 r.ReportDroprates(acidRates, new DropRateInfoChainFeed(1f));
@@ -1349,12 +1349,12 @@ namespace CalamityFandom.Common.Debug
                 Expect(acidRates.Any(r => r.itemId == looted), $"l'Acidsighter lâche {Lang.GetItemNameValue(looted)}");
             Expect(Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == ModContent.ItemType<Content.Items.SummonItems.PoisonedSclera>()),
                 "recette du wiki du Poisoned Sclera");
-            // 19/11 : Grand Thunder Cnidrion (boss inventé) : butin de la page
+            // 19/11: Grand Thunder Cnidrion (invented boss): the page's loot
             var gtcRates = new List<DropRateInfo>();
             foreach (var r in Main.ItemDropsDB.GetRulesForNPCID(ModContent.NPCType<Content.NPCs.GrandThunderCnidrion.GrandThunderCnidrion>(), false))
                 r.ReportDroprates(gtcRates, new DropRateInfoChainFeed(1f));
             Expect(gtcRates.Any(r => r.itemId == ModContent.ItemType<Content.Items.Weapons.Ranged.TalonBurst>()), "le Grand Thunder Cnidrion lâche le Talon Burst");
-            // 19/11 : lot N, objets lâchés par des ennemis déjà dans le jeu
+            // 19/11: batch N, items dropped by enemies already in the game
             var pbgLot = new List<DropRateInfo>();
             foreach (var r in Main.ItemDropsDB.GetRulesForNPCID(ModContent.NPCType<CalamityMod.NPCs.PlaguebringerGoliath.PlaguebringerGoliath>(), false))
                 r.ReportDroprates(pbgLot, new DropRateInfoChainFeed(1f));
@@ -1364,17 +1364,17 @@ namespace CalamityFandom.Common.Debug
                 Expect(pbgLot.Any(r => r.itemId == looted), $"le Plaguebringer Goliath lâche {Lang.GetItemNameValue(looted)}");
             foreach (string looted in new[] { "Cursed Spear", "Earthen Clicker", "Nightform", "Ghast Relic", "Purgatory Blaster", "Dragon Flame Barrage", "Yggdrasil Core", "Spear of Liberty", "Babil Destruction Core", "Sandstorm (weapon)", "Divine Intervention" })
                 Expect(!WikiLoot.MissingItems.ContainsKey(looted) && WikiRecipes.ResolveItem(looted) > 0, $"{looted} trouvé par le butin");
-            // 19/11 : lot AI, la Scroll Press sert de Loom, Sawmill et Dye Vat
+            // 19/11: batch AI, the Scroll Press acts as Loom, Sawmill and Dye Vat
             Expect(TileLoader.GetTile(ModContent.TileType<Content.Tiles.ScrollPressTile>()).AdjTiles.Contains(TileID.Loom), "la Scroll Press sert de Loom");
-            // 19/11 : lot AG, ruées du wiki ajoutées au système de ruées de Calamity
+            // 19/11: batch AG, wiki dashes added to Calamity's dash system
             Expect(CalamityMod.CalPlayer.Dashes.PlayerDashManager.FindByID(Content.Items.Accessories.MobiliteDash.ID, out _)
                 && CalamityMod.CalPlayer.Dashes.PlayerDashManager.FindByID(Content.Items.Accessories.RavenousDash.ID, out _), "ruées du Mobilite Core et du Ravenous Soul Artifact enregistrées");
-            // 19/11 : lot AE, Dead Star's Laser Rifle lâchée par Astrum Deus en Death
+            // 19/11: batch AE, Dead Star's Laser Rifle dropped by Astrum Deus in Death
             var deusRates = new List<DropRateInfo>();
             foreach (var r in Main.ItemDropsDB.GetRulesForNPCID(ModContent.NPCType<CalamityMod.NPCs.AstrumDeus.AstrumDeusHead>(), false))
                 r.ReportDroprates(deusRates, new DropRateInfoChainFeed(1f));
             Expect(deusRates.Any(r => r.itemId == ModContent.ItemType<Content.Items.Weapons.Ranged.DeadStarsLaserRifle>()), "Astrum Deus lâche la Dead Star's Laser Rifle");
-            // 19/11 : Aquatic Hypercomputer, une tuile par étape, recettes à chaque étape
+            // 19/11: Aquatic Hypercomputer, one tile per stage, recipes at each stage
             foreach (int stageTile in Content.Tiles.Hypercomputer.HypercomputerTile.StageTiles)
                 Expect(Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.requiredTile.Contains(stageTile)),
                     $"recettes du wiki à l'étape {TileLoader.GetTile(stageTile).Name} de l'Aquatic Hypercomputer");
@@ -1383,35 +1383,35 @@ namespace CalamityFandom.Common.Debug
             Expect(TileLoader.GetTile(ModContent.TileType<Content.Tiles.Hypercomputer.AquaticHypercomputerFinished>()).AdjTiles.Contains(ModContent.TileType<CalamityMod.Tiles.Furniture.CraftingStations.DraedonsForge>()),
                 "l'Aquatic Hypercomputer complet fait Draedon's Forge");
             Expect(WikiNames.FindNPCs("Pyrogen").Contains(ModContent.NPCType<Content.NPCs.Pyrogen.Pyrogen>()), "Pyrogen trouvé par son nom");
-            // 13/11 : Skynamite de Calamity sous le nom du wiki
+            // 13/11: Calamity's Skynamite under the wiki name
             if (ModContent.TryFind<ModItem>("CalamityMod", "Skynamite", out var skynamite))
                 Expect(WikiRecipes.ResolveItem("Aero Dynamite") == skynamite.Type, "Skynamite renommée Aero Dynamite");
             int chaoticWall = WikiRecipes.ResolveItem("Chaotic Brick Wall");
             Expect(chaoticWall > 0 && ContentSamples.ItemsByType[chaoticWall].createWall > 0, "Chaotic Brick Wall se pose (mur du wiki)");
-            // The Insacred Texts (31/10) : lâché par les Zombies (5 %) ; les infobulles des armes Rogue sont dans Items.Weapons.Rogue
+            // The Insacred Texts (31/10): dropped by Zombies (5%); Rogue weapon tooltips are in Items.Weapons.Rogue
             var zombieRates = new List<DropRateInfo>();
             foreach (var r in Main.ItemDropsDB.GetRulesForNPCID(NPCID.Zombie, false))
                 r.ReportDroprates(zombieRates, new DropRateInfoChainFeed(1f));
             Expect(zombieRates.Any(r => r.itemId == ModContent.ItemType<Content.Items.Weapons.Magic.TheInsacredTexts>()), "le Zombie lâche The Insacred Texts");
-            // Phlegm, Sea Stone Shuriken : leur page n'a pas d'infobulle
+            // Phlegm, Sea Stone Shuriken: their page has no tooltip
             var emptyRogue = ModContent.GetContent<ModItem>().Where(i => i.Mod == Mod && i is CalamityMod.Items.Weapons.Rogue.RogueWeapon
                 && i.Name != "Phlegm" && i.Name != "SeaStoneShuriken" && string.IsNullOrWhiteSpace(i.Tooltip.Value)).Select(i => i.Name).ToList();
             Expect(emptyRogue.Count == 0, $"infobulles des armes Rogue ({string.Join(", ", emptyRogue)})");
             Expect(Language.Exists("Mods.CalamityFandom.InsacredTexts.Fic" + (Content.Items.Weapons.Magic.TheInsacredTexts.FicCount - 1)),
                 "The Insacred Texts : phrases du clic droit");
-            // Slime Puppet Staff de la page (31/10) : en Full Fandom, il pose des boules de slime
+            // The page's Slime Puppet Staff (31/10): in Full Fandom, it places slime balls
             int puppetStaff = ModContent.ItemType<CalamityMod.Items.Weapons.Summon.SlimePuppetStaff>();
             Expect((ContentSamples.ItemsByType[puppetStaff].shoot == ModContent.ProjectileType<Content.Projectiles.Summon.SlimePuppetBall>()) == FandomMode.IsFull,
                 "Slime Puppet Staff : boules de slime en Full Fandom seulement");
-            // Matériaux qui se posent (31/10) : bloc plein et barre 1 x 1
+            // Placeable materials (31/10): full block and 1 x 1 bar
             int aeroplate = WikiRecipes.ResolveItem("Aeroplate"), flahium = WikiRecipes.ResolveItem("Flahium Bar");
             Expect(aeroplate > 0 && ContentSamples.ItemsByType[aeroplate].createTile > 0 && Main.tileSolid[ContentSamples.ItemsByType[aeroplate].createTile],
                 "Aeroplate se pose (bloc plein)");
             Expect(flahium > 0 && ContentSamples.ItemsByType[flahium].createTile > 0 && Main.tileFrameImportant[ContentSamples.ItemsByType[flahium].createTile],
                 "Flahium Bar se pose (barre)");
-            // Sources génériques des pages d'objets (« any Jungle enemy », « Any Boss ») : règles globales (Cent Striker absent)
-            // (31/10) « Any Boss » : un Conquest Fragment par boss, pas par segment de ver (Calamity marque ses segments boss),
-            // et pas en double quand la fiche du boss le donne déjà (Desert Scourge)
+            // Generic sources from item pages ("any Jungle enemy", "Any Boss"): global rules (Cent Striker missing)
+            // (31/10) "Any Boss": one Conquest Fragment per boss, not per worm segment (Calamity flags its segments as bosses),
+            // and not twice when the boss's entry already gives it (Desert Scourge)
             int conquest = WikiRecipes.ResolveItem("Conquest Fragment");
             bool GenericDrops(int type, int realLife)
             {
@@ -1423,7 +1423,7 @@ namespace CalamityFandom.Common.Debug
                 return Main.ItemDropsDB.GetRulesForNPCID(type, true).Except(Main.ItemDropsDB.GetRulesForNPCID(type, false))
                     .OfType<ItemDropWithConditionRule>().Any(r => r.itemId == conquest && r.condition.CanDrop(info));
             }
-            // Quantités et chances des règles génériques telles que la page les donne (1 objet ; 100 % ou 10 %)
+            // Quantities and chances of the generic rules as the page gives them (1 item; 100% or 10%)
             var genericRules = Main.ItemDropsDB.GetRulesForNPCID(NPCID.KingSlime, true).Except(Main.ItemDropsDB.GetRulesForNPCID(NPCID.KingSlime, false))
                 .OfType<ItemDropWithConditionRule>().ToList();
             int noctic = WikiRecipes.ResolveItem("Noctic Reactive Essence");
@@ -1436,7 +1436,7 @@ namespace CalamityFandom.Common.Debug
                 "« Any Boss » : pas de Conquest Fragment par segment ni en double (Desert Scourge), un pour King Slime");
             Expect(WikiLoot.GenericAdded.Count >= 14 && WikiLoot.GenericAdded.Any(g => g.Contains("Any Boss")),
                 $"butin : {WikiLoot.GenericAdded.Count} sources génériques (« Any Boss », « any Jungle enemy »...)");
-            // Draedon's Remote (Astrum Aureus) : lâché par l'Armored Digger porté ; butin du mode Mayhem gardé en Full Fandom
+            // Draedon's Remote (Astrum Aureus): dropped by the ported Armored Digger; Mayhem mode loot kept in Full Fandom
             int remote = WikiRecipes.ResolveItem("Draedon's Remote");
             Expect(remote == ModContent.ItemType<Content.Legacy.Items.SummonItems.DraedonsRemote>(), "Draedon's Remote porté");
             var diggerRates = new List<DropRateInfo>();
@@ -1448,14 +1448,14 @@ namespace CalamityFandom.Common.Debug
                 r.ReportDroprates(primeRates, new DropRateInfoChainFeed(1f));
             Expect(primeRates.Any(r => r.itemId == ModContent.ItemType<CalamityMod.Items.Materials.DubiousPlating>()),
                 "Skeletron Prime du Draedon's Remote lâche des Dubious Plating");
-            // Échecs (Brain of Cthulhu, XP-00 Hypnos) : chaque problème a bien sa solution d'après le moteur, et une seule
+            // Chess (Brain of Cthulhu, XP-00 Hypnos): each puzzle has its solution according to the engine, and only one
             var mate1Bad = Common.Taming.Chess.ChessPuzzles.Mate1.Count(p => Common.Taming.Chess.ChessPosition.FromFen(p.Fen).MatesInOne().Count != 1);
             var mate2Bad = Common.Taming.Chess.ChessPuzzles.Mate2.Count(p =>
             {
                 var pos = Common.Taming.Chess.ChessPosition.FromFen(p.Fen);
                 return pos.MatesInOne().Count > 0 || pos.MatesInTwo().Count != 1;
             });
-            // Positions possibles dans une vraie partie (31/10 : deux fous blancs sur des cases blanches avaient été vus)
+            // Positions possible in a real game (31/10: two white bishops on white squares had been seen)
             var implausible = Common.Taming.Chess.ChessPuzzles.Mate1.Concat(Common.Taming.Chess.ChessPuzzles.Mate2)
                 .Select(p => Common.Taming.Chess.ChessPosition.FromFen(p.Fen).IsPlausible(out string why) ? null : $"{p.Fen} ({why})")
                 .Where(s => s != null).ToList();
@@ -1464,7 +1464,7 @@ namespace CalamityFandom.Common.Debug
                 $"Taming : problèmes d'échecs ({Common.Taming.Chess.ChessPuzzles.Mate1.Count} mats en un, {Common.Taming.Chess.ChessPuzzles.Mate2.Count} mats en deux, {mate1Bad + mate2Bad} faux)");
             Expect(Main.recipe.Take(Recipe.numRecipes).Any(r => r.createItem.type == ModContent.ItemType<Content.Items.Taming.HolographicChessboard>()),
                 "Taming : recette du Holographic Chessboard");
-            // Proficiency (31/10) : tableau de la page chargé, Level Meters vendues par le Goblin Tinkerer
+            // Proficiency (31/10): the page's table loaded, Level Meters sold by the Goblin Tinkerer
             var levels = Common.Proficiency.ProficiencyData.Levels;
             Expect(levels.Length == 30 && levels[^1].Required == 50000 && Common.Proficiency.ProficiencyData.LevelOf(99) == 0
                 && Common.Proficiency.ProficiencyData.LevelOf(100) == 1 && Common.Proficiency.ProficiencyData.LevelOf(500000) == 30,
@@ -1473,7 +1473,7 @@ namespace CalamityFandom.Common.Debug
                 Expect(goblinShop.ActiveEntries.Count(e => e.Item.ModItem is Content.Legacy.Items.Accessories.LevelMeter) == 5, "le Goblin Tinkerer vend les 5 Level Meters");
             else
                 Expect(false, "boutique du Goblin Tinkerer introuvable");
-            // Ensembles d'armure élémentaires (31/10) : préfixe de classe qui désigne de vraies pièces (casque, plastron, jambières)
+            // Elemental armor sets (31/10): class prefix that designates real pieces (helmet, chestplate, leggings)
             var armorSets = ElementData.ArmorAffinity.Where(a => ItemLoader.ItemCount > 0 && Enumerable.Range(ItemID.Count, ItemLoader.ItemCount - ItemID.Count)
                 .Select(ItemLoader.GetItem).Where(m => m != null && m.Name.StartsWith(a.prefix, StringComparison.Ordinal))
                 .Select(m => m.Item).Count(i => i.headSlot > 0 || i.bodySlot > 0 || i.legSlot > 0) >= 3).Select(a => a.prefix).ToList();
@@ -1507,13 +1507,13 @@ namespace CalamityFandom.Common.Debug
                 Expect(Main.recipe.Take(Recipe.numRecipes).Any(r => r.createItem.type == alloy.Type && !r.Disabled), "Alloy Bar a une recette");
                 Expect(Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.requiredItem.Any(i => i.type == alloy.Type)),
                     "Alloy Bar sert d'ingrédient");
-                // Le serveur ne charge pas les textures : on vérifie le fichier dans le .tmod (PNG converti en .rawimg)
+                // The server does not load textures: the file is checked in the .tmod (PNG converted to .rawimg)
                 Expect(Mod.FileExists($"Assets/WikiItems/{alloy.Name}.rawimg") || Mod.FileExists($"Assets/WikiItems/{alloy.Name}.png"),
                     "sprite de Alloy Bar");
             }
             else
                 Expect(false, "AlloyBar introuvable");
-            // Aliments du wiki (24/10) : Titan Finger = Plenty Satisfied 4 minutes, lâché par Atlas (butin des pages d'objets)
+            // Wiki foods (24/10): Titan Finger = Plenty Satisfied for 4 minutes, dropped by Atlas (loot from item pages)
             if (Mod.TryFind<ModItem>("TitanFinger", out var finger))
             {
                 var sample = ContentSamples.ItemsByType[finger.Type];
@@ -1522,7 +1522,7 @@ namespace CalamityFandom.Common.Debug
             }
             else
                 Expect(false, "TitanFinger introuvable");
-            // Ailes du wiki (24/10) : Red Wings = vitesse 15, accélération 3, 190 de temps de vol
+            // Wiki wings (24/10): Red Wings = speed 15, acceleration 3, 190 flight time
             if (Mod.TryFind<ModItem>("RedWings", out var redWings))
             {
                 int slot = ContentSamples.ItemsByType[redWings.Type].wingSlot;
@@ -1531,7 +1531,7 @@ namespace CalamityFandom.Common.Debug
             }
             else
                 Expect(false, "RedWings introuvable");
-            // Yharim Bar géant au sol (image « The item in-game » du wiki), ramassage compris : hitbox x16
+            // Giant Yharim Bar on the ground (the wiki's "The item in-game" image), pickup included: hitbox x16
             if (Mod.TryFind<ModItem>("YharimBar", out var yharim))
                 Expect(ContentSamples.ItemsByType[yharim.Type].width == 480, $"largeur de Yharim Bar au sol : {ContentSamples.ItemsByType[yharim.Type].width}");
             else
@@ -1541,10 +1541,10 @@ namespace CalamityFandom.Common.Debug
 
         private void CheckLegacy()
         {
-            // Contenu porté depuis Calamity 2.0.1.005 : trouvable par son nom du wiki, intégré aux recettes du wiki.
-            // Portages d'objets que Calamity a seulement renommés ou refaits (décision du 23/10) : notre version en Full
-            // Fandom, l'objet actuel de Calamity (sous le nom du wiki) dans les autres modes
-            // (Starfall, Seabound Staff, Effluvium Bow : fusionnés le 28/10 par erreur, rétablis le 29/10)
+            // Content ported from Calamity 2.0.1.005: findable by its wiki name, part of the wiki recipes.
+            // Ports of items Calamity only renamed or remade (decision of 23/10): our version in Full
+            // Fandom, Calamity's current item (under the wiki name) in the other modes
+            // (Starfall, Seabound Staff, Effluvium Bow: merged on 28/10 by mistake, restored on 29/10)
             var replacedByCalamity = new HashSet<string> { "Night's Gaze", "Seabound Staff", "Effluvium Bow", "Regenator", "Storm Spray",
                 "Solar Flare", "Corroslime Staff", "Shock Grenade", "Mana Jelly", "Amidias' Spark", "Energy Staff", "Starfall",
                 "Marnite Spear", "Cursed Capper", "Luminous Striker", "The Reaper", "Warbanner of the Sun", "Rusty Medallion",
@@ -1558,21 +1558,21 @@ namespace CalamityFandom.Common.Debug
             Expect(Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == zwei && r.requiredItem.Any(i => i.type == gaze)),
                 "la recette de Zweihandromeda demande Night's Gaze");
             Expect(Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == gaze), "Night's Gaze a une recette");
-            // Sprites du wiki (tools/gen_sprites.py) : présents dans le .tmod (le serveur ne les applique pas)
+            // Wiki sprites (tools/gen_sprites.py): present in the .tmod (the server does not apply them)
             Expect(Mod.FileExists("Assets/Overrides/Generated/Items/PearlShard.rawimg"), "sprite du wiki de Conquest Fragment (tous les modes)");
             Expect(Mod.GetFileNames().Count(f => f.StartsWith("Assets/Overrides/Generated/Full/Items/")) > 200, "sprites du wiki réservés au Full Fandom");
-            // Sandy Angling Kit : porté, lâché par le Desert Scourge (butin du wiki), se vide d'objets de pêche
+            // Sandy Angling Kit: ported, dropped by the Desert Scourge (wiki loot), empties into fishing items
             int kit = WikiRecipes.ResolveItem("Sandy Angling Kit");
             Expect(kit > 0 && ItemLoader.GetItem(kit)?.Mod == Mod, "Sandy Angling Kit porté et trouvable par son nom");
             Expect(WikiLoot.Added.Any(a => a.what.StartsWith("Sandy Angling Kit")), "le Desert Scourge lâche le Sandy Angling Kit");
             Expect(kit > 0 && Main.ItemDropsDB.GetRulesForItemID(kit).Count > 0, "le Sandy Angling Kit a un contenu");
-            // Lot de portages du 22/10 : trouvables par leur nom du wiki, et lâchés là où le wiki le dit
+            // Ports batch of 22/10: findable by their wiki name, and dropped where the wiki says
             foreach (string name in new[] { "Bleached Angling Kit", "Seabound Staff", "Effluvium Bow", "Regenator", "Storm Spray", "Aquatic Discharge", "Solar Flare", "Diseased Pike", "Crimslime Staff", "Corroslime Staff", "Gehenna", "Shock Grenade", "Mana Jelly", "Fungal Carapace", "Amidias' Spark", "Energy Staff", "Starfall", "Storm Dragoon", "Soul Edge", "Elemental Eruption", "God's Bellows", "Terra Flameburster", "Deathwind", "Deathhail Staff", "Thunderstorm", "Vermillion Angel", "Virid Vangar" })
             {
                 int type = WikiRecipes.ResolveItem(name);
                 Expect(type > 0 && ItemLoader.GetItem(type)?.Mod.Name == ExpectedOwner(name), $"{name} : {ItemLoader.GetItem(type)?.FullName} ({ExpectedOwner(name)} attendu)");
             }
-            // Full Fandom : notre Seabound Staff (butin du wiki) dans la table du Desert Scourge
+            // Full Fandom: our Seabound Staff (wiki loot) in the Desert Scourge's table
             if (FandomMode.IsFull && ModContent.TryFind<ModNPC>("CalamityMod", "DesertScourgeHead", out var desertScourge))
             {
                 int seabound = WikiRecipes.ResolveItem("Seabound Staff");
@@ -1581,14 +1581,14 @@ namespace CalamityFandom.Common.Debug
                     r.ReportDroprates(scourgeRates, new DropRateInfoChainFeed(1f));
                 Expect(seabound > 0 && scourgeRates.Any(r => r.itemId == seabound), "le Desert Scourge lâche le Seabound Staff");
             }
-            // Lot du 26/10 : objets qui débloquent des recettes ou du butin du wiki
+            // Batch of 26/10: items that unlock wiki recipes or loot
             foreach (string name in new[] { "Psychotic Amulet", "Disseminator", "Wrath of the Ancients", "Astral Bow", "Lazhar", "Carnage Ray", "Phantom Lance", "Eutrophic Scimitar", "Aftershock", "Sandslasher", "Asteroid Staff", "Lead Core", "Surgical Glove", "Sulfuric Scale", "Flask of Plague", "Plague Balloon", "Microxodonta", "Sea Shell", "Mirage Jelly (item)", "Inverted Gar", "Glacial Crusher", "Trash of Magnus", "Blow Pipe", "The Needler", "Disease", "Reemergence", "Phlegm", "Toxic Wisdom", "Poison I-Bee", "Decomposition", "Metal Ball", "Sewer Brewer", "Terra-cotta", "Blood Clot Staff" })
             {
                 int type = WikiRecipes.ResolveItem(name);
                 Expect(type > 0 && ItemLoader.GetItem(type)?.Mod == Mod, $"{name} porté : {ItemLoader.GetItem(type)?.FullName}");
                 Expect(!WikiRecipes.Missing.ContainsKey("objet : " + name) && !WikiLoot.MissingItems.ContainsKey(name), $"{name} n'est plus introuvable");
             }
-            // Lot du 29/10 : épées courtes retirées avant 2.0.1.005 (tableau Shortstrike), portées en estoc avec leur Shortflurry
+            // Batch of 29/10: shortswords removed before 2.0.1.005 (Shortstrike table), ported as stabbing with their Shortflurry
             foreach (string name in new[] { "Leeching Dagger", "Bloody Rupture", "Ancient Shiv", "Eutrophic Shank", "Tomatus", "Night's Stabber", "Caliburn", "True Caliburn", "True Night's Stabber", "Terra Shiv", "Wulfrum Leech Dagger" })
             {
                 int type = WikiRecipes.ResolveItem(name);
@@ -1596,13 +1596,13 @@ namespace CalamityFandom.Common.Debug
                 Expect(type > 0 && Common.Shortstrike.ShortstrikeData.ByItem.ContainsKey(type), $"{name} a son Shortflurry du tableau");
                 Expect(type > 0 && Content.Shortstrike.ShortflurryRealClone.CanClone(ContentSamples.ItemsByType[type].shoot), $"{name} : clone de Shortflurry réel (estoc)");
             }
-            // Lot du 29/10 (2) : objets simples retirés avant 2.0.1.005
+            // Batch of 29/10 (2): simple items removed before 2.0.1.005
             foreach (string name in new[] { "Blood Relic", "Wulfrum Axe", "Wulfrum Hammer", "Waraxe", "Warblade", "Corrupted Crusher Blade", "Crimson Crusher Blade", "Mandible Claws", "Mandible Bow", "Raider's Glory", "Bittercold Staff", "Shadowdrop Staff", "Hell Burst" })
             {
                 int type = WikiRecipes.ResolveItem(name);
                 Expect(type > 0 && ItemLoader.GetItem(type)?.Mod == Mod, $"{name} porté : {ItemLoader.GetItem(type)?.FullName}");
             }
-            // Lot du 29/10 (3) : armes retirées en juin-juillet 2022, recettes du wiki ; Sylvan Slasher chez le Bandit
+            // Batch of 29/10 (3): weapons removed in June-July 2022, wiki recipes; Sylvan Slasher from the Bandit
             foreach (string name in new[] { "Crystal Blade", "Temporal Floe Sword", "Marnite Spear", "Sylvan Slasher", "Animus", "Blade of Enmity", "Brimlash Buster", "Phoenix Blade", "Trinity", "Fulguration Halberd", "Mariana", "Aquatic Dissolution", "Impaler", "Spectre Rifle", "Star Cannon EX", "Hadopelagic Echo", "Crystal Flare Staff", "Marked Magnum", "Revivify Potion", "Dualpoon", "Triploon", "Exo Gladius", "Cursed Capper", "Luminous Striker", "The Reaper", "Warbanner of the Sun", "Rusty Medallion", "Alchemical Flask", "Red Bow", "Seabow", "Redtide Sword", "Seashell Boomerang", "Urchin Spear", "Urchin Flail", "Wulfrum Blade", "Wulfrum Bow", "Wulfrum Staff", "Marnite Bayonet", "Charged Dart Blaster", "Lazinator", "Acceleration Round", "Cadance Potion", "Crumbling Potion", "Shattering Potion", "Frigid Bulwark" })
             {
                 int type = WikiRecipes.ResolveItem(name);
@@ -1612,7 +1612,7 @@ namespace CalamityFandom.Common.Debug
             }
             Expect(WikiLoot.Added.Any(a => a.what.StartsWith("Crystal Blade")), "le Crystal Crawler lâche la Crystal Blade");
             Expect(WikiLoot.Added.Any(a => a.what.StartsWith("Quasar")), "Astrum Deus lâche la Quasar");
-            // 30/10 : Arcanum of the Void (sac du Ceaseless Void), Microcell Cut (créée), Exo Gladius (recette du wiki)
+            // 30/10: Arcanum of the Void (Ceaseless Void's bag), Microcell Cut (created), Exo Gladius (wiki recipe)
             if (ModContent.TryFind<ModItem>("CalamityMod", "CeaselessVoidBag", out var voidBag))
             {
                 var bagRates = new List<DropRateInfo>();
@@ -1644,7 +1644,7 @@ namespace CalamityFandom.Common.Debug
             }
             else
                 Expect(false, "boutique du Bandit introuvable");
-            // The General (30/11) : boutique résolue par les noms du wiki, Halberd en Cosmilite Coins après DoG
+            // The General (30/11): shop resolved by wiki names, Halberd in Cosmilite Coins after DoG
             var generalShop = new Item[40];
             ModContent.GetInstance<Content.NPCs.TheGeneral.TheGeneral>().ModifyActiveShop(Content.NPCs.TheGeneral.TheGeneral.ShopName, generalShop);
             foreach (int t in new[] { ModContent.ItemType<Content.Items.Weapons.Lot1130.Snowgrave>(), ModContent.ItemType<Content.Items.Weapons.Lot1130.WreathofBelial>(),
@@ -1652,17 +1652,17 @@ namespace CalamityFandom.Common.Debug
                 Expect(generalShop.Any(i => i != null && i.type == t), $"The General vend {Lang.GetItemNameValue(t)}");
             Expect(Content.NPCs.TheGeneral.GeneralSystem.CosmiliteCurrency >= 0, "monnaie Cosmilite Coin enregistrée");
             Expect(Terraria.Localization.Language.Exists("Mods.CalamityFandom.NPCs.TheGeneral.Dialogue.Witch"), "répliques de The General");
-            // Stamina (30/11, 2e retour) : allègements de Balance/stamina.json en Calamity++ seulement
+            // Stamina (30/11, 2nd feedback): Balance/stamina.json reliefs in Calamity++ only
             var staminaBalance = Common.Stamina.StaminaBalance.Current;
             Expect(Config.FandomMode.IsPlus
                 ? staminaBalance.LossDivisor == 1.5f && staminaBalance.FlightLoss == 20f && staminaBalance.RestPerSecond > 0f && staminaBalance.Draught
                 : staminaBalance.LossDivisor == 1f && staminaBalance.FlightLoss == 90f && staminaBalance.RestPerSecond == 0f && !staminaBalance.Draught,
                 $"Stamina : valeurs du mode ({staminaBalance.LossDivisor}, {staminaBalance.FlightLoss})");
-            // Frozen Hell (01/12) : biome, blocs gelés (Frozen Hellstone à la pioche 280), ennemis du biome
+            // Frozen Hell (01/12): biome, frozen blocks (Frozen Hellstone at pickaxe power 280), biome enemies
             Expect(Content.Biomes.FrozenHellSystem.AshType > 0 && Content.Biomes.FrozenHellSystem.HellstoneType > 0, "Frozen Hell : Frozen Ash et Frozen Hellstone se posent");
             Expect(TileLoader.GetTile(Content.Biomes.FrozenHellSystem.HellstoneType)?.MinPick == 280, "Frozen Hellstone : pioche 280");
             Expect(WikiLoot.Added.Any(a => a.what.Contains("Demonic Bone Ash") && a.npc == ModContent.NPCType<Content.NPCs.BronzeSerpent.BronzeSerpentHead>()), "Bronze Serpent lâche de la Demonic Bone Ash");
-            // Snowman (01/12) : boutique en Chips, règles du Black Jack
+            // Snowman (01/12): shop in Chips, Black Jack rules
             var snowShop = new Item[40];
             ModContent.GetInstance<Content.NPCs.Snowman.Snowman>().ModifyActiveShop(Content.NPCs.Snowman.Snowman.ShopName, snowShop);
             Expect(Content.NPCs.Snowman.SnowmanSystem.ChipCurrency >= 0, "monnaie Chip enregistrée");
@@ -1690,80 +1690,80 @@ namespace CalamityFandom.Common.Debug
             // Coverings (01/12, lot 11)
             foreach (string w in new[] { "Determination Breaker", "Brain of the Legendary", "Jewel Core", "Void Artifact", "Butcher's Glove" })
                 Expect(WikiRecipes.ResolveItem(w) > 0, $"{w} trouvable par son nom");
-            // Devil of Vehemence (03/12) : Vehement Prayer (recette ajoutée), butin (Vehemence)
+            // Devil of Vehemence (03/12): Vehement Prayer (recipe added), loot (Vehemence)
             int prayer = ModContent.ItemType<Content.NPCs.Vehemence.VehementPrayer>();
             Expect(Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == prayer), "recette de la Vehement Prayer");
             Expect(WikiLoot.Added.Any(a => a.npc == ModContent.NPCType<Content.NPCs.Vehemence.DevilofVehemence>()) || Main.ItemDropsDB.GetRulesForNPCID(ModContent.NPCType<Content.NPCs.Vehemence.DevilofVehemence>(), false).Count > 0,
                 "le Devil of Vehemence a un butin");
-            // Sigmund (03/12) : butin de la page (Nether, Steel Kunai)
+            // Sigmund (03/12): the page's loot (Nether, Steel Kunai)
             Expect(WikiLoot.Added.Any(a => a.npc == ModContent.NPCType<Content.NPCs.Sigmund.Sigmund>() && a.what.Contains("Nether")), "Sigmund lâche du Nether");
-            // Ceasing Void (03/12) : butin de la page, Taming
+            // Ceasing Void (03/12): the page's loot, Taming
             Expect(WikiLoot.Added.Any(a => a.npc == ModContent.NPCType<Content.NPCs.CeasingVoid.CeasingVoid>() && a.what.Contains("Steel Blade")), "le Ceasing Void lâche la Steel Blade");
-            // Aquatic Shardstone (03/12) : butin de The Forbidden Lantern (page de l'objet)
+            // Aquatic Shardstone (03/12): loot of The Forbidden Lantern (the item's page)
             Expect(WikiRecipes.ResolveItem("Aquatic Shardstone") == ModContent.ItemType<Content.Items.Accessories.Lot1203.AquaticShardstone>(), "Aquatic Shardstone trouvable par son nom");
             Expect(WikiLoot.Added.Any(a => a.what.Contains("Aquatic Shardstone")), "The Forbidden Lantern lâche l'Aquatic Shardstone");
-            // Quantum Flahium Militia Device (03/12) : recette du wiki (Draedon's Forge)
+            // Quantum Flahium Militia Device (03/12): wiki recipe (Draedon's Forge)
             int militia = ModContent.ItemType<Content.Items.Accessories.Lot1203.QuantumFlahiumMilitiaDevice>();
             Expect(WikiRecipes.ResolveItem("Quantum Flahium Militia Device") == militia, "Quantum Flahium Militia Device trouvable par son nom");
-            // Rampart of Deicide (03/12) : recette du wiki (Rampart of Deities, Deicide, Catarachedrae, Bloodred Reactive Core)
+            // Rampart of Deicide (03/12): wiki recipe (Rampart of Deities, Deicide, Catarachedrae, Bloodred Reactive Core)
             int rampart = ModContent.ItemType<Content.Items.Accessories.Lot1203.RampartofDeicide>();
             Expect(WikiRecipes.ResolveItem("Rampart of Deicide") == rampart, "Rampart of Deicide trouvable par son nom");
             Expect(Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == rampart), "recette du Rampart of Deicide");
-            // Agent (03/12) : objets donnés (harpon + un autre), répliques
+            // Agent (03/12): items given (harpoon + another one), lines
             Expect(Content.NPCs.Agent.Agent.Gifts(Main.player[0]).Count >= 1, "l'Agent donne au moins un harpon");
             Expect(Terraria.Localization.Language.Exists("Mods.CalamityFandom.NPCs.Agent.Dialogue.Storm1"), "répliques de l'Agent");
-            // The Verboten One (03/12) : effets de ses ingrédients
+            // The Verboten One (03/12): effects of its ingredients
             var verboten = Content.Items.Accessories.Lot1203.TheVerbotenOne.Resolved;
             Report($"The Verboten One : {verboten.Count}/{Content.Items.Accessories.Lot1203.TheVerbotenOne.Ingredients.Length} ingrédients trouvés");
             Expect(verboten.Count >= 12, $"The Verboten One : au moins 12 ingrédients en jeu ({verboten.Count})");
-            // Meubles du 03/12 : Condenser (recette ajoutée), Plague Torch (recette du wiki), effigies
+            // Furniture of 03/12: Condenser (recipe added), Plague Torch (wiki recipe), effigies
             foreach (string w in new[] { "Condenser", "Plague Torch", "Astral Effigy", "Hallow Effigy" })
                 Expect(WikiRecipes.ResolveItem(w) > 0, $"{w} trouvable par son nom");
             int condenser = ModContent.ItemType<Content.Tiles.Furniture.Condenser>(), plagueTorch = ModContent.ItemType<Content.Tiles.Furniture.PlagueTorch>();
             Expect(Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == condenser), "recette du Condenser");
             Expect(Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == plagueTorch && r.createItem.stack == 3), "recette de la Plague Torch (3)");
-            // Seule recette du Condenser : la Condensed Acid, objet sans page (docs/OBJETS_CITES.md) : la station seulement
+            // The Condenser's only recipe: Condensed Acid, item without a page (docs/OBJETS_CITES.md): the station only
             Expect(ContentSamples.ItemsByType[condenser].createTile == ModContent.TileType<Content.Tiles.Furniture.CondenserTile>(), "le Condenser se pose");
-            // Armes du 03/12 : Li'l Mine (The Plaguebringer Goliath), Bundle o' Bones, Pine's Penetrator (The General)
+            // Weapons of 03/12: Li'l Mine (The Plaguebringer Goliath), Bundle o' Bones, Pine's Penetrator (The General)
             foreach (string w in new[] { "Li'l Mine", "Bundle o' Bones", "Pine's Penetrator" })
                 Expect(WikiRecipes.ResolveItem(w) > 0, $"{w} trouvable par son nom");
             Expect(WikiLoot.Added.Any(a => a.what.Contains("Li'l Mine")), "The Plaguebringer Goliath lâche la Li'l Mine");
             var generalShop1203 = new Item[40];
             ModContent.GetInstance<Content.NPCs.TheGeneral.TheGeneral>().ModifyActiveShop("Shop", generalShop1203);
             Expect(generalShop1203.Any(i => i != null && i.type == ModContent.ItemType<Content.Items.Weapons.Lot1203.PinesPenetrator>()), "The General vend le Pine's Penetrator");
-            // Armure Winter Soldier (03/12) : vendue par The General après la Moon Lord (boutique résolue par nom)
+            // Winter Soldier armor (03/12): sold by The General after the Moon Lord (shop resolved by name)
             foreach (string w in new[] { "Winter Soldier's Visage", "Winter Soldier's Chestplate", "Winter Soldier's Leggings" })
                 Expect(WikiRecipes.ResolveItem(w) > 0, $"{w} trouvable par son nom");
-            // Conclave Crossfire (03/12) : Tactical Shotgun + 7 Vortex Fragments à l'Ancient Manipulator (ajoutée à notre wiki)
+            // Conclave Crossfire (03/12): Tactical Shotgun + 7 Vortex Fragments at the Ancient Manipulator (added to our wiki)
             int conclave = ModContent.ItemType<Content.Items.Weapons.Ranged.ConclaveCrossfire>();
             Expect(Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == conclave && r.HasIngredient(ItemID.TacticalShotgun)), "recette de la Conclave Crossfire");
-            // Armure Cyber (03/12) : recettes ajoutées à notre wiki (Mythril Anvil), monture-wagonnet invisible
+            // Cyber armor (03/12): recipes added to our wiki (Mythril Anvil), invisible minecart mount
             foreach (int cyber in new[] { ModContent.ItemType<Content.Items.Armor.CyberHead>(), ModContent.ItemType<Content.Items.Armor.CyberBooster>(), ModContent.ItemType<Content.Items.Armor.CyberSkates>() })
                 Expect(Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == cyber), $"recette de {Lang.GetItemNameValue(cyber)}");
             Expect(MountID.Sets.Cart[ModContent.MountType<Content.Mounts.CyberGrindMount>()], "glisse Cyber = wagonnet");
-            // Forgotten Chest et Sea-Imbued Key (03/12) : clé fabriquée à l'Eutrophic Shelf (recette du wiki)
+            // Forgotten Chest and Sea-Imbued Key (03/12): key crafted at the Eutrophic Shelf (wiki recipe)
             int seaKey = WikiRecipes.ResolveItem("Sea-Imbued Key");
             Expect(seaKey == ModContent.ItemType<Content.Tiles.SunkenSea.SeaImbuedKey>() && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == seaKey), "recette de la Sea-Imbued Key");
             Expect(WikiRecipes.ResolveItem("Forgotten Chest") == ModContent.ItemType<Content.Tiles.SunkenSea.ForgottenChest>(), "Forgotten Chest trouvable par son nom");
-            // Town Slimes (03/12) : six slimes de ville et le Strange Meteorite
+            // Town Slimes (03/12): six town slimes and the Strange Meteorite
             foreach (var slime in new[] { ModContent.NPCType<Content.NPCs.TownSlimes.NinjaSlime>(), ModContent.NPCType<Content.NPCs.TownSlimes.Cataraslime>(),
                 ModContent.NPCType<Content.NPCs.TownSlimes.AstroSlime>(), ModContent.NPCType<Content.NPCs.TownSlimes.ToxicSlime>(),
                 ModContent.NPCType<Content.NPCs.TownSlimes.StiriaticSlime>(), ModContent.NPCType<Content.NPCs.TownSlimes.ThreateningSlime>() })
                 Expect(NPCID.Sets.IsTownSlime[slime] && ContentSamples.NpcsByNetId[slime].townNPC, $"slime de ville {Lang.GetNPCNameValue(slime)}");
             Expect(WikiNames.FindNPCs("Stiriatic Walkie").Count > 0 && WikiRecipes.ResolveItem("Stiriatic Bar") > 0, "Stiriatic Walkie et Stiriatic Bar (Stiriatic Slime)");
             Expect(ModContent.TryFind<ModItem>("CalamityMod", "SulphurousCrate", out _), "caisse du Sulphurous Sea (Toxic Slime)");
-            // Mega Flocko et Green Phantom (03/12)
+            // Mega Flocko and Green Phantom (03/12)
             Expect(WikiNames.FindNPCs("Mega Flocko").Contains(ModContent.NPCType<Content.NPCs.Lot1203.MegaFlocko>())
                 && WikiNames.FindNPCs("Green Phantom").Contains(ModContent.NPCType<Content.NPCs.Lot1203.GreenPhantom>()), "Mega Flocko et Green Phantom trouvés par leur nom");
             Expect(ModContent.TryFind<ModNPC>("CalamityMod", "PhantomSpirit", out var phantom) && phantom.Name.StartsWith("PhantomSpirit"), "Phantom Spirit de Calamity (Green Phantom)");
-            // Divine Hunters Staff et Rusty Flamethrower (03/12)
+            // Divine Hunters Staff and Rusty Flamethrower (03/12)
             int rustyFlamethrower = WikiRecipes.ResolveItem("Rusty Flamethrower");
             Expect(rustyFlamethrower == ModContent.ItemType<Content.Items.Weapons.Ranged.RustyFlamethrower>()
                 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == rustyFlamethrower), "recette du Rusty Flamethrower");
             Expect(WikiRecipes.ResolveItem("Divine Hunters Staff") == ModContent.ItemType<Content.Items.Weapons.Summon.DivineHuntersStaff>()
                 && ContentSamples.ProjectilesByType[ModContent.ProjectileType<Content.Projectiles.Summon.Artemilite>()].minionSlots
                  + ContentSamples.ProjectilesByType[ModContent.ProjectileType<Content.Projectiles.Summon.Apollite>()].minionSlots == 6f, "Divine Hunters Staff : 6 places");
-            // Supreme Barrier (03/12) : recette en Calamity++ seulement, immunités de Calamity trouvées
+            // Supreme Barrier (03/12): recipe in Calamity++ only, Calamity's immunities found
             int supremeBarrier = ModContent.ItemType<Content.Items.Accessories.Lot1203.SupremeBarrier>();
             Expect(Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == supremeBarrier), "recette de la Supreme Barrier (condition Calamity++)");
             foreach (string buff in new[] { "SulphuricPoisoning", "ArmorCrunch", "BrainRot", "BurningBlood", "BrimstoneFlames", "Nightwither", "HolyFlames", "GodSlayerInferno" })
@@ -1773,56 +1773,56 @@ namespace CalamityFandom.Common.Debug
                 && WikiNames.FindNPCs("Godslayerling").Contains(ModContent.NPCType<Content.NPCs.Lot1203.Godslayerling>()), "Catfish et Godslayerling trouvés par leur page");
             Expect(WikiRecipes.ResolveItem("Blank Stare") == ModContent.ItemType<Content.Items.Armor.Vanity.BlankStare>()
                 && WikiRecipes.ResolveItem("Greedy Chest") == ModContent.ItemType<Content.Items.Placeables.GreedyChest>(), "Blank Stare (Tall Man) et Greedy Chest (Snowman) trouvés par leur nom");
-            // Dragon, Giant Skeleton (03/12) : trouvés par leur page (WikiLoot, /wikispawn)
+            // Dragon, Giant Skeleton (03/12): found by their page (WikiLoot, /wikispawn)
             Expect(WikiNames.FindNPCs("Dragon").Contains(ModContent.NPCType<Content.NPCs.Lot1203.Dragon>())
                 && WikiNames.FindNPCs("Giant Skeleton").Contains(ModContent.NPCType<Content.NPCs.Lot1203.GiantSkeleton>()), "Dragon et Giant Skeleton trouvés par leur page");
             Expect(Content.NPCs.Lot1203.GiantSkeletonEvent.Odds(0) == 750_000 && Content.NPCs.Lot1203.GiantSkeletonEvent.Odds(5 * 3600) == 700_000
                 && Content.NPCs.Lot1203.GiantSkeletonEvent.Odds(1_000_000) == 50_000, "chances de l'événement des Giant Skeletons");
-            // The Turtle et Arc (03/12) : PNJ de ville, boutiques résolues
+            // The Turtle and Arc (03/12): town NPCs, shops resolved
             foreach (var (page, type) in new[] { ("The Turtle", ModContent.NPCType<Content.NPCs.Lot1203Town.TheTurtle>()), ("Arc", ModContent.NPCType<Content.NPCs.Lot1203Town.Arc>()) })
                 Expect(WikiNames.FindNPCs(page).Contains(type) && ContentSamples.NpcsByNetId[type].townNPC, $"PNJ de ville {page}");
             foreach (string sold in new[] { "Rocket Launcher", "Artisan Loaf", "Phantoplasm", "Ruinous Soul", "Ancient Shiv", "Blue Moon", "Staff of Necrosteocytes", "Shinobi Blade", "Keelhaul" })
                 Expect(WikiRecipes.ResolveItem(sold) > 0, $"boutique The Turtle / Arc : {sold}");
-            // Voidseer Mole (03/12) : marteaux nommés de Calamity trouvés
+            // Voidseer Mole (03/12): Calamity's named hammers found
             Expect(WikiNames.FindNPCs("Voidseer Mole").Contains(ModContent.NPCType<Content.NPCs.Lot1203.VoidseerMole>()), "Voidseer Mole trouvée par sa page");
             foreach (string hammer in new[] { "FallenPaladinsHammer", "Pwnagehammer", "TriactisTruePaladinianMageHammerofMight" })
                 Expect(ModContent.TryFind<ModItem>("CalamityMod", hammer, out _), $"Voidseer Mole : marteau {hammer} de Calamity");
-            // Unstable Calamity (03/12) : trouvée par sa page, Taming enregistré, Awakening de Calamity, Calamitea lâché
+            // Unstable Calamity (03/12): found by its page, Taming registered, Calamity's Awakening, Calamitea dropped
             Expect(WikiNames.FindNPCs("Unstable Calamity").Contains(ModContent.NPCType<Content.NPCs.UnstableCalamity.UnstableCalamity>()), "Unstable Calamity trouvée par sa page");
             Expect(Common.Taming.TamingSystem.Get(Content.NPCs.UnstableCalamity.UnstableCalamity.TamingKey) != null, "Taming de l'Unstable Calamity");
             Expect(ModContent.TryFind<ModItem>("CalamityMod", "LoreAwakening", out _), "Awakening (invocation de l'Unstable Calamity)");
             Expect(WikiLoot.Added.Any(a => a.npc == ModContent.NPCType<Content.NPCs.UnstableCalamity.UnstableCalamity>() && a.what.Contains("Calamitea")), "Unstable Calamity lâche du Calamitea");
-            // Ogswarm (03/12) : ennemis de l'événement trouvés, Darkscule par sa classe
+            // Ogswarm (03/12): the event's enemies found, Darkscule by its class
             foreach (string og in new[] { "Ogsculian Burrower", "Nightmare Burrower", "Bloody Burrower", "Heavenly Ogsculite" })
                 Expect(WikiNames.FindNPCs(og).Count > 0, $"Ogswarm : {og}");
             Expect(WikiNames.FindNPCs("Darkscule").Contains(ModContent.NPCType<Content.NPCs.Ogswarm.Darkscule>()), "Darkscule trouvé par sa page");
-            // Burrowers (03/12) : classes dédiées trouvées par leurs pages
+            // Burrowers (03/12): dedicated classes found by their pages
             Expect(WikiNames.FindNPCs("Ogsculian Burrower").Contains(ModContent.NPCType<Content.NPCs.Ogswarm.OgsculianBurrower>()), "Ogsculian Burrower par sa classe");
             Expect(WikiNames.FindNPCs("Bloody Burrower").Contains(ModContent.NPCType<Content.NPCs.Ogswarm.BloodyBurrower>()), "Bloody Burrower par sa classe");
-            // The Calamity (03/12) : trouvée par sa page, Taming, certificats trouvés par leurs noms
+            // The Calamity (03/12): found by its page, Taming, certificates found by their names
             Expect(WikiNames.FindNPCs("The Calamity").Contains(ModContent.NPCType<Content.NPCs.UnstableCalamity.TheCalamity>()), "The Calamity trouvée par sa page");
             Expect(Common.Taming.TamingSystem.Get(Content.NPCs.UnstableCalamity.TheCalamity.TamingKey) != null, "Taming de The Calamity");
             Expect(WikiRecipes.ResolveItem("Calamitous Certificate EX") == ModContent.ItemType<Content.Items.Misc.CalamitousCertificateEX>(), "Calamitous Certificate EX par son nom");
             Expect(WikiLoot.Added.Any(a => a.npc == ModContent.NPCType<Content.NPCs.UnstableCalamity.UnstableCalamity>() && a.what.Contains("Certificate EX")), "Unstable Calamity lâche le Certificate EX");
-            // Sanguine Shimmer (03/12) : transmutations spéciales résolues, recette de la Flower of Happiness
+            // Sanguine Shimmer (03/12): special transmutations resolved, Flower of Happiness recipe
             Expect(Common.Shimmer.SanguineShimmer.Special.Count == 2, $"Sanguine Shimmer : 2 transmutations spéciales ({Common.Shimmer.SanguineShimmer.Special.Count})");
             Expect(Common.Shimmer.SanguineShimmer.Special.TryGetValue(ModContent.ItemType<Content.Items.Accessories.Lot1203.FlowerofHappiness>(), out int dead)
                 && dead == ModContent.ItemType<Content.Items.Accessories.Lot1203.Deadflower>(), "Sanguine Shimmer : Flower of Happiness → Deadflower");
             Expect(Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == ModContent.ItemType<Content.Items.Accessories.Lot1203.FlowerofHappiness>()), "recette de la Flower of Happiness");
             Expect(ItemID.Sets.ShimmerTransformToItem[ModContent.ItemType<Content.Items.Accessories.Lot1203.Deadflower>()] == ModContent.ItemType<Content.Items.Accessories.Lot1203.FlowerofHappiness>(), "Shimmer : Deadflower → Flower of Happiness");
-            // Coco's Feather et Ha-pu Fruit (03/12) : transmutations Shimmer des objets de Rage / Adrenaline de Calamity
+            // Coco's Feather and Ha-pu Fruit (03/12): Shimmer transmutations of Calamity's Rage / Adrenaline items
             foreach (var (from, to) in new[] { ("Electrolyte Gel Pack", "Coco's Feather"), ("Starlight Fuel Cell", "Coco's Feather"), ("Ectoheart", "Coco's Feather"),
                 ("Mushroom Plasma Root", "Ha-pu Fruit"), ("Infernal Blood", "Ha-pu Fruit"), ("Red Lightning Container", "Ha-pu Fruit") })
             {
                 int a = WikiRecipes.ResolveItem(from), b = WikiRecipes.ResolveItem(to);
                 Expect(a > 0 && b > 0 && ItemID.Sets.ShimmerTransformToItem[a] == b, $"Shimmer : {from} → {to}");
             }
-            // Profusion (03/12) : trouvé par sa page, Taming, recette de l'Oddest Mushroom, butin du wiki
+            // Profusion (03/12): found by its page, Taming, Oddest Mushroom recipe, wiki loot
             Expect(WikiNames.FindNPCs("Profusion, the Viral God").Contains(ModContent.NPCType<Content.NPCs.Profusion.Profusion>()), "Profusion trouvé par sa page");
             Expect(Common.Taming.TamingSystem.Get(Content.NPCs.Profusion.Profusion.TamingKey) != null, "Taming de Profusion");
             Expect(Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == ModContent.ItemType<Content.Items.SummonItems.OddestMushroom>()), "recette de l'Oddest Mushroom");
             Expect(WikiLoot.Added.Any(a => a.npc == ModContent.NPCType<Content.NPCs.Profusion.Profusion>() && a.what.Contains("Supreme Healing Potion")), "Profusion lâche des Supreme Healing Potions");
-            // Mirage Mallah (03/12) : trouvé par sa page, Taming, butin (Forbidden Fragment de Terraria), Canopic Jar selon le mode
+            // Mirage Mallah (03/12): found by its page, Taming, loot (Terraria's Forbidden Fragment), Canopic Jar depending on the mode
             Expect(WikiNames.FindNPCs("Mirage Mallah").Contains(ModContent.NPCType<Content.NPCs.MirageMallah.MirageMallah>()), "Mirage Mallah trouvé par sa page");
             Expect(Common.Taming.TamingSystem.Get(Content.NPCs.MirageMallah.MirageMallah.TamingKey) != null, "Taming de Mirage Mallah");
             Expect(WikiLoot.Added.Any(a => a.npc == ModContent.NPCType<Content.NPCs.MirageMallah.MirageMallah>() && a.what.Contains("Forbidden Fragment")), "Mirage Mallah lâche des Forbidden Fragments");
@@ -1830,36 +1830,36 @@ namespace CalamityFandom.Common.Debug
                 bool jar = Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == ModContent.ItemType<Content.Items.CalamityPlus.CanopicJar>());
                 Expect(jar == !FandomMode.IsFull, $"Canopic Jar fabricable seulement en Calamity++ ({jar})");
             }
-            // Bizhaarim (03/12) : trouvé par sa page, Taming, immunité à la Pearl Aura de Calamity
+            // Bizhaarim (03/12): found by its page, Taming, immunity to Calamity's Pearl Aura
             Expect(WikiNames.FindNPCs("Twisted Tyrant, Bizhaarim").Contains(ModContent.NPCType<Content.NPCs.Bizhaarim.Bizhaarim>()), "Bizhaarim trouvé par sa page");
             Expect(Common.Taming.TamingSystem.Get(Content.NPCs.Bizhaarim.Bizhaarim.TamingKey) != null, "Taming de Bizhaarim");
             Expect(NPCID.Sets.SpecificDebuffImmunity[ModContent.NPCType<Content.NPCs.Bizhaarim.Bizhaarim>()][ModContent.BuffType<CalamityMod.Buffs.StatDebuffs.PearlAura>()] == true, "Bizhaarim immunisé à Pearl Aura");
-            // Tyrant's Fury et Elysian Guard (03/12) : portages, épées et boucliers trouvés par leurs noms du wiki
+            // Tyrant's Fury and Elysian Guard (03/12): ports, swords and shields found by their wiki names
             foreach (string sword in new[] { "Tyrant Yharim's Ultisword", "True Tyrant's Ultisword" })
                 Expect(WikiRecipes.ResolveItem(sword) is int st && st > 0 && new Item(st).TryGetGlobalItem<Content.Legacy.Buffs.StatBuffs.TyrantsFuryItem>(out _), $"Tyrant's Fury : {sword}");
             foreach (string shieldName in new[] { "Elysian Aegis", "Asgardian Aegis" })
                 Expect(WikiRecipes.ResolveItem(shieldName) is int ae && ae > 0 && new Item(ae).TryGetGlobalItem<Content.Legacy.Buffs.StatBuffs.ElysianGuardItem>(out _), $"Elysian Guard : {shieldName}");
-            // Gem Devourer, Gem Sword, Ash's Cloak (03/12) : noms du wiki, Ash's Cloak lâché par le Bone Serpent
+            // Gem Devourer, Gem Sword, Ash's Cloak (03/12): wiki names, Ash's Cloak dropped by the Bone Serpent
             Expect(WikiRecipes.ResolveItem("Gem Sword") == ModContent.ItemType<Content.Items.Weapons.Melee.GemSword>(), "Gem Sword par son nom");
             Expect(WikiNames.FindNPCs("Gem Devourer").Contains(ModContent.NPCType<Content.NPCs.Lot1203.GemDevourer>()), "Gem Devourer trouvé par sa page");
             Expect(WikiLoot.Added.Any(a => a.npc == NPCID.BoneSerpentHead && a.what.Contains("Ash's Cloak")), "Bone Serpent lâche l'Ash's Cloak");
-            // Giant Plantera Bulb (03/12) : la Rare Plantera Fruit qu'il lâche doré est trouvée par son nom
+            // Giant Plantera Bulb (03/12): the Rare Plantera Fruit it drops golden is found by its name
             Expect(WikiRecipes.ResolveItem("Rare Plantera Fruit") > 0, "Rare Plantera Fruit (Giant Plantera Bulb doré)");
             Expect(TileObjectData.GetTileData(ModContent.TileType<Content.Tiles.GiantPlanteraBulb.GiantPlanteraBulbTile>(), 0) is { Width: 8, Height: 9 }, "Giant Plantera Bulb : 8 × 9 cases");
-            // Plagued Minecart (03/12) : nom du wiki, wagonnet, lâché par la Plaguebringer Goliath (Revengeance)
+            // Plagued Minecart (03/12): wiki name, minecart, dropped by the Plaguebringer Goliath (Revengeance)
             Expect(WikiRecipes.ResolveItem("Plagued Minecart") == ModContent.ItemType<Content.Items.Mounts.PlaguedMinecart>(), "Plagued Minecart par son nom");
             Expect(MountID.Sets.Cart[ModContent.MountType<Content.Items.Mounts.PlagueCartMount>()], "Plague Cart est un wagonnet");
             Expect(WikiLoot.Added.Any(a => a.npc == ModContent.NPCType<CalamityMod.NPCs.PlaguebringerGoliath.PlaguebringerGoliath>() && a.what.Contains("Plagued Minecart")), "Plaguebringer Goliath lâche le Plagued Minecart");
-            // Sky Abyss (03/12) : blocs du biome trouvés, pioches minimales des pages
+            // Sky Abyss (03/12): biome blocks found, minimum pickaxe powers from the pages
             foreach (var (block, pick) in new[] { ("SkylacSand", 250), ("SkylacStone", 250), ("Stratostone", 250), ("EssericOre", 300) })
                 Expect(Content.Biomes.SkyAbyssSystem.TileOf(block) is int bt && bt > 0 && TileLoader.GetTile(bt).MinPick == pick, $"Sky Abyss : {block} (pioche {pick})");
-            // Couche basse du Sky Abyss (03/12) : ennemis trouvés par leur page, butin des infobox
+            // Sky Abyss lower layer (03/12): enemies found by their page, infobox loot
             foreach (string fish in new[] { "Illuminal Crystalfish", "Sky Lacian", "Skylac Dustfish", "Stratosoul" })
             {
                 Expect(WikiNames.FindNPCs(fish).Count > 0, $"Sky Abyss : {fish} trouvé par sa page");
                 Expect(WikiLoot.Added.Any(a => Lang.GetNPCNameValue(a.npc) == fish), $"Sky Abyss : butin de {fish}");
             }
-            // Couche haute du Sky Abyss (03/12) : ennemis par leur page, Baby Skyline Shark objet + bestiole
+            // Sky Abyss upper layer (03/12): enemies by their page, Baby Skyline Shark item + critter
             foreach (string fish in new[] { "Skyline Shark", "Hyperfish" })
             {
                 Expect(WikiNames.FindNPCs(fish).Count > 0, $"Sky Abyss : {fish} trouvé par sa page");
@@ -1867,73 +1867,73 @@ namespace CalamityFandom.Common.Debug
             }
             Expect(WikiRecipes.ResolveItem("Baby Skyline Shark") == ModContent.ItemType<Content.NPCs.SkyAbyss.BabySkylineShark>(), "Baby Skyline Shark par son nom");
             Expect(ContentSamples.NpcsByNetId[ModContent.NPCType<Content.NPCs.SkyAbyss.BabySkylineSharkCritter>()].catchItem == ModContent.ItemType<Content.NPCs.SkyAbyss.BabySkylineShark>(), "Baby Skyline Shark s'attrape");
-            // Esserwyrm (03/12) : trouvé par sa page, butin de l'infobox (déplacé dans la première infobox de notre wiki)
+            // Esserwyrm (03/12): found by its page, infobox loot (moved to the first infobox of our wiki)
             Expect(WikiNames.FindNPCs("Esserwyrm").Contains(ModContent.NPCType<Content.NPCs.SkyAbyss.EsserwyrmHead>()), "Esserwyrm trouvé par sa page");
             Expect(WikiLoot.Added.Any(a => a.npc == ModContent.NPCType<Content.NPCs.SkyAbyss.EsserwyrmHead>() && a.what.Contains("Esseric Scale")), "Esserwyrm lâche des Esseric Scales");
             Expect(TileLoader.GetTile(ModContent.TileType<Content.NPCs.SkyAbyss.ScalarStone>()).MinPick == 200, "Scalar Stone : pioche 200");
-            // Débuffs de recharge (03/12) : chacun reflète un temps de recharge qui existe dans Calamity
+            // Cooldown debuffs (03/12): each one reflects a cooldown that exists in Calamity
             foreach (var cd in Content.Buffs.Cooldowns.ArmorCooldownBuff.All)
                 Expect(CalamityMod.Cooldowns.CooldownRegistry.Get(cd.CooldownID) != null, $"Recharge de Calamity : {cd.CooldownID}");
-            // Seashatter armor (03/12) : 4 pièces trouvées par leur nom, recettes du wiki (pièce Mollusk + Shatterite Bar)
+            // Seashatter armor (03/12): 4 pieces found by their name, wiki recipes (Mollusk piece + Shatterite Bar)
             foreach (string piece in new[] { "Seashatter Conch Helmet", "Seashatter Snail Mask", "Seashatter Breastplate", "Seashatter Leggings" })
                 Expect(WikiRecipes.ResolveItem(piece) > 0, $"Seashatter armor : {piece} trouvé par son nom");
             Expect(Main.recipe.Any(r => r.createItem.type == ModContent.ItemType<Content.Items.Armor.Seashatter.SeashatterBreastplate>()), "Seashatter Breastplate fabricable");
-            // Prototype armor (03/12) : 6 pièces trouvées par leur nom ; classement des armes magiques des casques
+            // Prototype armor (03/12): 6 pieces found by their name; magic weapon class of the helmets
             foreach (string piece in new[] { "Prototype Dress", "Prototype Springs", "Prototype Siberian Helm", "Prototype Turret Helm", "Prototype Knight Helm", "Prototype Headphoned Helm" })
                 Expect(WikiRecipes.ResolveItem(piece) > 0, $"Prototype armor : {piece} trouvé par son nom");
             Expect(Main.recipe.Any(r => r.createItem.type == ModContent.ItemType<Content.Items.Armor.Prototype.PrototypeDress>()), "Prototype Dress fabricable");
             Expect(Content.Items.Armor.Prototype.PrototypePiece.KindOf(ContentSamples.ItemsByType[ItemID.AmethystStaff]) == Content.Items.Armor.Prototype.MagicKind.Wand, "Prototype : Amethyst Staff = baguette");
-            // XB-∞ Hekate (03/12) : trouvée par son nom, recette du wiki (Hellkite + Soul of Plight + Exo Prism) ; P.G.D.R. : butin de Thanatos
+            // XB-∞ Hekate (03/12): found by its name, wiki recipe (Hellkite + Soul of Plight + Exo Prism); P.G.D.R.: Thanatos' loot
             Expect(WikiRecipes.ResolveItem("XB-∞ Hekate") == ModContent.ItemType<Content.Items.Weapons.Lot1203.XBHekate>(), "XB-∞ Hekate trouvée par son nom");
             Expect(Main.recipe.Any(r => r.createItem.type == ModContent.ItemType<Content.Items.Weapons.Lot1203.XBHekate>()), "XB-∞ Hekate fabricable");
             Expect(WikiRecipes.ResolveItem("P.G.D.R.") == ModContent.ItemType<Content.Items.Weapons.Lot1203.PGDR>(), "P.G.D.R. trouvé par son nom");
             Expect(Main.ItemDropsDB.GetRulesForNPCID(ModContent.NPCType<CalamityMod.NPCs.ExoMechs.Thanatos.ThanatosHead>(), false)
                 .Any(r => { var l = new List<DropRateInfo>(); r.ReportDroprates(l, new DropRateInfoChainFeed(1f)); return l.Any(d => d.itemId == ModContent.ItemType<Content.Items.Weapons.Lot1203.PGDR>()); }), "P.G.D.R. dans le butin de Thanatos");
-            // Shell Speed Boost (03/12) : trouvé par sa page ; coquilles du wiki en Full Fandom seulement
+            // Shell Speed Boost (03/12): found by its page; wiki shells in Full Fandom only
             Expect(ModContent.TryFind<ModBuff>("CalamityFandom", "ShellSpeedBoost", out _), "Shell Speed Boost chargé");
-            // Wulfrum Armor (03/12) : version du wiki en Full Fandom seulement (Hat 0 défense, canon 10 dégâts)
+            // Wulfrum Armor (03/12): wiki version in Full Fandom only (Hat 0 defense, cannon 10 damage)
             Expect((ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Armor.Wulfrum.WulfrumHat>()].defense == 0) == FandomMode.IsFull, "Wulfrum Hat : 0 défense en Full Fandom seulement");
             Expect((ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Armor.Wulfrum.WulfrumFusionCannon>()].damage == 10) == FandomMode.IsFull, "Fusion cannon : 10 dégâts en Full Fandom seulement");
-            // Goozmarie (03/12) : trouvée par sa page ; arrive avec les six Town Slimes
+            // Goozmarie (03/12): found by its page; arrives with the six Town Slimes
             Expect(WikiNames.FindNPCs("Goozmarie").Contains(ModContent.NPCType<Content.NPCs.Goozmarie.Goozmarie>()), "Goozmarie trouvée par sa page");
             Expect(Content.NPCs.Goozmarie.Goozmarie.TownSlimeTypes.Distinct().Count() == 6, "Goozmarie : six Town Slimes attendus");
-            // Xeroc (03/12) : superboss trouvé par sa page ; Infinity Orb dans son butin (Expert)
+            // Xeroc (03/12): superboss found by its page; Infinity Orb in its loot (Expert)
             Expect(WikiNames.FindNPCs("The Fallen Ascended Master, Xeroc").Contains(ModContent.NPCType<Content.NPCs.Xeroc.XerocBoss>()), "Xeroc trouvé par sa page");
             Expect(WikiRecipes.ResolveItem("Infinity Orb") == ModContent.ItemType<Content.NPCs.Xeroc.InfinityOrb>(), "Infinity Orb trouvé par son nom");
             Expect(Main.ItemDropsDB.GetRulesForNPCID(ModContent.NPCType<Content.NPCs.Xeroc.XerocBoss>(), false)
                 .Any(r => { var l = new List<DropRateInfo>(); r.ReportDroprates(l, new DropRateInfoChainFeed(1f)); return l.Any(d => d.itemId == ModContent.ItemType<Content.NPCs.Xeroc.InfinityOrb>()); }), "Infinity Orb dans le butin de Xeroc");
-            // Crabulon (04/12) : Mushroom Elemental trouvé par sa page, avec son butin du wiki ; phase passive en Full Fandom
+            // Crabulon (04/12): Mushroom Elemental found by its page, with its wiki loot; passive phase in Full Fandom
             Expect(WikiNames.FindNPCs("Mushroom Elemental").Contains(ModContent.NPCType<Content.NPCs.MushroomElemental.MushroomElemental>()), "Mushroom Elemental trouvé par sa page");
             Expect(Common.WikiData.WikiLoot.Added.Any(a => a.npc == ModContent.NPCType<Content.NPCs.MushroomElemental.MushroomElemental>()), "butin du wiki : Mushroom Elemental");
             Expect(ContentSamples.NpcsByNetId[ModContent.NPCType<CalamityMod.NPCs.Crabulon.Crabulon>()].TryGetGlobalNPC<Common.NPCs.CrabulonPassive>(out _), "CrabulonPassive posé sur Crabulon");
-            // Crabulon, seconde phase (04/12, Full Fandom) : posée sur Crabulon ; Fungi Bomb chargée
+            // Crabulon, second phase (04/12, Full Fandom): set on Crabulon; Fungi Bomb loaded
             Expect(ContentSamples.NpcsByNetId[ModContent.NPCType<CalamityMod.NPCs.Crabulon.Crabulon>()].TryGetGlobalNPC<Common.NPCs.CrabulonBurrow>(out _), "CrabulonBurrow posé sur Crabulon");
             Expect(ModContent.TryFind<ModProjectile>("CalamityFandom", "FungiBomb", out _), "Fungi Bomb chargée");
-            // Meatmetal Sans, attaques du wiki (04/12, Full Fandom) : posées sur Sans ; Gaster Blaster chargé
+            // Meatmetal Sans, wiki attacks (04/12, Full Fandom): set on Sans; Gaster Blaster loaded
             Expect(ModContent.TryFind<ModProjectile>("CalamityFandom", "SansBlaster", out _) && ModContent.TryFind<ModBuff>("CalamityFandom", "BlueDyedSoul", out _), "Gaster Blaster et BDSM chargés");
-            // Meatmetal Sans, dialogues (04/12, Full Fandom) : Aichmomania laisse la mêlée directe et le Spy
+            // Meatmetal Sans, dialogues (04/12, Full Fandom): Aichmomania allows true melee and Spy
             Expect(!Common.NPCs.SansPlayer.Allowed(new Item(ItemID.WoodenBow)) && Common.NPCs.SansPlayer.Allowed(new Item(ItemID.WoodenSword)) && Common.NPCs.SansPlayer.Allowed(new Item(ItemID.Torch)), "Aichmomania : arc refusé, épée et torche permises");
             Expect(Language.Exists("Mods.CalamityFandom.MeatmetalSansTalk.Speech16") && Language.Exists("Mods.CalamityFandom.MeatmetalSansTalk.Death4"), "Meatmetal Sans : discours et messages de mort");
-            // Meatmetal Sans, attaques spéciales (04/12, Full Fandom) : boîte et plateforme chargées
+            // Meatmetal Sans, special attacks (04/12, Full Fandom): box and platform loaded
             Expect(ModContent.TryFind<ModProjectile>("CalamityFandom", "SansBox", out _) && ModContent.TryFind<ModProjectile>("CalamityFandom", "SansPlatform", out _), "Boîte et plateforme de Sans chargées");
-            // Meatmetal Sans, modes (04/12, Full Fandom) : Handheld Tank et missile chargés
+            // Meatmetal Sans, modes (04/12, Full Fandom): Handheld Tank and missile loaded
             Expect(ModContent.TryFind<ModProjectile>("CalamityFandom", "SansTankShell", out _) && ModContent.TryFind<ModProjectile>("CalamityFandom", "SansMinuteman", out _), "Obus du Handheld Tank et Minuteman chargés");
-            // Goozma (04/12) : trouvé par sa page avec son butin du wiki (Auric Sludge Remnant) ; Taming par la Gel
+            // Goozma (04/12): found by its page with its wiki loot (Auric Sludge Remnant); Taming through the Gel
             Expect(WikiNames.FindNPCs("Goozma").Contains(ModContent.NPCType<Content.NPCs.Goozma.GoozmaBoss>()), "Goozma trouvé par sa page");
             Expect(WikiRecipes.ResolveItem("Auric Sludge Remnant") == ModContent.ItemType<Content.Items.Materials.AuricSludgeRemnant>(), "Auric Sludge Remnant trouvé par son nom");
             Expect(Main.ItemDropsDB.GetRulesForNPCID(ModContent.NPCType<Content.NPCs.Goozma.GoozmaBoss>(), false)
                 .Any(r => { var l = new List<DropRateInfo>(); r.ReportDroprates(l, new DropRateInfoChainFeed(1f)); return l.Any(d => d.itemId == ModContent.ItemType<Content.Items.Materials.AuricSludgeRemnant>()); }), "Auric Sludge Remnant dans le butin de Goozma");
             Expect(Content.NPCs.Goozma.GoozmaBoss.VassalTypes.All(t => t > 0), "Goozma : quatre vassaux chargés");
             Expect(Common.Taming.TamingSystem.Entries.Any(e => e.Key == Content.NPCs.Goozma.GoozmaBoss.TamingKey), "Goozma : méthode de Taming");
-            // Goozma, phases 2 et 3 (04/12) : Servants, Neurons, lasers et rayon de la mort chargés
+            // Goozma, phases 2 and 3 (04/12): Servants, Neurons, lasers and death ray loaded
             Expect(ModContent.TryFind<ModNPC>("CalamityFandom", "ServantOfGoozma", out _) && ModContent.TryFind<ModNPC>("CalamityFandom", "GoozmaNeuron", out _), "Servant of Goozma et Goozma Neuron chargés");
             Expect(ModContent.TryFind<ModProjectile>("CalamityFandom", "GoozmaLaser", out _) && ModContent.TryFind<ModProjectile>("CalamityFandom", "GoozmaDeathray", out _), "lasers et rayon de la mort de Goozma chargés");
-            // Goozma, après le combat (04/12) : copies sans Gel (Torch), objets en Flahium Bar repérés
+            // Goozma, after the fight (04/12): copies without Gel (Torch), Flahium Bar items spotted
             Expect(Content.NPCs.Goozma.GoozmaGelRecipes.Copies > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => r.createItem.type == ItemID.Torch
                 && r.requiredItem.All(i => i.type != ItemID.Gel) && r.Conditions.Any(c => c.Description.Key == "Mods.CalamityFandom.Conditions.GoozmaDowned")),
                 $"Goozma : {Content.NPCs.Goozma.GoozmaGelRecipes.Copies} recettes sans Gel après lui (dont la Torch)");
             Expect(Content.NPCs.Goozma.GoozmaFlahiumResistance.FlahiumItems.Count > 0, $"Goozma : {Content.NPCs.Goozma.GoozmaFlahiumResistance.FlahiumItems.Count} objets en Flahium Bar (1 % des dégâts)");
-            // The Starborn Moth (04/12) : trouvée par sa page, Taming, recette de la Celestial Geode, butin, Embers of Duality
+            // The Starborn Moth (04/12): found by its page, Taming, Celestial Geode recipe, loot, Embers of Duality
             {
                 int moth = ModContent.NPCType<Content.NPCs.StarbornMoth.StarbornMoth>();
                 Expect(WikiNames.FindNPCs("The Starborn Moth").Contains(moth), "The Starborn Moth trouvée par sa page");
@@ -1946,7 +1946,7 @@ namespace CalamityFandom.Common.Debug
                     "butin de The Starborn Moth (Prominence, Supreme Strange Brew)");
                 Expect(ModContent.TryFind<ModBuff>("CalamityFandom", "EmbersOfDuality", out _) && ModContent.TryFind<ModNPC>("CalamityFandom", "CelestialSpirit", out _), "Embers of Duality et Celestial Spirit chargés");
             }
-            // Empyreon (04/12) : trouvé par sa page avec son butin du wiki (Strange Matter), recette de l'Astral Communicator
+            // Empyreon (04/12): found by its page with its wiki loot (Strange Matter), Astral Communicator recipe
             {
                 int emp = ModContent.NPCType<Content.NPCs.Empyreon.Empyreon>();
                 Expect(WikiNames.FindNPCs("Empyreon").Contains(emp), "Empyreon trouvé par sa page");
@@ -1954,32 +1954,32 @@ namespace CalamityFandom.Common.Debug
                 Expect(Main.recipe.Take(Recipe.numRecipes).Any(r => r.createItem.type == ModContent.ItemType<Content.Items.SummonItems.AstralCommunicator>()), "recette de l'Astral Communicator");
                 Expect(ModContent.TryFind<ModNPC>("CalamityFandom", "CelestialEnergy", out _) && ModContent.TryFind<ModProjectile>("CalamityFandom", "CelestialBeam", out _), "Celestial Energy et Celestial Beam chargés");
             }
-            // Mechawyrm (04/12) : trouvé par sa page avec son butin du wiki, recette de l'Interplanetary Worm Food
+            // Mechawyrm (04/12): found by its page with its wiki loot, Interplanetary Worm Food recipe
             {
                 int worm = ModContent.NPCType<Content.NPCs.Mechawyrm.MechawyrmHead>();
                 Expect(WikiNames.FindNPCs("Mechawyrm").Contains(worm), "Mechawyrm trouvé par sa page");
                 Expect(WikiLoot.Added.Any(a => a.npc == worm && a.what.Contains("Arean Conduit Plating")), "le Mechawyrm lâche de l'Arean Conduit Plating");
                 Expect(Main.recipe.Take(Recipe.numRecipes).Any(r => r.createItem.type == ModContent.ItemType<Content.Items.SummonItems.InterplanetaryWormFood>()), "recette de l'Interplanetary Worm Food");
             }
-            // Cosmic Guardian (04/12, portage) : trouvé par sa page, Cosmilite Slag seulement après The Devourer of Gods
+            // Cosmic Guardian (04/12, port): found by its page, Cosmilite Slag only after The Devourer of Gods
             {
                 int guardian = ModContent.NPCType<Content.Legacy.NPCs.DevourerofGods.CosmicGuardianHead>();
                 Expect(WikiNames.FindNPCs("Cosmic Guardian").Contains(guardian), "Cosmic Guardian trouvé par sa page");
                 Expect(WikiLoot.Added.Any(a => a.npc == guardian && a.what.Contains("Cosmilite Slag")), "le Cosmic Guardian lâche de la Cosmilite Slag (après DoG)");
             }
-            // Distortion Essence Sphere (04/12) : vrai combat (plus l'ennemi généré), butin du wiki, recette du Cosmic Entangler
+            // Distortion Essence Sphere (04/12): real fight (no longer the generated enemy), wiki loot, Cosmic Entangler recipe
             {
                 int des = ModContent.NPCType<Content.NPCs.DistortionEssenceSphere.DistortionEssenceSphere>();
                 Expect(WikiNames.FindNPCs("Distortion Essence Sphere").SequenceEqual(new[] { des }), "Distortion Essence Sphere : une seule, celle du combat");
                 Expect(WikiLoot.Added.Any(a => a.npc == des && a.what.Contains("Phantoplasm")), "la Distortion Essence Sphere lâche du Phantoplasm");
                 Expect(Main.recipe.Take(Recipe.numRecipes).Any(r => r.createItem.type == ModContent.ItemType<Content.Items.SummonItems.CosmicEntangler>()), "recette du Cosmic Entangler");
             }
-            // Martian Madness d'après la Moth (04/12) : 12 vagues, chaque vague a des ennemis qui existent ; points des mini-boss
+            // Martian Madness from the Moth (04/12): 12 waves, each wave has enemies that exist; mini-boss points
             Expect(Enumerable.Range(1, 12).All(w => Common.Events.MartianWaves.WaveEnemies(w).Length > 0 && Common.Events.MartianWaves.WaveEnemies(w).All(t => t > 0))
                 && Common.Events.MartianWaves.Thresholds.Length == 12, "Martian Madness d'après la Moth : 12 vagues, ennemis chargés");
             Expect(Common.Events.MartianWaves.PointsFor(Common.Events.MartianWaves.DES) == 18 && Common.Events.MartianWaves.PointsFor(Common.Events.MartianWaves.Mechawyrm) == 25,
                 "Martian Madness : la sphère vaut 18 points, le Mechawyrm 25 (vagues 5 et 8)");
-            // Elemental Spawns (04/12) : cinq variantes trouvées par leur nom, éléments des infobox secondaires, butin du wiki
+            // Elemental Spawns (04/12): five variants found by their name, elements of the secondary infoboxes, wiki loot
             {
                 int ice = ModContent.NPCType<Content.NPCs.ElementalSpawns.PrimordialIceSpawn>();
                 int light = ModContent.NPCType<Content.NPCs.ElementalSpawns.PrimordialLightSpawn>();
@@ -1991,7 +1991,7 @@ namespace CalamityFandom.Common.Debug
                 Expect(WikiLoot.Added.Any(a => a.npc == ice && a.what.Contains("Core of Eleum")), "le Primordial Ice Spawn lâche des Core of Eleum");
                 Expect(WikiLoot.Added.Any(a => a.npc == light && a.what.Contains("Orb of Law")), "le Primordial Light Spawn lâche des Orb of Law");
             }
-            // La Ruga et Lav'e Rugamarius (04/12) : vrai PNJ (plus l'ennemi généré), butin du wiki, tableau de Scorinfestation
+            // La Ruga and Lav'e Rugamarius (04/12): real NPC (no longer the generated enemy), wiki loot, Scorinfestation table
             {
                 int ruga = ModContent.NPCType<Content.NPCs.LaRuga.LaRuga>();
                 int lave = ModContent.NPCType<Content.NPCs.LaRuga.LaveRugamariusHead>();
@@ -2009,44 +2009,44 @@ namespace CalamityFandom.Common.Debug
                     && Scoria(ItemID.Gel) == ModContent.ItemType<CalamityMod.Items.Materials.ScoriaBar>(),
                     "Scorinfestation : épée, arc, pioche, potion, bloc et matériau convertis comme sur la page");
             }
-            // Crabulon (04/12) : répliques de la page, route de la viande (Crabulon intoxiqué), monde où elle n'est pas finie
+            // Crabulon (04/12): the page's lines, meat route (intoxicated Crabulon), world where it is not finished
             Expect(new[] { "QuoteSummon", "QuoteAttacked", "Quote75", "Phase2", "QuoteDefeated", "QuoteLeft", "Delight" }
                 .All(k => Language.Exists("Mods.CalamityFandom.CrabulonMeat." + k)), "Crabulon : toutes les répliques de la page");
             Expect(Common.NPCs.CrabulonIntoxicated.MeatNeeded == int.MaxValue && !Common.NPCs.CrabulonMeatSystem.RouteDone
                 && Common.NPCs.CrabulonIntoxicated.Tier() >= 0, "Crabulon intoxiqué : 2 147 483 647 Delicious Meat, route pas encore finie");
-            // Yald'xoroath (04/12) : superboss trouvé par sa page, Nameless Fish of Light par son nom, pas encore vaincu
+            // Yald'xoroath (04/12): superboss found by its page, Nameless Fish of Light by its name, not yet defeated
             Expect(WikiNames.FindNPCs("The Unimaginable Deity, Yald'xoroath").Contains(ModContent.NPCType<Content.NPCs.Yaldxoroath.Yaldxoroath>()),
                 "Yald'xoroath trouvé par sa page");
             Expect(WikiRecipes.ResolveItem("Nameless Fish of Light") == ModContent.ItemType<Content.NPCs.Yaldxoroath.NamelessFishofLight>()
                 && !Content.NPCs.Yaldxoroath.YaldSystem.Downed, "Nameless Fish of Light trouvé par son nom");
             Expect(Content.NPCs.Yaldxoroath.Yaldxoroath.ShapePoints(0, 100f, 24).Count() == 24 && Content.NPCs.Yaldxoroath.Yaldxoroath.ShapePoints(1, 100f, 24).Count() == 24,
                 "Yald'xoroath : formes géométriques complètes (carré, triangle)");
-            // Hydra (04/12) : Explosive Shotgun Shells et sans classe en Full Fandom, balles de Calamity sinon
+            // Hydra (04/12): Explosive Shotgun Shells and classless in Full Fandom, Calamity's bullets otherwise
             Item hydraSample = ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Ranged.Hydra>()];
             Expect((hydraSample.useAmmo == ModContent.ItemType<Content.Legacy.Items.Ammo.ExplosiveShells>() && hydraSample.DamageType == DamageClass.Default) == FandomMode.IsFull
                 && (hydraSample.useAmmo == AmmoID.Bullet) == !FandomMode.IsFull, "Hydra : Explosive Shotgun Shells en Full Fandom seulement");
             Expect(WikiRecipes.ResolveItem("Explosive Shotgun Shell") == ModContent.ItemType<Content.Legacy.Items.Ammo.ExplosiveShells>(), "Explosive Shotgun Shell trouvée par son nom");
-            // Zeratros (04/12) : PNJ de ville, boutique des deux lore (prises par leur classe)
+            // Zeratros (04/12): town NPC, shop of the two lore items (taken by their class)
             int zeratros = ModContent.NPCType<Content.NPCs.Zeratros.Zeratros>();
             Expect(WikiNames.FindNPCs("Zeratros").Contains(zeratros) && ContentSamples.NpcsByNetId[zeratros].townNPC, "PNJ de ville Zeratros");
             Expect(NPCShopDatabase.TryGetNPCShop(NPCShopDatabase.GetShopName(zeratros), out var zeratrosShop)
                 && zeratrosShop.ActiveEntries.Any(e => e.Item.type == ModContent.ItemType<CalamityMod.Items.LoreItems.LorePrelude>())
                 && zeratrosShop.ActiveEntries.Any(e => e.Item.type == ModContent.ItemType<CalamityMod.Items.LoreItems.LoreRequiem>()), "boutique de Zeratros : les deux lore");
-            // Wet Rat (04/12) : PNJ de ville, The Watered Pew Pew trouvée, pas encore trouvé dans ce monde
+            // Wet Rat (04/12): town NPC, The Watered Pew Pew found, not yet found in this world
             int wetRat = ModContent.NPCType<Content.NPCs.WetRat.WetRat>();
             Expect(WikiNames.FindNPCs("Wet Rat").Contains(wetRat) && ContentSamples.NpcsByNetId[wetRat].townNPC
                 && WikiRecipes.ResolveItem("The Watered Pew Pew") > 0, "PNJ de ville Wet Rat et sa boutique");
-            // Profaned Birb et Provi's Blessing (04/12) : animal de ville, bouton « Pet » de Terraria, textes du buff
+            // Profaned Birb and Provi's Blessing (04/12): town pet, Terraria's "Pet" button, buff texts
             int birb = ModContent.NPCType<Content.NPCs.ProfanedBirb.ProfanedBirb>();
             Expect(WikiNames.FindNPCs("Profaned Birb").Contains(birb) && ContentSamples.NpcsByNetId[birb].townNPC && Language.Exists("UI.PetTheAnimal")
                 && Language.Exists("Mods.CalamityFandom.NPCs.ProfanedBirb.Dialogue.SameHouse3") && Language.Exists("Mods.CalamityFandom.Buffs.ProvisBlessing.CrystalHalf"),
                 "Profaned Birb et Provi's Blessing");
-            // Light Wraith (04/12) : PNJ de ville, réplique « Next Target » pour chaque boss de la liste
+            // Light Wraith (04/12): town NPC, "Next Target" line for each boss of the list
             int wraith = ModContent.NPCType<Content.NPCs.LightWraith.LightWraith>();
             Expect(WikiNames.FindNPCs("Light Wraith").Contains(wraith) && ContentSamples.NpcsByNetId[wraith].townNPC
                 && Language.Exists("Mods.CalamityFandom.NPCs.LightWraith.Dialogue.Target." + Content.NPCs.LightWraith.LightWraith.NextTarget()),
                 $"PNJ de ville Light Wraith (prochaine cible : {Content.NPCs.LightWraith.LightWraith.NextTarget()})");
-            // Objets de lore des boss du mod (04/12) : trouvés par le titre « X (Lore) », texte de la page quand il existe
+            // Lore items of the mod's bosses (04/12): found by the title "X (Lore)", page text when it exists
             foreach (var (title, type) in new[] { ("The Inventors (Lore)", ModContent.ItemType<Content.Items.Lore.LoreInventors>()),
                 ("The Wulfrum Excavator (Lore)", ModContent.ItemType<Content.Items.Lore.LoreWulfrumExcavator>()),
                 ("Destroyer of Sanity (Lore)", ModContent.ItemType<Content.Items.Lore.LoreDestroyerofSanity>()),
@@ -2056,7 +2056,7 @@ namespace CalamityFandom.Common.Debug
                 ("False Deity God (Lore)", ModContent.ItemType<Content.Items.Lore.LoreFalseDeityGod>()) })
                 Expect(WikiRecipes.ResolveItem(title) == type, $"lore : {title}");
             Expect(Language.GetTextValue("Mods.CalamityFandom.Items.Lore.LoreGoozma.Lore").StartsWith("A most chilling upset"), "lore : texte de Goozma");
-            // Masques et trophées des boss du mod (04/12) : trouvés par leur nom, masque porté, trophée posable, recette du lore du Moth
+            // Masks and trophies of the mod's bosses (04/12): found by their name, mask worn, trophy placeable, Moth lore recipe
             foreach (string boss in Content.Items.WikiTrophyItem.Masks)
             {
                 int mask = WikiRecipes.ResolveItem(boss + " Mask");
@@ -2070,7 +2070,7 @@ namespace CalamityFandom.Common.Debug
             int mothTrophy = WikiRecipes.ResolveItem("Starborn Moth Trophy");
             Expect(Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == ModContent.ItemType<Content.Items.Lore.LoreStarbornMoth>()
                 && r.requiredItem.Any(i => i.type == mothTrophy)), "recette du lore du Starborn Moth (trophée)");
-            // Profaned Core Fragment (04/12) : trouvé par son nom, lâché par Providence (premier kill), retour du Birb bloqué sans lui
+            // Profaned Core Fragment (04/12): found by its name, dropped by Providence (first kill), Birb's return blocked without it
             int coreFragment = ModContent.ItemType<Content.NPCs.ProfanedBirb.ProfanedCoreFragment>();
             Expect(WikiRecipes.ResolveItem("Profaned Core Fragment") == coreFragment, "Profaned Core Fragment trouvable par son nom");
             var proviRates = new List<DropRateInfo>();
@@ -2095,7 +2095,7 @@ namespace CalamityFandom.Common.Debug
                 Content.NPCs.ProfanedBirb.ProfanedBirbSystem.FragmentUsed = used;
                 Expect(blocked && back && first, "Profaned Birb : première venue libre, retour seulement avec le fragment");
             }
-            // Scramodogen (04/12) : boss trouvé par son nom, bouclier, âme lâchée, apprivoisable, Cryo Key détournée
+            // Scramodogen (04/12): boss found by its name, shield, soul dropped, tamable, Cryo Key redirected
             int scram = ModContent.NPCType<Content.NPCs.Scramodogen.Scramodogen>();
             Expect(WikiNames.FindNPCs("Scramodogen").Contains(scram) && ContentSamples.NpcsByNetId[scram].boss
                 && ContentSamples.NpcsByNetId[ModContent.NPCType<Content.NPCs.Scramodogen.ScramodogenShield>()].lifeMax == 500, "boss Scramodogen et son bouclier");
@@ -2108,7 +2108,7 @@ namespace CalamityFandom.Common.Debug
             Expect(Common.Taming.TamingSystem.Get(Content.NPCs.Scramodogen.Scramodogen.TamingKey) != null, "Scramodogen apprivoisable (Jungle)");
             Expect(!Content.NPCs.Scramodogen.ScramodogenSummon.CanSummon(new Player()) || Content.NPCs.Pathogen.PathogenSystem.Downed,
                 "Scramodogen : pas d'invocation avant Pathogen");
-            // Supreme Cryogen (04/12) : boss trouvé par son nom, éclats de 25 000 PV, butin de la page, apprivoisable, invocation après Genesis
+            // Supreme Cryogen (04/12): boss found by its name, 25,000 HP shards, the page's loot, tamable, summon after Genesis
             int supCryo = ModContent.NPCType<Content.NPCs.SupremeCryogen.SupremeCryogen>();
             Expect(WikiNames.FindNPCs("Supreme Cryogen").Contains(supCryo) && ContentSamples.NpcsByNetId[supCryo].boss
                 && ContentSamples.NpcsByNetId[ModContent.NPCType<Content.NPCs.SupremeCryogen.SupremeCryogenShard>()].lifeMax == 25000, "boss Supreme Cryogen et ses éclats");
@@ -2119,12 +2119,12 @@ namespace CalamityFandom.Common.Debug
                 && supRates.Any(r => r.itemId == ModContent.ItemType<CalamityMod.Items.Weapons.Summon.CryogenicStaff>()), "Supreme Cryogen lâche Soul of Cryogen et Cryogenic Staff");
             Expect(Common.Taming.TamingSystem.Get(Content.NPCs.SupremeCryogen.SupremeCryogen.TamingKey) != null, "Supreme Cryogen apprivoisable (Underworld)");
             Expect(Common.Events.GenesisEvent.Completed || !Content.NPCs.SupremeCryogen.SupremeCryogenSystem.CanSummon(new Player()), "Supreme Cryogen : pas d'invocation avant l'Elemental Ending");
-            // Baron Strait (04/12) : blocs du biome trouvés, côtés de l'Océan
+            // Baron Strait (04/12): biome blocks found, Ocean sides
             Expect(new[] { "Baronsand", "Brinerack", "TanzaniteGlass", "BaronBrine", "BaronauticalPlating" }.All(n => Content.Biomes.BaronStraitSystem.Tile(n) > 0)
                 && Content.Biomes.BaronStraitSystem.OceanSide(10) == -1 && Content.Biomes.BaronStraitSystem.OceanSide(Main.maxTilesX - 10) == 1
                 && Content.Biomes.BaronStraitSystem.OceanSide(Main.maxTilesX / 2) == 0 && ModContent.GetInstance<Content.Biomes.BaronStraitBiome>() != null,
                 "Baron Strait : blocs et côtés de l'Océan");
-            // Garon (04/12) : boss trouvé par son nom, butin de l'infobox, trophée, apprivoisable, Delicious Worm (Calamity++ seulement)
+            // Garon (04/12): boss found by its name, infobox loot, trophy, tamable, Delicious Worm (Calamity++ only)
             int garon = ModContent.NPCType<Content.NPCs.Garon.Garon>();
             Expect(WikiNames.FindNPCs("Garon").Contains(garon) && ContentSamples.NpcsByNetId[garon].boss, "boss Garon");
             var garonRates = new List<DropRateInfo>();
@@ -2136,7 +2136,7 @@ namespace CalamityFandom.Common.Debug
             int deliciousWorm = ModContent.ItemType<Content.NPCs.Garon.DeliciousWorm>();
             Expect(FullFandomHiding.HiddenItems.Contains(deliciousWorm) == FandomMode.IsFull
                 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == deliciousWorm) == !FandomMode.IsFull, "Delicious Worm : Calamity++ seulement, recette du Cooking Pot");
-            // Bannières des ennemis du mod (04/12) : chaque ennemi lâche la sienne, posée elle redonne le même objet (style)
+            // Banners of the mod's enemies (04/12): each enemy drops its own, placed it gives back the same item (style)
             int bannerTile = ModContent.TileType<Content.Tiles.WikiBannerTile>();
             foreach (string enemy in Content.Items.WikiBannerItem.Enemies.Except(Content.Items.WikiBannerItem.Retired))
             {
@@ -2147,13 +2147,13 @@ namespace CalamityFandom.Common.Debug
             }
             Expect(Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == WikiRecipes.ResolveItem("Ogscule")
                 && r.requiredItem.Any(i => i.type == WikiRecipes.ResolveItem("Ogsculian Burrower Banner"))), "Ogscule : recette du wiki avec l'Ogsculian Burrower Banner");
-            // The Big Cheese (04/12) : PNJ trouvé par son nom ; Deep Brie (Calamity++ seulement) ; Gouda Job
+            // The Big Cheese (04/12): NPC found by its name; Deep Brie (Calamity++ only); Gouda Job
             int bigCheese = ModContent.NPCType<Content.NPCs.BigCheese.TheBigCheese>();
             Expect(WikiNames.FindNPCs("The Big Cheese").Contains(bigCheese) && ContentSamples.NpcsByNetId[bigCheese].townNPC, "PNJ The Big Cheese");
             int brie = ModContent.ItemType<Content.NPCs.BigCheese.DeepBrie>();
             Expect(WikiRecipes.ResolveItem("Deep Brie") == brie && FullFandomHiding.HiddenItems.Contains(brie) == FandomMode.IsFull, "Deep Brie : Calamity++ seulement");
             Expect(WikiRecipes.ResolveItem("Gouda Job") == ModContent.ItemType<Content.NPCs.BigCheese.GoudaJob>(), "Gouda Job");
-            // Éléments des segments de vers (04/12) : infobox « X Head / Body / Tail » appliquées segment par segment
+            // Worm segment elements (04/12): "X Head / Body / Tail" infoboxes applied segment by segment
             int dsHead = ModContent.NPCType<CalamityMod.NPCs.DesertScourge.DesertScourgeHead>();
             int dsBody = ModContent.NPCType<CalamityMod.NPCs.DesertScourge.DesertScourgeBody>();
             Expect(ElementData.NPCAffinity.TryGetValue(dsHead, out var dsHeadRow) && dsHeadRow[(int)Element.Stab] > 0
@@ -2166,7 +2166,7 @@ namespace CalamityFandom.Common.Debug
                 || t == "The Guardian Defender" || t == "The Guardian Healer" || t == "Wulfrum Excavator Head"), "éléments : Cataclysm, Catastrophe, gardiens profanés, Wulfrum Excavator Head");
             Expect(WikiRecipes.ResolveItem("God's Paranoia") == ModContent.ItemType<CalamityMod.Items.Weapons.Rogue.GodsParanoia>()
                 && !ElementData.UnresolvedItems.Contains("God's Paranoia"), "God's Paranoia : nom du wiki, éléments appliqués");
-            // Butin des PNJ nommés autrement en jeu (04/12, glossary.json -> npcAliases) : Goblin Summoner = Goblin Warlock,
+            // Loot of NPCs named differently in game (04/12, glossary.json -> npcAliases): Goblin Summoner = Goblin Warlock,
             // Profaned Guardians = Guardian Commander
             bool Drops(int npcType, string item)
             {
@@ -2179,31 +2179,31 @@ namespace CalamityFandom.Common.Debug
             Expect(Drops(NPCID.GoblinSummoner, "Burning Strife"), "Goblin Warlock (Goblin Summoner du wiki) lâche Burning Strife");
             Expect(Drops(ModContent.NPCType<CalamityMod.NPCs.ProfanedGuardians.ProfanedGuardianCommander>(), "Profaned Core"), "Guardian Commander (Profaned Guardians) lâche Profaned Core");
             Expect(!WikiLoot.MissingNPCs.Contains("Goblin Summoner") && !WikiLoot.MissingNPCs.Contains("The Perforators"), "butin : Goblin Summoner et The Perforators trouvés");
-            // Boss en plusieurs PNJ (04/12, glossary.json -> lastStanding) : butin de la page sur chacun, au dernier tué
+            // Bosses made of several NPCs (04/12, glossary.json -> lastStanding): the page's loot on each, given by the last one killed
             int leviathan = ModContent.NPCType<CalamityMod.NPCs.Leviathan.Leviathan>(), anahita = ModContent.NPCType<CalamityMod.NPCs.Leviathan.Anahita>();
             Expect(Drops(NPCID.Retinazer, "Arbalest") && Drops(NPCID.Spazmatism, "Arbalest"), "The Twins : Arbalest sur Retinazer et Spazmatism");
             Expect(Drops(leviathan, "Crocodile Scale") && Drops(anahita, "Crocodile Scale"), "Leviathan and Anahita : Crocodile Scale sur les deux");
             Expect(!WikiLoot.MissingNPCs.Contains("The Twins") && !WikiLoot.MissingNPCs.Contains("Leviathan and Anahita"), "butin : The Twins et Leviathan and Anahita trouvés");
             Expect(Main.ItemDropsDB.GetRulesForNPCID(NPCID.Retinazer, false).OfType<LeadingConditionRule>().Any(r => r.condition is WikiData.LastStandingCondition),
                 "The Twins : butin du wiki conditionné au dernier en vie");
-            // Noms (04/12) : un ancien nom décrit dans sa propre section garde ce nom (Hiveling, pas « Hive (Enemy) »)
+            // Names (04/12): an old name described in its own section keeps that name (Hiveling, not "Hive (Enemy)")
             Expect(Lang.GetNPCNameValue(ModContent.NPCType<CalamityMod.NPCs.Astral.Glomerling>()) == "Hiveling", "Glomerling = Hiveling");
             Expect(Lang.GetNPCNameValue(ModContent.NPCType<CalamityMod.NPCs.Yharon.Yharon>()) == "Jungle Dragon, Yharon", "Yharon = Jungle Dragon, Yharon");
             Expect(ElementData.UnresolvedNPCs.All(t => !t.StartsWith("Jungle Dragon")) && !WikiLoot.MissingNPCs.Any(t => t.StartsWith("Jungle Dragon")),
                 "Jungle Dragon, Yharon : éléments et butin trouvés");
-            // Ennemis du wiki sans la parenthèse de leur titre (04/12) : Crown Jewel (enemy) -> Crown Jewel
+            // Wiki enemies without the parenthesis of their title (04/12): Crown Jewel (enemy) -> Crown Jewel
             Expect(ModContent.TryFind<ModNPC>("CalamityFandom", "CrownJewelEnemy", out var crownJewel) && Lang.GetNPCNameValue(crownJewel.Type) == "Crown Jewel"
                 && !ElementData.UnresolvedNPCs.Contains("Crown Jewel (enemy)"), "Crown Jewel (ennemi) : nom sans « (enemy) », éléments trouvés");
-            // Butin de The Magnificent Lightning Avian (04/12) : ses masque, trophée et lore sont ceux du Dragonfolly (aliases) ;
-            // avant, introuvables, ils étaient retirés en Full Fandom
+            // Loot of The Magnificent Lightning Avian (04/12): its mask, trophy and lore are the Dragonfolly's (aliases);
+            // before, not found, they were removed in Full Fandom
             int folly = ModContent.NPCType<CalamityMod.NPCs.Bumblebirb.Dragonfolly>();
             Expect(Drops(folly, "Dragonfolly Mask") && Drops(folly, "Dragonfolly Trophy") && Drops(folly, "The Dragonfolly"),
                 "The Magnificent Lightning Avian : masque, trophée et lore du Dragonfolly gardés");
-            // Alias du glossaire pour les éléments (04/12) : « Genisis » du wiki = la Genesis de Calamity
+            // Glossary aliases for elements (04/12): the wiki's "Genisis" = Calamity's Genesis
             Expect(ElementData.ItemElements.TryGetValue(ModContent.ItemType<CalamityMod.Items.Weapons.Magic.Genesis>(), out var genesisElements)
                 && genesisElements.Contains(Element.Magic) && !ElementData.UnresolvedItems.Contains("Genisis"), "Genesis : éléments de la page Genisis");
-            // Noms vandalisés des boss officiels (04/12, npcAliases) : éléments des infobox de The Slime God et de Calamitas ;
-            // les frères de Calamitas et de Supreme Calamitas (même nom en jeu) gardent chacun ceux de leur page (alias class:)
+            // Vandalized names of official bosses (04/12, npcAliases): infobox elements of The Slime God and of Calamitas;
+            // the brothers of Calamitas and of Supreme Calamitas (same in-game name) each keep their own page's (class: alias)
             foreach (int t in new[] { ModContent.NPCType<CalamityMod.NPCs.SlimeGod.CrimulanPaladin>(), ModContent.NPCType<CalamityMod.NPCs.SlimeGod.EbonianPaladin>(),
                 ModContent.NPCType<CalamityMod.NPCs.SlimeGod.SlimeGodCore>(), ModContent.NPCType<CalamityMod.NPCs.CalClone.Cataclysm>() })
                 Expect(ElementData.NPCAffinity.ContainsKey(t), $"éléments de {Lang.GetNPCNameValue(t)} (nom vandalisé du wiki)");
@@ -2212,18 +2212,18 @@ namespace CalamityFandom.Common.Debug
                 && !cloneRow.SequenceEqual(scalRow), "Cataclysm de Calamitas et de Supreme Calamitas : éléments distincts");
             Expect(WikiNames.FindNPCs("Supreme Catastrophe", new[] { "class:CalamityMod/SupremeCatastrophe" }).SequenceEqual(new[] { ModContent.NPCType<CalamityMod.NPCs.SupremeCalamitas.SupremeCatastrophe>() }),
                 "alias class: résolu sur un seul PNJ");
-            // Plague Emperor (04/12) : classe dédiée (plus l'ennemi générique), butin et éléments par le nom, ses deux sbires
+            // Plague Emperor (04/12): dedicated class (no longer the generic enemy), loot and elements by name, its two minions
             int emperor = ModContent.NPCType<Content.NPCs.PlagueEmperor.PlagueEmperor>();
             Expect(WikiNames.FindNPCs("Plague Emperor").SequenceEqual(new[] { emperor }), "Plague Emperor : un seul PNJ de ce nom");
             Expect(Drops(emperor, "Luminite Bar") && Drops(emperor, "Plague Cell Canister"), "Plague Emperor : butin du wiki");
             Expect(new[] { "Plague Emperor", "Plague Seeker", "Plague Bee" }.All(t => !ElementData.UnresolvedNPCs.Contains(t)), "Plague Emperor, Seeker, Bee : éléments");
-            // Yggdrasil Ent (04/12) : classe dédiée, butin (Profaned Shard) et éléments par le nom
+            // Yggdrasil Ent (04/12): dedicated class, loot (Profaned Shard) and elements by name
             int ent = ModContent.NPCType<Content.NPCs.YggdrasilEnt.YggdrasilEnt>();
             Expect(WikiNames.FindNPCs("Yggdrasil Ent").SequenceEqual(new[] { ent }) && Drops(ent, "Profaned Shard")
                 && !ElementData.UnresolvedNPCs.Contains("Yggdrasil Ent"), "Yggdrasil Ent : PNJ unique, Profaned Shard, éléments");
             Expect(ModContent.TryFind<ModNPC>("CalamityFandom", "Crackling", out var crackling) && crackling is Content.NPCs.YggdrasilEnt.Crackling
                 && !ElementData.UnresolvedNPCs.Contains("Crackling"), "Crackling : classe dédiée (renforts du Yggdrasil Ent), éléments");
-            // Lot du 04/12 (124) : IA des ennemis génériques d'après leur page (champ « ai » ou description)
+            // Batch of 04/12 (124): AI of the generic enemies from their page ("ai" field or description)
             foreach (var (enemy, style) in new[] { ("BoarCat", NPCAIStyleID.Unicorn), ("AstralHead", NPCAIStyleID.Flying),
                 ("DivinerValkyrie", NPCAIStyleID.Bat), ("CuboidCurse", NPCAIStyleID.Caster), ("SandTortoise", NPCAIStyleID.GiantTortoise) })
             {
@@ -2237,17 +2237,17 @@ namespace CalamityFandom.Common.Debug
                 }
                 Expect(found && ai == style, $"ennemi du wiki {enemy} : IA {ai} (attendu {style})");
             }
-            // Clamitas (04/12, lot 125) : classe dédiée, butin et éléments par le nom
+            // Clamitas (04/12, batch 125): dedicated class, loot and elements by name
             int clamitas = ModContent.NPCType<Content.NPCs.Clamitas.Clamitas>();
             Expect(WikiNames.FindNPCs("Clamitas").SequenceEqual(new[] { clamitas }) && Drops(clamitas, "Brimstone Sword") && Drops(clamitas, "Brimstone Slag")
                 && !ElementData.UnresolvedNPCs.Contains("Clamitas"), "Clamitas : PNJ unique, Brimstone Sword et Brimstone Slag, éléments");
-            // Aether Valkyrie (04/12, lot 126) : le Cloud Elemental de Calamity renommé (classe PNJ seule, pas le buff)
+            // Aether Valkyrie (04/12, batch 126): Calamity's Cloud Elemental renamed (NPC class only, not the buff)
             int cloud = ModContent.NPCType<CalamityMod.NPCs.NormalNPCs.CloudElemental>();
             Expect(Lang.GetNPCNameValue(cloud) == "Aether Valkyrie" && WikiNames.FindNPCs("Aether Valkyrie").SequenceEqual(new[] { cloud })
                 && Lang.GetBuffName(ModContent.BuffType<CalamityMod.Buffs.Summon.CloudElemental>()) == "Cloud Elemental"
                 && !ModContent.TryFind<ModNPC>("CalamityFandom", "AetherValkyrie", out _) && Drops(cloud, "Storm Saber")
                 && !ElementData.UnresolvedNPCs.Contains("Aether Valkyrie"), "Aether Valkyrie = Cloud Elemental : nom, buff intact, plus d'ennemi générique, Storm Saber, éléments");
-            // Angry Dog et Wulfrum Pylon (04/12, lot 127) : Rimehound et Wulfrum Amplifier de Calamity, renommés avant 2.0.1.005
+            // Angry Dog and Wulfrum Pylon (04/12, batch 127): Calamity's Rimehound and Wulfrum Amplifier, renamed before 2.0.1.005
             int rimehound = ModContent.NPCType<CalamityMod.NPCs.NormalNPCs.Rimehound>();
             int amplifier = ModContent.NPCType<CalamityMod.NPCs.NormalNPCs.WulfrumAmplifier>();
             Expect(Lang.GetNPCNameValue(rimehound) == "Angry Dog" && WikiNames.FindNPCs("Angry Dog").SequenceEqual(new[] { rimehound })
@@ -2257,19 +2257,19 @@ namespace CalamityFandom.Common.Debug
                 && WikiRecipes.ResolveItem("Angry Dog Banner") == Item.BannerToItem(Item.NPCtoBanner(ContentSamples.NpcsByNetId[rimehound].BannerID()))
                 && ModContent.GetInstance<Content.NPCs.WulfrumExcavator.ExcavatorSummon>().AppliesToEntity(ContentSamples.NpcsByNetId[amplifier], false),
                 "Angry Dog = Rimehound, Wulfrum Pylon = Wulfrum Amplifier : noms, plus d'ennemis génériques, bannière de Calamity, invocation du Wulfrum Excavator");
-            // Chaotic Brick (04/12, lot 128) : la Scoria Brick de Calamity renommée en 2022 (et son mur), plus d'objets générés
+            // Chaotic Brick (04/12, batch 128): Calamity's Scoria Brick renamed in 2022 (and its wall), no more generated items
             Expect(WikiRecipes.ResolveItem("Chaotic Brick") == ModContent.ItemType<CalamityMod.Items.Placeables.ScoriaBrick>()
                 && WikiRecipes.ResolveItem("Chaotic Brick Wall") == ModContent.ItemType<CalamityMod.Items.Placeables.Walls.ScoriaBrickWall>()
                 && !ModContent.TryFind<ModItem>("CalamityFandom", "ChaoticBrick", out _) && !ModContent.TryFind<ModItem>("CalamityFandom", "ChaoticBrickWall", out _),
                 "Chaotic Brick = Scoria Brick de Calamity (et le mur) : plus de doublons générés");
-            // Aquatic Seeker (04/12, lot 129) : ver de 2022 porté à la place de l'ennemi générique volant
+            // Aquatic Seeker (04/12, batch 129): 2022 worm ported in place of the flying generic enemy
             int seeker = ModContent.NPCType<Content.Legacy.NPCs.NormalNPCs.AquaticSeekerHead>();
             Expect(WikiNames.FindNPCs("Aquatic Seeker").Contains(seeker) && !ModContent.TryFind<ModNPC>("CalamityFandom", "AquaticSeeker", out _)
                 && ContentSamples.NpcsByNetId[seeker].BannerID() > 0 && Item.BannerToItem(Item.NPCtoBanner(ContentSamples.NpcsByNetId[seeker].BannerID())) == WikiRecipes.ResolveItem("Aquatic Seeker Banner")
                 && !ElementData.UnresolvedNPCs.Contains("Aquatic Seeker"), "Aquatic Seeker : ver porté (tête, corps, queue), bannière, éléments");
-            // Spiked Crimson Slime Spawn (04/12, lot 130) : CrimsonSlimeSpawn2 de Calamity, séparé du Crimson Slime Spawn ordinaire
+            // Spiked Crimson Slime Spawn (04/12, batch 130): Calamity's CrimsonSlimeSpawn2, split from the ordinary Crimson Slime Spawn
             int spiked = ModContent.NPCType<CalamityMod.NPCs.SlimeGod.CrimsonSlimeSpawn2>();
-            // Alias de classe (ElementData) : les éléments de la page « Crimson Slime Spawn » ne vont plus au slime à piques
+            // Class alias (ElementData): the elements of the "Crimson Slime Spawn" page no longer go to the spiked slime
             Expect(ElementData.NPCAffinity.ContainsKey(ModContent.NPCType<CalamityMod.NPCs.SlimeGod.CrimsonSlimeSpawn>()) && !ElementData.NPCAffinity.ContainsKey(spiked),
                 "Crimson Slime Spawn : éléments de sa page sur le slime ordinaire seulement");
             var spikedSample = new NPC();
@@ -2277,16 +2277,16 @@ namespace CalamityFandom.Common.Debug
             Expect(spikedSample.TypeName == "Spiked Crimson Slime Spawn", $"Spiked Crimson Slime Spawn : nom affiché ({spikedSample.TypeName})");
             Expect(!ModContent.TryFind<ModNPC>("CalamityFandom", "SpikedCrimsonSlimeSpawn", out _) && !ElementData.UnresolvedNPCs.Contains("Spiked Crimson Slime Spawn"),
                 "Spiked Crimson Slime Spawn : plus d'ennemi générique, éléments");
-            // Phantom Debris (04/12, lot 131) : pierre fantôme de 2022 portée à la place de l'ennemi générique
+            // Phantom Debris (04/12, batch 131): 2022 phantom rock ported in place of the generic enemy
             int debris = ModContent.NPCType<Content.Legacy.NPCs.NormalNPCs.PhantomDebris>();
             Expect(WikiNames.FindNPCs("Phantom Debris").Contains(debris) && WikiNames.FindNPCs("Phantom Debris").Count() == 1
                 && ContentSamples.NpcsByNetId[debris].BannerID() > 0 && Item.BannerToItem(Item.NPCtoBanner(ContentSamples.NpcsByNetId[debris].BannerID())) == WikiRecipes.ResolveItem("Phantom Debris Banner")
                 && !ElementData.UnresolvedNPCs.Contains("Phantom Debris") && Drops(debris, "Ancient Bone Dust") && Drops(debris, "Phantoplasm"),
                 "Phantom Debris : ennemi porté, bannière, éléments, Ancient Bone Dust et Phantoplasm");
-            // Debug Stamina Disabler (04/12) : accessoire de debug qui coupe la Stamina
+            // Debug Stamina Disabler (04/12): debug accessory that turns Stamina off
             Expect(WikiRecipes.ResolveItem("Debug Stamina Disabler") == ModContent.ItemType<Content.Items.Debug.DebugStaminaDisabler>()
                 && ContentSamples.ItemsByType[ModContent.ItemType<Content.Items.Debug.DebugStaminaDisabler>()].accessory, "Debug Stamina Disabler : accessoire, résolu par son nom");
-            // Astral Infection (04/12) : -6 de défense en jeu (joueur, tous les modes), -15 % de vitesse en Full Fandom
+            // Astral Infection (04/12): -6 defense in game (player, all modes), -15% speed in Full Fandom
             {
                 var p = new Player { moveSpeed = 1f };
                 p.statDefense = Player.DefenseStat.Default;
@@ -2298,7 +2298,7 @@ namespace CalamityFandom.Common.Debug
                 Expect(def - p.statDefense == 6 && (Common.Config.FandomMode.IsFull ? speed - p.moveSpeed > 0.149f : p.moveSpeed == speed),
                     $"Astral Infection : -6 de défense, -15 % de vitesse en Full Fandom seulement ({def}→{(int)p.statDefense}, {speed}→{p.moveSpeed})");
             }
-            // Lot 133 (04/12) : armes refaites par Calamity, version 2.0.1.005 en Full Fandom seulement
+            // Batch 133 (04/12): weapons remade by Calamity, 2.0.1.005 version in Full Fandom only
             {
                 Item magna = ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Ranged.MagnaCannon>()];
                 Item meow = ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Ranged.Meowthrower>()];
@@ -2309,7 +2309,7 @@ namespace CalamityFandom.Common.Debug
                     && full == (slime.shoot == ModContent.ProjectileType<Content.Legacy.Projectiles.Ranged.LegacySlimeBolt>()),
                     $"Refontes (lot 133) : Magna Cannon magique, Meowthrower et Overloaded Blaster de 2.0.1.005 en Full Fandom seulement ({magna.DamageType.Name}, {magna.shoot}, {meow.shoot})");
             }
-            // Lot 134 (04/12) : lance-flammes refaits, flammes de 2.0.1.005 en Full Fandom seulement
+            // Batch 134 (04/12): remade flamethrowers, 2.0.1.005 flames in Full Fandom only
             {
                 bool full = Common.Config.FandomMode.IsFull;
                 bool Shoots<TItem, TProj>() where TItem : ModItem where TProj : ModProjectile =>
@@ -2320,7 +2320,7 @@ namespace CalamityFandom.Common.Debug
                     && full == Shoots<CalamityMod.Items.Weapons.Ranged.SparkSpreader, Content.Legacy.Projectiles.Ranged.LegacySparkSpreaderFire>(),
                     "Refontes (lot 134) : flammes de 2.0.1.005 des Aurora Blazer, Cleansing Blaze, Shadethrower et Spark Spreader en Full Fandom seulement");
             }
-            // Lot 136 (04/12) : armes à feu refaites, tirs de 2.0.1.005 en Full Fandom seulement
+            // Batch 136 (04/12): remade firearms, 2.0.1.005 shots in Full Fandom only
             {
                 bool full = Common.Config.FandomMode.IsFull;
                 Item Sample<T>() where T : ModItem => ContentSamples.ItemsByType[ModContent.ItemType<T>()];
@@ -2333,7 +2333,7 @@ namespace CalamityFandom.Common.Debug
                     && full == direct,
                     "Refontes (lot 136) : Leviatitan, Sulphuric Acid Cannon, Fetid Emesis, Seadragon et Firestorm Cannon de 2.0.1.005 en Full Fandom seulement");
             }
-            // Lot 137 (04/12) : Svantechnical et Pearl God de 2.0.1.005 en Full Fandom seulement
+            // Batch 137 (04/12): 2.0.1.005 Svantechnical and Pearl God in Full Fandom only
             {
                 bool full = Common.Config.FandomMode.IsFull;
                 Item svan = ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Ranged.Svantechnical>()];
@@ -2342,7 +2342,7 @@ namespace CalamityFandom.Common.Debug
                     && full == (pearl.shoot == ModContent.ProjectileType<Content.Legacy.Projectiles.Ranged.LegacyShockblastRound>()),
                     $"Refontes (lot 137) : Svantechnical et Pearl God de 2.0.1.005 en Full Fandom seulement ({svan.useLimitPerAnimation}, {pearl.shoot})");
             }
-            // Lot 138 (05/12) : Polaris Parrotfish de 2.0.1.005 en Full Fandom seulement, Polaris Boost
+            // Batch 138 (05/12): 2.0.1.005 Polaris Parrotfish in Full Fandom only, Polaris Boost
             {
                 bool full = Common.Config.FandomMode.IsFull;
                 Item polaris = ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Ranged.PolarisParrotfish>()];
@@ -2354,17 +2354,17 @@ namespace CalamityFandom.Common.Debug
                 polarisPlayer.PolarisHits = 20;
                 Expect(l1 == 1 && polarisPlayer.PolarisLevel == 2, "Polaris Parrotfish : paliers à 10 et 20 coups");
             }
-            // Lot 139 (05/12) : Nullification Pistol de 2.0.1.005 en Full Fandom seulement
+            // Batch 139 (05/12): 2.0.1.005 Nullification Pistol in Full Fandom only
             Expect(Common.Config.FandomMode.IsFull == (ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Ranged.NullificationPistol>()].shoot
                 == ModContent.ProjectileType<Content.Legacy.Projectiles.Ranged.LegacyNullShot>()), "Refontes (lot 139) : Nullification Pistol de 2.0.1.005 en Full Fandom seulement");
-            // Lot 141 (05/12) : Dragon's Breath de 2.0.1.005 (balles, tir direct) en Full Fandom seulement
+            // Batch 141 (05/12): 2.0.1.005 Dragon's Breath (bullets, direct shot) in Full Fandom only
             {
                 Item breath = ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Ranged.DragonsBreath>()];
                 Expect(Common.Config.FandomMode.IsFull == (breath.useAmmo == AmmoID.Bullet && !breath.channel
                     && breath.shoot == ModContent.ProjectileType<Content.Legacy.Projectiles.Ranged.LegacyShootProxy>()),
                     $"Refontes (lot 141) : Dragon's Breath de 2.0.1.005 en Full Fandom seulement ({breath.useAmmo}, {breath.shoot})");
             }
-            // Lot 142 (05/12) : Hellborn et Flak Toxicannon de 2.0.1.005 en Full Fandom seulement
+            // Batch 142 (05/12): 2.0.1.005 Hellborn and Flak Toxicannon in Full Fandom only
             {
                 bool full = Common.Config.FandomMode.IsFull;
                 Item hellborn = ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Ranged.Hellborn>()];
@@ -2373,13 +2373,13 @@ namespace CalamityFandom.Common.Debug
                     && full == (toxicannon.useAmmo == AmmoID.None && !toxicannon.channel),
                     $"Refontes (lot 142) : Hellborn et Flak Toxicannon de 2.0.1.005 en Full Fandom seulement ({hellborn.useAmmo}, {toxicannon.useAmmo})");
             }
-            // Lot 143 (05/12) : Flak Kraken de 2.0.1.005 en Full Fandom seulement
+            // Batch 143 (05/12): 2.0.1.005 Flak Kraken in Full Fandom only
             {
                 Item kraken = ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Ranged.FlakKraken>()];
                 Expect(Common.Config.FandomMode.IsFull == (kraken.shoot == ModContent.ProjectileType<Content.Legacy.Projectiles.Ranged.LegacyFlakKrakenGun>()
                     && kraken.useAmmo == AmmoID.None), $"Refontes (lot 143) : Flak Kraken de 2.0.1.005 en Full Fandom seulement ({kraken.shoot})");
             }
-            // Lot 144 (05/12) : Downpour, Burning Sea, Primordial Earth et Wingman de 2.0.1.005 en Full Fandom seulement
+            // Batch 144 (05/12): 2.0.1.005 Downpour, Burning Sea, Primordial Earth and Wingman in Full Fandom only
             {
                 bool full = Common.Config.FandomMode.IsFull;
                 int Shoot(int type) => ContentSamples.ItemsByType[type].shoot;
@@ -2391,7 +2391,7 @@ namespace CalamityFandom.Common.Debug
                     && full == (Shoot(ModContent.ItemType<CalamityMod.Items.Weapons.Magic.Wingman>()) == proxy),
                     $"Refontes (lot 144) : Downpour, Burning Sea, Primordial Earth et Wingman de 2.0.1.005 en Full Fandom seulement ({sea.shoot})");
             }
-            // Lot 145 (05/12) : Ion Blaster, Apoctosis Array, Purge Guzzler et Vitriolic Viper de 2.0.1.005 en Full Fandom seulement
+            // Batch 145 (05/12): 2.0.1.005 Ion Blaster, Apoctosis Array, Purge Guzzler and Vitriolic Viper in Full Fandom only
             {
                 bool full = Common.Config.FandomMode.IsFull;
                 int proxy = ModContent.ProjectileType<Content.Legacy.Projectiles.Ranged.LegacyShootProxy>();
@@ -2404,7 +2404,7 @@ namespace CalamityFandom.Common.Debug
                 }
                 Expect(ok, "Refontes (lot 145) : Ion Blaster, Apoctosis Array, Purge Guzzler et Vitriolic Viper de 2.0.1.005 en Full Fandom seulement");
             }
-            // Lot 146 (05/12) : Primordial Ancient de 2.0.1.005 en Full Fandom seulement ; Deathhail Staff porté (rayon de Calamity, effets de la page)
+            // Batch 146 (05/12): 2.0.1.005 Primordial Ancient in Full Fandom only; Deathhail Staff ported (Calamity's beam, the page's effects)
             {
                 Item ancient = ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Magic.PrimordialAncient>()];
                 Item deathhail = ContentSamples.ItemsByType[ModContent.ItemType<Content.Legacy.Items.Weapons.Magic.DeathhailStaff>()];
@@ -2412,10 +2412,10 @@ namespace CalamityFandom.Common.Debug
                     && deathhail.shoot == ModContent.ProjectileType<Content.Legacy.Projectiles.Magic.LegacyDeathhailBeam>() && deathhail.useTime * 2 == deathhail.useAnimation,
                     $"Refontes (lot 146) : Primordial Ancient de 2.0.1.005 en Full Fandom seulement, Deathhail Staff ({deathhail.useTime}/{deathhail.useAnimation})");
             }
-            // Lot 147 (05/12) : Thunderstorm porté (renommé Volterion par Calamity)
+            // Batch 147 (05/12): Thunderstorm ported (renamed Volterion by Calamity)
             Expect(ContentSamples.ItemsByType[ModContent.ItemType<Content.Legacy.Items.Weapons.Magic.Thunderstorm>()].shoot
                 == ModContent.ProjectileType<Content.Legacy.Projectiles.Magic.LegacyThunderstormShot>(), "Refontes (lot 147) : Thunderstorm porté");
-            // Lots 148-149 (05/12) : Sanguine Flare, Shadowbolt Staff, Viscera, Phantasmal Fury et Shadecrystal Barrage de 2.0.1.005 en Full Fandom seulement (un tir par usage)
+            // Batches 148-149 (05/12): 2.0.1.005 Sanguine Flare, Shadowbolt Staff, Viscera, Phantasmal Fury and Shadecrystal Barrage in Full Fandom only (one shot per use)
             {
                 bool ok = true;
                 foreach (var (type, proj) in new[] {
@@ -2430,10 +2430,10 @@ namespace CalamityFandom.Common.Debug
                 }
                 Expect(ok, "Refontes (lot 148) : Sanguine Flare, Shadowbolt Staff, Viscera et Phantasmal Fury de 2.0.1.005 en Full Fandom seulement");
             }
-            // Lot 150 (05/12) : Plasma Rifle de 2.0.1.005 en Full Fandom seulement
+            // Batch 150 (05/12): 2.0.1.005 Plasma Rifle in Full Fandom only
             Expect(Common.Config.FandomMode.IsFull == (ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Magic.PlasmaRifle>()].shoot
                 == ModContent.ProjectileType<Content.Legacy.Projectiles.Magic.LegacyPlasmaShot>()), "Refontes (lot 150) : Plasma Rifle de 2.0.1.005 en Full Fandom seulement");
-            // Lot 151 (05/12) : Glaive, Blazing Star et Toxicant Twister de 2.0.1.005 en Full Fandom seulement
+            // Batch 151 (05/12): 2.0.1.005 Glaive, Blazing Star and Toxicant Twister in Full Fandom only
             {
                 bool full = Common.Config.FandomMode.IsFull;
                 Item glaive = ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Rogue.Glaive>()];
@@ -2445,13 +2445,13 @@ namespace CalamityFandom.Common.Debug
                     && (!full || glaive.maxStack == 3 && star.maxStack == 4),
                     $"Refontes (lot 151) : Glaive, Blazing Star et Toxicant Twister de 2.0.1.005 en Full Fandom seulement (piles {glaive.maxStack}/{star.maxStack})");
             }
-            // Lot 152 (05/12) : Star of Destruction et Molten Amputator de 2.0.1.005 en Full Fandom seulement
+            // Batch 152 (05/12): 2.0.1.005 Star of Destruction and Molten Amputator in Full Fandom only
             Expect(Common.Config.FandomMode.IsFull == (ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Rogue.StarofDestruction>()].shoot
                     == ModContent.ProjectileType<Content.Legacy.Projectiles.Rogue.LegacyDestructionStar>())
                 && Common.Config.FandomMode.IsFull == (ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Rogue.MoltenAmputator>()].shoot
                     == ModContent.ProjectileType<Content.Legacy.Projectiles.Rogue.LegacyMoltenAmputator>()),
                 "Refontes (lot 152) : Star of Destruction et Molten Amputator de 2.0.1.005 en Full Fandom seulement");
-            // Lot 153 (05/12) : Spear of Destiny, Exorcism et Cinquedea de 2.0.1.005 en Full Fandom seulement
+            // Batch 153 (05/12): 2.0.1.005 Spear of Destiny, Exorcism and Cinquedea in Full Fandom only
             {
                 bool full = Common.Config.FandomMode.IsFull;
                 int Shoot(int type) => ContentSamples.ItemsByType[type].shoot;
@@ -2460,107 +2460,107 @@ namespace CalamityFandom.Common.Debug
                     && full == (Shoot(ModContent.ItemType<CalamityMod.Items.Weapons.Rogue.Cinquedea>()) == ModContent.ProjectileType<Content.Legacy.Projectiles.Rogue.LegacyCinquedea>()),
                     "Refontes (lot 153) : Spear of Destiny, Exorcism et Cinquedea de 2.0.1.005 en Full Fandom seulement");
             }
-            // Lot 154 (05/12) : Meteor Fist et Deep Wounder de 2.0.1.005 en Full Fandom seulement
+            // Batch 154 (05/12): 2.0.1.005 Meteor Fist and Deep Wounder in Full Fandom only
             Expect(Common.Config.FandomMode.IsFull == (ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Rogue.MeteorFist>()].shoot
                     == ModContent.ProjectileType<Content.Legacy.Projectiles.Rogue.LegacyMeteorFist>())
                 && Common.Config.FandomMode.IsFull == (ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Rogue.DeepWounder>()].shoot
                     == ModContent.ProjectileType<Content.Legacy.Projectiles.Rogue.LegacyDeepWounder>()),
                 "Refontes (lot 154) : Meteor Fist et Deep Wounder de 2.0.1.005 en Full Fandom seulement");
-            // Lot 155 (05/12) : Cranium Smasher et Contaminated Bile de 2.0.1.005 en Full Fandom seulement
+            // Batch 155 (05/12): 2.0.1.005 Cranium Smasher and Contaminated Bile in Full Fandom only
             Expect(Common.Config.FandomMode.IsFull == (ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Rogue.CraniumSmasher>()].shoot
                     == ModContent.ProjectileType<Content.Legacy.Projectiles.Rogue.LegacyCraniumDisk>())
                 && Common.Config.FandomMode.IsFull == (ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Rogue.ContaminatedBile>()].shoot
                     == ModContent.ProjectileType<Content.Legacy.Projectiles.Rogue.LegacyContaminatedBile>()),
                 "Refontes (lot 155) : Cranium Smasher et Contaminated Bile de 2.0.1.005 en Full Fandom seulement");
-            // Lot 156 (05/12) : Scourge of the Desert et Stormfront Razor de 2.0.1.005 en Full Fandom seulement
+            // Batch 156 (05/12): 2.0.1.005 Scourge of the Desert and Stormfront Razor in Full Fandom only
             Expect(Common.Config.FandomMode.IsFull == (ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Rogue.ScourgeoftheDesert>()].shoot
                     == ModContent.ProjectileType<Content.Legacy.Projectiles.Rogue.LegacyScourgeoftheDesert>())
                 && Common.Config.FandomMode.IsFull == (ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Rogue.StormfrontRazor>()].shoot
                     == ModContent.ProjectileType<Content.Legacy.Projectiles.Rogue.LegacyStormfrontRazor>()),
                 "Refontes (lot 156) : Scourge of the Desert et Stormfront Razor de 2.0.1.005 en Full Fandom seulement");
-            // Lot 157 (06/12) : Brackish Flask (Whitewater) et Duststorm in a Bottle de 2.0.1.005 en Full Fandom seulement
+            // Batch 157 (06/12): 2.0.1.005 Brackish Flask (Whitewater) and Duststorm in a Bottle in Full Fandom only
             Item duststorm = ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Rogue.DuststormInABottle>()];
             Expect(Common.Config.FandomMode.IsFull == (ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Rogue.Whitewater>()].shoot
                     == ModContent.ProjectileType<Content.Legacy.Projectiles.Rogue.LegacyBrackishFlask>())
                 && Common.Config.FandomMode.IsFull == (duststorm.shoot == ModContent.ProjectileType<Content.Legacy.Projectiles.Rogue.LegacyDuststormBottle>())
                 && Common.Config.FandomMode.IsFull != duststorm.channel,
                 "Refontes (lot 157) : Brackish Flask et Duststorm in a Bottle (sans charge) de 2.0.1.005 en Full Fandom seulement");
-            // Lot 158 (06/12) : Slick Cane (Walking Cane) de 2.0.1.005 en Full Fandom seulement
+            // Batch 158 (06/12): 2.0.1.005 Slick Cane (Walking Cane) in Full Fandom only
             Expect(Common.Config.FandomMode.IsFull == (ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Rogue.WalkingCane>()].shoot
                     == ModContent.ProjectileType<Content.Legacy.Projectiles.Rogue.LegacySlickCane>()),
                 "Refontes (lot 158) : Slick Cane de 2.0.1.005 en Full Fandom seulement");
-            // Lot 159 (06/12) : Equanimity de 2.0.1.005 en Full Fandom seulement
+            // Batch 159 (06/12): 2.0.1.005 Equanimity in Full Fandom only
             Expect(Common.Config.FandomMode.IsFull == (ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Rogue.Equanimity>()].shoot
                     == ModContent.ProjectileType<Content.Legacy.Projectiles.Rogue.LegacyEquanimity>()),
                 "Refontes (lot 159) : Equanimity de 2.0.1.005 en Full Fandom seulement");
-            // Lot 160 (06/12) : Profaned Partisan de 2.0.1.005 en Full Fandom seulement
+            // Batch 160 (06/12): 2.0.1.005 Profaned Partisan in Full Fandom only
             Expect(Common.Config.FandomMode.IsFull == (ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Rogue.ProfanedPartisan>()].shoot
                     == ModContent.ProjectileType<Content.Legacy.Projectiles.Rogue.LegacyProfanedPartisan>()),
                 "Refontes (lot 160) : Profaned Partisan de 2.0.1.005 en Full Fandom seulement");
-            // Lot 161 (06/12) : Shard of Antumbra de 2.0.1.005 (javelots consommables) en Full Fandom seulement
+            // Batch 161 (06/12): 2.0.1.005 Shard of Antumbra (consumable javelins) in Full Fandom only
             Item antumbra = ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Rogue.ShardofAntumbra>()];
             Expect(Common.Config.FandomMode.IsFull == (antumbra.shoot == ModContent.ProjectileType<Content.Legacy.Projectiles.Rogue.LegacyAntumbraShard>())
                 && Common.Config.FandomMode.IsFull == (antumbra.consumable && antumbra.maxStack == 9999),
                 "Refontes (lot 161) : Shard of Antumbra de 2.0.1.005 (consommable, pile de 9999) en Full Fandom seulement");
-            // Lot 162 (06/12) : Sealed Singularity de 2.0.1.005 (sans charge) en Full Fandom seulement
+            // Batch 162 (06/12): 2.0.1.005 Sealed Singularity (no charge) in Full Fandom only
             Item singularity = ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Rogue.SealedSingularity>()];
             Expect(Common.Config.FandomMode.IsFull == (singularity.shoot == ModContent.ProjectileType<Content.Legacy.Projectiles.Rogue.LegacySealedSingularity>())
                 && Common.Config.FandomMode.IsFull != singularity.channel,
                 "Refontes (lot 162) : Sealed Singularity de 2.0.1.005 (sans charge) en Full Fandom seulement");
-            // Lot 163 (06/12) : Phantasmal Ruin de 2.0.1.005 en Full Fandom seulement
+            // Batch 163 (06/12): 2.0.1.005 Phantasmal Ruin in Full Fandom only
             Expect(Common.Config.FandomMode.IsFull == (ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Rogue.PhantasmalRuin>()].shoot
                 == ModContent.ProjectileType<Content.Legacy.Projectiles.Rogue.LegacyPhantasmalRuin>()),
                 "Refontes (lot 163) : Phantasmal Ruin de 2.0.1.005 en Full Fandom seulement");
-            // Lot 164 (06/12) : Supernova de 2.0.1.005 (sans charge) en Full Fandom seulement
+            // Batch 164 (06/12): 2.0.1.005 Supernova (no charge) in Full Fandom only
             Item supernova = ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Rogue.Supernova>()];
             Expect(Common.Config.FandomMode.IsFull == (supernova.shoot == ModContent.ProjectileType<Content.Legacy.Projectiles.Rogue.LegacySupernovaBomb>())
                 && Common.Config.FandomMode.IsFull != supernova.channel,
                 "Refontes (lot 164) : Supernova de 2.0.1.005 (sans charge) en Full Fandom seulement");
-            // Lot 165 (06/12) : Eclipse's Fall de 2.0.1.005 en Full Fandom seulement
+            // Batch 165 (06/12): 2.0.1.005 Eclipse's Fall in Full Fandom only
             Expect(Common.Config.FandomMode.IsFull == (ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Rogue.EclipsesFall>()].shoot
                 == ModContent.ProjectileType<Content.Legacy.Projectiles.Rogue.LegacyEclipsesFall>()),
                 "Refontes (lot 165) : Eclipse's Fall de 2.0.1.005 en Full Fandom seulement");
-            // Lot 166 (06/12) : Dynamic Pursuer de 2.0.1.005 en Full Fandom seulement
+            // Batch 166 (06/12): 2.0.1.005 Dynamic Pursuer in Full Fandom only
             Expect(Common.Config.FandomMode.IsFull == (ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Rogue.DynamicPursuer>()].shoot
                 == ModContent.ProjectileType<Content.Legacy.Projectiles.Rogue.LegacyDynamicPursuer>()),
                 "Refontes (lot 166) : Dynamic Pursuer de 2.0.1.005 en Full Fandom seulement");
-            // Lot 167 (06/12) : Elephant Killer de 2.0.1.005 (pistolet sans classe à Magnum Rounds) en Full Fandom seulement
+            // Batch 167 (06/12): 2.0.1.005 Elephant Killer (classless pistol using Magnum Rounds) in Full Fandom only
             Item elephant = ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Rogue.ElephantKiller>()];
             Expect(Common.Config.FandomMode.IsFull == (elephant.useAmmo == ModContent.ItemType<Content.Legacy.Items.Ammo.MagnumRounds>())
                 && Common.Config.FandomMode.IsFull == (elephant.DamageType == DamageClass.Default),
                 "Refontes (lot 167) : Elephant Killer à Magnum Rounds, sans classe, en Full Fandom seulement");
-            // Lot 168 (06/12) : Abyss Blade (épée à tridents) et Depth Crusher (marteau 70 %) de 2.0.1.005 en Full Fandom seulement
+            // Batch 168 (06/12): 2.0.1.005 Abyss Blade (trident sword) and Depth Crusher (70% hammer) in Full Fandom only
             Item abyssBlade = ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Melee.AbyssBlade>()];
             Item depthCrusher = ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Melee.DepthCrusher>()];
             Expect(Common.Config.FandomMode.IsFull == (abyssBlade.shoot == ModContent.ProjectileType<Content.Legacy.Projectiles.Melee.LegacyDepthOrb>() && !abyssBlade.noMelee)
                 && Common.Config.FandomMode.IsFull == (depthCrusher.hammer == 70 && !depthCrusher.noMelee),
                 "Refontes (lot 168) : Abyss Blade et Depth Crusher de 2.0.1.005 en Full Fandom seulement");
-            // Lot 169 (06/12) : Basher de 2.0.1.005 (épée qu'on balance) en Full Fandom seulement
+            // Batch 169 (06/12): 2.0.1.005 Basher (swung sword) in Full Fandom only
             Item basher = ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Melee.Basher>()];
             Expect(Common.Config.FandomMode.IsFull == (!basher.noMelee && basher.shoot == ProjectileID.None && basher.useStyle == ItemUseStyleID.Swing),
                 "Refontes (lot 169) : Basher de 2.0.1.005 en Full Fandom seulement");
-            // Lot 170 (06/12) : Fallen Paladin's Hammer et Galaxy Smasher de 2.0.1.005 en Full Fandom seulement
+            // Batch 170 (06/12): 2.0.1.005 Fallen Paladin's Hammer and Galaxy Smasher in Full Fandom only
             Expect(Common.Config.FandomMode.IsFull == (ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Melee.FallenPaladinsHammer>()].shoot
                     == ModContent.ProjectileType<Content.Legacy.Projectiles.Melee.LegacyFallenPaladinsHammer>())
                 && Common.Config.FandomMode.IsFull == (ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Melee.GalaxySmasher>()].shoot
                     == ModContent.ProjectileType<Content.Legacy.Projectiles.Melee.LegacyGalaxySmasher>()),
                 "Refontes (lot 170) : Fallen Paladin's Hammer et Galaxy Smasher de 2.0.1.005 en Full Fandom seulement");
-            // Lot 171 (06/12) : Mantis Claws de 2.0.1.005 (griffes qu'on balance) en Full Fandom seulement ; Feralthorn Claymore : crochet en place
+            // Batch 171 (06/12): 2.0.1.005 Mantis Claws (swung claws) in Full Fandom only; Feralthorn Claymore: hook in place
             Item mantis = ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Melee.MantisClaws>()];
             Expect(Common.Config.FandomMode.IsFull == (!mantis.noMelee && mantis.useStyle == ItemUseStyleID.Swing && mantis.shoot == ProjectileID.None),
                 "Refontes (lot 171) : Mantis Claws de 2.0.1.005 en Full Fandom seulement");
-            // Lot 172 (06/12) : Greentide (sans projectile) et Hellkite (épée qu'on balance) de 2.0.1.005 en Full Fandom seulement
+            // Batch 172 (06/12): 2.0.1.005 Greentide (no projectile) and Hellkite (swung sword) in Full Fandom only
             Item greentide = ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Melee.Greentide>()];
             Item hellkite = ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Melee.Hellkite>()];
             Expect(Common.Config.FandomMode.IsFull == (greentide.shoot == ProjectileID.None)
                 && Common.Config.FandomMode.IsFull == (!hellkite.noMelee && hellkite.useStyle == ItemUseStyleID.Swing && hellkite.shoot == ProjectileID.None),
                 "Refontes (lot 172) : Greentide et Hellkite de 2.0.1.005 en Full Fandom seulement");
-            // Lot 173 (06/12) : Mirror Blade de 2.0.1.005 (épée qu'on balance, éclats LegacyMirrorBlast) en Full Fandom seulement
+            // Batch 173 (06/12): 2.0.1.005 Mirror Blade (swung sword, LegacyMirrorBlast shards) in Full Fandom only
             Item mirror = ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Melee.MirrorBlade>()];
             Expect(Common.Config.FandomMode.IsFull == (!mirror.noMelee && mirror.useStyle == ItemUseStyleID.Swing
                 && mirror.shoot == ModContent.ProjectileType<Content.Legacy.Projectiles.Melee.LegacyMirrorBlast>()),
                 "Refontes (lot 173) : Mirror Blade de 2.0.1.005 en Full Fandom seulement");
-            // Lot 174 (06/12) : Forbidden Oathblade, True Forbidden Oathblade (ExaltedOathblade) et Devil's Devastation de 2.0.1.005
+            // Batch 174 (06/12): 2.0.1.005 Forbidden Oathblade, True Forbidden Oathblade (ExaltedOathblade) and Devil's Devastation
             Item forbiddenOath = ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Melee.ForbiddenOathblade>()];
             Item trueOath = ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Melee.ExaltedOathblade>()];
             Item devilsDev = ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Melee.DevilsDevastation>()];
@@ -2568,7 +2568,7 @@ namespace CalamityFandom.Common.Debug
                 && Common.Config.FandomMode.IsFull == (trueOath.shoot == ModContent.ProjectileType<Content.Legacy.Projectiles.Melee.LegacyForbiddenScythe>() && trueOath.useStyle == ItemUseStyleID.Swing)
                 && Common.Config.FandomMode.IsFull == (devilsDev.shoot == ModContent.ProjectileType<Content.Legacy.Projectiles.Melee.LegacyOathblade>() && !devilsDev.channel),
                 "Refontes (lot 174) : Oathblades et Devil's Devastation de 2.0.1.005 en Full Fandom seulement");
-            // Lot 175 (06/12) : Gilded Proboscis et Insidious Impaler (lances), Lacerator (yoyo) de 2.0.1.005 en Full Fandom seulement
+            // Batch 175 (06/12): 2.0.1.005 Gilded Proboscis and Insidious Impaler (spears), Lacerator (yoyo) in Full Fandom only
             Item proboscis = ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Melee.GildedProboscis>()];
             Item impaler = ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Melee.InsidiousImpaler>()];
             Item lacerator = ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Melee.Lacerator>()];
@@ -2576,23 +2576,23 @@ namespace CalamityFandom.Common.Debug
                 && Common.Config.FandomMode.IsFull == (impaler.shoot == ModContent.ProjectileType<Content.Legacy.Projectiles.Melee.LegacyInsidiousImpaler>() && impaler.useStyle == ItemUseStyleID.Shoot)
                 && Common.Config.FandomMode.IsFull == (lacerator.shoot == ModContent.ProjectileType<Content.Legacy.Projectiles.Melee.LegacyLaceratorYoyo>()),
                 "Refontes (lot 175) : Gilded Proboscis, Insidious Impaler et Lacerator de 2.0.1.005 en Full Fandom seulement");
-            // Lot 176 (06/12) : Greatswords of Judgement et of Blah (Orderbringer) de 2.0.1.005 en Full Fandom seulement
+            // Batch 176 (06/12): 2.0.1.005 Greatswords of Judgement and of Blah (Orderbringer) in Full Fandom only
             Item judgement = ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Melee.GreatswordofJudgement>()];
             Item blah = ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Melee.Orderbringer>()];
             Expect(Common.Config.FandomMode.IsFull == (judgement.shoot == ModContent.ProjectileType<Content.Legacy.Projectiles.Melee.LegacyJudgementOrb>())
                 && Common.Config.FandomMode.IsFull == (blah.shoot == ModContent.ProjectileType<Content.Legacy.Projectiles.Melee.LegacyJudgementBlah>()),
                 "Refontes (lot 176) : Greatswords of Judgement et of Blah de 2.0.1.005 en Full Fandom seulement");
-            // Lot 177 (06/12) : Crescent Moon (fléau de 2.0.1.005) et Evil Smasher (balancé, crans par ennemi tué) en Full Fandom seulement
+            // Batch 177 (06/12): Crescent Moon (2.0.1.005 flail) and Evil Smasher (swung, notches per enemy killed) in Full Fandom only
             Item crescent = ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Melee.CrescentMoon>()];
             Item evilSmasher = ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Melee.EvilSmasher>()];
             Expect(Common.Config.FandomMode.IsFull == (crescent.shoot == ModContent.ProjectileType<Content.Legacy.Projectiles.Melee.LegacyCrescentMoonFlail>())
                 && Common.Config.FandomMode.IsFull == (!evilSmasher.noMelee && evilSmasher.useStyle == ItemUseStyleID.Swing && !evilSmasher.channel),
                 "Refontes (lot 177) : Crescent Moon et Evil Smasher de 2.0.1.005 en Full Fandom seulement");
-            // Lot 178 (06/12) : Excelsus (MawOfInfinity) de 2.0.1.005 (épée balancée, trois lames) en Full Fandom seulement
+            // Batch 178 (06/12): 2.0.1.005 Excelsus (MawOfInfinity) (swung sword, three blades) in Full Fandom only
             Item excelsus = ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Melee.MawOfInfinity>()];
             Expect(Common.Config.FandomMode.IsFull == (!excelsus.noMelee && excelsus.shoot == ModContent.ProjectileType<Content.Legacy.Projectiles.Melee.LegacyExcelsusMain>()),
                 "Refontes (lot 178) : Excelsus de 2.0.1.005 en Full Fandom seulement");
-            // Lot 179 (06/12) : Neptune's Bounty (épée balancée), Oblivion et Pandemic (yoyos) de 2.0.1.005 en Full Fandom seulement
+            // Batch 179 (06/12): 2.0.1.005 Neptune's Bounty (swung sword), Oblivion and Pandemic (yoyos) in Full Fandom only
             Item neptune = ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Melee.NeptunesBounty>()];
             Item oblivion = ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Melee.Oblivion>()];
             Item pandemic = ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Melee.Pandemic>()];
@@ -2600,7 +2600,7 @@ namespace CalamityFandom.Common.Debug
                 && Common.Config.FandomMode.IsFull == (oblivion.shoot == ModContent.ProjectileType<Content.Legacy.Projectiles.Melee.LegacyOblivionYoyo>())
                 && Common.Config.FandomMode.IsFull == (pandemic.shoot == ModContent.ProjectileType<Content.Legacy.Projectiles.Melee.LegacyPandemicYoyo>()),
                 "Refontes (lot 179) : Neptune's Bounty, Oblivion et Pandemic de 2.0.1.005 en Full Fandom seulement");
-            // Lot 180 (06/12) : The Mutilator (épée balancée), The Obliterator (yoyo), Tumbleweed (fléau) de 2.0.1.005 en Full Fandom seulement
+            // Batch 180 (06/12): 2.0.1.005 The Mutilator (swung sword), The Obliterator (yoyo), Tumbleweed (flail) in Full Fandom only
             Item mutilator = ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Melee.TheMutilator>()];
             Item obliterator = ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Melee.TheObliterator>()];
             Item tumbleweed = ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Melee.Tumbleweed>()];
@@ -2608,37 +2608,37 @@ namespace CalamityFandom.Common.Debug
                 && Common.Config.FandomMode.IsFull == (obliterator.shoot == ModContent.ProjectileType<Content.Legacy.Projectiles.Melee.LegacyObliteratorYoyo>())
                 && Common.Config.FandomMode.IsFull == (tumbleweed.shoot == ModContent.ProjectileType<Content.Legacy.Projectiles.Melee.LegacyTumbleweedFlail>()),
                 "Refontes (lot 180) : The Mutilator, The Obliterator et Tumbleweed de 2.0.1.005 en Full Fandom seulement");
-            // Lot 181 (06/12) : Tyrant Yharim's Ultisword (BlightedCleaver) et True Tyrant's Ultisword (DefiledGreatsword) tirent
-            // les lames de 2.0.1.005 en Full Fandom seulement ; Tyrant's Fury dans les deux modes
+            // Batch 181 (06/12): Tyrant Yharim's Ultisword (BlightedCleaver) and True Tyrant's Ultisword (DefiledGreatsword) fire
+            // the 2.0.1.005 blades in Full Fandom only; Tyrant's Fury in both modes
             Item ultisword = ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Melee.BlightedCleaver>()];
             Item trueUltisword = ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Melee.DefiledGreatsword>()];
             int tyrantBlade = ModContent.ProjectileType<Content.Legacy.Projectiles.Melee.LegacyBlazingPhantomBlade>();
             Expect(Common.Config.FandomMode.IsFull == (ultisword.shoot == tyrantBlade) && Common.Config.FandomMode.IsFull == (trueUltisword.shoot == tyrantBlade)
                 && ModContent.GetInstance<Content.Legacy.Buffs.StatBuffs.TyrantsFuryItem>().AppliesToEntity(trueUltisword, false),
                 "Refontes (lot 181) : Tyrant's Ultiswords de 2.0.1.005 en Full Fandom seulement");
-            // Lot 182 (06/12) : Starmada de 2.0.1.005 (canon tenu, salves d'étoiles) en Full Fandom seulement
+            // Batch 182 (06/12): 2.0.1.005 Starmada (held cannon, star volleys) in Full Fandom only
             Item starmada = ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Ranged.Starmada>()];
             Expect(Common.Config.FandomMode.IsFull == (starmada.shoot == ModContent.ProjectileType<Content.Legacy.Projectiles.Ranged.LegacyStarmadaGun>() && starmada.useTime == 27),
                 "Refontes (lot 182) : Starmada de 2.0.1.005 en Full Fandom seulement");
-            // Lot 183 (06/12) : Photoviscerator de 2.0.1.005 (flammes Exo, fusées collantes) en Full Fandom seulement
+            // Batch 183 (06/12): 2.0.1.005 Photoviscerator (Exo flames, sticky rockets) in Full Fandom only
             Item photo = ContentSamples.ItemsByType[ModContent.ItemType<CalamityMod.Items.Weapons.Ranged.Photoviscerator>()];
             Expect(Common.Config.FandomMode.IsFull == (photo.shoot == ModContent.ProjectileType<Content.Legacy.Projectiles.Ranged.LegacyExoFire>() && !photo.channel),
                 "Refontes (lot 183) : Photoviscerator de 2.0.1.005 en Full Fandom seulement");
-            // Antlion Bar (03/12) : 25 Antlion Ore au Glass Kiln (recette ajoutée à notre wiki)
+            // Antlion Bar (03/12): 25 Antlion Ore at the Glass Kiln (recipe added to our wiki)
             int antlionBar = WikiRecipes.ResolveItem("Antlion Bar");
             Expect(antlionBar > 0 && Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == antlionBar), "recette de l'Antlion Bar");
-            // Debuffs du 03/12 : Defiled One, Eradication, Flight Curse, Omnislime, Punishment
+            // Debuffs of 03/12: Defiled One, Eradication, Flight Curse, Omnislime, Punishment
             foreach (string b in new[] { "DefiledOne", "Eradication", "FlightCurse", "Omnislime", "Punishment" })
                 Expect(ModContent.TryFind<ModBuff>("CalamityFandom", b, out _), $"debuff {b}");
-            // Aegis Core (03/12) : recette du wiki (Asgardian Aegis, Mobilite Core, Jewel Core, Statis' Void Sash...)
+            // Aegis Core (03/12): wiki recipe (Asgardian Aegis, Mobilite Core, Jewel Core, Statis' Void Sash...)
             int aegis = ModContent.ItemType<Content.Items.Accessories.Lot1203.AegisCore>();
             Expect(WikiRecipes.ResolveItem("Aegis Core") == aegis, "Aegis Core trouvable par son nom");
             Expect(Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == aegis), "recette de l'Aegis Core");
-            // Gift of the Red (03/12) : recette du wiki (Demon Altar)
+            // Gift of the Red (03/12): wiki recipe (Demon Altar)
             int gift = ModContent.ItemType<Content.Items.Accessories.Lot1203.GiftOfTheRed>();
             Expect(WikiRecipes.ResolveItem("Gift of the Red") == gift, "Gift of the Red trouvable par son nom");
             Expect(Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == gift), "recette du Gift of the Red");
-            // Parchemins (03/12, page Scrolls) : 23 objets, recettes de la Scroll Press
+            // Scrolls (03/12, Scrolls page): 23 items, Scroll Press recipes
             var scrolls = Mod.GetContent<ModItem>().OfType<Content.Items.Scrolls.ScrollItem>().ToList();
             Expect(scrolls.Count == 23, $"parchemins : {scrolls.Count}");
             foreach (string w in new[] { "Aeroscript", "Scroll of Night", "Scroll of Rebirth", "Writings of the Creator", "Carbon Fiber Fabric" })
@@ -2646,34 +2646,34 @@ namespace CalamityFandom.Common.Debug
             int scrollRecipes = scrolls.Count(sc => Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == sc.Type));
             Report($"parchemins fabricables : {scrollRecipes}/{scrolls.Count}");
             Expect(scrollRecipes >= 10, $"au moins 10 parchemins fabricables ({scrollRecipes})");
-            // Objets cités sans page (règle du 03/12) : Calamity++ seulement (Death Candle)
+            // Items cited without a page (rule of 03/12): Calamity++ only (Death Candle)
             int deathCandle = ModContent.ItemType<Content.Items.CalamityPlus.DeathCandle>();
             Expect(Common.Modes.FullFandomHiding.PlusOnlyItems.Contains(deathCandle), "Death Candle marquée Calamity++ seulement");
             Expect(Common.Modes.FullFandomHiding.HiddenItems.Contains(deathCandle) == FandomMode.IsFull, "Death Candle masquée en Full Fandom seulement");
             Expect(Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == deathCandle) == !FandomMode.IsFull, "recette de la Death Candle hors Full Fandom");
-            // War, Horseman of the Apocalypse (07/12) : cité par une recette du wiki, dans les deux modes ; sans attaque en Full Fandom
+            // War, Horseman of the Apocalypse (07/12): cited by a wiki recipe, in both modes; no attack in Full Fandom
             int warHorseman = ModContent.ItemType<Content.Items.Weapons.Melee.WarHorsemanoftheApocalypse>();
             Expect(WikiRecipes.ResolveItem("War, Horseman of the Apocalypse") == warHorseman, "War, Horseman of the Apocalypse trouvable par son nom");
             Expect(Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == warHorseman), "War, Horseman a sa recette du wiki");
             Expect((ContentSamples.ItemsByType[warHorseman].damage > 0) == !FandomMode.IsFull, "War, Horseman : attaque hors Full Fandom seulement");
-            // Lot 20 (03/12) : Wrath of the Machines (recette du Draedon's Forge)
+            // Batch 20 (03/12): Wrath of the Machines (Draedon's Forge recipe)
             int wrath = ModContent.ItemType<Content.Items.Accessories.Lot1203.WrathOfTheMachines>();
             Expect(WikiRecipes.ResolveItem("Wrath of the Machines") == wrath, "Wrath of the Machines trouvable par son nom");
             Expect(Main.recipe.Take(Recipe.numRecipes).Any(r => r.createItem.type == wrath && r.requiredItem.Any(i => Lang.GetItemNameValue(i.type) == "Nameless Rat")), "recette de Wrath of the Machines");
-            // Lot 19 (03/12) : The Inflator's Controller (The Plaguebringer Goliath)
+            // Batch 19 (03/12): The Inflator's Controller (The Plaguebringer Goliath)
             Expect(WikiRecipes.ResolveItem("The Inflator's Controller") == ModContent.ItemType<Content.Items.Weapons.Summon.Inflator.TheInflatorsController>(), "The Inflator's Controller trouvable par son nom");
             Expect(WikiLoot.Added.Any(a => a.what.Contains("The Inflator's Controller")), "The Plaguebringer Goliath lâche The Inflator's Controller");
             var fullLife = Content.Items.Weapons.Summon.Inflator.TheInflatorsController.Roll(30, 1f);
             Expect(fullLife.Count == 30 && fullLife.Count(k => k == Content.Items.Weapons.Summon.Inflator.Bloon.Kind.BAD) == 0
                 && fullLife.Contains(Content.Items.Weapons.Summon.Inflator.Bloon.Kind.DDT), "Inflator : 30 bloons, aucun BAD à pleine vie, au moins un DDT");
             Expect(Content.Items.Weapons.Summon.Inflator.TheInflatorsController.Roll(30, 0.2f).Contains(Content.Items.Weapons.Summon.Inflator.Bloon.Kind.ZOMG), "Inflator : un ZOMG garanti sous 25 % de vie");
-            // Lot 18 (01/12) : Particle Accelerator (station, recette du Draedon's Forge), The King's Gambit (King Slime)
+            // Batch 18 (01/12): Particle Accelerator (station, Draedon's Forge recipe), The King's Gambit (King Slime)
             int accel = ModContent.ItemType<Content.Tiles.Furniture.ParticleAccelerator>(), gambit = ModContent.ItemType<Content.Items.Weapons.Melee.TheKingsGambit>();
             Expect(WikiRecipes.ResolveItem("Particle Accelerator") == accel && WikiRecipes.ResolveItem("The King's Gambit") == gambit, "Particle Accelerator et The King's Gambit trouvables par leur nom");
             Expect(Main.recipe.Take(Recipe.numRecipes).Any(r => r.createItem.type == accel), "recette du Particle Accelerator");
             Expect(Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && Lang.GetItemNameValue(r.createItem.type) == "Draedon's Forge" && r.requiredItem.Any(i => i.type == accel)), "le Draedon's Forge demande le Particle Accelerator");
             Expect(WikiLoot.Added.Any(a => a.npc == NPCID.KingSlime && a.what.Contains("The King's Gambit")), "King Slime lâche The King's Gambit");
-            // Lot 17 (01/12) : Flah (herbe), Flah Seeds, Decayed Flahium
+            // Batch 17 (01/12): Flah (grass), Flah Seeds, Decayed Flahium
             int flahSeeds = ModContent.ItemType<Content.Tiles.Flah.FlahSeeds>(), decayed = ModContent.ItemType<Content.Tiles.Flah.DecayedFlahium>();
             Expect(WikiRecipes.ResolveItem("Flah Seeds") == flahSeeds && WikiRecipes.ResolveItem("Decayed Flahium") == decayed, "Flah Seeds et Decayed Flahium trouvables par leur nom");
             Expect(ItemID.Sets.ShimmerTransformToItem[decayed] == WikiRecipes.ResolveItem("Alloy Bar"), "Decayed Flahium → Alloy Bar au Shimmer");
@@ -2681,13 +2681,13 @@ namespace CalamityFandom.Common.Debug
             Expect(Main.recipe.Take(Recipe.numRecipes).Any(r => r.createItem.type == flahSeeds), "recette des Flah Seeds");
             var bar = new Item(WikiRecipes.ResolveItem("Flahium Bar"));
             Expect(bar.TryGetGlobalItem(out Content.Tiles.Flah.FlahiumDecay _), "les Flahium Bars se décomposent");
-            // Lot 16 (01/12) : Discordian Sigil (Alicorn), lâché par The Devourer of Gods
+            // Batch 16 (01/12): Discordian Sigil (Alicorn), dropped by The Devourer of Gods
             int sigilType = ModContent.ItemType<Content.Legacy.Items.Mounts.DiscordianSigil>();
             Expect(WikiRecipes.ResolveItem("Discordian Sigil") == sigilType, "Discordian Sigil trouvable par son nom");
             Expect(Main.ItemDropsDB.GetRulesForNPCID(ModContent.NPCType<CalamityMod.NPCs.DevourerofGods.DevourerofGodsHead>(), false)
                 .OfType<ItemDropWithConditionRule>().Any(r => r.itemId == sigilType), "The Devourer of Gods lâche le Discordian Sigil (sous condition)");
             Expect(Mount.mounts[ModContent.MountType<Content.Legacy.Items.Mounts.AlicornMount>()].dashSpeed > 20f, "Alicorn : 107 mph au sol");
-            // Lot 15 (01/12) : murs de Donjon dangereux, Drunk Princess
+            // Batch 15 (01/12): dangerous Dungeon walls, Drunk Princess
             foreach (string w in new[] { "Blue Brick Wall Unsafe", "Green Slab Wall Unsafe", "Pink Tiled Wall Unsafe" })
                 Expect(WikiRecipes.ResolveItem(w) > 0, $"{w} trouvable par son nom");
             Expect(ContentSamples.ItemsByType[ModContent.ItemType<Content.Legacy.Items.Placeables.Walls.GreenTiledWallUnsafe>()].createWall == WallID.GreenDungeonTileUnsafe, "Green Tiled Wall Unsafe pose le mur du Donjon");
@@ -2700,53 +2700,53 @@ namespace CalamityFandom.Common.Debug
             ModContent.GetInstance<Content.NPCs.Sloome.Sloome>().ModifyActiveShop(Content.NPCs.Sloome.Sloome.ShopName, sloomeShop);
             Expect(sloomeShop.Any(i => i != null && i.type == ModContent.ItemType<Content.NPCs.Sloome.SloomeTotem>()), "le Sloome vend le Sloome Totem");
             Expect(Terraria.Localization.Language.Exists("Mods.CalamityFandom.NPCs.Sloome.Dialogue.Any21"), "répliques du Sloome");
-            // Exodygen (01/12) : butin (Neutron Star), Eschaton fabricable
+            // Exodygen (01/12): loot (Neutron Star), Eschaton craftable
             Expect(WikiLoot.Added.Any(a => a.npc == ModContent.NPCType<Content.NPCs.Exodygen.Exodygen>() && a.what.Contains("Neutron Star")), "Exodygen lâche la Neutron Star");
             Expect(WikiRecipes.ResolveItem("Eschaton") > 0, "Eschaton trouvable par son nom");
-            // Lot 01/12 (8) : objets qui bloquaient des recettes
+            // Batch 01/12 (8): items that blocked recipes
             foreach (string w in new[] { "Plague Station", "Regeterrence", "Deck of Souls", "Skyalcon Spallation" })
                 Expect(WikiRecipes.ResolveItem(w) > 0, $"{w} trouvable par son nom");
             Expect(WikiLoot.Added.Any(a => a.what.Contains("Plague Station")), "The Plaguebringer Goliath lâche la Plague Station");
-            // Starborn Princess (01/12) : boutique, Transmogrification, objets débloqués
+            // Starborn Princess (01/12): shop, Transmogrification, unlocked items
             var princessShop = new Item[40];
             ModContent.GetInstance<Content.NPCs.StarbornPrincess.StarbornPrincess>().ModifyActiveShop(Content.NPCs.StarbornPrincess.StarbornPrincess.ShopName, princessShop);
             Expect(princessShop.Any(i => i != null && i.type == ModContent.ItemType<Content.NPCs.StarbornPrincess.DivineCore>()), "la Starborn Princess vend le Divine Core");
             Expect(Content.NPCs.StarbornPrincess.TransmogUI.Available().Count >= 10, $"Transmogrification : {Content.NPCs.StarbornPrincess.TransmogUI.Available().Count} recettes possibles");
             Expect(WikiRecipes.ResolveItem("Deimos Plushie") > 0 && WikiRecipes.ResolveItem("Divine Core") > 0, "Deimos Plushie et Divine Core trouvables par leur nom");
-            // Lot 01/12 (6) : armes
+            // Batch 01/12 (6): weapons
             foreach (string w in new[] { "Star Flare", "Helios Partisan", "Deicide", "Chilled Soda Blade" })
                 Expect(WikiRecipes.ResolveItem(w) > 0, $"{w} trouvable par son nom");
-            // Umbrus (01/12) : butin de l'infobox
+            // Umbrus (01/12): infobox loot
             foreach (string drop in new[] { "Umbren Sprayer", "Entropic Bar", "Chaotic Grapes" })
                 Expect(WikiLoot.Added.Any(a => a.npc == ModContent.NPCType<Content.NPCs.Umbrus.Umbrus>() && a.what.Contains(drop)), $"Umbrus lâche {drop}");
-            // XP-00 Hypnos (01/12) : butin (Planetarium, Aergian Technistaff), Taming aux échecs
+            // XP-00 Hypnos (01/12): loot (Planetarium, Aergian Technistaff), chess Taming
             foreach (string drop in new[] { "Planetarium", "Aergian Technistaff", "Neuraze" })
                 Expect(WikiLoot.Added.Any(a => a.npc == ModContent.NPCType<Content.NPCs.Hypnos.XP00Hypnos>() && a.what.Contains(drop)), $"XP-00 Hypnos lâche {drop}");
-            // Pandora (01/12) : butin de l'infobox (Corrupt Hypno Flute, Mambel-Jambo, ses armes)
+            // Pandora (01/12): infobox loot (Corrupt Hypno Flute, Mambel-Jambo, its weapons)
             foreach (string drop in new[] { "Corrupt Hypno Flute", "Mambel-Jambo", "Severed Eye.exe", "Fina's Gun", "Pandora's Chest" })
                 Expect(WikiLoot.Added.Any(a => a.what.Contains(drop)), $"Pandora lâche {drop}");
-            // The Forbidden Lantern (30/11) : butin de l'infobox, Lantern Shard fabricable, Shatterite Ore à la pioche 200
+            // The Forbidden Lantern (30/11): infobox loot, Lantern Shard craftable, Shatterite Ore at pickaxe power 200
             Expect(WikiLoot.Added.Any(a => a.what.StartsWith("Shattered Pistol")), "The Forbidden Lantern lâche le Shattered Pistol");
             Expect(Main.recipe.Take(Recipe.numRecipes).Any(r => r.createItem.type == ModContent.ItemType<Content.NPCs.ForbiddenLantern.LanternShard>()), "recette du Lantern Shard");
             Expect(ModContent.TryFind<ModTile>("CalamityFandom", "ShatteriteOreTile", out var shatterite) && shatterite.MinPick == 200, "Shatterite Ore : pioche 200");
-            // Lot 21 (30/11) : armes exo, recettes du Quadlens Staff et de la Vitreomance
+            // Batch 21 (30/11): exo weapons, Quadlens Staff and Vitreomance recipes
             foreach (string w in new[] { "Exactory Dartshooter", "Planetarium", "Corrupt Hypno Flute", "Quadlens Staff", "Vitreomance" })
                 Expect(WikiRecipes.ResolveItem(w) > 0, $"{w} trouvable par son nom");
             Expect(ContentSamples.ProjectilesByType[ModContent.ProjectileType<Content.Items.Weapons.Lot1130.ElementalEyeMass>()].minionSlots == 4f, "Elemental Eye Mass : 4 places");
             foreach (string pistol in new[] { "Shattered Pistol", "Aquarel Pistol", "Abysscent Pistol", "Lacescent Pistol", "Blobfish Plushie", "Incandescent Nox", "Halberd of the Holidays" })
                 Expect(WikiRecipes.ResolveItem(pistol) > 0, $"{pistol} trouvable par son nom");
-            // Chaque objet du mod a son nom dans la localisation (une classe de base de Calamity, RogueWeapon, change la
-            // catégorie : Items.Weapons.Rogue)
+            // Every item of the mod has its name in the localization (a Calamity base class, RogueWeapon, changes the
+            // category: Items.Weapons.Rogue)
             var unnamed = Mod.GetContent<ModItem>().Where(i => !Terraria.Localization.Language.Exists(i.DisplayName.Key)).Select(i => i.DisplayName.Key).ToList();
             Expect(unnamed.Count == 0, $"objets sans nom localisé : {string.Join(", ", unnamed)}");
             int amulet = WikiRecipes.ResolveItem("Psychotic Amulet");
             Expect(Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.requiredItem.Any(i => i.type == amulet)
                 && Lang.GetItemNameValue(r.createItem.type).StartsWith("Auric Tesla")), "les casques Auric Tesla demandent le Psychotic Amulet");
             Expect(WikiLoot.Added.Any(a => a.what.StartsWith("Psychotic Amulet")), "la Possessed Armor lâche le Psychotic Amulet");
-            // Alternatives abrégées du wiki (« Silver/Tungsten Bar ») et groupes au pluriel (« Any Quivers »)
+            // The wiki's abbreviated alternatives ("Silver/Tungsten Bar") and plural groups ("Any Quivers")
             Expect(!WikiRecipes.Missing.ContainsKey("objet : Silver") && !WikiRecipes.Missing.ContainsKey("objet : Any Quivers"),
                 "« Silver/Tungsten Bar » et « Any Quivers » résolus");
-            // Renommages de Calamity depuis 2022 : nom du wiki rendu, plus masqués en Full Fandom
+            // Calamity's renames since 2022: wiki name restored, no longer hidden in Full Fandom
             if (ModContent.TryFind<ModItem>("CalamityMod", "EssenceofHavoc", out var havoc))
             {
                 Expect(Lang.GetItemNameValue(havoc.Type) == "Essence of Chaos", $"Essence of Havoc s'appelle {Lang.GetItemNameValue(havoc.Type)}");
@@ -2761,14 +2761,14 @@ namespace CalamityFandom.Common.Debug
             Expect(Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == grenade && r.createItem.stack == 100),
                 "Shock Grenade : recette du wiki (100 grenades)");
             Expect(!WikiLoot.MissingItems.ContainsKey("Calamitas Mask"), "Calamitas Mask = Calamitas Clone Mask (alias du butin)");
-            // Abyss Bar : « note=(Post-Golem) » invisible sur le wiki, donc sans condition (décision du 22/10)
+            // Abyss Bar: "note=(Post-Golem)" invisible on the wiki, so no condition (decision of 22/10)
             Expect(WikiLoot.Added.Any(a => a.what.StartsWith(Lang.GetItemNameValue(WikiRecipes.ResolveItem("Abyss Bar")) + " 3-8")),
                 "le Desert Scourge lâche des Abyss Bar sans condition");
         }
 
         private void CheckShortstrike()
         {
-            // Wiki : Shortstrike.txt — jauge (Balance/ en Calamity++) et Shortflurry des épées courtes du tableau
+            // Wiki: Shortstrike.txt — gauge (Balance/ in Calamity++) and Shortflurry of the table's shortswords
             var rules = Common.Shortstrike.ShortstrikeData.Current;
             Expect(rules.MaxPoints == 100 && rules.PointsPerDamagePercent == (FandomMode.IsPlus ? 10 : 5) && rules.PointsPerDefense == (FandomMode.IsPlus ? 6 : 3),
                 $"règles du Shortstrike : {rules.PointsPerDamagePercent} points/% dégâts, {rules.PointsPerDefense} points/défense");
@@ -2782,8 +2782,8 @@ namespace CalamityFandom.Common.Debug
             Expect(byItem.TryGetValue(galileo, out var gladius) && gladius.Effects.Any(e => e.Type == "immune" && e.BuffType > 0),
                 "Shortflurry du Galileo Gladius : immunité à Nightwither (Moon Burnt) résolue");
             Expect(Common.Shortstrike.ShortstrikeData.IsShortsword(ContentSamples.ItemsByType[ItemID.CopperShortsword]), "la Copper Shortsword est une épée courte");
-            // Effets écrits à la main (tools/shortstrike_extra.json → overrides) : projectiles et debuffs résolus
-            // Galileo Gladius et Cosmic Shiv : effets propres à chaque mode (2.0.1.005 en Full Fandom, armes de Calamity sinon)
+            // Hand-written effects (tools/shortstrike_extra.json → overrides): projectiles and debuffs resolved
+            // Galileo Gladius and Cosmic Shiv: effects specific to each mode (2.0.1.005 in Full Fandom, Calamity's weapons otherwise)
             foreach (var (weapon, type) in new[] { ("Galileo Gladius", FandomMode.IsFull ? "spawnOnStab" : "throwClone"), ("Cosmic Shiv", "spawnOnStab"),
                 ("Submarine Shocker", "cloud"), ("Spore Knife", "vine"), ("Sahara Slicers", FandomMode.IsFull ? null : "saharaQuiver"),
                 ("Caliburn", "verticalBeams"), ("True Caliburn", "flurryBeam"), ("True Night's Stabber", "flurryBeam"), ("Terra Shiv", "flurryBeam") })
@@ -2798,7 +2798,7 @@ namespace CalamityFandom.Common.Debug
                     Expect(effect.Projectile.StartsWith("CalamityFandom/") == FandomMode.IsFull || weapon is "Submarine Shocker" or "Spore Knife" or "Sahara Slicers" or "Caliburn" or "True Caliburn" or "True Night's Stabber" or "Terra Shiv"
                         || type == "throwClone", $"Shortflurry de {weapon} : projectile du bon mode ({effect.Projectile})");
             }
-            // Full Fandom : Galileo Gladius et Cosmic Shiv tirent les projectiles portés de 2.0.1.005, la Spore Knife redevient une épée courte
+            // Full Fandom: Galileo Gladius and Cosmic Shiv fire the ported 2.0.1.005 projectiles, the Spore Knife is a shortsword again
             foreach (var (weapon, legacy) in new[] { ("Galileo Gladius", ModContent.ProjectileType<Content.Legacy.Projectiles.Melee.GalileoGladiusHeldProj>()),
                 ("Cosmic Shiv", ModContent.ProjectileType<Content.Legacy.Projectiles.Melee.CosmicShivProj>()),
                 ("Spore Knife", ModContent.ProjectileType<Content.Legacy.Projectiles.Melee.SporeKnifeShortsword>()) })
@@ -2817,7 +2817,7 @@ namespace CalamityFandom.Common.Debug
 
         private void CheckRecipeConditions()
         {
-            // Recette de Calamity verrouillée (palier 1 de l'arsenal de Draedon) et modifiée par le wiki : la condition reste
+            // Calamity recipe locked (tier 1 of Draedon's arsenal) and modified by the wiki: the condition stays
             if (ModContent.TryFind<ModItem>("CalamityMod", "DecryptionComputer", out var computer))
             {
                 var recipes = Main.recipe.Take(Recipe.numRecipes).Where(r => !r.Disabled && r.createItem.type == computer.Type).ToList();
@@ -2828,7 +2828,7 @@ namespace CalamityFandom.Common.Debug
 
         private void CheckDebugItems()
         {
-            // Une épée de test par élément (élément unique) + Moon Burnt, et le mannequin
+            // One test sword per element (single element) + Moon Burnt, and the dummy
             foreach (Element e in Enum.GetValues<Element>())
             {
                 bool ok = Mod.TryFind<ModItem>($"TestSword{e}", out var sword)
@@ -2845,8 +2845,8 @@ namespace CalamityFandom.Common.Debug
             foreach (var (npc, rule, what) in WikiLoot.Added)
                 Expect(Main.ItemDropsDB.GetRulesForNPCID(npc, false).Contains(rule), $"butin de {Lang.GetNPCNameValue(npc)} absent : {what}");
             Expect(WikiLoot.Added.Count > 50, $"drops ajoutés : {WikiLoot.Added.Count}");
-            // Bestiaire recopié après nos changements (Calamity ajoute ensuite un drop « God Seed » en PostSetupRecipes,
-            // absent du bestiaire comme en jeu normal) : les PNJ modifiés qui ont leur entrée ont bien été recopiés
+            // Bestiary copied again after our changes (Calamity then adds a "God Seed" drop in PostSetupRecipes,
+            // missing from the bestiary as in a normal game): the modified NPCs that have an entry were copied again
             foreach (int npc in WikiLoot.Added.Select(a => a.npc).Distinct())
             {
                 var entry = Main.BestiaryDB.FindEntryByNPCID(npc);
@@ -2856,22 +2856,22 @@ namespace CalamityFandom.Common.Debug
                 Expect(WikiLoot.BestiaryLines.TryGetValue(npc, out int lines) && shown == lines,
                     $"bestiaire de {Lang.GetNPCNameValue(npc)} : {shown} lignes pour {lines} drops recopiés");
             }
-            // Conditions écrites en note (« After defeating Calamitas », « In Hardmode »...) : appliquées
+            // Conditions written in a note ("After defeating Calamitas", "In Hardmode"...): applied
             Expect(WikiLoot.Conditioned > 50, $"drops du wiki avec leur condition : {WikiLoot.Conditioned}");
             Expect(WikiLoot.Added.Any(a => a.what.Contains("[After defeating Calamitas]")), "Lumenyl après Calamitas (ennemis des abysses)");
-            // Devil Fish : la condition du wiki remplace celle du jeu (Depth Cells après Calamitas, Abyss Ore après Golem)
+            // Devil Fish: the wiki's condition replaces the game's (Depth Cells after Calamitas, Abyss Ore after Golem)
             Expect(WikiLoot.Added.Any(a => a.what.StartsWith("Depth Cells") && a.what.Contains("[After defeating Calamitas]")),
                 "Devil Fish : Depth Cells après Calamitas (et non après Leviathan)");
             Expect(WikiLoot.Added.Any(a => a.what.Contains("3-9") && a.what.Contains("[After defeating Golem]")),
                 "Devil Fish : Abyss Ore 3-9 après Golem, condition affichée");
-            // Sac au trésor jamais retiré (documenté par la page Treasure Bag), même en Full Fandom
+            // Treasure bag never removed (documented by the Treasure Bag page), even in Full Fandom
             if (ModContent.TryFind<ModNPC>("CalamityMod", "DesertScourgeHead", out var scourge) && ModContent.TryFind<ModItem>("CalamityMod", "DesertScourgeBag", out var bag))
             {
                 var rates = new List<DropRateInfo>();
                 foreach (var r in Main.ItemDropsDB.GetRulesForNPCID(scourge.Type, false))
                     r.ReportDroprates(rates, new DropRateInfoChainFeed(1f));
                 Expect(rates.Any(r => r.itemId == bag.Type), "Desert Scourge lâche toujours son sac en Expert");
-                // Expert (décision du 22/10) : Parched Scale dans le sac en Calamity++, directement en Full Fandom
+                // Expert (decision of 22/10): Parched Scale in the bag in Calamity++, directly in Full Fandom
                 int scale = WikiRecipes.ResolveItem("Parched Scale");
                 var bagRates = new List<DropRateInfo>();
                 foreach (var r in Main.ItemDropsDB.GetRulesForItemID(bag.Type))
@@ -2882,7 +2882,7 @@ namespace CalamityFandom.Common.Debug
             }
             foreach (var (bagType, rule, what) in WikiLoot.AddedToBags)
                 Expect(Main.ItemDropsDB.GetRulesForItemID(bagType).Contains(rule), $"contenu de {Lang.GetItemNameValue(bagType)} absent : {what}");
-            // Segments de ver : même ratio de vie que la tête (sinon la tête s'aligne sur la vie du corps)
+            // Worm segments: same life ratio as the head (otherwise the head aligns with the body's life)
             foreach (string segment in new[] { "DesertScourgeBody", "DesertScourgeTail" })
                 Expect(WikiStats.NPCs.TryGetValue(segment, out var st) && st.LifeRatio == 87.5f, $"ratio de vie de {segment} : {st?.LifeRatio}");
             string reports = ReportsFolder;

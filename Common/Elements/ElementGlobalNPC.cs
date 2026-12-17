@@ -8,18 +8,18 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Common.Elements
 {
     /// <summary>
-    /// Côté PNJ du système d'éléments : multiplicateur résistant/vulnérable sur chaque coup, application des statuts,
-    /// et effets des statuts actifs (dégâts sur la durée, ralentissement, affaiblissement, défense, ratés).
+    /// NPC side of the element system: resistant/vulnerable multiplier on each hit, status application,
+    /// and effects of active statuses (damage over time, slow, weakening, defense, misses).
     /// </summary>
     public class ElementGlobalNPC : GlobalNPC
     {
         public override bool InstancePerEntity => true;
 
-        // Effets cumulés des statuts actifs, recalculés à chaque tick
+        // Combined effects of active statuses, recomputed every tick
         private float slow, damageDown, defenseDown, missChance;
 
-        // Wind : « hurting them when they land » — projeté en l'air par un coup de vent, l'ennemi prend des dégâts à
-        // l'atterrissage (WindLandingShare des dégâts du coup, x1 à x2 selon la vitesse de chute)
+        // Wind: "hurting them when they land" — knocked into the air by a wind hit, the enemy takes damage on
+        // landing (WindLandingShare of the hit's damage, x1 to x2 depending on fall speed)
         public const float WindLandingShare = 0.25f;
         private int windDamage, windAirTime;
         private float windFallSpeed;
@@ -68,14 +68,14 @@ namespace CalamityFandom.Common.Elements
         {
             if (windDamage > 0)
                 WindLanding(npc);
-            // Ralentissement : on annule une partie du déplacement du tick (ne se cumule pas d'un tick à l'autre)
+            // Slow: cancel part of the tick's movement (does not stack from one tick to the next)
             if (slow > 0f && !npc.townNPC)
                 npc.position -= npc.velocity * slow;
         }
 
         /// <summary>
-        /// Retour visuel des statuts, sans icône (décision du 21/10) : particules propres à chaque élément et légère teinte
-        /// de l'ennemi (couleurs mélangées si plusieurs éléments).
+        /// Visual feedback of statuses, without an icon (decision of 21/10): particles specific to each element and a slight
+        /// tint on the enemy (colors blended when there are several elements).
         /// </summary>
         public override void DrawEffects(NPC npc, ref Color drawColor)
         {
@@ -90,7 +90,7 @@ namespace CalamityFandom.Common.Elements
                 if (Main.rand.NextBool(5))
                 {
                     var dust = Dust.NewDustDirect(npc.position, npc.width, npc.height, ElementInfo.Dusts[(int)status.Element], 0f, -1f, 100, default, 1.1f);
-                    dust.noGravity = status.Element is not (Element.Stab or Element.Slash); // le sang tombe
+                    dust.noGravity = status.Element is not (Element.Stab or Element.Slash); // blood falls
                     dust.velocity *= 0.4f;
                 }
             }
@@ -112,7 +112,7 @@ namespace CalamityFandom.Common.Elements
 
         public override bool CanHitPlayer(NPC npc, Player target, ref int cooldownSlot)
         {
-            // Dark : rate ses attaques. Tirage fixe par fenêtre de 20 ticks, sinon le contact retenterait chaque tick.
+            // Dark: misses its attacks. Fixed roll per 20-tick window, otherwise contact would retry every tick.
             if (missChance <= 0f)
                 return true;
             uint window = Main.GameUpdateCount / 20;
@@ -120,7 +120,7 @@ namespace CalamityFandom.Common.Elements
             return hash % 1000 >= missChance * 1000;
         }
 
-        // ------------------------------------------------------------------ coups reçus
+        // ------------------------------------------------------------------ hits taken
 
         public override void ModifyHitByItem(NPC npc, Player player, Item item, ref NPC.HitModifiers modifiers) =>
             ModifyElementalHit(npc, ElementData.Of(item), null, ref modifiers);
@@ -138,10 +138,10 @@ namespace CalamityFandom.Common.Elements
                 switch (e)
                 {
                     case Element.Wind:
-                        modifiers.Knockback *= 1.5f; // « send enemies flying away »
+                        modifiers.Knockback *= 1.5f; // "send enemies flying away"
                         break;
                     case Element.Bomb:
-                        modifiers.CritDamage *= 2f; // « 2x more critical damage »
+                        modifiers.CritDamage *= 2f; // "2x more critical damage"
                         if (projectile != null)
                             modifiers.SourceDamage *= projectile.GetGlobalProjectile<ElementGlobalProjectile>().BombCrowdBonus();
                         break;
@@ -156,8 +156,8 @@ namespace CalamityFandom.Common.Elements
             OnElementalHit(npc, ElementGlobalProjectile.Of(projectile), hit);
 
         /// <summary>
-        /// Projette l'ennemi pour qu'il prenne des dégâts à l'atterrissage (Wind, Redtide Spear) : damage x1 à x2 selon la
-        /// vitesse de chute. Sans effet sur les boss et les ennemis sans gravité.
+        /// Launches the enemy so it takes damage on landing (Wind, Redtide Spear): damage x1 to x2 depending on
+        /// fall speed. No effect on bosses and enemies without gravity.
         /// </summary>
         public static void LaunchForLanding(NPC npc, int damage)
         {
@@ -192,7 +192,7 @@ namespace CalamityFandom.Common.Elements
         {
             if (elements.Count == 0)
                 return;
-            // Wind : seulement les ennemis que le coup fait vraiment voler (soumis au recul et à la gravité, pas les boss)
+            // Wind: only enemies the hit really sends flying (subject to knockback and gravity, not bosses)
             if (System.Linq.Enumerable.Contains(elements, Element.Wind) && !npc.boss && !npc.noGravity && npc.knockBackResist > 0f && hit.Knockback > 0f
                 && npc.TryGetGlobalNPC<ElementGlobalNPC>(out var self))
             {
@@ -204,11 +204,11 @@ namespace CalamityFandom.Common.Elements
             {
                 int buff = ElementData.StatusBuffs[(int)e];
                 if (buff >= 0 && Main.rand.NextFloat() < ElementData.ProcChance[(int)e])
-                    npc.AddBuff(buff, ElementInfo.StatusTime); // ignoré si le PNJ est résistant (immunité)
+                    npc.AddBuff(buff, ElementInfo.StatusTime); // ignored if the NPC is resistant (immunity)
             }
 
-            // Retour visuel pour le joueur qui frappe, sans texte en plus (décision du 22/10) : le chiffre de dégâts change de
-            // couleur
+            // Visual feedback for the striking player, without extra text (decision of 22/10): the damage number changes
+            // color
             float mult = ElementData.Multiplier(elements, npc.type);
             if (mult != 1f && Main.netMode != NetmodeID.Server)
                 TintDamageText(npc, hit.Damage, mult > 1f ? VulnerableColor : ResistedColor);
@@ -218,8 +218,8 @@ namespace CalamityFandom.Common.Elements
         public static readonly Color ResistedColor = new(150, 150, 160);
 
         /// <summary>
-        /// Recolore le chiffre de dégâts que le jeu vient d'afficher pour ce coup (créé par StrikeNPC juste avant les
-        /// OnHit) : un texte de combat tout neuf a encore scale = 0 et alpha = 1, le même nombre et se trouve sur l'ennemi.
+        /// Recolors the damage number the game just displayed for this hit (created by StrikeNPC right before the
+        /// OnHit hooks): a brand-new combat text still has scale = 0 and alpha = 1, the same number, and sits on the enemy.
         /// </summary>
         private static void TintDamageText(NPC npc, int damage, Color color)
         {

@@ -1,4 +1,4 @@
-// Adapté de Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
+// Adapted from Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
 // SPDX-FileCopyrightText: Azafure, LLC
 // SPDX-FileCopyrightText: 2026 Etienne Marec (adaptation)
 // SPDX-License-Identifier: LicenseRef-Calamity
@@ -15,7 +15,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Rogue
 {
     /// <summary>
-    /// Wiki : Shock Grenade.txt — grenade de spy retirée de Calamity : explose en éclairs (Electrified 2 s) et en onde de
+    /// Wiki: Shock Grenade.txt — grenade de spy retirée de Calamity : explose en éclairs (Electrified 2 s) et en onde de
     /// choc (Electrified 3 s) ; attaque furtive : aura de Tesla (projectile encore dans Calamity) et éclairs à tête
     /// chercheuse. Valeurs du wiki : use 17 (18 dans le vieux code), pile 9999, rareté 8, vente 20 argent. Recette du
     /// wiki (WikiRecipes : 2 Grenade, 1 Bomb, 5 Stratus Brick → 100), éléments Magic/Electricity par le système d'éléments.

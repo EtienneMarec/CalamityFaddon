@@ -1,4 +1,4 @@
-// Adapté de Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
+// Adapted from Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
 // SPDX-FileCopyrightText: Azafure, LLC
 // SPDX-FileCopyrightText: 2026 Etienne Marec (adaptation)
 // SPDX-License-Identifier: LicenseRef-Calamity
@@ -18,7 +18,7 @@ using Terraria.ModLoader;
 
 namespace CalamityFandom.Content.Legacy.Items.Ammo
 {
-    /// <summary>Wiki : Arctic Arrow.txt — flèche qui gèle (Glacial State 0,5 s).</summary>
+    /// <summary>Wiki: Arctic Arrow.txt — flèche qui gèle (Glacial State 0,5 s).</summary>
     public class ArcticArrow : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 99;
@@ -40,7 +40,7 @@ namespace CalamityFandom.Content.Legacy.Items.Ammo
         }
     }
 
-    /// <summary>Wiki : Enhanced Nano Round.txt — balle qui rend Confused 5 s ; un ennemi tué libère 2 nanomachines à tête chercheuse.</summary>
+    /// <summary>Wiki: Enhanced Nano Round.txt — balle qui rend Confused 5 s ; un ennemi tué libère 2 nanomachines à tête chercheuse.</summary>
     public class EnhancedNanoRound : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 99;
@@ -61,7 +61,7 @@ namespace CalamityFandom.Content.Legacy.Items.Ammo
         }
     }
 
-    /// <summary>Wiki : Superball Bullet.txt — balle lente qui accélère à chaque rebond ou ennemi traversé (5 fois au plus).</summary>
+    /// <summary>Wiki: Superball Bullet.txt — balle lente qui accélère à chaque rebond ou ennemi traversé (5 fois au plus).</summary>
     public class SuperballBullet : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 99;

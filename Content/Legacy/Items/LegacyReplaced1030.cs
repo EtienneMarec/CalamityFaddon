@@ -1,4 +1,4 @@
-// Adapté de Calamity Mod (objets remplacés avant 2.0.1.005 : Thermocline Blaster, Reality Rupture, The Old Reaper...), © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
+// Adapted from Calamity Mod (items replaced before 2.0.1.005: Thermocline Blaster, Reality Rupture, The Old Reaper...), © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
 // SPDX-FileCopyrightText: Azafure, LLC
 // SPDX-FileCopyrightText: 2026 Etienne Marec (adaptation)
 // SPDX-License-Identifier: LicenseRef-Calamity
@@ -22,7 +22,7 @@ using Terraria.ModLoader;
 
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Ranged
 {
-    /// <summary>Wiki : Cursed Capper.txt — pistolet : toutes les balles deviennent des balles maudites (Cursed Inferno 4 s, vanilla).</summary>
+    /// <summary>Wiki: Cursed Capper.txt — pistolet : toutes les balles deviennent des balles maudites (Cursed Inferno 4 s, vanilla).</summary>
     public class CursedCapper : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;
@@ -54,7 +54,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Ranged
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Rogue
 {
     /// <summary>
-    /// Wiki : Luminous Striker.txt — javelot rogue sans gravité et qui ne traverse pas (page ; l'ancien code traversait
+    /// Wiki: Luminous Striker.txt — javelot rogue sans gravité et qui ne traverse pas (page ; l'ancien code traversait
     /// 4 ennemis) ; laisse des éclats d'étoile qui montent (quart des dégâts) et éclate en éclats au contact. Attaque
     /// furtive : les éclats accompagnent le javelot au lieu de monter.
     /// </summary>
@@ -90,7 +90,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Rogue
     }
 
     /// <summary>
-    /// Wiki : The Reaper.txt — faux rogue lâchée par les Reaper Sharks (10 %) : la faux cherche les ennemis et en touche un
+    /// Wiki: The Reaper.txt — faux rogue lâchée par les Reaper Sharks (10 %) : la faux cherche les ennemis et en touche un
     /// douze fois avant de disparaître (Crush Depth 10 s, infobox) ; attaque furtive : quatre faux. Faux de 2.0.1.005
     /// (celle de Calamity a été refaite pour The Old Reaper).
     /// </summary>
@@ -137,7 +137,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Rogue
 namespace CalamityFandom.Content.Legacy.Items.Accessories
 {
     /// <summary>
-    /// Wiki : Warbanner of the Sun.txt — covering des Profaned Guardians (10 %) : dégâts de mêlée, de vrai corps à corps et
+    /// Wiki: Warbanner of the Sun.txt — covering des Profaned Guardians (10 %) : dégâts de mêlée, de vrai corps à corps et
     /// vitesse de mêlée en hausse plus on est près d'un ennemi, jusqu'à +20 % ; à partir de 30 blocs (480 px). Les deux
     /// bonus de dégâts se cumulent (+40 % en vrai corps à corps).
     /// </summary>
@@ -194,7 +194,7 @@ namespace CalamityFandom.Content.Legacy.Items.Accessories
     }
 
     /// <summary>
-    /// Wiki : Rusty Medallion.txt — covering pré-Hardmode : les armes à distance ont 20 % de chances de faire tomber du ciel
+    /// Wiki: Rusty Medallion.txt — covering pré-Hardmode : les armes à distance ont 20 % de chances de faire tomber du ciel
     /// 3 gouttes d'acide (celles du Flak Toxicannon de 2022) à 30 % des dégâts de base de l'arme, adoucies au-delà de 30
     /// (90 % moins efficaces), Irradiated 3 s. [choix] Gouttes tombant vers le curseur comme dans le code de 2022.
     /// « can be found in Rusty Chests » : <see cref="RustyMedallionChest"/>.
@@ -216,7 +216,7 @@ namespace CalamityFandom.Content.Legacy.Items.Accessories
     }
 
     /// <summary>
-    /// Wiki : Alchemical Flask.txt — covering : la page décrit un objet qui inflige la Plague au porteur, contre +2 % de
+    /// Wiki: Alchemical Flask.txt — covering : la page décrit un objet qui inflige la Plague au porteur, contre +2 % de
     /// dégâts (l'ancien code infligeait la Plague aux ennemis et lâchait des Plague Seekers) ; la page fait foi.
     /// </summary>
     public class AlchemicalFlask : ModItem
@@ -239,7 +239,7 @@ namespace CalamityFandom.Content.Legacy.Items.Accessories
     }
 
     /// <summary>
-    /// Wiki : Red Bow.txt — covering pêché dans le Dungeon avant Skeletron : +10 discrétion maximale, +3 défense, aggro
+    /// Wiki: Red Bow.txt — covering pêché dans le Dungeon avant Skeletron : +10 discrétion maximale, +3 défense, aggro
     /// -200. Recréé d'après la page (devenu le Ghost Bracelet, vanité, dans Calamity). [choix] Pêche : 1 chance sur 20
     /// par prise dans le Dungeon, avant Skeletron.
     /// </summary>

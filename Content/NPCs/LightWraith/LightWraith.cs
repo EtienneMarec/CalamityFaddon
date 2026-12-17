@@ -13,7 +13,7 @@ using Terraria.Utilities;
 namespace CalamityFandom.Content.NPCs.LightWraith
 {
     /// <summary>
-    /// Wiki : Light Wraith.txt — PNJ de ville (1 000 000 PV, 0 défense, pas de recul) toujours nommé Guarian, qui arrive dès
+    /// Wiki: Light Wraith.txt — PNJ de ville (1 000 000 PV, 0 défense, pas de recul) toujours nommé Guarian, qui arrive dès
     /// qu'une maison est libre. Se défend avec des orbes de lumière qui tirent sur les ennemis. Bouton « Next Target » :
     /// réplique sur le prochain boss de la progression (liste de la page, dans l'ordre). Répliques de la page.
     /// [choix] Purified n'a pas de page : les tirs infligent Holy Flames. Orbe : vole 2 s vers l'ennemi en tirant un trait de

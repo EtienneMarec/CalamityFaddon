@@ -15,45 +15,45 @@ using Terraria.ModLoader.IO;
 namespace CalamityFandom.Common.Shortstrike
 {
     /// <summary>
-    /// Wiki : Shortstrike.txt — la jauge du joueur et le Shortflurry en cours.
-    /// - 1 point tous les 10 dégâts d'épée courte, 1 point par coup d'estoc qui touche ; 100 au maximum, gardés en changeant
-    ///   d'arme (et sauvegardés avec le personnage).
-    /// - En tenant une épée courte : +1 % de dégâts tous les 5 points, +1 défense tous les 3 (Calamity++ : Balance/).
-    /// - Jauge pleine : son, aura orange ; clic droit avec une épée courte = Shortflurry (la jauge retombe à 0).
+    /// Wiki: Shortstrike.txt — the player's meter and the Shortflurry in progress.
+    /// - 1 point per 10 shortsword damage, 1 point per thrust that hits; 100 at most, kept when switching
+    ///   weapons (and saved with the character).
+    /// - While holding a shortsword: +1% damage per 5 points, +1 defense per 3 (Calamity++: Balance/).
+    /// - Full meter: sound, orange aura; right click with a shortsword = Shortflurry (the meter drops back to 0).
     /// </summary>
     public class ShortstrikePlayer : ModPlayer
     {
-        /// <summary>Estocs de clones depuis le début du Shortflurry (effets « tous les N estocs »).</summary>
+        /// <summary>Clone thrusts since the Shortflurry started ("every N thrusts" effects).</summary>
         public int FlurryStabs;
 
         public int Points;
         private int damageCarry;
         private bool swingHit;
 
-        // Shortflurry en cours
+        // Shortflurry in progress
         public ShortstrikeData.Attack Flurry;
         private Item flurryItem;
         private int flurryTimer, flurryDuration, flurryHitsLeft, flurryNextHit;
         private int regenTimer, regenValue, immuneAllTimer;
         private int unconsumableTimer;
 
-        /// <summary>Effet « unconsumable » en cours (Wulfrum Leech Dagger) : l'arme n'est pas consommée.</summary>
+        /// <summary>"unconsumable" effect in progress (Wulfrum Leech Dagger): the weapon is not consumed.</summary>
         public bool Unconsumable => unconsumableTimer > 0;
-        // Sahara Slicers (Calamity++) : éclats du carquois tirés un par un pendant le Shortflurry
+        // Sahara Slicers (Calamity++): quiver shards fired one by one during the Shortflurry
         private ShortstrikeData.Effect quiverEffect;
         private int quiverInterval, quiverTimer;
         private readonly System.Collections.Generic.Dictionary<int, int> immuneTimers = new();
 
         public bool Full => Points >= ShortstrikeData.Current.MaxPoints;
         public bool FlurryActive => flurryTimer > 0;
-        /// <summary>Part du Shortflurry encore à venir (1 → 0) : la jauge se vide au même rythme.</summary>
+        /// <summary>Share of the Shortflurry still to come (1 → 0): the meter empties at the same pace.</summary>
         public float FlurryRemaining => FlurryActive ? flurryTimer / (float)flurryDuration : 0f;
 
         private static ShortstrikeData.Rules Rules => ShortstrikeData.Current;
 
         // ------------------------------------------------------------------ points
 
-        /// <summary>Points gagnés par un coup d'épée courte (pas par les clones du Shortflurry).</summary>
+        /// <summary>Points gained by a shortsword hit (not by the Shortflurry clones).</summary>
         public void AddHit(int damageDone)
         {
             if (FlurryActive)
@@ -74,7 +74,7 @@ namespace CalamityFandom.Common.Shortstrike
 
         public override void PostItemCheck()
         {
-            // Nouveau coup : il pourra de nouveau rapporter son point de « coup qui touche »
+            // New swing: it can again earn its "hit that lands" point
             if (Player.itemAnimation == Player.itemAnimationMax)
                 swingHit = false;
         }
@@ -87,7 +87,7 @@ namespace CalamityFandom.Common.Shortstrike
 
         public override void OnHitNPCWithProj(Projectile proj, NPC target, NPC.HitInfo hit, int damageDone)
         {
-            // Estoc d'une épée courte de Calamity et tout ce qu'il tire (rayons, éclats...) : « damage dealt using a shortsword »
+            // Thrust of a Calamity shortsword and everything it fires (beams, shards...): "damage dealt using a shortsword"
             if (proj.GetGlobalProjectile<ShortstrikeProjectile>().FromShortsword)
                 AddHit(damageDone);
         }
@@ -108,7 +108,7 @@ namespace CalamityFandom.Common.Shortstrike
             if (regenTimer > 0)
             {
                 regenTimer--;
-                Player.lifeRegen += regenValue * 2; // lifeRegen compte en demi-PV par seconde
+                Player.lifeRegen += regenValue * 2; // lifeRegen counts in half HP per second
             }
             if (immuneAllTimer > 0)
             {
@@ -199,13 +199,13 @@ namespace CalamityFandom.Common.Shortstrike
                         regenValue = (int)effect.Value;
                         break;
                     case "saharaQuiver" when effect.ProjectileType > 0:
-                        // Tout le carquois (éclats dans le dos) part pendant la durée, régulièrement
+                        // The whole quiver (shards on the back) goes out over the duration, regularly
                         quiverEffect = effect;
                         quiverInterval = Math.Max(1, flurryDuration / Math.Max(1, Player.Calamity().saharaSlicersBolts));
                         quiverTimer = 0;
                         break;
                     case "throwClone" when Player.whoAmI == Main.myPlayer:
-                        // Clone lancé vers le curseur, qui éclate en étoiles (Projectile) à chaque ennemi traversé
+                        // Clone thrown towards the cursor, bursting into stars (Projectile) on each enemy it passes through
                         Vector2 aim = (Main.MouseWorld - Player.Center).SafeNormalize(Vector2.UnitX * Player.direction) * effect.Speed;
                         int damage = (int)(Player.GetWeaponDamage(item) * (1f + Flurry.DamageBoost));
                         var thrown = Projectile.NewProjectileDirect(Player.GetSource_ItemUse(item), Player.Center, aim,
@@ -217,7 +217,7 @@ namespace CalamityFandom.Common.Shortstrike
             }
         }
 
-        /// <summary>Son de départ choisi dans la config client (Calamity : sons de ses capacités d'armure).</summary>
+        /// <summary>Start sound picked in the client config (Calamity: sounds of its armor abilities).</summary>
         private static SoundStyle FlurryStartSound => (FandomClientConfig.Instance?.ShortflurrySound ?? FandomClientConfig.FlurrySound.SilvaActivation) switch
         {
             FandomClientConfig.FlurrySound.ShortswordStab => SoundID.Item71,
@@ -232,7 +232,7 @@ namespace CalamityFandom.Common.Shortstrike
         {
             if (!FlurryActive)
                 return;
-            // Les coups des clones, répartis sur la durée
+            // The clones' hits, spread over the duration
             if (Player.whoAmI == Main.myPlayer && flurryHitsLeft > 0 && flurryDuration - flurryTimer >= flurryNextHit)
             {
                 SpawnClone();
@@ -251,13 +251,13 @@ namespace CalamityFandom.Common.Shortstrike
             }
         }
 
-        /// <summary>Tire un éclat du carquois des Sahara Slicers vers le curseur, comme leur clic droit (sans le consommer en plus).</summary>
+        /// <summary>Fires a shard from the Sahara Slicers' quiver towards the cursor, like their right click (without consuming more).</summary>
         private void FireQuiverBolt()
         {
             ref int bolts = ref Player.Calamity().saharaSlicersBolts;
             if (bolts <= 0 || flurryItem == null || flurryItem.IsAir)
                 return;
-            bolts--; // l'éclat du dos disparaît de lui-même
+            bolts--; // the shard on the back disappears by itself
             Vector2 aim = (Main.MouseWorld - Player.Center).SafeNormalize(Vector2.UnitX * Player.direction).RotatedByRandom(quiverEffect.Spread) * quiverEffect.Speed;
             int damage = (int)(Player.GetWeaponDamage(flurryItem) * (1f + Flurry.DamageBoost));
             SoundEngine.PlaySound(SoundID.DD2_GhastlyGlaivePierce with { Pitch = 1.5f }, Player.Center);
@@ -272,7 +272,7 @@ namespace CalamityFandom.Common.Shortstrike
                 return;
             Vector2 direction = (Main.MouseWorld - Player.Center).SafeNormalize(Vector2.UnitX * Player.direction).RotatedByRandom(0.35f);
             int damage = (int)(Player.GetWeaponDamage(item) * (1f + Flurry.DamageBoost));
-            // Clone réel : le projectile d'attaque de l'arme (« cloneProjectile » si elle en a plusieurs : Sahara Slicers)
+            // Real clone: the weapon's attack projectile ("cloneProjectile" if it has several: Sahara Slicers)
             var choices = Flurry.Effects.Where(e => e.Type == "cloneProjectile" && e.ProjectileType > 0).ToList();
             int attackType = choices.Count > 0 ? choices[Main.rand.Next(choices.Count)].ProjectileType : item.shoot;
             if (ShortflurryRealClone.CanClone(attackType))
@@ -284,13 +284,13 @@ namespace CalamityFandom.Common.Shortstrike
                 damage, Player.GetWeaponKnockback(item), Player.whoAmI, item.type);
         }
 
-        // ------------------------------------------------------------------ aura et sauvegarde
+        // ------------------------------------------------------------------ aura and saving
 
         public override void DrawEffects(PlayerDrawSet drawInfo, ref float r, ref float g, ref float b, ref float a, ref bool fullBright)
         {
             if (!Full || drawInfo.shadow != 0f)
                 return;
-            // « an orange pulsing aura around themselves »
+            // "an orange pulsing aura around themselves"
             float pulse = 0.5f + 0.5f * (float)Math.Sin(Main.GlobalTimeWrappedHourly * 6f);
             Lighting.AddLight(Player.Center, 0.9f * pulse, 0.45f * pulse, 0.05f);
             if (Main.rand.NextFloat() < 0.35f * pulse)
@@ -307,14 +307,14 @@ namespace CalamityFandom.Common.Shortstrike
     }
 
     /// <summary>
-    /// Marque les projectiles tirés par une épée courte (et leurs enfants) : ils remplissent la jauge ([choix] du 28/10 :
-    /// les rayons du Cosmic Shiv et les éclats des Sahara Slicers ne comptaient pas). Les clones du Shortflurry et ce
-    /// qu'ils créent restent exclus.
+    /// Marks the projectiles fired by a shortsword (and their children): they fill the meter ([choix] of 28/10:
+    /// the Cosmic Shiv's beams and the Sahara Slicers' shards did not count). The Shortflurry clones and what
+    /// they create stay excluded.
     /// </summary>
     public class ShortstrikeProjectile : GlobalProjectile
     {
         public bool FromShortsword;
-        /// <summary>Projectile qui tombe du ciel sur l'ennemi touché (croissants du Shortflurry du Galileo Gladius, Full Fandom).</summary>
+        /// <summary>Projectile that falls from the sky on the enemy hit (Galileo Gladius Shortflurry crescents, Full Fandom).</summary>
         public int RainType = -1;
 
         public override bool InstancePerEntity => true;
@@ -333,7 +333,7 @@ namespace CalamityFandom.Common.Shortstrike
 
         public override void OnHitNPC(Projectile projectile, NPC target, NPC.HitInfo hit, int damageDone)
         {
-            // « crescent moons will drop down planetoids on enemy hits » : même délai que les planètes de l'arme
+            // "crescent moons will drop down planetoids on enemy hits": same delay as the weapon's planets
             if (RainType > 0)
                 Content.Legacy.Projectiles.Melee.GalileoPlanetPlayer.TryRain(Main.player[projectile.owner], projectile.GetSource_FromThis(),
                     target.Center, projectile.damage * 2, RainType);
@@ -341,8 +341,8 @@ namespace CalamityFandom.Common.Shortstrike
     }
 
     /// <summary>
-    /// Jauge pleine ou Shortflurry en cours : le clic droit appartient au Shortflurry, pas à l'attaque secondaire de l'arme
-    /// (lancer du Galileo Gladius, éclats des Sahara Slicers ; décision du 28/10).
+    /// Full meter or Shortflurry in progress: right click belongs to the Shortflurry, not to the weapon's secondary attack
+    /// (Galileo Gladius throw, Sahara Slicers shards; decision of 28/10).
     /// </summary>
     public class ShortstrikeAltBlock : GlobalItem
     {

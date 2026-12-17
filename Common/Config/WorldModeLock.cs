@@ -7,8 +7,8 @@ using Terraria.ModLoader.IO;
 namespace CalamityFandom.Common.Config
 {
     /// <summary>
-    /// Mémorise dans le monde le mode avec lequel il a été créé, et prévient si on le charge dans un autre mode
-    /// (le contenu se fixe au chargement du mod : impossible de basculer automatiquement).
+    /// Stores in the world the mode it was created with, and warns if it is loaded in another mode
+    /// (content is fixed when the mod loads: switching automatically is impossible).
     /// </summary>
     public class WorldModeLock : ModSystem
     {
@@ -27,11 +27,11 @@ namespace CalamityFandom.Common.Config
 
         public override void PostWorldGen() => WorldMode = FandomMode.Current;
 
-        // Seul le passage Full Fandom <-> le reste change le contenu (objets masqués) ; l'équilibrage ne change que des nombres
+        // Only switching Full Fandom <-> the rest changes content (hidden items); balancing only changes numbers
         public static bool Mismatch => WorldMode is { } mode && (mode == FandomAccuracy.FullFandom) != FandomMode.IsFull;
     }
 
-    /// <summary>Avertissement côté joueur à l'entrée dans un monde créé avec un autre mode.</summary>
+    /// <summary>Player-side warning when entering a world created with another mode.</summary>
     public class WorldModeLockPlayer : ModPlayer
     {
         public override void OnEnterWorld()

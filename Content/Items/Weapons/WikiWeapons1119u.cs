@@ -16,7 +16,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki : Rox.txt — clic gauche : une volée irrégulière d'éclats de roche (33 % rebondissent 5 fois, 10 % éclatent en 8) ;
+    /// Wiki: Rox.txt — clic gauche : une volée irrégulière d'éclats de roche (33 % rebondissent 5 fois, 10 % éclatent en 8) ;
     /// clic droit : le joueur plonge vers le bas, invincible, et une explosion de rochers part du point d'impact (10 % chacun).
     /// [choix] 3 éclats par coup ; 12 rochers à l'impact ; invincible pendant la plongée.
     /// </summary>
@@ -96,7 +96,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
     }
 
     /// <summary>
-    /// Wiki : The Archalis.txt — en frappant, des entailles floues apparaissent vers le curseur (Moon Burnt 3 s) ; 10 % de
+    /// Wiki: The Archalis.txt — en frappant, des entailles floues apparaissent vers le curseur (Moon Burnt 3 s) ; 10 % de
     /// chances qu'un caracal tombe du ciel sur l'ennemi touché, saute sur les ennemis puis s'évanouit. [choix] Une entaille par
     /// coup (100 %) ; caracal de 4 s (30 %).
     /// </summary>
@@ -132,7 +132,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
     }
 
     /// <summary>
-    /// Wiki : Tenebris Tides.txt — bâton tenu qui tourne de plus en plus vite au-dessus du joueur ; toutes les 20 images une
+    /// Wiki: Tenebris Tides.txt — bâton tenu qui tourne de plus en plus vite au-dessus du joueur ; toutes les 20 images une
     /// lance part de 100 blocs sous le curseur et cherche les ennemis ; chaque coup du bâton fait venir 3 lances de tous côtés
     /// sur l'ennemi (33 %) ; Crush Depth 5 s. [choix] Lances depuis 600 px sous le curseur (100 blocs : hors de vue et trop loin).
     /// </summary>
@@ -165,7 +165,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
 namespace CalamityFandom.Content.Items.Weapons.Ranged
 {
     /// <summary>
-    /// Wiki : Ribbon Flintlock Rifle Cannon.txt — balles dorées de sniper, 50 % de ne pas consommer ; clic droit : toutes les
+    /// Wiki: Ribbon Flintlock Rifle Cannon.txt — balles dorées de sniper, 50 % de ne pas consommer ; clic droit : toutes les
     /// balles en vol s'arrêtent, lancent un ruban (200 %) vers l'ennemi le plus proche et foncent vers lui.
     /// </summary>
     public class RibbonFlintlockRifleCannon : ModItem
@@ -218,7 +218,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
 namespace CalamityFandom.Content.Items.Weapons.Summon
 {
     /// <summary>
-    /// Wiki : Planterror Staff.txt — un mini Guntera (4 places, un seul) qui change de mode toutes les 10 s : poursuite et
+    /// Wiki: Planterror Staff.txt — un mini Guntera (4 places, un seul) qui change de mode toutes les 10 s : poursuite et
     /// gerbes de 8 balles chaque seconde ; tourne autour de la cible avec un flot de balles faibles et rapides ; au-dessus du
     /// joueur, tir de sniper toutes les 2 s. Il utilise la première munition du joueur à l'invocation, sans la consommer.
     /// [choix] Flot : 25 %, une balle toutes les 6 images ; sniper : x3.

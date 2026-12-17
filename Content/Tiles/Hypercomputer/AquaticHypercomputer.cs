@@ -11,7 +11,7 @@ using Terraria.Localization;
 using Terraria.ModLoader;
 using Terraria.ObjectData;
 
-// Wiki : Aquatic Hypercomputer.txt — station de fabrication en 6 étapes (page d'addon « Tales of the Aquatic », traitée
+// Wiki: Aquatic Hypercomputer.txt — station de fabrication en 6 étapes (page d'addon « Tales of the Aquatic », traitée
 // comme les autres, décisions section 11). Chaque module se pose sur la station déjà placée et la fait passer à l'étape
 // suivante ; chaque étape a ses recettes (pages Recipes/Aquatic Hypercomputer <étape>) et garde celles d'avant.
 
@@ -254,7 +254,7 @@ namespace CalamityFandom.Content.Tiles.Hypercomputer
 namespace CalamityFandom.Content.Items.Placeables
 {
     /// <summary>
-    /// Wiki : Aquatic Hypercomputer.txt — la station (étape 1). [choix] Prix de vente de l'infobox ({{value|27|50}} :
+    /// Wiki: Aquatic Hypercomputer.txt — la station (étape 1). [choix] Prix de vente de l'infobox ({{value|27|50}} :
     /// 27 platine 50 or) gardé tel quel.
     /// </summary>
     public class AquaticHypercomputer : ModItem
@@ -314,35 +314,35 @@ namespace CalamityFandom.Content.Items.Placeables
         }
     }
 
-    /// <summary>Wiki : Aquatic Hypercomputer.txt (Static Hypermodule) — étape 2.</summary>
+    /// <summary>Wiki: Aquatic Hypercomputer.txt (Static Hypermodule) — étape 2.</summary>
     public class StaticHypermodule : HypercomputerModule
     {
         public override int Stage => 2;
         protected override int Rarity => ItemRarityID.Orange;
     }
 
-    /// <summary>Wiki : Aquatic Hypercomputer.txt (Capsule Vault Module) — étape 3 : laser qui ralentit.</summary>
+    /// <summary>Wiki: Aquatic Hypercomputer.txt (Capsule Vault Module) — étape 3 : laser qui ralentit.</summary>
     public class CapsuleVaultModule : HypercomputerModule
     {
         public override int Stage => 3;
         protected override int Rarity => ItemRarityID.Pink;
     }
 
-    /// <summary>Wiki : Aquatic Hypercomputer.txt (Elemental Capsule Box) — étape 4.</summary>
+    /// <summary>Wiki: Aquatic Hypercomputer.txt (Elemental Capsule Box) — étape 4.</summary>
     public class ElementalCapsuleBox : HypercomputerModule
     {
         public override int Stage => 4;
         protected override int Rarity => ItemRarityID.Red;
     }
 
-    /// <summary>Wiki : Aquatic Hypercomputer.txt (Enchanted Reconstruction Module) — étape 5.</summary>
+    /// <summary>Wiki: Aquatic Hypercomputer.txt (Enchanted Reconstruction Module) — étape 5.</summary>
     public class EnchantedReconstructionModule : HypercomputerModule
     {
         public override int Stage => 5;
         protected override int Rarity => ModContent.RarityType<CalamityMod.Rarities.CosmicPurple>();
     }
 
-    /// <summary>Wiki : Aquatic Hypercomputer.txt (Abyssblast Laser Module) — étape 6 : aura d'Evercold, fait Draedon's Forge.</summary>
+    /// <summary>Wiki: Aquatic Hypercomputer.txt (Abyssblast Laser Module) — étape 6 : aura d'Evercold, fait Draedon's Forge.</summary>
     public class AbyssblastLaserModule : HypercomputerModule
     {
         public override int Stage => 6;
@@ -353,7 +353,7 @@ namespace CalamityFandom.Content.Items.Placeables
 namespace CalamityFandom.Content.Buffs
 {
     /// <summary>
-    /// Wiki : Evercold.txt — joueur : pas de régénération, -30 PV/s, -20 défense, -20 % de réduction des dégâts, -40 % de
+    /// Wiki: Evercold.txt — joueur : pas de régénération, -30 PV/s, -20 défense, -20 % de réduction des dégâts, -40 % de
     /// vitesse ; ennemi : -200 PV/s, -20 % de réduction des dégâts (Calamity) et -20 % de vitesse.
     /// </summary>
     public class Evercold : ModBuff

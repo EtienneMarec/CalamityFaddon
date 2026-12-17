@@ -1,4 +1,4 @@
-// Adapté de Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
+// Adapted from Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
 // SPDX-FileCopyrightText: Azafure, LLC
 // SPDX-FileCopyrightText: 2026 Etienne Marec (adaptation)
 // SPDX-License-Identifier: LicenseRef-Calamity
@@ -12,7 +12,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Buffs.StatBuffs
 {
     /// <summary>
-    /// Wiki : Elysian Gar.txt — « Elysian Guard » : touche Elysian Guard avec l'Elysian Aegis ou l'Asgardian Aegis ;
+    /// Wiki: Elysian Gar.txt — « Elysian Guard » : touche Elysian Guard avec l'Elysian Aegis ou l'Asgardian Aegis ;
     /// vitesse -15 %, accélération -50 %, aggro jusqu'à +1100, dégâts +15 %, critique +10 %, défense +40 ; coupé par les
     /// montures. Montée et descente progressives sur ~1 s comme dans le vieux code (shieldInvinc de 5 à 0).
     /// [technique] Touche par défaut N (celle de Calamity en 2022) ; l'accélération -50 % vient de la page (le vieux code

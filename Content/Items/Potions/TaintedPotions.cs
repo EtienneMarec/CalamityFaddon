@@ -84,7 +84,7 @@ namespace CalamityFandom.Content.Items.Potions
     }
 
     /// <summary>
-    /// Wiki : Tainted Potions.txt — potion « corrompue » : un effet inverse ou détourné de la potion vanilla, durée du
+    /// Wiki: Tainted Potions.txt — potion « corrompue » : un effet inverse ou détourné de la potion vanilla, durée du
     /// tableau. Ne se boit pas si la potion normale est active, et inversement (Notes de la page).
     /// [choix] Rareté, prix et animation de la potion vanilla.
     /// </summary>

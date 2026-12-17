@@ -8,7 +8,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki : The King_s Gambit.txt — yoyo d'avant le Hardmode lâché par King Slime (50 % / 66,66 %, loot.json). Durée
+    /// Wiki: The King_s Gambit.txt — yoyo d'avant le Hardmode lâché par King Slime (50 % / 66,66 %, loot.json). Durée
     /// infinie ; près des ennemis, lâche sans arrêt des boules de slime qui blessent et infligent Slimed 10 s (le yoyo :
     /// 2 s). Relancé tout seul tant que le bouton est tenu.
     /// [choix] Portée 15 blocs (« reach = 15 ») ; vitesse 13 (« somewhat agile ») ; une boule toutes les 20 images si un

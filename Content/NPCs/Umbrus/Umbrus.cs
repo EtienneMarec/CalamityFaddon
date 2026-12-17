@@ -23,7 +23,7 @@ using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 namespace CalamityFandom.Content.NPCs.Umbrus
 {
     /// <summary>
-    /// Wiki : Purgatory Arbiter_ Umbrus.txt — superboss de l'Épilogue, après la Boss Rush, invoqué avec Genesis (qui brille
+    /// Wiki: Purgatory Arbiter_ Umbrus.txt — superboss de l'Épilogue, après la Boss Rush, invoqué avec Genesis (qui brille
     /// jusqu'à ce qu'il tombe du ciel). Phase 1, cycle fixe : téléportations qui laissent des Nox Explosions ; chute annoncée
     /// avec les trajets des Nox Spikes ; ruée sur le joueur en tirant des Nox Comets en vague ; Nox Rifts qui tirent des Nox
     /// Blasts. Phase 2 : 3 ruées après téléportation (traînée d'explosions) ; éventail de Nox Spikes sur le côté ; va-et-vient

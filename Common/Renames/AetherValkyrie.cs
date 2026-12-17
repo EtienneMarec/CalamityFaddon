@@ -7,12 +7,12 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Common.Renames
 {
     /// <summary>
-    /// Wiki : Aether Valkyrie.txt — le Cloud Elemental de Calamity (« ThiccWaifu » dans les fichiers, d'après la Trivia ;
-    /// mêmes dégâts de contact, Eye of the Storm), renommé par le wiki : nom (glossary.json → nameOnly, classe PNJ seule,
-    /// le buff Cloud Elemental garde le sien), stats (WikiStats), butin et éléments par le nom. La page ajoute l'invocation
-    /// par la Torrential Tear à hauteur des Floating Islands, dès le pré-Hardmode : faite ici, dans les deux modes.
-    /// [choix] Torrential Tear utilisée dans l'espace (hauteur du ciel), qu'elle lance ou arrête la pluie, s'il n'y a pas
-    /// déjà une Aether Valkyrie ; son apparition naturelle de Calamity (ciel, pluie, Hardmode) reste.
+    /// Wiki: Aether Valkyrie.txt — Calamity's Cloud Elemental ("ThiccWaifu" in the files, according to the Trivia;
+    /// same contact damage, Eye of the Storm), renamed by the wiki: name (glossary.json → nameOnly, NPC class only,
+    /// the Cloud Elemental buff keeps its own), stats (WikiStats), loot and elements by name. The page adds summoning
+    /// by the Torrential Tear at Floating Islands height, from pre-Hardmode on: done here, in both modes.
+    /// [choix] Torrential Tear used in space (sky height), whether it starts or stops the rain, if there is not
+    /// already an Aether Valkyrie; its natural spawn from Calamity (sky, rain, Hardmode) stays.
     /// </summary>
     public class AetherValkyrieSummon : GlobalItem
     {

@@ -17,16 +17,16 @@ using Terraria.ModLoader.IO;
 namespace CalamityFandom.Common.Shimmer
 {
     /// <summary>
-    /// Wiki : Sanguine Shimmer.txt — une Catarachedrae jetée dans le Shimmer le rend sanguin (et devient Drained
-    /// Catarachedrae, page de celle-ci) ; il redevient du Shimmer au bout de 10 minutes, ou tout de suite si l'on y jette
-    /// une Drained Catarachedrae (rendue en Catarachedrae). Pendant ce temps, les objets jetés sont « sanguinés » :
-    /// transmutations spéciales de `Recipes_Sanguine Shimmer_register` (Flower of Happiness → Deadflower, Catarachedrae →
-    /// Sanguined Catarachedrae), sinon des Blood Orbs selon la rareté (tableau de la page) ; blocs et murs ne changent pas.
-    /// [choix, à valider] « 10 in-game minutes » : 10 minutes réelles (10 minutes de l'horloge du jeu ne font que 10 s) ;
-    /// tout le Shimmer du monde est sanguin à la fois (le mod ne peut pas ajouter de liquide) : gouttes de sang au-dessus du
-    /// Shimmer visible ; messages de début et de fin écrits ici ; objets qui posent un bloc ou un mur : rien ; Blood Orbs par
-    /// objet de la pile. Pièces : PV max permanents (<see cref="SanguinePlayer"/>, 14/12). TODO : entités (la page n'en
-    /// donne aucune transformation).
+    /// Wiki: Sanguine Shimmer.txt — a Catarachedrae thrown into Shimmer makes it sanguine (and becomes a Drained
+    /// Catarachedrae, per that item's page); it turns back into Shimmer after 10 minutes, or right away if a
+    /// Drained Catarachedrae is thrown in (given back as a Catarachedrae). Meanwhile, thrown items are "sanguined":
+    /// special transmutations of `Recipes_Sanguine Shimmer_register` (Flower of Happiness → Deadflower, Catarachedrae →
+    /// Sanguined Catarachedrae), otherwise Blood Orbs by rarity (the page's table); blocks and walls do not change.
+    /// [choix, to be validated] "10 in-game minutes": 10 real minutes (10 minutes of the game clock are only 10 s);
+    /// all Shimmer in the world is sanguine at once (the mod cannot add a liquid): blood drops above
+    /// visible Shimmer; start and end messages written here; items that place a block or a wall: nothing; Blood Orbs per
+    /// item of the stack. Coins: permanent max HP (<see cref="SanguinePlayer"/>, 14/12). TODO: entities (the page gives
+    /// no transformation for them).
     /// </summary>
     public class SanguineShimmer : ModSystem
     {
@@ -34,7 +34,7 @@ namespace CalamityFandom.Common.Shimmer
         public static int Timer;
         public static bool Active => Timer > 0;
 
-        /// <summary>Blood Orbs par rareté de Terraria (0 à 11), tableau de la page.</summary>
+        /// <summary>Blood Orbs per Terraria rarity (0 to 11), the page's table.</summary>
         private static readonly int[] VanillaOrbs = { 1, 5, 15, 30, 50, 100, 150, 250, 350, 500, 750, 1000 };
 
         public static void Start()
@@ -62,7 +62,7 @@ namespace CalamityFandom.Common.Shimmer
             }
         }
 
-        /// <summary>Blood Orbs donnés par un objet de cette rareté (0 : aucun).</summary>
+        /// <summary>Blood Orbs given by an item of this rarity (0: none).</summary>
         public static int Orbs(int rare)
         {
             if (rare >= 0 && rare < VanillaOrbs.Length)
@@ -77,10 +77,10 @@ namespace CalamityFandom.Common.Shimmer
                 return 5000;
             if (rare == ModContent.RarityType<HotPink>())
                 return 7500;
-            return 0; // -1 et moins, Draedon's Arsenal, Nightmare (Calamity Red), autres
+            return 0; // -1 and below, Draedon's Arsenal, Nightmare (Calamity Red), others
         }
 
-        /// <summary>Transmutations spéciales (Recipes_Sanguine Shimmer_register), résolues par nom.</summary>
+        /// <summary>Special transmutations (Recipes_Sanguine Shimmer_register), resolved by name.</summary>
         public static readonly Dictionary<int, int> Special = new();
 
         public override void PostAddRecipes()
@@ -106,7 +106,7 @@ namespace CalamityFandom.Common.Shimmer
         {
             if (Main.dedServ || !Active)
                 return;
-            // Gouttes de sang au-dessus du Shimmer à l'écran
+            // Blood drops above the Shimmer on screen
             for (int i = 0; i < 6; i++)
             {
                 int x = (int)(Main.screenPosition.X / 16f) + Main.rand.Next(Main.screenWidth / 16 + 1);
@@ -136,9 +136,9 @@ namespace CalamityFandom.Common.Shimmer
     }
 
     /// <summary>
-    /// Objets jetés dans le Shimmer pendant la Sanguine Shimmer (le serveur ou le solo transforme). [technique] tModLoader
-    /// n'a pas de crochet de transmutation pour les GlobalItem : l'objet est changé dès qu'il touche le Shimmer, avant la
-    /// transmutation de Terraria (qui attend un peu), et marqué « shimmered » pour qu'elle ne passe plus.
+    /// Items thrown into Shimmer during the Sanguine Shimmer (the server or single player transforms them). [technique] tModLoader
+    /// has no transmutation hook for GlobalItem: the item is changed as soon as it touches Shimmer, before
+    /// Terraria's transmutation (which waits a little), and marked "shimmered" so that it no longer happens.
     /// </summary>
     public class SanguineShimmerItem : GlobalItem
     {
@@ -149,7 +149,7 @@ namespace CalamityFandom.Common.Shimmer
             int drained = ModContent.ItemType<DrainedCatarachedrae>(), catarachedrae = ModContent.ItemType<Catarachedrae>();
             if (!SanguineShimmer.Active)
             {
-                // Elle se vide de son sang dans le Shimmer (page de la Drained Catarachedrae)
+                // It drains its blood into the Shimmer (Drained Catarachedrae's page)
                 if (item.type == catarachedrae)
                 {
                     SanguineShimmer.Start();
@@ -168,13 +168,13 @@ namespace CalamityFandom.Common.Shimmer
                 Transform(item, to, item.stack);
                 return;
             }
-            // Pièces : PV max permanents pour le joueur qui les a jetées
+            // Coins: permanent max HP for the player who threw them
             if (SanguinePlayer.IsSanguineCoin(item))
             {
                 SanguinePlayer.Sanguinate(item);
                 return;
             }
-            // [choix] Les Blood Orbs ne se multiplient pas elles-mêmes
+            // [choix] Blood Orbs do not multiply themselves
             int orbs = item.createTile >= TileID.Dirt || item.createWall > WallID.None || item.IsACoin || item.type == ModContent.ItemType<BloodOrb>()
                 ? 0 : SanguineShimmer.Orbs(item.rare);
             if (orbs > 0)
@@ -208,18 +208,18 @@ namespace CalamityFandom.Common.Shimmer
     }
 
     /// <summary>
-    /// « Coin sanguinations » (page, 14/12) : des pièces jetées dans la Sanguine Shimmer donnent des PV max permanents au
-    /// joueur qui les a jetées. Prix d'1 PV, par palier de PV déjà gagnés : jusqu'à 20 : 5 or ; 40 : 50 or ; 60 : 1 platine ;
-    /// 80 : 15 platine ; 100 : 75 platine ; 200 : 1 Cosmilite Coin ; 350 : 50 Cosmilite Coins ; 500 : 1 Klepticoin. Ensuite,
-    /// les pièces ne sont plus touchées. [choix] Les pièces de Terraria paient les paliers jusqu'à 100, les Cosmilite Coins
-    /// de 100 à 350, les Klepticoins de 350 à 500 (chaque palier a sa monnaie) ; ce qui reste d'une pile est rendu (la
-    /// monnaie en pièces de Terraria) ; une pile qui ne peut rien payer n'est pas touchée. Joueur : celui à qui l'objet est
-    /// réservé (le lanceur), sinon le plus proche.
+    /// "Coin sanguinations" (page, 14/12): coins thrown into the Sanguine Shimmer give permanent max HP to the
+    /// player who threw them. Price of 1 HP, by tier of HP already gained: up to 20: 5 gold; 40: 50 gold; 60: 1 platinum;
+    /// 80: 15 platinum; 100: 75 platinum; 200: 1 Cosmilite Coin; 350: 50 Cosmilite Coins; 500: 1 Klepticoin. After that,
+    /// coins are no longer affected. [choix] Terraria coins pay the tiers up to 100, Cosmilite Coins
+    /// from 100 to 350, Klepticoins from 350 to 500 (each tier has its currency); what is left of a stack is given back (the
+    /// change in Terraria coins); a stack that cannot pay anything is not affected. Player: the one the item is
+    /// reserved for (the thrower), otherwise the closest.
     /// </summary>
     public class SanguinePlayer : ModPlayer
     {
         public const int Max = 500;
-        /// <summary>(PV atteints à la fin du palier, prix d'1 PV en pièces de cuivre) pour les pièces de Terraria.</summary>
+        /// <summary>(HP reached at the end of the tier, price of 1 HP in copper coins) for Terraria coins.</summary>
         private static readonly (int upTo, long price)[] CoinTiers =
         {
             (20, 5 * 10000L), (40, 50 * 10000L), (60, 1000000L), (80, 15 * 1000000L), (100, 75 * 1000000L),
@@ -238,7 +238,7 @@ namespace CalamityFandom.Common.Shimmer
             ItemID.CopperCoin => 1, ItemID.SilverCoin => 100, ItemID.GoldCoin => 10000, ItemID.PlatinumCoin => 1000000, _ => 0,
         };
 
-        /// <summary>PV que paie <paramref name="amount"/> d'une monnaie, à partir de <paramref name="bonus"/> ; renvoie le reste.</summary>
+        /// <summary>HP paid by <paramref name="amount"/> of a currency, starting from <paramref name="bonus"/>; returns the rest.</summary>
         public static long Pay(int type, long amount, ref int bonus)
         {
             if (CopperOf(type) > 0)
@@ -263,7 +263,7 @@ namespace CalamityFandom.Common.Shimmer
             return amount;
         }
 
-        /// <summary>Serveur ou solo : la pile touche la Sanguine Shimmer.</summary>
+        /// <summary>Server or single player: the stack touches the Sanguine Shimmer.</summary>
         public static void Sanguinate(Item item)
         {
             int owner = item.playerIndexTheItemIsReservedFor;
@@ -283,7 +283,7 @@ namespace CalamityFandom.Common.Shimmer
             item.TurnToAir();
             if (Main.netMode == NetmodeID.Server)
                 NetMessage.SendData(MessageID.SyncItem, number: item.whoAmI);
-            // Rendu de la monnaie
+            // Giving back the change
             if (CopperOf(type) > 0)
                 foreach (var (coin, unit) in new[] { (ItemID.PlatinumCoin, 1000000L), (ItemID.GoldCoin, 10000L), (ItemID.SilverCoin, 100L), (ItemID.CopperCoin, 1L) })
                 {
@@ -334,7 +334,7 @@ namespace CalamityFandom.Common.Shimmer
                 SyncPlayer(-1, Main.myPlayer, false);
         }
 
-        /// <summary>Paquet reçu : serveur -> clients (gain), ou client -> serveur (à l'arrivée).</summary>
+        /// <summary>Packet received: server -> clients (gain), or client -> server (on arrival).</summary>
         public static void Receive(BinaryReader reader, int whoAmI)
         {
             int who = reader.ReadByte();

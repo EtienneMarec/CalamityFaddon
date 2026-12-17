@@ -1,4 +1,4 @@
-// Adapté de Calamity Mod (objets retirés en 2022), © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
+// Adapted from Calamity Mod (items removed in 2022), © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
 // SPDX-FileCopyrightText: Azafure, LLC
 // SPDX-FileCopyrightText: 2026 Etienne Marec (adaptation)
 // SPDX-License-Identifier: LicenseRef-Calamity
@@ -46,7 +46,7 @@ namespace CalamityFandom.Content.Legacy
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Ranged
 {
     /// <summary>
-    /// Wiki : Impaler.txt — pieux enflammés (traversent 9 ennemis, On Fire! 4 s), 1 chance sur 3 d'un pieu explosif
+    /// Wiki: Impaler.txt — pieux enflammés (traversent 9 ennemis, On Fire! 4 s), 1 chance sur 3 d'un pieu explosif
     /// (7 ennemis, explosion On Fire! 3 s) ; tue net les Vampires et Vampire Bats. Critique 18 %.
     /// </summary>
     public class Impaler : ModItem
@@ -86,7 +86,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Ranged
     }
 
     /// <summary>
-    /// Wiki : Spectre Rifle.txt — les balles de mousquet deviennent des âmes rapides à tête chercheuse ; critique 26 % ;
+    /// Wiki: Spectre Rifle.txt — les balles de mousquet deviennent des âmes rapides à tête chercheuse ; critique 26 % ;
     /// clic droit maintenu : zoom (comme la lunette de visée).
     /// </summary>
     public class SpectreRifle : ModItem
@@ -130,7 +130,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Ranged
     }
 
     /// <summary>
-    /// Wiki : Star Cannon EX.txt — consomme des Fallen Stars et tire une ou deux étoiles au hasard parmi trois : étoile
+    /// Wiki: Star Cannon EX.txt — consomme des Fallen Stars et tire une ou deux étoiles au hasard parmi trois : étoile
     /// astrale (rose, traverse les blocs, Astral Infection 2 s), étoile de Starfury (rouge) et étoile tombée (jaune, arrêtée
     /// par les blocs).
     /// </summary>
@@ -176,7 +176,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Ranged
     }
 
     /// <summary>
-    /// Wiki : Brimstone Flameblaster.txt — lance-flammes à gel : boule de soufre qui rebondit jusqu'à 5 fois sur les blocs,
+    /// Wiki: Brimstone Flameblaster.txt — lance-flammes à gel : boule de soufre qui rebondit jusqu'à 5 fois sur les blocs,
     /// Brimstone Flames 3 s ; lâché par Cataclysm (butin du wiki).
     /// </summary>
     public class BrimstoneFlameblaster : ModItem

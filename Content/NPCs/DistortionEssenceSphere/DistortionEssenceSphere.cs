@@ -17,7 +17,7 @@ using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 namespace CalamityFandom.Content.NPCs.DistortionEssenceSphere
 {
     /// <summary>
-    /// Wiki : Distortion Essence Sphere.txt — mini-boss Godseeker de la Martian Madness d'après The Starborn Moth (vague 5,
+    /// Wiki: Distortion Essence Sphere.txt — mini-boss Godseeker de la Martian Madness d'après The Starborn Moth (vague 5,
     /// puis vagues suivantes avec moins de vie), appelable hors de l'événement par le Cosmic Entangler (page Martian Boss
     /// Summoning Items). 125 000 / 175 000 PV (70 000 / 100 000 après la vague 5), 35 défense, 33,33 % DR, pas de contact,
     /// 15 platine ; immunisée à Confused, God Slayer Inferno, Whispering Death. Attaques de la page : un Cosmic Guardian (2 au

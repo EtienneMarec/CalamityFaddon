@@ -23,7 +23,7 @@ using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 namespace CalamityFandom.Content.NPCs.Pyrogen
 {
     /// <summary>
-    /// Wiki : Pyrogen.txt — boss de fin de Hardmode, jumeau de feu de Cryogen, dans l'Underworld ou le Brimstone Crag. Apparaît
+    /// Wiki: Pyrogen.txt — boss de fin de Hardmode, jumeau de feu de Cryogen, dans l'Underworld ou le Brimstone Crag. Apparaît
     /// quand une Cryo Key est jetée dans la lave (<see cref="PyrogenCryoKey"/>). Bouclier d'obsidienne qui détruit les projectiles
     /// (pas les coups de mêlée) ; quatre phases qui tournent avec le temps, plus vite quand il perd sa vie ; Hellstorm une fois
     /// sous 44 % (55 % en Revengeance). Furieux hors de l'Underworld. Butin par WikiLoot (infobox).

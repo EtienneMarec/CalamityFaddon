@@ -9,7 +9,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Weapons.Summon
 {
     /// <summary>
-    /// Wiki : Decomposition.txt — bâton de tourelle inventé par le wiki, lâché par le Plaguebringer Goliath (WikiLoot) :
+    /// Wiki: Decomposition.txt — bâton de tourelle inventé par le wiki, lâché par le Plaguebringer Goliath (WikiLoot) :
     /// pose une ruche malade qui lâche des abeilles comme la Plaguenade (PlaguenadeBee de Calamity : dégâts spy, Notes ;
     /// Plague). Valeurs du wiki : 75 dégâts, recul 4, mana 10, use 19, rareté 7, vente 12 or. [choix] Une abeille toutes
     /// les 40 ticks quand un ennemi est à moins de 600 px ; la ruche se pose au curseur et tombe au sol ; Plague des

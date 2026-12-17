@@ -21,7 +21,7 @@ using Blast = CalamityFandom.Content.Projectiles.WikiDarts.DartBlast;
 namespace CalamityFandom.Content.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki : H.S Trident.txt — lance qui se divise en deux : un rayon de lumière part du côté opposé du joueur ; perce
+    /// Wiki: H.S Trident.txt — lance qui se divise en deux : un rayon de lumière part du côté opposé du joueur ; perce
     /// beaucoup ; Crush Depth 2 s. [choix] Rayon à 100 %, perce à l'infini, 1 s.
     /// </summary>
     public class HSTrident : ModItem
@@ -63,7 +63,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
     // XB-∞ Hekate : la classe du 03/12 (Lot1203/ExoWeapons1203.cs) la remplace (même page, deux classes du même nom)
 
     /// <summary>
-    /// Wiki : Gloomy Trident.txt — combo de 3 : deux coups (vers le haut puis vers le bas) qui lancent des perles noires
+    /// Wiki: Gloomy Trident.txt — combo de 3 : deux coups (vers le haut puis vers le bas) qui lancent des perles noires
     /// (Crush Depth 3 s), puis un estoc qui lance un maelström (éclairs, Electrified 2 s) ; vraie mêlée : Crush Depth 8 s.
     /// En Revengeance, la Rage monte lentement tant qu'on la tient ; activer la Rage la remplace par le mirage de la
     /// Souveraine : un maelström bien plus fort (x2) qui aspire les ennemis, Terror of the Abyss (5 s) à tout l'écran ; la
@@ -166,7 +166,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
 namespace CalamityFandom.Content.Items.Weapons.Ranged
 {
     /// <summary>
-    /// Wiki : Stringstreaker.txt — amélioration de l'Auralis : crée 2 lignes qui font 1200 dégâts par seconde et y tire
+    /// Wiki: Stringstreaker.txt — amélioration de l'Auralis : crée 2 lignes qui font 1200 dégâts par seconde et y tire
     /// régulièrement des balles très rapides (1800). [choix] Lignes de 800 px à ±4° vers le curseur pendant le tir (une
     /// frappe toutes les 6 images = 1200/s) ; une balle par ligne à chaque tir ; utilise des balles.
     /// </summary>
@@ -211,7 +211,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
 namespace CalamityFandom.Content.Items.Weapons.Magic
 {
     /// <summary>
-    /// Wiki : Wrath of the Gods.txt — une pulsation divine au curseur qui lance à intervalles un anneau de 48 boules de feu
+    /// Wiki: Wrath of the Gods.txt — une pulsation divine au curseur qui lance à intervalles un anneau de 48 boules de feu
     /// traîtresses chercheuses ; tous les 10 anneaux, elle explose en hexagramme d'orbes (75 %) et tire un rayon rouge
     /// chercheur (500 %), sans disparaître. Whispering Death et Brimstone Flames (3 s boules, 2 s orbes, 10 s rayon),
     /// Vulnerability Hex 4 s (rayon). [choix] Une pulsation à la fois (une nouvelle remplace l'ancienne), 20 s ; un anneau
@@ -251,7 +251,7 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
     }
 
     /// <summary>
-    /// Wiki : Grand Purification.txt — baguette : boule de feu bleue rapide qui éclate en flammes persistantes (ignorent la
+    /// Wiki: Grand Purification.txt — baguette : boule de feu bleue rapide qui éclate en flammes persistantes (ignorent la
     /// moitié de l'invulnérabilité, dégâts qui montent, Moon Burnt 4 s) ; touche « Open » : Supernova sacrée (Betsy's Curse
     /// 10 s) ; recharge de 2 min, pendant laquelle la touche fait un pilier de lumière au curseur (75 %).
     /// [choix] « Open » = clic droit ; flammes de 1 s, dégâts x1 à x2,5 ; Supernova de 480 px à 500 %.
@@ -317,7 +317,7 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
 namespace CalamityFandom.Content.Items.Weapons.Summon
 {
     /// <summary>
-    /// Wiki : Consequences of Power.txt — amélioration finale du Black Hawk Remote : un avion (PW-MK1) qui alterne missiles
+    /// Wiki: Consequences of Power.txt — amélioration finale du Black Hawk Remote : un avion (PW-MK1) qui alterne missiles
     /// chercheurs en grand nombre, rafales de railgun qui percent, et ruées vers l'ennemi le plus proche en posant des mines
     /// à aura. [choix] 4 s par mode ; 4 missiles (50 %) toutes les 20 images ; railgun (150 %) 3 tirs toutes les 40 images ;
     /// une mine (aura de 120 px, 30 % toutes les 10 images, 3 s) toutes les 30 images de ruée ; 1 emplacement de sbire.

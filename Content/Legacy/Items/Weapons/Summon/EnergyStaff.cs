@@ -1,4 +1,4 @@
-// Adapté de Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
+// Adapted from Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
 // SPDX-FileCopyrightText: Azafure, LLC
 // SPDX-FileCopyrightText: 2026 Etienne Marec (adaptation)
 // SPDX-License-Identifier: LicenseRef-Calamity
@@ -12,7 +12,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Summon
 {
     /// <summary>
-    /// Wiki : Energy Staff.txt — bâton de tourelle (lâché par l'Impious Immolator), remplacé dans Calamity par la
+    /// Wiki: Energy Staff.txt — bâton de tourelle (lâché par l'Impious Immolator), remplacé dans Calamity par la
     /// Sanctified Spark (2023). Sa tourelle immobile de 2.0.1.005 est portée (ProfanedEnergyTurret) : celle de la Sanctified
     /// Spark suit le joueur. Valeurs de l'infobox (identiques au vieux code ; rareté 11, vente 22 or).
     /// </summary>

@@ -1,4 +1,4 @@
-// Adapté de Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
+// Adapted from Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
 // SPDX-FileCopyrightText: Azafure, LLC
 // SPDX-FileCopyrightText: 2026 Etienne Marec (adaptation)
 // SPDX-License-Identifier: LicenseRef-Calamity
@@ -11,7 +11,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Ranged
 {
     /// <summary>
-    /// Wiki : Disseminator.txt — fusil à pompe, amélioration de la Conference Call : trois salves, une de l'arme, une
+    /// Wiki: Disseminator.txt — fusil à pompe, amélioration de la Conference Call : trois salves, une de l'arme, une
     /// tombée d'au-dessus et une montée d'en dessous, toutes deux vers le curseur, qui traversent les blocs et sont moins
     /// précises (texte et gif de la page ; le code de 2.0.1.005 visait jusqu'à 8 ennemis, ce que le wiki ne décrit pas).
     /// 50 % de chances de ne pas consommer de munition. Valeurs du wiki : 52 dégâts, recul 4,5, vitesse 23, vélocité 13,

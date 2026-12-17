@@ -33,7 +33,7 @@ namespace CalamityFandom.Content.Subworlds.DragonsAerie
     /// (tools/gen_aerie_assets.py) ; celui de l'Aerie est dans la grotte d'arrivée ; ils se renvoient l'un à l'autre.
     /// TODO : Godseeker, Yharim (et l'île fermée pendant son combat), la musique « Where it started », ce que les ruines
     /// apprennent des dragons.
-    /// Wiki : Dragon_s Aerie.txt
+    /// Wiki: Dragon_s Aerie.txt
     /// </summary>
     public class DragonsAerie : Subworld
     {

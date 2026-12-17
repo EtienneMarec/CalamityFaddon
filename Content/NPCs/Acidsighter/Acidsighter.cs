@@ -23,7 +23,7 @@ using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 namespace CalamityFandom.Content.NPCs.Acidsighter
 {
     /// <summary>
-    /// Wiki : Acidsighter.txt — boss pré-Hardmode, Demon Eye géant empoisonné par la Sulphurous Sea. Invoqué par le Poisoned
+    /// Wiki: Acidsighter.txt — boss pré-Hardmode, Demon Eye géant empoisonné par la Sulphurous Sea. Invoqué par le Poisoned
     /// Sclera dans la Sulphurous Sea la nuit. Trois phases (sous {{dv|50|55|60|65}} % puis {{dv|30|40|45|50}} %), chacune avec
     /// sa liste d'attaques jouées à tour de rôle ; furieux hors de la Sulphurous Sea et de l'Océan, et le jour (les deux
     /// s'additionnent). Irradiated 3 s au contact. Butin par WikiLoot (infobox), sac en Expert.
@@ -652,7 +652,7 @@ namespace CalamityFandom.Content.NPCs.Acidsighter
 
 namespace CalamityFandom.Content.Items.SummonItems
 {
-    /// <summary>Wiki : Poisoned Sclera.txt — invoque l'Acidsighter dans la Sulphurous Sea la nuit ; pas consommé.</summary>
+    /// <summary>Wiki: Poisoned Sclera.txt — invoque l'Acidsighter dans la Sulphurous Sea la nuit ; pas consommé.</summary>
     public class PoisonedSclera : ModItem
     {
         public override void SetStaticDefaults()
@@ -690,7 +690,7 @@ namespace CalamityFandom.Content.Items.SummonItems
 
 namespace CalamityFandom.Content.Items.TreasureBags
 {
-    /// <summary>Wiki : Treasure Bag (Acidsighter).txt — sac Expert ; son contenu vient de WikiLoot (Calamity++ : butin de la page).</summary>
+    /// <summary>Wiki: Treasure Bag (Acidsighter).txt — sac Expert ; son contenu vient de WikiLoot (Calamity++ : butin de la page).</summary>
     public class AcidsighterBag : ModItem
     {
         public override void SetStaticDefaults()
@@ -718,7 +718,7 @@ namespace CalamityFandom.Content.Items.TreasureBags
 namespace CalamityFandom.Content.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki : Pungent Bomber.txt — chaque coup pose une Acid Bomb immobile qui éclate en 4 Acid Shots soumis à la gravité
+    /// Wiki: Pungent Bomber.txt — chaque coup pose une Acid Bomb immobile qui éclate en 4 Acid Shots soumis à la gravité
     /// (50 % chacun) au contact d'un ennemi ou après 4 s ; Irradiated 2 s. Butin de l'Acidsighter.
     /// </summary>
     public class PungentBomber : ModItem
@@ -752,7 +752,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
 
 namespace CalamityFandom.Content.Items.Weapons.Summon
 {
-    /// <summary>Wiki : Corrosive Eye Staff.txt — des yeux corrodés tournent autour du joueur et tirent des Acid Shots sur les ennemis proches.</summary>
+    /// <summary>Wiki: Corrosive Eye Staff.txt — des yeux corrodés tournent autour du joueur et tirent des Acid Shots sur les ennemis proches.</summary>
     public class CorrosiveEyeStaff : ModItem
     {
         public override void SetStaticDefaults()
@@ -793,7 +793,7 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
 namespace CalamityFandom.Content.Items.Weapons.Rogue
 {
     /// <summary>
-    /// Wiki : Razor Teeth.txt — dent soumise à la gravité qui perce deux fois et éclate en Acid Shots au contact (Irradiated
+    /// Wiki: Razor Teeth.txt — dent soumise à la gravité qui perce deux fois et éclate en Acid Shots au contact (Irradiated
     /// 3 s) ; frappe furtive : trois dents chercheuses qui se plantent dans les ennemis (Acid Venom 2 s). Butin de l'Acidsighter.
     /// [choix] Rareté verte (la page n'en donne pas) ; 2 Acid Shots par coup (50 %) ; dents plantées 2 s, un coup toutes les 20 images.
     /// </summary>

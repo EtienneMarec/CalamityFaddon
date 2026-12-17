@@ -1,4 +1,4 @@
-// Adapté de Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
+// Adapted from Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
 // SPDX-FileCopyrightText: Azafure, LLC
 // SPDX-FileCopyrightText: 2026 Etienne Marec (adaptation)
 // SPDX-License-Identifier: LicenseRef-Calamity
@@ -12,7 +12,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Ammo
 {
     /// <summary>
-    /// Wiki : Explosive Shotgun Shell.txt — munition réservée au Hydra (pile de 6), vendue par l'Arms Dealer quand le joueur
+    /// Wiki: Explosive Shotgun Shell.txt — munition réservée au Hydra (pile de 6), vendue par l'Arms Dealer quand le joueur
     /// a un Hydra dans son inventaire. [choix] Vendue en Full Fandom seulement : le Hydra de Calamity++ tire des balles.
     /// </summary>
     public class ExplosiveShells : ModItem

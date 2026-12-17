@@ -25,7 +25,7 @@ using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 namespace CalamityFandom.Content.NPCs.Goozma
 {
     /// <summary>
-    /// Wiki : Goozma.txt — appelé en jetant 10 Overloaded Sludge sur King Slime pendant une Slime Rain lancée par un Tar
+    /// Wiki: Goozma.txt — appelé en jetant 10 Overloaded Sludge sur King Slime pendant une Slime Rain lancée par un Tar
     /// Gar (sinon : version Unfulfilled, sans butin). Pre-Hardmode avant la Moon Lord, Godseeker Mode après. Phase 1 :
     /// invulnérable tant que vivent ses quatre vassaux, qui attaquent chacun leur tour dans un ordre au hasard ; lui reste
     /// au-dessus du joueur, lâche des mines de slime (explosion de 20 cases après 3 s) et crache des Goozma Blobs des deux

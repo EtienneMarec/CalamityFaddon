@@ -6,14 +6,14 @@ using Terraria.ModLoader;
 
 namespace CalamityFandom.Common.Elements
 {
-    /// <summary>Un projectile porte les éléments de l'arme qui l'a tiré (ou du projectile qui l'a créé).</summary>
+    /// <summary>A projectile carries the elements of the weapon that fired it (or of the projectile that created it).</summary>
     public class ElementGlobalProjectile : GlobalProjectile
     {
         public override bool InstancePerEntity => true;
 
         public Element[] Elements = Array.Empty<Element>();
 
-        // Bomb : « deals more damage the more enemies are hit at one time »
+        // Bomb: "deals more damage the more enemies are hit at one time"
         private uint bombTick;
         private int bombHits;
 
@@ -22,7 +22,7 @@ namespace CalamityFandom.Common.Elements
 
         public override void OnSpawn(Projectile projectile, IEntitySource source)
         {
-            // Projectile ennemi : éléments des attaques du PNJ qui le tire (ElementData.AttackElements)
+            // Enemy projectile: elements of the attacks of the NPC firing it (ElementData.AttackElements)
             if (projectile.hostile && source is EntitySource_Parent { Entity: NPC shooter })
             {
                 Elements = ElementData.AttackElements(shooter.type);
@@ -38,7 +38,7 @@ namespace CalamityFandom.Common.Elements
             };
         }
 
-        /// <summary>+10 % par ennemi déjà touché dans le même tick (explosions), jusqu'à x2.</summary>
+        /// <summary>+10% per enemy already hit in the same tick (explosions), up to x2.</summary>
         public float BombCrowdBonus()
         {
             if (bombTick != Main.GameUpdateCount)

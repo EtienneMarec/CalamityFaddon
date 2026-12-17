@@ -1,4 +1,4 @@
-// Adapté de Calamity Mod (épées courtes retirées en 2022), © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
+// Adapted from Calamity Mod (shortswords removed in 2022), © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
 // SPDX-FileCopyrightText: Azafure, LLC
 // SPDX-FileCopyrightText: 2026 Etienne Marec (adaptation)
 // SPDX-License-Identifier: LicenseRef-Calamity
@@ -12,7 +12,7 @@ using Terraria.ModLoader;
 
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
 {
-    /// <summary>Wiki : Caliburn.txt — l'ancienne Excalibur Shortsword de Calamity, renommée par le Fandom ; estoc qui scintille.</summary>
+    /// <summary>Wiki: Caliburn.txt — l'ancienne Excalibur Shortsword de Calamity, renommée par le Fandom ; estoc qui scintille.</summary>
     public class Caliburn : LegacyShortsword
     {
         protected override int Damage => 70;
@@ -24,7 +24,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
     }
 
     /// <summary>
-    /// Wiki : True Caliburn.txt — l'ancienne True Excalibur Shortsword : chaque estoc tire un rayon horizontal (gauche ou
+    /// Wiki: True Caliburn.txt — l'ancienne True Excalibur Shortsword : chaque estoc tire un rayon horizontal (gauche ou
     /// droite) qui perce deux fois.
     /// </summary>
     public class TrueCaliburn : LegacyShortsword
@@ -37,7 +37,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
         protected override int StabProjectile => ModContent.ProjectileType<TrueCaliburnProj>();
     }
 
-    /// <summary>Wiki : True Night_s Stabber.txt — chaque estoc tire un rayon horizontal de la nuit qui perce deux fois.</summary>
+    /// <summary>Wiki: True Night_s Stabber.txt — chaque estoc tire un rayon horizontal de la nuit qui perce deux fois.</summary>
     public class TrueNightsStabber : LegacyShortsword
     {
         protected override int Damage => 310;
@@ -48,7 +48,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
         protected override int StabProjectile => ModContent.ProjectileType<TrueNightsStabberProj>();
     }
 
-    /// <summary>Wiki : Terra Shiv.txt — chaque estoc tire une lame verte horizontale qui perce trois fois.</summary>
+    /// <summary>Wiki: Terra Shiv.txt — chaque estoc tire une lame verte horizontale qui perce trois fois.</summary>
     public class TerraShiv : LegacyShortsword
     {
         protected override int Damage => 140;

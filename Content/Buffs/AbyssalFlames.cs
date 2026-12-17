@@ -8,7 +8,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Buffs
 {
     /// <summary>
-    /// Wiki : Abyssal Flames.txt — distinct des Brimstone Flames : pas de régénération, -6 défense ; joueur : -8 PV/s et
+    /// Wiki: Abyssal Flames.txt — distinct des Brimstone Flames : pas de régénération, -6 défense ; joueur : -8 PV/s et
     /// particules rouges ; ennemi : -62,5 PV/s (78,5 s'il est Oiled), teinté de noir, crache des particules rouge sang.
     /// Infligé au joueur par Supreme Calamitas, ses frères, Sepulcher et les Soul Seekers (page ; durées de leurs infobox) :
     /// <see cref="AbyssalFlamesProjectile"/>.

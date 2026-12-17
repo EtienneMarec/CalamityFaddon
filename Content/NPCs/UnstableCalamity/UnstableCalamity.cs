@@ -19,7 +19,7 @@ using OgsculeItem = CalamityFandom.Content.Items.Weapons.Typeless.Ogscule;
 namespace CalamityFandom.Content.NPCs.UnstableCalamity
 {
     /// <summary>
-    /// Wiki : Unstable Calamity.txt — boss de survie d'après la Moon Lord, appelé par un clic droit sur l'Awakening : 44 PV,
+    /// Wiki: Unstable Calamity.txt — boss de survie d'après la Moon Lord, appelé par un clic droit sur l'Awakening : 44 PV,
     /// insensible à tout ; vaincu quand les joueurs ont survécu 3 minutes. Tout ce qui touche tue, à travers les frames
     /// d'invincibilité, la prévention de mort et le mode dieu. Phase 1 (immobile) : une Singularity au-dessus du joueur
     /// (demi-cercle de Death Lasers), 3 salves de Calamity Lasers en 8 directions, un cercle de Death Lasers. Phase 2 (1:30) :

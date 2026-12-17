@@ -12,7 +12,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.NPCs.YggdrasilEnt
 {
     /// <summary>
-    /// Wiki : Crackling.txt — appelé par le Yggdrasil Ent (trois sous 50 % de sa vie) : 99 999 PV, 0 défense, 90 dégâts,
+    /// Wiki: Crackling.txt — appelé par le Yggdrasil Ent (trois sous 50 % de sa vie) : 99 999 PV, 0 défense, 90 dégâts,
     /// Holy Flames 6 s, immunisé à Confused, Kami Flu, Holy Flames et Moon Burnt (Nightwither). Flotte vers le joueur et
     /// s'arrête quand le joueur regarde dans sa direction ; invincible tant que son Ent vit, il meurt peu après lui.
     /// [choix] 4 px/image à travers les blocs ; « regarde » = le joueur est tourné vers lui ; mort 1 s après l'Ent (ou

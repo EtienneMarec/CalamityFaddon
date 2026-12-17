@@ -9,7 +9,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Accessories.Lot1203
 {
     /// <summary>
-    /// Wiki : The Verboten One.txt — covering de Godseeker Mode (Revengeance) : « Provides all effects of its ingredients ».
+    /// Wiki: The Verboten One.txt — covering de Godseeker Mode (Revengeance) : « Provides all effects of its ingredients ».
     /// Les coverings de sa recette du wiki donnent tous leurs effets (et leur défense). Ne se porte pas avec l'Aegis Core.
     /// [choix] La longue liste de la page est prise comme le total de ses ingrédients : pas d'effets en plus (voir
     /// docs/decisions.md). Effets seulement en Revengeance (modèle de la page).

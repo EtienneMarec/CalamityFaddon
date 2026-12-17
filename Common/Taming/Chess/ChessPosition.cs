@@ -4,7 +4,7 @@ using System.Text;
 
 namespace CalamityFandom.Common.Taming.Chess
 {
-    /// <summary>Coup : cases de départ et d'arrivée (a1 = 0, h8 = 63), promotion éventuelle (type de pièce positif).</summary>
+    /// <summary>Move: from and to squares (a1 = 0, h8 = 63), optional promotion (positive piece type).</summary>
     public readonly record struct ChessMove(int From, int To, int Promotion = 0)
     {
         public string Uci => ChessPosition.SquareName(From) + ChessPosition.SquareName(To)
@@ -12,18 +12,18 @@ namespace CalamityFandom.Common.Taming.Chess
     }
 
     /// <summary>
-    /// Position d'échecs complète (roque, prise en passant, promotion) : sert aux problèmes du Holographic Chessboard
-    /// (Taming du Brain of Cthulhu et de XP-00 Hypnos) et à leur génération (tools/chess_puzzles). Sans dépendance à
-    /// Terraria. Pièces : 1 pion, 2 cavalier, 3 fou, 4 tour, 5 dame, 6 roi ; positives pour les Blancs.
+    /// Full chess position (castling, en passant, promotion): used by the Holographic Chessboard puzzles
+    /// (Taming of the Brain of Cthulhu and of XP-00 Hypnos) and to generate them (tools/chess_puzzles). No dependency on
+    /// Terraria. Pieces: 1 pawn, 2 knight, 3 bishop, 4 rook, 5 queen, 6 king; positive for White.
     /// </summary>
     public sealed class ChessPosition
     {
         public const int Pawn = 1, Knight = 2, Bishop = 3, Rook = 4, Queen = 5, King = 6;
 
         public readonly int[] Board = new int[64];
-        /// <summary>1 : aux Blancs de jouer, -1 : aux Noirs.</summary>
+        /// <summary>1: White to move, -1: Black to move.</summary>
         public int Side = 1;
-        /// <summary>Roques possibles : 1 K, 2 Q, 4 k, 8 q.</summary>
+        /// <summary>Castling rights: 1 K, 2 Q, 4 k, 8 q.</summary>
         public int Castling;
         public int EnPassant = -1;
 
@@ -114,10 +114,10 @@ namespace CalamityFandom.Common.Taming.Chess
 
         public int KingSquare(int side) => Array.IndexOf(Board, King * side);
 
-        /// <summary>La case est-elle attaquée par le camp <paramref name="by"/> ?</summary>
+        /// <summary>Is the square attacked by side <paramref name="by"/>?</summary>
         public bool Attacked(int sq, int by)
         {
-            // Pions : un pion blanc attaque vers le haut, donc il se trouve en dessous de la case
+            // Pawns: a white pawn attacks upwards, so it stands below the square
             foreach (int df in new[] { -1, 1 })
             {
                 int from = Offset(sq, df, -by);
@@ -269,7 +269,7 @@ namespace CalamityFandom.Common.Taming.Chess
                 moves.Add(new ChessMove(home, home - 2));
         }
 
-        /// <summary>Joue le coup (supposé pseudo-légal) sur une copie.</summary>
+        /// <summary>Plays the move (assumed pseudo-legal) on a copy.</summary>
         public ChessPosition Play(ChessMove m)
         {
             var p = Clone();
@@ -307,9 +307,9 @@ namespace CalamityFandom.Common.Taming.Chess
         }
 
         /// <summary>
-        /// Position qu'on peut atteindre dans une vraie partie sans promotion : un roi de chaque côté, non adjacents ; pas
-        /// plus de pièces qu'au départ (8 pions, 1 dame, 2 tours, 2 cavaliers, 2 fous, et ces deux fous sur des cases de
-        /// couleurs différentes) ; aucun pion sur la première ou la dernière rangée ; le camp qui ne joue pas n'est pas en échec.
+        /// Position reachable in a real game without promotion: one king per side, not adjacent; no more
+        /// pieces than at the start (8 pawns, 1 queen, 2 rooks, 2 knights, 2 bishops, and those two bishops on squares of
+        /// different colors); no pawn on the first or last rank; the side not to move is not in check.
         /// </summary>
         public bool IsPlausible(out string why)
         {
@@ -350,7 +350,7 @@ namespace CalamityFandom.Common.Taming.Chess
 
         public bool IsStalemate() => !InCheck(Side) && LegalMoves().Count == 0;
 
-        /// <summary>Coups qui matent tout de suite.</summary>
+        /// <summary>Moves that mate at once.</summary>
         public List<ChessMove> MatesInOne()
         {
             var result = new List<ChessMove>();
@@ -360,7 +360,7 @@ namespace CalamityFandom.Common.Taming.Chess
             return result;
         }
 
-        /// <summary>Le coup force-t-il le mat au coup suivant, quelle que soit la réponse ?</summary>
+        /// <summary>Does the move force mate on the next move, whatever the reply?</summary>
         public bool ForcesMateInTwo(ChessMove m)
         {
             var after = Play(m);
@@ -373,7 +373,7 @@ namespace CalamityFandom.Common.Taming.Chess
             return true;
         }
 
-        /// <summary>Coups clés d'un mat en deux (sans compter les mats immédiats).</summary>
+        /// <summary>Key moves of a mate in two (immediate mates not counted).</summary>
         public List<ChessMove> MatesInTwo()
         {
             var result = new List<ChessMove>();
@@ -383,7 +383,7 @@ namespace CalamityFandom.Common.Taming.Chess
             return result;
         }
 
-        /// <summary>Position vue de l'autre camp : couleurs échangées et échiquier retourné (même problème pour les Noirs).</summary>
+        /// <summary>Position seen from the other side: colors swapped and board flipped (same puzzle for Black).</summary>
         public ChessPosition ColorFlipped()
         {
             var p = new ChessPosition { Side = -Side };

@@ -8,7 +8,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Accessories
 {
     /// <summary>
-    /// Wiki : Plague Balloon.txt — ballon cosmétique inventé par le wiki, lâché par le Plaguebringer Goliath (WikiLoot) :
+    /// Wiki: Plague Balloon.txt — ballon cosmétique inventé par le wiki, lâché par le Plaguebringer Goliath (WikiLoot) :
     /// se porte dans n'importe quel emplacement de covering ; à la mort, il éclate en abeilles de la peste purement
     /// visuelles. Rareté 8, vente 2 or. [choix] Image portée = l'image de l'objet (le wiki n'en a pas d'autre) ; abeilles =
     /// abeilles vanilla teintées en vert, qui ne touchent rien (retour du 30/10 : la poussière seule ne se voyait pas).

@@ -1,4 +1,4 @@
-// Adapté de Calamity Mod (objets retirés en 2022), © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
+// Adapted from Calamity Mod (items removed in 2022), © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
 // SPDX-FileCopyrightText: Azafure, LLC
 // SPDX-FileCopyrightText: 2026 Etienne Marec (adaptation)
 // SPDX-License-Identifier: LicenseRef-Calamity
@@ -16,7 +16,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki : Trinity.txt — quatre traits de gemme (tous rubis, saphir ou améthyste) en petite gerbe, à 60 % des dégâts ;
+    /// Wiki: Trinity.txt — quatre traits de gemme (tous rubis, saphir ou améthyste) en petite gerbe, à 60 % des dégâts ;
     /// ils ne traversent ni les ennemis ni les blocs.
     /// </summary>
     public class Trinity : ModItem
@@ -62,7 +62,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
     }
 
     /// <summary>
-    /// Wiki : Fulguration Halberd.txt — épée au clic gauche, lance au clic droit (vrai corps à corps) ; Burning Blood 5 s.
+    /// Wiki: Fulguration Halberd.txt — épée au clic gauche, lance au clic droit (vrai corps à corps) ; Burning Blood 5 s.
     /// </summary>
     public class FulgurationHalberd : ModItem
     {
@@ -104,7 +104,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
     }
 
     /// <summary>
-    /// Wiki : Mariana.txt — un ennemi touché éclate en 4 ou 5 bulles (2 ou 3 dans l'ancien code) qui vont loin, rebondissent
+    /// Wiki: Mariana.txt — un ennemi touché éclate en 4 ou 5 bulles (2 ou 3 dans l'ancien code) qui vont loin, rebondissent
     /// sans fin sur les blocs, traversent deux ennemis et éclatent au troisième ou après environ 2 s (page).
     /// </summary>
     public class Mariana : ModItem
@@ -164,7 +164,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
     }
 
     /// <summary>
-    /// Wiki : Aquatic Dissolution.txt — trois lances aquatiques tombent du ciel au-dessus du curseur ; elles traversent les
+    /// Wiki: Aquatic Dissolution.txt — trois lances aquatiques tombent du ciel au-dessus du curseur ; elles traversent les
     /// blocs pendant une seconde, puis rebondissent deux fois et disparaissent à la troisième.
     /// </summary>
     public class AquaticDissolution : ModItem

@@ -19,7 +19,7 @@ using Dart = CalamityFandom.Content.Projectiles.WikiDarts.WikiDartProj;
 namespace CalamityFandom.Content.Items.Accessories
 {
     /// <summary>
-    /// Wiki : Fathomless Soul Artifact.txt — porté : +15 % de dégâts de plus chaque seconde, mais -20 PV max chaque seconde,
+    /// Wiki: Fathomless Soul Artifact.txt — porté : +15 % de dégâts de plus chaque seconde, mais -20 PV max chaque seconde,
     /// jusqu'à 1 PV max. [choix] Tout repart de zéro quand on l'enlève ou qu'on meurt.
     /// </summary>
     public class FathomlessSoulArtifact : WikiCovering
@@ -31,7 +31,7 @@ namespace CalamityFandom.Content.Items.Accessories
     }
 
     /// <summary>
-    /// Wiki : Mobilite Core.txt — une ruée d'environ 25 blocs qui inflige de gros dégâts (100). [choix] Coup de bouclier de
+    /// Wiki: Mobilite Core.txt — une ruée d'environ 25 blocs qui inflige de gros dégâts (100). [choix] Coup de bouclier de
     /// Calamity, vitesse 26.
     /// </summary>
     public class MobiliteCore : WikiCovering
@@ -47,7 +47,7 @@ namespace CalamityFandom.Content.Items.Accessories
     }
 
     /// <summary>
-    /// Wiki : Ravenous Soul Artifact.txt — +500 % d'aggro ; une ruée qui va vers l'ennemi le plus proche et rebondit dessus
+    /// Wiki: Ravenous Soul Artifact.txt — +500 % d'aggro ; une ruée qui va vers l'ennemi le plus proche et rebondit dessus
     /// (500 dégâts), au temps de recharge court ; pendant la ruée, les projectiles font 90 % de dégâts en moins.
     /// [choix] « +500 % » = +500 d'aggro (la Beetle armor donne +400 pour comparaison) ; la ruée vise l'ennemi le plus proche
     /// à l'horizontale, à moins de 40 blocs.
@@ -66,7 +66,7 @@ namespace CalamityFandom.Content.Items.Accessories
     }
 
     /// <summary>
-    /// Wiki : Night Cloak.txt — PV et mana max x3, immunité aux Holy Flames (et aux « Umbrus Fumes »), dégâts x2 ; si un
+    /// Wiki: Night Cloak.txt — PV et mana max x3, immunité aux Holy Flames (et aux « Umbrus Fumes »), dégâts x2 ; si un
     /// Élémentaire est en vie : Obstructed, dégâts x4 et toutes les attaques infligent Holy Flames 5 s.
     /// [choix] « Élémentaire » = un boss dont le nom contient « Elemental » ; « +200 % » = x3 (les PV), « double » et
     /// « quadruple » = +100 % et +300 % de dégâts. [technique] Umbrus Fumes n'existe pas encore dans ce mod.
@@ -80,7 +80,7 @@ namespace CalamityFandom.Content.Items.Accessories
     }
 
     /// <summary>
-    /// Wiki : Exotic Beacon.txt — porté : un Élémentaire Exo (500 dégâts d'invocation) qui alterne deux attaques près d'un
+    /// Wiki: Exotic Beacon.txt — porté : un Élémentaire Exo (500 dégâts d'invocation) qui alterne deux attaques près d'un
     /// ennemi : 3 cristaux Exo chercheurs qui se divisent au contact, et des coups de lianes en avançant ; Elemental Mix.
     /// [choix] Alternance toutes les 3 s ; cristaux toutes les 40 images, 3 éclats à 33 % ; lianes = l'élémentaire fonce et
     /// frappe au contact ; ne prend pas d'emplacement de sbire (comme les élémentaires des accessoires de Calamity).
@@ -108,7 +108,7 @@ namespace CalamityFandom.Content.Items.Accessories
     }
 
     /// <summary>
-    /// Wiki : Lunarspectre Tracers.txt — +12 défense, +5 de régénération, +12 % de vitesse, +32 % de vitesse de saut, course
+    /// Wiki: Lunarspectre Tracers.txt — +12 défense, +5 de régénération, +12 % de vitesse, +32 % de vitesse de saut, course
     /// jusqu'à ~22 blocs/s, +80 images de vol, saut automatique, pas de dégâts de chute ; en courant, une fée toutes les 2 s
     /// qui fonce sur l'ennemi le plus proche et explose (120, de la meilleure classe, sans critique) ; les attaques
     /// infligent Moon Burnt (Nightwither). [technique] « Les debuffs font 33 % de dégâts en plus et durent 50 % de plus » :
@@ -141,7 +141,7 @@ namespace CalamityFandom.Content.Items.Accessories
     }
 
     /// <summary>
-    /// Wiki : Dreamy Belt.txt — +15 % de dégâts de mêlée et de magie, +20 % de vraie mêlée, +35 % de PV et de mana max, +15
+    /// Wiki: Dreamy Belt.txt — +15 % de dégâts de mêlée et de magie, +20 % de vraie mêlée, +35 % de PV et de mana max, +15
     /// défense et pénétration d'armure, +0,1 de chance ; un papillon cauchemar toutes les 3 s, qui tourne autour du joueur et
     /// tire des balles chercheuses (150 dégâts magiques) ; touche « Butterfly Release » : tous les papillons foncent vers le
     /// curseur ; quand tous les papillons sont là, la vraie mêlée lance une onde en croissant (perce à l'infini, Moon Burnt

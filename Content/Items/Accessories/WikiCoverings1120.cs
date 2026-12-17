@@ -18,7 +18,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Accessories
 {
     /// <summary>
-    /// Wiki : Quantum Flahium Shock Device.txt — effets du Fungal Symbiote, du Warbanner of the Sun et du Yoyo Bag ; +40 %
+    /// Wiki: Quantum Flahium Shock Device.txt — effets du Fungal Symbiote, du Warbanner of the Sun et du Yoyo Bag ; +40 %
     /// de dégâts et de vitesse de mêlée, +35 % de dégâts de vraie mêlée, +15 % de critique de mêlée, +10 de pénétration
     /// d'armure ; les coups de mêlée infligent Flahmes (3 s) ; les coups de vraie mêlée lancent de la flah dans plusieurs
     /// directions. [choix] Le Warbanner de Calamity (Warbanner of the Righteous, que Calamity++ appelle Warbanner of the Sun) ;
@@ -46,7 +46,7 @@ namespace CalamityFandom.Content.Items.Accessories
     }
 
     /// <summary>
-    /// Wiki : Quantum Flahium Ejection Device.txt — effets des Dragon Scales et de l'Ethereal Extorter ; +50 % de dégâts et
+    /// Wiki: Quantum Flahium Ejection Device.txt — effets des Dragon Scales et de l'Ethereal Extorter ; +50 % de dégâts et
     /// +25 % de vitesse de spy, +15 % de critique de spy, +50 de furtivité max, furtivité 15 % plus rapide ; frappes furtives :
     /// toujours critiques, +50 de pénétration, +10 % de dégâts, la moitié de la furtivité seulement, et trois flares de
     /// flahium (300) qui tombent autour du tir ; les tirs de spy lâchent une flahblade (80, chercheuse) toutes les 0,5 s,
@@ -76,7 +76,7 @@ namespace CalamityFandom.Content.Items.Accessories
     }
 
     /// <summary>
-    /// Wiki : Zenith Arcanum.txt — +20 % de dégâts d'invocation et de défense, +15 % de vitesse de minage, +4 régénération,
+    /// Wiki: Zenith Arcanum.txt — +20 % de dégâts d'invocation et de défense, +15 % de vitesse de minage, +4 régénération,
     /// +8 sbires, plus de recul des sbires ; invoque les esprits du monde (élémentaires, gladiateurs, trio de Howl : Heart of
     /// the Elements, Gladiator's Locket et Howl's Heart de Calamity), dont la Rare Sand Elemental qui soigne ; les sbires
     /// infligent huit debuffs 3 s et font apparaître des membres squelettiques (660, Vulnerability Hex) au contact.

@@ -1,4 +1,4 @@
-// Adapté de Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
+// Adapted from Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
 // SPDX-FileCopyrightText: Azafure, LLC
 // SPDX-FileCopyrightText: 2026 Etienne Marec (adaptation)
 // SPDX-License-Identifier: LicenseRef-Calamity
@@ -17,7 +17,7 @@ using Terraria.ModLoader.Utilities;
 namespace CalamityFandom.Content.Legacy.NPCs.NormalNPCs
 {
     /// <summary>
-    /// Wiki : Cosmic Elemental.txt — ennemi rare des cavernes avant Hardmode qui se comporte comme un Granite Elemental
+    /// Wiki: Cosmic Elemental.txt — ennemi rare des cavernes avant Hardmode qui se comporte comme un Granite Elemental
     /// (traverse les murs, se roule en boule quand on le frappe en Expert) ; Confused 3 s au contact ; épées rares en butin
     /// (Bone Sword 4 %, Starfury 2 %, Enchanted Sword 1 %, Arkhalis 0,5 %).
     /// TODO : Cosmic Stone et Arcanoid Orb (pas encore dans le mod ; WikiLoot les ajoutera depuis l'infobox).

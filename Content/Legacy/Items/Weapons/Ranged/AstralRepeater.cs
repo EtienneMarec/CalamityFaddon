@@ -1,4 +1,4 @@
-// Adapté de Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
+// Adapted from Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
 // SPDX-FileCopyrightText: Azafure, LLC
 // SPDX-FileCopyrightText: 2026 Etienne Marec (adaptation)
 // SPDX-License-Identifier: LicenseRef-Calamity
@@ -9,7 +9,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Ranged
 {
     /// <summary>
-    /// Wiki : Astral Bow.txt — arc qui tire trois flèches à la suite (5 ticks chacune, rafale de 15). Classe AstralRepeater
+    /// Wiki: Astral Bow.txt — arc qui tire trois flèches à la suite (5 ticks chacune, rafale de 15). Classe AstralRepeater
     /// comme dans Calamity (ancien nom « Astral Repeater », Trivia). Retiré après 2.0.1.005. Valeurs du wiki : 99 dégâts,
     /// critique 29 % (4 + 25), rareté 9, vente 19 or. [technique] Les tirs à bout portant de Calamity n'existent plus.
     /// </summary>

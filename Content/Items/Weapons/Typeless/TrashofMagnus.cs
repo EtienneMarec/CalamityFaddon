@@ -9,7 +9,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Weapons.Typeless
 {
     /// <summary>
-    /// Wiki : Trash of Magnus.txt — arme sans classe inventée par le wiki (le « déchet » de l'Eye of Magnus), lâchée par le
+    /// Wiki: Trash of Magnus.txt — arme sans classe inventée par le wiki (le « déchet » de l'Eye of Magnus), lâchée par le
     /// Plaguebringer Goliath (WikiLoot) : rapides éclairs de peste qui infligent la Plague 8 s ; profite de tous les bonus
     /// de dégâts à la fois (AverageDamageClass de Calamity, comme l'Eye of Magnus) ; pas de modificateurs ; critique 0 %.
     /// Valeurs du wiki : 24 dégâts, recul 2, vélocité 12, use 20, rareté 8, vente 6 or.

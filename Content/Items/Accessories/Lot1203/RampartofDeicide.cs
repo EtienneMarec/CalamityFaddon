@@ -16,7 +16,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Accessories.Lot1203
 {
     /// <summary>
-    /// Wiki : Rampart of Deicide.txt — covering d'après Umbrus (Revengeance) : 25 défense, 10 % de réduction des dégâts,
+    /// Wiki: Rampart of Deicide.txt — covering d'après Umbrus (Revengeance) : 25 défense, 10 % de réduction des dégâts,
     /// immunité au recul, +0,5 s d'invincibilité ; à la fin d'une invincibilité, +50 % de réduction des dégâts 0,5 s (10 %
     /// de moins par coup d'affilée) ; touché : 3 à 5 Little Blood Demons qui tirent chacun 2 boules de feu (350) ; deux
     /// auras sanguines autour du curseur (-15 défense dans l'ovale, -40 dans le cercle) ; un démon suit le curseur et

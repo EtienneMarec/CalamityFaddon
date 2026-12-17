@@ -1,4 +1,4 @@
-// Adapté de Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
+// Adapted from Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
 // SPDX-FileCopyrightText: Azafure, LLC
 // SPDX-FileCopyrightText: 2026 Etienne Marec (adaptation)
 // SPDX-License-Identifier: LicenseRef-Calamity
@@ -14,7 +14,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Summon
 {
     /// <summary>
-    /// Wiki : Seabound Staff.txt — bâton d'invocation du Desert Scourge, retiré de Calamity (remplacé par le Brittle Star
+    /// Wiki: Seabound Staff.txt — bâton d'invocation du Desert Scourge, retiré de Calamity (remplacé par le Brittle Star
     /// Staff, dont il réutilise le sbire et le buff). Valeurs du wiki : use 34 (35 dans le vieux code), vente 40 argent.
     /// Lâché par le Desert Scourge (butin du wiki), éléments Water/Smash par le système d'éléments.
     /// </summary>

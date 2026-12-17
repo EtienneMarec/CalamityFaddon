@@ -9,7 +9,7 @@ using Terraria.ModLoader.IO;
 namespace CalamityFandom.Content.Biomes
 {
     /// <summary>
-    /// Wiki : Frozen Hell.txt — biome créé par la mort de The Wall of Bronze : un carré de 600 × 600 blocs autour du point de
+    /// Wiki: Frozen Hell.txt — biome créé par la mort de The Wall of Bronze : un carré de 600 × 600 blocs autour du point de
     /// sa mort, où les blocs de l'Underworld deviennent leurs équivalents gelés (Ash → Frozen Ash, Hellstone → Frozen
     /// Hellstone) et la lave de la fine glace ; la lave posée dans le biome devient de la glace temporaire. Compte comme un
     /// biome de glace et comme l'Underworld. Les blocs de la Brimstone Crag (et sa lave) ne sont pas touchés.

@@ -1,4 +1,4 @@
-// Adapté de Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
+// Adapted from Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
 // SPDX-FileCopyrightText: Azafure, LLC
 // SPDX-FileCopyrightText: 2026 Etienne Marec (adaptation)
 // SPDX-License-Identifier: LicenseRef-Calamity
@@ -12,7 +12,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Accessories
 {
     /// <summary>
-    /// Wiki : Gehenna.txt — covering de la Brimstone Elemental, retiré de Calamity : toutes les 10 secondes, deux boules de
+    /// Wiki: Gehenna.txt — covering de la Brimstone Elemental, retiré de Calamity : toutes les 10 secondes, deux boules de
     /// feu de soufre tombent du ciel vers le joueur et laissent une explosion persistante. Valeurs du wiki : Brimstone
     /// Flames 10 s (4 s dans le vieux code), rareté 5, vente 4 or 80 argent. Dégâts 54, mis à l'échelle de la meilleure
     /// classe du joueur (vieux code). Le compte à rebours passe dans un ModPlayer (il était sur l'objet).

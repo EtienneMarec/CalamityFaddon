@@ -16,7 +16,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.NPCs.DarkStatis
 {
     /// <summary>
-    /// Wiki : Dark Statis.txt — arrive 20 à 40 s après la troisième Panic Attack d'une même vie (Stamina Meter) : sort d'une
+    /// Wiki: Dark Statis.txt — arrive 20 à 40 s après la troisième Panic Attack d'une même vie (Stamina Meter) : sort d'une
     /// fissure du sol entouré d'un cercle de flammes de peste, flotte vers le joueur (vite de loin, presque à l'arrêt de
     /// près) ; si le joueur reste près de lui, il s'arrête, prévient d'un son et fonce en laissant des flammes de peste et
     /// en blessant les ennemis sur son chemin. On ne peut le blesser que le curseur posé sur lui ; sinon il arrête les

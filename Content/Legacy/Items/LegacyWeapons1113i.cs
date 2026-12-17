@@ -1,4 +1,4 @@
-// Adapté de Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
+// Adapted from Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
 // SPDX-FileCopyrightText: Azafure, LLC
 // SPDX-FileCopyrightText: 2026 Etienne Marec (adaptation)
 // SPDX-License-Identifier: LicenseRef-Calamity
@@ -17,7 +17,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Magic
 {
     /// <summary>
-    /// Wiki : Alpha Ray.txt — clic gauche : trois rayons de particules parallèles (80 % des dégâts, perçants) et des lasers
+    /// Wiki: Alpha Ray.txt — clic gauche : trois rayons de particules parallèles (80 % des dégâts, perçants) et des lasers
     /// (40 % des dégâts et du recul) ; clic droit : un rayon qui se sépare en deux comme la Genisis (166,25 %) et trois
     /// lasers. Tout traverse les blocs.
     /// </summary>

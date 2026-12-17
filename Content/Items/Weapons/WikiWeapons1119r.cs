@@ -15,7 +15,7 @@ using Terraria.ModLoader;
 
 namespace CalamityFandom.Content.Items.Weapons.Ranged
 {
-    /// <summary>Wiki : Coldetecht.txt — balles très rapides, dispersion de 10°, Evercold 5 s.</summary>
+    /// <summary>Wiki: Coldetecht.txt — balles très rapides, dispersion de 10°, Evercold 5 s.</summary>
     public class Coldetecht : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;
@@ -50,7 +50,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
         }
     }
 
-    /// <summary>Wiki : Gluehunter.txt — tire lentement des balles très rapides qui cherchent les ennemis ; Evercold 5 s.</summary>
+    /// <summary>Wiki: Gluehunter.txt — tire lentement des balles très rapides qui cherchent les ennemis ; Evercold 5 s.</summary>
     public class Gluehunter : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;
@@ -108,7 +108,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
     }
 
     /// <summary>
-    /// Wiki : Hyperhavoc.txt — lance-flammes : rayon de flammes abyssales et sacrées qui perce les ennemis et traverse 3 blocs ;
+    /// Wiki: Hyperhavoc.txt — lance-flammes : rayon de flammes abyssales et sacrées qui perce les ennemis et traverse 3 blocs ;
     /// Holy Flames et Abyssal Flames 4 s ; cadence fixe. Grande version du Microhavoc.
     /// </summary>
     public class Hyperhavoc : ModItem
@@ -144,7 +144,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
     }
 
     /// <summary>
-    /// Wiki : Coldant Firestarter.txt — lance-flammes de flammes bleu clair très rapide (Evercold 5 s), 90 % de ne pas utiliser
+    /// Wiki: Coldant Firestarter.txt — lance-flammes de flammes bleu clair très rapide (Evercold 5 s), 90 % de ne pas utiliser
     /// de gel ; clic droit maintenu : les flammes tournent autour du joueur et lui donnent de la défense.
     /// [choix] Défense +20 tant que des flammes tournent ; cercle de 80 px.
     /// </summary>
@@ -198,7 +198,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
     }
 
     /// <summary>
-    /// Wiki : Abysscent Derailer.txt — les roquettes deviennent des bombes très rapides qui explosent (ennemi ou mur) en 5 étoiles
+    /// Wiki: Abysscent Derailer.txt — les roquettes deviennent des bombes très rapides qui explosent (ennemi ou mur) en 5 étoiles
     /// à 4 branches lentement chercheuses (150 %, Evercold 5 s). Recette du wiki, butin de l'Esserwyrm.
     /// </summary>
     public class AbysscentDerailer : ModItem
@@ -235,7 +235,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
 namespace CalamityFandom.Content.Items.Weapons.Magic
 {
     /// <summary>
-    /// Wiki : Noctic Weaver.txt — toiles qui collent aux ennemis touchés, les ralentissent et font 50 % des dégâts chaque
+    /// Wiki: Noctic Weaver.txt — toiles qui collent aux ennemis touchés, les ralentissent et font 50 % des dégâts chaque
     /// seconde par toile collée ; Evercold 5 s. [choix] Toile collée 5 s.
     /// </summary>
     public class NocticWeaver : ModItem
@@ -267,7 +267,7 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
     }
 
     /// <summary>
-    /// Wiki : Waterfrosia.txt — une pluie tombe du ciel ; juste avant le sol, les gouttes repartent vers le haut et
+    /// Wiki: Waterfrosia.txt — une pluie tombe du ciel ; juste avant le sol, les gouttes repartent vers le haut et
     /// disparaissent au plafond ; Evercold 5 s. [choix] 2 gouttes par utilisation au-dessus du curseur.
     /// </summary>
     public class Waterfrosia : ModItem
@@ -301,7 +301,7 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
     }
 
     /// <summary>
-    /// Wiki : Nocturnal Odyssey.txt — 5 orbes tournent autour de l'ennemi ; un orbe explose chaque seconde et le cercle
+    /// Wiki: Nocturnal Odyssey.txt — 5 orbes tournent autour de l'ennemi ; un orbe explose chaque seconde et le cercle
     /// rétrécit ; si l'ennemi est plus gros que le cercle, tous explosent d'un coup à 50 %. [choix] Cercle de 160 px.
     /// </summary>
     public class NocturnalOdyssey : ModItem
@@ -342,7 +342,7 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
 
 namespace CalamityFandom.Content.Items.Accessories
 {
-    /// <summary>Wiki : Silva Module.txt — 15 défense, +20 % de dégâts, +20 % de réduction des dégâts.</summary>
+    /// <summary>Wiki: Silva Module.txt — 15 défense, +20 % de dégâts, +20 % de réduction des dégâts.</summary>
     public class SilvaModule : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;

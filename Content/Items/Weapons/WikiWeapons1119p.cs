@@ -14,7 +14,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Weapons.Ranged
 {
     /// <summary>
-    /// Wiki : Microhavoc.txt — lance-flammes : rayon de Brimstone Flames (4 s) qui perce les ennemis et traverse 2 blocs ;
+    /// Wiki: Microhavoc.txt — lance-flammes : rayon de Brimstone Flames (4 s) qui perce les ennemis et traverse 2 blocs ;
     /// la cadence ne dépend pas des modificateurs. Amélioration du Spark Spreader. [choix] Utilise du gel comme les
     /// lance-flammes de Terraria.
     /// </summary>
@@ -50,7 +50,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
             type = ModContent.ProjectileType<BrimstoneBeam>();
     }
 
-    /// <summary>Wiki : Frightshooter.txt — salves de 3 fléchettes très rapides qui infligent Brimstone Flames (3 s).</summary>
+    /// <summary>Wiki: Frightshooter.txt — salves de 3 fléchettes très rapides qui infligent Brimstone Flames (3 s).</summary>
     public class Frightshooter : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;
@@ -102,7 +102,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
     }
 
     /// <summary>
-    /// Wiki : Crystallic Coin Gun.txt — tire des pièces qui explosent en éclats de cristal (20 dégâts chacun, toujours) ;
+    /// Wiki: Crystallic Coin Gun.txt — tire des pièces qui explosent en éclats de cristal (20 dégâts chacun, toujours) ;
     /// table de la page : cuivre 40 / explosion 10 / 0 éclat, argent 60 / 15 / 2, or 100 / 25 / 5, platine 200 / 50 / 10 ;
     /// Frostburn 5 s (argent), 10 s (or, platine).
     /// </summary>
@@ -175,7 +175,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
 namespace CalamityFandom.Content.Items.Accessories
 {
     /// <summary>
-    /// Wiki : Landscapist Mobilite Fragment.txt — ruée de 25 blocs qui sème des feuilles (Plague 1 s), seulement en touchant un
+    /// Wiki: Landscapist Mobilite Fragment.txt — ruée de 25 blocs qui sème des feuilles (Plague 1 s), seulement en touchant un
     /// bloc et hors des liquides. [choix] Double appui gauche/droite ; 1 s d'attente ; 6 feuilles à 30 dégâts.
     /// </summary>
     public class LandscapistMobiliteFragment : ModItem
@@ -194,7 +194,7 @@ namespace CalamityFandom.Content.Items.Accessories
     }
 
     /// <summary>
-    /// Wiki : Seascapist Mobilite Fragment.txt — ruée de 25 blocs qui crée des vagues (Suffocation 2 s), seulement entièrement
+    /// Wiki: Seascapist Mobilite Fragment.txt — ruée de 25 blocs qui crée des vagues (Suffocation 2 s), seulement entièrement
     /// sous l'eau. [choix] Comme la Landscapist.
     /// </summary>
     public class SeascapistMobiliteFragment : ModItem
@@ -254,7 +254,7 @@ namespace CalamityFandom.Content.Items.Accessories
     }
 
     /// <summary>
-    /// Wiki : Shatterspectre Tracers.txt — 10 défense, +2 PV/s, +10 % de vitesse, course très rapide (30 mph), toutes les
+    /// Wiki: Shatterspectre Tracers.txt — 10 défense, +2 PV/s, +10 % de vitesse, course très rapide (30 mph), toutes les
     /// attaques infligent Crush Depth, une fée tire des pétales chercheurs. Amélioration des Fairy Boots et des Hellfire
     /// Treads. [choix] Crush Depth 2 s ; fée : 25 dégâts toutes les 40 images. « Water and ice debuffs are stronger » n'est
     /// pas fait (pas de règle commune pour ces debuffs).

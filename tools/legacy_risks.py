@@ -4,7 +4,7 @@ Le code porté a fonctionné dans sa version d'origine ; ce qui peut casser, ce 
 réutilise telles quelles (projectiles, buffs, PNJ, poussières, classes de base) : si Calamity les a refaites depuis la
 version d'où vient le portage, le comportement n'est plus celui d'origine (cas de l'Effluvium Bow et de la Mist Arrow).
 
-Pour chaque objet porté (classe avec « /// Wiki : » dans un fichier qui a l'en-tête « Adapté de Calamity ») : classes de
+Pour chaque objet porté (classe avec « /// Wiki: » dans un fichier qui a l'en-tête « Adapted from Calamity ») : classes de
 Calamity atteintes depuis l'objet (en suivant nos propres classes), puis lignes changées dans leur fichier entre la
 version d'origine (commit de l'en-tête, sinon 2.0.1.005) et 2.2.2, sans le bruit (textes, using, commentaires).
 
@@ -33,9 +33,9 @@ IGNORED = {"CalamityUtils", "CalamityPlayer", "CalamityGlobalNPC", "CalamityGlob
            "CommonCalamitySounds", "CalamitySounds", "ModdedRarity"}
 NOISE = re.compile(r"^\s*(//|///|using |\[|$|[{}();]+$|.*(SetDefault|DisplayName|Tooltip|SacrificeTotal|ResearchUnlockCount"
                    r"|LocalizationCategory|Language\.GetText))")
-HEADER = re.compile(r"^// Adapté de Calamity Mod(.*)$", re.M)
+HEADER = re.compile(r"^// Adapted from Calamity Mod(.*)$", re.M)
 HASH = re.compile(r"\b([0-9a-f]{10,40})\b")
-WIKI = re.compile(r"///.*Wiki : ([^.\n]+)\.txt")
+WIKI = re.compile(r"///.*Wiki\s*: ([^.\n]+)\.txt")
 IDENT = re.compile(r"(?<![.\w])[A-Z]\w+\b")  # pas après un point : DustID.Blood n'est pas la classe Blood
 STRIP = re.compile(r'//[^\n]*|/\*.*?\*/|@?"(?:\\.|[^"\\])*"', re.S)  # commentaires et chaînes
 

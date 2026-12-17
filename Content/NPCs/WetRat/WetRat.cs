@@ -14,7 +14,7 @@ using Terraria.Utilities;
 namespace CalamityFandom.Content.NPCs.WetRat
 {
     /// <summary>
-    /// Wiki : Wet Rat.txt — PNJ vendeur de Hardmode (30 000 PV, 5 de défense) toujours nommé Wednesday : se trouve dans la 4e
+    /// Wiki: Wet Rat.txt — PNJ vendeur de Hardmode (30 000 PV, 5 de défense) toujours nommé Wednesday : se trouve dans la 4e
     /// couche de l'Abyss après The Forbidden Lantern, puis s'installe dans une maison libre ; se défend avec The Watered Pew
     /// Pew ; ne prend aucun dégât dans l'Abyss. Boutique : The Watered Pew Pew (« {{value|0|0|0|0|1}} » = 1 cuivre, comme le
     /// Keelhaul d'Arc). Répliques de la page (« rat noises »).

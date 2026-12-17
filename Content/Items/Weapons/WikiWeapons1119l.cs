@@ -13,7 +13,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Accessories
 {
     /// <summary>
-    /// Wiki : Yggdrasil Core.txt — 10 défense et une aura de flammes sacrées autour du joueur (Holy Flames 2 s). Butin de
+    /// Wiki: Yggdrasil Core.txt — 10 défense et une aura de flammes sacrées autour du joueur (Holy Flames 2 s). Butin de
     /// l'Yggdrasil Ent. [choix] Aura de 12 blocs de rayon, vérifiée toutes les 30 images.
     /// </summary>
     public class YggdrasilCore : ModItem
@@ -47,7 +47,7 @@ namespace CalamityFandom.Content.Items.Accessories
     }
 
     /// <summary>
-    /// Wiki : Babil Destruction Core.txt — après chaque coup reçu, pendant 5 s : +100 % de vitesse de minage, +20 % de vitesse
+    /// Wiki: Babil Destruction Core.txt — après chaque coup reçu, pendant 5 s : +100 % de vitesse de minage, +20 % de vitesse
     /// de déplacement, -20 % de réduction des dégâts. Butin des Floating Biomasses.
     /// </summary>
     public class BabilDestructionCore : ModItem
@@ -99,7 +99,7 @@ namespace CalamityFandom.Content.Items.Accessories
 namespace CalamityFandom.Content.Items.Weapons.Rogue
 {
     /// <summary>
-    /// Wiki : Spear of Liberty.txt — trois lances : celle du milieu comme la Cursed Spear, les deux autres très chercheuses ;
+    /// Wiki: Spear of Liberty.txt — trois lances : celle du milieu comme la Cursed Spear, les deux autres très chercheuses ;
     /// chacune perce une fois (Cursed Inferno 2 s) ; frappe furtive : les trois cherchent, traversent les blocs et percent deux
     /// fois de plus. Recette du wiki, butin rare des ennemis de la Corruption (1,4 %) et de la Diviner Valkyrie.
     /// </summary>

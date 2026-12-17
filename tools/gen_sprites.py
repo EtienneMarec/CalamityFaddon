@@ -239,7 +239,7 @@ def main():
             save_icon(icon, OUT_ALL if status == "renamed" else OUT_FULL, cls, frames, source, static, food)
             written[status].append((page["title"], cls))
 
-    # Objets de ce mod : classe portant « /// Wiki : <page> », image à côté de son fichier
+    # Objets de ce mod : classe portant « /// Wiki: <page> », image à côté de son fichier
     written["ours"] = []
     for page in sorted(index.values(), key=lambda p: p["title"]):
         impl = page.get("implemented") or ""
@@ -249,7 +249,7 @@ def main():
         if not impl.startswith("Content/") or not impl.endswith(".cs") or not page.get("infobox", "").startswith("item"):
             continue
         source = open(os.path.join(ROOT, impl), encoding="utf-8-sig", errors="replace").read()
-        m = re.search(r"Wiki : " + re.escape(page["file"]) + r".*?\bclass (\w+)", source, re.S)
+        m = re.search(r"Wiki\s*: " + re.escape(page["file"]) + r".*?\bclass (\w+)", source, re.S)
         if not m:
             continue
         cls = m.group(1)

@@ -17,7 +17,7 @@ using Terraria.ModLoader.IO;
 namespace CalamityFandom.Content.Items.Placeables
 {
     /// <summary>
-    /// Wiki : Greedy Chest.txt — piège post-Moon Lord vendu par le Snowman : clic droit sur un coffre avec l'objet en main
+    /// Wiki: Greedy Chest.txt — piège post-Moon Lord vendu par le Snowman : clic droit sur un coffre avec l'objet en main
     /// pour l'y poser. À la prochaine ouverture, un Greedy Mimic mord le joueur, qui perd 25 % de ses pièces, mises dans le
     /// coffre. On l'enlève avec les Wire Cutters ; le coffre ne s'ouvre pas tant que le mimic est là. Rareté 15, 20 or.
     /// [choix] Le piège reste jusqu'aux Wire Cutters : chaque ouverture fait mordre le mimic (« il revient souvent ») et

@@ -12,14 +12,14 @@ using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 namespace CalamityFandom.Common.Systems
 {
     /// <summary>
-    /// Wiki : Steam Geyser.txt — les Steam Geysers de Calamity (Sulphurous Sea) « shoot steam upwards when directly below a
-    /// player » : la vapeur ne sort plus à intervalles réguliers mais quand un joueur est juste au-dessus ; elle fait
-    /// {{dv|30|48}} dégâts, inflige Poisoned 2 s (3 s chez Calamity) et « will launch the player upwards ».
-    /// [choix, à valider] Les deux modes ; « juste au-dessus » : le joueur dans la largeur du geyser (2 blocs, plus un de
-    /// chaque côté), jusqu'à 20 blocs plus haut, sans bloc entre les deux ; jet comme celui de Calamity (une bouffée sur
-    /// trois ticks), pas pendant un boss (comme Calamity) ; propulsion : vitesse verticale de 12 vers le haut.
-    /// [technique] Calamity crée ses bouffées dans NearbyEffects avec une source WorldEvent sans contexte : elles sont
-    /// supprimées à leur création, et les nôtres portent le contexte « WikiSteamGeyser ».
+    /// Wiki: Steam Geyser.txt — Calamity's Steam Geysers (Sulphurous Sea) "shoot steam upwards when directly below a
+    /// player": the steam no longer comes out at regular intervals but when a player is right above; it deals
+    /// {{dv|30|48}} damage, inflicts Poisoned for 2 s (3 s in Calamity) and "will launch the player upwards".
+    /// [choix, to be validated] Both modes; "right above": the player within the geyser's width (2 blocks, plus one on
+    /// each side), up to 20 blocks higher, with no block in between; jet like Calamity's (one puff every
+    /// three ticks), not during a boss (like Calamity); launch: vertical speed of 12 upwards.
+    /// [technique] Calamity creates its puffs in NearbyEffects with a WorldEvent source without context: they are
+    /// removed on creation, and ours carry the "WikiSteamGeyser" context.
     /// </summary>
     public class SteamGeyserWiki : GlobalTile
     {
@@ -39,7 +39,7 @@ namespace CalamityFandom.Common.Systems
             Player player = Main.LocalPlayer;
             if (!player.active || player.dead)
                 return;
-            // Même point de sortie que Calamity
+            // Same exit point as Calamity
             Vector2 spawn = new(i * 16f + 24f, j * 16f - 4f);
             bool above = player.Bottom.Y <= j * 16f && player.Bottom.Y >= j * 16f - 20 * 16f
                 && player.Right.X >= i * 16f - 16f && player.Left.X <= i * 16f + 48f;
@@ -58,14 +58,14 @@ namespace CalamityFandom.Common.Systems
 
         public override void OnSpawn(Projectile projectile, IEntitySource source)
         {
-            // Bouffées périodiques de Calamity : remplacées par celles de SteamGeyserWiki
+            // Calamity's periodic puffs: replaced by those of SteamGeyserWiki
             if (source is EntitySource_WorldEvent { Context: null })
                 projectile.active = false;
         }
 
         public override void OnHitPlayer(Projectile projectile, Player target, Player.HurtInfo info)
         {
-            // Calamity vient de mettre Poisoned 3 s : 2 s d'après la page
+            // Calamity just applied Poisoned for 3 s: 2 s according to the page
             int b = target.FindBuffIndex(BuffID.Poisoned);
             if (b >= 0 && target.buffTime[b] == 180)
                 target.buffTime[b] = 120;

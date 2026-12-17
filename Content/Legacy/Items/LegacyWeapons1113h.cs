@@ -1,4 +1,4 @@
-// Adapté de Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
+// Adapted from Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
 // SPDX-FileCopyrightText: Azafure, LLC
 // SPDX-FileCopyrightText: 2026 Etienne Marec (adaptation)
 // SPDX-License-Identifier: LicenseRef-Calamity
@@ -23,7 +23,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Rogue
 {
     /// <summary>
-    /// Wiki : Acidic Rain Barrel.txt — tonneau qui roule en traversant les ennemis et éclate contre un mur en éclats
+    /// Wiki: Acidic Rain Barrel.txt — tonneau qui roule en traversant les ennemis et éclate contre un mur en éclats
     /// (Irradiated 3 s) et gouttes acides (Irradiated 3-5 s, Poisoned 1-3 s une fois sur deux, Sulphuric Poisoning 1-2 s une
     /// fois sur huit) ; frappe furtive : rebondit jusqu'à trois fois et lâche davantage.
     /// </summary>
@@ -65,7 +65,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Rogue
     }
 
     /// <summary>
-    /// Wiki : Nychthemeron.txt — boule qui ignore la gravité et ralentit (10 au plus, selon la pile) ; chacune fait tourner
+    /// Wiki: Nychthemeron.txt — boule qui ignore la gravité et ralentit (10 au plus, selon la pile) ; chacune fait tourner
     /// une orbe de lumière et une de ténèbres autour du joueur, qui foncent sur les ennemis quand la boule casse (4 ennemis,
     /// un bloc, rappel ou arrêt) ; frappe furtive : toutes les boules d'un coup ; clic droit : rappelle les boules.
     /// </summary>

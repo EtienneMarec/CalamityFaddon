@@ -23,7 +23,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Lot1201b
 {
     /// <summary>
-    /// Wiki : Plague Station.txt — invoque un trône volant (comme l'UFO du Cosmic Car Key) : 51 mph horizontalement et
+    /// Wiki: Plague Station.txt — invoque un trône volant (comme l'UFO du Cosmic Car Key) : 51 mph horizontalement et
     /// verticalement, accélération quasi immédiate ; « Exo Chair Speed Up » maintenue : × 1,5, « Exo Chair Slow Down » : × 0,75 ;
     /// traverse les liquides et les toiles d'araignée. Lâché par The Plaguebringer Goliath (WikiLoot).
     /// [technique] « Slow Down » : la touche de Calamity ; « Speed Up » : touche de ce mod (Calamity n'en a pas).
@@ -144,7 +144,7 @@ namespace CalamityFandom.Content.Items.Lot1201b
     }
 
     /// <summary>
-    /// Wiki : Regeterrence.txt — covering de Revengeance : double la vie, dont la moitié devient des cartouches d'âme ; un coup
+    /// Wiki: Regeterrence.txt — covering de Revengeance : double la vie, dont la moitié devient des cartouches d'âme ; un coup
     /// reçu ouvre une cartouche (dégâts réduits, boules de feu sanglantes) ; la touche « Destroy » en écrase une (boules plus
     /// fortes, plus de furtivité) ; 20 s pour réparer une cartouche écrasée. Boules : Abyssal Flames et Vulnerability Hex 5 s.
     /// Lâché par le Hemogoblin Shark et la Blood Eel (20 % en Revengeance, TODO : absents).
@@ -302,7 +302,7 @@ namespace CalamityFandom.Content.Items.Lot1201b
     }
 
     /// <summary>
-    /// Wiki : Deck of Souls.txt — talismans rapides sans gravité qui se collent aux ennemis (3 au plus par ennemi) et lâchent
+    /// Wiki: Deck of Souls.txt — talismans rapides sans gravité qui se collent aux ennemis (3 au plus par ennemi) et lâchent
     /// des âmes qui cherchent (50 % des dégâts de base). Frappe furtive : talisman à 80 %, plus d'âmes une fois collé
     /// (40 % chacune), et des âmes qui restent sur son trajet (80 %). [choix] Une âme toutes les 40 images pendant 6 s (deux
     /// en frappe furtive) ; une âme de trajet toutes les 6 images. Image de l'objet : celle du talisman (le wiki n'a pas
@@ -441,7 +441,7 @@ namespace CalamityFandom.Content.Items.Lot1201b
     }
 
     /// <summary>
-    /// Wiki : Skyalcon Spallation.txt — sbire : un drone qui tire des lasers (Miracle Blight). Amélioration du Calamari's Lament
+    /// Wiki: Skyalcon Spallation.txt — sbire : un drone qui tire des lasers (Miracle Blight). Amélioration du Calamari's Lament
     /// et dernière du Squirrel Baron Staff. [choix] La page n'a pas d'infobox : 420 dégâts, 10 de mana, rareté 15, 30 or à la
     /// vente, une place ; un laser toutes les 20 images, Miracle Blight 3 s.
     /// </summary>

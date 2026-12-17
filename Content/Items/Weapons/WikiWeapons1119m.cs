@@ -59,7 +59,7 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
         }
     }
 
-    /// <summary>Wiki : Fracture Staff.txt — un Fractal Crawler qui saute sur les ennemis et fait tomber des cristaux (20 %) à chaque coup.</summary>
+    /// <summary>Wiki: Fracture Staff.txt — un Fractal Crawler qui saute sur les ennemis et fait tomber des cristaux (20 %) à chaque coup.</summary>
     public class FractureStaff : WikiMinionStaff
     {
         protected override int Damage => 43;
@@ -72,7 +72,7 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
     }
 
     /// <summary>
-    /// Wiki : Holy Mackerel Staff.txt — un Holy Mackerel qui fonce sur les ennemis et les frappe vite (Holy Flames) ; une
+    /// Wiki: Holy Mackerel Staff.txt — un Holy Mackerel qui fonce sur les ennemis et les frappe vite (Holy Flames) ; une
     /// demi-place de sbire. Amélioration du Herring Staff. [choix] Holy Flames 2 s ; ne vise pas hors de l'écran (page).
     /// </summary>
     public class HolyMackerelStaff : WikiMinionStaff
@@ -87,7 +87,7 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
     }
 
     /// <summary>
-    /// Wiki : Infernum Kris.txt — un humain déchu armé de couteaux, surtout immobile, qui lance vite des couteaux ; si sa cible
+    /// Wiki: Infernum Kris.txt — un humain déchu armé de couteaux, surtout immobile, qui lance vite des couteaux ; si sa cible
     /// s'éloigne trop, il se téléporte au-dessus d'elle et frappe vers le bas en lâchant 8 couteaux en cercle ; 2 places de
     /// sbire, un seul à la fois. [choix] Couteau toutes les 12 images à 600 px ; téléportation au-delà de 600 px.
     /// </summary>
@@ -107,7 +107,7 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
 namespace CalamityFandom.Content.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki : The First Fracturer.txt — épée courte qui se répète, tire des rayons bleu clair ; un rayon qui touche fait venir
+    /// Wiki: The First Fracturer.txt — épée courte qui se répète, tire des rayons bleu clair ; un rayon qui touche fait venir
     /// 3 à 5 rayons de plus de hors de l'écran sur l'ennemi. [technique] Estoc à l'ancienne (Thrust).
     /// </summary>
     public class TheFirstFracturer : ModItem

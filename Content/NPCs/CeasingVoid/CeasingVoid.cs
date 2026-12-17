@@ -15,7 +15,7 @@ using Terraria.ModLoader.IO;
 namespace CalamityFandom.Content.NPCs.CeasingVoid
 {
     /// <summary>
-    /// Wiki : Ceasing Void.txt — boss d'après la Moon Lord, appelé par le Kos Fragment dans le Donjon : roule vers le joueur
+    /// Wiki: Ceasing Void.txt — boss d'après la Moon Lord, appelé par le Kos Fragment dans le Donjon : roule vers le joueur
     /// en accélérant jusqu'à percuter un mur, et saute pour atteindre sa hauteur. 123 648 PV, 10 défense, 80 % de réduction
     /// des dégâts, 1 dégât de contact (Distorted 1 s). Butin de la page (WikiLoot).
     /// [choix] Accélération 0,15 par image jusqu'à 24 ; un choc contre un mur à plus de 10 de vitesse arrête la course ;

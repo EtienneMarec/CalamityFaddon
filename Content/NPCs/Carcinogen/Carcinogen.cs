@@ -20,7 +20,7 @@ using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 namespace CalamityFandom.Content.NPCs.Carcinogen
 {
     /// <summary>
-    /// Wiki : Carcinogen.txt — boss Hardmode des Cavernes (route élémentaire). Tout le combat sous Blackout, sans vol et avec
+    /// Wiki: Carcinogen.txt — boss Hardmode des Cavernes (route élémentaire). Tout le combat sous Blackout, sans vol et avec
     /// des armes un peu plus lentes. 1) le cœur se cache, souffle de la fumée et se repère au sifflement et à la lueur des
     /// cigarettes ; 2 s après avoir été touché, il s'enfonce dans le sol et réapparaît ailleurs ; 2) il appelle aussi des
     /// Possessed Armors, Wraiths et Ghosts ; 3) l'écran devient gris et ondule : 2 minutes pour le vaincre, sinon le joueur

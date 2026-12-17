@@ -12,7 +12,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki : Gravitonomy Pike.txt — lance « Exo » : chaque coup tire un rayon (« exo pike beam ») qui traverse les murs et
+    /// Wiki: Gravitonomy Pike.txt — lance « Exo » : chaque coup tire un rayon (« exo pike beam ») qui traverse les murs et
     /// cherche un peu les ennemis ; près d'un ennemi ou en le touchant, il se divise en rayons qui cherchent les ennemis
     /// proches. Frapper avec la lance attire les ennemis proches. Lance et rayons ignorent l'invulnérabilité des PNJ et
     /// infligent Exo Freeze 0,5 s, Holy Flames 2 s, Frostburn 2,5 s et On Fire! 3 s. Valeurs de l'infobox.

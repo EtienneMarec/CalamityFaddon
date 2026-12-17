@@ -1,4 +1,4 @@
-// Adapté de Calamity Mod (objets retirés avant 2.0.1.005), © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
+// Adapted from Calamity Mod (items removed before 2.0.1.005), © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
 // SPDX-FileCopyrightText: Azafure, LLC
 // SPDX-FileCopyrightText: 2026 Etienne Marec (adaptation)
 // SPDX-License-Identifier: LicenseRef-Calamity
@@ -25,7 +25,7 @@ using Terraria.ModLoader.IO;
 namespace CalamityFandom.Content.Legacy.NPCs.TownNPCs
 {
     /// <summary>
-    /// Wiki : Drunk Princess.txt — ancien PNJ de Calamity (20 000 PV, 15 de défense). Arrive en Hardmode quand un joueur
+    /// Wiki: Drunk Princess.txt — ancien PNJ de Calamity (20 000 PV, 15 de défense). Arrive en Hardmode quand un joueur
     /// porte de la Fluorescent Vodka (puis revient toujours, comme dans Calamity). Boutique de la page (alcools selon la
     /// progression, Heartreach / Lifeforce / Love Potion). Bouton « Death Count » (nombre de morts du joueur).
     /// [choix] Nom (Cirrus) et répliques du code d'origine de Calamity : la page est vandalisée (propos haineux,

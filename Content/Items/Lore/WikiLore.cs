@@ -26,16 +26,16 @@ namespace CalamityFandom.Content.Items.Lore
         }
     }
 
-    /// <summary>Wiki : The Inventors.txt — lore des Inventors (page Lore items).</summary>
+    /// <summary>Wiki: The Inventors.txt — lore des Inventors (page Lore items).</summary>
     public class LoreInventors : WikiLore { protected override int Rarity => ItemRarityID.Blue; }
 
-    /// <summary>Wiki : Wulfrum Excavator.txt — lore du Wulfrum Excavator.</summary>
+    /// <summary>Wiki: Wulfrum Excavator.txt — lore du Wulfrum Excavator.</summary>
     public class LoreWulfrumExcavator : WikiLore { protected override int Rarity => ItemRarityID.Blue; }
 
-    /// <summary>Wiki : Destroyer of Sanity.txt — lore du Destroyer of Sanity.</summary>
+    /// <summary>Wiki: Destroyer of Sanity.txt — lore du Destroyer of Sanity.</summary>
     public class LoreDestroyerofSanity : WikiLore { protected override int Rarity => ItemRarityID.LightRed; }
 
-    /// <summary>Wiki : The Forbidden Lantern.txt — lore de The Forbidden Lantern.</summary>
+    /// <summary>Wiki: The Forbidden Lantern.txt — lore de The Forbidden Lantern.</summary>
     public class LoreForbiddenLantern : WikiLore { protected override int Rarity => ItemRarityID.Pink; }
 
     /// <summary>Lore de Pandora, the Hypnotized Witch.</summary>

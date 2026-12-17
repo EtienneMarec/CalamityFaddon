@@ -7,7 +7,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Weapons.Ranged
 {
     /// <summary>
-    /// Wiki : Reemergence.txt — arbalète à répétition inventée par le wiki, lâchée par le Plaguebringer Goliath (WikiLoot) :
+    /// Wiki: Reemergence.txt — arbalète à répétition inventée par le wiki, lâchée par le Plaguebringer Goliath (WikiLoot) :
     /// les flèches en bois deviennent des flèches de peste qui éclatent en abeilles (PlagueArrow de Calamity, celle de la
     /// Malevolence : explosion de peste + abeilles). Valeurs du wiki : 48 dégâts, recul 3, vélocité 18, use 12, rareté 8,
     /// vente 16 or.

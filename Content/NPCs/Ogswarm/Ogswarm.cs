@@ -19,7 +19,7 @@ using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 namespace CalamityFandom.Content.NPCs.Ogswarm
 {
     /// <summary>
-    /// Wiki : Ogswarm.txt — événement : des Ogscules apparaissent en masse. Paliers : le 1er après une Blood Moon, le 2e
+    /// Wiki: Ogswarm.txt — événement : des Ogscules apparaissent en masse. Paliers : le 1er après une Blood Moon, le 2e
     /// après la Pandemic Panic, le 3e après Providence. Chances : 1 sur 3 par jour pour la première invasion d'un palier,
     /// puis 1 sur 30 par jour tant que le palier suivant n'est pas débloqué. Message de la page (« The Gogscules are in
     /// full bloom! »). Ennemis : ceux de la page qui existent (Burrowers, Darkscule, Heavenly Ogsculite au 3e palier).
@@ -162,7 +162,7 @@ namespace CalamityFandom.Content.NPCs.Ogswarm
     }
 
     /// <summary>
-    /// Wiki : Darkscule.txt — ennemi de l'Ogswarm (avant le Hardmode) : flotte vers le joueur comme une Meteor Head ; trop
+    /// Wiki: Darkscule.txt — ennemi de l'Ogswarm (avant le Hardmode) : flotte vers le joueur comme une Meteor Head ; trop
     /// près, il explose en Calamity Lasers (le tuer de loin l'en empêche). 50 / 80 PV, 0 défense, 30 / 60 dégâts (Dark),
     /// Darkness 10 s (25 %), 1 cuivre. La Calamity en lâche aussi en phase 2 (projectiles de l'Unstable Calamity).
     /// [choix] « trop près » : 4 blocs ; 8 lasers de 30 / 60 dégâts à 8 px/image.

@@ -19,7 +19,7 @@ using Terraria.Utilities;
 namespace CalamityFandom.Content.NPCs.Snowman
 {
     /// <summary>
-    /// Wiki : Snowman.txt — PNJ de Godseeker Mode (250 PV, 15 de défense) : après The Wall of Bronze, il apparaît au hasard
+    /// Wiki: Snowman.txt — PNJ de Godseeker Mode (250 PV, 15 de défense) : après The Wall of Bronze, il apparaît au hasard
     /// dans le Frozen Hell comme un marchand ambulant et ne s'installe dans une maison libre qu'une fois battu au Black Jack.
     /// Se défend à la mitraillette. Boutique payée en Chips (sauf les Chips, 10 or). Black Jack : <see cref="BlackjackUI"/>.
     /// [choix] Feuille d'animation faite de l'image unique du wiki ; apparition 0,05 dans le Frozen Hell tant qu'il n'est pas
@@ -259,7 +259,7 @@ namespace CalamityFandom.Content.NPCs.Snowman
         }
     }
 
-    /// <summary>Wiki : Chip.txt — monnaie du Black Jack et de la boutique du Snowman (999 par pile).</summary>
+    /// <summary>Wiki: Chip.txt — monnaie du Black Jack et de la boutique du Snowman (999 par pile).</summary>
     public class Chip : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 100;
@@ -275,7 +275,7 @@ namespace CalamityFandom.Content.NPCs.Snowman
     }
 
     /// <summary>
-    /// Wiki : Raggedy Plush.txt — objet de quête vendu par le Snowman quand le Bandit est là ; à donner au Bandit contre le
+    /// Wiki: Raggedy Plush.txt — objet de quête vendu par le Snowman quand le Bandit est là ; à donner au Bandit contre le
     /// Bandits Gift (TODO : objet sans page). [choix] Plus vendu tant que le joueur en a un.
     /// </summary>
     public class RaggedyPlush : ModItem
@@ -292,7 +292,7 @@ namespace CalamityFandom.Content.NPCs.Snowman
         }
     }
 
-    /// <summary>Wiki : Complimentary Mint.txt — aliment : Somewhat Fulfilled 1 minute (un Well Fed plus faible).</summary>
+    /// <summary>Wiki: Complimentary Mint.txt — aliment : Somewhat Fulfilled 1 minute (un Well Fed plus faible).</summary>
     public class ComplimentaryMint : ModItem
     {
         public override void SetStaticDefaults()

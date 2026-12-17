@@ -13,7 +13,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki : Elemental Claymore.txt — tire un Eon Beam d'une couleur au hasard (rose, vert, bleu, orange) qui traverse 2
+    /// Wiki: Elemental Claymore.txt — tire un Eon Beam d'une couleur au hasard (rose, vert, bleu, orange) qui traverse 2
     /// ennemis et ignore les blocs, avec une invulnérabilité de 6, 5, 4 ou 3 ticks selon la couleur, et une colonne de 4
     /// orbes élémentaires lancées sans grande précision vers le curseur (traversent les blocs, tête chercheuse, 50 % des
     /// dégâts). La lame, les rayons et les orbes infligent Elemental Mix 2 s. [choix] Les orbes sont les Eon Bolts de

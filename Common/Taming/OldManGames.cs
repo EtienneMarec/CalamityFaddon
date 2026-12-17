@@ -9,23 +9,23 @@ using Terraria.Localization;
 
 namespace CalamityFandom.Common.Taming
 {
-    /// <summary>Ce que le joueur fait pendant un mini-jeu de l'Old Man (clic, souris en coordonnées d'interface, touche 1 à 4).</summary>
+    /// <summary>What the player does during an Old Man minigame (click, mouse in interface coordinates, key 1 to 4).</summary>
     public struct OldManInput
     {
         public bool Click;
         public Vector2 Mouse;
-        /// <summary>1 à 4 (touches 1-4 ou flèches), 0 sinon.</summary>
+        /// <summary>1 to 4 (keys 1-4 or arrows), 0 otherwise.</summary>
         public int Key;
         public bool Space;
     }
 
     /// <summary>
-    /// Mini-jeu de l'Old Man (Taming de Skeletron). [validé 31/10] Calamity++ : trois mini-jeux différents, avec 30 s de
-    /// combat contre Skeletron entre chacun (bras de fer, bonneteau, Simon) ; le monde est figé pendant chaque jeu.
+    /// Old Man minigame (Skeletron's Taming). [validé 31/10] Calamity++: three different minigames, with 30 s of
+    /// fighting Skeletron between each (arm wrestling, shell game, Simon); the world is frozen during each game.
     /// </summary>
     public abstract class OldManGame
     {
-        /// <summary>1 gagné, -1 perdu, 0 en cours.</summary>
+        /// <summary>1 won, -1 lost, 0 in progress.</summary>
         public abstract int Result { get; }
         public abstract string Title { get; }
         public abstract string Help { get; }
@@ -44,8 +44,8 @@ namespace CalamityFandom.Common.Taming
     }
 
     /// <summary>
-    /// Bonneteau : l'Old Man montre la clé sous un des trois crânes, les mélange (10 échanges, de plus en plus vite), puis
-    /// il faut cliquer le bon crâne (ou 1, 2, 3). [choix] Un seul essai.
+    /// Shell game: the Old Man shows the key under one of three skulls, shuffles them (10 swaps, faster and faster), then
+    /// the right skull must be clicked (or 1, 2, 3). [choix] A single try.
     /// </summary>
     public class ShellGame : OldManGame
     {
@@ -54,13 +54,13 @@ namespace CalamityFandom.Common.Taming
 
         private Phase phase = Phase.Show;
         private int timer, swapsDone, swapDuration = 26, swapA, swapB, picked = -1;
-        /// <summary>Crâne posé sur chaque emplacement ; la clé est sous le crâne 0.</summary>
+        /// <summary>Skull placed on each slot; the key is under skull 0.</summary>
         private readonly int[] slotCup = { 0, 1, 2 };
         private bool won;
 
         public ShellGame()
         {
-            // La clé commence sous un emplacement au hasard
+            // The key starts under a random slot
             int start = Main.rand.Next(3);
             (slotCup[0], slotCup[start]) = (slotCup[start], slotCup[0]);
         }
@@ -133,7 +133,7 @@ namespace CalamityFandom.Common.Taming
             for (int slot = 0; slot < 3; slot++)
             {
                 Vector2 pos = SlotCenter(panel, slot);
-                // Pendant un échange, les deux crânes glissent l'un vers l'autre en arc (l'un dessus, l'autre dessous)
+                // During a swap, the two skulls slide towards each other in an arc (one above, the other below)
                 if (phase == Phase.Shuffle && (slot == swapA || slot == swapB))
                 {
                     int other = slot == swapA ? swapB : swapA;
@@ -156,8 +156,8 @@ namespace CalamityFandom.Common.Taming
     }
 
     /// <summary>
-    /// Simon : quatre dalles de couleur s'allument dans un ordre (6 fois), puis il faut le refaire en cliquant les dalles
-    /// (ou 1 à 4, ou les flèches gauche, haut, bas, droite). Une erreur et c'est perdu. [choix] 6 éléments, 0,5 s chacun.
+    /// Simon: four colored tiles light up in an order (6 times), then it must be repeated by clicking the tiles
+    /// (or 1 to 4, or the left, up, down, right arrows). One mistake and it is lost. [choix] 6 elements, 0.5 s each.
     /// </summary>
     public class SimonGame : OldManGame
     {
@@ -165,7 +165,7 @@ namespace CalamityFandom.Common.Taming
         private static readonly Color[] Colors = { new(220, 60, 60), new(70, 130, 230), new(80, 190, 90), new(230, 200, 60) };
 
         private readonly int[] sequence = new int[Length];
-        /// <summary>[validé 08/12] 1,5 s avant le premier élément (la suite commençait dès l'ouverture de la fenêtre).</summary>
+        /// <summary>[validé 08/12] 1.5 s before the first element (the sequence started as soon as the window opened).</summary>
         private const int StartDelay = 90;
         private int shown, entered, timer = -StartDelay, flashPad = -1, flashTimer;
         private bool showing = true, ended, won;
@@ -192,7 +192,7 @@ namespace CalamityFandom.Common.Taming
                 return;
             if (showing)
             {
-                // Chaque élément : allumé LitTicks, puis éteint GapTicks
+                // Each element: lit LitTicks, then off GapTicks
                 if (timer == 1)
                     Light(sequence[shown], LitTicks);
                 if (timer >= LitTicks + GapTicks)

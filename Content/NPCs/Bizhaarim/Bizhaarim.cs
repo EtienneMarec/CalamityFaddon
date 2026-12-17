@@ -22,7 +22,7 @@ using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 namespace CalamityFandom.Content.NPCs.Bizhaarim
 {
     /// <summary>
-    /// Wiki : Twisted Tyrant_ Bizhaarim.txt — boss Godseeker venu de la Distortion. 100 000 / 200 000 / 280 000 / 320 000 PV,
+    /// Wiki: Twisted Tyrant_ Bizhaarim.txt — boss Godseeker venu de la Distortion. 100 000 / 200 000 / 280 000 / 320 000 PV,
     /// 80 défense, immunisé à Pearl Aura et Confused ; Slash {{dv|200|350|480|500}}, Spinning Blade {{dv|150|200|250|500}},
     /// Kunai {{dv|100|120|150|300}}, Devastation Ray {{dv|500|700|1200|7000}}, Shadowflames {{dv|30|30|30|100}}.
     /// Apparition : 30 % de chances chaque jour à minuit si un joueur porte l'armure Auric Tesla complète, 5 % une fois

@@ -18,7 +18,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Weapons.Magic
 {
     /// <summary>
-    /// Wiki : Smoldering Seahorses.txt — grimoire qui lance des hippocampes enflammés à tête chercheuse ; sans ennemi
+    /// Wiki: Smoldering Seahorses.txt — grimoire qui lance des hippocampes enflammés à tête chercheuse ; sans ennemi
     /// proche, ils tombent et disparaissent.
     /// </summary>
     public class SmolderingSeahorses : ModItem
@@ -49,7 +49,7 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
     }
 
     /// <summary>
-    /// Wiki : Aflaming Crystalliser.txt — orbes d'améthyste enflammées (On Fire! 8 s) qui ondulent et tirent des cristaux
+    /// Wiki: Aflaming Crystalliser.txt — orbes d'améthyste enflammées (On Fire! 8 s) qui ondulent et tirent des cristaux
     /// (70 % des dégâts) ; les cristaux éclatent en éclats qui ricochent (30 %).
     /// </summary>
     public class AflamingCrystalliser : ModItem
@@ -82,7 +82,7 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
     }
 
     /// <summary>
-    /// Wiki : Moonstone Knives.txt — lance 4 ou 5 couteaux d'affilée qui rendent 3 mana chacun au contact et se brisent
+    /// Wiki: Moonstone Knives.txt — lance 4 ou 5 couteaux d'affilée qui rendent 3 mana chacun au contact et se brisent
     /// après une courte distance.
     /// </summary>
     public class MoonstoneKnives : ModItem
@@ -117,7 +117,7 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
     }
 
     /// <summary>
-    /// Wiki : Ethereal Knives.txt — flot de 8 couteaux d'affilée qui rendent 3 mana chacun au contact et explosent.
+    /// Wiki: Ethereal Knives.txt — flot de 8 couteaux d'affilée qui rendent 3 mana chacun au contact et explosent.
     /// </summary>
     public class EtherealKnives : ModItem
     {
@@ -148,7 +148,7 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
     }
 
     /// <summary>
-    /// Wiki : Heavenwing Staff.txt — cinq chauves-souris de feu sacré près du curseur, lancées à peu près vers le bas,
+    /// Wiki: Heavenwing Staff.txt — cinq chauves-souris de feu sacré près du curseur, lancées à peu près vers le bas,
     /// à travers les blocs, sans percer ; Holy Flames 4 s.
     /// </summary>
     public class HeavenwingStaff : ModItem
@@ -194,7 +194,7 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
 namespace CalamityFandom.Content.Items.Weapons.Summon
 {
     /// <summary>
-    /// Wiki : Eye of Light.txt — petit œil qui flotte au-dessus du joueur ; près d'un ennemi, il s'y accroche et fait
+    /// Wiki: Eye of Light.txt — petit œil qui flotte au-dessus du joueur ; près d'un ennemi, il s'y accroche et fait
     /// tomber des étoiles sacrées sur lui (pleins dégâts, Holy Flames 3 s).
     /// </summary>
     public class EyeofLight : ModItem
@@ -234,7 +234,7 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
     }
 
     /// <summary>
-    /// Wiki : Wooden Butterfly Staff.txt — papillons qui ne prennent pas de place de sbire (3 au plus), suivent le joueur et
+    /// Wiki: Wooden Butterfly Staff.txt — papillons qui ne prennent pas de place de sbire (3 au plus), suivent le joueur et
     /// chargent les ennemis trois fois, puis disparaissent.
     /// </summary>
     public class WoodenButterflyStaff : ModItem
@@ -285,7 +285,7 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
 namespace CalamityFandom.Content.Items.Weapons.Rogue
 {
     /// <summary>
-    /// Wiki : Crustalline.txt — dague qui fait un tour autour du joueur puis tombe et se plante dans les blocs (bruit de
+    /// Wiki: Crustalline.txt — dague qui fait un tour autour du joueur puis tombe et se plante dans les blocs (bruit de
     /// cristal) ; Vaporfied 1,5 s ; frappe furtive : la dague éclate en fragments au bout de 30 images.
     /// </summary>
     public class Crustalline : RogueWeapon
@@ -326,7 +326,7 @@ namespace CalamityFandom.Content.Items.Weapons.Rogue
 namespace CalamityFandom.Content.Items.Weapons.Rogue
 {
     /// <summary>
-    /// Wiki : Wulfrum Shock Cutter.txt — rafales de 3 cutters soumis à la gravité, sans percer ; clic droit maintenu : les
+    /// Wiki: Wulfrum Shock Cutter.txt — rafales de 3 cutters soumis à la gravité, sans percer ; clic droit maintenu : les
     /// cutters en vol reviennent ; frappe furtive : cutters lumineux, plus rapides, qui frappent deux fois (80 % chacun).
     /// TODO : butin de The Inventors (boss inventé par le wiki, pas encore dans le mod).
     /// </summary>

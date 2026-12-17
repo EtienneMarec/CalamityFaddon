@@ -1,4 +1,4 @@
-// Adapté de Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
+// Adapted from Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
 // SPDX-FileCopyrightText: Azafure, LLC
 // SPDX-FileCopyrightText: 2026 Etienne Marec (adaptation)
 // SPDX-License-Identifier: LicenseRef-Calamity
@@ -7,7 +7,7 @@ using Terraria.ID;
 namespace CalamityFandom.Content.Legacy.Items.TreasureBags.MiscGrabBags
 {
     /// <summary>
-    /// Wiki : Bleached Angling Kit.txt — lâché par l'Aquatic Scourge (butin du wiki, WikiLoot). Chances de la page
+    /// Wiki: Bleached Angling Kit.txt — lâché par l'Aquatic Scourge (butin du wiki, WikiLoot). Chances de la page
     /// ({{dv|normal|expert}}), Angler Tackle Bag en plus du Sandy Angling Kit ; pile 9999, sans valeur, rareté 5.
     /// </summary>
     public class BleachedAnglingKit : AnglingKit

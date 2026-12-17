@@ -1,4 +1,4 @@
-// Adapté de Calamity Mod (retiré le 11/06/2022, commit 7124134610), © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
+// Adapted from Calamity Mod (removed on 2022-06-11, commit 7124134610), © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
 // SPDX-FileCopyrightText: Azafure, LLC
 // SPDX-FileCopyrightText: 2026 Etienne Marec (adaptation)
 // SPDX-License-Identifier: LicenseRef-Calamity
@@ -10,7 +10,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Accessories
 {
     /// <summary>
-    /// Wiki : Psychotic Amulet.txt — covering retiré de Calamity avant 2.0.1.005 : +5 % de dégâts et de critique spy et
+    /// Wiki: Psychotic Amulet.txt — covering retiré de Calamity avant 2.0.1.005 : +5 % de dégâts et de critique spy et
     /// ranged ; immobile, le joueur devient invisible comme avec la Shroomite armor (furtivité de vanilla, qui donne la
     /// partie ranged : +60 % de dégâts, +10 % de critique, +50 % de recul, -750 d'aggro) et la partie spy s'y ajoute
     /// (+20 % de dégâts, +10 % de critique, +50 % de recul : les totaux de la page). Rareté 5, vente 4 or 80 argent.

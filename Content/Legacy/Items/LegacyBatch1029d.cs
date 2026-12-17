@@ -1,4 +1,4 @@
-// Adapté de Calamity Mod (objets retirés en 2022), © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
+// Adapted from Calamity Mod (items removed in 2022), © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
 // SPDX-FileCopyrightText: Azafure, LLC
 // SPDX-FileCopyrightText: 2026 Etienne Marec (adaptation)
 // SPDX-License-Identifier: LicenseRef-Calamity
@@ -19,7 +19,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki : Crystal Blade.txt — épée qui lance un lent nuage de poussière de cristal (use 24 selon le wiki, 25 dans
+    /// Wiki: Crystal Blade.txt — épée qui lance un lent nuage de poussière de cristal (use 24 selon le wiki, 25 dans
     /// l'ancien code) ; lâchée par le Crystal Crawler (butin du wiki).
     /// </summary>
     public class CrystalBlade : ModItem
@@ -45,7 +45,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
     }
 
     /// <summary>
-    /// Wiki : Temporal Floe Sword.txt — rayon de glace à 65 % des dégâts qui se divise, au contact d'un ennemi ou d'un
+    /// Wiki: Temporal Floe Sword.txt — rayon de glace à 65 % des dégâts qui se divise, au contact d'un ennemi ou d'un
     /// bloc, en deux rayons à 32,5 % orientés comme les aiguilles d'une horloge à l'heure du jeu. Contact : Glacial State
     /// 1 s et Frostburn 5 s ; rayon principal 0,5 s / 3 s ; rayons divisés 0,5 s / 2 s (infobox).
     /// </summary>
@@ -93,7 +93,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
         }
     }
 
-    /// <summary>Wiki : Marnite Spear.txt — lance de vrai corps à corps, pré-Hardmode.</summary>
+    /// <summary>Wiki: Marnite Spear.txt — lance de vrai corps à corps, pré-Hardmode.</summary>
     public class MarniteSpear : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;
@@ -124,7 +124,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Rogue
 {
     /// <summary>
-    /// Wiki : Sylvan Slasher.txt — entailles en rafale au curseur (comme l'Arkhalis) ; chaque coup sur un ennemi (dégâts
+    /// Wiki: Sylvan Slasher.txt — entailles en rafale au curseur (comme l'Arkhalis) ; chaque coup sur un ennemi (dégâts
     /// de contact ≥ 5 ou boss, pas de statue) donne 5 points de discrétion, au plus 10 fois par seconde ; 1 chance sur 8
     /// de lancer une vague d'épée depuis le joueur, à l'opposé du curseur. Ne consomme pas la discrétion, pas d'attaque
     /// furtive. Vendue 5 platine par le Bandit après Providence.

@@ -1,4 +1,4 @@
-// Adapté de Calamity Mod (debuff retiré en 2022), © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
+// Adapted from Calamity Mod (debuff removed in 2022), © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
 // SPDX-FileCopyrightText: Azafure, LLC
 // SPDX-FileCopyrightText: 2026 Etienne Marec (adaptation)
 // SPDX-License-Identifier: LicenseRef-Calamity
@@ -9,7 +9,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Buffs.StatDebuffs
 {
     /// <summary>
-    /// Wiki : War Cleave.txt — « Targets defense is reduced by 15 and damage reduction by 25% » (Waraxe, Warblade sur un coup
+    /// Wiki: War Cleave.txt — « Targets defense is reduced by 15 and damage reduction by 25% » (Waraxe, Warblade sur un coup
     /// critique). Ennemis : -15 de défense, réduction de dégâts de Calamity multipliée par 0,75 (comme l'ancien code) ;
     /// joueurs : -15 de défense, réduction de dégâts x0,75.
     /// </summary>

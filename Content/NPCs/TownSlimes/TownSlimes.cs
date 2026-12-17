@@ -105,7 +105,7 @@ namespace CalamityFandom.Content.NPCs.TownSlimes
         protected virtual Color DustColor => Color.White;
     }
 
-    /// <summary>Wiki : Town Slimes.txt — Ninja Slime : lancer un Shuriken sur un Blight Slime (pré-Hardmode).</summary>
+    /// <summary>Wiki: Town Slimes.txt — Ninja Slime : lancer un Shuriken sur un Blight Slime (pré-Hardmode).</summary>
     [AutoloadHead]
     public class NinjaSlime : TownSlime
     {
@@ -291,7 +291,7 @@ namespace CalamityFandom.Content.NPCs.TownSlimes
     // ------------------------------------------------------------------ Strange Meteorite
 
     /// <summary>
-    /// Wiki : Strange Meteorite.txt — tombe du ciel dans l'Astral Infection la nuit (jamais pendant un boss), inflige 9999
+    /// Wiki: Strange Meteorite.txt — tombe du ciel dans l'Astral Infection la nuit (jamais pendant un boss), inflige 9999
     /// dégâts aux ennemis qu'il touche en tombant ; cassé, il libère l'Astro Slime. Il flotte un peu au-dessus du sol.
     /// [choix] Une chance sur 20 000 par image et par joueur dans l'Astral Infection (une chute toutes les ~5-6 min de nuit),
     /// un seul à la fois dans le monde ; il tombe à 40-70 blocs du joueur. Ne donne aucun objet.

@@ -11,7 +11,7 @@ using Terraria.Utilities;
 namespace CalamityFandom.Content.NPCs.Zeratros
 {
     /// <summary>
-    /// Wiki : Zeratros.txt — « l'Albatros », PNJ vendeur de Hardmode (2 000 PV, 90 de défense, pas de recul) toujours nommé
+    /// Wiki: Zeratros.txt — « l'Albatros », PNJ vendeur de Hardmode (2 000 PV, 90 de défense, pas de recul) toujours nommé
     /// Zeratros : arrive dans une maison libre après le Moon Lord si un joueur a un Ogscule dans son inventaire ; se défend
     /// avec des ondes sonores qui traversent 3 fois et infligent Crush Depth 15 s. Boutique : Lunatic Cultist (Lore) 20 or,
     /// Moon Lord (Lore) 50 or.

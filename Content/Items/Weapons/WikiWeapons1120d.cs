@@ -20,7 +20,7 @@ using Terraria.Utilities;
 namespace CalamityFandom.Content.Items.Weapons.Typeless
 {
     /// <summary>
-    /// Wiki : Hi-Scan Camera.txt — arme sans classe à deux modes (clic droit pour changer). Scan : un flash de 10 blocs qui
+    /// Wiki: Hi-Scan Camera.txt — arme sans classe à deux modes (clic droit pour changer). Scan : un flash de 10 blocs qui
     /// prend les debuffs des ennemis et les garde (3 au plus) ; 200 % aux ennemis « organiques », tue les bestioles d'un
     /// coup. Snapshot : maintenu, un viseur ; relâché, les ennemis dans le viseur reçoivent les debuffs gardés (consommés),
     /// 300 % aux ennemis « spectraux ». Jamais de critique, pas de modificateurs.
@@ -94,7 +94,7 @@ namespace CalamityFandom.Content.Items.Weapons.Typeless
 namespace CalamityFandom.Content.Items.Weapons.Magic
 {
     /// <summary>
-    /// Wiki : Plaguecom Tablet.txt — on dessine une ligne qui blesse les ennemis qui la touchent ; clic droit : change de
+    /// Wiki: Plaguecom Tablet.txt — on dessine une ligne qui blesse les ennemis qui la touchent ; clic droit : change de
     /// forme. Offensive (vert et rouge) : Plague 5 s ; au relâchement (ou sans encre), les ennemis touchés éclatent en
     /// petites explosions à 135 %. Défensive (gris, cyan et vert) : bloque 10 tirs avant de se briser, 50 % de Glacial State
     /// 2 s, reste 30 s (les bouts clignotent en rouge à la fin). Encre : 6 % (offensive) ou 12 % (défensive) par 10 blocs

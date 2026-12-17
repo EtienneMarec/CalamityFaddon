@@ -1,4 +1,4 @@
-// Adapté de Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
+// Adapted from Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
 // SPDX-FileCopyrightText: Azafure, LLC
 // SPDX-FileCopyrightText: 2026 Etienne Marec (adaptation)
 // SPDX-License-Identifier: LicenseRef-Calamity
@@ -11,7 +11,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki : Solar Flare.txt — yoyo de Providence, retiré de Calamity : explosions sacrées (75 % des dégâts, Holy Flames
+    /// Wiki: Solar Flare.txt — yoyo de Providence, retiré de Calamity : explosions sacrées (75 % des dégâts, Holy Flames
     /// 4 s) à chaque coup. Valeurs de l'infobox (identiques au vieux code ; vente 24 or, rareté 12). Lâché par Providence
     /// (butin du wiki), éléments Holy/Fire par le système d'éléments.
     /// </summary>

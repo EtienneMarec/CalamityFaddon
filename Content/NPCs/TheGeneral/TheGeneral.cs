@@ -19,7 +19,7 @@ using Terraria.Utilities;
 namespace CalamityFandom.Content.NPCs.TheGeneral
 {
     /// <summary>
-    /// Wiki : The General.txt — PNJ vendeur de Hardmode (30 000 PV, 25 de défense, insensible au recul). Arrive dans une
+    /// Wiki: The General.txt — PNJ vendeur de Hardmode (30 000 PV, 25 de défense, insensible au recul). Arrive dans une
     /// maison libre si c'est décembre, janvier ou février, si Astrum Deus a été vaincu dans la neige, ou si The General
     /// (mini-boss) a été vaincu (TODO : le mini-boss n'existe pas). Se défend avec le Halberd of the Holidays. Parler avec
     /// lui en Revengeance remplit la Stamina (quand elle est active).

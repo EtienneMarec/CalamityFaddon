@@ -1,4 +1,4 @@
-// Adapté de Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
+// Adapted from Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
 // SPDX-FileCopyrightText: Azafure, LLC
 // SPDX-FileCopyrightText: 2026 Etienne Marec (adaptation)
 // SPDX-License-Identifier: LicenseRef-Calamity
@@ -9,7 +9,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Buffs.StatDebuffs
 {
     /// <summary>
-    /// Wiki : Glacial State.txt — debuff retiré de Calamity : « ne peut plus bouger et la défense est brisée ». [choix] du
+    /// Wiki: Glacial State.txt — debuff retiré de Calamity : « ne peut plus bouger et la défense est brisée ». [choix] du
     /// 30/11 : vraiment immobile (le code de 2.0.1.005, vitesse x0,9 par tick, ne se voyait pas sur un ennemi qui marche :
     /// retour de test de l'Arctic Arrow) ; il peut seulement tomber ; défense à 0 pendant l'effet (le wiki ne donne pas de
     /// chiffre) ; sans effet sur les boss (règle actuelle de Calamity pour les ralentissements).

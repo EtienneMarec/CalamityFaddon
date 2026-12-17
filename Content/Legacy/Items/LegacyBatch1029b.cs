@@ -1,4 +1,4 @@
-// Adapté de Calamity Mod (objets retirés en 2022), © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
+// Adapted from Calamity Mod (items removed in 2022), © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
 // SPDX-FileCopyrightText: Azafure, LLC
 // SPDX-FileCopyrightText: 2026 Etienne Marec (adaptation)
 // SPDX-License-Identifier: LicenseRef-Calamity
@@ -15,7 +15,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Ranged
 {
     /// <summary>
-    /// Wiki : Raider_s Glory.txt — tire des flèches d'Ichor plus rapides (une mise à jour de plus) ; « These arrows also cause
+    /// Wiki: Raider_s Glory.txt — tire des flèches d'Ichor plus rapides (une mise à jour de plus) ; « These arrows also cause
     /// enemies to drop more money » : elles infligent Midas (l'ancien code ne le faisait pas, le wiki fait foi).
     /// </summary>
     public class RaidersGlory : ModItem
@@ -69,7 +69,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Ranged
 
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Magic
 {
-    /// <summary>Wiki : Bittercold Staff.txt — gerbe de 2 à 5 pics de glace à tête chercheuse (Frostburn 3 s).</summary>
+    /// <summary>Wiki: Bittercold Staff.txt — gerbe de 2 à 5 pics de glace à tête chercheuse (Frostburn 3 s).</summary>
     public class BittercoldStaff : ModItem
     {
         public override void SetStaticDefaults()

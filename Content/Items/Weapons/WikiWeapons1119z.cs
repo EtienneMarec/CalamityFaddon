@@ -22,7 +22,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Weapons.Magic
 {
     /// <summary>
-    /// Wiki : Calamitous Vortex.txt — tenue : un grand vortex arc-en-ciel et 4 tentacules autour du joueur ; les ennemis à
+    /// Wiki: Calamitous Vortex.txt — tenue : un grand vortex arc-en-ciel et 4 tentacules autour du joueur ; les ennemis à
     /// moins de 20 blocs sont aspirés et ne font plus de dégâts de contact ; les tentacules fouettent les ennemis. Disparaît
     /// sans mana ou quand on lâche l'arme. Exo Freeze 0,5 s, Holy Flames 2 s, Frostburn 2,5 s, On Fire! 3 s.
     /// [choix] 78 mana par seconde ; les tentacules frappent les ennemis à moins de 10 blocs toutes les 15 images ; les boss
@@ -56,7 +56,7 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
     }
 
     /// <summary>
-    /// Wiki : Lacelinous Nocturne.txt — un grand triangle lent qui tire des balles derrière lui ; les balles explosent au
+    /// Wiki: Lacelinous Nocturne.txt — un grand triangle lent qui tire des balles derrière lui ; les balles explosent au
     /// contact d'un ennemi ou d'un bloc. Evercold 50 %. [choix] Une balle (50 %) toutes les 8 images, explosion de 64 px ;
     /// triangle de 4 s qui perce. [technique] « Lacelic Web » (sans page) non fait.
     /// </summary>
@@ -90,7 +90,7 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
 namespace CalamityFandom.Content.Items.Weapons.Ranged
 {
     /// <summary>
-    /// Wiki : Dead Star's Laser Rifle.txt — rayon qui perce à l'infini et change de couleur à chaque tir (pas de tir
+    /// Wiki: Dead Star's Laser Rifle.txt — rayon qui perce à l'infini et change de couleur à chaque tir (pas de tir
     /// automatique) : bleu Glacial State ; orange ignore l'invulnérabilité, enflamme, l'ennemi explose à sa mort ; jaune
     /// explose à l'impact et laisse quelques étincelles (80 %) ; vert +5 de régénération et 33 % de chances d'un orbe qui
     /// soigne 10 PV. [choix] Explosions de 160 px (100 %) ; 3 étincelles ; régénération pendant 3 s. Le butin d'Astrum Deus
@@ -147,7 +147,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
     }
 
     /// <summary>
-    /// Wiki : Grarble Bayonet.txt — tire des balles ; l'arme elle-même blesse les ennemis qui la touchent (mêmes dégâts,
+    /// Wiki: Grarble Bayonet.txt — tire des balles ; l'arme elle-même blesse les ennemis qui la touchent (mêmes dégâts,
     /// distance). [choix] Zone de contact de 40 px au bout du canon pendant le tir.
     /// </summary>
     public class GrarbleBayonet : ModItem
@@ -182,7 +182,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
     }
 
     /// <summary>
-    /// Wiki : Holy Napalm Launcher.txt — lance lentement des roquettes au napalm qui volent 5 s en laissant des flammes sacrées
+    /// Wiki: Holy Napalm Launcher.txt — lance lentement des roquettes au napalm qui volent 5 s en laissant des flammes sacrées
     /// (25 %), puis explosent sur 20x20 blocs (300 %). Nightclear, Holy Flames, Evercold 5 s. [choix] Utilise des roquettes
     /// (remplacées par le napalm) ; une flamme toutes les 6 images ; la roquette explose aussi au contact.
     /// </summary>
@@ -219,7 +219,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
 namespace CalamityFandom.Content.Items.Weapons.Rogue
 {
     /// <summary>
-    /// Wiki : Diminishing Victory.txt — comme le Paladin's Hammer (marteau qui revient), Brimstone Flames 5 s ; frappe furtive
+    /// Wiki: Diminishing Victory.txt — comme le Paladin's Hammer (marteau qui revient), Brimstone Flames 5 s ; frappe furtive
     /// (toute la jauge) : la faux est lancée comme un boomerang lent qui perce à l'infini et revient bien plus lentement.
     /// [choix] Vitesse 20 (le wiki dit 100) ; normal : perce 3 fois ; furtif : vitesse 8, 4 s avant le retour.
     /// </summary>
@@ -261,7 +261,7 @@ namespace CalamityFandom.Content.Items.Weapons.Rogue
 namespace CalamityFandom.Content.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki : Grand Reef.txt — fléau (amélioration du Clam Crusher) : lance un gros bloc de Voidstone qui fait jaillir 30 à 46
+    /// Wiki: Grand Reef.txt — fléau (amélioration du Clam Crusher) : lance un gros bloc de Voidstone qui fait jaillir 30 à 46
     /// éclats de corail mort en touchant un ennemi ou un bloc, puis revient ; s'il retombe après avoir été lancé en l'air :
     /// 7 fois plus de dégâts et 58 à 72 éclats. [choix] Éclats à 5 % qui restent 2 s ; « retombe » = touche en descendant
     /// après avoir monté.
@@ -295,7 +295,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
 namespace CalamityFandom.Content.Items.Weapons.Summon
 {
     /// <summary>
-    /// Wiki : Duet Hit.txt — fouet : 2 fouets à la fois (feu et givre), 10 de dégâts de marquage ; un coup crée un flocon (de
+    /// Wiki: Duet Hit.txt — fouet : 2 fouets à la fois (feu et givre), 10 de dégâts de marquage ; un coup crée un flocon (de
     /// givre ou de feu) qui chasse les ennemis proches (20 dégâts, ignore 30 défense ; Frostbite ou Hellfire, 50 %, 5 s),
     /// 3 s ; un nouveau coup remet le temps à zéro au lieu d'en créer un autre. Le flocon reste immobile sans ennemi.
     /// </summary>
@@ -324,7 +324,7 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
     }
 
     /// <summary>
-    /// Wiki : Miracle Smacker.txt — fouet : 3 fouets, 22 de dégâts de marquage. Rouge : On Fire! 3 s, les coups des sbires
+    /// Wiki: Miracle Smacker.txt — fouet : 3 fouets, 22 de dégâts de marquage. Rouge : On Fire! 3 s, les coups des sbires
     /// sur la cible font des explosions ; vert : Holy Flames 3 s, vole 4 PV ; bleu : Exo Freeze 0,5 s et Frostburn 3 s, +5
     /// défense et +2 % de réduction des dégâts. [choix] Explosions des sbires : 64 px, 50 % du coup, une toutes les 10 images
     /// au plus ; bonus du bleu pendant 5 s.
@@ -354,7 +354,7 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
     }
 
     /// <summary>
-    /// Wiki : EXO-LOTL Staff.txt — un axolotl blindé avec un canon sur le dos, qui saute sur les ennemis en les visant et leur
+    /// Wiki: EXO-LOTL Staff.txt — un axolotl blindé avec un canon sur le dos, qui saute sur les ennemis en les visant et leur
     /// tire des lasers ; Exo Freeze 3 s. [choix] Un laser toutes les 30 images ; 1 emplacement de sbire.
     /// </summary>
     public class EXOLOTLStaff : WikiMinionStaff
@@ -377,7 +377,7 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
     }
 
     /// <summary>
-    /// Wiki : Evercoldance.txt — tourelle : un cristal qui tire des rayons (110 %) sur les ennemis les plus proches ; 25 % de
+    /// Wiki: Evercoldance.txt — tourelle : un cristal qui tire des rayons (110 %) sur les ennemis les plus proches ; 25 % de
     /// chances chacun d'Evercold, Moon Burnt (= Nightwither) et Crush Depth, 5 s. [choix] Un rayon toutes les 30 images sur
     /// les 2 ennemis les plus proches (800 px).
     /// </summary>

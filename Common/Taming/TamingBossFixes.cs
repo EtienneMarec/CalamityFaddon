@@ -8,12 +8,12 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Common.Taming
 {
     /// <summary>
-    /// The Twins (retour du 13/12) : « Stare at each twin » = garder le curseur de la souris sur l'œil. Le curseur n'existe
-    /// que chez le client : chaque client envoie au serveur les yeux qu'il survole (TamingSystem.ReportStare).
+    /// The Twins (feedback of 13/12): "Stare at each twin" = keep the mouse cursor on the eye. The cursor only exists
+    /// on the client: each client sends the server the eyes it hovers (TamingSystem.ReportStare).
     /// </summary>
     public static class TwinStare
     {
-        /// <summary>Yeux survolés par joueur : bit 0 Retinazer, bit 1 Spazmatism.</summary>
+        /// <summary>Eyes hovered per player: bit 0 Retinazer, bit 1 Spazmatism.</summary>
         private static readonly byte[] masks = new byte[Main.maxPlayers + 1];
 
         public static void Set(int player, byte mask)
@@ -22,7 +22,7 @@ namespace CalamityFandom.Common.Taming
                 masks[player] = mask;
         }
 
-        /// <summary>Un joueur vivant garde le curseur sur cet œil (0 Retinazer, 1 Spazmatism).</summary>
+        /// <summary>A living player keeps the cursor on this eye (0 Retinazer, 1 Spazmatism).</summary>
         public static bool Seen(int twin)
         {
             foreach (Player p in Main.ActivePlayers)
@@ -31,7 +31,7 @@ namespace CalamityFandom.Common.Taming
             return false;
         }
 
-        /// <summary>Calamity++ [validé 13/12] : le premier œil regardé jusqu'au bout passe en phase 2 (vie sous 40 %).</summary>
+        /// <summary>Calamity++ [validé 13/12]: the first eye stared at to the end goes to phase 2 (life under 40%).</summary>
         public const float Phase2Life = 0.4f;
     }
 
@@ -52,7 +52,7 @@ namespace CalamityFandom.Common.Taming
                     int bit = n.type == NPCID.Retinazer ? 1 : n.type == NPCID.Spazmatism ? 2 : 0;
                     if (bit == 0)
                         continue;
-                    // [choix] Une marge d'un bloc autour de l'œil (il bouge vite)
+                    // [choix] A margin of one block around the eye (it moves fast)
                     Rectangle box = n.Hitbox;
                     box.Inflate(16, 16);
                     if (box.Contains(mouse))
@@ -68,10 +68,10 @@ namespace CalamityFandom.Common.Taming
     }
 
     /// <summary>
-    /// Aquatic Scourge (retour du 13/12) : Calamity le fait apparaître passif, et passif il repart dès qu'il quitte l'océan ;
-    /// il ne devient hostile qu'une fois touché, ce qui fait échouer le Taming. [choix] Pendant une tentative, il se réveille
-    /// (poursuit le joueur, dégâts de contact) dès qu'un joueur est à moins de 25 blocs de sa tête, comme s'il avait été
-    /// touché : on peut alors le mener à l'océan.
+    /// Aquatic Scourge (feedback of 13/12): Calamity spawns it passive, and while passive it leaves as soon as it exits the ocean;
+    /// it only turns hostile once hit, which makes the Taming fail. [choix] During an attempt, it wakes up
+    /// (chases the player, contact damage) as soon as a player is within 25 blocks of its head, as if it had been
+    /// hit: it can then be led to the ocean.
     /// </summary>
     public class AquaticScourgeTaming : GlobalNPC
     {
@@ -96,7 +96,7 @@ namespace CalamityFandom.Common.Taming
                 {
                     if (!IsScourge(seg.type))
                         continue;
-                    // Ce que fait Calamity quand on le touche la première fois
+                    // What Calamity does when it is hit for the first time
                     var g = seg.Calamity();
                     g.newAI[0] = 1f;
                     seg.npcSlots = 16f;
@@ -114,7 +114,7 @@ namespace CalamityFandom.Common.Taming
             return true;
         }
 
-        // Réveillé sans être touché : son IA remet ses dégâts à 0 tant qu'il a toute sa vie
+        // Woken up without being hit: its AI resets its damage to 0 while it has full life
         public override void PostAI(NPC npc)
         {
             if (npc.Calamity().newAI[0] == 1f && npc.damage == 0)

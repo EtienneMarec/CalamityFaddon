@@ -19,7 +19,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Weapons.Ranged
 {
     /// <summary>
-    /// Wiki : Phototerminator.txt — lance-flammes (gel, 95 % de ne pas en utiliser) : rayon qui traverse 5 blocs (Nightclear
+    /// Wiki: Phototerminator.txt — lance-flammes (gel, 95 % de ne pas en utiliser) : rayon qui traverse 5 blocs (Nightclear
     /// 5 s) ; clic droit : étincelles chercheuses tirées en tous sens (90°, 10 %) ; cadence fixe.
     /// </summary>
     public class Phototerminator : ModItem
@@ -63,7 +63,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
     }
 
     /// <summary>
-    /// Wiki : Sandstorm (weapon).txt — utilise des blocs de sable (50 % de ne pas en consommer) ; tirs de sable qui éclatent et
+    /// Wiki: Sandstorm (weapon).txt — utilise des blocs de sable (50 % de ne pas en consommer) ; tirs de sable qui éclatent et
     /// ralentissent ; ne pose pas de sable. Amélioration du Sandgun. [choix] Explosion de 50 px à 50 %, Slow 2 s.
     /// </summary>
     public class Sandstorm : ModItem
@@ -99,7 +99,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
 namespace CalamityFandom.Content.Items.Weapons.Summon
 {
     /// <summary>
-    /// Wiki : Morpho Doomblade.txt — épée d'invocation qui lance des entailles en croissant ; clic droit (100 mana) : un Arbiter
+    /// Wiki: Morpho Doomblade.txt — épée d'invocation qui lance des entailles en croissant ; clic droit (100 mana) : un Arbiter
     /// of Judgement (aucune place) qui frappe et tire des croissants puis revient ; tout inflige Whispering Death et Valfrey
     /// Burn 2 s (200 PV/s, -5 % de réduction des dégâts). Amélioration du Wooden Butterfly Staff. [choix] Un arbitre à la fois, 20 s.
     /// </summary>
@@ -151,7 +151,7 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
     }
 
     /// <summary>
-    /// Wiki : Prism Destroyer.txt — une épée prismatique (sbire) reste à distance et tire des étoiles chercheuses en dépensant
+    /// Wiki: Prism Destroyer.txt — une épée prismatique (sbire) reste à distance et tire des étoiles chercheuses en dépensant
     /// du mana (rien sans mana) ; clic droit : l'épée revient en main et part en lancer (mêlée/voleur) ; frappe furtive au lancer :
     /// 20 flèches du joueur foncent vers l'ennemi touché (200 %) ; Daybroken 5 s au contact, 2,5 s pour les tirs.
     /// [choix] 1 place ; 3 étoiles toutes les 40 images pour 4 mana ; lancer : épée qui revient ; flèches = Wooden Arrows (pas

@@ -15,7 +15,7 @@ using Terraria.ObjectData;
 namespace CalamityFandom.Content.Items.Placeables
 {
     /// <summary>
-    /// Wiki : Wulfrum Signal Transmitter.txt — meuble 2×2 ; clic droit avec un Energy Core : un signal de 30 s qui fait
+    /// Wiki: Wulfrum Signal Transmitter.txt — meuble 2×2 ; clic droit avec un Energy Core : un signal de 30 s qui fait
     /// venir jusqu'à 4 robots Wulfrum toutes les 4 s ; avec une Draedon Power Cell (si pas d'Energy Core) : invoque The
     /// Inventors.
     /// </summary>

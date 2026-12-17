@@ -20,7 +20,7 @@ using Terraria.ModLoader.IO;
 namespace CalamityFandom.Content.Items.Weapons.Rogue
 {
     /// <summary>
-    /// Wiki : Creature Capsule.txt — capsule qui explose et libère un fantôme qui tire sur les ennemis proches ; un coup
+    /// Wiki: Creature Capsule.txt — capsule qui explose et libère un fantôme qui tire sur les ennemis proches ; un coup
     /// critique de la capsule tue net un ennemi qui n'est pas un boss ; frappe furtive : 5 fantômes, +25 % de critique.
     /// Butin du Glitch.
     /// </summary>
@@ -61,7 +61,7 @@ namespace CalamityFandom.Content.Items.Weapons.Rogue
 namespace CalamityFandom.Content.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki : Guardians Wrath.txt — lance ; clic droit : lancer le trident, qui se plante dans un bloc ou un ennemi ;
+    /// Wiki: Guardians Wrath.txt — lance ; clic droit : lancer le trident, qui se plante dans un bloc ou un ennemi ;
     /// clic droit encore : un éclair le frappe (dégâts énormes autour) et il revient. Butin du Cuboid Curse.
     /// [choix] Éclair = x5 dégâts sur 160 px ; le trident ne quitte pas l'inventaire (il ne s'utilise plus en attendant).
     /// </summary>
@@ -122,7 +122,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
 namespace CalamityFandom.Content.Items.Weapons.Magic
 {
     /// <summary>
-    /// Wiki : Hailberd.txt — 4 ou 5 hallebardes en cercle autour du curseur, pointées vers lui, qui accélèrent et traversent
+    /// Wiki: Hailberd.txt — 4 ou 5 hallebardes en cercle autour du curseur, pointées vers lui, qui accélèrent et traversent
     /// les blocs. Butin du Frigidemon.
     /// </summary>
     public class Hailberd : ModItem
@@ -167,7 +167,7 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
     }
 
     /// <summary>
-    /// Wiki : Pizza Wheel.txt — des pizzas roulent sur l'écran depuis la gauche et la droite, en ligne droite, sans gravité
+    /// Wiki: Pizza Wheel.txt — des pizzas roulent sur l'écran depuis la gauche et la droite, en ligne droite, sans gravité
     /// et à travers les blocs. Butin de l'Evil Animatronic. [choix] Une pizza de chaque côté, à la hauteur du curseur.
     /// </summary>
     public class PizzaWheel : ModItem
@@ -208,7 +208,7 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
 namespace CalamityFandom.Content.Items.Weapons.Summon
 {
     /// <summary>
-    /// Wiki : Sign of the Operator.txt — fouet unique : une page flottante devant le joueur lâche sans arrêt de courtes
+    /// Wiki: Sign of the Operator.txt — fouet unique : une page flottante devant le joueur lâche sans arrêt de courtes
     /// tentacules-fouets ; Operator Sickness 3 s. Butin du Tall Man.
     /// [choix] La page dure le temps de l'utilisation et lâche une tentacule toutes les 6 images vers le curseur ;
     /// « Operator Sickness » n'existe pas encore : Ichor 3 s à la place.
@@ -243,7 +243,7 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
 namespace CalamityFandom.Content.Items.PermanentBoosters
 {
     /// <summary>
-    /// Wiki : Elder Berry.txt — donne pour toujours un dash, lancé par une touche (« Elder Berry Dash »). Butin en
+    /// Wiki: Elder Berry.txt — donne pour toujours un dash, lancé par une touche (« Elder Berry Dash »). Butin en
     /// Revengeance (Yggdrasil Ent...). [choix] Dash de 14 px par image dans la direction du joueur, 1 s d'attente.
     /// </summary>
     public class ElderBerry : WikiBooster
@@ -284,7 +284,7 @@ namespace CalamityFandom.Content.Items.PermanentBoosters
 namespace CalamityFandom.Content.Items.Accessories
 {
     /// <summary>
-    /// Wiki : Metamorphic Stone.txt — accessoire qui invoque un Earth Elemental (126 dégâts d'invocation) : ruées, rafales
+    /// Wiki: Metamorphic Stone.txt — accessoire qui invoque un Earth Elemental (126 dégâts d'invocation) : ruées, rafales
     /// de pierres terminées par une grosse pierre qui éclate, coups de bras à 600 % (War Cleave et Armor Crunch).
     /// [choix] Une attaque toutes les 2 s qui tourne entre les trois ; War Cleave porté, Armor Crunch de Calamity.
     /// </summary>

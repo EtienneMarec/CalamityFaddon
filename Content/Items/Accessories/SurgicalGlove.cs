@@ -7,7 +7,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Accessories
 {
     /// <summary>
-    /// Wiki : Surgical Glove.txt — covering inventé par le wiki, lâché par le Plaguebringer Goliath (WikiLoot) :
+    /// Wiki: Surgical Glove.txt — covering inventé par le wiki, lâché par le Plaguebringer Goliath (WikiLoot) :
     /// +12 % de vitesse et de dégâts au corps à corps, +3 % de critique, +8 % de dégâts true melee (ne se cumule pas avec
     /// la Titan Glove et ses améliorations, Notes), immunité à la Plague ; les attaques de mêlée et leurs projectiles
     /// infligent la Plague (25 % : 6 s, 37,5 % : 4 s, 37,5 % : 2 s, Notes). Rareté 8, vente 12 or.

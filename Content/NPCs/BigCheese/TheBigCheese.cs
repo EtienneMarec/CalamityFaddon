@@ -16,7 +16,7 @@ using Terraria.Utilities;
 namespace CalamityFandom.Content.NPCs.BigCheese
 {
     /// <summary>
-    /// Wiki : The Big Cheese.txt — PNJ vendeur de Godseeker Mode (500 000 PV, 60 de défense, recul 20 %) fait de fromage :
+    /// Wiki: The Big Cheese.txt — PNJ vendeur de Godseeker Mode (500 000 PV, 60 de défense, recul 20 %) fait de fromage :
     /// arrive dans une maison libre quand un joueur a au moins 5 Deep Brie dans son inventaire ; se défend avec des Cheese
     /// Cutters. Boutique : Cheese 5 or, Deep Brie 3 or (dans l'Abyss), Gouda Job 40 or (après la Boss Rush). Noms et
     /// répliques de la page (selon la Party Girl, la nuit après Astrum Aureus, la pluie, l'orage, le vent, la Blood Moon, la
@@ -162,7 +162,7 @@ namespace CalamityFandom.Content.NPCs.BigCheese
     }
 
     /// <summary>
-    /// Wiki : Deep Brie.txt — page écrite pour le mod (citée par les pages Cheese et The Big Cheese, sans page sur le Fandom) :
+    /// Wiki: Deep Brie.txt — page écrite pour le mod (citée par les pages Cheese et The Big Cheese, sans page sur le Fandom) :
     /// Calamity++ seulement. Un Cheese jeté dans la couche la plus profonde de l'Abyss devient du Deep Brie (même nombre) ;
     /// en avoir 5 sur soi fait venir The Big Cheese, qui en vend ensuite (3 or, dans l'Abyss).
     /// [choix] Simple matériau (pas de buff), rareté et prix du Cheese ; image du Cheese teintée de bleu (pas d'image sur le
@@ -220,7 +220,7 @@ namespace CalamityFandom.Content.NPCs.BigCheese
     }
 
     /// <summary>
-    /// Wiki : Gouda Job.txt — vendu par The Big Cheese (40 or, après la Boss Rush). La page n'a pas d'infobox : seulement la
+    /// Wiki: Gouda Job.txt — vendu par The Big Cheese (40 or, après la Boss Rush). La page n'a pas d'infobox : seulement la
     /// phrase « it's a job that's a gouda job... », reprise en infobulle.
     /// [choix] Objet sans effet (rien ne le décrit), empilable, rareté violette (après la Boss Rush).
     /// </summary>

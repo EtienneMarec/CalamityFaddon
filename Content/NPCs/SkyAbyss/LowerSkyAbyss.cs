@@ -183,7 +183,7 @@ namespace CalamityFandom.Content.NPCs.SkyAbyss
     }
 
     /// <summary>
-    /// Wiki : Illuminal Crystalfish.txt — poisson de cristal de la couche basse : fonce sur ses ennemis (contact
+    /// Wiki: Illuminal Crystalfish.txt — poisson de cristal de la couche basse : fonce sur ses ennemis (contact
     /// 320 → 620 en Death, Moon Burnt 5 → 20 s) ; n'attaque pas le joueur (page du biome) mais les Hyperfish, l'Esserwyrm,
     /// les Skyline Sharks et tout ce que les Sky Lacians prennent pour un requin. Death : un fantôme toutes les 5 s, à vie
     /// infinie, qui meurt avec lui. 4 000 → 12 000 PV, défense 60.
@@ -278,7 +278,7 @@ namespace CalamityFandom.Content.NPCs.SkyAbyss
     }
 
     /// <summary>
-    /// Wiki : Sky Lacian.txt — fonce sur les Skyline Sharks et les Skylac Dustfish (contact 180 → 480) ; n'attaque pas le
+    /// Wiki: Sky Lacian.txt — fonce sur les Skyline Sharks et les Skylac Dustfish (contact 180 → 480) ; n'attaque pas le
     /// joueur, sauf s'il l'attaque : il devient un « requin » (Shark Mistake tant que le poisson vit) pour les Sky Lacians et
     /// les Illuminal Crystalfish. Death : plus rapide, flammes d'Evercold (120, 5 s) ; sous 30 % de vie, les flammes
     /// tournent autour de lui et lui donnent 30 défense. 8 000 → 22 000 PV, défense 60. Le 1er juin : « Baby Eater ».
@@ -433,7 +433,7 @@ namespace CalamityFandom.Content.NPCs.SkyAbyss
     }
 
     /// <summary>
-    /// Wiki : Skylac Dustfish.txt — nage de gauche à droite jusqu'à ce qu'on le frappe, puis lâche des nuages de Skylac Sand
+    /// Wiki: Skylac Dustfish.txt — nage de gauche à droite jusqu'à ce qu'on le frappe, puis lâche des nuages de Skylac Sand
     /// qui blessent (200 → 800). Death : invisible 4 s et nage vers le joueur après un coup. 4 000 → 12 000 PV, défense 0.
     /// </summary>
     public class SkylacDustfish : SkyAbyssFish
@@ -520,7 +520,7 @@ namespace CalamityFandom.Content.NPCs.SkyAbyss
     }
 
     /// <summary>
-    /// Wiki : Stratosoul.txt — petite âme qui tourne autour des Sky Lacians ; si elle voit un joueur ou un Skyline Shark,
+    /// Wiki: Stratosoul.txt — petite âme qui tourne autour des Sky Lacians ; si elle voit un joueur ou un Skyline Shark,
     /// tourne autour de lui et lui donne Shark Mistake (20 s). Death : ralentit aussi, Soul Circle (immobile tant que les âmes
     /// autour vivent), plus de vie et de défense ; erre en groupes de 5 à la frontière des deux couches. 400 → 3 600 PV,
     /// défense 5 → 60, insensible au recul.
@@ -618,7 +618,7 @@ namespace CalamityFandom.Content.NPCs.SkyAbyss
     }
 
     /// <summary>
-    /// Wiki : (Shark Mistake) — « everyone thinks youre a shark, accept it » : les Sky Lacians et Illuminal Crystalfish
+    /// Wiki: (Shark Mistake) — « everyone thinks youre a shark, accept it » : les Sky Lacians et Illuminal Crystalfish
     /// vous attaquent. Débuff de Sky Lacian et de Stratosoul.
     /// </summary>
     public class SharkMistake : ModBuff

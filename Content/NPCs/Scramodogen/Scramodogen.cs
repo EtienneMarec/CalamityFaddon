@@ -18,7 +18,7 @@ using Terraria.ModLoader.IO;
 namespace CalamityFandom.Content.NPCs.Scramodogen
 {
     /// <summary>
-    /// Wiki : Scramodogen.txt — Cryogen vert (aussi la variante « Modicum » de la page Cryogen, section Challenges) : 15 000 PV,
+    /// Wiki: Scramodogen.txt — Cryogen vert (aussi la variante « Modicum » de la page Cryogen, section Challenges) : 15 000 PV,
     /// 45 de défense, bouclier de 500 PV. Invoqué avec une Cryo Key dans la forêt en surface, une fois Cryogen, Pathogen et
     /// Pyrogen vaincus (<see cref="ScramodogenSummon"/>). Phase 1 : vole lentement, tire des scram shards (45). Phase 2, bouclier
     /// brisé : plus rapide, scramo flames (60, « fire debuff » = On Fire!). Phase 3 sous 5 000 PV : bien plus rapide, un peu
@@ -411,7 +411,7 @@ namespace CalamityFandom.Content.NPCs.Scramodogen
     }
 
     /// <summary>
-    /// Wiki : Scramodogens soul.txt — lâché par Scramodogen ; clic droit : « this soul is special a green esscence you feel ».
+    /// Wiki: Scramodogens soul.txt — lâché par Scramodogen ; clic droit : « this soul is special a green esscence you feel ».
     /// Équipé : 2 cœurs de plus (+40 PV max), ailes vertes qui tiennent 15 s, et des orbes vertes qui protègent des chutes.
     /// [choix] Ailes : celles de la Leaf Wings (vertes) avec 15 s de vol ; orbes = poussière verte en chute, pas de dégâts de
     /// chute ; rareté Lime, 4 pièces d'or ; nom « Scramodogen's Soul » (texte des pages, le titre est « Scramodogens soul »).

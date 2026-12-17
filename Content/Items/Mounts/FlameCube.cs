@@ -9,7 +9,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Mounts
 {
     /// <summary>
-    /// Wiki : Flame Cube.txt — forme exhumée de l'Exo Box (Exhume, Brimstone Locus : déjà déclaré dans WikiTools1130).
+    /// Wiki: Flame Cube.txt — forme exhumée de l'Exo Box (Exhume, Brimstone Locus : déjà déclaré dans WikiTools1130).
     /// Invoque le Brimthrone, chaise volante comme l'UFO du Cosmic Car Key : 51 mph horizontalement et verticalement, 62 mph
     /// au plus en diagonale ; « Exo Chair Speed Up » maintenue : la vitesse monte de façon exponentielle, sans plafond ;
     /// toucher un bloc au-delà de 80 mph tue le joueur.

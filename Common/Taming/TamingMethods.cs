@@ -12,12 +12,12 @@ using Fight = CalamityFandom.Common.Taming.TamingSystem.Fight;
 namespace CalamityFandom.Common.Taming
 {
     /// <summary>
-    /// Méthodes de la page Taming vérifiées à chaque tick (serveur ou solo). Les méthodes vues par un client (nourriture,
-    /// livres, ruées, chat, dégâts reçus) sont dans <see cref="TamingPlayer"/> et <see cref="TamingGlobalTile"/>.
+    /// Taming page methods checked on each tick (server or single player). The methods seen by a client (food,
+    /// books, dashes, chat, damage taken) are in <see cref="TamingPlayer"/> and <see cref="TamingGlobalTile"/>.
     /// </summary>
     public static class TamingMethods
     {
-        /// <summary>Projectile tiré par l'objet (repli sur les ID connus si l'échantillon n'en a pas).</summary>
+        /// <summary>Projectile fired by the item (falls back on the known IDs if the sample has none).</summary>
         public static int Shoot(int item)
         {
             int shoot = ContentSamples.ItemsByType[item].shoot;
@@ -32,19 +32,19 @@ namespace CalamityFandom.Common.Taming
             };
         }
 
-        /// <summary>Golem : délai minimal entre deux coups comptés pour un même ballon (une demi-seconde).</summary>
+        /// <summary>Golem: minimum delay between two counted hits for the same ball (half a second).</summary>
         public const int BeachBallCooldown = 30;
 
-        /// <summary>Queen Slime : nombre de ballons qui la font passer en phase 2 (page Taming).</summary>
+        /// <summary>Queen Slime: number of balloons that put her in phase 2 (Taming page).</summary>
         public const int QueenSlimePhase2 = 50;
 
-        /// <summary>[choix] Durée minimale du Slimed posé par un jet de Slime Gun sur King Slime (3 s).</summary>
+        /// <summary>[choix] Minimum duration of the Slimed applied by a Slime Gun spray on King Slime (3 s).</summary>
         public const int SlimedTicks = 3 * 60;
 
         public static readonly int[] Boulders =
             { ProjectileID.Boulder, ProjectileID.BouncyBoulder, ProjectileID.LifeCrystalBoulder, ProjectileID.MoonBoulder, ProjectileID.MiniBoulder };
 
-        /// <summary>Projectiles d'une méthode qui ne doivent pas blesser ce boss (sinon la tentative échoue).</summary>
+        /// <summary>Projectiles of a method that must not hurt this boss (otherwise the attempt fails).</summary>
         public static bool IsMethodProjectile(int projType, int npcType)
         {
             var e = TamingSystem.EntryOf(npcType);
@@ -59,18 +59,18 @@ namespace CalamityFandom.Common.Taming
             };
         }
 
-        /// <summary>Tours autour du boss (Eye of Cthulhu, Polyphemalus) : f.Progress = tours complets dans le même sens.</summary>
+        /// <summary>Laps around the boss (Eye of Cthulhu, Polyphemalus): f.Progress = full laps in the same direction.</summary>
         private static void Laps(Entry e, Fight f, NPC npc, Player p)
         {
-            // [validé 31/10] Seul le mouvement du joueur compte : angle de son ancienne et de sa nouvelle position,
-            // vues depuis la même position de l'œil (ses charges ne font ni tourner ni annuler le compteur).
-            // f.B : angle cumulé (signé), f.C : plus grand |f.B| atteint dans ce sens.
+            // [validé 31/10] Only the player's movement counts: angle of their old and new position,
+            // seen from the same position of the eye (its charges neither turn nor reset the counter).
+            // f.B: accumulated (signed) angle, f.C: largest |f.B| reached in this direction.
             Vector2 oldCenter = p.oldPosition + p.Size / 2f;
             float turned = MathHelper.WrapAngle((p.Center - npc.Center).ToRotation() - (oldCenter - npc.Center).ToRotation());
             f.B += turned;
             f.C = Math.Max(f.C, Math.Abs(f.B));
-            // [validé 31/10] Changement de sens : un tour entier en arrière remet le compteur à zéro (un quart de tour
-            // laissait les esquives des charges de l'œil effacer les tours)
+            // [validé 31/10] Change of direction: a full lap backwards resets the counter (a quarter lap
+            // let the dodges of the eye's charges erase the laps)
             if (Math.Abs(f.B) < f.C - MathHelper.TwoPi)
             {
                 bool hadProgress = f.Progress > 0f || f.C > MathHelper.Pi;
@@ -92,9 +92,9 @@ namespace CalamityFandom.Common.Taming
             Player p = TamingSystem.Nearest(npc);
             switch (e.Key)
             {
-                // « Spray King Slime with the Slime Gun for a combined total of 5 minutes » : [validé 31/10] temps passé
-                // Slimed, quand ce Slimed vient du Slime Gun (f.Flag). Chaque jet qui le touche applique au moins
-                // SlimedTicks de Slimed (le jeu garde la durée la plus longue).
+                // "Spray King Slime with the Slime Gun for a combined total of 5 minutes": [validé 31/10] time spent
+                // Slimed, when that Slimed comes from the Slime Gun (f.Flag). Each spray that hits him applies at least
+                // SlimedTicks of Slimed (the game keeps the longest duration).
                 case "King Slime":
                     if (Touching(npc, Shoot(ItemID.SlimeGun), countOnce: false, kill: false) > 0)
                     {
@@ -106,16 +106,16 @@ namespace CalamityFandom.Common.Taming
                     else if (f.Flag)
                         f.Progress++;
                     break;
-                // [validé 31/10] Calamity++ (objectif 3) : un mini-jeu de l'Old Man toutes les 30 s de combat, chez le joueur qui
-                // a gagné le bras de fer (sinon le plus proche) : 1 bonneteau, 2 Simon (0 bras de fer, si Skeletron est venu
-                // autrement). f.Flag : jeu ouvert ; f.A : temps de combat depuis le dernier.
+                // [validé 31/10] Calamity++ (goal 3): an Old Man minigame every 30 s of fighting, on the player who
+                // won the arm wrestle (otherwise the nearest one): 1 shell game, 2 Simon (0 arm wrestle, if Skeletron came
+                // another way). f.Flag: game open; f.A: fight time since the last one.
                 case OldManWrestle.Key:
-                    // Pas de nouveau jeu pendant le calme final
+                    // No new game during the final calm period
                     if (e.Goal <= 1 || f.Progress >= e.Goal)
                         break;
                     if (f.Flag)
                     {
-                        // Sécurité : réponse jamais reçue (déconnexion) au bout de 2 min
+                        // Safety: answer never received (disconnection) after 2 min
                         if (++f.A > 120 * 60)
                             f.Flag = false;
                         break;
@@ -129,8 +129,8 @@ namespace CalamityFandom.Common.Taming
                     f.A = 0f;
                     TamingSystem.OpenOldManGame(gamer.whoAmI, (int)f.Progress % 3);
                     break;
-                // « Lead ... to the Ocean » : [validé 31/10] la vraie mer, pas la Sulphurous Sea (l'Aquatic Scourge y apparaît :
-                // il faut le ramener de l'autre côté du monde)
+                // "Lead ... to the Ocean": [validé 31/10] the real sea, not the Sulphurous Sea (the Aquatic Scourge spawns there:
+                // it must be brought back to the other side of the world)
                 case "Desert Scourge":
                 case "Aquatic Scourge":
                     if (p != null && p.ZoneBeach && !p.Calamity().ZoneSulphur)
@@ -140,14 +140,14 @@ namespace CalamityFandom.Common.Taming
                     if (p != null && p.Calamity().ZoneCalamity)
                         f.Progress++;
                     break;
-                // « Lead Pyrogen into the Surface Snow biome » : la neige en surface seulement (pas la toundra souterraine)
-                // [choix] Acidsighter : l'Océan propre « soigne » l'œil (pas sur la page Taming : proposition à valider)
+                // "Lead Pyrogen into the Surface Snow biome": surface snow only (not the underground tundra)
+                // [choix] Acidsighter: the clean Ocean "heals" the eye (not on the Taming page: proposal to validate)
                 case "Grand Thunder Cnidrion":
                 case "Acidsighter":
                     if (p != null && p.ZoneBeach && !p.Calamity().ZoneSulphur)
                         f.Progress++;
                     break;
-                // « Lead the Wall of Bronze to the opposite side of the world » : [choix] il arrive à 100 blocs du bord opposé
+                // "Lead the Wall of Bronze to the opposite side of the world": [choix] it arrives 100 blocks from the opposite edge
                 case "The Wall of Bronze":
                     if (npc.ai[0] != 0f && (npc.ai[0] > 0f ? npc.Center.X > Main.maxTilesX * 16f - 1600f : npc.Center.X < 1600f))
                         f.Progress = e.Goal;
@@ -156,45 +156,45 @@ namespace CalamityFandom.Common.Taming
                     if (p != null && p.ZoneSnow && p.ZoneOverworldHeight)
                         f.Progress++;
                     break;
-                // [choix, à valider] Ionogen : le mener dans le Désert (surface ou souterrain)
-                // [choix, à valider] Oxygen : le mener dans la forêt en surface
+                // [choix, to be validated] Ionogen: lead it into the Desert (surface or underground)
+                // [choix, to be validated] Oxygen: lead it into the surface forest
                 case Content.NPCs.Oxygen.Oxygen.TamingKey:
                     if (p != null && p.ZoneForest && p.ZoneOverworldHeight)
                         f.Progress++;
                     break;
-                // [choix, à valider] Scramodogen : le mener dans la Jungle en surface
+                // [choix, to be validated] Scramodogen: lead it into the surface Jungle
                 case Content.NPCs.Scramodogen.Scramodogen.TamingKey:
                     if (p != null && p.ZoneJungle && p.ZoneOverworldHeight)
                         f.Progress++;
                     break;
-                // [choix, à valider] Supreme Cryogen : le mener dans l'Underworld
+                // [choix, to be validated] Supreme Cryogen: lead it into the Underworld
                 case Content.NPCs.SupremeCryogen.SupremeCryogen.TamingKey:
                     if (p != null && p.ZoneUnderworldHeight)
                         f.Progress++;
                     break;
-                // [choix, à valider] Pathogen : le joueur reste à moins de 15 blocs de la Nurse
+                // [choix, to be validated] Pathogen: the player stays within 15 blocks of the Nurse
                 case Content.NPCs.Pathogen.Pathogen.TamingKey:
                     if (p != null && Main.npc.Any(n => n.active && n.type == NPCID.Nurse && n.Distance(p.Center) < 15 * 16f))
                         f.Progress++;
                     break;
-                // [choix, à valider] Carcinogen : le joueur dans l'eau, le boss à moins de 30 blocs
+                // [choix, to be validated] Carcinogen: the player in water, the boss within 30 blocks
                 case Content.NPCs.Carcinogen.Carcinogen.TamingKey:
                     if (p != null && p.wet && !p.lavaWet && !p.honeyWet && p.Distance(npc.Center) < 30 * 16f)
                         f.Progress++;
                     break;
-                // [choix, à valider] Hydrogen : le joueur dans l'eau du Sunken Sea, le boss à moins de 30 blocs
+                // [choix, to be validated] Hydrogen: the player in Sunken Sea water, the boss within 30 blocks
                 case Content.NPCs.Hydrogen.Hydrogen.TamingKey:
                 case Content.NPCs.Hydrogen.DihydrogenMonoxide.TamingKey:
                     if (p != null && p.wet && !p.lavaWet && !p.honeyWet && p.Calamity().ZoneSunkenSea && p.Distance(npc.Center) < 30 * 16f)
                         f.Progress++;
                     break;
-                // [choix, à valider] Pandora : une note d'instrument (début d'utilisation) à moins de 40 blocs
+                // [choix, to be validated] Pandora: an instrument note (start of use) within 40 blocks
                 case Content.NPCs.Pandora.Pandora.TamingKey:
                     if (p != null && p.itemAnimation > 0 && p.itemAnimation == p.itemAnimationMax && p.Distance(npc.Center) < 40 * 16f
                         && p.HeldItem.type is ItemID.Harp or ItemID.Bell or ItemID.IvyGuitar or ItemID.DrumSet or ItemID.MagicalHarp)
                         f.Progress++;
                     break;
-                // [choix, à valider] The Forbidden Lantern : le joueur tient une torche à moins de 40 blocs
+                // [choix, to be validated] The Forbidden Lantern: the player holds a torch within 40 blocks
                 case Content.NPCs.ForbiddenLantern.TheForbiddenLantern.TamingKey:
                     if (p != null && ItemID.Sets.Torches[p.HeldItem.type] && p.Distance(npc.Center) < 40 * 16f)
                         f.Progress++;
@@ -203,24 +203,24 @@ namespace CalamityFandom.Common.Taming
                     if (p != null && (p.ZoneDesert || p.ZoneUndergroundDesert))
                         f.Progress++;
                     break;
-                // « Make 30 circles around the Eye of Cthulhu. All circles must be in the same direction »
+                // "Make 30 circles around the Eye of Cthulhu. All circles must be in the same direction"
                 case "Eye of Cthulhu":
-                // « Perform 70 laps around polyphemalus » (page Taming, 30/11 ; avant : concours de regards proposé faute de l'avoir vu)
+                // "Perform 70 laps around polyphemalus" (Taming page, 30/11; before: staring contest proposed for lack of having seen it)
                 case "Polyphemalus":
                     if (p != null)
                         Laps(e, f, npc, p);
                     break;
-                // « Lead the Wall of Flesh to the Guide ... at most 50 blocks from each other ... the eyes and/or the mouth »
+                // "Lead the Wall of Flesh to the Guide ... at most 50 blocks from each other ... the eyes and/or the mouth"
                 case "Wall of Flesh":
                     foreach (var guide in Main.ActiveNPCs)
                         if (guide.type == NPCID.Guide && Main.npc.Any(w => w.active && e.Types.Contains(w.type) && w.Distance(guide.Center) <= 50 * 16))
                             f.Progress = e.Goal;
                     break;
-                // « Throw 100 Sparkle Slime Balloons at Queen Slime ... At 50 balloons, she will enter phase 2 »
+                // "Throw 100 Sparkle Slime Balloons at Queen Slime ... At 50 balloons, she will enter phase 2"
                 case "Queen Slime":
                     f.Progress += Touching(npc, Shoot(ItemID.GelBalloon), countOnce: true, kill: true);
-                    // [technique, retour du 13/12] Son IA (Terraria et Calamity) passe en vol sous la moitié de sa vie : elle
-                    // est mise juste sous la moitié, sans que ça compte comme une blessure (vie retenue mise à jour)
+                    // [technique, feedback of 13/12] Her AI (Terraria and Calamity) switches to flight under half her life: she
+                    // is set just under half, without it counting as a wound (retained life updated)
                     if (f.Progress >= QueenSlimePhase2 && npc.life >= npc.lifeMax / 2)
                     {
                         npc.life = npc.lifeMax / 2 - 1;
@@ -228,17 +228,17 @@ namespace CalamityFandom.Common.Taming
                         npc.netUpdate = true;
                     }
                     break;
-                // [choix, à valider] Olistene : un joueur dans une pièce fermée (logement valide) de Caelus, contrôle toutes les
-                // 30 images (comme le souffle de Caelus)
+                // [choix, to be validated] Olistene: a player in a closed room (valid housing) of Caelus, checked every
+                // 30 frames (like Caelus' breath)
                 case Content.NPCs.Olistene.Olistene.TamingKey:
                     if (Main.GameUpdateCount % 30 == 0 && Content.Subworlds.Caelus.Caelus.Active
                         && Main.player.Any(pl => pl.active && !pl.dead && InRoom(pl)))
                         f.Progress += 30;
                     break;
-                // « Stare at each twin for at least 1 minute. You cannot break line of sight for more then 1 second » :
-                // [validé 13/12] regarder = garder le curseur de la souris sur l'œil (TwinStare). Un œil fini le reste.
-                // Calamity++ : 40 s chacun, 3 s de répit, et [validé 13/12] le premier fini passe en phase 2 (TwinsEnrage) : sa
-                // vie est mise juste sous 40 % (seuil de Terraria ; Calamity change d'œil plus tôt), sans compter comme une blessure
+                // "Stare at each twin for at least 1 minute. You cannot break line of sight for more then 1 second":
+                // [validé 13/12] staring = keeping the mouse cursor on the eye (TwinStare). A finished eye stays finished.
+                // Calamity++: 40 s each, 3 s of respite, and [validé 13/12] the first one finished goes to phase 2 (TwinsEnrage): its
+                // life is set just under 40% (Terraria's threshold; Calamity switches eyes earlier), without counting as a wound
                 case "The Twins":
                     for (int i = 0; i < 2; i++)
                     {
@@ -273,39 +273,39 @@ namespace CalamityFandom.Common.Taming
                     }
                     f.Progress = Math.Min(f.Ints[0], f.Ints[1]);
                     break;
-                // « Have the Skull equipped » (pendant une minute d'affilée)
+                // "Have the Skull equipped" (for one minute in a row)
                 case "Skeletron Prime":
                     if (Main.player.Any(pl => pl.active && !pl.dead && pl.Distance(npc.Center) < 1600f && HasSkull(pl)))
                         f.Progress++;
                     else
                         f.Progress = 0;
                     break;
-                // « Survive on the surface with Plantera for 3 minutes »
+                // "Survive on the surface with Plantera for 3 minutes"
                 case "Plantera":
                     if (p != null && (p.ZoneOverworldHeight || p.ZoneSkyHeight))
                         f.Progress++;
                     else
                         f.Progress = 0;
                     break;
-                // « Give Calamitas a hug » : une seconde au contact
+                // "Give Calamitas a hug": one second of contact
                 case "Calamitas":
                     if (p != null && p.Hitbox.Intersects(npc.Hitbox))
                         f.Progress++;
                     else
                         f.Progress = 0;
                     break;
-                // « Use 200 Green Solution with the Clentaminator on the Plaguebringer Goliath »
+                // "Use 200 Green Solution with the Clentaminator on the Plaguebringer Goliath"
                 case "The Plaguebringer Goliath":
                     f.Progress += Touching(npc, Shoot(ItemID.GreenSolution), countOnce: true, kill: false);
                     break;
-                // « Bring Duke Fishron to one naturally spawning Truffle Worm »
+                // "Bring Duke Fishron to one naturally spawning Truffle Worm"
                 case "Duke Fishron":
                     foreach (var worm in Main.ActiveNPCs)
                         if ((worm.type == NPCID.TruffleWorm || worm.type == NPCID.TruffleWormDigger) && worm.releaseOwner == 255
                             && worm.Distance(npc.Center) < 160f)
                             f.Progress = e.Goal;
                     break;
-                // « Survive from dawn to dusk »
+                // "Survive from dawn to dusk"
                 case "Empress of Light":
                     if (Main.dayTime && !f.WasDay)
                         f.Flag = true;
@@ -313,54 +313,54 @@ namespace CalamityFandom.Common.Taming
                         f.Progress = e.Goal;
                     f.WasDay = Main.dayTime;
                     break;
-                // « Cause Ravager to fall into a pool of Shimmer »
-                // [validé 31/10] Un bassin naturel de l'Aether, pas un bassin fait à la main : [choix] au moins 30 blocs
-                // d'Aetherium à moins de 30 blocs du Ravager
+                // "Cause Ravager to fall into a pool of Shimmer"
+                // [validé 31/10] A natural pool of the Aether, not a hand-made pool: [choix] at least 30 blocks
+                // of Aetherium within 30 blocks of the Ravager
                 case "Ravager":
                     if (npc.shimmerWet && NaturalAether(npc.Center))
                         f.Progress = e.Goal;
                     break;
-                // « Have Astrum Deus be hit by a fallen star »
+                // "Have Astrum Deus be hit by a fallen star"
                 case "Astrum Deus":
-                    // Chaque étoile compte (une dans la page ; Calamity++ : 3)
+                    // Each star counts (one in the page; Calamity++: 3)
                     foreach (var seg in Main.ActiveNPCs)
                         if (e.Types.Contains(seg.type))
                             f.Progress += Touching(seg, ProjectileID.FallingStar, countOnce: true, kill: true);
                     break;
-                // « Give the Dragonfolly a Yharon Soul Fragment » : le fragment lâché au sol doit toucher l'oiseau
+                // "Give the Dragonfolly a Yharon Soul Fragment": the fragment dropped on the ground must touch the bird
                 case "The Dragonfolly":
                     if (Give(npc, ModContent.ItemType<YharonSoulFragment>()))
                         f.Progress = e.Goal;
                     break;
-                // « Bring Moon Lord to the 4th layer of the abyss, and wait for a Colossal Squid to spawn » (f.Flag :
-                // calmar apparu pendant le combat, TamingGlobalNPC.OnSpawn)
+                // "Bring Moon Lord to the 4th layer of the abyss, and wait for a Colossal Squid to spawn" (f.Flag:
+                // squid spawned during the fight, TamingGlobalNPC.OnSpawn)
                 case "Moon Lord":
                     if (f.Flag && Main.player.Any(pl => pl.active && !pl.dead && pl.Calamity().ZoneAbyssLayer4 && pl.Distance(npc.Center) < 4000f))
                         f.Progress = e.Goal;
                     break;
-                // « Take Providence to all 4 corners of the world »
+                // "Take Providence to all 4 corners of the world"
                 case "Providence, the Profaned Goddess":
                     int corner = Corner(npc.Center);
                     if (corner >= 0)
                         f.Ints[0] |= 1 << corner;
                     f.Progress = System.Numerics.BitOperations.PopCount((uint)f.Ints[0]);
                     break;
-                // « Hit a beach ball 50 times while Golem is alive. Beachball hits by Golem will count towards this
-                // total » : [validé 31/10] un coup = le ballon entre en contact avec un joueur ou avec Golem (tête,
-                // poings, corps) ; au plus un coup par ballon toutes les demi-secondes. Le ballon ne blesse pas Golem.
-                // « Have both slime gods absorb 20 of their respective Blight Slime » : une Blight Slime qui touche le
-                // Paladin de sa couleur disparaît et compte pour lui (Ints[0] ébène, Ints[1] crimulan) ; le progrès est le
-                // plus petit des deux
+                // "Hit a beach ball 50 times while Golem is alive. Beachball hits by Golem will count towards this
+                // total": [validé 31/10] a hit = the ball touches a player or Golem (head,
+                // fists, body); at most one hit per ball every half second. The ball does not hurt Golem.
+                // "Have both slime gods absorb 20 of their respective Blight Slime": a Blight Slime that touches the
+                // Paladin of its color disappears and counts for it (Ints[0] ebonian, Ints[1] crimulan); the progress is the
+                // smaller of the two
                 case TamingGlobalNPC.SlimeGodKey:
                     Absorb(ModContent.NPCType<CalamityMod.NPCs.SlimeGod.EbonianPaladin>(), ModContent.NPCType<CalamityMod.NPCs.NormalNPCs.EbonianBlightSlime>(), ref f.Ints[0]);
                     Absorb(ModContent.NPCType<CalamityMod.NPCs.SlimeGod.CrimulanPaladin>(), ModContent.NPCType<CalamityMod.NPCs.NormalNPCs.CrimulanBlightSlime>(), ref f.Ints[1]);
                     f.Progress = Math.Min(f.Ints[0], f.Ints[1]);
                     break;
-                // « Have five new Town NPCs move into the brimstone crag while the Brimstone Elemental is alive. Note that if
-                // the player doesn't have any remaining npcs that have not moved in yet, that respawning npcs will count » :
-                // un PNJ de ville qui prend une maison dans la Brimstone Crag pendant la tentative compte (une fois par PNJ ;
-                // un PNJ mort qui revient est un nouveau PNJ). Ceux qui y vivaient déjà au début ne comptent pas (f.Flag).
-                // Les arrivées sont accélérées pendant la tentative (TamingProgression).
+                // "Have five new Town NPCs move into the brimstone crag while the Brimstone Elemental is alive. Note that if
+                // the player doesn't have any remaining npcs that have not moved in yet, that respawning npcs will count":
+                // a town NPC that takes a house in the Brimstone Crag during the attempt counts (once per NPC;
+                // a dead NPC that comes back is a new NPC). Those already living there at the start do not count (f.Flag).
+                // Arrivals are sped up during the attempt (TamingProgression).
                 case "Brimstone Elemental":
                     foreach (var town in Main.ActiveNPCs)
                     {
@@ -375,10 +375,10 @@ namespace CalamityFandom.Common.Taming
                         if (f.Flag)
                             f.Progress++;
                     }
-                    // Premier passage : on vient de noter ceux qui vivaient déjà dans la Crag
+                    // First pass: we just recorded those already living in the Crag
                     f.Flag = true;
                     break;
-                // « Spawn 100 goldfish and allow Leviathan to kill them » : un Goldfish touché par Leviathan meurt et compte
+                // "Spawn 100 goldfish and allow Leviathan to kill them": a Goldfish touched by Leviathan dies and counts
                 case TamingGlobalNPC.LeviathanKey:
                     foreach (var levi in Main.ActiveNPCs)
                     {
@@ -412,12 +412,12 @@ namespace CalamityFandom.Common.Taming
                         g.TouchedGolem = golem;
                     }
                     break;
-                // « Allow Ceaseless Void to absorb 50 rolling Boulders »
+                // "Allow Ceaseless Void to absorb 50 rolling Boulders"
                 case "Ceaseless Void":
                     foreach (int boulder in Boulders)
                         f.Progress += Touching(npc, boulder, countOnce: true, kill: true);
                     break;
-                // « Feed 10 Wyverns »
+                // "Feed 10 Wyverns"
                 case "Storm Weaver":
                     foreach (var wyvern in Main.ActiveNPCs)
                     {
@@ -433,7 +433,7 @@ namespace CalamityFandom.Common.Taming
                 case TamingSystem.SupremeCalamitasKey:
                     SupremeCalamitasQuit.Tick(f, npc);
                     break;
-                // « Survive for 8 (Signus) / 5 (Yharon) minutes without taking damage » : TamingSystem.ReportHurt remet à zéro
+                // "Survive for 8 (Signus) / 5 (Yharon) minutes without taking damage": TamingSystem.ReportHurt resets it
                 case "Signus, Envoy of the Devourer":
                 case "Jungle Dragon, Yharon":
                     if (p != null)
@@ -459,8 +459,8 @@ namespace CalamityFandom.Common.Taming
         }
 
         /// <summary>
-        /// Maison dans la Brimstone Crag : en enfer, et plus de 500 blocs de Brimstone Slag ou d'Infernal Suevite autour
-        /// (la règle de Calamity pour un joueur, BrimstoneCragsBiome, appliquée à une zone de 120 × 80 blocs).
+        /// House in the Brimstone Crag: in hell, with more than 500 blocks of Brimstone Slag or Infernal Suevite around
+        /// (Calamity's rule for a player, BrimstoneCragsBiome, applied to a 120 × 80 block area).
         /// </summary>
         private static bool NaturalAether(Vector2 center)
         {
@@ -491,8 +491,8 @@ namespace CalamityFandom.Common.Taming
             return false;
         }
 
-        /// <summary>[validé 13/12] Le Skull porté en vrai casque (case de tête de l'armure), pas en apparence : il faut se
-        /// séparer du bonus d'ensemble de son armure. (Avant : seules les cases d'accessoires étaient regardées.)</summary>
+        /// <summary>[validé 13/12] The Skull worn as a real helmet (head slot of the armor), not as vanity: one must give up
+        /// the set bonus of their armor. (Before: only the accessory slots were checked.)</summary>
         private static bool HasSkull(Player p) => p.armor[0].type == ItemID.Skull;
 
         private static bool InRoom(Player p)
@@ -501,7 +501,7 @@ namespace CalamityFandom.Common.Taming
             return WorldGen.InWorld(t.X, t.Y, 10) && Main.tile[t.X, t.Y].WallType > 0 && WorldGen.StartRoomCheck(t.X, t.Y);
         }
 
-        /// <summary>Coin du monde (0 haut gauche, 1 haut droit, 2 bas gauche, 3 bas droit) où se trouve la position, ou -1.</summary>
+        /// <summary>World corner (0 top left, 1 top right, 2 bottom left, 3 bottom right) where the position is, or -1.</summary>
         public static int Corner(Vector2 pos)
         {
             int x = (int)(pos.X / 16f), y = (int)(pos.Y / 16f);
@@ -511,7 +511,7 @@ namespace CalamityFandom.Common.Taming
             return col < 0 || row < 0 ? -1 : row * 2 + col;
         }
 
-        /// <summary>Projectiles de ce type qui touchent le PNJ ; countOnce : chacun ne compte qu'une fois.</summary>
+        /// <summary>Projectiles of this type that hit the NPC; countOnce: each one counts only once.</summary>
         private static int Touching(NPC npc, int projType, bool countOnce, bool kill)
         {
             if (projType <= 0)
@@ -536,7 +536,7 @@ namespace CalamityFandom.Common.Taming
             return count;
         }
 
-        /// <summary>Un objet de ce type, au sol, touche le PNJ : il est consommé (un exemplaire).</summary>
+        /// <summary>An item of this type, on the ground, touches the NPC: it is consumed (one copy).</summary>
         private static bool Give(NPC npc, int itemType)
         {
             for (int i = 0; i < Main.maxItems; i++)

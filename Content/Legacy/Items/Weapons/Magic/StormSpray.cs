@@ -1,4 +1,4 @@
-// Adapté de Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
+// Adapted from Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
 // SPDX-FileCopyrightText: Azafure, LLC
 // SPDX-FileCopyrightText: 2026 Etienne Marec (adaptation)
 // SPDX-License-Identifier: LicenseRef-Calamity
@@ -10,7 +10,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Magic
 {
     /// <summary>
-    /// Wiki : Storm Spray.txt — bâton du Desert Scourge (retiré de Calamity) : un jet d'eau qui laisse goutter des
+    /// Wiki: Storm Spray.txt — bâton du Desert Scourge (retiré de Calamity) : un jet d'eau qui laisse goutter des
     /// traînées d'eau. Valeurs de l'infobox (identiques au vieux code, vente 40 argent). Lâché par le Desert Scourge
     /// (butin du wiki), élément Water par le système d'éléments.
     /// </summary>

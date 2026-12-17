@@ -20,7 +20,7 @@ using Terraria.ObjectData;
 namespace CalamityFandom.Content.Items.Tools
 {
     /// <summary>
-    /// Wiki : The WOBbler.txt — hamaxe (The Wall of Bronze) ; clic droit : lance un petit glacier qui tombe, glisse au sol,
+    /// Wiki: The WOBbler.txt — hamaxe (The Wall of Bronze) ; clic droit : lance un petit glacier qui tombe, glisse au sol,
     /// rebondit sur les murs et disparaît au bout de 6 s (Frozen 5 s). [choix] « toolspeed 40 » contredit le reste : cadence
     /// 4 ; hache 200 % et marteau 200 (absents). Frozen des ennemis = Exo Freeze du mod (gel des PNJ).
     /// </summary>
@@ -69,7 +69,7 @@ namespace CalamityFandom.Content.Items.Tools
     }
 
     /// <summary>
-    /// Wiki : Large Father.txt — foreuse (The Wall of Bronze), deuxième pioche la plus rapide ; clic droit : un grand coup
+    /// Wiki: Large Father.txt — foreuse (The Wall of Bronze), deuxième pioche la plus rapide ; clic droit : un grand coup
     /// en arc qui frappe fort et creuse une large zone devant le joueur. [choix] Pioche 250 %, cadence 2 (la Crystyl
     /// Crusher, la plus rapide, est à 1) ; zone de 7×7 blocs devant le joueur ; coup lent (30 images).
     /// </summary>
@@ -146,7 +146,7 @@ namespace CalamityFandom.Content.Items.Tools
 
 namespace CalamityFandom.Content.Items.Pets
 {
-    /// <summary>Wiki : Heavy Metal Trash Can.txt — familier : une mini Hitori qui suit le joueur (The Wall of Bronze, Expert).</summary>
+    /// <summary>Wiki: Heavy Metal Trash Can.txt — familier : une mini Hitori qui suit le joueur (The Wall of Bronze, Expert).</summary>
     public class HeavyMetalTrashCan : WikiPetItem
     {
         protected override int PetType => ModContent.ProjectileType<Projectiles.Pets.MiniBocchi>();
@@ -251,7 +251,7 @@ namespace CalamityFandom.Content.Projectiles.WikiBG
 namespace CalamityFandom.Content.Items.Placeables
 {
     /// <summary>
-    /// Wiki : Ancient Console.txt — meuble 3×3 du Brimstone Crag (pioche 300, ni explosifs) : clic droit avec une Bloody Vein en
+    /// Wiki: Ancient Console.txt — meuble 3×3 du Brimstone Crag (pioche 300, ni explosifs) : clic droit avec une Bloody Vein en
     /// main pour invoquer The Wall of Bronze ; la veine reste ensuite dans la console, qui l'invoque d'un simple clic droit.
     /// Une nouvelle console se pêche dans le Brimstone Crag après Yharon. [choix] 1 prise sur 20 dans la lave du Crag, Yharon
     /// vaincu ou apprivoisé ; pas de console posée dans les mondes existants (génération du monde pas faite).

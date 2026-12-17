@@ -72,7 +72,7 @@ namespace CalamityFandom.Content.NPCs.Lot1203Town
     }
 
     /// <summary>
-    /// Wiki : The Turtle.txt — PNJ vendeur (250 PV, 15 défense, recul 50 %) toujours nommé Mikey. Arrive dans une maison
+    /// Wiki: The Turtle.txt — PNJ vendeur (250 PV, 15 défense, recul 50 %) toujours nommé Mikey. Arrive dans une maison
     /// libre après The Wall of Bronze si un joueur porte une armure Spectre complète ; se défend au Rocket Launcher.
     /// Boutique : Rocket Launcher 10 or, Iron Pickaxe 6 argent, Diamond Robe 5 or, Rocket I 50 cuivre, Artisan Loaf 12 or.
     /// [choix] Roquettes de 40 dégâts toutes les 30 images ; « porte une armure Spectre » : casque (masque ou capuche),
@@ -162,7 +162,7 @@ namespace CalamityFandom.Content.NPCs.Lot1203Town
     }
 
     /// <summary>
-    /// Wiki : Arc.txt — « Polter-Arc », PNJ vendeuse de Hardmode (300 000 PV, 90 défense, pas de recul) toujours nommée
+    /// Wiki: Arc.txt — « Polter-Arc », PNJ vendeuse de Hardmode (300 000 PV, 90 défense, pas de recul) toujours nommée
     /// Polter : arrive après Polterghast si un Town Cat est là ; se défend avec des Phantom Blasts (Moon Burnt =
     /// Nightwither, 15 s). Boutique de la page ; Keelhaul après The Devourer of Gods.
     /// [choix] Phantom Blast : âme perdue de Terraria, 120 dégâts, toutes les 30 images ; prix « {{value|0|0|0|0|1}} » du

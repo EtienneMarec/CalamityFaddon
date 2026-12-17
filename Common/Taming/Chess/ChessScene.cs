@@ -10,36 +10,36 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Common.Taming.Chess
 {
     /// <summary>
-    /// Partie d'échecs face à un adversaire (Holographic Chessboard) : le Brain of Cthulhu (Taming), ou [validé 31/10]
-    /// n'importe quel autre PNJ à moins de 10 blocs, PNJ de la ville compris, hors boss (ça ne fait rien, c'est pour le
-    /// plaisir) ; personne à portée : même mise en scène, « Sit at the chessboard and play with yourself » à la place de
-    /// l'adversaire. Tout s'arrête
-    /// pendant la partie (joueurs, ennemis, boss et ses attaques, projectiles). [validé 31/10] Mise en scène, dans
-    /// l'ordre : la table, la chaise du joueur puis celle de l'adversaire apparaissent une par une (dessinées par-dessus
-    /// le décor) ; le joueur va s'asseoir ; l'adversaire va à sa chaise, reculée selon la largeur de son sprite ; ils se
-    /// serrent la main (un Creeper, « œil » du Brain of Cthulhu, vient à la main du joueur ; un autre adversaire
-    /// sautille) ; puis le plateau s'ouvre. La table reste jusqu'à la fin du combat contre un boss, et disparaît à la
-    /// fin de la partie contre un autre PNJ. [choix] Durées ci-dessous ; tout le monde est figé, aussi en multijoueur.
+    /// Chess game against an opponent (Holographic Chessboard): the Brain of Cthulhu (Taming), or [validé 31/10]
+    /// any other NPC within 10 blocks, town NPCs included, bosses excluded (it does nothing, it is just for
+    /// fun); nobody in range: same staging, "Sit at the chessboard and play with yourself" in place of
+    /// the opponent. Everything stops
+    /// during the game (players, enemies, the boss and its attacks, projectiles). [validé 31/10] Staging, in
+    /// order: the table, the player's chair then the opponent's appear one by one (drawn over
+    /// the scenery); the player goes to sit down; the opponent goes to its chair, pushed back by its sprite's width; they
+    /// shake hands (a Creeper, "eye" of the Brain of Cthulhu, comes to the player's hand; any other opponent
+    /// hops); then the board opens. The table stays until the end of a boss fight, and disappears at the
+    /// end of the game against another NPC. [choix] Durations below; everyone is frozen, in multiplayer too.
     /// </summary>
     public class ChessScene : ModSystem
     {
         public const int TableAt = 0, PlayerChairAt = 15, OpponentChairAt = 30;
         public const int PlayerMoveAt = 45, OpponentMoveAt = 105, HandshakeAt = 155, IntroTicks = 215;
-        /// <summary>[validé 31/10] La table apparaît à 7 blocs devant le joueur (5 à 10 demandés), posée sur le sol.</summary>
+        /// <summary>[validé 31/10] The table appears 7 blocks in front of the player (5 to 10 asked), standing on the ground.</summary>
         public const float TableDistance = 7 * 16f;
-        /// <summary>Hauteur de l'assise : joueur et adversaire sont posés dessus, à la même hauteur.</summary>
+        /// <summary>Seat height: player and opponent sit on it, at the same height.</summary>
         public const float SeatHeight = 12f;
-        /// <summary>Distance entre le centre de la table et la chaise du joueur.</summary>
+        /// <summary>Distance between the table's center and the player's chair.</summary>
         public const float ChairOffset = 40f;
-        /// <summary>Portée pour un adversaire qui n'est pas un boss : 10 blocs.</summary>
+        /// <summary>Range for an opponent that is not a boss: 10 blocks.</summary>
         public const float MobRange = 160f;
-        /// <summary>[validé 31/10] Chaise du Brain of Cthulhu reculée de 7,5 blocs en plus : son aura cachait la scène.</summary>
+        /// <summary>[validé 31/10] Brain of Cthulhu's chair pushed back 7.5 more blocks: its aura hid the scene.</summary>
         public const float BrainExtraReach = 120f;
 
-        /// <summary>Position de départ de chaque adversaire (par joueur), là où les PNJ sont gérés.</summary>
+        /// <summary>Starting position of each opponent (per player), where NPCs are handled.</summary>
         private static readonly Dictionary<int, Vector2> opponentFrom = new();
 
-        /// <summary>Un joueur joue aux échecs face à un adversaire, ou fait le bras de fer avec l'Old Man : le monde est figé.</summary>
+        /// <summary>A player is playing chess against an opponent, or arm wrestling the Old Man: the world is frozen.</summary>
         public static bool Frozen
         {
             get
@@ -68,10 +68,10 @@ namespace CalamityFandom.Common.Taming.Chess
         public override void ClearWorld() => opponentFrom.Clear();
 
         /// <summary>
-        /// [validé 31/10] Pas de partie contre un boss avant la fin de son apparition. Calamity donne au Brain of Cthulhu une
-        /// animation d'apparition (tremblement, sortie du sol ou du ciel, cri au bout de 4 s, fin vers 7 s ; 2 s de moins
-        /// invoqué par objet), dans l'état 0 ou 1 de son IA (ai[0]) : le plateau attend qu'elle soit finie. Sans cette IA :
-        /// 2 s depuis son apparition (le cri Roar_0 dure 1,98 s, <see cref="ChessBossAge"/>).
+        /// [validé 31/10] No game against a boss before its spawn is over. Calamity gives the Brain of Cthulhu a
+        /// spawn animation (shaking, rising from the ground or the sky, roar after 4 s, end around 7 s; 2 s less
+        /// when summoned by an item), in state 0 or 1 of its AI (ai[0]): the board waits until it is over. Without this AI:
+        /// 2 s after it spawned (the Roar_0 roar lasts 1.98 s, <see cref="ChessBossAge"/>).
         /// </summary>
         public const int RoarTicks = 120;
 
@@ -89,12 +89,12 @@ namespace CalamityFandom.Common.Taming.Chess
             return false;
         }
 
-        /// <summary>Un PNJ peut jouer aux échecs pour le plaisir (PNJ de la ville compris) : pas un boss ni un morceau de boss du Taming.</summary>
+        /// <summary>An NPC can play chess for fun (town NPCs included): not a boss nor a piece of a Taming boss.</summary>
         public static bool CanPlay(NPC npc) =>
             npc.active && !npc.boss && !NPCID.Sets.ProjectileNPC[npc.type] && npc.lifeMax > 5
             && (npc.realLife < 0 || npc.realLife == npc.whoAmI) && TamingSystem.EntryOf(npc.type) == null;
 
-        /// <summary>Recul de la chaise de l'adversaire : la moitié de la largeur de son sprite, plus la moitié de la table.</summary>
+        /// <summary>Push-back of the opponent's chair: half its sprite's width, plus half the table.</summary>
         public static float ReachFor(NPC npc)
         {
             float width = npc.frame.Width > 0 ? npc.frame.Width * npc.scale : npc.width;
@@ -102,8 +102,8 @@ namespace CalamityFandom.Common.Taming.Chess
         }
 
         /// <summary>
-        /// Le joueur local commence la partie face à <paramref name="opponent"/> (appelé par le plateau) ; null : personne,
-        /// la chaise d'en face reste vide.
+        /// The local player starts the game against <paramref name="opponent"/> (called by the board); null: nobody,
+        /// the opposite chair stays empty.
         /// </summary>
         public static void Begin(NPC opponent)
         {
@@ -117,7 +117,7 @@ namespace CalamityFandom.Common.Taming.Chess
             {
                 if (p.type != tableType || p.owner != player.whoAmI)
                     continue;
-                // Même adversaire : la table est déjà là (on saute la pose des meubles) ; sinon, on la range
+                // Same opponent: the table is already there (furniture placement skipped); otherwise, it is put away
                 if ((int)p.ai[1] == opponentIndex)
                 {
                     table = p.Center;
@@ -133,7 +133,7 @@ namespace CalamityFandom.Common.Taming.Chess
             TamingSystem.ReportChess(true, table, preAge, opponentIndex, reach);
         }
 
-        /// <summary>État d'un joueur (localement, ou reçu du réseau).</summary>
+        /// <summary>A player's state (local, or received from the network).</summary>
         public static void Set(int who, bool open, Vector2 table, int preAge, int opponent, float reach)
         {
             var chess = Main.player[who].GetModPlayer<ChessPlayer>();
@@ -146,22 +146,22 @@ namespace CalamityFandom.Common.Taming.Chess
                 opponentFrom[who] = Main.npc[opponent].Center;
         }
 
-        /// <summary>Le plateau s'ouvre quand la mise en scène est finie.</summary>
+        /// <summary>The board opens when the staging is over.</summary>
         public static bool IntroDone(Player player)
         {
             var chess = player.GetModPlayer<ChessPlayer>();
             return !chess.Open || chess.Age >= IntroTicks;
         }
 
-        /// <summary>Où l'adversaire s'assoit : centré sur sa chaise, le bas de son sprite sur l'assise.</summary>
+        /// <summary>Where the opponent sits: centered on its chair, the bottom of its sprite on the seat.</summary>
         public static Vector2 OpponentSeat(ChessPlayer chess, NPC npc) =>
             new Vector2(chess.Table.X + chess.Reach, chess.Table.Y - SeatHeight - npc.height / 2f);
 
         public static Vector2 PlayerSeat(ChessPlayer chess) => chess.Table + new Vector2(-ChairOffset, -SeatHeight);
 
         /// <summary>
-        /// Sol sous un point : premier bloc plein sous de l'air, cherché de 4 blocs au-dessus à 16 en dessous (sinon le
-        /// point lui-même : la table peut flotter, ce n'est pas grave).
+        /// Ground under a point: first solid block under air, searched from 4 blocks above to 16 below (otherwise the
+        /// point itself: the table may float, it does not matter).
         /// </summary>
         private static Vector2 Ground(Vector2 point)
         {
@@ -180,7 +180,7 @@ namespace CalamityFandom.Common.Taming.Chess
             return point;
         }
 
-        /// <summary>Main du joueur pendant la poignée de main (même calcul partout).</summary>
+        /// <summary>The player's hand during the handshake (same computation everywhere).</summary>
         public static Vector2 HandPosition(Player player, uint age) =>
             player.MountedCenter + new Vector2(player.direction * 24f, 4f + 5f * System.MathF.Sin(age * 0.5f));
 
@@ -190,7 +190,7 @@ namespace CalamityFandom.Common.Taming.Chess
             return t * t * (3f - 2f * t);
         }
 
-        // Déplacement de l'adversaire et poignée de main (les PNJ sont figés : on les place nous-mêmes)
+        // Opponent movement and handshake (NPCs are frozen: we place them ourselves)
         public override void PostUpdateNPCs()
         {
             if (Main.netMode == NetmodeID.MultiplayerClient)
@@ -221,8 +221,8 @@ namespace CalamityFandom.Common.Taming.Chess
         }
 
         /// <summary>
-        /// [validé 31/10] Ennemis en plusieurs morceaux (Wyvern, vers) : les morceaux (realLife = l'adversaire) suivent la
-        /// tête du même déplacement.
+        /// [validé 31/10] Enemies made of several pieces (Wyvern, worms): the pieces (realLife = the opponent) follow the
+        /// head by the same movement.
         /// </summary>
         private static void MoveParts(NPC opponent, Vector2 delta, uint age)
         {
@@ -237,7 +237,7 @@ namespace CalamityFandom.Common.Taming.Chess
             }
         }
 
-        /// <summary>Le Creeper le plus proche (un œil du Brain of Cthulhu) vient serrer la main du joueur.</summary>
+        /// <summary>The nearest Creeper (an eye of the Brain of Cthulhu) comes to shake the player's hand.</summary>
         private static void ShakeWithCreeper(Player player, uint age)
         {
             NPC eye = null;
@@ -254,8 +254,8 @@ namespace CalamityFandom.Common.Taming.Chess
     }
 
     /// <summary>
-    /// [validé 31/10] Pas d'apparition d'ennemis pendant une partie : le monde est figé, mais le jeu continuait à en faire
-    /// apparaître, et ils arrivaient tous d'un coup à la fin.
+    /// [validé 31/10] No enemy spawns during a game: the world is frozen, but the game kept spawning them,
+    /// and they all arrived at once at the end.
     /// </summary>
     public class ChessNoSpawns : GlobalNPC
     {
@@ -266,7 +266,7 @@ namespace CalamityFandom.Common.Taming.Chess
         }
     }
 
-    /// <summary>Âge des boss qui jouent aux échecs (compté partout, serveur et clients).</summary>
+    /// <summary>Age of the bosses that play chess (counted everywhere, server and clients).</summary>
     public class ChessBossAge : GlobalNPC
     {
         public int Age;
@@ -278,20 +278,20 @@ namespace CalamityFandom.Common.Taming.Chess
         public override void PostAI(NPC npc) => Age++;
     }
 
-    /// <summary>État de la partie d'échecs d'un joueur : contrôles coupés, trajet jusqu'à sa chaise, bras tendu.</summary>
+    /// <summary>State of a player's chess game: controls cut, walk to the chair, arm stretched out.</summary>
     public class ChessPlayer : ModPlayer
     {
         public bool Open;
-        /// <summary>Bras de fer avec l'Old Man en cours (Skeletron) : le monde est figé aussi, sans mise en scène.</summary>
+        /// <summary>Arm wrestle with the Old Man in progress (Skeletron): the world is frozen too, without staging.</summary>
         public bool Wrestling;
-        /// <summary>Début de la mise en scène (Main.GameUpdateCount).</summary>
+        /// <summary>Start of the staging (Main.GameUpdateCount).</summary>
         public uint Start;
-        /// <summary>Milieu du bas de la table.</summary>
+        /// <summary>Middle of the table's bottom.</summary>
         public Vector2 Table;
         public int Opponent = -1;
-        /// <summary>Distance du centre de la table à la chaise de l'adversaire.</summary>
+        /// <summary>Distance from the table's center to the opponent's chair.</summary>
         public float Reach;
-        /// <summary>Où se tenait le joueur (local) avant d'aller s'asseoir.</summary>
+        /// <summary>Where the (local) player stood before going to sit down.</summary>
         public Vector2 From;
 
         public uint Age => Main.GameUpdateCount - Start;
@@ -315,8 +315,8 @@ namespace CalamityFandom.Common.Taming.Chess
         }
 
         /// <summary>
-        /// Le joueur local va à sa chaise, tourné vers l'adversaire. Appelé avant et après le mouvement du jeu (les
-        /// corrections de collision passent entre les deux), sans le décalage de marche (gfxOffY) resté figé.
+        /// The local player goes to their chair, facing the opponent. Called before and after the game's movement (the
+        /// collision corrections happen in between), without the walking offset (gfxOffY) that stayed frozen.
         /// </summary>
         private void PlaceOnSeat()
         {
@@ -329,7 +329,7 @@ namespace CalamityFandom.Common.Taming.Chess
             Player.direction = 1;
         }
 
-        // Pas de coups pendant la partie, sans l'invulnérabilité du jeu (qui fait clignoter le joueur)
+        // No hits during the game, without the game's invulnerability (which makes the player blink)
         public override bool CanBeHitByNPC(NPC npc, ref int cooldownSlot) => !ChessScene.Frozen;
 
         public override bool CanBeHitByProjectile(Projectile proj) => !ChessScene.Frozen;
@@ -337,13 +337,13 @@ namespace CalamityFandom.Common.Taming.Chess
         public override void PostUpdate()
         {
             PlaceOnSeat();
-            // Personne en face : le message apparaît au-dessus de la chaise vide, au moment où l'adversaire viendrait
+            // Nobody opposite: the message appears above the empty chair, at the moment the opponent would come
             if (Open && Opponent < 0 && Age == ChessScene.OpponentMoveAt && Player.whoAmI == Main.myPlayer)
             {
                 var chair = new Rectangle((int)(Table.X + Reach) - 40, (int)Table.Y - 80, 80, 40);
                 CombatText.NewText(chair, Color.Gold, Terraria.Localization.Language.GetTextValue("Mods.CalamityFandom.Taming.Chess.Alone"), true);
             }
-            // Poignée de main : le bras avant se tend vers l'œil (Brain of Cthulhu) ou vers l'adversaire
+            // Handshake: the front arm stretches towards the eye (Brain of Cthulhu) or towards the opponent
             if (!Open || Opponent < 0 || Age < ChessScene.HandshakeAt || Age > ChessScene.IntroTicks)
                 return;
             Vector2 target = ChessScene.HandPosition(Player, Age);
@@ -354,8 +354,8 @@ namespace CalamityFandom.Common.Taming.Chess
     }
 
     /// <summary>
-    /// Table et chaises en bois de la partie d'échecs (dessin seulement) : ai[0] = recul de la chaise de l'adversaire,
-    /// ai[1] = adversaire. Les meubles apparaissent un par un ; retirés à la fin du combat (boss) ou de la partie.
+    /// Wooden table and chairs of the chess game (drawing only): ai[0] = push-back of the opponent's chair,
+    /// ai[1] = opponent. The furniture appears one piece at a time; removed at the end of the fight (boss) or of the game.
     /// </summary>
     public class ChessTable : ModProjectile
     {
@@ -379,7 +379,7 @@ namespace CalamityFandom.Common.Taming.Chess
         {
             Projectile.velocity = Vector2.Zero;
             Age++;
-            // Pose de chaque meuble : bruit et poussière de bois
+            // Each piece of furniture placed: sound and wood dust
             float x = Age == ChessScene.TableAt + 1 ? 0f : Age == ChessScene.PlayerChairAt + 1 ? -ChessScene.ChairOffset
                 : Age == ChessScene.OpponentChairAt + 1 ? Projectile.ai[0] : float.NaN;
             if (!float.IsNaN(x))
@@ -389,7 +389,7 @@ namespace CalamityFandom.Common.Taming.Chess
                 for (int i = 0; i < 8; i++)
                     Dust.NewDust(spot - new Vector2(12f), 24, 24, DustID.WoodFurniture);
             }
-            // Gardée tant que la partie dure ; face à un boss, jusqu'à la fin du combat
+            // Kept while the game lasts; against a boss, until the end of the fight
             int index = (int)Projectile.ai[1];
             Player owner = Main.player[Projectile.owner];
             var chess = owner.GetModPlayer<ChessPlayer>();
@@ -411,14 +411,14 @@ namespace CalamityFandom.Common.Taming.Chess
             Main.instance.LoadTiles(TileID.Chairs);
             Texture2D table = TextureAssets.Tile[TileID.Tables].Value;
             Texture2D chair = TextureAssets.Tile[TileID.Chairs].Value;
-            // Projectile.Center = milieu du bas de la table
+            // Projectile.Center = middle of the table's bottom
             Vector2 floor = Projectile.Center;
-            // Table en bois : 3 × 2 cases (rangées de 16 et 18 px, cadres espacés de 18 px)
+            // Wooden table: 3 × 2 tiles (rows of 16 and 18 px, frames 18 px apart)
             if (Age > ChessScene.TableAt)
                 for (int x = 0; x < 3; x++)
                     for (int y = 0; y < 2; y++)
                         DrawPiece(table, new Rectangle(x * 18, y * 18, 16, y == 0 ? 16 : 18), floor + new Vector2(-24 + x * 16, -32 + y * 16));
-            // Chaises en bois : 1 × 2 cases (16 et 18 px) ; cadre 0 tourné vers la gauche, 18 vers la droite
+            // Wooden chairs: 1 × 2 tiles (16 and 18 px); frame 0 faces left, 18 faces right
             for (int y = 0; y < 2; y++)
             {
                 if (Age > ChessScene.PlayerChairAt)

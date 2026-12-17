@@ -10,7 +10,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Weapons.Rogue
 {
     /// <summary>
-    /// Wiki : Poison I-Bee.txt — boomerang spy inventé par le wiki, lâché par le Plaguebringer Goliath (WikiLoot) : disques
+    /// Wiki: Poison I-Bee.txt — boomerang spy inventé par le wiki, lâché par le Plaguebringer Goliath (WikiLoot) : disques
     /// rapides qui libèrent des épines en touchant (35 % des dégâts, ignorent l'invulnérabilité) ; attaque furtive : le
     /// disque projette des graines dans tous les sens. Plague : 4 s (disque), 3 s (épine), 2 s (graine). Valeurs du wiki :
     /// 70 dégâts, recul 4, use 15, rareté 8, vente 16 or. [choix] 3 épines par coup, une graine toutes les 8 ticks ;

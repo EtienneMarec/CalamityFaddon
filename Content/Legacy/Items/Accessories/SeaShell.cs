@@ -1,4 +1,4 @@
-// Adapté de Calamity Mod (retiré le 11/06/2022, commit 538b602700), © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
+// Adapted from Calamity Mod (removed on 2022-06-11, commit 538b602700), © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
 // SPDX-FileCopyrightText: Azafure, LLC
 // SPDX-FileCopyrightText: 2026 Etienne Marec (adaptation)
 // SPDX-License-Identifier: LicenseRef-Calamity
@@ -9,7 +9,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Accessories
 {
     /// <summary>
-    /// Wiki : Sea Shell.txt — covering retiré de Calamity avant 2.0.1.005 : 3 de défense ; dans un liquide, +3 de défense,
+    /// Wiki: Sea Shell.txt — covering retiré de Calamity avant 2.0.1.005 : 3 de défense ; dans un liquide, +3 de défense,
     /// +5 % de réduction des dégâts, +15 % de vitesse (wiki ; 10 % dans le vieux code) et déplacement libre. Lâché par les
     /// Sea Snail (WikiLoot). Rareté 2, vente 40 argent.
     /// </summary>

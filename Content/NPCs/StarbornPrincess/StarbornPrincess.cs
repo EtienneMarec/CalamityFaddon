@@ -18,7 +18,7 @@ using Terraria.Utilities;
 namespace CalamityFandom.Content.NPCs.StarbornPrincess
 {
     /// <summary>
-    /// Wiki : Starborn Princess.txt — PNJ vendeuse de Godseeker Mode (200 000 PV, 60 de défense), toujours nommée Deimos ; arrive
+    /// Wiki: Starborn Princess.txt — PNJ vendeuse de Godseeker Mode (200 000 PV, 60 de défense), toujours nommée Deimos ; arrive
     /// après Providence ; se défend avec des lances sacrées (Holy Flames 3 s, God Slayer Inferno 3,5 s). Boutique de la page,
     /// Transmogrification (second bouton, <see cref="TransmogUI"/>). Après Umbrus, elle lâche la Star Flare (page de l'arme).
     /// [choix] Feuille d'animation faite de l'image unique du wiki ; lances de 150 dégâts ; Bloodstone après Polterghast (la
@@ -222,7 +222,7 @@ namespace CalamityFandom.Content.NPCs.StarbornPrincess
         }
     }
 
-    /// <summary>Wiki : Divine Core.txt — objet acheté à la Starborn Princess ; sert à fabriquer le Profaned Soul Crystal.</summary>
+    /// <summary>Wiki: Divine Core.txt — objet acheté à la Starborn Princess ; sert à fabriquer le Profaned Soul Crystal.</summary>
     public class DivineCore : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;
@@ -238,7 +238,7 @@ namespace CalamityFandom.Content.NPCs.StarbornPrincess
         }
     }
 
-    /// <summary>Wiki : Deimos Plushie.txt — meuble de 3 × 3 vendu par la Starborn Princess.</summary>
+    /// <summary>Wiki: Deimos Plushie.txt — meuble de 3 × 3 vendu par la Starborn Princess.</summary>
     public class DeimosPlushie : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;

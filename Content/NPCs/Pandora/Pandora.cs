@@ -20,7 +20,7 @@ using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 namespace CalamityFandom.Content.NPCs.Pandora
 {
     /// <summary>
-    /// Wiki : Pandora_ the Hypnotized Witch.txt — boss Hardmode, partout : invoquée par un Skeletron Mask dans un Ashen Chest
+    /// Wiki: Pandora_ the Hypnotized Witch.txt — boss Hardmode, partout : invoquée par un Skeletron Mask dans un Ashen Chest
     /// renommé « Infernal_Fire.exe » pendant une Blood Moon. Se téléporte près du joueur pour attaquer. Salves de Shadow Balls
     /// (1/2/3) et de boules de feu (2/3/4) qui poursuivent un moment (Daybroken) ; après 5 (4 en Expert) salves : murs de
     /// lasers (gauche-droite, haut-bas, gauche-droite, haut-bas, les 4), puis lasers concentrés en éventail (3/6, Marked),
@@ -389,7 +389,7 @@ namespace CalamityFandom.Content.NPCs.Pandora
     }
 
     /// <summary>
-    /// Wiki : Baby Skeletron Head_exe.txt — serviteur de Pandora (Revengeance) : 399 PV, 999 de défense, 80 % de réduction,
+    /// Wiki: Baby Skeletron Head_exe.txt — serviteur de Pandora (Revengeance) : 399 PV, 999 de défense, 80 % de réduction,
     /// insensible aux debuffs ; vole lentement vers le joueur comme le Dungeon Guardian en crachant du feu grégeois de
     /// près (Dragon Fire 3 s) et tire des lasers concentrés de loin ; contact : Whispering Death 1 s (5 s en Death).
     /// [technique] « Les projectiles à tête chercheuse le visent en priorité » n'est pas fait. [choix] Feu toutes les 8

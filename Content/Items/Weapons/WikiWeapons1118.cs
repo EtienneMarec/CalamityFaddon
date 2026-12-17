@@ -19,7 +19,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki : Terriblade.txt — chaque coup tire au hasard un effet parmi neuf : coup normal, On Fire! 3 s, glaçon (Glacial
+    /// Wiki: Terriblade.txt — chaque coup tire au hasard un effet parmi neuf : coup normal, On Fire! 3 s, glaçon (Glacial
     /// State 3 s), éclair à un endroit de l'écran (Electrified 3 s), Bleeding 3 s, lancer en boomerang qui se plante 5 s dans
     /// l'ennemi, éclats autour du joueur (20 % des dégâts), lancer qui ricoche au sol, coup vers le haut qui projette le
     /// joueur. Vaporfied 1,5 s à chaque coup.
@@ -101,7 +101,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
         }
     }
 
-    /// <summary>Wiki : Sea Stone Sickle.txt — faucille en Sea Stone, sans effet.</summary>
+    /// <summary>Wiki: Sea Stone Sickle.txt — faucille en Sea Stone, sans effet.</summary>
     public class SeaStoneSickle : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;
@@ -120,7 +120,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
         }
     }
 
-    /// <summary>Wiki : Auric Sword.txt — épée d'avant Hardmode sans effet, frappe automatique.</summary>
+    /// <summary>Wiki: Auric Sword.txt — épée d'avant Hardmode sans effet, frappe automatique.</summary>
     public class AuricSword : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;
@@ -140,7 +140,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
         }
     }
 
-    /// <summary>Wiki : Raito.txt — épée de vraie mêlée, amélioration de l'Excalibur ; 10 % de critique.</summary>
+    /// <summary>Wiki: Raito.txt — épée de vraie mêlée, amélioration de l'Excalibur ; 10 % de critique.</summary>
     public class Raito : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;
@@ -169,7 +169,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
     }
 
     /// <summary>
-    /// Wiki : Majestic Gar.txt — grande portée, chaque coup baisse la défense de l'ennemi de 1 ; si elle est à 0 ou moins,
+    /// Wiki: Majestic Gar.txt — grande portée, chaque coup baisse la défense de l'ennemi de 1 ; si elle est à 0 ou moins,
     /// le joueur récupère 3 PV. [choix] Grande portée : taille x1,5.
     /// </summary>
     public class MajesticGar : ModItem
@@ -208,7 +208,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
 
 namespace CalamityFandom.Content.Items.Weapons.Rogue
 {
-    /// <summary>Wiki : Sea Stone Shuriken.txt — shurikens consommables qui traversent jusqu'à 2 ennemis.</summary>
+    /// <summary>Wiki: Sea Stone Shuriken.txt — shurikens consommables qui traversent jusqu'à 2 ennemis.</summary>
     public class SeaStoneShuriken : RogueWeapon
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 99;
@@ -242,7 +242,7 @@ namespace CalamityFandom.Content.Items.Weapons.Rogue
     }
 
     /// <summary>
-    /// Wiki : Dirt Clump.txt — boule de terre consommable (5 par bloc de terre) ; frappe furtive : +50 % de dégâts et se
+    /// Wiki: Dirt Clump.txt — boule de terre consommable (5 par bloc de terre) ; frappe furtive : +50 % de dégâts et se
     /// brise en fragments qui frappent les ennemis proches (4 dégâts).
     /// </summary>
     public class DirtClump : RogueWeapon
@@ -280,7 +280,7 @@ namespace CalamityFandom.Content.Items.Weapons.Rogue
 namespace CalamityFandom.Content.Items.Weapons.Ranged
 {
     /// <summary>
-    /// Wiki : Sillyshark.txt — pistolet rapide (33 % de chance de ne pas consommer de munition) ; une balle sur dix est
+    /// Wiki: Sillyshark.txt — pistolet rapide (33 % de chance de ne pas consommer de munition) ; une balle sur dix est
     /// remplacée par une toux de crottes de nez inoffensives ; Vaporfied 1,5 s par les balles.
     /// </summary>
     public class Sillyshark : ModItem

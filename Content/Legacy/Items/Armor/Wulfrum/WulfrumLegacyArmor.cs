@@ -1,4 +1,4 @@
-// Adapté de Calamity Mod (version de 2022-07, 14d4b448ea), © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
+// Adapted from Calamity Mod (2022-07 version, 14d4b448ea), © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
 // SPDX-FileCopyrightText: Azafure, LLC
 // SPDX-FileCopyrightText: 2026 Etienne Marec (adaptation)
 // SPDX-License-Identifier: LicenseRef-Calamity
@@ -48,7 +48,7 @@ namespace CalamityFandom.Content.Legacy.Items.Armor.Wulfrum
         }
     }
 
-    /// <summary>Wiki : Wulfrum armor.txt — Wulfrum Helm (mêlée) : 3 défense, +10 % de dégâts de mêlée ; ensemble : +100 d'aggro.</summary>
+    /// <summary>Wiki: Wulfrum armor.txt — Wulfrum Helm (mêlée) : 3 défense, +10 % de dégâts de mêlée ; ensemble : +100 d'aggro.</summary>
     [AutoloadEquip(EquipType.Head)]
     public class WulfrumHeadMelee : WulfrumLegacyHead
     {
@@ -61,7 +61,7 @@ namespace CalamityFandom.Content.Legacy.Items.Armor.Wulfrum
         protected override void SetBonus(Player player) => player.aggro += 100;
     }
 
-    /// <summary>Wiki : Wulfrum armor.txt — Wulfrum Headgear (distance) : 2 défense, +10 % de dégâts à distance.</summary>
+    /// <summary>Wiki: Wulfrum armor.txt — Wulfrum Headgear (distance) : 2 défense, +10 % de dégâts à distance.</summary>
     [AutoloadEquip(EquipType.Head)]
     public class WulfrumHeadRanged : WulfrumLegacyHead
     {
@@ -70,7 +70,7 @@ namespace CalamityFandom.Content.Legacy.Items.Armor.Wulfrum
         public override void UpdateEquip(Player player) => player.GetDamage<RangedDamageClass>() += 0.1f;
     }
 
-    /// <summary>Wiki : Wulfrum armor.txt — Wulfrum Visage (magie) : 1 défense, +10 % de dégâts magiques.</summary>
+    /// <summary>Wiki: Wulfrum armor.txt — Wulfrum Visage (magie) : 1 défense, +10 % de dégâts magiques.</summary>
     [AutoloadEquip(EquipType.Head)]
     public class WulfrumHeadMagic : WulfrumLegacyHead
     {
@@ -80,7 +80,7 @@ namespace CalamityFandom.Content.Legacy.Items.Armor.Wulfrum
     }
 
     /// <summary>
-    /// Wiki : Wulfrum armor.txt — Wulfrum Mask (spy) : 1 défense, +10 % de dégâts de spy ; ensemble : furtivité (50 au plus).
+    /// Wiki: Wulfrum armor.txt — Wulfrum Mask (spy) : 1 défense, +10 % de dégâts de spy ; ensemble : furtivité (50 au plus).
     /// </summary>
     [AutoloadEquip(EquipType.Head)]
     public class WulfrumHeadRogue : WulfrumLegacyHead
@@ -99,7 +99,7 @@ namespace CalamityFandom.Content.Legacy.Items.Armor.Wulfrum
         }
     }
 
-    /// <summary>Wiki : Wulfrum armor.txt — Wulfrum Helmet (invocation) : 0 défense, +10 % de dégâts des sbires ; ensemble : +1 sbire.</summary>
+    /// <summary>Wiki: Wulfrum armor.txt — Wulfrum Helmet (invocation) : 0 défense, +10 % de dégâts des sbires ; ensemble : +1 sbire.</summary>
     [AutoloadEquip(EquipType.Head)]
     public class WulfrumHeadSummon : WulfrumLegacyHead
     {
@@ -112,7 +112,7 @@ namespace CalamityFandom.Content.Legacy.Items.Armor.Wulfrum
         protected override void SetBonus(Player player) => player.maxMinions++;
     }
 
-    /// <summary>Wiki : Wulfrum armor.txt — Wulfrum Armor : 2 défense, +3 % de chances de critique.</summary>
+    /// <summary>Wiki: Wulfrum armor.txt — Wulfrum Armor : 2 défense, +3 % de chances de critique.</summary>
     [AutoloadEquip(EquipType.Body)]
     public class WulfrumArmor : ModItem
     {
@@ -129,7 +129,7 @@ namespace CalamityFandom.Content.Legacy.Items.Armor.Wulfrum
         public override void UpdateEquip(Player player) => player.GetCritChance<GenericDamageClass>() += 3;
     }
 
-    /// <summary>Wiki : Wulfrum armor.txt — Wulfrum Leggings : 1 défense, +5 % de vitesse.</summary>
+    /// <summary>Wiki: Wulfrum armor.txt — Wulfrum Leggings : 1 défense, +5 % de vitesse.</summary>
     [AutoloadEquip(EquipType.Legs)]
     public class WulfrumLeggings : ModItem
     {

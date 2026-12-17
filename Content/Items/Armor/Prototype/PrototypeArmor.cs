@@ -78,7 +78,7 @@ namespace CalamityFandom.Content.Items.Armor.Prototype
     public enum PrototypeHead { None, Siberian, Turret, Knight, Headphoned }
 
     /// <summary>
-    /// Wiki : Prototype Armor.txt — ensemble mage (Dress + Springs + un casque). Ensemble : chaque coup reçu fait tomber un
+    /// Wiki: Prototype Armor.txt — ensemble mage (Dress + Springs + un casque). Ensemble : chaque coup reçu fait tomber un
     /// éclair sur les ennemis (200 % des dégâts reçus, Electrified 6 s). Siberian Helm : baguettes × 1,15 ; touche du bonus
     /// d'ensemble : la baguette en main tourne autour de vous (6 au plus, revient après 20 s, tire avec vous à moitié de
     /// dégâts pour 50 % de mana en plus, -2 défense et -3 de régénération chacune).

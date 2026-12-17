@@ -20,7 +20,7 @@ using Terraria.ModLoader;
 
 namespace CalamityFandom.Content.Items.Weapons.Ranged
 {
-    /// <summary>Wiki : Acid Bow.txt — deux flèches ; les Wooden Arrows deviennent des flèches sulfuriques (Irradiated 4 s). Butin de l'Acidsighter.</summary>
+    /// <summary>Wiki: Acid Bow.txt — deux flèches ; les Wooden Arrows deviennent des flèches sulfuriques (Irradiated 4 s). Butin de l'Acidsighter.</summary>
     public class AcidBow : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;
@@ -55,7 +55,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
     }
 
     /// <summary>
-    /// Wiki : Butcher (weapon).txt — tire lentement et mal au début ; la cadence et la précision montent tant qu'on tient la
+    /// Wiki: Butcher (weapon).txt — tire lentement et mal au début ; la cadence et la précision montent tant qu'on tient la
     /// gâchette, jusqu'à 600 % de la cadence de départ. [choix] Pleine cadence en 4 s de tir continu, dispersion de 0,25 à 0 rad.
     /// </summary>
     public class Butcher : ModItem
@@ -102,7 +102,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
         }
     }
 
-    /// <summary>Wiki : Talon Burst.txt — les Wooden Arrows deviennent des Storm Bolts très rapides qui touchent deux fois la même cible. Butin du Grand Thunder Cnidrion.</summary>
+    /// <summary>Wiki: Talon Burst.txt — les Wooden Arrows deviennent des Storm Bolts très rapides qui touchent deux fois la même cible. Butin du Grand Thunder Cnidrion.</summary>
     public class TalonBurst : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;
@@ -137,7 +137,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
     }
 
     /// <summary>
-    /// Wiki : Titanslayer.txt — flot de 8 traits spectraux chercheurs ; une utilisation sur 3 les surcharge : dégâts x6,
+    /// Wiki: Titanslayer.txt — flot de 8 traits spectraux chercheurs ; une utilisation sur 3 les surcharge : dégâts x6,
     /// taille x2, +20 % de critique, et ils éclatent en âmes (25 %). Butin de XB-10 Nortazzo.
     /// [choix] « +500 % de dégâts » = x6 ; 4 âmes par trait.
     /// </summary>
@@ -188,7 +188,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
 
 namespace CalamityFandom.Content.Items.Weapons.Magic
 {
-    /// <summary>Wiki : Aspid Blaster.txt — trois orbes infectés orange qui s'écartent et tombent. Butin des Primal Aspids.</summary>
+    /// <summary>Wiki: Aspid Blaster.txt — trois orbes infectés orange qui s'écartent et tombent. Butin des Primal Aspids.</summary>
     public class AspidBlaster : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;
@@ -220,7 +220,7 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
         }
     }
 
-    /// <summary>Wiki : Caustic Claw.txt — deux vrilles vertes qui tournent au hasard, comme la Shadowflame Hex Doll (Irradiated). Butin de l'Acidsighter.</summary>
+    /// <summary>Wiki: Caustic Claw.txt — deux vrilles vertes qui tournent au hasard, comme la Shadowflame Hex Doll (Irradiated). Butin de l'Acidsighter.</summary>
     public class CausticClaw : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;
@@ -281,7 +281,7 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
 namespace CalamityFandom.Content.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki : Steel Blade.txt — les dégâts de contact du dernier ennemi touché par la lame s'ajoutent à ceux de l'arme ; tire
+    /// Wiki: Steel Blade.txt — les dégâts de contact du dernier ennemi touché par la lame s'ajoutent à ceux de l'arme ; tire
     /// des projectiles d'acier qui suivent les mouvements du joueur. Butin du Ceasing Void.
     /// [choix] Projectile : couteau vanilla gris qui reçoit la vitesse du joueur.
     /// </summary>
@@ -317,7 +317,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
     }
 
     /// <summary>
-    /// Wiki : Swift Sword.txt — plus de dégâts quand on va vite (jusqu'à +80 %, et +30 % de critique) ; Swiftness 10 s quand
+    /// Wiki: Swift Sword.txt — plus de dégâts quand on va vite (jusqu'à +80 %, et +30 % de critique) ; Swiftness 10 s quand
     /// il tue. S'achète au Collector avec son Blueprint. [choix] Maximum atteint à 40 mph (vitesse 20).
     /// </summary>
     public class SwiftSword : ModItem
@@ -352,7 +352,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
     }
 
     /// <summary>
-    /// Wiki : Calamity Sword.txt — rayon d'épée ; s'il touche, il éclate en fragments qui cherchent les ennemis après un
+    /// Wiki: Calamity Sword.txt — rayon d'épée ; s'il touche, il éclate en fragments qui cherchent les ennemis après un
     /// moment (25 % des dégâts) ; On Fire! et Brimstone Flames 5 s ; jusqu'à x3 dans le Brimstone Crag. Amélioration du Swordsplosion.
     /// [choix] x3 dans tout le Brimstone Crag ; 5 fragments, chercheurs après 40 images.
     /// </summary>
@@ -394,7 +394,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
 namespace CalamityFandom.Content.Items.Weapons.Rogue
 {
     /// <summary>
-    /// Wiki : Steel Kunai.txt — flot rapide de kunais à courte portée, qui traversent les blocs, sans gravité, deviennent
+    /// Wiki: Steel Kunai.txt — flot rapide de kunais à courte portée, qui traversent les blocs, sans gravité, deviennent
     /// transparents et tournent un peu vers les ennemis proches ; frappe furtive : chercheurs, ils explosent. Butin de Sigmund.
     /// </summary>
     public class SteelKunai : RogueWeapon

@@ -30,31 +30,31 @@ namespace CalamityFandom.Content.Buffs.Cooldowns
         public override void Unload() => All.Clear();
     }
 
-    /// <summary>Wiki : Blood Frenzy Cooldown.txt — 30 s après Blood Frenzy (Bloodflare mêlée, Auric Tesla).</summary>
+    /// <summary>Wiki: Blood Frenzy Cooldown.txt — 30 s après Blood Frenzy (Bloodflare mêlée, Auric Tesla).</summary>
     public class BloodFrenzyCooldown : ArmorCooldownBuff
     {
         public override string CooldownID => BloodflareFrenzy.ID;
     }
 
-    /// <summary>Wiki : Bloodflare Soul Cooldown.txt — 30 s après Bloodflare Soul (Bloodflare distance, Auric Tesla).</summary>
+    /// <summary>Wiki: Bloodflare Soul Cooldown.txt — 30 s après Bloodflare Soul (Bloodflare distance, Auric Tesla).</summary>
     public class BloodflareSoulCooldown : ArmorCooldownBuff
     {
         public override string CooldownID => BloodflareRangedSet.ID;
     }
 
-    /// <summary>Wiki : God Slayer Cooldown.txt — 35 s après la ruée de God Slayer (Calamity : 45 s, ramené à 35 s).</summary>
+    /// <summary>Wiki: God Slayer Cooldown.txt — 35 s après la ruée de God Slayer (Calamity : 45 s, ramené à 35 s).</summary>
     public class GodSlayerCooldown : ArmorCooldownBuff
     {
         public override string CooldownID => GodSlayerDash.ID;
     }
 
-    /// <summary>Wiki : Tarragon Cloak Cooldown.txt — 30 s après Tarragon Cloak (Tarragon mêlée, Auric Tesla).</summary>
+    /// <summary>Wiki: Tarragon Cloak Cooldown.txt — 30 s après Tarragon Cloak (Tarragon mêlée, Auric Tesla).</summary>
     public class TarragonCloakCooldown : ArmorCooldownBuff
     {
         public override string CooldownID => TarragonCloak.ID;
     }
 
-    /// <summary>Wiki : Tarragon Immunity Cooldown.txt — 25 s après Tarragon Immunity (Tarragon voleur, Auric Tesla).</summary>
+    /// <summary>Wiki: Tarragon Immunity Cooldown.txt — 25 s après Tarragon Immunity (Tarragon voleur, Auric Tesla).</summary>
     public class TarragonImmunityCooldown : ArmorCooldownBuff
     {
         public override string CooldownID => TarragonImmunity.ID;

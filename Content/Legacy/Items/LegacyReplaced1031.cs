@@ -1,4 +1,4 @@
-// Adapté de Calamity Mod (objets retirés ou remplacés en 2022), © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
+// Adapted from Calamity Mod (items removed or replaced in 2022), © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
 // SPDX-FileCopyrightText: Azafure, LLC
 // SPDX-FileCopyrightText: 2026 Etienne Marec (adaptation)
 // SPDX-License-Identifier: LicenseRef-Calamity
@@ -23,7 +23,7 @@ using Terraria.ModLoader;
 
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
 {
-    /// <summary>Wiki : Wulfrum Blade.txt — épée de Wulfrum (coup automatique). Coexiste avec le Wulfrum Screwdriver.</summary>
+    /// <summary>Wiki: Wulfrum Blade.txt — épée de Wulfrum (coup automatique). Coexiste avec le Wulfrum Screwdriver.</summary>
     public class WulfrumBlade : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;
@@ -48,7 +48,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
 
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Ranged
 {
-    /// <summary>Wiki : Wulfrum Bow.txt — arc de Wulfrum (11 dégâts, page). Coexiste avec le Wulfrum Blunderbuss.</summary>
+    /// <summary>Wiki: Wulfrum Bow.txt — arc de Wulfrum (11 dégâts, page). Coexiste avec le Wulfrum Blunderbuss.</summary>
     public class WulfrumBow : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;
@@ -74,7 +74,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Ranged
     }
 
     /// <summary>
-    /// Wiki : Marnite Bayonet.txt — fusil dont le canon blesse aussi les ennemis qui le touchent (dégâts à distance, hitbox
+    /// Wiki: Marnite Bayonet.txt — fusil dont le canon blesse aussi les ennemis qui le touchent (dégâts à distance, hitbox
     /// fixe). Remplacée par le Marnite Repulsion Shield (sans page) : portage en Full Fandom, bouclier renommé en Calamity++.
     /// </summary>
     public class MarniteBayonet : ModItem
@@ -101,7 +101,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Ranged
     }
 
     /// <summary>
-    /// Wiki : Charged Dart Blaster.txt — 2 à 4 fléchettes en gerbe (moitié des dégâts) et un trait d'énergie qui se divise
+    /// Wiki: Charged Dart Blaster.txt — 2 à 4 fléchettes en gerbe (moitié des dégâts) et un trait d'énergie qui se divise
     /// (projectile de Calamity) ; clic droit : trait explosif à double dégâts qui rebondit 3 fois (explosions de Plague 4 s).
     /// </summary>
     public class ChargedDartBlaster : ModItem
@@ -149,7 +149,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Ranged
 
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Magic
 {
-    /// <summary>Wiki : Wulfrum Staff.txt — bâton : trait de Wulfrum (projectile de Calamity). Coexiste avec la Wulfrum Prosthesis.</summary>
+    /// <summary>Wiki: Wulfrum Staff.txt — bâton : trait de Wulfrum (projectile de Calamity). Coexiste avec la Wulfrum Prosthesis.</summary>
     public class WulfrumStaff : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;
@@ -176,7 +176,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Magic
         public override Vector2? HoldoutOffset() => new Vector2(-3, 0);
     }
 
-    /// <summary>Wiki : Lazinator.txt — rafale de lasers violets ou verts (vanilla) qui traversent deux ennemis.</summary>
+    /// <summary>Wiki: Lazinator.txt — rafale de lasers violets ou verts (vanilla) qui traversent deux ennemis.</summary>
     public class Lazinator : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;
@@ -218,7 +218,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Magic
 
 namespace CalamityFandom.Content.Legacy.Items.Ammo
 {
-    /// <summary>Wiki : Acceleration Round.txt — balle qui accélère avec le temps.</summary>
+    /// <summary>Wiki: Acceleration Round.txt — balle qui accélère avec le temps.</summary>
     public class AccelerationRound : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 99;
@@ -243,7 +243,7 @@ namespace CalamityFandom.Content.Legacy.Items.Ammo
 namespace CalamityFandom.Content.Legacy.Items.Potions
 {
     /// <summary>
-    /// Wiki : Cadance Potion.txt — buff Cadance 8 min : régénération +5, vie max +25 %, portée de ramassage des cœurs
+    /// Wiki: Cadance Potion.txt — buff Cadance 8 min : régénération +5, vie max +25 %, portée de ramassage des cœurs
     /// accrue, apparition des ennemis -56 % (et nombre max -44 %), Regeneration et Lifeforce désactivés.
     /// </summary>
     public class CadancePotion : ModItem
@@ -267,7 +267,7 @@ namespace CalamityFandom.Content.Legacy.Items.Potions
         }
     }
 
-    /// <summary>Wiki : Crumbling Potion.txt — buff Armor Crumbling 8 min : +5 % critique mêlée et spy, Armor Crunch 2, 4 ou 6 s.</summary>
+    /// <summary>Wiki: Crumbling Potion.txt — buff Armor Crumbling 8 min : +5 % critique mêlée et spy, Armor Crunch 2, 4 ou 6 s.</summary>
     public class CrumblingPotion : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 20;
@@ -290,7 +290,7 @@ namespace CalamityFandom.Content.Legacy.Items.Potions
     }
 
     /// <summary>
-    /// Wiki : Shattering Potion.txt — buff Armor Shattering 8 min : +8 % dégâts et critique mêlée et spy, Armor Crunch 2, 4
+    /// Wiki: Shattering Potion.txt — buff Armor Shattering 8 min : +8 % dégâts et critique mêlée et spy, Armor Crunch 2, 4
     /// ou 6 s ; désactive l'Armor Crumbling.
     /// </summary>
     public class ShatteringPotion : ModItem
@@ -318,7 +318,7 @@ namespace CalamityFandom.Content.Legacy.Items.Potions
 namespace CalamityFandom.Content.Legacy.Items.Accessories
 {
     /// <summary>
-    /// Wiki : Frigid Bulwark.txt — covering (Paladin's Shield + Frozen Turtle Shell) : +13 défense, immunité au recul ;
+    /// Wiki: Frigid Bulwark.txt — covering (Paladin's Shield + Frozen Turtle Shell) : +13 défense, immunité au recul ;
     /// au-dessus de 25 % de vie, absorbe 25 % des dégâts des alliés (Paladin's Shield vanilla) ; sous 50 % de vie, Ice
     /// Barrier (-15 %), sous 15 %, -20 % au total. Recette de 2022 ajoutée à notre wiki (la page n'en montre pas).
     /// </summary>

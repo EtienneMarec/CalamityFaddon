@@ -16,7 +16,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Weapons.Summon
 {
     /// <summary>
-    /// Wiki : Divine Hunters Staff.txt — bâton d'invocation post-Moon Lord lâché par les Exo Mechs quand XS-01 Artemis et
+    /// Wiki: Divine Hunters Staff.txt — bâton d'invocation post-Moon Lord lâché par les Exo Mechs quand XS-01 Artemis et
     /// XS-03 Apollo sont battus en dernier : 1000 dégâts, 10 mana, 6 places, une seule paire ; Artemilite (mini-Artemis)
     /// tire des lasers orange, Apollite (mini-Apollo) des boules de plasma. Rareté 15, 30 or. Élément Fire (système d'éléments).
     /// [choix] Une invocation = la paire (3 places chacun) ; réutiliser le bâton remplace la paire. Artemilite : laser toutes

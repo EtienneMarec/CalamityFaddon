@@ -17,7 +17,7 @@ using Terraria.ModLoader;
 
 namespace CalamityFandom.Content.Items.Pets.Lot1130
 {
-    /// <summary>Wiki : Celestial Clump.txt — une créature astrale qui suit le joueur à pied. Recette du wiki.</summary>
+    /// <summary>Wiki: Celestial Clump.txt — une créature astrale qui suit le joueur à pied. Recette du wiki.</summary>
     public class CelestialClump : WikiPetItem
     {
         protected override int PetType => ModContent.ProjectileType<AstralCreature>();
@@ -26,7 +26,7 @@ namespace CalamityFandom.Content.Items.Pets.Lot1130
         protected override int SellCopper => 30000;
     }
 
-    /// <summary>Wiki : Cute Scales.txt — un Esserwyrm plus mignon qui vole autour du joueur.</summary>
+    /// <summary>Wiki: Cute Scales.txt — un Esserwyrm plus mignon qui vole autour du joueur.</summary>
     public class CuteScales : WikiPetItem
     {
         protected override int PetType => ModContent.ProjectileType<Essewwywm>();
@@ -36,7 +36,7 @@ namespace CalamityFandom.Content.Items.Pets.Lot1130
     }
 
     /// <summary>
-    /// Wiki : Disgusting Seawater.txt — un Microbial Cluster (sans image : seulement sa poussière) qui suit le joueur et
+    /// Wiki: Disgusting Seawater.txt — un Microbial Cluster (sans image : seulement sa poussière) qui suit le joueur et
     /// l'éclaire un peu.
     /// </summary>
     public class DisgustingSeawater : WikiPetItem
@@ -47,7 +47,7 @@ namespace CalamityFandom.Content.Items.Pets.Lot1130
         protected override int SellCopper => 20;
     }
 
-    /// <summary>Wiki : Suspicious Looking Chicken Nugget.txt — Nugget dans sa bulle, qui vole autour du joueur.</summary>
+    /// <summary>Wiki: Suspicious Looking Chicken Nugget.txt — Nugget dans sa bulle, qui vole autour du joueur.</summary>
     public class SuspiciousLookingChickenNugget : WikiPetItem
     {
         protected override int PetType => ModContent.ProjectileType<Nuggy>();
@@ -63,7 +63,7 @@ namespace CalamityFandom.Content.Items.Pets.Lot1130
     }
 
     /// <summary>
-    /// Wiki : Violet Heart of Calamity.txt — un Belling qui flotte derrière le joueur et fonce vers lui s'il est distancé.
+    /// Wiki: Violet Heart of Calamity.txt — un Belling qui flotte derrière le joueur et fonce vers lui s'il est distancé.
     /// Dans le sac de Supreme Calamitas en Revengeance (butin du wiki).
     /// </summary>
     public class VioletHeartofCalamity : WikiPetItem
@@ -111,7 +111,7 @@ namespace CalamityFandom.Content.Items.Pets.Lot1130
         protected override int PetType => ModContent.ProjectileType<Belling>();
     }
 
-    /// <summary>Wiki : Babilfish.txt — Jungle en Hardmode, 8 % ; 5 à 10 Essence of Babil.</summary>
+    /// <summary>Wiki: Babilfish.txt — Jungle en Hardmode, 8 % ; 5 à 10 Essence of Babil.</summary>
     public class Babilfish : WikiFishBag
     {
         protected override int Rarity => ItemRarityID.LightRed;
@@ -130,7 +130,7 @@ namespace CalamityFandom.Content.Items.Pets.Lot1130
         }
     }
 
-    /// <summary>Wiki : Contusion Fish.txt — Désert et Donjon en Hardmode, 8 % ; 5 à 10 Essence of Rend.</summary>
+    /// <summary>Wiki: Contusion Fish.txt — Désert et Donjon en Hardmode, 8 % ; 5 à 10 Essence of Rend.</summary>
     public class ContusionFish : WikiFishBag
     {
         protected override int Rarity => ItemRarityID.Green;
@@ -139,7 +139,7 @@ namespace CalamityFandom.Content.Items.Pets.Lot1130
         public override void ModifyItemLoot(ItemLoot itemLoot) => Babilfish.AddMaterial(itemLoot, "EssenceOfRend", 5, 10);
     }
 
-    /// <summary>Wiki : Robo Puffer.txt — Océan en Hardmode ; un objet d'invocation de boss mécanique au hasard. [choix] 8 % comme les autres.</summary>
+    /// <summary>Wiki: Robo Puffer.txt — Océan en Hardmode ; un objet d'invocation de boss mécanique au hasard. [choix] 8 % comme les autres.</summary>
     public class RoboPuffer : WikiFishBag
     {
         protected override int Rarity => ItemRarityID.LightRed;
@@ -150,7 +150,7 @@ namespace CalamityFandom.Content.Items.Pets.Lot1130
     }
 
     /// <summary>
-    /// Wiki : Shattered Carp.txt — Sunken Sea après The Forbidden Lantern ; 2 à 5 Shatterite Ore. [choix] 8 % comme les
+    /// Wiki: Shattered Carp.txt — Sunken Sea après The Forbidden Lantern ; 2 à 5 Shatterite Ore. [choix] 8 % comme les
     /// autres (seulement après le boss depuis le 30/11, lot 21).
     /// </summary>
     public class ShatteredCarp : WikiFishBag

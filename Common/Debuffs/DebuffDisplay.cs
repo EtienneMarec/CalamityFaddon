@@ -7,10 +7,10 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Common.Debuffs
 {
     /// <summary>
-    /// Icônes de nos debuffs au-dessus des boss, des mini-boss et du Fandom Test Dummy (affichage des debuffs de Calamity,
-    /// qui ne connaît que ses debuffs et ceux qu'on lui inscrit). Retour du 30/11 : Abyssal Flames (Calamitas' Brew) ne
-    /// s'affichait pas. [technique] Tous nos debuffs y sont inscrits, sauf les statuts d'éléments (sans icône, décision du
-    /// 22/10 : particules et teinte seulement).
+    /// Icons of our debuffs above bosses, mini-bosses and the Fandom Test Dummy (Calamity's debuff display,
+    /// which only knows its own debuffs and those registered with it). Feedback of 30/11: Abyssal Flames (Calamitas' Brew) was
+    /// not shown. [technique] All our debuffs are registered there, except element statuses (no icon, decision of
+    /// 22/10: particles and tint only).
     /// </summary>
     public class DebuffDisplay : ModSystem
     {

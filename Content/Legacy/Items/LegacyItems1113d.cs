@@ -1,4 +1,4 @@
-// Adapté de Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
+// Adapted from Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
 // SPDX-FileCopyrightText: Azafure, LLC
 // SPDX-FileCopyrightText: 2026 Etienne Marec (adaptation)
 // SPDX-License-Identifier: LicenseRef-Calamity
@@ -45,13 +45,13 @@ namespace CalamityFandom.Content.Legacy.Items.Fishing
         public override void ModifyItemLoot(ItemLoot itemLoot) => itemLoot.Add(ItemDropRule.Common(Soul, 1, 2, 5));
     }
 
-    /// <summary>Wiki : Fish of Light.txt — pêché dans le Hallow souterrain en Hardmode ; 2 à 5 Souls of Light.</summary>
+    /// <summary>Wiki: Fish of Light.txt — pêché dans le Hallow souterrain en Hardmode ; 2 à 5 Souls of Light.</summary>
     public class FishofLight : SoulFish
     {
         protected override int Soul => ItemID.SoulofLight;
     }
 
-    /// <summary>Wiki : Fish of Night.txt — pêché dans la Corruption ou le Crimson souterrains en Hardmode ; 2 à 5 Souls of Night.</summary>
+    /// <summary>Wiki: Fish of Night.txt — pêché dans la Corruption ou le Crimson souterrains en Hardmode ; 2 à 5 Souls of Night.</summary>
     public class FishofNight : SoulFish
     {
         protected override int Soul => ItemID.SoulofNight;
@@ -79,7 +79,7 @@ namespace CalamityFandom.Content.Legacy.Items.Fishing
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Ranged
 {
     /// <summary>
-    /// Wiki : Molecular Manipulator.txt — balle nulle rapide qui change au hasard une caractéristique de l'ennemi touché
+    /// Wiki: Molecular Manipulator.txt — balle nulle rapide qui change au hasard une caractéristique de l'ennemi touché
     /// (sauf boss) : taille x5 ou x0,1, dégâts de contact ±20, recul nul ou total, défense ±10, poussée vers le haut ou
     /// sur le côté.
     /// </summary>

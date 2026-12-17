@@ -14,7 +14,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Misc
 {
     /// <summary>
-    /// Wiki : Calamitous Certificate.txt — butin de The Calamity : clic droit dans l'inventaire, l'image complète du
+    /// Wiki: Calamitous Certificate.txt — butin de The Calamity : clic droit dans l'inventaire, l'image complète du
     /// certificat (galerie de la page) est envoyée dans le dossier Documents ; déjà là : « You were already mailed a
     /// certificate ». Infobulle au nom du joueur. Bleu, sans valeur.
     /// [choix] Fichier « Calamitous Certificate.png » ; message de réussite écrit ici ; l'objet n'est pas consommé.
@@ -69,7 +69,7 @@ namespace CalamityFandom.Content.Items.Misc
     }
 
     /// <summary>
-    /// Wiki : Calamitous Certificate EX.txt — butin de l'Unstable Calamity : « Use to summon The Unstable Calamity ». Rouge
+    /// Wiki: Calamitous Certificate EX.txt — butin de l'Unstable Calamity : « Use to summon The Unstable Calamity ». Rouge
     /// (10), vendu 1 cuivre. Pas d'image envoyée (Trivia).
     /// [choix] Non consommé (objet unique du boss, comme l'Awakening) ; inutilisable pendant un combat contre une Calamity.
     /// </summary>

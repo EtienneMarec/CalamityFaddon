@@ -16,7 +16,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Armor
 {
     /// <summary>
-    /// Wiki : Winter Soldier armor.txt — vendue par The General après la Moon Lord (sa boutique la résout par nom).
+    /// Wiki: Winter Soldier armor.txt — vendue par The General après la Moon Lord (sa boutique la résout par nom).
     /// Pièces : Visage 19 déf. (+12 % dégâts, +8 % critique), Chestplate 28 (+2 serviteurs, +12 %, +8 %), Leggings 22
     /// (+12 % vitesse, +12 % dégâts et critique). Ensemble : +20 % de réduction des dégâts, plus de pénalité d'invocateur,
     /// Armor Set Bonus = cinq clones à 20 PV qui copient l'équipement et l'arme tenue, se déplacent seuls et esquivent ;

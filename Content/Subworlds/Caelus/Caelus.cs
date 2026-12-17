@@ -25,7 +25,7 @@ namespace CalamityFandom.Content.Subworlds.Caelus
     /// principal. Souffle, vol, effets annulés, faune par altitude, Q.C.S.T.T. : CaelusRules.cs.
     /// Luminous Altar et Aetherial Guardian, Olistene : Content/NPCs/Olistene/. TODO : planétoïdes de Pitchblende et Primordial Ore (Vision of the
     /// Tyrant) ; Rendplate ; le soleil qui blanchit, la Depth Hair Dye, Martian Madness ; La Ruga au sommet.
-    /// Wiki : Caelus.txt
+    /// Wiki: Caelus.txt
     /// </summary>
     public class Caelus : Subworld
     {

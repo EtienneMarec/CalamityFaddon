@@ -19,7 +19,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Weapons.Summon
 {
     /// <summary>
-    /// Wiki : Fakenado Staff.txt — invoque une fausse tornade de sable qui tire de petits requins en peluche très rapides sur
+    /// Wiki: Fakenado Staff.txt — invoque une fausse tornade de sable qui tire de petits requins en peluche très rapides sur
     /// les ennemis proches (Vaporfied 1 s).
     /// </summary>
     public class FakenadoStaff : ModItem
@@ -63,7 +63,7 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
 namespace CalamityFandom.Content.Items.Weapons.Magic
 {
     /// <summary>
-    /// Wiki : Onyx Purge.txt — comme le Nano Purge : une rafale de lasers, et des éclats d'onyx qui explosent sur les
+    /// Wiki: Onyx Purge.txt — comme le Nano Purge : une rafale de lasers, et des éclats d'onyx qui explosent sur les
     /// ennemis. [choix] Trois lasers et un éclat par tir.
     /// </summary>
     public class OnyxPurge : ModItem
@@ -109,7 +109,7 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
     }
 
     /// <summary>
-    /// Wiki : Interfacer Staff.txt — rayon rose et bleu qui rebondit sur les blocs et tire de petits rayons vers les ennemis
+    /// Wiki: Interfacer Staff.txt — rayon rose et bleu qui rebondit sur les blocs et tire de petits rayons vers les ennemis
     /// proches.
     /// </summary>
     public class InterfacerStaff : ModItem
@@ -144,7 +144,7 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
 namespace CalamityFandom.Content.Items.Weapons.Rogue
 {
     /// <summary>
-    /// Wiki : Exif Fist.txt — poing rapide légèrement soumis à la gravité qui laisse une traînée et explose en 4 à 6 étoiles
+    /// Wiki: Exif Fist.txt — poing rapide légèrement soumis à la gravité qui laisse une traînée et explose en 4 à 6 étoiles
     /// (Astral Infection 2 s) ; frappe furtive : ricoche entre 5 ennemis en faisant pleuvoir des étoiles.
     /// </summary>
     public class ExifFist : RogueWeapon
@@ -179,7 +179,7 @@ namespace CalamityFandom.Content.Items.Weapons.Rogue
     }
 
     /// <summary>
-    /// Wiki : Hand of God.txt — comme l'Exif Fist, en plus fort : explose en 4 à 6 planètes (Moon Burnt 2 s) ; frappe
+    /// Wiki: Hand of God.txt — comme l'Exif Fist, en plus fort : explose en 4 à 6 planètes (Moon Burnt 2 s) ; frappe
     /// furtive : ricoche entre 7 ennemis puis une explosion colossale.
     /// </summary>
     public class HandofGod : ExifFist
@@ -202,7 +202,7 @@ namespace CalamityFandom.Content.Items.Weapons.Rogue
 namespace CalamityFandom.Content.Items.Weapons.Typeless
 {
     /// <summary>
-    /// Wiki : Celesticus.txt — arme sans classe qui profite de tous les bonus de dégâts : lame qui file en ligne droite à
+    /// Wiki: Celesticus.txt — arme sans classe qui profite de tous les bonus de dégâts : lame qui file en ligne droite à
     /// travers les blocs ; en touchant un ennemi, elle lâche 8 cristaux chercheurs (25 % des dégâts de base, Vaporfied 2,5 s).
     /// Ne peut pas être reforgée.
     /// </summary>
@@ -235,7 +235,7 @@ namespace CalamityFandom.Content.Items.Weapons.Typeless
 namespace CalamityFandom.Content.Items.Weapons.Ranged
 {
     /// <summary>
-    /// Wiki : Supercharged Dart Blaster.txt — flot rapide de fléchettes de plasma qui explosent ; clic droit : onde électrique
+    /// Wiki: Supercharged Dart Blaster.txt — flot rapide de fléchettes de plasma qui explosent ; clic droit : onde électrique
     /// qui grandit et se sépare en 9 autres. [choix] Pas de munition (les fléchettes sont de plasma).
     /// </summary>
     public class SuperchargedDartBlaster : ModItem

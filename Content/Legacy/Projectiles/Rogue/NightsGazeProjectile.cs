@@ -1,4 +1,4 @@
-// Adapté de Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
+// Adapted from Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
 // SPDX-FileCopyrightText: Azafure, LLC
 // SPDX-FileCopyrightText: 2026 Etienne Marec (adaptation)
 // SPDX-License-Identifier: LicenseRef-Calamity
@@ -19,7 +19,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
     {
         public override string Texture => "CalamityFandom/Content/Legacy/Items/Weapons/Rogue/NightsGaze";
 
-        // Wiki : Moon Burnt 5 secondes pour la lance (l'ancien code utilisait le temps de vie restant)
+        // Wiki: Moon Burnt 5 secondes pour la lance (l'ancien code utilisait le temps de vie restant)
         private const int SpearDebuffTime = 300;
 
         public override void SetStaticDefaults()

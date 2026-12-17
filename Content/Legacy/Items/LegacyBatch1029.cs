@@ -1,4 +1,4 @@
-// Adapté de Calamity Mod (objets retirés en 2022), © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
+// Adapted from Calamity Mod (items removed in 2022), © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
 // SPDX-FileCopyrightText: Azafure, LLC
 // SPDX-FileCopyrightText: 2026 Etienne Marec (adaptation)
 // SPDX-License-Identifier: LicenseRef-Calamity
@@ -14,7 +14,7 @@ using Terraria.ModLoader;
 
 namespace CalamityFandom.Content.Legacy.Items.SummonItems
 {
-    /// <summary>Wiki : Blood Relic.txt — la nuit, déclenche aussitôt une Blood Moon ; non consommable (infobulle).</summary>
+    /// <summary>Wiki: Blood Relic.txt — la nuit, déclenche aussitôt une Blood Moon ; non consommable (infobulle).</summary>
     public class BloodRelic : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;
@@ -44,7 +44,7 @@ namespace CalamityFandom.Content.Legacy.Items.SummonItems
 
 namespace CalamityFandom.Content.Legacy.Items.Tools
 {
-    /// <summary>Wiki : Wulfrum Axe.txt — hache de Wulfrum (60 %).</summary>
+    /// <summary>Wiki: Wulfrum Axe.txt — hache de Wulfrum (60 %).</summary>
     public class WulfrumAxe : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;
@@ -68,7 +68,7 @@ namespace CalamityFandom.Content.Legacy.Items.Tools
         }
     }
 
-    /// <summary>Wiki : Wulfrum Hammer.txt — marteau de Wulfrum (45 %).</summary>
+    /// <summary>Wiki: Wulfrum Hammer.txt — marteau de Wulfrum (45 %).</summary>
     public class WulfrumHammer : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;
@@ -92,7 +92,7 @@ namespace CalamityFandom.Content.Legacy.Items.Tools
         }
     }
 
-    /// <summary>Wiki : Waraxe.txt — hache (85 %) ; un coup critique inflige War Cleave 15 s.</summary>
+    /// <summary>Wiki: Waraxe.txt — hache (85 %) ; un coup critique inflige War Cleave 15 s.</summary>
     public class Waraxe : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;
@@ -124,7 +124,7 @@ namespace CalamityFandom.Content.Legacy.Items.Tools
 
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
 {
-    /// <summary>Wiki : Warblade.txt — un coup critique inflige War Cleave 7,5 s.</summary>
+    /// <summary>Wiki: Warblade.txt — un coup critique inflige War Cleave 7,5 s.</summary>
     public class Warblade : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;
@@ -151,7 +151,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
         }
     }
 
-    /// <summary>Wiki : Corrupted Crusher Blade.txt — Cursed Inferno 2 s ; un coup critique retire 10 de défense à l'ennemi.</summary>
+    /// <summary>Wiki: Corrupted Crusher Blade.txt — Cursed Inferno 2 s ; un coup critique retire 10 de défense à l'ennemi.</summary>
     public class CorruptedCrusherBlade : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;
@@ -186,7 +186,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
         }
     }
 
-    /// <summary>Wiki : Crimson Crusher Blade.txt — Ichor 2 s ; un coup critique baisse de 5 les dégâts de contact (hors boss).</summary>
+    /// <summary>Wiki: Crimson Crusher Blade.txt — Ichor 2 s ; un coup critique baisse de 5 les dégâts de contact (hors boss).</summary>
     public class CrimsonCrusherBlade : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;
@@ -221,7 +221,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
         }
     }
 
-    /// <summary>Wiki : Mandible Claws.txt — griffes très rapides et de courte portée.</summary>
+    /// <summary>Wiki: Mandible Claws.txt — griffes très rapides et de courte portée.</summary>
     public class MandibleClaws : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;
@@ -245,7 +245,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
 
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Ranged
 {
-    /// <summary>Wiki : Mandible Bow.txt — arc simple (flèches, vitesse 15).</summary>
+    /// <summary>Wiki: Mandible Bow.txt — arc simple (flèches, vitesse 15).</summary>
     public class MandibleBow : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;

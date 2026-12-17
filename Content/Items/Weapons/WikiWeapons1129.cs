@@ -23,7 +23,7 @@ using Terraria.Utilities;
 namespace CalamityFandom.Content.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki : Plumage Pow.txt — fléau Godseeker : lance une tête de Yharim tranchée qui tire des cercles de traits auriques.
+    /// Wiki: Plumage Pow.txt — fléau Godseeker : lance une tête de Yharim tranchée qui tire des cercles de traits auriques.
     /// [choix] 8 traits (30 % des dégâts) toutes les 15 images tant que la tête est sortie ; 18 images à l'aller.
     /// </summary>
     public class PlumagePow : ModItem
@@ -52,7 +52,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
     }
 
     /// <summary>
-    /// Wiki : Venus Flytrap.txt — glaive Hardmode ; chaque coup inflige Accelerated Photosynthesis 3 s (l'infobulle dit
+    /// Wiki: Venus Flytrap.txt — glaive Hardmode ; chaque coup inflige Accelerated Photosynthesis 3 s (l'infobulle dit
     /// « Accelerated Metamorphosis », l'infobox Accelerated Photosynthesis). Page sans source.
     /// </summary>
     public class VenusFlytrap : ModItem
@@ -83,7 +83,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
     }
 
     /// <summary>
-    /// Wiki : Wrecking Ball.txt — boule de démolition balancée comme une épée ; chaque coup fait tomber d'autres boules du
+    /// Wiki: Wrecking Ball.txt — boule de démolition balancée comme une épée ; chaque coup fait tomber d'autres boules du
     /// ciel, à dégâts de lanceur ou à distance. [choix] 2 boules à 50 %, une chance sur deux pour chaque classe.
     /// </summary>
     public class WreckingBall : ModItem
@@ -118,7 +118,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
     }
 
     /// <summary>
-    /// Wiki : Hand Hook.txt — les ennemis touchés sont projetés derrière le joueur ; s'ils heurtent un bloc pendant ce
+    /// Wiki: Hand Hook.txt — les ennemis touchés sont projetés derrière le joueur ; s'ils heurtent un bloc pendant ce
     /// temps, ils reprennent deux fois les dégâts de l'arme. [choix] Vitesse 16, fenêtre de 1 s, pas les boss ni les
     /// ennemis insensibles au recul. [technique] Calculé chez le joueur qui frappe.
     /// </summary>
@@ -171,7 +171,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
     }
 
     /// <summary>
-    /// Wiki : Gel Sword.txt — l'épée et sa vague de gel violette infligent Slime 5 s ; la vague perce une fois, traverse
+    /// Wiki: Gel Sword.txt — l'épée et sa vague de gel violette infligent Slime 5 s ; la vague perce une fois, traverse
     /// les blocs et ralentit après le premier ennemi. Page « craftable » sans recette dans les registres : pas de source.
     /// </summary>
     public class GelSword : ModItem
@@ -204,7 +204,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
     }
 
     /// <summary>
-    /// Wiki : Flint.txt — une flamme naît aux pieds du joueur à chaque coup (On Fire! 5 s) ; tenu, il charge une attaque à
+    /// Wiki: Flint.txt — une flamme naît aux pieds du joueur à chaque coup (On Fire! 5 s) ; tenu, il charge une attaque à
     /// 156 de dégâts qui lance une vague de feu sur le sol. Armor Crunch 2 s au contact. [choix] Charge = bouton tenu
     /// 1,5 s : le coup suivant est chargé (dégâts x2 et vague), puis la charge repart de zéro ; flamme à 50 %.
     /// La page dit que la Flint ouvre The Exosphere (pas encore dans le jeu).
@@ -277,7 +277,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
 namespace CalamityFandom.Content.Items.Weapons.Summon
 {
     /// <summary>
-    /// Wiki : Ore Spawner Staff.txt — sentinelle : un antlion enfoui qui ne fait pas de dégâts ; toutes les 20 s, il creuse
+    /// Wiki: Ore Spawner Staff.txt — sentinelle : un antlion enfoui qui ne fait pas de dégâts ; toutes les 20 s, il creuse
     /// et ressort en lâchant un minerai au hasard, de n'importe quel moment de la progression. [choix] 3 à 8 minerais ;
     /// liste : minerais vanilla et de Calamity. Recette du wiki (Antlion Bars, pas encore dans le jeu).
     /// </summary>
@@ -312,7 +312,7 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
     }
 
     /// <summary>
-    /// Wiki : Christmas Carol.txt — sentinelle : une cloche flotte sur place ; frappée par un fouet, elle lance une onde
+    /// Wiki: Christmas Carol.txt — sentinelle : une cloche flotte sur place ; frappée par un fouet, elle lance une onde
     /// sonore circulaire qui grandit jusqu'à 300 blocs et blesse vite les ennemis qu'elle contient. [choix] Une onde par
     /// seconde au plus ; l'onde atteint 300 blocs en 2 s, un coup toutes les 6 images.
     /// </summary>
@@ -349,7 +349,7 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
     }
 
     /// <summary>
-    /// Wiki : Wrenching whip.txt — fouet : 12 de marque ; tire les ennemis qui ne sont pas des boss vers le joueur.
+    /// Wiki: Wrenching whip.txt — fouet : 12 de marque ; tire les ennemis qui ne sont pas des boss vers le joueur.
     /// [choix] Rareté absente de l'infobox : Pink (Hardmode, Collector) ; vitesse de traction 12.
     /// </summary>
     public class WrenchingWhip : ModItem
@@ -369,7 +369,7 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
 namespace CalamityFandom.Content.Items.Weapons.Ranged
 {
     /// <summary>
-    /// Wiki : Winter Breeze.txt — arc automatique : la flèche tirée et une gerbe de 5 flèches de glace qui éclatent à
+    /// Wiki: Winter Breeze.txt — arc automatique : la flèche tirée et une gerbe de 5 flèches de glace qui éclatent à
     /// l'impact (Frostburn 5 s). [choix] Gerbe de ±0,25 rad, flèches de glace à 50 %.
     /// </summary>
     public class WinterBreeze : ModItem
@@ -405,7 +405,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
     }
 
     /// <summary>
-    /// Wiki : Dart Sun.txt (Godterminal Infernatory Blaster dans les recettes) — tire une fléchette et 5 boules de feu qui
+    /// Wiki: Dart Sun.txt (Godterminal Infernatory Blaster dans les recettes) — tire une fléchette et 5 boules de feu qui
     /// tournent au hasard pendant 3 s puis cherchent les ennemis (God Slayer Inferno 5 s). [choix] Boules à 50 % ; la
     /// fléchette tirée est la munition (pas de « God Slayer Dart » dans le jeu).
     /// </summary>
@@ -445,7 +445,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
     }
 
     /// <summary>
-    /// Wiki : Reactor Accelerator.txt — arc : la flèche tirée, une flèche de glace cyan qui tourne autour d'elle et laisse
+    /// Wiki: Reactor Accelerator.txt — arc : la flèche tirée, une flèche de glace cyan qui tourne autour d'elle et laisse
     /// une Reactive Explosion à son contact (Reactive Flames 4 s), et 2 pierres qui tournent autour de la flèche de glace et
     /// ricochent. [choix] Explosion de 80 px aux dégâts pleins ; pierres à 50 %, lâchées à la mort de la flèche de glace,
     /// 3 rebonds. Rareté « C3 » = CalamityRed (comme la Ghoststreaker).
@@ -485,7 +485,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
     }
 
     /// <summary>
-    /// Wiki : Outplanetary Dartshooter.txt — 4 fléchettes chercheuses : Holy Flames, Frostburn, Plague et Brimstone Flames,
+    /// Wiki: Outplanetary Dartshooter.txt — 4 fléchettes chercheuses : Holy Flames, Frostburn, Plague et Brimstone Flames,
     /// plus Elemental Mix 2 s (infobox). [choix] Une fléchette par debuff, 3 s chacun ; gerbe de ±0,12 rad.
     /// </summary>
     public class OutplanetaryDartshooter : ModItem
@@ -525,7 +525,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
 namespace CalamityFandom.Content.Items.Weapons.Magic
 {
     /// <summary>
-    /// Wiki : Vehement Gemstone.txt — tire 15 rayons de toutes les couleurs vers les ennemis, jusqu'à 10 ennemis dans un
+    /// Wiki: Vehement Gemstone.txt — tire 15 rayons de toutes les couleurs vers les ennemis, jusqu'à 10 ennemis dans un
     /// rayon d'un écran ; 66 mana par attaque, aucun s'il n'y a pas d'ennemi. [choix] Rayon de 1000 px ; sans ennemi, la
     /// gerbe part vers le curseur. Rareté « C4 » du wiki.
     /// </summary>
@@ -575,7 +575,7 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
     }
 
     /// <summary>
-    /// Wiki : Neuraze.txt — se charge tant qu'on tient le bouton ; au relâchement, un rayon dont la taille et les dégâts
+    /// Wiki: Neuraze.txt — se charge tant qu'on tient le bouton ; au relâchement, un rayon dont la taille et les dégâts
     /// croissent avec la charge, jusqu'à une minute : ~2000 fois les dégâts et ~10 blocs de large à pleine charge.
     /// [choix] Dégâts x(1 + 1999 t/60 s), largeur de 16 à 160 px, linéaires ; 20 mana au début de la charge.
     /// </summary>
@@ -607,7 +607,7 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
     }
 
     /// <summary>
-    /// Wiki : A M S.txt — bombe réutilisable (mêmes propriétés qu'une Bomb), seulement du mana ; stats inaltérables, pas de
+    /// Wiki: A M S.txt — bombe réutilisable (mêmes propriétés qu'une Bomb), seulement du mana ; stats inaltérables, pas de
     /// modificateur.
     /// </summary>
     public class AMS : ModItem
@@ -651,7 +651,7 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
     }
 
     /// <summary>
-    /// Wiki : The Watered Pew Pew.txt — tire très vite une large gerbe de petites bulles à courte portée (Crush Depth 5 s).
+    /// Wiki: The Watered Pew Pew.txt — tire très vite une large gerbe de petites bulles à courte portée (Crush Depth 5 s).
     /// [choix] 3 bulles par tir, ±0,35 rad, 20 images de vie.
     /// </summary>
     public class TheWateredPewPew : ModItem
@@ -689,7 +689,7 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
 namespace CalamityFandom.Content.Items.Weapons.Classless
 {
     /// <summary>
-    /// Wiki : Elusive Feather.txt — une aura autour du joueur pendant une demi-seconde : chaque ennemi touché reçoit presque
+    /// Wiki: Elusive Feather.txt — une aura autour du joueur pendant une demi-seconde : chaque ennemi touché reçoit presque
     /// tous les debuffs qui font des dégâts (5 s). [choix] use 20 (absent de l'infobox) ; aura de 120 px ; debuffs : ceux
     /// de Calamity qui font des dégâts et les vanilla (feu, givre, poisons, Shadowflame...). Exo Annihilate n'a pas de
     /// page et n'existe nulle part : pas infligé.
@@ -748,7 +748,7 @@ namespace CalamityFandom.Content.Items.Weapons.Classless
 namespace CalamityFandom.Content.Buffs
 {
     /// <summary>
-    /// Wiki : Reactive Flames.txt — pas de régénération ; joueur -45 PV/s et -50 % de réduction des dégâts ; ennemi
+    /// Wiki: Reactive Flames.txt — pas de régénération ; joueur -45 PV/s et -50 % de réduction des dégâts ; ennemi
     /// -350 PV/s. Infligé pour l'instant par le Reactor Accelerator.
     /// </summary>
     public class ReactiveFlames : WikiDebuff

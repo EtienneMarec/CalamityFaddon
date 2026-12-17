@@ -14,7 +14,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki : War_ Horseman of the Apocalypse.txt — objet cité seulement par une recette du wiki (Iron Shortsword, 13 Auric
+    /// Wiki: War_ Horseman of the Apocalypse.txt — objet cité seulement par une recette du wiki (Iron Shortsword, 13 Auric
     /// Bar, 17 Cosmilite Bar, 300 Bloodbath Dye, Cosmic Anvil), sans page ni valeurs (décision du 07/12, proposition A de
     /// docs/OBJETS_CITES.md). Les deux modes : sa recette existe sur le Fandom.
     /// Full Fandom : sans effet (le wiki ne lui donne rien, règle du 29/10). Calamity++ : épée courte de fin de jeu

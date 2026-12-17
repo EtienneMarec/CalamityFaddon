@@ -16,7 +16,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Weapons.Magic
 {
     /// <summary>
-    /// Wiki : Twin Cranes.txt — 4 rayons monochromes en éventail ; en même temps, deux carrés près du joueur tirent des balles
+    /// Wiki: Twin Cranes.txt — 4 rayons monochromes en éventail ; en même temps, deux carrés près du joueur tirent des balles
     /// rondes (2 volées, ligne droite, 75 %) et des losanges (4 volées de 5, en vagues, 45 %) vers le curseur.
     /// [choix] Une volée de chaque par utilisation (use 4) ; la barrière (touche non nommée sur la page) n'est pas faite.
     /// </summary>
@@ -62,7 +62,7 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
 namespace CalamityFandom.Content.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki : Whipped Bouquet Blade.txt — épée qui lance 4 perles de crème qui explosent (ennemi ou bloc) et font tomber 6 à 8
+    /// Wiki: Whipped Bouquet Blade.txt — épée qui lance 4 perles de crème qui explosent (ennemi ou bloc) et font tomber 6 à 8
     /// pétales. [choix] Perles à 80 %, pétales à 30 % ; la mécanique d'effleurement (« Cream points », charges de dessert)
     /// n'est pas faite.
     /// </summary>
@@ -98,7 +98,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
 namespace CalamityFandom.Content.Items.Weapons.Summon
 {
     /// <summary>
-    /// Wiki : Cirnogenic Staff.txt — une étoile de glace : en sbire, elle fonce sur les ennemis et tourne parfois sur elle-même
+    /// Wiki: Cirnogenic Staff.txt — une étoile de glace : en sbire, elle fonce sur les ennemis et tourne parfois sur elle-même
     /// en lançant des pics de glace au hasard ; clic droit : passe en sentinelle (immobile, pics bien plus fréquents, rayon
     /// endo qui perce tout de temps en temps) ; Frostburn 1 s. [choix] Pics toutes les 40 images (sbire) / 10 (sentinelle),
     /// rayon toutes les 3 s ; 1 place de sbire.

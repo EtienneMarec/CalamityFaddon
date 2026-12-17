@@ -13,7 +13,7 @@ using Terraria.ModLoader;
 
 namespace CalamityFandom.Content.Items.Taming
 {
-    /// Wiki : Fate.txt
+    /// Wiki: Fate.txt
     /// <summary>
     /// Fate : récompense du Taming du Wall of Flesh (page Taming, sans page à elle). [validé 08/12, idée de l'utilisateur]
     /// Calamity++ seulement (Full Fandom : souvenir sans effet) : la Rage et l'Adrénaline ne donnent plus de dégâts, pour

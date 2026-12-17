@@ -1,4 +1,4 @@
-// Adapté de Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
+// Adapted from Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
 // SPDX-FileCopyrightText: Azafure, LLC
 // SPDX-FileCopyrightText: 2026 Etienne Marec (adaptation)
 // SPDX-License-Identifier: LicenseRef-Calamity
@@ -13,7 +13,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Magic
 {
     /// <summary>
-    /// Wiki : Asteroid Staff.txt — amélioration du Meteor Staff : fait pleuvoir 3 astéroïdes vers le curseur, qui explosent
+    /// Wiki: Asteroid Staff.txt — amélioration du Meteor Staff : fait pleuvoir 3 astéroïdes vers le curseur, qui explosent
     /// au contact. Retiré de Calamity après 2.0.1.005. Valeurs du wiki : rareté 10, vente 20 or ; recette et éléments par
     /// les données du wiki.
     /// </summary>

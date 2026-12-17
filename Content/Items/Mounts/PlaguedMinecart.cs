@@ -11,7 +11,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Mounts
 {
     /// <summary>
-    /// Wiki : Plagued Minecart.txt — wagonnet de la Plaguebringer Goliath (10 %, Revengeance) : sur les rails, une ruée de
+    /// Wiki: Plagued Minecart.txt — wagonnet de la Plaguebringer Goliath (10 %, Revengeance) : sur les rails, une ruée de
     /// 60 cases qui lâche une salve de roquettes de la peste à tête chercheuse (360 dégâts) ; 5 s de recharge, un son à la fin
     /// de la recharge. 68 mph, accélération 15 cases/s².
     /// [choix] Ruée : double appui gauche/droite (ou la touche de ruée de Calamity), 24 px/tick pendant 40 ticks ; 6 roquettes

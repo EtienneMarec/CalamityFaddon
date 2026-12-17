@@ -8,7 +8,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Weapons.Ranged
 {
     /// <summary>
-    /// Wiki : Porpoise Pistol.txt — pistolet lâché par les Dolphins en Hardmode : tire un trait d'énergie bleu qui rebondit
+    /// Wiki: Porpoise Pistol.txt — pistolet lâché par les Dolphins en Hardmode : tire un trait d'énergie bleu qui rebondit
     /// sur les blocs et traverse 2 ennemis, en ignorant une partie de leur temps d'invulnérabilité. [choix] Pas de
     /// munition (l'infobox n'en donne pas) ; 3 rebonds au plus ; touche 3 ennemis (traverse les 2 premiers).
     /// </summary>

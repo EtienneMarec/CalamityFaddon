@@ -19,7 +19,7 @@ using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 namespace CalamityFandom.Content.NPCs.GrandThunderCnidrion
 {
     /// <summary>
-    /// Wiki : Grand Thunder Cnidrion.txt — boss pré-Hardmode du désert, alternative au Desert Scourge, invoqué par le Desert
+    /// Wiki: Grand Thunder Cnidrion.txt — boss pré-Hardmode du désert, alternative au Desert Scourge, invoqué par le Desert
     /// Medallion le jour (<see cref="DesertMedallionByDay"/>). Plane quelques blocs au-dessus du joueur en allant de gauche à
     /// droite (plus vite sous 45 %) ; attaques : éclairs du ciel, charge horizontale (il tremble avant), 3 Storm Cnidrilings,
     /// et sous 45 % des salves de 3 tirs ; sans ligne de vue, des traits électriques qui traversent les blocs ; en Expert,
@@ -226,7 +226,7 @@ namespace CalamityFandom.Content.NPCs.GrandThunderCnidrion
     }
 
     /// <summary>
-    /// Wiki : Storm Cnidrilings.txt — petit Cnidrion bleu-jaune, sbire du Grand Thunder Cnidrion : tire des « waterbolts »
+    /// Wiki: Storm Cnidrilings.txt — petit Cnidrion bleu-jaune, sbire du Grand Thunder Cnidrion : tire des « waterbolts »
     /// bleus de 15 dégâts. [choix] Vie 60, contact 20 ; vole vers le joueur, un trait d'eau toutes les 1,5 s s'il le voit.
     /// </summary>
     public class StormCnidriling : ModNPC

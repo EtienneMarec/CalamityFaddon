@@ -9,7 +9,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki : Disease.txt — épée courte inventée par le wiki, lâchée par le Plaguebringer Goliath (WikiLoot) : les ennemis
+    /// Wiki: Disease.txt — épée courte inventée par le wiki, lâchée par le Plaguebringer Goliath (WikiLoot) : les ennemis
     /// tués libèrent des Plague Seekers (projectile de Calamity) ; Shortflurry : une Plague Seeker à chaque coup (données de
     /// la page Shortstrike, WikiData/shortstrike.json). Coup automatique. Valeurs du wiki : 56 dégâts, recul 5,5, use 12,
     /// rareté 8, vente 6 or. [choix] 3 Plague Seekers à 60 % des dégâts par ennemi tué (comme l'Epidemic Shredder).

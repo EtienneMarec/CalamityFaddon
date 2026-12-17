@@ -8,7 +8,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.NPCs.Critters
 {
     /// <summary>
-    /// Wiki : Gullet Worm.txt — bestiole de la Blood Moon : 10 % de chances d'apparaître en cassant un objet de décor qui peut
+    /// Wiki: Gullet Worm.txt — bestiole de la Blood Moon : 10 % de chances d'apparaître en cassant un objet de décor qui peut
     /// donner une bestiole ; rampe comme un ver ; s'attrape au filet. [choix] Objets de décor : les tas de cailloux et de
     /// débris (petits et grands), pas ceux posés avec le Rubblemaker (page). Un seul dessin (le wiki n'en montre qu'un).
     /// </summary>

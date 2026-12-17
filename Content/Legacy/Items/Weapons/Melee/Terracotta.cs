@@ -1,4 +1,4 @@
-// Adapté de Calamity Mod (retiré le 11/06/2022, commit 186ddd241f), © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
+// Adapted from Calamity Mod (removed on 2022-06-11, commit 186ddd241f), © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
 // SPDX-FileCopyrightText: Azafure, LLC
 // SPDX-FileCopyrightText: 2026 Etienne Marec (adaptation)
 // SPDX-License-Identifier: LicenseRef-Calamity
@@ -10,7 +10,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki : Terra-cotta.txt — épée retirée de Calamity avant 2.0.1.005 : chaque coup fait exploser l'ennemi ; un ennemi
+    /// Wiki: Terra-cotta.txt — épée retirée de Calamity avant 2.0.1.005 : chaque coup fait exploser l'ennemi ; un ennemi
     /// tué libère 3 orbes jaunes qui soignent de 9 PV (attirées seulement avec Heartreach, Notes). Lâchée par les Dune
     /// Splicer après Plantera (WikiLoot). Valeurs du wiki : use 14, rareté 8, vente 16 or ; éléments par les données du wiki.
     /// </summary>

@@ -41,33 +41,33 @@ using Terraria.ModLoader.IO;
 namespace CalamityFandom.Common.Taming
 {
     /// <summary>
-    /// Wiki : Taming.txt — apprivoiser les boss sans les blesser : chaque boss a sa méthode ; réussie, il « paraît
-    /// heureux », disparaît et laisse son butin. Blessé, il faut le laisser partir pour réessayer ; tué, il devient
-    /// inapprivoisable jusqu'à ce que le Zoologist l'apaise (Soothing, un boss par jour). Superboss exclus.
-    /// Méthodes des boss qui n'existent pas encore ou qui demandent du contenu absent : TODO dans <see cref="Entries"/>.
-    /// L'état des combats vit sur le serveur (ou en solo) ; les événements vus seulement par un client arrivent par paquet.
+    /// Wiki: Taming.txt — taming bosses without hurting them: each boss has its method; once it succeeds, it "seems
+    /// happy", disappears and leaves its loot. Hurt, it must be let go to try again; killed, it becomes
+    /// untamable until the Zoologist soothes it (Soothing, one boss per day). Superbosses excluded.
+    /// Methods of bosses that do not exist yet or that need missing content: TODO in <see cref="Entries"/>.
+    /// The fight state lives on the server (or in single player); events seen only by a client arrive by packet.
     /// </summary>
     public class TamingSystem : ModSystem
     {
-        /// <summary>Un boss apprivoisable : nom de la page, types de PNJ du combat (le premier porte le butin), objectif.</summary>
+        /// <summary>A tamable boss: page name, NPC types of the fight (the first one carries the loot), goal.</summary>
         public class Entry
         {
             public string Key;
             public int[] Types;
             public float Goal;
-            /// <summary>0 avant le Hardmode, 1 Hardmode, 2 après le Moon Lord (prix de l'apaisement).</summary>
+            /// <summary>0 before Hardmode, 1 Hardmode, 2 after the Moon Lord (price of the soothing).</summary>
             public int Tier;
-            /// <summary>PNJ qui peuvent porter le combat et le butin, par ordre de préférence (le premier type par défaut).</summary>
+            /// <summary>NPCs that can carry the fight and the loot, in order of preference (the first type by default).</summary>
             public int[] Leads;
             /// <summary>
-            /// Calme final (ticks, Calamity++) : la méthode réussie, le boss se bat encore ce temps-là avant d'être apprivoisé ;
-            /// le toucher fait échouer, comme avant.
+            /// Final calm period (ticks, Calamity++): once the method succeeds, the boss keeps fighting for that long before being tamed;
+            /// hitting it makes the attempt fail, as before.
             /// </summary>
             public int Calm;
             public int Main => Types[0];
         }
 
-        /// <summary>Combat en cours (oublié quand le boss disparaît).</summary>
+        /// <summary>Fight in progress (forgotten when the boss disappears).</summary>
         public class Fight
         {
             public bool Harmed;
@@ -77,12 +77,12 @@ namespace CalamityFandom.Common.Taming
             public readonly int[] Ints = new int[4];
             public readonly Dictionary<int, int> LastLife = new();
             public readonly HashSet<int> Seen = new();
-            /// <summary>Dernière maison vue de chaque PNJ de ville (Brimstone Elemental).</summary>
+            /// <summary>Last house seen for each town NPC (Brimstone Elemental).</summary>
             public readonly Dictionary<int, Point> Homes = new();
             public int ShownQuarter;
-            /// <summary>Temps passé dans le calme final.</summary>
+            /// <summary>Time spent in the final calm period.</summary>
             public int CalmTicks;
-            /// <summary>Tick de début du combat (Main.GameUpdateCount).</summary>
+            /// <summary>Tick when the fight started (Main.GameUpdateCount).</summary>
             public uint Started;
         }
 
@@ -90,30 +90,30 @@ namespace CalamityFandom.Common.Taming
         private static readonly Dictionary<string, Entry> ByKey = new();
         private static readonly Dictionary<int, Entry> ByType = new();
         public static readonly Dictionary<string, Fight> Fights = new();
-        /// <summary>Boss tués (inapprivoisables jusqu'à l'apaisement), sauvegardés avec le monde.</summary>
+        /// <summary>Killed bosses (untamable until soothed), saved with the world.</summary>
         public static readonly HashSet<string> Untamable = new();
-        /// <summary>Boss déjà apprivoisés dans ce monde (Supreme Calamitas demande tous les autres).</summary>
+        /// <summary>Bosses already tamed in this world (Supreme Calamitas asks for all the others).</summary>
         public static readonly HashSet<string> Tamed = new();
         public static bool SoothedToday;
-        /// <summary>Tombes posées dans le donjon (Polterghast apparaît apprivoisé à 100).</summary>
+        /// <summary>Graves placed in the dungeon (Polterghast appears tamed at 100).</summary>
         public static int DungeonGraves;
         private static readonly HashSet<string> InstantTame = new();
-        /// <summary>Vrai pendant le butin d'un boss apprivoisé (ne pas le compter comme tué).</summary>
+        /// <summary>True during the loot of a tamed boss (do not count it as killed).</summary>
         public static bool TamingNow;
 
         public const int GravesGoal = 100;
         /// <summary>
-        /// [validé 31/10] Après l'avoir apprivoisée, la Queen Bee ne revient pas avant une demi-journée (43 200 ticks,
-        /// 12 minutes) : les abeilles encore là la refaisaient apparaître en boucle. Sauvegardé avec le monde.
+        /// [validé 31/10] After being tamed, the Queen Bee does not come back before half a day (43,200 ticks,
+        /// 12 minutes): the bees still around kept spawning her in a loop. Saved with the world.
         /// </summary>
         public const int QueenBeeRestTicks = 43200;
         public static int QueenBeeRest;
         public const string SupremeCalamitasKey = "Supreme Calamitas";
 
-        /// <summary>Tous les boss apprivoisables sauf Supreme Calamitas sont apprivoisés dans ce monde.</summary>
+        /// <summary>Every tamable boss except Supreme Calamitas is tamed in this world.</summary>
         public static bool AllOthersTamed() => Entries.All(e => e.Key == SupremeCalamitasKey || Tamed.Contains(e.Key));
 
-        /// <summary>Demande d'apprivoisement immédiat au prochain combat (Supreme Calamitas après un « alt-f4 »).</summary>
+        /// <summary>Request for an immediate taming at the next fight (Supreme Calamitas after an "alt-f4").</summary>
         public static void TameOnSpawn(string key) => InstantTame.Add(key);
         private const float NearDistance = 1600f;
 
@@ -128,38 +128,38 @@ namespace CalamityFandom.Common.Taming
 
         public override void PostSetupContent()
         {
-            // Pré-Hardmode. « Lead the Wulfrum Excavator to 10 veins of naturally spawning ore » (Content/NPCs/WulfrumExcavator)
+            // Pre-Hardmode. "Lead the Wulfrum Excavator to 10 veins of naturally spawning ore" (Content/NPCs/WulfrumExcavator)
             Add(Content.NPCs.WulfrumExcavator.WulfrumExcavatorHead.TamingKey, 10, 0, ModContent.NPCType<Content.NPCs.WulfrumExcavator.WulfrumExcavatorHead>(),
                 ModContent.NPCType<Content.NPCs.WulfrumExcavator.WulfrumExcavatorBody>(), ModContent.NPCType<Content.NPCs.WulfrumExcavator.WulfrumExcavatorTail>());
-            // « Give the Inventors a Diamond Ring » (Content/NPCs/Inventors : InventorsDiamondRing)
+            // "Give the Inventors a Diamond Ring" (Content/NPCs/Inventors: InventorsDiamondRing)
             Add(Content.NPCs.Inventors.InventorsDiamondRing.Key, 1, 0, ModContent.NPCType<Content.NPCs.Inventors.JohnWulfrum>(),
                 ModContent.NPCType<Content.NPCs.Inventors.JaneWulfrum>());
-            // [choix, à valider] The Calamity (absente de la page Taming) : « Is that... me? » devant un Ogscule : en tenir un à
-            // moins de 50 blocs, 30 s cumulées (Content/NPCs/UnstableCalamity/TheCalamity.cs)
+            // [choix, to be validated] The Calamity (missing from the Taming page): "Is that... me?" in front of an Ogscule: hold one
+            // within 50 blocks, 30 s in total (Content/NPCs/UnstableCalamity/TheCalamity.cs)
             Add(Content.NPCs.UnstableCalamity.TheCalamity.TamingKey, 30, 0, ModContent.NPCType<Content.NPCs.UnstableCalamity.TheCalamity>());
             Add("King Slime", 300 * 60, 0, NPCID.KingSlime);
-            // [choix] Acidsighter (absent de la page Taming) : le garder dans l'Océan propre (pas la Sulphurous Sea), 20 s cumulées
+            // [choix] Acidsighter (missing from the Taming page): keep it in the clean Ocean (not the Sulphurous Sea), 20 s in total
             Add(Content.NPCs.Acidsighter.Acidsighter.TamingKey, 20 * 60, 0, ModContent.NPCType<Content.NPCs.Acidsighter.Acidsighter>());
-            // « Perform 70 laps around polyphemalus » (page Taming ; corrigé le 30/11, la ligne avait échappé au 20/11)
+            // "Perform 70 laps around polyphemalus" (Taming page; fixed on 30/11, the line had been missed on 20/11)
             Add(Content.NPCs.Polyphemalus.Polyphemalus.TamingKey, 70, 1, ModContent.NPCType<Content.NPCs.Polyphemalus.Polyphemalus>());
-            // [choix] Grand Thunder Cnidrion (absent de la page Taming) : un Cnidrion craint l'eau ; le garder 15 s dans l'Océan
+            // [choix] Grand Thunder Cnidrion (missing from the Taming page): a Cnidrion fears water; keep it 15 s in the Ocean
             Add(Content.NPCs.GrandThunderCnidrion.GrandThunderCnidrion.TamingKey, 15 * 60, 0, ModContent.NPCType<Content.NPCs.GrandThunderCnidrion.GrandThunderCnidrion>());
-            // [choix, à valider] The Starborn Moth (absente de la page Taming) : « half fae » : elle absorbe 5 fées (critters)
-            // relâchées à moins de 10 blocs d'elle (Content/NPCs/StarbornMoth)
+            // [choix, to be validated] The Starborn Moth (missing from the Taming page): "half fae": she absorbs 5 fairies (critters)
+            // released within 10 blocks of her (Content/NPCs/StarbornMoth)
             Add(Content.NPCs.StarbornMoth.StarbornMoth.TamingKey, Content.NPCs.StarbornMoth.StarbornMoth.TamingFairies, 2,
                 ModContent.NPCType<Content.NPCs.StarbornMoth.StarbornMoth>());
-            // [choix, à valider] Goozma (absent de la page Taming) : lui faire absorber 100 Gel jetées sur lui (dieu des slimes ;
-            // après lui, les recettes n'ont plus besoin de Gel). Content/NPCs/Goozma/Goozma.cs
+            // [choix, to be validated] Goozma (missing from the Taming page): make it absorb 100 Gel thrown at it (god of slimes;
+            // after it, recipes no longer need Gel). Content/NPCs/Goozma/Goozma.cs
             Add(Content.NPCs.Goozma.GoozmaBoss.TamingKey, Content.NPCs.Goozma.GoozmaBoss.TamingGel, 0, ModContent.NPCType<Content.NPCs.Goozma.GoozmaBoss>(),
                 ModContent.NPCType<Content.NPCs.Goozma.EbonmuckVassal>(), ModContent.NPCType<Content.NPCs.Goozma.AsgeliathVassal>(),
                 ModContent.NPCType<Content.NPCs.Goozma.CrimglopVassal>(), ModContent.NPCType<Content.NPCs.Goozma.DivingoopVassal>());
             Add("Desert Scourge", 180, 0, ModContent.NPCType<DesertScourgeHead>(), ModContent.NPCType<DesertScourgeBody>(), ModContent.NPCType<DesertScourgeTail>());
             Add("Eye of Cthulhu", 30, 0, NPCID.EyeofCthulhu);
             Add("Crabulon", 1, 0, ModContent.NPCType<Crabulon>());
-            // « Defeat Hypnos at chess » : Holographic Chessboard, mats en deux (Chess/ChessUI.cs)
+            // "Defeat Hypnos at chess": Holographic Chessboard, mates in two (Chess/ChessUI.cs)
             Add(Content.NPCs.Hypnos.XP00Hypnos.TamingKey, Chess.ChessSession.DefaultNeeded, 2, ModContent.NPCType<Content.NPCs.Hypnos.XP00Hypnos>(),
                 ModContent.NPCType<Content.NPCs.Hypnos.HypnosPlug>(), ModContent.NPCType<Content.NPCs.Hypnos.AergiaNeuron>());
-            // « Beat the Brain of Cthulhu at chess using the Holographic Chessboard » : 3 problèmes (Chess/ChessUI.cs)
+            // "Beat the Brain of Cthulhu at chess using the Holographic Chessboard": 3 puzzles (Chess/ChessUI.cs)
             Add("Brain of Cthulhu", Chess.ChessSession.DefaultNeeded, 0, NPCID.BrainofCthulhu, NPCID.Creeper);
             Add("Eater of Worlds", 3, 0, NPCID.EaterofWorldsHead, NPCID.EaterofWorldsBody, NPCID.EaterofWorldsTail);
             Add("The Hive Mind", 100, 0, ModContent.NPCType<HiveMind>());
@@ -167,67 +167,67 @@ namespace CalamityFandom.Common.Taming
                 ModContent.NPCType<PerforatorHeadSmall>(), ModContent.NPCType<PerforatorBodySmall>(), ModContent.NPCType<PerforatorTailSmall>(),
                 ModContent.NPCType<PerforatorHeadMedium>(), ModContent.NPCType<PerforatorBodyMedium>(), ModContent.NPCType<PerforatorTailMedium>(),
                 ModContent.NPCType<PerforatorHeadLarge>(), ModContent.NPCType<PerforatorBodyLarge>(), ModContent.NPCType<PerforatorTailLarge>());
-            // « Bring 100 bees into a hive biome » : elle apparaît apprivoisée (TamingBees)
+            // "Bring 100 bees into a hive biome": she appears tamed (TamingBees)
             Add(TamingBees.Key, 1, 0, NPCID.QueenBee);
-            // « Arm Wrestle the Old Man » : bras de fer (OldManWrestle), Skeletron apparaît apprivoisé
+            // "Arm Wrestle the Old Man": arm wrestle (OldManWrestle), Skeletron appears tamed
             Add(OldManWrestle.Key, 1, 0, NPCID.SkeletronHead, NPCID.SkeletronHand);
-            // « Have both slime gods absorb 20 of their respective Blight Slime » ; le butin est sur le noyau
+            // "Have both slime gods absorb 20 of their respective Blight Slime"; the loot is on the core
             Add(TamingGlobalNPC.SlimeGodKey, 20, 0, ModContent.NPCType<CalamityMod.NPCs.SlimeGod.SlimeGodCore>(),
                 ModContent.NPCType<CalamityMod.NPCs.SlimeGod.EbonianPaladin>(), ModContent.NPCType<CalamityMod.NPCs.SlimeGod.CrimulanPaladin>(),
                 ModContent.NPCType<CalamityMod.NPCs.SlimeGod.SplitEbonianPaladin>(), ModContent.NPCType<CalamityMod.NPCs.SlimeGod.SplitCrimulanPaladin>());
             Add("Wall of Flesh", 1, 0, NPCID.WallofFlesh, NPCID.WallofFleshEye);
             // Hardmode
-            // « Perform 100 "true melee hits" on the Derellect with a Wrench » (Content/NPCs/Derellect : DerellectWrench)
+            // "Perform 100 "true melee hits" on the Derellect with a Wrench" (Content/NPCs/Derellect: DerellectWrench)
             Add(Content.NPCs.Derellect.TheDerellect.TamingKey, 100, 1, ModContent.NPCType<Content.NPCs.Derellect.TheDerellect>(),
                 ModContent.NPCType<Content.NPCs.Derellect.SignalDrone>());
             Add("Queen Slime", 100, 1, NPCID.QueenSlimeBoss);
-            // [choix, à valider] Aetherial Guardian, Olistene (absente de la page Taming) : la « gardienne » de Caelus est
-            // apaisée quand on s'abrite : 45 s cumulées dans une pièce fermée (logement valide) de Caelus pendant le combat
+            // [choix, to be validated] Aetherial Guardian, Olistene (missing from the Taming page): Caelus' "guardian" is
+            // soothed when one takes shelter: 45 s in total in a closed room (valid housing) of Caelus during the fight
             Add(Content.NPCs.Olistene.Olistene.TamingKey, Content.NPCs.Olistene.Olistene.TamingSeconds * 60, 1,
                 ModContent.NPCType<Content.NPCs.Olistene.Olistene>());
             Add("Cryogen", 180, 1, ModContent.NPCType<Cryogen>());
-            // « Lead Pyrogen into the Surface Snow biome » (Content/NPCs/Pyrogen, boss inventé)
+            // "Lead Pyrogen into the Surface Snow biome" (Content/NPCs/Pyrogen, invented boss)
             Add("Pyrogen", 180, 1, ModContent.NPCType<Content.NPCs.Pyrogen.Pyrogen>());
-            // [choix, à valider] Ionogen (absent de la page Taming) : l'emmener dans le Désert (air sec, plus de conduction)
+            // [choix, to be validated] Ionogen (missing from the Taming page): take it into the Desert (dry air, more conduction)
             Add(Content.NPCs.Ionogen.Ionogen.TamingKey, 180, 1, ModContent.NPCType<Content.NPCs.Ionogen.Ionogen>());
-            // [choix, à valider] Scramodogen (absent de la page Taming) : le mener dans la Jungle en surface (le Cryogen vert)
+            // [choix, to be validated] Scramodogen (missing from the Taming page): lead it into the surface Jungle (the green Cryogen)
             Add(Content.NPCs.Scramodogen.Scramodogen.TamingKey, 180, 1, ModContent.NPCType<Content.NPCs.Scramodogen.Scramodogen>(),
                 ModContent.NPCType<Content.NPCs.Scramodogen.ScramodogenShield>());
-            // [choix, à valider] Supreme Cryogen (absent de la page Taming) : le mener dans l'Underworld (le dieu des Cryogen fond)
+            // [choix, to be validated] Supreme Cryogen (missing from the Taming page): lead it into the Underworld (the god of the Cryogens melts)
             Add(Content.NPCs.SupremeCryogen.SupremeCryogen.TamingKey, 180, 2, ModContent.NPCType<Content.NPCs.SupremeCryogen.SupremeCryogen>(),
                 ModContent.NPCType<Content.NPCs.SupremeCryogen.SupremeCryogenShard>());
-            // [choix, à valider] Garon (absent de la page Taming) : lui faire manger 10 Delicious Meat jetées sur lui (la viande
-            // le calme déjà pendant le combat, page Garon). Content/NPCs/Garon/Garon.cs
+            // [choix, to be validated] Garon (missing from the Taming page): make it eat 10 Delicious Meat thrown at it (the meat
+            // already calms it during the fight, Garon page). Content/NPCs/Garon/Garon.cs
             Add(Content.NPCs.Garon.Garon.TamingKey, Content.NPCs.Garon.Garon.TamingMeat, 2, ModContent.NPCType<Content.NPCs.Garon.Garon>());
-            // [choix, à valider] Oxygen (absent de la page Taming) : le mener dans la forêt en surface (« air frais »)
+            // [choix, to be validated] Oxygen (missing from the Taming page): lead it into the surface forest ("fresh air")
             Add(Content.NPCs.Oxygen.Oxygen.TamingKey, 180, 1, ModContent.NPCType<Content.NPCs.Oxygen.Oxygen>());
-            // [choix, à valider] Pathogen (absent de la page Taming) : rester près de la Nurse (« vaccin »)
+            // [choix, to be validated] Pathogen (missing from the Taming page): stay near the Nurse ("vaccine")
             Add(Content.NPCs.Pathogen.Pathogen.TamingKey, 180, 1, ModContent.NPCType<Content.NPCs.Pathogen.Pathogen>());
-            // [choix, à valider] Carcinogen (absent de la page Taming) : le mener dans l'eau (éteindre les cigarettes)
+            // [choix, to be validated] Carcinogen (missing from the Taming page): lead it into water (put out the cigarettes)
             Add(Content.NPCs.Carcinogen.Carcinogen.TamingKey, 180, 1, ModContent.NPCType<Content.NPCs.Carcinogen.Carcinogen>());
-            // [choix, à valider] Phytogen (absent de la page Taming) : le laisser dévorer 10 ennemis de la peste sans le toucher
+            // [choix, to be validated] Phytogen (missing from the Taming page): let it devour 10 plague enemies without hitting it
             Add(Content.NPCs.Phytogen.Phytogen.TamingKey, 10, 1, ModContent.NPCType<Content.NPCs.Phytogen.Phytogen>(),
                 ModContent.NPCType<Content.NPCs.Phytogen.PhytogenRoot>());
-            // [choix, à valider] Hydrogen (absent de la page Taming) : rester dans l'eau du Sunken Sea près de lui (« H2O »)
+            // [choix, to be validated] Hydrogen (missing from the Taming page): stay in Sunken Sea water near it ("H2O")
             Add(Content.NPCs.Hydrogen.Hydrogen.TamingKey, 180, 1, ModContent.NPCType<Content.NPCs.Hydrogen.Hydrogen>());
             Add(Content.NPCs.Hydrogen.DihydrogenMonoxide.TamingKey, 180, 1, ModContent.NPCType<Content.NPCs.Hydrogen.DihydrogenMonoxide>());
-            // « Lure Cumulomenace into a heap of cloud blocks ten times when it is charging towards a player » (Cumulomenace.PostAI)
+            // "Lure Cumulomenace into a heap of cloud blocks ten times when it is charging towards a player" (Cumulomenace.PostAI)
             Add(Content.NPCs.Cumulomenace.Cumulomenace.TamingKey, 10, 1, ModContent.NPCType<Content.NPCs.Cumulomenace.Cumulomenace>(),
                 ModContent.NPCType<Content.NPCs.Cumulomenace.Raincloud>(), ModContent.NPCType<Content.NPCs.Cumulomenace.RaincloudAlt>());
-            // [choix, à valider] Pandora (absente de la page Taming) : briser l'hypnose en musique : jouer 30 notes d'un
-            // instrument (Harp, Bell, Ivy Guitar, Drum Set, Magical Harp) à moins de 40 blocs d'elle
+            // [choix, to be validated] Pandora (missing from the Taming page): break the hypnosis with music: play 30 notes of an
+            // instrument (Harp, Bell, Ivy Guitar, Drum Set, Magical Harp) within 40 blocks of her
             Add(Content.NPCs.Pandora.Pandora.TamingKey, 30, 1, ModContent.NPCType<Content.NPCs.Pandora.Pandora>(),
                 ModContent.NPCType<Content.NPCs.Pandora.BabySkeletronHead>());
-            // [choix, à valider] The Forbidden Lantern (absent de la page Taming) : « le faux dieu cherche un autre fidèle » :
-            // tenir une torche à moins de 40 blocs de lui pendant 60 s
+            // [choix, to be validated] The Forbidden Lantern (missing from the Taming page): "the false god seeks another follower":
+            // hold a torch within 40 blocks of it for 60 s
             Add(Content.NPCs.ForbiddenLantern.TheForbiddenLantern.TamingKey, 60 * 60, 1, ModContent.NPCType<Content.NPCs.ForbiddenLantern.TheForbiddenLantern>(),
                 ModContent.NPCType<Content.NPCs.ForbiddenLantern.SunkenLantern>());
-            // « Have five new Town NPCs move into the brimstone crag while the Brimstone Elemental is alive »
+            // "Have five new Town NPCs move into the brimstone crag while the Brimstone Elemental is alive"
             Add("Brimstone Elemental", 5, 1, ModContent.NPCType<CalamityMod.NPCs.BrimstoneElemental.BrimstoneElemental>());
             Add("The Twins", 60 * 60, 1, NPCID.Retinazer, NPCID.Spazmatism);
             Add("The Destroyer", 5, 1, NPCID.TheDestroyer, NPCID.TheDestroyerBody, NPCID.TheDestroyerTail);
             Add("Skeletron Prime", 60 * 60, 1, NPCID.SkeletronPrime, NPCID.PrimeCannon, NPCID.PrimeSaw, NPCID.PrimeVice, NPCID.PrimeLaser);
-            // « Spawn 100 goldfish and allow Leviathan to kill them » (Goldfish appelant Leviathan : TamingGlobalNPC.OnSpawn)
+            // "Spawn 100 goldfish and allow Leviathan to kill them" (Goldfish calling Leviathan: TamingGlobalNPC.OnSpawn)
             Add(TamingGlobalNPC.LeviathanKey, 100, 1, ModContent.NPCType<CalamityMod.NPCs.Leviathan.Leviathan>(),
                 ModContent.NPCType<CalamityMod.NPCs.Leviathan.Anahita>());
             Get(TamingGlobalNPC.LeviathanKey).Leads = new[] { ModContent.NPCType<CalamityMod.NPCs.Leviathan.Leviathan>(),
@@ -235,7 +235,7 @@ namespace CalamityFandom.Common.Taming
             Add("Aquatic Scourge", 180, 1, ModContent.NPCType<AquaticScourgeHead>(), ModContent.NPCType<AquaticScourgeBody>(),
                 ModContent.NPCType<AquaticScourgeBodyAlt>(), ModContent.NPCType<AquaticScourgeTail>());
             Add("Plantera", 180 * 60, 1, NPCID.Plantera);
-            // « Hit a beach ball 50 times while Golem is alive. Beachball hits by Golem will count towards this total »
+            // "Hit a beach ball 50 times while Golem is alive. Beachball hits by Golem will count towards this total"
             Add("Golem", 50, 1, NPCID.Golem, NPCID.GolemHead, NPCID.GolemHeadFree, NPCID.GolemFistLeft, NPCID.GolemFistRight);
             Add("Calamitas", 60, 1, ModContent.NPCType<CalamitasClone>());
             Add("The Plaguebringer Goliath", 200, 1, ModContent.NPCType<PlaguebringerGoliath>());
@@ -243,40 +243,40 @@ namespace CalamityFandom.Common.Taming
             Add("Empress of Light", 1, 1, NPCID.HallowBoss);
             Add("Ravager", 1, 1, ModContent.NPCType<RavagerBody>(), ModContent.NPCType<RavagerClawLeft>(), ModContent.NPCType<RavagerClawRight>(),
                 ModContent.NPCType<RavagerLegLeft>(), ModContent.NPCType<RavagerLegRight>(), ModContent.NPCType<RavagerHead>());
-            // « Use Draedon's Remote while Astrum Aureus is alive » (Content/Legacy/Items/SummonItems/DraedonsRemote.cs)
+            // "Use Draedon's Remote while Astrum Aureus is alive" (Content/Legacy/Items/SummonItems/DraedonsRemote.cs)
             Add("Astrum Aureus", 1, 1, ModContent.NPCType<CalamityMod.NPCs.AstrumAureus.AstrumAureus>());
             Add("Astrum Deus", 1, 1, ModContent.NPCType<AstrumDeusHead>(), ModContent.NPCType<AstrumDeusBody>(), ModContent.NPCType<AstrumDeusTail>());
             Add("The Dragonfolly", 1, 1, ModContent.NPCType<Dragonfolly>());
             Add("Lunatic Cultist", 1, 1, NPCID.CultistBoss);
             Add("Moon Lord", 1, 1, NPCID.MoonLordCore, NPCID.MoonLordHead, NPCID.MoonLordHand);
-            // Après le Moon Lord. TODO : XP-00 Hypnos (inventé)
-            // [choix, à valider] Unstable Calamity (absente de la page Taming) : « Lv wkdw... ph? » (« Is that... me? ») devant un
-            // Ogscule : en tenir un à moins de 50 blocs, 30 s cumulées (Content/NPCs/UnstableCalamity)
+            // After the Moon Lord. TODO: XP-00 Hypnos (invented)
+            // [choix, to be validated] Unstable Calamity (missing from the Taming page): "Lv wkdw... ph?" ("Is that... me?") in front of an
+            // Ogscule: hold one within 50 blocks, 30 s in total (Content/NPCs/UnstableCalamity)
             Add(Content.NPCs.UnstableCalamity.UnstableCalamity.TamingKey, 30, 2, ModContent.NPCType<Content.NPCs.UnstableCalamity.UnstableCalamity>());
-            // « Give the Yharim Worm a True Tyrant's Ultisword » (Content/NPCs/YharimWorm : l'épée posée que la tête avale)
+            // "Give the Yharim Worm a True Tyrant's Ultisword" (Content/NPCs/YharimWorm: the placed sword that the head swallows)
             Add(Content.NPCs.YharimWorm.YharimWormHead.TamingKey, 1, 2, ModContent.NPCType<Content.NPCs.YharimWorm.YharimWormHead>(),
                 ModContent.NPCType<Content.NPCs.YharimWorm.YharimWormBody>(), ModContent.NPCType<Content.NPCs.YharimWorm.YharimWormTail>());
-            // « Lead the Wall of Bronze to the opposite side of the world » (Content/NPCs/WallofBronze, boss inventé)
+            // "Lead the Wall of Bronze to the opposite side of the world" (Content/NPCs/WallofBronze, invented boss)
             Add(Content.NPCs.WallofBronze.TheWallofBronze.TamingKey, 1, 2, ModContent.NPCType<Content.NPCs.WallofBronze.TheWallofBronze>());
             Add("Profaned Guardians", 1, 2, ModContent.NPCType<ProfanedGuardianCommander>(), ModContent.NPCType<ProfanedGuardianDefender>(),
                 ModContent.NPCType<ProfanedGuardianHealer>());
             Add("Providence, the Profaned Goddess", 4, 2, ModContent.NPCType<Providence>());
             Add("Ceaseless Void", 50, 2, ModContent.NPCType<CeaselessVoid>());
-            // [choix, à valider] Profusion (absent de la page Taming) : « god of fungal beings » : il absorbe 50 Glowing
-            // Mushrooms posés au sol près de lui (Content/NPCs/Profusion)
+            // [choix, to be validated] Profusion (missing from the Taming page): "god of fungal beings": it absorbs 50 Glowing
+            // Mushrooms placed on the ground near it (Content/NPCs/Profusion)
             Add(Content.NPCs.Profusion.Profusion.TamingKey, 50, 2, ModContent.NPCType<Content.NPCs.Profusion.Profusion>());
-            // [choix, à valider] Mirage Mallah (absent de la page Taming) : esquiver 6 fois la frappe renforcée qui clôt
-            // les Shadow Fists (Content/NPCs/MirageMallah)
+            // [choix, to be validated] Mirage Mallah (missing from the Taming page): dodge 6 times the empowered strike that ends
+            // the Shadow Fists (Content/NPCs/MirageMallah)
             Add(Content.NPCs.MirageMallah.MirageMallah.TamingKey, 6, 1, ModContent.NPCType<Content.NPCs.MirageMallah.MirageMallah>());
-            // [choix, à valider] Bizhaarim (absent de la page Taming) : « Fed me to the sharks » : 10 Shark Fins posées au
-            // sol près de lui (Content/NPCs/Bizhaarim)
+            // [choix, to be validated] Bizhaarim (missing from the Taming page): "Fed me to the sharks": 10 Shark Fins placed on
+            // the ground near him (Content/NPCs/Bizhaarim)
             Add(Content.NPCs.Bizhaarim.Bizhaarim.TamingKey, 10, 2, ModContent.NPCType<Content.NPCs.Bizhaarim.Bizhaarim>());
-            // [choix, à valider] Ceasing Void (absent de la page Taming) : le faire percuter 20 murs à pleine course
+            // [choix, to be validated] Ceasing Void (missing from the Taming page): make it crash into 20 walls at full speed
             Add(Content.NPCs.CeasingVoid.CeasingVoid.TamingKey, 20, 2, ModContent.NPCType<Content.NPCs.CeasingVoid.CeasingVoid>());
-            // [choix, à valider] Sigmund (absent de la page Taming) : rester 90 s à moins de 20 blocs sans le frapper
+            // [choix, to be validated] Sigmund (missing from the Taming page): stay 90 s within 20 blocks without hitting him
             Add(Content.NPCs.Sigmund.Sigmund.TamingKey, 90, 2, ModContent.NPCType<Content.NPCs.Sigmund.Sigmund>());
-            // [choix, à valider] Devil of Vehemence (absente de la page Taming) : la toucher avec 5 Love Potions lancées
-            // (« throwing a love potion at her will make her blush », page)
+            // [choix, to be validated] Devil of Vehemence (missing from the Taming page): hit her with 5 thrown Love Potions
+            // ("throwing a love potion at her will make her blush", page)
             Add(Content.NPCs.Vehemence.DevilofVehemence.TamingKey, 5, 2, ModContent.NPCType<Content.NPCs.Vehemence.DevilofVehemence>(),
                 ModContent.NPCType<Content.NPCs.Vehemence.CalamityLantern>(), ModContent.NPCType<Content.NPCs.Vehemence.VehementImp>());
             Add("Storm Weaver", 10, 2, ModContent.NPCType<StormWeaverHead>(), ModContent.NPCType<StormWeaverBody>(), ModContent.NPCType<StormWeaverTail>());
@@ -284,13 +284,13 @@ namespace CalamityFandom.Common.Taming
             Add("Polterghast", 1, 2, ModContent.NPCType<Polterghast>());
             Add("The Devourer of Gods", 150, 2, ModContent.NPCType<DevourerofGodsHead>(), ModContent.NPCType<DevourerofGodsBody>(), ModContent.NPCType<DevourerofGodsTail>());
             Add("Jungle Dragon, Yharon", 5 * 60 * 60, 2, ModContent.NPCType<Yharon>());
-            // « File Draedons Taxes » : bouton du Tax Collector pendant le combat (TamingTaxCollector)
+            // "File Draedons Taxes": Tax Collector's button during the fight (TamingTaxCollector)
             Add("The Fabricational Quartet", 1, 2, ModContent.NPCType<ThanatosHead>(), ModContent.NPCType<AresBody>(), ModContent.NPCType<Apollo>(),
                 ModContent.NPCType<Artemis>(), ModContent.NPCType<ThanatosBody1>(), ModContent.NPCType<ThanatosBody2>(), ModContent.NPCType<ThanatosTail>(),
                 ModContent.NPCType<AresLaserCannon>(), ModContent.NPCType<AresTeslaCannon>(), ModContent.NPCType<AresPlasmaFlamethrower>(),
                 ModContent.NPCType<AresGaussNuke>());
             Get("The Fabricational Quartet").Leads = new[] { ModContent.NPCType<ThanatosHead>(), ModContent.NPCType<AresBody>(), ModContent.NPCType<Apollo>() };
-            // « Tame all previous bosses, and then press alt-f4 once Calamitas is at 5% HP » : progrès = vie perdue (en %)
+            // "Tame all previous bosses, and then press alt-f4 once Calamitas is at 5% HP": progress = life lost (in %)
             Add(SupremeCalamitasKey, 100, 2, ModContent.NPCType<SupremeCalamitas>(), ModContent.NPCType<SupremeCataclysm>(),
                 ModContent.NPCType<SupremeCatastrophe>(), ModContent.NPCType<SepulcherHead>(), ModContent.NPCType<SepulcherBody>(),
                 ModContent.NPCType<SepulcherTail>(), ModContent.NPCType<SepulcherArm>(), ModContent.NPCType<SoulSeekerSupreme>(),
@@ -303,7 +303,7 @@ namespace CalamityFandom.Common.Taming
             public Dictionary<string, float> Goals { get; set; } = new();
             public bool HungaryDelight { get; set; }
             public bool EaterDistinctFoods { get; set; }
-            /// <summary>Calme final en secondes, par boss.</summary>
+            /// <summary>Final calm period in seconds, per boss.</summary>
             public Dictionary<string, int> Calm { get; set; } = new();
             public int ChessMateInTwo { get; set; }
             public int ChessMissPenalty { get; set; }
@@ -327,7 +327,7 @@ namespace CalamityFandom.Common.Taming
             public float MaxSpeed { get; set; } = 2f;
         }
 
-        /// <summary>Calamity++ : objectifs de Balance/taming.json (King Slime : 3 min au lieu de 5).</summary>
+        /// <summary>Calamity++: goals from Balance/taming.json (King Slime: 3 min instead of 5).</summary>
         private void ApplyBalance()
         {
             HungaryDelight = false;
@@ -393,7 +393,7 @@ namespace CalamityFandom.Common.Taming
             return null;
         }
 
-        /// <summary>Combat apprivoisable en cours pour ce boss (null sinon).</summary>
+        /// <summary>Tamable fight in progress for this boss (null otherwise).</summary>
         public static Fight Active(string key) =>
             Fights.TryGetValue(key, out var f) && !f.Harmed && !Untamable.Contains(key) ? f : null;
 
@@ -430,7 +430,7 @@ namespace CalamityFandom.Common.Taming
                 Tamed.Add(key);
         }
 
-        // La liste sert à la boutique du Zoologist, côté client
+        // The list is used by the Zoologist's shop, on the client side
         public override void NetSend(BinaryWriter writer)
         {
             writer.Write(SoothedToday);
@@ -454,10 +454,10 @@ namespace CalamityFandom.Common.Taming
 
         public override void PostUpdateWorld()
         {
-            // Repos de la Queen Bee (serveur ou solo ; les clients reçoivent la valeur avec les données du monde)
+            // Queen Bee's rest (server or single player; clients receive the value with the world data)
             if (QueenBeeRest > 0)
                 QueenBeeRest--;
-            // « Only one boss can be soothed per day » : remis à zéro à l'aube
+            // "Only one boss can be soothed per day": reset at dawn
             if (Terraria.Main.dayTime && !wasDay && SoothedToday)
             {
                 SoothedToday = false;
@@ -472,11 +472,11 @@ namespace CalamityFandom.Common.Taming
                 NetMessage.SendData(MessageID.WorldData);
         }
 
-        // ---------- événements ----------
+        // ---------- events ----------
 
         private enum Packet : byte { Progress, Hurt, Soothe, Tamed, Grave, Chess, Wrestle, Wrestling, OldManGame, Stare }
 
-        /// <summary>The Twins : yeux sous le curseur de ce client (bit 0 Retinazer, bit 1 Spazmatism), envoyés au serveur.</summary>
+        /// <summary>The Twins: eyes under this client's cursor (bit 0 Retinazer, bit 1 Spazmatism), sent to the server.</summary>
         public static void ReportStare(byte mask)
         {
             if (Terraria.Main.netMode == NetmodeID.MultiplayerClient)
@@ -490,12 +490,12 @@ namespace CalamityFandom.Common.Taming
                 TwinStare.Set(Terraria.Main.myPlayer, mask);
         }
 
-        /// <summary>The Twins : ticks sans regarder un œil avant que son compteur reparte de zéro (1 s ; Calamity++ : 3 s).</summary>
+        /// <summary>The Twins: ticks without staring at an eye before its counter starts over from zero (1 s; Calamity++: 3 s).</summary>
         public static int TwinsResetTicks = 60;
-        /// <summary>The Twins, Calamity++ : le premier œil regardé jusqu'au bout devient enragé.</summary>
+        /// <summary>The Twins, Calamity++: the first eye stared at to the end becomes enraged.</summary>
         public static bool TwinsEnrage;
 
-        /// <summary>Progrès vu par ce client (nourriture, chat, ruée...) : appliqué ici en solo, envoyé au serveur sinon.</summary>
+        /// <summary>Progress seen by this client (food, chat, dash...): applied here in single player, sent to the server otherwise.</summary>
         public static void Report(string key, float amount)
         {
             if (Terraria.Main.netMode == NetmodeID.MultiplayerClient)
@@ -511,35 +511,35 @@ namespace CalamityFandom.Common.Taming
         }
 
         /// <summary>
-        /// Crabulon : « Consume a Yharic Delight while Crabulon is passive right after spawning ». [validé 31/10] Pendant
-        /// les 5 premières secondes du combat (sa phase calme de Calamity ne dure que 1 à 2 s, trop court).
-        /// Full Fandom (03/12) : aussi pendant toute sa phase passive (page Crabulon, Behavior).
+        /// Crabulon: "Consume a Yharic Delight while Crabulon is passive right after spawning". [validé 31/10] During
+        /// the first 5 seconds of the fight (its calm phase in Calamity only lasts 1 to 2 s, too short).
+        /// Full Fandom (03/12): also during its whole passive phase (Crabulon page, Behavior).
         /// </summary>
         public const int CrabulonWindow = 5 * 60;
 
-        /// <summary>Calamity++ (Balance/taming.json) : le Traveling Merchant donne un Yharic Delight à « Yo, I'm Hungary !! ».</summary>
+        /// <summary>Calamity++ (Balance/taming.json): the Traveling Merchant gives a Yharic Delight on "Yo, I'm Hungary !!".</summary>
         public static bool HungaryDelight;
 
-        /// <summary>Calamity++ (Balance/taming.json) : l'Eater of Worlds demande 3 aliments différents.</summary>
+        /// <summary>Calamity++ (Balance/taming.json): the Eater of Worlds asks for 3 different foods.</summary>
         public static bool EaterDistinctFoods;
 
         /// <summary>
-        /// Calamity++ (Balance/taming.json, décisions du 31/10) : derniers problèmes d'échecs en mats en deux (Brain of
-        /// Cthulhu), problèmes résolus perdus par mauvais coup, secondes entre deux taxes (Fabricational Quartet), secondes
-        /// sans retour du Guide après l'invocation du Wall of Flesh, secondes entre deux arrivées de PNJ (Brimstone Elemental).
+        /// Calamity++ (Balance/taming.json, decisions of 31/10): last chess puzzles as mates in two (Brain of
+        /// Cthulhu), solved puzzles lost by a wrong move, seconds between two taxes (Fabricational Quartet), seconds
+        /// without the Guide coming back after summoning the Wall of Flesh, seconds between two NPC arrivals (Brimstone Elemental).
         /// </summary>
         public static int ChessMateInTwo, ChessMissPenalty, TaxGap, WallGuideDelay, BrimstoneTownCheck = 5;
 
-        /// <summary>[choix 08/12, à valider] Calamity++ : les deux sortes de Blight Slime viennent dans n'importe quel biome du
-        /// mal pendant le Slime God (avant le Hardmode, un monde n'a qu'un seul mal).</summary>
+        /// <summary>[choix 08/12, to be validated] Calamity++: both kinds of Blight Slime come in any evil
+        /// biome during the Slime God (before Hardmode, a world has only one evil).</summary>
         public static bool SlimeGodBothBlights;
 
-        /// <summary>Bras de fer de l'Old Man (OldManWrestle.cs) : recul par demi-seconde, demi-largeur de la zone, vitesse
-        /// du cran (×1/60 par tick). [validé 08/12] Plus dur en Calamity++.</summary>
+        /// <summary>The Old Man's arm wrestle (OldManWrestle.cs): push-back per half second, half-width of the zone, speed
+        /// of the notch (×1/60 per tick). [validé 08/12] Harder in Calamity++.</summary>
         public static int WrestlePull = 1;
         public static float WrestleZone = 0.1f, WrestleSpeed = 1f, WrestleMaxSpeed = 2f;
 
-        /// <param name="player">Joueur à prévenir quand le geste ne compte pas (Crabulon), -1 sinon.</param>
+        /// <param name="player">Player to notify when the action does not count (Crabulon), -1 otherwise.</param>
         public static void AddProgress(string key, float amount, int player = -1)
         {
             if (Active(key) is not Fight f)
@@ -549,7 +549,7 @@ namespace CalamityFandom.Common.Taming
                 return;
             }
             uint age = Terraria.Main.GameUpdateCount - f.Started;
-            // Full Fandom : toute la phase passive de Crabulon compte aussi (Common/NPCs/CrabulonPassive.cs)
+            // Full Fandom: Crabulon's whole passive phase counts too (Common/NPCs/CrabulonPassive.cs)
             if (key == "Crabulon" && age > CrabulonWindow && !Common.NPCs.CrabulonPassive.AnyPassive())
             {
                 Tell(player, "TooLate", key, age / 60f, CrabulonWindow / 60);
@@ -558,7 +558,7 @@ namespace CalamityFandom.Common.Taming
             f.Progress += amount;
         }
 
-        /// <summary>Explique à un joueur pourquoi son geste n'a pas compté (Mods.CalamityFandom.Taming.Why.*).</summary>
+        /// <summary>Explains to a player why their action did not count (Mods.CalamityFandom.Taming.Why.*).</summary>
         private static void Tell(int player, string why, params object[] args)
         {
             if (player < 0 || player >= Terraria.Main.maxPlayers)
@@ -570,7 +570,7 @@ namespace CalamityFandom.Common.Taming
                 Terraria.Main.NewText(Language.GetTextValue(key, args), Color.LightPink);
         }
 
-        /// <summary>Le joueur a été touché : remet à zéro les méthodes « sans prendre de dégâts » (Signus, Yharon).</summary>
+        /// <summary>The player was hit: resets the "without taking damage" methods (Signus, Yharon).</summary>
         public static void ReportHurt()
         {
             if (Terraria.Main.netMode == NetmodeID.MultiplayerClient)
@@ -615,7 +615,7 @@ namespace CalamityFandom.Common.Taming
             NPC.SpawnOnPlayer(player, e.Main);
         }
 
-        /// <summary>Bras de fer gagné contre l'Old Man : Skeletron apparaît et est apprivoisé aussitôt.</summary>
+        /// <summary>Arm wrestle won against the Old Man: Skeletron appears and is tamed at once.</summary>
         public static void ReportArmWrestleWon()
         {
             if (Terraria.Main.netMode == NetmodeID.MultiplayerClient)
@@ -633,23 +633,23 @@ namespace CalamityFandom.Common.Taming
             var e = Get(OldManWrestle.Key);
             if (e == null || Untamable.Contains(e.Key) || FindMain(e) != null)
                 return;
-            // [validé 31/10] Calamity++ : le bras de fer n'est que le premier des trois mini-jeux (Skeletron arrive, puis
-            // bonneteau et Simon, 30 s de combat entre chacun) ; sinon il est apprivoisé aussitôt, comme le dit la page
+            // [validé 31/10] Calamity++: the arm wrestle is only the first of three minigames (Skeletron arrives, then
+            // shell game and Simon, 30 s of fighting between each); otherwise he is tamed at once, as the page says
             if (e.Goal > 1)
                 skeletronWrestler = player;
             else
                 InstantTame.Add(e.Key);
-            // Comme la malédiction de l'Old Man : il disparaît, la tête de Skeletron apparaît à sa place
+            // Like the Old Man's curse: he disappears, Skeletron's head appears in his place
             NPC.SpawnSkeletron(player);
         }
 
-        /// <summary>Joueur qui vient de gagner le bras de fer (le combat de Skeletron qui suit commence à 1 mini-jeu sur 3).</summary>
+        /// <summary>Player who just won the arm wrestle (the Skeletron fight that follows starts at 1 minigame out of 3).</summary>
         private static int skeletronWrestler = -1;
 
-        /// <summary>Secondes de combat entre deux mini-jeux de l'Old Man (Calamity++).</summary>
+        /// <summary>Seconds of fighting between two Old Man minigames (Calamity++).</summary>
         public static int SkeletronFightGap = 30;
 
-        /// <summary>Le serveur (ou le solo) ouvre le mini-jeu suivant chez ce joueur, pendant le combat contre Skeletron.</summary>
+        /// <summary>The server (or single player) opens the next minigame for this player, during the fight against Skeletron.</summary>
         public static void OpenOldManGame(int player, int kind)
         {
             if (Terraria.Main.netMode == NetmodeID.Server)
@@ -663,7 +663,7 @@ namespace CalamityFandom.Common.Taming
                 WrestleUISystem.Open(kind, duringFight: true);
         }
 
-        /// <summary>Résultat d'un mini-jeu pendant le combat (gagné : un de plus ; perdu : il reviendra 30 s plus tard).</summary>
+        /// <summary>Result of a minigame during the fight (won: one more; lost: it comes back 30 s later).</summary>
         public static void ReportOldManGame(bool won)
         {
             if (Terraria.Main.netMode == NetmodeID.MultiplayerClient)
@@ -685,8 +685,8 @@ namespace CalamityFandom.Common.Taming
             f.A = 0f;
             if (won)
                 f.Progress += 1f;
-            // Retour du 08/12 : les temps de combat alternent Skeletron avec ses bras et sa tête seule (bras qui partent
-            // après un jeu sur deux, puis reviennent) ; venu par la malédiction : tête+bras, tête, tête+bras, tête (calme)
+            // Feedback of 08/12: the fight periods alternate Skeletron with his hands and his head alone (hands that leave
+            // after every other game, then come back); come through the curse: head+hands, head, head+hands, head (calm)
             f.Ints[1]++;
             SkeletronHands(f, f.Ints[1] % 2 == 0);
         }
@@ -708,7 +708,7 @@ namespace CalamityFandom.Common.Taming
             hand.netUpdate = true;
         }
 
-        /// <summary>Fait partir (sans les tuer : pas de butin, pas de « coup ») ou revenir les deux mains de Skeletron.</summary>
+        /// <summary>Makes Skeletron's two hands leave (without killing them: no loot, no "hit") or come back.</summary>
         private static void SkeletronHands(Fight f, bool present)
         {
             NPC head = Terraria.Main.npc.FirstOrDefault(n => n.active && n.type == NPCID.SkeletronHead);
@@ -732,8 +732,8 @@ namespace CalamityFandom.Common.Taming
             }
             if (!present || any)
                 return;
-            // Comme Calamity (NPCs/VanillaNPCAIOverrides/Bosses/SkeletronAI.cs, SpawnHands) : une main de chaque côté ;
-            // [validé 08/12] en Death (ou Boss Rush), deux de plus aux attaques décalées, soit 4 mains
+            // Like Calamity (NPCs/VanillaNPCAIOverrides/Bosses/SkeletronAI.cs, SpawnHands): one hand on each side;
+            // [validé 08/12] in Death (or Boss Rush), two more with offset attacks, so 4 hands
             bool death = CalamityMod.World.CalamityWorld.death || CalamityMod.Events.BossRushEvent.BossRushActive;
             float reach = death ? 1.3f : 1f;
             SpawnHand(head, f, -reach, 0f, 0f);
@@ -746,7 +746,7 @@ namespace CalamityFandom.Common.Taming
             SoundEngine.PlaySound(SoundID.ForceRoar, head.Center);
         }
 
-        /// <summary>[validé 31/10] Bras de fer en cours : le monde est figé comme pendant une partie d'échecs.</summary>
+        /// <summary>[validé 31/10] Arm wrestle in progress: the world is frozen as during a chess game.</summary>
         public static void ReportWrestling(bool on)
         {
             Terraria.Main.LocalPlayer.GetModPlayer<Chess.ChessPlayer>().Wrestling = on;
@@ -759,8 +759,8 @@ namespace CalamityFandom.Common.Taming
         }
 
         /// <summary>
-        /// Le joueur commence ou finit une partie d'échecs face à un PNJ, à la table posée en <paramref name="table"/> :
-        /// le monde est figé pendant la partie, et tous les joueurs doivent le savoir (Chess/ChessScene.cs).
+        /// The player starts or ends a chess game against an NPC, at the table placed at <paramref name="table"/>:
+        /// the world is frozen during the game, and every player must know it (Chess/ChessScene.cs).
         /// </summary>
         public static void ReportChess(bool open, Vector2 table = default, int preAge = 0, int opponent = -1, float reach = 0f)
         {
@@ -838,14 +838,14 @@ namespace CalamityFandom.Common.Taming
                         ArmWrestleWon(whoAmI);
                     break;
                 case Packet.OldManGame:
-                    // Serveur -> client : mini-jeu à ouvrir ; client -> serveur : résultat
+                    // Server -> client: minigame to open; client -> server: result
                     if (Terraria.Main.netMode == NetmodeID.Server)
                         OldManGameResult(reader.ReadBoolean());
                     else
                         WrestleUISystem.Open(reader.ReadByte(), duringFight: true);
                     break;
                 case Packet.Wrestling:
-                    // Client -> serveur : (en cours) ; serveur -> autres clients : + joueur
+                    // Client -> server: (in progress); server -> other clients: + player
                     bool wrestling = reader.ReadBoolean();
                     int wrestler = Terraria.Main.netMode == NetmodeID.Server ? whoAmI : reader.ReadByte();
                     Terraria.Main.player[wrestler].GetModPlayer<Chess.ChessPlayer>().Wrestling = wrestling;
@@ -859,7 +859,7 @@ namespace CalamityFandom.Common.Taming
                     }
                     break;
                 case Packet.Chess:
-                    // Client -> serveur : (ouvert, table, avance, adversaire, recul) ; serveur -> autres clients : + joueur
+                    // Client -> server: (open, table, step, opponent, push-back); server -> other clients: + player
                     bool open = reader.ReadBoolean();
                     Vector2 table = reader.ReadVector2();
                     int preAge = reader.ReadInt16(), opponent = reader.ReadInt16();
@@ -911,11 +911,11 @@ namespace CalamityFandom.Common.Taming
                 if (!Fights.TryGetValue(e.Key, out var f))
                 {
                     Fights[e.Key] = f = new Fight { WasDay = Terraria.Main.dayTime, Started = Terraria.Main.GameUpdateCount };
-                    // Empress of Light : invoquée à l'aube (première heure du jour)
+                    // Empress of Light: summoned at dawn (first hour of the day)
                     f.Flag = e.Key == "Empress of Light" && Terraria.Main.dayTime && Terraria.Main.time < 3600;
                     if (InstantTame.Remove(e.Key))
                         f.Progress = e.Goal;
-                    // Bras de fer gagné (Calamity++) : premier mini-jeu fait, 30 s de combat avant le suivant
+                    // Arm wrestle won (Calamity++): first minigame done, 30 s of fighting before the next one
                     if (e.Key == OldManWrestle.Key && skeletronWrestler >= 0)
                     {
                         f.Progress = 1f;
@@ -934,8 +934,8 @@ namespace CalamityFandom.Common.Taming
                     continue;
                 if (f.CalmTicks < e.Calm)
                 {
-                    // Calme final : le boss se bat encore, il ne faut toujours pas le toucher ; [validé 08/12] sans message,
-                    // comme si le combat continuait
+                    // Final calm period: the boss still fights, it still must not be hit; [validé 08/12] without a message,
+                    // as if the fight went on
                     f.CalmTicks++;
                     continue;
                 }
@@ -944,8 +944,8 @@ namespace CalamityFandom.Common.Taming
         }
 
         /// <summary>
-        /// Queen Bee : 100 abeilles autour d'un joueur dans une ruche. Sans combat, elle apparaît apprivoisée ; pendant un
-        /// combat où elle n'a pas été blessée (ses abeilles comptent), elle est apprivoisée aussitôt.
+        /// Queen Bee: 100 bees around a player in a hive. Without a fight, she appears tamed; during a
+        /// fight where she has not been hurt (her bees count), she is tamed at once.
         /// </summary>
         private static void HiveBees()
         {
@@ -964,7 +964,7 @@ namespace CalamityFandom.Common.Taming
                     Fights[e.Key].Progress = e.Goal;
                 else
                 {
-                    // [validé 31/10] Elle apparaît sur le joueur, au milieu de la ruche et de ses abeilles : son butin y tombe
+                    // [validé 31/10] She appears on the player, in the middle of the hive and its bees: her loot drops there
                     InstantTame.Add(e.Key);
                     int queenIndex = NPC.NewNPC(NPC.GetBossSpawnSource(p.whoAmI), (int)p.Center.X, (int)p.Center.Y, e.Main);
                     if (Terraria.Main.netMode == NetmodeID.Server)
@@ -975,9 +975,9 @@ namespace CalamityFandom.Common.Taming
         }
 
         /// <summary>
-        /// « Wear the Cultist set, and walk in between the two Lunatic Devotees. This will cause the Lunatic Cultist to
-        /// appear, and instantly be tamed » : Lunar Cultist Hood et Robe (armure ou apparence) et passer entre les deux
-        /// dévots du rituel, à l'entrée du donjon.
+        /// "Wear the Cultist set, and walk in between the two Lunatic Devotees. This will cause the Lunatic Cultist to
+        /// appear, and instantly be tamed": Lunar Cultist Hood and Robe (armor or vanity) and walk between the two
+        /// devotees of the ritual, at the dungeon entrance.
         /// </summary>
         private static void CultistRitual()
         {
@@ -1013,8 +1013,8 @@ namespace CalamityFandom.Common.Taming
         }
 
         /// <summary>
-        /// « The player cannot harm the boss » : toute perte de PV d'un PNJ du combat (coup, debuff) compte. Les étoiles
-        /// filantes (Astrum Deus) et les rochers (Ceaseless Void) des méthodes ne touchent pas le boss (TamingGlobalProjectile).
+        /// "The player cannot harm the boss": any HP loss of an NPC of the fight (hit, debuff) counts. The falling
+        /// stars (Astrum Deus) and boulders (Ceaseless Void) of the methods do not hurt the boss (TamingGlobalProjectile).
         /// </summary>
         private static void CheckHarm(Entry e, Fight f)
         {
@@ -1042,7 +1042,7 @@ namespace CalamityFandom.Common.Taming
             CombatText.NewText(npc.Hitbox, Color.HotPink, $"♥ {quarter * 25}%", true);
         }
 
-        /// <summary>Le boss paraît heureux, disparaît et laisse son butin (compte comme vaincu pour la progression).</summary>
+        /// <summary>The boss seems happy, disappears and leaves its loot (counts as defeated for progression).</summary>
         public static void Tame(Entry e, NPC npc)
         {
             Fights.Remove(e.Key);
@@ -1053,8 +1053,8 @@ namespace CalamityFandom.Common.Taming
                 SyncWorld();
             }
             Vector2 pos = npc.Center;
-            // [validé 31/10] Le boss et ses morceaux repartent avec leur animation d'abandon (TamingLeave), sans le
-            // message « ... is no longer after you » de Boss Checklist
+            // [validé 31/10] The boss and its pieces leave with their leaving animation (TamingLeave), without
+            // Boss Checklist's "... is no longer after you" message
             var departing = new List<NPC> { npc };
             foreach (var n in Terraria.Main.ActiveNPCs)
                 if (n.whoAmI != npc.whoAmI && Belongs(e, n, npc))
@@ -1090,11 +1090,11 @@ namespace CalamityFandom.Common.Taming
                 HappyEffects(pos);
         }
 
-        // Tout ce qui appartient au combat : types de l'entrée, segments, membres du Moon Lord, Estranged Sons
+        // Everything that belongs to the fight: the entry's types, segments, Moon Lord's limbs, Estranged Sons
         private static bool Belongs(Entry e, NPC n, NPC main) =>
             e.Types.Contains(n.type) || n.realLife == main.whoAmI
             || e.Key == "Moon Lord" && (n.type == NPCID.MoonLordFreeEye || n.type == NPCID.MoonLordLeechBlob)
-            // [choix] Les Estranged Sons repartent avec les Perforators apprivoisés
+            // [choix] The Estranged Sons leave with the tamed Perforators
             || e.Key == "The Perforators" && n.ModNPC is Content.NPCs.Perforators.EstrangedSonHead;
 
         private static void HappyEffects(Vector2 pos)
@@ -1103,10 +1103,10 @@ namespace CalamityFandom.Common.Taming
                 return;
             EmoteBubble.NewBubble(EmoteID.EmotionLove, new WorldUIAnchor(pos), 180);
             for (int i = 0; i < 12; i++)
-                Gore.NewGore(null, pos + Terraria.Main.rand.NextVector2Circular(60f, 60f), Terraria.Main.rand.NextVector2Circular(3f, 3f) - Vector2.UnitY * 2f, 331); // cœur (Lovestruck)
+                Gore.NewGore(null, pos + Terraria.Main.rand.NextVector2Circular(60f, 60f), Terraria.Main.rand.NextVector2Circular(3f, 3f) - Vector2.UnitY * 2f, 331); // heart (Lovestruck)
         }
 
-        /// <summary>Joueur le plus proche du boss (cible des méthodes « mener le boss dans un biome »).</summary>
+        /// <summary>Player nearest to the boss (target of the "lead the boss into a biome" methods).</summary>
         public static Player Nearest(NPC npc)
         {
             Player best = null;

@@ -20,7 +20,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Weapons.Ranged
 {
     /// <summary>
-    /// Wiki : Ace's Low.txt — avec des balles de mousquet : une file de 3 piques (cartes) avec un léger délai, qui percent 3
+    /// Wiki: Ace's Low.txt — avec des balles de mousquet : une file de 3 piques (cartes) avec un léger délai, qui percent 3
     /// ennemis et disparaissent au 4e ; On Fire! 2 s. [choix] Autres munitions : tir normal, 3 balles en rafale.
     /// </summary>
     public class AcesLow : ModItem
@@ -61,7 +61,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
     }
 
     /// <summary>
-    /// Wiki : Skull Fracture.txt — lance des javelots lents qui accélèrent vite et ignorent l'invulnérabilité des ennemis ;
+    /// Wiki: Skull Fracture.txt — lance des javelots lents qui accélèrent vite et ignorent l'invulnérabilité des ennemis ;
     /// avec assez de mana, tire aussi 3 à 6 lames de lumière en éventail irrégulier. [choix] 8 mana par tir de lames ; lames à
     /// 50 % ; javelot : frappe toutes les 4 images, perce 5 fois.
     /// </summary>
@@ -102,7 +102,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
     }
 
     /// <summary>
-    /// Wiki : Sky Clearer.txt — tire lentement des balles chercheuses qui éclatent en 3 autres en touchant quoi que ce soit ;
+    /// Wiki: Sky Clearer.txt — tire lentement des balles chercheuses qui éclatent en 3 autres en touchant quoi que ce soit ;
     /// Nightclear, Holy Flames et Evercold 5 s. [choix] Éclats à 33 % qui ne se divisent plus ; la balle de l'arme remplace
     /// la munition.
     /// </summary>
@@ -136,7 +136,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
     }
 
     /// <summary>
-    /// Wiki : Arkflammator.txt — lance-flammes : faux violettes qui percent à l'infini ennemis et blocs et créent des arcs
+    /// Wiki: Arkflammator.txt — lance-flammes : faux violettes qui percent à l'infini ennemis et blocs et créent des arcs
     /// (Noctactricity 5 s) ; consomme toujours du gel. Pendant de l'Ifflamator.
     /// [choix] Cadence de 2 images comme l'Ifflamator (le wiki dit 1) ; un arc vers un ennemi proche (50 %) toutes les 20 images
     /// par faux ; faux de 1,5 s.
@@ -177,7 +177,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
 namespace CalamityFandom.Content.Items.Weapons.Summon
 {
     /// <summary>
-    /// Wiki : Angel's Thesis.txt — tourelle : une statue animée immobile qui tire toutes les 3 s des motifs de fragments de
+    /// Wiki: Angel's Thesis.txt — tourelle : une statue animée immobile qui tire toutes les 3 s des motifs de fragments de
     /// pierre noirs et blancs autour d'elle. [choix] 12 fragments en anneau, noirs et blancs en alternance, l'anneau tourne
     /// d'un demi-pas à chaque salve. [technique] Le buff « Animated Statue » (« Perfectly balanced ») n'est pas fait : les
     /// tourelles n'ont pas de buff.
@@ -218,7 +218,7 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
     }
 
     /// <summary>
-    /// Wiki : Cored Line.txt — fouet : crée un noyau au bout, qui tire 4 lignes dans des directions au hasard ; Evercold 5 s.
+    /// Wiki: Cored Line.txt — fouet : crée un noyau au bout, qui tire 4 lignes dans des directions au hasard ; Evercold 5 s.
     /// [choix] Le noyau dure 1 s ; lignes de 400 px à 50 %, tirées toutes ensemble à 0,25 s.
     /// </summary>
     public class CoredLine : ModItem
@@ -242,7 +242,7 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
 namespace CalamityFandom.Content.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki : Driftorcher.txt — avec des torches dans l'inventaire, chaque coup en consomme une et lance 5 étincelles soumises
+    /// Wiki: Driftorcher.txt — avec des torches dans l'inventaire, chaque coup en consomme une et lance 5 étincelles soumises
     /// à la gravité qui cherchent les ennemis (10 %, percent une fois, 1,5 s), toujours aux mêmes angles (de tout droit
     /// devant à tout droit en haut) ; le debuff dépend de la torche (On Fire! 6 s par défaut).
     /// [choix] Debuffs : torche maudite Cursed Inferno, ichor Ichor, glace Frostburn, démoniaque Shadowflame, os/ultrabrillante
@@ -308,7 +308,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
         }
     }
 
-    /// <summary>Wiki : Grarble Spear.txt — lance pré-Hardmode à frappe automatique.</summary>
+    /// <summary>Wiki: Grarble Spear.txt — lance pré-Hardmode à frappe automatique.</summary>
     public class GrarbleSpear : ModItem
     {
         public override void SetStaticDefaults()
@@ -338,7 +338,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
     }
 
     /// <summary>
-    /// Wiki : Gluelic Blade.txt — clic gauche : coup d'épée qui laisse des étoiles à 4 branches (3 s, 80 %, Evercold) ; clic
+    /// Wiki: Gluelic Blade.txt — clic gauche : coup d'épée qui laisse des étoiles à 4 branches (3 s, 80 %, Evercold) ; clic
     /// droit (2 fois plus lent) : l'épée pointe vers le curseur et lance une onde de choc (200 %) ; l'épée fait alors 130 %.
     /// Evercold 5 s. [choix] Une étoile toutes les 4 images du coup ; estoc = projectile court devant le joueur.
     /// </summary>
@@ -393,7 +393,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
     }
 
     /// <summary>
-    /// Wiki : Exterminator.txt — yoyo à portée et durée infinies, entouré d'anneaux (80 %) ; un anneau qui touche un ennemi
+    /// Wiki: Exterminator.txt — yoyo à portée et durée infinies, entouré d'anneaux (80 %) ; un anneau qui touche un ennemi
     /// crée des arcs électriques (50 %) qui sautent sur d'autres ennemis ; Noctactricity 5 s. [choix] 3 sauts de 300 px au
     /// plus ; « infinie » = 4000 px de portée.
     /// </summary>
@@ -427,7 +427,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
     }
 
     /// <summary>
-    /// Wiki : Chain Spear.txt — lance (Abyssal Flames 3 s, Burning Blood 2 s) ; clic droit : la lance est lancée au bout d'une
+    /// Wiki: Chain Spear.txt — lance (Abyssal Flames 3 s, Burning Blood 2 s) ; clic droit : la lance est lancée au bout d'une
     /// chaîne et ramène l'ennemi touché ; clic gauche quand un ennemi ramené est à moins de 10 blocs : parade, explosion de
     /// sang et l'ennemi ne fait plus de dégâts de contact un moment.
     /// [choix] Explosion de sang à 150 % sur 120 px ; 2 s sans dégâts de contact ; un boss n'est pas ramené (la lance revient).
@@ -488,7 +488,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
 namespace CalamityFandom.Content.Items.Weapons.Rogue
 {
     /// <summary>
-    /// Wiki : Dissfusion Disk.txt — amélioration de l'Eradicator : un projectile rapide qui ralentit fort, puis se sépare en
+    /// Wiki: Dissfusion Disk.txt — amélioration de l'Eradicator : un projectile rapide qui ralentit fort, puis se sépare en
     /// deux glaives qui tournent autour d'un noyau instable, qui finit par exploser (gros dégâts).
     /// [choix] Arrêt au bout de ~0,5 s ; glaives (50 %) qui tournent 1,5 s à 80 px ; explosion de 200 px à 300 % ; frappe
     /// furtive : 4 glaives et explosion de 320 px.
@@ -527,7 +527,7 @@ namespace CalamityFandom.Content.Items.Weapons.Rogue
 namespace CalamityFandom.Content.Buffs
 {
     /// <summary>
-    /// Wiki : Noctactricity.txt — pas de régénération, -100 % de vitesse, défense et réduction des dégâts divisées par deux.
+    /// Wiki: Noctactricity.txt — pas de régénération, -100 % de vitesse, défense et réduction des dégâts divisées par deux.
     /// [choix] Les boss ne sont pas immobilisés (vitesse divisée par deux).
     /// </summary>
     public class Noctactricity : ModBuff
@@ -540,7 +540,7 @@ namespace CalamityFandom.Content.Buffs
     }
 
     /// <summary>
-    /// Wiki : Nightclear.txt — Confused et Obstructed ; peut rendre confus les ennemis qui y sont immunisés.
+    /// Wiki: Nightclear.txt — Confused et Obstructed ; peut rendre confus les ennemis qui y sont immunisés.
     /// [technique] Sur un ennemi, Obstructed n'a pas d'effet : seul Confused est appliqué (immunités ignorées).
     /// </summary>
     public class Nightclear : ModBuff

@@ -1,4 +1,4 @@
-// Adapté de Calamity Mod (objets refaits en mai 2022 : Reed Blowgun, Urchin Mace, Fishbone Boomerang...), © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
+// Adapted from Calamity Mod (items reworked in May 2022: Reed Blowgun, Urchin Mace, Fishbone Boomerang...), © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
 // SPDX-FileCopyrightText: Azafure, LLC
 // SPDX-FileCopyrightText: 2026 Etienne Marec (adaptation)
 // SPDX-License-Identifier: LicenseRef-Calamity
@@ -23,7 +23,7 @@ using Terraria.ModLoader;
 
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Ranged
 {
-    /// <summary>Wiki : Seabow.txt — arc : chaque tir ajoute une gerbe d'eau lente et courte (40 % des dégâts).</summary>
+    /// <summary>Wiki: Seabow.txt — arc : chaque tir ajoute une gerbe d'eau lente et courte (40 % des dégâts).</summary>
     public class Seabow : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;
@@ -60,7 +60,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Ranged
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki : Redtide Sword.txt — tourbillon lumineux qui grossit (hitbox fixe), traverse un ennemi, fait moitié des
+    /// Wiki: Redtide Sword.txt — tourbillon lumineux qui grossit (hitbox fixe), traverse un ennemi, fait moitié des
     /// dégâts de l'épée, va un peu loin puis éclate en gouttes d'eau lumineuses.
     /// </summary>
     public class RedtideSword : ModItem
@@ -89,7 +89,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
     }
 
     /// <summary>
-    /// Wiki : Urchin Spear.txt — lance ; à chaque coup, un dard à tête chercheuse lente (dard de Calamity) ;
+    /// Wiki: Urchin Spear.txt — lance ; à chaque coup, un dard à tête chercheuse lente (dard de Calamity) ;
     /// Poisoned 10 s par la lance (3 s dans l'ancien code), Venom 3 s par le dard (infobox).
     /// </summary>
     public class UrchinSpear : ModItem
@@ -119,7 +119,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
     }
 
     /// <summary>
-    /// Wiki : Urchin Flail.txt — fléau vendu 2 or par le Sea King : la boule d'oursin, sans gravité, revient dès qu'elle
+    /// Wiki: Urchin Flail.txt — fléau vendu 2 or par le Sea King : la boule d'oursin, sans gravité, revient dès qu'elle
     /// touche un bloc ou un ennemi et lance alors une épine (Venom 3 s par la boule, 2 s par l'épine). Pas de nouveau
     /// lancer tant qu'elle est sortie.
     /// </summary>
@@ -164,7 +164,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Rogue
 {
     /// <summary>
-    /// Wiki : Seashell Boomerang.txt — boomerang rogue lancé sans limite de nombre ; en attaque furtive, il tire
+    /// Wiki: Seashell Boomerang.txt — boomerang rogue lancé sans limite de nombre ; en attaque furtive, il tire
     /// régulièrement des coquillages (projectile de Calamity) sur les ennemis proches.
     /// </summary>
     public class SeashellBoomerang : ModItem

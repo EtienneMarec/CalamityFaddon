@@ -19,7 +19,7 @@ using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 namespace CalamityFandom.Content.NPCs.DestroyerofSanity
 {
     /// <summary>
-    /// Wiki : Destroyer of Sanity.txt — super-défi pré-Hardmode, Brain of Cthulhu devenu méconnaissable ; Fleshly Horn dans le
+    /// Wiki: Destroyer of Sanity.txt — super-défi pré-Hardmode, Brain of Cthulhu devenu méconnaissable ; Fleshly Horn dans le
     /// Crimson ou la Corruption. Un Chaotic Podium le protège (défense 9999, 99 % de réduction) tant qu'il existe ; sans
     /// podium, il en refait un toutes les 6 s ({{Death|4}}). Phase 1, en haut de l'écran, d'un côté à l'autre : anneaux
     /// d'énergie sombre qui partent en spirale (Chaos Tendril), salves de lasers qui repartent vers le joueur 1
@@ -986,7 +986,7 @@ namespace CalamityFandom.Content.Buffs
 namespace CalamityFandom.Content.Items.SummonItems
 {
     /// <summary>
-    /// Wiki : Fleshly Horn.txt — invoque le Destroyer of Sanity dans le Crimson ou la Corruption ; non consommé. Après le
+    /// Wiki: Fleshly Horn.txt — invoque le Destroyer of Sanity dans le Crimson ou la Corruption ; non consommé. Après le
     /// Wall of Flesh, il pourrit et ne sert plus si le Destroyer of Sanity n'a pas été vaincu avant (page du boss : on peut le
     /// rappeler après le Wall of Flesh s'il a déjà été vaincu).
     /// </summary>

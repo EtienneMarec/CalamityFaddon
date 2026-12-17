@@ -10,7 +10,7 @@ namespace CalamityFandom
     {
         public override void Load()
         {
-            // Objets générés depuis les données du wiki (pas de classe C# par objet)
+            // Items generated from the wiki data (no C# class per item)
             WikiMaterial.LoadAll(this);
             Content.Tiles.Furniture.CTotAFurniture.LoadAll(this);
             Content.Subworlds.Caelus.QCSTTPart.LoadAll(this);
@@ -19,11 +19,11 @@ namespace CalamityFandom
             WikiTrophyItem.LoadAll(this);
             Content.Items.WikiBannerItem.LoadAll(this);
             Content.NPCs.WikiEnemy.LoadAll(this);
-            // Objets de debug pour les tests en jeu (docs/TESTS.md)
+            // Debug items for in-game tests (docs/TESTS.md)
             TestSword.LoadAll(this);
         }
 
-        /// <summary>Paquets hors Taming (numéros hauts pour ne pas croiser ceux du Taming).</summary>
+        /// <summary>Non-Taming packets (high numbers so they never collide with the Taming ones).</summary>
         public enum ExtraPacket : byte { WulfrumSignal = 200, SlimeRain = 201, WikiBoosters = 202, ExcavatorSummon = 203, HoneyCell = 204, GenesisSoul = 205, SnowmanBeaten = 206, SetTime = 207, WorldToggle = 208, GreedyChest = 209, GoozmarieTransform = 210, GuardianFromPet = 211, LaRugaTransform = 212, CrabulonMeat = 213, Spectator = 214, SetClock = 215, MechanicalHordeStart = 216, SanguineHealth = 217 }
 
         public override void HandlePacket(BinaryReader reader, int whoAmI)
@@ -118,10 +118,10 @@ namespace CalamityFandom
             }
             if (kind == (byte)ExtraPacket.SlimeRain)
             {
-                // Tar Gar ouvert par un client
+                // Tar Gar opened by a client
                 if (Terraria.Main.netMode == Terraria.ID.NetmodeID.Server && !Terraria.Main.slimeRain)
                 {
-                    // Retenue pour Goozma (pluie lancée par un Tar Gar)
+                    // Kept for Goozma (rain started by a Tar Gar)
                     Content.NPCs.Goozma.GoozmaSystem.StartTarGarRain();
                 }
                 return;

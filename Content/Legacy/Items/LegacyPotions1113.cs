@@ -1,4 +1,4 @@
-// Adapté de Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
+// Adapted from Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
 // SPDX-FileCopyrightText: Azafure, LLC
 // SPDX-FileCopyrightText: 2026 Etienne Marec (adaptation)
 // SPDX-License-Identifier: LicenseRef-Calamity
@@ -14,7 +14,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Potions
 {
     /// <summary>
-    /// Wiki : Calamitas_ Brew.txt — buff Abyssal Weapon 15 min : +5 % de vitesse de déplacement, les coups de mêlée et de spy
+    /// Wiki: Calamitas_ Brew.txt — buff Abyssal Weapon 15 min : +5 % de vitesse de déplacement, les coups de mêlée et de spy
     /// infligent Abyssal Flames (6 s une fois sur quatre, sinon 4 s ou 2 s à chances égales).
     /// </summary>
     public class CalamitasBrew : LegacyBuffPotion

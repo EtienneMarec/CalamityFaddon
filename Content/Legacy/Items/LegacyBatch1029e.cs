@@ -1,4 +1,4 @@
-// Adapté de Calamity Mod (objets retirés en 2022), © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
+// Adapted from Calamity Mod (items removed in 2022), © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
 // SPDX-FileCopyrightText: Azafure, LLC
 // SPDX-FileCopyrightText: 2026 Etienne Marec (adaptation)
 // SPDX-License-Identifier: LicenseRef-Calamity
@@ -18,7 +18,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki : Animus.txt — épée Shadowspec : à chaque coup, les dégâts de base des coups suivants sont tirés au hasard
+    /// Wiki: Animus.txt — épée Shadowspec : à chaque coup, les dégâts de base des coups suivants sont tirés au hasard
     /// (25 % 800, 25 % 1 200, 20 % 1 800, 15 % 3 000, 10 % 6 000, 5 % 10 000, la liste de la page) ; Brimstone Flames 5 s
     /// (infobox ; le texte dit 100 s, contredit par l'infobox et l'ancien code).
     /// </summary>
@@ -79,7 +79,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
     }
 
     /// <summary>
-    /// Wiki : Blade of Enmity.txt — épée rapide sans projectile, Brimstone Flames 5 s ; « only benefits from 25% of melee
+    /// Wiki: Blade of Enmity.txt — épée rapide sans projectile, Brimstone Flames 5 s ; « only benefits from 25% of melee
     /// swing speed bonuses » (Notes).
     /// </summary>
     public class BladeofEnmity : ModItem
@@ -116,7 +116,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
     }
 
     /// <summary>
-    /// Wiki : Brimlash Buster.txt — « 50% chance to do triple damage on enemy hits » (infobulle ; l'ancien code doublait
+    /// Wiki: Brimlash Buster.txt — « 50% chance to do triple damage on enemy hits » (infobulle ; l'ancien code doublait
     /// à 1 chance sur 3) ; à chaque coup, au hasard : le grand trait de la Brimlash vers le curseur (il se divise à sa
     /// mort) ou quatre traits autour du joueur (gauche, droite et diagonales) ; Brimstone Flames 5 s au contact, 3 s par
     /// les traits (ceux de Calamity).
@@ -171,7 +171,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
     }
 
     /// <summary>
-    /// Wiki : Phoenix Blade.txt — un ennemi tué explose (On Fire! 3 s) et laisse deux flammes de soin qui rendent 10 PV
+    /// Wiki: Phoenix Blade.txt — un ennemi tué explose (On Fire! 3 s) et laisse deux flammes de soin qui rendent 10 PV
     /// au contact et disparaissent après environ 3 s ou sur un bloc.
     /// </summary>
     public class PhoenixBlade : ModItem

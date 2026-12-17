@@ -21,7 +21,7 @@ using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 namespace CalamityFandom.Content.NPCs.ForbiddenLantern
 {
     /// <summary>
-    /// Wiki : The Forbidden Lantern.txt — boss Hardmode du Sunken Sea, presque immobile ; attaques au hasard (jamais deux
+    /// Wiki: The Forbidden Lantern.txt — boss Hardmode du Sunken Sea, presque immobile ; attaques au hasard (jamais deux
     /// fois la même), 3 s d'attente entre elles : 4 rayons de lumière annoncés tirés du haut de l'écran ; 3 Seashine Mines qui
     /// ralentissent 2 s puis explosent 1 s plus tard en 5 Sea Prisms ; une Sunken Lantern (comme un Granite Elemental, tire
     /// des Prism Shards toutes les 3 s). Joueur trop près : il s'efface et se téléporte à 20-30 blocs (une fois par 20 s ;
@@ -514,7 +514,7 @@ namespace CalamityFandom.Content.NPCs.ForbiddenLantern
     }
 
     /// <summary>
-    /// Wiki : Lantern Shard.txt — invoque The Forbidden Lantern dans le Sunken Sea ; non consommable. Recette par WikiRecipes.
+    /// Wiki: Lantern Shard.txt — invoque The Forbidden Lantern dans le Sunken Sea ; non consommable. Recette par WikiRecipes.
     /// </summary>
     public class LanternShard : ModItem
     {

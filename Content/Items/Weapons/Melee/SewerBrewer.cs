@@ -10,7 +10,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki : Sewer Brewer.txt — perceuse inventée par le wiki, lâchée par le Plaguebringer Goliath (WikiLoot) : on la
+    /// Wiki: Sewer Brewer.txt — perceuse inventée par le wiki, lâchée par le Plaguebringer Goliath (WikiLoot) : on la
     /// charge en tenant le bouton, au relâchement elle tire un foret dont la taille, la vitesse et les dégâts grandissent
     /// avec la charge (600 % des dégâts à pleine charge) ; chargé à fond, il cherche les ennemis ; il ralentit en touchant
     /// (plus de coups) et inflige la Plague 3 s. Pas de modificateur de taille. Valeurs du wiki : 65 dégâts, recul 6,

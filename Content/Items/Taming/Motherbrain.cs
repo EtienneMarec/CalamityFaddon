@@ -14,7 +14,7 @@ using Terraria.ModLoader;
 
 namespace CalamityFandom.Content.Items.Taming
 {
-    /// Wiki : Motherbrain.txt
+    /// Wiki: Motherbrain.txt
     /// <summary>
     /// Motherbrain : récompense du Taming de la Queen Bee (page Taming, sans page à elle). [validé 10/12, idée de
     /// l'utilisateur] Calamity++ seulement (Full Fandom : souvenir sans effet) : drone « FPV » en forme de grosse abeille,

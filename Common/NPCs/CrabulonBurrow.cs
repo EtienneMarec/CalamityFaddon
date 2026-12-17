@@ -19,12 +19,12 @@ using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 namespace CalamityFandom.Common.NPCs
 {
     /// <summary>
-    /// Wiki : Crabulon.txt (Attacks) — Full Fandom : la seconde phase de la page. Sous un seuil de vie (10 % ; 20 % en
-    /// Expert, 35 % en Revengeance, 50 % puis 25 % en Death), Crabulon s'enfouit en lançant des Fungal Blasts, le joueur
-    /// reçoit Mushy, puis : 5 Fungi Bombs en cercle autour du joueur, 10 Mushroom Shots qui jaillissent du sol, trois ruées
-    /// après être sorti de terre, 8 Fungi Bombs en triangle, deux salves de 30 Falling Mushrooms ; il ressort enfin à côté
-    /// du joueur et reprend ses attaques. À 1 % de vie, il s'enfouit pour de bon : butin, et il compte comme vaincu.
-    /// Choix : docs/decisions.md, « Crabulon : seconde phase ».
+    /// Wiki: Crabulon.txt (Attacks) — Full Fandom: the page's second phase. Below a life threshold (10%; 20% in
+    /// Expert, 35% in Revengeance, 50% then 25% in Death), Crabulon burrows while launching Fungal Blasts, the player
+    /// gets Mushy, then: 5 Fungi Bombs in a circle around the player, 10 Mushroom Shots bursting from the ground, three dashes
+    /// after coming out of the ground, 8 Fungi Bombs in a triangle, two volleys of 30 Falling Mushrooms; it finally comes out next
+    /// to the player and resumes its attacks. At 1% life, it burrows for good: loot, and it counts as defeated.
+    /// Choices: docs/decisions.md, "Crabulon : seconde phase".
     /// </summary>
     public class CrabulonBurrow : GlobalNPC
     {
@@ -39,7 +39,7 @@ namespace CalamityFandom.Common.NPCs
 
         public override bool AppliesToEntity(NPC entity, bool lateInstantiation) => entity.type == ModContent.NPCType<Crabulon>();
 
-        /// <summary>Seuils de la page (« Enters phase 2 at ... ») ; Death : une seconde salve à 25 %.</summary>
+        /// <summary>The page's thresholds ("Enters phase 2 at ..."); Death: a second volley at 25%.</summary>
         private static float[] Thresholds => CalamityWorld.death ? new[] { 0.5f, 0.25f } : CalamityWorld.revenge ? new[] { 0.35f }
             : Main.expertMode ? new[] { 0.2f } : new[] { 0.1f };
 
@@ -68,7 +68,7 @@ namespace CalamityFandom.Common.NPCs
             if (!FandomMode.IsFull || npc.GetGlobalNPC<CrabulonPassive>().Passive || npc.GetGlobalNPC<CrabulonIntoxicated>().Intoxicated)
                 return true;
             bool server = Main.netMode != NetmodeID.MultiplayerClient;
-            // 1 % : il s'enfouit et part, en lâchant son butin (compte comme vaincu)
+            // 1%: it burrows and leaves, dropping its loot (counts as defeated)
             if (server && npc.life < npc.lifeMax * 0.01f)
             {
                 BurrowDust(npc, 40);
@@ -95,12 +95,12 @@ namespace CalamityFandom.Common.NPCs
             npc.noGravity = true;
             npc.noTileCollide = true;
             npc.dontTakeDamage = Underground;
-            // « The player is granted the Mushy buff once more »
+            // "The player is granted the Mushy buff once more"
             if (Main.netMode != NetmodeID.Server && !Main.LocalPlayer.dead && Main.LocalPlayer.Distance(npc.Center) < 1600f)
                 Main.LocalPlayer.AddBuff(ModContent.BuffType<Mushy>(), 2);
             if (Underground && Step != Burrow)
             {
-                // Sous terre, il suit le joueur par en dessous
+                // Underground, it follows the player from below
                 Vector2 under = p.Center + new Vector2(0f, 420f);
                 npc.velocity = (under - npc.Center) * 0.05f;
             }
@@ -130,7 +130,7 @@ namespace CalamityFandom.Common.NPCs
                         Next(npc, Dashes);
                     break;
                 case Dashes:
-                    // Sort de terre à côté du joueur, puis trois ruées
+                    // Comes out of the ground next to the player, then three dashes
                     int d = Timer % 50;
                     if (Timer == 1)
                     {
@@ -153,7 +153,7 @@ namespace CalamityFandom.Common.NPCs
                     if (server && Timer == 1)
                         for (int side = 0; side < 3; side++)
                         {
-                            // Triangle autour du joueur : 3 sommets et 5 points sur les côtés
+                            // Triangle around the player: 3 vertices and 5 points on the sides
                             Vector2 a = p.Center + (MathHelper.TwoPi * side / 3f - MathHelper.PiOver2).ToRotationVector2() * 300f;
                             Vector2 b = p.Center + (MathHelper.TwoPi * (side + 1) / 3f - MathHelper.PiOver2).ToRotationVector2() * 300f;
                             int points = side == 2 ? 2 : 3;
@@ -209,7 +209,7 @@ namespace CalamityFandom.Common.NPCs
         private static void Bomb(NPC npc, Vector2 at, int fuse)
             => Projectile.NewProjectile(npc.GetSource_FromAI(), at, Vector2.Zero, ModContent.ProjectileType<FungiBomb>(), Shot, 0f, Main.myPlayer, fuse);
 
-        /// <summary>Sol sous un point (50 cases au plus), sinon le point lui-même.</summary>
+        /// <summary>Ground below a point (50 tiles at most), otherwise the point itself.</summary>
         private static Vector2 Ground(Vector2 from)
         {
             Point t = from.ToTileCoordinates();
@@ -234,7 +234,7 @@ namespace CalamityFandom.Common.NPCs
         public override bool CanHitPlayer(NPC npc, Player target, ref int cooldownSlot) => !(FandomMode.IsFull && Underground);
     }
 
-    /// <summary>Fungi Bomb : champignon posé qui clignote, puis éclate en 3 Mushroom Shots (ai[0] = délai en images).</summary>
+    /// <summary>Fungi Bomb: placed mushroom that blinks, then bursts into 3 Mushroom Shots (ai[0] = delay in frames).</summary>
     public class FungiBomb : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/Boss/MushBomb";
@@ -280,7 +280,7 @@ namespace CalamityFandom.Common.NPCs
         {
             Texture2D tex = TextureAssets.Projectile[Type].Value;
             int h = tex.Height / 4;
-            // Clignote de plus en plus vite avant d'éclater
+            // Blinks faster and faster before bursting
             float blink = Projectile.timeLeft < 40 && Projectile.timeLeft / 4 % 2 == 0 ? 1.5f : 1f;
             Main.EntitySpriteDraw(tex, Projectile.Center - Main.screenPosition, new Rectangle(0, h * Projectile.frame, tex.Width, h),
                 Color.White * Math.Min(1f, blink), 0f, new Vector2(tex.Width / 2f, h / 2f), 1.5f * blink, SpriteEffects.None);

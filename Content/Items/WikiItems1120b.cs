@@ -17,7 +17,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.SummonItems
 {
     /// <summary>
-    /// Wiki : Kos Fragment.txt — relique des os lâchée par Skeletron (100 %), non consommée : dans l'espace, le Donjon ou les
+    /// Wiki: Kos Fragment.txt — relique des os lâchée par Skeletron (100 %), non consommée : dans l'espace, le Donjon ou les
     /// Enfers, elle appelle chacun des trois boss (Cloud Pusher, Ceasing Void, Sigmund : la Storm Weaver, le Ceaseless Void
     /// et Signus de Calamity). [choix] Mêmes règles que la Mark of Providence (Rune of Kos), dont elle reprend l'usage, mais
     /// dès le pré-Hardmode comme le dit la page. Depuis le 03/12, les boss de leurs propres pages : le Ceasing Void dans le Donjon, Sigmund dans l'Underworld.
@@ -64,7 +64,7 @@ namespace CalamityFandom.Content.Items.SummonItems
 
 namespace CalamityFandom.Content.Items.Pets
 {
-    /// <summary>Wiki : Everflute.txt — un drôle d'oiseau qui suit le joueur et vole pour le rattraper (Glitch, 5 %).</summary>
+    /// <summary>Wiki: Everflute.txt — un drôle d'oiseau qui suit le joueur et vole pour le rattraper (Glitch, 5 %).</summary>
     public class Everflute : WikiPetItem
     {
         protected override int PetType => ModContent.ProjectileType<Projectiles.Pets.WeirdBird>();
@@ -73,7 +73,7 @@ namespace CalamityFandom.Content.Items.Pets
         protected override int SellCopper => 150000;
     }
 
-    /// <summary>Wiki : Crystallised Stiriatic Chunk.txt — un Stiriatic Walkie qui suit le joueur (Stiriatic Walkie, 10 %). Rareté « C2 » → 0.</summary>
+    /// <summary>Wiki: Crystallised Stiriatic Chunk.txt — un Stiriatic Walkie qui suit le joueur (Stiriatic Walkie, 10 %). Rareté « C2 » → 0.</summary>
     public class CrystallisedStiriaticChunk : WikiPetItem
     {
         protected override int PetType => ModContent.ProjectileType<Projectiles.Pets.StiriaticWalkie>();
@@ -125,7 +125,7 @@ namespace CalamityFandom.Content.Projectiles.Pets
 namespace CalamityFandom.Content.Items.Weapons.Typeless
 {
     /// <summary>
-    /// Wiki : Devious Aestheticus.txt — arme sans classe (Moon Lord, 5 %) : une gerbe de cristaux dont le nombre suit les
+    /// Wiki: Devious Aestheticus.txt — arme sans classe (Moon Lord, 5 %) : une gerbe de cristaux dont le nombre suit les
     /// places de sbire vides (8 au plus) ; Vaporfied 7 s (tir principal), 4 s (éclats, coup de l'arme).
     /// [choix] 20 images ; un cristal + un par place vide, en éventail de 10° par cristal ; le cristal principal éclate en
     /// 3 cristaux chercheurs (ceux de l'Aestheticus, 1/3 des dégâts) ; l'arme frappe aussi au contact.
@@ -202,7 +202,7 @@ namespace CalamityFandom.Content.Projectiles.Typeless
 namespace CalamityFandom.Content.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki : Wakasagihime.txt — épée (Harpies, 5 %, après Duke Fishron) : un ennemi touché (pas un boss) perd de la défense et
+    /// Wiki: Wakasagihime.txt — épée (Harpies, 5 %, après Duke Fishron) : un ennemi touché (pas un boss) perd de la défense et
     /// de la résistance au recul ; projeté contre un bloc, il prend des dégâts selon sa vitesse horizontale.
     /// [choix] -2 défense par coup (jusqu'à 0), +10 % de recul subi par coup ; choc = 12 x vitesse, dans la seconde qui suit
     /// le coup. [technique] Le « Karma » (boss appelés en tuant dans l'océan) n'est pas fait.

@@ -50,7 +50,7 @@ namespace CalamityFandom.Content.Items.Armor.Lot1130
     // ------------------------------------------------------------------ Corpulent
 
     /// <summary>
-    /// Wiki : Corpulent coverings.txt — 4 pièces (7 Disgusting Meat en tout) : Mask +2 dégâts de mêlée, Chestplate +5, Pants
+    /// Wiki: Corpulent coverings.txt — 4 pièces (7 Disgusting Meat en tout) : Mask +2 dégâts de mêlée, Chestplate +5, Pants
     /// +3 et +6 % de vitesse, Shoes (accessoire) +6 % de vitesse. Ensemble : toutes les attaques infligent Burning Blood 10 s ;
     /// « removes the melee speed cap » : **[technique]** Calamity 2.2.2 n'a plus de plafond de vitesse de mêlée.
     /// </summary>
@@ -118,7 +118,7 @@ namespace CalamityFandom.Content.Items.Armor.Lot1130
     // ------------------------------------------------------------------ Banana Clown
 
     /// <summary>
-    /// Wiki : Banana Clown armor.txt — lâchées par les Banana Clowns (33 % par pièce, butin du wiki) : Mask, Sleeves, Pants +2
+    /// Wiki: Banana Clown armor.txt — lâchées par les Banana Clowns (33 % par pièce, butin du wiki) : Mask, Sleeves, Pants +2
     /// dégâts magiques chacune, Pants et Boots (accessoire) +7 % de vitesse. Ensemble : manger un fruit donne 10 s de mana
     /// illimité et +10 % de dégâts magiques, une fois par minute.
     /// </summary>
@@ -184,7 +184,7 @@ namespace CalamityFandom.Content.Items.Armor.Lot1130
     // ------------------------------------------------------------------ Grarble
 
     /// <summary>
-    /// Wiki : Grarble coverings.txt — Weighted Helm +5 % de dégâts à distance, Platemail +3 % de critique à distance, Greaves
+    /// Wiki: Grarble coverings.txt — Weighted Helm +5 % de dégâts à distance, Platemail +3 % de critique à distance, Greaves
     /// +7 % de vitesse. Ensemble : des coups à distance qui s'enchaînent sans être touché donnent jusqu'à 10 défense, perdue
     /// au premier coup reçu. [choix] +1 défense par seconde de coups enchaînés (un coup à distance toutes les 1,5 s au plus).
     /// </summary>
@@ -233,7 +233,7 @@ namespace CalamityFandom.Content.Items.Armor.Lot1130
     // ------------------------------------------------------------------ Entropic
 
     /// <summary>
-    /// Wiki : Entropic Armor.txt — multiclasse, après Umbrus (qui en lâche une pièce, 50 % : TODO avec le boss). Skull 30
+    /// Wiki: Entropic Armor.txt — multiclasse, après Umbrus (qui en lâche une pièce, 50 % : TODO avec le boss). Skull 30
     /// défense, +40 % de dégâts, +140 PV et mana ; Tunic 20, +20 %, +60 PV et mana, 40 % de chances de ne pas consommer
     /// munitions, mana ou armes de spy ; Boots 30, +60 % de vitesse, 40 % de même. Ensemble : +80 % de dégâts et de vitesse,
     /// toutes les attaques infligent Umbric Fumes (« Umbrus Fumes » du wiki). [technique] Le mana économisé est une baisse
@@ -303,7 +303,7 @@ namespace CalamityFandom.Content.Items.Armor.Lot1130
     // ------------------------------------------------------------------ Animatronic
 
     /// <summary>
-    /// Wiki : Animatronic Armor.txt — 30 défense par pièce, lâchée par l'Evil Animatronic. Ensemble : +120 % de dégâts de spy,
+    /// Wiki: Animatronic Armor.txt — 30 défense par pièce, lâchée par l'Evil Animatronic. Ensemble : +120 % de dégâts de spy,
     /// +30 % de vitesse, +50 % de critique ; à discrétion pleine, dash d'ombre (double appui) qui traverse ennemis et
     /// projectiles ; sortir de la discrétion rend Confused les ennemis proches. Un coup de plus de 100, l'eau ou la pluie
     /// dehors déclenchent les ressorts : Springlocked 60 s (vide la vie jusqu'à 1 PV).
@@ -355,7 +355,7 @@ namespace CalamityFandom.Content.Items.Armor.Lot1130
     // ------------------------------------------------------------------ Abyssal / Hadopelagic
 
     /// <summary>
-    /// Wiki : Abyssal armor.txt — Helmet 25 et Body Armor 30 : moins de souffle perdu dans l'Abysse (Depth Charm de Calamity) ;
+    /// Wiki: Abyssal armor.txt — Helmet 25 et Body Armor 30 : moins de souffle perdu dans l'Abysse (Depth Charm de Calamity) ;
     /// Greaves 25 : nage libre, glace. Ensemble : +3 % de vitesse dans l'eau, -50 % hors de l'eau, immunité à Irradiated.
     /// [technique] « Removes the bleed effect » et « -30 dégâts par seconde sans souffle » : non faits (effets internes de
     /// Calamity).
@@ -408,7 +408,7 @@ namespace CalamityFandom.Content.Items.Armor.Lot1130
     }
 
     /// <summary>
-    /// Wiki : Hadopelagic armor.txt — Helmet 33 et Body Armor 34 : souffle (Depth Charm), le corps a aussi l'Anechoic Plating ;
+    /// Wiki: Hadopelagic armor.txt — Helmet 33 et Body Armor 34 : souffle (Depth Charm), le corps a aussi l'Anechoic Plating ;
     /// Greaves 33 : nage, glace, chute plus rapide dans les liquides. Ensemble : +5 % de vitesse dans l'eau, -60 % hors de
     /// l'eau, immunité à Irradiated et Sulphuric Poisoning ; plaques : -15 % de dégâts subis (-3 % par point d'usure),
     /// usées par un coup de plus de 50, cassées après 3, refaites en 3 minutes.
@@ -624,7 +624,7 @@ namespace CalamityFandom.Content.Items.Armor.Lot1130
 
 namespace CalamityFandom.Content.Buffs
 {
-    /// <summary>Wiki : Animatronic Armor.txt (debuff « Springlocked! ») — vide la vie (-30 PV/s) sans descendre sous 1 PV.</summary>
+    /// <summary>Wiki: Animatronic Armor.txt (debuff « Springlocked! ») — vide la vie (-30 PV/s) sans descendre sous 1 PV.</summary>
     public class Springlocked : ModBuff
     {
         public override string Texture => "CalamityFandom/Content/Buffs/Wiki/Springlocked";

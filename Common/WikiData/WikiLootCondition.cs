@@ -9,21 +9,21 @@ using Terraria.GameContent.ItemDropRules;
 namespace CalamityFandom.Common.WikiData
 {
     /// <summary>
-    /// Condition d'un drop du wiki écrite en note (« (After defeating Golem) », « (When defeated in Space during
-    /// Hardmode) », « (Always on first kill) »), lue par tools/gen_loot.py. Une note dont un boss n'est pas connu ici
-    /// (« The Starborn Moth ») ne donne pas de condition : le drop reste non appliqué.
+    /// Condition of a wiki drop written in a note ("(After defeating Golem)", "(When defeated in Space during
+    /// Hardmode)", "(Always on first kill)"), read by tools/gen_loot.py. A note naming a boss unknown here
+    /// ("The Starborn Moth") gives no condition: the drop stays unapplied.
     /// </summary>
     public class WikiLootCondition : IItemDropRuleCondition
     {
         public class Data
         {
-            /// <summary>Boss à avoir vaincus, noms du wiki en minuscules (« wall of flesh » = Hardmode).</summary>
+            /// <summary>Bosses to have defeated, wiki names in lowercase ("wall of flesh" = Hardmode).</summary>
             public List<string> Downed { get; set; } = new();
             public bool FirstKill { get; set; }
-            /// <summary>« Once per player and world » (Purified Jam) : une fois par personnage et par monde.</summary>
+            /// <summary>"Once per player and world" (Purified Jam): once per character and per world.</summary>
             public bool OncePerPlayerWorld { get; set; }
             public string Biome { get; set; }
-            /// <summary>Chance réservée à une difficulté (« {{revengeance|100%}} » : expert, revengeance, death ; Malice = death).</summary>
+            /// <summary>Chance reserved to a difficulty ("{{revengeance|100%}}": expert, revengeance, death; Malice = death).</summary>
             public string Difficulty { get; set; }
         }
 
@@ -43,7 +43,7 @@ namespace CalamityFandom.Common.WikiData
             ["moon lord"] = () => NPC.downedMoonlord,
             ["desert scourge"] = () => DownedBossSystem.downedDesertScourge,
             ["cryogen"] = () => DownedBossSystem.downedCryogen,
-            // « Calamitas » du wiki (2022) = le clone de Calamity actuel ; Supreme Calamitas a son propre nom
+            // The wiki's "Calamitas" (2022) = Calamity's current clone; Supreme Calamitas has its own name
             ["calamitas"] = () => DownedBossSystem.downedCalamitasClone,
             ["astrum aureus"] = () => DownedBossSystem.downedAstrumAureus,
             ["astrum deus"] = () => DownedBossSystem.downedAstrumDeus,
@@ -63,7 +63,7 @@ namespace CalamityFandom.Common.WikiData
             ["jungle"] = p => p.ZoneJungle,
             ["underworld"] = p => p.ZoneUnderworldHeight,
             ["snow"] = p => p.ZoneSnow,
-            // Sources génériques des pages d'objets (« any Jungle enemy ») : biome du joueur, ou événement
+            // Generic sources from item pages ("any Jungle enemy"): player biome, or event
             ["mushroom"] = p => p.ZoneGlowshroom,
             ["desert"] = p => p.ZoneDesert,
             ["crimson"] = p => p.ZoneCrimson,
@@ -93,10 +93,10 @@ namespace CalamityFandom.Common.WikiData
             this.description = description;
         }
 
-        /// <summary>Condition vérifiable sans PNJ ni joueur précis : utilisable dans un sac au trésor.</summary>
+        /// <summary>Condition checkable without a specific NPC or player: usable in a treasure bag.</summary>
         public bool WorksInBag => !firstKill && biome == null;
 
-        /// <summary>Condition du jeu pour ces données, ou null si un boss ou un biome n'est pas connu.</summary>
+        /// <summary>Game condition for this data, or null if a boss or biome is unknown.</summary>
         public static WikiLootCondition TryCreate(Data data, string text)
         {
             if (data == null)
@@ -124,12 +124,12 @@ namespace CalamityFandom.Common.WikiData
         {
             if (downed.Any(check => !check()))
                 return false;
-            // Le kill est compté dans le bestiaire avant le butin (NPC.NPCLoot) : premier kill = 1
+            // The kill is counted in the bestiary before the loot (NPC.NPCLoot): first kill = 1
             if (firstKill && (info.npc == null || Main.BestiaryTracker.Kills.GetKillCount(info.npc) > 1))
                 return false;
             if (biome != null && (info.player == null || !biome(info.player)))
                 return false;
-            // Une seule fois par personnage dans ce monde : noté dans le monde au moment où le drop a lieu
+            // Only once per character in this world: recorded in the world when the drop happens
             if (oncePerPlayerWorld)
                 return info.player != null && WikiLootOnceSystem.TryTake($"{info.npc?.type ?? -1}|{description}|{info.player.name}");
             return true;
@@ -140,7 +140,7 @@ namespace CalamityFandom.Common.WikiData
         public string GetConditionDescription() => description;
     }
 
-    /// <summary>Drops « une fois par personnage et par monde » déjà donnés (sauvegardés avec le monde).</summary>
+    /// <summary>"Once per character and per world" drops already given (saved with the world).</summary>
     public class WikiLootOnceSystem : Terraria.ModLoader.ModSystem
     {
         private static readonly HashSet<string> Taken = new();

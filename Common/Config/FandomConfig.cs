@@ -5,18 +5,18 @@ using Terraria.ModLoader.Config;
 
 namespace CalamityFandom.Common.Config
 {
-    /// <summary>Mode effectif, en interne. Voir docs/MODES.md.</summary>
+    /// <summary>Effective mode, internal. See docs/MODES.md.</summary>
     public enum FandomAccuracy
     {
-        /// <summary>Uniquement ce qui est écrit sur le wiki : nouveautés de Calamity d'après 2.0.1.005 masquées, valeurs de 2022 comprises.</summary>
+        /// <summary>Only what the wiki says: Calamity content after 2.0.1.005 hidden, 2022 values included.</summary>
         FullFandom,
-        /// <summary>Couche interne (debug) : Calamity actuel + ce qui est propre au Fandom, sans l'équilibrage de Calamity++.</summary>
+        /// <summary>Internal layer (debug): current Calamity + what is specific to the Fandom, without Calamity++ balancing.</summary>
         Minimal,
-        /// <summary>Calamity actuel + ce qui est propre au Fandom + équilibrage (Balance/).</summary>
+        /// <summary>Current Calamity + what is specific to the Fandom + balancing (Balance/).</summary>
         CalamityPlus,
     }
 
-    /// <summary>Les deux modes proposés aux joueurs.</summary>
+    /// <summary>The two modes offered to players.</summary>
     public enum PlayerAccuracy
     {
         FullFandom,
@@ -27,16 +27,16 @@ namespace CalamityFandom.Common.Config
     {
         public override ConfigScope Mode => ConfigScope.ServerSide;
 
-        // Tout se décide au chargement (noms, recettes, existence des objets) : changer de mode recharge le mod
+        // Everything is decided at load time (names, recipes, item existence): changing mode reloads the mod
         [ReloadRequired]
         [DefaultValue(PlayerAccuracy.CalamityPlus)]
         public PlayerAccuracy Accuracy { get; set; } = PlayerAccuracy.CalamityPlus;
 
-        /// <summary>Un monde se souvient du mode avec lequel il a été créé.</summary>
+        /// <summary>A world remembers the mode it was created with.</summary>
         [DefaultValue(true)]
         public bool WarnOnWorldModeMismatch { get; set; } = true;
 
-        /// <summary>Debug : Calamity++ sans sa couche d'équilibrage (= mode interne Minimal), pour comparer.</summary>
+        /// <summary>Debug: Calamity++ without its balancing layer (= internal Minimal mode), for comparison.</summary>
         [Header("Debug")]
         [ReloadRequired]
         [DefaultValue(false)]
@@ -44,7 +44,7 @@ namespace CalamityFandom.Common.Config
     }
 
     /// <summary>
-    /// Mode actif pour toute la session. CALFANDOM_MODE (FullFandom/Minimal/CalamityPlus) le force, pour l'auto-test.
+    /// Mode active for the whole session. CALFANDOM_MODE (FullFandom/Minimal/CalamityPlus) forces it, for the self-test.
     /// </summary>
     public static class FandomMode
     {
@@ -67,10 +67,10 @@ namespace CalamityFandom.Common.Config
         public static bool IsFull => Current == FandomAccuracy.FullFandom;
         public static bool IsPlus => Current == FandomAccuracy.CalamityPlus;
 
-        /// <summary>Vue du wiki à lire : « fandom » (1re valeur de {{mode}}) en Full Fandom, « plus » sinon.</summary>
+        /// <summary>Wiki view to read: "fandom" (1st value of {{mode}}) in Full Fandom, "plus" otherwise.</summary>
         public static string WikiView => IsFull ? "fandom" : "plus";
 
-        /// <summary>Une entrée de données marquée « modes » (générée depuis un {{mode}}) vaut-elle pour le mode courant ?</summary>
+        /// <summary>Does a data entry marked "modes" (generated from a {{mode}}) apply to the current mode?</summary>
         public static bool Applies(System.Collections.Generic.ICollection<string> modes) =>
             modes == null || modes.Count == 0 || modes.Contains(WikiView);
     }

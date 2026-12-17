@@ -1,4 +1,4 @@
-// Adapté de Calamity Mod (objets retirés en 2022), © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
+// Adapted from Calamity Mod (items removed in 2022), © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
 // SPDX-FileCopyrightText: Azafure, LLC
 // SPDX-FileCopyrightText: 2026 Etienne Marec (adaptation)
 // SPDX-License-Identifier: LicenseRef-Calamity
@@ -41,7 +41,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Ranged
         }
     }
 
-    /// <summary>Wiki : Dualpoon.txt — deux harpons.</summary>
+    /// <summary>Wiki: Dualpoon.txt — deux harpons.</summary>
     public class Dualpoon : MultiHarpoon
     {
         protected override int Count => 2;
@@ -68,7 +68,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Ranged
         public override Vector2? HoldoutOffset() => new Vector2(-5, 0);
     }
 
-    /// <summary>Wiki : Triploon.txt — trois harpons.</summary>
+    /// <summary>Wiki: Triploon.txt — trois harpons.</summary>
     public class Triploon : MultiHarpoon
     {
         protected override int Count => 3;

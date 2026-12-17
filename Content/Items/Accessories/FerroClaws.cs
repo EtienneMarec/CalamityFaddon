@@ -7,7 +7,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Accessories
 {
     /// <summary>
-    /// Wiki : Ferro Claws.txt — +17 % de dégâts de mêlée, -10 % de vitesse de mêlée, attaques automatiques ; chaque coup
+    /// Wiki: Ferro Claws.txt — +17 % de dégâts de mêlée, -10 % de vitesse de mêlée, attaques automatiques ; chaque coup
     /// d'arme de vrai corps-à-corps lance 2 éclats de ferrofluide à tête chercheuse quand un ennemi est proche (30 blocs de
     /// portée, 25 % des dégâts du coup ; rien pour les fouets). Obtenue en jetant un Mechanical Glove dans le Shimmer après
     /// le Moon Lord (avant : le Mechanical Glove se défait comme d'habitude).

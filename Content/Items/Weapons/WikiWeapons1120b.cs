@@ -22,7 +22,7 @@ using Terraria.ModLoader;
 
 namespace CalamityFandom.Content.Items.Weapons.Ranged
 {
-    /// <summary>Wiki : Cent Striker.txt — « juste un lance-pièces normal », le plus faible (ennemis de surface, 0,5 %).</summary>
+    /// <summary>Wiki: Cent Striker.txt — « juste un lance-pièces normal », le plus faible (ennemis de surface, 0,5 %).</summary>
     public class CentStriker : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;
@@ -48,7 +48,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
     }
 
     /// <summary>
-    /// Wiki : Holy Purge.txt — lance-flammes : long jet de flammes orange et jaunes qui traversent tout mais pas les blocs,
+    /// Wiki: Holy Purge.txt — lance-flammes : long jet de flammes orange et jaunes qui traversent tout mais pas les blocs,
     /// Holy Flames 3 s ; 90 % de chances de ne pas consommer le gel (Providence).
     /// </summary>
     public class HolyPurge : ModItem
@@ -87,7 +87,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
 namespace CalamityFandom.Content.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki : Holiday Halberd.txt — chaque coup lance un sac cadeau qui rebondit (rouge 2 fois sur 3 : On Fire! 5 s ; vert :
+    /// Wiki: Holiday Halberd.txt — chaque coup lance un sac cadeau qui rebondit (rouge 2 fois sur 3 : On Fire! 5 s ; vert :
     /// Cursed Inferno 2 s) et disparaît après deux rebonds ou deux ennemis ; les sacs laissent des nuages de spores (Present
     /// Mimic). [choix] Nuage toutes les 10 images, 25 % des dégâts, 1 s.
     /// </summary>
@@ -123,7 +123,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
 namespace CalamityFandom.Content.Items.Weapons.Rogue
 {
     /// <summary>
-    /// Wiki : The Last Lightice.txt — arme de spy non consommable : flot rapide de glace magique qui se pose en bloc de glace
+    /// Wiki: The Last Lightice.txt — arme de spy non consommable : flot rapide de glace magique qui se pose en bloc de glace
     /// temporaire sur un bloc ou un ennemi, Glacial State 3 s ; frappe furtive : 20 blocs en éventail de 25° (Snow Balla).
     /// [choix] Pas de vraie tuile posée : le morceau de glace s'arrête et reste 3 s (pour ne pas abîmer le monde).
     /// </summary>
@@ -169,7 +169,7 @@ namespace CalamityFandom.Content.Items.Weapons.Rogue
     }
 
     /// <summary>
-    /// Wiki : Death-Needle Stinger.txt — lance une aiguille enchaînée qui se plante dans l'ennemi (dégâts continus) puis
+    /// Wiki: Death-Needle Stinger.txt — lance une aiguille enchaînée qui se plante dans l'ennemi (dégâts continus) puis
     /// revient, trois au plus ; clic droit : un dard à courte portée qui revient au contact (Whispering Death 3 s, recharge
     /// 10 s) ; frappe furtive : les trois aiguilles d'un coup (200 %, Marked 5 s), l'ennemi touché est tiré vers le joueur
     /// (le joueur vers un boss). Plague 2 s.
@@ -234,7 +234,7 @@ namespace CalamityFandom.Content.Items.Weapons.Rogue
 namespace CalamityFandom.Content.Items.Potions
 {
     /// <summary>
-    /// Wiki : Leaves of Crabulon.txt — Leaves Power 4 h 20 : +6 % dégâts, +2 % critique, +5 % vitesse de minage, +100 % de
+    /// Wiki: Leaves of Crabulon.txt — Leaves Power 4 h 20 : +6 % dégâts, +2 % critique, +5 % vitesse de minage, +100 % de
     /// recul des sbires, +15 % de vitesse, +6 % de réduction des dégâts, +8 défense (Crabulon).
     /// </summary>
     public class LeavesofCrabulon : ModItem
@@ -260,7 +260,7 @@ namespace CalamityFandom.Content.Items.Potions
 
 namespace CalamityFandom.Content.Items.Accessories
 {
-    /// <summary>Wiki : Cosmic Stone.txt — invoque un Cosmic Elemental (20 dégâts) qui fonce sur les ennemis et tire des étoiles chercheuses.</summary>
+    /// <summary>Wiki: Cosmic Stone.txt — invoque un Cosmic Elemental (20 dégâts) qui fonce sur les ennemis et tire des étoiles chercheuses.</summary>
     public class CosmicStone : WikiCovering
     {
         protected override int Rarity => ItemRarityID.Green;
@@ -272,7 +272,7 @@ namespace CalamityFandom.Content.Items.Accessories
     }
 
     /// <summary>
-    /// Wiki : Oil Bottle.txt — invoque Cyn, qui repousse tous les ennemis proches (pas les boss) : 5 blocs toutes les 5 s,
+    /// Wiki: Oil Bottle.txt — invoque Cyn, qui repousse tous les ennemis proches (pas les boss) : 5 blocs toutes les 5 s,
     /// 10 blocs toutes les 4 s après le Moon Lord, 15 toutes les 3 s après The Devourer of Gods.
     /// </summary>
     public class OilBottle : WikiCovering
@@ -314,7 +314,7 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
     }
 
     /// <summary>
-    /// Wiki : Profaned Whiplash.txt — fouet : 12 de dégâts de marque, explosion de Holy Flames à chaque coup (Holy Flames 5 s),
+    /// Wiki: Profaned Whiplash.txt — fouet : 12 de dégâts de marque, explosion de Holy Flames à chaque coup (Holy Flames 5 s),
     /// un ennemi tué lâche 3 à 5 éclats de cristal sacré chercheurs (110 %) (Providence).
     /// </summary>
     public class ProfanedWhiplash : ModItem
@@ -336,7 +336,7 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
     }
 
     /// <summary>
-    /// Wiki : Cirrhotipede.txt — fouet : 30 de dégâts de marque, Plague 10 s et Oiled 5 s ; laisse des nanites de peste qui
+    /// Wiki: Cirrhotipede.txt — fouet : 30 de dégâts de marque, Plague 10 s et Oiled 5 s ; laisse des nanites de peste qui
     /// foncent sur le dernier ennemi frappé et explosent (Plaguebringer Goliath). [choix] 3 nanites par coup de fouet, 25 %
     /// des dégâts, 3 s.
     /// </summary>
@@ -359,7 +359,7 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
     }
 
     /// <summary>
-    /// Wiki : Plague Caller MK III.txt — prend toutes les places de sbire restantes pour invoquer le Plague Emperor, qui
+    /// Wiki: Plague Caller MK III.txt — prend toutes les places de sbire restantes pour invoquer le Plague Emperor, qui
     /// inonde les ennemis de missiles de peste, d'abeilles et de mini-Plaguebringers (Plague 3 s).
     /// [choix] Dégâts x places prises ; un missile toutes les 20 images, une abeille toutes les 10, un mini-Plaguebringer
     /// (qui fonce 3 fois) toutes les 90.
@@ -394,7 +394,7 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
     }
 
     /// <summary>
-    /// Wiki : Bad Apple.txt — 5 places, une seule fois : Utsuho Reiuji, qui répète un cycle : 2 salves de 16 orbes chercheuses
+    /// Wiki: Bad Apple.txt — 5 places, une seule fois : Utsuho Reiuji, qui répète un cycle : 2 salves de 16 orbes chercheuses
     /// (400 %), 3 grandes étoiles qui explosent (1500 %) en flammèches chercheuses (500 %), un plongeon explosif sur l'ennemi le
     /// plus proche (2000 %), 6 rayons chercheurs (500 %) ; Plague 4 s et Daybroken 2 s (Plaguebringer Goliath).
     /// [choix] Une attaque toutes les 2 s ; 8 flammèches par étoile.

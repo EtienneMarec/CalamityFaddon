@@ -13,7 +13,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Accessories.Lot1203
 {
     /// <summary>
-    /// Wiki : Wrath of the Machines.txt — covering d'après The Fabricational Quartet : invoque les quatre élémentales des
+    /// Wiki: Wrath of the Machines.txt — covering d'après The Fabricational Quartet : invoque les quatre élémentales des
     /// machines (Cyn, Eleanor, Ash, Xun'Bakyr) avec leurs pouvoirs, à 550 dégâts de base (bonus d'invocateur), et leurs
     /// nouvelles attaques : Cyn change les ennemis faibles en Solver Bioforms, Eleanor lâche des Shadow Remnants, Ash lance
     /// des Arc Snares sur les boss, Xun'Bakyr invoque des Mini Necrons (Irradiated 20 s). Ne marche pas avec le Heart of the

@@ -1,4 +1,4 @@
-// Adapté de Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
+// Adapted from Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
 // SPDX-FileCopyrightText: Azafure, LLC
 // SPDX-FileCopyrightText: 2026 Etienne Marec (adaptation)
 // SPDX-License-Identifier: LicenseRef-Calamity
@@ -7,7 +7,7 @@ using Terraria.ID;
 namespace CalamityFandom.Content.Legacy.Items.TreasureBags.MiscGrabBags
 {
     /// <summary>
-    /// Wiki : Sandy Angling Kit.txt — lâché par le Desert Scourge (butin du wiki, WikiLoot). Chances identiques au vieux
+    /// Wiki: Sandy Angling Kit.txt — lâché par le Desert Scourge (butin du wiki, WikiLoot). Chances identiques au vieux
     /// code et à la page ; pile de 9999 et sans valeur, comme l'infobox.
     /// </summary>
     public class SandyAnglingKit : AnglingKit

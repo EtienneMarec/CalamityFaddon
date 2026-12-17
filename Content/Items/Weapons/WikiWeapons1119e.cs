@@ -20,7 +20,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Weapons.Ranged
 {
     /// <summary>
-    /// Wiki : Axisdriver.txt — rafale de 3 balles exo qui traversent les blocs et percent 10 fois ; clic droit : une balle exo
+    /// Wiki: Axisdriver.txt — rafale de 3 balles exo qui traversent les blocs et percent 10 fois ; clic droit : une balle exo
     /// à tête chercheuse (x5) qui explose ; un critique fait pleuvoir 5 éclairs élémentaires ; 50 % de ne pas consommer.
     /// Debuffs : Exo Freeze 0,5 s, Holy Flames 2 s, Frostburn 2,5 s, On Fire! 3 s ; éclairs : Brimstone Flames 2 s en plus.
     /// </summary>
@@ -75,7 +75,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
     }
 
     /// <summary>
-    /// Wiki : Elemental Saw Launcher.txt — maintenir : charge une scie qui tourne (dégâts au contact, rafales de souffles
+    /// Wiki: Elemental Saw Launcher.txt — maintenir : charge une scie qui tourne (dégâts au contact, rafales de souffles
     /// arc-en-ciel un peu chercheurs, Elemental Mix 1,5 s) ; relâcher : la lance, elle revient seule ; clic droit pendant
     /// qu'elle est lancée : rappel rapide, explosion et 6 souffles au retour (10 s d'attente). Ne consomme pas de munitions.
     /// [technique] Texture de la scie : Light Disc vanilla aux couleurs de l'arc-en-ciel (pas de sprite sur le wiki).
@@ -140,7 +140,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
     }
 
     /// <summary>
-    /// Wiki : Obsidigun.txt — tir lent et très rapide comme le Sniper Rifle ; les Musket Balls deviennent des balles
+    /// Wiki: Obsidigun.txt — tir lent et très rapide comme le Sniper Rifle ; les Musket Balls deviennent des balles
     /// d'obsidienne qui éclatent en éclats au contact (High Velocity + Crystal Bullet). Butin de Pyrogen.
     /// </summary>
     public class Obsidigun : ModItem
@@ -176,7 +176,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
     }
 
     /// <summary>
-    /// Wiki : Onyx Minigun.txt — rafales de 8 balles en 4 paires symétriques autour d'un tir d'onyx (170 %) ;
+    /// Wiki: Onyx Minigun.txt — rafales de 8 balles en 4 paires symétriques autour d'un tir d'onyx (170 %) ;
     /// 70 % de ne pas consommer. Amélioration de l'Onyxia.
     /// </summary>
     public class OnyxMinigun : ModItem
@@ -222,7 +222,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
     }
 
     /// <summary>
-    /// Wiki : SDOMG.txt — rafale de balles dispersées qui se resserrent en 10 s de tir continu ; 75 % de ne pas consommer ;
+    /// Wiki: SDOMG.txt — rafale de balles dispersées qui se resserrent en 10 s de tir continu ; 75 % de ne pas consommer ;
     /// clic droit immobile : consomme une Plasma Grenade (une toutes les 5 s) pour un grand rayon, pendant lequel le joueur
     /// a Slow, On Fire! et Oiled. Amélioration du SDFMG.
     /// </summary>
@@ -300,7 +300,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
 namespace CalamityFandom.Content.Items.Weapons.Magic
 {
     /// <summary>
-    /// Wiki : The Generator.txt — sceau couronné qui traverse tout en ligne droite, attire les ennemis proches et les blesse
+    /// Wiki: The Generator.txt — sceau couronné qui traverse tout en ligne droite, attire les ennemis proches et les blesse
     /// sans arrêt ; Shadowflame 2 s ; éclaire. Butin de Pyrogen.
     /// </summary>
     public class TheGenerator : ModItem
@@ -328,7 +328,7 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
     }
 
     /// <summary>
-    /// Wiki : Worst Prism.txt — absorbe l'énergie 5 s puis tire un éventail irrégulier de rayons de 100 blocs dont la
+    /// Wiki: Worst Prism.txt — absorbe l'énergie 5 s puis tire un éventail irrégulier de rayons de 100 blocs dont la
     /// longueur pulse au hasard (jusqu'à 100 blocs de plus ou de moins) ; chaque couleur a son debuff, Vaporfied 1,5 s pour
     /// tous ; le prisme blesse au contact ; les rayons s'arrêtent après 1 minute d'utilisation continue.
     /// </summary>
@@ -358,7 +358,7 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
     }
 
     /// <summary>
-    /// Wiki : Unending Void.txt — anneau d'orbes d'énergie noire qui cherchent les ennemis proches (dérivent sinon) ; au
+    /// Wiki: Unending Void.txt — anneau d'orbes d'énergie noire qui cherchent les ennemis proches (dérivent sinon) ; au
     /// contact, trou noir immobile (75 %, perce tout, 2,5 s). Chaque coup d'orbe ou de trou noir donne 1 de charge ; à 150,
     /// clic droit : trou noir supermassif qui attire des orbes (200 %), puis explose (1000 %) et lâche des orbes (300 %).
     /// </summary>
@@ -429,7 +429,7 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
 namespace CalamityFandom.Content.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki : Garth.txt — chaque coup baisse la défense de 1 et soigne (1 à 68 PV) ; fait pleuvoir 3 météores RGB vers le
+    /// Wiki: Garth.txt — chaque coup baisse la défense de 1 et soigne (1 à 68 PV) ; fait pleuvoir 3 météores RGB vers le
     /// curseur (On Fire! 5 s, Cursed Inferno 3 s, Frostburn 4 s) qui éclatent en 8 météores rouges (explosion, Holy Flames
     /// 10 s), verts (orbes de soin : 7,5 % des dégâts) ou bleus (Frostburn 3 s). Dédiée à Garth.
     /// </summary>
@@ -478,7 +478,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
 namespace CalamityFandom.Content.Items.Weapons.Rogue
 {
     /// <summary>
-    /// Wiki : Molten Piercer.txt — couteaux enflammés soumis à la gravité qui éclatent en éclats d'obsidienne (On Fire! 2 s) ;
+    /// Wiki: Molten Piercer.txt — couteaux enflammés soumis à la gravité qui éclatent en éclats d'obsidienne (On Fire! 2 s) ;
     /// frappe furtive : 200 %, le couteau tourne en tempête de feu, ralentit jusqu'à l'arrêt et tire des éclats tout autour.
     /// Butin de Pyrogen.
     /// </summary>
@@ -517,7 +517,7 @@ namespace CalamityFandom.Content.Items.Weapons.Rogue
 namespace CalamityFandom.Content.Items.Accessories
 {
     /// <summary>
-    /// Wiki : Prehistoric Tablet.txt — invoque un Sulphur Elemental (250 dégâts) qui alterne : 3 nuages de pluie sulfurique
+    /// Wiki: Prehistoric Tablet.txt — invoque un Sulphur Elemental (250 dégâts) qui alterne : 3 nuages de pluie sulfurique
     /// au-dessus de la cible (6 s, Sulphuric Poisoning 12 s), puis 5 ruées. Butin du Mauler (8 %).
     /// </summary>
     public class PrehistoricTablet : ModItem

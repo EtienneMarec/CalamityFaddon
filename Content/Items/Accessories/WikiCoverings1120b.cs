@@ -18,7 +18,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Accessories
 {
     /// <summary>
-    /// Wiki : Shadowspectre Tracers.txt — amélioration des Celestial Tracers (Seraph Tracers de Calamity) et des Lunarspectre
+    /// Wiki: Shadowspectre Tracers.txt — amélioration des Celestial Tracers (Seraph Tracers de Calamity) et des Lunarspectre
     /// Tracers : compte comme des ailes (vitesse 15, accélération x3, vol infini), 15 défense, saut automatique, marche sur
     /// les liquides, fées entropiques en courant...
     /// [choix] Effets des deux ingrédients (fées et Moon Burnt des Lunarspectre) ; ailes : planche des Seraph Tracers en
@@ -67,7 +67,7 @@ namespace CalamityFandom.Content.Items.Accessories
     }
 
     /// <summary>
-    /// Wiki : Spy's Lootbox.txt — tous les effets de ses douze ingrédients (Nanotech, Vampiric Talisman, Eclipse Mirror,
+    /// Wiki: Spy's Lootbox.txt — tous les effets de ses douze ingrédients (Nanotech, Vampiric Talisman, Eclipse Mirror,
     /// Blunder Booster, Dragon Scales, Ethereal Extorter, Venerated Locket, Gloves of Precision et of Recklessness, Old Die,
     /// Sand Cloak, Scuttler's Jewel), plus : +30 de furtivité max, +12 % de dégâts et de critique de spy, -700 d'aggro,
     /// furtivité 50 % plus rapide à l'arrêt, frappes furtives à moitié prix et toujours critiques ; à chaque tir de spy, une
@@ -108,7 +108,7 @@ namespace CalamityFandom.Content.Items.Accessories
     }
 
     /// <summary>
-    /// Wiki : Universal Stone.txt — « le vrai potentiel d'un élémentaire mineur » : effets des six pierres (Aero, Cryo,
+    /// Wiki: Universal Stone.txt — « le vrai potentiel d'un élémentaire mineur » : effets des six pierres (Aero, Cryo,
     /// Metamorphic, Chaos, Bloom, Cosmic), un Cosmic Conflict Construct (4002 dégâts d'invocation), un bouclier cosmique qui
     /// inflige God Slayer Inferno, immunité à God Slayer Inferno, +50 % de temps de vol.
     /// [choix] Le construct = le Cosmic Elemental de la Cosmic Stone, à 4002 dégâts (pas de sprite du construct sur le wiki) ;
@@ -193,7 +193,7 @@ namespace CalamityFandom.Content.Items.Accessories
 
 namespace CalamityFandom.Content.Items.Weapons.Ranged
 {
-    /// <summary>Wiki : Earthshooter.txt — amélioration de la Palladium Dartshooter : deux fléchettes chercheuses. [choix] Recherche à 500 px.</summary>
+    /// <summary>Wiki: Earthshooter.txt — amélioration de la Palladium Dartshooter : deux fléchettes chercheuses. [choix] Recherche à 500 px.</summary>
     public class Earthshooter : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;

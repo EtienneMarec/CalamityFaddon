@@ -1,4 +1,4 @@
-// Adapté de Calamity Mod (objets retirés en 2022), © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
+// Adapted from Calamity Mod (items removed in 2022), © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
 // SPDX-FileCopyrightText: Azafure, LLC
 // SPDX-FileCopyrightText: 2026 Etienne Marec (adaptation)
 // SPDX-License-Identifier: LicenseRef-Calamity
@@ -19,7 +19,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Rogue
 {
     /// <summary>
-    /// Wiki : Latcher Mine.txt — mines rogue consommables (pile de 9999) vendues 3 argent par le Bandit après un boss
+    /// Wiki: Latcher Mine.txt — mines rogue consommables (pile de 9999) vendues 3 argent par le Bandit après un boss
     /// mécanique ; collent aux ennemis et explosent 3 s plus tard, se brisent sur les blocs ; l'explosion projette 6 flammes
     /// (On Fire! 10 s). Attaque furtive : la mine colle au sol (14 s), s'accroche aux ennemis qui la touchent et lâche aussi
     /// des éclats.
@@ -58,7 +58,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Rogue
     }
 
     /// <summary>
-    /// Wiki : Quasar.txt — dague rogue lâchée par Astrum Deus (10 %, butin du wiki), comme la Radiant Star : le couteau
+    /// Wiki: Quasar.txt — dague rogue lâchée par Astrum Deus (10 %, butin du wiki), comme la Radiant Star : le couteau
     /// attire les ennemis (pas les boss, ni quand un boss est en vie), puis éclate en trois couteaux et une explosion
     /// astrale (pluie d'étoiles sur les ennemis touchés). Les couteaux éclatés ne cherchent pas les ennemis. Attaque
     /// furtive : chaque couteau éclaté explose à son tour. Critique 16 %.

@@ -1,4 +1,4 @@
-// Adapté de Calamity Mod (objets retirés avant 2.0.1.005), © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
+// Adapted from Calamity Mod (items removed before 2.0.1.005), © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
 // SPDX-FileCopyrightText: Azafure, LLC
 // SPDX-FileCopyrightText: 2026 Etienne Marec (adaptation)
 // SPDX-License-Identifier: LicenseRef-Calamity
@@ -23,7 +23,7 @@ using Terraria.ObjectData;
 namespace CalamityFandom.Content.Legacy.Items.Materials
 {
     /// <summary>
-    /// Wiki : Frigid Bar.txt — barre de Hardmode (« Cold to the touch ») lâchée par Cryogen (15-25 / 20-40, WikiLoot) ; se pose.
+    /// Wiki: Frigid Bar.txt — barre de Hardmode (« Cold to the touch ») lâchée par Cryogen (15-25 / 20-40, WikiLoot) ; se pose.
     /// Code de 2021-03 (CryoBar), valeurs du wiki ; vendue par The General.
     /// </summary>
     public class FrigidBar : ModItem
@@ -65,7 +65,7 @@ namespace CalamityFandom.Content.Legacy.Tiles
 namespace CalamityFandom.Content.Legacy.Items.Ammo
 {
     /// <summary>
-    /// Wiki : Frostspark Bullet.txt — balle qui gèle (Glacial State) et explose en électricité (un tiers des dégâts autour) ;
+    /// Wiki: Frostspark Bullet.txt — balle qui gèle (Glacial State) et explose en électricité (un tiers des dégâts autour) ;
     /// On Fire! et Frostburn ; les ennemis insensibles au gel prennent plus de dégâts. Durées de l'infobox (Glacial State 4 s,
     /// On Fire! 8 s ; Frostburn 4 s comme le code de 2021-12). [choix] Insensibles au gel (boss compris) : +25 %.
     /// </summary>
@@ -167,7 +167,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Ranged
 namespace CalamityFandom.Content.Legacy.Items.Armor
 {
     /// <summary>
-    /// Wiki : Reaver Helmet.txt — casque d'invocateur Reaver (avec le Reaver Scale Mail et les Reaver Cuisses de Calamity) : +5 %
+    /// Wiki: Reaver Helmet.txt — casque d'invocateur Reaver (avec le Reaver Scale Mail et les Reaver Cuisses de Calamity) : +5 %
     /// dégâts des sbires, +2 sbires, recul des sbires, +10 % vitesse, nage libre ; ensemble : +16 % dégâts des sbires et un
     /// orbe Reaver qui lâche du gaz de spores quand des ennemis sont proches. Code de 2020-12.
     /// </summary>
@@ -214,7 +214,7 @@ namespace CalamityFandom.Content.Legacy.Items.Armor
     }
 
     /// <summary>
-    /// Wiki : Reaver Mask.txt — masque de mage Reaver : +15 % dégâts magiques, -12 % mana, +5 % critique magique, +10 % vitesse,
+    /// Wiki: Reaver Mask.txt — masque de mage Reaver : +15 % dégâts magiques, -12 % mana, +5 % critique magique, +10 % vitesse,
     /// nage libre, +80 mana ; ensemble : +5 % dégâts magiques et les projectiles magiques lâchent du gaz de spores sur un
     /// ennemi touché. [choix] Gaz : 3 nuages (Spore Gas du jeu) à 30 % des dégâts du coup, une fois par 30 images.
     /// </summary>

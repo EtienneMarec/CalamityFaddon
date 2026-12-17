@@ -20,7 +20,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Weapons.Rogue
 {
     /// <summary>
-    /// Wiki : Infected Dagger Misses No Skeptics.txt — dague volante chercheuse qui perce à l'infini et rebondit vers un autre
+    /// Wiki: Infected Dagger Misses No Skeptics.txt — dague volante chercheuse qui perce à l'infini et rebondit vers un autre
     /// ennemi proche (Plague 2 s) ; frappe furtive : 3 dagues de plus, toutes plus rapides. Butin du Plaguebringer Goliath.
     /// </summary>
     public class InfectedDaggerMissesNoSkeptics : RogueWeapon
@@ -61,7 +61,7 @@ namespace CalamityFandom.Content.Items.Weapons.Rogue
     }
 
     /// <summary>
-    /// Wiki : Cursed Spear.txt — trident à pointe de flammes maudites qui vole loin avant de tomber, perce un ennemi (Cursed
+    /// Wiki: Cursed Spear.txt — trident à pointe de flammes maudites qui vole loin avant de tomber, perce un ennemi (Cursed
     /// Inferno 2 s) ; frappe furtive : arrosé de boules de feu maudites. Butin rare des Clingers.
     /// </summary>
     public class CursedSpear : RogueWeapon
@@ -98,7 +98,7 @@ namespace CalamityFandom.Content.Items.Weapons.Rogue
 namespace CalamityFandom.Content.Items.Weapons.Typeless
 {
     /// <summary>
-    /// Wiki : Varroa Hack.txt — arme sans classe consommable : s'accroche à l'ennemi touché et le blesse sans arrêt (Plague
+    /// Wiki: Varroa Hack.txt — arme sans classe consommable : s'accroche à l'ennemi touché et le blesse sans arrêt (Plague
     /// et Bleeding), puis explose (150 %) au bout d'un moment ou sur un bloc. Butin du Plaguebringer Goliath.
     /// [choix] Accrochée 3 s, un coup toutes les 15 images ; explosion de 80 px.
     /// </summary>
@@ -127,7 +127,7 @@ namespace CalamityFandom.Content.Items.Weapons.Typeless
     }
 
     /// <summary>
-    /// Wiki : Earthen Clicker.txt — « clicker » : frappe à la position du curseur, à portée et en ligne de vue ; Armor
+    /// Wiki: Earthen Clicker.txt — « clicker » : frappe à la position du curseur, à portée et en ligne de vue ; Armor
     /// Crunch 2 s. Butin de l'Earth Elemental. [technique] Pas de classe « clicker » (mod Clicker Class) : dégâts sans
     /// classe, portée de 30 blocs, un clic par utilisation.
     /// </summary>
@@ -166,7 +166,7 @@ namespace CalamityFandom.Content.Items.Weapons.Typeless
 namespace CalamityFandom.Content.Items.Weapons.Ranged
 {
     /// <summary>
-    /// Wiki : Purgatory Blaster.txt — fléchette sacrée et 3 boules de feu qui courbent au hasard (Holy Flames 5 s). Butin de
+    /// Wiki: Purgatory Blaster.txt — fléchette sacrée et 3 boules de feu qui courbent au hasard (Holy Flames 5 s). Butin de
     /// Providence. [choix] Utilise les fléchettes (« dart gun ») ; boules de feu à 50 %.
     /// </summary>
     public class PurgatoryBlaster : ModItem
@@ -223,7 +223,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
 namespace CalamityFandom.Content.Items.Weapons.Magic
 {
     /// <summary>
-    /// Wiki : Dragon Flame Barrage.txt — pluie de flammes sacrées en colonne verticale (au curseur), qui explosent après un
+    /// Wiki: Dragon Flame Barrage.txt — pluie de flammes sacrées en colonne verticale (au curseur), qui explosent après un
     /// court moment ; Holy Flames 5 s. Butin de Yharon. [choix] 8 flammes depuis le haut de l'écran, explosion après 30 images.
     /// </summary>
     public class DragonFlameBarrage : ModItem
@@ -267,7 +267,7 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
 
 namespace CalamityFandom.Content.Items.Accessories
 {
-    /// <summary>Wiki : Nightform.txt — +25 % de mana maximum la nuit. Butin du Wall of Flesh.</summary>
+    /// <summary>Wiki: Nightform.txt — +25 % de mana maximum la nuit. Butin du Wall of Flesh.</summary>
     public class Nightform : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;
@@ -288,7 +288,7 @@ namespace CalamityFandom.Content.Items.Accessories
     }
 
     /// <summary>
-    /// Wiki : Ghast Relic.txt — quand un sbire touche un ennemi, 10 % de chances de faire naître un fantôme qui poursuit les
+    /// Wiki: Ghast Relic.txt — quand un sbire touche un ennemi, 10 % de chances de faire naître un fantôme qui poursuit les
     /// ennemis et les traverse (20 dégâts par seconde). Butin des Clams. [choix] Fantôme de 5 s, au plus 3 à la fois.
     /// </summary>
     public class GhastRelic : ModItem

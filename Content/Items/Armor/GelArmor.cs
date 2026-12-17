@@ -83,7 +83,7 @@ namespace CalamityFandom.Content.Items.Armor
         }
     }
 
-    /// <summary>Wiki : Gel Armor.txt — 7 défense, +3 % de chance de critique.</summary>
+    /// <summary>Wiki: Gel Armor.txt — 7 défense, +3 % de chance de critique.</summary>
     public class GelArmor : GelArmorPiece
     {
         protected override EquipType Slot => EquipType.Body;

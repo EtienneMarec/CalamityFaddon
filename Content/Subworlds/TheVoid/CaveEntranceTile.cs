@@ -13,7 +13,7 @@ namespace CalamityFandom.Content.Subworlds.TheVoid
     /// Cave Entrance : tuile 4 × 4 cachée dans la roche souterraine (une par monde), indestructible, repérée par la
     /// Dangersense. Clic droit : entre dans The Void (on arrive devant son Cave Entrance), et inversement (on revient
     /// devant celui du monde).
-    /// Wiki : Cave Entrance.txt
+    /// Wiki: Cave Entrance.txt
     /// </summary>
     public class CaveEntranceTile : ModTile
     {

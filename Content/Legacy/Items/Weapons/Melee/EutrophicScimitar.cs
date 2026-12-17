@@ -1,4 +1,4 @@
-// Adapté de Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
+// Adapted from Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
 // SPDX-FileCopyrightText: Azafure, LLC
 // SPDX-FileCopyrightText: 2026 Etienne Marec (adaptation)
 // SPDX-License-Identifier: LicenseRef-Calamity
@@ -12,7 +12,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki : Eutrophic Scimitar.txt — épée qui tire deux décharges électriques (70 % des dégâts) qui étourdissent
+    /// Wiki: Eutrophic Scimitar.txt — épée qui tire deux décharges électriques (70 % des dégâts) qui étourdissent
     /// (Eutrophication 0,5 s). Lâchée par le Blinded Angler (infobox, WikiLoot). Retirée de Calamity après 2.0.1.005.
     /// Valeurs du wiki : use 39, rareté 4, vente 2 or 40 argent ; éléments par les données du wiki.
     /// </summary>

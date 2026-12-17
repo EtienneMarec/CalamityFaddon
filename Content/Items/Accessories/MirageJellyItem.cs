@@ -6,7 +6,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Accessories
 {
     /// <summary>
-    /// Wiki : Mirage Jelly _item_.txt — covering inventé par le wiki, lâché par les Mirage Jelly (WikiLoot) : les attaques
+    /// Wiki: Mirage Jelly _item_.txt — covering inventé par le wiki, lâché par les Mirage Jelly (WikiLoot) : les attaques
     /// furtives coûtent 5 % de furtivité en moins, cumulable avec la Coin of Deceit. Rareté 7, vente 1 or. Sert à la
     /// Grand Gelatin. [choix] Fait par la réduction de perte de furtivité de Calamity (flatStealthLossReduction) : le seuil
     /// pour déclencher l'attaque furtive ne change pas, seule la furtivité consommée baisse.

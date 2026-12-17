@@ -18,7 +18,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Weapons.Ranged
 {
     /// <summary>
-    /// Wiki : Heterochromia.txt — arc : sept arcs de quatre flèches très vite, qui deviennent tour à tour des flèches de
+    /// Wiki: Heterochromia.txt — arc : sept arcs de quatre flèches très vite, qui deviennent tour à tour des flèches de
     /// Frostburn, maudites, d'ombre (qui percent) et de feu ; 90 % de chances de ne pas consommer de munition (Astigmageddon
     /// tué en dernier). [choix] Arc de 15° ; une salve toutes les 12 images.
     /// </summary>
@@ -67,7 +67,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
 namespace CalamityFandom.Content.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki : Chain-Saw.txt — chaque coup ajoute de l'obscurité (10, 20 sur un critique ; 600 au plus), qui baisse de 1 toutes
+    /// Wiki: Chain-Saw.txt — chaque coup ajoute de l'obscurité (10, 20 sur un critique ; 600 au plus), qui baisse de 1 toutes
     /// les 4 images après 1 s sans frapper ; Darkness dès qu'il y en a, Blackout au-delà de 30 %, Obstructed au-delà de 60 % ;
     /// le critique monte avec (0 % à vide, 100 % à 90 %) et ne profite d'aucun autre bonus ; clic droit : tire des yeux selon
     /// l'obscurité et la remet à zéro (Exotrexia tuée en dernier).
@@ -155,7 +155,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
 namespace CalamityFandom.Content.Items.Weapons.Magic
 {
     /// <summary>
-    /// Wiki : Nystagmus.txt — une spirale de 36 yeux chercheurs, un par image (Conjunctivirus tué en dernier).
+    /// Wiki: Nystagmus.txt — une spirale de 36 yeux chercheurs, un par image (Conjunctivirus tué en dernier).
     /// [choix] 15 mana par spirale.
     /// </summary>
     public class Nystagmus : ModItem
@@ -192,7 +192,7 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
 namespace CalamityFandom.Content.Items.Weapons.Summon
 {
     /// <summary>
-    /// Wiki : Tetrachromancy.txt — un mini-Polyphemalus qui suit le curseur tant que le clic est maintenu ; relâché (après
+    /// Wiki: Tetrachromancy.txt — un mini-Polyphemalus qui suit le curseur tant que le clic est maintenu ; relâché (après
     /// une demi-seconde), ou contre un bloc ou un ennemi, il éclate en quatre yeux chercheurs (Cataractacomb tué en dernier).
     /// [choix] 10 mana.
     /// </summary>
@@ -226,7 +226,7 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
 namespace CalamityFandom.Content.Items.Accessories
 {
     /// <summary>
-    /// Wiki : Polypebral Shield.txt — 8 défense ; ruée dans toutes les directions qui cogne les ennemis (80 dégâts), 12
+    /// Wiki: Polypebral Shield.txt — 8 défense ; ruée dans toutes les directions qui cogne les ennemis (80 dégâts), 12
     /// images d'invulnérabilité par ennemi touché ; longue recharge (défi de Polyphemalus réussi).
     /// [technique] Ricochets (rappuyer juste avant l'impact) et sons de ricochet non faits ; recharge : celle des ruées de Calamity.
     /// </summary>

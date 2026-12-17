@@ -8,7 +8,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki : Gem Sword.txt — 45 dégâts, recul 2, 24 d'utilisation, « shoots gems at the closest mob » ; lâchée par le
+    /// Wiki: Gem Sword.txt — 45 dégâts, recul 2, 24 d'utilisation, « shoots gems at the closest mob » ; lâchée par le
     /// Gem Devourer. [choix] Rareté verte, 1 or ; une gemme au hasard par coup vers l'ennemi le plus proche à moins de
     /// 50 blocs (sinon vers le curseur), 70 % des dégâts, vitesse 12.
     /// </summary>

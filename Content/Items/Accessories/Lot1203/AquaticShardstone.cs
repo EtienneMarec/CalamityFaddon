@@ -12,7 +12,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Accessories.Lot1203
 {
     /// <summary>
-    /// Wiki : Aquatic Shardstone.txt — covering de Hardmode (The Forbidden Lantern) : frapper un ennemi à distance fait naître
+    /// Wiki: Aquatic Shardstone.txt — covering de Hardmode (The Forbidden Lantern) : frapper un ennemi à distance fait naître
     /// une ombre (Shadow Shatter) qui grossit avec les dégâts infligés et jaillit quand l'ennemi meurt ou n'est plus touché
     /// pendant 1 s (2 % de ses PV max pour un boss) ; sa « vie » = les dégâts infligés (+15 % si l'ennemi est mort) ; chaque
     /// charge fait 33 % de cette vie, sans critique ; 4 ombres au plus. Touché : une ombre plus forte (150 % des dégâts

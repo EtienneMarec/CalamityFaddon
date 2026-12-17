@@ -16,17 +16,17 @@ using Terraria.Localization;
 using Terraria.ModLoader;
 using Terraria.Utilities;
 
-// Lot du 30/11 (suite) : armes du wiki dont la source n'existe pas encore (Cheat Sheet ; TODO avec elles) : Pandora, the
-// Hypnotized Witch (Mambel-Jambo), le Snowman (Midas' Handshake, Hailstorm), le Wulfrum Megamechwyrm (Electrical
+// Batch of 30/11 (continued): wiki weapons whose source does not exist yet (Cheat Sheet; TODO with them): Pandora, the
+// Hypnotized Witch (Mambel-Jambo), the Snowman (Midas' Handshake, Hailstorm), the Wulfrum Megamechwyrm (Electrical
 // Discharge), Purgatory Arbiter, Umbrus (Noxcalibur), XB-10 Nortazzo (Exo Dragonblade).
 
 namespace CalamityFandom.Content.Items.Weapons.Lot1130
 {
     /// <summary>
-    /// Wiki : Mambel-Jambo.txt — arme de spy faite de 4 lames assemblées : elle file un moment puis cherche un ennemi, et
-    /// 1 ou 2 pièces se détachent dans une direction au hasard (50 % des dégâts) : lame d'Iron Sword (traverse, Bleeding),
-    /// faucille (cherche, Armor Crunch), lame de dague en cobalt (se plante et blesse un moment), pioche en or (Midas,
-    /// Ichor). Frappe furtive : toutes les pièces se détachent tout de suite et cherchent.
+    /// Wiki: Mambel-Jambo.txt — spy weapon made of 4 assembled blades: it flies for a while then homes on an enemy, and
+    /// 1 or 2 pieces come off in a random direction (50% of the damage): Iron Sword blade (pierces, Bleeding),
+    /// sickle (homes, Armor Crunch), cobalt dagger blade (sticks and hurts for a while), gold pickaxe (Midas,
+    /// Ichor). Stealth strike: all pieces come off right away and home.
     /// </summary>
     public class MambelJambo : ModItem
     {
@@ -62,9 +62,9 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
     }
 
     /// <summary>
-    /// Wiki : Midas_ Handshake.txt — mitraillette à pièces (comme le Coin Gun : dégâts de la pièce x3), très rapide et
-    /// imprécise ; 95 % de chances de ne pas consommer de pièce ; les ennemis touchés ont Midas (plus de pièces à leur mort)
-    /// et lâchent une gerbe de pièces purement visuelle ; pas de modificateur. Vendue 100 000 Chips par le Snowman (TODO).
+    /// Wiki: Midas_ Handshake.txt — coin submachine gun (like the Coin Gun: coin damage x3), very fast and
+    /// inaccurate; 95% chance not to consume a coin; enemies hit get Midas (more coins on death)
+    /// and drop a purely visual spray of coins; no modifier. Sold for 100,000 Chips by the Snowman (TODO).
     /// </summary>
     public class MidasHandshake : ModItem
     {
@@ -111,9 +111,9 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
     }
 
     /// <summary>
-    /// Wiki : Hailstorm.txt — fusil à boules de neige qui se charge en maintenant le tir : moins de 3 s, petite boule
-    /// rapide (100) ; 3 à 7 s, boule moyenne (250, gros recul) ; plus de 7 s, grosse boule (500) qui roule au sol et
-    /// traverse 10 ennemis. Vendu par le Snowman (TODO).
+    /// Wiki: Hailstorm.txt — snowball rifle that charges while fire is held: under 3 s, small fast
+    /// ball (100); 3 to 7 s, medium ball (250, big recoil); over 7 s, large ball (500) that rolls on the ground and
+    /// pierces 10 enemies. Sold by the Snowman (TODO).
     /// </summary>
     public class Hailstorm : ModItem
     {
@@ -151,10 +151,10 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
     }
 
     /// <summary>
-    /// Wiki : Electrical Discharge.txt — fléau qui lance une boule à pointes sans gravité, à travers les blocs ; elle
-    /// revient après une certaine distance ou 4 ennemis ; Withered 3 s (-20 défense, WitherDebuff de Calamity), Frostburn
-    /// 3 s, Glacial State 1 s une fois sur trois ; les 5 premiers coups font une explosion de sang (50 %) et donnent
-    /// Cosmic Freeze 5 s. Lâché par le Wulfrum Megamechwyrm (TODO).
+    /// Wiki: Electrical Discharge.txt — flail that throws a spiked ball without gravity, through blocks; it
+    /// comes back after a certain distance or 4 enemies; Withered 3 s (-20 defense, Calamity's WitherDebuff), Frostburn
+    /// 3 s, Glacial State 1 s one time in three; the first 5 hits make a blood explosion (50%) and give
+    /// Cosmic Freeze 5 s. Dropped by the Wulfrum Megamechwyrm (TODO).
     /// </summary>
     public class ElectricalDischarge : ModItem
     {
@@ -183,10 +183,10 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
     }
 
     /// <summary>
-    /// Wiki : Noxcalibur.txt — amélioration de la Roxcalibur : chaque coup lance vers le curseur un rocher de nox soumis à la
-    /// gravité, qui rebondit et roule puis disparaît après 10 s. En l'air, clic droit : plongée ; en touchant un bloc ou un
-    /// rocher, explosion entropique (100 000 dégâts de base, une fois toutes les 30 s, son quand elle est prête) et grand
-    /// rebond ; les ennemis font aussi rebondir. Obtenue en battant Umbrus avec la seule Unloxcalibur (TODO).
+    /// Wiki: Noxcalibur.txt — upgrade of the Roxcalibur: each swing throws a nox boulder towards the cursor, affected by
+    /// gravity, which bounces and rolls then disappears after 10 s. In the air, right click: dive; when touching a block or a
+    /// boulder, entropic explosion (100,000 base damage, once every 30 s, sound when it is ready) and big
+    /// bounce; enemies also make it bounce. Obtained by beating Umbrus with only the Unloxcalibur (TODO).
     /// </summary>
     public class Noxcalibur : ModItem
     {
@@ -216,7 +216,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
         {
             if (player.altFunctionUse != 2)
                 return true;
-            // Plongée : seulement en l'air
+            // Dive: only in the air
             if (player.velocity.Y != 0f && !player.mount.Active)
                 player.GetModPlayer<NoxDivePlayer>().StartDive();
             return false;
@@ -224,9 +224,9 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
     }
 
     /// <summary>
-    /// Wiki : Exo Dragonblade.txt — combo de trois coups : entaille vers le haut, grande entaille vers le bas, puis estoc
-    /// (150 % des dégâts) ; après l'estoc le joueur fonce vers la lame dans une aura enflammée qui explose au contact d'un
-    /// ennemi (120 % des dégâts) et donne 1/6 s d'invincibilité. Lâchée par XB-10 Nortazzo (TODO).
+    /// Wiki: Exo Dragonblade.txt — three-hit combo: upward slash, large downward slash, then thrust
+    /// (150% damage); after the thrust the player dashes towards the blade in a flaming aura that explodes on contact with an
+    /// enemy (120% damage) and gives 1/6 s of invincibility. Dropped by XB-10 Nortazzo (TODO).
     /// </summary>
     public class ExoDragonblade : ModItem
     {
@@ -267,7 +267,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
 
 namespace CalamityFandom.Content.Items.Weapons.Lot1130
 {
-    /// <summary>Lame principale de la Mambel-Jambo : file 20 images puis cherche un ennemi (600 px).</summary>
+    /// <summary>Main blade of the Mambel-Jambo: flies 20 frames then homes on an enemy (600 px).</summary>
     public class MambelJamboProj : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Items/Weapons/Lot1130/MambelJambo";
@@ -303,7 +303,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
                 Projectile.velocity = Vector2.Lerp(Projectile.velocity, Projectile.DirectionTo(target.Center) * 14f, 0.1f);
         }
 
-        /// <summary>Pièces détachées : kinds différents au hasard (toutes en frappe furtive).</summary>
+        /// <summary>Detached pieces: different random kinds (all of them on a stealth strike).</summary>
         private void BreakPieces(int count, bool all)
         {
             if (Projectile.owner != Main.myPlayer)
@@ -321,8 +321,8 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
     }
 
     /// <summary>
-    /// Pièce de la Mambel-Jambo. ai[0] : 0 Iron Sword (traverse 3, Bleeding), 1 faucille (cherche, Armor Crunch), 2 dague
-    /// en cobalt (se plante et blesse 3 s), 3 pioche en or (Midas, Ichor) ; ai[1] = 1 : cherche (frappe furtive).
+    /// Mambel-Jambo piece. ai[0]: 0 Iron Sword (pierces 3, Bleeding), 1 sickle (homes, Armor Crunch), 2 cobalt
+    /// dagger (sticks and hurts for 3 s), 3 gold pickaxe (Midas, Ichor); ai[1] = 1: homes (stealth strike).
     /// </summary>
     public class MambelPiece : ModProjectile
     {
@@ -355,7 +355,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
         {
             if (Projectile.localAI[0] > 0f)
             {
-                // Dague plantée
+                // Stuck dagger
                 NPC stuck = Main.npc[(int)Projectile.localAI[0] - 1];
                 if (!stuck.active)
                 {
@@ -412,7 +412,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
         }
     }
 
-    /// <summary>Pièce de la Midas' Handshake : Midas et gerbe de pièces visuelle à l'impact.</summary>
+    /// <summary>Midas' Handshake coin: Midas and visual coin spray on impact.</summary>
     public class MidasCoin : GlobalProjectile
     {
         public override bool InstancePerEntity => true;
@@ -430,8 +430,8 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
     }
 
     /// <summary>
-    /// Charge de la Hailstorm (invisible) : tant que le tir est maintenu, compte le temps ; au relâchement, tire la boule
-    /// de la taille atteinte. Poussière blanche de plus en plus forte au bout du canon.
+    /// Hailstorm charge (invisible): while fire is held, counts the time; on release, fires the ball
+    /// of the size reached. Stronger and stronger white dust at the muzzle.
     /// </summary>
     public class HailstormHoldout : ModProjectile
     {
@@ -494,7 +494,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
         }
     }
 
-    /// <summary>Boule de neige de la Hailstorm (petite) : arc léger, se brise.</summary>
+    /// <summary>Hailstorm snowball (small): slight arc, shatters.</summary>
     public class SmallSnowball : ModProjectile
     {
         protected virtual float Gravity => 0.12f;
@@ -526,7 +526,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
         }
     }
 
-    /// <summary>Boule moyenne : portée plus courte (gravité plus forte).</summary>
+    /// <summary>Medium ball: shorter range (stronger gravity).</summary>
     public class MediumSnowball : SmallSnowball
     {
         protected override float Gravity => 0.28f;
@@ -538,7 +538,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
         }
     }
 
-    /// <summary>Grosse boule : roule au sol après le tir et traverse 10 ennemis avant de se briser ([choix] 6 s au plus).</summary>
+    /// <summary>Large ball: rolls on the ground after the shot and pierces 10 enemies before shattering ([choix] 6 s at most).</summary>
     public class BigSnowball : SmallSnowball
     {
         protected override float Gravity => 0.3f;
@@ -555,7 +555,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
 
         public override bool OnTileCollide(Vector2 oldVelocity)
         {
-            // Roule : garde sa vitesse horizontale au sol, se brise contre un mur
+            // Rolls: keeps its horizontal speed on the ground, shatters against a wall
             if (Projectile.velocity.X != oldVelocity.X)
                 return true;
             Projectile.velocity.Y = 0f;
@@ -566,8 +566,8 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
     }
 
     /// <summary>
-    /// Boule de l'Electrical Discharge : file sans gravité à travers les blocs, revient après 30 images ou 4 ennemis, reliée
-    /// au joueur par une chaîne.
+    /// Electrical Discharge ball: flies without gravity through blocks, comes back after 30 frames or 4 enemies, linked
+    /// to the player by a chain.
     /// </summary>
     public class ElectricalDischargeBall : ModProjectile
     {
@@ -622,7 +622,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
             if (Main.rand.NextBool(3))
                 target.AddBuff(ModContent.BuffType<GlacialState>(), 60);
             Player owner = Main.player[Projectile.owner];
-            // Les 5 premiers coups d'un lancer : explosion de sang (50 %) et Cosmic Freeze
+            // The first 5 hits of a throw: blood explosion (50%) and Cosmic Freeze
             if (Projectile.localAI[1]++ < 5f)
             {
                 owner.AddBuff(ModContent.BuffType<CosmicFreeze>(), 300);
@@ -650,7 +650,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
         }
     }
 
-    /// <summary>Explosion de sang de l'Electrical Discharge : 100 px, une fois par ennemi.</summary>
+    /// <summary>Electrical Discharge blood explosion: 100 px, once per enemy.</summary>
     public class DischargeBloodBurst : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -677,7 +677,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
         }
     }
 
-    /// <summary>Rocher de nox de la Noxcalibur : gravité, rebondit puis roule, disparaît après 10 s.</summary>
+    /// <summary>Noxcalibur nox boulder: gravity, bounces then rolls, disappears after 10 s.</summary>
     public class NoxBoulder : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Items/Weapons/Lot1130/NoxBoulder";
@@ -713,7 +713,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
         }
     }
 
-    /// <summary>Explosion entropique de la Noxcalibur (300 px, une fois par ennemi).</summary>
+    /// <summary>Noxcalibur entropic explosion (300 px, once per enemy).</summary>
     public class NoxExplosion : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -743,7 +743,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
         }
     }
 
-    /// <summary>Plongée de la Noxcalibur : chute rapide, rebond sur un bloc, un ennemi ou un rocher de nox ; explosion toutes les 30 s.</summary>
+    /// <summary>Noxcalibur dive: fast fall, bounce on a block, an enemy or a nox boulder; explosion every 30 s.</summary>
     public class NoxDivePlayer : ModPlayer
     {
         public const int ExplosionCooldown = 30 * 60;
@@ -795,7 +795,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
             if (!onBoulder && !onEnemy && !onGround)
                 return;
             diving = false;
-            // Rebond, bien plus haut avec l'explosion (blocs et rochers seulement)
+            // Bounce, much higher with the explosion (blocks and boulders only)
             bool explode = (onGround || onBoulder) && cooldown <= 0;
             Player.velocity.Y = explode ? -16f : -11f;
             if (explode && Player.whoAmI == Main.myPlayer)
@@ -808,7 +808,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
         }
     }
 
-    /// <summary>Combo de l'Exo Dragonblade : 0 entaille montante, 1 grande entaille descendante, 2 estoc ; remis à 0 après 1,5 s sans coup.</summary>
+    /// <summary>Exo Dragonblade combo: 0 rising slash, 1 large falling slash, 2 thrust; reset to 0 after 1.5 s without a swing.</summary>
     public class DragonbladePlayer : ModPlayer
     {
         private int step;
@@ -832,7 +832,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
             DashTime--;
             Player.velocity = DashVelocity;
             Player.maxFallSpeed = 40f;
-            // Aura enflammée : explosion (120 %) au premier ennemi touché, 1/6 s d'invincibilité
+            // Flaming aura: explosion (120%) on the first enemy hit, 1/6 s of invincibility
             for (int i = 0; i < 3; i++)
                 Dust.NewDustDirect(Player.position, Player.width, Player.height, DustID.Torch, 0f, 0f, 100, default, 2f).noGravity = true;
             Lighting.AddLight(Player.Center, 1f, 0.5f, 0.1f);
@@ -854,8 +854,8 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
     }
 
     /// <summary>
-    /// Coup de l'Exo Dragonblade : la lame tourne autour du joueur (ai[0] = 0 montante, 1 descendante plus large) ou part en
-    /// estoc (2 : 150 % des dégâts, puis le joueur fonce vers la lame). Collision le long de la lame.
+    /// Exo Dragonblade swing: the blade turns around the player (ai[0] = 0 rising, 1 falling and wider) or goes into a
+    /// thrust (2: 150% damage, then the player dashes towards the blade). Collision along the blade.
     /// </summary>
     public class ExoDragonbladeSwing : ModProjectile
     {
@@ -881,7 +881,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
 
         private float Progress => 1f - Projectile.timeLeft / (float)SwingTime;
 
-        /// <summary>Angle de la lame : arc de 160° (montant), 220° (descendant), fixe pour l'estoc.</summary>
+        /// <summary>Blade angle: 160° arc (rising), 220° (falling), fixed for the thrust.</summary>
         private float BladeAngle(Player owner)
         {
             float aim = Projectile.velocity.ToRotation();
@@ -921,7 +921,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
             Vector2 tip = owner.MountedCenter + angle.ToRotationVector2() * BladeLength * Projectile.scale * Reach;
             Dust.NewDustPerfect(tip, DustID.Torch, Vector2.Zero, 0, default, 1.6f).noGravity = true;
             Lighting.AddLight(tip, 1f, 0.6f, 0.2f);
-            // Fin de l'estoc : le joueur fonce vers la lame
+            // End of the thrust: the player dashes towards the blade
             if (Step == 2 && Projectile.timeLeft == 1 && Projectile.owner == Main.myPlayer)
             {
                 var dash = owner.GetModPlayer<DragonbladePlayer>();
@@ -944,7 +944,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
             return Collision.CheckAABBvLineCollision(targetHitbox.TopLeft(), targetHitbox.Size(), owner.MountedCenter, tip, 30f, ref point);
         }
 
-        /// <summary>Sprite de l'objet (pointe en haut à droite), poignée sur le joueur, à 0,75.</summary>
+        /// <summary>Item sprite (tip at the top right), handle on the player, at 0.75.</summary>
         public override bool PreDraw(ref Color lightColor)
         {
             Player owner = Main.player[Projectile.owner];
@@ -958,7 +958,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
         }
     }
 
-    /// <summary>Explosion de l'aura de l'Exo Dragonblade (200 px).</summary>
+    /// <summary>Exo Dragonblade aura explosion (200 px).</summary>
     public class DragonbladeExplosion : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";

@@ -1,4 +1,4 @@
-// Adapté de Calamity Mod (version du 11/06/2022, 82427fa2a0), © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
+// Adapted from Calamity Mod (2022-06-11 version, 82427fa2a0), © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
 // SPDX-FileCopyrightText: Azafure, LLC
 // SPDX-FileCopyrightText: 2026 Etienne Marec (adaptation)
 // SPDX-License-Identifier: LicenseRef-Calamity
@@ -18,7 +18,7 @@ using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 namespace CalamityFandom.Content.Legacy.NPCs.NormalNPCs
 {
     /// <summary>
-    /// Wiki : Phantom Debris.txt — pierre fantôme des cavernes (retirée de Calamity le 11/06/2022, avant 2.0.1.005 ; elle
+    /// Wiki: Phantom Debris.txt — pierre fantôme des cavernes (retirée de Calamity le 11/06/2022, avant 2.0.1.005 ; elle
     /// existait encore comme ennemi générique). IA de 2022 : marche vers le joueur, très vite de loin et de plus en plus
     /// lentement en approchant (vitesse 1,2 + 0,005 × distance, ×1,5 en Death), lueur magenta. Stats de la page :
     /// 120 / 240 PV et 30 / 60 de contact avant le Moon Lord, 1600 / 3200 et 60 / 120 après ; 20 défense, 10 % de DR,

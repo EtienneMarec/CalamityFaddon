@@ -5,7 +5,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.SummonItems
 {
     /// <summary>
-    /// Wiki : Astral Communicator.txt — appelle Empyreon hors de la Martian Madness (« cannot be spawned [...] while the
+    /// Wiki: Astral Communicator.txt — appelle Empyreon hors de la Martian Madness (« cannot be spawned [...] while the
     /// Martian Madness event is active ») ; pas consommé. Rareté 13 (Pure Green), sans valeur. Recette du wiki (Ancient
     /// Manipulator, WikiRecipes). [choix] À la surface seulement (page Empyreon : « on the Surface »).
     /// </summary>

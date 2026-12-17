@@ -19,7 +19,7 @@ using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 namespace CalamityFandom.Content.NPCs.Garon
 {
     /// <summary>
-    /// Wiki : Garon.txt — « le gardien loyal de la Dark Sea », boss post-Moon Lord (après The Devourer of Gods) du Baron Strait,
+    /// Wiki: Garon.txt — « le gardien loyal de la Dark Sea », boss post-Moon Lord (après The Devourer of Gods) du Baron Strait,
     /// pêché avec un Delicious Worm (<see cref="GaronFishing"/>). Charges très rapides, arène bornée par deux piliers d'acide
     /// ({{dv|218,75|187,5}} blocs du joueur) et hauteur d'enrage (660 blocs, 555 en Revengeance) ; Delicious Meat mangée pendant
     /// le combat : trêve de 5 s une fois par combat (lui et les joueurs invulnérables, il ne fait rien et regagne 5 % de sa vie).

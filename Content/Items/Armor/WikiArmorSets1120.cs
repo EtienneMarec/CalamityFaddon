@@ -19,7 +19,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Armor
 {
     /// <summary>
-    /// Wiki : Hornet Round Armor.txt — 122 défense ; casque : +100 % distance, +80 vie et mana, toutes les balles deviennent
+    /// Wiki: Hornet Round Armor.txt — 122 défense ; casque : +100 % distance, +80 vie et mana, toutes les balles deviennent
     /// des 22 Hornet Rounds ; plastron : +100 % invocation, +80 vie et mana, +6 sbires ; jambières : +60 vie et mana, +50 %
     /// de vitesse. Ensemble : +2 de régénération à l'arrêt, 22 nains auriques (les petits foncent, les grands tirent des 22
     /// Hornet Rounds) ; touche de bonus d'armure : on devient un frelon qui vole sans fin, très vite, et les nains partent.

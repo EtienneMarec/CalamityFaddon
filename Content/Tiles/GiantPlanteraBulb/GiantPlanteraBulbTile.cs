@@ -17,7 +17,7 @@ using Terraria.WorldBuilding;
 namespace CalamityFandom.Content.Tiles.GiantPlanteraBulb
 {
     /// <summary>
-    /// Wiki : Giant Plantera Bulb.txt — objet de décor de la Jungle en trois stades : vert et indestructible avant le
+    /// Wiki: Giant Plantera Bulb.txt — objet de décor de la Jungle en trois stades : vert et indestructible avant le
     /// Hardmode, rose après le Wall of Flesh (cassé : Plantera, 10 Spores et 30 nuages de spores inoffensifs), doré après
     /// le Moon Lord (cassé : 10 Life Fruits et une Rare Plantera Fruit). Ne repousse jamais. Couleur sur la carte : #6B7D21,
     /// #F352AB, #F7B538.

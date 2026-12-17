@@ -21,7 +21,7 @@ using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 namespace CalamityFandom.Content.NPCs.Vehemence
 {
     /// <summary>
-    /// Wiki : Devil of Vehemence.txt — boss de l'Epilogue, dans l'Underworld (Vehement Prayer sacrifiée à l'Altar of the
+    /// Wiki: Devil of Vehemence.txt — boss de l'Epilogue, dans l'Underworld (Vehement Prayer sacrifiée à l'Altar of the
     /// Accursed) : ailes et montures coupées, quitter l'Underworld tue. Flotte au-dessus du joueur avec 10/12/15/20 Calamity
     /// Lanterns en orbite. À 90 % et 30 % : invulnérable tant que les lanternes ne sont pas détruites (à 30 %, Vehement
     /// Imps en plus) ; dès 60 % : éclairs dans l'arène ; à 15 % : attire le joueur ; à 1 % : se jette sur le joueur 15 s
@@ -537,7 +537,7 @@ namespace CalamityFandom.Content.NPCs.Vehemence
     }
 
     /// <summary>
-    /// Wiki : Vehement Prayer.txt — sacrifiée à l'Altar of the Accursed (dans l'Underworld) : appelle le Devil of Vehemence.
+    /// Wiki: Vehement Prayer.txt — sacrifiée à l'Altar of the Accursed (dans l'Underworld) : appelle le Devil of Vehemence.
     /// [choix] Utilisée à moins de 15 blocs d'un Altar of the Accursed ; consommée à chaque combat (la page parle d'une option
     /// débloquée pour de bon : la première utilisation l'annonce). Recette ajoutée à notre wiki (la page n'en a pas).
     /// </summary>

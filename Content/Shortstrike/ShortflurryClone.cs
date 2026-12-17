@@ -12,7 +12,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Shortstrike
 {
     /// <summary>
-    /// Wiki : Shortstrike.txt — « clone magique » d'un Shortflurry, pour les armes sans projectile d'attaque réutilisable
+    /// Wiki: Shortstrike.txt — « clone magique » d'un Shortflurry, pour les armes sans projectile d'attaque réutilisable
     /// (épées courtes vanilla, Umbrella...) : l'objet (ai[0] = son type) part du joueur vers le curseur et revient, avec
     /// les dégâts boostés et les effets de son Shortflurry. Les autres ont un clone réel (ShortflurryRealClone).
     /// </summary>

@@ -22,7 +22,7 @@ using Blast = CalamityFandom.Content.Projectiles.WikiDarts.DartBlast;
 namespace CalamityFandom.Content.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki : Meridian.txt — une lance qui tourne et va vers le curseur en lâchant des étoiles (20 %) ; à chaque coup, des
+    /// Wiki: Meridian.txt — une lance qui tourne et va vers le curseur en lâchant des étoiles (20 %) ; à chaque coup, des
     /// essences du vide jaillissent de l'ennemi et une rangée d'épées tombe du ciel. [choix] Lance tenue (clic maintenu), une
     /// étoile toutes les 10 images ; 4 essences à 30 % ; 5 épées à 50 % (une fois toutes les 20 images au plus).
     /// </summary>
@@ -52,7 +52,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
     }
 
     /// <summary>
-    /// Wiki : Stratoctrine Spear.txt — lance : chaque coup crée 2 lames volantes (3 s) qui foncent sur les ennemis ; Moon
+    /// Wiki: Stratoctrine Spear.txt — lance : chaque coup crée 2 lames volantes (3 s) qui foncent sur les ennemis ; Moon
     /// Burnt (Nightwither) 3 s. [choix] Lames à 50 %.
     /// </summary>
     public class StratoctrineSpear : ModItem
@@ -93,7 +93,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
     }
 
     /// <summary>
-    /// Wiki : Tendon Tides.txt — lance des disques qui percent 10 fois puis éclatent (débris sans dégâts) ; Shred 6 s (10 %),
+    /// Wiki: Tendon Tides.txt — lance des disques qui percent 10 fois puis éclatent (débris sans dégâts) ; Shred 6 s (10 %),
     /// qui se cumule à chaque coup critique, jusqu'à 64 fois. [choix] Shred : 5 PV/s par cumul ; un coup critique ajoute
     /// toujours un cumul.
     /// </summary>
@@ -121,7 +121,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
     }
 
     /// <summary>
-    /// Wiki : Twisted Netherite Sword.txt — épée : un ennemi qui n'est pas un boss, touché alors qu'aucun boss n'est en vie,
+    /// Wiki: Twisted Netherite Sword.txt — épée : un ennemi qui n'est pas un boss, touché alors qu'aucun boss n'est en vie,
     /// tombe en cendres et meurt sur le coup (avec son butin). [choix] « use 1.6 » = 1,6 coup par seconde comme l'épée en
     /// netherite de Minecraft (38 images) ; les segments de ver et les PNJ amicaux ne sont pas concernés.
     /// </summary>
@@ -156,7 +156,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
     }
 
     /// <summary>
-    /// Wiki : Wind Turbine Blade.txt — estoc vers le curseur ; après 3 estocs, 1 s d'attente ; un clic droit pendant
+    /// Wiki: Wind Turbine Blade.txt — estoc vers le curseur ; après 3 estocs, 1 s d'attente ; un clic droit pendant
     /// l'attente : grand coup (lame +200 %) et une tornade chercheuse qui ignore l'invulnérabilité. [choix] Tornade de 3 s
     /// à 100 %, qui frappe toutes les 5 images.
     /// </summary>
@@ -221,7 +221,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
     }
 
     /// <summary>
-    /// Wiki : Xenon Cutlass.txt — épée qui lance un flot d'entailles bleu clair (~40 blocs), qui traversent les blocs et
+    /// Wiki: Xenon Cutlass.txt — épée qui lance un flot d'entailles bleu clair (~40 blocs), qui traversent les blocs et
     /// percent à l'infini ; Holy Flames 3 s. [choix] Entailles à 100 %.
     /// </summary>
     public class XenonCutlass : ModItem
@@ -252,7 +252,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
 namespace CalamityFandom.Content.Items.Weapons.Ranged
 {
     /// <summary>
-    /// Wiki : Overloaded Combatant Blaster.txt — balles à très grande vitesse, 15° d'écart ; un tir d'onyx toutes les 10
+    /// Wiki: Overloaded Combatant Blaster.txt — balles à très grande vitesse, 15° d'écart ; un tir d'onyx toutes les 10
     /// balles ; Nightclear, Holy Flames, Evercold 5 s. [choix] Cadence de 2 images (le wiki dit 1) ; tir d'onyx à 300 %,
     /// explosion de 96 px.
     /// </summary>
@@ -295,7 +295,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
     }
 
     /// <summary>
-    /// Wiki : Revolvin' Mc'Coy.txt — 6 tirs puis il faut recharger ; tirs rapprochés de plus en plus forts (x1,2 ; 1,4 ; 1,8 ;
+    /// Wiki: Revolvin' Mc'Coy.txt — 6 tirs puis il faut recharger ; tirs rapprochés de plus en plus forts (x1,2 ; 1,4 ; 1,8 ;
     /// 2,2 ; 2,8 ; 3,5) ; les balles deviennent des balles-cactus qui éclatent en épines (45 %) ; les 2 dernières sont en
     /// pierre : Armor Crunch 5 s, éclatent en rochers (150 %). [choix] Rechargement : clic droit ou automatique 1,5 s après
     /// le 6e tir ; « rapprochés » = moins d'1 s entre deux tirs, sinon la série repart de x1,2 ; 4 épines / 3 rochers.
@@ -360,7 +360,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
     }
 
     /// <summary>
-    /// Wiki : Sister's Toy Rifle.txt — balles en mousse qui gardent l'effet de la balle utilisée ; recharge après 6 tirs ;
+    /// Wiki: Sister's Toy Rifle.txt — balles en mousse qui gardent l'effet de la balle utilisée ; recharge après 6 tirs ;
     /// après une recharge, les 3 premiers tirs rebondissent sur 5 ennemis au plus ; 30 % de chances de ne pas consommer la
     /// munition. [technique] La balle tirée est la vraie munition (pour garder son effet), dessinée en mousse.
     /// [choix] Recharge de 1,5 s.
@@ -421,7 +421,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
 namespace CalamityFandom.Content.Items.Weapons.Magic
 {
     /// <summary>
-    /// Wiki : Ram's Revenge.txt — baguette : un trait magique ; sur un ennemi, Wither 4 s (-20 défense) ; sur un ennemi ou un
+    /// Wiki: Ram's Revenge.txt — baguette : un trait magique ; sur un ennemi, Wither 4 s (-20 défense) ; sur un ennemi ou un
     /// bloc, une explosion de sang (Burning Blood 1 s). [choix] Explosion de 80 px à 50 %.
     /// </summary>
     public class RamsRevenge : ModItem
@@ -452,7 +452,7 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
     }
 
     /// <summary>
-    /// Wiki : Shading Manual.txt — crée un orbe qui fait le tour du joueur en 2 s en tirant des rayons sur les ennemis, puis
+    /// Wiki: Shading Manual.txt — crée un orbe qui fait le tour du joueur en 2 s en tirant des rayons sur les ennemis, puis
     /// il faut relancer ; Nightclear, Holy Flames, Evercold 5 s. [choix] Un orbe à la fois ; un rayon toutes les 12 images.
     /// </summary>
     public class ShadingManual : ModItem
@@ -485,7 +485,7 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
 namespace CalamityFandom.Content.Items.Weapons.Rogue
 {
     /// <summary>
-    /// Wiki : Shadow's Descent.txt — boules d'ombre (5 au plus) qui ignorent la gravité et les blocs, ralentissent puis
+    /// Wiki: Shadow's Descent.txt — boules d'ombre (5 au plus) qui ignorent la gravité et les blocs, ralentissent puis
     /// s'arrêtent ; arrêtées, elles lâchent des esprits chercheurs et couvrent une zone d'ombre aux dégâts croissants ;
     /// disparaissent après 50 coups ou longtemps ; clic droit : efface toutes les boules ; Shadowflame 10 s. Frappe furtive :
     /// la boule émet aussi des pulsations (Demon Flames 5 s, God Slayer Inferno 10 s, Nightwither 20 s, Shadowflame 30 s).

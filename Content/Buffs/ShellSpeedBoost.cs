@@ -10,7 +10,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Buffs
 {
     /// <summary>
-    /// Wiki : Shell Speed Boost.txt — 5 s de +90 % de vitesse quand on est touché avec la Giant Shell ou la Flame-Licked
+    /// Wiki: Shell Speed Boost.txt — 5 s de +90 % de vitesse quand on est touché avec la Giant Shell ou la Flame-Licked
     /// Shell, sauf avec un accessoire qui donne Panic! (Panic Necklace et ses améliorations).
     /// Full Fandom seulement : les deux coquilles reprennent l'effet du wiki (Calamity les a refaites : ruée ralentie
     /// jusqu'au premier coup, parade). Calamity++ garde celles de Calamity. Choix : docs/decisions.md, « Shell Speed Boost ».

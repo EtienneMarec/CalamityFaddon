@@ -14,10 +14,10 @@ using Terraria.UI;
 namespace CalamityFandom.Common.Shortstrike
 {
     /// <summary>
-    /// Jauge de Shortstrike, dessinée par l'utilisateur (Assets/UI/ShortstrikeMeter.png, 50 images de 77×34 :
-    /// 0-36 remplissage, 37-49 les épées sortent quand elle devient pleine). Affichée comme la rage et l'adrénaline de
-    /// Calamity : position en % de l'écran (sous l'adrénaline par défaut), déplaçable à la souris sauf si Calamity
-    /// verrouille ses jauges (« MeterPosLock »), texte au survol. Visible en tenant une épée courte ([choix]).
+    /// Shortstrike meter, drawn by the user (Assets/UI/ShortstrikeMeter.png, 50 frames of 77×34:
+    /// 0-36 filling, 37-49 the swords come out when it becomes full). Displayed like Calamity's rage and adrenaline:
+    /// position in % of the screen (below adrenaline by default), movable with the mouse unless Calamity
+    /// locks its bars ("MeterPosLock"), text on hover. Visible while holding a shortsword ([choix]).
     /// </summary>
     public class ShortstrikeUI : ModSystem
     {
@@ -26,7 +26,7 @@ namespace CalamityFandom.Common.Shortstrike
         private const int FirstFullFrame = 37;
         private const int TicksPerFullFrame = 4;
         private const float DragEpsilon = 0.05f;
-        /// <summary>Dessin à 2× (pixel art agrandi comme les jauges de Calamity ; retour de test du 22/10).</summary>
+        /// <summary>Drawn at 2x (pixel art scaled up like Calamity's bars; test feedback of 22/10).</summary>
         private const float Scale = 2f;
 
         private static Asset<Texture2D> meter;
@@ -62,8 +62,8 @@ namespace CalamityFandom.Common.Shortstrike
             Texture2D texture = meter.Value;
             int frameHeight = texture.Height / Frames;
 
-            // Image : remplissage, puis sortie des épées une fois pleine (et on garde la dernière) ; pendant un Shortflurry,
-            // la jauge se vide sur la durée de l'attaque en tremblant, comme la rage et l'adrénaline de Calamity
+            // Frame: filling, then the swords come out once full (and the last one is kept); during a Shortflurry,
+            // the meter empties over the attack's duration while shaking, like Calamity's rage and adrenaline
             int frame;
             Vector2 shake = Vector2.Zero;
             if (modPlayer.FlurryActive)
@@ -94,7 +94,7 @@ namespace CalamityFandom.Common.Shortstrike
             var source = new Rectangle(0, frame * frameHeight, texture.Width, frameHeight);
             Main.spriteBatch.Draw(texture, screenPos + shake, source, Color.White, 0f, source.Size() / 2f, Scale, SpriteEffects.None, 0f);
 
-            // Survol : texte ; glisser pour déplacer (comme les jauges de Calamity)
+            // Hover: text; drag to move (like Calamity's bars)
             Rectangle area = Utils.CenteredRectangle(screenPos, new Vector2(texture.Width, frameHeight) * Scale);
             bool locked = CalamityClientConfig.Instance?.MeterPosLock ?? true;
             if (!area.Contains(Main.MouseScreen.ToPoint()) && !dragOffset.HasValue)

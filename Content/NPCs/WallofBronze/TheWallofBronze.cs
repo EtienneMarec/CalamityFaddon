@@ -20,7 +20,7 @@ using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 namespace CalamityFandom.Content.NPCs.WallofBronze
 {
     /// <summary>
-    /// Wiki : The Wall of Bronze.txt — version mécanique du Wall of Flesh, après Yharon : invoqué en mettant une Bloody Vein
+    /// Wiki: The Wall of Bronze.txt — version mécanique du Wall of Flesh, après Yharon : invoqué en mettant une Bloody Vein
     /// dans l'Ancient Console (Brimstone Crag). Couvre l'écran de haut en bas et traverse le monde d'un bord à l'autre (il
     /// disparaît au bout). On frappe son visage ; des armes apparaissent toutes les 30 s ({{Expert|25}}, {{Malice|20}}) :
     /// Bronze Claw (ruée prédictive), Bronze Laser (charge puis rayon en glissant vers le visage), Bronze Turret ({{dv|5|6|8|10}}
@@ -525,7 +525,7 @@ namespace CalamityFandom.Content.NPCs.WallofBronze
     }
 
     /// <summary>
-    /// Wiki : Mechanical Leech.txt — ver mécanique (un seul segment dessiné avec sa traîne), rapide ; Expert : Plasma Lasers.
+    /// Wiki: Mechanical Leech.txt — ver mécanique (un seul segment dessiné avec sa traîne), rapide ; Expert : Plasma Lasers.
     /// Lâche toujours au moins un cœur. [choix] Laser toutes les 2 s, vitesse 14.
     /// </summary>
     public class MechanicalLeech : ModNPC
@@ -584,7 +584,7 @@ namespace CalamityFandom.Content.NPCs.WallofBronze
         }
     }
 
-    /// <summary>Wiki : Metal Maw.txt — vole vers le joueur ; Expert : Plasma Fireballs qui tombent et rebondissent. Toujours un cœur. [choix] Boule toutes les 2,5 s.</summary>
+    /// <summary>Wiki: Metal Maw.txt — vole vers le joueur ; Expert : Plasma Fireballs qui tombent et rebondissent. Toujours un cœur. [choix] Boule toutes les 2,5 s.</summary>
     public class MetalMaw : ModNPC
     {
         public override void SetDefaults()

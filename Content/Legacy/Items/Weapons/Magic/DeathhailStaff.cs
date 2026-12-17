@@ -1,4 +1,4 @@
-// Adapté de Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
+// Adapted from Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
 // SPDX-FileCopyrightText: Azafure, LLC
 // SPDX-FileCopyrightText: 2026 Etienne Marec (adaptation)
 // SPDX-License-Identifier: LicenseRef-Calamity
@@ -14,7 +14,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Magic
 {
     /// <summary>
-    /// Wiki : Deathhail Staff.txt — bâton qui fait pleuvoir des rayons de nébuleuse vers le curseur (deux par lancer, deux
+    /// Wiki: Deathhail Staff.txt — bâton qui fait pleuvoir des rayons de nébuleuse vers le curseur (deux par lancer, deux
     /// lancers par usage) ; On Fire! 3 s et Frostburn 1,5 s. Renommé Hyperdeath Rift Scepter et refait par Calamity : règle
     /// du 30/10, notre portage en Full Fandom, l'objet de Calamity sous le nom du wiki en Calamity++ (WikiData/baseline.json).
     /// Valeurs de l'infobox ; butin (Devourer of Gods) par les données du wiki.

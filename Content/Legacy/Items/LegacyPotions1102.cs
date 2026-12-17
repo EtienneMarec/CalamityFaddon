@@ -1,4 +1,4 @@
-// Adapté de Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
+// Adapted from Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
 // SPDX-FileCopyrightText: Azafure, LLC
 // SPDX-FileCopyrightText: 2026 Etienne Marec (adaptation)
 // SPDX-License-Identifier: LicenseRef-Calamity
@@ -40,7 +40,7 @@ namespace CalamityFandom.Content.Legacy.Items.Potions
         }
     }
 
-    /// <summary>Wiki : Holy Wrath Potion.txt — +12 % de dégâts, Holy Flames 3 s à chaque coup ; retire le buff Wrath.</summary>
+    /// <summary>Wiki: Holy Wrath Potion.txt — +12 % de dégâts, Holy Flames 3 s à chaque coup ; retire le buff Wrath.</summary>
     public class HolyWrathPotion : LegacyBuffPotion
     {
         protected override int Buff => ModContent.BuffType<HolyWrathBuff>();
@@ -50,7 +50,7 @@ namespace CalamityFandom.Content.Legacy.Items.Potions
     }
 
     /// <summary>
-    /// Wiki : Penumbra Potion.txt — discrétion Spy +15 % en bougeant ; la nuit, +15 % aussi à l'arrêt ; pendant une éclipse,
+    /// Wiki: Penumbra Potion.txt — discrétion Spy +15 % en bougeant ; la nuit, +15 % aussi à l'arrêt ; pendant une éclipse,
     /// +20 % dans les deux cas (valeurs de la page ; le vieux code donnait +10 % en bougeant, +15 % à l'arrêt).
     /// </summary>
     public class PenumbraPotion : LegacyBuffPotion
@@ -62,7 +62,7 @@ namespace CalamityFandom.Content.Legacy.Items.Potions
     }
 
     /// <summary>
-    /// Wiki : Profaned Rage Potion.txt — +12 % de critique, +5 % de vitesse de vol horizontale ; retire le buff Rage.
+    /// Wiki: Profaned Rage Potion.txt — +12 % de critique, +5 % de vitesse de vol horizontale ; retire le buff Rage.
     /// [choix] Vitesse de vol : +5 % de vitesse de déplacement pendant le vol (le vieux code n'en donnait pas).
     /// </summary>
     public class ProfanedRagePotion : LegacyBuffPotion
@@ -74,7 +74,7 @@ namespace CalamityFandom.Content.Legacy.Items.Potions
     }
 
     /// <summary>
-    /// Wiki : Titan Scale Potion.txt — recul augmenté, +5 défense, +5 % de réduction des dégâts ; pendant 10 s après un coup
+    /// Wiki: Titan Scale Potion.txt — recul augmenté, +5 défense, +5 % de réduction des dégâts ; pendant 10 s après un coup
     /// de vrai corps-à-corps : +25 défense et +10 % au total (10 s : vieux code).
     /// </summary>
     public class TitanScalePotion : LegacyBuffPotion
@@ -86,7 +86,7 @@ namespace CalamityFandom.Content.Legacy.Items.Potions
     }
 
     /// <summary>
-    /// Wiki : Triumph Potion.txt — dégâts de contact des ennemis réduits de 15 % × la part de vie qui leur manque (réduction
+    /// Wiki: Triumph Potion.txt — dégâts de contact des ennemis réduits de 15 % × la part de vie qui leur manque (réduction
     /// de contact de Calamity).
     /// </summary>
     public class TriumphPotion : LegacyBuffPotion

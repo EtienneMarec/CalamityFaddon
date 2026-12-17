@@ -48,14 +48,14 @@ namespace CalamityFandom.Content.Items.PermanentBoosters
         }
     }
 
-    /// <summary>Wiki : Bagel Nuts.txt — +25 de pénétration d'armure, pour toujours.</summary>
+    /// <summary>Wiki: Bagel Nuts.txt — +25 de pénétration d'armure, pour toujours.</summary>
     public class BagelNuts : WikiBooster
     {
         protected override int Rarity => ItemRarityID.Yellow;
         protected override int SellCopper => 1000000;
     }
 
-    /// <summary>Wiki : Chez.txt — +7 % de chance et de dégâts critiques, pour toujours.</summary>
+    /// <summary>Wiki: Chez.txt — +7 % de chance et de dégâts critiques, pour toujours.</summary>
     public class Chez : WikiBooster
     {
         protected override int Rarity => ItemRarityID.Yellow;
@@ -63,7 +63,7 @@ namespace CalamityFandom.Content.Items.PermanentBoosters
     }
 
     /// <summary>
-    /// Wiki : Ham Pie.txt — +8 défense, +8 % de réduction des dégâts, dégâts de défense divisés par deux, pour toujours ;
+    /// Wiki: Ham Pie.txt — +8 défense, +8 % de réduction des dégâts, dégâts de défense divisés par deux, pour toujours ;
     /// une chance sur mille de donner une Meld Blob en le mangeant.
     /// </summary>
     public class HamPie : WikiBooster
@@ -78,14 +78,14 @@ namespace CalamityFandom.Content.Items.PermanentBoosters
         }
     }
 
-    /// <summary>Wiki : Juzie.txt — +8 de régénération de vie et régénération qui monte 40 % plus vite, pour toujours.</summary>
+    /// <summary>Wiki: Juzie.txt — +8 de régénération de vie et régénération qui monte 40 % plus vite, pour toujours.</summary>
     public class Juzie : WikiBooster
     {
         protected override int Rarity => ItemRarityID.LightRed;
         protected override int SellCopper => 750000;
     }
 
-    /// <summary>Wiki : KEX.txt — +15 % de vitesse d'attaque, de déplacement et d'accélération, pour toujours.</summary>
+    /// <summary>Wiki: KEX.txt — +15 % de vitesse d'attaque, de déplacement et d'accélération, pour toujours.</summary>
     public class KEX : WikiBooster
     {
         protected override int Rarity => ItemRarityID.Orange;
@@ -176,7 +176,7 @@ namespace CalamityFandom.Content.Items.PermanentBoosters
 namespace CalamityFandom.Content.Items.Potions
 {
     /// <summary>
-    /// Wiki : Draconic Elixir.txt — Draconic Surge 8 min : +20 % de temps de vol, +15 % de vitesse et d'accélération en vol,
+    /// Wiki: Draconic Elixir.txt — Draconic Surge 8 min : +20 % de temps de vol, +15 % de vitesse et d'accélération en vol,
     /// +16 défense ; avec l'armure Silva ou Auric, la résurrection de Calamity soigne aussi à la moitié des PV, retire le buff,
     /// donne Draconic Surge Cooldown 60 s (pas de nouvel élixir) et 30 s de Potion Sickness.
     /// </summary>
@@ -205,7 +205,7 @@ namespace CalamityFandom.Content.Items.Potions
     }
 
     /// <summary>
-    /// Wiki : Potion of Triboluminescence.txt — Triboluminescence 15 min : effets des potions Hunter, Spelunker, Dangersense
+    /// Wiki: Potion of Triboluminescence.txt — Triboluminescence 15 min : effets des potions Hunter, Spelunker, Dangersense
     /// et Omniscience (Calamity).
     /// </summary>
     public class PotionofTriboluminescence : ModItem
@@ -230,7 +230,7 @@ namespace CalamityFandom.Content.Items.Potions
     }
 
     /// <summary>
-    /// Wiki : Stratus Beverage.txt — alcool : 2 min de Stratus Beverage, -33 % de dégâts mais les armes à projectiles tirent
+    /// Wiki: Stratus Beverage.txt — alcool : 2 min de Stratus Beverage, -33 % de dégâts mais les armes à projectiles tirent
     /// en plus deux étoiles Stratus chercheuses (dégâts de l'arme, classe la plus forte du joueur).
     /// </summary>
     public class StratusBeverage : ModItem

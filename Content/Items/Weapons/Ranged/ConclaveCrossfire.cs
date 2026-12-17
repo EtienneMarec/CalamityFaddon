@@ -7,7 +7,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Weapons.Ranged
 {
     /// <summary>
-    /// Wiki : Conclave Crossfire.txt — fusil à pompe, amélioration du Tactical Shotgun : deux salves, une de l'arme et une
+    /// Wiki: Conclave Crossfire.txt — fusil à pompe, amélioration du Tactical Shotgun : deux salves, une de l'arme et une
     /// tombée du ciel vers le curseur (qui ne traverse pas les blocs) ; 50 % de chances de ne pas consommer de munition.
     /// 35 dégâts, recul 4,5, vitesse 26, vélocité 12, rareté 8, vente 12 or. Page « historical content », sans vieux code
     /// (retirée avant 2018) : écrite d'après la page.

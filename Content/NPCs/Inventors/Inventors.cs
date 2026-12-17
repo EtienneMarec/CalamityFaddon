@@ -249,7 +249,7 @@ namespace CalamityFandom.Content.NPCs.Inventors
     }
 
     /// <summary>
-    /// Wiki : The Inventors.txt — John Wulfrum : avance et saute vers le joueur ; à 75 %, court et fonce à l'horizontale ;
+    /// Wiki: The Inventors.txt — John Wulfrum : avance et saute vers le joueur ; à 75 %, court et fonce à l'horizontale ;
     /// à 50 %, tire des Wulfrum Bolts au début et à la fin de chaque ruée ; à 25 %, se charge, saute par-dessus le joueur et
     /// retombe lourdement. Revengeance : ruées dans toutes les directions.
     /// </summary>
@@ -376,7 +376,7 @@ namespace CalamityFandom.Content.NPCs.Inventors
     }
 
     /// <summary>
-    /// Wiki : The Inventors.txt — Jane Wulfrum : se tient derrière John et tire des flèches (Wulfrum Arrows qui éclatent en
+    /// Wiki: The Inventors.txt — Jane Wulfrum : se tient derrière John et tire des flèches (Wulfrum Arrows qui éclatent en
     /// éclats en Expert) ; à 75 %, lance des Wulfrum Knives en éventail ; à 50 %, tire au Wulfrum Blunderbuss et frappe à
     /// l'épée si le joueur est tout près ; à 25 %, les couteaux deviennent des Wulfrum Shock Cutters. Revengeance : bouge
     /// toujours en tirant.

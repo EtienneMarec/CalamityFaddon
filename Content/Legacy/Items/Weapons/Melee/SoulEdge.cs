@@ -1,4 +1,4 @@
-// Adapté de Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
+// Adapted from Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
 // SPDX-FileCopyrightText: Azafure, LLC
 // SPDX-FileCopyrightText: 2026 Etienne Marec (adaptation)
 // SPDX-License-Identifier: LicenseRef-Calamity
@@ -14,7 +14,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki : Soul Edge.txt — épée retirée de Calamity : tire deux âmes fantomatiques (petites, moyennes ou grandes,
+    /// Wiki: Soul Edge.txt — épée retirée de Calamity : tire deux âmes fantomatiques (petites, moyennes ou grandes,
     /// projectiles encore dans Calamity), Crush Depth 5 s au contact. Valeurs du wiki : use 22 (23 dans le vieux code),
     /// rareté 13, vente 26 or.
     /// </summary>

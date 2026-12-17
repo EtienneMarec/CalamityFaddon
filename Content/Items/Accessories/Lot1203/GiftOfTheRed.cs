@@ -13,7 +13,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Accessories.Lot1203
 {
     /// <summary>
-    /// Wiki : Gift of the Red.txt — covering d'invocateur de Hardmode (Revengeance) : +12 % de dégâts d'invocation ; les
+    /// Wiki: Gift of the Red.txt — covering d'invocateur de Hardmode (Revengeance) : +12 % de dégâts d'invocation ; les
     /// sbires infligent Confused (25 %, 3 s) et Slow (2 s), ont 50 % de chances d'un critique (double) ; après un critique
     /// ou 4 attaques, le sbire explose en 2 ou 3 Gluttonous Worms (un de sang, un d'ichor, le 3e au hasard ; 16 au plus,
     /// sinon le sbire revient aussitôt) qui mordent l'ennemi le plus proche ; quand ils ont fini, le sbire revient. Cliquer

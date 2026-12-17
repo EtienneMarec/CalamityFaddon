@@ -8,18 +8,18 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Common.Taming
 {
     /// <summary>
-    /// Queen Bee : « Bring 100 bees into a hive biome. Upon doing so, Queen Bee will spawn, and will instantly be tamed ».
-    /// [validé 31/10] Comptent les petites abeilles ennemies et celles du joueur (Bee Gun, Beenade, Bee's Knees, Hive
-    /// Pack...). [choix] 100 abeilles en même temps à moins de 100 blocs d'un joueur qui est dans une ruche (ZoneHive).
-    /// [validé 31/10] Calamity++ (Balance/taming.json) : 40 abeilles, et seulement les petites abeilles libérées par les blocs
-    /// de ruche cassés et les ruches suspendues qui tombent (ni celles du joueur, ni celles de la Queen Bee) ; les outils
-    /// (pioches, haches, marteaux, foreuses) ne les blessent pas, sinon on les tue en creusant.
+    /// Queen Bee: "Bring 100 bees into a hive biome. Upon doing so, Queen Bee will spawn, and will instantly be tamed".
+    /// [validé 31/10] Small enemy bees and the player's bees count (Bee Gun, Beenade, Bee's Knees, Hive
+    /// Pack...). [choix] 100 bees at the same time within 100 blocks of a player who is in a hive (ZoneHive).
+    /// [validé 31/10] Calamity++ (Balance/taming.json): 40 bees, and only the small bees released by broken hive
+    /// blocks and falling hanging hives (neither the player's nor the Queen Bee's); tools
+    /// (pickaxes, axes, hammers, drills) do not hurt them, otherwise they get killed while digging.
     /// </summary>
     public static class TamingBees
     {
-        /// <summary>Abeilles à réunir : 100 d'après la page ; Calamity++ : 40.</summary>
+        /// <summary>Bees to gather: 100 according to the page; Calamity++: 40.</summary>
         public static int Goal = 100;
-        /// <summary>Calamity++ : seulement les abeilles des ruches (blocs et ruches suspendues).</summary>
+        /// <summary>Calamity++: only bees from hives (blocks and hanging hives).</summary>
         public static bool HiveOnly;
         public const string Key = "Queen Bee";
         private const float Range = 1600f;
@@ -32,7 +32,7 @@ namespace CalamityFandom.Common.Taming
             return WorldGen.InWorld(tile.X, tile.Y) && Main.tile[tile.X, tile.Y].WallType is WallID.HiveUnsafe or WallID.Hive;
         }
 
-        /// <summary>Abeilles autour d'un joueur dans une ruche (0 s'il n'y est pas).</summary>
+        /// <summary>Bees around a player in a hive (0 if they are not in one).</summary>
         public static int CountAround(Player player)
         {
             if (!player.active || player.dead || !player.ZoneHive)
@@ -50,8 +50,8 @@ namespace CalamityFandom.Common.Taming
     }
 
     /// <summary>
-    /// Petite abeille ennemie sortie d'une ruche : d'un bloc de ruche cassé (le jeu en libère 1 ou 2 une fois sur deux, quand
-    /// le bloc ne se change pas en miel) ou d'une ruche suspendue qui tombe (2 à 5). Les outils ne la blessent pas.
+    /// Small enemy bee out of a hive: from a broken hive block (the game releases 1 or 2 half the time, when
+    /// the block does not turn into honey) or from a falling hanging hive (2 to 5). Tools do not hurt it.
     /// </summary>
     public class HiveBee : GlobalNPC
     {
@@ -75,15 +75,15 @@ namespace CalamityFandom.Common.Taming
         public override bool? CanBeHitByItem(NPC npc, Player player, Item item) =>
             TamingBees.HiveOnly && FromHive && IsTool(item) ? false : null;
 
-        // Foreuses et tronçonneuses : projectiles tenus de l'outil
+        // Drills and chainsaws: held projectiles of the tool
         public override bool? CanBeHitByProjectile(NPC npc, Projectile projectile) =>
             TamingBees.HiveOnly && FromHive && projectile.aiStyle == ProjAIStyleID.Drill ? false : null;
     }
 
     /// <summary>
-    /// [validé 31/10] Dans une ruche (mur de ruche derrière l'abeille, ou propriétaire dans le biome), les abeilles du
-    /// joueur rebondissent sur les blocs sans perdre de pénétration (au lieu de mourir au 3e rebond). [choix] Elles y
-    /// vivent aussi 15 s au lieu de 2,5 s, pour qu'on puisse en réunir 100.
+    /// [validé 31/10] In a hive (hive wall behind the bee, or owner in the biome), the player's bees
+    /// bounce off blocks without losing penetration (instead of dying at the 3rd bounce). [choix] They also
+    /// live 15 s there instead of 2.5 s, so that 100 can be gathered.
     /// </summary>
     public class HiveBeeProjectile : GlobalProjectile
     {
@@ -119,8 +119,8 @@ namespace CalamityFandom.Common.Taming
     }
 
     /// <summary>
-    /// Compte d'abeilles au-dessus du joueur dans une ruche : [validé 31/10] à chaque palier de 5 atteint (5, 10, 15...),
-    /// au lieu de chaque seconde. Pendant le repos de la Queen Bee, le palier affiche le temps restant.
+    /// Bee count above the player in a hive: [validé 31/10] at each step of 5 reached (5, 10, 15...),
+    /// instead of every second. During the Queen Bee's rest, the step shows the time left.
     /// </summary>
     public class TamingBeesPlayer : ModPlayer
     {

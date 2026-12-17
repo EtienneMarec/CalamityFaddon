@@ -10,7 +10,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki : Zweihandromeda.txt — épée true melee géante liée à Stratus.
+    /// Wiki: Zweihandromeda.txt — épée true melee géante liée à Stratus.
     /// Coups alternés vers le bas puis vers le haut (« back and forth »), portés par le projectile tenu
     /// <see cref="ZweihandromedaSwing"/>. Invoque des étoiles depuis le ciel quand elle touche et inflige
     /// Moon Burnt (= Nightwither) 3 s. Recette fournie par le wiki (WikiRecipes), Night's Gaze compris.

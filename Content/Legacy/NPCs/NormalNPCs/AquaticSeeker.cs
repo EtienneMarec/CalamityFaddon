@@ -1,4 +1,4 @@
-// Adapté de Calamity Mod (version du 27/05/2022, e90d7450ed), © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
+// Adapted from Calamity Mod (2022-05-27 version, e90d7450ed), © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
 // SPDX-FileCopyrightText: Azafure, LLC
 // SPDX-FileCopyrightText: 2026 Etienne Marec (adaptation)
 // SPDX-License-Identifier: LicenseRef-Calamity
@@ -17,7 +17,7 @@ using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 namespace CalamityFandom.Content.Legacy.NPCs.NormalNPCs
 {
     /// <summary>
-    /// Wiki : Aquatic Seeker.txt — petit ver du Sulphurous Sea (retiré de Calamity le 11/06/2022, avant 2.0.1.005 ; il
+    /// Wiki: Aquatic Seeker.txt — petit ver du Sulphurous Sea (retiré de Calamity le 11/06/2022, avant 2.0.1.005 ; il
     /// existait encore comme ennemi générique volant). Tête, 3 corps et une queue ; IA de 2022 (vole vers le joueur à
     /// travers les blocs, trois fois plus vite en Hardmode). Stats des infobox de segments : 69 / 264 PV (vie commune),
     /// tête 20 (+25 % par difficulté) Venom et Bleeding 2 s, corps 15 / 30, queue 5 / 10 ; défense 5 / 10 / 20 ;

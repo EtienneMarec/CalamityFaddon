@@ -1,4 +1,4 @@
-// Adapté de Calamity Mod (retiré le 11/06/2022, commit b8296cc94a), © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
+// Adapted from Calamity Mod (removed on 2022-06-11, commit b8296cc94a), © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
 // SPDX-FileCopyrightText: Azafure, LLC
 // SPDX-FileCopyrightText: 2026 Etienne Marec (adaptation)
 // SPDX-License-Identifier: LicenseRef-Calamity
@@ -12,7 +12,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki : Glacial Crusher.txt — épée retirée de Calamity avant 2.0.1.005 : tire un iceberg lent qui gèle (Glacial State
+    /// Wiki: Glacial Crusher.txt — épée retirée de Calamity avant 2.0.1.005 : tire un iceberg lent qui gèle (Glacial State
     /// 0,5 s) ; la lame fait deux fois plus de dégâts (et trois fois plus de recul) aux ennemis gelés. Lâchée par Cryogen
     /// (WikiLoot). Valeurs du wiki : use 26, rareté 5, vente 7 or 20 argent ; éléments par les données du wiki.
     /// </summary>

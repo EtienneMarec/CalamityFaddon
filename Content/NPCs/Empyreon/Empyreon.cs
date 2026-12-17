@@ -19,7 +19,7 @@ using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 namespace CalamityFandom.Content.NPCs.Empyreon
 {
     /// <summary>
-    /// Wiki : Empyreon.txt — mini-boss Godseeker de la Martian Madness d'après The Starborn Moth (vague 12), appelable à la
+    /// Wiki: Empyreon.txt — mini-boss Godseeker de la Martian Madness d'après The Starborn Moth (vague 12), appelable à la
     /// surface hors de l'événement par l'Astral Communicator. 400 000 / 600 000 / 725 000 PV, 75 défense, 25 % DR, pas de
     /// dégâts de contact, 35 platine ; immunités de l'infobox. Une Celestial Energy toutes les 2 s (4 au plus) qui tourne
     /// autour de lui. Joueur à 40 blocs ou plus : enragé (attaque deux fois plus vite). Cinq attaques dans l'ordre de la page :

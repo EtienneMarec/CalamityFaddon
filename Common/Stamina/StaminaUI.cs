@@ -18,13 +18,13 @@ using Terraria.UI;
 namespace CalamityFandom.Common.Stamina
 {
     /// <summary>
-    /// Jauge d'endurance (image « Stamina bar » du wiki, 100×20, dessinée à 1× : de la largeur de la jauge de Shortstrike,
-    /// retour du 30/11, 2e retour ; à 2× elle était deux fois trop grande) : cadre vide
-    /// assombri, puis la partie pleine coupée à la proportion d'endurance. Déplaçable comme la jauge de Shortstrike.
-    /// Panic Attack : écran teinté de violet sombre avec des fissures (page : « dark purple shader with purely visual
-    /// cracks »), et fortement déformé (« heavily distort ») : le shader de distorsion de chaleur du jeu (celui des déserts
-    /// et de l'Underworld), poussé à l'intensité 16 au lieu de 4 ([choix] ; il ne marche qu'avec les effets d'écran du jeu,
-    /// éclairage « Color » ou « White »).
+    /// Stamina meter (the wiki's "Stamina bar" image, 100×20, drawn at 1x: the width of the Shortstrike meter,
+    /// feedback of 30/11, 2nd feedback; at 2x it was twice too large): empty frame
+    /// darkened, then the full part cut at the stamina ratio. Movable like the Shortstrike meter.
+    /// Panic Attack: screen tinted dark purple with cracks (page: "dark purple shader with purely visual
+    /// cracks"), and heavily distorted ("heavily distort"): the game's heat distortion shader (the one of deserts
+    /// and the Underworld), pushed to intensity 16 instead of 4 ([choix]; it only works with the game's screen effects,
+    /// "Color" or "White" lighting).
     /// </summary>
     public class StaminaUI : ModSystem
     {
@@ -79,7 +79,7 @@ namespace CalamityFandom.Common.Stamina
             Texture2D pixel = TextureAssets.MagicPixel.Value;
             float pulse = 0.35f + 0.05f * (float)Math.Sin(Main.GlobalTimeWrappedHourly * 4f);
             Main.spriteBatch.Draw(pixel, new Rectangle(0, 0, Main.screenWidth, Main.screenHeight), new Color(40, 0, 60) * pulse);
-            // Fissures : quelques lignes brisées partant des bords, tirées une fois par crise
+            // Cracks: a few broken lines starting from the edges, drawn once per attack
             if (cracks.Count == 0)
             {
                 var rand = new Random(Main.rand.Next());
@@ -127,7 +127,7 @@ namespace CalamityFandom.Common.Stamina
             bool panic = player.HasBuff<PanicAttack>();
             Vector2 shake = panic ? Main.rand.NextVector2Circular(2f, 2f) : Vector2.Zero;
 
-            // Vide : l'image assombrie ; plein : l'image coupée à droite selon la proportion
+            // Empty: the darkened image; full: the image cut on the right according to the ratio
             Main.spriteBatch.Draw(texture, center + shake, null, new Color(60, 60, 70), 0f, origin, Scale, SpriteEffects.None, 0f);
             float fill = stamina.Max > 0 ? stamina.Stamina / stamina.Max : 0f;
             var source = new Rectangle(0, 0, (int)Math.Round(texture.Width * fill), texture.Height);

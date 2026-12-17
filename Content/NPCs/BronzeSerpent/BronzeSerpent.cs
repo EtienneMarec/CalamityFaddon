@@ -15,7 +15,7 @@ using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 namespace CalamityFandom.Content.NPCs.BronzeSerpent
 {
     /// <summary>
-    /// Wiki : Bronze Serpent.txt — ver du Frozen Hell (60 000 / 80 000 / 100 000 PV partagés, défense 15, 15 % de réduction) :
+    /// Wiki: Bronze Serpent.txt — ver du Frozen Hell (60 000 / 80 000 / 100 000 PV partagés, défense 15, 15 % de réduction) :
     /// creuse vers le joueur ; de temps en temps il s'arrête et chaque segment crache de la vapeur des deux côtés, puis
     /// repart. Expert : salves de lasers à plasma de la tête vers un joueur en vue. Immunisé à Kami Flu, On Fire!,
     /// Brimstone Flames. Butin de l'infobox (Demonic Bone Ash, Cog) par WikiLoot.

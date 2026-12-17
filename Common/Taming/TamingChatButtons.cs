@@ -6,9 +6,9 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Common.Taming
 {
     /// <summary>
-    /// Seconds boutons de dialogue ajoutés aux PNJ du jeu de base pour le Taming : Tax Collector (impôts de Draedon), Old
-    /// Man (bras de fer). [technique] tModLoader ne laisse changer les boutons que des PNJ du mod (ModNPC.SetChatButtons) :
-    /// détour sur l'appel commun NPCLoader.SetChatButtons ; le clic passe par GlobalNPC.PreChatButtonClicked.
+    /// Second dialogue buttons added to base game NPCs for Taming: Tax Collector (Draedon's taxes), Old
+    /// Man (arm wrestle). [technique] tModLoader only lets the mod's own NPCs change their buttons (ModNPC.SetChatButtons):
+    /// detour on the shared call NPCLoader.SetChatButtons; the click goes through GlobalNPC.PreChatButtonClicked.
     /// </summary>
     public class TamingChatButtons : ModSystem
     {

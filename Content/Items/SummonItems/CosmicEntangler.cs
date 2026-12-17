@@ -5,7 +5,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.SummonItems
 {
     /// <summary>
-    /// Wiki : Martian Boss Summoning Items.txt (Cosmic Entangler) — appelle la Distortion Essence Sphere hors de la Martian Madness,
+    /// Wiki: Martian Boss Summoning Items.txt (Cosmic Entangler) — appelle la Distortion Essence Sphere hors de la Martian Madness,
     /// avec toute sa vie (« as if they were in their own waves ») ; pas consommé. Recette du wiki (Ancient Manipulator,
     /// WikiRecipes). [choix] Rareté 13 et sans valeur, comme l'Astral Communicator (pas d'infobox) ; utilisable partout.
     /// </summary>

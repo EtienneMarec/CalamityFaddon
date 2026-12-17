@@ -5,7 +5,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Armor
 {
     /// <summary>
-    /// Wiki : Ash_s Cloak.txt — objet d'apparence (haut du corps), 8 défense, rose (5), acheté 20 or ; lâché par les Bone
+    /// Wiki: Ash_s Cloak.txt — objet d'apparence (haut du corps), 8 défense, rose (5), acheté 20 or ; lâché par les Bone
     /// Serpents (5 %, butin de la page, WikiLoot). Dédié à Silver, Lord of Ash. [choix] Rendu porté : l'Empyrean Cloak de
     /// Calamity (l'image portée du wiki n'est qu'une vue de face, pas une planche) ; la défense compte en emplacement
     /// d'armure.

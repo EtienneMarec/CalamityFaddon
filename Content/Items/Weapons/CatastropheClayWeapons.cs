@@ -7,8 +7,8 @@ using Terraria.DataStructures;
 using Terraria.ID;
 using Terraria.ModLoader;
 
-// Famille « Catastrophe » du wiki (31/10) : comme la Catastrophe Claymore (portée), elles tirent un des trois éclairs
-// d'énergie explosifs (rouge : On Fire! 2 s, bleu : Frostburn 1,5 s, jaune : Ichor 1 s), dans leur classe de dégâts.
+// The wiki's "Catastrophe" family (31/10): like the Catastrophe Claymore (ported), they fire one of the three explosive
+// energy bolts (red: On Fire! 2 s, blue: Frostburn 1.5 s, yellow: Ichor 1 s), in their own damage class.
 
 namespace CalamityFandom.Content.Items.Weapons
 {
@@ -25,7 +25,7 @@ namespace CalamityFandom.Content.Items.Weapons
 
 namespace CalamityFandom.Content.Items.Weapons.Ranged
 {
-    /// <summary>Wiki : Catastrophe Clayscore.txt — arc qui tire un éclair d'énergie explosif. [choix] Sans munition (l'infobox n'en donne pas).</summary>
+    /// <summary>Wiki: Catastrophe Clayscore.txt — bow that fires an explosive energy bolt. [choix] No ammo (the infobox gives none).</summary>
     public class CatastropheClayscore : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;
@@ -55,7 +55,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
 
 namespace CalamityFandom.Content.Items.Weapons.Magic
 {
-    /// <summary>Wiki : Catastrophe Clayspore.txt — baguette qui tire un éclair d'énergie explosif.</summary>
+    /// <summary>Wiki: Catastrophe Clayspore.txt — wand that fires an explosive energy bolt.</summary>
     public class CatastropheClayspore : ModItem
     {
         public override void SetStaticDefaults() => Item.staff[Type] = true;
@@ -87,8 +87,8 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
 namespace CalamityFandom.Content.Items.Weapons.Rogue
 {
     /// <summary>
-    /// Wiki : Catastrophe Claycore.txt — bombe lancée qui explose à l'impact en 3 ou 4 éclairs d'une même couleur ; en
-    /// frappe furtive, 4 à 8. [choix] Bombe non consommée (pile de 1 dans l'infobox), soumise à la gravité.
+    /// Wiki: Catastrophe Claycore.txt — thrown bomb that explodes on impact into 3 or 4 bolts of a single color; as a
+    /// stealth strike, 4 to 8. [choix] Bomb not consumed (stack of 1 in the infobox), affected by gravity.
     /// </summary>
     public class CatastropheClaycore : RogueWeapon
     {
@@ -124,7 +124,7 @@ namespace CalamityFandom.Content.Items.Weapons.Rogue
 
 namespace CalamityFandom.Content.Projectiles.Rogue
 {
-    /// <summary>Bombe de la Catastrophe Claycore : explose à l'impact (bloc ou ennemi) en éclairs d'une couleur.</summary>
+    /// <summary>Catastrophe Claycore bomb: explodes on impact (block or enemy) into bolts of one color.</summary>
     public class ClaycoreBomb : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Items/Weapons/Rogue/CatastropheClaycore";

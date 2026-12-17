@@ -5,7 +5,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Buffs
 {
     /// <summary>
-    /// Wiki : Flahmes.txt — debuff des objets en Flahium : la cible perd 500 PV/s et sa réduction des dégâts baisse de 35 %.
+    /// Wiki: Flahmes.txt — debuff des objets en Flahium : la cible perd 500 PV/s et sa réduction des dégâts baisse de 35 %.
     /// [choix] 35 points de réduction en moins (pas 35 % de sa valeur), jamais en dessous de 0, appliqués par-dessus le calcul
     /// de Calamity.
     /// </summary>

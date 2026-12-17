@@ -15,11 +15,11 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Weapons.Lot1201
 {
     /// <summary>
-    /// Wiki : Aergian Technistaff.txt — invoque un Aergia Neuron qui tourne autour du joueur et tire vite des lasers exo qui
-    /// cherchent ; clic droit maintenu : ils arrêtent de tirer et tournent de plus en plus vite ; au bout d'environ 5 s ils
-    /// se relient par des câbles électriques ; relâché une fois chargé, l'anneau est lancé et poursuit les ennemis (gros
-    /// dégâts au contact). Lâché par XP-00 Hypnos. [choix] Une place de sbire par neurone ; tir toutes les 30 images ; anneau
-    /// lancé 3 s, contact à 300 % des dégâts.
+    /// Wiki: Aergian Technistaff.txt — summons an Aergia Neuron that circles the player and quickly fires homing exo
+    /// lasers; right click held: they stop firing and spin faster and faster; after about 5 s they
+    /// link up with electric cables; released once charged, the ring is thrown and chases enemies (heavy
+    /// contact damage). Dropped by XP-00 Hypnos. [choix] One minion slot per neuron; shot every 30 frames; ring
+    /// thrown for 3 s, contact at 300% damage.
     /// </summary>
     public class AergianTechnistaff : WikiMinionStaff
     {
@@ -40,7 +40,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1201
         }
     }
 
-    /// <summary>État de l'anneau de neurones : charge (clic droit), lancer.</summary>
+    /// <summary>State of the neuron ring: charging (right click), thrown.</summary>
     public class AergianPlayer : ModPlayer
     {
         public const int FullCharge = 300;
@@ -84,7 +84,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1201
         }
     }
 
-    /// <summary>Petit Aergia Neuron : tourne autour du joueur (ou de l'anneau lancé) et tire des lasers exo qui cherchent.</summary>
+    /// <summary>Small Aergia Neuron: circles the player (or the thrown ring) and fires homing exo lasers.</summary>
     public class SmallAergiaNeuron : WikiMinion
     {
         protected override int BuffType => ModContent.BuffType<AergianNeuronBuff>();

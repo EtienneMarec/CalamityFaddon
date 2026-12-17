@@ -15,7 +15,7 @@ using Terraria.ModLoader;
 
 namespace CalamityFandom.Content.Items.Weapons.Melee
 {
-    /// <summary>Wiki : Astralence.txt — épée qui tire des tranchants (200 %, Ancient Astral Blight 4 s).</summary>
+    /// <summary>Wiki: Astralence.txt — épée qui tire des tranchants (200 %, Ancient Astral Blight 4 s).</summary>
     public class Astralence : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;
@@ -43,7 +43,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
         }
     }
 
-    /// <summary>Wiki : Magnic Circularity.txt — yoyo qui attire les ennemis vers lui (Ancient Astral Blight 4 s). [choix] Non-boss à 300 px.</summary>
+    /// <summary>Wiki: Magnic Circularity.txt — yoyo qui attire les ennemis vers lui (Ancient Astral Blight 4 s). [choix] Non-boss à 300 px.</summary>
     public class MagnicCircularity : ModItem
     {
         public override void SetStaticDefaults()
@@ -75,7 +75,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
 
 namespace CalamityFandom.Content.Items.Weapons.Ranged
 {
-    /// <summary>Wiki : Decreator.txt — balles très rapides, gros dégâts et recul ; 1 % de chances qu'une balle fasse x10.</summary>
+    /// <summary>Wiki: Decreator.txt — balles très rapides, gros dégâts et recul ; 1 % de chances qu'une balle fasse x10.</summary>
     public class Decreator : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;
@@ -105,7 +105,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
         }
     }
 
-    /// <summary>Wiki : Technicate.txt — 75 % de ne pas consommer ; chaque balle fait naître 2 balles à côté d'elle toutes les 0,5 s.</summary>
+    /// <summary>Wiki: Technicate.txt — 75 % de ne pas consommer ; chaque balle fait naître 2 balles à côté d'elle toutes les 0,5 s.</summary>
     public class Technicate : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;
@@ -162,7 +162,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
     }
 
     /// <summary>
-    /// Wiki : Ifflamator.txt — lance-flammes jaune dont les flammes tournent vite autour du curseur et disparaissent à 10 blocs
+    /// Wiki: Ifflamator.txt — lance-flammes jaune dont les flammes tournent vite autour du curseur et disparaissent à 10 blocs
     /// de lui ; Ancient Astral Blight 5 s ; consomme toujours du gel. [choix] Flammes de 3 s, rayon qui grandit de 3 px par image.
     /// </summary>
     public class Ifflamator : ModItem
@@ -197,7 +197,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
 
 namespace CalamityFandom.Content.Items.Weapons.Magic
 {
-    /// <summary>Wiki : Technomagica.txt — arcs électriques rapides (Electrified 5 s). [choix] 3 arcs par utilisation vers le curseur.</summary>
+    /// <summary>Wiki: Technomagica.txt — arcs électriques rapides (Electrified 5 s). [choix] 3 arcs par utilisation vers le curseur.</summary>
     public class Technomagica : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;
@@ -232,7 +232,7 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
 
 namespace CalamityFandom.Content.Items.Tools
 {
-    /// <summary>Wiki : Reactive Pickaxe.txt — pioche 350 %, très rapide. [choix] « Reactive Flames » (debuff sans page) : non fait.</summary>
+    /// <summary>Wiki: Reactive Pickaxe.txt — pioche 350 %, très rapide. [choix] « Reactive Flames » (debuff sans page) : non fait.</summary>
     public class ReactivePickaxe : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;
@@ -256,7 +256,7 @@ namespace CalamityFandom.Content.Items.Tools
         }
     }
 
-    /// <summary>Wiki : Supreme Onyx Drill.txt — foreuse 400 %, très rapide.</summary>
+    /// <summary>Wiki: Supreme Onyx Drill.txt — foreuse 400 %, très rapide.</summary>
     public class SupremeOnyxDrill : ModItem
     {
         public override void SetStaticDefaults()

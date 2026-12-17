@@ -22,7 +22,7 @@ using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 namespace CalamityFandom.Content.NPCs.ElementalSpawns
 {
     /// <summary>
-    /// Wiki : Elemental Spawns.txt — base commune : 7 500 / 15 000 PV, 35 défense, 10 % de DR, 75 / 125 dégâts (Impact :
+    /// Wiki: Elemental Spawns.txt — base commune : 7 500 / 15 000 PV, 35 défense, 10 % de DR, 75 / 125 dégâts (Impact :
     /// 85 / 140), 1 or, insensible au recul, Confused en immunité, debuffs de contact pendant 2 s (3 s en Death).
     /// [choix] Vol : il plane à ~15 blocs du joueur sur un point qui tourne lentement autour de lui ; attaque toutes les
     /// 2 à 4 s selon la variante, seulement si le joueur est à moins de 60 blocs ; projectiles à la moitié des dégâts de
@@ -125,7 +125,7 @@ namespace CalamityFandom.Content.NPCs.ElementalSpawns
     }
 
     /// <summary>
-    /// Wiki : Elemental Spawns.txt — Primordial Ice Spawn (Cold, Water) : croix de 4 Ice Blasts (6 en Death) ; Ocean, Snow
+    /// Wiki: Elemental Spawns.txt — Primordial Ice Spawn (Cold, Water) : croix de 4 Ice Blasts (6 en Death) ; Ocean, Snow
     /// biome, Sunken Sea, Frozen Hell ; Crush Depth et Glacial State à 50 % chacun ; immunisé à Frostbite, Frostburn,
     /// Glacial State, Crush Depth, Eutrophication. [choix] Une croix toutes les 3 s, Ice Blasts droits (pas le retour à
     /// tête chercheuse de Cryogen).
@@ -154,7 +154,7 @@ namespace CalamityFandom.Content.NPCs.ElementalSpawns
     }
 
     /// <summary>
-    /// Wiki : Elemental Spawns.txt — Primordial Hell Spawn (Fire, Unholy) : tire des Brimstone Hellblasts sur le joueur ;
+    /// Wiki: Elemental Spawns.txt — Primordial Hell Spawn (Fire, Unholy) : tire des Brimstone Hellblasts sur le joueur ;
     /// The Underworld, Crimson, Corruption, Brimstone Crag ; Brimstone Flames à 100 % ; immunisé à On Fire!, Hellfire,
     /// Brimstone Flames, Vulnerability Hex, Hell Judgement. [choix] Un Hellblast toutes les 2 s (3 d'affilée en Death).
     /// </summary>
@@ -178,7 +178,7 @@ namespace CalamityFandom.Content.NPCs.ElementalSpawns
     }
 
     /// <summary>
-    /// Wiki : Elemental Spawns.txt — Primordial Wither Spawn (Poison, Dark) : 2 Plague Nuke Missiles (3 en Death) sur le
+    /// Wiki: Elemental Spawns.txt — Primordial Wither Spawn (Poison, Dark) : 2 Plague Nuke Missiles (3 en Death) sur le
     /// joueur ; Jungle, Sulphurous Sea, Abyss ; Plague et Irradiated à 50 % chacun ; immunisé à Acid Venom, Plague,
     /// Poisoned, Irradiated. [choix] Missiles = Plague Homing Missiles du Plaguebringer Goliath, toutes les 4 s, au plus 6
     /// en vol.
@@ -214,7 +214,7 @@ namespace CalamityFandom.Content.NPCs.ElementalSpawns
     }
 
     /// <summary>
-    /// Wiki : Elemental Spawns.txt — Primordial Impact Spawn (Stab, Slash) : approche agressive et charges ; Dungeon,
+    /// Wiki: Elemental Spawns.txt — Primordial Impact Spawn (Stab, Slash) : approche agressive et charges ; Dungeon,
     /// Desert (The Exosphere n'existe pas) ; 85 / 140 dégâts ; Armor Crunch à 100 % ; immunisé à Armor Crunch, Broken Armor.
     /// [choix] Poursuite rapide (14), charge à 22 toutes les 2,5 s pendant 0,6 s.
     /// </summary>
@@ -251,7 +251,7 @@ namespace CalamityFandom.Content.NPCs.ElementalSpawns
     }
 
     /// <summary>
-    /// Wiki : Elemental Spawns.txt — Primordial Light Spawn (Magic, Holy) : Holy Flames à tête chercheuse ; Hallow, Space,
+    /// Wiki: Elemental Spawns.txt — Primordial Light Spawn (Magic, Holy) : Holy Flames à tête chercheuse ; Hallow, Space,
     /// Astral Infection ; Holy Flames et Astral Infection à 50 % chacun ; immunisé à Holy Flames, Moon Burnt (Nightwither),
     /// Astral Infection, Ancient Astral Blight. [choix] 3 flammes en éventail toutes les 2,5 s (projectile HolyFire2 de
     /// Providence, qui suit le joueur).

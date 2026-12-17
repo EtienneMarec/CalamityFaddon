@@ -1,4 +1,4 @@
-// Adapté de Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
+// Adapted from Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
 // SPDX-FileCopyrightText: Azafure, LLC
 // SPDX-FileCopyrightText: 2026 Etienne Marec (adaptation)
 // SPDX-License-Identifier: LicenseRef-Calamity
@@ -13,7 +13,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Summon
 {
     /// <summary>
-    /// Wiki : Blood Clot Staff.txt — bâton retiré de Calamity après 2.0.1.005 : invoque un caillot de sang qui fonce sur
+    /// Wiki: Blood Clot Staff.txt — bâton retiré de Calamity après 2.0.1.005 : invoque un caillot de sang qui fonce sur
     /// les ennemis. Valeurs du wiki : use 29, rareté 3, vente 80 argent ; recette (Blood Sample, matériau généré) et
     /// élément par les données du wiki.
     /// </summary>

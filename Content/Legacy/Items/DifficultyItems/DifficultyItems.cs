@@ -1,4 +1,4 @@
-// Adapté de Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
+// Adapted from Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
 // SPDX-FileCopyrightText: Azafure, LLC
 // SPDX-FileCopyrightText: 2026 Etienne Marec (adaptation)
 // SPDX-License-Identifier: LicenseRef-Calamity
@@ -54,7 +54,7 @@ namespace CalamityFandom.Content.Legacy.Items.DifficultyItems
         public override void AddRecipes() => CreateRecipe().AddTile(TileID.DemonAltar).Register();
     }
 
-    /// <summary>Wiki : Revengeance.txt — active ou désactive le mode Revengeance, seulement en Expert ; dans le Starter Bag en Expert.</summary>
+    /// <summary>Wiki: Revengeance.txt — active ou désactive le mode Revengeance, seulement en Expert ; dans le Starter Bag en Expert.</summary>
     public class Revenge : DifficultyItem
     {
         public override bool CanUseItem(Player player) => Main.expertMode || CalamityWorld.revenge;
@@ -67,7 +67,7 @@ namespace CalamityFandom.Content.Legacy.Items.DifficultyItems
         }
     }
 
-    /// <summary>Wiki : Death.txt — active ou désactive le mode Death, seulement en Revengeance ; dans le Starter Bag en Expert.</summary>
+    /// <summary>Wiki: Death.txt — active ou désactive le mode Death, seulement en Revengeance ; dans le Starter Bag en Expert.</summary>
     public class Death : DifficultyItem
     {
         public override bool CanUseItem(Player player) => CalamityWorld.revenge || CalamityWorld.death;

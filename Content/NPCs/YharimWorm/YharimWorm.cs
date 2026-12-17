@@ -18,7 +18,7 @@ using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 namespace CalamityFandom.Content.NPCs.YharimWorm
 {
     /// <summary>
-    /// Wiki : Yharim Worm.txt — boss secret après le Moon Lord : un ver de 100 segments (des Yharim) qui fonce sur le joueur en
+    /// Wiki: Yharim Worm.txt — boss secret après le Moon Lord : un ver de 100 segments (des Yharim) qui fonce sur le joueur en
     /// lançant des épées ; après quelques secondes, ses segments tirent vite de petites boules de feu du Lunatic Cultist ; sa
     /// queue lance des épées au hasard ; sous 50 %, beaucoup plus rapide et vif. Invocation : un Worm mis dans la Codebreaker
     /// ou l'Altar of the Accursed. Beaucoup d'argent ; débloque Godseeker, Yharim (TODO). Taming (page) : lui donner une True

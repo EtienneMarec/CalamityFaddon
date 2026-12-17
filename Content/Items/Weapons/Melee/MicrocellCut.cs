@@ -9,7 +9,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki : Microcell Cut.txt — épée courte inventée (attribuée à l'addon inventé Tales of the Aquatic), d'après la
+    /// Wiki: Microcell Cut.txt — épée courte inventée (attribuée à l'addon inventé Tales of the Aquatic), d'après la
     /// Disease (décision du 30/10) : chaque ennemi tué libère 3 étoiles à tête chercheuse à 75 % des dégâts qui infligent
     /// Ancient Astral Blight 4 s. Shortflurry : une étoile astrale à chaque coup (données de la page Shortstrike).
     /// Valeurs du wiki : 1222 dégâts, use 4, recul 5,5, vélocité 9, rareté C4, vente 5 platine.
@@ -127,7 +127,7 @@ namespace CalamityFandom.Content.Rarities
 namespace CalamityFandom.Content.Buffs
 {
     /// <summary>
-    /// Wiki : Ancient Astral Blight.txt — debuff : pas de régénération ; ennemi -52 PV/s et -12 défense ; joueur
+    /// Wiki: Ancient Astral Blight.txt — debuff : pas de régénération ; ennemi -52 PV/s et -12 défense ; joueur
     /// -14 PV/s et -12 défense ; particules jaunes et violettes. [choix] Infligé pour l'instant par la Microcell Cut ;
     /// Astrum Deus et ses armes (page) restent à faire.
     /// </summary>

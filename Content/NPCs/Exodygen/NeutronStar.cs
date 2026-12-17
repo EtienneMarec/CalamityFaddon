@@ -14,7 +14,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.NPCs.Exodygen
 {
     /// <summary>
-    /// Wiki : Neutron Star.txt — arme sans classe lâchée par Exodygen ; clic droit : change d'attaque parmi 5. 1 : orbe qui file,
+    /// Wiki: Neutron Star.txt — arme sans classe lâchée par Exodygen ; clic droit : change d'attaque parmi 5. 1 : orbe qui file,
     /// ralentit puis explose très fort (pas de nouvel orbe tant que l'orbe ou l'explosion est là). 2 : rayon comme le Last
     /// Prism, chargé en 0,5 s, traverse les blocs, tourne lentement ; ce qu'il touche fait naître des Exo Slashes. 3 : orbe
     /// boomerang qui traverse ; chaque ennemi touché lâche de petits orbes qui s'écartent puis reviennent au joueur. 4 : comme

@@ -5,7 +5,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Accessories
 {
     /// <summary>
-    /// Wiki : Icicle Ring.txt — la vie baisse de 15 PV/s jusqu'au tiers de la vie maximale (arrondi au-dessus) ; en échange,
+    /// Wiki: Icicle Ring.txt — la vie baisse de 15 PV/s jusqu'au tiers de la vie maximale (arrondi au-dessus) ; en échange,
     /// les sorts ne coûtent plus de mana et la magie fait 50 % de dégâts en plus. Lâché à 1 % par les Frost Imps.
     /// TODO : Frost Imp (ennemi inventé, pas encore créé) : l'anneau n'a pas encore de source.
     /// </summary>

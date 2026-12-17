@@ -14,64 +14,64 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Common.Legacy
 {
     /// <summary>
-    /// Armes que Calamity a refaites après 2.0.1.005 : en Full Fandom, elles retrouvent le fonctionnement de 2.0.1.005 que
-    /// décrit leur page (règle du Galileo Gladius, validée le 28/10 ; liste dans docs/DIFF_FANDOM.md) ; Calamity++ garde
-    /// l'arme actuelle. Stats : WikiStats (valeurs de la page, {{mode}}). Projectiles portés dans
-    /// Content/Legacy/Projectiles/Ranged/LegacyRefonteProjectiles1204.cs et LegacyFlames1204.cs. Infobulle de la page en Full Fandom.
-    /// Lot du 04/12 (133) :
-    /// - Wiki : Magna Cannon.txt — arme magique (12 de mana) : trois charges bleues superposées, qui grossissent, un ennemi.
-    /// - Wiki : Speed Blaster.txt — rafales de six balles de peinture (Paintball Gun), sans munitions.
-    /// - Wiki : Overloaded Blaster.txt — cinq boulettes de slime en éventail, un rebond, Slimed 3 s ; 33 % de gel économisé.
-    /// - Wiki : Meowthrower.txt — flammes bleues (Frostburn) et roses (On Fire!) qui traversent et miaulent ; 50 % de gel
-    ///   économisé (85 % dans le code de 2.0.1.005 : valeur de la page).
-    /// - Wiki : Barinade.txt — une flèche ; les flèches en bois deviennent des flèches électriques qui explosent.
-    /// Lot du 04/12 (134), lance-flammes (flammes dans LegacyFlames1204.cs) :
-    /// - Wiki : Aurora Blazer.txt — une flamme astrale qui trace une étoile (5 à 11 branches), Astral Infection 5 s ; 60 % de
-    ///   gel économisé.
-    /// - Wiki : Cleansing Blaze.txt — deux ou trois flammes cosmilite, God Slayer Inferno 4 s ; 90 % de gel économisé.
-    /// - Wiki : Shadethrower.txt — flamme d'ombre qui traverse tout, courte portée ; 66 % de gel économisé.
-    /// - Wiki : Spark Spreader.txt — flamme orange qui traverse trois ennemis, On Fire! 1 à 3 s ; 70 % de gel économisé.
-    /// Lot du 04/12 (136), armes à feu (projectiles dans LegacyGunProjectiles1204.cs) :
-    /// - Wiki : Leviatitan.txt — les balles de mousquet deviennent des jets d'eau, un sur quatre empoisonné (Poisoned et Venom
-    ///   5 s, 150 % des dégâts) ; plus de clic droit ni d'aberrations.
-    /// - Wiki : Sulphuric Acid Cannon.txt — boule acide sans munitions qui traverse les blocs, se dirige vers les ennemis et
-    ///   s'y colle deux secondes (lance-roquettes chez Calamity).
-    /// - Wiki : Fetid Emesis.txt — mitrailleuse (plus de projectile tenu) : une chance sur huit d'un morceau pourri collant
-    ///   (Sulphuric Poisoning 1 s) à la place de la balle ; 40 % de munitions économisées.
-    /// - Wiki : Seadragon.txt — un tir sur deux est un jet d'eau (Wet 4 s) qui ne consomme rien, une roquette à tête
-    ///   chercheuse tous les 18 tirs (500 % des dégâts) qui éclate en éclats de feu (On Fire! 3 à 6 s).
-    /// - Wiki : Firestorm Cannon.txt — un ou deux fusées éclairantes perçantes (3 ennemis) ; clic droit : gerbe de quatre ou
-    ///   cinq fusées à 140 % des dégâts, trois fois plus lente ; 70 % de fusées économisées.
-    /// Lot du 04/12 (137) :
-    /// - Wiki : Animosity.txt — clic gauche lent (35) : balle à haute vélocité à 580 % des dégâts ; clic droit : rafale de
-    ///   trois balles (12, 4 par balle) ; 50 % de munitions économisées.
-    /// - Wiki : Svantechnical.txt — flot de balles (douze par usage) et gerbe de deux ou trois balles qui part du curseur ;
-    ///   clic droit : lunette (zoom) ; 70 % de munitions économisées.
-    /// - Wiki : Pearl God.txt — balle à onde de choc qui vole de la vie, avec des balles de plus en éventail qui s'élargit
-    ///   à chaque tir ; le septième tir : trois grosses ondes de choc à 200 % des dégâts.
-    /// Lot du 05/12 (138) :
-    /// - Wiki : Polaris Parrotfish.txt — lasers sans munitions ; chaque ennemi touché donne le Polaris Boost
-    ///   (Content/Legacy/Buffs/StatBuffs/PolarisBoost.cs) ; 10 coups de suite : lasers plus forts (125 %) qui se divisent,
-    ///   20 : lasers à tête chercheuse qui explosent ; tout se perd si le joueur est touché ou change d'objet.
-    /// - Wiki : Nullification Pistol.txt — balle nulle sans munitions qui change au hasard une caractéristique de l'ennemi.
-    /// - Wiki : Dragon_s Breath.txt (141) — fusil à balles (lance-flammes à gel tenu chez Calamity) : clic gauche, rafale de
-    ///   deux tirs de six balles (normales, puis Dragon's Breath qui explosent, serrées) ; clic droit, tir automatique qui
-    ///   mêle trois de chaque, 80 % des dégâts ; éventails sans hasard ; 66 % de munitions économisées.
-    /// Lot du 05/12 (142) :
-    /// - Wiki : Hellborn.txt — trois balles (les balles de mousquet deviennent explosives) ; le canon blesse au contact :
-    ///   grosse explosion, On Fire! 6 s, puis dégâts, cadence et recul augmentés pendant 10 s, en baisse progressive.
-    /// - Wiki : Flak Toxicannon.txt — obus d'acide sans munitions, seulement vers le haut (cône de 45°) ; ils éclatent au
-    ///   sommet de leur course, parfois en gouttes à tête chercheuse.
-    /// Lot du 05/12 (143) :
-    /// - Wiki : Flak Kraken.txt — sans munitions : canon tenu tant qu'on maintient le tir et réticule jaune au curseur qui
-    ///   blesse tout ce qu'il touche, de plus en plus gros et fort (lance-obus à roquettes chez Calamity).
-    /// Lot du 06/12 (182) (projectiles dans LegacyStarmada1206.cs) :
-    /// - Wiki : Starmada.txt — canon tenu tant qu'on maintient le tir : salves de cinq étoiles au hasard (Plasma Blast,
-    ///   Astral Star, Galactica Comet, Fallen Star, étoile de la Starfury), de plus en plus rapides (fusil à pompe tenu à
-    ///   deux tirs chez Calamity).
-    /// Lot du 06/12 (183) (projectiles dans LegacyPhotoviscerator1206.cs) :
-    /// - Wiki : Photoviscerator.txt — lance-flammes : flammes Exo et bombes de lumière qui tournent au curseur puis éclatent
-    ///   en étincelles chercheuses ; clic droit : grappe de fusées qui se colle aux ennemis (rayon tenu chez Calamity).
+    /// Weapons that Calamity remade after 2.0.1.005: in Full Fandom, they get back the behavior of 2.0.1.005 that
+    /// their page describes (Galileo Gladius rule, validated on 28/10; list in docs/DIFF_FANDOM.md); Calamity++ keeps
+    /// the current weapon. Stats: WikiStats (page values, {{mode}}). Projectiles ported in
+    /// Content/Legacy/Projectiles/Ranged/LegacyRefonteProjectiles1204.cs and LegacyFlames1204.cs. Page tooltip in Full Fandom.
+    /// Batch of 04/12 (133):
+    /// - Wiki: Magna Cannon.txt — magic weapon (12 mana): three stacked blue charges that grow, one enemy.
+    /// - Wiki: Speed Blaster.txt — bursts of six paint balls (Paintball Gun), without ammo.
+    /// - Wiki: Overloaded Blaster.txt — five slime pellets in a fan, one bounce, Slimed 3 s; 33% gel saved.
+    /// - Wiki: Meowthrower.txt — blue (Frostburn) and pink (On Fire!) flames that pierce and meow; 50% gel
+    ///   saved (85% in the code of 2.0.1.005: page value).
+    /// - Wiki: Barinade.txt — one arrow; wooden arrows become electric arrows that explode.
+    /// Batch of 04/12 (134), flamethrowers (flames in LegacyFlames1204.cs):
+    /// - Wiki: Aurora Blazer.txt — an astral flame that draws a star (5 to 11 points), Astral Infection 5 s; 60%
+    ///   gel saved.
+    /// - Wiki: Cleansing Blaze.txt — two or three cosmilite flames, God Slayer Inferno 4 s; 90% gel saved.
+    /// - Wiki: Shadethrower.txt — shadow flame that pierces everything, short range; 66% gel saved.
+    /// - Wiki: Spark Spreader.txt — orange flame that pierces three enemies, On Fire! 1 to 3 s; 70% gel saved.
+    /// Batch of 04/12 (136), guns (projectiles in LegacyGunProjectiles1204.cs):
+    /// - Wiki: Leviatitan.txt — musket balls become water jets, one in four poisoned (Poisoned and Venom
+    ///   5 s, 150% damage); no more right click nor aberrations.
+    /// - Wiki: Sulphuric Acid Cannon.txt — acid ball without ammo that goes through blocks, homes in on enemies and
+    ///   sticks to them for two seconds (rocket launcher in Calamity).
+    /// - Wiki: Fetid Emesis.txt — machine gun (no more held projectile): one chance in eight of a sticky rotten chunk
+    ///   (Sulphuric Poisoning 1 s) instead of the bullet; 40% ammo saved.
+    /// - Wiki: Seadragon.txt — every other shot is a water jet (Wet 4 s) that consumes nothing, a homing
+    ///   rocket every 18 shots (500% damage) that bursts into fire shards (On Fire! 3 to 6 s).
+    /// - Wiki: Firestorm Cannon.txt — one or two piercing flares (3 enemies); right click: spread of four or
+    ///   five flares at 140% damage, three times slower; 70% flares saved.
+    /// Batch of 04/12 (137):
+    /// - Wiki: Animosity.txt — slow left click (35): high velocity bullet at 580% damage; right click: burst of
+    ///   three bullets (12, 4 per bullet); 50% ammo saved.
+    /// - Wiki: Svantechnical.txt — stream of bullets (twelve per use) and a spread of two or three bullets from the cursor;
+    ///   right click: scope (zoom); 70% ammo saved.
+    /// - Wiki: Pearl God.txt — shockwave bullet that steals life, with extra bullets in a fan that widens
+    ///   with each shot; the seventh shot: three big shockwaves at 200% damage.
+    /// Batch of 05/12 (138):
+    /// - Wiki: Polaris Parrotfish.txt — lasers without ammo; each enemy hit gives the Polaris Boost
+    ///   (Content/Legacy/Buffs/StatBuffs/PolarisBoost.cs); 10 hits in a row: stronger lasers (125%) that split,
+    ///   20: homing lasers that explode; everything is lost if the player is hit or switches items.
+    /// - Wiki: Nullification Pistol.txt — null bullet without ammo that randomly changes one of the enemy's stats.
+    /// - Wiki: Dragon_s Breath.txt (141) — bullet rifle (held gel flamethrower in Calamity): left click, burst of
+    ///   two shots of six bullets (normal, then exploding Dragon's Breath, tight); right click, automatic fire that
+    ///   mixes three of each, 80% damage; spreads without randomness; 66% ammo saved.
+    /// Batch of 05/12 (142):
+    /// - Wiki: Hellborn.txt — three bullets (musket balls become explosive); the barrel hurts on contact:
+    ///   big explosion, On Fire! 6 s, then damage, fire rate and knockback increased for 10 s, gradually decreasing.
+    /// - Wiki: Flak Toxicannon.txt — acid shells without ammo, upwards only (45° cone); they burst at the
+    ///   top of their course, sometimes into homing drops.
+    /// Batch of 05/12 (143):
+    /// - Wiki: Flak Kraken.txt — without ammo: held cannon while firing is held, and a yellow reticle at the cursor that
+    ///   hurts everything it touches, bigger and stronger over time (rocket flak launcher in Calamity).
+    /// Batch of 06/12 (182) (projectiles in LegacyStarmada1206.cs):
+    /// - Wiki: Starmada.txt — held cannon while firing is held: salvos of five random stars (Plasma Blast,
+    ///   Astral Star, Galactica Comet, Fallen Star, Starfury star), faster and faster (held shotgun with
+    ///   two shots in Calamity).
+    /// Batch of 06/12 (183) (projectiles in LegacyPhotoviscerator1206.cs):
+    /// - Wiki: Photoviscerator.txt — flamethrower: Exo flames and light bombs that spin at the cursor then burst
+    ///   into homing sparks; right click: cluster of flares that sticks to enemies (held beam in Calamity).
     /// </summary>
     public class FullFandomRefontes : GlobalItem
     {
@@ -90,12 +90,12 @@ namespace CalamityFandom.Common.Legacy
                 || entity.type == ModContent.ItemType<FlakKraken>() || entity.type == ModContent.ItemType<Starmada>()
                 || entity.type == ModContent.ItemType<Photoviscerator>());
 
-        /// <summary>Armes à projectile tenu chez Calamity qui redeviennent des armes à tir direct (munitions consommées à la main).</summary>
+        /// <summary>Held-projectile weapons in Calamity that become direct-fire weapons again (ammo consumed by hand).</summary>
         private static bool WasHoldout(int type) => type == ModContent.ItemType<FetidEmesis>() || type == ModContent.ItemType<Seadragon>()
             || type == ModContent.ItemType<FirestormCannon>() || type == ModContent.ItemType<DragonsBreath>()
             || type == ModContent.ItemType<Hellborn>() || type == ModContent.ItemType<FlakToxicannon>();
 
-        /// <summary>Tirs par usage en 2.0.1.005 (useTime = useAnimation / tirs), quel que soit le temps d'utilisation de la page.</summary>
+        /// <summary>Shots per use in 2.0.1.005 (useTime = useAnimation / shots), whatever the page's use time.</summary>
         private static int ShotsPerUse(int type)
         {
             if (type == ModContent.ItemType<SpeedBlaster>())
@@ -113,7 +113,7 @@ namespace CalamityFandom.Common.Legacy
             return 0;
         }
 
-        /// <summary>Gel économisé selon la page (0 : rien de changé).</summary>
+        /// <summary>Gel saved according to the page (0: nothing changed).</summary>
         private static float AmmoSaved(int type)
         {
             if (type == ModContent.ItemType<Meowthrower>())
@@ -137,7 +137,7 @@ namespace CalamityFandom.Common.Legacy
         {
             if (item.type == ModContent.ItemType<MagnaCannon>())
             {
-                // Arme chargée à distance chez Calamity (projectile tenu) : redevient le canon magique de la page
+                // Ranged charge weapon in Calamity (held projectile): becomes the page's magic cannon again
                 item.DamageType = DamageClass.Magic;
                 item.mana = 12;
                 item.useStyle = ItemUseStyleID.Shoot;
@@ -146,7 +146,7 @@ namespace CalamityFandom.Common.Legacy
                 item.UseSound = SoundID.Item117;
                 item.autoReuse = true;
                 item.shootSpeed = 12f;
-                // Calamity n'autorise l'usage que sans Item.shoot en vol : le vrai tir part de Shoot
+                // Calamity only allows use with no Item.shoot in flight: the real shot comes from Shoot
                 item.shoot = ModContent.ProjectileType<LegacyShootProxy>();
             }
             else if (item.type == ModContent.ItemType<SpeedBlaster>())
@@ -212,7 +212,7 @@ namespace CalamityFandom.Common.Legacy
             }
             else if (item.type == ModContent.ItemType<FlakKraken>())
             {
-                // Toujours une arme tenue (canon de 2.0.1.005), sans les roquettes de Calamity
+                // Still a held weapon (cannon of 2.0.1.005), without Calamity's rockets
                 item.shoot = ModContent.ProjectileType<LegacyFlakKrakenGun>();
                 item.useAmmo = AmmoID.None;
                 item.UseSound = CalamityMod.Sounds.CommonCalamitySounds.LaserCannonSound;
@@ -222,7 +222,7 @@ namespace CalamityFandom.Common.Legacy
             }
             else if (item.type == ModContent.ItemType<Photoviscerator>())
             {
-                // Lance-flammes de 2.0.1.005 (temps fixes posés dans CanUseItem)
+                // Flamethrower of 2.0.1.005 (fixed times set in CanUseItem)
                 item.shoot = ModContent.ProjectileType<LegacyExoFire>();
                 item.useTime = PhotoLeftUseTime;
                 item.useAnimation = PhotoLeftUseAnimation;
@@ -234,7 +234,7 @@ namespace CalamityFandom.Common.Legacy
             }
             else if (item.type == ModContent.ItemType<Starmada>())
             {
-                // Canon tenu de 2.0.1.005 (il tire lui-même ; sons compris)
+                // Held cannon of 2.0.1.005 (it fires by itself; sounds included)
                 item.shoot = ModContent.ProjectileType<LegacyStarmadaGun>();
                 item.useTime = item.useAnimation = 27;
                 item.reuseDelay = 0;
@@ -245,22 +245,22 @@ namespace CalamityFandom.Common.Legacy
             }
             else if (WasHoldout(item.type))
             {
-                // Calamity n'autorise l'usage que sans Item.shoot en vol et ne consomme des munitions que s'il y en a un :
-                // tir mandataire jamais créé, munitions consommées dans Shoot
+                // Calamity only allows use with no Item.shoot in flight and only consumes ammo if there is one:
+                // proxy shot never created, ammo consumed in Shoot
                 item.shoot = ModContent.ProjectileType<LegacyShootProxy>();
                 item.channel = false;
                 item.noUseGraphic = false;
                 item.UseSound = SoundID.Item11;
                 if (item.type == ModContent.ItemType<DragonsBreath>())
                 {
-                    // Le son part de Shoot ; balles au lieu du gel de Calamity
+                    // The sound comes from Shoot; bullets instead of Calamity's gel
                     item.UseSound = null;
                     item.useAmmo = AmmoID.Bullet;
                     item.reuseDelay = DragonsBreathPause;
                 }
                 else if (item.type == ModContent.ItemType<Hellborn>())
                 {
-                    // Balles ; le canon frappe au contact (zone : CanHitNPC)
+                    // Bullets; the barrel strikes on contact (area: CanHitNPC)
                     item.useAmmo = AmmoID.Bullet;
                     item.noMelee = false;
                 }
@@ -272,12 +272,12 @@ namespace CalamityFandom.Common.Legacy
             }
         }
 
-        // Photoviscerator de 2.0.1.005 : temps fixes (aucun modificateur ne change la cadence, notes de la page)
+        // Photoviscerator of 2.0.1.005: fixed times (no modifier changes the fire rate, page notes)
         private const int PhotoLeftUseTime = 2;
         private const int PhotoLeftUseAnimation = 10;
         private const int PhotoRightUseTime = 27;
 
-        // Dragon's Breath de 2.0.1.005
+        // Dragon's Breath of 2.0.1.005
         private const int DragonsBreathPause = 15;
         private const int DragonsBreathPellets = 6;
         private const float DragonsBreathSpread = 0.018f;
@@ -295,7 +295,7 @@ namespace CalamityFandom.Common.Legacy
             return null;
         }
 
-        // Clic droit du Firestorm Cannon : gerbe de fusées, trois fois plus lente
+        // Firestorm Cannon's right click: spread of flares, three times slower
         public override bool AltFunctionUse(Item item, Player player) =>
             item.type == ModContent.ItemType<FirestormCannon>() || item.type == ModContent.ItemType<DragonsBreath>()
             || item.type == ModContent.ItemType<Photoviscerator>();
@@ -304,14 +304,14 @@ namespace CalamityFandom.Common.Legacy
         {
             if (item.type == ModContent.ItemType<FirestormCannon>() && player.altFunctionUse == 2)
                 return 1f / 3f;
-            // Animosity : Calamity ralentit de moitié son clic droit, les temps de 2.0.1.005 sont posés dans CanUseItem
+            // Animosity: Calamity halves the speed of its right click, the times of 2.0.1.005 are set in CanUseItem
             if (item.type == ModContent.ItemType<Animosity>() && player.altFunctionUse == 2)
                 return 2f;
-            // Dragon's Breath : tir automatique un peu plus lent
+            // Dragon's Breath: automatic fire slightly slower
             if (item.type == ModContent.ItemType<DragonsBreath>() && player.altFunctionUse == 2)
                 return 0.8f;
-            // Polaris Parrotfish : Calamity tire plus vite près des ennemis ; pas en 2.0.1.005
-            // Nullification Pistol : vitesse selon le mode de tir de Calamity ; pas en 2.0.1.005
+            // Polaris Parrotfish: Calamity fires faster near enemies; not in 2.0.1.005
+            // Nullification Pistol: speed depending on Calamity's fire mode; not in 2.0.1.005
             if ((item.type == ModContent.ItemType<PolarisParrotfish>() || item.type == ModContent.ItemType<NullificationPistol>()) && item.ModItem is not null)
             {
                 float calamity = item.ModItem.UseSpeedMultiplier(player);
@@ -322,7 +322,7 @@ namespace CalamityFandom.Common.Legacy
 
         public override float UseTimeMultiplier(Item item, Player player)
         {
-            // Hellborn : jusqu'à deux fois plus rapide après une explosion, en baisse sur 10 s
+            // Hellborn: up to twice as fast after an explosion, decreasing over 10 s
             if (item.type == ModContent.ItemType<Hellborn>())
                 return 1f - 0.5f * HellbornBoost(player);
             int shots = ShotsPerUse(item.type);
@@ -331,7 +331,7 @@ namespace CalamityFandom.Common.Legacy
 
         public override bool CanUseItem(Item item, Player player)
         {
-            // Pas de clic droit (ruée du Speed Blaster de Calamity) ; Calamity remet son son à chaque usage
+            // No right click (Calamity's Speed Blaster dash); Calamity resets its sound on each use
             if (item.type == ModContent.ItemType<SpeedBlaster>())
                 item.UseSound = null;
             else if (item.type == ModContent.ItemType<Leviatitan>())
@@ -350,13 +350,13 @@ namespace CalamityFandom.Common.Legacy
             }
             else if (item.type == ModContent.ItemType<DragonsBreath>())
             {
-                // Clic droit : tir automatique sans pause entre les rafales
+                // Right click: automatic fire without a pause between bursts
                 item.reuseDelay = player.altFunctionUse == 2 ? 0 : DragonsBreathPause;
                 return true;
             }
             else if (item.type == ModContent.ItemType<Animosity>())
             {
-                // Temps fixes de 2.0.1.005 (notes de la page) : rafale de trois balles ou tir de précision
+                // Fixed times of 2.0.1.005 (page notes): burst of three bullets or precision shot
                 bool burst = player.altFunctionUse == 2;
                 item.useTime = burst ? 4 : 35;
                 item.useAnimation = burst ? 12 : 35;
@@ -384,12 +384,12 @@ namespace CalamityFandom.Common.Legacy
 
         public override void HoldItem(Item item, Player player)
         {
-            // Hellborn : pas de compteur de tirs de Calamity
+            // Hellborn: no Calamity shot counter
             if (item.type == ModContent.ItemType<Hellborn>())
                 player.Calamity().cooldowns.Remove(CalamityMod.Cooldowns.HellbornShots.ID);
         }
 
-        // Hellborn : le canon ne frappe que le long de son tracé (2.0.1.005)
+        // Hellborn: the barrel only strikes along its path (2.0.1.005)
         public override bool? CanHitNPC(Item item, Player player, NPC target)
         {
             if (item.type != ModContent.ItemType<Hellborn>())
@@ -404,7 +404,7 @@ namespace CalamityFandom.Common.Legacy
             if (item.type != ModContent.ItemType<Hellborn>())
                 return;
             player.GetModPlayer<FullFandomRefontesPlayer>().HellbornBoost = 600;
-            // [choix] 2.0.1.005 : coup ×5 plus un coup supplémentaire des dégâts de l'arme, ici un seul coup ×6
+            // [choix] 2.0.1.005: hit ×5 plus an extra hit of the weapon's damage, here a single hit ×6
             modifiers.SourceDamage *= 6f;
             HellbornExplosion(target);
         }
@@ -428,7 +428,7 @@ namespace CalamityFandom.Common.Legacy
                 dust.velocity.Y -= 6f;
                 dust.velocity *= 3f;
                 dust.velocity += drift * Main.rand.NextFloat();
-                // 2.0.1.005 retouchait la même poussière au lieu de la seconde
+                // 2.0.1.005 modified the same dust again instead of the second one
                 Dust.NewDust(target.position, target.width, target.height, 174, 0f, 0f, 100, default, 1.6f);
                 dust.position = Inside();
                 dust.velocity.Y -= 6f;
@@ -450,11 +450,11 @@ namespace CalamityFandom.Common.Legacy
 
         public override bool CanConsumeAmmo(Item weapon, Item ammo, Player player)
         {
-            // Munitions consommées à la main dans Shoot (Calamity économise plus que la page)
+            // Ammo consumed by hand in Shoot (Calamity saves more than the page)
             if (weapon.type == ModContent.ItemType<Svantechnical>())
                 return false;
             if (weapon.type == ModContent.ItemType<OverloadedBlaster>())
-                return Main.rand.NextFloat() < 0.67f / (1f - OverloadedBlaster.AmmoSavedPercent / 100f); // + les 25 % de Calamity = 33 %
+                return Main.rand.NextFloat() < 0.67f / (1f - OverloadedBlaster.AmmoSavedPercent / 100f); // + Calamity's 25% = 33%
             float saved = AmmoSaved(weapon.type);
             return saved <= 0f || Main.rand.NextFloat() >= saved;
         }
@@ -468,7 +468,7 @@ namespace CalamityFandom.Common.Legacy
             }
             else if (item.type == ModContent.ItemType<SpeedBlaster>())
             {
-                // [technique] 2.0.1.005 lançait la balle avec l'écart au curseur non normalisé : vitesse de l'arme ici
+                // [technique] 2.0.1.005 fired the bullet with the non-normalized offset to the cursor: weapon speed here
                 Vector2 v = velocity + new Vector2(Main.rand.Next(-1, 2), Main.rand.Next(-1, 2)) * 0.5f;
                 Projectile.NewProjectile(source, position.X, position.Y - player.gravDir * 4f, v.X, v.Y, ProjectileID.PainterPaintball, damage, knockback, player.whoAmI, 0f, Main.rand.Next(12) / 6f);
             }
@@ -486,13 +486,13 @@ namespace CalamityFandom.Common.Legacy
                 for (int i = 0; i < count; i++)
                 {
                     Vector2 v = velocity + new Vector2(Main.rand.Next(-15, 16), Main.rand.Next(-15, 16)) * 0.05f;
-                    // 2.0.1.005 : une chance sur trois d'une flamme rose (MeowFire2), bleue sinon
+                    // 2.0.1.005: one chance in three of a pink flame (MeowFire2), blue otherwise
                     Projectile.NewProjectile(source, position, v, ModContent.ProjectileType<LegacyMeowFire>(), damage, knockback, player.whoAmI, 0f, Main.rand.NextBool(3) ? 1f : 0f);
                 }
             }
             else if (item.type == ModContent.ItemType<AuroraBlazer>())
             {
-                // Nombre de branches de l'étoile : 4 à 10, rendu impair par la flamme
+                // Number of points of the star: 4 to 10, made odd by the flame
                 Vector2 v = velocity + new Vector2(Main.rand.NextFloat(-15f, 15f), Main.rand.NextFloat(-15f, 15f)) * 0.05f;
                 Projectile.NewProjectile(source, position, v, item.shoot, damage, knockback, player.whoAmI, Main.rand.Next(4, 11));
             }
@@ -517,7 +517,7 @@ namespace CalamityFandom.Common.Legacy
                 Vector2 v = velocity + new Vector2(Main.rand.Next(-10, 11), Main.rand.Next(-10, 11)) * 0.05f;
                 if (type == ProjectileID.Bullet)
                 {
-                    // Page : une chance sur quatre d'un jet empoisonné (une sur trois dans le vieux code)
+                    // Page: one chance in four of a poisoned jet (one in three in the old code)
                     if (Main.rand.NextBool(4))
                         Projectile.NewProjectile(source, position, v, ModContent.ProjectileType<LegacyAquaBlastToxic>(), (int)(damage * 1.5), knockback, player.whoAmI);
                     else
@@ -542,7 +542,7 @@ namespace CalamityFandom.Common.Legacy
                     }
                     if (player.Calamity().soundCooldown <= 0)
                     {
-                        // Vomissement du Mur de chair
+                        // Wall of Flesh vomit
                         Terraria.Audio.SoundEngine.PlaySound(SoundID.NPCDeath13 with { Volume = SoundID.NPCDeath13.Volume * 0.5f }, position);
                         player.Calamity().soundCooldown = 120;
                     }
@@ -556,7 +556,7 @@ namespace CalamityFandom.Common.Legacy
                 Vector2 v = velocity + new Vector2(Main.rand.Next(-10, 11), Main.rand.Next(-10, 11)) * 0.05f;
                 if (state.SeadragonShot > 17)
                 {
-                    // 18e tir : roquette, sans munition
+                    // 18th shot: rocket, without ammo
                     state.SeadragonShot = 1;
                     Projectile.NewProjectile(source, position, v, ModContent.ProjectileType<LegacySeaDragonRocket>(), damage * 5, knockback, player.whoAmI);
                 }
@@ -575,7 +575,7 @@ namespace CalamityFandom.Common.Legacy
             else if (item.type == ModContent.ItemType<FirestormCannon>())
             {
                 ConsumeAmmo(player, item, 0.7f);
-                // Calamity remplace le type par son projectile tenu : la fusée vient de la munition
+                // Calamity replaces the type with its held projectile: the flare comes from the ammo
                 int flare = player.ChooseAmmo(item)?.shoot ?? ProjectileID.Flare;
                 if (flare <= ProjectileID.None || flare == ModContent.ProjectileType<LegacyShootProxy>())
                     flare = ProjectileID.Flare;
@@ -604,10 +604,10 @@ namespace CalamityFandom.Common.Legacy
             else if (item.type == ModContent.ItemType<Svantechnical>())
             {
                 ConsumeAmmo(player, item, 0.7f);
-                // [technique] 2.0.1.005 lançait la balle du flot avec l'écart au curseur non normalisé : vitesse de l'arme ici
+                // [technique] 2.0.1.005 fired the stream's bullet with the non-normalized offset to the cursor: weapon speed here
                 Vector2 v = velocity + new Vector2(Main.rand.Next(-1, 2), Main.rand.Next(-1, 2)) * 0.5f;
                 Projectile.NewProjectile(source, position.X, position.Y - player.gravDir * 4f, v.X, v.Y, type, damage, knockback, player.whoAmI, 0f, Main.rand.Next(12) / 6f);
-                // Gerbe qui part du curseur, s'il est en vue
+                // Spread from the cursor, if it is in sight
                 Vector2 from = Collision.CanHitLine(player.Center, 0, 0, Main.MouseWorld, 0, 0) ? Main.MouseWorld : player.RotatedRelativePoint(player.MountedCenter, true);
                 int count = Main.rand.Next(2, 4);
                 for (int i = 0; i < count; i++)
@@ -622,7 +622,7 @@ namespace CalamityFandom.Common.Legacy
                 int shockblast = ModContent.ProjectileType<LegacyShockblastRound>();
                 if (state.PearlGodSpread > 6)
                 {
-                    // Septième tir : trois grosses ondes de choc
+                    // Seventh shot: three big shockwaves
                     state.PearlGodSpread = 1;
                     for (int i = 0; i < 3; i++)
                         Projectile.NewProjectileDirect(source, position, velocity, shockblast, damage * 2, knockback * 2f, player.whoAmI, 0f, 10f).extraUpdates += 9;
@@ -673,7 +673,7 @@ namespace CalamityFandom.Common.Legacy
             {
                 if (player.altFunctionUse == 2)
                 {
-                    // Grappe de fusées (17 de vitesse), un peu devant le canon
+                    // Cluster of flares (speed 17), a little in front of the barrel
                     Vector2 start = position + velocity.SafeNormalize(Vector2.UnitX) * 80f;
                     Projectile.NewProjectile(source, start, velocity.SafeNormalize(Vector2.UnitX) * 17f, ModContent.ProjectileType<LegacyExoFlareCluster>(), damage, knockback, player.whoAmI);
                 }
@@ -681,8 +681,8 @@ namespace CalamityFandom.Common.Legacy
                 {
                     for (int i = 0; i < 2; i++)
                         Projectile.NewProjectile(source, position, velocity, ModContent.ProjectileType<LegacyExoFire>(), damage, knockback, player.whoAmI);
-                    // [choix] Deux bombes de lumière une fois sur huit par tir (page : 12,5 % ; le vieux code : au dernier tir de
-                    // chaque utilisation, une fois sur cinq)
+                    // [choix] Two light bombs one time in eight per shot (page: 12.5%; the old code: on the last shot of
+                    // each use, one time in five)
                     if (Main.rand.NextBool(8))
                     {
                         for (int i = 0; i < 2; i++)
@@ -698,7 +698,7 @@ namespace CalamityFandom.Common.Legacy
             }
             else if (item.type == ModContent.ItemType<FlakToxicannon>())
             {
-                // Seulement dans un cône de 45° au-dessus du joueur
+                // Only within a 45° cone above the player
                 float angle = velocity.ToRotation() + MathHelper.PiOver2;
                 if (angle > -MathHelper.PiOver4 && angle < MathHelper.PiOver4)
                     Projectile.NewProjectile(source, position, velocity, ModContent.ProjectileType<LegacyToxicannonShot>(), damage, knockback, player.whoAmI);
@@ -716,7 +716,7 @@ namespace CalamityFandom.Common.Legacy
             bool blast = false;
             if (player.altFunctionUse == 2)
             {
-                // Tir automatique : trois balles et trois Dragon's Breath mêlées au hasard, éventail plus large
+                // Automatic fire: three bullets and three Dragon's Breath mixed at random, wider spread
                 damage = (int)(damage * 0.8f);
                 for (int i = 0; i < bullets.Length; i++)
                     bullets[i] = type;
@@ -733,13 +733,13 @@ namespace CalamityFandom.Common.Legacy
             }
             else if (player.itemAnimation >= player.itemAnimationMax - 1)
             {
-                // Premier tir de la rafale : six balles
+                // First shot of the burst: six bullets
                 for (int i = 0; i < bullets.Length; i++)
                     bullets[i] = type;
             }
             else
             {
-                // Second tir : six Dragon's Breath, éventail serré, souffle de fumée
+                // Second shot: six Dragon's Breath, tight spread, puff of smoke
                 SoundEngine.PlaySound(SoundID.Item74, position);
                 for (int i = 0; i < bullets.Length; i++)
                     bullets[i] = round;
@@ -774,8 +774,8 @@ namespace CalamityFandom.Common.Legacy
         }
 
         /// <summary>
-        /// [technique] Munition consommée à la main pour les anciennes armes à projectile tenu (leur CanConsumeAmmo ne
-        /// consomme qu'avec ce projectile en vol) : part économisée de la page, puis les réductions de Terraria.
+        /// [technique] Ammo consumed by hand for the former held-projectile weapons (their CanConsumeAmmo only
+        /// consumes with that projectile in flight): share saved from the page, then Terraria's reductions.
         /// </summary>
         private static void ConsumeAmmo(Player player, Item weapon, float saved)
         {
@@ -791,7 +791,7 @@ namespace CalamityFandom.Common.Legacy
                 ammo.TurnToAir();
         }
 
-        // Infobulle de la page à la place de celle de Calamity
+        // Page tooltip instead of Calamity's
         public override void ModifyTooltips(Item item, List<TooltipLine> tooltips)
         {
             string key = "Mods.CalamityFandom.FullFandomRefontes." + item.ModItem.Name + ".Tooltip";
@@ -808,8 +808,8 @@ namespace CalamityFandom.Common.Legacy
     }
 
     /// <summary>
-    /// Starmada : le Starmada actuel refuse toute utilisation (tout passe par son fusil tenu) ; Photoviscerator : il ne consomme
-    /// des munitions qu'avec son rayon tenu en vol. Sautés en Full Fandom.
+    /// Starmada: the current Starmada refuses any use (everything goes through its held rifle); Photoviscerator: it only consumes
+    /// ammo with its held beam in flight. Skipped in Full Fandom.
     /// </summary>
     public class FullFandomRefontesHooks : ModSystem
     {
@@ -820,22 +820,22 @@ namespace CalamityFandom.Common.Legacy
         {
             MonoModHooks.Add(typeof(Starmada).GetMethod(nameof(Starmada.CanUseItem)),
                 (orig_StarmadaCanUseItem orig, Starmada self, Player player) => FandomMode.IsFull || orig(self, player));
-            // Photoviscerator actuel : pas de munitions pour créer son rayon tenu ; en Full Fandom, 90 % d'économie (FullFandomRefontes)
+            // Current Photoviscerator: no ammo to create its held beam; in Full Fandom, 90% saved (FullFandomRefontes)
             MonoModHooks.Add(typeof(Photoviscerator).GetMethod(nameof(Photoviscerator.CanConsumeAmmo)),
                 (orig_PhotoCanConsumeAmmo orig, Photoviscerator self, Item ammo, Player player) => FandomMode.IsFull || orig(self, ammo, player));
         }
     }
 
-    /// <summary>État des armes de 2.0.1.005 en Full Fandom : compteur du Seadragon, clic droit du Firestorm Cannon.</summary>
+    /// <summary>State of the weapons of 2.0.1.005 in Full Fandom: Seadragon counter, Firestorm Cannon right click.</summary>
     public class FullFandomRefontesPlayer : ModPlayer
     {
         public int SeadragonShot = 1;
         public int PearlGodSpread = 1;
 
-        /// <summary>Coups du Polaris Parrotfish depuis le dernier Polaris Boost perdu (10 : palier 1, 20 : palier 2).</summary>
+        /// <summary>Polaris Parrotfish hits since the last lost Polaris Boost (10: tier 1, 20: tier 2).</summary>
         public int PolarisHits;
 
-        /// <summary>Hellborn : images restantes du bonus après une explosion au contact (600 = 10 s).</summary>
+        /// <summary>Hellborn: frames left of the bonus after a contact explosion (600 = 10 s).</summary>
         public int HellbornBoost;
 
         public override void UpdateDead() => HellbornBoost = 0;
@@ -846,7 +846,7 @@ namespace CalamityFandom.Common.Legacy
         {
             if (HellbornBoost > 0)
                 HellbornBoost--;
-            // Polaris Boost perdu (fin du buff ou autre objet en main) : paliers remis à zéro
+            // Polaris Boost lost (end of the buff or another item in hand): tiers reset
             int boost = ModContent.BuffType<Content.Legacy.Buffs.StatBuffs.PolarisBoost>();
             if (!FandomMode.IsFull || !Player.HasBuff(boost) || Player.HeldItem.type != ModContent.ItemType<PolarisParrotfish>())
             {
@@ -864,19 +864,19 @@ namespace CalamityFandom.Common.Legacy
             }
         }
 
-        // Page : « Buffs are removed on hit » (2.0.1.005 ne retirait qu'un palier)
+        // Page: "Buffs are removed on hit" (2.0.1.005 only removed one tier)
         public override void OnHurt(Player.HurtInfo info)
         {
             Player.ClearBuff(ModContent.BuffType<Content.Legacy.Buffs.StatBuffs.PolarisBoost>());
             PolarisHits = 0;
         }
 
-        // Lunette du Svantechnical au clic droit (2.0.1.005 : liste des armes à lunette de Calamity)
+        // Svantechnical scope on right click (2.0.1.005: Calamity's list of scoped weapons)
         public override void PostUpdateEquips()
         {
             if (FandomMode.IsFull && Player.HeldItem.type == ModContent.ItemType<Svantechnical>())
                 Player.scope = true;
-            // Starmada : pas de fusil tenu de Calamity (créé dès qu'on tient l'arme s'il n'y en a pas)
+            // Starmada: no Calamity held rifle (created as soon as the weapon is held if there is none)
             if (FandomMode.IsFull && Player.HeldItem.type == ModContent.ItemType<Starmada>())
             {
                 int holdout = ModContent.ProjectileType<CalamityMod.Projectiles.Ranged.StarmadaHoldout>();
@@ -886,8 +886,8 @@ namespace CalamityFandom.Common.Legacy
 
         public override bool PreItemCheck()
         {
-            // Calamity refuse l'usage du Firestorm Cannon tant que le clic droit est enfoncé (son projectile tenu le gère) :
-            // le clic droit redevient la gerbe de fusées de la page
+            // Calamity refuses to use the Firestorm Cannon while right click is held (its held projectile handles it):
+            // right click becomes the page's spread of flares again
             if (FandomMode.IsFull && Player.whoAmI == Main.myPlayer && Player.HeldItem.type == ModContent.ItemType<FirestormCannon>())
                 Player.Calamity().mouseRight = false;
             return true;

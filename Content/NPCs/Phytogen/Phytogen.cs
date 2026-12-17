@@ -22,7 +22,7 @@ using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 namespace CalamityFandom.Content.NPCs.Phytogen
 {
     /// <summary>
-    /// Wiki : Phytogen.txt — boss Hardmode de la Jungle souterraine (route élémentaire). Neutre envers le joueur (il chasse les
+    /// Wiki: Phytogen.txt — boss Hardmode de la Jungle souterraine (route élémentaire). Neutre envers le joueur (il chasse les
     /// ennemis de la peste) tant qu'il n'est pas touché. 1) enraciné par des bras de lianes accrochés aux blocs : il faut frapper
     /// les racines ; pétales et brume (plus d'ennemis de la Jungle), boules de sève (Oozed 5 s, Poisoned) ; 2) libre, il
     /// poursuit le joueur derrière un bouclier à briser (le frapper fait venir Derplings et Jungle Bats ; frapper le cœur :

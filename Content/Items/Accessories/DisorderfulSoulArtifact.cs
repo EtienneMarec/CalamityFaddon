@@ -5,7 +5,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Accessories
 {
     /// <summary>
-    /// Wiki : Disorderful Soul Artifact.txt — réduction des dégâts ramenée à 0, vitesse de déplacement doublée, vitesse
+    /// Wiki: Disorderful Soul Artifact.txt — réduction des dégâts ramenée à 0, vitesse de déplacement doublée, vitesse
     /// d'attaque triplée. Recette du wiki (WikiRecipes). [choix] Vitesse : course maximale, accélération et vitesse des bottes ;
     /// attaque : +200 % à toutes les classes ; la réduction est annulée après tous les autres effets.
     /// </summary>

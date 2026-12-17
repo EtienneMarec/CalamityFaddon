@@ -10,15 +10,15 @@ using Terraria.GameContent;
 using Terraria.ID;
 using Terraria.ModLoader;
 
-// Lot du 30/11 (19) : pistolets de Tales of the Aquatic (Shattered → Aquarel → Abysscent → Lacescent), Blobfish Plushie,
-// Incandescent Nox. Avec des Musket Balls, chaque pistolet tire une balle qui éclate en morceaux (25 % des dégâts chacun)
-// après une distance donnée ; ni la balle ni les morceaux ne traversent les ennemis ou les murs.
-// [choix] La balle n'éclate qu'à la distance prévue (pas au contact d'un ennemi ou d'un bloc : elle disparaît simplement) ;
-// éventail des morceaux de 12° ; les autres munitions tirent normalement.
+// Batch of 30/11 (19): pistols from Tales of the Aquatic (Shattered → Aquarel → Abysscent → Lacescent), Blobfish Plushie,
+// Incandescent Nox. With Musket Balls, each pistol fires a bullet that bursts into pieces (25% of the damage each)
+// after a given distance; neither the bullet nor the pieces pierce enemies or walls.
+// [choix] The bullet only bursts at the set distance (not on contact with an enemy or a block: it simply disappears);
+// 12° spread of the pieces; other ammo fires normally.
 
 namespace CalamityFandom.Content.Items.Weapons.Lot1130
 {
-    /// <summary>Pistolet qui change les Musket Balls en balle éclatante (<typeparamref name="TShot"/>).</summary>
+    /// <summary>Pistol that turns Musket Balls into a bursting bullet (<typeparamref name="TShot"/>).</summary>
     public abstract class ShatterPistol<TShot> : ModItem where TShot : ModProjectile
     {
         protected abstract void Stats();
@@ -50,7 +50,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
         public override Vector2? HoldoutOffset() => new Vector2(-2f, 0f);
     }
 
-    /// <summary>Wiki : Shattered Pistol.txt — balle seashatter qui éclate en 6 après ~8 blocs ; Suffocation et Wet 2 s. Lâché par The Forbidden Lantern (5 %, TODO avec le boss).</summary>
+    /// <summary>Wiki: Shattered Pistol.txt — seashatter bullet that bursts into 6 after ~8 blocks; Suffocation and Wet 2 s. Dropped by The Forbidden Lantern (5%, TODO with the boss).</summary>
     public class ShatteredPistol : ShatterPistol<SeashatterBullet>
     {
         protected override void Stats()
@@ -64,7 +64,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
         }
     }
 
-    /// <summary>Wiki : Aquarel Pistol.txt — balle aquarel qui éclate en 8 après ~9 blocs ; Suffocation, Wet, Frostbite 2 s.</summary>
+    /// <summary>Wiki: Aquarel Pistol.txt — aquarel bullet that bursts into 8 after ~9 blocks; Suffocation, Wet, Frostbite 2 s.</summary>
     public class AquarelPistol : ShatterPistol<AquarelBullet>
     {
         protected override void Stats()
@@ -78,7 +78,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
         }
     }
 
-    /// <summary>Wiki : Abysscent Pistol.txt — requin faucheur qui cherche un peu, puis éclate en 4 dents qui cherchent après ~12 blocs ; Crush Depth 2 s.</summary>
+    /// <summary>Wiki: Abysscent Pistol.txt — reaper shark that homes slightly, then bursts into 4 homing teeth after ~12 blocks; Crush Depth 2 s.</summary>
     public class AbysscentPistol : ShatterPistol<ReaperShullet>
     {
         protected override void Stats()
@@ -93,8 +93,8 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
     }
 
     /// <summary>
-    /// Wiki : Lacescent Pistol.txt — pierre de skylac (150 % des dégâts) qui éclate en 3 à 5 morceaux après ~5 blocs ; Evercold 2 s.
-    /// Rareté « C1 » inventée : 0 (règle des stats).
+    /// Wiki: Lacescent Pistol.txt — skylac stone (150% damage) that bursts into 3 to 5 pieces after ~5 blocks; Evercold 2 s.
+    /// Invented "C1" rarity: 0 (stats rule).
     /// </summary>
     public class LacescentPistol : ShatterPistol<SkylacStoneShot>
     {
@@ -111,7 +111,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
         public override Vector2? HoldoutOffset() => new Vector2(-12f, 0f);
     }
 
-    /// <summary>Balle qui éclate après <see cref="Range"/> pixels en <see cref="PieceCount"/> morceaux.</summary>
+    /// <summary>Bullet that bursts after <see cref="Range"/> pixels into <see cref="PieceCount"/> pieces.</summary>
     public abstract class ShatterShot : ModProjectile
     {
         protected abstract float Range { get; }
@@ -165,7 +165,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
         public override Color? GetAlpha(Color lightColor) => Tint;
     }
 
-    /// <summary>Morceau d'une balle éclatée : 25 % des dégâts, mêmes debuffs que sa balle.</summary>
+    /// <summary>Piece of a burst bullet: 25% of the damage, same debuffs as its bullet.</summary>
     public abstract class ShatterPiece<TShot> : ModProjectile where TShot : ShatterShot
     {
         protected virtual bool Homing => false;
@@ -238,7 +238,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
         protected override Color Tint => new Color(170, 235, 255);
     }
 
-    /// <summary>Requin faucheur (sprite du Baby Reaper Shark réduit).</summary>
+    /// <summary>Reaper shark (Baby Reaper Shark sprite, scaled down).</summary>
     public class ReaperShullet : ShatterShot
     {
         protected override float Range => 12 * 16f;
@@ -278,7 +278,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
         protected override float Scale => 0.4f;
     }
 
-    /// <summary>Pierre de skylac : 150 % des dégâts, 3 à 5 morceaux.</summary>
+    /// <summary>Skylac stone: 150% damage, 3 to 5 pieces.</summary>
     public class SkylacStoneShot : ShatterShot
     {
         protected override float Range => 5 * 16f;
@@ -302,10 +302,10 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
     }
 
     /// <summary>
-    /// Wiki : Blobfish Plushie.txt — peluche de spy qui traverse 2 ennemis ; Stinky 5 s. Frappe furtive : lancée plus fort
-    /// (vitesse 18, 36 dégâts), elle éclate en cotons au contact d'un ennemi ou d'un bloc : 15 de pénétration d'armure,
-    /// traversent 3 ennemis, tombent lentement. Pêchée dans la Sulphurous Sea (5 %).
-    /// [choix] 6 cotons à 25 % des dégâts, 4 s.
+    /// Wiki: Blobfish Plushie.txt — spy plushie that pierces 2 enemies; Stinky 5 s. Stealth strike: thrown harder
+    /// (speed 18, 36 damage), it bursts into cotton puffs on contact with an enemy or a block: 15 armor penetration,
+    /// pierce 3 enemies, fall slowly. Fished in the Sulphurous Sea (5%).
+    /// [choix] 6 cotton puffs at 25% damage, 4 s.
     /// </summary>
     public class BlobfishPlushie : ModItem
     {
@@ -424,7 +424,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
         }
     }
 
-    /// <summary>Pêche du Blobfish Plushie : 5 % des prises dans la Sulphurous Sea (pas les caisses, ni le poisson de quête).</summary>
+    /// <summary>Blobfish Plushie fishing: 5% of catches in the Sulphurous Sea (not crates, nor the quest fish).</summary>
     public class BlobfishPlushieFishing : ModPlayer
     {
         public override void CatchFish(FishingAttempt attempt, ref int itemDrop, ref int npcSpawn, ref AdvancedPopupRequest sonar, ref Vector2 sonarPosition)
@@ -437,9 +437,9 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
     }
 
     /// <summary>
-    /// Wiki : Incandescent Nox.txt — javelot de spy non consommable : Vaporfied 2,5 s. Frappe furtive : au contact d'un
-    /// ennemi ou d'un bloc, il lâche des braises qui durent et infligent Holy Flames 1,5 s. Lâché par Aetherial Guardian,
-    /// Olistene (TODO avec le boss). [choix] 5 braises à 30 % des dégâts, 3 s.
+    /// Wiki: Incandescent Nox.txt — non-consumable spy javelin: Vaporfied 2.5 s. Stealth strike: on contact with an
+    /// enemy or a block, it drops lasting embers that inflict Holy Flames 1.5 s. Dropped by Aetherial Guardian,
+    /// Olistene (TODO with the boss). [choix] 5 embers at 30% damage, 3 s.
     /// </summary>
     public class IncandescentNox : ModItem
     {

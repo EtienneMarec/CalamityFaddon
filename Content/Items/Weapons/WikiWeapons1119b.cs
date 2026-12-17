@@ -19,7 +19,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Weapons.Ranged
 {
     /// <summary>
-    /// Wiki : Twentloon.txt — tire très vite vingt harpons sans gravité qui vont un peu loin puis reviennent (amélioration
+    /// Wiki: Twentloon.txt — tire très vite vingt harpons sans gravité qui vont un peu loin puis reviennent (amélioration
     /// du Triploon porté). [choix] Les vingt harpons partent d'affilée (une utilisation de 20 images, un par image).
     /// </summary>
     public class Twentloon : ModItem
@@ -55,7 +55,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
             velocity = velocity.RotatedByRandom(0.15f);
     }
 
-    /// <summary>Wiki : Twenty-Twloon.txt — vingt-deux harpons (amélioration du Twentloon).</summary>
+    /// <summary>Wiki: Twenty-Twloon.txt — vingt-deux harpons (amélioration du Twentloon).</summary>
     public class TwentyTwloon : Twentloon
     {
         protected override int Harpoons => 22;
@@ -71,7 +71,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
     }
 
     /// <summary>
-    /// Wiki : Terra Bow.txt — trois flèches à la fois ; les Wooden Arrows deviennent trois traits d'énergie parallèles sans
+    /// Wiki: Terra Bow.txt — trois flèches à la fois ; les Wooden Arrows deviennent trois traits d'énergie parallèles sans
     /// gravité qui glissent sur les blocs (les Lunar Bolts du Lunarian Bow de Calamity).
     /// </summary>
     public class TerraBow : ModItem
@@ -113,7 +113,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
     }
 
     /// <summary>
-    /// Wiki : Elemental Bow.txt — fait pleuvoir 7 flèches du ciel vers le curseur ; les Wooden Arrows deviennent des traits
+    /// Wiki: Elemental Bow.txt — fait pleuvoir 7 flèches du ciel vers le curseur ; les Wooden Arrows deviennent des traits
     /// arc-en-ciel chercheurs (rouge, orange, jaune, vert, bleu, indigo, violet ; Elemental Mix 2 s).
     /// </summary>
     public class ElementalBow : ModItem
@@ -164,7 +164,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
     }
 
     /// <summary>
-    /// Wiki : Rods from God.txt — fait pleuvoir des fléchettes solaires vers le curseur (traversent 3 ennemis) ; clic droit
+    /// Wiki: Rods from God.txt — fait pleuvoir des fléchettes solaires vers le curseur (traversent 3 ennemis) ; clic droit
     /// maintenu : un soleil grandit au bout de l'arme ; au bout de 10 s, en relâchant, il part et explose sur tout l'écran
     /// (On Fire!). [choix] Relâché avant 10 s, le soleil disparaît.
     /// </summary>
@@ -230,7 +230,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
 namespace CalamityFandom.Content.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki : Grand Gar.txt — comme la Majestic Gar (défense -1 par coup, soigne de 4 PV quand elle est à 0), avec en plus :
+    /// Wiki: Grand Gar.txt — comme la Majestic Gar (défense -1 par coup, soigne de 4 PV quand elle est à 0), avec en plus :
     /// une grosse explosion à chaque coup (50 % des dégâts de base, 10 % de moins par coup), des traits arc-en-ciel sur les
     /// ennemis à moins de la moitié de leur vie, et des orbes de soin à la mort des ennemis.
     /// </summary>
@@ -288,7 +288,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
 namespace CalamityFandom.Content.Items.Weapons.Typeless
 {
     /// <summary>
-    /// Wiki : Deeepscale Bomb.txt — explosif qui flotte, explose au bout de 5 s (blesse aussi le joueur) et ne casse que
+    /// Wiki: Deeepscale Bomb.txt — explosif qui flotte, explose au bout de 5 s (blesse aussi le joueur) et ne casse que
     /// quelques blocs naturels de l'Abyss.
     /// </summary>
     public class DeeepscaleBomb : ModItem
@@ -317,7 +317,7 @@ namespace CalamityFandom.Content.Items.Weapons.Typeless
 namespace CalamityFandom.Content.Items.Weapons.Rogue
 {
     /// <summary>
-    /// Wiki : Stellar Kunai.txt — trois kunaïs sans gravité qui cherchent un peu les ennemis ; au bout d'une seconde, ils se
+    /// Wiki: Stellar Kunai.txt — trois kunaïs sans gravité qui cherchent un peu les ennemis ; au bout d'une seconde, ils se
     /// chargent (plus rapides, recherche agressive, explosion à l'impact) ; frappe furtive : huit kunaïs déjà chargés.
     /// </summary>
     public class StellarKunai : RogueWeapon

@@ -15,7 +15,7 @@ using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 namespace CalamityFandom.Content.NPCs.MushroomElemental
 {
     /// <summary>
-    /// Wiki : Mushroom Elemental.txt — élémentaire volant du biome champignon (IA du Granite Elemental), une fois l'Océan
+    /// Wiki: Mushroom Elemental.txt — élémentaire volant du biome champignon (IA du Granite Elemental), une fois l'Océan
     /// visité dans ce monde ; plane au-dessus du joueur en laissant tomber des spores ; Confused 3 s. À moins de 50 cases
     /// d'un Barocrab, il entre dans le crabe (petite animation) et le change en Crabulon (pages Mushroom Elemental et
     /// Crabulon). Butin et éléments : WikiData (infobox). Choix : docs/decisions.md, « Crabulon : apparition et phase passive ».

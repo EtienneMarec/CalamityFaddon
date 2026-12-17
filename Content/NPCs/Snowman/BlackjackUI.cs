@@ -15,7 +15,7 @@ using Terraria.UI;
 namespace CalamityFandom.Content.NPCs.Snowman
 {
     /// <summary>
-    /// Wiki : Snowman.txt (Black Jack) — on mise jusqu'à 999 Chips ; gagner double la mise, perdre la fait perdre. Le joueur a
+    /// Wiki: Snowman.txt (Black Jack) — on mise jusqu'à 999 Chips ; gagner double la mise, perdre la fait perdre. Le joueur a
     /// les cartes bleues, le Snowman les rouges : « Hit » (une carte de plus) ou « Stand ». Quand les deux s'arrêtent, les
     /// cartes sont montrées : 22 gagne ; sinon le plus haut gagne ; au-dessus de 22, on saute et l'autre gagne ; égalité ou
     /// deux sauts : le Snowman gagne. 4 cartes de chaque valeur, 5 cartes en main au plus : tirer une 6e fait sauter.

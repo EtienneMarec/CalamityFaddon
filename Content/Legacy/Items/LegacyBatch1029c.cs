@@ -1,4 +1,4 @@
-// Adapté de Calamity Mod (objets retirés en 2022), © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
+// Adapted from Calamity Mod (items removed in 2022), © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
 // SPDX-FileCopyrightText: Azafure, LLC
 // SPDX-FileCopyrightText: 2026 Etienne Marec (adaptation)
 // SPDX-License-Identifier: LicenseRef-Calamity
@@ -14,7 +14,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Magic
 {
     /// <summary>
-    /// Wiki : Shadowdrop Staff.txt — fait tomber du ciel des groupes de 3 gouttes d'aura sombre vers le curseur ; elles ne
+    /// Wiki: Shadowdrop Staff.txt — fait tomber du ciel des groupes de 3 gouttes d'aura sombre vers le curseur ; elles ne
     /// traversent ni les blocs ni les ennemis (page ; le vieux code les faisait percer).
     /// </summary>
     public class ShadowdropStaff : ModItem
@@ -62,7 +62,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Magic
     }
 
     /// <summary>
-    /// Wiki : Hell Burst.txt — chaîne de grandes pointes de feu (comme la Crystal Vile Shard) qui restent un instant, On Fire!
+    /// Wiki: Hell Burst.txt — chaîne de grandes pointes de feu (comme la Crystal Vile Shard) qui restent un instant, On Fire!
     /// 4 s ; la dernière pointe est plus grosse.
     /// </summary>
     public class HellBurst : ModItem

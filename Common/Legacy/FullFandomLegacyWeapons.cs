@@ -10,13 +10,13 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Common.Legacy
 {
     /// <summary>
-    /// Armes officielles refaites par Calamity après l'abandon du wiki : en Full Fandom, elles retrouvent le fonctionnement de
-    /// 2.0.1.005 décrit par leur page (projectiles portés dans Content/Legacy). Calamity++ garde la version de Calamity.
-    /// - Galileo Gladius : animation de Calamity réduite ; croissant de lune si l'estoc rate, planète sur un coup direct ;
-    ///   plus de lancer au clic droit.
-    /// - Cosmic Shiv : orbe cosmique qui appelle des lames et une pluie d'étoiles.
-    /// - Spore Knife (retirée avant 2.0.1.005 puis refaite en arme rogue) : épée courte de mêlée, nuage de spores au coup.
-    /// Stats (dégâts, use...) : WikiStats, comme pour toute arme officielle.
+    /// Official weapons remade by Calamity after the wiki was abandoned: in Full Fandom, they get back the behavior of
+    /// 2.0.1.005 described by their page (projectiles ported in Content/Legacy). Calamity++ keeps Calamity's version.
+    /// - Galileo Gladius: Calamity's animation, scaled down; crescent moon if the thrust misses, planet on a direct hit;
+    ///   no more right-click throw.
+    /// - Cosmic Shiv: cosmic orb that calls blades and a rain of stars.
+    /// - Spore Knife (removed before 2.0.1.005, then remade as a rogue weapon): melee shortsword, spore cloud on hit.
+    /// Stats (damage, use...): WikiStats, as for any official weapon.
     /// </summary>
     public class FullFandomLegacyWeapons : GlobalItem
     {
@@ -28,12 +28,12 @@ namespace CalamityFandom.Common.Legacy
         {
             if (item.type == ModContent.ItemType<GalileoGladius>())
             {
-                // Animation de Calamity (épée tenue), réduite, avec le fonctionnement de 2.0.1.005
+                // Calamity's animation (held sword), scaled down, with the behavior of 2.0.1.005
                 item.shoot = ModContent.ProjectileType<GalileoGladiusHeldProj>();
             }
             else if (item.type == ModContent.ItemType<SporeKnife>())
             {
-                // Couteau de lancer rogue chez Calamity : redevient l'épée courte de mêlée de la page
+                // Rogue throwing knife in Calamity: becomes the page's melee shortsword again
                 item.useStyle = ItemUseStyleID.Rapier;
                 item.DamageType = ModContent.GetInstance<TrueMeleeDamageClass>();
                 item.shoot = ModContent.ProjectileType<SporeKnifeShortsword>();
@@ -52,8 +52,8 @@ namespace CalamityFandom.Common.Legacy
         }
 
         /// <summary>
-        /// Calamity relance le minuteur de Stratus Starburst tant qu'on tient le Galileo Gladius, ce qui affiche le compteur
-        /// en haut à gauche ; le Starburst n'existe pas sur le wiki : on remet la valeur d'avant (retour de test du 28/10).
+        /// Calamity restarts the Stratus Starburst timer while the Galileo Gladius is held, which shows the counter
+        /// at the top left; the Starburst does not exist on the wiki: the previous value is restored (test feedback of 28/10).
         /// </summary>
         public override void HoldItem(Item item, Player player)
         {
@@ -61,17 +61,17 @@ namespace CalamityFandom.Common.Legacy
                 player.Calamity().StratusStarburstResetTimer = player.GetModPlayer<StarburstTimerPlayer>().TimerBeforeItemCheck;
         }
 
-        // Le lancer du Galileo Gladius (clic droit, Stratus) n'existe pas sur le wiki
+        // The Galileo Gladius throw (right click, Stratus) does not exist on the wiki
         public override bool CanUseItem(Item item, Player player)
         {
             if (player.altFunctionUse == 2)
                 return false;
-            // Un estoc à la fois (Calamity le vérifie pour son propre projectile seulement)
+            // One thrust at a time (Calamity only checks it for its own projectile)
             return item.type != ModContent.ItemType<GalileoGladius>() || player.ownedProjectileCounts[ModContent.ProjectileType<GalileoGladiusHeldProj>()] == 0;
         }
     }
 
-    /// <summary>Minuteur de Stratus Starburst avant l'utilisation des objets (voir FullFandomLegacyWeapons.HoldItem).</summary>
+    /// <summary>Stratus Starburst timer before items are used (see FullFandomLegacyWeapons.HoldItem).</summary>
     public class StarburstTimerPlayer : ModPlayer
     {
         public int TimerBeforeItemCheck;

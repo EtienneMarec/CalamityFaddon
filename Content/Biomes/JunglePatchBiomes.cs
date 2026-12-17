@@ -131,7 +131,7 @@ namespace CalamityFandom.Content.Biomes
     // ------------------------------------------------------------------ Plagued Jungle
 
     /// <summary>
-    /// Wiki : Plagued Jungle.txt — biome du Hardmode en taches dans la Jungle après Golem : Plagued Mud et Plagued Grass ;
+    /// Wiki: Plagued Jungle.txt — biome du Hardmode en taches dans la Jungle après Golem : Plagued Mud et Plagued Grass ;
     /// les ennemis de la peste y apparaissent bien plus (Plague Charger, Plagueshell, Melter, Viruling, Pestilent Slime,
     /// Plaguebringer, et le Plague Emperor) ; en Death Mode, l'eau donne Plague.
     /// [choix] 8 taches (taille du monde), rayon 28 à 45, de la surface de la Jungle au début des cavernes ; plantes et
@@ -203,7 +203,7 @@ namespace CalamityFandom.Content.Biomes
     // ------------------------------------------------------------------ Tarragon Remains
 
     /// <summary>
-    /// Wiki : Tarragon Remains.txt — petit biome dans la Jungle souterraine après Providence : Tarraground et Tarragon Ore
+    /// Wiki: Tarragon Remains.txt — petit biome dans la Jungle souterraine après Providence : Tarraground et Tarragon Ore
     /// (Uelibloom Ore) ; Bloom Slime y apparaît ; à la pêche, Rear Gar.
     /// [choix] 4 taches (taille du monde), rayon 18 à 30, dans les cavernes de la Jungle ; la boue, l'herbe et la pierre
     /// deviennent du Tarraground, avec des veines de Tarragon Ore ; 100 blocs à l'écran pour y être ; Bloom Slime × 4 ;

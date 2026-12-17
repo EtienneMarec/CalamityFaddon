@@ -23,7 +23,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki : Jake.txt — épée qui frappe en continu, sans projectile ni animation : seulement ses dégâts énormes. Tuer un
+    /// Wiki: Jake.txt — épée qui frappe en continu, sans projectile ni animation : seulement ses dégâts énormes. Tuer un
     /// ennemi fait apparaître au-dessus du joueur un des messages de la page, au hasard.
     /// </summary>
     public class Jake : ModItem
@@ -57,7 +57,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
     }
 
     /// <summary>
-    /// Wiki : RGB Graydron.txt — amélioration du Graydron (Murasama) : mêmes entailles électriques vers le curseur (montante,
+    /// Wiki: RGB Graydron.txt — amélioration du Graydron (Murasama) : mêmes entailles électriques vers le curseur (montante,
     /// grande montante électrique, descendante), aux couleurs qui changent sans cesse ; 50 % de critique, vraie mêlée.
     /// [choix] Le projectile d'entaille de la Murasama de Calamity, recoloré en arc-en-ciel.
     /// </summary>
@@ -92,7 +92,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
     }
 
     /// <summary>
-    /// Wiki : Totality Tides.txt — l'arme apparaît au curseur (boule d'énergie exo) et projette des tirs exo dans la direction
+    /// Wiki: Totality Tides.txt — l'arme apparaît au curseur (boule d'énergie exo) et projette des tirs exo dans la direction
     /// boule - joueur : Exobeam (explose), Exo Arrow (chercheuse, éclair vers le bas), Exo Vortex (lent, tentacules
     /// chercheuses), Exo Rammer (trois charges, fléchettes chercheuses), Exo Scythe (8 faux en étoile au contact). Boule
     /// parfaitement centrée sur le joueur : +200 % de dégâts et tirs dans tous les sens.
@@ -133,7 +133,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
 namespace CalamityFandom.Content.Items.Weapons.Typeless
 {
     /// <summary>
-    /// Wiki : Bazooka.txt — arme sans classe : une roquette qui tombe au bout d'une demi-seconde et explose au contact d'un
+    /// Wiki: Bazooka.txt — arme sans classe : une roquette qui tombe au bout d'une demi-seconde et explose au contact d'un
     /// ennemi ou d'un bloc ; 1 % de la vie de la cible s'ajoute aux dégâts ; tire des Grenade Shells ; deux tirs seulement
     /// par combat de boss ; jamais de critique.
     /// [choix] Vie actuelle de la cible ; explosion de 80 px de rayon.
@@ -210,7 +210,7 @@ namespace CalamityFandom.Content.Items.Weapons.Typeless
     }
 
     /// <summary>
-    /// Wiki : Ogscule.txt — arme sans classe tenue sur le joueur ; maintenue, elle invoque des rayons ogsculiens dans des
+    /// Wiki: Ogscule.txt — arme sans classe tenue sur le joueur ; maintenue, elle invoque des rayons ogsculiens dans des
     /// directions au hasard, qu'on peut un peu diriger. En pré-Hardmode, elle ne fait rien (« seems to do nothing? »,
     /// « A rival demonic entity is holding back its power »). Critique impossible à augmenter.
     /// [choix] Un rayon tous les 12 images, 40 images de vie, qui tourne vers le curseur (0,03 rad par image).
@@ -261,7 +261,7 @@ namespace CalamityFandom.Content.Items.Weapons.Typeless
 namespace CalamityFandom.Content.Items.Ammo
 {
     /// <summary>
-    /// Wiki : Grenade Shells.txt — munitions réservées au Bazooka, vendues par l'Arms Dealer quand le joueur a un Bazooka.
+    /// Wiki: Grenade Shells.txt — munitions réservées au Bazooka, vendues par l'Arms Dealer quand le joueur a un Bazooka.
     /// </summary>
     public class GrenadeShells : ModItem
     {
@@ -298,7 +298,7 @@ namespace CalamityFandom.Content.Items.Ammo
 namespace CalamityFandom.Content.Items.Weapons.Ranged
 {
     /// <summary>
-    /// Wiki : Ghoststreaker.txt — crée 4 lignes (900 dégâts par seconde) et tire des balles très rapides dessus (1100).
+    /// Wiki: Ghoststreaker.txt — crée 4 lignes (900 dégâts par seconde) et tire des balles très rapides dessus (1100).
     /// [choix] Comme la Stringstreaker : lignes de 800 px à ±2° et ±6° vers le curseur pendant le tir (une frappe toutes
     /// les 6 images = 90 par frappe) ; une balle par ligne à chaque tir ; utilise des balles.
     /// </summary>
@@ -345,7 +345,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
 namespace CalamityFandom.Content.Items.Weapons.Magic
 {
     /// <summary>
-    /// Wiki : Wisdom of Survival.txt — livre de sorts (1200 dégâts, 120 mana, 90 images) sans description.
+    /// Wiki: Wisdom of Survival.txt — livre de sorts (1200 dégâts, 120 mana, 90 images) sans description.
     /// [choix] Une grande orbe d'eau lente qui traverse tout et se divise en 6 gouttes chercheuses à sa disparition.
     /// </summary>
     public class WisdomofSurvival : ModItem
@@ -375,7 +375,7 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
 namespace CalamityFandom.Content.Items.Weapons.Summon
 {
     /// <summary>
-    /// Wiki : Terreye Staff.txt — 4 places : un trio de Floating Biomass au-dessus du joueur. Près d'un ennemi, l'un fonce
+    /// Wiki: Terreye Staff.txt — 4 places : un trio de Floating Biomass au-dessus du joueur. Près d'un ennemi, l'un fonce
     /// dessus en semant des chercheurs terra, le deuxième reste à distance et crache un flot de flammes terra, le troisième
     /// tourne vite autour en tirant des rayons terra vers l'intérieur. Clic droit maintenu 5 s sur un ennemi : un sigil
     /// grandit, puis les trois foncent ensemble sur lui (ils arrivent en même temps), 10 à 20 disques terra partent au
@@ -435,7 +435,7 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
     }
 
     /// <summary>
-    /// Wiki : The Dreaming Ghost.txt — 4 places par paire : un papillon violet qui fonce sur les ennemis et sème des éclats
+    /// Wiki: The Dreaming Ghost.txt — 4 places par paire : un papillon violet qui fonce sur les ennemis et sème des éclats
     /// de cristal, un rose immobile qui tire une nuée de balles sakura. Chaque violet : +10 % de dégâts ; chaque rose : +2
     /// régénération.
     /// </summary>

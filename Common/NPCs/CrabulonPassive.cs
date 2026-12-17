@@ -16,10 +16,10 @@ using Terraria.ModLoader.IO;
 namespace CalamityFandom.Common.NPCs
 {
     /// <summary>
-    /// Wiki : Crabulon.txt (Behavior) — Full Fandom : en arrivant, Crabulon est passif (immobile, sans dégâts) et donne le
-    /// buff Mushy aux joueurs proches ; il devient hostile dès qu'on le frappe. Laissé tranquille 30 s, il lâche 4 à 7
-    /// Delicious Meat et s'enfouit, sans compter comme vaincu ; une seule fois par monde (ensuite, il reste passif jusqu'au
-    /// premier coup). Calamity++ : le Crabulon de Calamity. Choix : docs/decisions.md, « Crabulon : apparition et phase passive ».
+    /// Wiki: Crabulon.txt (Behavior) — Full Fandom: on arrival, Crabulon is passive (motionless, no damage) and gives the
+    /// Mushy buff to nearby players; it turns hostile as soon as it is hit. Left alone for 30 s, it drops 4 to 7
+    /// Delicious Meat and burrows, without counting as defeated; only once per world (afterwards, it stays passive until the
+    /// first hit). Calamity++: Calamity's Crabulon. Choices: docs/decisions.md, "Crabulon : apparition et phase passive".
     /// </summary>
     public class CrabulonPassive : GlobalNPC
     {
@@ -33,7 +33,7 @@ namespace CalamityFandom.Common.NPCs
 
         public override bool AppliesToEntity(NPC entity, bool lateInstantiation) => entity.type == ModContent.NPCType<Crabulon>();
 
-        /// <summary>Un Crabulon passif est-il là (Taming : « while Crabulon is passive right after spawning ») ?</summary>
+        /// <summary>Is a passive Crabulon there (Taming: "while Crabulon is passive right after spawning")?</summary>
         public static bool AnyPassive()
         {
             foreach (NPC n in Main.ActiveNPCs)
@@ -65,13 +65,13 @@ namespace CalamityFandom.Common.NPCs
 
         public override bool PreAI(NPC npc)
         {
-            // Crabulon intoxiqué (route de la viande) : « skips the passive phase »
+            // Intoxicated Crabulon (meat route): "skips the passive phase"
             if (Passive && npc.GetGlobalNPC<CrabulonIntoxicated>().Intoxicated)
                 Passive = false;
             if (!Passive)
                 return true;
             bool server = Main.netMode != NetmodeID.MultiplayerClient;
-            // Frappé : hostile pour le reste du combat
+            // Hit: hostile for the rest of the fight
             if (server && (npc.justHit || npc.life < npc.lifeMax))
             {
                 Passive = false;
@@ -82,12 +82,12 @@ namespace CalamityFandom.Common.NPCs
             npc.TargetClosest(false);
             npc.velocity.X *= 0.8f;
             npc.timeLeft = 1800;
-            // Mushy : +5 défense, +1 PV/s aux joueurs proches (appliqué par chaque client à son joueur)
+            // Mushy: +5 defense, +1 HP/s to nearby players (applied by each client to its player)
             if (Main.netMode != NetmodeID.Server && !Main.LocalPlayer.dead && Main.LocalPlayer.Distance(npc.Center) < MushyRange)
                 Main.LocalPlayer.AddBuff(ModContent.BuffType<Mushy>(), 2);
             if (CrabulonSpawnSystem.CrabulonLeft)
                 return false;
-            // Dernière seconde : il s'enfouit (poussière), puis s'en va en laissant la viande
+            // Last second: it burrows (dust), then leaves, leaving the meat behind
             if (Timer > LeaveAfter - 60 && !Main.dedServ)
                 for (int k = 0; k < 4; k++)
                     Dust.NewDust(npc.BottomLeft - new Vector2(0f, 12f), npc.width, 12, DustID.Dirt, Main.rand.NextFloat(-3f, 3f), -3f);
@@ -118,7 +118,7 @@ namespace CalamityFandom.Common.NPCs
         public override bool CanHitPlayer(NPC npc, Player target, ref int cooldownSlot) => !Passive;
     }
 
-    /// <summary>Full Fandom : Mushy donne +5 défense (page Mushy ; Calamity : +3), et l'infobulle de la page.</summary>
+    /// <summary>Full Fandom: Mushy gives +5 defense (Mushy page; Calamity: +3), and the page's tooltip.</summary>
     public class MushyFandom : GlobalBuff
     {
         public override void Update(int type, Player player, ref int buffIndex)

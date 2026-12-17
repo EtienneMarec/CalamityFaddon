@@ -1,4 +1,4 @@
-// Adapté de Calamity Mod (version de 2022, 3ec8f553ed), © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
+// Adapted from Calamity Mod (2022 version, 3ec8f553ed), © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
 // SPDX-FileCopyrightText: Azafure, LLC
 // SPDX-FileCopyrightText: 2026 Etienne Marec (adaptation)
 // SPDX-License-Identifier: LicenseRef-Calamity
@@ -21,7 +21,7 @@ using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 namespace CalamityFandom.Content.Legacy.NPCs.DevourerofGods
 {
     /// <summary>
-    /// Wiki : Cosmic Guardian.txt — ver volant qui se comporte comme une Wyvern, en beaucoup plus rapide. Ennemi rare sous
+    /// Wiki: Cosmic Guardian.txt — ver volant qui se comporte comme une Wyvern, en beaucoup plus rapide. Ennemi rare sous
     /// terre (Godseeker) ; serviteur de The Devourer of Gods (Revengeance : un à 60 %, deux à 20 % ; trois à 30 % dans la
     /// dernière phase, toutes difficultés ; ceux de la première phase s'envolent et disparaissent quand elle se termine) ;
     /// appelé par le coup de couteau du Chibii Devourer ; tourne autour d'une Distortion Essence Sphere. 50 000 / 100 000 PV,

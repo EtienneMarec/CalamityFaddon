@@ -20,7 +20,7 @@ using Terraria.Utilities;
 namespace CalamityFandom.Content.Biomes
 {
     /// <summary>
-    /// Wiki : Bloody Corn Maze.txt — biome de surface posé après Golem dans le tiers extérieur du côté de la Jungle : herbe
+    /// Wiki: Bloody Corn Maze.txt — biome de surface posé après Golem dans le tiers extérieur du côté de la Jungle : herbe
     /// de la Crimson, ni arbres ni plantes, seulement des tiges de Blood Corn (cassables par toute attaque, donnent parfois
     /// de la Carnal Corn, repoussent sur l'herbe du biome). Silos de briques de fer (foin, meubles de chair, coffres de
     /// Shadewood) et parfois des granges de chair. Au bout, un grand silo qu'on grimpe de l'intérieur : y entrer autrement
@@ -492,7 +492,7 @@ namespace CalamityFandom.Content.Biomes
 
     // ------------------------------------------------------------------ tuiles
 
-    /// <summary>Wiki : Plants.txt (Blood Corn Stalks) — tige de 1 × 3 sur l'herbe de la Crimson, cassée par toute attaque ;
+    /// <summary>Wiki: Plants.txt (Blood Corn Stalks) — tige de 1 × 3 sur l'herbe de la Crimson, cassée par toute attaque ;
     /// [choix] une chance sur 5 de donner une Carnal Corn ; pas d'objet pour la poser.</summary>
     public class BloodCornTile : ModTile
     {

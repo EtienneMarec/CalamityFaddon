@@ -20,7 +20,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Weapons.Ranged
 {
     /// <summary>
-    /// Wiki : Charity.txt — lance-pièces « médiocre » : dégâts des pièces du tableau (cuivre 15, argent 60...), Midas 10 s
+    /// Wiki: Charity.txt — lance-pièces « médiocre » : dégâts des pièces du tableau (cuivre 15, argent 60...), Midas 10 s
     /// (argent) et 20 s (or).
     /// </summary>
     public class Charity : ModItem
@@ -69,7 +69,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
     }
 
     /// <summary>
-    /// Wiki : Cobadium Rifle.txt — la « Palladium Dartshooter » (nom de l'infobox, du texte et des recettes) : deux fléchettes
+    /// Wiki: Cobadium Rifle.txt — la « Palladium Dartshooter » (nom de l'infobox, du texte et des recettes) : deux fléchettes
     /// rapides à la fois. [choix] Nom affiché « Palladium Dartshooter », celui que les recettes demandent ; écart de 4°.
     /// </summary>
     public class PalladiumDartshooter : ModItem
@@ -107,7 +107,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
 namespace CalamityFandom.Content.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki : Frostflow Edge.txt — 1 dégât toujours, jamais de critique ; chaque coup retire 4 % de la vie max de l'ennemi
+    /// Wiki: Frostflow Edge.txt — 1 dégât toujours, jamais de critique ; chaque coup retire 4 % de la vie max de l'ennemi
     /// (sans défense ni réduction ; seulement la tête des vers). Clic droit (mana plein) : perd 50 % de sa vie max et tout son
     /// mana, la lame est renforcée 1 minute : les coups lancent des vagues glaciales qui retirent 2 %. Dans l'eau avec moins
     /// de 40 défense : -20 PV par seconde.
@@ -214,7 +214,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
 namespace CalamityFandom.Content.Items.Weapons.Magic
 {
     /// <summary>
-    /// Wiki : Omega Ray.txt — clic gauche : cinq rayons parallèles (80 %) et des lasers rapides (40 %) ; clic droit : un rayon
+    /// Wiki: Omega Ray.txt — clic gauche : cinq rayons parallèles (80 %) et des lasers rapides (40 %) ; clic droit : un rayon
     /// (166,25 %) qui se divise en cinq lasers qui tournent au hasard. Tout traverse les blocs, les rayons traversent tout.
     /// [choix] Un laser par tir à gauche ; division au bout de 20 images.
     /// </summary>
@@ -265,7 +265,7 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
 namespace CalamityFandom.Content.Items.Weapons.Rogue
 {
     /// <summary>
-    /// Wiki : Flame Boy Popsicle.txt — un esquimau soumis à la gravité qui rebondit sur l'ennemi touché et se ramasse ; le
+    /// Wiki: Flame Boy Popsicle.txt — un esquimau soumis à la gravité qui rebondit sur l'ennemi touché et se ramasse ; le
     /// ramasser fait monter le rang (D, C, B, A, S, S+, U : dégâts, critique et durée avant remise à zéro du tableau). B et
     /// plus : explosion rouge (Vulnerability Hex) ; S et plus : tourbillon qui détruit les tirs ennemis ; U : éclats de glace
     /// chercheurs (500 %) puis remise à zéro. Frappe furtive : lancer plus fort, dégâts doublés, ramassage plus large ;

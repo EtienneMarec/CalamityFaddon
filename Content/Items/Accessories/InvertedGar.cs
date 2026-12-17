@@ -8,7 +8,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Accessories
 {
     /// <summary>
-    /// Wiki : Inverted Gar.txt — covering inventé par le wiki, pêché dans l'Abysse (5 %, toute puissance de pêche) : être
+    /// Wiki: Inverted Gar.txt — covering inventé par le wiki, pêché dans l'Abysse (5 %, toute puissance de pêche) : être
     /// touché par un ennemi donne Gar Mana Boost 1 s (pas de mana consommé ; pas avec les pics, Notes). Rareté 3, vente
     /// 80 argent.
     /// </summary>

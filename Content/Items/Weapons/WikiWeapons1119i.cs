@@ -19,7 +19,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki : Onyx Gunblade.txt — épée qui fait aussi des dégâts à distance : avec des balles, chaque coup tire un tir d'onyx
+    /// Wiki: Onyx Gunblade.txt — épée qui fait aussi des dégâts à distance : avec des balles, chaque coup tire un tir d'onyx
     /// (comme l'Onyx Blaster) et 2 à 7 balles en éventail ; sans balles, rien de plus.
     /// [choix] Les balles ne sont pas consommées (la page ne le dit pas) ; tirs à distance au taux « ranged » du joueur.
     /// </summary>
@@ -61,7 +61,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
 
 namespace CalamityFandom.Content.Items.Weapons.Magic
 {
-    /// <summary>Wiki : Onyx Staff.txt — trois traits noirs qui font de petites explosions sur les blocs et les ennemis.</summary>
+    /// <summary>Wiki: Onyx Staff.txt — trois traits noirs qui font de petites explosions sur les blocs et les ennemis.</summary>
     public class OnyxStaff : ModItem
     {
         public override void SetStaticDefaults()
@@ -98,7 +98,7 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
     }
 
     /// <summary>
-    /// Wiki : Thunder Bolt.txt — boule d'éclair en ligne droite, sans gravité, faible lumière : 4 ennemis ou 4 rebonds sur les
+    /// Wiki: Thunder Bolt.txt — boule d'éclair en ligne droite, sans gravité, faible lumière : 4 ennemis ou 4 rebonds sur les
     /// murs ; Electrified 3 s.
     /// </summary>
     public class ThunderBolt : ModItem
@@ -131,7 +131,7 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
         }
     }
 
-    /// <summary>Wiki : Aero Bolt.txt — boule d'air lente en ligne droite, sans gravité : 3 ennemis ou 3 rebonds sur les murs.</summary>
+    /// <summary>Wiki: Aero Bolt.txt — boule d'air lente en ligne droite, sans gravité : 3 ennemis ou 3 rebonds sur les murs.</summary>
     public class AeroBolt : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;
@@ -163,7 +163,7 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
     }
 
     /// <summary>
-    /// Wiki : Plasmaflash Bolt.txt — boule de plasma rapide en ligne droite, sans gravité, lumineuse, traverse 10 ennemis ;
+    /// Wiki: Plasmaflash Bolt.txt — boule de plasma rapide en ligne droite, sans gravité, lumineuse, traverse 10 ennemis ;
     /// Electrified 10 s. Amélioration du Thunder Bolt et de l'Aero Bolt.
     /// </summary>
     public class PlasmaflashBolt : ModItem
@@ -200,7 +200,7 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
 namespace CalamityFandom.Content.Items.Weapons.Ranged
 {
     /// <summary>
-    /// Wiki : Rose Bow.txt — flot rapide de flèches en petit éventail au hasard ; les Wooden Arrows deviennent des flèches
+    /// Wiki: Rose Bow.txt — flot rapide de flèches en petit éventail au hasard ; les Wooden Arrows deviennent des flèches
     /// d'énergie qui entaillent l'ennemi touché 3 fois (30 % chacune) ; Venom 1 à 8 s.
     /// </summary>
     public class RoseBow : ModItem
@@ -235,7 +235,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
     }
 
     /// <summary>
-    /// Wiki : Pumplerfaust.txt — maintenir : une citrouille blanche gonfle au bout du canon (5 s, puis elle s'allume) ;
+    /// Wiki: Pumplerfaust.txt — maintenir : une citrouille blanche gonfle au bout du canon (5 s, puis elle s'allume) ;
     /// relâcher : elle part vers le curseur et explose au contact ; pleine, énorme explosion et brume qui blesse ; sinon,
     /// explosion bien plus petite sans brume. [choix] Explosion de 60 à 160 px, brume de 5 s à 30 %.
     /// </summary>
@@ -267,7 +267,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
     }
 
     /// <summary>
-    /// Wiki : Gourdler.txt — maintenir : charge jusqu'à 8 grenades-courges (le canon grossit) ; relâcher : les tire toutes,
+    /// Wiki: Gourdler.txt — maintenir : charge jusqu'à 8 grenades-courges (le canon grossit) ; relâcher : les tire toutes,
     /// soumises à la gravité, qui explosent au contact d'un ennemi en une gerbe d'épines. [choix] Une grenade de plus toutes
     /// les 36 images (la valeur « use »), 6 épines à 30 %.
     /// </summary>
@@ -300,7 +300,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
 namespace CalamityFandom.Content.Items.Weapons.Rogue
 {
     /// <summary>
-    /// Wiki : Celestial Nuke.txt — bombe de poche qui explose au contact et laisse une grande aura étoilée (55 %), des braises
+    /// Wiki: Celestial Nuke.txt — bombe de poche qui explose au contact et laisse une grande aura étoilée (55 %), des braises
     /// de God Slayer (40 %, Embers of Duality 5 s) et des traits célestes (80 %) ; frappe furtive : plus mortelle.
     /// [choix] Aura de 300 px pendant 3 s ; 8 braises, 4 traits chercheurs ; « Embers of Duality » = God Slayer Inferno de
     /// Calamity ; frappe furtive : tout x1,5 et deux fois plus de braises et de traits.

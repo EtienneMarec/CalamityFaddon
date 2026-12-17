@@ -16,7 +16,7 @@ using Terraria.UI;
 namespace CalamityFandom.Content.Items.Armor
 {
     /// <summary>
-    /// Wiki : Cyber Armor.txt — ensemble Hardmode fabricable (Cyber Head 9 déf. +3 % critique, rails ; Cyber Booster 5,
+    /// Wiki: Cyber Armor.txt — ensemble Hardmode fabricable (Cyber Head 9 déf. +3 % critique, rails ; Cyber Booster 5,
     /// +5 %, dash ; Cyber Skates 6, +2 %, course et glissade sur les murs). Ensemble : boost en tenant une direction
     /// après un dash, figures (Armor Set Bonus) qui donnent +5 % de critique (25 % au plus) et du boost.
     /// Vitesses des Notes : 40 mph en courant, 55 sur les rails, 70 en boost (1 px/image = 5,11 mph).

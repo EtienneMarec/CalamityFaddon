@@ -12,37 +12,37 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Common.NPCs
 {
     /// <summary>
-    /// Wiki : Ravager.txt — le Ravager est devenu « Meatmetal Sans » (parodie de Sans d'Undertale) : il esquive tout ;
-    /// chaque attaque tentée fait avancer un compteur d'un cran (12 en phase 1, 23 au total) ; après chaque esquive, il
-    /// projette le joueur au loin (« BDSM ») ; toutes ses attaques font 1 dégât et empoisonnent.
-    /// Version minimale, tous les modes (décision du 21/10) : 23 PV = le compteur, un cran par coup, « MISS » à la place
-    /// des dégâts, puis 1,5 s d'esquive ([choix], test du 28/10 : 0,5 s était trop court). Les dégâts sur la durée
-    /// (debuffs) et les coups directs hors esquive ne comptent pas. Le vrai combat (os, Gaster Blasters, écran noir,
-    /// Handheld Tank...) est dans docs/ROADMAP.md.
+    /// Wiki: Ravager.txt — the Ravager became "Meatmetal Sans" (parody of Undertale's Sans): it dodges everything;
+    /// each attempted attack moves a counter up one notch (12 in phase 1, 23 in total); after each dodge, it
+    /// throws the player far away ("BDSM"); all its attacks deal 1 damage and poison.
+    /// Minimal version, all modes (decision of 21/10): 23 HP = the counter, one notch per hit, "MISS" instead
+    /// of the damage, then 1.5 s of dodging ([choix], test of 28/10: 0.5 s was too short). Damage over time
+    /// (debuffs) and direct hits outside the dodge do not count. The real fight (bones, Gaster Blasters, black screen,
+    /// Handheld Tank...) is in docs/ROADMAP.md.
     /// </summary>
     public class MeatmetalSans : GlobalNPC
     {
         public const int HitsToKill = 23;
         public const int DodgeTicks = 90;
-        /// <summary>[choix] Vitesse donnée au joueur projeté après une esquive.</summary>
+        /// <summary>[choix] Velocity given to the player thrown after a dodge.</summary>
         public const float LaunchSpeed = 12f;
 
         public override bool InstancePerEntity => true;
 
         private uint lastHit;
-        /// <summary>Vie autorisée : ne baisse que par un coup compté.</summary>
+        /// <summary>Allowed life: only goes down through a counted hit.</summary>
         private int allowedLife = HitsToKill;
 
         public static bool IsSans(NPC npc) => npc.ModNPC is { Mod.Name: "CalamityMod", Name: "RavagerBody" };
 
         public override bool AppliesToEntity(NPC entity, bool lateInstantiation) => lateInstantiation && IsSans(entity);
 
-        /// <summary>Phase 1 tant que moins de 12 coups ont été comptés (page du wiki).</summary>
+        /// <summary>Phase 1 while fewer than 12 hits have been counted (wiki page).</summary>
         public const int PhaseOneHits = 12;
-        /// <summary>Échelle des sprites (test du 28/10) : Sans presque à taille humaine (180 px de haut -> 63, le joueur en fait
-        /// 42), le Ravager refait à x0,64 de l'image du wiki (668 px de large -> 428, deuxième réduction du 28/10).</summary>
+        /// <summary>Sprite scale (test of 28/10): Sans almost human-sized (180 px tall -> 63, the player is
+        /// 42), the remade Ravager at x0.64 of the wiki image (668 px wide -> 428, second reduction of 28/10).</summary>
         public const float PhaseOneScale = 0.35f, PhaseTwoScale = 0.64f;
-        /// <summary>Hitbox de la phase 1 : le sprite de Sans réduit (120 x 180 x 0,35).</summary>
+        /// <summary>Phase 1 hitbox: Sans' sprite scaled down (120 x 180 x 0.35).</summary>
         private static readonly Point PhaseOneSize = new(40, 60);
 
         private Point phaseTwoSize;
@@ -55,17 +55,17 @@ namespace CalamityFandom.Common.NPCs
         {
             npc.lifeMax = HitsToKill;
             npc.defense = 0;
-            // La barre « vanilla » de Calamity ajoute toujours la vie des 5 parties du Ravager (21 023 au test du 28/10) :
-            // barre standard du jeu, qui ne compte que Sans
+            // Calamity's "vanilla" bar always adds the life of the Ravager's 5 parts (21,023 in the test of 28/10):
+            // the game's standard bar, which counts only Sans
             npc.BossBar = null;
         }
 
-        // Le jeu adapte la vie au mode et au nombre de joueurs : on garde exactement 23 coups
+        // The game scales life to the mode and the player count: we keep exactly 23 hits
         public override void ApplyDifficultyAndPlayerScaling(NPC npc, int numPlayers, float balance, float bossAdjustment) =>
             npc.lifeMax = HitsToKill;
 
-        // Le corps de Calamity crée tête, griffes et jambes à sa première IA (localAI[0] == 0) : on l'en empêche. Sinon la
-        // barre de vie de Calamity les compte (21 023 PV affichés, test du 28/10) même retirées aussitôt
+        // Calamity's body creates head, claws and legs on its first AI (localAI[0] == 0): we prevent it. Otherwise
+        // Calamity's health bar counts them (21,023 HP shown, test of 28/10) even if removed right away
         public override bool PreAI(NPC npc)
         {
             if (npc.localAI[0] == 0f)
@@ -78,7 +78,7 @@ namespace CalamityFandom.Common.NPCs
             if (npc.life < allowedLife && npc.life > 0)
                 npc.life = allowedLife;
 
-            // Hitbox du sprite de la phase en cours, posée au même endroit au sol
+            // Hitbox of the current phase's sprite, placed at the same spot on the ground
             if (phaseTwoSize == Point.Zero)
                 phaseTwoSize = new Point(npc.width, npc.height);
             Point size = InPhaseOne(npc) ? PhaseOneSize : phaseTwoSize;
@@ -91,8 +91,8 @@ namespace CalamityFandom.Common.NPCs
             }
         }
 
-        // Sprites du wiki (tous les modes, décision du 28/10) : Sans en phase 1, Ravager refait en phase 2. Le corps de
-        // Calamity dessine aussi jambes, tête et lueur dans son PostDraw : leurs textures sont vidées le temps du dessin
+        // Wiki sprites (all modes, decision of 28/10): Sans in phase 1, remade Ravager in phase 2. Calamity's body
+        // also draws legs, head and glow in its PostDraw: their textures are emptied while drawing
         private static Asset<Texture2D> PhaseTexture(bool phaseOne) =>
             ModContent.Request<Texture2D>($"CalamityFandom/Assets/Bosses/MeatmetalSans_Phase{(phaseOne ? 1 : 2)}");
 
@@ -150,13 +150,13 @@ namespace CalamityFandom.Common.NPCs
         public override void OnHitByProjectile(NPC npc, Projectile projectile, NPC.HitInfo hit, int damageDone) =>
             Dodge(npc, projectile.owner >= 0 && projectile.owner < Main.maxPlayers ? Main.player[projectile.owner] : null);
 
-        /// <summary>Coup compté : « MISS », esquive, et le joueur est projeté loin de Sans.</summary>
+        /// <summary>Counted hit: "MISS", dodge, and the player is thrown far from Sans.</summary>
         private void Dodge(NPC npc, Player attacker)
         {
             lastHit = Main.GameUpdateCount;
             allowedLife = npc.life;
             CombatText.NewText(npc.Hitbox, Color.LightGray, "MISS", true);
-            // Fin de la phase 1 : Sans se téléporte plus loin du joueur (page du wiki) ; [choix] 600 px à l'opposé
+            // End of phase 1: Sans teleports further from the player (wiki page); [choix] 600 px on the opposite side
             if (HitsToKill - npc.life == PhaseOneHits && Main.netMode != NetmodeID.MultiplayerClient)
             {
                 float side = attacker != null && attacker.Center.X > npc.Center.X ? -1f : 1f;
@@ -177,11 +177,11 @@ namespace CalamityFandom.Common.NPCs
         public override void OnHitPlayer(NPC npc, Player target, Player.HurtInfo hurtInfo) => target.AddBuff(BuffID.Poisoned, 300);
     }
 
-    /// <summary>Attaques de Meatmetal Sans : 1 dégât exactement (même avec la réduction de dégâts de Calamity, qui faisait
-    /// tomber le coup à 0, test du 28/10) et Poisoned 5 s.</summary>
+    /// <summary>Meatmetal Sans' attacks: exactly 1 damage (even with Calamity's damage reduction, which brought
+    /// the hit down to 0, test of 28/10) and Poisoned for 5 s.</summary>
     public static class MeatmetalSansAttack
     {
-        /// <summary>Full Fandom, Death : « Sans now deals 2 damage rather than 1 ».</summary>
+        /// <summary>Full Fandom, Death: "Sans now deals 2 damage rather than 1".</summary>
         public static int Damage => Config.FandomMode.IsFull && CalamityMod.World.CalamityWorld.death ? 2 : 1;
 
         public static void OneDamage(ref Player.HurtModifiers modifiers) => modifiers.ModifyHurtInfo += (ref Player.HurtInfo info) => info.Damage = Damage;
@@ -193,7 +193,7 @@ namespace CalamityFandom.Common.NPCs
         };
     }
 
-    /// <summary>PNJ créés par Sans (piliers de roche et de flammes) : 1 dégât et poison aussi (200 dégâts au test du 28/10).</summary>
+    /// <summary>NPCs created by Sans (rock and flame pillars): 1 damage and poison too (200 damage in the test of 28/10).</summary>
     public class MeatmetalSansSummon : GlobalNPC
     {
         public override bool InstancePerEntity => true;
@@ -216,8 +216,8 @@ namespace CalamityFandom.Common.NPCs
     }
 
     /// <summary>
-    /// Tête, griffes et jambes du Ravager de Calamity : absentes du Meatmetal Sans du wiki (« he will stand in place ») ;
-    /// Sans ne les crée plus (MeatmetalSans.PreAI), ceci retire celles qui apparaîtraient quand même, sans butin.
+    /// Head, claws and legs of Calamity's Ravager: absent from the wiki's Meatmetal Sans ("he will stand in place");
+    /// Sans no longer creates them (MeatmetalSans.PreAI), this removes any that would appear anyway, without loot.
     /// </summary>
     public class MeatmetalSansParts : GlobalNPC
     {
@@ -236,7 +236,7 @@ namespace CalamityFandom.Common.NPCs
         }
     }
 
-    /// <summary>Les projectiles de Meatmetal Sans (et de ses piliers) font aussi 1 dégât et empoisonnent.</summary>
+    /// <summary>Projectiles of Meatmetal Sans (and of its pillars) also deal 1 damage and poison.</summary>
     public class MeatmetalSansProjectile : GlobalProjectile
     {
         public override bool InstancePerEntity => true;

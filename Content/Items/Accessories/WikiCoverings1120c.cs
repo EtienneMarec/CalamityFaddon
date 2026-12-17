@@ -22,7 +22,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Accessories
 {
     /// <summary>
-    /// Wiki : Nucleate Gello.txt — un Nucleate qui saute sur les ennemis et s'y colle (40 dégâts d'invocation, Sulphuric
+    /// Wiki: Nucleate Gello.txt — un Nucleate qui saute sur les ennemis et s'y colle (40 dégâts d'invocation, Sulphuric
     /// Poisoning 20 s, Irradiated 10 s) ; les slimes invoqués par King Slime, Queen Slime, The Slime God et Astrum Aureus ne
     /// vous touchent plus (Cragmaw Mire).
     /// </summary>
@@ -39,7 +39,7 @@ namespace CalamityFandom.Content.Items.Accessories
     }
 
     /// <summary>
-    /// Wiki : Assortegelatin.txt — effets du Royal Gel, de la Volatile Gelatin et du Nucleate Gello ; un slime invincible
+    /// Wiki: Assortegelatin.txt — effets du Royal Gel, de la Volatile Gelatin et du Nucleate Gello ; un slime invincible
     /// selon le biome qui saute sur les ennemis et s'y colle (400 dégâts d'invocation) ; tous les slimes sont pacifiés, même
     /// les boss. [choix] Couleur du slime selon le biome ; « pacifiés » = ils ne vous touchent plus. [technique] Les slimes
     /// sauvages qui se battent pour vous (x6 dégâts, x12 vie) ne sont pas faits.
@@ -66,7 +66,7 @@ namespace CalamityFandom.Content.Items.Accessories
     }
 
     /// <summary>
-    /// Wiki : Slimelgamation.txt — effets de The Amalgam (durée des potions, debuffs et pluie quand on est touché, traînée de
+    /// Wiki: Slimelgamation.txt — effets de The Amalgam (durée des potions, debuffs et pluie quand on est touché, traînée de
     /// spores et de nuages...) et de l'Assortegelatin.
     /// </summary>
     public class Slimelgamation : WikiCovering
@@ -84,7 +84,7 @@ namespace CalamityFandom.Content.Items.Accessories
     }
 
     /// <summary>
-    /// Wiki : The Godfather.txt — « All effects of ingredients » : Slimelgamation, The Sponge, Abyssal Diving Suit, Nebulous
+    /// Wiki: The Godfather.txt — « All effects of ingredients » : Slimelgamation, The Sponge, Abyssal Diving Suit, Nebulous
     /// Core, Hide of Astrum Deus, Deep Diver, The Transformer, Luxor's Gift. [technique] Pas faits : la ruée de la touche
     /// Plague Pack et les mini-projectiles sur toutes les armes (déjà donnés par Luxor's Gift sur la plupart).
     /// </summary>

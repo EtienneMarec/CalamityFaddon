@@ -20,7 +20,7 @@ using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 namespace CalamityFandom.Content.NPCs.Pathogen
 {
     /// <summary>
-    /// Wiki : Pathogen.txt — boss Hardmode de la Blood Moon (route élémentaire) : arrive quand deux PNJ de ville meurent pendant
+    /// Wiki: Pathogen.txt — boss Hardmode de la Blood Moon (route élémentaire) : arrive quand deux PNJ de ville meurent pendant
     /// une Blood Moon. Il se cache derrière les blocs ; il possède deux PNJ de ville (trois en Expert ; pas le Wizard ni
     /// l'Archmage) qui attaquent le joueur et deviennent des Red Blood Cells après 40 s ; les ennemis tués pendant le combat
     /// deviennent des White Blood Cells (foncent comme des Cryocores), les bestioles et PNJ passifs des Platelets qui le

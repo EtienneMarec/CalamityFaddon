@@ -1,4 +1,4 @@
-// Adapté de Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
+// Adapted from Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
 // SPDX-FileCopyrightText: Azafure, LLC
 // SPDX-FileCopyrightText: 2026 Etienne Marec (adaptation)
 // SPDX-License-Identifier: LicenseRef-Calamity
@@ -12,7 +12,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki : Aftershock.txt — épée qui fait tomber un rocher du ciel à chaque coup (AftershockRock, perce 5 ennemis) et
+    /// Wiki: Aftershock.txt — épée qui fait tomber un rocher du ciel à chaque coup (AftershockRock, perce 5 ennemis) et
     /// inflige Armor Crunch 5 s. Lâchée par les Earth Elemental (infobox, WikiLoot). Retirée de Calamity après 2.0.1.005.
     /// Valeurs du wiki : use 27, rareté 5, vente 7 or 20 argent ; élément par les données du wiki.
     /// </summary>

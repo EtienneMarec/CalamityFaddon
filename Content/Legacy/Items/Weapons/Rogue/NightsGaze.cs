@@ -1,4 +1,4 @@
-// Adapté de Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
+// Adapted from Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
 // SPDX-FileCopyrightText: Azafure, LLC
 // SPDX-FileCopyrightText: 2026 Etienne Marec (adaptation)
 // SPDX-License-Identifier: LicenseRef-Calamity
@@ -16,7 +16,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Rogue
 {
     /// <summary>
-    /// Wiki : Night_s Gaze.txt — javelot retiré de Calamity en 2.0.2, porté depuis le code de 2.0.1.005.
+    /// Wiki: Night_s Gaze.txt — javelot retiré de Calamity en 2.0.2, porté depuis le code de 2.0.1.005.
     /// Valeurs du wiki là où elles diffèrent du code (use 19 au lieu de 20, vente 26 or). Recette fournie par le wiki
     /// (WikiRecipes), éléments Dark/Magic/Stab par le système d'éléments.
     /// </summary>

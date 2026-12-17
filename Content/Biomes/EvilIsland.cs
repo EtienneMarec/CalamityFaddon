@@ -11,7 +11,7 @@ using Terraria.WorldBuilding;
 namespace CalamityFandom.Content.Biomes
 {
     /// <summary>
-    /// Wiki : Evil Island.txt — île du ciel faite de l'évil non choisi : Corruption choisie → île de la Crimson dans la moitié
+    /// Wiki: Evil Island.txt — île du ciel faite de l'évil non choisi : Corruption choisie → île de la Crimson dans la moitié
     /// droite (Crimsandstone, Hardened Crimsand, Crimtane Ore, nuages ; maison de Crimtane Brick, murs de verre, table, chaise
     /// et porte de Shadewood, Crimson Chest verrouillé avec les Vampire Knives) ; Crimson choisie → île de la Corruption dans
     /// la moitié gauche (Ebonsandstone, Hardened Ebonsand, Demonite Ore, Ebonstone Brick, Ebonwood, Corruption Chest et

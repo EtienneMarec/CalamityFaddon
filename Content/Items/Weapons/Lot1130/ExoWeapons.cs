@@ -16,12 +16,12 @@ using Terraria.ID;
 using Terraria.ModLoader;
 using Terraria.ModLoader.IO;
 
-// Lot du 30/11 (21) : Exactory Dartshooter, Planetarium, Corrupt Hypno Flute, Quadlens Staff, Vitreomance.
-// Sources absentes : XP-00 Hypnos (Planetarium), Pandora, the Hypnotized Witch (Corrupt Hypno Flute) : TODO avec eux.
+// Batch of 30/11 (21): Exactory Dartshooter, Planetarium, Corrupt Hypno Flute, Quadlens Staff, Vitreomance.
+// Missing sources: XP-00 Hypnos (Planetarium), Pandora, the Hypnotized Witch (Corrupt Hypno Flute): TODO with them.
 
 namespace CalamityFandom.Content.Items.Weapons.Lot1130
 {
-    /// <summary>Debuffs de feu des boules de l'Exactory Dartshooter (« presque tous »).</summary>
+    /// <summary>Fire debuffs of the Exactory Dartshooter's fireballs ("almost all").</summary>
     internal static class ExoFire
     {
         public static void Inflict(NPC target, int time)
@@ -37,11 +37,11 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
     }
 
     /// <summary>
-    /// Wiki : Exactory Dartshooter.txt — fusil à fléchettes : tir normal + 10 boules de feu qui cherchent en courbes (On Fire!,
-    /// Hellfire, Cursed Inferno, Brimstone Flames, Holy Flames, God Slayer Inferno, Dragon Fire). Clic droit : fléchette
-    /// rapide à 2 × les dégâts, 3 fois plus lente à tirer, qui fait pleuvoir 8 à 16 Exo Fireballs du haut de l'écran (selon
-    /// le zoom) : elles traversent tout et suivent des courbes au hasard.
-    /// [choix] Boules à 20 % des dégâts (pluie : 50 %), debuffs 3 s ; pluie de 12 boules autour du curseur.
+    /// Wiki: Exactory Dartshooter.txt — dart rifle: normal shot + 10 fireballs that home in curves (On Fire!,
+    /// Hellfire, Cursed Inferno, Brimstone Flames, Holy Flames, God Slayer Inferno, Dragon Fire). Right click: fast
+    /// dart at 2x damage, 3 times slower to fire, that rains 8 to 16 Exo Fireballs from the top of the screen (depending on
+    /// zoom): they pierce everything and follow random curves.
+    /// [choix] Fireballs at 20% damage (rain: 50%), debuffs 3 s; rain of 12 fireballs around the cursor.
     /// </summary>
     public class ExactoryDartshooter : ModItem
     {
@@ -92,7 +92,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
         public override Vector2? HoldoutOffset() => new Vector2(-14f, 0f);
     }
 
-    /// <summary>Boule de feu exo : ai[0] = 0 tir (cherche, courbe), 1 pluie (traverse tout, courbe au hasard) ; ai[1] = sens de la courbe.</summary>
+    /// <summary>Exo fireball: ai[0] = 0 shot (homes, curves), 1 rain (pierces everything, random curve); ai[1] = curve direction.</summary>
     public class ExactoryFireball : ModProjectile
     {
         public override void SetDefaults()
@@ -140,11 +140,11 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
     }
 
     /// <summary>
-    /// Wiki : Planetarium.txt — baguette : rafale de lasers qui montent tout droit (traversent les ennemis au-dessus du
-    /// joueur) ; sortis par le haut de l'écran, chacun choisit un ennemi au hasard (le boss s'il y en a un à l'écran) et
-    /// redescend du haut de l'écran à sa verticale jusqu'à toucher, puis explose (3 blocs de rayon). Vaporfied, Holy Flames,
-    /// Brimstone Flames : 25 % chacun, 1,5 s. Lâché par XP-00 Hypnos (25 %, TODO).
-    /// [choix] Écart de 6° entre les lasers ; sans cible, le laser disparaît.
+    /// Wiki: Planetarium.txt — wand: burst of lasers going straight up (they pierce enemies above the
+    /// player); once out of the top of the screen, each picks a random enemy (the boss if one is on screen) and
+    /// comes back down from the top of the screen above it until it hits, then explodes (3-block radius). Vaporfied, Holy Flames,
+    /// Brimstone Flames: 25% each, 1.5 s. Dropped by XP-00 Hypnos (25%, TODO).
+    /// [choix] 6° spread between lasers; without a target, the laser disappears.
     /// </summary>
     public class Planetarium : ModItem
     {
@@ -179,7 +179,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
         }
     }
 
-    /// <summary>Laser du Planetarium : ai[0] = 0 monte, 1 descend sur ai[1] (indice du PNJ).</summary>
+    /// <summary>Planetarium laser: ai[0] = 0 going up, 1 coming down on ai[1] (NPC index).</summary>
     public class PlanetariumLaser : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -280,12 +280,12 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
     }
 
     /// <summary>
-    /// Wiki : Corrupt Hypno Flute.txt — notes rouges qui rebondissent et traversent tout pendant 5 s ; Corrupt Hypnotization
-    /// 7 s (60 PV/s). Un ennemi tué sous ce debuff revient en fantôme hypnotisé : même IA, 75 % des dégâts de base de
-    /// l'arme, plus lent, ne prend plus de dégâts et meurt au bout de 80 s. Boss, mini-boss et ennemis de Godseeker Mode
-    /// immunisés. Lâché par Pandora, the Hypnotized Witch (TODO).
-    /// [choix] « Ennemi de Godseeker Mode » = plus de 5000 PV de base ; le fantôme frappe les ennemis qu'il touche (une fois
-    /// par 20 images) et ses projectiles deviennent amicaux ; 40 % plus lent ; pas de butin.
+    /// Wiki: Corrupt Hypno Flute.txt — red notes that bounce and pierce everything for 5 s; Corrupt Hypnotization
+    /// 7 s (60 HP/s). An enemy killed under this debuff comes back as a hypnotized ghost: same AI, 75% of the weapon's
+    /// base damage, slower, takes no more damage and dies after 80 s. Bosses, mini-bosses and Godseeker Mode enemies
+    /// immune. Dropped by Pandora, the Hypnotized Witch (TODO).
+    /// [choix] "Godseeker Mode enemy" = more than 5000 base HP; the ghost hits the enemies it touches (once
+    /// per 20 frames) and its projectiles become friendly; 40% slower; no loot.
     /// </summary>
     public class CorruptHypnoFlute : ModItem
     {
@@ -346,7 +346,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
         public override Color? GetAlpha(Color lightColor) => new Color(255, 40, 60);
     }
 
-    /// <summary>Fantôme hypnotisé (Corrupt Hypno Flute) : attaque les ennemis, 80 s, ne prend plus de dégâts.</summary>
+    /// <summary>Hypnotized ghost (Corrupt Hypno Flute): attacks enemies, 80 s, takes no more damage.</summary>
     public class HypnoGhost : GlobalNPC
     {
         public override bool InstancePerEntity => true;
@@ -421,7 +421,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
         }
     }
 
-    /// <summary>Projectiles des fantômes hypnotisés : amicaux.</summary>
+    /// <summary>Projectiles of hypnotized ghosts: friendly.</summary>
     public class HypnoGhostProjectile : GlobalProjectile
     {
         public override void OnSpawn(Projectile projectile, IEntitySource source)
@@ -435,8 +435,8 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
     }
 
     /// <summary>
-    /// Clic droit maintenu sur un ennemi avec le Quadlens Staff ou la Vitreomance : un sceau grandit sur lui (le sbire lit
-    /// <see cref="Progress"/>). [choix] 2 s pour le Quadlens Staff, 5 s pour la Vitreomance (page) ; l'assaut dure 10 s.
+    /// Right click held on an enemy with the Quadlens Staff or the Vitreomance: a seal grows on it (the minion reads
+    /// <see cref="Progress"/>). [choix] 2 s for the Quadlens Staff, 5 s for the Vitreomance (page); the assault lasts 10 s.
     /// </summary>
     public class SigilPlayer : ModPlayer
     {
@@ -483,10 +483,10 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
     }
 
     /// <summary>
-    /// Wiki : Quadlens Staff.txt — 4 places de sbire pour une masse d'yeux soudés qui tire sur les ennemis ; clic droit
-    /// maintenu sur un ennemi : un sceau grandit ; plein, la masse se sépare en 5 yeux qui assaillent la cible en lâchant
-    /// des feux follets. Une seule masse. [choix] Tir toutes les 25 images (4 éléments à tour de rôle) ; pendant l'assaut,
-    /// chaque œil tire toutes les 20 images et un feu follet part toutes les 30 images ; feux follets à 50 %.
+    /// Wiki: Quadlens Staff.txt — 4 minion slots for a mass of welded eyes that shoots at enemies; right click
+    /// held on an enemy: a seal grows; when full, the mass splits into 5 eyes that assail the target while dropping
+    /// wisps. A single mass. [choix] Shot every 25 frames (4 elements in turn); during the assault,
+    /// each eye shoots every 20 frames and a wisp goes out every 30 frames; wisps at 50%.
     /// </summary>
     public class QuadlensStaff : WikiMinionStaff
     {
@@ -508,10 +508,10 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
     }
 
     /// <summary>
-    /// Wiki : Vitreomance.txt — 5 places de sbire pour 5 Miracle Blighted Eyes qui alternent : foncer en ligne, tirer des
-    /// traits exo qui cherchent, tourner près des ennemis avec des pétales (hitbox plus grande). Clic droit maintenu 5 s sur
-    /// un ennemi : les yeux se placent en étoile autour de lui et tirent de grands rayons exo vers l'intérieur. Un seul
-    /// essaim. [choix] Chaque mode dure 4 s ; rayons toutes les 40 images pendant 10 s.
+    /// Wiki: Vitreomance.txt — 5 minion slots for 5 Miracle Blighted Eyes that alternate: dash in a line, fire
+    /// homing exo bolts, circle near enemies with petals (larger hitbox). Right click held 5 s on
+    /// an enemy: the eyes form a star around it and fire large exo beams inwards. A single
+    /// swarm. [choix] Each mode lasts 4 s; beams every 40 frames for 10 s.
     /// </summary>
     public class Vitreomance : WikiMinionStaff
     {
@@ -545,7 +545,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
         }
     }
 
-    /// <summary>Masse d'yeux élémentaires (Quadlens Staff). Pendant l'assaut, elle se dessine en 5 yeux autour de la cible.</summary>
+    /// <summary>Mass of elemental eyes (Quadlens Staff). During the assault, it is drawn as 5 eyes around the target.</summary>
     public class ElementalEyeMass : WikiMinion
     {
         protected override int BuffType => ModContent.BuffType<ElementalEyeMassBuff>();
@@ -610,7 +610,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
         }
     }
 
-    /// <summary>Trait d'un œil élémentaire : ai[0] = élément (0 feu, 1 glace, 2 poison, 3 électricité).</summary>
+    /// <summary>Bolt of an elemental eye: ai[0] = element (0 fire, 1 ice, 2 poison, 3 electricity).</summary>
     public class EyeBolt : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -644,7 +644,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
         }
     }
 
-    /// <summary>Feu follet de l'assaut du Quadlens Staff : cherche la cible.</summary>
+    /// <summary>Wisp of the Quadlens Staff assault: homes on the target.</summary>
     public class EyeWisp : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -667,7 +667,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
         }
     }
 
-    /// <summary>Miracle Blighted Eye (Vitreomance) : ai[1] = rang dans l'essaim (0-4).</summary>
+    /// <summary>Miracle Blighted Eye (Vitreomance): ai[1] = rank in the swarm (0-4).</summary>
     public class MiracleBlightedEye : WikiMinion
     {
         protected override int BuffType => ModContent.BuffType<MiracleBlightedEyesBuff>();
@@ -690,7 +690,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
             Projectile.scale = 1f;
             if (Sigil.Assault > 0 && Sigil.Target >= 0)
             {
-                // Étoile autour de la cible, rayons vers l'intérieur
+                // Star around the target, beams inwards
                 NPC t = Main.npc[Sigil.Target];
                 Vector2 spot = t.Center + new Vector2(0f, -(t.height / 2f + 180f)).RotatedBy(MathHelper.TwoPi * rank / 5);
                 Projectile.velocity = (spot - Projectile.Center) * 0.2f;
@@ -709,12 +709,12 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
             }
             switch (Mode)
             {
-                case 0: // fonce en ligne
+                case 0: // dashes in a line
                     if (Projectile.ai[0] % 40 == rank * 8)
                         Projectile.velocity = Projectile.SafeDirectionTo(target.Center) * 22f;
                     Projectile.rotation = Projectile.velocity.ToRotation();
                     break;
-                case 1: // traits exo qui cherchent
+                case 1: // homing exo bolts
                 {
                     Vector2 spot = target.Center + new Vector2(260f, 0f).RotatedBy(MathHelper.TwoPi * rank / 5);
                     Projectile.velocity = Vector2.Lerp(Projectile.velocity, (spot - Projectile.Center) * 0.1f, 0.2f);
@@ -724,7 +724,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
                             ModContent.ProjectileType<VitreoBolt>(), Projectile.damage, 1f, Projectile.owner);
                     break;
                 }
-                default: // tourne près de l'ennemi, pétales
+                default: // circles near the enemy, petals
                 {
                     Vector2 spot = target.Center + new Vector2(target.width / 2f + 50f, 0f).RotatedBy(Projectile.ai[0] * 0.08f + MathHelper.TwoPi * rank / 5);
                     Projectile.velocity = (spot - Projectile.Center) * 0.3f;
@@ -756,7 +756,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
         }
     }
 
-    /// <summary>Trait exo d'un Miracle Blighted Eye : cherche les ennemis.</summary>
+    /// <summary>Exo bolt of a Miracle Blighted Eye: homes on enemies.</summary>
     public class VitreoBolt : EyeWisp
     {
         public override void SetDefaults()
@@ -773,7 +773,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
         }
     }
 
-    /// <summary>Grand rayon exo (Vitreomance) : trait de 600 px vers la cible pendant 20 images, traverse.</summary>
+    /// <summary>Large exo beam (Vitreomance): 600 px line towards the target for 20 frames, pierces.</summary>
     public class VitreoBeam : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -828,7 +828,7 @@ namespace CalamityFandom.Content.Buffs
         protected override int MinionType => ModContent.ProjectileType<MiracleBlightedEye>();
     }
 
-    /// <summary>Wiki : Corrupt Hypno Flute.txt — Corrupt Hypnotization : 60 PV/s.</summary>
+    /// <summary>Wiki: Corrupt Hypno Flute.txt — Corrupt Hypnotization: 60 HP/s.</summary>
     public class CorruptHypnotization : WikiDebuff
     {
         protected override int NPCLoss => 60;

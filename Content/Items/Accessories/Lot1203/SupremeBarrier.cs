@@ -16,7 +16,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Accessories.Lot1203
 {
     /// <summary>
-    /// Wiki : Supreme Barrier.txt — covering Shadowspec : 30 défense (infobox), dash « cosmic inferno » de l'Asgardian Aegis
+    /// Wiki: Supreme Barrier.txt — covering Shadowspec : 30 défense (infobox), dash « cosmic inferno » de l'Asgardian Aegis
     /// (God Slayer Inferno 5 s), immunité au recul, aux blocs de feu et aux 32 debuffs de l'infobox, étoiles qui tombent et
     /// invincibilité prolongée quand on est touché, 15 % des dégâts des alliés absorbés au-dessus de 25 % de vie, carapace
     /// sous 50 % de vie, longue invincibilité après un coup de plus de 200. Rareté 14, 40 or. « A mudilaginous curse

@@ -78,7 +78,7 @@ namespace CalamityFandom.Content.NPCs.Lot1203
     }
 
     /// <summary>
-    /// Wiki : Mega Flocko.txt — Ice Biome pendant la Frost Moon : 800 / 1600 PV, 1 défense, 1000 / 2000 dégâts (Cold),
+    /// Wiki: Mega Flocko.txt — Ice Biome pendant la Frost Moon : 800 / 1600 PV, 1 défense, 1000 / 2000 dégâts (Cold),
     /// immunisé à Frozen, Frostburn et Kami Flu ; lance des éclats de glace. 10 or 5 argent. Bannière : « yes ».
     /// [choix] Éclats de l'Ice Queen (FrostShard) par 3 ; apparition : 1 chance sur 10 du tirage de la Frost Moon dans la neige.
     /// </summary>
@@ -143,7 +143,7 @@ namespace CalamityFandom.Content.NPCs.Lot1203
     }
 
     /// <summary>
-    /// Wiki : Green Phantom.txt — Donjon : apparaît quand on tue un Gilded Spirit né d'un Phantom Spirit ; 1200 / 1400 PV,
+    /// Wiki: Green Phantom.txt — Donjon : apparaît quand on tue un Gilded Spirit né d'un Phantom Spirit ; 1200 / 1400 PV,
     /// 23 défense, 200 / 300 dégâts (Dark), immunisé à Kami Flu ; lance des crânes fantômes. 15 or. Bannière : « yes ».
     /// [choix] Crânes = âmes perdues du Ragged Caster (LostSoulHostile) ; la page dit aussi « Phantom Spirit né d'un
     /// Dungeon Spirit », ce qui n'arrive jamais dans Calamity (le Dungeon Spirit n'en fait pas naître) : non exigé.

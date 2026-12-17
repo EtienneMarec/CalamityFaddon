@@ -12,75 +12,75 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Common.Legacy
 {
     /// <summary>
-    /// Armes Rogue (Spy) que Calamity a refaites après 2.0.1.005 : même règle que <see cref="FullFandomRefontes"/> (Full
-    /// Fandom seulement, fonctionnement de 2.0.1.005 que décrit la page ; Calamity++ garde l'arme actuelle ; stats :
-    /// WikiStats). Projectiles dans Content/Legacy/Projectiles/Rogue/LegacyRogueRefontes1205.cs. Les frappes furtives
-    /// restent gérées par Calamity (consommation) ; on remplace seulement les multiplicateurs de l'arme actuelle
-    /// (RogueWeapon.ModifyShootStats) par ceux de 2.0.1.005. Infobulle de la page.
-    /// Lot du 05/12 (151) :
-    /// - Wiki : Glaive.txt — boomerang empilable par 3 (autant de lancers en vol que d'exemplaires) ; frappe furtive 80 %
-    ///   plus rapide qui traverse tout.
-    /// - Wiki : Blazing Star.txt — boomerang empilable par 4 ; frappe furtive : toutes les étoiles de la pile d'un coup, 155 %
-    ///   des dégâts, traversent tout.
-    /// - Wiki : Toxicant Twister.txt — un seul boomerang lent qui vise une cible au bout d'un moment (tiers des dégâts avant) ;
-    ///   frappe furtive 135 % : vise plus vite et lâche du sable.
-    /// Lot du 05/12 (152) :
-    /// - Wiki : Star of Destruction.txt — une grosse mine lente qui traverse les blocs et éclate en éclairs à tête chercheuse,
-    ///   un par ennemi touché (jusqu'à 16) ; frappe furtive : toujours 16 éclairs.
-    /// - Wiki : Molten Amputator.txt — faux boomerang qui lâche des globes de lave sur les ennemis touchés ; frappe furtive : des
-    ///   globes en vol et davantage à l'impact. Le clic droit (« focus » de Calamity) est neutralisé.
-    /// Lot du 05/12 (153) :
-    /// - Wiki : Spear of Destiny.txt — trois lances (−7°, 0°, +7°) : les deux extérieures visent les ennemis, celle du centre
-    ///   est une Ichor Spear ; frappe furtive : les trois visent, traversent les blocs et deux ennemis de plus.
-    /// - Wiki : Exorcism.txt — croix qui tombe, de plus en plus forte, et explose en éclair (plus fort près du centre) ; frappe
-    ///   furtive (115 %) : chargée d'emblée, des étoiles tombent du ciel.
-    /// - Wiki : Cinquedea.txt — dague qui tombe, traverse un ennemi ; frappe furtive : vise les ennemis après en avoir touché un.
-    /// Lot du 05/12 (154) :
-    /// - Wiki : Meteor Fist.txt — poing qui explose ; frappe furtive : ricoche d'ennemi en ennemi jusqu'à 4 fois.
-    /// - Wiki : Deep Wounder.txt — hachette (Armor Crunch, Marked for Death) ; frappe furtive 50 % plus rapide avec traîne
-    ///   d'eau, Crush Depth en plus.
-    /// Lot du 05/12 (155) :
-    /// - Wiki : Cranium Smasher.txt — disques qui roulent (traversent 4 ennemis), un sur 5 explosif ; frappe furtive (175 %) :
-    ///   disque qui explose sur chaque ennemi, en traverse 9 et explose sur les blocs.
-    /// - Wiki : Contaminated Bile.txt — flacon qui éclate en explosion de bile (75 %) ; frappe furtive : explosion plus grande
-    ///   et plus longue.
-    /// Lot du 05/12 (156) :
-    /// - Wiki : Scourge of the Desert.txt — javelot qui accélère ; frappe furtive : traverse 19 ennemis, +20 % par ennemi touché.
-    /// - Wiki : Stormfront Razor.txt — dague qui sème des étincelles ; frappe furtive plus rapide, beaucoup plus d'étincelles.
-    /// Lot du 06/12 (157) :
-    /// - Wiki : Brackish Flask.txt — (Whitewater dans Calamity) flacon qui éclate en eau saumâtre (8 jets et nuages à 50 %,
-    ///   Venom + Poisoned 5 s) ; frappe furtive (85 %) : une lance d'Atlantis jaillit vers le haut (Venom + Poisoned 10 s).
-    /// - Wiki : Duststorm in a Bottle.txt — bouteille qui éclate en nuages de poussière ; frappe furtive : deux fois plus de
-    ///   nuages, plus durables. L'arme actuelle (tenue pour charger, sans furtivité ordinaire) est neutralisée.
-    /// Lot du 06/12 (158) :
-    /// - Wiki : Slick Cane.txt — (Walking Cane dans Calamity) canne balayée qui fait tomber des pièces à chaque coup ; frappe
-    ///   furtive : 1 chance sur 15 d'y ajouter 1 à 3 or. Sans le bonus de vitesse de la Walking Cane.
-    /// Lot du 06/12 (159) :
-    /// - Wiki : Equanimity.txt — disque rapide qui revient (Confused) : éclats de lumière sur les ennemis touchés à l'aller,
-    ///   éclats d'ombre à tête chercheuse au retour ; frappe furtive : les deux sortes à chaque fois.
-    /// Lot du 06/12 (160) :
-    /// - Wiki : Profaned Partisan.txt — lance qui traverse 5 ennemis et explose (Holy Flames 3 s) ; frappe furtive : petites
-    ///   Profaned Spears qui l'accompagnent, rebondissent puis visent les ennemis.
-    /// Lot du 06/12 (161) :
-    /// - Wiki : Shard of Antumbra.txt — javelots consommables (pile de 9999) qui traversent tout en perdant la moitié de leurs
-    ///   dégâts par ennemi, récupérés une fois sur deux ; frappe furtive (150 %) : étoiles à tête chercheuse.
-    /// Lot du 06/12 (162) :
-    /// - Wiki : Sealed Singularity.txt — flacon qui se brise en trou noir (5 s) qui attire les ennemis, et 3 éclats ; frappe
-    ///   furtive (72 %) : trou noir de 8 s qui attire de plus loin et plus fort. L'arme actuelle (tenue pour charger) est
-    ///   neutralisée comme le Duststorm in a Bottle.
-    /// Lot du 06/12 (163) :
-    /// - Wiki : Phantasmal Ruin.txt — lance fantôme qui laisse des âmes perdues (25 %, s'arrêtent sur les blocs) et éclate en
-    ///   esprits fantasmagoriques (10 %) ; frappe furtive (122 %) : des clones de la lance à tête chercheuse à la place des âmes.
-    /// Lot du 06/12 (164) :
-    /// - Wiki : Supernova.txt — bombe qui tombe et explose en grande explosion, 3 ou 4 pointes (60 %) et 6 énergies à tête
-    ///   chercheuse (50 %), débuffs Exo ; frappe furtive (108 %) : des énergies tout au long du vol. L'arme actuelle (tenue pour
-    ///   charger, clic droit) est neutralisée.
-    /// Lot du 06/12 (165) :
-    /// - Wiki : Eclipse_s Fall.txt — javelot qui traverse tout et fait tomber 3 à 5 petites lances à chaque coup ; frappe
-    ///   furtive : se plante 10 s dans l'ennemi et fait tomber des lances en continu.
-    /// Lot du 06/12 (166) :
-    /// - Wiki : Dynamic Pursuer.txt — disque rapide qui revient en accélérant et lance des éclairs (25 %, petite zone
-    ///   d'effet) ; frappe furtive (15 % des dégâts, 120 % de la vitesse) : ricoche 4 fois, explosion de plasma, lasers au retour.
+    /// Rogue (Spy) weapons that Calamity remade after 2.0.1.005: same rule as <see cref="FullFandomRefontes"/> (Full
+    /// Fandom only, behavior of 2.0.1.005 that the page describes; Calamity++ keeps the current weapon; stats:
+    /// WikiStats). Projectiles in Content/Legacy/Projectiles/Rogue/LegacyRogueRefontes1205.cs. Stealth strikes
+    /// stay handled by Calamity (consumption); we only replace the multipliers of the current weapon
+    /// (RogueWeapon.ModifyShootStats) with those of 2.0.1.005. Page tooltip.
+    /// Batch of 05/12 (151):
+    /// - Wiki: Glaive.txt — boomerang stackable to 3 (as many throws in flight as copies); stealth strike 80%
+    ///   faster that pierces everything.
+    /// - Wiki: Blazing Star.txt — boomerang stackable to 4; stealth strike: all the stars of the stack at once, 155%
+    ///   damage, pierce everything.
+    /// - Wiki: Toxicant Twister.txt — a single slow boomerang that targets an enemy after a while (a third of the damage before);
+    ///   stealth strike 135%: targets faster and drops sand.
+    /// Batch of 05/12 (152):
+    /// - Wiki: Star of Destruction.txt — a big slow mine that goes through blocks and bursts into homing bolts,
+    ///   one per enemy hit (up to 16); stealth strike: always 16 bolts.
+    /// - Wiki: Molten Amputator.txt — boomerang scythe that drops lava globs on the enemies hit; stealth strike:
+    ///   globs in flight and more on impact. The right click (Calamity's "focus") is disabled.
+    /// Batch of 05/12 (153):
+    /// - Wiki: Spear of Destiny.txt — three spears (−7°, 0°, +7°): the two outer ones home in on enemies, the center one
+    ///   is an Ichor Spear; stealth strike: all three home in, go through blocks and two more enemies.
+    /// - Wiki: Exorcism.txt — falling cross, stronger and stronger, that explodes into lightning (stronger near the center); stealth
+    ///   strike (115%): charged from the start, stars fall from the sky.
+    /// - Wiki: Cinquedea.txt — falling dagger, pierces one enemy; stealth strike: homes in on enemies after hitting one.
+    /// Batch of 05/12 (154):
+    /// - Wiki: Meteor Fist.txt — fist that explodes; stealth strike: ricochets from enemy to enemy up to 4 times.
+    /// - Wiki: Deep Wounder.txt — hatchet (Armor Crunch, Marked for Death); stealth strike 50% faster with a water
+    ///   trail, Crush Depth on top.
+    /// Batch of 05/12 (155):
+    /// - Wiki: Cranium Smasher.txt — rolling disks (pierce 4 enemies), one in 5 explosive; stealth strike (175%):
+    ///   disk that explodes on each enemy, pierces 9 and explodes on blocks.
+    /// - Wiki: Contaminated Bile.txt — flask that bursts into a bile explosion (75%); stealth strike: bigger
+    ///   and longer explosion.
+    /// Batch of 05/12 (156):
+    /// - Wiki: Scourge of the Desert.txt — javelin that speeds up; stealth strike: pierces 19 enemies, +20% per enemy hit.
+    /// - Wiki: Stormfront Razor.txt — dagger that leaves sparks; faster stealth strike, many more sparks.
+    /// Batch of 06/12 (157):
+    /// - Wiki: Brackish Flask.txt — (Whitewater in Calamity) flask that bursts into brackish water (8 jets and clouds at 50%,
+    ///   Venom + Poisoned 5 s); stealth strike (85%): an Atlantis spear springs upwards (Venom + Poisoned 10 s).
+    /// - Wiki: Duststorm in a Bottle.txt — bottle that bursts into dust clouds; stealth strike: twice as many
+    ///   clouds, longer lasting. The current weapon (held to charge, without ordinary stealth) is disabled.
+    /// Batch of 06/12 (158):
+    /// - Wiki: Slick Cane.txt — (Walking Cane in Calamity) swept cane that drops coins on each hit; stealth
+    ///   strike: 1 chance in 15 to add 1 to 3 gold. Without the Walking Cane's speed bonus.
+    /// Batch of 06/12 (159):
+    /// - Wiki: Equanimity.txt — fast returning disk (Confused): light shards on the enemies hit on the way out,
+    ///   homing shadow shards on the way back; stealth strike: both kinds each time.
+    /// Batch of 06/12 (160):
+    /// - Wiki: Profaned Partisan.txt — spear that pierces 5 enemies and explodes (Holy Flames 3 s); stealth strike: small
+    ///   Profaned Spears that come along, bounce then home in on enemies.
+    /// Batch of 06/12 (161):
+    /// - Wiki: Shard of Antumbra.txt — consumable javelins (stack of 9999) that pierce everything while losing half their
+    ///   damage per enemy, recovered one time in two; stealth strike (150%): homing stars.
+    /// Batch of 06/12 (162):
+    /// - Wiki: Sealed Singularity.txt — flask that shatters into a black hole (5 s) that pulls enemies, and 3 shards; stealth
+    ///   strike (72%): 8 s black hole that pulls from farther and harder. The current weapon (held to charge) is
+    ///   disabled like the Duststorm in a Bottle.
+    /// Batch of 06/12 (163):
+    /// - Wiki: Phantasmal Ruin.txt — phantom spear that leaves lost souls (25%, stop on blocks) and bursts into
+    ///   phantasmal spirits (10%); stealth strike (122%): homing clones of the spear instead of the souls.
+    /// Batch of 06/12 (164):
+    /// - Wiki: Supernova.txt — bomb that falls and explodes in a large explosion, 3 or 4 spikes (60%) and 6 homing
+    ///   energies (50%), Exo debuffs; stealth strike (108%): energies all along the flight. The current weapon (held to
+    ///   charge, right click) is disabled.
+    /// Batch of 06/12 (165):
+    /// - Wiki: Eclipse_s Fall.txt — javelin that pierces everything and drops 3 to 5 small spears on each hit; stealth
+    ///   strike: sticks 10 s in the enemy and drops spears continuously.
+    /// Batch of 06/12 (166):
+    /// - Wiki: Dynamic Pursuer.txt — fast disk that comes back while speeding up and throws lightning bolts (25%, small area
+    ///   of effect); stealth strike (15% damage, 120% speed): ricochets 4 times, plasma explosion, lasers on the way back.
     /// </summary>
     public class FullFandomRefontesRogue : GlobalItem
     {
@@ -97,7 +97,7 @@ namespace CalamityFandom.Common.Legacy
             || entity.type == ModContent.ItemType<ProfanedPartisan>() || entity.type == ModContent.ItemType<ShardofAntumbra>()
             || entity.type == ModContent.ItemType<SealedSingularity>() || entity.type == ModContent.ItemType<PhantasmalRuin>() || entity.type == ModContent.ItemType<Supernova>() || entity.type == ModContent.ItemType<EclipsesFall>() || entity.type == ModContent.ItemType<DynamicPursuer>());
 
-        /// <summary>Multiplicateurs furtifs de 2.0.1.005 (dégâts, vitesse).</summary>
+        /// <summary>Stealth multipliers of 2.0.1.005 (damage, speed).</summary>
         private static (float damage, float velocity) OldStealth(int type)
         {
             if (type == ModContent.ItemType<Glaive>())
@@ -224,7 +224,7 @@ namespace CalamityFandom.Common.Legacy
                 item.shoot = ModContent.ProjectileType<LegacyDynamicPursuer>();
         }
 
-        // Autant de boomerangs en vol que d'exemplaires dans la pile ; Supernova : pas de clic droit (charge de l'arme actuelle)
+        // As many boomerangs in flight as copies in the stack; Supernova: no right click (charge of the current weapon)
         public override bool CanUseItem(Item item, Player player)
         {
             if (item.type == ModContent.ItemType<Supernova>())
@@ -251,7 +251,7 @@ namespace CalamityFandom.Common.Legacy
             bool stealth = player.Calamity().StealthStrikeAvailable();
             if (item.type == ModContent.ItemType<BlazingStar>() && stealth && item.stack > 1)
             {
-                // Toutes les étoiles de la pile, en éventail de ±8°
+                // All the stars of the stack, in a ±8° fan
                 for (int i = 0; i < item.stack; i++)
                 {
                     Vector2 spread = velocity.RotatedBy(MathHelper.Lerp(-MathHelper.ToRadians(8f), MathHelper.ToRadians(8f), i / (float)(item.stack - 1)));
@@ -261,7 +261,7 @@ namespace CalamityFandom.Common.Legacy
             }
             if (item.type == ModContent.ItemType<SpearofDestiny>())
             {
-                // Trois lances ; celle du centre est une Ichor Spear, sauf en frappe furtive
+                // Three spears; the center one is an Ichor Spear, except in a stealth strike
                 for (int angle = -7; angle <= 7; angle += 7)
                 {
                     int spear = angle != 0 || stealth ? item.shoot : ModContent.ProjectileType<LegacyIchorSpear>();
@@ -270,7 +270,7 @@ namespace CalamityFandom.Common.Legacy
                 }
                 return false;
             }
-            // Exorcism : ai[0] = charge (1, ou 2 en frappe furtive), ai[1] = dégâts de base ; Cinquedea : ai[1] = 1 en frappe furtive
+            // Exorcism: ai[0] = charge (1, or 2 in a stealth strike), ai[1] = base damage; Cinquedea: ai[1] = 1 in a stealth strike
             float ai0 = 0f, ai1 = 0f;
             if (item.type == ModContent.ItemType<Exorcism>())
             {
@@ -284,11 +284,11 @@ namespace CalamityFandom.Common.Legacy
             else if (item.type == ModContent.ItemType<StormfrontRazor>())
                 ai1 = stealth ? 10f : 1f;
             else if (item.type == ModContent.ItemType<WalkingCane>())
-                ai0 = Main.rand.NextFloat() * item.shootSpeed * 0.75f * player.direction; // amplitude du balayage
+                ai0 = Main.rand.NextFloat() * item.shootSpeed * 0.75f * player.direction; // sweep amplitude
             int shoot = item.shoot;
             if (item.type == ModContent.ItemType<CraniumSmasher>())
             {
-                // Frappe furtive : disque furtif ; sinon un disque explosif sur 5, à 125 % des dégâts
+                // Stealth strike: stealth disk; otherwise one explosive disk in 5, at 125% damage
                 if (stealth)
                     shoot = ModContent.ProjectileType<LegacyCraniumStealth>();
                 else if (Main.rand.NextBool(5))
@@ -320,11 +320,11 @@ namespace CalamityFandom.Common.Legacy
     }
 
     /// <summary>
-    /// Molten Amputator en Full Fandom : le clic droit de l'arme actuelle (« focus », qui consomme la furtivité) n'existe pas
-    /// en 2.0.1.005 ; on efface le clic droit lu par Calamity (PreUpdate) avant l'utilisation de l'objet (HoldItem).
-    /// Duststorm in a Bottle, Sealed Singularity, Supernova : l'arme actuelle remet la furtivité à zéro (HoldItem) tant que son
-    /// projectile tenu n'existe pas ; on compte un projectile pour ce test (le compte est refait à chaque mise à jour du joueur).
-    /// Slick Cane : pas de bonus de vitesse (+20 % de Calamity quand on tient la Walking Cane, retiré après lui).
+    /// Molten Amputator in Full Fandom: the current weapon's right click ("focus", which consumes stealth) does not exist
+    /// in 2.0.1.005; the right click read by Calamity (PreUpdate) is cleared before the item is used (HoldItem).
+    /// Duststorm in a Bottle, Sealed Singularity, Supernova: the current weapon resets stealth (HoldItem) as long as its
+    /// held projectile does not exist; we count one projectile for that test (the count is redone on each player update).
+    /// Slick Cane: no speed bonus (Calamity's +20% when the Walking Cane is held, removed after it).
     /// </summary>
     public class FullFandomRefontesRoguePlayer : ModPlayer
     {
@@ -349,11 +349,11 @@ namespace CalamityFandom.Common.Legacy
     }
 
     /// <summary>
-    /// Wiki : Elephant Killer.txt — (lot du 06/12, 167) en Full Fandom, l'Elephant Killer de 2.0.1.005 : pistolet sans classe
-    /// de la famille du Magnum (<see cref="Content.Legacy.Items.Weapons.Typeless.FiniteUseGun"/>) qui tire des Magnum Rounds,
-    /// 3 tirs seulement par combat de boss, coups critiques fixes (66 %). Calamity en a fait une arme Rogue lancée (clic
-    /// droit pour tirer) : en Full Fandom, l'objet de Calamity est transformé (classe, munitions, tir, infobulle de la page) ;
-    /// Calamity++ garde l'arme actuelle. Stats : WikiStats ({{mode}} de la page).
+    /// Wiki: Elephant Killer.txt — (batch of 06/12, 167) in Full Fandom, the Elephant Killer of 2.0.1.005: classless pistol
+    /// of the Magnum family (<see cref="Content.Legacy.Items.Weapons.Typeless.FiniteUseGun"/>) that fires Magnum Rounds,
+    /// only 3 shots per boss fight, fixed critical hits (66%). Calamity made it a thrown Rogue weapon (right
+    /// click to shoot): in Full Fandom, Calamity's item is transformed (class, ammo, shot, page tooltip);
+    /// Calamity++ keeps the current weapon. Stats: WikiStats ({{mode}} of the page).
     /// </summary>
     public class FullFandomElephantKiller : GlobalItem
     {
@@ -372,15 +372,15 @@ namespace CalamityFandom.Common.Legacy
             item.noMelee = true;
             item.autoReuse = true;
             item.UseSound = Terraria.ID.SoundID.Item41;
-            // Le tir réel est celui de la munition (MagnumRound) ; Item.shoot ne sert qu'au test de l'arme actuelle
-            // (CanUseItem : aucun projectile Item.shoot du joueur en vol), d'où une balle ordinaire qu'elle ne tire jamais.
+            // The real shot is the ammo's (MagnumRound); Item.shoot is only used for the current weapon's test
+            // (CanUseItem: no Item.shoot projectile of the player in flight), hence an ordinary bullet that it never fires.
             item.shoot = Terraria.ID.ProjectileID.Bullet;
             item.useAmmo = ModContent.ItemType<Content.Legacy.Items.Ammo.MagnumRounds>();
         }
 
         public override void ModifyWeaponCrit(Item item, Player player, ref float crit) => crit = 66f;
 
-        // Pas de clic droit (tir de l'arme actuelle) ; 3 tirs par combat de boss
+        // No right click (shot of the current weapon); 3 shots per boss fight
         public override bool CanUseItem(Item item, Player player) =>
             player.altFunctionUse != 2 && (!CalamityMod.CalPlayer.CalamityPlayer.areThereAnyDamnBosses || TimesUsed < Content.Legacy.Items.Weapons.Typeless.FiniteUseGun.UsesPerBoss);
 

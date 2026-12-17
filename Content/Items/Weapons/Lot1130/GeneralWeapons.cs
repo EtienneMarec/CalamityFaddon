@@ -10,17 +10,17 @@ using Terraria.GameContent;
 using Terraria.ID;
 using Terraria.ModLoader;
 
-// Lot du 30/11 (19) : armes vendues par The General (Content/NPCs/TheGeneral) : Snowgrave, Wreath of Belial, Halberd of the Holidays.
+// Batch of 30/11 (19): weapons sold by The General (Content/NPCs/TheGeneral): Snowgrave, Wreath of Belial, Halberd of the Holidays.
 
 namespace CalamityFandom.Content.Items.Weapons.Lot1130
 {
     /// <summary>
-    /// Wiki : Snowgrave.txt — sort : un sceau de flocon se charge 3 s sous le curseur, puis une colossale fontaine de neige
-    /// et de glace jaillit 10 s : elle tue d'un coup les ennemis normaux et inflige de lourds dégâts aux boss ; Frostburn 3 s,
-    /// Glacial State 0,5 s ; ensuite, 1 minute sans pouvoir relancer le sort. 200 de mana. Vendu 80 or par The General.
-    /// [choix] Utilisation de 30 images (le « use = 1480 » du wiki bloquerait le joueur 25 s) ; le sceau se pose sur le sol
-    /// sous le curseur (premier bloc plein, sinon au curseur) ; fontaine de 8 blocs de large sur 75 de haut, un coup toutes
-    /// les 10 images ; la minute d'attente commence quand la fontaine s'éteint (13 s après le sort).
+    /// Wiki: Snowgrave.txt — spell: a snowflake seal charges for 3 s under the cursor, then a colossal fountain of snow
+    /// and ice bursts out for 10 s: it kills normal enemies in one hit and deals heavy damage to bosses; Frostburn 3 s,
+    /// Glacial State 0.5 s; then, 1 minute without being able to cast the spell again. 200 mana. Sold for 80 gold by The General.
+    /// [choix] Use time of 30 frames (the wiki's "use = 1480" would lock the player for 25 s); the seal is placed on the ground
+    /// under the cursor (first solid block, otherwise at the cursor); fountain 8 blocks wide and 75 tall, one hit every
+    /// 10 frames; the minute of waiting starts when the fountain dies out (13 s after the spell).
     /// </summary>
     public class Snowgrave : ModItem
     {
@@ -75,7 +75,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
         }
     }
 
-    /// <summary>Sceau puis fontaine de Snowgrave (ai[0] = temps écoulé). Le centre est au pied de la fontaine.</summary>
+    /// <summary>Snowgrave seal then fountain (ai[0] = elapsed time). The center is at the foot of the fountain.</summary>
     public class SnowgraveSigil : ModProjectile
     {
         public const int Charge = 180, Duration = 600, Width = 128, Height = 1200;
@@ -141,7 +141,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
             target.AddBuff(ModContent.BuffType<GlacialState>(), 30);
         }
 
-        /// <summary>Ennemi « normal » : ni boss, ni segment de boss, ni compté comme boss.</summary>
+        /// <summary>"Normal" enemy: not a boss, not a boss segment, not counted as a boss.</summary>
         public static bool IsNormal(NPC npc)
         {
             if (npc.boss || NPCID.Sets.ShouldBeCountedAsBoss[npc.type] || npc.dontTakeDamage)
@@ -153,11 +153,11 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
     }
 
     /// <summary>
-    /// Wiki : Wreath of Belial.txt — couronne festive qui grossit en avançant jusqu'à toucher un bloc ou durer 10 s, puis
-    /// explose en 6 à 8 éclats de glace ; Glacial State 2 s. Frappe furtive : la couronne devient noire et aspire les
-    /// ennemis proches, qui restent prisonniers jusqu'à l'explosion. Vendue 80 or par The General.
-    /// [choix] Taille de 0,5 à 2 en 10 s ; la couronne traverse les ennemis (un coup toutes les 20 images) ; éclats à 50 %
-    /// des dégâts ; aspiration à 25 blocs, pas les boss.
+    /// Wiki: Wreath of Belial.txt — festive wreath that grows as it moves until it touches a block or lasts 10 s, then
+    /// explodes into 6 to 8 ice shards; Glacial State 2 s. Stealth strike: the wreath turns black and sucks in
+    /// nearby enemies, which stay trapped until the explosion. Sold for 80 gold by The General.
+    /// [choix] Size from 0.5 to 2 over 10 s; the wreath pierces enemies (one hit every 20 frames); shards at 50%
+    /// damage; suction within 25 blocks, not bosses.
     /// </summary>
     public class WreathofBelial : ModItem
     {
@@ -278,11 +278,11 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
     }
 
     /// <summary>
-    /// Wiki : Halberd of the Holidays.txt — épée qui lance des sacs-cadeaux rebondissants (2 chances sur 3 rouge, sinon
-    /// vert) ; un sac explose très fort après deux rebonds ou deux ennemis touchés ; en route, il laisse toutes les 0,25 s
-    /// un nuage de spores de sa couleur à 75 % de ses dégâts. Vert : Cursed Inferno 2 s ; rouge : On Fire! 5 s. Vendue
-    /// 1 Cosmilite Coin par The General après The Devourer of Gods. [choix] Explosion de 10 blocs de rayon, aux dégâts du
-    /// sac ; nuages de 1 s, immobiles.
+    /// Wiki: Halberd of the Holidays.txt — sword that throws bouncing gift bags (2 chances out of 3 red, otherwise
+    /// green); a bag explodes very hard after two bounces or two enemies hit; on the way, every 0.25 s it leaves
+    /// a spore cloud of its color at 75% of its damage. Green: Cursed Inferno 2 s; red: On Fire! 5 s. Sold for
+    /// 1 Cosmilite Coin by The General after The Devourer of Gods. [choix] Explosion with a 10-block radius, at the bag's
+    /// damage; 1 s clouds, motionless.
     /// </summary>
     public class HalberdoftheHolidays : ModItem
     {
@@ -313,7 +313,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
         }
     }
 
-    /// <summary>Sac-cadeau rouge (On Fire! 5 s) ; <see cref="HolidayGreenBag"/> en hérite.</summary>
+    /// <summary>Red gift bag (On Fire! 5 s); <see cref="HolidayGreenBag"/> inherits from it.</summary>
     public class HolidayRedBag : ModProjectile
     {
         protected virtual int Cloud => ModContent.ProjectileType<HolidayRedCloud>();
@@ -376,7 +376,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
         public override void Inflict(NPC target) => target.AddBuff(BuffID.CursedInferno, 120);
     }
 
-    /// <summary>Explosion d'un sac (ai[0] = 1 : vert).</summary>
+    /// <summary>Explosion of a bag (ai[0] = 1: green).</summary>
     public class HolidayBlast : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";

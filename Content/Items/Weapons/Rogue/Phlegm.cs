@@ -11,7 +11,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Weapons.Rogue
 {
     /// <summary>
-    /// Wiki : Phlegm.txt — javelot spy inventé par le wiki, lâché par le Plaguebringer Goliath (WikiLoot) : laisse une
+    /// Wiki: Phlegm.txt — javelot spy inventé par le wiki, lâché par le Plaguebringer Goliath (WikiLoot) : laisse une
     /// traînée de glaires qui inflige Plague (2 s) et Slow aux ennemis en dessous ; tête chercheuse très forte (Notes) ;
     /// attaque furtive : le joueur éternue. Valeurs du wiki : 26 dégâts, recul 2, vélocité 20, use 19, rareté 8, vente
     /// 7 or 20 argent. [choix] Non consommable (pas de pile dans l'infobox) ; l'éternuement projette 6 glaires devant le

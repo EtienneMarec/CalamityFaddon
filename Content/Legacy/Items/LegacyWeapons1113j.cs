@@ -1,4 +1,4 @@
-// Adapté de Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
+// Adapted from Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
 // SPDX-FileCopyrightText: Azafure, LLC
 // SPDX-FileCopyrightText: 2026 Etienne Marec (adaptation)
 // SPDX-License-Identifier: LicenseRef-Calamity
@@ -20,7 +20,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki : Elemental Excalibur.txt — chaque coup lance un rayon d'une couleur différente, dans un ordre fixe (13 couleurs,
+    /// Wiki: Elemental Excalibur.txt — chaque coup lance un rayon d'une couleur différente, dans un ordre fixe (13 couleurs,
     /// chacune avec son comportement) ; coups directs : soigne de 10 à 19 PV ; clic droit : coup de vraie mêlée à dégâts
     /// doublés ; Exo Freeze 1 s, Holy Flames 4 s, Frostburn 5 s, On Fire! 6 s. Rareté arc-en-ciel sans être un objet Expert.
     /// </summary>

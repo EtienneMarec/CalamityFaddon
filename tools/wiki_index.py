@@ -322,7 +322,7 @@ def parse_page(text):
 
 
 def load_implemented():
-    """Pages déjà traitées : tout .cs du mod contenant « Wiki : <fichier>.txt » dans un commentaire."""
+    """Pages déjà traitées : tout .cs du mod contenant « Wiki: <fichier>.txt » dans un commentaire."""
     done = {}
     paths = glob.glob(os.path.join(ROOT, "Content", "**", "*.cs"), recursive=True) + \
         glob.glob(os.path.join(ROOT, "Common", "**", "*.cs"), recursive=True)

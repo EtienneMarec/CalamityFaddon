@@ -17,7 +17,7 @@ using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 namespace CalamityFandom.Content.NPCs.Lot1203
 {
     /// <summary>
-    /// Wiki : Catfish (enemy).txt — Sulphurous Sea, avant le Hardmode : 120 / 240 PV, 12 défense, 30 / 60 dégâts (Poison),
+    /// Wiki: Catfish (enemy).txt — Sulphurous Sea, avant le Hardmode : 120 / 240 PV, 12 défense, 30 / 60 dégâts (Poison),
     /// Irradiated 3 s ; nage paisiblement jusqu'à ce que le joueur approche ou le frappe, puis fonce sur lui. 12 argent.
     /// [choix] « Knockback 20 % / 28 % » lu comme la part de recul subie (0,2 / 0,28) ; il remarque le joueur à 15 blocs
     /// (s'il le voit) ; apparition : eau de la Sulphurous Sea, poids 0,15. Hors de l'eau : il retombe et se débat.
@@ -132,7 +132,7 @@ namespace CalamityFandom.Content.NPCs.Lot1203
     }
 
     /// <summary>
-    /// Wiki : Godslayerling.txt — créature rare du ciel, post-Moon Lord (« Godseeker Mode ») : 100 PV, 20 défense, immunisé
+    /// Wiki: Godslayerling.txt — créature rare du ciel, post-Moon Lord (« Godseeker Mode ») : 100 PV, 20 défense, immunisé
     /// à God Slayer Inferno ; vole au hasard sans s'occuper du joueur. Tuée, elle laisse un petit orbe violet immobile qui,
     /// quelques secondes après, crache très vite des boules de feu dans toutes les directions (200 / 300 / 400 / 500).
     /// [choix] Apparition : 1 % du tirage dans le ciel après la Moon Lord ; orbe : 3 s d'attente puis 2 s de tir, 2 boules

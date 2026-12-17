@@ -18,18 +18,18 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Common.Stamina
 {
     /// <summary>
-    /// Wiki : Stamina Meter.txt — jauge d'endurance de la Revengeance, débloquée avec la Rage et l'Adrénaline par le
-    /// Metabolic Converter. Pleine à l'apparition (base 100, jusqu'à 1852 avec les bonus), elle baisse selon les causes de la
-    /// page ; à 0, Panic Attack : au moins 9 s (infobox), puis tant que la jauge reste à 0 ([validé] 30/11) ; la troisième
-    /// fois dans la même vie, Dark Statis arrive 20 à 40 s plus tard. Remplie en mourant ou en revenant dans le monde.
-    /// Calamity++ : allègements de <see cref="StaminaBalance"/> (Balance/stamina.json). Choix : `docs/decisions.md`,
-    /// « Stamina Meter ».
+    /// Wiki: Stamina Meter.txt — Revengeance stamina meter, unlocked together with Rage and Adrenaline by the
+    /// Metabolic Converter. Full on spawn (base 100, up to 1852 with bonuses), it drops for the causes on the
+    /// page; at 0, Panic Attack: at least 9 s (infobox), then as long as the meter stays at 0 ([validé] 30/11); the third
+    /// time in the same life, Dark Statis comes 20 to 40 s later. Refilled on death or when coming back into the world.
+    /// Calamity++: reductions of <see cref="StaminaBalance"/> (Balance/stamina.json). Choices: `docs/decisions.md`,
+    /// "Stamina Meter".
     /// </summary>
     public class StaminaPlayer : ModPlayer
     {
         public const int BaseMax = 100;
 
-        /// <summary>Bonus d'endurance maximale des objets permanents (page Stamina Meter, YashBrowns).</summary>
+        /// <summary>Max stamina bonus from permanent items (Stamina Meter page, YashBrowns).</summary>
         public static readonly (string booster, int amount)[] Upgrades =
         {
             (nameof(DustBunny), 100), (nameof(MagmaBooster), 150), (nameof(EverInk), 250), (nameof(YashBrowns), 250),
@@ -38,9 +38,9 @@ namespace CalamityFandom.Common.Stamina
 
         public float Stamina = BaseMax;
         public int ZeroesThisLife;
-        /// <summary>Debug Stamina Disabler équipé : la mécanique est coupée (remis à faux chaque image).</summary>
+        /// <summary>Debug Stamina Disabler equipped: the mechanic is off (reset to false every frame).</summary>
         public bool Disabled;
-        /// <summary>Images avant l'arrivée de Dark Statis (-1 : rien de prévu).</summary>
+        /// <summary>Frames before Dark Statis arrives (-1: nothing planned).</summary>
         public int StatisTimer = -1;
 
         private int flyFrames;
@@ -52,20 +52,20 @@ namespace CalamityFandom.Common.Stamina
 
         public int Max => BaseMax + Upgrades.Where(u => Boosters.Used.Contains(u.booster)).Sum(u => u.amount);
 
-        /// <summary>Revengeance, après le Metabolic Converter (comme la Rage et l'Adrénaline).</summary>
+        /// <summary>Revengeance, after the Metabolic Converter (like Rage and Adrenaline).</summary>
         public bool Active => !Disabled && CalamityWorld.revenge && Player.GetModPlayer<MetabolicPlayer>().Converted;
 
         /// <summary>
-        /// Cookie Bunny : toutes les pertes divisées par deux (sauf le Stylist et la Zoologist) ; Calamity++ : divisées en plus
-        /// par <see cref="StaminaBalance.LossDivisor"/>.
+        /// Cookie Bunny: all losses halved (except the Stylist and the Zoologist); Calamity++: further divided
+        /// by <see cref="StaminaBalance.LossDivisor"/>.
         /// </summary>
         private float LossFactor(bool alreadyReduced) => (Boosters.Used.Contains(nameof(CookieBunny)) ? 0.5f : 1f)
             / (alreadyReduced ? 1f : Math.Max(1f, StaminaBalance.Current.LossDivisor));
 
         public static StaminaPlayer Get(Player player) => player.GetModPlayer<StaminaPlayer>();
 
-        /// <param name="alreadyReduced">Perte déjà allégée par Balance/stamina.json (vol, Stylist, poussières) : pas de
-        /// division par LossDivisor en plus (décision du 03/12).</param>
+        /// <param name="alreadyReduced">Loss already reduced by Balance/stamina.json (flight, Stylist, dust): no
+        /// extra division by LossDivisor (decision of 03/12).</param>
         public void Lose(float amount, bool alreadyReduced = false)
         {
             if (!Active || Player.HasBuff<PanicAttack>() || amount <= 0f)
@@ -87,7 +87,7 @@ namespace CalamityFandom.Common.Stamina
 
         private void Refill() => Stamina = Max;
 
-        /// <summary>Gain d'endurance (PNJ, repos, potion) : possible même pendant une Panic Attack, qui s'arrête alors.</summary>
+        /// <summary>Stamina gain (NPC, rest, potion): possible even during a Panic Attack, which then stops.</summary>
         public void Gain(float amount)
         {
             if (Active && amount > 0f)
@@ -98,7 +98,7 @@ namespace CalamityFandom.Common.Stamina
         {
             if (Player.HasBuff<PanicAttack>())
             {
-                // Plus aucun dash (Calamity et vanilla)
+                // No dash at all (Calamity and vanilla)
                 Player.Calamity().blockAllDashes = true;
                 Player.dashType = 0;
                 Player.dashDelay = Math.Max(Player.dashDelay, 2);
@@ -121,9 +121,9 @@ namespace CalamityFandom.Common.Stamina
             }
             Stamina = Math.Min(Stamina, Max);
             bool panicking = Player.HasBuff<PanicAttack>();
-            // Panic Attack : au moins ses 9 s, puis tant que la jauge reste à 0 ([validé] 30/11, 2e retour : avant, la jauge
-            // repartait pleine à la fin) ; seuls les PNJ, la mort, la reconnexion (et en Calamity++ le repos, la potion)
-            // la font remonter
+            // Panic Attack: at least its 9 s, then as long as the meter stays at 0 ([validé] 30/11, 2nd feedback: before, the meter
+            // came back full at the end); only NPCs, death, reconnecting (and in Calamity++ rest, the potion)
+            // bring it back up
             if (panicking && Stamina <= 0f)
             {
                 int index = Player.FindBuffIndex(ModContent.BuffType<PanicAttack>());
@@ -146,8 +146,8 @@ namespace CalamityFandom.Common.Stamina
                 if (++dustCheck >= StaminaBalance.Current.DustLossInterval)
                 {
                     dustCheck = 0;
-                    // « Hitting the dust cap of 1000 » : 1 point par demi-seconde tant qu'il y a 1000 poussières ou plus
-                    // (Calamity++ : toutes les 5 s)
+                    // "Hitting the dust cap of 1000": 1 point per half second while there are 1000 dust or more
+                    // (Calamity++: every 5 s)
                     if (Main.dust.Count(d => d.active) >= 1000)
                         Lose(1f, alreadyReduced: true);
                 }
@@ -162,12 +162,12 @@ namespace CalamityFandom.Common.Stamina
             }
         }
 
-        /// <summary>[choix] « close proximity to enemies » : un ennemi hostile à moins de 20 blocs.</summary>
+        /// <summary>[choix] "close proximity to enemies": a hostile enemy within 20 blocks.</summary>
         private bool EnemyNear => Main.npc.Any(n => n.active && !n.friendly && !n.townNPC && n.lifeMax > 5 && n.damage > 0 && n.Distance(Player.Center) < 20 * 16f);
 
         /// <summary>
-        /// Calamity++ : la jauge remonte au repos, sans ennemi proche ni boss ; plus vite assis, couché ou près d'un feu de
-        /// camp (Balance/stamina.json). Rien en Full Fandom (la page ne connaît que les PNJ, la mort et la reconnexion).
+        /// Calamity++: the meter goes back up at rest, with no enemy nearby and no boss; faster when sitting, lying down or near a
+        /// campfire (Balance/stamina.json). Nothing in Full Fandom (the page only knows NPCs, death and reconnecting).
         /// </summary>
         private void Rest()
         {
@@ -178,7 +178,7 @@ namespace CalamityFandom.Common.Stamina
             Gain((comfy ? b.ComfortPerSecond : b.RestPerSecond) / 60f);
         }
 
-        /// <summary>Pertes continues, en points par seconde.</summary>
+        /// <summary>Continuous losses, in points per second.</summary>
         private float LossPerSecond()
         {
             var cal = Player.Calamity();
@@ -193,14 +193,14 @@ namespace CalamityFandom.Common.Stamina
                 rate += 1f / 80f;
             if (Player.channel && Player.itemAnimation > 0 && DrainingWeapons.Contains(Player.HeldItem.type))
                 rate += 1f;
-            // Dormant Brimseeker : 1 point par minute pour chaque Brimseeker au-delà du premier
+            // Dormant Brimseeker: 1 point per minute for each Brimseeker beyond the first
             int seekers = Player.ownedProjectileCounts[ModContent.ProjectileType<DormantBrimseekerBab>()];
             if (seekers > 1)
                 rate += seekers / 60f;
             return rate;
         }
 
-        /// <summary>Discussion avec un PNJ : le Stylist et la Zoologist vident la jauge ; les autres la changent de 5 par seconde.</summary>
+        /// <summary>Talking with an NPC: the Stylist and the Zoologist empty the meter; the others change it by 5 per second.</summary>
         private void Talk()
         {
             if (Player.talkNPC < 0)
@@ -208,7 +208,7 @@ namespace CalamityFandom.Common.Stamina
             int type = Main.npc[Player.talkNPC].type;
             if (type is NPCID.Stylist or NPCID.BestiaryGirl)
             {
-                // Calamity++ : baisse de quelques points par seconde au lieu de tout vider
+                // Calamity++: drops by a few points per second instead of emptying it all
                 float drain = StaminaBalance.Current.StylistDrainPerSecond;
                 if (drain > 0f)
                     Lose(drain / 60f, alreadyReduced: true);
@@ -216,15 +216,15 @@ namespace CalamityFandom.Common.Stamina
                     Stamina = 0f;
                 return;
             }
-            // [choix, à valider] La page dit « decreasing » sous le titre « Gaining Stamina » : Full Fandom tel quel,
-            // Calamity++ remonte de 5 par seconde (le sens évident de la section)
+            // [choix, to be validated] The page says "decreasing" under the "Gaining Stamina" title: Full Fandom as is,
+            // Calamity++ goes up by 5 per second (the obvious meaning of the section)
             if (FandomMode.IsFull)
                 Lose(5f / 60f);
             else
                 Gain(5f / 60f);
         }
 
-        /// <summary>« Flying for more than 1 second decreases Stamina by 90 points per life » : une fois par vie (Calamity++ : 20).</summary>
+        /// <summary>"Flying for more than 1 second decreases Stamina by 90 points per life": once per life (Calamity++: 20).</summary>
         private void Flight()
         {
             bool flying = Player.wingsLogic > 0 && Player.controlJump && Player.velocity.Y != 0f && Player.wingTime < Player.wingTimeMax
@@ -245,26 +245,26 @@ namespace CalamityFandom.Common.Stamina
 
         private static HashSet<int> drainingWeapons;
 
-        /// <summary>Armes à rayon tenu de la page : Sparkling Empress, Last Prism, Cruel Jewel, Yharim's Crystal.</summary>
+        /// <summary>Held beam weapons from the page: Sparkling Empress, Last Prism, Cruel Jewel, Yharim's Crystal.</summary>
         private static HashSet<int> DrainingWeapons => drainingWeapons ??= new HashSet<int>(
             new[] { "Sparkling Empress", "Last Prism", "Cruel Jewel", "Yharim's Crystal" }.Select(WikiRecipes.ResolveItem).Where(t => t > 0));
     }
 
     /// <summary>
-    /// Allègements de la Stamina en Calamity++ (Balance/stamina.json, [validé] 30/11, 2e retour) ; en Full Fandom et en
-    /// Minimal, les valeurs de la page (celles par défaut ici).
+    /// Stamina reductions in Calamity++ (Balance/stamina.json, [validé] 30/11, 2nd feedback); in Full Fandom and in
+    /// Minimal, the page's values (the defaults here).
     /// </summary>
     public class StaminaBalance
     {
         public float LossDivisor { get; set; } = 1f;
         public float FlightLoss { get; set; } = 90f;
-        /// <summary>Stylist, Zoologist : points perdus par seconde de discussion ; 0 = la jauge est vidée d'un coup (page).</summary>
+        /// <summary>Stylist, Zoologist: points lost per second of talking; 0 = the meter is emptied at once (page).</summary>
         public float StylistDrainPerSecond { get; set; }
-        /// <summary>Images entre deux pertes d'un point au plafond de poussières (page : une demi-seconde).</summary>
+        /// <summary>Frames between two one-point losses at the dust cap (page: half a second).</summary>
         public int DustLossInterval { get; set; } = 30;
         public float RestPerSecond { get; set; }
         public float ComfortPerSecond { get; set; }
-        /// <summary>La Stamina Draught (potion inventée) se fabrique.</summary>
+        /// <summary>The Stamina Draught (invented potion) can be crafted.</summary>
         public bool Draught { get; set; }
 
         public static StaminaBalance Current { get; private set; } = new();
@@ -284,7 +284,7 @@ namespace CalamityFandom.Common.Stamina
         public override void PostSetupContent() => StaminaBalance.Load(Mod);
     }
 
-    /// <summary>Boules de neige (1 point par 40) et minerai astral (1 point par 20 blocs).</summary>
+    /// <summary>Snowballs (1 point per 40) and astral ore (1 point per 20 blocks).</summary>
     public class StaminaSources : GlobalProjectile
     {
         public override void OnSpawn(Projectile projectile, IEntitySource source)

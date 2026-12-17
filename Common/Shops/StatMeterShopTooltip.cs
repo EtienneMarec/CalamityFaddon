@@ -6,8 +6,8 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Common.Shops
 {
     /// <summary>
-    /// Stat Meter de Calamity en vente chez le Goblin Tinkerer : seules ses deux lignes de description restent, sans les
-    /// statistiques du joueur (retour du 07/12 : sinon l'acheter ne servirait à rien ; même règle que les Level Meters).
+    /// Calamity's Stat Meter sold by the Goblin Tinkerer: only its two description lines remain, without the
+    /// player's statistics (feedback of 07/12: otherwise buying it would be pointless; same rule as the Level Meters).
     /// </summary>
     public class StatMeterShopTooltip : GlobalItem
     {
@@ -17,7 +17,7 @@ namespace CalamityFandom.Common.Shops
         {
             if (!item.isAShopItem)
                 return;
-            // Tooltip0 et Tooltip1 : description ; les suivantes portent [REV], [ITEMS], [GENERIC], [ABYSS]
+            // Tooltip0 and Tooltip1: description; the following ones carry [REV], [ITEMS], [GENERIC], [ABYSS]
             tooltips.RemoveAll(t => t.Mod == "Terraria" && t.Name.StartsWith("Tooltip") && int.TryParse(t.Name[7..], out int n) && n >= 2);
         }
     }

@@ -20,7 +20,7 @@ using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 namespace CalamityFandom.Content.NPCs.Exodygen
 {
     /// <summary>
-    /// Wiki : Exodygen.txt — superboss de l'Épilogue, « un dieu qui prend l'apparence d'un slime », invoqué par l'Eschaton.
+    /// Wiki: Exodygen.txt — superboss de l'Épilogue, « un dieu qui prend l'apparence d'un slime », invoqué par l'Eschaton.
     /// Phase 1 : téléportations avec éventail d'Exoblade beams qui accélèrent ; ruées gauche-droite avec un cercle d'Exolights
     /// autour du joueur ; éventails d'Exolights au hasard d'en haut. Phase 2 (75 %) : deux croix sur le joueur d'où des
     /// tourelles tirent ; 3 rayons (horizontaux puis verticaux) qu'il traverse en fonçant ; Gauss Nuke lente et rapides.
@@ -1020,7 +1020,7 @@ namespace CalamityFandom.Content.NPCs.Exodygen
     }
 
     /// <summary>
-    /// Wiki : Eschaton.txt — invoque Exodygen (non consommable) si la Vision of the Tyrant a été vaincue. [choix] La Vision of the
+    /// Wiki: Eschaton.txt — invoque Exodygen (non consommable) si la Vision of the Tyrant a été vaincue. [choix] La Vision of the
     /// Tyrant n'existe pas encore : après la Boss Rush (la page d'Exodygen : « meant after the Boss Rush »). Recette par
     /// WikiRecipes.
     /// </summary>

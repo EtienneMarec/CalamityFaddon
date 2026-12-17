@@ -19,7 +19,7 @@ using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 namespace CalamityFandom.Content.NPCs.Hydrogen
 {
     /// <summary>
-    /// Wiki : Hydrogen.txt — boss Hardmode du Sunken Sea (route élémentaire), peu de vie mais des projectiles très
+    /// Wiki: Hydrogen.txt — boss Hardmode du Sunken Sea (route élémentaire), peu de vie mais des projectiles très
     /// destructeurs : 1) bombes de son bouclier aux explosions de tailles diverses (les bombes rouillées et les obus coulent
     /// parfois sans exploser) ; il vise aussi les PNJ vivants des environs (sauf ceux du Sunken Sea) ; 2) des bulles annoncent
     /// la phase, et les bombes qui explosent lâchent des bulles qui montent ; 3) à 0 PV, lui et ses bombes clignotent en rouge,
@@ -362,7 +362,7 @@ namespace CalamityFandom.Content.NPCs.Hydrogen
 namespace CalamityFandom.Content.NPCs.Hydrogen
 {
     /// <summary>
-    /// Wiki : Dihydrogen Monoxide.txt — Hydrogen en plus fort (« secret boss » optionnel de la route élémentaire) : vie, dégâts,
+    /// Wiki: Dihydrogen Monoxide.txt — Hydrogen en plus fort (« secret boss » optionnel de la route élémentaire) : vie, dégâts,
     /// défense 48, réduction des dégâts 40 % ; dix fois plus de bulles ; il épargne l'Angler (« they drink tea every
     /// thursday ») ; explosion finale de 19 998 sur 2000 blocs, clignote rouge et bleu ; Death : téléportation très rapide.
     /// Invocation : cinq minutes à attaquer dans le Sunken Sea (« More Sunkener Sea » n'existe pas), après Hydrogen. Butin de

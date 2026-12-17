@@ -7,7 +7,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Accessories
 {
     /// <summary>
-    /// Wiki : Worm Meal.txt — quand un sbire touche un ennemi, il lâche 1 ou 2 vers parasites (5 au plus) : ils courent au sol,
+    /// Wiki: Worm Meal.txt — quand un sbire touche un ennemi, il lâche 1 ou 2 vers parasites (5 au plus) : ils courent au sol,
     /// sautent haut, s'accrochent à un ennemi et le mordent toutes les 0,66 s (12 dégâts d'invocation, Confused et Slow 2 s),
     /// puis explosent après 2 s de morsure, ou après 5 s sans cible. Recette du wiki (Gullet Worm, 3 Stinkfish).
     /// [choix] Vers dessinés avec le sprite du Gullet Worm (l'image de la page) ; ils comptent les attaques des sbires et

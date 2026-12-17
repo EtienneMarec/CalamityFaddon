@@ -1,4 +1,4 @@
-// Adapté de Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
+// Adapted from Calamity Mod 2.0.1.005, © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
 // SPDX-FileCopyrightText: Azafure, LLC
 // SPDX-FileCopyrightText: 2026 Etienne Marec (adaptation)
 // SPDX-License-Identifier: LicenseRef-Calamity
@@ -49,7 +49,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Ranged
     }
 
     /// <summary>
-    /// Wiki : Elemental Eruption.txt — trois ou quatre flammes arc-en-ciel en gerbe, qui traversent un ennemi (Plague,
+    /// Wiki: Elemental Eruption.txt — trois ou quatre flammes arc-en-ciel en gerbe, qui traversent un ennemi (Plague,
     /// Brimstone Flames, On Fire!, Frostburn : l'« Elemental Mix » de la page) ; 90 % de gel économisé. Renommé Chromatic
     /// Eruption et refait par Calamity.
     /// </summary>
@@ -73,7 +73,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Ranged
     }
 
     /// <summary>
-    /// Wiki : God_s Bellows.txt — longue flamme verte et violette qui traverse tout (pas les blocs), trois par usage ;
+    /// Wiki: God_s Bellows.txt — longue flamme verte et violette qui traverse tout (pas les blocs), trois par usage ;
     /// 70 % de gel économisé. Renommé Dead Sun's Wind et refait par Calamity.
     /// </summary>
     public class GodsBellows : LegacyFlamethrower
@@ -89,7 +89,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Ranged
     }
 
     /// <summary>
-    /// Wiki : Terra Flameburster.txt — longue flamme verte qui traverse les ennemis (pas les blocs), cinq par usage,
+    /// Wiki: Terra Flameburster.txt — longue flamme verte qui traverse les ennemis (pas les blocs), cinq par usage,
     /// Cursed Inferno et On Fire! ; 80 % de gel économisé. Renommé Wildfire Bloom et refait par Calamity.
     /// </summary>
     public class TerraFlameburster : LegacyFlamethrower

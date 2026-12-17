@@ -5,7 +5,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Armor
 {
     /// <summary>
-    /// Wiki : Wulfrum Hardhat.txt — casque d'avant Hardmode, 2 défense, immunité aux pièges ; obtenu en apprivoisant The
+    /// Wiki: Wulfrum Hardhat.txt — casque d'avant Hardmode, 2 défense, immunité aux pièges ; obtenu en apprivoisant The
     /// Inventors (récompense de la page Taming). [choix] Pièges = projectiles marqués « trap » par le jeu (fléchettes,
     /// lances, boules à pointes, flammes, explosifs des pièges) et rochers.
     /// [technique] Planche portée fabriquée à partir de l'image « Equipped » du wiki (chapeau recopié sur chaque image).

@@ -1,4 +1,4 @@
-// Adapté de Calamity Mod (objets retirés en 2022), © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
+// Adapted from Calamity Mod (items removed in 2022), © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
 // SPDX-FileCopyrightText: Azafure, LLC
 // SPDX-FileCopyrightText: 2026 Etienne Marec (adaptation)
 // SPDX-License-Identifier: LicenseRef-Calamity
@@ -22,7 +22,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Magic
 {
     /// <summary>
-    /// Wiki : Hadopelagic Echo.txt — rafale de 4 ondes qui traversent tout et rebondissent sur les blocs ; l'onde
+    /// Wiki: Hadopelagic Echo.txt — rafale de 4 ondes qui traversent tout et rebondissent sur les blocs ; l'onde
     /// commence petite à 5 % des dégâts et atteint sa taille et ses dégâts pleins en une seconde ; au contact, deux ondes
     /// à 20 % arrivent de directions au hasard (2 s de recharge) ; Crush Depth 4 s.
     /// </summary>
@@ -61,7 +61,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Magic
         }
     }
 
-    /// <summary>Wiki : Crystal Flare Staff.txt — deux flammes de givre par usage, qui apparaissent peu à peu et explosent au contact (Frostburn 3 s).</summary>
+    /// <summary>Wiki: Crystal Flare Staff.txt — deux flammes de givre par usage, qui apparaissent peu à peu et explosent au contact (Frostburn 3 s).</summary>
     public class CrystalFlareStaff : ModItem
     {
         public override void SetStaticDefaults()
@@ -95,7 +95,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Magic
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Rogue
 {
     /// <summary>
-    /// Wiki : Bouncing Betty.txt — grenade rogue consommable (pile de 9999) vendue 4 argent par le Bandit après un boss
+    /// Wiki: Bouncing Betty.txt — grenade rogue consommable (pile de 9999) vendue 4 argent par le Bandit après un boss
     /// mécanique ; rebondit deux fois sur les ennemis en explosant à chaque fois et rebondit un moment sur les blocs ;
     /// attaque furtive : 12 éclats et étincelles de feu (On Fire! 3 à 6 s) à l'explosion.
     /// </summary>

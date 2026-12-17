@@ -8,7 +8,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Accessories.Lot1203
 {
     /// <summary>
-    /// Wiki : Quantum Flahium Militia Device.txt — covering de Godseeker Mode : effets du Phantomic Soul Artifact et de la
+    /// Wiki: Quantum Flahium Militia Device.txt — covering de Godseeker Mode : effets du Phantomic Soul Artifact et de la
     /// Nucleogenesis ; +6 sbires (sans cumul avec ses composants), +3 tourelles, +55 % de dégâts d'invocation, recul des sbires,
     /// portée des fouets +50 % et vitesse +25 %, 10 % de critique des sbires quand un fouet a marqué l'ennemi ; les sbires
     /// infligent Flahmes 3 s. [choix] « Sans cumul avec les versions inférieures » : les +6 sbires remplacent ceux de la

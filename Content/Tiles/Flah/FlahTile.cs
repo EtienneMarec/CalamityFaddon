@@ -14,7 +14,7 @@ using Terraria.ObjectData;
 namespace CalamityFandom.Content.Tiles.Flah
 {
     /// <summary>
-    /// Wiki : Flah.txt — herbe de Hardmode qui pousse sur la Brimstone Slag après Calamitas et Plantera (ou plantée avec des
+    /// Wiki: Flah.txt — herbe de Hardmode qui pousse sur la Brimstone Slag après Calamitas et Plantera (ou plantée avec des
     /// Flah Seeds, aussi dans les Clay Pots et Planter Boxes). Fleurit pendant une Blood Moon ou une éclipse (flammes de
     /// brimstone, lueur rouge vif) ; ne donne des graines (1 à 3) qu'en fleur.
     /// [choix] Trois images (pousse, tige, fleur) : la fleur se cueille (1 Flah), en floraison elle donne aussi les graines.
@@ -113,7 +113,7 @@ namespace CalamityFandom.Content.Tiles.Flah
     }
 
     /// <summary>
-    /// Wiki : Flah Seeds.txt — se plantent sur la Brimstone Slag, dans les Clay Pots et les Planter Boxes ; 90 pièces d'argent.
+    /// Wiki: Flah Seeds.txt — se plantent sur la Brimstone Slag, dans les Clay Pots et les Planter Boxes ; 90 pièces d'argent.
     /// Aussi dans le Flahr (5 à 15).
     /// </summary>
     public class FlahSeeds : ModItem
@@ -141,7 +141,7 @@ namespace CalamityFandom.Content.Tiles.Flah
     }
 
     /// <summary>
-    /// Wiki : Decayed Flahium.txt — déchet de l'Epilogue : les Flahium Bars deviennent du Decayed Flahium 72 minutes après
+    /// Wiki: Decayed Flahium.txt — déchet de l'Epilogue : les Flahium Bars deviennent du Decayed Flahium 72 minutes après
     /// leur fabrication (Shimmer : Alloy Bar, recette du wiki).
     /// </summary>
     public class DecayedFlahium : ModItem

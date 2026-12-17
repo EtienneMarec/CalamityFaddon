@@ -18,7 +18,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Weapons.Summon
 {
     /// <summary>
-    /// Wiki : Dark Energy Staff.txt — tourelle immobile qui lance vite des salves de matière noire chercheuse ; deux à la fois.
+    /// Wiki: Dark Energy Staff.txt — tourelle immobile qui lance vite des salves de matière noire chercheuse ; deux à la fois.
     /// [choix] Une sentinelle (place de tourelle) ; salve de 3 toutes les 20 images à 700 px ; « deux à la fois » = deux au
     /// plus, quelle que soit la limite de tourelles du joueur.
     /// </summary>
@@ -73,7 +73,7 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
     }
 
     /// <summary>
-    /// Wiki : Jet Engine.txt — un grand poing d'onyx flottant fonce sur la cible et rebondit en la touchant ; à plus de 75
+    /// Wiki: Jet Engine.txt — un grand poing d'onyx flottant fonce sur la cible et rebondit en la touchant ; à plus de 75
     /// blocs, il se téléporte vers elle.
     /// </summary>
     public class JetEngine : ModItem
@@ -112,7 +112,7 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
 namespace CalamityFandom.Content.Items.Weapons.Rogue
 {
     /// <summary>
-    /// Wiki : Profaned Nucleus.txt — morceau de roche profanée en fusion soumis à la gravité qui perce à l'infini et explose
+    /// Wiki: Profaned Nucleus.txt — morceau de roche profanée en fusion soumis à la gravité qui perce à l'infini et explose
     /// sur les ennemis touchés ; après 10 s ou sur un bloc, éclate en cristaux chercheurs ; frappe furtive : laisse des flaques
     /// de magma. Butin de Providence. [choix] 6 cristaux à 30 % ; explosions de 80 px à 50 % ; flaques de 3 s.
     /// </summary>
@@ -148,7 +148,7 @@ namespace CalamityFandom.Content.Items.Weapons.Rogue
     }
 
     /// <summary>
-    /// Wiki : Unsealed Singularity.txt — volée de 5 fioles de vide qui s'arrêtent vite et éclatent (après un moment, sur un
+    /// Wiki: Unsealed Singularity.txt — volée de 5 fioles de vide qui s'arrêtent vite et éclatent (après un moment, sur un
     /// bloc ou un ennemi) : trou noir de 5 s qui attire les ennemis (plus fort s'il y en a plusieurs) et appelle de la matière
     /// violette, et 3 éclats soumis à la gravité (25 %) ; frappe furtive : une fiole, un trou noir géant.
     /// </summary>
@@ -192,7 +192,7 @@ namespace CalamityFandom.Content.Items.Weapons.Rogue
 
 namespace CalamityFandom.Content.Items.Weapons.Typeless
 {
-    /// <summary>Wiki : Twisted Netherite Scythe.txt — se balance comme une épée ; toucher un ennemi donne 10 images d'invincibilité.</summary>
+    /// <summary>Wiki: Twisted Netherite Scythe.txt — se balance comme une épée ; toucher un ennemi donne 10 images d'invincibilité.</summary>
     public class TwistedNetheriteScythe : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;
@@ -227,7 +227,7 @@ namespace CalamityFandom.Content.Items.Weapons.Typeless
 namespace CalamityFandom.Content.Items.Weapons.Magic
 {
     /// <summary>
-    /// Wiki : Wrath of the Eldritch.txt — une pulsation à la position du curseur lance régulièrement deux anneaux de 16 esprits
+    /// Wiki: Wrath of the Eldritch.txt — une pulsation à la position du curseur lance régulièrement deux anneaux de 16 esprits
     /// chercheurs et parfois un rayon de la mort. Amélioration du Wrath of the Ancients.
     /// [choix] Pulsation de 6 s, anneaux toutes les 90 images, rayon toutes les 3 salves vers l'ennemi le plus proche.
     /// </summary>
@@ -261,7 +261,7 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
     }
 
     /// <summary>
-    /// Wiki : Wrath of the Cosmos.txt — une pulsation galactique au curseur lance régulièrement deux anneaux de 24 boules de
+    /// Wiki: Wrath of the Cosmos.txt — une pulsation galactique au curseur lance régulièrement deux anneaux de 24 boules de
     /// feu de God Slayer chercheuses (God Slayer Inferno 2 s) et parfois deux Cosmic Guardians (3 s). Amélioration du Wrath of
     /// the Eldritch. [choix] Comme lui ; Cosmic Guardians = deux grosses boules chercheuses (x2 dégâts, 3 s de God Slayer Inferno).
     /// </summary>
