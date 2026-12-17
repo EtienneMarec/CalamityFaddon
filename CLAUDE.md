@@ -35,6 +35,12 @@ Fichiers trop longs pour être lus en entier (chercher la section avec `grep`, p
 `docs/TESTS.md`, `docs/TESTS_VALIDES.md`, `Common/Debug/SelfTest.cs`, `WikiData/*.json`, `reports/wikigg_diff.md`,
 `reports/mentioned_missing.md`, `reports/recipes.md`.
 
+## Lots et compactage
+
+Le travail avance par lots, dans une longue conversation compactée régulièrement. L'état courant est dans
+`docs/REPRISE.md` : **le lire après un compactage ou au début d'une session**, s'il existe. Au début et à la fin de chaque
+lot, suivre le skill `lot` (`.claude/skills/lot/SKILL.md`).
+
 ## Commandes courantes
 
 ```bash
