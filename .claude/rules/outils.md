@@ -1,0 +1,47 @@
+---
+paths:
+  - "tools/**"
+---
+
+# Outils : liste complète des commandes
+
+```bash
+dotnet build CalamityFandom.csproj              # compile + empaquette Mods/CalamityFandom.tmod
+python tools/wiki_index.py                      # régénère data/wiki_index.json et reports/*.md
+python tools/import_sprite.py "Nom.png" Content/.../Nom.png [--strip] [--scale 2]
+python tools/extract_calamity_dll.py            # après une mise à jour de Calamity sur le Workshop
+python tools/extract_calamity_dll.py --mod SubworldLibrary   # DLL de SubworldLibrary (dimensions) -> lib/
+python tools/fetch_missing_pages.py             # (re)télécharge fandom_dump_extra/ depuis l'API Fandom
+python tools/gen_localization.py                # glossary.json -> textes de Calamity réécrits
+python tools/gen_stats.py                       # infobox -> WikiData/stats.json (stats appliquées en jeu)
+python tools/gen_recipes.py                     # Recipes_*_register -> WikiData/recipes.json
+python tools/gen_element_pages.py               # code des éléments -> pages du wiki (lancé par build_data.py)
+python tools/gen_sprites.py                     # sprites du wiki -> Assets/Overrides/Generated/ (renommés ; Full Fandom)
+python tools/gen_trophies.py                    # masques et trophées des boss du mod -> Assets/WikiTrophies/ + textes
+python tools/gen_banners.py                     # bannières des ennemis du mod -> Assets/WikiBanners/ + textes
+python tools/gen_void_assets.py                 # textures de The Void (Cave Entrance, Pale Moss) -> Assets/TheVoid/
+python tools/gen_corn_maze_assets.py           # sprites du Bloody Corn Maze (Blood Corn, ancre du Ravager) -> Assets/CornMaze/
+python tools/gen_caelus_assets.py               # sprites du Q.C.S.T.T. et de ses pièces (provisoires) -> Assets/Caelus/
+python tools/gen_olistene_assets.py              # textures d'Olistene (wiki + provisoires) -> Content/NPCs/Olistene/
+python tools/gen_aerie_assets.py                # portail de la Dragon's Aerie (provisoire) -> Assets/DragonsAerie/
+python tools/calamity_renames.py                # objets renommés par Calamity depuis 2022 (historique git)
+python tools/apply_modes.py                     # stats « Full Fandom seulement » -> {{mode}} sur les pages (à la main)
+python tools/test_modes.py                      # tests de {{mode}} dans les générateurs (lancé par build_data.py)
+python tools/fetch_wikigg.py                    # wiki officiel (calamitymod.wiki.gg) -> wikigg_dump/ (local, réseau)
+python tools/old_tooltips.py                    # infobulles de Calamity par mois depuis 2018 -> data/old_tooltips.json
+python tools/old_strings.py                     # toutes les phrases du code par date -> data/old_strings.json
+python tools/compare_wikigg.py                  # Fandom / officiel / historique -> reports/wikigg_diff.md (revue : tools/diff_review.json, docs/DIFF_FANDOM.md)
+python tools/legacy_risks.py                    # portages qui réutilisent une classe de Calamity refaite depuis -> reports/legacy_risks.md (~4 min)
+python tools/gen_weapons_page.py                # page Weapons de wiki/ rangée par classe, type et stade
+python tools/gen_events_page.py                 # page Events de wiki/ (sections d'Invasions + événements du mod)
+python tools/gen_other_content_page.py         # page Other content de wiki/ (pages de contenu qu'aucun lien ne relie à l'accueil)
+python tools/gen_unfinished_page.py            # page Unfinished content de wiki/ (tout ce qui n'est pas fait ou que le wiki laisse inachevé)
+python tools/gen_vanilla_recipes_page.py        # page Vanilla item recipes de wiki/ (recettes du wiki pour Terraria)
+python tools/check_crafting_trees.py            # arbres de craft du wiki / recettes appliquées -> reports/crafting_trees.md
+python tools/miraheze_export.py                 # wiki/ -> miraheze/ : wiki en ligne (calamityfaddon.miraheze.org), docs/WIKI.md
+python tools/miraheze_sync.py status            # ce qui a changé ; « pages » / « files » : envoi (lancé par l'utilisateur)
+python tools/fetch_shared_files.py              # images du wiki Terraria affichées par le Fandom -> terraria_sprites/ (+ redirections)
+python tools/fix_tgc_links.py                   # liens tgc: de wiki/ dont la casse n'existe pas sur terraria.wiki.gg (réseau ; --dry-run)
+python tools/selftest.py                        # serveur sans interface + Common/Debug/SelfTest.cs (jeu fermé :
+                                                # sinon TML003, le .tmod n'est pas réécrit et selftest.py refuse de tourner)
+```
