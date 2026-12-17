@@ -77,7 +77,8 @@ Chiffres : `reports/README.md`, `reports/recipes.md`, `reports/loot_applied.md` 
       la Martian Madness d'après la Moth
 - [x] **Distortion Essence Sphere** (page ; addon Deimos) : **04/12** vrai combat (remplace l'ennemi généré), Cosmic
       Entangler, Cosmic Guardian porté (lot 88). **Reste** : vagues de la Martian Madness d'après la Moth
-- [ ] **Aetherial Guardian Olistene** : demande le Caelus (sous-monde), bloqué comme The Void
+- [x] **Aetherial Guardian, Olistene** : **14/12** boss, Luminous Altar de Caelus, Taming. **Reste** : tests en jeu ;
+      Radiant Paladin (sans page), trophée, objet de lore, sprites définitifs des projectiles et sbires
 - [x] **Slime Puppet Staff** (31/10, Full Fandom) : boules de slime qui servent de barrières reliées entre elles (0 dégât, 10 max)
 
 ## Portage du contenu retiré de Calamity (en cours)
@@ -100,6 +101,16 @@ Prioriser avec `reports/recipes.md` → « Noms introuvables » et `reports/loot
 ce qui débloque le plus de recettes et de drops d'abord. Ensuite : debuffs → ennemis → armes/coverings → boss → biomes.
 Chaque boss du wiki entraîne butin, sac, musique, invocation. Les biomes (Exosphere, Abyssphere...) sont les plus
 coûteux (génération de monde).
+
+Dimensions et événements (12-14/12, choix et restes détaillés dans `docs/decisions.md`) :
+
+- [x] The Void, Caelus, The Exosphere, Dragon's Aerie (SubworldLibrary) ; Plagued Jungle, Tarragon Remains, Evil Island,
+      Bloody Corn Maze ; sanctuaires du Hallow et de l'Astral ; Mechanical Horde
+- [ ] The Void : noir total hors de la lumière directe ; la Void Queen (décision en attente)
+- [ ] Caelus : soleil qui blanchit, Depth Hair Dye, planétoïdes de Pitchblende et Primordial Ore, Martian Madness
+- [ ] The Exosphere : schéma et Auric Quantum Cooling Cell à la fin de la Horde (Draedon présent), musique
+- [ ] Dragon's Aerie : Godseeker, Yharim et l'île fermée pendant son combat, musique, lore des ruines, sprite du portail
+- [ ] Noms secrets : Crab secret, Fanny et Xeroc (décision en attente)
 
 ## Phase 5 — Les cas « addon »
 

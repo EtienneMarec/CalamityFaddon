@@ -6699,8 +6699,8 @@ Page Caelus (addon « Deimos, the Starborn Princess »), entrée par le Q.C.S.T.
   Devourer of Gods) : un coffre encore verrouillé se referme dès qu'on l'ouvre (« This Security Chest unlocks after X. ») ;
   il se remplit en entrant dans Caelus une fois le palier atteint (contenus : `CaelusSecurity.Tiers`). Rendplate : sans
   page, absent.
-- Pas encore : Luminous Altar et Aetherial Guardian, Olistene ; planétoïdes de Pitchblende et Primordial Ore ; le soleil
-  qui blanchit, la Depth Hair Dye, Martian Madness ; La Ruga au sommet.
+- Pas encore : planétoïdes de Pitchblende et Primordial Ore ; le soleil qui blanchit, la Depth Hair Dye, Martian Madness.
+  Luminous Altar, Olistene et La Ruga au sommet : faits le 14/12 (sections plus bas).
 - Gravité du haut de la couche de l'espace (facteur 0,25) ; objets lâchés sans gravité (« items ... will stay in place »).
   [technique] Les liquides et les blocs qui tombent ne sont pas figés.
 - Toucher le bas du monde (60 dernières lignes) ou un Magic Mirror : retour au monde principal.
@@ -6710,7 +6710,7 @@ Page Caelus (addon « Deimos, the Starborn Princess »), entrée par le Q.C.S.T.
   Altitudes du tableau : Harpy, Wyvern, Sunskater, Aether Valkyrie sous 7,5 %, Aero Slime sous 10 %, Wulfrum Pylon et
   Side Mollusk sous 45 %, Cosmic Elemental, Astral Probe, Astral Slime, Asura, Shockstorm Shuttle, Exo Obelisk sous 90 %,
   Primordial Spawns au-dessus de 80 %. Pas encore en jeu : Wulfrum Scouter, Rust Slime, Exo Scouter, Cosmilite Slime
-  (addon), Primordial Rainbow Slime, La Ruga d'après The Exosphere, le boss Aetherial Guardian, Olistene.
+  (addon), Primordial Rainbow Slime.
 - Vol illimité (ailes et bottes rechargées en permanence). Distorted, Effigy of Decay, Frozen Lungs, Gravity Normalizer
   ne s'appliquent plus (joueur et ennemis) ; l'effet des Gills est retiré.
 - Souffle : au-dessus de 7,5 % d'altitude on le perd comme sous l'eau, malgré les Gills. [choix] Une bulle toutes les
