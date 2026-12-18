@@ -8,7 +8,7 @@ using Terraria.ModLoader;
 
 namespace CalamityFandom.Content.Legacy.Projectiles.Magic
 {
-    /// <summary>Jet d'eau du Storm Spray : retombe et laisse goutter une traînée (WaterStreamDrip) toutes les 20 ticks.</summary>
+    /// <summary>Storm Spray water jet: falls back down and drips a trail (WaterStreamDrip) every 20 ticks.</summary>
     public class WaterStream : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -36,7 +36,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Magic
             Flow(Projectile);
         }
 
-        /// <summary>Mouvement et poussière communs au jet et à ses gouttes.</summary>
+        /// <summary>Movement and dust shared by the jet and its drops.</summary>
         public static void Flow(Projectile projectile)
         {
             Lighting.AddLight(projectile.Center, 0f, 0.15f * (255 - projectile.alpha) / 255f, 0.25f * (255 - projectile.alpha) / 255f);
@@ -68,7 +68,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Magic
         }
     }
 
-    /// <summary>Goutte laissée par le jet (WaterStream2 dans le vieux code).</summary>
+    /// <summary>Drop left by the jet (WaterStream2 in the old code).</summary>
     public class WaterStreamDrip : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";

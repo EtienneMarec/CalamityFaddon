@@ -12,9 +12,9 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Projectiles.Ranged
 {
     /// <summary>
-    /// Flak Kraken (FlakKrakenGun, lot du 05/12, 143 ; refait par Calamity) : le canon tenu tant qu'on maintient le tir,
-    /// qui suit lentement le curseur ; au premier instant, il crée le réticule (LegacyFlakKrakenProj) au curseur. Texture :
-    /// le sprite de l'arme en 2.0.1.005. Ne blesse pas lui-même.
+    /// Flak Kraken (FlakKrakenGun, batch of 05/12, 143; remade by Calamity): the cannon held as long as fire is held,
+    /// which slowly follows the cursor; on the first tick, it creates the reticle (LegacyFlakKrakenProj) at the cursor. Texture:
+    /// the weapon's sprite in 2.0.1.005. Does not hurt by itself.
     /// </summary>
     public class LegacyFlakKrakenGun : ModProjectile
     {
@@ -40,7 +40,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Ranged
 
             if (Main.myPlayer == Projectile.owner)
             {
-                // Le canon tourne vers le curseur, avec retard
+                // The cannon turns toward the cursor, with a delay
                 Vector2 aim = Main.MouseWorld - center;
                 Vector2 dir = aim == Vector2.Zero ? -Vector2.UnitY : Vector2.Normalize(aim);
                 dir = Vector2.Normalize(Vector2.Lerp(dir, Vector2.Normalize(Projectile.velocity), 0.92f)) * player.HeldItem.shootSpeed * Projectile.scale;
@@ -83,8 +83,8 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Ranged
     }
 
     /// <summary>
-    /// Flak Kraken (FlakKrakenProj) : réticule jaune qui suit le curseur, tourne, grandit et blesse tout ce qu'il touche
-    /// (toutes les 4 images) ; ses dégâts montent de presque rien au maximum en grandissant. Disparaît avec le canon.
+    /// Flak Kraken (FlakKrakenProj): yellow reticle that follows the cursor, spins, grows and hurts everything it touches
+    /// (every 4 frames); its damage rises from almost nothing to the maximum as it grows. Disappears with the cannon.
     /// </summary>
     public class LegacyFlakKrakenProj : ModProjectile
     {
@@ -130,7 +130,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Ranged
             else
                 Projectile.width = Projectile.height = 50;
 
-            // Suit le curseur : rapide de loin, lent de près
+            // Follows the cursor: fast from afar, slow up close
             Vector2 target = Main.MouseWorld;
             float distance = Vector2.Distance(target, Projectile.Center);
             float speed = distance < 10f ? 1f : distance < 30f ? 3f : distance < 90f ? 10f : 30f;

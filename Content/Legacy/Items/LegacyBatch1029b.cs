@@ -15,8 +15,8 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Ranged
 {
     /// <summary>
-    /// Wiki: Raider_s Glory.txt — tire des flèches d'Ichor plus rapides (une mise à jour de plus) ; « These arrows also cause
-    /// enemies to drop more money » : elles infligent Midas (l'ancien code ne le faisait pas, le wiki fait foi).
+    /// Wiki: Raider_s Glory.txt — shoots faster Ichor arrows (one more update); "These arrows also cause
+    /// enemies to drop more money": they inflict Midas (the old code did not, the wiki is authoritative).
     /// </summary>
     public class RaidersGlory : ModItem
     {
@@ -52,7 +52,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Ranged
         }
     }
 
-    /// <summary>Flèches de la Raider's Glory : Midas au contact (« drop more money »).</summary>
+    /// <summary>Raider's Glory arrows: Midas on contact ("drop more money").</summary>
     public class RaidersGloryArrow : GlobalProjectile
     {
         public bool Midas;
@@ -69,7 +69,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Ranged
 
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Magic
 {
-    /// <summary>Wiki: Bittercold Staff.txt — gerbe de 2 à 5 pics de glace à tête chercheuse (Frostburn 3 s).</summary>
+    /// <summary>Wiki: Bittercold Staff.txt — spray of 2 to 5 homing ice spikes (Frostburn 3 s).</summary>
     public class BittercoldStaff : ModItem
     {
         public override void SetStaticDefaults()
@@ -98,8 +98,8 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Magic
 
         public override bool Shoot(Player player, EntitySource_ItemUse_WithAmmo source, Vector2 position, Vector2 velocity, int type, int damage, float knockback)
         {
-            // 2 pics, +1 à 1/3, +1 à 1/4, +1 à 1/5 (ancien code) ; en éventail de 36° autour du curseur, avec un peu de hasard
-            // (retour du 30/11 : l'ancienne dispersion, presque nulle, faisait croire à un seul pic)
+            // 2 spikes, +1 at 1/3, +1 at 1/4, +1 at 1/5 (old code); in a 36° fan around the cursor, with a little randomness
+            // (feedback of 30/11: the old spread, almost zero, made it look like a single spike)
             int count = 2 + (Main.rand.NextBool(3) ? 1 : 0) + (Main.rand.NextBool(4) ? 1 : 0) + (Main.rand.NextBool(5) ? 1 : 0);
             Vector2 aim = (Main.MouseWorld - player.MountedCenter).SafeNormalize(Vector2.UnitX * player.direction);
             for (int i = 0; i < count; i++)
@@ -115,7 +115,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Magic
 
 namespace CalamityFandom.Content.Legacy.Projectiles.Magic
 {
-    /// <summary>Pic de glace de la Bittercold Staff : cherche les ennemis proches, Frostburn 3 s, se brise au contact.</summary>
+    /// <summary>Bittercold Staff ice spike: seeks nearby enemies, Frostburn 3 s, shatters on contact.</summary>
     public class IceSpike : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/Boss/IceRain";

@@ -17,10 +17,10 @@ using Terraria.ModLoader.Utilities;
 namespace CalamityFandom.Content.Legacy.NPCs.NormalNPCs
 {
     /// <summary>
-    /// Wiki: Cosmic Elemental.txt — ennemi rare des cavernes avant Hardmode qui se comporte comme un Granite Elemental
-    /// (traverse les murs, se roule en boule quand on le frappe en Expert) ; Confused 3 s au contact ; épées rares en butin
-    /// (Bone Sword 4 %, Starfury 2 %, Enchanted Sword 1 %, Arkhalis 0,5 %).
-    /// TODO : Cosmic Stone et Arcanoid Orb (pas encore dans le mod ; WikiLoot les ajoutera depuis l'infobox).
+    /// Wiki: Cosmic Elemental.txt — rare pre-Hardmode cavern enemy that behaves like a Granite Elemental
+    /// (goes through walls, curls into a ball when hit in Expert); Confused 3 s on contact; rare swords as loot
+    /// (Bone Sword 4%, Starfury 2%, Enchanted Sword 1%, Arkhalis 0.5%).
+    /// TODO: Cosmic Stone and Arcanoid Orb (not in the mod yet; WikiLoot will add them from the infobox).
     /// </summary>
     public class CosmicElemental : ModNPC
     {
@@ -30,8 +30,8 @@ namespace CalamityFandom.Content.Legacy.NPCs.NormalNPCs
         {
             global::CalamityFandom.Content.Items.WikiBannerItem.Apply(this, "Cosmic Elemental");
             NPC.npcSlots = 0.5f;
-            // IA propre (retours du 30/11 : avec l'IA vanilla du Granite Elemental, il restait coincé dans les murs, même
-            // avec noTileCollide) : voir AI()
+            // Own AI (feedback of 30/11: with the vanilla Granite Elemental AI, it got stuck in walls, even
+            // with noTileCollide): see AI()
             NPC.aiStyle = -1;
             NPC.noGravity = true;
             NPC.noTileCollide = true;
@@ -59,9 +59,9 @@ namespace CalamityFandom.Content.Legacy.NPCs.NormalNPCs
         }
 
         /// <summary>
-        /// Comme un Granite Elemental, à travers les murs : vole doucement vers le joueur avec de l'inertie et ondule ; en
-        /// Expert, frappé, il se roule en boule 1,5 s (ai[0] = -1) : il ralentit et encaisse moins ([choix] dégâts / 4).
-        /// Sans cible, il remonte et s'en va.
+        /// Like a Granite Elemental, through walls: flies gently toward the player with inertia and wobbles; in
+        /// Expert, when hit, it curls into a ball for 1.5 s (ai[0] = -1): it slows down and takes less ([choix] damage / 4).
+        /// With no target, it rises and leaves.
         /// </summary>
         public override void AI()
         {
@@ -154,7 +154,7 @@ namespace CalamityFandom.Content.Legacy.NPCs.NormalNPCs
         {
             for (int k = 0; k < (NPC.life <= 0 ? 25 : 5); k++)
                 Dust.NewDust(NPC.position, NPC.width, NPC.height, 70, hit.HitDirection, -1f);
-            // Expert : se roule en boule quand on le frappe
+            // Expert: curls into a ball when hit
             if (Main.expertMode && NPC.life > 0 && NPC.ai[0] != -1f && Main.netMode != NetmodeID.MultiplayerClient)
             {
                 NPC.ai[0] = -1f;

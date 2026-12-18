@@ -12,10 +12,10 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Magic
 {
     /// <summary>
-    /// Wiki: Thunderstorm.txt — fusil magique : flot de balles de plasma vertes qui explosent sur les blocs et les ennemis ;
-    /// chaque explosion fait pleuvoir cinq petites balles (pleins dégâts, traversent les blocs quelques secondes). Renommé
-    /// Volterion et refait par Calamity : règle du 30/10, notre portage en Full Fandom, l'objet de Calamity sous le nom du
-    /// wiki en Calamity++ (WikiData/baseline.json). Valeurs de l'infobox ; butin (Storm Weaver) par les données du wiki.
+    /// Wiki: Thunderstorm.txt — magic rifle: stream of green plasma balls that explode on blocks and enemies;
+    /// each explosion rains five small balls (full damage, go through blocks for a few seconds). Renamed
+    /// Volterion and remade by Calamity: rule of 30/10, our port in Full Fandom, Calamity's item under the
+    /// wiki name in Calamity++ (WikiData/baseline.json). Infobox values; loot (Storm Weaver) from the wiki data.
     /// </summary>
     public class Thunderstorm : ModItem
     {

@@ -18,15 +18,15 @@ using Terraria.DataStructures;
 using Terraria.ID;
 using Terraria.ModLoader;
 
-// Lot du 13/11 : Astral Blade, Coral Cannon (Sea King), Clamor Noctus. Code de 2.0.1.005, valeurs des infobox et du
-// texte des pages ; recettes du wiki (WikiRecipes).
+// Batch of 13/11: Astral Blade, Coral Cannon (Sea King), Clamor Noctus. 2.0.1.005 code, infobox values and
+// page text; recipes from the wiki (WikiRecipes).
 
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki: Astral Blade.txt — dégâts, recul et chance de critique multipliés par 1 à 2 selon la vie restante de la cible ;
-    /// au-dessus de 50 % de vie, explosion de poussière (visuelle) ; Astral Infection 5 s ; seulement 25 % des bonus de
-    /// vitesse de mêlée.
+    /// Wiki: Astral Blade.txt — damage, knockback and crit chance multiplied by 1 to 2 depending on the target's remaining life;
+    /// above 50% life, dust explosion (visual); Astral Infection 5 s; only 25% of melee speed
+    /// bonuses.
     /// </summary>
     public class AstralBlade : ModItem
     {
@@ -49,7 +49,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
             Item.autoReuse = true;
         }
 
-        // Seulement un quart du bonus de vitesse de mêlée (page, Notes)
+        // Only a quarter of the melee speed bonus (page, Notes)
         public override float UseSpeedMultiplier(Player player)
         {
             float speed = player.GetTotalAttackSpeed(DamageClass.Melee);
@@ -72,7 +72,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
             float multiplier = MathHelper.Lerp(1f, 2f, target.life / (float)Math.Max(target.lifeMax, 1));
             modifiers.SourceDamage *= multiplier;
             modifiers.Knockback *= multiplier;
-            // [choix] Critique : un second tirage avec la chance de base × (multiplicateur - 1)
+            // [choix] Crit: a second roll with the base chance × (multiplier - 1)
             float crit = player.GetWeaponCrit(Item);
             if (Main.rand.NextFloat(100f) < crit * (multiplier - 1f))
                 modifiers.SetCrit();
@@ -108,8 +108,8 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Ranged
 {
     /// <summary>
-    /// Wiki: Coral Cannon.txt — tire un petit corail sans munitions ; une chance sur cinq d'un gros corail (dégâts et recul
-    /// doublés, un peu plus lent) qui étourdit (Eutrophication 0,25 s). Vendu 2 or par le Sea King, à tout moment.
+    /// Wiki: Coral Cannon.txt — fires a small coral with no ammo; one chance in five of a big coral (damage and knockback
+    /// doubled, a little slower) that stuns (Eutrophication 0.25 s). Sold for 2 gold by the Sea King, at any time.
     /// </summary>
     public class CoralCannon : ModItem
     {
@@ -138,7 +138,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Ranged
 
         public override bool Shoot(Player player, EntitySource_ItemUse_WithAmmo source, Vector2 position, Vector2 velocity, int type, int damage, float knockback)
         {
-            // [choix] « un peu plus lent » : 90 % de la vitesse
+            // [choix] "a little slower": 90% of the speed
             if (Main.rand.NextBool(5))
                 Projectile.NewProjectile(source, position, velocity * 0.9f, ModContent.ProjectileType<BigCoral>(), damage * 2, knockback * 2f, player.whoAmI);
             else
@@ -147,7 +147,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Ranged
         }
     }
 
-    /// <summary>Le Sea King vend le Coral Cannon (page : 2 or, à tout moment).</summary>
+    /// <summary>The Sea King sells the Coral Cannon (page: 2 gold, at any time).</summary>
     public class CoralCannonShop : GlobalNPC
     {
         public override void ModifyShop(NPCShop shop)
@@ -161,9 +161,9 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Ranged
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Magic
 {
     /// <summary>
-    /// Wiki: Clamor Noctus.txt — trois projectiles tombent du ciel vers le curseur : des étoiles (15 % des dégâts, Moon
-    /// Burnt 3 s) qui se collent aux ennemis et aux blocs 2 s puis explosent (135 %), ou des Night Wyverns (375 %).
-    /// [choix] Une chance sur dix d'un Night Wyvern par projectile (vieux code).
+    /// Wiki: Clamor Noctus.txt — three projectiles fall from the sky toward the cursor: stars (15% of the damage, Moon
+    /// Burnt 3 s) that stick to enemies and blocks for 2 s then explode (135%), or Night Wyverns (375%).
+    /// [choix] One chance in ten of a Night Wyvern per projectile (old code).
     /// </summary>
     public class ClamorNoctus : ModItem
     {
@@ -217,7 +217,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Magic
 
 namespace CalamityFandom.Content.Legacy.Projectiles.Ranged
 {
-    /// <summary>Petit corail du Coral Cannon (texture de Calamity, qui en a fait un projectile de spy).</summary>
+    /// <summary>Coral Cannon small coral (Calamity's texture, which made it a spy projectile).</summary>
     public class SmallCoralShot : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/Rogue/SmallCoral";
@@ -254,7 +254,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Ranged
         }
     }
 
-    /// <summary>Gros corail du Coral Cannon : étourdit (Eutrophication 0,25 s ; Calamity ne l'applique pas aux boss).</summary>
+    /// <summary>Coral Cannon big coral: stuns (Eutrophication 0.25 s; Calamity does not apply it to bosses).</summary>
     public class BigCoral : ModProjectile
     {
         public override void SetDefaults()
@@ -285,14 +285,14 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Ranged
 namespace CalamityFandom.Content.Legacy.Projectiles.Magic
 {
     /// <summary>
-    /// Étoile de la Clamor Noctus : se colle à l'ennemi ou au bloc touché, explose au bout de 2 s (135 % des dégâts de
-    /// l'arme, soit 9 fois ceux de l'étoile) ; Moon Burnt 3 s à l'impact et à l'explosion.
+    /// Clamor Noctus star: sticks to the enemy or block it hits, explodes after 2 s (135% of the weapon's
+    /// damage, i.e. 9 times the star's); Moon Burnt 3 s on impact and on explosion.
     /// </summary>
     public class ClamorNoctusStar : ModProjectile
     {
         private const int StickTime = 120;
 
-        private ref float State => ref Projectile.ai[0];   // 0 en vol, 1 collée à un ennemi, 2 collée à un bloc, 3 explosion
+        private ref float State => ref Projectile.ai[0];   // 0 flying, 1 stuck to an enemy, 2 stuck to a block, 3 explosion
         private ref float Target => ref Projectile.ai[1];
         private ref float Timer => ref Projectile.ai[2];
         private Vector2 offset;
@@ -350,7 +350,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Magic
         {
             if (Projectile.owner != Main.myPlayer)
                 return;
-            // L'explosion : la même étoile, agrandie, frappe une fois chaque ennemi de la zone
+            // The explosion: the same star, enlarged, hits each enemy in the area once
             State = 3f;
             Projectile.damage = (int)(Projectile.damage * (Items.Weapons.Magic.ClamorNoctus.ExplosionDamage / Items.Weapons.Magic.ClamorNoctus.StarDamage));
             Projectile.Resize(80, 80);
@@ -410,7 +410,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Magic
         }
     }
 
-    /// <summary>Night Wyvern de la Clamor Noctus : tombe droit, disparaît au premier ennemi ou bloc touché.</summary>
+    /// <summary>Clamor Noctus Night Wyvern: falls straight down, disappears on the first enemy or block it hits.</summary>
     public class ClamorNoctusWyvern : ModProjectile
     {
         public override void SetDefaults()

@@ -17,13 +17,13 @@ using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 namespace CalamityFandom.Content.Legacy.NPCs.NormalNPCs
 {
     /// <summary>
-    /// Wiki: Aquatic Seeker.txt — petit ver du Sulphurous Sea (retiré de Calamity le 11/06/2022, avant 2.0.1.005 ; il
-    /// existait encore comme ennemi générique volant). Tête, 3 corps et une queue ; IA de 2022 (vole vers le joueur à
-    /// travers les blocs, trois fois plus vite en Hardmode). Stats des infobox de segments : 69 / 264 PV (vie commune),
-    /// tête 20 (+25 % par difficulté) Venom et Bleeding 2 s, corps 15 / 30, queue 5 / 10 ; défense 5 / 10 / 20 ;
-    /// 5 pièces d'argent ; immunisé à Confused, Kami Flu, Irradiated et Sulphuric Poisoning. Bannière : celle du mod.
-    /// [choix] Apparition de 2022 gardée : dans l'eau du Sulphurous Sea, poids 0,01, un seul à la fois. Pas de gore (les
-    /// morceaux de 2022 ne sont pas repris) : du sang seulement.
+    /// Wiki: Aquatic Seeker.txt — small Sulphurous Sea worm (removed from Calamity on 11/06/2022, before 2.0.1.005; it
+    /// still existed as a generic flying enemy). Head, 3 bodies and a tail; 2022 AI (flies toward the player through
+    /// blocks, three times faster in Hardmode). Stats from the segment infoboxes: 69 / 264 HP (shared life),
+    /// head 20 (+25% per difficulty) Venom and Bleeding 2 s, body 15 / 30, tail 5 / 10; defense 5 / 10 / 20;
+    /// 5 silver coins; immune to Confused, Kami Flu, Irradiated and Sulphuric Poisoning. Banner: the mod's own.
+    /// [choix] 2022 spawn kept: in Sulphurous Sea water, weight 0.01, only one at a time. No gore (the
+    /// 2022 pieces are not reused): blood only.
     /// </summary>
     public class AquaticSeekerHead : ModNPC
     {
@@ -102,7 +102,7 @@ namespace CalamityFandom.Content.Legacy.NPCs.NormalNPCs
             float turn = 0.05f * (Main.hardMode ? 3f : 1f);
             Vector2 center = NPC.Center;
             float tx = target.Center.X, ty = target.Center.Y;
-            // Loin du joueur : vise au-dessus de lui et le dépasse pour revenir en boucle
+            // Far from the player: aims above them and overshoots to loop back
             if ((target.Center - NPC.Center).Length() > 200f)
             {
                 ty -= 160f;
@@ -160,7 +160,7 @@ namespace CalamityFandom.Content.Legacy.NPCs.NormalNPCs
         }
     }
 
-    /// <summary>Segment de l'Aquatic Seeker (corps et queue de 2022 : même code, stats différentes) ; suit le segment précédent.</summary>
+    /// <summary>Aquatic Seeker segment (2022 body and tail: same code, different stats); follows the previous segment.</summary>
     public abstract class AquaticSeekerSegment : ModNPC
     {
         protected abstract int Height { get; }
@@ -220,7 +220,7 @@ namespace CalamityFandom.Content.Legacy.NPCs.NormalNPCs
                 NPC.realLife = (int)NPC.ai[2];
             if (NPC.target < 0 || NPC.target == Main.maxPlayers || Main.player[NPC.target].dead)
                 NPC.TargetClosest(true);
-            // La tête ou le segment précédent a disparu : il meurt aussi
+            // The head or the previous segment is gone: it dies too
             int previous = (int)NPC.ai[1];
             if (!NPC.AnyNPCs(ModContent.NPCType<AquaticSeekerHead>()) || previous <= 0 || previous >= Main.maxNPCs
                 || !Main.npc[previous].active || Main.npc[previous].life <= 0)

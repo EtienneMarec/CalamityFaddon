@@ -11,9 +11,9 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki: Diseased Pike.txt — lance de la Plaguebringer Goliath, retirée de Calamity : 4 Plague Seekers (75 % des
-    /// dégâts) à chaque coup, Plague 5 s. Valeurs de l'infobox (identiques au vieux code ; vente 16 or, rareté 8).
-    /// Lâchée par la Plaguebringer Goliath (butin du wiki), éléments Poison/Stab/Machine par le système d'éléments.
+    /// Wiki: Diseased Pike.txt — Plaguebringer Goliath spear, removed from Calamity: 4 Plague Seekers (75% of the
+    /// damage) on each hit, Plague 5 s. Infobox values (identical to the old code; sells for 16 gold, rarity 8).
+    /// Dropped by the Plaguebringer Goliath (wiki loot), Poison/Stab/Machine elements through the element system.
     /// </summary>
     public class DiseasedPike : ModItem
     {

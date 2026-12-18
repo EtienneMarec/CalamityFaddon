@@ -11,15 +11,15 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Ranged
 {
     /// <summary>
-    /// Wiki: Disseminator.txt — fusil à pompe, amélioration de la Conference Call : trois salves, une de l'arme, une
-    /// tombée d'au-dessus et une montée d'en dessous, toutes deux vers le curseur, qui traversent les blocs et sont moins
-    /// précises (texte et gif de la page ; le code de 2.0.1.005 visait jusqu'à 8 ennemis, ce que le wiki ne décrit pas).
-    /// 50 % de chances de ne pas consommer de munition. Valeurs du wiki : 52 dégâts, recul 4,5, vitesse 23, vélocité 13,
-    /// rareté 10, vente 20 or. Retiré de Calamity après 2.0.1.005 ; recette par les données du wiki.
+    /// Wiki: Disseminator.txt — shotgun, upgrade of the Conference Call: three volleys, one from the weapon, one
+    /// falling from above and one rising from below, both toward the cursor, which go through blocks and are less
+    /// accurate (page text and gif; the 2.0.1.005 code aimed at up to 8 enemies, which the wiki does not describe).
+    /// 50% chance not to consume ammo. Wiki values: 52 damage, knockback 4.5, speed 23, velocity 13,
+    /// rarity 10, sells for 20 gold. Removed from Calamity after 2.0.1.005; recipe from the wiki data.
     /// </summary>
     public class Disseminator : ModItem
     {
-        /// <summary>Plombs par salve et part des dégâts des salves d'au-dessus et d'en dessous (code de 2.0.1.005).</summary>
+        /// <summary>Pellets per volley and share of the damage of the volleys from above and below (2.0.1.005 code).</summary>
         private const int BulletsPerBlast = 4;
         private const float ExtraDamage = 0.7f;
 
@@ -56,7 +56,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Ranged
                 Main.projectile[Projectile.NewProjectile(source, position, spread, type, damage, knockback, player.whoAmI)].extraUpdates += 2;
             }
 
-            // Salves d'au-dessus et d'en dessous, vers le curseur
+            // Volleys from above and below, toward the cursor
             Vector2 cursor = Main.MouseWorld;
             int extraDamage = (int)(damage * ExtraDamage);
             foreach (float side in new[] { -1f, 1f })

@@ -12,7 +12,7 @@ using Terraria.ModLoader;
 
 namespace CalamityFandom.Content.Legacy.Projectiles.Melee
 {
-    /// <summary>Iceberg du Glacial Crusher : texture de l'Ice Bomb de Cryogen, ne perce pas, Glacial State 0,5 s.</summary>
+    /// <summary>Glacial Crusher iceberg: Cryogen's Ice Bomb texture, does not pierce, Glacial State 0.5 s.</summary>
     public class Iceberg : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/Boss/IceBomb";

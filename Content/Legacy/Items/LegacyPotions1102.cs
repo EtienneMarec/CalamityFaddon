@@ -9,9 +9,9 @@ using Terraria;
 using Terraria.ID;
 using Terraria.ModLoader;
 
-// Potions retirées de Calamity après 2.0.1.005 et documentées sur le wiki (02/11). Effets du vieux CalamityPlayer (les
-// buffs n'y mettaient qu'un drapeau), valeurs des infobox (rareté, durée, prix) ; recettes du wiki (WikiRecipes).
-// La Tesla Potion (aura électrique, debuff Galvanic Corrosion) n'est pas encore portée.
+// Potions removed from Calamity after 2.0.1.005 and documented on the wiki (02/11). Effects from the old CalamityPlayer (the
+// buffs only set a flag there), infobox values (rarity, duration, price); recipes from the wiki (WikiRecipes).
+// The Tesla Potion (electric aura, Galvanic Corrosion debuff) is not ported yet.
 
 namespace CalamityFandom.Content.Legacy.Items.Potions
 {
@@ -40,7 +40,7 @@ namespace CalamityFandom.Content.Legacy.Items.Potions
         }
     }
 
-    /// <summary>Wiki: Holy Wrath Potion.txt — +12 % de dégâts, Holy Flames 3 s à chaque coup ; retire le buff Wrath.</summary>
+    /// <summary>Wiki: Holy Wrath Potion.txt — +12% damage, Holy Flames 3 s on each hit; removes the Wrath buff.</summary>
     public class HolyWrathPotion : LegacyBuffPotion
     {
         protected override int Buff => ModContent.BuffType<HolyWrathBuff>();
@@ -50,8 +50,8 @@ namespace CalamityFandom.Content.Legacy.Items.Potions
     }
 
     /// <summary>
-    /// Wiki: Penumbra Potion.txt — discrétion Spy +15 % en bougeant ; la nuit, +15 % aussi à l'arrêt ; pendant une éclipse,
-    /// +20 % dans les deux cas (valeurs de la page ; le vieux code donnait +10 % en bougeant, +15 % à l'arrêt).
+    /// Wiki: Penumbra Potion.txt — Spy stealth +15% while moving; at night, +15% also when standing still; during an eclipse,
+    /// +20% in both cases (page values; the old code gave +10% while moving, +15% when standing still).
     /// </summary>
     public class PenumbraPotion : LegacyBuffPotion
     {
@@ -62,8 +62,8 @@ namespace CalamityFandom.Content.Legacy.Items.Potions
     }
 
     /// <summary>
-    /// Wiki: Profaned Rage Potion.txt — +12 % de critique, +5 % de vitesse de vol horizontale ; retire le buff Rage.
-    /// [choix] Vitesse de vol : +5 % de vitesse de déplacement pendant le vol (le vieux code n'en donnait pas).
+    /// Wiki: Profaned Rage Potion.txt — +12% crit, +5% horizontal flight speed; removes the Rage buff.
+    /// [choix] Flight speed: +5% movement speed while flying (the old code gave none).
     /// </summary>
     public class ProfanedRagePotion : LegacyBuffPotion
     {
@@ -74,8 +74,8 @@ namespace CalamityFandom.Content.Legacy.Items.Potions
     }
 
     /// <summary>
-    /// Wiki: Titan Scale Potion.txt — recul augmenté, +5 défense, +5 % de réduction des dégâts ; pendant 10 s après un coup
-    /// de vrai corps-à-corps : +25 défense et +10 % au total (10 s : vieux code).
+    /// Wiki: Titan Scale Potion.txt — increased knockback, +5 defense, +5% damage reduction; for 10 s after a true
+    /// melee hit: +25 defense and +10% in total (10 s: old code).
     /// </summary>
     public class TitanScalePotion : LegacyBuffPotion
     {
@@ -86,8 +86,8 @@ namespace CalamityFandom.Content.Legacy.Items.Potions
     }
 
     /// <summary>
-    /// Wiki: Triumph Potion.txt — dégâts de contact des ennemis réduits de 15 % × la part de vie qui leur manque (réduction
-    /// de contact de Calamity).
+    /// Wiki: Triumph Potion.txt — enemy contact damage reduced by 15% × the share of life they are missing (Calamity's
+    /// contact reduction).
     /// </summary>
     public class TriumphPotion : LegacyBuffPotion
     {
@@ -158,7 +158,7 @@ namespace CalamityFandom.Content.Legacy.Buffs.Potions
         public override void Update(Player player, ref int buffIndex) => player.GetModPlayer<PotionEffectsPlayer1102>().Triumph = true;
     }
 
-    /// <summary>Effets des potions portées qui dépendent des coups donnés ou reçus.</summary>
+    /// <summary>Effects of the active potions that depend on hits dealt or taken.</summary>
     public class PotionEffectsPlayer1102 : ModPlayer
     {
         public bool HolyWrath, Triumph;
@@ -189,7 +189,7 @@ namespace CalamityFandom.Content.Legacy.Buffs.Potions
 
         public override void ModifyHitByNPC(NPC npc, ref Player.HurtModifiers modifiers)
         {
-            // Triumph : 15 % × la vie manquante de l'ennemi
+            // Triumph: 15% × the enemy's missing life
             if (Triumph && npc.lifeMax > 0)
                 modifiers.FinalDamage *= 1f - 0.15f * (1f - npc.life / (float)npc.lifeMax);
         }

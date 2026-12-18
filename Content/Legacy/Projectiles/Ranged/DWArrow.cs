@@ -11,7 +11,7 @@ using Terraria.ModLoader;
 
 namespace CalamityFandom.Content.Legacy.Projectiles.Ranged
 {
-    /// <summary>Deathwind (DWArrow, retiré de Calamity) : flèche de nébuleuse rose ou bleue, On Fire! 3 s et Frostburn 1,5 s.</summary>
+    /// <summary>Deathwind (DWArrow, removed from Calamity): pink or blue nebula arrow, On Fire! 3 s and Frostburn 1.5 s.</summary>
     public class DWArrow : ModProjectile
     {
         public override void SetDefaults()
@@ -58,7 +58,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Ranged
 
         public override bool PreDraw(ref Color lightColor)
         {
-            // Une flèche sur deux avec la seconde texture (DWArrow2)
+            // Every other arrow uses the second texture (DWArrow2)
             if (Projectile.localAI[1] == 0f)
                 Projectile.localAI[1] = Main.rand.Next(1, 3);
             Texture2D texture = ModContent.Request<Texture2D>(Projectile.localAI[1] == 2f ? Texture + "2" : Texture).Value;

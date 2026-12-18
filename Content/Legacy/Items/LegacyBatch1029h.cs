@@ -22,9 +22,9 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Magic
 {
     /// <summary>
-    /// Wiki: Hadopelagic Echo.txt — rafale de 4 ondes qui traversent tout et rebondissent sur les blocs ; l'onde
-    /// commence petite à 5 % des dégâts et atteint sa taille et ses dégâts pleins en une seconde ; au contact, deux ondes
-    /// à 20 % arrivent de directions au hasard (2 s de recharge) ; Crush Depth 4 s.
+    /// Wiki: Hadopelagic Echo.txt — burst of 4 waves that go through everything and bounce on blocks; the wave
+    /// starts small at 5% of the damage and reaches its full size and damage in one second; on contact, two waves
+    /// at 20% arrive from random directions (2 s cooldown); Crush Depth 4 s.
     /// </summary>
     public class HadopelagicEcho : ModItem
     {
@@ -61,7 +61,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Magic
         }
     }
 
-    /// <summary>Wiki: Crystal Flare Staff.txt — deux flammes de givre par usage, qui apparaissent peu à peu et explosent au contact (Frostburn 3 s).</summary>
+    /// <summary>Wiki: Crystal Flare Staff.txt — two frost flames per use, which fade in and explode on contact (Frostburn 3 s).</summary>
     public class CrystalFlareStaff : ModItem
     {
         public override void SetStaticDefaults()
@@ -95,9 +95,9 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Magic
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Rogue
 {
     /// <summary>
-    /// Wiki: Bouncing Betty.txt — grenade rogue consommable (pile de 9999) vendue 4 argent par le Bandit après un boss
-    /// mécanique ; rebondit deux fois sur les ennemis en explosant à chaque fois et rebondit un moment sur les blocs ;
-    /// attaque furtive : 12 éclats et étincelles de feu (On Fire! 3 à 6 s) à l'explosion.
+    /// Wiki: Bouncing Betty.txt — consumable rogue grenade (stack of 9999) sold for 4 silver by the Bandit after a mechanical
+    /// boss; bounces twice off enemies, exploding each time, and bounces on blocks for a while;
+    /// stealth strike: 12 shrapnel pieces and fire sparks (On Fire! 3 to 6 s) on explosion.
     /// </summary>
     public class BouncingBetty : ModItem
     {
@@ -136,12 +136,12 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Rogue
 
 namespace CalamityFandom.Content.Legacy.Projectiles.Magic
 {
-    /// <summary>Onde de la Hadopelagic Echo (sprite de l'Eidolic Wail) ; ai[0] = rang dans la rafale (son sur la 1re et la 5e).</summary>
+    /// <summary>Hadopelagic Echo wave (Eidolic Wail sprite); ai[0] = rank in the burst (sound on the 1st and 5th).</summary>
     public class HadopelagicEchoSoundwave : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/Magic/EidolicWailSoundwave";
 
-        // [choix] « grows to full size and damage after one second » : de 5 % à 100 % en 120 mises à jour (extraUpdates = 1)
+        // [choix] "grows to full size and damage after one second": from 5% to 100% over 120 updates (extraUpdates = 1)
         private const float Growth = 0.95f / 120f;
         private int echoCooldown;
         private bool playedSound;
@@ -205,7 +205,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Magic
             target.AddBuff(ModContent.BuffType<CrushDepth>(), 240);
             if (echoCooldown > 0)
                 return;
-            // Recharge de 2 s : 240 mises à jour avec extraUpdates = 1 (l'ancien code comptait 120, soit 1 s)
+            // 2 s cooldown: 240 updates with extraUpdates = 1 (the old code counted 120, i.e. 1 s)
             echoCooldown = 240;
             if (Projectile.owner != Main.myPlayer)
                 return;
@@ -235,7 +235,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Magic
         }
     }
 
-    /// <summary>Onde d'écho (20 % des dégâts), traverse les blocs, Crush Depth 4 s.</summary>
+    /// <summary>Echo wave (20% of the damage), goes through blocks, Crush Depth 4 s.</summary>
     public class HadopelagicEcho2 : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/Magic/EidolicWailSoundwave";
@@ -279,7 +279,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Magic
         }
     }
 
-    /// <summary>Flamme de givre de la Crystal Flare Staff : ralentit, apparaît peu à peu, explose (160 px) au contact ou à la fin.</summary>
+    /// <summary>Crystal Flare Staff frost flame: slows down, fades in, explodes (160 px) on contact or at the end.</summary>
     public class SpiritFlameCurse : ModProjectile
     {
         public override void SetStaticDefaults() => Main.projFrames[Type] = 8;
@@ -306,7 +306,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Magic
                 Projectile.frameCounter = 0;
             }
             Lighting.AddLight(Projectile.Center, 0.2f, 0.5f, 0.9f);
-            // Traînée de givre (retour du 30/11 : les flammes, qui apparaissent peu à peu, ne se voyaient presque pas)
+            // Frost trail (feedback of 30/11: the flames, which fade in, were barely visible)
             if (Main.rand.NextBool(2))
             {
                 var dust = Dust.NewDustDirect(Projectile.position, Projectile.width, Projectile.height, DustID.IceTorch, Projectile.velocity.X * 0.2f,
@@ -315,7 +315,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Magic
             }
         }
 
-        /// <summary>Dessinée en pleine lumière, un peu grossie, jamais plus transparente qu'à moitié.</summary>
+        /// <summary>Drawn at full brightness, slightly enlarged, never more than half transparent.</summary>
         public override Color? GetAlpha(Color lightColor) => new Color(190, 230, 255, 40) * Math.Max(0.55f, 1f - Projectile.alpha / 255f);
 
         public override bool PreDraw(ref Color lightColor)
@@ -361,8 +361,8 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Magic
 namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
 {
     /// <summary>
-    /// Grenade de la Bouncing Betty : rebondit sur les blocs pendant ~1 s puis explose dès qu'elle touche le sol ; à chaque
-    /// ennemi touché (3 au plus), elle explose et repart en arrière. Attaque furtive : 12 éclats ou étincelles par explosion.
+    /// Bouncing Betty grenade: bounces on blocks for ~1 s then explodes as soon as it touches the ground; on each
+    /// enemy hit (3 at most), it explodes and flies back. Stealth strike: 12 shrapnel pieces or sparks per explosion.
     /// </summary>
     public class BouncingBettyProjectile : ModProjectile
     {
@@ -399,7 +399,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
                     var fire = Projectile.NewProjectileDirect(source, Projectile.Center, Projectile.velocity + velocity, ModContent.ProjectileType<TotalityFire>(), (int)(Projectile.damage * 0.6f), 1f, Projectile.owner);
                     fire.localNPCHitCooldown = 9;
                     fire.timeLeft = 240;
-                    // « On Fire! 3-6 seconds (flame spark) » (infobox) ; l'étincelle de Calamity donne seulement Hellfire
+                    // "On Fire! 3-6 seconds (flame spark)" (infobox); Calamity's spark only gives Hellfire
                     LegacyHitDebuff.Give(fire, BuffID.OnFire, Main.rand.Next(180, 361));
                 }
             }
@@ -432,7 +432,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
         }
     }
 
-    /// <summary>Explosion de la Bouncing Betty (75 px, invisible).</summary>
+    /// <summary>Bouncing Betty explosion (75 px, invisible).</summary>
     public class BettyExplosion : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -490,7 +490,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
         }
     }
 
-    /// <summary>Éclat de la Bouncing Betty (attaque furtive) : tombe, traverse les blocs, un ennemi.</summary>
+    /// <summary>Bouncing Betty shrapnel (stealth strike): falls, goes through blocks, one enemy.</summary>
     public class BouncingBettyShrapnel : ModProjectile
     {
         public override void SetDefaults()

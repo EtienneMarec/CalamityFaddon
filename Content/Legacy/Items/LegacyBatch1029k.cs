@@ -12,9 +12,9 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Ranged
 {
     /// <summary>
-    /// Harpons multiples (Dualpoon, Triploon) : N harpons parallèles qui vont un peu loin puis reviennent au joueur, sans
-    /// gravité ni chaîne visible (Trivia ; [validé] le 30/11, 2e retour, dans les deux modes). TODO : l'Agent (PNJ inventé du wiki)
-    /// les donne aussi.
+    /// Multiple harpoons (Dualpoon, Triploon): N parallel harpoons that travel a little way then return to the player, with no
+    /// gravity or visible chain (Trivia; [validé] on 30/11, 2nd feedback, in both modes). TODO: the Agent (invented wiki NPC)
+    /// also gives them.
     /// </summary>
     public abstract class MultiHarpoon : ModItem
     {
@@ -30,8 +30,8 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Ranged
             bool canHit = Collision.CanHit(center, 0, 0, center + dir, 0, 0);
             for (int i = 0; i < Count; i++)
             {
-                // Tirs parallèles, départs en éventail autour de la main (code d'origine ; retour du 30/11, 2e retour : l'éventail de
-                // directions du 30/11 était trop écarté)
+                // Parallel shots, starting in a fan around the hand (original code; feedback of 30/11, 2nd feedback: the fan of
+                // directions from 30/11 was too wide)
                 Vector2 offset = dir.RotatedBy(MathHelper.Pi * 0.1f * (i - (Count - 1f) / 2f));
                 if (!canHit)
                     offset -= dir;
@@ -99,9 +99,9 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Ranged
 namespace CalamityFandom.Content.Legacy.Projectiles.Ranged
 {
     /// <summary>
-    /// Harpon : file tout droit jusqu'à 350 px du joueur, puis revient à travers les blocs. Un ennemi touché le fait revenir
-    /// au lieu de le détruire (retour du 30/11 : de près, il disparaissait avant d'être vu) ; chaque ennemi n'est touché
-    /// qu'une fois par harpon.
+    /// Harpoon: flies straight up to 350 px from the player, then returns through blocks. A hit enemy makes it return
+    /// instead of destroying it (feedback of 30/11: at close range, it vanished before being seen); each enemy is hit
+    /// only once per harpoon.
     /// </summary>
     public abstract class MultiHarpoonProj : ModProjectile
     {
@@ -141,7 +141,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Ranged
             {
                 Projectile.tileCollide = false;
                 Projectile.rotation = toPlayer.ToRotation() - MathHelper.PiOver2;
-                // Ne disparaît qu'arrivé à la main (avant : 50 px, invisible quand l'ennemi était collé au joueur)
+                // Only disappears once it reaches the hand (before: 50 px, invisible when the enemy was right against the player)
                 if (dist < 16f)
                     Projectile.Kill();
                 Projectile.velocity = toPlayer.SafeNormalize(Vector2.Zero) * 20f;

@@ -18,12 +18,12 @@ using Terraria.DataStructures;
 using Terraria.ID;
 using Terraria.ModLoader;
 
-// Objets retirés de Calamity (ou remplacés par un objet que le wiki connaît aussi : ils coexistent) : dans les deux
-// modes. La Marnite Bayonet suit la règle des remplacements (glossary.json -> replacements). Recettes du wiki.
+// Items removed from Calamity (or replaced by an item the wiki also knows: they coexist): in both
+// modes. The Marnite Bayonet follows the replacement rule (glossary.json -> replacements). Wiki recipes.
 
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
 {
-    /// <summary>Wiki: Wulfrum Blade.txt — épée de Wulfrum (coup automatique). Coexiste avec le Wulfrum Screwdriver.</summary>
+    /// <summary>Wiki: Wulfrum Blade.txt — Wulfrum sword (autoswing). Coexists with the Wulfrum Screwdriver.</summary>
     public class WulfrumBlade : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;
@@ -48,7 +48,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
 
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Ranged
 {
-    /// <summary>Wiki: Wulfrum Bow.txt — arc de Wulfrum (11 dégâts, page). Coexiste avec le Wulfrum Blunderbuss.</summary>
+    /// <summary>Wiki: Wulfrum Bow.txt — Wulfrum bow (11 damage, page). Coexists with the Wulfrum Blunderbuss.</summary>
     public class WulfrumBow : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;
@@ -74,8 +74,8 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Ranged
     }
 
     /// <summary>
-    /// Wiki: Marnite Bayonet.txt — fusil dont le canon blesse aussi les ennemis qui le touchent (dégâts à distance, hitbox
-    /// fixe). Remplacée par le Marnite Repulsion Shield (sans page) : portage en Full Fandom, bouclier renommé en Calamity++.
+    /// Wiki: Marnite Bayonet.txt — rifle whose barrel also hurts the enemies that touch it (ranged damage, fixed
+    /// hitbox). Replaced by the Marnite Repulsion Shield (no page): port in Full Fandom, shield renamed in Calamity++.
     /// </summary>
     public class MarniteBayonet : ModItem
     {
@@ -101,8 +101,8 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Ranged
     }
 
     /// <summary>
-    /// Wiki: Charged Dart Blaster.txt — 2 à 4 fléchettes en gerbe (moitié des dégâts) et un trait d'énergie qui se divise
-    /// (projectile de Calamity) ; clic droit : trait explosif à double dégâts qui rebondit 3 fois (explosions de Plague 4 s).
+    /// Wiki: Charged Dart Blaster.txt — 2 to 4 darts in a spray (half damage) and an energy bolt that splits
+    /// (Calamity projectile); right click: explosive bolt with double damage that bounces 3 times (Plague explosions 4 s).
     /// </summary>
     public class ChargedDartBlaster : ModItem
     {
@@ -149,7 +149,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Ranged
 
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Magic
 {
-    /// <summary>Wiki: Wulfrum Staff.txt — bâton : trait de Wulfrum (projectile de Calamity). Coexiste avec la Wulfrum Prosthesis.</summary>
+    /// <summary>Wiki: Wulfrum Staff.txt — staff: Wulfrum bolt (Calamity projectile). Coexists with the Wulfrum Prosthesis.</summary>
     public class WulfrumStaff : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;
@@ -176,7 +176,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Magic
         public override Vector2? HoldoutOffset() => new Vector2(-3, 0);
     }
 
-    /// <summary>Wiki: Lazinator.txt — rafale de lasers violets ou verts (vanilla) qui traversent deux ennemis.</summary>
+    /// <summary>Wiki: Lazinator.txt — burst of purple or green lasers (vanilla) that pierce two enemies.</summary>
     public class Lazinator : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;
@@ -203,7 +203,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Magic
         public override bool Shoot(Player player, EntitySource_ItemUse_WithAmmo source, Vector2 position, Vector2 velocity, int type, int damage, float knockback)
         {
             bool green = Main.rand.NextBool(2);
-            // « Green lasers are very slightly shorter and slower »
+            // "Green lasers are very slightly shorter and slower"
             var laser = Projectile.NewProjectileDirect(source, position, green ? velocity * 0.95f : velocity, green ? ProjectileID.GreenLaser : ProjectileID.PurpleLaser, damage, knockback, player.whoAmI);
             laser.DamageType = DamageClass.Magic;
             laser.penetrate = 3;
@@ -218,7 +218,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Magic
 
 namespace CalamityFandom.Content.Legacy.Items.Ammo
 {
-    /// <summary>Wiki: Acceleration Round.txt — balle qui accélère avec le temps.</summary>
+    /// <summary>Wiki: Acceleration Round.txt — bullet that speeds up over time.</summary>
     public class AccelerationRound : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 99;
@@ -243,8 +243,8 @@ namespace CalamityFandom.Content.Legacy.Items.Ammo
 namespace CalamityFandom.Content.Legacy.Items.Potions
 {
     /// <summary>
-    /// Wiki: Cadance Potion.txt — buff Cadance 8 min : régénération +5, vie max +25 %, portée de ramassage des cœurs
-    /// accrue, apparition des ennemis -56 % (et nombre max -44 %), Regeneration et Lifeforce désactivés.
+    /// Wiki: Cadance Potion.txt — Cadance buff 8 min: regeneration +5, max life +25%, increased heart pickup
+    /// range, enemy spawns -56% (and max count -44%), Regeneration and Lifeforce disabled.
     /// </summary>
     public class CadancePotion : ModItem
     {
@@ -267,7 +267,7 @@ namespace CalamityFandom.Content.Legacy.Items.Potions
         }
     }
 
-    /// <summary>Wiki: Crumbling Potion.txt — buff Armor Crumbling 8 min : +5 % critique mêlée et spy, Armor Crunch 2, 4 ou 6 s.</summary>
+    /// <summary>Wiki: Crumbling Potion.txt — Armor Crumbling buff 8 min: +5% melee and spy crit, Armor Crunch 2, 4 or 6 s.</summary>
     public class CrumblingPotion : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 20;
@@ -290,8 +290,8 @@ namespace CalamityFandom.Content.Legacy.Items.Potions
     }
 
     /// <summary>
-    /// Wiki: Shattering Potion.txt — buff Armor Shattering 8 min : +8 % dégâts et critique mêlée et spy, Armor Crunch 2, 4
-    /// ou 6 s ; désactive l'Armor Crumbling.
+    /// Wiki: Shattering Potion.txt — Armor Shattering buff 8 min: +8% melee and spy damage and crit, Armor Crunch 2, 4
+    /// or 6 s; disables Armor Crumbling.
     /// </summary>
     public class ShatteringPotion : ModItem
     {
@@ -318,9 +318,9 @@ namespace CalamityFandom.Content.Legacy.Items.Potions
 namespace CalamityFandom.Content.Legacy.Items.Accessories
 {
     /// <summary>
-    /// Wiki: Frigid Bulwark.txt — covering (Paladin's Shield + Frozen Turtle Shell) : +13 défense, immunité au recul ;
-    /// au-dessus de 25 % de vie, absorbe 25 % des dégâts des alliés (Paladin's Shield vanilla) ; sous 50 % de vie, Ice
-    /// Barrier (-15 %), sous 15 %, -20 % au total. Recette de 2022 ajoutée à notre wiki (la page n'en montre pas).
+    /// Wiki: Frigid Bulwark.txt — covering (Paladin's Shield + Frozen Turtle Shell): +13 defense, knockback immunity;
+    /// above 25% life, absorbs 25% of allies' damage (vanilla Paladin's Shield); below 50% life, Ice
+    /// Barrier (-15%), below 15%, -20% in total. 2022 recipe added to our wiki (the page shows none).
     /// </summary>
     public class FrigidBulwark : ModItem
     {
@@ -358,7 +358,7 @@ namespace CalamityFandom.Content.Legacy.Items.Accessories
 
 namespace CalamityFandom.Content.Legacy.Buffs.Potions
 {
-    /// <summary>Cadance (Cadance Potion) : voir la potion ; effets dans LegacyPotionBuffPlayer.</summary>
+    /// <summary>Cadance (Cadance Potion): see the potion; effects in LegacyPotionBuffPlayer.</summary>
     public class Cadance : ModBuff
     {
         public override void Update(Player player, ref int buffIndex)
@@ -371,7 +371,7 @@ namespace CalamityFandom.Content.Legacy.Buffs.Potions
         }
     }
 
-    /// <summary>Armor Crumbling (Crumbling Potion) : +5 % critique mêlée et spy, attaques mêlée et spy : Armor Crunch.</summary>
+    /// <summary>Armor Crumbling (Crumbling Potion): +5% melee and spy crit, melee and spy attacks: Armor Crunch.</summary>
     public class ArmorCrumbling : ModBuff
     {
         public override void Update(Player player, ref int buffIndex)
@@ -384,7 +384,7 @@ namespace CalamityFandom.Content.Legacy.Buffs.Potions
         }
     }
 
-    /// <summary>Armor Shattering (Shattering Potion) : +8 % dégâts et critique mêlée et spy, attaques mêlée et spy : Armor Crunch.</summary>
+    /// <summary>Armor Shattering (Shattering Potion): +8% melee and spy damage and crit, melee and spy attacks: Armor Crunch.</summary>
     public class ArmorShattering : ModBuff
     {
         public override void Update(Player player, ref int buffIndex)
@@ -419,7 +419,7 @@ namespace CalamityFandom.Content.Legacy.Buffs.Potions
         private static bool MeleeOrSpy(DamageClass damageClass)
             => damageClass.CountsAsClass<MeleeDamageClass>() || damageClass.CountsAsClass<RogueDamageClass>();
 
-        // « 2, 4 or 6 seconds » (infobox) : une des trois durées au hasard
+        // "2, 4 or 6 seconds" (infobox): one of the three durations at random
         private static void Crunch(NPC target) => target.AddBuff(ModContent.BuffType<ArmorCrunch>(), 120 * Main.rand.Next(1, 4));
 
         public override void OnHitNPCWithItem(Item item, NPC target, NPC.HitInfo hit, int damageDone)
@@ -435,7 +435,7 @@ namespace CalamityFandom.Content.Legacy.Buffs.Potions
         }
     }
 
-    /// <summary>Apparition des ennemis réduite sous Cadance (-56 %, nombre max -44 %).</summary>
+    /// <summary>Enemy spawns reduced under Cadance (-56%, max count -44%).</summary>
     public class CadanceSpawnRate : GlobalNPC
     {
         public override void EditSpawnRate(Player player, ref int spawnRate, ref int maxSpawns)
@@ -450,7 +450,7 @@ namespace CalamityFandom.Content.Legacy.Buffs.Potions
 
 namespace CalamityFandom.Content.Legacy.Projectiles.Ranged
 {
-    /// <summary>Balle de l'Acceleration Round : accélère de 1 % par mise à jour ; à 12, elle repart à moitié avec une mise à jour de plus.</summary>
+    /// <summary>Acceleration Round bullet: speeds up by 1% per update; at 12, it drops back to half with one more update.</summary>
     public class AccelerationRoundProj : ModProjectile
     {
         public override void SetStaticDefaults()
@@ -509,7 +509,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Ranged
         }
     }
 
-    /// <summary>Trait explosif du Charged Dart Blaster (clic droit) : rebondit 3 fois, explose à chaque rebond, ennemi et à sa fin.</summary>
+    /// <summary>Charged Dart Blaster explosive bolt (right click): bounces 3 times, explodes on each bounce, enemy and at its end.</summary>
     public class ChargedBlast3 : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/LaserProj";
@@ -565,7 +565,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Ranged
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => Boom(0f);
     }
 
-    /// <summary>Explosion du Charged Dart Blaster (50 px, 100 px à la fin du trait), Plague 4 s.</summary>
+    /// <summary>Charged Dart Blaster explosion (50 px, 100 px at the end of the bolt), Plague 4 s.</summary>
     public class ChargedDartExplosion : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";

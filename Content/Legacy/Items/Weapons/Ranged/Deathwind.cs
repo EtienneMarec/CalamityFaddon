@@ -14,10 +14,10 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Ranged
 {
     /// <summary>
-    /// Wiki: Deathwind.txt — arc qui tire une gerbe de quatre flèches ; les flèches en bois deviennent des flèches de
-    /// nébuleuse (On Fire! 3 s, Frostburn 1,5 s), les autres font 80 % des dégâts. Renommé Thread of Eradication et refait
-    /// par Calamity (rayon chargé) : règle du 30/10, notre portage en Full Fandom, l'objet de Calamity sous le nom du wiki
-    /// en Calamity++ (WikiData/baseline.json). Valeurs de l'infobox ; butin (Devourer of Gods) par les données du wiki.
+    /// Wiki: Deathwind.txt — bow that fires a spread of four arrows; wooden arrows become nebula
+    /// arrows (On Fire! 3 s, Frostburn 1.5 s), the others deal 80% of the damage. Renamed Thread of Eradication and remade
+    /// by Calamity (charged beam): rule of 30/10, our port in Full Fandom, Calamity's item under the wiki name
+    /// in Calamity++ (WikiData/baseline.json). Infobox values; loot (Devourer of Gods) from the wiki data.
     /// </summary>
     public class Deathwind : ModItem
     {

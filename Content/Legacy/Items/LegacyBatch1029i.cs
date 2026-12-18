@@ -19,10 +19,10 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Rogue
 {
     /// <summary>
-    /// Wiki: Latcher Mine.txt — mines rogue consommables (pile de 9999) vendues 3 argent par le Bandit après un boss
-    /// mécanique ; collent aux ennemis et explosent 3 s plus tard, se brisent sur les blocs ; l'explosion projette 6 flammes
-    /// (On Fire! 10 s). Attaque furtive : la mine colle au sol (14 s), s'accroche aux ennemis qui la touchent et lâche aussi
-    /// des éclats.
+    /// Wiki: Latcher Mine.txt — consumable rogue mines (stack of 9999) sold for 3 silver by the Bandit after a mechanical
+    /// boss; stick to enemies and explode 3 s later, shatter on blocks; the explosion throws out 6 flames
+    /// (On Fire! 10 s). Stealth strike: the mine sticks to the ground (14 s), latches onto enemies that touch it and also releases
+    /// shrapnel.
     /// </summary>
     public class LatcherMine : ModItem
     {
@@ -58,10 +58,10 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Rogue
     }
 
     /// <summary>
-    /// Wiki: Quasar.txt — dague rogue lâchée par Astrum Deus (10 %, butin du wiki), comme la Radiant Star : le couteau
-    /// attire les ennemis (pas les boss, ni quand un boss est en vie), puis éclate en trois couteaux et une explosion
-    /// astrale (pluie d'étoiles sur les ennemis touchés). Les couteaux éclatés ne cherchent pas les ennemis. Attaque
-    /// furtive : chaque couteau éclaté explose à son tour. Critique 16 %.
+    /// Wiki: Quasar.txt — rogue dagger dropped by Astrum Deus (10%, wiki loot), like the Radiant Star: the knife
+    /// pulls in enemies (not bosses, nor while a boss is alive), then bursts into three knives and an astral
+    /// explosion (star shower on the enemies hit). The burst knives do not seek enemies. Stealth
+    /// strike: each burst knife explodes in turn. Crit 16%.
     /// </summary>
     public class Quasar : ModItem
     {
@@ -100,8 +100,8 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Rogue
 namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
 {
     /// <summary>
-    /// Mine de la Latcher Mine. ai[0] : 0 en vol, 1 collée à l'ennemi ai[1], 2 posée au sol (attaque furtive).
-    /// Explosion de 100 px (240 en attaque furtive) ; 6 projectiles projetés vers le haut.
+    /// Latcher Mine mine. ai[0]: 0 in flight, 1 stuck to enemy ai[1], 2 placed on the ground (stealth strike).
+    /// 100 px explosion (240 for a stealth strike); 6 projectiles thrown upward.
     /// </summary>
     public class LatcherMineProjectile : ModProjectile
     {
@@ -144,7 +144,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
                     Projectile.Center = npc.Center - Projectile.velocity * 2f;
                     Projectile.gfxOffY = npc.gfxOffY;
                     Projectile.rotation = Projectile.velocity.ToRotation() - MathHelper.PiOver2;
-                    // « detonates after 3 seconds » (l'ancien code : 2 s)
+                    // "detonates after 3 seconds" (the old code: 2 s)
                     Projectile.timeLeft = Math.Min(Projectile.timeLeft, 180);
                     break;
                 case 2f:
@@ -152,7 +152,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
                     Projectile.rotation = 0f;
                     break;
             }
-            // Clignote de plus en plus vite avant d'exploser
+            // Blinks faster and faster before exploding
             if (Projectile.timeLeft == 110 * mult || Projectile.timeLeft == 60 * mult || Projectile.timeLeft == 24 * mult)
                 Projectile.frame = Math.Min(Projectile.frame + 1, 3);
             if (Projectile.timeLeft < 24 * mult && ++Projectile.frameCounter % 2 == 1)
@@ -179,7 +179,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
         {
             if (Projectile.ai[0] == 1f)
                 return;
-            // Colle à l'ennemi : position relative gardée dans la vitesse
+            // Sticks to the enemy: relative position kept in the velocity
             Projectile.ai[0] = 1f;
             Projectile.ai[1] = target.whoAmI;
             Projectile.velocity = (target.Center - Projectile.Center) * 0.75f;
@@ -203,7 +203,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
             Projectile.Damage();
             if (Projectile.owner != Main.myPlayer)
                 return;
-            // [choix] « a burst of 6 gravity-affected flame projectiles » ; en attaque furtive, moitié d'éclats
+            // [choix] "a burst of 6 gravity-affected flame projectiles"; on a stealth strike, half shrapnel
             for (int i = 0; i < 6; i++)
             {
                 Vector2 velocity = (Vector2.UnitY * (-16f + Main.rand.NextFloat(-3f, 12f))).RotatedByRandom(MathHelper.ToRadians(40f));
@@ -219,7 +219,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
         }
     }
 
-    /// <summary>Couteau de la Quasar : attire les ennemis proches, éclate au bout de 25 frames (3 couteaux + explosion de la Radiant Star).</summary>
+    /// <summary>Quasar knife: pulls in nearby enemies, bursts after 25 frames (3 knives + Radiant Star explosion).</summary>
     public class QuasarKnife : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Legacy/Items/Weapons/Rogue/Quasar";
@@ -240,7 +240,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
             Projectile.DamageType = ModContent.GetInstance<RogueDamageClass>();
         }
 
-        /// <summary>« Succ » : attire les ennemis non-boss à moins de 600 px (distance de Manhattan), sauf pendant un combat de boss.</summary>
+        /// <summary>"Succ": pulls non-boss enemies within 600 px (Manhattan distance), except during a boss fight.</summary>
         public static void Pull(Projectile projectile)
         {
             if (CalamityPlayer.areThereAnyDamnBosses)
@@ -291,7 +291,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
         }
     }
 
-    /// <summary>Couteau éclaté de la Quasar : attire aussi, sans tête chercheuse (page) ; en attaque furtive, explose à sa mort.</summary>
+    /// <summary>Quasar burst knife: also pulls, no homing (page); on a stealth strike, explodes when it dies.</summary>
     public class Quasar2 : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Legacy/Items/Weapons/Rogue/Quasar";

@@ -12,8 +12,8 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Projectiles.Magic
 {
     /// <summary>
-    /// Astéroïde de l'Asteroid Staff : traverse les blocs jusqu'à 300 px au-dessus du lanceur, explose au contact (zone de
-    /// 128 px x taille). ai[1] = taille.
+    /// Asteroid Staff asteroid: goes through blocks until 300 px above the caster, explodes on contact (area of
+    /// 128 px x size). ai[1] = size.
     /// </summary>
     public class Asteroid : ModProjectile
     {
@@ -40,7 +40,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Magic
             Projectile.scale = Projectile.ai[1];
             Projectile.rotation += Projectile.velocity.X * 2f;
 
-            // Traînée verte des deux côtés
+            // Green trail on both sides
             Vector2 front = Projectile.Center + Vector2.Normalize(Projectile.velocity) * 10f;
             foreach (float side in new[] { MathHelper.PiOver2, -MathHelper.PiOver2 })
             {

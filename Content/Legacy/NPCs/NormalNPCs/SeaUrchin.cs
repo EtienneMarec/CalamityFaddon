@@ -15,9 +15,9 @@ using Terraria.ModLoader.Utilities;
 namespace CalamityFandom.Content.Legacy.NPCs.NormalNPCs
 {
     /// <summary>
-    /// Wiki: Sea Urchin.txt — ennemi de l'océan avant Hardmode qui bondit vers le joueur, dans l'eau comme hors de l'eau ;
-    /// 15 à 25 Urchin Stingers ; Venom 2 s au contact (vieux code) ; insensible à Kami Flu.
-    /// [technique] Pas de bannière : celle de 2.0.1.005 utilisait une tuile de bannières de Calamity qui a changé.
+    /// Wiki: Sea Urchin.txt — pre-Hardmode ocean enemy that leaps toward the player, in and out of water;
+    /// 15 to 25 Urchin Stingers; Venom 2 s on contact (old code); immune to Kami Flu.
+    /// [technique] No banner: the 2.0.1.005 one used a Calamity banner tile that has changed.
     /// </summary>
     public class SeaUrchin : ModNPC
     {

@@ -14,12 +14,12 @@ using Terraria.ModLoader;
 
 namespace CalamityFandom.Content.Legacy.Projectiles.Ranged
 {
-    // Starmada de 2.0.1.005 (lot du 06/12, 182 ; Full Fandom, Common/Legacy/FullFandomRefontes.cs).
+    // Starmada from 2.0.1.005 (batch of 06/12, 182; Full Fandom, Common/Legacy/FullFandomRefontes.cs).
 
     /// <summary>
-    /// Starmada tenu (StarfleetMK2Gun de 2.0.1.005) : tant que le clic est maintenu, salve de cinq projectiles d'étoile au
-    /// hasard (Plasma Blast, Astral Star, Galactica Comet, Fallen Star, étoile de la Starfury), un coup, 5 s ; cadence de 27
-    /// à 15 images (un cran toutes les 1,5 s, maximum au bout de 9 s : anneau de poussière et bruit d'explosion).
+    /// Held Starmada (StarfleetMK2Gun from 2.0.1.005): while the click is held, volley of five random star projectiles
+    /// (Plasma Blast, Astral Star, Galactica Comet, Fallen Star, Starfury star), one hit, 5 s; fire rate from 27
+    /// to 15 frames (one step every 1.5 s, maximum after 9 s: dust ring and explosion sound).
     /// </summary>
     public class LegacyStarmadaGun : ModProjectile
     {
@@ -138,7 +138,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Ranged
         public override bool? CanDamage() => false;
     }
 
-    /// <summary>Plasma Blast (le plus rapide) : explose en une grande zone (400 px) à l'impact.</summary>
+    /// <summary>Plasma Blast (the fastest): explodes in a large area (400 px) on impact.</summary>
     public class LegacyPlasmaBlast : ModProjectile
     {
         public override void SetStaticDefaults()
@@ -213,7 +213,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Ranged
         }
     }
 
-    /// <summary>Explosion du Plasma Blast : 400 x 400 px, 5 images (jusqu'à 5 coups par ennemi), traverse les blocs (vieux code).</summary>
+    /// <summary>Plasma Blast explosion: 400 x 400 px, 5 frames (up to 5 hits per enemy), goes through blocks (old code).</summary>
     public class LegacyPlasmaExplosion : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -262,7 +262,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Ranged
         }
     }
 
-    /// <summary>Astral Star : traverse les blocs (au début), Astral Infection 2 s.</summary>
+    /// <summary>Astral Star: goes through blocks (at first), Astral Infection 2 s.</summary>
     public class LegacyAstralStar : ModProjectile
     {
         private int noTileHitCounter = 120;
@@ -344,8 +344,8 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Ranged
     }
 
     /// <summary>
-    /// Galactica Comet : traverse les blocs (au début), petite explosion (144 px) en disparaissant ; Frostburn et On Fire! 5 s
-    /// d'après la page du Starmada (Holy Flames 3 s dans le vieux code).
+    /// Galactica Comet: goes through blocks (at first), small explosion (144 px) when it disappears; Frostburn and On Fire! 5 s
+    /// according to the Starmada page (Holy Flames 3 s in the old code).
     /// </summary>
     public class LegacyGalacticaComet : ModProjectile
     {

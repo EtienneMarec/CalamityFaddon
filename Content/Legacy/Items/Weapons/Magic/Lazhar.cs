@@ -11,9 +11,9 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Magic
 {
     /// <summary>
-    /// Wiki: Lazhar.txt — pistolet magique, amélioration du Heat Ray : rayons rapides qui rebondissent sur les blocs et
-    /// explosent sur les ennemis (SolarBeam2). Retiré de Calamity après 2.0.1.005. Valeurs du wiki : rareté 10, vente
-    /// 20 or ; recette et éléments par les données du wiki.
+    /// Wiki: Lazhar.txt — magic pistol, upgrade of the Heat Ray: fast beams that bounce off blocks and
+    /// explode on enemies (SolarBeam2). Removed from Calamity after 2.0.1.005. Wiki values: rarity 10, sells for
+    /// 20 gold; recipe and elements from the wiki data.
     /// </summary>
     public class Lazhar : ModItem
     {

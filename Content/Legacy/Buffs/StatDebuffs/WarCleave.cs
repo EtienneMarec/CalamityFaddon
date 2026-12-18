@@ -9,9 +9,9 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Buffs.StatDebuffs
 {
     /// <summary>
-    /// Wiki: War Cleave.txt — « Targets defense is reduced by 15 and damage reduction by 25% » (Waraxe, Warblade sur un coup
-    /// critique). Ennemis : -15 de défense, réduction de dégâts de Calamity multipliée par 0,75 (comme l'ancien code) ;
-    /// joueurs : -15 de défense, réduction de dégâts x0,75.
+    /// Wiki: War Cleave.txt — "Targets defense is reduced by 15 and damage reduction by 25%" (Waraxe, Warblade on a critical
+    /// hit). Enemies: -15 defense, Calamity's damage reduction multiplied by 0.75 (like the old code);
+    /// players: -15 defense, damage reduction x0.75.
     /// </summary>
     public class WarCleave : ModBuff
     {
@@ -38,7 +38,7 @@ namespace CalamityFandom.Content.Legacy.Buffs.StatDebuffs
             if (!npc.HasBuff(ModContent.BuffType<WarCleave>()))
                 return;
             modifiers.Defense.Flat -= WarCleave.DefenseReduction;
-            // Réduction de dégâts de Calamity (appliquée par elle) ramenée à 75 % : on compense sur les dégâts finaux
+            // Calamity's damage reduction (applied by it) brought down to 75%: we compensate on the final damage
             float dr = npc.Calamity().DR;
             if (dr > 0f && dr < 1f)
                 modifiers.FinalDamage *= (1f - 0.75f * dr) / (1f - dr);

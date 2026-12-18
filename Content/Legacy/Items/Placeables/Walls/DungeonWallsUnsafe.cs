@@ -9,10 +9,10 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Placeables.Walls
 {
     /// <summary>
-    /// Wiki: Dungeon Wall Unsafe.txt — 9 murs de Donjon « dangereux » (brique, dalle, carrelage ; bleu, vert, rose),
-    /// vendus par le Clothier 10 pièces de cuivre. Ils posent le mur naturel du Donjon (mêmes ID) : les ennemis du Donjon
-    /// y apparaissent. Cassés, ils rendent le mur normal (comportement de Terraria, comme le dit la page).
-    /// [technique] Icônes : celles des murs normaux de Terraria (le wiki montre les mêmes images).
+    /// Wiki: Dungeon Wall Unsafe.txt — 9 "unsafe" Dungeon walls (brick, slab, tiled; blue, green, pink),
+    /// sold by the Clothier for 10 copper coins. They place the natural Dungeon wall (same IDs): Dungeon enemies
+    /// spawn on them. Broken, they give back the normal wall (Terraria behavior, as the page says).
+    /// [technique] Icons: those of Terraria's normal walls (the wiki shows the same images).
     /// </summary>
     public abstract class DungeonWallUnsafe : ModItem
     {
@@ -48,7 +48,7 @@ namespace CalamityFandom.Content.Legacy.Items.Placeables.Walls
     public class PinkSlabWallUnsafe : DungeonWallUnsafe { protected override ushort Wall => WallID.PinkDungeonSlabUnsafe; protected override int SafeItem => ItemID.PinkSlabWall; }
     public class PinkTiledWallUnsafe : DungeonWallUnsafe { protected override ushort Wall => WallID.PinkDungeonTileUnsafe; protected override int SafeItem => ItemID.PinkTiledWall; }
 
-    /// <summary>Le Clothier vend les 9 murs 10 pièces de cuivre chacun (page Dungeon Wall Unsafe).</summary>
+    /// <summary>The Clothier sells the 9 walls for 10 copper coins each (Dungeon Wall Unsafe page).</summary>
     public class DungeonWallUnsafeShop : GlobalNPC
     {
         public static int[] Types => new[]

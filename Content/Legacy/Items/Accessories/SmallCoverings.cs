@@ -14,8 +14,8 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Accessories
 {
     /// <summary>
-    /// Wiki: Mana Jelly.txt — covering retiré de Calamity : +20 mana max, régénération de mana accrue à l'arrêt.
-    /// Rareté 1, vente 20 argent (infobox).
+    /// Wiki: Mana Jelly.txt — covering removed from Calamity: +20 max mana, increased mana regeneration when standing still.
+    /// Rarity 1, sells for 20 silver (infobox).
     /// </summary>
     public class ManaJelly : ModItem
     {
@@ -39,9 +39,9 @@ namespace CalamityFandom.Content.Legacy.Items.Accessories
     }
 
     /// <summary>
-    /// Wiki: Fungal Carapace.txt — covering retiré de Calamity : défense 6, explosion de spores de champignon quand on est
-    /// touché (effet repris du vieux CalamityPlayer : 8 Truffle Spores, 70 dégâts selon la meilleure classe). Rareté 4,
-    /// vente 2 or 40 argent.
+    /// Wiki: Fungal Carapace.txt — covering removed from Calamity: defense 6, burst of mushroom spores when
+    /// hit (effect taken from the old CalamityPlayer: 8 Truffle Spores, 70 damage based on the best class). Rarity 4,
+    /// sells for 2 gold 40 silver.
     /// </summary>
     public class FungalCarapace : ModItem
     {
@@ -61,8 +61,8 @@ namespace CalamityFandom.Content.Legacy.Items.Accessories
     }
 
     /// <summary>
-    /// Wiki: Amidias_ Spark.txt — covering retiré de Calamity : être touché libère une gerbe d'étincelles (effet repris du
-    /// vieux CalamityPlayer : 8 étincelles, 6 dégâts selon la meilleure classe). Rareté 1, vente 20 argent.
+    /// Wiki: Amidias_ Spark.txt — covering removed from Calamity: being hit releases a spray of sparks (effect taken from the
+    /// old CalamityPlayer: 8 sparks, 6 damage based on the best class). Rarity 1, sells for 20 silver.
     /// </summary>
     public class AmidiasSpark : ModItem
     {
@@ -80,7 +80,7 @@ namespace CalamityFandom.Content.Legacy.Items.Accessories
         public override void UpdateAccessory(Player player, bool hideVisual) => player.GetModPlayer<LegacyCoveringPlayer>().AmidiasSpark = Item;
     }
 
-    /// <summary>Effets « quand on est touché » des coverings portés (repris de CalamityPlayer.OnHurt en 2.0.1.005).</summary>
+    /// <summary>"When hit" effects of the worn coverings (taken from CalamityPlayer.OnHurt in 2.0.1.005).</summary>
     public class LegacyCoveringPlayer : ModPlayer
     {
         public Item FungalCarapace, AmidiasSpark;

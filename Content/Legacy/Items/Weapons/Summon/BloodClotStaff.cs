@@ -13,9 +13,9 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Summon
 {
     /// <summary>
-    /// Wiki: Blood Clot Staff.txt — bâton retiré de Calamity après 2.0.1.005 : invoque un caillot de sang qui fonce sur
-    /// les ennemis. Valeurs du wiki : use 29, rareté 3, vente 80 argent ; recette (Blood Sample, matériau généré) et
-    /// élément par les données du wiki.
+    /// Wiki: Blood Clot Staff.txt — staff removed from Calamity after 2.0.1.005: summons a blood clot that rushes at
+    /// enemies. Wiki values: use 29, rarity 3, sells for 80 silver; recipe (Blood Sample, generated material) and
+    /// element from the wiki data.
     /// </summary>
     public class BloodClotStaff : ModItem
     {

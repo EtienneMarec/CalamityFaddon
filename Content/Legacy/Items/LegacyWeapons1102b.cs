@@ -15,14 +15,14 @@ using Terraria.DataStructures;
 using Terraria.ID;
 using Terraria.ModLoader;
 
-// Lot du 02/11 (suite) : deux armes de l'arsenal de Draedon (charge de Calamity) et le Magna Striker. Code de 2.0.1.005,
-// valeurs des infobox (Gauss Dagger use 23 ; Gauss Pistol 110 dégâts au lieu de 150), recettes du wiki.
+// Batch of 02/11 (continued): two weapons from Draedon's arsenal (Calamity charge) and the Magna Striker. 2.0.1.005 code,
+// infobox values (Gauss Dagger use 23; Gauss Pistol 110 damage instead of 150), wiki recipes.
 
 namespace CalamityFandom.Content.Legacy.Items.Weapons.DraedonsArsenal
 {
     /// <summary>
-    /// Wiki: Gauss Dagger.txt — dague électrique (charge) : frapper deux fois le même ennemi l'enveloppe d'un flux magnétique
-    /// (GaussFlux de Calamity). [technique] Le compteur de flux de Calamity n'existe plus : remplacé par GaussFluxCounter.
+    /// Wiki: Gauss Dagger.txt — electric dagger (charge): hitting the same enemy twice wraps it in a magnetic flux
+    /// (Calamity's GaussFlux). [technique] Calamity's flux counter no longer exists: replaced by GaussFluxCounter.
     /// </summary>
     public class GaussDagger : ModItem
     {
@@ -63,7 +63,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.DraedonsArsenal
         }
     }
 
-    /// <summary>Compteur de coups de la Gauss Dagger sur un ennemi (diminue avec le temps).</summary>
+    /// <summary>Gauss Dagger hit counter on an enemy (decreases over time).</summary>
     public class GaussFluxCounter : GlobalNPC
     {
         public int Timer;
@@ -78,7 +78,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.DraedonsArsenal
     }
 
     /// <summary>
-    /// Wiki: Gauss Pistol.txt — pistolet magique (charge) : un tir chargé d'une demi-seconde, très rapide et au recul énorme.
+    /// Wiki: Gauss Pistol.txt — magic pistol (charge): a shot charged for half a second, very fast and with huge knockback.
     /// </summary>
     public class GaussPistol : ModItem
     {
@@ -95,7 +95,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.DraedonsArsenal
             Item.useTime = Item.useAnimation = 20;
             Item.autoReuse = true;
             Item.useStyle = ItemUseStyleID.Shoot;
-            Item.UseSound = CommonCalamitySounds.PlasmaBoltSound; // [technique] le son Gauss de Calamity n'existe plus
+            Item.UseSound = CommonCalamitySounds.PlasmaBoltSound; // [technique] Calamity's Gauss sound no longer exists
             Item.noMelee = true;
             Item.value = Item.sellPrice(gold: 4, silver: 80);
             Item.rare = ModContent.RarityType<DarkOrange>();
@@ -111,7 +111,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.DraedonsArsenal
 
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Ranged
 {
-    /// <summary>Wiki: Magna Striker.txt — rafales d'éclats d'opale (75 % des dégâts) et de frappes magna, au hasard.</summary>
+    /// <summary>Wiki: Magna Striker.txt — bursts of opal shards (75% of the damage) and magna strikes, at random.</summary>
     public class MagnaStriker : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;
@@ -191,7 +191,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Ranged
 
 namespace CalamityFandom.Content.Legacy.Projectiles.DraedonsArsenal
 {
-    /// <summary>Tir du Gauss Pistol : reste en place une demi-seconde en se chargeant (sphère de poussière), puis part.</summary>
+    /// <summary>Gauss Pistol shot: stays in place for half a second while charging (dust sphere), then flies off.</summary>
     public class GaussPistolShot : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";

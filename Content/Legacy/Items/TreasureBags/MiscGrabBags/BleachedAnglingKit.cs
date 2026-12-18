@@ -7,8 +7,8 @@ using Terraria.ID;
 namespace CalamityFandom.Content.Legacy.Items.TreasureBags.MiscGrabBags
 {
     /// <summary>
-    /// Wiki: Bleached Angling Kit.txt — lâché par l'Aquatic Scourge (butin du wiki, WikiLoot). Chances de la page
-    /// ({{dv|normal|expert}}), Angler Tackle Bag en plus du Sandy Angling Kit ; pile 9999, sans valeur, rareté 5.
+    /// Wiki: Bleached Angling Kit.txt — dropped by the Aquatic Scourge (wiki loot, WikiLoot). Chances from the page
+    /// ({{dv|normal|expert}}), Angler Tackle Bag on top of the Sandy Angling Kit; stack 9999, no value, rarity 5.
     /// </summary>
     public class BleachedAnglingKit : AnglingKit
     {

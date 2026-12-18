@@ -12,9 +12,9 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki: Glacial Crusher.txt — épée retirée de Calamity avant 2.0.1.005 : tire un iceberg lent qui gèle (Glacial State
-    /// 0,5 s) ; la lame fait deux fois plus de dégâts (et trois fois plus de recul) aux ennemis gelés. Lâchée par Cryogen
-    /// (WikiLoot). Valeurs du wiki : use 26, rareté 5, vente 7 or 20 argent ; éléments par les données du wiki.
+    /// Wiki: Glacial Crusher.txt — sword removed from Calamity before 2.0.1.005: fires a slow iceberg that freezes (Glacial State
+    /// 0.5 s); the blade deals twice the damage (and three times the knockback) to frozen enemies. Dropped by Cryogen
+    /// (WikiLoot). Wiki values: use 26, rarity 5, sells for 7 gold 20 silver; elements from the wiki data.
     /// </summary>
     public class GlacialCrusher : ModItem
     {

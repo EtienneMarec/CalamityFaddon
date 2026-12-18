@@ -14,9 +14,9 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki: Soul Edge.txt — épée retirée de Calamity : tire deux âmes fantomatiques (petites, moyennes ou grandes,
-    /// projectiles encore dans Calamity), Crush Depth 5 s au contact. Valeurs du wiki : use 22 (23 dans le vieux code),
-    /// rareté 13, vente 26 or.
+    /// Wiki: Soul Edge.txt — sword removed from Calamity: fires two ghostly souls (small, medium or large,
+    /// projectiles still in Calamity), Crush Depth 5 s on contact. Wiki values: use 22 (23 in the old code),
+    /// rarity 13, sells for 26 gold.
     /// </summary>
     public class SoulEdge : ModItem
     {
@@ -42,7 +42,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
 
         public override bool Shoot(Player player, EntitySource_ItemUse_WithAmmo source, Vector2 position, Vector2 velocity, int type, int damage, float knockback)
         {
-            // Le vieux code supposait les trois âmes consécutives (type + 0..2) : on les nomme
+            // The old code assumed the three souls were consecutive (type + 0..2): we name them
             int[] souls = { ModContent.ProjectileType<GhastlySoulLarge>(), ModContent.ProjectileType<GhastlySoulMedium>(), ModContent.ProjectileType<GhastlySoulSmall>() };
             for (int i = 0; i < 2; i++)
             {

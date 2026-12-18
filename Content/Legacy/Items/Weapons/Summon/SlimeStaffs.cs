@@ -13,9 +13,9 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Summon
 {
     /// <summary>
-    /// Bâtons de The Slime God retirés de Calamity (Crimslime Staff, Corroslime Staff) : un petit slime sbire au curseur.
-    /// Les deux ne diffèrent que par leur slime. Valeurs du wiki : use 29 (30 dans le vieux code), vente 2 or 40 argent,
-    /// rareté 4. Lâchés par The Slime God (butin du wiki), éléments Unholy/Poison/Smash par le système d'éléments.
+    /// The Slime God staves removed from Calamity (Crimslime Staff, Corroslime Staff): a small slime minion at the cursor.
+    /// The two differ only by their slime. Wiki values: use 29 (30 in the old code), sells for 2 gold 40 silver,
+    /// rarity 4. Dropped by The Slime God (wiki loot), Unholy/Poison/Smash elements through the element system.
     /// </summary>
     public abstract class SlimeStaff<TMinion, TBuff> : ModItem where TMinion : ModProjectile where TBuff : ModBuff
     {

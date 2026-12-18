@@ -15,9 +15,9 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
 {
     /// <summary>
-    /// Cellule de l'Alpha Virus : aura de 100 px qui touche à travers les blocs (1/5 des dégâts, sans recul), cellule au
-    /// contact (Plague 2 s) ; 6 seekers à la mort. Frappe furtive : ralentit jusqu'à 2 et sème un seeker toutes les 15
-    /// mises à jour, accroché à la cellule.
+    /// Alpha Virus cell: 100 px aura that hits through blocks (1/5 of the damage, no knockback), cell on
+    /// contact (Plague 2 s); 6 seekers on death. Stealth strike: slows down to 2 and sows a seeker every 15
+    /// updates, attached to the cell.
     /// </summary>
     public class AlphaVirusProjectile : ModProjectile
     {
@@ -56,13 +56,13 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
             }
             if (Projectile.owner == Main.myPlayer && Projectile.timeLeft < Lifetime - 30 && Projectile.timeLeft % 15 == 0 && Projectile.ai[0] <= FinalVelocity)
             {
-                // ai[0] = 1 : le seeker reste accroché à la cellule (ai[1] = son identité)
+                // ai[0] = 1: the seeker stays attached to the cell (ai[1] = its identity)
                 Projectile.NewProjectile(Projectile.GetSource_FromThis(), Projectile.Center, Main.rand.NextVector2CircularEdge(5f, 5f),
                     ModContent.ProjectileType<AlphaSeeker>(), (int)(Projectile.damage * 0.125f), 1f, Projectile.owner, 1f, Projectile.identity);
             }
         }
 
-        /// <summary>Distance du centre de la cellule au coin le plus proche de la cible (contact si ≤ largeur).</summary>
+        /// <summary>Distance from the cell's center to the target's nearest corner (contact if ≤ width).</summary>
         private float CornerDistance(Rectangle box)
         {
             float d = Vector2.Distance(Projectile.Center, box.TopLeft());
@@ -146,7 +146,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
             CalamityUtils.CircularHitboxCollision(Projectile.Center, Radius, targetHitbox);
     }
 
-    /// <summary>Plague seeker de l'Alpha Virus : tête chercheuse (400 px), Plague 3 s ; accroché à la cellule si ai[0] = 1.</summary>
+    /// <summary>Alpha Virus plague seeker: homing (400 px), Plague 3 s; attached to the cell if ai[0] = 1.</summary>
     public class AlphaSeeker : ModProjectile
     {
         private const float MaxSpeed = 15f;
@@ -176,7 +176,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
         {
             if (Projectile.ai[0] == 1f)
             {
-                // localAI[0] : distance à la cellule, qui grandit puis revient
+                // localAI[0]: distance to the cell, which grows and then comes back
                 Projectile.tileCollide = false;
                 Projectile parent = null;
                 foreach (var p in Main.ActiveProjectiles)

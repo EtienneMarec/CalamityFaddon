@@ -11,9 +11,9 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki: Solar Flare.txt — yoyo de Providence, retiré de Calamity : explosions sacrées (75 % des dégâts, Holy Flames
-    /// 4 s) à chaque coup. Valeurs de l'infobox (identiques au vieux code ; vente 24 or, rareté 12). Lâché par Providence
-    /// (butin du wiki), éléments Holy/Fire par le système d'éléments.
+    /// Wiki: Solar Flare.txt — Providence yoyo, removed from Calamity: holy explosions (75% of the damage, Holy Flames
+    /// 4 s) on each hit. Infobox values (identical to the old code; sells for 24 gold, rarity 12). Dropped by Providence
+    /// (wiki loot), Holy/Fire elements through the element system.
     /// </summary>
     public class SolarFlare : ModItem
     {

@@ -12,9 +12,9 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Projectiles.Melee
 {
     /// <summary>
-    /// Wiki: Spore Knife.txt — estoc de la Spore Knife en Full Fandom (Common/Legacy/FullFandomLegacyWeapons) : l'épée courte
-    /// de la page, pas le couteau de lancer de Calamity. Un ennemi touché libère un nuage de spores (Spore Gas vanilla,
-    /// moitié des dégâts de base), comme l'ancien code.
+    /// Wiki: Spore Knife.txt — thrust of the Spore Knife in Full Fandom (Common/Legacy/FullFandomLegacyWeapons): the shortsword
+    /// from the page, not Calamity's throwing knife. An enemy hit releases a spore cloud (vanilla Spore Gas,
+    /// half the base damage), like the old code.
     /// </summary>
     public class SporeKnifeShortsword : BaseShortswordProjectile
     {
@@ -51,7 +51,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
 
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone)
         {
-            // « Enemies release spore clouds on hit »
+            // "Enemies release spore clouds on hit"
             if (Projectile.owner != Main.myPlayer)
                 return;
             Player owner = Main.player[Projectile.owner];

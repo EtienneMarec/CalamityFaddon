@@ -18,8 +18,8 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Typeless
 {
     /// <summary>
-    /// Wiki: Marked Magnum.txt — arme sans classe (tous les bonus de dégâts à la fois), sans munitions ni mana, jamais de
-    /// critique ; ses tirs infligent Marked 8 s.
+    /// Wiki: Marked Magnum.txt — classless weapon (every damage bonus at once), no ammo or mana, never a
+    /// crit; its shots inflict Marked 8 s.
     /// </summary>
     public class MarkedMagnum : ModItem
     {
@@ -42,7 +42,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Typeless
             Item.shoot = ModContent.ProjectileType<MarkRound>();
         }
 
-        // « does not have any critical strike chance and cannot gain any »
+        // "does not have any critical strike chance and cannot gain any"
         public override void ModifyWeaponCrit(Player player, ref float crit) => crit = 0f;
 
         public override Vector2? HoldoutOffset() => new Vector2(-5, 0);
@@ -52,8 +52,8 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Typeless
 namespace CalamityFandom.Content.Legacy.Items.Potions
 {
     /// <summary>
-    /// Wiki: Purified Jam.txt — buff Invincible 10 s (5 s en Death Mode et pendant le Boss Rush), Potion Sickness 30 s
-    /// (25 s avec la Philosopher's Stone) ; inutilisable sous Potion Sickness. Lâchée par The Slime God (butin du wiki).
+    /// Wiki: Purified Jam.txt — Invincible buff 10 s (5 s in Death Mode and during the Boss Rush), Potion Sickness 30 s
+    /// (25 s with the Philosopher's Stone); unusable under Potion Sickness. Dropped by The Slime God (wiki loot).
     /// </summary>
     public class PurifiedJam : ModItem
     {
@@ -95,8 +95,8 @@ namespace CalamityFandom.Content.Legacy.Items.Potions
     }
 
     /// <summary>
-    /// Wiki: Revivify Potion.txt — buff Revivify 3 min : les attaques ennemies soignent du 1/15 de leurs dégâts, après
-    /// coup (sans effet sur un coup mortel).
+    /// Wiki: Revivify Potion.txt — Revivify buff 3 min: enemy attacks heal for 1/15 of their damage, after
+    /// the hit (no effect on a lethal hit).
     /// </summary>
     public class RevivifyPotion : ModItem
     {
@@ -123,9 +123,9 @@ namespace CalamityFandom.Content.Legacy.Items.Potions
 namespace CalamityFandom.Content.Legacy.Buffs.Potions
 {
     /// <summary>
-    /// Invincible (Purified Jam) : aucun dégât et immunité à la plupart des debuffs. [choix] « most debuffs » = la liste
-    /// du wiki (modèle « Immunity item debuffs », partagée avec la Margarita) ; « Distorted » n'existe plus dans
-    /// Calamity, « Oozed » = OgreSpit.
+    /// Invincible (Purified Jam): no damage and immunity to most debuffs. [choix] "most debuffs" = the wiki's
+    /// list ("Immunity item debuffs" template, shared with the Margarita); "Distorted" no longer exists in
+    /// Calamity, "Oozed" = OgreSpit.
     /// </summary>
     public class Invincible : ModBuff
     {
@@ -167,7 +167,7 @@ namespace CalamityFandom.Content.Legacy.Buffs.Potions
         }
     }
 
-    /// <summary>Revivify (Revivify Potion) : soigne de 1/15 des dégâts reçus.</summary>
+    /// <summary>Revivify (Revivify Potion): heals for 1/15 of the damage taken.</summary>
     public class Revivify : ModBuff
     {
         public override void SetStaticDefaults() => Main.pvpBuff[Type] = true;
@@ -197,7 +197,7 @@ namespace CalamityFandom.Content.Legacy.Buffs.Potions
 
 namespace CalamityFandom.Content.Legacy.Projectiles.Typeless
 {
-    /// <summary>Tir de la Marked Magnum (rayon violet de Calamity), Marked 8 s.</summary>
+    /// <summary>Marked Magnum shot (Calamity's purple beam), Marked 8 s.</summary>
     public class MarkRound : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/LaserProj";

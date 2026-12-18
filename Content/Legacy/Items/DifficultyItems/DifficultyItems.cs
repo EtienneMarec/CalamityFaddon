@@ -15,8 +15,8 @@ using Terraria.ID;
 using Terraria.Localization;
 using Terraria.ModLoader;
 
-// Objets de difficulté retirés avant 2.0.1.005 (versions mensuelles de 2022) : ils activent ou désactivent la difficulté
-// par le sélecteur de Calamity (ModeIndicatorUI.SwitchToDifficulty), qui les a remplacés.
+// Difficulty items removed before 2.0.1.005 (monthly versions of 2022): they turn the difficulty on or off
+// through Calamity's selector (ModeIndicatorUI.SwitchToDifficulty), which replaced them.
 
 namespace CalamityFandom.Content.Legacy.Items.DifficultyItems
 {
@@ -37,7 +37,7 @@ namespace CalamityFandom.Content.Legacy.Items.DifficultyItems
 
         protected static T Mode<T>() where T : DifficultyMode => DifficultyModeSystem.Difficulties.OfType<T>().FirstOrDefault();
 
-        /// <summary>Change de difficulté, sauf pendant un boss ou le Boss Rush (message de Calamity).</summary>
+        /// <summary>Changes difficulty, except during a boss or the Boss Rush (Calamity's message).</summary>
         protected static void Switch(DifficultyMode mode)
         {
             if (mode == null || Main.netMode == NetmodeID.Server)
@@ -50,11 +50,11 @@ namespace CalamityFandom.Content.Legacy.Items.DifficultyItems
             ModeIndicatorUI.SwitchToDifficulty(mode, true);
         }
 
-        // Fabriqué à un autel, sans ingrédient (page) ; la recette du wiki n'a pas d'ingrédient à lire pour WikiRecipes
+        // Crafted at an altar, with no ingredient (page); the wiki recipe has no ingredient for WikiRecipes to read
         public override void AddRecipes() => CreateRecipe().AddTile(TileID.DemonAltar).Register();
     }
 
-    /// <summary>Wiki: Revengeance.txt — active ou désactive le mode Revengeance, seulement en Expert ; dans le Starter Bag en Expert.</summary>
+    /// <summary>Wiki: Revengeance.txt — turns Revengeance mode on or off, only in Expert; in the Starter Bag in Expert.</summary>
     public class Revenge : DifficultyItem
     {
         public override bool CanUseItem(Player player) => Main.expertMode || CalamityWorld.revenge;
@@ -67,7 +67,7 @@ namespace CalamityFandom.Content.Legacy.Items.DifficultyItems
         }
     }
 
-    /// <summary>Wiki: Death.txt — active ou désactive le mode Death, seulement en Revengeance ; dans le Starter Bag en Expert.</summary>
+    /// <summary>Wiki: Death.txt — turns Death mode on or off, only in Revengeance; in the Starter Bag in Expert.</summary>
     public class Death : DifficultyItem
     {
         public override bool CanUseItem(Player player) => CalamityWorld.revenge || CalamityWorld.death;
@@ -80,7 +80,7 @@ namespace CalamityFandom.Content.Legacy.Items.DifficultyItems
         }
     }
 
-    /// <summary>Le Starter Bag de Calamity donne les deux objets en Expert (pages).</summary>
+    /// <summary>Calamity's Starter Bag gives both items in Expert (pages).</summary>
     public class StarterBagDifficultyItems : GlobalItem
     {
         public override bool AppliesToEntity(Item entity, bool lateInstantiation) =>

@@ -20,14 +20,14 @@ using Terraria.DataStructures;
 using Terraria.ID;
 using Terraria.ModLoader;
 
-// Lot du 13/11 (fin) : Tesla Potion, Yharim's Stimulants, Divine Retribution, Hell's Sun. Code de 2.0.1.005, valeurs des
-// infobox et du texte des pages ; recettes du wiki (WikiRecipes).
+// Batch of 13/11 (end): Tesla Potion, Yharim's Stimulants, Divine Retribution, Hell's Sun. 2.0.1.005 code, infobox
+// values and page text; recipes from the wiki (WikiRecipes).
 
 namespace CalamityFandom.Content.Legacy.Items.Potions
 {
     /// <summary>
-    /// Wiki: Tesla Potion.txt — aura électrique (celle du Tesla's Amulet de Calamity) : Electrified 3 s et Galvanic
-    /// Corrosion 0,5 s aux ennemis touchés ; réduit la durée d'Electrified sur le joueur.
+    /// Wiki: Tesla Potion.txt — electric aura (that of Calamity's Tesla's Amulet): Electrified 3 s and Galvanic
+    /// Corrosion 0.5 s to the enemies hit; reduces the duration of Electrified on the player.
     /// </summary>
     public class TeslaPotion : LegacyBuffPotion
     {
@@ -38,8 +38,8 @@ namespace CalamityFandom.Content.Legacy.Items.Potions
     }
 
     /// <summary>
-    /// Wiki: Yharim_s Stimulants.txt — +6 % de dégâts, +2 % de critique, +5 % de vitesse de minage, +100 % de recul des
-    /// sbires, +15 % de vitesse de déplacement, +6 % de réduction des dégâts, +8 défense ; 30 minutes.
+    /// Wiki: Yharim_s Stimulants.txt — +6% damage, +2% crit, +5% mining speed, +100% minion
+    /// knockback, +15% movement speed, +6% damage reduction, +8 defense; 30 minutes.
     /// </summary>
     public class YharimsStimulants : LegacyBuffPotion
     {
@@ -54,7 +54,7 @@ namespace CalamityFandom.Content.Legacy.Buffs.Potions
 {
     public class TeslaBuff : LegacyPotionBuff
     {
-        // Le drapeau tesla de Calamity (Tesla's Amulet) fait apparaître l'aura et réduit Static Discharge (l'Electrified du wiki)
+        // Calamity's tesla flag (Tesla's Amulet) spawns the aura and reduces Static Discharge (the wiki's Electrified)
         public override void Update(Player player, ref int buffIndex) => player.Calamity().tesla = true;
     }
 
@@ -73,8 +73,8 @@ namespace CalamityFandom.Content.Legacy.Buffs.Potions
     }
 
     /// <summary>
-    /// Aura de la Tesla Potion : valeurs de la page quand le joueur a le buff (Electrified = Static Discharge 3 s, Galvanic
-    /// Corrosion 0,5 s) ; avec le seul Tesla's Amulet, rien ne change.
+    /// Tesla Potion aura: page values when the player has the buff (Electrified = Static Discharge 3 s, Galvanic
+    /// Corrosion 0.5 s); with the Tesla's Amulet alone, nothing changes.
     /// </summary>
     public class TeslaPotionAura : GlobalProjectile
     {
@@ -93,8 +93,8 @@ namespace CalamityFandom.Content.Legacy.Buffs.Potions
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Magic
 {
     /// <summary>
-    /// Wiki: Divine Retribution.txt — cinq lances divines surgissent d'en dessous vers le curseur, traversent les blocs,
-    /// cherchent les ennemis (Holy Flames et Crush Depth 3 s) et reviennent vers le joueur si elles s'en éloignent trop.
+    /// Wiki: Divine Retribution.txt — five divine spears rise from below toward the cursor, go through blocks,
+    /// seek enemies (Holy Flames and Crush Depth 3 s) and come back toward the player if they get too far away.
     /// </summary>
     public class DivineRetribution : ModItem
     {
@@ -146,10 +146,10 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Magic
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Rogue
 {
     /// <summary>
-    /// Wiki: Hell_s Sun.txt — boule qui défie la gravité et traverse les blocs (autant que la pile, 10 au plus), s'arrête,
-    /// puis lâche de petits soleils qui explosent (Holy Flames : 3 s par la boule, 2 s par les soleils) ; 20 coups au
-    /// plus ; frappe furtive : soleils deux fois plus fréquents, boule qui dure et perce davantage ; clic droit : supprime
-    /// toutes les boules.
+    /// Wiki: Hell_s Sun.txt — ball that defies gravity and goes through blocks (as many as the stack, 10 at most), stops,
+    /// then drops small suns that explode (Holy Flames: 3 s from the ball, 2 s from the suns); 20 hits at
+    /// most; stealth strike: suns twice as frequent, ball that lasts and pierces more; right click: removes
+    /// every ball.
     /// </summary>
     public class HellsSun : RogueWeapon
     {
@@ -208,7 +208,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Rogue
 
 namespace CalamityFandom.Content.Legacy.Projectiles.Magic
 {
-    /// <summary>Lance de la Divine Retribution : cherche les ennemis à 200 px, revient vers le joueur au-delà de 1000 px, explose.</summary>
+    /// <summary>Divine Retribution spear: seeks enemies within 200 px, comes back toward the player beyond 1000 px, explodes.</summary>
     public class DivineRetributionSpear : ModProjectile
     {
         public override void SetStaticDefaults()
@@ -288,7 +288,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Magic
 
 namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
 {
-    /// <summary>Boule de Hell's Sun : ralentit au bout de 70 images puis lâche un soleil toutes les secondes (demi-seconde en frappe furtive).</summary>
+    /// <summary>Hell's Sun ball: slows down after 70 frames then drops a sun every second (half a second on a stealth strike).</summary>
     public class HellsSunProj : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Legacy/Items/Weapons/Rogue/HellsSun";
@@ -332,7 +332,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
         public override void OnHitPlayer(Player target, Player.HurtInfo info) => target.AddBuff(ModContent.BuffType<HolyFlames>(), 180);
     }
 
-    /// <summary>Petit soleil de Hell's Sun (trois tailles : ai[0]) : explose au premier coup ou au bout d'une seconde, à moitié des dégâts.</summary>
+    /// <summary>Hell's Sun small sun (three sizes: ai[0]): explodes on the first hit or after one second, at half damage.</summary>
     public class ExplosiveSun : ModProjectile
     {
         public override void SetDefaults()

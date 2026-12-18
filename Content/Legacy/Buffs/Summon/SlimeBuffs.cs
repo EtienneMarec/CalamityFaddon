@@ -8,7 +8,7 @@ using Terraria.ModLoader;
 
 namespace CalamityFandom.Content.Legacy.Buffs.Summon
 {
-    /// <summary>Buff de sbire : reste tant qu'un slime du joueur existe.</summary>
+    /// <summary>Minion buff: stays as long as one of the player's slimes exists.</summary>
     public abstract class SlimeBuff<TMinion> : ModBuff where TMinion : ModProjectile
     {
         public override void SetStaticDefaults()
@@ -37,7 +37,7 @@ namespace CalamityFandom.Content.Legacy.Buffs.Summon
     {
     }
 
-    /// <summary>Buff du Blood Clot Staff (même mécanique que les slimes).</summary>
+    /// <summary>Blood Clot Staff buff (same mechanics as the slimes).</summary>
     public class BloodClot : SlimeBuff<BloodClotMinion>
     {
     }

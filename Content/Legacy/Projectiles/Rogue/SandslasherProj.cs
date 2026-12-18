@@ -12,8 +12,8 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
 {
     /// <summary>
-    /// Shuriken du Sandslasher : +0,07 de vitesse horizontale par tick, dégâts augmentés de 2x la vitesse toutes les
-    /// 30 ticks ; attaque furtive : un nuage de sable toutes les 5 ticks.
+    /// Sandslasher shuriken: +0.07 horizontal speed per tick, damage increased by 2x the speed every
+    /// 30 ticks; stealth attack: a sand cloud every 5 ticks.
     /// </summary>
     public class SandslasherProj : ModProjectile
     {

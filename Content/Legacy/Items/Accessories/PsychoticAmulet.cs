@@ -10,11 +10,11 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Accessories
 {
     /// <summary>
-    /// Wiki: Psychotic Amulet.txt — covering retiré de Calamity avant 2.0.1.005 : +5 % de dégâts et de critique spy et
-    /// ranged ; immobile, le joueur devient invisible comme avec la Shroomite armor (furtivité de vanilla, qui donne la
-    /// partie ranged : +60 % de dégâts, +10 % de critique, +50 % de recul, -750 d'aggro) et la partie spy s'y ajoute
-    /// (+20 % de dégâts, +10 % de critique, +50 % de recul : les totaux de la page). Rareté 5, vente 4 or 80 argent.
-    /// Sert aux casques Auric Tesla ; lâché par la Possessed Armor (infobox, WikiLoot).
+    /// Wiki: Psychotic Amulet.txt — covering removed from Calamity before 2.0.1.005: +5% spy and ranged damage and
+    /// crit; when motionless, the player becomes invisible as with the Shroomite armor (vanilla stealth, which gives the
+    /// ranged part: +60% damage, +10% crit, +50% knockback, -750 aggro) and the spy part is added on top
+    /// (+20% damage, +10% crit, +50% knockback: the page's totals). Rarity 5, sells for 4 gold 80 silver.
+    /// Used for the Auric Tesla helmets; dropped by the Possessed Armor (infobox, WikiLoot).
     /// </summary>
     public class PsychoticAmulet : ModItem
     {
@@ -37,7 +37,7 @@ namespace CalamityFandom.Content.Legacy.Items.Accessories
             player.GetDamage(DamageClass.Ranged) += 0.05f;
             player.GetCritChance(DamageClass.Ranged) += 5;
 
-            // Furtivité de vanilla : ne se cumule pas avec la Shroomite armor (même drapeau)
+            // Vanilla stealth: does not stack with the Shroomite armor (same flag)
             player.shroomiteStealth = true;
             float hidden = 1f - player.stealth;
             player.GetDamage(rogue) += hidden * 0.2f;

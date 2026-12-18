@@ -13,9 +13,9 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Projectiles.Ranged
 {
     /// <summary>
-    /// Flak Toxicannon (ToxicannonShot, lot du 05/12 ; refait par Calamity) : obus d'acide qui retombe et éclate au sommet de
-    /// sa course (moitié des dégâts autour, Irradiated et Sulphuric Poisoning 4 s), une fois sur trois en une à trois
-    /// gouttes. Sulphuric Poisoning : infobox (absent du code de 2.0.1.005).
+    /// Flak Toxicannon (ToxicannonShot, batch of 05/12; remade by Calamity): acid shell that falls back and bursts at the top of
+    /// its path (half damage around, Irradiated and Sulphuric Poisoning 4 s), one time in three into one to three
+    /// drops. Sulphuric Poisoning: infobox (missing from the 2.0.1.005 code).
     /// </summary>
     public class LegacyToxicannonShot : ModProjectile
     {
@@ -93,7 +93,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Ranged
         }
     }
 
-    /// <summary>Flak Toxicannon (ToxicannonDrop) : goutte d'acide qui se dirige vers les ennemis, Irradiated 3 s.</summary>
+    /// <summary>Flak Toxicannon (ToxicannonDrop): acid drop that heads toward enemies, Irradiated 3 s.</summary>
     public class LegacyToxicannonDrop : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/Environment/AcidDrop";

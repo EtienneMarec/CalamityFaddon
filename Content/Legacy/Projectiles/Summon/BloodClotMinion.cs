@@ -13,8 +13,8 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Projectiles.Summon
 {
     /// <summary>
-    /// Caillot de sang du Blood Clot Staff : vole près du joueur, fonce sur l'ennemi le plus proche (ou la cible désignée)
-    /// à 1300 px, recule brièvement après chaque coup. IA de 2.0.1.005, simplifiée.
+    /// Blood Clot Staff blood clot: flies near the player, rushes at the nearest enemy (or the designated target)
+    /// within 1300 px, backs off briefly after each hit. AI from 2.0.1.005, simplified.
     /// </summary>
     public class BloodClotMinion : ModProjectile
     {
@@ -59,7 +59,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Summon
                 Projectile.frame = (Projectile.frame + 1) % 4;
                 Projectile.frameCounter = 0;
             }
-            // Les caillots s'écartent les uns des autres (MinionAntiClump de Calamity, internal)
+            // Clots spread away from each other (Calamity's MinionAntiClump, internal)
             foreach (var other in Main.ActiveProjectiles)
             {
                 if (other.whoAmI != Projectile.whoAmI && other.owner == Projectile.owner && other.type == Type
@@ -67,7 +67,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Summon
                     Projectile.velocity += (Projectile.Center - other.Center).SafeNormalize(Vector2.UnitX) * 0.05f;
             }
 
-            // Trop loin : retour au joueur
+            // Too far: back to the player
             if (Math.Abs(Projectile.Center.X - player.Center.X) + Math.Abs(Projectile.Center.Y - player.Center.Y) > (Projectile.ai[1] != 0f ? 1800 : 1100))
                 Projectile.ai[0] = 1f;
 

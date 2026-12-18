@@ -15,14 +15,14 @@ using Terraria.DataStructures;
 using Terraria.ID;
 using Terraria.ModLoader;
 
-// Elemental Excalibur (13/11) : code de 2.0.1.005, valeurs de l'infobox et du texte de la page ; recette du wiki.
+// Elemental Excalibur (13/11): 2.0.1.005 code, infobox values and page text; recipe from the wiki.
 
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki: Elemental Excalibur.txt — chaque coup lance un rayon d'une couleur différente, dans un ordre fixe (13 couleurs,
-    /// chacune avec son comportement) ; coups directs : soigne de 10 à 19 PV ; clic droit : coup de vraie mêlée à dégâts
-    /// doublés ; Exo Freeze 1 s, Holy Flames 4 s, Frostburn 5 s, On Fire! 6 s. Rareté arc-en-ciel sans être un objet Expert.
+    /// Wiki: Elemental Excalibur.txt — each swing throws a beam of a different color, in a fixed order (13 colors,
+    /// each with its own behavior); direct hits: heal 10 to 19 HP; right click: true melee swing with doubled
+    /// damage; Exo Freeze 1 s, Holy Flames 4 s, Frostburn 5 s, On Fire! 6 s. Rainbow rarity without being an Expert item.
     /// </summary>
     public class ElementalExcalibur : ModItem
     {
@@ -43,7 +43,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
             Item.useTurn = true;
             Item.DamageType = DamageClass.Melee;
             Item.knockBack = 8f;
-            Item.crit = 6; // 10 % (4 de base + 6)
+            Item.crit = 6; // 10% (4 base + 6)
             Item.UseSound = SoundID.Item1;
             Item.autoReuse = true;
             Item.width = Item.height = 112;
@@ -110,7 +110,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
 
 namespace CalamityFandom.Content.Legacy.Projectiles.Melee
 {
-    /// <summary>Rayon de l'Elemental Excalibur : ai[0] = couleur (0 rouge … 12 gris), comportement de la page.</summary>
+    /// <summary>Elemental Excalibur beam: ai[0] = color (0 red … 12 gray), behavior from the page.</summary>
     public class ElementalExcaliburBeam : ModProjectile
     {
         public const int Alpha = 50;
@@ -177,7 +177,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
             {
                 SoundEngine.PlaySound(SoundID.Item60, Projectile.Center);
                 playedSound = true;
-                // Gris : traverse les blocs et les ennemis (page)
+                // Gray: goes through blocks and enemies (page)
                 if (Kind == Gray)
                 {
                     Projectile.tileCollide = false;
@@ -209,7 +209,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
             switch (Kind)
             {
                 case Orange:
-                    // Revient vers le joueur
+                    // Comes back toward the player
                     Player closest = Main.player[Player.FindClosest(Projectile.Center, 1, 1)];
                     Projectile.ai[1]++;
                     if (Projectile.ai[1] < 220f && Projectile.ai[1] > 60f)
@@ -222,7 +222,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
                         Projectile.velocity *= 1.02f;
                     break;
                 case Yellow:
-                    // Se sépare en trois rayons rouges
+                    // Splits into three red beams
                     if (++Projectile.localAI[1] >= 180f)
                     {
                         if (Projectile.owner == Main.myPlayer)
@@ -233,7 +233,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
                     }
                     break;
                 case Lime:
-                    // Cherche le joueur
+                    // Seeks the player
                     if (owner.active && !owner.dead)
                     {
                         if (Projectile.Distance(owner.Center) > 80f)
@@ -309,7 +309,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
         {
             if (Kind != Blue)
                 return true;
-            // Bleu : rebondit sans fin
+            // Blue: bounces endlessly
             if (Projectile.velocity.X != oldVelocity.X)
                 Projectile.velocity.X = -oldVelocity.X;
             if (Projectile.velocity.Y != oldVelocity.Y)
@@ -338,7 +338,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
             {
                 if (Kind == Cyan)
                 {
-                    // Cyan : trois rayons turquoise tombent vers le point d'impact
+                    // Cyan: three turquoise beams fall toward the point of impact
                     for (int x = 0; x < 3; x++)
                     {
                         bool fromRight = x == 1 || (x == 2 && Main.rand.NextBool());
@@ -348,7 +348,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
                 }
                 else if (Kind == Gray && Main.rand.NextBool(100))
                 {
-                    // Gris : une chance de lâcher une pièce de platine (page)
+                    // Gray: a chance to drop a platinum coin (page)
                     Item.NewItem(Projectile.GetSource_FromThis(), Projectile.Hitbox, ItemID.PlatinumCoin);
                 }
             }

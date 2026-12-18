@@ -16,10 +16,10 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.NPCs.NormalNPCs
 {
     /// <summary>
-    /// Wiki: Armored Digger.txt — ver mécanique, mini-boss des cavernes après Plantera (retiré de Calamity en 2022).
-    /// Stats des infobox du wiki (défense et réduction de dégâts de chaque segment) ; IA de 2022. Butin : infobox du wiki
-    /// (WikiLoot : Draedon's Remote, Demonic Bone Ash, Mysterious Circuitry, Dubious Plating ; les 3 armes du groupe n'ont
-    /// pas de page). Pas de bannière (celle de 2022 dépend de la table des bannières de Calamity).
+    /// Wiki: Armored Digger.txt — mechanical worm, cavern mini-boss after Plantera (removed from Calamity in 2022).
+    /// Stats from the wiki infoboxes (defense and damage reduction of each segment); 2022 AI. Loot: wiki infobox
+    /// (WikiLoot: Draedon's Remote, Demonic Bone Ash, Mysterious Circuitry, Dubious Plating; the group's 3 weapons have
+    /// no page). No banner (the 2022 one depends on Calamity's banner table).
     /// </summary>
     public class ArmoredDiggerHead : ModNPC
     {
@@ -81,7 +81,7 @@ namespace CalamityFandom.Content.Legacy.NPCs.NormalNPCs
                 tailSpawned = true;
             }
 
-            // Dans les blocs ?
+            // Inside blocks?
             int x0 = Math.Max(0, (int)(NPC.position.X / 16f) - 1), x1 = Math.Min(Main.maxTilesX, (int)((NPC.position.X + NPC.width) / 16f) + 2);
             int y0 = Math.Max(0, (int)(NPC.position.Y / 16f) - 1), y1 = Math.Min(Main.maxTilesY, (int)((NPC.position.Y + NPC.height) / 16f) + 2);
             bool inTiles = false;
@@ -105,7 +105,7 @@ namespace CalamityFandom.Content.Legacy.NPCs.NormalNPCs
             if (!inTiles)
             {
                 NPC.localAI[1] = 1f;
-                // Sous le joueur et loin de tout joueur : il « creuse » quand même pour remonter
+                // Below the player and far from any player: it "digs" anyway to come back up
                 if (NPC.position.Y > target.position.Y)
                 {
                     bool near = false;
@@ -120,7 +120,7 @@ namespace CalamityFandom.Content.Legacy.NPCs.NormalNPCs
                 NPC.localAI[1] = 0f;
 
             float maxSpeed = death ? 13.5f : 10f;
-            // Le joueur est mort ou remonté au-dessus des cavernes : il plonge et disparaît dans l'enfer
+            // The player is dead or has gone back above the caverns: it dives and disappears into the underworld
             if (target.dead || target.position.Y < Main.rockLayer * 16.0)
             {
                 inTiles = false;
@@ -206,7 +206,7 @@ namespace CalamityFandom.Content.Legacy.NPCs.NormalNPCs
 
         public override void HitEffect(NPC.HitInfo hit) => ArmoredDiggerSegment.Dusts(NPC);
 
-        // Le butin tombe du segment le plus proche du joueur, comme en 2022
+        // The loot drops from the segment closest to the player, as in 2022
         public override bool SpecialOnKill()
         {
             int closest = DropHelper.FindClosestWormSegment(NPC, Type, ModContent.NPCType<ArmoredDiggerBody>(), ModContent.NPCType<ArmoredDiggerTail>());
@@ -215,7 +215,7 @@ namespace CalamityFandom.Content.Legacy.NPCs.NormalNPCs
         }
     }
 
-    /// <summary>Segment qui suit celui qui le précède (ai[1]), vie partagée avec la tête.</summary>
+    /// <summary>Segment that follows the one before it (ai[1]), life shared with the head.</summary>
     public abstract class ArmoredDiggerSegment : ModNPC
     {
         public static void Dusts(NPC npc)
@@ -249,7 +249,7 @@ namespace CalamityFandom.Content.Legacy.NPCs.NormalNPCs
 
         public override void HitEffect(NPC.HitInfo hit) => Dusts(NPC);
 
-        /// <summary>Le corps lance parfois des débris (Saucer Scrap) sur le joueur.</summary>
+        /// <summary>The body sometimes throws debris (Saucer Scrap) at the player.</summary>
         protected virtual void Shoot() { }
 
         public override void AI()
@@ -302,7 +302,7 @@ namespace CalamityFandom.Content.Legacy.NPCs.NormalNPCs
                 return;
             Vector2 aim = target.Center + new Vector2(Main.rand.Next(-20, 21), Main.rand.Next(-20, 21)) - NPC.Center;
             aim = aim.SafeNormalize(Vector2.UnitY) * 7f;
-            // 30 x2 (projectiles hostiles) : 60 / 120 en Expert, comme l'infobox
+            // 30 x2 (hostile projectiles): 60 / 120 in Expert, as in the infobox
             Projectile.NewProjectile(NPC.GetSource_FromAI(), NPC.Center + aim * 5f, aim, ProjectileID.SaucerScrap, 30, 0f, Main.myPlayer);
             NPC.netUpdate = true;
         }
@@ -317,15 +317,15 @@ namespace CalamityFandom.Content.Legacy.NPCs.NormalNPCs
             NPC.width = 34;
             NPC.height = 34;
             NPC.defense = 55;
-            // Réduction de dégâts de la queue absente de l'infobox : celle du code de 2022
+            // Tail damage reduction missing from the infobox: that of the 2022 code
             NPC.DR_NERD(0.3f);
         }
     }
 
     /// <summary>
-    /// Apparition (code de 2022, réglages de la page : « Notes ») : dans les cavernes après Plantera, hors donjon, temple,
-    /// jungle, Sunken Sea, Abyss et enfer, sans boss et avec moins de 3 PNJ de ville proches ; 1 chance sur 100 000 par
-    /// tick et par joueur, modifiée par les bougies et potions de la page ; puis 60 s sans nouvelle apparition.
+    /// Spawn (2022 code, page settings: "Notes"): in the caverns after Plantera, outside the dungeon, temple,
+    /// jungle, Sunken Sea, Abyss and underworld, with no boss and fewer than 3 town NPCs nearby; 1 chance in 100,000 per
+    /// tick and per player, modified by the candles and potions of the page; then 60 s without a new spawn.
     /// </summary>
     public class ArmoredDiggerSpawn : ModSystem
     {

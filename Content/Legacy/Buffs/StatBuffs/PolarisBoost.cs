@@ -8,10 +8,10 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Buffs.StatBuffs
 {
     /// <summary>
-    /// Wiki: Polaris Parrotfish.txt — « Polaris Boost » (la page du buff redirige vers l'arme) : donné 3 s par chaque laser
-    /// du Polaris Parrotfish qui touche un ennemi, en Full Fandom ; défense +2, réduction des dégâts +1 %, régénération +1
-    /// (régénération seule dans le code de 2.0.1.005, 8 s). Retiré si le joueur est touché ou change d'objet ; les paliers
-    /// de l'arme : Common/Legacy/FullFandomRefontes.cs.
+    /// Wiki: Polaris Parrotfish.txt — "Polaris Boost" (the buff page redirects to the weapon): given for 3 s by each laser
+    /// of the Polaris Parrotfish that hits an enemy, in Full Fandom; defense +2, damage reduction +1%, regeneration +1
+    /// (regeneration only in the 2.0.1.005 code, 8 s). Removed if the player is hit or switches items; the weapon's
+    /// tiers: Common/Legacy/FullFandomRefontes.cs.
     /// </summary>
     public class PolarisBoost : ModBuff
     {

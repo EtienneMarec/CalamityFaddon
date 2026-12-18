@@ -12,9 +12,9 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Summon
 {
     /// <summary>
-    /// Wiki: Energy Staff.txt — bâton de tourelle (lâché par l'Impious Immolator), remplacé dans Calamity par la
-    /// Sanctified Spark (2023). Sa tourelle immobile de 2.0.1.005 est portée (ProfanedEnergyTurret) : celle de la Sanctified
-    /// Spark suit le joueur. Valeurs de l'infobox (identiques au vieux code ; rareté 11, vente 22 or).
+    /// Wiki: Energy Staff.txt — turret staff (dropped by the Impious Immolator), replaced in Calamity by the
+    /// Sanctified Spark (2023). Its stationary 2.0.1.005 turret is ported (ProfanedEnergyTurret): the Sanctified
+    /// Spark's follows the player. Infobox values (identical to the old code; rarity 11, sells for 22 gold).
     /// </summary>
     public class EnergyStaff : ModItem
     {

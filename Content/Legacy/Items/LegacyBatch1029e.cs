@@ -18,9 +18,9 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki: Animus.txt — épée Shadowspec : à chaque coup, les dégâts de base des coups suivants sont tirés au hasard
-    /// (25 % 800, 25 % 1 200, 20 % 1 800, 15 % 3 000, 10 % 6 000, 5 % 10 000, la liste de la page) ; Brimstone Flames 5 s
-    /// (infobox ; le texte dit 100 s, contredit par l'infobox et l'ancien code).
+    /// Wiki: Animus.txt — Shadowspec sword: on each hit, the base damage of the following hits is rolled at random
+    /// (25% 800, 25% 1,200, 20% 1,800, 15% 3,000, 10% 6,000, 5% 10,000, the page's list); Brimstone Flames 5 s
+    /// (infobox; the text says 100 s, contradicted by the infobox and the old code).
     /// </summary>
     public class Animus : ModItem
     {
@@ -58,7 +58,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
         }
     }
 
-    /// <summary>Multiplicateur de dégâts de l'Animus, tiré à chaque coup (remplace l'ancien CalamityPlayer.animusBoost).</summary>
+    /// <summary>Animus damage multiplier, rolled on each hit (replaces the old CalamityPlayer.animusBoost).</summary>
     public class AnimusPlayer : ModPlayer
     {
         public float Boost = 1f;
@@ -79,8 +79,8 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
     }
 
     /// <summary>
-    /// Wiki: Blade of Enmity.txt — épée rapide sans projectile, Brimstone Flames 5 s ; « only benefits from 25% of melee
-    /// swing speed bonuses » (Notes).
+    /// Wiki: Blade of Enmity.txt — fast sword with no projectile, Brimstone Flames 5 s; "only benefits from 25% of melee
+    /// swing speed bonuses" (Notes).
     /// </summary>
     public class BladeofEnmity : ModItem
     {
@@ -103,7 +103,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
             Item.rare = ItemRarityID.Yellow;
         }
 
-        // Ne garde que 25 % du bonus de vitesse de mêlée : Terraria applique déjà la vitesse totale, on la ramène
+        // Keeps only 25% of the melee speed bonus: Terraria already applies the full speed, we bring it back down
         public override float UseSpeedMultiplier(Player player)
         {
             float speed = player.GetTotalAttackSpeed(DamageClass.Melee);
@@ -116,10 +116,10 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
     }
 
     /// <summary>
-    /// Wiki: Brimlash Buster.txt — « 50% chance to do triple damage on enemy hits » (infobulle ; l'ancien code doublait
-    /// à 1 chance sur 3) ; à chaque coup, au hasard : le grand trait de la Brimlash vers le curseur (il se divise à sa
-    /// mort) ou quatre traits autour du joueur (gauche, droite et diagonales) ; Brimstone Flames 5 s au contact, 3 s par
-    /// les traits (ceux de Calamity).
+    /// Wiki: Brimlash Buster.txt — "50% chance to do triple damage on enemy hits" (tooltip; the old code doubled
+    /// at 1 chance in 3); on each swing, at random: the Brimlash's large bolt toward the cursor (it splits when it
+    /// dies) or four bolts around the player (left, right and diagonals); Brimstone Flames 5 s on contact, 3 s from
+    /// the bolts (Calamity's).
     /// </summary>
     public class BrimlashBuster : ModItem
     {
@@ -146,7 +146,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
         {
             if (Main.rand.NextBool())
                 return true;
-            // [choix] « four brimstone bolts to the left, right, and diagonals » : gauche, droite et les deux diagonales hautes
+            // [choix] "four brimstone bolts to the left, right, and diagonals": left, right and the two upper diagonals
             float speed = velocity.Length();
             foreach (Vector2 dir in new[] { -Vector2.UnitX, Vector2.UnitX, new Vector2(-1f, -1f), new Vector2(1f, -1f) })
                 Projectile.NewProjectile(source, player.Center, Vector2.Normalize(dir) * speed, ModContent.ProjectileType<Brimlash2>(), damage, knockback, player.whoAmI);
@@ -171,8 +171,8 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
     }
 
     /// <summary>
-    /// Wiki: Phoenix Blade.txt — un ennemi tué explose (On Fire! 3 s) et laisse deux flammes de soin qui rendent 10 PV
-    /// au contact et disparaissent après environ 3 s ou sur un bloc.
+    /// Wiki: Phoenix Blade.txt — a killed enemy explodes (On Fire! 3 s) and leaves two healing flames that restore 10 HP
+    /// on contact and disappear after about 3 s or on a block.
     /// </summary>
     public class PhoenixBlade : ModItem
     {
@@ -231,8 +231,8 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
 namespace CalamityFandom.Content.Legacy.Projectiles.Melee
 {
     /// <summary>
-    /// Flamme de soin de la Phoenix Blade : ralentit, rend 10 PV au joueur qui la touche, disparaît au bout d'environ 3 s
-    /// (page ; 1,75 s dans l'ancien code) ou sur un bloc ; attirée par le Heartreach dans sa seconde moitié (ancien code).
+    /// Phoenix Blade healing flame: slows down, restores 10 HP to the player who touches it, disappears after about 3 s
+    /// (page; 1.75 s in the old code) or on a block; pulled by the Heartreach in its second half (old code).
     /// </summary>
     public class PhoenixHeal : ModProjectile
     {

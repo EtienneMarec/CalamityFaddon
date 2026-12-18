@@ -19,8 +19,8 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki: Crystal Blade.txt — épée qui lance un lent nuage de poussière de cristal (use 24 selon le wiki, 25 dans
-    /// l'ancien code) ; lâchée par le Crystal Crawler (butin du wiki).
+    /// Wiki: Crystal Blade.txt — sword that throws a slow cloud of crystal dust (use 24 according to the wiki, 25 in
+    /// the old code); dropped by the Crystal Crawler (wiki loot).
     /// </summary>
     public class CrystalBlade : ModItem
     {
@@ -45,9 +45,9 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
     }
 
     /// <summary>
-    /// Wiki: Temporal Floe Sword.txt — rayon de glace à 65 % des dégâts qui se divise, au contact d'un ennemi ou d'un
-    /// bloc, en deux rayons à 32,5 % orientés comme les aiguilles d'une horloge à l'heure du jeu. Contact : Glacial State
-    /// 1 s et Frostburn 5 s ; rayon principal 0,5 s / 3 s ; rayons divisés 0,5 s / 2 s (infobox).
+    /// Wiki: Temporal Floe Sword.txt — ice beam at 65% of the damage that splits, on contact with an enemy or a
+    /// block, into two beams at 32.5% oriented like the hands of a clock at the game's time. Contact: Glacial State
+    /// 1 s and Frostburn 5 s; main beam 0.5 s / 3 s; split beams 0.5 s / 2 s (infobox).
     /// </summary>
     public class TemporalFloeSword : ModItem
     {
@@ -93,7 +93,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
         }
     }
 
-    /// <summary>Wiki: Marnite Spear.txt — lance de vrai corps à corps, pré-Hardmode.</summary>
+    /// <summary>Wiki: Marnite Spear.txt — true melee spear, pre-Hardmode.</summary>
     public class MarniteSpear : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;
@@ -124,10 +124,10 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Rogue
 {
     /// <summary>
-    /// Wiki: Sylvan Slasher.txt — entailles en rafale au curseur (comme l'Arkhalis) ; chaque coup sur un ennemi (dégâts
-    /// de contact ≥ 5 ou boss, pas de statue) donne 5 points de discrétion, au plus 10 fois par seconde ; 1 chance sur 8
-    /// de lancer une vague d'épée depuis le joueur, à l'opposé du curseur. Ne consomme pas la discrétion, pas d'attaque
-    /// furtive. Vendue 5 platine par le Bandit après Providence.
+    /// Wiki: Sylvan Slasher.txt — burst of slashes at the cursor (like the Arkhalis); each hit on an enemy (contact
+    /// damage ≥ 5 or boss, not a statue) gives 5 stealth points, at most 10 times per second; 1 chance in 8
+    /// to throw a sword wave from the player, opposite the cursor. Does not consume stealth, no stealth
+    /// strike. Sold for 5 platinum by the Bandit after Providence.
     /// </summary>
     public class SylvanSlasher : ModItem
     {
@@ -156,9 +156,9 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Rogue
     }
 
     /// <summary>
-    /// Objets portés vendus par le Bandit (pages des objets) : Sylvan Slasher après Providence (5 platine), Bouncing Betty
-    /// et Latcher Mine après un boss mécanique (4 et 3 argent, leur prix). Slick Cane (Walking Cane de Calamity, page du
-    /// Bandit, lot 158) : 25 or en Hardmode, dans les deux modes.
+    /// Worn items sold by the Bandit (item pages): Sylvan Slasher after Providence (5 platinum), Bouncing Betty
+    /// and Latcher Mine after a mechanical boss (4 and 3 silver, their price). Slick Cane (Calamity's Walking Cane, Bandit
+    /// page, batch 158): 25 gold in Hardmode, in both modes.
     /// </summary>
     public class LegacyBanditShop : GlobalNPC
     {
@@ -177,7 +177,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Rogue
 
 namespace CalamityFandom.Content.Legacy.Projectiles.Melee
 {
-    /// <summary>Nuage de poussière de cristal (invisible, poussières), traverse 3 ennemis.</summary>
+    /// <summary>Crystal dust cloud (invisible, dust), pierces 3 enemies.</summary>
     public class CrystalDust : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -208,9 +208,9 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
     }
 
     /// <summary>
-    /// Rayon de la Temporal Floe Sword : à sa fin (ennemi ou bloc), deux rayons divisés. [choix] Horloge du wiki : la
-    /// minute tourne de 6° par minute, l'heure de 15° par heure (cadran de 24 h, le code de 2022 utilisait 12 h), dans le
-    /// sens horaire, aiguilles vers le haut à midi.
+    /// Temporal Floe Sword beam: at its end (enemy or block), two split beams. [choix] The wiki's clock: the
+    /// minute hand turns 6° per minute, the hour hand 15° per hour (24 h dial, the 2022 code used 12 h),
+    /// clockwise, hands pointing up at noon.
     /// </summary>
     public class TemporalFloeSwordProjectile : ModProjectile
     {
@@ -248,7 +248,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
             SoundEngine.PlaySound(SoundID.Item10, Projectile.position);
             if (Projectile.owner != Main.myPlayer)
                 return;
-            // Heure du jeu sur 24 h (Main.time compte depuis 4 h 30 le jour, 19 h 30 la nuit)
+            // Game time over 24 h (Main.time counts from 4:30 during the day, 19:30 at night)
             double hours = Main.time / 3600.0 + (Main.dayTime ? 4.5 : 19.5);
             hours %= 24.0;
             double minutes = (hours - Math.Floor(hours)) * 60.0;
@@ -256,7 +256,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
             int type = ModContent.ProjectileType<TemporalFloeNumberTwo>();
             foreach (double degrees in new[] { Math.Floor(minutes) * 6.0, Math.Floor(sinceNoon) * 15.0 })
             {
-                // Sens horaire depuis le haut de l'écran (y vers le bas)
+                // Clockwise from the top of the screen (y pointing down)
                 float angle = MathHelper.ToRadians((float)degrees);
                 Vector2 velocity = new Vector2(MathF.Sin(angle), -MathF.Cos(angle)) * 8f;
                 Projectile.NewProjectile(Projectile.GetSource_FromThis(), Projectile.Center, velocity, type, Projectile.damage / 2, Projectile.knockBack * 0.5f, Projectile.owner);
@@ -270,7 +270,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
         }
     }
 
-    /// <summary>Rayon divisé de la Temporal Floe Sword (32,5 % des dégâts de l'épée), traverse tout pendant 1 s.</summary>
+    /// <summary>Split beam of the Temporal Floe Sword (32.5% of the sword's damage), goes through everything for 1 s.</summary>
     public class TemporalFloeNumberTwo : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Legacy/Projectiles/Melee/TemporalFloeSwordProjectile";
@@ -324,13 +324,13 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
         }
     }
 
-    /// <summary>Lance de la Marnite Spear (IA de lance de Calamity).</summary>
+    /// <summary>Marnite Spear spear (Calamity's spear AI).</summary>
     public class MarniteSpearProjectile : BaseSpearProjectile
     {
         public override void SetDefaults()
         {
             Projectile.width = Projectile.height = 50;
-            // Pas d'aiStyle de lance vanilla : il inversait le sprite vers la droite (même correctif que la Diseased Pike)
+            // No vanilla spear aiStyle: it flipped the sprite to the right (same fix as the Diseased Pike)
             Projectile.DamageType = ModContent.GetInstance<TrueMeleeDamageClass>();
             Projectile.timeLeft = 90;
             Projectile.friendly = true;
@@ -349,9 +349,9 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
 namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
 {
     /// <summary>
-    /// Entailles de la Sylvan Slasher : suivent le curseur tant que l'arme est tenue. Discrétion : +5 points par coup (un
-    /// coup compté toutes les 3 frames au plus), jamais sur un ennemi à moins de 5 dégâts de contact (hors boss) ni sur
-    /// un ennemi de statue ; 1 chance sur 8 par coup de lancer une vague (50 % des dégâts).
+    /// Sylvan Slasher slashes: follow the cursor while the weapon is held. Stealth: +5 points per hit (one
+    /// hit counted every 3 frames at most), never on an enemy with less than 5 contact damage (except bosses) nor on
+    /// a statue enemy; 1 chance in 8 per hit to throw a wave (50% of the damage).
     /// </summary>
     public class SylvanSlashAttack : ModProjectile
     {
@@ -434,7 +434,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
         }
     }
 
-    /// <summary>Vague d'épée de la Sylvan Slasher (« Sylvan Backslash »), ralentit à chaque ennemi touché, 2 ennemis.</summary>
+    /// <summary>Sylvan Slasher sword wave ("Sylvan Backslash"), slows down with each enemy hit, 2 enemies.</summary>
     public class SylvanSlash : ModProjectile
     {
         public override void SetStaticDefaults()

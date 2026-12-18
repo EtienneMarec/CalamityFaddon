@@ -14,10 +14,10 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Rogue
 {
     /// <summary>
-    /// Wiki: Alpha Virus.txt — cellule de peste géante à aura mortelle (dégâts à travers les blocs), qui se divise en 6
-    /// plague seekers ; frappe furtive : la cellule ralentit et accumule des seekers autour d'elle. Valeurs du wiki
-    /// (242 dégâts, use 30, rareté 11, vente 24 or) ; recette du wiki (Epidemic Shredder, 5 Luminite Bar, 25 Plague Cell
-    /// Canister) par WikiRecipes : le Bloodstone Core n'était que dans la recette du vieux code.
+    /// Wiki: Alpha Virus.txt — giant plague cell with a deadly aura (damage through blocks), which splits into 6
+    /// plague seekers; stealth strike: the cell slows down and gathers seekers around it. Wiki values
+    /// (242 damage, use 30, rarity 11, sells for 24 gold); wiki recipe (Epidemic Shredder, 5 Luminite Bar, 25 Plague Cell
+    /// Canister) through WikiRecipes: the Bloodstone Core was only in the old code's recipe.
     /// </summary>
     public class AlphaVirus : RogueWeapon
     {

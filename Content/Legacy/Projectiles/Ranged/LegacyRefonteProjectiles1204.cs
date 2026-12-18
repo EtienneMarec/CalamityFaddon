@@ -12,12 +12,12 @@ using Terraria.ModLoader;
 
 namespace CalamityFandom.Content.Legacy.Projectiles.Ranged
 {
-    // Projectiles de 2.0.1.005 des armes que Calamity a refaites depuis (Full Fandom, Common/Legacy/FullFandomRefontes.cs).
-    // Les classes de Calamity du même nom existent encore mais ont changé : on porte les versions de 2.0.1.005.
+    // 2.0.1.005 projectiles of the weapons Calamity has remade since (Full Fandom, Common/Legacy/FullFandomRefontes.cs).
+    // Calamity's classes of the same name still exist but have changed: we port the 2.0.1.005 versions.
 
     /// <summary>
-    /// Type de tir jamais créé : Item.shoot des armes dont Calamity limite l'usage à un projectile à la fois
-    /// (Magna Cannon : CanUseItem compte Item.shoot) ; le vrai tir part de GlobalItem.Shoot.
+    /// Shot type never created: Item.shoot of the weapons for which Calamity allows only one projectile at a time
+    /// (Magna Cannon: CanUseItem counts Item.shoot); the real shot comes from GlobalItem.Shoot.
     /// </summary>
     public class LegacyShootProxy : ModProjectile
     {
@@ -30,7 +30,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Ranged
         }
     }
 
-    /// <summary>Magna Cannon (2.0.1.005, MagnaBlast) : charge bleue qui grossit, magique, un seul ennemi.</summary>
+    /// <summary>Magna Cannon (2.0.1.005, MagnaBlast): growing blue charge, magic, a single enemy.</summary>
     public class LegacyMagnaBlast : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -75,8 +75,8 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Ranged
     }
 
     /// <summary>
-    /// Overloaded Blaster (2.0.1.005, SlimeBolt) : rebondit une fois (vitesse x0,75) puis disparaît au deuxième contact ;
-    /// Slimed 3 s. La page dit « Slime (debuff) » : c'est le Slimed de Terraria.
+    /// Overloaded Blaster (2.0.1.005, SlimeBolt): bounces once (velocity x0.75), then disappears on the second contact;
+    /// Slimed 3 s. The page says "Slime (debuff)": that is Terraria's Slimed.
     /// </summary>
     public class LegacySlimeBolt : ModProjectile
     {
@@ -124,8 +124,8 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Ranged
     }
 
     /// <summary>
-    /// Meowthrower (2.0.1.005, MeowFire et MeowFire2 réunis) : flamme qui traverse tout ; ai[1] = 0 bleue (Frostburn 3 s,
-    /// poussière 56), 1 rose (On Fire! 3 s, poussière 73) ; miaulement du Meowmere à chaque coup.
+    /// Meowthrower (2.0.1.005, MeowFire and MeowFire2 merged): flame that pierces everything; ai[1] = 0 blue (Frostburn 3 s,
+    /// dust 56), 1 pink (On Fire! 3 s, dust 73); Meowmere meow on each hit.
     /// </summary>
     public class LegacyMeowFire : ModProjectile
     {
@@ -202,8 +202,8 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Ranged
     }
 
     /// <summary>
-    /// Barinade (2.0.1.005, BoltArrow) : flèche électrique (Electrified 1 s) qui explose à l'impact (rayon 16 px, 60 % des
-    /// dégâts, contre les blocs comme contre les ennemis).
+    /// Barinade (2.0.1.005, BoltArrow): electric arrow (Electrified 1 s) that explodes on impact (16 px radius, 60% of the
+    /// damage, against blocks as well as enemies).
     /// </summary>
     public class LegacyBoltArrow : ModProjectile
     {

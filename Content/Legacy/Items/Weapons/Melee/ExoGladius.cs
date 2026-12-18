@@ -1,5 +1,5 @@
-// Nom et comète repris de Calamity Mod (objet retiré en 2022), © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
-// L'effet est celui de la page du wiki (décision du 30/10), écrit pour ce mod.
+// Name and comet taken from Calamity Mod (item removed in 2022), © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
+// The effect is the one from the wiki page (decision of 30/10), written for this mod.
 using CalamityFandom.Common.Shortstrike;
 using CalamityFandom.Content.Legacy.Projectiles.Melee;
 using CalamityMod;
@@ -14,14 +14,14 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki: Exo Gladius.txt — épée courte finale (Draedon's Forge, recette du wiki) : estoc omnidirectionnel qui fait
-    /// exploser l'ennemi touché (Miracle Blight 0,5 s). Valeurs du wiki : 690 dégâts, use 8, recul 9,9, rareté 15, vente
-    /// 30 or. Sprite du wiki, à sa taille (64×68).
-    /// [validé 30/10] Pas d'attaque au clic droit (la parade de la page) : le renvoi des projectiles ennemis vers le
-    /// curseur n'a lieu que pendant le Shortflurry. Shortflurry : « Every 5th strike sends out a shotgun blast of 8
-    /// healing exo comets » (données : spawnOnStab, every = 5, tools/shortstrike_extra.json).
-    /// [choix] Explosion : dégâts de l'estoc, 96 px. TODO : en multijoueur, les projectiles ennemis (gérés par le serveur)
-    /// ne sont pas encore renvoyés.
+    /// Wiki: Exo Gladius.txt — final shortsword (Draedon's Forge, wiki recipe): omnidirectional thrust that makes
+    /// the enemy hit explode (Miracle Blight 0.5 s). Wiki values: 690 damage, use 8, knockback 9.9, rarity 15, sells for
+    /// 30 gold. Wiki sprite, at its size (64×68).
+    /// [validé 30/10] No right-click attack (the page's parry): reflecting enemy projectiles toward the
+    /// cursor only happens during the Shortflurry. Shortflurry: "Every 5th strike sends out a shotgun blast of 8
+    /// healing exo comets" (data: spawnOnStab, every = 5, tools/shortstrike_extra.json).
+    /// [choix] Explosion: thrust damage, 96 px. TODO: in multiplayer, enemy projectiles (handled by the server)
+    /// are not reflected yet.
     /// </summary>
     public class ExoGladius : ModItem
     {
@@ -50,7 +50,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
 
 namespace CalamityFandom.Content.Legacy.Projectiles.Melee
 {
-    /// <summary>Estoc de l'Exo Gladius (et de ses clones de Shortflurry) ; pendant le Shortflurry, renvoie les projectiles ennemis proches.</summary>
+    /// <summary>Exo Gladius thrust (and its Shortflurry clones); during the Shortflurry, reflects nearby enemy projectiles.</summary>
     public class ExoGladiusProj : LegacyShortswordProj
     {
         protected override int ItemType => ModContent.ItemType<Items.Weapons.Melee.ExoGladius>();
@@ -88,7 +88,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
         }
     }
 
-    /// <summary>Explosion de l'Exo Gladius (image animée du wiki), Miracle Blight 0,5 s.</summary>
+    /// <summary>Exo Gladius explosion (animated image from the wiki), Miracle Blight 0.5 s.</summary>
     public class ExoGladiusExplosion : ModProjectile
     {
         public override void SetStaticDefaults() => Main.projFrames[Type] = 5;
@@ -128,8 +128,8 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
     }
 
     /// <summary>
-    /// Comète exo du Shortflurry de l'Exo Gladius (ExoGladComet de 2022, sprite Exocomet) : file en accélérant, explose au
-    /// contact ; ai[0] = soin à chaque ennemi touché. [choix] 2 PV par comète (huit par salve).
+    /// Exo Gladius Shortflurry exo comet (2022 ExoGladComet, Exocomet sprite): speeds along while accelerating, explodes on
+    /// contact; ai[0] = healing on each enemy hit. [choix] 2 HP per comet (eight per volley).
     /// </summary>
     public class ExoGladComet : ModProjectile
     {

@@ -12,8 +12,8 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
 {
     /// <summary>
-    /// Ancienne épée courte de Calamity (retirée en 2022, avant 2.0.1.005), portée en estoc : valeurs du wiki, recette et butin
-    /// par les systèmes du wiki, Shortflurry par la page Shortstrike.
+    /// Old Calamity shortsword (removed in 2022, before 2.0.1.005), ported as a thrust: wiki values, recipe and loot
+    /// through the wiki systems, Shortflurry through the Shortstrike page.
     /// </summary>
     public abstract class LegacyShortsword : ModItem
     {
@@ -45,7 +45,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
         }
     }
 
-    /// <summary>Wiki: Leeching Dagger.txt — un ennemi touché libère une sangsue qui cherche un ennemi et soigne de 2 PV.</summary>
+    /// <summary>Wiki: Leeching Dagger.txt — an enemy hit releases a leech that seeks an enemy and heals 2 HP.</summary>
     public class LeechingDagger : LegacyShortsword
     {
         protected override int Damage => 33;
@@ -56,7 +56,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
         protected override int StabProjectile => ModContent.ProjectileType<LeechingDaggerProj>();
     }
 
-    /// <summary>Wiki: Bloody Rupture.txt — un ennemi tué libère un orbe de sang qui cherche un ennemi et soigne de 2 PV.</summary>
+    /// <summary>Wiki: Bloody Rupture.txt — an enemy killed releases a blood orb that seeks an enemy and heals 2 HP.</summary>
     public class BloodyRupture : LegacyShortsword
     {
         protected override int Damage => 33;
@@ -67,7 +67,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
         protected override int StabProjectile => ModContent.ProjectileType<BloodyRuptureProj>();
     }
 
-    /// <summary>Wiki: Ancient Shiv.txt — un ennemi tué libère un nuage d'aura bleue (5 s, moitié des dégâts, perce sans fin).</summary>
+    /// <summary>Wiki: Ancient Shiv.txt — an enemy killed releases a blue aura cloud (5 s, half damage, pierces endlessly).</summary>
     public class AncientShiv : LegacyShortsword
     {
         protected override int Damage => 35;
@@ -79,8 +79,8 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
     }
 
     /// <summary>
-    /// Wiki: Tomatus.txt — ancienne Flameburst Shortsword de Calamity (renommée Tomutus puis Tomatus par le Fandom) : un ennemi
-    /// touché explose (explosion de Calamity, 75 % des dégâts, On Fire! 3 s).
+    /// Wiki: Tomatus.txt — Calamity's old Flameburst Shortsword (renamed Tomutus then Tomatus by the Fandom): an enemy
+    /// hit explodes (Calamity explosion, 75% of the damage, On Fire! 3 s).
     /// </summary>
     public class Tomatus : LegacyShortsword
     {
@@ -92,7 +92,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
         protected override int StabProjectile => ModContent.ProjectileType<TomatusProj>();
     }
 
-    /// <summary>Wiki: Night_s Stabber.txt — un ennemi touché libère une énergie sombre qui cherche un autre ennemi (pleins dégâts).</summary>
+    /// <summary>Wiki: Night_s Stabber.txt — an enemy hit releases a dark energy that seeks another enemy (full damage).</summary>
     public class NightsStabber : LegacyShortsword
     {
         protected override int Damage => 60;
@@ -103,7 +103,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
         protected override int StabProjectile => ModContent.ProjectileType<NightsStabberProj>();
     }
 
-    /// <summary>Wiki: Eutrophic Shank.txt — chaque estoc projette une étincelle électrique qui reste au sol (40 % des dégâts).</summary>
+    /// <summary>Wiki: Eutrophic Shank.txt — each thrust throws an electric spark that stays on the ground (40% of the damage).</summary>
     public class EutrophicShank : LegacyShortsword
     {
         protected override int Damage => 35;
@@ -126,7 +126,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
 
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone)
         {
-            // « Upon hitting an enemy with it, it will release leech orbs »
+            // "Upon hitting an enemy with it, it will release leech orbs"
             if (Projectile.owner == Main.myPlayer)
                 Projectile.NewProjectile(Projectile.GetSource_FromThis(), target.Center, Vector2.Zero, ModContent.ProjectileType<LegacyHealingOrb>(),
                     HalfDamage, hit.Knockback, Projectile.owner, DustID.Demonite, 2f);
@@ -140,7 +140,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
 
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone)
         {
-            // « Upon killing an enemy with it » (le vieux code le faisait à chaque coup ; le wiki fait foi)
+            // "Upon killing an enemy with it" (the old code did it on every hit; the wiki is authoritative)
             if (target.life <= 0 && Projectile.owner == Main.myPlayer)
                 Projectile.NewProjectile(Projectile.GetSource_FromThis(), target.Center, Vector2.Zero, ModContent.ProjectileType<LegacyHealingOrb>(),
                     HalfDamage, hit.Knockback, Projectile.owner, DustID.Blood, 2f);
@@ -154,7 +154,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
 
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone)
         {
-            // « Upon killing an enemy with this sword, they will release a small blue aura cloud »
+            // "Upon killing an enemy with this sword, they will release a small blue aura cloud"
             if (target.life <= 0 && Projectile.owner == Main.myPlayer)
                 Projectile.NewProjectile(Projectile.GetSource_FromThis(), target.Center, Vector2.Zero, ModContent.ProjectileType<BlueAura>(),
                     HalfDamage, hit.Knockback, Projectile.owner);
@@ -167,7 +167,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
         protected override int DustType => 206;
         protected override int DustChance => 3;
 
-        // L'étincelle part à chaque estoc (Shoot du vieux code : vitesse 10, légère dispersion, 40 % des dégâts)
+        // The spark leaves on each thrust (Shoot of the old code: speed 10, slight spread, 40% of the damage)
         public override System.Action<Projectile> EffectBeforePullback => proj =>
         {
             Vector2 velocity = Projectile.velocity.SafeNormalize(Vector2.UnitX) * 10f + new Vector2(Main.rand.Next(-60, 61), Main.rand.Next(-60, 61)) * 0.05f;
@@ -186,7 +186,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
             target.AddBuff(BuffID.OnFire, 180);
             if (Projectile.owner != Main.myPlayer)
                 return;
-            // « Hitting an enemy will make a small explosion » : explosion de Calamity (FuckYou), taille au hasard comme avant
+            // "Hitting an enemy will make a small explosion": Calamity explosion (FuckYou), random size as before
             var boom = Projectile.NewProjectileDirect(Projectile.GetSource_FromThis(), target.Center, Vector2.Zero,
                 ModContent.ProjectileType<CalamityMod.Projectiles.Typeless.FuckYou>(), (int)(Projectile.damage * 0.75f), hit.Knockback,
                 Projectile.owner, 0f, 0.85f + Main.rand.NextFloat() * 1.15f);
@@ -207,7 +207,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
         }
     }
 
-    /// <summary>Nuage d'aura bleue de l'Ancient Shiv : immobile 5 s, perce sans fin, touche toutes les 10 frames.</summary>
+    /// <summary>Ancient Shiv blue aura cloud: still for 5 s, pierces endlessly, hits every 10 frames.</summary>
     public class BlueAura : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";

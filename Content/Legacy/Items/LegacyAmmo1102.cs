@@ -12,13 +12,13 @@ using Terraria.Audio;
 using Terraria.ID;
 using Terraria.ModLoader;
 
-// Munitions retirées de Calamity après 2.0.1.005 et documentées sur le wiki (02/11). Valeurs des infobox (dégâts, pile de
-// 9999, prix, rareté) ; recettes du wiki (WikiRecipes). L'Explosive Shotgun Shell n'est pas portée : elle ne servait qu'à
-// l'ancienne Hydra, qui n'utilise plus de munitions spéciales.
+// Ammo removed from Calamity after 2.0.1.005 and documented on the wiki (02/11). Infobox values (damage, stack of
+// 9999, price, rarity); recipes from the wiki (WikiRecipes). The Explosive Shotgun Shell is not ported: it was only used by
+// the old Hydra, which no longer uses special ammo.
 
 namespace CalamityFandom.Content.Legacy.Items.Ammo
 {
-    /// <summary>Wiki: Arctic Arrow.txt — flèche qui gèle (Glacial State 0,5 s).</summary>
+    /// <summary>Wiki: Arctic Arrow.txt — arrow that freezes (Glacial State 0.5 s).</summary>
     public class ArcticArrow : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 99;
@@ -40,7 +40,7 @@ namespace CalamityFandom.Content.Legacy.Items.Ammo
         }
     }
 
-    /// <summary>Wiki: Enhanced Nano Round.txt — balle qui rend Confused 5 s ; un ennemi tué libère 2 nanomachines à tête chercheuse.</summary>
+    /// <summary>Wiki: Enhanced Nano Round.txt — bullet that inflicts Confused 5 s; a killed enemy releases 2 homing nanomachines.</summary>
     public class EnhancedNanoRound : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 99;
@@ -61,7 +61,7 @@ namespace CalamityFandom.Content.Legacy.Items.Ammo
         }
     }
 
-    /// <summary>Wiki: Superball Bullet.txt — balle lente qui accélère à chaque rebond ou ennemi traversé (5 fois au plus).</summary>
+    /// <summary>Wiki: Superball Bullet.txt — slow bullet that speeds up with each bounce or enemy pierced (5 times at most).</summary>
     public class SuperballBullet : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 99;
@@ -194,7 +194,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Ranged
         }
     }
 
-    /// <summary>Nanomachine de l'Enhanced Nano Round : cherche les ennemis (800 px), 30 % des dégâts ; deux dessins au hasard.</summary>
+    /// <summary>Enhanced Nano Round nanomachine: seeks enemies (800 px), 30% of the damage; two random drawings.</summary>
     public class Nanomachine : ModProjectile
     {
         public override void SetStaticDefaults()
@@ -270,7 +270,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Ranged
             }
         }
 
-        // « Increases each time they bounce on a block or pierce an enemy, to a maximum of 5 times »
+        // "Increases each time they bounce on a block or pierce an enemy, to a maximum of 5 times"
         private void Accelerate()
         {
             if (Projectile.extraUpdates < 5)

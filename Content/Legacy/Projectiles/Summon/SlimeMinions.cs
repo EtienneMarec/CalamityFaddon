@@ -12,8 +12,8 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Projectiles.Summon
 {
     /// <summary>
-    /// Petit slime sbire (IA du Baby Slime : saute, attaque au contact, s'envole avec des ailes s'il est trop loin).
-    /// Vit tant que le joueur a le buff ; poussière de couleur à l'apparition.
+    /// Small slime minion (Baby Slime AI: jumps, attacks on contact, flies off with wings if it is too far).
+    /// Lives as long as the player has the buff; colored dust when it appears.
     /// </summary>
     public abstract class SlimeMinion<TBuff> : ModProjectile where TBuff : ModBuff
     {

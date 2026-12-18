@@ -9,9 +9,9 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Ranged
 {
     /// <summary>
-    /// Wiki: Astral Bow.txt — arc qui tire trois flèches à la suite (5 ticks chacune, rafale de 15). Classe AstralRepeater
-    /// comme dans Calamity (ancien nom « Astral Repeater », Trivia). Retiré après 2.0.1.005. Valeurs du wiki : 99 dégâts,
-    /// critique 29 % (4 + 25), rareté 9, vente 19 or. [technique] Les tirs à bout portant de Calamity n'existent plus.
+    /// Wiki: Astral Bow.txt — bow that fires three arrows in a row (5 ticks each, burst of 15). Class AstralRepeater
+    /// as in Calamity (old name "Astral Repeater", Trivia). Removed after 2.0.1.005. Wiki values: 99 damage,
+    /// 29% crit (4 + 25), rarity 9, sells for 19 gold. [technique] Calamity's point-blank shots no longer exist.
     /// </summary>
     public class AstralRepeater : ModItem
     {
@@ -23,7 +23,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Ranged
             Item.DamageType = DamageClass.Ranged;
             Item.width = 38;
             Item.height = 78;
-            Item.scale = 0.8f; // retour du 30/10 : sprite trop grand en main
+            Item.scale = 0.8f; // feedback of 30/10: sprite too big in hand
             Item.useTime = 5;
             Item.reuseDelay = 15;
             Item.useAnimation = 15;
@@ -39,7 +39,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Ranged
             Item.useAmmo = AmmoID.Arrow;
         }
 
-        // Critique élevé : ajouté ici plutôt que dans SetDefaults (comme Calamity)
+        // High crit: added here rather than in SetDefaults (like Calamity)
         public override void ModifyWeaponCrit(Player player, ref float crit) => crit += 25;
     }
 }

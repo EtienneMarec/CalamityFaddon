@@ -13,13 +13,13 @@ using Terraria.DataStructures;
 using Terraria.ID;
 using Terraria.ModLoader;
 
-// Lot du 13/11 (fin) : Gatling Laser (arsenal de Draedon, charge de Calamity). Code de 2.0.1.005, valeurs de l'infobox.
+// Batch of 13/11 (end): Gatling Laser (Draedon's arsenal, Calamity charge). 2.0.1.005 code, infobox values.
 
 namespace CalamityFandom.Content.Legacy.Items.Weapons.DraedonsArsenal
 {
     /// <summary>
-    /// Wiki: Gatling Laser.txt — canon tenu : un temps de chargement, puis une rafale de lasers rouges rapides et imprécis
-    /// (un toutes les deux images), petite explosion, On Fire! 1,5 s ; 0,0075 de charge par image tenue, charge max 135.
+    /// Wiki: Gatling Laser.txt — held cannon: a wind-up time, then a burst of fast, inaccurate red lasers
+    /// (one every two frames), small explosion, On Fire! 1.5 s; 0.0075 charge per frame held, max charge 135.
     /// </summary>
     public class GatlingLaser : ModItem
     {
@@ -48,7 +48,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.DraedonsArsenal
             var cal = Item.Calamity();
             cal.UsesCharge = true;
             cal.MaxCharge = 135f;
-            cal.ChargePerUse = 0f; // la charge est prise par le canon tenu, à chaque laser
+            cal.ChargePerUse = 0f; // the charge is taken by the held cannon, on each laser
         }
 
         public override bool CanUseItem(Player player) => player.ownedProjectileCounts[Item.shoot] <= 0;
@@ -59,7 +59,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.DraedonsArsenal
 
 namespace CalamityFandom.Content.Legacy.Projectiles.DraedonsArsenal
 {
-    /// <summary>Canon tenu du Gatling Laser : tire tant que le bouton est tenu, qu'il reste du mana et de la charge.</summary>
+    /// <summary>Gatling Laser held cannon: fires while the button is held and there is mana and charge left.</summary>
     public class GatlingLaserProj : ModProjectile
     {
         private bool fireLasers;
@@ -89,7 +89,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.DraedonsArsenal
                 Projectile.ai[1] = 0f;
                 shootThisFrame = true;
             }
-            // Temps de chargement : les lasers partent au premier son de boucle
+            // Wind-up time: the lasers start on the first loop sound
             if (Projectile.soundDelay <= 0)
             {
                 Projectile.soundDelay = 12;
@@ -140,7 +140,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.DraedonsArsenal
         public override bool? CanDamage() => false;
     }
 
-    /// <summary>Laser du Gatling Laser : trait de poussière rouge instantané, petite explosion, On Fire! 1,5 s.</summary>
+    /// <summary>Gatling Laser laser: instant red dust line, small explosion, On Fire! 1.5 s.</summary>
     public class GatlingLaserShot : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -164,7 +164,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.DraedonsArsenal
                 LaserBurst(1.8f, 3f);
             if (Projectile.localAI[0] <= 10f || Main.dedServ)
                 return;
-            // Trois traits côte à côte selon le canon (ai[0] : 0, 1 ou 2)
+            // Three lines side by side depending on the barrel (ai[0]: 0, 1 or 2)
             Vector2 offset = Projectile.ai[0] switch
             {
                 1f => -Vector2.UnitY.RotatedBy(24f * 0.1308997f) * new Vector2(5f, 10f) * 0.5f,

@@ -10,7 +10,7 @@ using Terraria.ModLoader;
 
 namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
 {
-    /// <summary>Étincelle de Night's Gaze : file puis ralentit jusqu'à disparaître (ai[1] = ticks avant de ralentir).</summary>
+    /// <summary>Night's Gaze spark: flies, then slows down until it disappears (ai[1] = ticks before slowing down).</summary>
     public class NightsGazeSpark : ModProjectile
     {
         public const int Lifetime = 150;

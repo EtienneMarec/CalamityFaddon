@@ -12,7 +12,7 @@ using Terraria.ModLoader;
 
 namespace CalamityFandom.Content.Legacy.Projectiles.Melee
 {
-    /// <summary>Yoyo du Solar Flare : ignore les frames d'immunité (8 ticks locaux), explosion sacrée à chaque coup.</summary>
+    /// <summary>Solar Flare yoyo: ignores immunity frames (8 local ticks), holy explosion on each hit.</summary>
     public class SolarFlareYoyo : ModProjectile
     {
         public override void SetStaticDefaults()

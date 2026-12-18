@@ -11,15 +11,15 @@ using Terraria.DataStructures;
 using Terraria.ID;
 using Terraria.ModLoader;
 
-// Alpha Ray (13/11) : code de 2.0.1.005, valeurs de l'infobox et du texte de la page ; recette du wiki (avec la Genesis
-// de Calamity, la « Genisis » du wiki).
+// Alpha Ray (13/11): 2.0.1.005 code, infobox values and page text; recipe from the wiki (with Calamity's
+// Genesis, the wiki's "Genisis").
 
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Magic
 {
     /// <summary>
-    /// Wiki: Alpha Ray.txt — clic gauche : trois rayons de particules parallèles (80 % des dégâts, perçants) et des lasers
-    /// (40 % des dégâts et du recul) ; clic droit : un rayon qui se sépare en deux comme la Genisis (166,25 %) et trois
-    /// lasers. Tout traverse les blocs.
+    /// Wiki: Alpha Ray.txt — left click: three parallel particle beams (80% of the damage, piercing) and lasers
+    /// (40% of the damage and knockback); right click: a beam that splits in two like the Genisis (166.25%) and three
+    /// lasers. Everything goes through blocks.
     /// </summary>
     public class AlphaRay : ModItem
     {
@@ -89,7 +89,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Magic
 
 namespace CalamityFandom.Content.Legacy.Projectiles.Magic
 {
-    /// <summary>Rayon de particules de l'Alpha Ray (clic gauche) : trait de poussière, perce sans fin.</summary>
+    /// <summary>Alpha Ray particle beam (left click): dust line, pierces endlessly.</summary>
     public class ParticleBeamofDoom : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -124,7 +124,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Magic
         }
     }
 
-    /// <summary>Gros rayon de l'Alpha Ray (clic droit) : se sépare en deux rayons à sa portée maximale.</summary>
+    /// <summary>Alpha Ray big beam (right click): splits into two beams at its maximum range.</summary>
     public class BigBeamofDeath : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -150,7 +150,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Magic
 
         public override void OnKill(int timeLeft)
         {
-            // ai[0] = 1 : rayon issu de la séparation (ne se sépare plus)
+            // ai[0] = 1: beam born from the split (does not split again)
             if (Projectile.ai[0] == 1f || Projectile.owner != Main.myPlayer)
                 return;
             float rotation = MathHelper.ToRadians(20);
@@ -160,7 +160,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Magic
         }
     }
 
-    /// <summary>Les deux rayons nés de la séparation (type à part : leurs propres temps d'invulnérabilité, comme le vieux code).</summary>
+    /// <summary>The two beams born from the split (separate type: their own invulnerability times, like the old code).</summary>
     public class BigBeamofDeath2 : BigBeamofDeath
     {
     }

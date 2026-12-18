@@ -9,9 +9,9 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Accessories
 {
     /// <summary>
-    /// Wiki: Regenator.txt — covering retiré de Calamity : vie max divisée par deux, régénération bien plus forte.
-    /// L'effet a disparu du CalamityPlayer actuel : repris ici tel qu'en 2.0.1.005 (vie max x0,5, lifeRegen +12,
-    /// lifeRegenTime +6). Défense 10, rareté 7, vente 9 or 60 argent (infobox). Lâché par Calamitas (wiki).
+    /// Wiki: Regenator.txt — covering removed from Calamity: max life halved, much stronger regeneration.
+    /// The effect is gone from the current CalamityPlayer: taken here as in 2.0.1.005 (max life x0.5, lifeRegen +12,
+    /// lifeRegenTime +6). Defense 10, rarity 7, sells for 9 gold 60 silver (infobox). Dropped by Calamitas (wiki).
     /// </summary>
     public class Regenator : ModItem
     {

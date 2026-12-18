@@ -1,4 +1,4 @@
-// Sprites repris de Calamity Mod (Level Meters retirées en septembre 2022), © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
+// Sprites taken from Calamity Mod (Level Meters removed in September 2022), © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
 using System.Collections.Generic;
 using CalamityFandom.Common.Proficiency;
 using Terraria;
@@ -9,8 +9,8 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Accessories
 {
     /// <summary>
-    /// Wiki: Level Meters.txt — coverings vendus 5 or par le Goblin Tinkerer : montrent le niveau de proficiency de leur
-    /// classe et ses bonus ; équipés, recharge du gain divisée par deux et 10 % de chances de double gain.
+    /// Wiki: Level Meters.txt — coverings sold for 5 gold by the Goblin Tinkerer: show the proficiency level of their
+    /// class and its bonuses; equipped, gain cooldown halved and 10% chance of double gain.
     /// </summary>
     public abstract class LevelMeter : ModItem
     {
@@ -31,7 +31,7 @@ namespace CalamityFandom.Content.Legacy.Items.Accessories
 
         public override void ModifyTooltips(List<TooltipLine> tooltips)
         {
-            // En vente (Goblin Tinkerer) : pas de niveau ni de bonus, sinon l'acheter ne servirait à rien (retour du 07/12)
+            // For sale (Goblin Tinkerer): no level or bonus, otherwise buying it would be pointless (feedback of 07/12)
             if (Item.isAShopItem)
                 return;
             var prof = Main.LocalPlayer.GetModPlayer<ProficiencyPlayer>();
@@ -73,7 +73,7 @@ namespace CalamityFandom.Content.Legacy.Items.Accessories
     /// <summary>Wiki: Spy Level Meter.txt</summary>
     public class SpyLevelMeter : LevelMeter { public override ProficiencyClass Class => ProficiencyClass.Spy; }
 
-    /// <summary>Le Goblin Tinkerer vend les Level Meters (page Level Meters).</summary>
+    /// <summary>The Goblin Tinkerer sells the Level Meters (Level Meters page).</summary>
     public class LevelMeterShop : GlobalNPC
     {
         public override void ModifyShop(NPCShop shop)

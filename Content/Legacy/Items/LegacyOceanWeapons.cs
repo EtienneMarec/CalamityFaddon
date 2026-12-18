@@ -18,12 +18,12 @@ using Terraria.DataStructures;
 using Terraria.ID;
 using Terraria.ModLoader;
 
-// Armes de l'océan d'avant la refonte de mai 2022 (décision du 30/10) : nos portages en Full Fandom, l'arme actuelle de
-// Calamity sous le nom du wiki en Calamity++ (masquage automatique par tools/gen_baseline.py). Recettes du wiki.
+// Ocean weapons from before the May 2022 rework (decision of 30/10): our ports in Full Fandom, Calamity's current
+// weapon under the wiki name in Calamity++ (automatic hiding by tools/gen_baseline.py). Wiki recipes.
 
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Ranged
 {
-    /// <summary>Wiki: Seabow.txt — arc : chaque tir ajoute une gerbe d'eau lente et courte (40 % des dégâts).</summary>
+    /// <summary>Wiki: Seabow.txt — bow: each shot adds a slow, short water blast (40% of the damage).</summary>
     public class Seabow : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;
@@ -49,7 +49,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Ranged
 
         public override bool Shoot(Player player, EntitySource_ItemUse_WithAmmo source, Vector2 position, Vector2 velocity, int type, int damage, float knockback)
         {
-            // « The water blast's velocity varies with the velocity of arrow type » : moitié de la vitesse de la flèche
+            // "The water blast's velocity varies with the velocity of arrow type": half the arrow's speed
             Vector2 speed = (velocity + new Vector2(Main.rand.Next(-30, 31), Main.rand.Next(-30, 31)) * 0.05f) * 0.5f;
             Projectile.NewProjectile(source, position, speed, ModContent.ProjectileType<SandWater>(), (int)(damage * 0.4f), 0f, player.whoAmI);
             return true;
@@ -60,8 +60,8 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Ranged
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki: Redtide Sword.txt — tourbillon lumineux qui grossit (hitbox fixe), traverse un ennemi, fait moitié des
-    /// dégâts de l'épée, va un peu loin puis éclate en gouttes d'eau lumineuses.
+    /// Wiki: Redtide Sword.txt — glowing whirlpool that grows (fixed hitbox), pierces one enemy, deals half the
+    /// sword's damage, travels a little way then bursts into glowing water drops.
     /// </summary>
     public class RedtideSword : ModItem
     {
@@ -89,8 +89,8 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
     }
 
     /// <summary>
-    /// Wiki: Urchin Spear.txt — lance ; à chaque coup, un dard à tête chercheuse lente (dard de Calamity) ;
-    /// Poisoned 10 s par la lance (3 s dans l'ancien code), Venom 3 s par le dard (infobox).
+    /// Wiki: Urchin Spear.txt — spear; on each thrust, a slow homing stinger (Calamity's stinger);
+    /// Poisoned 10 s from the spear (3 s in the old code), Venom 3 s from the stinger (infobox).
     /// </summary>
     public class UrchinSpear : ModItem
     {
@@ -119,9 +119,9 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
     }
 
     /// <summary>
-    /// Wiki: Urchin Flail.txt — fléau vendu 2 or par le Sea King : la boule d'oursin, sans gravité, revient dès qu'elle
-    /// touche un bloc ou un ennemi et lance alors une épine (Venom 3 s par la boule, 2 s par l'épine). Pas de nouveau
-    /// lancer tant qu'elle est sortie.
+    /// Wiki: Urchin Flail.txt — flail sold for 2 gold by the Sea King: the urchin ball, with no gravity, returns as soon as it
+    /// touches a block or an enemy and then throws a spike (Venom 3 s from the ball, 2 s from the spike). No new
+    /// throw while it is out.
     /// </summary>
     public class UrchinFlail : ModItem
     {
@@ -150,7 +150,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
         public override bool CanUseItem(Player player) => player.ownedProjectileCounts[Item.shoot] <= 0;
     }
 
-    /// <summary>Le Sea King vend l'Urchin Flail (page de l'arme : « purchased from the Sea King at any time »).</summary>
+    /// <summary>The Sea King sells the Urchin Flail (weapon page: "purchased from the Sea King at any time").</summary>
     public class UrchinFlailShop : GlobalNPC
     {
         public override void ModifyShop(NPCShop shop)
@@ -164,8 +164,8 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Rogue
 {
     /// <summary>
-    /// Wiki: Seashell Boomerang.txt — boomerang rogue lancé sans limite de nombre ; en attaque furtive, il tire
-    /// régulièrement des coquillages (projectile de Calamity) sur les ennemis proches.
+    /// Wiki: Seashell Boomerang.txt — rogue boomerang thrown with no limit on number; on a stealth strike, it regularly
+    /// fires seashells (Calamity projectile) at nearby enemies.
     /// </summary>
     public class SeashellBoomerang : ModItem
     {
@@ -200,7 +200,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Rogue
 
 namespace CalamityFandom.Content.Legacy.Projectiles.Ranged
 {
-    /// <summary>Gerbe d'eau du Seabow : invisible (poussière d'eau), 1 s, un ennemi.</summary>
+    /// <summary>Seabow water blast: invisible (water dust), 1 s, one enemy.</summary>
     public class SandWater : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -241,7 +241,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Ranged
 
 namespace CalamityFandom.Content.Legacy.Projectiles.Melee
 {
-    /// <summary>Tourbillon de la Redtide Sword (code de mai 2022) : grossit de 0,5 à 1, traverse un ennemi, éclate en gouttes.</summary>
+    /// <summary>Redtide Sword whirlpool (May 2022 code): grows from 0.5 to 1, pierces one enemy, bursts into drops.</summary>
     public class LegacyRedtideWhirlpool : ModProjectile
     {
         public override void SetStaticDefaults() => Main.projFrames[Type] = 3;
@@ -307,13 +307,13 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
         }
     }
 
-    /// <summary>Lance de l'Urchin Spear : lance un dard de Calamity avant de revenir ; Poisoned 10 s.</summary>
+    /// <summary>Urchin Spear spear: throws a Calamity stinger before returning; Poisoned 10 s.</summary>
     public class UrchinSpearProjectile : BaseSpearProjectile
     {
         public override void SetDefaults()
         {
             Projectile.width = Projectile.height = 56;
-            // Pas d'aiStyle de lance vanilla : il inversait le sprite vers la droite (même correctif que la Diseased Pike)
+            // No vanilla spear aiStyle: it flipped the sprite to the right (same fix as the Diseased Pike)
             Projectile.DamageType = ModContent.GetInstance<TrueMeleeDamageClass>();
             Projectile.timeLeft = 90;
             Projectile.friendly = true;
@@ -338,7 +338,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(BuffID.Poisoned, 600);
     }
 
-    /// <summary>Boule de l'Urchin Flail : part tout droit, revient au premier bloc ou ennemi (en lançant une épine), chaîne de 2022.</summary>
+    /// <summary>Urchin Flail ball: flies straight, returns at the first block or enemy (throwing a spike), 2022 chain.</summary>
     public class UrchinBall : ModProjectile
     {
         private bool spike;
@@ -436,7 +436,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
         }
     }
 
-    /// <summary>Épine de l'Urchin Flail : tombe en tournant, Venom 2 s. [choix] Ne colle plus aux ennemis (fonction de Calamity interne).</summary>
+    /// <summary>Urchin Flail spike: falls while spinning, Venom 2 s. [choix] No longer sticks to enemies (internal Calamity function).</summary>
     public class UrchinBallSpike : ModProjectile
     {
         public override void SetDefaults()
@@ -476,7 +476,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
 
 namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
 {
-    /// <summary>Boomerang du Seashell Boomerang (IA de boomerang vanilla) ; en attaque furtive, tire un coquillage toutes les 20 frames.</summary>
+    /// <summary>Seashell Boomerang boomerang (vanilla boomerang AI); on a stealth strike, fires a seashell every 20 frames.</summary>
     public class SeashellBoomerangProjectile : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Legacy/Items/Weapons/Rogue/SeashellBoomerang";

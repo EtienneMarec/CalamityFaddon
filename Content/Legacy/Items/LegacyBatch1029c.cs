@@ -14,8 +14,8 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Magic
 {
     /// <summary>
-    /// Wiki: Shadowdrop Staff.txt — fait tomber du ciel des groupes de 3 gouttes d'aura sombre vers le curseur ; elles ne
-    /// traversent ni les blocs ni les ennemis (page ; le vieux code les faisait percer).
+    /// Wiki: Shadowdrop Staff.txt — drops groups of 3 dark aura drops from the sky toward the cursor; they go
+    /// through neither blocks nor enemies (page; the old code made them pierce).
     /// </summary>
     public class ShadowdropStaff : ModItem
     {
@@ -46,7 +46,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Magic
 
         public override bool Shoot(Player player, EntitySource_ItemUse_WithAmmo source, Vector2 position, Vector2 velocity, int type, int damage, float knockback)
         {
-            // Comme la Blood Bath / la Nimbus Rod : départ au-dessus de l'écran, entre le joueur et le curseur, vers le curseur
+            // Like the Blood Bath / the Nimbus Rod: starts above the screen, between the player and the cursor, toward the cursor
             Vector2 mouse = Main.MouseWorld;
             for (int i = 0; i < 3; i++)
             {
@@ -62,15 +62,15 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Magic
     }
 
     /// <summary>
-    /// Wiki: Hell Burst.txt — chaîne de grandes pointes de feu (comme la Crystal Vile Shard) qui restent un instant, On Fire!
-    /// 4 s ; la dernière pointe est plus grosse.
+    /// Wiki: Hell Burst.txt — chain of large fire spikes (like the Crystal Vile Shard) that linger for a moment, On Fire!
+    /// 4 s; the last spike is bigger.
     /// </summary>
     public class HellBurst : ModItem
     {
         public override void SetStaticDefaults()
         {
             Item.ResearchUnlockCount = 1;
-            // Tenu comme un bâton, pointé vers le curseur (retour du 30/11 : avant, balancé comme une épée)
+            // Held like a staff, pointed at the cursor (feedback of 30/11: before, swung like a sword)
             Item.staff[Type] = true;
         }
 
@@ -96,7 +96,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Magic
 
 namespace CalamityFandom.Content.Legacy.Projectiles.Magic
 {
-    /// <summary>Goutte d'aura sombre (pluie vanilla), un seul ennemi.</summary>
+    /// <summary>Dark aura drop (vanilla rain), a single enemy.</summary>
     public class AuraRain : ModProjectile
     {
         public override void SetDefaults()
@@ -135,8 +135,8 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Magic
     }
 
     /// <summary>
-    /// Pointe de feu de la Hell Burst (IA de la Crystal Vile Shard) : chaque pointe en crée une autre plus loin, jusqu'à 15 à 17,
-    /// la dernière étant FlameBeamTip2 ; On Fire! 4 s, 8 frames entre deux coups sur un ennemi.
+    /// Hell Burst fire spike (Crystal Vile Shard AI): each spike creates another one further away, up to 15 to 17,
+    /// the last one being FlameBeamTip2; On Fire! 4 s, 8 frames between two hits on an enemy.
     /// </summary>
     public class FlameBeamTip : ModProjectile
     {
@@ -195,7 +195,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Magic
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(BuffID.OnFire, 240);
     }
 
-    /// <summary>Dernière pointe, plus grosse, qui ne se prolonge pas.</summary>
+    /// <summary>Last spike, bigger, which does not extend further.</summary>
     public class FlameBeamTip2 : FlameBeamTip
     {
         protected override bool Spreads => false;

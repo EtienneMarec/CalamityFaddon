@@ -12,9 +12,9 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Projectiles.Magic
 {
     /// <summary>
-    /// Rayon du Lazhar : invisible (traînée de poussière), rebondit 5 fois sur les blocs, explose sur l'ennemi touché
-    /// (explosion FuckYou de Calamity, rendue magique). [choix] Le wiki dit que l'explosion inflige On Fire! 3 s ;
-    /// l'explosion de Calamity ne le fait pas : le debuff est donné par le rayon à l'ennemi touché.
+    /// Lazhar beam: invisible (dust trail), bounces 5 times on blocks, explodes on the enemy hit
+    /// (Calamity's FuckYou explosion, made magic). [choix] The wiki says the explosion inflicts On Fire! 3 s;
+    /// Calamity's explosion does not: the debuff is given by the beam to the enemy hit.
     /// </summary>
     public class SolarBeam2 : ModProjectile
     {

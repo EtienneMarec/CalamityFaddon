@@ -14,20 +14,20 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Projectiles.Melee
 {
     /// <summary>
-    /// Estoc d'une ancienne épée courte de Calamity : elles frappaient avec la hitbox de l'objet (Thrust) ; portées en estoc
-    /// (Rapier + projectile, comme les épées courtes actuelles) pour avoir la jauge Shortstrike et de vrais clones de
-    /// Shortflurry. L'image est celle de l'objet ; un coup par estoc et par ennemi.
+    /// Thrust of an old Calamity shortsword: they hit with the item's hitbox (Thrust); turned into thrusts
+    /// (Rapier + projectile, like the current shortswords) to get the Shortstrike gauge and real Shortflurry
+    /// clones. The image is the item's; one hit per thrust and per enemy.
     /// </summary>
     public abstract class LegacyShortswordProj : BaseShortswordProjectile
     {
-        /// <summary>Objet dont c'est l'estoc (image, poussière).</summary>
+        /// <summary>Item whose thrust this is (image, dust).</summary>
         protected abstract int ItemType { get; }
 
-        /// <summary>Poussière de l'ancien MeleeEffects (une chance sur DustChance), -1 pour aucune.</summary>
+        /// <summary>Dust of the old MeleeEffects (one chance in DustChance), -1 for none.</summary>
         protected virtual int DustType => -1;
         protected virtual int DustChance => 5;
 
-        // Image de l'objet ; son resprite du wiki s'il en a un (tools/gen_sprites.py), pour que l'estoc ressemble à l'icône
+        // The item's image; its wiki resprite if it has one (tools/gen_sprites.py), so the thrust looks like the icon
         public override string Texture
         {
             get
@@ -54,7 +54,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
 
         public override void SetVisualOffsets()
         {
-            // Image centrée sur le projectile, quelle que soit sa taille (32×32, 42×38...)
+            // Image centered on the projectile, whatever its size (32×32, 42×38...)
             Asset<Texture2D> texture = ModContent.Request<Texture2D>(Texture);
             int halfWidth = texture.Width() / 2, halfHeight = texture.Height() / 2;
             DrawOriginOffsetX = 0;
@@ -68,14 +68,14 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
                 Dust.NewDust(Projectile.position + Projectile.velocity, Projectile.width, Projectile.height, DustType);
         }
 
-        /// <summary>Dégâts d'un projectile de soutien : la moitié de ceux de l'estoc (ancien code : moitié des dégâts de base, bonus compris).</summary>
+        /// <summary>Damage of a support projectile: half that of the thrust (old code: half the base damage, bonuses included).</summary>
         protected int HalfDamage => (int)(Projectile.damage * 0.5f);
     }
 
     /// <summary>
-    /// Orbe qui cherche un ennemi après un court délai (sangsue de la Leeching Dagger et sang de la Bloody Rupture, qui
-    /// soignent de 2 PV : « heal the player for 2 life » ; énergie sombre du Night's Stabber, sans soin). ai[0] = poussière,
-    /// ai[1] = soin.
+    /// Orb that seeks an enemy after a short delay (Leeching Dagger leech and Bloody Rupture blood, which
+    /// heal for 2 HP: "heal the player for 2 life"; Night's Stabber dark energy, no healing). ai[0] = dust,
+    /// ai[1] = healing.
     /// </summary>
     public class LegacyHealingOrb : ModProjectile
     {

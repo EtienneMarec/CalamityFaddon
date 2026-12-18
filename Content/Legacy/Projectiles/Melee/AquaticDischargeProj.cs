@@ -11,7 +11,7 @@ using Terraria.ModLoader;
 
 namespace CalamityFandom.Content.Legacy.Projectiles.Melee
 {
-    /// <summary>Coup d'estoc de l'Aquatic Discharge : particules électriques, étincelles quand le coup tue (page du wiki).</summary>
+    /// <summary>Aquatic Discharge thrust: electric particles, sparks when the hit kills (wiki page).</summary>
     public class AquaticDischargeProj : BaseShortswordProjectile
     {
         public override string Texture => "CalamityFandom/Content/Legacy/Items/Weapons/Melee/AquaticDischarge";
@@ -27,7 +27,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
             Projectile.ownerHitCheck = true;
             Projectile.timeLeft = 360;
             Projectile.hide = true;
-            // Un coup par estoc et par ennemi, comme les épées courtes de Calamity (sans ça : aller et retour)
+            // One hit per thrust and per enemy, like Calamity's shortswords (otherwise: on the way out and back)
             Projectile.usesLocalNPCImmunity = true;
             Projectile.localNPCHitCooldown = -1;
         }
@@ -49,7 +49,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
 
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone)
         {
-            // « Upon killing an enemy with it, it will release small electric sparks which linger on the ground »
+            // "Upon killing an enemy with it, it will release small electric sparks which linger on the ground"
             if (target.life > 0 || Projectile.owner != Main.myPlayer)
                 return;
             int sparkDamage = Main.player[Projectile.owner].CalcIntDamage<MeleeDamageClass>(0.5f * Projectile.damage);
@@ -59,7 +59,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
         }
     }
 
-    /// <summary>Étincelle qui retombe et reste un instant au sol (Spark dans le vieux code).</summary>
+    /// <summary>Spark that falls back and stays on the ground for a moment (Spark in the old code).</summary>
     public class AquaticDischargeSpark : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";

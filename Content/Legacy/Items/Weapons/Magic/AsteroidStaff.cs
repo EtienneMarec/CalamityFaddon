@@ -13,9 +13,9 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Magic
 {
     /// <summary>
-    /// Wiki: Asteroid Staff.txt — amélioration du Meteor Staff : fait pleuvoir 3 astéroïdes vers le curseur, qui explosent
-    /// au contact. Retiré de Calamity après 2.0.1.005. Valeurs du wiki : rareté 10, vente 20 or ; recette et éléments par
-    /// les données du wiki.
+    /// Wiki: Asteroid Staff.txt — upgrade of the Meteor Staff: rains 3 asteroids toward the cursor, which explode
+    /// on contact. Removed from Calamity after 2.0.1.005. Wiki values: rarity 10, sells for 20 gold; recipe and elements from
+    /// the wiki data.
     /// </summary>
     public class AsteroidStaff : ModItem
     {

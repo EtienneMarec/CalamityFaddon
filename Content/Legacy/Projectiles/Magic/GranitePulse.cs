@@ -14,8 +14,8 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Projectiles.Magic
 {
     /// <summary>
-    /// Pulsation du Wrath of the Ancients : flotte sur place 20 s, libère 8 GraniteEnergy toutes les 50 ticks ; une seule
-    /// par joueur (la plus ancienne s'efface quand on en pose une autre). Ne fait pas de dégâts elle-même.
+    /// Wrath of the Ancients pulse: hovers in place for 20 s, releases 8 GraniteEnergy every 50 ticks; only one
+    /// per player (the oldest fades away when another is placed). Deals no damage itself.
     /// </summary>
     public class GranitePulse : ModProjectile
     {
@@ -60,7 +60,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Magic
                 }
             }
 
-            // Une seule pulsation par joueur : la plus ancienne commence à disparaître
+            // Only one pulse per player: the oldest starts to fade away
             if (++Projectile.localAI[0] >= 10f)
             {
                 Projectile.localAI[0] = 0f;
@@ -111,7 +111,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Magic
             }
         }
 
-        /// <summary>Son et poussière d'une pulsation.</summary>
+        /// <summary>Sound and dust of a pulse.</summary>
         private void Burst()
         {
             SoundEngine.PlaySound(SoundID.NPCHit53, Projectile.Center);
@@ -148,7 +148,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Magic
         public override bool? CanDamage() => false;
     }
 
-    /// <summary>Esprit du Wrath of the Ancients : file droit 30 ticks puis cherche un ennemi (600 px).</summary>
+    /// <summary>Wrath of the Ancients spirit: flies straight for 30 ticks, then looks for an enemy (600 px).</summary>
     public class GraniteEnergy : ModProjectile
     {
         public override void SetDefaults()

@@ -12,12 +12,12 @@ using Terraria.GameContent.ItemDropRules;
 using Terraria.ID;
 using Terraria.ModLoader;
 
-// Lot du 13/11 (suite) : Fish of Light, Fish of Night (poissons à âmes), Molecular Manipulator. Code de 2.0.1.005,
-// valeurs des infobox et du texte des pages.
+// Batch of 13/11 (continued): Fish of Light, Fish of Night (soul fish), Molecular Manipulator. 2.0.1.005 code,
+// infobox values and page text.
 
 namespace CalamityFandom.Content.Legacy.Items.Fishing
 {
-    /// <summary>Poisson à ouvrir (clic droit) : 2 à 5 âmes.</summary>
+    /// <summary>Fish to open (right click): 2 to 5 souls.</summary>
     public abstract class SoulFish : ModItem
     {
         protected abstract int Soul { get; }
@@ -45,21 +45,21 @@ namespace CalamityFandom.Content.Legacy.Items.Fishing
         public override void ModifyItemLoot(ItemLoot itemLoot) => itemLoot.Add(ItemDropRule.Common(Soul, 1, 2, 5));
     }
 
-    /// <summary>Wiki: Fish of Light.txt — pêché dans le Hallow souterrain en Hardmode ; 2 à 5 Souls of Light.</summary>
+    /// <summary>Wiki: Fish of Light.txt — fished in the underground Hallow in Hardmode; 2 to 5 Souls of Light.</summary>
     public class FishofLight : SoulFish
     {
         protected override int Soul => ItemID.SoulofLight;
     }
 
-    /// <summary>Wiki: Fish of Night.txt — pêché dans la Corruption ou le Crimson souterrains en Hardmode ; 2 à 5 Souls of Night.</summary>
+    /// <summary>Wiki: Fish of Night.txt — fished in the underground Corruption or Crimson in Hardmode; 2 to 5 Souls of Night.</summary>
     public class FishofNight : SoulFish
     {
         protected override int Soul => ItemID.SoulofNight;
     }
 
     /// <summary>
-    /// Pêche des deux poissons (règle de 2.0.1.005) : prise peu commune, une chance sur sept, dans l'eau, jamais à la place
-    /// d'une caisse, d'un poisson de quête ou d'une créature.
+    /// Fishing for both fish (2.0.1.005 rule): uncommon catch, one chance in seven, in water, never instead
+    /// of a crate, a quest fish or a critter.
     /// </summary>
     public class SoulFishCatch : ModPlayer
     {
@@ -79,9 +79,9 @@ namespace CalamityFandom.Content.Legacy.Items.Fishing
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Ranged
 {
     /// <summary>
-    /// Wiki: Molecular Manipulator.txt — balle nulle rapide qui change au hasard une caractéristique de l'ennemi touché
-    /// (sauf boss) : taille x5 ou x0,1, dégâts de contact ±20, recul nul ou total, défense ±10, poussée vers le haut ou
-    /// sur le côté.
+    /// Wiki: Molecular Manipulator.txt — fast null bullet that randomly changes a stat of the enemy hit
+    /// (except bosses): size x5 or x0.1, contact damage ±20, knockback none or full, defense ±10, push upward or
+    /// sideways.
     /// </summary>
     public class MolecularManipulator : ModItem
     {
@@ -115,7 +115,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Ranged
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
 
-        // Poussée de la page : 1,875 bloc par seconde (0,5 px par image), ajoutée à la vitesse
+        // The page's push: 1.875 blocks per second (0.5 px per frame), added to the velocity
         private const float Push = 0.5f;
 
         public override void SetDefaults()
@@ -163,9 +163,9 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Ranged
         }
 
         /// <summary>
-        /// Change la taille de l'ennemi et sa hitbox avec (retour du 30/11 : seul le sprite changeait), les pieds au même
-        /// endroit. [technique] Échelle bornée à 0,02-25 et hitbox à 2-1200 px, pour qu'un ennemi touché plusieurs fois ne
-        /// couvre pas le monde ni ne disparaisse.
+        /// Changes the enemy's size and its hitbox with it (feedback of 30/11: only the sprite changed), feet in the same
+        /// place. [technique] Scale clamped to 0.02-25 and hitbox to 2-1200 px, so that an enemy hit several times does not
+        /// cover the world nor disappear.
         /// </summary>
         private static void Rescale(NPC npc, float factor)
         {

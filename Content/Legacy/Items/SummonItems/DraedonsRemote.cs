@@ -18,11 +18,11 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.SummonItems
 {
     /// <summary>
-    /// Wiki: Draedon_s Remote.txt — non consommé ; la nuit avant Plantera, fait apparaître les trois boss mécaniques à la
-    /// fois, renforcés (DraedonMayhem). Lâché par l'Armored Digger (1 sur 3, infobox). Utilisé pendant qu'Astrum Aureus est
-    /// en vie, il l'apprivoise (page Taming). De jour, dans The Exosphere, il lance la Mechanical Horde (Common/Events/
-    /// MechanicalHorde.cs) ; de jour ailleurs, un message (« Your signal cannot reach Draedon from here ») ; plus rien dans
-    /// The Exosphere une fois l'événement fini.
+    /// Wiki: Draedon_s Remote.txt — not consumed; at night before Plantera, spawns the three mechanical bosses at
+    /// once, empowered (DraedonMayhem). Dropped by the Armored Digger (1 in 3, infobox). Used while Astrum Aureus is
+    /// alive, it tames it (Taming page). By day, in The Exosphere, it starts the Mechanical Horde (Common/Events/
+    /// MechanicalHorde.cs); by day elsewhere, a message ("Your signal cannot reach Draedon from here"); nothing more in
+    /// The Exosphere once the event is over.
     /// </summary>
     public class DraedonsRemote : ModItem
     {
@@ -45,7 +45,7 @@ namespace CalamityFandom.Content.Legacy.Items.SummonItems
             return e != null && !TamingSystem.Untamable.Contains(e.Key) && TamingSystem.FindMain(e) != null;
         }
 
-        // « Attempting to use the item while any of the three Mechanical Bosses are still alive will do nothing »
+        // "Attempting to use the item while any of the three Mechanical Bosses are still alive will do nothing"
         public override bool CanUseItem(Player player) =>
             AureusTamable() || !Main.dayTime && !NPC.downedPlantBoss && !DraedonMayhem.AnyMech() && !BossRushEvent.BossRushActive
             || Main.dayTime && !Common.Events.MechanicalHorde.Active
@@ -53,14 +53,14 @@ namespace CalamityFandom.Content.Legacy.Items.SummonItems
 
         public override bool? UseItem(Player player)
         {
-            // « Use Draedon's Remote while Astrum Aureus is alive » (Taming)
+            // "Use Draedon's Remote while Astrum Aureus is alive" (Taming)
             if (AureusTamable())
             {
                 if (player.whoAmI == Main.myPlayer)
                     TamingSystem.Report("Astrum Aureus", 1f);
                 return true;
             }
-            // De jour : la Mechanical Horde, seulement dans The Exosphere
+            // By day: the Mechanical Horde, only in The Exosphere
             if (Main.dayTime)
             {
                 if (player.whoAmI != Main.myPlayer)
@@ -96,11 +96,11 @@ namespace CalamityFandom.Content.Legacy.Items.SummonItems
     }
 
     /// <summary>
-    /// Boss mécaniques appelés par le Draedon's Remote (page Draedon's Remote) : Twins et Destroyer x1,8 PV (Destroyer
-    /// x1,5 en taille), Probes x1,6 PV et x1,2 en taille, tête de Skeletron Prime x1,45 PV, ses bras x0,8 ; tant qu'un
-    /// d'eux vit, le joueur subit 20 % de dégâts en plus ; chacun lâche 8-16 Mysterious Circuitry et Dubious Plating.
-    /// [technique] Le « mode Mayhem » de 2022 (CalamityGlobalNPC.DraedonMayhem) n'existe plus : refait ici. Un boss
-    /// mécanique qui apparaît pendant que d'autres boss mécaniques du remote vivent en fait partie.
+    /// Mechanical bosses called by the Draedon's Remote (Draedon's Remote page): Twins and Destroyer x1.8 HP (Destroyer
+    /// x1.5 in size), Probes x1.6 HP and x1.2 in size, Skeletron Prime's head x1.45 HP, its arms x0.8; while one
+    /// of them lives, the player takes 20% more damage; each one drops 8-16 Mysterious Circuitry and Dubious Plating.
+    /// [technique] The 2022 "Mayhem mode" (CalamityGlobalNPC.DraedonMayhem) no longer exists: redone here. A mechanical
+    /// boss that spawns while other mechanical bosses from the remote are alive is part of it.
     /// </summary>
     public class DraedonMayhem : GlobalNPC
     {
@@ -134,7 +134,7 @@ namespace CalamityFandom.Content.Legacy.Items.SummonItems
             return false;
         }
 
-        /// <summary>Un boss mécanique du remote est en vie (dégâts subis +20 %).</summary>
+        /// <summary>A mechanical boss from the remote is alive (damage taken +20%).</summary>
         public static bool Active()
         {
             foreach (var n in Main.ActiveNPCs)
@@ -145,7 +145,7 @@ namespace CalamityFandom.Content.Legacy.Items.SummonItems
 
         public override void OnSpawn(NPC npc, IEntitySource source)
         {
-            // Appelé par le remote (objet tenu au moment de l'appel), ou né pendant un combat du remote (segments, sondes, bras)
+            // Called by the remote (item held at the time of the call), or born during a remote fight (segments, probes, arms)
             bool fromRemote = source is EntitySource_BossSpawn spawn && spawn.Target is Player p && p.HeldItem.type == ModContent.ItemType<DraedonsRemote>();
             if (!fromRemote && !Active())
                 return;
@@ -166,14 +166,14 @@ namespace CalamityFandom.Content.Legacy.Items.SummonItems
             if (System.Array.IndexOf(Leaders, npc.type) < 0)
                 return;
             var root = new LeadingConditionRule(new MayhemCondition());
-            // Les Twins : seulement le dernier des deux
+            // The Twins: only the last of the two
             IItemDropRule drops = npc.type == NPCID.Retinazer || npc.type == NPCID.Spazmatism
                 ? root.OnSuccess(new LeadingConditionRule(new Conditions.MissingTwin()))
                 : root;
             drops.OnSuccess(ItemDropRule.Common(ModContent.ItemType<MysteriousCircuitry>(), 1, 8, 16));
             drops.OnSuccess(ItemDropRule.Common(ModContent.ItemType<DubiousPlating>(), 1, 8, 16));
             npcLoot.Add(root);
-            // Butin donné par la page du Draedon's Remote, pas par celle du boss : gardé en Full Fandom
+            // Loot given by the Draedon's Remote page, not by the boss page: kept in Full Fandom
             Common.WikiData.WikiLoot.Keep.Add(root);
         }
 

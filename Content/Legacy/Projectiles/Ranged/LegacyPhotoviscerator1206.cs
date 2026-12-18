@@ -15,9 +15,9 @@ using Terraria.ModLoader;
 
 namespace CalamityFandom.Content.Legacy.Projectiles.Ranged
 {
-    // Photoviscerator de 2.0.1.005 (lot du 06/12, 183 ; Full Fandom, Common/Legacy/FullFandomRefontes.cs).
+    // Photoviscerator from 2.0.1.005 (batch of 06/12, 183; Full Fandom, Common/Legacy/FullFandomRefontes.cs).
 
-    /// <summary>Débuffs Exo de 2.0.1.005 : Exo Freeze 0,5 s, Holy Flames 2 s, Frostburn 2,5 s, On Fire! 3 s (x multiplicateur).</summary>
+    /// <summary>Exo debuffs from 2.0.1.005: Exo Freeze 0.5 s, Holy Flames 2 s, Frostburn 2.5 s, On Fire! 3 s (x multiplier).</summary>
     public static class LegacyExo
     {
         public static void Debuffs(NPC target, float multiplier = 1f)
@@ -28,7 +28,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Ranged
             target.AddBuff(BuffID.OnFire, (int)(180 * multiplier));
         }
 
-        // [technique] Exo Freeze n'existe (Content/Buffs/ExoFreeze.cs) que pour les PNJ
+        // [technique] Exo Freeze only exists (Content/Buffs/ExoFreeze.cs) for NPCs
         public static void Debuffs(Player target, float multiplier = 1f)
         {
             target.AddBuff(ModContent.BuffType<HolyFlames>(), (int)(120 * multiplier));
@@ -38,7 +38,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Ranged
 
         public static readonly Color[] LightColors = [Color.PaleGreen, Color.Violet, Color.SlateGray];
 
-        /// <summary>Traînée lumineuse (SmallGreyscaleCircle) des lumières et fusées.</summary>
+        /// <summary>Glowing trail (SmallGreyscaleCircle) of the lights and rockets.</summary>
         public static void DrawTrail(Projectile projectile, Func<float, Color> colorAt, float baseScale)
         {
             Texture2D light = ModContent.Request<Texture2D>("CalamityMod/ExtraTextures/SmallGreyscaleCircle").Value;
@@ -58,7 +58,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Ranged
         }
     }
 
-    /// <summary>Flammes Exo (clic gauche) : invisibles (poussière), traversent tout, recharge de 5 commune à tous les tirs.</summary>
+    /// <summary>Exo flames (left click): invisible (dust), pierce everything, cooldown of 5 shared by all shots.</summary>
     public class LegacyExoFire : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -118,8 +118,8 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Ranged
     }
 
     /// <summary>
-    /// Bombe de lumière Exo : ondule jusqu'au curseur (1,5 s), y tourne en cercle (1,5 s), explose au contact (blocs, ennemis)
-    /// ou au bout de 3 s en trois étincelles chercheuses (pas en multijoueur, comme le vieux code et la page).
+    /// Exo light bomb: waves to the cursor (1.5 s), circles there (1.5 s), explodes on contact (blocks, enemies)
+    /// or after 3 s into three homing sparks (not in multiplayer, like the old code and the page).
     /// </summary>
     public class LegacyExoLight : ModProjectile
     {
@@ -234,7 +234,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Ranged
         public override void OnHitPlayer(Player target, Player.HurtInfo info) => LegacyExo.Debuffs(target, 1.5f);
     }
 
-    /// <summary>Étincelle Exo (violette, verte ou jaune) : poursuit l'ennemi le plus proche (750 px), un coup.</summary>
+    /// <summary>Exo spark (purple, green or yellow): chases the nearest enemy (750 px), one hit.</summary>
     public class LegacyExoSpark : ModProjectile
     {
         public static readonly int[] FrameToDustIDTable = [107, 234, 269];
@@ -284,8 +284,8 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Ranged
     }
 
     /// <summary>
-    /// Grappe de fusées Exo (clic droit) : invisible, entourée de quatre fusées (60 % des dégâts), vire vers l'ennemi le plus
-    /// proche (350 px) à travers les blocs, se colle à lui ; 3 s.
+    /// Exo rocket cluster (right click): invisible, surrounded by four rockets (60% damage), veers toward the nearest
+    /// enemy (350 px) through blocks, sticks to it; 3 s.
     /// </summary>
     public class LegacyExoFlareCluster : ModProjectile
     {
@@ -308,10 +308,10 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Ranged
 
         public override void AI()
         {
-            // localAI[0] sert à l'IA collante : localAI[1] pour créer les fusées
+            // localAI[0] is used by the sticky AI: localAI[1] to create the rockets
             if (Projectile.localAI[1] == 0f)
             {
-                // [technique] Fusées créées par le propriétaire seul (le vieux code les créait sur chaque client)
+                // [technique] Rockets created by the owner only (the old code created them on every client)
                 if (Projectile.owner == Main.myPlayer)
                 {
                     int flareDamage = (int)(0.6f * Projectile.damage);
@@ -348,7 +348,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Ranged
         public override void OnHitPlayer(Player target, Player.HurtInfo info) => LegacyExo.Debuffs(target, 2f);
     }
 
-    /// <summary>Fusée Exo : tourne autour de sa grappe (traînée verte et rose), recharge de 16 par ennemi.</summary>
+    /// <summary>Exo rocket: circles its cluster (green and pink trail), cooldown of 16 per enemy.</summary>
     public class LegacyExoFlare : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";

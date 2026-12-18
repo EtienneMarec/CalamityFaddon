@@ -14,13 +14,13 @@ using Terraria.ModLoader;
 
 namespace CalamityFandom.Content.Legacy.Projectiles.Ranged
 {
-    // Projectiles de 2.0.1.005 des armes à feu que Calamity a refaites depuis (lot du 04/12, 136 ; Full Fandom,
-    // Common/Legacy/FullFandomRefontes.cs). Les classes de Calamity du même nom ont changé : on porte les versions de
-    // 2.0.1.005, avec les valeurs des pages là où elles diffèrent.
+    // 2.0.1.005 projectiles of the firearms Calamity has remade since (batch of 04/12, 136; Full Fandom,
+    // Common/Legacy/FullFandomRefontes.cs). Calamity's classes of the same name have changed: we port the
+    // 2.0.1.005 versions, with the pages' values where they differ.
 
     /// <summary>
-    /// Projectiles qui se collent aux ennemis : copie des méthodes de Calamity (CommonProjectileAI, internes depuis 2.0.1.005,
-    /// publiques dans CalamityUtils à l'époque). StickyProjAI dans AI, ModifyHitNPCSticky dans ModifyHitNPC.
+    /// Projectiles that stick to enemies: copy of Calamity's methods (CommonProjectileAI, internal since 2.0.1.005,
+    /// public in CalamityUtils back then). StickyProjAI in AI, ModifyHitNPCSticky in ModifyHitNPC.
     /// </summary>
     public static class LegacySticky
     {
@@ -170,7 +170,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Ranged
         }
     }
 
-    /// <summary>Leviatitan (AquaBlast) : jet d'eau de mer animé, un ennemi.</summary>
+    /// <summary>Leviatitan (AquaBlast): animated seawater jet, one enemy.</summary>
     public class LegacyAquaBlast : ModProjectile
     {
         protected virtual int DustType => 33;
@@ -215,7 +215,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Ranged
         }
     }
 
-    /// <summary>Leviatitan (AquaBlastToxic) : jet empoisonné, Poisoned et Venom 5 s (page ; 3 s et 1,5 s dans le vieux code).</summary>
+    /// <summary>Leviatitan (AquaBlastToxic): poisoned jet, Poisoned and Venom 5 s (page; 3 s and 1.5 s in the old code).</summary>
     public class LegacyAquaBlastToxic : LegacyAquaBlast
     {
         protected override int DustType => 89;
@@ -235,12 +235,12 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Ranged
     }
 
     /// <summary>
-    /// Sulphuric Acid Cannon (SulphuricBlast) : boule acide qui traverse les blocs, se dirige vers les ennemis, s'y colle et
-    /// les blesse sans arrêt ; disparaît deux secondes après s'être collée (page ; 2,7 s dans le vieux code).
+    /// Sulphuric Acid Cannon (SulphuricBlast): acid ball that goes through blocks, heads toward enemies, sticks to them and
+    /// hurts them continuously; disappears two seconds after sticking (page; 2.7 s in the old code).
     /// </summary>
     public class LegacySulphuricBlast : ModProjectile
     {
-        // Secondes de mises à jour (StickyProjAI compte les mises à jour, 3 par image) : 6 / 3 = 2 s
+        // Seconds of updates (StickyProjAI counts updates, 3 per frame): 6 / 3 = 2 s
         private const int StickUpdates = 6;
 
         public override void SetStaticDefaults() => Main.projFrames[Type] = 20;
@@ -296,7 +296,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Ranged
         }
     }
 
-    /// <summary>Fetid Emesis (EmesisGore) : morceau pourri lent qui se colle aux ennemis, Sulphuric Poisoning 1 s.</summary>
+    /// <summary>Fetid Emesis (EmesisGore): slow rotten chunk that sticks to enemies, Sulphuric Poisoning 1 s.</summary>
     public class LegacyEmesisGore : ModProjectile
     {
         private int hurtCounter;
@@ -319,7 +319,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Ranged
             LegacySticky.StickyProjAI(Projectile, 15);
             if (Projectile.ai[0] == 1f)
             {
-                // Remplace les effets de coup de StickyProjAI : un toutes les 10 images
+                // Replaces StickyProjAI's hit effects: one every 10 frames
                 Projectile.localAI[0] = 5f;
                 Projectile.velocity = Vector2.Zero;
                 if (++hurtCounter % 10 == 0 && Projectile.active)
@@ -346,7 +346,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Ranged
         public override void OnHitPlayer(Player target, Player.HurtInfo info) => target.AddBuff(ModContent.BuffType<SulphuricPoisoning>(), 60);
     }
 
-    /// <summary>Seadragon (ArcherfishShot) : jet d'eau invisible fait de poussière acide, traverse un ennemi, Wet 4 s.</summary>
+    /// <summary>Seadragon (ArcherfishShot): invisible water jet made of acid dust, pierces one enemy, Wet 4 s.</summary>
     public class LegacyArcherfishShot : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -415,7 +415,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Ranged
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(BuffID.Wet, 240);
     }
 
-    /// <summary>Seadragon (SeaDragonRocket) : roquette à tête chercheuse qui explose en deux ou trois éclats de feu.</summary>
+    /// <summary>Seadragon (SeaDragonRocket): homing rocket that explodes into two or three fire shards.</summary>
     public class LegacySeaDragonRocket : ModProjectile
     {
         public override void SetDefaults()
@@ -509,8 +509,8 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Ranged
     }
 
     /// <summary>
-    /// Seadragon (RocketFire) : éclat de feu qui tombe et rebondit, traverse trois ennemis, On Fire! 3 à 6 s (page ; 2 s dans
-    /// le vieux code, Daybreak et Oiled chez Calamity aujourd'hui).
+    /// Seadragon (RocketFire): fire shard that falls and bounces, pierces three enemies, On Fire! 3 to 6 s (page; 2 s in
+    /// the old code, Daybreak and Oiled in Calamity today).
     /// </summary>
     public class LegacyRocketFire : ModProjectile
     {
@@ -601,8 +601,8 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Ranged
     }
 
     /// <summary>
-    /// Pearl God (ShockblastRound, lot 137) : balle qui éclate en onde de choc (Shockblast) contre un ennemi ou un bloc et
-    /// vole de la vie (5 % des dégâts, système de vol de vie actuel de Calamity). ai[1] = taille de l'onde.
+    /// Pearl God (ShockblastRound, batch 137): bullet that bursts into a shockwave (Shockblast) against an enemy or a block and
+    /// steals life (5% of the damage, Calamity's current life steal system). ai[1] = size of the wave.
     /// </summary>
     public class LegacyShockblastRound : ModProjectile
     {
@@ -674,7 +674,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Ranged
         }
     }
 
-    /// <summary>Pearl God (Shockblast) : onde de choc de poussière bleue, touche tout ce qui est autour pendant 10 images.</summary>
+    /// <summary>Pearl God (Shockblast): blue dust shockwave, hits everything around for 10 frames.</summary>
     public class LegacyShockblast : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -722,9 +722,9 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Ranged
     }
 
     /// <summary>
-    /// Polaris Parrotfish (PolarStar, lot 138) : laser. ai[1] = palier : 0 normal, 1 se divise en deux à quatre éclairs qui
-    /// rebondissent (85 % des dégâts), 2 se dirige vers les ennemis et explose (moitié des dégâts autour). Chaque ennemi
-    /// touché donne le Polaris Boost et compte pour le palier (Full Fandom, FullFandomRefontesPlayer).
+    /// Polaris Parrotfish (PolarStar, batch 138): laser. ai[1] = tier: 0 normal, 1 splits into two to four bolts that
+    /// bounce (85% damage), 2 heads toward enemies and explodes (half damage around). Each enemy
+    /// hit gives the Polaris Boost and counts toward the tier (Full Fandom, FullFandomRefontesPlayer).
     /// </summary>
     public class LegacyPolarStar : ModProjectile
     {
@@ -845,7 +845,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Ranged
         }
     }
 
-    /// <summary>Polaris Parrotfish (ChargedBlast2, retiré de Calamity) : éclair bleu qui rebondit deux fois et traverse trois ennemis.</summary>
+    /// <summary>Polaris Parrotfish (ChargedBlast2, removed from Calamity): blue bolt that bounces twice and pierces three enemies.</summary>
     public class LegacyChargedBlast : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/LaserProj";
@@ -896,9 +896,9 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Ranged
     }
 
     /// <summary>
-    /// Nullification Pistol (NullShot, lot 139) : balle invisible à traînée de poussière qui change au hasard une
-    /// caractéristique d'un ennemi qui n'est pas un boss : taille ×2 ou ×0,5, dégâts de contact ±10, insensible au recul ou
-    /// tout à fait sensible, défense ±5 (huit effets à chances égales : page ; le vieux code n'en tirait que sept).
+    /// Nullification Pistol (NullShot, batch 139): invisible bullet with a dust trail that randomly changes one
+    /// stat of a non-boss enemy: size ×2 or ×0.5, contact damage ±10, immune to knockback or
+    /// fully affected by it, defense ±5 (eight effects with equal chances: page; the old code only rolled seven).
     /// </summary>
     public class LegacyNullShot : ModProjectile
     {

@@ -16,9 +16,9 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Rogue
 {
     /// <summary>
-    /// Wiki: Night_s Gaze.txt — javelot retiré de Calamity en 2.0.2, porté depuis le code de 2.0.1.005.
-    /// Valeurs du wiki là où elles diffèrent du code (use 19 au lieu de 20, vente 26 or). Recette fournie par le wiki
-    /// (WikiRecipes), éléments Dark/Magic/Stab par le système d'éléments.
+    /// Wiki: Night_s Gaze.txt — javelin removed from Calamity in 2.0.2, ported from the 2.0.1.005 code.
+    /// Wiki values where they differ from the code (use 19 instead of 20, sells for 26 gold). Recipe provided by the wiki
+    /// (WikiRecipes), Dark/Magic/Stab elements through the element system.
     /// </summary>
     public class NightsGaze : RogueWeapon
     {

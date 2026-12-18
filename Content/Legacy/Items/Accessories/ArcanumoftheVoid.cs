@@ -1,5 +1,5 @@
-// Sprite et nom repris de Calamity Mod (objet retiré en 2022), © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
-// L'effet est celui de la page du wiki (décision du 30/10), écrit pour ce mod.
+// Sprite and name taken from Calamity Mod (item removed in 2022), © Azafure, LLC — https://github.com/CalamityTeam/CalamityModPublic
+// The effect is the one from the wiki page (decision of 30/10), written for this mod.
 using System;
 using CalamityMod;
 using CalamityMod.Cooldowns;
@@ -12,11 +12,11 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Accessories
 {
     /// <summary>
-    /// Wiki: Arcanum of the Void.txt — covering Expert du sac du Ceaseless Void : une barrière du vide entoure le joueur
-    /// et bloque un coup ; elle se brise alors en une explosion et libère des énergies sombres à tête chercheuse (4 s,
-    /// ~200 DPS au total). 90 s de recharge partagée avec les autres esquives (recharge GlobalDodge de Calamity). Sac du Ceaseless Void : ajouté à la page Treasure Bag de notre wiki.
-    /// [choix] Chiffres : explosion 200 dégâts sur 160 px ; 4 énergies de 25 dégâts qui touchent toutes les 0,5 s
-    /// (4 × 50 = 200 DPS) ; dégâts génériques (bonus de toutes les classes).
+    /// Wiki: Arcanum of the Void.txt — Expert covering from the Ceaseless Void's bag: a void barrier surrounds the player
+    /// and blocks a hit; it then shatters in an explosion and releases homing dark energies (4 s,
+    /// ~200 DPS in total). 90 s cooldown shared with the other dodges (Calamity's GlobalDodge cooldown). Ceaseless Void bag: added to the Treasure Bag page of our wiki.
+    /// [choix] Numbers: explosion of 200 damage over 160 px; 4 energies of 25 damage that hit every 0.5 s
+    /// (4 × 50 = 200 DPS); generic damage (bonus from every class).
     /// </summary>
     public class ArcanumoftheVoid : ModItem
     {
@@ -47,7 +47,7 @@ namespace CalamityFandom.Content.Legacy.Items.Accessories
 
         public override void PostUpdateEquips()
         {
-            // Barrière visible tant qu'elle est prête
+            // Barrier visible as long as it is ready
             if (!Ready || Main.dedServ || !Main.rand.NextBool(2))
                 return;
             Vector2 offset = Main.rand.NextVector2CircularEdge(34f, 40f);
@@ -81,7 +81,7 @@ namespace CalamityFandom.Content.Legacy.Items.Accessories
         }
     }
 
-    /// <summary>Explosion de la barrière (160 px, invisible, un coup par ennemi).</summary>
+    /// <summary>Barrier explosion (160 px, invisible, one hit per enemy).</summary>
     public class VoidBarrierBurst : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -99,7 +99,7 @@ namespace CalamityFandom.Content.Legacy.Items.Accessories
         }
     }
 
-    /// <summary>Énergie sombre de l'Arcanum of the Void : cherche les ennemis pendant 4 s, touche toutes les 0,5 s.</summary>
+    /// <summary>Dark energy of the Arcanum of the Void: seeks enemies for 4 s, hits every 0.5 s.</summary>
     public class VoidDarkEnergy : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";

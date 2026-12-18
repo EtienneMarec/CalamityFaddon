@@ -11,7 +11,7 @@ using Terraria.ModLoader;
 
 namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
 {
-    /// <summary>Javelot du Phantom Lance : une âme (Phantom) toutes les 18 ticks, dégâts selon le temps restant.</summary>
+    /// <summary>Phantom Lance javelin: one soul (Phantom) every 18 ticks, damage based on the remaining time.</summary>
     public class PhantomLanceProj : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Legacy/Items/Weapons/Rogue/PhantomLance";

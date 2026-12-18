@@ -14,9 +14,9 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Summon
 {
     /// <summary>
-    /// Wiki: Seabound Staff.txt — bâton d'invocation du Desert Scourge, retiré de Calamity (remplacé par le Brittle Star
-    /// Staff, dont il réutilise le sbire et le buff). Valeurs du wiki : use 34 (35 dans le vieux code), vente 40 argent.
-    /// Lâché par le Desert Scourge (butin du wiki), éléments Water/Smash par le système d'éléments.
+    /// Wiki: Seabound Staff.txt — Desert Scourge summoning staff, removed from Calamity (replaced by the Brittle Star
+    /// Staff, whose minion and buff it reuses). Wiki values: use 34 (35 in the old code), sells for 40 silver.
+    /// Dropped by the Desert Scourge (wiki loot), Water/Smash elements through the element system.
     /// </summary>
     public class SeaboundStaff : ModItem
     {
@@ -50,7 +50,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Summon
 
         public override bool Shoot(Player player, EntitySource_ItemUse_WithAmmo source, Vector2 position, Vector2 velocity, int type, int damage, float knockback)
         {
-            // Comme le Brittle Star Staff actuel : le sbire apparaît au curseur, numéroté pour se répartir
+            // Like the current Brittle Star Staff: the minion appears at the cursor, numbered to spread out
             int summonNumber = player.ownedProjectileCounts[type];
             var minion = Projectile.NewProjectileDirect(source, player.ClampedMouseWorld(), Vector2.Zero, type, damage, knockback, player.whoAmI, 0, 0, summonNumber);
             minion.originalDamage = Item.damage;

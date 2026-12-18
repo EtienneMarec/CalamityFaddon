@@ -8,13 +8,13 @@ using Terraria.ID;
 using Terraria.Localization;
 using Terraria.ModLoader;
 
-// Ancienne Wulfrum armor (retirée avant 2.0.1.005) : ses pièces redirigent vers « Wulfrum armor » sur le wiki (qui décrit
-// l'armure actuelle de Calamity) mais ont toujours leurs recettes dans les registres du wiki. Valeurs de la version de
-// 2022-07 ; recettes du wiki (Wulfrum Bar, Energy Core).
+// Old Wulfrum armor (removed before 2.0.1.005): its pieces redirect to "Wulfrum armor" on the wiki (which describes
+// Calamity's current armor) but still have their recipes in the wiki's registers. Values from the
+// 2022-07 version; recipes from the wiki (Wulfrum Bar, Energy Core).
 
 namespace CalamityFandom.Content.Legacy.Items.Armor.Wulfrum
 {
-    /// <summary>Casque de l'ancienne Wulfrum armor : bonus d'ensemble commun (+3 défense, +5 sous 50 % de vie) et le sien.</summary>
+    /// <summary>Helmet of the old Wulfrum armor: shared set bonus (+3 defense, +5 below 50% life) and its own.</summary>
     public abstract class WulfrumLegacyHead : ModItem
     {
         protected abstract int Defense { get; }
@@ -48,7 +48,7 @@ namespace CalamityFandom.Content.Legacy.Items.Armor.Wulfrum
         }
     }
 
-    /// <summary>Wiki: Wulfrum armor.txt — Wulfrum Helm (mêlée) : 3 défense, +10 % de dégâts de mêlée ; ensemble : +100 d'aggro.</summary>
+    /// <summary>Wiki: Wulfrum armor.txt — Wulfrum Helm (melee): 3 defense, +10% melee damage; set: +100 aggro.</summary>
     [AutoloadEquip(EquipType.Head)]
     public class WulfrumHeadMelee : WulfrumLegacyHead
     {
@@ -61,7 +61,7 @@ namespace CalamityFandom.Content.Legacy.Items.Armor.Wulfrum
         protected override void SetBonus(Player player) => player.aggro += 100;
     }
 
-    /// <summary>Wiki: Wulfrum armor.txt — Wulfrum Headgear (distance) : 2 défense, +10 % de dégâts à distance.</summary>
+    /// <summary>Wiki: Wulfrum armor.txt — Wulfrum Headgear (ranged): 2 defense, +10% ranged damage.</summary>
     [AutoloadEquip(EquipType.Head)]
     public class WulfrumHeadRanged : WulfrumLegacyHead
     {
@@ -70,7 +70,7 @@ namespace CalamityFandom.Content.Legacy.Items.Armor.Wulfrum
         public override void UpdateEquip(Player player) => player.GetDamage<RangedDamageClass>() += 0.1f;
     }
 
-    /// <summary>Wiki: Wulfrum armor.txt — Wulfrum Visage (magie) : 1 défense, +10 % de dégâts magiques.</summary>
+    /// <summary>Wiki: Wulfrum armor.txt — Wulfrum Visage (magic): 1 defense, +10% magic damage.</summary>
     [AutoloadEquip(EquipType.Head)]
     public class WulfrumHeadMagic : WulfrumLegacyHead
     {
@@ -80,7 +80,7 @@ namespace CalamityFandom.Content.Legacy.Items.Armor.Wulfrum
     }
 
     /// <summary>
-    /// Wiki: Wulfrum armor.txt — Wulfrum Mask (spy) : 1 défense, +10 % de dégâts de spy ; ensemble : furtivité (50 au plus).
+    /// Wiki: Wulfrum armor.txt — Wulfrum Mask (spy): 1 defense, +10% spy damage; set: stealth (50 at most).
     /// </summary>
     [AutoloadEquip(EquipType.Head)]
     public class WulfrumHeadRogue : WulfrumLegacyHead
@@ -99,7 +99,7 @@ namespace CalamityFandom.Content.Legacy.Items.Armor.Wulfrum
         }
     }
 
-    /// <summary>Wiki: Wulfrum armor.txt — Wulfrum Helmet (invocation) : 0 défense, +10 % de dégâts des sbires ; ensemble : +1 sbire.</summary>
+    /// <summary>Wiki: Wulfrum armor.txt — Wulfrum Helmet (summoning): 0 defense, +10% minion damage; set: +1 minion.</summary>
     [AutoloadEquip(EquipType.Head)]
     public class WulfrumHeadSummon : WulfrumLegacyHead
     {
@@ -112,7 +112,7 @@ namespace CalamityFandom.Content.Legacy.Items.Armor.Wulfrum
         protected override void SetBonus(Player player) => player.maxMinions++;
     }
 
-    /// <summary>Wiki: Wulfrum armor.txt — Wulfrum Armor : 2 défense, +3 % de chances de critique.</summary>
+    /// <summary>Wiki: Wulfrum armor.txt — Wulfrum Armor: 2 defense, +3% critical strike chance.</summary>
     [AutoloadEquip(EquipType.Body)]
     public class WulfrumArmor : ModItem
     {
@@ -129,7 +129,7 @@ namespace CalamityFandom.Content.Legacy.Items.Armor.Wulfrum
         public override void UpdateEquip(Player player) => player.GetCritChance<GenericDamageClass>() += 3;
     }
 
-    /// <summary>Wiki: Wulfrum armor.txt — Wulfrum Leggings : 1 défense, +5 % de vitesse.</summary>
+    /// <summary>Wiki: Wulfrum armor.txt — Wulfrum Leggings: 1 defense, +5% speed.</summary>
     [AutoloadEquip(EquipType.Legs)]
     public class WulfrumLeggings : ModItem
     {

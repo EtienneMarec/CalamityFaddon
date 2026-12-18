@@ -14,10 +14,10 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Rogue
 {
     /// <summary>
-    /// Wiki: Phantom Lance.txt — javelots consommables qui ralentissent et s'effacent en semant des âmes à tête chercheuse
-    /// (Phantom de Calamity), de moins en moins fortes (70 % des dégâts, jusqu'à 0 en 5 s). Attaque furtive : vitesse
-    /// constante et âmes toujours à 70 %. Retiré de Calamity après 2.0.1.005. Valeurs du wiki : use 22, pile de 9999,
-    /// rareté 8, vente 10 cuivre ; recette (100 par fabrication) et éléments par les données du wiki.
+    /// Wiki: Phantom Lance.txt — consumable javelins that slow down and fade while sowing homing souls
+    /// (Calamity's Phantom), weaker and weaker (70% of the damage, down to 0 in 5 s). Stealth strike: constant
+    /// speed and souls always at 70%. Removed from Calamity after 2.0.1.005. Wiki values: use 22, stack of 9999,
+    /// rarity 8, sells for 10 copper; recipe (100 per craft) and elements from the wiki data.
     /// </summary>
     public class PhantomLance : RogueWeapon
     {

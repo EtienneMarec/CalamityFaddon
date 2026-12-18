@@ -17,15 +17,15 @@ using Terraria.DataStructures;
 using Terraria.ID;
 using Terraria.ModLoader;
 
-// Lot du 13/11 (suite) : Acidic Rain Barrel, Nychthemeron. Code de 2.0.1.005, valeurs des infobox et du texte des pages ;
-// recettes du wiki.
+// Batch of 13/11 (continued): Acidic Rain Barrel, Nychthemeron. 2.0.1.005 code, infobox values and page text;
+// recipes from the wiki.
 
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Rogue
 {
     /// <summary>
-    /// Wiki: Acidic Rain Barrel.txt — tonneau qui roule en traversant les ennemis et éclate contre un mur en éclats
-    /// (Irradiated 3 s) et gouttes acides (Irradiated 3-5 s, Poisoned 1-3 s une fois sur deux, Sulphuric Poisoning 1-2 s une
-    /// fois sur huit) ; frappe furtive : rebondit jusqu'à trois fois et lâche davantage.
+    /// Wiki: Acidic Rain Barrel.txt — barrel that rolls through enemies and bursts against a wall into shards
+    /// (Irradiated 3 s) and acid drops (Irradiated 3-5 s, Poisoned 1-3 s one time in two, Sulphuric Poisoning 1-2 s one
+    /// time in eight); stealth strike: bounces up to three times and drops more.
     /// </summary>
     public class AcidicRainBarrel : RogueWeapon
     {
@@ -65,9 +65,9 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Rogue
     }
 
     /// <summary>
-    /// Wiki: Nychthemeron.txt — boule qui ignore la gravité et ralentit (10 au plus, selon la pile) ; chacune fait tourner
-    /// une orbe de lumière et une de ténèbres autour du joueur, qui foncent sur les ennemis quand la boule casse (4 ennemis,
-    /// un bloc, rappel ou arrêt) ; frappe furtive : toutes les boules d'un coup ; clic droit : rappelle les boules.
+    /// Wiki: Nychthemeron.txt — ball that ignores gravity and slows down (10 at most, depending on the stack); each one spins
+    /// a light orb and a dark orb around the player, which rush at enemies when the ball breaks (4 enemies,
+    /// a block, recall or stop); stealth strike: every ball at once; right click: recalls the balls.
     /// </summary>
     public class Nychthemeron : RogueWeapon
     {
@@ -106,7 +106,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Rogue
         {
             if (player.altFunctionUse == 2)
             {
-                // Rappel : les boules reviennent de plus en plus vite
+                // Recall: the balls come back faster and faster
                 foreach (var p in Main.ActiveProjectiles)
                     if (p.owner == player.whoAmI && p.type == type && p.ai[0] == 0f)
                     {
@@ -136,7 +136,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Rogue
             return false;
         }
 
-        /// <summary>Deux orbes opposées sur le premier cercle libre autour du joueur (10 places, 3 cercles).</summary>
+        /// <summary>Two opposite orbs on the first free circle around the player (10 places, 3 circles).</summary>
         private static void CreateOrbs(IEntitySource source, Vector2 position, int damage, float knockback, int ball, Player player, bool stealth)
         {
             int orbType = ModContent.ProjectileType<NychthemeronOrb>();
@@ -182,7 +182,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Rogue
 
 namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
 {
-    /// <summary>Tonneau de l'Acidic Rain Barrel : roule, traverse les ennemis, éclate contre un mur (1 fois, 3 en frappe furtive).</summary>
+    /// <summary>Acidic Rain Barrel barrel: rolls, goes through enemies, bursts against a wall (1 time, 3 on a stealth strike).</summary>
     public class GreenDonkeyKongReference : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Legacy/Items/Weapons/Rogue/AcidicRainBarrel";
@@ -280,7 +280,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
         }
     }
 
-    /// <summary>Goutte acide de l'Acidic Rain Barrel (texture des gouttes de l'Acid Rain de Calamity).</summary>
+    /// <summary>Acidic Rain Barrel acid drop (texture of the drops of Calamity's Acid Rain).</summary>
     public class AcidBarrelDrop : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/Environment/AcidDrop";
@@ -337,7 +337,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
         }
     }
 
-    /// <summary>Éclat de l'Acidic Rain Barrel (texture des éclats du Blast Barrel) : tombe, s'arrête au sol, Irradiated 3 s.</summary>
+    /// <summary>Acidic Rain Barrel shard (texture of the Blast Barrel shards): falls, stops on the ground, Irradiated 3 s.</summary>
     public class AcidShrapnel : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/Rogue/BarrelShrapnel";
@@ -391,7 +391,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
         }
     }
 
-    /// <summary>Boule du Nychthemeron : ignore la gravité, ralentit ; 4 ennemis au plus ; casse au contact d'un bloc ; rappel (ai[0] > 0).</summary>
+    /// <summary>Nychthemeron ball: ignores gravity, slows down; 4 enemies at most; breaks on contact with a block; recall (ai[0] > 0).</summary>
     public class NychthemeronProjectile : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Legacy/Items/Weapons/Rogue/Nychthemeron";
@@ -413,7 +413,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
             if (Projectile.ai[0] == 0f)
             {
                 Projectile.velocity *= 0.99f;
-                // Casse quand elle s'est arrêtée (page)
+                // Breaks once it has stopped (page)
                 if (Projectile.velocity.LengthSquared() < 0.01f && Projectile.owner == Main.myPlayer)
                     Projectile.Kill();
             }
@@ -463,8 +463,8 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
     }
 
     /// <summary>
-    /// Orbe du Nychthemeron : tourne autour du joueur tant que sa boule (ai[1]) existe, puis fonce sur l'ennemi le plus
-    /// proche. ai[0] = 0 lumière, 1 ténèbres ; ai[2] = 1 en frappe furtive (vit moins longtemps) ; localAI[1] = place.
+    /// Nychthemeron orb: spins around the player while its ball (ai[1]) exists, then rushes at the nearest
+    /// enemy. ai[0] = 0 light, 1 dark; ai[2] = 1 on a stealth strike (lives shorter); localAI[1] = place.
     /// </summary>
     public class NychthemeronOrb : ModProjectile
     {

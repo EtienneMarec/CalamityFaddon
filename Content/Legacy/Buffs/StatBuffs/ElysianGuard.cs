@@ -12,11 +12,11 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Buffs.StatBuffs
 {
     /// <summary>
-    /// Wiki: Elysian Gar.txt — « Elysian Guard » : touche Elysian Guard avec l'Elysian Aegis ou l'Asgardian Aegis ;
-    /// vitesse -15 %, accélération -50 %, aggro jusqu'à +1100, dégâts +15 %, critique +10 %, défense +40 ; coupé par les
-    /// montures. Montée et descente progressives sur ~1 s comme dans le vieux code (shieldInvinc de 5 à 0).
-    /// [technique] Touche par défaut N (celle de Calamity en 2022) ; l'accélération -50 % vient de la page (le vieux code
-    /// ne touchait qu'à la vitesse).
+    /// Wiki: Elysian Gar.txt — "Elysian Guard": Elysian Guard key with the Elysian Aegis or the Asgardian Aegis;
+    /// speed -15%, acceleration -50%, aggro up to +1100, damage +15%, crit +10%, defense +40; cancelled by
+    /// mounts. Gradual rise and fall over ~1 s as in the old code (shieldInvinc from 5 to 0).
+    /// [technique] Default key N (Calamity's in 2022); the -50% acceleration comes from the page (the old code
+    /// only changed speed).
     /// </summary>
     public class ElysianGuard : ModBuff
     {
@@ -42,7 +42,7 @@ namespace CalamityFandom.Content.Legacy.Buffs.StatBuffs
     {
         public static ModKeybind Key;
         public bool Aegis, Guard;
-        /// <summary>De 5 (inactif) à 0 (pleine garde), comme le shieldInvinc du vieux code.</summary>
+        /// <summary>From 5 (inactive) to 0 (full guard), like the old code's shieldInvinc.</summary>
         private float shield = 5f;
 
         public override void Load() => Key = KeybindLoader.RegisterKeybind(Mod, "ElysianGuard", "N");
@@ -68,7 +68,7 @@ namespace CalamityFandom.Content.Legacy.Buffs.StatBuffs
                 return;
             if (Guard && Player.whoAmI == Main.myPlayer)
                 Player.AddBuff(ModContent.BuffType<ElysianGuard>(), 2, false);
-            float k = 5f - shield; // 0 à 5
+            float k = 5f - shield; // 0 to 5
             Player.GetDamage(DamageClass.Generic) += k * 0.03f;
             Player.GetCritChance(DamageClass.Generic) += (int)(k * 2f);
             Player.aggro += (int)(k * 220f);

@@ -18,15 +18,15 @@ using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 namespace CalamityFandom.Content.Legacy.NPCs.NormalNPCs
 {
     /// <summary>
-    /// Wiki: Phantom Debris.txt — pierre fantôme des cavernes (retirée de Calamity le 11/06/2022, avant 2.0.1.005 ; elle
-    /// existait encore comme ennemi générique). IA de 2022 : marche vers le joueur, très vite de loin et de plus en plus
-    /// lentement en approchant (vitesse 1,2 + 0,005 × distance, ×1,5 en Death), lueur magenta. Stats de la page :
-    /// 120 / 240 PV et 30 / 60 de contact avant le Moon Lord, 1600 / 3200 et 60 / 120 après ; 20 défense, 10 % de DR,
-    /// insensible au recul, 2 pièces d'argent, War Cleave 2 s, immunisée à Kami Flu. Butin (Ancient Bone Dust, Phantoplasm
-    /// après le Moon Lord) et éléments : WikiLoot et ElementData, par le nom. Bannière : celle du mod.
-    /// [choix] Apparition de 2022 gardée : Underground et Cavern en Hardmode, 2 % du poids de base, hors Abyss et Sunken
-    /// Sea. IA condensée (montée des marches par Collision.StepUp, sauts devant un mur) ; le code d'ouverture des portes de
-    /// 2022 ne servait jamais et n'est pas repris.
+    /// Wiki: Phantom Debris.txt — phantom stone of the caverns (removed from Calamity on 11/06/2022, before 2.0.1.005; it
+    /// still existed as a generic enemy). 2022 AI: walks toward the player, very fast from afar and slower and slower
+    /// as it gets closer (speed 1.2 + 0.005 × distance, ×1.5 in Death), magenta glow. Page stats:
+    /// 120 / 240 HP and 30 / 60 contact before the Moon Lord, 1600 / 3200 and 60 / 120 after; 20 defense, 10% DR,
+    /// immune to knockback, 2 silver coins, War Cleave 2 s, immune to Kami Flu. Loot (Ancient Bone Dust, Phantoplasm
+    /// after the Moon Lord) and elements: WikiLoot and ElementData, by name. Banner: the mod's own.
+    /// [choix] 2022 spawn kept: Underground and Cavern in Hardmode, 2% of the base weight, outside the Abyss and Sunken
+    /// Sea. Condensed AI (climbing steps through Collision.StepUp, jumps in front of a wall); the 2022 door-opening
+    /// code was never used and is not reused.
     /// </summary>
     public class PhantomDebris : ModNPC
     {
@@ -74,7 +74,7 @@ namespace CalamityFandom.Content.Legacy.NPCs.NormalNPCs
         {
             Lighting.AddLight(NPC.Center, 0.35f, 0f, 0.15f);
 
-            // Bloquée trop longtemps (ai[3]) : elle oublie le joueur et fait demi-tour, comme les marcheurs de Terraria.
+            // Stuck too long (ai[3]): it forgets the player and turns around, like Terraria's walkers.
             const int Bored = 60;
             bool turning = NPC.velocity.Y == 0f && ((NPC.velocity.X > 0f && NPC.direction < 0) || (NPC.velocity.X < 0f && NPC.direction > 0));
             if (NPC.position.X == NPC.oldPosition.X || NPC.ai[3] >= Bored || turning)
@@ -96,7 +96,7 @@ namespace CalamityFandom.Content.Legacy.NPCs.NormalNPCs
             if (NPC.direction == 0)
                 NPC.direction = 1;
 
-            // Vitesse et accélération qui grandissent avec la distance au joueur.
+            // Speed and acceleration that grow with the distance to the player.
             float distance = Vector2.Distance(Main.player[NPC.target].Center, NPC.Center);
             float max = 1.2f + distance * 0.005f;
             float accel = 0.12f + distance * 0.0005f;
@@ -115,7 +115,7 @@ namespace CalamityFandom.Content.Legacy.NPCs.NormalNPCs
 
             Collision.StepUp(ref NPC.position, ref NPC.velocity, NPC.width, NPC.height, ref NPC.stepSpeed, ref NPC.gfxOffY);
 
-            // Saut devant un mur (hauteur selon les blocs devant elle).
+            // Jump in front of a wall (height depending on the blocks in front of it).
             if (NPC.velocity.Y == 0f && NPC.collideX)
             {
                 int x = (int)((NPC.Center.X + 15f * NPC.direction) / 16f);

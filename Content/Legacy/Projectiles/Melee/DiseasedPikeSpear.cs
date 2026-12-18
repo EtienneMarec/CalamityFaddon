@@ -12,7 +12,7 @@ using Terraria.ModLoader;
 
 namespace CalamityFandom.Content.Legacy.Projectiles.Melee
 {
-    /// <summary>Lance de la Diseased Pike : Plague 5 s et 4 Plague Seekers à chaque coup.</summary>
+    /// <summary>Diseased Pike spear: Plague 5 s and 4 Plague Seekers on each hit.</summary>
     public class DiseasedPikeSpear : BaseSpearProjectile
     {
         public override void SetDefaults()

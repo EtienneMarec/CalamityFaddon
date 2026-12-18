@@ -19,10 +19,10 @@ using static CalamityMod.CalamityUtils;
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki: Redtide Spear.txt — lance pré-Hardmode retirée de Calamity après 2.0.1.005 : estoc normal ; en courant dans la
-    /// direction visée, le joueur tient la lance devant lui (recul +35 %) ; en relâchant, coup vers le haut qui projette les
-    /// ennemis, jusqu'à 50 dégâts de plus à leur chute ; Poisoned 3 s. Valeurs du wiki (33 dégâts, vente 40 argent).
-    /// [choix] Recette de 2.0.1.005 (4 Sea Remains, enclume) : le registre du wiki n'en a pas.
+    /// Wiki: Redtide Spear.txt — pre-Hardmode spear removed from Calamity after 2.0.1.005: normal thrust; when running in the
+    /// aimed direction, the player holds the spear in front of them (knockback +35%); on release, an upward strike that launches
+    /// enemies, up to 50 more damage when they fall; Poisoned 3 s. Wiki values (33 damage, sells for 40 silver).
+    /// [choix] 2.0.1.005 recipe (4 Sea Remains, anvil): the wiki register has none.
     /// </summary>
     public class RedtideSpear : ModItem
     {
@@ -59,7 +59,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
         public override void AddRecipes() => CreateRecipe().AddIngredient<SeaRemains>(4).AddTile(TileID.Anvils).Register();
     }
 
-    /// <summary>Pendant la course avec la Redtide Spear, le joueur n'est plus repoussé.</summary>
+    /// <summary>While running with the Redtide Spear, the player is no longer knocked back.</summary>
     public class RedtideChargePlayer : ModPlayer
     {
         public bool ChargingKnockbackResist;
@@ -79,7 +79,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
 {
     using global::CalamityFandom.Content.Legacy.Items.Weapons.Melee;
 
-    /// <summary>Lance de la Redtide Spear : estoc, course (lance basse) puis coup vers le haut.</summary>
+    /// <summary>Redtide Spear spear: thrust, run (spear lowered) then upward strike.</summary>
     public class RedtideSpearProjectile : ModProjectile
     {
         public Player Owner => Main.player[Projectile.owner];
@@ -270,8 +270,8 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
 
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone)
         {
-            // Coup vers le haut : l'ennemi s'envole et prend jusqu'à 50 dégâts en retombant (page ; avant : FallingNPC de
-            // Calamity, retiré depuis : dégâts d'atterrissage de l'élément Wind, x1 à x2 selon la chute)
+            // Upward strike: the enemy flies up and takes up to 50 damage when falling back (page; before: Calamity's
+            // FallingNPC, since removed: landing damage of the Wind element, x1 to x2 depending on the fall)
             if (CurrentAttackState == AttackState.UpwardsThrust)
             {
                 target.velocity.Y -= 12 * (float)Math.Sqrt(target.knockBackResist);

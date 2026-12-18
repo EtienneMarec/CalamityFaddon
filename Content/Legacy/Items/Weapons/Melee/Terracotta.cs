@@ -10,9 +10,9 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki: Terra-cotta.txt — épée retirée de Calamity avant 2.0.1.005 : chaque coup fait exploser l'ennemi ; un ennemi
-    /// tué libère 3 orbes jaunes qui soignent de 9 PV (attirées seulement avec Heartreach, Notes). Lâchée par les Dune
-    /// Splicer après Plantera (WikiLoot). Valeurs du wiki : use 14, rareté 8, vente 16 or ; éléments par les données du wiki.
+    /// Wiki: Terra-cotta.txt — sword removed from Calamity before 2.0.1.005: each hit makes the enemy explode; an enemy
+    /// killed releases 3 yellow orbs that heal 9 HP (attracted only with Heartreach, Notes). Dropped by Dune
+    /// Splicers after Plantera (WikiLoot). Wiki values: use 14, rarity 8, sells for 16 gold; elements from the wiki data.
     /// </summary>
     public class Terracotta : ModItem
     {
@@ -56,7 +56,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
         }
     }
 
-    /// <summary>Orbe de soin du Terra-cotta : 9 PV au contact du joueur ; attirée vers lui seulement avec Heartreach.</summary>
+    /// <summary>Terra-cotta healing orb: 9 HP on contact with the player; attracted to them only with Heartreach.</summary>
     public class TerracottaProj : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -103,7 +103,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
         }
     }
 
-    /// <summary>Explosion du Terra-cotta : gerbe de poussière dorée, 5 ticks.</summary>
+    /// <summary>Terra-cotta explosion: burst of golden dust, 5 ticks.</summary>
     public class TerracottaExplosion : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";

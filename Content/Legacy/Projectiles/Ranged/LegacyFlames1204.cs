@@ -11,27 +11,27 @@ using Terraria.ModLoader;
 
 namespace CalamityFandom.Content.Legacy.Projectiles.Ranged
 {
-    // Flammes de 2.0.1.005 des lance-flammes que Calamity a refaits depuis (Full Fandom, Common/Legacy/FullFandomRefontes.cs).
-    // Toutes reprennent la traînée de poussière du lance-flammes de Terraria ; seuls les réglages changent.
+    // 2.0.1.005 flames of the flamethrowers Calamity has remade since (Full Fandom, Common/Legacy/FullFandomRefontes.cs).
+    // All of them reuse the dust trail of Terraria's flamethrower; only the settings change.
 
-    /// <summary>Base : flamme invisible qui laisse une traînée de poussière (code commun des flammes de 2.0.1.005).</summary>
+    /// <summary>Base: invisible flame that leaves a dust trail (shared code of the 2.0.1.005 flames).</summary>
     public abstract class LegacyFlame : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
 
-        /// <summary>Poussière de la traînée.</summary>
+        /// <summary>Trail dust.</summary>
         protected abstract int DustType { get; }
-        /// <summary>Poussières par image (quand la traînée a commencé).</summary>
+        /// <summary>Dust per frame (once the trail has started).</summary>
         protected virtual int DustCount => 3;
-        /// <summary>Une image sur deux seulement.</summary>
+        /// <summary>Only every other frame.</summary>
         protected virtual bool HalfTheTime => true;
-        /// <summary>Images avant la traînée (elle grossit sur les trois suivantes).</summary>
+        /// <summary>Frames before the trail (it grows over the next three).</summary>
         protected virtual int Delay => 7;
         protected virtual float DustScale => 1f;
         protected virtual Vector3 Light => Vector3.Zero;
-        /// <summary>Flamme qui grossit jusqu'à x1,5 (Essence Fire).</summary>
+        /// <summary>Flame that grows up to x1.5 (Essence Fire).</summary>
         protected virtual bool Grows => false;
-        /// <summary>Tailles des poussières sans gravité (une sur trois) et des autres.</summary>
+        /// <summary>Sizes of the gravity-free dust (one in three) and of the rest.</summary>
         protected virtual float BigMult => 1.75f;
         protected virtual float SmallMult => 0.5f;
 
@@ -84,7 +84,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Ranged
         }
     }
 
-    /// <summary>Shadethrower (ShadeFire) : flamme d'ombre violette, traverse tout, courte portée, sans debuff.</summary>
+    /// <summary>Shadethrower (ShadeFire): purple shadow flame, pierces everything, short range, no debuff.</summary>
     public class LegacyShadeFire : LegacyFlame
     {
         protected override int DustType => 14;
@@ -93,7 +93,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Ranged
         public override void SetDefaults() => Defaults(6, 80);
     }
 
-    /// <summary>Cleansing Blaze (EssenceFire) : flamme cosmilite qui grossit, God Slayer Inferno 4 s, frappe très vite.</summary>
+    /// <summary>Cleansing Blaze (EssenceFire): growing cosmilite flame, God Slayer Inferno 4 s, hits very fast.</summary>
     public class LegacyEssenceFire : LegacyFlame
     {
         protected override int DustType => (int)CalamityDusts.PurpleCosmilite;
@@ -112,7 +112,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Ranged
     }
 
     /// <summary>
-    /// Spark Spreader (SparkSpreaderFire) : flamme orange, traverse trois ennemis, On Fire! 1 à 3 s, s'éteint dans l'eau.
+    /// Spark Spreader (SparkSpreaderFire): orange flame, pierces three enemies, On Fire! 1 to 3 s, goes out in water.
     /// </summary>
     public class LegacySparkSpreaderFire : LegacyFlame
     {
@@ -142,7 +142,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Ranged
                 Dust.NewDust(Projectile.position, Projectile.width, Projectile.height, 35, Projectile.velocity.X * 0.2f, Projectile.velocity.Y * 0.2f, 80, default, 0.75f);
                 Dust.NewDust(Projectile.position, Projectile.width, Projectile.height, 55, Projectile.velocity.X * 0.2f, Projectile.velocity.Y * 0.2f, 50, default, 0.75f);
             }
-            // 2.0.1.005 avançait ai[0] deux fois par image une fois la traînée commencée
+            // 2.0.1.005 advanced ai[0] twice per frame once the trail had started
             if (Projectile.ai[0] > Delay)
                 Projectile.ai[0] += 1f;
             base.AI();
@@ -169,7 +169,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Ranged
         public override void OnHitPlayer(Player target, Player.HurtInfo info) => target.AddBuff(BuffID.OnFire, 60 * Main.rand.Next(1, 4));
     }
 
-    /// <summary>God's Bellows (CosmicFire) : flamme verte et violette qui grossit, traverse tout, frappe vite.</summary>
+    /// <summary>God's Bellows (CosmicFire): growing green and purple flame, pierces everything, hits fast.</summary>
     public class LegacyCosmicFire : LegacyFlame
     {
         protected override int DustType => Main.rand.NextBool(4) ? 61 : 62;
@@ -183,8 +183,8 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Ranged
     }
 
     /// <summary>
-    /// Terra Flameburster (TerraFireGreen) : longue flamme verte qui traverse tout, Cursed Inferno 1,5 s ; On Fire! 1,5 s
-    /// en plus (texte de la page).
+    /// Terra Flameburster (TerraFireGreen): long green flame that pierces everything, Cursed Inferno 1.5 s; On Fire! 1.5 s
+    /// as well (page text).
     /// </summary>
     public class LegacyTerraFireGreen : LegacyFlame
     {
@@ -205,8 +205,8 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Ranged
     }
 
     /// <summary>
-    /// Elemental Eruption (TerraFireGreen2) : flamme arc-en-ciel qui traverse un ennemi ; Plague 2 s, Brimstone Flames 2 s,
-    /// On Fire! 4 s, Frostburn 2 s (l'« Elemental Mix » de la page).
+    /// Elemental Eruption (TerraFireGreen2): rainbow flame that pierces one enemy; Plague 2 s, Brimstone Flames 2 s,
+    /// On Fire! 4 s, Frostburn 2 s (the page's "Elemental Mix").
     /// </summary>
     public class LegacyTerraFireRainbow : LegacyFlame
     {
@@ -248,8 +248,8 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Ranged
     }
 
     /// <summary>
-    /// Aurora Blazer (AuroraFire) : flamme astrale qui trace une étoile (ai[0] branches impaires, 70 images par branche),
-    /// traverse les blocs et les ennemis ; Astral Infection 5 s (page ; 4 s dans le code).
+    /// Aurora Blazer (AuroraFire): astral flame that traces a star (ai[0] odd branches, 70 frames per branch),
+    /// goes through blocks and enemies; Astral Infection 5 s (page; 4 s in the code).
     /// </summary>
     public class LegacyAuroraFire : ModProjectile
     {

@@ -14,9 +14,9 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Projectiles.Summon
 {
     /// <summary>
-    /// Tourelle de l'Energy Staff telle qu'en 2.0.1.005 (ProfanedEnergy) : immobile (« turret » selon le wiki ; la
-    /// version actuelle de Calamity, refaite pour la Sanctified Spark, suit le joueur). Tire une Flame Blast ou une Flame
-    /// Burst (encore dans Calamity) toutes les 16 frames sur l'ennemi visible le plus proche, ou la cible du joueur.
+    /// Energy Staff turret as in 2.0.1.005 (ProfanedEnergy): stationary ("turret" according to the wiki; Calamity's
+    /// current version, remade for the Sanctified Spark, follows the player). Fires a Flame Blast or a Flame
+    /// Burst (still in Calamity) every 16 frames at the nearest visible enemy, or the player's target.
     /// </summary>
     public class ProfanedEnergyTurret : ModProjectile
     {
@@ -74,7 +74,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Summon
             Projectile.ai[0] = Cooldown;
         }
 
-        /// <summary>Cible du joueur si elle est à portée et visible, sinon l'ennemi visible le plus proche (distance de Manhattan, vieux code).</summary>
+        /// <summary>The player's target if it is in range and visible, otherwise the nearest visible enemy (Manhattan distance, old code).</summary>
         private NPC FindTarget(Player player)
         {
             if (player.HasMinionAttackTargetNPC)

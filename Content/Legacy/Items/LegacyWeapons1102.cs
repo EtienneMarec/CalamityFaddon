@@ -17,16 +17,16 @@ using Terraria.DataStructures;
 using Terraria.ID;
 using Terraria.ModLoader;
 
-// Armes retirées de Calamity après 2.0.1.005 et documentées sur le wiki (02/11) : code de 2.0.1.005, valeurs des infobox
-// (dégâts, critique, vitesse, rareté, prix, piles), recettes du wiki (WikiRecipes). Écarts au vieux code, d'après la page :
-// Sticky Spiky Ball (Slimed 5 s, sept balles en frappe furtive), Bouncy Spiky Ball (frappe furtive : un seul ballon, mais un
-// plus gros bonus à chaque ricochet ; [choix] +25 % au lieu de +10 %), Golden Gun (Ichor 8 s, absent du vieux code).
+// Weapons removed from Calamity after 2.0.1.005 and documented on the wiki (02/11): 2.0.1.005 code, infobox values
+// (damage, crit, speed, rarity, price, stacks), recipes from the wiki (WikiRecipes). Differences from the old code, per the page:
+// Sticky Spiky Ball (Slimed 5 s, seven balls on a stealth strike), Bouncy Spiky Ball (stealth strike: a single ball, but a
+// bigger bonus on each ricochet; [choix] +25% instead of +10%), Golden Gun (Ichor 8 s, absent from the old code).
 
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Rogue
 {
     /// <summary>
-    /// Wiki: Monkey Darts.txt — fléchettes (Venom 3 s) ; frappe furtive : 3 fléchettes rapides qui rebondissent une fois.
-    /// Vendues 4 argent par le Bandit après Plantera ; une chance sur deux de casser (vieux code : trois sur quatre).
+    /// Wiki: Monkey Darts.txt — darts (Venom 3 s); stealth strike: 3 fast darts that bounce once.
+    /// Sold for 4 silver by the Bandit after Plantera; one chance in two of breaking (old code: three in four).
     /// </summary>
     public class MonkeyDarts : RogueWeapon
     {
@@ -53,7 +53,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Rogue
             Item.DamageType = ModContent.GetInstance<RogueDamageClass>();
         }
 
-        // 22 % de critique (4 de base + 18)
+        // 22% crit (4 base + 18)
         public override void ModifyWeaponCrit(Player player, ref float crit) => crit += 18;
 
         public override float StealthDamageMultiplier => 0.3333f;
@@ -72,7 +72,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Rogue
         }
     }
 
-    /// <summary>Le Bandit vend les Monkey Darts après Plantera (page).</summary>
+    /// <summary>The Bandit sells the Monkey Darts after Plantera (page).</summary>
     public class MonkeyDartsShop : GlobalNPC
     {
         public override void ModifyShop(NPCShop shop)
@@ -83,8 +83,8 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Rogue
     }
 
     /// <summary>
-    /// Wiki: Sky Stabber.txt — boule à pointes qui défie la gravité ; 4 au plus (pile de 4) ; frappe furtive : pluie de
-    /// plumes sur les ennemis touchés ; clic droit : supprime toutes les boules.
+    /// Wiki: Sky Stabber.txt — spiky ball that defies gravity; 4 at most (stack of 4); stealth strike: rain of
+    /// feathers on the enemies hit; right click: removes every ball.
     /// </summary>
     public class SkyStabber : RogueWeapon
     {
@@ -108,7 +108,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Rogue
             Item.shoot = ModContent.ProjectileType<SkyStabberProj>();
         }
 
-        // 8 % de critique (4 de base + 4)
+        // 8% crit (4 base + 4)
         public override void ModifyWeaponCrit(Player player, ref float crit) => crit += 4;
 
         public override bool AltFunctionUse(Player player) => true;
@@ -123,7 +123,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Rogue
         {
             if (player.altFunctionUse == 2)
             {
-                // Clic droit : toutes les boules disparaissent
+                // Right click: every ball disappears
                 foreach (var p in Main.ActiveProjectiles)
                     if (p.owner == player.whoAmI && p.type == type)
                         p.Kill();
@@ -136,7 +136,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Rogue
         }
     }
 
-    /// <summary>Wiki: Sticky Spiky Ball.txt — boule qui colle à tout (Slimed 5 s) ; frappe furtive : sept à la fois, qui durent bien plus.</summary>
+    /// <summary>Wiki: Sticky Spiky Ball.txt — ball that sticks to everything (Slimed 5 s); stealth strike: seven at once, which last much longer.</summary>
     public class StickySpikyBall : RogueWeapon
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 99;
@@ -182,8 +182,8 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Rogue
     }
 
     /// <summary>
-    /// Wiki: Bouncy Spiky Ball.txt — ballon qui ricoche sur les murs et les ennemis (vers l'ennemi le plus proche), un peu plus
-    /// fort et rapide après chaque ennemi ; frappe furtive : un plus gros bonus.
+    /// Wiki: Bouncy Spiky Ball.txt — ball that ricochets off walls and enemies (toward the nearest enemy), a little stronger
+    /// and faster after each enemy; stealth strike: a bigger bonus.
     /// </summary>
     public class BouncySpikyBall : RogueWeapon
     {
@@ -220,7 +220,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Rogue
 
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
 {
-    /// <summary>Wiki: Verdant.txt — yoyo très agile qui lance des feuilles de cristal (80 % des dégâts) quand des ennemis sont proches.</summary>
+    /// <summary>Wiki: Verdant.txt — very agile yoyo that throws crystal leaves (80% of the damage) when enemies are nearby.</summary>
     public class Verdant : ModItem
     {
         public override void SetStaticDefaults()
@@ -254,7 +254,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
 
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Typeless
 {
-    /// <summary>Wiki: Golden Gun.txt — tire une ligne droite d'ichor (Ichor 8 s) ; sans classe de dégâts.</summary>
+    /// <summary>Wiki: Golden Gun.txt — fires a straight line of ichor (Ichor 8 s); no damage class.</summary>
     public class GoldenGun : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;
@@ -324,14 +324,14 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
             SoundEngine.PlaySound(SoundID.Dig, Projectile.position);
             for (int i = 0; i < 4; i++)
                 Dust.NewDustDirect(Projectile.position, Projectile.width, Projectile.height, DustID.Stone, Projectile.velocity.X * 0.25f, Projectile.velocity.Y * 0.25f, 100, default, 0.9f).position = Projectile.Center;
-            // Une fléchette normale sur deux se ramasse (« 50% chance of breaking »)
+            // One normal dart in two can be picked up ("50% chance of breaking")
             if (!Stealth && Projectile.owner == Main.myPlayer && Main.rand.NextBool(2))
                 Item.NewItem(Projectile.GetSource_DropAsItem(), Projectile.Hitbox, ModContent.ItemType<Items.Weapons.Rogue.MonkeyDarts>());
         }
 
         public override bool OnTileCollide(Vector2 oldVelocity)
         {
-            // Les fléchettes de frappe furtive rebondissent une fois
+            // Stealth strike darts bounce once
             if (!Stealth || Projectile.ai[1] >= 1f)
                 return true;
             Collision.HitTiles(Projectile.position + Projectile.velocity, Projectile.velocity, Projectile.width, Projectile.height);
@@ -393,9 +393,9 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
     }
 
     /// <summary>
-    /// Boule collante : se fixe à l'ennemi touché (et le touche à nouveau toutes les secondes) ou s'arrête contre un bloc.
-    /// [technique] Les fonctions « collantes » de Calamity sont internes : comportement réécrit ici. ai[0] = 1 : fixée à
-    /// l'ennemi ai[1] ; ai[0] = 2 : fixée à un bloc.
+    /// Sticky ball: attaches to the enemy hit (and hits it again every second) or stops against a block.
+    /// [technique] Calamity's "sticky" functions are internal: behavior rewritten here. ai[0] = 1: attached to
+    /// enemy ai[1]; ai[0] = 2: attached to a block.
     /// </summary>
     public class StickyBol : ModProjectile
     {
@@ -488,7 +488,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
 
         public override void AI()
         {
-            // Après un ennemi, il accélère doucement
+            // After an enemy, it gently speeds up
             if (hasHitEnemy && Projectile.timeLeft < 575)
                 Projectile.velocity = Vector2.Clamp(Projectile.velocity * 1.005f, new Vector2(-16f), new Vector2(16f));
         }
@@ -511,7 +511,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
             }
             if (next == null)
                 return;
-            // Ricochet vers l'ennemi le plus proche : +10 % de dégâts (+25 % en frappe furtive)
+            // Ricochet toward the nearest enemy: +10% damage (+25% on a stealth strike)
             Projectile.damage = (int)(Projectile.damage * (Projectile.Calamity().stealthStrike ? 1.25f : 1.1f));
             hasHitEnemy = true;
             Projectile.velocity = (next.Center - Projectile.Center).SafeNormalize(Vector2.UnitX) * 15f;
@@ -574,7 +574,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
 
 namespace CalamityFandom.Content.Legacy.Projectiles.Typeless
 {
-    /// <summary>Trait d'ichor du Golden Gun (poussière, pas de sprite) : Ichor 8 s.</summary>
+    /// <summary>Golden Gun ichor stream (dust, no sprite): Ichor 8 s.</summary>
     public class GoldenGunProj : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";

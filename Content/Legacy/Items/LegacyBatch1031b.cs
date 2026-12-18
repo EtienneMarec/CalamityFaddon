@@ -12,12 +12,12 @@ using Terraria.Audio;
 using Terraria.ID;
 using Terraria.ModLoader;
 
-// Lot du 31/10 : objets retirés qui débloquent des recettes du wiki (Terra Edge, Lightning Hawk, Plague Hive) et leurs
-// prédécesseurs. Valeurs des pages là où elles diffèrent du code ; recettes du wiki (WikiRecipes), pas d'AddRecipes.
+// Batch of 31/10: removed items that unlock wiki recipes (Terra Edge, Lightning Hawk, Plague Hive) and their
+// predecessors. Page values where they differ from the code; recipes from the wiki (WikiRecipes), no AddRecipes.
 
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
 {
-    /// <summary>Soin au toucher des épées sanglantes (pas sur les mannequins ni avec Moon Bite).</summary>
+    /// <summary>On-hit healing of the bloody swords (not on target dummies nor with Moon Bite).</summary>
     internal static class SwordLifesteal
     {
         public static void Heal(Player player, NPC target, int min, int max, float chance)
@@ -30,7 +30,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
         }
     }
 
-    /// <summary>Wiki: Bloody Edge.txt — Burning Blood 1 s ; 50 % de chances de rendre 2 à 3 PV (page ; le code soignait à chaque coup).</summary>
+    /// <summary>Wiki: Bloody Edge.txt — Burning Blood 1 s; 50% chance to restore 2 to 3 HP (page; the code healed on every hit).</summary>
     public class BloodyEdge : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;
@@ -66,8 +66,8 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
     }
 
     /// <summary>
-    /// Wiki: True Bloody Edge.txt — lame jaune qui traverse 2 ennemis ; l'épée et la lame infligent Ichor et Burning Blood
-    /// 1 s ; l'épée a 50 % de chances de rendre 1 à 6 PV (page ; 3 à 5 dans le code).
+    /// Wiki: True Bloody Edge.txt — yellow blade that pierces 2 enemies; the sword and the blade inflict Ichor and Burning Blood
+    /// 1 s; the sword has a 50% chance to restore 1 to 6 HP (page; 3 to 5 in the code).
     /// </summary>
     public class TrueBloodyEdge : ModItem
     {
@@ -106,7 +106,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
     }
 
     /// <summary>
-    /// Wiki: Terra Edge.txt — rayon à 75 % des dégâts (Ichor 0,75 s) ; l'épée rend 2 à 3 PV et inflige Ichor 1,5 s.
+    /// Wiki: Terra Edge.txt — beam at 75% of the damage (Ichor 0.75 s); the sword restores 2 to 3 HP and inflicts Ichor 1.5 s.
     /// </summary>
     public class TerraEdge : ModItem
     {
@@ -149,7 +149,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
 
 namespace CalamityFandom.Content.Legacy.Projectiles.Melee
 {
-    /// <summary>Lame jaune de la True Bloody Edge : traverse 2 ennemis, Ichor et Burning Blood 1 s.</summary>
+    /// <summary>True Bloody Edge yellow blade: pierces 2 enemies, Ichor and Burning Blood 1 s.</summary>
     public class BloodyBlade : ModProjectile
     {
         public override void SetStaticDefaults()
@@ -196,7 +196,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
         }
     }
 
-    /// <summary>Rayon de la Terra Edge : Ichor 0,75 s, traverse 2 ennemis.</summary>
+    /// <summary>Terra Edge beam: Ichor 0.75 s, pierces 2 enemies.</summary>
     public class TerraEdgeBeam : ModProjectile
     {
         public override void SetDefaults()
@@ -235,10 +235,10 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Typeless
 {
     /// <summary>
-    /// Magnum et Lightning Hawk (pages) : armes sans classe qui tirent des Magnum Rounds (balle rapide, ne traverse pas,
-    /// +1,33 % des PV max de la cible) ; une fois un boss apparu, seulement 3 tirs jusqu'à sa défaite ; coups critiques
-    /// fixes, sans bonus des coverings ni des modificateurs. [technique] Le compteur de Calamity (timesUsed) et le son
-    /// du Magnum n'existent plus : compteur refait ici, son du revolver du jeu.
+    /// Magnum and Lightning Hawk (pages): classless weapons that fire Magnum Rounds (fast bullet, does not pierce,
+    /// +1.33% of the target's max HP); once a boss has appeared, only 3 shots until it is defeated; fixed critical
+    /// hits, with no bonus from coverings or modifiers. [technique] Calamity's counter (timesUsed) and the
+    /// Magnum's sound no longer exist: counter rebuilt here, the game's revolver sound.
     /// </summary>
     public abstract class FiniteUseGun : ModItem
     {
@@ -275,7 +275,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Typeless
         {
             if (CalamityPlayer.areThereAnyDamnBosses)
             {
-                // Tous les exemplaires du même pistolet dans l'inventaire comptent (pas de contournement en changeant d'arme)
+                // Every copy of the same pistol in the inventory counts (no workaround by switching weapons)
                 foreach (Item item in player.inventory)
                     if (item.type == Type && item.ModItem is FiniteUseGun gun)
                         gun.TimesUsed++;
@@ -321,9 +321,9 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Typeless
     }
 
     /// <summary>
-    /// Wiki: Magnum Rounds.txt — munition du Magnum et de la Lightning Hawk (pile de 12), vendue par l'Arms Dealer quand
-    /// le joueur a l'un des deux pistolets dans son inventaire (ou l'Elephant Killer en Full Fandom, lot 167 : il n'en tire
-    /// qu'en Full Fandom).
+    /// Wiki: Magnum Rounds.txt — ammo for the Magnum and the Lightning Hawk (stack of 12), sold by the Arms Dealer when
+    /// the player has one of the two pistols in their inventory (or the Elephant Killer in Full Fandom, batch 167: it only
+    /// fires them in Full Fandom).
     /// </summary>
     public class MagnumRoundsShop : GlobalNPC
     {
@@ -364,7 +364,7 @@ namespace CalamityFandom.Content.Legacy.Items.Ammo
 
 namespace CalamityFandom.Content.Legacy.Projectiles.Typeless
 {
-    /// <summary>Balle des Magnum Rounds : comme une High Velocity Bullet, ne traverse pas, +1,33 % des PV max de la cible.</summary>
+    /// <summary>Magnum Rounds bullet: like a High Velocity Bullet, does not pierce, +1.33% of the target's max HP.</summary>
     public class MagnumRound : ModProjectile
     {
         public override void SetDefaults()
@@ -388,10 +388,10 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Typeless
 namespace CalamityFandom.Content.Legacy.Items.Accessories
 {
     /// <summary>
-    /// Wiki: Plague Hive.txt — toutes les attaques infligent Plague et font naître des Plague Seekers (effet de
-    /// l'Alchemical Decanter de Calamity, alchFlask) ; des abeilles sortent quand on est touché (Hive Pack : abeilles
-    /// plus fortes) ; aura de Plague d'environ 40 blocs de diamètre. [choix] « 20 damage per tick » de l'aura : lu comme
-    /// les dégâts de Plague (l'aura l'inflige toutes les demi-secondes) ; immunité à Plague du code de 2022 gardée.
+    /// Wiki: Plague Hive.txt — every attack inflicts Plague and spawns Plague Seekers (effect of
+    /// Calamity's Alchemical Decanter, alchFlask); bees come out when hit (Hive Pack: stronger
+    /// bees); Plague aura about 40 blocks in diameter. [choix] The aura's "20 damage per tick": read as
+    /// Plague's damage (the aura inflicts it every half second); Plague immunity from the 2022 code kept.
     /// </summary>
     public class PlagueHive : ModItem
     {
@@ -400,8 +400,8 @@ namespace CalamityFandom.Content.Legacy.Items.Accessories
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;
 
         /// <summary>
-        /// Calamity++ : infobulle qui décrit tout l'effet (aura, immunité, abeilles fortes) ; Full Fandom : celle de la page
-        /// (retour du 30/11).
+        /// Calamity++: tooltip that describes the whole effect (aura, immunity, strong bees); Full Fandom: the page's
+        /// (feedback of 30/11).
         /// </summary>
         public override void ModifyTooltips(System.Collections.Generic.List<TooltipLine> tooltips)
         {

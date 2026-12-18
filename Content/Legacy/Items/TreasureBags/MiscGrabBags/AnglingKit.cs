@@ -10,9 +10,9 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.TreasureBags.MiscGrabBags
 {
     /// <summary>
-    /// Sacs d'objets de pêche des boss aquatiques (Sandy Angling Kit, Bleached Angling Kit), retirés de Calamity après
-    /// 2.0.1.005. Chaque kit donne sa table de la page du wiki : lignes (objets, 1 sur N en normal, 1 sur N en Expert,
-    /// quantité).
+    /// Fishing item bags of the aquatic bosses (Sandy Angling Kit, Bleached Angling Kit), removed from Calamity after
+    /// 2.0.1.005. Each kit gives its table from the wiki page: rows (items, 1 in N in normal, 1 in N in Expert,
+    /// quantity).
     /// </summary>
     public abstract class AnglingKit : ModItem
     {

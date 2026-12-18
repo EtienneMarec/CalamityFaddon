@@ -16,8 +16,8 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki: Trinity.txt — quatre traits de gemme (tous rubis, saphir ou améthyste) en petite gerbe, à 60 % des dégâts ;
-    /// ils ne traversent ni les ennemis ni les blocs.
+    /// Wiki: Trinity.txt — four gem bolts (all ruby, sapphire or amethyst) in a small spray, at 60% of the damage;
+    /// they go through neither enemies nor blocks.
     /// </summary>
     public class Trinity : ModItem
     {
@@ -62,7 +62,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
     }
 
     /// <summary>
-    /// Wiki: Fulguration Halberd.txt — épée au clic gauche, lance au clic droit (vrai corps à corps) ; Burning Blood 5 s.
+    /// Wiki: Fulguration Halberd.txt — sword on left click, spear on right click (true melee); Burning Blood 5 s.
     /// </summary>
     public class FulgurationHalberd : ModItem
     {
@@ -104,8 +104,8 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
     }
 
     /// <summary>
-    /// Wiki: Mariana.txt — un ennemi touché éclate en 4 ou 5 bulles (2 ou 3 dans l'ancien code) qui vont loin, rebondissent
-    /// sans fin sur les blocs, traversent deux ennemis et éclatent au troisième ou après environ 2 s (page).
+    /// Wiki: Mariana.txt — a hit enemy bursts into 4 or 5 bubbles (2 or 3 in the old code) that travel far, bounce
+    /// endlessly on blocks, pierce two enemies and burst on the third or after about 2 s (page).
     /// </summary>
     public class Mariana : ModItem
     {
@@ -139,7 +139,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
                 int count = Main.rand.Next(4, 6);
                 for (int i = 0; i < count; i++)
                 {
-                    // « velocity = 16 » de l'infobox
+                    // "velocity = 16" from the infobox
                     Vector2 velocity = Main.rand.NextVector2Unit() * Main.rand.NextFloat(12f, 16f);
                     Projectile.NewProjectile(player.GetSource_ItemUse(Item), at, velocity, ModContent.ProjectileType<MarianaProjectile>(), player.GetWeaponDamage(Item), knockback, player.whoAmI);
                 }
@@ -164,8 +164,8 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
     }
 
     /// <summary>
-    /// Wiki: Aquatic Dissolution.txt — trois lances aquatiques tombent du ciel au-dessus du curseur ; elles traversent les
-    /// blocs pendant une seconde, puis rebondissent deux fois et disparaissent à la troisième.
+    /// Wiki: Aquatic Dissolution.txt — three aquatic spears fall from the sky above the cursor; they go through
+    /// blocks for one second, then bounce twice and disappear on the third.
     /// </summary>
     public class AquaticDissolution : ModItem
     {
@@ -210,13 +210,13 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
 
 namespace CalamityFandom.Content.Legacy.Projectiles.Melee
 {
-    /// <summary>Lance de la Fulguration Halberd (IA de lance de Calamity), Burning Blood 5 s.</summary>
+    /// <summary>Fulguration Halberd spear (Calamity's spear AI), Burning Blood 5 s.</summary>
     public class FulgurationHalberdProj : BaseSpearProjectile
     {
         public override void SetDefaults()
         {
             Projectile.width = Projectile.height = 40;
-            // Pas d'aiStyle de lance vanilla : il inversait le sprite vers la droite (même correctif que la Diseased Pike)
+            // No vanilla spear aiStyle: it flipped the sprite to the right (same fix as the Diseased Pike)
             Projectile.DamageType = ModContent.GetInstance<TrueMeleeDamageClass>();
             Projectile.timeLeft = 90;
             Projectile.scale = 1.5f;
@@ -236,7 +236,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(ModContent.BuffType<BurningBlood>(), 300);
     }
 
-    /// <summary>Bulle de la Mariana : rebondit sans fin, 3 ennemis, environ 2 s. [choix] Sans tête chercheuse (absente de la page).</summary>
+    /// <summary>Mariana bubble: bounces endlessly, 3 enemies, about 2 s. [choix] No homing (absent from the page).</summary>
     public class MarianaProjectile : ModProjectile
     {
         public override void SetDefaults()
@@ -284,8 +284,8 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
     }
 
     /// <summary>
-    /// Lance aquatique de l'Aquatic Dissolution : traverse les blocs pendant 1 s (page ; l'ancien code ne comptait que 20
-    /// frames de jeu), puis rebondit deux fois et disparaît à la troisième (penetrate partagé avec les ennemis, comme avant).
+    /// Aquatic Dissolution aquatic spear: goes through blocks for 1 s (page; the old code only counted 20
+    /// game frames), then bounces twice and disappears on the third (penetrate shared with enemies, as before).
     /// </summary>
     public class OceanBeam : ModProjectile
     {
@@ -317,7 +317,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
                 Projectile.frameCounter = 0;
             }
             Projectile.rotation = Projectile.velocity.ToRotation();
-            // Une seconde de jeu = 180 mises à jour avec extraUpdates = 2
+            // One second of game time = 180 updates with extraUpdates = 2
             if (++Projectile.ai[1] >= 180f)
                 Projectile.tileCollide = true;
         }

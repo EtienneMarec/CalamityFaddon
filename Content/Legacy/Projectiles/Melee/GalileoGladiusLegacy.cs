@@ -20,24 +20,24 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Projectiles.Melee
 {
     /// <summary>
-    /// Wiki: Galileo Gladius.txt — estoc du Galileo Gladius en Full Fandom (Common/Legacy/FullFandomLegacyWeapons) : animation
-    /// de l'arme actuelle de Calamity (épée tenue, GalileoGladiusProj de 2.2.2), lame lumineuse et portée réduites de plus de
-    /// moitié (retour de test du 28/10), avec le fonctionnement de 2.0.1.005 : un estoc qui touche fait pleuvoir une planète
-    /// et inflige Moon Burnt 5 s ; un estoc dans le vide tire un croissant de lune à tête chercheuse (un tiers des dégâts).
-    /// Pas de Stratus Starburst.
+    /// Wiki: Galileo Gladius.txt — thrust of the Galileo Gladius in Full Fandom (Common/Legacy/FullFandomLegacyWeapons): animation
+    /// of Calamity's current weapon (held sword, GalileoGladiusProj from 2.2.2), glowing blade and reach cut by more than
+    /// half (test feedback of 28/10), with the 2.0.1.005 behavior: a thrust that hits rains down a planet
+    /// and inflicts Moon Burnt 5 s; a thrust into empty air fires a homing crescent moon (a third of the damage).
+    /// No Stratus Starburst.
     /// </summary>
     public class GalileoGladiusHeldProj : BaseSwordHoldoutProjectile
     {
-        /// <summary>Longueur de la ligne qui touche (192 chez Calamity) et de la lame lumineuse (1,55 chez Calamity).</summary>
+        /// <summary>Length of the hitting line (192 in Calamity) and of the glowing blade (1.55 in Calamity).</summary>
         private const float CollisionLength = 84f;
         private const float GlowLength = 0.65f;
 
-        // Objet modèle du ModItem, comme Calamity : ContentSamples n'est pas encore rempli quand les projectiles sont préparés
+        // The ModItem's template item, like Calamity: ContentSamples is not filled yet when projectiles are set up
         public override Item BaseItem => ModContent.GetModItem(ModContent.ItemType<GalileoGladius>()).Item;
         public override string Texture => "CalamityMod/Items/Weapons/Melee/GalileoGladius";
         public override int swingWidth => 200;
         public override int AfterImageLength => 0;
-        // Arme plus avancée dans la main que chez Calamity (15 → 45) : la garde restait loin du bras
+        // Weapon held further forward in the hand than in Calamity (15 → 45): the guard stayed far from the arm
         public override int OffsetDistance { get; set; } = 22;
         public override bool drawSwordTrail => false;
         public override bool AlternateSwings => false;
@@ -49,7 +49,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
 
         public override void Spawn() => angle = angle.RotatedByRandom(0.25f);
 
-        public override float SwingFunction() => 0f; // estoc, pas de balayage
+        public override float SwingFunction() => 0f; // thrust, no swing
 
         public override void AdditionalAI()
         {
@@ -74,7 +74,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
             Texture2D glow = ModContent.Request<Texture2D>("CalamityMod/Particles/GlowBlade").Value;
             Vector2 forward = angle.RotatedBy(MathHelper.Pi);
             {
-                // Lot additif le temps d'un dessin (SpriteBatchScope de Calamity est interne)
+                // Additive batch for one draw (Calamity's SpriteBatchScope is internal)
                 Main.spriteBatch.End();
                 Main.spriteBatch.Begin(SpriteSortMode.Deferred, BlendState.Additive, SamplerState.PointClamp, DepthStencilState.None, Main.Rasterizer, null, Main.GameViewMatrix.TransformationMatrix);
                 Main.spriteBatch.Draw(glow, Projectile.Center + forward * -10 - Main.screenPosition, null, Color.SkyBlue * 0.75f, forward.ToRotation() + MathHelper.PiOver2,
@@ -92,7 +92,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
         {
             Texture2D glow = ModContent.Request<Texture2D>("CalamityMod/Projectiles/Melee/GalileoGladiusGlow").Value;
             {
-                // Lot additif le temps d'un dessin (SpriteBatchScope de Calamity est interne)
+                // Additive batch for one draw (Calamity's SpriteBatchScope is internal)
                 Main.spriteBatch.End();
                 Main.spriteBatch.Begin(SpriteSortMode.Deferred, BlendState.Additive, SamplerState.PointClamp, DepthStencilState.None, Main.Rasterizer, null, Main.GameViewMatrix.TransformationMatrix);
                 Main.spriteBatch.Draw(glow, Projectile.Center + new Vector2(0, Projectile.gfxOffY) - Main.screenPosition, null, Color.SkyBlue * 0.75f, Projectile.rotation,
@@ -110,8 +110,8 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
 
         public override void OnKill(int timeLeft)
         {
-            // Coup direct : la planète seule (retour de test du 28/10) ; estoc dans le vide : le croissant
-            // (clones du Shortflurry : leur croissant vient de l'effet du Shortflurry, avec ses planètes)
+            // Direct hit: the planet alone (test feedback of 28/10); thrust into empty air: the crescent
+            // (Shortflurry clones: their crescent comes from the Shortflurry's effect, with its planets)
             if (Projectile.numHits > 0 || Projectile.owner != Main.myPlayer || Projectile.GetGlobalProjectile<Content.Shortstrike.ShortflurryRealClone>().IsClone)
                 return;
             Vector2 forward = angle.RotatedBy(MathHelper.Pi);
@@ -131,7 +131,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
         }
     }
 
-    /// <summary>Délai entre deux pluies de planètes (galileoCooldown de 2.0.1.005, retiré de Calamity).</summary>
+    /// <summary>Delay between two planet rains (galileoCooldown from 2.0.1.005, removed from Calamity).</summary>
     public class GalileoPlanetPlayer : ModPlayer
     {
         public int Cooldown;
@@ -142,7 +142,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
                 Cooldown--;
         }
 
-        /// <summary>Fait tomber une planète sur la cible, au plus une fois toutes les 15 frames.</summary>
+        /// <summary>Drops a planet on the target, at most once every 15 frames.</summary>
         public static void TryRain(Player player, Terraria.DataStructures.IEntitySource source, Vector2 target, int damage, int type = -1)
         {
             var modPlayer = player.GetModPlayer<GalileoPlanetPlayer>();
@@ -155,7 +155,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
         }
     }
 
-    /// <summary>Croissant de lune à tête chercheuse (version 2.0.1.005 : perce 12 fois, Moon Burnt 3 s comme dit la page).</summary>
+    /// <summary>Homing crescent moon (2.0.1.005 version: pierces 12 times, Moon Burnt 3 s as the page says).</summary>
     public class GalileosMoon : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/Melee/CrescentMoonProj";
@@ -204,7 +204,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(ModContent.BuffType<Nightwither>(), 180);
     }
 
-    /// <summary>Planète qui tombe du ciel et explose (au sol ou sur un ennemi) : moitié des dégâts en zone, Moon Burnt 5 s (page).</summary>
+    /// <summary>Planet that falls from the sky and explodes (on the ground or on an enemy): half damage in an area, Moon Burnt 5 s (page).</summary>
     public class GalileosPlanet : ModProjectile
     {
         private float radius = 84f;
@@ -228,7 +228,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
         public override void AI()
         {
             Projectile.rotation = Projectile.velocity.ToRotation() + MathHelper.PiOver2;
-            // Traînée de poussière bleue de part et d'autre de la planète
+            // Blue dust trail on both sides of the planet
             Vector2 tail = Projectile.position + new Vector2(Projectile.width / 2 - 8, Projectile.height + 16);
             for (float i = -5; i <= 5; i++)
             {
@@ -247,7 +247,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
 
         public override void OnKill(int timeLeft)
         {
-            // Explosion : zone de 100 px, moitié des dégâts
+            // Explosion: 100 px area, half damage
             Projectile.position = Projectile.Center;
             Projectile.width = Projectile.height = 32;
             Projectile.position -= Projectile.Size / 2f;
@@ -268,7 +268,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
             SoundEngine.PlaySound(SoundID.NPCDeath43, Projectile.position);
             for (int i = 0; i < 155; i++)
                 Dust.NewDustDirect(Projectile.position, 94, 94, 180, Main.rand.Next(-5, 5), Main.rand.Next(-5, 5), 0, Color.White, Main.rand.NextFloat(1.2f, 2.2f)).noGravity = true;
-            // Deux anneaux de poussière
+            // Two dust rings
             for (int ring = 1; ring <= 3; ring++)
             {
                 const int Points = 36;

@@ -14,10 +14,10 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Magic
 {
     /// <summary>
-    /// Wiki: Deathhail Staff.txt — bâton qui fait pleuvoir des rayons de nébuleuse vers le curseur (deux par lancer, deux
-    /// lancers par usage) ; On Fire! 3 s et Frostburn 1,5 s. Renommé Hyperdeath Rift Scepter et refait par Calamity : règle
-    /// du 30/10, notre portage en Full Fandom, l'objet de Calamity sous le nom du wiki en Calamity++ (WikiData/baseline.json).
-    /// Valeurs de l'infobox ; butin (Devourer of Gods) par les données du wiki.
+    /// Wiki: Deathhail Staff.txt — staff that rains nebula beams toward the cursor (two per cast, two
+    /// casts per use); On Fire! 3 s and Frostburn 1.5 s. Renamed Hyperdeath Rift Scepter and remade by Calamity: rule
+    /// of 30/10, our port in Full Fandom, Calamity's item under the wiki name in Calamity++ (WikiData/baseline.json).
+    /// Infobox values; loot (Devourer of Gods) from the wiki data.
     /// </summary>
     public class DeathhailStaff : ModItem
     {
@@ -55,7 +55,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Magic
             Vector2 mouse = Main.MouseWorld;
             for (int i = 0; i < 2; i++)
             {
-                // Départ 600 px au-dessus du joueur, entre lui et le curseur, au hasard ; le second rayon 100 px plus haut
+                // Start 600 px above the player, between them and the cursor, at random; the second beam 100 px higher
                 Vector2 start = new(player.Center.X + Main.rand.Next(91) * -player.direction + (mouse.X - player.Center.X), player.MountedCenter.Y - 600f - 100f * i);
                 start.X = (start.X + player.Center.X) / 2f + Main.rand.Next(-200, 201);
                 Vector2 aim = mouse - start;

@@ -9,13 +9,13 @@ using Terraria.ID;
 using Terraria.Localization;
 using Terraria.ModLoader;
 
-// Lot du 13/11 (fin) : Old Power Cell, Shroomite Visage. Code de 2.0.1.005, valeurs des infobox ; recettes du wiki.
+// Batch of 13/11 (end): Old Power Cell, Shroomite Visage. 2.0.1.005 code, infobox values; wiki recipes.
 
 namespace CalamityFandom.Content.Legacy.Items.SummonItems
 {
     /// <summary>
-    /// Wiki: Old Power Cell.txt — invoque Golem quand on l'utilise dans le temple de la jungle (pas à l'autel), même avant
-    /// Plantera ; non consommé.
+    /// Wiki: Old Power Cell.txt — summons Golem when used in the jungle temple (not at the altar), even before
+    /// Plantera; not consumed.
     /// </summary>
     public class OldPowerCell : ModItem
     {
@@ -23,7 +23,7 @@ namespace CalamityFandom.Content.Legacy.Items.SummonItems
         {
             Item.ResearchUnlockCount = 1;
             NPCID.Sets.MPAllowedEnemies[NPCID.Golem] = true;
-            ItemID.Sets.SortingPriorityBossSpawns[Type] = 15; // comme la Lihzahrd Power Cell
+            ItemID.Sets.SortingPriorityBossSpawns[Type] = 15; // like the Lihzahrd Power Cell
         }
 
         public override void SetDefaults()
@@ -41,7 +41,7 @@ namespace CalamityFandom.Content.Legacy.Items.SummonItems
 
         public override bool CanUseItem(Player player)
         {
-            // Dans le temple : sous la surface, devant un mur de briques lihzahrd naturel
+            // In the temple: below the surface, in front of a natural lihzahrd brick wall
             if (player.Center.Y <= Main.worldSurface * 16.0)
                 return false;
             Tile tile = Framing.GetTileSafely(player.Center.ToTileCoordinates());
@@ -63,8 +63,8 @@ namespace CalamityFandom.Content.Legacy.Items.SummonItems
 namespace CalamityFandom.Content.Legacy.Items.Armor
 {
     /// <summary>
-    /// Wiki: Shroomite Visage.txt — casque en shroomite : 11 défense, +25 % de dégâts à distance pour les lance-flammes
-    /// (armes qui utilisent du gel) ; ensemble avec le plastron et les jambières en shroomite : furtivité à l'arrêt.
+    /// Wiki: Shroomite Visage.txt — shroomite helmet: 11 defense, +25% ranged damage for flamethrowers
+    /// (weapons that use gel); set with the shroomite breastplate and leggings: stealth when standing still.
     /// </summary>
     [AutoloadEquip(EquipType.Head)]
     public class ShroomiteVisage : ModItem
@@ -92,7 +92,7 @@ namespace CalamityFandom.Content.Legacy.Items.Armor
         public override void UpdateEquip(Player player) => player.GetModPlayer<FlamethrowerBoostPlayer>().Boost = true;
     }
 
-    /// <summary>+25 % de dégâts pour les armes à distance qui utilisent du gel (Shroomite Visage).</summary>
+    /// <summary>+25% damage for ranged weapons that use gel (Shroomite Visage).</summary>
     public class FlamethrowerBoostPlayer : ModPlayer
     {
         public bool Boost;

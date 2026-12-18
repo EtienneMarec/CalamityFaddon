@@ -12,7 +12,7 @@ using Terraria.ModLoader;
 
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
 {
-    /// <summary>Wiki: Caliburn.txt — l'ancienne Excalibur Shortsword de Calamity, renommée par le Fandom ; estoc qui scintille.</summary>
+    /// <summary>Wiki: Caliburn.txt — Calamity's old Excalibur Shortsword, renamed by the Fandom; sparkling thrust.</summary>
     public class Caliburn : LegacyShortsword
     {
         protected override int Damage => 70;
@@ -24,8 +24,8 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
     }
 
     /// <summary>
-    /// Wiki: True Caliburn.txt — l'ancienne True Excalibur Shortsword : chaque estoc tire un rayon horizontal (gauche ou
-    /// droite) qui perce deux fois.
+    /// Wiki: True Caliburn.txt — the old True Excalibur Shortsword: each thrust fires a horizontal beam (left or
+    /// right) that pierces twice.
     /// </summary>
     public class TrueCaliburn : LegacyShortsword
     {
@@ -37,7 +37,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
         protected override int StabProjectile => ModContent.ProjectileType<TrueCaliburnProj>();
     }
 
-    /// <summary>Wiki: True Night_s Stabber.txt — chaque estoc tire un rayon horizontal de la nuit qui perce deux fois.</summary>
+    /// <summary>Wiki: True Night_s Stabber.txt — each thrust fires a horizontal night beam that pierces twice.</summary>
     public class TrueNightsStabber : LegacyShortsword
     {
         protected override int Damage => 310;
@@ -48,7 +48,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
         protected override int StabProjectile => ModContent.ProjectileType<TrueNightsStabberProj>();
     }
 
-    /// <summary>Wiki: Terra Shiv.txt — chaque estoc tire une lame verte horizontale qui perce trois fois.</summary>
+    /// <summary>Wiki: Terra Shiv.txt — each thrust fires a horizontal green blade that pierces three times.</summary>
     public class TerraShiv : LegacyShortsword
     {
         protected override int Damage => 140;
@@ -70,7 +70,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
         protected override int DustType => DustID.Enchanted_Gold;
     }
 
-    /// <summary>Estoc qui tire un rayon horizontal à chaque coup (vitesse de l'ancien shootSpeed, dans la direction du joueur).</summary>
+    /// <summary>Thrust that fires a horizontal beam on each hit (speed of the old shootSpeed, in the player's direction).</summary>
     public abstract class LegacyBeamShortswordProj : LegacyShortswordProj
     {
         protected abstract int BeamType { get; }
@@ -109,8 +109,8 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
     }
 
     /// <summary>
-    /// Rayon d'épée courte (IA des rayons de lame vanilla : Light Beam, Terra Beam), dessiné après quelques frames, avec une
-    /// lumière et une poussière propres ; 7 frames entre deux coups sur le même ennemi (ancien « immune = 7 »).
+    /// Shortsword beam (AI of the vanilla blade beams: Light Beam, Terra Beam), drawn after a few frames, with its own
+    /// light and dust; 7 frames between two hits on the same enemy (old "immune = 7").
     /// </summary>
     public abstract class LegacyShortBeam : ModProjectile
     {
@@ -158,7 +158,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
         }
     }
 
-    /// <summary>Rayon de la True Caliburn (ancienne True Excalibur Shortsword) : perce deux fois, s'arrête sur le troisième ennemi.</summary>
+    /// <summary>True Caliburn beam (old True Excalibur Shortsword): pierces twice, stops on the third enemy.</summary>
     public class ShortBeam : LegacyShortBeam
     {
         protected override int Pierce => 3;
@@ -168,7 +168,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
         protected override Vector3 Light => new(0.2f, 0f, 0.2f);
     }
 
-    /// <summary>Rayon du True Night's Stabber : perce deux fois.</summary>
+    /// <summary>True Night's Stabber beam: pierces twice.</summary>
     public class ShortNightBeam : LegacyShortBeam
     {
         protected override int Pierce => 3;
@@ -178,7 +178,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
         protected override Vector3 Light => new(0f, 0.5f, 0.1f);
     }
 
-    /// <summary>Lame de la Terra Shiv : perce trois fois, gerbe de poussière verte à la fin.</summary>
+    /// <summary>Terra Shiv blade: pierces three times, burst of green dust at the end.</summary>
     public class ShortTerraBeam : LegacyShortBeam
     {
         protected override int Pierce => 4;

@@ -14,10 +14,10 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Ranged
 {
     /// <summary>
-    /// Wiki: Effluvium Bow.txt — arc qui tire deux flèches ; les flèches en bois deviennent des Mist Arrow (celles de
-    /// 2.0.1.005 : Frostburn 3 s, Glacial State 0,5 s ; celles de Calamity 2.2.2 se divisent en brumes). Retiré de Calamity
-    /// après 2.0.1.005. Valeurs du wiki : rareté 5, vente 7 or 20 argent.
-    /// Recette et éléments (Cold/Water) par les données du wiki.
+    /// Wiki: Effluvium Bow.txt — bow that fires two arrows; wooden arrows become Mist Arrows (those of
+    /// 2.0.1.005: Frostburn 3 s, Glacial State 0.5 s; those of Calamity 2.2.2 split into mists). Removed from Calamity
+    /// after 2.0.1.005. Wiki values: rarity 5, sells for 7 gold 20 silver.
+    /// Recipe and elements (Cold/Water) from the wiki data.
     /// </summary>
     public class EffluviumBow : ModItem
     {
@@ -62,7 +62,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Ranged
 
 namespace CalamityFandom.Content.Legacy.Projectiles.Ranged
 {
-    /// <summary>Mist Arrow de 2.0.1.005 (Effluvium Bow) : flèche de brume animée, Frostburn 3 s et Glacial State 0,5 s.</summary>
+    /// <summary>2.0.1.005 Mist Arrow (Effluvium Bow): animated mist arrow, Frostburn 3 s and Glacial State 0.5 s.</summary>
     public class LegacyMistArrow : ModProjectile
     {
         public override void SetStaticDefaults() => Main.projFrames[Type] = 3;

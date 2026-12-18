@@ -12,8 +12,8 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Projectiles.Ranged
 {
     /// <summary>
-    /// Dragon's Breath (DragonsBreathRound, lot du 05/12, 141 ; retiré de Calamity) : balle très rapide qui explose à sa mort ;
-    /// On Fire! 5 s (infobox ; Dragonfire 5 s dans le code de 2.0.1.005).
+    /// Dragon's Breath (DragonsBreathRound, batch of 05/12, 141; removed from Calamity): very fast bullet that explodes when it dies;
+    /// On Fire! 5 s (infobox; Dragonfire 5 s in the 2.0.1.005 code).
     /// </summary>
     public class LegacyDragonsBreathRound : ModProjectile
     {
@@ -70,8 +70,8 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Ranged
     }
 
     /// <summary>
-    /// Dragon's Breath (FuckYou de 2.0.1.005, refait depuis) : petite explosion de feu, un seul coup par ennemi, On Fire! 3 s.
-    /// ai[1] = taille.
+    /// Dragon's Breath (FuckYou from 2.0.1.005, since remade): small fire explosion, a single hit per enemy, On Fire! 3 s.
+    /// ai[1] = size.
     /// </summary>
     public class LegacyDragonsBreathBlast : ModProjectile
     {

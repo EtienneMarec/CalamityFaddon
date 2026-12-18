@@ -12,10 +12,10 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Accessories
 {
     /// <summary>
-    /// Wiki: Gehenna.txt — covering de la Brimstone Elemental, retiré de Calamity : toutes les 10 secondes, deux boules de
-    /// feu de soufre tombent du ciel vers le joueur et laissent une explosion persistante. Valeurs du wiki : Brimstone
-    /// Flames 10 s (4 s dans le vieux code), rareté 5, vente 4 or 80 argent. Dégâts 54, mis à l'échelle de la meilleure
-    /// classe du joueur (vieux code). Le compte à rebours passe dans un ModPlayer (il était sur l'objet).
+    /// Wiki: Gehenna.txt — covering of the Brimstone Elemental, removed from Calamity: every 10 seconds, two brimstone
+    /// fireballs fall from the sky toward the player and leave a lingering explosion. Wiki values: Brimstone
+    /// Flames 10 s (4 s in the old code), rarity 5, sells for 4 gold 80 silver. Damage 54, scaled to the player's best
+    /// class (old code). The countdown moves into a ModPlayer (it was on the item).
     /// </summary>
     public class Gehenna : ModItem
     {

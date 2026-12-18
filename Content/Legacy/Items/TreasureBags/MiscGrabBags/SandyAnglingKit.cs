@@ -7,8 +7,8 @@ using Terraria.ID;
 namespace CalamityFandom.Content.Legacy.Items.TreasureBags.MiscGrabBags
 {
     /// <summary>
-    /// Wiki: Sandy Angling Kit.txt — lâché par le Desert Scourge (butin du wiki, WikiLoot). Chances identiques au vieux
-    /// code et à la page ; pile de 9999 et sans valeur, comme l'infobox.
+    /// Wiki: Sandy Angling Kit.txt — dropped by the Desert Scourge (wiki loot, WikiLoot). Chances identical to the old
+    /// code and to the page; stack of 9999 and no value, as in the infobox.
     /// </summary>
     public class SandyAnglingKit : AnglingKit
     {
@@ -20,7 +20,7 @@ namespace CalamityFandom.Content.Legacy.Items.TreasureBags.MiscGrabBags
             new(Tools, 10, 9),
             new(Clothes, 5, 4),
             new(Potions, 5, 4, 2, 3),
-            new(new int[] { ItemID.GoldenBugNet }, 20, 18, Condition: new SkeletronDefeated()), // « If Skeletron has been defeated »
+            new(new int[] { ItemID.GoldenBugNet }, 20, 18, Condition: new SkeletronDefeated()), // "If Skeletron has been defeated"
         };
     }
 }

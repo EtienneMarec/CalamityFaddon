@@ -10,9 +10,9 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Magic
 {
     /// <summary>
-    /// Wiki: Storm Spray.txt — bâton du Desert Scourge (retiré de Calamity) : un jet d'eau qui laisse goutter des
-    /// traînées d'eau. Valeurs de l'infobox (identiques au vieux code, vente 40 argent). Lâché par le Desert Scourge
-    /// (butin du wiki), élément Water par le système d'éléments.
+    /// Wiki: Storm Spray.txt — Desert Scourge staff (removed from Calamity): a water jet that drips
+    /// water trails. Infobox values (identical to the old code, sells for 40 silver). Dropped by the Desert Scourge
+    /// (wiki loot), Water element through the element system.
     /// </summary>
     public class StormSpray : ModItem
     {

@@ -9,9 +9,9 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Accessories
 {
     /// <summary>
-    /// Wiki: Sea Shell.txt — covering retiré de Calamity avant 2.0.1.005 : 3 de défense ; dans un liquide, +3 de défense,
-    /// +5 % de réduction des dégâts, +15 % de vitesse (wiki ; 10 % dans le vieux code) et déplacement libre. Lâché par les
-    /// Sea Snail (WikiLoot). Rareté 2, vente 40 argent.
+    /// Wiki: Sea Shell.txt — covering removed from Calamity before 2.0.1.005: 3 defense; in a liquid, +3 defense,
+    /// +5% damage reduction, +15% speed (wiki; 10% in the old code) and free movement. Dropped by the
+    /// Sea Snail (WikiLoot). Rarity 2, sells for 40 silver.
     /// </summary>
     public class SeaShell : ModItem
     {

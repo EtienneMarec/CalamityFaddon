@@ -11,12 +11,12 @@ using Terraria.ModLoader;
 
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Ranged
 {
-    // Lance-flammes de 2.0.1.005 que Calamity a renommés en les refaisant (Chromatic Eruption, Dead Sun's Wind, Wildfire
-    // Bloom). Règle du 30/10 : notre portage en Full Fandom (l'objet de Calamity y est masqué), l'objet de Calamity sous le
-    // nom du wiki en Calamity++ (le portage y est masqué) : WikiData/baseline.json, tools/gen_baseline.py.
-    // Valeurs des infobox ; recettes et éléments par les données du wiki.
+    // 2.0.1.005 flamethrowers that Calamity renamed when remaking them (Chromatic Eruption, Dead Sun's Wind, Wildfire
+    // Bloom). Rule of 30/10: our port in Full Fandom (Calamity's item is hidden there), Calamity's item under the
+    // wiki name in Calamity++ (the port is hidden there): WikiData/baseline.json, tools/gen_baseline.py.
+    // Infobox values; recipes and elements from the wiki data.
 
-    /// <summary>Base des trois lance-flammes : gel, tir en main, part de gel économisée.</summary>
+    /// <summary>Base of the three flamethrowers: gel, held fire, share of gel saved.</summary>
     public abstract class LegacyFlamethrower : ModItem
     {
         protected abstract float AmmoSaved { get; }
@@ -49,9 +49,9 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Ranged
     }
 
     /// <summary>
-    /// Wiki: Elemental Eruption.txt — trois ou quatre flammes arc-en-ciel en gerbe, qui traversent un ennemi (Plague,
-    /// Brimstone Flames, On Fire!, Frostburn : l'« Elemental Mix » de la page) ; 90 % de gel économisé. Renommé Chromatic
-    /// Eruption et refait par Calamity.
+    /// Wiki: Elemental Eruption.txt — three or four rainbow flames in a spread, which go through one enemy (Plague,
+    /// Brimstone Flames, On Fire!, Frostburn: the page's "Elemental Mix"); 90% of gel saved. Renamed Chromatic
+    /// Eruption and remade by Calamity.
     /// </summary>
     public class ElementalEruption : LegacyFlamethrower
     {
@@ -73,8 +73,8 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Ranged
     }
 
     /// <summary>
-    /// Wiki: God_s Bellows.txt — longue flamme verte et violette qui traverse tout (pas les blocs), trois par usage ;
-    /// 70 % de gel économisé. Renommé Dead Sun's Wind et refait par Calamity.
+    /// Wiki: God_s Bellows.txt — long green and purple flame that goes through everything (not blocks), three per use;
+    /// 70% of gel saved. Renamed Dead Sun's Wind and remade by Calamity.
     /// </summary>
     public class GodsBellows : LegacyFlamethrower
     {
@@ -89,8 +89,8 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Ranged
     }
 
     /// <summary>
-    /// Wiki: Terra Flameburster.txt — longue flamme verte qui traverse les ennemis (pas les blocs), cinq par usage,
-    /// Cursed Inferno et On Fire! ; 80 % de gel économisé. Renommé Wildfire Bloom et refait par Calamity.
+    /// Wiki: Terra Flameburster.txt — long green flame that goes through enemies (not blocks), five per use,
+    /// Cursed Inferno and On Fire!; 80% of gel saved. Renamed Wildfire Bloom and remade by Calamity.
     /// </summary>
     public class TerraFlameburster : LegacyFlamethrower
     {

@@ -12,8 +12,8 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Ranged
 {
     /// <summary>
-    /// Wiki: Storm Dragoon.txt — mitrailleuse retirée de Calamity : rafale de balles dispersées, 90 % de chance de ne
-    /// pas consommer de munition. Valeurs de l'infobox (identiques au vieux code ; rareté 12, vente 24 or).
+    /// Wiki: Storm Dragoon.txt — machine gun removed from Calamity: burst of scattered bullets, 90% chance not
+    /// to consume ammo. Infobox values (identical to the old code; rarity 12, sells for 24 gold).
     /// </summary>
     public class StormDragoon : ModItem
     {

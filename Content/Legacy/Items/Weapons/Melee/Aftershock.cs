@@ -12,9 +12,9 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki: Aftershock.txt — épée qui fait tomber un rocher du ciel à chaque coup (AftershockRock, perce 5 ennemis) et
-    /// inflige Armor Crunch 5 s. Lâchée par les Earth Elemental (infobox, WikiLoot). Retirée de Calamity après 2.0.1.005.
-    /// Valeurs du wiki : use 27, rareté 5, vente 7 or 20 argent ; élément par les données du wiki.
+    /// Wiki: Aftershock.txt — sword that drops a boulder from the sky on each swing (AftershockRock, pierces 5 enemies) and
+    /// inflicts Armor Crunch 5 s. Dropped by Earth Elementals (infobox, WikiLoot). Removed from Calamity after 2.0.1.005.
+    /// Wiki values: use 27, rarity 5, sells for 7 gold 20 silver; element from the wiki data.
     /// </summary>
     public class Aftershock : ModItem
     {
@@ -51,9 +51,9 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
         }
 
         /// <summary>
-        /// Rocher lancé de 700 px au-dessus du joueur, vers l'ennemi touché (toujours vers le bas). [choix] Retour du 30/10 :
-        /// l'ancien code visait le curseur, ce qui ne correspondait pas à l'ennemi frappé ; la page dit seulement « falls from
-        /// the sky ».
+        /// Boulder thrown from 700 px above the player, toward the enemy hit (always downward). [choix] Feedback of 30/10:
+        /// the old code aimed at the cursor, which did not match the enemy struck; the page only says "falls from
+        /// the sky".
         /// </summary>
         private void SpawnRock(Player player, Vector2 target, float knockback)
         {

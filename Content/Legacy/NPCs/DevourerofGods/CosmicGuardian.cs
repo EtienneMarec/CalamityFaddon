@@ -21,21 +21,21 @@ using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 namespace CalamityFandom.Content.Legacy.NPCs.DevourerofGods
 {
     /// <summary>
-    /// Wiki: Cosmic Guardian.txt — ver volant qui se comporte comme une Wyvern, en beaucoup plus rapide. Ennemi rare sous
-    /// terre (Godseeker) ; serviteur de The Devourer of Gods (Revengeance : un à 60 %, deux à 20 % ; trois à 30 % dans la
-    /// dernière phase, toutes difficultés ; ceux de la première phase s'envolent et disparaissent quand elle se termine) ;
-    /// appelé par le coup de couteau du Chibii Devourer ; tourne autour d'une Distortion Essence Sphere. 50 000 / 100 000 PV,
-    /// 0 défense ; contact : tête 180 (God Slayer Inferno et Darkness 3 s), corps 130 / 260 (2 s), queue 100 / 200 (1,5 s).
-    /// Ni dégâts ni blessures pendant 3 s après son apparition. Expert : dégâts des projectiles perçants (hors serviteurs)
-    /// divisés par leur nombre de perçages (moitié pour les perçages infinis) ; grenades -80 % ; un coup de plus de la
-    /// moitié de sa vie ne fait rien. Cosmilite Slag après The Devourer of Gods (WikiLoot, note ajoutée à notre wiki) ; ceux
-    /// de DoG et du Chibii Devourer ne lâchent rien. Choix : docs/decisions.md, « Cosmic Guardian ».
+    /// Wiki: Cosmic Guardian.txt — flying worm that behaves like a Wyvern, only much faster. Rare enemy
+    /// underground (Godseeker); servant of The Devourer of Gods (Revengeance: one at 60%, two at 20%; three at 30% in the
+    /// last phase, all difficulties; those of the first phase fly away and disappear when it ends);
+    /// called by the Chibii Devourer's knife stab; circles around a Distortion Essence Sphere. 50,000 / 100,000 HP,
+    /// 0 defense; contact: head 180 (God Slayer Inferno and Darkness 3 s), body 130 / 260 (2 s), tail 100 / 200 (1.5 s).
+    /// Neither damage nor wounds for 3 s after it spawns. Expert: damage of piercing projectiles (except minions)
+    /// divided by their number of pierces (half for infinite pierces); grenades -80%; a hit for more than
+    /// half its life does nothing. Cosmilite Slag after The Devourer of Gods (WikiLoot, note added to our wiki); those
+    /// of DoG and of the Chibii Devourer drop nothing. Choices: docs/decisions.md, "Cosmic Guardian".
     /// </summary>
     public class CosmicGuardianHead : ModNPC
     {
         public const int BodySegments = 10;
 
-        /// <summary>0 libre, 1 serviteur de DoG (phase 1), 2 serviteur de DoG (dernière phase), 3 autour d'un PNJ (ai[1]), 4 Chibii.</summary>
+        /// <summary>0 free, 1 DoG servant (phase 1), 2 DoG servant (last phase), 3 around an NPC (ai[1]), 4 Chibii.</summary>
         public enum Mode { Free, DoGFirst, DoGFinal, Orbit, Pet }
 
         public Mode mode;
@@ -50,7 +50,7 @@ namespace CalamityFandom.Content.Legacy.NPCs.DevourerofGods
         public override void SetStaticDefaults()
         {
             NPCID.Sets.MPAllowedEnemies[Type] = true;
-            NPCID.Sets.ImmuneToAllBuffs[Type] = true; // « immuneall = yes »
+            NPCID.Sets.ImmuneToAllBuffs[Type] = true; // "immuneall = yes"
         }
 
         public override void SetDefaults()
@@ -102,7 +102,7 @@ namespace CalamityFandom.Content.Legacy.NPCs.DevourerofGods
             orbitAngle = reader.ReadSingle();
         }
 
-        /// <summary>Fait apparaître un Cosmic Guardian (serveur ou solo) ; owner : PNJ autour duquel il tourne (mode Orbit).</summary>
+        /// <summary>Spawns a Cosmic Guardian (server or single player); owner: NPC it circles around (Orbit mode).</summary>
         public static int Spawn(Terraria.DataStructures.IEntitySource source, Vector2 at, Mode mode, int owner = -1)
         {
             if (Main.netMode == NetmodeID.MultiplayerClient)
@@ -122,7 +122,7 @@ namespace CalamityFandom.Content.Legacy.NPCs.DevourerofGods
 
         public override float SpawnChance(NPCSpawnInfo spawnInfo)
         {
-            // « spawns rarely underground » : après le Moon Lord (Godseeker Mode), couches souterraines
+            // "spawns rarely underground": after the Moon Lord (Godseeker Mode), underground layers
             var cal = spawnInfo.Player.Calamity();
             if (!NPC.downedMoonlord || spawnInfo.PlayerSafe || cal.ZoneAbyss || cal.ZoneSunkenSea || spawnInfo.Player.ZoneUnderworldHeight
                 || !(spawnInfo.Player.ZoneDirtLayerHeight || spawnInfo.Player.ZoneRockLayerHeight) || NPC.AnyNPCs(Type))
@@ -163,7 +163,7 @@ namespace CalamityFandom.Content.Legacy.NPCs.DevourerofGods
                 {
                     NPC dog = CalamityGlobalNPC.DoGHead >= 0 ? Main.npc[CalamityGlobalNPC.DoGHead] : null;
                     bool dogAlive = dog != null && dog.active && dog.ModNPC is DevourerofGodsHead;
-                    // Ceux de la première phase s'en vont quand elle se termine ; tous partent avec DoG
+                    // Those of the first phase leave when it ends; all of them leave with DoG
                     if (!dogAlive || (mode == Mode.DoGFirst && ((DevourerofGodsHead)dog.ModNPC).Phase2Started))
                     {
                         FlyAway();
@@ -218,7 +218,7 @@ namespace CalamityFandom.Content.Legacy.NPCs.DevourerofGods
                 NPC.active = false;
         }
 
-        // Pilotage du ver (repris de l'IA de 2022 : accélère vers la cible, tourne plus vite quand il la dépasse)
+        // Worm steering (taken from the 2022 AI: speeds up toward the target, turns faster when it overshoots it)
         private void Steer(Vector2 goal, float speed, float accel)
         {
             float max = speed * 1.3f, min = speed * 0.7f;
@@ -279,7 +279,7 @@ namespace CalamityFandom.Content.Legacy.NPCs.DevourerofGods
         }
     }
 
-    /// <summary>Segment : suit le précédent (ai[1]), tête ai[2], rang ai[3].</summary>
+    /// <summary>Segment: follows the previous one (ai[1]), head ai[2], rank ai[3].</summary>
     public class CosmicGuardianBody : ModNPC
     {
         protected virtual float Spacing => 36f;
@@ -289,7 +289,7 @@ namespace CalamityFandom.Content.Legacy.NPCs.DevourerofGods
         public override void SetStaticDefaults()
         {
             NPCID.Sets.NPCBestiaryDrawOffset[Type] = new NPCID.Sets.NPCBestiaryDrawModifiers { Hide = true };
-            NPCID.Sets.ImmuneToAllBuffs[Type] = true; // « immuneall = yes »
+            NPCID.Sets.ImmuneToAllBuffs[Type] = true; // "immuneall = yes"
         }
 
         public override void SetDefaults()
@@ -372,7 +372,7 @@ namespace CalamityFandom.Content.Legacy.NPCs.DevourerofGods
             ProjectileID.WetGrenade, ProjectileID.LavaGrenade, ProjectileID.HoneyGrenade, ProjectileID.MolotovCocktail,
         };
 
-        /// <summary>« cannot be hurt by any attack that would deal more than 1/2 of their health in one hit ».</summary>
+        /// <summary>"cannot be hurt by any attack that would deal more than 1/2 of their health in one hit".</summary>
         public static void Resist(NPC npc, ref NPC.HitModifiers modifiers)
         {
             int lifeMax = npc.realLife >= 0 ? Main.npc[npc.realLife].lifeMax : npc.lifeMax;
@@ -438,8 +438,8 @@ namespace CalamityFandom.Content.Legacy.NPCs.DevourerofGods
     }
 
     /// <summary>
-    /// The Devourer of Gods appelle ses Cosmic Guardians : Revengeance, un à 60 % et deux à 20 % de la première phase ; trois à
-    /// 30 % de la dernière phase, toutes difficultés.
+    /// The Devourer of Gods calls its Cosmic Guardians: Revengeance, one at 60% and two at 20% of the first phase; three at
+    /// 30% of the last phase, all difficulties.
     /// </summary>
     public class CosmicGuardianDoG : GlobalNPC
     {
@@ -484,7 +484,7 @@ namespace CalamityFandom.Content.Legacy.NPCs.DevourerofGods
         }
     }
 
-    /// <summary>« can also be spawned by getting stabbed by the Chibii Devourer » : coup de 500 du familier de Calamity.</summary>
+    /// <summary>"can also be spawned by getting stabbed by the Chibii Devourer": 500-damage hit from Calamity's pet.</summary>
     public class CosmicGuardianChibii : ModPlayer
     {
         public override void OnHurt(Player.HurtInfo info)

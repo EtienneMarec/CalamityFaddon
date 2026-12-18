@@ -10,9 +10,9 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Buffs.StatBuffs
 {
     /// <summary>
-    /// Wiki: Tyrant_s Fury.txt — +30 % de dégâts de mêlée et +10 % de chances de critique de mêlée ; 50 % de chances à
-    /// chaque coup de la Tyrant Yharim's Ultisword (3 s ; Blighted Cleaver de Calamity) ou de la True Tyrant's Ultisword
-    /// (5 s ; Defiled Greatsword). Le vieux code le donnait à chaque coup : 50 % d'après la page.
+    /// Wiki: Tyrant_s Fury.txt — +30% melee damage and +10% melee critical strike chance; 50% chance on
+    /// each hit of the Tyrant Yharim's Ultisword (3 s; Calamity's Blighted Cleaver) or the True Tyrant's Ultisword
+    /// (5 s; Defiled Greatsword). The old code gave it on every hit: 50% according to the page.
     /// </summary>
     public class TyrantsFury : ModBuff
     {
@@ -30,7 +30,7 @@ namespace CalamityFandom.Content.Legacy.Buffs.StatBuffs
         }
     }
 
-    /// <summary>Coups des deux Ultiswords (l'épée elle-même, comme le vieux code).</summary>
+    /// <summary>Hits of the two Ultiswords (the sword itself, like the old code).</summary>
     public class TyrantsFuryItem : GlobalItem
     {
         public override bool AppliesToEntity(Item entity, bool lateInstantiation)

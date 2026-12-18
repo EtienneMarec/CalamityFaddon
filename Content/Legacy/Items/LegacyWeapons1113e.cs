@@ -24,14 +24,14 @@ using Terraria.DataStructures;
 using Terraria.ID;
 using Terraria.ModLoader;
 
-// Lot du 13/11 (suite) : Dodu's Handcannon, Yanmei's Knife. Code de 2.0.1.005, valeurs des infobox et du texte des pages.
-// Les effets Kami (buff, debuff, délai, listes de boss) ont disparu de Calamity : réécrits ici d'après la page.
+// Batch of 13/11 (continued): Dodu's Handcannon, Yanmei's Knife. 2.0.1.005 code, infobox values and page text.
+// The Kami effects (buff, debuff, cooldown, boss lists) are gone from Calamity: rewritten here from the page.
 
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Ranged
 {
     /// <summary>
-    /// Wiki: Dodu_s Handcannon.txt — tire des coques de cacahuète explosives très rapides, quelle que soit la balle
-    /// (explosion à la moitié des dégâts).
+    /// Wiki: Dodu_s Handcannon.txt — fires very fast explosive peanut shells, whatever the bullet
+    /// (explosion at half damage).
     /// </summary>
     public class DodusHandcannon : ModItem
     {
@@ -67,9 +67,9 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Ranged
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Typeless
 {
     /// <summary>
-    /// Wiki: Yanmei_s Knife.txt — entaille verte devant le joueur, puis 3 s sans pouvoir s'en servir ; toucher un boss, un
-    /// mini-boss ou leurs serviteurs donne Kami Injection au joueur (+15 % de vitesse et de dégâts, 10 s) et Kami Flu à
-    /// la cible (réduction des dégâts -20 %, 125 PV/s, 10 s).
+    /// Wiki: Yanmei_s Knife.txt — green slash in front of the player, then 3 s without being able to use it; hitting a boss, a
+    /// mini-boss or their servants gives Kami Injection to the player (+15% speed and damage, 10 s) and Kami Flu to
+    /// the target (damage reduction -20%, 125 HP/s, 10 s).
     /// </summary>
     public class YanmeisKnife : ModItem
     {
@@ -95,7 +95,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Typeless
             Item.shootSpeed = 24f;
         }
 
-        // 10 % de critique (4 de base + 6, vieux code)
+        // 10% crit (4 base + 6, old code)
         public override void ModifyWeaponCrit(Player player, ref float crit) => crit += 6;
 
         public override bool CanUseItem(Player player) => player.GetModPlayer<KamiPlayer>().KnifeDelay <= 0;
@@ -110,7 +110,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Typeless
 
 namespace CalamityFandom.Content.Legacy.Projectiles.Ranged
 {
-    /// <summary>Coque de cacahuète de Dodu's Handcannon : explose au contact (140 px, moitié des dégâts).</summary>
+    /// <summary>Dodu's Handcannon peanut shell: explodes on contact (140 px, half damage).</summary>
     public class HighExplosivePeanutShell : ModProjectile
     {
         public override void SetStaticDefaults()
@@ -168,12 +168,12 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Ranged
 
 namespace CalamityFandom.Content.Legacy.Projectiles.Typeless
 {
-    /// <summary>Entaille de Yanmei's Knife : tenue devant le bras le temps de son animation (5 images de 7 ticks).</summary>
+    /// <summary>Yanmei's Knife slash: held in front of the arm for its animation (5 frames of 7 ticks).</summary>
     public class YanmeisKnifeSlash : ModProjectile
     {
         /// <summary>
-        /// Cibles des effets Kami : boss (pas les segments de vers), mini-boss de Calamity et serviteurs d'un boss vivant.
-        /// [choix] « Serviteur » = tout ennemi hostile pendant qu'un boss est là (Calamity n'a plus sa liste).
+        /// Targets of the Kami effects: bosses (not worm segments), Calamity mini-bosses and servants of a living boss.
+        /// [choix] "Servant" = any hostile enemy while a boss is present (Calamity no longer has its list).
         /// </summary>
         public static bool CanReceiveKamiEffects(NPC npc)
         {
@@ -230,7 +230,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Typeless
             player.AddBuff(ModContent.BuffType<KamiBuff>(), 600);
             if (Projectile.ai[0] == 0f)
             {
-                // Le son de l'Adrenaline Mode (page, Notes)
+                // The Adrenaline Mode sound (page, Notes)
                 SoundEngine.PlaySound(CalamityPlayer.AdrenalineActivationSound, Projectile.Center);
                 Projectile.ai[0] = 1f;
             }
@@ -253,7 +253,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Typeless
 
 namespace CalamityFandom.Content.Legacy.Buffs.StatBuffs
 {
-    /// <summary>Kami Injection : +15 % de vitesse de déplacement et de dégâts ; traînée verte.</summary>
+    /// <summary>Kami Injection: +15% movement speed and damage; green trail.</summary>
     public class KamiBuff : ModBuff
     {
         public override void SetStaticDefaults()
@@ -276,7 +276,7 @@ namespace CalamityFandom.Content.Legacy.Buffs.StatBuffs
         }
     }
 
-    /// <summary>Délai de 3 s de Yanmei's Knife.</summary>
+    /// <summary>Yanmei's Knife 3 s cooldown.</summary>
     public class KamiPlayer : ModPlayer
     {
         public int KnifeDelay;
@@ -291,7 +291,7 @@ namespace CalamityFandom.Content.Legacy.Buffs.StatBuffs
 
 namespace CalamityFandom.Content.Legacy.Buffs.StatDebuffs
 {
-    /// <summary>Kami Flu : réduction des dégâts x0,8 (sauf Dragonfolly, Polterghast, Providence), 125 PV/s, lueur verte.</summary>
+    /// <summary>Kami Flu: damage reduction x0.8 (except Dragonfolly, Polterghast, Providence), 125 HP/s, green glow.</summary>
     public class KamiFlu : ModBuff
     {
         public override void SetStaticDefaults()
@@ -328,7 +328,7 @@ namespace CalamityFandom.Content.Legacy.Buffs.StatDebuffs
             if (!Infected || dr <= 0f || dr >= 1f || npc.type == ModContent.NPCType<Dragonfolly>()
                 || npc.type == ModContent.NPCType<Polterghast>() || npc.type == ModContent.NPCType<Providence>())
                 return;
-            // Calamity multiplie les dégâts par (1 - réduction) : on compense pour une réduction x0,8
+            // Calamity multiplies damage by (1 - reduction): we compensate for a x0.8 reduction
             modifiers.FinalDamage *= (1f - dr * 0.8f) / (1f - dr);
         }
 

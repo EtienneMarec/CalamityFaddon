@@ -25,11 +25,11 @@ using Terraria.ModLoader.IO;
 namespace CalamityFandom.Content.Legacy.NPCs.TownNPCs
 {
     /// <summary>
-    /// Wiki: Drunk Princess.txt — ancien PNJ de Calamity (20 000 PV, 15 de défense). Arrive en Hardmode quand un joueur
-    /// porte de la Fluorescent Vodka (puis revient toujours, comme dans Calamity). Boutique de la page (alcools selon la
-    /// progression, Heartreach / Lifeforce / Love Potion). Bouton « Death Count » (nombre de morts du joueur).
-    /// [choix] Nom (Cirrus) et répliques du code d'origine de Calamity : la page est vandalisée (propos haineux,
-    /// insinuations sur des mineurs, surnom diffamatoire visant une personne réelle), exclue volontairement.
+    /// Wiki: Drunk Princess.txt — former Calamity NPC (20,000 HP, 15 defense). Arrives in Hardmode when a player
+    /// wears Fluorescent Vodka (then always comes back, as in Calamity). Shop from the page (alcohols depending on
+    /// progression, Heartreach / Lifeforce / Love Potion). "Death Count" button (the player's number of deaths).
+    /// [choix] Name (Cirrus) and lines from Calamity's original code: the page is vandalized (hateful remarks,
+    /// insinuations about minors, defamatory nickname aimed at a real person), deliberately excluded.
     /// </summary>
     [AutoloadHead]
     public class DrunkPrincess : ModNPC
@@ -134,7 +134,7 @@ namespace CalamityFandom.Content.Legacy.NPCs.TownNPCs
                 int random = Main.rand.Next(4);
                 if (random < 3)
                     return Line("BloodMoon" + random);
-                // La gifle du code d'origine : la moitié des PV actuels.
+                // The slap from the original code: half of the current HP.
                 p.Hurt(PlayerDeathReason.ByCustomReason(NetworkText.FromKey("Mods.CalamityFandom.NPCs.DrunkPrincess.Slapped", p.name)),
                     Math.Max(1, p.statLife / 2), -p.direction);
                 return Line("BloodMoon3");
@@ -200,7 +200,7 @@ namespace CalamityFandom.Content.Legacy.NPCs.TownNPCs
             return dialogue[Main.rand.Next(dialogue.Count)];
         }
 
-        /// <summary>Texte du bouton « Death Count » (seuils du code d'origine).</summary>
+        /// <summary>Text of the "Death Count" button (thresholds from the original code).</summary>
         public static string DeathText(int deaths)
         {
             string text = Language.GetTextValue("Mods.CalamityFandom.NPCs.DrunkPrincess.Deaths." + (deaths == 1 ? "One" : "Many"), deaths);
@@ -227,7 +227,7 @@ namespace CalamityFandom.Content.Legacy.NPCs.TownNPCs
 
         public override void AddShops() => new NPCShop(Type, ShopName).Register();
 
-        /// <summary>Boutique de la page, dans l'ordre, avec ses conditions.</summary>
+        /// <summary>Shop from the page, in order, with its conditions.</summary>
         public static List<(string name, int price)> Stock()
         {
             bool mechs = NPC.downedMechBoss1 && NPC.downedMechBoss2 && NPC.downedMechBoss3;
@@ -314,9 +314,9 @@ namespace CalamityFandom.Content.Legacy.NPCs.TownNPCs
     }
 
     /// <summary>
-    /// Rayon de la Drunk Princess (FabRay du code d'origine) : traverse les ennemis en laissant une traînée cyan et rose,
-    /// et tire de petits éclairs vers les ennemis proches (toutes les 40 mises à jour, portée 180).
-    /// [technique] Traînée dessinée en segments (le code d'origine utilisait les primitives de Calamity).
+    /// Drunk Princess beam (FabRay from the original code): goes through enemies leaving a cyan and pink trail,
+    /// and fires small lightning bolts at nearby enemies (every 40 updates, range 180).
+    /// [technique] Trail drawn in segments (the original code used Calamity's primitives).
     /// </summary>
     public class DrunkPrincessRay : ModProjectile
     {
@@ -392,7 +392,7 @@ namespace CalamityFandom.Content.Legacy.NPCs.TownNPCs
         }
     }
 
-    /// <summary>Petit éclair tiré par le rayon (FabBolt du code d'origine) : accélère légèrement, traverse 12 ennemis.</summary>
+    /// <summary>Small bolt fired by the beam (FabBolt in the original code): speeds up slightly, pierces 12 enemies.</summary>
     public class DrunkPrincessBolt : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Legacy/NPCs/TownNPCs/DrunkPrincess_Head";
@@ -432,7 +432,7 @@ namespace CalamityFandom.Content.Legacy.NPCs.TownNPCs
         }
     }
 
-    /// <summary>La Drunk Princess revient toujours une fois venue (spawnedCirrus du code d'origine).</summary>
+    /// <summary>Once she has come, the Drunk Princess always comes back (spawnedCirrus in the original code).</summary>
     public class DrunkPrincessSystem : ModSystem
     {
         public static bool Spawned;
@@ -449,8 +449,8 @@ namespace CalamityFandom.Content.Legacy.NPCs.TownNPCs
     }
 
     /// <summary>
-    /// Nombre de morts du personnage, affiché par le bouton « Death Count ».
-    /// [technique] Compteur propre au mod (celui de Calamity n'existe plus) : il commence à 0 sur un personnage existant.
+    /// The player's death count, shown by the "Death Count" button.
+    /// [technique] The mod's own counter (Calamity's no longer exists): it starts at 0 on an existing character.
     /// </summary>
     public class DrunkPrincessPlayer : ModPlayer
     {

@@ -12,10 +12,10 @@ using Terraria.ModLoader;
 
 namespace CalamityFandom.Content.Legacy.Projectiles.Typeless
 {
-    /// <summary>Boule de feu du Gehenna (BrimstoneHellfireballFriendly2) : explose en GehennaExplosion à sa mort.</summary>
+    /// <summary>Gehenna fireball (BrimstoneHellfireballFriendly2): explodes into GehennaExplosion when it dies.</summary>
     public class GehennaFireball : ModProjectile
     {
-        /// <summary>Brimstone Flames : 10 secondes (infobox de Gehenna).</summary>
+        /// <summary>Brimstone Flames: 10 seconds (Gehenna infobox).</summary>
         public const int FlamesTime = 600;
 
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -59,7 +59,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Typeless
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(ModContent.BuffType<BrimstoneFlames>(), FlamesTime);
     }
 
-    /// <summary>Explosion persistante de soufre (HellfireExplosionFriendly2), « comme l'Inferno Fork » selon le wiki.</summary>
+    /// <summary>Persistent brimstone explosion (HellfireExplosionFriendly2), "like the Inferno Fork" according to the wiki.</summary>
     public class GehennaExplosion : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";

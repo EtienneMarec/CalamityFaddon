@@ -13,7 +13,7 @@ using Terraria.ModLoader;
 
 namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
 {
-    /// <summary>Grenade lancée : explose au contact (sol ou ennemi) en 5 à 10 éclairs, onde de choc, aura si furtive.</summary>
+    /// <summary>Thrown grenade: explodes on contact (ground or enemy) into 5 to 10 bolts, shockwave, aura if stealthy.</summary>
     public class ShockGrenadeProjectile : ModProjectile
     {
         private const string ItemTexture = "CalamityFandom/Content/Legacy/Items/Weapons/Rogue/ShockGrenade";
@@ -39,7 +39,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
         public override bool OnTileCollide(Vector2 oldVelocity)
         {
             Collision.HitTiles(Projectile.position + Projectile.velocity, Projectile.velocity, Projectile.width, Projectile.height);
-            // Côté touché : les éclairs repartent dans l'autre sens
+            // Side hit: the bolts bounce back the other way
             Projectile.localAI[0] = Projectile.velocity.X != oldVelocity.X ? -System.Math.Sign(oldVelocity.X) : 0;
             Projectile.localAI[1] = Projectile.velocity.Y != oldVelocity.Y ? -System.Math.Sign(oldVelocity.Y) : 0;
             Projectile.Kill();
@@ -87,7 +87,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
         }
     }
 
-    /// <summary>Éclair de la grenade (deux apparences selon ai[0]) ; à tête chercheuse si l'attaque était furtive (ai[1]).</summary>
+    /// <summary>Grenade bolt (two looks depending on ai[0]); homing if the attack was a stealth one (ai[1]).</summary>
     public class ShockGrenadeBolt : ModProjectile
     {
         private const int FrameWidth = 12;
@@ -149,7 +149,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
         }
     }
 
-    /// <summary>Onde de choc circulaire (rayon 100) : Electrified 3 s.</summary>
+    /// <summary>Circular shockwave (radius 100): Electrified 3 s.</summary>
     public class ShockGrenadeExplosion : ModProjectile
     {
         private const float Radius = 100f;

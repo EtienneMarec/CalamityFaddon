@@ -16,15 +16,15 @@ using Terraria.DataStructures;
 using Terraria.ID;
 using Terraria.ModLoader;
 
-// Lot du 13/11 (suite) : Plague Keeper, Poison Pack, The Enforcer. Code de 2.0.1.005, valeurs des infobox et du texte
-// des pages ; recettes du wiki (WikiRecipes).
+// Batch of 13/11 (continued): Plague Keeper, Poison Pack, The Enforcer. 2.0.1.005 code, infobox values and page
+// text; recipes from the wiki (WikiRecipes).
 
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki: Plague Keeper.txt — chaque coup lance un nuage de peste qui traverse tout et sème 25 abeilles, puis ralentit
-    /// et s'efface au bout d'une seconde (dégâts -40 %) ; trois abeilles au contact ; abeilles à un tiers des dégâts ;
-    /// Plague 5 s au contact, 3 s par le nuage.
+    /// Wiki: Plague Keeper.txt — each swing throws a plague cloud that goes through everything and spreads 25 bees, then slows
+    /// down and fades after one second (damage -40%); three bees on contact; bees at a third of the damage;
+    /// Plague 5 s on contact, 3 s from the cloud.
     /// </summary>
     public class PlagueKeeper : ModItem
     {
@@ -60,9 +60,9 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
     }
 
     /// <summary>
-    /// Wiki: The Enforcer.txt — chaque coup fait apparaître des flammes d'essence près de l'ennemi, qui foncent sur les
-    /// ennemis proches (25 % des dégâts, God Slayer Inferno 5 s).
-    /// [choix] Cinq flammes (vieux code), autour de l'ennemi touché plutôt qu'au-dessus du curseur (« near the enemy »).
+    /// Wiki: The Enforcer.txt — each hit spawns essence flames near the enemy, which rush at nearby
+    /// enemies (25% of the damage, God Slayer Inferno 5 s).
+    /// [choix] Five flames (old code), around the enemy hit rather than above the cursor ("near the enemy").
     /// </summary>
     public class TheEnforcer : ModItem
     {
@@ -115,8 +115,8 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Rogue
 {
     /// <summary>
-    /// Wiki: Poison Pack.txt — boules à pointes empoisonnées (Poisoned 4 s), autant que la pile (3 au plus) ; frappe furtive :
-    /// la boule relâche des nuages de spores ; clic droit : supprime toutes les boules.
+    /// Wiki: Poison Pack.txt — poisoned spiky balls (Poisoned 4 s), as many as the stack (3 at most); stealth strike:
+    /// the ball releases spore clouds; right click: removes every ball.
     /// </summary>
     public class PoisonPack : RogueWeapon
     {
@@ -140,7 +140,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Rogue
             Item.shoot = ModContent.ProjectileType<PoisonBol>();
         }
 
-        // 8 % de critique (4 de base + 4)
+        // 8% crit (4 base + 4)
         public override void ModifyWeaponCrit(Player player, ref float crit) => crit += 4;
 
         public override bool AltFunctionUse(Player player) => true;
@@ -170,7 +170,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Rogue
 
 namespace CalamityFandom.Content.Legacy.Projectiles.Melee
 {
-    /// <summary>Nuage de peste de la Plague Keeper (texture de la Virulence de Calamity).</summary>
+    /// <summary>Plague Keeper plague cloud (texture of Calamity's Virulence).</summary>
     public class VirulentBeeWave : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/Melee/VirulentWave";
@@ -199,7 +199,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
             Projectile.idStaticNPCHitCooldown = 8;
         }
 
-        /// <summary>Abeilles du joueur (types et dégâts vanilla), au tiers des dégâts, en mêlée, sans percer.</summary>
+        /// <summary>Player bees (vanilla types and damage), at a third of the damage, melee, no piercing.</summary>
         public static void SpawnBees(Player player, IEntitySource source, Vector2 center, Vector2 velocity, int baseDamage, int count, int spread = 0)
         {
             for (int i = 0; i < count; i++)
@@ -223,7 +223,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
                 Projectile.ai[0]++;
                 if (Projectile.ai[0] > 8f)
                 {
-                    // Une abeille toutes les deux mises à jour : environ 25 (page)
+                    // One bee every two updates: about 25 (page)
                     if (Projectile.ai[0] % 2f == 0f && Projectile.owner == Main.myPlayer)
                         SpawnBees(Main.player[Projectile.owner], Projectile.GetSource_FromThis(), Projectile.Center, Projectile.velocity, Projectile.damage, 1, Projectile.width / 2);
                     float scalar = Projectile.ai[0] switch { 9f => 0.25f, 10f => 0.5f, 11f => 0.75f, _ => 1f };
@@ -242,7 +242,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
             }
             else
             {
-                // Au bout d'une seconde (60 mises à jour × 4) : ralentit, s'efface, dégâts -40 % (une fois, page)
+                // After one second (60 updates × 4): slows down, fades, damage -40% (once, page)
                 if (!faded)
                 {
                     faded = true;
@@ -271,7 +271,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
         }
     }
 
-    /// <summary>Flamme d'essence de The Enforcer : apparaît, puis fonce sur l'ennemi le plus proche (texture de Calamity).</summary>
+    /// <summary>The Enforcer's essence flame: appears, then rushes at the nearest enemy (Calamity texture).</summary>
     public class EssenceFlame2 : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/Healing/EssenceFlame";
@@ -333,7 +333,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
 
 namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
 {
-    /// <summary>Boule du Poison Pack : roule et glisse au sol (comme une boule à pointes), Poisoned 4 s ; nuages de spores en frappe furtive.</summary>
+    /// <summary>Poison Pack ball: rolls and slides on the ground (like a spiky ball), Poisoned 4 s; spore clouds on a stealth strike.</summary>
     public class PoisonBol : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Legacy/Items/Weapons/Rogue/PoisonPack";

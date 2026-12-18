@@ -17,12 +17,12 @@ using Terraria.DataStructures;
 using Terraria.ID;
 using Terraria.ModLoader;
 
-// Objets que Calamity a remplacés (LegacyName) par un objet que le wiki ne connaît pas (décision du 30/10) : notre
-// portage en Full Fandom, l'objet actuel sous le nom du wiki en Calamity++ (masquage par tools/gen_baseline.py).
+// Items that Calamity replaced (LegacyName) with an item the wiki does not know (decision of 30/10): our
+// port in Full Fandom, the current item under the wiki name in Calamity++ (hiding by tools/gen_baseline.py).
 
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Ranged
 {
-    /// <summary>Wiki: Cursed Capper.txt — pistolet : toutes les balles deviennent des balles maudites (Cursed Inferno 4 s, vanilla).</summary>
+    /// <summary>Wiki: Cursed Capper.txt — pistol: every bullet becomes a cursed bullet (Cursed Inferno 4 s, vanilla).</summary>
     public class CursedCapper : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;
@@ -54,9 +54,9 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Ranged
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Rogue
 {
     /// <summary>
-    /// Wiki: Luminous Striker.txt — javelot rogue sans gravité et qui ne traverse pas (page ; l'ancien code traversait
-    /// 4 ennemis) ; laisse des éclats d'étoile qui montent (quart des dégâts) et éclate en éclats au contact. Attaque
-    /// furtive : les éclats accompagnent le javelot au lieu de monter.
+    /// Wiki: Luminous Striker.txt — rogue javelin with no gravity that does not pierce (page; the old code pierced
+    /// 4 enemies); leaves rising star shards (a quarter of the damage) and bursts into shards on contact. Stealth
+    /// strike: the shards follow the javelin instead of rising.
     /// </summary>
     public class LuminousStriker : ModItem
     {
@@ -90,9 +90,9 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Rogue
     }
 
     /// <summary>
-    /// Wiki: The Reaper.txt — faux rogue lâchée par les Reaper Sharks (10 %) : la faux cherche les ennemis et en touche un
-    /// douze fois avant de disparaître (Crush Depth 10 s, infobox) ; attaque furtive : quatre faux. Faux de 2.0.1.005
-    /// (celle de Calamity a été refaite pour The Old Reaper).
+    /// Wiki: The Reaper.txt — rogue scythe dropped by Reaper Sharks (10%): the scythe seeks enemies and hits one
+    /// twelve times before disappearing (Crush Depth 10 s, infobox); stealth strike: four scythes. 2.0.1.005 scythe
+    /// (Calamity's was remade for The Old Reaper).
     /// </summary>
     public class TheReaper : ModItem
     {
@@ -137,9 +137,9 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Rogue
 namespace CalamityFandom.Content.Legacy.Items.Accessories
 {
     /// <summary>
-    /// Wiki: Warbanner of the Sun.txt — covering des Profaned Guardians (10 %) : dégâts de mêlée, de vrai corps à corps et
-    /// vitesse de mêlée en hausse plus on est près d'un ennemi, jusqu'à +20 % ; à partir de 30 blocs (480 px). Les deux
-    /// bonus de dégâts se cumulent (+40 % en vrai corps à corps).
+    /// Wiki: Warbanner of the Sun.txt — covering from the Profaned Guardians (10%): melee damage, true melee damage and
+    /// melee speed increase the closer you are to an enemy, up to +20%; starting from 30 blocks (480 px). The two
+    /// damage bonuses stack (+40% in true melee).
     /// </summary>
     [AutoloadEquip(EquipType.Balloon)]
     public class WarbanneroftheSun : ModItem
@@ -194,10 +194,10 @@ namespace CalamityFandom.Content.Legacy.Items.Accessories
     }
 
     /// <summary>
-    /// Wiki: Rusty Medallion.txt — covering pré-Hardmode : les armes à distance ont 20 % de chances de faire tomber du ciel
-    /// 3 gouttes d'acide (celles du Flak Toxicannon de 2022) à 30 % des dégâts de base de l'arme, adoucies au-delà de 30
-    /// (90 % moins efficaces), Irradiated 3 s. [choix] Gouttes tombant vers le curseur comme dans le code de 2022.
-    /// « can be found in Rusty Chests » : <see cref="RustyMedallionChest"/>.
+    /// Wiki: Rusty Medallion.txt — pre-Hardmode covering: ranged weapons have a 20% chance to drop from the sky
+    /// 3 acid drops (those of the 2022 Flak Toxicannon) at 30% of the weapon's base damage, softened above 30
+    /// (90% less effective), Irradiated 3 s. [choix] Drops falling toward the cursor as in the 2022 code.
+    /// "can be found in Rusty Chests": <see cref="RustyMedallionChest"/>.
     /// </summary>
     public class RustyMedallion : ModItem
     {
@@ -216,8 +216,8 @@ namespace CalamityFandom.Content.Legacy.Items.Accessories
     }
 
     /// <summary>
-    /// Wiki: Alchemical Flask.txt — covering : la page décrit un objet qui inflige la Plague au porteur, contre +2 % de
-    /// dégâts (l'ancien code infligeait la Plague aux ennemis et lâchait des Plague Seekers) ; la page fait foi.
+    /// Wiki: Alchemical Flask.txt — covering: the page describes an item that inflicts Plague on the wearer, in exchange for +2%
+    /// damage (the old code inflicted Plague on enemies and released Plague Seekers); the page is authoritative.
     /// </summary>
     public class AlchemicalFlask : ModItem
     {
@@ -239,9 +239,9 @@ namespace CalamityFandom.Content.Legacy.Items.Accessories
     }
 
     /// <summary>
-    /// Wiki: Red Bow.txt — covering pêché dans le Dungeon avant Skeletron : +10 discrétion maximale, +3 défense, aggro
-    /// -200. Recréé d'après la page (devenu le Ghost Bracelet, vanité, dans Calamity). [choix] Pêche : 1 chance sur 20
-    /// par prise dans le Dungeon, avant Skeletron.
+    /// Wiki: Red Bow.txt — covering fished in the Dungeon before Skeletron: +10 max stealth, +3 defense, aggro
+    /// -200. Recreated from the page (it became the Ghost Bracelet, vanity, in Calamity). [choix] Fishing: 1 chance in 20
+    /// per catch in the Dungeon, before Skeletron.
     /// </summary>
     public class RedBow : ModItem
     {
@@ -282,7 +282,7 @@ namespace CalamityFandom.Content.Legacy.Items.Accessories
             if (!RustyMedallion || !item.CountsAsClass<RangedDamageClass>() || rustyCooldown > 0 || !Main.rand.NextBool(5))
                 return true;
             rustyCooldown = 25;
-            // 30 % des dégâts de base, adoucis au-delà de 30
+            // 30% of the base damage, softened above 30
             float raw = item.damage * 0.3f;
             int drop = (int)(raw <= 30f ? raw : 30f + (raw - 30f) * 0.1f);
             for (int i = 0; i < 3; i++)
@@ -307,7 +307,7 @@ namespace CalamityFandom.Content.Legacy.Items.Accessories
 
 namespace CalamityFandom.Content.Legacy.Projectiles.Ranged
 {
-    /// <summary>Goutte d'acide du Flak Toxicannon de 2022 (Rusty Medallion) : cherche les ennemis, traverse les blocs 2 s, Irradiated 3 s.</summary>
+    /// <summary>Acid drop of the 2022 Flak Toxicannon (Rusty Medallion): seeks enemies, goes through blocks for 2 s, Irradiated 3 s.</summary>
     public class ToxicannonDrop : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/Environment/AcidDrop";
@@ -360,7 +360,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Ranged
 
 namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
 {
-    /// <summary>Javelot de la Luminous Striker : laisse un éclat toutes les 4 frames ; éclate en 7 éclats au contact.</summary>
+    /// <summary>Luminous Striker javelin: leaves a shard every 4 frames; bursts into 7 shards on contact.</summary>
     public class LuminousStrikerProj : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Legacy/Items/Weapons/Rogue/LuminousStriker";
@@ -424,7 +424,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
         }
     }
 
-    /// <summary>Éclat d'étoile : monte en accélérant (ou suit le javelot), cherche les ennemis après 0,5 s, un ennemi.</summary>
+    /// <summary>Star shard: rises while accelerating (or follows the javelin), seeks enemies after 0.5 s, one enemy.</summary>
     public class LuminousShard : ModProjectile
     {
         private bool rising;
@@ -465,9 +465,9 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
     }
 
     /// <summary>
-    /// Faux de The Reaper (ReaperProjectile de 2.0.1.005) : cherche un ennemi, puis le frappe à répétition en
-    /// tournoyant ; Crush Depth 10 s (infobox ; 3 s dans le code). [choix] « hit an enemy twelve times before
-    /// disappearing » : la faux disparaît à son 12e coup.
+    /// The Reaper's scythe (ReaperProjectile from 2.0.1.005): seeks an enemy, then hits it repeatedly while
+    /// spinning; Crush Depth 10 s (infobox; 3 s in the code). [choix] "hit an enemy twelve times before
+    /// disappearing": the scythe disappears on its 12th hit.
     /// </summary>
     public class LegacyReaperProjectile : ModProjectile
     {
@@ -503,7 +503,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
             Projectile.rotation += 0.07f;
             if (Projectile.localAI[0] == 0f)
             {
-                // Tête chercheuse jusqu'au premier coup (ou 60 mises à jour)
+                // Homing until the first hit (or 60 updates)
                 if (++Projectile.ai[1] >= 60f || Projectile.numHits > 0)
                 {
                     Projectile.localAI[0] = 1f;
@@ -514,7 +514,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
                     CalamityUtils.HomeInOnNPC(Projectile, true, 250f, 12f, 14f);
                 return;
             }
-            // Ensuite : s'éloigne et revient sur la cible, par à-coups
+            // Then: moves away and comes back at the target, in jerks
             if (Projectile.ai[0] == 1f)
             {
                 if (++Projectile.ai[1] > 40f)
@@ -581,9 +581,9 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
     }
 
     /// <summary>
-    /// [choix 14/12] « can be found in Rusty Chests » : Calamity a remplacé le Rusty Medallion par le Scion's Curio dans son
-    /// coffre rouillé des eaux profondes de la Sulphurous Sea ; à la création du monde, le médaillon y est remis (première
-    /// case libre), dans les deux modes. Les mondes déjà créés n'en ont pas.
+    /// [choix 14/12] "can be found in Rusty Chests": Calamity replaced the Rusty Medallion with the Scion's Curio in its
+    /// rusty chest in the deep waters of the Sulphurous Sea; at world creation, the medallion is put back there (first
+    /// free slot), in both modes. Worlds already created do not have it.
     /// </summary>
     public class RustyMedallionChest : ModSystem
     {
@@ -592,7 +592,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
             tasks.Add(new Terraria.GameContent.Generation.PassLegacy("Rusty Medallion", (progress, _) => Fill()));
         }
 
-        /// <summary>Ajoute le médaillon aux coffres rouillés qui contiennent un Scion's Curio ; renvoie leur nombre.</summary>
+        /// <summary>Adds the medallion to the rusty chests that contain a Scion's Curio; returns their count.</summary>
         public static int Fill()
         {
             if (!ModContent.TryFind("CalamityMod", "RustyChestTile", out ModTile rusty) || !ModContent.TryFind("CalamityMod", "ScionsCurio", out ModItem curio))

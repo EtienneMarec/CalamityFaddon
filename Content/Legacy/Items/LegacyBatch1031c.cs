@@ -9,15 +9,15 @@ using Terraria.DataStructures;
 using Terraria.ID;
 using Terraria.ModLoader;
 
-// Lot du 31/10 (suite) : Catastrophe Claymore → Devastation, qui débloque une recette du wiki. Les trois projectiles de
-// chaque arme ne diffèrent que par leur couleur et leur debuff : une classe de base par famille. Numéros de poussière du
-// code de 2022 (73 rouge, 56 bleu, 57 jaune).
+// Batch of 31/10 (continued): Catastrophe Claymore → Devastation, which unlocks a wiki recipe. The three projectiles of
+// each weapon differ only in their color and debuff: one base class per family. Dust numbers from the
+// 2022 code (73 red, 56 blue, 57 yellow).
 
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki: Catastrophe Claymore.txt — tire un de trois éclairs d'énergie explosifs (rouge : On Fire! 2 s, bleu :
-    /// Frostburn 1,5 s, jaune : Ichor 1 s) ; la lame a 1 chance sur 3 d'infliger les trois (3 s, 2 s, 1 s).
+    /// Wiki: Catastrophe Claymore.txt — fires one of three explosive energy bolts (red: On Fire! 2 s, blue:
+    /// Frostburn 1.5 s, yellow: Ichor 1 s); the blade has 1 chance in 3 to inflict all three (3 s, 2 s, 1 s).
     /// </summary>
     public class CatastropheClaymore : ModItem
     {
@@ -69,9 +69,9 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
     }
 
     /// <summary>
-    /// Wiki: Devastation.txt — tire une décharge galactique depuis la lame et 4 salves de trois depuis le ciel vers le
-    /// curseur (moitié des dégâts) ; elles explosent près d'un ennemi (rouge : On Fire! 3 s, bleue : Frostburn 2 s,
-    /// jaune : Ichor 1 s). La lame inflige les trois debuffs à chaque coup.
+    /// Wiki: Devastation.txt — fires a galactic discharge from the blade and 4 volleys of three from the sky toward the
+    /// cursor (half damage); they explode near an enemy (red: On Fire! 3 s, blue: Frostburn 2 s,
+    /// yellow: Ichor 1 s). The blade inflicts all three debuffs on every hit.
     /// </summary>
     public class Devastation : ModItem
     {
@@ -99,12 +99,12 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
             int red = ModContent.ProjectileType<Projectiles.Melee.GalaxyBlast>();
             int blue = ModContent.ProjectileType<Projectiles.Melee.GalaxyBlastType2>();
             int yellow = ModContent.ProjectileType<Projectiles.Melee.GalaxyBlastType3>();
-            // Depuis la lame : une décharge au hasard (la rouge plus souvent, comme dans le code de 2022)
+            // From the blade: one discharge at random (the red one more often, as in the 2022 code)
             type = Main.rand.Next(6) switch { 2 => blue, 3 => yellow, _ => red };
             Projectile.NewProjectile(source, position, velocity, type, damage, knockback, player.whoAmI, 0f, -2f);
             if (player.whoAmI != Main.myPlayer)
                 return false;
-            // Depuis le ciel : 4 salves au-dessus du joueur, vers le curseur, à moitié des dégâts
+            // From the sky: 4 volleys above the player, toward the cursor, at half damage
             Vector2 mouse = Main.MouseWorld;
             for (int i = 0; i < 4; i++)
             {
@@ -115,7 +115,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
                 if (dir.Y < 20f)
                     dir.Y = 20f;
                 dir = Vector2.Normalize(dir) * Item.shootSpeed + new Vector2(Main.rand.Next(-40, 41) * 0.02f, Main.rand.Next(-40, 41) * 0.02f);
-                // ai[1] : hauteur à partir de laquelle la décharge heurte les blocs (elle traverse le plafond)
+                // ai[1]: height from which the discharge collides with blocks (it goes through the ceiling)
                 float floor = mouse.Y;
                 Projectile.NewProjectile(source, from, dir, red, damage / 2, knockback, player.whoAmI, 0f, floor);
                 Projectile.NewProjectile(source, from, dir, blue, damage / 2, knockback, player.whoAmI, 0f, floor);
@@ -141,7 +141,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
 
 namespace CalamityFandom.Content.Legacy.Projectiles.Melee
 {
-    /// <summary>Éclair d'énergie de la Catastrophe Claymore (invisible, fait de poussière) : explose au contact.</summary>
+    /// <summary>Catastrophe Claymore energy bolt (invisible, made of dust): explodes on contact.</summary>
     public abstract class CalamityAuraBase : ModProjectile
     {
         protected abstract int DustType { get; }
@@ -171,8 +171,8 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
 
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(Debuff, DebuffTicks);
 
-        // Même éclair pour toute la famille Catastrophe (Claymore, Claycore, Clayscore, Clayspore) : classe de dégâts de
-        // l'arme qui le tire, ou du projectile dont il sort (bombe de la Claycore)
+        // Same bolt for the whole Catastrophe family (Claymore, Claycore, Clayscore, Clayspore): damage class of
+        // the weapon that fires it, or of the projectile it comes out of (Claycore bomb)
         public override void OnSpawn(IEntitySource source)
         {
             if (source is EntitySource_ItemUse use)
@@ -184,7 +184,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
         public override void OnKill(int timeLeft)
         {
             SoundEngine.PlaySound(SoundID.Item14, Projectile.position);
-            // Explosion de 40 px qui touche tout ce qui est autour
+            // 40 px explosion that hits everything around
             Projectile.position = Projectile.Center;
             Projectile.width = Projectile.height = 40;
             Projectile.Center = Projectile.position;
@@ -225,8 +225,8 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
     }
 
     /// <summary>
-    /// Décharge galactique de la Devastation (invisible, poussière) : file vers sa cible et explose (140 px) quand un ennemi
-    /// est à moins de 60 px ; ai[1] = hauteur sous laquelle elle heurte les blocs (-2 : tirée de la lame).
+    /// Devastation galactic discharge (invisible, dust): flies toward its target and explodes (140 px) when an enemy
+    /// is within 60 px; ai[1] = height below which it collides with blocks (-2: fired from the blade).
     /// </summary>
     public abstract class GalaxyBlastBase : ModProjectile
     {
@@ -248,12 +248,12 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
             Projectile.extraUpdates = 5;
             Projectile.tileCollide = false;
             Projectile.DamageType = DamageClass.Melee;
-            // L'explosion touche chaque ennemi une seule fois
+            // The explosion hits each enemy only once
             Projectile.usesLocalNPCImmunity = true;
             Projectile.localNPCHitCooldown = -1;
         }
 
-        /// <summary>Déclenche l'explosion (140 px, 3 images).</summary>
+        /// <summary>Triggers the explosion (140 px, 3 frames).</summary>
         private void Explode()
         {
             Projectile.localAI[1] = 0f;
@@ -269,8 +269,8 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
             dust.noGravity = true;
             if (Exploding)
             {
-                // Compteur à part : l'IA de flèche vanilla plafonne ai[0] à 15, l'explosion ne finissait jamais (retour du
-                // 30/11 : décharges immobiles qui blessaient jusqu'à la fin de leur durée)
+                // Separate counter: the vanilla arrow AI caps ai[0] at 15, the explosion never ended (feedback of
+                // 30/11: motionless discharges that hurt until the end of their lifetime)
                 Projectile.localAI[1]++;
                 Projectile.velocity = Vector2.Zero;
                 Projectile.tileCollide = false;
@@ -309,7 +309,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone)
         {
             target.AddBuff(Debuff, DebuffTicks);
-            // Un contact direct (mannequin, ennemi qu'on ne peut pas cibler) déclenche aussi l'explosion
+            // A direct contact (target dummy, enemy that cannot be targeted) also triggers the explosion
             if (!Exploding)
             {
                 Projectile.penetrate = -1;

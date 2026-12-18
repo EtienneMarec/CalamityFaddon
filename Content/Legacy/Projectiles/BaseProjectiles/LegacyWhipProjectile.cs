@@ -12,8 +12,8 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Projectiles.BaseProjectiles
 {
     /// <summary>
-    /// Fléau façon Solar Eruption de 2.0.1.005 (BaseWhipProjectile, remplacé depuis par une base de fouets d'invocateur) :
-    /// sert aux fléaux portés (Crescent Moon...). Textures : poignée, deux types de maillons et bout dans une seule image.
+    /// Solar Eruption-style flail from 2.0.1.005 (BaseWhipProjectile, since replaced by a base for summoner whips):
+    /// used by held flails (Crescent Moon...). Textures: handle, two kinds of links and tip in a single image.
     /// </summary>
     public abstract class LegacyWhipProjectile : ModProjectile
     {

@@ -14,12 +14,12 @@ using Terraria.ModLoader;
 
 namespace CalamityFandom.Content.Legacy.Projectiles.Melee
 {
-    // Projectiles de 2.0.1.005 des armes de mêlée que Calamity a refaites depuis (lots du 06/12, 168 et suivants ; Full Fandom,
+    // 2.0.1.005 projectiles of the melee weapons Calamity has remade since (batches of 06/12, 168 and later; Full Fandom,
     // Common/Legacy/FullFandomRefontesMelee.cs).
 
     /// <summary>
-    /// Trident de l'Abyss Blade (DepthOrb de 2.0.1.005, retiré) : rayon court (1/2 s), un ennemi, Crush Depth 2 s ; explose
-    /// au bout de sa course ou sur un bloc (zone de 64 px, demi-dégâts). Ancien sprite (« Depth Trident » sur la page).
+    /// Abyss Blade trident (DepthOrb from 2.0.1.005, removed): short beam (1/2 s), one enemy, Crush Depth 2 s; explodes
+    /// at the end of its path or on a block (64 px area, half damage). Old sprite ("Depth Trident" on the page).
     /// </summary>
     public class LegacyDepthOrb : ModProjectile
     {
@@ -81,8 +81,8 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
     }
 
     /// <summary>
-    /// Marteaux-boomerangs de 2.0.1.005 (FallenPaladinsHammerProj, GalaxySmasherHammer ; refaits) : tournent, traversent les
-    /// blocs et les ennemis, reviennent au joueur après un temps fixe (accélération 3,2, disparaissent à plus de 3000 px).
+    /// Boomerang hammers from 2.0.1.005 (FallenPaladinsHammerProj, GalaxySmasherHammer; remade): spin, go through
+    /// blocks and enemies, come back to the player after a fixed time (acceleration 3.2, disappear beyond 3000 px).
     /// </summary>
     public abstract class LegacyReturningHammer : ModProjectile
     {
@@ -139,8 +139,8 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
     }
 
     /// <summary>
-    /// Fallen Paladin's Hammer (FallenPaladinsHammerProj de 2.0.1.005) : revient après 30 mises à jour ; Brimstone Flames 4 s
-    /// et petite explosion (FuckYou de Calamity, mêmes dégâts, On Fire! 3 s comme en 2.0.1.005) à chaque coup. Sprite de l'arme.
+    /// Fallen Paladin's Hammer (FallenPaladinsHammerProj from 2.0.1.005): comes back after 30 updates; Brimstone Flames 4 s
+    /// and small explosion (Calamity's FuckYou, same damage, On Fire! 3 s as in 2.0.1.005) on each hit. Weapon sprite.
     /// </summary>
     public class LegacyFallenPaladinsHammer : LegacyReturningHammer
     {
@@ -200,10 +200,10 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
     }
 
     /// <summary>
-    /// Galaxy Smasher (GalaxySmasherHammer de 2.0.1.005) : très rapide (3 mises à jour de plus), revient après 26 ; à chaque
-    /// coup, God Slayer Inferno 8 s (page ; 4 s dans le code), explosion de poussière violette et 5 lasers Nebula (page ; 3
-    /// dans le code) à 20 % des dégâts qui convergent sur la cible (On Fire! 3 s, Frostburn 1,5 s comme en 2.0.1.005). Ancien
-    /// sprite de l'arme.
+    /// Galaxy Smasher (GalaxySmasherHammer from 2.0.1.005): very fast (3 extra updates), comes back after 26; on each
+    /// hit, God Slayer Inferno 8 s (page; 4 s in the code), purple dust explosion and 5 Nebula lasers (page; 3
+    /// in the code) at 20% damage that converge on the target (On Fire! 3 s, Frostburn 1.5 s as in 2.0.1.005). Old
+    /// weapon sprite.
     /// </summary>
     public class LegacyGalaxySmasher : LegacyReturningHammer
     {
@@ -298,8 +298,8 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
     }
 
     /// <summary>
-    /// Débuffs de 2.0.1.005 ajoutés aux projectiles de Calamity réutilisés qui ne les infligent plus (explosion FuckYou,
-    /// lasers NebulaShot), seulement quand nos armes de 2.0.1.005 les lancent.
+    /// 2.0.1.005 debuffs added to the reused Calamity projectiles that no longer inflict them (FuckYou explosion,
+    /// NebulaShot lasers), only when our 2.0.1.005 weapons fire them.
     /// </summary>
     public class LegacyHitDebuffs : GlobalProjectile
     {
@@ -333,8 +333,8 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
     }
 
     /// <summary>
-    /// Pilier d'épines de la Feralthorn Claymore (ThornBase de 2.0.1.005, refait) : épine qui pousse segment par segment (IA
-    /// du Vilethorn), 6 segments puis une pointe (<see cref="LegacyThornTip"/>), un ennemi. Sprites de Calamity (inchangés).
+    /// Feralthorn Claymore thorn pillar (ThornBase from 2.0.1.005, remade): thorn that grows segment by segment (Vilethorn
+    /// AI), 6 segments then a tip (<see cref="LegacyThornTip"/>), one enemy. Calamity's sprites (unchanged).
     /// </summary>
     public class LegacyThornBase : ModProjectile
     {
@@ -390,7 +390,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
         }
     }
 
-    /// <summary>Pointe du pilier d'épines (ThornTip de 2.0.1.005, retirée ; IA du VilethornTip). Sprite de Calamity.</summary>
+    /// <summary>Tip of the thorn pillar (ThornTip from 2.0.1.005, removed; VilethornTip AI). Calamity's sprite.</summary>
     public class LegacyThornTip : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/Melee/ThornTip";
@@ -411,8 +411,8 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
     }
 
     /// <summary>
-    /// Dent de la Greentide (GreenWater de 2.0.1.005, refaite) : tombe du ciel vers le curseur, traverse les blocs, un
-    /// ennemi ; Poisoned et Venom 5 s (page ; 3 s et 1,5 s dans le code). Sprite de Calamity (inchangé).
+    /// Greentide tooth (GreenWater from 2.0.1.005, remade): falls from the sky toward the cursor, goes through blocks, one
+    /// enemy; Poisoned and Venom 5 s (page; 3 s and 1.5 s in the code). Calamity's sprite (unchanged).
     /// </summary>
     public class LegacyGreenWater : ModProjectile
     {
@@ -485,9 +485,9 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
     }
 
     /// <summary>
-    /// Éclat du Mirror Blade (MirrorBlast de 2.0.1.005, refait depuis en éclats-boucliers) : part à 9, accélère jusqu'à 18 et,
-    /// entre la 1/2 s et la 2 s, s'incurve vers le joueur (« se déplace selon les mouvements du joueur », page) ; un ennemi,
-    /// 5 s. Ancien sprite.
+    /// Mirror Blade shard (MirrorBlast from 2.0.1.005, since remade into shield shards): starts at 9, speeds up to 18 and,
+    /// between 1/2 s and 2 s, curves toward the player ("moves according to the player's movements", page); one enemy,
+    /// 5 s. Old sprite.
     /// </summary>
     public class LegacyMirrorBlast : ModProjectile
     {
@@ -510,7 +510,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
 
         public override void AI()
         {
-            // 2.0.1.005 : vers le joueur le plus proche ; ici le propriétaire (identique en solo, docs/decisions.md)
+            // 2.0.1.005: toward the nearest player; here the owner (same in single player, docs/decisions.md)
             Player owner = Main.player[Projectile.owner];
             Projectile.ai[1] += 1f;
             if (Projectile.ai[1] < 110f && Projectile.ai[1] > 30f && owner.active && !owner.dead)
@@ -535,9 +535,9 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
     }
 
     /// <summary>
-    /// Faux démoniaque des Forbidden et True Forbidden Oathblade (ForbiddenOathbladeProjectile de 2.0.1.005, retiré ; son
-    /// sprite est resté dans Calamity) : IA de la Demon Scythe, bloquée par les blocs, 3 ennemis (perce « deux cibles » de
-    /// plus, page), On Fire! 3 s et Shadowflame 1,5 s.
+    /// Demonic scythe of the Forbidden and True Forbidden Oathblade (ForbiddenOathbladeProjectile from 2.0.1.005, removed; its
+    /// sprite stayed in Calamity): Demon Scythe AI, stopped by blocks, 3 enemies (pierces "two more targets",
+    /// page), On Fire! 3 s and Shadowflame 1.5 s.
     /// </summary>
     public class LegacyForbiddenScythe : ModProjectile
     {
@@ -585,8 +585,8 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
     }
 
     /// <summary>
-    /// Faux du Devil's Devastation (« Devil's Scythe » sur la page ; Oathblade de 2.0.1.005, retiré) : comme la faux des
-    /// Oathblades, mais plus grande et un seul ennemi. Ancien sprite.
+    /// Devil's Devastation scythe ("Devil's Scythe" on the page; Oathblade from 2.0.1.005, removed): like the scythe of the
+    /// Oathblades, but bigger and a single enemy. Old sprite.
     /// </summary>
     public class LegacyOathblade : LegacyForbiddenScythe
     {
@@ -603,8 +603,8 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
     }
 
     /// <summary>
-    /// Fourche du Devil's Devastation (« Devil's Pitchfork » sur la page ; DemonBlast de 2.0.1.005, retiré) : très rapide (5
-    /// mises à jour par image), traverse les blocs, un ennemi, Shadowflame 1,5 s et On Fire! 3 s. Ancien sprite.
+    /// Devil's Devastation pitchfork ("Devil's Pitchfork" on the page; DemonBlast from 2.0.1.005, removed): very fast (5
+    /// updates per frame), goes through blocks, one enemy, Shadowflame 1.5 s and On Fire! 3 s. Old sprite.
     /// </summary>
     public class LegacyDemonBlast : ModProjectile
     {
@@ -681,8 +681,8 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
     }
 
     /// <summary>
-    /// Lance du Gilded Proboscis (GildedProboscisProj de 2.0.1.005 ; c'est aujourd'hui l'épée tenue) : lance classique qui
-    /// rend 1 PV à chaque coup (pas sur les ennemis qui ne soignent pas, ni sous Moon Bite). Sprite resté dans Calamity.
+    /// Gilded Proboscis spear (GildedProboscisProj from 2.0.1.005; today it is the held sword): standard spear that
+    /// gives back 1 HP on each hit (not on enemies that do not heal, nor under Moon Bite). Sprite stayed in Calamity.
     /// </summary>
     public class LegacyGildedProboscis : CalamityMod.Projectiles.BaseProjectiles.BaseSpearProjectile
     {
@@ -723,8 +723,8 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
     }
 
     /// <summary>
-    /// Lance de l'Insidious Impaler (InsidiousImpalerProj de 2.0.1.005, retiré) : lance classique qui lance un harpon (50 %
-    /// des dégâts) juste avant de revenir ; Sulphuric Poisoning et Venom 6 s (page). Ancien sprite.
+    /// Insidious Impaler spear (InsidiousImpalerProj from 2.0.1.005, removed): standard spear that throws a harpoon (50%
+    /// damage) just before coming back; Sulphuric Poisoning and Venom 6 s (page). Old sprite.
     /// </summary>
     public class LegacyInsidiousImpaler : CalamityMod.Projectiles.BaseProjectiles.BaseSpearProjectile
     {
@@ -761,9 +761,9 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
     }
 
     /// <summary>
-    /// Harpon de l'Insidious Impaler (InsidiousHarpoon de 2.0.1.005, refait depuis en nuages toxiques) : se plante dans un
-    /// ennemi (8 coups) ou un bloc (5 s), puis explose (zone de 50 px) ; Sulphuric Poisoning et Venom 6 s (page). Sprite
-    /// resté dans Calamity.
+    /// Insidious Impaler harpoon (InsidiousHarpoon from 2.0.1.005, since remade into toxic clouds): sticks into an
+    /// enemy (8 hits) or a block (5 s), then explodes (50 px area); Sulphuric Poisoning and Venom 6 s (page). Sprite
+    /// stayed in Calamity.
     /// </summary>
     public class LegacyInsidiousHarpoon : ModProjectile
     {
@@ -857,9 +857,9 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
     }
 
     /// <summary>
-    /// Yoyo du Lacerator (LaceratorYoyo de 2.0.1.005 ; la scie de sang et les orbes de soin sont venues après) : durée
-    /// infinie, portée 35 cases, vitesse 18, sans projectile ; chaque coup avance le compteur de régénération naturelle du
-    /// joueur (+2, remis à zéro quand on est touché : « +2 life regeneration », page). Sprite resté dans Calamity.
+    /// Lacerator yoyo (LaceratorYoyo from 2.0.1.005; the blood saw and the healing orbs came later): infinite
+    /// duration, 35-tile range, speed 18, no projectile; each hit advances the player's natural regeneration
+    /// counter (+2, reset when hit: "+2 life regeneration", page). Sprite stayed in Calamity.
     /// </summary>
     public class LegacyLaceratorYoyo : ModProjectile
     {
@@ -909,8 +909,8 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
     }
 
     /// <summary>
-    /// Projectiles des Greatswords of Judgement et of Blah (2.0.1.005 : JudgementProj, JudgementBlah, WhiteOrb(Blah),
-    /// WhiteBoltAura(Blah), Whiterain(Blah), retirés). Version blanche (Judgement) ou arc-en-ciel (Blah).
+    /// Projectiles of the Greatswords of Judgement and of Blah (2.0.1.005: JudgementProj, JudgementBlah, WhiteOrb(Blah),
+    /// WhiteBoltAura(Blah), Whiterain(Blah), removed). White version (Judgement) or rainbow version (Blah).
     /// </summary>
     public static class LegacyJudgement
     {
@@ -936,7 +936,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
             }
         }
 
-        /// <summary>Toutes les 5 images, deux orbes de part et d'autre du projectile (perpendiculaires à sa course).</summary>
+        /// <summary>Every 5 frames, two orbs on either side of the projectile (perpendicular to its path).</summary>
         public static void SideOrbs(Projectile projectile, ref int timer, int orbType, float speed)
         {
             if (--timer > 0)
@@ -951,7 +951,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
         }
     }
 
-    /// <summary>Greatsword of Judgement : petite orbe invisible (traînée blanche), perce tout, 1 s, cherche un ennemi à 200 px.</summary>
+    /// <summary>Greatsword of Judgement: small invisible orb (white trail), pierces everything, 1 s, seeks an enemy within 200 px.</summary>
     public class LegacyJudgementOrb : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -969,7 +969,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
 
         public override void AI()
         {
-            // 2.0.1.005 : vitesse 5 x 0,1 pour les orbes latérales
+            // 2.0.1.005: speed 5 x 0.1 for the side orbs
             LegacyJudgement.SideOrbs(Projectile, ref orbTimer, ModContent.ProjectileType<LegacyWhiteOrb>(), 0.5f);
             Lighting.AddLight(Projectile.Center, 0.5f, 0.5f, 0.5f);
             LegacyJudgement.TrailDust(Projectile, false);
@@ -984,7 +984,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
         }
     }
 
-    /// <summary>Greatsword of Blah : épée arc-en-ciel (Blah Beam), un ennemi, 2 s (4 mises à jour), cherche un ennemi à 200 px.</summary>
+    /// <summary>Greatsword of Blah: rainbow sword (Blah Beam), one enemy, 2 s (4 updates), seeks an enemy within 200 px.</summary>
     public class LegacyJudgementBlah : ModProjectile
     {
         private int orbTimer = 5;
@@ -1014,7 +1014,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
                 Projectile.ai[1] = 1f;
                 SoundEngine.PlaySound(SoundID.Item60, Projectile.position);
             }
-            // Pulsation (taille et transparence)
+            // Pulsing (size and transparency)
             if (Projectile.localAI[0] == 0f)
             {
                 Projectile.scale -= 0.02f;
@@ -1072,7 +1072,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
         }
     }
 
-    /// <summary>Orbe latérale : invisible (traînée), un ennemi, 1 s.</summary>
+    /// <summary>Side orb: invisible (trail), one enemy, 1 s.</summary>
     public class LegacyWhiteOrb : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -1102,8 +1102,8 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
     }
 
     /// <summary>
-    /// Nuage invisible (100 px de large) à 100 px au-dessus de l'endroit où l'orbe a disparu : fait tomber une goutte toutes
-    /// les 13 images pendant 10 s (Blah : 20 s). Un seul par joueur : le plus ancien s'efface quand un autre apparaît.
+    /// Invisible cloud (100 px wide) 100 px above the spot where the orb disappeared: drops a raindrop every
+    /// 13 frames for 10 s (Blah: 20 s). Only one per player: the oldest fades away when another appears.
     /// </summary>
     public class LegacyWhiteBoltAura : ModProjectile
     {
@@ -1140,7 +1140,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
                         Rainbow ? ModContent.ProjectileType<LegacyWhiterainBlah>() : ModContent.ProjectileType<LegacyWhiterain>(), Projectile.damage, 0f, Projectile.owner);
                 }
             }
-            // Un seul nuage par joueur : le plus ancien passe en fin de vie
+            // Only one cloud per player: the oldest reaches the end of its life
             if (++Projectile.localAI[0] >= 10f)
             {
                 Projectile.localAI[0] = 0f;
@@ -1172,7 +1172,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
         protected override bool Rainbow => true;
     }
 
-    /// <summary>Goutte de pluie : invisible (traînée), traverse les blocs, 2 ennemis, 2 s (Blah : 3 s), cherche un ennemi à 200 px.</summary>
+    /// <summary>Raindrop: invisible (trail), goes through blocks, 2 enemies, 2 s (Blah: 3 s), seeks an enemy within 200 px.</summary>
     public class LegacyWhiterain : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -1209,9 +1209,9 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
     }
 
     /// <summary>
-    /// Fléau de la Crescent Moon (CrescentMoonFlail de 2.0.1.005, refait depuis) : fouet façon Solar Eruption qui traverse les
-    /// blocs, Nightwither 4 s ; toutes les 6 images, laisse une lune à 40 % des dégâts (page ; 18 % dans le code). Sprite resté
-    /// dans Calamity.
+    /// Crescent Moon flail (CrescentMoonFlail from 2.0.1.005, since remade): Solar Eruption-style whip that goes through
+    /// blocks, Nightwither 4 s; every 6 frames, leaves a moon at 40% damage (page; 18% in the code). Sprite stayed
+    /// in Calamity.
     /// </summary>
     public class LegacyCrescentMoonFlail : BaseProjectiles.LegacyWhipProjectile
     {
@@ -1268,8 +1268,8 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
     }
 
     /// <summary>
-    /// Lune de la Crescent Moon (CrescentMoonProj de 2.0.1.005) : IA de la Death Sickle, traverse les blocs, 5 ennemis, 3 s,
-    /// cherche un ennemi à 375 px ; Nightwither 3 s. Sprite resté dans Calamity.
+    /// Crescent Moon moon (CrescentMoonProj from 2.0.1.005): Death Sickle AI, goes through blocks, 5 enemies, 3 s,
+    /// seeks an enemy within 375 px; Nightwither 3 s. Sprite stayed in Calamity.
     /// </summary>
     public class LegacyCrescentMoonProj : ModProjectile
     {
@@ -1320,9 +1320,9 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
     }
 
     /// <summary>
-    /// Lames tournoyantes de l'Excelsus (ExcelsusMain / Blue / Pink de 2.0.1.005, retirées) : accélèrent jusqu'à une vitesse
-    /// propre à chaque couleur, 3 ennemis ; au premier coup ou sur un bloc, ralentissent et s'effacent (85 images). Anciens
-    /// sprites et halos.
+    /// Excelsus spinning blades (ExcelsusMain / Blue / Pink from 2.0.1.005, removed): speed up to a speed
+    /// specific to each color, 3 enemies; on the first hit or on a block, slow down and fade away (85 frames). Old
+    /// sprites and glows.
     /// </summary>
     public abstract class LegacyExcelsusBlade : ModProjectile
     {
@@ -1395,7 +1395,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
         }
     }
 
-    /// <summary>Lame principale : vitesse 20, On Fire! 3 s et Frostburn 1,5 s.</summary>
+    /// <summary>Main blade: speed 20, On Fire! 3 s and Frostburn 1.5 s.</summary>
     public class LegacyExcelsusMain : LegacyExcelsusBlade
     {
         protected override float MaxSpeed => 20f;
@@ -1407,7 +1407,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
         }
     }
 
-    /// <summary>Lame bleue : vitesse 16, Frostburn 3 s.</summary>
+    /// <summary>Blue blade: speed 16, Frostburn 3 s.</summary>
     public class LegacyExcelsusBlue : LegacyExcelsusBlade
     {
         protected override float MaxSpeed => 16f;
@@ -1415,7 +1415,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
         protected override void Debuffs(NPC target) => target.AddBuff(BuffID.Frostburn, 180);
     }
 
-    /// <summary>Lame rose : vitesse 24, On Fire! 4 s.</summary>
+    /// <summary>Pink blade: speed 24, On Fire! 4 s.</summary>
     public class LegacyExcelsusPink : LegacyExcelsusBlade
     {
         protected override float MaxSpeed => 24f;
@@ -1424,8 +1424,8 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
     }
 
     /// <summary>
-    /// Fontaine de lasers de l'Excelsus (LaserFountain de 2.0.1.005) : invisible, 1 s ; toutes les 12 images, un laser Nebula
-    /// (350 dégâts de base modifiés par les bonus de mêlée, trajectoire en flèche) jaillit vers le haut, cinq en tout.
+    /// Excelsus laser fountain (LaserFountain from 2.0.1.005): invisible, 1 s; every 12 frames, a Nebula laser
+    /// (350 base damage modified by melee bonuses, arrow trajectory) shoots upward, five in total.
     /// </summary>
     public class LegacyLaserFountain : ModProjectile
     {
@@ -1461,9 +1461,9 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
     }
 
     /// <summary>
-    /// Trident du Neptune's Bounty (NeptuneOrb de 2.0.1.005, retiré ; sprite du trident de l'Abyss Blade) : perce tout, 5 s ;
-    /// toutes les 20 images, lâche vers le bas un petit trident à 50 % des dégâts ; explose sur un bloc (64 px, mêmes
-    /// dégâts). Crush Depth 3 s.
+    /// Neptune's Bounty trident (NeptuneOrb from 2.0.1.005, removed; sprite of the Abyss Blade trident): pierces everything, 5 s;
+    /// every 20 frames, drops a small trident downward at 50% damage; explodes on a block (64 px, same
+    /// damage). Crush Depth 3 s.
     /// </summary>
     public class LegacyNeptuneOrb : ModProjectile
     {
@@ -1507,7 +1507,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
 
         public override Color? GetAlpha(Color lightColor) => new Color(50, 50, 255, Projectile.alpha);
 
-        /// <summary>Explosion d'eau (64 px, mêmes dégâts) des tridents du Neptune's Bounty.</summary>
+        /// <summary>Water explosion (64 px, same damage) of the Neptune's Bounty tridents.</summary>
         public static void WaterBurst(Projectile projectile)
         {
             SoundEngine.PlaySound(SoundID.Item10, projectile.position);
@@ -1536,8 +1536,8 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
     }
 
     /// <summary>
-    /// Petit trident du Neptune's Bounty (DepthOrb2 de 2.0.1.005) : un ennemi, 1 s (2 mises à jour), cherche un ennemi à
-    /// 200 px, explose (64 px, mêmes dégâts) ; Crush Depth 3 s.
+    /// Small Neptune's Bounty trident (DepthOrb2 from 2.0.1.005): one enemy, 1 s (2 updates), seeks an enemy within
+    /// 200 px, explodes (64 px, same damage); Crush Depth 3 s.
     /// </summary>
     public class LegacyDepthOrb2 : LegacyNeptuneOrb
     {
@@ -1560,8 +1560,8 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
     }
 
     /// <summary>
-    /// Yoyo de l'Oblivion (OblivionYoyo de 2.0.1.005, refait depuis) : durée infinie, portée 25 cases, vitesse 16,5 ; tire des
-    /// lasers de soufre (50 %) sur les ennemis à 300 px ; Brimstone Flames 4 s. Sprite resté dans Calamity.
+    /// Oblivion yoyo (OblivionYoyo from 2.0.1.005, since remade): infinite duration, 25-tile range, speed 16.5; fires
+    /// brimstone lasers (50%) at enemies within 300 px; Brimstone Flames 4 s. Sprite stayed in Calamity.
     /// </summary>
     public class LegacyOblivionYoyo : ModProjectile
     {
@@ -1606,8 +1606,8 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
     }
 
     /// <summary>
-    /// Laser de soufre de l'Oblivion (BrimstoneLaserFriendly de 2.0.1.005, retiré) : IA du Death Laser, accélère, un ennemi ;
-    /// Brimstone Flames 1 s. Ancien sprite.
+    /// Oblivion brimstone laser (BrimstoneLaserFriendly from 2.0.1.005, removed): Death Laser AI, speeds up, one enemy;
+    /// Brimstone Flames 1 s. Old sprite.
     /// </summary>
     public class LegacyBrimstoneLaserFriendly : ModProjectile
     {
@@ -1653,8 +1653,8 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
     }
 
     /// <summary>
-    /// Yoyo de la Pandemic (PandemicYoyo de 2.0.1.005, refait depuis) : durée infinie, portée 28 cases, vitesse 16,5 ; lance
-    /// des Plague Seekers de Calamity (75 %) sur les ennemis à 300 px ; Plague 4 s. Sprite resté dans Calamity.
+    /// Pandemic yoyo (PandemicYoyo from 2.0.1.005, since remade): infinite duration, 28-tile range, speed 16.5; launches
+    /// Calamity's Plague Seekers (75%) at enemies within 300 px; Plague 4 s. Sprite stayed in Calamity.
     /// </summary>
     public class LegacyPandemicYoyo : ModProjectile
     {
@@ -1690,9 +1690,9 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
     }
 
     /// <summary>
-    /// Yoyo de The Obliterator (ObliteratorYoyo de 2.0.1.005, refait depuis) : durée infinie, portée 40 cases, vitesse 13 ;
-    /// toutes les 5 images, un laser Nebula (50 %) part d'un de ses quatre coins vers un ennemi à 300 px (les boss sont
-    /// visés de préférence) ; On Fire! 3 s et Frostburn 1,5 s. Sprite et halo restés dans Calamity.
+    /// The Obliterator yoyo (ObliteratorYoyo from 2.0.1.005, since remade): infinite duration, 40-tile range, speed 13;
+    /// every 5 frames, a Nebula laser (50%) leaves one of its four corners toward an enemy within 300 px (bosses are
+    /// targeted first); On Fire! 3 s and Frostburn 1.5 s. Sprite and glow stayed in Calamity.
     /// </summary>
     public class LegacyObliteratorYoyo : ModProjectile
     {
@@ -1727,7 +1727,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
         {
             if ((Projectile.position - Main.player[Projectile.owner].position).Length() > 3200f)
                 Projectile.Kill();
-            // Une seule fois par image malgré les mises à jour supplémentaires
+            // Only once per frame despite the extra updates
             extraUpdateCounter = (extraUpdateCounter + 1) % UpdatesPerFrame;
             if (extraUpdateCounter != UpdatesPerFrame - 1)
                 return;
@@ -1779,9 +1779,9 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
     }
 
     /// <summary>
-    /// Fléau Tumbleweed (TumbleweedFlail de 2.0.1.005, refait depuis en masse) : fléau classique qui revient au-delà de 400 px
-    /// ou contre un bloc ; au premier ennemi touché, la chaîne casse et lâche un buisson qui roule (mêmes dégâts). Ancien
-    /// sprite, chaîne restée dans Calamity.
+    /// Tumbleweed flail (TumbleweedFlail from 2.0.1.005, since remade into a mace): standard flail that comes back beyond 400 px
+    /// or against a block; on the first enemy hit, the chain breaks and drops a rolling bush (same damage). Old
+    /// sprite, chain stayed in Calamity.
     /// </summary>
     public class LegacyTumbleweedFlail : ModProjectile
     {
@@ -1898,8 +1898,8 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
     }
 
     /// <summary>
-    /// Buisson qui roule du Tumbleweed (TumbleweedRolling de 2.0.1.005, refait depuis) : file en ligne droite en tournant,
-    /// 8 ennemis, 5 s. Ancien sprite du fléau.
+    /// Tumbleweed rolling bush (TumbleweedRolling from 2.0.1.005, since remade): travels in a straight line while spinning,
+    /// 8 enemies, 5 s. Old flail sprite.
     /// </summary>
     public class LegacyTumbleweedRolling : ModProjectile
     {
@@ -1923,9 +1923,9 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
     }
 
     /// <summary>
-    /// Lames des Tyrant's Ultiswords (BlazingPhantomBlade, HyperBlade, SunlightBlade de 2.0.1.005) : faux de la Death Sickle
-    /// (ralentissent puis s'arrêtent), traversent les blocs, 5 coups. Les pages : pas de poursuite d'un ennemi derrière un mur
-    /// ni depuis un mur (le vieux code poursuivait à travers les blocs).
+    /// Tyrant's Ultiswords blades (BlazingPhantomBlade, HyperBlade, SunlightBlade from 2.0.1.005): Death Sickle scythes
+    /// (slow down, then stop), go through blocks, 5 hits. The pages: no chasing an enemy behind a wall
+    /// nor from inside a wall (the old code chased through blocks).
     /// </summary>
     public abstract class LegacyTyrantBlade : ModProjectile
     {
@@ -1970,8 +1970,8 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
     }
 
     /// <summary>
-    /// Blazing Phantom Blade (rouge) : poursuite légère, On Fire! (ai[0] = 1 : tirée par la True Tyrant's Ultisword, 3 s
-    /// d'après sa page ; 2 s pour la Tyrant Yharim's Ultisword d'après la sienne ; 3 s dans le vieux code).
+    /// Blazing Phantom Blade (red): light homing, On Fire! (ai[0] = 1: fired by the True Tyrant's Ultisword, 3 s
+    /// according to its page; 2 s for the Tyrant Yharim's Ultisword according to its own; 3 s in the old code).
     /// </summary>
     public class LegacyBlazingPhantomBlade : LegacyTyrantBlade
     {
@@ -1990,7 +1990,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
         }
     }
 
-    /// <summary>Hyper Blade (verte) : poursuite forte, recharge de 4 par ennemi, Cursed Inferno 2 s.</summary>
+    /// <summary>Hyper Blade (green): strong homing, cooldown of 4 per enemy, Cursed Inferno 2 s.</summary>
     public class LegacyHyperBlade : LegacyTyrantBlade
     {
         protected override int Lifetime => 300;
@@ -2012,7 +2012,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(BuffID.CursedInferno, 120);
     }
 
-    /// <summary>Sunlight Blade (jaune) : pas de poursuite, recharge de 3 par ennemi, Holy Flames 3 s.</summary>
+    /// <summary>Sunlight Blade (yellow): no homing, cooldown of 3 per enemy, Holy Flames 3 s.</summary>
     public class LegacySunlightBlade : LegacyTyrantBlade
     {
         protected override int Lifetime => 180;

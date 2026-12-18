@@ -17,14 +17,14 @@ using Terraria.Localization;
 using Terraria.ModLoader;
 using Terraria.ObjectData;
 
-// Lot du 01/12 (14) : portages (tools/legacy_extract.py) : Frigid Bar (2021-03), Frostspark Bullet (2021-12), Reaver Helmet et
-// Reaver Mask (2020-12) ; valeurs du wiki, recettes du wiki.
+// Batch of 01/12 (14): ports (tools/legacy_extract.py): Frigid Bar (2021-03), Frostspark Bullet (2021-12), Reaver Helmet and
+// Reaver Mask (2020-12); wiki values, wiki recipes.
 
 namespace CalamityFandom.Content.Legacy.Items.Materials
 {
     /// <summary>
-    /// Wiki: Frigid Bar.txt — barre de Hardmode (« Cold to the touch ») lâchée par Cryogen (15-25 / 20-40, WikiLoot) ; se pose.
-    /// Code de 2021-03 (CryoBar), valeurs du wiki ; vendue par The General.
+    /// Wiki: Frigid Bar.txt — Hardmode bar ("Cold to the touch") dropped by Cryogen (15-25 / 20-40, WikiLoot); can be placed.
+    /// 2021-03 code (CryoBar), wiki values; sold by The General.
     /// </summary>
     public class FrigidBar : ModItem
     {
@@ -65,9 +65,9 @@ namespace CalamityFandom.Content.Legacy.Tiles
 namespace CalamityFandom.Content.Legacy.Items.Ammo
 {
     /// <summary>
-    /// Wiki: Frostspark Bullet.txt — balle qui gèle (Glacial State) et explose en électricité (un tiers des dégâts autour) ;
-    /// On Fire! et Frostburn ; les ennemis insensibles au gel prennent plus de dégâts. Durées de l'infobox (Glacial State 4 s,
-    /// On Fire! 8 s ; Frostburn 4 s comme le code de 2021-12). [choix] Insensibles au gel (boss compris) : +25 %.
+    /// Wiki: Frostspark Bullet.txt — bullet that freezes (Glacial State) and explodes into electricity (a third of the damage around);
+    /// On Fire! and Frostburn; enemies immune to freezing take more damage. Infobox durations (Glacial State 4 s,
+    /// On Fire! 8 s; Frostburn 4 s like the 2021-12 code). [choix] Immune to freezing (bosses included): +25%.
     /// </summary>
     public class FrostsparkBullet : ModItem
     {
@@ -132,7 +132,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Ranged
 
         public override void ModifyHitNPC(NPC target, ref NPC.HitModifiers modifiers)
         {
-            // Insensible au gel : plus de dégâts
+            // Immune to freezing: more damage
             if (target.boss || target.buffImmune[ModContent.BuffType<GlacialState>()])
                 modifiers.SourceDamage *= 1.25f;
         }
@@ -147,7 +147,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Ranged
         public override void OnKill(int timeLeft)
         {
             SoundEngine.PlaySound(SoundID.Item27, Projectile.position);
-            // Explosion électrique : un tiers des dégâts autour
+            // Electric explosion: a third of the damage around
             Projectile.damage /= 3;
             Projectile.Resize(24, 24);
             Projectile.maxPenetrate = Projectile.penetrate = -1;
@@ -167,9 +167,9 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Ranged
 namespace CalamityFandom.Content.Legacy.Items.Armor
 {
     /// <summary>
-    /// Wiki: Reaver Helmet.txt — casque d'invocateur Reaver (avec le Reaver Scale Mail et les Reaver Cuisses de Calamity) : +5 %
-    /// dégâts des sbires, +2 sbires, recul des sbires, +10 % vitesse, nage libre ; ensemble : +16 % dégâts des sbires et un
-    /// orbe Reaver qui lâche du gaz de spores quand des ennemis sont proches. Code de 2020-12.
+    /// Wiki: Reaver Helmet.txt — Reaver summoner helmet (with Calamity's Reaver Scale Mail and Reaver Cuisses): +5%
+    /// minion damage, +2 minions, minion knockback, +10% speed, free swimming; set: +16% minion damage and a
+    /// Reaver orb that releases spore gas when enemies are nearby. 2020-12 code.
     /// </summary>
     [AutoloadEquip(EquipType.Head)]
     public class ReaverHelmet : ModItem
@@ -214,9 +214,9 @@ namespace CalamityFandom.Content.Legacy.Items.Armor
     }
 
     /// <summary>
-    /// Wiki: Reaver Mask.txt — masque de mage Reaver : +15 % dégâts magiques, -12 % mana, +5 % critique magique, +10 % vitesse,
-    /// nage libre, +80 mana ; ensemble : +5 % dégâts magiques et les projectiles magiques lâchent du gaz de spores sur un
-    /// ennemi touché. [choix] Gaz : 3 nuages (Spore Gas du jeu) à 30 % des dégâts du coup, une fois par 30 images.
+    /// Wiki: Reaver Mask.txt — Reaver mage mask: +15% magic damage, -12% mana, +5% magic crit, +10% speed,
+    /// free swimming, +80 mana; set: +5% magic damage and magic projectiles release spore gas on an
+    /// enemy hit. [choix] Gas: 3 clouds (the game's Spore Gas) at 30% of the hit's damage, once per 30 frames.
     /// </summary>
     [AutoloadEquip(EquipType.Head)]
     public class ReaverMask : ModItem
@@ -296,7 +296,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Summon
 {
     using global::CalamityFandom.Content.Legacy.Items.Armor;
 
-    /// <summary>Orbe Reaver : au-dessus du joueur, lâche 4 à 8 nuages de spores quand un ennemi est à 600 px (puis attend 50 images).</summary>
+    /// <summary>Reaver orb: above the player, releases 4 to 8 spore clouds when an enemy is within 600 px (then waits 50 frames).</summary>
     public class ReaverOrb : ModProjectile
     {
         public override void SetStaticDefaults() => ProjectileID.Sets.MinionSacrificable[Type] = true;

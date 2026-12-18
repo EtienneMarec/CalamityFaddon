@@ -12,9 +12,9 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki: Eutrophic Scimitar.txt — épée qui tire deux décharges électriques (70 % des dégâts) qui étourdissent
-    /// (Eutrophication 0,5 s). Lâchée par le Blinded Angler (infobox, WikiLoot). Retirée de Calamity après 2.0.1.005.
-    /// Valeurs du wiki : use 39, rareté 4, vente 2 or 40 argent ; éléments par les données du wiki.
+    /// Wiki: Eutrophic Scimitar.txt — sword that fires two electric discharges (70% of the damage) that stun
+    /// (Eutrophication 0.5 s). Dropped by the Blinded Angler (infobox, WikiLoot). Removed from Calamity after 2.0.1.005.
+    /// Wiki values: use 39, rarity 4, sells for 2 gold 40 silver; elements from the wiki data.
     /// </summary>
     public class EutrophicScimitar : ModItem
     {

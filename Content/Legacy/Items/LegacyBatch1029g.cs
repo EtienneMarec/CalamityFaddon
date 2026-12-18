@@ -18,8 +18,8 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy
 {
     /// <summary>
-    /// Debuff ajouté à un projectile de Calamity ou vanilla réutilisé par un portage, quand le wiki lui en donne un que le
-    /// projectile d'origine n'inflige pas (explosion FuckYou, étoile astrale tirée en dégâts à distance...).
+    /// Debuff added to a Calamity or vanilla projectile reused by a port, when the wiki gives it one that the
+    /// original projectile does not inflict (FuckYou explosion, astral star fired as ranged damage...).
     /// </summary>
     public class LegacyHitDebuff : GlobalProjectile
     {
@@ -46,8 +46,8 @@ namespace CalamityFandom.Content.Legacy
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Ranged
 {
     /// <summary>
-    /// Wiki: Impaler.txt — pieux enflammés (traversent 9 ennemis, On Fire! 4 s), 1 chance sur 3 d'un pieu explosif
-    /// (7 ennemis, explosion On Fire! 3 s) ; tue net les Vampires et Vampire Bats. Critique 18 %.
+    /// Wiki: Impaler.txt — flaming stakes (pierce 9 enemies, On Fire! 4 s), 1 chance in 3 of an explosive stake
+    /// (7 enemies, explosion On Fire! 3 s); instantly kills Vampires and Vampire Bats. Crit 18%.
     /// </summary>
     public class Impaler : ModItem
     {
@@ -86,8 +86,8 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Ranged
     }
 
     /// <summary>
-    /// Wiki: Spectre Rifle.txt — les balles de mousquet deviennent des âmes rapides à tête chercheuse ; critique 26 % ;
-    /// clic droit maintenu : zoom (comme la lunette de visée).
+    /// Wiki: Spectre Rifle.txt — musket balls become fast homing souls; crit 26%;
+    /// right click held: zoom (like the rifle scope).
     /// </summary>
     public class SpectreRifle : ModItem
     {
@@ -115,7 +115,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Ranged
 
         public override Vector2? HoldoutOffset() => new Vector2(-10, 0);
 
-        // « Holding right click will use its "zoom" ability »
+        // "Holding right click will use its "zoom" ability"
         public override void HoldItem(Player player) => player.scope = true;
 
         public override bool Shoot(Player player, EntitySource_ItemUse_WithAmmo source, Vector2 position, Vector2 velocity, int type, int damage, float knockback)
@@ -130,9 +130,9 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Ranged
     }
 
     /// <summary>
-    /// Wiki: Star Cannon EX.txt — consomme des Fallen Stars et tire une ou deux étoiles au hasard parmi trois : étoile
-    /// astrale (rose, traverse les blocs, Astral Infection 2 s), étoile de Starfury (rouge) et étoile tombée (jaune, arrêtée
-    /// par les blocs).
+    /// Wiki: Star Cannon EX.txt — consumes Fallen Stars and fires one or two stars picked at random among three: astral
+    /// star (pink, goes through blocks, Astral Infection 2 s), Starfury star (red) and fallen star (yellow, stopped
+    /// by blocks).
     /// </summary>
     public class StarCannonEX : ModItem
     {
@@ -176,8 +176,8 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Ranged
     }
 
     /// <summary>
-    /// Wiki: Brimstone Flameblaster.txt — lance-flammes à gel : boule de soufre qui rebondit jusqu'à 5 fois sur les blocs,
-    /// Brimstone Flames 3 s ; lâché par Cataclysm (butin du wiki).
+    /// Wiki: Brimstone Flameblaster.txt — gel flamethrower: brimstone ball that bounces up to 5 times on blocks,
+    /// Brimstone Flames 3 s; dropped by Cataclysm (wiki loot).
     /// </summary>
     public class BrimstoneFlameblaster : ModItem
     {
@@ -208,7 +208,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Ranged
 
 namespace CalamityFandom.Content.Legacy.Projectiles.Ranged
 {
-    /// <summary>Pieu enflammé de l'Impaler : 9 ennemis, On Fire! 4 s ; tue net les vampires ; 1 chance sur 2 de redevenir un pieu.</summary>
+    /// <summary>Impaler flaming stake: 9 enemies, On Fire! 4 s; instantly kills vampires; 1 chance in 2 to turn back into a stake.</summary>
     public class FlamingStake : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Legacy/Projectiles/Ranged/ExplodingStake";
@@ -257,7 +257,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Ranged
         }
     }
 
-    /// <summary>Pieu explosif de l'Impaler : 7 ennemis, explosion de Calamity (On Fire! 3 s, infobox) à chaque ennemi touché.</summary>
+    /// <summary>Impaler explosive stake: 7 enemies, Calamity explosion (On Fire! 3 s, infobox) on each enemy hit.</summary>
     public class ExplodingStake : FlamingStake
     {
         public override string Texture => "CalamityFandom/Content/Legacy/Projectiles/Ranged/ExplodingStake";
@@ -287,7 +287,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Ranged
         }
     }
 
-    /// <summary>Étoile tombée de la Star Cannon EX : traverse tous les ennemis (dégâts x0,9375 à chaque fois), arrêtée par les blocs.</summary>
+    /// <summary>Star Cannon EX fallen star: pierces every enemy (damage x0.9375 each time), stopped by blocks.</summary>
     public class FallenStarProj : ModProjectile
     {
         public override void SetDefaults()
@@ -350,7 +350,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Ranged
         }
     }
 
-    /// <summary>Boule de soufre du Brimstone Flameblaster : 5 rebonds puis disparaît, 6 contacts en tout, Brimstone Flames 3 s.</summary>
+    /// <summary>Brimstone Flameblaster brimstone ball: 5 bounces then disappears, 6 contacts in total, Brimstone Flames 3 s.</summary>
     public class BrimstoneBallFriendly : ModProjectile
     {
         public override void SetDefaults()

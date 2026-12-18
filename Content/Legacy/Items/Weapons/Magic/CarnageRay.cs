@@ -10,9 +10,9 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Magic
 {
     /// <summary>
-    /// Wiki: Carnage Ray.txt — bâton qui tire un rayon de sang (BloodRay, encore dans Calamity) ; plus l'ennemi est loin
-    /// sur le rayon, plus il prend de dégâts. Retiré de Calamity après 2.0.1.005. Valeurs du wiki : rareté 4, vente 2 or
-    /// 40 argent ; recette (Blood Sample, matériau généré) et élément par les données du wiki.
+    /// Wiki: Carnage Ray.txt — staff that fires a blood ray (BloodRay, still in Calamity); the farther the enemy is
+    /// along the ray, the more damage it takes. Removed from Calamity after 2.0.1.005. Wiki values: rarity 4, sells for 2 gold
+    /// 40 silver; recipe (Blood Sample, generated material) and element from the wiki data.
     /// </summary>
     public class CarnageRay : ModItem
     {

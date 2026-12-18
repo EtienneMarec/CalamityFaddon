@@ -14,9 +14,9 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Rogue
 {
     /// <summary>
-    /// Wiki: Sandslasher.txt — grand shuriken de sable sans gravité qui accélère à l'horizontale et frappe de plus en plus
-    /// fort ; attaque furtive : sème des nuages de sable (DuststormCloud de Calamity, 40 % des dégâts). Retiré de Calamity
-    /// après 2.0.1.005. Valeurs du wiki : use 19, rareté 7, vente 12 or ; recette et éléments par les données du wiki.
+    /// Wiki: Sandslasher.txt — large sand shuriken with no gravity that speeds up horizontally and hits harder and
+    /// harder; stealth strike: sows sand clouds (Calamity's DuststormCloud, 40% of the damage). Removed from Calamity
+    /// after 2.0.1.005. Wiki values: use 19, rarity 7, sells for 12 gold; recipe and elements from the wiki data.
     /// </summary>
     public class Sandslasher : RogueWeapon
     {

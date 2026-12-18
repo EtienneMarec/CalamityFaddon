@@ -18,10 +18,10 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Mounts
 {
     /// <summary>
-    /// Wiki: Discordian Sigil.txt — invoque l'Alicorn : court à 107 mph, vole 8,33 s (61 mph à la verticale), pas de
-    /// double saut, plane avec Bas + Saut ; charge les ennemis à pleine vitesse au sol (800 dégâts, bonus d'invocateur).
-    /// Lâché par The Devourer of Gods quand le joueur a le Permafrost's Concoction (ou la Fluorescent Vodka, page du boss).
-    /// Reprend le mount « Princess Spirit in a Bottle » du code d'origine (Cirrus, la Drunk Princess, se transforme).
+    /// Wiki: Discordian Sigil.txt — summons the Alicorn: runs at 107 mph, flies 8.33 s (61 mph vertically), no
+    /// double jump, glides with Down + Jump; charges enemies at full speed on the ground (800 damage, summoner bonus).
+    /// Dropped by The Devourer of Gods when the player has the Permafrost's Concoction (or the Fluorescent Vodka, boss page).
+    /// Reuses the "Princess Spirit in a Bottle" mount of the original code (Cirrus, the Drunk Princess, transforms).
     /// </summary>
     public class DiscordianSigil : ModItem
     {
@@ -59,7 +59,7 @@ namespace CalamityFandom.Content.Legacy.Items.Mounts
 
     public class AlicornMount : ModMount
     {
-        /// <summary>107 mph au sol, 61 mph en montée (1 pixel par tick ≈ 5,11 mph).</summary>
+        /// <summary>107 mph on the ground, 61 mph climbing (1 pixel per tick ≈ 5.11 mph).</summary>
         public const float GroundSpeed = 107f / 5.11f, ClimbSpeed = 61f / 5.11f;
         public const int ChargeDamage = 800;
 
@@ -117,7 +117,7 @@ namespace CalamityFandom.Content.Legacy.Items.Mounts
             }
         }
 
-        /// <summary>Monter transforme Cirrus (la Drunk Princess disparaît), descendre la fait revenir (code d'origine).</summary>
+        /// <summary>Mounting transforms Cirrus (the Drunk Princess disappears), dismounting brings her back (original code).</summary>
         public override void SetMount(Player player, ref bool skipDust)
         {
             if (Main.netMode == NetmodeID.MultiplayerClient)
@@ -144,7 +144,7 @@ namespace CalamityFandom.Content.Legacy.Items.Mounts
 
         public override void UpdateEffects(Player player)
         {
-            // [choix] Bonus du code d'origine : +10 % de dégâts sous Fluorescent Vodka.
+            // [choix] Bonus from the original code: +10% damage under Fluorescent Vodka.
             if (player.Calamity().purpleHaze)
                 player.GetDamage<GenericDamageClass>() += 0.1f;
 
@@ -155,7 +155,7 @@ namespace CalamityFandom.Content.Legacy.Items.Mounts
                 dust.noGravity = true;
             }
 
-            // Plane avec Bas + Saut (comme le Hoverboard, d'après la page).
+            // Glides with Down + Jump (like the Hoverboard, per the page).
             if (player.velocity.Y != 0f && player.controlDown && player.controlJump)
             {
                 player.velocity.Y = 0f;
@@ -175,14 +175,14 @@ namespace CalamityFandom.Content.Legacy.Items.Mounts
                     player.flapSound = false;
             }
 
-            // Charge : au sol, à pleine vitesse.
+            // Charge: on the ground, at full speed.
             bool charging = player.velocity.Y == 0f && Math.Abs(player.velocity.X) >= GroundSpeed * 0.9f;
             int chargeType = ModContent.ProjectileType<AlicornCharge>();
             if (charging && player.whoAmI == Main.myPlayer && player.ownedProjectileCounts[chargeType] == 0)
                 Projectile.NewProjectile(player.GetSource_FromThis(), player.Center, Vector2.Zero, chargeType,
                     (int)player.GetTotalDamage(DamageClass.Summon).ApplyTo(ChargeDamage), 8f, player.whoAmI);
 
-            // Prance : immobile depuis 20 s (Trivia).
+            // Prance: standing still for 20 s (Trivia).
             var alicorn = player.GetModPlayer<AlicornPlayer>();
             alicorn.IdleTime = player.velocity == Vector2.Zero ? alicorn.IdleTime + 1 : 0;
         }
@@ -191,7 +191,7 @@ namespace CalamityFandom.Content.Legacy.Items.Mounts
         {
             if (mountedPlayer.GetModPlayer<AlicornPlayer>().IdleTime < 20 * 60)
                 return true;
-            // [choix] Pas d'image de prance dans la feuille : les pas de la course, sur place et au ralenti.
+            // [choix] No prance frame in the sheet: the running steps, in place and slowed down.
             Mount mount = mountedPlayer.mount;
             if (++mount._frameCounter >= 10f)
             {
@@ -207,7 +207,7 @@ namespace CalamityFandom.Content.Legacy.Items.Mounts
         public int IdleTime;
     }
 
-    /// <summary>Zone de contact de l'Alicorn lancé à pleine vitesse (800 dégâts, bonus d'invocateur).</summary>
+    /// <summary>Contact area of the Alicorn launched at full speed (800 damage, summoner bonus).</summary>
     public class AlicornCharge : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Legacy/Items/Mounts/AlicornBuff";
@@ -247,8 +247,8 @@ namespace CalamityFandom.Content.Legacy.Items.Mounts
     }
 
     /// <summary>
-    /// The Devourer of Gods lâche le Discordian Sigil (100 %) si le joueur a le Permafrost's Concoction équipé (page du
-    /// sigil) ou est sous Fluorescent Vodka (page du boss, « Fabsol's Vodka »).
+    /// The Devourer of Gods drops the Discordian Sigil (100%) if the player has the Permafrost's Concoction equipped (sigil
+    /// page) or is under Fluorescent Vodka (boss page, "Fabsol's Vodka").
     /// </summary>
     public class DiscordianSigilDrop : GlobalNPC
     {

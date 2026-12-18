@@ -10,8 +10,8 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Accessories
 {
     /// <summary>
-    /// Wiki: Lead Core.txt — covering retiré de Calamity avant 2.0.1.005 : immunité à Irradiated. Lâché par les Irradiated
-    /// Slime et Gamma Slime (infobox, WikiLoot). Rareté 5, vente 4 or 80 argent.
+    /// Wiki: Lead Core.txt — covering removed from Calamity before 2.0.1.005: immunity to Irradiated. Dropped by the Irradiated
+    /// Slime and Gamma Slime (infobox, WikiLoot). Rarity 5, sells for 4 gold 80 silver.
     /// </summary>
     public class LeadCore : ModItem
     {

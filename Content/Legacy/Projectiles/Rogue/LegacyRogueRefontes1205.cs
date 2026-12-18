@@ -16,9 +16,9 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
 {
     /// <summary>
-    /// Boomerangs Rogue de 2.0.1.005 (Glaive, Blazing Star ; lot du 05/12, 151 ; refaits par Calamity) : tournent, rebondissent
-    /// sur les blocs puis reviennent au joueur après un temps fixe ou après 4 ennemis touchés (page ; traversent alors tout au
-    /// retour). Frappe furtive : traverse tout. Sprite de l'arme (inchangé).
+    /// Rogue boomerangs from 2.0.1.005 (Glaive, Blazing Star; batch of 05/12, 151; remade by Calamity): spin, bounce
+    /// off blocks, then come back to the player after a fixed time or after hitting 4 enemies (page; they then pierce everything on
+    /// the way back). Stealth strike: pierces everything. Weapon sprite (unchanged).
     /// </summary>
     public abstract class LegacyRogueBoomerang : ModProjectile
     {
@@ -78,7 +78,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
                 Projectile.Kill();
         }
 
-        /// <summary>Retour plus rapide des frappes furtives (Glaive).</summary>
+        /// <summary>Faster return of stealth strikes (Glaive).</summary>
         protected virtual float StealthReturnMultiplier => 1f;
 
         internal static float Approach(float v, float wanted, float accel)
@@ -100,7 +100,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
 
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone)
         {
-            // Quatre ennemis touchés : retour (hors frappe furtive, qui traverse tout)
+            // Four enemies hit: return (except for stealth strikes, which pierce everything)
             if (!Projectile.Calamity().stealthStrike && ++Projectile.localAI[1] >= 4f)
                 Projectile.ai[0] = 1f;
         }
@@ -124,7 +124,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
         }
     }
 
-    /// <summary>Glaive (GlaiveProj) : revient après 45 images ; frappe furtive 80 % plus rapide, aussi au retour.</summary>
+    /// <summary>Glaive (GlaiveProj): comes back after 45 frames; stealth strike 80% faster, also on the way back.</summary>
     public class LegacyGlaive : LegacyRogueBoomerang
     {
         public override string Texture => "CalamityMod/Items/Weapons/Rogue/Glaive";
@@ -143,7 +143,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
         }
     }
 
-    /// <summary>Blazing Star (BlazingStarProj) : revient après 40 images, plus vite que la Glaive.</summary>
+    /// <summary>Blazing Star (BlazingStarProj): comes back after 40 frames, faster than the Glaive.</summary>
     public class LegacyBlazingStar : LegacyRogueBoomerang
     {
         public override string Texture => "CalamityMod/Items/Weapons/Rogue/BlazingStar";
@@ -162,9 +162,9 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
     }
 
     /// <summary>
-    /// Toxicant Twister (ToxicantTwisterTwoPointZero, retiré de Calamity) : ralentit, puis après 40 images choisit la cible la
-    /// plus proche et fonce dessus ; traverse blocs et ennemis ; un tiers des dégâts avant de viser ; revient au joueur après
-    /// avoir touché sa cible. Frappe furtive : vise plus vite et lâche du sable (LegacyToxicantDust) toutes les 20 images.
+    /// Toxicant Twister (ToxicantTwisterTwoPointZero, removed from Calamity): slows down, then after 40 frames picks the
+    /// nearest target and rushes at it; goes through blocks and enemies; a third of the damage before aiming; comes back to the player after
+    /// hitting its target. Stealth strike: aims faster and drops sand (LegacyToxicantDust) every 20 frames.
     /// Sulphuric Poisoning 3 s.
     /// </summary>
     public class LegacyToxicantTwister : ModProjectile
@@ -254,7 +254,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
         }
     }
 
-    /// <summary>Sable des frappes furtives de la Toxicant Twister (ToxicantTwisterDust de 2.0.1.005) : Sulphuric Poisoning 2 s.</summary>
+    /// <summary>Sand of the Toxicant Twister's stealth strikes (ToxicantTwisterDust from 2.0.1.005): Sulphuric Poisoning 2 s.</summary>
     public class LegacyToxicantDust : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -283,9 +283,9 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
     }
 
     /// <summary>
-    /// Star of Destruction (DestructionStar de 2.0.1.005, refait) : grosse mine lente qui tourne, traverse les blocs et éclate
-    /// au bout de 5 s ou à son 16e coup ; un éclair (LegacyDestructionBolt, demi-dégâts) par coup porté, de 4 à 16 ; frappe
-    /// furtive : toujours 16.
+    /// Star of Destruction (DestructionStar from 2.0.1.005, remade): big slow spinning mine, goes through blocks and bursts
+    /// after 5 s or on its 16th hit; one bolt (LegacyDestructionBolt, half damage) per hit landed, from 4 to 16; stealth
+    /// strike: always 16.
     /// </summary>
     public class LegacyDestructionStar : ModProjectile
     {
@@ -341,7 +341,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
         }
     }
 
-    /// <summary>Éclair de la Star of Destruction (DestructionBolt de 2.0.1.005, refait) : vise un ennemi visible à 300 px et explose.</summary>
+    /// <summary>Star of Destruction bolt (DestructionBolt from 2.0.1.005, remade): aims at a visible enemy within 300 px and explodes.</summary>
     public class LegacyDestructionBolt : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/Rogue/DestructionBolt";
@@ -461,8 +461,8 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
     }
 
     /// <summary>
-    /// Molten Amputator (MoltenAmputatorProj de 2.0.1.005, refait) : faux qui revient après 15 images ; 2 globes de lave par
-    /// ennemi touché (4 en frappe furtive) ; frappe furtive : un globe toutes les 8 images en vol. Sprite de 2.0.1.005.
+    /// Molten Amputator (MoltenAmputatorProj from 2.0.1.005, remade): scythe that comes back after 15 frames; 2 lava globs per
+    /// enemy hit (4 on a stealth strike); stealth strike: one glob every 8 frames in flight. Sprite from 2.0.1.005.
     /// </summary>
     public class LegacyMoltenAmputator : ModProjectile
     {
@@ -556,7 +556,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
         }
     }
 
-    /// <summary>Globe de lave de la Molten Amputator (MoltenBlobThrown de 2.0.1.005, retiré) : tombe, reste au sol 3 s, touche une fois.</summary>
+    /// <summary>Molten Amputator lava glob (MoltenBlobThrown from 2.0.1.005, removed): falls, stays on the ground for 3 s, hits once.</summary>
     public class LegacyMoltenBlob : ModProjectile
     {
         public override void SetStaticDefaults() => Main.projFrames[Type] = 2;
@@ -617,9 +617,9 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
     }
 
     /// <summary>
-    /// Spear of Destiny (SpearofDestinyProjectile de 2.0.1.005, refait) : javelot qui vise fortement les ennemis à 300 px
-    /// (visibles, sauf en frappe furtive), Ichor 2 s, traverse une fois ; frappe furtive : traverse les blocs et deux ennemis
-    /// de plus (page), lueur dorée. Sprites de 2.0.1.005.
+    /// Spear of Destiny (SpearofDestinyProjectile from 2.0.1.005, remade): javelin that strongly homes in on enemies within 300 px
+    /// (visible ones, except on a stealth strike), Ichor 2 s, pierces once; stealth strike: goes through blocks and two more
+    /// enemies (page), golden glow. Sprites from 2.0.1.005.
     /// </summary>
     public class LegacySpearofDestiny : ModProjectile
     {
@@ -700,7 +700,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(BuffID.Ichor, 120);
     }
 
-    /// <summary>Lance centrale de la Spear of Destiny hors frappe furtive (IchorSpearProj de 2.0.1.005) : javelot sans tête chercheuse, Ichor 2 s.</summary>
+    /// <summary>Central spear of the Spear of Destiny outside stealth strikes (IchorSpearProj from 2.0.1.005): non-homing javelin, Ichor 2 s.</summary>
     public class LegacyIchorSpear : ModProjectile
     {
         public override void SetDefaults()
@@ -742,9 +742,9 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
     }
 
     /// <summary>
-    /// Exorcism (ExorcismProj de 2.0.1.005, refait) : croix soumise à la gravité dont les dégâts montent en tombant (×1 à ×2) ;
-    /// explose au contact en un éclair de lumière (LegacyExorcismShockwave). Frappe furtive : chargée d'emblée (ai[0] = 2) et
-    /// 4 à 6 étoiles (LegacyExorcismStar) tombent du ciel. ai[1] = dégâts de base. Sprite de 2.0.1.005.
+    /// Exorcism (ExorcismProj from 2.0.1.005, remade): cross subject to gravity whose damage rises as it falls (×1 to ×2);
+    /// explodes on contact into a flash of light (LegacyExorcismShockwave). Stealth strike: charged from the start (ai[0] = 2) and
+    /// 4 to 6 stars (LegacyExorcismStar) fall from the sky. ai[1] = base damage. Sprite from 2.0.1.005.
     /// </summary>
     public class LegacyExorcism : ModProjectile
     {
@@ -819,7 +819,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
         }
     }
 
-    /// <summary>Éclair de l'Exorcism (ExorcismShockwave de 2.0.1.005) : cercle de 100 px, dégâts plus forts près du centre ; ai[0] = charge.</summary>
+    /// <summary>Exorcism flash (ExorcismShockwave from 2.0.1.005): 100 px circle, stronger damage near the center; ai[0] = charge.</summary>
     public class LegacyExorcismShockwave : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -877,7 +877,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
         public override bool? Colliding(Rectangle projHitbox, Rectangle targetHitbox) => CalamityUtils.CircularHitboxCollision(Projectile.Center, Radius, targetHitbox);
     }
 
-    /// <summary>Étoile des frappes furtives de l'Exorcism (ExorcismStar de 2.0.1.005, retirée) : tombe du ciel en tournant. Sprite de 2.0.1.005.</summary>
+    /// <summary>Star of the Exorcism's stealth strikes (ExorcismStar from 2.0.1.005, removed): falls from the sky while spinning. Sprite from 2.0.1.005.</summary>
     public class LegacyExorcismStar : ModProjectile
     {
         public override void SetDefaults()
@@ -914,8 +914,8 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
     }
 
     /// <summary>
-    /// Cinquedea (CinquedeaProj de 2.0.1.005, refait) : dague qui file droit puis tombe après 80 images ; traverse un ennemi.
-    /// Frappe furtive (ai[1] = 1) : après avoir touché un ennemi, vise les ennemis proches pendant 3 s.
+    /// Cinquedea (CinquedeaProj from 2.0.1.005, remade): dagger that flies straight, then falls after 80 frames; pierces one enemy.
+    /// Stealth strike (ai[1] = 1): after hitting an enemy, homes in on nearby enemies for 3 s.
     /// </summary>
     public class LegacyCinquedea : ModProjectile
     {
@@ -985,9 +985,9 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
     }
 
     /// <summary>
-    /// Meteor Fist (MeteorFistProj de 2.0.1.005, refait) : poing qui accélère d'un coup, retombe puis explose (On Fire! 2 s).
-    /// Frappe furtive (ai[1] = 4) : pas de gravité ; à chaque ennemi touché, un nouveau poing part vers l'ennemi le plus proche,
-    /// jusqu'à 4 fois.
+    /// Meteor Fist (MeteorFistProj from 2.0.1.005, remade): fist that suddenly speeds up, falls back, then explodes (On Fire! 2 s).
+    /// Stealth strike (ai[1] = 4): no gravity; on each enemy hit, a new fist flies toward the nearest enemy,
+    /// up to 4 times.
     /// </summary>
     public class LegacyMeteorFist : ModProjectile
     {
@@ -1100,8 +1100,8 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
     }
 
     /// <summary>
-    /// Deep Wounder (DeepWounderProjectile de 2.0.1.005, refait) : hachette qui tourne et se brise sur les blocs ; Armor Crunch
-    /// et Marked for Death 2 s. Frappe furtive : traîne d'eau (LegacyDeepWounderWater) et Crush Depth 2 s. Sprite de 2.0.1.005.
+    /// Deep Wounder (DeepWounderProjectile from 2.0.1.005, remade): spinning hatchet that breaks on blocks; Armor Crunch
+    /// and Marked for Death 2 s. Stealth strike: water trail (LegacyDeepWounderWater) and Crush Depth 2 s. Sprite from 2.0.1.005.
     /// </summary>
     public class LegacyDeepWounder : ModProjectile
     {
@@ -1153,7 +1153,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
         }
     }
 
-    /// <summary>Eau des frappes furtives de la Deep Wounder (DeepWounderWater de 2.0.1.005, refaite ; sprite inchangé) : 20 dégâts fixes.</summary>
+    /// <summary>Water of the Deep Wounder's stealth strikes (DeepWounderWater from 2.0.1.005, remade; sprite unchanged): 20 fixed damage.</summary>
     public class LegacyDeepWounderWater : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/Rogue/DeepWounderWater";
@@ -1193,8 +1193,8 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
     }
 
     /// <summary>
-    /// Disques de la Cranium Smasher (CraniumSmasherProj/Explosive/Stealth de 2.0.1.005, refaits) : soumis à la gravité,
-    /// roulent sur le sol. Base commune ; ai[0] = images écoulées.
+    /// Cranium Smasher disks (CraniumSmasherProj/Explosive/Stealth from 2.0.1.005, remade): subject to gravity,
+    /// roll on the ground. Shared base; ai[0] = elapsed frames.
     /// </summary>
     public abstract class LegacyCraniumDiskBase : ModProjectile
     {
@@ -1222,7 +1222,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
             Projectile.velocity.X *= 0.99f;
         }
 
-        /// <summary>Explosion de 192 px (disques explosifs) : dégâts, fumée et poussière.</summary>
+        /// <summary>192 px explosion (explosive disks): damage, smoke and dust.</summary>
         protected void Explode()
         {
             Projectile.ExpandHitboxBy(192);
@@ -1234,7 +1234,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
         }
     }
 
-    /// <summary>Disque normal : traverse 4 ennemis et disparaît au suivant ; roule sur les blocs.</summary>
+    /// <summary>Normal disk: pierces 4 enemies and disappears on the next one; rolls on blocks.</summary>
     public class LegacyCraniumDisk : LegacyCraniumDiskBase
     {
         public override string Texture => "CalamityMod/Items/Weapons/Rogue/CraniumSmasher";
@@ -1258,7 +1258,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
         }
     }
 
-    /// <summary>Disque explosif (un lancer sur 5, 125 % des dégâts) : explose au premier ennemi ou bloc touché.</summary>
+    /// <summary>Explosive disk (one throw in 5, 125% damage): explodes on the first enemy or block hit.</summary>
     public class LegacyCraniumExplosive : LegacyCraniumDiskBase
     {
         public override string Texture => "CalamityMod/Projectiles/Rogue/CraniumSmasherExplosive";
@@ -1273,8 +1273,8 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
         public override void OnKill(int timeLeft) => Explode();
     }
 
-    /// <summary>Disque des frappes furtives : explose sur chaque ennemi touché (LegacyCraniumSmash, demi-dégâts), en traverse 9
-    /// (page ; 4 en 2.0.1.005) et explose sur les blocs.</summary>
+    /// <summary>Stealth strike disk: explodes on each enemy hit (LegacyCraniumSmash, half damage), pierces 9
+    /// (page; 4 in 2.0.1.005) and explodes on blocks.</summary>
     public class LegacyCraniumStealth : LegacyCraniumDiskBase
     {
         public override string Texture => "CalamityMod/Projectiles/Rogue/CraniumSmasherExplosive";
@@ -1295,7 +1295,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
         public override void OnKill(int timeLeft) => Explode();
     }
 
-    /// <summary>Explosion de 192 px du disque furtif à chaque ennemi touché (CraniumSMASH de 2.0.1.005, refait).</summary>
+    /// <summary>192 px explosion of the stealth disk on each enemy hit (CraniumSMASH from 2.0.1.005, remade).</summary>
     public class LegacyCraniumSmash : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -1322,7 +1322,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
                 Projectile.ai[0]++;
         }
 
-        /// <summary>Son, fumée (gores 61 à 63) et poussière violette des explosions de la Cranium Smasher.</summary>
+        /// <summary>Sound, smoke (gores 61 to 63) and purple dust of the Cranium Smasher explosions.</summary>
         internal static void ExplosionEffects(Projectile projectile)
         {
             SoundEngine.PlaySound(SoundID.Item14, projectile.Center);
@@ -1349,9 +1349,9 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
     }
 
     /// <summary>
-    /// Contaminated Bile (ContaminatedBileFlask de 2.0.1.005, refaite) : flacon qui file droit 45 images puis tombe, et éclate
-    /// au contact en une explosion de bile (LegacyBileExplosion, 75 % des dégâts). Frappe furtive : explosion plus grande et
-    /// trois fois plus longue. Sprite de 2.0.1.005.
+    /// Contaminated Bile (ContaminatedBileFlask from 2.0.1.005, remade): flask that flies straight for 45 frames, then falls, and bursts
+    /// on contact into a bile explosion (LegacyBileExplosion, 75% damage). Stealth strike: bigger explosion that lasts
+    /// three times longer. Sprite from 2.0.1.005.
     /// </summary>
     public class LegacyContaminatedBile : ModProjectile
     {
@@ -1384,7 +1384,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
         }
     }
 
-    /// <summary>Explosion de la Contaminated Bile (BileExplosion de 2.0.1.005, refaite) : 70 px (120 en frappe furtive), Irradiated 3 s.</summary>
+    /// <summary>Contaminated Bile explosion (BileExplosion from 2.0.1.005, remade): 70 px (120 on a stealth strike), Irradiated 3 s.</summary>
     public class LegacyBileExplosion : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -1420,9 +1420,9 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
     }
 
     /// <summary>
-    /// Scourge of the Desert (ScourgeoftheDesertProj de 2.0.1.005, refait) : javelot qui accélère, traverse 2 ennemis. Frappe
-    /// furtive : moins de gravité, traverse jusqu'à 19 ennemis, +20 % des dégâts de base par ennemi touché (+200 % au plus).
-    /// Sprite de 2.0.1.005.
+    /// Scourge of the Desert (ScourgeoftheDesertProj from 2.0.1.005, remade): javelin that speeds up, pierces 2 enemies. Stealth
+    /// strike: less gravity, pierces up to 19 enemies, +20% base damage per enemy hit (+200% at most).
+    /// Sprite from 2.0.1.005.
     /// </summary>
     public class LegacyScourgeoftheDesert : ModProjectile
     {
@@ -1478,8 +1478,8 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
     }
 
     /// <summary>
-    /// Stormfront Razor (StormfrontRazorProjectile de 2.0.1.005, refait) : dague animée qui traverse 4 ennemis et sème des
-    /// étincelles (LegacyStormfrontSpark) ; ai[1] = fréquence (1, ou 10 en frappe furtive). Sprite de 2.0.1.005 (4 images).
+    /// Stormfront Razor (StormfrontRazorProjectile from 2.0.1.005, remade): animated dagger that pierces 4 enemies and sows
+    /// sparks (LegacyStormfrontSpark); ai[1] = frequency (1, or 10 on a stealth strike). Sprite from 2.0.1.005 (4 frames).
     /// </summary>
     public class LegacyStormfrontRazor : ModProjectile
     {
@@ -1546,7 +1546,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
         }
     }
 
-    /// <summary>Étincelle de la Stormfront Razor (Stormfrontspark de 2.0.1.005, refaite) : tombe en traversant tout, 4 s.</summary>
+    /// <summary>Stormfront Razor spark (Stormfrontspark from 2.0.1.005, remade): falls through everything, 4 s.</summary>
     public class LegacyStormfrontSpark : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -1587,9 +1587,9 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
     }
 
     /// <summary>
-    /// Brackish Flask (BrackishFlaskProj de 2.0.1.005 ; l'arme est devenue Whitewater) : flacon lancé en cloche qui éclate
-    /// en une explosion d'eau et 8 jets d'eau saumâtre à 50 % des dégâts (page). Venom et Poisoned 5 s (page ; 1,5 s / 3 s
-    /// dans le code). Frappe furtive : une lance d'Atlantis jaillit vers le haut. Sprite de l'arme de 2.0.1.005.
+    /// Brackish Flask (BrackishFlaskProj from 2.0.1.005; the weapon became Whitewater): flask thrown in an arc that bursts
+    /// into a water explosion and 8 brackish water jets at 50% damage (page). Venom and Poisoned 5 s (page; 1.5 s / 3 s
+    /// in the code). Stealth strike: an Atlantis spear shoots upward. Weapon sprite from 2.0.1.005.
     /// </summary>
     public class LegacyBrackishFlask : ModProjectile
     {
@@ -1625,7 +1625,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
             if (Projectile.Calamity().stealthStrike)
                 Projectile.NewProjectile(source, Projectile.Center, new Vector2(0f, -32f), ModContent.ProjectileType<LegacyBrackishSpear>(), Projectile.damage, Projectile.knockBack, Projectile.owner);
             Projectile.NewProjectile(source, Projectile.Center, Vector2.Zero, ModContent.ProjectileType<LegacyBrackishWaterBlast>(), Projectile.damage, Projectile.knockBack, Projectile.owner);
-            // 8 jets : 4 angles du code de 2.0.1.005, chacun dans les deux sens
+            // 8 jets: 4 angles from the 2.0.1.005 code, each in both directions
             float spread = 45f * 0.0174f;
             double startAngle = Math.Atan2(Projectile.velocity.X, Projectile.velocity.Y) - spread / 2;
             double deltaAngle = spread / 8f;
@@ -1639,7 +1639,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
         }
     }
 
-    /// <summary>Jet d'eau saumâtre du Brackish Flask (BrackishWater de 2.0.1.005) : 1 s, éclate en nuage d'eau au contact.</summary>
+    /// <summary>Brackish Flask brackish water jet (BrackishWater from 2.0.1.005): 1 s, bursts into a water cloud on contact.</summary>
     public class LegacyBrackishWater : ModProjectile
     {
         public override void SetDefaults()
@@ -1678,7 +1678,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
         }
     }
 
-    /// <summary>Nuage d'eau du Brackish Flask (BrackishWaterBlast de 2.0.1.005) : 130 px, environ 1 s, frappe toutes les 6 images.</summary>
+    /// <summary>Brackish Flask water cloud (BrackishWaterBlast from 2.0.1.005): 130 px, about 1 s, hits every 6 frames.</summary>
     public class LegacyBrackishWaterBlast : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -1703,7 +1703,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
                 SoundEngine.PlaySound(SoundID.Item21, Projectile.position);
                 Projectile.localAI[0] = 1f;
             }
-            // nuage qui s'éteint après 45 images (ai[0] : compteur du code d'origine)
+            // cloud that fades out after 45 frames (ai[0]: counter from the original code)
             float amount = 25f;
             if (Projectile.ai[0] > 180f)
                 amount -= (Projectile.ai[0] - 180f) / 2f;
@@ -1732,9 +1732,9 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
     }
 
     /// <summary>
-    /// Lance d'Atlantis de la frappe furtive du Brackish Flask (BrackishSpear de 2.0.1.005) : pique qui pousse vers le haut à
-    /// travers les blocs (12 à 13 segments, comme Atlantis), chaque segment lâche deux pointes en s'éteignant. Venom et
-    /// Poisoned 10 s (page). Sprite de la lance d'Atlantis de Calamity.
+    /// Atlantis spear of the Brackish Flask's stealth strike (BrackishSpear from 2.0.1.005): pike that grows upward
+    /// through blocks (12 to 13 segments, like Atlantis), each segment drops two spikes as it fades out. Venom and
+    /// Poisoned 10 s (page). Sprite of Calamity's Atlantis spear.
     /// </summary>
     public class LegacyBrackishSpear : ModProjectile
     {
@@ -1808,7 +1808,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
         {
             if (!Tip && Projectile.owner == Main.myPlayer)
             {
-                // deux pointes à ±20°
+                // two spikes at ±20°
                 for (int i = 0; i < 2; i++)
                 {
                     Vector2 v = Projectile.velocity.RotatedBy(MathHelper.ToRadians(i == 0 ? -20f : 20f));
@@ -1823,15 +1823,15 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
         }
     }
 
-    /// <summary>Pointe de la lance d'Atlantis du Brackish Flask (BrackishSpear2 de 2.0.1.005) : dernier segment, ne pousse plus.</summary>
+    /// <summary>Tip of the Brackish Flask's Atlantis spear (BrackishSpear2 from 2.0.1.005): last segment, no longer grows.</summary>
     public class LegacyBrackishSpearTip : LegacyBrackishSpear
     {
         protected override bool Tip => true;
     }
 
     /// <summary>
-    /// Duststorm in a Bottle (DuststormInABottleProj de 2.0.1.005, refait) : bouteille lancée en cloche qui éclate en 20 à 30
-    /// nuages de poussière (le double en frappe furtive, nuages plus durables). Sprite de l'arme de 2.0.1.005.
+    /// Duststorm in a Bottle (DuststormInABottleProj from 2.0.1.005, remade): bottle thrown in an arc that bursts into 20 to 30
+    /// dust clouds (twice as many on a stealth strike, longer-lasting clouds). Weapon sprite from 2.0.1.005.
     /// </summary>
     public class LegacyDuststormBottle : ModProjectile
     {
@@ -1866,9 +1866,9 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
     }
 
     /// <summary>
-    /// Nuage du Duststorm in a Bottle (DuststormCloud / DuststormCloudStealth de 2.0.1.005, refaits) : dérive à travers les
-    /// blocs, disparaît après environ 2 s (ai[0] = 1 : frappe furtive, ralentit et s'efface moins vite, frappe toutes les
-    /// 4 images au lieu de 5). Sprite de 2.0.1.005 (4 images).
+    /// Duststorm in a Bottle cloud (DuststormCloud / DuststormCloudStealth from 2.0.1.005, remade): drifts through
+    /// blocks, disappears after about 2 s (ai[0] = 1: stealth strike, slows down and fades more slowly, hits every
+    /// 4 frames instead of 5). Sprite from 2.0.1.005 (4 frames).
     /// </summary>
     public class LegacyDuststormCloud : ModProjectile
     {
@@ -1919,10 +1919,10 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
     }
 
     /// <summary>
-    /// Slick Cane (SlickCaneProjectile de 2.0.1.005 ; l'arme est devenue la Walking Cane) : canne balayée devant le joueur
-    /// (lance « Ghastly Glaive » de Calamity), ignore les temps d'invulnérabilité ; chaque coup fait tomber des pièces selon
-    /// la valeur de l'ennemi (1/15 à 1/35, 50 argent au plus) ; frappe furtive : 1 chance sur 15 d'y ajouter 1 à 3 or.
-    /// Sprites de 2.0.1.005.
+    /// Slick Cane (SlickCaneProjectile from 2.0.1.005; the weapon became the Walking Cane): cane swept in front of the player
+    /// (Calamity's "Ghastly Glaive" spear), ignores invulnerability frames; each hit drops coins based on
+    /// the enemy's value (1/15 to 1/35, 50 silver at most); stealth strike: 1 chance in 15 to add 1 to 3 gold.
+    /// Sprites from 2.0.1.005.
     /// </summary>
     public class LegacySlickCane : CalamityMod.Projectiles.BaseProjectiles.BaseSpearProjectile
     {
@@ -1968,7 +1968,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
         {
             if ((target.damage <= 5 && !target.boss) || Projectile.owner != Main.myPlayer || target.SpawnedFromStatue)
                 return;
-            // 50 argent au plus, sans compter la frappe furtive
+            // 50 silver at most, not counting the stealth strike
             float money = MathHelper.Clamp((int)(target.value / Main.rand.NextFloat(15f, 35f)), 0f, 5000f);
             if (Projectile.Calamity().stealthStrike && Main.rand.NextBool(15))
                 money += Item.buyPrice(0, Main.rand.Next(1, 4), Main.rand.Next(0, 100), Main.rand.Next(0, 100));
@@ -1987,7 +1987,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
             }
         }
 
-        // Pièces d'une valeur : même découpage aléatoire que le code de 2.0.1.005
+        // Coins for a value: same random split as the 2.0.1.005 code
         private static void DropCoins(NPC target, ref float money, float unit, int coin, int divisor)
         {
             while (money > unit)
@@ -2005,10 +2005,10 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
     }
 
     /// <summary>
-    /// Equanimity (EquanimityProj de 2.0.1.005, refait) : disque lancé vite qui traverse tout et revient quand il touche un
-    /// bloc ou s'éloigne de 600 px ; Confused 0,5 s. À l'aller, chaque ennemi touché libère 2 ou 3 éclats de lumière (10 %
-    /// des dégâts) ; au retour, il sème des éclats d'ombre à tête chercheuse (15 %). Frappe furtive : les deux sortes
-    /// d'éclats à chaque fois. Sprites de 2.0.1.005.
+    /// Equanimity (EquanimityProj from 2.0.1.005, remade): fast-thrown disk that pierces everything and comes back when it hits a
+    /// block or gets 600 px away; Confused 0.5 s. On the way out, each enemy hit releases 2 or 3 light shards (10%
+    /// damage); on the way back, it sows homing dark shards (15%). Stealth strike: both kinds
+    /// of shards every time. Sprites from 2.0.1.005.
     /// </summary>
     public class LegacyEquanimity : ModProjectile
     {
@@ -2096,7 +2096,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
         }
     }
 
-    /// <summary>Éclat de lumière de l'Equanimity (EquanimityLightShard de 2.0.1.005) : retombe, traverse 3 ennemis, 2 s.</summary>
+    /// <summary>Equanimity light shard (EquanimityLightShard from 2.0.1.005): falls back, pierces 3 enemies, 2 s.</summary>
     public class LegacyEquanimityLightShard : ModProjectile
     {
         protected virtual bool Homing => false;
@@ -2139,16 +2139,16 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
         }
     }
 
-    /// <summary>Éclat d'ombre de l'Equanimity (EquanimityDarkShard de 2.0.1.005) : retombe en visant l'ennemi le plus proche, 2 s.</summary>
+    /// <summary>Equanimity dark shard (EquanimityDarkShard from 2.0.1.005): falls back while aiming at the nearest enemy, 2 s.</summary>
     public class LegacyEquanimityDarkShard : LegacyEquanimityLightShard
     {
         protected override bool Homing => true;
     }
 
     /// <summary>
-    /// Profaned Partisan (ProfanedPartisanProj de 2.0.1.005, refait) : lance rapide (4 mises à jour par image) qui traverse
-    /// 5 ennemis (page ; 9 dans le code) et explose (80 %) contre un bloc ou à la fin ; Holy Flames 3 s. Frappe furtive :
-    /// sème de petites Profaned Spears (40 %) qui l'accompagnent. Sprite de l'arme de 2.0.1.005.
+    /// Profaned Partisan (ProfanedPartisanProj from 2.0.1.005, remade): fast spear (4 updates per frame) that pierces
+    /// 5 enemies (page; 9 in the code) and explodes (80%) against a block or at the end; Holy Flames 3 s. Stealth strike:
+    /// sows small Profaned Spears (40%) that travel with it. Weapon sprite from 2.0.1.005.
     /// </summary>
     public class LegacyProfanedPartisan : ModProjectile
     {
@@ -2226,7 +2226,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(ModContent.BuffType<HolyFlames>(), 180);
     }
 
-    /// <summary>Explosion de la Profaned Partisan (PartisanExplosion de Calamity, avec Holy Flames 3 s de la page au lieu de 2 s).</summary>
+    /// <summary>Profaned Partisan explosion (Calamity's PartisanExplosion, with the page's Holy Flames 3 s instead of 2 s).</summary>
     public class LegacyPartisanExplosion : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -2257,8 +2257,8 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
     }
 
     /// <summary>
-    /// Petite Profaned Spear de la frappe furtive (ProfanedPartisanSpear de 2.0.1.005, refaite) : file avec la lance, rebondit
-    /// sur le premier bloc ou ennemi puis vise les ennemis proches ; Holy Flames 3 s. Sprite de Calamity (inchangé).
+    /// Small Profaned Spear of the stealth strike (ProfanedPartisanSpear from 2.0.1.005, remade): travels with the spear, bounces
+    /// off the first block or enemy, then aims at nearby enemies; Holy Flames 3 s. Calamity's sprite (unchanged).
     /// </summary>
     public class LegacyProfanedPartisanSpear : ModProjectile
     {
@@ -2327,9 +2327,9 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
     }
 
     /// <summary>
-    /// Shard of Antumbra (AntumbraShardProjectile de 2.0.1.005, refait) : javelot consommable qui traverse tout, dégâts
-    /// divisés par deux à chaque ennemi touché, récupéré une fois sur deux. Frappe furtive (150 %) : sème des étoiles
-    /// d'Empyrean à tête chercheuse (Empyrean Stellar Detritus de Calamity, 50 %). Sprite de l'arme (inchangé).
+    /// Shard of Antumbra (AntumbraShardProjectile from 2.0.1.005, remade): consumable javelin that pierces everything, damage
+    /// halved on each enemy hit, recovered one time in two. Stealth strike (150%): sows homing Empyrean
+    /// stars (Calamity's Empyrean Stellar Detritus, 50%). Weapon sprite (unchanged).
     /// </summary>
     public class LegacyAntumbraShard : ModProjectile
     {
@@ -2389,8 +2389,8 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
     }
 
     /// <summary>
-    /// Sealed Singularity (SealedSingularityProj de 2.0.1.005, refait) : flacon qui tourne, ralentit au bout d'un peu plus
-    /// d'1 s et se brise (bloc, ennemi ou au bout de 3 s) en un trou noir et 3 éclats qui retombent (25 %). Sprite de l'arme.
+    /// Sealed Singularity (SealedSingularityProj from 2.0.1.005, remade): spinning flask, slows down after a little over
+    /// 1 s and shatters (block, enemy or after 3 s) into a black hole and 3 falling shards (25%). Weapon sprite.
     /// </summary>
     public class LegacySealedSingularity : ModProjectile
     {
@@ -2434,9 +2434,9 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
     }
 
     /// <summary>
-    /// Trou noir de la Sealed Singularity (SealedSingularityBlackhole de 2.0.1.005, refait) : 5 s (8 s en frappe furtive) puis
-    /// rétrécit ; attire les ennemis à moins de 500 px (1000 px et 2,5 fois plus fort en frappe furtive) ; plusieurs trous
-    /// noirs s'additionnent. Sprite de Calamity (inchangé, 7 images).
+    /// Sealed Singularity black hole (SealedSingularityBlackhole from 2.0.1.005, remade): 5 s (8 s on a stealth strike), then
+    /// shrinks; pulls in enemies within 500 px (1000 px and 2.5 times stronger on a stealth strike); several black
+    /// holes add up. Calamity's sprite (unchanged, 7 frames).
     /// </summary>
     public class LegacySingularityBlackhole : ModProjectile
     {
@@ -2491,7 +2491,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
         }
     }
 
-    /// <summary>Éclat de la Sealed Singularity (SealedSingularityGore de 2.0.1.005) : retombe en tournant ; trois sprites de Calamity.</summary>
+    /// <summary>Sealed Singularity shard (SealedSingularityGore from 2.0.1.005): falls back while spinning; three Calamity sprites.</summary>
     public class LegacySingularityShard : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/Rogue/SealedSingularityGore";
@@ -2527,10 +2527,10 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
     }
 
     /// <summary>
-    /// Phantasmal Ruin (PhantasmalRuinProj de 2.0.1.005, refait) : lance fantôme qui ignore les blocs et laisse toutes les
-    /// 13 images une âme perdue (25 % des dégâts) ; en frappe furtive, un clone de la lance à la place (25 %, plus rapide).
-    /// À l'impact : 4 esprits fantasmagoriques (10 %, chacun avec 50 % de chances par paire) qui reviennent vers le joueur
-    /// s'il s'éloigne puis traquent les ennemis (PhantasmalSoul de Calamity, inchangé). Sprite de l'arme de 2.0.1.005.
+    /// Phantasmal Ruin (PhantasmalRuinProj from 2.0.1.005, remade): ghost spear that ignores blocks and leaves, every
+    /// 13 frames, a lost soul (25% damage); on a stealth strike, a clone of the spear instead (25%, faster).
+    /// On impact: 4 phantasmal spirits (10%, each pair with a 50% chance) that come back toward the player
+    /// if they move away, then hunt enemies (Calamity's PhantasmalSoul, unchanged). Weapon sprite from 2.0.1.005.
     /// </summary>
     public class LegacyPhantasmalRuin : ModProjectile
     {
@@ -2596,7 +2596,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
             Vector2 velocity = (Vector2.UnitX * 5f).RotatedBy(Main.rand.NextFloat(-0.07f, 0.07f) + MathHelper.PiOver4);
             for (int i = 0; i < souls; i += 2)
             {
-                // Chaque paire a sa propre force de retour vers le joueur (ai[1] de PhantasmalSoul)
+                // Each pair has its own pull back toward the player (ai[1] of PhantasmalSoul)
                 float homing = Main.rand.NextFloat() + 0.5f;
                 if (Main.rand.NextBool(2))
                     Projectile.NewProjectile(Projectile.GetSource_FromThis(), Projectile.Center, velocity, type, damage, 0f, Projectile.owner, 0f, homing);
@@ -2607,7 +2607,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
         }
     }
 
-    /// <summary>Clone translucide de la Phantasmal Ruin (PhantasmalRuinGhost de 2.0.1.005) : apparaît en fondu, traque à 300 px, 4 s.</summary>
+    /// <summary>Translucent Phantasmal Ruin clone (PhantasmalRuinGhost from 2.0.1.005): fades in, hunts within 300 px, 4 s.</summary>
     public class LegacyPhantasmalRuinGhost : ModProjectile
     {
         public override void SetDefaults()
@@ -2644,8 +2644,8 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
     }
 
     /// <summary>
-    /// Âme perdue de la Phantasmal Ruin (LostSoulFriendly de 2.0.1.005) : flotte, ne touche rien pendant 1/2 s puis traque
-    /// à 600 px ; contrairement à l'actuelle, s'arrête sur les blocs (vidéo de la page). Sprite de Calamity (inchangé).
+    /// Phantasmal Ruin lost soul (LostSoulFriendly from 2.0.1.005): floats, hits nothing for 1/2 s, then hunts
+    /// within 600 px; unlike the current one, it stops on blocks (video on the page). Calamity's sprite (unchanged).
     /// </summary>
     public class LegacyLostSoul : ModProjectile
     {
@@ -2703,10 +2703,10 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
     }
 
     /// <summary>
-    /// Supernova (SupernovaBomb de 2.0.1.005, refaite) : bombe qui tombe et explose (bloc, ennemi ou au bout de 200 images) :
-    /// grande explosion animée (pleins dégâts, ignore l'invincibilité), 3 ou 4 pointes (60 %) et 6 énergies à tête
-    /// chercheuse (50 %). Frappe furtive : une énergie (48 %) toutes les 8 images en vol. Débuffs Exo de 2.0.1.005 (page :
-    /// Exo Freeze 0,5 s, Holy Flames 2 s, Frostburn 2,5 s, On Fire! 3 s). Sprite de l'arme de 2.0.1.005.
+    /// Supernova (SupernovaBomb from 2.0.1.005, remade): bomb that falls and explodes (block, enemy or after 200 frames):
+    /// large animated explosion (full damage, ignores invincibility), 3 or 4 spikes (60%) and 6 homing
+    /// energies (50%). Stealth strike: one energy (48%) every 8 frames in flight. Exo debuffs from 2.0.1.005 (page:
+    /// Exo Freeze 0.5 s, Holy Flames 2 s, Frostburn 2.5 s, On Fire! 3 s). Weapon sprite from 2.0.1.005.
     /// </summary>
     public class LegacySupernovaBomb : ModProjectile
     {
@@ -2784,7 +2784,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
                 int spikes = Main.rand.Next(3, 5);
                 for (int i = 0; i < spikes; i++)
                     Projectile.NewProjectile(source, Projectile.Center, CalamityUtils.RandomVelocity(100f, 70f, 100f), ModContent.ProjectileType<LegacySupernovaSpike>(), (int)(Projectile.damage * 0.6f), 0f, Projectile.owner);
-                // 3 paires d'énergies opposées (même répartition d'angles que le code d'origine)
+                // 3 pairs of opposite energies (same angle spread as the original code)
                 float spread = MathHelper.Pi / 3f;
                 double startAngle = Math.Atan2(Projectile.velocity.X, Projectile.velocity.Y) - spread / 2;
                 double deltaAngle = spread / 6f;
@@ -2841,7 +2841,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
         }
     }
 
-    /// <summary>Explosion de la Supernova (SupernovaBoom de 2.0.1.005) : 20 images (5 × 4), rayon de 204,5 px, frappe 5 fois. Ancien sprite.</summary>
+    /// <summary>Supernova explosion (SupernovaBoom from 2.0.1.005): 20 frames (5 × 4), 204.5 px radius, hits 5 times. Old sprite.</summary>
     public class LegacySupernovaBoom : ModProjectile
     {
         private const int HorizontalFrames = 5;
@@ -2891,8 +2891,8 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
     }
 
     /// <summary>
-    /// Énergie de la Supernova (SupernovaHoming de 2.0.1.005, retirée) : ralentit 1,5 s sans faire de dégâts, puis fonce sur
-    /// un ennemi visible à moins de 500 px, ou disparaît s'il n'y en a pas. Invisible (traînée de poussière).
+    /// Supernova energy (SupernovaHoming from 2.0.1.005, removed): slows down for 1.5 s without dealing damage, then rushes at
+    /// a visible enemy within 500 px, or disappears if there is none. Invisible (dust trail).
     /// </summary>
     public class LegacySupernovaEnergy : ModProjectile
     {
@@ -2960,8 +2960,8 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
     }
 
     /// <summary>
-    /// Pointe de la Supernova (SupernovaSpike de 2.0.1.005, retirée) : clou (IA des Nail) qui traverse 3 ennemis, aux couleurs
-    /// de l'arc-en-ciel. Sprite de la Ballistic Poison Bomb (inchangé).
+    /// Supernova spike (SupernovaSpike from 2.0.1.005, removed): nail (Nail AI) that pierces 3 enemies, in the colors
+    /// of the rainbow. Sprite of the Ballistic Poison Bomb (unchanged).
     /// </summary>
     public class LegacySupernovaSpike : ModProjectile
     {
@@ -3025,8 +3025,8 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
     }
 
     /// <summary>
-    /// Eclipse's Fall (EclipsesFallMain de 2.0.1.005, refait) : javelot rapide qui traverse tout (ennemis et blocs) ; chaque
-    /// coup fait tomber du ciel 3 à 5 petites lances (32 à 56 % des dégâts, 70 à 100 % du recul). Sprite de l'arme de 2.0.1.005.
+    /// Eclipse's Fall (EclipsesFallMain from 2.0.1.005, remade): fast javelin that pierces everything (enemies and blocks); each
+    /// hit drops 3 to 5 small spears from the sky (32 to 56% damage, 70 to 100% knockback). Weapon sprite from 2.0.1.005.
     /// </summary>
     public class LegacyEclipsesFall : ModProjectile
     {
@@ -3084,8 +3084,8 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
     }
 
     /// <summary>
-    /// Frappe furtive de l'Eclipse's Fall (EclipsesStealth de 2.0.1.005, retirée) : se plante dans le premier ennemi touché
-    /// pendant 10 s (sans le frapper de nouveau) et fait tomber 1 puis 2 lances (22 %, recul 3) toutes les 8 à 13 images.
+    /// Eclipse's Fall stealth strike (EclipsesStealth from 2.0.1.005, removed): sticks into the first enemy hit
+    /// for 10 s (without hitting it again) and drops 1, then 2 spears (22%, knockback 3) every 8 to 13 frames.
     /// </summary>
     public class LegacyEclipsesStealth : ModProjectile
     {
@@ -3163,8 +3163,8 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
     }
 
     /// <summary>
-    /// Petite lance de l'Eclipse's Fall (EclipsesSmol de 2.0.1.005, retirée) : tombe du ciel, vise brièvement un ennemi à moins
-    /// de 200 px s'il n'est pas caché derrière des blocs (page et vidéo), explose à la fin. Ancien sprite.
+    /// Eclipse's Fall small spear (EclipsesSmol from 2.0.1.005, removed): falls from the sky, briefly aims at an enemy within
+    /// 200 px if it is not hidden behind blocks (page and video), explodes at the end. Old sprite.
     /// </summary>
     public class LegacyEclipsesSmall : ModProjectile
     {
@@ -3217,12 +3217,12 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
     }
 
     /// <summary>
-    /// Dynamic Pursuer (DynamicPursuerProjectile de 2.0.1.005, retouché depuis : vitesses, cadences, dégâts des éclairs,
-    /// lasers pendant les ricochets) : disque rapide qui revient au premier coup, sur un bloc ou après 45 mises à jour, en
-    /// accélérant ; au retour, éclair (25 %, cible la plus proche à 30 blocs) tous les 300 px parcourus. Frappe furtive :
-    /// ricoche vers l'ennemi le plus proche (62,5 blocs) en lançant des éclairs, explosion de plasma au 4e coup, puis deux
-    /// lasers au hasard (30 %) avec les éclairs au retour. Éclairs et lasers de Calamity (la zone d'effet des éclairs de
-    /// 2.0.1.005 est rendue par <see cref="LegacyDynamicPursuerBolts"/>). Sprite et masque lumineux de Calamity (inchangés).
+    /// Dynamic Pursuer (DynamicPursuerProjectile from 2.0.1.005, tweaked since: speeds, fire rates, bolt damage,
+    /// lasers during ricochets): fast disk that comes back on the first hit, on a block or after 45 updates, while
+    /// speeding up; on the way back, a bolt (25%, nearest target within 30 blocks) every 300 px traveled. Stealth strike:
+    /// ricochets toward the nearest enemy (62.5 blocks) while firing bolts, plasma explosion on the 4th hit, then two
+    /// random lasers (30%) with the bolts on the way back. Calamity's bolts and lasers (the area of effect of the
+    /// 2.0.1.005 bolts is restored by <see cref="LegacyDynamicPursuerBolts"/>). Calamity's sprite and glowmask (unchanged).
     /// </summary>
     public class LegacyDynamicPursuer : ModProjectile
     {
@@ -3376,7 +3376,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
                 ricochet = false;
                 return;
             }
-            // Ricochet vers l'ennemi le plus proche (hors cible actuelle) à moins de 1000 px
+            // Ricochet toward the nearest enemy (other than the current target) within 1000 px
             ricochet = true;
             nextTarget = null;
             float closest = 1000f;
@@ -3422,8 +3422,8 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
     }
 
     /// <summary>
-    /// Éclairs du Dynamic Pursuer lancés par <see cref="LegacyDynamicPursuer"/> : en 2.0.1.005 ils frappaient tout autour
-    /// d'eux (zone de 60 px) en disparaissant (page : « small area of effect ») ; l'éclair actuel ne le fait plus.
+    /// Dynamic Pursuer bolts fired by <see cref="LegacyDynamicPursuer"/>: in 2.0.1.005 they hit everything around
+    /// them (60 px area) as they disappeared (page: "small area of effect"); the current bolt no longer does.
     /// </summary>
     public class LegacyDynamicPursuerBolts : GlobalProjectile
     {

@@ -19,15 +19,15 @@ using Terraria.GameContent;
 using Terraria.ID;
 using Terraria.ModLoader;
 
-// Lot du 01/12 (13) : armes retirées de Calamity, portées depuis leur dernière version (tools/legacy_extract.py) avec les
-// valeurs du wiki : Aeries, Skullmasher (2022-01), Ancient Crusher (2022-01), Crimsaber (2019-04), Heart Rapier (2020-05),
-// Demonic Pitchfork (2022-01), Shroomerang (2022-06). Pas d'AddRecipes : les recettes viennent du wiki (WikiRecipes).
+// Batch of 01/12 (13): weapons removed from Calamity, ported from their last version (tools/legacy_extract.py) with the
+// wiki values: Aeries, Skullmasher (2022-01), Ancient Crusher (2022-01), Crimsaber (2019-04), Heart Rapier (2020-05),
+// Demonic Pitchfork (2022-01), Shroomerang (2022-06). No AddRecipes: the recipes come from the wiki (WikiRecipes).
 
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Ranged
 {
     /// <summary>
-    /// Wiki: Aeries.txt — fusil automatique (amélioration du Cursed Capper) : avec des Musket Balls, des shockblast rounds
-    /// (projectile de Calamity, deux coups, vol de vie de 5 %). Valeurs du wiki.
+    /// Wiki: Aeries.txt — automatic rifle (upgrade of the Cursed Capper): with Musket Balls, shockblast rounds
+    /// (Calamity projectile, two hits, 5% life steal). Wiki values.
     /// </summary>
     public class Aeries : ModItem
     {
@@ -62,9 +62,9 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Ranged
     }
 
     /// <summary>
-    /// Wiki: Skullmasher.txt — 4 balles très rapides en éventail (AMRShot de Calamity) qui, sur un ennemi, en appellent
-    /// d'autres ; Marked 10 s (infobox). Lâché par The Devourer of Gods en Malice Mode (Malice n'existe pas dans Calamity
-    /// 2.2.2 : recette du wiki seulement, s'il y en a).
+    /// Wiki: Skullmasher.txt — 4 very fast bullets in a fan (Calamity's AMRShot) that, on an enemy, call in
+    /// more; Marked 10 s (infobox). Dropped by The Devourer of Gods in Malice Mode (Malice does not exist in Calamity
+    /// 2.2.2: wiki recipe only, if there is one).
     /// </summary>
     public class Skullmasher : ModItem
     {
@@ -105,7 +105,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Ranged
         }
     }
 
-    /// <summary>Marked 10 s sur les balles du Skullmasher (infobox).</summary>
+    /// <summary>Marked 10 s on the Skullmasher's bullets (infobox).</summary>
     public class SkullmasherMark : GlobalProjectile
     {
         public override bool InstancePerEntity => true;
@@ -122,8 +122,8 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Ranged
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki: Ancient Crusher.txt — chaque coup fait sortir des pointes fossiles là où l'ennemi a été touché ; les pointes d'un
-    /// coup critique font 50 % des dégâts.
+    /// Wiki: Ancient Crusher.txt — each hit makes fossil spikes come out where the enemy was hit; the spikes of a
+    /// critical hit deal 50% of the damage.
     /// </summary>
     public class AncientCrusher : ModItem
     {
@@ -154,8 +154,8 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
     }
 
     /// <summary>
-    /// Wiki: Crimsaber.txt — un coup inflige Ichor 1 s et fait pleuvoir du ciel des jets d'ichor vers le curseur (Ichor 10 s,
-    /// traversent 5 ennemis, pas les blocs). Code de 2019-04 : 4 jets (Golden Shower du jeu) ; valeurs du wiki.
+    /// Wiki: Crimsaber.txt — a hit inflicts Ichor 1 s and rains ichor streams from the sky toward the cursor (Ichor 10 s,
+    /// pierce 5 enemies, not blocks). 2019-04 code: 4 streams (the game's Golden Shower); wiki values.
     /// </summary>
     public class Crimsaber : ModItem
     {
@@ -201,7 +201,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
         }
     }
 
-    /// <summary>Jets d'ichor du Crimsaber : Ichor 10 s.</summary>
+    /// <summary>Crimsaber ichor streams: Ichor 10 s.</summary>
     public class CrimsaberIchor : GlobalProjectile
     {
         public override bool InstancePerEntity => true;
@@ -214,7 +214,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
         }
     }
 
-    /// <summary>Wiki: Heart Rapier.txt — lance (IA de lance de Calamity) qui soigne de 5 PV à chaque ennemi touché.</summary>
+    /// <summary>Wiki: Heart Rapier.txt — spear (Calamity's spear AI) that heals 5 HP for each enemy hit.</summary>
     public class HeartRapier : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;
@@ -243,7 +243,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
 
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Magic
 {
-    /// <summary>Wiki: Demonic Pitchfork.txt — baguette qui tire une fourche démoniaque qui traverse 2 ennemis.</summary>
+    /// <summary>Wiki: Demonic Pitchfork.txt — wand that fires a demonic pitchfork that pierces 2 enemies.</summary>
     public class DemonicPitchfork : ModItem
     {
         public override void SetStaticDefaults()
@@ -278,8 +278,8 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Magic
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Rogue
 {
     /// <summary>
-    /// Wiki: Shroomerang.txt — boomerang lent à longue portée qui traverse tout ; frappe furtive : Mushy 12 s au joueur quand
-    /// il touche, et des spores qui cherchent (ShroomerangSpore de Calamity). Lâché par Crabulon (WikiLoot).
+    /// Wiki: Shroomerang.txt — slow long-range boomerang that goes through everything; stealth strike: Mushy 12 s to the player when
+    /// it hits, and homing spores (Calamity's ShroomerangSpore). Dropped by Crabulon (WikiLoot).
     /// </summary>
     public class Shroomerang : ModItem
     {
@@ -419,7 +419,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Magic
 
 namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
 {
-    /// <summary>Boomerang du Shroomerang (IA du Wooden Boomerang) ; furtif : spores toutes les 15 images, Mushy 12 s au joueur.</summary>
+    /// <summary>Shroomerang boomerang (Wooden Boomerang AI); stealth: spores every 15 frames, Mushy 12 s to the player.</summary>
     public class LegacyShroomerangProj : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Legacy/Items/Weapons/Rogue/Shroomerang";

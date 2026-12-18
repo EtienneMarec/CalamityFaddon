@@ -15,10 +15,10 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Projectiles.Magic
 {
     /// <summary>
-    /// Burning Sea (BrimstoneFireball, lot du 05/12, 144 ; refait par Calamity) : boule de feu qui tombe, rebondit trois fois,
-    /// traverse deux ennemis et dure 5 s ; Brimstone Flames 2 s. Dans l'eau, elle devient trois ou quatre flammes à tête
-    /// chercheuse à 135 % des dégâts (valeurs de la page ; 2.0.1.005 : deux ou trois à 85 %, une seule réserve de 4 pour
-    /// les rebonds et les ennemis).
+    /// Burning Sea (BrimstoneFireball, batch of 05/12, 144; remade by Calamity): falling fireball that bounces three times,
+    /// pierces two enemies and lasts 5 s; Brimstone Flames 2 s. In water, it becomes three or four homing
+    /// flames at 135% damage (values from the page; 2.0.1.005: two or three at 85%, a single pool of 4 for
+    /// bounces and enemies).
     /// </summary>
     public class LegacyBrimstoneFireball : ModProjectile
     {
@@ -89,7 +89,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Magic
         public override bool OnTileCollide(Vector2 oldVelocity)
         {
             SoundEngine.PlaySound(SoundID.Item20, Projectile.position);
-            // Trois rebonds (localAI[1]), indépendants des ennemis traversés
+            // Three bounces (localAI[1]), independent of the enemies pierced
             if (++Projectile.localAI[1] > 3f)
                 return true;
             if (Projectile.velocity.X != oldVelocity.X)
@@ -111,7 +111,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Magic
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(ModContent.BuffType<BrimstoneFlames>(), 120);
     }
 
-    /// <summary>Burning Sea (BrimstoneHomer) : petite flamme qui monte puis cherche les ennemis ; Brimstone Flames 2 s.</summary>
+    /// <summary>Burning Sea (BrimstoneHomer): small flame that rises, then seeks enemies; Brimstone Flames 2 s.</summary>
     public class LegacyBrimstoneHomer : ModProjectile
     {
         public override void SetDefaults()
@@ -140,8 +140,8 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Magic
     }
 
     /// <summary>
-    /// Primordial Earth (SupremeDustProjectile, lot du 05/12, 144 ; refait par Calamity) : grand nuage de poussière qui
-    /// traverse les blocs et quatre ennemis ; chaque ennemi touché fait éclater un petit nuage (LegacySupremeDustBurst).
+    /// Primordial Earth (SupremeDustProjectile, batch of 05/12, 144; remade by Calamity): large dust cloud that
+    /// goes through blocks and four enemies; each enemy hit bursts a small cloud (LegacySupremeDustBurst).
     /// </summary>
     public class LegacySupremeDust : ModProjectile
     {
@@ -168,7 +168,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Magic
             DustAI(Projectile, false);
         }
 
-        /// <summary>Poussière de sable (32) des deux nuages, plus discrète pour l'éclat.</summary>
+        /// <summary>Sand dust (32) of both clouds, fainter for the burst.</summary>
         internal static void DustAI(Projectile projectile, bool burst)
         {
             if (projectile.ai[0] > 7f)
@@ -205,8 +205,8 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Magic
     }
 
     /// <summary>
-    /// Primordial Earth (SupremeDustFlakProjectile) : éclat de poussière qui reste sur place environ une seconde (page ; 25
-    /// images dans le code de 2.0.1.005) et blesse deux ennemis.
+    /// Primordial Earth (SupremeDustFlakProjectile): dust burst that stays in place for about one second (page; 25
+    /// frames in the 2.0.1.005 code) and hurts two enemies.
     /// </summary>
     public class LegacySupremeDustBurst : ModProjectile
     {
@@ -235,8 +235,8 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Magic
     }
 
     /// <summary>
-    /// Ion Blaster et Apoctosis Array (IonBlast, lot du 05/12, 145 ; refait par Calamity) : boule d'ions qui accélère puis
-    /// explose (petite zone) ; Brimstone Flames 2 s. Taille et dégâts fixés au tir selon la mana (FullFandomRefontesMagic).
+    /// Ion Blaster and Apoctosis Array (IonBlast, batch of 05/12, 145; remade by Calamity): ion ball that speeds up, then
+    /// explodes (small area); Brimstone Flames 2 s. Size and damage set when fired, from mana (FullFandomRefontesMagic).
     /// </summary>
     public class LegacyIonBlast : ModProjectile
     {
@@ -293,8 +293,8 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Magic
     }
 
     /// <summary>
-    /// Purge Guzzler (HolyLaser, lot du 05/12, 145 ; refait par Calamity) : rayon sacré instantané qui traverse deux ennemis,
-    /// Holy Flames 3 s ; chaque ennemi touché fait une explosion de feu (On Fire! 3 s, LegacyDragonsBreathBlast rendue magique).
+    /// Purge Guzzler (HolyLaser, batch of 05/12, 145; remade by Calamity): instant holy beam that pierces two enemies,
+    /// Holy Flames 3 s; each enemy hit makes a fire explosion (On Fire! 3 s, LegacyDragonsBreathBlast made magic).
     /// </summary>
     public class LegacyHolyLaser : ModProjectile
     {
@@ -335,7 +335,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Magic
         }
     }
 
-    /// <summary>Vitriolic Viper (VitriolicViperSpit, lot du 05/12, 145 ; refait par Calamity) : crachat acide, Sulphuric Poisoning 1 s.</summary>
+    /// <summary>Vitriolic Viper (VitriolicViperSpit, batch of 05/12, 145; remade by Calamity): acid spit, Sulphuric Poisoning 1 s.</summary>
     public class LegacyViperSpit : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/Magic/VitriolicViperSpit";
@@ -366,8 +366,8 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Magic
     }
 
     /// <summary>
-    /// Vitriolic Viper (VitriolicViperFang) : croc plus lent qui traverse trois ennemis (page ; quatre dans le code de
-    /// 2.0.1.005), Sulphuric Poisoning 3 s.
+    /// Vitriolic Viper (VitriolicViperFang): slower fang that pierces three enemies (page; four in the
+    /// 2.0.1.005 code), Sulphuric Poisoning 3 s.
     /// </summary>
     public class LegacyViperFang : ModProjectile
     {
@@ -411,8 +411,8 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Magic
     }
 
     /// <summary>
-    /// Deathhail Staff (DeathhailBeam, lot du 05/12, 146) : le rayon de nébuleuse de Calamity, inchangé sauf ses effets :
-    /// On Fire! 3 s et Frostburn 1,5 s (infobox ; God Slayer Inferno chez Calamity), huit ennemis au plus (page).
+    /// Deathhail Staff (DeathhailBeam, batch of 05/12, 146): Calamity's nebula beam, unchanged except for its effects:
+    /// On Fire! 3 s and Frostburn 1.5 s (infobox; God Slayer Inferno in Calamity), eight enemies at most (page).
     /// </summary>
     public class LegacyDeathhailBeam : CalamityMod.Projectiles.Magic.DeathhailBeam, ILocalizedModType
     {
@@ -434,9 +434,9 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Magic
     }
 
     /// <summary>
-    /// Primordial Ancient (Ancient, lot du 05/12, 146 ; refait par Calamity) : énorme souffle de poussière (sprite de
-    /// 2.0.1.005, 6 images) qui traverse les blocs et cinq ennemis, éclate au sixième ; toutes les 30 mises à jour, trois
-    /// petits souffles (LegacyAncientSmall, 50 % des dégâts) partent en éventail.
+    /// Primordial Ancient (Ancient, batch of 05/12, 146; remade by Calamity): huge dust blast (sprite from
+    /// 2.0.1.005, 6 frames) that goes through blocks and five enemies, bursts on the sixth; every 30 updates, three
+    /// small blasts (LegacyAncientSmall, 50% damage) fan out.
     /// </summary>
     public class LegacyAncient : ModProjectile
     {
@@ -475,7 +475,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Magic
             Animate(Projectile, 4, 2.0f, 1.25f, 3f, 2f, 1.5f, 1.1f, 2f, 1.5f);
         }
 
-        /// <summary>Animation, rotation et poussière jaune (22) communes aux deux souffles (valeurs de 2.0.1.005).</summary>
+        /// <summary>Animation, rotation and yellow dust (22) shared by both blasts (values from 2.0.1.005).</summary>
         internal static void Animate(Projectile projectile, int start, float bigScale, float smallScale, float bigSpeed, float speed,
             float bigScale2, float smallScale2, float bigSpeed2, float speed2)
         {
@@ -497,7 +497,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Magic
                 else
                     dust.scale *= smallScale;
                 dust.velocity *= speed;
-                // 2.0.1.005 recréait une poussière sans la garder et modifiait encore la première
+                // 2.0.1.005 created a dust without keeping it and changed the first one again
                 Dust.NewDust(projectile.position, projectile.width, projectile.height, 22, projectile.velocity.X * 0.2f, projectile.velocity.Y * 0.2f, 100);
                 if (Main.rand.NextBool(3))
                 {
@@ -513,7 +513,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Magic
             projectile.rotation += 0.3f * projectile.direction;
         }
 
-        /// <summary>Tourbillon de poussière au bord du souffle.</summary>
+        /// <summary>Dust swirl at the edge of the blast.</summary>
         internal static void SwirlDust(Projectile projectile)
         {
             for (int i = 0; i < 20; i++)
@@ -537,7 +537,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Magic
         }
     }
 
-    /// <summary>Primordial Ancient (Ancient2) : petit souffle de poussière (moitié de taille) qui traverse quatre ennemis.</summary>
+    /// <summary>Primordial Ancient (Ancient2): small dust blast (half size) that pierces four enemies.</summary>
     public class LegacyAncientSmall : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Legacy/Projectiles/Magic/LegacyAncient";
@@ -578,8 +578,8 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Magic
     }
 
     /// <summary>
-    /// Thunderstorm (ThunderstormShot, lot du 05/12, 147 ; retiré de Calamity) : balle de plasma invisible très rapide
-    /// (traînée de poussière verte) qui explose (petite zone, cercle vert) et fait pleuvoir cinq petites balles autour.
+    /// Thunderstorm (ThunderstormShot, batch of 05/12, 147; removed from Calamity): very fast invisible plasma bullet
+    /// (green dust trail) that explodes (small area, green circle) and rains five small bullets around.
     /// </summary>
     public class LegacyThunderstormShot : ModProjectile
     {
@@ -603,7 +603,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Magic
                 Trail(Projectile, 1f);
         }
 
-        /// <summary>Traînée de poussières verte (107) et blanche (229).</summary>
+        /// <summary>Green (107) and white (229) dust trail.</summary>
         internal static void Trail(Projectile projectile, float scale)
         {
             for (int i = 0; i < 5; i++)
@@ -619,7 +619,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Magic
             }
         }
 
-        /// <summary>Cercle décoratif de l'explosion.</summary>
+        /// <summary>Decorative circle of the explosion.</summary>
         internal static void Ring(Projectile projectile, int type, float radius, float scale)
         {
             for (int i = 0; i < 36; i++)
@@ -652,7 +652,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Magic
         }
     }
 
-    /// <summary>Thunderstorm (ThunderstormShotSplit) : petite balle de plasma qui tombe, traverse les blocs pendant 3 s, puis explose.</summary>
+    /// <summary>Thunderstorm (ThunderstormShotSplit): small falling plasma bullet, goes through blocks for 3 s, then explodes.</summary>
     public class LegacyThunderstormShotSplit : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -692,8 +692,8 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Magic
     }
 
     /// <summary>
-    /// Sanguine Flare (SanguineFlareProj, lot du 05/12, 148 ; refait par Calamity) : orbe rouge qui traverse les blocs et
-    /// ondule au bout de 3 s ; Brimstone Flames 2 s et 1 PV rendu au joueur par ennemi touché. Sprite de Calamity, inchangé.
+    /// Sanguine Flare (SanguineFlareProj, batch of 05/12, 148; remade by Calamity): red orb that goes through blocks and
+    /// waves after 3 s; Brimstone Flames 2 s and 1 HP given back to the player per enemy hit. Calamity's sprite, unchanged.
     /// </summary>
     public class LegacySanguineFlare : ModProjectile
     {
@@ -776,8 +776,8 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Magic
     }
 
     /// <summary>
-    /// Shadowbolt Staff (Shadowbolt, lot du 05/12, 148 ; refait par Calamity) : rayon violet instantané qui rebondit 8 fois
-    /// (+15 % de dégâts par rebond) et traverse les ennemis (+10 % par ennemi ; 6 au plus, code de 2.0.1.005).
+    /// Shadowbolt Staff (Shadowbolt, batch of 05/12, 148; remade by Calamity): instant purple beam that bounces 8 times
+    /// (+15% damage per bounce) and pierces enemies (+10% per enemy; 6 at most, 2.0.1.005 code).
     /// </summary>
     public class LegacyShadowbolt : ModProjectile
     {
@@ -817,9 +817,9 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Magic
     }
 
     /// <summary>
-    /// Viscera (VisceraBeam, lot du 05/12, 148 ; refait par Calamity) : rayon de sang instantané qui rebondit et traverse
-    /// (9 en tout) ; chaque ennemi touché soigne le joueur, 1 PV au départ multiplié par 1,4 à chaque rebond ou ennemi
-    /// (page ; 1,25 dans le code de 2.0.1.005).
+    /// Viscera (VisceraBeam, batch of 05/12, 148; remade by Calamity): instant blood beam that bounces and pierces
+    /// (9 in total); each enemy hit heals the player, 1 HP at first, multiplied by 1.4 on each bounce or enemy
+    /// (page; 1.25 in the 2.0.1.005 code).
     /// </summary>
     public class LegacyVisceraBeam : ModProjectile
     {
@@ -862,7 +862,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Magic
                 BeamDust(Projectile, 5, 0.1f);
         }
 
-        /// <summary>Rebond sur les blocs (vitesse inversée sur l'axe bloqué).</summary>
+        /// <summary>Bounce on blocks (velocity reversed on the blocked axis).</summary>
         internal static void Bounce(Projectile projectile, Vector2 oldVelocity)
         {
             if (projectile.velocity.X != oldVelocity.X)
@@ -871,7 +871,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Magic
                 projectile.velocity.Y = -oldVelocity.Y;
         }
 
-        /// <summary>Traînée de poussière des rayons (comme le Shadowbeam Staff).</summary>
+        /// <summary>Dust trail of the beams (like the Shadowbeam Staff).</summary>
         internal static void BeamDust(Projectile projectile, int type, float slow)
         {
             for (int i = 0; i < 4; i++)
@@ -884,7 +884,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Magic
             }
         }
 
-        /// <summary>Soin du joueur (pas sur les ennemis qui ne soignent pas, ni sous Moon Leech).</summary>
+        /// <summary>Heals the player (not on enemies that do not heal, nor under Moon Leech).</summary>
         internal static void HealOwner(Projectile projectile, NPC target, int amount)
         {
             Player player = Main.player[projectile.owner];
@@ -895,9 +895,9 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Magic
     }
 
     /// <summary>
-    /// Phantasmal Fury (PhantasmalFuryProj, lot du 05/12, 148 ; refait par Calamity) : âme fantôme (sprite de Calamity, 4
-    /// images, inchangé) qui laisse des petits fantômes à tête chercheuse (toutes les 10 images) et en libère 8 en
-    /// éclatant.
+    /// Phantasmal Fury (PhantasmalFuryProj, batch of 05/12, 148; remade by Calamity): ghost soul (Calamity's sprite, 4
+    /// frames, unchanged) that leaves small homing ghosts (every 10 frames) and releases 8 of them when it
+    /// bursts.
     /// </summary>
     public class LegacyPhantasmalFury : ModProjectile
     {
@@ -948,7 +948,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Magic
                 Dust.NewDust(Projectile.position, Projectile.width, Projectile.height, 175, 0f, 0f, 100);
             if (Projectile.owner != Main.myPlayer)
                 return;
-            // Huit fantômes, par paires opposées (angles de 2.0.1.005)
+            // Eight ghosts, in opposite pairs (angles from 2.0.1.005)
             double startAngle = System.Math.Atan2(Projectile.velocity.X, Projectile.velocity.Y) - 30f * 0.0174f / 2;
             double deltaAngle = 30f * 0.0174f / 8f;
             for (int i = 0; i < 4; i++)
@@ -967,7 +967,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Magic
         }
     }
 
-    /// <summary>Phantasmal Fury (Phantom) : petit fantôme qui cherche les ennemis (300 px) et en traverse deux.</summary>
+    /// <summary>Phantasmal Fury (Phantom): small ghost that seeks enemies (300 px) and pierces two of them.</summary>
     public class LegacyPhantom : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/Magic/Phantom";
@@ -995,9 +995,9 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Magic
     }
 
     /// <summary>
-    /// Shadecrystal Barrage (ShadecrystalProjectile, lot du 05/12, 149 ; refait par Calamity) : cristal violet qui ralentit
-    /// et rétrécit après 1,5 s ; Frostburn 2 s. Se brise sur les blocs (page : « ne ricoche jamais » ; il rebondissait
-    /// dans le code de 2.0.1.005). Sprite de Calamity, inchangé.
+    /// Shadecrystal Barrage (ShadecrystalProjectile, batch of 05/12, 149; remade by Calamity): purple crystal that slows down
+    /// and shrinks after 1.5 s; Frostburn 2 s. Shatters on blocks (page: "never ricochets"; it bounced
+    /// in the 2.0.1.005 code). Calamity's sprite, unchanged.
     /// </summary>
     public class LegacyShadecrystal : ModProjectile
     {
@@ -1051,8 +1051,8 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Magic
     }
 
     /// <summary>
-    /// Plasma Rifle (PlasmaShot, lot du 05/12, 150 ; refait par Calamity) : tir de plasma invisible (traînée verte) qui
-    /// explose en 20 à 30 nuages toxiques (ceux du Toxic Flask, rendus magiques).
+    /// Plasma Rifle (PlasmaShot, batch of 05/12, 150; remade by Calamity): invisible plasma shot (green trail) that
+    /// explodes into 20 to 30 toxic clouds (those of the Toxic Flask, made magic).
     /// </summary>
     public class LegacyPlasmaShot : ModProjectile
     {
@@ -1109,7 +1109,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Magic
         }
     }
 
-    /// <summary>Plasma Rifle (PlasmaBolt) : petit trait de plasma rapide du clic droit.</summary>
+    /// <summary>Plasma Rifle (PlasmaBolt): small fast plasma bolt of the right click.</summary>
     public class LegacyPlasmaBolt : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";

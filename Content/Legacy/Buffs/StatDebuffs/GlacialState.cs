@@ -9,11 +9,11 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Buffs.StatDebuffs
 {
     /// <summary>
-    /// Wiki: Glacial State.txt — debuff retiré de Calamity : « ne peut plus bouger et la défense est brisée ». [choix] du
-    /// 30/11 : vraiment immobile (le code de 2.0.1.005, vitesse x0,9 par tick, ne se voyait pas sur un ennemi qui marche :
-    /// retour de test de l'Arctic Arrow) ; il peut seulement tomber ; défense à 0 pendant l'effet (le wiki ne donne pas de
-    /// chiffre) ; sans effet sur les boss (règle actuelle de Calamity pour les ralentissements).
-    /// Joueur : vitesse horizontale divisée par deux.
+    /// Wiki: Glacial State.txt — debuff removed from Calamity: "can no longer move and defense is broken". [choix] of
+    /// 30/11: truly motionless (the 2.0.1.005 code, speed x0.9 per tick, was not visible on a walking enemy:
+    /// Arctic Arrow test feedback); it can only fall; defense at 0 during the effect (the wiki gives no
+    /// number); no effect on bosses (Calamity's current rule for slowdowns).
+    /// Player: horizontal speed halved.
     /// </summary>
     public class GlacialState : ModBuff
     {

@@ -9,7 +9,7 @@ using Terraria.ModLoader;
 
 namespace CalamityFandom.Content.Legacy.Projectiles.Melee
 {
-    /// <summary>Décharge du Eutrophic Scimitar : arrêtée par les blocs, Eutrophication 0,5 s (infobox du wiki ; 1 s dans le code de 2.0.1.005).</summary>
+    /// <summary>Eutrophic Scimitar discharge: stopped by blocks, Eutrophication 0.5 s (wiki infobox; 1 s in the 2.0.1.005 code).</summary>
     public class EutrophicScimitarProj : ModProjectile
     {
         public override void SetStaticDefaults() => Main.projFrames[Type] = 3;

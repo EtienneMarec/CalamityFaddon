@@ -12,9 +12,9 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Magic
 {
     /// <summary>
-    /// Wiki: Wrath of the Ancients.txt — tome qui pose une pulsation d'énergie au curseur ; elle libère des esprits à tête
-    /// chercheuse à intervalles (GranitePulse / GraniteEnergy). Lâché par les Necromancer (infobox, WikiLoot). Retiré de
-    /// Calamity après 2.0.1.005. Valeurs du wiki : rareté 8, vente 16 or ; élément par les données du wiki.
+    /// Wiki: Wrath of the Ancients.txt — tome that places an energy pulse at the cursor; it releases homing
+    /// spirits at intervals (GranitePulse / GraniteEnergy). Dropped by Necromancers (infobox, WikiLoot). Removed from
+    /// Calamity after 2.0.1.005. Wiki values: rarity 8, sells for 16 gold; element from the wiki data.
     /// </summary>
     public class WrathoftheAncients : ModItem
     {

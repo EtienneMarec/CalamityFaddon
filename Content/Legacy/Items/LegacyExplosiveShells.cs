@@ -12,8 +12,8 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Ammo
 {
     /// <summary>
-    /// Wiki: Explosive Shotgun Shell.txt — munition réservée au Hydra (pile de 6), vendue par l'Arms Dealer quand le joueur
-    /// a un Hydra dans son inventaire. [choix] Vendue en Full Fandom seulement : le Hydra de Calamity++ tire des balles.
+    /// Wiki: Explosive Shotgun Shell.txt — ammo reserved for the Hydra (stack of 6), sold by the Arms Dealer when the player
+    /// has a Hydra in their inventory. [choix] Sold in Full Fandom only: the Calamity++ Hydra fires bullets.
     /// </summary>
     public class ExplosiveShells : ModItem
     {
@@ -52,8 +52,8 @@ namespace CalamityFandom.Content.Legacy.Items.Ammo
 namespace CalamityFandom.Content.Legacy.Projectiles.Typeless
 {
     /// <summary>
-    /// Balle des Explosive Shotgun Shells : très rapide, explose au contact (ennemi ou bloc) ; la balle et l'explosion
-    /// ajoutent chacune 0,25 % des PV max de la cible (page du Hydra) ; jamais de critique.
+    /// Explosive Shotgun Shells bullet: very fast, explodes on contact (enemy or block); the bullet and the explosion
+    /// each add 0.25% of the target's max HP (Hydra page); never a crit.
     /// </summary>
     public class ExplosiveShotgunShell : ModProjectile
     {

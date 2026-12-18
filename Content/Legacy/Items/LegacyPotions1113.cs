@@ -9,13 +9,13 @@ using Terraria;
 using Terraria.ID;
 using Terraria.ModLoader;
 
-// Calamitas' Brew : retirée avant 2.0.1.005 (dernière version mensuelle 2022-10), recettes du wiki.
+// Calamitas' Brew: removed before 2.0.1.005 (last monthly version 2022-10), wiki recipes.
 
 namespace CalamityFandom.Content.Legacy.Items.Potions
 {
     /// <summary>
-    /// Wiki: Calamitas_ Brew.txt — buff Abyssal Weapon 15 min : +5 % de vitesse de déplacement, les coups de mêlée et de spy
-    /// infligent Abyssal Flames (6 s une fois sur quatre, sinon 4 s ou 2 s à chances égales).
+    /// Wiki: Calamitas_ Brew.txt — Abyssal Weapon buff 15 min: +5% movement speed, melee and spy hits
+    /// inflict Abyssal Flames (6 s one time in four, otherwise 4 s or 2 s with equal chances).
     /// </summary>
     public class CalamitasBrew : LegacyBuffPotion
     {
@@ -37,7 +37,7 @@ namespace CalamityFandom.Content.Legacy.Buffs.Potions
         }
     }
 
-    /// <summary>Abyssal Flames sur les coups de mêlée et de spy (armes et projectiles) ; flammes autour de la lame.</summary>
+    /// <summary>Abyssal Flames on melee and spy hits (weapons and projectiles); flames around the blade.</summary>
     public class AbyssalWeaponPlayer : ModPlayer
     {
         public bool Active;

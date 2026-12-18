@@ -15,8 +15,8 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Projectiles.Melee
 {
     /// <summary>
-    /// Wiki: Cosmic Shiv.txt — estoc du Cosmic Shiv de 2.0.1.005 (Full Fandom, Common/Legacy/FullFandomLegacyWeapons) : tire un
-    /// orbe cosmique à tête chercheuse (moitié des dégâts) ; contact : Brimstone Flames, Frostburn, Holy Flames et God Slayer
+    /// Wiki: Cosmic Shiv.txt — thrust of the 2.0.1.005 Cosmic Shiv (Full Fandom, Common/Legacy/FullFandomLegacyWeapons): fires a
+    /// homing cosmic orb (half damage); contact: Brimstone Flames, Frostburn, Holy Flames and God Slayer
     /// Inferno 2 s (page).
     /// </summary>
     public class CosmicShivProj : BaseShortswordProjectile
@@ -34,7 +34,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
             Projectile.timeLeft = 360;
             Projectile.extraUpdates = 1;
             Projectile.hide = true;
-            // Un coup par estoc (le vieux code touchait à l'aller et au retour)
+            // One hit per thrust (the old code hit on the way out and back)
             Projectile.usesLocalNPCImmunity = true;
             Projectile.localNPCHitCooldown = -1;
         }
@@ -69,8 +69,8 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
     }
 
     /// <summary>
-    /// Orbe cosmique : ondule tant qu'il n'a pas de cible, puis fonce sur l'ennemi le plus proche. Au contact : 3 lames
-    /// arrivent du bord de l'écran et 6 à 10 étoiles tombent sur l'ennemi ; à sa disparition, explosion de 80 px.
+    /// Cosmic orb: waves while it has no target, then rushes at the nearest enemy. On contact: 3 blades
+    /// come from the edge of the screen and 6 to 10 stars fall on the enemy; when it disappears, 80 px explosion.
     /// </summary>
     public class CosmicShivBall : ModProjectile
     {
@@ -84,7 +84,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
 
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
 
-        /// <summary>Les quatre debuffs de l'arme (page : 2 s au contact, 1 s pour l'orbe et les lames).</summary>
+        /// <summary>The weapon's four debuffs (page: 2 s on contact, 1 s for the orb and the blades).</summary>
         public static void Inflict(NPC target, int ticks)
         {
             target.AddBuff(ModContent.BuffType<BrimstoneFlames>(), ticks);
@@ -136,7 +136,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
             }
             else
             {
-                // Ondulation (« travel in a sine-wave pattern »)
+                // Waving ("travel in a sine-wave pattern")
                 Projectile.ai[0]++;
                 Projectile.velocity.Y = startingVelocityY + (float)(Math.Cos(Projectile.ai[0] / 12.0 + randomAngleDelta) * 7.0);
             }
@@ -146,7 +146,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
         {
             if (Projectile.owner == Main.myPlayer)
             {
-                // Lames venues du bord de l'écran
+                // Blades coming from the edge of the screen
                 for (int i = 0; i < 3; i++)
                 {
                     int side = Main.rand.NextBool().ToDirectionInt();
@@ -155,7 +155,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
                     Projectile.NewProjectile(Projectile.GetSource_FromThis(), spawn, velocity, ModContent.ProjectileType<CosmicShivBlade>(),
                         Projectile.damage, Projectile.knockBack * 0.1f, Projectile.owner);
                 }
-                // Pluie d'étoiles
+                // Star rain
                 int starMax = Main.rand.Next(6, 11);
                 for (int i = -starMax / 2; i < starMax / 2; i++)
                 {
@@ -170,7 +170,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
 
         public override void OnKill(int timeLeft)
         {
-            // Étoile de poussière, puis explosion (le vieux code frappait les ennemis à la main : ici, la hitbox grandit)
+            // Dust star, then explosion (the old code hit enemies by hand: here, the hitbox grows)
             float rand2PI = Main.rand.NextFloat(MathHelper.TwoPi);
             const int PetalCount = 5;
             const float Speed = 12f;
@@ -195,7 +195,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
         }
     }
 
-    /// <summary>Lame cosmique : arrive en arc, rebondit sur chaque ennemi touché en grandissant (12 coups), 1/15 des dégâts après le premier.</summary>
+    /// <summary>Cosmic blade: comes in an arc, bounces off each enemy hit while growing (12 hits), 1/15 of the damage after the first.</summary>
     public class CosmicShivBlade : ModProjectile
     {
         private const int PenetrateMax = 12;
@@ -213,7 +213,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
             Projectile.tileCollide = false;
             Projectile.timeLeft = 290;
             Projectile.DamageType = DamageClass.Melee;
-            // Toutes les lames peuvent toucher le même ennemi (le vieux code remettait son immunité à 0)
+            // All blades can hit the same enemy (the old code reset its immunity to 0)
             Projectile.usesLocalNPCImmunity = true;
             Projectile.localNPCHitCooldown = 10;
         }
@@ -278,7 +278,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
         public override Color? GetAlpha(Color lightColor) => new Color(124, Main.DiscoG, 255, Projectile.alpha);
     }
 
-    /// <summary>Étoile qui tombe sur l'ennemi touché par l'orbe (son de la Starfury).</summary>
+    /// <summary>Star that falls on the enemy hit by the orb (Starfury sound).</summary>
     public class GalaxyStar : ModProjectile
     {
         private bool playedSound;

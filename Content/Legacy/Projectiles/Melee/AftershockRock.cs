@@ -8,7 +8,7 @@ using Terraria.ModLoader;
 
 namespace CalamityFandom.Content.Legacy.Projectiles.Melee
 {
-    /// <summary>Rocher de l'Aftershock : roule comme celui du Staff of Earth, 6 coups (perce 5 ennemis).</summary>
+    /// <summary>Aftershock boulder: rolls like the Staff of Earth's, 6 hits (pierces 5 enemies).</summary>
     public class AftershockRock : ModProjectile
     {
         public override void SetDefaults()

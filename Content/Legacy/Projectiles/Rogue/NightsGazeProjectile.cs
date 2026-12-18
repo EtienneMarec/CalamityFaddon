@@ -14,12 +14,12 @@ using Terraria.ModLoader;
 
 namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
 {
-    /// <summary>Lance de Night's Gaze : se brise sur un ennemi en étoiles et étincelles ; en furtivité, sème des étoiles à tête chercheuse.</summary>
+    /// <summary>Night's Gaze spear: shatters on an enemy into stars and sparks; in stealth, sows homing stars.</summary>
     public class NightsGazeProjectile : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Legacy/Items/Weapons/Rogue/NightsGaze";
 
-        // Wiki: Moon Burnt 5 secondes pour la lance (l'ancien code utilisait le temps de vie restant)
+        // Wiki: Moon Burnt 5 seconds for the spear (the old code used the remaining lifetime)
         private const int SpearDebuffTime = 300;
 
         public override void SetStaticDefaults()

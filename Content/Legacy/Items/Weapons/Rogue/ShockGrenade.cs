@@ -15,10 +15,10 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Legacy.Items.Weapons.Rogue
 {
     /// <summary>
-    /// Wiki: Shock Grenade.txt — grenade de spy retirée de Calamity : explose en éclairs (Electrified 2 s) et en onde de
-    /// choc (Electrified 3 s) ; attaque furtive : aura de Tesla (projectile encore dans Calamity) et éclairs à tête
-    /// chercheuse. Valeurs du wiki : use 17 (18 dans le vieux code), pile 9999, rareté 8, vente 20 argent. Recette du
-    /// wiki (WikiRecipes : 2 Grenade, 1 Bomb, 5 Stratus Brick → 100), éléments Magic/Electricity par le système d'éléments.
+    /// Wiki: Shock Grenade.txt — spy grenade removed from Calamity: explodes into lightning bolts (Electrified 2 s) and a
+    /// shockwave (Electrified 3 s); stealth strike: Tesla aura (projectile still in Calamity) and homing
+    /// lightning bolts. Wiki values: use 17 (18 in the old code), stack 9999, rarity 8, sells for 20 silver. Recipe from the
+    /// wiki (WikiRecipes: 2 Grenade, 1 Bomb, 5 Stratus Brick → 100), Magic/Electricity elements through the element system.
     /// </summary>
     public class ShockGrenade : RogueWeapon
     {

@@ -12,7 +12,7 @@ using Terraria.ModLoader;
 
 namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
 {
-    /// <summary>Étoile de Night's Gaze. ai[0] = 1 : à tête chercheuse (furtivité) ; sinon ralentit après ai[1] ticks.</summary>
+    /// <summary>Night's Gaze star. ai[0] = 1: homing (stealth); otherwise slows down after ai[1] ticks.</summary>
     public class NightsGazeStar : ModProjectile
     {
         public const int Lifetime = 150;
