@@ -2785,6 +2785,19 @@ Créer un personnage avec ce nom
       **La Ruga dans Caelus** : après la Mechanical Horde et une La Ruga vaincue, elle apparaît
       parfois (rarement) tout en haut de Caelus, dans le dernier dixième de la hauteur
 
+## 230. Lot du 18/12 : ambiance de The Void et de Caelus
+
+`/wikigive Depth Hair Dye` · `/wikivoid` · `/wikicaelus`
+
+- [ ] **The Void, éclairage** (`/wikivoid`, éclairage Color ou White) : une torche tenue éclaire la face des blocs voisins,
+      mais rien derrière un bloc (noir complet) ; avec Night Owl, pas plus clair ; les glowmasks (yeux, etc.) restent
+      visibles. En sortant de The Void, l'éclairage du monde principal est normal tout de suite.
+- [ ] **Caelus, soleil** (`/wikicaelus`, de jour) : à l'arrivée, soleil vanilla ; en montant, il blanchit peu à peu et
+      devient le disque blanc « Caelus Sun » à 7,5 % d'altitude (là où le souffle commence à baisser) ; en éclipse,
+      soleil d'éclipse normal.
+- [ ] **Caelus, Depth Hair Dye** : teinture appliquée chez le Stylist, cheveux noirs au-dessus de 7,5 % d'altitude,
+      couleurs habituelles en dessous et dans le monde principal ; aussi sur la carte (icône du joueur).
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (14/12) **Abyssal Flames sur Supreme Calamitas** : la page fait infliger Abyssal Flames par ses tirs (3 à 15 s) ;

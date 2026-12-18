@@ -106,8 +106,9 @@ Dimensions et événements (12-14/12, choix et restes détaillés dans `docs/dec
 
 - [x] The Void, Caelus, The Exosphere, Dragon's Aerie (SubworldLibrary) ; Plagued Jungle, Tarragon Remains, Evil Island,
       Bloody Corn Maze ; sanctuaires du Hallow et de l'Astral ; Mechanical Horde
-- [ ] The Void : noir total hors de la lumière directe ; la Void Queen (décision en attente)
-- [ ] Caelus : soleil qui blanchit, Depth Hair Dye, planétoïdes de Pitchblende et Primordial Ore, Martian Madness
+- [ ] The Void : la Void Queen (décision en attente). Fait le 18/12 : noir total hors de la lumière directe
+- [ ] Caelus : planétoïdes de Pitchblende et Primordial Ore, Martian Madness, lumières seulement dans les maisons
+      respirables (page, « Housing »). Fait le 18/12 : soleil qui blanchit, Depth Hair Dye
 - [ ] The Exosphere : schéma et Auric Quantum Cooling Cell à la fin de la Horde (Draedon présent), musique
 - [ ] Dragon's Aerie : Godseeker, Yharim et l'île fermée pendant son combat, musique, lore des ruines, sprite du portail
 - [ ] Noms secrets : Crab secret, Fanny et Xeroc (décision en attente)

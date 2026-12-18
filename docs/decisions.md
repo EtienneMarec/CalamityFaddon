@@ -6649,8 +6649,16 @@ généré), Glowflies et Chasm Beast (ennemis générés).
   beginning »). [choix] Rock Pools : aucun ennemi tant que le wiki n'en nomme pas ; « higher drop rates » des squelettes
   non appliqué (sans chiffre). Secretary : voir plus bas.
 - La Chasm Beast compte comme créature rare (Lifeform Analyzer), comme l'image « RAREDETECTED » de la page.
-- [technique] Non fait : l'éclairage propre à The Void (un bloc arrête la lumière, noir complet hors de la lumière directe
-  même avec la luminosité au maximum) ; les boîtes à musique (sans page).
+- [technique] Non fait : les boîtes à musique (sans page).
+- Éclairage (18/12, `VoidLighting.cs`) : un bloc qui arrête la lumière (`Main.tileBlockLight`) est éclairé sur sa face, puis
+  la lumière s'arrête : derrière, noir complet. Night Owl n'éclaircit plus rien. Les glowmasks restent visibles (ce n'est
+  pas de l'éclairage). Identique dans les deux modes ([choix], à valider : au plus près du Fandom).
+  - [technique] Moyen : `Player.solidLightDecay = 0` à chaque mise à jour du joueur local (le moteur multiplie par cette
+    valeur l'atténuation dans les blocs, appliquée quand la lumière quitte la case), remis à 1 en sortant ; Night Owl
+    annulé par `ModifyLightingBrightness` (échelle 1 / 1,03, ou 0,97 dans l'ancien moteur soustractif).
+  - [technique] Limites : en éclairage Retro ou Trippy (ancien moteur, qui ignore `solidLightDecay`), la lumière traverse
+    les blocs comme en vanilla, seul Night Owl est annulé ; la lumière contourne encore les angles par l'air (pas de test
+    de ligne de vue, trop coûteux à chaque image).
 - [technique] Auto-test : la génération tourne dans la grille du serveur de test, vérifie que l'arrivée mène au Nest
   (cases libres, liquides compris), compte eau / sable / mousse / coffres et écrit un aperçu `tModLoader/void_preview.ppm`.
 
@@ -6699,7 +6707,15 @@ Page Caelus (addon « Deimos, the Starborn Princess »), entrée par le Q.C.S.T.
   Devourer of Gods) : un coffre encore verrouillé se referme dès qu'on l'ouvre (« This Security Chest unlocks after X. ») ;
   il se remplit en entrant dans Caelus une fois le palier atteint (contenus : `CaelusSecurity.Tiers`). Rendplate : sans
   page, absent.
-- Pas encore : planétoïdes de Pitchblende et Primordial Ore ; le soleil qui blanchit, la Depth Hair Dye, Martian Madness.
+- Pas encore : planétoïdes de Pitchblende et Primordial Ore, Martian Madness, l'éclairage réservé aux maisons respirables.
+- Soleil et Depth Hair Dye (18/12, `CaelusAmbience.cs`), selon l'altitude du joueur local, identiques dans les deux modes
+  ([choix], à valider) :
+  - [choix] le soleil vanilla se fond linéairement dans « Caelus Sun » (blanc) de 0 à 7,5 % ; tout blanc au-dessus. Pendant
+    une éclipse, soleil d'éclipse vanilla. [technique] Hook `On_Main.DrawSunAndMoon` appelé deux fois (soleil vanilla,
+    puis texture remplacée), l'opacité passe par `tempMushroomInfluence`.
+  - [choix] Depth Hair Dye : au-dessus de 7,5 %, cheveux noirs (RVB 25, 25, 25, pour garder un peu de relief), toujours
+    soumis à la lumière ; en dessous, couleurs vanilla selon la profondeur. [technique] Hook `On_Player.GetHairColor`
+    (couvre le dessin du joueur, la carte et les icônes).
   Luminous Altar, Olistene et La Ruga au sommet : faits le 14/12 (sections plus bas).
 - Gravité du haut de la couche de l'espace (facteur 0,25) ; objets lâchés sans gravité (« items ... will stay in place »).
   [technique] Les liquides et les blocs qui tombent ne sont pas figés.
@@ -6718,7 +6734,7 @@ Page Caelus (addon « Deimos, the Starborn Princess »), entrée par le Q.C.S.T.
   Diving Gear +20) ; à zéro, -2 PV par perte (noyade). Les autres objets du tableau ne comptent pas encore. Dans une
   pièce fermée et murée (test du logement des PNJ : 60 à 750 cases, refait toutes les 30 images), on le reprend.
 - [choix] Pêche : une prise sur trois est une Enchanted Starfish ; après le Moon Lord, une sur six un Side Gar.
-- [technique] Pas encore : le soleil propre à Caelus (image « Caelus Sun »).
+- [technique] Soleil propre à Caelus (image « Caelus Sun », `Assets/Caelus/CaelusSun.png`) : fait le 18/12 (plus haut).
 
 ### Q.C.S.T.T. et ses pièces (12/12, `Content/Subworlds/Caelus/CaelusRules.cs`)
 
