@@ -27,7 +27,8 @@ Au cours d'un long lot, mettre à jour « Fait » et « Reste » à chaque étap
    - choix hors wiki → `docs/decisions.md` (**[validé]** / **[choix]** / **[technique]**) ;
    - tests en jeu → `docs/TESTS.md`, nouvelle section numérotée ;
    - avancement, idées, décisions en attente → `docs/ROADMAP.md`.
-3. Réécrire `docs/REPRISE.md` : lot terminé en une ligne, lot suivant proposé.
+3. Réécrire `docs/REPRISE.md` : lot terminé en une ligne, lot suivant proposé. Ce fichier est personnel : il reste
+   hors de git (`.git/info/exclude`), ne jamais l'ajouter à un commit.
 4. Commiter les seuls fichiers du lot, en ajoutant chaque chemin par son nom (d'autres modifications peuvent être en
    cours). Message en anglais, sans attribution à Claude. Ne pas pousser.
 5. Continuer selon la demande de l'utilisateur :
