@@ -38,7 +38,7 @@ namespace CalamityFandom.Content.NPCs.Xeroc
     [AutoloadBossHead]
     public class XerocBoss : ModNPC
     {
-        // États
+        // States
         private const int Intro = 0, Charges = 1, Teleports = 2, GuanDao = 3, QuickCharges = 4, Spirits = 5,
             CrossCharge = 10, OrbitCharges = 11, Lightning = 12, Ending = 20;
 
