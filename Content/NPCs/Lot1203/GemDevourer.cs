@@ -13,12 +13,12 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.NPCs.Lot1203
 {
     /// <summary>
-    /// Wiki: Gem Devourer.txt — mini-boss près du Shimmer (13 % de chances), 550 / 880 / 1220 PV (classique / Expert /
-    /// « Legendary » = Master). Ruée vers le joueur puis retour (15 dégâts), gemmes tirées vers le joueur (25 dégâts) ;
-    /// lâche la Gem Sword.
-    /// [choix] Un seul à la fois ; « 13 % » = part des apparitions près du Shimmer (biome du Shimmer de Terraria) ; corps
-    /// rigide (l'image du wiki d'un seul tenant) tourné dans le sens du mouvement ; 3 salves de 3 gemmes ; dégâts fixes dans
-    /// toutes les difficultés (la page n'en donne qu'un) ; Gem Sword à 100 % ; défense 10, valeur 2 or.
+    /// Wiki: Gem Devourer.txt — mini-boss near the Shimmer (13% chance), 550 / 880 / 1220 HP (classic / Expert /
+    /// "Legendary" = Master). Dashes at the player then back (15 damage), gems shot at the player (25 damage);
+    /// drops the Gem Sword.
+    /// [choix] Only one at a time; "13%" = share of spawns near the Shimmer (Terraria's Shimmer biome); rigid
+    /// body (the wiki image is in one piece) turned in the direction of movement; 3 volleys of 3 gems; fixed damage in
+    /// all difficulties (the page gives only one); Gem Sword at 100%; defense 10, value 2 gold.
     /// </summary>
     public class GemDevourer : ModNPC
     {
@@ -69,7 +69,7 @@ namespace CalamityFandom.Content.NPCs.Lot1203
         {
             if (!spawnInfo.Player.ZoneShimmer || NPC.AnyNPCs(Type))
                 return 0f;
-            // 13 % des apparitions : poids = 0,13 / 0,87 de celui des autres (le poids de base d'un ennemi est 1)
+            // 13% of spawns: weight = 0.13 / 0.87 of the others' (an enemy's base weight is 1)
             return 0.15f;
         }
 
@@ -86,13 +86,13 @@ namespace CalamityFandom.Content.NPCs.Lot1203
             Timer++;
             switch ((int)State)
             {
-                case 0: // tourne autour du joueur
+                case 0: // circles the player
                     Vector2 spot = p.Center + (Timer * 0.03f).ToRotationVector2() * 260f;
                     NPC.velocity = Vector2.Lerp(NPC.velocity, (spot - NPC.Center) * 0.05f, 0.1f);
                     if (Timer >= 120)
                         Switch(Main.rand.NextBool() ? 1 : 3, p);
                     break;
-                case 1: // ruée
+                case 1: // dash
                     if (Timer == 1)
                     {
                         NPC.localAI[0] = NPC.Center.X;
@@ -141,7 +141,7 @@ namespace CalamityFandom.Content.NPCs.Lot1203
         public override bool PreDraw(SpriteBatch spriteBatch, Vector2 screenPos, Color drawColor)
         {
             Texture2D tex = TextureAssets.Npc[Type].Value;
-            // L'image regarde vers la droite, la tête à droite : origine sur le milieu du corps
+            // The image faces right, head on the right: origin at the middle of the body
             Vector2 origin = new(tex.Width * 0.75f, tex.Height / 2f);
             bool left = System.Math.Abs(NPC.rotation) > MathHelper.PiOver2;
             spriteBatch.Draw(tex, NPC.Center - screenPos, null, NPC.GetAlpha(drawColor), NPC.rotation, origin, 1f,
@@ -150,7 +150,7 @@ namespace CalamityFandom.Content.NPCs.Lot1203
         }
     }
 
-    /// <summary>Gemme lancée (ai0 : objet dessiné) ; aussi tirée par la Gem Sword (amie).</summary>
+    /// <summary>Thrown gem (ai0: drawn item); also fired by the Gem Sword (friendly).</summary>
     public class GemDevourerGem : ModProjectile
     {
         public override string Texture => "Terraria/Images/Item_" + ItemID.Diamond;

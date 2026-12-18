@@ -14,22 +14,22 @@ using Terraria.ID;
 using Terraria.ModLoader;
 using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 
-// Lot du 04/12 (121) : Plague Emperor, mini-boss rare de la Jungle après le Moon Lord, avec ses Plague Seekers et Plague
-// Bees (section Summons de la page). Butin et éléments : WikiLoot et ElementData, par le nom.
+// Batch of 04/12 (121): Plague Emperor, rare Jungle mini-boss after the Moon Lord, with its Plague Seekers and Plague
+// Bees (Summons section of the page). Loot and elements: WikiLoot and ElementData, by name.
 
 namespace CalamityFandom.Content.NPCs.PlagueEmperor
 {
     /// <summary>
-    /// Wiki: Plague Emperor.txt — mini-boss rare de la Jungle (Godseeker Mode = après le Moon Lord), contrepartie de la
-    /// Plague du Yggdrasil Ent : 420 000 / 840 000 PV, 40 défense, 20 % de DR, aucun dégât de contact, immunisé à Confused,
-    /// Poisoned et Plague. Immobile au début, il fait naître des Plague Seekers passifs qui attaquent les ennemis qui ne
-    /// sont pas de la Peste dans un rayon de 10 blocs. Si le joueur entre dans ce rayon (ou le touche : « a stray
-    /// projectile... may enrage it »), ses yeux s'allument : les Seekers foncent sur le joueur, il fait naître des Plague
-    /// Bees et tire des roquettes de la Peste à tête chercheuse (140 / 280 dégâts) qui explosent à la mort ou au contact.
-    /// [choix] 1 Seeker par seconde (10 au plus), 1 Bee toutes les 2,5 s (6 au plus), 1 roquette toutes les 1,7 s ;
-    /// apparition : Jungle, poids 0,01, un seul à la fois ; il se calme si le joueur meurt ou s'éloigne de plus de 250 blocs.
-    /// [technique] Roquettes : les PlagueHomingMissile de The Plaguebringer Goliath (Calamity), dégâts de la page ; yeux :
-    /// le sprite repassé en vert lumineux qui pulse (le wiki n'a pas d'image des yeux allumés).
+    /// Wiki: Plague Emperor.txt — rare Jungle mini-boss (Godseeker Mode = after the Moon Lord), counterpart of the
+    /// Yggdrasil Ent's Plague: 420,000 / 840,000 HP, 40 defense, 20% DR, no contact damage, immune to Confused,
+    /// Poisoned and Plague. Motionless at first, it spawns passive Plague Seekers that attack enemies that are not
+    /// from the Plague within 10 blocks. If the player enters that radius (or hits it: "a stray
+    /// projectile... may enrage it"), its eyes light up: the Seekers rush at the player, it spawns Plague
+    /// Bees and fires homing Plague rockets (140 / 280 damage) that explode on death or on contact.
+    /// [choix] 1 Seeker per second (10 at most), 1 Bee every 2.5 s (6 at most), 1 rocket every 1.7 s;
+    /// spawn: Jungle, weight 0.01, only one at a time; it calms down if the player dies or moves more than 250 blocks away.
+    /// [technique] Rockets: The Plaguebringer Goliath's PlagueHomingMissile (Calamity), damage from the page; eyes:
+    /// the sprite recolored in a pulsing bright green (the wiki has no image of the lit eyes).
     /// </summary>
     public class PlagueEmperor : ModNPC
     {
@@ -38,7 +38,7 @@ namespace CalamityFandom.Content.NPCs.PlagueEmperor
 
         private static HashSet<int> plagueTypes;
 
-        /// <summary>PNJ « de la Peste » que les Seekers n'attaquent pas : ceux-ci et les ennemis de la Peste de Calamity.</summary>
+        /// <summary>"Plague" NPCs that the Seekers do not attack: these and Calamity's Plague enemies.</summary>
         public static bool IsPlague(int type)
         {
             if (plagueTypes == null)
@@ -181,10 +181,10 @@ namespace CalamityFandom.Content.NPCs.PlagueEmperor
     }
 
     /// <summary>
-    /// Wiki: Plague Emperor.txt (section Summons) — Plague Seeker : 100 PV, 50 / 100 dégâts, immunisé à tout, Plague 2 s.
-    /// Passif : tourne autour de l'empereur et attaque les ennemis qui ne sont pas de la Peste dans son rayon ; empereur
-    /// en colère : fonce en courbe sur le joueur. [choix] Passif : aucun dégât au joueur ; un ennemi touché prend les
-    /// dégâts du Seeker et Plague 2 s (une fois par demi-seconde) ; il meurt avec l'empereur.
+    /// Wiki: Plague Emperor.txt (Summons section) — Plague Seeker: 100 HP, 50 / 100 damage, immune to everything, Plague 2 s.
+    /// Passive: circles the emperor and attacks enemies that are not from the Plague within its radius; emperor
+    /// angry: rushes in a curve at the player. [choix] Passive: no damage to the player; a hit enemy takes the
+    /// Seeker's damage and Plague 2 s (once every half second); it dies with the emperor.
     /// </summary>
     public class PlagueSeeker : ModNPC
     {
@@ -227,7 +227,7 @@ namespace CalamityFandom.Content.NPCs.PlagueEmperor
                 return;
             }
             if (NPC.localAI[0] == 0f)
-                NPC.localAI[0] = NPC.damage; // dégâts du mode, gardés pour la colère
+                NPC.localAI[0] = NPC.damage; // damage of the mode, kept for the anger
             var emperor = (PlagueEmperor)owner.ModNPC;
             if (emperor.Enraged)
             {
@@ -288,9 +288,9 @@ namespace CalamityFandom.Content.NPCs.PlagueEmperor
     }
 
     /// <summary>
-    /// Wiki: Plague Emperor.txt (section Summons) — Plague Bee : 100 / 200 PV et dégâts, 0 défense, immunisée à Confused,
-    /// Pearl Aura et Plague ; Plague 6 s au contact ; « plus forte mais plus lente » qu'un Seeker, et on peut la tuer.
-    /// [choix] 5 px/image vers le joueur, virage doux ; elle continue sans l'empereur.
+    /// Wiki: Plague Emperor.txt (Summons section) — Plague Bee: 100 / 200 HP and damage, 0 defense, immune to Confused,
+    /// Pearl Aura and Plague; Plague 6 s on contact; "stronger but slower" than a Seeker, and it can be killed.
+    /// [choix] 5 px/frame toward the player, gentle turning; it continues without the emperor.
     /// </summary>
     public class PlagueBee : ModNPC
     {

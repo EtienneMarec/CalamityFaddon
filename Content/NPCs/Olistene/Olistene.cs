@@ -22,20 +22,20 @@ using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 namespace CalamityFandom.Content.NPCs.Olistene
 {
     /// <summary>
-    /// Wiki: Aetherial Guardian_ Olistene.txt — boss de Caelus, d'avant le premier boss mécanique, invoqué en mettant un Rotting
-    /// Eyeball dans le Luminous Altar (au centre de Caelus, sur l'Aetherial Diamond). Vole autour du joueur. Phase 1 : vol,
-    /// ruée en semant des mines (3 Light Bolts) ; phase 2 (80 %, 85 % en Rev.) : Incandescent Light Spear (se divise en 4 / 6
-    /// lances à tête chercheuse) et coups d'épée de près ; phase 3 (60 / 70 %) : Lightning Orb (3 / 2 éclairs), Light Spheres
-    /// (3 / 4) qui tournent autour du joueur puis éclatent en croix ; phase 4 (40 / 55 %) : ruée et Light Portal (sbires) :
-    /// elle n'attaque plus tant qu'il vit ; phase 5 (15 / 30 %) : seulement des coups d'épée à moyenne portée et deux salves de
-    /// 3 Light Spears en demi-cercle. À 1 % : elle se change en planétoïde et fonce ; au premier bloc touché, le combat finit.
-    /// Expert : salves de Light Spears pendant le vol, portail qui éclate en Light Bolts, +15 % de vitesse (+30 % en Rev.).
-    /// Rev. : le portail tire des Light Bolts, deux Lightning Orbs. Butin : WikiLoot (infobox).
-    /// [choix] Valeurs de vitesse, de cadence et de portée ; sbires du portail (Light Pod, Light Floater, Light Cluster) faits
-    /// simples ; « Light Cluster » (« Worm AI ») : une boule qui fonce, sans corps ; sprites provisoires sauf Olistene et l'autel
-    /// (tools/gen_olistene_assets.py). TODO : Radiant Paladin (PNJ de ville sans page), trophée, objet de lore.
-    /// Taming [choix, à valider] (absente de la page Taming) : « gardienne » de Caelus : rester 45 s cumulées dans une pièce
-    /// fermée (logement valide) de Caelus pendant le combat, sans la blesser.
+    /// Wiki: Aetherial Guardian_ Olistene.txt — boss of Caelus, before the first mechanical boss, summoned by putting a Rotting
+    /// Eyeball in the Luminous Altar (at the center of Caelus, on the Aetherial Diamond). Flies around the player. Phase 1: flight,
+    /// dash sowing mines (3 Light Bolts); phase 2 (80%, 85% in Rev.): Incandescent Light Spear (splits into 4 / 6
+    /// homing spears) and close sword strikes; phase 3 (60 / 70%): Lightning Orb (3 / 2 lightning bolts), Light Spheres
+    /// (3 / 4) that circle the player then burst in a cross; phase 4 (40 / 55%): dash and Light Portal (minions):
+    /// she stops attacking as long as it lives; phase 5 (15 / 30%): only mid-range sword strikes and two volleys of
+    /// 3 Light Spears in a half circle. At 1%: she turns into a planetoid and rushes; at the first block hit, the fight ends.
+    /// Expert: volleys of Light Spears during flight, portal that bursts into Light Bolts, +15% speed (+30% in Rev.).
+    /// Rev.: the portal shoots Light Bolts, two Lightning Orbs. Loot: WikiLoot (infobox).
+    /// [choix] Speed, rate and range values; portal minions (Light Pod, Light Floater, Light Cluster) made
+    /// simple; "Light Cluster" ("Worm AI"): a ball that rushes, no body; placeholder sprites except Olistene and the altar
+    /// (tools/gen_olistene_assets.py). TODO: Radiant Paladin (town NPC with no page), trophy, lore item.
+    /// Taming [choix, to be validated] (missing from the Taming page): "guardian" of Caelus: stay 45 cumulative s in a closed
+    /// room (valid housing) of Caelus during the fight, without hurting her.
     /// </summary>
     [AutoloadBossHead]
     public class Olistene : ModNPC
@@ -56,7 +56,7 @@ namespace CalamityFandom.Content.NPCs.Olistene
 
         private Player Target => Main.player[NPC.target];
         private static bool Rev => CalamityWorld.revenge;
-        /// <summary>« All attacks are 15% faster » (Expert), 30 % en Revengeance.</summary>
+        /// <summary>"All attacks are 15% faster" (Expert), 30% in Revengeance.</summary>
         private static float Speed => Rev ? 1.3f : Main.expertMode ? 1.15f : 1f;
         private int T(int ticks) => (int)(ticks / Speed);
 
@@ -124,7 +124,7 @@ namespace CalamityFandom.Content.NPCs.Olistene
             portal = reader.ReadInt16();
         }
 
-        /// <summary>Phase d'après la vie (seuils de la page, normal / Revengeance).</summary>
+        /// <summary>Phase based on life (page thresholds, normal / Revengeance).</summary>
         private int PhaseFor(float life) =>
             life < (Rev ? 0.30f : 0.15f) ? 5 : life < (Rev ? 0.55f : 0.40f) ? 4 : life < (Rev ? 0.70f : 0.60f) ? 3 : life < (Rev ? 0.85f : 0.80f) ? 2 : 1;
 
@@ -182,7 +182,7 @@ namespace CalamityFandom.Content.NPCs.Olistene
                 Projectile.NewProjectile(NPC.GetSource_FromAI(), at, velocity, type, damage, 0f, Main.myPlayer, ai0, ai1);
         }
 
-        /// <summary>« Flies around the player for 3 (1.5) seconds » ; Expert : salve de Light Spears toutes les 1 / 0,75 / 0,5 s.</summary>
+        /// <summary>"Flies around the player for 3 (1.5) seconds"; Expert: volley of Light Spears every 1 / 0.75 / 0.5 s.</summary>
         private void Fly()
         {
             Hover(380f, 14f * Speed);
@@ -203,7 +203,7 @@ namespace CalamityFandom.Content.NPCs.Olistene
             Next(choices.Length > 0 ? choices[Main.rand.Next(choices.Length)] : pool[0]);
         }
 
-        /// <summary>Ruée vers le joueur en semant des mines (3 Light Bolts après 3 / 2 s).</summary>
+        /// <summary>Dash toward the player sowing mines (3 Light Bolts after 3 / 2 s).</summary>
         private void DashMines()
         {
             if (Timer == 1)
@@ -227,7 +227,7 @@ namespace CalamityFandom.Content.NPCs.Olistene
             }
         }
 
-        /// <summary>Incandescent Light Spear : se divise en 4 (6 en Expert) lances à tête chercheuse après 1,5 s.</summary>
+        /// <summary>Incandescent Light Spear: splits into 4 (6 in Expert) homing spears after 1.5 s.</summary>
         private void Spear()
         {
             Hover(320f, 10f);
@@ -240,7 +240,7 @@ namespace CalamityFandom.Content.NPCs.Olistene
                 Next(Attack.Fly);
         }
 
-        /// <summary>Coups d'épée : elle s'approche puis frappe (courte portée ; moyenne en phase 5).</summary>
+        /// <summary>Sword strikes: she approaches then strikes (short range; medium in phase 5).</summary>
         private void Slashes(float range)
         {
             Vector2 toward = NPC.DirectionTo(Target.Center);
@@ -258,7 +258,7 @@ namespace CalamityFandom.Content.NPCs.Olistene
                 Next(Attack.Fly);
         }
 
-        /// <summary>Lightning Orb (deux en Revengeance, de chaque côté) : 3 (2) éclairs vers le joueur.</summary>
+        /// <summary>Lightning Orb (two in Revengeance, one on each side): 3 (2) lightning bolts toward the player.</summary>
         private void LightningOrbAttack()
         {
             Hover(360f, 9f);
@@ -273,7 +273,7 @@ namespace CalamityFandom.Content.NPCs.Olistene
                 Next(Attack.Fly);
         }
 
-        /// <summary>3 (4) Light Spheres qui tournent autour du joueur puis éclatent en 4 Light Bolts en croix.</summary>
+        /// <summary>3 (4) Light Spheres that circle the player then burst into 4 Light Bolts in a cross.</summary>
         private void Spheres()
         {
             Hover(400f, 9f);
@@ -288,7 +288,7 @@ namespace CalamityFandom.Content.NPCs.Olistene
                 Next(Attack.Fly);
         }
 
-        /// <summary>Ruée et Light Portal : elle n'attaque plus tant que le portail vit.</summary>
+        /// <summary>Dash and Light Portal: she stops attacking as long as the portal lives.</summary>
         private void PortalAttack()
         {
             if (Timer == 1)
@@ -315,7 +315,7 @@ namespace CalamityFandom.Content.NPCs.Olistene
             }
         }
 
-        /// <summary>Phase 5 : deux salves de 3 Light Spears en demi-cercle.</summary>
+        /// <summary>Phase 5: two volleys of 3 Light Spears in a half circle.</summary>
         private void SemiSpears()
         {
             Hover(300f, 8f);
@@ -330,7 +330,7 @@ namespace CalamityFandom.Content.NPCs.Olistene
                 Next(Attack.Fly);
         }
 
-        /// <summary>À 1 % : planétoïde qui fonce ; au premier bloc touché, le combat finit.</summary>
+        /// <summary>At 1%: planetoid that rushes; at the first block hit, the fight ends.</summary>
         private void Desperation()
         {
             NPC.dontTakeDamage = true;
@@ -360,7 +360,7 @@ namespace CalamityFandom.Content.NPCs.Olistene
         {
             if (ended || TamingSystem.TamingNow)
                 return true;
-            // « Once Olistene's health is at 1% » : elle ne meurt pas avant la fin de la ruée
+            // "Once Olistene's health is at 1%": she does not die before the end of the dash
             NPC.life = Math.Max(1, NPC.lifeMax / 100);
             NPC.dontTakeDamage = true;
             if (Current != Attack.Desperation)
@@ -395,7 +395,7 @@ namespace CalamityFandom.Content.NPCs.Olistene
         }
     }
 
-    /// <summary>Olistene vaincue (sauvegardé ; copié entre le monde et Caelus) : l'autel peut alors se casser.</summary>
+    /// <summary>Olistene defeated (saved; copied between the world and Caelus): the altar can then be broken.</summary>
     public class OlisteneSystem : ModSystem
     {
         public static bool Downed;
@@ -462,7 +462,7 @@ namespace CalamityFandom.Content.NPCs.Olistene
         }
     }
 
-    /// <summary>Mine : explose en 3 Light Bolts régulièrement espacés au bout de ai[0] images.</summary>
+    /// <summary>Mine: explodes into 3 evenly spaced Light Bolts after ai[0] frames.</summary>
     public class OlisteneMine : OlisteneProjectile
     {
         protected override int Size => 24;
@@ -525,7 +525,7 @@ namespace CalamityFandom.Content.NPCs.Olistene
         public override void AI() => Projectile.rotation = Projectile.velocity.ToRotation() + MathHelper.PiOver2;
     }
 
-    /// <summary>Coup d'épée : arc lumineux bref ; ai[0] = portée (le coup avance jusqu'à elle).</summary>
+    /// <summary>Sword strike: brief luminous arc; ai[0] = range (the strike moves out to it).</summary>
     public class OlisteneSlash : OlisteneProjectile
     {
         protected override int Size => 60;
@@ -538,7 +538,7 @@ namespace CalamityFandom.Content.NPCs.Olistene
         }
     }
 
-    /// <summary>Lightning Orb : ai[0] éclairs (rapides) vers le joueur, puis disparaît.</summary>
+    /// <summary>Lightning Orb: ai[0] (fast) lightning bolts toward the player, then disappears.</summary>
     public class LightningOrb : OlisteneProjectile
     {
         protected override int Size => 36;
@@ -559,7 +559,7 @@ namespace CalamityFandom.Content.NPCs.Olistene
         }
     }
 
-    /// <summary>Light Sphere : tourne autour du joueur ai[0] (angle de départ ai[1]) 2 s, puis 4 Light Bolts lents en croix.</summary>
+    /// <summary>Light Sphere: circles player ai[0] (starting angle ai[1]) for 2 s, then 4 slow Light Bolts in a cross.</summary>
     public class LightSphere : OlisteneProjectile
     {
         protected override int Size => 24;
@@ -578,12 +578,12 @@ namespace CalamityFandom.Content.NPCs.Olistene
         }
     }
 
-    // ------------------------------------------------------------------ sbires du portail
+    // ------------------------------------------------------------------ portal minions
 
     /// <summary>
-    /// Light Portal (100 PV) : fait venir des Light Pods, Light Floaters et Light Clusters ; sa mort tue ses sbires. Expert :
-    /// à sa mort, 6 (8 en Rev., 14 en Death) Light Bolts ; Rev. : 5 Light Bolts toutes les 2,5 s (2 s en Death).
-    /// ai[0] : Olistene.
+    /// Light Portal (100 HP): brings Light Pods, Light Floaters and Light Clusters; its death kills its minions. Expert:
+    /// on its death, 6 (8 in Rev., 14 in Death) Light Bolts; Rev.: 5 Light Bolts every 2.5 s (2 s in Death).
+    /// ai[0]: Olistene.
     /// </summary>
     public class LightPortal : ModNPC
     {
@@ -662,7 +662,7 @@ namespace CalamityFandom.Content.NPCs.Olistene
         public override Color? GetAlpha(Color drawColor) => Color.White * NPC.Opacity;
     }
 
-    /// <summary>Sbire du portail : 100 PV, Holy Flames 0,5 s au contact ; ai[0] = portail.</summary>
+    /// <summary>Portal minion: 100 HP, Holy Flames 0.5 s on contact; ai[0] = portal.</summary>
     public abstract class LightMinion : ModNPC
     {
         public override void SetDefaults()
@@ -699,7 +699,7 @@ namespace CalamityFandom.Content.NPCs.Olistene
         public override Color? GetAlpha(Color drawColor) => Color.White * NPC.Opacity;
     }
 
-    /// <summary>Light Pod : comme un Demon Eye (IA de Terraria).</summary>
+    /// <summary>Light Pod: like a Demon Eye (Terraria AI).</summary>
     public class LightPod : LightMinion
     {
         public override void SetStaticDefaults() => Main.npcFrameCount[Type] = 2;
@@ -714,7 +714,7 @@ namespace CalamityFandom.Content.NPCs.Olistene
         }
     }
 
-    /// <summary>Light Floater : flotte à distance et tire un rayon de lumière (« Light Beam ») toutes les 2 s.</summary>
+    /// <summary>Light Floater: floats at a distance and shoots a ray of light ("Light Beam") every 2 s.</summary>
     public class LightFloater : LightMinion
     {
         public override void SetDefaults()
@@ -735,7 +735,7 @@ namespace CalamityFandom.Content.NPCs.Olistene
         }
     }
 
-    /// <summary>Light Cluster : boule qui fonce vers le joueur et vire lentement.</summary>
+    /// <summary>Light Cluster: ball that rushes at the player and turns slowly.</summary>
     public class LightCluster : LightMinion
     {
         public override void SetDefaults()
@@ -755,10 +755,10 @@ namespace CalamityFandom.Content.NPCs.Olistene
     // ------------------------------------------------------------------ autel
 
     /// <summary>
-    /// Wiki: Luminous Altar.txt — meuble 3 × 2 (lumière) au centre de Caelus, sur l'Aetherial Diamond ; un Rotting Eyeball
-    /// mis dedans (clic droit en l'ayant) invoque Olistene. Incassable tant qu'Olistene n'a pas été vaincue (pioche 100
-    /// ensuite), insensible aux explosifs. [choix] Pas de recette : on le trouve dans Caelus ; le Bloody Vein (Monstro)
-    /// n'est pas fait.
+    /// Wiki: Luminous Altar.txt — 3 × 2 furniture (light) at the center of Caelus, on the Aetherial Diamond; a Rotting Eyeball
+    /// put inside (right-click while holding it) summons Olistene. Unbreakable as long as Olistene has not been defeated (pickaxe 100
+    /// afterwards), immune to explosives. [choix] No recipe: it is found in Caelus; the Bloody Vein (Monstro)
+    /// is not done.
     /// </summary>
     public class LuminousAltarTile : ModTile
     {
@@ -808,7 +808,7 @@ namespace CalamityFandom.Content.NPCs.Olistene
         public override void KillMultiTile(int i, int j, int frameX, int frameY) =>
             Item.NewItem(new EntitySource_TileBreak(i, j), i * 16, j * 16, 48, 32, ModContent.ItemType<LuminousAltar>());
 
-        /// <summary>Pose l'autel (coin haut gauche en x, y), sans vérifier le terrain.</summary>
+        /// <summary>Places the altar (top-left corner at x, y), without checking the terrain.</summary>
         public static void PlaceAt(int x, int y)
         {
             for (int dx = 0; dx < 3; dx++)

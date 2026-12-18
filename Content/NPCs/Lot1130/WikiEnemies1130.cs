@@ -16,13 +16,13 @@ using Terraria.ModLoader;
 using Terraria.ModLoader.Utilities;
 using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 
-// Lot du 30/11 (7) : ennemis du wiki à comportement propre (pages à plusieurs variantes, que le générateur d'ennemis ne
-// traite pas). Valeurs des infobox ({{dv|normal|expert}}) ; butin des infobox des variantes (ajouté ici : gen_loot ne lit
-// que la première infobox d'une page).
+// Batch of 30/11 (7): wiki enemies with their own behavior (pages with several variants, which the enemy generator does not
+// handle). Values from the infoboxes ({{dv|normal|expert}}); loot from the variants' infoboxes (added here: gen_loot only reads
+// the first infobox of a page).
 
 namespace CalamityFandom.Content.NPCs.Lot1130
 {
-    /// <summary>Cryocore (deux tailles) : vole et accélère vers le joueur ; Frostburn 1,5 s et Chilled 1 s au contact.</summary>
+    /// <summary>Cryocore (two sizes): flies and accelerates toward the player; Frostburn 1.5 s and Chilled 1 s on contact.</summary>
     public abstract class Cryocore : ModNPC
     {
         protected abstract int Life { get; }
@@ -60,7 +60,7 @@ namespace CalamityFandom.Content.NPCs.Lot1130
         {
             NPC.TargetClosest();
             Player target = Main.player[NPC.target];
-            // Accélère vers le joueur, sans freiner (il dépasse et revient)
+            // Accelerates toward the player, without braking (it overshoots and comes back)
             NPC.velocity += NPC.DirectionTo(target.Center) * 0.18f;
             if (NPC.velocity.Length() > 9f)
                 NPC.velocity = NPC.velocity.SafeNormalize(Vector2.Zero) * 9f;
@@ -82,7 +82,7 @@ namespace CalamityFandom.Content.NPCs.Lot1130
         public override void ModifyNPCLoot(NPCLoot npcLoot) => npcLoot.Add(ItemDropRule.Common(ModContent.ItemType<EssenceofEleum>(), EleumDenominator));
     }
 
-    /// <summary>Wiki: Cryocore.txt — petit Cryocore (220 PV, 35 dégâts, 6 défense, Essence of Eleum 33 %).</summary>
+    /// <summary>Wiki: Cryocore.txt — small Cryocore (220 HP, 35 damage, 6 defense, Essence of Eleum 33%).</summary>
     public class CryocoreSmall : Cryocore
     {
         protected override int Life => 220;
@@ -100,7 +100,7 @@ namespace CalamityFandom.Content.NPCs.Lot1130
         }
     }
 
-    /// <summary>Grand Cryocore (300 PV, 40 dégâts, 10 défense, Essence of Eleum 50 %).</summary>
+    /// <summary>Large Cryocore (300 HP, 40 damage, 10 defense, Essence of Eleum 50%).</summary>
     public class CryocoreLarge : Cryocore
     {
         protected override int Life => 300;
@@ -119,9 +119,9 @@ namespace CalamityFandom.Content.NPCs.Lot1130
     }
 
     /// <summary>
-    /// Wiki: Gilded Spirit.txt — après Polterghast, dans le Donjon : chaque ennemi tué a 0,25 % (1 % en Expert) de chances
-    /// d'en faire apparaître un ; il fuit le joueur pour disparaître hors de l'écran et lâche énormément de pièces et des
-    /// Phantoplasm. 10 % de Glistening Spirits, deux fois plus rapides et plus riches.
+    /// Wiki: Gilded Spirit.txt — after Polterghast, in the Dungeon: each enemy killed has a 0.25% (1% in Expert) chance
+    /// to spawn one; it flees the player to disappear off screen and drops a huge amount of coins and
+    /// Phantoplasm. 10% are Glistening Spirits, twice as fast and richer.
     /// </summary>
     public class GildedSpirit : ModNPC
     {
@@ -143,7 +143,7 @@ namespace CalamityFandom.Content.NPCs.Lot1130
             NPC.noGravity = true;
             NPC.noTileCollide = true;
             NPC.aiStyle = -1;
-            // {{value|10-15|40-50|25|10}} : [choix] le milieu des fourchettes
+            // {{value|10-15|40-50|25|10}}: [choix] the middle of the ranges
             NPC.value = Item.buyPrice(platinum: 12, gold: 45, silver: 25, copper: 10);
             NPC.HitSound = SoundID.NPCHit36;
             NPC.DeathSound = SoundID.NPCDeath39;
@@ -163,7 +163,7 @@ namespace CalamityFandom.Content.NPCs.Lot1130
         {
             NPC.TargetClosest();
             Player target = Main.player[NPC.target];
-            // Fuit le joueur ; disparaît une fois loin hors de l'écran
+            // Flees the player; disappears once far off screen
             Vector2 away = (NPC.Center - target.Center).SafeNormalize(-Vector2.UnitY);
             NPC.velocity = Vector2.Lerp(NPC.velocity, (away + new Vector2(0f, -0.2f)).SafeNormalize(away) * Speed, 0.05f);
             NPC.spriteDirection = NPC.direction = NPC.velocity.X > 0f ? 1 : -1;
@@ -179,7 +179,7 @@ namespace CalamityFandom.Content.NPCs.Lot1130
         public override Color? GetAlpha(Color drawColor) => Color.Lerp(drawColor, Color.White, 0.5f) * NPC.Opacity;
     }
 
-    /// <summary>Wiki: Gilded Spirit.txt (Glistening Spirit) — 2000 PV (4000 en Expert), deux fois plus rapide, plus riche.</summary>
+    /// <summary>Wiki: Gilded Spirit.txt (Glistening Spirit) — 2000 HP (4000 in Expert), twice as fast, richer.</summary>
     public class GlisteningSpirit : GildedSpirit
     {
         protected override float Speed => 12f;
@@ -201,7 +201,7 @@ namespace CalamityFandom.Content.NPCs.Lot1130
         public override void ModifyNPCLoot(NPCLoot npcLoot) => npcLoot.Add(ItemDropRule.Common(ModContent.ItemType<Necroplasm>() /* Phantoplasm du wiki */, 1, 25, 35));
     }
 
-    /// <summary>Apparition des Gilded Spirits : à la mort d'un ennemi dans le Donjon, après Polterghast.</summary>
+    /// <summary>Gilded Spirit spawning: when an enemy dies in the Dungeon, after Polterghast.</summary>
     public class GildedSpiritSpawn : GlobalNPC
     {
         public override void OnKill(NPC npc)
@@ -213,15 +213,15 @@ namespace CalamityFandom.Content.NPCs.Lot1130
             if (player < 0 || !Main.player[player].ZoneDungeon || Main.rand.NextFloat() >= (Main.expertMode ? 0.01f : 0.0025f))
                 return;
             int type = Main.rand.NextBool(10) ? ModContent.NPCType<GlisteningSpirit>() : ModContent.NPCType<GildedSpirit>();
-            // Né d'un Phantom Spirit : ai[3] = 1 (sa mort libère un Green Phantom, Content/NPCs/Lot1203/WanderingShooters.cs)
+            // Born from a Phantom Spirit: ai[3] = 1 (its death releases a Green Phantom, Content/NPCs/Lot1203/WanderingShooters.cs)
             NPC.NewNPC(npc.GetSource_Death(), (int)npc.Center.X, (int)npc.Center.Y, type, 0, 0f, 0f, 0f,
                 Lot1203.GreenPhantomSpawn.IsPhantomSpirit(npc) ? 1f : 0f);
         }
     }
 
     /// <summary>
-    /// Wiki: Aquatic Parasite.txt — Sulphurous Sea : nage vers le joueur et saute très haut hors de l'eau pour l'attraper ;
-    /// Irradiated 2 s. 30 PV / 15 dégâts avant le Hardmode, 200 / 35 en Hardmode (doublés en Expert).
+    /// Wiki: Aquatic Parasite.txt — Sulphurous Sea: swims toward the player and jumps very high out of the water to catch them;
+    /// Irradiated 2 s. 30 HP / 15 damage before Hardmode, 200 / 35 in Hardmode (doubled in Expert).
     /// </summary>
     public class AquaticParasite : ModNPC
     {
@@ -263,7 +263,7 @@ namespace CalamityFandom.Content.NPCs.Lot1130
                 NPC.noGravity = true;
                 Vector2 to = target.Center - NPC.Center;
                 NPC.velocity = Vector2.Lerp(NPC.velocity, to.SafeNormalize(Vector2.Zero) * 6f, 0.06f);
-                // Le joueur au-dessus de l'eau : grand saut
+                // The player above the water: big jump
                 if (!target.wet && to.Y < -40f && Math.Abs(to.X) < 260f && NPC.ai[0] <= 0f && !Collision.WetCollision(NPC.position - new Vector2(0f, 24f), NPC.width, NPC.height))
                 {
                     NPC.velocity = new Vector2(Math.Sign(to.X) * 4f, -14f);
@@ -272,7 +272,7 @@ namespace CalamityFandom.Content.NPCs.Lot1130
             }
             else
             {
-                // Hors de l'eau : retombe
+                // Out of the water: falls back
                 NPC.noGravity = false;
                 NPC.velocity.X *= 0.98f;
             }
@@ -289,8 +289,8 @@ namespace CalamityFandom.Content.NPCs.Lot1130
     }
 
     /// <summary>
-    /// Wiki: Lava Squid.txt — Abysse, près de la Scoria Ore : nage lentement au hasard (comme un calmar), lance des boules de
-    /// feu quand il voit un joueur ; bioluminescent. Butin par WikiLoot (infobox).
+    /// Wiki: Lava Squid.txt — Abyss, near Scoria Ore: swims slowly at random (like a squid), throws fireballs
+    /// when it sees a player; bioluminescent. Loot through WikiLoot (infobox).
     /// </summary>
     public class LavaSquid : ModNPC
     {
@@ -327,7 +327,7 @@ namespace CalamityFandom.Content.NPCs.Lot1130
             Lighting.AddLight(NPC.Center, 0.9f, 0.3f, 0.1f);
             NPC.TargetClosest(false);
             Player target = Main.player[NPC.target];
-            // Nage lente au hasard : une poussée toutes les 2 s
+            // Slow random swimming: one push every 2 s
             if (++NPC.ai[0] >= 120f)
             {
                 NPC.ai[0] = 0f;
@@ -338,7 +338,7 @@ namespace CalamityFandom.Content.NPCs.Lot1130
             if (!NPC.wet)
                 NPC.velocity.Y += 0.2f;
             NPC.rotation = NPC.velocity.X * 0.05f;
-            // Boule de feu sur un joueur en vue
+            // Fireball at a player in sight
             bool sees = NPC.Distance(target.Center) < 600f && Collision.CanHitLine(NPC.Center, 1, 1, target.Center, 1, 1);
             if (sees && ++NPC.ai[1] >= 90f)
             {
@@ -350,7 +350,7 @@ namespace CalamityFandom.Content.NPCs.Lot1130
             }
         }
 
-        // [choix] Près de la Scoria Ore : simplifié en « dans l'Abysse, en Hardmode »
+        // [choix] Near Scoria Ore: simplified to "in the Abyss, in Hardmode"
         public override float SpawnChance(NPCSpawnInfo spawnInfo) =>
             Main.hardMode && spawnInfo.Player.Calamity().ZoneAbyss && spawnInfo.Water ? 0.08f : 0f;
     }

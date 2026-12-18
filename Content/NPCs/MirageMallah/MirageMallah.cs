@@ -20,26 +20,26 @@ using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 namespace CalamityFandom.Content.NPCs.MirageMallah
 {
     /// <summary>
-    /// Wiki: Mirage Mallah.txt — boss d'après Golem, appelé dans le désert (Canopic Jar, sans page : Calamity++ seulement).
-    /// 125 000 / 150 000 / 175 000 / 200 000 PV, 40 défense, 25 % DR, poings {{dv|80|155|195|230}} + Holy Flames 2,5 / 4 s,
-    /// immunisé à Confused, 60 or. Deux tornades de sable bornent l'arène (dégâts sur la durée dedans ; au-delà, le boss
-    /// enrage, comme hors du désert : vitesse et défense en forte hausse).
-    /// Phase 1 : Greater Sandnado (2 tornades qui tirent des blocs de grès et lâchent des Sand Sharks), Shadow Fists (les
-    /// mains se placent autour de la position prévue du joueur et frappent 3 / 4 fois, la dernière plus vite et étourdit
-    /// 3 / 5 s), Mallah Shock (éclairs violets vers la position du joueur), Sand Pillar (pilier qui sort sous le joueur puis
-    /// bascule de son côté). Phase 2 (le masque s'envole) : Puppet Summon (2 Medjed au bout de fils tenus par les mains,
-    /// runes de Holy Flames), Shadow Grab (2 / 3 élans ; saisi : appuyer sur les directions affichées, sinon jeté dans la
-    /// tornade), Shadow Cloning (téléportation, clone qui tire des éclairs, plus longtemps et plus vite quand il a peu de
-    /// PV). Phase 3 : il éclate en criquets d'ombre ; trouver et frapper de près le criquet aux yeux rouges, 10 fois, en
-    /// 120 / 90 (Revengeance) / 60 (Death) s, sinon le masque revient et tue ; la tempête de sable remplit l'arène (en
-    /// sortir : repoussé et Dazed) et charrie des débris (Sand Sharks, squelettes de Great Sand Shark, palmiers, caisses qui
-    /// explosent en trésors, gros grès, barils de bombes fumigènes).
-    /// [choix] Phase 2 à 2/3 des PV, phase 3 à 1/3 ; arène de 150 blocs de large centrée sur le joueur à l'appel ; rythme,
-    /// vitesses, dégâts des autres attaques (constantes) ; enragé : défense ×3 et vitesse ×1,6 ; étourdissement = Stoned ;
-    /// « vraie forme » sous le masque : visage d'ombre aux yeux rouges (pas d'image sur le wiki) ; Medjed et criquets
-    /// dessinés pour le mod (docs/SPRITES.md) ; musique Otherworldly Boss 2.
-    /// Taming [choix, à valider] (absent de la page Taming) : esquiver la frappe renforcée qui clôt les Shadow Fists,
-    /// 6 fois (4 en Calamity++).
+    /// Wiki: Mirage Mallah.txt — post-Golem boss, summoned in the desert (Canopic Jar, no page: Calamity++ only).
+    /// 125,000 / 150,000 / 175,000 / 200,000 HP, 40 defense, 25% DR, fists {{dv|80|155|195|230}} + Holy Flames 2.5 / 4 s,
+    /// immune to Confused, 60 gold. Two sand tornadoes bound the arena (damage over time inside; beyond them, the boss
+    /// enrages, as outside the desert: speed and defense greatly increased).
+    /// Phase 1: Greater Sandnado (2 tornadoes that shoot sandstone blocks and release Sand Sharks), Shadow Fists (the
+    /// hands position themselves around the player's predicted position and strike 3 / 4 times, the last one faster and stuns
+    /// 3 / 5 s), Mallah Shock (purple lightning toward the player's position), Sand Pillar (pillar that comes out under the player then
+    /// tips toward them). Phase 2 (the mask flies off): Puppet Summon (2 Medjed on strings held by the hands,
+    /// Holy Flames runes), Shadow Grab (2 / 3 lunges; grabbed: press the displayed directions, otherwise thrown into the
+    /// tornado), Shadow Cloning (teleportation, clone that shoots lightning, longer and faster when it is low on
+    /// HP). Phase 3: it bursts into shadow locusts; find and hit up close the red-eyed locust, 10 times, within
+    /// 120 / 90 (Revengeance) / 60 (Death) s, otherwise the mask comes back and kills; the sandstorm fills the arena (leaving
+    /// it: pushed back and Dazed) and carries debris (Sand Sharks, Great Sand Shark skeletons, palm trees, crates that
+    /// explode into treasures, big sandstone, barrels of smoke bombs).
+    /// [choix] Phase 2 at 2/3 HP, phase 3 at 1/3; arena 150 blocks wide centered on the player when summoned; pace,
+    /// speeds, damage of the other attacks (constants); enraged: defense x3 and speed x1.6; stun = Stoned;
+    /// "true form" under the mask: shadow face with red eyes (no image on the wiki); Medjed and locusts
+    /// drawn for the mod (docs/SPRITES.md); music Otherworldly Boss 2.
+    /// Taming [choix, to be validated] (missing from the Taming page): dodge the empowered strike that ends the Shadow Fists,
+    /// 6 times (4 in Calamity++).
     /// </summary>
     [AutoloadBossHead]
     public class MirageMallah : ModNPC
@@ -58,7 +58,7 @@ namespace CalamityFandom.Content.NPCs.MirageMallah
         public int timer, step, orderIndex, phase = 1, kills, swarmTime;
         public Vector2 arena, aim;
         public bool enraged;
-        /// <summary>Mains (0 : gauche, 1 : droite) : position monde, calculée de la même façon sur chaque machine.</summary>
+        /// <summary>Hands (0: left, 1: right): world position, computed the same way on every machine.</summary>
         public Vector2[] hands = new Vector2[2];
         public bool punching, empowered, grabbing;
         private bool dodgeHit;
@@ -185,7 +185,7 @@ namespace CalamityFandom.Content.NPCs.MirageMallah
             Player p = Target;
             Lighting.AddLight(NPC.Center, 0.6f, 0.45f, 0.2f);
 
-            // Enragé hors du désert ou au-delà des tornades
+            // Enraged outside the desert or beyond the tornadoes
             enraged = !(p.ZoneDesert || p.ZoneUndergroundDesert) || Math.Abs(p.Center.X - arena.X) > ArenaHalf;
             NPC.defense = enraged ? NPC.defDefense * 3 : NPC.defDefense;
 
@@ -258,7 +258,7 @@ namespace CalamityFandom.Content.NPCs.MirageMallah
             NPC.NewNPC(NPC.GetSource_FromAI(), (int)at.X, (int)at.Y, ModContent.NPCType<MallahPossessedLocust>(), 0, NPC.whoAmI);
         }
 
-        /// <summary>Un criquet possédé est tombé (serveur) : un dixième de la vie restante en moins, puis le suivant.</summary>
+        /// <summary>A possessed locust has fallen (server): a tenth of the remaining life removed, then the next one.</summary>
         public void LocustKilled()
         {
             kills++;
@@ -316,7 +316,7 @@ namespace CalamityFandom.Content.NPCs.MirageMallah
 
         // ---------- attaques ----------
 
-        // Greater Sandnado : deux tornades de part et d'autre du joueur
+        // Greater Sandnado: two tornadoes on either side of the player
         private void Sandnado(Player p)
         {
             Hover(p, new Vector2(0f, -320f));
@@ -331,7 +331,7 @@ namespace CalamityFandom.Content.NPCs.MirageMallah
                 Next();
         }
 
-        // Shadow Fists : 3 / 4 frappes ; les mains encadrent la position prévue du joueur, puis se referment
+        // Shadow Fists: 3 / 4 strikes; the hands frame the player's predicted position, then close in
         private void Fists(Player p)
         {
             int count = CalamityWorld.revenge ? 4 : 3;
@@ -374,7 +374,7 @@ namespace CalamityFandom.Content.NPCs.MirageMallah
             }
         }
 
-        /// <summary>Taming : la frappe renforcée a été esquivée par le joueur local, s'il est dans l'arène.</summary>
+        /// <summary>Taming: the empowered strike was dodged by the local player, if they are in the arena.</summary>
         private void DodgeReport(Player p)
         {
             Player me = Main.LocalPlayer;
@@ -383,7 +383,7 @@ namespace CalamityFandom.Content.NPCs.MirageMallah
             TamingSystem.Report(TamingKey, 1f);
         }
 
-        // Mallah Shock : éclairs violets des mains vers la position du joueur
+        // Mallah Shock: purple lightning from the hands toward the player's position
         private void Shock(Player p)
         {
             Hover(p, new Vector2(0f, -320f));
@@ -399,7 +399,7 @@ namespace CalamityFandom.Content.NPCs.MirageMallah
                 Next();
         }
 
-        // Sand Pillar : deux piliers sous le joueur, l'un après l'autre
+        // Sand Pillar: two pillars under the player, one after the other
         private void Pillar(Player p)
         {
             Hover(p, new Vector2(0f, -360f));
@@ -411,7 +411,7 @@ namespace CalamityFandom.Content.NPCs.MirageMallah
                 Next();
         }
 
-        // Puppet Summon : deux Medjed descendent, tenus par les mains (12 s)
+        // Puppet Summon: two Medjed come down, held by the hands (12 s)
         private void Puppets(Player p)
         {
             Hover(p, new Vector2(0f, -380f));
@@ -419,7 +419,7 @@ namespace CalamityFandom.Content.NPCs.MirageMallah
             if (timer == 20 && Server)
                 for (int s = 0; s < 2; s++)
                     NPC.NewNPC(NPC.GetSource_FromAI(), (int)(p.Center.X + (s == 0 ? -320 : 320)), (int)(p.Center.Y - 700), type, 0, NPC.whoAmI, s);
-            // Les mains suivent leurs marionnettes, au-dessus d'elles
+            // The hands follow their puppets, above them
             for (int s = 0; s < 2; s++)
             {
                 Vector2 to = Rest(s);
@@ -439,7 +439,7 @@ namespace CalamityFandom.Content.NPCs.MirageMallah
             }
         }
 
-        // Shadow Grab : 2 / 3 élans, une main après l'autre ; la saisie est gérée par le joueur touché (MallahGrabPlayer)
+        // Shadow Grab: 2 / 3 lunges, one hand after the other; the grab is handled by the hit player (MallahGrabPlayer)
         private void Grab(Player p)
         {
             int count = CalamityWorld.revenge ? 3 : 2;
@@ -447,7 +447,7 @@ namespace CalamityFandom.Content.NPCs.MirageMallah
             int s = step % 2;
             if (timer <= 40)
             {
-                // Mains ouvertes, en arrière
+                // Hands open, pulled back
                 hands[s] = Vector2.Lerp(hands[s], NPC.Center + new Vector2(s == 0 ? -260f : 260f, -40f), 0.15f);
                 hands[1 - s] = Vector2.Lerp(hands[1 - s], Rest(1 - s), 0.15f);
                 if (timer == 40)
@@ -468,7 +468,7 @@ namespace CalamityFandom.Content.NPCs.MirageMallah
             }
         }
 
-        // Shadow Cloning : se téléporte, laisse un clone qui tire des éclairs ; 3 fois
+        // Shadow Cloning: teleports, leaves a clone that shoots lightning; 3 times
         private void Clone(Player p)
         {
             RestHands(0.3f);
@@ -476,7 +476,7 @@ namespace CalamityFandom.Content.NPCs.MirageMallah
             if (timer == 30)
             {
                 float lifeRatio = NPC.life / (float)NPC.lifeMax;
-                // Plus longtemps et plus vite quand il a peu de PV
+                // Longer and faster when it is low on HP
                 int duration = (int)MathHelper.Lerp(360f, 180f, (lifeRatio - 1f / 3f) * 3f);
                 int rate = (int)MathHelper.Lerp(25f, 45f, (lifeRatio - 1f / 3f) * 3f);
                 Shoot(NPC.Center, Vector2.Zero, ModContent.ProjectileType<MallahClone>(), duration, rate, NPC.whoAmI);
@@ -500,7 +500,7 @@ namespace CalamityFandom.Content.NPCs.MirageMallah
             }
         }
 
-        // Phase 3 : invisible, la nuée tourne autour du joueur ; minuteur
+        // Phase 3: invisible, the swarm circles the player; timer
         private void Swarm(Player p)
         {
             NPC.Center = p.Center + new Vector2(0f, -300f);
@@ -510,7 +510,7 @@ namespace CalamityFandom.Content.NPCs.MirageMallah
                 swarmTime = 0;
                 if (timer % 60 == 1)
                 {
-                    // Le masque revient
+                    // The mask comes back
                     if (Server && step == 0)
                         Projectile.NewProjectile(NPC.GetSource_FromAI(), p.Center + new Vector2(0f, -400f), new Vector2(0f, 6f),
                             ModContent.ProjectileType<MallahMask>(), 0, 0f, Main.myPlayer, 1f);
@@ -521,7 +521,7 @@ namespace CalamityFandom.Content.NPCs.MirageMallah
                         if (!pl.dead && Math.Abs(pl.Center.X - arena.X) < ArenaHalf + 600f)
                             Doom(pl);
             }
-            // Débris de la tempête, de plus en plus nombreux
+            // Storm debris, more and more of it
             float progress = 1f - swarmTime / (60f * (CalamityWorld.death ? 60 : CalamityWorld.revenge ? 90 : 120));
             int every = (int)MathHelper.Lerp(55f, 18f, progress);
             if (Server && timer % every == 0)
@@ -540,7 +540,7 @@ namespace CalamityFandom.Content.NPCs.MirageMallah
             }
         }
 
-        /// <summary>Fin du temps : comme le Dungeon Guardian, la mort à coup sûr (même en mode dieu).</summary>
+        /// <summary>Time out: like the Dungeon Guardian, certain death (even in god mode).</summary>
         public static void Doom(Player p)
         {
             if (p.whoAmI != Main.myPlayer || !p.active || p.dead)
@@ -556,7 +556,7 @@ namespace CalamityFandom.Content.NPCs.MirageMallah
 
         public static Rectangle HandBox(Vector2 at) => new((int)at.X - 40, (int)at.Y - 50, 80, 100);
 
-        /// <summary>Coups des mains, vus par le client du joueur touché (les mains sont calculées partout de la même façon).</summary>
+        /// <summary>Hand strikes, seen by the hit player's client (the hands are computed the same way everywhere).</summary>
         private void HitWithHands()
         {
             Player me = Main.LocalPlayer;
@@ -588,7 +588,7 @@ namespace CalamityFandom.Content.NPCs.MirageMallah
 
         public override bool CheckDead()
         {
-            // La vie ne descend sous 1/3 que par les criquets : la phase 3 doit avoir lieu
+            // Life only goes below 1/3 through the locusts: phase 3 must happen
             if (phase < 3 && !TamingSystem.TamingNow)
             {
                 NPC.life = Math.Max(1, NPC.lifeMax / 3 - 1);
@@ -656,7 +656,7 @@ namespace CalamityFandom.Content.NPCs.MirageMallah
         public override void NetReceive(BinaryReader reader) => Downed = reader.ReadBoolean();
     }
 
-    /// <summary>Dessins partagés : mains, fils des marionnettes, tempête de la phase 3.</summary>
+    /// <summary>Shared drawing: hands, puppet strings, phase 3 storm.</summary>
     public static class MallahDraw
     {
         public static void Hands(MirageMallah boss, Color drawColor)
@@ -675,7 +675,7 @@ namespace CalamityFandom.Content.NPCs.MirageMallah
             }
         }
 
-        /// <summary>Fil entre une main et une marionnette.</summary>
+        /// <summary>String between a hand and a puppet.</summary>
         public static void String(Vector2 from, Vector2 to)
         {
             Vector2 d = to - from;
@@ -683,7 +683,7 @@ namespace CalamityFandom.Content.NPCs.MirageMallah
                 d.ToRotation(), new Vector2(0f, 0.5f), new Vector2(d.Length(), 2f), SpriteEffects.None);
         }
 
-        /// <summary>Phase 3 : voile de sable sur l'écran, plus épais avec le temps, et minuteur.</summary>
+        /// <summary>Phase 3: sand veil over the screen, thicker over time, and timer.</summary>
         public static void Storm(MirageMallah boss)
         {
             Player me = Main.LocalPlayer;

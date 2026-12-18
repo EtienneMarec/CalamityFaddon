@@ -19,13 +19,13 @@ using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 namespace CalamityFandom.Content.NPCs.GrandThunderCnidrion
 {
     /// <summary>
-    /// Wiki: Grand Thunder Cnidrion.txt — boss pré-Hardmode du désert, alternative au Desert Scourge, invoqué par le Desert
-    /// Medallion le jour (<see cref="DesertMedallionByDay"/>). Plane quelques blocs au-dessus du joueur en allant de gauche à
-    /// droite (plus vite sous 45 %) ; attaques : éclairs du ciel, charge horizontale (il tremble avant), 3 Storm Cnidrilings,
-    /// et sous 45 % des salves de 3 tirs ; sans ligne de vue, des traits électriques qui traversent les blocs ; en Expert,
-    /// des éclairs qui font naître des tornades au sol. Butin par WikiLoot (infobox).
-    /// [technique] Le nom de l'infobox (« name = ... ») et une anecdote des « Notes » sont du vandalisme offensant visant une
-    /// personne réelle : ignorés, le nom affiché est le titre de la page.
+    /// Wiki: Grand Thunder Cnidrion.txt — pre-Hardmode desert boss, alternative to the Desert Scourge, summoned by the Desert
+    /// Medallion during the day (<see cref="DesertMedallionByDay"/>). Hovers a few blocks above the player going left to
+    /// right (faster below 45%); attacks: lightning from the sky, horizontal charge (it shakes before), 3 Storm Cnidrilings,
+    /// and below 45% volleys of 3 shots; without line of sight, electric streaks that go through blocks; in Expert,
+    /// lightning that spawns tornadoes on the ground. Loot through WikiLoot (infobox).
+    /// [technique] The infobox name ("name = ...") and an anecdote from the "Notes" are offensive vandalism targeting a
+    /// real person: ignored, the displayed name is the page title.
     /// </summary>
     [AutoloadBossHead]
     public class GrandThunderCnidrion : ModNPC
@@ -101,7 +101,7 @@ namespace CalamityFandom.Content.NPCs.GrandThunderCnidrion
                 return;
             }
             Timer++;
-            // [choix] Sans ligne de vue : un trait électrique qui traverse les blocs toutes les 60 images
+            // [choix] Without line of sight: an electric streak that goes through blocks every 60 frames
             if (!Collision.CanHitLine(NPC.Center, 1, 1, Target.Center, 1, 1))
             {
                 if (++losTimer % 60 == 0 && Server)
@@ -109,7 +109,7 @@ namespace CalamityFandom.Content.NPCs.GrandThunderCnidrion
             }
             switch ((int)Attack)
             {
-                case 0: // Éclairs du ciel, avec un cri
+                case 0: // Lightning from the sky, with a scream
                     Hover();
                     if (Timer == 1f)
                         SoundEngine.PlaySound(SoundID.Item122 with { Pitch = 0.4f }, NPC.Center);
@@ -121,7 +121,7 @@ namespace CalamityFandom.Content.NPCs.GrandThunderCnidrion
                     if (Timer > 150f)
                         Next();
                     break;
-                case 1: // Charge horizontale : se met à la hauteur du joueur, tremble, fonce
+                case 1: // Horizontal charge: gets to the player's height, shakes, rushes
                     if (Timer < 70f)
                     {
                         float side = Math.Sign(NPC.Center.X - Target.Center.X);
@@ -153,7 +153,7 @@ namespace CalamityFandom.Content.NPCs.GrandThunderCnidrion
                     if (Timer > 90f)
                         Next();
                     break;
-                default: // Sous 45 % : salves de 3 tirs
+                default: // Below 45%: volleys of 3 shots
                     Hover();
                     if (Timer % 30 == 0f && Timer <= 90f)
                     {
@@ -179,7 +179,7 @@ namespace CalamityFandom.Content.NPCs.GrandThunderCnidrion
             NPC.netUpdate = true;
         }
 
-        /// <summary>Plane quelques blocs au-dessus du joueur en allant d'un côté à l'autre (plus vite sous 45 %).</summary>
+        /// <summary>Hovers a few blocks above the player going from side to side (faster below 45%).</summary>
         private void Hover()
         {
             if (Side == 0f)
@@ -226,8 +226,8 @@ namespace CalamityFandom.Content.NPCs.GrandThunderCnidrion
     }
 
     /// <summary>
-    /// Wiki: Storm Cnidrilings.txt — petit Cnidrion bleu-jaune, sbire du Grand Thunder Cnidrion : tire des « waterbolts »
-    /// bleus de 15 dégâts. [choix] Vie 60, contact 20 ; vole vers le joueur, un trait d'eau toutes les 1,5 s s'il le voit.
+    /// Wiki: Storm Cnidrilings.txt — small blue-yellow Cnidrion, minion of the Grand Thunder Cnidrion: shoots blue
+    /// "waterbolts" dealing 15 damage. [choix] Life 60, contact 20; flies toward the player, a water bolt every 1.5 s if it sees them.
     /// </summary>
     public class StormCnidriling : ModNPC
     {
@@ -252,7 +252,7 @@ namespace CalamityFandom.Content.NPCs.GrandThunderCnidrion
             Player p = Main.player[NPC.target];
             NPC.velocity = (NPC.velocity * 40f + NPC.SafeDirectionTo(p.Center) * 7f) / 41f;
             NPC.spriteDirection = NPC.velocity.X > 0 ? 1 : -1;
-            // Trait d'eau bleu (15 dégâts, page)
+            // Blue water bolt (15 damage, page)
             if (++NPC.ai[0] >= 90f && Collision.CanHitLine(NPC.Center, 1, 1, p.Center, 1, 1) && NPC.Distance(p.Center) < 600f)
             {
                 NPC.ai[0] = 0f;
@@ -272,7 +272,7 @@ namespace CalamityFandom.Content.NPCs.GrandThunderCnidrion
         }
     }
 
-    /// <summary>Trait d'eau des Storm Cnidrilings : le Water Bolt de Terraria, hostile, sans rebond.</summary>
+    /// <summary>Storm Cnidrilings water bolt: Terraria's Water Bolt, hostile, no bounce.</summary>
     public class StormWaterbolt : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.WaterBolt;
@@ -322,9 +322,9 @@ namespace CalamityFandom.Content.NPCs.GrandThunderCnidrion
     }
 
     /// <summary>
-    /// Desert Medallion (page) : « summon the Grand Thunder Cnidrion during the day and the Desert Scourge at night ». Le jour,
-    /// le médaillon de Calamity est intercepté : le Grand Thunder Cnidrion apparaît à la place du Desert Scourge.
-    /// [choix] Dans les deux modes (au plus près du wiki).
+    /// Desert Medallion (page): "summon the Grand Thunder Cnidrion during the day and the Desert Scourge at night". During the day,
+    /// Calamity's medallion is intercepted: the Grand Thunder Cnidrion appears instead of the Desert Scourge.
+    /// [choix] In both modes (as close to the wiki as possible).
     /// </summary>
     public class DesertMedallionByDay : GlobalItem
     {
@@ -347,7 +347,7 @@ namespace CalamityFandom.Content.NPCs.GrandThunderCnidrion
         }
     }
 
-    /// <summary>Éclair qui tombe du ciel ; ai[0] = 1 (Expert) : fait naître deux tornades au sol.</summary>
+    /// <summary>Lightning that falls from the sky; ai[0] = 1 (Expert): spawns two tornadoes on the ground.</summary>
     public class LightningBolt : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -364,7 +364,7 @@ namespace CalamityFandom.Content.NPCs.GrandThunderCnidrion
 
         public override void AI()
         {
-            // Traverse les blocs du haut, s'arrête au premier sol sous le joueur visé
+            // Goes through the blocks above, stops at the first ground under the targeted player
             if (Projectile.timeLeft < 150)
                 Projectile.tileCollide = true;
             if (!Main.dedServ)
@@ -383,7 +383,7 @@ namespace CalamityFandom.Content.NPCs.GrandThunderCnidrion
         }
     }
 
-    /// <summary>Tir d'éclair (salves de 3).</summary>
+    /// <summary>Lightning shot (volleys of 3).</summary>
     public class LightningShot : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -406,7 +406,7 @@ namespace CalamityFandom.Content.NPCs.GrandThunderCnidrion
         public override void OnHitPlayer(Player target, Player.HurtInfo info) => target.AddBuff(BuffID.Electrified, 60);
     }
 
-    /// <summary>Trait électrique quand le joueur se cache : traverse les blocs, fait mal.</summary>
+    /// <summary>Electric streak when the player hides: goes through blocks, hurts.</summary>
     public class ElectricStreak : LightningShot
     {
         public override void SetDefaults()
@@ -417,7 +417,7 @@ namespace CalamityFandom.Content.NPCs.GrandThunderCnidrion
         }
     }
 
-    /// <summary>Tornade (Expert) : file à l'horizontale le long du sol pendant 3 s.</summary>
+    /// <summary>Tornado (Expert): runs horizontally along the ground for 3 s.</summary>
     public class SandTornado : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.SandnadoHostile;

@@ -18,13 +18,13 @@ using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 namespace CalamityFandom.Content.NPCs.Cumulomenace
 {
     /// <summary>
-    /// Wiki: Cumulomenace.txt — boss optionnel du début du Hardmode (avant Cryogen et Pyrogen), nuage à un œil. Arrive avec la
-    /// Puffy Abomination à l'altitude des îles flottantes ; ne se met pas en colère et ne part pas si le joueur redescend.
-    /// Attaques A (téléportations et balles de nuage), B (ruée annoncée par une ligne, gerbe en étoile), C (volée en spirale
-    /// pendant qu'il tourne), D (ruées horizontales puis éventail), E (nuages de pluie, phase 2), F (nuages ou orbes en orbite
-    /// qui tirent, phase 2), G (rangées de foudre annoncées, phase 3). Phase 2 à 66 % (pluie), phase 3 à 33 % (orage, la
-    /// foudre bleue remplace les balles) ; à 0 PV, phase de désespoir puis mort. Choix : `docs/decisions.md`, lot du 30/11 (16).
-    /// Taming (page) : l'attirer dix fois dans un tas de blocs de nuage pendant une ruée, pas en phase 3.
+    /// Wiki: Cumulomenace.txt — optional early Hardmode boss (before Cryogen and Pyrogen), a one-eyed cloud. Comes with the
+    /// Puffy Abomination at floating island altitude; does not get enraged and does not leave if the player goes back down.
+    /// Attacks A (teleports and cloud balls), B (dash announced by a line, star burst), C (spiral volley
+    /// while it spins), D (horizontal dashes then fan), E (rain clouds, phase 2), F (orbiting clouds or orbs
+    /// that shoot, phase 2), G (announced rows of lightning, phase 3). Phase 2 at 66% (rain), phase 3 at 33% (storm, the
+    /// blue lightning replaces the balls); at 0 HP, desperation phase then death. Choices: `docs/decisions.md`, batch of 30/11 (16).
+    /// Taming (page): lure it ten times into a pile of cloud blocks during a dash, not in phase 3.
     /// </summary>
     [AutoloadBossHead]
     public class Cumulomenace : ModNPC
@@ -33,7 +33,7 @@ namespace CalamityFandom.Content.NPCs.Cumulomenace
 
         private enum Attack { Intro, A, B, C, D, E, F, G, Transition, Desperation }
 
-        // ai[0] : attaque ; ai[1] : minuteur ; ai[2] : compteur ; ai[3] : phase (1 à 3)
+        // ai[0]: attack; ai[1]: timer; ai[2]: counter; ai[3]: phase (1 to 3)
         private Attack Current { get => (Attack)(int)NPC.ai[0]; set => NPC.ai[0] = (int)value; }
         private ref float Timer => ref NPC.ai[1];
         private ref float Count => ref NPC.ai[2];
@@ -175,7 +175,7 @@ namespace CalamityFandom.Content.NPCs.Cumulomenace
             NPC.netUpdate = true;
         }
 
-        /// <summary>Attaque suivante au hasard parmi celles de la phase (jamais deux fois la même).</summary>
+        /// <summary>Next attack at random among those of the phase (never the same one twice).</summary>
         private void NextRandom()
         {
             var pool = new[] { Attack.A, Attack.B, Attack.C, Attack.D }.ToList();
@@ -185,7 +185,7 @@ namespace CalamityFandom.Content.NPCs.Cumulomenace
                 pool.Add(Attack.G);
             pool.Remove(Current);
             Next(pool[Main.rand.Next(pool.Count)]);
-            // Death : un peu moins de pause entre les attaques
+            // Death: a bit less pause between attacks
             Timer = Death ? 20f : 0f;
         }
 
@@ -203,7 +203,7 @@ namespace CalamityFandom.Content.NPCs.Cumulomenace
 
         // ---------------------------------------------------------------- attaques
 
-        /// <summary>Descend, absorbe des nuages pendant quelques secondes, puis rejette un peu de nuages.</summary>
+        /// <summary>Goes down, absorbs clouds for a few seconds, then releases a few clouds.</summary>
         private void Intro()
         {
             Hover(4f);
@@ -220,7 +220,7 @@ namespace CalamityFandom.Content.NPCs.Cumulomenace
             }
         }
 
-        /// <summary>A : téléportations autour du joueur, une balle à chaque fois (phase 1 : les précédentes reviennent vers lui).</summary>
+        /// <summary>A: teleports around the player, one ball each time (phase 1: the previous ones come back at them).</summary>
         private void AttackA()
         {
             NPC.velocity *= 0.85f;
@@ -254,7 +254,7 @@ namespace CalamityFandom.Content.NPCs.Cumulomenace
             }
         }
 
-        /// <summary>B : ligne d'annonce 1 s, ruée vers le point visé, gerbe de 10 (16) balles.</summary>
+        /// <summary>B: warning line 1 s, dash toward the aimed point, burst of 10 (16) balls.</summary>
         private void AttackB()
         {
             if (Timer < 60)
@@ -288,7 +288,7 @@ namespace CalamityFandom.Content.NPCs.Cumulomenace
             NextRandom();
         }
 
-        /// <summary>C : recharge, puis volée en spirale (1, 2 ou 3 directions) pendant qu'il tourne en sens inverse.</summary>
+        /// <summary>C: recharge, then spiral volley (1, 2 or 3 directions) while it spins the other way.</summary>
         private void AttackC()
         {
             NPC.velocity *= 0.9f;
@@ -310,14 +310,14 @@ namespace CalamityFandom.Content.NPCs.Cumulomenace
             if (Timer < 45 + 180)
                 return;
             NPC.rotation = 0f;
-            // Revengeance : 8 balles 2 s après la fin
+            // Revengeance: 8 balls 2 s after the end
             if (Rev && Main.netMode != NetmodeID.MultiplayerClient)
                 for (int i = 0; i < 8; i++)
                     Shoot(NPC.Center, (MathHelper.TwoPi * i / 8f).ToRotationVector2() * 9f, forceBullet: true);
             NextRandom();
         }
 
-        /// <summary>D : 3 ruées horizontales (4 en Expert) depuis un côté du joueur, puis éventail de 4 / 7 / 9 projectiles.</summary>
+        /// <summary>D: 3 horizontal dashes (4 in Expert) from one side of the player, then a fan of 4 / 7 / 9 projectiles.</summary>
         private void AttackD()
         {
             int charges = Expert ? 4 : 3;
@@ -360,7 +360,7 @@ namespace CalamityFandom.Content.NPCs.Cumulomenace
             }
         }
 
-        /// <summary>E : passe au-dessus du joueur en posant des nuages de pluie (Rainclouds, 15 s).</summary>
+        /// <summary>E: passes above the player laying rain clouds (Rainclouds, 15 s).</summary>
         private void AttackE()
         {
             if (Timer == 1f)
@@ -376,7 +376,7 @@ namespace CalamityFandom.Content.NPCs.Cumulomenace
                 NextRandom();
         }
 
-        /// <summary>F : quatre nuages (phase 3 : orbes de foudre) en orbite qui tirent sur le joueur.</summary>
+        /// <summary>F: four clouds (phase 3: lightning orbs) in orbit that shoot at the player.</summary>
         private void AttackF()
         {
             Hover();
@@ -388,7 +388,7 @@ namespace CalamityFandom.Content.NPCs.Cumulomenace
                 NextRandom();
         }
 
-        /// <summary>G : une rangée de marques de foudre suit le joueur un instant, s'arrête, puis éclate (Electrified 3 s).</summary>
+        /// <summary>G: a row of lightning marks follows the player for a moment, stops, then bursts (Electrified 3 s).</summary>
         private void AttackG()
         {
             Hover();
@@ -410,7 +410,7 @@ namespace CalamityFandom.Content.NPCs.Cumulomenace
                     BurstDamage, 0f, Main.myPlayer, Target.whoAmI, dir.X * 70f * i, dir.Y * 70f * i);
         }
 
-        /// <summary>Changement de phase : il tourne frénétiquement en lâchant des nuages ; pluie (phase 2) ou orage (phase 3).</summary>
+        /// <summary>Phase change: it spins frantically dropping clouds; rain (phase 2) or storm (phase 3).</summary>
         private void Transition()
         {
             NPC.velocity *= 0.9f;
@@ -439,7 +439,7 @@ namespace CalamityFandom.Content.NPCs.Cumulomenace
             NextRandom();
         }
 
-        /// <summary>Désespoir : il absorbe des balles, tire un flot de foudre, puis des marques de foudre partout ; puis il meurt.</summary>
+        /// <summary>Desperation: it absorbs balls, shoots a stream of lightning, then lightning marks everywhere; then it dies.</summary>
         private void Desperation()
         {
             NPC.velocity *= 0.9f;
@@ -472,7 +472,7 @@ namespace CalamityFandom.Content.NPCs.Cumulomenace
 
         // ---------------------------------------------------------------- projectiles
 
-        /// <summary>Balle de nuage (texture selon la phase) ou, en phase 3, éclair bleu.</summary>
+        /// <summary>Cloud ball (texture depends on the phase) or, in phase 3, a blue lightning bolt.</summary>
         private void Shoot(Vector2 from, Vector2 velocity, bool forceBullet = false)
         {
             if (Bolts && !forceBullet)
@@ -505,9 +505,9 @@ namespace CalamityFandom.Content.NPCs.Cumulomenace
         }
 
         /// <summary>
-        /// Taming (page) : pendant une ruée, entrer dans un tas d'au moins 12 blocs de nuage compte une fois ; pas en phase 3.
-        /// [validé 13/12, retour de l'utilisateur] Le tas de nuages l'arrête : il rebondit dessus (vitesse renvoyée à 30 %,
-        /// assez lent pour que la ruée s'arrête), dans toutes les phases.
+        /// Taming (page): during a dash, entering a pile of at least 12 cloud blocks counts once; not in phase 3.
+        /// [validé 13/12, user's feedback] The cloud pile stops it: it bounces off (speed sent back at 30%,
+        /// slow enough for the dash to stop), in every phase.
         /// </summary>
         public const float CloudBounce = 0.3f;
 
@@ -523,7 +523,7 @@ namespace CalamityFandom.Content.NPCs.Cumulomenace
                         clouds++;
             if (clouds < 12)
                 return;
-            // Rebond : la partie de la vitesse qui entre dans le tas est renvoyée
+            // Bounce: the part of the velocity that enters the pile is sent back
             NPC.position -= NPC.velocity;
             NPC.velocity = -NPC.velocity * CloudBounce;
             NPC.netUpdate = true;
@@ -563,7 +563,7 @@ namespace CalamityFandom.Content.NPCs.Cumulomenace
         public override void NetReceive(BinaryReader reader) => Downed = reader.ReadBoolean();
     }
 
-    /// <summary>Wiki: Puffy Abomination.txt — invoque Cumulomenace à l'altitude des îles flottantes, en Hardmode ; pas consommée.</summary>
+    /// <summary>Wiki: Puffy Abomination.txt — summons Cumulomenace at floating island altitude, in Hardmode; not consumed.</summary>
     public class PuffyAbomination : ModItem
     {
         public override string Texture => "CalamityFandom/Content/NPCs/Cumulomenace/PuffyAbomination";
@@ -596,7 +596,7 @@ namespace CalamityFandom.Content.NPCs.Cumulomenace
         }
     }
 
-    /// <summary>Balle de nuage. ai[0] = phase - 1 (texture) ; ai[1] = Cumulomenace + 1 ; ai[2] = 1 : revient vers le boss (A, phase 1).</summary>
+    /// <summary>Cloud ball. ai[0] = phase - 1 (texture); ai[1] = Cumulomenace + 1; ai[2] = 1: comes back to the boss (A, phase 1).</summary>
     public class CloudBullet : ModProjectile
     {
         public override void SetStaticDefaults() => Main.projFrames[Type] = 8;
@@ -638,7 +638,7 @@ namespace CalamityFandom.Content.NPCs.Cumulomenace
         public override string Texture => "CalamityFandom/Content/NPCs/Cumulomenace/CloudBullet";
     }
 
-    /// <summary>Éclair bleu (comme celui du Shockstorm Shuttle) : Electrified 2 s.</summary>
+    /// <summary>Blue lightning bolt (like the Shockstorm Shuttle's): Electrified 2 s.</summary>
     public class CumulomenaceBolt : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -663,8 +663,8 @@ namespace CalamityFandom.Content.NPCs.Cumulomenace
     }
 
     /// <summary>
-    /// Nuage (ou orbe de foudre) en orbite autour de Cumulomenace (attaque F) : tire un jet d'eau rapide (ou 5 éclairs) sur le
-    /// joueur toutes les 1,5 s ; 5 s. ai[0] = boss, ai[1] = rang, ai[2] = 1 pour l'orbe.
+    /// Cloud (or lightning orb) orbiting Cumulomenace (attack F): shoots a fast water jet (or 5 bolts) at the
+    /// player every 1.5 s; 5 s. ai[0] = boss, ai[1] = rank, ai[2] = 1 for the orb.
     /// </summary>
     public class CumulomenaceOrbiter : ModProjectile
     {
@@ -713,7 +713,7 @@ namespace CalamityFandom.Content.NPCs.Cumulomenace
         {
             if (Projectile.ai[2] == 1f)
                 return true;
-            // Nuage (phase 2) : petit nuage de pluie
+            // Cloud (phase 2): small rain cloud
             Texture2D cloud = ModContent.Request<Texture2D>("CalamityFandom/Content/NPCs/Cumulomenace/Raincloud").Value;
             Rectangle frame = cloud.Frame(1, 6, 0, Projectile.frame % 6);
             Main.EntitySpriteDraw(cloud, Projectile.Center - Main.screenPosition, frame, Color.White, 0f, frame.Size() / 2f, 0.8f, SpriteEffects.None, 0);
@@ -730,8 +730,8 @@ namespace CalamityFandom.Content.NPCs.Cumulomenace
     }
 
     /// <summary>
-    /// Marque de foudre (attaque G, désespoir) : suit le joueur 0,5 s (ai[0] = joueur, ai[1..2] = décalage ; -1 : fixe), s'arrête
-    /// puis éclate 1 s plus tard (Electrified 3 s).
+    /// Lightning mark (attack G, desperation): follows the player for 0.5 s (ai[0] = player, ai[1..2] = offset; -1: fixed), stops
+    /// then bursts 1 s later (Electrified 3 s).
     /// </summary>
     public class ShockTelegraph : ModProjectile
     {
@@ -772,8 +772,8 @@ namespace CalamityFandom.Content.NPCs.Cumulomenace
     }
 
     /// <summary>
-    /// Nuage de pluie (attaque E) : immobile, fait tomber des gouttes ; un dégât par coup, quelques coups suffisent ; 15 s.
-    /// Variante (phase 3) : éclate en 4 éclairs (diagonaux s'il disparaît seul, droits s'il est détruit ; Death : 8).
+    /// Rain cloud (attack E): motionless, drops raindrops; one damage per hit, a few hits are enough; 15 s.
+    /// Variant (phase 3): bursts into 4 bolts (diagonal if it vanishes on its own, straight if destroyed; Death: 8).
     /// </summary>
     public class Raincloud : ModNPC
     {
@@ -804,7 +804,7 @@ namespace CalamityFandom.Content.NPCs.Cumulomenace
         public override void ApplyDifficultyAndPlayerScaling(int numPlayers, float balance, float bossAdjustment) =>
             NPC.lifeMax = Alt ? Dv.Dv(17, 24, 32, 32) : Dv.Dv(15, 21, 28, 28);
 
-        // « take one damage point per hit »
+        // "take one damage point per hit"
         public override void ModifyIncomingHit(ref NPC.HitModifiers modifiers) => modifiers.SetMaxDamage(1);
 
         public override void AI()
@@ -848,7 +848,7 @@ namespace CalamityFandom.Content.NPCs.Cumulomenace
         protected override bool Alt => true;
     }
 
-    /// <summary>Goutte de pluie des nuages.</summary>
+    /// <summary>Raindrop from the clouds.</summary>
     public class RainDrop : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.RainNimbus;

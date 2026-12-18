@@ -13,16 +13,16 @@ using Terraria.ModLoader;
 using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 using EvercoldBuff = CalamityFandom.Content.Buffs.Evercold;
 
-// Couche haute du Sky Abyss (03/12) : Skyline Shark, Hyperfish (Wyrm Alert), Baby Skyline Shark.
-// Choix : docs/decisions.md, « Ennemis du Sky Abyss : couche haute ».
+// Upper layer of the Sky Abyss (03/12): Skyline Shark, Hyperfish (Wyrm Alert), Baby Skyline Shark.
+// Choices: docs/decisions.md, "Ennemis du Sky Abyss : couche haute".
 
 namespace CalamityFandom.Content.NPCs.SkyAbyss
 {
     /// <summary>
-    /// Wiki: Skyline Shark.txt — requin de la couche haute qui cherche à gagner la couche basse ; attaque d'abord les petits
-    /// poissons, puis le joueur : 3 ruées, Evercold 10 s. Les ennemis de la couche basse l'attaquent. Hors de l'eau, il
-    /// continue de chasser en volant (sans ailes). Revengeance : attrape avec ses mains (200). S'il voit un Baby Skyline
-    /// Shark, il enchaîne les ruées sur tout le monde autour. 22 000 → 30 000 PV, défense 120, insensible aux débuffs.
+    /// Wiki: Skyline Shark.txt — upper-layer shark that tries to reach the lower layer; attacks small
+    /// fish first, then the player: 3 dashes, Evercold 10 s. The lower-layer enemies attack it. Out of water, it
+    /// keeps hunting by flying (without wings). Revengeance: grabs with its hands (200). If it sees a Baby Skyline
+    /// Shark, it chains dashes at everyone around. 22,000 → 30,000 HP, defense 120, immune to debuffs.
     /// </summary>
     public class SkylineShark : SkyAbyssFish
     {
@@ -61,7 +61,7 @@ namespace CalamityFandom.Content.NPCs.SkyAbyss
 
         public override float SpawnChance(NPCSpawnInfo spawnInfo) => spawnInfo.Water && spawnInfo.Player.InModBiome<SkyAbyssUpperBiome>() ? 0.08f : 0f;
 
-        // Continue de chasser hors de l'eau, sans tomber
+        // Keeps hunting out of water, without falling
         protected override bool OutOfWater() => false;
 
         private static bool SmallFish(NPC n) => n.ModNPC is SkyAbyssFish && n.type != ModContent.NPCType<SkylineShark>()
@@ -98,7 +98,7 @@ namespace CalamityFandom.Content.NPCs.SkyAbyss
             if (grabbed >= 0 && Grab())
                 return;
             Entity target = FindTarget(out bool baby);
-            // Un bébé en vue : enragé, ruées sur les joueurs autour
+            // A baby in sight: enraged, dashes at the players around
             if (baby)
                 enraged = 600;
             if (enraged > 0)
@@ -110,7 +110,7 @@ namespace CalamityFandom.Content.NPCs.SkyAbyss
             }
             if (target == null)
             {
-                // Descend vers la couche basse
+                // Goes down toward the lower layer
                 if (SkyAbyssSystem.Generated)
                     SwimTo(new Vector2(NPC.Center.X + NPC.direction * 200f, (SkyAbyssSystem.Middle + 20) * 16f), 4f, 30f);
                 else
@@ -130,7 +130,7 @@ namespace CalamityFandom.Content.NPCs.SkyAbyss
                         Dashes = 0;
                     }
                     break;
-                case 1: // élan
+                case 1: // wind-up
                     NPC.velocity *= 0.9f;
                     NPC.spriteDirection = target.Center.X > NPC.Center.X ? 1 : -1;
                     if (Timer >= windup)
@@ -142,7 +142,7 @@ namespace CalamityFandom.Content.NPCs.SkyAbyss
                         NPC.netUpdate = true;
                     }
                     break;
-                case 2: // ruée
+                case 2: // dash
                     if (target is NPC victim)
                         HitNPC(victim, NPC.damage);
                     if (Timer >= 25)
@@ -157,7 +157,7 @@ namespace CalamityFandom.Content.NPCs.SkyAbyss
             }
         }
 
-        /// <summary>Revengeance : tient le joueur 1 s puis le relâche (200 dégâts).</summary>
+        /// <summary>Revengeance: holds the player for 1 s then releases them (200 damage).</summary>
         private bool Grab()
         {
             Player p = Main.player[grabbed];
@@ -189,10 +189,10 @@ namespace CalamityFandom.Content.NPCs.SkyAbyss
     }
 
     /// <summary>
-    /// Wiki: Hyperfish.txt — aide de l'Esserwyrm dans la couche haute : Wyrm Alert à moins de 10 cases (l'Esserwyrm vient
-    /// trois fois plus souvent, jusqu'à la mort des Hyperfish voisins) ; se bat contre tous les ennemis sauf l'Esserwyrm,
-    /// chasse rarement le joueur. Hors de l'eau, des ailes lui poussent et il fuit le Sky Abyss sans attaquer. 10 000 /
-    /// 12 000 / 14 000 PV, contact 200 / 240 / 280, défense 12.
+    /// Wiki: Hyperfish.txt — Esserwyrm helper in the upper layer: Wyrm Alert within 10 tiles (the Esserwyrm comes
+    /// three times more often, until the nearby Hyperfish die); fights every enemy except the Esserwyrm,
+    /// rarely chases the player. Out of water, wings grow on it and it flees the Sky Abyss without attacking. 10,000 /
+    /// 12,000 / 14,000 HP, contact 200 / 240 / 280, defense 12.
     /// </summary>
     public class Hyperfish : SkyAbyssFish
     {
@@ -238,7 +238,7 @@ namespace CalamityFandom.Content.NPCs.SkyAbyss
                 aggro = 300;
         }
 
-        // Hors de l'eau : des ailes, et il s'éloigne du Sky Abyss
+        // Out of water: wings, and it moves away from the Sky Abyss
         protected override bool OutOfWater()
         {
             if (!Winged)
@@ -268,13 +268,13 @@ namespace CalamityFandom.Content.NPCs.SkyAbyss
                 NPC.ai[3] = 0f;
                 NPC.netUpdate = true;
             }
-            // Wyrm Alert à moins de 10 cases
+            // Wyrm Alert within 10 tiles
             foreach (Player p in Main.ActivePlayers)
                 if (!p.dead && p.Distance(NPC.Center) < 160f)
                     p.AddBuff(ModContent.BuffType<WyrmAlert>(), 120);
             if (aggro > 0)
                 aggro--;
-            // [choix] « rarely chases the player » : seulement après un coup (5 s), ou 1 chance sur 1 200 par image
+            // [choix] "rarely chases the player": only after a hit (5 s), or a 1 in 1,200 chance per frame
             else if (Main.rand.NextBool(1200))
                 aggro = 300;
             Entity target = null;
@@ -302,13 +302,13 @@ namespace CalamityFandom.Content.NPCs.SkyAbyss
                 HitNPC(victim, NPC.damage);
         }
 
-        /// <summary>Types de l'Esserwyrm (lot de l'Esserwyrm), que l'Hyperfish n'attaque pas.</summary>
+        /// <summary>Esserwyrm types (Esserwyrm batch), which the Hyperfish does not attack.</summary>
         public static readonly System.Collections.Generic.HashSet<int> EsserwyrmTypes = new();
     }
 
     /// <summary>
-    /// « a giant Aquatic creature is informed of your presence » (infobox de l'Hyperfish) : l'Esserwyrm vient trois fois plus
-    /// souvent ; dure tant qu'un Hyperfish vit à moins de 60 cases.
+    /// "a giant Aquatic creature is informed of your presence" (Hyperfish infobox): the Esserwyrm comes three times more
+    /// often; lasts as long as a Hyperfish lives within 60 tiles.
     /// </summary>
     public class WyrmAlert : ModBuff
     {
@@ -332,9 +332,9 @@ namespace CalamityFandom.Content.NPCs.SkyAbyss
     }
 
     /// <summary>
-    /// Wiki: Baby Skyline Shark.txt — pêché dans la couche haute du Sky Abyss ; lâché dans le Sky Abyss, il devient une
-    /// bestiole que tous les ennemis qui attaquent les Skyline Sharks visent en premier (utile contre les Stratosouls en
-    /// Death) ; un Skyline Shark qui le voit enchaîne les ruées sur les joueurs autour.
+    /// Wiki: Baby Skyline Shark.txt — fished in the upper layer of the Sky Abyss; released in the Sky Abyss, it becomes a
+    /// critter that every enemy attacking Skyline Sharks targets first (useful against Stratosouls in
+    /// Death); a Skyline Shark that sees it chains dashes at the players around.
     /// </summary>
     public class BabySkylineShark : ModItem
     {
@@ -355,7 +355,7 @@ namespace CalamityFandom.Content.NPCs.SkyAbyss
             Item.value = Item.sellPrice(silver: 20);
         }
 
-        // « It can be tossed inside Sky Abyss »
+        // "It can be tossed inside Sky Abyss"
         public override bool CanUseItem(Player player) => SkyAbyssSystem.Layer(Main.MouseWorld.ToTileCoordinates()) > 0;
     }
 
@@ -389,7 +389,7 @@ namespace CalamityFandom.Content.NPCs.SkyAbyss
         protected override void FishAI() => Wander(2f);
     }
 
-    /// <summary>[choix] Pêche : 6 % des prises peu communes ou communes dans la couche haute (pas de Noxus pour l'instant).</summary>
+    /// <summary>[choix] Fishing: 6% of uncommon or common catches in the upper layer (no Noxus for now).</summary>
     public class BabySkylineSharkCatch : ModPlayer
     {
         public override void CatchFish(FishingAttempt attempt, ref int itemDrop, ref int npcSpawn, ref AdvancedPopupRequest sonar, ref Vector2 sonarPosition)

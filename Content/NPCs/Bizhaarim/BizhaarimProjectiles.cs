@@ -24,7 +24,7 @@ namespace CalamityFandom.Content.NPCs.Bizhaarim
         }
     }
 
-    /// <summary>Portail de la Distortion d'où sort Bizhaarim.</summary>
+    /// <summary>Distortion portal Bizhaarim comes out of.</summary>
     public class BizhaarimPortal : BizhaarimProjectile
     {
         public override void SetDefaults()
@@ -58,7 +58,7 @@ namespace CalamityFandom.Content.NPCs.Bizhaarim
         }
     }
 
-    /// <summary>Coup d'épée en arc devant Bizhaarim (direction = vitesse unitaire ; ai1 : sens alterné ; 3 = grand coup).</summary>
+    /// <summary>Sword swing in an arc in front of Bizhaarim (direction = unit velocity; ai1: alternating side; 3 = big swing).</summary>
     public class BizhaarimSlash : BizhaarimProjectile
     {
         private const int Life = 14;
@@ -106,7 +106,7 @@ namespace CalamityFandom.Content.NPCs.Bizhaarim
         {
             Texture2D tex = ModContent.Request<Texture2D>(Sword).Value;
             float scale = Reach / (tex.Width * 1.41f);
-            // L'épée pointe en haut à droite : +π/4
+            // The sword points up-right: +π/4
             for (int i = 3; i >= 0; i--)
             {
                 float rot = Swing - i * 0.25f * (Projectile.ai[1] % 2 == 0 ? 1f : -1f);
@@ -117,7 +117,7 @@ namespace CalamityFandom.Content.NPCs.Bizhaarim
         }
     }
 
-    /// <summary>Kunai laissé après une téléportation : immobile (temps ralenti), puis file tout droit au claquement (ai1 = 1).</summary>
+    /// <summary>Kunai left after a teleport: motionless (time slowed), then flies straight on the snap (ai1 = 1).</summary>
     public class BizhaarimKunai : BizhaarimProjectile
     {
         public override string Texture => "CalamityMod/Items/Weapons/Rogue/CosmicKunai";
@@ -159,7 +159,7 @@ namespace CalamityFandom.Content.NPCs.Bizhaarim
         }
     }
 
-    /// <summary>Épée lancée derrière le joueur (ai1, ai2), qui revient sur lui en tournoyant puis rejoint Bizhaarim.</summary>
+    /// <summary>Sword thrown behind the player (ai1, ai2), which comes back at them spinning then rejoins Bizhaarim.</summary>
     public class BizhaarimBlade : BizhaarimProjectile
     {
         public override void SetDefaults()
@@ -189,7 +189,7 @@ namespace CalamityFandom.Content.NPCs.Bizhaarim
                         Projectile.localAI[0] = 1f;
                     break;
                 case 1:
-                    // Revient sur le joueur en arc
+                    // Comes back at the player in an arc
                     Projectile.velocity = Vector2.Lerp(Projectile.velocity, Projectile.DirectionTo(p.Center) * 20f, 0.05f);
                     if (++Projectile.localAI[1] >= 70)
                         Projectile.localAI[0] = 2f;
@@ -214,7 +214,7 @@ namespace CalamityFandom.Content.NPCs.Bizhaarim
         }
     }
 
-    /// <summary>Devastation Ray : rayon fixe (direction = vitesse) ; laisse des Shadowflames sur les blocs traversés.</summary>
+    /// <summary>Devastation Ray: fixed ray (direction = velocity); leaves Shadowflames on the blocks it crosses.</summary>
     public class BizhaarimRay : BizhaarimProjectile
     {
         public const float Length = 3200f;
@@ -256,7 +256,7 @@ namespace CalamityFandom.Content.NPCs.Bizhaarim
                 int x = (int)(at.X / 16f), y = (int)(at.Y / 16f);
                 if (!WorldGen.InWorld(x, y, 2) || !WorldGen.SolidTile(x, y))
                     continue;
-                // Sur le dessus du bloc s'il est libre, sinon sur le bloc lui-même
+                // On top of the block if it is free, otherwise on the block itself
                 Vector2 spot = WorldGen.SolidTile(x, y - 1) ? new Vector2(x * 16 + 8, y * 16 + 8) : new Vector2(x * 16 + 8, y * 16 - 10);
                 if (Vector2.Distance(spot, last) < 40f)
                     continue;
@@ -288,7 +288,7 @@ namespace CalamityFandom.Content.NPCs.Bizhaarim
         }
     }
 
-    /// <summary>Shadowflames laissées par le Devastation Ray (10 s).</summary>
+    /// <summary>Shadowflames left by the Devastation Ray (10 s).</summary>
     public class BizhaarimShadowflame : BizhaarimProjectile
     {
         public override void SetDefaults()

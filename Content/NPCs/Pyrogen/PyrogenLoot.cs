@@ -11,13 +11,13 @@ using Terraria.GameContent;
 using Terraria.ID;
 using Terraria.ModLoader;
 
-// Butin de Pyrogen inventé par le wiki (19/11) : il tombe par WikiLoot (infobox de Pyrogen).
+// Pyrogen loot invented by the wiki (19/11): it drops through WikiLoot (Pyrogen's infobox).
 
 namespace CalamityFandom.Content.Items.Accessories
 {
     /// <summary>
-    /// Wiki: Soul of Pyrogen.txt — +20 % de dégâts de mêlée ; les coups de vraie mêlée font sortir 5 lances du sol (50 % des
-    /// dégâts de l'arme tenue, Dragon Fire 2 s). Objet Expert (rare -11). [choix] Au plus une salve de lances toutes les 20 images.
+    /// Wiki: Soul of Pyrogen.txt — +20% melee damage; true melee hits make 5 spears come out of the ground (50% of the
+    /// held weapon's damage, Dragon Fire 2 s). Expert item (rare -11). [choix] At most one spear volley every 20 frames.
     /// </summary>
     public class SoulofPyrogen : ModItem
     {
@@ -76,9 +76,9 @@ namespace CalamityFandom.Content.Items.Accessories
 namespace CalamityFandom.Content.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki: Seared Shredder.txt — épée qui lance des faux de flammes comme la Death Sickle : elles s'arrêtent et tournent
-    /// sur place, traversent les blocs et les ennemis, éclairent ; Brimstone Flames et On Fire! (3 et 5 s au contact, 2 et
-    /// 3 s par la faux). Butin de Pyrogen.
+    /// Wiki: Seared Shredder.txt — sword that throws flame scythes like the Death Sickle: they stop and spin
+    /// in place, go through blocks and enemies, give light; Brimstone Flames and On Fire! (3 and 5 s on contact, 2 and
+    /// 3 s from the scythe). Pyrogen loot.
     /// </summary>
     public class SearedShredder : ModItem
     {
@@ -112,8 +112,8 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
 namespace CalamityFandom.Content.Items.Weapons.Summon
 {
     /// <summary>
-    /// Wiki: Hell's Bells.txt — invoque une cloche d'obsidienne qui suit le curseur et lâche des carillons circulaires qui
-    /// traversent tout autour d'elle (On Fire! 1 s). Butin de Pyrogen.
+    /// Wiki: Hell's Bells.txt — summons an obsidian bell that follows the cursor and releases circular chimes that
+    /// go through everything around it (On Fire! 1 s). Pyrogen loot.
     /// </summary>
     public class HellsBells : ModItem
     {
@@ -155,7 +155,7 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
 
 namespace CalamityFandom.Content.Buffs
 {
-    /// <summary>Buff de la cloche d'obsidienne (Hell's Bells). [technique] Icône : le sprite de l'arme (pas d'image de buff sur le wiki).</summary>
+    /// <summary>Obsidian bell buff (Hell's Bells). [technique] Icon: the weapon sprite (no buff image on the wiki).</summary>
     public class ObsidianBellBuff : ModBuff
     {
         public override string Texture => "CalamityFandom/Content/Items/Weapons/Summon/HellsBells";
@@ -181,7 +181,7 @@ namespace CalamityFandom.Content.Buffs
 
 namespace CalamityFandom.Content.Projectiles.PyrogenLoot
 {
-    /// <summary>Lance de la Soul of Pyrogen : sort du sol sous la cible, Dragon Fire 2 s.</summary>
+    /// <summary>Soul of Pyrogen spear: comes out of the ground under the target, Dragon Fire 2 s.</summary>
     public class Pyrospear : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.SharpTears;
@@ -212,7 +212,7 @@ namespace CalamityFandom.Content.Projectiles.PyrogenLoot
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(ModContent.BuffType<Dragonfire>(), 120);
     }
 
-    /// <summary>Faux de flammes du Seared Shredder : ralentit puis tourne sur place (comme la Death Sickle), traverse tout.</summary>
+    /// <summary>Seared Shredder flame scythe: slows down then spins in place (like the Death Sickle), goes through everything.</summary>
     public class FlameScythe : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.DeathSickle;
@@ -250,7 +250,7 @@ namespace CalamityFandom.Content.Projectiles.PyrogenLoot
         }
     }
 
-    /// <summary>Cloche d'obsidienne de Hell's Bells : suit le curseur et sonne un carillon toutes les 50 images (moins si plus rapide).</summary>
+    /// <summary>Hell's Bells obsidian bell: follows the cursor and rings a chime every 50 frames (fewer if faster).</summary>
     public class ObsidianBell : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Projectiles/Summon/ObsidianBell";
@@ -286,7 +286,7 @@ namespace CalamityFandom.Content.Projectiles.PyrogenLoot
                 Projectile.timeLeft = 2;
             if (Projectile.owner == Main.myPlayer)
             {
-                // Suit le curseur (un peu décalé selon son rang, pour que plusieurs cloches ne se superposent pas)
+                // Follows the cursor (offset a little by its rank, so that several bells do not overlap)
                 Vector2 dest = Main.MouseWorld + new Vector2(0f, -30f * Projectile.minionPos);
                 Projectile.velocity = (dest - Projectile.Center) * 0.12f;
                 if (Main.GameUpdateCount % 10 == 0)
@@ -302,7 +302,7 @@ namespace CalamityFandom.Content.Projectiles.PyrogenLoot
         }
     }
 
-    /// <summary>Carillon de la cloche : anneau qui grandit jusqu'à 160 px et frappe une fois chaque ennemi traversé (On Fire! 1 s).</summary>
+    /// <summary>Bell chime: ring that grows up to 160 px and hits each enemy it crosses once (On Fire! 1 s).</summary>
     public class BellChime : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";

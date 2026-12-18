@@ -7,10 +7,10 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.NPCs.Garon
 {
     /// <summary>
-    /// Wiki: Delicious Worm.txt — page écrite pour le mod (citée par la page Garon, sans page sur le Fandom) : Calamity++
-    /// seulement. Appât : pêché dans le Baron Strait, il fait venir Garon (<see cref="GaronFishing"/>).
-    /// [choix] Puissance d'appât 50, recette (Master Bait + Delicious Meat, Cooking Pot), rareté et prix ; image du Master Bait
-    /// teintée de rouge (pas d'image sur le wiki).
+    /// Wiki: Delicious Worm.txt — page written for the mod (cited by the Garon page, no page on the Fandom): Calamity++
+    /// only. Bait: fished in the Baron Strait, it brings Garon (<see cref="GaronFishing"/>).
+    /// [choix] Bait power 50, recipe (Master Bait + Delicious Meat, Cooking Pot), rarity and price; Master Bait image
+    /// tinted red (no image on the wiki).
     /// </summary>
     public class DeliciousWorm : ModItem, ICalamityPlusOnly
     {

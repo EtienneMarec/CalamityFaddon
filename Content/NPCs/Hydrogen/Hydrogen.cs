@@ -19,13 +19,13 @@ using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 namespace CalamityFandom.Content.NPCs.Hydrogen
 {
     /// <summary>
-    /// Wiki: Hydrogen.txt — boss Hardmode du Sunken Sea (route élémentaire), peu de vie mais des projectiles très
-    /// destructeurs : 1) bombes de son bouclier aux explosions de tailles diverses (les bombes rouillées et les obus coulent
-    /// parfois sans exploser) ; il vise aussi les PNJ vivants des environs (sauf ceux du Sunken Sea) ; 2) des bulles annoncent
-    /// la phase, et les bombes qui explosent lâchent des bulles qui montent ; 3) à 0 PV, lui et ses bombes clignotent en rouge,
-    /// il rassemble l'hydrogène et explose : 9999 dégâts à tout ce qui est à moins de 1000 blocs. Expert : des Clams ;
-    /// Death : téléportation. Invocation : balancer son arme sans arrêt pendant une minute dans le Sunken Sea.
-    /// Choix : `docs/decisions.md`, lot du 30/11 (13).
+    /// Wiki: Hydrogen.txt — Hardmode boss of the Sunken Sea (elemental route), little life but very
+    /// destructive projectiles: 1) bombs from its shield with explosions of various sizes (rusty bombs and shells sometimes
+    /// sink without exploding); it also targets living NPCs nearby (except those of the Sunken Sea); 2) bubbles announce
+    /// the phase, and the exploding bombs release bubbles that rise; 3) at 0 HP, it and its bombs flash red,
+    /// it gathers the hydrogen and explodes: 9999 damage to everything within 1000 blocks. Expert: Clams;
+    /// Death: teleportation. Summoning: swing your weapon nonstop for one minute in the Sunken Sea.
+    /// Choices: `docs/decisions.md`, batch of 30/11 (13).
     /// </summary>
     [AutoloadBossHead]
     public class Hydrogen : ModNPC
@@ -33,7 +33,7 @@ namespace CalamityFandom.Content.NPCs.Hydrogen
         public const string TamingKey = "Hydrogen";
         private const int FinalCountdown = 3 * 60;
 
-        // Valeurs propres (Dihydrogen Monoxide les remplace)
+        // Own values (Dihydrogen Monoxide replaces them)
         protected virtual int[] LifeDv => new[] { 50000, 65000, 70440, 70440 };
         protected virtual int[] ContactDv => new[] { 100, 120, 140, 220 };
         protected virtual int[] BombDv => new[] { 200, 350, 370, 400 };
@@ -47,7 +47,7 @@ namespace CalamityFandom.Content.NPCs.Hydrogen
 
         private ref float Phase => ref NPC.ai[0];
         private ref float Timer => ref NPC.ai[1];
-        /// <summary>Compte à rebours de l'explosion finale (0 : pas commencée).</summary>
+        /// <summary>Countdown to the final explosion (0: not started).</summary>
         private ref float Final => ref NPC.ai[2];
 
         private Player Target => Main.player[NPC.target];
@@ -93,7 +93,7 @@ namespace CalamityFandom.Content.NPCs.Hydrogen
 
         public override bool CheckDead()
         {
-            // Phase 3 : à 0 PV, il rassemble l'hydrogène avant d'exploser
+            // Phase 3: at 0 HP, it gathers the hydrogen before exploding
             if (Final > 0f && Final >= FinalCountdown)
                 return true;
             if (Final == 0f)
@@ -135,7 +135,7 @@ namespace CalamityFandom.Content.NPCs.Hydrogen
                 Bubbles(NPC.Center, 16 * BubbleFactor);
             }
 
-            // Cible : le joueur, ou parfois un PNJ vivant des environs (pas ceux du Sunken Sea)
+            // Target: the player, or sometimes a living NPC nearby (not those of the Sunken Sea)
             Vector2 aim = Target.Center;
             if (Timer % 600 < 180)
             {
@@ -149,7 +149,7 @@ namespace CalamityFandom.Content.NPCs.Hydrogen
 
             if (Timer % (int)(70 / Speed) == 0 && Main.netMode != NetmodeID.MultiplayerClient)
             {
-                int kind = Main.rand.Next(3); // 0 bombe, 1 bombe rouillée, 2 obus
+                int kind = Main.rand.Next(3); // 0 bomb, 1 rusty bomb, 2 shell
                 int damage = kind == 2 ? Dv.ProjDamage(ShellDv[0], ShellDv[1], ShellDv[2], ShellDv[3]) : Dv.ProjDamage(BombDv[0], BombDv[1], BombDv[2], BombDv[3]);
                 Projectile.NewProjectile(NPC.GetSource_FromAI(), NPC.Center, (aim - NPC.Center).SafeNormalize(Vector2.UnitY) * 9f * Speed,
                     ModContent.ProjectileType<HydrogenBomb>(), damage, 0f, Main.myPlayer, kind, Phase * BubbleFactor);
@@ -164,7 +164,7 @@ namespace CalamityFandom.Content.NPCs.Hydrogen
             }
         }
 
-        /// <summary>3 s de clignotement rouge, puis 9999 dégâts à tout à moins de 1000 blocs.</summary>
+        /// <summary>3 s of red flashing, then 9999 damage to everything within 1000 blocks.</summary>
         private void FinalBlast()
         {
             NPC.velocity *= 0.9f;
@@ -249,8 +249,8 @@ namespace CalamityFandom.Content.NPCs.Hydrogen
     }
 
     /// <summary>
-    /// Invocation : [choix] « swings their weapon for one minute » : une minute cumulée à attaquer (arme tenue en usage) dans
-    /// le Sunken Sea, en Hardmode (la page ajoute des réserves de gaz percées : non faites).
+    /// Summoning: [choix] "swings their weapon for one minute": one cumulative minute of attacking (weapon held in use) in
+    /// the Sunken Sea, in Hardmode (the page adds pierced gas reserves: not done).
     /// </summary>
     public class HydrogenSummon : ModPlayer
     {
@@ -274,8 +274,8 @@ namespace CalamityFandom.Content.NPCs.Hydrogen
     }
 
     /// <summary>
-    /// Bombe d'Hydrogen. ai[0] : 0 bombe, 1 bombe rouillée, 2 obus ; ai[1] : phase. Les bombes rouillées et les obus coulent
-    /// sans exploser une fois sur deux ; l'explosion casse les blocs ; en phase 2, elle lâche des bulles.
+    /// Hydrogen bomb. ai[0]: 0 bomb, 1 rusty bomb, 2 shell; ai[1]: phase. Rusty bombs and shells sink
+    /// without exploding one time in two; the explosion breaks blocks; in phase 2, it releases bubbles.
     /// </summary>
     public class HydrogenBomb : ModProjectile
     {
@@ -290,7 +290,7 @@ namespace CalamityFandom.Content.NPCs.Hydrogen
 
         public override void OnSpawn(Terraria.DataStructures.IEntitySource source)
         {
-            // [choix] Une sur deux des bombes rouillées et des obus est un raté qui coule
+            // [choix] One in two rusty bombs and shells is a dud that sinks
             Projectile.localAI[1] = Projectile.ai[0] > 0f && Main.rand.NextBool(2) ? 1f : 0f;
         }
 
@@ -316,7 +316,7 @@ namespace CalamityFandom.Content.NPCs.Hydrogen
                     Dust.NewDust(Projectile.position, Projectile.width, Projectile.height, DustID.Smoke);
                 return;
             }
-            // Tailles variées : rayon de 3 à 6 blocs
+            // Varied sizes: radius of 3 to 6 blocks
             int radius = Projectile.ai[0] == 2f ? 3 : Main.rand.Next(3, 7);
             SoundEngine.PlaySound(SoundID.Item14, Projectile.Center);
             for (int i = 0; i < 20 * radius; i++)
@@ -336,7 +336,7 @@ namespace CalamityFandom.Content.NPCs.Hydrogen
         }
     }
 
-    /// <summary>Bulle d'Hydrogen : s'écarte puis remonte vers la surface.</summary>
+    /// <summary>Hydrogen bubble: spreads out then rises toward the surface.</summary>
     public class HydrogenBubble : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.Bubble;
@@ -362,11 +362,11 @@ namespace CalamityFandom.Content.NPCs.Hydrogen
 namespace CalamityFandom.Content.NPCs.Hydrogen
 {
     /// <summary>
-    /// Wiki: Dihydrogen Monoxide.txt — Hydrogen en plus fort (« secret boss » optionnel de la route élémentaire) : vie, dégâts,
-    /// défense 48, réduction des dégâts 40 % ; dix fois plus de bulles ; il épargne l'Angler (« they drink tea every
-    /// thursday ») ; explosion finale de 19 998 sur 2000 blocs, clignote rouge et bleu ; Death : téléportation très rapide.
-    /// Invocation : cinq minutes à attaquer dans le Sunken Sea (« More Sunkener Sea » n'existe pas), après Hydrogen. Butin de
-    /// la page : objets sans page (Better Sea Prism, Surf Clam but Better...) ; une pièce de cuivre.
+    /// Wiki: Dihydrogen Monoxide.txt — a stronger Hydrogen (optional "secret boss" of the elemental route): life, damage,
+    /// 48 defense, 40% damage reduction; ten times more bubbles; it spares the Angler ("they drink tea every
+    /// thursday"); final explosion of 19,998 over 2000 blocks, flashes red and blue; Death: very fast teleportation.
+    /// Summoning: five minutes of attacking in the Sunken Sea ("More Sunkener Sea" does not exist), after Hydrogen. Loot from
+    /// the page: items with no page (Better Sea Prism, Surf Clam but Better...); one copper coin.
     /// </summary>
     [AutoloadBossHead]
     public class DihydrogenMonoxide : Hydrogen
@@ -396,7 +396,7 @@ namespace CalamityFandom.Content.NPCs.Hydrogen
         }
     }
 
-    /// <summary>[choix] Cinq minutes cumulées à attaquer dans le Sunken Sea, une fois Hydrogen vaincu.</summary>
+    /// <summary>[choix] Five cumulative minutes of attacking in the Sunken Sea, once Hydrogen is defeated.</summary>
     public class DihydrogenSummon : ModPlayer
     {
         private int swinging;

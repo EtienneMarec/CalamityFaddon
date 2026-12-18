@@ -21,12 +21,12 @@ using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 namespace CalamityFandom.Content.NPCs.Vehemence
 {
     /// <summary>
-    /// Wiki: Devil of Vehemence.txt — boss de l'Epilogue, dans l'Underworld (Vehement Prayer sacrifiée à l'Altar of the
-    /// Accursed) : ailes et montures coupées, quitter l'Underworld tue. Flotte au-dessus du joueur avec 10/12/15/20 Calamity
-    /// Lanterns en orbite. À 90 % et 30 % : invulnérable tant que les lanternes ne sont pas détruites (à 30 %, Vehement
-    /// Imps en plus) ; dès 60 % : éclairs dans l'arène ; à 15 % : attire le joueur ; à 1 % : se jette sur le joueur 15 s
-    /// puis explose. 1 750 000 / 3 500 000 / 5 220 220 / 8 000 000 PV, 125 défense, 70 % de DR. Attaques de la page
-    /// regroupées (voir docs/decisions.md pour les choix : dégâts, rythmes, ce qui n'est pas fait).
+    /// Wiki: Devil of Vehemence.txt — Epilogue boss, in the Underworld (Vehement Prayer sacrificed at the Altar of the
+    /// Accursed): wings and mounts disabled, leaving the Underworld kills. Floats above the player with 10/12/15/20 Calamity
+    /// Lanterns in orbit. At 90% and 30%: invulnerable as long as the lanterns are not destroyed (at 30%, Vehement
+    /// Imps as well); from 60%: lightning in the arena; at 15%: pulls the player; at 1%: throws itself at the player for 15 s
+    /// then explodes. 1,750,000 / 3,500,000 / 5,220,220 / 8,000,000 HP, 125 defense, 70% DR. Attacks from the page
+    /// grouped (see docs/decisions.md for the choices: damage, pace, what is not done).
     /// </summary>
     [AutoloadBossHead]
     public class DevilofVehemence : ModNPC
@@ -34,7 +34,7 @@ namespace CalamityFandom.Content.NPCs.Vehemence
         public const string TamingKey = "Devil of Vehemence";
 
         private Player Target => Main.player[NPC.target];
-        /// <summary>0 : début, 1 : lanternes (90 %), 2 : vulnérable, 3 : lanternes et Imps (30 %), 4 : vulnérable, 5 : désespoir (1 %).</summary>
+        /// <summary>0: start, 1: lanterns (90%), 2: vulnerable, 3: lanterns and Imps (30%), 4: vulnerable, 5: desperation (1%).</summary>
         private int Phase { get => (int)NPC.ai[0]; set => NPC.ai[0] = value; }
         private ref float Timer => ref NPC.ai[1];
         private ref float Attack => ref NPC.ai[2];
@@ -143,7 +143,7 @@ namespace CalamityFandom.Content.NPCs.Vehemence
                 NPC.EncourageDespawn(10);
                 return;
             }
-            // L'arène : ailes et montures coupées ; quitter l'Underworld tue
+            // The arena: wings and mounts disabled; leaving the Underworld kills
             foreach (Player pl in Main.ActivePlayers)
             {
                 if (pl.dead || pl.Distance(NPC.Center) > 400 * 16f)
@@ -155,7 +155,7 @@ namespace CalamityFandom.Content.NPCs.Vehemence
                     pl.KillMe(PlayerDeathReason.ByCustomReason(NetworkText.FromKey("Mods.CalamityFandom.NPCs.DevilofVehemence.Escape", pl.name)), 999999, 0);
             }
             float life = NPC.life / (float)NPC.lifeMax;
-            // Changements de phase
+            // Phase changes
             if (Phase == 0 && life <= 0.9f)
                 EnterLanternPhase(1);
             else if ((Phase == 1 || Phase == 3) && LanternsDepleted(NPC))
@@ -186,14 +186,14 @@ namespace CalamityFandom.Content.NPCs.Vehemence
                 Desperation(p);
                 return;
             }
-            // Éclairs dès 60 %
+            // Lightning from 60%
             if (life <= 0.6f && Server && ++lightningTimer >= 120)
             {
                 lightningTimer = 0;
                 Vector2 at = p.Center + new Vector2(Main.rand.NextFloat(-600f, 600f), 0f);
                 Shoot(at, Vector2.Zero, ModContent.ProjectileType<VehLightningStrike>());
             }
-            // 15 % : attire le joueur
+            // 15%: pulls the player
             if (life <= 0.15f && (Phase == 4))
                 foreach (Player pl in Main.ActivePlayers)
                     if (!pl.dead && pl.Distance(NPC.Center) < 1500f)
@@ -229,7 +229,7 @@ namespace CalamityFandom.Content.NPCs.Vehemence
         {
             Timer++;
             float rate = CalamityMod.World.CalamityWorld.death ? 1.1f : 1f;
-            // Ruées (3 à 6)
+            // Dashes (3 to 6)
             if (dashes > 0)
             {
                 if (Timer % 30 == 1)
@@ -253,27 +253,27 @@ namespace CalamityFandom.Content.NPCs.Vehemence
             Attack++;
             switch (attack)
             {
-                case 0: // Sphère d'énergie qui suit le joueur puis éclate en éclairs ; les lanternes tirent des fléchettes
+                case 0: // Energy sphere that follows the player then bursts into lightning; the lanterns shoot darts
                     Shoot(NPC.Center, NPC.DirectionTo(p.Center) * 6f, ModContent.ProjectileType<VehEnergySphere>(), p.whoAmI);
                     LanternsDo(1);
                     break;
-                case 1: // Les lanternes au-dessus du joueur tirent des rayons vers le bas ; rayon moyen du boss
+                case 1: // The lanterns above the player shoot rays downward; medium ray from the boss
                     LanternsDo(2);
                     Shoot(NPC.Center, NPC.DirectionTo(p.Center) * 2f, ModContent.ProjectileType<VehRay>(), 1f);
                     break;
-                case 2: // Boules de feu qui tournent vers l'intérieur ou l'extérieur
+                case 2: // Fireballs that spin inward or outward
                     for (int i = 0; i < 6; i++)
                         Shoot(NPC.Center, NPC.DirectionTo(p.Center).RotatedBy(MathHelper.ToRadians(-30 + 12 * i)) * 9f, ModContent.ProjectileType<VehFireball>(), i % 2 == 0 ? 0.012f : -0.012f);
                     break;
-                case 3: // Bombes qui éclatent en + ou en X
+                case 3: // Bombs that burst in a + or an X
                     int bombs = Dv.Dv(8, 10, 12, 14);
                     for (int i = 0; i < bombs; i++)
                         Shoot(NPC.Center, Main.rand.NextVector2CircularEdge(9f, 9f), ModContent.ProjectileType<VehBomb>(), Main.rand.Next(2));
                     break;
-                case 4: // Hellblast qui éclate en 8 tirs en spirale
+                case 4: // Hellblast that bursts into 8 spiraling shots
                     Shoot(NPC.Center, NPC.DirectionTo(p.Center) * 10f, ModContent.ProjectileType<VehHellblast>());
                     break;
-                case 5: // Attire le joueur puis onde de choc et bombes
+                case 5: // Pulls the player then shockwave and bombs
                     foreach (Player pl in Main.ActivePlayers)
                         if (!pl.dead && pl.Distance(NPC.Center) < 1500f)
                             pl.velocity += pl.DirectionTo(NPC.Center) * 6f;
@@ -281,11 +281,11 @@ namespace CalamityFandom.Content.NPCs.Vehemence
                     for (int i = 0; i < Dv.Dv(6, 8, 10, 12); i++)
                         Shoot(NPC.Center, Main.rand.NextVector2CircularEdge(7f, 7f), ModContent.ProjectileType<VehBomb>(), 1f);
                     break;
-                case 6: // Lance la Vehemence, qui éclate en crânes chercheurs
+                case 6: // Throws the Vehemence, which bursts into homing skulls
                     Shoot(NPC.Center, NPC.DirectionTo(p.Center) * 14f, ModContent.ProjectileType<VehemenceThrow>());
                     SoundEngine.PlaySound(SoundID.Item71, NPC.Center);
                     break;
-                case 7: // Ruées
+                case 7: // Dashes
                     dashes = Dv.Dv(3, 4, 5, 6);
                     Timer = 0;
                     break;
@@ -293,7 +293,7 @@ namespace CalamityFandom.Content.NPCs.Vehemence
             NPC.netUpdate = true;
         }
 
-        /// <summary>Ordre aux lanternes : ai[3] de chaque lanterne = n° d'attaque à jouer.</summary>
+        /// <summary>Order to the lanterns: ai[3] of each lantern = number of the attack to play.</summary>
         private void LanternsDo(int order)
         {
             int type = ModContent.NPCType<CalamityLantern>();
@@ -357,7 +357,7 @@ namespace CalamityFandom.Content.NPCs.Vehemence
             NPC.dontTakeDamage = reader.ReadBoolean();
         }
 
-        /// <summary>Taming [choix, à valider] : l'atteindre avec des Love Potions lancées (clin d'œil de la page).</summary>
+        /// <summary>Taming [choix, to be validated]: hit it with thrown Love Potions (a nod from the page).</summary>
         public static void LovePotionHit(NPC npc)
         {
             if (npc.type == ModContent.NPCType<DevilofVehemence>() && Main.netMode != NetmodeID.MultiplayerClient)
@@ -368,7 +368,7 @@ namespace CalamityFandom.Content.NPCs.Vehemence
         }
     }
 
-    /// <summary>Calamity Lantern : tourne autour du boss ; fléchettes, rayons ; ne peut être frappée que pendant les phases de lanternes.</summary>
+    /// <summary>Calamity Lantern: circles the boss; darts, rays; can only be hit during the lantern phases.</summary>
     public class CalamityLantern : ModNPC
     {
         public override string Texture => "Terraria/Images/Item_" + ItemID.ChineseLantern;
@@ -394,7 +394,7 @@ namespace CalamityFandom.Content.NPCs.Vehemence
 
         public override bool CheckDead()
         {
-            // Une lanterne « détruite » reste là, éteinte, jusqu'à la prochaine phase de lanternes
+            // A "destroyed" lantern stays there, unlit, until the next lantern phase
             NPC.life = 1;
             NPC.dontTakeDamage = true;
             NPC.netUpdate = true;
@@ -417,7 +417,7 @@ namespace CalamityFandom.Content.NPCs.Vehemence
             Vector2 goal;
             int order = (int)NPC.localAI[1];
             if (order == 2)
-                goal = p.Center + new Vector2((index - (count - 1) / 2f) * 70f, -420f); // en ligne au-dessus du joueur
+                goal = p.Center + new Vector2((index - (count - 1) / 2f) * 70f, -420f); // in a line above the player
             else
             {
                 float radius = (phase == 1 || phase == 3) ? 260f : 200f;
@@ -430,7 +430,7 @@ namespace CalamityFandom.Content.NPCs.Vehemence
             if (Main.netMode == NetmodeID.MultiplayerClient)
                 return;
             int damage = DevilofVehemence.Proj;
-            // Ordres du boss
+            // Orders from the boss
             if (order == 1 && ++NPC.localAI[2] == 20 + index * 3)
             {
                 Projectile.NewProjectile(NPC.GetSource_FromAI(), NPC.Center, NPC.DirectionTo(p.Center) * 5f, ModContent.ProjectileType<VehDart>(), damage, 0f, Main.myPlayer, 1f);
@@ -441,7 +441,7 @@ namespace CalamityFandom.Content.NPCs.Vehemence
                 Projectile.NewProjectile(NPC.GetSource_FromAI(), NPC.Center, Vector2.UnitY * 2f, ModContent.ProjectileType<VehRay>(), damage, 0f, Main.myPlayer, 0f);
                 NPC.localAI[1] = 0;
             }
-            // Phases de lanternes : petites ondes de choc et esprits errants
+            // Lantern phases: small shockwaves and wandering spirits
             if ((phase == 1 || phase == 3) && Main.rand.NextBool(600))
                 Projectile.NewProjectile(NPC.GetSource_FromAI(), NPC.Center, Vector2.Zero, ModContent.ProjectileType<VehShockwave>(), damage, 0f, Main.myPlayer, 0.5f);
         }
@@ -457,7 +457,7 @@ namespace CalamityFandom.Content.NPCs.Vehemence
         }
     }
 
-    /// <summary>Vehement Imp : diablotin volant qui fonce sur le joueur (phase 30 %). [choix] 20 000 PV, 200 au contact.</summary>
+    /// <summary>Vehement Imp: flying imp that rushes at the player (30% phase). [choix] 20,000 HP, 200 on contact.</summary>
     public class VehementImp : ModNPC
     {
         public override string Texture => "Terraria/Images/NPC_" + NPCID.FireImp;
@@ -515,7 +515,7 @@ namespace CalamityFandom.Content.NPCs.Vehemence
         public override void NetReceive(BinaryReader reader) => Downed = reader.ReadBoolean();
     }
 
-    /// <summary>Taming : les Love Potions lancées qui touchent le Devil of Vehemence.</summary>
+    /// <summary>Taming: thrown Love Potions that hit the Devil of Vehemence.</summary>
     public class VehemenceLovePotion : GlobalProjectile
     {
         public override bool AppliesToEntity(Projectile entity, bool lateInstantiation) => entity.type == ProjectileID.LovePotion;
@@ -537,9 +537,9 @@ namespace CalamityFandom.Content.NPCs.Vehemence
     }
 
     /// <summary>
-    /// Wiki: Vehement Prayer.txt — sacrifiée à l'Altar of the Accursed (dans l'Underworld) : appelle le Devil of Vehemence.
-    /// [choix] Utilisée à moins de 15 blocs d'un Altar of the Accursed ; consommée à chaque combat (la page parle d'une option
-    /// débloquée pour de bon : la première utilisation l'annonce). Recette ajoutée à notre wiki (la page n'en a pas).
+    /// Wiki: Vehement Prayer.txt — sacrificed at the Altar of the Accursed (in the Underworld): summons the Devil of Vehemence.
+    /// [choix] Used within 15 blocks of an Altar of the Accursed; consumed on each fight (the page speaks of an option
+    /// unlocked for good: the first use announces it). Recipe added to our wiki (the page has none).
     /// </summary>
     public class VehementPrayer : ModItem
     {

@@ -13,19 +13,19 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.NPCs.Secretary
 {
     /// <summary>
-    /// Wiki: Secretary.txt — ver de The Void (5 000 000 PV partagés, défense 45, 20 % de réduction, immunisé à tout,
-    /// tête et corps 1000 au contact, queue 100). Presque immobile ; attiré par les vibrations : tout bloc frappé avec
-    /// une pioche dans The Void, où que ce soit (pas les murs), l'attire à toute vitesse ; il voit aussi un joueur éclairé
-    /// sans bloc entre eux et le poursuit.
-    /// [choix] 24 segments ; vitesse 16 vers une vibration, 13 en chasse ; un joueur « éclairé » tient une torche ou un
-    /// bâton lumineux, a un familier lumineux, ou (hors serveur) se tient dans une lumière vive ; perdu de vue 3 s : il
-    /// s'arrête ; vue jusqu'à 90 cases. Apparition rare dans toute The Void sauf le Nest (0,015 ; 0,05 dans The pure dark,
-    /// « highest spawn rate »), un seul à la fois (VoidGlobalNPC).
+    /// Wiki: Secretary.txt — worm of The Void (5,000,000 shared HP, defense 45, 20% reduction, immune to everything,
+    /// head and body 1000 on contact, tail 100). Almost motionless; drawn by vibrations: any block hit with
+    /// a pickaxe in The Void, anywhere (not walls), draws it at full speed; it also sees a lit player
+    /// with no block between them and chases them.
+    /// [choix] 24 segments; speed 16 toward a vibration, 13 when chasing; a "lit" player holds a torch or a
+    /// glowstick, has a light pet, or (outside a server) stands in bright light; lost from sight for 3 s: it
+    /// stops; sight up to 90 tiles. Rare spawn throughout The Void except the Nest (0.015; 0.05 in The pure dark,
+    /// "highest spawn rate"), only one at a time (VoidGlobalNPC).
     /// </summary>
     public class SecretaryHead : ModNPC
     {
         public const int Segments = 24;
-        private ref float State => ref NPC.ai[0];        // 0 repos, 1 vers une vibration, 2 chasse
+        private ref float State => ref NPC.ai[0];        // 0 rest, 1 toward a vibration, 2 chase
         private ref float LostSight => ref NPC.ai[1];
         private Vector2 goal;
         private uint goalTick;
@@ -56,7 +56,7 @@ namespace CalamityFandom.Content.NPCs.Secretary
             Items.WikiBannerItem.Apply(this, "Secretary");
         }
 
-        // {{dv|…}} à une seule valeur : la même en toute difficulté
+        // {{dv|…}} with a single value: the same in every difficulty
         public override void ApplyDifficultyAndPlayerScaling(int numPlayers, float balance, float bossAdjustment)
         {
             NPC.lifeMax = 5000000;
@@ -82,7 +82,7 @@ namespace CalamityFandom.Content.NPCs.Secretary
             goalTick = SecretarySystem.VibrationTick;
         }
 
-        /// <summary>Joueur porteur de lumière : torche ou bâton lumineux en main, familier lumineux, ou lumière vive sur lui.</summary>
+        /// <summary>Light-bearing player: torch or glowstick in hand, light pet, or bright light on them.</summary>
         public static bool Lit(Player p)
         {
             Item held = p.HeldItem;
@@ -101,7 +101,7 @@ namespace CalamityFandom.Content.NPCs.Secretary
 
         public override void AI()
         {
-            // Proie visible : un joueur éclairé, à portée, sans bloc entre lui et la tête
+            // Visible prey: a lit player, in range, with no block between them and the head
             Player prey = null;
             foreach (Player p in Main.ActivePlayers)
                 if (!p.dead && NPC.Distance(p.Center) < 90 * 16 && Lit(p) && Collision.CanHitLine(NPC.Center, 1, 1, p.Center, 1, 1)
@@ -127,7 +127,7 @@ namespace CalamityFandom.Content.NPCs.Secretary
             else if (State == 2f && NPC.target >= 0 && NPC.target < Main.maxPlayers && Main.player[NPC.target].active)
                 goal = Main.player[NPC.target].Center;
 
-            // Vibration plus récente que la dernière suivie : il y file
+            // Vibration more recent than the last one followed: it rushes there
             if (State != 2f && SecretarySystem.VibrationTick != goalTick)
             {
                 goalTick = SecretarySystem.VibrationTick;
@@ -138,7 +138,7 @@ namespace CalamityFandom.Content.NPCs.Secretary
 
             if (State == 0f)
             {
-                // Repos : presque immobile, il ondule à peine
+                // Rest: almost motionless, it barely undulates
                 NPC.velocity *= 0.95f;
                 if (NPC.velocity.Length() < 0.4f)
                     NPC.velocity = (NPC.rotation + MathF.Sin(Main.GlobalTimeWrappedHourly) * 0.6f).ToRotationVector2() * 0.4f;
@@ -159,7 +159,7 @@ namespace CalamityFandom.Content.NPCs.Secretary
                 NPC.rotation = NPC.velocity.ToRotation();
             NPC.timeLeft = Math.Max(NPC.timeLeft, 600);
 
-            // Bruit de creusage en mouvement dans la roche
+            // Digging noise while moving through rock
             if (NPC.velocity.Length() > 6f && Main.GameUpdateCount % 40 == 0 && Collision.SolidCollision(NPC.position, NPC.width, NPC.height))
                 SoundEngine.PlaySound(SoundID.WormDig, NPC.Center);
         }
@@ -169,7 +169,7 @@ namespace CalamityFandom.Content.NPCs.Secretary
         public override bool PreDraw(SpriteBatch spriteBatch, Vector2 screenPos, Color drawColor) => SecretaryBody.Draw(NPC, spriteBatch, screenPos, drawColor);
     }
 
-    /// <summary>Segment : suit le précédent (ai[1]), tête ai[2], rang ai[3].</summary>
+    /// <summary>Segment: follows the previous one (ai[1]), head ai[2], rank ai[3].</summary>
     public class SecretaryBody : ModNPC
     {
         protected virtual float Spacing => 74f;
@@ -220,7 +220,7 @@ namespace CalamityFandom.Content.NPCs.Secretary
             NPC.velocity = Vector2.Zero;
         }
 
-        /// <summary>Sprites du wiki tournés vers le haut : rotation de la direction + 90°.</summary>
+        /// <summary>Wiki sprites facing up: direction rotation + 90°.</summary>
         public static bool Draw(NPC npc, SpriteBatch spriteBatch, Vector2 screenPos, Color drawColor)
         {
             Texture2D tex = TextureAssets.Npc[npc.type].Value;
@@ -244,7 +244,7 @@ namespace CalamityFandom.Content.NPCs.Secretary
         }
     }
 
-    /// <summary>Vibrations de The Void : dernier bloc frappé à la pioche (case, moment), lu par toutes les Secretary.</summary>
+    /// <summary>Vibrations of The Void: last block hit with a pickaxe (tile, time), read by every Secretary.</summary>
     public class SecretarySystem : GlobalTile
     {
         public static Vector2 Vibration;

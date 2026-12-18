@@ -12,11 +12,11 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.NPCs.YggdrasilEnt
 {
     /// <summary>
-    /// Wiki: Crackling.txt — appelé par le Yggdrasil Ent (trois sous 50 % de sa vie) : 99 999 PV, 0 défense, 90 dégâts,
-    /// Holy Flames 6 s, immunisé à Confused, Kami Flu, Holy Flames et Moon Burnt (Nightwither). Flotte vers le joueur et
-    /// s'arrête quand le joueur regarde dans sa direction ; invincible tant que son Ent vit, il meurt peu après lui.
-    /// [choix] 4 px/image à travers les blocs ; « regarde » = le joueur est tourné vers lui ; mort 1 s après l'Ent (ou
-    /// aussitôt s'il n'en a pas : il n'apparaît pas seul).
+    /// Wiki: Crackling.txt — called by the Yggdrasil Ent (three below 50% of its life): 99,999 HP, 0 defense, 90 damage,
+    /// Holy Flames 6 s, immune to Confused, Kami Flu, Holy Flames and Moon Burnt (Nightwither). Floats toward the player and
+    /// stops when the player looks in its direction; invincible as long as its Ent lives, it dies shortly after it.
+    /// [choix] 4 px/frame through blocks; "looks" = the player faces it; dies 1 s after the Ent (or
+    /// right away if it has none: it does not spawn alone).
     /// </summary>
     public class Crackling : ModNPC
     {
@@ -53,7 +53,7 @@ namespace CalamityFandom.Content.NPCs.YggdrasilEnt
 
         public override void AI()
         {
-            // ai[0] = index de l'Ent + 1
+            // ai[0] = index of the Ent + 1
             int owner = (int)NPC.ai[0] - 1;
             bool alive = owner >= 0 && Main.npc[owner].active && Main.npc[owner].type == ModContent.NPCType<YggdrasilEnt>();
             NPC.dontTakeDamage = alive;

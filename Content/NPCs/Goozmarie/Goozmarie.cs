@@ -22,16 +22,16 @@ using Terraria.ModLoader;
 using Terraria.ModLoader.IO;
 using Terraria.UI;
 
-// Goozmarie (03/12) : PNJ de ville qui se transforme en n'importe quel ennemi ou boss. Choix : docs/decisions.md, « Goozmarie ».
+// Goozmarie (03/12): town NPC who turns into any enemy or boss. Choices: docs/decisions.md, "Goozmarie".
 
 namespace CalamityFandom.Content.NPCs.Goozmarie
 {
     /// <summary>
-    /// Wiki: Goozmarie.txt — PNJ de ville (Godseeker Mode : après la Moon Lord) qui arrive quand tous les Town Slimes sont
-    /// dans le monde. Se défend avec un rayon chromatique tiré de son œil. Se transforme en l'ennemi ou le boss choisi (sans
-    /// butin, sans bannière ni Tally Counter), avec des buffs et débuffs choisis appliqués au joueur pendant la
-    /// transformation ; elle revient quand la créature est vaincue ou disparaît. Pendant ce temps, aucun ennemi n'apparaît et
-    /// aucun boss ne peut être invoqué. Titre au hasard parmi les deux listes de la page.
+    /// Wiki: Goozmarie.txt — town NPC (Godseeker Mode: after the Moon Lord) who arrives when all the Town Slimes are
+    /// in the world. Defends herself with a chromatic ray shot from her eye. Turns into the chosen enemy or boss (no
+    /// loot, no banner or Tally Counter), with chosen buffs and debuffs applied to the player during the
+    /// transformation; she comes back when the creature is defeated or disappears. Meanwhile, no enemy spawns and
+    /// no boss can be summoned. Random title from the page's two lists.
     /// </summary>
     [AutoloadHead]
     public class Goozmarie : ModNPC
@@ -39,7 +39,7 @@ namespace CalamityFandom.Content.NPCs.Goozmarie
         public static readonly string[] Title1 = { "Slimey", "Gelatinous", "Sludge", "Goopy", "Jelly", "Slippery", "Squishy", "Chromatic" };
         public static readonly string[] Title2 = { "Princess", "Queen", "Monarch", "Herald", "Ambassador", "Lady", "Beauty", "Paladin" };
 
-        /// <summary>Indice (dans Main.npc) et type de la créature en laquelle elle est transformée ; -1 sinon.</summary>
+        /// <summary>Index (in Main.npc) and type of the creature she is turned into; -1 otherwise.</summary>
         public int Into = -1, IntoType;
         private int beamTimer;
 
@@ -87,7 +87,7 @@ namespace CalamityFandom.Content.NPCs.Goozmarie
 
         public override List<string> SetNPCNameList() => new() { "Goozmarie" };
 
-        // « Goozmarie the <titre> » : deux mots tirés au sort une fois par monde
+        // "Goozmarie the <title>": two words drawn at random once per world
         public override void ModifyTypeName(ref string typeName)
             => typeName = Title1[GoozmarieSystem.Title % 8] + " " + Title2[GoozmarieSystem.Title / 8 % 8];
 
@@ -145,7 +145,7 @@ namespace CalamityFandom.Content.NPCs.Goozmarie
         {
             if (!Transformed)
                 return true;
-            // Transformée : invisible, intouchable, suit la créature pour réapparaître là où elle disparaît
+            // Transformed: invisible, untouchable, follows the creature to reappear where it disappears
             NPC.dontTakeDamage = true;
             NPC.noGravity = true;
             NPC.noTileCollide = true;
@@ -164,7 +164,7 @@ namespace CalamityFandom.Content.NPCs.Goozmarie
             NPC.dontTakeDamage = false;
             NPC.noGravity = false;
             NPC.noTileCollide = false;
-            // Rayon chromatique tiré de l'œil sur l'ennemi le plus proche
+            // Chromatic ray shot from the eye at the nearest enemy
             if (Main.netMode == NetmodeID.MultiplayerClient || ++beamTimer < 45)
                 return;
             NPC target = null;
@@ -191,12 +191,12 @@ namespace CalamityFandom.Content.NPCs.Goozmarie
 
         public Vector2 Eye => NPC.Top + new Vector2(NPC.spriteDirection * 4f, 14f);
 
-        /// <summary>Serveur / solo : se transforme en <paramref name="type"/>, à sa place.</summary>
+        /// <summary>Server / single player: turns into <paramref name="type"/>, in its place.</summary>
         public void Transform(int type)
         {
             if (Transformed || type <= 0 || type >= NPCLoader.NPCCount)
                 return;
-            // Marquage dès la création (certains boss créent leurs segments pendant leur apparition)
+            // Tagged on creation (some bosses create their segments while spawning)
             GoozmarieSpawn.Spawning = true;
             int i = NPC.NewNPC(NPC.GetSource_FromAI(), (int)NPC.Center.X, (int)NPC.Bottom.Y, type, 0);
             GoozmarieSpawn.Spawning = false;
@@ -268,7 +268,7 @@ namespace CalamityFandom.Content.NPCs.Goozmarie
         }
     }
 
-    /// <summary>Rayon chromatique : trait aux couleurs de l'arc-en-ciel, 1/4 s, chaque ennemi touché une fois (ai[0] = longueur).</summary>
+    /// <summary>Chromatic ray: rainbow-colored streak, 1/4 s, each enemy hit once (ai[0] = length).</summary>
     public class ChromaticBeam : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -319,7 +319,7 @@ namespace CalamityFandom.Content.NPCs.Goozmarie
         }
     }
 
-    /// <summary>Créatures nées d'une transformation (et leurs sbires / segments) : ni butin, ni bannière, ni boss vaincu.</summary>
+    /// <summary>Creatures born from a transformation (and their minions / segments): no loot, no banner, no boss defeated.</summary>
     public class GoozmarieSpawn : GlobalNPC
     {
         public bool FromGoozmarie;
@@ -345,14 +345,14 @@ namespace CalamityFandom.Content.NPCs.Goozmarie
         }
     }
 
-    /// <summary>Pas d'invocation de boss pendant une transformation.</summary>
+    /// <summary>No boss summoning during a transformation.</summary>
     public class GoozmarieSummonBlock : GlobalItem
     {
         public override bool CanUseItem(Item item, Player player)
             => !(GoozmarieSystem.AnyTransformed && ItemID.Sets.SortingPriorityBossSpawns[item.type] > -1);
     }
 
-    /// <summary>Buffs et débuffs choisis : appliqués au joueur tant qu'une Goozmarie est transformée.</summary>
+    /// <summary>Chosen buffs and debuffs: applied to the player as long as a Goozmarie is transformed.</summary>
     public class GoozmariePlayer : ModPlayer
     {
         public readonly HashSet<int> Chosen = new();
@@ -408,7 +408,7 @@ namespace CalamityFandom.Content.NPCs.Goozmarie
                     AnyTransformed = true;
         }
 
-        /// <summary>Client : demande la transformation au serveur (en solo, directement).</summary>
+        /// <summary>Client: asks the server for the transformation (in single player, directly).</summary>
         public static void Request(int npcIndex, int type)
         {
             if (Main.netMode == NetmodeID.SinglePlayer)
@@ -433,7 +433,7 @@ namespace CalamityFandom.Content.NPCs.Goozmarie
         }
     }
 
-    // ------------------------------------------------------------------ Fenêtre de transformation
+    // ------------------------------------------------------------------ Transformation window
 
     [Autoload(Side = ModSide.Client)]
     public class GoozmarieUISystem : ModSystem
@@ -496,8 +496,8 @@ namespace CalamityFandom.Content.NPCs.Goozmarie
     }
 
     /// <summary>
-    /// Deux colonnes avec recherche : la créature (ennemis et boss, par nom) et les buffs / débuffs à recevoir pendant la
-    /// transformation ; bouton « Transform! ».
+    /// Two columns with search: the creature (enemies and bosses, by name) and the buffs / debuffs to receive during the
+    /// transformation; "Transform!" button.
     /// </summary>
     public class GoozmariePanel : UIElement
     {
@@ -505,7 +505,7 @@ namespace CalamityFandom.Content.NPCs.Goozmarie
         private static List<(int type, string name, bool boss)> creatures;
         private static List<(int type, string name)> buffs;
         private static string creatureSearch = "", buffSearch = "";
-        private static int focus; // 0 : rien, 1 : créature, 2 : buffs
+        private static int focus; // 0: nothing, 1: creature, 2: buffs
         private static int creatureScroll, buffScroll, chosenType;
 
         public static void Reset()
@@ -521,7 +521,7 @@ namespace CalamityFandom.Content.NPCs.Goozmarie
         {
             if (creatures != null)
                 return;
-            // Un type par nom ; pour les vers, la tête (« Head » dans le nom interne), sinon le boss, sinon le premier
+            // One type per name; for worms, the head ("Head" in the internal name), otherwise the boss, otherwise the first
             var byName = new Dictionary<string, (int type, bool boss, int score)>();
             int gooz = ModContent.NPCType<Goozmarie>();
             for (int t = 1; t < NPCLoader.NPCCount; t++)
@@ -561,7 +561,7 @@ namespace CalamityFandom.Content.NPCs.Goozmarie
             Utils.DrawBorderString(sb, T("Title"), new Vector2(panel.X + 16, panel.Y + 10), Color.White);
 
             var gp = Main.LocalPlayer.GetModPlayer<GoozmariePlayer>();
-            // Colonne gauche : créature
+            // Left column: creature
             Rectangle left = new(panel.X + 14, panel.Y + 40, 296, 360);
             Rectangle right = new(panel.X + 330, panel.Y + 40, 296, 360);
             DrawSearch(sb, new Rectangle(left.X, left.Y, left.Width, 28), ref creatureSearch, 1, T("Creature"));
@@ -589,7 +589,7 @@ namespace CalamityFandom.Content.NPCs.Goozmarie
                 }
             }
 
-            // Bas : choix courant et bouton
+            // Bottom: current choice and button
             string chosen = chosenType > 0 ? Lang.GetNPCNameValue(chosenType) : T("None");
             Utils.DrawBorderString(sb, T("Chosen") + " " + chosen + "   " + T("BuffCount") + " " + gp.Chosen.Count,
                 new Vector2(panel.X + 16, panel.Bottom - 56), Color.White, 0.85f);

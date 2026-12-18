@@ -14,25 +14,25 @@ using Terraria.ModLoader;
 using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 using EvercoldBuff = CalamityFandom.Content.Buffs.Evercold;
 
-// Couche basse du Sky Abyss (03/12) : Illuminal Crystalfish, Sky Lacian, Skylac Dustfish, Stratosoul ; débuffs Shark
-// Mistake et Soul Circle. Choix : docs/decisions.md, « Ennemis du Sky Abyss ».
-// [choix] Valeurs manquantes des infobox (Expert, Revengeance) : interpolées entre Normal et Death.
+// Lower layer of the Sky Abyss (03/12): Illuminal Crystalfish, Sky Lacian, Skylac Dustfish, Stratosoul; Shark
+// Mistake and Soul Circle debuffs. Choices: docs/decisions.md, "Ennemis du Sky Abyss".
+// [choix] Missing infobox values (Expert, Revengeance): interpolated between Normal and Death.
 
 namespace CalamityFandom.Content.NPCs.SkyAbyss
 {
-    /// <summary>Base des poissons du Sky Abyss : nage dans l'eau, tombe hors de l'eau, combats entre ennemis sans butin.</summary>
+    /// <summary>Base of the Sky Abyss fish: swims in water, falls out of water, fights between enemies without loot.</summary>
     public abstract class SkyAbyssFish : ModNPC
     {
-        /// <summary>Types de PNJ que les poissons prennent pour des requins (Skyline Shark, lot suivant).</summary>
+        /// <summary>NPC types that the fish take for sharks (Skyline Shark, next batch).</summary>
         public static readonly HashSet<int> SharkNPCs = new();
 
-        /// <summary>Bébés requins (Baby Skyline Shark) : visés avant les requins et le joueur (page).</summary>
+        /// <summary>Baby sharks (Baby Skyline Shark): targeted before sharks and the player (page).</summary>
         public static readonly HashSet<int> BabyNPCs = new();
 
-        /// <summary>Autres proies de l'Illuminal Crystalfish (Hyperfish, Esserwyrm : lots suivants).</summary>
+        /// <summary>Other prey of the Illuminal Crystalfish (Hyperfish, Esserwyrm: next batches).</summary>
         public static readonly HashSet<int> CrystalfishPrey = new();
 
-        /// <summary>Tué par un autre ennemi : pas de butin (page du biome).</summary>
+        /// <summary>Killed by another enemy: no loot (biome page).</summary>
         internal bool killedByEnemy;
 
         protected int HitCooldown
@@ -41,7 +41,7 @@ namespace CalamityFandom.Content.NPCs.SkyAbyss
             set => NPC.localAI[3] = value;
         }
 
-        /// <summary>Interpolation linéaire Normal → Death pour les valeurs que l'infobox ne donne pas.</summary>
+        /// <summary>Linear interpolation Normal → Death for values the infobox does not give.</summary>
         public static int Lerp4(int normal, int death) =>
             Dv.Dv(normal, normal + (death - normal) / 3, normal + 2 * (death - normal) / 3, death);
 
@@ -66,7 +66,7 @@ namespace CalamityFandom.Content.NPCs.SkyAbyss
 
         public static bool IsShark(Player p) => p.active && !p.dead && p.HasBuff<SharkMistake>();
 
-        /// <summary>Requin le plus proche (joueur avec Shark Mistake ou PNJ requin), ou null.</summary>
+        /// <summary>Nearest shark (player with Shark Mistake or shark NPC), or null.</summary>
         public static Entity FindShark(Vector2 from, float range, bool players = true, Func<NPC, bool> extra = null)
         {
             Entity best = null;
@@ -95,7 +95,7 @@ namespace CalamityFandom.Content.NPCs.SkyAbyss
             return best;
         }
 
-        /// <summary>Coup au contact sur un autre PNJ (serveur), 1 par demi-seconde.</summary>
+        /// <summary>Contact hit on another NPC (server), 1 every half second.</summary>
         protected void HitNPC(NPC victim, int damage)
         {
             if (Main.netMode == NetmodeID.MultiplayerClient || HitCooldown > 0 || !NPC.Hitbox.Intersects(victim.Hitbox))
@@ -106,7 +106,7 @@ namespace CalamityFandom.Content.NPCs.SkyAbyss
             victim.SimpleStrikeNPC(damage, Math.Sign(victim.Center.X - NPC.Center.X), noPlayerInteraction: true);
         }
 
-        /// <summary>Chasse de l'Illuminal Crystalfish (et de son fantôme) : requins et autres proies, sinon va-et-vient.</summary>
+        /// <summary>Hunt of the Illuminal Crystalfish (and its ghost): sharks and other prey, otherwise back and forth.</summary>
         protected void Chase(float speed)
         {
             Entity target = FindShark(NPC.Center, 900f, true, n => CrystalfishPrey.Contains(n.type));
@@ -120,14 +120,14 @@ namespace CalamityFandom.Content.NPCs.SkyAbyss
                 HitNPC(victim, NPC.damage);
         }
 
-        /// <summary>Nage vers une position (inertie).</summary>
+        /// <summary>Swims toward a position (inertia).</summary>
         protected void SwimTo(Vector2 target, float speed, float inertia)
         {
             Vector2 want = NPC.SafeDirectionTo(target) * speed;
             NPC.velocity = (NPC.velocity * (inertia - 1f) + want) / inertia;
         }
 
-        /// <summary>Va-et-vient lent, demi-tour contre les murs.</summary>
+        /// <summary>Slow back and forth, turns around at walls.</summary>
         protected void Wander(float speed)
         {
             if (NPC.direction == 0)
@@ -152,7 +152,7 @@ namespace CalamityFandom.Content.NPCs.SkyAbyss
 
         protected abstract void FishAI();
 
-        /// <summary>Hors de l'eau ; true = l'IA de nage est sautée. Par défaut : tombe et se débat.</summary>
+        /// <summary>Out of water; true = the swimming AI is skipped. By default: falls and flops around.</summary>
         protected virtual bool OutOfWater()
         {
             NPC.velocity.Y = Math.Min(NPC.velocity.Y + 0.3f, 10f);
@@ -183,10 +183,10 @@ namespace CalamityFandom.Content.NPCs.SkyAbyss
     }
 
     /// <summary>
-    /// Wiki: Illuminal Crystalfish.txt — poisson de cristal de la couche basse : fonce sur ses ennemis (contact
-    /// 320 → 620 en Death, Moon Burnt 5 → 20 s) ; n'attaque pas le joueur (page du biome) mais les Hyperfish, l'Esserwyrm,
-    /// les Skyline Sharks et tout ce que les Sky Lacians prennent pour un requin. Death : un fantôme toutes les 5 s, à vie
-    /// infinie, qui meurt avec lui. 4 000 → 12 000 PV, défense 60.
+    /// Wiki: Illuminal Crystalfish.txt — crystal fish of the lower layer: rushes at its enemies (contact
+    /// 320 → 620 in Death, Moon Burnt 5 → 20 s); does not attack the player (biome page) but the Hyperfish, the Esserwyrm,
+    /// the Skyline Sharks and anything the Sky Lacians take for a shark. Death: a ghost every 5 s, with infinite
+    /// life, that dies with it. 4,000 → 12,000 HP, defense 60.
     /// </summary>
     public class IlluminalCrystalfish : SkyAbyssFish
     {
@@ -216,7 +216,7 @@ namespace CalamityFandom.Content.NPCs.SkyAbyss
 
         public override void PostAI()
         {
-            // Death : un fantôme toutes les 5 s ([choix] 6 au plus)
+            // Death: a ghost every 5 s ([choix] 6 at most)
             if (!CalamityWorld.death || Main.netMode == NetmodeID.MultiplayerClient || ++NPC.ai[1] < 300f)
                 return;
             NPC.ai[1] = 0f;
@@ -235,7 +235,7 @@ namespace CalamityFandom.Content.NPCs.SkyAbyss
             target.AddBuff(ModContent.BuffType<Nightwither>(), CalamityWorld.death ? 1200 : 300);
     }
 
-    /// <summary>Fantôme de l'Illuminal Crystalfish (Death) : vie infinie, meurt avec son poisson.</summary>
+    /// <summary>Illuminal Crystalfish ghost (Death): infinite life, dies with its fish.</summary>
     public class IlluminalCrystalfishGhost : SkyAbyssFish
     {
         public override void SetStaticDefaults()
@@ -278,10 +278,10 @@ namespace CalamityFandom.Content.NPCs.SkyAbyss
     }
 
     /// <summary>
-    /// Wiki: Sky Lacian.txt — fonce sur les Skyline Sharks et les Skylac Dustfish (contact 180 → 480) ; n'attaque pas le
-    /// joueur, sauf s'il l'attaque : il devient un « requin » (Shark Mistake tant que le poisson vit) pour les Sky Lacians et
-    /// les Illuminal Crystalfish. Death : plus rapide, flammes d'Evercold (120, 5 s) ; sous 30 % de vie, les flammes
-    /// tournent autour de lui et lui donnent 30 défense. 8 000 → 22 000 PV, défense 60. Le 1er juin : « Baby Eater ».
+    /// Wiki: Sky Lacian.txt — rushes at Skyline Sharks and Skylac Dustfish (contact 180 → 480); does not attack the
+    /// player, unless they attack it: they become a "shark" (Shark Mistake as long as the fish lives) for the Sky Lacians and
+    /// the Illuminal Crystalfish. Death: faster, Evercold flames (120, 5 s); below 30% life, the flames
+    /// circle it and give it 30 defense. 8,000 → 22,000 HP, defense 60. On June 1st: "Baby Eater".
     /// </summary>
     public class SkyLacian : SkyAbyssFish
     {
@@ -344,7 +344,7 @@ namespace CalamityFandom.Content.NPCs.SkyAbyss
 
         protected override void FishAI()
         {
-            // Shark Mistake tant que le poisson vit ([choix] renouvelé toutes les secondes, 2 s)
+            // Shark Mistake as long as the fish lives ([choix] renewed every second, 2 s)
             if (accuser >= 0 && Main.GameUpdateCount % 60 == 0)
             {
                 Player a = Main.player[accuser];
@@ -362,7 +362,7 @@ namespace CalamityFandom.Content.NPCs.SkyAbyss
                 Wander(2f);
                 return;
             }
-            // Ruées : élan toutes les 50 images
+            // Dashes: wind-up every 50 frames
             float speed = death ? 16f : 12f;
             if (++NPC.ai[0] >= 50f)
             {
@@ -379,7 +379,7 @@ namespace CalamityFandom.Content.NPCs.SkyAbyss
             int dmg = Dv.ProjDamage(120, 120, 120, 120);
             if (low)
             {
-                // Sous 30 % : 3 flammes en orbite
+                // Below 30%: 3 orbiting flames
                 int orbiting = 0;
                 foreach (Projectile p in Main.ActiveProjectiles)
                     if (p.type == flame && (int)p.ai[0] == NPC.whoAmI && p.ai[1] >= 0f)
@@ -395,7 +395,7 @@ namespace CalamityFandom.Content.NPCs.SkyAbyss
         }
     }
 
-    /// <summary>Flamme d'Evercold du Sky Lacian : tirée (ai1 &lt; 0) ou en orbite autour de lui (ai1 = angle de départ).</summary>
+    /// <summary>Sky Lacian's Evercold flame: fired (ai1 &lt; 0) or orbiting around it (ai1 = starting angle).</summary>
     public class LacianEvercoldFlame : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.FrostBlastHostile;
@@ -433,8 +433,8 @@ namespace CalamityFandom.Content.NPCs.SkyAbyss
     }
 
     /// <summary>
-    /// Wiki: Skylac Dustfish.txt — nage de gauche à droite jusqu'à ce qu'on le frappe, puis lâche des nuages de Skylac Sand
-    /// qui blessent (200 → 800). Death : invisible 4 s et nage vers le joueur après un coup. 4 000 → 12 000 PV, défense 0.
+    /// Wiki: Skylac Dustfish.txt — swims left to right until it is hit, then drops clouds of Skylac Sand
+    /// that hurt (200 → 800). Death: invisible for 4 s and swims toward the player after a hit. 4,000 → 12,000 HP, defense 0.
     /// </summary>
     public class SkylacDustfish : SkyAbyssFish
     {
@@ -461,7 +461,7 @@ namespace CalamityFandom.Content.NPCs.SkyAbyss
 
         public override void HitEffect(NPC.HitInfo hit)
         {
-            // [choix] Un nuage de 3 boules au plus toutes les 1/2 s
+            // [choix] A cloud of 3 balls at most every 1/2 s
             if (NPC.ai[1] > 0f || Main.netMode == NetmodeID.MultiplayerClient || NPC.life <= 0)
                 return;
             NPC.ai[1] = 30f;
@@ -477,7 +477,7 @@ namespace CalamityFandom.Content.NPCs.SkyAbyss
         {
             if (NPC.ai[1] > 0f)
                 NPC.ai[1]--;
-            // Death : invisible 4 s et fonce sur le joueur
+            // Death: invisible for 4 s and rushes at the player
             if (NPC.ai[2] > 0f)
             {
                 NPC.ai[2]--;
@@ -491,7 +491,7 @@ namespace CalamityFandom.Content.NPCs.SkyAbyss
         }
     }
 
-    /// <summary>Nuage de Skylac Sand : dérive lentement 3 s.</summary>
+    /// <summary>Skylac Sand cloud: drifts slowly for 3 s.</summary>
     public class SkylacSandCloud : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.SandnadoHostileMark;
@@ -520,10 +520,10 @@ namespace CalamityFandom.Content.NPCs.SkyAbyss
     }
 
     /// <summary>
-    /// Wiki: Stratosoul.txt — petite âme qui tourne autour des Sky Lacians ; si elle voit un joueur ou un Skyline Shark,
-    /// tourne autour de lui et lui donne Shark Mistake (20 s). Death : ralentit aussi, Soul Circle (immobile tant que les âmes
-    /// autour vivent), plus de vie et de défense ; erre en groupes de 5 à la frontière des deux couches. 400 → 3 600 PV,
-    /// défense 5 → 60, insensible au recul.
+    /// Wiki: Stratosoul.txt — small soul that circles the Sky Lacians; if it sees a player or a Skyline Shark,
+    /// circles them and gives them Shark Mistake (20 s). Death: also slows, Soul Circle (motionless as long as the souls
+    /// around live), more life and defense; wanders in groups of 5 at the border of the two layers. 400 → 3,600 HP,
+    /// defense 5 → 60, immune to knockback.
     /// </summary>
     public class Stratosoul : SkyAbyssFish
     {
@@ -555,7 +555,7 @@ namespace CalamityFandom.Content.NPCs.SkyAbyss
             if (!spawnInfo.Water)
                 return 0f;
             if (CalamityWorld.death)
-                // Death : en groupes, près de la frontière des couches
+                // Death: in groups, near the border of the layers
                 return SkyAbyssSystem.Layer(new Point(spawnInfo.SpawnTileX, spawnInfo.SpawnTileY)) > 0
                     && Math.Abs(spawnInfo.SpawnTileY - SkyAbyssSystem.Middle) < 25 ? 0.15f : 0f;
             return spawnInfo.Player.InModBiome<SkyAbyssLowerBiome>() ? 0.25f : 0f;
@@ -563,7 +563,7 @@ namespace CalamityFandom.Content.NPCs.SkyAbyss
 
         public override void OnSpawn(Terraria.DataStructures.IEntitySource source)
         {
-            // Death : 4 autres âmes avec la première
+            // Death: 4 other souls with the first one
             if (CalamityWorld.death && source is not Terraria.DataStructures.EntitySource_Parent && Main.netMode != NetmodeID.MultiplayerClient)
                 for (int k = 0; k < 4; k++)
                     NPC.NewNPC(NPC.GetSource_FromThis(), (int)NPC.Center.X + Main.rand.Next(-40, 41), (int)NPC.Center.Y + Main.rand.Next(-40, 41), Type);
@@ -577,7 +577,7 @@ namespace CalamityFandom.Content.NPCs.SkyAbyss
         protected override void FishAI()
         {
             NPC.spriteDirection = 1;
-            // Cible : un joueur en vue à 25 cases, ou un requin
+            // Target: a player in sight within 25 tiles, or a shark
             Entity target = null;
             Player p = Main.player[Player.FindClosest(NPC.position, NPC.width, NPC.height)];
             if (p.active && !p.dead && p.Distance(NPC.Center) < 400f && Collision.CanHitLine(NPC.Center, 1, 1, p.Center, 1, 1))
@@ -586,7 +586,7 @@ namespace CalamityFandom.Content.NPCs.SkyAbyss
             NPC.ai[0] = target != null ? 1f : 0f;
             if (target == null && !CalamityWorld.death)
             {
-                // Tourne autour du Sky Lacian le plus proche
+                // Circles the nearest Sky Lacian
                 NPC lacian = null;
                 float best = 800f;
                 foreach (NPC n in Main.ActiveNPCs)
@@ -618,8 +618,8 @@ namespace CalamityFandom.Content.NPCs.SkyAbyss
     }
 
     /// <summary>
-    /// Wiki: (Shark Mistake) — « everyone thinks youre a shark, accept it » : les Sky Lacians et Illuminal Crystalfish
-    /// vous attaquent. Débuff de Sky Lacian et de Stratosoul.
+    /// Wiki: (Shark Mistake) — "everyone thinks youre a shark, accept it": the Sky Lacians and Illuminal Crystalfish
+    /// attack you. Debuff of the Sky Lacian and the Stratosoul.
     /// </summary>
     public class SharkMistake : ModBuff
     {
@@ -631,7 +631,7 @@ namespace CalamityFandom.Content.NPCs.SkyAbyss
         }
     }
 
-    /// <summary>« abyssal powers arent letting you move » : immobile tant que des Stratosouls tournent autour (Death).</summary>
+    /// <summary>"abyssal powers arent letting you move": motionless as long as Stratosouls circle around (Death).</summary>
     public class SoulCircle : ModBuff
     {
         public override void SetStaticDefaults()

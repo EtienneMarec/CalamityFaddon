@@ -15,22 +15,22 @@ using Terraria.ModLoader;
 using Terraria.ModLoader.IO;
 using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 
-// Lot BH (29/11) : The Wall of Bronze, boss Godseeker (page The Wall of Bronze), ses armes, ses sbires et ses projectiles.
+// Batch BH (29/11): The Wall of Bronze, Godseeker boss (The Wall of Bronze page), its weapons, its minions and its projectiles.
 
 namespace CalamityFandom.Content.NPCs.WallofBronze
 {
     /// <summary>
-    /// Wiki: The Wall of Bronze.txt — version mécanique du Wall of Flesh, après Yharon : invoqué en mettant une Bloody Vein
-    /// dans l'Ancient Console (Brimstone Crag). Couvre l'écran de haut en bas et traverse le monde d'un bord à l'autre (il
-    /// disparaît au bout). On frappe son visage ; des armes apparaissent toutes les 30 s ({{Expert|25}}, {{Malice|20}}) :
-    /// Bronze Claw (ruée prédictive), Bronze Laser (charge puis rayon en glissant vers le visage), Bronze Turret ({{dv|5|6|8|10}}
-    /// Plasma Lasers). Avec 4 armes ({{Revengeance|3}}, {{Malice|2}}) le visage a un bouclier. Le visage tire {{dv|2|3|4|5}}
-    /// salves de Plasma Lasers et fait sortir des Mechanical Leeches et des Metal Maws ; Expert : son propre rayon.
-    /// Revengeance : phase 2 à 10 % (plus de tourelles ni de lasers, +30 % de vitesse, rayons plus fréquents et en arc,
-    /// griffes invulnérables et plus rapides). Notes : un joueur derrière le mur à moins de 300 blocs est ramené devant ;
-    /// sans joueur proche pendant 10 s, il accélère. Une pioche qui le frappe donne de l'Abandoned Bronze Plating ; la
-    /// Spikecrag Staff le tue d'un coup, sans butin.
-    /// [choix] Chiffres que la page ne donne pas : docs/decisions.md (lot BH).
+    /// Wiki: The Wall of Bronze.txt — mechanical version of the Wall of Flesh, after Yharon: summoned by putting a Bloody Vein
+    /// in the Ancient Console (Brimstone Crag). Covers the screen from top to bottom and crosses the world from one edge to the other (it
+    /// disappears at the end). You hit its face; weapons appear every 30 s ({{Expert|25}}, {{Malice|20}}):
+    /// Bronze Claw (predictive dash), Bronze Laser (charge then ray while sliding toward the face), Bronze Turret ({{dv|5|6|8|10}}
+    /// Plasma Lasers). With 4 weapons ({{Revengeance|3}}, {{Malice|2}}) the face has a shield. The face shoots {{dv|2|3|4|5}}
+    /// volleys of Plasma Lasers and releases Mechanical Leeches and Metal Maws; Expert: its own ray.
+    /// Revengeance: phase 2 at 10% (no more turrets or lasers, +30% speed, rays more frequent and in an arc,
+    /// claws invulnerable and faster). Notes: a player behind the wall within 300 blocks is brought back in front;
+    /// with no player nearby for 10 s, it accelerates. A pickaxe that hits it gives Abandoned Bronze Plating; the
+    /// Spikecrag Staff kills it in one hit, without loot.
+    /// [choix] Numbers the page does not give: docs/decisions.md (batch BH).
     /// </summary>
     [AutoloadBossHead]
     public class TheWallofBronze : ModNPC
@@ -134,7 +134,7 @@ namespace CalamityFandom.Content.NPCs.WallofBronze
                 NPC.netUpdate = true;
             }
 
-            // Seul pendant 10 s : il accélère jusqu'au retour d'un joueur
+            // Alone for 10 s: it accelerates until a player returns
             bool near = Main.player.Any(p => p.active && !p.dead && p.Distance(NPC.Center) < 2400f);
             lonely = near ? 0 : lonely + 1;
             bool wasEnraged = enraged;
@@ -148,7 +148,7 @@ namespace CalamityFandom.Content.NPCs.WallofBronze
             NPC.direction = NPC.spriteDirection = Direction;
             NPC.dontTakeDamage = Shielded;
 
-            // Au bout du monde, il disparaît
+            // At the end of the world, it disappears
             float edge = Direction > 0 ? Main.maxTilesX * 16f - 640f : 640f;
             if ((NPC.Center.X - edge) * Direction > 0f)
             {
@@ -170,7 +170,7 @@ namespace CalamityFandom.Content.NPCs.WallofBronze
                 Deathray();
         }
 
-        /// <summary>Premier tick : sens de la traversée (vers le côté le plus loin du joueur), départ derrière lui.</summary>
+        /// <summary>First tick: direction of the crossing (toward the side farthest from the player), starting behind them.</summary>
         private void Start()
         {
             NPC.TargetClosest(false);
@@ -251,7 +251,7 @@ namespace CalamityFandom.Content.NPCs.WallofBronze
 
         public override void ModifyHitByProjectile(Projectile projectile, ref NPC.HitModifiers modifiers)
         {
-            // « The Spikecrag Staff instantly kills the boss » : sans butin ni Frozen Hell
+            // "The Spikecrag Staff instantly kills the boss": without loot or Frozen Hell
             if (ModContent.TryFind<ModProjectile>("CalamityMod", "SpikecragSpike", out var spike) && projectile.type == spike.Type
                 || ModContent.TryFind<ModProjectile>("CalamityMod", "Spikecrag", out var crag) && projectile.type == crag.Type)
                 SpikecragKill = true;
@@ -277,7 +277,7 @@ namespace CalamityFandom.Content.NPCs.WallofBronze
 
         public override void OnHitByItem(Player player, Item item, NPC.HitInfo hit, int damageDone)
         {
-            // « Hitting the boss with any pickaxe will give the player Abandoned Bronze Plating »
+            // "Hitting the boss with any pickaxe will give the player Abandoned Bronze Plating"
             if (item.pick <= 0 || plateCooldown > 0 || player.whoAmI != Main.myPlayer)
                 return;
             plateCooldown = 20;
@@ -297,8 +297,8 @@ namespace CalamityFandom.Content.NPCs.WallofBronze
             if (!TamingSystem.TamingNow)
             {
                 WallofBronzeSystem.Downed = true;
-                // Aftermath : le Frozen Hell (600 × 600 autour du point de mort) et un carré de briques de glace de 8 × 8
-                // (pas avec le Spikecrag Staff, qui ne passe pas par ici : NPC.active = false, sans OnKill)
+                // Aftermath: the Frozen Hell (600 × 600 around the point of death) and an 8 × 8 square of ice bricks
+                // (not with the Spikecrag Staff, which does not go through here: NPC.active = false, without OnKill)
                 Biomes.FrozenHellSystem.Generate(NPC.Center);
                 Biomes.FrozenHellSystem.IceBox(NPC.Center);
             }
@@ -320,7 +320,7 @@ namespace CalamityFandom.Content.NPCs.WallofBronze
 
         public override bool PreDraw(SpriteBatch spriteBatch, Vector2 screenPos, Color drawColor)
         {
-            // Le mur, répété de haut en bas de l'écran, derrière le visage
+            // The wall, repeated from top to bottom of the screen, behind the face
             Texture2D body = ModContent.Request<Texture2D>("CalamityFandom/Content/NPCs/WallofBronze/" + (phase == 2 ? "WallBodyP2" : "WallBody")).Value;
             var fx = Direction > 0 ? SpriteEffects.FlipHorizontally : SpriteEffects.None;
             float x = NPC.Center.X - Direction * (body.Width / 2f - 40f) - body.Width / 2f;
@@ -345,7 +345,7 @@ namespace CalamityFandom.Content.NPCs.WallofBronze
         }
     }
 
-    /// <summary>Arme du mur : ai[0] = mur, ai[1] = décalage vertical ; suit le mur et meurt avec lui.</summary>
+    /// <summary>Wall weapon: ai[0] = wall, ai[1] = vertical offset; follows the wall and dies with it.</summary>
     public abstract class BronzeWeapon : ModNPC
     {
         protected NPC Wall => Main.npc[(int)NPC.ai[0]];
@@ -407,8 +407,8 @@ namespace CalamityFandom.Content.NPCs.WallofBronze
     }
 
     /// <summary>
-    /// Bronze Claw : ruée prédictive, retour au mur après un bloc ou 700 px. [choix] 2 s de repos, vitesse 18 ;
-    /// phase 2 : invulnérable, vitesse 27 et 1 s de repos.
+    /// Bronze Claw: predictive dash, back to the wall after a block or 700 px. [choix] 2 s of rest, speed 18;
+    /// phase 2: invulnerable, speed 27 and 1 s of rest.
     /// </summary>
     public class BronzeClaw : BronzeWeapon
     {
@@ -460,8 +460,8 @@ namespace CalamityFandom.Content.NPCs.WallofBronze
     }
 
     /// <summary>
-    /// Bronze Laser : charge 3 s ({{Expert|1,5 s}}) puis un rayon droit devant le mur, en glissant vers la hauteur du
-    /// visage ; arrivé, il recommence plus loin. [choix] Glisse à 1 px par image ({{Expert|1,5}}).
+    /// Bronze Laser: charges 3 s ({{Expert|1.5 s}}) then a straight ray in front of the wall, sliding toward the height of the
+    /// face; once there, it starts again further away. [choix] Slides at 1 px per frame ({{Expert|1.5}}).
     /// </summary>
     public class BronzeLaser : BronzeWeapon
     {
@@ -502,7 +502,7 @@ namespace CalamityFandom.Content.NPCs.WallofBronze
         }
     }
 
-    /// <summary>Bronze Turret : {{dv|5|6|8|10}} Plasma Lasers vers le joueur. [choix] Toutes les 2,5 s, gerbe de ±0,3 rad.</summary>
+    /// <summary>Bronze Turret: {{dv|5|6|8|10}} Plasma Lasers toward the player. [choix] Every 2.5 s, spread of ±0.3 rad.</summary>
     public class BronzeTurret : BronzeWeapon
     {
         protected override int Life => Dv.Dv(1800, 2000, 2500, 3000);
@@ -525,8 +525,8 @@ namespace CalamityFandom.Content.NPCs.WallofBronze
     }
 
     /// <summary>
-    /// Wiki: Mechanical Leech.txt — ver mécanique (un seul segment dessiné avec sa traîne), rapide ; Expert : Plasma Lasers.
-    /// Lâche toujours au moins un cœur. [choix] Laser toutes les 2 s, vitesse 14.
+    /// Wiki: Mechanical Leech.txt — mechanical worm (a single segment drawn with its trail), fast; Expert: Plasma Lasers.
+    /// Always drops at least one heart. [choix] Laser every 2 s, speed 14.
     /// </summary>
     public class MechanicalLeech : ModNPC
     {
@@ -584,7 +584,7 @@ namespace CalamityFandom.Content.NPCs.WallofBronze
         }
     }
 
-    /// <summary>Wiki: Metal Maw.txt — vole vers le joueur ; Expert : Plasma Fireballs qui tombent et rebondissent. Toujours un cœur. [choix] Boule toutes les 2,5 s.</summary>
+    /// <summary>Wiki: Metal Maw.txt — flies toward the player; Expert: Plasma Fireballs that fall and bounce. Always a heart. [choix] Ball every 2.5 s.</summary>
     public class MetalMaw : ModNPC
     {
         public override void SetDefaults()
@@ -628,7 +628,7 @@ namespace CalamityFandom.Content.NPCs.WallofBronze
         public override void ModifyNPCLoot(NPCLoot npcLoot) => npcLoot.Add(ItemDropRule.Common(ItemID.Heart, 1, 1, 2));
     }
 
-    /// <summary>Plasma Laser : Embers of Civilization 3 s.</summary>
+    /// <summary>Plasma Laser: Embers of Civilization 3 s.</summary>
     public class PlasmaLaser : ModProjectile
     {
         public override void SetStaticDefaults() => Main.projFrames[Type] = 3;
@@ -658,7 +658,7 @@ namespace CalamityFandom.Content.NPCs.WallofBronze
         public override Color? GetAlpha(Color lightColor) => Color.White;
     }
 
-    /// <summary>Plasma Fireball (Metal Maw) : gravité, rebondit 3 fois ; Embers of Civilization 3 s.</summary>
+    /// <summary>Plasma Fireball (Metal Maw): gravity, bounces 3 times; Embers of Civilization 3 s.</summary>
     public class PlasmaFireball : ModProjectile
     {
         public override void SetStaticDefaults() => Main.projFrames[Type] = 4;
@@ -699,8 +699,8 @@ namespace CalamityFandom.Content.NPCs.WallofBronze
     }
 
     /// <summary>
-    /// Rayon : ai[0] = PNJ source (visage ou Bronze Laser), ai[1] = angle, ai[2] = rotation par image (arc de la phase 2).
-    /// Visage : Brimstone Flames 6 s ; Bronze Laser : Embers of Civilization 10 s (« Plasma Ray »). 3 s, 3000 px.
+    /// Ray: ai[0] = source NPC (face or Bronze Laser), ai[1] = angle, ai[2] = rotation per frame (phase 2 arc).
+    /// Face: Brimstone Flames 6 s; Bronze Laser: Embers of Civilization 10 s ("Plasma Ray"). 3 s, 3000 px.
     /// </summary>
     public class BronzeRay : ModProjectile
     {
@@ -731,7 +731,7 @@ namespace CalamityFandom.Content.NPCs.WallofBronze
             Projectile.Center = src.Center;
             Projectile.ai[1] += Projectile.ai[2];
             Projectile.localAI[0]++;
-            // Le rayon d'un Bronze Laser dure tant que l'arme glisse vers le visage
+            // A Bronze Laser's ray lasts as long as the weapon slides toward the face
             if (src.ModNPC is BronzeLaser)
                 Projectile.timeLeft = Math.Max(Projectile.timeLeft, 30);
         }
@@ -769,7 +769,7 @@ namespace CalamityFandom.Content.NPCs.WallofBronze
         }
     }
 
-    /// <summary>« If a player is within a range of 300 blocks behind the Wall of Bronze, they will be brought back in front of it ».</summary>
+    /// <summary>"If a player is within a range of 300 blocks behind the Wall of Bronze, they will be brought back in front of it".</summary>
     public class WallofBronzePlayer : ModPlayer
     {
         public override void PostUpdate()

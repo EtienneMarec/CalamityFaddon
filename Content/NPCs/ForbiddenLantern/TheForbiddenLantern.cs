@@ -21,15 +21,15 @@ using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 namespace CalamityFandom.Content.NPCs.ForbiddenLantern
 {
     /// <summary>
-    /// Wiki: The Forbidden Lantern.txt — boss Hardmode du Sunken Sea, presque immobile ; attaques au hasard (jamais deux
-    /// fois la même), 3 s d'attente entre elles : 4 rayons de lumière annoncés tirés du haut de l'écran ; 3 Seashine Mines qui
-    /// ralentissent 2 s puis explosent 1 s plus tard en 5 Sea Prisms ; une Sunken Lantern (comme un Granite Elemental, tire
-    /// des Prism Shards toutes les 3 s). Joueur trop près : il s'efface et se téléporte à 20-30 blocs (une fois par 20 s ;
-    /// sinon, onde qui repousse de ~12 blocs et étourdit). Expert : phase 2 à 50 % (invulnérable le temps d'une onde sonore
-    /// qui étourdit et réduit la vue à 14 blocs). Revengeance : 3 ondes sonores en rafale, 4 fois. Death : phase 3 à 15 %
-    /// (vue à 11 blocs, séisme toutes les 3 attaques, 5 rayons, 6 prismes, lanternes toutes les 2 s). For the worthy : phase 2
-    /// tout de suite, phase 3 à 35 %, séisme toutes les 2 attaques, lanternes plus rapides. Après lui : Shatterite Ore dans
-    /// le Sunken Sea. Choix : `docs/decisions.md`, lot du 30/11 (20). Malice Mode n'existe pas dans Calamity 2.2.2.
+    /// Wiki: The Forbidden Lantern.txt — Hardmode boss of the Sunken Sea, almost motionless; random attacks (never the same
+    /// twice), 3 s wait between them: 4 announced light rays shot from the top of the screen; 3 Seashine Mines that
+    /// slow down for 2 s then explode 1 s later into 5 Sea Prisms; a Sunken Lantern (like a Granite Elemental, shoots
+    /// Prism Shards every 3 s). Player too close: it fades and teleports 20-30 blocks away (once per 20 s;
+    /// otherwise, a wave that pushes back ~12 blocks and stuns). Expert: phase 2 at 50% (invulnerable during a sound wave
+    /// that stuns and reduces sight to 14 blocks). Revengeance: 3 sound waves in a burst, 4 times. Death: phase 3 at 15%
+    /// (sight at 11 blocks, earthquake every 3 attacks, 5 rays, 6 prisms, lanterns every 2 s). For the worthy: phase 2
+    /// right away, phase 3 at 35%, earthquake every 2 attacks, faster lanterns. After it: Shatterite Ore in
+    /// the Sunken Sea. Choices: `docs/decisions.md`, batch of 30/11 (20). Malice Mode does not exist in Calamity 2.2.2.
     /// </summary>
     [AutoloadBossHead]
     public class TheForbiddenLantern : ModNPC
@@ -97,7 +97,7 @@ namespace CalamityFandom.Content.NPCs.ForbiddenLantern
             fade = reader.ReadInt32();
         }
 
-        /// <summary>Rayon de la vue réduite (en blocs) selon la phase, 0 sans.</summary>
+        /// <summary>Radius of the reduced sight (in blocks) depending on the phase, 0 for none.</summary>
         public float VisionRadius => Phase >= 3f ? 11f : Phase >= 2f ? 14f : 0f;
 
         public override void AI()
@@ -107,7 +107,7 @@ namespace CalamityFandom.Content.NPCs.ForbiddenLantern
             Player p = Target;
             NPC.alpha = Math.Clamp(fade * 255 / 30, 0, 255);
 
-            // Part vite hors du Sunken Sea
+            // Leaves quickly outside the Sunken Sea
             outside = p.dead || !p.Calamity().ZoneSunkenSea ? outside + 1 : 0;
             if (outside > 180)
             {
@@ -116,7 +116,7 @@ namespace CalamityFandom.Content.NPCs.ForbiddenLantern
                 return;
             }
 
-            // Vue réduite (client)
+            // Reduced sight (client)
             if (VisionRadius > 0f && !Main.dedServ && Main.LocalPlayer.Distance(NPC.Center) < 6000f)
                 LanternVision.Set(VisionRadius);
 
@@ -139,10 +139,10 @@ namespace CalamityFandom.Content.NPCs.ForbiddenLantern
                 return;
             }
 
-            // Lévite doucement
+            // Gently levitates
             NPC.velocity = new Vector2(0f, (float)Math.Sin(Main.GameUpdateCount * 0.03f) * 0.6f);
 
-            // Trop près : s'efface et se téléporte, ou onde qui repousse pendant l'attente
+            // Too close: fades and teleports, or a wave that pushes back during the wait
             if (TeleportTimer > 0f)
                 TeleportTimer--;
             if (fade > 0)
@@ -177,11 +177,11 @@ namespace CalamityFandom.Content.NPCs.ForbiddenLantern
             int wait = Phase >= 3f ? 120 : 180;
             switch ((int)Attack)
             {
-                case 0: // attente puis choix
+                case 0: // wait then choice
                     if (Timer >= wait)
                         NextAttack();
                     break;
-                case 1: // rayons de lumière
+                case 1: // light rays
                 {
                     int rays = Death ? 5 : 4;
                     if (Timer % 30 == 1 && Timer / 30 < rays && Main.netMode != NetmodeID.MultiplayerClient)
@@ -239,7 +239,7 @@ namespace CalamityFandom.Content.NPCs.ForbiddenLantern
             lastAttack = next;
             Timer = 0f;
             attacksDone++;
-            // Séisme (Death, phase 3 ; For the worthy : toutes les 2 attaques), en même temps que l'attaque
+            // Earthquake (Death, phase 3; For the worthy: every 2 attacks), at the same time as the attack
             if (Phase >= 3f && attacksDone % (Main.getGoodWorld ? 2 : 3) == 0)
                 Earthquake();
             NPC.netUpdate = true;
@@ -268,7 +268,7 @@ namespace CalamityFandom.Content.NPCs.ForbiddenLantern
                     Dust.NewDustPerfect(NPC.Center, DustID.BlueTorch, new Vector2(12f, 0f).RotatedBy(MathHelper.TwoPi * i / 60), 0, default, 2f).noGravity = true;
         }
 
-        /// <summary>Onde qui ne blesse pas : repousse de ~12 blocs à l'opposé de là où le joueur regarde, et l'étourdit.</summary>
+        /// <summary>Wave that does not hurt: pushes back ~12 blocks opposite to where the player is looking, and stuns them.</summary>
         private void PushWave(Player p)
         {
             SoundEngine.PlaySound(SoundID.Item74 with { Volume = 0.6f }, NPC.Center);
@@ -323,8 +323,8 @@ namespace CalamityFandom.Content.NPCs.ForbiddenLantern
     }
 
     /// <summary>
-    /// Sunken Lantern : se déplace comme un Granite Elemental, tire des Prism Shards toutes les 3 s (2 s en Death) ; Expert :
-    /// 2 à la fois toutes les 3 attaques ; Revengeance : toutes les 2 attaques.
+    /// Sunken Lantern: moves like a Granite Elemental, shoots Prism Shards every 3 s (2 s in Death); Expert:
+    /// 2 at a time every 3 attacks; Revengeance: every 2 attacks.
     /// </summary>
     public class SunkenLantern : ModNPC
     {
@@ -386,7 +386,7 @@ namespace CalamityFandom.Content.NPCs.ForbiddenLantern
         }
     }
 
-    /// <summary>Rayon de lumière : annoncé par une ligne 40 images, puis file très vite (ai[0] = temps).</summary>
+    /// <summary>Light ray: announced by a line for 40 frames, then flies very fast (ai[0] = time).</summary>
     public class LanternLightRay : ModProjectile
     {
         private const int Telegraph = 40;
@@ -441,7 +441,7 @@ namespace CalamityFandom.Content.NPCs.ForbiddenLantern
         }
     }
 
-    /// <summary>Seashine Mine : ralentit et s'arrête en 2 s, explose 1 s plus tard en ai[0] Sea Prisms.</summary>
+    /// <summary>Seashine Mine: slows down and stops in 2 s, explodes 1 s later into ai[0] Sea Prisms.</summary>
     public class SeashineMine : ModProjectile
     {
         public override void SetDefaults()
@@ -514,7 +514,7 @@ namespace CalamityFandom.Content.NPCs.ForbiddenLantern
     }
 
     /// <summary>
-    /// Wiki: Lantern Shard.txt — invoque The Forbidden Lantern dans le Sunken Sea ; non consommable. Recette par WikiRecipes.
+    /// Wiki: Lantern Shard.txt — summons The Forbidden Lantern in the Sunken Sea; not consumable. Recipe through WikiRecipes.
     /// </summary>
     public class LanternShard : ModItem
     {
@@ -545,7 +545,7 @@ namespace CalamityFandom.Content.NPCs.ForbiddenLantern
         }
     }
 
-    /// <summary>Victoire (Shatterite Ore), vue réduite, apparition naturelle.</summary>
+    /// <summary>Victory (Shatterite Ore), reduced sight, natural spawn.</summary>
     public class LanternSystem : ModSystem
     {
         public static bool Downed;
@@ -562,7 +562,7 @@ namespace CalamityFandom.Content.NPCs.ForbiddenLantern
         public override void NetSend(BinaryWriter writer) => writer.Write(Downed);
         public override void NetReceive(BinaryReader reader) => Downed = reader.ReadBoolean();
 
-        /// <summary>Apparaît « aussi près que possible de la géode au centre du Sunken Sea » : [choix] 25 blocs au-dessus du joueur.</summary>
+        /// <summary>Appears "as close as possible to the geode at the center of the Sunken Sea": [choix] 25 blocks above the player.</summary>
         public static void Summon(Player player)
         {
             int type = ModContent.NPCType<TheForbiddenLantern>();
@@ -573,7 +573,7 @@ namespace CalamityFandom.Content.NPCs.ForbiddenLantern
                 NetMessage.SendData(MessageID.SpawnBossUseLicenseStartEvent, number: player.whoAmI, number2: type);
         }
 
-        /// <summary>Première victoire : « The walls of the Sunken Sea are shattering! » et filons de Shatterite Ore dans la Navystone.</summary>
+        /// <summary>First victory: "The walls of the Sunken Sea are shattering!" and Shatterite Ore veins in the Navystone.</summary>
         public static void Defeat()
         {
             bool first = !Downed;
@@ -591,7 +591,7 @@ namespace CalamityFandom.Content.NPCs.ForbiddenLantern
                 NetMessage.SendData(MessageID.WorldData);
         }
 
-        /// <summary>[choix] 1 tentative sur 2000 blocs du monde ; un filon là où tombe de la Navystone (pioche 200, WikiTile).</summary>
+        /// <summary>[choix] 1 attempt per 2000 world blocks; a vein where it lands on Navystone (200 pickaxe power, WikiTile).</summary>
         public static int GenerateOre()
         {
             if (!ModContent.TryFind<ModTile>("CalamityFandom", "ShatteriteOreTile", out var ore))
@@ -631,7 +631,7 @@ namespace CalamityFandom.Content.NPCs.ForbiddenLantern
         }
     }
 
-    /// <summary>Vue réduite à un cercle autour du joueur (phases 2 et 3).</summary>
+    /// <summary>Sight reduced to a circle around the player (phases 2 and 3).</summary>
     public static class LanternVision
     {
         public static int Timer;
@@ -675,8 +675,8 @@ namespace CalamityFandom.Content.NPCs.ForbiddenLantern
     }
 
     /// <summary>
-    /// Apparition naturelle : dans le Sunken Sea dès qu'un boss mécanique est vaincu. [choix] 1 chance sur 36 000 par
-    /// seconde de jeu… soit environ une fois par 10 minutes passées dans le Sunken Sea (vérifié une fois par seconde, 1/600).
+    /// Natural spawn: in the Sunken Sea once a mechanical boss is defeated. [choix] 1 chance in 36,000 per
+    /// second of play… about once per 10 minutes spent in the Sunken Sea (checked once per second, 1/600).
     /// </summary>
     public class LanternNaturalSpawn : ModPlayer
     {

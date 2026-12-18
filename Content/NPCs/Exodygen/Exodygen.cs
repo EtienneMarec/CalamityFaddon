@@ -20,16 +20,16 @@ using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 namespace CalamityFandom.Content.NPCs.Exodygen
 {
     /// <summary>
-    /// Wiki: Exodygen.txt — superboss de l'Épilogue, « un dieu qui prend l'apparence d'un slime », invoqué par l'Eschaton.
-    /// Phase 1 : téléportations avec éventail d'Exoblade beams qui accélèrent ; ruées gauche-droite avec un cercle d'Exolights
-    /// autour du joueur ; éventails d'Exolights au hasard d'en haut. Phase 2 (75 %) : deux croix sur le joueur d'où des
-    /// tourelles tirent ; 3 rayons (horizontaux puis verticaux) qu'il traverse en fonçant ; Gauss Nuke lente et rapides.
-    /// Phase 3 (50 %) : Omega Sighter, à tuer pour continuer (téléportations et beams, ruées en croix, bombes d'Exolights).
-    /// Phase 4 : étoile géante sous le joueur ; beams qui se referment puis souffle ; bulle (hors de la bulle : Exo
-    /// Annihilate) et flot d'Exolights. Phase 5 (25 %) : ondes de choc et aura ; Exo slayer swords ; rayon diagonal et 4 ruées
-    /// qui laissent des épées ; 4 téléportations qui posent des Neutron Stars (rayons qui tournent) ; invincible, une
-    /// Singularity aspire les Exolights puis tourne avec un rayon géant. Exo Annihilate 1,1 s sur tous les projectiles ; vol
-    /// infini pendant le combat. Choix : `docs/decisions.md`, lot du 01/12 (9). Superboss : pas de Taming.
+    /// Wiki: Exodygen.txt — Epilogue superboss, "a god that takes the appearance of a slime", summoned by the Eschaton.
+    /// Phase 1: teleports with a fan of Exoblade beams that speed up; left-right dashes with a circle of Exolights
+    /// around the player; random fans of Exolights from above. Phase 2 (75%): two crosses on the player from which
+    /// turrets shoot; 3 rays (horizontal then vertical) that it crosses while rushing; slow and fast Gauss Nukes.
+    /// Phase 3 (50%): Omega Sighter, to be killed to continue (teleports and beams, cross dashes, Exolight bombs).
+    /// Phase 4: giant star under the player; beams that close in then a blast; bubble (outside the bubble: Exo
+    /// Annihilate) and a stream of Exolights. Phase 5 (25%): shockwaves and aura; Exo slayer swords; diagonal ray and 4 dashes
+    /// that leave swords; 4 teleports that place Neutron Stars (spinning rays); invincible, a
+    /// Singularity sucks in the Exolights then spins with a giant ray. Exo Annihilate 1.1 s on all projectiles; infinite
+    /// flight during the fight. Choices: `docs/decisions.md`, batch of 01/12 (9). Superboss: no Taming.
     /// </summary>
     [AutoloadBossHead]
     public class Exodygen : ModNPC
@@ -319,7 +319,7 @@ namespace CalamityFandom.Content.NPCs.Exodygen
             if (timer == 1)
                 for (int c = 0; c < 2; c++)
                 {
-                    // Une croix droite puis une croix en X : rayons annoncés, puis flots de balles des « tourelles » hors écran
+                    // A straight cross then an X cross: announced rays, then streams of bullets from the off-screen "turrets"
                     float rot = c * MathHelper.PiOver4;
                     for (int k = 0; k < 4; k++)
                         Shoot<ExoRay>(p.Center, (rot + k * MathHelper.PiOver2).ToRotationVector2(), Small, 60 + c * 50, 0f, 900f);
@@ -367,7 +367,7 @@ namespace CalamityFandom.Content.NPCs.Exodygen
 
         // phase 3 ------------------------------------------------------
 
-        /// <summary>L'Omega Sighter lit cette position : Exodygen à droite / à gauche, ou en croix pendant les ruées.</summary>
+        /// <summary>The Omega Sighter reads this position: Exodygen on the right / on the left, or in a cross during the dashes.</summary>
         private void SighterWait(Player p)
         {
             int local = Math.Max(0, timer) % 360;
@@ -446,7 +446,7 @@ namespace CalamityFandom.Content.NPCs.Exodygen
             }
             NPC.velocity *= 0.85f;
             const float radius = 600f;
-            // Hors de la bulle : Exo Annihilate tant qu'on n'y revient pas
+            // Outside the bubble: Exo Annihilate until the player comes back
             Player me = Main.LocalPlayer;
             if (!Main.dedServ && !me.dead && me.Distance(anchor) > radius && timer > 0)
                 me.AddBuff(ModContent.BuffType<ExoAnnihilate>(), 30);
@@ -546,7 +546,7 @@ namespace CalamityFandom.Content.NPCs.Exodygen
         }
     }
 
-    /// <summary>Omega Sighter (phase 3) : en haut puis en bas du joueur, gros beam à chaque téléportation ; ruées en croix ; bombes d'Exolights.</summary>
+    /// <summary>Omega Sighter (phase 3): above then below the player, big beam on each teleport; cross dashes; Exolight bombs.</summary>
     public class OmegaSighter : ModNPC
     {
         public override void SetStaticDefaults()
@@ -629,7 +629,7 @@ namespace CalamityFandom.Content.NPCs.Exodygen
         }
     }
 
-    /// <summary>Projectile d'Exodygen : Exo Annihilate 1,1 s.</summary>
+    /// <summary>Exodygen projectile: Exo Annihilate 1.1 s.</summary>
     public abstract class ExoProjectile : ModProjectile
     {
         public override string Texture => "CalamityMod/Particles/BloomCircle";
@@ -654,7 +654,7 @@ namespace CalamityFandom.Content.NPCs.Exodygen
         }
     }
 
-    /// <summary>Exolight : ai[0] = 0 tout droit, 1 immobile puis vers l'extérieur (cercle), 2 bombe qui éclate en 8.</summary>
+    /// <summary>Exolight: ai[0] = 0 straight, 1 motionless then outward (circle), 2 bomb that bursts into 8.</summary>
     public class ExoLight : ExoProjectile
     {
         public override void AI()
@@ -680,7 +680,7 @@ namespace CalamityFandom.Content.NPCs.Exodygen
         }
     }
 
-    /// <summary>Exoblade beam agrandi : ai[0] = 1 accélère.</summary>
+    /// <summary>Enlarged Exoblade beam: ai[0] = 1 speeds up.</summary>
     public class ExoBlade : ExoProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/Melee/Exobeam";
@@ -707,8 +707,8 @@ namespace CalamityFandom.Content.NPCs.Exodygen
     }
 
     /// <summary>
-    /// Rayon : annoncé ai[0] images, puis dangereux 40 images ; ai[1] = 0 : rayon de tourelle (flot de balles le long du
-    /// trait), 1 : rayon plein ; ai[2] = longueur. Depuis sa position, dans sa direction (velocity).
+    /// Ray: announced for ai[0] frames, then dangerous for 40 frames; ai[1] = 0: turret ray (stream of bullets along the
+    /// line), 1: solid ray; ai[2] = length. From its position, in its direction (velocity).
     /// </summary>
     public class ExoRay : ExoProjectile
     {
@@ -730,7 +730,7 @@ namespace CalamityFandom.Content.NPCs.Exodygen
                 Projectile.Kill();
                 return;
             }
-            // Tourelle : des balles arrivent de loin le long du trait vers son origine
+            // Turret: bullets arrive from afar along the line toward its origin
             if (Live && Projectile.ai[1] == 0f && Projectile.localAI[0] % 4 == 0 && Main.netMode != NetmodeID.MultiplayerClient)
             {
                 Vector2 dir = Projectile.velocity.SafeNormalize(Vector2.UnitX);
@@ -758,7 +758,7 @@ namespace CalamityFandom.Content.NPCs.Exodygen
         }
     }
 
-    /// <summary>Gauss Nuke : ai[0] = 1 lente et énorme ; explose en cercle d'Exolights.</summary>
+    /// <summary>Gauss Nuke: ai[0] = 1 slow and huge; explodes into a circle of Exolights.</summary>
     public class ExoNuke : ExoProjectile
     {
         public override string Texture => "CalamityFandom/Content/NPCs/Exodygen/ExodygenNuke";
@@ -799,7 +799,7 @@ namespace CalamityFandom.Content.NPCs.Exodygen
         public override Color? GetAlpha(Color lightColor) => Color.White;
     }
 
-    /// <summary>Souffle (phase 4) : grande explosion immobile.</summary>
+    /// <summary>Blast (phase 4): large motionless explosion.</summary>
     public class ExodygenBlast : ExoProjectile
     {
         public override void SetDefaults()
@@ -816,7 +816,7 @@ namespace CalamityFandom.Content.NPCs.Exodygen
         }
     }
 
-    /// <summary>Étoile géante (phase 4) : 5 salves d'Exolights énormes dans toutes les directions, et 5 petites vers le joueur (ai[0]).</summary>
+    /// <summary>Giant star (phase 4): 5 volleys of huge Exolights in all directions, and 5 small ones toward the player (ai[0]).</summary>
     public class ExoStar : ExoProjectile
     {
         public override void SetDefaults()
@@ -848,7 +848,7 @@ namespace CalamityFandom.Content.NPCs.Exodygen
         }
     }
 
-    /// <summary>Exo slayer sword : lente, cherche le joueur, puis file tout droit en accélérant (ai[0] = 1 : posée par une ruée).</summary>
+    /// <summary>Exo slayer sword: slow, seeks the player, then flies straight while speeding up (ai[0] = 1: placed by a dash).</summary>
     public class ExoSword : ExoProjectile
     {
         public override string Texture => "CalamityMod/Items/Weapons/Melee/Exoblade";
@@ -879,7 +879,7 @@ namespace CalamityFandom.Content.NPCs.Exodygen
         }
     }
 
-    /// <summary>Neutron Star : 4 rayons qui tournent (ai[0] = sens) pendant 3 s.</summary>
+    /// <summary>Neutron Star: 4 rays that spin (ai[0] = direction) for 3 s.</summary>
     public class ExoNeutronStar : ExoProjectile
     {
         private const float Length = 900f;
@@ -923,8 +923,8 @@ namespace CalamityFandom.Content.NPCs.Exodygen
     }
 
     /// <summary>
-    /// Singularity (phase 5) : aspire les Exolights 2 s en brillant de plus en plus, puis un petit rayon tourne (ai[0] = sens)
-    /// et devient géant et mortel ; quelques Exolights lentes partent du centre ; tout s'éteint après 7 s.
+    /// Singularity (phase 5): sucks in the Exolights for 2 s while glowing more and more, then a small ray spins (ai[0] = direction)
+    /// and becomes giant and deadly; a few slow Exolights leave the center; everything fades after 7 s.
     /// </summary>
     public class ExoSingularity : ExoProjectile
     {
@@ -1009,7 +1009,7 @@ namespace CalamityFandom.Content.NPCs.Exodygen
         }
     }
 
-    /// <summary>« The player having infinite flight » pendant le combat.</summary>
+    /// <summary>"The player having infinite flight" during the fight.</summary>
     public class ExodygenFlight : ModPlayer
     {
         public override void PostUpdateEquips()
@@ -1020,8 +1020,8 @@ namespace CalamityFandom.Content.NPCs.Exodygen
     }
 
     /// <summary>
-    /// Wiki: Eschaton.txt — invoque Exodygen (non consommable) si la Vision of the Tyrant a été vaincue. [choix] La Vision of the
-    /// Tyrant n'existe pas encore : après la Boss Rush (la page d'Exodygen : « meant after the Boss Rush »). Recette par
+    /// Wiki: Eschaton.txt — summons Exodygen (not consumable) if the Vision of the Tyrant has been defeated. [choix] The Vision of the
+    /// Tyrant does not exist yet: after the Boss Rush (Exodygen's page: "meant after the Boss Rush"). Recipe through
     /// WikiRecipes.
     /// </summary>
     public class Eschaton : ModItem

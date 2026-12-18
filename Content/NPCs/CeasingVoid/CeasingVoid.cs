@@ -15,12 +15,12 @@ using Terraria.ModLoader.IO;
 namespace CalamityFandom.Content.NPCs.CeasingVoid
 {
     /// <summary>
-    /// Wiki: Ceasing Void.txt — boss d'après la Moon Lord, appelé par le Kos Fragment dans le Donjon : roule vers le joueur
-    /// en accélérant jusqu'à percuter un mur, et saute pour atteindre sa hauteur. 123 648 PV, 10 défense, 80 % de réduction
-    /// des dégâts, 1 dégât de contact (Distorted 1 s). Butin de la page (WikiLoot).
-    /// [choix] Accélération 0,15 par image jusqu'à 24 ; un choc contre un mur à plus de 10 de vitesse arrête la course ;
-    /// image du wiki tournée comme une roue. Graine « For the Worthy » (Ceasing Voids multiples) : pas faite.
-    /// Taming [choix, à valider] : le faire percuter 20 murs à pleine course (10 en Calamity++).
+    /// Wiki: Ceasing Void.txt — post-Moon Lord boss, called by the Kos Fragment in the Dungeon: rolls toward the player
+    /// while speeding up until it slams into a wall, and jumps to reach their height. 123,648 HP, 10 defense, 80% damage
+    /// reduction, 1 contact damage (Distorted 1 s). Loot from the page (WikiLoot).
+    /// [choix] Acceleration 0.15 per frame up to 24; hitting a wall at a speed above 10 stops the run;
+    /// wiki image rotated like a wheel. "For the Worthy" seed (multiple Ceasing Voids): not done.
+    /// Taming [choix, to be validated]: make it slam into 20 walls at full speed (10 in Calamity++).
     /// </summary>
     [AutoloadBossHead]
     public class CeasingVoid : ModNPC
@@ -76,7 +76,7 @@ namespace CalamityFandom.Content.NPCs.CeasingVoid
             }
             bool onGround = NPC.collideY || NPC.velocity.Y == 0f;
             int dir = Math.Sign(target.Center.X - NPC.Center.X);
-            // Choc contre un mur : la course s'arrête (compte pour le Taming à pleine vitesse)
+            // Impact against a wall: the run stops (counts for the Taming at full speed)
             if (NPC.collideX && Math.Abs(NPC.oldVelocity.X) > 1f)
             {
                 if (Math.Abs(NPC.oldVelocity.X) >= CrashSpeed)
@@ -91,7 +91,7 @@ namespace CalamityFandom.Content.NPCs.CeasingVoid
             }
             else
                 NPC.velocity.X = MathHelper.Clamp(NPC.velocity.X + dir * Accel, -MaxSpeed, MaxSpeed);
-            // Saute pour atteindre la hauteur du joueur
+            // Jumps to reach the player's height
             float dy = NPC.Bottom.Y - target.Bottom.Y;
             if (onGround && dy > 5 * 16f && Main.netMode != NetmodeID.MultiplayerClient)
             {

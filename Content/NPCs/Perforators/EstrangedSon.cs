@@ -9,24 +9,24 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.NPCs.Perforators
 {
     /// <summary>
-    /// Estranged Son (page Taming, méthode des Perforators : « Each worm will transform into an Estranged Son after around 5
-    /// seconds ») ; pas de page sur le Fandom, la nôtre est écrite d'après celle du Giant Worm (08/12) :
-    /// Wiki: Estranged Son.txt. [validé 31/10] Resprite du Giant Worm par l'utilisateur ; IA de ver fouisseur du Giant
-    /// Worm, plus rapide et qui frappe plus fort. Tête + 6 segments + queue. [validé 31/10] Sprites réduits de moitié
-    /// (ils paraissaient deux fois trop gros) : pixels de 1 au lieu des blocs de 2 habituels.
-    /// [technique] Un seul PNJ qui dessine lui-même ses segments (positions gardées en mémoire) : avec un PNJ par segment,
-    /// 50 Estranged Sons en auraient demandé 400 (le jeu en accepte 200), et les vers suivants n'apparaissaient plus. Les
-    /// segments blessent au contact comme la tête (ModifyCollisionData).
+    /// Estranged Son (Taming page, Perforators method: "Each worm will transform into an Estranged Son after around 5
+    /// seconds"); no page on the Fandom, ours is written after the Giant Worm's (08/12):
+    /// Wiki: Estranged Son.txt. [validé 31/10] Resprite of the Giant Worm by the user; burrowing worm AI of the Giant
+    /// Worm, faster and hitting harder. Head + 6 segments + tail. [validé 31/10] Sprites halved
+    /// (they looked twice too big): 1-pixel pixels instead of the usual 2-pixel blocks.
+    /// [technique] A single NPC that draws its own segments (positions kept in memory): with one NPC per segment,
+    /// 50 Estranged Sons would have needed 400 (the game accepts 200), and the following worms no longer spawned. The
+    /// segments hurt on contact like the head (ModifyCollisionData).
     /// </summary>
     public class EstrangedSonHead : ModNPC
     {
         public const int BodyCount = 6;
-        /// <summary>Distance entre deux segments (sprites de 27 px de haut, qui se chevauchent).</summary>
+        /// <summary>Distance between two segments (27 px tall sprites, which overlap).</summary>
         public const float Spacing = 20f;
-        // Giant Worm : vitesse 6, accélération 0,07 environ ; [choix] Estranged Son un peu plus vif
+        // Giant Worm: speed 6, acceleration about 0.07; [choix] Estranged Son a bit livelier
         private const float MaxSpeed = 8f, Acceleration = 0.1f;
 
-        /// <summary>Centres des segments, du premier corps à la queue (calculés partout à partir de la tête).</summary>
+        /// <summary>Segment centers, from the first body to the tail (computed everywhere from the head).</summary>
         private readonly Vector2[] segments = new Vector2[BodyCount + 1];
         private bool placed;
 
@@ -54,7 +54,7 @@ namespace CalamityFandom.Content.NPCs.Perforators
             Player target = Main.player[NPC.target];
             if (target.dead || !target.active || NPC.Distance(target.Center) > 5000f)
             {
-                // Pas de cible : il s'enfonce et disparaît
+                // No target: it burrows down and disappears
                 NPC.velocity.Y = MathHelper.Min(NPC.velocity.Y + 0.2f, 12f);
                 NPC.EncourageDespawn(60);
             }
@@ -71,7 +71,7 @@ namespace CalamityFandom.Content.NPCs.Perforators
             }
             else
             {
-                // Hors des blocs : il retombe, en gardant un peu d'élan horizontal
+                // Out of blocks: it falls back, keeping some horizontal momentum
                 NPC.velocity.Y = MathHelper.Min(NPC.velocity.Y + 0.11f, 12f);
                 NPC.velocity.X *= 0.995f;
             }
@@ -81,7 +81,7 @@ namespace CalamityFandom.Content.NPCs.Perforators
             FollowHead();
         }
 
-        /// <summary>Chaque segment suit celui qui le précède, à distance fixe (comme les segments d'un ver).</summary>
+        /// <summary>Each segment follows the one before it, at a fixed distance (like a worm's segments).</summary>
         private void FollowHead()
         {
             Vector2 ahead = NPC.Center;
@@ -120,7 +120,7 @@ namespace CalamityFandom.Content.NPCs.Perforators
             return false;
         }
 
-        // Les segments touchent aussi : la zone de contact devient celle du segment qui touche la cible
+        // The segments hit too: the contact area becomes that of the segment touching the target
         public override bool ModifyCollisionData(Rectangle victimHitbox, ref int immunityCooldownSlot, ref MultipliableFloat damageMultiplier, ref Rectangle npcHitbox)
         {
             if (npcHitbox.Intersects(victimHitbox) || !placed)
@@ -131,7 +131,7 @@ namespace CalamityFandom.Content.NPCs.Perforators
                 if (box.Intersects(victimHitbox))
                 {
                     npcHitbox = box;
-                    damageMultiplier *= i < BodyCount ? 10f / 14f : 8f / 14f; // dégâts des anciens segments : corps 10, queue 8
+                    damageMultiplier *= i < BodyCount ? 10f / 14f : 8f / 14f; // damage of the old segments: body 10, tail 8
                     break;
                 }
             }
@@ -145,7 +145,7 @@ namespace CalamityFandom.Content.NPCs.Perforators
             {
                 Texture2D body = ModContent.Request<Texture2D>("CalamityFandom/Content/NPCs/Perforators/EstrangedSonBody").Value;
                 Texture2D tail = ModContent.Request<Texture2D>("CalamityFandom/Content/NPCs/Perforators/EstrangedSonTail").Value;
-                // De la queue vers la tête, pour que chaque segment passe sous celui qui le précède
+                // From the tail to the head, so that each segment goes under the one before it
                 for (int i = segments.Length - 1; i >= 0; i--)
                 {
                     Vector2 ahead = i == 0 ? NPC.Center : segments[i - 1];

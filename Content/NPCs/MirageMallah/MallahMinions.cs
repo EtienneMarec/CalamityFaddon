@@ -16,8 +16,8 @@ using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 namespace CalamityFandom.Content.NPCs.MirageMallah
 {
     /// <summary>
-    /// Medjed de Puppet Summon : marionnette tenue par une main de Mirage Mallah (ai0 : boss, ai1 : main, ai2 = 1 : repart),
-    /// entité à part qui tire des runes (Holy Flames). [choix] {{dv|3000|4500|5500|6500}} PV, une rune par seconde un quart.
+    /// Puppet Summon Medjed: puppet held by a hand of Mirage Mallah (ai0: boss, ai1: hand, ai2 = 1: leaving),
+    /// separate entity that shoots runes (Holy Flames). [choix] {{dv|3000|4500|5500|6500}} HP, one rune every 1.25 seconds.
     /// </summary>
     public class MallahMedjed : ModNPC
     {
@@ -82,9 +82,9 @@ namespace CalamityFandom.Content.NPCs.MirageMallah
     }
 
     /// <summary>
-    /// Criquet possédé de la phase 3 (ai0 : boss) : yeux rouges vifs, ne peut être frappé que de près (12 blocs) ; mort, il
-    /// retire un dixième de la vie du boss et un autre prend sa place. [choix] PV : 1/30 des PV max du boss ; il change de
-    /// place autour du joueur toutes les 1,5 s.
+    /// Possessed locust of phase 3 (ai0: boss): bright red eyes, can only be hit up close (12 blocks); when dead, it
+    /// removes a tenth of the boss's life and another one takes its place. [choix] HP: 1/30 of the boss's max HP; it moves
+    /// around the player every 1.5 s.
     /// </summary>
     public class MallahPossessedLocust : ModNPC
     {
@@ -183,8 +183,8 @@ namespace CalamityFandom.Content.NPCs.MirageMallah
     }
 
     /// <summary>
-    /// Shadow Grab : le joueur saisi suit la main ; il doit appuyer 3 fois sur la direction affichée (1,25 s chacune).
-    /// Raté (mauvaise touche ou temps écoulé) : jeté vers la tornade la plus proche et frappé. [choix] 3 directions, délai.
+    /// Shadow Grab: the grabbed player follows the hand; they must press the displayed direction 3 times (1.25 s each).
+    /// Failed (wrong key or time out): thrown toward the nearest tornado and hit. [choix] 3 directions, delay.
     /// </summary>
     public class MallahGrabPlayer : ModPlayer
     {
@@ -202,7 +202,7 @@ namespace CalamityFandom.Content.NPCs.MirageMallah
             Left = 3;
             Dir = Main.rand.Next(4);
             Time = 75;
-            pl = pr = pu = pd = true; // pas de touche « déjà appuyée » au moment de la saisie
+            pl = pr = pu = pd = true; // no "already pressed" key at the moment of the grab
             SoundEngine.PlaySound(SoundID.Item71, Player.Center);
         }
 
@@ -269,7 +269,7 @@ namespace CalamityFandom.Content.NPCs.MirageMallah
 
         public override void UpdateDead() => Boss = -1;
 
-        /// <summary>Direction à presser, au-dessus du joueur local (dessinée par le boss).</summary>
+        /// <summary>Direction to press, above the local player (drawn by the boss).</summary>
         public static void DrawPrompt()
         {
             var g = Main.LocalPlayer.GetModPlayer<MallahGrabPlayer>();

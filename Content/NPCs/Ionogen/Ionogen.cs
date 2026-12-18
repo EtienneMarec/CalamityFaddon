@@ -19,25 +19,25 @@ using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 namespace CalamityFandom.Content.NPCs.Ionogen
 {
     /// <summary>
-    /// Wiki: Ionogen.txt — boss Hardmode de la Sulphurous Sea (route élémentaire). Mécanique de « capacité » : les dégâts reçus
-    /// pendant chaque fenêtre de 2 s (1,33 s en Expert) fixent sa réduction des dégâts pour la suivante (0, 20, 40 ou
-    /// 100 %) et débloquent ses attaques ; à 100 % il tombe mort. Pendant tout le combat, l'eau électrifiée tue les joueurs
-    /// et PNJ qui la touchent. Batteries en orbite tirées sur le joueur, éclairs au sol ; à 20 % : gerbes d'acide de
-    /// batterie et arcs électriques ; à 40 % : il s'enflamme et fonce sans bien tourner, impulsions qui attirent le joueur,
-    /// éclairs plus fréquents. Pas de colère, on peut l'emmener hors du biome. Death : se téléporte. Seuils et valeurs
-    /// choisis : `docs/decisions.md`, lot du 30/11 (6). Butin par WikiLoot (infobox).
+    /// Wiki: Ionogen.txt — Hardmode boss of the Sulphurous Sea (elemental route). "Capacity" mechanic: the damage taken
+    /// during each 2 s window (1.33 s in Expert) sets its damage reduction for the next one (0, 20, 40 or
+    /// 100%) and unlocks its attacks; at 100% it drops dead. Throughout the fight, electrified water kills players
+    /// and NPCs who touch it. Orbiting batteries shot at the player, ground lightning; at 20%: sprays of battery
+    /// acid and electric arcs; at 40%: it catches fire and rushes without turning well, pulses that pull the player,
+    /// more frequent lightning. No enrage, it can be taken out of the biome. Death: teleports. Chosen thresholds and
+    /// values: `docs/decisions.md`, batch of 30/11 (6). Loot through WikiLoot (infobox).
     /// </summary>
     [AutoloadBossHead]
     public class Ionogen : ModNPC
     {
         public const string TamingKey = "Ionogen";
 
-        /// <summary>[choix] Seuils de la capacité : part de la vie maximale reçue dans une fenêtre.</summary>
+        /// <summary>[choix] Capacity thresholds: share of max life taken within one window.</summary>
         public const float Level1Share = 0.015f, Level2Share = 0.03f, Level3Share = 0.08f;
 
         private const int BatteryCount = 4;
 
-        // ai[0] : niveau (0 à 3) ; ai[1] : minuteur d'attaque ; ai[2] : minuteur de fenêtre ; ai[3] : ruée (images restantes)
+        // ai[0]: level (0 to 3); ai[1]: attack timer; ai[2]: window timer; ai[3]: dash (remaining frames)
         private ref float Level => ref NPC.ai[0];
         private ref float AttackTimer => ref NPC.ai[1];
         private ref float WindowTimer => ref NPC.ai[2];
@@ -103,12 +103,12 @@ namespace CalamityFandom.Content.NPCs.Ionogen
             teleportTimer = reader.ReadInt32();
         }
 
-        /// <summary>Réduction des dégâts du niveau en cours.</summary>
+        /// <summary>Damage reduction of the current level.</summary>
         public float CurrentDR => Level switch { 1f => 0.2f, 2f => 0.4f, >= 3f => 1f, _ => 0f };
 
         private float SpeedMult => (CalamityWorld.revenge ? 1.15f : 1f) * (CalamityWorld.death ? 1.1f : 1f);
 
-        /// <summary>Dégâts de projectile selon la difficulté (normal, Expert, Revengeance, Death), divisés comme le jeu les multiplie.</summary>
+        /// <summary>Projectile damage by difficulty (normal, Expert, Revengeance, Death), divided the way the game multiplies it.</summary>
         private static int ProjDamage(int normal, int expert, int rev, int death) => Dv.ProjDamage(normal, expert, rev, death);
 
         public override void AI()
@@ -135,7 +135,7 @@ namespace CalamityFandom.Content.NPCs.Ionogen
 
             if (Level >= 2f)
             {
-                // 40 % : enflammé, il fonce sur le joueur et tourne mal
+                // 40%: on fire, it rushes at the player and turns poorly
                 NPC.velocity = Vector2.Lerp(NPC.velocity, direction * 14f * SpeedMult, 0.025f);
                 if (Main.rand.NextBool(2))
                     Dust.NewDustDirect(NPC.position, NPC.width, NPC.height, DustID.Electric, -NPC.velocity.X * 0.3f, -NPC.velocity.Y * 0.3f, 100, default, 1.4f).noGravity = true;
@@ -145,12 +145,12 @@ namespace CalamityFandom.Content.NPCs.Ionogen
             else
                 NPC.velocity = Vector2.Lerp(NPC.velocity, direction * Math.Min(4f, distance / 120f) * SpeedMult, 0.05f);
 
-            // Batteries tirées une à une (une revient toutes les 2 s)
+            // Batteries shot one by one (one comes back every 2 s)
             if (AttackTimer % (Level >= 1f ? 70 : 100) == 0 && batteriesLeft > 0)
                 FireBattery(direction);
             if (AttackTimer % 120 == 0 && batteriesLeft < BatteryCount)
                 batteriesLeft++;
-            // Éclairs au sol, plus fréquents à 40 %
+            // Ground lightning, more frequent at 40%
             int strikeRate = Level >= 2f ? 45 : 120;
             if (AttackTimer % strikeRate == 0)
                 Strike(Target.Center.X + Main.rand.NextFloat(-500f, 500f));
@@ -161,7 +161,7 @@ namespace CalamityFandom.Content.NPCs.Ionogen
                 if (AttackTimer % 90 == 45)
                     RandomArcs();
             }
-            // Death : téléportation
+            // Death: teleportation
             if (CalamityWorld.death && ++teleportTimer >= 600)
             {
                 teleportTimer = 0;
@@ -174,7 +174,7 @@ namespace CalamityFandom.Content.NPCs.Ionogen
             NPC.rotation = NPC.velocity.X * 0.03f;
         }
 
-        /// <summary>Capacité : fin de fenêtre → nouveau niveau selon les dégâts reçus ; à 100 %, il tombe mort.</summary>
+        /// <summary>Capacity: end of window → new level based on the damage taken; at 100%, it drops dead.</summary>
         private void UpdateCapacitance()
         {
             NPC.Calamity().DR = CurrentDR >= 1f ? 0.999f : CurrentDR;
@@ -192,7 +192,7 @@ namespace CalamityFandom.Content.NPCs.Ionogen
             }
             if (Level >= 3f && Main.netMode != NetmodeID.MultiplayerClient)
             {
-                // « Eventually drops dead, ending the fight »
+                // "Eventually drops dead, ending the fight"
                 NPC.dontTakeDamage = false;
                 NPC.life = 0;
                 NPC.HitEffect();
@@ -204,7 +204,7 @@ namespace CalamityFandom.Content.NPCs.Ionogen
 
         public override void OnHitByProjectile(Projectile projectile, NPC.HitInfo hit, int damageDone) => damageInWindow += damageDone;
 
-        /// <summary>« Electrifies and instantly kills any players or NPCs in contact with water for the entire fight ».</summary>
+        /// <summary>"Electrifies and instantly kills any players or NPCs in contact with water for the entire fight".</summary>
         private void ElectrifyWater()
         {
             foreach (var player in Main.ActivePlayers)
@@ -239,18 +239,18 @@ namespace CalamityFandom.Content.NPCs.Ionogen
             SoundEngine.PlaySound(SoundID.Item28, from);
         }
 
-        /// <summary>Éclair qui frappe le sol : avertissement d'une seconde, puis la colonne.</summary>
+        /// <summary>Lightning that strikes the ground: one second warning, then the column.</summary>
         private void Strike(float x)
         {
             if (Main.netMode == NetmodeID.MultiplayerClient)
                 return;
-            // [choix] Mode normal (pas de valeur sur la page) : 200
+            // [choix] Normal mode (no value on the page): 200
             int damage = CalamityWorld.death ? 6666 : CalamityWorld.revenge ? 500 : Main.expertMode ? 300 : 200;
             Projectile.NewProjectile(NPC.GetSource_FromAI(), new Vector2(x, Target.Center.Y), Vector2.Zero, ModContent.ProjectileType<IonogenStrike>(),
                 ProjDamage(damage, damage, damage, damage), 0f, Main.myPlayer);
         }
 
-        /// <summary>Gerbe d'acide de batterie (comme une Toxic Minnow) : 12 gouttes dans toutes les directions.</summary>
+        /// <summary>Spray of battery acid (like a Toxic Minnow): 12 drops in all directions.</summary>
         private void AcidBurst()
         {
             SoundEngine.PlaySound(SoundID.Item111, NPC.Center);
@@ -261,7 +261,7 @@ namespace CalamityFandom.Content.NPCs.Ionogen
                     ModContent.ProjectileType<IonogenAcid>(), ProjDamage(42, 54, 78, 112), 0f, Main.myPlayer);
         }
 
-        /// <summary>Arcs électriques dans des directions au hasard.</summary>
+        /// <summary>Electric arcs in random directions.</summary>
         private void RandomArcs()
         {
             if (Main.netMode == NetmodeID.MultiplayerClient)
@@ -272,7 +272,7 @@ namespace CalamityFandom.Content.NPCs.Ionogen
                     ProjDamage(damage / 2, damage / 2, damage / 2, damage / 2), 0f, Main.myPlayer);
         }
 
-        /// <summary>Impulsion électromagnétique : attire le joueur pendant une demi-seconde.</summary>
+        /// <summary>Electromagnetic pulse: pulls the player for half a second.</summary>
         private void Pulse()
         {
             SoundEngine.PlaySound(SoundID.Item122, NPC.Center);
@@ -306,21 +306,21 @@ namespace CalamityFandom.Content.NPCs.Ionogen
         public override bool PreDraw(SpriteBatch spriteBatch, Vector2 screenPos, Color drawColor)
         {
             Texture2D tex = TextureAssets.Npc[Type].Value;
-            // Batteries en orbite
+            // Orbiting batteries
             Texture2D battery = ModContent.Request<Texture2D>("CalamityFandom/Content/NPCs/Ionogen/IonogenBattery").Value;
             for (int i = 0; i < batteriesLeft; i++)
             {
                 float angle = MathHelper.TwoPi * i / BatteryCount + Main.GlobalTimeWrappedHourly;
                 spriteBatch.Draw(battery, NPC.Center + angle.ToRotationVector2() * 90f - screenPos, null, Color.White, angle, battery.Size() / 2f, 1.2f, SpriteEffects.None, 0f);
             }
-            // Halo selon le niveau de capacité
+            // Halo based on the capacity level
             Color glow = Level switch { 1f => new Color(120, 200, 255), 2f => new Color(255, 160, 60), _ => Color.White };
             spriteBatch.Draw(tex, NPC.Center - screenPos, null, Color.Lerp(drawColor, glow, 0.6f), NPC.rotation, tex.Size() / 2f, NPC.scale, SpriteEffects.None, 0f);
             return false;
         }
     }
 
-    /// <summary>Ionogen est-il vaincu dans ce monde (sauvegardé).</summary>
+    /// <summary>Whether Ionogen has been defeated in this world (saved).</summary>
     public class IonogenSystem : ModSystem
     {
         public static bool Downed;
@@ -341,9 +341,9 @@ namespace CalamityFandom.Content.NPCs.Ionogen
     }
 
     /// <summary>
-    /// Invocation (page : « fishing in the Sulphurous Sea without any bait, during a Thunderstorm, after the Angler has been
-    /// fed to the Trasher »). [choix] Le jeu ne permet pas de pêcher sans appât : une prise sur dix dans la Sulphurous Sea
-    /// pendant un orage en Hardmode fait sortir Ionogen ; la condition du Trasher n'est pas faite.
+    /// Summoning (page: "fishing in the Sulphurous Sea without any bait, during a Thunderstorm, after the Angler has been
+    /// fed to the Trasher"). [choix] The game does not allow fishing without bait: one catch in ten in the Sulphurous Sea
+    /// during a thunderstorm in Hardmode brings out Ionogen; the Trasher condition is not done.
     /// </summary>
     public class IonogenFishing : ModPlayer
     {
@@ -357,7 +357,7 @@ namespace CalamityFandom.Content.NPCs.Ionogen
         }
     }
 
-    /// <summary>Batterie tirée par Ionogen : file tout droit, Electrified 3 s.</summary>
+    /// <summary>Battery shot by Ionogen: flies straight, Electrified 3 s.</summary>
     public class IonogenBattery : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/NPCs/Ionogen/IonogenBattery";
@@ -381,7 +381,7 @@ namespace CalamityFandom.Content.NPCs.Ionogen
         public override void OnHitPlayer(Player target, Player.HurtInfo info) => target.AddBuff(BuffID.Electrified, 180);
     }
 
-    /// <summary>Goutte d'acide de batterie : retombe, Irradiated 3 s ([choix] l'acide de la Sulphurous Sea).</summary>
+    /// <summary>Battery acid drop: falls back, Irradiated 3 s ([choix] the Sulphurous Sea's acid).</summary>
     public class IonogenAcid : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -403,7 +403,7 @@ namespace CalamityFandom.Content.NPCs.Ionogen
         public override void OnHitPlayer(Player target, Player.HurtInfo info) => target.AddBuff(ModContent.BuffType<Irradiated>(), 180);
     }
 
-    /// <summary>Arc électrique : file loin en zigzag, traverse les blocs.</summary>
+    /// <summary>Electric arc: flies far in a zigzag, goes through blocks.</summary>
     public class IonogenArc : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -428,8 +428,8 @@ namespace CalamityFandom.Content.NPCs.Ionogen
     }
 
     /// <summary>
-    /// Éclair d'Ionogen : ligne d'avertissement pendant 1 s à l'abscisse visée, puis colonne de foudre de 30 blocs jusqu'au
-    /// sol (0,25 s).
+    /// Ionogen lightning: warning line for 1 s at the targeted x position, then a 30-block lightning column down to the
+    /// ground (0.25 s).
     /// </summary>
     public class IonogenStrike : ModProjectile
     {
@@ -456,7 +456,7 @@ namespace CalamityFandom.Content.NPCs.Ionogen
             if (Projectile.localAI[0] == 0f)
             {
                 Projectile.localAI[0] = 1f;
-                // Le bas de la colonne sur le premier bloc sous la cible
+                // The bottom of the column on the first block below the target
                 int x = (int)(Projectile.Center.X / 16f), y = (int)(Projectile.Center.Y / 16f);
                 for (int k = 0; k < 60 && !WorldGen.SolidTile(x, y); k++)
                     y++;

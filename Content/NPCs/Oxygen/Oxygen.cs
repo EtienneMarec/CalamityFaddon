@@ -21,13 +21,13 @@ using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 namespace CalamityFandom.Content.NPCs.Oxygen
 {
     /// <summary>
-    /// Wiki: Oxygen.txt — boss Hardmode de l'Espace (route élémentaire), cinq phases comme Cryogen (par tranche de 20 % de
-    /// vie) : 1) satellites qui foncent un par un sur le joueur (invulnérables), vents froids (Chilled), blocs de glace qui
-    /// tombent ; 2) + deux Diviner Valkyries (parfois une Aether Valkyrie, des Sunskaters) ; 3) illusions qui absorbent les
-    /// projectiles, déplacement par téléportations comme le Brain of Cthulhu ; 4) reprend tout avec un vent qui couvre le
-    /// son ; 5) « Blows you » : un souffle qui repousse. Hors de l'Espace : furieux. Expert : Frostburn ; Revengeance : le
-    /// joueur étouffe loin de lui ; Death : se téléporte. Invocation : un Lab Seeking Mechanism utilisé dans l'Espace un jour
-    /// de vent. Choix : `docs/decisions.md`, lot du 30/11 (9).
+    /// Wiki: Oxygen.txt — Hardmode boss of Space (elemental route), five phases like Cryogen (one per 20% of
+    /// life): 1) satellites that rush one by one at the player (invulnerable), cold winds (Chilled), falling ice
+    /// blocks; 2) + two Diviner Valkyries (sometimes an Aether Valkyrie, Sunskaters); 3) illusions that absorb
+    /// projectiles, moves by teleporting like the Brain of Cthulhu; 4) repeats everything with a wind that covers the
+    /// sound; 5) "Blows you": a gust that pushes back. Outside Space: enraged. Expert: Frostburn; Revengeance: the
+    /// player suffocates far from it; Death: teleports. Summoning: a Lab Seeking Mechanism used in Space on a windy
+    /// day. Choices: `docs/decisions.md`, batch of 30/11 (9).
     /// </summary>
     [AutoloadBossHead]
     public class Oxygen : ModNPC
@@ -35,7 +35,7 @@ namespace CalamityFandom.Content.NPCs.Oxygen
         public const string TamingKey = "Oxygen";
         private const int Satellites = 4;
 
-        // ai[0] : phase (1 à 5) ; ai[1] : minuteur ; ai[2] : satellite en vol (-1 : aucun) ; ai[3] : téléportation
+        // ai[0]: phase (1 to 5); ai[1]: timer; ai[2]: satellite in flight (-1: none); ai[3]: teleportation
         private ref float Phase => ref NPC.ai[0];
         private ref float Timer => ref NPC.ai[1];
         private ref float FlyingSatellite => ref NPC.ai[2];
@@ -125,7 +125,7 @@ namespace CalamityFandom.Content.NPCs.Oxygen
                 SoundEngine.PlaySound(SoundID.Item120, NPC.Center);
             }
             Timer++;
-            // Phase 4 : reprend les attaques des phases 1 à 3 tour à tour
+            // Phase 4: cycles through the attacks of phases 1 to 3
             int pattern = Phase == 4f ? (int)(Timer / 600 % 3) + 1 : (int)Math.Min(Phase, 3f);
             if (Phase == 5f)
                 pattern = 1;
@@ -157,7 +157,7 @@ namespace CalamityFandom.Content.NPCs.Oxygen
             NPC.velocity = Vector2.Lerp(NPC.velocity, (target - NPC.Center) * 0.02f * Speed, 0.08f);
         }
 
-        /// <summary>Phase 3 : se téléporte autour du joueur et crée des illusions (IllusionOxygen) qui absorbent les projectiles.</summary>
+        /// <summary>Phase 3: teleports around the player and creates illusions (IllusionOxygen) that absorb projectiles.</summary>
         private void IllusionMovement()
         {
             NPC.velocity *= 0.9f;
@@ -183,7 +183,7 @@ namespace CalamityFandom.Content.NPCs.Oxygen
             NPC.netUpdate = true;
         }
 
-        /// <summary>Satellites : un à la fois fonce sur le joueur puis revient (dessiné, invulnérable : projectile qui blesse).</summary>
+        /// <summary>Satellites: one at a time rushes at the player then comes back (drawn, invulnerable: projectile that hurts).</summary>
         private void Satellite()
         {
             if (Main.netMode == NetmodeID.MultiplayerClient)
@@ -196,7 +196,7 @@ namespace CalamityFandom.Content.NPCs.Oxygen
                 ModContent.ProjectileType<OxygenSatellite>(), Dv.ProjDamage(100, 120, 140, 160), 0f, Main.myPlayer, NPC.whoAmI);
         }
 
-        /// <summary>Vent froid : une ligne de brume qui traverse l'écran vers le joueur (Chilled 20 s).</summary>
+        /// <summary>Cold wind: a line of mist that crosses the screen toward the player (Chilled 20 s).</summary>
         private void ColdWind()
         {
             if (Main.netMode == NetmodeID.MultiplayerClient)
@@ -210,7 +210,7 @@ namespace CalamityFandom.Content.NPCs.Oxygen
             }
         }
 
-        /// <summary>Blocs de glace (« Junk ») qui tombent sur le joueur.</summary>
+        /// <summary>Ice blocks ("Junk") that fall on the player.</summary>
         private void DropIce()
         {
             if (Main.netMode == NetmodeID.MultiplayerClient)
@@ -223,7 +223,7 @@ namespace CalamityFandom.Content.NPCs.Oxygen
             }
         }
 
-        /// <summary>Phase 2 : deux Diviner Valkyries ; [choix] une chance sur trois pour une Aether Valkyrie et deux Sunskaters.</summary>
+        /// <summary>Phase 2: two Diviner Valkyries; [choix] one chance in three for an Aether Valkyrie and two Sunskaters.</summary>
         private void SummonValkyries()
         {
             valkyriesSummoned = true;
@@ -243,7 +243,7 @@ namespace CalamityFandom.Content.NPCs.Oxygen
                 NPC.NewNPC(NPC.GetSource_FromAI(), (int)NPC.Center.X + Main.rand.Next(-300, 300), (int)NPC.Center.Y, ModContent.NPCType<CalamityMod.NPCs.NormalNPCs.Sunskater>());
         }
 
-        /// <summary>Phase 5 : « Blows you » — un souffle qui repousse le joueur.</summary>
+        /// <summary>Phase 5: "Blows you" — a gust that pushes the player back.</summary>
         private void Blow()
         {
             foreach (var player in Main.ActivePlayers)
@@ -256,7 +256,7 @@ namespace CalamityFandom.Content.NPCs.Oxygen
             }
         }
 
-        /// <summary>Revengeance : le joueur étouffe à plus de 60 blocs ([choix]) d'Oxygen.</summary>
+        /// <summary>Revengeance: the player suffocates beyond 60 blocks ([choix]) from Oxygen.</summary>
         private void Suffocate()
         {
             foreach (var player in Main.ActivePlayers)
@@ -298,7 +298,7 @@ namespace CalamityFandom.Content.NPCs.Oxygen
         public override bool PreDraw(SpriteBatch spriteBatch, Vector2 screenPos, Color drawColor)
         {
             Texture2D tex = TextureAssets.Npc[Type].Value;
-            // Satellites en orbite (Probe vanilla)
+            // Orbiting satellites (vanilla Probe)
             Main.instance.LoadNPC(NPCID.Probe);
             Texture2D probe = TextureAssets.Npc[NPCID.Probe].Value;
             for (int i = 0; i < Satellites; i++)
@@ -331,8 +331,8 @@ namespace CalamityFandom.Content.NPCs.Oxygen
     }
 
     /// <summary>
-    /// Invocation : un Lab Seeking Mechanism (n'importe lequel) utilisé dans l'Espace un jour de vent (vent d'au moins 40 % ;
-    /// [choix] la jauge de vent du jeu) ; Hardmode.
+    /// Summoning: a Lab Seeking Mechanism (any of them) used in Space on a windy day (wind of at least 40%;
+    /// [choix] the game's wind gauge); Hardmode.
     /// </summary>
     public class OxygenSummon : GlobalItem
     {
@@ -353,7 +353,7 @@ namespace CalamityFandom.Content.NPCs.Oxygen
         }
     }
 
-    /// <summary>Satellite d'Oxygen : fonce sur le joueur puis revient au boss ; invulnérable.</summary>
+    /// <summary>Oxygen satellite: rushes at the player then comes back to the boss; invulnerable.</summary>
     public class OxygenSatellite : ModProjectile
     {
         public override string Texture => "Terraria/Images/NPC_" + NPCID.Probe;
@@ -390,7 +390,7 @@ namespace CalamityFandom.Content.NPCs.Oxygen
         }
     }
 
-    /// <summary>Vent froid : brume qui traverse l'écran, Chilled 20 s.</summary>
+    /// <summary>Cold wind: mist that crosses the screen, Chilled 20 s.</summary>
     public class OxygenWind : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -418,7 +418,7 @@ namespace CalamityFandom.Content.NPCs.Oxygen
         }
     }
 
-    /// <summary>Bloc de glace qui tombe (« Junk »).</summary>
+    /// <summary>Falling ice block ("Junk").</summary>
     public class OxygenJunk : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.IceBlock;
@@ -445,7 +445,7 @@ namespace CalamityFandom.Content.NPCs.Oxygen
         }
     }
 
-    /// <summary>Illusion d'Oxygen (phase 3) : copie immobile qui absorbe les projectiles du joueur, sans dégâts ; 2,5 s.</summary>
+    /// <summary>Oxygen illusion (phase 3): motionless copy that absorbs the player's projectiles, without damage; 2.5 s.</summary>
     public class OxygenIllusion : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/NPCs/Oxygen/Oxygen";

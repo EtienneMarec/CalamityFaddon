@@ -19,18 +19,18 @@ using Terraria.ModLoader;
 using Terraria.ModLoader.IO;
 using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 
-// Goozma (04/12) : boss de la page, en trois versions (Pre-Hardmode, Godseeker Mode, Unfulfilled). Lot 1 : apparition,
-// versions, vassaux et phase 1. Choix : docs/decisions.md, « Goozma ».
+// Goozma (04/12): boss from the page, in three versions (Pre-Hardmode, Godseeker Mode, Unfulfilled). Batch 1: spawn,
+// versions, vassals and phase 1. Choices: docs/decisions.md, "Goozma".
 
 namespace CalamityFandom.Content.NPCs.Goozma
 {
     /// <summary>
-    /// Wiki: Goozma.txt — appelé en jetant 10 Overloaded Sludge sur King Slime pendant une Slime Rain lancée par un Tar
-    /// Gar (sinon : version Unfulfilled, sans butin). Pre-Hardmode avant la Moon Lord, Godseeker Mode après. Phase 1 :
-    /// invulnérable tant que vivent ses quatre vassaux, qui attaquent chacun leur tour dans un ordre au hasard ; lui reste
-    /// au-dessus du joueur, lâche des mines de slime (explosion de 20 cases après 3 s) et crache des Goozma Blobs des deux
-    /// côtés du joueur, plus vite à chaque vassal tué (1 tous les 5 ticks une fois les quatre morts).
-    /// Taming [choix, à valider] : lui faire absorber 100 Gel jetées sur lui.
+    /// Wiki: Goozma.txt — called by throwing 10 Overloaded Sludge at King Slime during a Slime Rain started by a Tar
+    /// Gar (otherwise: Unfulfilled version, no loot). Pre-Hardmode before the Moon Lord, Godseeker Mode after. Phase 1:
+    /// invulnerable as long as its four vassals live, which attack in turn in a random order; it stays
+    /// above the player, drops slime mines (20-tile explosion after 3 s) and spits Goozma Blobs on both
+    /// sides of the player, faster with each vassal killed (1 every 5 ticks once all four are dead).
+    /// Taming [choix, to be validated]: make it absorb 100 Gel thrown at it.
     /// </summary>
     [AutoloadBossHead]
     public class GoozmaBoss : ModNPC
@@ -39,7 +39,7 @@ namespace CalamityFandom.Content.NPCs.Goozma
         public const int TamingGel = 100;
         public const int FlagUnfulfilled = 1, FlagGodseeker = 2;
 
-        /// <summary>ai[0] : emplacement du vassal qui attaque (-1 : aucun) ; ai[1] : temps du tour ; ai[3] : drapeaux de version.</summary>
+        /// <summary>ai[0]: slot of the attacking vassal (-1: none); ai[1]: turn time; ai[3]: version flags.</summary>
         public int Attacker => (int)NPC.ai[0];
         private ref float TurnTimer => ref NPC.ai[1];
         public int Flags => (int)NPC.ai[3];
@@ -48,7 +48,7 @@ namespace CalamityFandom.Content.NPCs.Goozma
 
         private bool initialized;
         private int mineTimer, blobTimer, blobSide = 1, lastSlot = -1, age;
-        // Phases 2 et 3 (GoozmaPhases.cs) : phase, attaque en cours (-1 : aucune), temps, étape du script de la phase 3
+        // Phases 2 and 3 (GoozmaPhases.cs): phase, current attack (-1: none), time, step of the phase 3 script
         private int phase = 1, attack = -1, lastAttack = -1, attackTimer, step, stepTimer;
         private Vector2 dashVelocity;
         public int Phase => phase;
@@ -57,19 +57,19 @@ namespace CalamityFandom.Content.NPCs.Goozma
 
         public static float DrawScale(int flags) => (flags & FlagGodseeker) != 0 ? 1.3f : 0.5f;
 
-        /// <summary>Défense : 100 (page) ; [choix, à valider] 10 en Calamity++ pour la version Pre-Hardmode.</summary>
+        /// <summary>Defense: 100 (page); [choix, to be validated] 10 in Calamity++ for the Pre-Hardmode version.</summary>
         public static int Defense(int flags) => (flags & FlagGodseeker) == 0 && !FandomMode.IsFull ? 10 : 100;
 
-        /// <summary>Couleur des tirs : vert (Pre-Hardmode), arc-en-ciel (Godseeker), gris (Unfulfilled).</summary>
+        /// <summary>Shot color: green (Pre-Hardmode), rainbow (Godseeker), gray (Unfulfilled).</summary>
         public static Color Tint(int flags) => (flags & FlagUnfulfilled) != 0 ? new Color(160, 160, 170)
             : (flags & FlagGodseeker) != 0 ? Main.hslToRgb(Main.GlobalTimeWrappedHourly * 0.4f % 1f, 1f, 0.6f) : new Color(90, 255, 100);
 
-        /// <summary>Dégâts des tirs de Goozma : {{dv|10|20}} Pre-Hardmode, {{dv|300|600}} Godseeker.</summary>
+        /// <summary>Goozma's shot damage: {{dv|10|20}} Pre-Hardmode, {{dv|300|600}} Godseeker.</summary>
         public int ShotDamage => (int)((Godseeker ? Dv.ProjDamage(300, 600, 600, 600) : Dv.ProjDamage(10, 20, 20, 20)) * Bonus(Flags));
 
         /// <summary>
-        /// « the stat buffs after defeating a boss make it significantly harder » : [choix] +10 % de vie et de dégâts par
-        /// boss vaincu, pour la version Pre-Hardmode (Goozma, vassaux et invocations).
+        /// "the stat buffs after defeating a boss make it significantly harder": [choix] +10% life and damage per
+        /// defeated boss, for the Pre-Hardmode version (Goozma, vassals and summons).
         /// </summary>
         public static float Bonus(int flags) => (flags & FlagGodseeker) != 0 ? 1f : 1f + 0.1f * DownedBosses();
 
@@ -139,7 +139,7 @@ namespace CalamityFandom.Content.NPCs.Goozma
             dashVelocity = reader.ReadVector2();
         }
 
-        /// <summary>Vie et taille selon la version (ai[3] n'est connu qu'après SetDefaults) ; même calcul partout.</summary>
+        /// <summary>Life and size based on the version (ai[3] is only known after SetDefaults); same calculation everywhere.</summary>
         private void Init()
         {
             initialized = true;
@@ -159,7 +159,7 @@ namespace CalamityFandom.Content.NPCs.Goozma
 
         public static bool IsVassal(NPC n) => Array.IndexOf(VassalTypes, n.type) >= 0;
 
-        /// <summary>Vassaux encore vivants liés à ce Goozma (bit = emplacement).</summary>
+        /// <summary>Vassals still alive linked to this Goozma (bit = slot).</summary>
         public int AliveVassals(out int mask)
         {
             mask = 0;
@@ -173,7 +173,7 @@ namespace CalamityFandom.Content.NPCs.Goozma
             return count;
         }
 
-        /// <summary>Le vassal a fini son attaque : Goozma choisira le suivant.</summary>
+        /// <summary>The vassal has finished its attack: Goozma will choose the next one.</summary>
         public void EndTurn()
         {
             NPC.ai[0] = -1f;
@@ -203,7 +203,7 @@ namespace CalamityFandom.Content.NPCs.Goozma
             int alive = AliveVassals(out int mask);
             NPC.dontTakeDamage = alive > 0 || age < 30;
 
-            // « Triggers at 50% HP remaining » (une fois les vassaux morts) ; phase 3 à 25 %
+            // "Triggers at 50% HP remaining" (once the vassals are dead); phase 3 at 25%
             if (Server)
                 CheckPhase(alive);
             if (phase >= 2)
@@ -224,11 +224,11 @@ namespace CalamityFandom.Content.NPCs.Goozma
             if (!Server)
                 return;
 
-            // Taming : la Gel jetée sur lui est absorbée
+            // Taming: the Gel thrown at it is absorbed
             if (age % 10 == 0)
                 AbsorbGel();
 
-            // Tours des vassaux, dans un ordre au hasard
+            // Vassal turns, in a random order
             if (Attacker < 0)
             {
                 if (alive > 0 && ++TurnTimer >= 50)
@@ -246,7 +246,7 @@ namespace CalamityFandom.Content.NPCs.Goozma
             else if (++TurnTimer > 1200 || (mask & 1 << Attacker) == 0)
                 EndTurn();
 
-            // Mines de slime vers le bas
+            // Slime mines downward
             if (++mineTimer >= (alive > 0 ? 240 : 180))
             {
                 mineTimer = 0;
@@ -255,7 +255,7 @@ namespace CalamityFandom.Content.NPCs.Goozma
                 SoundEngine.PlaySound(SoundID.Item155, NPC.Center);
             }
 
-            // Goozma Blobs des deux côtés du joueur : « as if N slimes have already been killed » selon la difficulté
+            // Goozma Blobs on both sides of the player: "as if N slimes have already been killed" based on the difficulty
             int interval = 5;
             if (alive > 0)
             {
@@ -276,7 +276,7 @@ namespace CalamityFandom.Content.NPCs.Goozma
             }
         }
 
-        /// <summary>Au-dessus du joueur.</summary>
+        /// <summary>Above the player.</summary>
         private void Hover(Player p)
         {
             Vector2 want = p.Center + new Vector2(0f, Godseeker ? -420f : -300f);
@@ -297,7 +297,7 @@ namespace CalamityFandom.Content.NPCs.Goozma
             }
             else if (phase == 2 && NPC.life <= NPC.lifeMax / 4)
             {
-                // « remains stationary and summons an evenly spaced out ring of Goozma Neurons attatched to itself »
+                // "remains stationary and summons an evenly spaced out ring of Goozma Neurons attatched to itself"
                 phase = 3;
                 step = stepTimer = 0;
                 attack = -1;
@@ -314,7 +314,7 @@ namespace CalamityFandom.Content.NPCs.Goozma
             NPC.NewNPC(NPC.GetSource_FromAI(), (int)at.X, (int)at.Y, ModContent.NPCType<GoozmaNeuron>(), NPC.whoAmI + 1, NPC.whoAmI, ring ? 1f : 0f, angle);
         }
 
-        /// <summary>Neurones de l'anneau encore vivants : Goozma reste invulnérable.</summary>
+        /// <summary>Ring neurons still alive: Goozma stays invulnerable.</summary>
         public int RingNeurons()
         {
             int type = ModContent.NPCType<GoozmaNeuron>(), count = 0;
@@ -348,8 +348,8 @@ namespace CalamityFandom.Content.NPCs.Goozma
         }
 
         /// <summary>
-        /// Phase 2 : lasers signalés dans des directions au hasard, 5 Homing Blobs à la suite, Servants of Goozma, ruées qui
-        /// sèment des mines et finissent en éclats chromatiques (comme Cryogen). Une attaque au hasard à la fois.
+        /// Phase 2: telegraphed lasers in random directions, 5 Homing Blobs in a row, Servants of Goozma, dashes that
+        /// sow mines and end in chromatic shards (like Cryogen). One random attack at a time.
         /// </summary>
         private void PhaseTwo(Player p)
         {
@@ -406,7 +406,7 @@ namespace CalamityFandom.Content.NPCs.Goozma
                     }
                     if (t < 30)
                     {
-                        // Il ralentit et tremble avant de foncer
+                        // It slows down and shakes before rushing
                         NPC.velocity *= 0.85f;
                         NPC.position += Main.rand.NextVector2Circular(2f, 2f);
                         if (Server && t == 29)
@@ -433,9 +433,9 @@ namespace CalamityFandom.Content.NPCs.Goozma
         }
 
         /// <summary>
-        /// Phase 3 (immobile) : anneau de 12 Neurons à détruire, puis en boucle : salves de blobs en éventail avec des Servants
-        /// qui éclatent en Entropic Shards et des lasers ; rayon de la mort (Servants à éclats chromatiques et mines) ; lasers
-        /// plus rapides ; rayon de la mort avec des Neurons.
+        /// Phase 3 (motionless): ring of 12 Neurons to destroy, then in a loop: fan volleys of blobs with Servants
+        /// that burst into Entropic Shards and lasers; death ray (Servants with chromatic shards and mines); faster
+        /// lasers; death ray with Neurons.
         /// </summary>
         private void PhaseThree(Player p)
         {
@@ -468,7 +468,7 @@ namespace CalamityFandom.Content.NPCs.Goozma
                     if (stepTimer == 1)
                     {
                         float dir = Main.rand.NextBool() ? 1f : -1f;
-                        // « It can start moving in the opposite direction halfway through » : une fois sur deux
+                        // "It can start moving in the opposite direction halfway through": one time in two
                         if (Main.rand.NextBool())
                             dir *= 2f;
                         Projectile.NewProjectile(NPC.GetSource_FromAI(), NPC.Center, Vector2.Zero, ModContent.ProjectileType<GoozmaDeathray>(),
@@ -497,7 +497,7 @@ namespace CalamityFandom.Content.NPCs.Goozma
             }
         }
 
-        /// <summary>Expert : comme si un vassal était déjà mort ; Revengeance : deux ; Death : trois.</summary>
+        /// <summary>Expert: as if one vassal were already dead; Revengeance: two; Death: three.</summary>
         public static int Difficulty => CalamityMod.World.CalamityWorld.death ? 3 : CalamityMod.World.CalamityWorld.revenge ? 2 : Main.expertMode ? 1 : 0;
 
         private void SpawnVassals()
@@ -531,7 +531,7 @@ namespace CalamityFandom.Content.NPCs.Goozma
             }
         }
 
-        // « If either conditions for spawning are unfulfilled ... will drop no loot upon their defeat »
+        // "If either conditions for spawning are unfulfilled ... will drop no loot upon their defeat"
         public override bool PreKill() => !Unfulfilled;
 
         public override void OnKill()
@@ -556,14 +556,14 @@ namespace CalamityFandom.Content.NPCs.Goozma
     }
 
     /// <summary>
-    /// Vassal de Goozma : attend près de lui puis attaque quand c'est son tour (ai[0] : Goozma, ai[1] : temps, ai[2] :
-    /// sous-état, ai[3] : 1 pendant son tour). Vie et défense de la page ; [choix] dégâts de la page en Godseeker Mode et
-    /// au dixième en Pre-Hardmode (la page ne donne qu'une valeur).
+    /// Goozma vassal: waits near it then attacks when it is its turn (ai[0]: Goozma, ai[1]: time, ai[2]:
+    /// sub-state, ai[3]: 1 during its turn). Life and defense from the page; [choix] page damage in Godseeker Mode and
+    /// a tenth of it in Pre-Hardmode (the page gives only one value).
     /// </summary>
     public abstract class GoozmaVassal : ModNPC
     {
         public abstract int Slot { get; }
-        /// <summary>Dégâts de contact Godseeker en mode normal (page) ; 0 : aucun.</summary>
+        /// <summary>Godseeker contact damage in normal mode (page); 0: none.</summary>
         protected abstract int Contact { get; }
 
         protected ref float Timer => ref NPC.ai[1];
@@ -619,7 +619,7 @@ namespace CalamityFandom.Content.NPCs.Goozma
             }
         }
 
-        /// <summary>Dégâts d'un tir : valeur de la page en Godseeker Mode, au dixième en Pre-Hardmode.</summary>
+        /// <summary>Damage of a shot: page value in Godseeker Mode, a tenth of it in Pre-Hardmode.</summary>
         protected int Shot(int godseekerNormal)
         {
             int n = Godseeker ? godseekerNormal : Math.Max(1, godseekerNormal / 10);
@@ -637,7 +637,7 @@ namespace CalamityFandom.Content.NPCs.Goozma
             NPC.lifeMax = (int)((Godseeker ? Dv.Dv(5000000, 7500000, 10000000, 10000000) : Dv.Dv(4000, 6000, 8000, 8000)) * GoozmaBoss.Bonus(Flags));
             NPC.life = NPC.lifeMax;
             NPC.defense = NPC.defDefense = GoozmaBoss.Defense(Flags);
-            // DR 50 % (page) ; [choix, à valider] 10 % en Calamity++ pour la version Pre-Hardmode
+            // 50% DR (page); [choix, to be validated] 10% in Calamity++ for the Pre-Hardmode version
             NPC.Calamity().DR = !Godseeker && !FandomMode.IsFull ? 0.1f : 0.5f;
             int contact = Godseeker ? Contact : Contact / 10;
             NPC.damage = NPC.defDamage = (int)(Dv.Dv(contact, contact * 2, contact * 2, contact * 2) * GoozmaBoss.Bonus(Flags));
@@ -704,7 +704,7 @@ namespace CalamityFandom.Content.NPCs.Goozma
                 boss.EndTurn();
         }
 
-        /// <summary>En attendant son tour : autour de Goozma.</summary>
+        /// <summary>While waiting for its turn: around Goozma.</summary>
         protected void Idle(NPC g)
         {
             float dist = Godseeker ? 380f : 150f;
@@ -730,7 +730,7 @@ namespace CalamityFandom.Content.NPCs.Goozma
         }
     }
 
-    /// <summary>Ebonmuck Vassal (Corruption) : se tient loin à l'horizontale et tire des boulettes rapides, renvoyables d'un coup d'arme.</summary>
+    /// <summary>Ebonmuck Vassal (Corruption): stays far away horizontally and shoots fast pellets, which a weapon swing can send back.</summary>
     [AutoloadBossHead]
     public class EbonmuckVassal : GoozmaVassal
     {
@@ -741,7 +741,7 @@ namespace CalamityFandom.Content.NPCs.Goozma
 
         protected override void Attack(GoozmaBoss boss, Player p)
         {
-            // Distance : réduite en Expert et en Revengeance, très augmentée en Death (page)
+            // Distance: reduced in Expert and Revengeance, greatly increased in Death (page)
             float dist = Death ? 900f : Revenge ? 450f : Expert ? 520f : 600f;
             MoveTo(p.Center + new Vector2(Sub * dist, -60f), 22f, 8f);
             int rate = Expert ? 20 : 24;
@@ -756,7 +756,7 @@ namespace CalamityFandom.Content.NPCs.Goozma
         }
     }
 
-    /// <summary>Divingoop Vassal (Hallow) : tourne autour du joueur en semant des boules de lumière reliées par des éclairs.</summary>
+    /// <summary>Divingoop Vassal (Hallow): circles the player sowing balls of light linked by lightning.</summary>
     [AutoloadBossHead]
     public class DivingoopVassal : GoozmaVassal
     {
@@ -768,7 +768,7 @@ namespace CalamityFandom.Content.NPCs.Goozma
         public override void AI()
         {
             base.AI();
-            // Death : « instantly explodes into lightning and dies »
+            // Death: "instantly explodes into lightning and dies"
             if (Death && Server && ++life == 40 && NPC.active)
             {
                 for (int i = 0; i < 16; i++)
@@ -812,8 +812,8 @@ namespace CalamityFandom.Content.NPCs.Goozma
     }
 
     /// <summary>
-    /// Crimglop Vassal (Crimson) : saute au-dessus du joueur et retombe en l'enfermant, puis trois coups au sol qui font
-    /// tomber des Crimulan Blight Slimes signalées. Death : se téléporte au sol au lieu de tomber.
+    /// Crimglop Vassal (Crimson): jumps above the player and falls back trapping them, then three ground pounds that make
+    /// telegraphed Crimulan Blight Slimes fall. Death: teleports to the ground instead of falling.
     /// </summary>
     [AutoloadBossHead]
     public class CrimglopVassal : GoozmaVassal
@@ -842,7 +842,7 @@ namespace CalamityFandom.Content.NPCs.Goozma
                     {
                         if (Death)
                         {
-                            // Directement au sol sous le joueur
+                            // Directly on the ground under the player
                             NPC.Bottom = Ground(p);
                             NPC.velocity = Vector2.Zero;
                             Land(p, false);
@@ -856,7 +856,7 @@ namespace CalamityFandom.Content.NPCs.Goozma
                     break;
                 case Fall:
                     NPC.velocity = new Vector2(0f, Revenge ? 17f : Expert ? 15.5f : 14f);
-                    // « trapping the player inside it » : chaque client tient son joueur dedans
+                    // "trapping the player inside it": each client keeps its player inside
                     Player me = Main.LocalPlayer;
                     if (Main.netMode != NetmodeID.Server && !me.dead && me.Hitbox.Intersects(NPC.Hitbox))
                     {
@@ -906,7 +906,7 @@ namespace CalamityFandom.Content.NPCs.Goozma
             return p.Bottom;
         }
 
-        /// <summary>Atterrissage ; un coup au sol (pound) fait tomber 3 Crimulan Blight Slimes signalées.</summary>
+        /// <summary>Landing; a ground pound makes 3 telegraphed Crimulan Blight Slimes fall.</summary>
         private void Land(Player p, bool pound)
         {
             SoundEngine.PlaySound(SoundID.Item62, NPC.Center);
@@ -927,8 +927,8 @@ namespace CalamityFandom.Content.NPCs.Goozma
     }
 
     /// <summary>
-    /// Asgeliath Vassal (Astral) : flotte sur place en crachant étoiles et météores au hasard ; après 5 s, sous 75 % de
-    /// vie, un trou noir qui suit le joueur 5 s (Death : un second vers l'arrière).
+    /// Asgeliath Vassal (Astral): floats in place spitting stars and meteors at random; after 5 s, below 75%
+    /// life, a black hole that follows the player for 5 s (Death: a second one backward).
     /// </summary>
     [AutoloadBossHead]
     public class AsgeliathVassal : GoozmaVassal
@@ -951,7 +951,7 @@ namespace CalamityFandom.Content.NPCs.Goozma
                 NPC.velocity *= 0.9f;
             if (Timer < 300)
             {
-                // Expert : une étoile de plus par salve ; Revengeance : trois de plus
+                // Expert: one more star per volley; Revengeance: three more
                 int stars = 3 + (Revenge ? 3 : Expert ? 1 : 0);
                 if (Server && Timer > 30 && Timer % 18 == 0)
                 {
@@ -985,7 +985,7 @@ namespace CalamityFandom.Content.NPCs.Goozma
         }
     }
 
-    /// <summary>Projectile de Goozma dessiné comme une boule (cercle de Calamity teinté).</summary>
+    /// <summary>Goozma projectile drawn as a ball (tinted Calamity circle).</summary>
     public abstract class GoozmaOrb : ModProjectile
     {
         public override string Texture => "CalamityMod/ExtraTextures/BasicCircle";
@@ -1000,8 +1000,8 @@ namespace CalamityFandom.Content.NPCs.Goozma
     }
 
     /// <summary>
-    /// Mine de slime : descend, s'arrête, explose au bout de 3 s sur 20 cases (cercle d'avertissement). ai[1] = 1 : Goozma
-    /// Mine des phases 2 et 3 ([choix] 6 cases, 1,5 s).
+    /// Slime mine: goes down, stops, explodes after 3 s over 20 tiles (warning circle). ai[1] = 1: phase 2 and 3 Goozma
+    /// Mine ([choix] 6 tiles, 1.5 s).
     /// </summary>
     public class GoozmaSlimeMine : GoozmaOrb
     {
@@ -1032,7 +1032,7 @@ namespace CalamityFandom.Content.NPCs.Goozma
             }
         }
 
-        // Inoffensive jusqu'à l'explosion, qui touche tout le cercle
+        // Harmless until the explosion, which hits the whole circle
         public override bool? Colliding(Rectangle projHitbox, Rectangle targetHitbox)
         {
             if (Projectile.timeLeft > 3)
@@ -1054,7 +1054,7 @@ namespace CalamityFandom.Content.NPCs.Goozma
         }
     }
 
-    /// <summary>Goozma Blob : boulette lancée en cloche d'un côté ou de l'autre du joueur.</summary>
+    /// <summary>Goozma Blob: pellet lobbed in an arc on one side or the other of the player.</summary>
     public class GoozmaBlob : GoozmaOrb
     {
         public const float Gravity = 0.18f;
@@ -1081,7 +1081,7 @@ namespace CalamityFandom.Content.NPCs.Goozma
         }
     }
 
-    /// <summary>Boulette de l'Ebonmuck Vassal : un coup d'arme (ou un projectile du joueur) la renvoie vers le vassal.</summary>
+    /// <summary>Ebonmuck Vassal pellet: a weapon swing (or a player projectile) sends it back toward the vassal.</summary>
     public class EbonmuckSludge : GoozmaOrb
     {
         private bool Deflected => Projectile.friendly;
@@ -1099,7 +1099,7 @@ namespace CalamityFandom.Content.NPCs.Goozma
         {
             if (Deflected)
             {
-                // Vers l'Ebonmuck Vassal qui l'a tirée
+                // Toward the Ebonmuck Vassal that shot it
                 NPC shooter = Main.npc[Math.Clamp((int)Projectile.ai[0], 0, Main.maxNPCs - 1)];
                 if (shooter.active && shooter.ModNPC is EbonmuckVassal)
                     Projectile.velocity = Vector2.Lerp(Projectile.velocity, Projectile.SafeDirectionTo(shooter.Center) * 16f, 0.1f);
@@ -1121,7 +1121,7 @@ namespace CalamityFandom.Content.NPCs.Goozma
                 }
         }
 
-        /// <summary>Coup d'arme de mêlée en cours qui couvre la boulette (zone devant le joueur).</summary>
+        /// <summary>Current melee weapon swing that covers the pellet (area in front of the player).</summary>
         private bool Swinging(Player p)
         {
             Item item = p.HeldItem;
@@ -1154,7 +1154,7 @@ namespace CalamityFandom.Content.NPCs.Goozma
         }
     }
 
-    /// <summary>Boule de lumière du Divingoop Vassal : inoffensive, mais l'éclair qui la relie à la précédente (ai[0], ai[1]) blesse.</summary>
+    /// <summary>Divingoop Vassal light ball: harmless, but the lightning linking it to the previous one (ai[0], ai[1]) hurts.</summary>
     public class DivingoopLightBall : GoozmaOrb
     {
         private Vector2 Previous => new(Projectile.ai[0], Projectile.ai[1]);
@@ -1187,7 +1187,7 @@ namespace CalamityFandom.Content.NPCs.Goozma
             return false;
         }
 
-        /// <summary>Éclair en zigzag entre deux points (segments de pixels).</summary>
+        /// <summary>Zigzag lightning between two points (pixel segments).</summary>
         public static void DrawLightning(Vector2 from, Vector2 to, int seed, Color color)
         {
             var rand = new Terraria.Utilities.UnifiedRandom(seed);
@@ -1205,7 +1205,7 @@ namespace CalamityFandom.Content.NPCs.Goozma
         }
     }
 
-    /// <summary>Éclair du Divingoop Vassal qui explose (Death).</summary>
+    /// <summary>Divingoop Vassal lightning that explodes (Death).</summary>
     public class DivingoopBolt : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -1226,7 +1226,7 @@ namespace CalamityFandom.Content.NPCs.Goozma
         }
     }
 
-    /// <summary>Ligne rouge d'avertissement : une Crimulan Blight Slime tombe au bout d'une seconde.</summary>
+    /// <summary>Red warning line: a Crimulan Blight Slime falls after one second.</summary>
     public class CrimulanTelegraph : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -1261,7 +1261,7 @@ namespace CalamityFandom.Content.NPCs.Goozma
         }
     }
 
-    /// <summary>Étoile de l'Asgeliath Vassal.</summary>
+    /// <summary>Asgeliath Vassal star.</summary>
     public class AsgeliathStar : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.FallingStar;
@@ -1279,7 +1279,7 @@ namespace CalamityFandom.Content.NPCs.Goozma
         public override Color? GetAlpha(Color lightColor) => new Color(255, 200, 255, 160);
     }
 
-    /// <summary>Météore de l'Asgeliath Vassal.</summary>
+    /// <summary>Asgeliath Vassal meteor.</summary>
     public class AsgeliathMeteor : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.Meteor1;
@@ -1302,7 +1302,7 @@ namespace CalamityFandom.Content.NPCs.Goozma
         public override Color? GetAlpha(Color lightColor) => Color.White;
     }
 
-    /// <summary>Trou noir de l'Asgeliath Vassal : suit mollement le joueur pendant 5 s puis s'en va.</summary>
+    /// <summary>Asgeliath Vassal black hole: lazily follows the player for 5 s then leaves.</summary>
     public class AsgeliathBlackHole : GoozmaOrb
     {
         private const int Homing = 300;
@@ -1339,7 +1339,7 @@ namespace CalamityFandom.Content.NPCs.Goozma
         }
     }
 
-    /// <summary>Monde : Goozma vaincu (version complète), Slime Rain lancée par un Tar Gar.</summary>
+    /// <summary>World: Goozma defeated (full version), Slime Rain started by a Tar Gar.</summary>
     public class GoozmaSystem : ModSystem
     {
         public static bool Downed;
@@ -1381,7 +1381,7 @@ namespace CalamityFandom.Content.NPCs.Goozma
             TarGarRain = reader.ReadBoolean();
         }
 
-        /// <summary>Tar Gar : lance la Slime Rain et retient qu'elle vient de lui (serveur ou solo).</summary>
+        /// <summary>Tar Gar: starts the Slime Rain and remembers that it came from it (server or single player).</summary>
         public static void StartTarGarRain()
         {
             Main.StartSlimeRain(true);
@@ -1402,8 +1402,8 @@ namespace CalamityFandom.Content.NPCs.Goozma
     }
 
     /// <summary>
-    /// Pendant une Slime Rain, King Slime absorbe les Overloaded Sludge jetées sur lui ; 3 s après la dernière, il devient
-    /// Goozma : complet avec 10 sludges au moins et une pluie du Tar Gar, sinon Unfulfilled.
+    /// During a Slime Rain, King Slime absorbs the Overloaded Sludge thrown at it; 3 s after the last one, it becomes
+    /// Goozma: full with at least 10 sludges and a Tar Gar rain, otherwise Unfulfilled.
     /// </summary>
     public class GoozmaSummon : GlobalNPC
     {

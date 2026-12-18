@@ -15,13 +15,13 @@ using Terraria.UI;
 namespace CalamityFandom.Content.NPCs.Snowman
 {
     /// <summary>
-    /// Wiki: Snowman.txt (Black Jack) — on mise jusqu'à 999 Chips ; gagner double la mise, perdre la fait perdre. Le joueur a
-    /// les cartes bleues, le Snowman les rouges : « Hit » (une carte de plus) ou « Stand ». Quand les deux s'arrêtent, les
-    /// cartes sont montrées : 22 gagne ; sinon le plus haut gagne ; au-dessus de 22, on saute et l'autre gagne ; égalité ou
-    /// deux sauts : le Snowman gagne. 4 cartes de chaque valeur, 5 cartes en main au plus : tirer une 6e fait sauter.
-    /// Images : table et cartes du wiki (« Blackjack UI », « Cards » : As 1 ou 11, figures 10).
-    /// [choix] Deux cartes chacun au départ, celles du Snowman cachées jusqu'à la fin ; il tire tant qu'il a moins de 18 ;
-    /// sa réplique s'affiche sur la table ; la table se ferme si on s'éloigne.
+    /// Wiki: Snowman.txt (Black Jack) — bets up to 999 Chips; winning doubles the bet, losing loses it. The player has
+    /// the blue cards, the Snowman the red ones: "Hit" (one more card) or "Stand". When both stop, the
+    /// cards are shown: 22 wins; otherwise the highest wins; above 22, you bust and the other wins; a tie or
+    /// two busts: the Snowman wins. 4 cards of each value, 5 cards in hand at most: drawing a 6th busts.
+    /// Images: table and cards from the wiki ("Blackjack UI", "Cards": Ace 1 or 11, face cards 10).
+    /// [choix] Two cards each at the start, the Snowman's hidden until the end; it draws as long as it has less than 18;
+    /// its line is shown on the table; the table closes if you move away.
     /// </summary>
     public class BlackjackUI : ModSystem
     {
@@ -99,7 +99,7 @@ namespace CalamityFandom.Content.NPCs.Snowman
             }
         }
 
-        /// <summary>Valeur d'une main : figures 10, As 1 ou 11 (le meilleur sans dépasser 22).</summary>
+        /// <summary>Value of a hand: face cards 10, Ace 1 or 11 (the best without going over 22).</summary>
         public static int Value(IReadOnlyList<int> cardsInHand)
         {
             int total = 0, aces = 0;
@@ -114,7 +114,7 @@ namespace CalamityFandom.Content.NPCs.Snowman
             return total;
         }
 
-        /// <summary>Le joueur gagne-t-il ? (règles de la page ; égalité et double saut : le Snowman)</summary>
+        /// <summary>Does the player win? (rules from the page; tie and double bust: the Snowman)</summary>
         public static bool PlayerWins(int player, int house, bool bust)
         {
             bool pb = bust || player > 22, hb = house > 22;
@@ -279,7 +279,7 @@ namespace CalamityFandom.Content.NPCs.Snowman
             for (int i = 0; i < hand.Count && i < 5; i++)
                 DrawCard(sb, origin + new Vector2(SlotX[i], BottomY), hand[i], false, true);
 
-            // Mise et totaux
+            // Bet and totals
             string chips = Text("Chips", ChipCount(p), bet);
             Utils.DrawBorderString(sb, chips, origin + new Vector2(TableW / 2f, 196f), Color.Gold, 0.9f, 0.5f);
             if (hand.Count > 0)
@@ -292,7 +292,7 @@ namespace CalamityFandom.Content.NPCs.Snowman
                 Utils.DrawBorderString(sb, wrapped, origin + new Vector2(TableW / 2f, 104f), Color.White, 0.8f, 0.5f);
             }
 
-            // Boutons sous la table
+            // Buttons under the table
             int y = (int)origin.Y + TableH + 8;
             int x = (int)origin.X;
             switch (phase)

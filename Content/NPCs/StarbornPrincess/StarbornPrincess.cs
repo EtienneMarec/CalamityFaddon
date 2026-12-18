@@ -18,12 +18,12 @@ using Terraria.Utilities;
 namespace CalamityFandom.Content.NPCs.StarbornPrincess
 {
     /// <summary>
-    /// Wiki: Starborn Princess.txt — PNJ vendeuse de Godseeker Mode (200 000 PV, 60 de défense), toujours nommée Deimos ; arrive
-    /// après Providence ; se défend avec des lances sacrées (Holy Flames 3 s, God Slayer Inferno 3,5 s). Boutique de la page,
-    /// Transmogrification (second bouton, <see cref="TransmogUI"/>). Après Umbrus, elle lâche la Star Flare (page de l'arme).
-    /// [choix] Feuille d'animation faite de l'image unique du wiki ; lances de 150 dégâts ; Bloodstone après Polterghast (la
-    /// condition « Charm Gar et Necromantic Geode » n'existe pas encore) ; Darksun Fragment après The Devourer of Gods (éclipse
-    /// améliorée de Calamity).
+    /// Wiki: Starborn Princess.txt — Godseeker Mode vendor NPC (200,000 HP, 60 defense), always named Deimos; arrives
+    /// after Providence; defends herself with holy spears (Holy Flames 3 s, God Slayer Inferno 3.5 s). Shop from the page,
+    /// Transmogrification (second button, <see cref="TransmogUI"/>). After Umbrus, she drops the Star Flare (weapon page).
+    /// [choix] Animation sheet made from the wiki's single image; 150 damage spears; Bloodstone after Polterghast (the
+    /// "Charm Gar and Necromantic Geode" condition does not exist yet); Darksun Fragment after The Devourer of Gods (Calamity's
+    /// improved eclipse).
     /// </summary>
     [AutoloadHead]
     public class StarbornPrincess : ModNPC
@@ -169,7 +169,7 @@ namespace CalamityFandom.Content.NPCs.StarbornPrincess
 
         public override void OnKill()
         {
-            // Page de la Star Flare : « drops from the Starborn Princess after Purgatory Arbiter, Umbrus has been defeated »
+            // Star Flare page: "drops from the Starborn Princess after Purgatory Arbiter, Umbrus has been defeated"
             if (Umbrus.UmbrusSystem.Downed && Main.netMode != NetmodeID.MultiplayerClient)
                 Item.NewItem(NPC.GetSource_Death(), NPC.Hitbox, ModContent.ItemType<Items.Weapons.Lot1201.StarFlare>());
         }
@@ -199,7 +199,7 @@ namespace CalamityFandom.Content.NPCs.StarbornPrincess
         }
     }
 
-    /// <summary>Lance sacrée de la Starborn Princess : Holy Flames 3 s, God Slayer Inferno 3,5 s.</summary>
+    /// <summary>Starborn Princess holy spear: Holy Flames 3 s, God Slayer Inferno 3.5 s.</summary>
     public class HolySpear : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.Daybreak;
@@ -222,7 +222,7 @@ namespace CalamityFandom.Content.NPCs.StarbornPrincess
         }
     }
 
-    /// <summary>Wiki: Divine Core.txt — objet acheté à la Starborn Princess ; sert à fabriquer le Profaned Soul Crystal.</summary>
+    /// <summary>Wiki: Divine Core.txt — item bought from the Starborn Princess; used to craft the Profaned Soul Crystal.</summary>
     public class DivineCore : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;
@@ -238,7 +238,7 @@ namespace CalamityFandom.Content.NPCs.StarbornPrincess
         }
     }
 
-    /// <summary>Wiki: Deimos Plushie.txt — meuble de 3 × 3 vendu par la Starborn Princess.</summary>
+    /// <summary>Wiki: Deimos Plushie.txt — 3 × 3 furniture sold by the Starborn Princess.</summary>
     public class DeimosPlushie : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;

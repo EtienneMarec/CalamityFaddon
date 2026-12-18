@@ -14,25 +14,25 @@ using Terraria.ModLoader;
 using Terraria.ModLoader.IO;
 using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 
-// Lot BF (29/11) : Destroyer of Sanity, super-défi pré-Hardmode (page Destroyer of Sanity), son invocation et ses debuffs.
+// Batch BF (29/11): Destroyer of Sanity, pre-Hardmode super-challenge (Destroyer of Sanity page), its summon and its debuffs.
 
 namespace CalamityFandom.Content.NPCs.DestroyerofSanity
 {
     /// <summary>
-    /// Wiki: Destroyer of Sanity.txt — super-défi pré-Hardmode, Brain of Cthulhu devenu méconnaissable ; Fleshly Horn dans le
-    /// Crimson ou la Corruption. Un Chaotic Podium le protège (défense 9999, 99 % de réduction) tant qu'il existe ; sans
-    /// podium, il en refait un toutes les 6 s ({{Death|4}}). Phase 1, en haut de l'écran, d'un côté à l'autre : anneaux
-    /// d'énergie sombre qui partent en spirale (Chaos Tendril), salves de lasers qui repartent vers le joueur 1
-    /// ({{Revengeance|2}}) fois, pluie de pointes qui explosent sur les blocs ; tous les 4 cycles, des lignes blanches
-    /// croisées puis ses mirages qui les tranchent ; après trois fois ({{Revengeance|deux}}) la même attaque, sa version
-    /// renforcée (boules d'ombre qui éclatent en énergies puis en piliers ; charge horizontale qui sème des explosifs et
-    /// finit par un laser chercheur ; 3 ({{Death|5}}) boules à pointes qui projettent). Phase 2 à 50 % : 6 podiums (plus de
-    /// nouveaux), rouge, se déplace comme le Brain of Cthulhu ; Confused et Obstructed sur les boules et les piliers, 2 lasers
-    /// au bout de la charge, pointes qui rebondissent 2 fois ; tous les 8 cycles un écrasement (projeté, plus d'ailes
-    /// quelques instants) puis des projectiles qui retombent ; tous les 12 cycles, 3 ({{Death|5}}) yeux sombres autour du
-    /// joueur. Expert : Sacrumentic Screamers tous les 6 ({{Death|3}}) cycles, {{Expert|1}}/{{Revengeance|2}} au plus en
-    /// phase 1, {{Expert|2}}/{{Revengeance|4}} en phase 2. Revengeance : le podium tire 3 lasers.
-    /// [choix] Chiffres que la page ne donne pas dans docs/decisions.md (lot BF). Pas de Taming : c'est un superboss.
+    /// Wiki: Destroyer of Sanity.txt — pre-Hardmode super-challenge, a Brain of Cthulhu turned unrecognizable; Fleshly Horn in the
+    /// Crimson or the Corruption. A Chaotic Podium protects it (9999 defense, 99% reduction) as long as it exists; with no
+    /// podium, it makes a new one every 6 s ({{Death|4}}). Phase 1, at the top of the screen, from side to side: rings
+    /// of dark energy that spiral out (Chaos Tendril), volleys of lasers that head back toward the player 1
+    /// ({{Revengeance|2}}) time(s), rain of spikes that explode on blocks; every 4 cycles, crossed white lines
+    /// then its mirages that slice through them; after three times ({{Revengeance|two}}) the same attack, its empowered
+    /// version (shadow balls that burst into energies then into pillars; horizontal charge that sows explosives and
+    /// ends with a homing laser; 3 ({{Death|5}}) spiked balls that launch). Phase 2 at 50%: 6 podiums (no
+    /// new ones), red, moves like the Brain of Cthulhu; Confused and Obstructed on the balls and pillars, 2 lasers
+    /// at the end of the charge, spikes that bounce 2 times; every 8 cycles a slam (launched, no wings for
+    /// a few moments) then projectiles that fall back down; every 12 cycles, 3 ({{Death|5}}) dark eyes around the
+    /// player. Expert: Sacrumentic Screamers every 6 ({{Death|3}}) cycles, {{Expert|1}}/{{Revengeance|2}} at most in
+    /// phase 1, {{Expert|2}}/{{Revengeance|4}} in phase 2. Revengeance: the podium shoots 3 lasers.
+    /// [choix] Numbers the page does not give in docs/decisions.md (batch BF). No Taming: it is a superboss.
     /// </summary>
     [AutoloadBossHead]
     public class DestroyerofSanity : ModNPC
@@ -155,7 +155,7 @@ namespace CalamityFandom.Content.NPCs.DestroyerofSanity
 
         private void SpawnPodium(Vector2 at) => NPC.NewNPC(NPC.GetSource_FromAI(), (int)at.X, (int)at.Y, ModContent.NPCType<ChaoticPodium>(), 0, NPC.whoAmI);
 
-        /// <summary>Phase 1 : en haut de l'écran, d'un côté à l'autre ; phase 2 : comme le Brain of Cthulhu (plus lent près du joueur).</summary>
+        /// <summary>Phase 1: at the top of the screen, from side to side; phase 2: like the Brain of Cthulhu (slower near the player).</summary>
         private void Move()
         {
             if (phase == 1)
@@ -171,7 +171,7 @@ namespace CalamityFandom.Content.NPCs.DestroyerofSanity
             }
         }
 
-        /// <summary>Fin d'une des trois attaques de base : renforcée après 3 ({{Revengeance|2}}) fois la même, croisement tous les 4 cycles...</summary>
+        /// <summary>End of one of the three base attacks: empowered after 3 ({{Revengeance|2}}) times the same, crossing every 4 cycles...</summary>
         private void EndBasic(int done)
         {
             Timer = 0;
@@ -209,7 +209,7 @@ namespace CalamityFandom.Content.NPCs.DestroyerofSanity
 
         private Vector2 ToTarget(float speed) => NPC.SafeDirectionTo(Target.Center) * speed;
 
-        /// <summary>Anneaux d'énergie sombre qui partent en spirale (Chaos Tendril) : 3 anneaux de 10.</summary>
+        /// <summary>Rings of dark energy that spiral out (Chaos Tendril): 3 rings of 10.</summary>
         private void Hoops()
         {
             Move();
@@ -223,7 +223,7 @@ namespace CalamityFandom.Content.NPCs.DestroyerofSanity
                 EndBasic(0);
         }
 
-        /// <summary>Salves de lasers qui repartent vers le joueur 1 ({{Revengeance|2}}) fois.</summary>
+        /// <summary>Volleys of lasers that head back toward the player 1 ({{Revengeance|2}}) time(s).</summary>
         private void Lasers()
         {
             Move();
@@ -237,7 +237,7 @@ namespace CalamityFandom.Content.NPCs.DestroyerofSanity
                 EndBasic(1);
         }
 
-        /// <summary>Pluie de pointes qui explosent sur les blocs (rebondissent 2 fois en phase 2).</summary>
+        /// <summary>Rain of spikes that explode on blocks (bounce 2 times in phase 2).</summary>
         private void Spikes()
         {
             Move();
@@ -247,7 +247,7 @@ namespace CalamityFandom.Content.NPCs.DestroyerofSanity
                 EndBasic(2);
         }
 
-        /// <summary>Lignes blanches croisées sur l'écran du joueur, puis les mirages qui les tranchent (une seconde plus tard).</summary>
+        /// <summary>Crossed white lines on the player's screen, then the mirages that slice through them (one second later).</summary>
         private void CrissCross()
         {
             NPC.velocity *= 0.9f;
@@ -271,7 +271,7 @@ namespace CalamityFandom.Content.NPCs.DestroyerofSanity
             }
         }
 
-        /// <summary>Renforcée : 3 boules d'ombre qui éclatent en 4 ({{Death|6}}) énergies, qui finissent en piliers.</summary>
+        /// <summary>Empowered: 3 shadow balls that burst into 4 ({{Death|6}}) energies, which end up as pillars.</summary>
         private void EmpoweredHoops()
         {
             Move();
@@ -282,7 +282,7 @@ namespace CalamityFandom.Content.NPCs.DestroyerofSanity
                 Next();
         }
 
-        /// <summary>Renforcée : à hauteur du joueur, charge horizontale en semant des explosifs, puis 1 (phase 2 : 2) lasers chercheurs.</summary>
+        /// <summary>Empowered: at the player's height, horizontal charge sowing explosives, then 1 (phase 2: 2) homing lasers.</summary>
         private void EmpoweredCharge()
         {
             int t = (int)Timer;
@@ -312,7 +312,7 @@ namespace CalamityFandom.Content.NPCs.DestroyerofSanity
                 Next();
         }
 
-        /// <summary>Renforcée : 3 ({{Death|5}}) boules à pointes lancées en cloche, qui projettent même sans recul.</summary>
+        /// <summary>Empowered: 3 ({{Death|5}}) spiked balls lobbed in an arc, which launch even without knockback.</summary>
         private void EmpoweredSpikes()
         {
             Move();
@@ -323,7 +323,7 @@ namespace CalamityFandom.Content.NPCs.DestroyerofSanity
                 Next();
         }
 
-        /// <summary>Phase 2, tous les 8 cycles : au-dessus du joueur, plonge ; le joueur proche est projeté et perd ses ailes 2 s ; puis projectiles qui retombent.</summary>
+        /// <summary>Phase 2, every 8 cycles: above the player, dives; the nearby player is launched and loses their wings for 2 s; then projectiles that fall back down.</summary>
         private void Slam()
         {
             int t = (int)Timer;
@@ -354,7 +354,7 @@ namespace CalamityFandom.Content.NPCs.DestroyerofSanity
                 Next();
         }
 
-        /// <summary>Phase 2, tous les 12 cycles : 3 ({{Death|5}}) yeux sombres qui entourent le joueur.</summary>
+        /// <summary>Phase 2, every 12 cycles: 3 ({{Death|5}}) dark eyes that surround the player.</summary>
         private void DarkEyes()
         {
             NPC.velocity *= 0.9f;
@@ -374,7 +374,7 @@ namespace CalamityFandom.Content.NPCs.DestroyerofSanity
 
         public override void ModifyIncomingHit(ref NPC.HitModifiers modifiers)
         {
-            // Champ de force des Chaotic Podiums : défense 9999, 99 % de réduction
+            // Chaotic Podium force field: 9999 defense, 99% reduction
             if (Shielded())
             {
                 modifiers.Defense.Flat += 9999;
@@ -414,8 +414,8 @@ namespace CalamityFandom.Content.NPCs.DestroyerofSanity
     }
 
     /// <summary>
-    /// Chaotic Podium : protège le Destroyer of Sanity tant qu'il existe ; en Revengeance, tire lentement 3 lasers en éventail.
-    /// [choix] 2000 PV ({{dv}} des Inventors), immobile.
+    /// Chaotic Podium: protects the Destroyer of Sanity as long as it exists; in Revengeance, slowly shoots 3 lasers in a fan.
+    /// [choix] 2000 HP ({{dv}} of the Inventors), motionless.
     /// </summary>
     public class ChaoticPodium : ModNPC
     {
@@ -445,7 +445,7 @@ namespace CalamityFandom.Content.NPCs.DestroyerofSanity
                 NPC.active = false;
                 return;
             }
-            // Fil d'énergie vers le boss
+            // Energy thread toward the boss
             if (Main.rand.NextBool(3))
                 Dust.NewDustPerfect(Vector2.Lerp(NPC.Center, boss.Center, Main.rand.NextFloat()), DustID.Shadowflame, Vector2.Zero, 100, default, 1f).noGravity = true;
             if (CalamityWorld.revenge && ++NPC.ai[1] % 150 == 0 && Main.netMode != NetmodeID.MultiplayerClient)
@@ -460,9 +460,9 @@ namespace CalamityFandom.Content.NPCs.DestroyerofSanity
     }
 
     /// <summary>
-    /// Sacrumentic Screamer (Expert) : comme un Dank Creeper ; toutes les {{Expert|4}}/{{Revengeance|3}} s une attaque :
-    /// charge prédite, laser chargé, rempart devant le boss, onde stridente qui ignore défense et réduction.
-    /// [choix] 600 PV ; onde = 15 % de la vie max.
+    /// Sacrumentic Screamer (Expert): like a Dank Creeper; every {{Expert|4}}/{{Revengeance|3}} s an attack:
+    /// predicted charge, charged laser, rampart in front of the boss, shrill wave that ignores defense and reduction.
+    /// [choix] 600 HP; wave = 15% of max life.
     /// </summary>
     public class SacrumenticScreamer : ModNPC
     {
@@ -521,7 +521,7 @@ namespace CalamityFandom.Content.NPCs.DestroyerofSanity
         }
     }
 
-    /// <summary>Œil sombre (phase 2) : tourne autour du joueur, tire 1/2/3 ({{Revengeance|2/4/6}}) lasers en éventail, puis fonce.</summary>
+    /// <summary>Dark eye (phase 2): circles the player, shoots 1/2/3 ({{Revengeance|2/4/6}}) lasers in a fan, then rushes.</summary>
     public class SanityEye : ModNPC
     {
         public override string Texture => "Terraria/Images/NPC_" + NPCID.ServantofCthulhu;
@@ -554,7 +554,7 @@ namespace CalamityFandom.Content.NPCs.DestroyerofSanity
             }
             int count = (int)NPC.ai[1];
             int t0 = (int)++NPC.ai[2];
-            // Une volée de lasers puis une charge, chacun son tour (un à la fois, {{Death|deux}})
+            // A volley of lasers then a charge, each in turn (one at a time, {{Death|two}})
             int slot = (t0 / 90) % (count + 1);
             bool mine = slot == (int)NPC.ai[0] % (count + 1);
             float angle = NPC.ai[0] / count * MathHelper.TwoPi + t0 * 0.02f;
@@ -611,9 +611,9 @@ namespace CalamityFandom.Content.NPCs.DestroyerofSanity
         public override void NetReceive(BinaryReader reader) => Downed = reader.ReadBoolean();
     }
 
-    // ---------------------------------------------------------------- Projectiles du boss
+    // ---------------------------------------------------------------- Boss projectiles
 
-    /// <summary>Énergie sombre : part en spirale (ai[0] = vitesse de rotation) ; ai[1] = 1 : ombre qui fonce sur le joueur. Chaos Tendril.</summary>
+    /// <summary>Dark energy: spirals out (ai[0] = rotation speed); ai[1] = 1: shadow that rushes at the player. Chaos Tendril.</summary>
     public class DarkEnergy : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -646,7 +646,7 @@ namespace CalamityFandom.Content.NPCs.DestroyerofSanity
         public override void OnHitPlayer(Player target, Player.HurtInfo info) => target.AddBuff(ModContent.BuffType<Buffs.ChaosTendril>(), 600);
     }
 
-    /// <summary>Laser violet : repart vers le joueur ai[0] fois (toutes les 45 images).</summary>
+    /// <summary>Purple laser: heads back toward the player ai[0] times (every 45 frames).</summary>
     public class SanityLaser : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.EyeLaser;
@@ -675,7 +675,7 @@ namespace CalamityFandom.Content.NPCs.DestroyerofSanity
         public override Color? GetAlpha(Color lightColor) => new Color(200, 80, 255, 0);
     }
 
-    /// <summary>Pointe qui tombe et explose sur les blocs ; ai[0] = rebonds (phase 2 : 2, vers le joueur à chaque rebond).</summary>
+    /// <summary>Spike that falls and explodes on blocks; ai[0] = bounces (phase 2: 2, toward the player on each bounce).</summary>
     public class SanitySpike : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.Stinger;
@@ -713,7 +713,7 @@ namespace CalamityFandom.Content.NPCs.DestroyerofSanity
         }
     }
 
-    /// <summary>Ligne blanche croisée : prévient 60 images, puis le mirage la tranche (blesse 20 images).</summary>
+    /// <summary>Crossed white line: warns for 60 frames, then the mirage slices it (hurts for 20 frames).</summary>
     public class SanityLine : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -749,7 +749,7 @@ namespace CalamityFandom.Content.NPCs.DestroyerofSanity
         }
     }
 
-    /// <summary>Boule d'ombre renforcée : éclate en 4 ({{Death|6}}) énergies qui finissent en piliers noirs (phase 2 : Confused).</summary>
+    /// <summary>Empowered shadow ball: bursts into 4 ({{Death|6}}) energies that end up as black pillars (phase 2: Confused).</summary>
     public class ShadowOrb : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -787,7 +787,7 @@ namespace CalamityFandom.Content.NPCs.DestroyerofSanity
         }
     }
 
-    /// <summary>Énergie qui tourne puis devient un pilier vertical (phase 2 : Obstructed 5 s).</summary>
+    /// <summary>Energy that spins then becomes a vertical pillar (phase 2: Obstructed 5 s).</summary>
     public class PillarSeed : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -828,7 +828,7 @@ namespace CalamityFandom.Content.NPCs.DestroyerofSanity
         }
     }
 
-    /// <summary>Explosif semé pendant la charge : explose au bout d'une seconde.</summary>
+    /// <summary>Explosive sown during the charge: explodes after one second.</summary>
     public class SanityMine : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.SpikyBallTrap;
@@ -852,7 +852,7 @@ namespace CalamityFandom.Content.NPCs.DestroyerofSanity
         }
     }
 
-    /// <summary>Laser sombre chercheur (fin de la charge) : Chaos Tendril.</summary>
+    /// <summary>Homing dark laser (end of the charge): Chaos Tendril.</summary>
     public class TrackingLaser : SanityLaser
     {
         public override void AI()
@@ -868,7 +868,7 @@ namespace CalamityFandom.Content.NPCs.DestroyerofSanity
         public override Color? GetAlpha(Color lightColor) => new Color(80, 0, 80, 0);
     }
 
-    /// <summary>Boule à pointes lancée en cloche : projette le joueur même avec l'immunité au recul.</summary>
+    /// <summary>Spiked ball lobbed in an arc: launches the player even with knockback immunity.</summary>
     public class SpikedBall : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.SpikyBallTrap;
@@ -900,7 +900,7 @@ namespace CalamityFandom.Content.NPCs.DestroyerofSanity
         public override void OnHitPlayer(Player target, Player.HurtInfo info) => target.velocity = (target.Center - Projectile.Center).SafeNormalize(Vector2.UnitY) * 14f;
     }
 
-    /// <summary>Projectile qui retombe après l'écrasement, reste un moment au sol.</summary>
+    /// <summary>Projectile that falls back down after the slam, stays on the ground for a while.</summary>
     public class FallingGoo : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.BloodShot;
@@ -922,7 +922,7 @@ namespace CalamityFandom.Content.NPCs.DestroyerofSanity
         }
     }
 
-    /// <summary>Onde stridente du Sacrumentic Screamer : 15 % de la vie max, sans défense ni réduction.</summary>
+    /// <summary>Sacrumentic Screamer shrill wave: 15% of max life, ignoring defense and reduction.</summary>
     public class Soundwave : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -953,8 +953,8 @@ namespace CalamityFandom.Content.NPCs.DestroyerofSanity
 namespace CalamityFandom.Content.Buffs
 {
     /// <summary>
-    /// Chaos Tendril (Destroyer of Sanity) : « jusqu'à ce que le joueur tombe à 1 % de vie ». [choix] -20 PV/s, jamais
-    /// mortel : s'arrête à 1 % de la vie max.
+    /// Chaos Tendril (Destroyer of Sanity): "until the player drops to 1% life". [choix] -20 HP/s, never
+    /// lethal: stops at 1% of max life.
     /// </summary>
     public class ChaosTendril : ModBuff
     {
@@ -986,9 +986,9 @@ namespace CalamityFandom.Content.Buffs
 namespace CalamityFandom.Content.Items.SummonItems
 {
     /// <summary>
-    /// Wiki: Fleshly Horn.txt — invoque le Destroyer of Sanity dans le Crimson ou la Corruption ; non consommé. Après le
-    /// Wall of Flesh, il pourrit et ne sert plus si le Destroyer of Sanity n'a pas été vaincu avant (page du boss : on peut le
-    /// rappeler après le Wall of Flesh s'il a déjà été vaincu).
+    /// Wiki: Fleshly Horn.txt — summons the Destroyer of Sanity in the Crimson or the Corruption; not consumed. After the
+    /// Wall of Flesh, it rots and no longer works if the Destroyer of Sanity was not defeated before (boss page: it can be
+    /// called again after the Wall of Flesh if it was already defeated).
     /// </summary>
     public class FleshlyHorn : ModItem
     {

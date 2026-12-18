@@ -13,16 +13,16 @@ using Terraria.ModLoader;
 using Terraria.ModLoader.Utilities;
 using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 
-// Ennemis du 03/12 : Mega Flocko et Green Phantom. Leurs pages disent la même chose : « moves slowly in random patterns,
-// launching X at players if it spots them ». Butin et éléments : données du wiki (WikiLoot, système d'éléments).
+// Enemies of 03/12: Mega Flocko and Green Phantom. Their pages say the same thing: "moves slowly in random patterns,
+// launching X at players if it spots them". Loot and elements: wiki data (WikiLoot, element system).
 
 namespace CalamityFandom.Content.NPCs.Lot1203
 {
     /// <summary>
-    /// Ennemi volant qui erre lentement au hasard et tire sur le joueur quand il le voit.
-    /// [choix] Nouveau cap au hasard toutes les 2 à 4 s (vitesse lente), il reste à moins de 40 blocs du joueur ; tir quand
-    /// le joueur est en vue (Collision.CanHit) à moins de 50 blocs, toutes les 2 s ; projectile à la moitié des dégâts de
-    /// contact du wiki.
+    /// Flying enemy that wanders slowly at random and shoots at the player when it sees them.
+    /// [choix] New random heading every 2 to 4 s (slow speed), it stays within 40 blocks of the player; shoots when
+    /// the player is in sight (Collision.CanHit) within 50 blocks, every 2 s; projectile at half the wiki's contact
+    /// damage.
     /// </summary>
     public abstract class WanderingShooter : ModNPC
     {
@@ -78,9 +78,9 @@ namespace CalamityFandom.Content.NPCs.Lot1203
     }
 
     /// <summary>
-    /// Wiki: Mega Flocko.txt — Ice Biome pendant la Frost Moon : 800 / 1600 PV, 1 défense, 1000 / 2000 dégâts (Cold),
-    /// immunisé à Frozen, Frostburn et Kami Flu ; lance des éclats de glace. 10 or 5 argent. Bannière : « yes ».
-    /// [choix] Éclats de l'Ice Queen (FrostShard) par 3 ; apparition : 1 chance sur 10 du tirage de la Frost Moon dans la neige.
+    /// Wiki: Mega Flocko.txt — Ice Biome during the Frost Moon: 800 / 1600 HP, 1 defense, 1000 / 2000 damage (Cold),
+    /// immune to Frozen, Frostburn and Kami Flu; throws ice shards. 10 gold 5 silver. Banner: "yes".
+    /// [choix] Ice Queen shards (FrostShard) by 3; spawn: 1 chance in 10 of the Frost Moon draw in the snow.
     /// </summary>
     public class MegaFlocko : WanderingShooter
     {
@@ -143,10 +143,10 @@ namespace CalamityFandom.Content.NPCs.Lot1203
     }
 
     /// <summary>
-    /// Wiki: Green Phantom.txt — Donjon : apparaît quand on tue un Gilded Spirit né d'un Phantom Spirit ; 1200 / 1400 PV,
-    /// 23 défense, 200 / 300 dégâts (Dark), immunisé à Kami Flu ; lance des crânes fantômes. 15 or. Bannière : « yes ».
-    /// [choix] Crânes = âmes perdues du Ragged Caster (LostSoulHostile) ; la page dit aussi « Phantom Spirit né d'un
-    /// Dungeon Spirit », ce qui n'arrive jamais dans Calamity (le Dungeon Spirit n'en fait pas naître) : non exigé.
+    /// Wiki: Green Phantom.txt — Dungeon: appears when a Gilded Spirit born from a Phantom Spirit is killed; 1200 / 1400 HP,
+    /// 23 defense, 200 / 300 damage (Dark), immune to Kami Flu; throws ghostly skulls. 15 gold. Banner: "yes".
+    /// [choix] Skulls = the Ragged Caster's lost souls (LostSoulHostile); the page also says "Phantom Spirit born from a
+    /// Dungeon Spirit", which never happens in Calamity (the Dungeon Spirit spawns none): not required.
     /// </summary>
     public class GreenPhantom : WanderingShooter
     {
@@ -207,7 +207,7 @@ namespace CalamityFandom.Content.NPCs.Lot1203
         }
     }
 
-    /// <summary>Green Phantom : à la mort d'un Gilded / Glistening Spirit né d'un Phantom Spirit (ai[3] = 1).</summary>
+    /// <summary>Green Phantom: on the death of a Gilded / Glistening Spirit born from a Phantom Spirit (ai[3] = 1).</summary>
     public class GreenPhantomSpawn : GlobalNPC
     {
         public static bool IsPhantomSpirit(NPC npc)

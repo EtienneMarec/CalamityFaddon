@@ -19,21 +19,21 @@ using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 namespace CalamityFandom.Content.NPCs.Empyreon
 {
     /// <summary>
-    /// Wiki: Empyreon.txt — mini-boss Godseeker de la Martian Madness d'après The Starborn Moth (vague 12), appelable à la
-    /// surface hors de l'événement par l'Astral Communicator. 400 000 / 600 000 / 725 000 PV, 75 défense, 25 % DR, pas de
-    /// dégâts de contact, 35 platine ; immunités de l'infobox. Une Celestial Energy toutes les 2 s (4 au plus) qui tourne
-    /// autour de lui. Joueur à 40 blocs ou plus : enragé (attaque deux fois plus vite). Cinq attaques dans l'ordre de la page :
-    /// cercles de Celestial Bolts en tournant autour du joueur (Martian Rockets en Revengeance) ; deux téléportations annoncées
-    /// par un portail (au-dessus puis en dessous), deux Celestial Blasts à chaque fois (l'un vise où va le joueur), qui
-    /// éclatent en Celestial Flares (roquettes autour de lui en Expert) ; téléportation à gauche ou à droite, deux Lightning
-    /// Orbs (vers le joueur et à l'opposé) puis un long jet de Celestial Fire ; quatre lignes (visée anticipée, directe, et
-    /// leurs opposées) qui deviennent des Celestial Beams (Embers of Duality 2 s) et lâchent des flares chercheuses (traits
-    /// vers le joueur en Expert) ; Celestial Bombs près du joueur qui éclatent en 2 / 4 / 6 flares (et 3 / 4 Saucer Scraps
-    /// en Expert). Expert, sous 10 % : immobile, huit lignes (une sur le joueur) en Celestial Deathbeams (Embers 3 s) et
-    /// cercles de douze traits, toutes les 3 s (2 s en Death), plus de Celestial Energies. À sa mort, la Martian Madness
-    /// s'arrête. Butin de la page (WikiLoot). Musique : Boss 1 (Otherworldly).
-    /// [choix] Rythme, vitesses, rayons ; « boost » de Celestial Fire lu +12,5 % par difficulté. Pas de Taming : mini-boss
-    /// d'événement (la page Taming n'en a aucun).
+    /// Wiki: Empyreon.txt — Godseeker mini-boss of the Martian Madness after The Starborn Moth (wave 12), callable on the
+    /// surface outside the event with the Astral Communicator. 400,000 / 600,000 / 725,000 HP, 75 defense, 25% DR, no
+    /// contact damage, 35 platinum; infobox immunities. A Celestial Energy every 2 s (4 at most) that circles
+    /// him. Player 40 blocks away or more: enraged (attacks twice as fast). Five attacks in the page's order:
+    /// circles of Celestial Bolts while circling the player (Martian Rockets in Revengeance); two teleports announced
+    /// by a portal (above then below), two Celestial Blasts each time (one aims where the player is going), which
+    /// burst into Celestial Flares (rockets around him in Expert); teleport left or right, two Lightning
+    /// Orbs (toward the player and the opposite way) then a long stream of Celestial Fire; four lines (predictive aim, direct, and
+    /// their opposites) that become Celestial Beams (Embers of Duality 2 s) and release homing flares (streaks
+    /// toward the player in Expert); Celestial Bombs near the player that burst into 2 / 4 / 6 flares (and 3 / 4 Saucer Scraps
+    /// in Expert). Expert, below 10%: motionless, eight lines (one on the player) as Celestial Deathbeams (Embers 3 s) and
+    /// circles of twelve streaks, every 3 s (2 s in Death), no more Celestial Energies. On his death, the Martian Madness
+    /// ends. Loot from the page (WikiLoot). Music: Boss 1 (Otherworldly).
+    /// [choix] Pace, speeds, radii; Celestial Fire "boost" read as +12.5% per difficulty. No Taming: event
+    /// mini-boss (the Taming page has none).
     /// </summary>
     [AutoloadBossHead]
     public class Empyreon : ModNPC
@@ -165,7 +165,7 @@ namespace CalamityFandom.Content.NPCs.Empyreon
                 SpawnEnergy();
             }
 
-            // « drastically increasing its attack speed » : l'attaque avance deux fois par image
+            // "drastically increasing its attack speed": the attack advances twice per frame
             bool enraged = NPC.Distance(p.Center) >= EnrageDistance && !Desperate;
             if (enraged && Main.GameUpdateCount % 60 == 0 && !Main.dedServ)
                 SoundEngine.PlaySound(SoundID.Item122, NPC.Center);
@@ -237,7 +237,7 @@ namespace CalamityFandom.Content.NPCs.Empyreon
             SoundEngine.PlaySound(SoundID.Item122, NPC.Center);
         }
 
-        /// <summary>Trois cercles de traits en tournant lentement autour du joueur ; roquettes en Revengeance.</summary>
+        /// <summary>Three circles of streaks while slowly circling the player; rockets in Revengeance.</summary>
         private void Bolts(Player p)
         {
             float angle = (NPC.Center - p.Center).ToRotation() + 0.012f;
@@ -254,7 +254,7 @@ namespace CalamityFandom.Content.NPCs.Empyreon
                 Next();
         }
 
-        /// <summary>Portail, téléportation au-dessus puis en dessous du joueur, deux Celestial Blasts à chaque fois.</summary>
+        /// <summary>Portal, teleport above then below the player, two Celestial Blasts each time.</summary>
         private void Teleports(Player p)
         {
             int t = timer - step * 110;
@@ -287,7 +287,7 @@ namespace CalamityFandom.Content.NPCs.Empyreon
             }
         }
 
-        /// <summary>Téléportation sur le côté, deux Lightning Orbs, puis un long jet de Celestial Fire.</summary>
+        /// <summary>Teleport to the side, two Lightning Orbs, then a long stream of Celestial Fire.</summary>
         private void Lightning(Player p)
         {
             if (timer == 1)
@@ -325,7 +325,7 @@ namespace CalamityFandom.Content.NPCs.Empyreon
                 Next();
         }
 
-        /// <summary>Quatre lignes qui deviennent des Celestial Beams au bout de 2 s ; traits vers le joueur en Expert.</summary>
+        /// <summary>Four lines that become Celestial Beams after 2 s; streaks toward the player in Expert.</summary>
         private void Lines(Player p)
         {
             NPC.velocity *= 0.9f;
@@ -343,7 +343,7 @@ namespace CalamityFandom.Content.NPCs.Empyreon
                 Next();
         }
 
-        /// <summary>Celestial Bombs près du joueur, qui éclatent au bout d'une seconde.</summary>
+        /// <summary>Celestial Bombs near the player, which burst after one second.</summary>
         private void Bombs(Player p)
         {
             MoveTo(p.Center + new Vector2(0f, -340f), 10f, 0.06f);
@@ -357,7 +357,7 @@ namespace CalamityFandom.Content.NPCs.Empyreon
                 Next();
         }
 
-        /// <summary>Expert sous 10 % : immobile, huit Celestial Deathbeams et cercles de douze traits, en boucle.</summary>
+        /// <summary>Expert below 10%: motionless, eight Celestial Deathbeams and circles of twelve streaks, in a loop.</summary>
         private void Desperation(Player p)
         {
             NPC.velocity *= 0.85f;
@@ -379,7 +379,7 @@ namespace CalamityFandom.Content.NPCs.Empyreon
             if (!Server)
                 return;
             EmpyreonSystem.Downed = true;
-            // « When defeated, the Martian Madness event will end »
+            // "When defeated, the Martian Madness event will end"
             if (Main.invasionType == InvasionID.MartianMadness)
             {
                 Main.invasionSize = 0;
@@ -411,7 +411,7 @@ namespace CalamityFandom.Content.NPCs.Empyreon
             if (Desperate)
                 c = Color.Lerp(c, new Color(255, 120, 200), 0.3f + 0.2f * (float)Math.Sin(Main.GlobalTimeWrappedHourly * 6f));
             spriteBatch.Draw(tex, NPC.Center - screenPos, null, c, NPC.rotation, tex.Size() / 2f, 1f, SpriteEffects.None, 0f);
-            // Portail de téléportation (« telegraphed with a portal similar to The Devourer of Gods »)
+            // Teleport portal ("telegraphed with a portal similar to The Devourer of Gods")
             if (telegraph)
             {
                 Texture2D portal = ModContent.Request<Texture2D>("CalamityFandom/Content/NPCs/StarbornMoth/CelestialPortal").Value;
@@ -423,8 +423,8 @@ namespace CalamityFandom.Content.NPCs.Empyreon
     }
 
     /// <summary>
-    /// Celestial Energy (infobox de la page Empyreon) : tourne autour d'Empyreon, 10 000 / 12 500 / 15 000 PV (Death),
-    /// 100 / 180 dégâts de contact (dégâts à la défense), Embers of Duality 3 s. Disparaît avec lui.
+    /// Celestial Energy (infobox of the Empyreon page): circles Empyreon, 10,000 / 12,500 / 15,000 HP (Death),
+    /// 100 / 180 contact damage (defense damage), Embers of Duality 3 s. Disappears with him.
     /// </summary>
     public class CelestialEnergy : ModNPC
     {
@@ -480,7 +480,7 @@ namespace CalamityFandom.Content.NPCs.Empyreon
         public override Color? GetAlpha(Color drawColor) => Color.White * NPC.Opacity;
     }
 
-    /// <summary>Projectile animé (feuille verticale de Calamity, version de nuit : cyan).</summary>
+    /// <summary>Animated projectile (Calamity's vertical sheet, night version: cyan).</summary>
     public abstract class EmpyreonShot : ModProjectile
     {
         protected abstract int Frames { get; }
@@ -525,7 +525,7 @@ namespace CalamityFandom.Content.NPCs.Empyreon
         }
     }
 
-    /// <summary>Celestial Blast : comme les Holy Blasts de Providence ; éclate en Celestial Flares.</summary>
+    /// <summary>Celestial Blast: like Providence's Holy Blasts; bursts into Celestial Flares.</summary>
     public class CelestialBlast : EmpyreonShot
     {
         public override string Texture => "CalamityMod/Projectiles/Boss/HolyBlastNight";
@@ -555,7 +555,7 @@ namespace CalamityFandom.Content.NPCs.Empyreon
         }
     }
 
-    /// <summary>Celestial Flare : petite flamme ; ai0 = 1 → elle suit le joueur le plus proche un moment.</summary>
+    /// <summary>Celestial Flare: small flame; ai0 = 1 → it follows the nearest player for a while.</summary>
     public class CelestialFlare : EmpyreonShot
     {
         public override string Texture => "CalamityMod/Projectiles/Boss/HolyFlareNight";
@@ -584,7 +584,7 @@ namespace CalamityFandom.Content.NPCs.Empyreon
         }
     }
 
-    /// <summary>Celestial Bomb : posée près du joueur, éclate au bout d'une seconde en flares (et Saucer Scraps en Expert).</summary>
+    /// <summary>Celestial Bomb: placed near the player, bursts after one second into flares (and Saucer Scraps in Expert).</summary>
     public class CelestialBomb : EmpyreonShot
     {
         public override string Texture => "CalamityMod/Projectiles/Boss/HolyBombNight";
@@ -622,7 +622,7 @@ namespace CalamityFandom.Content.NPCs.Empyreon
         }
     }
 
-    /// <summary>Celestial Fire : jet de flammes célestes.</summary>
+    /// <summary>Celestial Fire: stream of celestial flames.</summary>
     public class CelestialFire : EmpyreonShot
     {
         public override string Texture => "CalamityMod/Projectiles/Boss/HolyFire2Night";
@@ -645,7 +645,7 @@ namespace CalamityFandom.Content.NPCs.Empyreon
         }
     }
 
-    /// <summary>Lightning Orb : avance lentement et lance un éclair vers le joueur toutes les secondes.</summary>
+    /// <summary>Lightning Orb: moves slowly and throws a lightning bolt at the player every second.</summary>
     public class EmpyreonLightningOrb : EmpyreonShot
     {
         public override string Texture => "CalamityFandom/Content/NPCs/Empyreon/LightningOrb";
@@ -676,8 +676,8 @@ namespace CalamityFandom.Content.NPCs.Empyreon
     }
 
     /// <summary>
-    /// Ligne annoncée puis rayon : ai0 = durée de l'annonce, ai1 = angle, ai2 = 0 Celestial Beam (court, Embers 2 s, flares
-    /// chercheuses à la fin) ou 1 Celestial Deathbeam (0,5 s, Embers 3 s).
+    /// Announced line then ray: ai0 = warning duration, ai1 = angle, ai2 = 0 Celestial Beam (short, Embers 2 s, homing
+    /// flares at the end) or 1 Celestial Deathbeam (0.5 s, Embers 3 s).
     /// </summary>
     public class CelestialBeam : ModProjectile
     {

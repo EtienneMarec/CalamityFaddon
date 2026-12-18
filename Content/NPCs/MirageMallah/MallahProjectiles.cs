@@ -22,7 +22,7 @@ namespace CalamityFandom.Content.NPCs.MirageMallah
             return i >= 0 && i < Main.maxNPCs && Main.npc[i].active && Main.npc[i].ModNPC is MirageMallah ? Main.npc[i] : null;
         }
 
-        /// <summary>Tornade de sable : tranches de la tornade de Terraria empilées.</summary>
+        /// <summary>Sand tornado: stacked slices of Terraria's tornado.</summary>
         public static void DrawTornado(Vector2 bottom, float height, float width, Color color, float seed)
         {
             Main.instance.LoadProjectile(ProjectileID.SandnadoHostile);
@@ -41,8 +41,8 @@ namespace CalamityFandom.Content.NPCs.MirageMallah
     }
 
     /// <summary>
-    /// Tornade qui borne l'arène (ai0 : boss, ai1 : côté). Dedans : dégâts sur la durée [choix : Holy Flames, Hellfire,
-    /// Bleeding]. Phase 3 : la tempête remplit l'arène ; en sortir repousse et inflige Dazed.
+    /// Tornado that bounds the arena (ai0: boss, ai1: side). Inside: damage over time [choix: Holy Flames, Hellfire,
+    /// Bleeding]. Phase 3: the storm fills the arena; leaving it pushes back and inflicts Dazed.
     /// </summary>
     public class MallahBorder : MallahProjectile
     {
@@ -105,7 +105,7 @@ namespace CalamityFandom.Content.NPCs.MirageMallah
         }
     }
 
-    /// <summary>Greater Sandnado : tornade qui avance vers le joueur, tire des blocs de grès et lâche des Sand Sharks.</summary>
+    /// <summary>Greater Sandnado: tornado that moves toward the player, shoots sandstone blocks and releases Sand Sharks.</summary>
     public class MallahSandnado : MallahProjectile
     {
         public override void SetDefaults()
@@ -144,7 +144,7 @@ namespace CalamityFandom.Content.NPCs.MirageMallah
         }
     }
 
-    /// <summary>Gros bloc de grès lancé en arc.</summary>
+    /// <summary>Big sandstone block thrown in an arc.</summary>
     public class MallahSandstone : ModProjectile
     {
         public override void SetDefaults()
@@ -172,7 +172,7 @@ namespace CalamityFandom.Content.NPCs.MirageMallah
         }
     }
 
-    /// <summary>Mallah Shock : éclair violet en zigzag vers le point visé (ai0, ai1).</summary>
+    /// <summary>Mallah Shock: purple zigzag lightning toward the targeted point (ai0, ai1).</summary>
     public class MallahLightning : MallahProjectile
     {
         public override void SetStaticDefaults()
@@ -195,7 +195,7 @@ namespace CalamityFandom.Content.NPCs.MirageMallah
         {
             float speed = Projectile.velocity.Length();
             Vector2 aim = new(Projectile.ai[0], Projectile.ai[1]);
-            // Arc faible vers la position visée, zigzag régulier (identique sur chaque machine)
+            // Slight arc toward the targeted position, regular zigzag (identical on every machine)
             Vector2 dir = Projectile.localAI[1] == 0f ? Projectile.DirectionTo(aim) : Projectile.velocity.SafeNormalize(Vector2.UnitX);
             if (Projectile.Distance(aim) < 30f)
                 Projectile.localAI[1] = 1f;
@@ -224,8 +224,8 @@ namespace CalamityFandom.Content.NPCs.MirageMallah
     }
 
     /// <summary>
-    /// Sand Pillar : alerte au sol, le pilier sort, puis bascule du côté où se trouve le joueur quand il commence à tomber.
-    /// ai0 : minuteur, ai1 : sens de la chute.
+    /// Sand Pillar: ground warning, the pillar comes out, then tips toward the side where the player is when it starts to fall.
+    /// ai0: timer, ai1: fall direction.
     /// </summary>
     public class MallahPillar : MallahProjectile
     {
@@ -297,7 +297,7 @@ namespace CalamityFandom.Content.NPCs.MirageMallah
         }
     }
 
-    /// <summary>Masque doré : s'envole au début de la phase 2 (ai0 = 0) ; revient sur le joueur à la fin du temps (ai0 = 1).</summary>
+    /// <summary>Golden mask: flies off at the start of phase 2 (ai0 = 0); comes back onto the player when time runs out (ai0 = 1).</summary>
     public class MallahMask : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/NPCs/MirageMallah/MirageMallahMask";
@@ -335,7 +335,7 @@ namespace CalamityFandom.Content.NPCs.MirageMallah
         }
     }
 
-    /// <summary>Shadow Cloning : clone qui tire des éclairs (ai0 : durée, ai1 : cadence, ai2 : boss).</summary>
+    /// <summary>Shadow Cloning: clone that shoots lightning (ai0: duration, ai1: rate, ai2: boss).</summary>
     public class MallahClone : MallahProjectile
     {
         public override void SetDefaults()
@@ -376,7 +376,7 @@ namespace CalamityFandom.Content.NPCs.MirageMallah
         }
     }
 
-    /// <summary>Criquet d'ombre de la nuée (phase 3) : décor qui tourne autour du joueur et cache le criquet possédé.</summary>
+    /// <summary>Shadow locust of the swarm (phase 3): decoration circling the player that hides the possessed locust.</summary>
     public class MallahSwarmLocust : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/NPCs/MirageMallah/MirageMallahLocust";
@@ -419,7 +419,7 @@ namespace CalamityFandom.Content.NPCs.MirageMallah
         {
             Texture2D tex = TextureAssets.Projectile[Type].Value;
             Rectangle frame = new(0, Projectile.frame * 14, 22, 14);
-            // Œil terne : seul le possédé a les yeux rouges vifs
+            // Dull eye: only the possessed one has bright red eyes
             Main.EntitySpriteDraw(tex, Projectile.Center - Main.screenPosition, frame, new Color(150, 120, 170), 0f, frame.Size() / 2f, 1.4f,
                 Projectile.spriteDirection > 0 ? SpriteEffects.None : SpriteEffects.FlipHorizontally);
             return false;
@@ -427,8 +427,8 @@ namespace CalamityFandom.Content.NPCs.MirageMallah
     }
 
     /// <summary>
-    /// Débris de la tempête (ai0) : 1 squelette de Great Sand Shark (dégâts à la défense), 2 palmier (lâche parfois un
-    /// fruit), 3 caisse (éclate en trésors), 4 gros grès, 5 baril de bombes fumigènes (Darkness).
+    /// Storm debris (ai0): 1 Great Sand Shark skeleton (defense damage), 2 palm tree (sometimes drops a
+    /// fruit), 3 crate (bursts into treasures), 4 big sandstone, 5 barrel of smoke bombs (Darkness).
     /// </summary>
     public class MallahDebris : MallahProjectile
     {
@@ -529,7 +529,7 @@ namespace CalamityFandom.Content.NPCs.MirageMallah
             Rectangle f = frame ?? tex.Bounds;
             if (Kind == 1)
             {
-                // Squelette : silhouette blanchie, sans couleur
+                // Skeleton: bleached silhouette, colorless
                 for (int i = 0; i < 2; i++)
                     Main.EntitySpriteDraw(tex, Projectile.Center - Main.screenPosition, f, new Color(255, 250, 235, 0) * 0.35f, Projectile.rotation, f.Size() / 2f, scale,
                         Projectile.spriteDirection > 0 ? SpriteEffects.FlipHorizontally : SpriteEffects.None);
@@ -540,7 +540,7 @@ namespace CalamityFandom.Content.NPCs.MirageMallah
         }
     }
 
-    /// <summary>Trésor d'une caisse éclatée (ai0 : objet dessiné).</summary>
+    /// <summary>Treasure from a burst crate (ai0: drawn item).</summary>
     public class MallahTreasure : MallahProjectile
     {
         public override void SetDefaults()
@@ -571,7 +571,7 @@ namespace CalamityFandom.Content.NPCs.MirageMallah
         }
     }
 
-    /// <summary>Rune égyptienne des Medjed : Holy Flames.</summary>
+    /// <summary>Medjed's Egyptian rune: Holy Flames.</summary>
     public class MallahRune : ModProjectile
     {
         public override void SetDefaults()

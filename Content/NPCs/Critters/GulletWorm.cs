@@ -8,9 +8,9 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.NPCs.Critters
 {
     /// <summary>
-    /// Wiki: Gullet Worm.txt — bestiole de la Blood Moon : 10 % de chances d'apparaître en cassant un objet de décor qui peut
-    /// donner une bestiole ; rampe comme un ver ; s'attrape au filet. [choix] Objets de décor : les tas de cailloux et de
-    /// débris (petits et grands), pas ceux posés avec le Rubblemaker (page). Un seul dessin (le wiki n'en montre qu'un).
+    /// Wiki: Gullet Worm.txt — Blood Moon critter: 10% chance to appear when breaking a decoration that can
+    /// give a critter; crawls like a worm; caught with a net. [choix] Decorations: piles of rocks and
+    /// debris (small and large), not those placed with the Rubblemaker (page). A single drawing (the wiki shows only one).
     /// </summary>
     public class GulletWormNPC : ModNPC
     {
@@ -34,7 +34,7 @@ namespace CalamityFandom.Content.NPCs.Critters
             NPC.DeathSound = SoundID.NPCDeath1;
             NPC.npcSlots = 0.1f;
             NPC.catchItem = ModContent.ItemType<Items.Critters.GulletWorm>();
-            // Le Lifeform Analyzer le repère (page, « Notes »)
+            // The Lifeform Analyzer detects it (page, "Notes")
             NPC.rarity = 1;
         }
 
@@ -42,7 +42,7 @@ namespace CalamityFandom.Content.NPCs.Critters
             bestiaryEntry.Info.Add(BestiaryDatabaseNPCsPopulator.CommonTags.SpawnConditions.Events.BloodMoon);
     }
 
-    /// <summary>Apparition du Gullet Worm : 10 % quand un tas de cailloux ou de débris naturel est cassé pendant une Blood Moon.</summary>
+    /// <summary>Gullet Worm spawn: 10% when a natural pile of rocks or debris is broken during a Blood Moon.</summary>
     public class GulletWormSpawn : GlobalTile
     {
         public override void KillTile(int i, int j, int type, ref bool fail, ref bool effectOnly, ref bool noItem)
@@ -51,7 +51,7 @@ namespace CalamityFandom.Content.NPCs.Critters
                 return;
             if (type != TileID.SmallPiles && type != TileID.LargePiles && type != TileID.LargePiles2)
                 return;
-            // Les décors posés avec le Rubblemaker sont des tuiles à part (ne donnent pas de bestiole)
+            // Decorations placed with the Rubblemaker are separate tiles (they give no critter)
             if (!Main.rand.NextBool(10))
                 return;
             int worm = NPC.NewNPC(new EntitySource_TileBreak(i, j), i * 16 + 8, j * 16, ModContent.NPCType<GulletWormNPC>());
@@ -64,8 +64,8 @@ namespace CalamityFandom.Content.NPCs.Critters
 namespace CalamityFandom.Content.Items.Critters
 {
     /// <summary>
-    /// Gullet Worm attrapé : appât de puissance 120 ; se relâche. [choix] « Higher chance to catch enemies during a Blood
-    /// Moon » : 1 chance sur 6 de plus de remonter un ennemi de la Blood Moon (ceux du jeu, selon la progression).
+    /// Caught Gullet Worm: bait power 120; can be released. [choix] "Higher chance to catch enemies during a Blood
+    /// Moon": 1 more chance in 6 to reel in a Blood Moon enemy (the game's, based on progression).
     /// </summary>
     public class GulletWorm : ModItem
     {

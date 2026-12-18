@@ -13,11 +13,11 @@ using Terraria.ID;
 using Terraria.ModLoader;
 using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 
-// Burrowers de l'Ogswarm (03/12) : classes dédiées (sortis de WikiData/enemies.json). Butin et éléments : par le nom.
+// Ogswarm Burrowers (03/12): dedicated classes (taken out of WikiData/enemies.json). Loot and elements: by name.
 
 namespace CalamityFandom.Content.NPCs.Ogswarm
 {
-    /// <summary>Valeurs communes des Burrowers : 5 % de DR, immunités de leurs pages, sprite tourné vers le haut.</summary>
+    /// <summary>Shared Burrower values: 5% DR, immunities from their pages, sprite facing up.</summary>
     public abstract class Burrower : ModNPC
     {
         protected abstract int ContactBuff { get; }
@@ -74,12 +74,12 @@ namespace CalamityFandom.Content.NPCs.Ogswarm
     }
 
     /// <summary>
-    /// Wiki: Ogsculian Burrower.txt — ennemi peu commun du Désert (avant le Hardmode), en masse pendant l'Ogswarm. Dans le
-    /// désert, caché sous la forme d'un trou à peine visible ; quand on s'approche, il sort et tire vers le haut un rayon rouge
-    /// qui traverse les blocs et tourne à l'opposé du joueur. Pendant l'Ogswarm, toujours visible et tire quelle que soit la
-    /// distance. 70 / 140 PV, 10 défense, 5 % DR, 25 / 50 dégâts (Unholy), Vulnerability Hex 2 s, 1 argent.
-    /// [choix] Sort à 15 blocs ; caché, on ne peut ni le toucher ni être touché ; un rayon toutes les 5 s (2 s de rotation,
-    /// 0,012 rad/image, 75 blocs de long) ; poids d'apparition 0,05 dans le Désert en surface.
+    /// Wiki: Ogsculian Burrower.txt — uncommon Desert enemy (before Hardmode), in large numbers during the Ogswarm. In the
+    /// desert, hidden as a barely visible hole; when approached, it comes out and shoots a red ray upward
+    /// that goes through blocks and turns away from the player. During the Ogswarm, always visible and shoots regardless of
+    /// distance. 70 / 140 HP, 10 defense, 5% DR, 25 / 50 damage (Unholy), Vulnerability Hex 2 s, 1 silver.
+    /// [choix] Comes out at 15 blocks; hidden, it can neither be hit nor hurt; one ray every 5 s (2 s of rotation,
+    /// 0.012 rad/frame, 75 blocks long); spawn weight 0.05 in the surface Desert.
     /// </summary>
     public class OgsculianBurrower : Burrower
     {
@@ -146,7 +146,7 @@ namespace CalamityFandom.Content.NPCs.Ogswarm
             Texture2D tex = TextureAssets.Npc[Type].Value;
             if (Hidden)
             {
-                // Seul le trou du bas du sprite
+                // Only the hole at the bottom of the sprite
                 Rectangle hole = new Rectangle(0, tex.Height - 14, tex.Width, 14);
                 DrawSprite(spriteBatch, screenPos, drawColor * 0.6f, NPC.Bottom - new Vector2(0f, 7f), 0f, hole);
                 return false;
@@ -156,7 +156,7 @@ namespace CalamityFandom.Content.NPCs.Ogswarm
         }
     }
 
-    /// <summary>Rayon de l'Ogsculian Burrower : part vers le haut et tourne à l'opposé du joueur (ai0 : PNJ, ai1 : sens, ai2 : angle).</summary>
+    /// <summary>Ogsculian Burrower ray: starts upward and turns away from the player (ai0: NPC, ai1: direction, ai2: angle).</summary>
     public class OgsculianBurrowerRay : ModProjectile
     {
         public const float Length = 75 * 16f, Width = 12f;
@@ -208,11 +208,11 @@ namespace CalamityFandom.Content.NPCs.Ogswarm
     }
 
     /// <summary>
-    /// Wiki: Nightmare Burrower.txt — Ogswarm d'un monde Corruption (avant le Hardmode) : creuse vers le joueur à travers les
-    /// blocs en faisant du bruit, comme le Giant Worm ; en l'air, crache des Vile Spits (Weak 10 s, 25 %). 100 / 180 PV,
-    /// 15 défense, 5 % DR, 30 / 60 dégâts (Unholy), Weak 10 s (25 %), 1 argent.
-    /// [choix] Une seule pièce (le sprite n'a pas de corps) : vitesse 7 dans les blocs, chute en l'air ; crachat 1 chance sur
-    /// 60 par image en l'air, 15 / 30 dégâts.
+    /// Wiki: Nightmare Burrower.txt — Ogswarm of a Corruption world (before Hardmode): digs toward the player through
+    /// blocks making noise, like the Giant Worm; in the air, spits Vile Spits (Weak 10 s, 25%). 100 / 180 HP,
+    /// 15 defense, 5% DR, 30 / 60 damage (Unholy), Weak 10 s (25%), 1 silver.
+    /// [choix] A single piece (the sprite has no body): speed 7 in blocks, falls in the air; spit 1 chance in
+    /// 60 per frame in the air, 15 / 30 damage.
     /// </summary>
     public class NightmareBurrower : Burrower
     {
@@ -267,7 +267,7 @@ namespace CalamityFandom.Content.NPCs.Ogswarm
         }
     }
 
-    /// <summary>Vile Spit du Nightmare Burrower (image du Vile Spit de Terraria, qui y est un PNJ) : Weak 10 s (25 %).</summary>
+    /// <summary>Nightmare Burrower's Vile Spit (image of Terraria's Vile Spit, which is an NPC there): Weak 10 s (25%).</summary>
     public class NightmareSpit : ModProjectile
     {
         public override string Texture => "Terraria/Images/NPC_" + NPCID.VileSpit;
@@ -301,11 +301,11 @@ namespace CalamityFandom.Content.NPCs.Ogswarm
     }
 
     /// <summary>
-    /// Wiki: Bloody Burrower.txt — Ogswarm d'un monde Crimson (avant le Hardmode) : flotte lentement vers le joueur et se
-    /// téléporte au hasard, comme le Brain of Cthulhu ; tire parfois un laser lent. 100 / 180 PV, 15 défense, 5 % DR,
-    /// 30 / 60 dégâts (Unholy), Slow 10 s (25 %), 1 argent.
-    /// [choix] 1,5 px/image ; téléportation toutes les 3 à 5 s à 8-20 blocs du joueur ; laser 1 chance sur 90 par image,
-    /// 3 px/image, 15 / 30 dégâts.
+    /// Wiki: Bloody Burrower.txt — Ogswarm of a Crimson world (before Hardmode): floats slowly toward the player and
+    /// teleports at random, like the Brain of Cthulhu; sometimes shoots a slow laser. 100 / 180 HP, 15 defense, 5% DR,
+    /// 30 / 60 damage (Unholy), Slow 10 s (25%), 1 silver.
+    /// [choix] 1.5 px/frame; teleportation every 3 to 5 s at 8-20 blocks from the player; laser 1 chance in 90 per frame,
+    /// 3 px/frame, 15 / 30 damage.
     /// </summary>
     public class BloodyBurrower : Burrower
     {
@@ -363,7 +363,7 @@ namespace CalamityFandom.Content.NPCs.Ogswarm
         }
     }
 
-    /// <summary>Laser lent du Bloody Burrower.</summary>
+    /// <summary>Bloody Burrower's slow laser.</summary>
     public class BloodyLaser : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.EyeLaser;

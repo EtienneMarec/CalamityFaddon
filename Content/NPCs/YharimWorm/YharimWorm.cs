@@ -18,11 +18,11 @@ using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 namespace CalamityFandom.Content.NPCs.YharimWorm
 {
     /// <summary>
-    /// Wiki: Yharim Worm.txt — boss secret après le Moon Lord : un ver de 100 segments (des Yharim) qui fonce sur le joueur en
-    /// lançant des épées ; après quelques secondes, ses segments tirent vite de petites boules de feu du Lunatic Cultist ; sa
-    /// queue lance des épées au hasard ; sous 50 %, beaucoup plus rapide et vif. Invocation : un Worm mis dans la Codebreaker
-    /// ou l'Altar of the Accursed. Beaucoup d'argent ; débloque Godseeker, Yharim (TODO). Taming (page) : lui donner une True
-    /// Tyrant's Ultisword. Choix : `docs/decisions.md`, lot du 30/11 (17).
+    /// Wiki: Yharim Worm.txt — secret boss after the Moon Lord: a worm of 100 segments (Yharims) that rushes at the player
+    /// throwing swords; after a few seconds, its segments quickly shoot small Lunatic Cultist fireballs; its
+    /// tail throws swords at random; below 50%, much faster and livelier. Summoning: a Worm put in the Codebreaker
+    /// or the Altar of the Accursed. Lots of money; unlocks Godseeker, Yharim (TODO). Taming (page): give it a True
+    /// Tyrant's Ultisword. Choices: `docs/decisions.md`, batch of 30/11 (17).
     /// </summary>
     [AutoloadBossHead]
     public class YharimWormHead : ModNPC
@@ -106,7 +106,7 @@ namespace CalamityFandom.Content.NPCs.YharimWorm
                 NPC.velocity = NPC.velocity.SafeNormalize(Vector2.UnitY) * speed * 0.6f;
             NPC.rotation = NPC.velocity.ToRotation() + MathHelper.PiOver2;
             Lighting.AddLight(NPC.Center, 0.9f, 0.6f, 0.2f);
-            // Épées vers le joueur
+            // Swords toward the player
             if (Timer % (fast ? 45 : 70) == 0 && Main.netMode != NetmodeID.MultiplayerClient)
                 Projectile.NewProjectile(NPC.GetSource_FromAI(), NPC.Center, NPC.DirectionTo(Target.Center) * 14f, ModContent.ProjectileType<YharimWormSword>(),
                     Dv.ProjDamage(360, 720, 1080, 1080), 0f, Main.myPlayer);
@@ -125,7 +125,7 @@ namespace CalamityFandom.Content.NPCs.YharimWorm
         public override bool PreDraw(SpriteBatch spriteBatch, Vector2 screenPos, Color drawColor) => YharimWormBody.DrawSegment(NPC, spriteBatch, screenPos, drawColor);
     }
 
-    /// <summary>Segment du Yharim Worm : suit le précédent. ai[1] = segment précédent, ai[2] = tête, ai[3] = rang.</summary>
+    /// <summary>Yharim Worm segment: follows the previous one. ai[1] = previous segment, ai[2] = head, ai[3] = rank.</summary>
     public class YharimWormBody : ModNPC
     {
         public override string Texture => "CalamityFandom/Content/NPCs/YharimWorm/YharimWormHead";
@@ -169,7 +169,7 @@ namespace CalamityFandom.Content.NPCs.YharimWorm
             SegmentAttack(head);
         }
 
-        /// <summary>Après quelques secondes de combat, les segments tirent vite de petites boules de feu (une par segment, en vagues).</summary>
+        /// <summary>After a few seconds of combat, the segments quickly shoot small fireballs (one per segment, in waves).</summary>
         protected virtual void SegmentAttack(NPC head)
         {
             if (Main.netMode == NetmodeID.MultiplayerClient || head.ai[0] < 300f || NPC.ai[3] % 5 != 0)
@@ -193,7 +193,7 @@ namespace CalamityFandom.Content.NPCs.YharimWorm
         public override bool PreDraw(SpriteBatch spriteBatch, Vector2 screenPos, Color drawColor) => DrawSegment(NPC, spriteBatch, screenPos, drawColor);
     }
 
-    /// <summary>Queue du Yharim Worm : lance des épées dans des directions au hasard.</summary>
+    /// <summary>Yharim Worm tail: throws swords in random directions.</summary>
     public class YharimWormTail : YharimWormBody
     {
         protected override void SegmentAttack(NPC head)
@@ -224,7 +224,7 @@ namespace CalamityFandom.Content.NPCs.YharimWorm
         public override void NetReceive(BinaryReader reader) => Downed = reader.ReadBoolean();
     }
 
-    /// <summary>Invocation : clic droit sur la Codebreaker ou l'Altar of the Accursed en tenant un Worm (après le Moon Lord).</summary>
+    /// <summary>Summoning: right-click on the Codebreaker or the Altar of the Accursed holding a Worm (after the Moon Lord).</summary>
     public class YharimWormSummon : GlobalTile
     {
         public override void RightClick(int i, int j, int type)
@@ -246,7 +246,7 @@ namespace CalamityFandom.Content.NPCs.YharimWorm
         }
     }
 
-    /// <summary>Taming (page) : « Give the Yharim Worm a True Tyrant's Ultisword » : l'épée posée par terre que la tête avale.</summary>
+    /// <summary>Taming (page): "Give the Yharim Worm a True Tyrant's Ultisword": the sword dropped on the ground that the head swallows.</summary>
     public class YharimWormGift : GlobalItem
     {
         private static int sword;
@@ -266,7 +266,7 @@ namespace CalamityFandom.Content.NPCs.YharimWorm
         }
     }
 
-    /// <summary>Épée de Yharim lancée (sprite du wiki, réduite).</summary>
+    /// <summary>Thrown Yharim sword (wiki sprite, shrunk).</summary>
     public class YharimWormSword : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/NPCs/YharimWorm/YharimSword";
@@ -283,7 +283,7 @@ namespace CalamityFandom.Content.NPCs.YharimWorm
         public override void AI() => Projectile.rotation = Projectile.velocity.ToRotation() + MathHelper.PiOver4;
     }
 
-    /// <summary>Petite boule de feu du Lunatic Cultist.</summary>
+    /// <summary>Small Lunatic Cultist fireball.</summary>
     public class YharimWormFireball : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.CultistBossFireBall;

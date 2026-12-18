@@ -17,21 +17,21 @@ using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 namespace CalamityFandom.Content.NPCs.DistortionEssenceSphere
 {
     /// <summary>
-    /// Wiki: Distortion Essence Sphere.txt — mini-boss Godseeker de la Martian Madness d'après The Starborn Moth (vague 5,
-    /// puis vagues suivantes avec moins de vie), appelable hors de l'événement par le Cosmic Entangler (page Martian Boss
-    /// Summoning Items). 125 000 / 175 000 PV (70 000 / 100 000 après la vague 5), 35 défense, 33,33 % DR, pas de contact,
-    /// 15 platine ; immunisée à Confused, God Slayer Inferno, Whispering Death. Attaques de la page : un Cosmic Guardian (2 au
-    /// plus, ils tournent autour d'elle) puis ruées vers le joueur ; salves de 8 / 10 Laser Beams en étoile en s'approchant ;
-    /// recul et Black Hole qui chasse le joueur 3 s puis éclate en 12 / 16 Laser Beams ; approche lente et 3 / 4 lignes qui
-    /// deviennent au bout de 1,5 / 1 s des Deathbeams qui tournent dans le sens des aiguilles d'une montre. Laser Beams 75,
-    /// Black Hole 100, Deathbeams 150 (« boost » +25 % par difficulté) ; God Slayer Inferno 3 s, Whispering Death 2 s
-    /// (Deathbeams, Black Hole). Butin de la page (WikiLoot).
-    /// [choix] Rythme, vitesses, durées ; pas de Taming (mini-boss d'événement).
+    /// Wiki: Distortion Essence Sphere.txt — Godseeker mini-boss of the Martian Madness after The Starborn Moth (wave 5,
+    /// then later waves with less life), callable outside the event with the Cosmic Entangler (Martian Boss
+    /// Summoning Items page). 125,000 / 175,000 HP (70,000 / 100,000 after wave 5), 35 defense, 33.33% DR, no contact,
+    /// 15 platinum; immune to Confused, God Slayer Inferno, Whispering Death. Attacks from the page: a Cosmic Guardian (2 at
+    /// most, they circle her) then dashes toward the player; volleys of 8 / 10 Laser Beams in a star while approaching;
+    /// backing off and a Black Hole that chases the player for 3 s then bursts into 12 / 16 Laser Beams; slow approach and 3 / 4 lines that
+    /// become after 1.5 / 1 s Deathbeams that turn clockwise. Laser Beams 75,
+    /// Black Hole 100, Deathbeams 150 ("boost" +25% per difficulty); God Slayer Inferno 3 s, Whispering Death 2 s
+    /// (Deathbeams, Black Hole). Loot from the page (WikiLoot).
+    /// [choix] Pace, speeds, durations; no Taming (event mini-boss).
     /// </summary>
     [AutoloadBossHead]
     public class DistortionEssenceSphere : ModNPC
     {
-        /// <summary>Vie réduite des vagues après la 5 (mise par la Martian Madness avant l'apparition).</summary>
+        /// <summary>Reduced life of the waves after 5 (set by the Martian Madness before the spawn).</summary>
         public static bool SpawnReduced;
 
         private enum State { Guardian, Lasers, BlackHole, Deathbeams }
@@ -171,7 +171,7 @@ namespace CalamityFandom.Content.NPCs.DistortionEssenceSphere
                     ModContent.ProjectileType<DistortionLaser>(), LaserDamage, 0f, Main.myPlayer);
         }
 
-        /// <summary>Un Cosmic Guardian (2 au plus autour d'elle), puis trois ruées vers le joueur.</summary>
+        /// <summary>A Cosmic Guardian (2 at most around her), then three dashes toward the player.</summary>
         private void Guardian(Player p)
         {
             if (timer == 1)
@@ -200,7 +200,7 @@ namespace CalamityFandom.Content.NPCs.DistortionEssenceSphere
                 Switch(State.Lasers);
         }
 
-        /// <summary>Salves de Laser Beams en étoile en s'approchant.</summary>
+        /// <summary>Volleys of Laser Beams in a star while approaching.</summary>
         private void Lasers(Player p)
         {
             MoveTo(p.Center, 6f, 0.05f);
@@ -214,7 +214,7 @@ namespace CalamityFandom.Content.NPCs.DistortionEssenceSphere
                 Switch(State.BlackHole);
         }
 
-        /// <summary>Recule, crée un Black Hole qui chasse le joueur 3 s puis éclate en Laser Beams.</summary>
+        /// <summary>Backs off, creates a Black Hole that chases the player for 3 s then bursts into Laser Beams.</summary>
         private void BlackHole(Player p)
         {
             if (timer < 30)
@@ -231,7 +231,7 @@ namespace CalamityFandom.Content.NPCs.DistortionEssenceSphere
                 Switch(State.Deathbeams);
         }
 
-        /// <summary>Approche lente ; 3 / 4 lignes qui deviennent des Deathbeams tournant dans le sens des aiguilles d'une montre.</summary>
+        /// <summary>Slow approach; 3 / 4 lines that become Deathbeams turning clockwise.</summary>
         private void Deathbeams(Player p)
         {
             MoveTo(p.Center, 2.5f, 0.04f);
@@ -272,7 +272,7 @@ namespace CalamityFandom.Content.NPCs.DistortionEssenceSphere
         }
     }
 
-    /// <summary>Laser Beam : trait violet, God Slayer Inferno 3 s.</summary>
+    /// <summary>Laser Beam: purple streak, God Slayer Inferno 3 s.</summary>
     public class DistortionLaser : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.DeathLaser;
@@ -292,7 +292,7 @@ namespace CalamityFandom.Content.NPCs.DistortionEssenceSphere
         public override Color? GetAlpha(Color lightColor) => new Color(220, 90, 255, 0);
     }
 
-    /// <summary>Black Hole : chasse le joueur 3 s puis éclate en Laser Beams (ai0 = nombre) ; Whispering Death 2 s.</summary>
+    /// <summary>Black Hole: chases the player for 3 s then bursts into Laser Beams (ai0 = count); Whispering Death 2 s.</summary>
     public class DistortionBlackHole : ModProjectile
     {
         public override string Texture => "CalamityMod/ExtraTextures/BasicCircle";
@@ -345,8 +345,8 @@ namespace CalamityFandom.Content.NPCs.DistortionEssenceSphere
     }
 
     /// <summary>
-    /// Ligne puis Deathbeam : ai0 = annonce, ai1 = angle, ai2 = sphère ; tourne dans le sens des aiguilles d'une montre
-    /// pendant 4 s ; Whispering Death 2 s.
+    /// Line then Deathbeam: ai0 = warning, ai1 = angle, ai2 = sphere; turns clockwise
+    /// for 4 s; Whispering Death 2 s.
     /// </summary>
     public class DistortionDeathbeam : ModProjectile
     {
@@ -380,7 +380,7 @@ namespace CalamityFandom.Content.NPCs.DistortionEssenceSphere
             if (Age == (int)Projectile.ai[0])
                 SoundEngine.PlaySound(SoundID.Zombie104, Projectile.Center);
             if (Firing)
-                Projectile.ai[1] += 0.012f; // sens des aiguilles d'une montre (y vers le bas)
+                Projectile.ai[1] += 0.012f; // clockwise (y points down)
             if (Age >= (int)Projectile.ai[0] + FireTime)
                 Projectile.Kill();
         }

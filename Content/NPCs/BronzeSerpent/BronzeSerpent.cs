@@ -15,12 +15,12 @@ using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 namespace CalamityFandom.Content.NPCs.BronzeSerpent
 {
     /// <summary>
-    /// Wiki: Bronze Serpent.txt — ver du Frozen Hell (60 000 / 80 000 / 100 000 PV partagés, défense 15, 15 % de réduction) :
-    /// creuse vers le joueur ; de temps en temps il s'arrête et chaque segment crache de la vapeur des deux côtés, puis
-    /// repart. Expert : salves de lasers à plasma de la tête vers un joueur en vue. Immunisé à Kami Flu, On Fire!,
-    /// Brimstone Flames. Butin de l'infobox (Demonic Bone Ash, Cog) par WikiLoot.
-    /// [choix] 20 segments ; arrêt de 2 s toutes les 8 à 12 s ; un jet de vapeur par côté et par segment ; salve de 3 lasers
-    /// toutes les 4 s ; apparition rare (0,02, un seul à la fois).
+    /// Wiki: Bronze Serpent.txt — Frozen Hell worm (60,000 / 80,000 / 100,000 shared HP, 15 defense, 15% reduction):
+    /// digs toward the player; from time to time it stops and each segment spits steam on both sides, then
+    /// moves on. Expert: volleys of plasma lasers from the head at a player in sight. Immune to Kami Flu, On Fire!,
+    /// Brimstone Flames. Infobox loot (Demonic Bone Ash, Cog) through WikiLoot.
+    /// [choix] 20 segments; 2 s stop every 8 to 12 s; one steam jet per side and per segment; volley of 3 lasers
+    /// every 4 s; rare spawn (0.02, only one at a time).
     /// </summary>
     public class BronzeSerpentHead : ModNPC
     {
@@ -94,7 +94,7 @@ namespace CalamityFandom.Content.NPCs.BronzeSerpent
                 return;
             }
             Timer++;
-            // Arrêt : vapeur des segments (lus par BronzeSerpentBody)
+            // Stop: steam from the segments (read by BronzeSerpentBody)
             if (StopTimer > 0f)
             {
                 NPC.velocity *= 0.85f;
@@ -113,7 +113,7 @@ namespace CalamityFandom.Content.NPCs.BronzeSerpent
                 NPC.netUpdate = true;
             }
 
-            // Creuse : vers le joueur dans les blocs, retombe hors des blocs
+            // Digs: toward the player inside blocks, falls back down outside blocks
             bool inTiles = Collision.SolidCollision(NPC.position - new Vector2(8f), NPC.width + 16, NPC.height + 16);
             if (inTiles || NPC.Distance(p.Center) < 200f)
             {
@@ -128,7 +128,7 @@ namespace CalamityFandom.Content.NPCs.BronzeSerpent
             }
             NPC.rotation = NPC.velocity.ToRotation();
 
-            // Expert : salves de lasers à plasma vers un joueur en vue
+            // Expert: volleys of plasma lasers at a player in sight
             if (Main.expertMode && Main.netMode != NetmodeID.MultiplayerClient && Timer % 240 >= 200 && Timer % 12 == 0
                 && Collision.CanHitLine(NPC.Center, 1, 1, p.Center, 1, 1))
             {
@@ -141,7 +141,7 @@ namespace CalamityFandom.Content.NPCs.BronzeSerpent
         public override bool PreDraw(SpriteBatch spriteBatch, Vector2 screenPos, Color drawColor) => BronzeSerpentBody.Draw(NPC, spriteBatch, screenPos, drawColor);
     }
 
-    /// <summary>Segment : suit le précédent (ai[1]), tête ai[2], rang ai[3] ; vapeur des deux côtés quand la tête s'arrête.</summary>
+    /// <summary>Segment: follows the previous one (ai[1]), head ai[2], rank ai[3]; steam on both sides when the head stops.</summary>
     public class BronzeSerpentBody : ModNPC
     {
         protected virtual float Spacing => 26f;
@@ -191,7 +191,7 @@ namespace CalamityFandom.Content.NPCs.BronzeSerpent
             NPC.Center = previous.Center - toPrevious.SafeNormalize(Vector2.UnitX) * gap;
             NPC.velocity = Vector2.Zero;
 
-            // Vapeur : un jet de chaque côté, une fois par arrêt (à mi-arrêt)
+            // Steam: one jet on each side, once per stop (halfway through the stop)
             if (serpent.Venting && head.ai[1] == 60f && Main.netMode != NetmodeID.MultiplayerClient && this is not BronzeSerpentTail)
                 foreach (int side in new[] { -1, 1 })
                     Projectile.NewProjectile(NPC.GetSource_FromAI(), NPC.Center, (NPC.rotation + MathHelper.PiOver2 * side).ToRotationVector2() * 6f,
@@ -222,7 +222,7 @@ namespace CalamityFandom.Content.NPCs.BronzeSerpent
         public override void ApplyDifficultyAndPlayerScaling(int numPlayers, float balance, float bossAdjustment) => NPC.damage = Dv.Dv(50, 70, 180, 180);
     }
 
-    /// <summary>Jet de vapeur d'un segment (dessiné en poussière).</summary>
+    /// <summary>Steam jet of a segment (drawn as dust).</summary>
     public class BronzeSteam : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -243,7 +243,7 @@ namespace CalamityFandom.Content.NPCs.BronzeSerpent
         }
     }
 
-    /// <summary>Laser à plasma (Expert).</summary>
+    /// <summary>Plasma laser (Expert).</summary>
     public class BronzePlasmaLaser : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";

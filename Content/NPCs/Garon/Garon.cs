@@ -19,13 +19,13 @@ using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 namespace CalamityFandom.Content.NPCs.Garon
 {
     /// <summary>
-    /// Wiki: Garon.txt — « le gardien loyal de la Dark Sea », boss post-Moon Lord (après The Devourer of Gods) du Baron Strait,
-    /// pêché avec un Delicious Worm (<see cref="GaronFishing"/>). Charges très rapides, arène bornée par deux piliers d'acide
-    /// ({{dv|218,75|187,5}} blocs du joueur) et hauteur d'enrage (660 blocs, 555 en Revengeance) ; Delicious Meat mangée pendant
-    /// le combat : trêve de 5 s une fois par combat (lui et les joueurs invulnérables, il ne fait rien et regagne 5 % de sa vie).
-    /// Deux phases, six sous-phases (sept en Revengeance) avec les seuils de la page ; anneau de 3 cercles d'Acid Dust au début
-    /// des sous-phases 4 à 6 en Expert ; à la mort, un anneau d'Acid Bombs qui explosent plus loin. Butin : infobox (WikiLoot).
-    /// Choix : `docs/decisions.md`, « Garon ».
+    /// Wiki: Garon.txt — "the loyal guardian of the Dark Sea", post-Moon Lord boss (after The Devourer of Gods) of the Baron Strait,
+    /// fished with a Delicious Worm (<see cref="GaronFishing"/>). Very fast charges, arena bounded by two acid pillars
+    /// ({{dv|218,75|187,5}} blocks from the player) and an enrage height (660 blocks, 555 in Revengeance); Delicious Meat eaten during
+    /// the fight: 5 s truce once per fight (he and the players invulnerable, he does nothing and regains 5% of his life).
+    /// Two phases, six sub-phases (seven in Revengeance) with the page's thresholds; ring of 3 circles of Acid Dust at the start
+    /// of sub-phases 4 to 6 in Expert; on death, a ring of Acid Bombs that explode farther out. Loot: infobox (WikiLoot).
+    /// Choices: `docs/decisions.md`, "Garon".
     /// </summary>
     [AutoloadBossHead]
     public class Garon : ModNPC
@@ -140,7 +140,7 @@ namespace CalamityFandom.Content.NPCs.Garon
             expertRings = reader.ReadBoolean();
         }
 
-        // Dégâts des projectiles de la page, x5 pendant l'enrage, +10 % dans la 7e sous-phase
+        // Projectile damage from the page, x5 during the enrage, +10% in the 7th sub-phase
         private int Dmg(int n, int e, int r, int d)
         {
             float mult = (Enraged ? 5f : 1f) * (Subphase == 6f ? 1.1f : 1f);
@@ -154,7 +154,7 @@ namespace CalamityFandom.Content.NPCs.Garon
         private int AcidballDamage => Dmg(250, 440, 464, 476);
         public int DeathRingDamage => Dmg(300, 500, 550, 632);
 
-        /// <summary>Sous-phase (0 à 6) d'après la vie : seuils {{dv}} de la page (Death : commence en sous-phase 2 et 5).</summary>
+        /// <summary>Sub-phase (0 to 6) based on life: the page's {{dv}} thresholds (Death: starts in sub-phases 2 and 5).</summary>
         private int WantedSubphase()
         {
             float life = NPC.life / (float)NPC.lifeMax;
@@ -226,7 +226,7 @@ namespace CalamityFandom.Content.NPCs.Garon
             NPC.rotation = NPC.velocity.Length() > 2f ? NPC.velocity.ToRotation() + (NPC.spriteDirection == 1 ? 0f : MathHelper.Pi) : 0f;
         }
 
-        /// <summary>Piliers d'acide aux bords de l'arène (dégâts énormes au contact) ; enrage hors de l'arène ou trop haut.</summary>
+        /// <summary>Acid pillars at the edges of the arena (huge contact damage); enrage outside the arena or too high.</summary>
         private void PillarsAndEnrage()
         {
             float left = arenaCenter.X - ArenaHalfWidth, right = arenaCenter.X + ArenaHalfWidth;
@@ -254,7 +254,7 @@ namespace CalamityFandom.Content.NPCs.Garon
                     }
         }
 
-        /// <summary>Delicious Meat mangée pendant le combat : 5 s de trêve, une fois par combat.</summary>
+        /// <summary>Delicious Meat eaten during the fight: 5 s truce, once per fight.</summary>
         private bool Truce()
         {
             if (!truceUsed)
@@ -288,7 +288,7 @@ namespace CalamityFandom.Content.NPCs.Garon
             return true;
         }
 
-        /// <summary>Taming : les Delicious Meat jetées sur lui sont mangées (10 pour l'apprivoiser).</summary>
+        /// <summary>Taming: the Delicious Meat thrown at him is eaten (10 to tame him).</summary>
         private bool CheckTaming()
         {
             if (!Server)
@@ -326,7 +326,7 @@ namespace CalamityFandom.Content.NPCs.Garon
             NPC.velocity = (NPC.velocity * (inertia - 1f) + want) / inertia;
         }
 
-        /// <summary>Vitesse de charge selon la distance (« difficile à distancer »).</summary>
+        /// <summary>Charge speed based on distance ("hard to outrun").</summary>
         private float ChargeSpeed(float mult) => (24f + Math.Min(NPC.Distance(Target.Center) / 60f, 16f)) * Speed * mult;
 
         private bool Charge(float mult, int windup, int length)
@@ -368,7 +368,7 @@ namespace CalamityFandom.Content.NPCs.Garon
                     return Charge(0.6f, (int)(30 * death), 60);
                 case Attack.TeleportFastCharge:
                 case Attack.FastCharge:
-                    // Une seconde immobile et un rugissement (40 % de réduction de dégâts), puis deux fois plus vite et loin
+                    // One second motionless and a roar (40% damage reduction), then twice as fast and far
                     if (Timer == 1f)
                     {
                         if (attack == Attack.TeleportFastCharge)
@@ -398,7 +398,7 @@ namespace CalamityFandom.Content.NPCs.Garon
                     Hover(Target.Center + new Vector2(0f, -350f), 10f, 20f);
                     return Timer >= 180f * death;
                 case Attack.BombLine:
-                    // Ligne d'Acid Bombs : lentes, puis accélèrent et suivent le joueur en tournant mal
+                    // Line of Acid Bombs: slow, then speed up and follow the player while turning poorly
                     Hover(Target.Center + new Vector2(0f, -400f), 14f * Speed, 15f);
                     if (Timer == 30f)
                     {
@@ -409,7 +409,7 @@ namespace CalamityFandom.Content.NPCs.Garon
                     }
                     return Timer >= 70f;
                 case Attack.Tornadoes:
-                    // Deux Acid Tornadoes qui tombent en diagonale et deviennent des Fishnadoes
+                    // Two Acid Tornadoes that fall diagonally and become Fishnadoes
                     NPC.velocity *= 0.95f;
                     if (Timer == 20f)
                     {
@@ -421,7 +421,7 @@ namespace CalamityFandom.Content.NPCs.Garon
                 case Attack.HomingTornado:
                 case Attack.HomingGarnado:
                 case Attack.BigTornado:
-                    // Acid Tornado qui suit le joueur : Fishnado, ou Garnado à la position du joueur (gros en phase 2)
+                    // Acid Tornado that follows the player: Fishnado, or Garnado at the player's position (big in phase 2)
                     NPC.velocity *= 0.95f;
                     if (Timer == 20f)
                     {
@@ -433,7 +433,7 @@ namespace CalamityFandom.Content.NPCs.Garon
                     return Timer >= 60f;
                 case Attack.BulletHell:
                 case Attack.BulletHellStar:
-                    // Téléporté au-dessus du joueur, tourne en cercle en tirant des anneaux d'Acid Dust avec des ouvertures
+                    // Teleported above the player, circles while shooting rings of Acid Dust with openings
                     noContact = true;
                     telegraph = true;
                     if (Timer == 1f)
@@ -462,7 +462,7 @@ namespace CalamityFandom.Content.NPCs.Garon
                     return Timer >= 240f;
                 case Attack.HomingRing:
                 case Attack.MassiveRings:
-                    // Anneau d'Acid Dust qui file vers la position du joueur au début de l'attaque, après un long moment
+                    // Ring of Acid Dust that flies toward the player's position at the start of the attack, after a long moment
                     if (attack == Attack.HomingRing)
                     {
                         circleAngle += 0.12f;
@@ -486,7 +486,7 @@ namespace CalamityFandom.Content.NPCs.Garon
                     }
                     return Timer >= (attack == Attack.HomingRing ? 80f : 200f);
                 case Attack.GunSpread:
-                    // « Creates a Gun which Acids bullets in a spread motion »
+                    // "Creates a Gun which Acids bullets in a spread motion"
                     Hover(Target.Center + new Vector2(NPC.Center.X < Target.Center.X ? -450f : 450f, -150f), 14f, 12f);
                     if (Timer % 30f == 0f && Timer <= 90f)
                     {
@@ -498,7 +498,7 @@ namespace CalamityFandom.Content.NPCs.Garon
                     return Timer >= 110f;
                 case Attack.FishDustWall:
                 case Attack.Acidballs:
-                    // Vol horizontal : mur de Homing Fish Dust, ou Garon Acidballs soumises à la gravité qui éclatent en trois
+                    // Horizontal flight: wall of Homing Fish Dust, or Garon Acidballs subject to gravity that burst into three
                     if (Timer == 1f)
                     {
                         float side = NPC.Center.X < Target.Center.X ? -1f : 1f;
@@ -533,7 +533,7 @@ namespace CalamityFandom.Content.NPCs.Garon
 
         public override void OnKill()
         {
-            // Anneau d'Acid Bombs qui s'éloignent puis explosent (le temps de ramasser le butin)
+            // Ring of Acid Bombs that move away then explode (time to pick up the loot)
             for (int i = 0; i < 24; i++)
                 Shoot(NPC.Center, (MathHelper.TwoPi * i / 24f).ToRotationVector2() * 9f, ModContent.ProjectileType<GaronAcidBomb>(), DeathRingDamage, 1f);
             if (!TamingSystem.TamingNow)
@@ -566,7 +566,7 @@ namespace CalamityFandom.Content.NPCs.Garon
         }
     }
 
-    /// <summary>Acid Bomb : lente puis accélère vers le joueur en tournant mal ; ai[0] = 1 : anneau de mort (pas de suivi, explose).</summary>
+    /// <summary>Acid Bomb: slow then speeds up toward the player while turning poorly; ai[0] = 1: death ring (no tracking, explodes).</summary>
     public class GaronAcidBomb : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/NPCs/Garon/GaronAcidBomb";
@@ -613,8 +613,8 @@ namespace CalamityFandom.Content.NPCs.Garon
     }
 
     /// <summary>
-    /// Acid Dust (en poussière) ; ai[0] = 0 : tout droit ; 1 : immobile 75 images puis file vers (ai[1], ai[2]) ; 2 : immobile
-    /// 3 s puis file vers (ai[1], ai[2]) (anneaux de l'Expert).
+    /// Acid Dust (as dust); ai[0] = 0: straight; 1: motionless for 75 frames then flies toward (ai[1], ai[2]); 2: motionless
+    /// for 3 s then flies toward (ai[1], ai[2]) (Expert rings).
     /// </summary>
     public class AcidDust : ModProjectile
     {
@@ -650,7 +650,7 @@ namespace CalamityFandom.Content.NPCs.Garon
         public override void OnHitPlayer(Player target, Player.HurtInfo info) => target.AddBuff(ModContent.BuffType<DragonAcid>(), 3 * 60);
     }
 
-    /// <summary>Garon Acidball : tombe, puis au sol ou au bout d'1 s relance trois Acidballs en l'air qui ne se divisent pas (ai[0] = 1).</summary>
+    /// <summary>Garon Acidball: falls, then on the ground or after 1 s throws three Acidballs back into the air that do not split (ai[0] = 1).</summary>
     public class GaronAcidball : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/NPCs/Garon/GaronAcidBomb";
@@ -689,8 +689,8 @@ namespace CalamityFandom.Content.NPCs.Garon
     }
 
     /// <summary>
-    /// Acid Tornado ; ai[0] = 0 : tombe en diagonale, Fishnado au sol ou au bout d'1 s ; 1 : suit le joueur, Fishnado au contact ;
-    /// 2 : suit le joueur, Garnado sur lui ; 3 : gros, Garnado. Les Garnadoes de la phase 2 sont plus petits et durent plus.
+    /// Acid Tornado; ai[0] = 0: falls diagonally, Fishnado on the ground or after 1 s; 1: follows the player, Fishnado on contact;
+    /// 2: follows the player, Garnado on them; 3: big, Garnado. Phase 2 Garnadoes are smaller and last longer.
     /// </summary>
     public class AcidTornado : ModProjectile
     {
@@ -746,7 +746,7 @@ namespace CalamityFandom.Content.NPCs.Garon
         }
     }
 
-    /// <summary>Fishnado (ou Garnado, ai[2] = 1) : tornade qui reste en place ; ai[0] = taille, ai[1] = durée.</summary>
+    /// <summary>Fishnado (or Garnado, ai[2] = 1): tornado that stays in place; ai[0] = size, ai[1] = duration.</summary>
     public class Fishnado : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.Sharknado;
@@ -801,8 +801,8 @@ namespace CalamityFandom.Content.NPCs.Garon
     }
 
     /// <summary>
-    /// Dragon Acid (infobox de Garon : « Losing life, reduced movement speed »). [choix] -20 PV/s, -15 % de vitesse ; icône du
-    /// Venom de Terraria (pas d'image sur le wiki).
+    /// Dragon Acid (Garon's infobox: "Losing life, reduced movement speed"). [choix] -20 HP/s, -15% speed; icon of
+    /// Terraria's Venom (no image on the wiki).
     /// </summary>
     public class DragonAcid : ModBuff
     {
@@ -825,7 +825,7 @@ namespace CalamityFandom.Content.NPCs.Garon
         }
     }
 
-    /// <summary>Garon est-il vaincu dans ce monde (sauvegardé).</summary>
+    /// <summary>Whether Garon has been defeated in this world (saved).</summary>
     public class GaronSystem : ModSystem
     {
         public static bool Downed;
@@ -845,7 +845,7 @@ namespace CalamityFandom.Content.NPCs.Garon
         public override void NetReceive(BinaryReader reader) => Downed = reader.ReadBoolean();
     }
 
-    /// <summary>Pêcher avec un Delicious Worm dans le Baron Strait fait venir Garon (« Spawn »).</summary>
+    /// <summary>Fishing with a Delicious Worm in the Baron Strait brings Garon ("Spawn").</summary>
     public class GaronFishing : ModPlayer
     {
         public override void CatchFish(FishingAttempt attempt, ref int itemDrop, ref int npcSpawn, ref AdvancedPopupRequest sonar, ref Vector2 sonarPosition)

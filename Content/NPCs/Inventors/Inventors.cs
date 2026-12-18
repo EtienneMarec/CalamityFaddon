@@ -16,28 +16,28 @@ using Terraria.Localization;
 using Terraria.ModLoader;
 using Terraria.ModLoader.IO;
 
-// The Inventors (wiki : The Inventors.txt) : John et Jane Wulfrum, duo de boss d'avant Hardmode, le premier du jeu.
-// Invoqués par une Draedon Power Cell sur un Wulfrum Signal Transmitter (Content/Tiles/WulfrumSignalTransmitter.cs).
+// The Inventors (wiki: The Inventors.txt): John and Jane Wulfrum, pre-Hardmode boss duo, the first in the game.
+// Summoned with a Draedon Power Cell on a Wulfrum Signal Transmitter (Content/Tiles/WulfrumSignalTransmitter.cs).
 
 namespace CalamityFandom.Content.NPCs.Inventors
 {
     /// <summary>
-    /// Base commune : vie et dégâts par difficulté (page), seuils de 75/50/25 % qui débloquent les attaques, bouclier
-    /// invincible pour celui qui a dépassé un seuil avant l'autre, saut vers l'autre s'ils sont trop loin, départ quand
-    /// il n'y a plus de cible.
+    /// Shared base: life and damage by difficulty (page), 75/50/25% thresholds that unlock attacks, invincible
+    /// shield for the one who passed a threshold before the other, jump toward the other if they are too far apart, leaving when
+    /// there is no more target.
     /// </summary>
     public abstract class InventorBase : ModNPC
     {
         protected abstract int Defense { get; }
 
-        /// <summary>L'autre inventeur (index dans Main.npc, -1 s'il est mort).</summary>
+        /// <summary>The other inventor (index in Main.npc, -1 if dead).</summary>
         public int Partner = -1;
         private int farTimer;
         private bool saidHalf;
 
         protected Player Target => Main.player[NPC.target];
 
-        /// <summary>Nombre de seuils passés (0 à 3) ; en Death Mode, une série d'attaques d'avance (page).</summary>
+        /// <summary>Number of thresholds passed (0 to 3); in Death Mode, one series of attacks ahead (page).</summary>
         public int Phase
         {
             get
@@ -50,16 +50,16 @@ namespace CalamityFandom.Content.NPCs.Inventors
 
         private int RawPhase => NPC.life / (float)NPC.lifeMax <= 0.25f ? 3 : NPC.life / (float)NPC.lifeMax <= 0.5f ? 2 : NPC.life / (float)NPC.lifeMax <= 0.75f ? 1 : 0;
 
-        /// <summary>Bouclier : ce boss a passé plus de seuils que l'autre, encore vivant.</summary>
+        /// <summary>Shield: this boss has passed more thresholds than the other, still alive.</summary>
         public bool Shielded => PartnerNPC is NPC p && RawPhase > ((InventorBase)p.ModNPC).RawPhase;
 
         public NPC PartnerNPC => Partner >= 0 && Main.npc[Partner].active && Main.npc[Partner].ModNPC is InventorBase ? Main.npc[Partner] : null;
 
-        /// <summary>Valeur selon la difficulté : normal, Expert, Revengeance, Death (modèle {{dv}} du wiki).</summary>
+        /// <summary>Value by difficulty: normal, Expert, Revengeance, Death (wiki {{dv}} template).</summary>
         public static int Dv(int normal, int expert, int rev, int death) =>
             CalamityWorld.death ? death : CalamityWorld.revenge ? rev : Main.expertMode ? expert : normal;
 
-        /// <summary>Dégâts d'un projectile ennemi : le jeu les multiplie en Expert et en Master, on vise la valeur du wiki.</summary>
+        /// <summary>Enemy projectile damage: the game multiplies it in Expert and Master, we aim for the wiki value.</summary>
         public static int ProjDamage(int normal, int expert, int rev, int death) =>
             Math.Max(1, (int)(Dv(normal, expert, rev, death) / Math.Max(1f, Main.GameModeInfo.EnemyDamageMultiplier)));
 
@@ -124,7 +124,7 @@ namespace CalamityFandom.Content.NPCs.Inventors
         {
             if (NPC.target < 0 || NPC.target == 255 || Target.dead || !Target.active)
                 NPC.TargetClosest();
-            // Plus de cible : ils partent en courant
+            // No more target: they run away
             if (Target.dead || !Target.active || Vector2.Distance(Target.Center, NPC.Center) > 6000f)
             {
                 NPC.velocity.X = MathHelper.Lerp(NPC.velocity.X, 8f * (NPC.Center.X < Main.maxTilesX * 8f ? -1f : 1f), 0.1f);
@@ -139,7 +139,7 @@ namespace CalamityFandom.Content.NPCs.Inventors
                 saidHalf = true;
                 Say(HalfQuote, Color.LimeGreen);
             }
-            // Trop loin de l'autre trop longtemps : celui qui est le plus loin du joueur saute vers l'autre (page, Notes)
+            // Too far from the other for too long: the one farthest from the player jumps toward the other (page, Notes)
             if (PartnerNPC is NPC partner && Vector2.Distance(partner.Center, NPC.Center) > 900f
                 && Vector2.Distance(NPC.Center, Target.Center) > Vector2.Distance(partner.Center, Target.Center))
             {
@@ -158,7 +158,7 @@ namespace CalamityFandom.Content.NPCs.Inventors
                 NPC.spriteDirection = NPC.direction = Math.Sign(NPC.velocity.X);
         }
 
-        /// <summary>Marche vers une position, saute devant un obstacle ou si la cible est au-dessus.</summary>
+        /// <summary>Walks toward a position, jumps in front of an obstacle or if the target is above.</summary>
         protected void Walk(Vector2 goal, float speed, float accel = 0.15f)
         {
             float dir = Math.Sign(goal.X - NPC.Center.X);
@@ -187,7 +187,7 @@ namespace CalamityFandom.Content.NPCs.Inventors
             spriteBatch.Draw(tex, pos, null, NPC.GetAlpha(drawColor), NPC.rotation, new Vector2(tex.Width / 2f, tex.Height), NPC.scale, fx, 0f);
             if (Shielded)
             {
-                // Bouclier d'énergie
+                // Energy shield
                 float pulse = 0.5f + 0.2f * (float)Math.Sin(Main.GlobalTimeWrappedHourly * 6f);
                 spriteBatch.Draw(tex, pos + new Vector2(0f, 4f), null, new Color(120, 255, 120, 0) * pulse, NPC.rotation,
                     new Vector2(tex.Width / 2f, tex.Height), NPC.scale * 1.25f, fx, 0f);
@@ -216,19 +216,19 @@ namespace CalamityFandom.Content.NPCs.Inventors
 
         public override void ModifyNPCLoot(NPCLoot npcLoot)
         {
-            // Le butin n'arrive qu'avec le second inventeur (ou quand ils sont apprivoisés)
+            // The loot only comes with the second inventor (or when they are tamed)
             var last = new LeadingConditionRule(new LastInventorCondition());
             last.OnSuccess(ItemDropRule.BossBag(ModContent.ItemType<InventorsBag>()));
             var normal = new LeadingConditionRule(new Conditions.NotExpert());
             InventorsBag.AddContents(normal);
             last.OnSuccess(normal);
             last.OnSuccess(ItemDropRule.Common(ItemID.LesserHealingPotion, 1, 8, 14));
-            // Trophées (10 % chacun, page : « John/Jane Egbert Trophy », images « Wulfrum » de la page Trophies)
+            // Trophies (10% each, page: "John/Jane Egbert Trophy", "Wulfrum" images from the Trophies page)
             foreach (string trophy in new[] { "JohnWulfrumTrophy", "JaneWulfrumTrophy" })
                 if (ModContent.TryFind<ModItem>("CalamityFandom", trophy, out var t))
                     last.OnSuccess(ItemDropRule.Common(t.Type, 10));
             npcLoot.Add(last);
-            // Récompense du Taming (page Taming : Wulfrum Hardhat, « Pacifist Drop »)
+            // Taming reward (Taming page: Wulfrum Hardhat, "Pacifist Drop")
             var tamed = new LeadingConditionRule(new TamedCondition());
             tamed.OnSuccess(ItemDropRule.Common(ModContent.ItemType<Items.Armor.WulfrumHardhat>()));
             npcLoot.Add(tamed);
@@ -237,7 +237,7 @@ namespace CalamityFandom.Content.NPCs.Inventors
         public override void BossLoot(ref string name, ref int potionType) => potionType = ItemID.None;
     }
 
-    /// <summary>Vrai pour le dernier inventeur en vie, ou pendant un apprivoisement.</summary>
+    /// <summary>True for the last inventor alive, or during a taming.</summary>
     public class LastInventorCondition : IItemDropRuleCondition
     {
         public bool CanDrop(DropAttemptInfo info) =>
@@ -249,9 +249,9 @@ namespace CalamityFandom.Content.NPCs.Inventors
     }
 
     /// <summary>
-    /// Wiki: The Inventors.txt — John Wulfrum : avance et saute vers le joueur ; à 75 %, court et fonce à l'horizontale ;
-    /// à 50 %, tire des Wulfrum Bolts au début et à la fin de chaque ruée ; à 25 %, se charge, saute par-dessus le joueur et
-    /// retombe lourdement. Revengeance : ruées dans toutes les directions.
+    /// Wiki: The Inventors.txt — John Wulfrum: walks and jumps toward the player; at 75%, runs and rushes horizontally;
+    /// at 50%, shoots Wulfrum Bolts at the start and end of each dash; at 25%, charges up, jumps over the player and
+    /// lands heavily. Revengeance: dashes in all directions.
     /// </summary>
     [AutoloadBossHead]
     public class JohnWulfrum : InventorBase
@@ -260,7 +260,7 @@ namespace CalamityFandom.Content.NPCs.Inventors
         protected override string HalfQuote => "JohnHalf";
 
         private ref float Timer => ref NPC.ai[0];
-        private ref float State => ref NPC.ai[1];   // 0 marche, 1 ruée, 2 charge du saut, 3 saut, 4 retombée
+        private ref float State => ref NPC.ai[1];   // 0 walk, 1 dash, 2 jump charge, 3 jump, 4 landing
 
         public override void SetDefaults()
         {
@@ -300,7 +300,7 @@ namespace CalamityFandom.Content.NPCs.Inventors
                         Switch(1);
                     break;
                 case 1:
-                    // Ruée : 30 images, horizontale (toutes directions en Revengeance)
+                    // Dash: 30 frames, horizontal (all directions in Revengeance)
                     NPC.Calamity().canBreakPlayerDefense = true;
                     if (Timer == 1f)
                     {
@@ -330,7 +330,7 @@ namespace CalamityFandom.Content.NPCs.Inventors
                         Dust.NewDustDirect(NPC.position, NPC.width, NPC.height, DustID.Electric, 0f, -2f).noGravity = true;
                     if (Timer >= 60f)
                     {
-                        // Saut par-dessus le joueur
+                        // Jump over the player
                         float dx = Target.Center.X - NPC.Center.X;
                         NPC.velocity = new Vector2(MathHelper.Clamp(dx / 40f, -16f, 16f), -15f);
                         SoundEngine.PlaySound(SoundID.Item14 with { Volume = 0.5f }, NPC.Center);
@@ -376,10 +376,10 @@ namespace CalamityFandom.Content.NPCs.Inventors
     }
 
     /// <summary>
-    /// Wiki: The Inventors.txt — Jane Wulfrum : se tient derrière John et tire des flèches (Wulfrum Arrows qui éclatent en
-    /// éclats en Expert) ; à 75 %, lance des Wulfrum Knives en éventail ; à 50 %, tire au Wulfrum Blunderbuss et frappe à
-    /// l'épée si le joueur est tout près ; à 25 %, les couteaux deviennent des Wulfrum Shock Cutters. Revengeance : bouge
-    /// toujours en tirant.
+    /// Wiki: The Inventors.txt — Jane Wulfrum: stays behind John and shoots arrows (Wulfrum Arrows that burst into
+    /// shards in Expert); at 75%, throws Wulfrum Knives in a fan; at 50%, fires the Wulfrum Blunderbuss and strikes with
+    /// the sword if the player is very close; at 25%, the knives become Wulfrum Shock Cutters. Revengeance: always moves
+    /// while shooting.
     /// </summary>
     [AutoloadBossHead]
     public class JaneWulfrum : InventorBase
@@ -401,7 +401,7 @@ namespace CalamityFandom.Content.NPCs.Inventors
         protected override void Attack()
         {
             float speed = 2.6f * (CalamityWorld.death ? 1.4f : 1f);
-            // Derrière John, à l'opposé du joueur
+            // Behind John, opposite the player
             Vector2 goal = PartnerNPC is NPC john
                 ? john.Center + new Vector2(Math.Sign(john.Center.X - Target.Center.X) * 120f, 0f)
                 : Target.Center + new Vector2(Math.Sign(NPC.Center.X - Target.Center.X) * 260f, 0f);
@@ -431,14 +431,14 @@ namespace CalamityFandom.Content.NPCs.Inventors
                 Vector2 dir = NPC.SafeDirectionTo(Target.Center);
                 if (blunder)
                 {
-                    // Wulfrum Blunderbuss : gerbe de 5 plombs
+                    // Wulfrum Blunderbuss: spray of 5 pellets
                     SoundEngine.PlaySound(SoundID.Item36, NPC.Center);
                     for (int i = 0; i < 5; i++)
                         Shoot(NPC.Center, dir.RotatedByRandom(0.3f) * Main.rand.NextFloat(8f, 11f), ModContent.ProjectileType<BlunderPellet>(), ProjDamage(5, 8, 16, 20));
                 }
                 else
                 {
-                    // Éventail de Wulfrum Knives (Shock Cutters à 25 %)
+                    // Fan of Wulfrum Knives (Shock Cutters at 25%)
                     SoundEngine.PlaySound(SoundID.Item1, NPC.Center);
                     int type = Phase >= 3 ? ModContent.ProjectileType<InventorCutter>() : ModContent.ProjectileType<InventorKnife>();
                     int dmg = Phase >= 3 ? ProjDamage(10, 16, 20, 25) : ProjDamage(5, 8, 16, 20);
@@ -447,7 +447,7 @@ namespace CalamityFandom.Content.NPCs.Inventors
                 }
             }
 
-            // Épée si le joueur est tout près (à partir de 50 %)
+            // Sword if the player is very close (from 50%)
             if (Phase >= 2 && --SwordTimer <= 0f && Vector2.Distance(Target.Center, NPC.Center) < 90f)
             {
                 SwordTimer = 60f;
@@ -459,7 +459,7 @@ namespace CalamityFandom.Content.NPCs.Inventors
         private float ArrowRate => (CalamityWorld.revenge ? 45f : Main.expertMode ? 60f : 75f) / (CalamityWorld.death ? 1.3f : 1f);
     }
 
-    /// <summary>« Downed » des Inventors, sauvegardé avec le monde.</summary>
+    /// <summary>"Downed" flag of the Inventors, saved with the world.</summary>
     public class InventorsDowned : ModSystem
     {
         public static bool Downed;
@@ -479,7 +479,7 @@ namespace CalamityFandom.Content.NPCs.Inventors
         public override void NetReceive(BinaryReader reader) => Downed = reader.ReadBoolean();
     }
 
-    /// <summary>Sac des Inventors (page Treasure Bag / butin de la page) : Metabolic Converter en Revengeance.</summary>
+    /// <summary>Inventors bag (Treasure Bag page / page loot): Metabolic Converter in Revengeance.</summary>
     public class InventorsBag : ModItem
     {
         public override string Texture => "CalamityFandom/Content/Items/TreasureBags/InventorsBag";
@@ -514,25 +514,25 @@ namespace CalamityFandom.Content.NPCs.Inventors
         }
 
         /// <summary>
-        /// Contenu commun au sac et au butin normal. [choix] Les noms « Egbert » de la page (vandalisme) sont remplacés par
-        /// les objets Wulfrum qu'ils déforment (noms de la page Treasure Bag) : Metal Scrap, Energy Core, Energy Orb, et une
-        /// arme parmi Screwdriver, Blunderbuss, Prosthesis, Fusion Array, Shock Cutter (08/12 : les deux premières manquaient).
-        /// TODO Wulfrum Grappling Gun (100 %, ligne de la page Hooks) : pas encore d'objet, sprite à dessiner.
+        /// Contents shared by the bag and the normal loot. [choix] The page's "Egbert" names (vandalism) are replaced by
+        /// the Wulfrum items they distort (names from the Treasure Bag page): Metal Scrap, Energy Core, Energy Orb, and one
+        /// weapon among Screwdriver, Blunderbuss, Prosthesis, Fusion Array, Shock Cutter (08/12: the first two were missing).
+        /// TODO Wulfrum Grappling Gun (100%, line from the Hooks page): no item yet, sprite to draw.
         /// </summary>
         public static void AddContents(IItemDropRule rule)
         {
             rule.OnSuccess(ItemDropRule.Common(ModContent.ItemType<CalamityMod.Items.Materials.WulfrumMetalScrap>(), 1, 16, 26));
             rule.OnSuccess(ItemDropRule.Common(ModContent.ItemType<CalamityMod.Items.Materials.EnergyCore>(), 1, 1, 2));
-            // Les tables de butin se remplissent avant les recettes : types directs (Energy Orb = matériau généré du wiki,
-            // Conquest Fragment = Pearl Shard renommé)
+            // Loot tables are filled before the recipes: direct types (Energy Orb = generated wiki material,
+            // Conquest Fragment = renamed Pearl Shard)
             if (ModContent.TryFind<ModItem>("CalamityFandom", "EnergyOrb", out var orb))
                 rule.OnSuccess(ItemDropRule.Common(orb.Type));
             rule.OnSuccess(ItemDropRule.Common(ModContent.ItemType<CalamityMod.Items.Materials.PearlShard>()));
-            // Masques (1 sur 7 chacun, page : « John/Jane Egbert Mask » ; page Boss Masks : John/Jane Wulfrum Mask)
+            // Masks (1 in 7 each, page: "John/Jane Egbert Mask"; Boss Masks page: John/Jane Wulfrum Mask)
             foreach (string mask in new[] { "JohnWulfrumMask", "JaneWulfrumMask" })
                 if (ModContent.TryFind<ModItem>("CalamityFandom", mask, out var m))
                     rule.OnSuccess(ItemDropRule.Common(m.Type, 7));
-            // une arme parmi les 5 de la page (Treasure Bag : Screwdriver, Blunderbuss, Prosthesis, Fusion Array, Shock Cutter)
+            // one weapon among the 5 from the page (Treasure Bag: Screwdriver, Blunderbuss, Prosthesis, Fusion Array, Shock Cutter)
             rule.OnSuccess(ItemDropRule.OneFromOptions(1, ModContent.ItemType<CalamityMod.Items.Weapons.Melee.WulfrumScrewdriver>(),
                 ModContent.ItemType<CalamityMod.Items.Weapons.Ranged.WulfrumBlunderbuss>(),
                 ModContent.ItemType<CalamityMod.Items.Weapons.Magic.WulfrumProsthesis>(),
@@ -561,7 +561,7 @@ namespace CalamityFandom.Content.NPCs.Inventors
         public string GetConditionDescription() => Language.GetTextValue("Mods.CalamityFandom.Inventors.RevCondition");
     }
 
-    /// <summary>Wulfrum Bolt de John (texture de l'énergie Wulfrum de Calamity).</summary>
+    /// <summary>John's Wulfrum Bolt (texture of Calamity's Wulfrum energy).</summary>
     public class InventorBolt : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/Summon/WulfrumEnergyBurst";
@@ -583,7 +583,7 @@ namespace CalamityFandom.Content.NPCs.Inventors
         }
     }
 
-    /// <summary>Wulfrum Arrow de Jane (Expert) : éclate en 3 éclats à l'impact.</summary>
+    /// <summary>Jane's Wulfrum Arrow (Expert): bursts into 3 shards on impact.</summary>
     public class WulfrumArrowHostile : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.WoodenArrowHostile;
@@ -615,7 +615,7 @@ namespace CalamityFandom.Content.NPCs.Inventors
         }
     }
 
-    /// <summary>Éclat Wulfrum (des flèches) et plomb du Blunderbuss.</summary>
+    /// <summary>Wulfrum shard (from the arrows) and Blunderbuss pellet.</summary>
     public class WulfrumShardHostile : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.CrystalShard;
@@ -654,7 +654,7 @@ namespace CalamityFandom.Content.NPCs.Inventors
         public override Color? GetAlpha(Color lightColor) => null;
     }
 
-    /// <summary>Wulfrum Knife lancé par Jane (texture du Wulfrum Knife de Calamity).</summary>
+    /// <summary>Wulfrum Knife thrown by Jane (texture of Calamity's Wulfrum Knife).</summary>
     public class InventorKnife : ModProjectile
     {
         public override string Texture => "CalamityMod/Items/Weapons/Rogue/WulfrumKnife";
@@ -674,7 +674,7 @@ namespace CalamityFandom.Content.NPCs.Inventors
         }
     }
 
-    /// <summary>Wulfrum Shock Cutter lancé par Jane (à 25 %).</summary>
+    /// <summary>Wulfrum Shock Cutter thrown by Jane (at 25%).</summary>
     public class InventorCutter : InventorKnife
     {
         public override string Texture => "CalamityFandom/Content/Items/Weapons/Rogue/WulfrumShockCutter";
@@ -688,7 +688,7 @@ namespace CalamityFandom.Content.NPCs.Inventors
         }
     }
 
-    /// <summary>Coup d'épée Wulfrum de Jane : zone devant elle pendant 12 images (dégâts de défense).</summary>
+    /// <summary>Jane's Wulfrum sword strike: area in front of her for 12 frames (defense damage).</summary>
     public class JaneSwordSwipe : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -717,8 +717,8 @@ namespace CalamityFandom.Content.NPCs.Inventors
     }
 
     /// <summary>
-    /// Taming (page Taming) : « Give the Inventors a Diamond Ring » — la Diamond Ring s'utilise près de John ou de Jane
-    /// (à 15 blocs), elle est donnée (consommée) et l'apprivoisement est fait.
+    /// Taming (Taming page): "Give the Inventors a Diamond Ring" — the Diamond Ring is used near John or Jane
+    /// (within 15 blocks), it is given (consumed) and the taming is done.
     /// </summary>
     public class InventorsDiamondRing : GlobalItem
     {

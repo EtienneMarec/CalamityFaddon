@@ -19,18 +19,18 @@ using Terraria.ModLoader;
 using Terraria.ModLoader.IO;
 using Terraria.ObjectData;
 
-// Town Slimes (lot du 03/12). Le wiki n'a qu'une image fixe par slime : on la dessine en sautillant (écrasée / étirée).
+// Town Slimes (batch of 03/12). The wiki has only one fixed image per slime: it is drawn hopping (squashed / stretched).
 
 namespace CalamityFandom.Content.NPCs.TownSlimes
 {
     /// <summary>
-    /// Slime de ville du wiki : PNJ de ville (maison, carte, caresses comme les Town Slimes de Terraria), noms et répliques
-    /// de la page. Débloqué une fois pour toutes par l'événement de la page, puis il revient comme un PNJ de ville.
+    /// Wiki town slime: town NPC (house, map, petting like Terraria's Town Slimes), names and lines
+    /// from the page. Unlocked once and for all by the page's event, then it comes back like a town NPC.
     /// </summary>
     [AutoloadHead]
     public abstract class TownSlime : ModNPC
     {
-        /// <summary>Noms de la page.</summary>
+        /// <summary>Names from the page.</summary>
         protected abstract string[] Names { get; }
         protected virtual int QuoteCount => 3;
         public abstract int Index { get; }
@@ -83,7 +83,7 @@ namespace CalamityFandom.Content.NPCs.TownSlimes
         public override bool PreDraw(SpriteBatch spriteBatch, Vector2 screenPos, Color drawColor)
         {
             Texture2D tex = TextureAssets.Npc[Type].Value;
-            // Sautillement : écrasé au sol, étiré en l'air
+            // Hopping: squashed on the ground, stretched in the air
             float stretch = MathHelper.Clamp(-NPC.velocity.Y * 0.04f, -0.15f, 0.2f);
             if (NPC.velocity.Y == 0f)
                 stretch = (float)Math.Sin(Main.GlobalTimeWrappedHourly * 4f + NPC.whoAmI) * 0.04f;
@@ -105,7 +105,7 @@ namespace CalamityFandom.Content.NPCs.TownSlimes
         protected virtual Color DustColor => Color.White;
     }
 
-    /// <summary>Wiki: Town Slimes.txt — Ninja Slime : lancer un Shuriken sur un Blight Slime (pré-Hardmode).</summary>
+    /// <summary>Wiki: Town Slimes.txt — Ninja Slime: throw a Shuriken at a Blight Slime (pre-Hardmode).</summary>
     [AutoloadHead]
     public class NinjaSlime : TownSlime
     {
@@ -114,7 +114,7 @@ namespace CalamityFandom.Content.NPCs.TownSlimes
         protected override Color DustColor => new(60, 60, 70);
     }
 
-    /// <summary>Cataraslime : peut apparaître quand on tue un slime pendant une Blood Moon en Revengeance (pré-Hardmode).</summary>
+    /// <summary>Cataraslime: can appear when killing a slime during a Blood Moon in Revengeance (pre-Hardmode).</summary>
     [AutoloadHead]
     public class Cataraslime : TownSlime
     {
@@ -123,7 +123,7 @@ namespace CalamityFandom.Content.NPCs.TownSlimes
         protected override Color DustColor => new(160, 20, 30);
     }
 
-    /// <summary>Astro Slime : casser le Strange Meteorite de l'Astral Infection (Hardmode).</summary>
+    /// <summary>Astro Slime: break the Strange Meteorite of the Astral Infection (Hardmode).</summary>
     [AutoloadHead]
     public class AstroSlime : TownSlime
     {
@@ -132,7 +132,7 @@ namespace CalamityFandom.Content.NPCs.TownSlimes
         protected override Color DustColor => new(120, 90, 200);
     }
 
-    /// <summary>Toxic Slime : ouvrir une caisse du Sulphurous Sea dans ce biome après l'Aquatic Scourge (Hardmode).</summary>
+    /// <summary>Toxic Slime: open a Sulphurous Sea crate in that biome after the Aquatic Scourge (Hardmode).</summary>
     [AutoloadHead]
     public class ToxicSlime : TownSlime
     {
@@ -141,7 +141,7 @@ namespace CalamityFandom.Content.NPCs.TownSlimes
         protected override Color DustColor => new(140, 170, 60);
     }
 
-    /// <summary>Stiriatic Slime : lancer une Stiriatic Bar sur un Stiriatic Walkie (après la Moon Lord).</summary>
+    /// <summary>Stiriatic Slime: throw a Stiriatic Bar at a Stiriatic Walkie (after the Moon Lord).</summary>
     [AutoloadHead]
     public class StiriaticSlime : TownSlime
     {
@@ -150,7 +150,7 @@ namespace CalamityFandom.Content.NPCs.TownSlimes
         protected override Color DustColor => new(150, 150, 160);
     }
 
-    /// <summary>Threatening Slime : un slime de ville qui subit Eradication (après la Moon Lord).</summary>
+    /// <summary>Threatening Slime: a town slime that suffers Eradication (after the Moon Lord).</summary>
     [AutoloadHead]
     public class ThreateningSlime : TownSlime
     {
@@ -160,12 +160,12 @@ namespace CalamityFandom.Content.NPCs.TownSlimes
     }
 
     /// <summary>
-    /// Déblocage des slimes de ville (sauvegardé par monde) et événements de la page.
-    /// [choix] Chaque événement fait apparaître le slime sur place (ou transforme la créature visée) s'il n'est pas déjà là ;
-    /// Cataraslime : 1 chance sur 20 par slime tué ; Toxic Slime : la « Suspicious Crate » n'a pas de page
-    /// (docs/OBJETS_CITES.md), on prend la caisse du Sulphurous Sea (Abyssal Crate) en attendant ; Stiriatic Slime : la barre
-    /// lancée (objet au sol) qui touche le Walkie est consommée ; Threatening Slime : Eradication sur un slime de ville,
-    /// quelle que soit la source (aucune arme du wiki ne l'inflige pour l'instant).
+    /// Town slime unlocks (saved per world) and events from the page.
+    /// [choix] Each event spawns the slime on the spot (or transforms the targeted creature) if it is not already there;
+    /// Cataraslime: 1 chance in 20 per slime killed; Toxic Slime: the "Suspicious Crate" has no page
+    /// (docs/OBJETS_CITES.md), the Sulphurous Sea crate (Abyssal Crate) is used meanwhile; Stiriatic Slime: the thrown
+    /// bar (item on the ground) that touches the Walkie is consumed; Threatening Slime: Eradication on a town slime,
+    /// whatever the source (no wiki weapon inflicts it for now).
     /// </summary>
     public class TownSlimeSystem : ModSystem
     {
@@ -204,7 +204,7 @@ namespace CalamityFandom.Content.NPCs.TownSlimes
                 Unlocked[i] = reader.ReadBoolean();
         }
 
-        /// <summary>Débloque le slime et le fait apparaître à cet endroit s'il n'existe pas encore (serveur / solo).</summary>
+        /// <summary>Unlocks the slime and spawns it at this spot if it does not exist yet (server / single player).</summary>
         public static void Unlock<T>(Vector2 at, NPC transform = null) where T : TownSlime
         {
             if (Main.netMode == NetmodeID.MultiplayerClient)
@@ -229,7 +229,7 @@ namespace CalamityFandom.Content.NPCs.TownSlimes
         {
             if (Main.netMode == NetmodeID.MultiplayerClient || Main.GameUpdateCount % 10 != 0)
                 return;
-            // Stiriatic Bar lancée sur un Stiriatic Walkie
+            // Stiriatic Bar thrown at a Stiriatic Walkie
             int bar = WikiRecipes.ResolveItem("Stiriatic Bar");
             if (bar <= 0)
                 return;
@@ -291,10 +291,10 @@ namespace CalamityFandom.Content.NPCs.TownSlimes
     // ------------------------------------------------------------------ Strange Meteorite
 
     /// <summary>
-    /// Wiki: Strange Meteorite.txt — tombe du ciel dans l'Astral Infection la nuit (jamais pendant un boss), inflige 9999
-    /// dégâts aux ennemis qu'il touche en tombant ; cassé, il libère l'Astro Slime. Il flotte un peu au-dessus du sol.
-    /// [choix] Une chance sur 20 000 par image et par joueur dans l'Astral Infection (une chute toutes les ~5-6 min de nuit),
-    /// un seul à la fois dans le monde ; il tombe à 40-70 blocs du joueur. Ne donne aucun objet.
+    /// Wiki: Strange Meteorite.txt — falls from the sky in the Astral Infection at night (never during a boss), deals 9999
+    /// damage to enemies it touches while falling; broken, it releases the Astro Slime. It floats a little above the ground.
+    /// [choix] A 1 in 20,000 chance per frame and per player in the Astral Infection (one fall every ~5-6 min at night),
+    /// only one at a time in the world; it falls 40-70 blocks from the player. Gives no item.
     /// </summary>
     public class StrangeMeteoriteFall : ModProjectile
     {
@@ -402,7 +402,7 @@ namespace CalamityFandom.Content.NPCs.TownSlimes
             }
         }
 
-        /// <summary>Un seul Strange Meteorite posé à la fois près du joueur (200 blocs).</summary>
+        /// <summary>Only one Strange Meteorite placed at a time near the player (200 blocks).</summary>
         private static bool AnyMeteoriteNear(Player player)
         {
             int type = ModContent.TileType<StrangeMeteoriteTile>();

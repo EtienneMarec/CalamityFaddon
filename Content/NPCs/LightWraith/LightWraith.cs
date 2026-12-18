@@ -13,12 +13,12 @@ using Terraria.Utilities;
 namespace CalamityFandom.Content.NPCs.LightWraith
 {
     /// <summary>
-    /// Wiki: Light Wraith.txt — PNJ de ville (1 000 000 PV, 0 défense, pas de recul) toujours nommé Guarian, qui arrive dès
-    /// qu'une maison est libre. Se défend avec des orbes de lumière qui tirent sur les ennemis. Bouton « Next Target » :
-    /// réplique sur le prochain boss de la progression (liste de la page, dans l'ordre). Répliques de la page.
-    /// [choix] Purified n'a pas de page : les tirs infligent Holy Flames. Orbe : vole 2 s vers l'ennemi en tirant un trait de
-    /// lumière toutes les 20 images. Next Target saute les boss du mod qui n'existent pas (Monstro, The Scrapyard Ensemble)
-    /// et, une fois la liste finie (après le Wall of Flesh), dit une réplique écrite ici. Pas de Nightmare Mode (pas fait).
+    /// Wiki: Light Wraith.txt — town NPC (1,000,000 HP, 0 defense, no knockback) always named Guarian, who arrives as soon as
+    /// a house is free. Defends himself with light orbs that shoot at enemies. "Next Target" button:
+    /// line about the next boss in the progression (list from the page, in order). Lines from the page.
+    /// [choix] Purified has no page: the shots inflict Holy Flames. Orb: flies 2 s toward the enemy, firing a light
+    /// beam every 20 frames. Next Target skips the mod's bosses that do not exist (Monstro, The Scrapyard Ensemble)
+    /// and, once the list is done (after the Wall of Flesh), says a line written here. No Nightmare Mode (not done).
     /// </summary>
     [AutoloadHead]
     public class LightWraith : WikiVendor
@@ -64,7 +64,7 @@ namespace CalamityFandom.Content.NPCs.LightWraith
                 Main.npcChatText = Line("Target." + NextTarget());
         }
 
-        /// <summary>Clé de la réplique « Next Target » : premier boss de la liste de la page pas encore vaincu.</summary>
+        /// <summary>Key of the "Next Target" line: first boss in the page's list not yet defeated.</summary>
         public static string NextTarget()
         {
             (bool done, string key)[] list =
@@ -169,7 +169,7 @@ namespace CalamityFandom.Content.NPCs.LightWraith
         public override void TownNPCAttackMagic(ref float auraLightMultiplier) => auraLightMultiplier = 1.5f;
     }
 
-    /// <summary>Orbe de lumière du Light Wraith : avance lentement 2 s et tire un trait de lumière sur l'ennemi le plus proche.</summary>
+    /// <summary>Light Wraith light orb: moves slowly for 2 s and fires a light beam at the nearest enemy.</summary>
     public class LightWraithOrb : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -205,7 +205,7 @@ namespace CalamityFandom.Content.NPCs.LightWraith
         }
     }
 
-    /// <summary>Trait de lumière de l'orbe : Holy Flames 3 s (Purified n'a pas de page).</summary>
+    /// <summary>Orb light beam: Holy Flames 3 s (Purified has no page).</summary>
     public class LightWraithBolt : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";

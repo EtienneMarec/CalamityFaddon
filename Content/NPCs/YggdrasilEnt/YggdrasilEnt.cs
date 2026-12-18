@@ -12,20 +12,20 @@ using Terraria.ID;
 using Terraria.ModLoader;
 using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 
-// Lot du 04/12 (122) : Yggdrasil Ent, mini-boss rare du Hallow et de l'Underworld après le Moon Lord. Butin et éléments :
-// WikiLoot et ElementData, par le nom.
+// Batch of 04/12 (122): Yggdrasil Ent, rare mini-boss of the Hallow and the Underworld after the Moon Lord. Loot and elements:
+// WikiLoot and ElementData, by name.
 
 namespace CalamityFandom.Content.NPCs.YggdrasilEnt
 {
     /// <summary>
-    /// Wiki: Yggdrasil Ent.txt — 38 000 / 76 000 PV, 20 défense, 10 % de DR, 180 dégâts de contact, Holy Flames 2 s,
-    /// immunisé à Confused, Poisoned et Holy Flames. Immobile ; il attaque quand on le frappe ou si le joueur a une Bloody
-    /// Vein équipée : de longues épines (racines, 120 / 240) arrivent de directions au hasard hors de l'écran vers le
-    /// joueur. Sous 50 % de vie, il appelle trois Crackling. Lâche la Profaned Shard (WikiLoot).
-    /// [choix] Apparition : Hallow ou Underworld après le Moon Lord, poids 0,01, un seul à la fois. Bloody Vein : comme pour
-    /// The Derellect (emplacement de familier ou inventaire), à moins de 100 blocs. Une épine toutes les 0,75 s (0,5 s sous
-    /// 50 %), 16 px/image, Holy Flames 2 s aussi ; il se calme si le joueur meurt ou s'éloigne à plus de 250 blocs.
-    /// [technique] Épines : textures de la Vilethorn de Terraria teintées couleur Pearlwood (pas d'image sur le wiki).
+    /// Wiki: Yggdrasil Ent.txt — 38,000 / 76,000 HP, 20 defense, 10% DR, 180 contact damage, Holy Flames 2 s,
+    /// immune to Confused, Poisoned and Holy Flames. Motionless; it attacks when hit or if the player has a Bloody
+    /// Vein equipped: long thorns (roots, 120 / 240) come from random directions off screen toward the
+    /// player. Below 50% life, it calls three Cracklings. Drops the Profaned Shard (WikiLoot).
+    /// [choix] Spawn: Hallow or Underworld after the Moon Lord, weight 0.01, only one at a time. Bloody Vein: as for
+    /// The Derellect (pet slot or inventory), within 100 blocks. One thorn every 0.75 s (0.5 s below
+    /// 50%), 16 px/frame, Holy Flames 2 s too; it calms down if the player dies or moves more than 250 blocks away.
+    /// [technique] Thorns: Terraria's Vilethorn textures tinted Pearlwood color (no image on the wiki).
     /// </summary>
     public class YggdrasilEnt : ModNPC
     {
@@ -143,7 +143,7 @@ namespace CalamityFandom.Content.NPCs.YggdrasilEnt
         }
     }
 
-    /// <summary>Épine (racine) du Yggdrasil Ent : longue, traverse les blocs, blesse sur toute sa longueur ; Holy Flames 2 s.</summary>
+    /// <summary>Yggdrasil Ent thorn (root): long, goes through blocks, hurts along its whole length; Holy Flames 2 s.</summary>
     public class EntThorn : ModProjectile
     {
         private const int Segments = 9;

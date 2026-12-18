@@ -12,23 +12,23 @@ using Terraria.ID;
 using Terraria.ModLoader;
 using Terraria.ModLoader.Utilities;
 
-// Lot BK (29/11) : créatures (critters) du wiki et leurs appâts. Biomes pas encore dans le jeu (pas d'apparition) :
+// Batch BK (29/11): wiki critters and their baits. Biomes not in the game yet (no spawn):
 // Frozen Hell (Arctic Lacewing, Snow Fly, Scaly Foot Snail), Aether (Shimmer Skimmer, Aerbunny, Aerwhale, Phyg),
 // Sky Abyss (Enchanted Jellyfish, Weaverbug).
 
 namespace CalamityFandom.Content.NPCs.Critters
 {
     /// <summary>
-    /// Créature du wiki : IA d'une créature de Terraria (copiée), image fixe retournée selon le sens, attrapable si elle a un
-    /// objet. Les stats de l'infobox sont posées par chaque classe.
+    /// Wiki critter: AI of a Terraria critter (copied), still image flipped by direction, catchable if it has an
+    /// item. The infobox stats are set by each class.
     /// </summary>
     public abstract class WikiCritter : ModNPC
     {
-        /// <summary>PNJ de Terraria dont l'IA est reprise.</summary>
+        /// <summary>Terraria NPC whose AI is reused.</summary>
         protected abstract int Clone { get; }
         protected abstract int Life { get; }
         protected virtual int Defense => 0;
-        /// <summary>Objet de la créature attrapée (0 : on ne l'attrape pas).</summary>
+        /// <summary>Item of the caught critter (0: it cannot be caught).</summary>
         protected virtual int CatchItem => 0;
         protected virtual int Money => 0;
         protected virtual float Scale => 1f;
@@ -67,18 +67,18 @@ namespace CalamityFandom.Content.NPCs.Critters
         }
     }
 
-    /// <summary>Wiki: Arctic Lacewing.txt — papillon rare du Frozen Hell (appât 200).</summary>
+    /// <summary>Wiki: Arctic Lacewing.txt — rare butterfly of the Frozen Hell (bait 200).</summary>
     public class ArcticLacewing : WikiCritter
     {
         protected override int Clone => NPCID.Butterfly;
         protected override int Life => 5;
         protected override int CatchItem => ModContent.ItemType<Items.Critters.ArcticLacewingItem>();
 
-        // [choix] Rare dans le Frozen Hell (01/12, avec le biome)
+        // [choix] Rare in the Frozen Hell (01/12, with the biome)
         public override float SpawnChance(NPCSpawnInfo spawnInfo) => spawnInfo.Player.InModBiome<Biomes.FrozenHellBiome>() ? 0.05f : 0f;
     }
 
-    /// <summary>Wiki: Snow Fly.txt — luciole du Frozen Hell, en masse pendant les blizzards (appât 90).</summary>
+    /// <summary>Wiki: Snow Fly.txt — firefly of the Frozen Hell, in swarms during blizzards (bait 90).</summary>
     public class SnowFly : WikiCritter
     {
         protected override int Clone => NPCID.Firefly;
@@ -86,11 +86,11 @@ namespace CalamityFandom.Content.NPCs.Critters
         protected override int Defense => 1;
         protected override int CatchItem => ModContent.ItemType<Items.Critters.SnowFlyItem>();
 
-        // [choix] Frozen Hell, plus nombreuses pendant la pluie (« blizzards »)
+        // [choix] Frozen Hell, more numerous during rain ("blizzards")
         public override float SpawnChance(NPCSpawnInfo spawnInfo) => spawnInfo.Player.InModBiome<Biomes.FrozenHellBiome>() ? (Main.raining ? 0.5f : 0.15f) : 0f;
     }
 
-    /// <summary>Wiki: Scaly Foot Snail.txt — escargot du Frozen Hell, défense 50 (appât 120).</summary>
+    /// <summary>Wiki: Scaly Foot Snail.txt — snail of the Frozen Hell, 50 defense (bait 120).</summary>
     public class ScalyFootSnail : WikiCritter
     {
         protected override int Clone => NPCID.Snail;
@@ -102,7 +102,7 @@ namespace CalamityFandom.Content.NPCs.Critters
         public override float SpawnChance(NPCSpawnInfo spawnInfo) => spawnInfo.Player.InModBiome<Biomes.FrozenHellBiome>() ? 0.15f : 0f;
     }
 
-    /// <summary>Wiki: Shimmer Skimmer.txt — gerris de l'Aether (appât 22).</summary>
+    /// <summary>Wiki: Shimmer Skimmer.txt — water strider of the Aether (bait 22).</summary>
     public class ShimmerSkimmer : WikiCritter
     {
         protected override int Clone => NPCID.WaterStrider;
@@ -111,8 +111,8 @@ namespace CalamityFandom.Content.NPCs.Critters
     }
 
     /// <summary>
-    /// Wiki: Crocodile Herring.txt — poisson de l'Océan après Leviathan et Anahita (appât 20), lâche des Crocodile Scales.
-    /// [choix] Apparition 0,1 dans l'eau de l'Océan.
+    /// Wiki: Crocodile Herring.txt — Ocean fish after Leviathan and Anahita (bait 20), drops Crocodile Scales.
+    /// [choix] Spawn 0.1 in Ocean water.
     /// </summary>
     public class CrocodileHerring : WikiCritter
     {
@@ -125,8 +125,8 @@ namespace CalamityFandom.Content.NPCs.Critters
     }
 
     /// <summary>
-    /// Wiki: Minnows Prime.txt — poisson du Dungeon après le Moon Lord (appât 1, 500 PV), lâche Ectoplasm et Phantoplasm.
-    /// [choix] Apparition 0,05 dans l'eau du Dungeon.
+    /// Wiki: Minnows Prime.txt — Dungeon fish after the Moon Lord (bait 1, 500 HP), drops Ectoplasm and Phantoplasm.
+    /// [choix] Spawn 0.05 in Dungeon water.
     /// </summary>
     public class MinnowsPrime : WikiCritter
     {
@@ -137,14 +137,14 @@ namespace CalamityFandom.Content.NPCs.Critters
         public override float SpawnChance(NPCSpawnInfo spawnInfo) => spawnInfo.Water && spawnInfo.Player.ZoneDungeon && NPC.downedMoonlord ? 0.05f : 0f;
     }
 
-    /// <summary>Wiki: Aerbunny.txt — lapin de l'Aether, le jour ; White String (2,5 %), pas d'argent.</summary>
+    /// <summary>Wiki: Aerbunny.txt — Aether bunny, during the day; White String (2.5%), no money.</summary>
     public class Aerbunny : WikiCritter
     {
         protected override int Clone => NPCID.Bunny;
         protected override int Life => 5;
     }
 
-    /// <summary>Wiki: Aerwhale.txt — baleine du ciel de l'Aether, trop grande pour être attrapée : décor. [choix] Dérive lentement.</summary>
+    /// <summary>Wiki: Aerwhale.txt — Aether sky whale, too big to be caught: scenery. [choix] Drifts slowly.</summary>
     public class Aerwhale : WikiCritter
     {
         protected override int Clone => NPCID.Bunny;
@@ -170,8 +170,8 @@ namespace CalamityFandom.Content.NPCs.Critters
     }
 
     /// <summary>
-    /// Wiki: Barocrab.txt — crabe rare du fond de l'Océan, 2000 PV, 2 or ; Baroclaw (50 %) ; on peut l'attraper.
-    /// [choix] Apparition 0,005 sous l'eau de l'Océan ; la fin « Delicious Meat » n'est pas faite.
+    /// Wiki: Barocrab.txt — rare crab of the Ocean floor, 2000 HP, 2 gold; Baroclaw (50%); it can be caught.
+    /// [choix] Spawn 0.005 under Ocean water; the "Delicious Meat" ending is not done.
     /// </summary>
     public class Barocrab : WikiCritter
     {
@@ -193,7 +193,7 @@ namespace CalamityFandom.Content.NPCs.Critters
         public override float SpawnChance(NPCSpawnInfo spawnInfo) => spawnInfo.Water && spawnInfo.Player.ZoneBeach && !spawnInfo.Player.Calamity().ZoneSulphur ? 0.005f : 0f;
     }
 
-    /// <summary>Wiki: Dust Mite.txt — minuscule créature des cavernes qui vole autour de la terre ; 1 cuivre. [choix] Apparition 0,05.</summary>
+    /// <summary>Wiki: Dust Mite.txt — tiny cave creature that flies around dirt; 1 copper. [choix] Spawn 0.05.</summary>
     public class DustMite : WikiCritter
     {
         protected override int Clone => NPCID.Firefly;
@@ -206,15 +206,15 @@ namespace CalamityFandom.Content.NPCs.Critters
     }
 
     /// <summary>
-    /// Wiki: Enchanted Jellyfish.txt — méduse du Sky Abyss ; en Death, sa mort lâche de l'Abyssal Jelly qui inflige Jellified
-    /// (-10 défense, 10 s) à son tueur. [choix] Jellified = Broken Armor 10 s.
+    /// Wiki: Enchanted Jellyfish.txt — Sky Abyss jellyfish; in Death, its death drops Abyssal Jelly that inflicts Jellified
+    /// (-10 defense, 10 s) on its killer. [choix] Jellified = Broken Armor 10 s.
     /// </summary>
     public class EnchantedJellyfish : WikiCritter
     {
         protected override int Clone => NPCID.Firefly;
         protected override int Life => 100;
 
-        // [choix] Couche basse du Sky Abyss (page du biome) (03/12)
+        // [choix] Lower layer of the Sky Abyss (biome page) (03/12)
         public override float SpawnChance(NPCSpawnInfo spawnInfo) => spawnInfo.Player.InModBiome<Biomes.SkyAbyssLowerBiome>() ? 0.2f : 0f;
 
         public override void OnKill()
@@ -226,7 +226,7 @@ namespace CalamityFandom.Content.NPCs.Critters
         }
     }
 
-    /// <summary>Wiki: Phyg.txt — cochon volant rare de l'Aether, s'envole quand on approche ; Bacon 1-3, Feather 1-2, 5-10 or.</summary>
+    /// <summary>Wiki: Phyg.txt — rare flying pig of the Aether, flies off when approached; Bacon 1-3, Feather 1-2, 5-10 gold.</summary>
     public class Phyg : WikiCritter
     {
         protected override int Clone => NPCID.Bird;
@@ -234,13 +234,13 @@ namespace CalamityFandom.Content.NPCs.Critters
         protected override int Money => Item.buyPrice(gold: 7);
     }
 
-    /// <summary>Wiki: Weaverbug.txt — insecte du Sky Abyss qui marche sur les îles et s'envole quand un ennemi approche.</summary>
+    /// <summary>Wiki: Weaverbug.txt — Sky Abyss insect that walks on the islands and flies off when an enemy approaches.</summary>
     public class Weaverbug : WikiCritter
     {
         protected override int Clone => NPCID.Bird;
         protected override int Life => 100;
 
-        // [choix] Couche haute du Sky Abyss (page du biome) (03/12)
+        // [choix] Upper layer of the Sky Abyss (biome page) (03/12)
         public override float SpawnChance(NPCSpawnInfo spawnInfo) => spawnInfo.Player.InModBiome<Biomes.SkyAbyssUpperBiome>() ? 0.1f : 0f;
     }
 
@@ -261,7 +261,7 @@ namespace CalamityFandom.Content.NPCs.Critters
 
 namespace CalamityFandom.Content.Items.Critters
 {
-    /// <summary>Créature attrapée : se relâche, sert d'appât si la page en donne un.</summary>
+    /// <summary>Caught critter: can be released, serves as bait if the page gives a power.</summary>
     public abstract class WikiCritterItem : ModItem
     {
         protected abstract int Critter { get; }
@@ -329,7 +329,7 @@ namespace CalamityFandom.Content.Items.Critters
         protected override int SellCopper => 1000;
     }
 
-    /// <summary>[choix] Barocrab attrapé : pas de page d'objet ; valeur et rareté de ses 2 or et de son butin (Green).</summary>
+    /// <summary>[choix] Caught Barocrab: no item page; value and rarity from its 2 gold and its loot (Green).</summary>
     public class BarocrabItem : WikiCritterItem
     {
         protected override int Critter => ModContent.NPCType<NPCs.Critters.Barocrab>();
@@ -337,7 +337,7 @@ namespace CalamityFandom.Content.Items.Critters
         protected override int SellCopper => 20000;
     }
 
-    /// <summary>[choix] Dust Mite attrapée : pas de page d'objet.</summary>
+    /// <summary>[choix] Caught Dust Mite: no item page.</summary>
     public class DustMiteItem : WikiCritterItem
     {
         protected override int Critter => ModContent.NPCType<NPCs.Critters.DustMite>();

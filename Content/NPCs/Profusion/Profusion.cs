@@ -20,24 +20,24 @@ using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 namespace CalamityFandom.Content.NPCs.Profusion
 {
     /// <summary>
-    /// Wiki: Profusion_ the Viral God.txt — boss Godseeker (après The Starborn Moth, avant The Devourer of Gods), appelé par
-    /// l'Oddest Mushroom dans un biome de champignons lumineux. 777 000 / 888 360 / 1 300 000 PV, 40 défense, 25 % DR, pas de
-    /// dégâts de contact, Spore Soul 200 / 300 / 400 / 1000 ; immunisé à Confused, Poisoned, Venom. Pendant le combat : effet
-    /// de l'Odd Mushroom sans le bonus de dégâts, moitié du temps de vol (plus du tout en phase 2), pas de monture.
-    /// Phase 1 : Virulent Assault (salves de champignons verts d'en haut, Plague), Shroom Tree Thorns (au-dessus du joueur
-    /// puis s'écrase : piliers d'arbres-champignons épineux qui tirent de leur bulbe), Mycelian Stalactite (stalactites qui
-    /// tombent et éclatent en spores), Agaric Laser (rayon rouge qui suit le joueur et laisse des champignons rouges ; plus
-    /// lent en phase 2 sauf en Death), charges annoncées 2 / 3 fois (dégâts à la défense). Phase 2 à 50 % (65 % en
-    /// Revengeance) : plateformes dans l'espace libre, sol couvert de pics ; Corrupted Blossom (fleur qui tire des graines
-    /// en cercle 5 / 7 / 9 s, Moon Burnt = Nightwither), Mushroom Bomb Volley (4 / 5 champignons explosifs qui suivent).
-    /// Expert : charges plus rapides et plus longues, fleurs plus rapides. Revengeance : second laser, Myocordical Wheel (roue
-    /// qui rebondit 8 fois en lâchant des spores ; en Death, des fleurs à chaque rebond), Psychedelic Nuke (au-dessus d'une
-    /// plateforme : seule celle-ci protège ; puis onde de choc). Butin de la page (WikiLoot).
-    /// [choix] Rythme et vitesses (constantes et commentaires) ; tous les projectiles font les dégâts de Spore Soul (la nuke :
-    /// le double, les pics du sol : la moitié) ; plateformes : de vraies plateformes Mushroom retirées à la fin du combat ;
-    /// 50 pièces de platine (« {{pc|50}} ») ; musique Boss 2 de Terraria (Trivia : « Suliman »).
-    /// Taming [choix, à valider] (absent de la page Taming) : « god of fungal beings » : il absorbe les Glowing Mushrooms
-    /// posés au sol à moins de 10 blocs de lui ; 50 au total (30 en Calamity++).
+    /// Wiki: Profusion_ the Viral God.txt — Godseeker boss (after The Starborn Moth, before The Devourer of Gods), summoned by
+    /// the Oddest Mushroom in a glowing mushroom biome. 777,000 / 888,360 / 1,300,000 HP, 40 defense, 25% DR, no
+    /// contact damage, Spore Soul 200 / 300 / 400 / 1000; immune to Confused, Poisoned, Venom. During the fight: effect
+    /// of the Odd Mushroom without the damage bonus, half the wing time (none at all in phase 2), no mount.
+    /// Phase 1: Virulent Assault (volleys of green mushrooms from above, Plague), Shroom Tree Thorns (above the player
+    /// then slams down: thorny mushroom tree pillars that shoot from their bulb), Mycelian Stalactite (stalactites that
+    /// fall and burst into spores), Agaric Laser (red ray that follows the player and leaves red mushrooms; slower
+    /// in phase 2 except in Death), telegraphed charges 2 / 3 times (defense damage). Phase 2 at 50% (65% in
+    /// Revengeance): platforms in the open space, ground covered in spikes; Corrupted Blossom (flower that shoots seeds
+    /// in a circle 5 / 7 / 9 s, Moon Burnt = Nightwither), Mushroom Bomb Volley (4 / 5 explosive mushrooms that follow).
+    /// Expert: faster and longer charges, faster flowers. Revengeance: second laser, Myocordical Wheel (wheel
+    /// that bounces 8 times dropping spores; in Death, flowers on each bounce), Psychedelic Nuke (above a
+    /// platform: only that one protects; then shockwave). Loot from the page (WikiLoot).
+    /// [choix] Pace and speeds (constants and comments); all projectiles deal Spore Soul damage (the nuke:
+    /// double, the ground spikes: half); platforms: real Mushroom platforms removed at the end of the fight;
+    /// 50 platinum coins ("{{pc|50}}"); Terraria's Boss 2 music (Trivia: "Suliman").
+    /// Taming [choix, to be validated] (missing from the Taming page): "god of fungal beings": it absorbs Glowing Mushrooms
+    /// placed on the ground within 10 blocks of it; 50 in total (30 in Calamity++).
     /// </summary>
     [AutoloadBossHead]
     public class Profusion : ModNPC
@@ -215,7 +215,7 @@ namespace CalamityFandom.Content.NPCs.Profusion
                 Projectile.NewProjectile(NPC.GetSource_FromAI(), from, velocity, type, damage < 0 ? ShotDamage : damage, 0f, Main.myPlayer, ai0, ai1, ai2);
         }
 
-        // Virulent Assault : au-dessus du joueur, 4 salves de 5 champignons verts (Plague)
+        // Virulent Assault: above the player, 4 volleys of 5 green mushrooms (Plague)
         private void Virulent(Player p)
         {
             Hover(p, new Vector2(0f, -360f));
@@ -230,7 +230,7 @@ namespace CalamityFandom.Content.NPCs.Profusion
                 Next();
         }
 
-        // Shroom Tree Thorns : se place au-dessus du joueur, s'écrase, piliers épineux de part et d'autre
+        // Shroom Tree Thorns: gets above the player, slams down, thorny pillars on either side
         private void Thorns(Player p)
         {
             if (step == 0)
@@ -271,7 +271,7 @@ namespace CalamityFandom.Content.NPCs.Profusion
                 Next();
         }
 
-        // Mycelian Stalactite : 7 stalactites au-dessus du joueur, lâchées une à une
+        // Mycelian Stalactite: 7 stalactites above the player, dropped one by one
         private void Stalactites(Player p)
         {
             Hover(p, new Vector2(-300f * Math.Sign(p.Center.X - NPC.Center.X + 0.1f), -300f));
@@ -286,7 +286,7 @@ namespace CalamityFandom.Content.NPCs.Profusion
                 Next();
         }
 
-        // Agaric Laser : 1 s d'alerte puis rayon qui tourne vers le joueur (deux de suite en Revengeance)
+        // Agaric Laser: 1 s of warning then a ray that turns toward the player (two in a row in Revengeance)
         private void Laser(Player p)
         {
             Hover(p, new Vector2(Math.Sign(NPC.Center.X - p.Center.X + 0.1f) * 420f, -200f), 0.04f);
@@ -301,7 +301,7 @@ namespace CalamityFandom.Content.NPCs.Profusion
                 Next();
         }
 
-        // Charge : trait vers la position prévue du joueur, 2 / 3 ruées
+        // Charge: line toward the player's predicted position, 2 / 3 dashes
         private void Charge(Player p)
         {
             int charges = Main.expertMode ? 3 : 2;
@@ -321,7 +321,7 @@ namespace CalamityFandom.Content.NPCs.Profusion
                         NPC.netUpdate = true;
                     }
                     break;
-                case 1: // ruée
+                case 1: // dash
                     if (timer >= dash)
                     {
                         step++;
@@ -341,7 +341,7 @@ namespace CalamityFandom.Content.NPCs.Profusion
             }
         }
 
-        // Corrupted Blossom : deux fleurs près du joueur
+        // Corrupted Blossom: two flowers near the player
         private void Blossom(Player p)
         {
             Hover(p, new Vector2(0f, -380f));
@@ -352,7 +352,7 @@ namespace CalamityFandom.Content.NPCs.Profusion
                 Next();
         }
 
-        // Mushroom Bomb Volley : 4 / 5 champignons explosifs qui suivent le joueur
+        // Mushroom Bomb Volley: 4 / 5 explosive mushrooms that follow the player
         private void Bombs(Player p)
         {
             Hover(p, new Vector2(0f, -340f));
@@ -367,7 +367,7 @@ namespace CalamityFandom.Content.NPCs.Profusion
                 Next();
         }
 
-        // Myocordical Wheel (Revengeance) : roue qui rebondit 8 fois
+        // Myocordical Wheel (Revengeance): wheel that bounces 8 times
         private void Wheel(Player p)
         {
             Hover(p, new Vector2(0f, -340f));
@@ -377,7 +377,7 @@ namespace CalamityFandom.Content.NPCs.Profusion
                 Next();
         }
 
-        // Psychedelic Nuke (Revengeance) : au-dessus d'une plateforme, nuke ; seule cette plateforme protège ; onde de choc
+        // Psychedelic Nuke (Revengeance): above a platform, nuke; only that platform protects; shockwave
         private void Nuke(Player p)
         {
             if (step == 0)
@@ -412,7 +412,7 @@ namespace CalamityFandom.Content.NPCs.Profusion
                 Next();
         }
 
-        /// <summary>Taming : Glowing Mushrooms au sol à moins de 10 blocs, absorbés.</summary>
+        /// <summary>Taming: Glowing Mushrooms on the ground within 10 blocks, absorbed.</summary>
         private void AbsorbMushrooms()
         {
             if (Main.GameUpdateCount % 10 != 0)
@@ -465,7 +465,7 @@ namespace CalamityFandom.Content.NPCs.Profusion
                 for (int i = 1; i <= 4; i++)
                     spriteBatch.Draw(tex, NPC.Center - NPC.velocity * i * 1.5f - screenPos, NPC.frame, drawColor * (0.4f - i * 0.08f), 0f, origin, 1f, SpriteEffects.None, 0f);
             spriteBatch.Draw(tex, NPC.Center - screenPos, NPC.frame, NPC.GetAlpha(Color.Lerp(drawColor, Color.White, 0.4f)), 0f, origin, 1f, SpriteEffects.None, 0f);
-            // Alerte de la charge
+            // Charge warning
             if (state == State.Charge && step % 3 == 0)
                 Main.EntitySpriteDraw(TextureAssets.MagicPixel.Value, NPC.Center - screenPos, new Rectangle(0, 0, 1, 1), new Color(80, 120, 255, 0) * 0.6f,
                     (aim - NPC.Center).ToRotation(), new Vector2(0f, 0.5f), new Vector2(NPC.Distance(aim), 4f), SpriteEffects.None);
@@ -477,7 +477,7 @@ namespace CalamityFandom.Content.NPCs.Profusion
 
     public static class ProfusionUtils
     {
-        /// <summary>Hauteur (en px) du premier sol plein sous un point, au plus <paramref name="maxTiles"/> blocs plus bas.</summary>
+        /// <summary>Height (in px) of the first solid ground below a point, at most <paramref name="maxTiles"/> blocks lower.</summary>
         public static float GroundBelow(Vector2 from, int maxTiles)
         {
             int x = (int)(from.X / 16f), y = (int)(from.Y / 16f);
@@ -487,7 +487,7 @@ namespace CalamityFandom.Content.NPCs.Profusion
             return y * 16f;
         }
 
-        /// <summary>Sol plein (pas une plateforme) sous les pieds du joueur.</summary>
+        /// <summary>Solid ground (not a platform) under the player's feet.</summary>
         public static bool OnSpikyFloor(Player p)
         {
             if (p.velocity.Y != 0f)
@@ -499,7 +499,7 @@ namespace CalamityFandom.Content.NPCs.Profusion
             return false;
         }
 
-        /// <summary>Pics de champignon dessinés sur le sol autour du joueur local (phase 2).</summary>
+        /// <summary>Mushroom spikes drawn on the ground around the local player (phase 2).</summary>
         public static void DrawFloorSpikes(NPC boss)
         {
             Player me = Main.LocalPlayer;
@@ -523,8 +523,8 @@ namespace CalamityFandom.Content.NPCs.Profusion
     }
 
     /// <summary>
-    /// Effets du combat sur les joueurs : Odd Mushroom (visuel), vol réduit de moitié puis supprimé en phase 2, pas de
-    /// monture ; pics du sol en phase 2 (moitié des dégâts de Spore Soul, toutes les 30 images).
+    /// Fight effects on players: Odd Mushroom (visual), flight halved then removed in phase 2, no
+    /// mount; ground spikes in phase 2 (half of Spore Soul damage, every 30 frames).
     /// </summary>
     public class ProfusionPlayer : ModPlayer
     {
@@ -574,7 +574,7 @@ namespace CalamityFandom.Content.NPCs.Profusion
         }
     }
 
-    /// <summary>Plateformes de la phase 2 (vraies plateformes Mushroom, retirées à la fin du combat).</summary>
+    /// <summary>Phase 2 platforms (real Mushroom platforms, removed at the end of the fight).</summary>
     public static class ProfusionPlatforms
     {
         public const int Width = 7;

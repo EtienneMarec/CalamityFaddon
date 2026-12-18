@@ -22,18 +22,18 @@ using Terraria.ModLoader.IO;
 using CalamityFandom.Common.Config;
 using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 
-// The Fallen Ascended Master, Xeroc (03/12) : superboss de la page. Choix : docs/decisions.md, « Xeroc ».
+// The Fallen Ascended Master, Xeroc (03/12): superboss of the page. Choices: docs/decisions.md, "Xeroc".
 
 namespace CalamityFandom.Content.NPCs.Xeroc
 {
     /// <summary>
-    /// Wiki: The Fallen Ascended Master_ Xeroc.txt — superboss (Godseeker Mode) invoqué par la Terminus la nuit avec un
-    /// Chalice dans la barre. Arène : cercle de flammes de 120 cases (en sortir fait très mal), vol infini. Phase 1 : un
-    /// Binding Wisp ; ruées, téléportations, coups de Guan Dao et Shadowspec Slashes, puis 25 Angry Spirits (95 % de
-    /// réduction des dégâts tant qu'ils vivent). Phase 2 (67 %) : deuxième Wisp ; ruée en croix qui sème des Shadowspec
-    /// Bolts, Wisps en orbite, éclairs violets. Phase 3 (33 %) : troisième Wisp, aura ; les Wisps tournent autour du joueur
-    /// (22 % : trou noir qui enveloppe Xeroc), puis à 10 % il devient invulnérable, une silhouette qui monte en lançant
-    /// des rayons statiques pendant 15 s, et disparaît dans les flammes sous l'œil de Xeroc.
+    /// Wiki: The Fallen Ascended Master_ Xeroc.txt — superboss (Godseeker Mode) summoned by the Terminus at night with a
+    /// Chalice in the hotbar. Arena: ring of flames of 120 tiles (leaving it hurts a lot), infinite flight. Phase 1: a
+    /// Binding Wisp; dashes, teleports, Guan Dao swings and Shadowspec Slashes, then 25 Angry Spirits (95% damage
+    /// reduction as long as they live). Phase 2 (67%): second Wisp; cross dash that scatters Shadowspec
+    /// Bolts, orbiting Wisps, purple lightning. Phase 3 (33%): third Wisp, aura; the Wisps circle the player
+    /// (22%: black hole that envelops Xeroc), then at 10% it becomes invulnerable, a silhouette that rises throwing
+    /// static rays for 15 s, and disappears into the flames under Xeroc's eye.
     /// </summary>
     [AutoloadBossHead]
     public class XerocBoss : ModNPC
@@ -91,7 +91,7 @@ namespace CalamityFandom.Content.NPCs.Xeroc
         public override void SetBestiary(BestiaryDatabase database, BestiaryEntry bestiaryEntry)
             => bestiaryEntry.Info.Add(new FlavorTextBestiaryInfoElement("Mods.CalamityFandom.NPCs.XerocBoss.Bestiary"));
 
-        // Vie : 1 / 2 / 3 / 4 millions ; × 1,5 une fois The Devourer of Gods vaincu (page)
+        // Life: 1 / 2 / 3 / 4 million; × 1.5 once The Devourer of Gods is defeated (page)
         public override void ApplyDifficultyAndPlayerScaling(int numPlayers, float balance, float bossAdjustment)
             => NPC.lifeMax = (int)(Dv.Dv(1000000, 2000000, 3000000, 4000000) * balance * (DownedBossSystem.downedDoG ? 1.5f : 1f));
 
@@ -144,7 +144,7 @@ namespace CalamityFandom.Content.NPCs.Xeroc
             NPC.timeLeft = 1800;
             Lighting.AddLight(NPC.Center, 0.8f, 0.7f, 0.4f);
 
-            // Phases : un Binding Wisp de plus à 67 % et à 33 %
+            // Phases: one more Binding Wisp at 67% and at 33%
             if (Server)
             {
                 int wanted = NPC.life < NPC.lifeMax * 0.33f ? 3 : NPC.life < NPC.lifeMax * 0.67f ? 2 : 1;
@@ -161,11 +161,11 @@ namespace CalamityFandom.Content.NPCs.Xeroc
                     StartAttack(Ending);
             }
 
-            // Réduction des dégâts : 95 % tant que des Angry Spirits vivent
+            // Damage reduction: 95% as long as Angry Spirits live
             NPC.Calamity().DR = NPC.AnyNPCs(ModContent.NPCType<AngrySpirit>()) ? 0.95f : 0.056f;
             NPC.damage = State is Intro or Ending ? 0 : Contact;
 
-            // Aura de la phase 3 : flammes multicolores qui grossissent quand la vie baisse
+            // Phase 3 aura: multicolored flames that grow as life drops
             if (Phase >= 3 && !Main.dedServ)
             {
                 float intensity = 1f - NPC.life / (NPC.lifeMax * 0.33f);
@@ -195,7 +195,7 @@ namespace CalamityFandom.Content.NPCs.Xeroc
             NPC.spriteDirection = NPC.direction = Target.Center.X > NPC.Center.X ? 1 : -1;
         }
 
-        // ------------------------------------------------------------------ Déroulé
+        // ------------------------------------------------------------------ Sequence
 
         private void StartAttack(int attack)
         {
@@ -218,9 +218,9 @@ namespace CalamityFandom.Content.NPCs.Xeroc
         }
 
         /// <summary>
-        /// Phase 1 : les quatre attaques dans un ordre au hasard (les ruées rapides parfois deux fois), jamais deux fois de
-        /// suite, puis les Angry Spirits. Phases 2-3 : ruée en croix d'abord (au passage en phase 2), puis cinq attaques au
-        /// hasard parmi celles de la phase 2 et les versions renforcées de la phase 1.
+        /// Phase 1: the four attacks in a random order (the fast dashes sometimes twice), never twice in
+        /// a row, then the Angry Spirits. Phases 2-3: cross dash first (on entering phase 2), then five attacks at
+        /// random among those of phase 2 and the reinforced versions of phase 1.
         /// </summary>
         private void BuildCycle()
         {
@@ -244,7 +244,7 @@ namespace CalamityFandom.Content.NPCs.Xeroc
         {
             Timer++;
             NPC.velocity *= 0.9f;
-            // Brume qui se dissipe (2 s), main levée et Guan Dao qui apparaît (1 s), puis une seconde d'attente
+            // Mist that clears (2 s), raised hand and Guan Dao that appears (1 s), then a second of waiting
             if (Timer < 120)
             {
                 NPC.alpha = (int)MathHelper.Lerp(255, 0, Timer / 120f);
@@ -273,7 +273,7 @@ namespace CalamityFandom.Content.NPCs.Xeroc
             }
         }
 
-        /// <summary>Ruées vers le joueur : élan, ruée, freinage. Le Wisp fait une onde de choc (100 cases) après chacune.</summary>
+        /// <summary>Dashes toward the player: wind-up, dash, braking. The Wisp makes a shockwave (100 tiles) after each one.</summary>
         private void DoCharges(int total, int period, float speed, bool shockwave)
         {
             int t = (int)Timer % period;
@@ -303,7 +303,7 @@ namespace CalamityFandom.Content.NPCs.Xeroc
                 NextAttack();
         }
 
-        /// <summary>Immobile un moment, puis six ruées très rapides à la suite.</summary>
+        /// <summary>Motionless for a moment, then six very fast dashes in a row.</summary>
         private void DoQuickCharges()
         {
             if (Timer < 50)
@@ -330,12 +330,12 @@ namespace CalamityFandom.Content.NPCs.Xeroc
                 NextAttack();
         }
 
-        /// <summary>Une à trois téléportations autour du joueur (nuages de fumée), puis une ruée de 20, 40 ou 60 cases.</summary>
+        /// <summary>One to three teleports around the player (smoke clouds), then a dash of 20, 40 or 60 tiles.</summary>
         private void DoTeleports()
         {
             if (Counter == 0 && Timer == 0)
             {
-                Counter = -Main.rand.Next(1, 4); // téléportations restantes (négatif)
+                Counter = -Main.rand.Next(1, 4); // remaining teleports (negative)
                 chargeLength = Main.rand.Next(1, 4) * 20 * 16;
                 NPC.netUpdate = true;
             }
@@ -363,7 +363,7 @@ namespace CalamityFandom.Content.NPCs.Xeroc
                 HoverWisps(NPC.Center, 140f);
                 return;
             }
-            // Ruée de la longueur choisie
+            // Dash of the chosen length
             float speed = Strong ? 40f : 32f;
             if (Timer == 10)
                 NPC.velocity = NPC.SafeDirectionTo(dashTarget) * speed;
@@ -376,7 +376,7 @@ namespace CalamityFandom.Content.NPCs.Xeroc
                 NextAttack();
         }
 
-        /// <summary>9 s : Xeroc suit le joueur et frappe de sa Guan Dao (Shadowspec Slash) ; le Wisp, de l'autre côté, tire des éventails de 35°.</summary>
+        /// <summary>9 s: Xeroc follows the player and strikes with its Guan Dao (Shadowspec Slash); the Wisp, on the other side, shoots 35° fans.</summary>
         private void DoGuanDao()
         {
             if (Timer == 0)
@@ -414,8 +414,8 @@ namespace CalamityFandom.Content.NPCs.Xeroc
         }
 
         /// <summary>
-        /// 25 Angry Spirits à 110 cases, qui se rapprochent et tirent des Shadowspec Bolts rapides ; le Wisp suit le joueur
-        /// avec du retard et explose (14 cases) s'il passe à moins de 7 cases. Fin quand les esprits sont tous morts.
+        /// 25 Angry Spirits at 110 tiles, which close in and shoot fast Shadowspec Bolts; the Wisp follows the player
+        /// with a delay and explodes (14 tiles) if it passes within 7 tiles. Ends when the spirits are all dead.
         /// </summary>
         private void DoSpirits()
         {
@@ -447,8 +447,8 @@ namespace CalamityFandom.Content.NPCs.Xeroc
         }
 
         /// <summary>
-        /// Phase 2, d'abord : à droite du joueur, ruée horizontale de 90 cases qui sème des Shadowspec Bolts verticaux tous
-        /// les 6 cases ; les Wisps lancent 3-4 Shadowspec Meteors. Puis la même chose à la verticale.
+        /// Phase 2, first: to the right of the player, horizontal dash of 90 tiles that scatters vertical Shadowspec Bolts every
+        /// 6 tiles; the Wisps throw 3-4 Shadowspec Meteors. Then the same thing vertically.
         /// </summary>
         private void DoCrossCharge()
         {
@@ -501,8 +501,8 @@ namespace CalamityFandom.Content.NPCs.Xeroc
         }
 
         /// <summary>
-        /// Les Wisps tournent autour de Xeroc (un tour en 2 s, ils effacent les projectiles du joueur) ; Xeroc fait 8 ruées
-        /// de 30 cases ou 6 ruées de 100 cases, en laissant de la fumée (0,4 s).
+        /// The Wisps circle Xeroc (one lap in 2 s, they erase the player's projectiles); Xeroc makes 8 dashes
+        /// of 30 tiles or 6 dashes of 100 tiles, leaving smoke (0.4 s).
         /// </summary>
         private void DoOrbitCharges()
         {
@@ -535,7 +535,7 @@ namespace CalamityFandom.Content.NPCs.Xeroc
                 float angle = Timer / 120f * MathHelper.TwoPi + MathHelper.TwoPi * i / wisps.Count;
                 wisps[i].Center = NPC.Center + angle.ToRotationVector2() * 170f;
                 wisps[i].damage = Contact;
-                // Efface les projectiles du joueur qui passent près d'eux
+                // Erases the player's projectiles that pass near them
                 foreach (Projectile p in Main.ActiveProjectiles)
                     if (p.friendly && !p.hostile && p.damage > 0 && !p.minion && p.Distance(wisps[i].Center) < 50f)
                         p.Kill();
@@ -548,7 +548,7 @@ namespace CalamityFandom.Content.NPCs.Xeroc
             }
         }
 
-        /// <summary>12 s : des marques au-dessus du joueur, puis des éclairs violets ; les Wisps suivent Xeroc et tirent 2-3 bolts toutes les 1,5 s.</summary>
+        /// <summary>12 s: marks above the player, then purple lightning; the Wisps follow Xeroc and shoot 2-3 bolts every 1.5 s.</summary>
         private void DoLightning()
         {
             Timer++;
@@ -577,8 +577,8 @@ namespace CalamityFandom.Content.NPCs.Xeroc
         }
 
         /// <summary>
-        /// Phase 3 (33 % à 22 %) : les Wisps tournent autour du joueur à 120 cases et tirent ; touchés à 0 PV, ils retournent
-        /// auprès de Xeroc. 22 % à 10 % : trou noir autour de Xeroc, plus petit et plus lent quand sa vie baisse.
+        /// Phase 3 (33% to 22%): the Wisps circle the player at 120 tiles and shoot; hit down to 0 HP, they go back
+        /// to Xeroc. 22% to 10%: black hole around Xeroc, smaller and slower as its life drops.
         /// </summary>
         private void PhaseThreeWisps()
         {
@@ -610,10 +610,10 @@ namespace CalamityFandom.Content.NPCs.Xeroc
 
         private void DoBlackHole()
         {
-            float hp = (NPC.life / (float)NPC.lifeMax - 0.10f) / 0.12f; // 1 à 22 %, 0 à 10 %
+            float hp = (NPC.life / (float)NPC.lifeMax - 0.10f) / 0.12f; // 1 at 22%, 0 at 10%
             blackHoleRadius = MathHelper.Lerp(120f, 420f, MathHelper.Clamp(hp, 0f, 1f));
             float speed = MathHelper.Lerp(3f, 9f, MathHelper.Clamp(hp, 0f, 1f));
-            // Xeroc est pris dans le trou noir, qui va vers le joueur et l'attire
+            // Xeroc is caught in the black hole, which moves toward the player and pulls them
             NPC.velocity = Vector2.Lerp(NPC.velocity, NPC.SafeDirectionTo(Target.Center) * speed, 0.05f);
             foreach (NPC w in Wisps())
                 MoveWisp(w, NPC.Center + (Main.GameUpdateCount / 40f + w.ai[1] * 2f).ToRotationVector2() * (blackHoleRadius + 40f), 0.2f);
@@ -636,7 +636,7 @@ namespace CalamityFandom.Content.NPCs.Xeroc
                 }
         }
 
-        /// <summary>10 % : invulnérable, la vie s'écoule en 15 s, silhouette noire qui monte en lançant des rayons statiques de plus en plus gros.</summary>
+        /// <summary>10%: invulnerable, life drains over 15 s, black silhouette that rises throwing bigger and bigger static rays.</summary>
         private void DoEnding()
         {
             NPC.dontTakeDamage = true;
@@ -684,7 +684,7 @@ namespace CalamityFandom.Content.NPCs.Xeroc
             }
         }
 
-        /// <summary>Wisps que dirigent les attaques : aucun pendant la ronde de la phase 3 (ils tournent autour du joueur).</summary>
+        /// <summary>Wisps directed by the attacks: none during the phase 3 round (they circle the player).</summary>
         private IEnumerable<NPC> Led() => Phase == 3 && !BlackHole && !InFinal && NPC.life >= NPC.lifeMax * 0.22f ? Enumerable.Empty<NPC>() : Wisps();
 
         private void SummonWisp(int index)
@@ -731,7 +731,7 @@ namespace CalamityFandom.Content.NPCs.Xeroc
         {
             if (State == Ending && Timer >= 960)
                 return true;
-            // Un coup qui passe sous 10 % d'un seul coup : la fin se joue quand même
+            // A hit that goes below 10% in one go: the ending still plays
             NPC.life = 1;
             NPC.dontTakeDamage = true;
             if (State != Ending && Server)
@@ -741,7 +741,7 @@ namespace CalamityFandom.Content.NPCs.Xeroc
 
         public override void ModifyNPCLoot(NPCLoot npcLoot)
         {
-            // Butin sans page (Guan Dao, Primordial Soul, Ascension, Grand Rock, sac) : docs/OBJETS_CITES.md, section 10
+            // Loot without a page (Guan Dao, Primordial Soul, Ascension, Grand Rock, bag): docs/OBJETS_CITES.md, section 10
             npcLoot.Add(ItemDropRule.ByCondition(new Conditions.IsExpert(), ModContent.ItemType<InfinityOrb>(), 10));
         }
 
@@ -752,7 +752,7 @@ namespace CalamityFandom.Content.NPCs.Xeroc
         public override bool PreDraw(SpriteBatch spriteBatch, Vector2 screenPos, Color drawColor)
         {
             Texture2D tex = TextureAssets.Npc[Type].Value;
-            // L'image regarde vers la gauche ; le corps est à ~64 % de sa largeur
+            // The image faces left; the body is at ~64% of its width
             SpriteEffects fx = NPC.spriteDirection == 1 ? SpriteEffects.FlipHorizontally : SpriteEffects.None;
             Vector2 origin = new(NPC.spriteDirection == 1 ? tex.Width * 0.36f : tex.Width * 0.64f, tex.Height * 0.55f);
             Color color = NPC.GetAlpha(drawColor);
@@ -778,8 +778,8 @@ namespace CalamityFandom.Content.NPCs.Xeroc
     // ------------------------------------------------------------------ Sbires
 
     /// <summary>
-    /// Binding Wisp : lanterne qui suit Xeroc et que Xeroc dirige (ai[0] = Xeroc, ai[1] = rang). Invulnérable, sauf en
-    /// phase 3 quand les Wisps tournent autour du joueur : à 0 PV, il retourne auprès de Xeroc (ai[2] = 1).
+    /// Binding Wisp: lantern that follows Xeroc and that Xeroc directs (ai[0] = Xeroc, ai[1] = rank). Invulnerable, except in
+    /// phase 3 when the Wisps circle the player: at 0 HP, it goes back to Xeroc (ai[2] = 1).
     /// </summary>
     public class BindingWisp : ModNPC
     {
@@ -820,7 +820,7 @@ namespace CalamityFandom.Content.NPCs.Xeroc
                 NPC.active = false;
                 return;
             }
-            // Vulnérable seulement pendant la ronde de la phase 3
+            // Vulnerable only during the phase 3 round
             NPC.dontTakeDamage = !(x.Phase == 3 && !x.BlackHole && !x.InFinal && NPC.ai[2] == 0f);
             NPC.timeLeft = 1800;
             Lighting.AddLight(NPC.Center, 0.6f, 0.2f, 0.8f);
@@ -833,7 +833,7 @@ namespace CalamityFandom.Content.NPCs.Xeroc
 
         public override bool CheckDead()
         {
-            // Ne meurt pas : retourne auprès de Xeroc
+            // Does not die: goes back to Xeroc
             NPC.life = 1;
             NPC.ai[2] = 1f;
             NPC.dontTakeDamage = true;
@@ -845,7 +845,7 @@ namespace CalamityFandom.Content.NPCs.Xeroc
 
         public override bool PreDraw(SpriteBatch spriteBatch, Vector2 screenPos, Color drawColor)
         {
-            // Lanterne dorée (comme celle de l'image de Xeroc) dans un tourbillon violet
+            // Golden lantern (like the one in Xeroc's image) in a purple swirl
             Texture2D glow = TextureAssets.Extra[ExtrasID.ThePerfectGlow].Value;
             float pulse = 1f + (float)Math.Sin(Main.GlobalTimeWrappedHourly * 5f + NPC.whoAmI) * 0.1f;
             spriteBatch.Draw(glow, NPC.Center - screenPos, null, new Color(150, 60, 220, 0), Main.GlobalTimeWrappedHourly * 2f, glow.Size() / 2f, 0.5f * pulse, SpriteEffects.None, 0f);
@@ -854,7 +854,7 @@ namespace CalamityFandom.Content.NPCs.Xeroc
         }
     }
 
-    /// <summary>Angry Spirit : esprit qui part à 110 cases de Xeroc, se rapproche du joueur et tire parfois un Shadowspec Bolt rapide.</summary>
+    /// <summary>Angry Spirit: spirit that starts 110 tiles from Xeroc, closes in on the player and sometimes shoots a fast Shadowspec Bolt.</summary>
     public class AngrySpirit : ModNPC
     {
         public override string Texture => "Terraria/Images/NPC_" + NPCID.DungeonSpirit;
@@ -899,7 +899,7 @@ namespace CalamityFandom.Content.NPCs.Xeroc
             }
             NPC.TargetClosest(false);
             Player p = Main.player[NPC.target];
-            // Se rapproche jusqu'à ~30 cases, puis tourne lentement autour du joueur
+            // Closes in to ~30 tiles, then slowly circles the player
             float angle = NPC.ai[1] / 25f * MathHelper.TwoPi + Main.GameUpdateCount / 600f;
             Vector2 spot = p.Center + angle.ToRotationVector2() * 480f;
             NPC.velocity = Vector2.Lerp(NPC.velocity, NPC.SafeDirectionTo(spot) * Math.Min(18f, NPC.Distance(spot) * 0.05f), 0.08f);
@@ -929,7 +929,7 @@ namespace CalamityFandom.Content.NPCs.Xeroc
 
     // ------------------------------------------------------------------ Projectiles
 
-    /// <summary>Shadowspec Bolt : trait d'ombre violet ; ai[0] = 1 : il s'incurve vers le joueur au début.</summary>
+    /// <summary>Shadowspec Bolt: purple shadow streak; ai[0] = 1: it curves toward the player at first.</summary>
     public class ShadowspecBolt : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -959,7 +959,7 @@ namespace CalamityFandom.Content.NPCs.Xeroc
         public override bool PreDraw(ref Color lightColor) => XerocDraw.Glow(Projectile.Center, Projectile.velocity, new Color(150, 60, 230), 0.35f, 2.2f);
     }
 
-    /// <summary>Shadowspec Meteor : grosse boule d'ombre qui explose au bout de 2 s ou contre un bloc (anneau de 8 bolts).</summary>
+    /// <summary>Shadowspec Meteor: big shadow ball that explodes after 2 s or against a block (ring of 8 bolts).</summary>
     public class ShadowspecMeteor : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -995,7 +995,7 @@ namespace CalamityFandom.Content.NPCs.Xeroc
         public override bool PreDraw(ref Color lightColor) => XerocDraw.Glow(Projectile.Center, Vector2.Zero, new Color(170, 70, 255), 0.7f, 1f);
     }
 
-    /// <summary>Shadowspec Slash : grand croissant doré et noir lancé par la Guan Dao.</summary>
+    /// <summary>Shadowspec Slash: large golden and black crescent thrown by the Guan Dao.</summary>
     public class ShadowspecSlash : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -1033,7 +1033,7 @@ namespace CalamityFandom.Content.NPCs.Xeroc
         }
     }
 
-    /// <summary>Onde de choc du Wisp : anneau qui s'étend jusqu'à 100 cases ; seul son bord fait mal.</summary>
+    /// <summary>Wisp shockwave: ring that expands up to 100 tiles; only its edge hurts.</summary>
     public class XerocShockwave : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -1070,7 +1070,7 @@ namespace CalamityFandom.Content.NPCs.Xeroc
         public override bool PreDraw(ref Color lightColor) => false;
     }
 
-    /// <summary>Fumée de Xeroc et des Wisps : nuage qui s'étend et fait mal pendant ai[0] images (1,5 s, 0,4 s pour les grandes ruées).</summary>
+    /// <summary>Smoke of Xeroc and the Wisps: cloud that expands and hurts for ai[0] frames (1.5 s, 0.4 s for the big dashes).</summary>
     public class XerocSmoke : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -1102,7 +1102,7 @@ namespace CalamityFandom.Content.NPCs.Xeroc
         public override bool PreDraw(ref Color lightColor) => false;
     }
 
-    /// <summary>Explosion d'ombre du Wisp : 14 cases de large.</summary>
+    /// <summary>Wisp shadow explosion: 14 tiles wide.</summary>
     public class ShadowExplosion : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -1130,7 +1130,7 @@ namespace CalamityFandom.Content.NPCs.Xeroc
         public override bool PreDraw(ref Color lightColor) => false;
     }
 
-    /// <summary>Éclair violet : une marque pendant 3/4 s, puis la foudre tombe (colonne de 1 200 px).</summary>
+    /// <summary>Purple lightning: a mark for 3/4 s, then the lightning strikes (column of 1,200 px).</summary>
     public class XerocLightning : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -1180,7 +1180,7 @@ namespace CalamityFandom.Content.NPCs.Xeroc
         }
     }
 
-    /// <summary>Rayon statique de la fin : colonne vers le bas depuis Xeroc (ai[0] = largeur, ai[1] = Xeroc), 1/2 s.</summary>
+    /// <summary>Final static ray: column downward from Xeroc (ai[0] = width, ai[1] = Xeroc), 1/2 s.</summary>
     public class StaticDeathray : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -1217,7 +1217,7 @@ namespace CalamityFandom.Content.NPCs.Xeroc
             Texture2D px = TextureAssets.MagicPixel.Value;
             Vector2 top = Projectile.Center - Main.screenPosition;
             float fade = Math.Min(1f, Projectile.timeLeft / 10f);
-            // Rayon « statique » : bandes qui tremblent, en couleurs changeantes
+            // "Static" ray: shaking bands, in changing colors
             for (int s = 0; s < 24; s++)
             {
                 float jitter = Main.rand.NextFloat(-0.2f, 0.2f) * Projectile.ai[0];
@@ -1229,7 +1229,7 @@ namespace CalamityFandom.Content.NPCs.Xeroc
         }
     }
 
-    /// <summary>L'œil de Xeroc qui se manifeste dans la statique, une seconde avant la fin.</summary>
+    /// <summary>Xeroc's eye manifesting in the static, one second before the end.</summary>
     public class XerocEyeManifest : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/NPCs/Xeroc/XerocEye";
@@ -1266,9 +1266,9 @@ namespace CalamityFandom.Content.NPCs.Xeroc
         }
     }
 
-    // ------------------------------------------------------------------ Débuff, arène, invocation
+    // ------------------------------------------------------------------ Debuff, arena, summoning
 
-    /// <summary>Putrid Annihilation (infobox : « You are decaying from this world ») : -40 PV/s.</summary>
+    /// <summary>Putrid Annihilation (infobox: "You are decaying from this world"): -40 HP/s.</summary>
     public class PutridAnnihilation : ModBuff
     {
         public override string Texture => "Terraria/Images/Buff_" + BuffID.ShadowFlame;
@@ -1288,7 +1288,7 @@ namespace CalamityFandom.Content.NPCs.Xeroc
         }
     }
 
-    /// <summary>Pendant le combat : vol infini, et le cercle de flammes de 120 cases fait très mal à qui en sort.</summary>
+    /// <summary>During the fight: infinite flight, and the ring of flames of 120 tiles hurts a lot whoever leaves it.</summary>
     public class XerocPlayer : ModPlayer
     {
         private int burn;
@@ -1307,7 +1307,7 @@ namespace CalamityFandom.Content.NPCs.Xeroc
                 Player.Hurt(PlayerDeathReason.ByCustomReason(NetworkText.FromKey("Mods.CalamityFandom.NPCs.XerocBoss.ArenaDeath", Player.name)), 500, 0);
                 Player.velocity = Player.SafeDirectionTo(arena) * 12f;
             }
-            // Flammes du cercle, autour de l'écran du joueur
+            // Ring flames, around the player's screen
             if (!Main.dedServ && Player.whoAmI == Main.myPlayer)
                 for (int k = 0; k < 20; k++)
                 {
@@ -1348,8 +1348,8 @@ namespace CalamityFandom.Content.NPCs.Xeroc
     }
 
     /// <summary>
-    /// Terminus : la nuit, avec un Chalice dans la barre d'objets, elle appelle Xeroc (à 25 cases devant le joueur) au lieu
-    /// de la Boss Rush. En Full Fandom, la Boss Rush (« Challenge-rush ») demande que Xeroc soit vaincu.
+    /// Terminus: at night, with a Chalice in the hotbar, it calls Xeroc (25 tiles in front of the player) instead
+    /// of the Boss Rush. In Full Fandom, the Boss Rush ("Challenge-rush") requires Xeroc to be defeated.
     /// </summary>
     public class XerocTerminus : GlobalItem
     {
@@ -1381,7 +1381,7 @@ namespace CalamityFandom.Content.NPCs.Xeroc
                 }
                 return false;
             }
-            // Full Fandom : la Boss Rush attend Xeroc
+            // Full Fandom: the Boss Rush waits for Xeroc
             if (FandomMode.IsFull && !XerocSystem.Downed && !BossRushEvent.BossRushActive)
             {
                 if (player.whoAmI == Main.myPlayer && player.itemAnimation == 0 && Main.mouseLeftRelease)
@@ -1393,9 +1393,9 @@ namespace CalamityFandom.Content.NPCs.Xeroc
     }
 
     /// <summary>
-    /// Wiki: Infinity Orb.txt — « Orb of Infinity » (texte de la page) : accessoire dont personne ne connaît l'effet. Il dégage parfois une
-    /// aura indéfinissable ; pendant un combat de boss, le boss s'arrête parfois un instant ou laisse échapper un rire.
-    /// Butin de Xeroc (Expert, 10 %). Sprite provisoire : l'œil de Xeroc réduit (docs/SPRITES.md).
+    /// Wiki: Infinity Orb.txt — "Orb of Infinity" (page text): accessory whose effect nobody knows. It sometimes gives off an
+    /// indefinable aura; during a boss fight, the boss sometimes stops for a moment or lets out a laugh.
+    /// Loot of Xeroc (Expert, 10%). Temporary sprite: Xeroc's eye shrunk (docs/SPRITES.md).
     /// </summary>
     public class InfinityOrb : ModItem
     {
@@ -1423,7 +1423,7 @@ namespace CalamityFandom.Content.NPCs.Xeroc
         {
             if (!Orb)
                 return;
-            // Aura : parfois, 2 s de lueurs aux couleurs impossibles
+            // Aura: sometimes, 2 s of glows in impossible colors
             if (aura > 0)
             {
                 aura--;
@@ -1433,7 +1433,7 @@ namespace CalamityFandom.Content.NPCs.Xeroc
             }
             else if (Main.rand.NextBool(900))
                 aura = 120;
-            // Pendant un combat de boss, une fois de temps en temps : le boss s'arrête un instant, ou rit
+            // During a boss fight, once in a while: the boss stops for a moment, or laughs
             if (Main.netMode != NetmodeID.MultiplayerClient && Main.rand.NextBool(1200))
             {
                 NPC boss = Main.npc.FirstOrDefault(n => n.active && n.boss && n.Distance(Player.Center) < 3000f);

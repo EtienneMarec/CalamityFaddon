@@ -14,13 +14,13 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.NPCs.Exodygen
 {
     /// <summary>
-    /// Wiki: Neutron Star.txt — arme sans classe lâchée par Exodygen ; clic droit : change d'attaque parmi 5. 1 : orbe qui file,
-    /// ralentit puis explose très fort (pas de nouvel orbe tant que l'orbe ou l'explosion est là). 2 : rayon comme le Last
-    /// Prism, chargé en 0,5 s, traverse les blocs, tourne lentement ; ce qu'il touche fait naître des Exo Slashes. 3 : orbe
-    /// boomerang qui traverse ; chaque ennemi touché lâche de petits orbes qui s'écartent puis reviennent au joueur. 4 : comme
-    /// 1, mais devient des rayons qui tournent (sens au hasard). 5 : comme 3, mais tire vite de grands rayons vers le curseur.
-    /// Exo Annihilate 0,5 s. [choix] Utilisation de 20 images ; explosion de 600 px à 300 % ; Exo Slash à 30 % (une toutes les
-    /// 15 images par ennemi) ; petits orbes à 25 % ; rayons de l'attaque 4 pendant 3 s ; rayons de l'attaque 5 à 50 %.
+    /// Wiki: Neutron Star.txt — classless weapon dropped by Exodygen; right-click: switches between 5 attacks. 1: orb that flies,
+    /// slows down then explodes very hard (no new orb while the orb or the explosion is there). 2: ray like the Last
+    /// Prism, charged in 0.5 s, goes through blocks, turns slowly; what it touches spawns Exo Slashes. 3: boomerang
+    /// orb that pierces; each enemy hit drops small orbs that spread out then come back to the player. 4: like
+    /// 1, but turns into spinning rays (random direction). 5: like 3, but quickly shoots large rays toward the cursor.
+    /// Exo Annihilate 0.5 s. [choix] Use time of 20 frames; 600 px explosion at 300%; Exo Slash at 30% (one every
+    /// 15 frames per enemy); small orbs at 25%; attack 4 rays for 3 s; attack 5 rays at 50%.
     /// </summary>
     public class NeutronStar : ModItem
     {
@@ -90,7 +90,7 @@ namespace CalamityFandom.Content.NPCs.Exodygen
         public int Mode;
     }
 
-    /// <summary>Base des projectiles de la Neutron Star : Exo Annihilate 0,5 s, halo arc-en-ciel.</summary>
+    /// <summary>Base of the Neutron Star projectiles: Exo Annihilate 0.5 s, rainbow halo.</summary>
     public abstract class NeutronProjectile : ModProjectile
     {
         public override string Texture => "CalamityMod/Particles/BloomCircle";
@@ -123,7 +123,7 @@ namespace CalamityFandom.Content.NPCs.Exodygen
                 new Vector2(length, width), SpriteEffects.None);
     }
 
-    /// <summary>Attaques 1 et 4 : orbe qui ralentit puis explose (ai[0] = 0) ou devient des rayons qui tournent (ai[0] = 1).</summary>
+    /// <summary>Attacks 1 and 4: orb that slows down then explodes (ai[0] = 0) or turns into spinning rays (ai[0] = 1).</summary>
     public class NeutronOrb : NeutronProjectile
     {
         public override void AI()
@@ -171,7 +171,7 @@ namespace CalamityFandom.Content.NPCs.Exodygen
         }
     }
 
-    /// <summary>Rayons qui tournent (attaque 4), 3 s.</summary>
+    /// <summary>Spinning rays (attack 4), 3 s.</summary>
     public class NeutronSpinner : NeutronProjectile
     {
         private const float Length = 700f;
@@ -207,7 +207,7 @@ namespace CalamityFandom.Content.NPCs.Exodygen
         }
     }
 
-    /// <summary>Attaque 2 : rayon tenu (comme le Last Prism), chargé en 30 images, traverse les blocs, tourne lentement.</summary>
+    /// <summary>Attack 2: held ray (like the Last Prism), charged in 30 frames, goes through blocks, turns slowly.</summary>
     public class NeutronPrism : NeutronProjectile
     {
         private const float Length = 1800f;
@@ -267,7 +267,7 @@ namespace CalamityFandom.Content.NPCs.Exodygen
         }
     }
 
-    /// <summary>Exo Slash : petite entaille qui file.</summary>
+    /// <summary>Exo Slash: small flying slash.</summary>
     public class NeutronSlash : NeutronProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/Melee/ExobeamSlash";
@@ -289,7 +289,7 @@ namespace CalamityFandom.Content.NPCs.Exodygen
         }
     }
 
-    /// <summary>Attaques 3 et 5 : orbe boomerang qui traverse ; ai[0] = 1 : tire des rayons vers le curseur.</summary>
+    /// <summary>Attacks 3 and 5: boomerang orb that pierces; ai[0] = 1: shoots rays toward the cursor.</summary>
     public class NeutronBoomerang : NeutronProjectile
     {
         public override void SetDefaults()
@@ -330,7 +330,7 @@ namespace CalamityFandom.Content.NPCs.Exodygen
         }
     }
 
-    /// <summary>Petit orbe : s'écarte puis revient au joueur.</summary>
+    /// <summary>Small orb: spreads out then comes back to the player.</summary>
     public class NeutronMini : NeutronProjectile
     {
         public override void SetDefaults()
@@ -361,7 +361,7 @@ namespace CalamityFandom.Content.NPCs.Exodygen
         }
     }
 
-    /// <summary>Grand rayon (attaque 5) : trait rapide.</summary>
+    /// <summary>Large ray (attack 5): fast streak.</summary>
     public class NeutronBeam : NeutronProjectile
     {
         public override void SetDefaults()

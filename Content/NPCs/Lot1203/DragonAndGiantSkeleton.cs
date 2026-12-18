@@ -13,12 +13,12 @@ using Terraria.ModLoader;
 using Terraria.ModLoader.IO;
 using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 
-// Ennemis du 03/12 (3) : Dragon (surface) et Giant Skeleton (événement souterrain rare). Butin : WikiLoot.
+// Enemies of 03/12 (3): Dragon (surface) and Giant Skeleton (rare underground event). Loot: WikiLoot.
 
 namespace CalamityFandom.Content.NPCs.Lot1203
 {
     /// <summary>
-    /// Ennemi qui avance vers le joueur à travers les blocs (sans gravité ni collision), sprite tourné vers la gauche.
+    /// Enemy that moves toward the player through blocks (no gravity or collision), sprite facing left.
     /// </summary>
     public abstract class PhasingWalker : ModNPC
     {
@@ -48,9 +48,9 @@ namespace CalamityFandom.Content.NPCs.Lot1203
     }
 
     /// <summary>
-    /// Wiki: Dragon.txt — ennemi de la surface avant le Hardmode : 100 / 400 PV, 0 défense, 20 / 30 dégâts (Cold),
-    /// immunisé à Kami Flu ; marche vers le joueur à travers les blocs ; sert surtout à lâcher des Auric Souls (WikiLoot).
-    /// 1 argent 3 cuivre. [choix] 2 px/image ; apparition : surface, poids 0,05, jour comme nuit.
+    /// Wiki: Dragon.txt — surface enemy before Hardmode: 100 / 400 HP, 0 defense, 20 / 30 damage (Cold),
+    /// immune to Kami Flu; walks toward the player through blocks; mostly serves to drop Auric Souls (WikiLoot).
+    /// 1 silver 3 copper. [choix] 2 px/frame; spawn: surface, weight 0.05, day and night.
     /// </summary>
     public class Dragon : PhasingWalker
     {
@@ -102,10 +102,10 @@ namespace CalamityFandom.Content.NPCs.Lot1203
     }
 
     /// <summary>
-    /// Wiki: Giant Skeleton.txt — Hardmode, souterrain, seulement pendant un événement rare (« A terrible chill runs up
-    /// your spine! ») où elles déferlent 2 à 5 min : 2000 / 4000 PV, 20 défense, 200 / 300 dégâts (Poison), immunisé à
-    /// Kami Flu ; vole lentement vers le joueur à travers les blocs. Os et cuir (WikiLoot). 5 cuivre.
-    /// [choix] 1,5 px/image ; pendant l'événement : apparitions x4 sous la surface, Giant Skeleton à poids 1.
+    /// Wiki: Giant Skeleton.txt — Hardmode, underground, only during a rare event ("A terrible chill runs up
+    /// your spine!") where they swarm for 2 to 5 min: 2000 / 4000 HP, 20 defense, 200 / 300 damage (Poison), immune to
+    /// Kami Flu; flies slowly toward the player through blocks. Bones and leather (WikiLoot). 5 copper.
+    /// [choix] 1.5 px/frame; during the event: spawns x4 below the surface, Giant Skeleton at weight 1.
     /// </summary>
     public class GiantSkeleton : PhasingWalker
     {
@@ -155,7 +155,7 @@ namespace CalamityFandom.Content.NPCs.Lot1203
         }
     }
 
-    /// <summary>Temps passé sous la surface (pour l'événement des Giant Skeletons).</summary>
+    /// <summary>Time spent below the surface (for the Giant Skeleton event).</summary>
     public class GiantSkeletonPlayer : ModPlayer
     {
         public int UndergroundTicks;
@@ -170,9 +170,9 @@ namespace CalamityFandom.Content.NPCs.Lot1203
     }
 
     /// <summary>
-    /// Événement des Giant Skeletons. Chaque image, pour chaque joueur sous la surface en Hardmode : 1 chance sur 750 000,
-    /// et 50 000 de moins toutes les 5 min passées sous la surface (1 sur 50 000 au mieux) [choix sur « the chance increasing
-    /// by 50,000 »]. Durée : 2 à 5 min.
+    /// Giant Skeleton event. Each frame, for each player below the surface in Hardmode: 1 chance in 750,000,
+    /// and 50,000 less every 5 min spent below the surface (1 in 50,000 at best) [choix on "the chance increasing
+    /// by 50,000"]. Duration: 2 to 5 min.
     /// </summary>
     public class GiantSkeletonEvent : ModSystem
     {
@@ -232,7 +232,7 @@ namespace CalamityFandom.Content.NPCs.Lot1203
         public override void NetReceive(BinaryReader reader) => Timer = reader.ReadInt32();
     }
 
-    /// <summary>Plus d'apparitions sous la surface pendant l'événement des Giant Skeletons.</summary>
+    /// <summary>More spawns below the surface during the Giant Skeleton event.</summary>
     public class GiantSkeletonSpawnRate : GlobalNPC
     {
         public override void EditSpawnRate(Player player, ref int spawnRate, ref int maxSpawns)

@@ -14,13 +14,13 @@ using Terraria.ModLoader.IO;
 namespace CalamityFandom.Content.NPCs.ProfanedBirb
 {
     /// <summary>
-    /// Wiki: Profaned Core Fragment.txt — lâché par Providence au premier kill (infobox de Providence, loot.json). Une
-    /// seule utilisation par monde, seulement après Providence : le fragment s'envole en brillant puis fait apparaître le
-    /// Profaned Birb, qui peut alors emménager. Si le Birb est arrivé autrement avant (la page du Birb : Providence vaincue
-    /// et une maison suffisent), il ne revient plus après sa mort tant que le fragment n'a pas été utilisé (Trivia).
-    /// [choix] Montée de 1,5 s en ralentissant, poussière dorée et lumière, puis éclat et apparition du Birb à cet endroit
-    /// (pas de second Birb s'il est déjà là : le fragment est quand même consommé et débloque son retour). Mêmes règles
-    /// dans tous les modes.
+    /// Wiki: Profaned Core Fragment.txt — dropped by Providence on the first kill (Providence's infobox, loot.json). A
+    /// single use per world, only after Providence: the fragment flies up glowing then spawns the
+    /// Profaned Birb, which can then move in. If the Birb arrived otherwise before (the Birb's page: Providence defeated
+    /// and a house are enough), it no longer comes back after its death until the fragment has been used (Trivia).
+    /// [choix] 1.5 s rise slowing down, golden dust and light, then a burst and the Birb appears at that spot
+    /// (no second Birb if it is already there: the fragment is still consumed and unlocks its return). Same rules
+    /// in all modes.
     /// </summary>
     public class ProfanedCoreFragment : ModItem
     {
@@ -55,7 +55,7 @@ namespace CalamityFandom.Content.NPCs.ProfanedBirb
         }
     }
 
-    /// <summary>Le fragment qui s'envole puis fait apparaître le Profaned Birb.</summary>
+    /// <summary>The fragment that flies up then spawns the Profaned Birb.</summary>
     public class ProfanedCoreFragmentProjectile : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/NPCs/ProfanedBirb/ProfanedCoreFragmentProjectile";
@@ -127,7 +127,7 @@ namespace CalamityFandom.Content.NPCs.ProfanedBirb
     }
 
     /// <summary>
-    /// État du monde : fragment utilisé, et Birb déjà venu une fois (son retour après sa mort demande alors le fragment).
+    /// World state: fragment used, and Birb already came once (its return after its death then requires the fragment).
     /// </summary>
     public class ProfanedBirbSystem : ModSystem
     {

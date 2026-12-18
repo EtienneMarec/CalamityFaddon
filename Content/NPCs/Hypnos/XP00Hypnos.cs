@@ -23,18 +23,18 @@ using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 namespace CalamityFandom.Content.NPCs.Hypnos
 {
     /// <summary>
-    /// Wiki: XP-00 Hypnos.txt — Exo Mech optionnel (cerveau cybernétique) : 12 Aergia Neurons reliés par 3 à 4 Plugs (2 de
-    /// chaque côté) ; tant qu'un Plug vit, un champ de force protège le cerveau. Phase 1 (sous le joueur) : éventail de
-    /// lasers bleus, mur de neurones qui tire vers le haut en balayant, neurones en cercle pendant ses ruées (une ruée
-    /// prédictive sur 3, 2 en Revengeance), neurones qui foncent un à un depuis un coin ; neurones débranchés : lasers rouges
-    /// 1,1 fois plus rapides. Expert : Large Tesla Sphere qui le suit toute la phase 1 ; neurones qui éclatent en lasers
-    /// rouges quand une charge remonte leur fil. Phase 2 (plus de Plugs) : neurones posés et reliés par l'électricité puis
-    /// ruées ; tour du joueur avec des anneaux de neurones qui tirent vers l'intérieur ; ruée prédictive dans un cercle
-    /// électrique ; mur de neurones qui traverse l'écran. Revengeance : « Berserk » à 25 % (il disparaît, les neurones se
-    /// referment en spirale et explosent, 4 fois) puis enragé. Death : Berserk à 75 % puis toutes les 5 attaques, enragé à
-    /// 25 %. For the worthy : 75 % plus grand, plus rapide, 2 neurones par Plug.
-    /// Invocation : la Codebreaker avec l'Auric Quantum Cooling Cell et une Bloody Vein dans l'emplacement de la Draedon Power
-    /// Cell. Choix : `docs/decisions.md`, lot du 01/12 (4).
+    /// Wiki: XP-00 Hypnos.txt — optional Exo Mech (cybernetic brain): 12 Aergia Neurons linked by 3 to 4 Plugs (2 on
+    /// each side); as long as a Plug lives, a force field protects the brain. Phase 1 (under the player): fan of
+    /// blue lasers, wall of neurons that shoots upward while sweeping, neurons in a circle during its dashes (one predictive
+    /// dash in 3, 2 in Revengeance), neurons that rush one by one from a corner; unplugged neurons: red lasers
+    /// 1.1 times faster. Expert: Large Tesla Sphere that follows it for all of phase 1; neurons that burst into red
+    /// lasers when a charge runs up their wire. Phase 2 (no more Plugs): neurons placed and linked by electricity then
+    /// dashes; circling the player with rings of neurons that shoot inward; predictive dash inside an electric
+    /// circle; wall of neurons that crosses the screen. Revengeance: "Berserk" at 25% (it disappears, the neurons
+    /// close in a spiral and explode, 4 times) then enraged. Death: Berserk at 75% then every 5 attacks, enraged at
+    /// 25%. For the worthy: 75% bigger, faster, 2 neurons per Plug.
+    /// Summoning: the Codebreaker with the Auric Quantum Cooling Cell and a Bloody Vein in the Draedon Power
+    /// Cell slot. Choices: `docs/decisions.md`, batch of 01/12 (4).
     /// </summary>
     [AutoloadBossHead]
     public class XP00Hypnos : ModNPC
@@ -115,7 +115,7 @@ namespace CalamityFandom.Content.NPCs.Hypnos
 
         private static bool Server => Main.netMode != NetmodeID.MultiplayerClient;
 
-        /// <summary>Position d'un Plug (0-1 à gauche, 2-3 à droite) par rapport au cerveau.</summary>
+        /// <summary>Position of a Plug (0-1 on the left, 2-3 on the right) relative to the brain.</summary>
         public Vector2 PlugSpot(int i) => NPC.Center + new Vector2((i < 2 ? -1 : 1) * 80f, (i % 2 == 0 ? -20f : 30f)) * NPC.scale;
 
         public override void OnSpawn(IEntitySource source)
@@ -139,7 +139,7 @@ namespace CalamityFandom.Content.NPCs.Hypnos
             SoundEngine.PlaySound(SoundID.Roar, NPC.Center);
         }
 
-        /// <summary>Neurones vivants de ce Hypnos (retrouvés si la liste est vide, côté client).</summary>
+        /// <summary>Living neurons of this Hypnos (found again if the list is empty, client side).</summary>
         private List<NPC> Neurons()
         {
             if (neurons.Count == 0 || neurons.Any(i => !Main.npc[i].active || Main.npc[i].type != ModContent.NPCType<AergiaNeuron>()))
@@ -172,7 +172,7 @@ namespace CalamityFandom.Content.NPCs.Hypnos
             NPC.alpha = Math.Max(0, NPC.alpha - 10);
             Lighting.AddLight(NPC.Center, 0.6f, 0.3f, 0.8f);
 
-            // Phase 2 : plus de Plugs, le champ de force tombe
+            // Phase 2: no more Plugs, the force field drops
             if (!phase2 && !AnyPlug() && NPC.ai[3]++ > 30)
             {
                 phase2 = true;
@@ -183,7 +183,7 @@ namespace CalamityFandom.Content.NPCs.Hypnos
             }
             NPC.dontTakeDamage = !phase2 || move == Move.Berserk;
 
-            // Berserk (Revengeance à 25 % ; Death à 75 % puis toutes les 5 attaques)
+            // Berserk (Revengeance at 25%; Death at 75% then every 5 attacks)
             float life = NPC.life / (float)NPC.lifeMax;
             if (Server && phase2 && move != Move.Berserk)
             {
@@ -199,7 +199,7 @@ namespace CalamityFandom.Content.NPCs.Hypnos
                 }
             }
 
-            // Expert, phase 1 : la Large Tesla Sphere
+            // Expert, phase 1: the Large Tesla Sphere
             if (Server && Main.expertMode && !phase2 && !Main.projectile.Any(pr => pr.active && pr.type == ModContent.ProjectileType<LargeTeslaSphere>()))
                 Projectile.NewProjectile(NPC.GetSource_FromAI(), NPC.Center, Vector2.Zero, ModContent.ProjectileType<LargeTeslaSphere>(),
                     Dv.ProjDamage(500, 650, 800, 900), 0f, Main.myPlayer, NPC.whoAmI);
@@ -289,7 +289,7 @@ namespace CalamityFandom.Content.NPCs.Hypnos
             NPC.damage = Dv.Dv(300, 500, 600, 650);
         }
 
-        /// <summary>Électricité entre neurones voisins (liste fermée ou non) : blesse le joueur local qui la touche.</summary>
+        /// <summary>Electricity between neighbouring neurons (closed list or not): hurts the local player who touches it.</summary>
         private readonly List<(Vector2 a, Vector2 b)> links = new();
 
         private void Link(List<NPC> list, bool closed)
@@ -314,7 +314,7 @@ namespace CalamityFandom.Content.NPCs.Hypnos
 
         // ----------------------------------------------------------------- phase 1
 
-        /// <summary>Éventail vers le haut, 3/4/5/6 salves en 1 s.</summary>
+        /// <summary>Upward fan, 3/4/5/6 volleys in 1 s.</summary>
         private void Fan(Player p, List<NPC> list)
         {
             HoverBelow(p);
@@ -335,7 +335,7 @@ namespace CalamityFandom.Content.NPCs.Hypnos
                 Next();
         }
 
-        /// <summary>Mur tourné vers le haut ; il balaie sous le joueur de gauche à droite, de plus en plus vite.</summary>
+        /// <summary>Wall facing upward; it sweeps under the player from left to right, faster and faster.</summary>
         private void Wall(Player p, List<NPC> list)
         {
             float dur = Dur(Dv.Dv(5, 6, 7, 8));
@@ -353,7 +353,7 @@ namespace CalamityFandom.Content.NPCs.Hypnos
                 Next();
         }
 
-        /// <summary>Neurones en cercle qui tournent pendant ses ruées (prédictive toutes les 3, 2 en Revengeance).</summary>
+        /// <summary>Neurons in a circle that spin during its dashes (predictive every 3, 2 in Revengeance).</summary>
         private void SpinCharge(Player p, List<NPC> list)
         {
             for (int i = 0; i < list.Count; i++)
@@ -384,7 +384,7 @@ namespace CalamityFandom.Content.NPCs.Hypnos
                 Next();
         }
 
-        /// <summary>Neurones haut perchés, fils électrifiés ; ils attendent dans un coin du joueur puis foncent un par un.</summary>
+        /// <summary>Neurons perched high, electrified wires; they wait in a corner from the player then rush one by one.</summary>
         private void NeuronCharge(Player p, List<NPC> list)
         {
             HoverBelow(p);
@@ -407,7 +407,7 @@ namespace CalamityFandom.Content.NPCs.Hypnos
                 Next();
         }
 
-        /// <summary>Expert : neurones écartés autour de lui, une charge remonte chaque fil puis le neurone éclate en lasers rouges.</summary>
+        /// <summary>Expert: neurons spread around it, a charge runs up each wire then the neuron bursts into red lasers.</summary>
         private void WireBurst(Player p, List<NPC> list)
         {
             HoverBelow(p, 0f, 0.05f);
@@ -418,7 +418,7 @@ namespace CalamityFandom.Content.NPCs.Hypnos
                 Vector2 spot = NPC.Center + (MathHelper.TwoPi * i / list.Count + timer * 0.004f).ToRotationVector2() * 240f * NPC.scale;
                 if (!Plugged(n))
                 {
-                    // Débranché : bondit vers le joueur comme le Slime God
+                    // Unplugged: leaps toward the player like the Slime God
                     if (timer % 60 == i * 5 % 60)
                     {
                         n.velocity = n.DirectionTo(p.Center) * 16f;
@@ -427,7 +427,7 @@ namespace CalamityFandom.Content.NPCs.Hypnos
                     continue;
                 }
                 Steer(n, spot, 0.08f);
-                n.localAI[1] = (timer - i * 15) / 40f;  // avancée de la charge sur le fil (dessin)
+                n.localAI[1] = (timer - i * 15) / 40f;  // progress of the charge along the wire (drawing)
                 if (timer - i * 15 == 40)
                 {
                     SoundEngine.PlaySound(SoundID.Item93, n.Center);
@@ -445,7 +445,7 @@ namespace CalamityFandom.Content.NPCs.Hypnos
 
         // ----------------------------------------------------------------- phase 2
 
-        /// <summary>Neurones posés au hasard puis reliés ; il fonce 1/2/3/4 fois ; recommence 2/3/4 fois.</summary>
+        /// <summary>Neurons placed at random then linked; it rushes 1/2/3/4 times; repeats 2/3/4 times.</summary>
         private void Spots(Player p, List<NPC> list)
         {
             int repeats = Dv.Dv(2, 3, 4, 4);
@@ -477,7 +477,7 @@ namespace CalamityFandom.Content.NPCs.Hypnos
                 Next();
         }
 
-        /// <summary>Il tourne loin autour du joueur ; anneaux de neurones (2 de 6, 4 de 3 en Revengeance) qui tirent vers l'intérieur ; ruée finale.</summary>
+        /// <summary>It circles far around the player; rings of neurons (2 of 6, 4 of 3 in Revengeance) that shoot inward; final dash.</summary>
         private void Rings(Player p, List<NPC> list)
         {
             float dur = Dur(Dv.Dv(6, 7, 7, 8));
@@ -506,7 +506,7 @@ namespace CalamityFandom.Content.NPCs.Hypnos
                 Next();
         }
 
-        /// <summary>Ruée prédictive à forte inertie dans un cercle électrique de neurones (20/15/10 blocs).</summary>
+        /// <summary>Predictive dash with high inertia inside an electric circle of neurons (20/15/10 blocks).</summary>
         private void PredictiveDash(Player p, List<NPC> list)
         {
             float dur = Dur(Dv.Dv(3, 4, 4, 5));
@@ -529,7 +529,7 @@ namespace CalamityFandom.Content.NPCs.Hypnos
                 Next();
         }
 
-        /// <summary>Mur vertical de neurones qui traverse l'écran 3/4/4/5 fois ; il avance vers le joueur comme la Tesla Sphere.</summary>
+        /// <summary>Vertical wall of neurons that crosses the screen 3/4/4/5 times; it moves toward the player like the Tesla Sphere.</summary>
         private void Sweep(Player p, List<NPC> list)
         {
             int sweeps = Dv.Dv(3, 4, 4, 5);
@@ -555,7 +555,7 @@ namespace CalamityFandom.Content.NPCs.Hypnos
                 Next();
         }
 
-        /// <summary>Berserk : il disparaît, les neurones se referment en spirale autour du joueur et explosent, 4 fois.</summary>
+        /// <summary>Berserk: it disappears, the neurons close in a spiral around the player and explode, 4 times.</summary>
         private void Berserk(Player p, List<NPC> list)
         {
             NPC.alpha = 255;
@@ -587,7 +587,7 @@ namespace CalamityFandom.Content.NPCs.Hypnos
                 NPC.alpha = 0;
                 NPC.Center = p.Center + new Vector2(0f, 360f);
                 SoundEngine.PlaySound(SoundID.Roar, NPC.Center);
-                // Revengeance : enragé après le Berserk ; Death : seulement à 25 %
+                // Revengeance: enraged after the Berserk; Death: only at 25%
                 if (!Death || NPC.life <= NPC.lifeMax * 0.25f)
                     enraged = true;
                 Next();
@@ -609,7 +609,7 @@ namespace CalamityFandom.Content.NPCs.Hypnos
         public override bool PreDraw(SpriteBatch spriteBatch, Vector2 screenPos, Color drawColor)
         {
             Texture2D px = TextureAssets.MagicPixel.Value;
-            // Fils des neurones branchés
+            // Wires of the plugged neurons
             foreach (NPC n in Neurons())
             {
                 if (n.ai[1] < 0f || !Main.npc[(int)n.ai[1]].active)
@@ -621,7 +621,7 @@ namespace CalamityFandom.Content.NPCs.Hypnos
                 if (charge > 0f && charge < 1f)
                     spriteBatch.Draw(px, Vector2.Lerp(a, b, charge) - screenPos, new Rectangle(0, 0, 1, 1), new Color(120, 200, 255), 0f, new Vector2(0.5f), 10f, SpriteEffects.None, 0f);
             }
-            // Électricité
+            // Electricity
             foreach (var (a, b) in links)
             {
                 Vector2 jitter = Main.rand.NextVector2Circular(3f, 3f);
@@ -633,7 +633,7 @@ namespace CalamityFandom.Content.NPCs.Hypnos
             Texture2D tex = TextureAssets.Npc[Type].Value;
             Color c = (enraged ? Color.Lerp(drawColor, Color.Red, 0.4f) : drawColor) * (1f - NPC.alpha / 255f);
             spriteBatch.Draw(tex, NPC.Center - screenPos, null, c, NPC.rotation, tex.Size() / 2f, NPC.scale, SpriteEffects.None, 0f);
-            // Champ de force tant qu'un Plug vit
+            // Force field as long as a Plug lives
             if (!phase2 && NPC.alpha < 200)
                 for (int i = 0; i < 40; i++)
                 {
@@ -644,7 +644,7 @@ namespace CalamityFandom.Content.NPCs.Hypnos
         }
     }
 
-    /// <summary>Plug : ai[0] = Hypnos, ai[1] = place (0-3). Sa mort débranche ses neurones.</summary>
+    /// <summary>Plug: ai[0] = Hypnos, ai[1] = slot (0-3). Its death unplugs its neurons.</summary>
     public class HypnosPlug : ModNPC
     {
         public override void SetStaticDefaults()
@@ -706,8 +706,8 @@ namespace CalamityFandom.Content.NPCs.Hypnos
     }
 
     /// <summary>
-    /// Aergia Neuron : invulnérable ; ai[0] = Hypnos, ai[1] = Plug (-1 : débranché), ai[2..3] = position voulue,
-    /// localAI[0] = vitesse de rapprochement (0 : il garde sa vitesse, pour les ruées).
+    /// Aergia Neuron: invulnerable; ai[0] = Hypnos, ai[1] = Plug (-1: unplugged), ai[2..3] = target position,
+    /// localAI[0] = approach speed (0: it keeps its velocity, for the dashes).
     /// </summary>
     public class AergiaNeuron : ModNPC
     {
@@ -768,7 +768,7 @@ namespace CalamityFandom.Content.NPCs.Hypnos
         }
     }
 
-    /// <summary>Laser à impulsion exo (bleu ; rouge pour les neurones débranchés et en rage), image animée du wiki.</summary>
+    /// <summary>Exo pulse laser (blue; red for unplugged and raging neurons), animated wiki image.</summary>
     public class BlueExoPulseLaser : ModProjectile
     {
         public override void SetStaticDefaults() => Main.projFrames[Type] = 4;
@@ -806,7 +806,7 @@ namespace CalamityFandom.Content.NPCs.Hypnos
     {
     }
 
-    /// <summary>Large Tesla Sphere (Expert, phase 1) : suit le joueur lentement, d'autant plus vite qu'il est loin.</summary>
+    /// <summary>Large Tesla Sphere (Expert, phase 1): slowly follows the player, faster the farther away they are.</summary>
     public class LargeTeslaSphere : ModProjectile
     {
         public override void SetStaticDefaults() => Main.projFrames[Type] = 6;
@@ -843,7 +843,7 @@ namespace CalamityFandom.Content.NPCs.Hypnos
         public override Color? GetAlpha(Color lightColor) => Color.White;
     }
 
-    /// <summary>Explosion des neurones (Berserk).</summary>
+    /// <summary>Neuron explosion (Berserk).</summary>
     public class NeuronBlast : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -883,9 +883,9 @@ namespace CalamityFandom.Content.NPCs.Hypnos
     }
 
     /// <summary>
-    /// Invocation (page) : la Codebreaker avec l'Auric Quantum Cooling Cell et une Bloody Vein à la place de la Draedon Power
-    /// Cell. [choix] Clic droit sur une Codebreaker dans cet état (l'interface de Calamity s'ouvre aussi) ; pas de Draedon
-    /// ni de choix d'Exo Mech ; la Bloody Vein reste dans la machine (la Rotting Eyeball de la page n'est pas gérée).
+    /// Summoning (page): the Codebreaker with the Auric Quantum Cooling Cell and a Bloody Vein instead of the Draedon Power
+    /// Cell. [choix] Right-click on a Codebreaker in that state (Calamity's interface opens too); no Draedon
+    /// and no Exo Mech choice; the Bloody Vein stays in the machine (the page's Rotting Eyeball is not handled).
     /// </summary>
     public class HypnosSummon : GlobalTile
     {

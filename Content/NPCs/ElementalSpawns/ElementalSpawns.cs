@@ -16,17 +16,17 @@ using Terraria.ID;
 using Terraria.ModLoader;
 using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 
-// Elemental Spawns (addon Deimos) : cinq ennemis volants Godseeker (après le Moon Lord), un par paire d'éléments. Butin et
-// éléments : données du wiki (infobox des variantes, WikiLoot et système d'éléments).
+// Elemental Spawns (Deimos addon): five flying Godseeker enemies (post-Moon Lord), one per pair of elements. Loot and
+// elements: wiki data (variant infoboxes, WikiLoot and the element system).
 
 namespace CalamityFandom.Content.NPCs.ElementalSpawns
 {
     /// <summary>
-    /// Wiki: Elemental Spawns.txt — base commune : 7 500 / 15 000 PV, 35 défense, 10 % de DR, 75 / 125 dégâts (Impact :
-    /// 85 / 140), 1 or, insensible au recul, Confused en immunité, debuffs de contact pendant 2 s (3 s en Death).
-    /// [choix] Vol : il plane à ~15 blocs du joueur sur un point qui tourne lentement autour de lui ; attaque toutes les
-    /// 2 à 4 s selon la variante, seulement si le joueur est à moins de 60 blocs ; projectiles à la moitié des dégâts de
-    /// contact. Apparition : 1 chance sur 25 du tirage de son biome après le Moon Lord, hors zone sûre.
+    /// Wiki: Elemental Spawns.txt — shared base: 7,500 / 15,000 HP, 35 defense, 10% DR, 75 / 125 damage (Impact:
+    /// 85 / 140), 1 gold, immune to knockback, Confused immunity, contact debuffs for 2 s (3 s in Death).
+    /// [choix] Flight: it hovers ~15 blocks from the player on a point that slowly turns around them; attacks every
+    /// 2 to 4 s depending on the variant, only if the player is within 60 blocks; projectiles at half the contact
+    /// damage. Spawn: 1 chance in 25 of its biome's roll after the Moon Lord, outside safe zones.
     /// </summary>
     public abstract class ElementalSpawn : ModNPC
     {
@@ -75,7 +75,7 @@ namespace CalamityFandom.Content.NPCs.ElementalSpawns
         public override float SpawnChance(NPCSpawnInfo spawnInfo) =>
             NPC.downedMoonlord && !spawnInfo.PlayerSafe && !spawnInfo.Invasion && InBiome(spawnInfo.Player) ? 0.04f : 0f;
 
-        /// <summary>Point de vol autour du joueur (ai[1] = angle qui tourne lentement).</summary>
+        /// <summary>Flight point around the player (ai[1] = angle that turns slowly).</summary>
         protected void Hover(Player target, float speed, float inertia)
         {
             NPC.ai[1] += 0.008f;
@@ -125,10 +125,10 @@ namespace CalamityFandom.Content.NPCs.ElementalSpawns
     }
 
     /// <summary>
-    /// Wiki: Elemental Spawns.txt — Primordial Ice Spawn (Cold, Water) : croix de 4 Ice Blasts (6 en Death) ; Ocean, Snow
-    /// biome, Sunken Sea, Frozen Hell ; Crush Depth et Glacial State à 50 % chacun ; immunisé à Frostbite, Frostburn,
-    /// Glacial State, Crush Depth, Eutrophication. [choix] Une croix toutes les 3 s, Ice Blasts droits (pas le retour à
-    /// tête chercheuse de Cryogen).
+    /// Wiki: Elemental Spawns.txt — Primordial Ice Spawn (Cold, Water): cross of 4 Ice Blasts (6 in Death); Ocean, Snow
+    /// biome, Sunken Sea, Frozen Hell; Crush Depth and Glacial State at 50% each; immune to Frostbite, Frostburn,
+    /// Glacial State, Crush Depth, Eutrophication. [choix] One cross every 3 s, straight Ice Blasts (not Cryogen's
+    /// homing return).
     /// </summary>
     public class PrimordialIceSpawn : ElementalSpawn
     {
@@ -154,9 +154,9 @@ namespace CalamityFandom.Content.NPCs.ElementalSpawns
     }
 
     /// <summary>
-    /// Wiki: Elemental Spawns.txt — Primordial Hell Spawn (Fire, Unholy) : tire des Brimstone Hellblasts sur le joueur ;
-    /// The Underworld, Crimson, Corruption, Brimstone Crag ; Brimstone Flames à 100 % ; immunisé à On Fire!, Hellfire,
-    /// Brimstone Flames, Vulnerability Hex, Hell Judgement. [choix] Un Hellblast toutes les 2 s (3 d'affilée en Death).
+    /// Wiki: Elemental Spawns.txt — Primordial Hell Spawn (Fire, Unholy): shoots Brimstone Hellblasts at the player;
+    /// The Underworld, Crimson, Corruption, Brimstone Crag; Brimstone Flames at 100%; immune to On Fire!, Hellfire,
+    /// Brimstone Flames, Vulnerability Hex, Hell Judgement. [choix] One Hellblast every 2 s (3 in a row in Death).
     /// </summary>
     public class PrimordialHellSpawn : ElementalSpawn
     {
@@ -178,10 +178,10 @@ namespace CalamityFandom.Content.NPCs.ElementalSpawns
     }
 
     /// <summary>
-    /// Wiki: Elemental Spawns.txt — Primordial Wither Spawn (Poison, Dark) : 2 Plague Nuke Missiles (3 en Death) sur le
-    /// joueur ; Jungle, Sulphurous Sea, Abyss ; Plague et Irradiated à 50 % chacun ; immunisé à Acid Venom, Plague,
-    /// Poisoned, Irradiated. [choix] Missiles = Plague Homing Missiles du Plaguebringer Goliath, toutes les 4 s, au plus 6
-    /// en vol.
+    /// Wiki: Elemental Spawns.txt — Primordial Wither Spawn (Poison, Dark): 2 Plague Nuke Missiles (3 in Death) at the
+    /// player; Jungle, Sulphurous Sea, Abyss; Plague and Irradiated at 50% each; immune to Acid Venom, Plague,
+    /// Poisoned, Irradiated. [choix] Missiles = the Plaguebringer Goliath's Plague Homing Missiles, every 4 s, at most 6
+    /// in flight.
     /// </summary>
     public class PrimordialWitherSpawn : ElementalSpawn
     {
@@ -214,9 +214,9 @@ namespace CalamityFandom.Content.NPCs.ElementalSpawns
     }
 
     /// <summary>
-    /// Wiki: Elemental Spawns.txt — Primordial Impact Spawn (Stab, Slash) : approche agressive et charges ; Dungeon,
-    /// Desert (The Exosphere n'existe pas) ; 85 / 140 dégâts ; Armor Crunch à 100 % ; immunisé à Armor Crunch, Broken Armor.
-    /// [choix] Poursuite rapide (14), charge à 22 toutes les 2,5 s pendant 0,6 s.
+    /// Wiki: Elemental Spawns.txt — Primordial Impact Spawn (Stab, Slash): aggressive approach and charges; Dungeon,
+    /// Desert (The Exosphere does not exist); 85 / 140 damage; Armor Crunch at 100%; immune to Armor Crunch, Broken Armor.
+    /// [choix] Fast pursuit (14), charge at 22 every 2.5 s for 0.6 s.
     /// </summary>
     public class PrimordialImpactSpawn : ElementalSpawn
     {
@@ -251,10 +251,10 @@ namespace CalamityFandom.Content.NPCs.ElementalSpawns
     }
 
     /// <summary>
-    /// Wiki: Elemental Spawns.txt — Primordial Light Spawn (Magic, Holy) : Holy Flames à tête chercheuse ; Hallow, Space,
-    /// Astral Infection ; Holy Flames et Astral Infection à 50 % chacun ; immunisé à Holy Flames, Moon Burnt (Nightwither),
-    /// Astral Infection, Ancient Astral Blight. [choix] 3 flammes en éventail toutes les 2,5 s (projectile HolyFire2 de
-    /// Providence, qui suit le joueur).
+    /// Wiki: Elemental Spawns.txt — Primordial Light Spawn (Magic, Holy): homing Holy Flames; Hallow, Space,
+    /// Astral Infection; Holy Flames and Astral Infection at 50% each; immune to Holy Flames, Moon Burnt (Nightwither),
+    /// Astral Infection, Ancient Astral Blight. [choix] 3 flames in a fan every 2.5 s (Providence's HolyFire2
+    /// projectile, which follows the player).
     /// </summary>
     public class PrimordialLightSpawn : ElementalSpawn
     {

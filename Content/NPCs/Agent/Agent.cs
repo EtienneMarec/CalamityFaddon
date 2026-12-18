@@ -15,11 +15,11 @@ using Terraria.Utilities;
 namespace CalamityFandom.Content.NPCs.Agent
 {
     /// <summary>
-    /// Wiki: Agent.txt — marchand qui vient une nuit près de The Codebreaker (avec le Long Ranged Sensor Array) : 5 % de
-    /// chances chaque nuit à 20 h (10 % pendant une Blood Moon, aucune pendant un autre événement), repart à 2 h. Ce n'est
-    /// pas un PNJ de la ville. « Receive Items » : le meilleur harpon de la progression et un autre objet de la liste.
-    /// [choix] Une fois par visite et par joueur ; se défend avec un javelot (dégâts selon le harpon du moment) ; image
-    /// fixe du wiki (pas d'animation).
+    /// Wiki: Agent.txt — merchant who comes one night near The Codebreaker (with the Long Ranged Sensor Array): 5%
+    /// chance each night at 8 PM (10% during a Blood Moon, none during another event), leaves at 2 AM. He is
+    /// not a town NPC. "Receive Items": the best harpoon of the progression and another item from the list.
+    /// [choix] Once per visit and per player; defends himself with a javelin (damage based on the current harpoon); still
+    /// image from the wiki (no animation).
     /// </summary>
     public class Agent : ModNPC
     {
@@ -95,7 +95,7 @@ namespace CalamityFandom.Content.NPCs.Agent
             Main.npcChatText = Line("Given" + Main.rand.Next(2));
         }
 
-        /// <summary>Le meilleur harpon possible, puis un autre objet de la liste au hasard (s'il y en a un).</summary>
+        /// <summary>The best possible harpoon, then another random item from the list (if there is one).</summary>
         public static List<int> Gifts(Player player)
         {
             var gifts = new List<int>();
@@ -126,7 +126,7 @@ namespace CalamityFandom.Content.NPCs.Agent
 
         public override void AI()
         {
-            // Repart à 2 h du matin (ou au lever du jour)
+            // Leaves at 2 AM (or at daybreak)
             if (Main.netMode != NetmodeID.MultiplayerClient && (Main.dayTime || Main.time >= AgentSystem.LeaveTime))
             {
                 NPC.active = false;
@@ -136,7 +136,7 @@ namespace CalamityFandom.Content.NPCs.Agent
                     NetMessage.SendData(MessageID.SyncNPC, number: NPC.whoAmI);
                 return;
             }
-            // Se défend : javelot vers l'ennemi proche toutes les 1,5 s
+            // Defends himself: javelin at the nearby enemy every 1.5 s
             if (Main.netMode == NetmodeID.MultiplayerClient || ++NPC.localAI[3] < 90)
                 return;
             NPC target = null;
@@ -164,7 +164,7 @@ namespace CalamityFandom.Content.NPCs.Agent
 
     public class AgentSystem : ModSystem
     {
-        /// <summary>20 h = 30 min après la tombée de la nuit (19 h 30) ; 2 h = 6 h 30 après.</summary>
+        /// <summary>8 PM = 30 min after nightfall (7:30 PM); 2 AM = 6 h 30 after.</summary>
         public const double ArriveTime = 30 * 60, LeaveTime = 6.5 * 3600;
         public static int Visit;
         private static bool rolledTonight;
@@ -178,7 +178,7 @@ namespace CalamityFandom.Content.NPCs.Agent
         public override void SaveWorldData(TagCompound tag) => tag["agentVisit"] = Visit;
         public override void LoadWorldData(TagCompound tag) => Visit = tag.GetInt("agentVisit");
 
-        /// <summary>Un Codebreaker avec le Long Ranged Sensor Array existe dans le monde.</summary>
+        /// <summary>A Codebreaker with the Long Ranged Sensor Array exists in the world.</summary>
         public static bool CodebreakerReady() => TileEntity.ByID.Values.OfType<TECodebreaker>().Any(c => c.ContainsSensorArray);
 
         public override void PostUpdateWorld()

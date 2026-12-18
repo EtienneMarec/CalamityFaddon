@@ -19,19 +19,19 @@ using OgsculeItem = CalamityFandom.Content.Items.Weapons.Typeless.Ogscule;
 namespace CalamityFandom.Content.NPCs.UnstableCalamity
 {
     /// <summary>
-    /// Wiki: Unstable Calamity.txt — boss de survie d'après la Moon Lord, appelé par un clic droit sur l'Awakening : 44 PV,
-    /// insensible à tout ; vaincu quand les joueurs ont survécu 3 minutes. Tout ce qui touche tue, à travers les frames
-    /// d'invincibilité, la prévention de mort et le mode dieu. Phase 1 (immobile) : une Singularity au-dessus du joueur
-    /// (demi-cercle de Death Lasers), 3 salves de Calamity Lasers en 8 directions, un cercle de Death Lasers. Phase 2 (1:30) :
-    /// 5 téléportations + ruées (Calamity Lasers en 8 directions à chaque téléportation), 5 Darkscules qui suivent le
-    /// joueur 5 s puis explosent en 4 Death Lasers, 3 x 3 Singularities à Calamity Lasers, puis on recommence. À 2:45 :
-    /// téléportation près du joueur, bordure de Calamity Lasers, 8 Giga Beams qui tournent pendant 10 s. Répliques de la page.
-    /// Butin de la page (WikiLoot). Musiques : « Otherworldly » de Terraria (Trivia : Otherworldly Space / Calamity).
-    /// [choix] Rythme des attaques (voir les constantes), bordure = cercle de 45 blocs de rayon, Giga Beams de 0,01 rad par
-    /// image ; « tous les joueurs ont survécu » : au moins un joueur en vie à 3:00 (s'ils sont tous morts, il repart avec le
-    /// message de Boss Checklist de la page) ; la réplique « 225 s » ne peut pas sortir (le combat finit à 180 s).
-    /// Taming [choix, à valider] (absent de la page Taming) : « Lv wkdw... ph? » (« Is that... me? ») quand un joueur tient
-    /// un Ogscule : le tenir à moins de 50 blocs 30 s cumulées. L'Ogscule vient du Demon Eye : aucun boss à tuer.
+    /// Wiki: Unstable Calamity.txt — post-Moon Lord survival boss, summoned by right-clicking the Awakening: 44 HP,
+    /// immune to everything; defeated when the players have survived 3 minutes. Anything that touches kills, through invincibility
+    /// frames, death prevention and god mode. Phase 1 (motionless): a Singularity above the player
+    /// (half circle of Death Lasers), 3 volleys of Calamity Lasers in 8 directions, a circle of Death Lasers. Phase 2 (1:30):
+    /// 5 teleports + dashes (Calamity Lasers in 8 directions on each teleport), 5 Darkscules that follow the
+    /// player 5 s then explode into 4 Death Lasers, 3 x 3 Singularities with Calamity Lasers, then it starts over. At 2:45:
+    /// teleports near the player, border of Calamity Lasers, 8 Giga Beams that spin for 10 s. Lines from the page.
+    /// Loot from the page (WikiLoot). Music: Terraria's "Otherworldly" (Trivia: Otherworldly Space / Calamity).
+    /// [choix] Attack pace (see the constants), border = circle of 45 blocks radius, Giga Beams at 0.01 rad per
+    /// frame; "all players have survived": at least one player alive at 3:00 (if they are all dead, it leaves with the
+    /// page's Boss Checklist message); the "225 s" line cannot come out (the fight ends at 180 s).
+    /// Taming [choix, to be validated] (missing from the Taming page): "Lv wkdw... ph?" ("Is that... me?") when a player holds
+    /// an Ogscule: hold it within 50 blocks for 30 cumulative s. The Ogscule comes from the Demon Eye: no boss to kill.
     /// </summary>
     [AutoloadBossHead]
     public class UnstableCalamity : ModNPC
@@ -90,7 +90,7 @@ namespace CalamityFandom.Content.NPCs.UnstableCalamity
 
         public static void Say(string key) => Say(nameof(UnstableCalamity), key);
 
-        /// <summary>Réplique de la page (rouge) d'un des deux Calamity, envoyée par le serveur ou affichée en solo.</summary>
+        /// <summary>Line from the page (red) of one of the two Calamities, sent by the server or shown in single player.</summary>
         public static void Say(string npc, string key)
         {
             Color color = new Color(255, 40, 40);
@@ -101,7 +101,7 @@ namespace CalamityFandom.Content.NPCs.UnstableCalamity
                 ChatHelper.BroadcastChatMessage(NetworkText.FromKey(key), color);
         }
 
-        /// <summary>Tue le joueur local : ni frames d'invincibilité, ni esquive, ni mode dieu (Notes de la page).</summary>
+        /// <summary>Kills the local player: no invincibility frames, no dodge, no god mode (page Notes).</summary>
         public static void Annihilate(Player p)
         {
             if (p.whoAmI != Main.myPlayer || !p.active || p.dead)
@@ -181,7 +181,7 @@ namespace CalamityFandom.Content.NPCs.UnstableCalamity
                 Dust.NewDustDirect(NPC.Center - new Vector2(100f), 200, 200, DustID.Smoke, 0f, 0f, 150, Color.Black, 1.4f).noGravity = true;
         }
 
-        /// <summary>Réplique de l'Ogscule (une fois par combat) et Taming : un joueur tient un Ogscule à moins de 50 blocs.</summary>
+        /// <summary>Ogscule line (once per fight) and Taming: a player holds an Ogscule within 50 blocks.</summary>
         private void Ogscules()
         {
             bool holding = false;
@@ -289,7 +289,7 @@ namespace CalamityFandom.Content.NPCs.UnstableCalamity
             if (t != 0 || !Server)
                 return;
             Teleport(target.Center - new Vector2(0f, 220f));
-            // Bordure de Calamity Lasers immobiles (jusqu'à la fin des Giga Beams)
+            // Border of motionless Calamity Lasers (until the end of the Giga Beams)
             const int border = 64;
             int life = UnstableGigaBeam.Telegraph + UnstableGigaBeam.Duration + 30;
             for (int i = 0; i < border; i++)
@@ -316,14 +316,14 @@ namespace CalamityFandom.Content.NPCs.UnstableCalamity
         {
             Texture2D tex = TextureAssets.Npc[Type].Value;
             Vector2 pos = NPC.Center - screenPos;
-            // Gribouillis noir qui tremble (« Unstable »), symbole rouge au centre
+            // Black scribble that shakes ("Unstable"), red symbol in the center
             Vector2 shake = Main.rand.NextVector2Circular(2f, 2f);
             spriteBatch.Draw(tex, pos + shake, null, Color.White, 0f, tex.Size() / 2f, 1f, SpriteEffects.None, 0f);
             return false;
         }
     }
 
-    /// <summary>Death Laser (rouge) ou Calamity Laser (noir bordé de rouge) : tue au contact. ai1 = 1 : immobile (bordure).</summary>
+    /// <summary>Death Laser (red) or Calamity Laser (black edged with red): kills on contact. ai1 = 1: motionless (border).</summary>
     public class UnstableLaser : ModProjectile
     {
         public const int Death = 0, Calamity = 1;
@@ -369,7 +369,7 @@ namespace CalamityFandom.Content.NPCs.UnstableCalamity
                 Main.EntitySpriteDraw(tex, pos, null, new Color(255, 60, 60, 0), Projectile.rotation, origin, 1f, SpriteEffects.None);
             return false;
         }
-        /// <summary>Calamity Laser : laser de Terraria noir, bordé de rouge.</summary>
+        /// <summary>Calamity Laser: black Terraria laser, edged with red.</summary>
         public static void DrawCalamityLaser(Projectile projectile, Texture2D tex)
         {
             Vector2 pos = projectile.Center - Main.screenPosition;
@@ -380,7 +380,7 @@ namespace CalamityFandom.Content.NPCs.UnstableCalamity
         }
     }
 
-    /// <summary>Singularity : apparaît, vise le joueur le plus proche et tire un demi-cercle de 9 lasers (ai0 : leur type).</summary>
+    /// <summary>Singularity: appears, aims at the nearest player and shoots a half circle of 9 lasers (ai0: their type).</summary>
     public class UnstableSingularity : ModProjectile
     {
         protected virtual int Count => 9;
@@ -423,8 +423,8 @@ namespace CalamityFandom.Content.NPCs.UnstableCalamity
     }
 
     /// <summary>
-    /// Darkscule de la phase 2 : suit le joueur 5 s puis explose en 4 Death Lasers. ai0 = 1 (The Calamity) : flotte sur
-    /// place 3 s puis explose en 4 Calamity Lasers, ou tout de suite en 8 si un joueur arrive à 5 blocs.
+    /// Phase 2 Darkscule: follows the player 5 s then explodes into 4 Death Lasers. ai0 = 1 (The Calamity): floats in
+    /// place 3 s then explodes into 4 Calamity Lasers, or right away into 8 if a player comes within 5 blocks.
     /// </summary>
     public class UnstableDarkscule : ModProjectile
     {
@@ -479,7 +479,7 @@ namespace CalamityFandom.Content.NPCs.UnstableCalamity
         public override Color? GetAlpha(Color lightColor) => Color.White;
     }
 
-    /// <summary>Giga Beam de la fin : 1 s de trait d'alerte sans danger, puis 10 s à tourner autour du boss (ai0 : angle, ai1 : boss).</summary>
+    /// <summary>Final Giga Beam: 1 s of harmless warning line, then 10 s spinning around the boss (ai0: angle, ai1: boss).</summary>
     public class UnstableGigaBeam : ModProjectile
     {
         public const int Telegraph = 60, Duration = 600;
@@ -539,7 +539,7 @@ namespace CalamityFandom.Content.NPCs.UnstableCalamity
         }
     }
 
-    /// <summary>Vaincu (survécu ou apprivoisé) : l'Awakening n'appelle plus l'Unstable Calamity.</summary>
+    /// <summary>Defeated (survived or tamed): the Awakening no longer summons the Unstable Calamity.</summary>
     public class UnstableCalamitySystem : ModSystem
     {
         public static bool Downed;
@@ -558,10 +558,10 @@ namespace CalamityFandom.Content.NPCs.UnstableCalamity
     }
 
     /// <summary>
-    /// « right-clicking the Awakening lore item after defeating the Moon Lord » : l'objet n'est pas consommé (« non-renewable »).
-    /// Avant la Moon Lord, et après l'Unstable Calamity (« The lore item will revert to spawning The Calamity »), il appelle
-    /// The Calamity (page The Calamity : « can be spawned in any biome by right clicking the Awakening »). Seconde rencontre de
-    /// l'Unstable Calamity : son Calamitous Certificate EX (FreakyBob : Depressed Cephalopod exclu, référence).
+    /// "right-clicking the Awakening lore item after defeating the Moon Lord": the item is not consumed ("non-renewable").
+    /// Before the Moon Lord, and after the Unstable Calamity ("The lore item will revert to spawning The Calamity"), it summons
+    /// The Calamity (The Calamity page: "can be spawned in any biome by right clicking the Awakening"). Second encounter with
+    /// the Unstable Calamity: its Calamitous Certificate EX (FreakyBob: Depressed Cephalopod excluded, reference).
     /// </summary>
     public class AwakeningSummon : GlobalItem
     {

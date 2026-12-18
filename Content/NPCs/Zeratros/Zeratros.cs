@@ -11,20 +11,20 @@ using Terraria.Utilities;
 namespace CalamityFandom.Content.NPCs.Zeratros
 {
     /// <summary>
-    /// Wiki: Zeratros.txt — « l'Albatros », PNJ vendeur de Hardmode (2 000 PV, 90 de défense, pas de recul) toujours nommé
-    /// Zeratros : arrive dans une maison libre après le Moon Lord si un joueur a un Ogscule dans son inventaire ; se défend
-    /// avec des ondes sonores qui traversent 3 fois et infligent Crush Depth 15 s. Boutique : Lunatic Cultist (Lore) 20 or,
-    /// Moon Lord (Lore) 50 or.
-    /// [choix] Onde de 90 dégâts toutes les 40 images ; répliques : la page n'en a pas (« info request ») : quatre lignes
-    /// écrites ici d'après son histoire (Zeratros a pris la forme d'une créature inoffensive pour fuir). Feuille d'animation
-    /// faite de l'unique image du wiki (docs/SPRITES.md).
+    /// Wiki: Zeratros.txt — "the Albatross", Hardmode vendor NPC (2,000 HP, 90 defense, no knockback) always named
+    /// Zeratros: arrives in a free house after the Moon Lord if a player has an Ogscule in their inventory; defends itself
+    /// with sound waves that pierce 3 times and inflict Crush Depth 15 s. Shop: Lunatic Cultist (Lore) 20 gold,
+    /// Moon Lord (Lore) 50 gold.
+    /// [choix] Wave of 90 damage every 40 frames; lines: the page has none ("info request"): four lines
+    /// written here from its story (Zeratros took the form of a harmless creature to flee). Animation sheet
+    /// made from the wiki's only image (docs/SPRITES.md).
     /// </summary>
     [AutoloadHead]
     public class Zeratros : WikiVendor
     {
         protected override string FixedName => "Zeratros";
 
-        // Les lore de Calamity sont renommées (« Lunatic Cultist », « Moon Lord ») : prises par leur classe
+        // Calamity's lore items are renamed ("Lunatic Cultist", "Moon Lord"): taken by their class
         protected override (string name, int price, Func<bool> cond)[] Stock => Array.Empty<(string, int, Func<bool>)>();
 
         public override void AddShops() => new NPCShop(Type, ShopName)
@@ -98,7 +98,7 @@ namespace CalamityFandom.Content.NPCs.Zeratros
         }
     }
 
-    /// <summary>Onde sonore de Zeratros : anneau qui grandit, traverse 3 ennemis, Crush Depth 15 s.</summary>
+    /// <summary>Zeratros sound wave: growing ring, pierces 3 enemies, Crush Depth 15 s.</summary>
     public class ZeratrosSoundWave : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -120,7 +120,7 @@ namespace CalamityFandom.Content.NPCs.Zeratros
                 Terraria.Audio.SoundEngine.PlaySound(SoundID.Item74 with { Pitch = 0.6f, Volume = 0.6f }, Projectile.Center);
             float radius = 10f + Projectile.localAI[0] * 0.4f;
             Vector2 dir = Projectile.velocity.SafeNormalize(Vector2.UnitX);
-            // Arc de cercle tourné vers l'avant
+            // Arc of a circle facing forward
             for (int i = -3; i <= 3; i++)
             {
                 if (!Main.rand.NextBool(2))

@@ -19,13 +19,13 @@ using Terraria.Utilities;
 namespace CalamityFandom.Content.NPCs.TheGeneral
 {
     /// <summary>
-    /// Wiki: The General.txt — PNJ vendeur de Hardmode (30 000 PV, 25 de défense, insensible au recul). Arrive dans une
-    /// maison libre si c'est décembre, janvier ou février, si Astrum Deus a été vaincu dans la neige, ou si The General
-    /// (mini-boss) a été vaincu (TODO : le mini-boss n'existe pas). Se défend avec le Halberd of the Holidays. Parler avec
-    /// lui en Revengeance remplit la Stamina (quand elle est active).
-    /// [choix] Feuille d'animation faite à partir de l'unique image du wiki (docs/SPRITES.md) ; coups de 100 dégâts ; Astrum
-    /// Deus « vaincu dans la neige » = sa tête meurt alors que sa cible est dans la neige. 22 Bullet Theory (Fluorescent
-    /// Vodka) : TODO avec l'événement. Les répliques de « Nishikiyama » ne sont pas reprises (ce nom n'est pas dans la liste).
+    /// Wiki: The General.txt — Hardmode vendor NPC (30,000 HP, 25 defense, immune to knockback). Arrives in a
+    /// free house if it is December, January or February, if Astrum Deus has been defeated in the snow, or if The General
+    /// (mini-boss) has been defeated (TODO: the mini-boss does not exist). Defends himself with the Halberd of the Holidays. Talking with
+    /// him in Revengeance fills the Stamina (when it is active).
+    /// [choix] Animation sheet made from the wiki's single image (docs/SPRITES.md); 100 damage hits; Astrum
+    /// Deus "defeated in the snow" = its head dies while its target is in the snow. 22 Bullet Theory (Fluorescent
+    /// Vodka): TODO with the event. The "Nishikiyama" lines are not included (that name is not in the list).
     /// </summary>
     [AutoloadHead]
     public class TheGeneral : ModNPC
@@ -125,7 +125,7 @@ namespace CalamityFandom.Content.NPCs.TheGeneral
 
         public override void AddShops() => new NPCShop(Type, ShopName).Register();
 
-        /// <summary>Boutique de la page (noms résolus en jeu ; ce qui n'existe pas encore est sauté : Frigid Bar).</summary>
+        /// <summary>Shop from the page (names resolved in game; what does not exist yet is skipped: Frigid Bar).</summary>
         private static readonly (string name, int price, Func<bool> cond, bool cosmilite)[] Stock =
         {
             ("Delicious Meat", 20, null, false),
@@ -188,7 +188,7 @@ namespace CalamityFandom.Content.NPCs.TheGeneral
         }
     }
 
-    /// <summary>Astrum Deus vaincu dans la neige (condition d'arrivée) et monnaie Cosmilite Coin de la boutique.</summary>
+    /// <summary>Astrum Deus defeated in the snow (arrival condition) and the shop's Cosmilite Coin currency.</summary>
     public class GeneralSystem : ModSystem
     {
         public static bool DeusInSnow;

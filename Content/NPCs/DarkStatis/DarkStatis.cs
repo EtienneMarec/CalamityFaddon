@@ -16,12 +16,12 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.NPCs.DarkStatis
 {
     /// <summary>
-    /// Wiki: Dark Statis.txt — arrive 20 à 40 s après la troisième Panic Attack d'une même vie (Stamina Meter) : sort d'une
-    /// fissure du sol entouré d'un cercle de flammes de peste, flotte vers le joueur (vite de loin, presque à l'arrêt de
-    /// près) ; si le joueur reste près de lui, il s'arrête, prévient d'un son et fonce en laissant des flammes de peste et
-    /// en blessant les ennemis sur son chemin. On ne peut le blesser que le curseur posé sur lui ; sinon il arrête les
-    /// projectiles ennemis. Sa mort fait une énorme explosion. Plague Keeper avant le Wall of Flesh. Vie selon l'étape du
-    /// jeu (infobox) ; dégâts en % de la vie maximale du joueur. Choix : `docs/decisions.md`, lot du 30/11.
+    /// Wiki: Dark Statis.txt — comes 20 to 40 s after the third Panic Attack of a single life (Stamina Meter): comes out of a
+    /// crack in the ground surrounded by a circle of plague flames, floats toward the player (fast from afar, almost still up
+    /// close); if the player stays near him, he stops, warns with a sound and rushes forward leaving plague flames and
+    /// hurting the enemies in his path. He can only be hurt with the cursor on him; otherwise he stops enemy
+    /// projectiles. His death makes a huge explosion. Plague Keeper before the Wall of Flesh. Life based on the stage of the
+    /// game (infobox); damage as a % of the player's max life. Choices: `docs/decisions.md`, batch of 30/11.
     /// </summary>
     public class DarkStatis : ModNPC
     {
@@ -37,7 +37,7 @@ namespace CalamityFandom.Content.NPCs.DarkStatis
 
         private Player Target => Main.player[NPC.target];
 
-        /// <summary>Fait venir Dark Statis pour ce joueur (le serveur le crée en multijoueur).</summary>
+        /// <summary>Brings Dark Statis to this player (the server creates him in multiplayer).</summary>
         public static void SpawnFor(Player player)
         {
             int type = ModContent.NPCType<DarkStatis>();
@@ -67,13 +67,13 @@ namespace CalamityFandom.Content.NPCs.DarkStatis
             NPC.HitSound = SoundID.Item33;
             NPC.DeathSound = SoundID.Item16;
             NPC.value = 0;
-            // Vie de l'infobox (normal ; l'Expert la double) : pré-Hardmode, Hardmode, après le Moon Lord (« Godseeker
-            // Mode »), Épilogue ([choix] : Supreme Calamitas et les Exo Mechs vaincus)
+            // Infobox life (normal; Expert doubles it): pre-Hardmode, Hardmode, post-Moon Lord ("Godseeker
+            // Mode"), Epilogue ([choix]: Supreme Calamitas and the Exo Mechs defeated)
             NPC.lifeMax = DownedBossSystem.downedCalamitas && DownedBossSystem.downedExoMechs ? 2_000_000
                 : NPC.downedMoonlord ? 200_000 : Main.hardMode ? 20_000 : 2_000;
         }
 
-        /// <summary>Le curseur du joueur local est sur lui (les coups de ce joueur passent).</summary>
+        /// <summary>The local player's cursor is on him (this player's hits go through).</summary>
         private bool Hovered => Main.netMode != NetmodeID.Server && NPC.Hitbox.Contains(Main.MouseWorld.ToPoint());
 
         public override bool? CanBeHitByItem(Player player, Item item) => Hovered ? null : false;
@@ -112,7 +112,7 @@ namespace CalamityFandom.Content.NPCs.DarkStatis
             Timer++;
             switch (State)
             {
-                case 0: // sortie de la fissure
+                case 0: // coming out of the crack
                     NPC.velocity = new Vector2(0f, -1.5f);
                     if (Main.rand.NextBool())
                         Dust.NewDustDirect(NPC.BottomLeft - new Vector2(0f, 8f), NPC.width, 8, DustID.Shadowflame, 0f, -3f).noGravity = true;
@@ -130,7 +130,7 @@ namespace CalamityFandom.Content.NPCs.DarkStatis
                         SoundEngine.PlaySound(CommonCalamitySounds.LargeWeaponFireSound with { Pitch = -0.4f }, NPC.Center);
                     }
                     break;
-                case 2: // arrêt avant la ruée
+                case 2: // stop before the dash
                     NPC.velocity *= 0.85f;
                     Dust.NewDustDirect(NPC.position, NPC.width, NPC.height, DustID.GreenTorch, 0f, 0f, 100, default, 1.6f).noGravity = true;
                     if (Timer >= WindupTime)
@@ -140,7 +140,7 @@ namespace CalamityFandom.Content.NPCs.DarkStatis
                         NPC.netUpdate = true;
                     }
                     break;
-                case 3: // ruée de peste
+                case 3: // plague dash
                     if (Main.netMode != NetmodeID.MultiplayerClient && Timer % 3 == 0)
                         Projectile.NewProjectile(NPC.GetSource_FromAI(), NPC.Center, Vector2.Zero, ModContent.ProjectileType<StatisPlagueFlame>(),
                             Main.expertMode ? 10 : 20, 0f, Main.myPlayer);
@@ -158,7 +158,7 @@ namespace CalamityFandom.Content.NPCs.DarkStatis
             NPC.netUpdate = true;
         }
 
-        /// <summary>Sort du sol à 25 blocs du joueur, d'un côté au hasard, dans un cercle de flammes de peste.</summary>
+        /// <summary>Comes out of the ground 25 blocks from the player, on a random side, in a circle of plague flames.</summary>
         private void EmergeNear(Player player)
         {
             float x = player.Center.X + (Main.rand.NextBool() ? 1 : -1) * 400f;
@@ -180,7 +180,7 @@ namespace CalamityFandom.Content.NPCs.DarkStatis
             NPC.netUpdate = true;
         }
 
-        /// <summary>Le curseur ailleurs : il arrête les projectiles ennemis qui le touchent.</summary>
+        /// <summary>Cursor elsewhere: he stops the enemy projectiles that touch him.</summary>
         private void BlockProjectiles()
         {
             if (Hovered)
@@ -193,7 +193,7 @@ namespace CalamityFandom.Content.NPCs.DarkStatis
             }
         }
 
-        /// <summary>[choix] Pendant la ruée, les ennemis touchés perdent 5 % de leur vie maximale (au plus 5 000), une fois par ruée.</summary>
+        /// <summary>[choix] During the dash, enemies hit lose 5% of their max life (5,000 at most), once per dash.</summary>
         private void HitEnemiesInPath()
         {
             if (Main.netMode == NetmodeID.MultiplayerClient)
@@ -210,7 +210,7 @@ namespace CalamityFandom.Content.NPCs.DarkStatis
 
         public override void ModifyHitPlayer(Player target, ref Player.HurtModifiers modifiers)
         {
-            // Contact : 0,01 % de la vie maximale (au moins 1)
+            // Contact: 0.01% of max life (at least 1)
             modifiers.SourceDamage *= 0f;
             modifiers.SourceDamage.Flat = Math.Max(1, target.statLifeMax2 / 10000);
         }
@@ -247,7 +247,7 @@ namespace CalamityFandom.Content.NPCs.DarkStatis
         }
     }
 
-    /// <summary>Flamme de peste immobile (cercle d'arrivée, traînée de la ruée) : 3 s, Plague 2 s.</summary>
+    /// <summary>Motionless plague flame (arrival circle, dash trail): 3 s, Plague 2 s.</summary>
     public class StatisPlagueFlame : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -275,7 +275,7 @@ namespace CalamityFandom.Content.NPCs.DarkStatis
         public override void OnHitPlayer(Player target, Player.HurtInfo info) => target.AddBuff(ModContent.BuffType<Plague>(), 120);
     }
 
-    /// <summary>Explosion à la mort de Dark Statis : 5 % de la vie maximale, très large (comme la Gauss Nuke d'Ares).</summary>
+    /// <summary>Explosion on Dark Statis's death: 5% of max life, very wide (like Ares's Gauss Nuke).</summary>
     public class StatisExplosion : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";

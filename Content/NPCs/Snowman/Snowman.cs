@@ -19,11 +19,11 @@ using Terraria.Utilities;
 namespace CalamityFandom.Content.NPCs.Snowman
 {
     /// <summary>
-    /// Wiki: Snowman.txt — PNJ de Godseeker Mode (250 PV, 15 de défense) : après The Wall of Bronze, il apparaît au hasard
-    /// dans le Frozen Hell comme un marchand ambulant et ne s'installe dans une maison libre qu'une fois battu au Black Jack.
-    /// Se défend à la mitraillette. Boutique payée en Chips (sauf les Chips, 10 or). Black Jack : <see cref="BlackjackUI"/>.
-    /// [choix] Feuille d'animation faite de l'image unique du wiki ; apparition 0,05 dans le Frozen Hell tant qu'il n'est pas
-    /// battu (il reste ensuite sans maison jusqu'à ce qu'on le batte) ; tirs de 40 dégâts, image de l'Uzi.
+    /// Wiki: Snowman.txt — Godseeker Mode NPC (250 HP, 15 defense): after The Wall of Bronze, it appears at random
+    /// in the Frozen Hell like a travelling merchant and only moves into a free house once beaten at Black Jack.
+    /// Defends itself with a submachine gun. Shop paid in Chips (except the Chips, 10 gold). Black Jack: <see cref="BlackjackUI"/>.
+    /// [choix] Animation sheet made from the wiki's single image; spawn 0.05 in the Frozen Hell as long as it is not
+    /// beaten (it then stays homeless until beaten); 40 damage shots, Uzi image.
     /// </summary>
     [AutoloadHead]
     public class Snowman : ModNPC
@@ -133,7 +133,7 @@ namespace CalamityFandom.Content.NPCs.Snowman
 
         public override void AddShops() => new NPCShop(Type, ShopName).Register();
 
-        /// <summary>Boutique (prix en Chips sauf les Chips) ; ce qui n'existe pas encore (Greedy Chest) est sauté.</summary>
+        /// <summary>Shop (prices in Chips except the Chips); what does not exist yet (Greedy Chest) is skipped.</summary>
         public override void ModifyActiveShop(string shopName, Item[] items)
         {
             var stats = Main.LocalPlayer.GetModPlayer<BlackjackPlayer>();
@@ -203,7 +203,7 @@ namespace CalamityFandom.Content.NPCs.Snowman
         }
     }
 
-    /// <summary>Le Snowman battu au Black Jack (il peut s'installer) ; monnaie Chip de sa boutique.</summary>
+    /// <summary>Snowman beaten at Black Jack (it can move in); Chip currency of its shop.</summary>
     public class SnowmanSystem : ModSystem
     {
         public static bool Beaten;
@@ -224,7 +224,7 @@ namespace CalamityFandom.Content.NPCs.Snowman
         public override void NetSend(BinaryWriter writer) => writer.Write(Beaten);
         public override void NetReceive(BinaryReader reader) => Beaten = reader.ReadBoolean();
 
-        /// <summary>Première défaite du Snowman : le serveur l'apprend par paquet en multijoueur.</summary>
+        /// <summary>First defeat of the Snowman: the server learns it by packet in multiplayer.</summary>
         public static void SetBeaten()
         {
             if (Beaten)
@@ -241,7 +241,7 @@ namespace CalamityFandom.Content.NPCs.Snowman
         }
     }
 
-    /// <summary>Parties gagnées et perdues par joueur (débloquent la Complimentary Mint et Midas' Handshake).</summary>
+    /// <summary>Games won and lost per player (unlock the Complimentary Mint and Midas' Handshake).</summary>
     public class BlackjackPlayer : ModPlayer
     {
         public int Wins, Losses;
@@ -259,7 +259,7 @@ namespace CalamityFandom.Content.NPCs.Snowman
         }
     }
 
-    /// <summary>Wiki: Chip.txt — monnaie du Black Jack et de la boutique du Snowman (999 par pile).</summary>
+    /// <summary>Wiki: Chip.txt — currency of Black Jack and of the Snowman's shop (999 per stack).</summary>
     public class Chip : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 100;
@@ -275,8 +275,8 @@ namespace CalamityFandom.Content.NPCs.Snowman
     }
 
     /// <summary>
-    /// Wiki: Raggedy Plush.txt — objet de quête vendu par le Snowman quand le Bandit est là ; à donner au Bandit contre le
-    /// Bandits Gift (TODO : objet sans page). [choix] Plus vendu tant que le joueur en a un.
+    /// Wiki: Raggedy Plush.txt — quest item sold by the Snowman when the Bandit is there; to give to the Bandit for the
+    /// Bandits Gift (TODO: item without a page). [choix] No longer sold while the player has one.
     /// </summary>
     public class RaggedyPlush : ModItem
     {
@@ -292,7 +292,7 @@ namespace CalamityFandom.Content.NPCs.Snowman
         }
     }
 
-    /// <summary>Wiki: Complimentary Mint.txt — aliment : Somewhat Fulfilled 1 minute (un Well Fed plus faible).</summary>
+    /// <summary>Wiki: Complimentary Mint.txt — food: Somewhat Fulfilled 1 minute (a weaker Well Fed).</summary>
     public class ComplimentaryMint : ModItem
     {
         public override void SetStaticDefaults()
@@ -310,8 +310,8 @@ namespace CalamityFandom.Content.NPCs.Snowman
         }
     }
 
-    /// <summary>[choix] Somewhat Fulfilled : la moitié du Well Fed (+1 défense, +1 % critique, +2,5 % dégâts et vitesse de mêlée,
-    /// +0,25 recul des sbires, +10 % vitesse, +2,5 % vitesse de minage).</summary>
+    /// <summary>[choix] Somewhat Fulfilled: half of Well Fed (+1 defense, +1% crit, +2.5% melee damage and speed,
+    /// +0.25 minion knockback, +10% speed, +2.5% mining speed).</summary>
     public class SomewhatFulfilled : ModBuff
     {
         public override string Texture => "Terraria/Images/Buff_" + BuffID.WellFed;

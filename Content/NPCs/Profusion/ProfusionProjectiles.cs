@@ -9,11 +9,11 @@ using Terraria.GameContent;
 using Terraria.ID;
 using Terraria.ModLoader;
 
-// Projectiles de Profusion, the Viral God (03/12). Images de Terraria teintées : la page n'en donne pas.
+// Projectiles of Profusion, the Viral God (03/12). Tinted Terraria images: the page gives none.
 
 namespace CalamityFandom.Content.NPCs.Profusion
 {
-    /// <summary>Base : projectile hostile de Profusion (dégâts de Spore Soul), image de Terraria teintée.</summary>
+    /// <summary>Base: hostile Profusion projectile (Spore Soul damage), tinted Terraria image.</summary>
     public abstract class ProfusionProjectile : ModProjectile
     {
         protected abstract int VanillaTexture { get; }
@@ -43,7 +43,7 @@ namespace CalamityFandom.Content.NPCs.Profusion
         }
     }
 
-    /// <summary>Green Mushroom Shot : Plague 3 s.</summary>
+    /// <summary>Green Mushroom Shot: Plague 3 s.</summary>
     public class ProfusionShot : ProfusionProjectile
     {
         protected override int VanillaTexture => ProjectileID.Mushroom;
@@ -65,7 +65,7 @@ namespace CalamityFandom.Content.NPCs.Profusion
         public override void OnHitPlayer(Player target, Player.HurtInfo info) => target.AddBuff(ModContent.BuffType<Plague>(), 3 * 60);
     }
 
-    /// <summary>Pilier d'arbre-champignon épineux : pousse du sol (ai0 : hauteur), tire deux champignons de son bulbe (ai1 : délai).</summary>
+    /// <summary>Thorny mushroom tree pillar: grows from the ground (ai0: height), shoots two mushrooms from its bulb (ai1: delay).</summary>
     public class ProfusionThorn : ProfusionProjectile
     {
         protected override int VanillaTexture => ProjectileID.VilethornBase;
@@ -117,7 +117,7 @@ namespace CalamityFandom.Content.NPCs.Profusion
         }
     }
 
-    /// <summary>Stalactite : pend ai0 images, tombe, éclate en 5 nuages de spores.</summary>
+    /// <summary>Stalactite: hangs for ai0 frames, falls, bursts into 5 spore clouds.</summary>
     public class ProfusionStalactite : ProfusionProjectile
     {
         protected override int VanillaTexture => ProjectileID.VilethornTip;
@@ -157,7 +157,7 @@ namespace CalamityFandom.Content.NPCs.Profusion
         }
     }
 
-    /// <summary>Nuage de spores : flotte 2 s.</summary>
+    /// <summary>Spore cloud: floats for 2 s.</summary>
     public class ProfusionSpore : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -185,8 +185,8 @@ namespace CalamityFandom.Content.NPCs.Profusion
     }
 
     /// <summary>
-    /// Agaric Laser : alerte puis rayon rouge qui tourne vers le joueur (ai0 : Profusion, ai1 : angle, ai2 : vitesse de rotation) ;
-    /// laisse des champignons rouges là où il touche le sol.
+    /// Agaric Laser: warning then red ray that turns toward the player (ai0: Profusion, ai1: angle, ai2: rotation speed);
+    /// leaves red mushrooms where it touches the ground.
     /// </summary>
     public class ProfusionLaser : ModProjectile
     {
@@ -220,7 +220,7 @@ namespace CalamityFandom.Content.NPCs.Profusion
             float turn = Age < Warning ? 0.05f : Projectile.ai[2];
             Projectile.ai[1] = Projectile.ai[1].AngleTowards(want, turn);
             Vector2 dir = Projectile.ai[1].ToRotationVector2();
-            // Le rayon s'arrête au premier bloc
+            // The ray stops at the first block
             length = MaxLength;
             for (float d = 0f; d < MaxLength; d += 16f)
             {
@@ -269,7 +269,7 @@ namespace CalamityFandom.Content.NPCs.Profusion
         }
     }
 
-    /// <summary>Champignon rouge laissé par l'Agaric Laser : 3 s.</summary>
+    /// <summary>Red mushroom left by the Agaric Laser: 3 s.</summary>
     public class ProfusionRedMushroom : ProfusionProjectile
     {
         protected override int VanillaTexture => ProjectileID.Mushroom;
@@ -288,7 +288,7 @@ namespace CalamityFandom.Content.NPCs.Profusion
         }
     }
 
-    /// <summary>Corrupted Blossom : fleur immobile 5 / 7 / 9 s, graines en cercle (Moon Burnt = Nightwither) ; plus vite en Expert.</summary>
+    /// <summary>Corrupted Blossom: motionless flower 5 / 7 / 9 s, seeds in a circle (Moon Burnt = Nightwither); faster in Expert.</summary>
     public class ProfusionBlossom : ProfusionProjectile
     {
         protected override int VanillaTexture => ProjectileID.FlowerPow;
@@ -318,7 +318,7 @@ namespace CalamityFandom.Content.NPCs.Profusion
         public override bool? CanDamage() => false;
     }
 
-    /// <summary>Graine de la Corrupted Blossom : Moon Burnt (Nightwither) 3 s.</summary>
+    /// <summary>Corrupted Blossom seed: Moon Burnt (Nightwither) 3 s.</summary>
     public class ProfusionSeed : ProfusionProjectile
     {
         protected override int VanillaTexture => ProjectileID.SeedPlantera;
@@ -337,7 +337,7 @@ namespace CalamityFandom.Content.NPCs.Profusion
         public override void OnHitPlayer(Player target, Player.HurtInfo info) => target.AddBuff(ModContent.BuffType<Nightwither>(), 3 * 60);
     }
 
-    /// <summary>Champignon explosif : suit le joueur, explose à 4 blocs de lui (ou au bout de 5 s).</summary>
+    /// <summary>Explosive mushroom: follows the player, explodes 4 blocks from them (or after 5 s).</summary>
     public class ProfusionBomb : ProfusionProjectile
     {
         protected override int VanillaTexture => ProjectileID.Mushroom;
@@ -376,7 +376,7 @@ namespace CalamityFandom.Content.NPCs.Profusion
         }
     }
 
-    /// <summary>Explosion d'un champignon : 100 px de rayon, quelques images.</summary>
+    /// <summary>Mushroom explosion: 100 px radius, a few frames.</summary>
     public class ProfusionExplosion : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -394,7 +394,7 @@ namespace CalamityFandom.Content.NPCs.Profusion
             => Vector2.Distance(Projectile.Center, targetHitbox.ClosestPointInRect(Projectile.Center)) < 100f;
     }
 
-    /// <summary>Myocordical Wheel : roule et rebondit 8 fois, spores de plus en plus nombreuses ; en Death, une fleur à chaque rebond (ai0 = 1).</summary>
+    /// <summary>Myocordical Wheel: rolls and bounces 8 times, more and more spores; in Death, a flower on each bounce (ai0 = 1).</summary>
     public class ProfusionWheel : ProfusionProjectile
     {
         protected override int VanillaTexture => ProjectileID.ThornBall;
@@ -438,8 +438,8 @@ namespace CalamityFandom.Content.NPCs.Profusion
     }
 
     /// <summary>
-    /// Psychedelic Nuke : 3 s de mèche, puis touche tout le monde sauf sur la plateforme de Profusion (ai0, ai1 : centre du
-    /// dessus de la plateforme).
+    /// Psychedelic Nuke: 3 s fuse, then hits everyone except on Profusion's platform (ai0, ai1: center of the
+    /// top of the platform).
     /// </summary>
     public class ProfusionNuke : ProfusionProjectile
     {

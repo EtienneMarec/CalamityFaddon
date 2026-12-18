@@ -12,14 +12,14 @@ using Terraria.GameContent;
 using Terraria.ID;
 using Terraria.ModLoader;
 
-// Lot BF (29/11) : armes du Destroyer of Sanity (une sur cinq au moins tombe, butin du wiki par WikiLoot).
+// Batch BF (29/11): weapons of the Destroyer of Sanity (at least one in five drops, wiki loot through WikiLoot).
 
 namespace CalamityFandom.Content.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki: Bleeding Influx.txt — chaque coup lance une épée rouge qui cherche l'ennemi le plus proche ; au contact d'un
-    /// ennemi ou d'un tir ennemi, jusqu'à six dents se téléportent et plongent dans trois ennemis proches (la cible d'abord,
-    /// 85 % des dégâts), 25 % de Hemorrhaging 2,5 s.
+    /// Wiki: Bleeding Influx.txt — each swing throws a red sword that seeks the nearest enemy; on contact with an
+    /// enemy or an enemy shot, up to six teeth teleport and dive into three nearby enemies (the target first,
+    /// 85% of the damage), 25% Hemorrhaging 2.5 s.
     /// </summary>
     public class BleedingInflux : ModItem
     {
@@ -46,10 +46,10 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
 namespace CalamityFandom.Content.Items.Weapons.Ranged
 {
     /// <summary>
-    /// Wiki: Draftogen.txt — chaque tir pompe une bouffée de gaz vert qui grossit et reste 20 s (Suffocation) ; clic droit :
-    /// une étincelle (75 %, Hellfire). Un tir de feu du joueur qui touche le gaz le fait exploser, avec tout le gaz voisin.
-    /// [choix] Explosion à 300 % des dégâts de l'arme, 120 px ; « tirs de feu » = l'étincelle et les projectiles qui infligent
-    /// du feu connus (flèches de feu, Flamethrower...) ; 12 bouffées au plus.
+    /// Wiki: Draftogen.txt — each shot pumps a puff of green gas that grows and stays 20 s (Suffocation); right-click:
+    /// a spark (75%, Hellfire). A player's fire shot that touches the gas makes it explode, along with all the nearby gas.
+    /// [choix] Explosion at 300% of the weapon's damage, 120 px; "fire shots" = the spark and the known projectiles that inflict
+    /// fire (fire arrows, Flamethrower...); 12 puffs at most.
     /// </summary>
     public class Draftogen : ModItem
     {
@@ -94,9 +94,9 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
 namespace CalamityFandom.Content.Items.Weapons.Magic
 {
     /// <summary>
-    /// Wiki: Fleshly Megaphone.txt — un « A » qui rebondit sur les blocs, perce 10 fois, dure un moment, ralentit de 5 % à
-    /// chaque ennemi et inflige Irritated (l'ennemi reçoit et inflige 50 % de dégâts en plus) ; deux fois moins
-    /// d'invulnérabilité. [choix] Irritated 3 s (infobox) ; 2 s de vie.
+    /// Wiki: Fleshly Megaphone.txt — an "A" that bounces off blocks, pierces 10 times, lasts a while, slows down by 5% on
+    /// each enemy and inflicts Irritated (the enemy takes and deals 50% more damage); half the
+    /// invulnerability. [choix] Irritated 3 s (infobox); 2 s lifetime.
     /// </summary>
     public class FleshlyMegaphone : ModItem
     {
@@ -126,10 +126,10 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
 namespace CalamityFandom.Content.Items.Weapons.Summon
 {
     /// <summary>
-    /// Wiki: Neural Whipper-Snapper.txt — fouet : 25 de marque ; un sbire qui frappe l'ennemi marqué lui retire 3 défense et
-    /// déclenche un choc à 175 % du coup, 5 fois avant de remettre la marque ; le fouet sur un ennemi à 0 défense ou moins
-    /// rend 10 PV ; chaque coup du fouet remplit l'excitation (150 au plus), qui donne Manic Seeker (+70 % de vitesse de fouet,
-    /// 13 s) et se vide.
+    /// Wiki: Neural Whipper-Snapper.txt — whip: 25 tag damage; a minion that hits the tagged enemy removes 3 defense and
+    /// triggers a shock at 175% of the hit, 5 times before the tag is reapplied; the whip on an enemy at 0 defense or less
+    /// heals 10 HP; each whip hit fills the excitement (150 at most), which gives Manic Seeker (+70% whip speed,
+    /// 13 s) and empties.
     /// </summary>
     public class NeuralWhipperSnapper : ModItem
     {
@@ -147,11 +147,11 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
 namespace CalamityFandom.Content.Items.Weapons.Rogue
 {
     /// <summary>
-    /// Wiki: Hemorr-Rang.txt — boomerang : un ennemi touché est marqué ; le boomerang fonce souvent sur lui (150 %) et
-    /// arrache une pointe à chaque coup, qui reste plantée (50 % par seconde) ; sans pointe, il revient. Frappe furtive : 3
-    /// boomerangs de plus tournent autour du premier et tous sont surchargés 10 s (plus rapides, ne perdent pas de pointes),
-    /// puis les trois partent un moment avant de foncer sur l'ennemi marqué.
-    /// [choix] 5 pointes ; une charge toutes les 30 images.
+    /// Wiki: Hemorr-Rang.txt — boomerang: an enemy hit is marked; the boomerang often rushes at it (150%) and
+    /// tears off a spike on each hit, which stays stuck (50% per second); with no spike left, it comes back. Stealth strike: 3
+    /// more boomerangs circle the first and all are overcharged for 10 s (faster, they lose no spikes),
+    /// then the three fly off for a while before rushing at the marked enemy.
+    /// [choix] 5 spikes; one charge every 30 frames.
     /// </summary>
     public class HemorrRang : ModItem
     {
@@ -198,7 +198,7 @@ namespace CalamityFandom.Content.Items.Weapons.Rogue
 
 namespace CalamityFandom.Content.Buffs
 {
-    /// <summary>Irritated (Fleshly Megaphone) : l'ennemi reçoit et inflige 50 % de dégâts en plus.</summary>
+    /// <summary>Irritated (Fleshly Megaphone): the enemy takes and deals 50% more damage.</summary>
     public class Irritated : WikiDebuff
     {
         public override string Texture => "Terraria/Images/Buff_" + BuffID.Rage;
@@ -206,7 +206,7 @@ namespace CalamityFandom.Content.Buffs
         public override float NPCDamageDealt => 1.5f;
     }
 
-    /// <summary>Manic Seeker (Neural Whipper-Snapper) : +70 % de vitesse des fouets.</summary>
+    /// <summary>Manic Seeker (Neural Whipper-Snapper): +70% whip speed.</summary>
     public class ManicSeeker : ModBuff
     {
         public override string Texture => "Terraria/Images/Buff_" + BuffID.SwordWhipPlayerBuff;
@@ -217,7 +217,7 @@ namespace CalamityFandom.Content.Buffs
 
 namespace CalamityFandom.Content.Projectiles.DestroyerofSanity
 {
-    /// <summary>Épée rouge (Bleeding Influx) : cherche l'ennemi le plus proche ; au contact d'un ennemi ou d'un tir ennemi, six dents.</summary>
+    /// <summary>Red sword (Bleeding Influx): seeks the nearest enemy; on contact with an enemy or an enemy shot, six teeth.</summary>
     public class InfluxBlade : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Items/Weapons/Melee/BleedingInflux";
@@ -270,7 +270,7 @@ namespace CalamityFandom.Content.Projectiles.DestroyerofSanity
         }
     }
 
-    /// <summary>Dent (Bleeding Influx) : plonge vers l'ennemi ; 25 % de Hemorrhaging 2,5 s.</summary>
+    /// <summary>Tooth (Bleeding Influx): dives toward the enemy; 25% Hemorrhaging 2.5 s.</summary>
     public class InfluxTooth : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Projectiles/Rogue/HemorrRangSpike";
@@ -295,7 +295,7 @@ namespace CalamityFandom.Content.Projectiles.DestroyerofSanity
         }
     }
 
-    /// <summary>Bouffée de gaz (Draftogen) : ralentit, grossit, 20 s ; Suffocation ; explose au contact d'un tir de feu.</summary>
+    /// <summary>Gas puff (Draftogen): slows down, grows, 20 s; Suffocation; explodes on contact with a fire shot.</summary>
     public class DraftGas : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -339,7 +339,7 @@ namespace CalamityFandom.Content.Projectiles.DestroyerofSanity
                 }
         }
 
-        /// <summary>Explosion du gaz, qui fait exploser le gaz voisin (dégâts pleins).</summary>
+        /// <summary>Gas explosion, which makes the nearby gas explode (full damage).</summary>
         public static void Ignite(Projectile gas, int igniter)
         {
             var source = gas.GetSource_FromThis();
@@ -365,7 +365,7 @@ namespace CalamityFandom.Content.Projectiles.DestroyerofSanity
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(BuffID.Suffocation, 120);
     }
 
-    /// <summary>Étincelle du Draftogen : Hellfire ; fait exploser le gaz.</summary>
+    /// <summary>Draftogen spark: Hellfire; makes the gas explode.</summary>
     public class DraftSpark : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -384,7 +384,7 @@ namespace CalamityFandom.Content.Projectiles.DestroyerofSanity
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(BuffID.OnFire3, 180);
     }
 
-    /// <summary>Le « A » du Fleshly Megaphone : rebondit, perce 10 fois, ralentit de 5 % par ennemi, Irritated 3 s.</summary>
+    /// <summary>The Fleshly Megaphone "A": bounces, pierces 10 times, slows down by 5% per enemy, Irritated 3 s.</summary>
     public class ScreamLetter : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -422,7 +422,7 @@ namespace CalamityFandom.Content.Projectiles.DestroyerofSanity
         }
     }
 
-    /// <summary>Fouet du Neural Whipper-Snapper : marque nerveuse (5 chocs), soin sur un ennemi sans défense, excitation.</summary>
+    /// <summary>Neural Whipper-Snapper whip: nerve tag (5 shocks), healing on an enemy with no defense, excitement.</summary>
     public class NeuralWhip : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -471,7 +471,7 @@ namespace CalamityFandom.Content.Projectiles.DestroyerofSanity
         public int Excitement;
     }
 
-    /// <summary>Marque nerveuse : un coup de sbire retire 3 défense et déclenche un choc à 175 %, 5 fois.</summary>
+    /// <summary>Nerve tag: a minion hit removes 3 defense and triggers a shock at 175%, 5 times.</summary>
     public class NeuralMark : GlobalNPC
     {
         public override bool InstancePerEntity => true;
@@ -492,8 +492,8 @@ namespace CalamityFandom.Content.Projectiles.DestroyerofSanity
     }
 
     /// <summary>
-    /// Hemorr-Rang : ai[0] = -1 pour le principal, sinon l'index du principal (orbiteur de frappe furtive) ; ai[1] = place.
-    /// localAI[0] = pointes restantes ; Mark = ennemi marqué.
+    /// Hemorr-Rang: ai[0] = -1 for the main one, otherwise the index of the main one (stealth strike orbiter); ai[1] = slot.
+    /// localAI[0] = spikes left; Mark = marked enemy.
     /// </summary>
     public class HemorrRangProj : ModProjectile
     {
@@ -544,7 +544,7 @@ namespace CalamityFandom.Content.Projectiles.DestroyerofSanity
             float speed = Supercharged ? 26f : 17f;
             if (mark >= 0 && Main.npc[mark].active && Main.npc[mark].CanBeChasedBy() && spikes > 0)
             {
-                // Charge sur l'ennemi marqué toutes les 30 images
+                // Charge at the marked enemy every 30 frames
                 if (timer % 30 == 0)
                     Projectile.velocity = Projectile.SafeDirectionTo(Main.npc[mark].Center) * speed;
                 else
@@ -580,7 +580,7 @@ namespace CalamityFandom.Content.Projectiles.DestroyerofSanity
         }
     }
 
-    /// <summary>Pointe plantée dans l'ennemi (Hemorr-Rang) : 50 % des dégâts par seconde, 5 s.</summary>
+    /// <summary>Spike stuck in the enemy (Hemorr-Rang): 50% of the damage per second, 5 s.</summary>
     public class HemorrSpike : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Projectiles/Rogue/HemorrRangSpike";

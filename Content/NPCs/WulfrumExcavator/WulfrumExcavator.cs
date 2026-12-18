@@ -23,18 +23,18 @@ using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 namespace CalamityFandom.Content.NPCs.WulfrumExcavator
 {
     /// <summary>
-    /// Wiki: Wulfrum Excavator.txt — premier boss pré-Hardmode (avec The Inventors), ver de Wulfrum. Apparaît quand on frappe
-    /// une Wulfrum Pylon avec une pioche (<see cref="ExcavatorSummon"/>) : il surgit du sol et la mange. Ver qui tire des
-    /// lasers de son corps ; sous des seuils de vie : cercle de 20 blocs autour du joueur (hexagone de lasers), rectangle au
-    /// bord de l'écran (salves aux coins), lemniscate au-dessus du joueur (anneaux de lasers). « Supercharged » près d'une
-    /// Wulfrum Pylon : un cran de difficulté de plus. Butin par WikiLoot (infobox).
-    /// Taming : « Lead the Wulfrum Excavator to 10 veins of naturally spawning ore, which it will dig up automatically ».
+    /// Wiki: Wulfrum Excavator.txt — first pre-Hardmode boss (with The Inventors), Wulfrum worm. Appears when you hit
+    /// a Wulfrum Pylon with a pickaxe (<see cref="ExcavatorSummon"/>): it bursts out of the ground and eats it. Worm that shoots
+    /// lasers from its body; below life thresholds: circle of 20 blocks around the player (hexagon of lasers), rectangle at the
+    /// edge of the screen (volleys at the corners), lemniscate above the player (rings of lasers). "Supercharged" near a
+    /// Wulfrum Pylon: one more difficulty step. Loot through WikiLoot (infobox).
+    /// Taming: "Lead the Wulfrum Excavator to 10 veins of naturally spawning ore, which it will dig up automatically".
     /// </summary>
     [AutoloadBossHead]
     public class WulfrumExcavatorHead : ModNPC
     {
         public const string TamingKey = "Wulfrum Excavator";
-        /// <summary>[choix] 8 segments de corps, d'après l'image entière du wiki (422 px de long).</summary>
+        /// <summary>[choix] 8 body segments, based on the wiki's full image (422 px long).</summary>
         public const int BodyCount = 8;
         public const float SuperchargeRadius = 495f;
         public const int SuperchargeTime = 720;
@@ -108,14 +108,14 @@ namespace CalamityFandom.Content.NPCs.WulfrumExcavator
             corner = reader.ReadInt32();
         }
 
-        /// <summary>Cran de difficulté (0 normal, 1 Expert, 2 Revengeance, 3 Death), +1 quand il est « supercharged ».</summary>
+        /// <summary>Difficulty step (0 normal, 1 Expert, 2 Revengeance, 3 Death), +1 when it is "supercharged".</summary>
         public int Level => Math.Min(3, (CalamityWorld.death ? 3 : CalamityWorld.revenge ? 2 : Main.expertMode ? 1 : 0) + (Supercharged ? 1 : 0));
 
         private static readonly float[] Phase1 = { 0.6f, 0.7f, 0.75f, 0.75f };
         private static readonly float[] Phase2 = { 0.4f, 0.45f, 0.5f, 0.5f };
         private static readonly float[] Phase3 = { 0.15f, 0.2f, 0.25f, 0.25f };
         private static readonly int[] RingLasers = { 6, 8, 10, 12 };
-        /// <summary>Intervalle entre les lasers (multiplicateur) : plus souvent en Expert, encore plus en Revengeance.</summary>
+        /// <summary>Interval between lasers (multiplier): more often in Expert, even more in Revengeance.</summary>
         public static readonly float[] LaserRate = { 1f, 0.8f, 0.65f, 0.55f };
 
         private float SpeedMult => CalamityWorld.death ? 1.4f : 1f;
@@ -158,7 +158,7 @@ namespace CalamityFandom.Content.NPCs.WulfrumExcavator
             float life = NPC.life / (float)NPC.lifeMax;
             int level = Level;
             int pattern = life < Phase3[level] ? 3 : life < Phase2[level] ? 2 : life < Phase1[level] ? 1 : 0;
-            // Revengeance : à 5 %, il passe d'un mouvement à l'autre toutes les 5 s
+            // Revengeance: at 5%, it switches from one movement to the other every 5 s
             if (level >= 2 && life < 0.05f)
             {
                 berserkTimer++;
@@ -198,7 +198,7 @@ namespace CalamityFandom.Content.NPCs.WulfrumExcavator
                 supercharge--;
             if (Main.GameUpdateCount % 30 != 0 || !Server)
                 return;
-            // Wulfrum Pylon = la Wulfrum Amplifier de Calamity, renommée (glossary.json, 04/12)
+            // Wulfrum Pylon = Calamity's Wulfrum Amplifier, renamed (glossary.json, 04/12)
             int amplifier = ModContent.NPCType<WulfrumAmplifier>();
             foreach (NPC n in Main.ActiveNPCs)
                 if (n.type == amplifier && n.Distance(NPC.Center) < SuperchargeRadius)
@@ -211,7 +211,7 @@ namespace CalamityFandom.Content.NPCs.WulfrumExcavator
                 }
         }
 
-        /// <summary>Changement de mouvement : en Expert, des ennemis Wulfrum arrivent ({{dv|0|2|3|4}}), Wulfrum Pylon comprise.</summary>
+        /// <summary>Movement change: in Expert, Wulfrum enemies arrive ({{dv|0|2|3|4}}), Wulfrum Pylon included.</summary>
         private void Transition()
         {
             SoundEngine.PlaySound(SoundID.Roar, NPC.Center);
@@ -224,7 +224,7 @@ namespace CalamityFandom.Content.NPCs.WulfrumExcavator
                 NPC.NewNPC(NPC.GetSource_FromAI(), (int)(Target.Center.X + Main.rand.Next(-400, 401)), (int)(Target.Center.Y - 300), types[Main.rand.Next(types.Count)]);
         }
 
-        /// <summary>Mouvement de ver ordinaire : fonce dans le sol vers le joueur, retombe hors des blocs.</summary>
+        /// <summary>Ordinary worm movement: rushes through the ground toward the player, falls back out of the blocks.</summary>
         private void Burrow()
         {
             float max = 10f * SpeedMult, accel = 0.16f * SpeedMult;
@@ -262,7 +262,7 @@ namespace CalamityFandom.Content.NPCs.WulfrumExcavator
                 Projectile.NewProjectile(NPC.GetSource_FromAI(), from, velocity, ModContent.ProjectileType<ExcavatorLaser>(), LaserDamage, 0f, Main.myPlayer);
         }
 
-        /// <summary>Cercle de 20 blocs de diamètre autour du joueur, hexagone de lasers vers l'extérieur de temps en temps.</summary>
+        /// <summary>Circle of 20 blocks in diameter around the player, hexagon of lasers outward from time to time.</summary>
         private void Circle(int level)
         {
             float speed = 14f * SpeedMult;
@@ -276,10 +276,10 @@ namespace CalamityFandom.Content.NPCs.WulfrumExcavator
             }
         }
 
-        /// <summary>Rectangle au bord de l'écran du joueur ; salve de 5 lasers vers lui à chaque coin.</summary>
+        /// <summary>Rectangle at the edge of the player's screen; volley of 5 lasers toward them at each corner.</summary>
         private void Rectangle()
         {
-            // [choix] Écran de 1800 x 1000 px (le serveur ne connaît pas l'écran du joueur)
+            // [choix] 1800 x 1000 px screen (the server does not know the player's screen)
             Vector2[] corners = { new(-820f, -420f), new(820f, -420f), new(820f, 420f), new(-820f, 420f) };
             Vector2 dest = Target.Center + corners[corner % 4];
             Steer(dest, 20f * SpeedMult);
@@ -294,7 +294,7 @@ namespace CalamityFandom.Content.NPCs.WulfrumExcavator
             }
         }
 
-        /// <summary>Lemniscate (huit couché) au-dessus du joueur ; anneau de {{dv|6|8|10|12}} lasers à chaque tour.</summary>
+        /// <summary>Lemniscate (figure eight on its side) above the player; ring of {{dv|6|8|10|12}} lasers on each lap.</summary>
         private void Lemniscate(int level)
         {
             float before = Angle;
@@ -326,9 +326,9 @@ namespace CalamityFandom.Content.NPCs.WulfrumExcavator
         }
 
         /// <summary>
-        /// Taming : quand la tête touche un filon de minerai, il le creuse en entier (les minerais tombent) et le filon compte
-        /// (10 pour l'apprivoiser). [choix] Tout minerai (TileID.Sets.Ore) compte : le jeu ne sait pas si un minerai est naturel ;
-        /// un filon = les cases du même minerai qui se touchent (200 au plus).
+        /// Taming: when the head touches an ore vein, it digs it out entirely (the ores drop) and the vein counts
+        /// (10 to tame it). [choix] Any ore (TileID.Sets.Ore) counts: the game does not know whether an ore is natural;
+        /// a vein = the tiles of the same ore that touch each other (200 at most).
         /// </summary>
         private void DigVeins()
         {
@@ -382,8 +382,8 @@ namespace CalamityFandom.Content.NPCs.WulfrumExcavator
         }
 
         /// <summary>
-        /// Résistances (page) : en Expert, les projectiles qui percent (pas les sbires) font leurs dégâts divisés par le
-        /// nombre d'ennemis qu'ils peuvent percer (50 % s'ils percent à l'infini) ; les grenades font 80 % de moins.
+        /// Resistances (page): in Expert, piercing projectiles (not minions) deal their damage divided by the
+        /// number of enemies they can pierce (50% if they pierce infinitely); grenades deal 80% less.
         /// </summary>
         public static void Resist(Projectile projectile, ref NPC.HitModifiers modifiers)
         {
@@ -397,7 +397,7 @@ namespace CalamityFandom.Content.NPCs.WulfrumExcavator
                 modifiers.FinalDamage /= projectile.maxPenetrate;
         }
 
-        /// <summary>[choix] Grenades : celles de Terraria (lancées et de lance-grenades) et tout projectile moddé dont le nom contient « Grenade ».</summary>
+        /// <summary>[choix] Grenades: Terraria's (thrown and from grenade launchers) and any modded projectile whose name contains "Grenade".</summary>
         private static bool IsGrenade(Projectile p) => p.type is ProjectileID.Grenade or ProjectileID.StickyGrenade or ProjectileID.BouncyGrenade
             or ProjectileID.Beenade or ProjectileID.PartyGirlGrenade or ProjectileID.GrenadeI or ProjectileID.GrenadeII or ProjectileID.GrenadeIII
             or ProjectileID.GrenadeIV or ProjectileID.ClusterGrenadeI or ProjectileID.ClusterGrenadeII or ProjectileID.MiniNukeGrenadeI
@@ -416,11 +416,11 @@ namespace CalamityFandom.Content.NPCs.WulfrumExcavator
 
         public override void ModifyNPCLoot(NPCLoot npcLoot)
         {
-            // Récompense du Taming (page Taming : Wulfrum Lenses, « Pacifist Drop »)
+            // Taming reward (Taming page: Wulfrum Lenses, "Pacifist Drop")
             var tamed = new LeadingConditionRule(new Inventors.TamedCondition());
             tamed.OnSuccess(ItemDropRule.Common(ModContent.ItemType<Items.Armor.WulfrumLenses>()));
             npcLoot.Add(tamed);
-            // « Wulfrum Lure (While supercharged) »
+            // "Wulfrum Lure (While supercharged)"
             if (ModContent.TryFind<ModItem>("CalamityMod", "WulfrumLureItem", out var lure))
                 npcLoot.Add(ItemDropRule.ByCondition(new SuperchargedCondition(), lure.Type));
         }
@@ -438,7 +438,7 @@ namespace CalamityFandom.Content.NPCs.WulfrumExcavator
         public override bool PreDraw(SpriteBatch spriteBatch, Vector2 screenPos, Color drawColor) => ExcavatorDraw.Segment(NPC, spriteBatch, screenPos, drawColor, Supercharged);
     }
 
-    /// <summary>Corps du Wulfrum Excavator : suit le segment de devant (ai[1]), partage la vie de la tête, tire des lasers.</summary>
+    /// <summary>Wulfrum Excavator body: follows the segment in front (ai[1]), shares the head's life, shoots lasers.</summary>
     public class WulfrumExcavatorBody : ModNPC
     {
         protected virtual float Spacing => 38f;
@@ -502,7 +502,7 @@ namespace CalamityFandom.Content.NPCs.WulfrumExcavator
             Lasers(head);
         }
 
-        /// <summary>Lasers du corps vers le joueur, de temps en temps (plus souvent en Expert et au-delà).</summary>
+        /// <summary>Body lasers toward the player, from time to time (more often in Expert and above).</summary>
         protected virtual void Lasers(NPC head)
         {
             if (Main.netMode == NetmodeID.MultiplayerClient || head.ModNPC is not WulfrumExcavatorHead h)
@@ -535,7 +535,7 @@ namespace CalamityFandom.Content.NPCs.WulfrumExcavator
         }
     }
 
-    /// <summary>Queue du Wulfrum Excavator (défense 6, DR 5 %), sans laser.</summary>
+    /// <summary>Wulfrum Excavator tail (defense 6, DR 5%), without laser.</summary>
     public class WulfrumExcavatorTail : WulfrumExcavatorBody
     {
         protected override float Spacing => 44f;
@@ -555,7 +555,7 @@ namespace CalamityFandom.Content.NPCs.WulfrumExcavator
 
     internal static class ExcavatorDraw
     {
-        /// <summary>Dessine un segment ; [technique] « supercharged » : reflet cyan (le wiki n'a qu'une image du ver entier).</summary>
+        /// <summary>Draws a segment; [technique] "supercharged": cyan sheen (the wiki only has an image of the whole worm).</summary>
         public static bool Segment(NPC npc, SpriteBatch spriteBatch, Vector2 screenPos, Color drawColor, bool super)
         {
             Texture2D tex = TextureAssets.Npc[npc.type].Value;
@@ -567,7 +567,7 @@ namespace CalamityFandom.Content.NPCs.WulfrumExcavator
         }
     }
 
-    /// <summary>Vrai si le Wulfrum Excavator est « supercharged » quand il meurt.</summary>
+    /// <summary>True if the Wulfrum Excavator is "supercharged" when it dies.</summary>
     public class SuperchargedCondition : IItemDropRuleCondition
     {
         public bool CanDrop(DropAttemptInfo info) => info.npc?.ModNPC is WulfrumExcavatorHead h && h.Supercharged;
@@ -575,7 +575,7 @@ namespace CalamityFandom.Content.NPCs.WulfrumExcavator
         public string GetConditionDescription() => Language.GetTextValue("Mods.CalamityFandom.NPCs.WulfrumExcavatorHead.SuperchargedCondition");
     }
 
-    /// <summary>Vrai une fois le Wulfrum Excavator vaincu (Energy Orbs des ennemis Wulfrum, Desert Medallions des Cnidrions).</summary>
+    /// <summary>True once the Wulfrum Excavator is defeated (Energy Orbs from Wulfrum enemies, Desert Medallions from Cnidrions).</summary>
     public class ExcavatorDownedCondition : IItemDropRuleCondition
     {
         public bool CanDrop(DropAttemptInfo info) => ExcavatorSystem.Downed;
@@ -603,9 +603,9 @@ namespace CalamityFandom.Content.NPCs.WulfrumExcavator
     }
 
     /// <summary>
-    /// Après le Wulfrum Excavator (page, « Aftermath ») : les ennemis Wulfrum lâchent des Energy Orbs (1 %), les Cnidrions des
-    /// Desert Medallions. [choix] Desert Medallion à 10 % (la page ne donne pas la chance). La pousse des minerais n'est pas
-    /// faite (décision en attente).
+    /// After the Wulfrum Excavator (page, "Aftermath"): Wulfrum enemies drop Energy Orbs (1%), Cnidrions
+    /// Desert Medallions. [choix] Desert Medallion at 10% (the page does not give the chance). Ore growth is not
+    /// done (decision pending).
     /// </summary>
     public class ExcavatorAftermath : GlobalNPC
     {
@@ -623,9 +623,9 @@ namespace CalamityFandom.Content.NPCs.WulfrumExcavator
     }
 
     /// <summary>
-    /// Invocation (page, « Spawn ») : frapper une Wulfrum Pylon avec une pioche ; l'Excavator surgit du sol sous elle et la
-    /// mange. [choix] La condition de l'Ogscule est ignorée : la page du boss la demande dans l'inventaire, celle de
-    /// l'Ogscule dit le contraire (décisions).
+    /// Summoning (page, "Spawn"): hit a Wulfrum Pylon with a pickaxe; the Excavator bursts out of the ground below it and
+    /// eats it. [choix] The Ogscule condition is ignored: the boss page asks for it in the inventory, the
+    /// Ogscule page says the opposite (decisions).
     /// </summary>
     public class ExcavatorSummon : GlobalNPC
     {
@@ -655,7 +655,7 @@ namespace CalamityFandom.Content.NPCs.WulfrumExcavator
             if (Main.npc.IndexInRange(head))
                 Main.npc[head].velocity = new Vector2(0f, -16f);
             SoundEngine.PlaySound(SoundID.Roar, pylon.Center);
-            // Il mange la Wulfrum Pylon
+            // It eats the Wulfrum Pylon
             pylon.life = 0;
             pylon.HitEffect();
             pylon.active = false;
@@ -668,7 +668,7 @@ namespace CalamityFandom.Content.NPCs.WulfrumExcavator
                 Terraria.Chat.ChatHelper.BroadcastChatMessage(NetworkText.FromKey("Announcement.HasAwoken", Lang.GetNPCNameValue(ModContent.NPCType<WulfrumExcavatorHead>())), new Color(175, 75, 255));
         }
 
-        /// <summary>Paquet <see cref="CalamityFandom.ExtraPacket.ExcavatorSummon"/> reçu par le serveur.</summary>
+        /// <summary>Packet <see cref="CalamityFandom.ExtraPacket.ExcavatorSummon"/> received by the server.</summary>
         public static void Receive(BinaryReader reader)
         {
             int npc = reader.ReadInt16();
@@ -678,7 +678,7 @@ namespace CalamityFandom.Content.NPCs.WulfrumExcavator
         }
     }
 
-    /// <summary>Laser du Wulfrum Excavator (vert).</summary>
+    /// <summary>Wulfrum Excavator laser (green).</summary>
     public class ExcavatorLaser : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.GreenLaser;
@@ -706,10 +706,10 @@ namespace CalamityFandom.Content.NPCs.WulfrumExcavator
 namespace CalamityFandom.Content.Items.Armor
 {
     /// <summary>
-    /// Wiki: Wulfrum Lenses.txt — casque (1 défense) : un petit faisceau de lumière bleue devant le joueur et les trésors
-    /// montrés dans une grande zone devant lui. Récompense du Taming du Wulfrum Excavator.
-    /// [choix] Faisceau = lumière bleue devant le joueur ; trésors = effet de la Spelunker Potion (comme le Wulfrum Mining
-    /// Helmet). [technique] Rendu porté provisoire (l'icône réduite sur les yeux) : sprite demandé (docs/SPRITES.md).
+    /// Wiki: Wulfrum Lenses.txt — helmet (1 defense): a small beam of blue light in front of the player and treasures
+    /// shown in a large area in front of them. Taming reward of the Wulfrum Excavator.
+    /// [choix] Beam = blue light in front of the player; treasures = Spelunker Potion effect (like the Wulfrum Mining
+    /// Helmet). [technique] Temporary worn rendering (the icon shrunk over the eyes): sprite requested (docs/SPRITES.md).
     /// </summary>
     [AutoloadEquip(EquipType.Head)]
     public class WulfrumLenses : ModItem
@@ -737,9 +737,9 @@ namespace CalamityFandom.Content.Items.Armor
 namespace CalamityFandom.Content.Items.Weapons.Summon
 {
     /// <summary>
-    /// Wiki: Wulfrum Fusion Array.txt — rafales rapides de projectiles à portée moyenne qui traversent plusieurs ennemis ;
-    /// l'ennemi touché devient la cible des sbires et reçoit 4 dégâts de « tag » (comme un fouet) ; 6 de pénétration d'armure.
-    /// Butin des Inventors et du Wulfrum Excavator. [choix] Rafale de 3 tirs, portée de 25 blocs, 3 ennemis traversés.
+    /// Wiki: Wulfrum Fusion Array.txt — fast bursts of medium-range projectiles that go through several enemies;
+    /// the enemy hit becomes the minions' target and receives 4 "tag" damage (like a whip); 6 armor penetration.
+    /// Loot of the Inventors and the Wulfrum Excavator. [choix] Burst of 3 shots, range of 25 blocks, 3 enemies pierced.
     /// </summary>
     public class WulfrumFusionArray : ModItem
     {
@@ -769,7 +769,7 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
         public override Vector2? HoldoutOffset() => new Vector2(-4f, 0f);
     }
 
-    /// <summary>Projectile du Wulfrum Fusion Array : marque l'ennemi (cible des sbires, 4 dégâts de plus pour eux).</summary>
+    /// <summary>Wulfrum Fusion Array projectile: marks the enemy (minions' target, 4 more damage for them).</summary>
     public class FusionBolt : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.GreenLaser;
@@ -798,7 +798,7 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
         }
     }
 
-    /// <summary>« 4 summon tag damage » : les sbires et sentinelles font 4 dégâts de plus à l'ennemi marqué (4 s).</summary>
+    /// <summary>"4 summon tag damage": minions and sentries deal 4 more damage to the marked enemy (4 s).</summary>
     public class FusionTag : GlobalNPC
     {
         public override bool InstancePerEntity => true;

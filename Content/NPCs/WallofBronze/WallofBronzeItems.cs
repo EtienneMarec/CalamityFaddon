@@ -15,14 +15,14 @@ using Terraria.Localization;
 using Terraria.ModLoader;
 using Terraria.ObjectData;
 
-// Lot BH (29/11) : objets de The Wall of Bronze (The WOBbler, Large Father, Heavy Metal Trash Can) et l'Ancient Console.
+// Batch BH (29/11): items of The Wall of Bronze (The WOBbler, Large Father, Heavy Metal Trash Can) and the Ancient Console.
 
 namespace CalamityFandom.Content.Items.Tools
 {
     /// <summary>
-    /// Wiki: The WOBbler.txt — hamaxe (The Wall of Bronze) ; clic droit : lance un petit glacier qui tombe, glisse au sol,
-    /// rebondit sur les murs et disparaît au bout de 6 s (Frozen 5 s). [choix] « toolspeed 40 » contredit le reste : cadence
-    /// 4 ; hache 200 % et marteau 200 (absents). Frozen des ennemis = Exo Freeze du mod (gel des PNJ).
+    /// Wiki: The WOBbler.txt — hamaxe (The Wall of Bronze); right-click: throws a small glacier that falls, slides on the ground,
+    /// bounces off walls and disappears after 6 s (Frozen 5 s). [choix] "toolspeed 40" contradicts the rest: use time
+    /// 4; axe 200% and hammer 200 (missing). Frozen on enemies = the mod's Exo Freeze (NPC freeze).
     /// </summary>
     public class TheWOBbler : ModItem
     {
@@ -69,9 +69,9 @@ namespace CalamityFandom.Content.Items.Tools
     }
 
     /// <summary>
-    /// Wiki: Large Father.txt — foreuse (The Wall of Bronze), deuxième pioche la plus rapide ; clic droit : un grand coup
-    /// en arc qui frappe fort et creuse une large zone devant le joueur. [choix] Pioche 250 %, cadence 2 (la Crystyl
-    /// Crusher, la plus rapide, est à 1) ; zone de 7×7 blocs devant le joueur ; coup lent (30 images).
+    /// Wiki: Large Father.txt — drill (The Wall of Bronze), second fastest pickaxe; right-click: a big swing
+    /// in an arc that hits hard and digs a large area in front of the player. [choix] Pickaxe 250%, use time 2 (the Crystyl
+    /// Crusher, the fastest, is at 1); 7×7 block area in front of the player; slow swing (30 frames).
     /// </summary>
     public class LargeFather : ModItem
     {
@@ -133,7 +133,7 @@ namespace CalamityFandom.Content.Items.Tools
         {
             if (player.altFunctionUse != 2 || player.whoAmI != Main.myPlayer || player.itemAnimation != player.itemAnimationMax)
                 return null;
-            // Creuse 7×7 blocs devant le joueur (règles de minage normales, puissance 250)
+            // Digs 7×7 blocks in front of the player (normal mining rules, power 250)
             Point c = (player.Center + new Vector2(player.direction * 72f, 0f)).ToTileCoordinates();
             for (int x = c.X - 3; x <= c.X + 3; x++)
                 for (int y = c.Y - 3; y <= c.Y + 3; y++)
@@ -146,7 +146,7 @@ namespace CalamityFandom.Content.Items.Tools
 
 namespace CalamityFandom.Content.Items.Pets
 {
-    /// <summary>Wiki: Heavy Metal Trash Can.txt — familier : une mini Hitori qui suit le joueur (The Wall of Bronze, Expert).</summary>
+    /// <summary>Wiki: Heavy Metal Trash Can.txt — pet: a mini Hitori that follows the player (The Wall of Bronze, Expert).</summary>
     public class HeavyMetalTrashCan : WikiPetItem
     {
         protected override int PetType => ModContent.ProjectileType<Projectiles.Pets.MiniBocchi>();
@@ -167,7 +167,7 @@ namespace CalamityFandom.Content.Buffs
 
 namespace CalamityFandom.Content.Projectiles.Pets
 {
-    /// <summary>Mini Bocchi : au sol ; trop loin, elle vole pour rattraper le joueur.</summary>
+    /// <summary>Mini Bocchi: on the ground; too far, she flies to catch up with the player.</summary>
     public class MiniBocchi : WikiPet
     {
         protected override int PetBuff => ModContent.BuffType<Buffs.MiniBocchiBuff>();
@@ -177,7 +177,7 @@ namespace CalamityFandom.Content.Projectiles.Pets
 
 namespace CalamityFandom.Content.Projectiles.WikiBG
 {
-    /// <summary>Glacier de The WOBbler : gravité, glisse, rebondit sur les murs, 6 s ; Frozen 5 s.</summary>
+    /// <summary>The WOBbler glacier: gravity, slides, bounces off walls, 6 s; Frozen 5 s.</summary>
     public class WOBGlacier : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/NPCs/WallofBronze/WOBGlacier";
@@ -218,7 +218,7 @@ namespace CalamityFandom.Content.Projectiles.WikiBG
         }
     }
 
-    /// <summary>Foreuse du Large Father (IA de foreuse de Terraria).</summary>
+    /// <summary>Large Father drill (Terraria's drill AI).</summary>
     public class LargeFatherDrill : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Items/Tools/LargeFather";
@@ -251,10 +251,10 @@ namespace CalamityFandom.Content.Projectiles.WikiBG
 namespace CalamityFandom.Content.Items.Placeables
 {
     /// <summary>
-    /// Wiki: Ancient Console.txt — meuble 3×3 du Brimstone Crag (pioche 300, ni explosifs) : clic droit avec une Bloody Vein en
-    /// main pour invoquer The Wall of Bronze ; la veine reste ensuite dans la console, qui l'invoque d'un simple clic droit.
-    /// Une nouvelle console se pêche dans le Brimstone Crag après Yharon. [choix] 1 prise sur 20 dans la lave du Crag, Yharon
-    /// vaincu ou apprivoisé ; pas de console posée dans les mondes existants (génération du monde pas faite).
+    /// Wiki: Ancient Console.txt — 3×3 furniture of the Brimstone Crag (pickaxe 300, no explosives): right-click with a Bloody Vein in
+    /// hand to summon The Wall of Bronze; the vein then stays in the console, which summons it with a simple right-click.
+    /// A new console can be fished in the Brimstone Crag after Yharon. [choix] 1 catch in 20 in the Crag's lava, Yharon
+    /// defeated or tamed; no console placed in existing worlds (world generation not done).
     /// </summary>
     public class AncientConsole : ModItem
     {
@@ -284,7 +284,7 @@ namespace CalamityFandom.Content.Items.Placeables
 
 namespace CalamityFandom.Content.Tiles
 {
-    /// <summary>Ancient Console posée : style 0 vide, style 1 avec la Bloody Vein.</summary>
+    /// <summary>Placed Ancient Console: style 0 empty, style 1 with the Bloody Vein.</summary>
     public class AncientConsoleTile : ModTile
     {
         public override void SetStaticDefaults()
@@ -352,7 +352,7 @@ namespace CalamityFandom.Content.Tiles
 
         public override void KillMultiTile(int i, int j, int frameX, int frameY)
         {
-            // La veine retombe quand on casse une console chargée
+            // The vein drops when a loaded console is broken
             if (frameX >= 54)
                 Item.NewItem(new EntitySource_TileBreak(i, j), i * 16, j * 16, 48, 48, ModContent.ItemType<CalamityMod.Items.Pets.BloodyVein>());
         }

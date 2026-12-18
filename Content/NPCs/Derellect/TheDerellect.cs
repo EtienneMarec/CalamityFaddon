@@ -19,14 +19,14 @@ using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 namespace CalamityFandom.Content.NPCs.Derellect
 {
     /// <summary>
-    /// Wiki: The Derellect.txt — boss mécanique optionnel (avec Plantera et Calamitas), cerveau robotique. Il suit le joueur
-    /// en calant souvent et crache des étincelles ; ses Signal Drones le soignent tant qu'il est blessé et attaquent : rangées
-    /// reliées par une impulsion puis ruée du boss, lasers depuis le drone le plus solide, salves depuis le bas de l'écran,
-    /// ligne qui tourne et fonce. Phase 2 (la moitié des drones détruits) : lasers plus rapides, un drone à 1 PV fonce et
-    /// explose. Phase 3 (plus de drones) : plus de soin, gerbes d'étincelles qui restent au sol, Signal Beam immobile pendant
-    /// qu'il avance, vague de lasers qui descend. Expert : téléportations ; Revengeance : anneaux de drones, furieux sous
-    /// 25 %. Invocation : un Mechanical Worm avec une Bloody Vein (familier) équipée. Taming (page) : 100 coups de vraie
-    /// mêlée avec une clé à molette. Choix : `docs/decisions.md`, lot du 30/11 (18).
+    /// Wiki: The Derellect.txt — optional mechanical boss (with Plantera and Calamitas), a robotic brain. It follows the player
+    /// while stalling often and spits sparks; its Signal Drones heal it as long as it is hurt and attack: rows
+    /// linked by a pulse then a dash of the boss, lasers from the sturdiest drone, volleys from the bottom of the screen,
+    /// a line that spins and rushes. Phase 2 (half the drones destroyed): faster lasers, a drone at 1 HP rushes and
+    /// explodes. Phase 3 (no more drones): no more healing, sprays of sparks that stay on the ground, motionless Signal Beam while
+    /// it moves forward, a wave of lasers that comes down. Expert: teleports; Revengeance: rings of drones, enraged below
+    /// 25%. Summoning: a Mechanical Worm with a Bloody Vein (pet) equipped. Taming (page): 100 true
+    /// melee hits with a wrench. Choices: `docs/decisions.md`, batch of 30/11 (18).
     /// </summary>
     [AutoloadBossHead]
     public class TheDerellect : ModNPC
@@ -106,7 +106,7 @@ namespace CalamityFandom.Content.NPCs.Derellect
 
         public override void OnSpawn(Terraria.DataStructures.IEntitySource source)
         {
-            // {{dv|10|0|12}} : [choix] 10 drones, 12 en Revengeance (le « 0 » de l'Expert est une coquille)
+            // {{dv|10|0|12}}: [choix] 10 drones, 12 in Revengeance (the Expert "0" is a typo)
             dronesAtStart = CalamityWorld.revenge ? 12 : 10;
             if (Main.netMode == NetmodeID.MultiplayerClient)
                 return;
@@ -128,7 +128,7 @@ namespace CalamityFandom.Content.NPCs.Derellect
             Lighting.AddLight(NPC.Center, 0.6f, 0.3f, 0.3f);
             Timer++;
 
-            // Suit le joueur en calant souvent (moteur abîmé)
+            // Follows the player while stalling often (damaged engine)
             if (Stall > 0f)
             {
                 Stall--;
@@ -140,12 +140,12 @@ namespace CalamityFandom.Content.NPCs.Derellect
                 if (Main.rand.NextBool(240))
                     Stall = 45f;
             }
-            // Étincelles en crachotant
+            // Sparks while sputtering
             if (Timer % 50 == 0 && Main.netMode != NetmodeID.MultiplayerClient)
                 Projectile.NewProjectile(NPC.GetSource_FromAI(), NPC.Center, Main.rand.NextVector2Circular(6f, 6f) - Vector2.UnitY * 3f,
                     ModContent.ProjectileType<DerellectSpark>(), SparkDamage, 0f, Main.myPlayer, 0f);
 
-            // Soin par les drones tant qu'il en reste ([choix] 0,05 % de sa vie par seconde et par drone)
+            // Healing from the drones as long as some remain ([choix] 0.05% of its life per second and per drone)
             int drones = Drones;
             if (drones > 0 && NPC.life < NPC.lifeMax && Timer % 60 == 0 && Main.netMode != NetmodeID.MultiplayerClient)
             {
@@ -154,7 +154,7 @@ namespace CalamityFandom.Content.NPCs.Derellect
                 NPC.HealEffect(heal);
             }
 
-            // Expert : téléportation de temps en temps (jamais sur le joueur)
+            // Expert: teleport from time to time (never onto the player)
             if (Main.expertMode && Timer % 480 == 0 && Main.netMode != NetmodeID.MultiplayerClient)
             {
                 for (int i = 0; i < 25; i++)
@@ -169,13 +169,13 @@ namespace CalamityFandom.Content.NPCs.Derellect
                 DroneAttacks();
         }
 
-        /// <summary>Attaques des drones (phases 1 et 2) : le boss choisit, les drones exécutent (SignalDrone.AI lit ai[0..3] du boss).</summary>
+        /// <summary>Drone attacks (phases 1 and 2): the boss chooses, the drones carry out (SignalDrone.AI reads the boss's ai[0..3]).</summary>
         private void DroneAttacks()
         {
             int length = Attack switch { 0 => 200, 1 => 150, 2 => 120 * (1 + (CalamityWorld.death ? 3 : CalamityWorld.revenge ? 2 : 1)), 3 => 160, _ => 220 };
             if (Attack == 0 && Timer == 150)
             {
-                // Après la rangée reliée : ruée du boss
+                // After the linked row: boss dash
                 NPC.velocity = NPC.DirectionTo(Target.Center) * 18f * Speed;
                 SoundEngine.PlaySound(SoundID.Item74, NPC.Center);
             }
@@ -191,7 +191,7 @@ namespace CalamityFandom.Content.NPCs.Derellect
             NPC.netUpdate = true;
         }
 
-        /// <summary>Phase 3 : gerbes d'étincelles qui restent, Signal Beam immobile en avançant, vague de lasers qui descend.</summary>
+        /// <summary>Phase 3: sprays of sparks that stay, motionless Signal Beam while moving forward, a wave of lasers that comes down.</summary>
         private void PhaseThree()
         {
             if (Main.netMode == NetmodeID.MultiplayerClient)
@@ -211,7 +211,7 @@ namespace CalamityFandom.Content.NPCs.Derellect
                     Projectile.NewProjectile(NPC.GetSource_FromAI(), NPC.Center, new Vector2(side * 10f, 0f), ModContent.ProjectileType<DerellectLaser>(), LaserDamage, 0f, Main.myPlayer);
             if (cycle == 380)
             {
-                // Vague de lasers au-dessus du joueur avec des trous réguliers, qui descend
+                // Wave of lasers above the player with regular gaps, which comes down
                 int gap = Main.rand.Next(3, 9);
                 for (int i = -8; i <= 8; i++)
                 {
@@ -251,9 +251,9 @@ namespace CalamityFandom.Content.NPCs.Derellect
     }
 
     /// <summary>
-    /// Signal Drone. ai[0] = boss, ai[2] = rang. Suit l'attaque du boss : 0 rangées reliées autour du joueur, 1 un drone devant
-    /// le joueur tire des lasers, les autres derrière, 2 salves depuis le bas de l'écran, 3 ligne qui tourne et fonce, 4
-    /// (Revengeance) deux anneaux, lasers vers l'intérieur. Phase 2 : à 1 PV il devient invincible, fonce et explose.
+    /// Signal Drone. ai[0] = boss, ai[2] = rank. Follows the boss's attack: 0 linked rows around the player, 1 a drone in front of
+    /// the player shoots lasers, the others behind, 2 volleys from the bottom of the screen, 3 a line that spins and rushes, 4
+    /// (Revengeance) two rings, lasers inward. Phase 2: at 1 HP it becomes invincible, rushes and explodes.
     /// </summary>
     public class SignalDrone : ModNPC
     {
@@ -288,7 +288,7 @@ namespace CalamityFandom.Content.NPCs.Derellect
 
         public override bool CheckDead()
         {
-            // Phase 2 : à 0 PV, il devient invincible et fonce sur le joueur
+            // Phase 2: at 0 HP, it becomes invincible and rushes at the player
             NPC boss = Main.npc[(int)NPC.ai[0]];
             if (boss.active && boss.ModNPC is TheDerellect d && d.Phase == 2 && !kamikaze)
             {
@@ -325,7 +325,7 @@ namespace CalamityFandom.Content.NPCs.Derellect
             switch ((int)boss.ai[0])
             {
                 case 0:
-                    // Rangées autour du joueur, le dernier droit sur lui ; impulsion entre voisins à mi-attaque
+                    // Rows around the player, the last one straight at them; pulse between neighbours halfway through the attack
                     Vector2 line = (rank * 1.3f).ToRotationVector2();
                     spot = target.Center + line * (120f + 40f * (rank % 3)) * (rank % 2 == 0 ? 1 : -1);
                     if (timer == 90 && Main.netMode != NetmodeID.MultiplayerClient)
@@ -345,14 +345,14 @@ namespace CalamityFandom.Content.NPCs.Derellect
                         Laser(boss, target, 8f);
                     break;
                 case 3:
-                    // Ligne qui tourne, puis fonce
+                    // Line that spins, then rushes
                     Vector2 axis = (timer * 0.05f).ToRotationVector2();
                     spot = boss.Center + axis * (rank - 5) * 50f;
                     if (timer > 100)
                         spot += (target.Center - boss.Center) * Math.Min(1f, (timer - 100) / 40f);
                     break;
                 case 4:
-                    // Revengeance : deux anneaux autour du joueur, lasers vers l'intérieur
+                    // Revengeance: two rings around the player, lasers inward
                     float radius = rank % 2 == 0 ? 260f : 400f;
                     spot = target.Center + (MathHelper.TwoPi * rank / 10f + timer * (rank % 2 == 0 ? 0.02f : -0.02f)).ToRotationVector2() * radius;
                     if (Main.rand.NextBool(150) && Main.netMode != NetmodeID.MultiplayerClient)
@@ -401,14 +401,14 @@ namespace CalamityFandom.Content.NPCs.Derellect
         public override void NetReceive(BinaryReader reader) => Downed = reader.ReadBoolean();
     }
 
-    /// <summary>Invocation : le Mechanical Worm avec une Bloody Vein dans l'inventaire appelle The Derellect au lieu du Destroyer.</summary>
+    /// <summary>Summoning: the Mechanical Worm with a Bloody Vein in the inventory calls The Derellect instead of the Destroyer.</summary>
     public class DerellectSummon : GlobalItem
     {
         public override bool AppliesToEntity(Item entity, bool lateInstantiation) => entity.type == ItemID.MechanicalWorm;
 
         public override bool CanUseItem(Item item, Player player)
         {
-            // « while having a Bloody Vein equipped » : le familier de Calamity, dans l'emplacement de familier (ou l'inventaire)
+            // "while having a Bloody Vein equipped": Calamity's pet, in the pet slot (or the inventory)
             int vein = ModContent.ItemType<CalamityMod.Items.Pets.BloodyVein>();
             if (!player.HasItem(vein) && !player.miscEquips.Any(i => i.type == vein))
                 return true;
@@ -429,8 +429,8 @@ namespace CalamityFandom.Content.NPCs.Derellect
     }
 
     /// <summary>
-    /// Taming (page) : « Perform 100 true melee hits on the Derellect with a Wrench » : chaque coup de clé à molette (rouge,
-    /// bleue, verte, jaune, multicolore) dont l'arc touche le boss compte une fois par coup.
+    /// Taming (page): "Perform 100 true melee hits on the Derellect with a Wrench": each swing of a wrench (red,
+    /// blue, green, yellow, multicolor) whose arc touches the boss counts once per swing.
     /// </summary>
     public class DerellectWrench : ModPlayer
     {
@@ -458,7 +458,7 @@ namespace CalamityFandom.Content.NPCs.Derellect
         }
     }
 
-    /// <summary>Étincelle : ai[0] = 1 : elle reste au sol 10 s (20 s en Revengeance).</summary>
+    /// <summary>Spark: ai[0] = 1: it stays on the ground for 10 s (20 s in Revengeance).</summary>
     public class DerellectSpark : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -492,7 +492,7 @@ namespace CalamityFandom.Content.NPCs.Derellect
         public override void OnHitPlayer(Player target, Player.HurtInfo info) => target.AddBuff(BuffID.OnFire, 120);
     }
 
-    /// <summary>Laser de mort (rouge) ; ai[0] = 1 : vague qui descend.</summary>
+    /// <summary>Death laser (red); ai[0] = 1: wave that comes down.</summary>
     public class DerellectLaser : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.DeathLaser;
@@ -512,7 +512,7 @@ namespace CalamityFandom.Content.NPCs.Derellect
         }
     }
 
-    /// <summary>Signal Beam : rayon vertical immobile sous le boss, 2 s.</summary>
+    /// <summary>Signal Beam: motionless vertical ray under the boss, 2 s.</summary>
     public class SignalBeam : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -537,7 +537,7 @@ namespace CalamityFandom.Content.NPCs.Derellect
         }
     }
 
-    /// <summary>Impulsion entre deux drones voisins (attaque 0) : blesse le long de la liaison, 0,5 s.</summary>
+    /// <summary>Pulse between two neighbouring drones (attack 0): hurts along the link, 0.5 s.</summary>
     public class DronePulse : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";

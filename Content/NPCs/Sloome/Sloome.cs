@@ -15,11 +15,11 @@ using Terraria.Utilities;
 namespace CalamityFandom.Content.NPCs.Sloome
 {
     /// <summary>
-    /// Wiki: Sloome.txt — PNJ de Godseeker Mode (10 000 PV, 10 000 de défense), toujours nommé Bloop ; arrive après Exodygen
-    /// (Exodygen « turns into the Sloome » à sa mort : il apparaît là où le boss est mort). Se défend avec une boule de sloome.
-    /// Boutique de la page (Infinity Egg, Exodygen Music Box, Sloome Plush et Sloome Painting n'ont pas de page : sautés).
-    /// [choix] Feuille d'animation faite de l'image unique du wiki ; boules de 200 dégâts ; répliques rares 10 fois moins
-    /// fréquentes.
+    /// Wiki: Sloome.txt — Godseeker Mode NPC (10,000 HP, 10,000 defense), always named Bloop; arrives after Exodygen
+    /// (Exodygen "turns into the Sloome" on its death: it appears where the boss died). Defends itself with a sloome ball.
+    /// Shop from the page (Infinity Egg, Exodygen Music Box, Sloome Plush and Sloome Painting have no page: skipped).
+    /// [choix] Animation sheet made from the wiki's single image; 200 damage balls; rare lines 10 times less
+    /// frequent.
     /// </summary>
     [AutoloadHead]
     public class Sloome : ModNPC
@@ -160,7 +160,7 @@ namespace CalamityFandom.Content.NPCs.Sloome
         }
     }
 
-    /// <summary>Boule de sloome (attaque du Sloome) : rebondit une fois.</summary>
+    /// <summary>Sloome ball (Sloome's attack): bounces once.</summary>
     public class SloomeBall : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.SlimeGun;
@@ -183,7 +183,7 @@ namespace CalamityFandom.Content.NPCs.Sloome
         public override Color? GetAlpha(Color lightColor) => Main.hslToRgb((Main.GlobalTimeWrappedHourly * 0.4f) % 1f, 0.8f, 0.7f);
     }
 
-    /// <summary>Exodygen « turns into the Sloome » : à sa mort, le Sloome apparaît à sa place s'il n'est pas déjà là.</summary>
+    /// <summary>Exodygen "turns into the Sloome": on its death, the Sloome appears in its place if it is not already there.</summary>
     public class SloomeFromExodygen : GlobalNPC
     {
         public override bool AppliesToEntity(NPC entity, bool lateInstantiation) => entity.type == ModContent.NPCType<Exodygen.Exodygen>();
@@ -196,8 +196,8 @@ namespace CalamityFandom.Content.NPCs.Sloome
     }
 
     /// <summary>
-    /// Wiki: Sloome Totem.txt — vêtement : dans un emplacement d'apparence, le joueur prend l'apparence du Sloome (image
-    /// « Sloome Vanity » du wiki). [technique] Le joueur n'est plus dessiné ; seule l'image l'est, tournée vers où il regarde.
+    /// Wiki: Sloome Totem.txt — vanity: in a vanity slot, the player takes the appearance of the Sloome (wiki image
+    /// "Sloome Vanity"). [technique] The player is no longer drawn; only the image is, turned to where they look.
     /// </summary>
     public class SloomeTotem : ModItem
     {

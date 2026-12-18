@@ -17,21 +17,21 @@ using Terraria.ModLoader;
 using Terraria.ModLoader.IO;
 using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 
-// Lot BE (20/11) : Polyphemalus, boss Hardmode à quatre yeux (page Polyphemalus), son objet d'invocation et son butin.
+// Batch BE (20/11): Polyphemalus, Hardmode boss with four eyes (Polyphemalus page), its summoning item and its loot.
 
 namespace CalamityFandom.Content.NPCs.Polyphemalus
 {
     /// <summary>
-    /// Wiki: Polyphemalus.txt — boss Hardmode (Fused Eye la nuit, ou comme l'Eye of Cthulhu). Phase 1 : les quatre yeux
-    /// soudés attaquent tour à tour (lasers rouges prédictifs, gerbes de glace, flèches en arc, boules d'ombre chercheuses),
-    /// puis 4 charges (la dernière prédictive, avec une explosion de lasers et de glace), puis un « bullet hell » (en orbite
-    /// en tirant vers le joueur, ou en tournant sur place dans toutes les directions). Vide, il se sépare en quatre yeux
-    /// (Astigmageddon, Exotrexia, Conjunctivirus, Cataractacomb) ; le dernier tué donne son objet. Mode défi : avec le Shield
-    /// of Cthulhu comme ruée, ses coups font 1000 (critique) ; Polyphemalus ne se sépare pas et donne le Polypebral Shield ;
-    /// le défi s'arrête si on le blesse autrement. Pas de dégâts de contact juste après son apparition. 35 % de réduction,
-    /// 10 défense (80 furieux). Cursed Inferno 4 s au contact.
-    /// [choix] Furieux le jour (défense 80, 50 % plus rapide) ; « ? » de l'infobox en Expert et plus : vie et dégâts du mode
-    /// normal (la vie suit l'échelle de difficulté du jeu).
+    /// Wiki: Polyphemalus.txt — Hardmode boss (Fused Eye at night, or like the Eye of Cthulhu). Phase 1: the four fused
+    /// eyes attack in turn (predictive red lasers, ice sprays, arcing arrows, homing shadow balls),
+    /// then 4 charges (the last one predictive, with an explosion of lasers and ice), then a "bullet hell" (orbiting
+    /// while shooting at the player, or spinning in place in all directions). Emptied, it splits into four eyes
+    /// (Astigmageddon, Exotrexia, Conjunctivirus, Cataractacomb); the last one killed gives its item. Challenge mode: with the Shield
+    /// of Cthulhu as the dash, its hits deal 1000 (critical); Polyphemalus does not split and gives the Polypebral Shield;
+    /// the challenge stops if it is hurt otherwise. No contact damage right after it spawns. 35% reduction,
+    /// 10 defense (80 enraged). Cursed Inferno 4 s on contact.
+    /// [choix] Enraged during the day (defense 80, 50% faster); "?" in the infobox in Expert and above: life and damage of
+    /// normal mode (life follows the game's difficulty scaling).
     /// </summary>
     [AutoloadBossHead]
     public class Polyphemalus : ModNPC
@@ -102,7 +102,7 @@ namespace CalamityFandom.Content.NPCs.Polyphemalus
             if (!started)
             {
                 started = true;
-                // Mode défi : le Shield of Cthulhu est la ruée active
+                // Challenge mode: the Shield of Cthulhu is the active dash
                 Challenge = Target.dashType == 2;
                 NPC.localAI[0] = 120;
                 NPC.netUpdate = true;
@@ -144,7 +144,7 @@ namespace CalamityFandom.Content.NPCs.Polyphemalus
             NPC.netUpdate = true;
         }
 
-        /// <summary>Attaque à tirs répétés : une salve toutes les <paramref name="every"/> images, <paramref name="times"/> fois.</summary>
+        /// <summary>Repeated-fire attack: a volley every <paramref name="every"/> frames, <paramref name="times"/> times.</summary>
         private void Shoot(int every, int times, Action salvo)
         {
             Hover();
@@ -194,7 +194,7 @@ namespace CalamityFandom.Content.NPCs.Polyphemalus
             SoundEngine.PlaySound(SoundID.Item104, NPC.Center);
         }
 
-        /// <summary>4 charges : 30 images d'élan, 40 de charge ; la dernière vise où va le joueur et finit en explosion.</summary>
+        /// <summary>4 charges: 30 frames of wind-up, 40 of charge; the last aims where the player is going and ends in an explosion.</summary>
         private void Charges()
         {
             int t = (int)Timer;
@@ -231,7 +231,7 @@ namespace CalamityFandom.Content.NPCs.Polyphemalus
             }
         }
 
-        /// <summary>Bullet hell : en orbite en tirant vers le joueur, ou en tournant sur place (une fois sur deux).</summary>
+        /// <summary>Bullet hell: orbiting while shooting at the player, or spinning in place (every other time).</summary>
         private void BulletHell()
         {
             bool orbit = NPC.localAI[1] % 2 == 0;
@@ -264,7 +264,7 @@ namespace CalamityFandom.Content.NPCs.Polyphemalus
 
         public override void ModifyIncomingHit(ref NPC.HitModifiers modifiers)
         {
-            // Défi : les coups du Shield of Cthulhu font 1000, toujours critiques
+            // Challenge: Shield of Cthulhu hits deal 1000, always critical
             if (Challenge && Main.player.Any(p => p.active && p.eocDash > 0 && p.Distance(NPC.Center) < 400f))
             {
                 modifiers.SourceDamage *= 1000f / 30f;
@@ -288,7 +288,7 @@ namespace CalamityFandom.Content.NPCs.Polyphemalus
         {
             if (Challenge || TamingSystem.TamingNow)
                 return true;
-            // Vide : il se sépare en quatre yeux (sans butin)
+            // Emptied: it splits into four eyes (no loot)
             if (Server)
             {
                 int[] eyes = { ModContent.NPCType<Astigmageddon>(), ModContent.NPCType<Exotrexia>(), ModContent.NPCType<Conjunctivirus>(), ModContent.NPCType<Cataractacomb>() };
@@ -310,7 +310,7 @@ namespace CalamityFandom.Content.NPCs.Polyphemalus
 
         public override void OnKill()
         {
-            // Défi réussi : Polypebral Shield ; apprivoisé : un des quatre objets au hasard [choix]
+            // Challenge succeeded: Polypebral Shield; tamed: one of the four items at random [choix]
             if (Challenge)
                 Item.NewItem(NPC.GetSource_Loot(), NPC.Hitbox, ModContent.ItemType<Items.Accessories.PolypebralShield>());
             else if (TamingSystem.TamingNow)
@@ -340,8 +340,8 @@ namespace CalamityFandom.Content.NPCs.Polyphemalus
     }
 
     /// <summary>
-    /// Œil séparé (phase 2) : d'abord une orbite commune en tirant vers le joueur (3 s), puis son propre cycle. ai[0] = place
-    /// dans l'orbite. Pas de dégâts de contact (sauf Conjunctivirus en ruée). Le dernier tué donne son objet et le masque.
+    /// Separated eye (phase 2): first a shared orbit while shooting at the player (3 s), then its own cycle. ai[0] = place
+    /// in the orbit. No contact damage (except Conjunctivirus when dashing). The last one killed gives its item and the mask.
     /// </summary>
     public abstract class PolyEye : ModNPC
     {
@@ -419,7 +419,7 @@ namespace CalamityFandom.Content.NPCs.Polyphemalus
             }
             Lighting.AddLight(NPC.Center, Glow.ToVector3() * 0.6f);
             NPC.rotation = (Target.Center - NPC.Center).ToRotation() - MathHelper.PiOver2;
-            // Orbite commune du début de la phase 2
+            // Shared orbit at the start of phase 2
             if (++NPC.localAI[0] < 180)
             {
                 Orbit(380f, 0.02f);
@@ -437,7 +437,7 @@ namespace CalamityFandom.Content.NPCs.Polyphemalus
         {
             if (Main.npc.Any(n => n.active && n.whoAmI != NPC.whoAmI && IsEye(n.type)))
                 return;
-            // Dernier œil : son objet, le masque de l'infobox, fin du combat
+            // Last eye: its item, the mask from the infobox, end of the fight
             Item.NewItem(NPC.GetSource_Loot(), NPC.Hitbox, DropItem);
             Item.NewItem(NPC.GetSource_Loot(), NPC.Hitbox, ItemID.EyeMask);
             PolyphemalusSystem.Downed = true;
@@ -461,7 +461,7 @@ namespace CalamityFandom.Content.NPCs.Polyphemalus
         }
     }
 
-    /// <summary>Astigmageddon (rouge) : orbite et lasers ; puis orbite plus large et plus rapide, plus de lasers ; puis repos.</summary>
+    /// <summary>Astigmageddon (red): orbit and lasers; then wider and faster orbit, more lasers; then rest.</summary>
     public class Astigmageddon : PolyEye
     {
         protected override int Life => 17000;
@@ -487,7 +487,7 @@ namespace CalamityFandom.Content.NPCs.Polyphemalus
         }
     }
 
-    /// <summary>Exotrexia (bleu) : avance avec beaucoup d'inertie en lançant des vagues de glace ; puis tourne en semant des boules de glace.</summary>
+    /// <summary>Exotrexia (blue): moves with a lot of inertia throwing ice waves; then spins sowing ice balls.</summary>
     public class Exotrexia : PolyEye
     {
         protected override int Life => 17000;
@@ -511,7 +511,7 @@ namespace CalamityFandom.Content.NPCs.Polyphemalus
         }
     }
 
-    /// <summary>Conjunctivirus (vert) : flammes maudites en s'approchant lentement ; puis ruées répétées (seul contact des yeux).</summary>
+    /// <summary>Conjunctivirus (green): cursed flames while approaching slowly; then repeated dashes (the only eye contact).</summary>
     public class Conjunctivirus : PolyEye
     {
         protected override int Life => 17000;
@@ -545,7 +545,7 @@ namespace CalamityFandom.Content.NPCs.Polyphemalus
         public override void OnHitPlayer(Player target, Player.HurtInfo hurtInfo) => target.AddBuff(BuffID.CursedInferno, 240);
     }
 
-    /// <summary>Cataractacomb (gris) : plane loin au-dessus et tire des boules d'ombre chercheuses ; puis se fige et tire en éventail.</summary>
+    /// <summary>Cataractacomb (gray): hovers far above and shoots homing shadow balls; then freezes and fires in a fan.</summary>
     public class Cataractacomb : PolyEye
     {
         protected override int Life => 25000;
@@ -571,7 +571,7 @@ namespace CalamityFandom.Content.NPCs.Polyphemalus
         }
     }
 
-    /// <summary>Laser rouge des yeux.</summary>
+    /// <summary>Red laser of the eyes.</summary>
     public class PolyLaser : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.EyeLaser;
@@ -591,7 +591,7 @@ namespace CalamityFandom.Content.NPCs.Polyphemalus
         public override Color? GetAlpha(Color lightColor) => new Color(255, 80, 80, 0);
     }
 
-    /// <summary>Vague de glace.</summary>
+    /// <summary>Ice wave.</summary>
     public class PolyIce : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.FrostWave;
@@ -610,7 +610,7 @@ namespace CalamityFandom.Content.NPCs.Polyphemalus
         public override void OnHitPlayer(Player target, Player.HurtInfo info) => target.AddBuff(BuffID.Frostburn, 180);
     }
 
-    /// <summary>Boule d'ombre : cherche un peu le joueur, Shadowflame.</summary>
+    /// <summary>Shadow ball: homes in a little on the player, Shadowflame.</summary>
     public class PolyShadowball : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -636,7 +636,7 @@ namespace CalamityFandom.Content.NPCs.Polyphemalus
         public override void OnHitPlayer(Player target, Player.HurtInfo info) => target.AddBuff(BuffID.ShadowFlame, 180);
     }
 
-    /// <summary>Boule de glace d'Exotrexia : reste en place 4 s et gêne le passage.</summary>
+    /// <summary>Exotrexia's ice ball: stays in place for 4 s and blocks the way.</summary>
     public class FrostMine : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.IceSpike;
@@ -675,8 +675,8 @@ namespace CalamityFandom.Content.NPCs.Polyphemalus
         public override void NetReceive(BinaryReader reader) => Downed = reader.ReadBoolean();
 
         /// <summary>
-        /// Apparition naturelle « comme l'Eye of Cthulhu » : au début de la nuit, en Hardmode après un boss mécanique, pas
-        /// encore vaincu. [choix] Une nuit sur 10.
+        /// Natural spawn "like the Eye of Cthulhu": at the start of the night, in Hardmode after a mechanical boss, not
+        /// yet defeated. [choix] One night in 10.
         /// </summary>
         public override void PostUpdateWorld()
         {
@@ -695,7 +695,7 @@ namespace CalamityFandom.Content.NPCs.Polyphemalus
 
 namespace CalamityFandom.Content.Items.SummonItems
 {
-    /// <summary>Wiki: Fused Eye.txt — invoque Polyphemalus la nuit ; non consommé.</summary>
+    /// <summary>Wiki: Fused Eye.txt — summons Polyphemalus at night; not consumed.</summary>
     public class FusedEye : ModItem
     {
         public override void SetStaticDefaults()

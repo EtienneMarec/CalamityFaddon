@@ -22,21 +22,21 @@ using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 namespace CalamityFandom.Content.NPCs.Bizhaarim
 {
     /// <summary>
-    /// Wiki: Twisted Tyrant_ Bizhaarim.txt — boss Godseeker venu de la Distortion. 100 000 / 200 000 / 280 000 / 320 000 PV,
-    /// 80 défense, immunisé à Pearl Aura et Confused ; Slash {{dv|200|350|480|500}}, Spinning Blade {{dv|150|200|250|500}},
+    /// Wiki: Twisted Tyrant_ Bizhaarim.txt — Godseeker boss from the Distortion. 100,000 / 200,000 / 280,000 / 320,000 HP,
+    /// 80 defense, immune to Pearl Aura and Confused; Slash {{dv|200|350|480|500}}, Spinning Blade {{dv|150|200|250|500}},
     /// Kunai {{dv|100|120|150|300}}, Devastation Ray {{dv|500|700|1200|7000}}, Shadowflames {{dv|30|30|30|100}}.
-    /// Apparition : 30 % de chances chaque jour à minuit si un joueur porte l'armure Auric Tesla complète, 5 % une fois
-    /// vaincu ; il sort d'un portail de la Distortion (scène, répliques). Attaques : ruée finie par 3 coups d'épée ; temps
-    /// ralenti + 6 téléportations qui laissent des kunais immobiles, claquement de doigts : le temps repart et les kunais
-    /// filent ; épée lancée derrière le joueur qui revient en tournoyant ; temps ralenti + 6 téléportations-coups d'épée ;
-    /// Devastation Ray chargé, qui laisse des Shadowflames 10 s sur les blocs traversés. S'enfuir : le temps s'arrête et il
-    /// frappe à coup sûr. Vaincu : à genoux, répliques, puis il bondit dans le ciel en laissant son butin. Musique : celle
-    /// de Duke Fishron (Trivia, sans l'addon de musique).
-    /// [choix] Rythme, ordre des attaques ; « temps ralenti » : les joueurs proches se déplacent deux fois moins vite et
-    /// l'écran se teinte ; fuite : plus de 120 blocs ; épée = texture de la Void Edge de Calamity, kunais = Cosmic Kunai ;
-    /// aucun butin dans l'infobox (seul l'argent, 0) ; potion : Supreme Healing Potion.
-    /// Taming [choix, à valider] (absent de la page Taming) : « Fed me to the sharks » : lui offrir sa revanche sur les
-    /// requins, 10 Shark Fins posées au sol près de lui (5 en Calamity++).
+    /// Spawn: 30% chance each day at midnight if a player wears the full Auric Tesla armor, 5% once
+    /// defeated; he comes out of a Distortion portal (scene, quotes). Attacks: dash ended by 3 sword swings; time
+    /// slowed + 6 teleports that leave motionless kunais, finger snap: time resumes and the kunais
+    /// fly off; sword thrown behind the player that comes back spinning; time slowed + 6 teleport-sword swings;
+    /// charged Devastation Ray, which leaves Shadowflames for 10 s on the blocks it crosses. Running away: time stops and he
+    /// strikes for sure. Defeated: on his knees, quotes, then he leaps into the sky leaving his loot. Music: that
+    /// of Duke Fishron (Trivia, without the music addon).
+    /// [choix] Pace, attack order; "time slowed": nearby players move half as fast and
+    /// the screen is tinted; running away: more than 120 blocks; sword = texture of Calamity's Void Edge, kunais = Cosmic Kunai;
+    /// no loot in the infobox (only money, 0); potion: Supreme Healing Potion.
+    /// Taming [choix, to be validated] (absent from the Taming page): "Fed me to the sharks": offer him his revenge on the
+    /// sharks, 10 Shark Fins placed on the ground near him (5 in Calamity++).
     /// </summary>
     [AutoloadBossHead]
     public class Bizhaarim : ModNPC
@@ -142,9 +142,9 @@ namespace CalamityFandom.Content.NPCs.Bizhaarim
 
         public override void OnSpawn(IEntitySource source) => firstMeeting = !BizhaarimSystem.Downed && !BizhaarimSystem.Met;
 
-        // ---------- répliques ----------
+        // ---------- quotes ----------
 
-        /// <summary>Réplique (Mods.CalamityFandom.NPCs.Bizhaarim.Quotes.N), envoyée par le serveur ou dite en solo.</summary>
+        /// <summary>Quote (Mods.CalamityFandom.NPCs.Bizhaarim.Quotes.N), sent by the server or said in single player.</summary>
         private void Say(int n)
         {
             string key = "Mods.CalamityFandom.NPCs.Bizhaarim.Quotes." + n;
@@ -164,7 +164,7 @@ namespace CalamityFandom.Content.NPCs.Bizhaarim
             NPC.netUpdate = true;
         }
 
-        /// <summary>Le joueur a été touché par Bizhaarim (client du joueur) : une moquerie, au plus toutes les 5 s.</summary>
+        /// <summary>The player was hit by Bizhaarim (player's client): a taunt, at most every 5 s.</summary>
         public void PlayerHit()
         {
             if (hurtQuoteCooldown > 0 || Main.netMode == NetmodeID.Server)
@@ -265,7 +265,7 @@ namespace CalamityFandom.Content.NPCs.Bizhaarim
             NPC.netUpdate = true;
         }
 
-        /// <summary>Taming : Shark Fins posées au sol à moins de 10 blocs, qu'il ramasse.</summary>
+        /// <summary>Taming: Shark Fins placed on the ground within 10 blocks, which he picks up.</summary>
         private void AbsorbFins()
         {
             if (Main.GameUpdateCount % 10 != 0)
@@ -285,7 +285,7 @@ namespace CalamityFandom.Content.NPCs.Bizhaarim
             }
         }
 
-        // Sortie du portail de la Distortion et répliques ; intouchable pendant ce temps
+        // Exit from the Distortion portal and quotes; untouchable meanwhile
         private void Intro(Player p)
         {
             NPC.velocity = Vector2.Zero;
@@ -313,7 +313,7 @@ namespace CalamityFandom.Content.NPCs.Bizhaarim
             }
         }
 
-        // Ruée, puis trois coups d'épée
+        // Dash, then three sword swings
         private void Dash(Player p)
         {
             if (step == 0)
@@ -348,7 +348,7 @@ namespace CalamityFandom.Content.NPCs.Bizhaarim
                 Next();
         }
 
-        // Temps ralenti, 6 téléportations qui laissent des kunais ; claquement de doigts : ils filent
+        // Time slowed, 6 teleports that leave kunais; finger snap: they fly off
         private void Kunai(Player p)
         {
             TimeSlowed = true;
@@ -365,7 +365,7 @@ namespace CalamityFandom.Content.NPCs.Bizhaarim
             }
             if (step >= 6 && timer >= 22 * 6 + 30)
             {
-                // Claquement de doigts
+                // Finger snap
                 SoundEngine.PlaySound(SoundID.Item37, NPC.Center);
                 foreach (Projectile proj in Main.ActiveProjectiles)
                     if (proj.type == ModContent.ProjectileType<BizhaarimKunai>() && (int)proj.ai[0] == NPC.whoAmI && proj.ai[1] == 0f)
@@ -377,7 +377,7 @@ namespace CalamityFandom.Content.NPCs.Bizhaarim
             }
         }
 
-        // Épée lancée derrière le joueur, qui revient en tournoyant
+        // Sword thrown behind the player, which comes back spinning
         private void Throw(Player p)
         {
             Hover(p, new Vector2(-NPC.spriteDirection * 420f, -180f));
@@ -391,7 +391,7 @@ namespace CalamityFandom.Content.NPCs.Bizhaarim
                 Next();
         }
 
-        // Temps ralenti, 6 téléportations près du joueur suivies d'un coup d'épée
+        // Time slowed, 6 teleports near the player each followed by a sword swing
         private void Slashes(Player p)
         {
             TimeSlowed = true;
@@ -413,7 +413,7 @@ namespace CalamityFandom.Content.NPCs.Bizhaarim
                 Next();
         }
 
-        // Devastation Ray : charge, puis rayon fixe vers la position du joueur à la fin de la charge
+        // Devastation Ray: charge, then a fixed ray toward the player's position at the end of the charge
         private void Ray(Player p)
         {
             if (step == 0)
@@ -438,7 +438,7 @@ namespace CalamityFandom.Content.NPCs.Bizhaarim
                 Next();
         }
 
-        // Fuite : le temps s'arrête, il apparaît à côté du joueur et frappe sans qu'on puisse esquiver
+        // Running away: time stops, he appears next to the player and strikes with no way to dodge
         private void Punish(Player p)
         {
             TimeSlowed = true;
@@ -464,7 +464,7 @@ namespace CalamityFandom.Content.NPCs.Bizhaarim
                 Next();
         }
 
-        // Vaincu : à genoux, répliques, puis bond vers le ciel ; le butin tombe à l'endroit où il s'est agenouillé
+        // Defeated: on his knees, quotes, then a leap into the sky; the loot falls where he knelt
         private void Defeat()
         {
             TimeSlowed = false;
@@ -499,7 +499,7 @@ namespace CalamityFandom.Content.NPCs.Bizhaarim
             NPC.velocity = new Vector2(0f, -30f);
             if (timer >= 40 && Server)
             {
-                // Le butin à l'endroit du bond
+                // The loot at the leap spot
                 NPC.Center = aim;
                 NPC.dontTakeDamage = false;
                 NPC.life = 0;
@@ -564,7 +564,7 @@ namespace CalamityFandom.Content.NPCs.Bizhaarim
         }
     }
 
-    /// <summary>Temps ralenti par Bizhaarim : [choix] les joueurs à moins de 150 blocs se déplacent deux fois moins vite.</summary>
+    /// <summary>Time slowed by Bizhaarim: [choix] players within 150 blocks move half as fast.</summary>
     public class BizhaarimTimePlayer : ModPlayer
     {
         public override void PostUpdate()
@@ -584,7 +584,7 @@ namespace CalamityFandom.Content.NPCs.Bizhaarim
         }
     }
 
-    /// <summary>Apparition à minuit (30 %, 5 % une fois vaincu) si un joueur porte l'Auric Tesla complète.</summary>
+    /// <summary>Spawn at midnight (30%, 5% once defeated) if a player wears the full Auric Tesla.</summary>
     public class BizhaarimSystem : ModSystem
     {
         public static bool Downed, Met;

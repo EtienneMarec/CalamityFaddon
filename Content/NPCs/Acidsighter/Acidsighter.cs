@@ -23,10 +23,10 @@ using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 namespace CalamityFandom.Content.NPCs.Acidsighter
 {
     /// <summary>
-    /// Wiki: Acidsighter.txt — boss pré-Hardmode, Demon Eye géant empoisonné par la Sulphurous Sea. Invoqué par le Poisoned
-    /// Sclera dans la Sulphurous Sea la nuit. Trois phases (sous {{dv|50|55|60|65}} % puis {{dv|30|40|45|50}} %), chacune avec
-    /// sa liste d'attaques jouées à tour de rôle ; furieux hors de la Sulphurous Sea et de l'Océan, et le jour (les deux
-    /// s'additionnent). Irradiated 3 s au contact. Butin par WikiLoot (infobox), sac en Expert.
+    /// Wiki: Acidsighter.txt — pre-Hardmode boss, a giant Demon Eye poisoned by the Sulphurous Sea. Summoned by the Poisoned
+    /// Sclera in the Sulphurous Sea at night. Three phases (below {{dv|50|55|60|65}}% then {{dv|30|40|45|50}}%), each with
+    /// its list of attacks played in turn; enraged outside the Sulphurous Sea and the Ocean, and during the day (the two
+    /// stack). Irradiated 3 s on contact. Loot through WikiLoot (infobox), bag in Expert.
     /// </summary>
     [AutoloadBossHead]
     public class Acidsighter : ModNPC
@@ -106,7 +106,7 @@ namespace CalamityFandom.Content.NPCs.Acidsighter
         private Player Target => Main.player[NPC.target];
         private bool Server => Main.netMode != NetmodeID.MultiplayerClient;
 
-        /// <summary>Furieux hors de la Sulphurous Sea et de l'Océan, et le jour : les deux s'additionnent. [choix] x1,5 chacun.</summary>
+        /// <summary>Enraged outside the Sulphurous Sea and the Ocean, and during the day: the two stack. [choix] x1.5 each.</summary>
         private float Speed
         {
             get
@@ -167,7 +167,7 @@ namespace CalamityFandom.Content.NPCs.Acidsighter
             NPC.netUpdate = true;
         }
 
-        // Attaques par phase (indices de Run) ; Expert : charge avec souffle d'Acid Venom en plus
+        // Attacks per phase (Run indices); Expert: charge with an Acid Venom breath on top
         private int[] Attacks => phase switch
         {
             1 => Main.expertMode ? new[] { 0, 1, 2, 3, 9 } : new[] { 0, 1, 2, 3 },
@@ -180,7 +180,7 @@ namespace CalamityFandom.Content.NPCs.Acidsighter
             attacksDone++;
             int[] list = Attacks;
             int next = list[attacksDone % list.Length];
-            // Phase 1 sous {{dv|65|70|75}} % : toutes les 2-3 attaques, tour autour du joueur puis charge
+            // Phase 1 below {{dv|65|70|75}}%: every 2-3 attacks, circle around the player then charge
             if (phase == 1 && NPC.life < NPC.lifeMax * SpinAt[Level] && attacksDone % 3 == 2)
                 next = 15;
             Attack = next;
@@ -193,7 +193,7 @@ namespace CalamityFandom.Content.NPCs.Acidsighter
             float s = Speed;
             switch (attack)
             {
-                case 0: // Plane au-dessus du joueur en appelant des Mutated Eyes
+                case 0: // Hovers above the player while calling Mutated Eyes
                     Fly(Target.Center + new Vector2(0f, -320f), 9f * s, 15f);
                     LookAtTarget();
                     if (Timer % (int)(60 / s) == 0f && Server)
@@ -213,29 +213,29 @@ namespace CalamityFandom.Content.NPCs.Acidsighter
                     if (Timer % (int)(60 / s) == 0f)
                         Fire(ModContent.ProjectileType<TeethBomb>(), 8f, TeethDamage, 3);
                     return Timer > 150f;
-                case 4: // Phase 2 : au-dessus, Acid Bombs
+                case 4: // Phase 2: above, Acid Bombs
                     Fly(Target.Center + new Vector2(0f, -300f), 10f * s, 12f);
                     LookAtTarget();
                     if (Timer % (int)(40 / s) == 0f)
                         Fire(ModContent.ProjectileType<AcidBomb>(), 9f, AcidBombDamage, 6);
                     return Timer > 160f;
-                case 5: // 3 charges, 8 Acid Shots au départ de chacune
+                case 5: // 3 charges, 8 Acid Shots at the start of each
                     return Charges(3, 8, s);
-                case 6: // Sous le joueur, Teeth Bombs
+                case 6: // Below the player, Teeth Bombs
                     Fly(Target.Center + new Vector2(0f, 300f), 10f * s, 12f);
                     LookAtTarget();
                     if (Timer % (int)(50 / s) == 0f)
                         Fire(ModContent.ProjectileType<TeethBomb>(), 9f, TeethDamage, 3);
                     return Timer > 150f;
-                case 7: // Tour autour du joueur puis charge qui sème des Acid Bombs (2 Acid Shots)
+                case 7: // Circle around the player then a charge that sows Acid Bombs (2 Acid Shots)
                     return SpinCharge(s, 2);
-                case 8: // Poursuit en appelant des Mutated Eyes
+                case 8: // Chases while calling Mutated Eyes
                     Fly(Target.Center, 8f * s, 25f);
                     LookAtTarget();
                     if (Timer % (int)(70 / s) == 0f && Server)
                         SpawnEye(NPC.Center);
                     return Timer > 200f;
-                case 9: // Expert : charge en soufflant de l'Acid Venom
+                case 9: // Expert: charge while breathing Acid Venom
                     if (Timer < 30f)
                     {
                         NPC.velocity *= 0.9f;
@@ -249,30 +249,30 @@ namespace CalamityFandom.Content.NPCs.Acidsighter
                         Projectile.NewProjectile(NPC.GetSource_FromAI(), NPC.Center + NPC.velocity.SafeNormalize(Vector2.UnitY) * 50f,
                             NPC.velocity.SafeNormalize(Vector2.UnitY).RotatedByRandom(0.2f) * 9f, ModContent.ProjectileType<AcidVenomBreath>(), 1, 0f, Main.myPlayer);
                     return Timer > 100f;
-                case 10: // Phase 3 : tourne autour du joueur en lâchant des Acid Bombs
+                case 10: // Phase 3: circles around the player dropping Acid Bombs
                     spinAngle += 0.04f * s;
                     Fly(Target.Center + spinAngle.ToRotationVector2() * 380f, 16f * s, 8f);
                     LookAtTarget();
                     if (Timer % (int)(30 / s) == 0f)
                         Fire(ModContent.ProjectileType<AcidBomb>(), 8f, AcidBombDamage, 6);
                     return Timer > 200f;
-                case 11: // 3 charges, 12 Acid Shots au départ de chacune
+                case 11: // 3 charges, 12 Acid Shots at the start of each
                     return Charges(3, 12, s);
-                case 12: // Chaîne de ruées rapides qui sème des Acid Bombs (4 Acid Shots)
+                case 12: // Chain of fast dashes that sows Acid Bombs (4 Acid Shots)
                     return ChainDash(s);
-                case 13: // Poursuit vite en lançant des Teeth Bombs
+                case 13: // Chases fast while throwing Teeth Bombs
                     Fly(Target.Center, 13f * s, 15f);
                     LookAtTarget();
                     if (Timer % (int)(45 / s) == 0f)
                         Fire(ModContent.ProjectileType<TeethBomb>(), 9f, TeethDamage, 3);
                     return Timer > 180f;
-                case 14: // Mutated Clusters qui ralentissent et lâchent 2-3 Mutated Eyes
+                case 14: // Mutated Clusters that slow down and release 2-3 Mutated Eyes
                     Fly(Target.Center + new Vector2(0f, -280f), 10f * s, 12f);
                     LookAtTarget();
                     if (Timer % (int)(60 / s) == 0f)
                         Fire(ModContent.ProjectileType<MutatedCluster>(), 10f, AcidBombDamage, 0);
                     return Timer > 180f;
-                default: // 15 : tour autour du joueur puis charge (phase 1)
+                default: // 15: circle around the player then charge (phase 1)
                     return SpinCharge(s, 0);
             }
         }
@@ -293,7 +293,7 @@ namespace CalamityFandom.Content.NPCs.Acidsighter
                     type, damage, 0f, Main.myPlayer, splits);
         }
 
-        /// <summary>Charges : 30 images de visée, 40 de ruée, 20 de freinage ; « burst » Acid Shots en partant.</summary>
+        /// <summary>Charges: 30 frames of aiming, 40 of dash, 20 of braking; "burst" Acid Shots when leaving.</summary>
         private bool Charges(int count, int burst, float s)
         {
             float t = Timer % 90f;
@@ -318,7 +318,7 @@ namespace CalamityFandom.Content.NPCs.Acidsighter
             return Timer >= 90f * count;
         }
 
-        /// <summary>Tour autour du joueur (1,5 s) puis charge ; « bombs » &gt; 0 : sème des Acid Bombs (« bombs » Acid Shots chacune) en chargeant.</summary>
+        /// <summary>Circle around the player (1.5 s) then charge; "bombs" &gt; 0: sows Acid Bombs ("bombs" Acid Shots each) while charging.</summary>
         private bool SpinCharge(float s, int bombs)
         {
             if (Timer < 90f)
@@ -341,7 +341,7 @@ namespace CalamityFandom.Content.NPCs.Acidsighter
             return Timer > 150f;
         }
 
-        /// <summary>Phase 3 : 5 ruées rapides enchaînées (25 images), Acid Bombs semées (4 Acid Shots).</summary>
+        /// <summary>Phase 3: 5 fast dashes in a row (25 frames), Acid Bombs sown (4 Acid Shots).</summary>
         private bool ChainDash(float s)
         {
             float t = Timer % 25f;
@@ -391,7 +391,7 @@ namespace CalamityFandom.Content.NPCs.Acidsighter
         {
             Texture2D tex = TextureAssets.Npc[Type].Value;
             Vector2 origin = tex.Size() / 2f;
-            // Lueur verte en phases 2 et 3 (plus forte en 3)
+            // Green glow in phases 2 and 3 (stronger in 3)
             if (phase >= 2)
             {
                 float glow = (phase == 2 ? 0.35f : 0.65f) * (0.8f + 0.2f * (float)Math.Sin(Main.GlobalTimeWrappedHourly * 5f));
@@ -405,9 +405,9 @@ namespace CalamityFandom.Content.NPCs.Acidsighter
     }
 
     /// <summary>
-    /// Mutated Eye (page, « Summons ») : œil volant appelé par l'Acidsighter. Vie {{dv|30|45|55}}, dégâts {{dv|14|28|36|44}},
-    /// défense 3, recul {{dv|10|20|30}} % ; plus rapide en Expert ; en Revengeance, tire des Acid Shots quand l'Acidsighter
-    /// est sous 55 %.
+    /// Mutated Eye (page, "Summons"): flying eye called by the Acidsighter. Life {{dv|30|45|55}}, damage {{dv|14|28|36|44}},
+    /// defense 3, knockback {{dv|10|20|30}}%; faster in Expert; in Revengeance, shoots Acid Shots when the Acidsighter
+    /// is below 55%.
     /// </summary>
     public class MutatedEye : ModNPC
     {
@@ -484,7 +484,7 @@ namespace CalamityFandom.Content.NPCs.Acidsighter
         public override void NetReceive(BinaryReader reader) => Downed = reader.ReadBoolean();
     }
 
-    /// <summary>Acid Bomb : éclate en ai[0] Acid Shots (6 par défaut) après 1 s ou au contact d'un bloc.</summary>
+    /// <summary>Acid Bomb: bursts into ai[0] Acid Shots (6 by default) after 1 s or on contact with a block.</summary>
     public class AcidBomb : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/NPCs/Acidsighter/AcidBomb";
@@ -519,7 +519,7 @@ namespace CalamityFandom.Content.NPCs.Acidsighter
         }
     }
 
-    /// <summary>Acid Shot : goutte acide soumise à la gravité (Irradiated 2 s).</summary>
+    /// <summary>Acid Shot: acid drop subject to gravity (Irradiated 2 s).</summary>
     public class AcidShot : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/NPCs/Acidsighter/AcidShot";
@@ -542,7 +542,7 @@ namespace CalamityFandom.Content.NPCs.Acidsighter
         public override void OnHitPlayer(Player target, Player.HurtInfo info) => target.AddBuff(ModContent.BuffType<Irradiated>(), 120);
     }
 
-    /// <summary>Teeth Bomb : éclate après 1 s en ai[0] dents chercheuses (3).</summary>
+    /// <summary>Teeth Bomb: bursts after 1 s into ai[0] homing teeth (3).</summary>
     public class TeethBomb : AcidBomb
     {
         public override string Texture => "CalamityFandom/Content/NPCs/Acidsighter/TeethBomb";
@@ -559,7 +559,7 @@ namespace CalamityFandom.Content.NPCs.Acidsighter
         }
     }
 
-    /// <summary>Dent chercheuse : suit le joueur le plus proche pendant 2 s.</summary>
+    /// <summary>Homing tooth: follows the nearest player for 2 s.</summary>
     public class HomingTooth : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.Bone;
@@ -587,7 +587,7 @@ namespace CalamityFandom.Content.NPCs.Acidsighter
         public override Color? GetAlpha(Color lightColor) => Color.Lerp(lightColor, new Color(200, 230, 120), 0.3f);
     }
 
-    /// <summary>Mutated Cluster : ralentit puis éclate en 2-3 Mutated Eyes.</summary>
+    /// <summary>Mutated Cluster: slows down then bursts into 2-3 Mutated Eyes.</summary>
     public class MutatedCluster : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/NPCs/Acidsighter/MutatedEye";
@@ -626,7 +626,7 @@ namespace CalamityFandom.Content.NPCs.Acidsighter
         }
     }
 
-    /// <summary>Souffle d'Acid Venom (Expert) : 1 dégât, Venom {{dv||3|4}} s (« Acid Venom »).</summary>
+    /// <summary>Acid Venom breath (Expert): 1 damage, Venom {{dv||3|4}} s ("Acid Venom").</summary>
     public class AcidVenomBreath : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -652,7 +652,7 @@ namespace CalamityFandom.Content.NPCs.Acidsighter
 
 namespace CalamityFandom.Content.Items.SummonItems
 {
-    /// <summary>Wiki: Poisoned Sclera.txt — invoque l'Acidsighter dans la Sulphurous Sea la nuit ; pas consommé.</summary>
+    /// <summary>Wiki: Poisoned Sclera.txt — summons the Acidsighter in the Sulphurous Sea at night; not consumed.</summary>
     public class PoisonedSclera : ModItem
     {
         public override void SetStaticDefaults()
@@ -690,7 +690,7 @@ namespace CalamityFandom.Content.Items.SummonItems
 
 namespace CalamityFandom.Content.Items.TreasureBags
 {
-    /// <summary>Wiki: Treasure Bag (Acidsighter).txt — sac Expert ; son contenu vient de WikiLoot (Calamity++ : butin de la page).</summary>
+    /// <summary>Wiki: Treasure Bag (Acidsighter).txt — Expert bag; its contents come from WikiLoot (Calamity++: loot from the page).</summary>
     public class AcidsighterBag : ModItem
     {
         public override void SetStaticDefaults()
@@ -718,8 +718,8 @@ namespace CalamityFandom.Content.Items.TreasureBags
 namespace CalamityFandom.Content.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki: Pungent Bomber.txt — chaque coup pose une Acid Bomb immobile qui éclate en 4 Acid Shots soumis à la gravité
-    /// (50 % chacun) au contact d'un ennemi ou après 4 s ; Irradiated 2 s. Butin de l'Acidsighter.
+    /// Wiki: Pungent Bomber.txt — each hit places a motionless Acid Bomb that bursts into 4 Acid Shots subject to gravity
+    /// (50% each) on contact with an enemy or after 4 s; Irradiated 2 s. Loot of the Acidsighter.
     /// </summary>
     public class PungentBomber : ModItem
     {
@@ -752,7 +752,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
 
 namespace CalamityFandom.Content.Items.Weapons.Summon
 {
-    /// <summary>Wiki: Corrosive Eye Staff.txt — des yeux corrodés tournent autour du joueur et tirent des Acid Shots sur les ennemis proches.</summary>
+    /// <summary>Wiki: Corrosive Eye Staff.txt — corroded eyes circle the player and shoot Acid Shots at nearby enemies.</summary>
     public class CorrosiveEyeStaff : ModItem
     {
         public override void SetStaticDefaults()
@@ -793,9 +793,9 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
 namespace CalamityFandom.Content.Items.Weapons.Rogue
 {
     /// <summary>
-    /// Wiki: Razor Teeth.txt — dent soumise à la gravité qui perce deux fois et éclate en Acid Shots au contact (Irradiated
-    /// 3 s) ; frappe furtive : trois dents chercheuses qui se plantent dans les ennemis (Acid Venom 2 s). Butin de l'Acidsighter.
-    /// [choix] Rareté verte (la page n'en donne pas) ; 2 Acid Shots par coup (50 %) ; dents plantées 2 s, un coup toutes les 20 images.
+    /// Wiki: Razor Teeth.txt — tooth subject to gravity that pierces twice and bursts into Acid Shots on contact (Irradiated
+    /// 3 s); stealth strike: three homing teeth that stick into enemies (Acid Venom 2 s). Loot of the Acidsighter.
+    /// [choix] Green rarity (the page gives none); 2 Acid Shots per hit (50%); teeth stuck for 2 s, one hit every 20 frames.
     /// </summary>
     public class RazorTeeth : CalamityMod.Items.Weapons.Rogue.RogueWeapon
     {
@@ -862,7 +862,7 @@ namespace CalamityFandom.Content.Buffs
 
 namespace CalamityFandom.Content.Projectiles.Acidsighter
 {
-    /// <summary>Acid Bomb du Pungent Bomber : immobile, éclate en ai[0] Acid Shots (50 %) au contact d'un ennemi ou après 4 s.</summary>
+    /// <summary>Pungent Bomber Acid Bomb: motionless, bursts into ai[0] Acid Shots (50%) on contact with an enemy or after 4 s.</summary>
     public class FriendlyAcidBomb : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/NPCs/Acidsighter/AcidBomb";
@@ -880,7 +880,7 @@ namespace CalamityFandom.Content.Projectiles.Acidsighter
 
         public override void OnSpawn(IEntitySource source)
         {
-            // Pas de coup sur l'ennemi qui vient d'être frappé par l'épée : il explose au prochain contact
+            // No hit on the enemy just struck by the sword: it explodes on the next contact
             Projectile.localAI[0] = 20f;
         }
 
@@ -906,7 +906,7 @@ namespace CalamityFandom.Content.Projectiles.Acidsighter
         }
     }
 
-    /// <summary>Acid Shot des armes : gravité, Irradiated 2 s. ai[0] : 0 mêlée, 1 invocation, 2 voleur.</summary>
+    /// <summary>Weapon Acid Shot: gravity, Irradiated 2 s. ai[0]: 0 melee, 1 summon, 2 rogue.</summary>
     public class FriendlyAcidShot : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/NPCs/Acidsighter/AcidShot";
@@ -941,7 +941,7 @@ namespace CalamityFandom.Content.Projectiles.Acidsighter
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(ModContent.BuffType<Irradiated>(), 120);
     }
 
-    /// <summary>Œil corrodé du Corrosive Eye Staff : tourne autour du joueur, tire un Acid Shot vers l'ennemi proche toutes les 50 images.</summary>
+    /// <summary>Corroded eye of the Corrosive Eye Staff: circles the player, shoots an Acid Shot at the nearby enemy every 50 frames.</summary>
     public class CorrosiveEye : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Projectiles/Summon/CorrosiveEye";
@@ -990,8 +990,8 @@ namespace CalamityFandom.Content.Projectiles.Acidsighter
     }
 
     /// <summary>
-    /// Dent du Razor Teeth : gravité, perce 2 fois, 2 Acid Shots à chaque coup (Irradiated 3 s). ai[0] = 1 (furtif) :
-    /// chercheuse, se plante dans l'ennemi touché 2 s (un coup toutes les 20 images, Acid Venom 2 s).
+    /// Razor Teeth tooth: gravity, pierces 2 times, 2 Acid Shots on each hit (Irradiated 3 s). ai[0] = 1 (stealth):
+    /// homing, sticks into the enemy hit for 2 s (one hit every 20 frames, Acid Venom 2 s).
     /// </summary>
     public class RazorTooth : ModProjectile
     {

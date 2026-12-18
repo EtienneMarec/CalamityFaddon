@@ -16,12 +16,12 @@ using Terraria.UI;
 namespace CalamityFandom.Content.NPCs.StarbornPrincess
 {
     /// <summary>
-    /// Wiki: Starborn Princess.txt (Transmogrification) — un objet principal et un matériau secondaire deviennent un autre objet
-    /// au bout d'un temps réel qu'on ne peut pas accélérer (table de la page). [choix] Pas d'emplacement : la liste des
-    /// transmogrifications possibles, une ligne cliquable par recette (vert si on a tout) ; une seule à la fois par joueur ;
-    /// le résultat se récupère auprès d'elle une fois le temps écoulé (horloge réelle, conservée en quittant le jeu) ; les
-    /// objets principaux de la liste brillent dans l'inventaire pendant que la fenêtre est ouverte (« marked with an aura »).
-    /// La ligne sans objet principal (Light God's Brilliance) n'est pas reprise.
+    /// Wiki: Starborn Princess.txt (Transmogrification) — a main item and a secondary material become another item
+    /// after a real time that cannot be sped up (table from the page). [choix] No slots: the list of possible
+    /// transmogrifications, one clickable line per recipe (green if you have everything); only one at a time per player;
+    /// the result is collected from her once the time is up (real clock, kept when quitting the game); the
+    /// main items of the list glow in the inventory while the window is open ("marked with an aura").
+    /// The line without a main item (Light God's Brilliance) is not included.
     /// </summary>
     public class TransmogUI : ModSystem
     {
@@ -56,7 +56,7 @@ namespace CalamityFandom.Content.NPCs.StarbornPrincess
             new("Washed Flah", "Orb of Boon", 1, "Blessed Flah", 1, 10),
         };
 
-        /// <summary>Recettes dont les trois objets existent (résolues une fois les noms connus).</summary>
+        /// <summary>Recipes whose three items exist (resolved once the names are known).</summary>
         public static List<(Transmog r, int main, int sec, int result)> Available()
         {
             var list = new List<(Transmog, int, int, int)>();
@@ -139,7 +139,7 @@ namespace CalamityFandom.Content.NPCs.StarbornPrincess
             Utils.DrawBorderString(sb, Text("Title"), new Vector2(box.X + 12, box.Y + 10), Color.Gold);
             int y = box.Y + 40;
 
-            // Travail en cours
+            // Work in progress
             if (job.Result > 0)
             {
                 double left = (job.EndUtc - DateTime.UtcNow).TotalSeconds;
@@ -195,7 +195,7 @@ namespace CalamityFandom.Content.NPCs.StarbornPrincess
         }
     }
 
-    /// <summary>Transmogrification en cours (une par joueur) ; l'heure de fin est réelle et sauvegardée.</summary>
+    /// <summary>Transmogrification in progress (one per player); the end time is real and saved.</summary>
     public class TransmogPlayer : ModPlayer
     {
         public int Result, ResultCount;
@@ -220,7 +220,7 @@ namespace CalamityFandom.Content.NPCs.StarbornPrincess
         }
     }
 
-    /// <summary>« An item marked with an aura » : les objets principaux brillent dans l'inventaire tant que la fenêtre est ouverte.</summary>
+    /// <summary>"An item marked with an aura": the main items glow in the inventory as long as the window is open.</summary>
     public class TransmogAura : GlobalItem
     {
         public override void PostDrawInInventory(Item item, SpriteBatch spriteBatch, Vector2 position, Rectangle frame, Color drawColor, Color itemColor, Vector2 origin, float scale)

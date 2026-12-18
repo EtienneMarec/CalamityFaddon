@@ -9,12 +9,12 @@ using Terraria.ID;
 using Terraria.ModLoader;
 using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 
-// Goozma, phases 2 et 3 (04/12) : Servants of Goozma, Goozma Neurons, lasers, Homing Blobs, ruée, éclats, rayon de la mort.
-// Choix : docs/decisions.md, « Goozma : phases 2 et 3 ».
+// Goozma, phases 2 and 3 (04/12): Servants of Goozma, Goozma Neurons, lasers, Homing Blobs, dash, shards, death ray.
+// Choices: docs/decisions.md, "Goozma : phases 2 et 3".
 
 namespace CalamityFandom.Content.NPCs.Goozma
 {
-    /// <summary>Invocation de Goozma : lit sa version (ai[0] : Goozma).</summary>
+    /// <summary>Goozma summon: reads its version (ai[0]: Goozma).</summary>
     public abstract class GoozmaMinion : ModNPC
     {
         protected int Flags;
@@ -40,7 +40,7 @@ namespace CalamityFandom.Content.NPCs.Goozma
 
         protected abstract void Init();
 
-        /// <summary>Dégâts d'un tir : valeur de la page en Godseeker Mode, au dixième en Pre-Hardmode.</summary>
+        /// <summary>Damage of a shot: page value in Godseeker Mode, a tenth of it in Pre-Hardmode.</summary>
         protected int Shot(int godseekerNormal)
         {
             int n = Godseeker ? godseekerNormal : Math.Max(1, godseekerNormal / 10);
@@ -84,8 +84,8 @@ namespace CalamityFandom.Content.NPCs.Goozma
     }
 
     /// <summary>
-    /// Servant of Goozma : fonce sur le joueur. ai[1] : 0 simple, 1 éclate en Entropic Shards, 2 en Chromatic Shards
-    /// (près du joueur ou au bout de 5 s).
+    /// Servant of Goozma: rushes at the player. ai[1]: 0 simple, 1 bursts into Entropic Shards, 2 into Chromatic Shards
+    /// (near the player or after 5 s).
     /// </summary>
     public class ServantOfGoozma : GoozmaMinion
     {
@@ -151,8 +151,8 @@ namespace CalamityFandom.Content.NPCs.Goozma
     }
 
     /// <summary>
-    /// Goozma Neuron : accroché à Goozma (ai[2] : angle sur l'anneau), tire de temps en temps un laser signalé vers le
-    /// joueur. ai[1] = 1 : neurone de l'anneau de la phase 3 (Goozma est invulnérable tant qu'il en reste).
+    /// Goozma Neuron: attached to Goozma (ai[2]: angle on the ring), now and then shoots a telegraphed laser at the
+    /// player. ai[1] = 1: neuron of the phase 3 ring (Goozma is invulnerable as long as some remain).
     /// </summary>
     public class GoozmaNeuron : GoozmaMinion
     {
@@ -208,7 +208,7 @@ namespace CalamityFandom.Content.NPCs.Goozma
             NPC g = Owner;
             if (g != null)
             {
-                // Le fil qui le relie à Goozma
+                // The thread linking it to Goozma
                 Vector2 d = g.Center - NPC.Center;
                 Main.EntitySpriteDraw(TextureAssets.MagicPixel.Value, NPC.Center - screenPos, new Rectangle(0, 0, 1, 1), GoozmaBoss.Tint(Flags) * 0.5f,
                     d.ToRotation(), new Vector2(0f, 0.5f), new Vector2(d.Length(), 2f), SpriteEffects.None);
@@ -219,8 +219,8 @@ namespace CalamityFandom.Content.NPCs.Goozma
     }
 
     /// <summary>
-    /// Laser signalé : une ligne fine pendant 45 ticks, puis le rayon pendant 25 ticks (ai[0] : angle, ai[1] : version,
-    /// ai[2] : 1 + PNJ qui le porte, 0 : Goozma le plus proche).
+    /// Telegraphed laser: a thin line for 45 ticks, then the ray for 25 ticks (ai[0]: angle, ai[1]: version,
+    /// ai[2]: 1 + NPC carrying it, 0: nearest Goozma).
     /// </summary>
     public class GoozmaLaser : ModProjectile
     {
@@ -277,7 +277,7 @@ namespace CalamityFandom.Content.NPCs.Goozma
         }
     }
 
-    /// <summary>Homing Blob : suit le joueur 2 s.</summary>
+    /// <summary>Homing Blob: follows the player for 2 s.</summary>
     public class GoozmaHomingBlob : GoozmaOrb
     {
         public override void SetDefaults()
@@ -304,7 +304,7 @@ namespace CalamityFandom.Content.NPCs.Goozma
         }
     }
 
-    /// <summary>Éclat (Chromatic / Entropic Shard) : éclat de cristal teinté, en ligne droite.</summary>
+    /// <summary>Shard (Chromatic / Entropic Shard): tinted crystal shard, in a straight line.</summary>
     public abstract class GoozmaShard : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.CrystalStorm;
@@ -331,8 +331,8 @@ namespace CalamityFandom.Content.NPCs.Goozma
     }
 
     /// <summary>
-    /// Rayon de la mort (comme celui de la Moon Lord) : part vers le joueur et balaie ; au bout de 5 s il s'élargit en cône ;
-    /// peut repartir dans l'autre sens à mi-chemin. ai[0] : Goozma, ai[1] : angle, ai[2] : sens (±1 ; ±2 = demi-tour).
+    /// Death ray (like the Moon Lord's): heads toward the player and sweeps; after 5 s it widens into a cone;
+    /// it may turn back halfway. ai[0]: Goozma, ai[1]: angle, ai[2]: direction (±1; ±2 = turn back).
     /// </summary>
     public class GoozmaDeathray : ModProjectile
     {
@@ -402,7 +402,7 @@ namespace CalamityFandom.Content.NPCs.Goozma
                 Main.EntitySpriteDraw(px, at, new Rectangle(0, 0, 1, 1), Color.White * fade, Projectile.ai[1], new Vector2(0f, 0.5f), new Vector2(Length, BeamWidth * 0.5f), SpriteEffects.None);
                 return false;
             }
-            // Cône : éventail de rayons
+            // Cone: fan of rays
             const int rays = 28;
             for (int i = 0; i <= rays; i++)
             {

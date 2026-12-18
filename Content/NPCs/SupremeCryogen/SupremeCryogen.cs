@@ -20,15 +20,15 @@ using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 namespace CalamityFandom.Content.NPCs.SupremeCryogen
 {
     /// <summary>
-    /// Wiki: Supreme Cryogen.txt — « le dieu des Cryogen », boss final optionnel de la route élémentaire (Endings, après le
-    /// Genesis event), après le Moon Lord et avant Providence (Challenges) : l'ancien Cryogen (image 1.1.5) entouré d'éclats,
-    /// {{dv|110 000|130 000|140 880}} PV. Il fait venir deux clones de Cryogen à la fois, Pathogen et Scramodogen (Challenges) ;
-    /// une fois les deux morts, on l'affronte : chaque éclat a 25 000 PV, et quand ils sont tous détruits il vole très vite.
-    /// Butin : Soul of Cryogen, Cryogenic Staff, 150 pièces d'or, succès « Its Freezing ».
-    /// [choix] Invocation : Cryo Key utilisée dans la neige la nuit une fois l'Elemental Ending atteint (le Genesis event fini) ;
-    /// 4 éclats qui tournent autour de lui (il est invulnérable tant qu'un éclat ou un clone vit) ; les clones gardent leur IA ;
-    /// tirs d'éclats de glace (Frostburn) ; 50 de défense, 150 au contact ; « succès » = message à l'écran (Calamity n'a pas de
-    /// succès de ce nom). Taming (absent de la page) : le mener dans l'Underworld (3 s cumulées).
+    /// Wiki: Supreme Cryogen.txt — "the god of Cryogens", optional final boss of the elemental route (Endings, after the
+    /// Genesis event), after the Moon Lord and before Providence (Challenges): the old Cryogen (1.1.5 image) surrounded by shards,
+    /// {{dv|110 000|130 000|140 880}} HP. It brings two Cryogen clones at once, Pathogen and Scramodogen (Challenges);
+    /// once both are dead, you fight it: each shard has 25,000 HP, and when they are all destroyed it flies very fast.
+    /// Loot: Soul of Cryogen, Cryogenic Staff, 150 gold coins, "Its Freezing" achievement.
+    /// [choix] Summoning: Cryo Key used in the snow at night once the Elemental Ending is reached (the Genesis event finished);
+    /// 4 shards that circle it (it is invulnerable as long as a shard or a clone lives); the clones keep their AI;
+    /// ice shard shots (Frostburn); 50 defense, 150 on contact; "achievement" = on-screen message (Calamity has no
+    /// achievement of that name). Taming (missing from the page): lead it into the Underworld (3 cumulative s).
     /// </summary>
     [AutoloadBossHead]
     public class SupremeCryogen : ModNPC
@@ -36,7 +36,7 @@ namespace CalamityFandom.Content.NPCs.SupremeCryogen
         public const string TamingKey = "Supreme Cryogen";
         public const int Shards = 4;
 
-        // ai[0] : stade (0 = invocation, 1 = clones, 2 = éclats, 3 = sans éclats) ; ai[1] : minuteur ; ai[2] : compteur
+        // ai[0]: stage (0 = summoning, 1 = clones, 2 = shards, 3 = no shards); ai[1]: timer; ai[2]: counter
         private ref float Stage => ref NPC.ai[0];
         private ref float Timer => ref NPC.ai[1];
         private ref float Counter => ref NPC.ai[2];
@@ -131,7 +131,7 @@ namespace CalamityFandom.Content.NPCs.SupremeCryogen
             switch ((int)Stage)
             {
                 case 0:
-                    // Les deux clones arrivent ensemble
+                    // Both clones arrive together
                     if (Server)
                     {
                         foreach (int type in CloneTypes)
@@ -177,7 +177,7 @@ namespace CalamityFandom.Content.NPCs.SupremeCryogen
                     break;
                 default:
                     NPC.dontTakeDamage = false;
-                    // « flying around really fast » : 5 ruées, éclats semés en travers, puis une courte pause
+                    // "flying around really fast": 5 dashes, shards scattered across, then a short pause
                     if (Counter < 5f)
                     {
                         if (Timer == 1f)
@@ -292,7 +292,7 @@ namespace CalamityFandom.Content.NPCs.SupremeCryogen
         }
     }
 
-    /// <summary>Éclat de Supreme Cryogen (25 000 PV) : tourne autour de lui ; tant qu'il en reste un, Supreme Cryogen est invulnérable.</summary>
+    /// <summary>Supreme Cryogen shard (25,000 HP): circles it; as long as one remains, Supreme Cryogen is invulnerable.</summary>
     public class SupremeCryogenShard : ModNPC
     {
         public override void SetStaticDefaults()
@@ -337,7 +337,7 @@ namespace CalamityFandom.Content.NPCs.SupremeCryogen
             NPC.Center = owner.Center + NPC.ai[1].ToRotationVector2() * radius;
             NPC.velocity = owner.velocity;
             NPC.rotation = NPC.ai[1] + MathHelper.PiOver2;
-            // Les éclats ne se brisent pas tant que les clones sont là
+            // The shards do not break as long as the clones are there
             NPC.dontTakeDamage = owner.ai[0] < 2f;
         }
 
@@ -361,7 +361,7 @@ namespace CalamityFandom.Content.NPCs.SupremeCryogen
         }
     }
 
-    /// <summary>Éclat de glace tiré par Supreme Cryogen (Frostburn) ; ai[0] = accélération.</summary>
+    /// <summary>Ice shard shot by Supreme Cryogen (Frostburn); ai[0] = acceleration.</summary>
     public class SupremeIceShard : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/NPCs/SupremeCryogen/SupremeCryogenShard";
@@ -390,7 +390,7 @@ namespace CalamityFandom.Content.NPCs.SupremeCryogen
         public override void OnHitPlayer(Player target, Player.HurtInfo info) => target.AddBuff(BuffID.Frostburn2, 4 * 60);
     }
 
-    /// <summary>Supreme Cryogen est-il vaincu dans ce monde (sauvegardé).</summary>
+    /// <summary>Is Supreme Cryogen defeated in this world (saved).</summary>
     public class SupremeCryogenSystem : ModSystem
     {
         public static bool Downed;
@@ -409,7 +409,7 @@ namespace CalamityFandom.Content.NPCs.SupremeCryogen
 
         public override void NetReceive(BinaryReader reader) => Downed = reader.ReadBoolean();
 
-        /// <summary>Cryo Key dans la neige, la nuit, une fois l'Elemental Ending atteint (Genesis event fini).</summary>
+        /// <summary>Cryo Key in the snow, at night, once the Elemental Ending is reached (Genesis event finished).</summary>
         public static bool CanSummon(Player player) =>
             player.ZoneSnow && !Main.dayTime && Common.Events.GenesisEvent.Completed && NPC.downedMoonlord
             && !NPC.AnyNPCs(ModContent.NPCType<SupremeCryogen>());

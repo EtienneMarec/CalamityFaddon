@@ -22,17 +22,17 @@ using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 namespace CalamityFandom.Content.NPCs.StarbornMoth
 {
     /// <summary>
-    /// Wiki: The Starborn Moth.txt — boss Godseeker (après les Sentinelles), appelé par la Celestial Geode dans le Hallow de
-    /// jour ou dans l'espace. 419 690 / 641 880 / 775 000 PV, 50 défense, 30 % DR ; immunisée à Confused, Pearl Aura, God
-    /// Slayer Inferno, Holy Flames, Moon Burnt (Nightwither), Embers of Duality. Attaques de la page, dans les deux phases :
-    /// oreilles dressées (elle écoute : pas d'attaque, défense très basse), souffle de ses ailes qui repousse le joueur puis
-    /// charge aux cornes (seuls dégâts de contact en phase 1 : Holy Flames 4 s de jour, Moon Burnt 4 s de nuit), joueur trop
-    /// loin attiré vers elle, immobilité puis ailes déployées qui lâchent de la Fae Dust (God Slayer Inferno 2 s). Phase finale
-    /// (« Final Phase ») : dégâts de contact permanents, plus forts pendant la charge, Embers of Duality 2 s. Répliques de la
-    /// page. À sa mort, elle se brise et la Starborn Princess en sort (elle emménage).
-    /// [choix] Phase finale à 50 %, rythme et vitesses, dégâts (contact 360, Fae Dust 200), défense 10 pendant l'écoute,
-    /// distance d'attraction 100 blocs ; musique Boss 3 ; Supreme Healing Potion. Taming [choix, à valider] (absent de la page
-    /// Taming) : « half fae » : elle absorbe les fées (critters) relâchées à moins de 10 blocs d'elle ; 5 au total.
+    /// Wiki: The Starborn Moth.txt — Godseeker boss (after the Sentinels), summoned by the Celestial Geode in the Hallow during
+    /// the day or in space. 419,690 / 641,880 / 775,000 HP, 50 defense, 30% DR; immune to Confused, Pearl Aura, God
+    /// Slayer Inferno, Holy Flames, Moon Burnt (Nightwither), Embers of Duality. Attacks from the page, in both phases:
+    /// ears raised (it listens: no attack, very low defense), wing gust that pushes the player back then
+    /// horn charge (only contact damage in phase 1: Holy Flames 4 s by day, Moon Burnt 4 s by night), player too
+    /// far pulled toward it, stillness then wings spread that release Fae Dust (God Slayer Inferno 2 s). Final phase
+    /// ("Final Phase"): permanent contact damage, stronger during the charge, Embers of Duality 2 s. Lines from the
+    /// page. On its death, it shatters and the Starborn Princess comes out (she moves in).
+    /// [choix] Final phase at 50%, pace and speeds, damage (contact 360, Fae Dust 200), defense 10 while listening,
+    /// pull distance 100 blocks; Boss 3 music; Supreme Healing Potion. Taming [choix, to be validated] (missing from the
+    /// Taming page): "half fae": it absorbs fairies (critters) released within 10 blocks of it; 5 in total.
     /// </summary>
     [AutoloadBossHead]
     public class StarbornMoth : ModNPC
@@ -81,7 +81,7 @@ namespace CalamityFandom.Content.NPCs.StarbornMoth
             NPC.noTileCollide = true;
             NPC.HitSound = SoundID.NPCHit5;
             NPC.DeathSound = SoundID.DD2_WinScene;
-            NPC.value = 1; // « {{value|||||1}} » : une pièce de cuivre
+            NPC.value = 1; // "{{value|||||1}}": one copper coin
             NPC.npcSlots = 15f;
             NPC.Calamity().DR = 0.3f;
             if (!Main.dedServ)
@@ -254,7 +254,7 @@ namespace CalamityFandom.Content.NPCs.StarbornMoth
             Switch(s);
         }
 
-        /// <summary>S'approche, recule en battant des ailes (le joueur est repoussé), puis charge.</summary>
+        /// <summary>Approaches, backs off flapping its wings (the player is pushed back), then charges.</summary>
         private void Gust(Player p)
         {
             if (timer < 40)
@@ -279,7 +279,7 @@ namespace CalamityFandom.Content.NPCs.StarbornMoth
                 Switch(State.Charge);
         }
 
-        /// <summary>Ailes déployées : Fae Dust lâchée par les deux ailes.</summary>
+        /// <summary>Wings spread: Fae Dust released by both wings.</summary>
         private void Burst()
         {
             NPC.velocity *= 0.9f;
@@ -303,7 +303,7 @@ namespace CalamityFandom.Content.NPCs.StarbornMoth
                 Switch(State.Hover);
         }
 
-        /// <summary>Joueur trop loin : il est freiné et attiré vers elle jusqu'à ce qu'elle soit de nouveau à sa portée.</summary>
+        /// <summary>Player too far: they are slowed and pulled toward it until it is in range again.</summary>
         private void Pull(Player p)
         {
             NPC.velocity *= 0.9f;
@@ -322,7 +322,7 @@ namespace CalamityFandom.Content.NPCs.StarbornMoth
                 Switch(State.Hover);
         }
 
-        /// <summary>Taming : fées relâchées à moins de 10 blocs, absorbées.</summary>
+        /// <summary>Taming: fairies released within 10 blocks, absorbed.</summary>
         private void AbsorbFairies()
         {
             if (!Server || Main.GameUpdateCount % 10 != 0)
@@ -352,7 +352,7 @@ namespace CalamityFandom.Content.NPCs.StarbornMoth
         {
             if (!TamingSystem.TamingNow)
                 StarbornMothSystem.Downed = true;
-            // « the Starborn Princess will drop out of her »
+            // "the Starborn Princess will drop out of her"
             int princess = ModContent.NPCType<StarbornPrincess.StarbornPrincess>();
             if (Server && !NPC.AnyNPCs(princess))
             {
@@ -383,7 +383,7 @@ namespace CalamityFandom.Content.NPCs.StarbornMoth
             Ranged(ModContent.ItemType<CalamityMod.Items.Materials.UnholyEssence>(), 25, 40, 40, 60);
             Ranged(Find("CosmiliteSlag"), 25, 40, 40, 60);
             Ranged(Find("FaeDust"), 15, 30, 20, 45);
-            // « At least one of the following 4 weapons will always drop » : 1/3 chacune (1/2 en Expert), une au moins
+            // "At least one of the following 4 weapons will always drop": 1/3 each (1/2 in Expert), at least one
             int[] weapons = { ModContent.ItemType<Items.Weapons.Melee.GammaRayBurst>(), ModContent.ItemType<Items.Weapons.Magic.Chrononimbus>(),
                 ModContent.ItemType<Items.Weapons.Magic.Prominence>(), ModContent.ItemType<Items.Weapons.Ranged.BolideLauncher>() };
             var normal = new LeadingConditionRule(new Conditions.NotExpert());
@@ -428,7 +428,7 @@ namespace CalamityFandom.Content.NPCs.StarbornMoth
         }
     }
 
-    /// <summary>Fae Dust des ailes : lente, ralentit encore, God Slayer Inferno 2 s.</summary>
+    /// <summary>Wing Fae Dust: slow, slows down further, God Slayer Inferno 2 s.</summary>
     public class FaeDustShot : ModProjectile
     {
         public override string Texture => "CalamityFandom/Assets/WikiItems/FaeDust";
@@ -459,9 +459,9 @@ namespace CalamityFandom.Content.NPCs.StarbornMoth
     }
 
     /// <summary>
-    /// Wiki: Embers of Duality.txt (infobox Celestial Spirit) — esprit sorti d'un Celestial Portal : IA du Dungeon Spirit,
-    /// 2 500 PV (3 000 en Death), 80 / 105 dégâts, 0 défense ; Holy Flames 1,5 s de jour, Moon Burnt 1,5 s de nuit, et God
-    /// Slayer Inferno 1 s. Sprite de nuit.
+    /// Wiki: Embers of Duality.txt (Celestial Spirit infobox) — spirit out of a Celestial Portal: Dungeon Spirit AI,
+    /// 2,500 HP (3,000 in Death), 80 / 105 damage, 0 defense; Holy Flames 1.5 s by day, Moon Burnt 1.5 s by night, and God
+    /// Slayer Inferno 1 s. Night sprite.
     /// </summary>
     public class CelestialSpirit : ModNPC
     {

@@ -18,27 +18,27 @@ using Terraria.ModLoader;
 using Terraria.ModLoader.IO;
 using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 
-// The Unimaginable Deity, Yald'xoroath (superboss Epilogue, addon « Wrath of the God's ») et le Nameless Fish of Light.
-// Écrit d'après la page seulement (pas de code d'autres mods). Pas de Taming (superboss).
+// The Unimaginable Deity, Yald'xoroath (Epilogue superboss, "Wrath of the God's" addon) and the Nameless Fish of Light.
+// Written from the page only (no code from other mods). No Taming (superboss).
 
 namespace CalamityFandom.Content.NPCs.Yaldxoroath
 {
     /// <summary>
-    /// Wiki: The Unimaginable Deity_ Yald_xoroath.txt — 16 000 000 / 25 666 000 / 38 666 000 / 47 666 000 PV, 6,6 % de
-    /// DR, immunisé à tout ; contact 380 / 500 / 620, projectiles 120 / 240 / 360, Darklight Burst 320 / 532 / 643,
-    /// Archonic Deathray 600 / 700 / 1000, Phantom Rift 666 / 742 / 850, Black Hole 213 / 582 / 698 ; Abyssal Light
-    /// (50 %, 1,1 s) sur les projectiles ; mur cosmique à 240 blocs : en sortir donne Total Annihilation, et 20 s dehors
-    /// font venir l'œil qui tue (« YOU CANNOT ESCAPE »). Phase 1 : vol avec des salves de blacklight bolts (parfois à tête
-    /// chercheuse) ; trois téléportations puis formes géométriques qui se brisent ; trou blanc qui tourne autour du joueur
-    /// puis percute un trou noir (explosion de pulsar) ; 4 murs de lumière ; trou noir lent qui lance des Slithering Bolts.
-    /// Phase 2 (70 %) : vol rapide avec planète qui éclate et Distorted Spheres ; grand trou blanc dont les bolts tournent
-    /// autour du joueur puis convergent ; 4 éclats de lumière devant et derrière le joueur, 6 fois ; cube qui éclate et
-    /// dont les morceaux tournent puis s'écrasent ; lame du jugement (3 entailles de 3 blocs qui restent 2 s, bolts, puis
-    /// 3 éclats). Phase 3 (40 %, message) : sphères qui éclatent en 6 spirales ; téléportations et pluie de projectiles
-    /// puis trou blanc qui explose en 3 s ; Archonic Deathray de 5 s qui suit le joueur ; 5 Slithering Bolts au lieu de 3 ;
-    /// attaques de la phase 2 plus rapides. 10 % : Archonic Deathray plus rapide avec bolts et sphères. Vaincu : il
-    /// clignote 4 s puis explose, aurore arc-en-ciel. Ciel qui change à chaque phase. Répliques de la page.
-    /// [choix] Voir docs/decisions.md, « Yald'xoroath » (chiffres des attaques, parade, ciel, butin sans page).
+    /// Wiki: The Unimaginable Deity_ Yald_xoroath.txt — 16,000,000 / 25,666,000 / 38,666,000 / 47,666,000 HP, 6.6%
+    /// DR, immune to everything; contact 380 / 500 / 620, projectiles 120 / 240 / 360, Darklight Burst 320 / 532 / 643,
+    /// Archonic Deathray 600 / 700 / 1000, Phantom Rift 666 / 742 / 850, Black Hole 213 / 582 / 698; Abyssal Light
+    /// (50%, 1.1 s) on projectiles; cosmic wall at 240 blocks: leaving it gives Total Annihilation, and 20 s outside
+    /// bring the eye that kills ("YOU CANNOT ESCAPE"). Phase 1: flight with volleys of blacklight bolts (sometimes
+    /// homing); three teleports then geometric shapes that shatter; white hole that circles the player
+    /// then crashes into a black hole (pulsar explosion); 4 walls of light; slow black hole that throws Slithering Bolts.
+    /// Phase 2 (70%): fast flight with a planet that bursts and Distorted Spheres; large white hole whose bolts circle
+    /// the player then converge; 4 light bursts in front of and behind the player, 6 times; cube that bursts and
+    /// whose pieces spin then crash; blade of judgment (3 slashes 3 blocks wide that stay 2 s, bolts, then
+    /// 3 bursts). Phase 3 (40%, message): spheres that burst into 6 spirals; teleports and a rain of projectiles
+    /// then a white hole that explodes in 3 s; 5 s Archonic Deathray that follows the player; 5 Slithering Bolts instead of 3;
+    /// faster phase 2 attacks. 10%: faster Archonic Deathray with bolts and spheres. Defeated: it
+    /// flashes 4 s then explodes, rainbow aurora. Sky that changes with each phase. Lines from the page.
+    /// [choix] See docs/decisions.md, "Yald'xoroath" (attack numbers, parry, sky, loot without a page).
     /// </summary>
     [AutoloadBossHead]
     public class Yaldxoroath : ModNPC
@@ -177,7 +177,7 @@ namespace CalamityFandom.Content.NPCs.Yaldxoroath
             }
         }
 
-        /// <summary>Répliques aux seuils de la page (98, 92, 85, 81, 77 %) et message de la phase 3.</summary>
+        /// <summary>Lines at the page's thresholds (98, 92, 85, 81, 77%) and phase 3 message.</summary>
         private void Quotes()
         {
             float r = NPC.life / (float)NPC.lifeMax;
@@ -188,7 +188,7 @@ namespace CalamityFandom.Content.NPCs.Yaldxoroath
                     quotes |= 1 << i;
                     Say(list[i].key, i == 5 ? new Color(120, 170, 255) : null);
                     if (i == 4 && Attack == A.Fly)
-                        after = A.BlackHole; // « before summoning a black hole »
+                        after = A.BlackHole; // "before summoning a black hole"
                 }
         }
 
@@ -202,7 +202,7 @@ namespace CalamityFandom.Content.NPCs.Yaldxoroath
             NPC.netUpdate = true;
         }
 
-        /// <summary>Vol de transition (salves de bolts) puis l'attaque suivante, au hasard dans la phase sans répétition.</summary>
+        /// <summary>Transition flight (volleys of bolts) then the next attack, at random within the phase without repetition.</summary>
         private void Done()
         {
             if (!Server)
@@ -272,7 +272,7 @@ namespace CalamityFandom.Content.NPCs.Yaldxoroath
 
         // Phase 1 ------------------------------------------------------------
 
-        // Trois téléportations autour du joueur, il disparaît, puis une forme (carré, triangle ou cercle) qui se brise
+        // Three teleports around the player, it disappears, then a shape (square, triangle or circle) that shatters
         private void Shapes(Player p)
         {
             if (Step < 3)
@@ -311,7 +311,7 @@ namespace CalamityFandom.Content.NPCs.Yaldxoroath
                 Done();
         }
 
-        /// <summary>Points d'une forme centrée : 0 carré, 1 triangle, 2 cercle.</summary>
+        /// <summary>Points of a centered shape: 0 square, 1 triangle, 2 circle.</summary>
         public static IEnumerable<Vector2> ShapePoints(int shape, float size, int count)
         {
             if (shape == 2)
@@ -332,7 +332,7 @@ namespace CalamityFandom.Content.NPCs.Yaldxoroath
             }
         }
 
-        // Immobile : un trou blanc tourne autour du joueur puis percute un trou noir -> explosion de pulsar
+        // Motionless: a white hole circles the player then crashes into a black hole -> pulsar explosion
         private void Pulsar(Player p)
         {
             NPC.velocity *= 0.9f;
@@ -347,7 +347,7 @@ namespace CalamityFandom.Content.NPCs.Yaldxoroath
                 Done();
         }
 
-        // Quatre murs de lumière
+        // Four walls of light
         private void Walls(Player p)
         {
             Hover(p, 10f);
@@ -364,7 +364,7 @@ namespace CalamityFandom.Content.NPCs.Yaldxoroath
                 Done();
         }
 
-        // Trou noir lent qui lance des Slithering Bolts en ligne droite ; il le suit
+        // Slow black hole that throws Slithering Bolts in a straight line; it follows it
         private void BlackHoleAttack(Player p)
         {
             if (Timer == 1 && Server)
@@ -383,7 +383,7 @@ namespace CalamityFandom.Content.NPCs.Yaldxoroath
 
         // Phase 2 ------------------------------------------------------------
 
-        // Vol très rapide ; planète qui éclate en blacklight blasts ; Distorted Spheres qui explosent
+        // Very fast flight; planet that bursts into blacklight blasts; Distorted Spheres that explode
         private void Planet(Player p)
         {
             Hover(p, 30f, 560f);
@@ -395,7 +395,7 @@ namespace CalamityFandom.Content.NPCs.Yaldxoroath
                 Done();
         }
 
-        // Grand trou blanc : des bolts tournent autour du joueur puis convergent en un éclair ; un trou noir de temps en temps
+        // Large white hole: bolts circle the player then converge into a flash; a black hole from time to time
         private void WhiteHoleAttack(Player p)
         {
             NPC.velocity *= 0.92f;
@@ -412,7 +412,7 @@ namespace CalamityFandom.Content.NPCs.Yaldxoroath
                 Done();
         }
 
-        // 4 éclats de lumière depuis la direction où va le joueur et l'opposée, 6 fois
+        // 4 light bursts from the direction the player is heading and the opposite one, 6 times
         private void Bursts(Player p)
         {
             Hover(p, 12f);
@@ -432,7 +432,7 @@ namespace CalamityFandom.Content.NPCs.Yaldxoroath
                 Done();
         }
 
-        // Il disparaît ; cube qui se fend et explose, ses morceaux tournent autour du joueur puis s'écrasent en éclats
+        // It disappears; cube that cracks and explodes, its pieces circle the player then crash into bursts
         private void CubeAttack(Player p)
         {
             NPC.Opacity = Timer < 160 ? Math.Max(0f, NPC.Opacity - 0.06f) : Math.Min(1f, NPC.Opacity + 0.06f);
@@ -445,7 +445,7 @@ namespace CalamityFandom.Content.NPCs.Yaldxoroath
                 Done();
         }
 
-        // Lame du jugement : 3 entailles (Phantom Rift) qui restent 2 s et lancent des bolts, puis 3 éclats de lumière
+        // Blade of judgment: 3 slashes (Phantom Rift) that stay 2 s and throw bolts, then 3 light bursts
         private void Blade(Player p)
         {
             Hover(p, 8f, 420f);
@@ -472,7 +472,7 @@ namespace CalamityFandom.Content.NPCs.Yaldxoroath
 
         // Phase 3 ------------------------------------------------------------
 
-        // Distorted Spheres fixes qui éclatent en 6 spirales de lumière
+        // Fixed Distorted Spheres that burst into 6 spirals of light
         private void Spirals(Player p)
         {
             Hover(p, 10f);
@@ -482,7 +482,7 @@ namespace CalamityFandom.Content.NPCs.Yaldxoroath
                 Done();
         }
 
-        // Téléportations au hasard avec une pluie de projectiles qui se rejoignent, puis un trou blanc qui explose en 3 s
+        // Random teleports with a rain of converging projectiles, then a white hole that explodes in 3 s
         private void BulletHell(Player p)
         {
             if (Timer % 40 == 1 && Timer < 200 && Server)
@@ -498,8 +498,8 @@ namespace CalamityFandom.Content.NPCs.Yaldxoroath
                 Done();
         }
 
-        // Archonic Deathray de 5 s qui suit le joueur ; il se téléporte dans la direction où va le joueur.
-        // Finale (10 %) : plus rapide, avec bolts et sphères, en boucle.
+        // 5 s Archonic Deathray that follows the player; it teleports in the direction the player is heading.
+        // Finale (10%): faster, with bolts and spheres, in a loop.
         private void DeathrayAttack(Player p, bool final)
         {
             NPC.velocity *= 0.85f;
@@ -543,7 +543,7 @@ namespace CalamityFandom.Content.NPCs.Yaldxoroath
             return false;
         }
 
-        // Clignote 4 s puis explose dans une lumière de toutes les couleurs
+        // Flashes 4 s then explodes in a light of every color
         private void Dying()
         {
             NPC.velocity *= 0.9f;
@@ -600,7 +600,7 @@ namespace CalamityFandom.Content.NPCs.Yaldxoroath
 
     // ---------------------------------------------------------------------- Projectiles
 
-    /// <summary>Base : Abyssal Light (50 %, 1,1 s) sur le joueur touché.</summary>
+    /// <summary>Base: Abyssal Light (50%, 1.1 s) on the player hit.</summary>
     public abstract class YaldProjectile : ModProjectile
     {
         public override void OnHitPlayer(Player target, Player.HurtInfo info)
@@ -623,9 +623,9 @@ namespace CalamityFandom.Content.NPCs.Yaldxoroath
     }
 
     /// <summary>
-    /// Blacklight bolt : ai[0] = mode (0 droit, 1 tête chercheuse un moment, 2 droit qui tourne de ai[2] par image,
-    /// 3 immobile ai[2] images puis part vers l'extérieur de sa forme, 4 tourne autour du joueur ai[2] puis converge) ;
-    /// ai[1] = 0 blanc, 1 noir.
+    /// Blacklight bolt: ai[0] = mode (0 straight, 1 homing for a while, 2 straight turning by ai[2] per frame,
+    /// 3 motionless ai[2] frames then leaves outward from its shape, 4 circles the player ai[2] then converges);
+    /// ai[1] = 0 white, 1 black.
     /// </summary>
     public class BlacklightBolt : YaldProjectile
     {
@@ -699,7 +699,7 @@ namespace CalamityFandom.Content.NPCs.Yaldxoroath
         }
     }
 
-    /// <summary>Base des grands orbes (trous, planète, sphères, cube) : texture de sphère teintée, collision ronde.</summary>
+    /// <summary>Base of the large orbs (holes, planet, spheres, cube): tinted sphere texture, round collision.</summary>
     public abstract class YaldOrb : YaldProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.PhantasmalSphere;
@@ -728,7 +728,7 @@ namespace CalamityFandom.Content.NPCs.Yaldxoroath
         }
     }
 
-    /// <summary>Trou noir : ai[0] = Slithering Bolts par salve (0 : aucun), ai[1] = durée, ai[2] = 1 : explose s'il touche le trou blanc.</summary>
+    /// <summary>Black hole: ai[0] = Slithering Bolts per volley (0: none), ai[1] = duration, ai[2] = 1: explodes if it touches the white hole.</summary>
     public class YaldBlackHole : YaldOrb
     {
         protected override Color Tint => new(10, 10, 15, 255);
@@ -758,7 +758,7 @@ namespace CalamityFandom.Content.NPCs.Yaldxoroath
             }
             if (Projectile.ai[2] == 1f)
             {
-                // Poussé vers le trou blanc (attaque du grand trou blanc) ; collision = explosion massive
+                // Pushed toward the white hole (large white hole attack); collision = massive explosion
                 foreach (Projectile o in Main.ActiveProjectiles)
                     if (o.ModProjectile is YaldWhiteHole)
                     {
@@ -782,8 +782,8 @@ namespace CalamityFandom.Content.NPCs.Yaldxoroath
     }
 
     /// <summary>
-    /// Trou blanc : ai[2] = 0 tourne autour du joueur ai[0] puis fonce sur le trou noir ai[1] (explosion de pulsar) ;
-    /// 1 grand trou fixe (phase 2) qui disparaît au bout de 3,5 s ; 2 trou qui explose au bout de 3 s (phase 3).
+    /// White hole: ai[2] = 0 circles player ai[0] then rushes at black hole ai[1] (pulsar explosion);
+    /// 1 large fixed hole (phase 2) that disappears after 3.5 s; 2 hole that explodes after 3 s (phase 3).
     /// </summary>
     public class YaldWhiteHole : YaldOrb
     {
@@ -838,7 +838,7 @@ namespace CalamityFandom.Content.NPCs.Yaldxoroath
         }
     }
 
-    /// <summary>Explosion (pulsar, éclair) : anneau qui grandit jusqu'à ai[0] pixels en 20 images, télégraphiée 30 images.</summary>
+    /// <summary>Explosion (pulsar, flash): ring that grows up to ai[0] pixels in 20 frames, telegraphed 30 frames.</summary>
     public class PulsarExplosion : YaldProjectile
     {
         private const int Telegraph = 30;
@@ -877,7 +877,7 @@ namespace CalamityFandom.Content.NPCs.Yaldxoroath
         }
     }
 
-    /// <summary>Slithering Bolt : trait sombre qui file droit en ondulant.</summary>
+    /// <summary>Slithering Bolt: dark streak that goes straight while undulating.</summary>
     public class SlitheringBolt : YaldProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.ShadowBeamHostile;
@@ -905,8 +905,8 @@ namespace CalamityFandom.Content.NPCs.Yaldxoroath
     }
 
     /// <summary>
-    /// Ligne de lumière (murs, éclats de fin) : ai[0] = longueur, ai[1] = télégraphe, ai[2] = durée du coup. Centrée sur
-    /// sa position, orientée selon sa vitesse (qui ne la fait pas bouger).
+    /// Line of light (walls, final bursts): ai[0] = length, ai[1] = telegraph, ai[2] = hit duration. Centered on
+    /// its position, oriented by its velocity (which does not move it).
     /// </summary>
     public class LightLine : YaldProjectile
     {
@@ -955,7 +955,7 @@ namespace CalamityFandom.Content.NPCs.Yaldxoroath
         }
     }
 
-    /// <summary>Phantom Rift : entaille de la lame du jugement, 3 blocs de large au centre, qui lance des bolts tant qu'elle reste.</summary>
+    /// <summary>Phantom Rift: slash of the blade of judgment, 3 blocks wide at the center, which throws bolts as long as it stays.</summary>
     public class RealityRift : LightLine
     {
         protected override float Width => 48f;
@@ -984,7 +984,7 @@ namespace CalamityFandom.Content.NPCs.Yaldxoroath
         }
     }
 
-    /// <summary>Éclat de lumière : file droit et explose après avoir croisé l'autre (ai[0] = images avant d'exploser).</summary>
+    /// <summary>Light burst: goes straight and explodes after crossing the other one (ai[0] = frames before exploding).</summary>
     public class LightBurst : YaldOrb
     {
         protected override Color Tint => new(255, 255, 255, 0);
@@ -1009,7 +1009,7 @@ namespace CalamityFandom.Content.NPCs.Yaldxoroath
         }
     }
 
-    /// <summary>Planète sombre à anneau : avance lentement et éclate en ai[0] blacklight blasts au bout de ai[1] images.</summary>
+    /// <summary>Dark ringed planet: moves slowly and bursts into ai[0] blacklight blasts after ai[1] frames.</summary>
     public class DarkPlanet : YaldOrb
     {
         protected override Color Tint => new(60, 60, 70, 255);
@@ -1043,7 +1043,7 @@ namespace CalamityFandom.Content.NPCs.Yaldxoroath
         }
     }
 
-    /// <summary>Distorted Sphere : éclate en ai[0] bolts au bout de ai[1] images (ai[2] : rotation des bolts, pour les spirales).</summary>
+    /// <summary>Distorted Sphere: bursts into ai[0] bolts after ai[1] frames (ai[2]: rotation of the bolts, for the spirals).</summary>
     public class DistortedSphere : YaldOrb
     {
         protected override Color Tint => new(230, 230, 255, 0);
@@ -1071,7 +1071,7 @@ namespace CalamityFandom.Content.NPCs.Yaldxoroath
         }
     }
 
-    /// <summary>Cube lumineux : se fend (ai[1] images), explose en bolts et laisse 4 morceaux qui tournent autour du joueur ai[0].</summary>
+    /// <summary>Glowing cube: cracks (ai[1] frames), explodes into bolts and leaves 4 pieces that circle player ai[0].</summary>
     public class LightCube : YaldProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.PhantasmalSphere;
@@ -1115,7 +1115,7 @@ namespace CalamityFandom.Content.NPCs.Yaldxoroath
         }
     }
 
-    /// <summary>Morceau du cube : tourne autour du joueur ai[0] (angle ai[1]) 1,5 s, puis s'écrase au centre en éclat de lumière.</summary>
+    /// <summary>Cube piece: circles player ai[0] (angle ai[1]) 1.5 s, then crashes at the center into a light burst.</summary>
     public class CubeShard : YaldOrb
     {
         protected override Color Tint => new(255, 255, 255, 0);
@@ -1152,7 +1152,7 @@ namespace CalamityFandom.Content.NPCs.Yaldxoroath
         }
     }
 
-    /// <summary>Archonic Deathray : rayon depuis le boss (ai[0]) qui suit le joueur (vitesse de rotation ai[1]) pendant 5 s.</summary>
+    /// <summary>Archonic Deathray: ray from the boss (ai[0]) that follows the player (rotation speed ai[1]) for 5 s.</summary>
     public class ArchonicDeathray : YaldProjectile
     {
         public const int Duration = 300;
@@ -1215,7 +1215,7 @@ namespace CalamityFandom.Content.NPCs.Yaldxoroath
 
     // ---------------------------------------------------------------------- Debuffs
 
-    /// <summary>Total Annihilation : hors du mur cosmique. [choix] 1 000 PV/s, mort annoncée « YOU CANNOT ESCAPE ».</summary>
+    /// <summary>Total Annihilation: outside the cosmic wall. [choix] 1,000 HP/s, death announced "YOU CANNOT ESCAPE".</summary>
     public class TotalAnnihilation : ModBuff
     {
         public override string Texture => "Terraria/Images/Buff_" + BuffID.Obstructed;
@@ -1230,7 +1230,7 @@ namespace CalamityFandom.Content.NPCs.Yaldxoroath
         public override void Update(Player player, ref int buffIndex) => player.GetModPlayer<YaldPlayer>().Annihilated = true;
     }
 
-    /// <summary>Abyssal Light : « smited by dark light ». [choix] 60 PV/s pendant 1,1 s.</summary>
+    /// <summary>Abyssal Light: "smited by dark light". [choix] 60 HP/s for 1.1 s.</summary>
     public class AbyssalLight : ModBuff
     {
         public override string Texture => "Terraria/Images/Buff_" + BuffID.Darkness;
@@ -1244,7 +1244,7 @@ namespace CalamityFandom.Content.NPCs.Yaldxoroath
         public override void Update(Player player, ref int buffIndex) => player.GetModPlayer<YaldPlayer>().Smited = true;
     }
 
-    /// <summary>Mur cosmique (côté joueur), dégâts des debuffs, message de mort.</summary>
+    /// <summary>Cosmic wall (player side), debuff damage, death message.</summary>
     public class YaldPlayer : ModPlayer
     {
         public bool Annihilated, Smited;
@@ -1276,7 +1276,7 @@ namespace CalamityFandom.Content.NPCs.Yaldxoroath
                 outside = 0;
                 return;
             }
-            // Mur de poussière cosmique sombre, visible près du joueur
+            // Wall of dark cosmic dust, visible near the player
             float dist = Player.Distance(yald.Arena);
             if (!Main.dedServ && Player.whoAmI == Main.myPlayer && Math.Abs(dist - Yaldxoroath.WallRadius) < 1600f)
             {
@@ -1293,7 +1293,7 @@ namespace CalamityFandom.Content.NPCs.Yaldxoroath
             if (dist > Yaldxoroath.WallRadius)
             {
                 Player.AddBuff(ModContent.BuffType<TotalAnnihilation>(), 2);
-                // 20 s dehors : le ciel se fend, l'œil regarde, explosion
+                // 20 s outside: the sky cracks, the eye watches, explosion
                 if (++outside >= 20 * 60)
                 {
                     SoundEngine.PlaySound(SoundID.Roar with { Pitch = -1f, Volume = 1f }, Player.Center);
@@ -1323,7 +1323,7 @@ namespace CalamityFandom.Content.NPCs.Yaldxoroath
 
     // ---------------------------------------------------------------------- Monde
 
-    /// <summary>Victoire, ciel de chaque phase, aurore après la victoire.</summary>
+    /// <summary>Victory, sky of each phase, aurora after the victory.</summary>
     public class YaldSystem : ModSystem
     {
         public static bool Downed;
@@ -1364,7 +1364,7 @@ namespace CalamityFandom.Content.NPCs.Yaldxoroath
                 Aurora--;
             if (Main.dedServ || !Yaldxoroath.Any(out NPC boss) || boss.ModNPC is not Yaldxoroath yald || yald.Phase < 3)
                 return;
-            // Phase 3 : orage
+            // Phase 3: storm
             if (++thunder >= 300 && Main.rand.NextBool(60))
             {
                 thunder = 0;
@@ -1400,10 +1400,10 @@ namespace CalamityFandom.Content.NPCs.Yaldxoroath
     // ---------------------------------------------------------------------- Invocation
 
     /// <summary>
-    /// Wiki: Nameless Fish of Light.txt — « Right click to bring forth The End » : pêché dans le Hallow souterrain en
-    /// Hardmode, invoque Yald'xoroath. Rareté 16, 1 or à la revente, non empilable.
-    /// [choix] 1 chance sur 150 par prise dans le Hallow souterrain en Hardmode ; l'appel ne marche qu'après Xeroc (page du
-    /// boss ; « Dragon God Zeratros » n'existe pas) et n'est pas consommé sinon.
+    /// Wiki: Nameless Fish of Light.txt — "Right click to bring forth The End": fished in the underground Hallow in
+    /// Hardmode, summons Yald'xoroath. Rarity 16, sells for 1 gold, not stackable.
+    /// [choix] 1 chance in 150 per catch in the underground Hallow in Hardmode; the call only works after Xeroc (boss
+    /// page; "Dragon God Zeratros" does not exist) and is not consumed otherwise.
     /// </summary>
     public class NamelessFishofLight : ModItem
     {

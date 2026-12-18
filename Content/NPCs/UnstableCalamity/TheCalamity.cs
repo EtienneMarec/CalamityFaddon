@@ -15,19 +15,19 @@ using OgsculeItem = CalamityFandom.Content.Items.Weapons.Typeless.Ogscule;
 namespace CalamityFandom.Content.NPCs.UnstableCalamity
 {
     /// <summary>
-    /// Wiki: The Calamity.txt — premier « challenge » (avant le Hardmode), appelé n'importe où par un clic droit sur
-    /// l'Awakening : 22 PV, insensible à tout, immobile ; vaincu quand les joueurs ont survécu 1:30. Contact sans dégâts,
-    /// lasers mortels (à travers les frames d'invincibilité, la prévention de mort et le mode dieu). Phase 1 : 2 Dark Veins
-    /// à des endroits au hasard tirent un éventail de Death Lasers. Phase 2 : des Calamity Lasers annoncés (plus rapides)
-    /// remplacent les Dark Veins, l'œil tire des Death Lasers sur le joueur le plus proche, des Darkscules flottent autour
-    /// du joueur et explosent en Calamity Lasers (tout de suite s'il s'approche). Répliques de la page ; butin : Calamitous
-    /// Certificate (posé ici, voir ModifyNPCLoot). Secret Encounter (Finality, Shimmer, Unknown Space) : TODO.
-    /// [choix] Phase 2 à 45 s (« Things are about to get Calamitous! ») ; rythme : Dark Veins toutes les 2,5 s (5 lasers sur
-    /// 60°), puis 2 Calamity Lasers annoncés toutes les 1,5 s (0,67 s d'alerte, 16 px/image), un Death Laser de l'œil toutes
-    /// les 50 images, 3 Darkscules toutes les 2 s à 15-28 blocs du joueur ; sprite à l'échelle 0,6 (1000 px de haut), l'œil
-    /// au centre ; musique Boss 3 de Terraria (Trivia : « Stained Smeared Calamity »).
-    /// Taming [choix, à valider] (absent de la page Taming) : « Is that... me? » devant un Ogscule : en tenir un à moins de
-    /// 50 blocs, 30 s cumulées, comme l'Unstable Calamity.
+    /// Wiki: The Calamity.txt — first "challenge" (before Hardmode), summoned anywhere by right-clicking
+    /// the Awakening: 22 HP, immune to everything, motionless; defeated when the players have survived 1:30. Contact without damage,
+    /// deadly lasers (through invincibility frames, death prevention and god mode). Phase 1: 2 Dark Veins
+    /// at random spots shoot a fan of Death Lasers. Phase 2: telegraphed Calamity Lasers (faster)
+    /// replace the Dark Veins, the eye shoots Death Lasers at the nearest player, Darkscules float around
+    /// the player and explode into Calamity Lasers (right away if they get close). Lines from the page; loot: Calamitous
+    /// Certificate (set here, see ModifyNPCLoot). Secret Encounter (Finality, Shimmer, Unknown Space): TODO.
+    /// [choix] Phase 2 at 45 s ("Things are about to get Calamitous!"); pace: Dark Veins every 2.5 s (5 lasers over
+    /// 60°), then 2 telegraphed Calamity Lasers every 1.5 s (0.67 s warning, 16 px/frame), a Death Laser from the eye every
+    /// 50 frames, 3 Darkscules every 2 s at 15-28 blocks from the player; sprite at 0.6 scale (1000 px tall), the eye
+    /// in the center; Terraria's Boss 3 music (Trivia: "Stained Smeared Calamity").
+    /// Taming [choix, to be validated] (missing from the Taming page): "Is that... me?" in front of an Ogscule: hold one within
+    /// 50 blocks, 30 cumulative s, like the Unstable Calamity.
     /// </summary>
     [AutoloadBossHead]
     public class TheCalamity : ModNPC
@@ -35,7 +35,7 @@ namespace CalamityFandom.Content.NPCs.UnstableCalamity
         public const string TamingKey = "The Calamity";
         public const int Phase2Start = 45 * 60, VictoryAt = 90 * 60;
         public const float DrawScale = 0.6f;
-        /// <summary>Position de l'œil dans le sprite (380 x 1000).</summary>
+        /// <summary>Position of the eye in the sprite (380 x 1000).</summary>
         private static readonly Vector2 Eye = new Vector2(160f, 355f);
 
         private int Timer
@@ -163,7 +163,7 @@ namespace CalamityFandom.Content.NPCs.UnstableCalamity
                         Main.rand.NextVector2Circular(1f, 1f), ModContent.ProjectileType<UnstableDarkscule>(), 0, 0f, Main.myPlayer, 1f);
         }
 
-        /// <summary>« Is that... me? » (une fois par combat) et Taming : un joueur tient un Ogscule à moins de 50 blocs.</summary>
+        /// <summary>"Is that... me?" (once per fight) and Taming: a player holds an Ogscule within 50 blocks.</summary>
         private void Ogscules()
         {
             bool holding = false;
@@ -189,7 +189,7 @@ namespace CalamityFandom.Content.NPCs.UnstableCalamity
 
         public override void BossLoot(ref int potionType) => potionType = ItemID.None;
 
-        // [technique] Le nom de l'infobox est du HTML (police « thecalamity ») : gen_loot.py ne la lit pas, butin posé ici
+        // [technique] The infobox name is HTML ("thecalamity" font): gen_loot.py does not read it, loot set here
         public override void ModifyNPCLoot(NPCLoot npcLoot)
             => npcLoot.Add(Terraria.GameContent.ItemDropRules.ItemDropRule.Common(ModContent.ItemType<Items.Misc.CalamitousCertificate>()));
 
@@ -202,7 +202,7 @@ namespace CalamityFandom.Content.NPCs.UnstableCalamity
         }
     }
 
-    /// <summary>Dark Vein de The Calamity : apparaît, vise le joueur le plus proche et tire 5 Death Lasers sur 60°.</summary>
+    /// <summary>Dark Vein of The Calamity: appears, aims at the nearest player and shoots 5 Death Lasers over 60°.</summary>
     public class DarkVein : UnstableSingularity
     {
         protected override int Count => 5;
@@ -216,7 +216,7 @@ namespace CalamityFandom.Content.NPCs.UnstableCalamity
         }
     }
 
-    /// <summary>Calamity Laser annoncé (phase 2 de The Calamity) : trait d'alerte 40 images, puis laser à 16 px/image (ai0 : angle).</summary>
+    /// <summary>Telegraphed Calamity Laser (phase 2 of The Calamity): warning line 40 frames, then laser at 16 px/frame (ai0: angle).</summary>
     public class CalamityLaserWarning : ModProjectile
     {
         public const int Warning = 40;
@@ -250,7 +250,7 @@ namespace CalamityFandom.Content.NPCs.UnstableCalamity
         }
     }
 
-    /// <summary>The Calamity vaincue au moins une fois (« All other challenges are able to be summoned » : en attente).</summary>
+    /// <summary>The Calamity defeated at least once ("All other challenges are able to be summoned": pending).</summary>
     public class TheCalamitySystem : ModSystem
     {
         public static bool Downed;

@@ -19,26 +19,26 @@ using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 namespace CalamityFandom.Content.NPCs.Ogswarm
 {
     /// <summary>
-    /// Wiki: Ogswarm.txt — événement : des Ogscules apparaissent en masse. Paliers : le 1er après une Blood Moon, le 2e
-    /// après la Pandemic Panic, le 3e après Providence. Chances : 1 sur 3 par jour pour la première invasion d'un palier,
-    /// puis 1 sur 30 par jour tant que le palier suivant n'est pas débloqué. Message de la page (« The Gogscules are in
-    /// full bloom! »). Ennemis : ceux de la page qui existent (Burrowers, Darkscule, Heavenly Ogsculite au 3e palier).
-    /// [choix] L'événement dure une journée (de l'aube au crépuscule), en surface : apparitions x5, maximum x3, seulement
-    /// les ennemis de l'Ogswarm ; Heavenly Ogsculite rare (poids 0,05, un seul à la fois). « after the Blood Moon has
-    /// happened at least once » : une Blood Moon vue dans ce monde depuis l'installation du mod. TODO : 2e palier (Pandemic
-    /// Panic absente : le 3e se débloque avec Providence seule), Ogbait (sans page), musiques (Trivia : morceaux de Jteoh).
+    /// Wiki: Ogswarm.txt — event: Ogscules spawn in large numbers. Tiers: the 1st after a Blood Moon, the 2nd
+    /// after the Pandemic Panic, the 3rd after Providence. Chances: 1 in 3 per day for a tier's first invasion,
+    /// then 1 in 30 per day as long as the next tier is not unlocked. Message from the page ("The Gogscules are in
+    /// full bloom!"). Enemies: those from the page that exist (Burrowers, Darkscule, Heavenly Ogsculite at the 3rd tier).
+    /// [choix] The event lasts one day (from dawn to dusk), on the surface: spawns x5, maximum x3, only
+    /// the Ogswarm enemies; Heavenly Ogsculite rare (weight 0.05, only one at a time). "after the Blood Moon has
+    /// happened at least once": a Blood Moon seen in this world since the mod was installed. TODO: 2nd tier (Pandemic
+    /// Panic missing: the 3rd unlocks with Providence alone), Ogbait (no page), music (Trivia: tracks by Jteoh).
     /// </summary>
     public class OgswarmEvent : ModSystem
     {
         public static bool Active;
-        /// <summary>Palier de l'invasion en cours.</summary>
+        /// <summary>Tier of the current invasion.</summary>
         public static int Tier;
-        /// <summary>Plus haut palier déjà envahi dans ce monde (0 : jamais).</summary>
+        /// <summary>Highest tier already invaded in this world (0: never).</summary>
         public static int TierDone;
         public static bool BloodMoonSeen;
         private static bool wasDay = true;
 
-        /// <summary>Palier débloqué par la progression (0 : aucun).</summary>
+        /// <summary>Tier unlocked by progression (0: none).</summary>
         public static int Unlocked => DownedBossSystem.downedProvidence ? 3 : BloodMoonSeen ? 1 : 0;
 
         public static void Start(int tier)
@@ -131,7 +131,7 @@ namespace CalamityFandom.Content.NPCs.Ogswarm
         }
     }
 
-    /// <summary>Pendant l'Ogswarm, en surface : seulement ses ennemis, en masse.</summary>
+    /// <summary>During the Ogswarm, on the surface: only its enemies, in large numbers.</summary>
     public class OgswarmSpawns : GlobalNPC
     {
         private static bool InSwarm(Player p) => OgswarmEvent.Active && p.ZoneOverworldHeight;
@@ -151,7 +151,7 @@ namespace CalamityFandom.Content.NPCs.Ogswarm
                 return;
             pool.Clear();
             pool[ModContent.NPCType<OgsculianBurrower>()] = 1f;
-            // Nightmare Burrower : monde Corruption ; Bloody Burrower : monde Crimson (pages)
+            // Nightmare Burrower: Corruption world; Bloody Burrower: Crimson world (pages)
             pool[WorldGen.crimson ? ModContent.NPCType<BloodyBurrower>() : ModContent.NPCType<NightmareBurrower>()] = 1f;
             pool[ModContent.NPCType<Darkscule>()] = 1f;
             if (OgswarmEvent.Tier >= 3)
@@ -162,10 +162,10 @@ namespace CalamityFandom.Content.NPCs.Ogswarm
     }
 
     /// <summary>
-    /// Wiki: Darkscule.txt — ennemi de l'Ogswarm (avant le Hardmode) : flotte vers le joueur comme une Meteor Head ; trop
-    /// près, il explose en Calamity Lasers (le tuer de loin l'en empêche). 50 / 80 PV, 0 défense, 30 / 60 dégâts (Dark),
-    /// Darkness 10 s (25 %), 1 cuivre. La Calamity en lâche aussi en phase 2 (projectiles de l'Unstable Calamity).
-    /// [choix] « trop près » : 4 blocs ; 8 lasers de 30 / 60 dégâts à 8 px/image.
+    /// Wiki: Darkscule.txt — Ogswarm enemy (before Hardmode): floats toward the player like a Meteor Head; too
+    /// close, it explodes into Calamity Lasers (killing it from afar prevents this). 50 / 80 HP, 0 defense, 30 / 60 damage (Dark),
+    /// Darkness 10 s (25%), 1 copper. The Calamity also drops them in phase 2 (Unstable Calamity projectiles).
+    /// [choix] "too close": 4 blocks; 8 lasers of 30 / 60 damage at 8 px/frame.
     /// </summary>
     public class Darkscule : ModNPC
     {
@@ -231,7 +231,7 @@ namespace CalamityFandom.Content.NPCs.Ogswarm
         }
     }
 
-    /// <summary>Calamity Laser d'un Darkscule qui explose (dégâts normaux, contrairement à ceux de l'Unstable Calamity).</summary>
+    /// <summary>Calamity Laser from an exploding Darkscule (normal damage, unlike those of the Unstable Calamity).</summary>
     public class DarksculeLaser : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.DeathLaser;

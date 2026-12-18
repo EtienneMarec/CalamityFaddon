@@ -23,22 +23,22 @@ using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 namespace CalamityFandom.Content.NPCs.Pyrogen
 {
     /// <summary>
-    /// Wiki: Pyrogen.txt — boss de fin de Hardmode, jumeau de feu de Cryogen, dans l'Underworld ou le Brimstone Crag. Apparaît
-    /// quand une Cryo Key est jetée dans la lave (<see cref="PyrogenCryoKey"/>). Bouclier d'obsidienne qui détruit les projectiles
-    /// (pas les coups de mêlée) ; quatre phases qui tournent avec le temps, plus vite quand il perd sa vie ; Hellstorm une fois
-    /// sous 44 % (55 % en Revengeance). Furieux hors de l'Underworld. Butin par WikiLoot (infobox).
-    /// Taming : « Lead Pyrogen into the Surface Snow biome » (TamingMethods).
+    /// Wiki: Pyrogen.txt — late Hardmode boss, fire twin of Cryogen, in the Underworld or the Brimstone Crag. Appears
+    /// when a Cryo Key is thrown into lava (<see cref="PyrogenCryoKey"/>). Obsidian shield that destroys projectiles
+    /// (not melee hits); four phases that rotate over time, faster as it loses life; Hellstorm once
+    /// below 44% (55% in Revengeance). Enraged outside the Underworld. Loot through WikiLoot (infobox).
+    /// Taming: "Lead Pyrogen into the Surface Snow biome" (TamingMethods).
     /// </summary>
     [AutoloadBossHead]
     public class Pyrogen : ModNPC
     {
-        // ai[0] : phase (1 à 4, 5 = Hellstorm) ; ai[1] : minuteur ; ai[2] : sous-état ; ai[3] : compteur
+        // ai[0]: phase (1 to 4, 5 = Hellstorm); ai[1]: timer; ai[2]: sub-state; ai[3]: counter
         private ref float Phase => ref NPC.ai[0];
         private ref float Timer => ref NPC.ai[1];
         private ref float SubState => ref NPC.ai[2];
         private ref float Counter => ref NPC.ai[3];
 
-        /// <summary>Images restantes sans bouclier (le boss est séparé de son bouclier).</summary>
+        /// <summary>Remaining frames without shield (the boss is separated from its shield).</summary>
         private int shieldOff;
         private bool hellstormDone;
         private float orbitAngle;
@@ -120,7 +120,7 @@ namespace CalamityFandom.Content.NPCs.Pyrogen
             teleportTimer = reader.ReadInt32();
         }
 
-        /// <summary>Vitesse des attaques : plus vite quand la vie baisse, en Revengeance, et beaucoup plus hors de l'Underworld.</summary>
+        /// <summary>Attack speed: faster as life drops, in Revengeance, and much more outside the Underworld.</summary>
         private float Speed
         {
             get
@@ -150,7 +150,7 @@ namespace CalamityFandom.Content.NPCs.Pyrogen
             NPC.TargetClosest(false);
             if (!Target.active || Target.dead || NPC.Distance(Target.Center) > 6000f)
             {
-                // Plus de cible : s'enfonce dans la lave et disparaît
+                // No more target: sinks into the lava and disappears
                 NPC.velocity.Y += 0.3f;
                 NPC.velocity.X *= 0.95f;
                 if (NPC.timeLeft > 120)
@@ -164,7 +164,7 @@ namespace CalamityFandom.Content.NPCs.Pyrogen
             if (Shielded)
                 DestroyProjectiles(ShieldRadius);
 
-            // Hellstorm, une seule fois
+            // Hellstorm, only once
             if (!hellstormDone && Phase != 5f && NPC.life < NPC.lifeMax * HellstormThreshold)
             {
                 StartHellstorm();
@@ -191,7 +191,7 @@ namespace CalamityFandom.Content.NPCs.Pyrogen
                     Hellstorm(speed);
                     return;
             }
-            // Death Mode : se téléporte quelle que soit la phase (la phase 4 le fait déjà)
+            // Death Mode: teleports whatever the phase (phase 4 already does)
             if (CalamityWorld.death && Phase != 4f)
                 Teleports();
         }
@@ -220,7 +220,7 @@ namespace CalamityFandom.Content.NPCs.Pyrogen
         private static int ShardDamage => Dv.ProjDamage(42, 54, 78, 112);
         private static int MagmaDamage => Dv.ProjDamage(46, 80, 96, 108);
 
-        /// <summary>Phase 1 : tourne autour du joueur, rafale serrée de 13 éclats toutes les 4 s ; après 4 tours, ruée vers le bord de l'écran puis ruée prédictive (bouclier séparé 4 s).</summary>
+        /// <summary>Phase 1: circles the player, tight burst of 13 shards every 4 s; after 4 laps, dash to the screen edge then predictive dash (shield separated 4 s).</summary>
         private void PhaseOne(float speed)
         {
             if (SubState == 0f)
@@ -246,7 +246,7 @@ namespace CalamityFandom.Content.NPCs.Pyrogen
             }
             if (SubState == 1f)
             {
-                // Vers le bord de l'écran, à l'opposé du joueur
+                // Toward the screen edge, opposite the player
                 float side = NPC.Center.X < Target.Center.X ? -1f : 1f;
                 Fly(Target.Center + new Vector2(side * 900f, -100f), 26f, 6f);
                 if (NPC.Distance(Target.Center) > 850f || Timer > 120f)
@@ -267,8 +267,8 @@ namespace CalamityFandom.Content.NPCs.Pyrogen
         }
 
         /// <summary>
-        /// Phase 2 : au-dessus du joueur, 2 salves d'éclats lancés vers le haut qui retombent, se plantent puis explosent ;
-        /// sous le joueur, ruées rapides ; arrêt : bouclier qui glisse, anneaux de Magma Blasts.
+        /// Phase 2: above the player, 2 volleys of shards thrown upward that fall back, stick in then explode;
+        /// below the player, fast dashes; stop: shield that slides, rings of Magma Blasts.
         /// </summary>
         private void PhaseTwo(float speed)
         {
@@ -290,7 +290,7 @@ namespace CalamityFandom.Content.NPCs.Pyrogen
                     }
                     break;
                 case 1:
-                    // Se place sous le joueur
+                    // Gets below the player
                     Fly(Target.Center + new Vector2(0f, 360f), 22f, 6f);
                     if (Timer > 40f)
                     {
@@ -300,7 +300,7 @@ namespace CalamityFandom.Content.NPCs.Pyrogen
                     }
                     break;
                 case 2:
-                    // Ruées : 3 (4 en Revengeance)
+                    // Dashes: 3 (4 in Revengeance)
                     if (Timer == 1f)
                     {
                         NPC.velocity = NPC.SafeDirectionTo(Target.Center + Target.velocity * 10f) * 22f * Math.Min(speed, 1.5f);
@@ -335,7 +335,7 @@ namespace CalamityFandom.Content.NPCs.Pyrogen
             }
         }
 
-        /// <summary>Phase 3 : poursuit lentement à distance ; les morceaux du bouclier montent sous le joueur, avec des trous réguliers.</summary>
+        /// <summary>Phase 3: chases slowly at a distance; the shield pieces rise below the player, with regular gaps.</summary>
         private void PhaseThree(float speed)
         {
             float distance = NPC.Distance(Target.Center);
@@ -357,7 +357,7 @@ namespace CalamityFandom.Content.NPCs.Pyrogen
                 NextPhase();
         }
 
-        /// <summary>Phase 4 : poursuit vite ; bouclier écarté (les morceaux blessent, on tire entre eux) ; Magma Blasts deux fois plus souvent ; téléportations.</summary>
+        /// <summary>Phase 4: chases fast; shield spread out (the pieces hurt, shoot between them); Magma Blasts twice as often; teleports.</summary>
         private void PhaseFour(float speed)
         {
             Fly(Target.Center, 11f * speed, 18f);
@@ -371,7 +371,7 @@ namespace CalamityFandom.Content.NPCs.Pyrogen
                 NextPhase();
         }
 
-        /// <summary>Toutes les 5 s, téléportation près du joueur, devant sa trajectoire, annoncée 2 s avant par de la poussière orange (qui suit le joueur).</summary>
+        /// <summary>Every 5 s, teleport near the player, ahead of their path, telegraphed 2 s before by orange dust (which follows the player).</summary>
         private void Teleports()
         {
             teleportTimer++;
@@ -399,14 +399,14 @@ namespace CalamityFandom.Content.NPCs.Pyrogen
             Phase = 5f;
             Timer = SubState = Counter = 0f;
             SoundEngine.PlaySound(SoundID.Item14, NPC.Center);
-            // Le bouclier explose
+            // The shield explodes
             for (int i = 0; i < 16; i++)
                 Shoot(NPC.Center, (MathHelper.TwoPi * i / 16f).ToRotationVector2() * 10f, ModContent.ProjectileType<PyrogenShard>(), ShardDamage);
             PyrogenSay("Hellstorm", new Color(255, 120, 40));
             NPC.netUpdate = true;
         }
 
-        /// <summary>Phase 5 : Hellstorm (8 s) — tourne sur lui-même, attire le joueur et des anneaux d'éclats ; dégâts reçus divisés par 2 ; finit par un amas d'obsidienne qui éclate.</summary>
+        /// <summary>Phase 5: Hellstorm (8 s) — spins, pulls in the player and rings of shards; damage taken halved; ends with a cluster of obsidian that bursts.</summary>
         private void Hellstorm(float speed)
         {
             NPC.velocity *= 0.9f;
@@ -441,7 +441,7 @@ namespace CalamityFandom.Content.NPCs.Pyrogen
 
         public bool InHellstorm => Phase == 5f;
 
-        /// <summary>Le bouclier détruit les projectiles des joueurs qui l'atteignent (pas les sbires, ni les coups de mêlée).</summary>
+        /// <summary>The shield destroys player projectiles that reach it (not minions, nor melee hits).</summary>
         private void DestroyProjectiles(float radius)
         {
             foreach (Projectile p in Main.ActiveProjectiles)
@@ -470,7 +470,7 @@ namespace CalamityFandom.Content.NPCs.Pyrogen
 
         public override void ModifyHitPlayer(Player target, ref Player.HurtModifiers modifiers)
         {
-            // Contact pendant le Hellstorm : {{dv||300|500|6666}} (Expert et au-delà)
+            // Contact during the Hellstorm: {{dv||300|500|6666}} (Expert and above)
             if (InHellstorm && Main.expertMode)
                 modifiers.SourceDamage *= Dv.Dv(1, 300, 500, 6666) / (float)Math.Max(1, NPC.damage);
         }
@@ -479,7 +479,7 @@ namespace CalamityFandom.Content.NPCs.Pyrogen
         {
             target.AddBuff(Main.expertMode ? BuffID.OnFire3 : BuffID.OnFire, 20 * 60);
             target.AddBuff(ModContent.BuffType<ArmorCrunch>(), 5 * 60);
-            // Dragon Fire : 1 s au contact, 30 min pendant le Hellstorm (page)
+            // Dragon Fire: 1 s on contact, 30 min during the Hellstorm (page)
             target.AddBuff(ModContent.BuffType<Dragonfire>(), InHellstorm ? 30 * 60 * 60 : 60);
         }
 
@@ -505,7 +505,7 @@ namespace CalamityFandom.Content.NPCs.Pyrogen
         {
             Texture2D tex = TextureAssets.Npc[Type].Value;
             Vector2 origin = tex.Size() / 2f;
-            // Bouclier : morceaux d'obsidienne autour du boss (écartés en phase 4, absents séparé)
+            // Shield: obsidian pieces around the boss (spread out in phase 4, absent when separated)
             if (Shielded && !Extended)
             {
                 Texture2D shield = ModContent.Request<Texture2D>("CalamityMod/NPCs/Cryogen/CryogenShield").Value;
@@ -518,7 +518,7 @@ namespace CalamityFandom.Content.NPCs.Pyrogen
         }
     }
 
-    /// <summary>Pyrogen est-il vaincu dans ce monde (sauvegardé).</summary>
+    /// <summary>Is Pyrogen defeated in this world (saved).</summary>
     public class PyrogenSystem : ModSystem
     {
         public static bool Downed;
@@ -539,8 +539,8 @@ namespace CalamityFandom.Content.NPCs.Pyrogen
     }
 
     /// <summary>
-    /// Invocation (page Pyrogen, « Spawn ») : une Cryo Key jetée dans la lave en Hardmode est consumée et Pyrogen apparaît près
-    /// du joueur le plus proche. [choix] Pas de condition de zone : la lave suffit (Underworld ou Brimstone Crag d'habitude).
+    /// Summoning (Pyrogen page, "Spawn"): a Cryo Key thrown into lava in Hardmode is consumed and Pyrogen appears near
+    /// the nearest player. [choix] No area condition: lava is enough (Underworld or Brimstone Crag usually).
     /// </summary>
     public class PyrogenCryoKey : GlobalItem
     {
@@ -563,7 +563,7 @@ namespace CalamityFandom.Content.NPCs.Pyrogen
         }
     }
 
-    /// <summary>Éclat d'obsidienne de Pyrogen ; ai[0] = 1 : ceux de la phase 1, sans debuff ; sinon Armor Crunch 20 s.</summary>
+    /// <summary>Pyrogen obsidian shard; ai[0] = 1: phase 1 ones, no debuff; otherwise Armor Crunch 20 s.</summary>
     public class PyrogenShard : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Projectiles/Ranged/ObsidianShard";
@@ -594,7 +594,7 @@ namespace CalamityFandom.Content.NPCs.Pyrogen
         }
     }
 
-    /// <summary>Éclat de la phase 2 : soumis à la gravité, se plante dans le sol, explose 1,5 s plus tard en 6 éclats.</summary>
+    /// <summary>Phase 2 shard: subject to gravity, sticks in the ground, explodes 1.5 s later into 6 shards.</summary>
     public class PyrogenFallingShard : PyrogenShard
     {
         public override void SetDefaults()
@@ -638,7 +638,7 @@ namespace CalamityFandom.Content.NPCs.Pyrogen
         }
     }
 
-    /// <summary>Magma Blast : boule de feu (On Fire! / Hellfire 3 s).</summary>
+    /// <summary>Magma Blast: fireball (On Fire! / Hellfire 3 s).</summary>
     public class MagmaBlast : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.Fireball;
@@ -666,7 +666,7 @@ namespace CalamityFandom.Content.NPCs.Pyrogen
         public override void OnHitPlayer(Player target, Player.HurtInfo info) => target.AddBuff(Main.expertMode ? BuffID.OnFire3 : BuffID.OnFire, 180);
     }
 
-    /// <summary>Morceau de bouclier qui monte depuis le bas (phase 3).</summary>
+    /// <summary>Shield piece rising from below (phase 3).</summary>
     public class PyrogenShieldPiece : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Projectiles/Ranged/ObsidianShard";
@@ -697,7 +697,7 @@ namespace CalamityFandom.Content.NPCs.Pyrogen
         public override void OnHitPlayer(Player target, Player.HurtInfo info) => target.AddBuff(ModContent.BuffType<ArmorCrunch>(), 5 * 60);
     }
 
-    /// <summary>Morceau du bouclier écarté (phase 4) : tourne autour de Pyrogen (ai[0] = index du boss, ai[1] = angle), blesse et arrête les projectiles.</summary>
+    /// <summary>Spread-out shield piece (phase 4): circles Pyrogen (ai[0] = boss index, ai[1] = angle), hurts and stops projectiles.</summary>
     public class PyrogenOrbitPiece : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Projectiles/Ranged/ObsidianShard";
@@ -722,7 +722,7 @@ namespace CalamityFandom.Content.NPCs.Pyrogen
             Projectile.ai[1] += 0.03f;
             Projectile.Center = boss.Center + Projectile.ai[1].ToRotationVector2() * Pyrogen.ExtendedShieldRadius;
             Projectile.rotation = Projectile.ai[1];
-            // Arrête les projectiles des joueurs qui le touchent
+            // Stops the player projectiles that touch it
             foreach (Projectile p in Main.ActiveProjectiles)
                 if (p.friendly && p.damage > 0 && !p.minion && p.owner == Main.myPlayer && p.Hitbox.Intersects(Projectile.Hitbox))
                     p.Kill();
@@ -738,7 +738,7 @@ namespace CalamityFandom.Content.NPCs.Pyrogen
         public override void OnHitPlayer(Player target, Player.HurtInfo info) => target.AddBuff(ModContent.BuffType<ArmorCrunch>(), 5 * 60);
     }
 
-    /// <summary>Amas d'obsidienne de fin de Hellstorm : vole vers le joueur et éclate au bout d'1 s en 30 éclats.</summary>
+    /// <summary>Obsidian cluster at the end of the Hellstorm: flies toward the player and bursts after 1 s into 30 shards.</summary>
     public class ObsidianCluster : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Projectiles/Ranged/ObsidianShard";

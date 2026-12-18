@@ -16,15 +16,15 @@ using Terraria.Utilities;
 namespace CalamityFandom.Content.NPCs.BigCheese
 {
     /// <summary>
-    /// Wiki: The Big Cheese.txt — PNJ vendeur de Godseeker Mode (500 000 PV, 60 de défense, recul 20 %) fait de fromage :
-    /// arrive dans une maison libre quand un joueur a au moins 5 Deep Brie dans son inventaire ; se défend avec des Cheese
-    /// Cutters. Boutique : Cheese 5 or, Deep Brie 3 or (dans l'Abyss), Gouda Job 40 or (après la Boss Rush). Noms et
-    /// répliques de la page (selon la Party Girl, la nuit après Astrum Aureus, la pluie, l'orage, le vent, la Blood Moon, la
-    /// fête, le cimetière). Sons : Item_2 au coup et à la mort, Item_1 pour l'attaque.
-    /// [choix] Coups d'épée de 80 dégâts (image de la Cutlass : pas d'image des Cheese Cutters) ; deux répliques écartées
-    /// (grossièreté, parodie de marque réelle) ; pas de Culturing (mini-jeu sans page : Emmental Alloy, Charcoal Cheddar et
-    /// Blue Cheese ne sont pas vendus). Feuille d'animation faite de l'unique image du wiki (docs/SPRITES.md).
-    /// Deep Brie est propre à Calamity++ (objet cité sans page) : en Full Fandom, il n'arrive jamais (docs/OBJETS_CITES.md).
+    /// Wiki: The Big Cheese.txt — Godseeker Mode vendor NPC (500,000 HP, 60 defense, 20% knockback) made of cheese:
+    /// moves into a free house when a player has at least 5 Deep Brie in their inventory; defends himself with Cheese
+    /// Cutters. Shop: Cheese 5 gold, Deep Brie 3 gold (in the Abyss), Gouda Job 40 gold (after the Boss Rush). Names and
+    /// quotes from the page (depending on the Party Girl, the night after Astrum Aureus, rain, thunderstorm, wind, Blood Moon,
+    /// party, graveyard). Sounds: Item_2 on hit and death, Item_1 for the attack.
+    /// [choix] Sword swings of 80 damage (Cutlass image: no image of the Cheese Cutters); two quotes left out
+    /// (rudeness, parody of a real brand); no Culturing (minigame with no page: Emmental Alloy, Charcoal Cheddar and
+    /// Blue Cheese are not sold). Animation sheet made from the wiki's single image (docs/SPRITES.md).
+    /// Deep Brie belongs to Calamity++ (item cited with no page): in Full Fandom, he never comes (docs/OBJETS_CITES.md).
     /// </summary>
     [AutoloadHead]
     public class TheBigCheese : WikiVendor
@@ -46,7 +46,7 @@ namespace CalamityFandom.Content.NPCs.BigCheese
         public override void SetStaticDefaults()
         {
             base.SetStaticDefaults();
-            // Corps à corps (les Cheese Cutters)
+            // Melee (the Cheese Cutters)
             NPCID.Sets.AttackType[Type] = 3;
             NPCID.Sets.AttackTime[Type] = 12;
             NPCID.Sets.AttackAverageChance[Type] = 10;
@@ -162,11 +162,11 @@ namespace CalamityFandom.Content.NPCs.BigCheese
     }
 
     /// <summary>
-    /// Wiki: Deep Brie.txt — page écrite pour le mod (citée par les pages Cheese et The Big Cheese, sans page sur le Fandom) :
-    /// Calamity++ seulement. Un Cheese jeté dans la couche la plus profonde de l'Abyss devient du Deep Brie (même nombre) ;
-    /// en avoir 5 sur soi fait venir The Big Cheese, qui en vend ensuite (3 or, dans l'Abyss).
-    /// [choix] Simple matériau (pas de buff), rareté et prix du Cheese ; image du Cheese teintée de bleu (pas d'image sur le
-    /// wiki) ; « couche la plus profonde » = objet dans l'eau avec au moins 20 blocs de Voidstone à moins de 10 blocs.
+    /// Wiki: Deep Brie.txt — page written for the mod (cited by the Cheese and The Big Cheese pages, no page on the Fandom):
+    /// Calamity++ only. A Cheese thrown into the deepest layer of the Abyss becomes Deep Brie (same count);
+    /// having 5 on you brings The Big Cheese, who then sells it (3 gold, in the Abyss).
+    /// [choix] Plain material (no buff), rarity and price of the Cheese; Cheese image tinted blue (no image on the
+    /// wiki); "deepest layer" = item in water with at least 20 Voidstone blocks within 10 blocks.
     /// </summary>
     public class DeepBrie : ModItem, ICalamityPlusOnly
     {
@@ -185,7 +185,7 @@ namespace CalamityFandom.Content.NPCs.BigCheese
         }
     }
 
-    /// <summary>Cheese jeté dans la couche 4 de l'Abyss → Deep Brie (Calamity++ seulement, voir <see cref="DeepBrie"/>).</summary>
+    /// <summary>Cheese thrown into layer 4 of the Abyss → Deep Brie (Calamity++ only, see <see cref="DeepBrie"/>).</summary>
     public class DeepBrieTransform : GlobalItem
     {
         public override void Update(Item item, ref float gravity, ref float maxFallSpeed)
@@ -220,9 +220,9 @@ namespace CalamityFandom.Content.NPCs.BigCheese
     }
 
     /// <summary>
-    /// Wiki: Gouda Job.txt — vendu par The Big Cheese (40 or, après la Boss Rush). La page n'a pas d'infobox : seulement la
-    /// phrase « it's a job that's a gouda job... », reprise en infobulle.
-    /// [choix] Objet sans effet (rien ne le décrit), empilable, rareté violette (après la Boss Rush).
+    /// Wiki: Gouda Job.txt — sold by The Big Cheese (40 gold, after the Boss Rush). The page has no infobox: only the
+    /// sentence "it's a job that's a gouda job...", used as the tooltip.
+    /// [choix] Item with no effect (nothing describes one), stackable, purple rarity (after the Boss Rush).
     /// </summary>
     public class GoudaJob : ModItem
     {

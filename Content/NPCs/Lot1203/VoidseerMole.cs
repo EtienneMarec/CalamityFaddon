@@ -13,13 +13,13 @@ using Terraria.Utilities;
 namespace CalamityFandom.Content.NPCs.Lot1203
 {
     /// <summary>
-    /// Wiki: Voidseer Mole.txt — PNJ amical du Void (4e couche de l'Abysse) : 7500 PV, 25 défense, pas de recul, pas
-    /// d'IA. Insensible à tout sauf aux marteaux (tout outil qui casse les murs, Fallen Paladin's Hammer, Pwnagehammer,
-    /// Triactis' True Paladinian Mage-Hammer of Might, Paladin's Hammer). Clic droit : une réplique, pas de service. Tuée,
-    /// elle lâche le Void Biscuit et ne revient plus.
-    /// [choix] Apparition : poids 0,05 dans le Void tant qu'elle n'a pas été tuée et qu'il n'y en a pas déjà une ; les
-    /// projectiles comptent s'ils viennent d'un de ces marteaux (en main du joueur). Void Biscuit : objet sans page, A/B
-    /// en attente (`docs/OBJETS_CITES.md`, section 9) : TODO, rien n'est lâché pour l'instant.
+    /// Wiki: Voidseer Mole.txt — friendly NPC of the Void (4th layer of the Abyss): 7500 HP, 25 defense, no knockback, no
+    /// AI. Immune to everything except hammers (any tool that breaks walls, Fallen Paladin's Hammer, Pwnagehammer,
+    /// Triactis' True Paladinian Mage-Hammer of Might, Paladin's Hammer). Right-click: one line, no service. When killed,
+    /// she drops the Void Biscuit and never comes back.
+    /// [choix] Spawn: weight 0.05 in the Void as long as she has not been killed and there is not one already; the
+    /// projectiles count if they come from one of those hammers (in the player's hand). Void Biscuit: item with no page, A/B
+    /// pending (`docs/OBJETS_CITES.md`, section 9): TODO, nothing is dropped for now.
     /// </summary>
     public class VoidseerMole : ModNPC
     {
@@ -97,7 +97,7 @@ namespace CalamityFandom.Content.NPCs.Lot1203
             VoidseerMoleSystem.Killed = true;
             if (Main.netMode == NetmodeID.Server)
                 NetMessage.SendData(MessageID.WorldData);
-            // TODO : Void Biscuit (objet sans page, proposition A/B dans docs/OBJETS_CITES.md)
+            // TODO: Void Biscuit (item with no page, A/B proposal in docs/OBJETS_CITES.md)
         }
 
         public override bool PreDraw(SpriteBatch spriteBatch, Vector2 screenPos, Color drawColor)
@@ -108,7 +108,7 @@ namespace CalamityFandom.Content.NPCs.Lot1203
         }
     }
 
-    /// <summary>La Voidseer Mole ne revient pas une fois tuée.</summary>
+    /// <summary>The Voidseer Mole does not come back once killed.</summary>
     public class VoidseerMoleSystem : ModSystem
     {
         public static bool Killed;

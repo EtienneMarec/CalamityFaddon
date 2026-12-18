@@ -12,14 +12,14 @@ using Terraria.Utilities;
 namespace CalamityFandom.Content.NPCs.ProfanedBirb
 {
     /// <summary>
-    /// Wiki: Profaned Birb.txt — animal de ville de Godseeker Mode (1 000 PV, 60 de défense) toujours nommé Providence :
-    /// arrive dans une maison libre après Providence (ou tout de suite avec le Profaned Core Fragment ; après sa mort, ne
-    /// revient que si le fragment a été utilisé). Bouton « Snacks » : lui donner un Gummy Worm donne Provi's Blessing
-    /// 20 min (le timer repart à chaque fois) ; « Pet » la fait rougir. Plumes au coup et à la mort. Répliques de la page,
-    /// dont celles avec la Starborn Princess (présente, ou dans la même maison).
-    /// [choix] Pas de logement partagé ni de place pour dormir (règles de Terraria pour les PNJ du mod) ; « Pet » = une
-    /// réplique qui rougit et un cœur, sans l'animation des animaux de Terraria (une seule image sur le wiki). Elle ne se
-    /// défend pas (la page n'en parle pas).
+    /// Wiki: Profaned Birb.txt — Godseeker Mode town pet (1,000 HP, 60 defense) always named Providence:
+    /// arrives in a free house after Providence (or right away with the Profaned Core Fragment; after its death, only
+    /// comes back if the fragment has been used). "Snacks" button: giving it a Gummy Worm grants Provi's Blessing
+    /// 20 min (the timer restarts each time); "Pet" makes it blush. Feathers when hit and on death. Lines from the page,
+    /// including those with the Starborn Princess (present, or in the same house).
+    /// [choix] No shared housing or sleeping spot (Terraria's rules for mod NPCs); "Pet" = a
+    /// line that blushes and a heart, without the animation of Terraria's pets (a single image on the wiki). It does not
+    /// defend itself (the page does not mention it).
     /// </summary>
     [AutoloadHead]
     public class ProfanedBirb : ModNPC
@@ -54,7 +54,7 @@ namespace CalamityFandom.Content.NPCs.ProfanedBirb
 
         public override List<string> SetNPCNameList() => new() { "Providence" };
 
-        /// <summary>Après Providence ; une fois venu, il ne revient après sa mort que si le Profaned Core Fragment a été utilisé.</summary>
+        /// <summary>After Providence; once it has come, it only comes back after its death if the Profaned Core Fragment has been used.</summary>
         public override bool CanTownNPCSpawn(int numTownNPCs) =>
             DownedBossSystem.downedProvidence && (!ProfanedBirbSystem.BirbSeen || ProfanedBirbSystem.FragmentUsed);
 
@@ -124,11 +124,11 @@ namespace CalamityFandom.Content.NPCs.ProfanedBirb
     }
 
     /// <summary>
-    /// Wiki: Provi's Blessing.txt — +10 % de dégâts, +8 défense, +2 serviteurs, +4 de temps de vol ; avec le Profaned Soul
-    /// Artifact : +5 %, +8, +2 et régénération ; avec le Profaned Soul Crystal une fois les Exo Mechs et Supreme Calamitas
-    /// vaincus : +15 %, +16, +4 et régénération (cumulés avec la base). Messages de l'infobulle selon l'état du Crystal.
-    /// [choix] « +4 wing time » = 4 secondes ; régénération +2 PV/s ; Artifact et Crystal ne se cumulent pas (le Crystal
-    /// purifié l'emporte, sinon l'Artifact).
+    /// Wiki: Provi's Blessing.txt — +10% damage, +8 defense, +2 minions, +4 wing time; with the Profaned Soul
+    /// Artifact: +5%, +8, +2 and regeneration; with the Profaned Soul Crystal once the Exo Mechs and Supreme Calamitas
+    /// are defeated: +15%, +16, +4 and regeneration (stacked with the base). Tooltip messages based on the Crystal's state.
+    /// [choix] "+4 wing time" = 4 seconds; regeneration +2 HP/s; Artifact and Crystal do not stack (the purified
+    /// Crystal wins, otherwise the Artifact).
     /// </summary>
     public class ProvisBlessing : ModBuff
     {

@@ -8,22 +8,22 @@ using Terraria.ID;
 using Terraria.Localization;
 using Terraria.ModLoader;
 
-// Goozma (04/12) : « Aftermath », « Resistances » et « Notes » de la page. Choix : docs/decisions.md, « Goozma : après le
-// combat, Flahium, boss vaincus ».
+// Goozma (04/12): "Aftermath", "Resistances" and "Notes" from the page. Choices: docs/decisions.md, "Goozma : après le
+// combat, Flahium, boss vaincus".
 
 namespace CalamityFandom.Content.NPCs.Goozma
 {
     /// <summary>
-    /// « All crafting recipes that involve Gel no longer require Gel » : chaque recette qui demande de la Gel (avec au
-    /// moins un autre ingrédient) reçoit une copie sans Gel, disponible une fois Goozma vaincu (version complète).
+    /// "All crafting recipes that involve Gel no longer require Gel": each recipe that asks for Gel (with at
+    /// least one other ingredient) gets a copy without Gel, available once Goozma is defeated (full version).
     /// </summary>
     public class GoozmaGelRecipes : ModSystem
     {
-        /// <summary>Copies sans Gel créées (pour l'auto-test).</summary>
+        /// <summary>Gel-free copies created (for the self-test).</summary>
         public static int Copies;
 
-        // [technique] Les systèmes sont chargés par nom complet : « Content » passe après « Common », donc après WikiRecipes
-        // (les recettes du wiki sont déjà en place).
+        // [technique] Systems are loaded by full name: "Content" comes after "Common", so after WikiRecipes
+        // (the wiki recipes are already in place).
         public override void PostAddRecipes()
         {
             Copies = 0;
@@ -53,8 +53,8 @@ namespace CalamityFandom.Content.NPCs.Goozma
     }
 
     /// <summary>
-    /// « Goozma and its four diabolical slime vassals only take 1% damage from any item crafted with Flahium Bars » :
-    /// objets dont une recette demande une Flahium Bar, et leurs projectiles.
+    /// "Goozma and its four diabolical slime vassals only take 1% damage from any item crafted with Flahium Bars":
+    /// items with a recipe that asks for a Flahium Bar, and their projectiles.
     /// </summary>
     public class GoozmaFlahiumResistance : GlobalNPC
     {
@@ -94,7 +94,7 @@ namespace CalamityFandom.Content.NPCs.Goozma
         }
     }
 
-    /// <summary>Objet qui a tiré le projectile (directement ou par un projectile parent).</summary>
+    /// <summary>Item that fired the projectile (directly or through a parent projectile).</summary>
     public class GoozmaItemSource : GlobalProjectile
     {
         public override bool InstancePerEntity => true;

@@ -20,12 +20,12 @@ using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 namespace CalamityFandom.Content.NPCs.Carcinogen
 {
     /// <summary>
-    /// Wiki: Carcinogen.txt — boss Hardmode des Cavernes (route élémentaire). Tout le combat sous Blackout, sans vol et avec
-    /// des armes un peu plus lentes. 1) le cœur se cache, souffle de la fumée et se repère au sifflement et à la lueur des
-    /// cigarettes ; 2 s après avoir été touché, il s'enfonce dans le sol et réapparaît ailleurs ; 2) il appelle aussi des
-    /// Possessed Armors, Wraiths et Ghosts ; 3) l'écran devient gris et ondule : 2 minutes pour le vaincre, sinon le joueur
-    /// meurt. Expert : la fumée donne Cursed. Invocation : casser les murs des maisons souterraines des Cavernes (10 % par
-    /// mur, plus avec l'armure en plomb). Choix : `docs/decisions.md`, lot du 30/11 (11).
+    /// Wiki: Carcinogen.txt — Hardmode boss of the Caverns (elemental route). The whole fight under Blackout, with no flight and with
+    /// slightly slower weapons. 1) the heart hides, blows smoke and can be found by the hissing and the glow of the
+    /// cigarettes; 2 s after being hit, it sinks into the ground and reappears elsewhere; 2) it also calls
+    /// Possessed Armors, Wraiths and Ghosts; 3) the screen turns grey and ripples: 2 minutes to defeat it, otherwise the player
+    /// dies. Expert: the smoke gives Cursed. Summoning: break the walls of the underground houses of the Caverns (10% per
+    /// wall, more with the lead armor). Choices: `docs/decisions.md`, batch of 30/11 (11).
     /// </summary>
     [AutoloadBossHead]
     public class Carcinogen : ModNPC
@@ -35,7 +35,7 @@ namespace CalamityFandom.Content.NPCs.Carcinogen
 
         private ref float Phase => ref NPC.ai[0];
         private ref float Timer => ref NPC.ai[1];
-        /// <summary>Images avant de s'enfoncer (-1 : pas touché).</summary>
+        /// <summary>Frames before sinking (-1: not hit).</summary>
         private ref float SinkTimer => ref NPC.ai[2];
         private ref float Phase3Timer => ref NPC.ai[3];
 
@@ -116,14 +116,14 @@ namespace CalamityFandom.Content.NPCs.Carcinogen
                 Relocate();
             Timer++;
 
-            // Lueur des cigarettes et sifflement
+            // Cigarette glow and hissing
             Lighting.AddLight(NPC.Center, 0.7f, 0.35f, 0.1f);
             if (Timer % 90 == 0)
                 SoundEngine.PlaySound(SoundID.Item13 with { Volume = 0.6f, Pitch = -0.3f }, NPC.Center);
             Vector2 to = hideSpot - NPC.Center;
             NPC.velocity = Vector2.Lerp(NPC.velocity, to.SafeNormalize(Vector2.Zero) * Math.Min(5f * Speed, to.Length() / 15f), 0.08f);
 
-            // Touché : il s'enfonce 2 s plus tard (Death : moins souvent)
+            // Hit: it sinks 2 s later (Death: less often)
             if (SinkTimer > 0f && --SinkTimer <= 0f)
             {
                 SinkTimer = -1f;
@@ -144,7 +144,7 @@ namespace CalamityFandom.Content.NPCs.Carcinogen
             }
             if (Phase >= 3f && ++Phase3Timer >= Phase3Limit)
             {
-                // 2 minutes : le joueur meurt
+                // 2 minutes: the player dies
                 foreach (var player in Main.ActivePlayers)
                     if (player.whoAmI == Main.myPlayer && player.Distance(NPC.Center) < 4000f)
                         player.KillMe(PlayerDeathReason.ByCustomReason(NetworkText.FromKey("Mods.CalamityFandom.Carcinogen.Death", player.name)), 9999, 0);
@@ -152,7 +152,7 @@ namespace CalamityFandom.Content.NPCs.Carcinogen
             }
         }
 
-        /// <summary>S'enfonce dans le sol et ressort ailleurs, à 20-35 blocs du joueur, de préférence dans la roche.</summary>
+        /// <summary>Sinks into the ground and comes out elsewhere, 20-35 blocks from the player, preferably in rock.</summary>
         private void Relocate()
         {
             for (int i = 0; i < 25; i++)
@@ -238,7 +238,7 @@ namespace CalamityFandom.Content.NPCs.Carcinogen
 
         public override void NetReceive(BinaryReader reader) => Downed = reader.ReadBoolean();
 
-        /// <summary>Phase 3 : écran gris foncé qui ondule légèrement ([technique] voile dessiné, pas de vrai shader).</summary>
+        /// <summary>Phase 3: dark grey screen that ripples slightly ([technique] drawn veil, not a real shader).</summary>
         public override void PostDrawInterface(SpriteBatch spriteBatch)
         {
             int boss = Carcinogen.Alive;
@@ -251,7 +251,7 @@ namespace CalamityFandom.Content.NPCs.Carcinogen
         }
     }
 
-    /// <summary>Joueur pendant le combat : Blackout, pas de vol, armes plus lentes ; Cursed dans la fumée (Expert).</summary>
+    /// <summary>Player during the fight: Blackout, no flight, slower weapons; Cursed in the smoke (Expert).</summary>
     public class CarcinogenPlayer : ModPlayer
     {
         private bool InFight => Carcinogen.Alive >= 0 && Main.npc[Carcinogen.Alive].Distance(Player.Center) < 4000f;
@@ -266,12 +266,12 @@ namespace CalamityFandom.Content.NPCs.Carcinogen
             Player.rocketTimeMax = 0;
         }
 
-        /// <summary>« UseTime of their held items increased by 2 » : 2 images de plus par utilisation.</summary>
+        /// <summary>"UseTime of their held items increased by 2": 2 more frames per use.</summary>
         public override float UseSpeedMultiplier(Item item) =>
             InFight && item.useTime > 0 ? item.useTime / (float)(item.useTime + 2) : 1f;
     }
 
-    /// <summary>Invocation : casser un mur de maison souterraine dans les Cavernes (10 %, 20 % avec l'armure en plomb).</summary>
+    /// <summary>Summoning: break an underground house wall in the Caverns (10%, 20% with the lead armor).</summary>
     public class CarcinogenWalls : GlobalWall
     {
         public override void KillWall(int i, int j, int type, ref bool fail)
@@ -292,7 +292,7 @@ namespace CalamityFandom.Content.NPCs.Carcinogen
         }
     }
 
-    /// <summary>Fumée : nuage lent qui assombrit ; Cursed 2 s en Expert (sans dégâts).</summary>
+    /// <summary>Smoke: slow cloud that darkens; Cursed 2 s in Expert (no damage).</summary>
     public class CarcinogenSmoke : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -323,7 +323,7 @@ namespace CalamityFandom.Content.NPCs.Carcinogen
         }
     }
 
-    /// <summary>Cigarette lancée : petite braise qui file vers le joueur, On Fire! 3 s.</summary>
+    /// <summary>Thrown cigarette: small ember that flies toward the player, On Fire! 3 s.</summary>
     public class CarcinogenCigarette : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";

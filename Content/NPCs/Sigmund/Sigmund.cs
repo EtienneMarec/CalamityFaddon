@@ -16,11 +16,11 @@ using Terraria.ModLoader.IO;
 namespace CalamityFandom.Content.NPCs.Sigmund
 {
     /// <summary>
-    /// Wiki: Sigmund.txt — boss d'après la Moon Lord, appelé par le Kos Fragment dans l'Underworld : marche vers le joueur
-    /// (contact, Whispering Death 7 s) et saute pour l'atteindre. 297 000 / 475 200 / 570 240 PV, 60 défense ; immunisé à
-    /// Confused, Pearl Aura et Whispering Death ; Steel Kunai : 90 % des dégâts. Butin de la page (WikiLoot).
-    /// [choix] 150 dégâts de contact (pas dans la page), vitesse 6 ; Death = valeur Revengeance. Image fixe du wiki.
-    /// Taming [choix, à valider] : rester 90 s à moins de 20 blocs de lui sans le frapper (60 s en Calamity++).
+    /// Wiki: Sigmund.txt — post-Moon Lord boss, summoned by the Kos Fragment in the Underworld: walks toward the player
+    /// (contact, Whispering Death 7 s) and jumps to reach them. 297,000 / 475,200 / 570,240 HP, 60 defense; immune to
+    /// Confused, Pearl Aura and Whispering Death; Steel Kunai: 90% of damage. Loot from the page (WikiLoot).
+    /// [choix] 150 contact damage (not in the page), speed 6; Death = Revengeance value. Fixed image from the wiki.
+    /// Taming [choix, to be validated]: stay 90 s within 20 blocks of it without hitting it (60 s in Calamity++).
     /// </summary>
     [AutoloadBossHead]
     public class Sigmund : ModNPC
@@ -80,7 +80,7 @@ namespace CalamityFandom.Content.NPCs.Sigmund
                 return;
             }
             lastHurt++;
-            // Taming : le joueur reste près de lui sans le frapper
+            // Taming: the player stays near it without hitting it
             if (Main.netMode != NetmodeID.MultiplayerClient && lastHurt > 300 && NPC.Distance(target.Center) < 20 * 16f && Main.GameUpdateCount % 60 == 0)
                 TamingSystem.AddProgress(TamingKey, 1f);
             int dir = Math.Sign(target.Center.X - NPC.Center.X);

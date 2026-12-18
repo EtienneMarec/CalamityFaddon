@@ -16,25 +16,25 @@ using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 namespace CalamityFandom.Content.NPCs.Mechawyrm
 {
     /// <summary>
-    /// Wiki: Mechawyrm.txt — mini-boss Godseeker de la Martian Madness d'après The Starborn Moth (vague 8, puis vagues
-    /// suivantes avec moins de vie), appelable hors de l'événement par l'Interplanetary Worm Food (page Martian Boss
-    /// Summoning Items). Ver volant de 75 segments, vie commune 700 000 / 950 000 (450 000 / 600 500 après la vague 8),
-    /// insensible à tous les debuffs, 25 platine. Tête : 15 défense, 25 % DR, contact 150 (dégâts à la défense, Embers of
-    /// Duality 5 s), Deimian Fire 70 (Embers 2 s). Corps : 50 défense, 50 % DR, contact 65, God Slayer Fireball 55 (God
-    /// Slayer Inferno 2 s), Holy Spear 60 (Holy Flames 2,5 s), Celestial Beam 75 (Holy Flames 2,5 s, God Slayer Inferno 2 s).
-    /// Queue : 40 défense, 45 % DR, contact 65. Quatre attaques : poursuite rapide avec une charge toutes les 5 s ;
-    /// poursuite lente, bouche ouverte près du joueur et grande gerbe de Deimian Fire ; au-dessus du joueur, pluie de Holy
-    /// Spears et de God Slayer Fireballs depuis les segments ; cercle autour du joueur et Celestial Beams depuis les segments.
-    /// Butin de la page (WikiLoot).
-    /// [choix] Durées, vitesses, nombre de projectiles ; « boost » lu comme +X % par difficulté (Expert, Revengeance, Death).
-    /// Pas de Taming : mini-boss d'événement.
+    /// Wiki: Mechawyrm.txt — Godseeker mini-boss of the Martian Madness after The Starborn Moth (wave 8, then following
+    /// waves with less life), callable outside the event with the Interplanetary Worm Food (Martian Boss
+    /// Summoning Items page). Flying worm of 75 segments, shared life 700,000 / 950,000 (450,000 / 600,500 after wave 8),
+    /// immune to all debuffs, 25 platinum. Head: 15 defense, 25% DR, contact 150 (defense damage, Embers of
+    /// Duality 5 s), Deimian Fire 70 (Embers 2 s). Body: 50 defense, 50% DR, contact 65, God Slayer Fireball 55 (God
+    /// Slayer Inferno 2 s), Holy Spear 60 (Holy Flames 2.5 s), Celestial Beam 75 (Holy Flames 2.5 s, God Slayer Inferno 2 s).
+    /// Tail: 40 defense, 45% DR, contact 65. Four attacks: fast chase with a charge every 5 s;
+    /// slow chase, mouth open near the player and a big spray of Deimian Fire; above the player, rain of Holy
+    /// Spears and God Slayer Fireballs from the segments; circle around the player and Celestial Beams from the segments.
+    /// Loot from the page (WikiLoot).
+    /// [choix] Durations, speeds, number of projectiles; "boost" read as +X% per difficulty (Expert, Revengeance, Death).
+    /// No Taming: event mini-boss.
     /// </summary>
     [AutoloadBossHead]
     public class MechawyrmHead : ModNPC
     {
         public const int Segments = 75;
 
-        /// <summary>Vie réduite des vagues après la 8 (mise par la Martian Madness avant l'apparition).</summary>
+        /// <summary>Reduced life of the waves after wave 8 (set by the Martian Madness before spawning).</summary>
         public static bool SpawnReduced;
 
         public enum State { Chase, Mouth, Rain, Circle }
@@ -225,7 +225,7 @@ namespace CalamityFandom.Content.NPCs.Mechawyrm
         public override bool PreDraw(SpriteBatch spriteBatch, Vector2 screenPos, Color drawColor) => MechawyrmBody.Draw(NPC, spriteBatch, screenPos, drawColor);
     }
 
-    /// <summary>Segment : suit le précédent (ai[1]), tête ai[2], rang ai[3] ; tire selon l'attaque de la tête.</summary>
+    /// <summary>Segment: follows the previous one (ai[1]), head ai[2], rank ai[3]; shoots based on the head's attack.</summary>
     public class MechawyrmBody : ModNPC
     {
         protected virtual float Spacing => 58f;
@@ -280,7 +280,7 @@ namespace CalamityFandom.Content.NPCs.Mechawyrm
             Player p = Main.player[head.target];
             if (!p.active || p.dead)
                 return;
-            // Pluie : Holy Spears et God Slayer Fireballs vers le bas, depuis des segments qui changent
+            // Rain: Holy Spears and God Slayer Fireballs downward, from changing segments
             if (worm.state == MechawyrmHead.State.Rain && worm.timer > 60 && worm.timer % 12 == 0 && (rank + worm.timer / 12) % 9 == 0)
             {
                 bool spear = rank % 2 == 0;
@@ -290,7 +290,7 @@ namespace CalamityFandom.Content.NPCs.Mechawyrm
                     spear ? MechawyrmHead.SpearDamage : MechawyrmHead.FireballDamage, 0f, Main.myPlayer);
                 SoundEngine.PlaySound(spear ? SoundID.Item105 : SoundID.Item12, NPC.Center);
             }
-            // Cercle : Celestial Beams vers le joueur
+            // Circle: Celestial Beams toward the player
             if (worm.state == MechawyrmHead.State.Circle && worm.timer > 60 && worm.timer % 45 == 0 && (rank + worm.timer / 45) % 7 == 0
                 && NPC.Distance(p.Center) < 1400f)
             {
@@ -300,7 +300,7 @@ namespace CalamityFandom.Content.NPCs.Mechawyrm
             }
         }
 
-        /// <summary>Les images du wiki regardent vers la gauche : demi-tour pour suivre la rotation.</summary>
+        /// <summary>The wiki images face left: half turn to follow the rotation.</summary>
         public static bool Draw(NPC npc, SpriteBatch spriteBatch, Vector2 screenPos, Color drawColor)
         {
             Texture2D tex = TextureAssets.Npc[npc.type].Value;
@@ -325,7 +325,7 @@ namespace CalamityFandom.Content.NPCs.Mechawyrm
         }
     }
 
-    /// <summary>Deimian Fire : flamme céleste de la bouche, Embers of Duality 2 s.</summary>
+    /// <summary>Deimian Fire: celestial flame from the mouth, Embers of Duality 2 s.</summary>
     public class DeimianFire : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/Boss/HolyFire2Night";
@@ -366,7 +366,7 @@ namespace CalamityFandom.Content.NPCs.Mechawyrm
         }
     }
 
-    /// <summary>Holy Spear tombée d'un segment (image de Calamity), Holy Flames 2,5 s.</summary>
+    /// <summary>Holy Spear dropped from a segment (Calamity image), Holy Flames 2.5 s.</summary>
     public class MechawyrmHolySpear : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/Boss/HolySpear";
@@ -386,7 +386,7 @@ namespace CalamityFandom.Content.NPCs.Mechawyrm
         public override Color? GetAlpha(Color lightColor) => Color.White;
     }
 
-    /// <summary>God Slayer Fireball : boule de feu violette et cyan, God Slayer Inferno 2 s.</summary>
+    /// <summary>God Slayer Fireball: purple and cyan fireball, God Slayer Inferno 2 s.</summary>
     public class GodSlayerFireball : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -416,7 +416,7 @@ namespace CalamityFandom.Content.NPCs.Mechawyrm
         public override void OnHitPlayer(Player target, Player.HurtInfo info) => target.AddBuff(ModContent.BuffType<GodSlayerInferno>(), 120);
     }
 
-    /// <summary>Celestial Beam d'un segment : trait rapide, Holy Flames 2,5 s et God Slayer Inferno 2 s.</summary>
+    /// <summary>Celestial Beam from a segment: fast streak, Holy Flames 2.5 s and God Slayer Inferno 2 s.</summary>
     public class MechawyrmBeam : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.DeathLaser;

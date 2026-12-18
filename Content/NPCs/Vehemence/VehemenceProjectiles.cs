@@ -10,7 +10,7 @@ using Terraria.ModLoader;
 
 namespace CalamityFandom.Content.NPCs.Vehemence
 {
-    /// <summary>Projectile ennemi du Devil of Vehemence : Brimstone Flames 3 s au contact ; images de Calamity.</summary>
+    /// <summary>Enemy projectile of the Devil of Vehemence: Brimstone Flames 3 s on contact; Calamity images.</summary>
     public abstract class VehProjectile : ModProjectile
     {
         protected virtual int Size => 20;
@@ -38,7 +38,7 @@ namespace CalamityFandom.Content.NPCs.Vehemence
         }
     }
 
-    /// <summary>Fléchette de brimstone : cherche le joueur (ai[0] = 1) puis accélère.</summary>
+    /// <summary>Brimstone dart: homes on the player (ai[0] = 1) then accelerates.</summary>
     public class VehDart : VehProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/Boss/BrimstoneBarrage";
@@ -52,14 +52,14 @@ namespace CalamityFandom.Content.NPCs.Vehemence
                 Projectile.velocity = Vector2.Lerp(Projectile.velocity, Projectile.DirectionTo(p.Center) * Projectile.velocity.Length(), 0.06f);
             }
             if (Projectile.ai[1] == 1f)
-                Projectile.velocity.Y += 0.2f; // fléchettes soumises à la gravité
+                Projectile.velocity.Y += 0.2f; // darts affected by gravity
             else if (Projectile.velocity.Length() < 18f)
                 Projectile.velocity *= 1.025f;
             Projectile.rotation = Projectile.velocity.ToRotation() + MathHelper.PiOver2;
         }
     }
 
-    /// <summary>Sphère d'énergie : suit le joueur ai[0] pendant 3 s puis éclate en 8 éclairs.</summary>
+    /// <summary>Energy sphere: follows player ai[0] for 3 s then bursts into 8 lightning bolts.</summary>
     public class VehEnergySphere : VehProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/Boss/BrimstoneHellfireball";
@@ -83,7 +83,7 @@ namespace CalamityFandom.Content.NPCs.Vehemence
         }
     }
 
-    /// <summary>Éclair (sphères, lanternes) : rapide, en zigzag léger.</summary>
+    /// <summary>Lightning bolt (spheres, lanterns): fast, slight zigzag.</summary>
     public class VehLightning : VehProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -99,7 +99,7 @@ namespace CalamityFandom.Content.NPCs.Vehemence
         }
     }
 
-    /// <summary>Boule de feu qui tourne (ai[0] = courbure par image).</summary>
+    /// <summary>Spinning fireball (ai[0] = curvature per frame).</summary>
     public class VehFireball : VehProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/Boss/BrimstoneHellfireball";
@@ -111,7 +111,7 @@ namespace CalamityFandom.Content.NPCs.Vehemence
         }
     }
 
-    /// <summary>Bombe : ralentit, puis éclate en 4 fléchettes en + (ai[0] = 0) ou en X (1).</summary>
+    /// <summary>Bomb: slows down, then bursts into 4 darts in a + (ai[0] = 0) or an X (1).</summary>
     public class VehBomb : VehProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/Boss/BrimstoneHellblast2";
@@ -137,7 +137,7 @@ namespace CalamityFandom.Content.NPCs.Vehemence
         }
     }
 
-    /// <summary>Hellblast : éclate au bout de 1 s en 8 tirs qui partent en spirale.</summary>
+    /// <summary>Hellblast: bursts after 1 s into 8 shots that spiral out.</summary>
     public class VehHellblast : VehProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/Boss/BrimstoneHellblast";
@@ -154,8 +154,8 @@ namespace CalamityFandom.Content.NPCs.Vehemence
     }
 
     /// <summary>
-    /// Rayon de brimstone : trait d'avertissement pendant 0,75 s dans la direction de départ, puis rayon (ai[0] = 0 : petit,
-    /// lanternes ; 1 : moyen, boss).
+    /// Brimstone ray: warning line for 0.75 s in the starting direction, then ray (ai[0] = 0: small,
+    /// lanterns; 1: medium, boss).
     /// </summary>
     public class VehRay : VehProjectile
     {
@@ -193,7 +193,7 @@ namespace CalamityFandom.Content.NPCs.Vehemence
         }
     }
 
-    /// <summary>Onde de choc : anneau qui grandit (ai[0] = 0,5 : petite).</summary>
+    /// <summary>Shockwave: growing ring (ai[0] = 0.5: small).</summary>
     public class VehShockwave : VehProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -214,7 +214,7 @@ namespace CalamityFandom.Content.NPCs.Vehemence
         }
     }
 
-    /// <summary>La Vehemence lancée : tourne vers le joueur puis éclate en 6 crânes chercheurs.</summary>
+    /// <summary>The thrown Vehemence: spins toward the player then bursts into 6 homing skulls.</summary>
     public class VehemenceThrow : VehProjectile
     {
         public override string Texture => "CalamityFandom/Content/NPCs/Vehemence/VehemenceThrow";
@@ -235,7 +235,7 @@ namespace CalamityFandom.Content.NPCs.Vehemence
         }
     }
 
-    /// <summary>Crâne chercheur (Vehemence).</summary>
+    /// <summary>Homing skull (Vehemence).</summary>
     public class VehSkull : VehProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.BookOfSkullsSkull;
@@ -253,7 +253,7 @@ namespace CalamityFandom.Content.NPCs.Vehemence
         public override Color? GetAlpha(Color lightColor) => new Color(255, 100, 100) * Projectile.Opacity;
     }
 
-    /// <summary>Éclair qui frappe l'arène (dès 60 %) : avertissement 1 s puis colonne de foudre.</summary>
+    /// <summary>Lightning that strikes the arena (from 60%): 1 s warning then a column of lightning.</summary>
     public class VehLightningStrike : VehProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";

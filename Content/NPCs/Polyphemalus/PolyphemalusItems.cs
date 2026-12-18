@@ -13,14 +13,14 @@ using Terraria.GameContent;
 using Terraria.ID;
 using Terraria.ModLoader;
 
-// Lot BE (20/11) : butin de Polyphemalus (l'œil tué en dernier donne son objet ; le défi donne le Polypebral Shield).
+// Batch BE (20/11): Polyphemalus loot (the eye killed last gives its item; the challenge gives the Polypebral Shield).
 
 namespace CalamityFandom.Content.Items.Weapons.Ranged
 {
     /// <summary>
-    /// Wiki: Heterochromia.txt — arc : sept arcs de quatre flèches très vite, qui deviennent tour à tour des flèches de
-    /// Frostburn, maudites, d'ombre (qui percent) et de feu ; 90 % de chances de ne pas consommer de munition (Astigmageddon
-    /// tué en dernier). [choix] Arc de 15° ; une salve toutes les 12 images.
+    /// Wiki: Heterochromia.txt — bow: seven bursts of four arrows very fast, which become in turn Frostburn,
+    /// cursed, shadow (piercing) and fire arrows; 90% chance not to consume ammo (Astigmageddon
+    /// killed last). [choix] 15° arc; a volley every 12 frames.
     /// </summary>
     public class Heterochromia : ModItem
     {
@@ -67,11 +67,11 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
 namespace CalamityFandom.Content.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki: Chain-Saw.txt — chaque coup ajoute de l'obscurité (10, 20 sur un critique ; 600 au plus), qui baisse de 1 toutes
-    /// les 4 images après 1 s sans frapper ; Darkness dès qu'il y en a, Blackout au-delà de 30 %, Obstructed au-delà de 60 % ;
-    /// le critique monte avec (0 % à vide, 100 % à 90 %) et ne profite d'aucun autre bonus ; clic droit : tire des yeux selon
-    /// l'obscurité et la remet à zéro (Exotrexia tuée en dernier).
-    /// [choix] Un œil chercheur par tranche de 100 d'obscurité ; l'arme se balance comme une épée.
+    /// Wiki: Chain-Saw.txt — each hit adds darkness (10, 20 on a crit; 600 at most), which drops by 1 every
+    /// 4 frames after 1 s without hitting; Darkness as soon as there is some, Blackout beyond 30%, Obstructed beyond 60%;
+    /// the crit rises with it (0% when empty, 100% at 90%) and benefits from no other bonus; right-click: shoots eyes based on
+    /// the darkness and resets it to zero (Exotrexia killed last).
+    /// [choix] One homing eye per 100 darkness; the weapon swings like a sword.
     /// </summary>
     public class ChainSaw : ModItem
     {
@@ -155,8 +155,8 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
 namespace CalamityFandom.Content.Items.Weapons.Magic
 {
     /// <summary>
-    /// Wiki: Nystagmus.txt — une spirale de 36 yeux chercheurs, un par image (Conjunctivirus tué en dernier).
-    /// [choix] 15 mana par spirale.
+    /// Wiki: Nystagmus.txt — a spiral of 36 homing eyes, one per frame (Conjunctivirus killed last).
+    /// [choix] 15 mana per spiral.
     /// </summary>
     public class Nystagmus : ModItem
     {
@@ -192,8 +192,8 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
 namespace CalamityFandom.Content.Items.Weapons.Summon
 {
     /// <summary>
-    /// Wiki: Tetrachromancy.txt — un mini-Polyphemalus qui suit le curseur tant que le clic est maintenu ; relâché (après
-    /// une demi-seconde), ou contre un bloc ou un ennemi, il éclate en quatre yeux chercheurs (Cataractacomb tué en dernier).
+    /// Wiki: Tetrachromancy.txt — a mini-Polyphemalus that follows the cursor as long as the click is held; released (after
+    /// half a second), or against a block or an enemy, it bursts into four homing eyes (Cataractacomb killed last).
     /// [choix] 10 mana.
     /// </summary>
     public class Tetrachromancy : ModItem
@@ -226,9 +226,9 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
 namespace CalamityFandom.Content.Items.Accessories
 {
     /// <summary>
-    /// Wiki: Polypebral Shield.txt — 8 défense ; ruée dans toutes les directions qui cogne les ennemis (80 dégâts), 12
-    /// images d'invulnérabilité par ennemi touché ; longue recharge (défi de Polyphemalus réussi).
-    /// [technique] Ricochets (rappuyer juste avant l'impact) et sons de ricochet non faits ; recharge : celle des ruées de Calamity.
+    /// Wiki: Polypebral Shield.txt — 8 defense; dash in all directions that bashes enemies (80 damage), 12
+    /// invulnerability frames per enemy hit; long cooldown (Polyphemalus challenge succeeded).
+    /// [technique] Ricochets (press again just before impact) and ricochet sounds not done; cooldown: that of Calamity's dashes.
     /// </summary>
     public class PolypebralShield : WikiCovering
     {
@@ -279,7 +279,7 @@ namespace CalamityFandom.Content.Items.Accessories
 
 namespace CalamityFandom.Content.Projectiles.Polyphemalus
 {
-    /// <summary>Petit œil chercheur (Chain-Saw, Nystagmus, Tetrachromancy) : ai[0] = lequel des quatre (texture de l'œil).</summary>
+    /// <summary>Small homing eye (Chain-Saw, Nystagmus, Tetrachromancy): ai[0] = which of the four (eye texture).</summary>
     public class MiniEye : ModProjectile
     {
         private static readonly string[] Eyes = { "Astigmageddon", "Exotrexia", "Conjunctivirus", "Cataractacomb" };
@@ -322,7 +322,7 @@ namespace CalamityFandom.Content.Projectiles.Polyphemalus
         }
     }
 
-    /// <summary>Spirale du Nystagmus : un œil par image pendant 36 images, autour du joueur.</summary>
+    /// <summary>Nystagmus spiral: one eye per frame for 36 frames, around the player.</summary>
     public class EyeSpiral : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -350,7 +350,7 @@ namespace CalamityFandom.Content.Projectiles.Polyphemalus
         }
     }
 
-    /// <summary>Mini-Polyphemalus (Tetrachromancy) : suit le curseur tant que le clic est tenu ; éclate en quatre yeux.</summary>
+    /// <summary>Mini-Polyphemalus (Tetrachromancy): follows the cursor as long as the click is held; bursts into four eyes.</summary>
     public class MiniPolyphemalus : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/NPCs/Polyphemalus/Polyphemalus";

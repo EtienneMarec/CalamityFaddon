@@ -22,13 +22,13 @@ using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 namespace CalamityFandom.Content.NPCs.Phytogen
 {
     /// <summary>
-    /// Wiki: Phytogen.txt — boss Hardmode de la Jungle souterraine (route élémentaire). Neutre envers le joueur (il chasse les
-    /// ennemis de la peste) tant qu'il n'est pas touché. 1) enraciné par des bras de lianes accrochés aux blocs : il faut frapper
-    /// les racines ; pétales et brume (plus d'ennemis de la Jungle), boules de sève (Oozed 5 s, Poisoned) ; 2) libre, il
-    /// poursuit le joueur derrière un bouclier à briser (le frapper fait venir Derplings et Jungle Bats ; frapper le cœur :
-    /// plus de sève) ; 3) bouclier plus fin, il creuse le sol comme un Giant Worm ; 4) le bouclier forme une arène autour du
-    /// joueur et de lui, il reste enterré et se soigne entouré d'abeilles. Furieux à la surface ; toutes les 20 s à la surface,
-    /// 0,1 % de chances que Yharon l'avale. Choix : `docs/decisions.md`, lot du 30/11 (12).
+    /// Wiki: Phytogen.txt — Hardmode boss of the underground Jungle (elemental route). Neutral toward the player (it hunts
+    /// plague enemies) as long as it is not hit. 1) rooted by vine arms gripping blocks: the roots must be
+    /// hit; petals and mist (more Jungle enemies), sap balls (Oozed 5 s, Poisoned); 2) free, it
+    /// chases the player behind a shield to break (hitting it brings Derplings and Jungle Bats; hitting the core:
+    /// more sap); 3) thinner shield, it digs through the ground like a Giant Worm; 4) the shield forms an arena around the
+    /// player and itself, it stays buried and heals surrounded by bees. Enraged on the surface; every 20 s on the surface,
+    /// 0.1% chance that Yharon swallows it. Choices: `docs/decisions.md`, batch of 30/11 (12).
     /// </summary>
     [AutoloadBossHead]
     public class Phytogen : ModNPC
@@ -39,7 +39,7 @@ namespace CalamityFandom.Content.NPCs.Phytogen
 
         private ref float Phase => ref NPC.ai[0];
         private ref float Timer => ref NPC.ai[1];
-        /// <summary>1 tant que le joueur ne l'a pas touché (neutre).</summary>
+        /// <summary>1 as long as the player has not hit it (neutral).</summary>
         private ref float Calm => ref NPC.ai[2];
 
         private int shield;
@@ -135,7 +135,7 @@ namespace CalamityFandom.Content.NPCs.Phytogen
             Timer++;
             float share = NPC.life / (float)NPC.lifeMax;
             float newPhase = share > 0.75f ? 1f : share > 0.5f ? 2f : share > 0.25f ? 3f : 4f;
-            // Phase 1 : tant qu'une racine tient
+            // Phase 1: as long as a root holds
             bool rooted = Main.npc.Any(n => n.active && n.type == ModContent.NPCType<PhytogenRoot>() && n.ai[0] == NPC.whoAmI);
             if (Phase == 1f && rooted && newPhase > 1f)
                 newPhase = 1f;
@@ -151,7 +151,7 @@ namespace CalamityFandom.Content.NPCs.Phytogen
             }
             NPC.dontTakeDamage = Phase == 1f && rooted;
 
-            // Neutre : il chasse les ennemis de la peste
+            // Neutral: it hunts plague enemies
             if (Calm == 1f)
             {
                 HuntPlague();
@@ -179,7 +179,7 @@ namespace CalamityFandom.Content.NPCs.Phytogen
                 default:
                     Burrow(4f);
                     Arena();
-                    // Enterré, il se soigne entouré d'abeilles ([choix] 0,4 % de sa vie par seconde)
+                    // Buried, it heals surrounded by bees ([choix] 0.4% of its life per second)
                     if (Collision.SolidCollision(NPC.position, NPC.width, NPC.height) && Timer % 60 == 0 && Main.netMode != NetmodeID.MultiplayerClient)
                     {
                         int heal = NPC.lifeMax / 250;
@@ -202,7 +202,7 @@ namespace CalamityFandom.Content.NPCs.Phytogen
             YharonSnack();
         }
 
-        /// <summary>Neutre : file vers l'ennemi de la peste le plus proche et le dévore au contact.</summary>
+        /// <summary>Neutral: flies to the nearest plague enemy and devours it on contact.</summary>
         private void HuntPlague()
         {
             NPC prey = Main.npc.Where(n => n.active && PhytogenSpawn.IsPlague(n.type) && n.Distance(NPC.Center) < 1600f)
@@ -242,7 +242,7 @@ namespace CalamityFandom.Content.NPCs.Phytogen
             }
         }
 
-        /// <summary>Comme un Giant Worm : vite dans la terre, retombe hors de la terre.</summary>
+        /// <summary>Like a Giant Worm: fast in the ground, falls back outside the ground.</summary>
         private void Burrow(float speed)
         {
             bool inside = Collision.SolidCollision(NPC.position, NPC.width, NPC.height);
@@ -259,7 +259,7 @@ namespace CalamityFandom.Content.NPCs.Phytogen
             }
         }
 
-        /// <summary>Phase 4 : l'arène de bouclier ; le joueur qui en sort est repoussé et blessé.</summary>
+        /// <summary>Phase 4: the shield arena; a player leaving it is pushed back and hurt.</summary>
         private void Arena()
         {
             for (int i = 0; i < 6; i++)
@@ -276,7 +276,7 @@ namespace CalamityFandom.Content.NPCs.Phytogen
             }
         }
 
-        /// <summary>À la surface, toutes les 20 s : 0,1 % de chances que Yharon l'avale (fin du combat, sans butin).</summary>
+        /// <summary>On the surface, every 20 s: 0.1% chance that Yharon swallows it (end of the fight, no loot).</summary>
         private void YharonSnack()
         {
             if (!Enraged || Timer % 1200 != 0 || Main.netMode == NetmodeID.MultiplayerClient || !Main.rand.NextBool(1000))
@@ -286,7 +286,7 @@ namespace CalamityFandom.Content.NPCs.Phytogen
             NPC.netUpdate = true;
         }
 
-        /// <summary>Bouclier (phases 2 et 3) : les dégâts vont au bouclier ; le frapper fait venir Derplings et Jungle Bats.</summary>
+        /// <summary>Shield (phases 2 and 3): damage goes to the shield; hitting it brings Derplings and Jungle Bats.</summary>
         private void HitShield(int damage)
         {
             if (Phase < 2f || Phase > 3f || shield <= 0)
@@ -377,8 +377,8 @@ namespace CalamityFandom.Content.NPCs.Phytogen
     }
 
     /// <summary>
-    /// Racine de Phytogen (phase 1) : bras de liane accroché au bloc le plus proche dans sa direction ; ses dégâts vont à
-    /// Phytogen (même vie) ; contact : dégâts des lianes. ai[0] = Phytogen, ai[1] = numéro de la racine.
+    /// Phytogen root (phase 1): vine arm gripping the nearest block in its direction; its damage goes to
+    /// Phytogen (same life); contact: vine damage. ai[0] = Phytogen, ai[1] = root number.
     /// </summary>
     public class PhytogenRoot : ModNPC
     {
@@ -411,7 +411,7 @@ namespace CalamityFandom.Content.NPCs.Phytogen
                 NPC.active = false;
                 return;
             }
-            // Accroché : le premier bloc solide dans sa direction, à 25 blocs au plus
+            // Gripping: the first solid block in its direction, 25 blocks at most
             if (NPC.localAI[0] == 0f)
             {
                 NPC.localAI[0] = 1f;
@@ -427,7 +427,7 @@ namespace CalamityFandom.Content.NPCs.Phytogen
                 NPC.localAI[2] = at.Y;
             }
             NPC.Center = Vector2.Lerp(boss.Center, new Vector2(NPC.localAI[1], NPC.localAI[2]), 0.85f);
-            // Une racine perd sa prise sous 75 % de la vie du boss : à 4 racines, elles lâchent une à une
+            // A root loses its grip below 75% of the boss's life: at 4 roots, they let go one by one
             if (boss.life < boss.lifeMax * (0.75f + 0.05f * NPC.ai[1]) && boss.life < boss.lifeMax * 0.95f && Main.netMode != NetmodeID.MultiplayerClient)
             {
                 NPC.active = false;
@@ -462,7 +462,7 @@ namespace CalamityFandom.Content.NPCs.Phytogen
         }
     }
 
-    /// <summary>Invocation : secouer un arbre de la Jungle souterraine, ou trois ennemis de la peste à l'écran.</summary>
+    /// <summary>Summoning: shaking a tree of the underground Jungle, or three plague enemies on screen.</summary>
     public class PhytogenSpawn : GlobalTile
     {
         private static HashSet<int> plague;
@@ -473,7 +473,7 @@ namespace CalamityFandom.Content.NPCs.Phytogen
             return plague.Contains(type);
         }
 
-        /// <summary>[choix] « shaking trees » : chaque coup de hache sur un arbre de la Jungle souterraine, 2 %.</summary>
+        /// <summary>[choix] "shaking trees": each axe hit on a tree of the underground Jungle, 2%.</summary>
         public override void KillTile(int i, int j, int type, ref bool fail, ref bool effectOnly, ref bool noItem)
         {
             if (!fail || type != TileID.Trees || !Main.hardMode || Main.netMode == NetmodeID.MultiplayerClient || Phytogen.Alive >= 0)
@@ -488,7 +488,7 @@ namespace CalamityFandom.Content.NPCs.Phytogen
         public override void Unload() => plague = null;
     }
 
-    /// <summary>Apparition naturelle : 3 ennemis de la peste à l'écran dans la Jungle ([choix] une chance sur 6 toutes les 5 s).</summary>
+    /// <summary>Natural spawn: 3 plague enemies on screen in the Jungle ([choix] one chance in 6 every 5 s).</summary>
     public class PhytogenNaturalSpawn : ModSystem
     {
         public override void PostUpdateWorld()
@@ -510,7 +510,7 @@ namespace CalamityFandom.Content.NPCs.Phytogen
         }
     }
 
-    /// <summary>Phase 1 : brume des pétales, plus d'ennemis de la Jungle.</summary>
+    /// <summary>Phase 1: petal mist, more Jungle enemies.</summary>
     public class PhytogenMist : GlobalNPC
     {
         public override void EditSpawnRate(Player player, ref int spawnRate, ref int maxSpawns)
@@ -523,7 +523,7 @@ namespace CalamityFandom.Content.NPCs.Phytogen
         }
     }
 
-    /// <summary>Boule de sève : Oozed 5 s et Poisoned (Expert : Venom et Armor Crunch).</summary>
+    /// <summary>Sap ball: Oozed 5 s and Poisoned (Expert: Venom and Armor Crunch).</summary>
     public class PhytogenSap : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.Bubble;
@@ -547,7 +547,7 @@ namespace CalamityFandom.Content.NPCs.Phytogen
 
         public override void OnHitPlayer(Player target, Player.HurtInfo info)
         {
-            // Oozed (nom de BuffID.OgreSpit dans Terraria)
+            // Oozed (name of BuffID.OgreSpit in Terraria)
             target.AddBuff(BuffID.OgreSpit, 300);
             target.AddBuff(BuffID.Poisoned, 300);
             if (Main.expertMode)
@@ -558,7 +558,7 @@ namespace CalamityFandom.Content.NPCs.Phytogen
         }
     }
 
-    /// <summary>Abeille de Phytogen (phase 4) : vole vers le joueur.</summary>
+    /// <summary>Phytogen bee (phase 4): flies toward the player.</summary>
     public class PhytogenBee : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.Bee;

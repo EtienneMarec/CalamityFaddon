@@ -18,15 +18,15 @@ using EvercoldBuff = CalamityFandom.Content.Buffs.Evercold;
 namespace CalamityFandom.Content.NPCs.SkyAbyss
 {
     /// <summary>
-    /// Wiki: Esserwyrm.txt — superboss-ver de la couche haute du Sky Abyss. Apparaît près des carrés 8 × 8 d'Esseric Ore,
-    /// en fait deux fois le tour, puis chasse les créatures du Sky Abyss (cycle : tour du carré, pause de 5 s, ruée, tour
-    /// d'une cible, retour au carré, 10 s d'attente) sans toucher le joueur tant qu'il ne l'a pas frappé ; les sbires ne le
-    /// visent pas. Frappé : il finit son cycle, puis le combat commence (barre de vie). Phase 1 : poursuite lente avec du feu
-    /// d'Evercold, spirale qui se resserre, 3 ruées qui laissent de la Scalar Stone (Revengeance). À 50 % : grossit 3 s,
-    /// phase 2 très rapide, insensible aux débuffs : tour du joueur en laissant de la Scalar Stone, coins de l'écran d'où
-    /// partent des boules d'Evercold chercheuses, pause de 5 s puis ruée énorme (Revengeance). Se soigne en tuant des
-    /// créatures (table de la page). 6,8 / 8,6 / 10,4 / 12,2 millions de PV.
-    /// Choix : docs/decisions.md, « Esserwyrm ».
+    /// Wiki: Esserwyrm.txt — worm superboss of the upper layer of the Sky Abyss. Appears near the 8 × 8 squares of Esseric Ore,
+    /// circles them twice, then hunts the Sky Abyss creatures (cycle: lap of the square, 5 s pause, dash, lap
+    /// of a target, back to the square, 10 s wait) without touching the player as long as they have not hit it; the minions do not
+    /// target it. Hit: it finishes its cycle, then the fight begins (health bar). Phase 1: slow chase with Evercold
+    /// fire, tightening spiral, 3 dashes that leave Scalar Stone (Revengeance). At 50%: grows for 3 s,
+    /// very fast phase 2, immune to debuffs: laps around the player leaving Scalar Stone, screen corners from which
+    /// homing Evercold balls start, 5 s pause then a huge dash (Revengeance). Heals by killing
+    /// creatures (table from the page). 6.8 / 8.6 / 10.4 / 12.2 million HP.
+    /// Choices: docs/decisions.md, "Esserwyrm".
     /// </summary>
     public class EsserwyrmHead : ModNPC
     {
@@ -80,7 +80,7 @@ namespace CalamityFandom.Content.NPCs.SkyAbyss
         public override void ApplyDifficultyAndPlayerScaling(int numPlayers, float balance, float bossAdjustment) =>
             NPC.lifeMax = (int)(Dv.Dv(6800000, 8600000, 10400000, 12200000) * balance);
 
-        /// <summary>[choix] Rare : 0,004 dans la couche haute (×3 avec Wyrm Alert), un seul à la fois.</summary>
+        /// <summary>[choix] Rare: 0.004 in the upper layer (×3 with Wyrm Alert), only one at a time.</summary>
         public override float SpawnChance(NPCSpawnInfo spawnInfo)
         {
             if (!spawnInfo.Water || !spawnInfo.Player.InModBiome<SkyAbyssUpperBiome>() || NPC.AnyNPCs(Type))
@@ -90,7 +90,7 @@ namespace CalamityFandom.Content.NPCs.SkyAbyss
 
         public override void OnSpawn(Terraria.DataStructures.IEntitySource source)
         {
-            // Au carré d'Esseric Ore le plus proche
+            // At the nearest Esseric Ore square
             nest = NPC.Center;
             float best = float.MaxValue;
             foreach (Point p in SkyAbyssSystem.Nests)
@@ -161,7 +161,7 @@ namespace CalamityFandom.Content.NPCs.SkyAbyss
             NPC.velocity = Vector2.Lerp(NPC.velocity, want, turn);
         }
 
-        /// <summary>Créature du Sky Abyss (ou autre ennemi) la plus proche, ni Hyperfish ni boss.</summary>
+        /// <summary>Nearest Sky Abyss creature (or other enemy), neither Hyperfish nor boss.</summary>
         private NPC FindPrey(float range)
         {
             NPC best = null;
@@ -178,7 +178,7 @@ namespace CalamityFandom.Content.NPCs.SkyAbyss
 
         public override void AI()
         {
-            // État partagé : boss (barre de vie) et cible des sbires une fois provoqué ; dégâts et taille de la phase
+            // Shared state: boss (health bar) and minion target once provoked; phase damage and size
             NPC.boss = Aggro;
             NPC.chaseable = Aggro;
             Music = Aggro ? ModContent.GetInstance<CalamityMod.BiomeManagers.AbyssLayer4Biome>().Music : -1;
@@ -210,8 +210,8 @@ namespace CalamityFandom.Content.NPCs.SkyAbyss
 
             switch (State)
             {
-                // --- Cycle tant qu'il n'est pas (encore) en combat ---
-                case 0: // deux tours du carré
+                // --- Cycle as long as it is not (yet) fighting ---
+                case 0: // two laps of the square
                     angle += 0.035f;
                     Steer(nest + angle.ToRotationVector2() * 240f, 14f, 0.12f);
                     if (Timer >= 360)
@@ -226,7 +226,7 @@ namespace CalamityFandom.Content.NPCs.SkyAbyss
                         Next(2);
                     }
                     break;
-                case 2: // ruée sur la cible la plus proche (créature, ou le joueur s'il l'a provoqué)
+                case 2: // dash at the nearest target (creature, or the player if they provoked it)
                 {
                     Entity target = PassiveTarget();
                     if (Timer == 1 && target != null)
@@ -240,7 +240,7 @@ namespace CalamityFandom.Content.NPCs.SkyAbyss
                         Next(3);
                     break;
                 }
-                case 3: // tour de la cible suivante
+                case 3: // lap around the next target
                 {
                     if (Timer == 1)
                         preyIndex = FindPrey(1600f)?.whoAmI ?? -1;
@@ -254,7 +254,7 @@ namespace CalamityFandom.Content.NPCs.SkyAbyss
                         Next(4);
                     break;
                 }
-                case 4: // ruée vers le carré, puis 10 s d'attente
+                case 4: // dash to the square, then 10 s wait
                     if (Timer < 70)
                         Steer(nest, 22f, 0.1f);
                     else
@@ -274,7 +274,7 @@ namespace CalamityFandom.Content.NPCs.SkyAbyss
                     if (Timer >= 300)
                         Next(11);
                     break;
-                case 11: // spirale qui se resserre
+                case 11: // tightening spiral
                 {
                     float radius = MathHelper.Lerp(650f, 160f, Timer / 240f);
                     angle += 0.06f;
@@ -283,10 +283,10 @@ namespace CalamityFandom.Content.NPCs.SkyAbyss
                         Next(CalamityWorld.revenge ? 12 : 10);
                     break;
                 }
-                case 12: // Revengeance : 3 ruées qui laissent de la Scalar Stone
+                case 12: // Revengeance: 3 dashes that leave Scalar Stone
                     DashAttack(player, 30, 40, 28f);
                     break;
-                case 20: // grossit 3 s, puis phase 2
+                case 20: // grows for 3 s, then phase 2
                     NPC.velocity *= 0.95f;
                     NPC.scale = 1f + 0.35f * Timer / 180f;
                     if (Timer >= 180)
@@ -299,7 +299,7 @@ namespace CalamityFandom.Content.NPCs.SkyAbyss
                     break;
 
                 // --- Phase 2 ---
-                case 21: // tour du joueur en laissant de la Scalar Stone
+                case 21: // laps around the player leaving Scalar Stone
                     angle += 0.075f;
                     Steer(player.Center + angle.ToRotationVector2() * 380f, 32f, 0.25f);
                     if (Timer % 3 == 0)
@@ -310,7 +310,7 @@ namespace CalamityFandom.Content.NPCs.SkyAbyss
                         Next(22);
                     }
                     break;
-                case 22: // coins de l'écran : boules d'Evercold chercheuses
+                case 22: // screen corners: homing Evercold balls
                     if (Timer == 1)
                     {
                         corner = new Vector2(Main.rand.NextBool() ? -1 : 1, Main.rand.NextBool() ? -1 : 1) * new Vector2(900f, 500f);
@@ -328,7 +328,7 @@ namespace CalamityFandom.Content.NPCs.SkyAbyss
                             Next(22);
                     }
                     break;
-                case 23: // Revengeance : 5 s sur place, puis ruée énorme
+                case 23: // Revengeance: 5 s in place, then huge dash
                     if (Timer < 300)
                     {
                         angle += 0.08f;
@@ -346,7 +346,7 @@ namespace CalamityFandom.Content.NPCs.SkyAbyss
                     break;
             }
 
-            // Frappé au milieu du cycle : il le finit (état 4 → 10), puis la phase 2 à 50 %
+            // Hit in the middle of the cycle: it finishes it (state 4 → 10), then phase 2 at 50%
             if (Aggro && !Phase2 && State >= 10 && State < 20 && NPC.life < NPC.lifeMax / 2)
                 Next(20);
             Rotate();
@@ -371,7 +371,7 @@ namespace CalamityFandom.Content.NPCs.SkyAbyss
             return null;
         }
 
-        /// <summary>3 ruées (élan, ruée) qui laissent de la Scalar Stone ; dégâts de ruée.</summary>
+        /// <summary>3 dashes (wind-up, dash) that leave Scalar Stone; dash damage.</summary>
         private void DashAttack(Player player, int windup, int dash, float speed)
         {
             int cycle = windup + dash;
@@ -405,7 +405,7 @@ namespace CalamityFandom.Content.NPCs.SkyAbyss
                 Dv.ProjDamage(200, 400, 600, 800), 0f, Main.myPlayer, homing ? 1f : 0f);
         }
 
-        /// <summary>Morsure d'une créature (serveur) ; s'il la tue, il se soigne (table de la page).</summary>
+        /// <summary>Bite on a creature (server); if it kills it, it heals (table from the page).</summary>
         private void Bite(NPC victim)
         {
             if (Main.netMode == NetmodeID.MultiplayerClient || NPC.localAI[1] > 0f || !NPC.Hitbox.Intersects(victim.Hitbox))
@@ -455,7 +455,7 @@ namespace CalamityFandom.Content.NPCs.SkyAbyss
             EsserwyrmBody.Draw(NPC, Phase2 ? "EsserwyrmHead2" : "EsserwyrmHead", spriteBatch, screenPos, drawColor);
     }
 
-    /// <summary>Segment : suit le précédent (ai[1]), tête ai[2], rang ai[3].</summary>
+    /// <summary>Segment: follows the previous one (ai[1]), head ai[2], rank ai[3].</summary>
     public class EsserwyrmBody : ModNPC
     {
         protected virtual string Sprite => "EsserwyrmBody";
@@ -498,7 +498,7 @@ namespace CalamityFandom.Content.NPCs.SkyAbyss
                 Provoke(head, NPC);
         }
 
-        /// <summary>Un coup d'un joueur (pas d'un autre ennemi) provoque le ver.</summary>
+        /// <summary>A hit from a player (not from another enemy) provokes the worm.</summary>
         public static void Provoke(NPC head, NPC struck = null)
         {
             struck ??= head;
@@ -577,7 +577,7 @@ namespace CalamityFandom.Content.NPCs.SkyAbyss
         protected override int Damage(bool phase2) => phase2 ? Dv.Dv(600, 800, 1000, 1200) : Dv.Dv(400, 600, 800, 1000);
     }
 
-    /// <summary>Feu d'Evercold de l'Esserwyrm (ai0 = 1 : boule lente chercheuse de la phase 2).</summary>
+    /// <summary>Esserwyrm's Evercold fire (ai0 = 1: slow homing ball of phase 2).</summary>
     public class EsserwyrmFire : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -610,8 +610,8 @@ namespace CalamityFandom.Content.NPCs.SkyAbyss
     }
 
     /// <summary>
-    /// Scalar Stone (page de l'Esserwyrm) : bloc plein laissé par l'Esserwyrm, pioche 200 %, rien ne tombe quand on le casse.
-    /// [choix] Image de la Scalar Esseric Brick ; posé seulement dans le Sky Abyss, sur des cases vides, hors de la bordure.
+    /// Scalar Stone (Esserwyrm page): solid block left by the Esserwyrm, pickaxe 200%, nothing drops when broken.
+    /// [choix] Image of the Scalar Esseric Brick; placed only in the Sky Abyss, on empty tiles, away from the border.
     /// </summary>
     public class ScalarStone : ModTile
     {

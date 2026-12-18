@@ -20,12 +20,12 @@ using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 namespace CalamityFandom.Content.NPCs.Pathogen
 {
     /// <summary>
-    /// Wiki: Pathogen.txt — boss Hardmode de la Blood Moon (route élémentaire) : arrive quand deux PNJ de ville meurent pendant
-    /// une Blood Moon. Il se cache derrière les blocs ; il possède deux PNJ de ville (trois en Expert ; pas le Wizard ni
-    /// l'Archmage) qui attaquent le joueur et deviennent des Red Blood Cells après 40 s ; les ennemis tués pendant le combat
-    /// deviennent des White Blood Cells (foncent comme des Cryocores), les bestioles et PNJ passifs des Platelets qui le
-    /// soignent si on ne les tue pas à temps. Bleeding 20 s au contact. Death : se téléporte.
-    /// Choix : `docs/decisions.md`, lot du 30/11 (10).
+    /// Wiki: Pathogen.txt — Hardmode Blood Moon boss (elemental route): arrives when two town NPCs die during
+    /// a Blood Moon. It hides behind blocks; it possesses two town NPCs (three in Expert; not the Wizard or
+    /// the Archmage) that attack the player and become Red Blood Cells after 40 s; enemies killed during the fight
+    /// become White Blood Cells (rush like Cryocores), critters and passive NPCs become Platelets that
+    /// heal it if they are not killed in time. Bleeding 20 s on contact. Death: teleports.
+    /// Choices: `docs/decisions.md`, batch of 30/11 (10).
     /// </summary>
     [AutoloadBossHead]
     public class Pathogen : ModNPC
@@ -102,7 +102,7 @@ namespace CalamityFandom.Content.NPCs.Pathogen
             NPC.timeLeft = 1800;
             Lighting.AddLight(NPC.Center, 0.6f, 0.1f, 0.1f);
 
-            // Se cache derrière les blocs : un nouveau point toutes les 5 s, dans la roche si possible
+            // Hides behind blocks: a new spot every 5 s, inside rock if possible
             if (--MoveTimer <= 0f && Main.netMode != NetmodeID.MultiplayerClient)
             {
                 MoveTimer = 300f;
@@ -122,7 +122,7 @@ namespace CalamityFandom.Content.NPCs.Pathogen
             if (Main.rand.NextBool(3))
                 Dust.NewDustDirect(NPC.position, NPC.width, NPC.height, DustID.Blood, 0f, 0f, 0, default, 1.2f).velocity *= 0.3f;
 
-            // Possession des PNJ de ville
+            // Possession of town NPCs
             if (++PossessTimer >= 60f && Main.netMode != NetmodeID.MultiplayerClient)
             {
                 PossessTimer = 0f;
@@ -174,7 +174,7 @@ namespace CalamityFandom.Content.NPCs.Pathogen
     public class PathogenSystem : ModSystem
     {
         public static bool Downed;
-        /// <summary>PNJ de ville morts pendant la Blood Moon en cours.</summary>
+        /// <summary>Town NPCs that died during the current Blood Moon.</summary>
         public static int TownDeaths;
 
         public override void ClearWorld()
@@ -202,12 +202,12 @@ namespace CalamityFandom.Content.NPCs.Pathogen
         public override void NetReceive(BinaryReader reader) => Downed = reader.ReadBoolean();
     }
 
-    /// <summary>Possession des PNJ de ville, cellules nées des morts pendant le combat, invocation.</summary>
+    /// <summary>Possession of town NPCs, cells born from deaths during the fight, summoning.</summary>
     public class PathogenNPC : GlobalNPC
     {
         public override bool InstancePerEntity => true;
 
-        /// <summary>Images de possession (0 : libre).</summary>
+        /// <summary>Possession frames (0: free).</summary>
         public int Possessed;
 
         private static HashSet<int> immune;
@@ -252,7 +252,7 @@ namespace CalamityFandom.Content.NPCs.Pathogen
                 Dust.NewDustDirect(npc.position, npc.width, npc.height, DustID.Blood, 0f, -1f, 0, default, 1.2f);
             if (Main.netMode == NetmodeID.MultiplayerClient)
                 return;
-            // [choix] Le PNJ possédé lance un caillot de sang sur le joueur le plus proche toutes les 1,5 s
+            // [choix] The possessed NPC throws a blood clot at the nearest player every 1.5 s
             if (Possessed % 90 == 0)
             {
                 Player target = Main.player[npc.FindClosestPlayer()];
@@ -260,7 +260,7 @@ namespace CalamityFandom.Content.NPCs.Pathogen
                     Projectile.NewProjectile(npc.GetSource_FromAI(), npc.Center, npc.DirectionTo(target.Center) * 9f, ModContent.ProjectileType<PathogenClot>(),
                         Dv.ProjDamage(50, 60, 70, 80), 0f, Main.myPlayer);
             }
-            // 40 s : il meurt et devient une Red Blood Cell
+            // 40 s: it dies and becomes a Red Blood Cell
             if (Possessed >= 40 * 60)
             {
                 Possessed = 0;
@@ -273,7 +273,7 @@ namespace CalamityFandom.Content.NPCs.Pathogen
         {
             if (Main.netMode == NetmodeID.MultiplayerClient)
                 return;
-            // Invocation : deux PNJ de ville morts pendant une Blood Moon, en Hardmode
+            // Summoning: two town NPCs dead during a Blood Moon, in Hardmode
             if (npc.townNPC && Main.bloodMoon && Main.hardMode && Pathogen.Alive < 0 && ++PathogenSystem.TownDeaths >= 2)
             {
                 PathogenSystem.TownDeaths = 0;
@@ -284,7 +284,7 @@ namespace CalamityFandom.Content.NPCs.Pathogen
             }
             if (Pathogen.Alive < 0 || npc.type == ModContent.NPCType<Pathogen>() || npc.ModNPC is BloodCell || npc.boss)
                 return;
-            // Pendant le combat : ennemis → White Blood Cells, bestioles et PNJ passifs → Platelets
+            // During the fight: enemies → White Blood Cells, critters and passive NPCs → Platelets
             if (npc.friendly || NPCID.Sets.CountsAsCritter[npc.type] || npc.lifeMax <= 5 || npc.damage == 0)
             {
                 if (!npc.townNPC)
@@ -295,7 +295,7 @@ namespace CalamityFandom.Content.NPCs.Pathogen
         }
     }
 
-    /// <summary>Cellule de Pathogen (bulle teintée, pas de sprite sur le wiki).</summary>
+    /// <summary>Pathogen cell (tinted bubble, no sprite on the wiki).</summary>
     public abstract class BloodCell : ModNPC
     {
         protected abstract Color Tint { get; }
@@ -328,7 +328,7 @@ namespace CalamityFandom.Content.NPCs.Pathogen
         }
     }
 
-    /// <summary>Red Blood Cell : tourne autour du joueur et lance des caillots. [choix] 500 PV, un caillot toutes les 2 s.</summary>
+    /// <summary>Red Blood Cell: circles the player and throws clots. [choix] 500 HP, one clot every 2 s.</summary>
     public class RedBloodCell : BloodCell
     {
         protected override Color Tint => new(220, 40, 40);
@@ -361,7 +361,7 @@ namespace CalamityFandom.Content.NPCs.Pathogen
         }
     }
 
-    /// <summary>White Blood Cell : fonce sur le joueur comme un Cryocore. [choix] 400 PV.</summary>
+    /// <summary>White Blood Cell: rushes at the player like a Cryocore. [choix] 400 HP.</summary>
     public class WhiteBloodCell : BloodCell
     {
         protected override Color Tint => new(235, 235, 235);
@@ -392,7 +392,7 @@ namespace CalamityFandom.Content.NPCs.Pathogen
         public override void OnHitPlayer(Player target, Player.HurtInfo hurtInfo) => target.AddBuff(BuffID.Bleeding, 300);
     }
 
-    /// <summary>Platelet : file vers Pathogen et le soigne de 2 % de sa vie s'il l'atteint. [choix] 100 PV, sans dégâts.</summary>
+    /// <summary>Platelet: flies to Pathogen and heals it for 2% of its life if it reaches it. [choix] 100 HP, no damage.</summary>
     public class Platelet : BloodCell
     {
         protected override Color Tint => new(240, 200, 90);
@@ -426,7 +426,7 @@ namespace CalamityFandom.Content.NPCs.Pathogen
         }
     }
 
-    /// <summary>Caillot de sang (Red Blood Cells, PNJ possédés) : Bleeding 5 s.</summary>
+    /// <summary>Blood clot (Red Blood Cells, possessed NPCs): Bleeding 5 s.</summary>
     public class PathogenClot : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/NPCs/Pathogen/PathogenClot";

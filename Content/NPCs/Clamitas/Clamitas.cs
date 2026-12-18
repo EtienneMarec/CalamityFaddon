@@ -15,29 +15,29 @@ using Terraria.ID;
 using Terraria.ModLoader;
 using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 
-// Lot du 04/12 (125) : Clamitas, mini-boss rare du Brimstone Crag. Butin et éléments : WikiLoot et ElementData, par le nom.
+// Batch of 04/12 (125): Clamitas, rare mini-boss of the Brimstone Crag. Loot and elements: WikiLoot and ElementData, by name.
 
 namespace CalamityFandom.Content.NPCs.Clamitas
 {
     /// <summary>
-    /// Wiki: Clamitas.txt — 5 000 / 10 000 PV (30 000 / 60 000 en Hardmode), contact 70 (120 en Hardmode, +20 % par
-    /// difficulté), projectiles 80 / 120 / 160 / 200, défense 9 999 fermé, 15 ouvert (40 en Hardmode), 35 % de DR, 5 or
-    /// (20 or en Hardmode). Passif et fermé ; au 5e coup, il s'ouvre, devient agressif et donne au joueur le debuff Clamity
-    /// (celui de Calamity : les Clams deviennent agressifs) tant qu'il vit. Toutes les 4 s : téléportation au-dessus du
-    /// joueur puis chute, avec 8 / 10 / 12 / 14 fléchettes de soufre en éventail à l'impact (le plus souvent), ou il se
-    /// referme un moment puis appelle un mur de Brimstone Hellblasts depuis le bord de l'écran. En Hardmode, toutes les
-    /// 3 s en plus : une Brimstone Gigablast tombe d'en haut et éclate en fléchettes vers le bas, ou deux Brimstone
-    /// Fireblasts partent à l'horizontale des deux côtés ; l'écrasement est plus rapide.
-    /// [choix] Apparition : Brimstone Crag, poids 0,01, un seul à la fois. Écrasement 2 fois sur 3 ; téléportation à
-    /// 20 blocs au-dessus du joueur, 1 s de vol puis chute (0,5 s en Hardmode). Mur : 1,5 s fermé puis 9 Hellblasts
-    /// espacées de 4 blocs, d'un côté au hasard à 60 blocs, avec un trou de deux places pour passer. Clamity : tant qu'il
-    /// est agressif, aux joueurs à moins de 150 blocs ; seuls des Clams apparaissent alors autour d'eux (GlobalNPC). Il se
-    /// referme et redevient passif si le joueur meurt ou s'éloigne à plus de 250 blocs. Rancor Burn (immunité) n'existe pas.
-    /// [technique] Pas d'image fermée : coquille assombrie et un peu tassée.
+    /// Wiki: Clamitas.txt — 5,000 / 10,000 HP (30,000 / 60,000 in Hardmode), contact 70 (120 in Hardmode, +20% per
+    /// difficulty), projectiles 80 / 120 / 160 / 200, defense 9,999 closed, 15 open (40 in Hardmode), 35% DR, 5 gold
+    /// (20 gold in Hardmode). Passive and closed; on the 5th hit, it opens, turns aggressive and gives the player the Clamity
+    /// debuff (Calamity's: Clams turn aggressive) as long as it lives. Every 4 s: teleport above the
+    /// player then fall, with 8 / 10 / 12 / 14 sulphur darts in a fan on impact (most often), or it
+    /// closes for a moment then calls a wall of Brimstone Hellblasts from the edge of the screen. In Hardmode, every
+    /// 3 s on top: a Brimstone Gigablast falls from above and bursts into darts downward, or two Brimstone
+    /// Fireblasts fly off horizontally on both sides; the slam is faster.
+    /// [choix] Spawn: Brimstone Crag, weight 0.01, only one at a time. Slam 2 times out of 3; teleport
+    /// 20 blocks above the player, 1 s of flight then fall (0.5 s in Hardmode). Wall: 1.5 s closed then 9 Hellblasts
+    /// 4 blocks apart, from a random side at 60 blocks, with a two-tile gap to get through. Clamity: while it
+    /// is aggressive, to players within 150 blocks; only Clams spawn around them then (GlobalNPC). It
+    /// closes and turns passive again if the player dies or moves more than 250 blocks away. Rancor Burn (immunity) does not exist.
+    /// [technique] No closed image: shell darkened and slightly squashed.
     /// </summary>
     public class Clamitas : ModNPC
     {
-        // ai[0] : 0 passif, 1 agressif ; ai[1] : minuteur des attaques ; ai[2] : attaque en cours ; ai[3] : minuteur Hardmode
+        // ai[0]: 0 passive, 1 aggressive; ai[1]: attack timer; ai[2]: current attack; ai[3]: Hardmode timer
         private int hits;
 
         public bool Aggressive => NPC.ai[0] == 1f;
@@ -128,7 +128,7 @@ namespace CalamityFandom.Content.NPCs.Clamitas
                 return;
             }
 
-            // Clamity tant qu'il est agressif
+            // Clamity as long as it is aggressive
             foreach (Player player in Main.ActivePlayers)
                 if (!player.dead && player.Distance(NPC.Center) < 2400f)
                     player.AddBuff(ModContent.BuffType<Clamity>(), 2);
@@ -171,7 +171,7 @@ namespace CalamityFandom.Content.NPCs.Clamitas
                     NPC.noGravity = true;
                     NPC.velocity.X = 0f;
                     NPC.velocity.Y = Math.Max(NPC.velocity.Y, hardmode ? 18f : 12f);
-                    // traverse les blocs tant qu'il est au-dessus du joueur
+                    // goes through blocks while it is above the player
                     NPC.noTileCollide = NPC.Bottom.Y < target.Top.Y;
                     ++NPC.ai[1];
                     if ((!NPC.noTileCollide && NPC.collideY) || NPC.ai[1] > 180f)
@@ -231,7 +231,7 @@ namespace CalamityFandom.Content.NPCs.Clamitas
             int darts = Dv.Dv(8, 10, 12, 14);
             for (int i = 0; i < darts; i++)
             {
-                // éventail vers le haut, d'un côté à l'autre
+                // upward fan, from one side to the other
                 float angle = MathHelper.Pi + MathHelper.Pi * (i + 0.5f) / darts;
                 Vector2 velocity = angle.ToRotationVector2() * 4f;
                 Projectile.NewProjectile(NPC.GetSource_FromAI(), NPC.Center, velocity, ModContent.ProjectileType<BrimstoneBarrage>(), ProjDamage, 0f, Main.myPlayer, 0f, 0f, 10f);
@@ -268,7 +268,7 @@ namespace CalamityFandom.Content.NPCs.Clamitas
         }
     }
 
-    /// <summary>Brimstone Gigablast de Clamitas : tombe d'en haut et éclate en fléchettes vers le bas à la hauteur du joueur.</summary>
+    /// <summary>Clamitas Brimstone Gigablast: falls from above and bursts into darts downward at the player's height.</summary>
     public class ClamitasGigablast : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/Boss/SCalBrimstoneGigablast";
@@ -294,7 +294,7 @@ namespace CalamityFandom.Content.NPCs.Clamitas
                 Projectile.frame = (Projectile.frame + 1) % Main.projFrames[Type];
             }
             Lighting.AddLight(Projectile.Center, 0.9f, 0f, 0f);
-            // ai[0] = hauteur du joueur au tir
+            // ai[0] = player height when fired
             if (Projectile.Center.Y >= Projectile.ai[0])
                 Projectile.Kill();
         }
@@ -321,7 +321,7 @@ namespace CalamityFandom.Content.NPCs.Clamitas
         }
     }
 
-    /// <summary>Brimstone Fireblast de Clamitas : part à l'horizontale et éclate en fléchettes en fin de course.</summary>
+    /// <summary>Clamitas Brimstone Fireblast: flies off horizontally and bursts into darts at the end of its course.</summary>
     public class ClamitasFireblast : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/Boss/SCalBrimstoneFireblast";
@@ -371,7 +371,7 @@ namespace CalamityFandom.Content.NPCs.Clamitas
         }
     }
 
-    /// <summary>Clamity venu de Clamitas : seuls des Clams apparaissent autour du joueur tant qu'un Clamitas vit.</summary>
+    /// <summary>Clamity from Clamitas: only Clams spawn around the player as long as a Clamitas lives.</summary>
     public class ClamitasSpawns : GlobalNPC
     {
         public override void EditSpawnPool(System.Collections.Generic.IDictionary<int, float> pool, NPCSpawnInfo spawnInfo)

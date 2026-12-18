@@ -23,17 +23,17 @@ using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 namespace CalamityFandom.Content.NPCs.Umbrus
 {
     /// <summary>
-    /// Wiki: Purgatory Arbiter_ Umbrus.txt — superboss de l'Épilogue, après la Boss Rush, invoqué avec Genesis (qui brille
-    /// jusqu'à ce qu'il tombe du ciel). Phase 1, cycle fixe : téléportations qui laissent des Nox Explosions ; chute annoncée
-    /// avec les trajets des Nox Spikes ; ruée sur le joueur en tirant des Nox Comets en vague ; Nox Rifts qui tirent des Nox
-    /// Blasts. Phase 2 : 3 ruées après téléportation (traînée d'explosions) ; éventail de Nox Spikes sur le côté ; va-et-vient
-    /// au-dessus du joueur en faisant pleuvoir des comètes ; immobile, ses mains montent et descendent depuis les coins en
-    /// tirant des épines et des Nox Fireballs ; tourne autour du joueur en tirant des Nox Shards qui cherchent. Paliers
-    /// (normal / Expert / Revengeance / Death) : à l'apparition, 5 anneaux d'épines sur le joueur ; 85/90/95/100 % : invincible
-    /// le temps de vaincre 3 Chaos Constructs ; 75/80/85/90 % : deux attaques de phase 1 à la fois ; 60/65/70/80 % : phase 2
-    /// (voile sombre) ; 45/50/55/80 % : 1/1/1/2 Chaos Constructs invincibles jusqu'à la fin ; 10/10/10/20 % : Nox Ray.
-    /// Umbric Fumes (10 s au contact, explosions, rayon ; 5 s le reste). Dégâts doublés s'il est enragé.
-    /// Choix : `docs/decisions.md`, lot du 01/12 (5). Superboss : pas de Taming.
+    /// Wiki: Purgatory Arbiter_ Umbrus.txt — Epilogue superboss, after the Boss Rush, summoned with Genesis (which glows
+    /// until it falls from the sky). Phase 1, fixed cycle: teleports that leave Nox Explosions; telegraphed fall
+    /// with the paths of the Nox Spikes; dash at the player shooting Nox Comets in a wave; Nox Rifts that shoot Nox
+    /// Blasts. Phase 2: 3 dashes after teleporting (trail of explosions); fan of Nox Spikes from the side; back and forth
+    /// above the player raining comets; motionless, its hands go up and down from the corners
+    /// shooting spikes and Nox Fireballs; circles the player shooting homing Nox Shards. Thresholds
+    /// (normal / Expert / Revengeance / Death): on spawn, 5 rings of spikes on the player; 85/90/95/100%: invincible
+    /// while 3 Chaos Constructs are defeated; 75/80/85/90%: two phase 1 attacks at once; 60/65/70/80%: phase 2
+    /// (dark veil); 45/50/55/80%: 1/1/1/2 Chaos Constructs invincible until the end; 10/10/10/20%: Nox Ray.
+    /// Umbric Fumes (10 s on contact, explosions, ray; 5 s the rest). Damage doubled if it is enraged.
+    /// Choices: `docs/decisions.md`, batch of 01/12 (5). Superboss: no Taming.
     /// </summary>
     [AutoloadBossHead]
     public class Umbrus : ModNPC
@@ -134,17 +134,17 @@ namespace CalamityFandom.Content.NPCs.Umbrus
             NPC.velocity = new Vector2(0f, 20f);
             timer = -120;
             SoundEngine.PlaySound(SoundID.Roar with { Pitch = -0.6f }, NPC.Center);
-            // Death : 3 Chaos Constructs tout de suite
+            // Death: 3 Chaos Constructs right away
             if (DeathMode && Server)
                 SummonConstructs(3, false);
         }
 
-        // ------------------------------------------------------------- dégâts et projectiles
+        // ------------------------------------------------------------- damage and projectiles
 
         private int Big => Dmg(430, 671, 715, 833);
         private int Small => Dmg(350, 560, 592, 608);
 
-        /// <summary>Dégâts de projectile du wiki, Death +33 %, doublés s'il est enragé.</summary>
+        /// <summary>Projectile damage from the wiki, Death +33%, doubled if it is enraged.</summary>
         private int Dmg(int n, int e, int r, int d) =>
             (int)(Dv.ProjDamage(n, e, r, d) * (DeathMode ? 1.33f : 1f) * (Enraged ? 2f : 1f));
 
@@ -192,7 +192,7 @@ namespace CalamityFandom.Content.NPCs.Umbrus
                     Dust.NewDustPerfect(edge, DustID.Shadowflame, Vector2.Zero, 0, default, 2f).noGravity = true;
             }
 
-            // Paliers de vie (normal / Expert / Revengeance / Death)
+            // Life thresholds (normal / Expert / Revengeance / Death)
             float life = NPC.life / (float)NPC.lifeMax * 100f;
             if (Server)
             {
@@ -231,7 +231,7 @@ namespace CalamityFandom.Content.NPCs.Umbrus
             timer++;
             if (timer < 0)
             {
-                // Chute d'apparition puis 5 anneaux d'épines sur le joueur
+                // Spawn fall then 5 rings of spikes on the player
                 NPC.velocity *= 0.96f;
                 if (timer > -110 && timer % 20 == 0 && timer < 0 && Server)
                     SpikeRing(p.Center, 8, 70f);
@@ -255,7 +255,7 @@ namespace CalamityFandom.Content.NPCs.Umbrus
                         NextMove();
                     break;
             }
-            // 75/80/85/90 % : une seconde attaque de phase 1 en même temps
+            // 75/80/85/90%: a second phase 1 attack at the same time
             if (doubleAttacks && !phase2 && secondary >= 0 && move != Move.Constructs)
                 Secondary(p);
             NPC.spriteDirection = p.Center.X > NPC.Center.X ? 1 : -1;
@@ -376,7 +376,7 @@ namespace CalamityFandom.Content.NPCs.Umbrus
                 NextMove();
         }
 
-        /// <summary>Seconde attaque simultanée (75/80/85/90 %) : traînée d'explosions, comètes, épines ou fragments.</summary>
+        /// <summary>Second simultaneous attack (75/80/85/90%): trail of explosions, comets, spikes or shards.</summary>
         private void Secondary(Player p)
         {
             switch (secondary)
@@ -481,7 +481,7 @@ namespace CalamityFandom.Content.NPCs.Umbrus
                 NextMove();
         }
 
-        /// <summary>Nox Ray (10/10/10/20 %) : chargé 1,5 s (visée fixe), tiré 1 s en suivant lentement le joueur ; l'écran tremble.</summary>
+        /// <summary>Nox Ray (10/10/10/20%): charged 1.5 s (fixed aim), fired 1 s slowly following the player; the screen shakes.</summary>
         private void Ray(Player p)
         {
             NPC.velocity *= 0.9f;
@@ -531,10 +531,10 @@ namespace CalamityFandom.Content.NPCs.Umbrus
     }
 
     /// <summary>
-    /// Chaos Construct : comme l'Astrageldon Slime ; ai[0] = Umbrus, ai[1] = 1 : invincible (jusqu'à la fin du combat).
-    /// Sauts vers le joueur, téléportation au-dessus de lui pour l'écraser, 9 Nox Spikes en formes irrégulières, épines vers
-    /// le joueur de plus en plus vite quand sa vie baisse, téléportation près du joueur s'il est trop loin.
-    /// [technique] Les plateformes de brume ne sont pas faites. [choix] Écrasement toutes les 6 s, salve toutes les 4 s.
+    /// Chaos Construct: like the Astrageldon Slime; ai[0] = Umbrus, ai[1] = 1: invincible (until the end of the fight).
+    /// Jumps toward the player, teleports above them to crush them, 9 Nox Spikes in irregular shapes, spikes toward
+    /// the player faster and faster as its life drops, teleports near the player if they are too far.
+    /// [technique] The mist platforms are not done. [choix] Crush every 6 s, volley every 4 s.
     /// </summary>
     public class ChaosConstruct : ModNPC
     {
@@ -586,13 +586,13 @@ namespace CalamityFandom.Content.NPCs.Umbrus
             int small = Dv.ProjDamage(350, 560, 560, 560);
             float speed = Main.getGoodWorld ? 1.25f : 1f;
 
-            // Trop loin : téléportation près du joueur
+            // Too far: teleports near the player
             if (NPC.Distance(p.Center) > 1400f && server)
             {
                 NPC.Center = p.Center + new Vector2(Main.rand.NextFloat(-300f, 300f), -200f);
                 NPC.netUpdate = true;
             }
-            // Écrasement : au-dessus du joueur, puis chute
+            // Crush: above the player, then fall
             if (NPC.ai[2] % 360 == 300 && server)
             {
                 NPC.Center = p.Center + new Vector2(0f, -500f);
@@ -608,12 +608,12 @@ namespace CalamityFandom.Content.NPCs.Umbrus
             if (NPC.velocity.Y == 0f)
                 NPC.velocity.X *= 0.85f;
 
-            // 9 épines en forme irrégulière
+            // 9 spikes in an irregular shape
             if (NPC.ai[2] % 240 == 120 && server)
                 for (int i = 0; i < 9; i++)
                     Projectile.NewProjectile(NPC.GetSource_FromAI(), NPC.Center, (MathHelper.TwoPi * i / 9 + Main.rand.NextFloat(-0.3f, 0.3f)).ToRotationVector2() * Main.rand.NextFloat(5f, 12f) * Umbrus.ProjSpeed,
                         ModContent.ProjectileType<NoxSpike>(), small, 0f, Main.myPlayer);
-            // Épines vers le joueur, plus vite quand sa vie baisse
+            // Spikes toward the player, faster as its life drops
             int rate = (int)MathHelper.Lerp(30f, 90f, NPC.life / (float)NPC.lifeMax);
             if (NPC.ai[2] % rate == 0 && server && Collision.CanHitLine(NPC.Center, 1, 1, p.Center, 1, 1))
                 Projectile.NewProjectile(NPC.GetSource_FromAI(), NPC.Center, NPC.DirectionTo(p.Center) * 12f * Umbrus.ProjSpeed, ModContent.ProjectileType<NoxSpike>(), small, 0f, Main.myPlayer);
@@ -630,7 +630,7 @@ namespace CalamityFandom.Content.NPCs.Umbrus
         }
     }
 
-    /// <summary>Projectile de Umbrus : Umbric Fumes (5 s ; 10 s pour les explosions et le rayon) ; For the worthy : Astral Infection et God Slayer Inferno.</summary>
+    /// <summary>Umbrus projectile: Umbric Fumes (5 s; 10 s for explosions and the ray); For the worthy: Astral Infection and God Slayer Inferno.</summary>
     public abstract class NoxProjectile : ModProjectile
     {
         protected virtual int FumeTime => 300;
@@ -672,7 +672,7 @@ namespace CalamityFandom.Content.NPCs.Umbrus
         public override Color? GetAlpha(Color lightColor) => Color.White;
     }
 
-    /// <summary>Nox Spike : ai[0] > 0 : immobile et inoffensive pendant ai[0] images, puis file vers l'extérieur (anneaux).</summary>
+    /// <summary>Nox Spike: ai[0] > 0: motionless and harmless for ai[0] frames, then flies outward (rings).</summary>
     public class NoxSpike : NoxProjectile
     {
         public override void SetDefaults()
@@ -694,7 +694,7 @@ namespace CalamityFandom.Content.NPCs.Umbrus
         public override bool CanHitPlayer(Player target) => Projectile.ai[0] <= 0f;
     }
 
-    /// <summary>Nox Comet : avance en vague (ai[0] = sens de l'ondulation).</summary>
+    /// <summary>Nox Comet: moves in a wave (ai[0] = direction of the undulation).</summary>
     public class NoxComet : NoxProjectile
     {
         public override void AI()
@@ -721,7 +721,7 @@ namespace CalamityFandom.Content.NPCs.Umbrus
         }
     }
 
-    /// <summary>Nox Fireball : explose (Nox Explosion) au contact d'un joueur ou après 600 px.</summary>
+    /// <summary>Nox Fireball: explodes (Nox Explosion) on contact with a player or after 600 px.</summary>
     public class NoxFireball : NoxProjectile
     {
         protected override int Frames => 6;
@@ -773,7 +773,7 @@ namespace CalamityFandom.Content.NPCs.Umbrus
         public override void AI() => Projectile.rotation = Projectile.velocity.ToRotation();
     }
 
-    /// <summary>Nox Rift : faille près du joueur qui tire des Nox Blasts (ai[0] = joueur visé).</summary>
+    /// <summary>Nox Rift: rift near the player that shoots Nox Blasts (ai[0] = targeted player).</summary>
     public class NoxRift : NoxProjectile
     {
         public override void SetDefaults()
@@ -807,7 +807,7 @@ namespace CalamityFandom.Content.NPCs.Umbrus
         }
     }
 
-    /// <summary>Nox Ray : rayon de 2400 px depuis Umbrus (ai[0]) qui suit lentement le joueur ; 10 s d'Umbric Fumes.</summary>
+    /// <summary>Nox Ray: 2400 px ray from Umbrus (ai[0]) that slowly follows the player; 10 s of Umbric Fumes.</summary>
     public class NoxRay : NoxProjectile
     {
         private const float Length = 2400f;
@@ -878,7 +878,7 @@ namespace CalamityFandom.Content.NPCs.Umbrus
                 Umbrus.Phase2Active = false;
         }
 
-        /// <summary>Phase 2 : « the background becomes covered in a dark veil of smoke » ([choix] voile violet sombre à 35 %).</summary>
+        /// <summary>Phase 2: "the background becomes covered in a dark veil of smoke" ([choix] dark purple veil at 35%).</summary>
         public override void ModifyInterfaceLayers(List<GameInterfaceLayer> layers)
         {
             if (!Umbrus.Phase2Active)
@@ -892,8 +892,8 @@ namespace CalamityFandom.Content.NPCs.Umbrus
     }
 
     /// <summary>
-    /// Invocation : Genesis (l'arme de Calamity) utilisée après la Boss Rush ; elle brille comme Terminus jusqu'à ce qu'il tombe
-    /// du ciel. [choix] 3 s d'utilisation continue, puis il tombe 40 blocs au-dessus du joueur.
+    /// Summoning: Genesis (Calamity's weapon) used after the Boss Rush; it glows like Terminus until it falls
+    /// from the sky. [choix] 3 s of continuous use, then it falls 40 blocks above the player.
     /// </summary>
     public class UmbrusSummon : GlobalItem
     {

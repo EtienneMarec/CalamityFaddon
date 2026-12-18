@@ -15,14 +15,14 @@ using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 namespace CalamityFandom.Content.NPCs.MushroomElemental
 {
     /// <summary>
-    /// Wiki: Mushroom Elemental.txt — élémentaire volant du biome champignon (IA du Granite Elemental), une fois l'Océan
-    /// visité dans ce monde ; plane au-dessus du joueur en laissant tomber des spores ; Confused 3 s. À moins de 50 cases
-    /// d'un Barocrab, il entre dans le crabe (petite animation) et le change en Crabulon (pages Mushroom Elemental et
-    /// Crabulon). Butin et éléments : WikiData (infobox). Choix : docs/decisions.md, « Crabulon : apparition et phase passive ».
+    /// Wiki: Mushroom Elemental.txt — flying elemental of the mushroom biome (Granite Elemental AI), once the Ocean has been
+    /// visited in this world; hovers above the player dropping spores; Confused 3 s. Within 50 tiles
+    /// of a Barocrab, it enters the crab (small animation) and turns it into Crabulon (Mushroom Elemental and
+    /// Crabulon pages). Loot and elements: WikiData (infobox). Choices: docs/decisions.md, "Crabulon : apparition et phase passive".
     /// </summary>
     public class MushroomElemental : ModNPC
     {
-        /// <summary>Barocrab visé (-1 : aucun) ; une fois choisi, l'élémentaire vole vers lui sans attaquer.</summary>
+        /// <summary>Targeted Barocrab (-1: none); once chosen, the elemental flies toward it without attacking.</summary>
         private int crab = -1;
         private int merge;
 
@@ -65,7 +65,7 @@ namespace CalamityFandom.Content.NPCs.MushroomElemental
             bestiaryEntry.Info.Add(new FlavorTextBestiaryInfoElement("Mods.CalamityFandom.NPCs.MushroomElemental.Bestiary"));
         }
 
-        // « spawns in the Glowing Mushroom biome if the player has entered the Ocean Biome previously in their world »
+        // "spawns in the Glowing Mushroom biome if the player has entered the Ocean Biome previously in their world"
         public override float SpawnChance(NPCSpawnInfo spawnInfo)
             => spawnInfo.Player.ZoneGlowshroom && CrabulonSpawnSystem.OceanVisited && !spawnInfo.PlayerInTown ? 0.12f : 0f;
 
@@ -86,7 +86,7 @@ namespace CalamityFandom.Content.NPCs.MushroomElemental
             Lighting.AddLight(NPC.Center, 0.1f, 0.3f, 0.6f);
             bool server = Main.netMode != NetmodeID.MultiplayerClient;
             int barocrab = ModContent.NPCType<Barocrab>();
-            // Cherche un Barocrab à moins de 50 cases (une fois par demi-seconde), sauf si Crabulon est déjà là
+            // Looks for a Barocrab within 50 tiles (once every half second), unless Crabulon is already there
             if (server && crab < 0 && NPC.whoAmI % 30 == Main.GameUpdateCount % 30 && !NPC.AnyNPCs(ModContent.NPCType<Crabulon>()))
             {
                 foreach (NPC n in Main.ActiveNPCs)
@@ -99,7 +99,7 @@ namespace CalamityFandom.Content.NPCs.MushroomElemental
             }
             if (crab < 0)
             {
-                // Spores qui tombent quand il plane au-dessus du joueur
+                // Spores that fall when it hovers above the player
                 if (server && NPC.HasValidTarget && ++NPC.localAI[3] >= 150)
                 {
                     Player p = Main.player[NPC.target];
@@ -113,7 +113,7 @@ namespace CalamityFandom.Content.NPCs.MushroomElemental
                 return true;
             }
 
-            // Fusion : l'élémentaire file vers le crabe, rétrécit et entre dedans ; le crabe ne bouge plus
+            // Fusion: the elemental flies to the crab, shrinks and enters it; the crab stops moving
             NPC target = Main.npc[crab];
             if (!target.active || target.type != barocrab)
             {
@@ -144,7 +144,7 @@ namespace CalamityFandom.Content.NPCs.MushroomElemental
             return false;
         }
 
-        /// <summary>L'élémentaire disparaît dans le crabe, qui devient Crabulon.</summary>
+        /// <summary>The elemental disappears into the crab, which becomes Crabulon.</summary>
         private void Fuse(NPC target)
         {
             Vector2 at = target.Bottom;
@@ -178,7 +178,7 @@ namespace CalamityFandom.Content.NPCs.MushroomElemental
         }
     }
 
-    /// <summary>Spore du Mushroom Elemental : descend lentement en flottant ; Confused 3 s.</summary>
+    /// <summary>Mushroom Elemental spore: slowly floats down; Confused 3 s.</summary>
     public class MushroomSpore : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.TruffleSpore;
@@ -205,11 +205,11 @@ namespace CalamityFandom.Content.NPCs.MushroomElemental
         public override void OnHitPlayer(Player target, Player.HurtInfo info) => target.AddBuff(BuffID.Confused, 180);
     }
 
-    /// <summary>Monde : l'Océan a-t-il été visité (condition d'apparition du Mushroom Elemental) ? Crabulon parti repu ?</summary>
+    /// <summary>World: has the Ocean been visited (Mushroom Elemental spawn condition)? Crabulon left well fed?</summary>
     public class CrabulonSpawnSystem : ModSystem
     {
         public static bool OceanVisited;
-        /// <summary>Crabulon est déjà reparti une fois en laissant de la Delicious Meat (« This event only occurs once »).</summary>
+        /// <summary>Crabulon has already left once leaving Delicious Meat behind ("This event only occurs once").</summary>
         public static bool CrabulonLeft;
 
         public override void ClearWorld() => OceanVisited = CrabulonLeft = false;

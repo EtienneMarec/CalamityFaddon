@@ -12,11 +12,11 @@ using Terraria.Localization;
 using Terraria.ModLoader;
 using Terraria.Utilities;
 
-// PNJ vendeurs du 03/12 : The Turtle et Arc. Feuilles d'animation faites de l'unique image du wiki (docs/SPRITES.md).
+// Vendor NPCs of 03/12: The Turtle and Arc. Animation sheets made from the wiki's single image (docs/SPRITES.md).
 
 namespace CalamityFandom.Content.NPCs.Lot1203Town
 {
-    /// <summary>PNJ vendeur au nom fixe, boutique de la page (noms résolus en jeu ; ce qui n'existe pas est sauté).</summary>
+    /// <summary>Vendor NPC with a fixed name, shop from the page (names resolved in game; what does not exist is skipped).</summary>
     public abstract class WikiVendor : ModNPC
     {
         public const string ShopName = "Shop";
@@ -72,11 +72,11 @@ namespace CalamityFandom.Content.NPCs.Lot1203Town
     }
 
     /// <summary>
-    /// Wiki: The Turtle.txt — PNJ vendeur (250 PV, 15 défense, recul 50 %) toujours nommé Mikey. Arrive dans une maison
-    /// libre après The Wall of Bronze si un joueur porte une armure Spectre complète ; se défend au Rocket Launcher.
-    /// Boutique : Rocket Launcher 10 or, Iron Pickaxe 6 argent, Diamond Robe 5 or, Rocket I 50 cuivre, Artisan Loaf 12 or.
-    /// [choix] Roquettes de 40 dégâts toutes les 30 images ; « porte une armure Spectre » : casque (masque ou capuche),
-    /// robe et pantalon de Spectre, vérifiés sur tous les joueurs.
+    /// Wiki: The Turtle.txt — vendor NPC (250 HP, 15 defense, knockback 50%) always named Mikey. Arrives in a free
+    /// house after The Wall of Bronze if a player wears a full Spectre armor; defends himself with the Rocket Launcher.
+    /// Shop: Rocket Launcher 10 gold, Iron Pickaxe 6 silver, Diamond Robe 5 gold, Rocket I 50 copper, Artisan Loaf 12 gold.
+    /// [choix] 40-damage rockets every 30 frames; "wears a Spectre armor": helmet (mask or hood),
+    /// Spectre robe and pants, checked on all players.
     /// </summary>
     [AutoloadHead]
     public class TheTurtle : WikiVendor
@@ -162,11 +162,11 @@ namespace CalamityFandom.Content.NPCs.Lot1203Town
     }
 
     /// <summary>
-    /// Wiki: Arc.txt — « Polter-Arc », PNJ vendeuse de Hardmode (300 000 PV, 90 défense, pas de recul) toujours nommée
-    /// Polter : arrive après Polterghast si un Town Cat est là ; se défend avec des Phantom Blasts (Moon Burnt =
-    /// Nightwither, 15 s). Boutique de la page ; Keelhaul après The Devourer of Gods.
-    /// [choix] Phantom Blast : âme perdue de Terraria, 120 dégâts, toutes les 30 images ; prix « {{value|0|0|0|0|1}} » du
-    /// Keelhaul lu comme 1 cuivre ; répliques : la page n'en a pas (« info request ») : trois lignes courtes écrites ici.
+    /// Wiki: Arc.txt — "Polter-Arc", Hardmode vendor NPC (300,000 HP, 90 defense, no knockback) always named
+    /// Polter: arrives after Polterghast if a Town Cat is there; defends herself with Phantom Blasts (Moon Burnt =
+    /// Nightwither, 15 s). Shop from the page; Keelhaul after The Devourer of Gods.
+    /// [choix] Phantom Blast: Terraria's lost soul, 120 damage, every 30 frames; Keelhaul price "{{value|0|0|0|0|1}}"
+    /// read as 1 copper; lines: the page has none ("info request"): three short lines written here.
     /// </summary>
     [AutoloadHead]
     public class Arc : WikiVendor
@@ -247,7 +247,7 @@ namespace CalamityFandom.Content.NPCs.Lot1203Town
         }
     }
 
-    /// <summary>Phantom Blast de l'Arc : âme fantôme qui traverse les blocs, Moon Burnt (Nightwither) 15 s.</summary>
+    /// <summary>Arc's Phantom Blast: ghostly soul that goes through blocks, Moon Burnt (Nightwither) 15 s.</summary>
     public class PhantomBlast : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.LostSoulFriendly;

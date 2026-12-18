@@ -12,15 +12,15 @@ using Terraria.ID;
 using Terraria.ModLoader;
 using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 
-// Créatures du 03/12 (2) : Catfish (Sulphurous Sea) et Godslayerling (ciel). Butin et éléments : données du wiki.
+// Creatures of 03/12 (2): Catfish (Sulphurous Sea) and Godslayerling (sky). Loot and elements: wiki data.
 
 namespace CalamityFandom.Content.NPCs.Lot1203
 {
     /// <summary>
-    /// Wiki: Catfish (enemy).txt — Sulphurous Sea, avant le Hardmode : 120 / 240 PV, 12 défense, 30 / 60 dégâts (Poison),
-    /// Irradiated 3 s ; nage paisiblement jusqu'à ce que le joueur approche ou le frappe, puis fonce sur lui. 12 argent.
-    /// [choix] « Knockback 20 % / 28 % » lu comme la part de recul subie (0,2 / 0,28) ; il remarque le joueur à 15 blocs
-    /// (s'il le voit) ; apparition : eau de la Sulphurous Sea, poids 0,15. Hors de l'eau : il retombe et se débat.
+    /// Wiki: Catfish (enemy).txt — Sulphurous Sea, before Hardmode: 120 / 240 HP, 12 defense, 30 / 60 damage (Poison),
+    /// Irradiated 3 s; swims peacefully until the player approaches or hits it, then rushes at them. 12 silver.
+    /// [choix] "Knockback 20% / 28%" read as the share of knockback taken (0.2 / 0.28); it notices the player within 15 blocks
+    /// (if it sees them); spawn: Sulphurous Sea water, weight 0.15. Out of the water: it falls back and flops around.
     /// </summary>
     public class Catfish : ModNPC
     {
@@ -69,7 +69,7 @@ namespace CalamityFandom.Content.NPCs.Lot1203
             Player target = Main.player[NPC.target];
             if (!NPC.wet)
             {
-                // Hors de l'eau : retombe et se débat
+                // Out of the water: falls back and flops around
                 NPC.noGravity = false;
                 NPC.velocity.X *= 0.95f;
                 if (NPC.collideY && Main.rand.NextBool(30))
@@ -86,7 +86,7 @@ namespace CalamityFandom.Content.NPCs.Lot1203
             }
             if (Angry && !target.dead)
             {
-                // Fonce sur le joueur (même hors de l'eau, il ne quitte pas l'eau : il reste sous la surface)
+                // Rushes at the player (even out of the water, it does not leave the water: it stays below the surface)
                 Vector2 goal = target.Center;
                 if (!target.wet)
                     goal.Y = Math.Max(goal.Y, NPC.Center.Y);
@@ -94,7 +94,7 @@ namespace CalamityFandom.Content.NPCs.Lot1203
             }
             else
             {
-                // Nage paisible : va-et-vient
+                // Peaceful swimming: back and forth
                 if (NPC.collideX || ++NPC.ai[1] > 300f)
                 {
                     NPC.ai[1] = 0f;
@@ -124,7 +124,7 @@ namespace CalamityFandom.Content.NPCs.Lot1203
         public override bool PreDraw(SpriteBatch spriteBatch, Vector2 screenPos, Color drawColor)
         {
             Texture2D tex = TextureAssets.Npc[Type].Value;
-            // Sprite du wiki tourné vers la gauche
+            // Wiki sprite facing left
             spriteBatch.Draw(tex, NPC.Center - screenPos, null, NPC.GetAlpha(drawColor), NPC.rotation, tex.Size() / 2f, 1f,
                 NPC.spriteDirection == 1 ? SpriteEffects.FlipHorizontally : SpriteEffects.None, 0f);
             return false;
@@ -132,11 +132,11 @@ namespace CalamityFandom.Content.NPCs.Lot1203
     }
 
     /// <summary>
-    /// Wiki: Godslayerling.txt — créature rare du ciel, post-Moon Lord (« Godseeker Mode ») : 100 PV, 20 défense, immunisé
-    /// à God Slayer Inferno ; vole au hasard sans s'occuper du joueur. Tuée, elle laisse un petit orbe violet immobile qui,
-    /// quelques secondes après, crache très vite des boules de feu dans toutes les directions (200 / 300 / 400 / 500).
-    /// [choix] Apparition : 1 % du tirage dans le ciel après la Moon Lord ; orbe : 3 s d'attente puis 2 s de tir, 2 boules
-    /// toutes les 3 images, vitesse 9, God Slayer Inferno 2 s ; pas attrapable au filet (la page n'en parle pas).
+    /// Wiki: Godslayerling.txt — rare sky creature, post-Moon Lord ("Godseeker Mode"): 100 HP, 20 defense, immune
+    /// to God Slayer Inferno; flies at random ignoring the player. When killed, it leaves a small motionless purple orb that,
+    /// a few seconds later, spits fireballs very fast in all directions (200 / 300 / 400 / 500).
+    /// [choix] Spawn: 1% of the draw in the sky after the Moon Lord; orb: 3 s wait then 2 s of firing, 2 balls
+    /// every 3 frames, speed 9, God Slayer Inferno 2 s; cannot be caught with a net (the page does not mention it).
     /// </summary>
     public class Godslayerling : ModNPC
     {
@@ -172,7 +172,7 @@ namespace CalamityFandom.Content.NPCs.Lot1203
 
         public override void AI()
         {
-            // Vol au hasard, sans s'occuper du joueur
+            // Random flight, ignoring the player
             if (--NPC.ai[0] <= 0f || NPC.collideX || NPC.collideY)
             {
                 NPC.ai[0] = Main.rand.Next(90, 200);
@@ -202,7 +202,7 @@ namespace CalamityFandom.Content.NPCs.Lot1203
         }
     }
 
-    /// <summary>Orbe de la Godslayerling morte : attend 3 s, puis crache des boules de feu dans toutes les directions pendant 2 s.</summary>
+    /// <summary>Orb of the dead Godslayerling: waits 3 s, then spits fireballs in all directions for 2 s.</summary>
     public class GodslayerlingOrb : ModProjectile
     {
         public const int Wait = 180, Spray = 120;
@@ -248,7 +248,7 @@ namespace CalamityFandom.Content.NPCs.Lot1203
         }
     }
 
-    /// <summary>Boule de feu de God Slayer (sprite du wiki, 6 images) : God Slayer Inferno 2 s.</summary>
+    /// <summary>God Slayer fireball (wiki sprite, 6 frames): God Slayer Inferno 2 s.</summary>
     public class EssenceFireball : ModProjectile
     {
         public override void SetStaticDefaults() => Main.projFrames[Type] = 6;
@@ -281,7 +281,7 @@ namespace CalamityFandom.Content.NPCs.Lot1203
         {
             Texture2D tex = TextureAssets.Projectile[Type].Value;
             Rectangle frame = tex.Frame(1, Main.projFrames[Type], 0, Projectile.frame);
-            // Sprite du wiki : la boule en haut, la traînée en dessous
+            // Wiki sprite: the ball at the top, the trail below
             Main.EntitySpriteDraw(tex, Projectile.Center - Main.screenPosition, frame, Color.White, Projectile.rotation,
                 new Vector2(frame.Width / 2f, frame.Width / 2f), 0.8f, SpriteEffects.None);
             return false;

@@ -28,21 +28,21 @@ using Terraria.ModLoader;
 using Terraria.ModLoader.IO;
 using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 
-// La Ruga et Lav'e Rugamarius (mini-boss Godseeker ; Lav'e : addon Polyphemalus), debuff Scorinfestation.
-// Butin et éléments : données du wiki (WikiLoot, système d'éléments).
+// La Ruga and Lav'e Rugamarius (Godseeker mini-bosses; Lav'e: Polyphemalus addon), Scorinfestation debuff.
+// Loot and elements: wiki data (WikiLoot, element system).
 
 namespace CalamityFandom.Content.NPCs.LaRuga
 {
     /// <summary>
-    /// Wiki: La Ruga.txt — mini-boss Godseeker : 110 000 / 220 000 PV, 0 défense, immunisé à tout, 22 cuivre ; contact
-    /// 4 % / 8 % de la vie du joueur. Passif au départ ; à 20 blocs ou s'il est touché, il crie puis court vers le joueur
-    /// sans gravité. Trois coups en 2 s : il s'accroche et frappe 22 fois (1 % / 1,5 %). Sous 50 % : il se craque le cou et
-    /// crie, Obstructed 5 s ; pendant Obstructed il flotte vers le joueur au lieu de courir, et son contact a 5 % de chances
-    /// de donner Scorinfestation (5 min). Apparition rare dans la 4e couche de l'Abyss ; après sa première défaite ou The
-    /// Hive Mind, très rare à la surface la nuit, et alors inoffensif tant qu'on ne l'attaque pas. Clic droit avec du
-    /// Scoria Ore : Lav'e Rugamarius. Pas avec une Deadflower équipée (DeadflowerLaRuga). Mort : il s'efface en criant.
-    /// [choix] Abyss après le Moon Lord (« Godseeker Mode »), poids 0,01 ; surface 0,002 ; un seul à la fois ; il se
-    /// craque le cou toutes les 10 s sous 50 % ; course à 7 avec à-coups, vol à 4 ; Obstructed jusqu'à 60 blocs.
+    /// Wiki: La Ruga.txt — Godseeker mini-boss: 110,000 / 220,000 HP, 0 defense, immune to everything, 22 copper; contact
+    /// 4% / 8% of the player's life. Passive at first; within 20 blocks or if hit, it screams then runs toward the player
+    /// without gravity. Three hits in 2 s: it latches on and strikes 22 times (1% / 1.5%). Below 50%: it cracks its neck and
+    /// screams, Obstructed 5 s; during Obstructed it floats toward the player instead of running, and its contact has a 5% chance
+    /// to inflict Scorinfestation (5 min). Rare spawn in the 4th layer of the Abyss; after its first defeat or The
+    /// Hive Mind, very rare on the surface at night, and then harmless as long as it is not attacked. Right-click with
+    /// Scoria Ore: Lav'e Rugamarius. Not with a Deadflower equipped (DeadflowerLaRuga). Death: it fades away screaming.
+    /// [choix] Abyss after the Moon Lord ("Godseeker Mode"), weight 0.01; surface 0.002; only one at a time; it
+    /// cracks its neck every 10 s below 50%; jerky run at 7, flight at 4; Obstructed up to 60 blocks.
     /// </summary>
     public class LaRuga : ModNPC
     {
@@ -50,7 +50,7 @@ namespace CalamityFandom.Content.NPCs.LaRuga
 
         private State state { get => (State)(int)NPC.ai[0]; set => NPC.ai[0] = (int)value; }
         private ref float Timer => ref NPC.ai[1];
-        /// <summary>Venu à la surface : ne se réveille que si on l'attaque.</summary>
+        /// <summary>Came to the surface: only wakes up if attacked.</summary>
         private bool Surface { get => NPC.ai[2] == 1f; set => NPC.ai[2] = value ? 1f : 0f; }
 
         public static float Contact => CalamityWorld.revenge || Main.expertMode ? 0.08f : 0.04f;
@@ -138,7 +138,7 @@ namespace CalamityFandom.Content.NPCs.LaRuga
                         NPC.velocity = Vector2.Lerp(NPC.velocity, NPC.DirectionTo(target.Center) * 4f, 0.05f);
                     else
                     {
-                        // Course par à-coups (« scuttling »)
+                        // Jerky run ("scuttling")
                         float burst = 0.55f + 0.45f * (float)Math.Abs(Math.Sin(Timer * 0.35f));
                         NPC.velocity = Vector2.Lerp(NPC.velocity, NPC.DirectionTo(target.Center) * 7f * burst, 0.12f);
                     }
@@ -200,7 +200,7 @@ namespace CalamityFandom.Content.NPCs.LaRuga
             return false;
         }
 
-        /// <summary>Clic droit avec du Scoria Ore sur une La Ruga passive : Lav'e Rugamarius à sa place (serveur).</summary>
+        /// <summary>Right-click with Scoria Ore on a passive La Ruga: Lav'e Rugamarius in its place (server).</summary>
         public void Transform()
         {
             if (state != State.Passive)
@@ -216,15 +216,15 @@ namespace CalamityFandom.Content.NPCs.LaRuga
     }
 
     /// <summary>
-    /// Wiki: Lav_e Rugamarius.txt — ver de 22 segments, 600 000 / 645 000 PV (Revengeance), 22 défense, 20 % de DR,
-    /// immunisé à tout. Rampe vers le joueur sans gravité avec des virages serrés. Si le joueur l'évite de peu mais reste à
-    /// portée des bras, les bras du segment le plus proche craquent et s'étendent, puis giflent (5 % / 9,5 % de la vie).
-    /// À 50 % : grand cri, écran assombri jusqu'à la fin ; les bras attrapent alors le joueur et le tirent dans la bouche,
-    /// où il est bloqué et mordu 22 fois (1 % / 1,5 %), 0,02 % / 0,04 % par instant pendant la prise. Tête : 4 % / 8 % au
-    /// contact ; queue : 22. Scorinfestation à 5 %. Vaincu, il ne meurt pas : il tourne en cercle, plonge et disparaît.
-    /// [choix] Bras dessinés repliés (60 % de largeur) puis étendus en 0,4 s ; portée des bras 9 blocs, une attaque toutes
-    /// les 1,5 s ; 15 de vitesse (17 sous 50 %) ; prise : 40 instants de traction puis une morsure tous les 6 instants ;
-    /// segments affaiblis (sprite « Weak ») sous 50 % ; « les lumières s'éteignent » = luminosité réduite de 55 %.
+    /// Wiki: Lav_e Rugamarius.txt — 22-segment worm, 600,000 / 645,000 HP (Revengeance), 22 defense, 20% DR,
+    /// immune to everything. Crawls toward the player without gravity with tight turns. If the player narrowly dodges it but stays
+    /// within reach of the arms, the arms of the nearest segment crack and extend, then slap (5% / 9.5% of life).
+    /// At 50%: loud scream, screen darkened until the end; the arms then grab the player and pull them into the mouth,
+    /// where they are stuck and bitten 22 times (1% / 1.5%), 0.02% / 0.04% per tick during the grab. Head: 4% / 8% on
+    /// contact; tail: 22. Scorinfestation at 5%. Defeated, it does not die: it circles, dives and disappears.
+    /// [choix] Arms drawn folded (60% width) then extended in 0.4 s; arm reach 9 blocks, one attack every
+    /// 1.5 s; speed 15 (17 below 50%); grab: 40 ticks of pulling then a bite every 6 ticks;
+    /// weakened segments ("Weak" sprite) below 50%; "the lights go out" = brightness reduced by 55%.
     /// </summary>
     public class LaveRugamariusHead : ModNPC
     {
@@ -233,7 +233,7 @@ namespace CalamityFandom.Content.NPCs.LaRuga
 
         public bool Leaving => NPC.ai[0] == 1f;
         private ref float Cooldown => ref NPC.ai[1];
-        /// <summary>Segment qui frappe (+1, 0 = aucun) et sa préparation.</summary>
+        /// <summary>Striking segment (+1, 0 = none) and its wind-up.</summary>
         public ref float Arming => ref NPC.ai[2];
         public ref float Windup => ref NPC.ai[3];
         public bool Weak => NPC.life < NPC.lifeMax / 2 || Leaving;
@@ -302,7 +302,7 @@ namespace CalamityFandom.Content.NPCs.LaRuga
             NPC.rotation = NPC.velocity.ToRotation() + MathHelper.PiOver2;
             if (Leaving)
             {
-                // Tourne en cercle, plonge, disparaît
+                // Circles, dives, disappears
                 NPC.localAI[1]++;
                 if (NPC.localAI[1] < 120f)
                     NPC.velocity = NPC.velocity.SafeNormalize(Vector2.UnitY).RotatedBy(0.11f) * 14f;
@@ -334,7 +334,7 @@ namespace CalamityFandom.Content.NPCs.LaRuga
             if (NPC.velocity.Length() < speed * 0.7f)
                 NPC.velocity = NPC.velocity.SafeNormalize(want.SafeNormalize(Vector2.UnitY)) * speed * 0.7f;
 
-            // Bras : le segment le plus proche du joueur, quand il évite la tête de peu
+            // Arms: the segment nearest the player, when they narrowly dodge the head
             if (Arming > 0f)
             {
                 Windup++;
@@ -377,7 +377,7 @@ namespace CalamityFandom.Content.NPCs.LaRuga
 
         public override bool CheckDead() => Defeat(NPC);
 
-        /// <summary>Vaincu : il ne meurt pas, il s'en va (PV à 1, plus de dégâts reçus).</summary>
+        /// <summary>Defeated: it does not die, it leaves (HP at 1, no more damage taken).</summary>
         public static bool Defeat(NPC head)
         {
             if (head.ai[0] != 1f)
@@ -412,7 +412,7 @@ namespace CalamityFandom.Content.NPCs.LaRuga
         public override bool PreDraw(SpriteBatch spriteBatch, Vector2 screenPos, Color drawColor) => LaveRugamariusBody.Draw(NPC, spriteBatch, screenPos, drawColor, 1f, null);
     }
 
-    /// <summary>Segment : suit le précédent (ai[1]), tête ai[2], rang ai[3] ; pas de contact (bras seulement).</summary>
+    /// <summary>Segment: follows the previous one (ai[1]), head ai[2], rank ai[3]; no contact (arms only).</summary>
     public class LaveRugamariusBody : ModNPC
     {
         protected virtual float Gap(NPC previous) => previous.ModNPC is LaveRugamariusHead ? 40f : 36f;
@@ -470,7 +470,7 @@ namespace CalamityFandom.Content.NPCs.LaRuga
             NPC.velocity = Vector2.Zero;
         }
 
-        /// <summary>Bras repliés (60 % de largeur), étendus pendant la préparation du segment qui frappe.</summary>
+        /// <summary>Folded arms (60% width), extended during the striking segment's wind-up.</summary>
         public float ArmStretch()
         {
             NPC head = Main.npc[(int)NPC.ai[2]];
@@ -501,7 +501,7 @@ namespace CalamityFandom.Content.NPCs.LaRuga
         public override void Unload() => weak = null;
     }
 
-    /// <summary>Queue : 22 dégâts au contact (wiki), dessinée sans bras.</summary>
+    /// <summary>Tail: 22 contact damage (wiki), drawn without arms.</summary>
     public class LaveRugamariusTail : LaveRugamariusBody
     {
         protected override float Gap(NPC previous) => 48f;
@@ -518,9 +518,9 @@ namespace CalamityFandom.Content.NPCs.LaRuga
     }
 
     /// <summary>
-    /// Prise (La Ruga accrochée, bras de Lav'e Rugamarius) côté joueur : il est tiré vers la bouche, puis bloqué et mordu
-    /// 22 fois. [technique] Géré par le client du joueur pris (position et vie lui appartiennent) ; dégâts directs (pas
-    /// de temps d'invincibilité entre les 22 morsures).
+    /// Grab (La Ruga latched on, Lav'e Rugamarius's arms) on the player's side: they are pulled toward the mouth, then stuck and bitten
+    /// 22 times. [technique] Handled by the grabbed player's client (position and life belong to it); direct damage (no
+    /// invincibility frames between the 22 bites).
     /// </summary>
     public class GrabPlayer : ModPlayer
     {
@@ -617,17 +617,17 @@ namespace CalamityFandom.Content.NPCs.LaRuga
     }
 
     /// <summary>
-    /// Wiki: La Ruga.txt (« Scorinfestation transformations ») — « gradually converts the player's items into equivalent
-    /// Scoria items until La Ruga is defeated » : épées → Hellfire Flamberge, autres armes de mêlée → Vulcanite Lance, arcs
-    /// → Continental Greatbow, autres armes à distance → Helstorm, magie → Forbidden Sun, Spy → Subduction Slicer, invocation
-    /// et sans classe → Fault Line, blocs → Chaotic Brick, murs → Chaotic Brick Wall, pioches et marteaux → Seismic
-    /// Hampick, haches → Tectonic Truncator, cannes à pêche → Rift Reeler, Coverings → Hadal Mantle, casques → un
-    /// Hydrothermic au hasard, plastrons → Hydrothermic Armor, jambières → Hydrothermic Subligar, potions → Scoria Ore,
-    /// le reste → Scoria Bar. 5 minutes.
-    /// [choix] Un objet toutes les 10 s (inventaire et équipement porté, ni pièces ni objet tenu à la souris) ; « until La
-    /// Ruga is defeated » lu comme réversible : les objets d'origine sont gardés (sauvegardés avec le personnage) et rendus
-    /// à la prochaine défaite de La Ruga ou de Lav'e Rugamarius (à sa place si l'objet Scoria y est encore, sinon l'objet
-    /// Scoria est repris ailleurs dans l'inventaire et l'original donné).
+    /// Wiki: La Ruga.txt ("Scorinfestation transformations") — "gradually converts the player's items into equivalent
+    /// Scoria items until La Ruga is defeated": swords → Hellfire Flamberge, other melee weapons → Vulcanite Lance, bows
+    /// → Continental Greatbow, other ranged weapons → Helstorm, magic → Forbidden Sun, Spy → Subduction Slicer, summon
+    /// and classless → Fault Line, blocks → Chaotic Brick, walls → Chaotic Brick Wall, pickaxes and hammers → Seismic
+    /// Hampick, axes → Tectonic Truncator, fishing rods → Rift Reeler, Coverings → Hadal Mantle, helmets → a random
+    /// Hydrothermic one, chestplates → Hydrothermic Armor, leggings → Hydrothermic Subligar, potions → Scoria Ore,
+    /// the rest → Scoria Bar. 5 minutes.
+    /// [choix] One item every 10 s (inventory and worn equipment, no coins nor item held by the mouse); "until La
+    /// Ruga is defeated" read as reversible: the original items are kept (saved with the character) and given back
+    /// at the next defeat of La Ruga or Lav'e Rugamarius (in place if the Scoria item is still there, otherwise the Scoria
+    /// item is taken back elsewhere in the inventory and the original given).
     /// </summary>
     public class Scorinfestation : ModBuff
     {
@@ -717,7 +717,7 @@ namespace CalamityFandom.Content.NPCs.LaRuga
             ModContent.ItemType<HydrothermicHeadSummon>(), WikiRecipes.ResolveItem("Chaotic Brick"), WikiRecipes.ResolveItem("Chaotic Brick Wall"),
         });
 
-        /// <summary>Équivalent Scoria d'un objet (tableau de la page La Ruga).</summary>
+        /// <summary>Scoria equivalent of an item (table from the La Ruga page).</summary>
         public static int ScoriaFor(Item item)
         {
             if (item.headSlot >= 0 && !item.vanity)
@@ -772,7 +772,7 @@ namespace CalamityFandom.Content.NPCs.LaRuga
                     where[slot] = original.Clone();
                     continue;
                 }
-                // Objet Scoria déplacé : on le reprend où il est (s'il y est), puis on rend l'original
+                // Scoria item moved: take it back where it is (if it is there), then give back the original
                 Item moved = Player.inventory.Concat(Player.armor).FirstOrDefault(i => i.type == converted);
                 if (moved != null)
                     moved.TurnToAir();
@@ -814,7 +814,7 @@ namespace CalamityFandom.Content.NPCs.LaRuga
         public override void Unload() => scoriaTypes = null;
     }
 
-    /// <summary>Défaites de La Ruga (et Lav'e Rugamarius), assombrissement de Lav'e sous 50 %, clic droit au Scoria Ore.</summary>
+    /// <summary>Defeats of La Ruga (and Lav'e Rugamarius), Lav'e's darkening below 50%, right-click with Scoria Ore.</summary>
     public class LaRugaSystem : ModSystem
     {
         public static int Defeats;
@@ -886,7 +886,7 @@ namespace CalamityFandom.Content.NPCs.LaRuga
             }
         }
 
-        /// <summary>Client : demande la transformation au serveur (en solo, directement).</summary>
+        /// <summary>Client: asks the server for the transformation (in single player, directly).</summary>
         public static void Request(int npcIndex)
         {
             if (Main.netMode == NetmodeID.SinglePlayer)
@@ -909,7 +909,7 @@ namespace CalamityFandom.Content.NPCs.LaRuga
         }
     }
 
-    /// <summary>Clic droit sur une La Ruga passive avec du Scoria Ore en main : un minerai consommé, Lav'e Rugamarius.</summary>
+    /// <summary>Right-click on a passive La Ruga with Scoria Ore in hand: one ore consumed, Lav'e Rugamarius.</summary>
     public class LaRugaScoriaPlayer : ModPlayer
     {
         public override void PostUpdate()

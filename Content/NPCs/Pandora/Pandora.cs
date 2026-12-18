@@ -20,16 +20,16 @@ using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 namespace CalamityFandom.Content.NPCs.Pandora
 {
     /// <summary>
-    /// Wiki: Pandora_ the Hypnotized Witch.txt — boss Hardmode, partout : invoquée par un Skeletron Mask dans un Ashen Chest
-    /// renommé « Infernal_Fire.exe » pendant une Blood Moon. Se téléporte près du joueur pour attaquer. Salves de Shadow Balls
-    /// (1/2/3) et de boules de feu (2/3/4) qui poursuivent un moment (Daybroken) ; après 5 (4 en Expert) salves : murs de
-    /// lasers (gauche-droite, haut-bas, gauche-droite, haut-bas, les 4), puis lasers concentrés en éventail (3/6, Marked),
-    /// puis pluie d'étoiles 5 s avec 2/4 Nebula Blazes. Nebula Blazes (1/2 par attaque, 10 au plus : à 10, elles partent dans
-    /// toutes les directions puis poursuivent ; Shadowflame). Phase 2 à 50/60/70 % (rouge et noire) : étoiles pendant les
-    /// murs et les lasers ; après la 3e salve, elle se place sous le joueur et tire 2/3 éventails de lasers qui visent devant
-    /// lui. Expert : murs plus rapides et répétés 2 fois, lasers plus rapides. Revengeance : Baby Skeletron Head.exe en
-    /// phase 2 après la 1re salve (1 à la fois, 2 en Death) ; lasers concentrés pendant les murs.
-    /// Choix : `docs/decisions.md`, lot du 01/12 (1).
+    /// Wiki: Pandora_ the Hypnotized Witch.txt — Hardmode boss, anywhere: summoned by a Skeletron Mask in an Ashen Chest
+    /// renamed "Infernal_Fire.exe" during a Blood Moon. Teleports near the player to attack. Volleys of Shadow Balls
+    /// (1/2/3) and fireballs (2/3/4) that chase for a while (Daybroken); after 5 (4 in Expert) volleys: walls of
+    /// lasers (left-right, top-bottom, left-right, top-bottom, all 4), then concentrated lasers in a fan (3/6, Marked),
+    /// then a star rain for 5 s with 2/4 Nebula Blazes. Nebula Blazes (1/2 per attack, 10 at most: at 10, they go off in
+    /// all directions then chase; Shadowflame). Phase 2 at 50/60/70% (red and black): stars during the
+    /// walls and lasers; after the 3rd volley, she gets under the player and fires 2/3 fans of lasers aimed in front of
+    /// them. Expert: faster walls repeated twice, faster lasers. Revengeance: Baby Skeletron Head.exe in
+    /// phase 2 after the 1st volley (1 at a time, 2 in Death); concentrated lasers during the walls.
+    /// Choices: `docs/decisions.md`, batch of 01/12 (1).
     /// </summary>
     [AutoloadBossHead]
     public class Pandora : ModNPC
@@ -131,7 +131,7 @@ namespace CalamityFandom.Content.NPCs.Pandora
                 NPC.netUpdate = true;
             }
 
-            // Nebula Blazes à 10 : parties dans toutes les directions
+            // Nebula Blazes at 10: sent off in all directions
             UpdateBlazes();
 
             timer++;
@@ -169,7 +169,7 @@ namespace CalamityFandom.Content.NPCs.Pandora
                     break;
                 case State.FollowBelow:
                 {
-                    // Phase 2, après la 3e salve : sous le joueur, éventails de lasers qui visent devant lui
+                    // Phase 2, after the 3rd volley: under the player, fans of lasers aimed in front of them
                     Vector2 below = p.Center + new Vector2(0f, 280f);
                     NPC.velocity = (below - NPC.Center) * 0.12f;
                     Stars(p);
@@ -221,7 +221,7 @@ namespace CalamityFandom.Content.NPCs.Pandora
                 Projectile.NewProjectile(NPC.GetSource_FromAI(), NPC.Center, v, shadow ? ModContent.ProjectileType<PandoraShadowBall>() : ModContent.ProjectileType<PandoraFireball>(),
                     shadow ? Dv.ProjDamage(100, 150, 200, 250) : Dv.ProjDamage(50, 75, 100, 125), 0f, Main.myPlayer);
             }
-            // [choix] Nebula Blazes à partir de 80 % de vie : 1 (2 en Expert) par salve
+            // [choix] Nebula Blazes from 80% life: 1 (2 in Expert) per volley
             if (NPC.life < NPC.lifeMax * 0.8f)
                 SpawnBlazes(Expert ? 2 : 1);
         }
@@ -230,7 +230,7 @@ namespace CalamityFandom.Content.NPCs.Pandora
         {
             int special = specialIndex % 3;
             specialIndex++;
-            // Revengeance, phase 2, après la 1re salve : Baby Skeletron Head.exe (1 à la fois, 2 en Death)
+            // Revengeance, phase 2, after the 1st volley: Baby Skeletron Head.exe (1 at a time, 2 in Death)
             if (CalamityWorld.revenge && phase2 && special == 0 && Server
                 && NPC.CountNPCS(ModContent.NPCType<BabySkeletronHead>()) < (CalamityWorld.death ? 2 : 1))
                 NPC.NewNPC(NPC.GetSource_FromAI(), (int)NPC.Center.X, (int)NPC.Center.Y, ModContent.NPCType<BabySkeletronHead>());
@@ -250,7 +250,7 @@ namespace CalamityFandom.Content.NPCs.Pandora
             NPC.netUpdate = true;
         }
 
-        /// <summary>Murs : vagues gauche-droite, haut-bas, gauche-droite, haut-bas, les 4 (2 fois en Expert).</summary>
+        /// <summary>Walls: waves left-right, top-bottom, left-right, top-bottom, all 4 (twice in Expert).</summary>
         private void LaserWalls(Player p)
         {
             int gap = Expert ? 70 : 100;
@@ -277,7 +277,7 @@ namespace CalamityFandom.Content.NPCs.Pandora
                 Next(State.Barrage);
         }
 
-        /// <summary>Deux murs face à face (axis 0 : de gauche et de droite ; 1 : du haut et du bas), un trou de 4 lasers chacun.</summary>
+        /// <summary>Two facing walls (axis 0: from left and right; 1: from top and bottom), each with a gap of 4 lasers.</summary>
         private void Wall(Player p, int axis, float speed)
         {
             const int count = 30;
@@ -300,7 +300,7 @@ namespace CalamityFandom.Content.NPCs.Pandora
             }
         }
 
-        /// <summary>Lasers concentrés en éventail ; <paramref name="predict"/> : visent où le joueur va.</summary>
+        /// <summary>Concentrated lasers in a fan; <paramref name="predict"/>: aim where the player is going.</summary>
         private void FocusedVolley(Player p, int count, bool predict)
         {
             SoundEngine.PlaySound(SoundID.Item72, NPC.Center);
@@ -389,11 +389,11 @@ namespace CalamityFandom.Content.NPCs.Pandora
     }
 
     /// <summary>
-    /// Wiki: Baby Skeletron Head_exe.txt — serviteur de Pandora (Revengeance) : 399 PV, 999 de défense, 80 % de réduction,
-    /// insensible aux debuffs ; vole lentement vers le joueur comme le Dungeon Guardian en crachant du feu grégeois de
-    /// près (Dragon Fire 3 s) et tire des lasers concentrés de loin ; contact : Whispering Death 1 s (5 s en Death).
-    /// [technique] « Les projectiles à tête chercheuse le visent en priorité » n'est pas fait. [choix] Feu toutes les 8
-    /// images à moins de 300 px, laser toutes les 90 images au-delà de 500 px.
+    /// Wiki: Baby Skeletron Head_exe.txt — Pandora's servant (Revengeance): 399 HP, 999 defense, 80% reduction,
+    /// immune to debuffs; flies slowly toward the player like the Dungeon Guardian, spitting Greek fire up
+    /// close (Dragon Fire 3 s) and shooting concentrated lasers from afar; contact: Whispering Death 1 s (5 s in Death).
+    /// [technique] "Homing projectiles target it first" is not done. [choix] Fire every 8
+    /// frames within 300 px, laser every 90 frames beyond 500 px.
     /// </summary>
     public class BabySkeletronHead : ModNPC
     {
@@ -453,7 +453,7 @@ namespace CalamityFandom.Content.NPCs.Pandora
             target.AddBuff(ModContent.BuffType<WhisperingDeath>(), CalamityWorld.death ? 300 : 60);
     }
 
-    /// <summary>Boule qui poursuit le joueur 1,5 s puis file droit ; dessinée en poussière.</summary>
+    /// <summary>Ball that chases the player for 1.5 s then flies straight; drawn as dust.</summary>
     public abstract class PandoraHoming : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -495,7 +495,7 @@ namespace CalamityFandom.Content.NPCs.Pandora
             target.AddBuff(BuffID.Daybreak, Dv.Dv(90, 180, 360, 360));
     }
 
-    /// <summary>Laser d'un mur : file droit, dessiné en trait rouge.</summary>
+    /// <summary>Wall laser: flies straight, drawn as a red line.</summary>
     public class PandoraWallLaser : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -518,7 +518,7 @@ namespace CalamityFandom.Content.NPCs.Pandora
         }
     }
 
-    /// <summary>Laser concentré (ai[0] : 0 violet, 1 rouge, couleur seulement) ; Marked.</summary>
+    /// <summary>Concentrated laser (ai[0]: 0 purple, 1 red, color only); Marked.</summary>
     public class PandoraFocusedLaser : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -567,8 +567,8 @@ namespace CalamityFandom.Content.NPCs.Pandora
     }
 
     /// <summary>
-    /// Nebula Blaze : tourne autour de Pandora (ai[0] = elle, ai[1] = angle) ; à 10, part dans toutes les directions
-    /// (localAI[1] = 1) puis poursuit le joueur après 1 s ; Shadowflame 2,5 s (4 s en Expert).
+    /// Nebula Blaze: circles Pandora (ai[0] = her, ai[1] = angle); at 10, goes off in all directions
+    /// (localAI[1] = 1) then chases the player after 1 s; Shadowflame 2.5 s (4 s in Expert).
     /// </summary>
     public class NebulaBlaze : ModProjectile
     {
@@ -614,7 +614,7 @@ namespace CalamityFandom.Content.NPCs.Pandora
         public override Color? GetAlpha(Color lightColor) => Color.White;
     }
 
-    /// <summary>Feu grégeois du Baby Skeletron Head.exe : tombe et brûle (Dragon Fire 3 s).</summary>
+    /// <summary>Baby Skeletron Head.exe's Greek fire: falls and burns (Dragon Fire 3 s).</summary>
     public class PandoraGreekFire : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -643,8 +643,8 @@ namespace CalamityFandom.Content.NPCs.Pandora
     }
 
     /// <summary>
-    /// Invocation : un Skeletron Mask dans un Ashen Chest renommé « Infernal_Fire.exe », pendant une Blood Moon (le masque est
-    /// consommé). [choix] Coffres vérifiés toutes les secondes ; Pandora apparaît au-dessus du joueur le plus proche du coffre.
+    /// Summoning: a Skeletron Mask in an Ashen Chest renamed "Infernal_Fire.exe", during a Blood Moon (the mask is
+    /// consumed). [choix] Chests checked every second; Pandora appears above the player closest to the chest.
     /// </summary>
     public class PandoraSystem : ModSystem
     {

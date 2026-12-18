@@ -14,14 +14,14 @@ using Terraria.Utilities;
 namespace CalamityFandom.Content.NPCs.WetRat
 {
     /// <summary>
-    /// Wiki: Wet Rat.txt — PNJ vendeur de Hardmode (30 000 PV, 5 de défense) toujours nommé Wednesday : se trouve dans la 4e
-    /// couche de l'Abyss après The Forbidden Lantern, puis s'installe dans une maison libre ; se défend avec The Watered Pew
-    /// Pew ; ne prend aucun dégât dans l'Abyss. Boutique : The Watered Pew Pew (« {{value|0|0|0|0|1}} » = 1 cuivre, comme le
-    /// Keelhaul d'Arc). Répliques de la page (« rat noises »).
-    /// [choix] Apparition : poids 0,05 dans la 4e couche tant qu'il n'a pas été trouvé ; « trouvé » = apparu une fois (le
-    /// monde s'en souvient, il revient ensuite comme un PNJ de ville). « Dans l'Abyss » = le joueur le plus proche (à moins
-    /// de 60 blocs) est dans l'Abyss. Pas de logement partagé « comme un animal de compagnie » (règles de Terraria), et les
-    /// répliques de bonheur deviennent des répliques selon l'endroit (Abyss / Enfers). Tirs de 32 dégâts (ceux de l'arme).
+    /// Wiki: Wet Rat.txt — Hardmode vendor NPC (30,000 HP, 5 defense) always named Wednesday: found in the 4th
+    /// layer of the Abyss after The Forbidden Lantern, then moves into a free house; defends itself with The Watered Pew
+    /// Pew; takes no damage in the Abyss. Shop: The Watered Pew Pew ("{{value|0|0|0|0|1}}" = 1 copper, like
+    /// Arc's Keelhaul). Lines from the page ("rat noises").
+    /// [choix] Spawn: weight 0.05 in the 4th layer as long as it has not been found; "found" = appeared once (the
+    /// world remembers it, it then comes back like a town NPC). "In the Abyss" = the nearest player (within
+    /// 60 blocks) is in the Abyss. No shared housing "like a pet" (Terraria's rules), and the
+    /// happiness lines become location lines (Abyss / Underworld). 32 damage shots (those of the weapon).
     /// </summary>
     [AutoloadHead]
     public class WetRat : WikiVendor
@@ -120,7 +120,7 @@ namespace CalamityFandom.Content.NPCs.WetRat
         }
     }
 
-    /// <summary>Le Wet Rat a-t-il été trouvé dans ce monde (il revient ensuite comme un PNJ de ville) ?</summary>
+    /// <summary>Has the Wet Rat been found in this world (it then comes back like a town NPC)?</summary>
     public class WetRatSystem : ModSystem
     {
         public static bool Found;

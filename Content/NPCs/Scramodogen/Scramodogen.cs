@@ -18,14 +18,14 @@ using Terraria.ModLoader.IO;
 namespace CalamityFandom.Content.NPCs.Scramodogen
 {
     /// <summary>
-    /// Wiki: Scramodogen.txt — Cryogen vert (aussi la variante « Modicum » de la page Cryogen, section Challenges) : 15 000 PV,
-    /// 45 de défense, bouclier de 500 PV. Invoqué avec une Cryo Key dans la forêt en surface, une fois Cryogen, Pathogen et
-    /// Pyrogen vaincus (<see cref="ScramodogenSummon"/>). Phase 1 : vole lentement, tire des scram shards (45). Phase 2, bouclier
-    /// brisé : plus rapide, scramo flames (60, « fire debuff » = On Fire!). Phase 3 sous 5 000 PV : bien plus rapide, un peu
-    /// plus petit, scam cards (100). Lâche le Scramodogen's Soul.
-    /// [choix] Mêmes PV dans toutes les difficultés (« 15000 health to be exact ») ; 50 de dégâts au contact ; cadences et
-    /// vitesses ; phase 3 au tiers de la vie (5 000 sur 15 000) ; cartes dessinées (pas d'image sur le wiki), flammes en
-    /// poussière verte. Taming (absent de la page) : le mener dans la Jungle en surface (le Cryogen vert), 3 s cumulées.
+    /// Wiki: Scramodogen.txt — green Cryogen (also the "Modicum" variant of the Cryogen page, Challenges section): 15,000 HP,
+    /// 45 defense, 500 HP shield. Summoned with a Cryo Key in the surface forest, once Cryogen, Pathogen and
+    /// Pyrogen are defeated (<see cref="ScramodogenSummon"/>). Phase 1: flies slowly, shoots scram shards (45). Phase 2, shield
+    /// broken: faster, scramo flames (60, "fire debuff" = On Fire!). Phase 3 below 5,000 HP: much faster, slightly
+    /// smaller, scam cards (100). Drops Scramodogen's Soul.
+    /// [choix] Same HP in all difficulties ("15000 health to be exact"); 50 contact damage; rates and
+    /// speeds; phase 3 at a third of its life (5,000 out of 15,000); cards drawn (no image on the wiki), flames as
+    /// green dust. Taming (missing from the page): lead it into the surface Jungle (the green Cryogen), 3 cumulative s.
     /// </summary>
     [AutoloadBossHead]
     public class Scramodogen : ModNPC
@@ -35,7 +35,7 @@ namespace CalamityFandom.Content.NPCs.Scramodogen
         private ref float Timer => ref NPC.ai[1];
         private ref float Counter => ref NPC.ai[2];
 
-        /// <summary>Phase : 1 tant que le bouclier tient, 2 ensuite, 3 sous un tiers de la vie.</summary>
+        /// <summary>Phase: 1 as long as the shield holds, 2 afterwards, 3 below a third of its life.</summary>
         public int Phase => !ShieldAlive ? (NPC.life <= NPC.lifeMax / 3 ? 3 : 2) : 1;
 
         private bool ShieldAlive
@@ -128,7 +128,7 @@ namespace CalamityFandom.Content.NPCs.Scramodogen
                 SoundEngine.PlaySound(SoundID.Roar, NPC.Center);
                 NPC.netUpdate = true;
             }
-            // Phase 3 : « grows slightly smaller »
+            // Phase 3: "grows slightly smaller"
             float targetScale = phase == 3 ? 0.8f : 1f;
             NPC.scale = MathHelper.Lerp(NPC.scale, targetScale, 0.05f);
             NPC.rotation += phase == 3 ? 0.12f : 0.03f;
@@ -159,7 +159,7 @@ namespace CalamityFandom.Content.NPCs.Scramodogen
                 Projectile.NewProjectile(NPC.GetSource_FromAI(), NPC.Center, velocity, type, damage, 0f, Main.myPlayer);
         }
 
-        /// <summary>Phase 1 : vole lentement vers le joueur, trois scram shards en éventail toutes les 1,5 s.</summary>
+        /// <summary>Phase 1: flies slowly toward the player, three scram shards in a fan every 1.5 s.</summary>
         private void PhaseOne()
         {
             Fly(Target.Center + new Vector2(0f, -200f), 4f, 30f);
@@ -172,7 +172,7 @@ namespace CalamityFandom.Content.NPCs.Scramodogen
             }
         }
 
-        /// <summary>Phase 2 : plus rapide ; cinq scramo flames toutes les secondes, anneau de 12 scram shards toutes les 3 s.</summary>
+        /// <summary>Phase 2: faster; five scramo flames every second, ring of 12 scram shards every 3 s.</summary>
         private void PhaseTwo()
         {
             Fly(Target.Center + new Vector2((float)Math.Sin(Timer / 60f) * 300f, -220f), 9f, 18f);
@@ -191,7 +191,7 @@ namespace CalamityFandom.Content.NPCs.Scramodogen
             }
         }
 
-        /// <summary>Phase 3 : ruées vers le joueur (3 puis une pause), trois scam cards toutes les 50 images.</summary>
+        /// <summary>Phase 3: dashes at the player (3 then a pause), three scam cards every 50 frames.</summary>
         private void PhaseThree()
         {
             if (Counter < 3f)
@@ -260,7 +260,7 @@ namespace CalamityFandom.Content.NPCs.Scramodogen
         }
     }
 
-    /// <summary>Bouclier d'éclats verts (500 PV) : suit Scramodogen, qui ne prend pas de dégâts tant qu'il tient.</summary>
+    /// <summary>Green shard shield (500 HP): follows Scramodogen, which takes no damage as long as it holds.</summary>
     public class ScramodogenShield : ModNPC
     {
         public override void SetStaticDefaults()
@@ -322,7 +322,7 @@ namespace CalamityFandom.Content.NPCs.Scramodogen
         }
     }
 
-    /// <summary>Scram shard : éclat vert (45 dégâts).</summary>
+    /// <summary>Scram shard: green shard (45 damage).</summary>
     public class ScramShard : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/NPCs/Scramodogen/ScramodogenShard";
@@ -346,7 +346,7 @@ namespace CalamityFandom.Content.NPCs.Scramodogen
         public override Color? GetAlpha(Color lightColor) => Color.Lerp(lightColor, Color.White, 0.5f);
     }
 
-    /// <summary>Scramo flame : flamme verte (60 dégâts, On Fire! 4 s), en poussière.</summary>
+    /// <summary>Scramo flame: green flame (60 damage, On Fire! 4 s), as dust.</summary>
     public class ScramoFlame : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/NPCs/Scramodogen/ScramodogenShard";
@@ -376,7 +376,7 @@ namespace CalamityFandom.Content.NPCs.Scramodogen
         public override void OnHitPlayer(Player target, Player.HurtInfo info) => target.AddBuff(BuffID.OnFire, 4 * 60);
     }
 
-    /// <summary>Scam card : carte qui tourne (100 dégâts), dessinée (pas d'image sur le wiki).</summary>
+    /// <summary>Scam card: spinning card (100 damage), drawn (no image on the wiki).</summary>
     public class ScamCard : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/NPCs/Scramodogen/ScramodogenShard";
@@ -411,10 +411,10 @@ namespace CalamityFandom.Content.NPCs.Scramodogen
     }
 
     /// <summary>
-    /// Wiki: Scramodogens soul.txt — lâché par Scramodogen ; clic droit : « this soul is special a green esscence you feel ».
-    /// Équipé : 2 cœurs de plus (+40 PV max), ailes vertes qui tiennent 15 s, et des orbes vertes qui protègent des chutes.
-    /// [choix] Ailes : celles de la Leaf Wings (vertes) avec 15 s de vol ; orbes = poussière verte en chute, pas de dégâts de
-    /// chute ; rareté Lime, 4 pièces d'or ; nom « Scramodogen's Soul » (texte des pages, le titre est « Scramodogens soul »).
+    /// Wiki: Scramodogens soul.txt — dropped by Scramodogen; right-click: "this soul is special a green esscence you feel".
+    /// Equipped: 2 more hearts (+40 max HP), green wings that last 15 s, and green orbs that protect from falls.
+    /// [choix] Wings: those of the Leaf Wings (green) with 15 s of flight; orbs = green dust while falling, no fall
+    /// damage; Lime rarity, 4 gold coins; name "Scramodogen's Soul" (text of the pages, the title is "Scramodogens soul").
     /// </summary>
     public class ScramodogensSoul : ModItem
     {
@@ -451,7 +451,7 @@ namespace CalamityFandom.Content.NPCs.Scramodogen
         }
     }
 
-    /// <summary>Temps de vol de l'âme : 15 s (remplace celui des Leaf Wings, après le calcul des équipements).</summary>
+    /// <summary>Soul's flight time: 15 s (replaces that of the Leaf Wings, after the equipment is computed).</summary>
     public class ScramodogenSoulPlayer : ModPlayer
     {
         public bool Equipped;
@@ -465,7 +465,7 @@ namespace CalamityFandom.Content.NPCs.Scramodogen
         }
     }
 
-    /// <summary>Scramodogen est-il vaincu dans ce monde (sauvegardé).</summary>
+    /// <summary>Is Scramodogen defeated in this world (saved).</summary>
     public class ScramodogenSystem : ModSystem
     {
         public static bool Downed;
@@ -486,9 +486,9 @@ namespace CalamityFandom.Content.NPCs.Scramodogen
     }
 
     /// <summary>
-    /// Invocation : la Cryo Key (qui ne s'utilise que dans la neige chez Calamity) s'utilise aussi dans la forêt en surface une
-    /// fois Cryogen, Pathogen et Pyrogen vaincus, et y fait apparaître Scramodogen au lieu de Cryogen. Dans la neige, la nuit,
-    /// après l'Elemental Ending : Supreme Cryogen au lieu de Cryogen.
+    /// Summoning: the Cryo Key (only usable in the snow in Calamity) can also be used in the surface forest once
+    /// Cryogen, Pathogen and Pyrogen are defeated, and spawns Scramodogen there instead of Cryogen. In the snow, at night,
+    /// after the Elemental Ending: Supreme Cryogen instead of Cryogen.
     /// </summary>
     public class ScramodogenSummon : ModSystem
     {
@@ -505,7 +505,7 @@ namespace CalamityFandom.Content.NPCs.Scramodogen
                 (orig_CanUseItem orig, CryoKey self, Player player) => CanSummon(player) || orig(self, player));
             MonoModHooks.Add(typeof(CryoKey).GetMethod(nameof(CryoKey.UseItem)), (orig_UseItem orig, CryoKey self, Player player) =>
             {
-                // Supreme Cryogen (Content/NPCs/SupremeCryogen) : neige, nuit, après l'Elemental Ending
+                // Supreme Cryogen (Content/NPCs/SupremeCryogen): snow, night, after the Elemental Ending
                 if (SupremeCryogen.SupremeCryogenSystem.CanSummon(player))
                 {
                     CalamityUtils.SpawnBossUsingItem(player, ModContent.NPCType<SupremeCryogen.SupremeCryogen>(), SoundID.Roar);
