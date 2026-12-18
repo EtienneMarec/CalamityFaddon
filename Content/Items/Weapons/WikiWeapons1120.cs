@@ -18,13 +18,13 @@ using Terraria.ID;
 using Terraria.Localization;
 using Terraria.ModLoader;
 
-// Lot AP (20/11) : armes du wiki dont la recette est faisable (recettes du wiki, éléments par le système d'éléments).
+// Batch AP (20/11): wiki weapons whose recipe is doable (wiki recipes, elements through the elements system).
 
 namespace CalamityFandom.Content.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki: Jake.txt — épée qui frappe en continu, sans projectile ni animation : seulement ses dégâts énormes. Tuer un
-    /// ennemi fait apparaître au-dessus du joueur un des messages de la page, au hasard.
+    /// Wiki: Jake.txt — sword that strikes continuously, with no projectile or animation: only its huge damage. Killing an
+    /// enemy makes one of the page's messages appear above the player, at random.
     /// </summary>
     public class Jake : ModItem
     {
@@ -57,9 +57,9 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
     }
 
     /// <summary>
-    /// Wiki: RGB Graydron.txt — amélioration du Graydron (Murasama) : mêmes entailles électriques vers le curseur (montante,
-    /// grande montante électrique, descendante), aux couleurs qui changent sans cesse ; 50 % de critique, vraie mêlée.
-    /// [choix] Le projectile d'entaille de la Murasama de Calamity, recoloré en arc-en-ciel.
+    /// Wiki: RGB Graydron.txt — upgrade of the Graydron (Murasama): same electric slashes towards the cursor (rising,
+    /// big electric rising, descending), in constantly changing colours; 50% crit, true melee.
+    /// [choix] The slash projectile of Calamity's Murasama, recoloured in rainbow.
     /// </summary>
     public class RGBGraydron : ModItem
     {
@@ -92,11 +92,11 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
     }
 
     /// <summary>
-    /// Wiki: Totality Tides.txt — l'arme apparaît au curseur (boule d'énergie exo) et projette des tirs exo dans la direction
-    /// boule - joueur : Exobeam (explose), Exo Arrow (chercheuse, éclair vers le bas), Exo Vortex (lent, tentacules
-    /// chercheuses), Exo Rammer (trois charges, fléchettes chercheuses), Exo Scythe (8 faux en étoile au contact). Boule
-    /// parfaitement centrée sur le joueur : +200 % de dégâts et tirs dans tous les sens.
-    /// [choix] Un tir au hasard parmi les cinq à chaque utilisation (8 images) ; « centrée » = à moins de 24 px.
+    /// Wiki: Totality Tides.txt — the weapon appears at the cursor (exo energy ball) and projects exo shots in the direction
+    /// ball - player: Exobeam (explodes), Exo Arrow (homing, lightning downwards), Exo Vortex (slow, homing
+    /// tentacles), Exo Rammer (three charges, homing darts), Exo Scythe (8 scythes in a star on contact). Ball
+    /// perfectly centred on the player: +200% damage and shots in all directions.
+    /// [choix] A random shot among the five on each use (8 frames); "centred" = within 24 px.
     /// </summary>
     public class TotalityTides : ModItem
     {
@@ -133,10 +133,10 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
 namespace CalamityFandom.Content.Items.Weapons.Typeless
 {
     /// <summary>
-    /// Wiki: Bazooka.txt — arme sans classe : une roquette qui tombe au bout d'une demi-seconde et explose au contact d'un
-    /// ennemi ou d'un bloc ; 1 % de la vie de la cible s'ajoute aux dégâts ; tire des Grenade Shells ; deux tirs seulement
-    /// par combat de boss ; jamais de critique.
-    /// [choix] Vie actuelle de la cible ; explosion de 80 px de rayon.
+    /// Wiki: Bazooka.txt — classless weapon: a rocket that falls after half a second and explodes on contact with an
+    /// enemy or a block; 1% of the target's life is added to the damage; fires Grenade Shells; only two shots
+    /// per boss fight; never crits.
+    /// [choix] Target's current life; 80 px radius explosion.
     /// </summary>
     public class Bazooka : ModItem
     {
@@ -178,10 +178,10 @@ namespace CalamityFandom.Content.Items.Weapons.Typeless
     }
 
     /// <summary>
-    /// Butin de la page de l'Ogscule : Demon Eye, 10 %, « while a full set of Ebonwood Chair is equipped », et rien si un
-    /// emplacement d'apparence est occupé (Notes). [choix] Des chaises ne s'équipent pas : au moins 3 Ebonwood Chairs dans
-    /// l'inventaire et les 3 emplacements d'apparence d'armure vides. Sa recette du wiki demande la bannière d'un ennemi
-    /// qui n'existe pas (Ogsculian Burrower) : seule cette source compte.
+    /// Loot from the Ogscule page: Demon Eye, 10%, "while a full set of Ebonwood Chair is equipped", and nothing if a
+    /// vanity slot is occupied (Notes). [choix] Chairs cannot be equipped: at least 3 Ebonwood Chairs in the
+    /// inventory and the 3 armour vanity slots empty. Its wiki recipe asks for the banner of an enemy
+    /// that doesn't exist (Ogsculian Burrower): only this source counts.
     /// </summary>
     public class OgsculeDrop : GlobalNPC
     {
@@ -197,7 +197,7 @@ namespace CalamityFandom.Content.Items.Weapons.Typeless
         }
     }
 
-    /// <summary>Tirs de Bazooka pendant le combat de boss en cours (remis à zéro quand il n'y a plus de boss).</summary>
+    /// <summary>Bazooka shots during the current boss fight (reset when there is no boss left).</summary>
     public class BazookaPlayer : ModPlayer
     {
         public int BossShots;
@@ -210,10 +210,10 @@ namespace CalamityFandom.Content.Items.Weapons.Typeless
     }
 
     /// <summary>
-    /// Wiki: Ogscule.txt — arme sans classe tenue sur le joueur ; maintenue, elle invoque des rayons ogsculiens dans des
-    /// directions au hasard, qu'on peut un peu diriger. En pré-Hardmode, elle ne fait rien (« seems to do nothing? »,
-    /// « A rival demonic entity is holding back its power »). Critique impossible à augmenter.
-    /// [choix] Un rayon tous les 12 images, 40 images de vie, qui tourne vers le curseur (0,03 rad par image).
+    /// Wiki: Ogscule.txt — classless weapon held over the player; held down, it summons ogsculian beams in random
+    /// directions, which can be steered a little. In pre-Hardmode, it does nothing ("seems to do nothing?",
+    /// "A rival demonic entity is holding back its power"). Crit cannot be increased.
+    /// [choix] A beam every 12 frames, 40 frames of life, turning towards the cursor (0.03 rad per frame).
     /// </summary>
     public class Ogscule : ModItem
     {
@@ -261,7 +261,7 @@ namespace CalamityFandom.Content.Items.Weapons.Typeless
 namespace CalamityFandom.Content.Items.Ammo
 {
     /// <summary>
-    /// Wiki: Grenade Shells.txt — munitions réservées au Bazooka, vendues par l'Arms Dealer quand le joueur a un Bazooka.
+    /// Wiki: Grenade Shells.txt — ammo reserved for the Bazooka, sold by the Arms Dealer when the player has a Bazooka.
     /// </summary>
     public class GrenadeShells : ModItem
     {
@@ -298,9 +298,9 @@ namespace CalamityFandom.Content.Items.Ammo
 namespace CalamityFandom.Content.Items.Weapons.Ranged
 {
     /// <summary>
-    /// Wiki: Ghoststreaker.txt — crée 4 lignes (900 dégâts par seconde) et tire des balles très rapides dessus (1100).
-    /// [choix] Comme la Stringstreaker : lignes de 800 px à ±2° et ±6° vers le curseur pendant le tir (une frappe toutes
-    /// les 6 images = 90 par frappe) ; une balle par ligne à chaque tir ; utilise des balles.
+    /// Wiki: Ghoststreaker.txt — creates 4 lines (900 damage per second) and fires very fast bullets along them (1100).
+    /// [choix] Like the Stringstreaker: 800 px lines at ±2° and ±6° towards the cursor while firing (one hit every
+    /// 6 frames = 90 per hit); one bullet per line on each shot; uses bullets.
     /// </summary>
     public class Ghoststreaker : ModItem
     {
@@ -345,8 +345,8 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
 namespace CalamityFandom.Content.Items.Weapons.Magic
 {
     /// <summary>
-    /// Wiki: Wisdom of Survival.txt — livre de sorts (1200 dégâts, 120 mana, 90 images) sans description.
-    /// [choix] Une grande orbe d'eau lente qui traverse tout et se divise en 6 gouttes chercheuses à sa disparition.
+    /// Wiki: Wisdom of Survival.txt — spell tome (1200 damage, 120 mana, 90 frames) without a description.
+    /// [choix] A big slow water orb that goes through everything and splits into 6 homing drops when it vanishes.
     /// </summary>
     public class WisdomofSurvival : ModItem
     {
@@ -375,12 +375,12 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
 namespace CalamityFandom.Content.Items.Weapons.Summon
 {
     /// <summary>
-    /// Wiki: Terreye Staff.txt — 4 places : un trio de Floating Biomass au-dessus du joueur. Près d'un ennemi, l'un fonce
-    /// dessus en semant des chercheurs terra, le deuxième reste à distance et crache un flot de flammes terra, le troisième
-    /// tourne vite autour en tirant des rayons terra vers l'intérieur. Clic droit maintenu 5 s sur un ennemi : un sigil
-    /// grandit, puis les trois foncent ensemble sur lui (ils arrivent en même temps), 10 à 20 disques terra partent au
-    /// hasard et deux cœurs terra tombent (10 PV au contact). Un seul trio à la fois.
-    /// [choix] Les trois arrivent en 20 images ; impact à 500 % des dégâts du sbire.
+    /// Wiki: Terreye Staff.txt — 4 slots: a trio of Floating Biomass above the player. Near an enemy, one rushes
+    /// at it sowing terra homing shots, the second stays at a distance and spits a stream of terra flames, the third
+    /// circles quickly around firing terra beams inwards. Right click held 5 s on an enemy: a sigil
+    /// grows, then the three rush at it together (they arrive at the same time), 10 to 20 terra discs fly off at
+    /// random and two terra hearts fall (10 HP on contact). Only one trio at a time.
+    /// [choix] The three arrive in 20 frames; impact at 500% of the minion's damage.
     /// </summary>
     public class TerreyeStaff : WikiMinionStaff
     {
@@ -416,7 +416,7 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
                     Projectile.NewProjectile(source, target.Center, Vector2.Zero, ModContent.ProjectileType<TerreyeSigil>(), damage, knockback, player.whoAmI, target.whoAmI);
                 return false;
             }
-            // Un seul trio : les anciens disparaissent
+            // Only one trio: the old ones vanish
             foreach (Projectile p in Main.projectile)
                 if (p.active && p.owner == player.whoAmI && p.type == type)
                     p.Kill();
@@ -435,9 +435,9 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
     }
 
     /// <summary>
-    /// Wiki: The Dreaming Ghost.txt — 4 places par paire : un papillon violet qui fonce sur les ennemis et sème des éclats
-    /// de cristal, un rose immobile qui tire une nuée de balles sakura. Chaque violet : +10 % de dégâts ; chaque rose : +2
-    /// régénération.
+    /// Wiki: The Dreaming Ghost.txt — 4 slots per pair: a purple butterfly that rushes at enemies and sows crystal
+    /// shards, a motionless pink one that fires a swarm of sakura bullets. Each purple: +10% damage; each pink: +2
+    /// regeneration.
     /// </summary>
     public class TheDreamingGhost : WikiMinionStaff
     {
@@ -464,14 +464,14 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
         }
     }
 
-    /// <summary>Floating Biomass (Terreye Staff) : ai[0] = rôle (0 fonce, 1 flammes à distance, 2 tourne autour) ; ai[1] = impact du sigil.</summary>
+    /// <summary>Floating Biomass (Terreye Staff): ai[0] = role (0 rushes, 1 ranged flames, 2 circles around); ai[1] = sigil impact.</summary>
     public class FloatingBiomass : WikiMinion
     {
         public override string Texture => "CalamityFandom/Content/Projectiles/Summon/FloatingBiomass";
         protected override int BuffType => ModContent.BuffType<Buffs.TerreyesBuff>();
         protected override float Slots => 4f / 3f;
 
-        /// <summary>Cible du sigil et images restantes avant l'impact (posés par le sigil).</summary>
+        /// <summary>Sigil target and frames left before impact (set by the sigil).</summary>
         public int ConvergeTarget = -1, ConvergeTime;
 
         public override void AI()
@@ -488,7 +488,7 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
                     ConvergeTarget = -1;
                     return;
                 }
-                // Arrive pile au bout de ConvergeTime images, quelle que soit la distance
+                // Arrives exactly after ConvergeTime frames, whatever the distance
                 Projectile.velocity = (t.Center - Projectile.Center) / ConvergeTime;
                 Projectile.rotation = Projectile.velocity.ToRotation();
                 if (--ConvergeTime == 0 && role == 0 && Projectile.owner == Main.myPlayer)
@@ -510,21 +510,21 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
             switch (role)
             {
                 case 0:
-                    // Fonce sur la cible en semant des chercheurs terra
+                    // Rushes at the target sowing terra homing shots
                     if (Projectile.localAI[0] % 30 == 0)
                         Projectile.velocity = Projectile.SafeDirectionTo(target.Center) * 18f;
                     if (mine && Projectile.localAI[0] % 12 == 0)
                         Projectile.NewProjectile(source, Projectile.Center, Main.rand.NextVector2Circular(4f, 4f), ModContent.ProjectileType<TerraSeeker>(), Projectile.damage / 3, 0f, Projectile.owner);
                     break;
                 case 1:
-                    // À distance, flot de flammes terra
+                    // At a distance, stream of terra flames
                     Vector2 spot = target.Center + (Projectile.Center - target.Center).SafeNormalize(Vector2.UnitY) * 260f;
                     Projectile.velocity = Vector2.Lerp(Projectile.velocity, (spot - Projectile.Center) * 0.08f, 0.2f);
                     if (mine && Projectile.localAI[0] % 5 == 0)
                         Projectile.NewProjectile(source, Projectile.Center, Projectile.SafeDirectionTo(target.Center).RotatedByRandom(0.15f) * 11f, ModContent.ProjectileType<TerraFlame>(), Projectile.damage / 4, 0f, Projectile.owner);
                     break;
                 default:
-                    // Tourne vite autour de la cible en tirant des rayons vers l'intérieur
+                    // Circles the target quickly firing beams inwards
                     float angle = Projectile.localAI[0] * 0.12f;
                     Vector2 orbit = target.Center + angle.ToRotationVector2() * 180f;
                     Projectile.velocity = (orbit - Projectile.Center) * 0.3f;
@@ -556,7 +556,7 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
         }
     }
 
-    /// <summary>Sigil du Terreye Staff : grandit 5 s tant que le clic droit est maintenu sur l'ennemi, puis lance la convergence.</summary>
+    /// <summary>Terreye Staff sigil: grows for 5 s while right click is held on the enemy, then starts the convergence.</summary>
     public class TerreyeSigil : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/Magic/TerraSigil";
@@ -630,7 +630,7 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
         }
     }
 
-    /// <summary>Flamme terra (Floating Biomass) : traverse 2 ennemis, poussière verte.</summary>
+    /// <summary>Terra flame (Floating Biomass): goes through 2 enemies, green dust.</summary>
     public class TerraFlame : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -655,7 +655,7 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
         }
     }
 
-    /// <summary>Disque terra (convergence du Terreye Staff).</summary>
+    /// <summary>Terra disc (Terreye Staff convergence).</summary>
     public class TerraDisk : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.LightDisc;
@@ -678,7 +678,7 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
         public override Color? GetAlpha(Color lightColor) => new Color(120, 255, 120, 200);
     }
 
-    /// <summary>Cœur terra : tombe, rend 10 PV au joueur qui le touche.</summary>
+    /// <summary>Terra heart: falls, gives 10 HP back to the player who touches it.</summary>
     public class TarraHeart : ModProjectile
     {
         public override string Texture => "CalamityMod/Items/Materials/LivingShard";
@@ -713,7 +713,7 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
         }
     }
 
-    /// <summary>Papillon violet (The Dreaming Ghost) : fonce sur les ennemis, éclats de cristal au contact.</summary>
+    /// <summary>Purple butterfly (The Dreaming Ghost): rushes at enemies, crystal shards on contact.</summary>
     public class PurpleCrystallineButterfly : WikiMinion
     {
         public override string Texture => "CalamityFandom/Content/Projectiles/Summon/PurpleCrystallineButterfly";
@@ -753,7 +753,7 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
         }
     }
 
-    /// <summary>Papillon rose (The Dreaming Ghost) : reste sur place et tire une nuée de balles sakura.</summary>
+    /// <summary>Pink butterfly (The Dreaming Ghost): stays in place and fires a swarm of sakura bullets.</summary>
     public class PinkCrystallineButterfly : WikiMinion
     {
         public override string Texture => "CalamityFandom/Content/Projectiles/Summon/PinkCrystallineButterfly";
@@ -770,7 +770,7 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
                 Idle();
                 return;
             }
-            // Immobile pendant l'attaque
+            // Motionless during the attack
             Projectile.velocity *= 0.85f;
             if (Projectile.owner == Main.myPlayer && ++Projectile.ai[0] % 8 == 0)
                 Projectile.NewProjectile(Projectile.GetSource_FromThis(), Projectile.Center, Projectile.SafeDirectionTo(target.Center).RotatedByRandom(0.35f) * 12f,
@@ -786,7 +786,7 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
         }
     }
 
-    /// <summary>Balle sakura (papillon rose) : chercheuse.</summary>
+    /// <summary>Sakura bullet (pink butterfly): homing.</summary>
     public class SakuraBullet : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Projectiles/Summon/SakuraBullet";
@@ -820,7 +820,7 @@ namespace CalamityFandom.Content.Buffs
         protected override int MinionType => ModContent.ProjectileType<Items.Weapons.Summon.FloatingBiomass>();
     }
 
-    /// <summary>Chaque papillon violet : +10 % de dégâts ; chaque rose : +2 régénération.</summary>
+    /// <summary>Each purple butterfly: +10% damage; each pink: +2 regeneration.</summary>
     public class ResurrectionButterflyBuff : WikiMinionBuff
     {
         public override string Texture => "CalamityFandom/Content/Buffs/Wiki/ResurrectionButterflyBuff";
@@ -837,7 +837,7 @@ namespace CalamityFandom.Content.Buffs
 
 namespace CalamityFandom.Content.Projectiles.Melee
 {
-    /// <summary>Entaille du RGB Graydron : celle de la Murasama de Calamity, en couleurs qui défilent.</summary>
+    /// <summary>RGB Graydron slash: Calamity's Murasama one, in cycling colours.</summary>
     public class RGBGraydronSlash : MurasamaSlash
     {
         public override string Texture => "CalamityMod/Projectiles/Melee/MurasamaSlash";
@@ -859,7 +859,7 @@ namespace CalamityFandom.Content.Projectiles.Melee
         public override void PostAI() => Lighting.AddLight(Projectile.Center, Main.hslToRgb(Main.GlobalTimeWrappedHourly * 1.5f % 1f, 1f, 0.6f).ToVector3() * 2f);
     }
 
-    /// <summary>Boule exo de la Totality Tides : suit le curseur et projette les tirs exo dans la direction boule - joueur.</summary>
+    /// <summary>Totality Tides exo ball: follows the cursor and projects the exo shots in the direction ball - player.</summary>
     public class TotalityBall : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Items/Weapons/Melee/TotalityTides";
@@ -919,7 +919,7 @@ namespace CalamityFandom.Content.Projectiles.Melee
         }
     }
 
-    /// <summary>Base des tirs exo de la Totality Tides : mêlée, couleur exo.</summary>
+    /// <summary>Base of the Totality Tides exo shots: melee, exo colour.</summary>
     public abstract class TotalityShot : ModProjectile
     {
         public override void SetDefaults()
@@ -943,7 +943,7 @@ namespace CalamityFandom.Content.Projectiles.Melee
         public override Color? GetAlpha(Color lightColor) => Color.White;
     }
 
-    /// <summary>Exobeam : tout droit, explosion exo au contact d'un ennemi ou d'un bloc.</summary>
+    /// <summary>Exobeam: straight, exo explosion on contact with an enemy or a block.</summary>
     public class TotalityExobeam : TotalityShot
     {
         public override string Texture => "CalamityMod/Projectiles/Melee/Exobeam";
@@ -957,7 +957,7 @@ namespace CalamityFandom.Content.Projectiles.Melee
         }
     }
 
-    /// <summary>Exo Arrow : cherche vite les ennemis ; au contact, un éclair exo tombe sur la cible.</summary>
+    /// <summary>Exo Arrow: quickly homes on enemies; on contact, an exo lightning bolt falls on the target.</summary>
     public class TotalityExoArrow : TotalityShot
     {
         public override string Texture => "CalamityMod/Projectiles/Ranged/ExoCrystalArrow";
@@ -975,7 +975,7 @@ namespace CalamityFandom.Content.Projectiles.Melee
         }
     }
 
-    /// <summary>Éclair exo (Exo Arrow) : tombe tout droit, traverse.</summary>
+    /// <summary>Exo lightning (Exo Arrow): falls straight down, goes through.</summary>
     public class TotalityLightning : TotalityShot
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -996,7 +996,7 @@ namespace CalamityFandom.Content.Projectiles.Melee
         }
     }
 
-    /// <summary>Exo Vortex : lent, cherche les ennemis, lance des tentacules exo chercheuses.</summary>
+    /// <summary>Exo Vortex: slow, homes on enemies, throws homing exo tentacles.</summary>
     public class TotalityExoVortex : TotalityShot
     {
         public override string Texture => "CalamityMod/Projectiles/Summon/CosmicEnergySpiral";
@@ -1020,7 +1020,7 @@ namespace CalamityFandom.Content.Projectiles.Melee
         }
     }
 
-    /// <summary>Tentacule exo (Exo Vortex) / fléchette exo (Exo Rammer) : chercheuse, traînée de poussière.</summary>
+    /// <summary>Exo tentacle (Exo Vortex) / exo dart (Exo Rammer): homing, dust trail.</summary>
     public class TotalityTentacle : TotalityShot
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -1033,7 +1033,7 @@ namespace CalamityFandom.Content.Projectiles.Melee
         }
     }
 
-    /// <summary>Exo Rammer : charge trois fois sur les ennemis en semant des fléchettes chercheuses, puis disparaît.</summary>
+    /// <summary>Exo Rammer: charges three times at enemies sowing homing darts, then vanishes.</summary>
     public class TotalityExoRammer : TotalityShot
     {
         public override string Texture => "CalamityMod/Projectiles/Summon/CosmicEnergySpiral";
@@ -1065,7 +1065,7 @@ namespace CalamityFandom.Content.Projectiles.Melee
         }
     }
 
-    /// <summary>Exo Scythe : au contact, 8 autres faux exo partent en étoile.</summary>
+    /// <summary>Exo Scythe: on contact, 8 more exo scythes fly off in a star.</summary>
     public class TotalityExoScythe : TotalityShot
     {
         public override string Texture => "CalamityMod/Projectiles/Melee/BlazingPhantomBlade";
@@ -1084,7 +1084,7 @@ namespace CalamityFandom.Content.Projectiles.Melee
 
 namespace CalamityFandom.Content.Projectiles.Ranged.Wiki
 {
-    /// <summary>Explosion générique (rayon ai[0], poussière ai[1]) : une frappe sur tous les ennemis du rayon.</summary>
+    /// <summary>Generic explosion (radius ai[0], dust ai[1]): one hit on every enemy in the radius.</summary>
     public class DartBlastProxy : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -1118,7 +1118,7 @@ namespace CalamityFandom.Content.Projectiles.Ranged.Wiki
 
 namespace CalamityFandom.Content.Projectiles.Ranged
 {
-    /// <summary>Ligne de la Ghoststreaker (comme celle de la Stringstreaker, pour cette arme).</summary>
+    /// <summary>Ghoststreaker line (like the Stringstreaker's, for this weapon).</summary>
     public class GhostLine : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -1169,7 +1169,7 @@ namespace CalamityFandom.Content.Projectiles.Ranged
 
 namespace CalamityFandom.Content.Projectiles.Typeless
 {
-    /// <summary>Roquette du Bazooka : tombe après une demi-seconde, explose (80 px) ; +1 % de la vie de la cible ; jamais de critique.</summary>
+    /// <summary>Bazooka rocket: falls after half a second, explodes (80 px); +1% of the target's life; never crits.</summary>
     public class GrenadeRound : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Projectiles/Typeless/GrenadeRound";
@@ -1212,7 +1212,7 @@ namespace CalamityFandom.Content.Projectiles.Typeless
         }
     }
 
-    /// <summary>Rayon ogsculien (Ogscule) : part du joueur dans une direction au hasard et tourne doucement vers le curseur.</summary>
+    /// <summary>Ogsculian beam (Ogscule): leaves the player in a random direction and slowly turns towards the cursor.</summary>
     public class OgsculianRay : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -1266,7 +1266,7 @@ namespace CalamityFandom.Content.Projectiles.Typeless
 
 namespace CalamityFandom.Content.Projectiles.Magic
 {
-    /// <summary>Orbe de la Wisdom of Survival : lente, traverse tout ; se divise en 6 gouttes chercheuses à la fin.</summary>
+    /// <summary>Wisdom of Survival orb: slow, goes through everything; splits into 6 homing drops at the end.</summary>
     public class SurvivalOrb : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.WaterBolt;

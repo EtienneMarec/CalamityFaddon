@@ -17,14 +17,14 @@ using Terraria.ModLoader;
 using Dart = CalamityFandom.Content.Projectiles.WikiDarts.WikiDartProj;
 using Blast = CalamityFandom.Content.Projectiles.WikiDarts.DartBlast;
 
-// Lot AF (19/11) : armes fabricables du wiki (recettes du wiki) et debuffs Wither et Shred. Raretés « C2 » → 0.
+// Batch AF (19/11): craftable wiki weapons (wiki recipes) and the Wither and Shred debuffs. "C2" rarities → 0.
 
 namespace CalamityFandom.Content.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki: Meridian.txt — une lance qui tourne et va vers le curseur en lâchant des étoiles (20 %) ; à chaque coup, des
-    /// essences du vide jaillissent de l'ennemi et une rangée d'épées tombe du ciel. [choix] Lance tenue (clic maintenu), une
-    /// étoile toutes les 10 images ; 4 essences à 30 % ; 5 épées à 50 % (une fois toutes les 20 images au plus).
+    /// Wiki: Meridian.txt — a spear that spins and goes towards the cursor, dropping stars (20%); on each hit,
+    /// void essences burst out of the enemy and a row of swords falls from the sky. [choix] Held spear (click held), one
+    /// star every 10 frames; 4 essences at 30%; 5 swords at 50% (once every 20 frames at most).
     /// </summary>
     public class Meridian : ModItem
     {
@@ -52,8 +52,8 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
     }
 
     /// <summary>
-    /// Wiki: Stratoctrine Spear.txt — lance : chaque coup crée 2 lames volantes (3 s) qui foncent sur les ennemis ; Moon
-    /// Burnt (Nightwither) 3 s. [choix] Lames à 50 %.
+    /// Wiki: Stratoctrine Spear.txt — spear: each hit creates 2 flying blades (3 s) that rush at enemies; Moon
+    /// Burnt (Nightwither) 3 s. [choix] Blades at 50%.
     /// </summary>
     public class StratoctrineSpear : ModItem
     {
@@ -93,9 +93,9 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
     }
 
     /// <summary>
-    /// Wiki: Tendon Tides.txt — lance des disques qui percent 10 fois puis éclatent (débris sans dégâts) ; Shred 6 s (10 %),
-    /// qui se cumule à chaque coup critique, jusqu'à 64 fois. [choix] Shred : 5 PV/s par cumul ; un coup critique ajoute
-    /// toujours un cumul.
+    /// Wiki: Tendon Tides.txt — throws disks that pierce 10 times then burst (harmless debris); Shred 6 s (10%),
+    /// which stacks on each critical hit, up to 64 times. [choix] Shred: 5 HP/s per stack; a critical hit always adds
+    /// a stack.
     /// </summary>
     public class TendonTides : ModItem
     {
@@ -121,9 +121,9 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
     }
 
     /// <summary>
-    /// Wiki: Twisted Netherite Sword.txt — épée : un ennemi qui n'est pas un boss, touché alors qu'aucun boss n'est en vie,
-    /// tombe en cendres et meurt sur le coup (avec son butin). [choix] « use 1.6 » = 1,6 coup par seconde comme l'épée en
-    /// netherite de Minecraft (38 images) ; les segments de ver et les PNJ amicaux ne sont pas concernés.
+    /// Wiki: Twisted Netherite Sword.txt — sword: a non-boss enemy, hit while no boss is alive,
+    /// turns to ashes and dies on the spot (with its loot). [choix] "use 1.6" = 1.6 swings per second like Minecraft's
+    /// netherite sword (38 frames); worm segments and friendly NPCs are not affected.
     /// </summary>
     public class TwistedNetheriteSword : ModItem
     {
@@ -156,9 +156,9 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
     }
 
     /// <summary>
-    /// Wiki: Wind Turbine Blade.txt — estoc vers le curseur ; après 3 estocs, 1 s d'attente ; un clic droit pendant
-    /// l'attente : grand coup (lame +200 %) et une tornade chercheuse qui ignore l'invulnérabilité. [choix] Tornade de 3 s
-    /// à 100 %, qui frappe toutes les 5 images.
+    /// Wiki: Wind Turbine Blade.txt — thrust towards the cursor; after 3 thrusts, 1 s wait; a right click during
+    /// the wait: big swing (blade +200%) and a homing tornado that ignores invulnerability. [choix] 3 s tornado
+    /// at 100%, hitting every 5 frames.
     /// </summary>
     public class WindTurbineBlade : ModItem
     {
@@ -221,8 +221,8 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
     }
 
     /// <summary>
-    /// Wiki: Xenon Cutlass.txt — épée qui lance un flot d'entailles bleu clair (~40 blocs), qui traversent les blocs et
-    /// percent à l'infini ; Holy Flames 3 s. [choix] Entailles à 100 %.
+    /// Wiki: Xenon Cutlass.txt — sword that throws a stream of light blue slashes (~40 blocks), which go through blocks and
+    /// pierce infinitely; Holy Flames 3 s. [choix] Slashes at 100%.
     /// </summary>
     public class XenonCutlass : ModItem
     {
@@ -252,9 +252,9 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
 namespace CalamityFandom.Content.Items.Weapons.Ranged
 {
     /// <summary>
-    /// Wiki: Overloaded Combatant Blaster.txt — balles à très grande vitesse, 15° d'écart ; un tir d'onyx toutes les 10
-    /// balles ; Nightclear, Holy Flames, Evercold 5 s. [choix] Cadence de 2 images (le wiki dit 1) ; tir d'onyx à 300 %,
-    /// explosion de 96 px.
+    /// Wiki: Overloaded Combatant Blaster.txt — very high speed bullets, 15° spread; one onyx shot every 10
+    /// bullets; Nightclear, Holy Flames, Evercold 5 s. [choix] Fire rate of 2 frames (the wiki says 1); onyx shot at 300%,
+    /// 96 px explosion.
     /// </summary>
     public class OverloadedCombatantBlaster : ModItem
     {
@@ -295,10 +295,10 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
     }
 
     /// <summary>
-    /// Wiki: Revolvin' Mc'Coy.txt — 6 tirs puis il faut recharger ; tirs rapprochés de plus en plus forts (x1,2 ; 1,4 ; 1,8 ;
-    /// 2,2 ; 2,8 ; 3,5) ; les balles deviennent des balles-cactus qui éclatent en épines (45 %) ; les 2 dernières sont en
-    /// pierre : Armor Crunch 5 s, éclatent en rochers (150 %). [choix] Rechargement : clic droit ou automatique 1,5 s après
-    /// le 6e tir ; « rapprochés » = moins d'1 s entre deux tirs, sinon la série repart de x1,2 ; 4 épines / 3 rochers.
+    /// Wiki: Revolvin' Mc'Coy.txt — 6 shots then it must reload; close shots grow stronger and stronger (x1.2; 1.4; 1.8;
+    /// 2.2; 2.8; 3.5); bullets become cactus bullets that burst into thorns (45%); the last 2 are made of
+    /// stone: Armor Crunch 5 s, burst into rocks (150%). [choix] Reload: right click or automatic 1.5 s after
+    /// the 6th shot; "close" = less than 1 s between two shots, otherwise the series restarts at x1.2; 4 thorns / 3 rocks.
     /// </summary>
     public class RevolvinMcCoy : ModItem
     {
@@ -360,10 +360,10 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
     }
 
     /// <summary>
-    /// Wiki: Sister's Toy Rifle.txt — balles en mousse qui gardent l'effet de la balle utilisée ; recharge après 6 tirs ;
-    /// après une recharge, les 3 premiers tirs rebondissent sur 5 ennemis au plus ; 30 % de chances de ne pas consommer la
-    /// munition. [technique] La balle tirée est la vraie munition (pour garder son effet), dessinée en mousse.
-    /// [choix] Recharge de 1,5 s.
+    /// Wiki: Sister's Toy Rifle.txt — foam bullets that keep the effect of the bullet used; reloads after 6 shots;
+    /// after a reload, the first 3 shots bounce to 5 enemies at most; 30% chance not to consume the
+    /// ammo. [technique] The fired bullet is the real ammo (to keep its effect), drawn as foam.
+    /// [choix] 1.5 s reload.
     /// </summary>
     public class SistersToyRifle : ModItem
     {
@@ -421,8 +421,8 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
 namespace CalamityFandom.Content.Items.Weapons.Magic
 {
     /// <summary>
-    /// Wiki: Ram's Revenge.txt — baguette : un trait magique ; sur un ennemi, Wither 4 s (-20 défense) ; sur un ennemi ou un
-    /// bloc, une explosion de sang (Burning Blood 1 s). [choix] Explosion de 80 px à 50 %.
+    /// Wiki: Ram's Revenge.txt — wand: a magic bolt; on an enemy, Wither 4 s (-20 defense); on an enemy or a
+    /// block, a blood explosion (Burning Blood 1 s). [choix] 80 px explosion at 50%.
     /// </summary>
     public class RamsRevenge : ModItem
     {
@@ -452,8 +452,8 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
     }
 
     /// <summary>
-    /// Wiki: Shading Manual.txt — crée un orbe qui fait le tour du joueur en 2 s en tirant des rayons sur les ennemis, puis
-    /// il faut relancer ; Nightclear, Holy Flames, Evercold 5 s. [choix] Un orbe à la fois ; un rayon toutes les 12 images.
+    /// Wiki: Shading Manual.txt — creates an orb that circles the player in 2 s firing beams at enemies, then
+    /// it must be cast again; Nightclear, Holy Flames, Evercold 5 s. [choix] One orb at a time; one beam every 12 frames.
     /// </summary>
     public class ShadingManual : ModItem
     {
@@ -485,12 +485,12 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
 namespace CalamityFandom.Content.Items.Weapons.Rogue
 {
     /// <summary>
-    /// Wiki: Shadow's Descent.txt — boules d'ombre (5 au plus) qui ignorent la gravité et les blocs, ralentissent puis
-    /// s'arrêtent ; arrêtées, elles lâchent des esprits chercheurs et couvrent une zone d'ombre aux dégâts croissants ;
-    /// disparaissent après 50 coups ou longtemps ; clic droit : efface toutes les boules ; Shadowflame 10 s. Frappe furtive :
-    /// la boule émet aussi des pulsations (Demon Flames 5 s, God Slayer Inferno 10 s, Nightwither 20 s, Shadowflame 30 s).
-    /// [choix] 20 s de vie ; esprit (50 %) toutes les 30 images ; zone de 160 px à 10 % puis +10 % par seconde (jusqu'à 100 %) ;
-    /// pulsation (100 %, 240 px) toutes les 60 images.
+    /// Wiki: Shadow's Descent.txt — shadow balls (5 at most) that ignore gravity and blocks, slow down then
+    /// stop; once stopped, they release homing spirits and cover an area of shadow with growing damage;
+    /// vanish after 50 hits or a long time; right click: clears all balls; Shadowflame 10 s. Stealth strike:
+    /// the ball also emits pulses (Demon Flames 5 s, God Slayer Inferno 10 s, Nightwither 20 s, Shadowflame 30 s).
+    /// [choix] 20 s lifetime; spirit (50%) every 30 frames; 160 px area at 10% then +10% per second (up to 100%);
+    /// pulse (100%, 240 px) every 60 frames.
     /// </summary>
     public class ShadowsDescent : RogueWeapon
     {
@@ -560,8 +560,8 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
 namespace CalamityFandom.Content.Buffs
 {
     /// <summary>
-    /// Wither (Ram's Revenge ; la page « Wither » du wiki redirige ailleurs) : d'après les infobulles « Withered... Defense
-    /// reduced by 20 » et « Losing life... » : -20 défense et 4 PV/s. [choix]
+    /// Wither (Ram's Revenge; the wiki's "Wither" page redirects elsewhere): from the tooltips "Withered... Defense
+    /// reduced by 20" and "Losing life...": -20 defense and 4 HP/s. [choix]
     /// </summary>
     public class Wither : ModBuff
     {
@@ -572,7 +572,7 @@ namespace CalamityFandom.Content.Buffs
         public override void Update(NPC npc, ref int buffIndex) => npc.GetGlobalNPC<WikiDebuffsAANPC>().Wither = true;
     }
 
-    /// <summary>Shred (Tendon Tides) : 5 PV/s par cumul, 64 cumuls au plus ; les cumuls tombent avec le debuff.</summary>
+    /// <summary>Shred (Tendon Tides): 5 HP/s per stack, 64 stacks at most; stacks drop with the debuff.</summary>
     public class TendonShred : ModBuff
     {
         public override string Texture => "CalamityFandom/Content/Buffs/Wiki/TendonShred";
@@ -617,7 +617,7 @@ namespace CalamityFandom.Content.Buffs
 
 namespace CalamityFandom.Content.Projectiles.Weapons1119aa
 {
-    /// <summary>Lance de Meridian : tenue, va vers le curseur en tournant, lâche des étoiles ; coups : essences et épées.</summary>
+    /// <summary>Meridian spear: held, goes towards the cursor spinning, drops stars; hits: essences and swords.</summary>
     public class MeridianSpear : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Projectiles/Melee/MeridianSpear";
@@ -677,7 +677,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119aa
         }
     }
 
-    /// <summary>Étoile galaxienne de Meridian (20 %) : ralentit et cherche les ennemis.</summary>
+    /// <summary>Meridian galactic star (20%): slows down and homes on enemies.</summary>
     public class GalaxianStar : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Projectiles/Melee/GalaxianStar";
@@ -701,7 +701,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119aa
         public override Color? GetAlpha(Color lightColor) => new Color(255, 255, 255, 150);
     }
 
-    /// <summary>Essence du vide de Meridian (30 %) : file droit, perce 2 fois.</summary>
+    /// <summary>Meridian void essence (30%): flies straight, pierces 2 times.</summary>
     public class VoidEssence : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Projectiles/Melee/VoidEssence";
@@ -724,7 +724,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119aa
         public override Color? GetAlpha(Color lightColor) => new Color(200, 150, 255, 120);
     }
 
-    /// <summary>Épée qui tombe du ciel (Meridian, 50 %) : traverse les blocs.</summary>
+    /// <summary>Sword falling from the sky (Meridian, 50%): goes through blocks.</summary>
     public class MeridianSword : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Items/Weapons/Melee/Meridian";
@@ -767,7 +767,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119aa
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(ModContent.BuffType<Nightwither>(), 180);
     }
 
-    /// <summary>Lame volante de la Stratoctrine Spear : 3 s, fonce sur les ennemis, Nightwither 3 s.</summary>
+    /// <summary>Stratoctrine Spear flying blade: 3 s, rushes at enemies, Nightwither 3 s.</summary>
     public class StctrineBlade : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Projectiles/Melee/StctrineBlade";
@@ -794,7 +794,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119aa
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(ModContent.BuffType<Nightwither>(), 180);
     }
 
-    /// <summary>Disque de Tendon Tides : perce 10 fois puis éclate ; Shred 6 s (10 %, ou à chaque coup critique, qui cumule).</summary>
+    /// <summary>Tendon Tides disk: pierces 10 times then bursts; Shred 6 s (10%, or on each critical hit, which stacks).</summary>
     public class TendonDisk : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Items/Weapons/Melee/TendonTides";
@@ -831,7 +831,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119aa
         }
     }
 
-    /// <summary>Estoc de la Wind Turbine Blade : la lame part vers le curseur et revient (10 images).</summary>
+    /// <summary>Wind Turbine Blade thrust: the blade goes towards the cursor and comes back (10 frames).</summary>
     public class WindTurbineThrust : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Items/Weapons/Melee/WindTurbineBlade";
@@ -862,7 +862,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119aa
         }
     }
 
-    /// <summary>Tornade de la Wind Turbine Blade : 3 s, cherche les ennemis, frappe toutes les 5 images.</summary>
+    /// <summary>Wind Turbine Blade tornado: 3 s, homes on enemies, hits every 5 frames.</summary>
     public class TurbineTornado : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -893,7 +893,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119aa
         }
     }
 
-    /// <summary>Entaille du Xenon Cutlass : traverse les blocs, perce à l'infini, ~40 blocs ; Holy Flames 3 s.</summary>
+    /// <summary>Xenon Cutlass slash: goes through blocks, pierces infinitely, ~40 blocks; Holy Flames 3 s.</summary>
     public class XenonSlash : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.LightBeam;
@@ -943,7 +943,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119aa
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => Debuffs(target);
     }
 
-    /// <summary>Tir d'onyx de l'Overloaded Combatant Blaster (300 %) : explose sur 96 px.</summary>
+    /// <summary>Overloaded Combatant Blaster onyx shot (300%): explodes over 96 px.</summary>
     public class OnyxBlast : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -975,7 +975,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119aa
         }
     }
 
-    /// <summary>Balle-cactus du Revolvin' Mc'Coy : ai[0] 1 = pierre (Armor Crunch 5 s, 3 rochers à 150 %), sinon 4 épines à 45 %.</summary>
+    /// <summary>Revolvin' Mc'Coy cactus bullet: ai[0] 1 = stone (Armor Crunch 5 s, 3 rocks at 150%), otherwise 4 thorns at 45%.</summary>
     public class CactusBullet : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.BulletHighVelocity;
@@ -1007,7 +1007,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119aa
                 return;
             bool stone = Projectile.ai[0] == 1f;
             int n = stone ? 3 : 4;
-            // Dégâts de l'arme (sans le multiplicateur de série) : le projectile porte déjà ce multiplicateur
+            // Weapon damage (without the series multiplier): the projectile already carries that multiplier
             int baseDamage = Projectile.damage;
             for (int i = 0; i < n; i++)
             {
@@ -1018,7 +1018,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119aa
         }
     }
 
-    /// <summary>Épine (ai[0] = 0) ou rocher pointu (ai[0] = 1, dessiné gris et plus gros) du Revolvin' Mc'Coy.</summary>
+    /// <summary>Revolvin' Mc'Coy thorn (ai[0] = 0) or sharp rock (ai[0] = 1, drawn grey and bigger).</summary>
     public class CactusSpine : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.PineNeedleFriendly;
@@ -1041,7 +1041,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119aa
         }
     }
 
-    /// <summary>Balles du Sister's Toy Rifle : dessinées en mousse ; les 3 premières après une recharge rebondissent vers un autre ennemi.</summary>
+    /// <summary>Sister's Toy Rifle bullets: drawn as foam; the first 3 after a reload bounce towards another enemy.</summary>
     public class ToyRifleFoam : GlobalProjectile
     {
         public override bool InstancePerEntity => true;
@@ -1068,7 +1068,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119aa
         }
     }
 
-    /// <summary>Trait de Ram's Revenge : Wither 4 s ; explosion de sang (80 px, 50 %, Burning Blood 1 s) sur un ennemi ou un bloc.</summary>
+    /// <summary>Ram's Revenge bolt: Wither 4 s; blood explosion (80 px, 50%, Burning Blood 1 s) on an enemy or a block.</summary>
     public class RamBolt : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -1101,7 +1101,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119aa
         }
     }
 
-    /// <summary>Orbe du Shading Manual : un tour du joueur en 2 s, un rayon toutes les 12 images.</summary>
+    /// <summary>Shading Manual orb: one turn around the player in 2 s, one beam every 12 frames.</summary>
     public class ShadingOrb : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Projectiles/Magic/ShadingOrb";
@@ -1156,8 +1156,8 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119aa
     }
 
     /// <summary>
-    /// Boule d'ombre du Shadow's Descent : ralentit et s'arrête ; arrêtée : esprits (50 %) toutes les 30 images, zone de
-    /// 160 px aux dégâts croissants, pulsations en frappe furtive ; 50 coups ou 20 s. Shadowflame 10 s.
+    /// Shadow's Descent shadow ball: slows down and stops; once stopped: spirits (50%) every 30 frames, 160 px area
+    /// with growing damage, pulses as a stealth strike; 50 hits or 20 s. Shadowflame 10 s.
     /// </summary>
     public class ShadowBall : ModProjectile
     {
@@ -1216,7 +1216,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119aa
         }
     }
 
-    /// <summary>Esprit d'ombre (50 %) : cherche les ennemis, Shadowflame 10 s.</summary>
+    /// <summary>Shadow spirit (50%): homes on enemies, Shadowflame 10 s.</summary>
     public class ShadowSpirit : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -1241,7 +1241,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119aa
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(BuffID.ShadowFlame, 600);
     }
 
-    /// <summary>Pulsation sombre (frappe furtive) : 240 px ; Demon Flames 5 s, God Slayer Inferno 10 s, Nightwither 20 s, Shadowflame 30 s.</summary>
+    /// <summary>Dark pulse (stealth strike): 240 px; Demon Flames 5 s, God Slayer Inferno 10 s, Nightwither 20 s, Shadowflame 30 s.</summary>
     public class ShadowPulse : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";

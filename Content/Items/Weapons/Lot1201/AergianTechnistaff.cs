@@ -122,7 +122,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1201
 
         public override bool PreDraw(ref Color lightColor)
         {
-            // Câbles électriques une fois l'anneau bien chargé (environ 5 s), ou lancé
+            // Electric cables once the ring is well charged (about 5 s), or thrown
             if ((Ring.Charge >= AergianPlayer.FullCharge || Ring.Thrown > 0) && Main.myPlayer == Projectile.owner)
             {
                 var mine = Main.projectile.Where(p => p.active && p.owner == Projectile.owner && p.type == Type).OrderBy(p => p.whoAmI).ToList();
@@ -140,7 +140,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1201
         }
     }
 
-    /// <summary>Laser exo amical qui cherche les ennemis (image du laser bleu de Hypnos).</summary>
+    /// <summary>Friendly exo laser that homes on enemies (image of Hypnos' blue laser).</summary>
     public class AergianPulse : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/NPCs/Hypnos/BlueExoPulseLaser";

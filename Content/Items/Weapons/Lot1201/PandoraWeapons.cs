@@ -14,14 +14,14 @@ using Terraria.GameContent;
 using Terraria.ID;
 using Terraria.ModLoader;
 
-// Lot du 01/12 (1) : armes de Pandora, the Hypnotized Witch (Content/NPCs/Pandora) : Severed Eye.exe, Fina's Gun, Pandora's Chest.
+// Batch of 01/12 (1): weapons of Pandora, the Hypnotized Witch (Content/NPCs/Pandora): Severed Eye.exe, Fina's Gun, Pandora's Chest.
 
 namespace CalamityFandom.Content.Items.Weapons.Lot1201
 {
     /// <summary>
-    /// Wiki: Severed Eye_exe.txt — fléau : en tournant, l'œil crache des jets de sang (50 % des dégâts) ; lancé, l'œil se
-    /// détache : il traverse les ennemis, rebondit sur les blocs et crache ses jets sur les ennemis proches un moment
-    /// (85 % des dégâts de base). [choix] Jet toutes les 20 images vers l'ennemi le plus proche (500 px) ; œil détaché 4 s.
+    /// Wiki: Severed Eye_exe.txt — flail: while spinning, the eye spits jets of blood (50% of the damage); thrown, the eye
+    /// comes off: it pierces enemies, bounces off blocks and spits its jets at nearby enemies for a while
+    /// (85% of base damage). [choix] Jet every 20 frames at the closest enemy (500 px); eye detached for 4 s.
     /// </summary>
     public class SeveredEye : ModItem
     {
@@ -47,7 +47,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1201
         }
     }
 
-    /// <summary>Tête du fléau : IA de fléau du jeu (aiStyle 15) ; chaîne (le nerf) dessinée ici.</summary>
+    /// <summary>Flail head: the game's flail AI (aiStyle 15); chain (the nerve) drawn here.</summary>
     public class SeveredEyeFlail : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Items/Weapons/Lot1201/SeveredEyeHead";
@@ -69,7 +69,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1201
         {
             if (Main.myPlayer != Projectile.owner)
                 return;
-            // ai[0] de l'IA de fléau : 0 tourne, 1 lancé
+            // ai[0] of the flail AI: 0 spinning, 1 thrown
             if (Projectile.ai[0] == 0f && ++Projectile.localAI[0] % 20 == 0)
                 SeveredBlood.Shoot(Projectile, Projectile.damage / 2);
             if (Projectile.ai[0] == 1f && Projectile.localAI[1] == 0f)
@@ -97,7 +97,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1201
         }
     }
 
-    /// <summary>Œil détaché : traverse, rebondit, crache du sang sur les ennemis proches pendant 4 s.</summary>
+    /// <summary>Detached eye: pierces, bounces, spits blood at nearby enemies for 4 s.</summary>
     public class SeveredEyeDetached : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Items/Weapons/Lot1201/SeveredEyeHead";
@@ -132,7 +132,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1201
         }
     }
 
-    /// <summary>Jet de sang (Severed Eye.exe).</summary>
+    /// <summary>Jet of blood (Severed Eye.exe).</summary>
     public class SeveredBlood : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -164,8 +164,8 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1201
     }
 
     /// <summary>
-    /// Wiki: Fina_s Gun.txt — tire 3 à 5 balles bien parallèles très vite (comme le P90) pour une seule munition ; 25 % de
-    /// chances de ne pas consommer de munition. [choix] Balles espacées de 6 px.
+    /// Wiki: Fina_s Gun.txt — fires 3 to 5 neatly parallel bullets very fast (like the P90) for a single ammo; 25%
+    /// chance not to consume ammo. [choix] Bullets 6 px apart.
     /// </summary>
     public class FinasGun : ModItem
     {
@@ -205,11 +205,11 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1201
     }
 
     /// <summary>
-    /// Wiki: Pandora_s Chest.txt — 4 places de sbire, un seul : un coffre ouvert au-dessus du joueur crache des apparitions
-    /// maudites sur les ennemis proches ; une chance sur 400 d'un oiseau bleu qui soigne de 10 % de la vie maximale.
-    /// Poupées : Whispering Death 2 s ; mains : Exo Freeze et Frostburn 1 s ; sauterelles : Plague et Venom 3 s ; fantômes :
-    /// Cursed Inferno, Shadowflame et Temporal Sadness 5 s. [choix] Une apparition toutes les 20 images, à 25 blocs ;
-    /// apparitions dessinées en poussières de couleur.
+    /// Wiki: Pandora_s Chest.txt — 4 minion slots, only one: an open chest above the player spits cursed apparitions
+    /// at nearby enemies; one chance in 400 of a blue bird that heals 10% of maximum life.
+    /// Dolls: Whispering Death 2 s; hands: Exo Freeze and Frostburn 1 s; locusts: Plague and Venom 3 s; ghosts:
+    /// Cursed Inferno, Shadowflame and Temporal Sadness 5 s. [choix] One apparition every 20 frames, at 25 blocks;
+    /// apparitions drawn as colored dust.
     /// </summary>
     public class PandorasChest : WikiMinionStaff
     {
@@ -264,7 +264,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1201
         }
     }
 
-    /// <summary>Apparition maudite (ai[0] : 0 poupée, 1 main, 2 sauterelle, 3 fantôme, 4 oiseau bleu qui soigne).</summary>
+    /// <summary>Cursed apparition (ai[0]: 0 doll, 1 hand, 2 locust, 3 ghost, 4 healing blue bird).</summary>
     public class CursedApparition : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";

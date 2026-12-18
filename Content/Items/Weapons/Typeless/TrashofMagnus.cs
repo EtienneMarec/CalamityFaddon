@@ -9,17 +9,17 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Weapons.Typeless
 {
     /// <summary>
-    /// Wiki: Trash of Magnus.txt — arme sans classe inventée par le wiki (le « déchet » de l'Eye of Magnus), lâchée par le
-    /// Plaguebringer Goliath (WikiLoot) : rapides éclairs de peste qui infligent la Plague 8 s ; profite de tous les bonus
-    /// de dégâts à la fois (AverageDamageClass de Calamity, comme l'Eye of Magnus) ; pas de modificateurs ; critique 0 %.
-    /// Valeurs du wiki : 24 dégâts, recul 2, vélocité 12, use 20, rareté 8, vente 6 or.
+    /// Wiki: Trash of Magnus.txt — classless weapon invented by the wiki (the Eye of Magnus' "trash"), dropped by the
+    /// Plaguebringer Goliath (WikiLoot): fast plague bolts that inflict Plague 8 s; benefits from all damage bonuses
+    /// at once (Calamity's AverageDamageClass, like the Eye of Magnus); no modifiers; 0% crit.
+    /// Wiki values: 24 damage, knockback 2, velocity 12, use 20, rarity 8, sells for 6 gold.
     /// </summary>
     public class TrashofMagnus : ModItem
     {
         public override void SetStaticDefaults()
         {
             Item.ResearchUnlockCount = 1;
-            // Sprite dessiné en diagonale : tenu comme un bâton, pointé vers la cible (retour du 30/10)
+            // Sprite drawn diagonally: held like a staff, pointed at the target (feedback of 30/10)
             Item.staff[Type] = true;
         }
 
@@ -48,7 +48,7 @@ namespace CalamityFandom.Content.Items.Weapons.Typeless
             => itemGroup = (ContentSamples.CreativeHelper.ItemGroup)CalamityResearchSorting.ClasslessWeapon;
     }
 
-    /// <summary>Éclair de peste du Trash of Magnus : invisible, traînée verte, Plague 8 s.</summary>
+    /// <summary>Trash of Magnus plague bolt: invisible, green trail, Plague 8 s.</summary>
     public class TrashofMagnusBolt : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";

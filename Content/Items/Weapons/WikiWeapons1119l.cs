@@ -7,14 +7,14 @@ using Terraria.DataStructures;
 using Terraria.ID;
 using Terraria.ModLoader;
 
-// Lot O (19/11) : objets du wiki lâchés par des ennemis déjà dans le jeu (ennemis générés : Yggdrasil Ent, Diviner
-// Valkyrie, Floating Biomass). Valeurs des pages.
+// Batch O (19/11): wiki items dropped by enemies already in the game (generated enemies: Yggdrasil Ent, Diviner
+// Valkyrie, Floating Biomass). Values from the pages.
 
 namespace CalamityFandom.Content.Items.Accessories
 {
     /// <summary>
-    /// Wiki: Yggdrasil Core.txt — 10 défense et une aura de flammes sacrées autour du joueur (Holy Flames 2 s). Butin de
-    /// l'Yggdrasil Ent. [choix] Aura de 12 blocs de rayon, vérifiée toutes les 30 images.
+    /// Wiki: Yggdrasil Core.txt — 10 defense and an aura of holy flames around the player (Holy Flames 2 s). Loot of
+    /// the Yggdrasil Ent. [choix] Aura with a 12-block radius, checked every 30 frames.
     /// </summary>
     public class YggdrasilCore : ModItem
     {
@@ -47,8 +47,8 @@ namespace CalamityFandom.Content.Items.Accessories
     }
 
     /// <summary>
-    /// Wiki: Babil Destruction Core.txt — après chaque coup reçu, pendant 5 s : +100 % de vitesse de minage, +20 % de vitesse
-    /// de déplacement, -20 % de réduction des dégâts. Butin des Floating Biomasses.
+    /// Wiki: Babil Destruction Core.txt — after each hit taken, for 5 s: +100% mining speed, +20% movement
+    /// speed, -20% damage reduction. Loot of the Floating Biomasses.
     /// </summary>
     public class BabilDestructionCore : ModItem
     {
@@ -99,9 +99,9 @@ namespace CalamityFandom.Content.Items.Accessories
 namespace CalamityFandom.Content.Items.Weapons.Rogue
 {
     /// <summary>
-    /// Wiki: Spear of Liberty.txt — trois lances : celle du milieu comme la Cursed Spear, les deux autres très chercheuses ;
-    /// chacune perce une fois (Cursed Inferno 2 s) ; frappe furtive : les trois cherchent, traversent les blocs et percent deux
-    /// fois de plus. Recette du wiki, butin rare des ennemis de la Corruption (1,4 %) et de la Diviner Valkyrie.
+    /// Wiki: Spear of Liberty.txt — three spears: the middle one like the Cursed Spear, the other two strongly homing;
+    /// each pierces once (Cursed Inferno 2 s); stealth strike: all three home, go through blocks and pierce two
+    /// more times. Wiki recipe, rare loot of Corruption enemies (1.4%) and of the Diviner Valkyrie.
     /// </summary>
     public class SpearofLiberty : RogueWeapon
     {
@@ -137,7 +137,7 @@ namespace CalamityFandom.Content.Items.Weapons.Rogue
         }
     }
 
-    /// <summary>Lance de la Spear of Liberty : ai[0] = 1 chercheuse ; ai[1] = 1 (furtive) : traverse les blocs, perce deux fois de plus.</summary>
+    /// <summary>Spear of Liberty spear: ai[0] = 1 homing; ai[1] = 1 (stealthy): goes through blocks, pierces two more times.</summary>
     public class LibertySpear : Projectiles.Weapons1119k.CursedSpearProj
     {
         public override string Texture => "CalamityFandom/Content/Items/Weapons/Rogue/SpearofLiberty";

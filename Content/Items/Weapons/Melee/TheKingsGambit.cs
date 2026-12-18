@@ -8,11 +8,11 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki: The King_s Gambit.txt — yoyo d'avant le Hardmode lâché par King Slime (50 % / 66,66 %, loot.json). Durée
-    /// infinie ; près des ennemis, lâche sans arrêt des boules de slime qui blessent et infligent Slimed 10 s (le yoyo :
-    /// 2 s). Relancé tout seul tant que le bouton est tenu.
-    /// [choix] Portée 15 blocs (« reach = 15 ») ; vitesse 13 (« somewhat agile ») ; une boule toutes les 20 images si un
-    /// ennemi est à moins de 15 blocs, à la moitié des dégâts du yoyo ; projectile = image de l'objet.
+    /// Wiki: The King_s Gambit.txt — pre-Hardmode yoyo dropped by King Slime (50% / 66.66%, loot.json). Infinite
+    /// duration; near enemies, constantly releases slime balls that hurt and inflict Slimed 10 s (the yoyo:
+    /// 2 s). Rethrown by itself while the button is held.
+    /// [choix] Range 15 blocks ("reach = 15"); speed 13 ("somewhat agile"); one ball every 20 frames if an
+    /// enemy is within 15 blocks, at half the yoyo's damage; projectile = the item's image.
     /// </summary>
     public class TheKingsGambit : ModItem
     {
@@ -95,7 +95,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
         }
     }
 
-    /// <summary>Boule de slime de The King's Gambit : tombe, blesse et inflige Slimed 10 s.</summary>
+    /// <summary>The King's Gambit slime ball: falls, hurts and inflicts Slimed 10 s.</summary>
     public class TheKingsGambitSlime : ModProjectile
     {
         public override string Texture => $"Terraria/Images/Projectile_{ProjectileID.SlimeGun}";

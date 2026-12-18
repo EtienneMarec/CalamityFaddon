@@ -14,13 +14,13 @@ using Terraria.GameContent;
 using Terraria.ID;
 using Terraria.ModLoader;
 
-// Lot J (19/11) : armes inventées par le wiki, sprites et valeurs des pages. Plusieurs tombent de boss inventés pas encore
-// faits (Acidsighter, Ceasing Void, Sigmund, Grand Thunder Cnidrion, XB-10 Nortazzo) ou s'achètent au Collector (PNJ pas
-// encore fait) : TODO avec eux.
+// Batch J (19/11): weapons invented by the wiki, sprites and values from the pages. Several drop from invented bosses not yet
+// done (Acidsighter, Ceasing Void, Sigmund, Grand Thunder Cnidrion, XB-10 Nortazzo) or are bought from the Collector (NPC not
+// done yet): TODO with them.
 
 namespace CalamityFandom.Content.Items.Weapons.Ranged
 {
-    /// <summary>Wiki: Acid Bow.txt — deux flèches ; les Wooden Arrows deviennent des flèches sulfuriques (Irradiated 4 s). Butin de l'Acidsighter.</summary>
+    /// <summary>Wiki: Acid Bow.txt — two arrows; Wooden Arrows become sulphuric arrows (Irradiated 4 s). Loot of the Acidsighter.</summary>
     public class AcidBow : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;
@@ -55,8 +55,8 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
     }
 
     /// <summary>
-    /// Wiki: Butcher (weapon).txt — tire lentement et mal au début ; la cadence et la précision montent tant qu'on tient la
-    /// gâchette, jusqu'à 600 % de la cadence de départ. [choix] Pleine cadence en 4 s de tir continu, dispersion de 0,25 à 0 rad.
+    /// Wiki: Butcher (weapon).txt — fires slowly and inaccurately at first; fire rate and accuracy rise while the trigger
+    /// is held, up to 600% of the starting rate. [choix] Full rate after 4 s of continuous fire, spread from 0.25 to 0 rad.
     /// </summary>
     public class Butcher : ModItem
     {
@@ -102,7 +102,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
         }
     }
 
-    /// <summary>Wiki: Talon Burst.txt — les Wooden Arrows deviennent des Storm Bolts très rapides qui touchent deux fois la même cible. Butin du Grand Thunder Cnidrion.</summary>
+    /// <summary>Wiki: Talon Burst.txt — Wooden Arrows become very fast Storm Bolts that hit the same target twice. Loot of the Grand Thunder Cnidrion.</summary>
     public class TalonBurst : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;
@@ -137,9 +137,9 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
     }
 
     /// <summary>
-    /// Wiki: Titanslayer.txt — flot de 8 traits spectraux chercheurs ; une utilisation sur 3 les surcharge : dégâts x6,
-    /// taille x2, +20 % de critique, et ils éclatent en âmes (25 %). Butin de XB-10 Nortazzo.
-    /// [choix] « +500 % de dégâts » = x6 ; 4 âmes par trait.
+    /// Wiki: Titanslayer.txt — stream of 8 homing spectral bolts; one use in 3 overcharges them: damage x6,
+    /// size x2, +20% crit, and they burst into souls (25%). Loot of XB-10 Nortazzo.
+    /// [choix] "+500% damage" = x6; 4 souls per bolt.
     /// </summary>
     public class Titanslayer : ModItem
     {
@@ -188,7 +188,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
 
 namespace CalamityFandom.Content.Items.Weapons.Magic
 {
-    /// <summary>Wiki: Aspid Blaster.txt — trois orbes infectés orange qui s'écartent et tombent. Butin des Primal Aspids.</summary>
+    /// <summary>Wiki: Aspid Blaster.txt — three orange infected orbs that spread out and fall. Loot of the Primal Aspids.</summary>
     public class AspidBlaster : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;
@@ -220,7 +220,7 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
         }
     }
 
-    /// <summary>Wiki: Caustic Claw.txt — deux vrilles vertes qui tournent au hasard, comme la Shadowflame Hex Doll (Irradiated). Butin de l'Acidsighter.</summary>
+    /// <summary>Wiki: Caustic Claw.txt — two green tendrils that turn randomly, like the Shadowflame Hex Doll (Irradiated). Loot of the Acidsighter.</summary>
     public class CausticClaw : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;
@@ -246,7 +246,7 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
 
         public override bool Shoot(Player player, EntitySource_ItemUse_WithAmmo source, Vector2 position, Vector2 velocity, int type, int damage, float knockback)
         {
-            // Vrilles de la Shadowflame Hex Doll (ai[0], ai[1] : courbure au hasard), en vert et avec Irradiated
+            // Shadowflame Hex Doll tendrils (ai[0], ai[1]: random curve), in green and with Irradiated
             for (int i = 0; i < 2; i++)
             {
                 Vector2 v = velocity.RotatedByRandom(0.3f);
@@ -258,7 +258,7 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
         }
     }
 
-    /// <summary>Vrilles de la Caustic Claw : Irradiated 3 s, poussière verte.</summary>
+    /// <summary>Caustic Claw tendrils: Irradiated 3 s, green dust.</summary>
     public class CausticTendril : GlobalProjectile
     {
         public override bool InstancePerEntity => true;
@@ -281,9 +281,9 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
 namespace CalamityFandom.Content.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki: Steel Blade.txt — les dégâts de contact du dernier ennemi touché par la lame s'ajoutent à ceux de l'arme ; tire
-    /// des projectiles d'acier qui suivent les mouvements du joueur. Butin du Ceasing Void.
-    /// [choix] Projectile : couteau vanilla gris qui reçoit la vitesse du joueur.
+    /// Wiki: Steel Blade.txt — the contact damage of the last enemy hit by the blade is added to the weapon's; fires
+    /// steel projectiles that follow the player's movements. Loot of the Ceasing Void.
+    /// [choix] Projectile: grey vanilla knife that receives the player's velocity.
     /// </summary>
     public class SteelBlade : ModItem
     {
@@ -312,13 +312,13 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
 
     public class SteelBladePlayer : ModPlayer
     {
-        /// <summary>Dégâts de contact du dernier ennemi touché par la Steel Blade.</summary>
+        /// <summary>Contact damage of the last enemy hit by the Steel Blade.</summary>
         public int Stolen;
     }
 
     /// <summary>
-    /// Wiki: Swift Sword.txt — plus de dégâts quand on va vite (jusqu'à +80 %, et +30 % de critique) ; Swiftness 10 s quand
-    /// il tue. S'achète au Collector avec son Blueprint. [choix] Maximum atteint à 40 mph (vitesse 20).
+    /// Wiki: Swift Sword.txt — more damage when moving fast (up to +80%, and +30% crit); Swiftness 10 s when
+    /// it kills. Bought from the Collector with its Blueprint. [choix] Maximum reached at 40 mph (speed 20).
     /// </summary>
     public class SwiftSword : ModItem
     {
@@ -352,9 +352,9 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
     }
 
     /// <summary>
-    /// Wiki: Calamity Sword.txt — rayon d'épée ; s'il touche, il éclate en fragments qui cherchent les ennemis après un
-    /// moment (25 % des dégâts) ; On Fire! et Brimstone Flames 5 s ; jusqu'à x3 dans le Brimstone Crag. Amélioration du Swordsplosion.
-    /// [choix] x3 dans tout le Brimstone Crag ; 5 fragments, chercheurs après 40 images.
+    /// Wiki: Calamity Sword.txt — sword beam; if it hits, it bursts into fragments that home on enemies after a
+    /// moment (25% damage); On Fire! and Brimstone Flames 5 s; up to x3 in the Brimstone Crag. Upgrade of the Swordsplosion.
+    /// [choix] x3 in the whole Brimstone Crag; 5 fragments, homing after 40 frames.
     /// </summary>
     public class CalamitySword : ModItem
     {
@@ -394,8 +394,8 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
 namespace CalamityFandom.Content.Items.Weapons.Rogue
 {
     /// <summary>
-    /// Wiki: Steel Kunai.txt — flot rapide de kunais à courte portée, qui traversent les blocs, sans gravité, deviennent
-    /// transparents et tournent un peu vers les ennemis proches ; frappe furtive : chercheurs, ils explosent. Butin de Sigmund.
+    /// Wiki: Steel Kunai.txt — fast stream of short-range kunai that go through blocks, without gravity, become
+    /// transparent and turn slightly towards nearby enemies; stealth strike: homing, they explode. Loot of Sigmund.
     /// </summary>
     public class SteelKunai : RogueWeapon
     {
@@ -434,7 +434,7 @@ namespace CalamityFandom.Content.Items.Weapons.Rogue
 
 namespace CalamityFandom.Content.Projectiles.Weapons1119g
 {
-    /// <summary>Flèche sulfurique de l'Acid Bow : Irradiated 4 s.</summary>
+    /// <summary>Acid Bow sulphuric arrow: Irradiated 4 s.</summary>
     public class SulphuricArrow : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.VenomArrow;
@@ -450,7 +450,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119g
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(ModContent.BuffType<Irradiated>(), 240);
     }
 
-    /// <summary>Storm Bolt du Talon Burst : très rapide, touche deux fois la même cible.</summary>
+    /// <summary>Talon Burst Storm Bolt: very fast, hits the same target twice.</summary>
     public class StormBolt : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Projectiles/Ranged/StormBolt";
@@ -475,7 +475,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119g
         }
     }
 
-    /// <summary>Trait spectral du Titanslayer : chercheur ; ai[0] = 1 surchargé (taille x2, éclate en 4 âmes à 25 %).</summary>
+    /// <summary>Titanslayer spectral bolt: homing; ai[0] = 1 overcharged (size x2, bursts into 4 souls at 25%).</summary>
     public class SpectralBolt : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.SpectreWrath;
@@ -515,7 +515,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119g
         }
     }
 
-    /// <summary>Orbe infecté de l'Aspid Blaster : orange, soumis à la gravité.</summary>
+    /// <summary>Aspid Blaster infected orb: orange, affected by gravity.</summary>
     public class InfectedOrb : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.BallofFire;
@@ -540,7 +540,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119g
         public override Color? GetAlpha(Color lightColor) => new Color(255, 170, 60, 200);
     }
 
-    /// <summary>Éclat d'acier de la Steel Blade : reçoit la vitesse du joueur à chaque image (il suit ses mouvements).</summary>
+    /// <summary>Steel Blade steel shard: receives the player's velocity every frame (it follows their movements).</summary>
     public class SteelShard : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.ThrowingKnife;
@@ -564,7 +564,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119g
         public override Color? GetAlpha(Color lightColor) => Color.Lerp(lightColor, Color.LightSteelBlue, 0.5f);
     }
 
-    /// <summary>Rayon de la Calamity Sword : éclate en 5 fragments au contact d'un ennemi.</summary>
+    /// <summary>Calamity Sword beam: bursts into 5 fragments on contact with an enemy.</summary>
     public class CalamitySwordBeam : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Projectiles/Melee/CalamitySwordBeam";
@@ -598,7 +598,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119g
         }
     }
 
-    /// <summary>Fragment de la Calamity Sword : se disperse, puis cherche les ennemis après 40 images (Brimstone Flames 5 s).</summary>
+    /// <summary>Calamity Sword fragment: scatters, then homes on enemies after 40 frames (Brimstone Flames 5 s).</summary>
     public class CalamitySwordFragment : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Projectiles/Melee/CalamitySwordBeam";
@@ -626,7 +626,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119g
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(ModContent.BuffType<BrimstoneFlames>(), 300);
     }
 
-    /// <summary>Kunai d'acier : court (15 images), traverse les blocs, s'efface, tourne un peu vers les ennemis ; furtif : chercheur, explose.</summary>
+    /// <summary>Steel kunai: short (15 frames), goes through blocks, fades, turns slightly towards enemies; stealthy: homing, explodes.</summary>
     public class SteelKunaiProj : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Items/Weapons/Rogue/SteelKunai";

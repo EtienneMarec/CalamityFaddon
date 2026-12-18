@@ -14,14 +14,14 @@ using Terraria.GameContent;
 using Terraria.ID;
 using Terraria.ModLoader;
 
-// Lot N (19/11) : objets du wiki lâchés par des ennemis déjà dans le jeu (Plaguebringer Goliath, Clinger, Earth Elemental,
-// Wall of Flesh, Clam, Providence, Yharon) : obtenables tout de suite par WikiLoot. Pages d'addon comprises (section 11).
+// Batch N (19/11): wiki items dropped by enemies already in the game (Plaguebringer Goliath, Clinger, Earth Elemental,
+// Wall of Flesh, Clam, Providence, Yharon): obtainable right away through WikiLoot. Addon pages included (section 11).
 
 namespace CalamityFandom.Content.Items.Weapons.Rogue
 {
     /// <summary>
-    /// Wiki: Infected Dagger Misses No Skeptics.txt — dague volante chercheuse qui perce à l'infini et rebondit vers un autre
-    /// ennemi proche (Plague 2 s) ; frappe furtive : 3 dagues de plus, toutes plus rapides. Butin du Plaguebringer Goliath.
+    /// Wiki: Infected Dagger Misses No Skeptics.txt — homing flying dagger that pierces infinitely and bounces to another
+    /// nearby enemy (Plague 2 s); stealth strike: 3 more daggers, all faster. Loot of the Plaguebringer Goliath.
     /// </summary>
     public class InfectedDaggerMissesNoSkeptics : RogueWeapon
     {
@@ -61,8 +61,8 @@ namespace CalamityFandom.Content.Items.Weapons.Rogue
     }
 
     /// <summary>
-    /// Wiki: Cursed Spear.txt — trident à pointe de flammes maudites qui vole loin avant de tomber, perce un ennemi (Cursed
-    /// Inferno 2 s) ; frappe furtive : arrosé de boules de feu maudites. Butin rare des Clingers.
+    /// Wiki: Cursed Spear.txt — cursed-flame-tipped trident that flies far before falling, pierces one enemy (Cursed
+    /// Inferno 2 s); stealth strike: sprays cursed fireballs. Rare loot of the Clingers.
     /// </summary>
     public class CursedSpear : RogueWeapon
     {
@@ -98,9 +98,9 @@ namespace CalamityFandom.Content.Items.Weapons.Rogue
 namespace CalamityFandom.Content.Items.Weapons.Typeless
 {
     /// <summary>
-    /// Wiki: Varroa Hack.txt — arme sans classe consommable : s'accroche à l'ennemi touché et le blesse sans arrêt (Plague
-    /// et Bleeding), puis explose (150 %) au bout d'un moment ou sur un bloc. Butin du Plaguebringer Goliath.
-    /// [choix] Accrochée 3 s, un coup toutes les 15 images ; explosion de 80 px.
+    /// Wiki: Varroa Hack.txt — consumable classless weapon: latches onto the enemy hit and hurts it constantly (Plague
+    /// and Bleeding), then explodes (150%) after a while or on a block. Loot of the Plaguebringer Goliath.
+    /// [choix] Latched 3 s, one hit every 15 frames; 80 px explosion.
     /// </summary>
     public class VarroaHack : ModItem
     {
@@ -127,9 +127,9 @@ namespace CalamityFandom.Content.Items.Weapons.Typeless
     }
 
     /// <summary>
-    /// Wiki: Earthen Clicker.txt — « clicker » : frappe à la position du curseur, à portée et en ligne de vue ; Armor
-    /// Crunch 2 s. Butin de l'Earth Elemental. [technique] Pas de classe « clicker » (mod Clicker Class) : dégâts sans
-    /// classe, portée de 30 blocs, un clic par utilisation.
+    /// Wiki: Earthen Clicker.txt — "clicker": hits at the cursor's position, within range and line of sight; Armor
+    /// Crunch 2 s. Loot of the Earth Elemental. [technique] No "clicker" class (Clicker Class mod): classless
+    /// damage, 30-block range, one click per use.
     /// </summary>
     public class EarthenClicker : ModItem
     {
@@ -166,8 +166,8 @@ namespace CalamityFandom.Content.Items.Weapons.Typeless
 namespace CalamityFandom.Content.Items.Weapons.Ranged
 {
     /// <summary>
-    /// Wiki: Purgatory Blaster.txt — fléchette sacrée et 3 boules de feu qui courbent au hasard (Holy Flames 5 s). Butin de
-    /// Providence. [choix] Utilise les fléchettes (« dart gun ») ; boules de feu à 50 %.
+    /// Wiki: Purgatory Blaster.txt — holy dart and 3 fireballs that curve randomly (Holy Flames 5 s). Loot of
+    /// Providence. [choix] Uses darts ("dart gun"); fireballs at 50%.
     /// </summary>
     public class PurgatoryBlaster : ModItem
     {
@@ -206,7 +206,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
         }
     }
 
-    /// <summary>Fléchettes du Purgatory Blaster : Holy Flames 5 s.</summary>
+    /// <summary>Purgatory Blaster darts: Holy Flames 5 s.</summary>
     public class HolyFlamesShot : GlobalProjectile
     {
         public override bool InstancePerEntity => true;
@@ -223,8 +223,8 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
 namespace CalamityFandom.Content.Items.Weapons.Magic
 {
     /// <summary>
-    /// Wiki: Dragon Flame Barrage.txt — pluie de flammes sacrées en colonne verticale (au curseur), qui explosent après un
-    /// court moment ; Holy Flames 5 s. Butin de Yharon. [choix] 8 flammes depuis le haut de l'écran, explosion après 30 images.
+    /// Wiki: Dragon Flame Barrage.txt — rain of holy flames in a vertical column (at the cursor), which explode after a
+    /// short moment; Holy Flames 5 s. Loot of Yharon. [choix] 8 flames from the top of the screen, explosion after 30 frames.
     /// </summary>
     public class DragonFlameBarrage : ModItem
     {
@@ -267,7 +267,7 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
 
 namespace CalamityFandom.Content.Items.Accessories
 {
-    /// <summary>Wiki: Nightform.txt — +25 % de mana maximum la nuit. Butin du Wall of Flesh.</summary>
+    /// <summary>Wiki: Nightform.txt — +25% maximum mana at night. Loot of the Wall of Flesh.</summary>
     public class Nightform : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;
@@ -288,8 +288,8 @@ namespace CalamityFandom.Content.Items.Accessories
     }
 
     /// <summary>
-    /// Wiki: Ghast Relic.txt — quand un sbire touche un ennemi, 10 % de chances de faire naître un fantôme qui poursuit les
-    /// ennemis et les traverse (20 dégâts par seconde). Butin des Clams. [choix] Fantôme de 5 s, au plus 3 à la fois.
+    /// Wiki: Ghast Relic.txt — when a minion hits an enemy, 10% chance to spawn a ghost that chases
+    /// enemies and goes through them (20 damage per second). Loot of the Clams. [choix] 5 s ghost, at most 3 at once.
     /// </summary>
     public class GhastRelic : ModItem
     {
@@ -325,7 +325,7 @@ namespace CalamityFandom.Content.Items.Accessories
 
 namespace CalamityFandom.Content.Projectiles.Weapons1119k
 {
-    /// <summary>Dague infectée : chercheuse, perce à l'infini, repart vers un autre ennemi après chaque coup (Plague 2 s).</summary>
+    /// <summary>Infected dagger: homing, pierces infinitely, heads to another enemy after each hit (Plague 2 s).</summary>
     public class InfectedDagger : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Items/Weapons/Rogue/InfectedDaggerMissesNoSkeptics";
@@ -367,7 +367,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119k
         }
     }
 
-    /// <summary>Lance maudite : vole droit 30 images puis tombe, perce un ennemi (Cursed Inferno 2 s) ; furtive : boules de feu maudites.</summary>
+    /// <summary>Cursed spear: flies straight 30 frames then falls, pierces one enemy (Cursed Inferno 2 s); stealthy: cursed fireballs.</summary>
     public class CursedSpearProj : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Items/Weapons/Rogue/CursedSpear";
@@ -396,7 +396,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119k
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(BuffID.CursedInferno, 120);
     }
 
-    /// <summary>Varroa Hack : s'accroche à l'ennemi touché 3 s (un coup toutes les 15 images, Plague et Bleeding), puis explose à 150 %.</summary>
+    /// <summary>Varroa Hack: latches onto the enemy hit for 3 s (one hit every 15 frames, Plague and Bleeding), then explodes at 150%.</summary>
     public class VarroaHackProj : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Items/Weapons/Typeless/VarroaHack";
@@ -464,7 +464,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119k
         }
     }
 
-    /// <summary>Clic de l'Earthen Clicker : petit coup à la position du curseur (Armor Crunch 2 s).</summary>
+    /// <summary>Earthen Clicker click: small hit at the cursor's position (Armor Crunch 2 s).</summary>
     public class ClickHit : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -489,7 +489,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119k
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(ModContent.BuffType<ArmorCrunch>(), 120);
     }
 
-    /// <summary>Boule de feu du Purgatory Blaster : courbe d'un côté au hasard (ai[0]), Holy Flames 5 s.</summary>
+    /// <summary>Purgatory Blaster fireball: curves to a random side (ai[0]), Holy Flames 5 s.</summary>
     public class CurvingFireball : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -513,7 +513,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119k
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(ModContent.BuffType<HolyFlames>(), 300);
     }
 
-    /// <summary>Flamme sacrée du Dragon Flame Barrage : tombe jusqu'à la hauteur du curseur (ai[0]), s'arrête, explose 30 images plus tard.</summary>
+    /// <summary>Dragon Flame Barrage holy flame: falls to the cursor's height (ai[0]), stops, explodes 30 frames later.</summary>
     public class HolyBarrageFlame : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -560,7 +560,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119k
         }
     }
 
-    /// <summary>Fantôme de la Ghast Relic : 5 s, poursuit les ennemis et les traverse (20 dégâts par seconde).</summary>
+    /// <summary>Ghast Relic ghost: 5 s, chases enemies and goes through them (20 damage per second).</summary>
     public class RelicGhast : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.SpectreWrath;

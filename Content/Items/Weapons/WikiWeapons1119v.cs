@@ -11,14 +11,14 @@ using Terraria.GameContent;
 using Terraria.ID;
 using Terraria.ModLoader;
 
-// Lot Z (19/11) : armes du wiki fabricables à la Cosmic Anvil (recettes du wiki).
+// Batch Z (19/11): wiki weapons craftable at the Cosmic Anvil (wiki recipes).
 
 namespace CalamityFandom.Content.Items.Weapons.Magic
 {
     /// <summary>
-    /// Wiki: Twin Cranes.txt — 4 rayons monochromes en éventail ; en même temps, deux carrés près du joueur tirent des balles
-    /// rondes (2 volées, ligne droite, 75 %) et des losanges (4 volées de 5, en vagues, 45 %) vers le curseur.
-    /// [choix] Une volée de chaque par utilisation (use 4) ; la barrière (touche non nommée sur la page) n'est pas faite.
+    /// Wiki: Twin Cranes.txt — 4 monochrome beams in a fan; at the same time, two squares near the player fire round
+    /// bullets (2 volleys, straight line, 75%) and diamonds (4 volleys of 5, in waves, 45%) towards the cursor.
+    /// [choix] One volley of each per use (use 4); the barrier (key not named on the page) is not done.
     /// </summary>
     public class TwinCranes : ModItem
     {
@@ -62,9 +62,9 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
 namespace CalamityFandom.Content.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki: Whipped Bouquet Blade.txt — épée qui lance 4 perles de crème qui explosent (ennemi ou bloc) et font tomber 6 à 8
-    /// pétales. [choix] Perles à 80 %, pétales à 30 % ; la mécanique d'effleurement (« Cream points », charges de dessert)
-    /// n'est pas faite.
+    /// Wiki: Whipped Bouquet Blade.txt — sword that throws 4 cream pearls that explode (enemy or block) and drop 6 to 8
+    /// petals. [choix] Pearls at 80%, petals at 30%; the grazing mechanic ("Cream points", dessert charges)
+    /// is not done.
     /// </summary>
     public class WhippedBouquetBlade : ModItem
     {
@@ -98,10 +98,10 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
 namespace CalamityFandom.Content.Items.Weapons.Summon
 {
     /// <summary>
-    /// Wiki: Cirnogenic Staff.txt — une étoile de glace : en sbire, elle fonce sur les ennemis et tourne parfois sur elle-même
-    /// en lançant des pics de glace au hasard ; clic droit : passe en sentinelle (immobile, pics bien plus fréquents, rayon
-    /// endo qui perce tout de temps en temps) ; Frostburn 1 s. [choix] Pics toutes les 40 images (sbire) / 10 (sentinelle),
-    /// rayon toutes les 3 s ; 1 place de sbire.
+    /// Wiki: Cirnogenic Staff.txt — an ice star: as a minion, it rushes at enemies and sometimes spins on itself
+    /// throwing ice spikes at random; right click: becomes a sentry (motionless, far more frequent spikes, endo
+    /// beam that pierces everything from time to time); Frostburn 1 s. [choix] Spikes every 40 frames (minion) / 10 (sentry),
+    /// beam every 3 s; 1 minion slot.
     /// </summary>
     public class CirnogenicStaff : ModItem
     {
@@ -158,7 +158,7 @@ namespace CalamityFandom.Content.Buffs
 
 namespace CalamityFandom.Content.Projectiles.Weapons1119v
 {
-    /// <summary>Rayon monochrome des Twin Cranes (ai[0] = 0 blanc, 1 noir).</summary>
+    /// <summary>Twin Cranes monochrome beam (ai[0] = 0 white, 1 black).</summary>
     public class CraneRay : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -180,7 +180,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119v
         }
     }
 
-    /// <summary>Balle des carrés : ai[0] = 0 ronde (droite), 1 losange (vagues).</summary>
+    /// <summary>Squares' bullet: ai[0] = 0 round (straight), 1 diamond (waves).</summary>
     public class CraneBullet : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -203,7 +203,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119v
         }
     }
 
-    /// <summary>Perle de crème : explose (ennemi ou bloc) et fait tomber 6 à 8 pétales (30 %).</summary>
+    /// <summary>Cream pearl: explodes (enemy or block) and drops 6 to 8 petals (30%).</summary>
     public class CreamPearl : ModProjectile
     {
         public override string Texture => "Terraria/Images/Item_" + ItemID.WhitePearl;
@@ -234,7 +234,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119v
         }
     }
 
-    /// <summary>Pétale de crème : tombe en flottant.</summary>
+    /// <summary>Cream petal: floats down.</summary>
     public class CreamPetal : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -258,8 +258,8 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119v
     }
 
     /// <summary>
-    /// Étoile de glace de la Cirnogenic Staff : ai[0] = 0 sbire (fonce, tourne et lance des pics toutes les 40 images), 1
-    /// sentinelle (immobile, pics toutes les 10 images, rayon endo toutes les 3 s).
+    /// Cirnogenic Staff ice star: ai[0] = 0 minion (rushes, spins and throws spikes every 40 frames), 1
+    /// sentry (motionless, spikes every 10 frames, endo beam every 3 s).
     /// </summary>
     public class IceStar : Weapons1119m.WikiMinion
     {
@@ -301,7 +301,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119v
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(BuffID.Frostburn, 60);
     }
 
-    /// <summary>Pic de glace (Frostburn 1 s).</summary>
+    /// <summary>Ice spike (Frostburn 1 s).</summary>
     public class CirnoIceSpike : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.FrostShard;
@@ -322,7 +322,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119v
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(BuffID.Frostburn, 60);
     }
 
-    /// <summary>Rayon endo : perce tout.</summary>
+    /// <summary>Endo beam: pierces everything.</summary>
     public class EndoBeam : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";

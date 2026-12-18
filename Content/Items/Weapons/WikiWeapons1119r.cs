@@ -10,12 +10,12 @@ using Terraria.DataStructures;
 using Terraria.ID;
 using Terraria.ModLoader;
 
-// Lot V (19/11) : objets du wiki fabricables à l'étape « ERM » de l'Aquatic Hypercomputer (recettes du wiki). Raretés
-// « C1 », « C2 » inventées : 0 (règle des stats, décisions section 3). Evercold : debuff de ce mod (Aquatic Hypercomputer).
+// Batch V (19/11): wiki items craftable at the "ERM" stage of the Aquatic Hypercomputer (wiki recipes). Invented
+// rarities "C1", "C2": 0 (stats rule, decisions section 3). Evercold: this mod's debuff (Aquatic Hypercomputer).
 
 namespace CalamityFandom.Content.Items.Weapons.Ranged
 {
-    /// <summary>Wiki: Coldetecht.txt — balles très rapides, dispersion de 10°, Evercold 5 s.</summary>
+    /// <summary>Wiki: Coldetecht.txt — very fast bullets, 10° spread, Evercold 5 s.</summary>
     public class Coldetecht : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;
@@ -50,7 +50,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
         }
     }
 
-    /// <summary>Wiki: Gluehunter.txt — tire lentement des balles très rapides qui cherchent les ennemis ; Evercold 5 s.</summary>
+    /// <summary>Wiki: Gluehunter.txt — slowly fires very fast bullets that home on enemies; Evercold 5 s.</summary>
     public class Gluehunter : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;
@@ -88,7 +88,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
         }
     }
 
-    /// <summary>Tirs qui infligent Evercold 5 s (et cherchent les ennemis pour le Gluehunter).</summary>
+    /// <summary>Shots that inflict Evercold 5 s (and home on enemies for the Gluehunter).</summary>
     public class EvercoldShot : GlobalProjectile
     {
         public override bool InstancePerEntity => true;
@@ -108,8 +108,8 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
     }
 
     /// <summary>
-    /// Wiki: Hyperhavoc.txt — lance-flammes : rayon de flammes abyssales et sacrées qui perce les ennemis et traverse 3 blocs ;
-    /// Holy Flames et Abyssal Flames 4 s ; cadence fixe. Grande version du Microhavoc.
+    /// Wiki: Hyperhavoc.txt — flamethrower: beam of abyssal and holy flames that pierces enemies and goes through 3 blocks;
+    /// Holy Flames and Abyssal Flames 4 s; fixed fire rate. Big version of the Microhavoc.
     /// </summary>
     public class Hyperhavoc : ModItem
     {
@@ -144,9 +144,9 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
     }
 
     /// <summary>
-    /// Wiki: Coldant Firestarter.txt — lance-flammes de flammes bleu clair très rapide (Evercold 5 s), 90 % de ne pas utiliser
-    /// de gel ; clic droit maintenu : les flammes tournent autour du joueur et lui donnent de la défense.
-    /// [choix] Défense +20 tant que des flammes tournent ; cercle de 80 px.
+    /// Wiki: Coldant Firestarter.txt — very fast light blue flamethrower (Evercold 5 s), 90% chance not to use
+    /// gel; right click held: the flames circle the player and give them defense.
+    /// [choix] Defense +20 while flames are circling; 80 px circle.
     /// </summary>
     public class ColdantFirestarter : ModItem
     {
@@ -183,7 +183,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
         }
     }
 
-    /// <summary>Défense du Coldant Firestarter : +20 tant qu'au moins une flamme tourne (une seule fois, quel que soit leur nombre).</summary>
+    /// <summary>Coldant Firestarter defense: +20 while at least one flame circles (once only, whatever their number).</summary>
     public class ColdantShieldPlayer : ModPlayer
     {
         public int Timer;
@@ -198,8 +198,8 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
     }
 
     /// <summary>
-    /// Wiki: Abysscent Derailer.txt — les roquettes deviennent des bombes très rapides qui explosent (ennemi ou mur) en 5 étoiles
-    /// à 4 branches lentement chercheuses (150 %, Evercold 5 s). Recette du wiki, butin de l'Esserwyrm.
+    /// Wiki: Abysscent Derailer.txt — rockets become very fast bombs that explode (enemy or wall) into 5 slowly homing
+    /// 4-pointed stars (150%, Evercold 5 s). Wiki recipe, loot of the Esserwyrm.
     /// </summary>
     public class AbysscentDerailer : ModItem
     {
@@ -235,8 +235,8 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
 namespace CalamityFandom.Content.Items.Weapons.Magic
 {
     /// <summary>
-    /// Wiki: Noctic Weaver.txt — toiles qui collent aux ennemis touchés, les ralentissent et font 50 % des dégâts chaque
-    /// seconde par toile collée ; Evercold 5 s. [choix] Toile collée 5 s.
+    /// Wiki: Noctic Weaver.txt — webs that stick to enemies hit, slow them down and deal 50% damage every
+    /// second per stuck web; Evercold 5 s. [choix] Web stuck for 5 s.
     /// </summary>
     public class NocticWeaver : ModItem
     {
@@ -267,8 +267,8 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
     }
 
     /// <summary>
-    /// Wiki: Waterfrosia.txt — une pluie tombe du ciel ; juste avant le sol, les gouttes repartent vers le haut et
-    /// disparaissent au plafond ; Evercold 5 s. [choix] 2 gouttes par utilisation au-dessus du curseur.
+    /// Wiki: Waterfrosia.txt — rain falls from the sky; just before the ground, the drops head back up and
+    /// vanish at the ceiling; Evercold 5 s. [choix] 2 drops per use above the cursor.
     /// </summary>
     public class Waterfrosia : ModItem
     {
@@ -301,8 +301,8 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
     }
 
     /// <summary>
-    /// Wiki: Nocturnal Odyssey.txt — 5 orbes tournent autour de l'ennemi ; un orbe explose chaque seconde et le cercle
-    /// rétrécit ; si l'ennemi est plus gros que le cercle, tous explosent d'un coup à 50 %. [choix] Cercle de 160 px.
+    /// Wiki: Nocturnal Odyssey.txt — 5 orbs circle the enemy; an orb explodes every second and the circle
+    /// shrinks; if the enemy is bigger than the circle, all explode at once at 50%. [choix] 160 px circle.
     /// </summary>
     public class NocturnalOdyssey : ModItem
     {
@@ -342,7 +342,7 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
 
 namespace CalamityFandom.Content.Items.Accessories
 {
-    /// <summary>Wiki: Silva Module.txt — 15 défense, +20 % de dégâts, +20 % de réduction des dégâts.</summary>
+    /// <summary>Wiki: Silva Module.txt — 15 defense, +20% damage, +20% damage reduction.</summary>
     public class SilvaModule : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;
@@ -366,7 +366,7 @@ namespace CalamityFandom.Content.Items.Accessories
 
 namespace CalamityFandom.Content.Projectiles.Weapons1119r
 {
-    /// <summary>Rayon du Hyperhavoc : perce les ennemis, traverse 3 blocs, Holy Flames 4 s.</summary>
+    /// <summary>Hyperhavoc beam: pierces enemies, goes through 3 blocks, Holy Flames 4 s.</summary>
     public class HavocBeam : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -412,7 +412,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119r
         }
     }
 
-    /// <summary>Flamme du Coldant Firestarter : ai[0] = 1 : tourne autour du joueur (angle de départ ai[1]) et lui donne de la défense.</summary>
+    /// <summary>Coldant Firestarter flame: ai[0] = 1: circles the player (starting angle ai[1]) and gives them defense.</summary>
     public class ColdantFlame : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -445,7 +445,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119r
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(ModContent.BuffType<Buffs.Evercold>(), 300);
     }
 
-    /// <summary>Bombe de l'Abysscent Derailer : très rapide, explose en 5 étoiles chercheuses (150 %).</summary>
+    /// <summary>Abysscent Derailer bomb: very fast, explodes into 5 homing stars (150%).</summary>
     public class DerailerBomb : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.RocketI;
@@ -475,7 +475,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119r
         }
     }
 
-    /// <summary>Étoile à 4 branches : cherche lentement, Evercold 5 s.</summary>
+    /// <summary>4-pointed star: homes slowly, Evercold 5 s.</summary>
     public class AbyssStar : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.HallowStar;
@@ -501,7 +501,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119r
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(ModContent.BuffType<Buffs.Evercold>(), 300);
     }
 
-    /// <summary>Toile du Noctic Weaver : colle à l'ennemi touché 5 s, le ralentit, 50 % des dégâts chaque seconde.</summary>
+    /// <summary>Noctic Weaver web: sticks to the enemy hit for 5 s, slows it down, 50% damage every second.</summary>
     public class LacelicWeb : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.WebSpit;
@@ -550,7 +550,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119r
         }
     }
 
-    /// <summary>Goutte de la Waterfrosia : tombe, et juste avant un bloc repart vers le haut ; disparaît au plafond ; Evercold 5 s.</summary>
+    /// <summary>Waterfrosia drop: falls, and just before a block heads back up; vanishes at the ceiling; Evercold 5 s.</summary>
     public class FrosiaRain : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.RainFriendly;
@@ -569,7 +569,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119r
         {
             if (Projectile.ai[0] == 0f)
             {
-                // Cherche un bloc juste en dessous : demi-tour
+                // Looks for a block just below: turn around
                 Point below = (Projectile.Center + new Vector2(0f, 24f)).ToTileCoordinates();
                 if (Projectile.timeLeft < 290 && WorldGen.InWorld(below.X, below.Y) && WorldGen.SolidTile(below.X, below.Y))
                 {
@@ -592,8 +592,8 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119r
     }
 
     /// <summary>
-    /// Orbe de la Nocturnal Odyssey (ai[0] = cible, ai[1] = rang 0-4) : tourne autour de la cible ; l'orbe de rang k explose
-    /// à k+1 secondes et le cercle rétrécit ; si la cible est plus grosse que le cercle, tous explosent à 50 %.
+    /// Nocturnal Odyssey orb (ai[0] = target, ai[1] = rank 0-4): circles the target; the rank k orb explodes
+    /// at k+1 seconds and the circle shrinks; if the target is bigger than the circle, all explode at 50%.
     /// </summary>
     public class OdysseyOrb : ModProjectile
     {
@@ -636,7 +636,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119r
         }
     }
 
-    /// <summary>Explosion d'un orbe de la Nocturnal Odyssey (60 px).</summary>
+    /// <summary>Nocturnal Odyssey orb explosion (60 px).</summary>
     public class OdysseyBlast : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";

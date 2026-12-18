@@ -8,10 +8,10 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Weapons.Magic
 {
     /// <summary>
-    /// Wiki: Toxic Wisdom.txt — tome inventé par le wiki, lâché par le Plaguebringer Goliath (WikiLoot) : tire des
-    /// hiéroglyphes empoisonnés et des volutes de Pigron qui infligent la Plague 5 s. Valeurs du wiki : 64 dégâts, recul
-    /// 5,5, mana 18, vitesse 15, vélocité 5,5, rareté 8, vente 16 or. [choix] Les deux tirs alternent : hiéroglyphe vert
-    /// qui file droit, volute rose qui ondule ; ni l'un ni l'autre n'a d'image sur le wiki (poussière).
+    /// Wiki: Toxic Wisdom.txt — tome invented by the wiki, dropped by the Plaguebringer Goliath (WikiLoot): fires
+    /// poisoned hieroglyphs and Pigron swirls that inflict Plague 5 s. Wiki values: 64 damage, knockback
+    /// 5.5, mana 18, speed 15, velocity 5.5, rarity 8, sells for 16 gold. [choix] The two shots alternate: green hieroglyph
+    /// that flies straight, pink swirl that waves; neither has an image on the wiki (dust).
     /// </summary>
     public class ToxicWisdom : ModItem
     {
@@ -46,7 +46,7 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
         }
     }
 
-    /// <summary>Tir du Toxic Wisdom : ai[0] = 0 hiéroglyphe (droit, vert), 1 volute de Pigron (ondule, rose).</summary>
+    /// <summary>Toxic Wisdom shot: ai[0] = 0 hieroglyph (straight, green), 1 Pigron swirl (waves, pink).</summary>
     public class ToxicWisdomBolt : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";

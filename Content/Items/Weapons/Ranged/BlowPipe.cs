@@ -8,10 +8,10 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Weapons.Ranged
 {
     /// <summary>
-    /// Wiki: Blow Pipe.txt — sarbacane inventée par le wiki, lâchée par le Plaguebringer Goliath (WikiLoot) : tire des
-    /// fléchettes ou des graines (munition Dart, comme le Blowgun de vanilla), 70 % de chances de ne pas consommer de
-    /// munition ; clic droit : dard de peste (Plague 10 s), vitesse doublée (28). Valeurs du wiki : 36 dégâts, recul 1,5,
-    /// vélocité 10, use 14, rareté 8, vente 16 or.
+    /// Wiki: Blow Pipe.txt — blowpipe invented by the wiki, dropped by the Plaguebringer Goliath (WikiLoot): fires
+    /// darts or seeds (Dart ammo, like the vanilla Blowgun), 70% chance not to consume
+    /// ammo; right click: plague stinger (Plague 10 s), doubled speed (28). Wiki values: 36 damage, knockback 1.5,
+    /// velocity 10, use 14, rarity 8, sells for 16 gold.
     /// </summary>
     public class BlowPipe : ModItem
     {
@@ -53,7 +53,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
         }
     }
 
-    /// <summary>Dard de peste de la Blow Pipe : image du dard de vanilla, Plague 10 s.</summary>
+    /// <summary>Blow Pipe plague stinger: vanilla stinger image, Plague 10 s.</summary>
     public class BlowPipeStinger : ModProjectile
     {
         public override string Texture => $"Terraria/Images/Projectile_{ProjectileID.Stinger}";

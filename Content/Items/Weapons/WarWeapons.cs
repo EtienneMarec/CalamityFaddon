@@ -10,12 +10,12 @@ using Terraria.GameContent;
 using Terraria.ID;
 using Terraria.ModLoader;
 
-// Ensemble « War » du wiki (modèle {{War}}) : armes lâchées par l'armée gobeline, qui infligent War Cleave (porté avec
-// la Waraxe et la Warblade, Content/Legacy/). Stats des infobox ; comportements de la prose des pages.
+// The wiki's "War" set ({{War}} template): weapons dropped by the goblin army, which inflict War Cleave (ported with
+// the Waraxe and the Warblade, Content/Legacy/). Stats from the infoboxes; behaviours from the pages' prose.
 
 namespace CalamityFandom.Content.Items.Ammo
 {
-    /// <summary>Wiki: War Arrow.txt — flèche qui inflige War Cleave 4 s (Goblin Archer).</summary>
+    /// <summary>Wiki: War Arrow.txt — arrow that inflicts War Cleave 4 s (Goblin Archer).</summary>
     public class WarArrow : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 99;
@@ -25,7 +25,7 @@ namespace CalamityFandom.Content.Items.Ammo
             Item.width = 22;
             Item.height = 36;
             Item.damage = 9;
-            // [choix] L'infobox dit « spy » : une flèche tirée par un arc fait des dégâts à distance
+            // [choix] The infobox says "spy": an arrow fired by a bow deals ranged damage
             Item.DamageType = DamageClass.Ranged;
             Item.knockBack = 1.5f;
             Item.maxStack = 9999;
@@ -33,7 +33,7 @@ namespace CalamityFandom.Content.Items.Ammo
             Item.ammo = AmmoID.Arrow;
             Item.shoot = ModContent.ProjectileType<Projectiles.Ranged.WarArrowProj>();
             Item.shootSpeed = 13f;
-            Item.value = 1; // 1,5 cuivre à la vente sur le wiki : arrondi
+            Item.value = 1; // sells for 1.5 copper on the wiki: rounded
             Item.rare = ItemRarityID.Blue;
         }
     }
@@ -41,7 +41,7 @@ namespace CalamityFandom.Content.Items.Ammo
 
 namespace CalamityFandom.Content.Items.Weapons.Ranged
 {
-    /// <summary>Wiki: Warbow.txt — « Converts wooden arrows into war arrows which crumble enemy defenses » (War Cleave 10 s).</summary>
+    /// <summary>Wiki: Warbow.txt — "Converts wooden arrows into war arrows which crumble enemy defenses" (War Cleave 10 s).</summary>
     public class Warbow : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;
@@ -61,7 +61,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
             Item.UseSound = SoundID.Item5;
             Item.useAmmo = AmmoID.Arrow;
             Item.shoot = ProjectileID.WoodenArrowFriendly;
-            // « velocity = 1.5 » sur le wiki : vitesse de l'arc, qui s'ajoute à celle de la flèche
+            // "velocity = 1.5" on the wiki: the bow's speed, added to the arrow's
             Item.shootSpeed = 1.5f;
             Item.value = Item.sellPrice(silver: 40);
             Item.rare = ItemRarityID.Blue;
@@ -79,7 +79,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
 
 namespace CalamityFandom.Content.Items.Weapons.Magic
 {
-    /// <summary>Wiki: War Staff.txt — boule d'énergie grise, vitesse moyenne, War Cleave 10 s.</summary>
+    /// <summary>Wiki: War Staff.txt — grey energy ball, medium speed, War Cleave 10 s.</summary>
     public class WarStaff : ModItem
     {
         public override void SetStaticDefaults() => Item.staff[Type] = true;
@@ -108,9 +108,9 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
 namespace CalamityFandom.Content.Items.Weapons.Summon
 {
     /// <summary>
-    /// Wiki: Warbell.txt — se manie comme une épée (dégâts d'invocation) ; un coup fait sonner une cloche, donne 10 % de
-    /// dégâts aux sbires pendant 5 s et inflige War Cleave 5 s. [choix] Le bonus n'a pas d'icône de buff (la page n'en
-    /// nomme pas).
+    /// Wiki: Warbell.txt — swung like a sword (summon damage); a hit rings a bell, gives minions 10%
+    /// damage for 5 s and inflicts War Cleave 5 s. [choix] The bonus has no buff icon (the page does not
+    /// name one).
     /// </summary>
     public class Warbell : ModItem
     {
@@ -140,7 +140,7 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
         }
     }
 
-    /// <summary>Bonus de la Warbell : +10 % de dégâts d'invocation pendant 5 s après un coup.</summary>
+    /// <summary>Warbell bonus: +10% summon damage for 5 s after a hit.</summary>
     public class WarbellPlayer : ModPlayer
     {
         public int Boost;
@@ -158,8 +158,8 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
 namespace CalamityFandom.Content.Items.Weapons.Rogue
 {
     /// <summary>
-    /// Wiki: Warglaive.txt — glaive lancée, soumise à la gravité, qui traverse 3 ennemis et disparaît au 4e en infligeant
-    /// War Cleave 5 s ; en frappe furtive, elle se plante dans les blocs et reste 10 s ou jusqu'à 4 coups.
+    /// Wiki: Warglaive.txt — thrown glaive, affected by gravity, that pierces 3 enemies and vanishes on the 4th, inflicting
+    /// War Cleave 5 s; as a stealth strike, it sticks in blocks and stays 10 s or up to 4 hits.
     /// </summary>
     public class Warglaive : RogueWeapon
     {
@@ -197,7 +197,7 @@ namespace CalamityFandom.Content.Items.Weapons.Rogue
 
 namespace CalamityFandom.Content.Projectiles.Ranged
 {
-    /// <summary>War Arrow en vol : War Cleave 4 s (flèche du Warbow : 10 s, ai[2] = 1).</summary>
+    /// <summary>War Arrow in flight: War Cleave 4 s (Warbow arrow: 10 s, ai[2] = 1).</summary>
     public class WarArrowProj : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Items/Ammo/WarArrow";
@@ -218,7 +218,7 @@ namespace CalamityFandom.Content.Projectiles.Ranged
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) =>
             target.AddBuff(ModContent.BuffType<WarCleave>(), Projectile.ai[2] == 1f ? 10 * 60 : 4 * 60);
 
-        // Le sprite pointe vers le bas : tourné dans le sens du vol
+        // The sprite points down: rotated in the direction of flight
         public override bool PreDraw(ref Color lightColor)
         {
             Texture2D texture = TextureAssets.Projectile[Type].Value;
@@ -231,7 +231,7 @@ namespace CalamityFandom.Content.Projectiles.Ranged
 
 namespace CalamityFandom.Content.Projectiles.Magic
 {
-    /// <summary>Boule d'énergie grise du War Staff (traînée de poussière grise, pas de sprite sur le wiki).</summary>
+    /// <summary>War Staff grey energy ball (grey dust trail, no sprite on the wiki).</summary>
     public class WarStaffBall : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.ShadowBeamFriendly;
@@ -268,7 +268,7 @@ namespace CalamityFandom.Content.Projectiles.Magic
 
 namespace CalamityFandom.Content.Projectiles.Rogue
 {
-    /// <summary>Glaive lancée : gravité, 4 coups au plus ; frappe furtive : se plante dans les blocs (10 s ou 4 coups).</summary>
+    /// <summary>Thrown glaive: gravity, 4 hits at most; stealth strike: sticks in blocks (10 s or 4 hits).</summary>
     public class WarglaiveProj : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Items/Weapons/Rogue/Warglaive";
@@ -301,7 +301,7 @@ namespace CalamityFandom.Content.Projectiles.Rogue
         {
             if (!Projectile.Calamity().stealthStrike)
                 return true;
-            // Plantée : reste 10 s ou jusqu'à 4 coups
+            // Stuck: stays 10 s or up to 4 hits
             Projectile.ai[0] = 1f;
             Projectile.timeLeft = 10 * 60;
             Projectile.velocity = Vector2.Zero;

@@ -13,14 +13,14 @@ using Terraria.GameContent;
 using Terraria.ID;
 using Terraria.ModLoader;
 
-// Lot M (19/11) : armes du wiki qui sont des ingrédients de recettes (pages d'addon comprises, décisions section 11).
+// Batch M (19/11): wiki weapons that are recipe ingredients (addon pages included, decisions section 11).
 
 namespace CalamityFandom.Content.Items.Weapons.Summon
 {
     /// <summary>
-    /// Wiki: Dark Energy Staff.txt — tourelle immobile qui lance vite des salves de matière noire chercheuse ; deux à la fois.
-    /// [choix] Une sentinelle (place de tourelle) ; salve de 3 toutes les 20 images à 700 px ; « deux à la fois » = deux au
-    /// plus, quelle que soit la limite de tourelles du joueur.
+    /// Wiki: Dark Energy Staff.txt — motionless turret that quickly fires volleys of homing dark matter; two at once.
+    /// [choix] A sentry (turret slot); volley of 3 every 20 frames within 700 px; "two at once" = two at
+    /// most, whatever the player's turret limit.
     /// </summary>
     public class DarkEnergyStaff : ModItem
     {
@@ -50,7 +50,7 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
 
         public override bool Shoot(Player player, EntitySource_ItemUse_WithAmmo source, Vector2 position, Vector2 velocity, int type, int damage, float knockback)
         {
-            // Deux au plus : la plus ancienne disparaît
+            // Two at most: the oldest vanishes
             int count = 0, oldest = -1, oldestTime = int.MaxValue;
             foreach (Projectile p in Main.ActiveProjectiles)
                 if (p.owner == player.whoAmI && p.type == type)
@@ -73,8 +73,8 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
     }
 
     /// <summary>
-    /// Wiki: Jet Engine.txt — un grand poing d'onyx flottant fonce sur la cible et rebondit en la touchant ; à plus de 75
-    /// blocs, il se téléporte vers elle.
+    /// Wiki: Jet Engine.txt — a big floating onyx fist rushes at the target and bounces off when it hits; beyond 75
+    /// blocks, it teleports to it.
     /// </summary>
     public class JetEngine : ModItem
     {
@@ -112,9 +112,9 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
 namespace CalamityFandom.Content.Items.Weapons.Rogue
 {
     /// <summary>
-    /// Wiki: Profaned Nucleus.txt — morceau de roche profanée en fusion soumis à la gravité qui perce à l'infini et explose
-    /// sur les ennemis touchés ; après 10 s ou sur un bloc, éclate en cristaux chercheurs ; frappe furtive : laisse des flaques
-    /// de magma. Butin de Providence. [choix] 6 cristaux à 30 % ; explosions de 80 px à 50 % ; flaques de 3 s.
+    /// Wiki: Profaned Nucleus.txt — chunk of molten profaned rock affected by gravity that pierces infinitely and explodes
+    /// on enemies hit; after 10 s or on a block, bursts into homing crystals; stealth strike: leaves magma
+    /// puddles. Loot of Providence. [choix] 6 crystals at 30%; 80 px explosions at 50%; 3 s puddles.
     /// </summary>
     public class ProfanedNucleus : RogueWeapon
     {
@@ -148,9 +148,9 @@ namespace CalamityFandom.Content.Items.Weapons.Rogue
     }
 
     /// <summary>
-    /// Wiki: Unsealed Singularity.txt — volée de 5 fioles de vide qui s'arrêtent vite et éclatent (après un moment, sur un
-    /// bloc ou un ennemi) : trou noir de 5 s qui attire les ennemis (plus fort s'il y en a plusieurs) et appelle de la matière
-    /// violette, et 3 éclats soumis à la gravité (25 %) ; frappe furtive : une fiole, un trou noir géant.
+    /// Wiki: Unsealed Singularity.txt — volley of 5 void vials that stop quickly and burst (after a moment, on a
+    /// block or an enemy): 5 s black hole that pulls enemies in (stronger if there are several) and calls purple
+    /// matter, and 3 shards affected by gravity (25%); stealth strike: one vial, a giant black hole.
     /// </summary>
     public class UnsealedSingularity : RogueWeapon
     {
@@ -192,7 +192,7 @@ namespace CalamityFandom.Content.Items.Weapons.Rogue
 
 namespace CalamityFandom.Content.Items.Weapons.Typeless
 {
-    /// <summary>Wiki: Twisted Netherite Scythe.txt — se balance comme une épée ; toucher un ennemi donne 10 images d'invincibilité.</summary>
+    /// <summary>Wiki: Twisted Netherite Scythe.txt — swings like a sword; hitting an enemy gives 10 frames of invincibility.</summary>
     public class TwistedNetheriteScythe : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;
@@ -227,9 +227,9 @@ namespace CalamityFandom.Content.Items.Weapons.Typeless
 namespace CalamityFandom.Content.Items.Weapons.Magic
 {
     /// <summary>
-    /// Wiki: Wrath of the Eldritch.txt — une pulsation à la position du curseur lance régulièrement deux anneaux de 16 esprits
-    /// chercheurs et parfois un rayon de la mort. Amélioration du Wrath of the Ancients.
-    /// [choix] Pulsation de 6 s, anneaux toutes les 90 images, rayon toutes les 3 salves vers l'ennemi le plus proche.
+    /// Wiki: Wrath of the Eldritch.txt — a pulse at the cursor's position regularly fires two rings of 16 homing
+    /// spirits and sometimes a death ray. Upgrade of the Wrath of the Ancients.
+    /// [choix] 6 s pulse, rings every 90 frames, ray every 3 volleys towards the nearest enemy.
     /// </summary>
     public class WrathoftheEldritch : ModItem
     {
@@ -261,9 +261,9 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
     }
 
     /// <summary>
-    /// Wiki: Wrath of the Cosmos.txt — une pulsation galactique au curseur lance régulièrement deux anneaux de 24 boules de
-    /// feu de God Slayer chercheuses (God Slayer Inferno 2 s) et parfois deux Cosmic Guardians (3 s). Amélioration du Wrath of
-    /// the Eldritch. [choix] Comme lui ; Cosmic Guardians = deux grosses boules chercheuses (x2 dégâts, 3 s de God Slayer Inferno).
+    /// Wiki: Wrath of the Cosmos.txt — a galactic pulse at the cursor regularly fires two rings of 24 homing God Slayer
+    /// fireballs (God Slayer Inferno 2 s) and sometimes two Cosmic Guardians (3 s). Upgrade of the Wrath of
+    /// the Eldritch. [choix] Like it; Cosmic Guardians = two big homing balls (x2 damage, 3 s of God Slayer Inferno).
     /// </summary>
     public class WrathoftheCosmos : ModItem
     {
@@ -320,7 +320,7 @@ namespace CalamityFandom.Content.Buffs
 
 namespace CalamityFandom.Content.Projectiles.Weapons1119j
 {
-    /// <summary>Tourelle d'énergie noire : salve de 3 boules de matière noire chercheuses toutes les 20 images.</summary>
+    /// <summary>Dark energy turret: volley of 3 homing dark matter balls every 20 frames.</summary>
     public class DarkEnergyTurret : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/Summon/VoidConcentrationDarkEnergy";
@@ -356,7 +356,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119j
         public override bool PreDraw(ref Color lightColor)
         {
             Texture2D tex = TextureAssets.Projectile[Type].Value;
-            // [technique] Première image seulement de la planche de Calamity (son découpage n'est pas régulier)
+            // [technique] Only the first frame of Calamity's sheet (its slicing is not regular)
             int frameHeight = Math.Min(tex.Width, tex.Height);
             Main.EntitySpriteDraw(tex, Projectile.Center - Main.screenPosition, new Rectangle(0, 0, tex.Width, frameHeight), Color.White, Projectile.rotation,
                 new Vector2(tex.Width / 2f, frameHeight / 2f), 1.5f, SpriteEffects.None);
@@ -364,7 +364,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119j
         }
     }
 
-    /// <summary>Matière noire de la tourelle : cherche les ennemis.</summary>
+    /// <summary>Turret dark matter: homes on enemies.</summary>
     public class DarkMatterBolt : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -389,7 +389,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119j
         }
     }
 
-    /// <summary>Poing d'onyx du Jet Engine : fonce sur la cible, rebondit au contact ; se téléporte si la cible est à plus de 75 blocs.</summary>
+    /// <summary>Jet Engine onyx fist: rushes at the target, bounces on contact; teleports if the target is beyond 75 blocks.</summary>
     public class OnyxFist : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Projectiles/Summon/OnyxFist";
@@ -449,8 +449,8 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119j
     }
 
     /// <summary>
-    /// Roche profanée : gravité, perce à l'infini, explosion à chaque ennemi touché ; après 10 s ou sur un bloc, éclate en 6
-    /// cristaux chercheurs ; furtive : flaques de magma.
+    /// Profaned rock: gravity, pierces infinitely, explosion on each enemy hit; after 10 s or on a block, bursts into 6
+    /// homing crystals; stealthy: magma puddles.
     /// </summary>
     public class ProfanedRock : ModProjectile
     {
@@ -495,7 +495,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119j
         }
     }
 
-    /// <summary>Explosion de la roche profanée (80 px).</summary>
+    /// <summary>Profaned rock explosion (80 px).</summary>
     public class ProfanedBlast : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -520,7 +520,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119j
         }
     }
 
-    /// <summary>Cristal profané : cherche les ennemis (Holy Flames 2 s).</summary>
+    /// <summary>Profaned crystal: homes on enemies (Holy Flames 2 s).</summary>
     public class ProfanedCrystal : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.CrystalShard;
@@ -547,7 +547,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119j
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(ModContent.BuffType<HolyFlames>(), 120);
     }
 
-    /// <summary>Flaque de magma (frappe furtive du Profaned Nucleus) : 3 s, tombe et reste au sol.</summary>
+    /// <summary>Magma puddle (Profaned Nucleus stealth strike): 3 s, falls and stays on the ground.</summary>
     public class MagmaPatch : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -582,8 +582,8 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119j
     }
 
     /// <summary>
-    /// Fiole de vide : ralentit vite, éclate au bout de 40 images, sur un bloc ou un ennemi : trou noir (5 s) et 3 éclats (25 %).
-    /// Furtive : trou noir géant.
+    /// Void vial: slows down quickly, bursts after 40 frames, on a block or an enemy: black hole (5 s) and 3 shards (25%).
+    /// Stealthy: giant black hole.
     /// </summary>
     public class VoidFlask : ModProjectile
     {
@@ -620,8 +620,8 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119j
     }
 
     /// <summary>
-    /// Trou noir de l'Unsealed Singularity : 5 s, attire les ennemis (non-boss) à 300 px (plus fort avec chaque autre trou noir
-    /// du joueur), une matière violette chercheuse toutes les 30 images ; ai[0] = 1 : géant (x2,5, matière plus grosse).
+    /// Unsealed Singularity black hole: 5 s, pulls in enemies (non-boss) within 300 px (stronger with each other black hole
+    /// of the player), a homing purple matter every 30 frames; ai[0] = 1: giant (x2.5, bigger matter).
     /// </summary>
     public class SingularityHole : ModProjectile
     {
@@ -674,7 +674,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119j
         public override Color? GetAlpha(Color lightColor) => Color.White;
     }
 
-    /// <summary>Éclat de fiole : gravité.</summary>
+    /// <summary>Vial shard: gravity.</summary>
     public class VoidShard : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.CrystalShard;
@@ -697,7 +697,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119j
         public override Color? GetAlpha(Color lightColor) => new Color(160, 90, 230, 200);
     }
 
-    /// <summary>Matière violette : cherche les ennemis.</summary>
+    /// <summary>Purple matter: homes on enemies.</summary>
     public class VoidMatter : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -721,9 +721,9 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119j
     }
 
     /// <summary>
-    /// Pulsation des Wrath : ai[0] = 0 eldritch (2 anneaux de 16 esprits, rayon toutes les 3 salves), 1 cosmos (2 anneaux
-    /// de 24 boules de God Slayer, 2 Cosmic Guardians toutes les 3 salves), 2 dragons (2 anneaux de 32 poussières de feu,
-    /// 2 Flare Tornadoes toutes les 3 salves). 6 s, une salve toutes les 90 images.
+    /// Wrath pulse: ai[0] = 0 eldritch (2 rings of 16 spirits, ray every 3 volleys), 1 cosmos (2 rings
+    /// of 24 God Slayer balls, 2 Cosmic Guardians every 3 volleys), 2 dragons (2 rings of 32 fire dusts,
+    /// 2 Flare Tornadoes every 3 volleys). 6 s, one volley every 90 frames.
     /// </summary>
     public class WrathPulse : ModProjectile
     {
@@ -780,9 +780,9 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119j
     }
 
     /// <summary>
-    /// Projectile des Wrath, cherche les ennemis. ai[0] : 0 esprit ; 1 boule de God Slayer (God Slayer Inferno 2 s) ; 2 Cosmic
-    /// Guardian (grosse, 3 s) ; 3 poussière de feu (Dragonfire 3 s) ; 4 Flare Tornado (grosse, Dragonfire 4 s, laisse une
-    /// Flarenado au contact).
+    /// Wrath projectile, homes on enemies. ai[0]: 0 spirit; 1 God Slayer ball (God Slayer Inferno 2 s); 2 Cosmic
+    /// Guardian (big, 3 s); 3 fire dust (Dragonfire 3 s); 4 Flare Tornado (big, Dragonfire 4 s, leaves a
+    /// Flarenado on contact).
     /// </summary>
     public class WrathSpirit : ModProjectile
     {
@@ -832,7 +832,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119j
         }
     }
 
-    /// <summary>Flarenado : tornade de feu immobile de 3 s (150 % des dégâts de l'arme), Dragonfire 4 s.</summary>
+    /// <summary>Flarenado: motionless 3 s fire tornado (150% of the weapon's damage), Dragonfire 4 s.</summary>
     public class Flarenado : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";

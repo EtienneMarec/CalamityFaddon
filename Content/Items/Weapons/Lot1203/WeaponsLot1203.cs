@@ -13,9 +13,9 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Weapons.Lot1203
 {
     /// <summary>
-    /// Wiki: Li_l Mine.txt — boule à pointes (Spy) de The Plaguebringer Goliath : mine qui s'arme au bout de 2 s (son,
-    /// éclair rouge) et explose sous un ennemi (250 % des dégâts, Plague 3 s) ; frappe furtive : 3 mines, éclair rose,
-    /// 1000 %. [choix] Mine posée 30 s au plus, 10 mines au plus par joueur ; rayon d'explosion 4 blocs.
+    /// Wiki: Li_l Mine.txt — spiked ball (Spy) from The Plaguebringer Goliath: mine that arms after 2 s (sound,
+    /// red flash) and explodes under an enemy (250% damage, Plague 3 s); stealth strike: 3 mines, pink flash,
+    /// 1000%. [choix] Mine laid for 30 s at most, 10 mines at most per player; explosion radius 4 blocks.
     /// </summary>
     public class LilMine : ModItem
     {
@@ -52,7 +52,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1203
             }
             if (stealth)
                 player.Calamity().ConsumeStealthByAttacking();
-            // Pas plus de 10 mines posées
+            // No more than 10 mines laid
             int mines = 0, oldest = -1, oldestLife = int.MaxValue;
             foreach (Projectile m in Main.ActiveProjectiles)
                 if (m.owner == player.whoAmI && m.type == type)
@@ -132,7 +132,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1203
         }
     }
 
-    /// <summary>Explosion de la Li'l Mine : 4 blocs, Plague 3 s.</summary>
+    /// <summary>Li'l Mine explosion: 4 blocks, Plague 3 s.</summary>
     public class LilMineBlast : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -163,9 +163,9 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1203
     }
 
     /// <summary>
-    /// Wiki: Bundle o_ Bones.txt — arme Rogue consommable des Shadow Chests : grappe d'os qui rebondit sur 3 ennemis ou
-    /// blocs puis tombe en os qui restent (5 % des dégâts) ; frappe furtive : à chaque rebond, un os vers l'ennemi le plus
-    /// proche (30 %). [choix] 4 os qui restent 3 s ; 1 Shadow Chest sur 3 en contient 15 à 30 (mondes neufs).
+    /// Wiki: Bundle o_ Bones.txt — consumable Rogue weapon from Shadow Chests: cluster of bones that bounces off 3 enemies or
+    /// blocks then falls apart into lingering bones (5% of the damage); stealth strike: at each bounce, a bone towards the closest
+    /// enemy (30%). [choix] 4 bones that linger 3 s; 1 Shadow Chest in 3 holds 15 to 30 (new worlds).
     /// </summary>
     public class BundleoBones : ModItem
     {
@@ -262,7 +262,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1203
         }
     }
 
-    /// <summary>Os : ai[0] = 1 → os lancé vers un ennemi (frappe furtive) ; 0 → os qui reste 3 s au sol.</summary>
+    /// <summary>Bone: ai[0] = 1 → bone thrown at an enemy (stealth strike); 0 → bone that lingers 3 s on the ground.</summary>
     public class BoneShard : ModProjectile
     {
         public override string Texture => $"Terraria/Images/Projectile_{ProjectileID.Bone}";
@@ -301,7 +301,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1203
         }
     }
 
-    /// <summary>Bundles o' Bones dans les Shadow Chests (1 sur 3, 15 à 30 ; mondes neufs).</summary>
+    /// <summary>Bundles o' Bones in Shadow Chests (1 in 3, 15 to 30; new worlds).</summary>
     public class BundleoBonesChests : ModSystem
     {
         public override void PostWorldGen()
@@ -325,8 +325,8 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1203
     }
 
     /// <summary>
-    /// Wiki: Pine_s Penetrator.txt — épée de Hardmode vendue par The General (80 or) : comme la Christmas Tree Sword (tire des
-    /// ornements qui tombent au bout de 2 s, mêmes dégâts que l'épée). [technique] Projectile de la Christmas Tree Sword.
+    /// Wiki: Pine_s Penetrator.txt — Hardmode sword sold by The General (80 gold): like the Christmas Tree Sword (fires
+    /// ornaments that fall after 2 s, same damage as the sword). [technique] Christmas Tree Sword projectile.
     /// </summary>
     public class PinesPenetrator : ModItem
     {

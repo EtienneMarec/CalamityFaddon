@@ -9,12 +9,12 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki: Microcell Cut.txt — épée courte inventée (attribuée à l'addon inventé Tales of the Aquatic), d'après la
-    /// Disease (décision du 30/10) : chaque ennemi tué libère 3 étoiles à tête chercheuse à 75 % des dégâts qui infligent
-    /// Ancient Astral Blight 4 s. Shortflurry : une étoile astrale à chaque coup (données de la page Shortstrike).
-    /// Valeurs du wiki : 1222 dégâts, use 4, recul 5,5, vélocité 9, rareté C4, vente 5 platine.
-    /// Recette du wiki : 10 Lethal Disease Canister + Disease à l'Aquatic Hypercomputer (station inventée, pas encore
-    /// créée : TODO, la recette s'appliquera d'elle-même une fois la station et l'ingrédient faits).
+    /// Wiki: Microcell Cut.txt — invented shortsword (credited to the invented addon Tales of the Aquatic), based on the
+    /// Disease (decision of 30/10): each enemy killed releases 3 homing stars at 75% damage that inflict
+    /// Ancient Astral Blight 4 s. Shortflurry: one astral star per hit (data from the Shortstrike page).
+    /// Wiki values: 1222 damage, use 4, knockback 5.5, velocity 9, rarity C4, sells for 5 platinum.
+    /// Wiki recipe: 10 Lethal Disease Canister + Disease at the Aquatic Hypercomputer (invented station, not
+    /// created yet: TODO, the recipe will apply by itself once the station and the ingredient exist).
     /// </summary>
     public class MicrocellCut : ModItem
     {
@@ -86,7 +86,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
         }
     }
 
-    /// <summary>Étoile de la Microcell Cut (sprite de la Hallow Star vanilla, comme l'image de la page) : cherche les ennemis.</summary>
+    /// <summary>Microcell Cut star (vanilla Hallow Star sprite, like the page's image): homes on enemies.</summary>
     public class MicrocellStar : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.HallowStar;
@@ -117,7 +117,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
 
 namespace CalamityFandom.Content.Rarities
 {
-    /// <summary>Rareté « C4 » du wiki (fantag, page Rarity) : violet (216, 0, 255) de son image.</summary>
+    /// <summary>The wiki's "C4" rarity (fantag, Rarity page): purple (216, 0, 255) from its image.</summary>
     public class RarityC4 : ModRarity
     {
         public override Color RarityColor => new(216, 0, 255);
@@ -127,9 +127,9 @@ namespace CalamityFandom.Content.Rarities
 namespace CalamityFandom.Content.Buffs
 {
     /// <summary>
-    /// Wiki: Ancient Astral Blight.txt — debuff : pas de régénération ; ennemi -52 PV/s et -12 défense ; joueur
-    /// -14 PV/s et -12 défense ; particules jaunes et violettes. [choix] Infligé pour l'instant par la Microcell Cut ;
-    /// Astrum Deus et ses armes (page) restent à faire.
+    /// Wiki: Ancient Astral Blight.txt — debuff: no regeneration; enemy -52 HP/s and -12 defense; player
+    /// -14 HP/s and -12 defense; yellow and purple particles. [choix] Inflicted for now by the Microcell Cut;
+    /// Astrum Deus and its weapons (page) are still to do.
     /// </summary>
     public class AncientAstralBlight : ModBuff
     {
@@ -171,7 +171,7 @@ namespace CalamityFandom.Content.Buffs
             if (Player.lifeRegen > 0)
                 Player.lifeRegen = 0;
             Player.lifeRegenTime = 0;
-            Player.lifeRegen -= 28; // -14 PV/s (lifeRegen compte des demi-PV par seconde)
+            Player.lifeRegen -= 28; // -14 HP/s (lifeRegen counts half-HP per second)
         }
     }
 

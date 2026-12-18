@@ -14,15 +14,15 @@ using Terraria.GameContent;
 using Terraria.ID;
 using Terraria.ModLoader;
 
-// Armes inventées par le wiki (18/11) : sprites et valeurs des pages, recettes du wiki (WikiRecipes).
+// Weapons invented by the wiki (18/11): sprites and values from the pages, recipes from the wiki (WikiRecipes).
 
 namespace CalamityFandom.Content.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki: Terriblade.txt — chaque coup tire au hasard un effet parmi neuf : coup normal, On Fire! 3 s, glaçon (Glacial
-    /// State 3 s), éclair à un endroit de l'écran (Electrified 3 s), Bleeding 3 s, lancer en boomerang qui se plante 5 s dans
-    /// l'ennemi, éclats autour du joueur (20 % des dégâts), lancer qui ricoche au sol, coup vers le haut qui projette le
-    /// joueur. Vaporfied 1,5 s à chaque coup.
+    /// Wiki: Terriblade.txt — each swing rolls one effect out of nine: normal hit, On Fire! 3 s, icicle (Glacial
+    /// State 3 s), lightning at a spot on the screen (Electrified 3 s), Bleeding 3 s, boomerang throw that sticks 5 s in
+    /// the enemy, shards around the player (20% damage), throw that ricochets on the ground, upward swing that launches the
+    /// player. Vaporfied 1.5 s on every hit.
     /// </summary>
     public class Terriblade : ModItem
     {
@@ -44,7 +44,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
             Item.width = Item.height = 60;
             Item.rare = ItemRarityID.Orange;
             Item.value = Item.sellPrice(gold: 30);
-            Item.shoot = ProjectileID.PurificationPowder; // remplacé dans Shoot (aucun projectile pour la plupart des effets)
+            Item.shoot = ProjectileID.PurificationPowder; // replaced in Shoot (no projectile for most effects)
             Item.shootSpeed = 15f;
         }
 
@@ -63,7 +63,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
                     break;
                 case Boomerang:
                 case Skip:
-                    // L'épée part (elle ne se voit plus dans la main pendant ce temps)
+                    // The sword flies off (it no longer shows in the hand meanwhile)
                     if (player.ownedProjectileCounts[ModContent.ProjectileType<TerribladeThrown>()] < 1)
                         Projectile.NewProjectile(source, position, velocity, ModContent.ProjectileType<TerribladeThrown>(), damage, knockback, player.whoAmI, effect);
                     break;
@@ -101,7 +101,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
         }
     }
 
-    /// <summary>Wiki: Sea Stone Sickle.txt — faucille en Sea Stone, sans effet.</summary>
+    /// <summary>Wiki: Sea Stone Sickle.txt — Sea Stone sickle, no effect.</summary>
     public class SeaStoneSickle : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;
@@ -120,7 +120,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
         }
     }
 
-    /// <summary>Wiki: Auric Sword.txt — épée d'avant Hardmode sans effet, frappe automatique.</summary>
+    /// <summary>Wiki: Auric Sword.txt — pre-Hardmode sword with no effect, autoswing.</summary>
     public class AuricSword : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;
@@ -140,7 +140,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
         }
     }
 
-    /// <summary>Wiki: Raito.txt — épée de vraie mêlée, amélioration de l'Excalibur ; 10 % de critique.</summary>
+    /// <summary>Wiki: Raito.txt — true melee sword, upgrade of the Excalibur; 10% crit.</summary>
     public class Raito : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;
@@ -169,8 +169,8 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
     }
 
     /// <summary>
-    /// Wiki: Majestic Gar.txt — grande portée, chaque coup baisse la défense de l'ennemi de 1 ; si elle est à 0 ou moins,
-    /// le joueur récupère 3 PV. [choix] Grande portée : taille x1,5.
+    /// Wiki: Majestic Gar.txt — long reach, each hit lowers the enemy's defense by 1; if it is at 0 or less,
+    /// the player recovers 3 HP. [choix] Long reach: size x1.5.
     /// </summary>
     public class MajesticGar : ModItem
     {
@@ -208,7 +208,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
 
 namespace CalamityFandom.Content.Items.Weapons.Rogue
 {
-    /// <summary>Wiki: Sea Stone Shuriken.txt — shurikens consommables qui traversent jusqu'à 2 ennemis.</summary>
+    /// <summary>Wiki: Sea Stone Shuriken.txt — consumable shurikens that pierce up to 2 enemies.</summary>
     public class SeaStoneShuriken : RogueWeapon
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 99;
@@ -242,8 +242,8 @@ namespace CalamityFandom.Content.Items.Weapons.Rogue
     }
 
     /// <summary>
-    /// Wiki: Dirt Clump.txt — boule de terre consommable (5 par bloc de terre) ; frappe furtive : +50 % de dégâts et se
-    /// brise en fragments qui frappent les ennemis proches (4 dégâts).
+    /// Wiki: Dirt Clump.txt — consumable dirt ball (5 per dirt block); stealth strike: +50% damage and it
+    /// breaks into fragments that hit nearby enemies (4 damage).
     /// </summary>
     public class DirtClump : RogueWeapon
     {
@@ -280,8 +280,8 @@ namespace CalamityFandom.Content.Items.Weapons.Rogue
 namespace CalamityFandom.Content.Items.Weapons.Ranged
 {
     /// <summary>
-    /// Wiki: Sillyshark.txt — pistolet rapide (33 % de chance de ne pas consommer de munition) ; une balle sur dix est
-    /// remplacée par une toux de crottes de nez inoffensives ; Vaporfied 1,5 s par les balles.
+    /// Wiki: Sillyshark.txt — fast gun (33% chance not to consume ammo); one bullet in ten is
+    /// replaced by a cough of harmless boogers; Vaporfied 1.5 s from the bullets.
     /// </summary>
     public class Sillyshark : ModItem
     {
@@ -315,7 +315,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
         {
             if (Main.rand.NextBool(10))
             {
-                // Toux : quelques crottes de nez qui tombent, sans dégâts
+                // Cough: a few boogers that fall, no damage
                 SoundEngine.PlaySound(SoundID.NPCHit18 with { Volume = 0.5f, Pitch = 0.5f }, position);
                 for (int i = 0; i < Main.rand.Next(3, 6); i++)
                     Projectile.NewProjectile(source, position, velocity.RotatedByRandom(0.5f) * Main.rand.NextFloat(0.2f, 0.4f), ModContent.ProjectileType<SillysharkBooger>(), 0, 0f, player.whoAmI);
@@ -331,7 +331,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
 
 namespace CalamityFandom.Content.Projectiles.Weapons1118
 {
-    /// <summary>Balles du Sillyshark : Vaporfied 1,5 s.</summary>
+    /// <summary>Sillyshark bullets: Vaporfied 1.5 s.</summary>
     public class VaporfiedShot : GlobalProjectile
     {
         public bool Active;
@@ -345,7 +345,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1118
         }
     }
 
-    /// <summary>Crotte de nez du Sillyshark : tombe, inoffensive.</summary>
+    /// <summary>Sillyshark booger: falls, harmless.</summary>
     public class SillysharkBooger : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -368,7 +368,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1118
         }
     }
 
-    /// <summary>Shuriken en Sea Stone : traverse 2 ennemis.</summary>
+    /// <summary>Sea Stone shuriken: pierces 2 enemies.</summary>
     public class SeaStoneShurikenProj : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Items/Weapons/Rogue/SeaStoneShuriken";
@@ -399,7 +399,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1118
         }
     }
 
-    /// <summary>Boule de terre : tombe ; en frappe furtive, se brise en fragments de 4 dégâts qui frappent les ennemis proches.</summary>
+    /// <summary>Dirt ball: falls; as a stealth strike, breaks into 4-damage fragments that hit nearby enemies.</summary>
     public class DirtClumpProj : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Items/Weapons/Rogue/DirtClump";
@@ -436,7 +436,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1118
         }
     }
 
-    /// <summary>Fragment de terre (Dirt Clump en frappe furtive) : cherche l'ennemi le plus proche à 200 px.</summary>
+    /// <summary>Dirt fragment (Dirt Clump stealth strike): homes on the nearest enemy within 200 px.</summary>
     public class DirtFragment : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Items/Weapons/Rogue/DirtClump";
@@ -457,7 +457,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1118
         }
     }
 
-    /// <summary>Glaçon de la Terriblade : Glacial State 3 s.</summary>
+    /// <summary>Terriblade icicle: Glacial State 3 s.</summary>
     public class TerribladeIcicle : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.FrostBoltSword;
@@ -481,7 +481,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1118
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(ModContent.BuffType<GlacialState>(), 180);
     }
 
-    /// <summary>Éclair de la Terriblade : colonne qui frappe à un endroit de l'écran (Electrified 3 s).</summary>
+    /// <summary>Terriblade lightning: column that strikes a spot on the screen (Electrified 3 s).</summary>
     public class TerribladeLightning : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -513,7 +513,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1118
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(ModContent.BuffType<StaticDischarge>(), 180);
     }
 
-    /// <summary>Éclat de la Terriblade (20 % des dégâts).</summary>
+    /// <summary>Terriblade shard (20% damage).</summary>
     public class TerribladeShrapnel : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.CrystalShard;
@@ -533,8 +533,8 @@ namespace CalamityFandom.Content.Projectiles.Weapons1118
     }
 
     /// <summary>
-    /// Terriblade lancée : ai[0] = 5 en boomerang (se plante 5 s dans le premier ennemi touché, puis revient), 7 en ricochet
-    /// (tombe et rebondit sur le sol et l'eau, 4 rebonds).
+    /// Thrown Terriblade: ai[0] = 5 as a boomerang (sticks 5 s in the first enemy hit, then returns), 7 as a ricochet
+    /// (falls and bounces on the ground and water, 4 bounces).
     /// </summary>
     public class TerribladeThrown : ModProjectile
     {
@@ -612,7 +612,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1118
                 Projectile.localAI[0] = 1f;
                 return false;
             }
-            // Ricochet : rebondit en perdant de la vitesse, 4 fois
+            // Ricochet: bounces while losing speed, 4 times
             if (++Projectile.ai[1] > 4)
                 return true;
             if (Projectile.velocity.Y != oldVelocity.Y)

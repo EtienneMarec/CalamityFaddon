@@ -10,11 +10,11 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Weapons.Rogue
 {
     /// <summary>
-    /// Wiki: Poison I-Bee.txt — boomerang spy inventé par le wiki, lâché par le Plaguebringer Goliath (WikiLoot) : disques
-    /// rapides qui libèrent des épines en touchant (35 % des dégâts, ignorent l'invulnérabilité) ; attaque furtive : le
-    /// disque projette des graines dans tous les sens. Plague : 4 s (disque), 3 s (épine), 2 s (graine). Valeurs du wiki :
-    /// 70 dégâts, recul 4, use 15, rareté 8, vente 16 or. [choix] 3 épines par coup, une graine toutes les 8 ticks ;
-    /// vélocité 14 (absente de l'infobox).
+    /// Wiki: Poison I-Bee.txt — spy boomerang invented by the wiki, dropped by the Plaguebringer Goliath (WikiLoot): fast
+    /// disks that release thorns on hit (35% of the damage, ignore invulnerability); stealth attack: the
+    /// disk throws seeds in all directions. Plague: 4 s (disk), 3 s (thorn), 2 s (seed). Wiki values:
+    /// 70 damage, knockback 4, use 15, rarity 8, sells for 16 gold. [choix] 3 thorns per hit, one seed every 8 ticks;
+    /// velocity 14 (missing from the infobox).
     /// </summary>
     public class PoisonIBee : RogueWeapon
     {
@@ -39,7 +39,7 @@ namespace CalamityFandom.Content.Items.Weapons.Rogue
             Item.DamageType = ModContent.GetInstance<RogueDamageClass>();
         }
 
-        // [choix] « rapidly throws disks » : plusieurs disques à la fois, mais 3 au plus (sans limite, ils s'empilaient à l'infini)
+        // [choix] "rapidly throws disks": several disks at once, but 3 at most (with no limit, they piled up endlessly)
         public override bool CanUseItem(Player player) => player.ownedProjectileCounts[Item.shoot] < 3;
 
         public override bool Shoot(Player player, EntitySource_ItemUse_WithAmmo source, Vector2 position, Vector2 velocity, int type, int damage, float knockback)
@@ -51,7 +51,7 @@ namespace CalamityFandom.Content.Items.Weapons.Rogue
         }
     }
 
-    /// <summary>Disque du Poison I-Bee : boomerang (aiStyle de vanilla), épines au contact, graines en furtif.</summary>
+    /// <summary>Poison I-Bee disk: boomerang (vanilla aiStyle), thorns on contact, seeds when stealthy.</summary>
     public class PoisonIBeeDisk : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Items/Weapons/Rogue/PoisonIBeeDisk";
@@ -86,7 +86,7 @@ namespace CalamityFandom.Content.Items.Weapons.Rogue
         }
     }
 
-    /// <summary>Épine du Poison I-Bee : ignore l'invulnérabilité des ennemis, Plague 3 s.</summary>
+    /// <summary>Poison I-Bee thorn: ignores enemy invulnerability, Plague 3 s.</summary>
     public class IBeeThorn : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Items/Weapons/Rogue/IBeeThorn";
@@ -111,7 +111,7 @@ namespace CalamityFandom.Content.Items.Weapons.Rogue
         }
     }
 
-    /// <summary>Graine du Poison I-Bee (attaque furtive) : imprécise, tombe, Plague 2 s.</summary>
+    /// <summary>Poison I-Bee seed (stealth attack): inaccurate, falls, Plague 2 s.</summary>
     public class IBeeSeed : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Items/Weapons/Rogue/IBeeSeed";

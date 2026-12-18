@@ -8,10 +8,10 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Weapons.Ranged
 {
     /// <summary>
-    /// Wiki: The Needler.txt — arme inventée par le wiki, lâchée par le Plaguebringer Goliath (WikiLoot) : « identique à
-    /// la Needler » de Calamity, mais inflige la Plague. Les balles normales deviennent des aiguilles (TheNeedlerNeedle,
-    /// code de la NeedlerProj de Calamity). Valeurs du wiki : 45 dégâts, recul 5,5, vélocité 9, use 18, rareté 4, vente
-    /// 2 or 40 argent ; classe ranged (infobox). [choix] Plague 1,5 s, la durée du Venom de la Needler.
+    /// Wiki: The Needler.txt — weapon invented by the wiki, dropped by the Plaguebringer Goliath (WikiLoot): "identical to
+    /// the Needler" from Calamity, but inflicts Plague. Normal bullets become needles (TheNeedlerNeedle,
+    /// code of Calamity's NeedlerProj). Wiki values: 45 damage, knockback 5.5, velocity 9, use 18, rarity 4, sells for
+    /// 2 gold 40 silver; ranged class (infobox). [choix] Plague 1.5 s, the duration of the Needler's Venom.
     /// </summary>
     public class TheNeedler : ModItem
     {

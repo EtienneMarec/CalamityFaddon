@@ -9,13 +9,13 @@ using Terraria.DataStructures;
 using Terraria.ID;
 using Terraria.ModLoader;
 
-// Lot W (19/11) : objets du wiki fabricables à la dernière étape de l'Aquatic Hypercomputer (recettes du wiki). Raretés
-// « C3 », « C4 » inventées : 0 (règle de la section 3). « Ancient Astral Blight » (debuff sans effet défini) = Astral
-// Infection de Calamity.
+// Batch W (19/11): wiki items craftable at the last stage of the Aquatic Hypercomputer (wiki recipes). Invented
+// rarities "C3", "C4": 0 (section 3 rule). "Ancient Astral Blight" (debuff with no defined effect) = Calamity's Astral
+// Infection.
 
 namespace CalamityFandom.Content.Items.Weapons.Melee
 {
-    /// <summary>Wiki: Astralence.txt — épée qui tire des tranchants (200 %, Ancient Astral Blight 4 s).</summary>
+    /// <summary>Wiki: Astralence.txt — sword that fires slashes (200%, Ancient Astral Blight 4 s).</summary>
     public class Astralence : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;
@@ -43,7 +43,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
         }
     }
 
-    /// <summary>Wiki: Magnic Circularity.txt — yoyo qui attire les ennemis vers lui (Ancient Astral Blight 4 s). [choix] Non-boss à 300 px.</summary>
+    /// <summary>Wiki: Magnic Circularity.txt — yoyo that pulls enemies towards it (Ancient Astral Blight 4 s). [choix] Non-boss within 300 px.</summary>
     public class MagnicCircularity : ModItem
     {
         public override void SetStaticDefaults()
@@ -75,7 +75,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
 
 namespace CalamityFandom.Content.Items.Weapons.Ranged
 {
-    /// <summary>Wiki: Decreator.txt — balles très rapides, gros dégâts et recul ; 1 % de chances qu'une balle fasse x10.</summary>
+    /// <summary>Wiki: Decreator.txt — very fast bullets, big damage and knockback; 1% chance for a bullet to deal x10.</summary>
     public class Decreator : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;
@@ -105,7 +105,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
         }
     }
 
-    /// <summary>Wiki: Technicate.txt — 75 % de ne pas consommer ; chaque balle fait naître 2 balles à côté d'elle toutes les 0,5 s.</summary>
+    /// <summary>Wiki: Technicate.txt — 75% chance not to consume; each bullet spawns 2 bullets next to it every 0.5 s.</summary>
     public class Technicate : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;
@@ -142,8 +142,8 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
     }
 
     /// <summary>
-    /// Balle du Technicate : toutes les 30 images, crée 2 balles du même type à côté d'elle. [choix] Les copies ne se copient
-    /// pas (sinon des milliers de balles).
+    /// Technicate bullet: every 30 frames, creates 2 bullets of the same type next to it. [choix] Copies do not copy
+    /// themselves (otherwise thousands of bullets).
     /// </summary>
     public class CloningBullet : GlobalProjectile
     {
@@ -162,8 +162,8 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
     }
 
     /// <summary>
-    /// Wiki: Ifflamator.txt — lance-flammes jaune dont les flammes tournent vite autour du curseur et disparaissent à 10 blocs
-    /// de lui ; Ancient Astral Blight 5 s ; consomme toujours du gel. [choix] Flammes de 3 s, rayon qui grandit de 3 px par image.
+    /// Wiki: Ifflamator.txt — yellow flamethrower whose flames spin quickly around the cursor and vanish 10 blocks
+    /// from it; Ancient Astral Blight 5 s; always consumes gel. [choix] 3 s flames, radius growing by 3 px per frame.
     /// </summary>
     public class Ifflamator : ModItem
     {
@@ -197,7 +197,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
 
 namespace CalamityFandom.Content.Items.Weapons.Magic
 {
-    /// <summary>Wiki: Technomagica.txt — arcs électriques rapides (Electrified 5 s). [choix] 3 arcs par utilisation vers le curseur.</summary>
+    /// <summary>Wiki: Technomagica.txt — fast electric arcs (Electrified 5 s). [choix] 3 arcs per use towards the cursor.</summary>
     public class Technomagica : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;
@@ -232,7 +232,7 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
 
 namespace CalamityFandom.Content.Items.Tools
 {
-    /// <summary>Wiki: Reactive Pickaxe.txt — pioche 350 %, très rapide. [choix] « Reactive Flames » (debuff sans page) : non fait.</summary>
+    /// <summary>Wiki: Reactive Pickaxe.txt — 350% pickaxe, very fast. [choix] "Reactive Flames" (debuff without a page): not done.</summary>
     public class ReactivePickaxe : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;
@@ -256,7 +256,7 @@ namespace CalamityFandom.Content.Items.Tools
         }
     }
 
-    /// <summary>Wiki: Supreme Onyx Drill.txt — foreuse 400 %, très rapide.</summary>
+    /// <summary>Wiki: Supreme Onyx Drill.txt — 400% drill, very fast.</summary>
     public class SupremeOnyxDrill : ModItem
     {
         public override void SetStaticDefaults()
@@ -291,7 +291,7 @@ namespace CalamityFandom.Content.Items.Tools
 
 namespace CalamityFandom.Content.Projectiles.Weapons1119s
 {
-    /// <summary>Tranchant de l'Astralence : Ancient Astral Blight (Astral Infection) 4 s.</summary>
+    /// <summary>Astralence slash: Ancient Astral Blight (Astral Infection) 4 s.</summary>
     public class AstralEdge : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -318,7 +318,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119s
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(ModContent.BuffType<AstralInfectionDebuff>(), 240);
     }
 
-    /// <summary>Yoyo de la Magnic Circularity : attire les ennemis (non-boss) à 300 px.</summary>
+    /// <summary>Magnic Circularity yoyo: pulls enemies (non-boss) within 300 px.</summary>
     public class MagnicYoyo : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.Terrarian;
@@ -351,7 +351,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119s
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(ModContent.BuffType<AstralInfectionDebuff>(), 240);
     }
 
-    /// <summary>Flamme de l'Ifflamator : tourne autour du curseur en s'éloignant ; disparaît à 10 blocs (Astral Infection 5 s).</summary>
+    /// <summary>Ifflamator flame: circles the cursor while moving away; vanishes at 10 blocks (Astral Infection 5 s).</summary>
     public class OrbitingFlame : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -387,7 +387,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119s
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(ModContent.BuffType<AstralInfectionDebuff>(), 300);
     }
 
-    /// <summary>Arc électrique de la Technomagica : zigzague, Electrified 5 s.</summary>
+    /// <summary>Technomagica electric arc: zigzags, Electrified 5 s.</summary>
     public class ElectricArc : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -416,7 +416,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119s
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(BuffID.Electrified, 300);
     }
 
-    /// <summary>Foreuse tenue du Supreme Onyx Drill.</summary>
+    /// <summary>Held Supreme Onyx Drill.</summary>
     public class SupremeDrillProj : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Items/Tools/SupremeOnyxDrill";

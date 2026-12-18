@@ -7,13 +7,13 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Weapons.Ranged
 {
     /// <summary>
-    /// Wiki: Conclave Crossfire.txt — fusil à pompe, amélioration du Tactical Shotgun : deux salves, une de l'arme et une
-    /// tombée du ciel vers le curseur (qui ne traverse pas les blocs) ; 50 % de chances de ne pas consommer de munition.
-    /// 35 dégâts, recul 4,5, vitesse 26, vélocité 12, rareté 8, vente 12 or. Page « historical content », sans vieux code
-    /// (retirée avant 2018) : écrite d'après la page.
-    /// [choix] 4 plombs par salve ; la salve du ciel part de 600 px au-dessus du curseur (±160 px) avec les mêmes dégâts.
-    /// Recette : celle du registre historique à l'Ancient Manipulator (Tactical Shotgun + 7 Vortex Fragments), ajoutée au
-    /// registre de la station.
+    /// Wiki: Conclave Crossfire.txt — shotgun, upgrade of the Tactical Shotgun: two volleys, one from the weapon and one
+    /// falling from the sky towards the cursor (which does not go through blocks); 50% chance not to consume ammo.
+    /// 35 damage, knockback 4.5, speed 26, velocity 12, rarity 8, sells for 12 gold. "Historical content" page, with no old code
+    /// (removed before 2018): written from the page.
+    /// [choix] 4 pellets per volley; the sky volley starts 600 px above the cursor (±160 px) with the same damage.
+    /// Recipe: the one from the historical register at the Ancient Manipulator (Tactical Shotgun + 7 Vortex Fragments), added to the
+    /// station's register.
     /// </summary>
     public class ConclaveCrossfire : ModItem
     {
@@ -51,7 +51,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
                 Vector2 spread = velocity.RotatedByRandom(MathHelper.ToRadians(9f)) * Main.rand.NextFloat(0.92f, 1.08f);
                 Projectile.NewProjectile(source, position, spread, type, damage, knockback, player.whoAmI);
             }
-            // Salve du ciel, vers le curseur (collision avec les blocs normale)
+            // Sky volley, towards the cursor (normal collision with blocks)
             Vector2 cursor = Main.MouseWorld;
             Vector2 origin = new(cursor.X + Main.rand.Next(-160, 161), cursor.Y - 600f);
             Vector2 aim = Vector2.Normalize(cursor - origin) * Item.shootSpeed;

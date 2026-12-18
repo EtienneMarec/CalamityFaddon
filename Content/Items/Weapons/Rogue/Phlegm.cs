@@ -11,11 +11,11 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Weapons.Rogue
 {
     /// <summary>
-    /// Wiki: Phlegm.txt — javelot spy inventé par le wiki, lâché par le Plaguebringer Goliath (WikiLoot) : laisse une
-    /// traînée de glaires qui inflige Plague (2 s) et Slow aux ennemis en dessous ; tête chercheuse très forte (Notes) ;
-    /// attaque furtive : le joueur éternue. Valeurs du wiki : 26 dégâts, recul 2, vélocité 20, use 19, rareté 8, vente
-    /// 7 or 20 argent. [choix] Non consommable (pas de pile dans l'infobox) ; l'éternuement projette 6 glaires devant le
-    /// joueur ; traînée : une flaque toutes les 6 ticks, 2 s, 30 % des dégâts.
+    /// Wiki: Phlegm.txt — spy javelin invented by the wiki, dropped by the Plaguebringer Goliath (WikiLoot): leaves a
+    /// trail of phlegm that inflicts Plague (2 s) and Slow on enemies below; very strong homing (Notes);
+    /// stealth attack: the player sneezes. Wiki values: 26 damage, knockback 2, velocity 20, use 19, rarity 8, sells for
+    /// 7 gold 20 silver. [choix] Not consumable (no stack in the infobox); the sneeze throws 6 globs of phlegm in front of the
+    /// player; trail: one puddle every 6 ticks, 2 s, 30% damage.
     /// </summary>
     public class Phlegm : RogueWeapon
     {
@@ -46,7 +46,7 @@ namespace CalamityFandom.Content.Items.Weapons.Rogue
             if (player.Calamity().StealthStrikeAvailable() && p.WithinBounds(Main.maxProjectiles))
             {
                 Main.projectile[p].Calamity().stealthStrike = true;
-                // Éternuement
+                // Sneeze
                 SoundEngine.PlaySound(SoundID.NPCDeath13 with { Pitch = 0.6f }, player.Center);
                 for (int i = 0; i < 6; i++)
                     Projectile.NewProjectile(source, player.Center, velocity.RotatedByRandom(0.5f) * Main.rand.NextFloat(0.2f, 0.4f),
@@ -56,7 +56,7 @@ namespace CalamityFandom.Content.Items.Weapons.Rogue
         }
     }
 
-    /// <summary>Javelot du Phlegm : tête chercheuse forte, perce une fois, sème des flaques de glaires.</summary>
+    /// <summary>Phlegm javelin: strong homing, pierces once, sows phlegm puddles.</summary>
     public class PhlegmProj : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Items/Weapons/Rogue/Phlegm";
@@ -85,7 +85,7 @@ namespace CalamityFandom.Content.Items.Weapons.Rogue
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(ModContent.BuffType<Plague>(), 120);
     }
 
-    /// <summary>Flaque de glaires : immobile (ou projetée si ai[0] = 1, éternuement), 2 s, Plague 2 s et Slow.</summary>
+    /// <summary>Phlegm puddle: motionless (or thrown if ai[0] = 1, sneeze), 2 s, Plague 2 s and Slow.</summary>
     public class PhlegmTrail : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";

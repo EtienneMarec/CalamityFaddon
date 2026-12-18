@@ -12,15 +12,15 @@ using Terraria.GameContent;
 using Terraria.ID;
 using Terraria.ModLoader;
 
-// Lot AB (19/11) : Quintessence Cannon et Justice and Splendor (recettes du wiki), Divine Intervention (Meteor Head).
+// Batch AB (19/11): Quintessence Cannon and Justice and Splendor (wiki recipes), Divine Intervention (Meteor Head).
 
 namespace CalamityFandom.Content.Items.Weapons.Magic
 {
     /// <summary>
-    /// Wiki: Quintessence Cannon.txt — comme le Last Prism : deux faisceaux de 6 rayons pastel, l'un serré, l'autre écarté ;
-    /// tenus, ils s'inversent en 3 s ; plus un faisceau est serré, plus il fait mal ; à chaque fois qu'un faisceau se resserre
-    /// complètement : explosions (350 %, debuffs exo) au bout du rayon, sur les ennemis touchés et sur l'arme ; aucun recul.
-    /// [choix] Dégâts x0,5 (écarté) à x1,5 (serré) ; rayons de 1200 px ; l'explosion sur l'arme ne blesse pas le joueur.
+    /// Wiki: Quintessence Cannon.txt — like the Last Prism: two beams of 6 pastel rays, one tight, the other spread;
+    /// held, they swap over 3 s; the tighter a beam, the more it hurts; each time a beam fully tightens:
+    /// explosions (350%, exo debuffs) at the end of the ray, on the enemies hit and on the weapon; no knockback.
+    /// [choix] Damage x0.5 (spread) to x1.5 (tight); 1200 px rays; the explosion on the weapon does not hurt the player.
     /// </summary>
     public class QuintessenceCannon : ModItem
     {
@@ -52,12 +52,12 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
 namespace CalamityFandom.Content.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki: Justice and Splendor.txt — combo de 3 coups alternés (lame bleue, lame dorée), qui donne Holy Flame (+15 % de
-    /// vitesse de mêlée, furtivité 5 % plus rapide) 5 s aux coups de vraie mêlée ; juste après le 3e coup, clic droit : ruée
-    /// (300 %) qui, si elle touche, renforce les lames 10 s (+25 %) ; furtivité pleine : l'épée est lancée, cherche les
-    /// ennemis et explose (500 %) ; renforcée, une copie spectrale reste en main pendant le lancer.
-    /// [technique] Coups ordinaires (l'animation propre n'est pas faite) ; la copie spectrale = on peut frapper pendant le lancer.
-    /// [choix] La ruée doit suivre le 3e coup de moins d'une seconde ; Holy Flame : la partie furtivité n'est pas faite.
+    /// Wiki: Justice and Splendor.txt — combo of 3 alternating swings (blue blade, golden blade), which gives Holy Flame (+15%
+    /// melee speed, 5% faster stealth) for 5 s on true melee hits; right after the 3rd swing, right click: dash
+    /// (300%) which, if it hits, empowers the blades for 10 s (+25%); full stealth: the sword is thrown, homes on
+    /// enemies and explodes (500%); when empowered, a spectral copy stays in hand during the throw.
+    /// [technique] Ordinary swings (the custom animation is not done); the spectral copy = you can strike during the throw.
+    /// [choix] The dash must follow the 3rd swing within a second; Holy Flame: the stealth part is not done.
     /// </summary>
     public class JusticeandSplendor : ModItem
     {
@@ -161,11 +161,11 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
     }
 
     /// <summary>
-    /// Wiki: Divine Intervention.txt — épée pré-Hardmode lâchée par les Meteor Heads (5 %, butin de la page) : chaque coup fait
-    /// jaillir 3 à 5 étincelles soumises à la gravité (10 %) et appelle une tête de météore hors de l'écran qui cherche les
-    /// ennemis (200 %) ; Holy Flame aux coups ; Hell Judgement (3 PV/s, -3 de défense) sur tout ce qu'elle touche ;
-    /// furtivité pleine : l'épée est lancée vers le curseur.
-    /// [choix] Une seule tête de météore à la fois par joueur ; l'épée lancée revient comme un boomerang (le wiki ne dit rien).
+    /// Wiki: Divine Intervention.txt — pre-Hardmode sword dropped by Meteor Heads (5%, page loot): each swing makes
+    /// 3 to 5 sparks spring out, affected by gravity (10%), and calls a meteor head from off-screen that homes on
+    /// enemies (200%); Holy Flame on hits; Hell Judgement (3 HP/s, -3 defense) on everything it touches;
+    /// full stealth: the sword is thrown towards the cursor.
+    /// [choix] Only one meteor head at a time per player; the thrown sword returns like a boomerang (the wiki says nothing).
     /// </summary>
     public class DivineIntervention : ModItem
     {
@@ -209,7 +209,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
             => DivineHits.OnHit(player, target, player.GetSource_ItemUse(Item), player.GetWeaponDamage(Item));
     }
 
-    /// <summary>Effets communs aux coups de la Divine Intervention (lame et lancer).</summary>
+    /// <summary>Effects shared by Divine Intervention hits (blade and throw).</summary>
     public static class DivineHits
     {
         public static void OnHit(Player player, NPC target, IEntitySource source, int damage)
@@ -231,7 +231,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
         }
     }
 
-    /// <summary>Combo, ruée et renforcement de Justice and Splendor.</summary>
+    /// <summary>Justice and Splendor combo, dash and empowerment.</summary>
     public class JusticePlayer : ModPlayer
     {
         public int Combo, ComboTimer, Dash, DashDir, Empowered, LastSwing;
@@ -268,7 +268,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
 
 namespace CalamityFandom.Content.Buffs
 {
-    /// <summary>Holy Flame (Justice and Splendor, Divine Intervention) : +15 % de vitesse de mêlée, furtivité 5 % plus rapide.</summary>
+    /// <summary>Holy Flame (Justice and Splendor, Divine Intervention): +15% melee speed, 5% faster stealth.</summary>
     public class HolyFlameBuff : ModBuff
     {
         public override string Texture => "Terraria/Images/Buff_" + BuffID.Inferno;
@@ -281,7 +281,7 @@ namespace CalamityFandom.Content.Buffs
         }
     }
 
-    /// <summary>Hell Judgement (Divine Intervention) : 3 PV/s, -3 de défense.</summary>
+    /// <summary>Hell Judgement (Divine Intervention): 3 HP/s, -3 defense.</summary>
     public class HellJudgement : ModBuff
     {
         public override string Texture => "Terraria/Images/Buff_" + BuffID.OnFire;
@@ -318,7 +318,7 @@ namespace CalamityFandom.Content.Buffs
 
 namespace CalamityFandom.Content.Projectiles.Weapons1119x
 {
-    /// <summary>Canon tenu de la Quintessence Cannon : deux faisceaux de 6 rayons qui s'inversent en 3 s.</summary>
+    /// <summary>Held Quintessence Cannon: two beams of 6 rays that swap over 3 s.</summary>
     public class QuintessenceHoldout : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Projectiles/Magic/QuintessenceHoldout";
@@ -338,7 +338,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119x
             Projectile.localNPCHitCooldown = 10;
         }
 
-        /// <summary>Écart du faisceau (0 serré, 1 écarté) au temps donné.</summary>
+        /// <summary>Beam spread (0 tight, 1 spread) at the given time.</summary>
         public float Spread(int set) => set == 0 ? (float)(0.5 + 0.5 * Math.Cos(Projectile.ai[0] * MathHelper.Pi / 180f)) : (float)(0.5 - 0.5 * Math.Cos(Projectile.ai[0] * MathHelper.Pi / 180f));
 
         public float BeamAngle(int set, int i) => Projectile.velocity.ToRotation() + (i - 2.5f) * 0.12f * Spread(set);
@@ -355,7 +355,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119x
 
         public override void ModifyHitNPC(NPC target, ref NPC.HitModifiers modifiers)
         {
-            // Plus le faisceau est serré, plus il fait mal (le plus serré des deux compte)
+            // The tighter the beam, the more it hurts (the tighter of the two counts)
             float tight = 1f - Math.Min(Spread(0), Spread(1));
             modifiers.SourceDamage *= 0.5f + tight;
             modifiers.Knockback *= 0f;
@@ -428,7 +428,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119x
         }
     }
 
-    /// <summary>Justice lancée (furtivité pleine) : cherche les ennemis et explose (dégâts déjà x5).</summary>
+    /// <summary>Thrown Justice (full stealth): homes on enemies and explodes (damage already x5).</summary>
     public class ThrownJustice : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Projectiles/Melee/Justice";
@@ -467,7 +467,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119x
         }
     }
 
-    /// <summary>Étincelle de la Divine Intervention : tombe, Hell Judgement.</summary>
+    /// <summary>Divine Intervention spark: falls, Hell Judgement.</summary>
     public class FlamingShard : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Projectiles/Melee/FlamingShard";
@@ -491,7 +491,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119x
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(ModContent.BuffType<Buffs.HellJudgement>(), 300);
     }
 
-    /// <summary>Tête de météore appelée par la Divine Intervention : arrive de hors de l'écran et cherche les ennemis.</summary>
+    /// <summary>Meteor head called by the Divine Intervention: arrives from off-screen and homes on enemies.</summary>
     public class DivineMeteorHead : ModProjectile
     {
         public override string Texture => "Terraria/Images/NPC_" + NPCID.MeteorHead;
@@ -521,7 +521,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119x
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(ModContent.BuffType<Buffs.HellJudgement>(), 300);
     }
 
-    /// <summary>Divine Intervention lancée (furtivité pleine) : vole vers le curseur puis revient.</summary>
+    /// <summary>Thrown Divine Intervention (full stealth): flies towards the cursor then returns.</summary>
     public class ThrownDivineIntervention : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Items/Weapons/Melee/DivineIntervention";

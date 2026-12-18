@@ -13,15 +13,15 @@ using Terraria.GameContent;
 using Terraria.ID;
 using Terraria.ModLoader;
 
-// Lot L (19/11) : armes du wiki qui sont des ingrédients de recettes (pages d'addon comprises, décisions section 11).
-// Sprites et valeurs des pages, recettes du wiki (WikiRecipes).
+// Batch L (19/11): wiki weapons that are recipe ingredients (addon pages included, decisions section 11).
+// Sprites and values from the pages, recipes from the wiki (WikiRecipes).
 
 namespace CalamityFandom.Content.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki: Onyx Gunblade.txt — épée qui fait aussi des dégâts à distance : avec des balles, chaque coup tire un tir d'onyx
-    /// (comme l'Onyx Blaster) et 2 à 7 balles en éventail ; sans balles, rien de plus.
-    /// [choix] Les balles ne sont pas consommées (la page ne le dit pas) ; tirs à distance au taux « ranged » du joueur.
+    /// Wiki: Onyx Gunblade.txt — sword that also deals ranged damage: with bullets, each swing fires an onyx shot
+    /// (like the Onyx Blaster) and 2 to 7 bullets in a fan; without bullets, nothing more.
+    /// [choix] Bullets are not consumed (the page doesn't say); ranged shots at the player's "ranged" rate.
     /// </summary>
     public class OnyxGunblade : ModItem
     {
@@ -61,7 +61,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
 
 namespace CalamityFandom.Content.Items.Weapons.Magic
 {
-    /// <summary>Wiki: Onyx Staff.txt — trois traits noirs qui font de petites explosions sur les blocs et les ennemis.</summary>
+    /// <summary>Wiki: Onyx Staff.txt — three black bolts that make small explosions on blocks and enemies.</summary>
     public class OnyxStaff : ModItem
     {
         public override void SetStaticDefaults()
@@ -98,8 +98,8 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
     }
 
     /// <summary>
-    /// Wiki: Thunder Bolt.txt — boule d'éclair en ligne droite, sans gravité, faible lumière : 4 ennemis ou 4 rebonds sur les
-    /// murs ; Electrified 3 s.
+    /// Wiki: Thunder Bolt.txt — lightning ball in a straight line, without gravity, faint light: 4 enemies or 4 bounces off
+    /// walls; Electrified 3 s.
     /// </summary>
     public class ThunderBolt : ModItem
     {
@@ -131,7 +131,7 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
         }
     }
 
-    /// <summary>Wiki: Aero Bolt.txt — boule d'air lente en ligne droite, sans gravité : 3 ennemis ou 3 rebonds sur les murs.</summary>
+    /// <summary>Wiki: Aero Bolt.txt — slow air ball in a straight line, without gravity: 3 enemies or 3 bounces off walls.</summary>
     public class AeroBolt : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;
@@ -163,8 +163,8 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
     }
 
     /// <summary>
-    /// Wiki: Plasmaflash Bolt.txt — boule de plasma rapide en ligne droite, sans gravité, lumineuse, traverse 10 ennemis ;
-    /// Electrified 10 s. Amélioration du Thunder Bolt et de l'Aero Bolt.
+    /// Wiki: Plasmaflash Bolt.txt — fast plasma ball in a straight line, without gravity, glowing, goes through 10 enemies;
+    /// Electrified 10 s. Upgrade of the Thunder Bolt and the Aero Bolt.
     /// </summary>
     public class PlasmaflashBolt : ModItem
     {
@@ -200,8 +200,8 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
 namespace CalamityFandom.Content.Items.Weapons.Ranged
 {
     /// <summary>
-    /// Wiki: Rose Bow.txt — flot rapide de flèches en petit éventail au hasard ; les Wooden Arrows deviennent des flèches
-    /// d'énergie qui entaillent l'ennemi touché 3 fois (30 % chacune) ; Venom 1 à 8 s.
+    /// Wiki: Rose Bow.txt — fast stream of arrows in a small random fan; Wooden Arrows become energy
+    /// arrows that slash the enemy hit 3 times (30% each); Venom 1 to 8 s.
     /// </summary>
     public class RoseBow : ModItem
     {
@@ -235,9 +235,9 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
     }
 
     /// <summary>
-    /// Wiki: Pumplerfaust.txt — maintenir : une citrouille blanche gonfle au bout du canon (5 s, puis elle s'allume) ;
-    /// relâcher : elle part vers le curseur et explose au contact ; pleine, énorme explosion et brume qui blesse ; sinon,
-    /// explosion bien plus petite sans brume. [choix] Explosion de 60 à 160 px, brume de 5 s à 30 %.
+    /// Wiki: Pumplerfaust.txt — hold: a white pumpkin swells at the end of the barrel (5 s, then it lights up);
+    /// release: it flies towards the cursor and explodes on contact; full, huge explosion and a hurting mist; otherwise,
+    /// much smaller explosion without mist. [choix] Explosion from 60 to 160 px, 5 s mist at 30%.
     /// </summary>
     public class Pumplerfaust : ModItem
     {
@@ -267,9 +267,9 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
     }
 
     /// <summary>
-    /// Wiki: Gourdler.txt — maintenir : charge jusqu'à 8 grenades-courges (le canon grossit) ; relâcher : les tire toutes,
-    /// soumises à la gravité, qui explosent au contact d'un ennemi en une gerbe d'épines. [choix] Une grenade de plus toutes
-    /// les 36 images (la valeur « use »), 6 épines à 30 %.
+    /// Wiki: Gourdler.txt — hold: charges up to 8 gourd grenades (the barrel grows); release: fires them all,
+    /// affected by gravity, they explode on contact with an enemy into a spray of thorns. [choix] One more grenade every
+    /// 36 frames (the "use" value), 6 thorns at 30%.
     /// </summary>
     public class Gourdler : ModItem
     {
@@ -300,10 +300,10 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
 namespace CalamityFandom.Content.Items.Weapons.Rogue
 {
     /// <summary>
-    /// Wiki: Celestial Nuke.txt — bombe de poche qui explose au contact et laisse une grande aura étoilée (55 %), des braises
-    /// de God Slayer (40 %, Embers of Duality 5 s) et des traits célestes (80 %) ; frappe furtive : plus mortelle.
-    /// [choix] Aura de 300 px pendant 3 s ; 8 braises, 4 traits chercheurs ; « Embers of Duality » = God Slayer Inferno de
-    /// Calamity ; frappe furtive : tout x1,5 et deux fois plus de braises et de traits.
+    /// Wiki: Celestial Nuke.txt — pocket bomb that explodes on contact and leaves a big starry aura (55%), God Slayer
+    /// embers (40%, Embers of Duality 5 s) and celestial bolts (80%); stealth strike: deadlier.
+    /// [choix] 300 px aura for 3 s; 8 embers, 4 homing bolts; "Embers of Duality" = Calamity's God Slayer Inferno;
+    /// stealth strike: everything x1.5 and twice as many embers and bolts.
     /// </summary>
     public class CelestialNuke : RogueWeapon
     {
@@ -340,7 +340,7 @@ namespace CalamityFandom.Content.Items.Weapons.Rogue
 
 namespace CalamityFandom.Content.Projectiles.Weapons1119i
 {
-    /// <summary>Trait d'onyx de l'Onyx Staff : petite explosion (60 px, moitié des dégâts) sur un bloc ou un ennemi.</summary>
+    /// <summary>Onyx Staff onyx bolt: small explosion (60 px, half damage) on a block or an enemy.</summary>
     public class OnyxBolt : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.BlackBolt;
@@ -378,7 +378,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119i
         }
     }
 
-    /// <summary>Boule des tomes : ai[0] = Kind. Thunder : 4 ennemis / 4 rebonds, Electrified 3 s ; Aero : 3 / 3 ; Plasma : 10 ennemis, Electrified 10 s.</summary>
+    /// <summary>Tome ball: ai[0] = Kind. Thunder: 4 enemies / 4 bounces, Electrified 3 s; Aero: 3 / 3; Plasma: 10 enemies, Electrified 10 s.</summary>
     public class BoltBall : ModProjectile
     {
         public enum Kind { Thunder, Aero, Plasma }
@@ -442,7 +442,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119i
         }
     }
 
-    /// <summary>Flèche d'énergie de la Rose Bow : entaille l'ennemi touché 3 fois (30 % chacune), Venom 1 à 8 s.</summary>
+    /// <summary>Rose Bow energy arrow: slashes the enemy hit 3 times (30% each), Venom 1 to 8 s.</summary>
     public class RoseArrow : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.ChlorophyteArrow;
@@ -464,7 +464,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119i
         }
     }
 
-    /// <summary>Entaille de la Rose Bow : 3 coups sur l'ennemi ai[0], à 8 images d'écart.</summary>
+    /// <summary>Rose Bow slash: 3 hits on enemy ai[0], 8 frames apart.</summary>
     public class RoseSlash : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -498,7 +498,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119i
         }
     }
 
-    /// <summary>Citrouille blanche du Pumplerfaust : grossit au bout du canon tant qu'on maintient (5 s), puis part vers le curseur.</summary>
+    /// <summary>Pumplerfaust white pumpkin: grows at the end of the barrel while held (5 s), then flies towards the cursor.</summary>
     public class WhitePumpkin : ModProjectile
     {
         public override string Texture => "Terraria/Images/Item_" + ItemID.Pumpkin;
@@ -542,7 +542,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119i
                     Projectile.Center = owner.MountedCenter + Projectile.velocity * (60f + 12f * Projectile.scale);
                     return;
                 }
-                // Relâchée : part vers le curseur
+                // Released: flies towards the cursor
                 Projectile.ai[1] = 1f;
                 Projectile.timeLeft = 240;
                 Projectile.tileCollide = true;
@@ -571,7 +571,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119i
         }
     }
 
-    /// <summary>Explosion de citrouille (taille ai[0]).</summary>
+    /// <summary>Pumpkin explosion (size ai[0]).</summary>
     public class PumpkinBlast : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -597,7 +597,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119i
         }
     }
 
-    /// <summary>Brume blanche après une citrouille pleine : 5 s, 200 px, frappe toutes les 20 images.</summary>
+    /// <summary>White mist after a full pumpkin: 5 s, 200 px, hits every 20 frames.</summary>
     public class PumpkinMist : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -622,7 +622,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119i
         }
     }
 
-    /// <summary>Canon du Gourdler : charge une grenade de plus toutes les 36 images (8 au plus), les tire toutes en relâchant.</summary>
+    /// <summary>Gourdler barrel: charges one more grenade every 36 frames (8 at most), fires them all on release.</summary>
     public class GourdlerHoldout : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Items/Weapons/Ranged/Gourdler";
@@ -683,7 +683,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119i
         }
     }
 
-    /// <summary>Grenade-courge : gravité, explose au contact d'un ennemi en 6 épines (30 %).</summary>
+    /// <summary>Gourd grenade: gravity, explodes on contact with an enemy into 6 thorns (30%).</summary>
     public class GourdGrenade : ModProjectile
     {
         public override string Texture => "Terraria/Images/Item_" + ItemID.Pumpkin;
@@ -717,7 +717,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119i
         }
     }
 
-    /// <summary>Bombe céleste : explose au contact en aura étoilée (55 %), braises de God Slayer (40 %) et traits célestes (80 %).</summary>
+    /// <summary>Celestial bomb: explodes on contact into a starry aura (55%), God Slayer embers (40%) and celestial bolts (80%).</summary>
     public class CelestialNukeProj : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Items/Weapons/Rogue/CelestialNuke";
@@ -752,7 +752,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119i
         }
     }
 
-    /// <summary>Aura étoilée de la Celestial Nuke : 300 px, 3 s.</summary>
+    /// <summary>Celestial Nuke starry aura: 300 px, 3 s.</summary>
     public class StarlitAura : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -780,7 +780,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119i
         }
     }
 
-    /// <summary>Braise de God Slayer : flotte un peu puis tombe, Embers of Duality (God Slayer Inferno) 5 s.</summary>
+    /// <summary>God Slayer ember: floats a bit then falls, Embers of Duality (God Slayer Inferno) 5 s.</summary>
     public class GodSlayerEmber : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -805,7 +805,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119i
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(ModContent.BuffType<global::CalamityFandom.Content.Buffs.EmbersOfDuality>(), 300);
     }
 
-    /// <summary>Trait céleste : cherche les ennemis.</summary>
+    /// <summary>Celestial bolt: homes on enemies.</summary>
     public class CelestialBolt : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.HallowStar;

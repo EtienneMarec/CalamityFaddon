@@ -8,9 +8,9 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Weapons.Magic
 {
     /// <summary>
-    /// Wiki: The Princess.txt — même arme que The Prince de Calamity (boule de feu sacrée qui éclate en 6 flammes à tête
-    /// chercheuse), avec les valeurs de sa propre page ; inflige en plus Moon Burnt (Nightwither) : 3 s par la boule,
-    /// 1 s par les flammes. [choix] Projectiles de The Prince réutilisés (même comportement que la page).
+    /// Wiki: The Princess.txt — same weapon as Calamity's The Prince (holy fireball that bursts into 6 homing
+    /// flames), with its own page's values; also inflicts Moon Burnt (Nightwither): 3 s from the ball,
+    /// 1 s from the flames. [choix] The Prince's projectiles reused (same behavior as the page).
     /// </summary>
     public class ThePrincess : ModItem
     {
@@ -36,7 +36,7 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
         }
     }
 
-    /// <summary>Flammes tirées par The Princess (et celles qui en sortent) : Moon Burnt en plus des Holy Flames de Calamity.</summary>
+    /// <summary>Flames fired by The Princess (and those coming out of them): Moon Burnt on top of Calamity's Holy Flames.</summary>
     public class PrincessFlames : GlobalProjectile
     {
         public override bool InstancePerEntity => true;

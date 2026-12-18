@@ -15,13 +15,13 @@ using Terraria.GameContent;
 using Terraria.ID;
 using Terraria.ModLoader;
 
-// Lot AV (20/11) : armes dont la recette du wiki est devenue faisable (Entropic Refiner, Klepticoin, Miracle Coin...).
+// Batch AV (20/11): weapons whose wiki recipe became doable (Entropic Refiner, Klepticoin, Miracle Coin...).
 
 namespace CalamityFandom.Content.Items.Weapons.Ranged
 {
     /// <summary>
-    /// Wiki: Charity.txt — lance-pièces « médiocre » : dégâts des pièces du tableau (cuivre 15, argent 60...), Midas 10 s
-    /// (argent) et 20 s (or).
+    /// Wiki: Charity.txt — "mediocre" coin gun: coin damage from the table (copper 15, silver 60...), Midas 10 s
+    /// (silver) and 20 s (gold).
     /// </summary>
     public class Charity : ModItem
     {
@@ -48,13 +48,13 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
 
         public override void ModifyShootStats(Player player, ref Vector2 position, ref Vector2 velocity, ref int type, ref int damage, ref float knockback)
         {
-            // [choix] Dégâts du tableau ajoutés à ceux de la pièce (cuivre 15, argent 60 ; or et platine : x4 à chaque palier)
+            // [choix] Table damage added to the coin's (copper 15, silver 60; gold and platinum: x4 at each tier)
             int bonus = type switch { ProjectileID.CopperCoin => 15, ProjectileID.SilverCoin => 60, ProjectileID.GoldCoin => 240, ProjectileID.PlatinumCoin => 960, _ => 0 };
             damage += (int)player.GetTotalDamage(DamageClass.Ranged).ApplyTo(bonus);
         }
     }
 
-    /// <summary>Midas de la Charity : 10 s (argent), 20 s (or).</summary>
+    /// <summary>Charity Midas: 10 s (silver), 20 s (gold).</summary>
     public class CharityCoins : GlobalProjectile
     {
         public override void OnHitNPC(Projectile projectile, NPC target, NPC.HitInfo hit, int damageDone)
@@ -69,8 +69,8 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
     }
 
     /// <summary>
-    /// Wiki: Cobadium Rifle.txt — la « Palladium Dartshooter » (nom de l'infobox, du texte et des recettes) : deux fléchettes
-    /// rapides à la fois. [choix] Nom affiché « Palladium Dartshooter », celui que les recettes demandent ; écart de 4°.
+    /// Wiki: Cobadium Rifle.txt — the "Palladium Dartshooter" (name from the infobox, the text and the recipes): two fast
+    /// darts at once. [choix] Displayed name "Palladium Dartshooter", the one the recipes ask for; 4° spread.
     /// </summary>
     public class PalladiumDartshooter : ModItem
     {
@@ -107,11 +107,11 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
 namespace CalamityFandom.Content.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki: Frostflow Edge.txt — 1 dégât toujours, jamais de critique ; chaque coup retire 4 % de la vie max de l'ennemi
-    /// (sans défense ni réduction ; seulement la tête des vers). Clic droit (mana plein) : perd 50 % de sa vie max et tout son
-    /// mana, la lame est renforcée 1 minute : les coups lancent des vagues glaciales qui retirent 2 %. Dans l'eau avec moins
-    /// de 40 défense : -20 PV par seconde.
-    /// [choix] Une vague par coup pendant le renfort ; la perte de vie ne tue pas (1 PV au moins).
+    /// Wiki: Frostflow Edge.txt — always 1 damage, never crits; each hit removes 4% of the enemy's max life
+    /// (no defense or reduction; only the head of worms). Right click (full mana): loses 50% of max life and all
+    /// mana, the blade is empowered for 1 minute: hits throw glacial waves that remove 2%. In water with less
+    /// than 40 defense: -20 HP per second.
+    /// [choix] One wave per hit while empowered; the life loss does not kill (1 HP at least).
     /// </summary>
     public class FrostflowEdge : ModItem
     {
@@ -179,12 +179,12 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
     {
         public int Empowered;
 
-        /// <summary>Retire une part de la vie max (hors défense) ; les corps et queues de vers ne comptent pas.</summary>
+        /// <summary>Removes a share of max life (ignoring defense); worm bodies and tails do not count.</summary>
         public static void Drain(NPC target, float part)
         {
             if (target.dontTakeDamage || target.realLife >= 0 && target.realLife != target.whoAmI)
                 return;
-            // Frappe directe : ni défense ni réduction des dégâts (SimpleStrikeNPC appliquerait la défense)
+            // Direct strike: no defense or damage reduction (SimpleStrikeNPC would apply defense)
             var hit = new NPC.HitInfo { Damage = Math.Max(1, (int)(target.lifeMax * part)), HitDirection = 0 };
             target.StrikeNPC(hit);
             if (Main.netMode != NetmodeID.SinglePlayer)
@@ -214,9 +214,9 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
 namespace CalamityFandom.Content.Items.Weapons.Magic
 {
     /// <summary>
-    /// Wiki: Omega Ray.txt — clic gauche : cinq rayons parallèles (80 %) et des lasers rapides (40 %) ; clic droit : un rayon
-    /// (166,25 %) qui se divise en cinq lasers qui tournent au hasard. Tout traverse les blocs, les rayons traversent tout.
-    /// [choix] Un laser par tir à gauche ; division au bout de 20 images.
+    /// Wiki: Omega Ray.txt — left click: five parallel beams (80%) and fast lasers (40%); right click: a beam
+    /// (166.25%) that splits into five lasers turning at random. Everything goes through blocks, beams go through everything.
+    /// [choix] One laser per left shot; split after 20 frames.
     /// </summary>
     public class OmegaRay : ModItem
     {
@@ -265,12 +265,12 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
 namespace CalamityFandom.Content.Items.Weapons.Rogue
 {
     /// <summary>
-    /// Wiki: Flame Boy Popsicle.txt — un esquimau soumis à la gravité qui rebondit sur l'ennemi touché et se ramasse ; le
-    /// ramasser fait monter le rang (D, C, B, A, S, S+, U : dégâts, critique et durée avant remise à zéro du tableau). B et
-    /// plus : explosion rouge (Vulnerability Hex) ; S et plus : tourbillon qui détruit les tirs ennemis ; U : éclats de glace
-    /// chercheurs (500 %) puis remise à zéro. Frappe furtive : lancer plus fort, dégâts doublés, ramassage plus large ;
+    /// Wiki: Flame Boy Popsicle.txt — a popsicle subject to gravity that bounces off the enemy hit and can be picked up;
+    /// picking it up raises the rank (D, C, B, A, S, S+, U: damage, crit and time before reset from the table). B and
+    /// above: red explosion (Vulnerability Hex); S and above: whirlwind that destroys enemy shots; U: homing ice
+    /// shards (500%) then reset. Stealth strike: harder throw, double damage, wider pickup;
     /// Miracle Blight 2 s.
-    /// [choix] Un seul esquimau à la fois ; tourbillon de 200 px (300 en S+) pendant 1 s ; 6 éclats.
+    /// [choix] Only one popsicle at a time; 200 px whirlwind (300 at S+) for 1 s; 6 shards.
     /// </summary>
     public class FlameBoyPopsicle : ModItem
     {
@@ -319,7 +319,7 @@ namespace CalamityFandom.Content.Items.Weapons.Rogue
         }
     }
 
-    /// <summary>Rang de l'esquimau (0 = D … 6 = U), ramassages vers le rang suivant, temps avant remise à zéro.</summary>
+    /// <summary>Popsicle rank (0 = D … 6 = U), pickups towards the next rank, time before reset.</summary>
     public class PopsiclePlayer : ModPlayer
     {
         public static readonly string[] Names = { "D", "C", "B", "A", "S", "S+", "U" };
@@ -350,7 +350,7 @@ namespace CalamityFandom.Content.Items.Weapons.Rogue
         {
             if (Timer > 0 && --Timer == 0)
                 Reset();
-            // A et plus : la furtivité monte 50 % plus vite
+            // A and above: stealth rises 50% faster
             if (Rank >= 3 && Player.HeldItem.type == ModContent.ItemType<FlameBoyPopsicle>())
             {
                 Player.Calamity().stealthGenStandstill += 0.5f;
@@ -377,7 +377,7 @@ namespace CalamityFandom.Content.Items.Weapons.Rogue
 
 namespace CalamityFandom.Content.Projectiles.Melee
 {
-    /// <summary>Vague glaciale (Frostflow Edge renforcée) : traverse, retire 2 % de la vie max.</summary>
+    /// <summary>Glacial wave (empowered Frostflow Edge): goes through, removes 2% of max life.</summary>
     public class GlacialWave : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Projectiles/Melee/GlacialWave";
@@ -414,7 +414,7 @@ namespace CalamityFandom.Content.Projectiles.Melee
 
 namespace CalamityFandom.Content.Projectiles.Magic
 {
-    /// <summary>Rayon de l'Omega Ray : traverse tout ; ai[0] = 1 : rayon du clic droit, qui se divise en 5 lasers tournoyants.</summary>
+    /// <summary>Omega Ray beam: goes through everything; ai[0] = 1: right click beam, which splits into 5 spinning lasers.</summary>
     public class OmegaBeam : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -447,7 +447,7 @@ namespace CalamityFandom.Content.Projectiles.Magic
         }
     }
 
-    /// <summary>Laser de l'Omega Ray : traverse les blocs ; ai[0] = 1 : tourne au hasard (division du clic droit).</summary>
+    /// <summary>Omega Ray laser: goes through blocks; ai[0] = 1: turns at random (right click split).</summary>
     public class OmegaLaser : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.GreenLaser;
@@ -477,8 +477,8 @@ namespace CalamityFandom.Content.Projectiles.Magic
 namespace CalamityFandom.Content.Projectiles.Rogue
 {
     /// <summary>
-    /// Esquimau (Flame Boy Popsicle) : soumis à la gravité, rebondit sur l'ennemi touché, se ramasse (rang suivant) ; il
-    /// disparaît au bout de 5 s sans être ramassé (rang remis à zéro).
+    /// Popsicle (Flame Boy Popsicle): subject to gravity, bounces off the enemy hit, can be picked up (next rank); it
+    /// vanishes after 5 s if not picked up (rank reset).
     /// </summary>
     public class PopsicleProj : ModProjectile
     {
@@ -522,7 +522,7 @@ namespace CalamityFandom.Content.Projectiles.Rogue
                 Main.player[Projectile.owner].GetModPlayer<Items.Weapons.Rogue.PopsiclePlayer>().Reset();
         }
 
-        /// <summary>S et plus : tourbillon qui détruit les tirs ennemis autour du joueur.</summary>
+        /// <summary>S and above: whirlwind that destroys enemy shots around the player.</summary>
         private static void Whirlwind(Player owner, float radius)
         {
             foreach (Projectile p in Main.projectile)
@@ -548,7 +548,7 @@ namespace CalamityFandom.Content.Projectiles.Rogue
             target.AddBuff(ModContent.BuffType<MiracleBlight>(), 120);
             Player owner = Main.player[Projectile.owner];
             var pp = owner.GetModPlayer<Items.Weapons.Rogue.PopsiclePlayer>();
-            // Rebondit vers le joueur
+            // Bounces towards the player
             Projectile.ai[0] = 1f;
             Projectile.velocity = new Vector2(Math.Sign(owner.Center.X - target.Center.X) * 5f, -8f);
             if (Projectile.owner != Main.myPlayer)
@@ -569,7 +569,7 @@ namespace CalamityFandom.Content.Projectiles.Rogue
         }
     }
 
-    /// <summary>Éclat de glace (rang U) : fonce sur l'ennemi visé.</summary>
+    /// <summary>Ice shard (rank U): rushes at the targeted enemy.</summary>
     public class PopsicleShard : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.FrostShard;

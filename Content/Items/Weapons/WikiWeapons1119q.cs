@@ -10,13 +10,13 @@ using Terraria.DataStructures;
 using Terraria.ID;
 using Terraria.ModLoader;
 
-// Lot U (19/11) : objets du wiki fabricables à l'étape « Capsules » de l'Aquatic Hypercomputer (recettes du wiki).
+// Batch U (19/11): wiki items craftable at the "Capsules" stage of the Aquatic Hypercomputer (wiki recipes).
 
 namespace CalamityFandom.Content.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki: Doctrine Spear.txt — lance qui crée 4 orbes chercheurs aux debuffs différents (3 s chacun) : Plague, Brimstone
-    /// Flames, Frostburn et un 4e (coupé sur la page). [choix] 4e orbe : Ichor ; orbes à 50 %, créés à chaque coup d'estoc.
+    /// Wiki: Doctrine Spear.txt — spear that creates 4 homing orbs with different debuffs (3 s each): Plague, Brimstone
+    /// Flames, Frostburn and a 4th (cut off on the page). [choix] 4th orb: Ichor; orbs at 50%, created on each thrust.
     /// </summary>
     public class DoctrineSpear : ModItem
     {
@@ -56,9 +56,9 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
     }
 
     /// <summary>
-    /// Wiki: Chemicircle.txt — yoyo qui lâche sans arrêt des gaz (120 % des dégâts) qui infligent « Cancer ».
-    /// [choix] Un nuage de gaz toutes les 20 images ; « Cancer » (moitié d'une statistique au hasard, 550 à 900 dégâts au
-    /// hasard) n'existe pas : Poisoned 5 s à la place. Les règles de chance et de critique de l'infobulle ne sont pas faites.
+    /// Wiki: Chemicircle.txt — yoyo that constantly releases gases (120% damage) that inflict "Cancer".
+    /// [choix] A gas cloud every 20 frames; "Cancer" (half of a random stat, 550 to 900 random
+    /// damage) doesn't exist: Poisoned 5 s instead. The tooltip's luck and crit rules are not done.
     /// </summary>
     public class Chemicircle : ModItem
     {
@@ -93,8 +93,8 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
 namespace CalamityFandom.Content.Items.Weapons.Ranged
 {
     /// <summary>
-    /// Wiki: Nightic Blaster.txt — fléchette qui fait tomber des étoiles du ciel (200 %), qui se brisent au premier contact ;
-    /// la nuit, elles traversent les blocs. [choix] 2 étoiles par tir sur le curseur.
+    /// Wiki: Nightic Blaster.txt — dart that makes stars fall from the sky (200%), which shatter on first contact;
+    /// at night, they go through blocks. [choix] 2 stars per shot on the cursor.
     /// </summary>
     public class NighticBlaster : ModItem
     {
@@ -133,9 +133,9 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
     }
 
     /// <summary>
-    /// Wiki: Cyberlight Striker.txt — fléchette très rapide qui tire une balle dans un sens au hasard toutes les 0,1 s ; clic
-    /// droit : une cible ; une balle qui touche la cible devient 5 fléchettes chercheuses (80 %). [choix] Balles à 30 %,
-    /// cible de 5 s au curseur (une à la fois).
+    /// Wiki: Cyberlight Striker.txt — very fast dart that fires a bullet in a random direction every 0.1 s; right
+    /// click: a target; a bullet that hits the target becomes 5 homing darts (80%). [choix] Bullets at 30%,
+    /// 5 s target at the cursor (one at a time).
     /// </summary>
     public class CyberlightStriker : ModItem
     {
@@ -188,9 +188,9 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
 namespace CalamityFandom.Content.Items.Accessories
 {
     /// <summary>
-    /// Wiki: Phantasmal Rune.txt — à chaque coup de sbire, 5 % de chances : un fantôme qui poursuit et traverse les ennemis
-    /// (100 dégâts par seconde), ou un feu (15 dégâts par seconde) qui lance des orbes qui propagent le feu. Amélioration de
-    /// la Ghast Relic. [choix] Feu = debuff « Phantasmal Fire » de ce mod, 10 s (infobox) ; un orbe toutes les 2 s vers un ennemi proche à 25 blocs.
+    /// Wiki: Phantasmal Rune.txt — on each minion hit, 5% chance: a ghost that chases and goes through enemies
+    /// (100 damage per second), or a fire (15 damage per second) that throws orbs that spread the fire. Upgrade of
+    /// the Ghast Relic. [choix] Fire = this mod's "Phantasmal Fire" debuff, 10 s (infobox); an orb every 2 s to an enemy within 25 blocks.
     /// </summary>
     public class PhantasmalRune : ModItem
     {
@@ -226,7 +226,7 @@ namespace CalamityFandom.Content.Items.Accessories
         }
     }
 
-    /// <summary>Feu de la Phantasmal Rune : 15 dégâts par seconde ; toutes les 2 s, un orbe qui porte le feu à un ennemi proche.</summary>
+    /// <summary>Phantasmal Rune fire: 15 damage per second; every 2 s, an orb that carries the fire to a nearby enemy.</summary>
     public class PhantasmalSpreadFire : ModBuff
     {
         public override string Texture => "Terraria/Images/Buff_" + BuffID.ShadowFlame;
@@ -270,7 +270,7 @@ namespace CalamityFandom.Content.Items.Accessories
         }
     }
 
-    /// <summary>Orbe qui porte le feu de la Phantasmal Rune à l'ennemi ai[0].</summary>
+    /// <summary>Orb that carries the Phantasmal Rune fire to enemy ai[0].</summary>
     public class PhantasmalFireOrb : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -305,7 +305,7 @@ namespace CalamityFandom.Content.Items.Accessories
 
 namespace CalamityFandom.Content.Projectiles.Weapons1119q
 {
-    /// <summary>Lance tenue de la Doctrine Spear.</summary>
+    /// <summary>Held Doctrine Spear.</summary>
     public class DoctrineSpearProj : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Items/Weapons/Melee/DoctrineSpear";
@@ -325,7 +325,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119q
         }
     }
 
-    /// <summary>Orbe de la Doctrine Spear (ai[0] = 0 Plague, 1 Brimstone Flames, 2 Frostburn, 3 Ichor ; 3 s) : 3 s, chercheur.</summary>
+    /// <summary>Doctrine Spear orb (ai[0] = 0 Plague, 1 Brimstone Flames, 2 Frostburn, 3 Ichor; 3 s): 3 s, homing.</summary>
     public class DoctrineOrb : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -362,7 +362,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119q
         }
     }
 
-    /// <summary>Yoyo de la Chemicircle : lâche un nuage de gaz (120 %) toutes les 20 images.</summary>
+    /// <summary>Chemicircle yoyo: releases a gas cloud (120%) every 20 frames.</summary>
     public class ChemicircleYoyo : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.Yelets;
@@ -393,7 +393,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119q
         public override Color? GetAlpha(Color lightColor) => new Color(200, 160, 90, 220);
     }
 
-    /// <summary>Gaz cancérigène : 1,5 s, frappe une fois chaque ennemi (Poisoned 5 s).</summary>
+    /// <summary>Carcinogenic gas: 1.5 s, hits each enemy once (Poisoned 5 s).</summary>
     public class CarcinogenicGas : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -420,7 +420,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119q
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(BuffID.Poisoned, 300);
     }
 
-    /// <summary>Étoile du Nightic Blaster : se brise au premier contact ; ai[0] = 1 (nuit) : traverse les blocs.</summary>
+    /// <summary>Nightic Blaster star: shatters on first contact; ai[0] = 1 (night): goes through blocks.</summary>
     public class NighticStar : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.Starfury;
@@ -444,7 +444,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119q
         }
     }
 
-    /// <summary>Fléchette de la Cyberlight Striker : très rapide, tire une balle dans un sens au hasard toutes les 6 images (30 %).</summary>
+    /// <summary>Cyberlight Striker dart: very fast, fires a bullet in a random direction every 6 frames (30%).</summary>
     public class CyberlightDart : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.CursedDartFlame;
@@ -471,7 +471,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119q
         public override bool PreDraw(ref Color lightColor) => false;
     }
 
-    /// <summary>Balle de la Cyberlight Striker : sur une cible (Bullseye), devient 5 fléchettes chercheuses (80 % de l'arme).</summary>
+    /// <summary>Cyberlight Striker bullet: on a target (Bullseye), becomes 5 homing darts (80% of the weapon).</summary>
     public class CyberBullet : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -505,7 +505,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119q
         }
     }
 
-    /// <summary>Cible de la Cyberlight Striker : 5 s au curseur.</summary>
+    /// <summary>Cyberlight Striker target: 5 s at the cursor.</summary>
     public class Bullseye : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -526,7 +526,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119q
         }
     }
 
-    /// <summary>Fléchette chercheuse de la cible.</summary>
+    /// <summary>Target's homing dart.</summary>
     public class HomingCyberDart : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.CursedDartFlame;

@@ -14,14 +14,14 @@ using Terraria.GameContent;
 using Terraria.ID;
 using Terraria.ModLoader;
 
-// Lot AD (19/11) : armes fabricables du wiki (recettes du wiki) et debuffs Noctactricity / Nightclear (pages du wiki).
-// Raretés « C2 »/« C3 »/« C4 » → 0 (règle des raretés inventées).
+// Batch AD (19/11): craftable wiki weapons (wiki recipes) and the Noctactricity / Nightclear debuffs (wiki pages).
+// Rarities "C2"/"C3"/"C4" → 0 (invented rarities rule).
 
 namespace CalamityFandom.Content.Items.Weapons.Ranged
 {
     /// <summary>
-    /// Wiki: Ace's Low.txt — avec des balles de mousquet : une file de 3 piques (cartes) avec un léger délai, qui percent 3
-    /// ennemis et disparaissent au 4e ; On Fire! 2 s. [choix] Autres munitions : tir normal, 3 balles en rafale.
+    /// Wiki: Ace's Low.txt — with musket balls: a line of 3 spades (cards) with a slight delay, which pierce 3
+    /// enemies and vanish on the 4th; On Fire! 2 s. [choix] Other ammo: normal shot, 3-bullet burst.
     /// </summary>
     public class AcesLow : ModItem
     {
@@ -48,7 +48,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
             Item.useAmmo = AmmoID.Bullet;
         }
 
-        // Une seule munition par file de 3
+        // Only one ammo per line of 3
         public override bool CanConsumeAmmo(Item ammo, Player player) => player.itemAnimation >= player.itemAnimationMax - 2;
 
         public override void ModifyShootStats(Player player, ref Vector2 position, ref Vector2 velocity, ref int type, ref int damage, ref float knockback)
@@ -61,9 +61,9 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
     }
 
     /// <summary>
-    /// Wiki: Skull Fracture.txt — lance des javelots lents qui accélèrent vite et ignorent l'invulnérabilité des ennemis ;
-    /// avec assez de mana, tire aussi 3 à 6 lames de lumière en éventail irrégulier. [choix] 8 mana par tir de lames ; lames à
-    /// 50 % ; javelot : frappe toutes les 4 images, perce 5 fois.
+    /// Wiki: Skull Fracture.txt — throws slow javelins that speed up quickly and ignore enemy invulnerability;
+    /// with enough mana, also fires 3 to 6 light blades in an irregular fan. [choix] 8 mana per blade shot; blades at
+    /// 50%; javelin: hits every 4 frames, pierces 5 times.
     /// </summary>
     public class SkullFracture : ModItem
     {
@@ -102,9 +102,9 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
     }
 
     /// <summary>
-    /// Wiki: Sky Clearer.txt — tire lentement des balles chercheuses qui éclatent en 3 autres en touchant quoi que ce soit ;
-    /// Nightclear, Holy Flames et Evercold 5 s. [choix] Éclats à 33 % qui ne se divisent plus ; la balle de l'arme remplace
-    /// la munition.
+    /// Wiki: Sky Clearer.txt — slowly fires homing bullets that burst into 3 others when hitting anything;
+    /// Nightclear, Holy Flames and Evercold 5 s. [choix] Fragments at 33% that no longer split; the weapon's bullet replaces
+    /// the ammo.
     /// </summary>
     public class SkyClearer : ModItem
     {
@@ -136,10 +136,10 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
     }
 
     /// <summary>
-    /// Wiki: Arkflammator.txt — lance-flammes : faux violettes qui percent à l'infini ennemis et blocs et créent des arcs
-    /// (Noctactricity 5 s) ; consomme toujours du gel. Pendant de l'Ifflamator.
-    /// [choix] Cadence de 2 images comme l'Ifflamator (le wiki dit 1) ; un arc vers un ennemi proche (50 %) toutes les 20 images
-    /// par faux ; faux de 1,5 s.
+    /// Wiki: Arkflammator.txt — flamethrower: purple scythes that infinitely pierce enemies and blocks and create arcs
+    /// (Noctactricity 5 s); always consumes gel. Counterpart of the Ifflamator.
+    /// [choix] 2-frame fire rate like the Ifflamator (the wiki says 1); an arc towards a nearby enemy (50%) every 20 frames
+    /// per scythe; 1.5 s scythes.
     /// </summary>
     public class Arkflammator : ModItem
     {
@@ -177,10 +177,10 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
 namespace CalamityFandom.Content.Items.Weapons.Summon
 {
     /// <summary>
-    /// Wiki: Angel's Thesis.txt — tourelle : une statue animée immobile qui tire toutes les 3 s des motifs de fragments de
-    /// pierre noirs et blancs autour d'elle. [choix] 12 fragments en anneau, noirs et blancs en alternance, l'anneau tourne
-    /// d'un demi-pas à chaque salve. [technique] Le buff « Animated Statue » (« Perfectly balanced ») n'est pas fait : les
-    /// tourelles n'ont pas de buff.
+    /// Wiki: Angel's Thesis.txt — turret: a motionless animated statue that fires every 3 s patterns of black and white
+    /// stone fragments around it. [choix] 12 fragments in a ring, alternating black and white, the ring rotates
+    /// by half a step at each volley. [technique] The "Animated Statue" buff ("Perfectly balanced") is not done:
+    /// turrets have no buff.
     /// </summary>
     public class AngelsThesis : ModItem
     {
@@ -218,8 +218,8 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
     }
 
     /// <summary>
-    /// Wiki: Cored Line.txt — fouet : crée un noyau au bout, qui tire 4 lignes dans des directions au hasard ; Evercold 5 s.
-    /// [choix] Le noyau dure 1 s ; lignes de 400 px à 50 %, tirées toutes ensemble à 0,25 s.
+    /// Wiki: Cored Line.txt — whip: creates a core at the tip, which fires 4 lines in random directions; Evercold 5 s.
+    /// [choix] The core lasts 1 s; 400 px lines at 50%, all fired together at 0.25 s.
     /// </summary>
     public class CoredLine : ModItem
     {
@@ -242,11 +242,11 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
 namespace CalamityFandom.Content.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki: Driftorcher.txt — avec des torches dans l'inventaire, chaque coup en consomme une et lance 5 étincelles soumises
-    /// à la gravité qui cherchent les ennemis (10 %, percent une fois, 1,5 s), toujours aux mêmes angles (de tout droit
-    /// devant à tout droit en haut) ; le debuff dépend de la torche (On Fire! 6 s par défaut).
-    /// [choix] Debuffs : torche maudite Cursed Inferno, ichor Ichor, glace Frostburn, démoniaque Shadowflame, os/ultrabrillante
-    /// Confused, sinon On Fire!.
+    /// Wiki: Driftorcher.txt — with torches in the inventory, each swing consumes one and throws 5 sparks affected
+    /// by gravity that home on enemies (10%, pierce once, 1.5 s), always at the same angles (from straight
+    /// ahead to straight up); the debuff depends on the torch (On Fire! 6 s by default).
+    /// [choix] Debuffs: cursed torch Cursed Inferno, ichor Ichor, ice Frostburn, demon Shadowflame, bone/ultrabright
+    /// Confused, otherwise On Fire!.
     /// </summary>
     public class Driftorcher : ModItem
     {
@@ -299,7 +299,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
                 player.inventory[slot].TurnToAir();
             for (int i = 0; i < 5; i++)
             {
-                // De tout droit devant (0) à tout droit en haut (90°)
+                // From straight ahead (0) to straight up (90°)
                 float angle = MathHelper.PiOver2 * i / 4f;
                 Vector2 v = new Vector2(player.direction * (float)Math.Cos(angle), -(float)Math.Sin(angle)) * Item.shootSpeed;
                 Projectile.NewProjectile(source, player.Center, v, type, Math.Max(1, damage / 10), 0f, player.whoAmI, DebuffFor(torch));
@@ -308,7 +308,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
         }
     }
 
-    /// <summary>Wiki: Grarble Spear.txt — lance pré-Hardmode à frappe automatique.</summary>
+    /// <summary>Wiki: Grarble Spear.txt — pre-Hardmode autoswinging spear.</summary>
     public class GrarbleSpear : ModItem
     {
         public override void SetStaticDefaults()
@@ -338,9 +338,9 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
     }
 
     /// <summary>
-    /// Wiki: Gluelic Blade.txt — clic gauche : coup d'épée qui laisse des étoiles à 4 branches (3 s, 80 %, Evercold) ; clic
-    /// droit (2 fois plus lent) : l'épée pointe vers le curseur et lance une onde de choc (200 %) ; l'épée fait alors 130 %.
-    /// Evercold 5 s. [choix] Une étoile toutes les 4 images du coup ; estoc = projectile court devant le joueur.
+    /// Wiki: Gluelic Blade.txt — left click: sword swing that leaves 4-pointed stars (3 s, 80%, Evercold); right
+    /// click (2 times slower): the sword points at the cursor and throws a shockwave (200%); the sword then deals 130%.
+    /// Evercold 5 s. [choix] One star every 4 frames of the swing; thrust = short projectile in front of the player.
     /// </summary>
     public class GluelicBlade : ModItem
     {
@@ -393,9 +393,9 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
     }
 
     /// <summary>
-    /// Wiki: Exterminator.txt — yoyo à portée et durée infinies, entouré d'anneaux (80 %) ; un anneau qui touche un ennemi
-    /// crée des arcs électriques (50 %) qui sautent sur d'autres ennemis ; Noctactricity 5 s. [choix] 3 sauts de 300 px au
-    /// plus ; « infinie » = 4000 px de portée.
+    /// Wiki: Exterminator.txt — yoyo with infinite range and duration, surrounded by rings (80%); a ring that hits an enemy
+    /// creates electric arcs (50%) that jump to other enemies; Noctactricity 5 s. [choix] 3 jumps of 300 px at
+    /// most; "infinite" = 4000 px range.
     /// </summary>
     public class Exterminator : ModItem
     {
@@ -427,10 +427,10 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
     }
 
     /// <summary>
-    /// Wiki: Chain Spear.txt — lance (Abyssal Flames 3 s, Burning Blood 2 s) ; clic droit : la lance est lancée au bout d'une
-    /// chaîne et ramène l'ennemi touché ; clic gauche quand un ennemi ramené est à moins de 10 blocs : parade, explosion de
-    /// sang et l'ennemi ne fait plus de dégâts de contact un moment.
-    /// [choix] Explosion de sang à 150 % sur 120 px ; 2 s sans dégâts de contact ; un boss n'est pas ramené (la lance revient).
+    /// Wiki: Chain Spear.txt — spear (Abyssal Flames 3 s, Burning Blood 2 s); right click: the spear is thrown at the end of a
+    /// chain and pulls back the enemy hit; left click when a pulled enemy is within 10 blocks: parry, blood
+    /// explosion and the enemy deals no contact damage for a while.
+    /// [choix] Blood explosion at 150% over 120 px; 2 s without contact damage; a boss is not pulled (the spear returns).
     /// </summary>
     public class ChainSpear : ModItem
     {
@@ -468,7 +468,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
                 return player.ownedProjectileCounts[chain] < 1 && player.ownedProjectileCounts[ModContent.ProjectileType<ChainSpearProj>()] < 1;
             }
             Item.shoot = ModContent.ProjectileType<ChainSpearProj>();
-            // Parade : un ennemi ramené à moins de 10 blocs
+            // Parry: a pulled enemy within 10 blocks
             foreach (Projectile p in Main.ActiveProjectiles)
                 if (p.type == chain && p.owner == player.whoAmI && p.ai[0] >= 0f && Main.npc[(int)p.ai[0]].active
                     && Vector2.Distance(Main.npc[(int)p.ai[0]].Center, player.Center) < 160f)
@@ -488,10 +488,10 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
 namespace CalamityFandom.Content.Items.Weapons.Rogue
 {
     /// <summary>
-    /// Wiki: Dissfusion Disk.txt — amélioration de l'Eradicator : un projectile rapide qui ralentit fort, puis se sépare en
-    /// deux glaives qui tournent autour d'un noyau instable, qui finit par exploser (gros dégâts).
-    /// [choix] Arrêt au bout de ~0,5 s ; glaives (50 %) qui tournent 1,5 s à 80 px ; explosion de 200 px à 300 % ; frappe
-    /// furtive : 4 glaives et explosion de 320 px.
+    /// Wiki: Dissfusion Disk.txt — upgrade of the Eradicator: a fast projectile that slows down sharply, then splits into
+    /// two glaives that circle an unstable core, which ends up exploding (big damage).
+    /// [choix] Stops after ~0.5 s; glaives (50%) circling for 1.5 s at 80 px; 200 px explosion at 300%; stealth
+    /// strike: 4 glaives and a 320 px explosion.
     /// </summary>
     public class DissfusionDisk : RogueWeapon
     {
@@ -527,8 +527,8 @@ namespace CalamityFandom.Content.Items.Weapons.Rogue
 namespace CalamityFandom.Content.Buffs
 {
     /// <summary>
-    /// Wiki: Noctactricity.txt — pas de régénération, -100 % de vitesse, défense et réduction des dégâts divisées par deux.
-    /// [choix] Les boss ne sont pas immobilisés (vitesse divisée par deux).
+    /// Wiki: Noctactricity.txt — no regeneration, -100% speed, defense and damage reduction halved.
+    /// [choix] Bosses are not immobilised (speed halved).
     /// </summary>
     public class Noctactricity : ModBuff
     {
@@ -540,8 +540,8 @@ namespace CalamityFandom.Content.Buffs
     }
 
     /// <summary>
-    /// Wiki: Nightclear.txt — Confused et Obstructed ; peut rendre confus les ennemis qui y sont immunisés.
-    /// [technique] Sur un ennemi, Obstructed n'a pas d'effet : seul Confused est appliqué (immunités ignorées).
+    /// Wiki: Nightclear.txt — Confused and Obstructed; can confuse enemies that are immune to it.
+    /// [technique] On an enemy, Obstructed has no effect: only Confused is applied (immunities ignored).
     /// </summary>
     public class Nightclear : ModBuff
     {
@@ -600,7 +600,7 @@ namespace CalamityFandom.Content.Buffs
 
 namespace CalamityFandom.Content.Projectiles.Weapons1119y
 {
-    /// <summary>Pique de l'Ace's Low : perce 3 ennemis, On Fire! 2 s.</summary>
+    /// <summary>Ace's Low spade: pierces 3 enemies, On Fire! 2 s.</summary>
     public class Spades : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Projectiles/Ranged/Spades";
@@ -621,7 +621,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119y
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(BuffID.OnFire, 120);
     }
 
-    /// <summary>Statue animée (tourelle de l'Angel's Thesis) : 12 fragments en anneau toutes les 3 s.</summary>
+    /// <summary>Animated statue (Angel's Thesis turret): 12 fragments in a ring every 3 s.</summary>
     public class AnimatedStatue : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Projectiles/Summon/AnimatedStatue";
@@ -662,7 +662,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119y
         }
     }
 
-    /// <summary>Fragment de pierre de la statue : ai[0] 0 noir, 1 blanc.</summary>
+    /// <summary>Statue stone fragment: ai[0] 0 black, 1 white.</summary>
     public class StatueFragment : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.BoulderStaffOfEarth;
@@ -682,7 +682,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119y
         public override Color? GetAlpha(Color lightColor) => Projectile.ai[0] == 0f ? new Color(40, 40, 40) : new Color(240, 240, 240);
     }
 
-    /// <summary>Javelot de la Skull Fracture : part lentement, accélère fort, frappe toutes les 4 images.</summary>
+    /// <summary>Skull Fracture javelin: starts slowly, speeds up sharply, hits every 4 frames.</summary>
     public class SkullJavelin : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Items/Weapons/Ranged/SkullFracture";
@@ -714,7 +714,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119y
         }
     }
 
-    /// <summary>Lame de lumière de la Skull Fracture.</summary>
+    /// <summary>Skull Fracture light blade.</summary>
     public class LightBlade : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.LightBeam;
@@ -732,7 +732,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119y
         public override void AI() => Projectile.rotation = Projectile.velocity.ToRotation() + MathHelper.PiOver4;
     }
 
-    /// <summary>Balle de la Sky Clearer : cherche les ennemis, éclate en 3 (ai[0] = 1 : éclat).</summary>
+    /// <summary>Sky Clearer bullet: homes on enemies, bursts into 3 (ai[0] = 1: fragment).</summary>
     public class SkyClearerBullet : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.BulletHighVelocity;
@@ -772,7 +772,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119y
         }
     }
 
-    /// <summary>Faux de l'Arkflammator : perce tout, 1,5 s ; un arc (50 %) vers un ennemi proche toutes les 20 images.</summary>
+    /// <summary>Arkflammator scythe: pierces everything, 1.5 s; an arc (50%) towards a nearby enemy every 20 frames.</summary>
     public class ArkflammatorScythe : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Projectiles/Ranged/ArkflammatorScythe";
@@ -808,8 +808,8 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119y
     }
 
     /// <summary>
-    /// Arc électrique (Arkflammator, Exterminator) : frappe l'ennemi ai[0] et saute jusqu'à 3 fois (ai[1] = sauts faits) vers
-    /// un ennemi à moins de 300 px ; Noctactricity 5 s. Dessiné comme une ligne brisée depuis son point de départ.
+    /// Electric arc (Arkflammator, Exterminator): hits enemy ai[0] and jumps up to 3 times (ai[1] = jumps done) towards
+    /// an enemy within 300 px; Noctactricity 5 s. Drawn as a broken line from its starting point.
     /// </summary>
     public class NoctArc : ModProjectile
     {
@@ -860,7 +860,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119y
         }
     }
 
-    /// <summary>Fouet du Cored Line : crée un noyau au bout quand il est tendu ; Evercold 5 s.</summary>
+    /// <summary>Cored Line whip: creates a core at the tip when stretched; Evercold 5 s.</summary>
     public class CoredLineWhip : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -876,7 +876,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119y
 
         public override void AI()
         {
-            // Appelé avant l'IA de fouet de Terraria : ai[0] compte les images
+            // Called before Terraria's whip AI: ai[0] counts frames
             Projectile.GetWhipSettings(Projectile, out float timeToFlyOut, out int _, out float _);
             if (Projectile.owner == Main.myPlayer && Projectile.localAI[1] == 0f && Projectile.ai[0] >= timeToFlyOut * 0.5f)
             {
@@ -909,7 +909,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119y
         }
     }
 
-    /// <summary>Noyau du Cored Line : 1 s ; à 0,25 s, 4 lignes de 400 px au hasard (50 % du fouet, Evercold).</summary>
+    /// <summary>Cored Line core: 1 s; at 0.25 s, 4 random 400 px lines (50% of the whip, Evercold).</summary>
     public class JewelCore : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Projectiles/Summon/JewelCore";
@@ -971,7 +971,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119y
         }
     }
 
-    /// <summary>Étincelle du Driftorcher : gravité, cherche les ennemis, perce une fois, 1,5 s ; ai[0] = debuff (6 s).</summary>
+    /// <summary>Driftorcher spark: gravity, homes on enemies, pierces once, 1.5 s; ai[0] = debuff (6 s).</summary>
     public class DriftorcherSpark : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -1020,7 +1020,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119y
         }
     }
 
-    /// <summary>Étoile à 4 branches de la Gluelic Blade : immobile 3 s, frappe toutes les 30 images, Evercold 5 s.</summary>
+    /// <summary>Gluelic Blade 4-pointed star: motionless 3 s, hits every 30 frames, Evercold 5 s.</summary>
     public class GluelicStar : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.FairyQueenMagicItemShot;
@@ -1049,7 +1049,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119y
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(ModContent.BuffType<Evercold>(), 300);
     }
 
-    /// <summary>Onde de choc de la Gluelic Blade (200 %).</summary>
+    /// <summary>Gluelic Blade shockwave (200%).</summary>
     public class GluelicShockwave : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.IceSickle;
@@ -1077,7 +1077,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119y
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(ModContent.BuffType<Evercold>(), 300);
     }
 
-    /// <summary>Estoc de la Gluelic Blade (130 %) : zone invisible devant le joueur pendant l'estoc.</summary>
+    /// <summary>Gluelic Blade thrust (130%): invisible area in front of the player during the thrust.</summary>
     public class GluelicThrust : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -1103,7 +1103,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119y
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(ModContent.BuffType<Evercold>(), 300);
     }
 
-    /// <summary>Yoyo de l'Exterminator : portée « infinie », anneaux autour de lui.</summary>
+    /// <summary>Exterminator yoyo: "infinite" range, rings around it.</summary>
     public class ExterminatorYoyo : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Projectiles/Melee/ExterminatorYoyo";
@@ -1134,7 +1134,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119y
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(ModContent.BuffType<Noctactricity>(), 300);
     }
 
-    /// <summary>Anneaux de l'Exterminator (80 %) : suivent le yoyo ai[0] ; au contact, un arc (50 % du yoyo) vers un autre ennemi.</summary>
+    /// <summary>Exterminator rings (80%): follow yoyo ai[0]; on contact, an arc (50% of the yoyo) towards another enemy.</summary>
     public class ExterminatorRings : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Projectiles/Melee/ExterminatorRings";
@@ -1181,7 +1181,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119y
         public override Color? GetAlpha(Color lightColor) => new Color(255, 255, 255, 120);
     }
 
-    /// <summary>Coup de lance de la Chain Spear : Abyssal Flames 3 s, Burning Blood 2 s.</summary>
+    /// <summary>Chain Spear thrust: Abyssal Flames 3 s, Burning Blood 2 s.</summary>
     public class ChainSpearProj : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Items/Weapons/Melee/ChainSpear";
@@ -1204,8 +1204,8 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119y
     }
 
     /// <summary>
-    /// Lance lancée au bout d'une chaîne (clic droit) : ai[0] = ennemi accroché (-1 aucun), ai[1] = 1 au retour. Ramène
-    /// l'ennemi vers le joueur ; revient seule sans cible au bout de 25 images.
+    /// Spear thrown at the end of a chain (right click): ai[0] = hooked enemy (-1 none), ai[1] = 1 when returning. Pulls
+    /// the enemy towards the player; returns on its own without a target after 25 frames.
     /// </summary>
     public class ChainSpearChain : ModProjectile
     {
@@ -1299,7 +1299,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119y
         }
     }
 
-    /// <summary>Explosion de sang de la parade de la Chain Spear (150 %, 120 px) ; l'ennemi ai[0] ne fait plus de dégâts de contact 2 s.</summary>
+    /// <summary>Chain Spear parry blood explosion (150%, 120 px); enemy ai[0] deals no contact damage for 2 s.</summary>
     public class BloodBurst : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -1333,8 +1333,8 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119y
     }
 
     /// <summary>
-    /// Noyau du Dissfusion Disk : ralentit vite ; arrêté, deux glaives (quatre en frappe furtive) tournent autour 1,5 s, puis
-    /// le noyau explose (300 %).
+    /// Dissfusion Disk core: slows down quickly; once stopped, two glaives (four on a stealth strike) circle it for 1.5 s, then
+    /// the core explodes (300%).
     /// </summary>
     public class DissfusionCore : ModProjectile
     {
@@ -1379,7 +1379,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119y
         }
     }
 
-    /// <summary>Glaive du Dissfusion Disk : tourne à 80 px autour du noyau ai[0], angle de départ ai[1].</summary>
+    /// <summary>Dissfusion Disk glaive: circles core ai[0] at 80 px, starting angle ai[1].</summary>
     public class DissfusionGlaive : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Items/Weapons/Rogue/DissfusionDisk";

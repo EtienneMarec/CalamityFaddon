@@ -14,13 +14,13 @@ using Terraria.GameContent;
 using Terraria.ID;
 using Terraria.ModLoader;
 
-// Armes inventées par le wiki (19/11) : sprites et valeurs des pages, recettes du wiki (WikiRecipes).
+// Weapons invented by the wiki (19/11): sprites and values from the pages, recipes from the wiki (WikiRecipes).
 
 namespace CalamityFandom.Content.Items.Weapons.Summon
 {
     /// <summary>
-    /// Wiki: Fakenado Staff.txt — invoque une fausse tornade de sable qui tire de petits requins en peluche très rapides sur
-    /// les ennemis proches (Vaporfied 1 s).
+    /// Wiki: Fakenado Staff.txt — summons a fake sandnado that fires very fast little plush sharks at
+    /// nearby enemies (Vaporfied 1 s).
     /// </summary>
     public class FakenadoStaff : ModItem
     {
@@ -63,8 +63,8 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
 namespace CalamityFandom.Content.Items.Weapons.Magic
 {
     /// <summary>
-    /// Wiki: Onyx Purge.txt — comme le Nano Purge : une rafale de lasers, et des éclats d'onyx qui explosent sur les
-    /// ennemis. [choix] Trois lasers et un éclat par tir.
+    /// Wiki: Onyx Purge.txt — like the Nano Purge: a burst of lasers, and onyx shards that explode on
+    /// enemies. [choix] Three lasers and one shard per shot.
     /// </summary>
     public class OnyxPurge : ModItem
     {
@@ -109,8 +109,8 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
     }
 
     /// <summary>
-    /// Wiki: Interfacer Staff.txt — rayon rose et bleu qui rebondit sur les blocs et tire de petits rayons vers les ennemis
-    /// proches.
+    /// Wiki: Interfacer Staff.txt — pink and blue beam that bounces off blocks and fires small beams at nearby
+    /// enemies.
     /// </summary>
     public class InterfacerStaff : ModItem
     {
@@ -144,8 +144,8 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
 namespace CalamityFandom.Content.Items.Weapons.Rogue
 {
     /// <summary>
-    /// Wiki: Exif Fist.txt — poing rapide légèrement soumis à la gravité qui laisse une traînée et explose en 4 à 6 étoiles
-    /// (Astral Infection 2 s) ; frappe furtive : ricoche entre 5 ennemis en faisant pleuvoir des étoiles.
+    /// Wiki: Exif Fist.txt — fast fist slightly affected by gravity that leaves a trail and explodes into 4 to 6 stars
+    /// (Astral Infection 2 s); stealth strike: ricochets between 5 enemies while raining stars.
     /// </summary>
     public class ExifFist : RogueWeapon
     {
@@ -179,8 +179,8 @@ namespace CalamityFandom.Content.Items.Weapons.Rogue
     }
 
     /// <summary>
-    /// Wiki: Hand of God.txt — comme l'Exif Fist, en plus fort : explose en 4 à 6 planètes (Moon Burnt 2 s) ; frappe
-    /// furtive : ricoche entre 7 ennemis puis une explosion colossale.
+    /// Wiki: Hand of God.txt — like the Exif Fist, but stronger: explodes into 4 to 6 planets (Moon Burnt 2 s); stealth
+    /// strike: ricochets between 7 enemies then a colossal explosion.
     /// </summary>
     public class HandofGod : ExifFist
     {
@@ -202,9 +202,9 @@ namespace CalamityFandom.Content.Items.Weapons.Rogue
 namespace CalamityFandom.Content.Items.Weapons.Typeless
 {
     /// <summary>
-    /// Wiki: Celesticus.txt — arme sans classe qui profite de tous les bonus de dégâts : lame qui file en ligne droite à
-    /// travers les blocs ; en touchant un ennemi, elle lâche 8 cristaux chercheurs (25 % des dégâts de base, Vaporfied 2,5 s).
-    /// Ne peut pas être reforgée.
+    /// Wiki: Celesticus.txt — classless weapon that benefits from all damage bonuses: blade that flies in a straight line
+    /// through blocks; on hitting an enemy, it releases 8 homing crystals (25% of base damage, Vaporfied 2.5 s).
+    /// Cannot be reforged.
     /// </summary>
     public class Celesticus : ModItem
     {
@@ -235,8 +235,8 @@ namespace CalamityFandom.Content.Items.Weapons.Typeless
 namespace CalamityFandom.Content.Items.Weapons.Ranged
 {
     /// <summary>
-    /// Wiki: Supercharged Dart Blaster.txt — flot rapide de fléchettes de plasma qui explosent ; clic droit : onde électrique
-    /// qui grandit et se sépare en 9 autres. [choix] Pas de munition (les fléchettes sont de plasma).
+    /// Wiki: Supercharged Dart Blaster.txt — fast stream of plasma darts that explode; right click: electric wave
+    /// that grows and splits into 9 more. [choix] No ammo (the darts are plasma).
     /// </summary>
     public class SuperchargedDartBlaster : ModItem
     {
@@ -314,7 +314,7 @@ namespace CalamityFandom.Content.Buffs
 
 namespace CalamityFandom.Content.Projectiles.Weapons1119
 {
-    /// <summary>Fakenado : reste près du joueur et tire un requin en peluche toutes les 30 images sur l'ennemi le plus proche.</summary>
+    /// <summary>Fakenado: stays near the player and fires a plush shark every 30 frames at the nearest enemy.</summary>
     public class FakenadoMinion : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Projectiles/Summon/FakenadoMinion";
@@ -365,7 +365,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119
         }
     }
 
-    /// <summary>Requin en peluche : très rapide, Vaporfied 1 s.</summary>
+    /// <summary>Plush shark: very fast, Vaporfied 1 s.</summary>
     public class SharkPlush : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Projectiles/Summon/SharkPlush";
@@ -398,7 +398,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119
         }
     }
 
-    /// <summary>Éclat d'onyx de l'Onyx Purge : explose au contact (80 px, moitié des dégâts).</summary>
+    /// <summary>Onyx Purge onyx shard: explodes on contact (80 px, half damage).</summary>
     public class OnyxShard : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.CrystalShard;
@@ -430,7 +430,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119
         }
     }
 
-    /// <summary>Rayon de l'Interfacer Staff : rebondit sur les blocs (5 fois) et tire un petit rayon vers un ennemi proche toutes les 12 images.</summary>
+    /// <summary>Interfacer Staff beam: bounces off blocks (5 times) and fires a small beam at a nearby enemy every 12 frames.</summary>
     public class InterfacerBeam : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -486,8 +486,8 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119
     }
 
     /// <summary>
-    /// Poing de l'Exif Fist : traînée, légère gravité, explose en 4 à 6 étoiles qui ignorent l'invulnérabilité ; en frappe
-    /// furtive, ricoche d'ennemi en ennemi (<see cref="Bounces"/> fois) en faisant tomber des étoiles.
+    /// Exif Fist fist: trail, light gravity, explodes into 4 to 6 stars that ignore invulnerability; as a stealth
+    /// strike, ricochets from enemy to enemy (<see cref="Bounces"/> times) while making stars fall.
     /// </summary>
     public class ExifFistProj : ModProjectile
     {
@@ -527,7 +527,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119
             target.AddBuff(Debuff, 120);
             if (!Projectile.Calamity().stealthStrike || Projectile.owner != Main.myPlayer)
                 return;
-            // Ricochet vers un autre ennemi, avec une pluie d'étoiles
+            // Ricochet towards another enemy, with a rain of stars
             Stars(target.Center - new Vector2(0f, 500f), true);
             NPC next = null;
             float best = 600f;
@@ -565,7 +565,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119
         }
     }
 
-    /// <summary>Poing du Hand of God : planètes (Moon Burnt), 7 ricochets, puis une explosion colossale en frappe furtive.</summary>
+    /// <summary>Hand of God fist: planets (Moon Burnt), 7 ricochets, then a colossal explosion as a stealth strike.</summary>
     public class HandofGodProj : ExifFistProj
     {
         public override string Texture => "CalamityFandom/Content/Items/Weapons/Rogue/HandofGod";
@@ -579,7 +579,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119
             base.OnKill(timeLeft);
             if (!Projectile.Calamity().stealthStrike)
                 return;
-            // Explosion colossale (la page parle de 300 blocs de diamètre ; [choix] 100 blocs, l'écran entier)
+            // Colossal explosion (the page speaks of 300 blocks in diameter; [choix] 100 blocks, the whole screen)
             SoundEngine.PlaySound(SoundID.Item62, Projectile.Center);
             Projectile.ExpandHitboxBy(1600);
             Projectile.maxPenetrate = Projectile.penetrate = -1;
@@ -594,7 +594,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119
         }
     }
 
-    /// <summary>Étoile ou planète des poings : frappe une fois, ignore l'invulnérabilité ; ai[0] = debuff.</summary>
+    /// <summary>Star or planet from the fists: hits once, ignores invulnerability; ai[0] = debuff.</summary>
     public class FistStar : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.FallingStar;
@@ -624,7 +624,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119
         }
     }
 
-    /// <summary>Lame du Celesticus : traverse les blocs ; au premier ennemi, 8 cristaux chercheurs (25 %, Vaporfied 2,5 s).</summary>
+    /// <summary>Celesticus blade: goes through blocks; on the first enemy, 8 homing crystals (25%, Vaporfied 2.5 s).</summary>
     public class CelesticusBlade : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Items/Weapons/Typeless/Celesticus";
@@ -682,7 +682,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(ModContent.BuffType<Vaporfied>(), 150);
     }
 
-    /// <summary>Fléchette de plasma : petite explosion à l'impact (48 px).</summary>
+    /// <summary>Plasma dart: small explosion on impact (48 px).</summary>
     public class PlasmaDart : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.PoisonDart;
@@ -719,7 +719,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119
         }
     }
 
-    /// <summary>Onde électrique (clic droit) : grandit, puis se sépare en 9 ondes plus petites.</summary>
+    /// <summary>Electric wave (right click): grows, then splits into 9 smaller waves.</summary>
     public class ElectricWave : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";

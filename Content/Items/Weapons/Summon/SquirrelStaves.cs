@@ -12,8 +12,8 @@ using Terraria.GameContent;
 using Terraria.ID;
 using Terraria.ModLoader;
 
-// Les bâtons écureuils du wiki (pages Squirrel <Rang> Staff) : une tourelle par rang, qui améliore le Squirrel Squire Staff
-// de Calamity. Toutes tombent doucement jusqu'au sol si on les pose en l'air et peuvent tirer en tombant.
+// The wiki's squirrel staves (Squirrel <Rank> Staff pages): one sentry per rank, upgrading Calamity's
+// Squirrel Squire Staff. All of them fall slowly to the ground if placed in the air and can fire while falling.
 
 namespace CalamityFandom.Content.Items.Weapons.Summon
 {
@@ -51,7 +51,7 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
 
         public override bool Shoot(Player player, EntitySource_ItemUse_WithAmmo source, Vector2 position, Vector2 velocity, int type, int damage, float knockback)
         {
-            // Posée au curseur (à portée), sans entrer dans les blocs
+            // Placed at the cursor (within reach), without going into blocks
             Vector2 spawn = Main.MouseWorld;
             if (Vector2.Distance(spawn, player.Center) > 600f)
                 spawn = player.Center + (spawn - player.Center).SafeNormalize(Vector2.UnitX) * 600f;
@@ -66,7 +66,7 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
         }
     }
 
-    /// <summary>Wiki: Squirrel Knight Staff.txt — un écureuil chevalier qui lance des couteaux (percent une fois).</summary>
+    /// <summary>Wiki: Squirrel Knight Staff.txt — a knight squirrel that throws knives (pierce once).</summary>
     public class SquirrelKnightStaff : SquirrelStaff
     {
         protected override int Damage => 17;
@@ -75,7 +75,7 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
         protected override int Sentry => ModContent.ProjectileType<SquirrelKnightSentry>();
     }
 
-    /// <summary>Wiki: Squirrel Baron Staff.txt — lance des Prism Shards qui percent une fois puis éclatent en 2 ou 3 éclats.</summary>
+    /// <summary>Wiki: Squirrel Baron Staff.txt — throws Prism Shards that pierce once then burst into 2 or 3 shards.</summary>
     public class SquirrelBaronStaff : SquirrelStaff
     {
         protected override int Damage => 25;
@@ -84,7 +84,7 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
         protected override int Sentry => ModContent.ProjectileType<SquirrelBaronSentry>();
     }
 
-    /// <summary>Wiki: Squirrel Viscount Staff.txt — lance des pieux qui percent sans fin.</summary>
+    /// <summary>Wiki: Squirrel Viscount Staff.txt — throws stakes that pierce endlessly.</summary>
     public class SquirrelViscountStaff : SquirrelStaff
     {
         protected override int Damage => 42;
@@ -93,7 +93,7 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
         protected override int Sentry => ModContent.ProjectileType<SquirrelViscountSentry>();
     }
 
-    /// <summary>Wiki: Squirrel Count Staff.txt — boules de feu à tête chercheuse qui explosent.</summary>
+    /// <summary>Wiki: Squirrel Count Staff.txt — homing fireballs that explode.</summary>
     public class SquirrelCountStaff : SquirrelStaff
     {
         protected override int Damage => 68;
@@ -102,7 +102,7 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
         protected override int Sentry => ModContent.ProjectileType<SquirrelCountSentry>();
     }
 
-    /// <summary>Wiki: Squirrel Duke Staff.txt — flots continus de bulles à tête chercheuse.</summary>
+    /// <summary>Wiki: Squirrel Duke Staff.txt — continuous streams of homing bubbles.</summary>
     public class SquirrelDukeStaff : SquirrelStaff
     {
         protected override int Damage => 168;
@@ -111,7 +111,7 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
         protected override int Sentry => ModContent.ProjectileType<SquirrelDukeSentry>();
     }
 
-    /// <summary>Wiki: Squirrel Prince Staff.txt — boules de feu qui explosent fort et se séparent en boules chercheuses.</summary>
+    /// <summary>Wiki: Squirrel Prince Staff.txt — fireballs that explode hard and split into homing balls.</summary>
     public class SquirrelPrinceStaff : SquirrelStaff
     {
         protected override int Damage => 325;
@@ -120,7 +120,7 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
         protected override int Sentry => ModContent.ProjectileType<SquirrelPrinceSentry>();
     }
 
-    /// <summary>Wiki: Squirrel King Staff.txt — fait tomber des rayons de lumière sacrée sur les ennemis.</summary>
+    /// <summary>Wiki: Squirrel King Staff.txt — drops rays of holy light on enemies.</summary>
     public class SquirrelKingStaff : SquirrelStaff
     {
         protected override int Damage => 604;
@@ -133,8 +133,8 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
 namespace CalamityFandom.Content.Projectiles.Summon
 {
     /// <summary>
-    /// Tourelle écureuil : tombe doucement jusqu'au sol, se tourne vers sa cible (960 px, cible du joueur prioritaire) et
-    /// tire toutes les <see cref="FireRate"/> images. [choix] Cadences : 40 images (Duke : 8, « constamment »).
+    /// Squirrel sentry: falls slowly to the ground, turns towards its target (960 px, the player's target first) and
+    /// fires every <see cref="FireRate"/> frames. [choix] Fire rates: 40 frames (Duke: 8, "constantly").
     /// </summary>
     public abstract class SquirrelSentry : ModProjectile
     {
@@ -160,7 +160,7 @@ namespace CalamityFandom.Content.Projectiles.Summon
 
         public override void AI()
         {
-            // Chute lente (page)
+            // Slow fall (page)
             Projectile.velocity.X = 0f;
             Projectile.velocity.Y = Math.Min(Projectile.velocity.Y + 0.1f, 2.5f);
             Player owner = Main.player[Projectile.owner];
@@ -270,7 +270,7 @@ namespace CalamityFandom.Content.Projectiles.Summon
         }
     }
 
-    /// <summary>Couteau du Squirrel Knight (texture du couteau de lancer vanilla) : perce une fois.</summary>
+    /// <summary>Squirrel Knight knife (vanilla throwing knife texture): pierces once.</summary>
     public class SquirrelKnife : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.ThrowingKnife;
@@ -294,7 +294,7 @@ namespace CalamityFandom.Content.Projectiles.Summon
         }
     }
 
-    /// <summary>Prism Shard du Squirrel Baron : perce une fois, puis éclate en 2 ou 3 éclats qui ne percent pas.</summary>
+    /// <summary>Squirrel Baron Prism Shard: pierces once, then bursts into 2 or 3 shards that do not pierce.</summary>
     public class SquirrelPrismShard : ModProjectile
     {
         public override string Texture => "CalamityMod/Items/Placeables/SunkenSea/PrismShard";
@@ -320,7 +320,7 @@ namespace CalamityFandom.Content.Projectiles.Summon
         public override void OnKill(int timeLeft)
         {
             SoundEngine.PlaySound(SoundID.Item27 with { Volume = 0.5f }, Projectile.Center);
-            // Les éclats (ai[0] = 1) ne se séparent plus
+            // The shards (ai[0] = 1) do not split anymore
             if (Projectile.ai[0] != 0f || Projectile.owner != Main.myPlayer)
                 return;
             int count = Main.rand.Next(2, 4);
@@ -338,7 +338,7 @@ namespace CalamityFandom.Content.Projectiles.Summon
         }
     }
 
-    /// <summary>Pieu du Squirrel Viscount (texture du pieu vanilla) : perce sans fin.</summary>
+    /// <summary>Squirrel Viscount stake (vanilla stake texture): pierces endlessly.</summary>
     public class SquirrelStake : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.Stake;
@@ -357,7 +357,7 @@ namespace CalamityFandom.Content.Projectiles.Summon
         public override void AI() => Projectile.rotation = Projectile.velocity.ToRotation() + MathHelper.PiOver2;
     }
 
-    /// <summary>Boule de feu du Squirrel Count : cherche les ennemis, explose (On Fire! 3 s).</summary>
+    /// <summary>Squirrel Count fireball: homes on enemies, explodes (On Fire! 3 s).</summary>
     public class SquirrelFireball : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.BallofFire;
@@ -401,7 +401,7 @@ namespace CalamityFandom.Content.Projectiles.Summon
         }
     }
 
-    /// <summary>Bulle du Squirrel Duke : cherche les ennemis.</summary>
+    /// <summary>Squirrel Duke bubble: homes on enemies.</summary>
     public class SquirrelBubble : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.Bubble;
@@ -426,7 +426,7 @@ namespace CalamityFandom.Content.Projectiles.Summon
         }
     }
 
-    /// <summary>Boule de feu du Squirrel Prince : grosse explosion, puis trois boules de feu chercheuses (moitié des dégâts).</summary>
+    /// <summary>Squirrel Prince fireball: big explosion, then three homing fireballs (half damage).</summary>
     public class SquirrelPrinceFireball : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.InfernoFriendlyBolt;
@@ -462,7 +462,7 @@ namespace CalamityFandom.Content.Projectiles.Summon
         }
     }
 
-    /// <summary>Rayon de lumière sacrée du Squirrel King : colonne qui tombe sur l'ennemi (frappe une fois chaque ennemi).</summary>
+    /// <summary>Squirrel King ray of holy light: column that falls on the enemy (hits each enemy once).</summary>
     public class SquirrelHolyBeam : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -484,7 +484,7 @@ namespace CalamityFandom.Content.Projectiles.Summon
 
         public override void OnSpawn(IEntitySource source)
         {
-            // La colonne descend du haut de l'écran jusqu'au bas de la cible
+            // The column comes down from the top of the screen to the bottom of the target
             Projectile.position = new Vector2(Projectile.Center.X - Projectile.width / 2f, Projectile.Center.Y - Height + 24f);
         }
 

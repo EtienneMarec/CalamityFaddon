@@ -10,15 +10,15 @@ using Terraria.DataStructures;
 using Terraria.ID;
 using Terraria.ModLoader;
 
-// Lot Y (19/11) : armes du wiki fabricables à l'Ancient Manipulator et à la Cosmic Anvil (recettes du wiki).
-// « Moon Burnt » = Nightwither.
+// Batch Y (19/11): wiki weapons craftable at the Ancient Manipulator and the Cosmic Anvil (wiki recipes).
+// "Moon Burnt" = Nightwither.
 
 namespace CalamityFandom.Content.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki: Rox.txt — clic gauche : une volée irrégulière d'éclats de roche (33 % rebondissent 5 fois, 10 % éclatent en 8) ;
-    /// clic droit : le joueur plonge vers le bas, invincible, et une explosion de rochers part du point d'impact (10 % chacun).
-    /// [choix] 3 éclats par coup ; 12 rochers à l'impact ; invincible pendant la plongée.
+    /// Wiki: Rox.txt — left click: an irregular volley of rock shards (33% bounce 5 times, 10% shatter into 8);
+    /// right click: the player dives downwards, invincible, and an explosion of rocks leaves the impact point (10% each).
+    /// [choix] 3 shards per swing; 12 rocks on impact; invincible during the dive.
     /// </summary>
     public class Rox : ModItem
     {
@@ -69,7 +69,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
         }
     }
 
-    /// <summary>Plongée de Rox : vers le bas, invincible ; à l'impact, 12 rochers (10 %).</summary>
+    /// <summary>Rox dive: downwards, invincible; on impact, 12 rocks (10%).</summary>
     public class RoxPlayer : ModPlayer
     {
         public bool Pounding;
@@ -96,9 +96,9 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
     }
 
     /// <summary>
-    /// Wiki: The Archalis.txt — en frappant, des entailles floues apparaissent vers le curseur (Moon Burnt 3 s) ; 10 % de
-    /// chances qu'un caracal tombe du ciel sur l'ennemi touché, saute sur les ennemis puis s'évanouit. [choix] Une entaille par
-    /// coup (100 %) ; caracal de 4 s (30 %).
+    /// Wiki: The Archalis.txt — when striking, blurry slashes appear towards the cursor (Moon Burnt 3 s); 10%
+    /// chance that a caracal falls from the sky on the enemy hit, jumps on enemies then vanishes. [choix] One slash per
+    /// swing (100%); 4 s caracal (30%).
     /// </summary>
     public class TheArchalis : ModItem
     {
@@ -132,9 +132,9 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
     }
 
     /// <summary>
-    /// Wiki: Tenebris Tides.txt — bâton tenu qui tourne de plus en plus vite au-dessus du joueur ; toutes les 20 images une
-    /// lance part de 100 blocs sous le curseur et cherche les ennemis ; chaque coup du bâton fait venir 3 lances de tous côtés
-    /// sur l'ennemi (33 %) ; Crush Depth 5 s. [choix] Lances depuis 600 px sous le curseur (100 blocs : hors de vue et trop loin).
+    /// Wiki: Tenebris Tides.txt — held staff that spins faster and faster above the player; every 20 frames a
+    /// spear leaves from 100 blocks below the cursor and homes on enemies; each hit of the staff calls 3 spears from all sides
+    /// onto the enemy (33%); Crush Depth 5 s. [choix] Spears from 600 px below the cursor (100 blocks: out of sight and too far).
     /// </summary>
     public class TenebrisTides : ModItem
     {
@@ -165,8 +165,8 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
 namespace CalamityFandom.Content.Items.Weapons.Ranged
 {
     /// <summary>
-    /// Wiki: Ribbon Flintlock Rifle Cannon.txt — balles dorées de sniper, 50 % de ne pas consommer ; clic droit : toutes les
-    /// balles en vol s'arrêtent, lancent un ruban (200 %) vers l'ennemi le plus proche et foncent vers lui.
+    /// Wiki: Ribbon Flintlock Rifle Cannon.txt — golden sniper bullets, 50% chance not to consume; right click: all the
+    /// bullets in flight stop, throw a ribbon (200%) towards the nearest enemy and rush at it.
     /// </summary>
     public class RibbonFlintlockRifleCannon : ModItem
     {
@@ -218,10 +218,10 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
 namespace CalamityFandom.Content.Items.Weapons.Summon
 {
     /// <summary>
-    /// Wiki: Planterror Staff.txt — un mini Guntera (4 places, un seul) qui change de mode toutes les 10 s : poursuite et
-    /// gerbes de 8 balles chaque seconde ; tourne autour de la cible avec un flot de balles faibles et rapides ; au-dessus du
-    /// joueur, tir de sniper toutes les 2 s. Il utilise la première munition du joueur à l'invocation, sans la consommer.
-    /// [choix] Flot : 25 %, une balle toutes les 6 images ; sniper : x3.
+    /// Wiki: Planterror Staff.txt — a mini Guntera (4 slots, only one) that changes mode every 10 s: chase and
+    /// sprays of 8 bullets every second; circles the target with a stream of weak, fast bullets; above the
+    /// player, a sniper shot every 2 s. It uses the player's first ammo when summoned, without consuming it.
+    /// [choix] Stream: 25%, one bullet every 6 frames; sniper: x3.
     /// </summary>
     public class PlanterrorStaff : ModItem
     {
@@ -270,7 +270,7 @@ namespace CalamityFandom.Content.Buffs
 
 namespace CalamityFandom.Content.Projectiles.Weapons1119u
 {
-    /// <summary>Éclat de Rox : gravité ; ai[0] = rebonds restants ; ai[1] = 1 : éclate en 8 au contact.</summary>
+    /// <summary>Rox shard: gravity; ai[0] = bounces left; ai[1] = 1: shatters into 8 on contact.</summary>
     public class RoxShard : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Projectiles/Melee/RoxShard";
@@ -312,7 +312,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119u
         }
     }
 
-    /// <summary>Entaille floue de The Archalis : courte, 3 ennemis ; 10 % de chances d'appeler un caracal sur l'ennemi touché.</summary>
+    /// <summary>The Archalis blurry slash: short, 3 enemies; 10% chance to call a caracal on the enemy hit.</summary>
     public class ArchalisSlash : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -345,7 +345,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119u
         }
     }
 
-    /// <summary>Caracal : tombe du ciel, rebondit sur les ennemis proches 4 s (comme le Slime Staff) puis s'évanouit.</summary>
+    /// <summary>Caracal: falls from the sky, bounces on nearby enemies for 4 s (like the Slime Staff) then vanishes.</summary>
     public class Caracal : ModProjectile
     {
         public override string Texture => "Terraria/Images/NPC_" + NPCID.Bunny;
@@ -387,7 +387,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119u
         }
     }
 
-    /// <summary>Bâton de Tenebris Tides : tenu, tourne au-dessus du joueur ; une lance sous le curseur toutes les 20 images ; 3 lances sur l'ennemi touché.</summary>
+    /// <summary>Tenebris Tides staff: held, spins above the player; a spear below the cursor every 20 frames; 3 spears on the enemy hit.</summary>
     public class TenebrisBaton : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Items/Weapons/Melee/TenebrisTides";
@@ -438,7 +438,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119u
         }
     }
 
-    /// <summary>Lance ténébreuse : cherche les ennemis, Crush Depth 5 s.</summary>
+    /// <summary>Tenebrous spear: homes on enemies, Crush Depth 5 s.</summary>
     public class TenebrisSpear : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.UnholyTridentFriendly;
@@ -463,7 +463,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119u
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(ModContent.BuffType<CrushDepth>(), 300);
     }
 
-    /// <summary>Balle du Ribbon Flintlock : ai[0] = 1 : s'arrête, lance un ruban (200 %) vers l'ennemi le plus proche et fonce vers lui.</summary>
+    /// <summary>Ribbon Flintlock bullet: ai[0] = 1: stops, throws a ribbon (200%) towards the nearest enemy and rushes at it.</summary>
     public class RibbonBullet : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -495,7 +495,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119u
         }
     }
 
-    /// <summary>Ruban doré : rapide, perce 3 ennemis.</summary>
+    /// <summary>Golden ribbon: fast, pierces 3 enemies.</summary>
     public class Ribbon : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -521,8 +521,8 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119u
     }
 
     /// <summary>
-    /// Mini Guntera : 4 places ; change de mode toutes les 10 s : poursuite + gerbe de 8 balles par seconde ; tour autour de
-    /// la cible + flot (25 %, toutes les 6 images) ; au-dessus du joueur, sniper (x3) toutes les 2 s. ai[1] = projectile de la munition.
+    /// Mini Guntera: 4 slots; changes mode every 10 s: chase + spray of 8 bullets per second; circling
+    /// the target + stream (25%, every 6 frames); above the player, sniper (x3) every 2 s. ai[1] = ammo projectile.
     /// </summary>
     public class MiniGuntera : WikiMinionBase
     {
@@ -578,7 +578,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119u
         }
     }
 
-    /// <summary>Base de sbire (copie de celle du lot Q, dans ce namespace).</summary>
+    /// <summary>Minion base (copy of batch Q's, in this namespace).</summary>
     public abstract class WikiMinionBase : Weapons1119m.WikiMinion
     {
     }

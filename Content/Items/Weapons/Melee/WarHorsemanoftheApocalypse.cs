@@ -14,13 +14,13 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki: War_ Horseman of the Apocalypse.txt — objet cité seulement par une recette du wiki (Iron Shortsword, 13 Auric
-    /// Bar, 17 Cosmilite Bar, 300 Bloodbath Dye, Cosmic Anvil), sans page ni valeurs (décision du 07/12, proposition A de
-    /// docs/OBJETS_CITES.md). Les deux modes : sa recette existe sur le Fandom.
-    /// Full Fandom : sans effet (le wiki ne lui donne rien, règle du 29/10). Calamity++ : épée courte de fin de jeu
-    /// [choix] : 666 dégâts, estoc tous les 8 ticks, War Cleave 5 s, et à chaque ennemi tué, 3 lames rouges tombent du
-    /// ciel sur les ennemis proches (moitié des dégâts). Image : l'Iron Shortsword du jeu teintée rouge sang (pas de sprite
-    /// sur le wiki).
+    /// Wiki: War_ Horseman of the Apocalypse.txt — item only mentioned by a wiki recipe (Iron Shortsword, 13 Auric
+    /// Bar, 17 Cosmilite Bar, 300 Bloodbath Dye, Cosmic Anvil), with no page or values (decision of 07/12, proposal A of
+    /// docs/OBJETS_CITES.md). Both modes: its recipe exists on the Fandom.
+    /// Full Fandom: no effect (the wiki gives it nothing, rule of 29/10). Calamity++: endgame shortsword
+    /// [choix]: 666 damage, thrust every 8 ticks, War Cleave 5 s, and for each enemy killed, 3 red blades fall from the
+    /// sky on nearby enemies (half damage). Image: the game's Iron Shortsword tinted blood red (no sprite
+    /// on the wiki).
     /// </summary>
     public class WarHorsemanoftheApocalypse : ModItem
     {
@@ -34,7 +34,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
             Item.width = Item.height = 32;
             Item.rare = ModContent.RarityType<BurnishedAuric>();
             Item.value = Item.buyPrice(platinum: 2, gold: 40);
-            // Full Fandom : rien d'autre (ni dégâts ni attaque) ; le mode est fixé au chargement
+            // Full Fandom: nothing else (no damage, no attack); the mode is fixed at load time
             if (FandomMode.IsFull)
                 return;
             Item.noMelee = true;
@@ -52,7 +52,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
 
         public override bool MeleePrefix() => !FandomMode.IsFull;
 
-        /// <summary>Full Fandom : infobulle « sans effet » à la place de celle de Calamity++.</summary>
+        /// <summary>Full Fandom: "no effect" tooltip instead of the Calamity++ one.</summary>
         public override void ModifyTooltips(List<TooltipLine> tooltips)
         {
             if (!FandomMode.IsFull)
@@ -81,7 +81,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
         }
     }
 
-    /// <summary>Estoc de War, Horseman (Calamity++).</summary>
+    /// <summary>Thrust of War, Horseman (Calamity++).</summary>
     public class WarHorsemanProj : BaseShortswordProjectile
     {
         public override Terraria.Localization.LocalizedText DisplayName => ModContent.GetInstance<WarHorsemanoftheApocalypse>().DisplayName;
@@ -122,7 +122,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
             target.AddBuff(ModContent.BuffType<WarCleave>(), 300);
             if (target.life > 0 || Projectile.owner != Main.myPlayer)
                 return;
-            // 3 lames qui tombent du ciel au-dessus de l'ennemi tué, réparties sur 10 blocs
+            // 3 blades falling from the sky above the killed enemy, spread over 10 blocks
             for (int i = 0; i < 3; i++)
             {
                 var spawn = target.Center + new Vector2(Main.rand.NextFloat(-160f, 160f), -600f - 60f * i);
@@ -132,7 +132,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
         }
     }
 
-    /// <summary>Lame rouge qui tombe du ciel et vire vers l'ennemi le plus proche (Calamity++).</summary>
+    /// <summary>Red blade that falls from the sky and turns towards the closest enemy (Calamity++).</summary>
     public class WarHorsemanBlade : ModProjectile
     {
         public override string Texture => "Terraria/Images/Item_" + ItemID.IronShortsword;
@@ -151,7 +151,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
 
         public override void AI()
         {
-            // la pointe de l'épée (en haut à droite de l'image) suit la direction du vol
+            // the sword's tip (top right of the image) follows the flight direction
             Projectile.rotation = Projectile.velocity.ToRotation() + MathHelper.PiOver4;
             Lighting.AddLight(Projectile.Center, 0.6f, 0.1f, 0.1f);
             if (Main.rand.NextBool(3))

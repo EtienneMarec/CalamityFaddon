@@ -12,16 +12,16 @@ using Terraria.GameContent;
 using Terraria.ID;
 using Terraria.ModLoader;
 
-// Lot du 01/12 (6) : Star Flare, Helios Partisan, Deicide. Source absente : la Starborn Princess (Star Flare, TODO).
-// « Embers of Duality » = God Slayer Inferno de Calamity (décision du lot BH, section 11).
+// Batch of 01/12 (6): Star Flare, Helios Partisan, Deicide. Missing source: the Starborn Princess (Star Flare, TODO).
+// "Embers of Duality" = Calamity's God Slayer Inferno (decision of the BH batch, section 11).
 
 namespace CalamityFandom.Content.Items.Weapons.Lot1201
 {
     /// <summary>
-    /// Wiki: Star Flare.txt — yoyo de l'Épilogue (portée 50, durée infinie) qui lâche sans arrêt des têtes célestes rapides
-    /// qui cherchent les ennemis à travers les blocs : 200 000 % des dégâts du yoyo, toujours critiques ; Holy Flames et God
-    /// Slayer Inferno 2 s, Embers of Duality 6 s. Lâché par la Starborn Princess après Umbrus (TODO). [choix] Une tête toutes
-    /// les 20 images.
+    /// Wiki: Star Flare.txt — Epilogue yoyo (range 50, infinite duration) that constantly releases fast celestial heads
+    /// that home on enemies through blocks: 200,000% of the yoyo's damage, always critical; Holy Flames and God
+    /// Slayer Inferno 2 s, Embers of Duality 6 s. Dropped by the Starborn Princess after Umbrus (TODO). [choix] One head every
+    /// 20 frames.
     /// </summary>
     public class StarFlare : ModItem
     {
@@ -85,7 +85,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1201
         public override Color? GetAlpha(Color lightColor) => Color.White;
     }
 
-    /// <summary>Tête céleste (« Decap Attack ») : cherche à travers les blocs, toujours critique.</summary>
+    /// <summary>Celestial head ("Decap Attack"): homes through blocks, always critical.</summary>
     public class DecapAttack : ModProjectile
     {
         public override void SetDefaults()
@@ -118,10 +118,10 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1201
     }
 
     /// <summary>
-    /// Wiki: Helios Partisan.txt — lance de l'Épilogue : coup vers le bas puis vers le haut, chacun lâchant des diapasons qui
-    /// cherchent (Sunscreamed 1 s), puis estoc qui tire un rayon solaire (Sunscreamed 2 s, contact aussi). Tenue, elle inflige
-    /// Irradiated au porteur. Rareté « C1 » inventée : 0 (règle des stats). [choix] 3 diapasons par coup, rayon de 1200 px
-    /// pendant 30 images qui traverse tout ; le coup « vers le haut » est un coup normal (animation propre non faite).
+    /// Wiki: Helios Partisan.txt — Epilogue spear: downward stab then upward stab, each releasing homing tuning
+    /// forks (Sunscreamed 1 s), then a thrust that fires a solar beam (Sunscreamed 2 s, contact too). Held, it inflicts
+    /// Irradiated on the wielder. Invented "C1" rarity: 0 (stats rule). [choix] 3 tuning forks per stab, 1200 px beam
+    /// for 30 frames that pierces everything; the "upward" stab is a normal stab (own animation not done).
     /// </summary>
     public class HeliosPartisan : ModItem
     {
@@ -147,7 +147,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1201
 
         public override void UseStyle(Player player, Rectangle heldItemFrame)
         {
-            // 3e temps : estoc
+            // 3rd beat: thrust
             if (player.GetModPlayer<HeliosPlayer>().Step == 2)
                 player.itemRotation = (Main.MouseWorld - player.Center).ToRotation() + (player.direction == 1 ? MathHelper.PiOver4 : MathHelper.Pi * 0.75f);
         }
@@ -176,7 +176,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1201
         public int Step;
     }
 
-    /// <summary>Diapason solaire : cherche les ennemis ; Sunscreamed 1 s.</summary>
+    /// <summary>Solar tuning fork: homes on enemies; Sunscreamed 1 s.</summary>
     public class Solarfork : ModProjectile
     {
         public override void SetDefaults()
@@ -202,7 +202,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1201
         public override Color? GetAlpha(Color lightColor) => Color.White;
     }
 
-    /// <summary>Rayon solaire du Helios Partisan : 1200 px depuis le joueur vers le curseur, 30 images ; Sunscreamed 2 s.</summary>
+    /// <summary>Helios Partisan solar beam: 1200 px from the player towards the cursor, 30 frames; Sunscreamed 2 s.</summary>
     public class SolarRay : ModProjectile
     {
         private const float Length = 1200f;
@@ -254,12 +254,12 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1201
     }
 
     /// <summary>
-    /// Wiki: Deicide.txt — poings lents qui accélèrent vite (environ 20 par seconde après 8 s de coups sans arrêt) ; après
-    /// 10 s, chaque coup lance aussi un poing sacrilège qui cherche (20 % des dégâts) ; après 30 s, une couronne sombre
-    /// augmente les dégâts de mêlée ; le joueur rougit, fume après 50 s et meurt d'un coup à 60 s (il éclate en liquide
-    /// orange, « SoupDrop ») ; il faut arrêter toute arme pour que la rougeur parte. La Rage activée avec l'arme en main tire
-    /// une balle .22 Hornet vers le curseur (22 × les dégâts, ricoche sur 21 ennemis). Vraie mêlée. [choix] +30 % de dégâts de
-    /// mêlée (la prose ; l'infobulle dit 22 %) ; la rougeur retombe après 1 s sans aucune arme utilisée.
+    /// Wiki: Deicide.txt — slow fists that speed up quickly (about 20 per second after 8 s of nonstop punching); after
+    /// 10 s, each punch also throws a homing sacrilegious fist (20% of the damage); after 30 s, a dark crown
+    /// increases melee damage; the player turns red, smokes after 50 s and dies at once at 60 s (bursting into orange
+    /// liquid, "SoupDrop"); every weapon must be stopped for the redness to go. Rage activated with the weapon in hand fires
+    /// a .22 Hornet bullet towards the cursor (22x the damage, ricochets off 21 enemies). True melee. [choix] +30% melee
+    /// damage (the prose; the tooltip says 22%); the redness fades after 1 s without using any weapon.
     /// </summary>
     public class Deicide : ModItem
     {
@@ -296,7 +296,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1201
         }
     }
 
-    /// <summary>Temps de coups continus (Deicide) : vitesse, poings, couronne, rougeur, mort à 60 s ; balle .22 à l'activation de la Rage.</summary>
+    /// <summary>Continuous punching time (Deicide): speed, fists, crown, redness, death at 60 s; .22 bullet when Rage is activated.</summary>
     public class DeicidePlayer : ModPlayer
     {
         public int Time, Rest;
@@ -347,7 +347,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1201
         }
     }
 
-    /// <summary>Coup de poing du Deicide (vraie mêlée, très court).</summary>
+    /// <summary>Deicide punch (true melee, very short).</summary>
     public class DeicidePunch : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -372,7 +372,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1201
         }
     }
 
-    /// <summary>Poing sacrilège : cherche les ennemis (20 % des dégâts).</summary>
+    /// <summary>Sacrilegious fist: homes on enemies (20% of the damage).</summary>
     public class SacrilegiousFist : ModProjectile
     {
         public override void SetStaticDefaults() => Main.projFrames[Type] = 4;
@@ -407,8 +407,8 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1201
 namespace CalamityFandom.Content.Buffs
 {
     /// <summary>
-    /// Sunscreamed (Helios Partisan, sans page : « a five thousand degree burn from pure light and radiation »). [choix] Brûlure
-    /// de 150 PV/s et -20 défense pour un ennemi, 150 PV/s pour un joueur.
+    /// Sunscreamed (Helios Partisan, no page: "a five thousand degree burn from pure light and radiation"). [choix] Burn
+    /// of 150 HP/s and -20 defense for an enemy, 150 HP/s for a player.
     /// </summary>
     public class Sunscreamed : WikiDebuff
     {

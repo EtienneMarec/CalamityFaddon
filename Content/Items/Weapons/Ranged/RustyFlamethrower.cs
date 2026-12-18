@@ -15,12 +15,12 @@ using Terraria.UI;
 namespace CalamityFandom.Content.Items.Weapons.Ranged
 {
     /// <summary>
-    /// Wiki: Rusty Flamethrower.txt — lance-flammes de Hardmode fabriqué (Mythril Anvil) : 60 dégâts, use 10, vitesse 7,
-    /// On Fire! 1 s ; utilisé trop longtemps, il surchauffe : inutilisable 15 s et 150 dégâts au joueur. Charge de Calamity :
-    /// 0,025 par tir, 90 au plus. 4 or 80 argent.
-    /// [choix] Rareté « a » sur la page → Pink (5, niveau des âmes des boss mécaniques de la recette) ; pas de munition (il
-    /// tourne à la charge) ; chaleur : +1 par image de tir, surchauffe à 5 s de tir continu, refroidit de 2 par image sans
-    /// tirer ; jauge de chaleur sous le joueur.
+    /// Wiki: Rusty Flamethrower.txt — crafted Hardmode flamethrower (Mythril Anvil): 60 damage, use 10, speed 7,
+    /// On Fire! 1 s; used too long, it overheats: unusable for 15 s and 150 damage to the player. Calamity charge:
+    /// 0.025 per shot, 90 at most. 4 gold 80 silver.
+    /// [choix] Rarity "a" on the page → Pink (5, level of the mechanical bosses' souls in the recipe); no ammo (it
+    /// runs on charge); heat: +1 per frame of fire, overheats at 5 s of continuous fire, cools by 2 per frame without
+    /// firing; heat gauge under the player.
     /// </summary>
     public class RustyFlamethrower : ModItem
     {
@@ -62,7 +62,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
         }
     }
 
-    /// <summary>Chaleur du Rusty Flamethrower.</summary>
+    /// <summary>Rusty Flamethrower heat.</summary>
     public class RustyFlamethrowerPlayer : ModPlayer
     {
         public const int MaxHeat = 300, OverheatTime = 15 * 60, OverheatDamage = 150;
@@ -91,7 +91,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
         }
     }
 
-    /// <summary>Jauge de chaleur sous le joueur quand il tient le Rusty Flamethrower.</summary>
+    /// <summary>Heat gauge under the player while holding the Rusty Flamethrower.</summary>
     public class RustyFlamethrowerHud : ModSystem
     {
         public override void ModifyInterfaceLayers(List<GameInterfaceLayer> layers)
@@ -116,7 +116,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
         }
     }
 
-    /// <summary>Flamme du Rusty Flamethrower : traverse, On Fire! 1 s.</summary>
+    /// <summary>Rusty Flamethrower flame: pierces, On Fire! 1 s.</summary>
     public class RustyFlame : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.Flames;

@@ -14,13 +14,13 @@ using Terraria.GameContent;
 using Terraria.ID;
 using Terraria.ModLoader;
 
-// Armes inventées par le wiki (19/11, suite) : sprites et valeurs des pages, recettes du wiki (WikiRecipes).
+// Weapons invented by the wiki (19/11, continued): sprites and values from the pages, recipes from the wiki (WikiRecipes).
 
 namespace CalamityFandom.Content.Items.Weapons.Ranged
 {
     /// <summary>
-    /// Wiki: Twentloon.txt — tire très vite vingt harpons sans gravité qui vont un peu loin puis reviennent (amélioration
-    /// du Triploon porté). [choix] Les vingt harpons partent d'affilée (une utilisation de 20 images, un par image).
+    /// Wiki: Twentloon.txt — very quickly fires twenty gravity-free harpoons that go a bit far then come back (upgrade
+    /// of the ported Triploon). [choix] The twenty harpoons leave in a row (one 20-frame use, one per frame).
     /// </summary>
     public class Twentloon : ModItem
     {
@@ -55,7 +55,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
             velocity = velocity.RotatedByRandom(0.15f);
     }
 
-    /// <summary>Wiki: Twenty-Twloon.txt — vingt-deux harpons (amélioration du Twentloon).</summary>
+    /// <summary>Wiki: Twenty-Twloon.txt — twenty-two harpoons (upgrade of the Twentloon).</summary>
     public class TwentyTwloon : Twentloon
     {
         protected override int Harpoons => 22;
@@ -71,8 +71,8 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
     }
 
     /// <summary>
-    /// Wiki: Terra Bow.txt — trois flèches à la fois ; les Wooden Arrows deviennent trois traits d'énergie parallèles sans
-    /// gravité qui glissent sur les blocs (les Lunar Bolts du Lunarian Bow de Calamity).
+    /// Wiki: Terra Bow.txt — three arrows at once; Wooden Arrows become three parallel gravity-free energy bolts
+    /// that slide along blocks (the Lunar Bolts of Calamity's Lunarian Bow).
     /// </summary>
     public class TerraBow : ModItem
     {
@@ -113,8 +113,8 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
     }
 
     /// <summary>
-    /// Wiki: Elemental Bow.txt — fait pleuvoir 7 flèches du ciel vers le curseur ; les Wooden Arrows deviennent des traits
-    /// arc-en-ciel chercheurs (rouge, orange, jaune, vert, bleu, indigo, violet ; Elemental Mix 2 s).
+    /// Wiki: Elemental Bow.txt — rains 7 arrows from the sky towards the cursor; Wooden Arrows become homing
+    /// rainbow bolts (red, orange, yellow, green, blue, indigo, violet; Elemental Mix 2 s).
     /// </summary>
     public class ElementalBow : ModItem
     {
@@ -164,9 +164,9 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
     }
 
     /// <summary>
-    /// Wiki: Rods from God.txt — fait pleuvoir des fléchettes solaires vers le curseur (traversent 3 ennemis) ; clic droit
-    /// maintenu : un soleil grandit au bout de l'arme ; au bout de 10 s, en relâchant, il part et explose sur tout l'écran
-    /// (On Fire!). [choix] Relâché avant 10 s, le soleil disparaît.
+    /// Wiki: Rods from God.txt — rains solar darts towards the cursor (pierce 3 enemies); right click
+    /// held: a sun grows at the tip of the weapon; after 10 s, on release, it flies off and explodes over the whole screen
+    /// (On Fire!). [choix] Released before 10 s, the sun vanishes.
     /// </summary>
     public class RodsfromGod : ModItem
     {
@@ -230,9 +230,9 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
 namespace CalamityFandom.Content.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki: Grand Gar.txt — comme la Majestic Gar (défense -1 par coup, soigne de 4 PV quand elle est à 0), avec en plus :
-    /// une grosse explosion à chaque coup (50 % des dégâts de base, 10 % de moins par coup), des traits arc-en-ciel sur les
-    /// ennemis à moins de la moitié de leur vie, et des orbes de soin à la mort des ennemis.
+    /// Wiki: Grand Gar.txt — like the Majestic Gar (defense -1 per hit, heals 4 HP when it is at 0), plus:
+    /// a big explosion on each hit (50% of base damage, 10% less per hit), rainbow bolts on
+    /// enemies below half their life, and healing orbs when enemies die.
     /// </summary>
     public class GrandGar : ModItem
     {
@@ -288,8 +288,8 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
 namespace CalamityFandom.Content.Items.Weapons.Typeless
 {
     /// <summary>
-    /// Wiki: Deeepscale Bomb.txt — explosif qui flotte, explose au bout de 5 s (blesse aussi le joueur) et ne casse que
-    /// quelques blocs naturels de l'Abyss.
+    /// Wiki: Deeepscale Bomb.txt — explosive that floats, explodes after 5 s (also hurts the player) and only breaks
+    /// a few natural Abyss blocks.
     /// </summary>
     public class DeeepscaleBomb : ModItem
     {
@@ -317,8 +317,8 @@ namespace CalamityFandom.Content.Items.Weapons.Typeless
 namespace CalamityFandom.Content.Items.Weapons.Rogue
 {
     /// <summary>
-    /// Wiki: Stellar Kunai.txt — trois kunaïs sans gravité qui cherchent un peu les ennemis ; au bout d'une seconde, ils se
-    /// chargent (plus rapides, recherche agressive, explosion à l'impact) ; frappe furtive : huit kunaïs déjà chargés.
+    /// Wiki: Stellar Kunai.txt — three gravity-free kunai that home slightly on enemies; after one second, they
+    /// charge up (faster, aggressive homing, explosion on impact); stealth strike: eight kunai already charged.
     /// </summary>
     public class StellarKunai : RogueWeapon
     {
@@ -361,13 +361,13 @@ namespace CalamityFandom.Content.Items.Weapons.Rogue
 
 namespace CalamityFandom.Content.Projectiles.Weapons1119b
 {
-    /// <summary>Harpon du Twentloon (celui du Triploon porté).</summary>
+    /// <summary>Twentloon harpoon (the one from the ported Triploon).</summary>
     public class WikiHarpoon : Legacy.Projectiles.Ranged.MultiHarpoonProj
     {
         public override string Texture => "CalamityFandom/Content/Legacy/Projectiles/Ranged/TriploonProj";
     }
 
-    /// <summary>Trait arc-en-ciel : ai[0] = couleur (0 rouge … 6 violet), cherche les ennemis ; Elemental Mix 2 s.</summary>
+    /// <summary>Rainbow bolt: ai[0] = colour (0 red … 6 violet), homes on enemies; Elemental Mix 2 s.</summary>
     public class RainbowBolt : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -390,7 +390,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119b
 
         public override void AI()
         {
-            // ai[1] = 1 : tiré par la Grand Gar (mêlée)
+            // ai[1] = 1: fired by the Grand Gar (melee)
             if (Projectile.ai[1] == 1f)
                 Projectile.DamageType = DamageClass.Melee;
             if (++Projectile.localAI[0] > 15f)
@@ -406,7 +406,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119b
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(ModContent.BuffType<ElementalMix>(), 120);
     }
 
-    /// <summary>Fléchette solaire des Rods from God : traverse 3 ennemis et les blocs.</summary>
+    /// <summary>Rods from God solar dart: pierces 3 enemies and goes through blocks.</summary>
     public class SunDart : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.PoisonDart;
@@ -437,7 +437,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119b
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(BuffID.OnFire, 180);
     }
 
-    /// <summary>Soleil des Rods from God : grandit tant que le clic droit est tenu ; chargé au bout de 10 s, part au relâchement.</summary>
+    /// <summary>Rods from God sun: grows while the right click is held; charged after 10 s, flies off on release.</summary>
     public class ChargingSun : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -470,7 +470,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119b
                 {
                     if (Charge >= ChargeTime && Projectile.owner == Main.myPlayer)
                     {
-                        // Lancé vers le curseur
+                        // Launched towards the cursor
                         Projectile.ai[1] = 1f;
                         Projectile.velocity = Projectile.SafeDirectionTo(Main.MouseWorld) * 10f;
                         Projectile.timeLeft = 180;
@@ -506,7 +506,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119b
         {
             if (!Launched)
                 return;
-            // Explosion de la taille de l'écran (On Fire! 5 s)
+            // Screen-sized explosion (On Fire! 5 s)
             SoundEngine.PlaySound(SoundID.Item62, Projectile.Center);
             Projectile.ExpandHitboxBy(1600);
             Projectile.maxPenetrate = Projectile.penetrate = -1;
@@ -522,7 +522,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119b
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(BuffID.OnFire, 300);
     }
 
-    /// <summary>Explosion de la Grand Gar (comme l'Inferno Fork) : 120 px.</summary>
+    /// <summary>Grand Gar explosion (like the Inferno Fork): 120 px.</summary>
     public class GarExplosion : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -549,7 +549,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119b
         }
     }
 
-    /// <summary>Orbe de soin de la Grand Gar : flotte vers le joueur et le soigne de 5 PV.</summary>
+    /// <summary>Grand Gar healing orb: floats towards the player and heals 5 HP.</summary>
     public class GarHealOrb : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -580,8 +580,8 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119b
     }
 
     /// <summary>
-    /// Bombe Deeepscale : flotte dans l'eau, explose au bout de 5 s (blesse aussi le joueur), ne casse que les blocs naturels
-    /// de l'Abyss dans un petit rayon (3 blocs).
+    /// Deeepscale bomb: floats in water, explodes after 5 s (also hurts the player), only breaks natural Abyss
+    /// blocks in a small radius (3 blocks).
     /// </summary>
     public class DeeepscaleBombProj : ModProjectile
     {
@@ -601,7 +601,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119b
 
         public override void AI()
         {
-            // Flotte : remonte dans l'eau, tombe à l'air libre
+            // Floats: rises in water, falls in open air
             Projectile.velocity.Y = Projectile.wet ? Math.Max(Projectile.velocity.Y - 0.15f, -2f) : Math.Min(Projectile.velocity.Y + 0.2f, 10f);
             Projectile.velocity.X *= 0.98f;
             Projectile.rotation += Projectile.velocity.X * 0.05f;
@@ -653,7 +653,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119b
         }
     }
 
-    /// <summary>Kunaï stellaire : cherche un peu, se charge au bout de 60 images (ai[0]) puis cherche fort et explose.</summary>
+    /// <summary>Stellar kunai: homes slightly, charges after 60 frames (ai[0]) then homes hard and explodes.</summary>
     public class StellarKunaiProj : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Projectiles/Rogue/StellarKunaiProj";

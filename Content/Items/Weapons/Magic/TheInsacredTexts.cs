@@ -12,10 +12,10 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Weapons.Magic
 {
     /// <summary>
-    /// Wiki: The Insacred Texts.txt — un grand portail rouge s'ouvre sous 3 ennemis au plus ; après une demi-seconde, un
-    /// bras en sort, les attrape et les entraîne dedans (450 dégâts). Recharge de 25 s. [validé 31/10] Le clic droit
-    /// n'ouvre pas de fanfiction (AO3) : il affiche en rose dans le chat une phrase au hasard qui finit par
-    /// « ...then they kissed ». Lâché par les Zombies et les Demon Eyes (5 %, WikiLoot).
+    /// Wiki: The Insacred Texts.txt — a large red portal opens under at most 3 enemies; after half a second, an
+    /// arm comes out, grabs them and drags them in (450 damage). 25 s cooldown. [validé 31/10] Right click
+    /// does not open fanfiction (AO3): it shows in pink in the chat a random sentence ending with
+    /// "...then they kissed". Dropped by Zombies and Demon Eyes (5%, WikiLoot).
     /// </summary>
     public class TheInsacredTexts : ModItem
     {
@@ -61,7 +61,7 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
             return null;
         }
 
-        /// <summary>Les 3 ennemis les plus proches du curseur (à portée de vue du joueur).</summary>
+        /// <summary>The 3 enemies closest to the cursor (within the player's line of sight).</summary>
         private static IEnumerable<NPC> Targets(Player player)
         {
             Vector2 mouse = player.whoAmI == Main.myPlayer ? Main.MouseWorld : player.Center;
@@ -88,7 +88,7 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
         }
     }
 
-    /// <summary>Recharge de 25 s des Insacred Texts (par joueur).</summary>
+    /// <summary>25 s cooldown of the Insacred Texts (per player).</summary>
     public class InsacredPlayer : ModPlayer
     {
         public int Cooldown;
@@ -104,9 +104,9 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
 namespace CalamityFandom.Content.Projectiles.Magic
 {
     /// <summary>
-    /// Portail des Insacred Texts (ai[0] = cible) : s'ouvre 30 ticks sous la cible, le bras monte et l'attrape (touche une
-    /// fois, à 30 ticks), puis l'entraîne vers le portail pendant 40 ticks (pas les boss ni les ennemis sans recul).
-    /// [choix] Portail et bras : textures de Calamity (DemonPortal, main du Sepulcher) teintées en rouge.
+    /// Insacred Texts portal (ai[0] = target): opens 30 ticks under the target, the arm rises and grabs it (hits
+    /// once, at 30 ticks), then drags it towards the portal for 40 ticks (not bosses nor enemies immune to knockback).
+    /// [choix] Portal and arm: Calamity textures (DemonPortal, Sepulcher hand) tinted red.
     /// </summary>
     public class InsacredPortal : ModProjectile
     {
@@ -118,7 +118,7 @@ namespace CalamityFandom.Content.Projectiles.Magic
 
         private NPC Target => Main.npc[(int)Projectile.ai[0]];
         private ref float Timer => ref Projectile.localAI[0];
-        /// <summary>Hauteur du bras au-dessus du portail.</summary>
+        /// <summary>Height of the arm above the portal.</summary>
         private ref float Reach => ref Projectile.localAI[1];
 
         public override void SetDefaults()
@@ -143,7 +143,7 @@ namespace CalamityFandom.Content.Projectiles.Magic
                 Projectile.Center = target.Bottom;
             if (Timer == 1)
                 SoundEngine.PlaySound(SoundID.Item113, Projectile.Center);
-            // Le bras monte jusqu'au centre de la cible, puis redescend en la tirant
+            // The arm rises to the target's center, then goes back down pulling it
             float height = alive ? MathHelper.Max(Projectile.Center.Y - target.Center.Y, 0f) : 0f;
             if (Timer <= GrabTime)
                 Reach = height * (Timer / GrabTime);
@@ -178,7 +178,7 @@ namespace CalamityFandom.Content.Projectiles.Magic
             Texture2D arm = ModContent.Request<Texture2D>("CalamityMod/Gores/SupremeCalamitas/SepulcherHand_Gore1").Value;
             if (Reach > 4f)
             {
-                // Bras étiré du portail jusqu'à la cible
+                // Arm stretched from the portal to the target
                 var scale = new Vector2(1.2f, Reach / arm.Height);
                 Main.EntitySpriteDraw(arm, center, null, new Color(255, 80, 80), 0f, new Vector2(arm.Width / 2f, arm.Height), scale, SpriteEffects.None, 0);
             }

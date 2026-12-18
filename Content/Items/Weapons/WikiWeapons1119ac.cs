@@ -16,13 +16,13 @@ using Terraria.ModLoader;
 using Dart = CalamityFandom.Content.Projectiles.WikiDarts.WikiDartProj;
 using Blast = CalamityFandom.Content.Projectiles.WikiDarts.DartBlast;
 
-// Lot AL (19/11) : armes fabricables du wiki (recettes du wiki). Rareté « C3 » → 0.
+// Batch AL (19/11): craftable wiki weapons (wiki recipes). "C3" rarity → 0.
 
 namespace CalamityFandom.Content.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki: H.S Trident.txt — lance qui se divise en deux : un rayon de lumière part du côté opposé du joueur ; perce
-    /// beaucoup ; Crush Depth 2 s. [choix] Rayon à 100 %, perce à l'infini, 1 s.
+    /// Wiki: H.S Trident.txt — spear that splits in two: a ray of light leaves from the side opposite the player; pierces
+    /// a lot; Crush Depth 2 s. [choix] Ray at 100%, pierces infinitely, 1 s.
     /// </summary>
     public class HSTrident : ModItem
     {
@@ -60,16 +60,16 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
         }
     }
 
-    // XB-∞ Hekate : la classe du 03/12 (Lot1203/ExoWeapons1203.cs) la remplace (même page, deux classes du même nom)
+    // XB-∞ Hekate: the class of 03/12 (Lot1203/ExoWeapons1203.cs) replaces it (same page, two classes with the same name)
 
     /// <summary>
-    /// Wiki: Gloomy Trident.txt — combo de 3 : deux coups (vers le haut puis vers le bas) qui lancent des perles noires
-    /// (Crush Depth 3 s), puis un estoc qui lance un maelström (éclairs, Electrified 2 s) ; vraie mêlée : Crush Depth 8 s.
-    /// En Revengeance, la Rage monte lentement tant qu'on la tient ; activer la Rage la remplace par le mirage de la
-    /// Souveraine : un maelström bien plus fort (x2) qui aspire les ennemis, Terror of the Abyss (5 s) à tout l'écran ; la
-    /// Rage retombe à 0 ; recharge de 60 s.
-    /// [choix] 5 perles à 50 % par coup ; maelström de 2 s (un éclair à 50 % toutes les 15 images) ; la Rage monte de 1 % par
-    /// seconde ; le mirage n'est pas dessiné (seul son maelström).
+    /// Wiki: Gloomy Trident.txt — 3-hit combo: two swings (upwards then downwards) that throw black pearls
+    /// (Crush Depth 3 s), then a thrust that throws a maelstrom (lightning, Electrified 2 s); true melee: Crush Depth 8 s.
+    /// In Revengeance, Rage slowly rises while it is held; activating Rage replaces it with the mirage of the
+    /// Sovereign: a much stronger maelstrom (x2) that pulls enemies in, Terror of the Abyss (5 s) on the whole screen; the
+    /// Rage drops to 0; 60 s cooldown.
+    /// [choix] 5 pearls at 50% per swing; 2 s maelstrom (one lightning bolt at 50% every 15 frames); Rage rises by 1% per
+    /// second; the mirage is not drawn (only its maelstrom).
     /// </summary>
     public class GloomyTrident : ModItem
     {
@@ -122,7 +122,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
 
         public override void UseStyle(Player player, Rectangle heldItemFrame)
         {
-            // 2e coup : de haut en bas (sens inverse du 1er)
+            // 2nd swing: from top to bottom (opposite direction to the 1st)
             if (player.GetModPlayer<GloomyPlayer>().Combo == 2 && player.itemAnimation > 0)
                 player.itemRotation = -player.itemRotation;
         }
@@ -166,9 +166,9 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
 namespace CalamityFandom.Content.Items.Weapons.Ranged
 {
     /// <summary>
-    /// Wiki: Stringstreaker.txt — amélioration de l'Auralis : crée 2 lignes qui font 1200 dégâts par seconde et y tire
-    /// régulièrement des balles très rapides (1800). [choix] Lignes de 800 px à ±4° vers le curseur pendant le tir (une
-    /// frappe toutes les 6 images = 1200/s) ; une balle par ligne à chaque tir ; utilise des balles.
+    /// Wiki: Stringstreaker.txt — upgrade of the Auralis: creates 2 lines that deal 1200 damage per second and regularly
+    /// fires very fast bullets along them (1800). [choix] 800 px lines at ±4° towards the cursor while firing (one
+    /// hit every 6 frames = 1200/s); one bullet per line on each shot; uses bullets.
     /// </summary>
     public class Stringstreaker : ModItem
     {
@@ -211,11 +211,11 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
 namespace CalamityFandom.Content.Items.Weapons.Magic
 {
     /// <summary>
-    /// Wiki: Wrath of the Gods.txt — une pulsation divine au curseur qui lance à intervalles un anneau de 48 boules de feu
-    /// traîtresses chercheuses ; tous les 10 anneaux, elle explose en hexagramme d'orbes (75 %) et tire un rayon rouge
-    /// chercheur (500 %), sans disparaître. Whispering Death et Brimstone Flames (3 s boules, 2 s orbes, 10 s rayon),
-    /// Vulnerability Hex 4 s (rayon). [choix] Une pulsation à la fois (une nouvelle remplace l'ancienne), 20 s ; un anneau
-    /// par seconde ; boules à 25 %.
+    /// Wiki: Wrath of the Gods.txt — a divine pulse at the cursor that periodically launches a ring of 48 treacherous
+    /// homing fireballs; every 10 rings, it explodes into a hexagram of orbs (75%) and fires a homing red
+    /// beam (500%), without vanishing. Whispering Death and Brimstone Flames (3 s balls, 2 s orbs, 10 s beam),
+    /// Vulnerability Hex 4 s (beam). [choix] One pulse at a time (a new one replaces the old one), 20 s; one ring
+    /// per second; balls at 25%.
     /// </summary>
     public class WrathoftheGods : ModItem
     {
@@ -251,10 +251,10 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
     }
 
     /// <summary>
-    /// Wiki: Grand Purification.txt — baguette : boule de feu bleue rapide qui éclate en flammes persistantes (ignorent la
-    /// moitié de l'invulnérabilité, dégâts qui montent, Moon Burnt 4 s) ; touche « Open » : Supernova sacrée (Betsy's Curse
-    /// 10 s) ; recharge de 2 min, pendant laquelle la touche fait un pilier de lumière au curseur (75 %).
-    /// [choix] « Open » = clic droit ; flammes de 1 s, dégâts x1 à x2,5 ; Supernova de 480 px à 500 %.
+    /// Wiki: Grand Purification.txt — wand: fast blue fireball that bursts into lingering flames (ignore half of
+    /// invulnerability, rising damage, Moon Burnt 4 s); "Open" key: holy Supernova (Betsy's Curse
+    /// 10 s); 2 min cooldown, during which the key makes a pillar of light at the cursor (75%).
+    /// [choix] "Open" = right click; 1 s flames, damage x1 to x2.5; 480 px Supernova at 500%.
     /// </summary>
     public class GrandPurification : ModItem
     {
@@ -317,10 +317,10 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
 namespace CalamityFandom.Content.Items.Weapons.Summon
 {
     /// <summary>
-    /// Wiki: Consequences of Power.txt — amélioration finale du Black Hawk Remote : un avion (PW-MK1) qui alterne missiles
-    /// chercheurs en grand nombre, rafales de railgun qui percent, et ruées vers l'ennemi le plus proche en posant des mines
-    /// à aura. [choix] 4 s par mode ; 4 missiles (50 %) toutes les 20 images ; railgun (150 %) 3 tirs toutes les 40 images ;
-    /// une mine (aura de 120 px, 30 % toutes les 10 images, 3 s) toutes les 30 images de ruée ; 1 emplacement de sbire.
+    /// Wiki: Consequences of Power.txt — final upgrade of the Black Hawk Remote: a plane (PW-MK1) that alternates large numbers
+    /// of homing missiles, piercing railgun bursts, and rushes at the nearest enemy while laying aura
+    /// mines. [choix] 4 s per mode; 4 missiles (50%) every 20 frames; railgun (150%) 3 shots every 40 frames;
+    /// one mine (120 px aura, 30% every 10 frames, 3 s) every 30 frames of rushing; 1 minion slot.
     /// </summary>
     public class ConsequencesofPower : WikiMinionStaff
     {
@@ -344,7 +344,7 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
 
 namespace CalamityFandom.Content.Buffs
 {
-    /// <summary>Terror of the Abyss (Gloomy Trident) : -50 % de réduction des dégâts (Calamity), -30 % de dégâts, -60 défense.</summary>
+    /// <summary>Terror of the Abyss (Gloomy Trident): -50% damage reduction (Calamity), -30% damage, -60 defense.</summary>
     public class TerroroftheAbyss : ModBuff
     {
         public override string Texture => "Terraria/Images/Buff_" + BuffID.Obstructed;
@@ -409,7 +409,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119ac
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(ModContent.BuffType<CrushDepth>(), 120);
     }
 
-    /// <summary>Rayon de lumière du H.S Trident : part du côté opposé, perce à l'infini, 1 s ; Crush Depth 2 s.</summary>
+    /// <summary>H.S Trident ray of light: leaves from the opposite side, pierces infinitely, 1 s; Crush Depth 2 s.</summary>
     public class HSLightBeam : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.LightBeam;
@@ -433,7 +433,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119ac
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(ModContent.BuffType<CrushDepth>(), 120);
     }
 
-    /// <summary>Perle noire du Gloomy Trident (50 %) : ralentit, Crush Depth 3 s.</summary>
+    /// <summary>Gloomy Trident black pearl (50%): slows down, Crush Depth 3 s.</summary>
     public class BlackPearl : ModProjectile
     {
         public override string Texture => "Terraria/Images/Item_" + ItemID.BlackPearl;
@@ -478,8 +478,8 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119ac
     }
 
     /// <summary>
-    /// Maelström du Gloomy Trident : ai[0] 0 = normal (2 s, avance doucement), 1 = mirage (5 s, aspire les ennemis, plus grand) ;
-    /// un éclair (50 %, Electrified 2 s) sur un ennemi proche toutes les 15 images (5 en mirage).
+    /// Gloomy Trident maelstrom: ai[0] 0 = normal (2 s, moves forward slowly), 1 = mirage (5 s, pulls enemies in, bigger);
+    /// one lightning bolt (50%, Electrified 2 s) on a nearby enemy every 15 frames (5 as a mirage).
     /// </summary>
     public class GloomMaelstrom : ModProjectile
     {
@@ -538,7 +538,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119ac
         }
     }
 
-    /// <summary>Ligne du Stringstreaker : du joueur vers le curseur (ai[0] = écart), tant qu'on tire ; frappe toutes les 6 images.</summary>
+    /// <summary>Stringstreaker line: from the player towards the cursor (ai[0] = offset), while firing; hits every 6 frames.</summary>
     public class StringLine : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -586,7 +586,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119ac
         }
     }
 
-    /// <summary>Balle très rapide du Stringstreaker (150 %).</summary>
+    /// <summary>Stringstreaker very fast bullet (150%).</summary>
     public class StringBullet : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.BulletHighVelocity;
@@ -605,8 +605,8 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119ac
     }
 
     /// <summary>
-    /// Pulsation divine (Wrath of the Gods) : 20 s ; un anneau de 48 boules de feu (25 %) par seconde ; tous les 10 anneaux,
-    /// hexagramme d'orbes (75 %) et rayon rouge (500 %) vers l'ennemi le plus proche.
+    /// Divine pulse (Wrath of the Gods): 20 s; one ring of 48 fireballs (25%) per second; every 10 rings,
+    /// hexagram of orbs (75%) and red beam (500%) towards the nearest enemy.
     /// </summary>
     public class GodlyPulse : ModProjectile
     {
@@ -635,7 +635,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119ac
             SoundEngine.PlaySound(SoundID.Item117 with { Volume = 0.5f }, Projectile.Center);
             if (++Projectile.ai[1] % 10 != 0)
                 return;
-            // Hexagramme : deux triangles d'orbes
+            // Hexagram: two triangles of orbs
             for (int t = 0; t < 2; t++)
                 for (int s = 0; s < 3; s++)
                 {
@@ -703,7 +703,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119ac
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => GodlyPulse.Debuffs(target, 2);
     }
 
-    /// <summary>Rayon rouge (Wrath of the Gods, 500 %) : suit l'ennemi ai[0] pendant 1 s ; Vulnerability Hex 4 s.</summary>
+    /// <summary>Red beam (Wrath of the Gods, 500%): follows enemy ai[0] for 1 s; Vulnerability Hex 4 s.</summary>
     public class TraitorousDeathray : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -750,7 +750,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119ac
         }
     }
 
-    /// <summary>Boule de feu bleue (Grand Purification) : éclate en flammes persistantes.</summary>
+    /// <summary>Blue fireball (Grand Purification): bursts into lingering flames.</summary>
     public class PurificationFireball : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -781,7 +781,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119ac
         }
     }
 
-    /// <summary>Flammes persistantes (Grand Purification) : 1 s, frappe toutes les 5 images, dégâts x1 → x2,5 ; Moon Burnt 4 s.</summary>
+    /// <summary>Lingering flames (Grand Purification): 1 s, hit every 5 frames, damage x1 → x2.5; Moon Burnt 4 s.</summary>
     public class PurificationFlames : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -810,7 +810,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119ac
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(ModContent.BuffType<Nightwither>(), 240);
     }
 
-    /// <summary>Pilier de lumière au curseur (Grand Purification, 75 %) : 1 s.</summary>
+    /// <summary>Pillar of light at the cursor (Grand Purification, 75%): 1 s.</summary>
     public class LightPillar : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -838,8 +838,8 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119ac
     }
 
     /// <summary>
-    /// PW-MK1 (Consequences of Power) : alterne toutes les 4 s missiles (4 à 50 % toutes les 20 images), railgun (3 tirs à
-    /// 150 % toutes les 40 images) et ruée vers l'ennemi en posant des mines (toutes les 30 images).
+    /// PW-MK1 (Consequences of Power): alternates every 4 s missiles (4 at 50% every 20 frames), railgun (3 shots at
+    /// 150% every 40 frames) and rushing at the enemy while laying mines (every 30 frames).
     /// </summary>
     public class PWMK1 : Weapons1119m.WikiMinion
     {
@@ -952,7 +952,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119ac
         public override Color? GetAlpha(Color lightColor) => new Color(255, 80, 80, 150);
     }
 
-    /// <summary>Mine aérienne EM : 3 s, aura de 120 px (30 %, toutes les 10 images).</summary>
+    /// <summary>EM aerial mine: 3 s, 120 px aura (30%, every 10 frames).</summary>
     public class AerialMine : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Projectiles/Summon/CrimsonMine";

@@ -17,16 +17,16 @@ using Terraria.GameContent.ItemDropRules;
 using Terraria.ID;
 using Terraria.ModLoader;
 
-// Lot AE (19/11) : armes fabricables du wiki (recettes du wiki). Raretés « C2 » → 0 (règle des raretés inventées).
+// Batch AE (19/11): craftable wiki weapons (wiki recipes). Rarities "C2" → 0 (invented rarities rule).
 
 namespace CalamityFandom.Content.Items.Weapons.Magic
 {
     /// <summary>
-    /// Wiki: Calamitous Vortex.txt — tenue : un grand vortex arc-en-ciel et 4 tentacules autour du joueur ; les ennemis à
-    /// moins de 20 blocs sont aspirés et ne font plus de dégâts de contact ; les tentacules fouettent les ennemis. Disparaît
-    /// sans mana ou quand on lâche l'arme. Exo Freeze 0,5 s, Holy Flames 2 s, Frostburn 2,5 s, On Fire! 3 s.
-    /// [choix] 78 mana par seconde ; les tentacules frappent les ennemis à moins de 10 blocs toutes les 15 images ; les boss
-    /// ne sont pas aspirés.
+    /// Wiki: Calamitous Vortex.txt — held: a big rainbow vortex and 4 tentacles around the player; enemies within
+    /// 20 blocks are sucked in and deal no contact damage; the tentacles whip enemies. Vanishes
+    /// without mana or when the weapon is released. Exo Freeze 0.5 s, Holy Flames 2 s, Frostburn 2.5 s, On Fire! 3 s.
+    /// [choix] 78 mana per second; the tentacles hit enemies within 10 blocks every 15 frames; bosses
+    /// are not sucked in.
     /// </summary>
     public class CalamitousVortex : ModItem
     {
@@ -56,9 +56,9 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
     }
 
     /// <summary>
-    /// Wiki: Lacelinous Nocturne.txt — un grand triangle lent qui tire des balles derrière lui ; les balles explosent au
-    /// contact d'un ennemi ou d'un bloc. Evercold 50 %. [choix] Une balle (50 %) toutes les 8 images, explosion de 64 px ;
-    /// triangle de 4 s qui perce. [technique] « Lacelic Web » (sans page) non fait.
+    /// Wiki: Lacelinous Nocturne.txt — a big slow triangle that fires bullets behind it; the bullets explode on
+    /// contact with an enemy or a block. Evercold 50%. [choix] One bullet (50%) every 8 frames, 64 px explosion;
+    /// 4 s triangle that pierces. [technique] "Lacelic Web" (without a page) not done.
     /// </summary>
     public class LacelinousNocturne : ModItem
     {
@@ -90,12 +90,12 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
 namespace CalamityFandom.Content.Items.Weapons.Ranged
 {
     /// <summary>
-    /// Wiki: Dead Star's Laser Rifle.txt — rayon qui perce à l'infini et change de couleur à chaque tir (pas de tir
-    /// automatique) : bleu Glacial State ; orange ignore l'invulnérabilité, enflamme, l'ennemi explose à sa mort ; jaune
-    /// explose à l'impact et laisse quelques étincelles (80 %) ; vert +5 de régénération et 33 % de chances d'un orbe qui
-    /// soigne 10 PV. [choix] Explosions de 160 px (100 %) ; 3 étincelles ; régénération pendant 3 s. Le butin d'Astrum Deus
-    /// (100 % en Death, dernier ver) : <see cref="DeadStarDrop"/> ; la recette du wiki demande une « Spirit of the
-    /// Nightmare » qui n'a ni page ni sprite (elle ne s'applique donc pas).
+    /// Wiki: Dead Star's Laser Rifle.txt — beam that pierces infinitely and changes colour with each shot (no
+    /// autofire): blue Glacial State; orange ignores invulnerability, sets on fire, the enemy explodes on death; yellow
+    /// explodes on impact and leaves a few sparks (80%); green +5 regeneration and 33% chance of an orb that
+    /// heals 10 HP. [choix] 160 px explosions (100%); 3 sparks; regeneration for 3 s. The Astrum Deus loot
+    /// (100% in Death, last worm): <see cref="DeadStarDrop"/>; the wiki recipe asks for a "Spirit of the
+    /// Nightmare" that has neither page nor sprite (so it does not apply).
     /// </summary>
     public class DeadStarsLaserRifle : ModItem
     {
@@ -130,7 +130,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
         public override Vector2? HoldoutOffset() => new Vector2(-14f, 0f);
     }
 
-    /// <summary>Astrum Deus (dernier ver) lâche la Dead Star's Laser Rifle à 100 % en Death.</summary>
+    /// <summary>Astrum Deus (last worm) drops the Dead Star's Laser Rifle at 100% in Death.</summary>
     public class DeadStarDrop : GlobalNPC
     {
         public override bool AppliesToEntity(NPC entity, bool lateInstantiation) => entity.type == ModContent.NPCType<CalamityMod.NPCs.AstrumDeus.AstrumDeusHead>();
@@ -141,14 +141,14 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
                 CalamityMod.World.CalamityWorld.death && !CalamityMod.NPCs.AstrumDeus.AstrumDeusHead.ShouldNotDropThings(info.npc)));
             rule.OnSuccess(Terraria.GameContent.ItemDropRules.ItemDropRule.Common(ModContent.ItemType<DeadStarsLaserRifle>()));
             npcLoot.Add(rule);
-            // Butin donné par la page de l'arme, pas par celle d'Astrum Deus : gardé en Full Fandom
+            // Loot given by the weapon's page, not by Astrum Deus's: kept in Full Fandom
             Common.WikiData.WikiLoot.Keep.Add(rule);
         }
     }
 
     /// <summary>
-    /// Wiki: Grarble Bayonet.txt — tire des balles ; l'arme elle-même blesse les ennemis qui la touchent (mêmes dégâts,
-    /// distance). [choix] Zone de contact de 40 px au bout du canon pendant le tir.
+    /// Wiki: Grarble Bayonet.txt — fires bullets; the weapon itself hurts enemies that touch it (same damage,
+    /// ranged). [choix] 40 px contact area at the end of the barrel while firing.
     /// </summary>
     public class GrarbleBayonet : ModItem
     {
@@ -182,9 +182,9 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
     }
 
     /// <summary>
-    /// Wiki: Holy Napalm Launcher.txt — lance lentement des roquettes au napalm qui volent 5 s en laissant des flammes sacrées
-    /// (25 %), puis explosent sur 20x20 blocs (300 %). Nightclear, Holy Flames, Evercold 5 s. [choix] Utilise des roquettes
-    /// (remplacées par le napalm) ; une flamme toutes les 6 images ; la roquette explose aussi au contact.
+    /// Wiki: Holy Napalm Launcher.txt — slowly launches napalm rockets that fly for 5 s leaving holy flames
+    /// (25%), then explode over 20x20 blocks (300%). Nightclear, Holy Flames, Evercold 5 s. [choix] Uses rockets
+    /// (replaced by the napalm); a flame every 6 frames; the rocket also explodes on contact.
     /// </summary>
     public class HolyNapalmLauncher : ModItem
     {
@@ -219,9 +219,9 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
 namespace CalamityFandom.Content.Items.Weapons.Rogue
 {
     /// <summary>
-    /// Wiki: Diminishing Victory.txt — comme le Paladin's Hammer (marteau qui revient), Brimstone Flames 5 s ; frappe furtive
-    /// (toute la jauge) : la faux est lancée comme un boomerang lent qui perce à l'infini et revient bien plus lentement.
-    /// [choix] Vitesse 20 (le wiki dit 100) ; normal : perce 3 fois ; furtif : vitesse 8, 4 s avant le retour.
+    /// Wiki: Diminishing Victory.txt — like the Paladin's Hammer (returning hammer), Brimstone Flames 5 s; stealth strike
+    /// (full gauge): the scythe is thrown like a slow boomerang that pierces infinitely and returns much more slowly.
+    /// [choix] Speed 20 (the wiki says 100); normal: pierces 3 times; stealthy: speed 8, 4 s before returning.
     /// </summary>
     public class DiminishingVictory : RogueWeapon
     {
@@ -261,10 +261,10 @@ namespace CalamityFandom.Content.Items.Weapons.Rogue
 namespace CalamityFandom.Content.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki: Grand Reef.txt — fléau (amélioration du Clam Crusher) : lance un gros bloc de Voidstone qui fait jaillir 30 à 46
-    /// éclats de corail mort en touchant un ennemi ou un bloc, puis revient ; s'il retombe après avoir été lancé en l'air :
-    /// 7 fois plus de dégâts et 58 à 72 éclats. [choix] Éclats à 5 % qui restent 2 s ; « retombe » = touche en descendant
-    /// après avoir monté.
+    /// Wiki: Grand Reef.txt — flail (upgrade of the Clam Crusher): throws a big Voidstone block that makes 30 to 46
+    /// dead coral shards spring out when hitting an enemy or a block, then returns; if it falls back after being thrown up:
+    /// 7 times more damage and 58 to 72 shards. [choix] Shards at 5% that stay 2 s; "falls back" = hits while descending
+    /// after going up.
     /// </summary>
     public class GrandReef : ModItem
     {
@@ -295,9 +295,9 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
 namespace CalamityFandom.Content.Items.Weapons.Summon
 {
     /// <summary>
-    /// Wiki: Duet Hit.txt — fouet : 2 fouets à la fois (feu et givre), 10 de dégâts de marquage ; un coup crée un flocon (de
-    /// givre ou de feu) qui chasse les ennemis proches (20 dégâts, ignore 30 défense ; Frostbite ou Hellfire, 50 %, 5 s),
-    /// 3 s ; un nouveau coup remet le temps à zéro au lieu d'en créer un autre. Le flocon reste immobile sans ennemi.
+    /// Wiki: Duet Hit.txt — whip: 2 whips at once (fire and frost), 10 tag damage; a hit creates a snowflake (of
+    /// frost or fire) that hunts nearby enemies (20 damage, ignores 30 defense; Frostbite or Hellfire, 50%, 5 s),
+    /// 3 s; a new hit resets the timer instead of creating another one. The snowflake stays still without an enemy.
     /// </summary>
     public class DuetHit : ModItem
     {
@@ -324,10 +324,10 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
     }
 
     /// <summary>
-    /// Wiki: Miracle Smacker.txt — fouet : 3 fouets, 22 de dégâts de marquage. Rouge : On Fire! 3 s, les coups des sbires
-    /// sur la cible font des explosions ; vert : Holy Flames 3 s, vole 4 PV ; bleu : Exo Freeze 0,5 s et Frostburn 3 s, +5
-    /// défense et +2 % de réduction des dégâts. [choix] Explosions des sbires : 64 px, 50 % du coup, une toutes les 10 images
-    /// au plus ; bonus du bleu pendant 5 s.
+    /// Wiki: Miracle Smacker.txt — whip: 3 whips, 22 tag damage. Red: On Fire! 3 s, minion hits
+    /// on the target make explosions; green: Holy Flames 3 s, steals 4 HP; blue: Exo Freeze 0.5 s and Frostburn 3 s, +5
+    /// defense and +2% damage reduction. [choix] Minion explosions: 64 px, 50% of the hit, one every 10 frames
+    /// at most; blue bonus for 5 s.
     /// </summary>
     public class MiracleSmacker : ModItem
     {
@@ -354,8 +354,8 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
     }
 
     /// <summary>
-    /// Wiki: EXO-LOTL Staff.txt — un axolotl blindé avec un canon sur le dos, qui saute sur les ennemis en les visant et leur
-    /// tire des lasers ; Exo Freeze 3 s. [choix] Un laser toutes les 30 images ; 1 emplacement de sbire.
+    /// Wiki: EXO-LOTL Staff.txt — an armoured axolotl with a cannon on its back, which jumps on enemies while aiming at them and
+    /// fires lasers at them; Exo Freeze 3 s. [choix] One laser every 30 frames; 1 minion slot.
     /// </summary>
     public class EXOLOTLStaff : WikiMinionStaff
     {
@@ -377,9 +377,9 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
     }
 
     /// <summary>
-    /// Wiki: Evercoldance.txt — tourelle : un cristal qui tire des rayons (110 %) sur les ennemis les plus proches ; 25 % de
-    /// chances chacun d'Evercold, Moon Burnt (= Nightwither) et Crush Depth, 5 s. [choix] Un rayon toutes les 30 images sur
-    /// les 2 ennemis les plus proches (800 px).
+    /// Wiki: Evercoldance.txt — turret: a crystal that fires beams (110%) at the nearest enemies; 25%
+    /// chance each of Evercold, Moon Burnt (= Nightwither) and Crush Depth, 5 s. [choix] One beam every 30 frames at
+    /// the 2 nearest enemies (800 px).
     /// </summary>
     public class Evercoldance : ModItem
     {
@@ -453,7 +453,7 @@ namespace CalamityFandom.Content.Buffs
         protected override int MinionType => ModContent.ProjectileType<EXOLOTL>();
     }
 
-    /// <summary>Marquage des fouets du wiki : dégâts de plus pour les sbires (4 s) ; explosions (Miracle Smacker rouge).</summary>
+    /// <summary>Wiki whips tag: extra damage for minions (4 s); explosions (red Miracle Smacker).</summary>
     public class WikiWhipTag : GlobalNPC
     {
         public override bool InstancePerEntity => true;
@@ -499,8 +499,8 @@ namespace CalamityFandom.Content.Buffs
 namespace CalamityFandom.Content.Projectiles.Weapons1119z
 {
     /// <summary>
-    /// Vortex du Calamitous Vortex : suit le joueur ; aspire les ennemis (pas les boss) à moins de 20 blocs et leur retire les
-    /// dégâts de contact ; 4 tentacules frappent les ennemis à moins de 10 blocs toutes les 15 images ; 78 mana par seconde.
+    /// Calamitous Vortex vortex: follows the player; sucks in enemies (not bosses) within 20 blocks and removes their
+    /// contact damage; 4 tentacles hit enemies within 10 blocks every 15 frames; 78 mana per second.
     /// </summary>
     public class CalamitousVortexField : ModProjectile
     {
@@ -569,7 +569,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119z
             Texture2D tex = TextureAssets.Projectile[Type].Value;
             Vector2 c = Projectile.Center - Main.screenPosition;
             Main.EntitySpriteDraw(tex, c, null, Color.White * 0.6f, Projectile.rotation, tex.Size() / 2f, 5f, SpriteEffects.None);
-            // 4 tentacules (et un coup de fouet vers chaque ennemi touché)
+            // 4 tentacles (and a whip lash towards each enemy hit)
             Texture2D px = TextureAssets.MagicPixel.Value;
             for (int i = 0; i < 4; i++)
             {
@@ -583,7 +583,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119z
         }
     }
 
-    /// <summary>Triangle de la Lacelinous Nocturne : lent, perce, tire une balle vers l'arrière toutes les 8 images.</summary>
+    /// <summary>Lacelinous Nocturne triangle: slow, pierces, fires a bullet backwards every 8 frames.</summary>
     public class LacelinousTriangle : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -629,7 +629,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119z
         }
     }
 
-    /// <summary>Balle de la Lacelinous Nocturne : explose (64 px) sur un ennemi ou un bloc.</summary>
+    /// <summary>Lacelinous Nocturne bullet: explodes (64 px) on an enemy or a block.</summary>
     public class LacelinousBullet : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.BulletHighVelocity;
@@ -655,7 +655,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119z
         }
     }
 
-    /// <summary>Rayon de la Dead Star's Laser Rifle : ai[0] 0 bleu, 1 orange, 2 jaune, 3 vert. Perce à l'infini.</summary>
+    /// <summary>Dead Star's Laser Rifle beam: ai[0] 0 blue, 1 orange, 2 yellow, 3 green. Pierces infinitely.</summary>
     public class StarkillerBeam : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -676,7 +676,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119z
 
         public override void OnSpawn(IEntitySource source)
         {
-            // Orange : ignore l'invulnérabilité des ennemis
+            // Orange: ignores enemy invulnerability
             if (Projectile.ai[0] == 1f)
                 Projectile.localNPCHitCooldown = 1;
         }
@@ -721,7 +721,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119z
         }
     }
 
-    /// <summary>Étincelle stellaire qui reste 2 s (Dead Star's Laser Rifle, rayon jaune).</summary>
+    /// <summary>Stellar spark that stays 2 s (Dead Star's Laser Rifle, yellow beam).</summary>
     public class StellarSpark : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Projectiles/Melee/FlamingShard";
@@ -746,7 +746,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119z
         public override Color? GetAlpha(Color lightColor) => new Color(255, 230, 120, 120);
     }
 
-    /// <summary>Ennemi touché par le rayon orange de la Dead Star's Laser Rifle : explose à sa mort (160 px).</summary>
+    /// <summary>Enemy hit by the Dead Star's Laser Rifle orange beam: explodes on death (160 px).</summary>
     public class DeadStarNPC : GlobalNPC
     {
         public override bool InstancePerEntity => true;
@@ -762,7 +762,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119z
         }
     }
 
-    /// <summary>Zone de contact de la Grarble Bayonet : au bout du canon pendant le tir.</summary>
+    /// <summary>Grarble Bayonet contact area: at the end of the barrel while firing.</summary>
     public class BayonetBlade : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -788,7 +788,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119z
         }
     }
 
-    /// <summary>Napalm sacré : vole 5 s en laissant des flammes (25 %), puis explose sur 320 px (300 %).</summary>
+    /// <summary>Holy napalm: flies 5 s leaving flames (25%), then explodes over 320 px (300%).</summary>
     public class HolyNapalm : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Projectiles/Ranged/Napalm";
@@ -828,7 +828,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119z
         }
     }
 
-    /// <summary>Flamme sacrée laissée par le napalm : 2 s.</summary>
+    /// <summary>Holy flame left by the napalm: 2 s.</summary>
     public class HolyNapalmFlame : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -854,7 +854,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119z
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => HolyNapalm.Debuffs(target);
     }
 
-    /// <summary>Faux de la Diminishing Victory : revient vers le joueur ; furtive : perce tout, 4 s avant le retour.</summary>
+    /// <summary>Diminishing Victory scythe: returns to the player; stealthy: pierces everything, 4 s before returning.</summary>
     public class DiminishingScythe : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Items/Weapons/Rogue/DiminishingVictory";
@@ -910,8 +910,8 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119z
     }
 
     /// <summary>
-    /// Bloc de Voidstone du Grand Reef : gravité ; touche un ennemi ou un bloc : éclats de corail, puis revient (ai[1] = 1).
-    /// localAI[0] = 1 après avoir monté (vitesse vers le haut) : un coup en descendant fait 7 fois plus de dégâts.
+    /// Grand Reef Voidstone block: gravity; hits an enemy or a block: coral shards, then returns (ai[1] = 1).
+    /// localAI[0] = 1 after going up (upward speed): a hit while descending deals 7 times more damage.
     /// </summary>
     public class GrandReefChunk : ModProjectile
     {
@@ -1002,7 +1002,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119z
         }
     }
 
-    /// <summary>Éclat de corail mort (5 %) : retombe, reste 2 s.</summary>
+    /// <summary>Dead coral shard (5%): falls back, stays 2 s.</summary>
     public class CoralShard : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.CrystalShard;
@@ -1035,8 +1035,8 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119z
     }
 
     /// <summary>
-    /// Fouets du wiki (dessinés en ligne colorée) : ai[1] = genre. Duet Hit : 0 feu, 1 givre ; Miracle Smacker : 2 rouge,
-    /// 3 vert, 4 bleu.
+    /// Wiki whips (drawn as a coloured line): ai[1] = kind. Duet Hit: 0 fire, 1 frost; Miracle Smacker: 2 red,
+    /// 3 green, 4 blue.
     /// </summary>
     public class WikiWhip : ModProjectile
     {
@@ -1119,7 +1119,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119z
         }
     }
 
-    /// <summary>Flocon de la Duet Hit : ai[0] 1 feu (Hellfire), 0 givre (Frostbite) ; 20 dégâts, ignore 30 défense, 3 s.</summary>
+    /// <summary>Duet Hit snowflake: ai[0] 1 fire (Hellfire), 0 frost (Frostbite); 20 damage, ignores 30 defense, 3 s.</summary>
     public class DuetFlake : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Projectiles/Summon/FireFlake";
@@ -1159,7 +1159,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119z
         public override Color? GetAlpha(Color lightColor) => Projectile.ai[0] == 1f ? Color.White : new Color(140, 210, 255);
     }
 
-    /// <summary>EXO-LOTL : saute sur les ennemis et leur tire un laser toutes les 30 images (Exo Freeze 3 s).</summary>
+    /// <summary>EXO-LOTL: jumps on enemies and fires a laser at them every 30 frames (Exo Freeze 3 s).</summary>
     public class EXOLOTL : Weapons1119m.WikiMinion
     {
         public override string Texture => "CalamityFandom/Content/Projectiles/Summon/EXOLOTL";
@@ -1228,7 +1228,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119z
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(ModContent.BuffType<ExoFreeze>(), 180);
     }
 
-    /// <summary>Cristal de l'Evercoldance (tourelle) : rayon (110 %) sur les 2 ennemis les plus proches toutes les 30 images.</summary>
+    /// <summary>Evercoldance crystal (turret): beam (110%) at the 2 nearest enemies every 30 frames.</summary>
     public class EvercoldCrystal : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Projectiles/Summon/EvercoldCrystal";
@@ -1267,7 +1267,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119z
         }
     }
 
-    /// <summary>Rayon de l'Evercoldance : 25 % chacun d'Evercold, Nightwither, Crush Depth (5 s).</summary>
+    /// <summary>Evercoldance beam: 25% each of Evercold, Nightwither, Crush Depth (5 s).</summary>
     public class EvercoldBeam : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";

@@ -12,12 +12,12 @@ using Terraria.GameContent;
 using Terraria.ID;
 using Terraria.ModLoader;
 
-// Lot R (19/11) : armes du wiki fabricables à l'Ancient Manipulator (recettes du wiki), pages d'addon comprises
-// (section 11). « Embers of Duality » = God Slayer Inferno de Calamity, comme pour la Celestial Nuke.
+// Batch R (19/11): wiki weapons craftable at the Ancient Manipulator (wiki recipes), addon pages included
+// (section 11). "Embers of Duality" = Calamity's God Slayer Inferno, as for the Celestial Nuke.
 
 namespace CalamityFandom.Content.Items.Weapons.Melee
 {
-    /// <summary>Wiki: Unloxcalibur.txt — une épée ordinaire, sans projectile.</summary>
+    /// <summary>Wiki: Unloxcalibur.txt — an ordinary sword, without projectile.</summary>
     public class Unloxcalibur : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;
@@ -38,7 +38,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
         }
     }
 
-    /// <summary>Wiki: Aspect of the End.txt — épée (infobulle « hi pixel », pas d'autre effet décrit).</summary>
+    /// <summary>Wiki: Aspect of the End.txt — sword (tooltip "hi pixel", no other effect described).</summary>
     public class AspectoftheEnd : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;
@@ -59,8 +59,8 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
     }
 
     /// <summary>
-    /// Wiki: Gamma Ray Burst.txt — yoyo qui ignore l'invincibilité des ennemis : il rebondit vite et fait bien plus que ses
-    /// dégâts affichés ; Embers of Duality 3 s. [choix] 4 images entre deux coups sur un même ennemi.
+    /// Wiki: Gamma Ray Burst.txt — yoyo that ignores enemy invincibility: it bounces quickly and deals far more than its
+    /// displayed damage; Embers of Duality 3 s. [choix] 4 frames between two hits on the same enemy.
     /// </summary>
     public class GammaRayBurst : ModItem
     {
@@ -95,8 +95,8 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
 namespace CalamityFandom.Content.Items.Weapons.Magic
 {
     /// <summary>
-    /// Wiki: Dark Harvest Staff.txt — citrouilles sombres qui rebondissent sur les blocs, percent un ennemi et se brisent au
-    /// suivant en 2 à 4 morceaux soumis à la gravité (20 %). Amélioration du Harvest Staff.
+    /// Wiki: Dark Harvest Staff.txt — dark pumpkins that bounce off blocks, pierce one enemy and shatter on the
+    /// next into 2 to 4 pieces affected by gravity (20%). Upgrade of the Harvest Staff.
     /// </summary>
     public class DarkHarvestStaff : ModItem
     {
@@ -127,8 +127,8 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
     }
 
     /// <summary>
-    /// Wiki: Prominence.txt — une tempête céleste autour du curseur : lasers de nébuleuse et lances divines chercheuses
-    /// (Embers of Duality 1 s). Butin de The Starborn Moth, recette du wiki. [choix] 4 lasers et 2 lances depuis 500 px autour.
+    /// Wiki: Prominence.txt — a celestial storm around the cursor: nebula lasers and homing divine spears
+    /// (Embers of Duality 1 s). Loot of The Starborn Moth, wiki recipe. [choix] 4 lasers and 2 spears from 500 px around.
     /// </summary>
     public class Prominence : ModItem
     {
@@ -170,9 +170,9 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
     }
 
     /// <summary>
-    /// Wiki: Chrononimbus.txt — 5 lames célestes ; chaque coup appelle de petites flammes de hors de l'écran (comme Fate's
-    /// Reveal). Lames : Astral Infection 5 s et Embers of Duality. Butin de The Starborn Moth, recette du wiki.
-    /// [choix] 2 flammes par coup, à 30 %.
+    /// Wiki: Chrononimbus.txt — 5 celestial blades; each hit calls small flames from off-screen (like Fate's
+    /// Reveal). Blades: Astral Infection 5 s and Embers of Duality. Loot of The Starborn Moth, wiki recipe.
+    /// [choix] 2 flames per hit, at 30%.
     /// </summary>
     public class Chrononimbus : ModItem
     {
@@ -210,9 +210,9 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
     }
 
     /// <summary>
-    /// Wiki: Crius Prime.txt — clic gauche : petit laser ; clic droit maintenu : charge un gros laser rouge (mana dépensé
-    /// pendant la charge) qui part en relâchant et rebondit sur les blocs ; Holy Flames 1,5 s. Amélioration de l'Abyss
-    /// Shocker et du Plasma Rifle. [choix] Charge de 2 s maximum (x1 à x5 dégâts), 2 mana par 10 images, 5 rebonds.
+    /// Wiki: Crius Prime.txt — left click: small laser; right click held: charges a big red laser (mana spent
+    /// while charging) that fires on release and bounces off blocks; Holy Flames 1.5 s. Upgrade of the Abyss
+    /// Shocker and the Plasma Rifle. [choix] Charge of 2 s maximum (x1 to x5 damage), 2 mana per 10 frames, 5 bounces.
     /// </summary>
     public class CriusPrime : ModItem
     {
@@ -256,9 +256,9 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
 namespace CalamityFandom.Content.Items.Weapons.Ranged
 {
     /// <summary>
-    /// Wiki: Bolide Launcher.txt — les Wooden Arrows deviennent des bolides qui percent 4 ennemis et traversent les blocs ;
-    /// tire aussi deux Galactica Comets (God Slayer Inferno). Butin de The Starborn Moth, recette du wiki.
-    /// [choix] Comètes à 250 % (la page est coupée là), bolides : Embers of Duality 2 s.
+    /// Wiki: Bolide Launcher.txt — Wooden Arrows become bolides that pierce 4 enemies and go through blocks;
+    /// also fires two Galactica Comets (God Slayer Inferno). Loot of The Starborn Moth, wiki recipe.
+    /// [choix] Comets at 250% (the page is cut off there), bolides: Embers of Duality 2 s.
     /// </summary>
     public class BolideLauncher : ModItem
     {
@@ -297,7 +297,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
 
 namespace CalamityFandom.Content.Projectiles.Weapons1119n
 {
-    /// <summary>Yoyo du Gamma Ray Burst : ignore l'invincibilité (immunité locale courte), Embers of Duality 3 s.</summary>
+    /// <summary>Gamma Ray Burst yoyo: ignores invincibility (short local immunity), Embers of Duality 3 s.</summary>
     public class GammaRayYoyo : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.Kraken;
@@ -325,7 +325,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119n
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(ModContent.BuffType<global::CalamityFandom.Content.Buffs.EmbersOfDuality>(), 180);
     }
 
-    /// <summary>Citrouille sombre : rebondit sur les blocs, perce un ennemi, se brise au second en 2 à 4 morceaux (20 %).</summary>
+    /// <summary>Dark pumpkin: bounces off blocks, pierces one enemy, shatters on the second into 2 to 4 pieces (20%).</summary>
     public class DarkPumpkin : ModProjectile
     {
         public override string Texture => "Terraria/Images/Item_" + ItemID.Pumpkin;
@@ -367,7 +367,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119n
         }
     }
 
-    /// <summary>Morceau de citrouille : gravité.</summary>
+    /// <summary>Pumpkin piece: gravity.</summary>
     public class PumpkinChunk : ModProjectile
     {
         public override string Texture => "Terraria/Images/Item_" + ItemID.Pumpkin;
@@ -391,7 +391,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119n
         public override Color? GetAlpha(Color lightColor) => new Color(90, 50, 120);
     }
 
-    /// <summary>Tir de la Prominence : ai[0] = 0 laser de nébuleuse (droit), 1 lance divine chercheuse ; Embers of Duality 1 s.</summary>
+    /// <summary>Prominence shot: ai[0] = 0 nebula laser (straight), 1 homing divine spear; Embers of Duality 1 s.</summary>
     public class CelestialStormShot : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -418,7 +418,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119n
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(ModContent.BuffType<global::CalamityFandom.Content.Buffs.EmbersOfDuality>(), 60);
     }
 
-    /// <summary>Lame céleste de la Chrononimbus : Astral Infection 5 s, Embers of Duality ; un coup appelle 2 flammes de hors de l'écran (30 %).</summary>
+    /// <summary>Chrononimbus celestial blade: Astral Infection 5 s, Embers of Duality; a hit calls 2 flames from off-screen (30%).</summary>
     public class CelestialBlade : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -453,7 +453,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119n
         }
     }
 
-    /// <summary>Petit laser de la Crius Prime (Holy Flames 1,5 s).</summary>
+    /// <summary>Crius Prime small laser (Holy Flames 1.5 s).</summary>
     public class CriusLaser : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.PurpleLaser;
@@ -475,7 +475,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119n
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(ModContent.BuffType<HolyFlames>(), 90);
     }
 
-    /// <summary>Charge de la Crius Prime : tenue au canon ; dépense du mana ; en relâchant, gros laser rouge qui rebondit (5 fois).</summary>
+    /// <summary>Crius Prime charge: held at the barrel; spends mana; on release, big red laser that bounces (5 times).</summary>
     public class CriusCharge : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -519,7 +519,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119n
         }
     }
 
-    /// <summary>Gros laser rouge de la Crius Prime : rebondit 5 fois sur les blocs, perce, Holy Flames 1,5 s.</summary>
+    /// <summary>Crius Prime big red laser: bounces 5 times off blocks, pierces, Holy Flames 1.5 s.</summary>
     public class CriusBigLaser : CriusLaser
     {
         private int bounces;
@@ -547,7 +547,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119n
         }
     }
 
-    /// <summary>Bolide du Bolide Launcher : traverse les blocs, perce 4 ennemis, Embers of Duality 2 s.</summary>
+    /// <summary>Bolide Launcher bolide: goes through blocks, pierces 4 enemies, Embers of Duality 2 s.</summary>
     public class Bolide : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -575,7 +575,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119n
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(ModContent.BuffType<global::CalamityFandom.Content.Buffs.EmbersOfDuality>(), 120);
     }
 
-    /// <summary>Galactica Comet : God Slayer Inferno 3 s.</summary>
+    /// <summary>Galactica Comet: God Slayer Inferno 3 s.</summary>
     public class GalacticaComet : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Projectiles/Ranged/GalacticaComet";

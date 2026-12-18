@@ -11,11 +11,11 @@ using Terraria.GameContent;
 using Terraria.ID;
 using Terraria.ModLoader;
 
-// Lot Q (19/11) : armes du wiki fabricables à l'enclume (recettes du wiki), pages d'addon comprises (section 11).
+// Batch Q (19/11): wiki weapons craftable at the anvil (wiki recipes), addon pages included (section 11).
 
 namespace CalamityFandom.Content.Items.Weapons.Summon
 {
-    /// <summary>Bâton d'invocation du lot Q : buff, sbire posé au curseur.</summary>
+    /// <summary>Batch Q summon staff: buff, minion placed at the cursor.</summary>
     public abstract class WikiMinionStaff : ModItem
     {
         protected abstract int Damage { get; }
@@ -59,7 +59,7 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
         }
     }
 
-    /// <summary>Wiki: Fracture Staff.txt — un Fractal Crawler qui saute sur les ennemis et fait tomber des cristaux (20 %) à chaque coup.</summary>
+    /// <summary>Wiki: Fracture Staff.txt — a Fractal Crawler that jumps on enemies and drops crystals (20%) on each hit.</summary>
     public class FractureStaff : WikiMinionStaff
     {
         protected override int Damage => 43;
@@ -72,8 +72,8 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
     }
 
     /// <summary>
-    /// Wiki: Holy Mackerel Staff.txt — un Holy Mackerel qui fonce sur les ennemis et les frappe vite (Holy Flames) ; une
-    /// demi-place de sbire. Amélioration du Herring Staff. [choix] Holy Flames 2 s ; ne vise pas hors de l'écran (page).
+    /// Wiki: Holy Mackerel Staff.txt — a Holy Mackerel that rushes at enemies and hits them quickly (Holy Flames); half
+    /// a minion slot. Upgrade of the Herring Staff. [choix] Holy Flames 2 s; does not target off-screen (page).
     /// </summary>
     public class HolyMackerelStaff : WikiMinionStaff
     {
@@ -87,9 +87,9 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
     }
 
     /// <summary>
-    /// Wiki: Infernum Kris.txt — un humain déchu armé de couteaux, surtout immobile, qui lance vite des couteaux ; si sa cible
-    /// s'éloigne trop, il se téléporte au-dessus d'elle et frappe vers le bas en lâchant 8 couteaux en cercle ; 2 places de
-    /// sbire, un seul à la fois. [choix] Couteau toutes les 12 images à 600 px ; téléportation au-delà de 600 px.
+    /// Wiki: Infernum Kris.txt — a fallen human armed with knives, mostly motionless, who throws knives quickly; if its target
+    /// moves too far, it teleports above it and strikes downwards dropping 8 knives in a circle; 2 minion
+    /// slots, only one at a time. [choix] A knife every 12 frames within 600 px; teleport beyond 600 px.
     /// </summary>
     public class InfernumKris : WikiMinionStaff
     {
@@ -107,8 +107,8 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
 namespace CalamityFandom.Content.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki: The First Fracturer.txt — épée courte qui se répète, tire des rayons bleu clair ; un rayon qui touche fait venir
-    /// 3 à 5 rayons de plus de hors de l'écran sur l'ennemi. [technique] Estoc à l'ancienne (Thrust).
+    /// Wiki: The First Fracturer.txt — autoswinging shortsword, fires light blue beams; a beam that hits brings
+    /// 3 to 5 more beams from off-screen onto the enemy. [technique] Old-style stab (Thrust).
     /// </summary>
     public class TheFirstFracturer : ModItem
     {
@@ -135,7 +135,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
 
 namespace CalamityFandom.Content.Buffs
 {
-    /// <summary>Buff de sbire du lot Q : reste tant que le sbire existe.</summary>
+    /// <summary>Batch Q minion buff: stays while the minion exists.</summary>
     public abstract class WikiMinionBuff : ModBuff
     {
         protected abstract int MinionType { get; }
@@ -176,7 +176,7 @@ namespace CalamityFandom.Content.Buffs
 
 namespace CalamityFandom.Content.Projectiles.Weapons1119m
 {
-    /// <summary>Sbire du lot Q : garde le buff, suit le joueur sans cible, trouve sa cible.</summary>
+    /// <summary>Batch Q minion: keeps the buff, follows the player without a target, finds its target.</summary>
     public abstract class WikiMinion : ModProjectile
     {
         protected abstract int BuffType { get; }
@@ -205,7 +205,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119m
 
         protected Player Owner => Main.player[Projectile.owner];
 
-        /// <summary>Faux si le sbire doit disparaître.</summary>
+        /// <summary>False if the minion must vanish.</summary>
         protected bool KeepAlive()
         {
             if (Owner.dead || !Owner.active)
@@ -231,7 +231,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119m
         }
     }
 
-    /// <summary>Fractal Crawler : bondit sur la cible (gravité), fait tomber 3 cristaux (20 %) à chaque coup.</summary>
+    /// <summary>Fractal Crawler: leaps at the target (gravity), drops 3 crystals (20%) on each hit.</summary>
     public class FractalCrawler : WikiMinion
     {
         public override string Texture => "CalamityFandom/Content/Projectiles/Summon/FractalCrawler";
@@ -249,7 +249,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119m
             }
             else if (++Projectile.ai[0] % 35f == 0f)
             {
-                // Bond vers la cible
+                // Leap towards the target
                 Projectile.velocity = Projectile.SafeDirectionTo(target.Center) * 13f + new Vector2(0f, -4f);
                 Projectile.netUpdate = true;
             }
@@ -274,7 +274,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119m
         }
     }
 
-    /// <summary>Cristal du Fractal Crawler : gravité.</summary>
+    /// <summary>Fractal Crawler crystal: gravity.</summary>
     public class FractalCrystal : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.CrystalShard;
@@ -297,7 +297,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119m
         }
     }
 
-    /// <summary>Holy Mackerel : demi-place ; fonce sur une cible à l'écran et frappe vite (Holy Flames 2 s).</summary>
+    /// <summary>Holy Mackerel: half slot; rushes at an on-screen target and hits quickly (Holy Flames 2 s).</summary>
     public class HolyMackerel : WikiMinion
     {
         public override string Texture => "CalamityFandom/Content/Projectiles/Summon/HolyMackerel";
@@ -328,7 +328,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119m
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(ModContent.BuffType<HolyFlames>(), 120);
     }
 
-    /// <summary>Humain déchu de l'Infernum Kris : presque immobile, lance des couteaux ; se téléporte au-dessus d'une cible lointaine (8 couteaux en cercle).</summary>
+    /// <summary>Infernum Kris fallen human: almost motionless, throws knives; teleports above a distant target (8 knives in a circle).</summary>
     public class FallenHuman : WikiMinion
     {
         public override string Texture => "CalamityFandom/Content/Projectiles/Summon/FallenHuman";
@@ -380,7 +380,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119m
         }
     }
 
-    /// <summary>Couteau de l'humain déchu.</summary>
+    /// <summary>Fallen human's knife.</summary>
     public class KrisKnife : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.ThrowingKnife;
@@ -402,7 +402,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119m
         public override Color? GetAlpha(Color lightColor) => new Color(255, 80, 80, 200);
     }
 
-    /// <summary>Rayon de The First Fracturer : au contact, 3 à 5 rayons viennent de hors de l'écran sur l'ennemi.</summary>
+    /// <summary>The First Fracturer beam: on contact, 3 to 5 beams come from off-screen onto the enemy.</summary>
     public class FractureBeam : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";

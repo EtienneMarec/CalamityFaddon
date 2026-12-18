@@ -13,16 +13,16 @@ using Terraria.GameContent;
 using Terraria.ID;
 using Terraria.ModLoader;
 
-// Lot du 11/12 : les trois armes « Mindustry » de l'addon Tales of the Aquatic (dernière étape de l'Aquatic Hypercomputer),
-// laissées de côté faute d'image (refusées par le CDN de Fandom, récupérées depuis). Rareté « C4 » (RarityC4), prix
-// {{value|0|0|0|0|5}} : 5e pièce inconnue, vente 0 comme le lit gen_stats.py. Recettes du wiki (WikiRecipes).
+// Batch of 11/12: the three "Mindustry" weapons of the Tales of the Aquatic addon (last step of the Aquatic Hypercomputer),
+// left aside for lack of an image (refused by the Fandom CDN, recovered since). Rarity "C4" (RarityC4), price
+// {{value|0|0|0|0|5}}: unknown 5th coin, sells for 0 as gen_stats.py reads it. Wiki recipes (WikiRecipes).
 
 namespace CalamityFandom.Content.Items.Weapons.Ranged
 {
     /// <summary>
-    /// Wiki: AAMG _Disperse_.txt — mitrailleuse antiaérienne : croix de tungstène rapides qui traversent les blocs,
-    /// +150 % de dégâts aux cibles qui ne touchent pas un bloc solide, Eradication 5 s. [choix] Sans munitions (la page n'en
-    /// donne pas), légère dispersion, son une fois sur trois (un tir par image).
+    /// Wiki: AAMG _Disperse_.txt — anti-aircraft machine gun: fast tungsten crosses that go through blocks,
+    /// +150% damage to targets not touching a solid block, Eradication 5 s. [choix] No ammo (the page gives
+    /// none), slight spread, sound one time out of three (one shot per frame).
     /// </summary>
     public class AAMGDisperse : ModItem
     {
@@ -62,12 +62,12 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
     }
 
     /// <summary>
-    /// Wiki: OPFT _Sublimate_.txt — lance-flammes à ozone : long rayon qui traverse 8 blocs ou ennemis, Eradication 5 s.
-    /// Clic droit : Cyanocharged 10 s (autre image, contour et yeux verts) : rayon qui traverse tout, 500 % des dégâts, plus
-    /// dur à orienter vers le haut et le bas ; Cyanocharge Cooldown 1 min. [choix] Consomme du gel (lance-flammes) ; le
-    /// temps de recharge commence à la fin de la charge ; « plus dur à orienter » = la visée tourne lentement (0,035 rad par
-    /// image) ; la lueur verte = yeux verts, lumière et poussière vertes autour du joueur. Le « tank équipé » de la page
-    /// est une capture du joueur : pas repris.
+    /// Wiki: OPFT _Sublimate_.txt — ozone flamethrower: long beam that goes through 8 blocks or enemies, Eradication 5 s.
+    /// Right click: Cyanocharged 10 s (other image, green outline and eyes): beam that goes through everything, 500% damage, harder
+    /// to aim up and down; Cyanocharge Cooldown 1 min. [choix] Consumes gel (flamethrower); the
+    /// cooldown starts at the end of the charge; "harder to aim" = the aim turns slowly (0.035 rad per
+    /// frame); the green glow = green eyes, green light and dust around the player. The page's "equipped tank"
+    /// is a screenshot of the player: not reproduced.
     /// </summary>
     public class OPFTSublimate : ModItem
     {
@@ -143,7 +143,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
         }
     }
 
-    /// <summary>Image Cyanocharged de l'OPFT dans la main : la texture de l'objet est échangée le temps de dessiner l'arme.</summary>
+    /// <summary>Cyanocharged OPFT image in hand: the item texture is swapped while the weapon is drawn.</summary>
     public class SublimateHeldSwap : PlayerDrawLayer
     {
         private static Asset<Texture2D> saved;
@@ -182,11 +182,11 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
 namespace CalamityFandom.Content.Items.Weapons.Magic
 {
     /// <summary>
-    /// Wiki: HPST _Malign_.txt — tome de sort chauffé : tenu, un anneau autour du joueur blesse au contact (1600) et donne
-    /// Malicious Ring aux joueurs dedans (régénération et dégâts magiques doublés) ; utilisé, un anneau autour du curseur
-    /// tire des éclairs à tête chercheuse (400, Eradication 5 s). [choix] Anneaux à la taille des GIF du wiki ; l'anneau du
-    /// curseur dure jusqu'à l'utilisation suivante (2 s) et tire un éclair toutes les 20 images vers l'ennemi le plus
-    /// proche (50 blocs) ; contact de l'anneau du joueur toutes les 20 images par ennemi.
+    /// Wiki: HPST _Malign_.txt — heated spell tome: held, a ring around the player hurts on contact (1600) and gives
+    /// Malicious Ring to the players inside (regeneration and magic damage doubled); used, a ring around the cursor
+    /// fires homing lightning bolts (400, Eradication 5 s). [choix] Rings at the size of the wiki GIFs; the cursor
+    /// ring lasts until the next use (2 s) and fires a bolt every 20 frames at the nearest
+    /// enemy (50 blocks); player ring contact every 20 frames per enemy.
     /// </summary>
     public class HPSTMalign : ModItem
     {
@@ -221,7 +221,7 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
 
         public override bool Shoot(Player player, EntitySource_ItemUse_WithAmmo source, Vector2 position, Vector2 velocity, int type, int damage, float knockback)
         {
-            // Un seul anneau au curseur : l'utilisation suivante le relance
+            // Only one cursor ring: the next use restarts it
             foreach (Projectile p in Main.ActiveProjectiles)
                 if (p.owner == player.whoAmI && p.type == type)
                     p.Kill();
@@ -233,7 +233,7 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
 
 namespace CalamityFandom.Content.Buffs
 {
-    /// <summary>Wiki: HPST _Malign_.txt (buff Malicious Ring, sans page) — régénération et dégâts magiques doublés.</summary>
+    /// <summary>Wiki: HPST _Malign_.txt (Malicious Ring buff, without a page) — regeneration and magic damage doubled.</summary>
     public class MaliciousRing : ModBuff
     {
         public override void SetStaticDefaults()
@@ -249,7 +249,7 @@ namespace CalamityFandom.Content.Buffs
         }
     }
 
-    /// <summary>Wiki: OPFT _Sublimate_.txt (buff Cyanocharged, sans page) — 10 s.</summary>
+    /// <summary>Wiki: OPFT _Sublimate_.txt (Cyanocharged buff, without a page) — 10 s.</summary>
     public class Cyanocharged : ModBuff
     {
         public const int Duration = 600;
@@ -257,7 +257,7 @@ namespace CalamityFandom.Content.Buffs
         public override void SetStaticDefaults() => Main.buffNoSave[Type] = true;
     }
 
-    /// <summary>Wiki: OPFT _Sublimate_.txt (debuff Cyanocharge Cooldown, sans page) — 1 min sans Cyanocharge.</summary>
+    /// <summary>Wiki: OPFT _Sublimate_.txt (Cyanocharge Cooldown debuff, without a page) — 1 min without Cyanocharge.</summary>
     public class CyanochargeCooldown : ModBuff
     {
         public const int Duration = 3600;
@@ -273,11 +273,11 @@ namespace CalamityFandom.Content.Buffs
     public class WeaponPlayer1211 : ModPlayer
     {
         public bool MaliciousRing;
-        /// <summary>Direction de tir de l'OPFT chargé : suit le curseur lentement (« plus dur à orienter »).</summary>
+        /// <summary>Charged OPFT firing direction: slowly follows the cursor ("harder to aim").</summary>
         public float SublimateAim;
         private bool wasCharged;
 
-        /// <summary>[choix] Vitesse de rotation de la visée chargée (rad/image).</summary>
+        /// <summary>[choix] Rotation speed of the charged aim (rad/frame).</summary>
         public const float ChargedTurnRate = 0.035f;
 
         public override void ResetEffects() => MaliciousRing = false;
@@ -327,7 +327,7 @@ namespace CalamityFandom.Content.Buffs
 
 namespace CalamityFandom.Content.Projectiles.Weapons1211
 {
-    /// <summary>Croix de tungstène de l'AAMG : traverse les blocs ; ×2,5 sur une cible qui ne touche aucun bloc solide.</summary>
+    /// <summary>AAMG tungsten cross: goes through blocks; ×2.5 on a target that touches no solid block.</summary>
     public class TungstenCross : ModProjectile
     {
         public override void SetDefaults()
@@ -347,7 +347,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1211
             Lighting.AddLight(Projectile.Center, 0.4f, 0.4f, 0.45f);
         }
 
-        /// <summary>« Touching a solid block » : un bloc solide dans la hitbox élargie de 2 px.</summary>
+        /// <summary>"Touching a solid block": a solid block in the hitbox widened by 2 px.</summary>
         public static bool TouchesSolid(Entity e) =>
             Collision.SolidCollision(e.position - new Vector2(2f), e.width + 4, e.height + 4);
 
@@ -362,7 +362,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1211
     }
 
     /// <summary>
-    /// Rayon de l'OPFT : traverse 8 blocs et 8 ennemis (ai[0] = 0), ou tout (ai[0] = 1, Cyanocharged). Eradication 5 s.
+    /// OPFT beam: goes through 8 blocks and 8 enemies (ai[0] = 0), or everything (ai[0] = 1, Cyanocharged). Eradication 5 s.
     /// </summary>
     public class SublimateBeam : ModProjectile
     {
@@ -413,7 +413,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1211
         {
             Texture2D tex = Charged ? ModContent.Request<Texture2D>(Texture.Replace("SublimateBeam", "CyanochargedBeam"), AssetRequestMode.ImmediateLoad).Value
                 : TextureAssets.Projectile[Type].Value;
-            // L'image : éclat à gauche, pointe à droite ; la pointe est au centre du projectile
+            // The image: flash on the left, tip on the right; the tip is at the projectile's centre
             var origin = new Vector2(tex.Width - 8, tex.Height / 2f);
             Main.EntitySpriteDraw(tex, Projectile.Center - Main.screenPosition, null, Color.White * 0.9f, Projectile.rotation,
                 origin, 1f, SpriteEffects.None, 0);
@@ -421,7 +421,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1211
         }
     }
 
-    /// <summary>Anneau autour du joueur qui tient le HPST : contact (dégâts de l'arme), Malicious Ring aux joueurs dedans.</summary>
+    /// <summary>Ring around the player holding the HPST: contact (weapon damage), Malicious Ring to the players inside.</summary>
     public class MalignPlayerRing : ModProjectile
     {
         public const float Radius = 41f;
@@ -452,7 +452,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1211
             Projectile.timeLeft = 2;
             Projectile.Center = owner.MountedCenter;
             Projectile.damage = owner.GetWeaponDamage(owner.HeldItem);
-            // Chaque client se donne le buff s'il est dans un anneau
+            // Each client gives itself the buff if it is inside a ring
             Player me = Main.LocalPlayer;
             if (Main.netMode != NetmodeID.Server && me.active && !me.dead && Vector2.Distance(me.Center, Projectile.Center) <= Radius)
                 me.AddBuff(ModContent.BuffType<MaliciousRing>(), 2);
@@ -474,7 +474,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1211
         public override Color? GetAlpha(Color lightColor) => Color.White * 0.85f;
     }
 
-    /// <summary>Anneau au curseur : suit la souris, tire un éclair chercheur toutes les 20 images ; ne blesse pas lui-même.</summary>
+    /// <summary>Cursor ring: follows the mouse, fires a homing bolt every 20 frames; does not hurt by itself.</summary>
     public class MalignCursorRing : ModProjectile
     {
         public const int FireEvery = 20;
@@ -534,7 +534,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1211
         public override Color? GetAlpha(Color lightColor) => Color.White * 0.85f;
     }
 
-    /// <summary>Éclair chercheur du HPST (ai[0] = cible) : Eradication 5 s.</summary>
+    /// <summary>HPST homing bolt (ai[0] = target): Eradication 5 s.</summary>
     public class MalignBolt : ModProjectile
     {
         public override void SetDefaults()

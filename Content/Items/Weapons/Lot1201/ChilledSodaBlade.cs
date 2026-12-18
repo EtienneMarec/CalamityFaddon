@@ -11,14 +11,14 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Weapons.Lot1201
 {
     /// <summary>
-    /// Wiki: Chilled Soda Blade.txt — épée trouvée dans le Forgotten Chest du Sunken Sea (Content/Tiles/ForgottenChest/).
-    /// Clic droit (« Open ») : Sparkling Rush, ruée vers le curseur qui s'arrête près d'un ennemi ou au bout d'une distance,
-    /// puis coup dans cette direction (150 % des dégâts). Revengeance : l'Adrénaline monte tant qu'on la tient ; la touche
-    /// d'Adrenaline Mode crée à la place une grande vague qui traverse tout, et donne After-School Sparring (arme plus grande,
-    /// plus forte, plus rapide, coup circulaire bleu) ; durée de la vague et du buff selon l'Adrénaline ; 30 s de recharge ;
-    /// être touché bloque la montée 3 s ; changer d'arme remet l'Adrénaline à 0.
-    /// [choix] Ruée de 400 px au plus à 22 px/image, arrêt à 80 px d'un ennemi ; Adrénaline pleine en 10 s ; buff de 8 s
-    /// (infobox) à pleine Adrénaline : taille × 1,5, dégâts +25 %, vitesse +25 % ; vague à 300 % des dégâts.
+    /// Wiki: Chilled Soda Blade.txt — sword found in the Sunken Sea's Forgotten Chest (Content/Tiles/ForgottenChest/).
+    /// Right click ("Open"): Sparkling Rush, a dash towards the cursor that stops near an enemy or after a distance,
+    /// then a swing in that direction (150% damage). Revengeance: Adrenaline rises while it is held; the
+    /// Adrenaline Mode key instead creates a large wave that pierces everything, and gives After-School Sparring (bigger,
+    /// stronger, faster weapon, blue circular swing); wave and buff duration depend on Adrenaline; 30 s cooldown;
+    /// being hit blocks the rise for 3 s; switching weapons resets Adrenaline to 0.
+    /// [choix] Dash of 400 px at most at 22 px/frame, stops 80 px from an enemy; Adrenaline full in 10 s; 8 s buff
+    /// (infobox) at full Adrenaline: size x1.5, damage +25%, speed +25%; wave at 300% damage.
     /// </summary>
     public class ChilledSodaBlade : ModItem
     {
@@ -71,7 +71,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1201
 
         public override void UseItemFrame(Player player)
         {
-            // Sous After-School Sparring : coup circulaire bleu
+            // Under After-School Sparring: blue circular swing
             if (player.HasBuff<AfterSchoolSparring>() && player.itemAnimation == player.itemAnimationMax - 1 && player.whoAmI == Main.myPlayer)
                 Projectile.NewProjectile(player.GetSource_ItemUse(Item), player.Center, Vector2.Zero, ModContent.ProjectileType<SodaCircleSlash>(),
                     player.GetWeaponDamage(Item), 3f, player.whoAmI);
@@ -131,7 +131,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1201
 
             if (!CalamityWorld.revenge)
                 return;
-            // Changer d'arme : l'Adrénaline retombe à 0
+            // Switching weapons: Adrenaline drops back to 0
             if (wasHolding && !Holding)
                 cal.adrenaline = 0f;
             wasHolding = Holding;
@@ -139,7 +139,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1201
                 return;
             if (HitPause <= 0 && Cooldown <= 0)
                 cal.adrenaline = Math.Min(cal.adrenalineMax, cal.adrenaline + cal.adrenalineMax / 600f);
-            // La touche d'Adrenaline Mode : vague et After-School Sparring à la place
+            // The Adrenaline Mode key: wave and After-School Sparring instead
             if (cal.adrenalineModeActive)
             {
                 float fill = Math.Clamp(cal.adrenaline / cal.adrenalineMax, 0.2f, 1f);
@@ -155,7 +155,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1201
         }
     }
 
-    /// <summary>Coup de la Sparkling Rush (150 %).</summary>
+    /// <summary>Sparkling Rush swing (150%).</summary>
     public class SodaRushSlash : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -201,7 +201,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1201
         }
     }
 
-    /// <summary>Grande vague : traverse tout ; dure selon l'Adrénaline (ai[0], 0,2 à 1).</summary>
+    /// <summary>Large wave: pierces everything; lasts according to Adrenaline (ai[0], 0.2 to 1).</summary>
     public class SodaWave : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -230,7 +230,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1201
         }
     }
 
-    /// <summary>After-School Sparring (Chilled Soda Blade) : arme plus grande, plus forte, plus rapide, coup circulaire.</summary>
+    /// <summary>After-School Sparring (Chilled Soda Blade): bigger, stronger, faster weapon, circular swing.</summary>
     public class AfterSchoolSparring : ModBuff
     {
         public override string Texture => "Terraria/Images/Buff_" + BuffID.Sharpened;

@@ -14,14 +14,14 @@ using Terraria.GameContent;
 using Terraria.ID;
 using Terraria.ModLoader;
 
-// Armes inventées par le wiki (19/11, suite) : sprites et valeurs des pages, recettes du wiki (WikiRecipes).
+// Weapons invented by the wiki (19/11, continued): sprites and values from the pages, recipes from the wiki (WikiRecipes).
 
 namespace CalamityFandom.Content.Items.Weapons.Summon
 {
     /// <summary>
-    /// Wiki: Catastrophe Claysiphonophore.txt — lance un des trois siphonophores d'énergie (rouge On Fire! 2 s, bleu
-    /// Frostburn 1,5 s, jaune Ichor 1 s) qui ne prennent pas de place de sbire mais disparaissent avec le temps.
-    /// [technique] Les éclairs de couleur de la Catastrophe Clay (mêmes projectiles que la Clayspore), en dégâts d'invocation.
+    /// Wiki: Catastrophe Claysiphonophore.txt — throws one of three energy siphonophores (red On Fire! 2 s, blue
+    /// Frostburn 1.5 s, yellow Ichor 1 s) that take no minion slot but vanish over time.
+    /// [technique] The Catastrophe Clay's coloured bolts (same projectiles as the Clayspore), as summon damage.
     /// </summary>
     public class CatastropheClaysiphonophore : ModItem
     {
@@ -60,8 +60,8 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
     }
 
     /// <summary>
-    /// Wiki: Virid Vangar.txt — un gar collé au dos du joueur qui taillade les ennemis à moins de 10 blocs devant lui
-    /// (Poisoned). [choix] Un coup toutes les 20 images, Poisoned 4 s.
+    /// Wiki: Virid Vangar.txt — a gar stuck to the player's back that slashes enemies within 10 blocks in front of it
+    /// (Poisoned). [choix] One hit every 20 frames, Poisoned 4 s.
     /// </summary>
     public class ViridVangar : ModItem
     {
@@ -92,7 +92,7 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
         public override bool Shoot(Player player, EntitySource_ItemUse_WithAmmo source, Vector2 position, Vector2 velocity, int type, int damage, float knockback)
         {
             player.AddBuff(Item.buffType, 2);
-            // Un seul gar (page : « a singular gar »)
+            // A single gar (page: "a singular gar")
             if (player.ownedProjectileCounts[type] > 0)
                 return false;
             int p = Projectile.NewProjectile(source, player.Center, Vector2.Zero, type, damage, knockback, player.whoAmI);
@@ -106,8 +106,8 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
 namespace CalamityFandom.Content.Items.Weapons.Rogue
 {
     /// <summary>
-    /// Wiki: Pastranion.txt — lance un bol d'Argentum d'où partent des filaments d'énergie qui fouettent les ennemis à moins
-    /// de 20 blocs ; frappe furtive : filaments bien plus longs et plus rapides.
+    /// Wiki: Pastranion.txt — throws an Argentum bowl from which energy filaments lash enemies within
+    /// 20 blocks; stealth strike: much longer and faster filaments.
     /// </summary>
     public class Pastranion : RogueWeapon
     {
@@ -141,9 +141,9 @@ namespace CalamityFandom.Content.Items.Weapons.Rogue
     }
 
     /// <summary>
-    /// Wiki: Vermillion Angel.txt — lance très rapide qui traverse les blocs et sème des projectiles qui cherchent les
-    /// ennemis ; au premier ennemi, une Vermillion Blast qui frappe tout autour plusieurs fois ; frappe furtive : un
-    /// hexagramme de projectiles en plus. 24 % de critique.
+    /// Wiki: Vermillion Angel.txt — very fast spear that goes through blocks and sows projectiles that home on
+    /// enemies; on the first enemy, a Vermillion Blast that hits all around several times; stealth strike: a
+    /// hexagram of extra projectiles. 24% crit.
     /// </summary>
     public class VermillionAngel : RogueWeapon
     {
@@ -180,9 +180,9 @@ namespace CalamityFandom.Content.Items.Weapons.Rogue
 namespace CalamityFandom.Content.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki: Breakthrough.txt — lance ; clic droit : souffle d'air glacé qui gèle les ennemis (Frozen) ; frapper un ennemi
-    /// gelé le libère, lui inflige de lourds dégâts (x3) et fait une petite explosion de glace.
-    /// [choix] « Frozen » = Glacial State porté ; dégâts x3.
+    /// Wiki: Breakthrough.txt — spear; right click: a breath of icy air that freezes enemies (Frozen); hitting a frozen
+    /// enemy frees it, deals it heavy damage (x3) and makes a small ice explosion.
+    /// [choix] "Frozen" = ported Glacial State; damage x3.
     /// </summary>
     public class Breakthrough : ModItem
     {
@@ -230,9 +230,9 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
     }
 
     /// <summary>
-    /// Wiki: Summit Breaker.txt — épée ; clic droit : la lancer, elle se plante dans ce qu'elle touche ; clic droit près
-    /// d'elle : l'arracher (gros dégâts si elle était plantée dans un ennemi), puis 20 s avant de pouvoir la relancer.
-    /// [choix] Arracher = x4 dégâts ; la traînée de plasma de l'animation n'est pas faite.
+    /// Wiki: Summit Breaker.txt — sword; right click: throw it, it sticks in what it hits; right click near
+    /// it: tear it out (big damage if it was stuck in an enemy), then 20 s before it can be thrown again.
+    /// [choix] Tearing out = x4 damage; the animation's plasma trail is not done.
     /// </summary>
     public class SummitBreaker : ModItem
     {
@@ -270,7 +270,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
                 Item.shoot = ProjectileID.None;
                 return player.ownedProjectileCounts[type] == 0;
             }
-            // Clic droit : arracher l'épée plantée si on est près d'elle, sinon la lancer (après les 20 s d'attente)
+            // Right click: tear out the stuck sword if near it, otherwise throw it (after the 20 s wait)
             foreach (var p in Main.ActiveProjectiles)
                 if (p.owner == player.whoAmI && p.type == type)
                 {
@@ -324,7 +324,7 @@ namespace CalamityFandom.Content.Buffs
 
 namespace CalamityFandom.Content.Projectiles.Weapons1119c
 {
-    /// <summary>Gar du Virid Vangar : collé au dos du joueur, taillade (Poisoned 4 s) un ennemi à moins de 10 blocs devant lui.</summary>
+    /// <summary>Virid Vangar gar: stuck to the player's back, slashes (Poisoned 4 s) an enemy within 10 blocks in front of it.</summary>
     public class VangarBlades : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Projectiles/Summon/VangarBlades";
@@ -370,7 +370,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119c
             Vector2 back = owner.Center + new Vector2(-owner.direction * 16f, -6f);
             if (target != null)
             {
-                // Taillade : file vers l'ennemi puis revient au dos
+                // Slash: flies towards the enemy then comes back to the back
                 Projectile.ai[0]++;
                 float t = Projectile.ai[0] % 20f / 20f;
                 Projectile.Center = Vector2.Lerp(back, target.Center, (float)Math.Sin(t * Math.PI));
@@ -398,7 +398,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119c
         }
     }
 
-    /// <summary>Bol du Pastranion : ralentit, fouette toutes les 20 images (8 en frappe furtive) un ennemi à moins de 20 blocs (40 en frappe furtive).</summary>
+    /// <summary>Pastranion bowl: slows down, lashes every 20 frames (8 as a stealth strike) an enemy within 20 blocks (40 as a stealth strike).</summary>
     public class PastranionBowl : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Items/Weapons/Rogue/Pastranion";
@@ -437,7 +437,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119c
         }
     }
 
-    /// <summary>Filament du Pastranion : relie le bol à l'ennemi pendant 8 images et le frappe.</summary>
+    /// <summary>Pastranion filament: links the bowl to the enemy for 8 frames and hits it.</summary>
     public class PastranionStrand : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -472,7 +472,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119c
         }
     }
 
-    /// <summary>Lance de la Vermillion Angel : traverse les blocs, sème des éclats chercheurs, Vermillion Blast au premier ennemi.</summary>
+    /// <summary>Vermillion Angel spear: goes through blocks, sows homing shards, Vermillion Blast on the first enemy.</summary>
     public class VermillionSpear : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Items/Weapons/Rogue/VermillionAngel";
@@ -504,14 +504,14 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119c
                 return;
             Projectile.NewProjectile(Projectile.GetSource_FromThis(), target.Center, Vector2.Zero, ModContent.ProjectileType<VermillionBlast>(), Projectile.damage / 4, 0f, Projectile.owner);
             if (Projectile.Calamity().stealthStrike)
-                // Hexagramme : 12 éclats en deux triangles... en étoile
+                // Hexagram: 12 shards in two triangles... as a star
                 for (int i = 0; i < 12; i++)
                     Projectile.NewProjectile(Projectile.GetSource_FromThis(), target.Center + (MathHelper.TwoPi * i / 12f).ToRotationVector2() * 160f,
                         Vector2.Zero, ModContent.ProjectileType<VermillionShard>(), Projectile.damage / 3, 0f, Projectile.owner);
         }
     }
 
-    /// <summary>Éclat vermillon : immobile un instant puis cherche les ennemis, traverse les blocs, un seul coup.</summary>
+    /// <summary>Vermillion shard: motionless for a moment then homes on enemies, goes through blocks, a single hit.</summary>
     public class VermillionShard : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.CrystalShard;
@@ -536,7 +536,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119c
         public override Color? GetAlpha(Color lightColor) => new Color(255, 60, 60, 220);
     }
 
-    /// <summary>Vermillion Blast : zone de 160 px qui frappe tous les 6 images pendant 30 images.</summary>
+    /// <summary>Vermillion Blast: 160 px area that hits every 6 frames for 30 frames.</summary>
     public class VermillionBlast : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -562,7 +562,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119c
         }
     }
 
-    /// <summary>Lance de Breakthrough tenue (comme une lance vanilla) ; frappe x3 un ennemi gelé, le dégèle et fait une explosion de glace.</summary>
+    /// <summary>Held Breakthrough spear (like a vanilla spear); hits a frozen enemy x3, thaws it and makes an ice explosion.</summary>
     public class BreakthroughSpear : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Projectiles/Melee/BreakthroughSpear";
@@ -599,7 +599,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119c
         }
     }
 
-    /// <summary>Souffle glacé de Breakthrough : Glacial State 2 s.</summary>
+    /// <summary>Breakthrough icy breath: Glacial State 2 s.</summary>
     public class FrigidGust : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -626,7 +626,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119c
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(ModContent.BuffType<Legacy.Buffs.StatDebuffs.GlacialState>(), 120);
     }
 
-    /// <summary>Petite explosion de glace (ennemi gelé brisé).</summary>
+    /// <summary>Small ice explosion (shattered frozen enemy).</summary>
     public class IceShatter : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -653,8 +653,8 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119c
     }
 
     /// <summary>
-    /// Summit Breaker lancée : se plante dans le premier ennemi ou bloc touché (ai[0] = 1 bloc, 2 + index ennemi) ;
-    /// <see cref="Rend"/> l'arrache (x4 dégâts si dans un ennemi) et lance 20 s d'attente.
+    /// Thrown Summit Breaker: sticks in the first enemy or block hit (ai[0] = 1 block, 2 + enemy index);
+    /// <see cref="Rend"/> tears it out (x4 damage if in an enemy) and starts the 20 s wait.
     /// </summary>
     public class SummitBreakerThrown : ModProjectile
     {

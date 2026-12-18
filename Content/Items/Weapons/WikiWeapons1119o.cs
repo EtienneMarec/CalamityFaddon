@@ -11,14 +11,14 @@ using Terraria.DataStructures;
 using Terraria.ID;
 using Terraria.ModLoader;
 
-// Lot S (19/11) : armes du wiki fabricables à la Cosmic Anvil (recettes du wiki), pages d'addon comprises (section 11).
-// « Moon Burnt » = Nightwither de Calamity (glossaire).
+// Batch S (19/11): wiki weapons craftable at the Cosmic Anvil (wiki recipes), addon pages included (section 11).
+// "Moon Burnt" = Calamity's Nightwither (glossary).
 
 namespace CalamityFandom.Content.Items.Weapons.Magic
 {
     /// <summary>
-    /// Wiki: First Crescent.txt — un petit croissant qui tire de petits fragments de lune dans tous les sens (50 %) ;
-    /// Moon Burnt 5 s. [choix] Croissant de 2 s, un fragment toutes les 8 images.
+    /// Wiki: First Crescent.txt — a small crescent that fires small moon fragments in all directions (50%);
+    /// Moon Burnt 5 s. [choix] 2 s crescent, one fragment every 8 frames.
     /// </summary>
     public class FirstCrescent : ModItem
     {
@@ -48,10 +48,10 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
     }
 
     /// <summary>
-    /// Wiki: Wrath of the Dragons.txt — une pulsation draconique au curseur lance régulièrement deux anneaux de 32 poussières
-    /// de feu chercheuses (Dragonfire 3 s) et parfois deux Flare Tornadoes chercheuses (200 %) qui laissent une Flarenado
-    /// (150 %, Dragonfire 4 s) au contact. Amélioration du Wrath of the Cosmos.
-    /// [choix] Tornades toutes les 3 salves (la page dit 7, mais la pulsation n'en fait que 4).
+    /// Wiki: Wrath of the Dragons.txt — a draconic pulse at the cursor regularly fires two rings of 32 homing fire
+    /// dusts (Dragonfire 3 s) and sometimes two homing Flare Tornadoes (200%) that leave a Flarenado
+    /// (150%, Dragonfire 4 s) on contact. Upgrade of the Wrath of the Cosmos.
+    /// [choix] Tornadoes every 3 volleys (the page says 7, but the pulse only makes 4).
     /// </summary>
     public class WrathoftheDragons : ModItem
     {
@@ -86,10 +86,10 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
 namespace CalamityFandom.Content.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki: Rivers of Frost.txt — fait toujours 1 dégât, sans critique ; chaque coup retire 1 % de la vie max de l'ennemi
-    /// (en ignorant défense et réduction) ; clic droit : coûte 6,5 % de la vie max et tout le mana, imprègne l'épée 1 minute :
-    /// les coups lancent une longue lame de givre (-0,5 % de vie) et les coups d'épée retirent 2 %. Providence : 0,5 % et
-    /// immunisée aux lames (notes).
+    /// Wiki: Rivers of Frost.txt — always deals 1 damage, without crit; each hit removes 1% of the enemy's max life
+    /// (ignoring defense and reduction); right click: costs 6.5% of max life and all mana, imbues the sword for 1 minute:
+    /// swings fire a long frost blade (-0.5% life) and sword hits remove 2%. Providence: 0.5% and
+    /// immune to the blades (notes).
     /// </summary>
     public class RiversofFrost : ModItem
     {
@@ -156,7 +156,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
                 Imbued--;
         }
 
-        /// <summary>Retire un pourcentage de la vie max, sans tenir compte de la défense (jamais le coup final : le coup d'1 dégât s'en charge).</summary>
+        /// <summary>Removes a percentage of max life, ignoring defense (never the final blow: the 1-damage hit handles it).</summary>
         public static void Drain(NPC target, float percent)
         {
             NPC real = target.realLife >= 0 ? Main.npc[target.realLife] : target;
@@ -168,9 +168,9 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
     }
 
     /// <summary>
-    /// Wiki: The Otherside.txt — chaque coup laisse une déchirure de la réalité (environ 10 s, 5 au plus) qui blesse ; deux
-    /// déchirures qui se touchent fusionnent, plus grandes et plus fortes : 25 % des dégâts pour une, +15 % par déchirure en
-    /// plus, jusqu'à 100 %. [choix] Déchirure de 60 px (+30 par fusion) au bout de la lame, un coup toutes les 15 images.
+    /// Wiki: The Otherside.txt — each hit leaves a tear in reality (about 10 s, 5 at most) that hurts; two
+    /// tears that touch merge, bigger and stronger: 25% damage for one, +15% per extra
+    /// tear, up to 100%. [choix] 60 px tear (+30 per merge) at the tip of the blade, one hit every 15 frames.
     /// </summary>
     public class TheOtherside : ModItem
     {
@@ -196,7 +196,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
         public override bool Shoot(Player player, EntitySource_ItemUse_WithAmmo source, Vector2 position, Vector2 velocity, int type, int damage, float knockback)
         {
             Vector2 at = player.Center + (Main.MouseWorld - player.Center).SafeNormalize(Vector2.UnitX * player.direction) * 70f;
-            // 5 au plus : la plus ancienne disparaît
+            // 5 at most: the oldest vanishes
             int count = 0, oldest = -1, oldestTime = int.MaxValue;
             foreach (Projectile p in Main.ActiveProjectiles)
                 if (p.owner == player.whoAmI && p.type == type)
@@ -219,10 +219,10 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
 namespace CalamityFandom.Content.Items.Weapons.Rogue
 {
     /// <summary>
-    /// Wiki: Ecological Collapse.txt — jusqu'à 10 mines lumineuses qui ralentissent jusqu'à l'arrêt, puis font une aura
-    /// électrique de 20 blocs qui ignore l'invincibilité des ennemis ; au bout de 20 s, elles éclatent en 8 à 10 éclats de
-    /// Lumenyl ; frappe furtive : une mine en plus du maximum, 20 à 30 éclats, mais seulement 8 s.
-    /// [choix] Aura : 10 % des dégâts toutes les 10 images ; éclats à 50 %.
+    /// Wiki: Ecological Collapse.txt — up to 10 glowing mines that slow down to a stop, then make a 20-block electric
+    /// aura that ignores enemy invincibility; after 20 s, they burst into 8 to 10 Lumenyl
+    /// shards; stealth strike: one mine beyond the maximum, 20 to 30 shards, but only 8 s.
+    /// [choix] Aura: 10% damage every 10 frames; shards at 50%.
     /// </summary>
     public class EcologicalCollapse : RogueWeapon
     {
@@ -264,7 +264,7 @@ namespace CalamityFandom.Content.Items.Weapons.Rogue
 
 namespace CalamityFandom.Content.Projectiles.Weapons1119o
 {
-    /// <summary>Petit croissant de la First Crescent : 2 s, un fragment de lune (50 %) toutes les 8 images dans un sens au hasard.</summary>
+    /// <summary>First Crescent small crescent: 2 s, a moon fragment (50%) every 8 frames in a random direction.</summary>
     public class LittleCrescent : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -293,7 +293,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119o
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(ModContent.BuffType<Nightwither>(), 300);
     }
 
-    /// <summary>Fragment de lune : Moon Burnt (Nightwither) 5 s.</summary>
+    /// <summary>Moon fragment: Moon Burnt (Nightwither) 5 s.</summary>
     public class MoonFragment : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -317,7 +317,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119o
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(ModContent.BuffType<Nightwither>(), 300);
     }
 
-    /// <summary>Lame de givre de la Rivers of Frost imprégnée : longue portée, retire 0,5 % de la vie max (pas Providence).</summary>
+    /// <summary>Imbued Rivers of Frost frost blade: long range, removes 0.5% of max life (not Providence).</summary>
     public class RiversFrostBlade : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -352,8 +352,8 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119o
     }
 
     /// <summary>
-    /// Déchirure de The Otherside : ~10 s ; ai[0] = nombre de déchirures fusionnées ; dégâts 25 % + 15 % par fusion (100 % au
-    /// plus) ; fusionne avec une autre déchirure du joueur qu'elle touche.
+    /// The Otherside tear: ~10 s; ai[0] = number of merged tears; damage 25% + 15% per merge (100% at
+    /// most); merges with another tear of the player that it touches.
     /// </summary>
     public class RealityTear : ModProjectile
     {
@@ -407,8 +407,8 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119o
     }
 
     /// <summary>
-    /// Mine lumineuse : ralentit jusqu'à l'arrêt, puis aura électrique de 20 blocs (10 % toutes les 10 images, immunité
-    /// locale : ignore l'invincibilité des ennemis) ; au bout de 20 s (8 en furtif), éclate en 8-10 éclats (20-30 en furtif).
+    /// Glowing mine: slows down to a stop, then 20-block electric aura (10% every 10 frames, local
+    /// immunity: ignores enemy invincibility); after 20 s (8 when stealthy), bursts into 8-10 shards (20-30 when stealthy).
     /// </summary>
     public class LumenousMine : ModProjectile
     {
@@ -459,7 +459,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119o
         }
     }
 
-    /// <summary>Aura électrique d'une mine : 20 blocs, un coup, immunité locale.</summary>
+    /// <summary>Mine electric aura: 20 blocks, one hit, local immunity.</summary>
     public class LumenousAura : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -482,7 +482,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119o
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(BuffID.Electrified, 60);
     }
 
-    /// <summary>Éclat de Lumenyl.</summary>
+    /// <summary>Lumenyl shard.</summary>
     public class LumenylShard : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.CrystalShard;

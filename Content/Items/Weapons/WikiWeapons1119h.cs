@@ -13,12 +13,12 @@ using Terraria.GameContent;
 using Terraria.ID;
 using Terraria.ModLoader;
 
-// Lot K (19/11) : armes du wiki qui sont des ingrédients de recettes déjà faites (pages d'addon comprises, décisions
-// section 11). Sprites et valeurs des pages, recettes du wiki (WikiRecipes), butin par WikiLoot.
+// Batch K (19/11): wiki weapons that are ingredients of recipes already done (addon pages included, decisions
+// section 11). Sprites and values from the pages, recipes from the wiki (WikiRecipes), loot through WikiLoot.
 
 namespace CalamityFandom.Content.Items.Weapons.Ranged
 {
-    /// <summary>Wiki: Arngren.txt — cadence très élevée, dispersion de 45° au hasard ; 80 % de ne pas consommer. Amélioration du Clock Gatlignum.</summary>
+    /// <summary>Wiki: Arngren.txt — very high fire rate, random 45° spread; 80% chance not to consume. Upgrade of the Clock Gatlignum.</summary>
     public class Arngren : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;
@@ -51,8 +51,8 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
     }
 
     /// <summary>
-    /// Wiki: Flounder Mortar.txt — les Musket Balls deviennent un jet d'acide rapide qui traverse un ennemi et disparaît au
-    /// second (Sulphuric Poisoning 12 s). Butin des Flounders.
+    /// Wiki: Flounder Mortar.txt — Musket Balls become a fast acid stream that goes through one enemy and vanishes on the
+    /// second (Sulphuric Poisoning 12 s). Loot of the Flounders.
     /// </summary>
     public class FlounderMortar : ModItem
     {
@@ -85,9 +85,9 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
     }
 
     /// <summary>
-    /// Wiki: Megaskeet.txt — tir rapide ; un tir sur deux devient un jet de lumière solaire qui traverse tout et ne consomme
-    /// rien ; tous les 17 tirs, un Sunskater chercheur (prédictif) qui éclate en 2-3 éclats de braise (Holy Flames 3 à 6 s) ;
-    /// 50 % de ne pas consommer. Amélioration du SDOMG.
+    /// Wiki: Megaskeet.txt — fast fire; every other shot becomes a stream of sunlight that goes through everything and consumes
+    /// nothing; every 17 shots, a homing (predictive) Sunskater that bursts into 2-3 ember shards (Holy Flames 3 to 6 s);
+    /// 50% chance not to consume. Upgrade of the SDOMG.
     /// </summary>
     public class Megaskeet : ModItem
     {
@@ -132,8 +132,8 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
     }
 
     /// <summary>
-    /// Wiki: Confection.txt — lentement, des morceaux de gâteau qui éclatent en globes de glaçage soumis à la gravité ; les
-    /// globes percent à l'infini, durent 10 s, 40 au plus à la fois.
+    /// Wiki: Confection.txt — slowly, pieces of cake that burst into icing globes affected by gravity; the
+    /// globes pierce infinitely, last 10 s, 40 at most at once.
     /// </summary>
     public class Confection : ModItem
     {
@@ -165,7 +165,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
 
 namespace CalamityFandom.Content.Items.Weapons.Magic
 {
-    /// <summary>Wiki: Dual Cane.txt — un orbe noir et un orbe blanc qui avancent en hélice (assez large).</summary>
+    /// <summary>Wiki: Dual Cane.txt — a black orb and a white orb that move forward in a (fairly wide) helix.</summary>
     public class DualCane : ModItem
     {
         public override void SetStaticDefaults()
@@ -204,8 +204,8 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
 namespace CalamityFandom.Content.Items.Weapons.Rogue
 {
     /// <summary>
-    /// Wiki: Ichor Dagger.txt — dague non consommable qui rebondit : traverse 2 ennemis ou rebondit 2 fois, disparaît au
-    /// troisième impact ; très soumise à la gravité ; Ichor 2 s ; frappe furtive : arrosée de jets d'ichor. Butin des Ichor Stickers.
+    /// Wiki: Ichor Dagger.txt — non-consumable bouncing dagger: goes through 2 enemies or bounces 2 times, vanishes on the
+    /// third impact; strongly affected by gravity; Ichor 2 s; stealth strike: sprays ichor jets. Loot of the Ichor Stickers.
     /// </summary>
     public class IchorDagger : RogueWeapon
     {
@@ -242,9 +242,9 @@ namespace CalamityFandom.Content.Items.Weapons.Rogue
 namespace CalamityFandom.Content.Items.Tools
 {
     /// <summary>
-    /// Wiki: Heaven Piercer.txt — foreuse-hache (280 dégâts, pioche 275 %, hache 180 %) qui casse presque tous les blocs
-    /// touchés ; clic droit : laser en hélice qui casse aussitôt les blocs qu'il traverse.
-    /// [choix] Le laser casse ce que la pioche peut casser (pas les coffres), 40 blocs de portée.
+    /// Wiki: Heaven Piercer.txt — drill-axe (280 damage, 275% pickaxe, 180% axe) that breaks almost every block
+    /// hit; right click: helix laser that instantly breaks the blocks it goes through.
+    /// [choix] The laser breaks what the pickaxe can break (not chests), 40-block range.
     /// </summary>
     public class HeavenPiercer : ModItem
     {
@@ -294,7 +294,7 @@ namespace CalamityFandom.Content.Items.Tools
 
 namespace CalamityFandom.Content.Projectiles.Weapons1119h
 {
-    /// <summary>Jet d'acide du Flounder Mortar : rapide, traverse un ennemi (Sulphuric Poisoning 12 s).</summary>
+    /// <summary>Flounder Mortar acid stream: fast, goes through one enemy (Sulphuric Poisoning 12 s).</summary>
     public class AcidStream : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -321,7 +321,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119h
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(ModContent.BuffType<SulphuricPoisoning>(), 720);
     }
 
-    /// <summary>Jet de lumière solaire du Megaskeet : traverse tout.</summary>
+    /// <summary>Megaskeet sunlight stream: goes through everything.</summary>
     public class HardSunlight : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -347,7 +347,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119h
         }
     }
 
-    /// <summary>Sunskater du Megaskeet : vise la position future de l'ennemi, éclate en 2-3 éclats de braise (Holy Flames 3 à 6 s).</summary>
+    /// <summary>Megaskeet Sunskater: aims at the enemy's future position, bursts into 2-3 ember shards (Holy Flames 3 to 6 s).</summary>
     public class SunskaterProj : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Projectiles/Ranged/SunskaterProj";
@@ -385,7 +385,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119h
         }
     }
 
-    /// <summary>Éclat de braise : Holy Flames 3 à 6 s.</summary>
+    /// <summary>Ember shard: Holy Flames 3 to 6 s.</summary>
     public class CinderShard : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.CrystalShard;
@@ -410,7 +410,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119h
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(ModContent.BuffType<HolyFlames>(), Main.rand.Next(180, 361));
     }
 
-    /// <summary>Morceau de gâteau de la Confection : éclate en 5 globes de glaçage au contact.</summary>
+    /// <summary>Confection piece of cake: bursts into 5 icing globes on contact.</summary>
     public class CakeArrow : ModProjectile
     {
         public override string Texture => "Terraria/Images/Item_" + ItemID.SliceOfCake;
@@ -441,7 +441,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119h
         }
     }
 
-    /// <summary>Globe de glaçage : gravité, perce à l'infini, 10 s ; 40 au plus par joueur (le plus ancien disparaît).</summary>
+    /// <summary>Icing globe: gravity, pierces infinitely, 10 s; 40 at most per player (the oldest vanishes).</summary>
     public class FrostingGlob : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.SlimeGun;
@@ -459,7 +459,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119h
 
         public override void OnSpawn(IEntitySource source)
         {
-            // 40 au plus : le plus ancien disparaît
+            // 40 at most: the oldest vanishes
             int count = 0, oldest = -1, oldestTime = int.MaxValue;
             foreach (Projectile p in Main.ActiveProjectiles)
                 if (p.type == Type && p.owner == Projectile.owner)
@@ -488,7 +488,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119h
         }
     }
 
-    /// <summary>Orbe de la Dual Cane : ai[0] = 0 noir, 1 blanc ; les deux s'enroulent en hélice autour de la ligne de tir.</summary>
+    /// <summary>Dual Cane orb: ai[0] = 0 black, 1 white; both wind in a helix around the line of fire.</summary>
     public class HelixOrb : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.ShadowBeamFriendly;
@@ -527,7 +527,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119h
         public override bool PreDraw(ref Color lightColor) => false;
     }
 
-    /// <summary>Dague d'ichor : gravité forte, traverse 2 ennemis ou rebondit 2 fois, Ichor 2 s ; furtive : jets d'ichor autour d'elle.</summary>
+    /// <summary>Ichor dagger: strong gravity, goes through 2 enemies or bounces 2 times, Ichor 2 s; stealthy: ichor jets around it.</summary>
     public class IchorDaggerProj : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Items/Weapons/Rogue/IchorDagger";
@@ -567,7 +567,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119h
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(BuffID.Ichor, 120);
     }
 
-    /// <summary>Foreuse tenue du Heaven Piercer.</summary>
+    /// <summary>Held Heaven Piercer drill.</summary>
     public class HeavenPiercerDrill : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Items/Tools/HeavenPiercer";
@@ -587,7 +587,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119h
         }
     }
 
-    /// <summary>Laser en hélice du Heaven Piercer : casse les blocs qu'il traverse (ceux que la pioche 275 % peut casser).</summary>
+    /// <summary>Heaven Piercer helix laser: breaks the blocks it goes through (those the 275% pickaxe can break).</summary>
     public class HelixLaser : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";

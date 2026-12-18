@@ -13,11 +13,11 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki: Elemental Claymore.txt — tire un Eon Beam d'une couleur au hasard (rose, vert, bleu, orange) qui traverse 2
-    /// ennemis et ignore les blocs, avec une invulnérabilité de 6, 5, 4 ou 3 ticks selon la couleur, et une colonne de 4
-    /// orbes élémentaires lancées sans grande précision vers le curseur (traversent les blocs, tête chercheuse, 50 % des
-    /// dégâts). La lame, les rayons et les orbes infligent Elemental Mix 2 s. [choix] Les orbes sont les Eon Bolts de
-    /// Calamity (même effet : traînée colorée, tête chercheuse, ignorent les blocs).
+    /// Wiki: Elemental Claymore.txt — fires an Eon Beam of a random color (pink, green, blue, orange) that pierces 2
+    /// enemies and ignores blocks, with an invulnerability of 6, 5, 4 or 3 ticks depending on the color, and a column of 4
+    /// elemental orbs thrown loosely towards the cursor (go through blocks, homing, 50% of the
+    /// damage). The blade, beams and orbs inflict Elemental Mix 2 s. [choix] The orbs are Calamity's Eon Bolts
+    /// (same effect: colored trail, homing, ignore blocks).
     /// </summary>
     public class ElementalClaymore : ModItem
     {
@@ -45,7 +45,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
         public override bool Shoot(Player player, EntitySource_ItemUse_WithAmmo source, Vector2 position, Vector2 velocity, int type, int damage, float knockback)
         {
             Projectile.NewProjectile(source, position, velocity, type, damage, knockback, player.whoAmI, Main.rand.Next(4));
-            // Colonne de 4 orbes vers le curseur, peu précises
+            // Column of 4 orbs towards the cursor, inaccurate
             Vector2 side = Vector2.Normalize(velocity).RotatedBy(MathHelper.PiOver2) * 18f;
             for (int i = 0; i < 4; i++)
             {
@@ -72,8 +72,8 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
 namespace CalamityFandom.Content.Projectiles.Melee
 {
     /// <summary>
-    /// Eon Beam de l'Elemental Claymore (ai[0] = couleur : 0 rose, 1 vert, 2 bleu, 3 orange) : rayon d'épée teinté, traverse
-    /// 2 ennemis, ignore les blocs, invulnérabilité locale de 6 / 5 / 4 / 3 ticks ; Elemental Mix 2 s.
+    /// Elemental Claymore Eon Beam (ai[0] = color: 0 pink, 1 green, 2 blue, 3 orange): tinted sword beam, pierces
+    /// 2 enemies, ignores blocks, local invulnerability of 6 / 5 / 4 / 3 ticks; Elemental Mix 2 s.
     /// </summary>
     public class EonBeam : ModProjectile
     {

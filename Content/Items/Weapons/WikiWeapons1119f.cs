@@ -13,16 +13,16 @@ using Terraria.GameContent;
 using Terraria.ID;
 using Terraria.ModLoader;
 
-// Lot I (19/11) : pages d'addon (Community Remix selon le Fandom), traitées comme les autres pages (décisions, section 11).
-// Ce sont des ingrédients de recettes du wiki déjà faites (Interfacer Staff, Exif Fist, Twenty-Twloon, Elemental Bow,
-// Pastranion). Code écrit pour ce mod d'après les pages (rien de CalRemix).
+// Batch I (19/11): addon pages (Community Remix according to the Fandom), handled like the other pages (decisions, section 11).
+// They are ingredients of wiki recipes already done (Interfacer Staff, Exif Fist, Twenty-Twloon, Elemental Bow,
+// Pastranion). Code written for this mod from the pages (nothing from CalRemix).
 
 namespace CalamityFandom.Content.Items.Weapons.Rogue
 {
     /// <summary>
-    /// Wiki: Bucket of Coal.txt — seau soumis à la gravité qui tourne et lance un morceau de charbon toutes les 20 images
-    /// (10 % des dégâts) ; petite explosion noire au contact d'un ennemi ; frappe furtive : les morceaux grossissent (x1,05)
-    /// et gagnent 1 dégât par bloc parcouru.
+    /// Wiki: Bucket of Coal.txt — bucket affected by gravity that spins and throws a lump of coal every 20 frames
+    /// (10% damage); small black explosion on contact with an enemy; stealth strike: the lumps grow (x1.05)
+    /// and gain 1 damage per block travelled.
     /// </summary>
     public class BucketofCoal : RogueWeapon
     {
@@ -56,9 +56,9 @@ namespace CalamityFandom.Content.Items.Weapons.Rogue
     }
 
     /// <summary>
-    /// Wiki: Fracturing Fist.txt — poing rapide (traînée de particules, un peu de gravité) qui explose au contact d'un ennemi
-    /// ou d'un bloc en deux moitiés chercheuses (40 %) ; l'explosion ignore l'invincibilité des ennemis ; frappe furtive : le
-    /// poing rebondit 4 fois entre les ennemis en lâchant des éclats de cristal (10 %) avant d'exploser.
+    /// Wiki: Fracturing Fist.txt — fast fist (particle trail, a bit of gravity) that explodes on contact with an enemy
+    /// or a block into two homing halves (40%); the explosion ignores enemy invincibility; stealth strike: the
+    /// fist bounces 4 times between enemies dropping crystal shards (10%) before exploding.
     /// </summary>
     public class FracturingFist : RogueWeapon
     {
@@ -92,9 +92,9 @@ namespace CalamityFandom.Content.Items.Weapons.Rogue
     }
 
     /// <summary>
-    /// Wiki: Contaminated Dish.txt — vieille boîte de Petri qui explose sur un ennemi ou un bloc : éclats de verre sans
-    /// dégâts et nuages de nanorobots (65 %, invincibilité de 5 images au lieu de 10, Plague 5 s) ; frappe furtive : lancée
-    /// plus fort, les éclats de verre se plantent (Bleeding 5 s). Butin du Plaguebringer Goliath.
+    /// Wiki: Contaminated Dish.txt — old Petri dish that explodes on an enemy or a block: harmless glass shards
+    /// and nanobot clouds (65%, invincibility of 5 frames instead of 10, Plague 5 s); stealth strike: thrown
+    /// harder, the glass shards stick (Bleeding 5 s). Loot of the Plaguebringer Goliath.
     /// </summary>
     public class ContaminatedDish : RogueWeapon
     {
@@ -132,8 +132,8 @@ namespace CalamityFandom.Content.Items.Weapons.Rogue
 namespace CalamityFandom.Content.Items.Weapons.Ranged
 {
     /// <summary>
-    /// Wiki: Flaming Ice Bow.txt — toutes les flèches infligent Frostburn 3 s ; le joueur perd 1 PV par image tant qu'il le
-    /// tient (ses mains touchent le feu), sans protection possible.
+    /// Wiki: Flaming Ice Bow.txt — all arrows inflict Frostburn 3 s; the player loses 1 HP per frame while
+    /// holding it (their hands touch the fire), with no possible protection.
     /// </summary>
     public class FlamingIceBow : ModItem
     {
@@ -178,7 +178,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
         }
     }
 
-    /// <summary>Flèches du Flaming Ice Bow : Frostburn 3 s.</summary>
+    /// <summary>Flaming Ice Bow arrows: Frostburn 3 s.</summary>
     public class WikiArrowDebuff : GlobalProjectile
     {
         public override bool InstancePerEntity => true;
@@ -192,8 +192,8 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
     }
 
     /// <summary>
-    /// Wiki: Baow.txt — deux flèches : l'une part de l'arc, l'autre du côté opposé du curseur, et elles se rejoignent au
-    /// curseur (yin et yang). [choix] La seconde part du point symétrique du joueur par rapport au curseur.
+    /// Wiki: Baow.txt — two arrows: one leaves from the bow, the other from the side opposite the cursor, and they meet at the
+    /// cursor (yin and yang). [choix] The second leaves from the point symmetrical to the player relative to the cursor.
     /// </summary>
     public class Baow : ModItem
     {
@@ -232,8 +232,8 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
 namespace CalamityFandom.Content.Items.Ammo
 {
     /// <summary>
-    /// Wiki: 22 Hornet Round.txt — balle qui, à chaque ennemi touché, repart vers l'ennemi le plus proche, jusqu'au 22e
-    /// (21 ricochets) ; sinon continue tout droit.
+    /// Wiki: 22 Hornet Round.txt — bullet that, on each enemy hit, heads to the nearest enemy, up to the 22nd
+    /// (21 ricochets); otherwise keeps going straight.
     /// </summary>
     public class TwentyTwoHornetRound : ModItem
     {
@@ -259,7 +259,7 @@ namespace CalamityFandom.Content.Items.Ammo
 
 namespace CalamityFandom.Content.Projectiles.Weapons1119f
 {
-    /// <summary>Seau du Bucket of Coal : gravité, tourne, lance un charbon toutes les 20 images ; explosion noire au contact d'un ennemi.</summary>
+    /// <summary>Bucket of Coal bucket: gravity, spins, throws a coal lump every 20 frames; black explosion on contact with an enemy.</summary>
     public class CoalBucket : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Items/Weapons/Rogue/BucketofCoal";
@@ -300,7 +300,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119f
         }
     }
 
-    /// <summary>Morceau de charbon : gravité ; frappe furtive : grossit x1,05 et gagne 1 dégât par bloc parcouru.</summary>
+    /// <summary>Lump of coal: gravity; stealth strike: grows x1.05 and gains 1 damage per block travelled.</summary>
     public class CoalChunk : ModProjectile
     {
         public override string Texture => "Terraria/Images/Item_" + ItemID.Coal;
@@ -340,7 +340,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119f
         }
     }
 
-    /// <summary>Petite explosion noire du seau (60 px).</summary>
+    /// <summary>Small black explosion of the bucket (60 px).</summary>
     public class CoalBlast : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -367,8 +367,8 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119f
     }
 
     /// <summary>
-    /// Poing du Fracturing Fist : un peu de gravité, traînée de particules qui restent ; explose en deux moitiés chercheuses.
-    /// Furtif : rebondit vers l'ennemi le plus proche 4 fois (éclats de cristal à chaque rebond) avant d'exploser.
+    /// Fracturing Fist fist: a bit of gravity, trail of lingering particles; explodes into two homing halves.
+    /// Stealthy: bounces towards the nearest enemy 4 times (crystal shards on each bounce) before exploding.
     /// </summary>
     public class FracturingFistProj : ModProjectile
     {
@@ -408,7 +408,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119f
         {
             if (!Projectile.Calamity().stealthStrike || Projectile.penetrate <= 1 || Projectile.owner != Main.myPlayer)
                 return;
-            // Rebond vers un autre ennemi, éclats de cristal
+            // Bounce towards another enemy, crystal shards
             for (int i = 0; i < 3; i++)
                 Projectile.NewProjectile(Projectile.GetSource_FromThis(), Projectile.Center, Main.rand.NextVector2Circular(5f, 5f), ProjectileID.CrystalShard,
                     Math.Max(1, Projectile.damage / 10), 0f, Projectile.owner);
@@ -443,8 +443,8 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119f
     }
 
     /// <summary>
-    /// Explosion du Fracturing Fist (80 px). Elle ignore l'invincibilité des ennemis : son immunité est locale (elle frappe
-    /// même un ennemi que le poing vient de toucher).
+    /// Fracturing Fist explosion (80 px). It ignores enemy invincibility: its immunity is local (it hits
+    /// even an enemy the fist has just touched).
     /// </summary>
     public class FistBlast : CoalBlast
     {
@@ -459,7 +459,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119f
         }
     }
 
-    /// <summary>Moitié du Fracturing Fist : cherche vite les ennemis (40 %).</summary>
+    /// <summary>Fracturing Fist half: homes quickly on enemies (40%).</summary>
     public class FistHalf : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Items/Weapons/Rogue/FracturingFist";
@@ -482,7 +482,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119f
         }
     }
 
-    /// <summary>Boîte de Petri : explose sur un ennemi ou un bloc ; 3 nuages de nanorobots, éclats de verre (Bleeding en furtif).</summary>
+    /// <summary>Petri dish: explodes on an enemy or a block; 3 nanobot clouds, glass shards (Bleeding when stealthy).</summary>
     public class PetriDish : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Projectiles/Rogue/PetriDish";
@@ -517,7 +517,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119f
         }
     }
 
-    /// <summary>Nuage de nanorobots : 1 s, invincibilité de 5 images, Plague 5 s.</summary>
+    /// <summary>Nanobot cloud: 1 s, invincibility of 5 frames, Plague 5 s.</summary>
     public class NanobotCloud : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -545,7 +545,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119f
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(ModContent.BuffType<Plague>(), 300);
     }
 
-    /// <summary>Éclat de verre de la boîte de Petri : sans dégâts, sauf en frappe furtive (ai[0] = 1 : Bleeding 5 s).</summary>
+    /// <summary>Petri dish glass shard: harmless, except as a stealth strike (ai[0] = 1: Bleeding 5 s).</summary>
     public class GlassShard : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Projectiles/Rogue/GlassShards";
@@ -571,7 +571,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119f
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(BuffID.Bleeding, 300);
     }
 
-    /// <summary>Balle .22 Hornet : à chaque ennemi touché, repart vers l'ennemi le plus proche (22 au plus).</summary>
+    /// <summary>.22 Hornet bullet: on each enemy hit, heads to the nearest enemy (22 at most).</summary>
     public class HornetRoundBullet : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Projectiles/Ranged/HornetRoundBullet";

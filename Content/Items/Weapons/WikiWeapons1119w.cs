@@ -14,13 +14,13 @@ using Terraria.GameContent;
 using Terraria.ID;
 using Terraria.ModLoader;
 
-// Lot AA (19/11) : armes du wiki déjà obtenables (recette du wiki ou butin d'un ennemi du jeu).
+// Batch AA (19/11): wiki weapons already obtainable (wiki recipe or loot of an in-game enemy).
 
 namespace CalamityFandom.Content.Items.Weapons.Ranged
 {
     /// <summary>
-    /// Wiki: Phototerminator.txt — lance-flammes (gel, 95 % de ne pas en utiliser) : rayon qui traverse 5 blocs (Nightclear
-    /// 5 s) ; clic droit : étincelles chercheuses tirées en tous sens (90°, 10 %) ; cadence fixe.
+    /// Wiki: Phototerminator.txt — flamethrower (gel, 95% chance not to use it): beam that goes through 5 blocks (Nightclear
+    /// 5 s); right click: homing sparks fired in all directions (90°, 10%); fixed fire rate.
     /// </summary>
     public class Phototerminator : ModItem
     {
@@ -63,8 +63,8 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
     }
 
     /// <summary>
-    /// Wiki: Sandstorm (weapon).txt — utilise des blocs de sable (50 % de ne pas en consommer) ; tirs de sable qui éclatent et
-    /// ralentissent ; ne pose pas de sable. Amélioration du Sandgun. [choix] Explosion de 50 px à 50 %, Slow 2 s.
+    /// Wiki: Sandstorm (weapon).txt — uses sand blocks (50% chance not to consume them); sand shots that burst and
+    /// slow down; does not place sand. Upgrade of the Sandgun. [choix] 50 px explosion at 50%, Slow 2 s.
     /// </summary>
     public class Sandstorm : ModItem
     {
@@ -99,9 +99,9 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
 namespace CalamityFandom.Content.Items.Weapons.Summon
 {
     /// <summary>
-    /// Wiki: Morpho Doomblade.txt — épée d'invocation qui lance des entailles en croissant ; clic droit (100 mana) : un Arbiter
-    /// of Judgement (aucune place) qui frappe et tire des croissants puis revient ; tout inflige Whispering Death et Valfrey
-    /// Burn 2 s (200 PV/s, -5 % de réduction des dégâts). Amélioration du Wooden Butterfly Staff. [choix] Un arbitre à la fois, 20 s.
+    /// Wiki: Morpho Doomblade.txt — summoning sword that throws crescent slashes; right click (100 mana): an Arbiter
+    /// of Judgement (no slot) that strikes and fires crescents then returns; everything inflicts Whispering Death and Valfrey
+    /// Burn 2 s (200 HP/s, -5% damage reduction). Upgrade of the Wooden Butterfly Staff. [choix] One arbiter at a time, 20 s.
     /// </summary>
     public class MorphoDoomblade : ModItem
     {
@@ -151,11 +151,11 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
     }
 
     /// <summary>
-    /// Wiki: Prism Destroyer.txt — une épée prismatique (sbire) reste à distance et tire des étoiles chercheuses en dépensant
-    /// du mana (rien sans mana) ; clic droit : l'épée revient en main et part en lancer (mêlée/voleur) ; frappe furtive au lancer :
-    /// 20 flèches du joueur foncent vers l'ennemi touché (200 %) ; Daybroken 5 s au contact, 2,5 s pour les tirs.
-    /// [choix] 1 place ; 3 étoiles toutes les 40 images pour 4 mana ; lancer : épée qui revient ; flèches = Wooden Arrows (pas
-    /// prises dans l'inventaire).
+    /// Wiki: Prism Destroyer.txt — a prismatic sword (minion) stays at a distance and fires homing stars by spending
+    /// mana (nothing without mana); right click: the sword returns to hand and is thrown (melee/rogue); stealth strike on throw:
+    /// 20 of the player's arrows rush at the enemy hit (200%); Daybroken 5 s on contact, 2.5 s for the shots.
+    /// [choix] 1 slot; 3 stars every 40 frames for 4 mana; throw: returning sword; arrows = Wooden Arrows (not
+    /// taken from the inventory).
     /// </summary>
     public class PrismDestroyer : ModItem
     {
@@ -212,7 +212,7 @@ namespace CalamityFandom.Content.Buffs
         protected override int MinionType => ModContent.ProjectileType<PrismSword>();
     }
 
-    /// <summary>Valfrey Burn (Morpho Doomblade) : 200 PV/s, -5 % de réduction des dégâts (coups +5 %).</summary>
+    /// <summary>Valfrey Burn (Morpho Doomblade): 200 HP/s, -5% damage reduction (hits +5%).</summary>
     public class ValfreyBurn : ModBuff
     {
         public override void SetStaticDefaults() => Main.debuff[Type] = true;
@@ -256,7 +256,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119w
         }
     }
 
-    /// <summary>Rayon du Phototerminator : traverse 5 blocs, perce les ennemis, Holy Flames 5 s.</summary>
+    /// <summary>Phototerminator beam: goes through 5 blocks, pierces enemies, Holy Flames 5 s.</summary>
     public class PhotoBeam : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -295,7 +295,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119w
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(ModContent.BuffType<Buffs.Nightclear>(), 300);
     }
 
-    /// <summary>Étincelle du Phototerminator : chercheuse.</summary>
+    /// <summary>Phototerminator spark: homing.</summary>
     public class PhotoSpark : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -318,7 +318,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119w
         }
     }
 
-    /// <summary>Tir de sable du Sandstorm : éclate en 50 px (50 %), Slow 2 s ; ne pose pas de sable.</summary>
+    /// <summary>Sandstorm sand shot: bursts in 50 px (50%), Slow 2 s; does not place sand.</summary>
     public class SandBlast : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.SandBallGun;
@@ -357,7 +357,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119w
         }
     }
 
-    /// <summary>Croissant de la Morpho Doomblade : 3 ennemis, debuffs Morpho.</summary>
+    /// <summary>Morpho Doomblade crescent: 3 enemies, Morpho debuffs.</summary>
     public class MorphoCrescent : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -384,7 +384,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119w
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => MorphoDebuffs.Apply(target);
     }
 
-    /// <summary>Arbiter of Judgement : 20 s, aucune place ; fonce sur l'ennemi le plus proche, tire un croissant toutes les 30 images, revient près du joueur.</summary>
+    /// <summary>Arbiter of Judgement: 20 s, no slot; rushes at the nearest enemy, fires a crescent every 30 frames, returns near the player.</summary>
     public class ArbiterofJudgement : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Projectiles/Summon/ArbiterofJudgement";
@@ -432,7 +432,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119w
         }
     }
 
-    /// <summary>Épée prismatique (sbire) : reste à distance, 3 étoiles chercheuses toutes les 40 images pour 4 mana.</summary>
+    /// <summary>Prismatic sword (minion): stays at a distance, 3 homing stars every 40 frames for 4 mana.</summary>
     public class PrismSword : Weapons1119m.WikiMinion
     {
         public override string Texture => "CalamityFandom/Content/Items/Weapons/Summon/PrismDestroyer";
@@ -463,7 +463,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119w
         }
     }
 
-    /// <summary>Étoile prismatique : chercheuse, Daybroken 2,5 s.</summary>
+    /// <summary>Prismatic star: homing, Daybroken 2.5 s.</summary>
     public class PrismStar : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.HallowStar;
@@ -491,7 +491,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119w
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(ModContent.BuffType<Daybroken>(), 150);
     }
 
-    /// <summary>Épée lancée : revient ; Daybroken 5 s ; furtive : 20 flèches foncent vers l'ennemi touché (200 %).</summary>
+    /// <summary>Thrown sword: returns; Daybroken 5 s; stealthy: 20 arrows rush at the enemy hit (200%).</summary>
     public class ThrownPrismSword : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Items/Weapons/Summon/PrismDestroyer";

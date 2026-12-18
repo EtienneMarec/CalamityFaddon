@@ -8,8 +8,8 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Weapons.Melee
 {
     /// <summary>
-    /// Épées du wiki qui forment la Flarefrost Blade (31/10) : chacune tire une petite orbe à tête chercheuse qui inflige
-    /// son debuff 2 s ; la lame l'inflige 3 s. Orbe inspirée du projectile Flarefrost de Calamity, réduite à un élément.
+    /// Wiki swords that make up the Flarefrost Blade (31/10): each fires a small homing orb that inflicts
+    /// its debuff for 2 s; the blade inflicts it for 3 s. Orb inspired by Calamity's Flarefrost projectile, reduced to one element.
     /// </summary>
     public abstract class ElementBlade : ModItem
     {
@@ -46,7 +46,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
         public override void OnHitNPC(Player player, NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(Debuff, 3 * 60);
     }
 
-    /// <summary>Wiki: Frost Blade.txt — « Fires a homing frost orb » (Frostburn).</summary>
+    /// <summary>Wiki: Frost Blade.txt — "Fires a homing frost orb" (Frostburn).</summary>
     public class FrostBlade : ElementBlade
     {
         protected override int Debuff => BuffID.Frostburn;
@@ -54,7 +54,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
         protected override int SwingDust => 67;
     }
 
-    /// <summary>Wiki: Flare Blade.txt — « Fires a homing flare orb » (On Fire!).</summary>
+    /// <summary>Wiki: Flare Blade.txt — "Fires a homing flare orb" (On Fire!).</summary>
     public class FlareBlade : ElementBlade
     {
         protected override int Debuff => BuffID.OnFire;
@@ -65,7 +65,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
 
 namespace CalamityFandom.Content.Projectiles.Melee
 {
-    /// <summary>Orbe de poussière à tête chercheuse (3 s), debuff 2 s au contact.</summary>
+    /// <summary>Homing dust orb (3 s), debuff 2 s on contact.</summary>
     public abstract class ElementOrb : ModProjectile
     {
         protected abstract int DustType { get; }

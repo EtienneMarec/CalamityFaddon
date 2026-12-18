@@ -10,11 +10,11 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki: Sewer Brewer.txt — perceuse inventée par le wiki, lâchée par le Plaguebringer Goliath (WikiLoot) : on la
-    /// charge en tenant le bouton, au relâchement elle tire un foret dont la taille, la vitesse et les dégâts grandissent
-    /// avec la charge (600 % des dégâts à pleine charge) ; chargé à fond, il cherche les ennemis ; il ralentit en touchant
-    /// (plus de coups) et inflige la Plague 3 s. Pas de modificateur de taille. Valeurs du wiki : 65 dégâts, recul 6,
-    /// use 36, rareté 8, vente 16 or. [choix] Charge complète en 90 ticks ; vitesse 8 à 20 ; taille x1 à x2.
+    /// Wiki: Sewer Brewer.txt — drill invented by the wiki, dropped by the Plaguebringer Goliath (WikiLoot): it is
+    /// charged by holding the button, on release it fires a bit whose size, speed and damage grow
+    /// with the charge (600% damage at full charge); fully charged, it homes on enemies; it slows down when hitting
+    /// (more hits) and inflicts Plague 3 s. No size modifier. Wiki values: 65 damage, knockback 6,
+    /// use 36, rarity 8, sells for 16 gold. [choix] Full charge in 90 ticks; speed 8 to 20; size x1 to x2.
     /// </summary>
     public class SewerBrewer : ModItem
     {
@@ -41,12 +41,12 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
 
         public override bool CanUseItem(Player player) => player.ownedProjectileCounts[Item.shoot] == 0;
 
-        // Pas de modificateur de taille (Notes du wiki)
+        // No size modifier (wiki Notes)
         public override bool AllowPrefix(int pre) => pre != PrefixID.Large && pre != PrefixID.Massive && pre != PrefixID.Dangerous
             && pre != PrefixID.Bulky && pre != PrefixID.Tiny && pre != PrefixID.Small && pre != PrefixID.Terrible && pre != PrefixID.Shameful;
     }
 
-    /// <summary>Perceuse tenue : se charge pendant que le bouton est tenu, tire le foret au relâchement.</summary>
+    /// <summary>Held drill: charges while the button is held, fires the bit on release.</summary>
     public class SewerBrewerHeld : ModProjectile
     {
         public const float FullCharge = 90f;
@@ -98,7 +98,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
                 Projectile.timeLeft = 2;
                 return;
             }
-            // Relâché : foret de 100 % à 600 % des dégâts
+            // Released: bit at 100% to 600% damage
             if (Projectile.owner == Main.myPlayer)
             {
                 SoundEngine.PlaySound(SoundID.Item22, Projectile.Center);
@@ -118,7 +118,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
         }
     }
 
-    /// <summary>Foret de la Sewer Brewer : ai[0] = charge (0 à 1) ; ralentit en touchant ; cherche les ennemis à pleine charge.</summary>
+    /// <summary>Sewer Brewer bit: ai[0] = charge (0 to 1); slows down when hitting; homes on enemies at full charge.</summary>
     public class SewerDrillBit : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Items/Weapons/Melee/SewerDrillBit";

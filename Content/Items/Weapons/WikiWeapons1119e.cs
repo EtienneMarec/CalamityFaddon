@@ -13,16 +13,16 @@ using Terraria.GameContent;
 using Terraria.ID;
 using Terraria.ModLoader;
 
-// Armes et objets inventés par le wiki (19/11, lot H) : sprites et valeurs des pages, recettes du wiki (WikiRecipes),
-// butin par WikiLoot. Molten Piercer, Obsidigun, The Generator : Pyrogen. Large Father (The Wall of Bronze) attend son
-// boss : sa recette du wiki remplacerait celle de la Crystyl Crusher de Calamity, qui ne serait plus fabricable.
+// Weapons and items invented by the wiki (19/11, batch H): sprites and values from the pages, recipes from the wiki (WikiRecipes),
+// loot through WikiLoot. Molten Piercer, Obsidigun, The Generator: Pyrogen. Large Father (The Wall of Bronze) waits for its
+// boss: its wiki recipe would replace Calamity's Crystyl Crusher recipe, which would no longer be craftable.
 
 namespace CalamityFandom.Content.Items.Weapons.Ranged
 {
     /// <summary>
-    /// Wiki: Axisdriver.txt — rafale de 3 balles exo qui traversent les blocs et percent 10 fois ; clic droit : une balle exo
-    /// à tête chercheuse (x5) qui explose ; un critique fait pleuvoir 5 éclairs élémentaires ; 50 % de ne pas consommer.
-    /// Debuffs : Exo Freeze 0,5 s, Holy Flames 2 s, Frostburn 2,5 s, On Fire! 3 s ; éclairs : Brimstone Flames 2 s en plus.
+    /// Wiki: Axisdriver.txt — burst of 3 exo bullets that go through blocks and pierce 10 times; right click: a homing
+    /// exo bullet (x5) that explodes; a crit rains 5 elemental lightning bolts; 50% chance not to consume.
+    /// Debuffs: Exo Freeze 0.5 s, Holy Flames 2 s, Frostburn 2.5 s, On Fire! 3 s; lightning: Brimstone Flames 2 s on top.
     /// </summary>
     public class Axisdriver : ModItem
     {
@@ -56,7 +56,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
 
         public override bool CanUseItem(Player player)
         {
-            // Clic droit : un seul tir lent
+            // Right click: a single slow shot
             bool alt = player.altFunctionUse == 2;
             Item.useTime = alt ? 39 : 4;
             Item.useAnimation = alt ? 39 : 12;
@@ -75,10 +75,10 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
     }
 
     /// <summary>
-    /// Wiki: Elemental Saw Launcher.txt — maintenir : charge une scie qui tourne (dégâts au contact, rafales de souffles
-    /// arc-en-ciel un peu chercheurs, Elemental Mix 1,5 s) ; relâcher : la lance, elle revient seule ; clic droit pendant
-    /// qu'elle est lancée : rappel rapide, explosion et 6 souffles au retour (10 s d'attente). Ne consomme pas de munitions.
-    /// [technique] Texture de la scie : Light Disc vanilla aux couleurs de l'arc-en-ciel (pas de sprite sur le wiki).
+    /// Wiki: Elemental Saw Launcher.txt — hold: charges a spinning saw (contact damage, bursts of slightly homing
+    /// rainbow breaths, Elemental Mix 1.5 s); release: throws it, it comes back on its own; right click while
+    /// it is thrown: quick recall, explosion and 6 breaths on return (10 s cooldown). Does not consume ammo.
+    /// [technique] Saw texture: vanilla Light Disc in rainbow colours (no sprite on the wiki).
     /// </summary>
     public class ElementalSawLauncher : ModItem
     {
@@ -127,7 +127,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
         }
     }
 
-    /// <summary>Attente du rappel de l'Elemental Saw Launcher (10 s).</summary>
+    /// <summary>Elemental Saw Launcher recall cooldown (10 s).</summary>
     public class ElementalSawPlayer : ModPlayer
     {
         public int Cooldown;
@@ -140,8 +140,8 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
     }
 
     /// <summary>
-    /// Wiki: Obsidigun.txt — tir lent et très rapide comme le Sniper Rifle ; les Musket Balls deviennent des balles
-    /// d'obsidienne qui éclatent en éclats au contact (High Velocity + Crystal Bullet). Butin de Pyrogen.
+    /// Wiki: Obsidigun.txt — slow, very fast shot like the Sniper Rifle; Musket Balls become obsidian bullets
+    /// that burst into shards on contact (High Velocity + Crystal Bullet). Loot of Pyrogen.
     /// </summary>
     public class Obsidigun : ModItem
     {
@@ -176,8 +176,8 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
     }
 
     /// <summary>
-    /// Wiki: Onyx Minigun.txt — rafales de 8 balles en 4 paires symétriques autour d'un tir d'onyx (170 %) ;
-    /// 70 % de ne pas consommer. Amélioration de l'Onyxia.
+    /// Wiki: Onyx Minigun.txt — bursts of 8 bullets in 4 symmetrical pairs around an onyx shot (170%);
+    /// 70% chance not to consume. Upgrade of the Onyxia.
     /// </summary>
     public class OnyxMinigun : ModItem
     {
@@ -222,9 +222,9 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
     }
 
     /// <summary>
-    /// Wiki: SDOMG.txt — rafale de balles dispersées qui se resserrent en 10 s de tir continu ; 75 % de ne pas consommer ;
-    /// clic droit immobile : consomme une Plasma Grenade (une toutes les 5 s) pour un grand rayon, pendant lequel le joueur
-    /// a Slow, On Fire! et Oiled. Amélioration du SDFMG.
+    /// Wiki: SDOMG.txt — burst of spread bullets that tighten over 10 s of continuous fire; 75% chance not to consume;
+    /// right click while standing still: consumes a Plasma Grenade (one every 5 s) for a big beam, during which the player
+    /// has Slow, On Fire! and Oiled. Upgrade of the SDFMG.
     /// </summary>
     public class SDOMG : ModItem
     {
@@ -284,7 +284,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
                 Projectile.NewProjectile(source, player.Center, velocity.SafeNormalize(Vector2.UnitX), ModContent.ProjectileType<SDOMGRay>(), damage * 3, knockback, player.whoAmI);
                 return false;
             }
-            // Dispersion qui se resserre en 10 s (600 images) de tir continu
+            // Spread that tightens over 10 s (600 frames) of continuous fire
             if (Main.GameUpdateCount - lastShot > 30)
                 heldShots = 0;
             lastShot = Main.GameUpdateCount;
@@ -300,8 +300,8 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
 namespace CalamityFandom.Content.Items.Weapons.Magic
 {
     /// <summary>
-    /// Wiki: The Generator.txt — sceau couronné qui traverse tout en ligne droite, attire les ennemis proches et les blesse
-    /// sans arrêt ; Shadowflame 2 s ; éclaire. Butin de Pyrogen.
+    /// Wiki: The Generator.txt — crowned seal that goes through everything in a straight line, pulls nearby enemies in and hurts them
+    /// constantly; Shadowflame 2 s; gives light. Loot of Pyrogen.
     /// </summary>
     public class TheGenerator : ModItem
     {
@@ -328,9 +328,9 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
     }
 
     /// <summary>
-    /// Wiki: Worst Prism.txt — absorbe l'énergie 5 s puis tire un éventail irrégulier de rayons de 100 blocs dont la
-    /// longueur pulse au hasard (jusqu'à 100 blocs de plus ou de moins) ; chaque couleur a son debuff, Vaporfied 1,5 s pour
-    /// tous ; le prisme blesse au contact ; les rayons s'arrêtent après 1 minute d'utilisation continue.
+    /// Wiki: Worst Prism.txt — absorbs energy for 5 s then fires an irregular fan of 100-block beams whose
+    /// length pulses randomly (up to 100 blocks more or less); each colour has its debuff, Vaporfied 1.5 s for
+    /// all; the prism hurts on contact; the beams stop after 1 minute of continuous use.
     /// </summary>
     public class WorstPrism : ModItem
     {
@@ -358,9 +358,9 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
     }
 
     /// <summary>
-    /// Wiki: Unending Void.txt — anneau d'orbes d'énergie noire qui cherchent les ennemis proches (dérivent sinon) ; au
-    /// contact, trou noir immobile (75 %, perce tout, 2,5 s). Chaque coup d'orbe ou de trou noir donne 1 de charge ; à 150,
-    /// clic droit : trou noir supermassif qui attire des orbes (200 %), puis explose (1000 %) et lâche des orbes (300 %).
+    /// Wiki: Unending Void.txt — ring of black energy orbs that home on nearby enemies (drift otherwise); on
+    /// contact, motionless black hole (75%, pierces everything, 2.5 s). Each orb or black hole hit gives 1 charge; at 150,
+    /// right click: supermassive black hole that attracts orbs (200%), then explodes (1000%) and releases orbs (300%).
     /// </summary>
     public class UnendingVoid : ModItem
     {
@@ -412,7 +412,7 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
         }
     }
 
-    /// <summary>Charge de l'Unending Void (coups d'orbes et de trous noirs), affichée au-dessus du joueur quand l'arme est tenue.</summary>
+    /// <summary>Unending Void charge (orb and black hole hits), shown above the player while the weapon is held.</summary>
     public class UnendingVoidPlayer : ModPlayer
     {
         public const int Max = 150;
@@ -429,9 +429,9 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
 namespace CalamityFandom.Content.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki: Garth.txt — chaque coup baisse la défense de 1 et soigne (1 à 68 PV) ; fait pleuvoir 3 météores RGB vers le
-    /// curseur (On Fire! 5 s, Cursed Inferno 3 s, Frostburn 4 s) qui éclatent en 8 météores rouges (explosion, Holy Flames
-    /// 10 s), verts (orbes de soin : 7,5 % des dégâts) ou bleus (Frostburn 3 s). Dédiée à Garth.
+    /// Wiki: Garth.txt — each hit lowers defense by 1 and heals (1 to 68 HP); rains 3 RGB meteors towards the
+    /// cursor (On Fire! 5 s, Cursed Inferno 3 s, Frostburn 4 s) that burst into 8 red meteors (explosion, Holy Flames
+    /// 10 s), green (healing orbs: 7.5% of damage) or blue (Frostburn 3 s). Dedicated to Garth.
     /// </summary>
     public class Garth : ModItem
     {
@@ -458,7 +458,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
             target.defense = Math.Max(0, target.defense - 1);
             if (!player.moonLeech && target.lifeMax > 5 && !target.friendly)
             {
-                // [choix] 5 % des dégâts, entre 1 et 68
+                // [choix] 5% of damage, between 1 and 68
                 int heal = Math.Clamp(damageDone / 20, 1, 68);
                 player.Heal(heal);
             }
@@ -478,9 +478,9 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
 namespace CalamityFandom.Content.Items.Weapons.Rogue
 {
     /// <summary>
-    /// Wiki: Molten Piercer.txt — couteaux enflammés soumis à la gravité qui éclatent en éclats d'obsidienne (On Fire! 2 s) ;
-    /// frappe furtive : 200 %, le couteau tourne en tempête de feu, ralentit jusqu'à l'arrêt et tire des éclats tout autour.
-    /// Butin de Pyrogen.
+    /// Wiki: Molten Piercer.txt — flaming knives affected by gravity that burst into obsidian shards (On Fire! 2 s);
+    /// stealth strike: 200%, the knife spins into a firestorm, slows to a stop and fires shards all around.
+    /// Loot of Pyrogen.
     /// </summary>
     public class MoltenPiercer : RogueWeapon
     {
@@ -517,8 +517,8 @@ namespace CalamityFandom.Content.Items.Weapons.Rogue
 namespace CalamityFandom.Content.Items.Accessories
 {
     /// <summary>
-    /// Wiki: Prehistoric Tablet.txt — invoque un Sulphur Elemental (250 dégâts) qui alterne : 3 nuages de pluie sulfurique
-    /// au-dessus de la cible (6 s, Sulphuric Poisoning 12 s), puis 5 ruées. Butin du Mauler (8 %).
+    /// Wiki: Prehistoric Tablet.txt — summons a Sulphur Elemental (250 damage) that alternates: 3 sulphuric rain clouds
+    /// above the target (6 s, Sulphuric Poisoning 12 s), then 5 rushes. Loot of the Mauler (8%).
     /// </summary>
     public class PrehistoricTablet : ModItem
     {
@@ -574,7 +574,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119e
         }
     }
 
-    /// <summary>Balle exo : traverse les blocs, perce 10 fois ; ai[0] = 1 : balle chercheuse qui explose. Critique : 5 éclairs élémentaires.</summary>
+    /// <summary>Exo bullet: goes through blocks, pierces 10 times; ai[0] = 1: homing bullet that explodes. Crit: 5 elemental lightning bolts.</summary>
     public class ExoBullet : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Projectiles/Ranged/ExoBullet";
@@ -632,7 +632,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119e
         }
     }
 
-    /// <summary>Explosion de la balle exo : 130 px, une fois par ennemi, debuffs exo ; image de l'explosion de prisme de Calamity.</summary>
+    /// <summary>Exo bullet explosion: 130 px, once per enemy, exo debuffs; image of Calamity's prism explosion.</summary>
     public class ExoBlast : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/Ranged/PrismExplosionSmall";
@@ -662,7 +662,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119e
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => ExoDebuffs.Apply(target);
     }
 
-    /// <summary>Éclair élémentaire de l'Axisdriver : tête chercheuse, debuffs exo et Brimstone Flames 2 s.</summary>
+    /// <summary>Axisdriver elemental lightning: homing, exo debuffs and Brimstone Flames 2 s.</summary>
     public class ExoElementalBolt : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -693,8 +693,8 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119e
     }
 
     /// <summary>
-    /// Scie de l'Elemental Saw Launcher. ai[0] : 0 = tenue (charge dans localAI[0]), 1 = lancée, 2 = rappel rapide (explosion
-    /// et 6 souffles au retour). Lance un souffle arc-en-ciel toutes les 20 images (15 une fois lancée).
+    /// Elemental Saw Launcher saw. ai[0]: 0 = held (charge in localAI[0]), 1 = thrown, 2 = quick recall (explosion
+    /// and 6 breaths on return). Throws a rainbow breath every 20 frames (15 once thrown).
     /// </summary>
     public class ElementalSaw : ModProjectile
     {
@@ -741,7 +741,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119e
                     Shoot(20);
                     return;
                 }
-                // Relâchée : lancée, plus vite si chargée
+                // Released: thrown, faster if charged
                 Projectile.ai[0] = 1f;
                 Projectile.ai[1] = 0f;
                 Projectile.velocity = Projectile.velocity.SafeNormalize(Vector2.UnitX) * (18f + Projectile.localAI[0] / 10f);
@@ -752,7 +752,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119e
             Shoot(15);
             if (Projectile.ai[0] == 1f && Projectile.ai[1] < 45f)
                 return;
-            // Retour (normal, ou rapide au rappel)
+            // Return (normal, or fast on recall)
             float speed = Projectile.ai[0] == 2f ? 34f : 20f;
             Projectile.velocity = Vector2.Lerp(Projectile.velocity, Projectile.SafeDirectionTo(owner.Center) * speed, 0.15f);
             if (Projectile.Distance(owner.Center) >= 40f)
@@ -782,7 +782,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119e
         public override Color? GetAlpha(Color lightColor) => Main.DiscoColor with { A = 200 };
     }
 
-    /// <summary>Souffle arc-en-ciel de l'Elemental Saw Launcher : un peu chercheur, Elemental Mix 1,5 s.</summary>
+    /// <summary>Elemental Saw Launcher rainbow breath: slightly homing, Elemental Mix 1.5 s.</summary>
     public class ElementalSawBlast : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -808,7 +808,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119e
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(ModContent.BuffType<ElementalMix>(), 90);
     }
 
-    /// <summary>Balle d'obsidienne de l'Obsidigun : rapide, éclate en 4 éclats au contact d'un ennemi ou d'un bloc.</summary>
+    /// <summary>Obsidigun obsidian bullet: fast, bursts into 4 shards on contact with an enemy or a block.</summary>
     public class ObsidianBullet : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Projectiles/Ranged/ObsidianBullet";
@@ -836,7 +836,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119e
         }
     }
 
-    /// <summary>Éclat d'obsidienne (Obsidigun, Molten Piercer) : soumis à la gravité ; ai[0] = 1 : dégâts de lanceur (On Fire! 2 s).</summary>
+    /// <summary>Obsidian shard (Obsidigun, Molten Piercer): affected by gravity; ai[0] = 1: thrower damage (On Fire! 2 s).</summary>
     public class ObsidianShardProj : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Projectiles/Ranged/ObsidianShard";
@@ -870,7 +870,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119e
         }
     }
 
-    /// <summary>Couteau du Molten Piercer : gravité, éclate en 3 éclats ; furtif : tourne, ralentit et tire des éclats autour (3 s).</summary>
+    /// <summary>Molten Piercer knife: gravity, bursts into 3 shards; stealthy: spins, slows down and fires shards around (3 s).</summary>
     public class MoltenPiercerThrown : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Projectiles/Rogue/MoltenPiercerThrown";
@@ -898,7 +898,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119e
                 Projectile.rotation = Projectile.velocity.ToRotation() + MathHelper.PiOver2;
                 return;
             }
-            // Tempête de feu : ralentit, tourne, tire des éclats dans toutes les directions
+            // Firestorm: slows down, spins, fires shards in all directions
             Projectile.penetrate = -1;
             Projectile.tileCollide = false;
             Projectile.velocity *= 0.95f;
@@ -921,7 +921,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119e
         }
     }
 
-    /// <summary>Sceau couronné de The Generator : traverse tout, attire les ennemis (pas les boss) à 240 px, Shadowflame 2 s.</summary>
+    /// <summary>The Generator crowned seal: goes through everything, pulls enemies (not bosses) within 240 px, Shadowflame 2 s.</summary>
     public class CrownedSigil : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Projectiles/Magic/CrownedSigil";
@@ -951,8 +951,8 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119e
     }
 
     /// <summary>
-    /// Prisme tenu du Worst Prism : charge 5 s puis tire 7 rayons de couleur ; blesse au contact ; les rayons s'arrêtent
-    /// après 1 minute d'utilisation continue (le prisme reste).
+    /// Held Worst Prism prism: charges 5 s then fires 7 coloured beams; hurts on contact; the beams stop
+    /// after 1 minute of continuous use (the prism stays).
     /// </summary>
     public class WorstPrismHoldout : ModProjectile
     {
@@ -997,7 +997,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119e
             Projectile.rotation = Projectile.velocity.ToRotation();
             owner.itemRotation = (Projectile.velocity * owner.direction).ToRotation();
             Projectile.ai[0]++;
-            // Mana : une fois par utilisation de l'objet (12 images)
+            // Mana: once per item use (12 frames)
             if (Projectile.ai[0] % 12f == 0f && !owner.CheckMana(owner.HeldItem, -1, true))
             {
                 Projectile.Kill();
@@ -1031,9 +1031,9 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119e
     }
 
     /// <summary>
-    /// Rayon du Worst Prism : éventail irrégulier, longueur de 100 blocs qui pulse au hasard entre 0 et 200 blocs. Debuff selon
-    /// la couleur (rouge On Fire!, orange Hellfire, jaune Ichor, vert Poisoned, cyan Frostburn, bleu Confused, violet
-    /// Shadowflame) et Vaporfied 1,5 s pour tous. Disparaît après 1 minute.
+    /// Worst Prism beam: irregular fan, 100-block length that pulses randomly between 0 and 200 blocks. Debuff depending on
+    /// the colour (red On Fire!, orange Hellfire, yellow Ichor, green Poisoned, cyan Frostburn, blue Confused, violet
+    /// Shadowflame) and Vaporfied 1.5 s for all. Vanishes after 1 minute.
     /// </summary>
     public class WorstPrismBeam : ModProjectile
     {
@@ -1066,7 +1066,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119e
                 Projectile.Kill();
                 return;
             }
-            // Éventail irrégulier qui tremble, longueur qui pulse au hasard
+            // Irregular fan that shakes, length that pulses randomly
             if (Main.rand.NextBool(6))
                 offset = MathHelper.Clamp(offset + Main.rand.NextFloat(-0.08f, 0.08f), -0.45f, 0.45f);
             length = MathHelper.Clamp(length + Main.rand.NextFloat(-240f, 240f), 0f, 3200f);
@@ -1099,7 +1099,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119e
         }
     }
 
-    /// <summary>Rayon du SDOMG : tenu tant que la grenade dure (5 s chacune), joueur immobile ; Slow, On Fire! et Oiled au joueur.</summary>
+    /// <summary>SDOMG beam: held while the grenade lasts (5 s each), player motionless; Slow, On Fire! and Oiled on the player.</summary>
     public class SDOMGRay : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -1137,7 +1137,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119e
                 Vector2 aim = (Main.MouseWorld - owner.MountedCenter).SafeNormalize(Vector2.UnitX * owner.direction);
                 Projectile.velocity = Vector2.Lerp(Projectile.velocity, aim, 0.08f).SafeNormalize(aim);
                 Projectile.netUpdate = true;
-                // Une grenade toutes les 5 s
+                // One grenade every 5 s
                 if (Projectile.timeLeft == 1)
                 {
                     int grenade = ModContent.ItemType<CalamityMod.Items.Weapons.DraedonsArsenal.PlasmaGrenade>();
@@ -1169,8 +1169,8 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119e
     }
 
     /// <summary>
-    /// Orbe d'énergie noire de l'Unending Void. ai[0] : 0 = cherche les ennemis (dérive sinon), 1 = vole vers le trou noir
-    /// supermassif ai[1] (200 %, déjà réglé à la création), 2 = orbe lâché par l'explosion (300 %). Au contact : trou noir 75 %.
+    /// Unending Void black energy orb. ai[0]: 0 = homes on enemies (drifts otherwise), 1 = flies towards the supermassive
+    /// black hole ai[1] (200%, already set at creation), 2 = orb released by the explosion (300%). On contact: black hole 75%.
     /// </summary>
     public class DarkEnergyOrb : ModProjectile
     {
@@ -1215,7 +1215,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119e
         }
     }
 
-    /// <summary>Trou noir de l'Unending Void : immobile 2,5 s, perce tout, frappe souvent, 1 de charge par coup.</summary>
+    /// <summary>Unending Void black hole: motionless 2.5 s, pierces everything, hits often, 1 charge per hit.</summary>
     public class VoidHole : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/Magic/EventHorizonBlackhole";
@@ -1244,8 +1244,8 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119e
     }
 
     /// <summary>
-    /// Trou noir supermassif de l'Unending Void : grossit 3 s en attirant des orbes (200 %) depuis 600 px, puis explose
-    /// (1000 % sur 400 px) et lâche 12 orbes chercheurs (300 %).
+    /// Unending Void supermassive black hole: grows for 3 s while attracting orbs (200%) from 600 px, then explodes
+    /// (1000% over 400 px) and releases 12 homing orbs (300%).
     /// </summary>
     public class SupermassiveBlackHole : ModProjectile
     {
@@ -1279,7 +1279,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119e
             }
             if (Projectile.timeLeft == 1)
             {
-                // Explosion : agrandit la zone pour la dernière image
+                // Explosion: enlarges the area for the last frame
                 Projectile.ExpandHitboxBy(400);
                 Projectile.damage *= 10;
             }
@@ -1307,7 +1307,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119e
         }
     }
 
-    /// <summary>Météore RGB de Garth : tombe vers le curseur à travers les blocs ; au contact ou après 40 images, éclate en 8 météores colorés.</summary>
+    /// <summary>Garth RGB meteor: falls towards the cursor through blocks; on contact or after 40 frames, bursts into 8 coloured meteors.</summary>
     public class RGBMeteor : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Projectiles/Melee/RGBMeteor";
@@ -1347,7 +1347,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119e
         }
     }
 
-    /// <summary>Météore coloré de Garth : ai[0] = 0 rouge (explosion, Holy Flames 10 s), 1 vert (orbe de soin 7,5 %), 2 bleu (Frostburn 3 s).</summary>
+    /// <summary>Garth coloured meteor: ai[0] = 0 red (explosion, Holy Flames 10 s), 1 green (healing orb 7.5%), 2 blue (Frostburn 3 s).</summary>
     public class ColorMeteor : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Projectiles/Melee/RedMeteor";
@@ -1394,7 +1394,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119e
         }
     }
 
-    /// <summary>Explosion du météore rouge de Garth (100 px, Holy Flames 10 s).</summary>
+    /// <summary>Garth red meteor explosion (100 px, Holy Flames 10 s).</summary>
     public class GarthBlast : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -1422,7 +1422,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119e
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(ModContent.BuffType<HolyFlames>(), 600);
     }
 
-    /// <summary>Orbe de soin du météore vert de Garth : revient au joueur et rend ai[0] PV.</summary>
+    /// <summary>Garth green meteor healing orb: returns to the player and restores ai[0] HP.</summary>
     public class GarthHealOrb : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -1450,8 +1450,8 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119e
     }
 
     /// <summary>
-    /// Sulphur Elemental de la Prehistoric Tablet : suit le joueur ; près d'une cible, alterne 3 nuages sulfuriques au-dessus
-    /// d'elle (6 s) et 5 ruées.
+    /// Prehistoric Tablet Sulphur Elemental: follows the player; near a target, alternates 3 sulphuric clouds above
+    /// it (6 s) and 5 rushes.
     /// </summary>
     public class SulphurElementalMinion : ModProjectile
     {
@@ -1478,7 +1478,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119e
             Projectile.localNPCHitCooldown = 15;
         }
 
-        // ai[0] : minuteur ; ai[1] : 0 nuages, 1 ruées ; localAI[0] : ruées restantes
+        // ai[0]: timer; ai[1]: 0 clouds, 1 rushes; localAI[0]: remaining rushes
         public override void AI()
         {
             Player owner = Main.player[Projectile.owner];
@@ -1515,7 +1515,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119e
                 }
                 return;
             }
-            // Ruées : une toutes les 30 images
+            // Rushes: one every 30 frames
             if (Projectile.ai[0] % 30f == 1f)
             {
                 Projectile.velocity = Projectile.SafeDirectionTo(target.Center) * 20f;
@@ -1544,7 +1544,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119e
         }
     }
 
-    /// <summary>Nuage sulfurique : 6 s, gouttes acides toutes les 10 images (Sulphuric Poisoning 12 s).</summary>
+    /// <summary>Sulphuric cloud: 6 s, acid drops every 10 frames (Sulphuric Poisoning 12 s).</summary>
     public class SulphuricRaincloud : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Projectiles/Summon/SulphuricRaincloud";
@@ -1575,7 +1575,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119e
         }
     }
 
-    /// <summary>Goutte acide du nuage sulfurique.</summary>
+    /// <summary>Acid drop from the sulphuric cloud.</summary>
     public class SulphuricDrop : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.RainFriendly;

@@ -15,16 +15,16 @@ using Terraria.ID;
 using Terraria.ModLoader;
 using Terraria.Utilities;
 
-// Lot BG (29/11) : 18 armes du wiki à page courte (valeurs des infobox, comportements de la prose).
-// Sources pas encore dans le jeu (TODO avec elles) : le Collector et ses Blueprints (Hand Hook, Wrenching whip,
-// Wrecking Ball, Flint), The General (Winter Breeze, Christmas Carol), le Wet Rat (The Watered Pew Pew), le Sloome
+// Batch BG (29/11): 18 wiki weapons with a short page (infobox values, behaviours from the prose).
+// Sources not yet in the game (TODO with them): the Collector and its Blueprints (Hand Hook, Wrenching whip,
+// Wrecking Ball, Flint), The General (Winter Breeze, Christmas Carol), the Wet Rat (The Watered Pew Pew), the Sloome
 // (Elusive Feather), The Wall of Bronze (A M S), XP-00 Hypnos (Neuraze), Sodis (Reactor Accelerator).
 
 namespace CalamityFandom.Content.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki: Plumage Pow.txt — fléau Godseeker : lance une tête de Yharim tranchée qui tire des cercles de traits auriques.
-    /// [choix] 8 traits (30 % des dégâts) toutes les 15 images tant que la tête est sortie ; 18 images à l'aller.
+    /// Wiki: Plumage Pow.txt — Godseeker flail: throws Yharim's severed head, which fires circles of auric bolts.
+    /// [choix] 8 bolts (30% damage) every 15 frames while the head is out; 18 frames on the way out.
     /// </summary>
     public class PlumagePow : ModItem
     {
@@ -52,8 +52,8 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
     }
 
     /// <summary>
-    /// Wiki: Venus Flytrap.txt — glaive Hardmode ; chaque coup inflige Accelerated Photosynthesis 3 s (l'infobulle dit
-    /// « Accelerated Metamorphosis », l'infobox Accelerated Photosynthesis). Page sans source.
+    /// Wiki: Venus Flytrap.txt — Hardmode glaive; each hit inflicts Accelerated Photosynthesis 3 s (the tooltip says
+    /// "Accelerated Metamorphosis", the infobox Accelerated Photosynthesis). Page without a source.
     /// </summary>
     public class VenusFlytrap : ModItem
     {
@@ -83,8 +83,8 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
     }
 
     /// <summary>
-    /// Wiki: Wrecking Ball.txt — boule de démolition balancée comme une épée ; chaque coup fait tomber d'autres boules du
-    /// ciel, à dégâts de lanceur ou à distance. [choix] 2 boules à 50 %, une chance sur deux pour chaque classe.
+    /// Wiki: Wrecking Ball.txt — wrecking ball swung like a sword; each hit makes more balls fall from the
+    /// sky, with rogue or ranged damage. [choix] 2 balls at 50%, one chance in two for each class.
     /// </summary>
     public class WreckingBall : ModItem
     {
@@ -118,9 +118,9 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
     }
 
     /// <summary>
-    /// Wiki: Hand Hook.txt — les ennemis touchés sont projetés derrière le joueur ; s'ils heurtent un bloc pendant ce
-    /// temps, ils reprennent deux fois les dégâts de l'arme. [choix] Vitesse 16, fenêtre de 1 s, pas les boss ni les
-    /// ennemis insensibles au recul. [technique] Calculé chez le joueur qui frappe.
+    /// Wiki: Hand Hook.txt — enemies hit are thrown behind the player; if they hit a block during that
+    /// time, they take the weapon's damage twice more. [choix] Speed 16, 1 s window, not bosses or
+    /// enemies immune to knockback. [technique] Computed on the striking player's side.
     /// </summary>
     public class HandHook : ModItem
     {
@@ -171,8 +171,8 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
     }
 
     /// <summary>
-    /// Wiki: Gel Sword.txt — l'épée et sa vague de gel violette infligent Slime 5 s ; la vague perce une fois, traverse
-    /// les blocs et ralentit après le premier ennemi. Page « craftable » sans recette dans les registres : pas de source.
+    /// Wiki: Gel Sword.txt — the sword and its purple gel wave inflict Slime 5 s; the wave pierces once, goes through
+    /// blocks and slows down after the first enemy. "Craftable" page without a recipe in the registers: no source.
     /// </summary>
     public class GelSword : ModItem
     {
@@ -204,10 +204,10 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
     }
 
     /// <summary>
-    /// Wiki: Flint.txt — une flamme naît aux pieds du joueur à chaque coup (On Fire! 5 s) ; tenu, il charge une attaque à
-    /// 156 de dégâts qui lance une vague de feu sur le sol. Armor Crunch 2 s au contact. [choix] Charge = bouton tenu
-    /// 1,5 s : le coup suivant est chargé (dégâts x2 et vague), puis la charge repart de zéro ; flamme à 50 %.
-    /// La page dit que la Flint ouvre The Exosphere (pas encore dans le jeu).
+    /// Wiki: Flint.txt — a flame appears at the player's feet on each hit (On Fire! 5 s); held, it charges an attack at
+    /// 156 damage that sends a wave of fire along the ground. Armor Crunch 2 s on contact. [choix] Charge = button held
+    /// 1.5 s: the next hit is charged (damage x2 and wave), then the charge starts over; flame at 50%.
+    /// The page says the Flint opens The Exosphere (not in the game yet).
     /// </summary>
     public class Flint : ModItem
     {
@@ -277,9 +277,9 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
 namespace CalamityFandom.Content.Items.Weapons.Summon
 {
     /// <summary>
-    /// Wiki: Ore Spawner Staff.txt — sentinelle : un antlion enfoui qui ne fait pas de dégâts ; toutes les 20 s, il creuse
-    /// et ressort en lâchant un minerai au hasard, de n'importe quel moment de la progression. [choix] 3 à 8 minerais ;
-    /// liste : minerais vanilla et de Calamity. Recette du wiki (Antlion Bars, pas encore dans le jeu).
+    /// Wiki: Ore Spawner Staff.txt — sentry: a buried antlion that deals no damage; every 20 s, it digs
+    /// and comes out dropping a random ore, from any point of the progression. [choix] 3 to 8 ores;
+    /// list: vanilla and Calamity ores. Wiki recipe (Antlion Bars, not in the game yet).
     /// </summary>
     public class OreSpawnerStaff : ModItem
     {
@@ -312,9 +312,9 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
     }
 
     /// <summary>
-    /// Wiki: Christmas Carol.txt — sentinelle : une cloche flotte sur place ; frappée par un fouet, elle lance une onde
-    /// sonore circulaire qui grandit jusqu'à 300 blocs et blesse vite les ennemis qu'elle contient. [choix] Une onde par
-    /// seconde au plus ; l'onde atteint 300 blocs en 2 s, un coup toutes les 6 images.
+    /// Wiki: Christmas Carol.txt — sentry: a bell floats in place; hit by a whip, it sends a circular sound
+    /// wave that grows up to 300 blocks and quickly hurts the enemies inside it. [choix] One wave per
+    /// second at most; the wave reaches 300 blocks in 2 s, one hit every 6 frames.
     /// </summary>
     public class ChristmasCarol : ModItem
     {
@@ -349,8 +349,8 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
     }
 
     /// <summary>
-    /// Wiki: Wrenching whip.txt — fouet : 12 de marque ; tire les ennemis qui ne sont pas des boss vers le joueur.
-    /// [choix] Rareté absente de l'infobox : Pink (Hardmode, Collector) ; vitesse de traction 12.
+    /// Wiki: Wrenching whip.txt — whip: 12 tag; pulls enemies that are not bosses towards the player.
+    /// [choix] Rarity missing from the infobox: Pink (Hardmode, Collector); pull speed 12.
     /// </summary>
     public class WrenchingWhip : ModItem
     {
@@ -369,8 +369,8 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
 namespace CalamityFandom.Content.Items.Weapons.Ranged
 {
     /// <summary>
-    /// Wiki: Winter Breeze.txt — arc automatique : la flèche tirée et une gerbe de 5 flèches de glace qui éclatent à
-    /// l'impact (Frostburn 5 s). [choix] Gerbe de ±0,25 rad, flèches de glace à 50 %.
+    /// Wiki: Winter Breeze.txt — automatic bow: the fired arrow and a spray of 5 ice arrows that shatter on
+    /// impact (Frostburn 5 s). [choix] Spray of ±0.25 rad, ice arrows at 50%.
     /// </summary>
     public class WinterBreeze : ModItem
     {
@@ -405,9 +405,9 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
     }
 
     /// <summary>
-    /// Wiki: Dart Sun.txt (Godterminal Infernatory Blaster dans les recettes) — tire une fléchette et 5 boules de feu qui
-    /// tournent au hasard pendant 3 s puis cherchent les ennemis (God Slayer Inferno 5 s). [choix] Boules à 50 % ; la
-    /// fléchette tirée est la munition (pas de « God Slayer Dart » dans le jeu).
+    /// Wiki: Dart Sun.txt (Godterminal Infernatory Blaster in the recipes) — fires a dart and 5 fireballs that
+    /// turn at random for 3 s then home on enemies (God Slayer Inferno 5 s). [choix] Balls at 50%; the
+    /// dart fired is the ammo (no "God Slayer Dart" in the game).
     /// </summary>
     public class DartSun : ModItem
     {
@@ -445,10 +445,10 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
     }
 
     /// <summary>
-    /// Wiki: Reactor Accelerator.txt — arc : la flèche tirée, une flèche de glace cyan qui tourne autour d'elle et laisse
-    /// une Reactive Explosion à son contact (Reactive Flames 4 s), et 2 pierres qui tournent autour de la flèche de glace et
-    /// ricochent. [choix] Explosion de 80 px aux dégâts pleins ; pierres à 50 %, lâchées à la mort de la flèche de glace,
-    /// 3 rebonds. Rareté « C3 » = CalamityRed (comme la Ghoststreaker).
+    /// Wiki: Reactor Accelerator.txt — bow: the fired arrow, a cyan ice arrow that circles around it and leaves
+    /// a Reactive Explosion on contact (Reactive Flames 4 s), and 2 stones that circle around the ice arrow and
+    /// ricochet. [choix] 80 px explosion at full damage; stones at 50%, released when the ice arrow dies,
+    /// 3 bounces. Rarity "C3" = CalamityRed (like the Ghoststreaker).
     /// </summary>
     public class ReactorAccelerator : ModItem
     {
@@ -485,8 +485,8 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
     }
 
     /// <summary>
-    /// Wiki: Outplanetary Dartshooter.txt — 4 fléchettes chercheuses : Holy Flames, Frostburn, Plague et Brimstone Flames,
-    /// plus Elemental Mix 2 s (infobox). [choix] Une fléchette par debuff, 3 s chacun ; gerbe de ±0,12 rad.
+    /// Wiki: Outplanetary Dartshooter.txt — 4 homing darts: Holy Flames, Frostburn, Plague and Brimstone Flames,
+    /// plus Elemental Mix 2 s (infobox). [choix] One dart per debuff, 3 s each; spray of ±0.12 rad.
     /// </summary>
     public class OutplanetaryDartshooter : ModItem
     {
@@ -525,9 +525,9 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
 namespace CalamityFandom.Content.Items.Weapons.Magic
 {
     /// <summary>
-    /// Wiki: Vehement Gemstone.txt — tire 15 rayons de toutes les couleurs vers les ennemis, jusqu'à 10 ennemis dans un
-    /// rayon d'un écran ; 66 mana par attaque, aucun s'il n'y a pas d'ennemi. [choix] Rayon de 1000 px ; sans ennemi, la
-    /// gerbe part vers le curseur. Rareté « C4 » du wiki.
+    /// Wiki: Vehement Gemstone.txt — fires 15 beams of every colour at enemies, up to 10 enemies within a
+    /// radius of one screen; 66 mana per attack, none if there is no enemy. [choix] 1000 px radius; without an enemy, the
+    /// spray goes towards the cursor. Wiki rarity "C4".
     /// </summary>
     public class VehementGemstone : ModItem
     {
@@ -575,9 +575,9 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
     }
 
     /// <summary>
-    /// Wiki: Neuraze.txt — se charge tant qu'on tient le bouton ; au relâchement, un rayon dont la taille et les dégâts
-    /// croissent avec la charge, jusqu'à une minute : ~2000 fois les dégâts et ~10 blocs de large à pleine charge.
-    /// [choix] Dégâts x(1 + 1999 t/60 s), largeur de 16 à 160 px, linéaires ; 20 mana au début de la charge.
+    /// Wiki: Neuraze.txt — charges while the button is held; on release, a beam whose size and damage
+    /// grow with the charge, up to one minute: ~2000 times the damage and ~10 blocks wide at full charge.
+    /// [choix] Damage x(1 + 1999 t/60 s), width from 16 to 160 px, linear; 20 mana at the start of the charge.
     /// </summary>
     public class Neuraze : ModItem
     {
@@ -607,8 +607,8 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
     }
 
     /// <summary>
-    /// Wiki: A M S.txt — bombe réutilisable (mêmes propriétés qu'une Bomb), seulement du mana ; stats inaltérables, pas de
-    /// modificateur.
+    /// Wiki: A M S.txt — reusable bomb (same properties as a Bomb), mana only; unalterable stats, no
+    /// modifier.
     /// </summary>
     public class AMS : ModItem
     {
@@ -651,8 +651,8 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
     }
 
     /// <summary>
-    /// Wiki: The Watered Pew Pew.txt — tire très vite une large gerbe de petites bulles à courte portée (Crush Depth 5 s).
-    /// [choix] 3 bulles par tir, ±0,35 rad, 20 images de vie.
+    /// Wiki: The Watered Pew Pew.txt — very quickly fires a wide spray of small short-range bubbles (Crush Depth 5 s).
+    /// [choix] 3 bubbles per shot, ±0.35 rad, 20 frames of life.
     /// </summary>
     public class TheWateredPewPew : ModItem
     {
@@ -689,10 +689,10 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
 namespace CalamityFandom.Content.Items.Weapons.Classless
 {
     /// <summary>
-    /// Wiki: Elusive Feather.txt — une aura autour du joueur pendant une demi-seconde : chaque ennemi touché reçoit presque
-    /// tous les debuffs qui font des dégâts (5 s). [choix] use 20 (absent de l'infobox) ; aura de 120 px ; debuffs : ceux
-    /// de Calamity qui font des dégâts et les vanilla (feu, givre, poisons, Shadowflame...). Exo Annihilate n'a pas de
-    /// page et n'existe nulle part : pas infligé.
+    /// Wiki: Elusive Feather.txt — an aura around the player for half a second: each enemy hit receives almost
+    /// every damaging debuff (5 s). [choix] use 20 (missing from the infobox); 120 px aura; debuffs: the damaging
+    /// Calamity ones and the vanilla ones (fire, frost, poisons, Shadowflame...). Exo Annihilate has no
+    /// page and exists nowhere: not inflicted.
     /// </summary>
     public class ElusiveFeather : ModItem
     {
@@ -748,8 +748,8 @@ namespace CalamityFandom.Content.Items.Weapons.Classless
 namespace CalamityFandom.Content.Buffs
 {
     /// <summary>
-    /// Wiki: Reactive Flames.txt — pas de régénération ; joueur -45 PV/s et -50 % de réduction des dégâts ; ennemi
-    /// -350 PV/s. Infligé pour l'instant par le Reactor Accelerator.
+    /// Wiki: Reactive Flames.txt — no regeneration; player -45 HP/s and -50% damage reduction; enemy
+    /// -350 HP/s. Inflicted for now by the Reactor Accelerator.
     /// </summary>
     public class ReactiveFlames : WikiDebuff
     {
@@ -768,7 +768,7 @@ namespace CalamityFandom.Content.Buffs
 
 namespace CalamityFandom.Content.Projectiles.WikiBG
 {
-    /// <summary>Tête de Yharim du Plumage Pow : aller, retour, cercles de traits auriques.</summary>
+    /// <summary>Plumage Pow Yharim head: out, back, circles of auric bolts.</summary>
     public class PlumageHead : ModProjectile
     {
         public override void SetDefaults()
@@ -819,7 +819,7 @@ namespace CalamityFandom.Content.Projectiles.WikiBG
         }
     }
 
-    /// <summary>Trait aurique (Plumage Pow) : légèrement chercheur.</summary>
+    /// <summary>Auric bolt (Plumage Pow): slightly homing.</summary>
     public class AuricBolt : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -844,7 +844,7 @@ namespace CalamityFandom.Content.Projectiles.WikiBG
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(BuffID.Electrified, 120);
     }
 
-    /// <summary>Boule qui tombe du ciel (Wrecking Ball) : ai[0] = 0 lanceur, 1 distance.</summary>
+    /// <summary>Ball falling from the sky (Wrecking Ball): ai[0] = 0 rogue, 1 ranged.</summary>
     public class FallingWreckingBall : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Items/Weapons/Melee/WreckingBall";
@@ -876,7 +876,7 @@ namespace CalamityFandom.Content.Projectiles.WikiBG
         }
     }
 
-    /// <summary>Vague de gel (Gel Sword) : perce une fois, traverse les blocs, ralentit après le premier ennemi, Slime 5 s.</summary>
+    /// <summary>Gel wave (Gel Sword): pierces once, goes through blocks, slows down after the first enemy, Slime 5 s.</summary>
     public class GelSlash : ModProjectile
     {
         public override void SetDefaults()
@@ -907,7 +907,7 @@ namespace CalamityFandom.Content.Projectiles.WikiBG
         }
     }
 
-    /// <summary>Flamme aux pieds du joueur (Flint) : On Fire! 5 s.</summary>
+    /// <summary>Flame at the player's feet (Flint): On Fire! 5 s.</summary>
     public class FlintFlame : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -934,7 +934,7 @@ namespace CalamityFandom.Content.Projectiles.WikiBG
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(BuffID.OnFire, 300);
     }
 
-    /// <summary>Vague de feu de la Flint chargée : court sur le sol (gravité), meurt contre un mur.</summary>
+    /// <summary>Charged Flint fire wave: runs along the ground (gravity), dies against a wall.</summary>
     public class FlintWave : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -969,7 +969,7 @@ namespace CalamityFandom.Content.Projectiles.WikiBG
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(BuffID.OnFire, 300);
     }
 
-    /// <summary>Antlion de l'Ore Spawner Staff : posé au sol ; toutes les 20 s, creuse 1 s puis ressort avec un minerai.</summary>
+    /// <summary>Ore Spawner Staff antlion: placed on the ground; every 20 s, digs for 1 s then comes out with an ore.</summary>
     public class AntlionBurrower : ModProjectile
     {
         private static readonly int[] VanillaOres =
@@ -1004,7 +1004,7 @@ namespace CalamityFandom.Content.Projectiles.WikiBG
             Projectile.ai[0]++;
             if (Projectile.ai[0] >= 1200f)
             {
-                // Creuse : disparaît une seconde
+                // Digging: vanishes for one second
                 Projectile.alpha = Math.Min(255, Projectile.alpha + 20);
                 if (Main.rand.NextBool(2))
                     Dust.NewDust(Projectile.BottomLeft - new Vector2(0f, 8f), Projectile.width, 8, DustID.Sand);
@@ -1032,7 +1032,7 @@ namespace CalamityFandom.Content.Projectiles.WikiBG
         }
     }
 
-    /// <summary>Cloche de la Christmas Carol : frappée par un fouet du propriétaire, lance une onde.</summary>
+    /// <summary>Christmas Carol bell: hit by one of the owner's whips, sends a wave.</summary>
     public class CarolBell : ModProjectile
     {
         public override void SetStaticDefaults() => ProjectileID.Sets.MinionTargettingFeature[Type] = true;
@@ -1082,7 +1082,7 @@ namespace CalamityFandom.Content.Projectiles.WikiBG
         }
     }
 
-    /// <summary>Onde de la Christmas Carol : cercle qui grandit jusqu'à 300 blocs en 2 s puis s'efface.</summary>
+    /// <summary>Christmas Carol wave: circle that grows up to 300 blocks in 2 s then fades.</summary>
     public class CarolPulse : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -1121,7 +1121,7 @@ namespace CalamityFandom.Content.Projectiles.WikiBG
         }
     }
 
-    /// <summary>Fouet Wrenching whip : 12 de marque, tire vers le joueur les ennemis qui ne sont pas des boss.</summary>
+    /// <summary>Wrenching whip: 12 tag, pulls enemies that are not bosses towards the player.</summary>
     public class WrenchingWhipProj : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Projectiles/WikiBG/Whiphook";
@@ -1166,7 +1166,7 @@ namespace CalamityFandom.Content.Projectiles.WikiBG
         }
     }
 
-    /// <summary>Flèche de glace (Winter Breeze) : Frostburn 5 s, éclate à l'impact.</summary>
+    /// <summary>Ice arrow (Winter Breeze): Frostburn 5 s, shatters on impact.</summary>
     public class WinterIcicle : ModProjectile
     {
         public override string Texture => "CalamityMod/Items/Ammo/IcicleArrow";
@@ -1198,7 +1198,7 @@ namespace CalamityFandom.Content.Projectiles.WikiBG
         }
     }
 
-    /// <summary>Boule de feu du Dart Sun : tourne 3 s (ai[1] = virage par image), puis cherche ; God Slayer Inferno 5 s.</summary>
+    /// <summary>Dart Sun fireball: turns for 3 s (ai[1] = turn per frame), then homes; God Slayer Inferno 5 s.</summary>
     public class GodterminalFireball : ModProjectile
     {
         public override void SetDefaults()
@@ -1225,7 +1225,7 @@ namespace CalamityFandom.Content.Projectiles.WikiBG
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(ModContent.BuffType<CalamityMod.Buffs.DamageOverTime.GodSlayerInferno>(), 300);
     }
 
-    /// <summary>Flèche de glace du Reactor Accelerator : tourne autour de la flèche ai[0] ; Reactive Explosion au contact.</summary>
+    /// <summary>Reactor Accelerator ice arrow: circles around arrow ai[0]; Reactive Explosion on contact.</summary>
     public class WaterfreezeArrow : ModProjectile
     {
         public override string Texture => "CalamityMod/Items/Ammo/IcicleArrow";
@@ -1268,7 +1268,7 @@ namespace CalamityFandom.Content.Projectiles.WikiBG
         }
     }
 
-    /// <summary>Pierre du Reactor Accelerator : tourne autour de la flèche de glace ai[0] (angle ai[1]), puis ricoche 3 fois.</summary>
+    /// <summary>Reactor Accelerator stone: circles around ice arrow ai[0] (angle ai[1]), then ricochets 3 times.</summary>
     public class ReactorStone : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.Boulder;
@@ -1330,7 +1330,7 @@ namespace CalamityFandom.Content.Projectiles.WikiBG
         }
     }
 
-    /// <summary>Fléchette de l'Outplanetary Dartshooter : ai[0] = debuff (Holy Flames, Frostburn, Plague, Brimstone Flames).</summary>
+    /// <summary>Outplanetary Dartshooter dart: ai[0] = debuff (Holy Flames, Frostburn, Plague, Brimstone Flames).</summary>
     public class OutplanetaryDart : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.PoisonDartBlowgun;
@@ -1376,7 +1376,7 @@ namespace CalamityFandom.Content.Projectiles.WikiBG
         }
     }
 
-    /// <summary>Rayon du Vehement Gemstone : file vers sa cible ai[0] (ou tout droit), couleur ai[1].</summary>
+    /// <summary>Vehement Gemstone beam: flies towards its target ai[0] (or straight), colour ai[1].</summary>
     public class GemRay : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -1420,7 +1420,7 @@ namespace CalamityFandom.Content.Projectiles.WikiBG
         }
     }
 
-    /// <summary>Charge du Neuraze : suit le joueur tant que le bouton est tenu ; au relâchement, le rayon.</summary>
+    /// <summary>Neuraze charge: follows the player while the button is held; on release, the beam.</summary>
     public class NeurazeHold : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Items/Weapons/Magic/Neuraze";
@@ -1482,7 +1482,7 @@ namespace CalamityFandom.Content.Projectiles.WikiBG
         }
     }
 
-    /// <summary>Rayon du Neuraze : ai[0] = largeur ; 2400 px, un coup par ennemi.</summary>
+    /// <summary>Neuraze beam: ai[0] = width; 2400 px, one hit per enemy.</summary>
     public class NeurazeBeam : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -1522,7 +1522,7 @@ namespace CalamityFandom.Content.Projectiles.WikiBG
         }
     }
 
-    /// <summary>Bulle de The Watered Pew Pew : courte portée, Crush Depth 5 s.</summary>
+    /// <summary>The Watered Pew Pew bubble: short range, Crush Depth 5 s.</summary>
     public class WateredPopPop : ModProjectile
     {
         public override void SetDefaults()
@@ -1542,7 +1542,7 @@ namespace CalamityFandom.Content.Projectiles.WikiBG
         public override void OnKill(int timeLeft) => Dust.NewDust(Projectile.position, Projectile.width, Projectile.height, DustID.BubbleBurst_Blue);
     }
 
-    /// <summary>Aura de l'Elusive Feather : suit le joueur une demi-seconde ; tous les debuffs qui font des dégâts, 5 s.</summary>
+    /// <summary>Elusive Feather aura: follows the player for half a second; every damaging debuff, 5 s.</summary>
     public class ElusiveAura : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";

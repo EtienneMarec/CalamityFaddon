@@ -13,13 +13,13 @@ using Terraria.GameContent;
 using Terraria.ID;
 using Terraria.ModLoader;
 
-// Armes inventées par le wiki (18/11, suite) : sprites et valeurs des pages, recettes du wiki (WikiRecipes).
+// Weapons invented by the wiki (18/11, continued): sprites and values from the pages, recipes from the wiki (WikiRecipes).
 
 namespace CalamityFandom.Content.Items.Weapons.Magic
 {
     /// <summary>
-    /// Wiki: Smoldering Seahorses.txt — grimoire qui lance des hippocampes enflammés à tête chercheuse ; sans ennemi
-    /// proche, ils tombent et disparaissent.
+    /// Wiki: Smoldering Seahorses.txt — spell tome that throws homing flaming seahorses; with no enemy
+    /// nearby, they fall and vanish.
     /// </summary>
     public class SmolderingSeahorses : ModItem
     {
@@ -49,8 +49,8 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
     }
 
     /// <summary>
-    /// Wiki: Aflaming Crystalliser.txt — orbes d'améthyste enflammées (On Fire! 8 s) qui ondulent et tirent des cristaux
-    /// (70 % des dégâts) ; les cristaux éclatent en éclats qui ricochent (30 %).
+    /// Wiki: Aflaming Crystalliser.txt — flaming amethyst orbs (On Fire! 8 s) that wave and fire crystals
+    /// (70% damage); the crystals burst into shards that ricochet (30%).
     /// </summary>
     public class AflamingCrystalliser : ModItem
     {
@@ -82,8 +82,8 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
     }
 
     /// <summary>
-    /// Wiki: Moonstone Knives.txt — lance 4 ou 5 couteaux d'affilée qui rendent 3 mana chacun au contact et se brisent
-    /// après une courte distance.
+    /// Wiki: Moonstone Knives.txt — throws 4 or 5 knives in a row that restore 3 mana each on contact and break
+    /// after a short distance.
     /// </summary>
     public class MoonstoneKnives : ModItem
     {
@@ -117,7 +117,7 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
     }
 
     /// <summary>
-    /// Wiki: Ethereal Knives.txt — flot de 8 couteaux d'affilée qui rendent 3 mana chacun au contact et explosent.
+    /// Wiki: Ethereal Knives.txt — stream of 8 knives in a row that restore 3 mana each on contact and explode.
     /// </summary>
     public class EtherealKnives : ModItem
     {
@@ -148,8 +148,8 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
     }
 
     /// <summary>
-    /// Wiki: Heavenwing Staff.txt — cinq chauves-souris de feu sacré près du curseur, lancées à peu près vers le bas,
-    /// à travers les blocs, sans percer ; Holy Flames 4 s.
+    /// Wiki: Heavenwing Staff.txt — five holy fire bats near the cursor, launched roughly downwards,
+    /// through blocks, without piercing; Holy Flames 4 s.
     /// </summary>
     public class HeavenwingStaff : ModItem
     {
@@ -194,8 +194,8 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
 namespace CalamityFandom.Content.Items.Weapons.Summon
 {
     /// <summary>
-    /// Wiki: Eye of Light.txt — petit œil qui flotte au-dessus du joueur ; près d'un ennemi, il s'y accroche et fait
-    /// tomber des étoiles sacrées sur lui (pleins dégâts, Holy Flames 3 s).
+    /// Wiki: Eye of Light.txt — small eye that floats above the player; near an enemy, it latches on and makes
+    /// holy stars fall on it (full damage, Holy Flames 3 s).
     /// </summary>
     public class EyeofLight : ModItem
     {
@@ -234,8 +234,8 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
     }
 
     /// <summary>
-    /// Wiki: Wooden Butterfly Staff.txt — papillons qui ne prennent pas de place de sbire (3 au plus), suivent le joueur et
-    /// chargent les ennemis trois fois, puis disparaissent.
+    /// Wiki: Wooden Butterfly Staff.txt — butterflies that take no minion slot (3 at most), follow the player and
+    /// charge enemies three times, then vanish.
     /// </summary>
     public class WoodenButterflyStaff : ModItem
     {
@@ -263,7 +263,7 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
 
         public override bool Shoot(Player player, EntitySource_ItemUse_WithAmmo source, Vector2 position, Vector2 velocity, int type, int damage, float knockback)
         {
-            // Trois au plus : le plus ancien disparaît
+            // Three at most: the oldest vanishes
             int count = 0, oldest = -1;
             foreach (var p in Main.ActiveProjectiles)
                 if (p.owner == player.whoAmI && p.type == type)
@@ -285,8 +285,8 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
 namespace CalamityFandom.Content.Items.Weapons.Rogue
 {
     /// <summary>
-    /// Wiki: Crustalline.txt — dague qui fait un tour autour du joueur puis tombe et se plante dans les blocs (bruit de
-    /// cristal) ; Vaporfied 1,5 s ; frappe furtive : la dague éclate en fragments au bout de 30 images.
+    /// Wiki: Crustalline.txt — dagger that circles the player once then falls and sticks in blocks (crystal
+    /// sound); Vaporfied 1.5 s; stealth strike: the dagger bursts into fragments after 30 frames.
     /// </summary>
     public class Crustalline : RogueWeapon
     {
@@ -310,7 +310,7 @@ namespace CalamityFandom.Content.Items.Weapons.Rogue
             Item.shootSpeed = 12f;
         }
 
-        // 8 % de critique (4 de base + 4)
+        // 8% crit (4 base + 4)
         public override void ModifyWeaponCrit(Player player, ref float crit) => crit += 4;
 
         public override bool Shoot(Player player, EntitySource_ItemUse_WithAmmo source, Vector2 position, Vector2 velocity, int type, int damage, float knockback)
@@ -326,9 +326,9 @@ namespace CalamityFandom.Content.Items.Weapons.Rogue
 namespace CalamityFandom.Content.Items.Weapons.Rogue
 {
     /// <summary>
-    /// Wiki: Wulfrum Shock Cutter.txt — rafales de 3 cutters soumis à la gravité, sans percer ; clic droit maintenu : les
-    /// cutters en vol reviennent ; frappe furtive : cutters lumineux, plus rapides, qui frappent deux fois (80 % chacun).
-    /// TODO : butin de The Inventors (boss inventé par le wiki, pas encore dans le mod).
+    /// Wiki: Wulfrum Shock Cutter.txt — bursts of 3 cutters affected by gravity, without piercing; right click held: the
+    /// cutters in flight come back; stealth strike: glowing cutters, faster, that hit twice (80% each).
+    /// TODO: loot of The Inventors (boss invented by the wiki, not in the mod yet).
     /// </summary>
     public class WulfrumShockCutter : RogueWeapon
     {
@@ -363,7 +363,7 @@ namespace CalamityFandom.Content.Items.Weapons.Rogue
         {
             if (player.altFunctionUse == 2)
             {
-                // Aimante les cutters en vol vers le joueur
+                // Pulls the cutters in flight towards the player
                 foreach (var p in Main.ActiveProjectiles)
                     if (p.owner == player.whoAmI && p.type == type)
                     {
@@ -406,7 +406,7 @@ namespace CalamityFandom.Content.Buffs
 
 namespace CalamityFandom.Content.Projectiles.Weapons1118b
 {
-    /// <summary>Hippocampe enflammé : cherche les ennemis à 500 px ; sinon tombe et disparaît.</summary>
+    /// <summary>Flaming seahorse: homes on enemies within 500 px; otherwise falls and vanishes.</summary>
     public class CinderSeahorse : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Projectiles/Magic/CinderSeahorse";
@@ -451,7 +451,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1118b
         }
     }
 
-    /// <summary>Orbe d'améthyste enflammée : ondule, tire un cristal toutes les 20 images ; On Fire! 8 s.</summary>
+    /// <summary>Flaming amethyst orb: waves, fires a crystal every 20 frames; On Fire! 8 s.</summary>
     public class AmethystOrb : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -467,7 +467,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1118b
 
         public override void AI()
         {
-            // Trajet en vague autour de la direction de départ
+            // Wave path around the starting direction
             Projectile.ai[0]++;
             Vector2 forward = Projectile.velocity.SafeNormalize(Vector2.UnitX);
             Projectile.position += forward.RotatedBy(MathHelper.PiOver2) * (float)Math.Cos(Projectile.ai[0] * 0.2f) * 3f;
@@ -489,7 +489,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1118b
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(BuffID.OnFire, 480);
     }
 
-    /// <summary>Cristal de l'orbe : éclate au contact en 3 éclats qui ricochent (30 % des dégâts de l'arme).</summary>
+    /// <summary>Orb crystal: bursts on contact into 3 shards that ricochet (30% of the weapon's damage).</summary>
     public class OrbCrystal : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.CrystalShard;
@@ -512,7 +512,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1118b
             SoundEngine.PlaySound(SoundID.Item27 with { Volume = 0.4f }, Projectile.Center);
             if (Projectile.owner != Main.myPlayer || Projectile.ai[0] == 1f)
                 return;
-            // 30 % / 70 % des dégâts du cristal
+            // 30% / 70% of the crystal's damage
             for (int i = 0; i < 3; i++)
             {
                 int p = Projectile.NewProjectile(Projectile.GetSource_FromThis(), Projectile.Center, Main.rand.NextVector2CircularEdge(6f, 6f), Type,
@@ -527,7 +527,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1118b
 
         public override bool OnTileCollide(Vector2 oldVelocity)
         {
-            // Les éclats ricochent
+            // The shards ricochet
             if (Projectile.ai[0] != 1f)
                 return true;
             if (Projectile.velocity.X != oldVelocity.X)
@@ -538,7 +538,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1118b
         }
     }
 
-    /// <summary>Couteau de pierre de lune : rend 3 mana au contact, se brise vite.</summary>
+    /// <summary>Moonstone knife: restores 3 mana on contact, breaks quickly.</summary>
     public class MoonstoneKnife : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Projectiles/Magic/MoonstoneKnife";
@@ -572,7 +572,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1118b
         }
     }
 
-    /// <summary>Couteau éthéré : rend 3 mana et explose au contact (80 px).</summary>
+    /// <summary>Ethereal knife: restores 3 mana and explodes on contact (80 px).</summary>
     public class EtherealKnife : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Projectiles/Magic/EtherealKnife";
@@ -612,7 +612,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1118b
         }
     }
 
-    /// <summary>Chauve-souris de feu sacré : traverse les blocs, ne perce pas, Holy Flames 4 s (texture de la Hellwing).</summary>
+    /// <summary>Holy fire bat: goes through blocks, does not pierce, Holy Flames 4 s (Hellwing texture).</summary>
     public class HeavenwingBat : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.Hellwing;
@@ -648,7 +648,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1118b
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(ModContent.BuffType<HolyFlames>(), 240);
     }
 
-    /// <summary>Œil de lumière : flotte au-dessus du joueur, s'accroche à l'ennemi le plus proche et fait tomber des étoiles.</summary>
+    /// <summary>Eye of light: floats above the player, latches onto the nearest enemy and makes stars fall.</summary>
     public class EyeofLightMinion : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Projectiles/Summon/EyeofLightMinion";
@@ -691,7 +691,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1118b
             Projectile.spriteDirection = owner.direction;
             if (target == null || Projectile.owner != Main.myPlayer || ++Projectile.ai[0] < 12f)
                 return;
-            // Étoile qui tombe sur la cible (pleins dégâts)
+            // Star falling on the target (full damage)
             Projectile.ai[0] = 0f;
             Vector2 sky = target.Center + new Vector2(Main.rand.Next(-80, 81), -500f);
             Projectile.NewProjectile(Projectile.GetSource_FromThis(), sky, (target.Center - sky).SafeNormalize(Vector2.UnitY) * 18f,
@@ -699,7 +699,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1118b
         }
     }
 
-    /// <summary>Étoile de l'Eye of Light (texture de l'étoile du Hallow) : Holy Flames 3 s.</summary>
+    /// <summary>Eye of Light star (Hallow star texture): Holy Flames 3 s.</summary>
     public class LightStar : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.HallowStar;
@@ -724,7 +724,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1118b
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(ModContent.BuffType<HolyFlames>(), 180);
     }
 
-    /// <summary>Papillon du Wooden Butterfly Staff : suit le joueur, charge les ennemis trois fois puis disparaît (pas de place de sbire).</summary>
+    /// <summary>Wooden Butterfly Staff butterfly: follows the player, charges enemies three times then vanishes (no minion slot).</summary>
     public class ButterflyStaffMinion : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Projectiles/Summon/ButterflyStaffMinion";
@@ -768,7 +768,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1118b
 
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone)
         {
-            // Recule pour recharger
+            // Backs off to charge again
             Projectile.velocity = -Projectile.velocity * 0.8f;
         }
 
@@ -781,7 +781,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1118b
         }
     }
 
-    /// <summary>Cutter Wulfrum : 5 mises à jour par image, gravité, ne perce pas (deux coups en frappe furtive), revient sur ai[1] = 1.</summary>
+    /// <summary>Wulfrum cutter: 5 updates per frame, gravity, does not pierce (two hits as a stealth strike), returns when ai[1] = 1.</summary>
     public class ShockCutter : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Items/Weapons/Rogue/WulfrumShockCutter";
@@ -825,7 +825,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1118b
         public override Color? GetAlpha(Color lightColor) => Projectile.Calamity().stealthStrike ? new Color(200, 255, 230, 200) : null;
     }
 
-    /// <summary>Dague du Crustalline : un tour autour du joueur, puis tombe et se plante dans les blocs ; éclate en frappe furtive.</summary>
+    /// <summary>Crustalline dagger: circles the player once, then falls and sticks in blocks; bursts as a stealth strike.</summary>
     public class CrustallineDagger : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Items/Weapons/Rogue/Crustalline";
@@ -856,7 +856,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1118b
                 return;
             if (++Projectile.ai[0] <= 40f)
             {
-                // Un tour autour du joueur (40 images), à 70 px
+                // One turn around the player (40 frames), at 70 px
                 float angle = Projectile.velocity.ToRotation() + MathHelper.TwoPi * Projectile.ai[0] / 40f;
                 Vector2 pos = owner.Center + angle.ToRotationVector2() * 70f;
                 Projectile.rotation = angle + MathHelper.PiOver2 + MathHelper.PiOver4;

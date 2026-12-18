@@ -7,10 +7,10 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki: Wulfrum Leech Dagger.txt — épée courte consommable inventée par le Fandom (pile de 999) : toujours 1 dégât, pas de
-    /// critique, et chaque coup retire 0,5 % de la vie max de l'ennemi sans défense ni réduction (comme la Coldheart Icicle
-    /// de Calamity) ; seulement la tête des vers, pas les mannequins. Shortflurry : non consommable 3 s (effet
-    /// « unconsumable » de la page Shortstrike).
+    /// Wiki: Wulfrum Leech Dagger.txt — consumable shortsword invented by the Fandom (stack of 999): always 1 damage, no
+    /// crit, and each hit removes 0.5% of the enemy's max life ignoring defense and reduction (like Calamity's
+    /// Coldheart Icicle); only the head of worms, not target dummies. Shortflurry: unconsumable for 3 s ("unconsumable"
+    /// effect of the Shortstrike page).
     /// </summary>
     public class WulfrumLeechDagger : ModItem
     {
@@ -36,10 +36,10 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
             Item.rare = ItemRarityID.Blue;
         }
 
-        // « Shortflurry attacks make the weapon unconsumable for 3 seconds »
+        // "Shortflurry attacks make the weapon unconsumable for 3 seconds"
         public override bool ConsumeItem(Player player) => !player.GetModPlayer<ShortstrikePlayer>().Unconsumable;
 
-        // « does not benefit from increased damage or critical strike chance »
+        // "does not benefit from increased damage or critical strike chance"
         public override void ModifyWeaponCrit(Player player, ref float crit) => crit = 0f;
     }
 }
@@ -48,7 +48,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
 {
     using global::CalamityFandom.Content.Items.Weapons.Melee;
 
-    /// <summary>Estoc de la Wulfrum Leech Dagger : 1 dégât, puis 0,5 % de la vie max retiré à part.</summary>
+    /// <summary>Wulfrum Leech Dagger thrust: 1 damage, then 0.5% of max life removed separately.</summary>
     public class WulfrumLeechDaggerProj : LegacyShortswordProj
     {
         protected override int ItemType => ModContent.ItemType<WulfrumLeechDagger>();
@@ -62,7 +62,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
 
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone)
         {
-            // Tête des vers seulement ; ni les mannequins ni ce qui ne peut pas prendre de dégâts
+            // Worm heads only; neither target dummies nor what cannot take damage
             bool segment = target.realLife >= 0 && target.realLife != target.whoAmI;
             if (Projectile.owner != Main.myPlayer || segment || target.immortal || target.dontTakeDamage || target.type == NPCID.TargetDummy || !target.active)
                 return;

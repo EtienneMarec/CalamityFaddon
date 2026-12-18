@@ -12,11 +12,11 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki: Gravitonomy Pike.txt — lance « Exo » : chaque coup tire un rayon (« exo pike beam ») qui traverse les murs et
-    /// cherche un peu les ennemis ; près d'un ennemi ou en le touchant, il se divise en rayons qui cherchent les ennemis
-    /// proches. Frapper avec la lance attire les ennemis proches. Lance et rayons ignorent l'invulnérabilité des PNJ et
-    /// infligent Exo Freeze 0,5 s, Holy Flames 2 s, Frostburn 2,5 s et On Fire! 3 s. Valeurs de l'infobox.
-    /// [choix] Division : 3 rayons à 50 % des dégâts, une seule fois par rayon ; attraction : 25 blocs, pas les boss.
+    /// Wiki: Gravitonomy Pike.txt — "Exo" spear: each stab fires a beam ("exo pike beam") that goes through walls and
+    /// homes slightly on enemies; near an enemy or on hitting it, it splits into beams that home on nearby
+    /// enemies. Hitting with the spear pulls in nearby enemies. Spear and beams ignore NPC invulnerability and
+    /// inflict Exo Freeze 0.5 s, Holy Flames 2 s, Frostburn 2.5 s and On Fire! 3 s. Infobox values.
+    /// [choix] Split: 3 beams at 50% damage, only once per beam; pull: 25 blocks, not bosses.
     /// </summary>
     public class GravitonomyPike : ModItem
     {
@@ -56,7 +56,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
             return false;
         }
 
-        /// <summary>Les quatre debuffs de la page (lance et rayons).</summary>
+        /// <summary>The page's four debuffs (spear and beams).</summary>
         public static void Inflict(NPC target)
         {
             target.AddBuff(ModContent.BuffType<ExoFreeze>(), 30);
@@ -69,7 +69,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
 
 namespace CalamityFandom.Content.Projectiles.Melee
 {
-    /// <summary>Lance de la Gravitonomy Pike : attire les ennemis proches vers celui qu'elle touche.</summary>
+    /// <summary>Gravitonomy Pike spear: pulls nearby enemies towards the one it hits.</summary>
     public class GravitonomyPikeProj : BaseSpearProjectile
     {
         private const float PullRange = 25 * 16f;
@@ -90,7 +90,7 @@ namespace CalamityFandom.Content.Projectiles.Melee
             Projectile.ignoreWater = true;
             Projectile.penetrate = -1;
             Projectile.ownerHitCheck = true;
-            // « Ignores immunity frames » : invulnérabilité propre à ce projectile
+            // "Ignores immunity frames": invulnerability local to this projectile
             Projectile.usesLocalNPCImmunity = true;
             Projectile.localNPCHitCooldown = 6;
         }
@@ -107,7 +107,7 @@ namespace CalamityFandom.Content.Projectiles.Melee
             Items.Weapons.Melee.GravitonomyPike.Inflict(target);
             if (Main.netMode == NetmodeID.MultiplayerClient)
                 return;
-            // « Hitting enemies with the pike sucks in all nearby enemies »
+            // "Hitting enemies with the pike sucks in all nearby enemies"
             foreach (var n in Main.ActiveNPCs)
             {
                 if (n.whoAmI == target.whoAmI || n.boss || n.friendly || n.knockBackResist <= 0f || !n.WithinRange(target.Center, PullRange))
@@ -119,8 +119,8 @@ namespace CalamityFandom.Content.Projectiles.Melee
     }
 
     /// <summary>
-    /// Rayon de la Gravitonomy Pike : traverse les murs, cherche un peu les ennemis ; à moins de 8 blocs d'un ennemi (ou en le
-    /// touchant), se divise en 3 rayons qui cherchent les ennemis proches (ai[0] = 1 : rayon issu d'une division).
+    /// Gravitonomy Pike beam: goes through walls, homes slightly on enemies; within 8 blocks of an enemy (or on
+    /// hitting it), splits into 3 beams that home on nearby enemies (ai[0] = 1: beam produced by a split).
     /// </summary>
     public class GravitonomyBeam : ModProjectile
     {
@@ -146,7 +146,7 @@ namespace CalamityFandom.Content.Projectiles.Melee
         {
             Projectile.rotation = Projectile.velocity.ToRotation() + MathHelper.PiOver4;
             Lighting.AddLight(Projectile.Center, Main.hslToRgb((Main.GlobalTimeWrappedHourly * 0.5f) % 1f, 0.8f, 0.5f).ToVector3() * 0.5f);
-            // Cherche faiblement (fort pour les rayons issus d'une division)
+            // Homes weakly (strongly for beams produced by a split)
             CalamityUtils.HomeInOnNPC(Projectile, true, Child ? 500f : 300f, Child ? 14f : 12f, Child ? 12f : 40f);
             if (!Child && Projectile.owner == Main.myPlayer && Projectile.localAI[0] == 0f)
                 foreach (var n in Main.ActiveNPCs)

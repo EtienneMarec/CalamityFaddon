@@ -8,9 +8,9 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Weapons.Ranged
 {
     /// <summary>
-    /// Wiki: Porpoise Pistol.txt — pistolet lâché par les Dolphins en Hardmode : tire un trait d'énergie bleu qui rebondit
-    /// sur les blocs et traverse 2 ennemis, en ignorant une partie de leur temps d'invulnérabilité. [choix] Pas de
-    /// munition (l'infobox n'en donne pas) ; 3 rebonds au plus ; touche 3 ennemis (traverse les 2 premiers).
+    /// Wiki: Porpoise Pistol.txt — pistol dropped by Dolphins in Hardmode: fires a blue energy bolt that bounces
+    /// off blocks and pierces 2 enemies, ignoring part of their invulnerability time. [choix] No
+    /// ammo (the infobox gives none); 3 bounces at most; hits 3 enemies (pierces the first 2).
     /// </summary>
     public class PorpoisePistol : ModItem
     {
@@ -40,7 +40,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
 
 namespace CalamityFandom.Content.Projectiles.Ranged
 {
-    /// <summary>« Proporse Bolt » (sprite du wiki) : rebondit sur les blocs, traverse 2 ennemis.</summary>
+    /// <summary>"Proporse Bolt" (wiki sprite): bounces off blocks, pierces 2 enemies.</summary>
     public class ProporseBolt : ModProjectile
     {
         public const int MaxBounces = 3;

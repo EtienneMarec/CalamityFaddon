@@ -9,14 +9,14 @@ using Terraria.DataStructures;
 using Terraria.ID;
 using Terraria.ModLoader;
 
-// Lot T (19/11) : objets du wiki fabricables aux premières étapes de l'Aquatic Hypercomputer (recettes du wiki).
+// Batch T (19/11): wiki items craftable at the first stages of the Aquatic Hypercomputer (wiki recipes).
 
 namespace CalamityFandom.Content.Items.Weapons.Ranged
 {
     /// <summary>
-    /// Wiki: Microhavoc.txt — lance-flammes : rayon de Brimstone Flames (4 s) qui perce les ennemis et traverse 2 blocs ;
-    /// la cadence ne dépend pas des modificateurs. Amélioration du Spark Spreader. [choix] Utilise du gel comme les
-    /// lance-flammes de Terraria.
+    /// Wiki: Microhavoc.txt — flamethrower: Brimstone Flames beam (4 s) that pierces enemies and goes through 2 blocks;
+    /// the fire rate does not depend on modifiers. Upgrade of the Spark Spreader. [choix] Uses gel like
+    /// Terraria's flamethrowers.
     /// </summary>
     public class Microhavoc : ModItem
     {
@@ -50,7 +50,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
             type = ModContent.ProjectileType<BrimstoneBeam>();
     }
 
-    /// <summary>Wiki: Frightshooter.txt — salves de 3 fléchettes très rapides qui infligent Brimstone Flames (3 s).</summary>
+    /// <summary>Wiki: Frightshooter.txt — bursts of 3 very fast darts that inflict Brimstone Flames (3 s).</summary>
     public class Frightshooter : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;
@@ -88,7 +88,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
         }
     }
 
-    /// <summary>Tirs qui infligent Brimstone Flames 3 s (Frightshooter).</summary>
+    /// <summary>Shots that inflict Brimstone Flames 3 s (Frightshooter).</summary>
     public class BrimstoneShot : GlobalProjectile
     {
         public override bool InstancePerEntity => true;
@@ -102,9 +102,9 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
     }
 
     /// <summary>
-    /// Wiki: Crystallic Coin Gun.txt — tire des pièces qui explosent en éclats de cristal (20 dégâts chacun, toujours) ;
-    /// table de la page : cuivre 40 / explosion 10 / 0 éclat, argent 60 / 15 / 2, or 100 / 25 / 5, platine 200 / 50 / 10 ;
-    /// Frostburn 5 s (argent), 10 s (or, platine).
+    /// Wiki: Crystallic Coin Gun.txt — fires coins that explode into crystal shards (20 damage each, always);
+    /// page table: copper 40 / explosion 10 / 0 shards, silver 60 / 15 / 2, gold 100 / 25 / 5, platinum 200 / 50 / 10;
+    /// Frostburn 5 s (silver), 10 s (gold, platinum).
     /// </summary>
     public class CrystallicCoinGun : ModItem
     {
@@ -146,7 +146,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
         }
     }
 
-    /// <summary>Pièce du Crystallic Coin Gun (Tier 1 à 4) : explosion et éclats en disparaissant, Frostburn selon la pièce.</summary>
+    /// <summary>Crystallic Coin Gun coin (Tier 1 to 4): explosion and shards when vanishing, Frostburn depending on the coin.</summary>
     public class CrystallicCoin : GlobalProjectile
     {
         public override bool InstancePerEntity => true;
@@ -175,8 +175,8 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
 namespace CalamityFandom.Content.Items.Accessories
 {
     /// <summary>
-    /// Wiki: Landscapist Mobilite Fragment.txt — ruée de 25 blocs qui sème des feuilles (Plague 1 s), seulement en touchant un
-    /// bloc et hors des liquides. [choix] Double appui gauche/droite ; 1 s d'attente ; 6 feuilles à 30 dégâts.
+    /// Wiki: Landscapist Mobilite Fragment.txt — 25-block dash that sows leaves (Plague 1 s), only while touching a
+    /// block and out of liquids. [choix] Double tap left/right; 1 s cooldown; 6 leaves at 30 damage.
     /// </summary>
     public class LandscapistMobiliteFragment : ModItem
     {
@@ -194,8 +194,8 @@ namespace CalamityFandom.Content.Items.Accessories
     }
 
     /// <summary>
-    /// Wiki: Seascapist Mobilite Fragment.txt — ruée de 25 blocs qui crée des vagues (Suffocation 2 s), seulement entièrement
-    /// sous l'eau. [choix] Comme la Landscapist.
+    /// Wiki: Seascapist Mobilite Fragment.txt — 25-block dash that creates waves (Suffocation 2 s), only when fully
+    /// underwater. [choix] Like the Landscapist.
     /// </summary>
     public class SeascapistMobiliteFragment : ModItem
     {
@@ -212,7 +212,7 @@ namespace CalamityFandom.Content.Items.Accessories
         public override void UpdateAccessory(Player player, bool hideVisual) => player.GetModPlayer<MobiliteDashPlayer>().Sea = true;
     }
 
-    /// <summary>Ruées des Mobilite Fragments : double appui à gauche ou à droite, 25 blocs en 20 images.</summary>
+    /// <summary>Mobilite Fragment dashes: double tap left or right, 25 blocks in 20 frames.</summary>
     public class MobiliteDashPlayer : ModPlayer
     {
         public bool Land, Sea;
@@ -254,10 +254,10 @@ namespace CalamityFandom.Content.Items.Accessories
     }
 
     /// <summary>
-    /// Wiki: Shatterspectre Tracers.txt — 10 défense, +2 PV/s, +10 % de vitesse, course très rapide (30 mph), toutes les
-    /// attaques infligent Crush Depth, une fée tire des pétales chercheurs. Amélioration des Fairy Boots et des Hellfire
-    /// Treads. [choix] Crush Depth 2 s ; fée : 25 dégâts toutes les 40 images. « Water and ice debuffs are stronger » n'est
-    /// pas fait (pas de règle commune pour ces debuffs).
+    /// Wiki: Shatterspectre Tracers.txt — 10 defense, +2 HP/s, +10% speed, very fast running (30 mph), all
+    /// attacks inflict Crush Depth, a fairy fires homing petals. Upgrade of the Fairy Boots and the Hellfire
+    /// Treads. [choix] Crush Depth 2 s; fairy: 25 damage every 40 frames. "Water and ice debuffs are stronger" is
+    /// not done (no common rule for these debuffs).
     /// </summary>
     public class ShatterspectreTracers : ModItem
     {
@@ -306,7 +306,7 @@ namespace CalamityFandom.Content.Items.Accessories
 
 namespace CalamityFandom.Content.Projectiles.Weapons1119p
 {
-    /// <summary>Rayon de Brimstone Flames du Microhavoc : perce les ennemis, traverse 2 blocs.</summary>
+    /// <summary>Microhavoc Brimstone Flames beam: pierces enemies, goes through 2 blocks.</summary>
     public class BrimstoneBeam : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -345,7 +345,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119p
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(ModContent.BuffType<BrimstoneFlames>(), 240);
     }
 
-    /// <summary>Explosion de pièce du Crystallic Coin Gun.</summary>
+    /// <summary>Crystallic Coin Gun coin explosion.</summary>
     public class CoinBurst : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -370,7 +370,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119p
         }
     }
 
-    /// <summary>Éclat de cristal d'une pièce : 20 dégâts, toujours.</summary>
+    /// <summary>Coin crystal shard: 20 damage, always.</summary>
     public class CoinCrystal : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.CrystalShard;
@@ -387,7 +387,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119p
         public override void AI() => Projectile.rotation = Projectile.velocity.ToRotation() + MathHelper.PiOver2;
     }
 
-    /// <summary>Traînée des Mobilite Fragments : ai[0] = 0 feuilles (Plague 1 s), 1 vague (Suffocation 2 s).</summary>
+    /// <summary>Mobilite Fragments trail: ai[0] = 0 leaves (Plague 1 s), 1 wave (Suffocation 2 s).</summary>
     public class MobiliteTrail : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -420,7 +420,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119p
         }
     }
 
-    /// <summary>Fée des Shatterspectre Tracers : suit le joueur, tire un pétale chercheur toutes les 40 images.</summary>
+    /// <summary>Shatterspectre Tracers fairy: follows the player, fires a homing petal every 40 frames.</summary>
     public class SpectreFairy : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.FairyQueenMagicItemShot;
@@ -453,7 +453,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119p
         public override bool PreDraw(ref Color lightColor) => false;
     }
 
-    /// <summary>Pétale chercheur de la fée.</summary>
+    /// <summary>Fairy's homing petal.</summary>
     public class FairyPetal : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";

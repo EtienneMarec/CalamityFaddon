@@ -12,13 +12,13 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Weapons.Summon.Inflator
 {
     /// <summary>
-    /// Wiki: The Inflator_s Controller.txt — arme d'invocation de Hardmode lâchée par The Plaguebringer Goliath (butin de
-    /// la page). Tenue, Bloonarius flotte au-dessus du joueur ; maintenir le clic charge 30 bloons (Bloonarius tremble une
-    /// fois plein) qui sont crachés au relâchement. Le type des bloons dépend de la vie du joueur (tableau de la page).
-    /// [choix] Un bloon stocké toutes les 10 images (temps d'utilisation) : charge complète en 5 s ; relâché avant, il
-    /// crache ce qu'il a. 50 de mana au début de la charge. Les bloons ne se divisent qu'en touchant un ennemi (pas un
-    /// bloc) et plus aucun petit bloon n'apparaît au-delà de 250 bloons du joueur. DDT : +45 dégâts des sbires contre la
-    /// cible pendant 5 s. Images des bloons : dessins provisoires (docs/SPRITES.md).
+    /// Wiki: The Inflator_s Controller.txt — Hardmode summon weapon dropped by The Plaguebringer Goliath (the page's
+    /// loot). Held, Bloonarius floats above the player; holding the click charges 30 bloons (Bloonarius shakes once
+    /// full) which are spat out on release. The bloon type depends on the player's life (the page's table).
+    /// [choix] One bloon stored every 10 frames (use time): full charge in 5 s; released earlier, it
+    /// spits what it has. 50 mana at the start of the charge. Bloons only split when hitting an enemy (not a
+    /// block) and no more small bloons appear beyond 250 bloons from the player. DDT: +45 minion damage against the
+    /// target for 5 s. Bloon images: placeholder drawings (docs/SPRITES.md).
     /// </summary>
     public class TheInflatorsController : ModItem
     {
@@ -57,7 +57,7 @@ namespace CalamityFandom.Content.Items.Weapons.Summon.Inflator
                 Projectile.NewProjectile(player.GetSource_ItemUse(Item), player.Center - new Vector2(0f, 120f), Vector2.Zero, type, 0, 0f, player.whoAmI);
         }
 
-        /// <summary>Chances de la page (100 %, 75 %, 50 %, 25 % de vie) et limites, par type : MOAB, BFB, ZOMG, DDT, BAD.</summary>
+        /// <summary>The page's chances (100%, 75%, 50%, 25% life) and limits, per type: MOAB, BFB, ZOMG, DDT, BAD.</summary>
         private static readonly (Bloon.Kind kind, int limit, float[] chance)[] Table =
         {
             (Bloon.Kind.BAD, 1, new[] { 0f, 0.0243f, 0.0861f, 0.1212f }),
@@ -74,7 +74,7 @@ namespace CalamityFandom.Content.Items.Weapons.Summon.Inflator
             return MathHelper.Lerp(c[a], c[b], pos - a);
         }
 
-        /// <summary>Tire le type de chaque bloon stocké (céramiques remplacées selon la vie du joueur).</summary>
+        /// <summary>Rolls the type of each stored bloon (ceramics replaced depending on the player's life).</summary>
         public static List<Bloon.Kind> Roll(int count, float lifeRatio)
         {
             var result = new List<Bloon.Kind>();
@@ -98,7 +98,7 @@ namespace CalamityFandom.Content.Items.Weapons.Summon.Inflator
                 int i = result.IndexOf(Bloon.Kind.Ceramic);
                 result[i >= 0 ? i : 0] = k;
             }
-            // Au moins un DDT, et au moins un ZOMG à 25 % de vie ou moins (page).
+            // At least one DDT, and at least one ZOMG at 25% life or less (page).
             Guarantee(Bloon.Kind.DDT);
             if (lifeRatio <= 0.25f)
                 Guarantee(Bloon.Kind.ZOMG);
@@ -117,7 +117,7 @@ namespace CalamityFandom.Content.Items.Weapons.Summon.Inflator
         }
     }
 
-    /// <summary>Bloonarius : flotte au-dessus du joueur tant que l'arme est tenue ; grossit en se remplissant, tremble plein.</summary>
+    /// <summary>Bloonarius: floats above the player while the weapon is held; grows as it fills up, shakes when full.</summary>
     public class BloonariusMinion : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Items/Weapons/Summon/Inflator/Bloonarius";
@@ -169,7 +169,7 @@ namespace CalamityFandom.Content.Items.Weapons.Summon.Inflator
         }
     }
 
-    /// <summary>Charge invisible : compte les bloons stockés (ai[0]) tant que le clic est tenu, puis les crache.</summary>
+    /// <summary>Invisible charge: counts stored bloons (ai[0]) while the click is held, then spits them out.</summary>
     public class InflatorCharge : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Items/Weapons/Summon/Inflator/BloonSmall";
@@ -229,7 +229,7 @@ namespace CalamityFandom.Content.Items.Weapons.Summon.Inflator
         }
     }
 
-    /// <summary>Bloon craché par Bloonarius ; ai[0] = type, ai[1] = dégâts de l'arme (pour les bloons qui en sortent).</summary>
+    /// <summary>Bloon spat by Bloonarius; ai[0] = type, ai[1] = weapon damage (for the bloons coming out of it).</summary>
     public class Bloon : ModProjectile
     {
         public enum Kind { Small, Ceramic, MOAB, BFB, ZOMG, DDT, BAD }
@@ -303,7 +303,7 @@ namespace CalamityFandom.Content.Items.Weapons.Summon.Inflator
                 Vector2 size = Blimp ? new Vector2(40f, 20f) * Scale : new Vector2(14f, 16f) * Scale;
                 Projectile.Resize((int)size.X, (int)size.Y);
             }
-            // BFB et DDT cherchent un ennemi (page).
+            // BFB and DDT home on an enemy (page).
             if (Type_ == Kind.BFB || Type_ == Kind.DDT)
             {
                 NPC target = Projectile.FindTargetWithinRange(600f);
@@ -381,7 +381,7 @@ namespace CalamityFandom.Content.Items.Weapons.Summon.Inflator
         }
     }
 
-    /// <summary>Nuage de peste du ZOMG : 80 % des dégâts, Plague et Sulphuric Poisoning 3 s.</summary>
+    /// <summary>ZOMG plague cloud: 80% damage, Plague and Sulphuric Poisoning 3 s.</summary>
     public class BloonPlagueCloud : ModProjectile
     {
         public override string Texture => $"Terraria/Images/Projectile_{ProjectileID.ToxicCloud}";
@@ -417,7 +417,7 @@ namespace CalamityFandom.Content.Items.Weapons.Summon.Inflator
         }
     }
 
-    /// <summary>Éclat du BAD : ralentit et reste sur place 3 s (90 % des dégâts).</summary>
+    /// <summary>BAD shard: slows down and stays in place for 3 s (90% damage).</summary>
     public class BloonShrapnel : ModProjectile
     {
         public override string Texture => $"Terraria/Images/Projectile_{ProjectileID.CrystalShard}";
@@ -443,7 +443,7 @@ namespace CalamityFandom.Content.Items.Weapons.Summon.Inflator
         public override Color? GetAlpha(Color lightColor) => new Color(200, 140, 255, 200);
     }
 
-    /// <summary>Marque du DDT : +45 dégâts des sbires contre la cible.</summary>
+    /// <summary>DDT mark: +45 minion damage against the target.</summary>
     public class BloonDDTMark : GlobalNPC
     {
         public int Timer;

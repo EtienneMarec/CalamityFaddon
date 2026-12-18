@@ -16,13 +16,13 @@ using Terraria.GameContent;
 using Terraria.ID;
 using Terraria.ModLoader;
 
-// Lot AS (20/11) : objets que le butin du wiki donne à des PNJ existants (Plaguebringer Goliath, Providence, Crabulon,
-// Present Mimic, Snow Balla, Cosmic Elemental, ennemis mécaniques...) : le butin s'ajoute tout seul (WikiLoot) dès que
-// l'objet existe.
+// Batch AS (20/11): items that the wiki loot gives to existing NPCs (Plaguebringer Goliath, Providence, Crabulon,
+// Present Mimic, Snow Balla, Cosmic Elemental, mechanical enemies...): the loot is added automatically (WikiLoot) as soon as
+// the item exists.
 
 namespace CalamityFandom.Content.Items.Weapons.Ranged
 {
-    /// <summary>Wiki: Cent Striker.txt — « juste un lance-pièces normal », le plus faible (ennemis de surface, 0,5 %).</summary>
+    /// <summary>Wiki: Cent Striker.txt — "just a normal coin gun", the weakest (surface enemies, 0.5%).</summary>
     public class CentStriker : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;
@@ -48,8 +48,8 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
     }
 
     /// <summary>
-    /// Wiki: Holy Purge.txt — lance-flammes : long jet de flammes orange et jaunes qui traversent tout mais pas les blocs,
-    /// Holy Flames 3 s ; 90 % de chances de ne pas consommer le gel (Providence).
+    /// Wiki: Holy Purge.txt — flamethrower: long stream of orange and yellow flames that go through everything but not blocks,
+    /// Holy Flames 3 s; 90% chance not to consume gel (Providence).
     /// </summary>
     public class HolyPurge : ModItem
     {
@@ -87,9 +87,9 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
 namespace CalamityFandom.Content.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki: Holiday Halberd.txt — chaque coup lance un sac cadeau qui rebondit (rouge 2 fois sur 3 : On Fire! 5 s ; vert :
-    /// Cursed Inferno 2 s) et disparaît après deux rebonds ou deux ennemis ; les sacs laissent des nuages de spores (Present
-    /// Mimic). [choix] Nuage toutes les 10 images, 25 % des dégâts, 1 s.
+    /// Wiki: Holiday Halberd.txt — each swing throws a gift bag that bounces (red 2 times out of 3: On Fire! 5 s; green:
+    /// Cursed Inferno 2 s) and vanishes after two bounces or two enemies; the bags leave spore clouds (Present
+    /// Mimic). [choix] Cloud every 10 frames, 25% damage, 1 s.
     /// </summary>
     public class HolidayHalberd : ModItem
     {
@@ -123,9 +123,9 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
 namespace CalamityFandom.Content.Items.Weapons.Rogue
 {
     /// <summary>
-    /// Wiki: The Last Lightice.txt — arme de spy non consommable : flot rapide de glace magique qui se pose en bloc de glace
-    /// temporaire sur un bloc ou un ennemi, Glacial State 3 s ; frappe furtive : 20 blocs en éventail de 25° (Snow Balla).
-    /// [choix] Pas de vraie tuile posée : le morceau de glace s'arrête et reste 3 s (pour ne pas abîmer le monde).
+    /// Wiki: The Last Lightice.txt — non-consumable spy weapon: fast stream of magic ice that settles as a temporary ice block
+    /// on a block or an enemy, Glacial State 3 s; stealth strike: 20 blocks in a 25° fan (Snow Balla).
+    /// [choix] No real tile placed: the piece of ice stops and stays 3 s (so as not to damage the world).
     /// </summary>
     public class TheLastLightice : ModItem
     {
@@ -169,11 +169,11 @@ namespace CalamityFandom.Content.Items.Weapons.Rogue
     }
 
     /// <summary>
-    /// Wiki: Death-Needle Stinger.txt — lance une aiguille enchaînée qui se plante dans l'ennemi (dégâts continus) puis
-    /// revient, trois au plus ; clic droit : un dard à courte portée qui revient au contact (Whispering Death 3 s, recharge
-    /// 10 s) ; frappe furtive : les trois aiguilles d'un coup (200 %, Marked 5 s), l'ennemi touché est tiré vers le joueur
-    /// (le joueur vers un boss). Plague 2 s.
-    /// [choix] Aiguille plantée 2 s ; portée 600 px ; dard 250 px ; traction de 8 px par image.
+    /// Wiki: Death-Needle Stinger.txt — throws a chained needle that sticks in the enemy (continuous damage) then
+    /// returns, three at most; right click: a short-range stinger that returns on contact (Whispering Death 3 s, cooldown
+    /// 10 s); stealth strike: the three needles at once (200%, Marked 5 s), the enemy hit is pulled towards the player
+    /// (the player towards a boss). Plague 2 s.
+    /// [choix] Needle stuck for 2 s; 600 px range; 250 px stinger; pull of 8 px per frame.
     /// </summary>
     public class DeathNeedleStinger : ModItem
     {
@@ -234,8 +234,8 @@ namespace CalamityFandom.Content.Items.Weapons.Rogue
 namespace CalamityFandom.Content.Items.Potions
 {
     /// <summary>
-    /// Wiki: Leaves of Crabulon.txt — Leaves Power 4 h 20 : +6 % dégâts, +2 % critique, +5 % vitesse de minage, +100 % de
-    /// recul des sbires, +15 % de vitesse, +6 % de réduction des dégâts, +8 défense (Crabulon).
+    /// Wiki: Leaves of Crabulon.txt — Leaves Power 4 h 20: +6% damage, +2% crit, +5% mining speed, +100% minion
+    /// knockback, +15% speed, +6% damage reduction, +8 defense (Crabulon).
     /// </summary>
     public class LeavesofCrabulon : ModItem
     {
@@ -260,7 +260,7 @@ namespace CalamityFandom.Content.Items.Potions
 
 namespace CalamityFandom.Content.Items.Accessories
 {
-    /// <summary>Wiki: Cosmic Stone.txt — invoque un Cosmic Elemental (20 dégâts) qui fonce sur les ennemis et tire des étoiles chercheuses.</summary>
+    /// <summary>Wiki: Cosmic Stone.txt — summons a Cosmic Elemental (20 damage) that rushes at enemies and fires homing stars.</summary>
     public class CosmicStone : WikiCovering
     {
         protected override int Rarity => ItemRarityID.Green;
@@ -272,8 +272,8 @@ namespace CalamityFandom.Content.Items.Accessories
     }
 
     /// <summary>
-    /// Wiki: Oil Bottle.txt — invoque Cyn, qui repousse tous les ennemis proches (pas les boss) : 5 blocs toutes les 5 s,
-    /// 10 blocs toutes les 4 s après le Moon Lord, 15 toutes les 3 s après The Devourer of Gods.
+    /// Wiki: Oil Bottle.txt — summons Cyn, who pushes back all nearby enemies (not bosses): 5 blocks every 5 s,
+    /// 10 blocks every 4 s after the Moon Lord, 15 every 3 s after The Devourer of Gods.
     /// </summary>
     public class OilBottle : WikiCovering
     {
@@ -297,7 +297,7 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
                 StingerCooldown--;
         }
 
-        /// <summary>Sbire d'un accessoire : le fait apparaître s'il manque, garde son buff.</summary>
+        /// <summary>Accessory minion: spawns it if missing, keeps its buff.</summary>
         public static void KeepMinion(Player player, Item item, int type, int buff, int baseDamage)
         {
             if (player.whoAmI != Main.myPlayer)
@@ -314,8 +314,8 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
     }
 
     /// <summary>
-    /// Wiki: Profaned Whiplash.txt — fouet : 12 de dégâts de marque, explosion de Holy Flames à chaque coup (Holy Flames 5 s),
-    /// un ennemi tué lâche 3 à 5 éclats de cristal sacré chercheurs (110 %) (Providence).
+    /// Wiki: Profaned Whiplash.txt — whip: 12 tag damage, Holy Flames explosion on each hit (Holy Flames 5 s),
+    /// a killed enemy drops 3 to 5 homing holy crystal shards (110%) (Providence).
     /// </summary>
     public class ProfanedWhiplash : ModItem
     {
@@ -336,9 +336,9 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
     }
 
     /// <summary>
-    /// Wiki: Cirrhotipede.txt — fouet : 30 de dégâts de marque, Plague 10 s et Oiled 5 s ; laisse des nanites de peste qui
-    /// foncent sur le dernier ennemi frappé et explosent (Plaguebringer Goliath). [choix] 3 nanites par coup de fouet, 25 %
-    /// des dégâts, 3 s.
+    /// Wiki: Cirrhotipede.txt — whip: 30 tag damage, Plague 10 s and Oiled 5 s; leaves plague nanites that
+    /// rush at the last enemy hit and explode (Plaguebringer Goliath). [choix] 3 nanites per whip lash, 25%
+    /// damage, 3 s.
     /// </summary>
     public class Cirrhotipede : ModItem
     {
@@ -359,10 +359,10 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
     }
 
     /// <summary>
-    /// Wiki: Plague Caller MK III.txt — prend toutes les places de sbire restantes pour invoquer le Plague Emperor, qui
-    /// inonde les ennemis de missiles de peste, d'abeilles et de mini-Plaguebringers (Plague 3 s).
-    /// [choix] Dégâts x places prises ; un missile toutes les 20 images, une abeille toutes les 10, un mini-Plaguebringer
-    /// (qui fonce 3 fois) toutes les 90.
+    /// Wiki: Plague Caller MK III.txt — takes all remaining minion slots to summon the Plague Emperor, who
+    /// floods enemies with plague missiles, bees and mini-Plaguebringers (Plague 3 s).
+    /// [choix] Damage x slots taken; a missile every 20 frames, a bee every 10, a mini-Plaguebringer
+    /// (which rushes 3 times) every 90.
     /// </summary>
     public class PlagueCallerMKIII : WikiMinionStaff
     {
@@ -394,10 +394,10 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
     }
 
     /// <summary>
-    /// Wiki: Bad Apple.txt — 5 places, une seule fois : Utsuho Reiuji, qui répète un cycle : 2 salves de 16 orbes chercheuses
-    /// (400 %), 3 grandes étoiles qui explosent (1500 %) en flammèches chercheuses (500 %), un plongeon explosif sur l'ennemi le
-    /// plus proche (2000 %), 6 rayons chercheurs (500 %) ; Plague 4 s et Daybroken 2 s (Plaguebringer Goliath).
-    /// [choix] Une attaque toutes les 2 s ; 8 flammèches par étoile.
+    /// Wiki: Bad Apple.txt — 5 slots, only once: Utsuho Reiuji, who repeats a cycle: 2 volleys of 16 homing orbs
+    /// (400%), 3 big stars that explode (1500%) into homing flamelets (500%), an explosive dive on the
+    /// nearest enemy (2000%), 6 homing beams (500%); Plague 4 s and Daybroken 2 s (Plaguebringer Goliath).
+    /// [choix] An attack every 2 s; 8 flamelets per star.
     /// </summary>
     public class BadApple : WikiMinionStaff
     {
@@ -412,7 +412,7 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
         public override bool CanUseItem(Player player) => player.ownedProjectileCounts[MinionType] <= 0 && player.maxMinions - player.slotsMinions >= 5f;
     }
 
-    /// <summary>Cosmic Elemental (Cosmic Stone) : fonce sur les ennemis et tire des étoiles chercheuses.</summary>
+    /// <summary>Cosmic Elemental (Cosmic Stone): rushes at enemies and fires homing stars.</summary>
     public class CosmicElementalMinion : WikiMinion
     {
         public override string Texture => "CalamityFandom/Content/Legacy/NPCs/NormalNPCs/CosmicElemental";
@@ -457,7 +457,7 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
         }
     }
 
-    /// <summary>Étoile chercheuse du Cosmic Elemental.</summary>
+    /// <summary>Cosmic Elemental homing star.</summary>
     public class CosmicStar : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.HallowStar;
@@ -483,7 +483,7 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
         }
     }
 
-    /// <summary>Cyn (Oil Bottle) : reste près du joueur et repousse les ennemis proches (pas les boss).</summary>
+    /// <summary>Cyn (Oil Bottle): stays near the player and pushes back nearby enemies (not bosses).</summary>
     public class Cyn : WikiMinion
     {
         public override string Texture => "CalamityFandom/Content/Projectiles/Summon/Cyn";
@@ -508,7 +508,7 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
             int every = (dog ? 3 : ml ? 4 : 5) * 60;
             if (++Projectile.ai[0] % every != 0 || Main.netMode == NetmodeID.MultiplayerClient)
                 return;
-            // « Absolute translate » : tous les ennemis du rayon sont projetés au loin
+            // "Absolute translate": every enemy in the radius is thrown far away
             foreach (NPC n in Main.npc)
                 if (n.active && !n.friendly && !n.boss && n.lifeMax > 5 && n.Distance(Owner.Center) < radius + Math.Max(n.width, n.height) / 2f && n.knockBackResist > 0f)
                 {
@@ -530,7 +530,7 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
         }
     }
 
-    /// <summary>Plague Emperor (Plague Caller MK III) : plane près de la cible et l'inonde de missiles, d'abeilles et de mini-Plaguebringers.</summary>
+    /// <summary>Plague Emperor (Plague Caller MK III): hovers near the target and floods it with missiles, bees and mini-Plaguebringers.</summary>
     public class PlagueEmperor : WikiMinion
     {
         public override string Texture => "CalamityFandom/Content/Projectiles/Summon/PlagueEmperor";
@@ -579,7 +579,7 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
         }
     }
 
-    /// <summary>Missile de peste : chercheur, explose (Plague 3 s).</summary>
+    /// <summary>Plague missile: homing, explodes (Plague 3 s).</summary>
     public class PlagueMissile : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.RocketI;
@@ -614,7 +614,7 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
         }
     }
 
-    /// <summary>Mini-Plaguebringer : fonce trois fois sur les ennemis (Plague 3 s), puis disparaît.</summary>
+    /// <summary>Mini-Plaguebringer: rushes three times at enemies (Plague 3 s), then vanishes.</summary>
     public class MiniPlaguebringer : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Projectiles/Summon/PlaguebringerBab";
@@ -657,7 +657,7 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
         }
     }
 
-    /// <summary>Utsuho Reiuji (Bad Apple) : cycle d'attaques (orbes, étoiles, plongeon, rayons) toutes les 2 s.</summary>
+    /// <summary>Utsuho Reiuji (Bad Apple): attack cycle (orbs, stars, dive, beams) every 2 s.</summary>
     public class UtsuhoReiuji : WikiMinion
     {
         public override string Texture => "CalamityFandom/Content/Projectiles/Summon/UtsuhoReiuji";
@@ -672,7 +672,7 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
                 return;
             Lighting.AddLight(Projectile.Center, 1f, 0.7f, 0.3f);
             NPC target = Projectile.Center.MinionHoming(1200f, Owner);
-            // Plongeon en cours : fonce, explose au contact
+            // Dive in progress: rushes, explodes on contact
             if (Projectile.ai[1] > 0f)
             {
                 if (--Projectile.ai[1] <= 0f || target == null)
@@ -744,7 +744,7 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
         }
     }
 
-    /// <summary>Tirs d'Utsuho : base commune (sbire, Plague 4 s, Daybroken 2 s).</summary>
+    /// <summary>Utsuho's shots: shared base (minion, Plague 4 s, Daybroken 2 s).</summary>
     public abstract class NuclearShot : ModProjectile
     {
         public override void SetStaticDefaults() => ProjectileID.Sets.MinionShot[Type] = true;
@@ -777,7 +777,7 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
         public override Color? GetAlpha(Color lightColor) => new Color(255, 200, 120, 100);
     }
 
-    /// <summary>Orbe nucléaire : cherche fort après une demi-seconde.</summary>
+    /// <summary>Nuclear orb: homes strongly after half a second.</summary>
     public class NuclearOrb : NuclearShot
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.DD2PhoenixBowShot;
@@ -789,7 +789,7 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
         }
     }
 
-    /// <summary>Grande étoile : explose au bout d'1 s ou au contact en 8 flammèches chercheuses (ai[0] = leurs dégâts).</summary>
+    /// <summary>Big star: explodes after 1 s or on contact into 8 homing flamelets (ai[0] = their damage).</summary>
     public class NuclearStar : NuclearShot
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.StarWrath;
@@ -822,7 +822,7 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
         public override void AI() => Home(13f, 0.08f, 15);
     }
 
-    /// <summary>Rayon d'énergie : rapide, chercheur, traverse 2 ennemis.</summary>
+    /// <summary>Energy beam: fast, homing, goes through 2 enemies.</summary>
     public class NuclearRay : NuclearShot
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.PurpleLaser;
@@ -847,7 +847,7 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
         {
             SelfTest.ExtraChecks.Add(t =>
             {
-                // Butin du wiki : ces objets existent, donc les PNJ qui les lâchent sur le wiki les lâchent en jeu
+                // Wiki loot: these items exist, so the NPCs that drop them on the wiki drop them in game
                 foreach (string name in new[] { "Bad Apple", "Cirrhotipede", "Plague Caller MK III", "Profaned Whiplash", "Holy Purge", "Holiday Halberd",
                     "Leaves of Crabulon", "Cosmic Stone", "The Last Lightice", "Death-Needle Stinger" })
                     t.Expect(Common.WikiData.WikiLoot.Added.Any(a => a.what.StartsWith(name)), $"butin du wiki : {name}");
@@ -892,7 +892,7 @@ namespace CalamityFandom.Content.Buffs
         protected override int MinionType => ModContent.ProjectileType<Items.Weapons.Summon.PlagueEmperor>();
     }
 
-    /// <summary>[technique] Pas d'icône sur le wiki : celle du buff du Plague Emperor en attendant (docs/SPRITES.md).</summary>
+    /// <summary>[technique] No icon on the wiki: the Plague Emperor buff's one in the meantime (docs/SPRITES.md).</summary>
     public class UtsuhoBuff : WikiMinionBuff
     {
         public override string Texture => "CalamityFandom/Content/Buffs/Wiki/PlagueEmperorBuff";
@@ -902,7 +902,7 @@ namespace CalamityFandom.Content.Buffs
 
 namespace CalamityFandom.Content.Projectiles.Ranged
 {
-    /// <summary>Flamme du Holy Purge : traverse tous les ennemis, s'arrête sur les blocs, Holy Flames 3 s.</summary>
+    /// <summary>Holy Purge flame: goes through all enemies, stops on blocks, Holy Flames 3 s.</summary>
     public class HolyPurgeFlame : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -937,7 +937,7 @@ namespace CalamityFandom.Content.Projectiles.Ranged
 
 namespace CalamityFandom.Content.Projectiles.Melee
 {
-    /// <summary>Sac cadeau (Holiday Halberd) : ai[0] = 1 vert (Cursed Inferno 2 s), 0 rouge (On Fire! 5 s) ; deux rebonds ou deux ennemis.</summary>
+    /// <summary>Gift bag (Holiday Halberd): ai[0] = 1 green (Cursed Inferno 2 s), 0 red (On Fire! 5 s); two bounces or two enemies.</summary>
     public class GiftBag : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Projectiles/Melee/RedBag";
@@ -985,7 +985,7 @@ namespace CalamityFandom.Content.Projectiles.Melee
         }
     }
 
-    /// <summary>Nuage de spores des sacs : 1 s, même debuff que le sac.</summary>
+    /// <summary>Bags' spore cloud: 1 s, same debuff as the bag.</summary>
     public class GiftCloud : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -1018,7 +1018,7 @@ namespace CalamityFandom.Content.Projectiles.Melee
 
 namespace CalamityFandom.Content.Projectiles.Rogue
 {
-    /// <summary>Glace magique (The Last Lightice) : s'arrête et reste 3 s sur un bloc ou un ennemi ; Glacial State 3 s.</summary>
+    /// <summary>Magic ice (The Last Lightice): stops and stays 3 s on a block or an enemy; Glacial State 3 s.</summary>
     public class LightIce : ModProjectile
     {
         public override string Texture => "Terraria/Images/Item_" + ItemID.IceBlock;
@@ -1075,8 +1075,8 @@ namespace CalamityFandom.Content.Projectiles.Rogue
     }
 
     /// <summary>
-    /// Aiguille (ai[0] = 0) ou dard (ai[0] = 1) de la Death-Needle Stinger, reliés au joueur par une chaîne. ai[1] = PNJ où
-    /// l'aiguille est plantée + 1 ; localAI[0] = temps planté ; localAI[1] = 1 au retour.
+    /// Death-Needle Stinger needle (ai[0] = 0) or stinger (ai[0] = 1), linked to the player by a chain. ai[1] = NPC where
+    /// the needle is stuck + 1; localAI[0] = time stuck; localAI[1] = 1 when returning.
     /// </summary>
     public class DeathNeedle : ModProjectile
     {
@@ -1111,7 +1111,7 @@ namespace CalamityFandom.Content.Projectiles.Rogue
                 else
                 {
                     Projectile.Center = n.Center;
-                    // Frappe furtive : l'ennemi est tiré vers le joueur (le joueur vers un boss)
+                    // Stealth strike: the enemy is pulled towards the player (the player towards a boss)
                     if (Projectile.Calamity().stealthStrike)
                     {
                         if (n.boss)
@@ -1159,7 +1159,7 @@ namespace CalamityFandom.Content.Projectiles.Rogue
 
         public override bool PreDraw(ref Color lightColor)
         {
-            // Chaîne
+            // Chain
             Vector2 from = Owner.MountedCenter, to = Projectile.Center;
             float length = Vector2.Distance(from, to);
             Main.EntitySpriteDraw(TextureAssets.MagicPixel.Value, from - Main.screenPosition, new Rectangle(0, 0, 1, 1), new Color(120, 160, 60) * 0.8f,
@@ -1173,7 +1173,7 @@ namespace CalamityFandom.Content.Projectiles.Rogue
 
 namespace CalamityFandom.Content.Projectiles.Summon
 {
-    /// <summary>Fouets du lot AS : ai[1] = Profaned (Profaned Whiplash) ou Cirrho (Cirrhotipede).</summary>
+    /// <summary>Batch AS whips: ai[1] = Profaned (Profaned Whiplash) or Cirrho (Cirrhotipede).</summary>
     public class WikiWhip1120 : ModProjectile
     {
         public const float Profaned = 0f, Cirrho = 1f;
@@ -1191,7 +1191,7 @@ namespace CalamityFandom.Content.Projectiles.Summon
 
         public override void AI()
         {
-            // Cirrhotipede : 3 nanites de peste au bout du fouet, au milieu du coup
+            // Cirrhotipede: 3 plague nanites at the tip of the whip, mid-swing
             if (Projectile.ai[1] == Cirrho && Projectile.owner == Main.myPlayer && Projectile.localAI[0] == 0f)
             {
                 float time = Main.player[Projectile.owner].itemAnimationMax * Projectile.MaxUpdates;
@@ -1247,7 +1247,7 @@ namespace CalamityFandom.Content.Projectiles.Summon
         }
     }
 
-    /// <summary>Nanite de peste (Cirrhotipede) : mine chercheuse vers l'ennemi frappé par le fouet, explose au contact ou après 3 s.</summary>
+    /// <summary>Plague nanite (Cirrhotipede): homing mine towards the enemy hit by the whip, explodes on contact or after 3 s.</summary>
     public class PlagueNanite : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -1284,7 +1284,7 @@ namespace CalamityFandom.Content.Projectiles.Summon
         }
     }
 
-    /// <summary>Éclat de cristal sacré (Profaned Whiplash) : chercheur.</summary>
+    /// <summary>Holy crystal shard (Profaned Whiplash): homing.</summary>
     public class HolyCrystalShard : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Projectiles/Summon/HolyCrystalShard";

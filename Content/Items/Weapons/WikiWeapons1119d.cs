@@ -15,14 +15,14 @@ using Terraria.ID;
 using Terraria.ModLoader;
 using Terraria.ModLoader.IO;
 
-// Butin des ennemis générés du wiki (19/11) : sprites et valeurs des pages ; ils tombent par WikiLoot.
+// Loot of the wiki's generated enemies (19/11): sprites and values from the pages; they drop through WikiLoot.
 
 namespace CalamityFandom.Content.Items.Weapons.Rogue
 {
     /// <summary>
-    /// Wiki: Creature Capsule.txt — capsule qui explose et libère un fantôme qui tire sur les ennemis proches ; un coup
-    /// critique de la capsule tue net un ennemi qui n'est pas un boss ; frappe furtive : 5 fantômes, +25 % de critique.
-    /// Butin du Glitch.
+    /// Wiki: Creature Capsule.txt — capsule that explodes and releases a ghost that shoots nearby enemies; a critical
+    /// hit from the capsule instantly kills a non-boss enemy; stealth strike: 5 ghosts, +25% crit.
+    /// Loot of the Glitch.
     /// </summary>
     public class CreatureCapsule : RogueWeapon
     {
@@ -61,9 +61,9 @@ namespace CalamityFandom.Content.Items.Weapons.Rogue
 namespace CalamityFandom.Content.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki: Guardians Wrath.txt — lance ; clic droit : lancer le trident, qui se plante dans un bloc ou un ennemi ;
-    /// clic droit encore : un éclair le frappe (dégâts énormes autour) et il revient. Butin du Cuboid Curse.
-    /// [choix] Éclair = x5 dégâts sur 160 px ; le trident ne quitte pas l'inventaire (il ne s'utilise plus en attendant).
+    /// Wiki: Guardians Wrath.txt — spear; right click: throw the trident, which sticks in a block or an enemy;
+    /// right click again: lightning strikes it (huge damage around) and it comes back. Loot of the Cuboid Curse.
+    /// [choix] Lightning = x5 damage over 160 px; the trident does not leave the inventory (it can't be used meanwhile).
     /// </summary>
     public class GuardiansWrath : ModItem
     {
@@ -98,7 +98,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
             foreach (var p in Main.ActiveProjectiles)
                 if (p.owner == player.whoAmI && p.type == thrown)
                 {
-                    // Trident lancé : clic droit = éclair, sinon rien
+                    // Trident thrown: right click = lightning, otherwise nothing
                     if (player.altFunctionUse == 2 && player.whoAmI == Main.myPlayer && p.ai[0] != 0f)
                         ((GuardiansTrident)p.ModProjectile).Strike();
                     return false;
@@ -122,8 +122,8 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
 namespace CalamityFandom.Content.Items.Weapons.Magic
 {
     /// <summary>
-    /// Wiki: Hailberd.txt — 4 ou 5 hallebardes en cercle autour du curseur, pointées vers lui, qui accélèrent et traversent
-    /// les blocs. Butin du Frigidemon.
+    /// Wiki: Hailberd.txt — 4 or 5 halberds in a circle around the cursor, pointed at it, which accelerate and go through
+    /// blocks. Loot of the Frigidemon.
     /// </summary>
     public class Hailberd : ModItem
     {
@@ -167,8 +167,8 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
     }
 
     /// <summary>
-    /// Wiki: Pizza Wheel.txt — des pizzas roulent sur l'écran depuis la gauche et la droite, en ligne droite, sans gravité
-    /// et à travers les blocs. Butin de l'Evil Animatronic. [choix] Une pizza de chaque côté, à la hauteur du curseur.
+    /// Wiki: Pizza Wheel.txt — pizzas roll across the screen from the left and the right, in a straight line, without gravity
+    /// and through blocks. Loot of the Evil Animatronic. [choix] One pizza on each side, at the cursor's height.
     /// </summary>
     public class PizzaWheel : ModItem
     {
@@ -208,10 +208,10 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
 namespace CalamityFandom.Content.Items.Weapons.Summon
 {
     /// <summary>
-    /// Wiki: Sign of the Operator.txt — fouet unique : une page flottante devant le joueur lâche sans arrêt de courtes
-    /// tentacules-fouets ; Operator Sickness 3 s. Butin du Tall Man.
-    /// [choix] La page dure le temps de l'utilisation et lâche une tentacule toutes les 6 images vers le curseur ;
-    /// « Operator Sickness » n'existe pas encore : Ichor 3 s à la place.
+    /// Wiki: Sign of the Operator.txt — unique whip: a floating page in front of the player keeps releasing short
+    /// whip-tentacles; Operator Sickness 3 s. Loot of the Tall Man.
+    /// [choix] The page lasts as long as the use and releases a tentacle every 6 frames towards the cursor;
+    /// "Operator Sickness" doesn't exist yet: Ichor 3 s instead.
     /// </summary>
     public class SignoftheOperator : ModItem
     {
@@ -243,8 +243,8 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
 namespace CalamityFandom.Content.Items.PermanentBoosters
 {
     /// <summary>
-    /// Wiki: Elder Berry.txt — donne pour toujours un dash, lancé par une touche (« Elder Berry Dash »). Butin en
-    /// Revengeance (Yggdrasil Ent...). [choix] Dash de 14 px par image dans la direction du joueur, 1 s d'attente.
+    /// Wiki: Elder Berry.txt — permanently grants a dash, triggered by a key ("Elder Berry Dash"). Loot in
+    /// Revengeance (Yggdrasil Ent...). [choix] Dash of 14 px per frame in the player's direction, 1 s cooldown.
     /// </summary>
     public class ElderBerry : WikiBooster
     {
@@ -284,9 +284,9 @@ namespace CalamityFandom.Content.Items.PermanentBoosters
 namespace CalamityFandom.Content.Items.Accessories
 {
     /// <summary>
-    /// Wiki: Metamorphic Stone.txt — accessoire qui invoque un Earth Elemental (126 dégâts d'invocation) : ruées, rafales
-    /// de pierres terminées par une grosse pierre qui éclate, coups de bras à 600 % (War Cleave et Armor Crunch).
-    /// [choix] Une attaque toutes les 2 s qui tourne entre les trois ; War Cleave porté, Armor Crunch de Calamity.
+    /// Wiki: Metamorphic Stone.txt — accessory that summons an Earth Elemental (126 summon damage): rushes, bursts
+    /// of stones ending with a big stone that bursts, arm swings at 600% (War Cleave and Armor Crunch).
+    /// [choix] One attack every 2 s cycling between the three; ported War Cleave, Calamity's Armor Crunch.
     /// </summary>
     public class MetamorphicStone : ModItem
     {
@@ -331,7 +331,7 @@ namespace CalamityFandom.Content.Buffs
 
 namespace CalamityFandom.Content.Projectiles.Weapons1119d
 {
-    /// <summary>Capsule : explose (moitié des dégâts, 80 px) et libère 1 fantôme (5 en frappe furtive) ; un critique tue net un non-boss.</summary>
+    /// <summary>Capsule: explodes (half damage, 80 px) and releases 1 ghost (5 as a stealth strike); a crit instantly kills a non-boss.</summary>
     public class CapsuleProj : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Items/Weapons/Rogue/CreatureCapsule";
@@ -354,7 +354,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119d
 
         public override void ModifyHitNPC(NPC target, ref NPC.HitModifiers modifiers)
         {
-            // « Capturé » : un critique sur un ennemi normal le tue
+            // "Captured": a crit on a normal enemy kills it
             if (!target.boss && target.realLife < 0)
                 modifiers.SetInstantKill();
             modifiers.DisableCrit();
@@ -380,7 +380,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119d
         }
     }
 
-    /// <summary>Fantôme de la capsule : vole au hasard 6 s et tire sur l'ennemi le plus proche toutes les 30 images.</summary>
+    /// <summary>Capsule ghost: flies randomly for 6 s and shoots the nearest enemy every 30 frames.</summary>
     public class CapsuleGhost : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.SpectreWrath;
@@ -415,7 +415,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119d
         }
     }
 
-    /// <summary>Lance tenue de Guardians Wrath.</summary>
+    /// <summary>Held Guardians Wrath spear.</summary>
     public class GuardiansWrathSpear : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Projectiles/Melee/GuardiansWrathSpear";
@@ -434,7 +434,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119d
         }
     }
 
-    /// <summary>Trident lancé : se plante (ai[0] = 1 bloc, 2 + index ennemi) ; <see cref="Strike"/> : éclair x5 sur 160 px.</summary>
+    /// <summary>Thrown trident: sticks (ai[0] = 1 block, 2 + enemy index); <see cref="Strike"/>: lightning x5 over 160 px.</summary>
     public class GuardiansTrident : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Projectiles/Melee/GuardiansWrathSpear";
@@ -497,7 +497,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119d
         }
     }
 
-    /// <summary>Éclair de Guardians Wrath : colonne qui frappe une fois tout autour (160 px).</summary>
+    /// <summary>Guardians Wrath lightning: column that hits everything around once (160 px).</summary>
     public class GuardiansLightning : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -526,7 +526,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119d
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(BuffID.Electrified, 120);
     }
 
-    /// <summary>Hallebarde de glace : vise le curseur, accélère, traverse les blocs.</summary>
+    /// <summary>Ice halberd: aims at the cursor, accelerates, goes through blocks.</summary>
     public class HailberdProjectile : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Projectiles/Magic/HailberdProjectile";
@@ -555,7 +555,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119d
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(BuffID.Frostburn, 180);
     }
 
-    /// <summary>Pizza qui roule en ligne droite (texture de la Pizza vanilla), traverse tout, frappe chaque ennemi une fois.</summary>
+    /// <summary>Pizza rolling in a straight line (vanilla Pizza texture), goes through everything, hits each enemy once.</summary>
     public class RollingPizza : ModProjectile
     {
         public override string Texture => "Terraria/Images/Item_" + ItemID.Pizza;
@@ -576,7 +576,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119d
         public override void AI() => Projectile.rotation += Projectile.velocity.X * 0.03f;
     }
 
-    /// <summary>Page de l'Operator : flotte devant le joueur tant que l'arme est utilisée et lâche des tentacules vers le curseur.</summary>
+    /// <summary>Operator page: floats in front of the player while the weapon is used and releases tentacles towards the cursor.</summary>
     public class OperatorPage : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Items/Weapons/Summon/SignoftheOperator";
@@ -612,7 +612,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119d
         }
     }
 
-    /// <summary>Tentacule de l'Operator : courte portée, marque les ennemis pour les sbires (fouet).</summary>
+    /// <summary>Operator tentacle: short range, marks enemies for minions (whip).</summary>
     public class OperatorTendril : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -643,8 +643,8 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119d
     }
 
     /// <summary>
-    /// Earth Elemental du Metamorphic Stone : suit le joueur ; toutes les 2 s, une attaque à tour de rôle : ruée, rafale de
-    /// pierres (la dernière, grosse, éclate), coup de bras à x6 (War Cleave, Armor Crunch).
+    /// Metamorphic Stone Earth Elemental: follows the player; every 2 s, one attack in turn: rush, burst of
+    /// stones (the last one, big, bursts), arm swing at x6 (War Cleave, Armor Crunch).
     /// </summary>
     public class EarthElementalMinion : ModProjectile
     {
@@ -730,7 +730,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119d
         }
     }
 
-    /// <summary>Coup de bras de l'Earth Elemental : x6, War Cleave et Armor Crunch.</summary>
+    /// <summary>Earth Elemental arm swing: x6, War Cleave and Armor Crunch.</summary>
     public class ElementalArmSwing : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";

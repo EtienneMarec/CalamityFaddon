@@ -9,11 +9,11 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Weapons.Summon
 {
     /// <summary>
-    /// Wiki: Decomposition.txt — bâton de tourelle inventé par le wiki, lâché par le Plaguebringer Goliath (WikiLoot) :
-    /// pose une ruche malade qui lâche des abeilles comme la Plaguenade (PlaguenadeBee de Calamity : dégâts spy, Notes ;
-    /// Plague). Valeurs du wiki : 75 dégâts, recul 4, mana 10, use 19, rareté 7, vente 12 or. [choix] Une abeille toutes
-    /// les 40 ticks quand un ennemi est à moins de 600 px ; la ruche se pose au curseur et tombe au sol ; Plague des
-    /// abeilles = celle de la Plaguenade (3 s, le wiki dit 1 s).
+    /// Wiki: Decomposition.txt — sentry staff invented by the wiki, dropped by the Plaguebringer Goliath (WikiLoot):
+    /// places a sick hive that releases bees like the Plaguenade (Calamity's PlaguenadeBee: spy damage, Notes;
+    /// Plague). Wiki values: 75 damage, knockback 4, mana 10, use 19, rarity 7, sells for 12 gold. [choix] One bee every
+    /// 40 ticks when an enemy is within 600 px; the hive is placed at the cursor and falls to the ground; the bees'
+    /// Plague = the Plaguenade's (3 s, the wiki says 1 s).
     /// </summary>
     public class Decomposition : ModItem
     {
@@ -52,7 +52,7 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
         }
     }
 
-    /// <summary>Ruche de Decomposition : tourelle qui tombe au sol et lâche des PlaguenadeBee vers les ennemis proches.</summary>
+    /// <summary>Decomposition hive: sentry that falls to the ground and releases PlaguenadeBees towards nearby enemies.</summary>
     public class DecompositionHive : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Items/Weapons/Summon/DecompositionHive";
@@ -73,7 +73,7 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
 
         public override bool OnTileCollide(Vector2 oldVelocity) => false;
 
-        // Se pose aussi sur les plateformes (retour du 30/10)
+        // Also lands on platforms (feedback of 30/10)
         public override bool TileCollideStyle(ref int width, ref int height, ref bool fallThrough, ref Vector2 hitboxCenterFrac)
         {
             fallThrough = false;

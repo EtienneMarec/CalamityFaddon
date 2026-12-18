@@ -9,8 +9,8 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Weapons.Summon
 {
     /// <summary>
-    /// Wiki: The Food Chain.txt — fouet lâché par les Colossal Squids : frapper un ennemi donne Well Fed 10 s au joueur.
-    /// Le fouet fait de la nourriture (« raw squid rings ») : planche des segments provisoire (docs/SPRITES.md).
+    /// Wiki: The Food Chain.txt — whip dropped by Colossal Squids: hitting an enemy gives the player Well Fed 10 s.
+    /// The whip is made of food ("raw squid rings"): placeholder segment sheet (docs/SPRITES.md).
     /// </summary>
     public class TheFoodChain : ModItem
     {
@@ -32,7 +32,7 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
 
 namespace CalamityFandom.Content.Projectiles.Summon
 {
-    /// <summary>Fouet de The Food Chain (dessin des segments repris de l'ExampleWhip de tModLoader).</summary>
+    /// <summary>The Food Chain whip (segment drawing taken from tModLoader's ExampleWhip).</summary>
     public class TheFoodChainProj : ModProjectile
     {
         public override void SetStaticDefaults() => ProjectileID.Sets.IsAWhip[Type] = true;
@@ -50,7 +50,7 @@ namespace CalamityFandom.Content.Projectiles.Summon
         {
             Player owner = Main.player[Projectile.owner];
             owner.MinionAttackTargetNPC = target.whoAmI;
-            // « Striking enemies will apply the Well Fed buff to the player » (10 s)
+            // "Striking enemies will apply the Well Fed buff to the player" (10 s)
             owner.AddBuff(BuffID.WellFed, 10 * 60);
             Projectile.damage = (int)(Projectile.damage * 0.8f);
         }
@@ -64,7 +64,7 @@ namespace CalamityFandom.Content.Projectiles.Summon
             Vector2 pos = points[0];
             for (int i = 0; i < points.Count - 1; i++)
             {
-                // Planche : manche (0, 26 px), maillons (26, 42, 58 ; 16 px), pointe (74, 18 px)
+                // Sheet: handle (0, 26 px), links (26, 42, 58; 16 px), tip (74, 18 px)
                 var frame = new Rectangle(0, 0, 10, 26);
                 var origin = new Vector2(5, 8);
                 float scale = 1f;

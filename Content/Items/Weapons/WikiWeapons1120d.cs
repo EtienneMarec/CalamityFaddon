@@ -15,18 +15,18 @@ using Terraria.ID;
 using Terraria.ModLoader;
 using Terraria.Utilities;
 
-// Lot BB (20/11) : les deux dernières armes du butin du wiki de la Plaguebringer Goliath.
+// Batch BB (20/11): the last two weapons of the Plaguebringer Goliath wiki loot.
 
 namespace CalamityFandom.Content.Items.Weapons.Typeless
 {
     /// <summary>
-    /// Wiki: Hi-Scan Camera.txt — arme sans classe à deux modes (clic droit pour changer). Scan : un flash de 10 blocs qui
-    /// prend les debuffs des ennemis et les garde (3 au plus) ; 200 % aux ennemis « organiques », tue les bestioles d'un
-    /// coup. Snapshot : maintenu, un viseur ; relâché, les ennemis dans le viseur reçoivent les debuffs gardés (consommés),
-    /// 300 % aux ennemis « spectraux ». Jamais de critique, pas de modificateurs.
-    /// [choix] Flash centré sur le curseur ; « organique » = bruit de chair (NPCHit1), « spectral » = bruit de fantôme
-    /// (NPCHit36, NPCHit54) ; « les debuffs que l'ennemi inflige » = ceux qu'il porte ; debuffs rendus 10 s ; viseur 20 x 12
-    /// blocs.
+    /// Wiki: Hi-Scan Camera.txt — classless weapon with two modes (right click to switch). Scan: a 10-block flash that
+    /// takes the enemies' debuffs and keeps them (3 at most); 200% to "organic" enemies, kills critters in one
+    /// hit. Snapshot: held, a viewfinder; released, the enemies in the viewfinder receive the kept debuffs (consumed),
+    /// 300% to "spectral" enemies. Never crits, no modifiers.
+    /// [choix] Flash centred on the cursor; "organic" = flesh sound (NPCHit1), "spectral" = ghost sound
+    /// (NPCHit36, NPCHit54); "the debuffs the enemy inflicts" = the ones it carries; debuffs given back for 10 s; 20 x 12
+    /// block viewfinder.
     /// </summary>
     public class HiScanCamera : ModItem
     {
@@ -94,12 +94,12 @@ namespace CalamityFandom.Content.Items.Weapons.Typeless
 namespace CalamityFandom.Content.Items.Weapons.Magic
 {
     /// <summary>
-    /// Wiki: Plaguecom Tablet.txt — on dessine une ligne qui blesse les ennemis qui la touchent ; clic droit : change de
-    /// forme. Offensive (vert et rouge) : Plague 5 s ; au relâchement (ou sans encre), les ennemis touchés éclatent en
-    /// petites explosions à 135 %. Défensive (gris, cyan et vert) : bloque 10 tirs avant de se briser, 50 % de Glacial State
-    /// 2 s, reste 30 s (les bouts clignotent en rouge à la fin). Encre : 6 % (offensive) ou 12 % (défensive) par 10 blocs
-    /// tracés ; double appui sur Bas pour recharger, contre 100 mana + 50 % du mana max ; -75 % de régénération de mana tenue.
-    /// [choix] Un segment toutes les 3 images ; dégâts de contact toutes les 10 images.
+    /// Wiki: Plaguecom Tablet.txt — draws a line that hurts the enemies touching it; right click: changes
+    /// shape. Offensive (green and red): Plague 5 s; on release (or out of ink), the enemies hit burst into
+    /// small explosions at 135%. Defensive (grey, cyan and green): blocks 10 shots before breaking, 50% Glacial State
+    /// 2 s, stays 30 s (the ends blink red at the end). Ink: 6% (offensive) or 12% (defensive) per 10 blocks
+    /// drawn; double tap Down to refill, for 100 mana + 50% of max mana; -75% mana regeneration while held.
+    /// [choix] A segment every 3 frames; contact damage every 10 frames.
     /// </summary>
     public class PlaguecomTablet : ModItem
     {
@@ -165,7 +165,7 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
         }
     }
 
-    /// <summary>Encre de la tablette (0 à 1), forme choisie, rechargement par double appui sur Bas.</summary>
+    /// <summary>Tablet ink (0 to 1), chosen shape, refill by double tap on Down.</summary>
     public class TabletPlayer : ModPlayer
     {
         public float Ink = 1f;
@@ -178,7 +178,7 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
         {
             if (!Holding)
                 return;
-            // -75 % de régénération de mana
+            // -75% mana regeneration
             Player.manaRegen = (int)(Player.manaRegen * 0.25f);
             if (Player.whoAmI != Main.myPlayer || !Player.controlDown || !Player.releaseDown)
                 return;
@@ -202,7 +202,7 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
 
 namespace CalamityFandom.Content.Projectiles.Typeless
 {
-    /// <summary>Flash du mode Scan : 10 blocs, garde les debuffs des ennemis, 200 % aux organiques, tue les bestioles.</summary>
+    /// <summary>Scan mode flash: 10 blocks, keeps the enemies' debuffs, 200% to organics, kills critters.</summary>
     public class ScanFlash : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -255,7 +255,7 @@ namespace CalamityFandom.Content.Projectiles.Typeless
         }
     }
 
-    /// <summary>Viseur du mode Snapshot : suit le curseur tant que le clic est maintenu ; relâché, déclenche la photo.</summary>
+    /// <summary>Snapshot mode viewfinder: follows the cursor while the click is held; released, takes the photo.</summary>
     public class Viewfinder : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -280,7 +280,7 @@ namespace CalamityFandom.Content.Projectiles.Typeless
             owner.itemTime = owner.itemAnimation = 2;
             if (owner.channel && owner.HeldItem.type == ModContent.ItemType<Items.Weapons.Typeless.HiScanCamera>())
                 return;
-            // Photo : debuffs gardés sur tous les ennemis du viseur, 300 % aux spectraux
+            // Photo: kept debuffs on every enemy in the viewfinder, 300% to spectrals
             var stored = owner.GetModPlayer<Items.Weapons.Typeless.CameraPlayer>().Stored;
             foreach (NPC n in Main.npc)
             {
@@ -300,7 +300,7 @@ namespace CalamityFandom.Content.Projectiles.Typeless
 
         public override bool PreDraw(ref Color lightColor)
         {
-            // Cadre du viseur
+            // Viewfinder frame
             Vector2 tl = Projectile.TopLeft - Main.screenPosition;
             Color c = Color.White * 0.8f;
             Texture2D px = TextureAssets.MagicPixel.Value;
@@ -315,7 +315,7 @@ namespace CalamityFandom.Content.Projectiles.Typeless
 
 namespace CalamityFandom.Content.Projectiles.Magic
 {
-    /// <summary>Stylet de la tablette : suit le curseur et pose des segments d'encre tant que le clic est maintenu (ai[0] = 1 défensif).</summary>
+    /// <summary>Tablet stylus: follows the cursor and lays ink segments while the click is held (ai[0] = 1 defensive).</summary>
     public class TabletPen : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -358,7 +358,7 @@ namespace CalamityFandom.Content.Projectiles.Magic
             }
             if (drawing)
                 return;
-            // Relâché ou plus d'encre : les ennemis touchés par la ligne offensive éclatent
+            // Released or out of ink: the enemies hit by the offensive line burst
             foreach (int s in segments)
             {
                 Projectile seg = Main.projectile[s];
@@ -370,8 +370,8 @@ namespace CalamityFandom.Content.Projectiles.Magic
     }
 
     /// <summary>
-    /// Segment d'encre : velocity = vecteur du segment. Offensif (ai[0] = 0) : Plague 5 s, les ennemis touchés éclatent à sa
-    /// mort (135 %). Défensif : 30 s, bloque 10 tirs ennemis, 50 % de Glacial State 2 s.
+    /// Ink segment: velocity = segment vector. Offensive (ai[0] = 0): Plague 5 s, the enemies hit burst when it
+    /// dies (135%). Defensive: 30 s, blocks 10 enemy shots, 50% Glacial State 2 s.
     /// </summary>
     public class InkSegment : ModProjectile
     {
@@ -405,7 +405,7 @@ namespace CalamityFandom.Content.Projectiles.Magic
             }
             if (!Defensive || Main.netMode == NetmodeID.MultiplayerClient)
                 return;
-            // Bloque les tirs ennemis qui le traversent
+            // Blocks the enemy shots going through it
             foreach (Projectile p in Main.projectile)
             {
                 if (!p.active || !p.hostile || p.damage <= 0)

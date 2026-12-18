@@ -9,11 +9,11 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki: Metal Ball.txt — fléau inventé par le wiki, lâché par le Plaguebringer Goliath (WikiLoot) : une boule de
-    /// nanométal pesante, retenue par une chaîne, qui suit les mouvements du joueur (Samson's Chains de The Binding of
-    /// Isaac, Trivia) ; immobile, elle finit sous le joueur. Plague 3 s. Valeurs du wiki : 162 dégâts, recul 6, use 25,
-    /// vélocité 3, rareté 8, vente 6 or. [choix] Boule maintenue tant que le bouton est tenu ; chaîne de 160 px ; pendule
-    /// simple (gravité 0,35, amortissement 0,99).
+    /// Wiki: Metal Ball.txt — flail invented by the wiki, dropped by the Plaguebringer Goliath (WikiLoot): a heavy
+    /// nanometal ball, held by a chain, that follows the player's movements (Samson's Chains from The Binding of
+    /// Isaac, Trivia); when still, it ends up under the player. Plague 3 s. Wiki values: 162 damage, knockback 6, use 25,
+    /// velocity 3, rarity 8, sells for 6 gold. [choix] Ball kept out while the button is held; 160 px chain; simple
+    /// pendulum (gravity 0.35, damping 0.99).
     /// </summary>
     public class MetalBall : ModItem
     {
@@ -72,7 +72,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
             owner.itemTime = owner.itemAnimation = 2;
             owner.heldProj = Projectile.whoAmI;
 
-            // Pendule : gravité, amortissement, chaîne qui ne s'allonge pas
+            // Pendulum: gravity, damping, chain that does not stretch
             Projectile.velocity.Y += 0.35f;
             Projectile.velocity *= 0.99f;
             Vector2 anchor = owner.MountedCenter;
@@ -102,7 +102,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
 
         public override bool PreDraw(ref Color lightColor)
         {
-            // Chaîne : maillons de la chaîne de vanilla entre le joueur et la boule
+            // Chain: links of the vanilla chain between the player and the ball
             Texture2D chain = Terraria.GameContent.TextureAssets.Chain.Value;
             Vector2 start = Main.player[Projectile.owner].MountedCenter;
             Vector2 toBall = Projectile.Center - start;

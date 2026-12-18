@@ -11,15 +11,15 @@ using Terraria.DataStructures;
 using Terraria.ID;
 using Terraria.ModLoader;
 
-// Lot X (19/11) : armes du wiki fabricables à Draedon's Forge (ou à l'Aquatic Hypercomputer complet, qui en fait office),
-// recettes du wiki. Raretés « C1 » inventées : 0. « Reactive Flames » (sans page) : non fait.
+// Batch X (19/11): wiki weapons craftable at Draedon's Forge (or at the complete Aquatic Hypercomputer, which acts as one),
+// wiki recipes. Invented rarities "C1": 0. "Reactive Flames" (without a page): not done.
 
 namespace CalamityFandom.Content.Items.Weapons.Rogue
 {
     /// <summary>
-    /// Wiki: Digital Cheese Spear.txt — javelot très rapide ; à l'impact, 12 mini-lances en barrage (65 %) ; frappe furtive :
-    /// en plus, 12 lances identiques très chercheuses, qui appellent chacune 6 mini-lances de plus (56 %). [choix] Mini-lances
-    /// depuis 600 px autour de l'ennemi.
+    /// Wiki: Digital Cheese Spear.txt — very fast javelin; on impact, 12 mini-spears in a barrage (65%); stealth strike:
+    /// in addition, 12 identical strongly homing spears, each calling 6 more mini-spears (56%). [choix] Mini-spears
+    /// from 600 px around the enemy.
     /// </summary>
     public class DigitalCheeseSpear : RogueWeapon
     {
@@ -52,10 +52,10 @@ namespace CalamityFandom.Content.Items.Weapons.Rogue
     }
 
     /// <summary>
-    /// Wiki: Exodimus.txt — 5 dagues en éventail qui percent à l'infini ; après 0,5 s elles foncent vers les ennemis (ou le
-    /// curseur) et s'y plantent (dégâts continus, 20 au plus par ennemi) ; au bout de 10 s, chacune explose en croix de
-    /// lasers (4) ; frappe furtive : étoile de 8 lasers. Amélioration du Seraphim. [choix] Vulnerability Hex (après Supreme
-    /// Calamitas) non fait ; un coup toutes les 20 images plantée ; lasers à 50 %.
+    /// Wiki: Exodimus.txt — 5 daggers in a fan that pierce infinitely; after 0.5 s they rush at enemies (or the
+    /// cursor) and stick in them (continuous damage, 20 at most per enemy); after 10 s, each explodes into a cross of
+    /// lasers (4); stealth strike: star of 8 lasers. Upgrade of the Seraphim. [choix] Vulnerability Hex (after Supreme
+    /// Calamitas) not done; one hit every 20 frames when stuck; lasers at 50%.
     /// </summary>
     public class Exodimus : RogueWeapon
     {
@@ -95,8 +95,8 @@ namespace CalamityFandom.Content.Items.Weapons.Rogue
 namespace CalamityFandom.Content.Items.Weapons.Ranged
 {
     /// <summary>
-    /// Wiki: Endentant Bow.txt — la flèche qui touche fait venir 3 flèches de derrière l'ennemi, qui en font venir 3 autres
-    /// en touchant, etc., jusqu'à ce qu'aucune ne touche ; les copies disparaissent au tir suivant. [choix] 4 générations au plus.
+    /// Wiki: Endentant Bow.txt — the arrow that hits calls 3 arrows from behind the enemy, which call 3 more
+    /// when hitting, etc., until none hits; the copies vanish on the next shot. [choix] 4 generations at most.
     /// </summary>
     public class EndentantBow : ModItem
     {
@@ -123,7 +123,7 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
 
         public override bool Shoot(Player player, EntitySource_ItemUse_WithAmmo source, Vector2 position, Vector2 velocity, int type, int damage, float knockback)
         {
-            // Les copies du tir précédent disparaissent
+            // The previous shot's copies vanish
             foreach (Projectile p in Main.ActiveProjectiles)
                 if (p.owner == player.whoAmI && p.type == ModContent.ProjectileType<EndentantArrow>() && p.ai[0] > 0f)
                     p.Kill();
@@ -133,8 +133,8 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
     }
 
     /// <summary>
-    /// Wiki: Dethermination.txt — fléchette extrêmement rapide (recul énorme) qui laisse des entailles sur son chemin (200 %,
-    /// à travers les blocs, 5 s). [choix] Une entaille toutes les 8 images de vol.
+    /// Wiki: Dethermination.txt — extremely fast dart (huge knockback) that leaves slashes along its path (200%,
+    /// through blocks, 5 s). [choix] A slash every 8 frames of flight.
     /// </summary>
     public class Dethermination : ModItem
     {
@@ -167,9 +167,9 @@ namespace CalamityFandom.Content.Items.Weapons.Ranged
 namespace CalamityFandom.Content.Items.Weapons.Magic
 {
     /// <summary>
-    /// Wiki: Clamor Noxus.txt — 3 projectiles tombent du ciel : des étoiles (25 %, Moon Burnt) qui se plantent 2 s puis
-    /// explosent (135 %), ou des Noxlings qui foncent sur les ennemis puis explosent en traits d'énergie Exo et un trou noir
-    /// qui attire. Amélioration de la Clamor Noctus. [choix] Une chance sur deux ; Noxling : 4 traits à 50 %, trou noir de 2 s.
+    /// Wiki: Clamor Noxus.txt — 3 projectiles fall from the sky: stars (25%, Moon Burnt) that stick for 2 s then
+    /// explode (135%), or Noxlings that rush at enemies then explode into Exo energy bolts and a black hole
+    /// that pulls. Upgrade of the Clamor Noctus. [choix] One chance in two; Noxling: 4 bolts at 50%, 2 s black hole.
     /// </summary>
     public class ClamorNoxus : ModItem
     {
@@ -217,10 +217,10 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
 namespace CalamityFandom.Content.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki: Lunatic Beats.txt — boomerang qui perce 10 fois avant de revenir ; en vol, il fait naître des pouvoirs célestes
-    /// (boules de feu solaires chercheuses qui explosent, portails Vortex qui tirent des éclairs, 3 nébuleuses, lumières
-    /// Stardust qui tombent sur les ennemis touchés) ; plus de dégâts au retour. [choix] Un pouvoir au hasard toutes les 12
-    /// images (40 %) ; x1,5 au retour ; projectiles vanilla des armes lunaires.
+    /// Wiki: Lunatic Beats.txt — boomerang that pierces 10 times before returning; in flight, it spawns celestial powers
+    /// (homing solar fireballs that explode, Vortex portals that fire lightning, 3 nebulas, Stardust
+    /// lights that fall on the enemies hit); more damage on the way back. [choix] A random power every 12
+    /// frames (40%); x1.5 on the way back; vanilla projectiles of the lunar weapons.
     /// </summary>
     public class LunaticBeats : ModItem
     {
@@ -249,7 +249,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
 
 namespace CalamityFandom.Content.Projectiles.Weapons1119t
 {
-    /// <summary>Lance au fromage : à l'impact, 12 mini-lances (65 %) ; furtive : 12 lances chercheuses en plus.</summary>
+    /// <summary>Cheese spear: on impact, 12 mini-spears (65%); stealthy: 12 more homing spears.</summary>
     public class CheeseSpear : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Items/Weapons/Rogue/DigitalCheeseSpear";
@@ -287,7 +287,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119t
         }
     }
 
-    /// <summary>Mini-lance au fromage : ai[0] = 1 chercheuse vers l'ennemi ai[1], qui appelle 6 mini-lances (56 %) en touchant.</summary>
+    /// <summary>Cheese mini-spear: ai[0] = 1 homing towards enemy ai[1], which calls 6 mini-spears (56%) when hitting.</summary>
     public class MiniCheeseSpear : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Items/Weapons/Rogue/DigitalCheeseSpear";
@@ -329,7 +329,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119t
         }
     }
 
-    /// <summary>Dague Exo : vole 0,5 s, fonce vers un ennemi (ou le curseur) et s'y plante 10 s, puis explose en croix (étoile en furtif).</summary>
+    /// <summary>Exo dagger: flies 0.5 s, rushes at an enemy (or the cursor) and sticks in it 10 s, then explodes in a cross (star when stealthy).</summary>
     public class ExoDagger : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Items/Weapons/Rogue/Exodimus";
@@ -401,7 +401,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119t
         }
     }
 
-    /// <summary>Flèche de l'Endentant Bow : ai[0] = génération (0 tirée) ; en touchant, 3 flèches arrivent de derrière l'ennemi (4 générations au plus).</summary>
+    /// <summary>Endentant Bow arrow: ai[0] = generation (0 fired); when hitting, 3 arrows come from behind the enemy (4 generations at most).</summary>
     public class EndentantArrow : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.FrostburnArrow;
@@ -439,7 +439,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119t
         }
     }
 
-    /// <summary>Fléchette de la Dethermination : extrêmement rapide, laisse une entaille (200 %, 5 s, traverse les blocs) toutes les 8 images.</summary>
+    /// <summary>Dethermination dart: extremely fast, leaves a slash (200%, 5 s, goes through blocks) every 8 frames.</summary>
     public class WaterfreezeDart : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.IchorDart;
@@ -464,7 +464,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119t
         public override Color? GetAlpha(Color lightColor) => new Color(150, 220, 255, 200);
     }
 
-    /// <summary>Entaille de la Dethermination : 5 s, frappe toutes les 20 images.</summary>
+    /// <summary>Dethermination slash: 5 s, hits every 20 frames.</summary>
     public class WaterfreezeSlash : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -488,7 +488,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119t
         }
     }
 
-    /// <summary>Étoile de la Clamor Noxus : se plante 2 s sur un ennemi ou un bloc puis explose (135 % de l'arme ≈ x5,4 des 25 %) ; Moon Burnt.</summary>
+    /// <summary>Clamor Noxus star: sticks 2 s in an enemy or a block then explodes (135% of the weapon ≈ x5.4 of the 25%); Moon Burnt.</summary>
     public class NoxStar : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.FallingStar;
@@ -542,7 +542,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119t
         }
     }
 
-    /// <summary>Explosion d'étoile ou de Noxling (80 px).</summary>
+    /// <summary>Star or Noxling explosion (80 px).</summary>
     public class NoxBlast : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -569,7 +569,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119t
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(ModContent.BuffType<Nightwither>(), 180);
     }
 
-    /// <summary>Noxling : tombe, fonce sur l'ennemi le plus proche, explose en 4 traits Exo (50 %) et un trou noir de 2 s qui attire.</summary>
+    /// <summary>Noxling: falls, rushes at the nearest enemy, explodes into 4 Exo bolts (50%) and a 2 s black hole that pulls.</summary>
     public class Noxling : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -611,8 +611,8 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119t
     }
 
     /// <summary>
-    /// Disque de Lunatic Beats : boomerang qui perce 10 fois ; en vol, un pouvoir céleste au hasard toutes les 12 images ;
-    /// dégâts x1,5 au retour.
+    /// Lunatic Beats disc: boomerang that pierces 10 times; in flight, a random celestial power every 12 frames;
+    /// damage x1.5 on the way back.
     /// </summary>
     public class LunaticDisc : ModProjectile
     {

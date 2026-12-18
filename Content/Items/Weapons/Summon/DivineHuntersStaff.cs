@@ -16,13 +16,13 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Weapons.Summon
 {
     /// <summary>
-    /// Wiki: Divine Hunters Staff.txt — bâton d'invocation post-Moon Lord lâché par les Exo Mechs quand XS-01 Artemis et
-    /// XS-03 Apollo sont battus en dernier : 1000 dégâts, 10 mana, 6 places, une seule paire ; Artemilite (mini-Artemis)
-    /// tire des lasers orange, Apollite (mini-Apollo) des boules de plasma. Rareté 15, 30 or. Élément Fire (système d'éléments).
-    /// [choix] Une invocation = la paire (3 places chacun) ; réutiliser le bâton remplace la paire. Artemilite : laser toutes
-    /// les 20 images ; Apollite : plasma toutes les 45 images, qui explose (100 px, moitié des dégâts). Minions dessinés à
-    /// la moitié du sprite du wiki (88×100 : « miniature clones »). Butin : 100 % sur Apollo s'il meurt en dernier, dans tous
-    /// les modes (le sac de Calamity ne sait pas quelle machine est morte en dernier).
+    /// Wiki: Divine Hunters Staff.txt — post-Moon Lord summon staff dropped by the Exo Mechs when XS-01 Artemis and
+    /// XS-03 Apollo are defeated last: 1000 damage, 10 mana, 6 slots, a single pair; Artemilite (mini-Artemis)
+    /// fires orange lasers, Apollite (mini-Apollo) plasma balls. Rarity 15, 30 gold. Fire element (element system).
+    /// [choix] One summon = the pair (3 slots each); reusing the staff replaces the pair. Artemilite: laser every
+    /// 20 frames; Apollite: plasma every 45 frames, which explodes (100 px, half damage). Minions drawn at
+    /// half the wiki sprite (88×100: "miniature clones"). Loot: 100% on Apollo if it dies last, in all
+    /// modes (Calamity's bag does not know which machine died last).
     /// </summary>
     public class DivineHuntersStaff : ModItem
     {
@@ -53,7 +53,7 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
 
         public override bool Shoot(Player player, EntitySource_ItemUse_WithAmmo source, Vector2 position, Vector2 velocity, int type, int damage, float knockback)
         {
-            // Une seule paire
+            // A single pair
             foreach (Projectile p in Main.ActiveProjectiles)
                 if (p.owner == player.whoAmI && (p.type == ModContent.ProjectileType<Projectiles.Summon.Artemilite>() || p.type == ModContent.ProjectileType<Projectiles.Summon.Apollite>()))
                     p.Kill();
@@ -68,7 +68,7 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
         }
     }
 
-    /// <summary>Butin : Apollo, quand les jumeaux sont les derniers Exo Mechs en vie.</summary>
+    /// <summary>Loot: Apollo, when the twins are the last Exo Mechs alive.</summary>
     public class DivineHuntersDrop : GlobalNPC
     {
         public override bool AppliesToEntity(NPC entity, bool lateInstantiation) => entity.type == ModContent.NPCType<Apollo>();
@@ -105,7 +105,7 @@ namespace CalamityFandom.Content.Buffs
 
 namespace CalamityFandom.Content.Projectiles.Summon
 {
-    /// <summary>Mini Exo Mech : suit le joueur, tourne autour de sa cible et tire. Sprite du wiki tourné vers le haut.</summary>
+    /// <summary>Mini Exo Mech: follows the player, circles its target and fires. Wiki sprite turned upwards.</summary>
     public abstract class DivineHunter : ModProjectile
     {
         protected abstract int Shot { get; }
@@ -161,7 +161,7 @@ namespace CalamityFandom.Content.Projectiles.Summon
             }
             else
             {
-                // Les deux tournent autour de la cible, face à face
+                // Both circle the target, facing each other
                 float angle = Main.GameUpdateCount * 0.03f + (Side > 0 ? MathHelper.Pi : 0f);
                 Vector2 spot = target.Center + angle.ToRotationVector2() * (target.width / 2f + 220f);
                 Projectile.velocity = Vector2.Lerp(Projectile.velocity, (spot - Projectile.Center) * 0.12f, 0.25f);
@@ -207,7 +207,7 @@ namespace CalamityFandom.Content.Projectiles.Summon
         protected override Color Light => Color.LimeGreen;
     }
 
-    /// <summary>Laser orange de l'Artemilite (planche du wiki : 4 images horizontales).</summary>
+    /// <summary>Artemilite orange laser (wiki sheet: 4 horizontal frames).</summary>
     public class ArtemiliteLaser : ModProjectile
     {
         public override void SetStaticDefaults() => Main.projFrames[Type] = 4;
@@ -244,7 +244,7 @@ namespace CalamityFandom.Content.Projectiles.Summon
         }
     }
 
-    /// <summary>Boule de plasma de l'Apollite : explose au contact (100 px, moitié des dégâts).</summary>
+    /// <summary>Apollite plasma ball: explodes on contact (100 px, half damage).</summary>
     public class ApolliteBlast : ModProjectile
     {
         public override void SetStaticDefaults() => Main.projFrames[Type] = 6;
@@ -293,7 +293,7 @@ namespace CalamityFandom.Content.Projectiles.Summon
         }
     }
 
-    /// <summary>Explosion invisible de la boule de plasma (100 px).</summary>
+    /// <summary>Invisible explosion of the plasma ball (100 px).</summary>
     public class ApolliteExplosion : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Projectiles/Summon/ApolliteBlast";

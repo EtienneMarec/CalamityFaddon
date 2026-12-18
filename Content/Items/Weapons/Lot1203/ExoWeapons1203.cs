@@ -15,15 +15,15 @@ using Terraria.ID;
 using Terraria.ModLoader;
 using CalamityFandom.Content.Buffs;
 
-// Lot du 03/12 : XB-∞ Hekate (épée, recette du wiki) et P.G.D.R. (Exo Mechs, Thanatos vaincu en dernier).
-// Choix : docs/decisions.md, « XB-∞ Hekate et P.G.D.R. ».
+// Batch of 03/12: XB-∞ Hekate (sword, wiki recipe) and P.G.D.R. (Exo Mechs, Thanatos defeated last).
+// Choices: docs/decisions.md, "XB-∞ Hekate et P.G.D.R.".
 
 namespace CalamityFandom.Content.Items.Weapons.Lot1203
 {
     /// <summary>
-    /// Wiki: XB-_ Hekate.txt — épée de mêlée (1060, 16 d'usage, recul 6, automatique), amélioration de la Hellkite. Chaque
-    /// coup inflige Exo Freeze et fait jaillir un geyser de flammes exo sur la cible : 120 % des dégâts de base de l'arme,
-    /// jamais critique, la cible seule, non modifiable.
+    /// Wiki: XB-_ Hekate.txt — melee sword (1060, 16 use time, knockback 6, autoswing), upgrade of the Hellkite. Each
+    /// swing inflicts Exo Freeze and makes a geyser of exo flames burst on the target: 120% of the weapon's base damage,
+    /// never critical, the target only, cannot be modified.
     /// </summary>
     public class XBHekate : ModItem
     {
@@ -65,7 +65,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1203
         }
     }
 
-    /// <summary>Geyser de flammes exo : frappe sa cible seule (ai[0]) une fois, dégâts fixes, jamais critique.</summary>
+    /// <summary>Exo flame geyser: hits its target only (ai[0]) once, fixed damage, never critical.</summary>
     public class HekateGeyser : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -102,16 +102,16 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1203
 
         public override void ModifyHitNPC(NPC target, ref NPC.HitModifiers modifiers)
         {
-            // « cannot be modified by any means » : dégâts de base, sans critique ni bonus
+            // "cannot be modified by any means": base damage, no crit and no bonus
             modifiers.DisableCrit();
         }
     }
 
     /// <summary>
-    /// Wiki: P_G_D_R_.txt — Portable Gamma Disintegration Ray : arme à distance (100, 60 d'usage, 4 % de critique) qui
-    /// charge un rayon mortel ; plus la charge est longue, plus il fait mal (3000 % au bout de 3 s, tiré tout seul et
-    /// toujours critique) ; relâché plus tôt, le rayon est plus fin et bien plus faible.
-    /// Butin des Exo Mechs quand Thanatos est vaincu en dernier.
+    /// Wiki: P_G_D_R_.txt — Portable Gamma Disintegration Ray: ranged weapon (100, 60 use time, 4% crit) that
+    /// charges a deadly beam; the longer the charge, the more it hurts (3000% after 3 s, fired on its own and
+    /// always critical); released earlier, the beam is thinner and much weaker.
+    /// Exo Mechs loot when Thanatos is defeated last.
     /// </summary>
     public class PGDR : ModItem
     {
@@ -145,7 +145,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1203
         }
     }
 
-    /// <summary>Le P.G.D.R. tenu en main pendant la charge (ai[0] = temps de charge).</summary>
+    /// <summary>The P.G.D.R. held in hand during the charge (ai[0] = charge time).</summary>
     public class PGDRHeld : ModProjectile
     {
         public const int FullCharge = 180;
@@ -189,7 +189,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1203
             float charge = ++Projectile.ai[0];
             if (charge == 1f)
                 SoundEngine.PlaySound(new SoundStyle("CalamityMod/Sounds/Item/MoonLordLaserCharge") { Volume = 0.7f }, owner.Center);
-            // Particules qui convergent vers le canon, de plus en plus serrées
+            // Particles converging towards the barrel, tighter and tighter
             Vector2 muzzle = Projectile.Center + dir * 26f;
             float progress = Math.Min(charge / FullCharge, 1f);
             if (Main.rand.NextFloat() < 0.3f + progress)
@@ -205,7 +205,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1203
             bool full = charge >= FullCharge;
             if (full || !owner.channel)
             {
-                // 100 % à 3000 % selon la charge ; pleine charge : toujours critique
+                // 100% to 3000% depending on the charge; full charge: always critical
                 float mult = 1f + 29f * progress;
                 Projectile.NewProjectile(Projectile.GetSource_FromThis(), muzzle, dir, ModContent.ProjectileType<PGDRDeathray>(),
                     (int)(Projectile.damage * mult), 0f, Projectile.owner, full ? 1f : 0f, progress);
@@ -225,8 +225,8 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1203
     }
 
     /// <summary>
-    /// Rayon gamma : traverse les blocs sur 150 cases pendant 1/3 s, chaque ennemi touché une fois. ai[0] = 1 : pleine charge
-    /// (critique assuré) ; ai[1] = charge (0-1), qui règle la largeur.
+    /// Gamma beam: goes through blocks over 150 tiles for 1/3 s, each enemy hit once. ai[0] = 1: full charge
+    /// (guaranteed crit); ai[1] = charge (0-1), which sets the width.
     /// </summary>
     public class PGDRDeathray : ModProjectile
     {
@@ -289,14 +289,14 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1203
             Vector2 scale = new(Width / tex.Width * fade, Length / tex.Height);
             Vector2 start = Projectile.Center - Main.screenPosition;
             float rot = Projectile.rotation - MathHelper.PiOver2;
-            // Le corps du rayon (l'image du Gamma Laser étirée), puis un cœur blanc
+            // The beam body (the Gamma Laser image stretched), then a white core
             Main.EntitySpriteDraw(tex, start, null, new Color(120, 255, 140, 0) * fade, rot, new Vector2(tex.Width / 2f, 0f), scale, SpriteEffects.None);
             Main.EntitySpriteDraw(tex, start, null, new Color(255, 255, 255, 0) * fade, rot, new Vector2(tex.Width / 2f, 0f), scale * new Vector2(0.4f, 1f), SpriteEffects.None);
             return false;
         }
     }
 
-    /// <summary>Butin : Thanatos, quand c'est le dernier Exo Mech en vie (comme la Spine of Thanatos).</summary>
+    /// <summary>Loot: Thanatos, when it is the last Exo Mech alive (like the Spine of Thanatos).</summary>
     public class PGDRDrop : GlobalNPC
     {
         public override bool AppliesToEntity(NPC entity, bool lateInstantiation) => entity.type == ModContent.NPCType<ThanatosHead>();
