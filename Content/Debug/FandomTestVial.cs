@@ -9,9 +9,9 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Debug
 {
     /// <summary>
-    /// Objet de test (sans recette, à prendre via Cheat Sheet) : applique un debuff choisi au joueur et à l'ennemi le plus
-    /// proche, pour vérifier en jeu son nom, son icône et sa description (barre de buffs du joueur, affichage de Calamity
-    /// au-dessus des boss). Clic droit : debuff suivant.
+    /// Test item (no recipe, get it through Cheat Sheet): applies a chosen debuff to the player and to the nearest
+    /// enemy, to check its name, icon and description in game (player buff bar, Calamity's display
+    /// above bosses). Right click: next debuff.
     /// </summary>
     public class FandomTestVial : ModItem
     {
@@ -19,7 +19,7 @@ namespace CalamityFandom.Content.Debug
 
         private int selected;
 
-        /// <summary>Debuffs testables : ceux que le wiki renomme ou dessine autrement, puis les statuts d'éléments.</summary>
+        /// <summary>Testable debuffs: those the wiki renames or draws differently, then the element statuses.</summary>
         private static List<int> Debuffs
         {
             get

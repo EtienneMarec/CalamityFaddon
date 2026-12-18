@@ -8,8 +8,8 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Buffs
 {
     /// <summary>
-    /// Buff de la Flask of Plague (comme les flasks de Calamity : un seul buff de flask à la fois, IsAFlaskBuff) : les
-    /// attaques de mêlée, de fouet et spy infligent la Plague 3 s.
+    /// Flask of Plague buff (like Calamity's flasks: only one flask buff at a time, IsAFlaskBuff): melee,
+    /// whip and spy attacks inflict Plague for 3 s.
     /// </summary>
     public class WeaponImbuePlague : ModBuff
     {
@@ -24,7 +24,7 @@ namespace CalamityFandom.Content.Buffs
         public override void Update(Player player, ref int buffIndex)
         {
             player.GetModPlayer<FlaskOfPlaguePlayer>().Active = true;
-            // Valeur de Calamity pour « flask moddée » (pas d'effet de flask de vanilla)
+            // Calamity's value for "modded flask" (no vanilla flask effect)
             player.meleeEnchant = CalamityGlobalBuff.ModdedFlaskEnchant;
         }
     }

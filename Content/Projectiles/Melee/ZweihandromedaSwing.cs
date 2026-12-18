@@ -11,17 +11,17 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Projectiles.Melee
 {
     /// <summary>
-    /// Épée tenue de la Zweihandromeda : balaie un arc vers le curseur, alternativement de haut en bas
-    /// puis de bas en haut (« swings in a back and forth pattern »). ai[0] = sens du coup (1 ou -1).
+    /// Held sword of the Zweihandromeda: sweeps an arc toward the cursor, alternately top to bottom
+    /// then bottom to top ("swings in a back and forth pattern"). ai[0] = swing direction (1 or -1).
     /// </summary>
     public class ZweihandromedaSwing : ModProjectile
     {
         public override string Texture => ModContent.GetInstance<Zweihandromeda>().Texture;
 
-        // Point de prise sur le sprite (bas de la poignée, côté pommeau) et longueur de lame depuis ce point
+        // Grip point on the sprite (bottom of the hilt, pommel side) and blade length from that point
         private static readonly Vector2 GripOrigin = new(14f, 216f);
         private const float BladeLength = 306f;
-        // Demi-angle balayé de part et d'autre de la direction visée
+        // Half-angle swept on each side of the aimed direction
         private const float ArcHalf = 1.9f;
 
         private Player Owner => Main.player[Projectile.owner];
@@ -47,7 +47,7 @@ namespace CalamityFandom.Content.Projectiles.Melee
             Projectile.tileCollide = false;
             Projectile.ignoreWater = true;
             Projectile.ownerHitCheck = true;
-            // Chaque ennemi n'est touché qu'une fois par coup
+            // Each enemy is only hit once per swing
             Projectile.usesLocalNPCImmunity = true;
             Projectile.localNPCHitCooldown = -1;
             Projectile.timeLeft = 2;
@@ -71,7 +71,7 @@ namespace CalamityFandom.Content.Projectiles.Melee
             }
             Projectile.timeLeft = 2;
 
-            // La vitesse initiale ne sert qu'à mémoriser la direction visée
+            // The initial velocity only stores the aimed direction
             float aim = Projectile.velocity.ToRotation();
             float direction = Projectile.velocity.X >= 0f ? 1f : -1f;
             float progress = MathHelper.SmoothStep(0f, 1f, Timer / swingTime);
@@ -86,7 +86,7 @@ namespace CalamityFandom.Content.Projectiles.Melee
             owner.heldProj = Projectile.whoAmI;
             float armRotation = Projectile.rotation - MathHelper.PiOver2;
             owner.SetCompositeArmFront(true, Player.CompositeArmStretchAmount.Full, armRotation);
-            // L'épée est ancrée dans la main (bout du bras tendu), pas au centre du joueur
+            // The sword is anchored in the hand (end of the outstretched arm), not at the player's center
             Projectile.Center = owner.GetFrontHandPosition(Player.CompositeArmStretchAmount.Full, armRotation);
 
             Lighting.AddLight(Projectile.Center + Projectile.rotation.ToRotationVector2() * BladeLength * 0.6f, 0.3f, 0.5f, 0.9f);
@@ -110,7 +110,7 @@ namespace CalamityFandom.Content.Projectiles.Melee
         {
             target.AddBuff(ModContent.BuffType<Nightwither>(), 180);
 
-            // Étoiles de Stratus qui tombent du ciel sur la cible
+            // Stratus stars falling from the sky onto the target
             for (int i = 0; i < Zweihandromeda.StarsPerHit; i++)
             {
                 Vector2 spawn = target.Center + new Vector2(Main.rand.NextFloat(-200f, 200f), -800f);
@@ -124,13 +124,13 @@ namespace CalamityFandom.Content.Projectiles.Melee
         {
             Texture2D texture = TextureAssets.Projectile[Type].Value;
             bool flip = Projectile.spriteDirection < 0;
-            // Le sprite pointe en haut à droite (-45°) ; retourné, il pointe en haut à gauche (-135°)
+            // The sprite points up-right (-45°); flipped, it points up-left (-135°)
             SpriteEffects effects = flip ? SpriteEffects.FlipHorizontally : SpriteEffects.None;
             Vector2 origin = flip ? new Vector2(texture.Width - GripOrigin.X, GripOrigin.Y) : GripOrigin;
             float spriteAngle = flip ? -3f * MathHelper.PiOver4 : -MathHelper.PiOver4;
             Vector2 position = Projectile.Center - Main.screenPosition;
 
-            // Traînée : anciennes rotations, de plus en plus transparentes
+            // Trail: old rotations, more and more transparent
             for (int i = Projectile.oldRot.Length - 1; i > 0; i--)
             {
                 if (Projectile.oldRot[i] == 0f)

@@ -17,12 +17,12 @@ using Terraria.WorldBuilding;
 namespace CalamityFandom.Content.Tiles.GiantPlanteraBulb
 {
     /// <summary>
-    /// Wiki: Giant Plantera Bulb.txt — objet de décor de la Jungle en trois stades : vert et indestructible avant le
-    /// Hardmode, rose après le Wall of Flesh (cassé : Plantera, 10 Spores et 30 nuages de spores inoffensifs), doré après
-    /// le Moon Lord (cassé : 10 Life Fruits et une Rare Plantera Fruit). Ne repousse jamais. Couleur sur la carte : #6B7D21,
+    /// Wiki: Giant Plantera Bulb.txt — Jungle decoration in three stages: green and indestructible before
+    /// Hardmode, pink after the Wall of Flesh (broken: Plantera, 10 Spores and 30 harmless spore clouds), golden after
+    /// the Moon Lord (broken: 10 Life Fruits and one Rare Plantera Fruit). Never grows back. Map color: #6B7D21,
     /// #F352AB, #F7B538.
-    /// [choix] 8 × 9 cases, dessiné à 2× l'image du wiki (« Giant ») ; 3 à 6 bulbes selon la taille du monde, dans la Jungle
-    /// souterraine, posés aussi dans les mondes existants au premier chargement.
+    /// [choix] 8 × 9 tiles, drawn at 2× the wiki image ("Giant"); 3 to 6 bulbs depending on world size, in the underground
+    /// Jungle, also placed in existing worlds on first load.
     /// </summary>
     public class GiantPlanteraBulbTile : ModTile
     {
@@ -32,7 +32,7 @@ namespace CalamityFandom.Content.Tiles.GiantPlanteraBulb
 
         private static Asset<Texture2D>[] stages;
 
-        /// <summary>0 vert (avant le Hardmode), 1 rose (Hardmode), 2 doré (après le Moon Lord).</summary>
+        /// <summary>0 green (before Hardmode), 1 pink (Hardmode), 2 golden (after the Moon Lord).</summary>
         public static int Stage => NPC.downedMoonlord ? 2 : Main.hardMode ? 1 : 0;
 
         public override void SetStaticDefaults()
@@ -75,7 +75,7 @@ namespace CalamityFandom.Content.Tiles.GiantPlanteraBulb
 
         public override ushort GetMapOption(int i, int j) => (ushort)Stage;
 
-        // Indestructible avant le Hardmode (pioche, explosifs, remplacement)
+        // Indestructible before Hardmode (pickaxe, explosives, replacement)
         public override bool CanKillTile(int i, int j, ref bool blockDamaged) => Main.hardMode;
 
         public override bool CanExplode(int i, int j) => Main.hardMode;
@@ -100,7 +100,7 @@ namespace CalamityFandom.Content.Tiles.GiantPlanteraBulb
                 return;
             Texture2D tex = stages[Stage].Value;
             Vector2 offScreen = Main.drawToScreen ? Vector2.Zero : new Vector2(Main.offScreenRange);
-            // Posé au milieu du bord bas, enfoncé de 2 pixels dans le sol
+            // Placed at the middle of the bottom edge, sunk 2 pixels into the ground
             Vector2 bottom = new Vector2(i * 16 + Width * 8, (j + Height) * 16 + 2);
             Color light = Lighting.GetColor(i + Width / 2, j + Height / 2);
             spriteBatch.Draw(tex, bottom - Main.screenPosition + offScreen, null, light, 0f,
@@ -118,7 +118,7 @@ namespace CalamityFandom.Content.Tiles.GiantPlanteraBulb
                 if (!Main.dedServ)
                 {
                     SoundEngine.PlaySound(SoundID.Roar, center);
-                    // 30 nuages de spores inoffensifs (décor)
+                    // 30 harmless spore clouds (decoration)
                     for (int c = 0; c < 30; c++)
                     {
                         Vector2 at = center + Main.rand.NextVector2Circular(96f, 80f);
@@ -161,7 +161,7 @@ namespace CalamityFandom.Content.Tiles.GiantPlanteraBulb
         }
     }
 
-    /// <summary>Pose des bulbes : à la création du monde, ou au premier chargement d'un monde existant.</summary>
+    /// <summary>Bulb placement: at world creation, or on the first load of an existing world.</summary>
     public class GiantPlanteraBulbSystem : ModSystem
     {
         private static bool placed;
@@ -190,7 +190,7 @@ namespace CalamityFandom.Content.Tiles.GiantPlanteraBulb
             Generate(new Terraria.Utilities.UnifiedRandom());
         }
 
-        /// <summary>[choix] 3 / 4 / 6 bulbes (petit / moyen / grand monde), au moins 80 cases entre eux.</summary>
+        /// <summary>[choix] 3 / 4 / 6 bulbs (small / medium / large world), at least 80 tiles apart.</summary>
         public static int Generate(Terraria.Utilities.UnifiedRandom rand)
         {
             int goal = Math.Max(3, Main.maxTilesX / 1400);
@@ -202,7 +202,7 @@ namespace CalamityFandom.Content.Tiles.GiantPlanteraBulb
                 int y = rand.Next((int)Main.worldSurface + 20, Main.UnderworldLayer - 30);
                 if (!Main.tile[x, y].HasTile || Main.tile[x, y].TileType != TileID.JungleGrass && Main.tile[x, y].TileType != TileID.Mud)
                     continue;
-                // Remonte jusqu'à la surface du sol
+                // Go up to the ground surface
                 while (y > Main.worldSurface && Main.tile[x, y - 1].HasTile && Main.tileSolid[Main.tile[x, y - 1].TileType])
                     y--;
                 bool far = true;
@@ -218,7 +218,7 @@ namespace CalamityFandom.Content.Tiles.GiantPlanteraBulb
             return count;
         }
 
-        /// <summary>Pose un bulbe dont le bord bas repose sur la rangée <paramref name="ground"/> (sol de Jungle).</summary>
+        /// <summary>Places a bulb whose bottom edge rests on row <paramref name="ground"/> (Jungle ground).</summary>
         public static bool TryPlace(int x, int ground, bool anyGround = false)
         {
             int w = GiantPlanteraBulbTile.Width, h = GiantPlanteraBulbTile.Height;
@@ -260,7 +260,7 @@ namespace CalamityFandom.Content.Tiles.GiantPlanteraBulb
         }
     }
 
-    /// <summary>[technique] Test : /wikibulb pose un bulbe sur le sol sous le joueur (n'importe quel sol plein).</summary>
+    /// <summary>[technique] Test: /wikibulb places a bulb on the ground under the player (any solid ground).</summary>
     public class GiantPlanteraBulbCommand : ModCommand
     {
         public override CommandType Type => CommandType.World;

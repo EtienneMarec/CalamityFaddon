@@ -7,24 +7,24 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Buffs
 {
     /// <summary>
-    /// Wiki: Fungal Clump _buff_.txt — le sbire du Fungal Clump (accessoire de Calamity) : 10 dégâts de base que les bonus
-    /// de dégâts du joueur ne changent pas, orbes de soin de 2 PV chacun (Calamity : dégâts de la meilleure classe, 1 PV).
-    /// Dans les deux modes (valeurs propres au wiki : en 2.0.1.005, le soin valait 25 % des dégâts).
-    /// The Amalgam (250 de base sur la page) n'invoque plus le sbire dans Calamity 2.2.2 : non fait.
+    /// Wiki: Fungal Clump _buff_.txt — the Fungal Clump's minion (Calamity accessory): 10 base damage that the player's
+    /// damage bonuses don't change, healing orbs of 2 HP each (Calamity: damage of the best class, 1 HP).
+    /// In both modes (values specific to the wiki: in 2.0.1.005, healing was 25% of the damage).
+    /// The Amalgam (250 base on the page) no longer summons the minion in Calamity 2.2.2: not done.
     /// </summary>
     public class FungalClumpFandom : GlobalProjectile
     {
         public override bool AppliesToEntity(Projectile entity, bool lateInstantiation)
             => entity.type == ModContent.ProjectileType<FungalClumpMinion>() || entity.type == ModContent.ProjectileType<FungalHeal>();
 
-        // Calamity recalcule les dégâts du sbire à chaque image avec la meilleure classe du joueur : on les remet à la base
+        // Calamity recomputes the minion's damage every frame with the player's best class: reset it to the base
         public override void PostAI(Projectile projectile)
         {
             if (projectile.type == ModContent.ProjectileType<FungalClumpMinion>() && projectile.originalDamage > 0)
                 projectile.damage = projectile.originalDamage;
         }
 
-        // Orbe de soin (ai[1] = PV rendus) venu du sbire : 2 PV
+        // Healing orb (ai[1] = HP restored) from the minion: 2 HP
         public override void OnSpawn(Projectile projectile, IEntitySource source)
         {
             if (projectile.type == ModContent.ProjectileType<FungalHeal>() && source is EntitySource_Parent { Entity: Projectile parent }

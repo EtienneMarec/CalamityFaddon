@@ -9,8 +9,8 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Debug
 {
     /// <summary>
-    /// Mannequin de test : énorme réserve de PV, immobile, inoffensif, neutre face à tous les éléments. Il se régénère
-    /// avant de mourir et affiche les debuffs de Calamity au-dessus de lui comme un boss. À poser avec FandomDummySpawner.
+    /// Test dummy: huge HP pool, motionless, harmless, neutral to all elements. It regenerates
+    /// before dying and shows Calamity's debuffs above it like a boss. Placed with FandomDummySpawner.
     /// </summary>
     public class FandomTestDummy : ModNPC
     {
@@ -41,14 +41,14 @@ namespace CalamityFandom.Content.Debug
             NPC.npcSlots = 0f;
         }
 
-        // Pas de mise à l'échelle Expert/Revengeance : toujours 1 million de PV
+        // No Expert/Revengeance scaling: always 1 million HP
         public override void ApplyDifficultyAndPlayerScaling(int numPlayers, float balance, float bossAdjustment) => NPC.lifeMax = Life;
 
         public override void AI()
         {
             NPC.velocity = Vector2.Zero;
             NPC.timeLeft = 2;
-            // Se régénère avant de mourir : c'est un sac de PV, pas une cible à abattre
+            // Regenerates before dying: it's a damage sponge, not a target to kill
             if (NPC.life < Life / 10)
             {
                 NPC.life = NPC.lifeMax;
@@ -61,12 +61,12 @@ namespace CalamityFandom.Content.Debug
 
         public override bool CanHitPlayer(Player target, ref int cooldownSlot) => false;
 
-        // Pas de « true » forcé ici : il passerait outre l'immunité après un coup (un estoc touchait 4 fois par passage)
+        // No forced "true" here: it would bypass immunity after a hit (a thrust hit 4 times per pass)
 
         public override bool PreDraw(SpriteBatch spriteBatch, Vector2 screenPos, Color drawColor)
         {
-            // Image vanilla étirée sur la hitbox, posée au sol : l'agrandissement par NPC.scale la laissait deux fois
-            // plus petite que la hitbox
+            // Vanilla image stretched over the hitbox, standing on the ground: scaling through NPC.scale left it half
+            // the size of the hitbox
             Texture2D texture = TextureAssets.Npc[Type].Value;
             Rectangle frame = NPC.frame.Height > 0 ? NPC.frame : texture.Frame(1, Main.npcFrameCount[Type]);
             float scale = NPC.height / (float)frame.Height;
@@ -77,7 +77,7 @@ namespace CalamityFandom.Content.Debug
         }
     }
 
-    /// <summary>Objet de debug : clic gauche = pose un mannequin au curseur, clic droit = retire tous les mannequins.</summary>
+    /// <summary>Debug item: left click = places a dummy at the cursor, right click = removes all dummies.</summary>
     public class FandomDummySpawner : ModItem
     {
         public override string Texture => $"Terraria/Images/Item_{ItemID.TargetDummy}";
@@ -95,7 +95,7 @@ namespace CalamityFandom.Content.Debug
 
         public override bool? UseItem(Player player)
         {
-            // Création/suppression de PNJ : seulement là où le monde est simulé (solo ou serveur)
+            // NPC creation/removal: only where the world is simulated (single player or server)
             if (player.whoAmI != Main.myPlayer || Main.netMode == NetmodeID.MultiplayerClient)
                 return true;
             int type = ModContent.NPCType<FandomTestDummy>();

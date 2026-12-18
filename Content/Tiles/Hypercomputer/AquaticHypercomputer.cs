@@ -11,32 +11,32 @@ using Terraria.Localization;
 using Terraria.ModLoader;
 using Terraria.ObjectData;
 
-// Wiki: Aquatic Hypercomputer.txt — station de fabrication en 6 étapes (page d'addon « Tales of the Aquatic », traitée
-// comme les autres, décisions section 11). Chaque module se pose sur la station déjà placée et la fait passer à l'étape
-// suivante ; chaque étape a ses recettes (pages Recipes/Aquatic Hypercomputer <étape>) et garde celles d'avant.
+// Wiki: Aquatic Hypercomputer.txt — crafting station in 6 stages ("Tales of the Aquatic" addon page, handled
+// like the others, decisions section 11). Each module is placed on the already placed station and moves it to the next
+// stage; each stage has its recipes (Recipes/Aquatic Hypercomputer <stage> pages) and keeps the earlier ones.
 
 namespace CalamityFandom.Content.Tiles.Hypercomputer
 {
     /// <summary>
-    /// Étape de l'Aquatic Hypercomputer (1 = la station seule ... 6 = Abyssblast Laser Module). Tuile de 4 x 3 (infobox) ;
-    /// [technique] l'image du wiki (82 x 74) ne tombe pas sur la grille : elle est dessinée en entier depuis la case du coin,
-    /// posée sur le sol et centrée. Le nom de la classe = nom de la station dans les recettes (WikiRecipes, sans espaces).
+    /// Stage of the Aquatic Hypercomputer (1 = the station alone ... 6 = Abyssblast Laser Module). 4 x 3 tile (infobox);
+    /// [technique] the wiki image (82 x 74) doesn't fit the grid: it is drawn whole from the corner tile,
+    /// resting on the ground and centered. Class name = station name in the recipes (WikiRecipes, without spaces).
     /// </summary>
     public abstract class HypercomputerTile : ModTile
     {
-        /// <summary>Étape (1 à 6).</summary>
+        /// <summary>Stage (1 to 6).</summary>
         public abstract int Stage { get; }
 
         public override string Texture => "CalamityFandom/Content/Tiles/Hypercomputer/HypercomputerBlank";
 
-        /// <summary>Tuiles des étapes, de 1 à 6.</summary>
+        /// <summary>Tiles of the stages, from 1 to 6.</summary>
         public static int[] StageTiles => new[]
         {
             ModContent.TileType<AquaticHypercomputer>(), ModContent.TileType<AquaticHypercomputerStatic>(), ModContent.TileType<AquaticHypercomputerVault>(),
             ModContent.TileType<AquaticHypercomputerCapsules>(), ModContent.TileType<AquaticHypercomputerERM>(), ModContent.TileType<AquaticHypercomputerFinished>(),
         };
 
-        /// <summary>Objets qui ont mené à chaque étape (la station, puis les 5 modules) : rendus quand on la casse.</summary>
+        /// <summary>Items that led to each stage (the station, then the 5 modules): given back when it is broken.</summary>
         public static int[] StageItems => new[]
         {
             ModContent.ItemType<Items.Placeables.AquaticHypercomputer>(), ModContent.ItemType<StaticHypermodule>(), ModContent.ItemType<CapsuleVaultModule>(),
@@ -60,7 +60,7 @@ namespace CalamityFandom.Content.Tiles.Hypercomputer
             TileObjectData.addTile(Type);
             AddMapEntry(new Color(51, 51, 170), Language.GetText("Mods.CalamityFandom.Items.AquaticHypercomputer.DisplayName"));
             DustType = DustID.Electric;
-            // Les étapes d'avant restent utilisables ; la dernière fait aussi Draedon's Forge (page)
+            // Earlier stages stay usable; the last one also acts as Draedon's Forge (page)
             var adj = new List<int>();
             for (int s = 1; s < Stage; s++)
                 adj.Add(StageTiles[s - 1]);
@@ -82,7 +82,7 @@ namespace CalamityFandom.Content.Tiles.Hypercomputer
 
         public override IEnumerable<Item> GetItemDrops(int i, int j)
         {
-            // La station et les modules posés
+            // The station and the placed modules
             for (int s = 0; s < Stage; s++)
                 yield return new Item(StageItems[s]);
         }
@@ -100,13 +100,13 @@ namespace CalamityFandom.Content.Tiles.Hypercomputer
             int frameHeight = tex.Height / frames;
             int frame = frames > 1 ? (int)(Main.GameUpdateCount / 8 % frames) : 0;
             Vector2 zero = Main.drawToScreen ? Vector2.Zero : new Vector2(Main.offScreenRange);
-            // Posée sur le sol (bas des 3 cases), centrée sur les 4 cases
+            // Resting on the ground (bottom of the 3 tiles), centered on the 4 tiles
             Vector2 pos = new Vector2(i * 16 + 32 - tex.Width / 2f, j * 16 + 48 - frameHeight) - Main.screenPosition + zero;
             spriteBatch.Draw(tex, pos, new Rectangle(0, frame * frameHeight, tex.Width, frameHeight), Lighting.GetColor(i + 1, j + 1), 0f, Vector2.Zero, 1f, SpriteEffects.None, 0f);
             return false;
         }
 
-        /// <summary>Coin haut gauche de la station qui contient la case (i, j), ou null.</summary>
+        /// <summary>Top-left corner of the station that contains tile (i, j), or null.</summary>
         public static Point? TopLeft(int i, int j)
         {
             if (!WorldGen.InWorld(i, j))
@@ -120,7 +120,7 @@ namespace CalamityFandom.Content.Tiles.Hypercomputer
         public static int StageAt(Point topLeft) =>
             TileLoader.GetTile(Main.tile[topLeft.X, topLeft.Y].TileType) is HypercomputerTile h ? h.Stage : 0;
 
-        /// <summary>Remplace les 12 cases par l'étape suivante (les images des cases ne changent pas).</summary>
+        /// <summary>Replaces the 12 tiles with the next stage (the tiles' frames don't change).</summary>
         public static void Upgrade(Point topLeft, int newStage)
         {
             int type = StageTiles[newStage - 1];
@@ -140,40 +140,40 @@ namespace CalamityFandom.Content.Tiles.Hypercomputer
         public override int Stage => 1;
     }
 
-    /// <summary>Static Hypermodule : objets de fin de pré-Hardmode et de début de Hardmode.</summary>
+    /// <summary>Static Hypermodule: late pre-Hardmode and early Hardmode items.</summary>
     public class AquaticHypercomputerStatic : HypercomputerTile
     {
         public override int Stage => 2;
     }
 
-    /// <summary>Capsule Vault Module : tire un laser faible qui ralentit les ennemis à 25 blocs.</summary>
+    /// <summary>Capsule Vault Module: fires a weak laser that slows enemies within 25 blocks.</summary>
     public class AquaticHypercomputerVault : HypercomputerTile
     {
         public override int Stage => 3;
     }
 
-    /// <summary>Elemental Capsule Box : objets d'après le Moon Lord.</summary>
+    /// <summary>Elemental Capsule Box: post-Moon Lord items.</summary>
     public class AquaticHypercomputerCapsules : HypercomputerTile
     {
         public override int Stage => 4;
     }
 
-    /// <summary>Enchanted Reconstruction Module : objets d'après le Devourer of Gods.</summary>
+    /// <summary>Enchanted Reconstruction Module: post-Devourer of Gods items.</summary>
     public class AquaticHypercomputerERM : HypercomputerTile
     {
         public override int Stage => 5;
     }
 
-    /// <summary>Abyssblast Laser Module : objets d'après l'Abyssal Jewel, aura d'Evercold de 20 x 20 blocs, fait Draedon's Forge.</summary>
+    /// <summary>Abyssblast Laser Module: post-Abyssal Jewel items, 20 x 20 block Evercold aura, acts as Draedon's Forge.</summary>
     public class AquaticHypercomputerFinished : HypercomputerTile
     {
         public override int Stage => 6;
     }
 
     /// <summary>
-    /// Défenses de l'Hypercomputer (serveur ou solo) : à partir du Capsule Vault Module, un laser faible qui ralentit vers
-    /// l'ennemi le plus proche à 25 blocs (toutes les 40 images) ; avec l'Abyssblast Laser Module, Evercold aux ennemis
-    /// dans un carré de 20 x 20 blocs. [choix] Laser de 20 dégâts, Slow 2 s ; Evercold 2 s renouvelé chaque seconde.
+    /// Hypercomputer defenses (server or single player): from the Capsule Vault Module on, a weak slowing laser toward
+    /// the nearest enemy within 25 blocks (every 40 frames); with the Abyssblast Laser Module, Evercold on enemies
+    /// in a 20 x 20 block square. [choix] 20-damage laser, Slow 2 s; Evercold 2 s renewed every second.
     /// </summary>
     public class HypercomputerEntity : ModTileEntity
     {
@@ -187,7 +187,7 @@ namespace CalamityFandom.Content.Tiles.Hypercomputer
 
         public override int Hook_AfterPlacement(int i, int j, int type, int style, int direction, int alternate)
         {
-            // i, j : case d'origine (1, 2) ; l'entité va au coin haut gauche
+            // i, j: origin tile (1, 2); the entity goes at the top-left corner
             int x = i - 1, y = j - 2;
             if (Main.netMode == NetmodeID.MultiplayerClient)
             {
@@ -228,7 +228,7 @@ namespace CalamityFandom.Content.Tiles.Hypercomputer
         }
     }
 
-    /// <summary>Laser de l'Hypercomputer : faible, ralentit (Slow 2 s).</summary>
+    /// <summary>Hypercomputer laser: weak, slows (Slow 2 s).</summary>
     public class HypercomputerLaser : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.GreenLaser;
@@ -254,8 +254,8 @@ namespace CalamityFandom.Content.Tiles.Hypercomputer
 namespace CalamityFandom.Content.Items.Placeables
 {
     /// <summary>
-    /// Wiki: Aquatic Hypercomputer.txt — la station (étape 1). [choix] Prix de vente de l'infobox ({{value|27|50}} :
-    /// 27 platine 50 or) gardé tel quel.
+    /// Wiki: Aquatic Hypercomputer.txt — the station (stage 1). [choix] Infobox sell price ({{value|27|50}}:
+    /// 27 platinum 50 gold) kept as is.
     /// </summary>
     public class AquaticHypercomputer : ModItem
     {
@@ -272,8 +272,8 @@ namespace CalamityFandom.Content.Items.Placeables
     }
 
     /// <summary>
-    /// Module de l'Aquatic Hypercomputer : utilisé sur une station placée à l'étape précédente (à portée de pose), il
-    /// est consommé et la station passe à l'étape <see cref="Stage"/>. [choix] Pas de prix de vente (le tableau n'en donne pas).
+    /// Aquatic Hypercomputer module: used on a station placed at the previous stage (within placement range), it
+    /// is consumed and the station moves to stage <see cref="Stage"/>. [choix] No sell price (the table gives none).
     /// </summary>
     public abstract class HypercomputerModule : ModItem
     {
@@ -314,35 +314,35 @@ namespace CalamityFandom.Content.Items.Placeables
         }
     }
 
-    /// <summary>Wiki: Aquatic Hypercomputer.txt (Static Hypermodule) — étape 2.</summary>
+    /// <summary>Wiki: Aquatic Hypercomputer.txt (Static Hypermodule) — stage 2.</summary>
     public class StaticHypermodule : HypercomputerModule
     {
         public override int Stage => 2;
         protected override int Rarity => ItemRarityID.Orange;
     }
 
-    /// <summary>Wiki: Aquatic Hypercomputer.txt (Capsule Vault Module) — étape 3 : laser qui ralentit.</summary>
+    /// <summary>Wiki: Aquatic Hypercomputer.txt (Capsule Vault Module) — stage 3: slowing laser.</summary>
     public class CapsuleVaultModule : HypercomputerModule
     {
         public override int Stage => 3;
         protected override int Rarity => ItemRarityID.Pink;
     }
 
-    /// <summary>Wiki: Aquatic Hypercomputer.txt (Elemental Capsule Box) — étape 4.</summary>
+    /// <summary>Wiki: Aquatic Hypercomputer.txt (Elemental Capsule Box) — stage 4.</summary>
     public class ElementalCapsuleBox : HypercomputerModule
     {
         public override int Stage => 4;
         protected override int Rarity => ItemRarityID.Red;
     }
 
-    /// <summary>Wiki: Aquatic Hypercomputer.txt (Enchanted Reconstruction Module) — étape 5.</summary>
+    /// <summary>Wiki: Aquatic Hypercomputer.txt (Enchanted Reconstruction Module) — stage 5.</summary>
     public class EnchantedReconstructionModule : HypercomputerModule
     {
         public override int Stage => 5;
         protected override int Rarity => ModContent.RarityType<CalamityMod.Rarities.CosmicPurple>();
     }
 
-    /// <summary>Wiki: Aquatic Hypercomputer.txt (Abyssblast Laser Module) — étape 6 : aura d'Evercold, fait Draedon's Forge.</summary>
+    /// <summary>Wiki: Aquatic Hypercomputer.txt (Abyssblast Laser Module) — stage 6: Evercold aura, acts as Draedon's Forge.</summary>
     public class AbyssblastLaserModule : HypercomputerModule
     {
         public override int Stage => 6;
@@ -353,8 +353,8 @@ namespace CalamityFandom.Content.Items.Placeables
 namespace CalamityFandom.Content.Buffs
 {
     /// <summary>
-    /// Wiki: Evercold.txt — joueur : pas de régénération, -30 PV/s, -20 défense, -20 % de réduction des dégâts, -40 % de
-    /// vitesse ; ennemi : -200 PV/s, -20 % de réduction des dégâts (Calamity) et -20 % de vitesse.
+    /// Wiki: Evercold.txt — player: no regeneration, -30 HP/s, -20 defense, -20% damage reduction, -40%
+    /// speed; enemy: -200 HP/s, -20% damage reduction (Calamity) and -20% speed.
     /// </summary>
     public class Evercold : ModBuff
     {
@@ -406,7 +406,7 @@ namespace CalamityFandom.Content.Buffs
 
         public override void ModifyIncomingHit(NPC npc, ref NPC.HitModifiers modifiers)
         {
-            // [choix] « -20 % de réduction des dégâts » : chaque coup fait 20 % de plus
+            // [choix] "-20% damage reduction": each hit deals 20% more
             if (Active)
                 modifiers.FinalDamage *= 1.2f;
         }

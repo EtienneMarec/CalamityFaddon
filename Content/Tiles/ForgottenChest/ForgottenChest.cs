@@ -16,10 +16,10 @@ using Terraria.ObjectData;
 namespace CalamityFandom.Content.Tiles.SunkenSea
 {
     /// <summary>
-    /// Wiki: Forgotten Chest.txt — coffre du centre du Sunken Sea, sous la plus grande géode ; fermé, il s'ouvre avec une
-    /// Sea-Imbued Key (consommée). Contient toujours une Chilled Soda Blade et le butin de la page. Objet : rareté 0,
-    /// revente 1 argent, se pose (style ouvert).
-    /// [choix] Feuille de tuile tirée des deux icônes du wiki (pas d'animation d'ouverture).
+    /// Wiki: Forgotten Chest.txt — chest in the center of the Sunken Sea, under the largest geode; locked, it opens with a
+    /// Sea-Imbued Key (consumed). Always contains a Chilled Soda Blade and the page's loot. Item: rarity 0,
+    /// sells for 1 silver, placeable (open style).
+    /// [choix] Tile sheet made from the wiki's two icons (no opening animation).
     /// </summary>
     public class ForgottenChest : ModItem
     {
@@ -37,8 +37,8 @@ namespace CalamityFandom.Content.Tiles.SunkenSea
     }
 
     /// <summary>
-    /// Wiki: Sea-Imbued Key.txt — ouvre le Forgotten Chest (consommée). Rareté 9, revente 5 or ; recette du wiki à
-    /// l'Eutrophic Shelf (données).
+    /// Wiki: Sea-Imbued Key.txt — opens the Forgotten Chest (consumed). Rarity 9, sells for 5 gold; wiki recipe at
+    /// the Eutrophic Shelf (data).
     /// </summary>
     public class SeaImbuedKey : ModItem
     {
@@ -222,11 +222,11 @@ namespace CalamityFandom.Content.Tiles.SunkenSea
     }
 
     /// <summary>
-    /// Pose le Forgotten Chest (fermé) au centre du Sunken Sea : à la génération du monde, ou au premier chargement d'un monde
-    /// créé avant (une seule fois par monde).
-    /// [choix] Centre = moyenne des blocs Navystone / Eutrophic Sand ; on descend depuis la plus grande grappe de Sea Prism
-    /// proche du centre (la « géode ») jusqu'au premier sol libre, sinon le sol libre le plus proche du centre.
-    /// Butin de la page : Chilled Soda Blade ; 10 objets à 50 % chacun (5-15) ; 50-99 Sea Prism ; 10-20 pièces d'or.
+    /// Places the Forgotten Chest (locked) in the center of the Sunken Sea: at world generation, or on the first load of a world
+    /// created before (only once per world).
+    /// [choix] Center = average of the Navystone / Eutrophic Sand blocks; go down from the largest Sea Prism cluster
+    /// near the center (the "geode") to the first free floor, otherwise the free floor closest to the center.
+    /// Page loot: Chilled Soda Blade; 10 items at 50% each (5-15); 50-99 Sea Prism; 10-20 gold coins.
     /// </summary>
     public class ForgottenChestSystem : ModSystem
     {
@@ -261,7 +261,7 @@ namespace CalamityFandom.Content.Tiles.SunkenSea
             Place();
         }
 
-        /// <summary>Pose le coffre ; renvoie sa position (coin haut gauche) ou null.</summary>
+        /// <summary>Places the chest; returns its position (top-left corner) or null.</summary>
         public static Point? Place()
         {
             if (!ModContent.TryFind<ModTile>("CalamityMod", "Navystone", out var navy) || !ModContent.TryFind<ModTile>("CalamityMod", "EutrophicSand", out var sand))
@@ -282,7 +282,7 @@ namespace CalamityFandom.Content.Tiles.SunkenSea
             if (n < 200)
                 return null;
             int cx = (int)(sumX / n), cy = (int)(sumY / n);
-            // Plus grande grappe de Sea Prism à moins de 60 blocs du centre (compte des blocs dans un carré de 7)
+            // Largest Sea Prism cluster within 60 blocks of the center (block count in a 7-tile square)
             int gx = cx, gy = cy, best = 0;
             if (prism != null)
                 for (int x = cx - 60; x <= cx + 60; x += 3)

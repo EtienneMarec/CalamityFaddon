@@ -15,8 +15,8 @@ using Terraria.ObjectData;
 namespace CalamityFandom.Content.Items.Placeables
 {
     /// <summary>
-    /// Wiki: Wulfrum Signal Transmitter.txt — meuble 2×2 ; clic droit avec un Energy Core : un signal de 30 s qui fait
-    /// venir jusqu'à 4 robots Wulfrum toutes les 4 s ; avec une Draedon Power Cell (si pas d'Energy Core) : invoque The
+    /// Wiki: Wulfrum Signal Transmitter.txt — 2×2 furniture; right click with an Energy Core: a 30 s signal that brings
+    /// up to 4 Wulfrum robots every 4 s; with a Draedon Power Cell (if no Energy Core): summons The
     /// Inventors.
     /// </summary>
     public class WulfrumSignalTransmitter : ModItem
@@ -62,7 +62,7 @@ namespace CalamityFandom.Content.Tiles
         {
             Player player = Main.LocalPlayer;
             Vector2 pos = new Vector2(i * 16 + 8, j * 16 + 8);
-            // L'Energy Core passe avant la Draedon Power Cell (page, Notes)
+            // The Energy Core takes priority over the Draedon Power Cell (page, Notes)
             if (player.ConsumeItem(ModContent.ItemType<EnergyCore>()))
             {
                 SoundEngine.PlaySound(SoundID.Item93, pos);
@@ -84,7 +84,7 @@ namespace CalamityFandom.Content.Tiles
         }
     }
 
-    /// <summary>Signal Wulfrum : 30 s, jusqu'à 4 robots toutes les 4 s autour du point d'émission (persiste si le meuble est cassé).</summary>
+    /// <summary>Wulfrum signal: 30 s, up to 4 robots every 4 s around the emission point (persists if the furniture is broken).</summary>
     public class WulfrumSignal : ModSystem
     {
         private static int timeLeft;

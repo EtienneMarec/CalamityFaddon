@@ -7,10 +7,10 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Tiles
 {
     /// <summary>
-    /// Mur d'un matériau du wiki (« Wall » dans son infobox, image « (placed) » sur le wiki) : une instance par matériau de
-    /// WikiData/items.json qui a « wall » (texture dans Assets/WikiWalls/, tools/gen_items.py). [choix] La planche reprend
-    /// le carré de 32 px du milieu de l'image du wiki dans toutes ses cases (pas de variantes de bord) ; le mur posé par le
-    /// joueur rend l'objet quand on le casse.
+    /// Wall of a wiki material ("Wall" in its infobox, "(placed)" image on the wiki): one instance per material of
+    /// WikiData/items.json that has "wall" (texture in Assets/WikiWalls/, tools/gen_items.py). [choix] The sheet reuses
+    /// the 32 px square from the middle of the wiki image in all its frames (no edge variants); a wall placed by the
+    /// player gives the item back when broken.
     /// </summary>
     [Autoload(false)]
     public class WikiWall : ModWall

@@ -18,9 +18,9 @@ using Terraria.ModLoader.IO;
 namespace CalamityFandom.Content.Biomes
 {
     /// <summary>
-    /// Biome fait de taches dans la Jungle, posées une fois quand un boss est vaincu (et au chargement d'un monde où il
-    /// l'est déjà). Les blocs de la Jungle des taches sont remplacés par ceux du biome ; on est dans le biome quand assez de
-    /// ses blocs sont à l'écran.
+    /// Biome made of patches in the Jungle, placed once when a boss is defeated (and when loading a world where it
+    /// already is). Jungle blocks in the patches are replaced by the biome's; you are in the biome when enough of
+    /// its blocks are on screen.
     /// </summary>
     public abstract class JunglePatchSystem : ModSystem
     {
@@ -36,7 +36,7 @@ namespace CalamityFandom.Content.Biomes
         protected abstract (int top, int bottom) Depth { get; }
         protected abstract int PatchCount { get; }
         protected abstract (int min, int max) Radius { get; }
-        /// <summary>Remplace la case (x, y) de la Jungle ; renvoie vrai si elle a changé.</summary>
+        /// <summary>Replaces the Jungle tile (x, y); returns true if it changed.</summary>
         protected abstract bool Convert(int x, int y, Tile t);
         protected virtual void Decorate(Point center, int radius) { }
 
@@ -78,7 +78,7 @@ namespace CalamityFandom.Content.Biomes
                 Main.NewText(Message, MessageColor);
         }
 
-        /// <summary>Pose les taches ; renvoie le nombre de cases changées.</summary>
+        /// <summary>Places the patches; returns the number of tiles changed.</summary>
         public int Generate()
         {
             var rand = Main.rand;
@@ -131,15 +131,15 @@ namespace CalamityFandom.Content.Biomes
     // ------------------------------------------------------------------ Plagued Jungle
 
     /// <summary>
-    /// Wiki: Plagued Jungle.txt — biome du Hardmode en taches dans la Jungle après Golem : Plagued Mud et Plagued Grass ;
-    /// les ennemis de la peste y apparaissent bien plus (Plague Charger, Plagueshell, Melter, Viruling, Pestilent Slime,
-    /// Plaguebringer, et le Plague Emperor) ; en Death Mode, l'eau donne Plague.
-    /// [choix] 8 taches (taille du monde), rayon 28 à 45, de la surface de la Jungle au début des cavernes ; plantes et
-    /// lianes de la Jungle retirées des taches ; 150 blocs à l'écran pour y être ; ennemis de la peste × 4 dans le biome ;
-    /// Plague 2 s par image dans l'eau en Death. Pas de Plagued Firefly (pas de page).
-    /// Blocs (pages des blocs, 14/12) : Stone → Plagued Stone, pierre moussue → Overgrown Plagued Stone (« replaces Moss »),
-    /// Clay → Plagued Clay, Sand → Plagued Sand, Silt → Plagued Silt, minerais → Sporezol (« replaces ore », incassable).
-    /// Pas de Plagued Hive (citée sur la page, sans page à elle) : les ruches restent.
+    /// Wiki: Plagued Jungle.txt — Hardmode biome in patches in the Jungle after Golem: Plagued Mud and Plagued Grass;
+    /// plague enemies spawn much more there (Plague Charger, Plagueshell, Melter, Viruling, Pestilent Slime,
+    /// Plaguebringer, and the Plague Emperor); in Death Mode, water inflicts Plague.
+    /// [choix] 8 patches (world size), radius 28 to 45, from the Jungle surface to the start of the caverns; Jungle plants
+    /// and vines removed from the patches; 150 blocks on screen to be in it; plague enemies × 4 in the biome;
+    /// Plague 2 s per frame in water in Death. No Plagued Firefly (no page).
+    /// Blocks (block pages, 14/12): Stone → Plagued Stone, mossy stone → Overgrown Plagued Stone ("replaces Moss"),
+    /// Clay → Plagued Clay, Sand → Plagued Sand, Silt → Plagued Silt, ores → Sporezol ("replaces ore", unbreakable).
+    /// No Plagued Hive (mentioned on the page, without a page of its own): hives stay.
     /// </summary>
     public class PlaguedJungleSystem : JunglePatchSystem
     {
@@ -153,7 +153,7 @@ namespace CalamityFandom.Content.Biomes
         protected override int[] BiomeTiles => new[] { TileOf("Plagued Mud"), TileOf("Plagued Grass"), TileOf("Plagued Stone"),
             TileOf("Overgrown Plagued Stone"), TileOf("Plagued Clay"), TileOf("Plagued Sand"), TileOf("Plagued Silt") };
 
-        /// <summary>Pierres moussues de Terraria (« replaces Moss »).</summary>
+        /// <summary>Terraria's mossy stones ("replaces Moss").</summary>
         private static readonly HashSet<ushort> Moss = new()
         {
             TileID.GreenMoss, TileID.BrownMoss, TileID.RedMoss, TileID.BlueMoss, TileID.PurpleMoss, TileID.LavaMoss,
@@ -203,13 +203,13 @@ namespace CalamityFandom.Content.Biomes
     // ------------------------------------------------------------------ Tarragon Remains
 
     /// <summary>
-    /// Wiki: Tarragon Remains.txt — petit biome dans la Jungle souterraine après Providence : Tarraground et Tarragon Ore
-    /// (Uelibloom Ore) ; Bloom Slime y apparaît ; à la pêche, Rear Gar.
-    /// [choix] 4 taches (taille du monde), rayon 18 à 30, dans les cavernes de la Jungle ; la boue, l'herbe et la pierre
-    /// deviennent du Tarraground, avec des veines de Tarragon Ore ; 100 blocs à l'écran pour y être ; Bloom Slime × 4 ;
-    /// pêche : une prise sur quatre est un Rear Gar. Pas encore : Tarragon Trapper, Tarragon Eater, Tarragon Hopper,
-    /// Fossilized Acorn, Tarragrass (sans page), Tarragon Carp.
-    /// Caisses pêchées remplacées par des Bramble Crates (14/12). TODO : biome silencieux (musique).
+    /// Wiki: Tarragon Remains.txt — small biome in the underground Jungle after Providence: Tarraground and Tarragon Ore
+    /// (Uelibloom Ore); Bloom Slime spawns there; when fishing, Rear Gar.
+    /// [choix] 4 patches (world size), radius 18 to 30, in the Jungle caverns; mud, grass and stone
+    /// become Tarraground, with Tarragon Ore veins; 100 blocks on screen to be in it; Bloom Slime × 4;
+    /// fishing: one catch in four is a Rear Gar. Not yet: Tarragon Trapper, Tarragon Eater, Tarragon Hopper,
+    /// Fossilized Acorn, Tarragrass (no page), Tarragon Carp.
+    /// Fished crates replaced by Bramble Crates (14/12). TODO: silent biome (music).
     /// </summary>
     public class TarragonRemainsSystem : JunglePatchSystem
     {
@@ -263,7 +263,7 @@ namespace CalamityFandom.Content.Biomes
             && TarragonRemainsSystem.Instance.Tiles >= TarragonRemainsSystem.Instance.Threshold;
     }
 
-    /// <summary>Apparitions renforcées dans les deux biomes.</summary>
+    /// <summary>Boosted spawns in both biomes.</summary>
     public class JunglePatchSpawns : GlobalNPC
     {
         private static readonly string[] Plague = { "Plague Charger", "Plagueshell", "Melter", "Viruling", "Pestilent Slime", "Plaguebringer", "Plague Emperor" };
@@ -292,15 +292,15 @@ namespace CalamityFandom.Content.Biomes
 
     public class JunglePatchPlayer : ModPlayer
     {
-        /// <summary>Plagued Jungle en Death Mode : l'eau donne Plague.</summary>
+        /// <summary>Plagued Jungle in Death Mode: water inflicts Plague.</summary>
         public override void PostUpdateEquips()
         {
             if (CalamityWorld.death && Player.wet && !Player.lavaWet && !Player.honeyWet && Player.InModBiome<PlaguedJungleBiome>())
                 Player.AddBuff(ModContent.BuffType<CalamityMod.Buffs.DamageOverTime.Plague>(), 120);
         }
 
-        /// <summary>Tarragon Remains : une prise sur quatre est un Rear Gar ; « Any crates caught in the Tarragon Remains will
-        /// be instantly replaced by Bramble Crates » (page, 14/12).</summary>
+        /// <summary>Tarragon Remains: one catch in four is a Rear Gar; "Any crates caught in the Tarragon Remains will
+        /// be instantly replaced by Bramble Crates" (page, 14/12).</summary>
         public override void CatchFish(FishingAttempt attempt, ref int itemDrop, ref int npcSpawn, ref AdvancedPopupRequest sonar, ref Vector2 sonarPosition)
         {
             if (npcSpawn > 0 || attempt.inLava || attempt.inHoney || !Player.InModBiome<TarragonRemainsBiome>())
@@ -321,7 +321,7 @@ namespace CalamityFandom.Content.Biomes
 
 namespace CalamityFandom.Content.Biomes
 {
-    /// <summary>[technique] Test : /wikipatch plagued|tarragon pose les taches tout de suite (monde solo ou serveur).</summary>
+    /// <summary>[technique] Test: /wikipatch plagued|tarragon places the patches right away (single-player world or server).</summary>
     public class JunglePatchCommand : Terraria.ModLoader.ModCommand
     {
         public override Terraria.ModLoader.CommandType Type => Terraria.ModLoader.CommandType.World;

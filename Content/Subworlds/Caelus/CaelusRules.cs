@@ -17,13 +17,13 @@ using Terraria.Utilities;
 namespace CalamityFandom.Content.Subworlds.Caelus
 {
     /// <summary>
-    /// Faune de Caelus (page Caelus, « monsters ») : rien d'autre n'y apparaît. Chaque nom du wiki est résolu en jeu
-    /// (<see cref="WikiNames.FindNPCs"/>) ; ceux qui n'existent pas encore (Wulfrum Scouter, Rust Slime, Exo Scouter,
-    /// Cosmilite Slime, Primordial Rainbow Slime) sont ignorés. Altitudes du tableau des Notes (0 en bas, 1 en haut) :
-    /// Harpy, Wyvern, Sunskater et Cloud Elemental sous 7,5 %, Aero Slime sous 10 %, Wulfrum Pylon et Side Mollusk sous
-    /// 45 %, Cosmic Elemental, Astral Probe, Astral Slime, Asura, Shockstorm Shuttle et Exo Obelisk sous 90 %, Elemental
-    /// Spawns au-dessus de 80 %, La Ruga en haut (au-dessus de 90 %, après la Mechanical Horde et une La Ruga vaincue).
-    /// [choix] Poids relatifs.
+    /// Caelus wildlife (Caelus page, "monsters"): nothing else spawns there. Each wiki name is resolved in game
+    /// (<see cref="WikiNames.FindNPCs"/>); those that don't exist yet (Wulfrum Scouter, Rust Slime, Exo Scouter,
+    /// Cosmilite Slime, Primordial Rainbow Slime) are ignored. Altitudes from the Notes table (0 at the bottom, 1 at the top):
+    /// Harpy, Wyvern, Sunskater and Cloud Elemental below 7.5%, Aero Slime below 10%, Wulfrum Pylon and Side Mollusk below
+    /// 45%, Cosmic Elemental, Astral Probe, Astral Slime, Asura, Shockstorm Shuttle and Exo Obelisk below 90%, Elemental
+    /// Spawns above 80%, La Ruga at the top (above 90%, after the Mechanical Horde and a defeated La Ruga).
+    /// [choix] Relative weights.
     /// </summary>
     public class CaelusGlobalNPC : GlobalNPC
     {
@@ -47,7 +47,7 @@ namespace CalamityFandom.Content.Subworlds.Caelus
             ("Primordial Wither Spawn", null, 0.15f, () => NPC.downedMoonlord, 0.8f, 1f),
             ("Side Mollusk", null, 0.4f, () => NPC.downedMoonlord, 0f, 0.45f),
             ("Exo Obelisk", null, 0.4f, () => DownedBossSystem.downedExoMechs, 0f, 0.9f),
-            // « After defeating the Mechanical Horde and La Ruga from The Exosphere » : en haut du monde (14/12, [choix] rare)
+            // "After defeating the Mechanical Horde and La Ruga from The Exosphere": at the top of the world (14/12, [choix] rare)
             ("La Ruga", null, 0.03f, () => Common.Events.MechanicalHorde.Done && NPCs.LaRuga.LaRugaSystem.Defeats > 0, 0.9f, 1f),
         };
 
@@ -77,12 +77,12 @@ namespace CalamityFandom.Content.Subworlds.Caelus
                 if (type > 0)
                     pool[type] = weight;
             }
-            // Wyvern : la tête seulement (les segments portent le même nom)
+            // Wyvern: the head only (the segments have the same name)
             if (Main.hardMode && altitude <= 0.075f)
                 pool[NPCID.WyvernHead] = 0.15f;
         }
 
-        /// <summary>Effets sans effet dans Caelus : les ennemis aussi.</summary>
+        /// <summary>Effects with no effect in Caelus: enemies too.</summary>
         public override void PostAI(NPC npc)
         {
             if (Caelus.Active)
@@ -97,8 +97,8 @@ namespace CalamityFandom.Content.Subworlds.Caelus
         private int air = -1, roomCheck;
         private bool inRoom;
 
-        /// <summary>« Enemies and the player will receive no effects from » : Distorted, Effigy of Decay, Frozen Lungs,
-        /// Gills, Gravity Normalizer (Gills : l'effet est retiré, les autres ne s'appliquent pas).</summary>
+        /// <summary>"Enemies and the player will receive no effects from": Distorted, Effigy of Decay, Frozen Lungs,
+        /// Gills, Gravity Normalizer (Gills: the effect is removed, the others are not applied).</summary>
         public static int[] NullBuffs => nullBuffs ??= new[] { BuffID.VortexDebuff, Buff("EffigyOfDecayBuff"), Buff("FrozenLungs"), Buff("GravityNormalizerBuff") }
             .Where(b => b > 0).ToArray();
 
@@ -121,18 +121,18 @@ namespace CalamityFandom.Content.Subworlds.Caelus
         {
             if (!Caelus.Active)
                 return;
-            // « Touching the bottom border of the subworld ... will bring you back to the main world »
+            // "Touching the bottom border of the subworld ... will bring you back to the main world"
             if (Player.whoAmI == Main.myPlayer && Player.position.Y > (Main.maxTilesY - 60) * 16f)
             {
                 Player.velocity = Vector2.Zero;
                 SubworldSystem.Exit();
                 return;
             }
-            // « The player is granted unlimited flight »
+            // "The player is granted unlimited flight"
             Player.wingTime = Player.wingTimeMax;
             Player.rocketTime = Player.rocketTimeMax;
             Breath();
-            // Security Chest encore verrouillé : il se referme
+            // Security Chest still locked: it closes again
             if (Player.whoAmI == Main.myPlayer && Player.chest >= 0)
             {
                 int tier = CaelusSecurity.LockedTier(Player.chest);
@@ -146,11 +146,11 @@ namespace CalamityFandom.Content.Subworlds.Caelus
         }
 
         /// <summary>
-        /// Souffle : au-dessus de 7,5 % d'altitude, Caelus le fait perdre « as if you were in Water », malgré les Gills ;
-        /// dans une pièce fermée et entièrement murée on le reprend. [choix] Une bulle toutes les 7 images, plus les
-        /// bonus du tableau que le mod sait lire (Diving Helmet / Diving Gear / Jellyfish Diving Gear +10, Arctic et Abyssal
-        /// Diving Gear +20) ; à zéro, -2 PV par perte comme la noyade. Pièce : même test que le logement des PNJ (60 à 750
-        /// cases), refait toutes les 30 images.
+        /// Breath: above 7.5% altitude, Caelus drains it "as if you were in Water", despite Gills;
+        /// in a closed, fully walled room it comes back. [choix] One bubble every 7 frames, plus the
+        /// bonuses from the table that the mod can read (Diving Helmet / Diving Gear / Jellyfish Diving Gear +10, Arctic and Abyssal
+        /// Diving Gear +20); at zero, -2 HP per loss like drowning. Room: same test as NPC housing (60 to 750
+        /// tiles), redone every 30 frames.
         /// </summary>
         private void Breath()
         {
@@ -195,8 +195,8 @@ namespace CalamityFandom.Content.Subworlds.Caelus
             Player.breath = air;
         }
 
-        /// <summary>Pêche (page Caelus, « From Fishing ») : [choix] une prise sur trois est une Enchanted Starfish, et
-        /// après le Moon Lord une sur six un Side Gar, dans l'eau seulement.</summary>
+        /// <summary>Fishing (Caelus page, "From Fishing"): [choix] one catch in three is an Enchanted Starfish, and
+        /// after the Moon Lord one in six is a Side Gar, in water only.</summary>
         public override void CatchFish(FishingAttempt attempt, ref int itemDrop, ref int npcSpawn, ref AdvancedPopupRequest sonar, ref Vector2 sonarPosition)
         {
             if (!Caelus.Active || attempt.inLava || attempt.inHoney || npcSpawn > 0)
@@ -220,10 +220,10 @@ namespace CalamityFandom.Content.Subworlds.Caelus
     }
 
     /// <summary>
-    /// Q.C.S.T.T. : outil qui ouvre les dimensions de l'addon (Caelus pour l'instant) ; utilisé dans Caelus, il ramène au
-    /// monde principal. Recette du wiki (Iron Anvil : Bygone Chassis, Meteorite Bar, Mana Crystal, Mana Screen Unit et
-    /// les cinq pièces Q.C.S.T.T.). « Cannot be sold » : sans valeur.
-    /// TODO : posable avec ses plans (Blueprints), interface d'améliorations, rangement des Lore items et Schematics.
+    /// Q.C.S.T.T.: tool that opens the addon's dimensions (Caelus for now); used in Caelus, it brings you back to the
+    /// main world. Wiki recipe (Iron Anvil: Bygone Chassis, Meteorite Bar, Mana Crystal, Mana Screen Unit and
+    /// the five Q.C.S.T.T. parts). "Cannot be sold": no value.
+    /// TODO: placeable with its Blueprints, upgrade interface, storage of Lore items and Schematics.
     /// Wiki: Q.C.S.T.T..txt
     /// </summary>
     public class QCSTT : ModItem
@@ -260,9 +260,9 @@ namespace CalamityFandom.Content.Subworlds.Caelus
     }
 
     /// <summary>
-    /// Bygone Chassis, Mana Screen Unit et les cinq pièces du Q.C.S.T.T. : ingrédients de sa recette, sans source sur le
-    /// wiki. [choix] Lâchés par les ennemis Wulfrum de Calamity (Drone, Gyrator, Hovercraft, Rover, Amplifier) : une
-    /// chance sur trois par ennemi d'une des sept pièces au hasard. Provisoires (docs/SPRITES.md) sauf le Bygone Chassis.
+    /// Bygone Chassis, Mana Screen Unit and the five Q.C.S.T.T. parts: ingredients of its recipe, with no source on the
+    /// wiki. [choix] Dropped by Calamity's Wulfrum enemies (Drone, Gyrator, Hovercraft, Rover, Amplifier): one
+    /// chance in three per enemy for one of the seven parts at random. Placeholders (docs/SPRITES.md) except the Bygone Chassis.
     /// Wiki: Bygone Chassis.txt
     /// </summary>
     [Autoload(false)]
@@ -309,15 +309,15 @@ namespace CalamityFandom.Content.Subworlds.Caelus
             var parts = QCSTTPart.Parts.Select(p => Mod.TryFind<ModItem>(QCSTTPart.Ident(p), out var item) ? item.Type : -1).Where(t => t > 0).ToArray();
             if (parts.Length == 0)
                 return;
-            // Butin d'après une autre page que celle de l'ennemi : jamais retiré par le Full Fandom (WikiLoot.Keep)
+            // Loot from a page other than the enemy's: never removed by Full Fandom (WikiLoot.Keep)
             var rule = ItemDropRule.OneFromOptions(3, parts);
             WikiLoot.Keep.Add(rule);
             npcLoot.Add(rule);
         }
     }
 
-    /// <summary>[technique] Test : /wikicaelus [structures N] : entre dans Caelus ou en sort ; dans Caelus, « structures N »
-    /// en pose N de plus.</summary>
+    /// <summary>[technique] Test: /wikicaelus [structures N]: enters or leaves Caelus; in Caelus, "structures N"
+    /// places N more.</summary>
     public class CaelusCommand : ModCommand
     {
         public override CommandType Type => CommandType.Chat;

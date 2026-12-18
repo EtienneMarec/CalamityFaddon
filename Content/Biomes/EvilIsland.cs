@@ -11,13 +11,13 @@ using Terraria.WorldBuilding;
 namespace CalamityFandom.Content.Biomes
 {
     /// <summary>
-    /// Wiki: Evil Island.txt — île du ciel faite de l'évil non choisi : Corruption choisie → île de la Crimson dans la moitié
-    /// droite (Crimsandstone, Hardened Crimsand, Crimtane Ore, nuages ; maison de Crimtane Brick, murs de verre, table, chaise
-    /// et porte de Shadewood, Crimson Chest verrouillé avec les Vampire Knives) ; Crimson choisie → île de la Corruption dans
-    /// la moitié gauche (Ebonsandstone, Hardened Ebonsand, Demonite Ore, Ebonstone Brick, Ebonwood, Corruption Chest et
-    /// Scourge of the Corruptor). Pas d'île si l'évil était aléatoire.
-    /// [choix] À la création du monde seulement (les mondes existants n'en ont pas : on ne sait plus si l'évil était
-    /// aléatoire) ; dans les deux modes ; île de 56 cases sur 18, avec 6 veines de minerai ; maison de 13 × 8.
+    /// Wiki: Evil Island.txt — sky island made of the evil that was not chosen: Corruption chosen → Crimson island in the right
+    /// half (Crimsandstone, Hardened Crimsand, Crimtane Ore, clouds; Crimtane Brick house, glass walls, Shadewood table, chair
+    /// and door, locked Crimson Chest with the Vampire Knives); Crimson chosen → Corruption island in
+    /// the left half (Ebonsandstone, Hardened Ebonsand, Demonite Ore, Ebonstone Brick, Ebonwood, Corruption Chest and
+    /// Scourge of the Corruptor). No island if the evil was random.
+    /// [choix] At world creation only (existing worlds have none: there is no way to tell whether the evil was
+    /// random); in both modes; 56 × 18 tile island, with 6 ore veins; 13 × 8 house.
     /// </summary>
     public class EvilIslandSystem : ModSystem
     {
@@ -46,7 +46,7 @@ namespace CalamityFandom.Content.Biomes
         private static int TileOf(int item) => ContentSamples.ItemsByType[item].createTile;
         private static int StyleOf(int item) => ContentSamples.ItemsByType[item].placeStyle;
 
-        /// <summary>Pose l'île ; renvoie l'index du coffre (-1 si aucune place).</summary>
+        /// <summary>Places the island; returns the chest index (-1 if there is no room).</summary>
         public static int Generate(bool crimson, Terraria.Utilities.UnifiedRandom rand)
         {
             const int W = 56, Depth = 18, HouseW = 13, HouseH = 8;
@@ -83,7 +83,7 @@ namespace CalamityFandom.Content.Biomes
         private static int Build(Kit s, int x0, int y0, int w, int depth, int houseW, int houseH, Terraria.Utilities.UnifiedRandom rand)
         {
             int sand = s.Sandstone, hard = s.Hardened, ore = TileOf(s.Ore), brick = TileOf(s.Brick);
-            // Île : dessus plat, dessous en demi-ellipse ; bord de nuages
+            // Island: flat top, half-ellipse underside; cloud rim
             float half = w / 2f;
             for (int dx = 0; dx < w; dx++)
             {
@@ -108,7 +108,7 @@ namespace CalamityFandom.Content.Biomes
                         if (dx * dx + dy * dy <= 4 + rand.Next(2) && Main.tile[cx + dx, cy + dy].HasTile && Main.tile[cx + dx, cy + dy].TileType != TileID.Cloud)
                             Main.tile[cx + dx, cy + dy].TileType = (ushort)ore;
             }
-            // Maison : cadre de briques, mur de verre derrière, porte à gauche
+            // House: brick frame, glass wall behind, door on the left
             int hx = x0 + (w - houseW) / 2, floor = y0 - 1, roof = floor - houseH + 1;
             for (int dx = 0; dx < houseW; dx++)
                 for (int y = roof; y <= floor; y++)
@@ -120,7 +120,7 @@ namespace CalamityFandom.Content.Biomes
                     if (!edge || y == roof || y == floor)
                         t.WallType = (ushort)(edge ? ContentSamples.ItemsByType[s.BrickWall].createWall : WallID.Glass);
                 }
-            // Porte (3 cases) dans le mur gauche
+            // Door (3 tiles) in the left wall
             for (int y = floor - 3; y <= floor - 1; y++)
                 Main.tile[hx, y].ClearTile();
             WorldGen.PlaceTile(hx, floor - 1, TileOf(s.Door), true, true, -1, StyleOf(s.Door));
@@ -136,7 +136,7 @@ namespace CalamityFandom.Content.Biomes
         }
     }
 
-    /// <summary>[technique] Test : /wikiisland pose l'île de l'autre évil dans le monde actuel.</summary>
+    /// <summary>[technique] Test: /wikiisland places the other evil's island in the current world.</summary>
     public class EvilIslandCommand : ModCommand
     {
         public override CommandType Type => CommandType.World;

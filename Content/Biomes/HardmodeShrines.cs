@@ -11,15 +11,15 @@ using Terraria.ModLoader.IO;
 namespace CalamityFandom.Content.Biomes
 {
     /// <summary>
-    /// Sanctuaires du Hallow et de l'Astral (page Shrine) : « the Hallow and Astral shrines ... generate as the player enters
-    /// Hardmode », dans les cavernes ; Hallow : Crystal Block et Crystal Chest, avec la Hallow Effigy ; Astral : Celestial
-    /// Remains et Monolith Chest, avec l'Astral Effigy.
-    /// [choix] Petite salle de 15 × 9 cases (Calamity les fait d'après des plans dessinés, qu'il n'a pas pour ces deux-là) :
-    /// coquille du matériau, mur de fond, coffre au milieu du sol. Posés 10 s après le passage en Hardmode (le Hallow et le mal
-    /// se répandent d'abord ; aussi sur un monde déjà en Hardmode), dans les cavernes, de préférence dans le Hallow souterrain
-    /// et dans l'Astral Infection s'il y en a, loin du donjon, du temple et du Sunken Sea. Contenu, à la manière des autres
-    /// sanctuaires de Calamity : l'effigie, une clé ou un matériau du biome, des torches, de l'or, des potions.
-    /// (Shrine.txt : la page entière n'est pas cochée)
+    /// Hallow and Astral shrines (Shrine page): "the Hallow and Astral shrines ... generate as the player enters
+    /// Hardmode", in the caverns; Hallow: Crystal Block and Crystal Chest, with the Hallow Effigy; Astral: Celestial
+    /// Remains and Monolith Chest, with the Astral Effigy.
+    /// [choix] Small 15 × 9 tile room (Calamity builds them from drawn layouts, which it doesn't have for these two):
+    /// shell of the material, back wall, chest in the middle of the floor. Placed 10 s after entering Hardmode (the Hallow
+    /// and the evil spread first; also on a world already in Hardmode), in the caverns, preferably in the underground Hallow
+    /// and in the Astral Infection if there is one, away from the dungeon, the temple and the Sunken Sea. Contents, in the
+    /// style of Calamity's other shrines: the effigy, a key or a biome material, torches, gold, potions.
+    /// (Shrine.txt: the whole page is not checked off)
     /// </summary>
     public class HardmodeShrines : ModSystem
     {
@@ -68,7 +68,7 @@ namespace CalamityFandom.Content.Biomes
             return (sample.createTile, sample.placeStyle);
         }
 
-        /// <summary>Pose le sanctuaire du Hallow (hallow) ou de l'Astral ; <paramref name="where"/> : coin haut gauche.</summary>
+        /// <summary>Places the Hallow (hallow) or Astral shrine; <paramref name="where"/>: top-left corner.</summary>
         public static bool Place(bool hallow, out Point where)
         {
             where = Point.Zero;
@@ -83,7 +83,7 @@ namespace CalamityFandom.Content.Biomes
             else
             {
                 if (!ModContent.TryFind("CalamityMod", "CelestialRemains", out ModTile remains) || !ModContent.TryFind("CalamityMod", "MonolithChest", out ModItem monolith))
-                    return true; // rien à faire sans Calamity
+                    return true; // nothing to do without Calamity
                 shell = remains.Type;
                 wall = ModContent.TryFind("CalamityMod", "CelestialRemainsWall", out ModItem remainsWall) ? ContentSamples.ItemsByType[remainsWall.Type].createWall : WallID.Stone;
                 chestItem = monolith.Type;
@@ -114,7 +114,7 @@ namespace CalamityFandom.Content.Biomes
             return true;
         }
 
-        /// <summary>-1 : interdit (donjon, temple, Sunken Sea, liquide, coffre) ; sinon, cases du bon biome autour.</summary>
+        /// <summary>-1: forbidden (dungeon, temple, Sunken Sea, liquid, chest); otherwise, tiles of the right biome around.</summary>
         private static int Score(int x, int y, bool hallow)
         {
             int astralStone = ModContent.TryFind("CalamityMod", "AstralStone", out ModTile st) ? st.Type : -1;
@@ -138,7 +138,7 @@ namespace CalamityFandom.Content.Biomes
                         : t.TileType == astralStone)
                         good++;
                 }
-            // Enfoui dans la roche (pas en l'air dans une grande caverne)
+            // Buried in rock (not in mid-air in a large cavern)
             return solid * 10 < (RoomW + 4) * (RoomH + 4) * 4 ? -1 : good;
         }
 
@@ -158,7 +158,7 @@ namespace CalamityFandom.Content.Biomes
                     else
                         t.WallType = (ushort)wall;
                 }
-            // Coffre (2 × 2) au milieu du sol
+            // Chest (2 × 2) in the middle of the floor
             var (chestTile, style) = ChestOf(chestItem);
             int cx = x0 + RoomW / 2 - 1, cy = y0 + RoomH - 2;
             int id = WorldGen.PlaceChest(cx, cy, (ushort)chestTile, false, style);

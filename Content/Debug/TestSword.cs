@@ -9,8 +9,8 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Debug
 {
     /// <summary>
-    /// Épées de test (objets de debug, sans recette) : une par élément, plus une qui inflige Moon Burnt. Faibles dégâts
-    /// pour voir les effets durer sur FandomTestDummy. Les éléments suivent les règles du mode (chance en Calamity++).
+    /// Test swords (debug items, no recipe): one per element, plus one that inflicts Moon Burnt. Low damage
+    /// to watch effects last on FandomTestDummy. Elements follow the mode's rules (chance in Calamity++).
     /// </summary>
     [Autoload(false)]
     public class TestSword : ModItem
@@ -46,7 +46,7 @@ namespace CalamityFandom.Content.Debug
 
         public override void SetStaticDefaults()
         {
-            // Un seul élément par épée, sans passer par les données du wiki
+            // A single element per sword, without going through the wiki data
             if (element is { } e)
                 ElementData.ItemElements[Type] = new[] { e };
         }

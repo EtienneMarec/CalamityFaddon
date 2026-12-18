@@ -12,9 +12,9 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Shortstrike
 {
     /// <summary>
-    /// Wiki: Shortstrike.txt — « clone magique » d'un Shortflurry, pour les armes sans projectile d'attaque réutilisable
-    /// (épées courtes vanilla, Umbrella...) : l'objet (ai[0] = son type) part du joueur vers le curseur et revient, avec
-    /// les dégâts boostés et les effets de son Shortflurry. Les autres ont un clone réel (ShortflurryRealClone).
+    /// Wiki: Shortstrike.txt — "magic clone" of a Shortflurry, for weapons without a reusable attack projectile
+    /// (vanilla shortswords, Umbrella...): the item (ai[0] = its type) goes from the player toward the cursor and comes back, with
+    /// the boosted damage and the effects of its Shortflurry. The others have a real clone (ShortflurryRealClone).
     /// </summary>
     public class ShortflurryClone : ModProjectile
     {
@@ -35,7 +35,7 @@ namespace CalamityFandom.Content.Shortstrike
             Projectile.ignoreWater = true;
             Projectile.timeLeft = Lifetime;
             Projectile.usesLocalNPCImmunity = true;
-            Projectile.localNPCHitCooldown = -1; // un coup par clone et par ennemi
+            Projectile.localNPCHitCooldown = -1; // one hit per clone and per enemy
             Projectile.DamageType = DamageClass.Melee;
         }
 
@@ -51,7 +51,7 @@ namespace CalamityFandom.Content.Shortstrike
                 Projectile.velocity = Vector2.Zero;
                 ShortflurryEffects.FireOnStab(Projectile, Attack, Projectile.localAI[1].ToRotationVector2());
             }
-            // Aller-retour de l'estoc
+            // Thrust out and back
             float progress = 1f - Projectile.timeLeft / (float)Lifetime;
             float distance = Reach * (float)Math.Sin(progress * MathHelper.Pi);
             Vector2 direction = Projectile.localAI[1].ToRotationVector2();
@@ -69,7 +69,7 @@ namespace CalamityFandom.Content.Shortstrike
         {
             if (Weapon == null)
                 return false;
-            // Comme l'attaque normale d'une épée courte vanilla : l'objet lui-même, éclairé par le décor
+            // Like a vanilla shortsword's normal attack: the item itself, lit by the surroundings
             Main.instance.LoadItem(Weapon.type);
             Texture2D texture = TextureAssets.Item[Weapon.type].Value;
             Rectangle frame = Main.itemAnimations[Weapon.type]?.GetFrame(texture) ?? texture.Frame();
@@ -80,10 +80,10 @@ namespace CalamityFandom.Content.Shortstrike
     }
 
     /// <summary>
-    /// Grappin d'un Shortflurry (Calamity++, Galileo Gladius : son lancer et sa traction, gratuits, sans Stratus Starburst ;
-    /// retours de test du 28/10). Un clone de l'arme (ai[0] = son type) file vers le curseur et se plante dans le premier
-    /// ennemi touché (éclat d'étoiles, ai[1] = type, ai[2] = nombre) ; il tire alors le joueur jusqu'à lui, frappe une
-    /// dernière fois à dégâts x5 avec un second éclat, et le joueur rebondit en arrière. Sans ennemi, il revient seul.
+    /// Grapple of a Shortflurry (Calamity++, Galileo Gladius: its throw and its pull, free, without Stratus Starburst;
+    /// test feedback of 28/10). A clone of the weapon (ai[0] = its type) flies toward the cursor and sticks into the first
+    /// enemy hit (star burst, ai[1] = type, ai[2] = count); it then pulls the player to it, strikes a
+    /// last time at x5 damage with a second burst, and the player bounces back. With no enemy, it comes back by itself.
     /// </summary>
     public class ShortflurryThrown : ModProjectile
     {
@@ -118,7 +118,7 @@ namespace CalamityFandom.Content.Shortstrike
             Projectile.DamageType = DamageClass.Melee;
         }
 
-        // Une fois planté, il ne frappe plus qu'au coup final
+        // Once stuck, it only strikes on the final hit
         public override bool? CanDamage() => phase == Phase.Flying ? null : false;
 
         public override void AI()
@@ -154,7 +154,7 @@ namespace CalamityFandom.Content.Shortstrike
             Projectile.velocity = Vector2.Zero;
             if (Projectile.owner != Main.myPlayer)
                 return;
-            // Le joueur est tiré vers l'arme plantée, invulnérable le temps du trajet
+            // The player is pulled toward the stuck weapon, invulnerable during the trip
             Owner.mount.Dismount(Owner);
             Owner.RemoveAllGrapplingHooks();
             Owner.SetImmuneTimeForAllTypes(6);
@@ -167,7 +167,7 @@ namespace CalamityFandom.Content.Shortstrike
 
         private void FinalStrike(NPC target)
         {
-            // Coup final : dégâts x5 sur l'ennemi planté, éclat d'étoiles, rebond du joueur en arrière
+            // Final hit: x5 damage on the stuck enemy, star burst, player bounces back
             SoundEngine.PlaySound(SoundID.DD2_MonkStaffGroundImpact, Owner.Center);
             SoundEngine.PlaySound(SoundID.DD2_SonicBoomBladeSlash, Owner.Center);
             Burst();
@@ -177,7 +177,7 @@ namespace CalamityFandom.Content.Shortstrike
             Projectile.Kill();
         }
 
-        /// <summary>Éclat d'étoiles comme celui du lancer de Calamity : vers l'arrière, dispersées, puis à tête chercheuse.</summary>
+        /// <summary>Star burst like the one from Calamity's throw: backward, scattered, then homing.</summary>
         private void Burst()
         {
             int starType = (int)Projectile.ai[1];
@@ -200,7 +200,7 @@ namespace CalamityFandom.Content.Shortstrike
         {
             if (phase != Phase.Flying)
                 return;
-            // Planté dans l'ennemi : premier éclat, puis la traction
+            // Stuck in the enemy: first burst, then the pull
             SoundEngine.PlaySound(SoundID.DD2_MonkStaffGroundImpact, Projectile.Center);
             Burst();
             phase = Phase.Pulling;
@@ -230,7 +230,7 @@ namespace CalamityFandom.Content.Shortstrike
             Main.instance.LoadItem(Weapon.type);
             Texture2D texture = TextureAssets.Item[Weapon.type].Value;
             Rectangle frame = Main.itemAnimations[Weapon.type]?.GetFrame(texture) ?? texture.Frame();
-            // Fil lumineux entre le joueur et l'arme plantée pendant la traction
+            // Glowing thread between the player and the stuck weapon during the pull
             if (phase == Phase.Pulling)
             {
                 Vector2 start = Owner.MountedCenter, end = Projectile.Center;
@@ -245,9 +245,9 @@ namespace CalamityFandom.Content.Shortstrike
     }
 
     /// <summary>
-    /// Nuage immobile d'un Shortflurry (Submarine Shocker : « stationary clouds » qui infligent Sulphuric Poisoning) :
-    /// ai[0] = debuff, ai[1] = durée en ticks ; touche toutes les demi-secondes ([choix]). Dessiné avec les nuages de la
-    /// Toxic Flask vanilla (retour de test du 28/10 : les étincelles ne faisaient pas nuage).
+    /// Stationary cloud of a Shortflurry (Submarine Shocker: "stationary clouds" that inflict Sulphuric Poisoning):
+    /// ai[0] = debuff, ai[1] = duration in ticks; hits every half second ([choix]). Drawn with the clouds of the
+    /// vanilla Toxic Flask (test feedback of 28/10: the sparks didn't look like a cloud).
     /// </summary>
     public class ShortflurryCloud : ModProjectile
     {
@@ -293,7 +293,7 @@ namespace CalamityFandom.Content.Shortstrike
 
         public override bool PreDraw(ref Color lightColor)
         {
-            // Apparition et disparition en fondu ; quelques volutes qui tournent lentement autour du centre
+            // Fade in and out; a few wisps slowly turning around the center
             float age = Projectile.localAI[1] - Projectile.timeLeft;
             float opacity = MathHelper.Clamp(age / FadeTicks, 0f, 1f) * MathHelper.Clamp(Projectile.timeLeft / (float)FadeTicks, 0f, 1f);
             var random = new Terraria.Utilities.UnifiedRandom(Projectile.identity);
@@ -315,9 +315,9 @@ namespace CalamityFandom.Content.Shortstrike
     }
 
     /// <summary>
-    /// Épine d'un Shortflurry (Spore Knife : « Vilethorn-like thorns sprout out in random directions from hit enemies,
-    /// spanning 4 tiles each ») : part du centre de l'ennemi dans la direction ai[1] et pousse sur ai[0] blocs (images
-    /// ThornBase/ThornTip de Calamity), 2 s, Poisoned ; 1 à 3 par coup (retour de test du 28/10).
+    /// Thorn of a Shortflurry (Spore Knife: "Vilethorn-like thorns sprout out in random directions from hit enemies,
+    /// spanning 4 tiles each"): starts from the enemy's center in direction ai[1] and grows over ai[0] blocks (Calamity's
+    /// ThornBase/ThornTip images), 2 s, Poisoned; 1 to 3 per hit (test feedback of 28/10).
     /// </summary>
     public class ShortflurryVine : ModProjectile
     {
@@ -355,7 +355,7 @@ namespace CalamityFandom.Content.Shortstrike
             Projectile.localAI[0]++;
         }
 
-        // L'épine touche sur toute sa longueur déjà sortie
+        // The thorn hits along its whole length already out
         public override bool? Colliding(Rectangle projHitbox, Rectangle targetHitbox)
         {
             float collisionPoint = 0f;
@@ -373,7 +373,7 @@ namespace CalamityFandom.Content.Shortstrike
                 return false;
             Texture2D stem = TextureAssets.Projectile[Type].Value;
             Texture2D tip = ModContent.Request<Texture2D>("CalamityMod/Projectiles/Melee/ThornTip").Value;
-            // Segments posés bout à bout depuis l'ennemi, la pointe au bout ; l'image monte (-Y) : rotation = direction + 90°
+            // Segments laid end to end from the enemy, the tip at the end; the image goes up (-Y): rotation = direction + 90°
             float rotation = Projectile.ai[1] + MathHelper.PiOver2;
             float done = 0f;
             bool flip = false;
@@ -393,7 +393,7 @@ namespace CalamityFandom.Content.Shortstrike
         }
     }
 
-    /// <summary>Affiche la durée d'un Shortflurry en cours (ses effets sont appliqués par ShortstrikePlayer).</summary>
+    /// <summary>Shows the duration of a running Shortflurry (its effects are applied by ShortstrikePlayer).</summary>
     public class ShortflurryBuff : ModBuff
     {
         public override string Texture => $"Terraria/Images/Buff_{BuffID.Sharpened}";

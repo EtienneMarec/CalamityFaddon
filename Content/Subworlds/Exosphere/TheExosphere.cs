@@ -15,19 +15,19 @@ using Terraria.WorldBuilding;
 namespace CalamityFandom.Content.Subworlds.Exosphere
 {
     /// <summary>
-    /// The Exosphere : dimension du combat des Exo Mechs. On y entre en jetant une Auric Bar dans un portail de Rusted
-    /// Pipes de 4 × 5 cases avec une Flint dans l'inventaire. Vide, sauf des rangées d'Exo Platforms, sous un orage
-    /// éternel ; peu après l'entrée, le Draedon de Calamity apparaît, parle et fait choisir l'Exo Mech. Jamais sauvegardée.
-    /// Liquides : Electrified même immunisé. Tous les joueurs morts : retour au monde principal. Tout autre PNJ que Draedon,
-    /// les Exo Mechs et la faune de la page disparaît aussitôt.
-    /// Mechanical Horde : Common/Events/MechanicalHorde.cs ; La Ruga sur la veine de Scoria une fois la Horde finie.
-    /// TODO : Wulfrum Megamechwyrm, La Ruga qui mange le minerai, la musique.
+    /// The Exosphere: dimension of the Exo Mechs fight. It is entered by throwing an Auric Bar into a 4 × 5 tile Rusted
+    /// Pipes portal with a Flint in the inventory. Empty, except rows of Exo Platforms, under an eternal
+    /// storm; shortly after entering, Calamity's Draedon appears, talks and has you choose the Exo Mech. Never saved.
+    /// Liquids: Electrified even when immune. All players dead: back to the main world. Any NPC other than Draedon,
+    /// the Exo Mechs and the page's wildlife disappears immediately.
+    /// Mechanical Horde: Common/Events/MechanicalHorde.cs; La Ruga on the Scoria vein once the Horde is over.
+    /// TODO: Wulfrum Megamechwyrm, La Ruga eating the ore, the music.
     /// Wiki: The Exosphere.txt
     /// </summary>
     public class TheExosphere : Subworld
     {
         public const int W = 1400, H = 520;
-        // [choix] 8 rangées d'Exo Platforms, de 1000 cases, toutes les 28 lignes
+        // [choix] 8 rows of Exo Platforms, 1000 tiles long, every 28 rows
         public const int FirstRow = 150, RowGap = 28, Rows = 8, RowLeft = 200, RowRight = 1200;
 
         public override int Width => W;
@@ -60,7 +60,7 @@ namespace CalamityFandom.Content.Subworlds.Exosphere
                 int y = FirstRow + row * RowGap;
                 for (int x = RowLeft; x <= RowRight; x++)
                     WorldGen.PlaceTile(x, y, platform, true, true);
-                // [choix] Ancres d'Aeroplate aux deux bouts de chaque rangée (« From terrain : Aeroplate »)
+                // [choix] Aeroplate anchors at both ends of each row ("From terrain: Aeroplate")
                 if (aeroplate >= 0)
                     foreach (int x0 in new[] { RowLeft - 3, RowRight + 1 })
                         for (int dx = 0; dx < 3; dx++)
@@ -71,7 +71,7 @@ namespace CalamityFandom.Content.Subworlds.Exosphere
                                 t.TileType = (ushort)aeroplate;
                             }
             }
-            // Petite veine de Scoria Ore dans le coin en bas à gauche (fantag Polyphemalus)
+            // Small Scoria Ore vein in the bottom-left corner (Polyphemalus fantag)
             int scoria = Caelus.CaelusGen.TileOf("Scoria Ore");
             if (scoria >= 0)
                 for (int x = 60; x < 72; x++)
@@ -106,12 +106,12 @@ namespace CalamityFandom.Content.Subworlds.Exosphere
         {
             if (!TheExosphere.Active)
                 return;
-            // « A land of eternal storm » : pluie et nuages permanents
+            // "A land of eternal storm": permanent rain and clouds
             if (!Main.raining)
                 Main.StartRain();
             Main.maxRaining = Math.Max(Main.maxRaining, 0.8f);
             Main.cloudAlpha = Main.maxRaining;
-            // « Shortly after entering the subworld, Draedon will spawn in »
+            // "Shortly after entering the subworld, Draedon will spawn in"
             if (++timer == 180 && !draedonCalled)
             {
                 draedonCalled = true;
@@ -123,8 +123,8 @@ namespace CalamityFandom.Content.Subworlds.Exosphere
                     NPC.NewNPC(new Terraria.DataStructures.EntitySource_WorldEvent(), (int)player.Center.X - 8, (int)player.Center.Y - 100, draedon);
                 }
             }
-            // « Completion also allows La Ruga to spawn in the Exosphere » : [choix] une fois par visite, sur la veine de
-            // Scoria du coin en bas à gauche (« with La Ruga on top of it »)
+            // "Completion also allows La Ruga to spawn in the Exosphere": [choix] once per visit, on the Scoria vein
+            // in the bottom-left corner ("with La Ruga on top of it")
             if (timer == 240 && Common.Events.MechanicalHorde.Done && Main.netMode != NetmodeID.MultiplayerClient
                 && ModContent.TryFind("CalamityFandom", "LaRuga", out ModNPC ruga) && !NPC.AnyNPCs(ruga.Type))
                 NPC.NewNPC(new Terraria.DataStructures.EntitySource_WorldEvent(), 66 * 16, (TheExosphere.H - 84) * 16, ruga.Type);
@@ -132,9 +132,9 @@ namespace CalamityFandom.Content.Subworlds.Exosphere
     }
 
     /// <summary>
-    /// PNJ de The Exosphere. Autorisés : Draedon et les Exo Mechs (tout CalamityMod.NPCs.ExoMechs), Asura, et après les
-    /// Exo Mechs les ennemis Exo de la page. Tout autre PNJ disparaît aussitôt. Apparitions : [choix] Asura dès le début,
-    /// les ennemis Exo après la défaite des Exo Mechs ; ceux de la Mechanical Horde attendent l'événement (pas fait).
+    /// NPCs of The Exosphere. Allowed: Draedon and the Exo Mechs (all of CalamityMod.NPCs.ExoMechs), Asura, and after the
+    /// Exo Mechs the page's Exo enemies. Any other NPC disappears immediately. Spawns: [choix] Asura from the start,
+    /// the Exo enemies after the Exo Mechs are defeated; those of the Mechanical Horde wait for the event (not done).
     /// </summary>
     public class ExosphereGlobalNPC : GlobalNPC
     {
@@ -161,7 +161,7 @@ namespace CalamityFandom.Content.Subworlds.Exosphere
 
         public override bool PreAI(NPC npc)
         {
-            // Pendant la Mechanical Horde, ses ennemis, ses boss et leurs sbires restent
+            // During the Mechanical Horde, its enemies, its bosses and their minions stay
             if (TheExosphere.Active && !Common.Events.MechanicalHorde.Active && !Allowed(npc))
             {
                 npc.active = false;
@@ -177,7 +177,7 @@ namespace CalamityFandom.Content.Subworlds.Exosphere
             if (!TheExosphere.Active)
                 return;
             pool.Clear();
-            // Pendant un combat d'Exo Mechs, rien
+            // During an Exo Mechs fight, nothing
             if (NPC.AnyNPCs(ModContent.Find<ModNPC>("CalamityMod/Draedon").Type) || Main.npc.Any(n => n.active && n.boss))
                 return;
             if (Asura > 0)
@@ -195,7 +195,7 @@ namespace CalamityFandom.Content.Subworlds.Exosphere
 
         public override void OnEnterWorld() => leaving = false;
 
-        /// <summary>Liquides : Electrified « regardless of any immunities ».</summary>
+        /// <summary>Liquids: Electrified "regardless of any immunities".</summary>
         public override void PostUpdateEquips()
         {
             if (!TheExosphere.Active || !(Player.wet || Player.lavaWet || Player.honeyWet || Player.shimmerWet))
@@ -204,7 +204,7 @@ namespace CalamityFandom.Content.Subworlds.Exosphere
             Player.AddBuff(BuffID.Electrified, 120);
         }
 
-        /// <summary>« If all players are killed, the subworld will be closed and all players will be sent back ».</summary>
+        /// <summary>"If all players are killed, the subworld will be closed and all players will be sent back".</summary>
         public override void UpdateDead()
         {
             if (!TheExosphere.Active || leaving || Player.whoAmI != Main.myPlayer || Main.player.Any(p => p.active && !p.dead))
@@ -217,8 +217,8 @@ namespace CalamityFandom.Content.Subworlds.Exosphere
     }
 
     /// <summary>
-    /// Portail : une Auric Bar posée par terre au milieu d'un cadre de Rusted Pipes de 4 × 5 cases (intérieur libre de
-    /// 2 × 3), avec une Flint dans l'inventaire du joueur le plus proche : la barre est consommée et ce joueur entre.
+    /// Portal: an Auric Bar dropped on the ground in the middle of a 4 × 5 tile Rusted Pipes frame (free interior of
+    /// 2 × 3), with a Flint in the nearest player's inventory: the bar is consumed and that player enters.
     /// </summary>
     public class ExospherePortal : GlobalItem
     {
@@ -256,7 +256,7 @@ namespace CalamityFandom.Content.Subworlds.Exosphere
             SubworldSystem.Enter<TheExosphere>();
         }
 
-        /// <summary>La case est dans l'intérieur (2 × 3) d'un cadre de Rusted Pipes de 4 × 5.</summary>
+        /// <summary>The tile is inside (2 × 3) a 4 × 5 Rusted Pipes frame.</summary>
         public static bool InPortal(int x, int y)
         {
             for (int x0 = x - 2; x0 <= x - 1; x0++)
@@ -286,7 +286,7 @@ namespace CalamityFandom.Content.Subworlds.Exosphere
         }
     }
 
-    /// <summary>[technique] Test : /wikiexo entre dans The Exosphere ou en sort.</summary>
+    /// <summary>[technique] Test: /wikiexo enters or leaves The Exosphere.</summary>
     public class ExosphereCommand : ModCommand
     {
         public override CommandType Type => CommandType.Chat;

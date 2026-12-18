@@ -8,10 +8,10 @@ namespace CalamityFandom.Content.Debug
 {
     /// Wiki: Calamity Faddon debug tools.txt
     /// <summary>
-    /// Objet de test (sans recette, à prendre via Cheat Sheet) : clic gauche, passe au lever du jour (4 h 30) ou à la
-    /// tombée de la nuit (19 h 30) ; clic droit, avance d'une heure (le jeu gère le passage jour/nuit). Sert aux tests
-    /// qui dépendent de l'heure (Empress of Light apprivoisée de l'aube au crépuscule, Skeletron la nuit...).
-    /// [technique] L'heure se règle là où elle fait foi (solo ou serveur) ; le serveur la renvoie aux clients.
+    /// Test item (no recipe, get it through Cheat Sheet): left click, skips to dawn (4:30 AM) or to
+    /// dusk (7:30 PM); right click, advances one hour (the game handles the day/night switch). Used for tests
+    /// that depend on the time (Empress of Light tamed from dawn to dusk, Skeletron at night...).
+    /// [technique] The time is set where it is authoritative (single player or server); the server sends it back to clients.
     /// </summary>
     public class FandomTimeDial : ModItem
     {
@@ -47,7 +47,7 @@ namespace CalamityFandom.Content.Debug
             return true;
         }
 
-        /// <summary>Heure affichée comme dans le jeu (le jour commence à 4 h 30, la nuit à 19 h 30).</summary>
+        /// <summary>Time displayed as in the game (day starts at 4:30 AM, night at 7:30 PM).</summary>
         private static string Hour()
         {
             double hours = Main.time / 3600.0 + (Main.dayTime ? 4.5 : 19.5);

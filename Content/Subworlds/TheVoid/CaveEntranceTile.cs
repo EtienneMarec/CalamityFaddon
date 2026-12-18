@@ -10,9 +10,9 @@ using Terraria.ObjectData;
 namespace CalamityFandom.Content.Subworlds.TheVoid
 {
     /// <summary>
-    /// Cave Entrance : tuile 4 × 4 cachée dans la roche souterraine (une par monde), indestructible, repérée par la
-    /// Dangersense. Clic droit : entre dans The Void (on arrive devant son Cave Entrance), et inversement (on revient
-    /// devant celui du monde).
+    /// Cave Entrance: 4 × 4 tile hidden in underground rock (one per world), indestructible, revealed by
+    /// Dangersense. Right click: enters The Void (you arrive in front of its Cave Entrance), and back (you return
+    /// in front of the world's).
     /// Wiki: Cave Entrance.txt
     /// </summary>
     public class CaveEntranceTile : ModTile
@@ -32,7 +32,7 @@ namespace CalamityFandom.Content.Subworlds.TheVoid
             TileObjectData.newTile.Height = 4;
             TileObjectData.newTile.Origin = new Point16(1, 3);
             TileObjectData.newTile.CoordinateHeights = new[] { 16, 16, 16, 16 };
-            // Aucun appui : elle tient seule dans la roche
+            // No anchor: it holds on its own in the rock
             TileObjectData.newTile.AnchorBottom = AnchorData.Empty;
             TileObjectData.newTile.LavaDeath = false;
             TileObjectData.addTile(Type);
@@ -66,7 +66,7 @@ namespace CalamityFandom.Content.Subworlds.TheVoid
             return true;
         }
 
-        /// <summary>Pose les 16 cases (coin haut gauche en x, y), sans vérifier le terrain.</summary>
+        /// <summary>Places the 16 tiles (top-left corner at x, y), without checking the terrain.</summary>
         public static void PlaceAt(int x, int y)
         {
             int type = ModContent.TileType<CaveEntranceTile>();
@@ -84,8 +84,8 @@ namespace CalamityFandom.Content.Subworlds.TheVoid
         }
     }
 
-    /// <summary>[choix] Objet du Cave Entrance : sans recette ni butin (la tuile est indestructible), pour les tests
-    /// (/wikigive) et l'icône du curseur.</summary>
+    /// <summary>[choix] Cave Entrance item: no recipe or loot (the tile is indestructible), for tests
+    /// (/wikigive) and the cursor icon.</summary>
     public class CaveEntranceItem : ModItem
     {
         public override string Texture => "CalamityFandom/Assets/TheVoid/CaveEntrance";
@@ -104,10 +104,10 @@ namespace CalamityFandom.Content.Subworlds.TheVoid
     }
 
     /// <summary>
-    /// Pale Moss : mousse de The Void, seulement sur la Sallowrack et qui ne se propage pas (page Plants). Bloc posé à
-    /// la génération sur la Sallowrack exposée de l'Overgrowth ; miné, il rend de la Sallowrack (comme les mousses de
-    /// Terraria rendent leur pierre).
-    /// (page Plants, section Pale Moss : elle ne coche pas toute la page)
+    /// Pale Moss: moss of The Void, only on Sallowrack and does not spread (Plants page). Block placed at
+    /// generation on the exposed Sallowrack of the Overgrowth; mined, it gives back Sallowrack (like Terraria's mosses
+    /// give back their stone).
+    /// (Plants page, Pale Moss section: it doesn't check off the whole page)
     /// </summary>
     public class PaleMossTile : ModTile
     {

@@ -20,13 +20,13 @@ using Terraria.Utilities;
 namespace CalamityFandom.Content.Biomes
 {
     /// <summary>
-    /// Wiki: Bloody Corn Maze.txt — biome de surface posé après Golem dans le tiers extérieur du côté de la Jungle : herbe
-    /// de la Crimson, ni arbres ni plantes, seulement des tiges de Blood Corn (cassables par toute attaque, donnent parfois
-    /// de la Carnal Corn, repoussent sur l'herbe du biome). Silos de briques de fer (foin, meubles de chair, coffres de
-    /// Shadewood) et parfois des granges de chair. Au bout, un grand silo qu'on grimpe de l'intérieur : y entrer autrement
-    /// que par la porte (en creusant, Rod of Discord) fait rougir puis exploser le joueur. En le descendant, le Judgement
-    /// Hall : des coffres et un Ravager désactivé. Ennemis : Province Pilferer et Perforator Cyst seulement.
-    /// Choix (taille, structures, butin, délais) : docs/decisions.md, section Bloody Corn Maze.
+    /// Wiki: Bloody Corn Maze.txt — surface biome placed after Golem in the outer third on the Jungle side: Crimson
+    /// grass, no trees or plants, only Blood Corn stalks (broken by any attack, sometimes drop Carnal Corn, regrow on the
+    /// biome's grass). Iron brick silos (hay, flesh furniture, Shadewood chests) and sometimes flesh barns. At the
+    /// end, a large silo climbed from the inside: entering it other than through the door (digging, Rod of Discord) turns
+    /// the player red, then makes them explode. Going down from it, the Judgement Hall: chests and a deactivated Ravager.
+    /// Enemies: Province Pilferer and Perforator Cyst only.
+    /// Choices (size, structures, loot, delays): docs/decisions.md, Bloody Corn Maze section.
     /// </summary>
     public class CornMazeSystem : ModSystem
     {
@@ -34,7 +34,7 @@ namespace CalamityFandom.Content.Biomes
 
         public bool Generated;
         public int X0, X1;
-        /// <summary>Intérieurs protégés (grand silo, puits, Judgement Hall) et porte du grand silo, en cases.</summary>
+        /// <summary>Protected interiors (large silo, shaft, Judgement Hall) and the large silo's door, in tiles.</summary>
         public Rectangle Silo, Shaft, Hall, Door;
 
         public const string Message = "One must wonder why the farmers left in such a hurry...";
@@ -110,7 +110,7 @@ namespace CalamityFandom.Content.Biomes
             Generated = true;
             if (!Generate(Main.rand))
             {
-                // [choix] Pas de place libre : on n'essaie plus (sinon toutes les 2 s)
+                // [choix] No free space: stop trying (otherwise every 2 s)
                 Generated = true;
                 X0 = X1 = -1;
                 return;
@@ -130,13 +130,13 @@ namespace CalamityFandom.Content.Biomes
                 Main.NewText(Message, new Color(200, 40, 50));
         }
 
-        // ------------------------------------------------------------------ génération
+        // ------------------------------------------------------------------ generation
 
         private static int Item(int id) => ContentSamples.ItemsByType[id].createTile;
         private static int Style(int id) => ContentSamples.ItemsByType[id].placeStyle;
         private static int Wall(int id) => ContentSamples.ItemsByType[id].createWall;
 
-        /// <summary>Première case solide de la colonne (sol), ou -1.</summary>
+        /// <summary>First solid tile of the column (ground), or -1.</summary>
         public static int Surface(int x)
         {
             for (int y = Math.Max(40, (int)(Main.worldSurface * 0.35)); y < Main.worldSurface + 40 && y < Main.maxTilesY - 50; y++)
@@ -149,7 +149,7 @@ namespace CalamityFandom.Content.Biomes
             return -1;
         }
 
-        /// <summary>Zone libre de constructions : peu de murs de maison, aucun coffre au-dessus du sol.</summary>
+        /// <summary>Area free of buildings: few house walls, no chest above ground.</summary>
         private static bool Clean(int x0, int width, int[] surf)
         {
             int house = 0;
@@ -169,7 +169,7 @@ namespace CalamityFandom.Content.Biomes
             return house < 15;
         }
 
-        /// <summary>Pose le biome ; faux s'il n'y a pas de place libre dans le tiers extérieur du côté de la Jungle.</summary>
+        /// <summary>Places the biome; false if there is no free space in the outer third on the Jungle side.</summary>
         public bool Generate(UnifiedRandom rand)
         {
             int width = Math.Clamp(Main.maxTilesX / 14, 260, 600);
@@ -194,7 +194,7 @@ namespace CalamityFandom.Content.Biomes
             Generated = true;
             X0 = x0;
             X1 = x0 + width - 1;
-            // Sol : plus de plantes ni d'arbres ; herbe de la Crimson, terre, Crimstone dessous
+            // Ground: no more plants or trees; Crimson grass, dirt, Crimstone below
             for (int i = 0; i < width; i++)
             {
                 int x = x0 + i, s = surf[i];
@@ -221,7 +221,7 @@ namespace CalamityFandom.Content.Biomes
                     Main.tile[x, s].TileType = TileID.Crimstone;
             }
 
-            // Grand silo au bout extérieur ; silos et granges le long du reste
+            // Large silo at the outer end; silos and barns along the rest
             const int BigW = 14;
             int bigX = outerRight ? X1 - BigW - 6 : X0 + 6;
             BigSilo(bigX, Flatten(bigX - 2, BigW + 4, surf, x0), BigW, !outerRight, rand);
@@ -243,7 +243,7 @@ namespace CalamityFandom.Content.Biomes
                 }
             }
 
-            // Blood Corn partout où il y a de la place
+            // Blood Corn wherever there is room
             int corn = ModContent.TileType<BloodCornTile>();
             for (int x = X0; x <= X1; x++)
             {
@@ -257,7 +257,7 @@ namespace CalamityFandom.Content.Biomes
                         WorldGen.SquareTileFrame(x, y, false);
         }
 
-        /// <summary>Aplanit [x, x + w) au niveau moyen du sol ; renvoie la ligne du sol (première case solide).</summary>
+        /// <summary>Flattens [x, x + w) to the average ground level; returns the ground row (first solid tile).</summary>
         private static int Flatten(int x, int w, int[] surf, int x0)
         {
             int baseY = (int)Math.Round(Enumerable.Range(x, w).Select(c => surf[Math.Clamp(c - x0, 0, surf.Length - 1)]).Average());
@@ -325,8 +325,8 @@ namespace CalamityFandom.Content.Biomes
             Add(WikiRecipes.ResolveItem("Carnal Corn"), hall ? 5 : 2, hall ? 10 : 5);
         }
 
-        /// <summary>Silo : 10 de large, 24 de haut, briques de fer, toit de briques de plomb, foin, plateforme, meubles de
-        /// chair, coffre de Shadewood ; ouverture à gauche au ras du sol.</summary>
+        /// <summary>Silo: 10 wide, 24 high, iron bricks, lead brick roof, hay, platform, flesh furniture,
+        /// Shadewood chest; opening on the left at ground level.</summary>
         private static void SmallSilo(int x, int baseY, UnifiedRandom rand)
         {
             const int W = 10, H = 24;
@@ -348,7 +348,7 @@ namespace CalamityFandom.Content.Biomes
                     Solid(x + dx, top - row, lead);
             for (int y = baseY - 3; y < baseY; y++)
                 Clear(x, y);
-            // Foin (moitié droite, 4 rangées), plateforme à mi-hauteur
+            // Hay (right half, 4 rows), platform at mid-height
             for (int dx = W / 2; dx < W - 1; dx++)
                 for (int y = baseY - 4; y < baseY; y++)
                     Solid(x + dx, y, TileID.HayBlock);
@@ -364,7 +364,7 @@ namespace CalamityFandom.Content.Biomes
             Chest(x + W / 2 + 1, baseY - 5, rand, false);
         }
 
-        /// <summary>Grange de chair : 18 × 9, murs de chair, sol de Stone Slab, lit, chaise, table et bougie de chair.</summary>
+        /// <summary>Flesh barn: 18 × 9, flesh walls, Stone Slab floor, flesh bed, chair, table and candle.</summary>
         private static void Barn(int x, int baseY, UnifiedRandom rand)
         {
             const int W = 18, H = 9;
@@ -396,8 +396,8 @@ namespace CalamityFandom.Content.Biomes
                 Chest(x + 14, baseY - 1, rand, false);
         }
 
-        /// <summary>Grand silo (14 × 70, murs doubles), plateformes en quinconce, porte du côté du biome, puits jusqu'au
-        /// Judgement Hall (70 × 22, chair, 4 coffres, Ravager désactivé).</summary>
+        /// <summary>Large silo (14 × 70, double walls), staggered platforms, door on the biome side, shaft down to the
+        /// Judgement Hall (70 × 22, flesh, 4 chests, deactivated Ravager).</summary>
         private void BigSilo(int x, int baseY, int w, bool doorRight, UnifiedRandom rand)
         {
             const int H = 70;
@@ -435,7 +435,7 @@ namespace CalamityFandom.Content.Biomes
             Silo = new Rectangle(x + 2, top + 2, w - 4, H - 2);
             Door = new Rectangle(doorRight ? doorX - 0 : doorX - 2, baseY - 3, 4, 3);
 
-            // Puits : 4 de large, briques de fer, chaîne au milieu
+            // Shaft: 4 wide, iron bricks, chain in the middle
             int hallTop = Math.Max(baseY + 70, (int)Main.worldSurface + 40), hallH = 22, hallW = 70;
             hallTop = Math.Min(hallTop, Main.maxTilesY - 260);
             for (int y = baseY; y < hallTop + 3; y++)
@@ -492,8 +492,8 @@ namespace CalamityFandom.Content.Biomes
 
     // ------------------------------------------------------------------ tuiles
 
-    /// <summary>Wiki: Plants.txt (Blood Corn Stalks) — tige de 1 × 3 sur l'herbe de la Crimson, cassée par toute attaque ;
-    /// [choix] une chance sur 5 de donner une Carnal Corn ; pas d'objet pour la poser.</summary>
+    /// <summary>Wiki: Plants.txt (Blood Corn Stalks) — 1 × 3 stalk on Crimson grass, broken by any attack;
+    /// [choix] one chance in 5 to drop a Carnal Corn; no item to place it.</summary>
     public class BloodCornTile : ModTile
     {
         public override string Texture => "CalamityFandom/Assets/CornMaze/BloodCornTile";
@@ -526,8 +526,8 @@ namespace CalamityFandom.Content.Biomes
                 Terraria.Item.NewItem(new EntitySource_TileBreak(i, j), i * 16, j * 16, 16, 48, corn);
         }
 
-        /// <summary>Pose une tige dont la case du bas est (x, bottom), si les 3 cases sont libres et le sol est de l'herbe de
-        /// la Crimson.</summary>
+        /// <summary>Places a stalk whose bottom tile is (x, bottom), if the 3 tiles are free and the ground is Crimson
+        /// grass.</summary>
         public static bool Grow(int x, int bottom, int type)
         {
             Tile ground = Main.tile[x, bottom + 1];
@@ -551,8 +551,8 @@ namespace CalamityFandom.Content.Biomes
         }
     }
 
-    /// <summary>Ravager désactivé du Judgement Hall : une case invisible et indestructible qui dessine le corps du Ravager
-    /// de Calamity, assombri. [choix] Pas de combat.</summary>
+    /// <summary>Deactivated Ravager of the Judgement Hall: an invisible, indestructible tile that draws Calamity's Ravager
+    /// body, darkened. [choix] No fight.</summary>
     public class DeactivatedRavagerTile : ModTile
     {
         public override string Texture => "CalamityFandom/Assets/CornMaze/DeactivatedRavagerTile";
@@ -600,7 +600,7 @@ namespace CalamityFandom.Content.Biomes
 
     public class CornMazeGlobalTile : GlobalTile
     {
-        /// <summary>La Blood Corn repousse sur l'herbe de la Crimson du biome ([choix] une chance sur 30 par mise à jour).</summary>
+        /// <summary>Blood Corn regrows on the biome's Crimson grass ([choix] one chance in 30 per update).</summary>
         public override void RandomUpdate(int i, int j, int type)
         {
             if (type != TileID.CrimsonGrass || !CornMazeSystem.Instance.InMaze(i, j) || !Main.rand.NextBool(30))
@@ -635,7 +635,7 @@ namespace CalamityFandom.Content.Biomes
                 Bleed = Math.Max(0, Bleed - 3);
                 return;
             }
-            // Entré en creusant ou téléporté : il rougit, puis explose en sang
+            // Entered by digging or teleported: turns red, then explodes into blood
             Bleed++;
             if (Main.rand.NextFloat() < Bleed / (float)BleedTime)
                 Dust.NewDust(Player.position, Player.width, Player.height, DustID.Blood);
@@ -664,7 +664,7 @@ namespace CalamityFandom.Content.Biomes
 
         public override void Unload() => pilferer = -2;
 
-        /// <summary>« Mostly devoid of enemies aside from Province Pilferers and Perforator Cysts ». [choix] Poids 0,25 et 0,15.</summary>
+        /// <summary>"Mostly devoid of enemies aside from Province Pilferers and Perforator Cysts". [choix] Weights 0.25 and 0.15.</summary>
         public override void EditSpawnPool(IDictionary<int, float> pool, NPCSpawnInfo spawnInfo)
         {
             Point p = spawnInfo.Player.Center.ToTileCoordinates();
@@ -680,7 +680,7 @@ namespace CalamityFandom.Content.Biomes
         }
     }
 
-    /// <summary>[technique] Test : /wikicornmaze pose le biome tout de suite (et renvoie la position du grand silo).</summary>
+    /// <summary>[technique] Test: /wikicornmaze places the biome right away (and returns the large silo's position).</summary>
     public class CornMazeCommand : ModCommand
     {
         public override CommandType Type => CommandType.World;

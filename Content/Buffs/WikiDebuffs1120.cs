@@ -5,12 +5,12 @@ using Terraria;
 using Terraria.ID;
 using Terraria.ModLoader;
 
-// Lot BC (20/11) : debuffs du wiki qui n'existaient pas (effets de l'infobox, sur le joueur et sur les ennemis). Demon
-// Flames (Zenith Arcanum, Demonshade armor) et Umbric Fumes (Shadowspectre Tracers) remplacent les debuffs provisoires.
+// Batch BC (20/11): wiki debuffs that didn't exist (infobox effects, on the player and on enemies). Demon
+// Flames (Zenith Arcanum, Demonshade armor) and Umbric Fumes (Shadowspectre Tracers) replace the placeholder debuffs.
 
 namespace CalamityFandom.Content.Buffs
 {
-    /// <summary>Debuff du wiki : icône de la page, effets dans UpdatePlayer / UpdateNPC ; WikiDebuffNPC lit les autres.</summary>
+    /// <summary>Wiki debuff: icon from the page, effects in UpdatePlayer / UpdateNPC; WikiDebuffNPC reads the others.</summary>
     public abstract class WikiDebuff : ModBuff
     {
         public override string Texture => "CalamityFandom/Content/Buffs/Wiki/" + Name;
@@ -23,7 +23,7 @@ namespace CalamityFandom.Content.Buffs
             BuffID.Sets.NurseCannotRemoveDebuff[Type] = false;
         }
 
-        /// <summary>Perte de vie par seconde (joueur, ennemi).</summary>
+        /// <summary>Life lost per second (player, enemy).</summary>
         protected virtual int PlayerLoss => 0;
         protected virtual int NPCLoss => 0;
         public virtual int NPCDefenseLoss(NPC npc, int buffTime) => 0;
@@ -76,8 +76,8 @@ namespace CalamityFandom.Content.Buffs
     }
 
     /// <summary>
-    /// Wiki: Embers of Civilization.txt — joueur : -15 PV/s, -15 % de dégâts, +30 % de coût en mana, -3 sbires ; ennemi :
-    /// -50 PV/s, -15 % de réduction des dégâts. [choix] La réduction en moins = +15 % de dégâts reçus.
+    /// Wiki: Embers of Civilization.txt — player: -15 HP/s, -15% damage, +30% mana cost, -3 minions; enemy:
+    /// -50 HP/s, -15% damage reduction. [choix] The lost reduction = +15% damage taken.
     /// </summary>
     public class EmbersofCivilization : WikiDebuff
     {
@@ -94,8 +94,8 @@ namespace CalamityFandom.Content.Buffs
     }
 
     /// <summary>
-    /// Wiki: Hemophilia.txt — -10 PV/s ; la défense de la cible baisse d'un point par seconde restante sur le debuff.
-    /// [technique] Le gain de défense du joueur qui l'a infligé n'est pas fait (le jeu ne garde pas qui a posé le debuff).
+    /// Wiki: Hemophilia.txt — -10 HP/s; the target's defense drops by one point per second left on the debuff.
+    /// [technique] The defense gain of the player who inflicted it is not done (the game doesn't keep who applied the debuff).
     /// </summary>
     public class Hemophilia : WikiDebuff
     {
@@ -108,8 +108,8 @@ namespace CalamityFandom.Content.Buffs
     }
 
     /// <summary>
-    /// Wiki: Umbric Fumes.txt — plus de régénération, -21 PV/s, -35 défense, -5 % de réduction des dégâts, -20 % de vitesse ;
-    /// vision très déformée. [technique] La déformation de la vision n'est pas faite.
+    /// Wiki: Umbric Fumes.txt — no more regeneration, -21 HP/s, -35 defense, -5% damage reduction, -20% speed;
+    /// heavily distorted vision. [technique] The vision distortion is not done.
     /// </summary>
     public class UmbricFumes : WikiDebuff
     {
@@ -126,7 +126,7 @@ namespace CalamityFandom.Content.Buffs
         }
     }
 
-    /// <summary>Wiki: Lunar Aura.txt — -60 PV/s, -20 % de dégâts (le joueur, ou les coups de l'ennemi).</summary>
+    /// <summary>Wiki: Lunar Aura.txt — -60 HP/s, -20% damage (the player, or the enemy's hits).</summary>
     public class LunarAura : WikiDebuff
     {
         protected override int PlayerLoss => 60;
@@ -136,7 +136,7 @@ namespace CalamityFandom.Content.Buffs
         protected override void UpdatePlayer(Player player) => player.GetDamage<GenericDamageClass>() *= 0.8f;
     }
 
-    /// <summary>Wiki: Accelerated Photosynthesis.txt — -90 % de vitesse.</summary>
+    /// <summary>Wiki: Accelerated Photosynthesis.txt — -90% speed.</summary>
     public class AcceleratedPhotosynthesis : WikiDebuff
     {
         protected override void UpdatePlayer(Player player)
@@ -153,8 +153,8 @@ namespace CalamityFandom.Content.Buffs
     }
 
     /// <summary>
-    /// Wiki: Hemorrhaging.txt — joueur : plus de régénération, -25 % de vitesse et d'accélération, -1 % de la vie max par
-    /// seconde (-2,5 % en se déplaçant) ; ennemi : -0,3 % de la vie max par seconde.
+    /// Wiki: Hemorrhaging.txt — player: no more regeneration, -25% speed and acceleration, -1% of max life per
+    /// second (-2.5% while moving); enemy: -0.3% of max life per second.
     /// </summary>
     public class Hemorrhaging : WikiDebuff
     {
@@ -177,7 +177,7 @@ namespace CalamityFandom.Content.Buffs
         }
     }
 
-    /// <summary>Wiki: Horror.txt — -15 défense, -15 % de vitesse et d'accélération, vision assombrie (comme Darkness).</summary>
+    /// <summary>Wiki: Horror.txt — -15 defense, -15% speed and acceleration, darkened vision (like Darkness).</summary>
     public class Horror : WikiDebuff
     {
         public override int NPCDefenseLoss(NPC npc, int buffTime) => 15;
@@ -191,7 +191,7 @@ namespace CalamityFandom.Content.Buffs
         }
     }
 
-    /// <summary>Wiki: Silva Stun.txt — la cible ne peut plus bouger (pas les boss).</summary>
+    /// <summary>Wiki: Silva Stun.txt — the target can no longer move (not bosses).</summary>
     public class SilvaStun : WikiDebuff
     {
         protected override void UpdatePlayer(Player player)
@@ -207,7 +207,7 @@ namespace CalamityFandom.Content.Buffs
         }
     }
 
-    /// <summary>Défense, dégâts reçus et dégâts infligés des ennemis sous un debuff du wiki ; Demon Flames de la Demonshade armor.</summary>
+    /// <summary>Defense, damage taken and damage dealt of enemies under a wiki debuff; Demon Flames of the Demonshade armor.</summary>
     public class WikiDebuffNPC1120 : GlobalNPC
     {
         public override void ModifyIncomingHit(NPC npc, ref NPC.HitModifiers modifiers)
@@ -232,8 +232,8 @@ namespace CalamityFandom.Content.Buffs
     }
 
     /// <summary>
-    /// Demonshade armor (page Demon Flames : « inflicted by all weapons while Demonshade armor is equipped ») : 5 s à chaque
-    /// coup. [choix] Durée de 5 s.
+    /// Demonshade armor (Demon Flames page: "inflicted by all weapons while Demonshade armor is equipped"): 5 s on every
+    /// hit. [choix] 5 s duration.
     /// </summary>
     public class DemonFlamesPlayer : ModPlayer
     {

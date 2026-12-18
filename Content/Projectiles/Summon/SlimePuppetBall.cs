@@ -12,20 +12,20 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Projectiles.Summon
 {
     /// <summary>
-    /// Rework de la page « Slime Puppet Staff » (objet de Calamity) en Full Fandom ([choix] 31/10, Calamity++ garde l'arme de Calamity) : « Summons a
-    /// slime ball that follows your cursor. Slime balls will connect to eachother when close ». Bouton maintenu : la boule
-    /// suit le curseur (comme le Magic Missile) ; relâché : elle se fige. 10 boules au plus (la plus ancienne disparaît),
-    /// sans emplacement de sbire. Les boules figées à environ 2,5 blocs l'une de l'autre sont reliées ; boules et liens
-    /// ne font pas de dégâts mais arrêtent les ennemis qui marchent (SlimePuppetBarrier).
+    /// Rework of the "Slime Puppet Staff" page (Calamity item) in Full Fandom ([choix] 31/10, Calamity++ keeps Calamity's weapon): "Summons a
+    /// slime ball that follows your cursor. Slime balls will connect to eachother when close". Button held: the ball
+    /// follows the cursor (like the Magic Missile); released: it freezes. At most 10 balls (the oldest disappears),
+    /// no minion slot. Frozen balls about 2.5 blocks from each other are linked; balls and links
+    /// deal no damage but stop walking enemies (SlimePuppetBarrier).
     /// </summary>
     public class SlimePuppetBall : ModProjectile
     {
         public const int MaxBalls = 10;
-        /// <summary>« Approximately 2.5 blocks » entre deux boules (bords), soit environ 3,9 blocs entre centres.</summary>
+        /// <summary>"Approximately 2.5 blocks" between two balls (edges), i.e. about 3.9 blocks between centers.</summary>
         public const float LinkDistance = 2.5f * 16f + 22f;
         private const float FollowSpeed = 12f;
 
-        /// <summary>ai[0] : 0 tant qu'elle suit le curseur, 1 une fois figée.</summary>
+        /// <summary>ai[0]: 0 while it follows the cursor, 1 once frozen.</summary>
         public bool Stuck => Projectile.ai[0] == 1f;
 
         public override void SetStaticDefaults() => Main.projFrames[Type] = 2;
@@ -44,7 +44,7 @@ namespace CalamityFandom.Content.Projectiles.Summon
 
         public override void OnSpawn(IEntitySource source)
         {
-            // La plus ancienne disparaît au-delà de 10
+            // The oldest disappears beyond 10
             var mine = new List<Projectile>();
             foreach (var p in Main.ActiveProjectiles)
                 if (p.type == Type && p.owner == Projectile.owner && p.whoAmI != Projectile.whoAmI)
@@ -64,7 +64,7 @@ namespace CalamityFandom.Content.Projectiles.Summon
                 Projectile.Kill();
                 return;
             }
-            // Reste tant que le joueur est là ; disparaît s'il change de mode (rechargement) ou s'il s'éloigne beaucoup
+            // Stays as long as the player is there; disappears if the mode changes (reload) or if they go far away
             if (FandomMode.IsFull && Projectile.Distance(owner.Center) < 3000f)
                 Projectile.timeLeft = 2;
             Projectile.frame = Stuck ? 1 : 0;
@@ -89,12 +89,12 @@ namespace CalamityFandom.Content.Projectiles.Summon
             Projectile.velocity = wanted;
         }
 
-        /// <summary>Liens entre les boules figées d'un même joueur.</summary>
+        /// <summary>Links between the frozen balls of a single player.</summary>
         public static IEnumerable<(Vector2 a, Vector2 b)> Links()
         {
             int type = ModContent.ProjectileType<SlimePuppetBall>();
             var balls = new List<Projectile>();
-            // (méthode itérateur : pas de Main.ActiveProjectiles ici)
+            // (iterator method: no Main.ActiveProjectiles here)
             for (int k = 0; k < Main.maxProjectiles; k++)
                 if (Main.projectile[k].active && Main.projectile[k].type == type && Main.projectile[k].ai[0] == 1f)
                     balls.Add(Main.projectile[k]);
@@ -107,7 +107,7 @@ namespace CalamityFandom.Content.Projectiles.Summon
         public override bool PreDraw(ref Color lightColor)
         {
             Texture2D texture = TextureAssets.Projectile[Type].Value;
-            // Les liens sont dessinés par la boule la plus ancienne de chaque paire (une seule fois)
+            // Links are drawn by the oldest ball of each pair (only once)
             if (Stuck)
             {
                 foreach (var p in Main.ActiveProjectiles)
@@ -123,7 +123,7 @@ namespace CalamityFandom.Content.Projectiles.Summon
             return false;
         }
 
-        /// <summary>Lien : bande de slime rose (couleur du sprite), un peu translucide.</summary>
+        /// <summary>Link: pink slime strip (sprite color), slightly translucent.</summary>
         private static void DrawLink(Vector2 a, Vector2 b, Color light)
         {
             Texture2D pixel = TextureAssets.MagicPixel.Value;
@@ -135,7 +135,7 @@ namespace CalamityFandom.Content.Projectiles.Summon
         }
     }
 
-    /// <summary>Le Slime Puppet Staff du wiki (Full Fandom) : pose des boules au lieu d'invoquer les marionnettes de Calamity.</summary>
+    /// <summary>The wiki's Slime Puppet Staff (Full Fandom): places balls instead of summoning Calamity's puppets.</summary>
     public class SlimePuppetStaffFandom : GlobalItem
     {
         public override bool AppliesToEntity(Item entity, bool lateInstantiation) => entity.type == ModContent.ItemType<SlimePuppetStaff>();
@@ -160,8 +160,8 @@ namespace CalamityFandom.Content.Projectiles.Summon
     }
 
     /// <summary>
-    /// « Slime balls and supports do not deal damage, but will prevent enemies from walking through them » : un ennemi qui
-    /// marche (soumis aux blocs, pas un boss) et qui entre dans une boule ou un lien est remis à sa position d'avant.
+    /// "Slime balls and supports do not deal damage, but will prevent enemies from walking through them": an enemy that
+    /// walks (subject to tiles, not a boss) and enters a ball or a link is put back to its previous position.
     /// </summary>
     public class SlimePuppetBarrier : GlobalNPC
     {

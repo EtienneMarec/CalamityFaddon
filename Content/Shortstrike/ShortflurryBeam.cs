@@ -11,11 +11,11 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Shortstrike
 {
     /// <summary>
-    /// Rayon d'un Shortflurry (effet « flurryBeam » de la page Shortstrike : True Caliburn, True Night's Stabber, Terra Shiv,
-    /// [choix] du 29/10). Part de l'ennemi touché dans la direction du clone et parcourt Value blocs en perçant sans fin ;
-    /// en route, tous les Spread blocs, il lâche Rain (colonnes de lumière, boules de feu maudites) ; au bout, il se divise
-    /// en Count rayons (DamageMult des dégâts) ; chaque coup soigne de Ai0 PV et inflige Name. ai[0] = type de l'arme,
-    /// ai[1] = 1 pour un rayon issu d'une division.
+    /// Beam of a Shortflurry ("flurryBeam" effect from the Shortstrike page: True Caliburn, True Night's Stabber, Terra Shiv,
+    /// [choix] of 29/10). Starts from the hit enemy in the clone's direction and travels Value blocks, piercing endlessly;
+    /// on the way, every Spread blocks, it drops Rain (pillars of light, cursed fireballs); at the end, it splits
+    /// into Count beams (DamageMult of the damage); each hit heals Ai0 HP and inflicts Name. ai[0] = weapon type,
+    /// ai[1] = 1 for a beam coming from a split.
     /// </summary>
     public class ShortflurryBeam : ModProjectile
     {
@@ -72,7 +72,7 @@ namespace CalamityFandom.Content.Shortstrike
             }
         }
 
-        /// <summary>Colonnes de lumière (une vers le haut, une vers le bas) ou boule de feu dans une direction au hasard.</summary>
+        /// <summary>Pillars of light (one upward, one downward) or a fireball in a random direction.</summary>
         private void Rain(ShortstrikeData.Effect effect)
         {
             bool beam = ContentSamples.ProjectilesByType.TryGetValue(effect.RainType, out var sample) && sample.aiStyle == ProjAIStyleID.Beam;
@@ -85,7 +85,7 @@ namespace CalamityFandom.Content.Shortstrike
             }
         }
 
-        /// <summary>Division en Count rayons écartés de 25°, moitié de la longueur, DamageMult des dégâts.</summary>
+        /// <summary>Split into Count beams spread 25° apart, half the length, DamageMult of the damage.</summary>
         private void Split(ShortstrikeData.Effect effect)
         {
             for (int i = 0; i < effect.Count; i++)

@@ -10,7 +10,7 @@ using Terraria.ObjectData;
 
 namespace CalamityFandom.Content.Tiles.Furniture
 {
-    /// <summary>Meuble 2 × 4 posé au sol (Condenser, effigies) : tuile tirée de l'image « (placed) » du wiki.</summary>
+    /// <summary>2 × 4 furniture placed on the ground (Condenser, effigies): tile taken from the wiki's "(placed)" image.</summary>
     public abstract class Furniture2x4Tile : ModTile
     {
         protected abstract Color MapColor { get; }
@@ -65,9 +65,9 @@ namespace CalamityFandom.Content.Tiles.Furniture
     }
 
     /// <summary>
-    /// Wiki: Condenser.txt — station de fabrication d'avant le Hardmode (2 × 4) qui « condense » des matériaux (recettes de
-    /// `Recipes/Condenser`). [choix] La page n'a pas de recette : 8 Iron/Lead Bar, 5 Glass et 1 Bottle à l'enclume (ajoutée à
-    /// notre wiki).
+    /// Wiki: Condenser.txt — pre-Hardmode crafting station (2 × 4) that "condenses" materials (recipes from
+    /// `Recipes/Condenser`). [choix] The page has no recipe: 8 Iron/Lead Bar, 5 Glass and 1 Bottle at the anvil (added to
+    /// our wiki).
     /// </summary>
     public class Condenser : Furniture2x4Item
     {
@@ -83,8 +83,8 @@ namespace CalamityFandom.Content.Tiles.Furniture
     }
 
     /// <summary>
-    /// Wiki: Astral Effigy.txt — posée, les joueurs proches ne subissent plus la faible gravité de l'espace (buff « Astral
-    /// Effigy »). Trouvée dans le sanctuaire de l'Astral Infection (Content/Biomes/HardmodeShrines.cs). [choix] « Proche » = à l'écran.
+    /// Wiki: Astral Effigy.txt — when placed, nearby players no longer suffer space's low gravity ("Astral
+    /// Effigy" buff). Found in the Astral Infection shrine (Content/Biomes/HardmodeShrines.cs). [choix] "Nearby" = on screen.
     /// </summary>
     public class AstralEffigy : Furniture2x4Item
     {
@@ -106,9 +106,9 @@ namespace CalamityFandom.Content.Tiles.Furniture
     }
 
     /// <summary>
-    /// Wiki: Hallow Effigy.txt — posée, les joueurs proches ont +25 % de dégâts, de critique et de vitesse, +20 défense, 8 %
-    /// de réduction des dégâts et +20 % de PV, mais Chaos State en permanence. Trouvée dans le sanctuaire du Hallow (Content/Biomes/HardmodeShrines.cs).
-    /// [choix] « Proche » = à l'écran.
+    /// Wiki: Hallow Effigy.txt — when placed, nearby players get +25% damage, crit and speed, +20 defense, 8%
+    /// damage reduction and +20% HP, but permanent Chaos State. Found in the Hallow shrine (Content/Biomes/HardmodeShrines.cs).
+    /// [choix] "Nearby" = on screen.
     /// </summary>
     public class HallowEffigy : Furniture2x4Item
     {
@@ -166,7 +166,7 @@ namespace CalamityFandom.Content.Tiles.Furniture
 
         public override void ResetEffects() => Astral = false;
 
-        /// <summary>Astral Effigy : la gravité de l'espace redevient normale.</summary>
+        /// <summary>Astral Effigy: space gravity goes back to normal.</summary>
         public override void PostUpdateMiscEffects()
         {
             if (Astral && Player.ZoneSkyHeight)
@@ -175,9 +175,9 @@ namespace CalamityFandom.Content.Tiles.Furniture
     }
 
     /// <summary>
-    /// Wiki: Plague Torch.txt — torche de Hardmode à la lumière vert citron, étincelles vertes posée ou tenue ; 3 Torch +
-    /// 1 Plague Cell Canister → 3 (recette du wiki). [technique] Tuile : la torche du jeu teintée de vert (pas d'image posée
-    /// sur le wiki).
+    /// Wiki: Plague Torch.txt — Hardmode torch with lime-green light, green sparks when placed or held; 3 Torch +
+    /// 1 Plague Cell Canister → 3 (wiki recipe). [technique] Tile: the game's torch tinted green (no placed image
+    /// on the wiki).
     /// </summary>
     public class PlagueTorch : ModItem
     {

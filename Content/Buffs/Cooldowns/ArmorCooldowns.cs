@@ -4,16 +4,16 @@ using Terraria;
 using Terraria.ID;
 using Terraria.ModLoader;
 
-// Débuffs « Cooldown » du wiki (03/12) : Calamity 2.2.2 les gère comme des temps de recharge (icônes de Calamity) ; le
-// wiki en fait des débuffs. Ces débuffs reflètent le temps de recharge de Calamity (même durée restante), sans autre effet :
-// c'est Calamity qui bloque la capacité. Choix : docs/decisions.md, « Débuffs de recharge ».
-// Flesh Totem Cooldown : le Flesh Totem de Calamity 2.2.2 n'a plus de capacité de réduction des dégâts, pas de débuff.
+// "Cooldown" debuffs from the wiki (03/12): Calamity 2.2.2 handles them as cooldowns (Calamity's icons); the
+// wiki makes them debuffs. These debuffs mirror Calamity's cooldown (same remaining time), with no other effect:
+// Calamity is what blocks the ability. Choices: docs/decisions.md, "Débuffs de recharge".
+// Flesh Totem Cooldown: Calamity 2.2.2's Flesh Totem no longer has a damage reduction ability, so no debuff.
 
 namespace CalamityFandom.Content.Buffs.Cooldowns
 {
     public abstract class ArmorCooldownBuff : ModBuff
     {
-        /// <summary>Identifiant du temps de recharge de Calamity reflété.</summary>
+        /// <summary>ID of the mirrored Calamity cooldown.</summary>
         public abstract string CooldownID { get; }
 
         public override void SetStaticDefaults()
@@ -30,31 +30,31 @@ namespace CalamityFandom.Content.Buffs.Cooldowns
         public override void Unload() => All.Clear();
     }
 
-    /// <summary>Wiki: Blood Frenzy Cooldown.txt — 30 s après Blood Frenzy (Bloodflare mêlée, Auric Tesla).</summary>
+    /// <summary>Wiki: Blood Frenzy Cooldown.txt — 30 s after Blood Frenzy (Bloodflare melee, Auric Tesla).</summary>
     public class BloodFrenzyCooldown : ArmorCooldownBuff
     {
         public override string CooldownID => BloodflareFrenzy.ID;
     }
 
-    /// <summary>Wiki: Bloodflare Soul Cooldown.txt — 30 s après Bloodflare Soul (Bloodflare distance, Auric Tesla).</summary>
+    /// <summary>Wiki: Bloodflare Soul Cooldown.txt — 30 s after Bloodflare Soul (Bloodflare ranged, Auric Tesla).</summary>
     public class BloodflareSoulCooldown : ArmorCooldownBuff
     {
         public override string CooldownID => BloodflareRangedSet.ID;
     }
 
-    /// <summary>Wiki: God Slayer Cooldown.txt — 35 s après la ruée de God Slayer (Calamity : 45 s, ramené à 35 s).</summary>
+    /// <summary>Wiki: God Slayer Cooldown.txt — 35 s after the God Slayer dash (Calamity: 45 s, brought down to 35 s).</summary>
     public class GodSlayerCooldown : ArmorCooldownBuff
     {
         public override string CooldownID => GodSlayerDash.ID;
     }
 
-    /// <summary>Wiki: Tarragon Cloak Cooldown.txt — 30 s après Tarragon Cloak (Tarragon mêlée, Auric Tesla).</summary>
+    /// <summary>Wiki: Tarragon Cloak Cooldown.txt — 30 s after Tarragon Cloak (Tarragon melee, Auric Tesla).</summary>
     public class TarragonCloakCooldown : ArmorCooldownBuff
     {
         public override string CooldownID => TarragonCloak.ID;
     }
 
-    /// <summary>Wiki: Tarragon Immunity Cooldown.txt — 25 s après Tarragon Immunity (Tarragon voleur, Auric Tesla).</summary>
+    /// <summary>Wiki: Tarragon Immunity Cooldown.txt — 25 s after Tarragon Immunity (Tarragon rogue, Auric Tesla).</summary>
     public class TarragonImmunityCooldown : ArmorCooldownBuff
     {
         public override string CooldownID => TarragonImmunity.ID;
@@ -62,7 +62,7 @@ namespace CalamityFandom.Content.Buffs.Cooldowns
 
     public class ArmorCooldownPlayer : ModPlayer
     {
-        /// <summary>Recharge de la ruée de God Slayer : 45 s dans Calamity, 35 s sur la page.</summary>
+        /// <summary>God Slayer dash cooldown: 45 s in Calamity, 35 s on the page.</summary>
         public const int GodSlayerCalamity = 45 * 60, GodSlayerWiki = 35 * 60;
 
         public override void PostUpdate()

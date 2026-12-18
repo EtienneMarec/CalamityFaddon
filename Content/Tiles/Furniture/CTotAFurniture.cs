@@ -10,15 +10,15 @@ using Terraria.ObjectData;
 namespace CalamityFandom.Content.Tiles.Furniture
 {
     /// <summary>
-    /// Tables et établis des ensembles de meubles de « Calamity: Tales of the Aquatic » : les seuls meubles de ces
-    /// ensembles dont le wiki montre l'image posée. Une instance d'objet et de tuile par meuble (pas de classe par meuble).
-    /// Textures : tools/gen_ctota_furniture.py -> Assets/WikiFurniture/. Recettes : WikiRecipes (registres du wiki).
+    /// Tables and work benches of the "Calamity: Tales of the Aquatic" furniture sets: the only furniture of these
+    /// sets whose placed image the wiki shows. One item and tile instance per piece of furniture (no class per piece).
+    /// Textures: tools/gen_ctota_furniture.py -> Assets/WikiFurniture/. Recipes: WikiRecipes (wiki registers).
     /// Wiki: Tables _CTotA_.txt
     /// Wiki: Work Benches _CTotA_.txt
     /// </summary>
     public static class CTotAFurniture
     {
-        /// <summary>Ensembles de la page « Furniture Sets (CTotA) », dans l'ordre de tools/gen_ctota_furniture.py.</summary>
+        /// <summary>Sets from the "Furniture Sets (CTotA)" page, in the order of tools/gen_ctota_furniture.py.</summary>
         public static readonly string[] Sets =
         {
             "Skylac", "Bronze", "Meld", "Aeroplate", "Chaosplate", "Cinderplate", "Crystalplate", "Elumplate", "Lawplate",
@@ -56,7 +56,7 @@ namespace CalamityFandom.Content.Tiles.Furniture
 
         public override void SetDefaults()
         {
-            // Infobox des deux pages : use 14, auto, pile de 9999, sans valeur ; rareté « Varies » -> blanc [choix]
+            // Infobox of both pages: use 14, auto, stack of 9999, no value; rarity "Varies" -> white [choix]
             var size = ModContent.Request<Texture2D>(Texture).Size();
             Item.width = (int)size.X;
             Item.height = (int)size.Y;
@@ -89,7 +89,7 @@ namespace CalamityFandom.Content.Tiles.Furniture
 
         public override void SetStaticDefaults()
         {
-            // Comme les tables (3 × 2) et établis (2 × 1) du jeu : dessus solide, compte comme table pour les maisons
+            // Like the game's tables (3 × 2) and work benches (2 × 1): solid top, counts as a table for houses
             Main.tileTable[Type] = true;
             Main.tileSolidTop[Type] = true;
             Main.tileNoAttach[Type] = true;

@@ -14,12 +14,12 @@ using Terraria.ObjectData;
 namespace CalamityFandom.Content.Tiles.Flah
 {
     /// <summary>
-    /// Wiki: Flah.txt — herbe de Hardmode qui pousse sur la Brimstone Slag après Calamitas et Plantera (ou plantée avec des
-    /// Flah Seeds, aussi dans les Clay Pots et Planter Boxes). Fleurit pendant une Blood Moon ou une éclipse (flammes de
-    /// brimstone, lueur rouge vif) ; ne donne des graines (1 à 3) qu'en fleur.
-    /// [choix] Trois images (pousse, tige, fleur) : la fleur se cueille (1 Flah), en floraison elle donne aussi les graines.
-    /// [choix] Pousse naturelle : 1 chance sur 400 par mise à jour aléatoire d'un bloc de Brimstone Slag découvert, sans
-    /// autre Flah à moins de 4 blocs.
+    /// Wiki: Flah.txt — Hardmode grass that grows on Brimstone Slag after Calamitas and Plantera (or planted with
+    /// Flah Seeds, also in Clay Pots and Planter Boxes). Blooms during a Blood Moon or an eclipse (brimstone
+    /// flames, bright red glow); only drops seeds (1 to 3) when in bloom.
+    /// [choix] Three frames (sprout, stem, flower): the flower can be picked (1 Flah); in bloom it also drops the seeds.
+    /// [choix] Natural growth: 1 chance in 400 per random update of an exposed Brimstone Slag block, with no
+    /// other Flah within 4 blocks.
     /// </summary>
     public class FlahTile : ModTile
     {
@@ -104,7 +104,7 @@ namespace CalamityFandom.Content.Tiles.Flah
             int flah = ModContent.TryFind<ModItem>("CalamityFandom", "Flah", out var f) ? f.Type : 0;
             if (flah > 0)
                 yield return new Item(flah);
-            // Graines : en fleur, ou à la Staff of Regrowth / Axe of Regrowth sur une plante adulte (page Flah Seeds).
+            // Seeds: in bloom, or with the Staff of Regrowth / Axe of Regrowth on a grown plant (Flah Seeds page).
             Player player = Main.player[Player.FindClosest(new Vector2(i * 16, j * 16), 16, 16)];
             bool regrowth = player.HeldItem.type == ItemID.StaffofRegrowth || player.HeldItem.type == ItemID.AcornAxe;
             if (Blooming(tile) || regrowth)
@@ -113,8 +113,8 @@ namespace CalamityFandom.Content.Tiles.Flah
     }
 
     /// <summary>
-    /// Wiki: Flah Seeds.txt — se plantent sur la Brimstone Slag, dans les Clay Pots et les Planter Boxes ; 90 pièces d'argent.
-    /// Aussi dans le Flahr (5 à 15).
+    /// Wiki: Flah Seeds.txt — planted on Brimstone Slag, in Clay Pots and Planter Boxes; 90 silver coins.
+    /// Also in the Flahr (5 to 15).
     /// </summary>
     public class FlahSeeds : ModItem
     {
@@ -141,8 +141,8 @@ namespace CalamityFandom.Content.Tiles.Flah
     }
 
     /// <summary>
-    /// Wiki: Decayed Flahium.txt — déchet de l'Epilogue : les Flahium Bars deviennent du Decayed Flahium 72 minutes après
-    /// leur fabrication (Shimmer : Alloy Bar, recette du wiki).
+    /// Wiki: Decayed Flahium.txt — Epilogue waste: Flahium Bars become Decayed Flahium 72 minutes after
+    /// being crafted (Shimmer: Alloy Bar, wiki recipe).
     /// </summary>
     public class DecayedFlahium : ModItem
     {
@@ -161,14 +161,14 @@ namespace CalamityFandom.Content.Tiles.Flah
     }
 
     /// <summary>
-    /// Décomposition des Flahium Bars (page Decayed Flahium) : 72 minutes après la fabrication, la pile devient du Decayed
-    /// Flahium. [choix] Le temps ne compte que dans l'inventaire du joueur et au sol (pas dans les coffres) ; deux piles
-    /// d'âges différents gardent l'âge de la plus vieille.
+    /// Decay of Flahium Bars (Decayed Flahium page): 72 minutes after crafting, the stack becomes Decayed
+    /// Flahium. [choix] Time only counts in the player's inventory and on the ground (not in chests); two stacks
+    /// of different ages keep the age of the oldest.
     /// </summary>
     public class FlahiumDecay : GlobalItem
     {
         public const int DecayTicks = 72 * 60 * 60;
-        /// <summary>Dans les deux modes pour l'instant (décision en attente, docs/TESTS.md).</summary>
+        /// <summary>In both modes for now (decision pending, docs/TESTS.md).</summary>
         public static bool Enabled => true;
         public int Age;
 
@@ -212,7 +212,7 @@ namespace CalamityFandom.Content.Tiles.Flah
         }
     }
 
-    /// <summary>Flah sauvage : pousse sur la Brimstone Slag découverte après Calamitas et Plantera.</summary>
+    /// <summary>Wild Flah: grows on exposed Brimstone Slag after Calamitas and Plantera.</summary>
     public class FlahNaturalGrowth : GlobalTile
     {
         public override void RandomUpdate(int i, int j, int type)

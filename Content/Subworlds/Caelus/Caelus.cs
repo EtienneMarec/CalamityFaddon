@@ -17,20 +17,20 @@ using Terraria.WorldBuilding;
 namespace CalamityFandom.Content.Subworlds.Caelus
 {
     /// <summary>
-    /// Caelus (addon « Deimos, the Starborn Princess ») : dimension où l'on entre avec le Q.C.S.T.T. Un monde vide semé de
-    /// structures (planétoïdes, étoiles, météores, comètes, nuages, orbes, Aetherial Diamond, station de Draedon), chacune
-    /// à ses altitudes. Générée une fois ; à chaque entrée, de nouvelles structures apparaissent dans les espaces vides,
-    /// de nouvelles sortes selon l'avancement. Même largeur que le monde principal, 10 % moins haute. Gravité du haut de la
-    /// couche de l'espace ; objets lâchés immobiles ; toucher le bas du monde ou un Magic Mirror ramène au monde
-    /// principal. Souffle, vol, effets annulés, faune par altitude, Q.C.S.T.T. : CaelusRules.cs.
-    /// Luminous Altar et Aetherial Guardian, Olistene : Content/NPCs/Olistene/. TODO : planétoïdes de Pitchblende et Primordial Ore (Vision of the
-    /// Tyrant) ; Rendplate ; le soleil qui blanchit, la Depth Hair Dye, Martian Madness ; La Ruga au sommet.
+    /// Caelus ("Deimos, the Starborn Princess" addon): dimension entered with the Q.C.S.T.T. An empty world dotted with
+    /// structures (planetoids, stars, meteors, comets, clouds, orbs, Aetherial Diamond, Draedon station), each
+    /// at its own altitudes. Generated once; on each entry, new structures appear in empty spaces,
+    /// new kinds depending on progression. Same width as the main world, 10% shorter. Gravity of the top of the
+    /// space layer; dropped items stay still; touching the bottom of the world or a Magic Mirror brings you back to the main
+    /// world. Breath, flight, cancelled effects, wildlife by altitude, Q.C.S.T.T.: CaelusRules.cs.
+    /// Luminous Altar and Aetherial Guardian, Olistene: Content/NPCs/Olistene/. TODO: Pitchblende and Primordial Ore planetoids (Vision of the
+    /// Tyrant); Rendplate; the whitening sun, the Depth Hair Dye, Martian Madness; La Ruga at the top.
     /// Wiki: Caelus.txt
     /// </summary>
     public class Caelus : Subworld
     {
-        // [technique] Taille du monde principal recopiée en entrant (lue par SubworldLibrary avant la génération) ; à défaut,
-        // celle d'un monde moyen
+        // [technique] Main world size copied on entry (read by SubworldLibrary before generation); otherwise,
+        // that of a medium world
         public override int Width => MainSize("CalamityFandom.mainW", 4200);
         public override int Height => (int)(MainSize("CalamityFandom.mainH", 1200) * 0.9f);
 
@@ -53,7 +53,7 @@ namespace CalamityFandom.Content.Subworlds.Caelus
 
         public static bool Active => SubworldSystem.IsActive<Caelus>();
 
-        /// <summary>Altitude de la ligne <paramref name="y"/> : 0 en bas du monde, 1 en haut (tableau de la page).</summary>
+        /// <summary>Altitude of row <paramref name="y"/>: 0 at the bottom of the world, 1 at the top (table on the page).</summary>
         public static float Altitude(float y) => 1f - y / Main.maxTilesY;
 
         public override void CopyMainWorldData()
@@ -70,8 +70,8 @@ namespace CalamityFandom.Content.Subworlds.Caelus
         public override void CopySubworldData() => SubworldProgress.CopyBack();
         public override void ReadCopiedSubworldData() => SubworldProgress.ReadBack();
 
-        /// <summary>« When the subworld is entered various structures will be spawned in empty spaces » ; les Security
-        /// Chests débloqués par l'avancement se remplissent.</summary>
+        /// <summary>"When the subworld is entered various structures will be spawned in empty spaces"; the Security
+        /// Chests unlocked by progression fill up.</summary>
         public override void OnLoad()
         {
             if (Main.netMode == NetmodeID.MultiplayerClient)
@@ -81,21 +81,21 @@ namespace CalamityFandom.Content.Subworlds.Caelus
             CaelusSecurity.FillUnlocked();
         }
 
-        /// <summary>« Gravity is the same as the top of the space layer » (facteur 0,25 de Terraria) ; « items ... will
-        /// stay in place » : sans gravité.</summary>
+        /// <summary>"Gravity is the same as the top of the space layer" (Terraria's 0.25 factor); "items ... will
+        /// stay in place": no gravity.</summary>
         public override float GetGravity(Entity entity) => entity is Item ? 0f : 0.25f;
     }
 
-    /// <summary>Une sorte de structure : poids, altitudes (0 en bas, 1 en haut), condition d'avancement, constructeur
-    /// (renvoie false s'il n'a rien posé).</summary>
+    /// <summary>A kind of structure: weight, altitudes (0 at the bottom, 1 at the top), progression condition, builder
+    /// (returns false if it placed nothing).</summary>
     public record CaelusStructure(string Name, float Weight, float Low, float High, Func<bool> Unlocked, Func<Point, UnifiedRandom, bool> Build);
 
     public static class CaelusGen
     {
         private static int W = 4200, H = 1080;
 
-        // [choix] Une structure pour 13 000 cases à la création (environ 330 dans un monde moyen) ; un quatorzième de plus à
-        // chaque entrée (si la place le permet)
+        // [choix] One structure per 13,000 tiles at creation (about 330 in a medium world); one fourteenth more on
+        // each entry (if there is room)
         public static int Initial => W * H / 13000;
         public static int PerEntry => Math.Max(10, Initial / 14);
 
@@ -105,7 +105,7 @@ namespace CalamityFandom.Content.Subworlds.Caelus
             H = h;
         }
 
-        /// <summary>Tuile posée par l'objet du wiki de ce nom, sinon son bloc de matériau (-1 si rien).</summary>
+        /// <summary>Tile placed by the wiki item of that name, otherwise its material block (-1 if none).</summary>
         public static int TileOf(string name)
         {
             int item = WikiRecipes.ResolveItem(name);
@@ -125,7 +125,7 @@ namespace CalamityFandom.Content.Subworlds.Caelus
         {
             progress.Message = "Scattering Caelus";
             SetSize(w, h);
-            // Tout le monde est « au-dessus de la surface » : plein jour, pas de fond de grotte
+            // The whole world is "above the surface": full daylight, no cave background
             Main.worldSurface = H - 20;
             Main.rockLayer = H - 10;
             for (int x = 0; x < W; x++)
@@ -133,7 +133,7 @@ namespace CalamityFandom.Content.Subworlds.Caelus
                     Main.tile[x, y].ClearEverything();
             CaelusSecurity.Pending.Clear();
             var rand = WorldGen.genRand;
-            // [choix] Arrivée : un nuage au centre, sous les 7,5 % d'altitude (on y respire), au-dessus du bord du bas
+            // [choix] Arrival: a cloud in the center, below 7.5% altitude (breathable there), above the bottom edge
             int sx = W / 2, sy = H - 75;
             Cloud(new Point(sx, sy), rand, 22, 5, false);
             Main.spawnTileX = sx;
@@ -141,13 +141,13 @@ namespace CalamityFandom.Content.Subworlds.Caelus
             while (Main.spawnTileY < sy + 6 && !Main.tile[sx, Main.spawnTileY].HasTile)
                 Main.spawnTileY++;
             Main.spawnTileY--;
-            // Structures uniques : l'Aetherial Diamond au centre, la station vers 65 %
+            // Unique structures: the Aetherial Diamond in the center, the station around 65%
             AetherialDiamond(new Point(W / 2, H / 2), rand);
             BioCenterStation(new Point(W / 2 + (rand.NextBool() ? 1 : -1) * rand.Next(W / 8, W / 4), (int)AltY(0.65f)), rand);
             AddStructures(rand, Initial);
         }
 
-        /// <summary>Pose jusqu'à <paramref name="count"/> structures débloquées dans des espaces vides, à leurs altitudes.</summary>
+        /// <summary>Places up to <paramref name="count"/> unlocked structures in empty spaces, at their altitudes.</summary>
         public static int AddStructures(UnifiedRandom rand, int count)
         {
             var kinds = Kinds.Where(k => k.Unlocked()).ToList();
@@ -199,16 +199,16 @@ namespace CalamityFandom.Content.Subworlds.Caelus
             return true;
         }
 
-        // Avancement : drapeaux recopiés du monde principal
+        // Progression: flags copied from the main world
         private static bool Always() => true;
         public static bool EvilBoss() => DownedBossSystem.downedHiveMind || DownedBossSystem.downedPerforator;
         private static int MechCount() => (NPC.downedMechBoss1 ? 1 : 0) + (NPC.downedMechBoss2 ? 1 : 0) + (NPC.downedMechBoss3 ? 1 : 0);
 
         /// <summary>
-        /// Structures de la page (section Structures) et altitudes du tableau des Notes : nuages en bas (sous 10 %),
-        /// planétoïdes de Life Crystal et de minerai jusqu'à 35 %, météores et comètes de 12,5 à 90 %, étoiles et orbes au-dessus
-        /// de 20 %, planétoïdes de Luminite jusqu'à 45 %. [choix] Poids, tailles et bornes basses non données (planétoïdes dès
-        /// 10 %, Luminite dès 15 %).
+        /// Structures from the page (Structures section) and altitudes from the Notes table: clouds at the bottom (below 10%),
+        /// Life Crystal and ore planetoids up to 35%, meteors and comets from 12.5 to 90%, stars and orbs above
+        /// 20%, Luminite planetoids up to 45%. [choix] Weights, sizes and lower bounds not given (planetoids from
+        /// 10%, Luminite from 15%).
         /// </summary>
         public static readonly List<CaelusStructure> Kinds = new()
         {
@@ -261,7 +261,7 @@ namespace CalamityFandom.Content.Subworlds.Caelus
                         WorldGen.SquareTileFrame(x, y, false);
         }
 
-        /// <summary>Veines d'une liste de tuiles, seulement sur des cases pleines (et pas sur <paramref name="keep"/>).</summary>
+        /// <summary>Veins from a list of tiles, only on solid tiles (and not on <paramref name="keep"/>).</summary>
         private static void Veins(Point p, UnifiedRandom r, int rx, int ry, int count, int[] tiles, int keep = -1)
         {
             tiles = tiles.Where(t => t >= 0).ToArray();
@@ -286,8 +286,8 @@ namespace CalamityFandom.Content.Subworlds.Caelus
 
         // ------------------------------------------------------------------ structures
 
-        /// <summary>« Clouds are small structures that generate towards the bottom » : Cloud, Rain Cloud ou Snow Cloud,
-        /// Cloud Wall, parfois de l'eau ; Aerialite Ore après The Hive Mind / The Perforators.</summary>
+        /// <summary>"Clouds are small structures that generate towards the bottom": Cloud, Rain Cloud or Snow Cloud,
+        /// Cloud Wall, sometimes water; Aerialite Ore after The Hive Mind / The Perforators.</summary>
         public static bool Cloud(Point p, UnifiedRandom r, int rx, int ry, bool pond)
         {
             int cloud = TileOf("Cloud"), core = TileOf(r.NextBool() ? "Rain Cloud" : "Snow Cloud"), wall = WallOf("Cloud Wall");
@@ -315,8 +315,8 @@ namespace CalamityFandom.Content.Subworlds.Caelus
             TileID.LavaMoss, TileID.KryptonMoss, TileID.XenonMoss, TileID.ArgonMoss, TileID.VioletMoss };
         private static readonly int[] Gems = { TileID.Amethyst, TileID.Topaz, TileID.Sapphire, TileID.Emerald, TileID.Ruby, TileID.Diamond };
 
-        /// <summary>Life Crystal Planetoid : pierre couverte d'une mousse au hasard, Life Crystal dans une loge de Gold ou
-        /// Platinum Brick (et leur mur), souvent un amas d'une gemme.</summary>
+        /// <summary>Life Crystal Planetoid: stone covered with a random moss, Life Crystal in a Gold or
+        /// Platinum Brick alcove (and their wall), often a cluster of one gem.</summary>
         private static bool LifeCrystalPlanetoid(Point p, UnifiedRandom r)
         {
             int radius = r.Next(7, 11), moss = Mosses[r.Next(Mosses.Length)];
@@ -326,7 +326,7 @@ namespace CalamityFandom.Content.Subworlds.Caelus
                 for (int dy = -radius; dy <= radius; dy++)
                     if (InBlob(dx, dy, radius, radius, r))
                         Set(p.X + dx, p.Y + dy, TileID.Stone);
-            // Mousse sur les cases à l'air libre
+            // Moss on tiles exposed to air
             for (int dx = -radius - 1; dx <= radius + 1; dx++)
                 for (int dy = -radius - 1; dy <= radius + 1; dy++)
                 {
@@ -340,7 +340,7 @@ namespace CalamityFandom.Content.Subworlds.Caelus
                 int gem = Gems[r.Next(Gems.Length)];
                 Veins(new Point(p.X, p.Y + radius / 3), r, radius / 2, radius / 2, 3, new[] { gem }, moss);
             }
-            // Loge de 4 × 4 : briques, mur derrière, Life Crystal de 2 × 2 au milieu
+            // 4 × 4 alcove: bricks, wall behind, 2 × 2 Life Crystal in the middle
             for (int dx = -2; dx <= 1; dx++)
                 for (int dy = -2; dy <= 1; dy++)
                 {
@@ -365,8 +365,8 @@ namespace CalamityFandom.Content.Subworlds.Caelus
             return true;
         }
 
-        /// <summary>Ore Planetoid « with extra ores » : terre dehors, pierre dedans, beaucoup de veines ; minerais selon
-        /// l'avancement (liste de la page).</summary>
+        /// <summary>Ore Planetoid "with extra ores": dirt outside, stone inside, many veins; ores depending on
+        /// progression (list on the page).</summary>
         private static bool OrePlanetoid(Point p, UnifiedRandom r)
         {
             int radius = r.Next(11, 18);
@@ -388,8 +388,8 @@ namespace CalamityFandom.Content.Subworlds.Caelus
             return true;
         }
 
-        /// <summary>Distance du centre au bord d'une étoile à 5 branches (rayons <paramref name="outer"/> et
-        /// <paramref name="inner"/>) dans la direction <paramref name="angle"/>.</summary>
+        /// <summary>Distance from the center to the edge of a 5-pointed star (radii <paramref name="outer"/> and
+        /// <paramref name="inner"/>) in direction <paramref name="angle"/>.</summary>
         private static float StarRadius(float angle, float rotation, float outer, float inner)
         {
             float seg = MathHelper.TwoPi / 5f, half = seg / 2f;
@@ -401,9 +401,9 @@ namespace CalamityFandom.Content.Subworlds.Caelus
             return (p0.X * e.Y - p0.Y * e.X) / (dir.X * e.Y - dir.Y * e.X);
         }
 
-        /// <summary>Étoile : croûte d'une matière, remplie d'une autre, mur de pierre ; cinq variantes selon l'avancement
-        /// (Meteorite / Compressed Mana, Stardust / Astral Ore, Brimstone Slag / Charred Ore, Abyss Gravel / Scoria Ore et
-        /// eau, Astral Ore / Meld Blob).</summary>
+        /// <summary>Star: crust of one material, filled with another, stone wall; five variants depending on progression
+        /// (Meteorite / Compressed Mana, Stardust / Astral Ore, Brimstone Slag / Charred Ore, Abyss Gravel / Scoria Ore and
+        /// water, Astral Ore / Meld Blob).</summary>
         private static bool Star(Point p, UnifiedRandom r)
         {
             var variants = new List<(string crust, string fill, bool water)> { ("Meteorite", "Compressed Mana", false) };
@@ -436,7 +436,7 @@ namespace CalamityFandom.Content.Subworlds.Caelus
             return true;
         }
 
-        /// <summary>Météore : Meteorite et Hellstone autour d'une poche de lave, mur de pierre ; Bloodstone après
+        /// <summary>Meteor: Meteorite and Hellstone around a lava pocket, stone wall; Bloodstone after
         /// Providence.</summary>
         private static bool Meteor(Point p, UnifiedRandom r)
         {
@@ -459,8 +459,8 @@ namespace CalamityFandom.Content.Subworlds.Caelus
             return true;
         }
 
-        /// <summary>Comète : boule de glace (Ice Wall) au cœur d'eau, avec une traîne ; après Cryogen l'eau peut être du
-        /// Cryonic Ore ; après Calamitas Clone, Lumenyl, Depth Cells et Tenebris au centre de l'eau.</summary>
+        /// <summary>Comet: ice ball (Ice Wall) with a water core, with a tail; after Cryogen the water can be
+        /// Cryonic Ore; after Calamitas Clone, Lumenyl, Depth Cells and Tenebris in the center of the water.</summary>
         private static bool Comet(Point p, UnifiedRandom r)
         {
             int radius = r.Next(5, 9), ice = TileID.IceBlock, wall = WallOf("Ice Wall");
@@ -502,8 +502,8 @@ namespace CalamityFandom.Content.Subworlds.Caelus
             return true;
         }
 
-        /// <summary>Orbe : petit cercle « entirely composed of various crafting materials » (un seul matériau au hasard parmi
-        /// ceux débloqués).</summary>
+        /// <summary>Orb: small circle "entirely composed of various crafting materials" (a single random material among
+        /// the unlocked ones).</summary>
         private static bool Orb(Point p, UnifiedRandom r)
         {
             var materials = new List<string> { "Astral Ore", "Essence of Babil", "Essence of Chaos", "Essence of Crystal", "Essence of Eleum",
@@ -524,8 +524,8 @@ namespace CalamityFandom.Content.Subworlds.Caelus
             return true;
         }
 
-        /// <summary>Planétoïde de Luminite (Godseeker Mode) avec Cosmilite Slag, Meld Blobs, Exodium Cluster et blocs de
-        /// fragments lunaires.</summary>
+        /// <summary>Luminite planetoid (Godseeker Mode) with Cosmilite Slag, Meld Blobs, Exodium Cluster and lunar
+        /// fragment blocks.</summary>
         private static bool LuminitePlanetoid(Point p, UnifiedRandom r)
         {
             int radius = r.Next(10, 17), luminite = TileID.LunarOre;
@@ -539,8 +539,8 @@ namespace CalamityFandom.Content.Subworlds.Caelus
             return true;
         }
 
-        /// <summary>Aetherial Diamond : losange creux d'Aetherium Brick (et leur mur) rempli de shimmer, au centre du monde.
-        /// Le Luminous Altar (Olistene) est posé au sommet, sur un petit palier de briques.</summary>
+        /// <summary>Aetherial Diamond: hollow diamond of Aetherium Brick (and their wall) filled with shimmer, in the center of the world.
+        /// The Luminous Altar (Olistene) is placed at the top, on a small brick ledge.</summary>
         public static bool AetherialDiamond(Point p, UnifiedRandom r)
         {
             int brick = TileOf("Aetherium Brick"), wall = WallOf("Aetherium Brick Wall");
@@ -562,7 +562,7 @@ namespace CalamityFandom.Content.Subworlds.Caelus
                     }
                     SetWall(p.X + dx, p.Y + dy, wall);
                 }
-            // Palier de 5 briques au sommet et Luminous Altar (3 × 2) dessus
+            // 5-brick ledge at the top and Luminous Altar (3 × 2) on it
             for (int dx = -2; dx <= 2; dx++)
                 Set(p.X + dx, p.Y - R, brick);
             NPCs.Olistene.LuminousAltarTile.PlaceAt(p.X - 1, p.Y - R - 2);
@@ -571,10 +571,10 @@ namespace CalamityFandom.Content.Subworlds.Caelus
         }
 
         /// <summary>
-        /// Caelus Bio-center Space Station : grand laboratoire de Draedon (placage, panneaux, chevrons de danger, tuyaux,
-        /// poutres, piliers, Endoplate), mobilier de laboratoire, une salle de lave fermée et des Security Chests verrouillés
-        /// qui s'ouvrent avec l'avancement (<see cref="CaelusSecurity"/>). Pas de Schematics ni de Draedon's Logs.
-        /// [choix] 96 × 36 cases sur trois étages reliés par des trappes ; Rendplate absent (sans page).
+        /// Caelus Bio-center Space Station: large Draedon laboratory (plating, panels, hazard chevrons, pipes,
+        /// beams, pillars, Endoplate), laboratory furniture, a closed lava room and locked Security Chests
+        /// that open with progression (<see cref="CaelusSecurity"/>). No Schematics or Draedon's Logs.
+        /// [choix] 96 × 36 tiles on three floors linked by trapdoors; Rendplate missing (no page).
         /// </summary>
         public static bool BioCenterStation(Point p, UnifiedRandom r)
         {
@@ -605,7 +605,7 @@ namespace CalamityFandom.Content.Subworlds.Caelus
                         SetWall(x, y, wall > 0 ? wall : wallPlating);
                     }
                 }
-            // Endoplate sur le toit, trappes entre les étages (alternées), portes aux deux bouts du rez-de-chaussée
+            // Endoplate on the roof, trapdoors between floors (alternating), doors at both ends of the ground floor
             if (endo >= 0)
                 for (int x = x0 + 3; x < x0 + Wd - 3; x += 2)
                     Set(x, y0 - 1, endo);
@@ -627,7 +627,7 @@ namespace CalamityFandom.Content.Subworlds.Caelus
                 WorldGen.PlaceTile(x0 + 1, y0 + Ht - 3, ContentSamples.ItemsByType[doorItem].createTile, true, true);
                 WorldGen.PlaceTile(x0 + Wd - 2, y0 + Ht - 3, ContentSamples.ItemsByType[doorItem].createTile, true, true);
             }
-            // Salle de lave fermée (étage du bas, au milieu) derrière une vitre de placage
+            // Closed lava room (bottom floor, in the middle) behind a plating window
             int lavaX = x0 + Wd / 2 - 6, lavaBottom = y0 + Ht - 3;
             for (int x = lavaX - 1; x <= lavaX + 12; x++)
                 Set(x, lavaBottom - 4, plating);
@@ -639,7 +639,7 @@ namespace CalamityFandom.Content.Subworlds.Caelus
             for (int x = lavaX; x < lavaX + 12; x++)
                 for (int y = lavaBottom - 3; y <= lavaBottom; y++)
                     Liquid(x, y, LiquidID.Lava);
-            // Mobilier et coffres sur chaque étage
+            // Furniture and chests on each floor
             string[] furniture = { "CalamityMod/LaboratoryConsoleItem", "CalamityMod/LaboratoryContainmentBoxItem", "CalamityMod/LaboratoryDisplayItem",
                 "CalamityMod/LaboratoryElectricPanelItem", "CalamityMod/LaboratoryScreenItem", "CalamityMod/LaboratoryServerItem",
                 "CalamityMod/LaboratoryTerminalItem", "CalamityMod/ReinforcedCrateItem" };
@@ -658,7 +658,7 @@ namespace CalamityFandom.Content.Subworlds.Caelus
                     if (item > 0)
                         WorldGen.PlaceTile(x, floorY, ContentSamples.ItemsByType[item].createTile, true, true, -1, ContentSamples.ItemsByType[item].placeStyle);
                 }
-                // Deux Security Chests par étage, du moins au plus avancé
+                // Two Security Chests per floor, from least to most advanced
                 foreach (int cx in new[] { x0 + 14 + level * 3, x0 + Wd - 18 - level * 3 })
                 {
                     if (security <= 0 || tier >= CaelusSecurity.Tiers.Length)
@@ -683,10 +683,10 @@ namespace CalamityFandom.Content.Subworlds.Caelus
     }
 
     /// <summary>
-    /// Security Chests de la station : « many useful items in locked chests that can be opened as you progress ».
-    /// [choix] Six coffres en six paliers (toujours, Hardmode, un Mechanical Boss, Moon Lord, Providence, Devourer of
-    /// Gods) ; un coffre encore verrouillé se referme aussitôt ouvert, avec un message ; il se remplit en entrant dans
-    /// Caelus une fois le palier atteint.
+    /// The station's Security Chests: "many useful items in locked chests that can be opened as you progress".
+    /// [choix] Six chests in six tiers (always, Hardmode, one Mechanical Boss, Moon Lord, Providence, Devourer of
+    /// Gods); a still-locked chest closes as soon as it is opened, with a message; it fills up when entering
+    /// Caelus once the tier is reached.
     /// </summary>
     public class CaelusSecurity : ModSystem
     {
@@ -739,7 +739,7 @@ namespace CalamityFandom.Content.Subworlds.Caelus
                 Pending[new Point(r.ReadInt32(), r.ReadInt32())] = r.ReadInt32();
         }
 
-        /// <summary>Remplit les coffres dont le palier est atteint et les retire de la liste.</summary>
+        /// <summary>Fills the chests whose tier is reached and removes them from the list.</summary>
         public static void FillUnlocked()
         {
             var rand = Main.rand ?? new UnifiedRandom();
@@ -764,7 +764,7 @@ namespace CalamityFandom.Content.Subworlds.Caelus
             }
         }
 
-        /// <summary>Palier d'un coffre encore verrouillé (-1 s'il ne l'est pas).</summary>
+        /// <summary>Tier of a still-locked chest (-1 if it isn't locked).</summary>
         public static int LockedTier(int chest)
         {
             if (chest < 0 || Main.chest[chest] == null)

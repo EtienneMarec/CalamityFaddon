@@ -12,22 +12,22 @@ using Terraria.WorldBuilding;
 
 namespace CalamityFandom.Content.Subworlds.TheVoid
 {
-    /// <summary>Zones de The Void, de haut en bas (page The Void).</summary>
+    /// <summary>Zones of The Void, from top to bottom (The Void page).</summary>
     public enum VoidZone { Overgrowth, RockPools, Cliffs, PureDark, Nest }
 
     /// <summary>
-    /// The Void : dimension (SubworldLibrary) où l'on entre par un Cave Entrance. Une immense grotte de Sallowrack en
-    /// quatre zones reliées par des tunnels sinueux (Overgrowth, Rock Pools, Cliffs, The pure dark), avec de nombreuses
-    /// impasses et un seul chemin vers The Nest, la salle vide du fond. Génération : <see cref="VoidGen"/> ; règles
-    /// (lumières éteintes, liquides, miroirs, ennemis) : VoidRules.cs.
-    /// TODO : le noir total hors de la lumière directe (même luminosité relevée), la Void Queen.
+    /// The Void: dimension (SubworldLibrary) entered through a Cave Entrance. A huge Sallowrack cave in
+    /// four zones linked by winding tunnels (Overgrowth, Rock Pools, Cliffs, The pure dark), with many
+    /// dead ends and a single path to The Nest, the empty room at the bottom. Generation: <see cref="VoidGen"/>; rules
+    /// (lights out, liquids, mirrors, enemies): VoidRules.cs.
+    /// TODO: total darkness outside direct light (even with raised brightness), the Void Queen.
     /// Wiki: The Void.txt
     /// Wiki: The pure dark.txt
     /// </summary>
     public class TheVoid : Subworld
     {
         public const int W = 1200, H = 1800;
-        // [choix] Hauteurs des zones (lignes de tuiles)
+        // [choix] Zone heights (tile rows)
         public const int OvergrowthTop = 40, RockPoolsTop = 400, CliffsTop = 760, PureDarkTop = 1120, NestTop = 1560, NestBottom = 1690;
         public const int NestHalfWidth = 180;
 
@@ -40,7 +40,7 @@ namespace CalamityFandom.Content.Subworlds.TheVoid
         public override void OnEnter() => SubworldSystem.hideUnderworld = true;
         public override void OnExit() => SubworldSystem.hideUnderworld = false;
 
-        /// <summary>Avancement du monde principal (SubworldProgress) : utile aux apparitions de The pure dark.</summary>
+        /// <summary>Main world progression (SubworldProgress): used by The pure dark's spawns.</summary>
         public override void CopyMainWorldData() => SubworldProgress.Copy();
         public override void ReadCopiedMainWorldData() => SubworldProgress.Read();
         public override void CopySubworldData() => SubworldProgress.CopyBack();
@@ -65,7 +65,7 @@ namespace CalamityFandom.Content.Subworlds.TheVoid
             progress.Message = "Carving the Void";
             rand = WorldGen.genRand;
             rock = (ushort)ModContent.Find<ModTile>("CalamityFandom/SallowrackTile").Type;
-            // Tout est souterrain : pas de ciel, aucune lumière ambiante
+            // Everything is underground: no sky, no ambient light
             Main.worldSurface = 1;
             Main.rockLayer = 2;
             for (int x = 0; x < TheVoid.W; x++)
@@ -77,13 +77,13 @@ namespace CalamityFandom.Content.Subworlds.TheVoid
                     t.TileType = rock;
                 }
 
-            // Salle d'arrivée et Cave Entrance (le joueur apparaît devant)
+            // Arrival room and Cave Entrance (the player appears in front of it)
             int ex = TheVoid.W / 2, ey = 54;
             CarveRect(ex - 16, ey - 11, 32, 12);
             Main.spawnTileX = ex + 4;
             Main.spawnTileY = ey + 1;
 
-            // Chemin principal : un seul, jusqu'au Nest
+            // Main path: only one, down to the Nest
             int chasmX = rand.Next(320, TheVoid.W - 320);
             var path = new List<Point>
             {
@@ -112,11 +112,11 @@ namespace CalamityFandom.Content.Subworlds.TheVoid
             PureDark(dark);
             progress.Message = "Hollowing the Nest";
             Nest();
-            // Le chemin principal reste ouvert malgré les corniches, pointes et maisons posées par-dessus
+            // The main path stays open despite the ledges, spikes and houses placed over it
             foreach (Point p in mainPath)
                 CarveCircle(p.X, p.Y, 2);
             PaleMoss();
-            // Cave Entrance en dernier (les tunnels l'auraient entamé), posé sur le sol de la salle d'arrivée
+            // Cave Entrance last (the tunnels would have cut into it), placed on the arrival room's floor
             CarveRect(ex - 16, ey - 11, 32, 12);
             CaveEntranceTile.PlaceAt(ex - 2, ey - 3);
         }
@@ -160,7 +160,7 @@ namespace CalamityFandom.Content.Subworlds.TheVoid
                     Clear(x, y);
         }
 
-        /// <summary>Tunnel sinueux de a vers b (marche aléatoire attirée par la cible) ; renvoie les points parcourus.</summary>
+        /// <summary>Winding tunnel from a to b (random walk drawn toward the target); returns the points visited.</summary>
         private static List<Point> Tunnel(Point a, Point b, int rMin, int rMax, int maxY = int.MaxValue, List<Point> everyStep = null)
         {
             var points = new List<Point>();
@@ -181,7 +181,7 @@ namespace CalamityFandom.Content.Subworlds.TheVoid
             return points;
         }
 
-        /// <summary>Grottes d'une zone, chacune reliée au chemin principal par une branche (qui peut se perdre en impasse).</summary>
+        /// <summary>Caves of a zone, each linked to the main path by a branch (which can end in a dead end).</summary>
         private static List<Rectangle> Caves(List<Point> trail, int top, int bottom, int count, int rxMin, int rxMax, int ryMin, int ryMax, bool deadEnds)
         {
             var caves = new List<Rectangle>();
@@ -196,14 +196,14 @@ namespace CalamityFandom.Content.Subworlds.TheVoid
                 int rx = rand.Next(rxMin, rxMax + 1), ry = rand.Next(ryMin, ryMax + 1);
                 CarveEllipse(to.X, to.Y, rx, ry);
                 caves.Add(new Rectangle(to.X - rx, to.Y - ry, rx * 2, ry * 2));
-                // Impasses : branches qui ne mènent nulle part
+                // Dead ends: branches that lead nowhere
                 if (deadEnds || rand.NextBool(2))
                     Tunnel(to, new Point(Math.Clamp(to.X + rand.Next(-120, 121), 60, TheVoid.W - 60), rand.Next(top, bottom)), 2, 3, bottom);
             }
             return caves;
         }
 
-        /// <summary>Rock Pools : toute la zone est noyée, sauf le haut de chaque grotte (criques pour reprendre son souffle).</summary>
+        /// <summary>Rock Pools: the whole zone is flooded, except the top of each cave (coves to catch your breath).</summary>
         private static void Flood(List<Rectangle> pools)
         {
             for (int x = 10; x < TheVoid.W - 10; x++)
@@ -222,7 +222,7 @@ namespace CalamityFandom.Content.Subworlds.TheVoid
                             Main.tile[x, y].LiquidAmount = 0;
         }
 
-        /// <summary>Cliffs : un ravin vertical aux parois irrégulières, avec corniches, stalagmites et stalactites.</summary>
+        /// <summary>Cliffs: a vertical ravine with irregular walls, with ledges, stalagmites and stalactites.</summary>
         private static void Cliffs(int cx)
         {
             float center = cx;
@@ -233,7 +233,7 @@ namespace CalamityFandom.Content.Subworlds.TheVoid
                 for (int x = (int)center - half; x <= (int)center + half; x++)
                     Clear(x, y);
             }
-            // Corniches accrochées à une paroi (un passage reste libre de l'autre côté)
+            // Ledges hanging from one wall (a passage stays free on the other side)
             for (int y = TheVoid.CliffsTop + 30; y < TheVoid.PureDarkTop - 30; y += rand.Next(30, 55))
             {
                 bool left = rand.NextBool();
@@ -252,7 +252,7 @@ namespace CalamityFandom.Content.Subworlds.TheVoid
                     Spike(sx + rand.Next(-3, 4), y + thick, 1, rand.Next(4, 12));
                 }
             }
-            // Stalactites du plafond des parois
+            // Stalactites from the ceiling of the walls
             for (int i = 0; i < 70; i++)
             {
                 int x = rand.Next(60, TheVoid.W - 60), y = rand.Next(TheVoid.CliffsTop, TheVoid.PureDarkTop);
@@ -273,7 +273,7 @@ namespace CalamityFandom.Content.Subworlds.TheVoid
             t.LiquidAmount = 0;
         }
 
-        /// <summary>Pointe triangulaire verticale (dir = -1 vers le haut, 1 vers le bas).</summary>
+        /// <summary>Vertical triangular spike (dir = -1 upward, 1 downward).</summary>
         private static void Spike(int x, int y, int dir, int length)
         {
             for (int k = 0; k < length; k++)
@@ -284,12 +284,12 @@ namespace CalamityFandom.Content.Subworlds.TheVoid
             }
         }
 
-        /// <summary>The pure dark : grottes, taches de sable et maisons en ruine (coffres).</summary>
+        /// <summary>The pure dark: caves, sand patches and ruined houses (chests).</summary>
         private static void PureDark(List<Rectangle> caves)
         {
             foreach (var c in caves)
             {
-                // Sable posé sur la roche du fond (stable)
+                // Sand placed on the floor rock (stable)
                 if (rand.NextBool(2))
                     for (int x = c.Left; x <= c.Right; x++)
                         for (int y = c.Center.Y; y <= c.Bottom + 3; y++)
@@ -327,12 +327,12 @@ namespace CalamityFandom.Content.Subworlds.TheVoid
                         t.TileType = y == y0 + h - 1 ? TileID.GrayBrick : (rand.NextBool(3) ? TileID.WoodBlock : TileID.GrayBrick);
                     }
                 }
-            // Coffre posé sur le sol de la maison
+            // Chest placed on the house floor
             int cx = x0 + rand.Next(3, w - 5), cy = y0 + h - 2;
             int index = WorldGen.PlaceChest(cx, cy, TileID.Containers, false, 0);
             if (index < 0)
                 return;
-            // [choix] Butin modeste, utile dans le noir
+            // [choix] Modest loot, useful in the dark
             var loot = new List<(int type, int min, int max)>
             {
                 (ItemID.NightOwlPotion, 2, 4), (ItemID.ShinePotion, 1, 3), (ItemID.SpelunkerPotion, 1, 2),
@@ -349,7 +349,7 @@ namespace CalamityFandom.Content.Subworlds.TheVoid
             }
         }
 
-        /// <summary>The Nest : grande salle presque vide au fond du monde, arène du boss de The Void.</summary>
+        /// <summary>The Nest: large, nearly empty room at the bottom of the world, arena of The Void's boss.</summary>
         private static void Nest()
         {
             int cx = TheVoid.W / 2;
@@ -364,7 +364,7 @@ namespace CalamityFandom.Content.Subworlds.TheVoid
                 }
         }
 
-        /// <summary>Overgrowth : la Sallowrack exposée se couvre de Pale Moss.</summary>
+        /// <summary>Overgrowth: exposed Sallowrack gets covered in Pale Moss.</summary>
         private static void PaleMoss()
         {
             if (!ModContent.TryFind<ModTile>("CalamityFandom/PaleMossTile", out var moss))

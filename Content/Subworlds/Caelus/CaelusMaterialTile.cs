@@ -11,15 +11,15 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Subworlds.Caelus
 {
     /// <summary>
-    /// Bloc d'un matériau qui ne se pose pas (Meld Blob, Bloodstone, essences...) : la page Caelus fait des structures
-    /// « entièrement composées de matériaux » (Orbs) ou remplies de Meld Blobs, Bloodstone, Lumenyl. [choix] Un bloc par
-    /// matériau, texture de la pierre teintée de la couleur du matériau ; le casser donne le matériau. Utilisé seulement
-    /// quand le nom du wiki ne pose pas déjà une tuile (<see cref="CaelusGen.TileOf"/>).
+    /// Block of a material that can't be placed (Meld Blob, Bloodstone, essences...): the Caelus page has structures
+    /// "entirely composed of materials" (Orbs) or filled with Meld Blobs, Bloodstone, Lumenyl. [choix] One block per
+    /// material, stone texture tinted with the material's color; breaking it gives the material. Only used
+    /// when the wiki name doesn't already place a tile (<see cref="CaelusGen.TileOf"/>).
     /// </summary>
     [Autoload(false)]
     public class CaelusMaterialTile : ModTile
     {
-        /// <summary>Matériaux et leur couleur ([choix]).</summary>
+        /// <summary>Materials and their color ([choix]).</summary>
         public static readonly (string name, Color color)[] Materials =
         {
             ("Meld Blob", new Color(90, 200, 255)),
@@ -67,7 +67,7 @@ namespace CalamityFandom.Content.Subworlds.Caelus
                 mod.AddContent(new CaelusMaterialTile(name, color));
         }
 
-        /// <summary>Tuile du bloc de ce matériau (-1 si ce n'est pas un des matériaux).</summary>
+        /// <summary>Tile of this material's block (-1 if it isn't one of the materials).</summary>
         public static int TypeOf(string material) =>
             ModContent.TryFind<ModTile>("CalamityFandom/" + Ident(material), out var tile) ? tile.Type : -1;
 

@@ -12,18 +12,18 @@ using Terraria.ObjectData;
 namespace CalamityFandom.Content.Subworlds.TheVoid
 {
     /// <summary>
-    /// Règles de The Void (page The Void) et Cave Entrance du monde principal.
-    /// - Lumières : toute source posée s'éteint 8 s plus tard (torches, bougies, lampes, lanternes, candélabres, lustres,
-    ///   feux de camp... basculés comme par un fil) ; les blocs lumineux sont détruits.
-    /// - Lave et shimmer durcissent aussitôt (obsidienne, Aetherium).
-    /// - Le Magic Mirror et ses améliorations (et la Recall Potion, [choix]) font sortir de The Void.
-    /// - Monde principal : un Cave Entrance caché dans la roche des cavernes, posé une fois (anciens mondes compris).
+    /// Rules of The Void (The Void page) and the main world's Cave Entrance.
+    /// - Lights: any placed source goes out 8 s later (torches, candles, lamps, lanterns, candelabras, chandeliers,
+    ///   campfires... toggled as if by a wire); glowing blocks are destroyed.
+    /// - Lava and shimmer harden immediately (obsidian, Aetherium).
+    /// - The Magic Mirror and its upgrades (and the Recall Potion, [choix]) take you out of The Void.
+    /// - Main world: a Cave Entrance hidden in cavern rock, placed once (old worlds included).
     /// </summary>
     public class VoidSystem : ModSystem
     {
-        /// <summary>Coin haut gauche du Cave Entrance du monde principal (0, 0 : pas encore posé).</summary>
+        /// <summary>Top-left corner of the main world's Cave Entrance (0, 0: not placed yet).</summary>
         public static Point Entrance;
-        /// <summary>Mis par le Cave Entrance de The Void : au retour, le joueur apparaît devant celui du monde.</summary>
+        /// <summary>Set by The Void's Cave Entrance: on return, the player appears in front of the world's.</summary>
         public static bool ReturnToEntrance;
 
         private static readonly List<(Point pos, int type, uint tick)> lights = new();
@@ -79,7 +79,7 @@ namespace CalamityFandom.Content.Subworlds.TheVoid
             }
         }
 
-        /// <summary>Éteint la source de lumière en (i, j) comme le ferait un fil ; détruit un bloc lumineux.</summary>
+        /// <summary>Turns off the light source at (i, j) as a wire would; destroys a glowing block.</summary>
         public static void PutOut(int i, int j, Tile t)
         {
             bool? off = false;
@@ -105,13 +105,13 @@ namespace CalamityFandom.Content.Subworlds.TheVoid
             }
             if (TileObjectData.GetTileData(t.TileType, 0) == null && Main.tileSolid[t.TileType])
             {
-                // Bloc lumineux : détruit ([choix] il rend son objet)
+                // Glowing block: destroyed ([choix] it drops its item)
                 WorldGen.KillTile(i, j);
                 if (Main.netMode != NetmodeID.SinglePlayer)
                     NetMessage.SendData(MessageID.TileManipulation, -1, -1, null, 0, i, j);
                 return;
             }
-            // Meuble lumineux d'un mod : son propre comportement de fil
+            // Glowing furniture from a mod: its own wire behavior
             TileLoader.GetTile(t.TileType)?.HitWire(i, j);
         }
 
@@ -127,7 +127,7 @@ namespace CalamityFandom.Content.Subworlds.TheVoid
                 PlaceMainEntrance();
         }
 
-        /// <summary>Lave -> obsidienne, shimmer -> Aetherium, autour de chaque joueur.</summary>
+        /// <summary>Lava -> obsidian, shimmer -> Aetherium, around each player.</summary>
         private static void HardenLiquids()
         {
             foreach (Player p in Main.ActivePlayers)
@@ -152,8 +152,8 @@ namespace CalamityFandom.Content.Subworlds.TheVoid
             }
         }
 
-        /// <summary>Cave Entrance du monde principal : 4 × 4 au milieu d'un carré de 8 × 8 de roche, dans les cavernes,
-        /// hors du Dungeon, du temple et des structures (aucune tuile de meuble ni brique de donjon sur le carré).</summary>
+        /// <summary>Main world's Cave Entrance: 4 × 4 in the middle of an 8 × 8 square of rock, in the caverns,
+        /// outside the Dungeon, the temple and structures (no furniture tile or dungeon brick in the square).</summary>
         public static void PlaceMainEntrance()
         {
             var rand = Main.rand;
@@ -208,12 +208,12 @@ namespace CalamityFandom.Content.Subworlds.TheVoid
                         solid++;
                     }
                 }
-            // Caché derrière des blocs : la roche est déjà presque pleine
+            // Hidden behind blocks: the rock is already nearly solid
             return solid >= 56;
         }
     }
 
-    /// <summary>Sources de lumière posées dans The Void : mises en file pour être éteintes 8 s plus tard.</summary>
+    /// <summary>Light sources placed in The Void: queued to be turned off 8 s later.</summary>
     public class VoidGlobalTile : GlobalTile
     {
         public override void PlaceInWorld(int i, int j, int type, Item item)
@@ -238,11 +238,11 @@ namespace CalamityFandom.Content.Subworlds.TheVoid
     }
 
     /// <summary>
-    /// Faune de The Void (page The Void, The pure dark) : rien d'autre n'y apparaît.
-    /// Overgrowth : Glowflies ; Cliffs : Chasm Beast ; The pure dark : Angry Bones, Skeleton Archer, Skeleton Sniper,
-    /// Skeleton Commando (des zombies à la place avant Skeletron), PV x 2 (Angry Bones x 4) ; The Nest : rien (salle
-    /// du boss). [choix] Rock Pools : aucun ennemi tant que le wiki n'en nomme pas. Secretary : rare partout sauf le Nest (Content/NPCs/Secretary/).
-    /// Les drapeaux Hardmode / après le Moon Lord des pages ne s'appliquent pas ici (accessible dès le début).
+    /// Wildlife of The Void (The Void, The pure dark pages): nothing else spawns there.
+    /// Overgrowth: Glowflies; Cliffs: Chasm Beast; The pure dark: Angry Bones, Skeleton Archer, Skeleton Sniper,
+    /// Skeleton Commando (zombies instead before Skeletron), HP x 2 (Angry Bones x 4); The Nest: nothing (boss
+    /// room). [choix] Rock Pools: no enemies until the wiki names some. Secretary: rare everywhere except the Nest (Content/NPCs/Secretary/).
+    /// The pages' Hardmode / post-Moon Lord flags don't apply here (accessible from the start).
     /// </summary>
     public class VoidGlobalNPC : GlobalNPC
     {
@@ -256,8 +256,8 @@ namespace CalamityFandom.Content.Subworlds.TheVoid
                 return;
             pool.Clear();
             VoidZone zone = TheVoid.ZoneAt(spawnInfo.SpawnTileY);
-            // Secretary : rare, un seul à la fois, partout sauf le Nest ; tirée au sort à chaque tentative (une zone sans
-            // autre ennemi, comme les Rock Pools, ne la ferait sinon apparaître à coup sûr)
+            // Secretary: rare, only one at a time, everywhere except the Nest; rolled on each attempt (otherwise a zone with no
+            // other enemy, like the Rock Pools, would always spawn her)
             int secretary = ModContent.NPCType<NPCs.Secretary.SecretaryHead>();
             if (zone != VoidZone.Nest && !NPC.AnyNPCs(secretary) && Main.rand.NextFloat() < (zone == VoidZone.PureDark ? 0.05f : 0.015f))
             {
@@ -291,7 +291,7 @@ namespace CalamityFandom.Content.Subworlds.TheVoid
                             pool[NPCID.SkeletonArcher] = 0.3f;
                     }
                     else
-                        // « rarement » : zombies seulement, et peu
+                        // "rarely": zombies only, and few
                         foreach (int z in Zombies)
                             pool[z] = 0.05f;
                     break;
@@ -309,13 +309,13 @@ namespace CalamityFandom.Content.Subworlds.TheVoid
 
         public override void SetDefaults(NPC npc)
         {
-            // « Rare Creatures » : le Lifeform Analyzer signale la Chasm Beast (la Secretary a sa rareté dans sa classe)
+            // "Rare Creatures": the Lifeform Analyzer reports the Chasm Beast (the Secretary has her rarity in her class)
             if (npc.ModNPC?.Mod == Mod && npc.ModNPC.Name == "ChasmBeast")
                 npc.rarity = 1;
         }
     }
 
-    /// <summary>[technique] Test : /wikivoid [overgrowth|pools|cliffs|dark|nest|exit|entrance].</summary>
+    /// <summary>[technique] Test: /wikivoid [overgrowth|pools|cliffs|dark|nest|exit|entrance].</summary>
     public class VoidCommand : ModCommand
     {
         public override CommandType Type => CommandType.Chat;
@@ -370,7 +370,7 @@ namespace CalamityFandom.Content.Subworlds.TheVoid
             p.Teleport(spot.ToWorldCoordinates(8, 0) - new Vector2(p.width / 2, p.height - 16), TeleportationStyleID.RodOfDiscord);
         }
 
-        /// <summary>Case libre (2 × 3, sans liquide) la plus proche du point visé, en spirale grossière.</summary>
+        /// <summary>Free spot (2 × 3, no liquid) closest to the target point, in a rough spiral.</summary>
         private static Point FindAir(int cx, int cy)
         {
             for (int r = 0; r < 400; r += 2)

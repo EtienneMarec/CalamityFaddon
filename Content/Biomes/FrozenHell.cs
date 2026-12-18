@@ -9,30 +9,30 @@ using Terraria.ModLoader.IO;
 namespace CalamityFandom.Content.Biomes
 {
     /// <summary>
-    /// Wiki: Frozen Hell.txt — biome créé par la mort de The Wall of Bronze : un carré de 600 × 600 blocs autour du point de
-    /// sa mort, où les blocs de l'Underworld deviennent leurs équivalents gelés (Ash → Frozen Ash, Hellstone → Frozen
-    /// Hellstone) et la lave de la fine glace ; la lave posée dans le biome devient de la glace temporaire. Compte comme un
-    /// biome de glace et comme l'Underworld. Les blocs de la Brimstone Crag (et sa lave) ne sont pas touchés.
-    /// Choix : `docs/decisions.md`, lot du 01/12 (2).
+    /// Wiki: Frozen Hell.txt — biome created by the death of The Wall of Bronze: a 600 × 600 block square around the point
+    /// where it died, where Underworld blocks become their frozen counterparts (Ash → Frozen Ash, Hellstone → Frozen
+    /// Hellstone) and lava becomes thin ice; lava placed in the biome turns into temporary ice. Counts as an ice
+    /// biome and as the Underworld. Brimstone Crag blocks (and its lava) are not affected.
+    /// Choices: `docs/decisions.md`, batch of 01/12 (2).
     /// </summary>
     public class FrozenHellBiome : ModBiome
     {
         public override SceneEffectPriority Priority => SceneEffectPriority.BiomeHigh;
 
-        // Sans l'addon de musique de Calamity, la page dit que « Eerie » joue
+        // Without Calamity's music addon, the page says "Eerie" plays
         public override int Music => MusicID.Eerie;
 
         public override string BestiaryIcon => "CalamityFandom/Content/Biomes/FrozenHellBiome_Icon";
 
         public override bool IsBiomeActive(Player player) => player.ZoneUnderworldHeight && FrozenHellSystem.FrozenTiles >= FrozenHellSystem.Threshold;
 
-        // « counts as both an Ice Biome and The Underworld »
+        // "counts as both an Ice Biome and The Underworld"
         public override void OnInBiome(Player player) => player.ZoneSnow = true;
     }
 
     public class FrozenHellSystem : ModSystem
     {
-        /// <summary>[choix] Blocs gelés à l'écran pour être dans le biome.</summary>
+        /// <summary>[choix] Frozen blocks on screen to be in the biome.</summary>
         public const int Threshold = 300;
         public const int HalfSize = 300;
 
@@ -64,7 +64,7 @@ namespace CalamityFandom.Content.Biomes
             type == ModContent.TileType<CalamityMod.Tiles.Crags.BrimstoneSlag>() || type == ModContent.TileType<CalamityMod.Tiles.Crags.ScorchedRemains>()
             || type == ModContent.TileType<CalamityMod.Tiles.Crags.ScorchedRemainsGrass>();
 
-        /// <summary>La lave à (x, y) est-elle celle d'une Brimstone Crag (un bloc de crag à moins de 4 blocs) ?</summary>
+        /// <summary>Is the lava at (x, y) part of a Brimstone Crag (a crag block within 4 blocks)?</summary>
         private static bool NearCrag(int x, int y)
         {
             for (int i = x - 4; i <= x + 4; i++)
@@ -75,8 +75,8 @@ namespace CalamityFandom.Content.Biomes
         }
 
         /// <summary>
-        /// Gèle le carré de 600 blocs centré sur <paramref name="center"/> (monde) ; renvoie le nombre de blocs changés.
-        /// [choix] La lave ne gèle que dans l'Underworld (pas dans les cavernes que le carré touche aussi).
+        /// Freezes the 600-block square centered on <paramref name="center"/> (world); returns the number of blocks changed.
+        /// [choix] Lava only freezes in the Underworld (not in the caverns the square also reaches).
         /// </summary>
         public static int Generate(Vector2 center)
         {
@@ -128,7 +128,7 @@ namespace CalamityFandom.Content.Biomes
             return changed;
         }
 
-        /// <summary>« A small 8x8 square of ice bricks » autour du point de mort de The Wall of Bronze (seulement dans le vide).</summary>
+        /// <summary>"A small 8x8 square of ice bricks" around The Wall of Bronze's death point (only in empty space).</summary>
         public static void IceBox(Vector2 center)
         {
             if (Main.netMode == NetmodeID.MultiplayerClient)
@@ -146,7 +146,7 @@ namespace CalamityFandom.Content.Biomes
                 }
         }
 
-        /// <summary>Lave posée dans le biome : glace temporaire (celle de l'Ice Rod). [choix] Vérifié 3 fois par seconde autour des joueurs.</summary>
+        /// <summary>Lava placed in the biome: temporary ice (the Ice Rod's). [choix] Checked 3 times per second around players.</summary>
         public override void PostUpdateWorld()
         {
             if (!Generated || Main.netMode == NetmodeID.MultiplayerClient || Main.GameUpdateCount % 20 != 0)

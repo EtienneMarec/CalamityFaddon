@@ -8,9 +8,9 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Buffs
 {
     /// <summary>
-    /// Wiki: Abyssal Flames.txt — distinct des Brimstone Flames : pas de régénération, -6 défense ; joueur : -8 PV/s et
-    /// particules rouges ; ennemi : -62,5 PV/s (78,5 s'il est Oiled), teinté de noir, crache des particules rouge sang.
-    /// Infligé au joueur par Supreme Calamitas, ses frères, Sepulcher et les Soul Seekers (page ; durées de leurs infobox) :
+    /// Wiki: Abyssal Flames.txt — distinct from Brimstone Flames: no regeneration, -6 defense; player: -8 HP/s and
+    /// red particles; enemy: -62.5 HP/s (78.5 if Oiled), tinted black, spits blood-red particles.
+    /// Inflicted on the player by Supreme Calamitas, her brothers, Sepulcher and the Soul Seekers (page; durations from their infoboxes):
     /// <see cref="AbyssalFlamesProjectile"/>.
     /// </summary>
     public class AbyssalFlames : ModBuff
@@ -73,7 +73,7 @@ namespace CalamityFandom.Content.Buffs
                 return;
             if (npc.lifeRegen > 0)
                 npc.lifeRegen = 0;
-            // 62,5 PV/s, 78,5 avec Oiled (page)
+            // 62.5 HP/s, 78.5 with Oiled (page)
             npc.lifeRegen -= npc.HasBuff(BuffID.Oiled) ? 157 : 125;
             if (damage < 13)
                 damage = 13;
@@ -100,10 +100,10 @@ namespace CalamityFandom.Content.Buffs
     }
 
     /// <summary>
-    /// Tirs de Supreme Calamitas et de sa suite (14/12, infobox des pages Supreme Calamitas, Sepulcher, Soul Seeker) :
-    /// Brimstone Dart (BrimstoneBarrage) et Brimstone Hellblast 3 s, Brimstone Fireblast et Gigablast 4 s, Brimstone Monster
-    /// 15 s. [choix, à valider] Les deux modes (au plus près de la page), en plus des debuffs de Calamity (Vulnerability Hex,
-    /// Brimstone Flames). La Brimstone Flame Skull de la page n'existe plus dans Calamity.
+    /// Shots of Supreme Calamitas and her entourage (14/12, infoboxes of the Supreme Calamitas, Sepulcher, Soul Seeker pages):
+    /// Brimstone Dart (BrimstoneBarrage) and Brimstone Hellblast 3 s, Brimstone Fireblast and Gigablast 4 s, Brimstone Monster
+    /// 15 s. [choix, to be validated] Both modes (as close to the page as possible), on top of Calamity's debuffs (Vulnerability Hex,
+    /// Brimstone Flames). The page's Brimstone Flame Skull no longer exists in Calamity.
     /// </summary>
     public class AbyssalFlamesProjectile : GlobalProjectile
     {

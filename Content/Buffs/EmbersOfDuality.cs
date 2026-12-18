@@ -13,10 +13,10 @@ using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 namespace CalamityFandom.Content.Buffs
 {
     /// <summary>
-    /// Wiki: Embers of Duality.txt — joueur : -7 % de défense et de DR ; toutes les 2 s un Celestial Portal s'ouvre près
-    /// de lui et tire un trait (65) ou fait sortir un Celestial Spirit. Ennemi : -35 PV/s (-44 avec Oiled), -10 % de DR ;
-    /// toutes les 2 s un portail ami tire trois traits (70, sans classe), un par seconde. Flammes jaune/rose le jour,
-    /// cyan/rose la nuit (icône de nuit). Choix : docs/decisions.md, « The Starborn Moth ».
+    /// Wiki: Embers of Duality.txt — player: -7% defense and DR; every 2 s a Celestial Portal opens near
+    /// them and fires a bolt (65) or releases a Celestial Spirit. Enemy: -35 HP/s (-44 with Oiled), -10% DR;
+    /// every 2 s a friendly portal fires three bolts (70, classless), one per second. Yellow/pink flames by day,
+    /// cyan/pink at night (night icon). Choices: docs/decisions.md, "The Starborn Moth".
     /// </summary>
     public class EmbersOfDuality : ModBuff
     {
@@ -102,7 +102,7 @@ namespace CalamityFandom.Content.Buffs
                 damage = perSecond / 5;
         }
 
-        // Calamity multiplie les dégâts par (1 - réduction) : on compense pour 10 points de moins
+        // Calamity multiplies damage by (1 - reduction): compensate for 10 fewer points
         public override void ModifyIncomingHit(NPC npc, ref NPC.HitModifiers modifiers)
         {
             float dr = npc.Calamity().DR;
@@ -126,7 +126,7 @@ namespace CalamityFandom.Content.Buffs
         }
     }
 
-    /// <summary>Celestial Portal (joueur touché) : au bout d'une demi-seconde, un trait vers lui ou un Celestial Spirit, puis il se ferme.</summary>
+    /// <summary>Celestial Portal (player hit): after half a second, a bolt toward them or a Celestial Spirit, then it closes.</summary>
     public class CelestialPortal : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/NPCs/StarbornMoth/CelestialPortal";
@@ -162,7 +162,7 @@ namespace CalamityFandom.Content.Buffs
         public override Color? GetAlpha(Color lightColor) => Color.White * Projectile.Opacity * (Projectile.timeLeft < 15 ? Projectile.timeLeft / 15f : 1f);
     }
 
-    /// <summary>Portail ami (ennemi touché) : trois traits vers lui, un par seconde.</summary>
+    /// <summary>Friendly portal (enemy hit): three bolts toward it, one per second.</summary>
     public class CelestialPortalFriendly : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/NPCs/StarbornMoth/CelestialPortalFriendly";
@@ -214,7 +214,7 @@ namespace CalamityFandom.Content.Buffs
         }
     }
 
-    /// <summary>Trait d'un portail ami : 70 dégâts sans classe.</summary>
+    /// <summary>Bolt from a friendly portal: 70 classless damage.</summary>
     public class PortalBoltFriendly : PortalBolt
     {
         public override void SetDefaults()

@@ -5,9 +5,9 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Buffs
 {
     /// <summary>
-    /// Wiki: Flahmes.txt — debuff des objets en Flahium : la cible perd 500 PV/s et sa réduction des dégâts baisse de 35 %.
-    /// [choix] 35 points de réduction en moins (pas 35 % de sa valeur), jamais en dessous de 0, appliqués par-dessus le calcul
-    /// de Calamity.
+    /// Wiki: Flahmes.txt — debuff of Flahium items: the target loses 500 HP/s and its damage reduction drops by 35%.
+    /// [choix] 35 fewer reduction points (not 35% of its value), never below 0, applied on top of Calamity's
+    /// calculation.
     /// </summary>
     public class Flahmes : ModBuff
     {
@@ -40,7 +40,7 @@ namespace CalamityFandom.Content.Buffs
                 damage = 100;
         }
 
-        // Calamity multiplie les dégâts par (1 - réduction) : on compense pour une réduction de 35 points de moins
+        // Calamity multiplies damage by (1 - reduction): compensate for a reduction 35 points lower
         public override void ModifyIncomingHit(NPC npc, ref NPC.HitModifiers modifiers)
         {
             float dr = npc.Calamity().DR;

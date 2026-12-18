@@ -11,11 +11,11 @@ using Terraria.ModLoader.IO;
 namespace CalamityFandom.Content.Biomes
 {
     /// <summary>
-    /// Wiki: Baron Strait.txt — biome de Hardmode créé quand Duke Fishron passe le bord du monde : il recouvre aussitôt tout
-    /// l'Océan de ce côté. Grands cristaux de Tanzanite Glass, petites poches de Baron Brine ; dans le coin supérieur, contre le
-    /// bord du monde, des bandes verticales de blocs (les Far Lands de Minecraft). Purement décoratif ; musique : Ocean Day
-    /// (sans l'addon de musique). Blocs du biome : matériaux générés du wiki (WikiTile).
-    /// Choix : `docs/decisions.md`, « Baron Strait ».
+    /// Wiki: Baron Strait.txt — Hardmode biome created when Duke Fishron passes the edge of the world: it immediately covers
+    /// the whole Ocean on that side. Large Tanzanite Glass crystals, small Baron Brine pockets; in the upper corner, against
+    /// the world edge, vertical strips of blocks (Minecraft's Far Lands). Purely decorative; music: Ocean Day
+    /// (without the music addon). Biome blocks: generated wiki materials (WikiTile).
+    /// Choices: `docs/decisions.md`, "Baron Strait".
     /// </summary>
     public class BaronStraitBiome : ModBiome
     {
@@ -31,11 +31,11 @@ namespace CalamityFandom.Content.Biomes
 
     public class BaronStraitSystem : ModSystem
     {
-        /// <summary>[choix] Blocs du biome à l'écran pour y être.</summary>
+        /// <summary>[choix] Biome blocks on screen to be in it.</summary>
         public const int Threshold = 250;
-        /// <summary>Largeur de l'Océan (celle de Player.ZoneBeach).</summary>
+        /// <summary>Width of the Ocean (the one of Player.ZoneBeach).</summary>
         public const int OceanWidth = 380;
-        /// <summary>[choix] Duke Fishron « passe le bord » : à moins de 45 blocs du bord du monde.</summary>
+        /// <summary>[choix] Duke Fishron "passes the edge": within 45 blocks of the world edge.</summary>
         public const int EdgeTrigger = 45;
 
         public static int StraitTiles;
@@ -43,7 +43,7 @@ namespace CalamityFandom.Content.Biomes
 
         public static int Tile(string name) => ModContent.TryFind<ModTile>("CalamityFandom", name + "Tile", out var t) ? t.Type : -1;
 
-        /// <summary>-1 : Océan de gauche, 1 : de droite, 0 : ailleurs.</summary>
+        /// <summary>-1: left Ocean, 1: right Ocean, 0: elsewhere.</summary>
         public static int OceanSide(int x) => x < OceanWidth ? -1 : x > Main.maxTilesX - OceanWidth ? 1 : 0;
 
         public override void TileCountsAvailable(ReadOnlySpan<int> tileCounts)
@@ -97,11 +97,11 @@ namespace CalamityFandom.Content.Biomes
         }
 
         /// <summary>
-        /// Recouvre l'Océan du côté <paramref name="side"/> (-1 gauche, 1 droite) ; renvoie le nombre de blocs changés.
-        /// [choix] Du haut du monde jusqu'à 80 blocs sous la surface : sable → Baronsand, roche, terre, grès, coquillages et
-        /// corail → Brinerack ; une colonne de Tanzanite Glass (2 de large, 8 à 24 de haut) tous les 12 à 24 blocs sur le fond ;
-        /// 14 poches de Baron Brine dans le fond ; 16 colonnes contre le bord, en bandes de 2 (Baronautical Plating, Brinerack,
-        /// Tanzanite Glass), de la moitié du ciel jusqu'au fond.
+        /// Covers the Ocean on side <paramref name="side"/> (-1 left, 1 right); returns the number of blocks changed.
+        /// [choix] From the top of the world down to 80 blocks below the surface: sand → Baronsand, stone, dirt, sandstone,
+        /// seashells and coral → Brinerack; a Tanzanite Glass column (2 wide, 8 to 24 high) every 12 to 24 blocks on the floor;
+        /// 14 Baron Brine pockets in the floor; 16 columns against the edge, in strips of 2 (Baronautical Plating, Brinerack,
+        /// Tanzanite Glass), from halfway up the sky down to the floor.
         /// </summary>
         public static int Generate(int side)
         {
@@ -130,7 +130,7 @@ namespace CalamityFandom.Content.Biomes
                     changed++;
                 }
             var rand = new Random(Main.ActiveWorldFileData.Seed ^ (side < 0 ? 0x5A17 : 0x7B21));
-            // Cristaux de Tanzanite Glass sur le fond de la mer
+            // Tanzanite Glass crystals on the sea floor
             for (int x = x0 + 30; x < x1 - 30; x += rand.Next(12, 25))
             {
                 int floor = -1;
@@ -153,7 +153,7 @@ namespace CalamityFandom.Content.Biomes
                         changed++;
                     }
             }
-            // Poches de Baron Brine dans le fond
+            // Baron Brine pockets in the floor
             for (int i = 0; i < 14; i++)
             {
                 int cx = rand.Next(x0 + 20, x1 - 20);
@@ -176,7 +176,7 @@ namespace CalamityFandom.Content.Biomes
                             changed++;
                         }
             }
-            // Bandes verticales contre le bord du monde
+            // Vertical strips against the world edge
             int[] stripes = { plating, rack, glass };
             int top = (int)(Main.worldSurface * 0.5);
             for (int i = 0; i < 16; i++)
@@ -215,7 +215,7 @@ namespace CalamityFandom.Content.Biomes
         }
     }
 
-    /// <summary>Duke Fishron qui passe le bord du monde (en Hardmode) crée le Baron Strait de ce côté.</summary>
+    /// <summary>Duke Fishron passing the world edge (in Hardmode) creates the Baron Strait on that side.</summary>
     public class BaronStraitFishron : GlobalNPC
     {
         public override bool AppliesToEntity(NPC entity, bool lateInstantiation) => entity.type == NPCID.DukeFishron;

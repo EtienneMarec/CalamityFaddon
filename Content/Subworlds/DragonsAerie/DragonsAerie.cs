@@ -19,28 +19,28 @@ using Terraria.WorldBuilding;
 namespace CalamityFandom.Content.Subworlds.DragonsAerie
 {
     /// <summary>
-    /// Dragon's Aerie (addon « Calamity: Community Remix » sur le Fandom) : dimension où Godseeker, Yharim se bat. On y entre
-    /// par « the gateway, which opens up after defeating Yharon ». Îles flottantes de forêts calmes à la flore jaune, avec
-    /// les ruines de ceux qui y vivaient : on arrive dans une grotte d'une île à part, reliée à l'île principale par un grand
-    /// pont en ruine ; la 1re grande île (forêt, Auric Ore, Auric Dirt) se parcourt pour préparer les combats ; la 2e a de
-    /// petites ruines ; la 3e est un ensemble de ruines géantes qui sert d'arène, où l'on a Creative Shock. Presque vide :
-    /// Auric Slime et quelques bestioles.
-    /// [choix] 2000 × 800 cases, sauvegardée ; îles posées à la même hauteur ; la 1re et la 2e île de la page sont la même
-    /// grande île (forêt à l'ouest, ruines à l'est) ; le pont en ruine a des trous d'une ou deux cases ; entre l'île
-    /// principale et l'arène, des pierres d'or flottantes ; la « Grave of Light » (page de Yharim) est une croix d'or au bout
-    /// de l'arène ; herbe de Terraria sur l'Auric Dirt, arbres, tournesols. Portail du monde : 4 × 6 cases, posé au milieu
-    /// de la Jungle en surface quand Yharon est vaincu (aussi sur un ancien monde), sprite provisoire
-    /// (tools/gen_aerie_assets.py) ; celui de l'Aerie est dans la grotte d'arrivée ; ils se renvoient l'un à l'autre.
-    /// TODO : Godseeker, Yharim (et l'île fermée pendant son combat), la musique « Where it started », ce que les ruines
-    /// apprennent des dragons.
+    /// Dragon's Aerie ("Calamity: Community Remix" addon on the Fandom): dimension where Godseeker, Yharim fights. It is entered
+    /// through "the gateway, which opens up after defeating Yharon". Floating islands of calm forests with yellow flora, with
+    /// the ruins of those who lived there: you arrive in a cave on a separate island, linked to the main island by a large
+    /// ruined bridge; the 1st large island (forest, Auric Ore, Auric Dirt) is explored to prepare for the fights; the 2nd has
+    /// small ruins; the 3rd is a set of giant ruins used as an arena, where you have Creative Shock. Almost empty:
+    /// Auric Slime and a few critters.
+    /// [choix] 2000 × 800 tiles, saved; islands placed at the same height; the page's 1st and 2nd islands are the same
+    /// large island (forest to the west, ruins to the east); the ruined bridge has gaps of one or two tiles; between the main
+    /// island and the arena, floating gold stones; the "Grave of Light" (Yharim's page) is a gold cross at the end
+    /// of the arena; Terraria grass on the Auric Dirt, trees, sunflowers. World portal: 4 × 6 tiles, placed in the middle
+    /// of the surface Jungle when Yharon is defeated (also on an old world), placeholder sprite
+    /// (tools/gen_aerie_assets.py); the Aerie's is in the arrival cave; each sends you to the other.
+    /// TODO: Godseeker, Yharim (and the island closed during his fight), the music "Where it started", what the ruins
+    /// teach about dragons.
     /// Wiki: Dragon_s Aerie.txt
     /// </summary>
     public class DragonsAerie : Subworld
     {
         public const int W = 2000, H = 800;
-        /// <summary>Hauteur du sol des îles.</summary>
+        /// <summary>Ground height of the islands.</summary>
         public const int Ground = 420;
-        // Îles : arrivée, île principale (forêt puis ruines), arène
+        // Islands: arrival, main island (forest then ruins), arena
         public const int StartLeft = 120, StartRight = 380, MainLeft = 560, MainRight = 1240, ArenaLeft = 1310, ArenaRight = 1880;
         public const int CaveX = 240, CaveY = Ground + 16;
 
@@ -76,7 +76,7 @@ namespace CalamityFandom.Content.Subworlds.DragonsAerie
             Island(MainLeft, MainRight, 80, dirt, rand);
             Island(ArenaLeft, ArenaRight, 60, dirt, rand);
 
-            // Auric Ore dans l'île principale
+            // Auric Ore in the main island
             if (ore >= 0)
                 for (int i = 0; i < 45; i++)
                 {
@@ -97,13 +97,13 @@ namespace CalamityFandom.Content.Subworlds.DragonsAerie
                 for (int y = 0; y < H; y++)
                     if (Main.tile[x, y].HasTile)
                         WorldGen.SquareTileFrame(x, y, false);
-            // Portail de retour dans la grotte, arrivée à côté
+            // Return portal in the cave, arrival next to it
             AerieGatewayTile.PlaceAt(CaveX - 14, CaveY + 5);
             Main.spawnTileX = CaveX + 2;
             Main.spawnTileY = CaveY + 11;
         }
 
-        /// <summary>Île flottante : dessus presque plat (sol), dessous en pointe ; herbe en surface.</summary>
+        /// <summary>Floating island: nearly flat top (ground), pointed underside; grass on the surface.</summary>
         private static void Island(int left, int right, int depth, int dirt, Terraria.Utilities.UnifiedRandom rand)
         {
             float mid = (left + right) / 2f, half = (right - left) / 2f;
@@ -124,7 +124,7 @@ namespace CalamityFandom.Content.Subworlds.DragonsAerie
             }
         }
 
-        /// <summary>Grotte d'arrivée dans l'île à part, ouverte vers le pont (est).</summary>
+        /// <summary>Arrival cave in the separate island, open toward the bridge (east).</summary>
         private static void Cave()
         {
             for (int x = CaveX - 30; x <= StartRight + 2; x++)
@@ -139,7 +139,7 @@ namespace CalamityFandom.Content.Subworlds.DragonsAerie
                     t.HasTile = false;
                     t.WallType = WallID.DirtUnsafe;
                 }
-            // Sol plat de la grotte
+            // Flat cave floor
             for (int x = CaveX - 26; x <= StartRight; x++)
             {
                 Tile t = Main.tile[x, CaveY + 11];
@@ -148,8 +148,8 @@ namespace CalamityFandom.Content.Subworlds.DragonsAerie
             }
         }
 
-        /// <summary>Grand pont en ruine (plateformes en bois, trous d'une ou deux cases, un peu affaissé), du sol de la grotte
-        /// au sol de l'île principale.</summary>
+        /// <summary>Large ruined bridge (wooden platforms, gaps of one or two tiles, slightly sagging), from the cave floor
+        /// to the main island's ground.</summary>
         private static void Bridge(int from, int to, Terraria.Utilities.UnifiedRandom rand)
         {
             int len = to - from, startY = CaveY + 11, endY = Math.Max(Ground - 10, SurfaceY(to + 1));
@@ -169,7 +169,7 @@ namespace CalamityFandom.Content.Subworlds.DragonsAerie
             }
         }
 
-        /// <summary>Pierres d'or flottantes entre l'île principale et l'arène.</summary>
+        /// <summary>Floating gold stones between the main island and the arena.</summary>
         private static void SteppingStones(int from, int to, Terraria.Utilities.UnifiedRandom rand)
         {
             for (int x = from; x < to; x += rand.Next(9, 13))
@@ -184,7 +184,7 @@ namespace CalamityFandom.Content.Subworlds.DragonsAerie
             }
         }
 
-        /// <summary>Forêt calme à la flore jaune : arbres, tournesols, herbes.</summary>
+        /// <summary>Calm forest with yellow flora: trees, sunflowers, grass.</summary>
         private static void Forest(int from, int to, Terraria.Utilities.UnifiedRandom rand)
         {
             for (int x = from; x < to; x += rand.Next(6, 12))
@@ -211,7 +211,7 @@ namespace CalamityFandom.Content.Subworlds.DragonsAerie
             }
         }
 
-        /// <summary>Petite ruine : dalle et piliers d'or cassés, mur de fond troué.</summary>
+        /// <summary>Small ruin: slab and broken gold pillars, back wall with holes.</summary>
         private static void SmallRuin(int x0, Terraria.Utilities.UnifiedRandom rand)
         {
             int y = SurfaceY(x0 + 6);
@@ -242,7 +242,7 @@ namespace CalamityFandom.Content.Subworlds.DragonsAerie
             }
         }
 
-        /// <summary>Arène : sol d'or plat, piliers géants, la Grave of Light au bout.</summary>
+        /// <summary>Arena: flat gold floor, giant pillars, the Grave of Light at the end.</summary>
         private static void Arena(Terraria.Utilities.UnifiedRandom rand)
         {
             int left = ArenaLeft + 15, right = ArenaRight - 15;
@@ -274,7 +274,7 @@ namespace CalamityFandom.Content.Subworlds.DragonsAerie
                         t.TileType = TileID.GoldBrick;
                     }
             }
-            // Grave of Light : croix d'or sur un socle, au bout de l'arène
+            // Grave of Light: gold cross on a base, at the end of the arena
             int gx = right - 25;
             for (int dx = -3; dx <= 4; dx++)
             {
@@ -285,7 +285,7 @@ namespace CalamityFandom.Content.Subworlds.DragonsAerie
             WorldGen.PlaceTile(gx, Ground - 2, TileID.Tombstones, true, true, style: 6);
         }
 
-        /// <summary>Plus haut bloc plein d'une colonne (-1 sans bloc).</summary>
+        /// <summary>Highest solid block of a column (-1 if no block).</summary>
         private static int SurfaceY(int x)
         {
             for (int y = 100; y < H - 50; y++)
@@ -296,8 +296,8 @@ namespace CalamityFandom.Content.Subworlds.DragonsAerie
     }
 
     /// <summary>
-    /// Portail de la Dragon's Aerie : 4 × 6 cases indestructibles. Clic droit : entre dans l'Aerie (dans la grotte
-    /// d'arrivée), ou en sort (devant le portail du monde).
+    /// Dragon's Aerie portal: 4 × 6 indestructible tiles. Right click: enters the Aerie (in the arrival
+    /// cave), or leaves it (in front of the world portal).
     /// (Dragon_s Aerie.txt)
     /// </summary>
     public class AerieGatewayTile : ModTile
@@ -348,7 +348,7 @@ namespace CalamityFandom.Content.Subworlds.DragonsAerie
             return true;
         }
 
-        /// <summary>Pose les 24 cases (coin haut gauche en x, y), sans vérifier le terrain.</summary>
+        /// <summary>Places the 24 tiles (top-left corner at x, y), without checking the terrain.</summary>
         public static void PlaceAt(int x, int y)
         {
             int type = ModContent.TileType<AerieGatewayTile>();
@@ -366,7 +366,7 @@ namespace CalamityFandom.Content.Subworlds.DragonsAerie
         }
     }
 
-    /// <summary>[choix] Objet du portail : sans recette ni butin (tuile indestructible), pour les tests et l'icône du curseur.</summary>
+    /// <summary>[choix] Portal item: no recipe or loot (indestructible tile), for tests and the cursor icon.</summary>
     public class AerieGatewayItem : ModItem
     {
         public override string Texture => "CalamityFandom/Assets/DragonsAerie/AerieGateway";
@@ -385,14 +385,14 @@ namespace CalamityFandom.Content.Subworlds.DragonsAerie
     }
 
     /// <summary>
-    /// Portail du monde : « opens up after defeating Yharon » (page de Yharon : « The Pathway to the Dragon's Aerie opens
-    /// up »). [choix] Posé une fois, au milieu de la Jungle en surface, dès que Yharon est vaincu (aussi sur un ancien monde),
-    /// avec un message. Position sauvegardée (retour devant lui en sortant de l'Aerie).
+    /// World portal: "opens up after defeating Yharon" (Yharon's page: "The Pathway to the Dragon's Aerie opens
+    /// up"). [choix] Placed once, in the middle of the surface Jungle, as soon as Yharon is defeated (also on an old world),
+    /// with a message. Position saved (return in front of it when leaving the Aerie).
     /// </summary>
     public class AerieGatewaySystem : ModSystem
     {
         public static Point Gateway;
-        /// <summary>Mis par le portail de l'Aerie : au retour, le joueur apparaît devant celui du monde.</summary>
+        /// <summary>Set by the Aerie portal: on return, the player appears in front of the world's.</summary>
         public static bool ReturnToGateway;
 
         public override void ClearWorld() => Gateway = Point.Zero;
@@ -427,7 +427,7 @@ namespace CalamityFandom.Content.Subworlds.DragonsAerie
                 ChatHelper.BroadcastChatMessage(NetworkText.FromKey(key), color);
         }
 
-        /// <summary>Pose le portail au milieu des colonnes dont le sol de surface est de l'herbe de la Jungle.</summary>
+        /// <summary>Places the portal in the middle of the columns whose surface ground is Jungle grass.</summary>
         public static bool Place()
         {
             var columns = new List<(int x, int y)>();
@@ -453,7 +453,7 @@ namespace CalamityFandom.Content.Subworlds.DragonsAerie
                     t.ClearTile();
                     t.LiquidAmount = 0;
                 }
-                // Sol plein sous le portail
+                // Solid ground under the portal
                 Tile floor = Main.tile[left + dx, gy];
                 if (!floor.HasTile || !Main.tileSolid[floor.TileType])
                 {
@@ -477,12 +477,12 @@ namespace CalamityFandom.Content.Subworlds.DragonsAerie
         }
     }
 
-    /// <summary>Règles de l'Aerie : Creative Shock sur l'arène, retour devant le portail du monde.</summary>
+    /// <summary>Aerie rules: Creative Shock in the arena, return in front of the world portal.</summary>
     public class AeriePlayer : ModPlayer
     {
         public override void PostUpdateBuffs()
         {
-            // « you gain creative shock on it »
+            // "you gain creative shock on it"
             if (DragonsAerie.Active && DragonsAerie.OnArena(Player.Center))
                 Player.AddBuff(BuffID.NoBuilding, 2);
         }
@@ -498,7 +498,7 @@ namespace CalamityFandom.Content.Subworlds.DragonsAerie
         }
     }
 
-    /// <summary>« mostly barren of all NPCs with the occasional critter » : Auric Slime et bestioles seulement.</summary>
+    /// <summary>"mostly barren of all NPCs with the occasional critter": Auric Slime and critters only.</summary>
     public class AerieSpawns : GlobalNPC
     {
         private static int auricSlime = -2;

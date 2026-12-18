@@ -9,8 +9,8 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Subworlds
 {
     /// <summary>
-    /// Avancement du monde principal recopié dans les dimensions (ce qui y règle les apparitions et le terrain) : drapeaux
-    /// de Terraria et de Calamity. Calamity ignore les dimensions : sans cette copie, tout y serait « jamais vaincu ».
+    /// Main world progression copied into the dimensions (it drives spawns and terrain there): Terraria and
+    /// Calamity flags. Calamity ignores dimensions: without this copy, everything there would be "never defeated".
     /// </summary>
     public static class SubworldProgress
     {
@@ -31,11 +31,11 @@ namespace CalamityFandom.Content.Subworlds
             ("downedMoonlord", () => NPC.downedMoonlord, v => NPC.downedMoonlord = v),
             ("fandom.mechanicalHorde", () => Common.Events.MechanicalHorde.Done, v => Common.Events.MechanicalHorde.Done = v),
             ("fandom.olistene", () => NPCs.Olistene.OlisteneSystem.Downed, v => NPCs.Olistene.OlisteneSystem.Downed = v),
-            // La Ruga vaincue au moins une fois (le nombre exact reste dans le monde principal)
+            // La Ruga defeated at least once (the exact count stays in the main world)
             ("fandom.laruga", () => NPCs.LaRuga.LaRugaSystem.Defeats > 0, v => { if (v && NPCs.LaRuga.LaRugaSystem.Defeats == 0) NPCs.LaRuga.LaRugaSystem.Defeats = 1; }),
         };
 
-        /// <summary>Tous les drapeaux booléens de DownedBossSystem (boss et événements de Calamity) et TalkedToDraedon.</summary>
+        /// <summary>All boolean flags of DownedBossSystem (Calamity bosses and events) and TalkedToDraedon.</summary>
         private static IEnumerable<(string key, Func<bool> get, Action<bool> set)> AllFlags()
         {
             foreach (var f in Flags)
@@ -63,8 +63,8 @@ namespace CalamityFandom.Content.Subworlds
                 set(SubworldSystem.ReadCopiedWorldData<bool>("CalamityFandom." + key));
         }
 
-        /// <summary>Dimension -> monde principal (en sortant) : un boss vaincu dans une dimension (Exo Mechs dans The
-        /// Exosphere) l'est aussi dans le monde. Seulement des drapeaux qui passent à vrai.</summary>
+        /// <summary>Dimension -> main world (when leaving): a boss defeated in a dimension (Exo Mechs in The
+        /// Exosphere) is also defeated in the world. Only flags that turn true.</summary>
         public static void CopyBack()
         {
             foreach (var (key, get, _) in AllFlags())
@@ -79,10 +79,10 @@ namespace CalamityFandom.Content.Subworlds
         }
     }
 
-    /// <summary>Règles communes aux dimensions du mod.</summary>
+    /// <summary>Rules shared by the mod's dimensions.</summary>
     public class SubworldPlayer : ModPlayer
     {
-        /// <summary>Dimensions dont on sort avec le Magic Mirror et ses améliorations (et la Recall Potion, [choix]).</summary>
+        /// <summary>Dimensions left with the Magic Mirror and its upgrades (and the Recall Potion, [choix]).</summary>
         public static bool MirrorExits => SubworldSystem.Current is TheVoid.TheVoid or Caelus.Caelus or Exosphere.TheExosphere or DragonsAerie.DragonsAerie;
 
         public override void Load() => On_Player.Spawn += OnSpawn;

@@ -16,12 +16,12 @@ using Terraria.Utilities;
 namespace CalamityFandom.Content.Biomes
 {
     /// <summary>
-    /// Wiki: Sky Abyss.txt — biome d'Epilogue dans le ciel au-dessus de l'Abyss, visible après Purgatory Arbiter, Umbrus :
-    /// tous les blocs de cette partie du ciel sont détruits, elle se remplit d'eau, bordée de Skylac Sand. Couche basse :
-    /// structures comme la Sunken Sea, en Skylac Stone et Skylac Sand, eau bleu ciel ; couche haute : petits îlots
-    /// d'Esseric Ore, eau bleu nuit. Pas d'ailes dans le biome. Souffle et lumière : comme la couche 2 de l'Abyss (bas) et la
-    /// couche 4 (haut).
-    /// Choix : `docs/decisions.md`, « Sky Abyss » (03/12).
+    /// Wiki: Sky Abyss.txt — Epilogue biome in the sky above the Abyss, visible after Purgatory Arbiter, Umbrus:
+    /// all blocks in that part of the sky are destroyed, it fills with water, bordered by Skylac Sand. Lower layer:
+    /// structures like the Sunken Sea, in Skylac Stone and Skylac Sand, sky-blue water; upper layer: small islets
+    /// of Esseric Ore, midnight-blue water. No wings in the biome. Breath and light: like layer 2 of the Abyss (lower) and
+    /// layer 4 (upper).
+    /// Choices: `docs/decisions.md`, "Sky Abyss" (03/12).
     /// </summary>
     public abstract class SkyAbyssBiome : ModBiome
     {
@@ -55,14 +55,14 @@ namespace CalamityFandom.Content.Biomes
     public class SkyAbyssSystem : ModSystem
     {
         public static bool Generated;
-        /// <summary>Le rectangle du biome (bordure comprise), en cases.</summary>
+        /// <summary>The biome's rectangle (border included), in tiles.</summary>
         public static Rectangle Area;
-        /// <summary>Centres (en cases) des carrés 8 × 8 d'Esseric Ore près desquels l'Esserwyrm apparaît.</summary>
+        /// <summary>Centers (in tiles) of the 8 × 8 Esseric Ore squares near which the Esserwyrm spawns.</summary>
         public static readonly System.Collections.Generic.List<Point> Nests = new();
 
         public static int Middle => Area.Y + Area.Height / 2;
 
-        /// <summary>0 hors du biome, 1 couche basse, 2 couche haute.</summary>
+        /// <summary>0 outside the biome, 1 lower layer, 2 upper layer.</summary>
         public static int Layer(Point tile)
         {
             if (!Generated || !Area.Contains(tile))
@@ -124,8 +124,8 @@ namespace CalamityFandom.Content.Biomes
                 Nests.Add(new Point(reader.ReadInt32(), reader.ReadInt32()));
         }
 
-        // [choix] Créé à la première défaite d'Umbrus (« only visible after Umbrus has been defeated ») ; mondes où Umbrus
-        // est déjà vaincu : au chargement
+        // [choix] Created on Umbrus's first defeat ("only visible after Umbrus has been defeated"); worlds where Umbrus
+        // is already defeated: on load
         public override void PostUpdateWorld()
         {
             if (Generated || !UmbrusSystem.Downed || Main.netMode == NetmodeID.MultiplayerClient)
@@ -142,8 +142,8 @@ namespace CalamityFandom.Content.Biomes
         }
 
         /// <summary>
-        /// [choix] Rectangle de 6 % de la largeur du monde, au bord du côté de l'Abyss (à 45 cases du bord), des cases 50 à
-        /// 50 + 45 % de la hauteur de la surface ; bordure de 2 cases de Skylac Sand.
+        /// [choix] Rectangle 6% of the world width, at the edge on the Abyss side (45 tiles from the edge), from tile 50 to
+        /// 50 + 45% of the surface height; 2-tile border of Skylac Sand.
         /// </summary>
         public static void Generate(UnifiedRandom rand)
         {
@@ -158,7 +158,7 @@ namespace CalamityFandom.Content.Biomes
             Generated = true;
             int x1 = x0 + w - 1, y1 = y0 + h - 1, mid = Middle;
 
-            // 1. Vide, eau, bordure (les coffres des îles volantes sont laissés en place)
+            // 1. Empty space, water, border (floating island chests are left in place)
             for (int x = x0; x <= x1; x++)
                 for (int y = y0; y <= y1; y++)
                 {
@@ -175,7 +175,7 @@ namespace CalamityFandom.Content.Biomes
                     }
                 }
 
-            // 2. Couche basse : fond ondulé de Skylac Stone couvert de Skylac Sand, veines de Stratostone, piliers et arches
+            // 2. Lower layer: wavy Skylac Stone floor covered with Skylac Sand, Stratostone veins, pillars and arches
             double phase = rand.NextDouble() * 10;
             int[] floor = new int[w];
             for (int dx = 0; dx < w; dx++)
@@ -195,13 +195,13 @@ namespace CalamityFandom.Content.Biomes
                 int width = rand.Next(3, 7);
                 for (int y = floor[dx] - height; y < floor[dx]; y++)
                 {
-                    // Pilier qui s'affine vers le haut, sommet arrondi
+                    // Pillar that tapers upward, rounded top
                     int half = width / 2 + (y > floor[dx] - height / 3 ? 1 : 0);
                     for (int px = x - half; px <= x + half; px++)
                         Place(px, y, stone);
                 }
                 Blob(x, floor[dx] - height, width / 2 + 2, 0.7f, stone);
-                // Une arche vers le pilier suivant, une fois sur trois
+                // An arch to the next pillar, one time in three
                 if (rand.NextBool(3))
                 {
                     int span = rand.Next(10, 18);
@@ -214,8 +214,8 @@ namespace CalamityFandom.Content.Biomes
                 }
             }
 
-            // 2 bis. Skylac Crystal (page du bloc, 11/12) : [choix] petites grappes lumineuses dans la Skylac Stone du fond, une
-            // pour 20 cases de largeur. Les Sky Abyss déjà générés n'en ont pas (Illuminal Crystalfish seulement).
+            // 2b. Skylac Crystal (block page, 11/12): [choix] small glowing clusters in the floor's Skylac Stone, one
+            // per 20 tiles of width. Sky Abysses generated before have none (Illuminal Crystalfish only).
             int crystal = TileOf("SkylacCrystal");
             if (crystal >= 0)
                 for (int v = 0; v < w / 20; v++)
@@ -224,11 +224,11 @@ namespace CalamityFandom.Content.Biomes
                     Blob(x0 + dx, Math.Min(y1 - 4, floor[dx] + 3 + rand.Next(3)), rand.Next(1, 3), 1f, crystal, onlyOver: stone);
                 }
 
-            // 3. Couche haute : petits îlots d'Esseric Ore
+            // 3. Upper layer: small Esseric Ore islets
             for (int i = 0; i < Math.Max(6, w / 28); i++)
                 Blob(x0 + rand.Next(12, w - 12), y0 + rand.Next(10, Math.Max(12, mid - y0 - 8)), rand.Next(3, 7), 0.55f, ore);
 
-            // 4. Carrés 8 × 8 d'Esseric Ore (page de l'Esserwyrm : il apparaît près d'eux) ; [choix] 3, répartis en largeur
+            // 4. 8 × 8 Esseric Ore squares (Esserwyrm page: it spawns near them); [choix] 3, spread across the width
             Nests.Clear();
             for (int k = 0; k < 3; k++)
             {
@@ -257,7 +257,7 @@ namespace CalamityFandom.Content.Biomes
             t.LiquidAmount = 0;
         }
 
-        /// <summary>Ellipse pleine (rapport hauteur/largeur <paramref name="flat"/>), bord irrégulier.</summary>
+        /// <summary>Filled ellipse (height/width ratio <paramref name="flat"/>), irregular edge.</summary>
         private static void Blob(int cx, int cy, int r, float flat, int type, int onlyOver = -1)
         {
             int ry = Math.Max(1, (int)(r * flat));
@@ -269,7 +269,7 @@ namespace CalamityFandom.Content.Biomes
                         continue;
                     if (onlyOver >= 0 && !(Main.tile[x, y].HasTile && Main.tile[x, y].TileType == onlyOver))
                         continue;
-                    // La bordure de Skylac Sand reste intacte
+                    // The Skylac Sand border stays intact
                     if (x < Area.X + 2 || x >= Area.Right - 2 || y < Area.Y + 2 || y >= Area.Bottom - 2)
                         continue;
                     Place(x, y, type);
@@ -277,7 +277,7 @@ namespace CalamityFandom.Content.Biomes
         }
     }
 
-    /// <summary>Pas d'ailes ; souffle et obscurité comme l'Abyss (couche 2 en bas, couche 4 en haut).</summary>
+    /// <summary>No wings; breath and darkness like the Abyss (layer 2 at the bottom, layer 4 at the top).</summary>
     public class SkyAbyssPlayer : ModPlayer
     {
         private int breathTimer;
@@ -297,7 +297,7 @@ namespace CalamityFandom.Content.Biomes
             int layer = Layer;
             if (layer == 0 || Player.whoAmI != Main.myPlayer)
                 return;
-            // [choix] Profondeur relative de l'Abyss : 0,4 (couche 2) et 0,85 (couche 4), formules de Calamity
+            // [choix] Relative Abyss depth: 0.4 (layer 2) and 0.85 (layer 4), Calamity's formulas
             double depth = layer == 2 ? 0.85 : 0.4;
             var cal = Player.Calamity();
             cal.darknessIntensity = Math.Max(cal.darknessIntensity, (float)(depth * 3));
@@ -317,7 +317,7 @@ namespace CalamityFandom.Content.Biomes
 
 namespace CalamityFandom.Content.Biomes
 {
-    /// <summary>[technique] Test : /wikiskyabyss crée le Sky Abyss s'il n'existe pas (même sans Umbrus) et vous y emmène.</summary>
+    /// <summary>[technique] Test: /wikiskyabyss creates the Sky Abyss if it doesn't exist (even without Umbrus) and takes you there.</summary>
     public class SkyAbyssCommand : ModCommand
     {
         public override CommandType Type => CommandType.World;

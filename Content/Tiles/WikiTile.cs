@@ -8,13 +8,13 @@ using Terraria.ObjectData;
 namespace CalamityFandom.Content.Tiles
 {
     /// <summary>
-    /// Tuile d'un matériau du wiki qui se pose (« Block » dans son infobox, image « (placed) » sur le wiki) : une instance
-    /// par matériau de WikiData/items.json qui a un champ « tile » (texture dans Assets/WikiTiles/, tools/gen_items.py).
-    /// Bloc : plein, la planche reprend le bloc du milieu de l'image du wiki (sans bordures). Barre : tuile 1 × 1 posée sur
-    /// un sol ou une autre barre, comme les barres de métal du jeu. Le matériau tombe quand on la casse (tModLoader).
-    /// [choix] Minerais (« Ore », « Slag », « Cluster ») brillants au Spelunker et repérés par le détecteur de métaux ;
-    /// pas de pioche minimale, sauf ceux que le monde génère (<see cref="MinPicks"/> : Shatterite Ore après The Forbidden Lantern, Frozen Hellstone : Large Father, pioche 280 ;
-    /// blocs du Sky Abyss : 250, Esseric Ore 300 ; Skylac Stone insensible aux explosifs).
+    /// Tile of a placeable wiki material ("Block" in its infobox, "(placed)" image on the wiki): one instance
+    /// per material of WikiData/items.json that has a "tile" field (texture in Assets/WikiTiles/, tools/gen_items.py).
+    /// Block: solid, the sheet reuses the middle block of the wiki image (without borders). Bar: 1 × 1 tile placed on
+    /// the ground or on another bar, like the game's metal bars. The material drops when it is broken (tModLoader).
+    /// [choix] Ores ("Ore", "Slag", "Cluster") glow with Spelunker and are picked up by the metal detector;
+    /// no minimum pickaxe, except those the world generates (<see cref="MinPicks"/>: Shatterite Ore after The Forbidden Lantern, Frozen Hellstone: Large Father, pickaxe 280;
+    /// Sky Abyss blocks: 250, Esseric Ore 300; Skylac Stone immune to explosives).
     /// </summary>
     [Autoload(false)]
     public class WikiTile : ModTile
@@ -28,27 +28,27 @@ namespace CalamityFandom.Content.Tiles
 
         private bool IsBar => data.Tile == "bar";
 
-        /// <summary>Pioche minimale des blocs générés (« pickreq » de leur infobox).</summary>
+        /// <summary>Minimum pickaxe power of generated blocks ("pickreq" from their infobox).</summary>
         private static readonly System.Collections.Generic.Dictionary<string, int> MinPicks = new()
         {
             ["ShatteriteOre"] = 200, ["FrozenHellstone"] = 280,
-            // Sky Abyss (03/12, pages des blocs)
+            // Sky Abyss (03/12, block pages)
             ["SkylacStone"] = 250, ["SkylacSand"] = 250, ["Stratostone"] = 250, ["EssericOre"] = 300,
-            // Pages inventées marquées « old content », faites quand même (11/12) : Skylac Crystal (Blossom Pickaxe),
-            // Darksand (Reactive Pickaxe, Stained Mountains pas encore générées)
+            // Made-up pages marked "old content", done anyway (11/12): Skylac Crystal (Blossom Pickaxe),
+            // Darksand (Reactive Pickaxe, Stained Mountains not generated yet)
             ["SkylacCrystal"] = 250, ["Darksand"] = 350,
         };
 
-        /// <summary>« It emits light » : couleur de l'infobox (Skylac Crystal, #00aaff), intensité [choix] 0,8.</summary>
+        /// <summary>"It emits light": infobox color (Skylac Crystal, #00aaff), intensity [choix] 0.8.</summary>
         private static readonly System.Collections.Generic.Dictionary<string, Vector3> Lights = new()
         {
             ["SkylacCrystal"] = new Vector3(0f, 0.67f, 1f) * 0.8f,
         };
 
-        /// <summary>« It cannot be destroyed with explosives » (pages des blocs).</summary>
+        /// <summary>"It cannot be destroyed with explosives" (block pages).</summary>
         private static readonly System.Collections.Generic.HashSet<string> NoExplode = new() { "SkylacStone", "SkylacCrystal", "Sporezol" };
 
-        /// <summary>« It is impossible to break » (Sporezol, 14/12).</summary>
+        /// <summary>"It is impossible to break" (Sporezol, 14/12).</summary>
         private static readonly System.Collections.Generic.HashSet<string> Unbreakable = new() { "Sporezol" };
 
         public override bool CanKillTile(int i, int j, ref bool blockDamaged) => !Unbreakable.Contains(data.Name);

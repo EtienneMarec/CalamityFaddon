@@ -10,17 +10,17 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Buffs
 {
     /// <summary>
-    /// Wiki: Shell Speed Boost.txt — 5 s de +90 % de vitesse quand on est touché avec la Giant Shell ou la Flame-Licked
-    /// Shell, sauf avec un accessoire qui donne Panic! (Panic Necklace et ses améliorations).
-    /// Full Fandom seulement : les deux coquilles reprennent l'effet du wiki (Calamity les a refaites : ruée ralentie
-    /// jusqu'au premier coup, parade). Calamity++ garde celles de Calamity. Choix : docs/decisions.md, « Shell Speed Boost ».
+    /// Wiki: Shell Speed Boost.txt — 5 s of +90% speed when hit with the Giant Shell or the Flame-Licked
+    /// Shell, except with an accessory that gives Panic! (Panic Necklace and its upgrades).
+    /// Full Fandom only: both shells take back the wiki's effect (Calamity reworked them: slowed dash
+    /// until the first hit, parry). Calamity++ keeps Calamity's. Choices: docs/decisions.md, "Shell Speed Boost".
     /// </summary>
     public class ShellSpeedBoost : ModBuff
     {
         public override void Update(Player player, ref int buffIndex)
         {
             player.moveSpeed += 0.9f;
-            // Flame-Licked Shell : -18 défense les 3 premières secondes (infobulle ; le buff dure 5 s)
+            // Flame-Licked Shell: -18 defense for the first 3 seconds (tooltip; the buff lasts 5 s)
             if (player.GetModPlayer<ShellPlayer>().FlameLicked && player.buffTime[buffIndex] > 120)
                 player.statDefense -= 18;
         }
@@ -40,7 +40,7 @@ namespace CalamityFandom.Content.Buffs
 
         public override void PostUpdateRunSpeeds()
         {
-            // Flame-Licked Shell : vitesse et accélération -35 %
+            // Flame-Licked Shell: speed and acceleration -35%
             if (FlameLicked)
             {
                 Player.maxRunSpeed *= 0.65f;
@@ -50,7 +50,7 @@ namespace CalamityFandom.Content.Buffs
         }
     }
 
-    /// <summary>Les deux coquilles du wiki (Full Fandom) : stats, effet au coup reçu et infobulle de leur page.</summary>
+    /// <summary>The wiki's two shells (Full Fandom): stats, on-hit effect and tooltip from their page.</summary>
     public class FandomShells : GlobalItem
     {
         public override bool AppliesToEntity(Item entity, bool lateInstantiation)
@@ -64,7 +64,7 @@ namespace CalamityFandom.Content.Buffs
             var shell = player.GetModPlayer<ShellPlayer>();
             if (item.type == ModContent.ItemType<GiantShell>())
             {
-                // « 15% reduced movement speed and 5% damage reduction » (la défense 6 vient de WikiStats)
+                // "15% reduced movement speed and 5% damage reduction" (the 6 defense comes from WikiStats)
                 cal.gShell = false;
                 shell.Giant = true;
                 player.moveSpeed -= 0.15f;
@@ -72,7 +72,7 @@ namespace CalamityFandom.Content.Buffs
             }
             else
             {
-                // Pas de parade : renvoi de 25 % des dégâts, lave 4 s (la défense 36 vient de WikiStats)
+                // No parry: reflects 25% of the damage, lava 4 s (the 36 defense comes from WikiStats)
                 cal.flameLickedShell = false;
                 if (cal.AccessoryParryItem == item)
                     cal.AccessoryParryItem = null;

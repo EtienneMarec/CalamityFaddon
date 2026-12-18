@@ -10,8 +10,8 @@ using Terraria.ModLoader.IO;
 namespace CalamityFandom.Content.Buffs
 {
     /// <summary>
-    /// Wiki: Defiled One.txt — plus de vol aux ailes ni de sauts multiples ; un nouveau double saut à la place.
-    /// [choix] Le nouveau double saut est celui de la Cloud in a Bottle. Source (DWN-∞, Zero) pas encore faite.
+    /// Wiki: Defiled One.txt — no more wing flight or multiple jumps; a new double jump instead.
+    /// [choix] The new double jump is the Cloud in a Bottle's. Source (DWN-∞, Zero) not done yet.
     /// </summary>
     public class DefiledOne : WikiDebuff
     {
@@ -19,8 +19,8 @@ namespace CalamityFandom.Content.Buffs
     }
 
     /// <summary>
-    /// Wiki: Eradication.txt — pas de régénération ; -120 PV/s et -100 % de réduction des dégâts (joueur), -1000 PV/s et
-    /// -100 % de réduction des dégâts (ennemi). [choix] Valeurs de l'infobox (le texte dit 80 et 600).
+    /// Wiki: Eradication.txt — no regeneration; -120 HP/s and -100% damage reduction (player), -1000 HP/s and
+    /// -100% damage reduction (enemy). [choix] Infobox values (the text says 80 and 600).
     /// </summary>
     public class Eradication : WikiDebuff
     {
@@ -32,15 +32,15 @@ namespace CalamityFandom.Content.Buffs
         protected override void UpdateNPC(NPC npc, int buffTime) => npc.Calamity().DR = 0f;
     }
 
-    /// <summary>Wiki: Flight Curse.txt — les ailes ne marchent plus, plus aucune forme de vol.</summary>
+    /// <summary>Wiki: Flight Curse.txt — wings no longer work, no form of flight at all.</summary>
     public class FlightCurse : WikiDebuff
     {
         protected override void UpdatePlayer(Player player) => player.GetModPlayer<WikiDebuffs1203Player>().NoFlight = true;
     }
 
     /// <summary>
-    /// Wiki: Omnislime.txt — pas un debuff unique : Shadowflame, Slimed, Vaporfied et Whispering Death ensemble.
-    /// [choix] Le debuff applique les quatre tant qu'il dure (icône Omnislime en plus).
+    /// Wiki: Omnislime.txt — not a single debuff: Shadowflame, Slimed, Vaporfied and Whispering Death together.
+    /// [choix] The debuff applies all four while it lasts (plus the Omnislime icon).
     /// </summary>
     public class Omnislime : WikiDebuff
     {
@@ -62,8 +62,8 @@ namespace CalamityFandom.Content.Buffs
     }
 
     /// <summary>
-    /// Wiki: Punishment.txt — -1 PV max par seconde, vitesse de déplacement -50 %, plus de vol ; une fois retiré, les PV max
-    /// reviennent à 1 par seconde. Source (Profaned Desert) pas encore faite. [choix] Au plus -90 % des PV max.
+    /// Wiki: Punishment.txt — -1 max HP per second, movement speed -50%, no more flight; once removed, max HP
+    /// comes back at 1 per second. Source (Profaned Desert) not done yet. [choix] At most -90% of max HP.
     /// </summary>
     public class Punishment : WikiDebuff
     {
@@ -81,7 +81,7 @@ namespace CalamityFandom.Content.Buffs
     public class WikiDebuffs1203Player : ModPlayer
     {
         public bool Defiled, NoFlight, Punished;
-        /// <summary>PV max perdus sous Punishment (reviennent à 1 par seconde ensuite).</summary>
+        /// <summary>Max HP lost under Punishment (comes back at 1 per second afterwards).</summary>
         public int PunishedLife;
         private int punishTimer;
 
@@ -109,7 +109,7 @@ namespace CalamityFandom.Content.Buffs
             }
             if (Defiled)
             {
-                // [technique] Sauts de Terraria coupés ; ceux d'autres mods ne sont pas touchés
+                // [technique] Terraria's jumps are cut; those from other mods are not affected
                 foreach (ExtraJump jump in new[] { ExtraJump.SandstormInABottle, ExtraJump.BlizzardInABottle, ExtraJump.FartInAJar,
                     ExtraJump.TsunamiInABottle, ExtraJump.UnicornMount, ExtraJump.SantankMount, ExtraJump.GoatMount, ExtraJump.BasiliskMount })
                     Player.GetJumpState(jump).Disable();
