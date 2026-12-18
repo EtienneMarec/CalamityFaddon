@@ -6652,7 +6652,7 @@ généré), Glowflies et Chasm Beast (ennemis générés).
 - [technique] Non fait : les boîtes à musique (sans page).
 - Éclairage (18/12, `VoidLighting.cs`) : un bloc qui arrête la lumière (`Main.tileBlockLight`) est éclairé sur sa face, puis
   la lumière s'arrête : derrière, noir complet. Night Owl n'éclaircit plus rien. Les glowmasks restent visibles (ce n'est
-  pas de l'éclairage). Identique dans les deux modes ([choix], à valider : au plus près du Fandom).
+  pas de l'éclairage). Identique dans les deux modes ([validé] 18/12 : au plus près du Fandom).
   - [technique] Moyen : `Player.solidLightDecay = 0` à chaque mise à jour du joueur local (le moteur multiplie par cette
     valeur l'atténuation dans les blocs, appliquée quand la lumière quitte la case), remis à 1 en sortant ; Night Owl
     annulé par `ModifyLightingBrightness` (échelle 1 / 1,03, ou 0,97 dans l'ancien moteur soustractif).
@@ -6709,11 +6709,11 @@ Page Caelus (addon « Deimos, the Starborn Princess »), entrée par le Q.C.S.T.
   page, absent.
 - Pas encore : planétoïdes de Pitchblende et Primordial Ore, Martian Madness, l'éclairage réservé aux maisons respirables.
 - Soleil et Depth Hair Dye (18/12, `CaelusAmbience.cs`), selon l'altitude du joueur local, identiques dans les deux modes
-  ([choix], à valider) :
+  ([validé] 18/12) :
   - [choix] le soleil vanilla se fond linéairement dans « Caelus Sun » (blanc) de 0 à 7,5 % ; tout blanc au-dessus. Pendant
     une éclipse, soleil d'éclipse vanilla. [technique] Hook `On_Main.DrawSunAndMoon` appelé deux fois (soleil vanilla,
     puis texture remplacée), l'opacité passe par `tempMushroomInfluence`.
-  - [choix] Depth Hair Dye : au-dessus de 7,5 %, cheveux noirs (RVB 25, 25, 25, pour garder un peu de relief), toujours
+  - [validé] 18/12, Depth Hair Dye : au-dessus de 7,5 %, cheveux noirs (RVB 25, 25, 25, pour garder un peu de relief), toujours
     soumis à la lumière ; en dessous, couleurs vanilla selon la profondeur. [technique] Hook `On_Player.GetHairColor`
     (couvre le dessin du joueur, la carte et les icônes).
   Luminous Altar, Olistene et La Ruga au sommet : faits le 14/12 (sections plus bas).

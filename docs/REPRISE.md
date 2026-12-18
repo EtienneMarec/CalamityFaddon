@@ -26,7 +26,6 @@ Mis à jour le 18/12. Réécrit à chaque lot par le skill `lot`.
 - Ne pas commiter `reports/*`, `Mods.CalamityMod.hjson`, les `Mods.CalamityFandom*.hjson` reformatés (modifiés avant).
 
 ## En attente de l'utilisateur
-- Ce lot : ambiance identique dans les deux modes ([choix], à valider), cheveux noirs RVB 25 ([choix]).
 - Liste complète : `docs/TESTS.md`, « Décisions en attente ». Plus récentes : Abyssal Flames (deux modes ?), Taming
   d'Olistene, noms secrets Crab secret / Fanny / Xeroc, Codebreaker des Exo Mechs en Full Fandom ; à concevoir ensemble :
   Void Queen, Five Pebbles, Jelly Monsoon, Umbrus Eclipse, Biomass, Malice et Nightmare Mode ; commentaires Python de
