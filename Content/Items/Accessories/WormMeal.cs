@@ -7,11 +7,11 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Accessories
 {
     /// <summary>
-    /// Wiki: Worm Meal.txt — quand un sbire touche un ennemi, il lâche 1 ou 2 vers parasites (5 au plus) : ils courent au sol,
-    /// sautent haut, s'accrochent à un ennemi et le mordent toutes les 0,66 s (12 dégâts d'invocation, Confused et Slow 2 s),
-    /// puis explosent après 2 s de morsure, ou après 5 s sans cible. Recette du wiki (Gullet Worm, 3 Stinkfish).
-    /// [choix] Vers dessinés avec le sprite du Gullet Worm (l'image de la page) ; ils comptent les attaques des sbires et
-    /// celles de leurs projectiles ; leur « explosion » ne fait pas de dégâts (la page n'en donne pas).
+    /// Wiki: Worm Meal.txt — when a minion hits an enemy, it drops 1 or 2 parasite worms (5 at most): they run on the ground,
+    /// jump high, latch onto an enemy and bite it every 0.66 s (12 summon damage, Confused and Slow 2 s),
+    /// then explode after 2 s of biting, or after 5 s without a target. Wiki recipe (Gullet Worm, 3 Stinkfish).
+    /// [choix] Worms drawn with the Gullet Worm sprite (the page's image); they count the attacks of minions and
+    /// of their projectiles; their "explosion" deals no damage (the page gives none).
     /// </summary>
     public class WormMeal : ModItem
     {
@@ -52,8 +52,8 @@ namespace CalamityFandom.Content.Items.Accessories
     }
 
     /// <summary>
-    /// Ver parasite du Worm Meal : court au sol vers un ennemi (saute haut), s'y accroche et mord toutes les 40 ticks pendant
-    /// 2 s, puis explose ; 5 s sans cible : explose aussi. ai[0] = ennemi accroché + 1 ; localAI[0] = temps accroché ou sans cible.
+    /// Worm Meal parasite worm: runs on the ground towards an enemy (jumps high), latches onto it and bites every 40 ticks for
+    /// 2 s, then explodes; 5 s without a target: explodes too. ai[0] = latched enemy + 1; localAI[0] = time latched or without a target.
     /// </summary>
     public class ParasiticWorm : ModProjectile
     {
@@ -101,7 +101,7 @@ namespace CalamityFandom.Content.Items.Accessories
                 float dir = System.Math.Sign(target.Center.X - Projectile.Center.X);
                 Projectile.velocity.X = MathHelper.Lerp(Projectile.velocity.X, dir * 7f, 0.1f);
                 Projectile.spriteDirection = Projectile.direction = (int)dir;
-                // « Both high speed and jump height » : saute vers une cible plus haute ou contre un mur
+                // "Both high speed and jump height": jumps towards a higher target or against a wall
                 bool onGround = Projectile.velocity.Y == 0f || Collision.SolidCollision(Projectile.BottomLeft, Projectile.width, 2);
                 if (onGround && (target.Center.Y < Projectile.Center.Y - 40f || Collision.SolidCollision(Projectile.position + new Vector2(dir * 8f, 0f), Projectile.width, Projectile.height)))
                     Projectile.velocity.Y = -11f;

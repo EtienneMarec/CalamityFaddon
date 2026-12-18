@@ -13,7 +13,8 @@ toucher au code. Trop gros pour une passe : découpé en sous-lots, un commit ch
 7. Passe finale : liste des restes non détectés (`miss.py`, ~150 lignes courtes : « approche », « poursuite »...).
 - Fait : sous-lot 1 (marqueurs, outils, `Common/`, `CalamityFandom.cs`, `tools/chess_puzzles`) : build OK, auto-test
   PASS dans les 3 modes, 1 541 pages toujours cochées. Sous-lot 2 (`Content/Items/Weapons`, 73 fichiers) : build OK.
-- Reste : sous-lots 3 à 7.
+  Sous-lot 3 (reste de `Content/Items`) : build OK.
+- Reste : sous-lots 4 à 7.
 
 ## Méthode
 - Script `comments.py` du scratchpad (session) : `stats`, `extract <préfixe> <fichier>` (blocs `@@ chemin:début-fin`),

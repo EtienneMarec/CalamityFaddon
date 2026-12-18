@@ -5,10 +5,10 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Armor
 {
     /// <summary>
-    /// Wiki: Wulfrum Hardhat.txt — casque d'avant Hardmode, 2 défense, immunité aux pièges ; obtenu en apprivoisant The
-    /// Inventors (récompense de la page Taming). [choix] Pièges = projectiles marqués « trap » par le jeu (fléchettes,
-    /// lances, boules à pointes, flammes, explosifs des pièges) et rochers.
-    /// [technique] Planche portée fabriquée à partir de l'image « Equipped » du wiki (chapeau recopié sur chaque image).
+    /// Wiki: Wulfrum Hardhat.txt — pre-Hardmode helmet, 2 defense, immunity to traps; obtained by taming The
+    /// Inventors (reward from the Taming page). [choix] Traps = projectiles flagged "trap" by the game (darts,
+    /// spears, spiky balls, flames, trap explosives) and boulders.
+    /// [technique] Worn sheet made from the wiki's "Equipped" image (hat copied onto each frame).
     /// </summary>
     [AutoloadEquip(EquipType.Head)]
     public class WulfrumHardhat : ModItem

@@ -4,13 +4,13 @@ using Terraria.GameContent.ItemDropRules;
 using Terraria.ID;
 using Terraria.ModLoader;
 
-// Objets de lore des boss du mod (page Lore items, butin « Always on first kill » des infobox, déjà dans loot.json ; recettes
-// Bookcase du wiki : trophée + 10 Conquest Fragment, appliquées par WikiRecipes). Même fonctionnement que ceux de Calamity
-// (classe LoreItem : texte avec Maj, flotte, ne s'utilise pas).
+// Lore items of the mod's bosses (Lore items page, "Always on first kill" loot from the infoboxes, already in loot.json; wiki
+// Bookcase recipes: trophy + 10 Conquest Fragment, applied by WikiRecipes). Same behavior as Calamity's
+// (LoreItem class: text with Shift, floats, cannot be used).
 
 namespace CalamityFandom.Content.Items.Lore
 {
-    /// <summary>Objet de lore : nom affiché = titre de la page sans « (Lore) », texte de la page Lore items (clé « Lore »).</summary>
+    /// <summary>Lore item: displayed name = page title without "(Lore)", text from the Lore items page ("Lore" key).</summary>
     public abstract class WikiLore : LoreItem
     {
         public override string Texture => "CalamityFandom/Content/Items/Lore/" + Name;
@@ -26,58 +26,58 @@ namespace CalamityFandom.Content.Items.Lore
         }
     }
 
-    /// <summary>Wiki: The Inventors.txt — lore des Inventors (page Lore items).</summary>
+    /// <summary>Wiki: The Inventors.txt — lore of the Inventors (Lore items page).</summary>
     public class LoreInventors : WikiLore { protected override int Rarity => ItemRarityID.Blue; }
 
-    /// <summary>Wiki: Wulfrum Excavator.txt — lore du Wulfrum Excavator.</summary>
+    /// <summary>Wiki: Wulfrum Excavator.txt — lore of the Wulfrum Excavator.</summary>
     public class LoreWulfrumExcavator : WikiLore { protected override int Rarity => ItemRarityID.Blue; }
 
-    /// <summary>Wiki: Destroyer of Sanity.txt — lore du Destroyer of Sanity.</summary>
+    /// <summary>Wiki: Destroyer of Sanity.txt — lore of the Destroyer of Sanity.</summary>
     public class LoreDestroyerofSanity : WikiLore { protected override int Rarity => ItemRarityID.LightRed; }
 
-    /// <summary>Wiki: The Forbidden Lantern.txt — lore de The Forbidden Lantern.</summary>
+    /// <summary>Wiki: The Forbidden Lantern.txt — lore of The Forbidden Lantern.</summary>
     public class LoreForbiddenLantern : WikiLore { protected override int Rarity => ItemRarityID.Pink; }
 
-    /// <summary>Lore de Pandora, the Hypnotized Witch.</summary>
+    /// <summary>Lore of Pandora, the Hypnotized Witch.</summary>
     public class LorePandora : WikiLore { protected override int Rarity => ItemRarityID.Pink; }
 
-    /// <summary>Lore de The Derellect.</summary>
+    /// <summary>Lore of The Derellect.</summary>
     public class LoreDerellect : WikiLore { protected override int Rarity => ItemRarityID.LightPurple; }
 
-    /// <summary>Lore de The Wall of Bronze.</summary>
+    /// <summary>Lore of The Wall of Bronze.</summary>
     public class LoreWallofBronze : WikiLore { protected override int Rarity => ModContent.RarityType<BurnishedAuric>(); }
 
-    /// <summary>Lore de Goozma.</summary>
+    /// <summary>Lore of Goozma.</summary>
     public class LoreGoozma : WikiLore { protected override int Rarity => ModContent.RarityType<BurnishedAuric>(); }
 
-    /// <summary>Lore de l'Exosphere (Exo Mechs, « The Fabricational Quartet »).</summary>
+    /// <summary>Lore of the Exosphere (Exo Mechs, "The Fabricational Quartet").</summary>
     public class LoreExosphere : WikiLore { protected override int Rarity => ModContent.RarityType<BurnishedAuric>(); }
 
-    /// <summary>[choix] Lore de Profusion : pas de texte sur le wiki ; rareté Turquoise (entre The Starborn Moth et DoG).</summary>
+    /// <summary>[choix] Lore of Profusion: no text on the wiki; Turquoise rarity (between The Starborn Moth and DoG).</summary>
     public class LoreProfusion : WikiLore { protected override int Rarity => ModContent.RarityType<Turquoise>(); }
 
-    /// <summary>[choix] Lore de The Starborn Moth : pas de texte sur le wiki ; rareté Purple (après le Moon Lord).</summary>
+    /// <summary>[choix] Lore of The Starborn Moth: no text on the wiki; Purple rarity (after the Moon Lord).</summary>
     public class LoreStarbornMoth : WikiLore { protected override int Rarity => ItemRarityID.Purple; }
 
-    /// <summary>[choix] Lore de Pyrogen : pas de texte sur le wiki ; rareté Pink (Hardmode).</summary>
+    /// <summary>[choix] Lore of Pyrogen: no text on the wiki; Pink rarity (Hardmode).</summary>
     public class LorePyrogen : WikiLore { protected override int Rarity => ItemRarityID.Pink; }
 
-    /// <summary>[choix] Lore de Phytogen : pas de texte sur le wiki ; rareté Lime (Hardmode).</summary>
+    /// <summary>[choix] Lore of Phytogen: no text on the wiki; Lime rarity (Hardmode).</summary>
     public class LorePhytogen : WikiLore { protected override int Rarity => ItemRarityID.Lime; }
 
-    /// <summary>[choix] Lore de la Cumulomenace : pas de texte sur le wiki ; rareté Orange.</summary>
+    /// <summary>[choix] Lore of the Cumulomenace: no text on the wiki; Orange rarity.</summary>
     public class LoreCumulomenace : WikiLore { protected override int Rarity => ItemRarityID.Orange; }
 
-    /// <summary>[choix] Lore de Yald'xoroath (« False Deity God ») : pas de texte sur le wiki ; rareté CalamityRed.</summary>
+    /// <summary>[choix] Lore of Yald'xoroath ("False Deity God"): no text on the wiki; CalamityRed rarity.</summary>
     public class LoreFalseDeityGod : WikiLore { protected override int Rarity => ModContent.RarityType<CalamityRed>(); }
 }
 
 namespace CalamityFandom.Content.Items.Lore
 {
     /// <summary>
-    /// Lore dont le butin n'est pas dans loot.json (infobox imbriquées ou groupe de boss) : The Forbidden Lantern, The Starborn
-    /// Moth et l'Exosphere (Exo Mechs). Premier kill seulement, comme les autres. [choix] Exosphere : lâchée par le dernier
-    /// Exo Mech tué (Ares, Thanatos ou Apollo) tant que les Exo Mechs n'ont jamais été vaincus.
+    /// Lore whose loot is not in loot.json (nested infoboxes or boss group): The Forbidden Lantern, The Starborn
+    /// Moth and the Exosphere (Exo Mechs). First kill only, like the others. [choix] Exosphere: dropped by the last
+    /// Exo Mech killed (Ares, Thanatos or Apollo) as long as the Exo Mechs have never been defeated.
     /// </summary>
     public class WikiLoreDrops : Terraria.ModLoader.GlobalNPC
     {

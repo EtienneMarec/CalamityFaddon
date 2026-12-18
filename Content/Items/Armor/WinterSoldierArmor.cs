@@ -10,19 +10,19 @@ using Terraria.ID;
 using Terraria.Localization;
 using Terraria.ModLoader;
 
-// Armure Winter Soldier (lot du 03/12). Le wiki n'a aucune image : icônes et rendu porté de la Snow Ruffian de Calamity
-// (provisoire, docs/SPRITES.md).
+// Winter Soldier armor (batch of 03/12). The wiki has no image: icons and worn look of Calamity's Snow Ruffian
+// (temporary, docs/SPRITES.md).
 
 namespace CalamityFandom.Content.Items.Armor
 {
     /// <summary>
-    /// Wiki: Winter Soldier armor.txt — vendue par The General après la Moon Lord (sa boutique la résout par nom).
-    /// Pièces : Visage 19 déf. (+12 % dégâts, +8 % critique), Chestplate 28 (+2 serviteurs, +12 %, +8 %), Leggings 22
-    /// (+12 % vitesse, +12 % dégâts et critique). Ensemble : +20 % de réduction des dégâts, plus de pénalité d'invocateur,
-    /// Armor Set Bonus = cinq clones à 20 PV qui copient l'équipement et l'arme tenue, se déplacent seuls et esquivent ;
-    /// le dernier tué, 1 min de recharge.
-    /// [choix] La section « Stats » de la page (130 déf., +46 % dégâts, +38 % critique, ensemble compris) dépasse la somme des
-    /// pièces : le bonus d'ensemble ajoute la différence (+61 déf., +10 % dégâts, +10 % critique).
+    /// Wiki: Winter Soldier armor.txt — sold by The General after the Moon Lord (his shop resolves it by name).
+    /// Pieces: Visage 19 def. (+12% damage, +8% crit), Chestplate 28 (+2 minions, +12%, +8%), Leggings 22
+    /// (+12% speed, +12% damage and crit). Set: +20% damage reduction, no more summoner penalty,
+    /// Armor Set Bonus = five 20 HP clones that copy the equipment and the held weapon, move on their own and dodge;
+    /// the last one killed, 1 min cooldown.
+    /// [choix] The page's "Stats" section (130 def., +46% damage, +38% crit, set included) exceeds the sum of the
+    /// pieces: the set bonus adds the difference (+61 def., +10% damage, +10% crit).
     /// </summary>
     public abstract class WinterSoldierPiece : StandInArmor
     {
@@ -93,11 +93,11 @@ namespace CalamityFandom.Content.Items.Armor
         }
     }
 
-    /// <summary>Bonus d'ensemble : touche, recharge et suppression de la pénalité d'invocateur de Calamity.</summary>
+    /// <summary>Set bonus: key, cooldown and removal of Calamity's summoner penalty.</summary>
     public class WinterSoldierPlayer : ModPlayer
     {
         public const int Clones = 5, CooldownTicks = 60 * 60;
-        /// <summary>[technique] BalancingConstants.SummonerCrossClassNerf de Calamity (interne) : 0,75.</summary>
+        /// <summary>[technique] Calamity's BalancingConstants.SummonerCrossClassNerf (internal): 0.75.</summary>
         private const float SummonerCrossClassNerf = 0.75f;
         public bool Set;
         public int Cooldown;
@@ -130,7 +130,7 @@ namespace CalamityFandom.Content.Items.Armor
                 Projectile.NewProjectile(Player.GetSource_FromThis(), Player.Center + offset, Vector2.Zero,
                     ModContent.ProjectileType<WinterSoldierClone>(), damage, weapon.knockBack, Player.whoAmI, weapon.type, i);
             }
-            // La recharge démarre quand le dernier clone meurt
+            // The cooldown starts when the last clone dies
             Cooldown = CooldownTicks;
         }
 
@@ -145,11 +145,11 @@ namespace CalamityFandom.Content.Items.Armor
     }
 
     /// <summary>
-    /// Clone du joueur (Winter Soldier) : 20 PV, copie l'apparence et l'arme tenue au moment de l'appel.
-    /// [choix] Il erre près du joueur (sautille, 30 blocs au plus), s'écarte des ennemis et des projectiles hostiles à moins de
-    /// 8 blocs ; tire le projectile de l'arme vers l'ennemi le plus proche à sa cadence (arme sans projectile ou à canaliser :
-    /// il fonce dessus et frappe au contact) ; dégâts reçus = dégâts du coup − la moitié de la défense du joueur (au moins 1),
-    /// 1/2 s d'invulnérabilité après un coup. Disparaît si le joueur meurt ou retire l'armure.
+    /// Player clone (Winter Soldier): 20 HP, copies the look and the weapon held at the moment of the call.
+    /// [choix] It wanders near the player (hops, 30 blocks at most), moves away from enemies and hostile projectiles within
+    /// 8 blocks; fires the weapon's projectile towards the nearest enemy at its rate (weapon with no projectile or channeled:
+    /// it rushes at it and hits on contact); damage taken = hit damage − half the player's defense (at least 1),
+    /// 1/2 s of invulnerability after a hit. Vanishes if the player dies or removes the armor.
     /// </summary>
     public class WinterSoldierClone : ModProjectile
     {
@@ -176,7 +176,7 @@ namespace CalamityFandom.Content.Items.Armor
             Projectile.localNPCHitCooldown = 30;
         }
 
-        /// <summary>L'arme tenue tire-t-elle un projectile utilisable par le clone ?</summary>
+        /// <summary>Does the held weapon fire a projectile the clone can use?</summary>
         private bool Shoots(out Item item)
         {
             item = Weapon > 0 && Weapon < ItemLoader.ItemCount ? ContentSamples.ItemsByType[Weapon] : null;
@@ -221,7 +221,7 @@ namespace CalamityFandom.Content.Items.Armor
                     target = n;
                 }
 
-            // Esquive : s'écarte de la menace la plus proche
+            // Dodge: moves away from the nearest threat
             Vector2? threat = null;
             float threatDist = 8 * 16f;
             foreach (NPC n in Main.ActiveNPCs)
@@ -261,7 +261,7 @@ namespace CalamityFandom.Content.Items.Armor
                     Projectile.netUpdate = true;
                 }
             }
-            // Trop loin (téléportation, chute) : revient près du joueur
+            // Too far (teleport, fall): comes back near the player
             if (Projectile.Distance(owner.Center) > 120 * 16f)
             {
                 Projectile.Center = owner.Center;

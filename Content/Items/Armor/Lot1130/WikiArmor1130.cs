@@ -14,20 +14,20 @@ using Terraria.ID;
 using Terraria.Localization;
 using Terraria.ModLoader;
 
-// Lot du 30/11 (8) : ensembles d'armure du wiki. Comme le lot AN, le rendu porté reprend une armure de Calamity
-// (provisoire, docs/SPRITES.md) : Corpulent = Bloodflare, Banana Clown = Prismatic, Grarble = Marnite Architect,
-// Entropic = Demonshade, Animatronic = Lunic Corps, Abyssal = Fathom Swarmer, Hadopelagic = Omega Blue. Les pièces
-// « Shoes / Boots » se portent en accessoire (pas d'emplacement de bottes). Recettes du wiki.
+// Batch of 30/11 (8): wiki armor sets. Like batch AN, the worn look reuses a Calamity armor
+// (temporary, docs/SPRITES.md): Corpulent = Bloodflare, Banana Clown = Prismatic, Grarble = Marnite Architect,
+// Entropic = Demonshade, Animatronic = Lunic Corps, Abyssal = Fathom Swarmer, Hadopelagic = Omega Blue. The
+// "Shoes / Boots" pieces are worn as accessories (no boots slot). Wiki recipes.
 
 namespace CalamityFandom.Content.Items.Armor.Lot1130
 {
-    /// <summary>Pièce de ce lot : StandInArmor + bonus de pièce.</summary>
+    /// <summary>Piece of this batch: StandInArmor + piece bonus.</summary>
     public abstract class Armor1130 : StandInArmor
     {
         protected static Armor1130Player Of(Player player) => player.GetModPlayer<Armor1130Player>();
     }
 
-    /// <summary>Bottes portées en accessoire (Corpulent Shoes, Banana Clown Boots).</summary>
+    /// <summary>Boots worn as an accessory (Corpulent Shoes, Banana Clown Boots).</summary>
     public abstract class Boots1130 : ModItem
     {
         protected abstract int Defense { get; }
@@ -50,9 +50,9 @@ namespace CalamityFandom.Content.Items.Armor.Lot1130
     // ------------------------------------------------------------------ Corpulent
 
     /// <summary>
-    /// Wiki: Corpulent coverings.txt — 4 pièces (7 Disgusting Meat en tout) : Mask +2 dégâts de mêlée, Chestplate +5, Pants
-    /// +3 et +6 % de vitesse, Shoes (accessoire) +6 % de vitesse. Ensemble : toutes les attaques infligent Burning Blood 10 s ;
-    /// « removes the melee speed cap » : **[technique]** Calamity 2.2.2 n'a plus de plafond de vitesse de mêlée.
+    /// Wiki: Corpulent coverings.txt — 4 pieces (7 Disgusting Meat in all): Mask +2 melee damage, Chestplate +5, Pants
+    /// +3 and +6% speed, Shoes (accessory) +6% speed. Set: all attacks inflict Burning Blood 10 s;
+    /// "removes the melee speed cap": **[technique]** Calamity 2.2.2 no longer has a melee speed cap.
     /// </summary>
     public abstract class CorpulentPiece : Armor1130
     {
@@ -118,9 +118,9 @@ namespace CalamityFandom.Content.Items.Armor.Lot1130
     // ------------------------------------------------------------------ Banana Clown
 
     /// <summary>
-    /// Wiki: Banana Clown armor.txt — lâchées par les Banana Clowns (33 % par pièce, butin du wiki) : Mask, Sleeves, Pants +2
-    /// dégâts magiques chacune, Pants et Boots (accessoire) +7 % de vitesse. Ensemble : manger un fruit donne 10 s de mana
-    /// illimité et +10 % de dégâts magiques, une fois par minute.
+    /// Wiki: Banana Clown armor.txt — dropped by Banana Clowns (33% per piece, wiki loot): Mask, Sleeves, Pants +2
+    /// magic damage each, Pants and Boots (accessory) +7% speed. Set: eating a fruit gives 10 s of unlimited
+    /// mana and +10% magic damage, once per minute.
     /// </summary>
     public abstract class BananaClownPiece : Armor1130
     {
@@ -184,9 +184,9 @@ namespace CalamityFandom.Content.Items.Armor.Lot1130
     // ------------------------------------------------------------------ Grarble
 
     /// <summary>
-    /// Wiki: Grarble coverings.txt — Weighted Helm +5 % de dégâts à distance, Platemail +3 % de critique à distance, Greaves
-    /// +7 % de vitesse. Ensemble : des coups à distance qui s'enchaînent sans être touché donnent jusqu'à 10 défense, perdue
-    /// au premier coup reçu. [choix] +1 défense par seconde de coups enchaînés (un coup à distance toutes les 1,5 s au plus).
+    /// Wiki: Grarble coverings.txt — Weighted Helm +5% ranged damage, Platemail +3% ranged crit, Greaves
+    /// +7% speed. Set: ranged hits chained without being hit give up to 10 defense, lost
+    /// on the first hit taken. [choix] +1 defense per second of chained hits (one ranged hit every 1.5 s at most).
     /// </summary>
     public abstract class GrarblePiece : Armor1130
     {
@@ -233,11 +233,11 @@ namespace CalamityFandom.Content.Items.Armor.Lot1130
     // ------------------------------------------------------------------ Entropic
 
     /// <summary>
-    /// Wiki: Entropic Armor.txt — multiclasse, après Umbrus (qui en lâche une pièce, 50 % : TODO avec le boss). Skull 30
-    /// défense, +40 % de dégâts, +140 PV et mana ; Tunic 20, +20 %, +60 PV et mana, 40 % de chances de ne pas consommer
-    /// munitions, mana ou armes de spy ; Boots 30, +60 % de vitesse, 40 % de même. Ensemble : +80 % de dégâts et de vitesse,
-    /// toutes les attaques infligent Umbric Fumes (« Umbrus Fumes » du wiki). [technique] Le mana économisé est une baisse
-    /// du coût de 40 % par pièce.
+    /// Wiki: Entropic Armor.txt — multiclass, after Umbrus (who drops a piece, 50%: TODO with the boss). Skull 30
+    /// defense, +40% damage, +140 HP and mana; Tunic 20, +20%, +60 HP and mana, 40% chance not to consume
+    /// ammo, mana or spy weapons; Boots 30, +60% speed, 40% likewise. Set: +80% damage and speed,
+    /// all attacks inflict Umbric Fumes (the wiki's "Umbrus Fumes"). [technique] The saved mana is a 40% cost
+    /// reduction per piece.
     /// </summary>
     public abstract class EntropicPiece : Armor1130
     {
@@ -303,12 +303,12 @@ namespace CalamityFandom.Content.Items.Armor.Lot1130
     // ------------------------------------------------------------------ Animatronic
 
     /// <summary>
-    /// Wiki: Animatronic Armor.txt — 30 défense par pièce, lâchée par l'Evil Animatronic. Ensemble : +120 % de dégâts de spy,
-    /// +30 % de vitesse, +50 % de critique ; à discrétion pleine, dash d'ombre (double appui) qui traverse ennemis et
-    /// projectiles ; sortir de la discrétion rend Confused les ennemis proches. Un coup de plus de 100, l'eau ou la pluie
-    /// dehors déclenchent les ressorts : Springlocked 60 s (vide la vie jusqu'à 1 PV).
-    /// [choix] Dash du Tabi, invincible pendant 0,5 s ; Confused 3 s à 15 blocs ; chute : 10 % par pièce.
-    /// [technique] Le dash ne traverse pas les murs.
+    /// Wiki: Animatronic Armor.txt — 30 defense per piece, dropped by the Evil Animatronic. Set: +120% spy damage,
+    /// +30% speed, +50% crit; at full stealth, shadow dash (double tap) that goes through enemies and
+    /// projectiles; leaving stealth makes nearby enemies Confused. A hit of more than 100, water or rain
+    /// outside trigger the springs: Springlocked 60 s (drains life down to 1 HP).
+    /// [choix] Tabi dash, invincible for 0.5 s; Confused 3 s within 15 blocks; drop: 10% per piece.
+    /// [technique] The dash does not go through walls.
     /// </summary>
     public abstract class AnimatronicPiece : Armor1130
     {
@@ -355,10 +355,10 @@ namespace CalamityFandom.Content.Items.Armor.Lot1130
     // ------------------------------------------------------------------ Abyssal / Hadopelagic
 
     /// <summary>
-    /// Wiki: Abyssal armor.txt — Helmet 25 et Body Armor 30 : moins de souffle perdu dans l'Abysse (Depth Charm de Calamity) ;
-    /// Greaves 25 : nage libre, glace. Ensemble : +3 % de vitesse dans l'eau, -50 % hors de l'eau, immunité à Irradiated.
-    /// [technique] « Removes the bleed effect » et « -30 dégâts par seconde sans souffle » : non faits (effets internes de
-    /// Calamity).
+    /// Wiki: Abyssal armor.txt — Helmet 25 and Body Armor 30: less breath lost in the Abyss (Calamity's Depth Charm);
+    /// Greaves 25: free swimming, ice. Set: +3% speed in water, -50% out of water, immunity to Irradiated.
+    /// [technique] "Removes the bleed effect" and "-30 damage per second without breath": not done (Calamity
+    /// internal effects).
     /// </summary>
     public abstract class AbyssalPiece : Armor1130
     {
@@ -408,10 +408,10 @@ namespace CalamityFandom.Content.Items.Armor.Lot1130
     }
 
     /// <summary>
-    /// Wiki: Hadopelagic armor.txt — Helmet 33 et Body Armor 34 : souffle (Depth Charm), le corps a aussi l'Anechoic Plating ;
-    /// Greaves 33 : nage, glace, chute plus rapide dans les liquides. Ensemble : +5 % de vitesse dans l'eau, -60 % hors de
-    /// l'eau, immunité à Irradiated et Sulphuric Poisoning ; plaques : -15 % de dégâts subis (-3 % par point d'usure),
-    /// usées par un coup de plus de 50, cassées après 3, refaites en 3 minutes.
+    /// Wiki: Hadopelagic armor.txt — Helmet 33 and Body Armor 34: breath (Depth Charm), the body also has the Anechoic Plating;
+    /// Greaves 33: swimming, ice, faster fall in liquids. Set: +5% speed in water, -60% out of
+    /// water, immunity to Irradiated and Sulphuric Poisoning; plates: -15% damage taken (-3% per wear point),
+    /// worn by a hit of more than 50, broken after 3, restored in 3 minutes.
     /// </summary>
     public abstract class HadopelagicPiece : Armor1130
     {
@@ -534,13 +534,13 @@ namespace CalamityFandom.Content.Items.Armor.Lot1130
             }
             if (phaseTime > 0)
                 phaseTime--;
-            // Sortie de discrétion : ennemis proches Confused
+            // Leaving stealth: nearby enemies Confused
             if (wasStealthFull && cal.rogueStealth < cal.rogueStealthMax * 0.5f && Player.whoAmI == Main.myPlayer)
                 foreach (var npc in Main.ActiveNPCs)
                     if (!npc.friendly && npc.Distance(Player.Center) < 15 * 16f)
                         npc.AddBuff(BuffID.Confused, 180);
             wasStealthFull = full;
-            // L'eau, ou la pluie dehors, déclenchent les ressorts
+            // Water, or rain outside, trigger the springs
             if (Player.wet && !Player.lavaWet || Main.raining && Player.ZoneOverworldHeight && !Player.behindBackWall)
                 Player.AddBuff(ModContent.BuffType<Springlocked>(), 60 * 60);
         }
@@ -577,7 +577,7 @@ namespace CalamityFandom.Content.Items.Armor.Lot1130
 
         public override bool CanConsumeAmmo(Item weapon, Item ammo) => SaveChance <= 0f || Main.rand.NextFloat() >= SaveChance;
 
-        /// <summary>Banana Clown : manger un fruit.</summary>
+        /// <summary>Banana Clown: eating a fruit.</summary>
         public override void PostItemCheck()
         {
             if (!BananaSet || bananaCooldown > 0 || Player.itemAnimation != 1 || !Fruits.Contains(Player.HeldItem.type))
@@ -594,7 +594,7 @@ namespace CalamityFandom.Content.Items.Armor.Lot1130
         };
     }
 
-    /// <summary>Armes de spy consommables : chances de ne pas être consommées (Entropic).</summary>
+    /// <summary>Consumable spy weapons: chance not to be consumed (Entropic).</summary>
     public class EntropicRogueSave : GlobalItem
     {
         public override bool ConsumeItem(Item item, Player player)
@@ -604,12 +604,12 @@ namespace CalamityFandom.Content.Items.Armor.Lot1130
         }
     }
 
-    /// <summary>Animatronic Armor : 10 % par pièce sur l'Evil Animatronic ([choix], la page ne donne pas de chance).</summary>
+    /// <summary>Animatronic Armor: 10% per piece on the Evil Animatronic ([choix], the page gives no chance).</summary>
     public class AnimatronicDrop : GlobalNPC
     {
         public override void ModifyNPCLoot(NPC npc, NPCLoot npcLoot)
         {
-            // Ennemi généré (WikiData/enemies.json) : nom interne, la table des noms n'existe pas encore à ce moment
+            // Generated enemy (WikiData/enemies.json): internal name, the name table does not exist yet at this point
             if (!ModContent.TryFind<ModNPC>("CalamityFandom", "EvilAnimatronic", out var animatronic) || npc.type != animatronic.Type)
                 return;
             foreach (int piece in new[] { ModContent.ItemType<AnimatronicHead>(), ModContent.ItemType<AnimatronicTorso>(), ModContent.ItemType<AnimatronicLegs>() })
@@ -624,7 +624,7 @@ namespace CalamityFandom.Content.Items.Armor.Lot1130
 
 namespace CalamityFandom.Content.Buffs
 {
-    /// <summary>Wiki: Animatronic Armor.txt (debuff « Springlocked! ») — vide la vie (-30 PV/s) sans descendre sous 1 PV.</summary>
+    /// <summary>Wiki: Animatronic Armor.txt (debuff "Springlocked!") — drains life (-30 HP/s) without going below 1 HP.</summary>
     public class Springlocked : ModBuff
     {
         public override string Texture => "CalamityFandom/Content/Buffs/Wiki/Springlocked";

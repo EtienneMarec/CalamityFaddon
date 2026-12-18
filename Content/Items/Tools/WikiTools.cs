@@ -6,8 +6,8 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Tools
 {
     /// <summary>
-    /// Outils du wiki qui débloquent une recette (31/10) : stats des infobox (pick / axe / hammer, « toolspeed » = useTime,
-    /// « use » = useAnimation), sprites du wiki. La puissance de hache du wiki est celle affichée (le jeu la stocke /5).
+    /// Wiki tools that unlock a recipe (31/10): infobox stats (pick / axe / hammer, "toolspeed" = useTime,
+    /// "use" = useAnimation), wiki sprites. The wiki's axe power is the displayed one (the game stores it /5).
     /// </summary>
     public abstract class WikiTool : ModItem
     {
@@ -21,9 +21,9 @@ namespace CalamityFandom.Content.Items.Tools
         protected abstract int Rare { get; }
         protected abstract int Sell { get; }
         protected virtual int TileBoost => 0;
-        /// <summary>Poussière émise en frappant (-1 : aucune).</summary>
+        /// <summary>Dust emitted when hitting (-1: none).</summary>
         protected virtual int SwingDust => -1;
-        /// <summary>Debuff au contact (-1 : aucun).</summary>
+        /// <summary>Contact debuff (-1: none).</summary>
         protected virtual int ContactDebuff => -1;
 
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;
@@ -85,7 +85,7 @@ namespace CalamityFandom.Content.Items.Tools
         protected override int Sell => Item.sellPrice(silver: 80);
     }
 
-    /// <summary>Wiki: Lithos Pickaxe.txt — mine les Lihzahrd Bricks ; particules de feu, On Fire! au contact.</summary>
+    /// <summary>Wiki: Lithos Pickaxe.txt — mines Lihzahrd Bricks; fire particles, On Fire! on contact.</summary>
     public class LithosPickaxe : WikiTool
     {
         protected override int Pick => 210;
@@ -99,7 +99,7 @@ namespace CalamityFandom.Content.Items.Tools
         protected override int ContactDebuff => BuffID.OnFire;
     }
 
-    /// <summary>Wiki: Impact Adjuster.txt — particules de feu, On Fire! au contact.</summary>
+    /// <summary>Wiki: Impact Adjuster.txt — fire particles, On Fire! on contact.</summary>
     public class ImpactAdjuster : WikiTool
     {
         protected override int Hammer => 95;
@@ -113,7 +113,7 @@ namespace CalamityFandom.Content.Items.Tools
         protected override int ContactDebuff => BuffID.OnFire;
     }
 
-    /// <summary>Wiki: Crayfish Pickaxe.txt — malgré son nom, hache et marteau (infobox).</summary>
+    /// <summary>Wiki: Crayfish Pickaxe.txt — despite its name, an axe and hammer (infobox).</summary>
     public class CrayfishPickaxe : WikiTool
     {
         protected override int AxeShown => 55;
@@ -138,7 +138,7 @@ namespace CalamityFandom.Content.Items.Tools
         protected override int Sell => Item.sellPrice(silver: 40);
     }
 
-    /// <summary>Wiki: Astral Hammer.txt — un bloc de portée de moins que les Lunar Hamaxes ; particules violettes.</summary>
+    /// <summary>Wiki: Astral Hammer.txt — one block less reach than the Lunar Hamaxes; purple particles.</summary>
     public class AstralHammer : WikiTool
     {
         protected override int Hammer => 100;

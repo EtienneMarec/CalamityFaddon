@@ -8,10 +8,10 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Accessories
 {
     /// <summary>
-    /// Wiki: Sulfuric Scale.txt — covering inventé par le wiki (distinct du matériau Sulphuric Scale), lâché par le
-    /// Nuclear Terror (WikiLoot) : immunité à Poisoned, Venom et Sulphuric Poisoning ; sous un debuff qui fait perdre de
-    /// la vie : +10 % de dégâts et +5 % de critique ; par tranche de 25 % de vie perdue : +6 % et +3 % (au plus 18 % et
-    /// 9 %, sous 25 % de vie). Rareté 13, vente 26 or.
+    /// Wiki: Sulfuric Scale.txt — covering invented by the wiki (distinct from the Sulphuric Scale material), dropped by the
+    /// Nuclear Terror (WikiLoot): immunity to Poisoned, Venom and Sulphuric Poisoning; under a debuff that drains
+    /// life: +10% damage and +5% crit; per 25% of life lost: +6% and +3% (at most 18% and
+    /// 9%, below 25% life). Rarity 13, sells for 26 gold.
     /// </summary>
     public class SulfuricScale : ModItem
     {
@@ -49,7 +49,7 @@ namespace CalamityFandom.Content.Items.Accessories
 
     public class SulfuricScalePlayer : ModPlayer
     {
-        /// <summary>[technique] Un debuff fait perdre de la vie (régénération négative au tick précédent).</summary>
+        /// <summary>[technique] A debuff drains life (negative regeneration on the previous tick).</summary>
         public bool LosingLife;
 
         public override void UpdateBadLifeRegen() => LosingLife = Player.lifeRegen < 0;

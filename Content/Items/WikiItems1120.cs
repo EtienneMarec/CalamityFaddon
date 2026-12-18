@@ -6,13 +6,13 @@ using Terraria;
 using Terraria.ID;
 using Terraria.ModLoader;
 
-// Lot AR (20/11) : objets simples du wiki dont la recette est faisable.
+// Batch AR (20/11): simple wiki items whose recipe is doable.
 
 namespace CalamityFandom.Content.Items.Ammo
 {
     /// <summary>
-    /// Wiki: Klepticoin.txt — pièce qui vaut 100 Cosmilite Coins ; munition du Coin Gun (6000 dégâts de base).
-    /// [technique] Valeur plafonnée au maximum du jeu (10 000 platine dépasse un entier).
+    /// Wiki: Klepticoin.txt — coin worth 100 Cosmilite Coins; Coin Gun ammo (6000 base damage).
+    /// [technique] Value capped at the game's maximum (10,000 platinum overflows an int).
     /// </summary>
     public class Klepticoin : ModItem
     {
@@ -40,8 +40,8 @@ namespace CalamityFandom.Content.Items.Ammo
 namespace CalamityFandom.Content.Items.Materials
 {
     /// <summary>
-    /// Wiki: Exo Avalon.txt — objet sans usage (« It has no use »), vendu {{value|2147|48|36|47}} = le maximum du jeu.
-    /// [technique] Valeur d'achat au maximum (prix de vente : un cinquième).
+    /// Wiki: Exo Avalon.txt — item with no use ("It has no use"), sold for {{value|2147|48|36|47}} = the game's maximum.
+    /// [technique] Buy value at the maximum (sell price: one fifth).
     /// </summary>
     public class ExoAvalon : ModItem
     {
@@ -61,8 +61,8 @@ namespace CalamityFandom.Content.Items.Materials
 namespace CalamityFandom.Content.Items.Tools
 {
     /// <summary>
-    /// Wiki: Dialup.txt — « The dialup is a hammer i think », sans chiffres. [choix] Marteau de fin de jeu : 250 % de
-    /// puissance, 300 dégâts de mêlée, 8 images, recul 8 ; rareté et prix de Calamity Red.
+    /// Wiki: Dialup.txt — "The dialup is a hammer i think", with no numbers. [choix] Endgame hammer: 250%
+    /// power, 300 melee damage, 8 frames, knockback 8; rarity and price of Calamity Red.
     /// </summary>
     public class Dialup : ModItem
     {
@@ -101,7 +101,7 @@ namespace CalamityFandom.Content.Items.Tools
 
 namespace CalamityFandom.Content.Projectiles.Ranged
 {
-    /// <summary>Klepticoin tirée par le Coin Gun : traverse 3 ennemis, lumière dorée.</summary>
+    /// <summary>Klepticoin fired by the Coin Gun: pierces 3 enemies, golden light.</summary>
     public class KlepticoinProj : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Items/Ammo/Klepticoin";

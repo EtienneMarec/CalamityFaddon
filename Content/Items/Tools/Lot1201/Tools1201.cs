@@ -14,12 +14,12 @@ using Terraria.Localization;
 using Terraria.ModLoader;
 using Terraria.ModLoader.IO;
 
-// Lot du 01/12 (12) : outils historiques du wiki : Armageddon, Iron Heart, Daylight, Moonlight, Defiled Feather, Charger Test
-// Item (recettes du wiki quand il y en a).
+// Batch of 01/12 (12): the wiki's historical tools: Armageddon, Iron Heart, Daylight, Moonlight, Defiled Feather, Charger Test
+// Item (wiki recipes when there are any).
 
 namespace CalamityFandom.Content.Items.Tools.Lot1201
 {
-    /// <summary>États du monde (Armageddon, Iron Heart) et changement d'heure, envoyés au serveur par paquet.</summary>
+    /// <summary>World states (Armageddon, Iron Heart) and time change, sent to the server by packet.</summary>
     public class ToolsSystem1201 : ModSystem
     {
         public static bool Armageddon, IronHeart;
@@ -81,7 +81,7 @@ namespace CalamityFandom.Content.Items.Tools.Lot1201
                 NetMessage.SendData(MessageID.WorldData);
         }
 
-        /// <summary>which : 0 Armageddon, 1 Iron Heart.</summary>
+        /// <summary>which: 0 Armageddon, 1 Iron Heart.</summary>
         public static void RequestToggle(byte which)
         {
             if (Main.netMode == NetmodeID.MultiplayerClient)
@@ -112,7 +112,7 @@ namespace CalamityFandom.Content.Items.Tools.Lot1201
         public static bool CanChangeTime => !AnyBoss();
     }
 
-    /// <summary>Outil simple qu'on utilise (pas d'effet de combat).</summary>
+    /// <summary>Simple tool that is used (no combat effect).</summary>
     public abstract class ToggleTool : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;
@@ -128,10 +128,10 @@ namespace CalamityFandom.Content.Items.Tools.Lot1201
     }
 
     /// <summary>
-    /// Wiki: Armageddon.txt (contenu historique) — active / désactive Armageddon : tout coup reçu pendant qu'un boss est en vie
-    /// tue ; un boss vaincu pour la première fois dans ce mode lâche 5 sacs au trésor de plus (même hors Expert) ; clic droit :
-    /// active / désactive les esquives (indépendant d'Armageddon). [choix] Armageddon vaut pour tout le monde (comme dans
-    /// Calamity) ; les esquives sont propres au joueur.
+    /// Wiki: Armageddon.txt (historical content) — toggles Armageddon: any hit taken while a boss is alive
+    /// kills; a boss defeated for the first time in this mode drops 5 more treasure bags (even outside Expert); right-click:
+    /// toggles dodges (independent of Armageddon). [choix] Armageddon applies to everyone (as in
+    /// Calamity); dodges are per player.
     /// </summary>
     public class Armageddon : ToggleTool
     {
@@ -162,8 +162,8 @@ namespace CalamityFandom.Content.Items.Tools.Lot1201
     }
 
     /// <summary>
-    /// Wiki: Iron Heart.txt (contenu historique) — en Expert : pas de régénération naturelle au-dessus de 0, pas de potions de
-    /// soin, et chaque coup direct fait au moins 40 + 10 % de la vie maximale. Se désactive en le réutilisant.
+    /// Wiki: Iron Heart.txt (historical content) — in Expert: no natural regeneration above 0, no healing
+    /// potions, and each direct hit deals at least 40 + 10% of max life. Turned off by using it again.
     /// </summary>
     public class IronHeart : ToggleTool
     {
@@ -185,7 +185,7 @@ namespace CalamityFandom.Content.Items.Tools.Lot1201
         }
     }
 
-    /// <summary>Wiki: Daylight.txt (contenu historique) — la nuit, fait passer au jour ; pas pendant un boss.</summary>
+    /// <summary>Wiki: Daylight.txt (historical content) — at night, switches to day; not during a boss.</summary>
     public class Daylight : ToggleTool
     {
         public override void SetDefaults()
@@ -207,7 +207,7 @@ namespace CalamityFandom.Content.Items.Tools.Lot1201
         }
     }
 
-    /// <summary>Wiki: Moonlight.txt (contenu historique) — le jour, fait passer à la nuit ; pas pendant un boss.</summary>
+    /// <summary>Wiki: Moonlight.txt (historical content) — by day, switches to night; not during a boss.</summary>
     public class Moonlight : ToggleTool
     {
         public override void SetDefaults()
@@ -229,7 +229,7 @@ namespace CalamityFandom.Content.Items.Tools.Lot1201
         }
     }
 
-    /// <summary>Wiki: Defiled Feather.txt (contenu historique) — mis en favori dans l'inventaire, les ailes ne marchent plus.</summary>
+    /// <summary>Wiki: Defiled Feather.txt (historical content) — favorited in the inventory, wings no longer work.</summary>
     public class DefiledFeather : ModItem
     {
         public override void SetStaticDefaults()
@@ -254,7 +254,7 @@ namespace CalamityFandom.Content.Items.Tools.Lot1201
         }
     }
 
-    /// <summary>Wiki: Charger Test Item.txt (contenu historique, objet de test) — remplit la charge des armes du Draedon's Arsenal de l'inventaire.</summary>
+    /// <summary>Wiki: Charger Test Item.txt (historical content, test item) — fills the charge of the Draedon's Arsenal weapons in the inventory.</summary>
     public class ChargerTestItem : ToggleTool
     {
         public override void SetDefaults()
@@ -302,7 +302,7 @@ namespace CalamityFandom.Content.Items.Tools.Lot1201
 
         public override void PostUpdateMiscEffects()
         {
-            // Iron Heart : plus de régénération naturelle au-dessus de 0
+            // Iron Heart: no more natural regeneration above 0
             if (ToolsSystem1201.IronHeart && Main.expertMode && Player.lifeRegen > 0)
                 Player.lifeRegen = 0;
         }
@@ -311,14 +311,14 @@ namespace CalamityFandom.Content.Items.Tools.Lot1201
 
         public override void ModifyHurt(ref Player.HurtModifiers modifiers)
         {
-            // Armageddon : un coup pendant un boss tue
+            // Armageddon: a hit during a boss kills
             if (ToolsSystem1201.Armageddon && Main.npc.Any(n => n.active && n.boss))
                 modifiers.FinalDamage += 1e7f;
         }
 
         public override void PostHurt(Player.HurtInfo info)
         {
-            // Iron Heart : au moins 40 + 10 % de la vie maximale par coup direct
+            // Iron Heart: at least 40 + 10% of max life per direct hit
             if (!ToolsSystem1201.IronHeart || !Main.expertMode || Player.dead)
                 return;
             int floor = 40 + Player.statLifeMax2 / 10;
@@ -331,7 +331,7 @@ namespace CalamityFandom.Content.Items.Tools.Lot1201
         }
     }
 
-    /// <summary>Armageddon : 5 sacs au trésor de plus pour un boss vaincu pour la première fois dans ce mode.</summary>
+    /// <summary>Armageddon: 5 more treasure bags for a boss defeated for the first time in this mode.</summary>
     public class ArmageddonLoot : GlobalNPC
     {
         public override void OnKill(NPC npc)

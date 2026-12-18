@@ -9,10 +9,10 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.CalamityPlus
 {
     /// <summary>
-    /// Wiki: Canopic Jar.txt — page écrite pour le mod (citée par la page Mirage Mallah, sans page sur le Fandom) :
-    /// Calamity++ seulement. Appelle Mirage Mallah dans le désert (surface ou souterrain), à toute heure ; pas consommé.
-    /// [choix] Recette (Clay Pot, 10 Forbidden Fragments, 5 Ectoplasm, Lihzahrd Power Cell, Mythril Anvil : rien qui ne
-    /// tombe d'un boss), rareté jaune (8, après Golem), image du Clay Pot teintée d'or (pas d'image sur le wiki).
+    /// Wiki: Canopic Jar.txt — page written for the mod (cited by the Mirage Mallah page, no page on the Fandom):
+    /// Calamity++ only. Summons Mirage Mallah in the desert (surface or underground), at any time; not consumed.
+    /// [choix] Recipe (Clay Pot, 10 Forbidden Fragments, 5 Ectoplasm, Lihzahrd Power Cell, Mythril Anvil: nothing that
+    /// drops from a boss), yellow rarity (8, after Golem), Clay Pot image tinted gold (no image on the wiki).
     /// </summary>
     public class CanopicJar : ModItem, ICalamityPlusOnly
     {
@@ -52,9 +52,9 @@ namespace CalamityFandom.Content.Items.CalamityPlus
     }
 
     /// <summary>
-    /// Wiki: Accursed Artifact.txt — page écrite pour le mod (butin de Mirage Mallah, sans page sur le Fandom) :
-    /// Calamity++ seulement. [choix] Simple matériau pour l'instant (aucune recette ne le demande), rareté jaune, 1 or ;
-    /// image de la Forbidden Fragment teintée de violet.
+    /// Wiki: Accursed Artifact.txt — page written for the mod (Mirage Mallah loot, no page on the Fandom):
+    /// Calamity++ only. [choix] Plain material for now (no recipe asks for it), yellow rarity, 1 gold;
+    /// Forbidden Fragment image tinted purple.
     /// </summary>
     public class AccursedArtifact : ModItem, ICalamityPlusOnly
     {

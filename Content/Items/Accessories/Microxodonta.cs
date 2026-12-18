@@ -7,11 +7,11 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Accessories
 {
     /// <summary>
-    /// Wiki: Microxodonta.txt — covering inventé par le wiki, lâché par le Nuclear Terror (WikiLoot) : +92 % de vitesse de
-    /// déplacement ; en vol, une Microbial Cluster toutes les 0,5 s, qui inflige 300 dégâts fixes aux ennemis qui la
-    /// touchent. Rareté 13, vente 9 or 60 argent ; éléments par les données du wiki.
-    /// [choix] « En vol » = ailes en cours d'utilisation (saut tenu en l'air, temps de vol restant) ; la grappe reprend la
-    /// texture et le mouvement du PNJ Microbial Cluster de Calamity et disparaît au bout de 5 s.
+    /// Wiki: Microxodonta.txt — covering invented by the wiki, dropped by the Nuclear Terror (WikiLoot): +92% movement
+    /// speed; in flight, a Microbial Cluster every 0.5 s, which deals 300 fixed damage to enemies that
+    /// touch it. Rarity 13, sells for 9 gold 60 silver; elements through the wiki data.
+    /// [choix] "In flight" = wings in use (jump held in the air, flight time left); the cluster reuses the
+    /// texture and movement of Calamity's Microbial Cluster NPC and vanishes after 5 s.
     /// </summary>
     public class Microxodonta : ModItem
     {
@@ -55,7 +55,7 @@ namespace CalamityFandom.Content.Items.Accessories
         }
     }
 
-    /// <summary>Microbial Cluster amicale : 300 dégâts fixes, dérive en changeant de direction toutes les 60 ticks.</summary>
+    /// <summary>Friendly Microbial Cluster: 300 fixed damage, drifts changing direction every 60 ticks.</summary>
     public class MicroxodontaCluster : ModProjectile
     {
         public const int FlatDamage = 300;
@@ -74,7 +74,7 @@ namespace CalamityFandom.Content.Items.Accessories
             Projectile.DamageType = DamageClass.Default;
         }
 
-        // Dégâts fixes : pas de bonus de dégâts, de critique ni de défense
+        // Fixed damage: no damage, crit or defense bonus
         public override void ModifyHitNPC(NPC target, ref NPC.HitModifiers modifiers)
         {
             modifiers.SourceDamage *= 0f;

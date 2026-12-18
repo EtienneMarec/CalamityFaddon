@@ -14,13 +14,13 @@ using Terraria.Localization;
 using Terraria.ModLoader;
 using Terraria.ModLoader.IO;
 
-// Prototype armor (03/12) : 6 pièces (Dress, Springs, 4 casques), recettes du wiki (Aquatic Hypercomputer Vault).
-// Rendu porté : celui de la Hydrothermic armor de Calamity (une tête par casque ; docs/SPRITES.md).
-// Choix : docs/decisions.md, « Prototype armor ».
+// Prototype armor (03/12): 6 pieces (Dress, Springs, 4 helmets), wiki recipes (Aquatic Hypercomputer Vault).
+// Worn look: Calamity's Hydrothermic armor (one head per helmet; docs/SPRITES.md).
+// Choices: docs/decisions.md, "Prototype armor".
 
 namespace CalamityFandom.Content.Items.Armor.Prototype
 {
-    /// <summary>Familles d'armes magiques visées par les casques (classement : docs/decisions.md).</summary>
+    /// <summary>Magic weapon families targeted by the helmets (classification: docs/decisions.md).</summary>
     public enum MagicKind { None, Wand, Gun, Tome, Unique }
 
     public abstract class PrototypePiece : StandInArmor
@@ -36,7 +36,7 @@ namespace CalamityFandom.Content.Items.Armor.Prototype
                 return MagicKind.Wand;
             if (item.noUseGraphic || item.channel || item.useStyle != ItemUseStyleID.Shoot)
                 return MagicKind.Unique;
-            // Forme de l'image (taille de l'objet sur le serveur) : nettement plus large que haute = arme à feu
+            // Image shape (item size on the server): clearly wider than tall = firearm
             float w = item.width, h = item.height;
             if (!Main.dedServ)
             {
@@ -49,7 +49,7 @@ namespace CalamityFandom.Content.Items.Armor.Prototype
         }
     }
 
-    /// <summary>Casque : 11 défense, +6 % de critique magique, dégâts × 1,15 (× 1,2 pour le Knight) sur une famille d'armes.</summary>
+    /// <summary>Helmet: 11 defense, +6% magic crit, damage × 1.15 (× 1.2 for the Knight) on one weapon family.</summary>
     public abstract class PrototypeHelm : PrototypePiece
     {
         protected override EquipType Slot => EquipType.Head;
@@ -78,10 +78,10 @@ namespace CalamityFandom.Content.Items.Armor.Prototype
     public enum PrototypeHead { None, Siberian, Turret, Knight, Headphoned }
 
     /// <summary>
-    /// Wiki: Prototype Armor.txt — ensemble mage (Dress + Springs + un casque). Ensemble : chaque coup reçu fait tomber un
-    /// éclair sur les ennemis (200 % des dégâts reçus, Electrified 6 s). Siberian Helm : baguettes × 1,15 ; touche du bonus
-    /// d'ensemble : la baguette en main tourne autour de vous (6 au plus, revient après 20 s, tire avec vous à moitié de
-    /// dégâts pour 50 % de mana en plus, -2 défense et -3 de régénération chacune).
+    /// Wiki: Prototype Armor.txt — mage set (Dress + Springs + a helmet). Set: each hit taken drops a
+    /// lightning bolt on enemies (200% of the damage taken, Electrified 6 s). Siberian Helm: wands × 1.15; set bonus
+    /// key: the wand in hand orbits you (6 at most, comes back after 20 s, fires with you at half
+    /// damage for 50% more mana, -2 defense and -3 regeneration each).
     /// </summary>
     public class PrototypeSiberianHelm : PrototypeHelm
     {
@@ -89,28 +89,28 @@ namespace CalamityFandom.Content.Items.Armor.Prototype
         public override PrototypeHead Head => PrototypeHead.Siberian;
     }
 
-    /// <summary>Turret Helm : armes à feu magiques × 1,15 ; ensemble : bulles (munitions tirées en magique), +2 de mana par arme magique.</summary>
+    /// <summary>Turret Helm: magic firearms × 1.15; set: bubbles (ammo fired as magic), +2 mana per magic weapon.</summary>
     public class PrototypeTurretHelm : PrototypeHelm
     {
         protected override string Worn => "Hydrothermic/HydrothermicHeadRanged";
         public override PrototypeHead Head => PrototypeHead.Turret;
     }
 
-    /// <summary>Knight Helm : armes magiques « uniques » × 1,2 ; ensemble : roue rapide 2 s, ou grand saut chargé (touche tenue).</summary>
+    /// <summary>Knight Helm: "unique" magic weapons × 1.2; set: fast wheel for 2 s, or big charged jump (key held).</summary>
     public class PrototypeKnightHelm : PrototypeHelm
     {
         protected override string Worn => "Hydrothermic/HydrothermicHeadMelee";
         public override PrototypeHead Head => PrototypeHead.Knight;
     }
 
-    /// <summary>Headphoned Helm : grimoires × 1,15 (infobulle ; « magic guns » dans les stats) ; ensemble : frôler les projectiles.</summary>
+    /// <summary>Headphoned Helm: tomes × 1.15 (tooltip; "magic guns" in the stats); set: grazing projectiles.</summary>
     public class PrototypeHeadphonedHelm : PrototypeHelm
     {
         protected override string Worn => "Hydrothermic/HydrothermicHeadMagic";
         public override PrototypeHead Head => PrototypeHead.Headphoned;
     }
 
-    /// <summary>Dress : 16 défense, +12 % de dégâts et de critique magiques, +40 mana, 10 % du mana max rendu chaque seconde.</summary>
+    /// <summary>Dress: 16 defense, +12% magic damage and crit, +40 mana, 10% of max mana restored each second.</summary>
     public class PrototypeDress : PrototypePiece
     {
         protected override EquipType Slot => EquipType.Body;
@@ -126,7 +126,7 @@ namespace CalamityFandom.Content.Items.Armor.Prototype
         }
     }
 
-    /// <summary>Springs : 8 défense, +8 % de vitesse, +12 % de vitesse de saut, +4 de hauteur de saut, saut automatique.</summary>
+    /// <summary>Springs: 8 defense, +8% speed, +12% jump speed, +4 jump height, auto jump.</summary>
     public class PrototypeSprings : PrototypePiece
     {
         protected override EquipType Slot => EquipType.Legs;
@@ -148,12 +148,12 @@ namespace CalamityFandom.Content.Items.Armor.Prototype
         public PrototypeHead SetHead, HelmKind;
         private float manaAcc;
 
-        // Siberian : baguettes en orbite (objet + temps restant)
+        // Siberian: orbiting wands (item + time left)
         public readonly List<Item> Wands = new();
         public readonly List<int> WandTimers = new();
-        // Knight : roue et saut chargé
+        // Knight: wheel and charged jump
         public int WheelTime, WheelCooldown, KeyHeld;
-        // Headphoned : piles de frôlement (temps restant de chacune), recharge
+        // Headphoned: graze stacks (time left on each), cooldown
         public readonly List<int> Grazes = new();
         public int GrazeCooldown;
 
@@ -194,7 +194,7 @@ namespace CalamityFandom.Content.Items.Armor.Prototype
                         }
                         else if (Player.velocity.Y == 0f)
                         {
-                            // Saut chargé : distance × 2 à × 4 (une seconde de charge = +100 %), hauteur ∝ vitesse²
+                            // Charged jump: distance × 2 to × 4 (one second of charge = +100%), height ∝ speed²
                             float k = 2f + Math.Min(KeyHeld - 60, 120) / 60f;
                             Player.velocity.Y = -(float)Math.Sqrt(0.8f * k * 96f) * Player.gravDir;
                             SoundEngine.PlaySound(SoundID.Item61, Player.Center);
@@ -215,7 +215,7 @@ namespace CalamityFandom.Content.Items.Armor.Prototype
                 Player.statMana = Math.Min(Player.statManaMax2, Player.statMana + add);
             }
 
-            // Siberian : -2 défense, -3 de régénération par baguette ; retour après 20 s ou ensemble retiré
+            // Siberian: -2 defense, -3 regeneration per wand; back after 20 s or when the set is removed
             for (int i = Wands.Count - 1; i >= 0; i--)
                 if (--WandTimers[i] <= 0 || SetHead != PrototypeHead.Siberian)
                     ReturnWand(i);
@@ -227,8 +227,8 @@ namespace CalamityFandom.Content.Items.Armor.Prototype
                     Projectile.NewProjectile(Player.GetSource_FromThis("PrototypeSet"), Player.Center, Vector2.Zero, ring, 0, 0f, Player.whoAmI);
             }
 
-            // Turret : +2 mana par arme magique (ModifyManaCost)
-            // Knight : roue
+            // Turret: +2 mana per magic weapon (ModifyManaCost)
+            // Knight: wheel
             if (WheelCooldown > 0)
                 WheelCooldown--;
             if (WheelTime > 0)
@@ -259,7 +259,7 @@ namespace CalamityFandom.Content.Items.Armor.Prototype
                     Dust.NewDust(Player.BottomLeft, Player.width, 4, DustID.Electric, 0f, -2f, 0, default, 0.8f);
             }
 
-            // Headphoned : cercle de 3 cases, piles qui s'épuisent une à une après 5 s
+            // Headphoned: 3-tile circle, stacks that run out one by one after 5 s
             if (GrazeCooldown > 0)
                 GrazeCooldown--;
             for (int i = Grazes.Count - 1; i >= 0; i--)
@@ -287,7 +287,7 @@ namespace CalamityFandom.Content.Items.Armor.Prototype
 
         public override void PostUpdate()
         {
-            // La roue : le joueur tourne sur lui-même
+            // The wheel: the player spins on themselves
             if (WheelTime > 0)
             {
                 Player.fullRotation += Player.velocity.X * 0.06f;
@@ -326,7 +326,7 @@ namespace CalamityFandom.Content.Items.Armor.Prototype
             Item held = Player.HeldItem;
             if (held.damage <= 0)
                 return;
-            // Siberian : chaque baguette tire vers le curseur (moitié des dégâts, 50 % de mana en plus)
+            // Siberian: each wand fires towards the cursor (half damage, 50% more mana)
             for (int i = 0; i < Wands.Count; i++)
             {
                 Item wand = Wands[i];
@@ -336,7 +336,7 @@ namespace CalamityFandom.Content.Items.Armor.Prototype
                 Vector2 vel = (Main.MouseWorld - from).SafeNormalize(Vector2.UnitX) * Math.Max(wand.shootSpeed, 6f);
                 Projectile.NewProjectile(Player.GetSource_ItemUse(wand), from, vel, wand.shoot, Player.GetWeaponDamage(wand) / 2, wand.knockBack, Player.whoAmI);
             }
-            // Turret : 5-6 bulles par tir d'arme à feu magique
+            // Turret: 5-6 bubbles per magic firearm shot
             if (SetHead == PrototypeHead.Turret && PrototypePiece.KindOf(held) == MagicKind.Gun)
             {
                 int count = Main.rand.Next(5, 7);
@@ -348,7 +348,7 @@ namespace CalamityFandom.Content.Items.Armor.Prototype
             }
         }
 
-        // Ensemble : un coup reçu fait tomber des éclairs sur les ennemis proches (200 % des dégâts reçus, Electrified 6 s)
+        // Set: a hit taken drops lightning on nearby enemies (200% of the damage taken, Electrified 6 s)
         public override void OnHurt(Player.HurtInfo info)
         {
             if (!SetWorn || Player.whoAmI != Main.myPlayer)
@@ -386,7 +386,7 @@ namespace CalamityFandom.Content.Items.Armor.Prototype
             WandTimers.RemoveAt(i);
             if (Player.whoAmI == Main.myPlayer)
             {
-                // Retour dans l'inventaire (préfixe gardé) ; posée au sol si l'inventaire est plein
+                // Back into the inventory (prefix kept); dropped on the ground if the inventory is full
                 Item rest = Player.GetItem(Player.whoAmI, wand, GetItemSettings.InventoryEntityToPlayerInventorySettings);
                 if (!rest.IsAir)
                     DropHelper.DropItemClone(Player.GetSource_FromThis("PrototypeWand"), rest, Player.Center);
@@ -407,7 +407,7 @@ namespace CalamityFandom.Content.Items.Armor.Prototype
             SoundEngine.PlaySound(SoundID.Item93, target.Center);
             for (int k = 0; k < 12; k++)
                 Dust.NewDustPerfect(target.Center, DustID.BlueTorch, Main.rand.NextVector2Circular(3f, 3f), 0, default, 1.2f).noGravity = true;
-            // Chaque frôlement ralentit tous les ennemis (4 % par pile, 80 % de leur vitesse au plus bas)
+            // Each graze slows all enemies (4% per stack, 80% of their speed at the lowest)
             int slow = ModContent.BuffType<PrototypeGrazeSlow>();
             foreach (NPC npc in Main.npc)
             {
@@ -419,7 +419,7 @@ namespace CalamityFandom.Content.Items.Armor.Prototype
             }
         }
 
-        // Les baguettes en orbite sont rendues si on quitte le monde
+        // Orbiting wands are given back when leaving the world
         public override void SaveData(TagCompound tag)
         {
             if (Wands.Count > 0)
@@ -445,7 +445,7 @@ namespace CalamityFandom.Content.Items.Armor.Prototype
         }
     }
 
-    /// <summary>Ralentissement des frôlements : 4 % par tranche de 5 s restante (une pile s'épuise toutes les 5 s).</summary>
+    /// <summary>Graze slowdown: 4% per remaining 5 s slice (one stack runs out every 5 s).</summary>
     public class PrototypeGrazeSlow : ModBuff
     {
         public override string Texture => "Terraria/Images/Buff_" + BuffID.Slow;
@@ -465,7 +465,7 @@ namespace CalamityFandom.Content.Items.Armor.Prototype
         }
     }
 
-    /// <summary>Turret Helm : toutes les munitions tirées comptent comme magiques.</summary>
+    /// <summary>Turret Helm: all ammo fired counts as magic.</summary>
     public class PrototypeAmmoGlobal : GlobalProjectile
     {
         public override void OnSpawn(Projectile projectile, IEntitySource source)
@@ -476,7 +476,7 @@ namespace CalamityFandom.Content.Items.Armor.Prototype
         }
     }
 
-    /// <summary>Dessine les baguettes du Siberian Helm en cercle autour du joueur, tournées vers le curseur.</summary>
+    /// <summary>Draws the Siberian Helm wands in a circle around the player, facing the cursor.</summary>
     public class PrototypeWandRing : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -514,7 +514,7 @@ namespace CalamityFandom.Content.Items.Armor.Prototype
                 Texture2D tex = TextureAssets.Item[wands[i].type].Value;
                 Vector2 pos = WandPosition(owner, i, wands.Count);
                 Vector2 aim = Projectile.owner == Main.myPlayer ? Main.MouseWorld : owner.Center + new Vector2(owner.direction, -1f) * 100f;
-                // Les baguettes sont dessinées en diagonale (pointe en haut à droite)
+                // Wands are drawn diagonally (tip at the top right)
                 float rot = (aim - pos).ToRotation() + MathHelper.PiOver4;
                 Main.EntitySpriteDraw(tex, pos - Main.screenPosition, null, Lighting.GetColor(pos.ToTileCoordinates()), rot, tex.Size() / 2f, 0.9f, SpriteEffects.None);
             }
@@ -523,8 +523,8 @@ namespace CalamityFandom.Content.Items.Armor.Prototype
     }
 
     /// <summary>
-    /// Bulle du Turret Helm : avec une munition (pas de gel) dans l'inventaire, elle la tire sur l'ennemi le plus proche
-    /// (90 % de chances de ne pas la consommer) ; sinon elle cherche l'ennemi et éclate au bout de 3 s (20 % des dégâts de l'arme).
+    /// Turret Helm bubble: with ammo (not gel) in the inventory, it fires it at the nearest enemy
+    /// (90% chance not to consume it); otherwise it homes on the enemy and pops after 3 s (20% of the weapon's damage).
     /// </summary>
     public class PrototypeBubble : ModProjectile
     {

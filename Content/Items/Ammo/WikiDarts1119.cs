@@ -12,11 +12,11 @@ using Terraria.GameContent;
 using Terraria.ID;
 using Terraria.ModLoader;
 
-// Lot AC (19/11) : fléchettes du wiki (recettes du wiki). Valeurs des infobox ; comportements de la prose des pages.
+// Batch AC (19/11): wiki darts (wiki recipes). Infobox values; behaviors from the pages' prose.
 
 namespace CalamityFandom.Content.Items.Ammo
 {
-    /// <summary>Fléchette du wiki : munition de type Dart, son projectile porte le même nom suivi de « Proj ».</summary>
+    /// <summary>Wiki dart: Dart-type ammo, its projectile has the same name followed by "Proj".</summary>
     public abstract class WikiDart : ModItem
     {
         protected abstract int Damage { get; }
@@ -45,10 +45,10 @@ namespace CalamityFandom.Content.Items.Ammo
     }
 
     /// <summary>
-    /// Wiki: Exterminative Dart.txt — traverse les blocs, cherche les ennemis, God Slayer Inferno 2 s ; à l'impact :
-    /// explosion (30 %) et 4 fléchettes planétaires (10 %, percent une fois, cherchent les ennemis, 1,5 s) qui affaiblissent la
-    /// cible : solaire -1 % de réduction des dégâts, vortex -2 % de vitesse, nébuleuse -1 % de dégâts, poussière d'étoile
-    /// 50 PV/s ; 4 cumuls au plus chacun, un cumul perdu toutes les 2 s.
+    /// Wiki: Exterminative Dart.txt — goes through blocks, homes on enemies, God Slayer Inferno 2 s; on impact:
+    /// explosion (30%) and 4 planetary darts (10%, pierce once, home on enemies, 1.5 s) that weaken the
+    /// target: solar -1% damage reduction, vortex -2% speed, nebula -1% damage, stardust
+    /// 50 HP/s; 4 stacks at most each, one stack lost every 2 s.
     /// </summary>
     public class ExterminativeDart : WikiDart
     {
@@ -60,9 +60,9 @@ namespace CalamityFandom.Content.Items.Ammo
     }
 
     /// <summary>
-    /// Wiki: Nighterrial Dart.txt — avec un ennemi à moins de 12 blocs, la fléchette s'arrête et lance un crochet spectral qui
-    /// l'agrippe (-30 % de vitesse), 150 % toutes les 2 s, Moon Burnt (= Nightwither) 3 s ; 4 s plus tard le crochet disparaît
-    /// et la fléchette tombe. 3 crochets par fléchette (pas deux sur le même ennemi), 3 par ennemi.
+    /// Wiki: Nighterrial Dart.txt — with an enemy within 12 blocks, the dart stops and throws a spectral hook that
+    /// grabs it (-30% speed), 150% every 2 s, Moon Burnt (= Nightwither) 3 s; 4 s later the hook vanishes
+    /// and the dart falls. 3 hooks per dart (not two on the same enemy), 3 per enemy.
     /// </summary>
     public class NighterrialDart : WikiDart
     {
@@ -74,8 +74,8 @@ namespace CalamityFandom.Content.Items.Ammo
     }
 
     /// <summary>
-    /// Wiki: Profaned Crystal Dart.txt — ricoche 6 fois sur les blocs et les ennemis (en les perçant) ; à chaque ricochet, une
-    /// petite roche profanée qui cherche l'ennemi le plus proche (10 %, Holy Flames 2 s). La fléchette inflige Holy Flames 2 s.
+    /// Wiki: Profaned Crystal Dart.txt — ricochets 6 times off blocks and enemies (piercing them); on each ricochet, a
+    /// small profaned rock that homes on the nearest enemy (10%, Holy Flames 2 s). The dart inflicts Holy Flames 2 s.
     /// </summary>
     public class ProfanedCrystalDart : WikiDart
     {
@@ -87,9 +87,9 @@ namespace CalamityFandom.Content.Items.Ammo
     }
 
     /// <summary>
-    /// Wiki: Profaned Fire Dart.txt — perce à l'infini sans chercher ; après 7 blocs, se divise en 2 à 4 boules de feu (50 %,
-    /// cherchent fort, percent 3 fois) qui laissent des étincelles toutes les 0,33 s (5 %, cherchent un peu). Holy Flames 2 s
-    /// (fléchette, boules), 1 s (étincelles).
+    /// Wiki: Profaned Fire Dart.txt — infinite pierce without homing; after 7 blocks, splits into 2 to 4 fireballs (50%,
+    /// strong homing, pierce 3 times) that leave sparks every 0.33 s (5%, slight homing). Holy Flames 2 s
+    /// (dart, balls), 1 s (sparks).
     /// </summary>
     public class ProfanedFireDart : WikiDart
     {
@@ -101,8 +101,8 @@ namespace CalamityFandom.Content.Items.Ammo
     }
 
     /// <summary>
-    /// Wiki: Terrestrial Dart.txt — se plante dans l'ennemi : 10 % toutes les 0,5 s, tous les 3 coups une énergie de vie
-    /// (30 %) ; disparaît au bout de 3 s. [choix] L'énergie de vie cherche l'ennemi le plus proche.
+    /// Wiki: Terrestrial Dart.txt — sticks into the enemy: 10% every 0.5 s, every 3 hits a life energy
+    /// (30%); vanishes after 3 s. [choix] The life energy homes on the nearest enemy.
     /// </summary>
     public class TerrestrialDart : WikiDart
     {
@@ -114,8 +114,8 @@ namespace CalamityFandom.Content.Items.Ammo
     }
 
     /// <summary>
-    /// Wiki: Vortex Dart.txt — sans ennemi à moins de 10 blocs, tourne autour du joueur ; sinon fonce dessus. 20 au plus (la
-    /// plus ancienne disparaît). [choix] 10 s de vie.
+    /// Wiki: Vortex Dart.txt — with no enemy within 10 blocks, circles the player; otherwise rushes at it. 20 at most (the
+    /// oldest vanishes). [choix] 10 s of life.
     /// </summary>
     public class VortexDart : WikiDart
     {
@@ -127,11 +127,11 @@ namespace CalamityFandom.Content.Items.Ammo
     }
 
     /// <summary>
-    /// Wiki: Waterfrost Dart.txt — ralentit jusqu'à s'arrêter (~16 blocs), puis bondit toutes les 1,5 s (~12 blocs) vers
-    /// l'endroit où sera l'ennemi le plus proche, en laissant une stalactite ; à l'impact : explosion de glace (30 %,
-    /// Glacial State 2 s) et ses stalactites sont lancées sur l'ennemi touché (10 %) ; après 5 bonds, explose de même (les
-    /// stalactites visent l'ennemi le plus proche). Traverse les blocs, pas les stalactites. Rareté « C1 » → 0.
-    /// [technique] Reactive Flames (sans page) non fait.
+    /// Wiki: Waterfrost Dart.txt — slows down until it stops (~16 blocks), then leaps every 1.5 s (~12 blocks) towards
+    /// where the nearest enemy will be, leaving a stalactite; on impact: ice explosion (30%,
+    /// Glacial State 2 s) and its stalactites are thrown at the enemy hit (10%); after 5 leaps, explodes the same way (the
+    /// stalactites aim at the nearest enemy). Goes through blocks, the stalactites do not. Rarity "C1" → 0.
+    /// [technique] Reactive Flames (no page) not done.
     /// </summary>
     public class WaterfrostDart : WikiDart
     {
@@ -145,7 +145,7 @@ namespace CalamityFandom.Content.Items.Ammo
 
 namespace CalamityFandom.Content.Projectiles.WikiDarts
 {
-    /// <summary>Fléchette du wiki : texture de l'objet, pointe vers l'avant (vers le haut sur le sprite).</summary>
+    /// <summary>Wiki dart: item texture, tip forward (upwards on the sprite).</summary>
     public abstract class WikiDartProj : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Items/Ammo/" + Name.Replace("Proj", "");
@@ -183,7 +183,7 @@ namespace CalamityFandom.Content.Projectiles.WikiDarts
         }
     }
 
-    /// <summary>Explosion des fléchettes : ai[0] rayon, ai[1] poussière, ai[2] debuff (0 aucun), 2 s.</summary>
+    /// <summary>Dart explosion: ai[0] radius, ai[1] dust, ai[2] debuff (0 none), 2 s.</summary>
     public class DartBlast : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -250,7 +250,7 @@ namespace CalamityFandom.Content.Projectiles.WikiDarts
         }
     }
 
-    /// <summary>Fléchette planétaire : ai[0] 0 solaire, 1 vortex, 2 nébuleuse, 3 poussière d'étoile.</summary>
+    /// <summary>Planetary dart: ai[0] 0 solar, 1 vortex, 2 nebula, 3 stardust.</summary>
     public class PlanetaryDart : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Items/Ammo/ExterminativeDart";
@@ -287,7 +287,7 @@ namespace CalamityFandom.Content.Projectiles.WikiDarts
         }
     }
 
-    /// <summary>Cumuls des fléchettes planétaires (4 au plus chacun, un perdu toutes les 2 s).</summary>
+    /// <summary>Planetary dart stacks (4 at most each, one lost every 2 s).</summary>
     public class ExterminativeNPC : GlobalNPC
     {
         public override bool InstancePerEntity => true;
@@ -310,7 +310,7 @@ namespace CalamityFandom.Content.Projectiles.WikiDarts
                 for (int i = 0; i < 4; i++)
                     Stacks[i] = Math.Max(0, Stacks[i] - 1);
             }
-            // Vortex : -2 % de vitesse par cumul
+            // Vortex: -2% speed per stack
             if (Stacks[1] > 0 && !npc.boss)
                 npc.position -= npc.velocity * 0.02f * Stacks[1];
         }
@@ -340,7 +340,7 @@ namespace CalamityFandom.Content.Projectiles.WikiDarts
 
     public class NighterrialDartProj : WikiDartProj
     {
-        // ai[0] : crochets lancés ; ai[1] : images d'arrêt restantes
+        // ai[0]: hooks thrown; ai[1]: stop frames left
         public override void AI()
         {
             if (Projectile.ai[1] > 0f)
@@ -382,7 +382,7 @@ namespace CalamityFandom.Content.Projectiles.WikiDarts
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(ModContent.BuffType<Nightwither>(), 180);
     }
 
-    /// <summary>Crochet spectral : ai[0] ennemi visé, ai[1] fléchette d'origine. Agrippe 4 s, 150 % toutes les 2 s.</summary>
+    /// <summary>Spectral hook: ai[0] target enemy, ai[1] original dart. Grabs for 4 s, 150% every 2 s.</summary>
     public class Polterhook : ModProjectile
     {
         public override string Texture => "CalamityMod/NPCs/Polterghast/PolterghastHook";
@@ -475,7 +475,7 @@ namespace CalamityFandom.Content.Projectiles.WikiDarts
         }
     }
 
-    /// <summary>Petite roche profanée : cherche l'ennemi le plus proche, Holy Flames 2 s.</summary>
+    /// <summary>Small profaned rock: homes on the nearest enemy, Holy Flames 2 s.</summary>
     public class ProfanedDartRock : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.BoulderStaffOfEarth;
@@ -530,7 +530,7 @@ namespace CalamityFandom.Content.Projectiles.WikiDarts
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(ModContent.BuffType<HolyFlames>(), 120);
     }
 
-    /// <summary>Boule de feu profanée : cherche fort, perce 3 fois, laisse des étincelles toutes les 20 images.</summary>
+    /// <summary>Profaned fireball: strong homing, pierces 3 times, leaves sparks every 20 frames.</summary>
     public class ProfanedFireball : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -560,7 +560,7 @@ namespace CalamityFandom.Content.Projectiles.WikiDarts
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(ModContent.BuffType<HolyFlames>(), 120);
     }
 
-    /// <summary>Étincelle profanée (5 % de la fléchette) : cherche un peu, Holy Flames 1 s.</summary>
+    /// <summary>Profaned spark (5% of the dart): slight homing, Holy Flames 1 s.</summary>
     public class ProfanedSpark : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -586,7 +586,7 @@ namespace CalamityFandom.Content.Projectiles.WikiDarts
 
     public class TerrestrialDartProj : WikiDartProj
     {
-        // ai[0] : 1 = plantée ; ai[1] : ennemi ; localAI[0] : coups ; localAI[1] : dégâts de base
+        // ai[0]: 1 = stuck; ai[1]: enemy; localAI[0]: hits; localAI[1]: base damage
         public override void SetDefaults()
         {
             base.SetDefaults();
@@ -636,7 +636,7 @@ namespace CalamityFandom.Content.Projectiles.WikiDarts
         }
     }
 
-    /// <summary>Énergie de vie de la Terrestrial Dart (30 %).</summary>
+    /// <summary>Terrestrial Dart life energy (30%).</summary>
     public class LifeEnergy : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -669,7 +669,7 @@ namespace CalamityFandom.Content.Projectiles.WikiDarts
 
         public override void OnSpawn(Terraria.DataStructures.IEntitySource source)
         {
-            // 20 au plus : la plus ancienne disparaît
+            // 20 at most: the oldest vanishes
             int count = 0;
             Projectile oldest = null;
             foreach (Projectile p in Main.ActiveProjectiles)
@@ -702,7 +702,7 @@ namespace CalamityFandom.Content.Projectiles.WikiDarts
 
     public class WaterfrostDartProj : WikiDartProj
     {
-        // ai[0] : bonds faits ; ai[1] : compte à rebours du prochain bond ; ai[2] : ennemi touché (-1 aucun)
+        // ai[0]: leaps done; ai[1]: countdown to the next leap; ai[2]: enemy hit (-1 none)
         public override void SetDefaults()
         {
             base.SetDefaults();
@@ -757,7 +757,7 @@ namespace CalamityFandom.Content.Projectiles.WikiDarts
         }
     }
 
-    /// <summary>Stalactite de la Waterfrost Dart : ai[0] fléchette, ai[1] 1 = lancée (10 %, s'arrête sur les blocs).</summary>
+    /// <summary>Waterfrost Dart stalactite: ai[0] dart, ai[1] 1 = thrown (10%, stops on blocks).</summary>
     public class WaterfrostIcicle : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.FrostShard;

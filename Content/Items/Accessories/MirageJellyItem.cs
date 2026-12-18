@@ -6,10 +6,10 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Accessories
 {
     /// <summary>
-    /// Wiki: Mirage Jelly _item_.txt — covering inventé par le wiki, lâché par les Mirage Jelly (WikiLoot) : les attaques
-    /// furtives coûtent 5 % de furtivité en moins, cumulable avec la Coin of Deceit. Rareté 7, vente 1 or. Sert à la
-    /// Grand Gelatin. [choix] Fait par la réduction de perte de furtivité de Calamity (flatStealthLossReduction) : le seuil
-    /// pour déclencher l'attaque furtive ne change pas, seule la furtivité consommée baisse.
+    /// Wiki: Mirage Jelly _item_.txt — covering invented by the wiki, dropped by Mirage Jellies (WikiLoot): stealth
+    /// attacks cost 5% less stealth, stacks with the Coin of Deceit. Rarity 7, sells for 1 gold. Used for the
+    /// Grand Gelatin. [choix] Done through Calamity's stealth loss reduction (flatStealthLossReduction): the threshold
+    /// to trigger the stealth strike does not change, only the stealth consumed goes down.
     /// </summary>
     public class MirageJellyItem : ModItem
     {
@@ -33,7 +33,7 @@ namespace CalamityFandom.Content.Items.Accessories
 
         public override void ResetEffects() => Equipped = false;
 
-        // Après les armures (qui fixent la furtivité max) : 5 % de la furtivité max, en points (x100)
+        // After the armors (which set the max stealth): 5% of the max stealth, in points (x100)
         public override void PostUpdateEquips()
         {
             if (Equipped)

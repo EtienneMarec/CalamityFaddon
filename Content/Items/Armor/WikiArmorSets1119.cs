@@ -11,13 +11,13 @@ using Terraria.Localization;
 using Terraria.ModLoader;
 using Dart = CalamityFandom.Content.Projectiles.WikiDarts.WikiDartProj;
 
-// Lot AN (19/11) : ensembles d'armure du wiki (recettes du wiki). Le wiki n'a que les icônes : le rendu porté reprend une
-// armure de Calamity (provisoire, listé dans docs/SPRITES.md) : Twisted Netherite = Fearmonger, Elderstone = Marnite
-// Architect, Frozen = Daedalus (mêlée), Archangel = Aerospec (mêlée), Catarachedrae = Bloodflare (mêlée).
+// Batch AN (19/11): wiki armor sets (wiki recipes). The wiki only has the icons: the worn look reuses a
+// Calamity armor (temporary, listed in docs/SPRITES.md): Twisted Netherite = Fearmonger, Elderstone = Marnite
+// Architect, Frozen = Daedalus (melee), Archangel = Aerospec (melee), Catarachedrae = Bloodflare (melee).
 
 namespace CalamityFandom.Content.Items.Armor
 {
-    /// <summary>Pièce d'armure du wiki dont le rendu porté est la texture d'une armure de Calamity.</summary>
+    /// <summary>Wiki armor piece whose worn look is the texture of a Calamity armor.</summary>
     public abstract class StandInArmor : ModItem
     {
         protected abstract EquipType Slot { get; }
@@ -67,9 +67,9 @@ namespace CalamityFandom.Content.Items.Armor
     // ------------------------------------------------------------------ Twisted Netherite
 
     /// <summary>
-    /// Wiki: Twisted Netherite armor.txt — 4 pièces (la 4e, des bottes, se porte en accessoire) : +50 % de dégâts et +12,5 %
-    /// de réduction des dégâts chacune ; bottes +2 % de vitesse. Ensemble complet : toutes les attaques infligent Wither 10 s.
-    /// « Les objets lâchés ne disparaissent plus » : la page dit que ça ne marche pas (bug) : non fait.
+    /// Wiki: Twisted Netherite armor.txt — 4 pieces (the 4th, boots, is worn as an accessory): +50% damage and +12.5%
+    /// damage reduction each; boots +2% speed. Full set: all attacks inflict Wither 10 s.
+    /// "Dropped items no longer despawn": the page says it does not work (bug): not done.
     /// </summary>
     public abstract class TwistedNetheritePiece : StandInArmor
     {
@@ -115,7 +115,7 @@ namespace CalamityFandom.Content.Items.Armor
         protected override int Defense => 45;
     }
 
-    /// <summary>Bottes en Twisted Netherite : accessoire (Terraria n'a pas d'emplacement de bottes), 30 défense.</summary>
+    /// <summary>Twisted Netherite boots: accessory (Terraria has no boots slot), 30 defense.</summary>
     public class TwistedNetheriteBoots : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;
@@ -142,10 +142,10 @@ namespace CalamityFandom.Content.Items.Armor
     // ------------------------------------------------------------------ Elderstone
 
     /// <summary>
-    /// Wiki: Elderstone Armor.txt — ensemble multiclasse en pierre : Headplate 60 défense, +60 % de dégâts, -40 % de vitesse ;
-    /// Chestplate 80, +20 %, -40 %, immunité au recul ; Legplate 60, +20 %, +30 % de vitesse. Ensemble : un clone de l'œil de
-    /// Xeroc combat pour le joueur. [choix] L'œil (sans emplacement de sbire) tire un rayon (1000 dégâts d'invocation) toutes
-    /// les 40 images sur l'ennemi le plus proche.
+    /// Wiki: Elderstone Armor.txt — multiclass stone set: Headplate 60 defense, +60% damage, -40% speed;
+    /// Chestplate 80, +20%, -40%, knockback immunity; Legplate 60, +20%, +30% speed. Set: a clone of the eye of
+    /// Xeroc fights for the player. [choix] The eye (no minion slot) fires a beam (1000 summon damage) every
+    /// 40 frames at the nearest enemy.
     /// </summary>
     public abstract class ElderstonePiece : StandInArmor
     {
@@ -205,13 +205,13 @@ namespace CalamityFandom.Content.Items.Armor
     // ------------------------------------------------------------------ Frozen
 
     /// <summary>
-    /// Wiki: Frozen Armor.txt — ensemble de mêlée : Visor 60 défense, +60 % de vitesse de mêlée, +25 PV max ; Chestplate 65,
-    /// +20 % de taille en vraie mêlée, Frostburn sur les coups, les ennemis vous visent plus, +25 PV ; Greaves 75, immunité aux
-    /// debuffs de froid, +25 PV. Ensemble : touche de bonus d'armure (celle de Calamity) : bouclier de glace qui pare ; parer
-    /// un ennemi : 100 dégâts de mêlée et 1 s d'invulnérabilité ; parer un projectile : dégâts divisés par deux ; ne rien
-    /// parer : le joueur gèle 1 s et le bouclier attend 10 s. Recharge de 5 s.
-    /// [choix] Fenêtre de parade de 20 images ; parer un ennemi annule le coup ; « froid » = Frostburn, Frostbite, Chilled,
-    /// Frozen, Glacial State ; « vous visent plus » = +400 d'aggro.
+    /// Wiki: Frozen Armor.txt — melee set: Visor 60 defense, +60% melee speed, +25 max HP; Chestplate 65,
+    /// +20% true melee size, Frostburn on hits, enemies target you more, +25 HP; Greaves 75, immunity to
+    /// cold debuffs, +25 HP. Set: armor bonus key (Calamity's): ice shield that parries; parrying
+    /// an enemy: 100 melee damage and 1 s of invulnerability; parrying a projectile: damage halved; parrying
+    /// nothing: the player freezes for 1 s and the shield waits 10 s. 5 s cooldown.
+    /// [choix] Parry window of 20 frames; parrying an enemy cancels the hit; "cold" = Frostburn, Frostbite, Chilled,
+    /// Frozen, Glacial State; "target you more" = +400 aggro.
     /// </summary>
     public abstract class FrozenPiece : StandInArmor
     {
@@ -280,9 +280,9 @@ namespace CalamityFandom.Content.Items.Armor
         }
     }
 
-    // ------------------------------------------------------------------ Vanité
+    // ------------------------------------------------------------------ Vanity
 
-    /// <summary>Wiki: Archangel set.txt — tenue de vanité (Helm, Chestplate, Greaves), « No value ».</summary>
+    /// <summary>Wiki: Archangel set.txt — vanity outfit (Helm, Chestplate, Greaves), "No value".</summary>
     public abstract class ArchangelPiece : StandInArmor
     {
         protected override int Defense => 0;
@@ -310,8 +310,8 @@ namespace CalamityFandom.Content.Items.Armor
     }
 
     /// <summary>
-    /// Wiki: Catarachedrae Vanity Outfit.txt — tenue de vanité (Headset 1 or, Dress 1 or, Boots 9 or).
-    /// [technique] « Fabricable seulement en Revengeance » : les recettes du wiki n'ont pas de condition, non fait.
+    /// Wiki: Catarachedrae Vanity Outfit.txt — vanity outfit (Headset 1 gold, Dress 1 gold, Boots 9 gold).
+    /// [technique] "Craftable only in Revengeance": the wiki recipes have no condition, not done.
     /// </summary>
     public abstract class CatarachedraePiece : StandInArmor
     {
@@ -356,7 +356,7 @@ namespace CalamityFandom.Content.Items.Armor
                 ParryCooldown--;
             if (ParryWindow > 0 && --ParryWindow == 0)
             {
-                // Rien de paré : le joueur gèle 1 s et le bouclier attend 10 s
+                // Nothing parried: the player freezes for 1 s and the shield waits 10 s
                 Player.AddBuff(BuffID.Frozen, 60);
                 ParryCooldown = 600;
             }
@@ -392,7 +392,7 @@ namespace CalamityFandom.Content.Items.Armor
 
         public override bool FreeDodge(Player.HurtInfo info)
         {
-            // Parer un ennemi : coup annulé, 100 dégâts de mêlée, 1 s d'invulnérabilité
+            // Parrying an enemy: hit cancelled, 100 melee damage, 1 s of invulnerability
             if (info.DamageSource.SourceNPCIndex < 0 || !TryParry())
                 return false;
             NPC npc = Main.npc[info.DamageSource.SourceNPCIndex];
@@ -430,8 +430,8 @@ namespace CalamityFandom.Content.Items.Armor
 namespace CalamityFandom.Content.Projectiles.ArmorSets1119
 {
     /// <summary>
-    /// Clone de l'œil de Xeroc (Elderstone) : flotte au-dessus du joueur, tire un rayon toutes les 40 images.
-    /// [technique] Le wiki n'a qu'une illustration de l'œil : texture d'un Demon Eye de Terraria teinté (docs/SPRITES.md).
+    /// Clone of the eye of Xeroc (Elderstone): floats above the player, fires a beam every 40 frames.
+    /// [technique] The wiki only has an illustration of the eye: texture of a tinted Terraria Demon Eye (docs/SPRITES.md).
     /// </summary>
     public class XerocEyeClone : ModProjectile
     {

@@ -11,14 +11,14 @@ using Terraria.DataStructures;
 using Terraria.ID;
 using Terraria.ModLoader;
 
-// Lot AU (20/11) : objets qui débloquent une recette du wiki (Miracle Coin, Salt Booklet → Salt Water Bolt, Demon Core,
+// Batch AU (20/11): items that unlock a wiki recipe (Miracle Coin, Salt Booklet → Salt Water Bolt, Demon Core,
 // World Breaker).
 
 namespace CalamityFandom.Content.Items.Ammo
 {
     /// <summary>
-    /// Wiki: Miracle Coin.txt — pièce qui vaut 100 Klepticoins ; seulement munition de The Ones Striker (9999 dégâts,
-    /// 14 pièces) ; aucun marchand ne l'accepte. [technique] Valeur au maximum du jeu.
+    /// Wiki: Miracle Coin.txt — coin worth 100 Klepticoins; only ammo for The Ones Striker (9999 damage,
+    /// 14 coins); no merchant accepts it. [technique] Value at the game's maximum.
     /// </summary>
     public class MiracleCoin : ModItem
     {
@@ -40,8 +40,8 @@ namespace CalamityFandom.Content.Items.Ammo
 namespace CalamityFandom.Content.Items.Weapons.Magic
 {
     /// <summary>
-    /// Wiki: Salt Booklet.txt — livre : un cube de sel qui va un peu tout droit, retombe, disparaît au contact d'un bloc ou
-    /// d'un ennemi ; trouvé en passant du Sulphurous Sand à l'Extractinator. [choix] 1 chance sur 50 par sable.
+    /// Wiki: Salt Booklet.txt — book: a salt cube that goes straight a little, falls, vanishes on contact with a block or
+    /// an enemy; found by putting Sulphurous Sand through the Extractinator. [choix] 1 chance in 50 per sand.
     /// </summary>
     public class SaltBooklet : ModItem
     {
@@ -68,7 +68,7 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
     }
 
     /// <summary>
-    /// Wiki: Salt Water Bolt.txt — Water Bolt abîmée : boule d'eau salée qui retombe au bout de 2 s et ne rebondit pas,
+    /// Wiki: Salt Water Bolt.txt — damaged Water Bolt: salt water ball that falls after 2 s and does not bounce,
     /// Electrified 1 s.
     /// </summary>
     public class SaltWaterBolt : ModItem
@@ -95,7 +95,7 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
         }
     }
 
-    /// <summary>Le Sulphurous Sand passe à l'Extractinator ; il donne parfois une Salt Booklet.</summary>
+    /// <summary>Sulphurous Sand goes through the Extractinator; it sometimes gives a Salt Booklet.</summary>
     public class SaltBookletExtract : GlobalItem
     {
         private static int Sand => ModContent.ItemType<CalamityMod.Items.Placeables.Abyss.SulphurousSand>();
@@ -116,9 +116,9 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
 namespace CalamityFandom.Content.Items.Weapons.Rogue
 {
     /// <summary>
-    /// Wiki: Demon Core.txt — arme de spy consommable : un cœur sombre qui inflige Shadowflame (3 s) à tout ennemi à moins de
-    /// 4 blocs ; frappe furtive : le cœur laisse un nuage de gaz qui inflige aussi Shadowflame.
-    /// [choix] Le cœur traverse 2 ennemis et vit 2 s ; aura toutes les 10 images ; nuage de 3 s.
+    /// Wiki: Demon Core.txt — consumable spy weapon: a dark heart that inflicts Shadowflame (3 s) on every enemy within
+    /// 4 blocks; stealth strike: the heart leaves a gas cloud that also inflicts Shadowflame.
+    /// [choix] The heart pierces 2 enemies and lives 2 s; aura every 10 frames; 3 s cloud.
     /// </summary>
     public class DemonCore : ModItem
     {
@@ -161,10 +161,10 @@ namespace CalamityFandom.Content.Items.Weapons.Rogue
 namespace CalamityFandom.Content.Items.Tools
 {
     /// <summary>
-    /// Wiki: World Breaker.txt — pioche 280 % et hache 185 %, +3 de portée ; clic droit : une lente boule « Armageddon »
-    /// qui traverse les blocs en ralentissant jusqu'à s'arrêter et casse aussitôt tout bloc qu'elle touche.
-    /// [choix] « Tout bloc » = ce qu'une pioche peut casser (pas les meubles, coffres, ni ce que le jeu protège) ; la boule
-    /// vit 5 s.
+    /// Wiki: World Breaker.txt — pickaxe 280% and axe 185%, +3 reach; right-click: a slow "Armageddon" ball
+    /// that goes through blocks while slowing down until it stops, and instantly breaks any block it touches.
+    /// [choix] "Any block" = what a pickaxe can break (not furniture, chests, nor what the game protects); the ball
+    /// lives 5 s.
     /// </summary>
     public class WorldBreaker : ModItem
     {
@@ -215,7 +215,7 @@ namespace CalamityFandom.Content.Items.Tools
 
 namespace CalamityFandom.Content.Projectiles.Magic
 {
-    /// <summary>Cube de sel (Salt Booklet) : va tout droit 20 images puis retombe ; disparaît au premier contact.</summary>
+    /// <summary>Salt cube (Salt Booklet): goes straight for 20 frames then falls; vanishes on first contact.</summary>
     public class SaltCube : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Projectiles/Magic/SaltCube";
@@ -237,7 +237,7 @@ namespace CalamityFandom.Content.Projectiles.Magic
         }
     }
 
-    /// <summary>Boule d'eau salée (Salt Water Bolt) : retombe après 2 s, ne rebondit pas, Electrified 1 s.</summary>
+    /// <summary>Salt water ball (Salt Water Bolt): falls after 2 s, does not bounce, Electrified 1 s.</summary>
     public class SaltWaterBoltProj : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Projectiles/Magic/SaltWaterBoltProj";
@@ -265,7 +265,7 @@ namespace CalamityFandom.Content.Projectiles.Magic
 
 namespace CalamityFandom.Content.Projectiles.Rogue
 {
-    /// <summary>Cœur démoniaque : aura de Shadowflame (4 blocs) ; furtif : nuage de gaz à sa disparition.</summary>
+    /// <summary>Demonic heart: Shadowflame aura (4 blocks); stealth: gas cloud when it vanishes.</summary>
     public class DemonCoreProj : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Items/Weapons/Rogue/DemonCore";
@@ -302,7 +302,7 @@ namespace CalamityFandom.Content.Projectiles.Rogue
         }
     }
 
-    /// <summary>Nuage de gaz du Demon Core (frappe furtive) : 3 s, Shadowflame.</summary>
+    /// <summary>Demon Core gas cloud (stealth strike): 3 s, Shadowflame.</summary>
     public class DemonGas : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -331,7 +331,7 @@ namespace CalamityFandom.Content.Projectiles.Rogue
 
 namespace CalamityFandom.Content.Projectiles.Typeless
 {
-    /// <summary>Boule Armageddon (World Breaker) : traverse les blocs en ralentissant et casse ceux qu'elle touche.</summary>
+    /// <summary>Armageddon ball (World Breaker): goes through blocks while slowing down and breaks those it touches.</summary>
     public class ArmageddonBall : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Projectiles/Typeless/ArmageddonBall";

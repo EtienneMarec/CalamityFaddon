@@ -11,11 +11,11 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Mounts
 {
     /// <summary>
-    /// Wiki: Plagued Minecart.txt — wagonnet de la Plaguebringer Goliath (10 %, Revengeance) : sur les rails, une ruée de
-    /// 60 cases qui lâche une salve de roquettes de la peste à tête chercheuse (360 dégâts) ; 5 s de recharge, un son à la fin
-    /// de la recharge. 68 mph, accélération 15 cases/s².
-    /// [choix] Ruée : double appui gauche/droite (ou la touche de ruée de Calamity), 24 px/tick pendant 40 ticks ; 6 roquettes
-    /// en éventail vers l'arrière et le haut ; dégâts « génériques ».
+    /// Wiki: Plagued Minecart.txt — minecart of the Plaguebringer Goliath (10%, Revengeance): on rails, a dash of
+    /// 60 tiles that releases a volley of homing plague rockets (360 damage); 5 s cooldown, a sound at the end
+    /// of the cooldown. 68 mph, acceleration 15 tiles/s².
+    /// [choix] Dash: double tap left/right (or Calamity's dash key), 24 px/tick for 40 ticks; 6 rockets
+    /// fanned out backwards and upwards; "generic" damage.
     /// </summary>
     public class PlaguedMinecart : ModItem
     {
@@ -45,7 +45,7 @@ namespace CalamityFandom.Content.Items.Mounts
 
     public class PlagueCartMount : ModMount
     {
-        // 68 mph ≈ 13,6 px/tick ; 15 cases/s² = 240 px/s² ≈ 0,067 px/tick²
+        // 68 mph ≈ 13.6 px/tick; 15 tiles/s² = 240 px/s² ≈ 0.067 px/tick²
         public const float TopSpeed = 13.6f;
 
         public override void SetStaticDefaults()
@@ -101,7 +101,7 @@ namespace CalamityFandom.Content.Items.Mounts
             SoundEngine.PlaySound(SoundID.Item92, Player.Center);
             if (Player.whoAmI != Main.myPlayer)
                 return;
-            // Salve de roquettes de la peste (360 dégâts, page)
+            // Volley of plague rockets (360 damage, page)
             int damage = (int)Player.GetTotalDamage(DamageClass.Generic).ApplyTo(360);
             for (int r = 0; r < 6; r++)
             {
@@ -123,7 +123,7 @@ namespace CalamityFandom.Content.Items.Mounts
             dashTime--;
             Player.maxRunSpeed = Player.accRunSpeed = DashSpeed;
             Player.velocity.X = dashDir * DashSpeed;
-            // Flamme décorative du propulseur
+            // Decorative thruster flame
             if (!Main.dedServ)
                 for (int d = 0; d < 3; d++)
                 {
@@ -140,7 +140,7 @@ namespace CalamityFandom.Content.Items.Mounts
         }
     }
 
-    /// <summary>Roquette de la peste du Plagued Minecart : vole un peu, puis cherche l'ennemi le plus proche ; explose.</summary>
+    /// <summary>Plagued Minecart plague rocket: flies a bit, then homes on the nearest enemy; explodes.</summary>
     public class PlagueCartRocket : ModProjectile
     {
         public override string Texture => "CalamityMod/NPCs/PlaguebringerGoliath/PlagueHomingMissile";

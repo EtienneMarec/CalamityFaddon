@@ -11,15 +11,15 @@ using Terraria.Localization;
 using Terraria.ModLoader;
 using Terraria.UI;
 
-// Armure Cyber (lot du 03/12). Icônes du wiki ; rendu porté de la Wulfrum de Calamity (provisoire, docs/SPRITES.md).
+// Cyber armor (batch of 03/12). Wiki icons; worn look of Calamity's Wulfrum (temporary, docs/SPRITES.md).
 
 namespace CalamityFandom.Content.Items.Armor
 {
     /// <summary>
-    /// Wiki: Cyber Armor.txt — ensemble Hardmode fabricable (Cyber Head 9 déf. +3 % critique, rails ; Cyber Booster 5,
-    /// +5 %, dash ; Cyber Skates 6, +2 %, course et glissade sur les murs). Ensemble : boost en tenant une direction
-    /// après un dash, figures (Armor Set Bonus) qui donnent +5 % de critique (25 % au plus) et du boost.
-    /// Vitesses des Notes : 40 mph en courant, 55 sur les rails, 70 en boost (1 px/image = 5,11 mph).
+    /// Wiki: Cyber Armor.txt — craftable Hardmode set (Cyber Head 9 def. +3% crit, rails; Cyber Booster 5,
+    /// +5%, dash; Cyber Skates 6, +2%, running and sliding on walls). Set: boost while holding a direction
+    /// after a dash, tricks (Armor Set Bonus) that give +5% crit (25% at most) and boost.
+    /// Speeds from the Notes: 40 mph running, 55 on rails, 70 when boosting (1 px/frame = 5.11 mph).
     /// </summary>
     public abstract class CyberPiece : StandInArmor
     {
@@ -78,13 +78,13 @@ namespace CalamityFandom.Content.Items.Armor
     }
 
     /// <summary>
-    /// Effets de l'armure Cyber.
-    /// [choix] Rails : en tombant sur un rail de wagonnet avec la Cyber Head, on « glisse » (monture-wagonnet invisible) ;
-    /// on ne peut ni s'arrêter ni faire demi-tour ; Bas : on quitte le rail (pas de nouvelle glisse pendant 1/2 s).
-    /// Boost : jauge de 100, -1 par image, 70 mph ; il commence pendant un dash si l'on tient une direction et dure tant qu'on
-    /// la tient ; tenir l'autre direction fait tourner lentement (0,35 px/image²) ; 5 s après le boost, la jauge remonte de
-    /// 0,4 par image. Figure : vrille de 1/3 s, en l'air ou sur un rail, +5 % de critique (25 % au plus) et +15 de boost ;
-    /// ce critique retombe à 0 au sol hors rail.
+    /// Cyber armor effects.
+    /// [choix] Rails: falling onto a minecart rail with the Cyber Head makes you "grind" (invisible minecart mount);
+    /// you can neither stop nor turn back; Down: you leave the rail (no new grind for 1/2 s).
+    /// Boost: gauge of 100, -1 per frame, 70 mph; it starts during a dash if a direction is held and lasts as long as it
+    /// is held; holding the other direction turns slowly (0.35 px/frame²); 5 s after the boost, the gauge refills by
+    /// 0.4 per frame. Trick: 1/3 s spin, in the air or on a rail, +5% crit (25% at most) and +15 boost;
+    /// this crit drops back to 0 on the ground off a rail.
     /// </summary>
     public class CyberPlayer : ModPlayer
     {
@@ -127,7 +127,7 @@ namespace CalamityFandom.Content.Items.Armor
 
         public override void SetControls()
         {
-            // Sur un rail : impossible de s'arrêter ou de tourner
+            // On a rail: cannot stop or turn
             if (Grinding)
             {
                 int dir = Player.velocity.X != 0f ? Math.Sign(Player.velocity.X) : Player.direction;
@@ -177,7 +177,7 @@ namespace CalamityFandom.Content.Items.Armor
 
             if (!Set)
                 return;
-            // Recharge du boost
+            // Boost refill
             if (!Boosting)
             {
                 SinceBoost++;
@@ -207,7 +207,7 @@ namespace CalamityFandom.Content.Items.Armor
         }
     }
 
-    /// <summary>Jauge de boost sous le joueur (ensemble Cyber).</summary>
+    /// <summary>Boost gauge below the player (Cyber set).</summary>
     public class CyberBoostHud : ModSystem
     {
         public override void ModifyInterfaceLayers(List<GameInterfaceLayer> layers)
@@ -234,7 +234,7 @@ namespace CalamityFandom.Content.Items.Armor
 
 namespace CalamityFandom.Content.Buffs
 {
-    /// <summary>Glisse sur un rail (Cyber Head) : buff de la monture-wagonnet invisible.</summary>
+    /// <summary>Grinding on a rail (Cyber Head): buff of the invisible minecart mount.</summary>
     public class CyberGrindBuff : ModBuff
     {
         public override string Texture => "Terraria/Images/Buff_" + BuffID.MinecartLeft;
@@ -248,7 +248,7 @@ namespace CalamityFandom.Content.Buffs
 
 namespace CalamityFandom.Content.Mounts
 {
-    /// <summary>Monture-wagonnet invisible de la Cyber Head : on glisse sur le rail à 55 mph. [technique]</summary>
+    /// <summary>Invisible minecart mount of the Cyber Head: grinds on the rail at 55 mph. [technique]</summary>
     public class CyberGrindMount : ModMount
     {
         public override void SetStaticDefaults()

@@ -8,10 +8,10 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items
 {
     /// <summary>
-    /// Ailes inventées par le wiki (24/10), une instance par entrée « wings » de WikiData/items.json (tools/gen_items.py) :
-    /// vitesse horizontale, multiplicateur d'accélération et temps de vol de l'infobulle, vitesse verticale traduite des mots
-    /// du wiki ([choix]), quelques bonus simples en plus. Image portée : la pose unique du wiki répétée sur 4 images
-    /// (elles ne battent pas ; Assets/WikiItems/&lt;Nom&gt;_Wings.png).
+    /// Wings invented by the wiki (24/10), one instance per "wings" entry of WikiData/items.json (tools/gen_items.py):
+    /// horizontal speed, acceleration multiplier and flight time from the tooltip, vertical speed translated from the wiki's
+    /// words ([choix]), a few simple extra bonuses. Worn look: the wiki's single pose repeated over 4 frames
+    /// (they do not flap; Assets/WikiItems/&lt;Name&gt;_Wings.png).
     /// </summary>
     [Autoload(false)]
     public class WikiWings : ModItem
@@ -33,7 +33,7 @@ namespace CalamityFandom.Content.Items
             public int Value { get; set; }
             public float Horizontal { get; set; }
             public float Acceleration { get; set; }
-            /// <summary>Temps de vol en ticks ; -1 = infini (« Flight time: ∞ », Holy Mantle).</summary>
+            /// <summary>Flight time in ticks; -1 = infinite ("Flight time: ∞", Holy Mantle).</summary>
             public int FlightTime { get; set; }
             public string Vertical { get; set; } = "average";
             public List<Extra> Extras { get; set; } = new();
@@ -44,7 +44,7 @@ namespace CalamityFandom.Content.Items
             public List<Data> Wings { get; set; } = new();
         }
 
-        /// <summary>Vitesse verticale du wiki -> (ascentWhenFalling, ascentWhenRising, maxCanAscendMultiplier, maxAscentMultiplier).</summary>
+        /// <summary>Wiki vertical speed -> (ascentWhenFalling, ascentWhenRising, maxCanAscendMultiplier, maxAscentMultiplier).</summary>
         private static readonly Dictionary<string, (float falling, float rising, float canAscend, float ascent)> VerticalSpeeds = new()
         {
             ["average"] = (0.85f, 0.15f, 1f, 2f),
@@ -76,7 +76,7 @@ namespace CalamityFandom.Content.Items
         {
             Item.ResearchUnlockCount = 1;
             int flight = data.FlightTime < 0 ? 300 : data.FlightTime;
-            // Objet instancié : Item.wingSlot n'est pas encore rempli ici, on demande l'emplacement à tModLoader
+            // Instanced item: Item.wingSlot is not filled yet here, so ask tModLoader for the slot
             ArmorIDs.Wing.Sets.Stats[EquipLoader.GetEquipSlot(Mod, Name, EquipType.Wings)] = new WingStats(flight, data.Horizontal, data.Acceleration);
         }
 
@@ -102,7 +102,7 @@ namespace CalamityFandom.Content.Items
                         player.moveSpeed += extra.Value / 100f;
                         break;
                     case "jumpSpeed":
-                        player.jumpSpeedBoost += extra.Value / 100f * 5f; // jumpSpeedBoost : 1 ≈ +20 % de saut
+                        player.jumpSpeedBoost += extra.Value / 100f * 5f; // jumpSpeedBoost: 1 ≈ +20% jump
                         break;
                     case "damage":
                         player.GetDamage(DamageClass.Generic) += extra.Value / 100f;

@@ -8,9 +8,9 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Armor
 {
     /// <summary>
-    /// Pièce de la Gel armor (wiki : Gel Armor.txt) : ensemble d'avant Hardmode en Unpurified Gel, amélioré en Statigel.
-    /// [technique] Le wiki n'a que les icônes : le rendu porté reprend les sprites Statigel de Calamity (Helm = mêlée,
-    /// Headgear = distance, Cap = magie, Hood = invocation, Mask = spy).
+    /// Gel armor piece (wiki: Gel Armor.txt): pre-Hardmode set made of Unpurified Gel, upgraded into Statigel.
+    /// [technique] The wiki only has the icons: the worn look reuses Calamity's Statigel sprites (Helm = melee,
+    /// Headgear = ranged, Cap = magic, Hood = summon, Mask = spy).
     /// </summary>
     public abstract class GelArmorPiece : ModItem
     {
@@ -55,7 +55,7 @@ namespace CalamityFandom.Content.Items.Armor
         }
     }
 
-    /// <summary>Casque de la Gel armor : bonus d'ensemble commun (saut, immunité après un gros coup) et le sien.</summary>
+    /// <summary>Gel armor helmet: shared set bonus (jump, immunity after a big hit) and its own.</summary>
     public abstract class GelHead : GelArmorPiece
     {
         protected override EquipType Slot => EquipType.Head;
@@ -68,8 +68,8 @@ namespace CalamityFandom.Content.Items.Armor
         {
             player.setBonus = Language.GetTextValue("Mods.CalamityFandom.GelArmor.SetBonus") + SetBonusText();
             player.GetModPlayer<GelArmorPlayer>().SetBonus = true;
-            // Saut plus haut (+1/3, comme la Statigel : environ 3 blocs), +6 % de vitesse de saut (0,3 × 20 dans
-            // l'échelle de Calamity), saut supplémentaire en gel (celui de la Statigel)
+            // Higher jump (+1/3, like the Statigel: about 3 blocks), +6% jump speed (0.3 × 20 on
+            // Calamity's scale), extra gel jump (the Statigel's one)
             Player.jumpHeight += 5;
             player.jumpSpeedBoost += 0.3f;
             player.GetJumpState<StatigelJump>().Enable();
@@ -83,7 +83,7 @@ namespace CalamityFandom.Content.Items.Armor
         }
     }
 
-    /// <summary>Wiki: Gel Armor.txt — 7 défense, +3 % de chance de critique.</summary>
+    /// <summary>Wiki: Gel Armor.txt — 7 defense, +3% crit chance.</summary>
     public class GelArmor : GelArmorPiece
     {
         protected override EquipType Slot => EquipType.Body;
@@ -94,7 +94,7 @@ namespace CalamityFandom.Content.Items.Armor
         public override void UpdateEquip(Player player) => player.GetCritChance<GenericDamageClass>() += 3;
     }
 
-    /// <summary>Gel Greaves (page Gel Armor) : 5 défense, +3 % de dégâts, +5 % de vitesse de déplacement.</summary>
+    /// <summary>Gel Greaves (Gel Armor page): 5 defense, +3% damage, +5% movement speed.</summary>
     public class GelGreaves : GelArmorPiece
     {
         protected override EquipType Slot => EquipType.Legs;
@@ -109,7 +109,7 @@ namespace CalamityFandom.Content.Items.Armor
         }
     }
 
-    /// <summary>Gel Helm : 4 défense, +5 % de dégâts et de vitesse de mêlée, +3 % de critique ; ensemble : +200 d'aggro.</summary>
+    /// <summary>Gel Helm: 4 defense, +5% melee damage and speed, +3% crit; set: +200 aggro.</summary>
     public class GelHelm : GelHead
     {
         protected override string StatigelTexture => "StatigelHeadMelee";
@@ -127,7 +127,7 @@ namespace CalamityFandom.Content.Items.Armor
         protected override void SetBonus(Player player) => player.aggro += 200;
     }
 
-    /// <summary>Gel Headgear : 3 défense, +5 % de dégâts et +3 % de critique à distance.</summary>
+    /// <summary>Gel Headgear: 3 defense, +5% ranged damage and +3% ranged crit.</summary>
     public class GelHeadgear : GelHead
     {
         protected override string StatigelTexture => "StatigelHeadRanged";
@@ -140,7 +140,7 @@ namespace CalamityFandom.Content.Items.Armor
         }
     }
 
-    /// <summary>Gel Cap : 1 défense, +5 % de dégâts magiques, -5 % de mana, +3 % de critique, +30 mana max.</summary>
+    /// <summary>Gel Cap: 1 defense, +5% magic damage, -5% mana, +3% crit, +30 max mana.</summary>
     public class GelCap : GelHead
     {
         protected override string StatigelTexture => "StatigelHeadMagic";
@@ -156,8 +156,8 @@ namespace CalamityFandom.Content.Items.Armor
     }
 
     /// <summary>
-    /// Gel Hood : 1 défense, recul des sbires augmenté ; ensemble : +6 % de dégâts des sbires, +1 sbire, un Baby Slime.
-    /// [choix] Recul des sbires +50 % (la page ne donne pas de chiffre) ; Baby Slime vanilla à 13 dégâts (page).
+    /// Gel Hood: 1 defense, more minion knockback; set: +6% minion damage, +1 minion, a Baby Slime.
+    /// [choix] Minion knockback +50% (the page gives no number); vanilla Baby Slime at 13 damage (page).
     /// </summary>
     public class GelHood : GelHead
     {
@@ -187,8 +187,8 @@ namespace CalamityFandom.Content.Items.Armor
     }
 
     /// <summary>
-    /// Gel Mask : 2 défense, +5 % de dégâts et +3 % de critique de spy, +3 % de vitesse, 15 % de chance de ne pas consommer
-    /// les objets lancés ; ensemble : furtivité de spy jusqu'à 50.
+    /// Gel Mask: 2 defense, +5% spy damage and +3% spy crit, +3% speed, 15% chance not to consume
+    /// thrown items; set: spy stealth up to 50.
     /// </summary>
     public class GelMask : GelHead
     {
@@ -213,7 +213,7 @@ namespace CalamityFandom.Content.Items.Armor
         }
     }
 
-    /// <summary>Effets de la Gel armor : 30 images d'invulnérabilité de plus après un coup de plus de 100 dégâts ; objets lancés économisés.</summary>
+    /// <summary>Gel armor effects: 30 more invulnerability frames after a hit of more than 100 damage; thrown items saved.</summary>
     public class GelArmorPlayer : ModPlayer
     {
         public bool SetBonus, ThrowSave;

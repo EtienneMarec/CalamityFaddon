@@ -8,11 +8,11 @@ namespace CalamityFandom.Content.Items.Potions
 {
     /// Wiki: Stamina Draught.txt
     /// <summary>
-    /// Potion inventée pour Calamity++ (sans page ; demandée le 30/11, 2e retour) : rend la moitié de la Stamina maximale
-    /// (et arrête donc une Panic Attack), en échange de Stamina Sickness 60 s, pendant laquelle on ne peut pas en reboire.
-    /// Fabricable seulement en Calamity++ (Balance/stamina.json → draught). [choix] Nom, effet, recette (Bottled Water,
-    /// Feather, Blinkroot, sur une bouteille posée : la plume de « The feather falls... ») et sprite provisoire (Featherfall
-    /// Potion du jeu, `docs/SPRITES.md`).
+    /// Potion invented for Calamity++ (no page; requested on 30/11, 2nd feedback): restores half of the max Stamina
+    /// (and so stops a Panic Attack), in exchange for Stamina Sickness 60 s, during which it cannot be drunk again.
+    /// Craftable only in Calamity++ (Balance/stamina.json → draught). [choix] Name, effect, recipe (Bottled Water,
+    /// Feather, Blinkroot, on a Placed Bottle: the feather of "The feather falls...") and placeholder sprite (the game's
+    /// Featherfall Potion, `docs/SPRITES.md`).
     /// </summary>
     public class StaminaDraught : ModItem
     {

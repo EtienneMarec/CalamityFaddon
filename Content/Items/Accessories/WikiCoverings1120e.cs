@@ -12,15 +12,15 @@ using Terraria.ID;
 using Terraria.ModLoader;
 using Terraria.UI;
 
-// Lot BA (20/11) : The Everquartz (butin du wiki de l'Everquartz).
+// Batch BA (20/11): The Everquartz (wiki loot of the Everquartz).
 
 namespace CalamityFandom.Content.Items.Accessories
 {
     /// <summary>
-    /// Wiki: The Everquartz.txt — 50 défense, plus de dégâts de défense, -25 % de dégâts de contact ; à l'arrêt : régénération
-    /// rapide et +75 % de défense ; barre de piézoélectricité qui se remplit en 30 s : touche « Piezoelectricity Mode » quand
-    /// elle est pleine, 500 PV rendus en 2 s et -75 % de dégâts reçus pendant ce temps (Everquartz, 1 %).
-    /// [choix] « Régénération rapide » = +10 ; barre dessinée sous le joueur (image de la page).
+    /// Wiki: The Everquartz.txt — 50 defense, more defense damage, -25% contact damage; when standing still: fast regeneration
+    /// and +75% defense; piezoelectricity bar that fills in 30 s: "Piezoelectricity Mode" key when
+    /// it is full, 500 HP restored over 2 s and -75% damage taken during that time (Everquartz, 1%).
+    /// [choix] "Fast regeneration" = +10; bar drawn below the player (image from the page).
     /// </summary>
     public class TheEverquartz : WikiCovering
     {
@@ -93,7 +93,7 @@ namespace CalamityFandom.Content.Items.Accessories
         }
     }
 
-    /// <summary>Barre de piézoélectricité sous le joueur (image de la page).</summary>
+    /// <summary>Piezoelectricity bar below the player (image from the page).</summary>
     public class EverquartzBar : ModSystem
     {
         public override void ModifyInterfaceLayers(List<GameInterfaceLayer> layers)

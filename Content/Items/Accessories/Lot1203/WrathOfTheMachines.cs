@@ -13,11 +13,11 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Accessories.Lot1203
 {
     /// <summary>
-    /// Wiki: Wrath of the Machines.txt — covering d'après The Fabricational Quartet : invoque les quatre élémentales des
-    /// machines (Cyn, Eleanor, Ash, Xun'Bakyr) avec leurs pouvoirs, à 550 dégâts de base (bonus d'invocateur), et leurs
-    /// nouvelles attaques : Cyn change les ennemis faibles en Solver Bioforms, Eleanor lâche des Shadow Remnants, Ash lance
-    /// des Arc Snares sur les boss, Xun'Bakyr invoque des Mini Necrons (Irradiated 20 s). Ne marche pas avec le Heart of the
-    /// Elements (Notes). Voir docs/decisions.md pour les choix (cadences, portées).
+    /// Wiki: Wrath of the Machines.txt — post-Fabricational Quartet covering: summons the four machine
+    /// elementals (Cyn, Eleanor, Ash, Xun'Bakyr) with their powers, at 550 base damage (summoner bonus), and their
+    /// new attacks: Cyn turns weak enemies into Solver Bioforms, Eleanor drops Shadow Remnants, Ash throws
+    /// Arc Snares at bosses, Xun'Bakyr summons Mini Necrons (Irradiated 20 s). Does not work with the Heart of the
+    /// Elements (Notes). See docs/decisions.md for the choices (rates, ranges).
     /// </summary>
     public class WrathOfTheMachines : WikiCovering
     {
@@ -38,7 +38,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1203
             player.GetModPlayer<WrathMachinesPlayer>().Active = true;
         }
 
-        /// <summary>[choix] « Ne marche pas avec le Heart of the Elements » : les deux ne se portent pas ensemble.</summary>
+        /// <summary>[choix] "Does not work with the Heart of the Elements": the two cannot be worn together.</summary>
         public override bool CanAccessoryBeEquippedWith(Item equippedItem, Item incomingItem, Player player)
             => equippedItem.type != ModContent.ItemType<CalamityMod.Items.Accessories.HeartoftheElements>()
             && incomingItem.type != ModContent.ItemType<CalamityMod.Items.Accessories.HeartoftheElements>();
@@ -55,7 +55,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1203
         }
     }
 
-    /// <summary>Nouvelles attaques des élémentales (cadences : [choix]).</summary>
+    /// <summary>New attacks of the elementals (rates: [choix]).</summary>
     public class WrathMachinesPlayer : ModPlayer
     {
         public bool Active;
@@ -78,12 +78,12 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1203
             if (!Active || Player.whoAmI != Main.myPlayer)
                 return;
             var source = Player.GetSource_Misc("WrathOfTheMachines");
-            // Les élémentales passent à 550 de base
+            // The elementals go up to 550 base
             foreach (int type in new[] { ModContent.ProjectileType<XunBakyr>(), ModContent.ProjectileType<Ash>(), ModContent.ProjectileType<Eleanor>() })
                 if (Find(type) is Projectile e)
                     e.damage = Damage;
 
-            // Cyn : un ennemi faible (pas un boss, au plus 2 fois les dégâts de base en PV) devient un Solver Bioform, toutes les 4 s
+            // Cyn: a weak enemy (not a boss, at most 2 times the base damage in HP) becomes a Solver Bioform, every 4 s
             if (++cyn >= 240 && Find(ModContent.ProjectileType<Weapons.Summon.Cyn>()) is Projectile c)
             {
                 NPC weak = null;
@@ -102,14 +102,14 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1203
                     SoundEngine.PlaySound(SoundID.Item8, at);
                 }
             }
-            // Eleanor : grappe de 4 Shadow Remnants toutes les 3 s si un ennemi est proche
+            // Eleanor: cluster of 4 Shadow Remnants every 3 s if an enemy is near
             if (++eleanor >= 180 && Find(ModContent.ProjectileType<Eleanor>()) is Projectile el && el.FindTargetWithinRange(50 * 16f) != null)
             {
                 eleanor = 0;
                 for (int i = 0; i < 4; i++)
                     Projectile.NewProjectile(source, el.Center, Main.rand.NextVector2CircularEdge(7f, 7f), ModContent.ProjectileType<ShadowRemnant>(), Damage, 1f, Player.whoAmI);
             }
-            // Ash : Arc Snare sur le boss le plus proche, toutes les 10 s
+            // Ash: Arc Snare on the nearest boss, every 10 s
             if (++ash >= 600 && Find(ModContent.ProjectileType<Ash>()) is Projectile a)
             {
                 NPC boss = null;
@@ -122,7 +122,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1203
                     Projectile.NewProjectile(source, a.Center, a.DirectionTo(boss.Center) * 18f, ModContent.ProjectileType<ArcSnare>(), Damage, 0f, Player.whoAmI, boss.whoAmI);
                 }
             }
-            // Xun'Bakyr : 2 Mini Necrons
+            // Xun'Bakyr: 2 Mini Necrons
             int necron = ModContent.ProjectileType<MiniNecron>();
             if (Find(ModContent.ProjectileType<XunBakyr>()) is Projectile x)
                 for (int i = Player.ownedProjectileCounts[necron]; i < 2; i++)
@@ -131,8 +131,8 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1203
     }
 
     /// <summary>
-    /// Solver Bioform : bondit 3 fois sur des ennemis puis devient une mini singularité qui aspire les ennemis proches.
-    /// [choix] Image de Cyn en petit, teintée ; 8 s au plus avant d'exploser.
+    /// Solver Bioform: leaps 3 times onto enemies then becomes a mini singularity that sucks in nearby enemies.
+    /// [choix] Small tinted image of Cyn; 8 s at most before exploding.
     /// </summary>
     public class SolverBioform : ModProjectile
     {
@@ -152,7 +152,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1203
 
         public override void AI()
         {
-            // ai[0] : bonds faits ; ai[1] : attente avant le prochain bond
+            // ai[0]: leaps done; ai[1]: wait before the next leap
             Projectile.velocity *= 0.95f;
             if (--Projectile.ai[1] <= 0f)
             {
@@ -187,7 +187,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1203
         }
     }
 
-    /// <summary>Mini singularité : 2 s, aspire les ennemis (pas les boss) dans 15 blocs, blesse ceux à moins de 4 blocs.</summary>
+    /// <summary>Mini singularity: 2 s, sucks in enemies (not bosses) within 15 blocks, hurts those within 4 blocks.</summary>
     public class SolverSingularity : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -218,7 +218,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1203
         }
     }
 
-    /// <summary>Shadow Remnant (Eleanor) : cherche un ennemi ; ignore la défense et la réduction des dégâts.</summary>
+    /// <summary>Shadow Remnant (Eleanor): homes on an enemy; ignores defense and damage reduction.</summary>
     public class ShadowRemnant : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -251,8 +251,8 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1203
     }
 
     /// <summary>
-    /// Arc Snare (Ash) : s'accroche à un boss (ai[0]) et le retient 5 s près de l'endroit touché ; aura électrique de 10 blocs.
-    /// [choix] « Attaché à un bloc proche » : le boss ne peut pas s'éloigner de plus de 6 blocs de ce point.
+    /// Arc Snare (Ash): latches onto a boss (ai[0]) and holds it for 5 s near the spot hit; 10-block electric aura.
+    /// [choix] "Attached to a nearby block": the boss cannot move more than 6 blocks away from that point.
     /// </summary>
     public class ArcSnare : ModProjectile
     {
@@ -315,7 +315,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1203
         }
     }
 
-    /// <summary>Mini Necron (Xun'Bakyr) : flotte près du joueur et tire au mini Gauss Rifle (Irradiated 20 s), toutes les 1,5 s.</summary>
+    /// <summary>Mini Necron (Xun'Bakyr): floats near the player and fires the mini Gauss Rifle (Irradiated 20 s), every 1.5 s.</summary>
     public class MiniNecron : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Items/Accessories/Lot1130/XunBakyr";
@@ -369,7 +369,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1203
         }
     }
 
-    /// <summary>Tir du mini Gauss Rifle : Irradiated 20 s.</summary>
+    /// <summary>Mini Gauss Rifle shot: Irradiated 20 s.</summary>
     public class MiniGaussBolt : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";

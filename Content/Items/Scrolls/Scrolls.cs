@@ -19,7 +19,7 @@ using Terraria.UI;
 
 namespace CalamityFandom.Content.Items.Scrolls
 {
-    /// <summary>Effets élémentaires des parchemins (un parchemin composé en réunit plusieurs).</summary>
+    /// <summary>Elemental effects of the scrolls (a compound scroll gathers several).</summary>
     public enum ScrollEffect
     {
         Innovation, Aeroscript, Sticky, Night, Light, Clone, Troposphere, BlackDeath, Abzu, MainSequence, Selene, Elysian,
@@ -27,10 +27,10 @@ namespace CalamityFandom.Content.Items.Scrolls
     }
 
     /// <summary>
-    /// Wiki: Scrolls.txt — outils fabriqués à la Scroll Press (Blank Scroll + objet de lore) : effet permanent activé ou
-    /// coupé à l'usage ; deux au plus à la fois (indicateurs près de la barre de vie). À deux, les effets positifs valent
-    /// 85 % et les négatifs 130 % (valeurs entre crochets de la page). Les 8 parchemins « WIP » de la page n'ont pas encore
-    /// d'effet (propositions dans docs/OBJETS_CITES.md, section 5). Choix : docs/decisions.md, « Parchemins ».
+    /// Wiki: Scrolls.txt — tools crafted at the Scroll Press (Blank Scroll + lore item): permanent effect toggled on or
+    /// off on use; two at most at once (indicators near the life bar). With two, positive effects are worth
+    /// 85% and negative ones 130% (values in brackets on the page). The page's 8 "WIP" scrolls have no
+    /// effect yet (proposals in docs/OBJETS_CITES.md, section 5). Choices: docs/decisions.md, "Parchemins".
     /// </summary>
     public abstract class ScrollItem : ModItem
     {
@@ -112,7 +112,7 @@ namespace CalamityFandom.Content.Items.Scrolls
     {
         public static ModKeybind AbilityKey;
 
-        /// <summary>Types des parchemins actifs (2 au plus, le plus ancien en premier).</summary>
+        /// <summary>Types of the active scrolls (2 at most, oldest first).</summary>
         public readonly List<int> Active = new();
         private readonly HashSet<ScrollEffect> effects = new();
 
@@ -125,16 +125,16 @@ namespace CalamityFandom.Content.Items.Scrolls
 
         public bool Has(ScrollEffect e) => effects.Contains(e);
         private bool Two => Active.Count >= 2;
-        /// <summary>Effets positifs : 85 % à deux parchemins.</summary>
+        /// <summary>Positive effects: 85% with two scrolls.</summary>
         public float Pos => Two ? 0.85f : 1f;
-        /// <summary>Effets négatifs : 130 % à deux parchemins.</summary>
+        /// <summary>Negative effects: 130% with two scrolls.</summary>
         public float Neg => Two ? 1.3f : 1f;
 
         public void Toggle(int type)
         {
             if (Active.Remove(type))
                 return;
-            // [choix] Un troisième parchemin remplace le plus ancien
+            // [choix] A third scroll replaces the oldest
             if (Active.Count >= 2)
                 Active.RemoveAt(0);
             Active.Add(type);
@@ -180,7 +180,7 @@ namespace CalamityFandom.Content.Items.Scrolls
         {
             if (AbilityKey?.JustPressed != true || Player.dead || Player.CCed)
                 return;
-            // Scroll of Night : 10 s de puissance, Vaporfied ; recharge 1 min
+            // Scroll of Night: 10 s of power, Vaporfied; 1 min cooldown
             if (Has(ScrollEffect.Night) && NightCooldown <= 0)
             {
                 NightTime = 600;
@@ -188,7 +188,7 @@ namespace CalamityFandom.Content.Items.Scrolls
                 Player.AddBuff(ModContent.BuffType<Vaporfied>(), 600);
                 SoundEngine.PlaySound(SoundID.Item104, Player.Center);
             }
-            // Scroll of Light : 10 s de protection, Dazed ; recharge 1 min
+            // Scroll of Light: 10 s of protection, Dazed; 1 min cooldown
             if (Has(ScrollEffect.Light) && LightCooldown <= 0)
             {
                 LightTime = 600;
@@ -196,7 +196,7 @@ namespace CalamityFandom.Content.Items.Scrolls
                 Player.AddBuff(BuffID.Dazed, 600);
                 SoundEngine.PlaySound(SoundID.Item29, Player.Center);
             }
-            // The Voidlands : ruée invulnérable vers le curseur ; recharge 7 s (9 à deux)
+            // The Voidlands: invulnerable dash towards the cursor; 7 s cooldown (9 with two)
             if (Has(ScrollEffect.Voidlands) && VoidCooldown <= 0)
             {
                 VoidCooldown = (int)(7 * 60 * Neg);
@@ -207,7 +207,7 @@ namespace CalamityFandom.Content.Items.Scrolls
                 Player.immuneNoBlink = true;
                 SoundEngine.PlaySound(SoundID.Item8, Player.Center);
             }
-            // Edda : portail au curseur, téléportation 1,5 s plus tard ; pas sous Chaos State
+            // Edda: portal at the cursor, teleport 1.5 s later; not under Chaos State
             if (Has(ScrollEffect.Edda) && EddaTimer <= 0 && !Player.HasBuff(BuffID.ChaosState))
             {
                 EddaTarget = Main.MouseWorld;
@@ -250,7 +250,7 @@ namespace CalamityFandom.Content.Items.Scrolls
             if (Has(ScrollEffect.Abzu) && AbzuOff <= 0)
             {
                 Lighting.AddLight(Player.Center, new Vector3(0.9f, 1.1f, 1.4f) * pos);
-                // [choix] « Greatly reduced breath loss » : dans l'Abyss, 2 points de souffle rendus sur 3 perdus
+                // [choix] "Greatly reduced breath loss": in the Abyss, 2 breath points restored out of 3 lost
                 if (Player.Calamity().ZoneAbyss && Player.breath < Player.breathMax && Main.GameUpdateCount % 3 != 0)
                     Player.breath++;
             }
@@ -265,12 +265,12 @@ namespace CalamityFandom.Content.Items.Scrolls
                 Player.lifeRegenTime = 0;
             }
             if (LightTime > 0)
-                Player.lifeRegen += (int)(2 * Pos); // comme le Honey
+                Player.lifeRegen += (int)(2 * Pos); // like the Honey
         }
 
         public override void PostUpdateRunSpeeds()
         {
-            // Sickly Parchment : plus aucune inertie (départ et arrêt immédiats)
+            // Sickly Parchment: no inertia at all (instant start and stop)
             if (Has(ScrollEffect.Sickly))
             {
                 Player.runAcceleration *= 50f;
@@ -280,10 +280,10 @@ namespace CalamityFandom.Content.Items.Scrolls
 
         public override void PreUpdateMovement()
         {
-            // Sticky Parchment : toutes les surfaces glissent comme le Frozen Slime Block
+            // Sticky Parchment: every surface is as slippery as the Frozen Slime Block
             if (Has(ScrollEffect.Sticky) && Player.velocity.Y == 0f)
                 Player.slippy2 = true;
-            // Elysian Scrawl : accélère de 1,25 % (1,0625 % à deux) par image jusqu'à un bloc, un coup ou 1 500 mph (1 050)
+            // Elysian Scrawl: speeds up by 1.25% (1.0625% with two) per frame until a block, a hit or 1,500 mph (1,050)
             if (Has(ScrollEffect.Elysian))
             {
                 int dir = Player.controlRight && !Player.controlLeft ? 1 : Player.controlLeft && !Player.controlRight ? -1 : 0;
@@ -302,12 +302,12 @@ namespace CalamityFandom.Content.Items.Scrolls
             }
         }
 
-        /// <summary>1 pixel par image ≈ 5,11 mph (chronomètre du jeu).</summary>
+        /// <summary>1 pixel per frame ≈ 5.11 mph (the game's stopwatch).</summary>
         public const float Mph = 5.11f;
 
         public override void PostUpdate()
         {
-            // Elysian Scrawl : un bloc touché arrête l'accélération
+            // Elysian Scrawl: hitting a block stops the speed-up
             if (ElysianSpeed > 4f && Math.Abs(Player.velocity.X) < 1f)
                 ElysianSpeed = 0f;
             if (DashTime > 0)
@@ -343,7 +343,7 @@ namespace CalamityFandom.Content.Items.Scrolls
 
         public override bool PreKill(double damage, int hitDirection, bool pvp, ref bool playSound, ref bool genDust, ref PlayerDeathReason damageSource)
         {
-            // Scroll of Rebirth : se relève avec 150 PV (128 à deux), recharge 120 s (156 à deux)
+            // Scroll of Rebirth: gets back up with 150 HP (128 with two), 120 s cooldown (156 with two)
             if (!Has(ScrollEffect.Rebirth) || RebirthCooldown > 0)
                 return true;
             RebirthCooldown = (int)(120 * 60 * Neg);
@@ -356,7 +356,7 @@ namespace CalamityFandom.Content.Items.Scrolls
         }
     }
 
-    /// <summary>Deux indicateurs à gauche de la barre de vie : parchemins actifs (case vide sinon).</summary>
+    /// <summary>Two indicators left of the life bar: active scrolls (empty slot otherwise).</summary>
     public class ScrollHud : ModSystem
     {
         public override void ModifyInterfaceLayers(List<GameInterfaceLayer> layers)

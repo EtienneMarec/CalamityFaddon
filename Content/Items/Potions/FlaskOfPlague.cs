@@ -7,10 +7,10 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Potions
 {
     /// <summary>
-    /// Wiki: Flask of Plague.txt — flask inventée par le wiki, sur le modèle de celles de Calamity (Flask of Brimstone...) :
-    /// Weapon Imbue: Plague 20 min, les attaques de mêlée, de fouet et spy infligent la Plague 3 s. Lâchée par le
-    /// Plaguebringer Goliath (WikiLoot). Valeurs du wiki : use 17, pile 9999, recherche 20, rareté 7, vente 40 argent.
-    /// [choix] Les caisses de jungle (Notes) ne sont pas encore faites.
+    /// Wiki: Flask of Plague.txt — flask invented by the wiki, modelled on Calamity's (Flask of Brimstone...):
+    /// Weapon Imbue: Plague 20 min, melee, whip and spy attacks inflict Plague for 3 s. Dropped by the
+    /// Plaguebringer Goliath (WikiLoot). Wiki values: use 17, stack 9999, research 20, rarity 7, sells for 40 silver.
+    /// [choix] The jungle crates (Notes) are not done yet.
     /// </summary>
     public class FlaskOfPlague : ModItem
     {

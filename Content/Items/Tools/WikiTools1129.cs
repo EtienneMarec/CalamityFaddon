@@ -17,14 +17,14 @@ using Terraria.ID;
 using Terraria.ModLoader;
 using Terraria.ModLoader.IO;
 
-// Lot BJ (29/11) : outils du wiki. Sources pas encore dans le jeu (TODO avec elles) : Exodygen (Gem of Exodygen), la
-// Plaguebringer Goliath « Mucormycotic » (Psy Rod), Stiriatic Ore (que l'Abysscent Pickaxe sert à miner).
+// Batch BJ (29/11): wiki tools. Sources not in the game yet (TODO with them): Exodygen (Gem of Exodygen), the
+// "Mucormycotic" Plaguebringer Goliath (Psy Rod), Stiriatic Ore (which the Abysscent Pickaxe is for mining).
 
 namespace CalamityFandom.Content.Items.Tools
 {
     /// <summary>
-    /// Wiki: Gem of Exodygen.txt — rend 50 PV et 50 mana à chaque utilisation, sans être consommée ni recharge ; pas
-    /// utilisable par les soins rapides. [choix] use 20 (absent de l'infobox).
+    /// Wiki: Gem of Exodygen.txt — restores 50 HP and 50 mana on each use, without being consumed or a cooldown; not
+    /// usable by quick heal. [choix] use 20 (missing from the infobox).
     /// </summary>
     public class GemofExodygen : ModItem
     {
@@ -54,9 +54,9 @@ namespace CalamityFandom.Content.Items.Tools
     }
 
     /// <summary>
-    /// Wiki: Psy Rod.txt — téléporte au curseur comme la Rod of Discord (Chaos State 5 s) et fait jaillir un grand cercle de
-    /// champignons lumineux qui infligent 2 % de la vie de l'ennemi touché. [choix] 16 champignons ; 2 % de la vie max,
-    /// au plus 1000 contre les boss ; pas d'utilisation sous Chaos State.
+    /// Wiki: Psy Rod.txt — teleports to the cursor like the Rod of Discord (Chaos State 5 s) and makes a large circle of
+    /// glowing mushrooms burst out, which deal 2% of the hit enemy's life. [choix] 16 mushrooms; 2% of max life,
+    /// at most 1000 against bosses; no use under Chaos State.
     /// </summary>
     public class PsyRod : ModItem
     {
@@ -98,7 +98,7 @@ namespace CalamityFandom.Content.Items.Tools
     }
 
     /// <summary>
-    /// Wiki: Abysscent Pickaxe.txt — pioche 325 % (de quoi miner la Stiriatic Ore), +5 de portée. Rareté « C2 » → 0.
+    /// Wiki: Abysscent Pickaxe.txt — pickaxe 325% (enough to mine Stiriatic Ore), +5 reach. Rarity "C2" → 0.
     /// </summary>
     public class AbysscentPickaxe : WikiTool
     {
@@ -113,8 +113,8 @@ namespace CalamityFandom.Content.Items.Tools
     }
 
     /// <summary>
-    /// Wiki: Ripper Shark.txt — pioche rare de pré-Hardmode, pêchée dans la couche la plus basse de l'Abyss ; Crush Depth
-    /// 9 s (50 %). [choix] Puissance 59 (« relativement faible », comme la Reaver Shark) ; 1 prise sur 50 dans la couche 4.
+    /// Wiki: Ripper Shark.txt — rare pre-Hardmode pickaxe, fished in the lowest layer of the Abyss; Crush Depth
+    /// 9 s (50%). [choix] Power 59 ("relatively weak", like the Reaver Shark); 1 catch in 50 in layer 4.
     /// </summary>
     public class RipperShark : WikiTool
     {
@@ -140,8 +140,8 @@ namespace CalamityFandom.Content.Items.Tools
     }
 
     /// <summary>
-    /// Wiki: The Codseeker.txt — canne à pêche (puissance 95) dont le bouchon est un cadavre de Yharim ; pêche dans la lave ;
-    /// la ligne ne casse pas, mais à chaque lancer (1 sur 222) elle redevient une Wood Fishing Pole avec un cri.
+    /// Wiki: The Codseeker.txt — fishing rod (power 95) whose bobber is Yharim's corpse; fishes in lava;
+    /// the line does not break, but on each cast (1 in 222) it turns back into a Wood Fishing Pole with a scream.
     /// </summary>
     public class TheCodseeker : ModItem
     {
@@ -185,10 +185,10 @@ namespace CalamityFandom.Content.Items.Tools
     }
 
     /// <summary>
-    /// Wiki: Romulus.txt — canne à pêche (puissance 20, Plaguebringer Goliath) : posé, il quitte l'inventaire, s'assoit et
-    /// pêche seul, sans appât, dans l'eau la plus proche ; clic gauche : on le reprend ; clic droit : on retire ses poissons ;
-    /// 500 dégâts au total et il meurt. [choix] Eau cherchée à moins de 25 blocs ; une prise toutes les 15 s ; 99 au plus ;
-    /// poissons communs selon la profondeur de l'eau ; on récupère aussi ses poissons en le reprenant.
+    /// Wiki: Romulus.txt — fishing rod (power 20, Plaguebringer Goliath): once placed, it leaves the inventory, sits down and
+    /// fishes alone, without bait, in the nearest water; left-click: take it back; right-click: take out its fish;
+    /// 500 damage in total and it dies. [choix] Water searched within 25 blocks; one catch every 15 s; 99 at most;
+    /// common fish depending on the water depth; its fish are also collected when taking it back.
     /// </summary>
     public class Romulus : ModItem
     {
@@ -214,10 +214,10 @@ namespace CalamityFandom.Content.Items.Tools
     }
 
     /// <summary>
-    /// Wiki: Honey Cooling Cell.txt — se pose sur The Codebreaker ; des abeilles, guêpes et abeilles de la peste amies
-    /// (10, 20 et 35 de dégâts fixes) apparaissent près de lui quand des ennemis sont proches : une toutes les 20 images par
-    /// ennemi présent. [choix] Ennemis à moins de 50 blocs, 30 abeilles au plus ; la cellule est perdue si on casse la
-    /// machine.
+    /// Wiki: Honey Cooling Cell.txt — placed on The Codebreaker; friendly bees, wasps and plague bees
+    /// (10, 20 and 35 fixed damage) appear near it when enemies are close: one every 20 frames per
+    /// enemy present. [choix] Enemies within 50 blocks, 30 bees at most; the cell is lost if the machine is
+    /// broken.
     /// </summary>
     public class HoneyCoolingCell : ModItem
     {
@@ -317,7 +317,7 @@ namespace CalamityFandom.Content.Items.Tools
                 itemDrop = ModContent.ItemType<RipperShark>();
         }
 
-        /// <summary>Romulus : clic gauche pour le reprendre, clic droit pour retirer ses poissons (joueur local, sur lui).</summary>
+        /// <summary>Romulus: left-click to take it back, right-click to take out its fish (local player, on it).</summary>
         public override void PostUpdate()
         {
             if (Player.whoAmI != Main.myPlayer || Main.mapFullscreen)
@@ -343,7 +343,7 @@ namespace CalamityFandom.Content.Items.Tools
 
 namespace CalamityFandom.Content.Projectiles.WikiBJ
 {
-    /// <summary>Champignon de la Psy Rod : 2 % de la vie max de l'ennemi (1000 au plus contre un boss), sans défense.</summary>
+    /// <summary>Psy Rod mushroom: 2% of the enemy's max life (1000 at most against a boss), ignores defense.</summary>
     public class PsyMushroom : ModProjectile
     {
         public override string Texture => "Terraria/Images/Item_" + ItemID.GlowingMushroom;
@@ -385,7 +385,7 @@ namespace CalamityFandom.Content.Projectiles.WikiBJ
         }
     }
 
-    /// <summary>Romulus posé : tombe, s'assoit, pêche dans l'eau proche ; meurt après 500 dégâts d'ennemis.</summary>
+    /// <summary>Placed Romulus: falls, sits down, fishes in nearby water; dies after 500 damage from enemies.</summary>
     public class RomulusFisher : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Items/Tools/Romulus";

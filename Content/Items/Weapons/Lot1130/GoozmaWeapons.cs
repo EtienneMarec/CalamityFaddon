@@ -150,8 +150,8 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
     }
 
     /// <summary>
-    /// Wiki: Red Umbrella.txt — spear: an enemy hit makes 5 to 7 blood drops fall (20% of the damage, On Fire! 3 s)
-    /// ; On Fire! 4 s. After Supreme Calamitas: right click, at maximum reach, the umbrella opens and drops 20 to 30
+    /// Wiki: Red Umbrella.txt — spear: an enemy hit makes 5 to 7 blood drops fall (20% of the damage, On Fire! 3 s);
+    /// On Fire! 4 s. After Supreme Calamitas: right click, at maximum reach, the umbrella opens and drops 20 to 30
     /// drops.
     /// </summary>
     public class RedUmbrella : GoozmaWeapon

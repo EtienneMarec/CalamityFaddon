@@ -8,10 +8,10 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Potions
 {
     /// <summary>
-    /// Wiki: Ashes of the Sunken Sea.txt — Sunken Power 2 min (+20 % de vitesse, +10 % de dégâts, -50 % de critique,
-    /// -20 défense), puis Sunken Withdrawal (+10 défense, -30 % de vitesse, -20 % de dégâts, -30 % de critique, minage
-    /// deux fois plus lent). En reprendre retire le manque, qui revient entier à la fin du nouvel effet. Lâchées par les
-    /// ennemis du Sunken Sea en Hardmode. Choix : `docs/decisions.md`, lot du 30/11.
+    /// Wiki: Ashes of the Sunken Sea.txt — Sunken Power 2 min (+20% speed, +10% damage, -50% crit,
+    /// -20 defense), then Sunken Withdrawal (+10 defense, -30% speed, -20% damage, -30% crit, mining
+    /// twice as slow). Taking more removes the withdrawal, which comes back in full at the end of the new effect. Dropped by
+    /// Sunken Sea enemies in Hardmode. Choices: `docs/decisions.md`, batch of 30/11.
     /// </summary>
     public class AshesoftheSunkenSea : ModItem
     {
@@ -41,8 +41,8 @@ namespace CalamityFandom.Content.Items.Potions
     }
 
     /// <summary>
-    /// [choix] Les ennemis du Sunken Sea (Calamity, hors bestioles) lâchent les cendres 1 fois sur 50 en Hardmode (la page ne
-    /// donne ni chance ni liste).
+    /// [choix] Sunken Sea enemies (Calamity, not critters) drop the ashes 1 time in 50 in Hardmode (the page gives
+    /// neither a chance nor a list).
     /// </summary>
     public class AshesoftheSunkenSeaDrop : GlobalNPC
     {
@@ -64,8 +64,8 @@ namespace CalamityFandom.Content.Buffs
     using global::CalamityFandom.Content.Items.Potions;
 
     /// <summary>
-    /// Wiki: Ashes of the Sunken Sea.txt (buff Sunken Power). [technique] Le flou d'écran de la page n'est pas fait
-    /// (pas de shader de flou dans tModLoader sans en écrire un).
+    /// Wiki: Ashes of the Sunken Sea.txt (Sunken Power buff). [technique] The page's screen blur is not done
+    /// (no blur shader in tModLoader without writing one).
     /// </summary>
     public class SunkenPower : ModBuff
     {
@@ -77,14 +77,14 @@ namespace CalamityFandom.Content.Buffs
             player.GetDamage<GenericDamageClass>() += 0.1f;
             player.GetCritChance<GenericDamageClass>() -= 50f;
             player.statDefense -= 20;
-            // À la fin de l'effet : le manque
+            // When the effect ends: the withdrawal
             if (player.buffTime[buffIndex] <= 1)
                 player.AddBuff(ModContent.BuffType<SunkenWithdrawal>(), SunkenWithdrawal.Duration);
         }
     }
 
     /// <summary>
-    /// Wiki: Ashes of the Sunken Sea.txt (debuff Sunken Withdrawal). [choix] 1 heure (infobox ; le texte dit 2 heures).
+    /// Wiki: Ashes of the Sunken Sea.txt (Sunken Withdrawal debuff). [choix] 1 hour (infobox; the text says 2 hours).
     /// </summary>
     public class SunkenWithdrawal : ModBuff
     {
@@ -107,8 +107,8 @@ namespace CalamityFandom.Content.Buffs
     }
 
     /// <summary>
-    /// Wiki: Stamina Meter.txt (Panic Attack, 9 s) : glisse plus (frottement horizontal très réduit), plus de dash ; écran
-    /// violet fissuré (Common/Stamina/StaminaUI.cs). Les dashs sont coupés dans StaminaPlayer.PostUpdateEquips.
+    /// Wiki: Stamina Meter.txt (Panic Attack, 9 s): slides more (horizontal friction greatly reduced), no more dash; cracked
+    /// purple screen (Common/Stamina/StaminaUI.cs). Dashes are cut in StaminaPlayer.PostUpdateEquips.
     /// </summary>
     public class PanicAttack : ModBuff
     {

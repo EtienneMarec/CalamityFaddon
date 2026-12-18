@@ -16,11 +16,11 @@ namespace CalamityFandom.Content.Items.Taming
 {
     /// Wiki: Motherbrain.txt
     /// <summary>
-    /// Motherbrain : récompense du Taming de la Queen Bee (page Taming, sans page à elle). [validé 10/12, idée de
-    /// l'utilisateur] Calamity++ seulement (Full Fandom : souvenir sans effet) : drone « FPV » en forme de grosse abeille,
-    /// pour explorer et s'amuser (comme le golf). Utiliser l'objet lâche l'abeille : les touches de déplacement la pilotent,
-    /// la caméra la suit, le joueur reste immobile ; clic droit pour la rappeler. Pas d'attaque, pas de limite de portée ni
-    /// de batterie (pour l'instant). Sprite de l'objet de l'utilisateur (13/12, télécommande) ; l'abeille reprend la Giant Bee.
+    /// Motherbrain: reward of the Queen Bee Taming (Taming page, no page of its own). [validé 10/12, the
+    /// user's idea] Calamity++ only (Full Fandom: keepsake with no effect): "FPV" drone shaped like a big bee,
+    /// for exploring and fun (like golf). Using the item releases the bee: the movement keys fly it,
+    /// the camera follows it, the player stays still; right-click to recall it. No attack, no range or
+    /// battery limit (for now). The user's item sprite (13/12, remote control); the bee reuses the Giant Bee.
     /// </summary>
     public class Motherbrain : ModItem
     {
@@ -49,7 +49,7 @@ namespace CalamityFandom.Content.Items.Taming
             return true;
         }
 
-        // Full Fandom : souvenir (règle des récompenses du Taming sans page, 31/10)
+        // Full Fandom: keepsake (rule for Taming rewards without a page, 31/10)
         public override void ModifyTooltips(List<TooltipLine> tooltips)
         {
             if (!FandomMode.IsFull)
@@ -73,7 +73,7 @@ namespace CalamityFandom.Content.Items.Taming
 
     public class MotherbrainPlayer : ModPlayer
     {
-        /// <summary>Commandes du joueur, détournées vers l'abeille pendant le pilotage (client du joueur).</summary>
+        /// <summary>Player controls, redirected to the bee while piloting (player's client).</summary>
         public bool Left, Right, Up, Down, Recall;
 
         public Projectile DroneProjectile
@@ -88,7 +88,7 @@ namespace CalamityFandom.Content.Items.Taming
             }
         }
 
-        // Pendant le pilotage, le personnage ne bouge plus et n'utilise rien : ses touches vont à l'abeille
+        // While piloting, the character no longer moves or uses anything: its keys go to the bee
         public override void SetControls()
         {
             if (DroneProjectile == null)
@@ -105,7 +105,7 @@ namespace CalamityFandom.Content.Items.Taming
             Player.controlUseItem = Player.controlUseTile = Player.controlHook = Player.controlMount = Player.controlThrow = false;
         }
 
-        // La caméra suit l'abeille
+        // The camera follows the bee
         public override void ModifyScreenPosition()
         {
             Projectile drone = DroneProjectile;
@@ -114,27 +114,27 @@ namespace CalamityFandom.Content.Items.Taming
         }
     }
 
-    /// <summary>L'abeille pilotée : vole librement (inertie), se cogne aux blocs, éclaire un peu, ne touche personne.</summary>
+    /// <summary>The piloted bee: flies freely (inertia), bumps into blocks, gives a little light, hits nobody.</summary>
     public class MotherbrainDrone : ModProjectile
     {
-        /// <summary>[choix 10/12] Accélération par tick, vitesse max, freinage sans touche.</summary>
+        /// <summary>[choix 10/12] Acceleration per tick, max speed, braking with no key held.</summary>
         public const float Accel = 0.45f, MaxSpeed = 11f, Drag = 0.94f;
-        /// <summary>[validé 10/12] Taille : un peu moins de 2 blocs (32 px) de haut et de long. Dessin de 30 px, collision de
-        /// 28 px (passe dans un tunnel de 2 blocs).</summary>
+        /// <summary>[validé 10/12] Size: a bit under 2 blocks (32 px) high and long. 30 px drawing, 28 px
+        /// hitbox (fits through a 2-block tunnel).</summary>
         public const int DrawSize = 30, HitboxSize = 28;
-        /// <summary>[choix 11/12] Mode FPV : vitesse de rotation (rad/tick, sans limite ni retour à plat), gravité, poussée
-        /// (haut / sans touche = vol stationnaire à plat / bas), freinage de l'air, vitesse max.</summary>
+        /// <summary>[choix 11/12] FPV mode: rotation speed (rad/tick, no limit and no self-levelling), gravity, thrust
+        /// (up / no key = level hover / down), air drag, max speed.</summary>
         public const float RollRate = 0.09f, Gravity = 0.25f,
             ThrustUp = 0.55f, ThrustDown = 0.08f, AirDrag = 0.985f, FpvMaxSpeed = 16f;
 
-        /// <summary>Inclinaison du mode FPV (envoyée avec le projectile pour que les autres la voient).</summary>
+        /// <summary>FPV mode tilt (sent with the projectile so others see it).</summary>
         private ref float Tilt => ref Projectile.ai[0];
-        /// <summary>Mode de pilotage (envoyé avec le projectile) : 0 simple, 1 FPV.</summary>
+        /// <summary>Piloting mode (sent with the projectile): 0 simple, 1 FPV.</summary>
         private bool Fpv => Projectile.ai[1] != 0f;
-        /// <summary>[choix 10/12] Minage lent : un coup de pioche toutes les 30 ticks sur le bloc qu'elle pousse, avec la
-        /// meilleure pioche du joueur (35 au moins, comme la Copper Pickaxe) : la terre cède en ~1,5 s.</summary>
+        /// <summary>[choix 10/12] Slow mining: one pickaxe hit every 30 ticks on the block it pushes against, with the
+        /// player's best pickaxe (at least 35, like the Copper Pickaxe): dirt gives way in ~1.5 s.</summary>
         public const int MineEvery = 30, MinPickPower = 35;
-        /// <summary>[choix 10/12] Une porte ouverte par l'abeille se referme quand elle s'en éloigne de 4 blocs.</summary>
+        /// <summary>[choix 10/12] A door opened by the bee closes again when it moves 4 blocks away.</summary>
         public const float DoorCloseDistance = 4 * 16f;
 
         private int mineTimer;
@@ -184,11 +184,11 @@ namespace CalamityFandom.Content.Items.Taming
                 if (Main.GameUpdateCount % 6 == 0)
                     Projectile.netUpdate = true;
             }
-            // Le serveur envoie au pilote le terrain autour de l'abeille (sinon il ne le reçoit qu'autour du personnage)
+            // The server sends the pilot the terrain around the bee (otherwise it only gets it around the character)
             if (Main.netMode == NetmodeID.Server)
                 Terraria.RemoteClient.CheckSection(Projectile.owner, Projectile.Center);
 
-            // Lumière de miel, battements d'ailes (le flottement n'est que dessiné : il ne déplace pas la collision)
+            // Honey light, wing beats (the bobbing is only drawn: it does not move the hitbox)
             Lighting.AddLight(Projectile.Center, 0.9f, 0.7f, 0.25f);
             float facing = Fpv ? (float)Math.Sin(Tilt) : Projectile.velocity.X;
             if (Math.Abs(facing) > (Fpv ? 0.05f : 0.2f))
@@ -201,7 +201,7 @@ namespace CalamityFandom.Content.Items.Taming
             Projectile.rotation = Fpv ? Tilt : Projectile.velocity.X * 0.04f;
         }
 
-        /// <summary>Pilotage simple : les touches poussent l'abeille dans leur direction. Renvoie le sens poussé.</summary>
+        /// <summary>Simple piloting: the keys push the bee in their direction. Returns the pushed direction.</summary>
         private Vector2 FlySimple(MotherbrainPlayer input)
         {
             var dir = new Vector2((input.Right ? 1 : 0) - (input.Left ? 1 : 0), (input.Down ? 1 : 0) - (input.Up ? 1 : 0));
@@ -216,10 +216,10 @@ namespace CalamityFandom.Content.Items.Taming
             return dir;
         }
 
-        /// <summary>Pilotage FPV [validé 13/12, demande de l'utilisateur : l'ancien mode Acro, sous le nom FPV ; le mode
-        /// « angle » qui remettait l'abeille à plat est retiré] : gauche/droite la font tourner sans limite ni retour à plat
-        /// (saltos possibles), haut/bas règlent la poussée, qui part du dessus de l'abeille ; la gravité agit. Sans touche, la
-        /// poussée tient l'abeille en l'air à plat, et inclinée elle avance en perdant de l'altitude.</summary>
+        /// <summary>FPV piloting [validé 13/12, the user's request: the old Acro mode, renamed FPV; the
+        /// "angle" mode that levelled the bee is removed]: left/right spin it with no limit and no self-levelling
+        /// (flips possible), up/down set the thrust, which comes from the top of the bee; gravity applies. With no key, the
+        /// thrust keeps the bee level in the air, and when tilted it moves forward while losing altitude.</summary>
         private Vector2 FlyFpv(MotherbrainPlayer input)
         {
             int roll = (input.Right ? 1 : 0) - (input.Left ? 1 : 0);
@@ -230,17 +230,17 @@ namespace CalamityFandom.Content.Items.Taming
             Projectile.velocity *= AirDrag;
             if (Projectile.velocity.Length() > FpvMaxSpeed)
                 Projectile.velocity = Vector2.Normalize(Projectile.velocity) * FpvMaxSpeed;
-            // Sens poussé (minage, portes) : celui de la poussée quand on accélère, sinon vers le bas en descente
+            // Pushed direction (mining, doors): the thrust's when accelerating, otherwise downwards when descending
             float sin = (float)Math.Sin(Tilt), cos = (float)Math.Cos(Tilt);
             int dy = input.Up ? (cos > 0.2f ? -1 : cos < -0.2f ? 1 : 0) : input.Down ? 1 : 0;
             return new Vector2(Math.Abs(sin) > 0.2f ? Math.Sign(sin) : 0, dy);
         }
 
-        // Se cogne aux blocs sans disparaître
+        // Bumps into blocks without vanishing
         public override bool OnTileCollide(Vector2 oldVelocity) => false;
 
-        /// <summary>Bloc devant l'abeille dans le sens où on la pousse : porte fermée → ouverte ; bloc solide → miné
-        /// lentement. [validé 10/12, demande de l'utilisateur]</summary>
+        /// <summary>Block in front of the bee in the pushed direction: closed door → opened; solid block → mined
+        /// slowly. [validé 10/12, the user's request]</summary>
         private void PushBlocks(Player owner, Vector2 dir)
         {
             Point? target = null;
@@ -276,7 +276,7 @@ namespace CalamityFandom.Content.Items.Taming
             owner.PickTile(target.Value.X, target.Value.Y, power);
         }
 
-        /// <summary>Cases juste devant le bord de la collision, dans chaque axe où l'on pousse.</summary>
+        /// <summary>Tiles just past the edge of the hitbox, on each axis being pushed.</summary>
         private System.Collections.Generic.IEnumerable<Point> FrontTiles(Vector2 dir)
         {
             Vector2 c = Projectile.Center;
@@ -303,8 +303,8 @@ namespace CalamityFandom.Content.Items.Taming
             }
         }
 
-        // Dessin centré sur la collision, à la taille voulue (le dessin par défaut à ×1,6 débordait dans les sols et
-        // plafonds plats : retour du 10/12)
+        // Drawing centred on the hitbox, at the wanted size (the default drawing at ×1.6 overflowed into flat floors and
+        // ceilings: feedback of 10/12)
         public override bool PreDraw(ref Color lightColor)
         {
             Texture2D tex = TextureAssets.Projectile[Type].Value;

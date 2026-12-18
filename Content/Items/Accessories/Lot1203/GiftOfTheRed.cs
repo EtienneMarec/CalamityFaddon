@@ -13,13 +13,13 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Accessories.Lot1203
 {
     /// <summary>
-    /// Wiki: Gift of the Red.txt — covering d'invocateur de Hardmode (Revengeance) : +12 % de dégâts d'invocation ; les
-    /// sbires infligent Confused (25 %, 3 s) et Slow (2 s), ont 50 % de chances d'un critique (double) ; après un critique
-    /// ou 4 attaques, le sbire explose en 2 ou 3 Gluttonous Worms (un de sang, un d'ichor, le 3e au hasard ; 16 au plus,
-    /// sinon le sbire revient aussitôt) qui mordent l'ennemi le plus proche ; quand ils ont fini, le sbire revient. Cliquer
-    /// un ennemi lui fait 3 dégâts (bonus d'invocation) et le désigne aux sbires.
-    /// [choix] « 2-3 » : le 3e ver une fois sur deux. Les sbires sans place (minionSlots 0) ne comptent pas. Effets
-    /// seulement en Revengeance (comme le Butcher's Glove).
+    /// Wiki: Gift of the Red.txt — Hardmode summoner covering (Revengeance): +12% summon damage; the
+    /// minions inflict Confused (25%, 3 s) and Slow (2 s), have a 50% chance of a crit (double); after a crit
+    /// or 4 attacks, the minion explodes into 2 or 3 Gluttonous Worms (one of blood, one of ichor, the 3rd at random; 16 at most,
+    /// otherwise the minion comes back at once) that bite the nearest enemy; when they are done, the minion comes back. Clicking
+    /// an enemy deals 3 damage (summon bonus) and marks it for the minions.
+    /// [choix] "2-3": the 3rd worm one time out of two. Minions without a slot (minionSlots 0) do not count. Effects
+    /// only in Revengeance (like the Butcher's Glove).
     /// </summary>
     public class GiftOfTheRed : WikiCovering
     {
@@ -49,7 +49,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1203
                 clickCooldown--;
             if (!Active || Player.whoAmI != Main.myPlayer || clickCooldown > 0 || !Main.mouseLeft || !Main.mouseLeftRelease || Player.mouseInterface)
                 return;
-            // Clic sur un ennemi : 3 dégâts (bonus d'invocation) et cible des sbires
+            // Click on an enemy: 3 damage (summon bonus) and minion target
             foreach (NPC npc in Main.ActiveNPCs)
             {
                 if (!npc.CanBeChasedBy() || !npc.Hitbox.Contains(Main.MouseWorld.ToPoint()))
@@ -64,13 +64,13 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1203
         }
     }
 
-    /// <summary>Sbires sous Gift of the Red : debuffs, critiques, explosion en vers puis retour.</summary>
+    /// <summary>Minions under Gift of the Red: debuffs, crits, explosion into worms then return.</summary>
     public class GiftOfTheRedMinion : GlobalProjectile
     {
         public override bool InstancePerEntity => true;
 
         private int attacks;
-        /// <summary>Le sbire a explosé : invisible et inoffensif tant que ses vers vivent (12 s au plus).</summary>
+        /// <summary>The minion exploded: invisible and harmless while its worms live (12 s at most).</summary>
         public int Dead;
 
         private static bool Owned(Projectile p) => p.minion && p.minionSlots > 0f && p.owner >= 0 && p.owner < Main.maxPlayers && Main.player[p.owner].active
@@ -118,7 +118,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1203
             int wormType = ModContent.ProjectileType<GluttonousWorm>();
             int worms = Main.projectile.Count(w => w.active && w.type == wormType && w.owner == projectile.owner);
             if (worms >= GiftOfTheRedPlayer.MaxWorms)
-                return; // trop de vers : le sbire « revient » aussitôt (il ne disparaît pas)
+                return; // too many worms: the minion "comes back" at once (it does not vanish)
             Dead = 12 * 60;
             int count = Math.Min(GiftOfTheRedPlayer.MaxWorms - worms, Main.rand.NextBool() ? 3 : 2);
             for (int i = 0; i < count; i++)
@@ -135,10 +135,10 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1203
     }
 
     /// <summary>
-    /// Gluttonous Worm : ver rapide qui reste au sol sauf pour atteindre un ennemi ou le joueur, s'accroche à l'ennemi le
-    /// plus proche et le mord toutes les 0,5 s (dégâts du sbire, jusqu'à 5 ennemis touchés à la fois). Une morsure sur deux :
-    /// Hemophilia (sang, +2 s, 15 s au plus, 3 ennemis par joueur) ou Ichor (+2 s, 6 s au plus). Explose sans dégâts après 3 s
-    /// de morsures ou 7 s sans cible. ai[0] = 1 : ichor ; ai[1] = identité du sbire d'origine.
+    /// Gluttonous Worm: fast worm that stays on the ground except to reach an enemy or the player, latches onto the
+    /// nearest enemy and bites it every 0.5 s (minion damage, up to 5 enemies hit at once). One bite out of two:
+    /// Hemophilia (blood, +2 s, 15 s at most, 3 enemies per player) or Ichor (+2 s, 6 s at most). Explodes harmlessly after 3 s
+    /// of biting or 7 s without a target. ai[0] = 1: ichor; ai[1] = identity of the original minion.
     /// </summary>
     public class GluttonousWorm : ModProjectile
     {
@@ -212,7 +212,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1203
             Vector2 goal = near?.Center ?? owner.Center;
             float dx = goal.X - Projectile.Center.X;
             Projectile.velocity.X = MathHelper.Lerp(Projectile.velocity.X, Math.Sign(dx) * Math.Min(12f, Math.Abs(dx) * 0.1f + 3f), 0.15f);
-            // Quitte le sol seulement si la cible est au-dessus et proche, ou très loin
+            // Leaves the ground only if the target is above and close, or very far
             bool needsAir = goal.Y < Projectile.Center.Y - 48f && Math.Abs(dx) < 160f || Projectile.Distance(goal) > 900f;
             if (needsAir)
             {

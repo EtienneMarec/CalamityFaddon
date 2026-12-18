@@ -6,9 +6,9 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Debug
 {
     /// <summary>
-    /// Objet de debug (hors wiki, aucune source en jeu : /wikigive Debug Stamina Disabler). Équipé, il coupe la Stamina :
-    /// jauge cachée et toujours pleine, aucune perte, Panic Attack retirée et Dark Statis annulé. Même effet dans tous les modes.
-    /// [technique] Sprite du Stopwatch de Terraria (pas de sprite à lui).
+    /// Debug item (off-wiki, no source in game: /wikigive Debug Stamina Disabler). Equipped, it turns Stamina off:
+    /// gauge hidden and always full, no loss, Panic Attack removed and Dark Statis cancelled. Same effect in all modes.
+    /// [technique] Terraria's Stopwatch sprite (no sprite of its own).
     /// </summary>
     public class DebugStaminaDisabler : ModItem
     {

@@ -16,16 +16,16 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Accessories.Lot1203
 {
     /// <summary>
-    /// Wiki: Supreme Barrier.txt — covering Shadowspec : 30 défense (infobox), dash « cosmic inferno » de l'Asgardian Aegis
-    /// (God Slayer Inferno 5 s), immunité au recul, aux blocs de feu et aux 32 debuffs de l'infobox, étoiles qui tombent et
-    /// invincibilité prolongée quand on est touché, 15 % des dégâts des alliés absorbés au-dessus de 25 % de vie, carapace
-    /// sous 50 % de vie, longue invincibilité après un coup de plus de 200. Rareté 14, 40 or. « A mudilaginous curse
-    /// prevents you from using this item.... »
-    /// [validé 03/12] Full Fandom : la malédiction de la page, on ne peut jamais l'équiper (et la page ne donne pas de
-    /// recette). Calamity++ : équipable seulement quand l'horloge du jeu affiche 13:12, puis il reste équipé ; recette.
-    /// [choix] Recette (Calamity++) : Asgardian Aegis + Rampart of Deities + 5 Shadowspec Bar au Draedon's Forge (comme les
-    /// autres accessoires Shadowspec ; les effets sont ceux de ces deux objets). Dash, étoiles, carapace et bouclier de
-    /// paladin : effets de Calamity (Asgardian Aegis, Rampart of Deities) ; coup de plus de 200 : 2 s d'invincibilité.
+    /// Wiki: Supreme Barrier.txt — Shadowspec covering: 30 defense (infobox), Asgardian Aegis "cosmic inferno" dash
+    /// (God Slayer Inferno 5 s), immunity to knockback, fire blocks and the infobox's 32 debuffs, falling stars and
+    /// extended invincibility when hit, 15% of allies' damage absorbed above 25% life, shell
+    /// below 50% life, long invincibility after a hit of more than 200. Rarity 14, 40 gold. "A mudilaginous curse
+    /// prevents you from using this item...."
+    /// [validé 03/12] Full Fandom: the page's curse, it can never be equipped (and the page gives no
+    /// recipe). Calamity++: can only be equipped when the game clock shows 13:12, then it stays equipped; recipe.
+    /// [choix] Recipe (Calamity++): Asgardian Aegis + Rampart of Deities + 5 Shadowspec Bar at the Draedon's Forge (like the
+    /// other Shadowspec accessories; the effects are those of these two items). Dash, stars, shell and paladin
+    /// shield: Calamity effects (Asgardian Aegis, Rampart of Deities); hit of more than 200: 2 s of invincibility.
     /// </summary>
     public class SupremeBarrier : ModItem
     {
@@ -42,7 +42,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1203
             "SulphuricPoisoning", "ArmorCrunch", "BrainRot", "BurningBlood", "BrimstoneFlames", "Nightwither", "HolyFlames", "GodSlayerInferno",
         };
 
-        /// <summary>L'horloge du jeu affiche-t-elle 13:12 ? (une minute du jeu = une seconde réelle)</summary>
+        /// <summary>Does the game clock show 13:12? (one game minute = one real second)</summary>
         public static bool ClockAt1312()
         {
             double hours = (Main.dayTime ? 4.5 : 19.5) + Main.time / 3600.0;
@@ -73,7 +73,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1203
 
         public override void UpdateAccessory(Player player, bool hideVisual)
         {
-            // Full Fandom : maudit, sans effet même s'il était déjà équipé
+            // Full Fandom: cursed, no effect even if it was already equipped
             if (FandomMode.IsFull)
                 return;
             var cal = player.Calamity();
@@ -104,7 +104,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1203
         }
     }
 
-    /// <summary>Supreme Barrier : longue invincibilité après un coup de plus de 200.</summary>
+    /// <summary>Supreme Barrier: long invincibility after a hit of more than 200.</summary>
     public class SupremeBarrierPlayer : ModPlayer
     {
         public bool Equipped;

@@ -19,13 +19,13 @@ using Terraria.ID;
 using Terraria.Localization;
 using Terraria.ModLoader;
 
-// Lot du 30/11 (3) : coverings du wiki (pages d'addons traitées comme les autres, règle du 29/10). Valeurs des infobox ;
-// les deux modes. Sources absentes (TODO) : pêche de la Catarachedrae et de l'Eternal Pillow ; recettes du wiki
-// (WikiRecipes). Sanguine Shimmer (Sanguined Catarachedrae) : Common/Shimmer/SanguineShimmer.cs (03/12).
+// Batch of 30/11 (3): wiki coverings (addon pages treated like the others, rule of 29/10). Infobox values;
+// both modes. Missing sources (TODO): fishing of the Catarachedrae and the Eternal Pillow; wiki recipes
+// (WikiRecipes). Sanguine Shimmer (Sanguined Catarachedrae): Common/Shimmer/SanguineShimmer.cs (03/12).
 
 namespace CalamityFandom.Content.Items.Accessories.Lot1130
 {
-    /// <summary>Covering de ce lot : rareté, prix, taille.</summary>
+    /// <summary>Covering of this batch: rarity, price, size.</summary>
     public abstract class Covering1130 : ModItem
     {
         protected abstract int Rarity { get; }
@@ -45,9 +45,9 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1130
     }
 
     /// <summary>
-    /// Wiki: Slimy Wisdom Tooth.txt — +25 % de dégâts de spy, +50 de pénétration d'armure ; une frappe furtive lance 4 dents
-    /// de sagesse (150 % des dégâts de l'arme) qui infligent Infectious Breaks 6 s (dégâts sur la durée x2, +15 % de dégâts
-    /// subis) et Exo Annihilate 2 s, et rendent 25 % de leurs dégâts (120 PV au plus).
+    /// Wiki: Slimy Wisdom Tooth.txt — +25% spy damage, +50 armor penetration; a stealth strike throws 4 wisdom
+    /// teeth (150% of the weapon's damage) that inflict Infectious Breaks 6 s (damage over time x2, +15% damage
+    /// taken) and Exo Annihilate 2 s, and give back 25% of their damage (120 HP at most).
     /// </summary>
     public class SlimyWisdomTooth : Covering1130
     {
@@ -62,7 +62,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1130
         }
     }
 
-    /// <summary>Wiki: Yharim_s Curse.txt — 90 % de dégâts subis en plus, 20 % de dégâts infligés en plus.</summary>
+    /// <summary>Wiki: Yharim_s Curse.txt — 90% more damage taken, 20% more damage dealt.</summary>
     public class YharimsCurse : Covering1130
     {
         protected override int Rarity => ModContent.RarityType<BurnishedAuric>();
@@ -76,11 +76,11 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1130
     }
 
     /// <summary>
-    /// Wiki: Calamitous Soul Artifact.txt — les quatre soul artifacts réunis : +20 % de vitesse de mêlée, +35 % de vitesse
-    /// des tirs à distance, +45 % de dégâts de spy, +8 sbires, -75 % de mana ; un emplacement de sbire de plus par sbire qui
-    /// en prend 2 ou plus ; dégâts en hausse près des ennemis (à partir de 40 blocs, jusqu'à 700 %) ; un ennemi tué laisse un
-    /// Brimstone Heart (explose en 10 s : 6666 dégâts ; arrête 3 projectiles ; le toucher rend 10 PV).
-    /// [technique] « Removes all negative effects from other coverings » n'est pas fait (pas de liste des effets négatifs).
+    /// Wiki: Calamitous Soul Artifact.txt — the four soul artifacts together: +20% melee speed, +35% ranged
+    /// projectile speed, +45% spy damage, +8 minions, -75% mana; one more minion slot per minion that
+    /// takes 2 or more; damage rises near enemies (from 40 blocks, up to 700%); a killed enemy leaves a
+    /// Brimstone Heart (explodes in 10 s: 6666 damage; stops 3 projectiles; touching it gives 10 HP).
+    /// [technique] "Removes all negative effects from other coverings" is not done (no list of negative effects).
     /// </summary>
     public class CalamitousSoulArtifact : Covering1130
     {
@@ -93,7 +93,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1130
             player.GetDamage<RogueDamageClass>() += 0.45f;
             player.maxMinions += 8;
             player.manaCost -= 0.75f;
-            // Un emplacement par sbire qui en prend au moins deux
+            // One slot per minion that takes at least two
             foreach (var projectile in Main.ActiveProjectiles)
                 if (projectile.owner == player.whoAmI && projectile.minion && projectile.minionSlots >= 2f)
                     player.maxMinions++;
@@ -102,11 +102,11 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1130
     }
 
     /// <summary>
-    /// Wiki: Catarachedrae.txt — +5 % de réduction des dégâts ; aura de 3 blocs autour du curseur : -5 défense aux ennemis
-    /// dedans ; cliquer sur un ennemi lui fait 1 dégât (sans classe, traverse 3 ennemis, recul) et 1 s d'Hemophilia de plus
-    /// (10 s au plus, 3 ennemis par joueur, 3 clics par seconde et par ennemi) ; le joueur gagne autant de défense que les
-    /// ennemis en perdent. Lâchée (1 %) par les ennemis de la Blood Moon après le Hive Mind ou les Perforators, en
-    /// Revengeance. Jetée dans le Shimmer : Drained Catarachedrae, et le Shimmer devient sanguin (SanguineShimmer).
+    /// Wiki: Catarachedrae.txt — +5% damage reduction; 3-block aura around the cursor: -5 defense to enemies
+    /// inside; clicking an enemy deals 1 damage (classless, goes through 3 enemies, knockback) and 1 more s of Hemophilia
+    /// (10 s at most, 3 enemies per player, 3 clicks per second and per enemy); the player gains as much defense as the
+    /// enemies lose. Dropped (1%) by Blood Moon enemies after the Hive Mind or the Perforators, in
+    /// Revengeance. Thrown into the Shimmer: Drained Catarachedrae, and the Shimmer becomes sanguine (SanguineShimmer).
     /// </summary>
     public class Catarachedrae : Covering1130
     {
@@ -127,8 +127,8 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1130
     }
 
     /// <summary>
-    /// Wiki: Drained Catarachedrae.txt — aura de 4 blocs autour du curseur ; chaque clic (30 par seconde au plus) fait 12
-    /// dégâts sans type (avec le bonus de la meilleure classe) à chaque ennemi dedans et Slow 2 s. Le Shimmer ne la change pas.
+    /// Wiki: Drained Catarachedrae.txt — 4-block aura around the cursor; each click (30 per second at most) deals 12
+    /// typeless damage (with the best class bonus) to each enemy inside and Slow 2 s. The Shimmer does not change it.
     /// </summary>
     public class DrainedCatarachedrae : Covering1130
     {
@@ -139,9 +139,9 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1130
     }
 
     /// <summary>
-    /// Wiki: Sanguined Catarachedrae.txt — un ennemi touché saigne 4 s (6 dégâts par seconde, 5 fois au plus) ; au 6e coup,
-    /// explosion de sang de 2 blocs (50 dégâts, 80 en vraie mêlée, 20 par un sbire, bonus de la meilleure classe), Slow et
-    /// Obstructed 5 s. Le saignement n'est pas un debuff (il touche même les ennemis immunisés). Source : la Sanguine
+    /// Wiki: Sanguined Catarachedrae.txt — an enemy hit bleeds for 4 s (6 damage per second, 5 times at most); on the 6th hit,
+    /// 2-block blood explosion (50 damage, 80 in true melee, 20 from a minion, best class bonus), Slow and
+    /// Obstructed 5 s. The bleeding is not a debuff (it even affects immune enemies). Source: the Sanguine
     /// Shimmer (Common/Shimmer/SanguineShimmer.cs).
     /// </summary>
     public class SanguinedCatarachedrae : Covering1130
@@ -153,9 +153,9 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1130
     }
 
     /// <summary>
-    /// Wiki: Eternal Pillow.txt — Xun'Bakyr, élémentale nécron : son aura Phaerakh baisse la défense des ennemis proches ;
-    /// immunité au recul ; elle tire des orbes qui soignent le joueur. Pêchée dans la Sulphurous Sea après Providence (TODO).
-    /// [choix] Aura de 20 blocs (-5 défense, comme la Catarachedrae), un orbe de 5 PV toutes les 3 s.
+    /// Wiki: Eternal Pillow.txt — Xun'Bakyr, necron elemental: her Phaerakh aura lowers nearby enemies' defense;
+    /// knockback immunity; she fires orbs that heal the player. Fished in the Sulphurous Sea after Providence (TODO).
+    /// [choix] 20-block aura (-5 defense, like the Catarachedrae), one 5 HP orb every 3 s.
     /// </summary>
     public class EternalPillow : Covering1130
     {
@@ -170,10 +170,10 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1130
     }
 
     /// <summary>
-    /// Wiki: Nameless Rat.txt — Ash, élémentale de phase : donne un dash de phase (1 s sans aucun dégât subi) et taillade les
-    /// ennemis en les étourdissant 0,5 s. Lâché parfois en frappant un ennemi à IA de « fighter » après Golem.
-    /// [choix] Dash du Tabi (double appui), invincible 1 s après son départ ; Ash fonce sur un ennemi toutes les 2 s
-    /// (100 dégâts d'invocation) ; chute : 1 sur 1000 par coup.
+    /// Wiki: Nameless Rat.txt — Ash, phase elemental: gives a phase dash (1 s without any damage taken) and slashes
+    /// enemies, stunning them 0.5 s. Sometimes dropped when hitting an enemy with a "fighter" AI after Golem.
+    /// [choix] Tabi dash (double tap), invincible for 1 s after it starts; Ash rushes at an enemy every 2 s
+    /// (100 summon damage); drop: 1 in 1000 per hit.
     /// </summary>
     public class NamelessRat : Covering1130
     {
@@ -190,11 +190,11 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1130
     }
 
     /// <summary>
-    /// Wiki: Silver Heart.txt — Eleanor, élémentale d'agonie : toutes les 15 s elle absorbe les debuffs d'un ennemi ; pour
-    /// chacun, un bonus au hasard pendant 20 s (régénération +6, réduction des dégâts +3 %, +15 dégâts, +4 % de dégâts, +2 %
-    /// de critique, +10 % de dégâts critiques), différent de ceux déjà actifs. 0,1 % de chances en ramassant une âme ou
-    /// une essence (pas celles qu'un joueur a lâchées). [choix] « Defense Reduction by 3% » lu comme +3 % de réduction des
-    /// dégâts.
+    /// Wiki: Silver Heart.txt — Eleanor, agony elemental: every 15 s she absorbs an enemy's debuffs; for
+    /// each, a random bonus for 20 s (regeneration +6, damage reduction +3%, +15 damage, +4% damage, +2%
+    /// crit, +10% crit damage), different from those already active. 0.1% chance when picking up a soul or
+    /// an essence (not those dropped by a player). [choix] "Defense Reduction by 3%" read as +3% damage
+    /// reduction.
     /// </summary>
     public class SilverHeart : Covering1130
     {
@@ -205,10 +205,10 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1130
     }
 
     /// <summary>
-    /// Wiki: Quantum Flahium Transcendental Device.txt — +40 % de dégâts magiques, +15 % de critique magique (infobulle ; le
-    /// texte dit 20), -35 % de mana, +250 mana ; ramassage des étoiles de loin ; régénération de mana plus forte quand la vie
-    /// baisse ; potions de mana automatiques si l'objet est visible ; Mana Burn à la place du Mana Sickness (Chaos Stone de
-    /// Calamity). [choix] Les coups magiques infligent Flahmes 3 s (debuff de l'infobox).
+    /// Wiki: Quantum Flahium Transcendental Device.txt — +40% magic damage, +15% magic crit (tooltip; the
+    /// text says 20), -35% mana, +250 mana; picks up stars from afar; stronger mana regeneration as life
+    /// drops; automatic mana potions if the item is visible; Mana Burn instead of Mana Sickness (Calamity's Chaos
+    /// Stone). [choix] Magic hits inflict Flahmes 3 s (debuff from the infobox).
     /// </summary>
     public class QuantumFlahiumTranscendentalDevice : Covering1130
     {
@@ -231,10 +231,10 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1130
     }
 
     /// <summary>
-    /// Wiki: Thrower_s Gauntlet.txt — +30 % de vitesse et de dégâts de mêlée, +25 % de critique de mêlée, +100 % de dégâts
-    /// de vraie mêlée, recul de mêlée, immunité temporaire à la lave, effets du Yoyo Bag ; les coups de mêlée infligent
-    /// Demon Flames, On Fire!, Frostburn et Holy Flames 5 s. [technique] Yoyos : ceux du Yoyo Bag (2 yoyos, un contrepoids,
-    /// portée de la Yoyo String), pas 3 yoyos, 5 contrepoids et une portée x4.
+    /// Wiki: Thrower_s Gauntlet.txt — +30% melee speed and damage, +25% melee crit, +100% true melee
+    /// damage, melee knockback, temporary lava immunity, Yoyo Bag effects; melee hits inflict
+    /// Demon Flames, On Fire!, Frostburn and Holy Flames 5 s. [technique] Yoyos: those of the Yoyo Bag (2 yoyos, a counterweight,
+    /// Yoyo String range), not 3 yoyos, 5 counterweights and x4 range.
     /// </summary>
     public class ThrowersGauntlet : Covering1130
     {
@@ -262,7 +262,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1130
             MagicFlahmes, ThrowersGauntlet;
         public readonly HashSet<int> Elementals = new();
 
-        /// <summary>Bonus d'Eleanor actifs : index → images restantes.</summary>
+        /// <summary>Active Eleanor bonuses: index → frames left.</summary>
         public readonly int[] EleanorBoosts = new int[6];
 
         private int clickCooldown;
@@ -276,7 +276,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1130
 
         public override void PostUpdateEquips()
         {
-            // Eleanor : bonus actifs
+            // Eleanor: active bonuses
             for (int i = 0; i < EleanorBoosts.Length; i++)
             {
                 if (EleanorBoosts[i] <= 0)
@@ -291,7 +291,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1130
                     case 4: Player.GetCritChance<GenericDamageClass>() += 2f; break;
                 }
             }
-            // Catarachedrae : défense égale à celle que perdent les ennemis sous Hemophilia
+            // Catarachedrae: defense equal to what the enemies under Hemophilia lose
             if (Catarachedrae)
             {
                 int hemo = ModContent.BuffType<Hemophilia>();
@@ -303,12 +303,12 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1130
         {
             if (Player.whoAmI != Main.myPlayer)
                 return;
-            // Sbires des coverings (élémentales) : un de chaque tant que le covering est porté
+            // Covering minions (elementals): one of each while the covering is worn
             foreach (int type in Elementals)
                 if (Player.ownedProjectileCounts[type] <= 0)
                     Projectile.NewProjectile(Player.GetSource_Misc("Covering"), Player.Center, Vector2.Zero, type,
                         (int)Player.GetTotalDamage(DamageClass.Summon).ApplyTo(100), 2f, Player.whoAmI);
-            // Dash de phase d'Ash : invincible 1 s au départ du dash
+            // Ash phase dash: invincible for 1 s at the start of the dash
             if (PhaseDash && Player.dashDelay == -1 && phaseTime <= 0)
             {
                 phaseTime = 60;
@@ -321,7 +321,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1130
             CursorAura();
         }
 
-        /// <summary>Catarachedrae / Drained Catarachedrae : aura et clics au curseur.</summary>
+        /// <summary>Catarachedrae / Drained Catarachedrae: aura and clicks at the cursor.</summary>
         private void CursorAura()
         {
             if (clickCooldown > 0)
@@ -378,7 +378,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1130
 
         public override void ModifyWeaponDamage(Item item, ref StatModifier damage)
         {
-            // Calamitous Soul Artifact : jusqu'à 700 % des dégâts au contact d'un ennemi, à partir de 40 blocs
+            // Calamitous Soul Artifact: up to 700% damage on contact with an enemy, from 40 blocks
             if (!SoulArtifact)
                 return;
             float nearest = float.MaxValue;
@@ -397,7 +397,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1130
 
         public override bool Shoot(Item item, EntitySource_ItemUse_WithAmmo source, Vector2 position, Vector2 velocity, int type, int damage, float knockback)
         {
-            // Slimy Wisdom Tooth : 4 dents à chaque frappe furtive
+            // Slimy Wisdom Tooth: 4 teeth on each stealth strike
             if (WisdomTooth && item.CountsAsClass<RogueDamageClass>() && Player.Calamity().StealthStrikeAvailable())
             {
                 for (int i = 0; i < 4; i++)
@@ -433,9 +433,9 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1130
     {
         public override bool InstancePerEntity => true;
 
-        /// <summary>Images restantes de l'aura de la Catarachedrae (-5 défense).</summary>
+        /// <summary>Frames left of the Catarachedrae aura (-5 defense).</summary>
         public int AuraDefense;
-        /// <summary>Clics de Catarachedrae dans la seconde en cours.</summary>
+        /// <summary>Catarachedrae clicks in the current second.</summary>
         public int HemoClicks;
         private int hemoClickTimer;
         private int bleedStacks, bleedTime, hits;
@@ -457,7 +457,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1130
                 modifiers.Defense.Flat -= 5;
         }
 
-        /// <summary>Sanguined Catarachedrae : un saignement de plus, ou l'explosion au 6e coup.</summary>
+        /// <summary>Sanguined Catarachedrae: one more bleed, or the explosion on the 6th hit.</summary>
         public void Bleed(NPC npc, Player player, int explosionDamage)
         {
             if (++hits >= 6)
@@ -493,7 +493,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1130
 
         public override void OnKill(NPC npc)
         {
-            // Calamitous Soul Artifact : Brimstone Heart
+            // Calamitous Soul Artifact: Brimstone Heart
             int closest = npc.FindClosestPlayer();
             if (closest < 0 || npc.friendly || npc.lifeMax <= 5 || NPCID.Sets.CountsAsCritter[npc.type])
                 return;
@@ -504,7 +504,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1130
 
         public override void ModifyNPCLoot(NPC npc, NPCLoot npcLoot)
         {
-            // Catarachedrae : ennemis de la Blood Moon (1 %, Revengeance, après le Hive Mind ou les Perforators)
+            // Catarachedrae: Blood Moon enemies (1%, Revengeance, after the Hive Mind or the Perforators)
             if (npc.friendly || npc.townNPC || npc.boss)
                 return;
             var rule = ItemDropRule.ByCondition(new CatarachedraeCondition(), ModContent.ItemType<Catarachedrae>(), 100);
@@ -516,7 +516,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1130
 
         public override void OnHitByProjectile(NPC npc, Projectile projectile, NPC.HitInfo hit, int damageDone) => NamelessRatDrop(npc, Main.player[projectile.owner]);
 
-        /// <summary>Nameless Rat : 1 sur 1000 en frappant un ennemi à IA de « fighter », après Golem.</summary>
+        /// <summary>Nameless Rat: 1 in 1000 when hitting an enemy with a "fighter" AI, after Golem.</summary>
         private static void NamelessRatDrop(NPC npc, Player player)
         {
             if (npc.aiStyle == NPCAIStyleID.Fighter && NPC.downedGolemBoss && Main.netMode != NetmodeID.MultiplayerClient && Main.rand.NextBool(1000))
@@ -533,7 +533,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1130
         }
     }
 
-    /// <summary>Silver Heart : 0,1 % de chances en ramassant une âme ou une essence.</summary>
+    /// <summary>Silver Heart: 0.1% chance when picking up a soul or an essence.</summary>
     public class SilverHeartPickup : GlobalItem
     {
         private static HashSet<int> souls;
@@ -547,14 +547,14 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1130
 
         public override bool OnPickup(Item item, Player player)
         {
-            // [technique] Les âmes lâchées par un joueur ne sont pas distinguées (le jeu ne le garde pas)
+            // [technique] Souls dropped by a player are not told apart (the game does not keep it)
             if (Souls.Contains(item.type) && player.whoAmI == Main.myPlayer && Main.rand.NextBool(1000))
                 player.QuickSpawnItem(player.GetSource_Misc("SilverHeart"), ModContent.ItemType<SilverHeart>());
             return true;
         }
     }
 
-    /// <summary>Dent de sagesse : Infectious Breaks 6 s, Exo Annihilate 2 s, rend 25 % de ses dégâts (120 PV au plus).</summary>
+    /// <summary>Wisdom tooth: Infectious Breaks 6 s, Exo Annihilate 2 s, gives back 25% of its damage (120 HP at most).</summary>
     public class WisdomToothProj : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Items/Accessories/Lot1130/SlimyWisdomTooth";
@@ -587,7 +587,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1130
         }
     }
 
-    /// <summary>Brimstone Heart (Calamitous Soul Artifact) : immobile, explose en 10 s (6666), arrête 3 projectiles, soigne de 10 PV.</summary>
+    /// <summary>Brimstone Heart (Calamitous Soul Artifact): motionless, explodes in 10 s (6666), stops 3 projectiles, heals 10 HP.</summary>
     public class BrimstoneHeart : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Items/Accessories/Lot1130/BrimstoneHeart";
@@ -608,7 +608,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1130
             Projectile.velocity = Vector2.Zero;
             Lighting.AddLight(Projectile.Center, 0.6f, 0.1f, 0.1f);
             Projectile.scale = 1f + 0.08f * (float)Math.Sin(Projectile.timeLeft * 0.2f);
-            // Arrête jusqu'à 3 projectiles ennemis
+            // Stops up to 3 enemy projectiles
             foreach (var other in Main.ActiveProjectiles)
             {
                 if (Projectile.ai[0] >= 3f)
@@ -637,7 +637,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1130
         }
     }
 
-    /// <summary>Explosion d'un Brimstone Heart : 6666 dégâts fixes, 80 px.</summary>
+    /// <summary>Brimstone Heart explosion: 6666 fixed damage, 80 px.</summary>
     public class BrimstoneHeartBlast : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -666,7 +666,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1130
         }
     }
 
-    /// <summary>Explosion de sang de la Sanguined Catarachedrae : 2 blocs de rayon, une fois par ennemi, Slow et Obstructed 5 s.</summary>
+    /// <summary>Sanguined Catarachedrae blood explosion: 2-block radius, once per enemy, Slow and Obstructed 5 s.</summary>
     public class SanguineExplosion : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -699,7 +699,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1130
         }
     }
 
-    /// <summary>Élémentale de covering : suit le joueur tant que le covering est porté (Covering1130Player.Elementals).</summary>
+    /// <summary>Covering elemental: follows the player while the covering is worn (Covering1130Player.Elementals).</summary>
     public abstract class CoveringElemental : ModProjectile
     {
         protected abstract float DrawScale { get; }
@@ -739,7 +739,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1130
 
         protected abstract void Behave();
 
-        /// <summary>Flotte à côté du joueur.</summary>
+        /// <summary>Floats next to the player.</summary>
         protected void Hover(Vector2 offset)
         {
             Vector2 target = Owner.Center + new Vector2(offset.X * -Owner.direction, offset.Y);
@@ -759,7 +759,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1130
         }
     }
 
-    /// <summary>Xun'Bakyr (Eternal Pillow) : aura Phaerakh (-5 défense à 20 blocs), orbe de soin de 5 PV toutes les 3 s.</summary>
+    /// <summary>Xun'Bakyr (Eternal Pillow): Phaerakh aura (-5 defense within 20 blocks), 5 HP healing orb every 3 s.</summary>
     public class XunBakyr : CoveringElemental
     {
         protected override float DrawScale => 0.4f;
@@ -784,7 +784,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1130
         }
     }
 
-    /// <summary>Orbe de Xun'Bakyr : va au joueur et le soigne de 5 PV.</summary>
+    /// <summary>Xun'Bakyr orb: goes to the player and heals 5 HP.</summary>
     public class PhaerakhOrb : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -810,7 +810,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1130
         }
     }
 
-    /// <summary>Ash (Nameless Rat) : fonce sur un ennemi toutes les 2 s, taillade (100 dégâts d'invocation) et l'étourdit 0,5 s.</summary>
+    /// <summary>Ash (Nameless Rat): rushes at an enemy every 2 s, slashes (100 summon damage) and stuns it 0.5 s.</summary>
     public class Ash : CoveringElemental
     {
         protected override float DrawScale => 0.45f;
@@ -821,7 +821,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1130
         {
             if (Projectile.ai[1] > 0f)
             {
-                // Ruée : 15 images
+                // Dash: 15 frames
                 Projectile.ai[1]--;
                 if (Main.rand.NextBool())
                     Dust.NewDustDirect(Projectile.position, Projectile.width, Projectile.height, DustID.Smoke, 0f, 0f, 100).noGravity = true;
@@ -842,7 +842,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1130
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => PearlStunNPC.Stun(target, 30);
     }
 
-    /// <summary>Eleanor (Silver Heart) : toutes les 15 s, absorbe les debuffs d'un ennemi proche et donne un bonus par debuff.</summary>
+    /// <summary>Eleanor (Silver Heart): every 15 s, absorbs a nearby enemy's debuffs and gives a bonus per debuff.</summary>
     public class Eleanor : CoveringElemental
     {
         protected override float DrawScale => 0.5f;
@@ -868,7 +868,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1130
                     continue;
                 target.DelBuff(i);
                 i--;
-                // Un bonus différent de ceux déjà actifs (sauf si tous le sont)
+                // A bonus different from those already active (unless they all are)
                 var free = Enumerable.Range(0, boosts.Length).Where(b => boosts[b] <= 0).ToList();
                 int pick = free.Count > 0 ? free[Main.rand.Next(free.Count)] : Main.rand.Next(boosts.Length);
                 boosts[pick] = 20 * 60;
@@ -879,7 +879,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1130
         }
     }
 
-    /// <summary>Eleanor : +10 % de dégâts critiques (bonus n°5).</summary>
+    /// <summary>Eleanor: +10% crit damage (bonus no. 5).</summary>
     public class EleanorCritDamage : ModPlayer
     {
         public override void ModifyHitNPC(NPC target, ref NPC.HitModifiers modifiers)
@@ -893,8 +893,8 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1130
 namespace CalamityFandom.Content.Buffs
 {
     /// <summary>
-    /// Wiki: Slimy Wisdom Tooth.txt (debuff Infectious Breaks) — les dégâts sur la durée font deux fois plus mal, +15 % de
-    /// dégâts subis. [technique] Icône : celle de Rabies (pas d'image sur le wiki).
+    /// Wiki: Slimy Wisdom Tooth.txt (Infectious Breaks debuff) — damage over time hurts twice as much, +15%
+    /// damage taken. [technique] Icon: Rabies' one (no image on the wiki).
     /// </summary>
     public class InfectiousBreaks : WikiDebuff
     {
@@ -903,7 +903,7 @@ namespace CalamityFandom.Content.Buffs
         public override float NPCDamageTaken => 1.15f;
     }
 
-    /// <summary>Doublement des pertes de vie sous Infectious Breaks.</summary>
+    /// <summary>Doubling of life losses under Infectious Breaks.</summary>
     public class InfectiousBreaksNPC : GlobalNPC
     {
         public override void UpdateLifeRegen(NPC npc, ref int damage)
@@ -916,7 +916,7 @@ namespace CalamityFandom.Content.Buffs
         }
     }
 
-    /// <summary>Wiki: Slimy Wisdom Tooth.txt (debuff Exo Annihilate, « Your existence is quickly fading »). [choix] -100 PV/s.</summary>
+    /// <summary>Wiki: Slimy Wisdom Tooth.txt (Exo Annihilate debuff, "Your existence is quickly fading"). [choix] -100 HP/s.</summary>
     public class ExoAnnihilate : WikiDebuff
     {
         protected override int PlayerLoss => 100;

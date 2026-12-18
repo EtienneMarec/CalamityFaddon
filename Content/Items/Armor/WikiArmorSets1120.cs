@@ -14,18 +14,18 @@ using Terraria.ID;
 using Terraria.Localization;
 using Terraria.ModLoader;
 
-// Lot AW (20/11) : Hornet Round armor (recettes du wiki : 22 Hornet Rounds, Klepticoins, Soul of Plight, Scoria Bars).
+// Batch AW (20/11): Hornet Round armor (wiki recipes: 22 Hornet Rounds, Klepticoins, Soul of Plight, Scoria Bars).
 
 namespace CalamityFandom.Content.Items.Armor
 {
     /// <summary>
-    /// Wiki: Hornet Round Armor.txt — 122 défense ; casque : +100 % distance, +80 vie et mana, toutes les balles deviennent
-    /// des 22 Hornet Rounds ; plastron : +100 % invocation, +80 vie et mana, +6 sbires ; jambières : +60 vie et mana, +50 %
-    /// de vitesse. Ensemble : +2 de régénération à l'arrêt, 22 nains auriques (les petits foncent, les grands tirent des 22
-    /// Hornet Rounds) ; touche de bonus d'armure : on devient un frelon qui vole sans fin, très vite, et les nains partent.
-    /// [technique] Rendu porté provisoire : l'armure Auric Tesla de Calamity (le wiki n'a que les icônes, docs/SPRITES.md).
-    /// [choix] Nains : 300 dégâts d'invocation de base, sans place ; frelon : 20 px par image dans la direction des touches.
-    /// [technique] La forme de frelon n'est pas synchronisée en multijoueur (les autres voient le joueur normal).
+    /// Wiki: Hornet Round Armor.txt — 122 defense; helmet: +100% ranged, +80 life and mana, all bullets become
+    /// 22 Hornet Rounds; chestplate: +100% summon, +80 life and mana, +6 minions; leggings: +60 life and mana, +50%
+    /// speed. Set: +2 regeneration when standing still, 22 auric dwarves (the small ones rush, the big ones fire 22
+    /// Hornet Rounds); armor bonus key: you become a hornet that flies endlessly, very fast, and the dwarves leave.
+    /// [technique] Temporary worn look: Calamity's Auric Tesla armor (the wiki only has the icons, docs/SPRITES.md).
+    /// [choix] Dwarves: 300 base summon damage, no slot; hornet: 20 px per frame in the direction of the keys.
+    /// [technique] The hornet form is not synced in multiplayer (others see the normal player).
     /// </summary>
     public abstract class HornetRoundPiece : StandInArmor
     {
@@ -111,7 +111,7 @@ namespace CalamityFandom.Content.Items.Armor
                 Player.noFallDmg = true;
                 return;
             }
-            // 22 nains : 11 petits qui foncent, 11 grands qui tirent
+            // 22 dwarves: 11 small ones that rush, 11 big ones that fire
             if (Player.whoAmI != Main.myPlayer)
                 return;
             Player.AddBuff(ModContent.BuffType<Buffs.AuricDwarfsBuff>(), 2);
@@ -131,7 +131,7 @@ namespace CalamityFandom.Content.Items.Armor
         {
             if (!Hornet)
                 return;
-            // Frelon : vol sans fin, rapide, dans la direction des touches
+            // Hornet: endless, fast flight in the direction of the keys
             Vector2 input = new((Player.controlRight ? 1 : 0) - (Player.controlLeft ? 1 : 0), (Player.controlDown ? 1 : 0) - (Player.controlUp ? 1 : 0));
             Vector2 want = input == Vector2.Zero ? Vector2.Zero : input.SafeNormalize(Vector2.Zero) * 20f;
             Player.velocity = Vector2.Lerp(Player.velocity, want, 0.2f);
@@ -165,7 +165,7 @@ namespace CalamityFandom.Content.Items.Armor
         }
     }
 
-    /// <summary>Le joueur en frelon (image « Hornet » de la page).</summary>
+    /// <summary>The player as a hornet (the page's "Hornet" image).</summary>
     public class HornetFormLayer : PlayerDrawLayer
     {
         public override Position GetDefaultPosition() => new AfterParent(PlayerDrawLayers.Wings);
@@ -211,7 +211,7 @@ namespace CalamityFandom.Content.Buffs
 
 namespace CalamityFandom.Content.Projectiles.Summon
 {
-    /// <summary>Nain aurique (Hornet Round armor) : ai[0] = 0 petit (fonce), 1 grand (tire des 22 Hornet Rounds) ; ai[1] = place dans le cercle.</summary>
+    /// <summary>Auric dwarf (Hornet Round armor): ai[0] = 0 small (rushes), 1 big (fires 22 Hornet Rounds); ai[1] = spot in the circle.</summary>
     public class AuricDwarf : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Projectiles/Summon/AuricDwarfShort";

@@ -7,7 +7,7 @@ using Terraria.ModLoader.IO;
 
 namespace CalamityFandom.Content.Items.PermanentBoosters
 {
-    /// <summary>Amélioration permanente obtenue au Shimmer (pages Coco's Feather, Ha-pu Fruit) : une seule fois par joueur.</summary>
+    /// <summary>Permanent upgrade obtained through Shimmer (Coco's Feather, Ha-pu Fruit pages): only once per player.</summary>
     public abstract class ShimmerBooster : ModItem
     {
         protected abstract bool Used(ShimmerBoosterPlayer p);
@@ -38,9 +38,9 @@ namespace CalamityFandom.Content.Items.PermanentBoosters
     }
 
     /// <summary>
-    /// Wiki: Coco's Feather.txt — « Permanently increases the duration of Adrenaline Mode by 0.5 seconds » ; Shimmer de
-    /// l'Electrolyte Gel Pack, de la Starlight Fuel Cell ou de l'Ectoheart (WikiRecipes). Rareté -12 (Expert), sans valeur.
-    /// [choix] Une seule fois par joueur.
+    /// Wiki: Coco's Feather.txt — "Permanently increases the duration of Adrenaline Mode by 0.5 seconds"; Shimmer of
+    /// the Electrolyte Gel Pack, the Starlight Fuel Cell or the Ectoheart (WikiRecipes). Rarity -12 (Expert), no value.
+    /// [choix] Only once per player.
     /// </summary>
     public class CocosFeather : ShimmerBooster
     {
@@ -49,9 +49,9 @@ namespace CalamityFandom.Content.Items.PermanentBoosters
     }
 
     /// <summary>
-    /// Wiki: Ha-pu Fruit.txt — « Permanently increases Rage Mode damage by 5% » ; Shimmer de la Mushroom Plasma Root, de
-    /// l'Infernal Blood ou du Red Lightning Container (WikiRecipes). Rareté -12 (Expert), sans valeur.
-    /// [choix] Une seule fois par joueur.
+    /// Wiki: Ha-pu Fruit.txt — "Permanently increases Rage Mode damage by 5%"; Shimmer of the Mushroom Plasma Root,
+    /// the Infernal Blood or the Red Lightning Container (WikiRecipes). Rarity -12 (Expert), no value.
+    /// [choix] Only once per player.
     /// </summary>
     public class HapuFruit : ShimmerBooster
     {
@@ -76,7 +76,7 @@ namespace CalamityFandom.Content.Items.PermanentBoosters
             HapuFruit = tag.GetBool("hapuFruit");
         }
 
-        // Calamity remet les deux valeurs à zéro dans ResetEffects ; le Draedon's Heart change la durée dans ses effets
+        // Calamity resets both values in ResetEffects; the Draedon's Heart changes the duration in its effects
         public override void PostUpdateEquips()
         {
             var cal = Player.Calamity();

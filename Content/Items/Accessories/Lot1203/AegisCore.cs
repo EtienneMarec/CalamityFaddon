@@ -12,11 +12,11 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Accessories.Lot1203
 {
     /// <summary>
-    /// Wiki: Aegis Core.txt — covering défensif d'après Umbrus : 34 défense (+40 dans un liquide), immunité au recul et à
-    /// la plupart des debuffs (liste des Notes), +50 PV max, +1 PV/s, +20 % de vitesse de saut, grimpe aux murs, saut
-    /// constant ; esquive (recharge 40 s) ; ruée de 50 blocs qui fait 400 dégâts et laisse des faux (Reactive Flames et
-    /// Evercold 5 s) ; touche « Abysscent Guard » : bonus de dégâts, critique et défense, mais moins de vitesse et plus
-    /// d'aggro. Choix (valeurs du Guard, faux, ruée) : docs/decisions.md.
+    /// Wiki: Aegis Core.txt — post-Umbrus defensive covering: 34 defense (+40 in a liquid), immunity to knockback and to
+    /// most debuffs (list in the Notes), +50 max HP, +1 HP/s, +20% jump speed, climbs walls, constant
+    /// jump; dodge (40 s cooldown); 50-block ram that deals 400 damage and leaves scythes (Reactive Flames and
+    /// Evercold 5 s); "Abysscent Guard" key: damage, crit and defense bonus, but less speed and more
+    /// aggro. Choices (Guard values, scythes, ram): docs/decisions.md.
     /// </summary>
     public class AegisCore : WikiCovering
     {
@@ -125,7 +125,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1203
             SoundEngine.PlaySound(SoundID.Item37, Player.Center);
         }
 
-        /// <summary>Esquive : un coup évité toutes les 40 s (le texte de la page ; l'infobulle dit 20).</summary>
+        /// <summary>Dodge: one hit avoided every 40 s (the page's text; the tooltip says 20).</summary>
         public override bool ConsumableDodge(Player.HurtInfo info)
         {
             if (!Active || DodgeCooldown > 0 || Player.Calamity().disableAllDodges)
@@ -155,7 +155,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1203
                     if (dashing % 4 == 0)
                         Projectile.NewProjectile(Player.GetSource_Misc("AegisCoreDash"), Player.Center, Vector2.Zero, ModContent.ProjectileType<AegisScythe>(),
                             (int)Player.GetTotalDamage(DamageClass.Generic).ApplyTo(100), 1f, Player.whoAmI);
-                    // Bélier : 400 dégâts à chaque ennemi touché (une fois par ruée)
+                    // Ram: 400 damage to each enemy hit (once per ram)
                     foreach (NPC npc in Main.ActiveNPCs)
                         if (npc.CanBeChasedBy() && npc.Hitbox.Intersects(Player.Hitbox) && !rammed.ContainsKey(npc.whoAmI))
                         {
@@ -179,7 +179,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1203
         }
     }
 
-    /// <summary>Faux laissée par la ruée de l'Aegis Core : reste 1 s en tournant, Reactive Flames et Evercold 5 s.</summary>
+    /// <summary>Scythe left by the Aegis Core ram: stays 1 s spinning, Reactive Flames and Evercold 5 s.</summary>
     public class AegisScythe : ModProjectile
     {
         public override string Texture => $"Terraria/Images/Projectile_{ProjectileID.DemonScythe}";

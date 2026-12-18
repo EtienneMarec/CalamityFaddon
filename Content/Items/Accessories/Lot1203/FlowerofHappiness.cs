@@ -8,9 +8,9 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Accessories.Lot1203
 {
     /// <summary>
-    /// Wiki: Flower of Happiness.txt — covering d'avant le Hardmode : +5 % de PV max et Happy! permanent. Bleu, 20 argent.
-    /// « crafted from Sunflowers and Fallen stars » : recette ajoutée à notre wiki ([choix] 1 Sunflower + 5 Fallen Stars, à
-    /// la main). Dans la Sanguine Shimmer : Deadflower (Common/Shimmer).
+    /// Wiki: Flower of Happiness.txt — pre-Hardmode covering: +5% max HP and permanent Happy!. Blue, 20 silver.
+    /// "crafted from Sunflowers and Fallen stars": recipe added to our wiki ([choix] 1 Sunflower + 5 Fallen Stars, by
+    /// hand). In the Sanguine Shimmer: Deadflower (Common/Shimmer).
     /// </summary>
     public class FlowerofHappiness : ModItem
     {
@@ -33,11 +33,11 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1203
     }
 
     /// <summary>
-    /// Wiki: Deadflower.txt — variante de la Flower of Happiness (Sanguine Shimmer) : +5 % de dégâts, Happy! permanent ;
-    /// toucher un ennemi en fait sortir une goutte de sang qui revient sur lui (33 % des dégâts du coup, ne perce pas, ne
-    /// traverse pas les blocs). Empêche La Ruga d'apparaître naturellement (Notes). Vert, 50 argent. Shimmer : redevient une
+    /// Wiki: Deadflower.txt — variant of the Flower of Happiness (Sanguine Shimmer): +5% damage, permanent Happy!;
+    /// hitting an enemy makes a drop of blood come out that returns to it (33% of the hit's damage, does not pierce, does not
+    /// go through blocks). Prevents La Ruga from spawning naturally (Notes). Green, 50 silver. Shimmer: turns back into a
     /// Flower of Happiness (WikiRecipes).
-    /// [choix] Une goutte par coup (pas par les gouttes elles-mêmes), sans classe ; elle s'écarte 1/4 s puis revient.
+    /// [choix] One drop per hit (not from the drops themselves), classless; it moves away for 1/4 s then returns.
     /// </summary>
     public class Deadflower : ModItem
     {
@@ -83,7 +83,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1203
         }
     }
 
-    /// <summary>Goutte de sang du Deadflower : s'écarte puis revient sur l'ennemi touché (ai0).</summary>
+    /// <summary>Deadflower blood drop: moves away then returns to the enemy hit (ai0).</summary>
     public class DeadflowerBlood : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -112,7 +112,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1203
         public override bool? CanHitNPC(NPC target) => target.whoAmI == (int)Projectile.ai[0] ? null : false;
     }
 
-    /// <summary>« The Deadflower ... prevents La Ruga from spawning naturally » (Notes).</summary>
+    /// <summary>"The Deadflower ... prevents La Ruga from spawning naturally" (Notes).</summary>
     public class DeadflowerLaRuga : GlobalNPC
     {
         public override void EditSpawnPool(IDictionary<int, float> pool, NPCSpawnInfo spawnInfo)

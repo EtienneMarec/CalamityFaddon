@@ -9,14 +9,14 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Accessories.Lot1203
 {
     /// <summary>
-    /// Wiki: The Verboten One.txt — covering de Godseeker Mode (Revengeance) : « Provides all effects of its ingredients ».
-    /// Les coverings de sa recette du wiki donnent tous leurs effets (et leur défense). Ne se porte pas avec l'Aegis Core.
-    /// [choix] La longue liste de la page est prise comme le total de ses ingrédients : pas d'effets en plus (voir
-    /// docs/decisions.md). Effets seulement en Revengeance (modèle de la page).
+    /// Wiki: The Verboten One.txt — Godseeker Mode covering (Revengeance): "Provides all effects of its ingredients".
+    /// The coverings of its wiki recipe give all their effects (and their defense). Cannot be worn with the Aegis Core.
+    /// [choix] The page's long list is taken as the total of its ingredients: no extra effects (see
+    /// docs/decisions.md). Effects only in Revengeance (page template).
     /// </summary>
     public class TheVerbotenOne : WikiCovering
     {
-        /// <summary>Coverings de la recette du wiki (pas les matériaux).</summary>
+        /// <summary>Coverings of the wiki recipe (not the materials).</summary>
         public static readonly string[] Ingredients =
         {
             "The Godfather", "Exotic Beacon", "Core of the Blood God", "Thrower's Gauntlet", "Quiver of Madness", "Magna Core",
@@ -26,14 +26,14 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1203
 
         private static List<Item> resolved;
 
-        /// <summary>Ingrédients trouvés en jeu (résolus au premier usage, après le chargement des recettes).</summary>
+        /// <summary>Ingredients found in game (resolved on first use, after the recipes are loaded).</summary>
         public static List<Item> Resolved
         {
             get
             {
                 if (resolved == null)
                 {
-                    // Table des noms pas encore prête (avant PostAddRecipes) : on réessaiera
+                    // Name table not ready yet (before PostAddRecipes): we will try again
                     if (WikiRecipes.ResolveItem("Asgardian Aegis") <= 0)
                         return new List<Item>();
                     var list = new List<Item>();
@@ -41,7 +41,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1203
                     {
                         int type = WikiRecipes.ResolveItem(name);
                         if (type <= 0)
-                            continue; // ingrédient absent : sa recette ne s'applique pas non plus
+                            continue; // missing ingredient: its recipe does not apply either
                         var item = new Item(type);
                         if (item.accessory)
                             list.Add(item);

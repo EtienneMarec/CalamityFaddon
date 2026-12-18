@@ -11,13 +11,13 @@ using Terraria.GameContent.ItemDropRules;
 using Terraria.ID;
 using Terraria.ModLoader;
 
-// Lot du 30/11 (5) : familiers et poissons-sacs du wiki. Sources absentes (TODO) : The Starborn Moth (Celestial Clump),
-// l'Esserwyrm (Cute Scales), le Microbial Cluster (Disgusting Seawater), Exodygen (Suspicious Looking Chicken Nugget),
-// The Forbidden Lantern (Shattered Carp : fait le 30/11, lot 21).
+// Batch of 30/11 (5): wiki pets and bag fish. Missing sources (TODO): The Starborn Moth (Celestial Clump),
+// the Esserwyrm (Cute Scales), the Microbial Cluster (Disgusting Seawater), Exodygen (Suspicious Looking Chicken Nugget),
+// The Forbidden Lantern (Shattered Carp: done on 30/11, batch 21).
 
 namespace CalamityFandom.Content.Items.Pets.Lot1130
 {
-    /// <summary>Wiki: Celestial Clump.txt — une créature astrale qui suit le joueur à pied. Recette du wiki.</summary>
+    /// <summary>Wiki: Celestial Clump.txt — an astral creature that follows the player on foot. Wiki recipe.</summary>
     public class CelestialClump : WikiPetItem
     {
         protected override int PetType => ModContent.ProjectileType<AstralCreature>();
@@ -26,7 +26,7 @@ namespace CalamityFandom.Content.Items.Pets.Lot1130
         protected override int SellCopper => 30000;
     }
 
-    /// <summary>Wiki: Cute Scales.txt — un Esserwyrm plus mignon qui vole autour du joueur.</summary>
+    /// <summary>Wiki: Cute Scales.txt — a cuter Esserwyrm that flies around the player.</summary>
     public class CuteScales : WikiPetItem
     {
         protected override int PetType => ModContent.ProjectileType<Essewwywm>();
@@ -36,8 +36,8 @@ namespace CalamityFandom.Content.Items.Pets.Lot1130
     }
 
     /// <summary>
-    /// Wiki: Disgusting Seawater.txt — un Microbial Cluster (sans image : seulement sa poussière) qui suit le joueur et
-    /// l'éclaire un peu.
+    /// Wiki: Disgusting Seawater.txt — a Microbial Cluster (no image: only its dust) that follows the player and
+    /// lights them up a little.
     /// </summary>
     public class DisgustingSeawater : WikiPetItem
     {
@@ -47,7 +47,7 @@ namespace CalamityFandom.Content.Items.Pets.Lot1130
         protected override int SellCopper => 20;
     }
 
-    /// <summary>Wiki: Suspicious Looking Chicken Nugget.txt — Nugget dans sa bulle, qui vole autour du joueur.</summary>
+    /// <summary>Wiki: Suspicious Looking Chicken Nugget.txt — Nugget in its bubble, flying around the player.</summary>
     public class SuspiciousLookingChickenNugget : WikiPetItem
     {
         protected override int PetType => ModContent.ProjectileType<Nuggy>();
@@ -63,8 +63,8 @@ namespace CalamityFandom.Content.Items.Pets.Lot1130
     }
 
     /// <summary>
-    /// Wiki: Violet Heart of Calamity.txt — un Belling qui flotte derrière le joueur et fonce vers lui s'il est distancé.
-    /// Dans le sac de Supreme Calamitas en Revengeance (butin du wiki).
+    /// Wiki: Violet Heart of Calamity.txt — a Belling that floats behind the player and dashes to them if left behind.
+    /// In Supreme Calamitas' bag in Revengeance (wiki loot).
     /// </summary>
     public class VioletHeartofCalamity : WikiPetItem
     {
@@ -111,7 +111,7 @@ namespace CalamityFandom.Content.Items.Pets.Lot1130
         protected override int PetType => ModContent.ProjectileType<Belling>();
     }
 
-    /// <summary>Wiki: Babilfish.txt — Jungle en Hardmode, 8 % ; 5 à 10 Essence of Babil.</summary>
+    /// <summary>Wiki: Babilfish.txt — Jungle in Hardmode, 8%; 5 to 10 Essence of Babil.</summary>
     public class Babilfish : WikiFishBag
     {
         protected override int Rarity => ItemRarityID.LightRed;
@@ -120,8 +120,8 @@ namespace CalamityFandom.Content.Items.Pets.Lot1130
         public override void ModifyItemLoot(ItemLoot itemLoot) => AddMaterial(itemLoot, "EssenceOfBabil", 5, 10);
 
         /// <summary>
-        /// Matériau généré (WikiData/items.json) par son nom interne. [technique] Pas de WikiRecipes.ResolveItem ici : le butin
-        /// est construit avant que la table des noms existe.
+        /// Generated material (WikiData/items.json) by its internal name. [technique] No WikiRecipes.ResolveItem here: the loot
+        /// is built before the name table exists.
         /// </summary>
         public static void AddMaterial(ItemLoot itemLoot, string internalName, int min, int max)
         {
@@ -130,7 +130,7 @@ namespace CalamityFandom.Content.Items.Pets.Lot1130
         }
     }
 
-    /// <summary>Wiki: Contusion Fish.txt — Désert et Donjon en Hardmode, 8 % ; 5 à 10 Essence of Rend.</summary>
+    /// <summary>Wiki: Contusion Fish.txt — Desert and Dungeon in Hardmode, 8%; 5 to 10 Essence of Rend.</summary>
     public class ContusionFish : WikiFishBag
     {
         protected override int Rarity => ItemRarityID.Green;
@@ -139,7 +139,7 @@ namespace CalamityFandom.Content.Items.Pets.Lot1130
         public override void ModifyItemLoot(ItemLoot itemLoot) => Babilfish.AddMaterial(itemLoot, "EssenceOfRend", 5, 10);
     }
 
-    /// <summary>Wiki: Robo Puffer.txt — Océan en Hardmode ; un objet d'invocation de boss mécanique au hasard. [choix] 8 % comme les autres.</summary>
+    /// <summary>Wiki: Robo Puffer.txt — Ocean in Hardmode; a random mechanical boss summon item. [choix] 8% like the others.</summary>
     public class RoboPuffer : WikiFishBag
     {
         protected override int Rarity => ItemRarityID.LightRed;
@@ -150,8 +150,8 @@ namespace CalamityFandom.Content.Items.Pets.Lot1130
     }
 
     /// <summary>
-    /// Wiki: Shattered Carp.txt — Sunken Sea après The Forbidden Lantern ; 2 à 5 Shatterite Ore. [choix] 8 % comme les
-    /// autres (seulement après le boss depuis le 30/11, lot 21).
+    /// Wiki: Shattered Carp.txt — Sunken Sea after The Forbidden Lantern; 2 to 5 Shatterite Ore. [choix] 8% like the
+    /// others (only after the boss since 30/11, batch 21).
     /// </summary>
     public class ShatteredCarp : WikiFishBag
     {
@@ -161,7 +161,7 @@ namespace CalamityFandom.Content.Items.Pets.Lot1130
         public override void ModifyItemLoot(ItemLoot itemLoot) => Babilfish.AddMaterial(itemLoot, "ShatteriteOre", 2, 5);
     }
 
-    /// <summary>Pêche des poissons-sacs de ce lot : 8 % des prises peu communes (pas les caisses, ni le poisson de quête).</summary>
+    /// <summary>Fishing for this batch's bag fish: 8% of uncommon catches (not crates, nor the quest fish).</summary>
     public class FishBags1130Catch : ModPlayer
     {
         public override void CatchFish(FishingAttempt attempt, ref int itemDrop, ref int npcSpawn, ref AdvancedPopupRequest sonar, ref Vector2 sonarPosition)
@@ -239,14 +239,14 @@ namespace CalamityFandom.Content.Projectiles.Pets
 
         public override void PostAI()
         {
-            // « If the player outruns it, it will quickly dash towards the player »
+            // "If the player outruns it, it will quickly dash towards the player"
             Player owner = Main.player[Projectile.owner];
             if (Projectile.Distance(owner.Center) > 400f)
                 Projectile.velocity = Projectile.DirectionTo(owner.Center) * 20f;
         }
     }
 
-    /// <summary>Microbial Cluster : pas d'image, seulement une poussière verdâtre et un peu de lumière.</summary>
+    /// <summary>Microbial Cluster: no image, only a greenish dust and a little light.</summary>
     public class MicrobialCluster : WikiPet
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";

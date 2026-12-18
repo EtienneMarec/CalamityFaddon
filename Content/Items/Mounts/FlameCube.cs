@@ -9,13 +9,13 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Mounts
 {
     /// <summary>
-    /// Wiki: Flame Cube.txt — forme exhumée de l'Exo Box (Exhume, Brimstone Locus : déjà déclaré dans WikiTools1130).
-    /// Invoque le Brimthrone, chaise volante comme l'UFO du Cosmic Car Key : 51 mph horizontalement et verticalement, 62 mph
-    /// au plus en diagonale ; « Exo Chair Speed Up » maintenue : la vitesse monte de façon exponentielle, sans plafond ;
-    /// toucher un bloc au-delà de 80 mph tue le joueur.
-    /// [choix] Speed Up : × 1,02 par image (≈ 80 mph après 0,4 s), retour à la normale à × 0,95 quand on lâche.
-    /// [technique] 1 pixel par image ≈ 5,11 mph : 51 mph = 10, 62 mph = 12,1, 80 mph = 15,65 ; vitesse limitée à 200 px par
-    /// image (≈ 1 000 mph) pour que le jeu suive ; le crash est vérifié sur tout le trajet de l'image (pas de traversée).
+    /// Wiki: Flame Cube.txt — exhumed form of the Exo Box (Exhume, Brimstone Locus: already declared in WikiTools1130).
+    /// Summons the Brimthrone, a flying chair like the Cosmic Car Key's UFO: 51 mph horizontally and vertically, 62 mph
+    /// at most diagonally; "Exo Chair Speed Up" held: the speed rises exponentially, with no cap;
+    /// touching a block above 80 mph kills the player.
+    /// [choix] Speed Up: × 1.02 per frame (≈ 80 mph after 0.4 s), back to normal at × 0.95 when released.
+    /// [technique] 1 pixel per frame ≈ 5.11 mph: 51 mph = 10, 62 mph = 12.1, 80 mph = 15.65; speed capped at 200 px per
+    /// frame (≈ 1,000 mph) so the game keeps up; the crash is checked along the whole path of the frame (no tunneling).
     /// </summary>
     public class FlameCube : ModItem
     {
@@ -119,7 +119,7 @@ namespace CalamityFandom.Content.Items.Mounts
             player.maxFallSpeed = System.Math.Max(AxisSpeed, player.velocity.Length());
             player.noFallDmg = true;
 
-            // Crash : un bloc sur le trajet de cette image au-delà de 80 mph
+            // Crash: a block on this frame's path above 80 mph
             if (player.whoAmI == Main.myPlayer && player.velocity.Length() > CrashSpeed && Blocked(player))
             {
                 state.Boost = 1f;

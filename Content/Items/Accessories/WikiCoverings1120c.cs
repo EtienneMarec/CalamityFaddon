@@ -16,15 +16,15 @@ using Terraria.GameContent.ItemDropRules;
 using Terraria.ID;
 using Terraria.ModLoader;
 
-// Lot AY (20/11) : la chaîne des gelées : Nucleate Gello (Cragmaw Mire) → Assortegelatin → Slimelgamation → The Godfather.
-// Chaque objet reprend les effets de ses ingrédients (UpdateAccessory appelés tels quels).
+// Batch AY (20/11): the gel chain: Nucleate Gello (Cragmaw Mire) → Assortegelatin → Slimelgamation → The Godfather.
+// Each item takes over the effects of its ingredients (UpdateAccessory called as they are).
 
 namespace CalamityFandom.Content.Items.Accessories
 {
     /// <summary>
-    /// Wiki: Nucleate Gello.txt — un Nucleate qui saute sur les ennemis et s'y colle (40 dégâts d'invocation, Sulphuric
-    /// Poisoning 20 s, Irradiated 10 s) ; les slimes invoqués par King Slime, Queen Slime, The Slime God et Astrum Aureus ne
-    /// vous touchent plus (Cragmaw Mire).
+    /// Wiki: Nucleate Gello.txt — a Nucleate that jumps on enemies and sticks to them (40 summon damage, Sulphuric
+    /// Poisoning 20 s, Irradiated 10 s); slimes summoned by King Slime, Queen Slime, The Slime God and Astrum Aureus no
+    /// longer hurt you (Cragmaw Mire).
     /// </summary>
     public class NucleateGello : WikiCovering
     {
@@ -39,10 +39,10 @@ namespace CalamityFandom.Content.Items.Accessories
     }
 
     /// <summary>
-    /// Wiki: Assortegelatin.txt — effets du Royal Gel, de la Volatile Gelatin et du Nucleate Gello ; un slime invincible
-    /// selon le biome qui saute sur les ennemis et s'y colle (400 dégâts d'invocation) ; tous les slimes sont pacifiés, même
-    /// les boss. [choix] Couleur du slime selon le biome ; « pacifiés » = ils ne vous touchent plus. [technique] Les slimes
-    /// sauvages qui se battent pour vous (x6 dégâts, x12 vie) ne sont pas faits.
+    /// Wiki: Assortegelatin.txt — effects of the Royal Gel, the Volatile Gelatin and the Nucleate Gello; an invincible slime
+    /// depending on the biome that jumps on enemies and sticks to them (400 summon damage); all slimes are pacified, even
+    /// bosses. [choix] Slime color depending on the biome; "pacified" = they no longer hurt you. [technique] Wild
+    /// slimes that fight for you (x6 damage, x12 life) are not done.
     /// </summary>
     public class Assortegelatin : WikiCovering
     {
@@ -57,7 +57,7 @@ namespace CalamityFandom.Content.Items.Accessories
             player.ApplyEquipFunctional(ContentSamples.ItemsByType[ItemID.VolatileGelatin], hideVisual);
             player.GetModPlayer<GelPlayer>().Servants = true;
             player.GetModPlayer<GelPlayer>().AllSlimes = true;
-            // Le slime du biome remplace le Nucleate (400 au lieu de 40)
+            // The biome slime replaces the Nucleate (400 instead of 40)
             Weapons.Summon.WikiWeapons1120bPlayer.KeepMinion(player, item, ModContent.ProjectileType<Projectiles.Summon.LatchSlime>(), ModContent.BuffType<Buffs.GelSlimeBuff>(), 400);
             foreach (Projectile p in Main.projectile)
                 if (p.active && p.owner == player.whoAmI && p.type == ModContent.ProjectileType<Projectiles.Summon.LatchSlime>() && p.originalDamage < 400)
@@ -66,8 +66,8 @@ namespace CalamityFandom.Content.Items.Accessories
     }
 
     /// <summary>
-    /// Wiki: Slimelgamation.txt — effets de The Amalgam (durée des potions, debuffs et pluie quand on est touché, traînée de
-    /// spores et de nuages...) et de l'Assortegelatin.
+    /// Wiki: Slimelgamation.txt — effects of The Amalgam (potion duration, debuffs and rain when hit, trail of
+    /// spores and clouds...) and the Assortegelatin.
     /// </summary>
     public class Slimelgamation : WikiCovering
     {
@@ -84,9 +84,9 @@ namespace CalamityFandom.Content.Items.Accessories
     }
 
     /// <summary>
-    /// Wiki: The Godfather.txt — « All effects of ingredients » : Slimelgamation, The Sponge, Abyssal Diving Suit, Nebulous
-    /// Core, Hide of Astrum Deus, Deep Diver, The Transformer, Luxor's Gift. [technique] Pas faits : la ruée de la touche
-    /// Plague Pack et les mini-projectiles sur toutes les armes (déjà donnés par Luxor's Gift sur la plupart).
+    /// Wiki: The Godfather.txt — "All effects of ingredients": Slimelgamation, The Sponge, Abyssal Diving Suit, Nebulous
+    /// Core, Hide of Astrum Deus, Deep Diver, The Transformer, Luxor's Gift. [technique] Not done: the Plague Pack key
+    /// dash and the mini-projectiles on all weapons (already given by Luxor's Gift on most).
     /// </summary>
     public class TheGodfather : WikiCovering
     {
@@ -107,8 +107,8 @@ namespace CalamityFandom.Content.Items.Accessories
     }
 
     /// <summary>
-    /// Butin de la page du Nucleate Gello (pas de celle du Cragmaw Mire) : 100 % en Acid Rain de niveau 2, 10 % au niveau 3.
-    /// [choix] Niveau 3 = après Polterghast, comme dans Calamity.
+    /// Loot from the Nucleate Gello page (not the Cragmaw Mire one): 100% in Acid Rain tier 2, 10% in tier 3.
+    /// [choix] Tier 3 = after Polterghast, as in Calamity.
     /// </summary>
     public class NucleateGelloDrop : GlobalNPC
     {
@@ -127,7 +127,7 @@ namespace CalamityFandom.Content.Items.Accessories
         }
     }
 
-    /// <summary>Pacification des slimes : Servants (slimes des boss), AllSlimes (tous, même les boss).</summary>
+    /// <summary>Slime pacification: Servants (boss slimes), AllSlimes (all, even bosses).</summary>
     public class GelPlayer : ModPlayer
     {
         public bool Servants, AllSlimes;
@@ -161,7 +161,7 @@ namespace CalamityFandom.Content.Items.Accessories
             var gp = target.GetModPlayer<GelPlayer>();
             if (gp.AllSlimes && IsSlime(npc))
                 return false;
-            // Slimes invoqués pendant un combat contre un des quatre boss
+            // Slimes summoned during a fight against one of the four bosses
             if (gp.Servants && servants.Contains(npc.type) && (NPC.AnyNPCs(NPCID.KingSlime) || NPC.AnyNPCs(NPCID.QueenSlimeBoss)
                 || slimeBosses.Any(NPC.AnyNPCs) || NPC.AnyNPCs(ModContent.NPCType<CalamityMod.NPCs.AstrumAureus.AstrumAureus>())))
                 return false;
@@ -198,8 +198,8 @@ namespace CalamityFandom.Content.Buffs
 namespace CalamityFandom.Content.Projectiles.Summon
 {
     /// <summary>
-    /// Slime d'accessoire (Nucleate Gello : 40, vert, Sulphuric Poisoning et Irradiated ; Assortegelatin : 400, couleur du
-    /// biome) : saute sur l'ennemi le plus proche et s'y colle 2 s, invincible.
+    /// Accessory slime (Nucleate Gello: 40, green, Sulphuric Poisoning and Irradiated; Assortegelatin: 400, biome
+    /// color): jumps on the nearest enemy and sticks to it for 2 s, invincible.
     /// </summary>
     public class LatchSlime : WikiMinion
     {
@@ -228,7 +228,7 @@ namespace CalamityFandom.Content.Projectiles.Summon
                 return;
             if (++Projectile.frameCounter % 10 == 0)
                 Projectile.frame ^= 1;
-            // Collé à un ennemi
+            // Stuck to an enemy
             if (Projectile.ai[1] > 0f)
             {
                 NPC stuck = Main.npc[(int)Projectile.ai[1] - 1];

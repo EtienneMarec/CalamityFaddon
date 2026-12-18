@@ -12,13 +12,13 @@ using CalamityFandom.Content.Items.Materials;
 using Terraria.ID;
 using Terraria.ModLoader;
 
-// Lot BD (20/11) : Demon Potion (slimes), Expired Medication (Plaguebringer Goliath, Death), Desolate Flah (lave).
+// Batch BD (20/11): Demon Potion (slimes), Expired Medication (Plaguebringer Goliath, Death), Desolate Flah (lava).
 
 namespace CalamityFandom.Content.Items.Potions
 {
     /// <summary>
-    /// Wiki: Demon Potion.txt — buff Evil 100 min : apparitions et nombre maximal d'ennemis x11 (+1000 %) ; lâchée souvent
-    /// par les slimes. [choix] « Souvent » = 1 chance sur 10, les slimes qui ne sont pas des boss.
+    /// Wiki: Demon Potion.txt — Evil buff 100 min: spawn rate and max enemy count x11 (+1000%); often dropped
+    /// by slimes. [choix] "Often" = 1 chance in 10, slimes that are not bosses.
     /// </summary>
     public class DemonPotion : ModItem
     {
@@ -74,8 +74,8 @@ namespace CalamityFandom.Content.Buffs
 namespace CalamityFandom.Content.Items.PermanentBoosters
 {
     /// <summary>
-    /// Wiki: Expired Medication.txt — amélioration permanente (Plaguebringer Goliath, Death) : +100 PV max, -3 de
-    /// régénération, +25 % de temps de recharge des potions de soin ; seulement après toutes les Life Fruits.
+    /// Wiki: Expired Medication.txt — permanent upgrade (Plaguebringer Goliath, Death): +100 max HP, -3
+    /// regeneration, +25% healing potion cooldown; only after all the Life Fruits.
     /// </summary>
     public class ExpiredMedication : WikiBooster
     {
@@ -86,8 +86,8 @@ namespace CalamityFandom.Content.Items.PermanentBoosters
     }
 
     /// <summary>
-    /// Butin : la page de la Plaguebringer Goliath cite l'objet sans chance, la sienne dit « Death Mode-exclusive ».
-    /// [choix] 100 % en Death, sur le boss (pas dans le sac), gardé en Full Fandom.
+    /// Loot: the Plaguebringer Goliath page cites the item with no chance, its own page says "Death Mode-exclusive".
+    /// [choix] 100% in Death, on the boss (not in the bag), kept in Full Fandom.
     /// </summary>
     public class ExpiredMedicationDrop : GlobalNPC
     {
@@ -133,9 +133,9 @@ namespace CalamityFandom.Content.Items.PermanentBoosters
 namespace CalamityFandom.Content.Items.Materials
 {
     /// <summary>
-    /// Wiki: Desolate Flah.txt — seulement en jetant ensemble dans la lave une Merge Flah, un Energy Core, un Yharon Soul
-    /// Fragment, une Alloy Bar et une Meld Bar ; à la place de la Merge Flah, une Flah, Washed, Blessed ou Cosmic Flah
-    /// détruit tout ce qui a été jeté. [choix] Objets à moins de 4 blocs les uns des autres, dans la lave en même temps.
+    /// Wiki: Desolate Flah.txt — only by throwing together into lava a Merge Flah, an Energy Core, a Yharon Soul
+    /// Fragment, an Alloy Bar and a Meld Bar; instead of the Merge Flah, a Flah, Washed, Blessed or Cosmic Flah
+    /// destroys everything thrown in. [choix] Items within 4 blocks of each other, in the lava at the same time.
     /// </summary>
     public class DesolateFlah : WikiPlainItem
     {

@@ -10,11 +10,11 @@ using Terraria.GameContent;
 using Terraria.ID;
 using Terraria.ModLoader;
 
-// Lot AK (19/11) : familiers du wiki et Astralination (recettes du wiki).
+// Batch AK (19/11): wiki pets and Astralination (wiki recipes).
 
 namespace CalamityFandom.Content.Items.Pets
 {
-    /// <summary>Objet d'invocation d'un familier du wiki.</summary>
+    /// <summary>Summon item of a wiki pet.</summary>
     public abstract class WikiPetItem : ModItem
     {
         protected abstract int PetType { get; }
@@ -40,7 +40,7 @@ namespace CalamityFandom.Content.Items.Pets
         }
     }
 
-    /// <summary>Wiki: Batfly Bait.txt — un lézard vert presque apprivoisé qui suit le joueur (au sol).</summary>
+    /// <summary>Wiki: Batfly Bait.txt — an almost tamed green lizard that follows the player (on the ground).</summary>
     public class BatflyBait : WikiPetItem
     {
         protected override int PetType => ModContent.ProjectileType<Projectiles.Pets.GreenLizard>();
@@ -49,7 +49,7 @@ namespace CalamityFandom.Content.Items.Pets
         protected override int SellCopper => 120000;
     }
 
-    /// <summary>Wiki: Cool Item.txt — InxieRatZey, qui suit le joueur sans voler mais saute et fonce. [choix] Ruée quand il est loin.</summary>
+    /// <summary>Wiki: Cool Item.txt — InxieRatZey, who follows the player without flying but jumps and dashes. [choix] Dash when far away.</summary>
     public class CoolItem : WikiPetItem
     {
         protected override int PetType => ModContent.ProjectileType<Projectiles.Pets.InxieRatZey>();
@@ -58,7 +58,7 @@ namespace CalamityFandom.Content.Items.Pets
         protected override int SellCopper => 220000;
     }
 
-    /// <summary>Wiki: Elemental Delight.txt — un serpent cynthien qui vole autour du joueur.</summary>
+    /// <summary>Wiki: Elemental Delight.txt — a Cynthian serpent that flies around the player.</summary>
     public class ElementalDelight : WikiPetItem
     {
         protected override int PetType => ModContent.ProjectileType<Projectiles.Pets.CynthianSerpent>();
@@ -71,8 +71,8 @@ namespace CalamityFandom.Content.Items.Pets
 namespace CalamityFandom.Content.Items.SummonItems
 {
     /// <summary>
-    /// Wiki: Astralination.txt — invoque Astrum Aureus dans l'Astral Infection la nuit ; non consommé.
-    /// (Comme l'Astral Chunk de Calamity, avec la nuit en plus.)
+    /// Wiki: Astralination.txt — summons Astrum Aureus in the Astral Infection at night; not consumed.
+    /// (Like Calamity's Astral Chunk, with the night requirement added.)
     /// </summary>
     public class Astralination : ModItem
     {
@@ -107,7 +107,7 @@ namespace CalamityFandom.Content.Items.SummonItems
 
 namespace CalamityFandom.Content.Buffs
 {
-    /// <summary>Buff d'un familier du wiki : garde le familier tant qu'il est actif.</summary>
+    /// <summary>Buff of a wiki pet: keeps the pet while it is active.</summary>
     public abstract class WikiPetBuff : ModBuff
     {
         protected abstract int PetType { get; }
@@ -132,7 +132,7 @@ namespace CalamityFandom.Content.Buffs
         protected override int PetType => ModContent.ProjectileType<Projectiles.Pets.GreenLizard>();
     }
 
-    /// <summary>[technique] Pas d'icône de buff sur le wiki : celle du lézard de compagnie de Terraria.</summary>
+    /// <summary>[technique] No buff icon on the wiki: the one of Terraria's pet lizard.</summary>
     public class InxieRatZeyBuff : WikiPetBuff
     {
         public override string Texture => "Terraria/Images/Buff_" + BuffID.PetLizard;
@@ -148,7 +148,7 @@ namespace CalamityFandom.Content.Buffs
 
 namespace CalamityFandom.Content.Projectiles.Pets
 {
-    /// <summary>Familier du wiki (image fixe, retournée selon le sens) : au sol ou volant.</summary>
+    /// <summary>Wiki pet (still image, flipped by direction): on the ground or flying.</summary>
     public abstract class WikiPet : ModProjectile
     {
         protected abstract int PetBuff { get; }
@@ -187,7 +187,7 @@ namespace CalamityFandom.Content.Projectiles.Pets
             float dist = Vector2.Distance(Projectile.Center, owner.Center);
             if (dist > 1600f)
                 Projectile.Center = owner.Center;
-            // Au sol, il vole aussi quand il est trop loin (comme les familiers de Terraria)
+            // On the ground, it also flies when too far away (like Terraria's pets)
             bool fly = Flying || dist > 500f || Projectile.ai[0] == 1f;
             Projectile.tileCollide = !fly;
             if (fly)

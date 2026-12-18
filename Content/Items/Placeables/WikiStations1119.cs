@@ -7,12 +7,12 @@ using Terraria.Localization;
 using Terraria.ModLoader;
 using Terraria.ObjectData;
 
-// Lot AI (19/11) : stations d'artisanat du wiki (recettes du wiki). Les recettes qui les demandent les trouvent par le nom
-// de l'objet (WikiRecipes : objet → tuile posée).
+// Batch AI (19/11): wiki crafting stations (wiki recipes). Recipes that require them find them by the item
+// name (WikiRecipes: item → placed tile).
 
 namespace CalamityFandom.Content.Items.Placeables
 {
-    /// <summary>Station du wiki : objet posable dont la tuile porte le même nom suivi de « Tile ».</summary>
+    /// <summary>Wiki station: placeable item whose tile has the same name followed by "Tile".</summary>
     public abstract class WikiStation : ModItem
     {
         protected abstract int TileType { get; }
@@ -29,7 +29,7 @@ namespace CalamityFandom.Content.Items.Placeables
         }
     }
 
-    /// <summary>Wiki: Bronze Smelter.txt — station 3 × 3 (mobilier Bronze), source de lumière ; « No value ».</summary>
+    /// <summary>Wiki: Bronze Smelter.txt — 3 × 3 station (Bronze furniture), light source; "No value".</summary>
     public class BronzeSmelter : WikiStation
     {
         protected override int TileType => ModContent.TileType<Tiles.BronzeSmelterTile>();
@@ -37,8 +37,8 @@ namespace CalamityFandom.Content.Items.Placeables
     }
 
     /// <summary>
-    /// Wiki: Scroll Press.txt — station 3 × 2 pour les parchemins, qui sert aussi de Loom, Sawmill, Dye Vat et de source
-    /// d'eau.
+    /// Wiki: Scroll Press.txt — 3 × 2 station for scrolls, which also works as a Loom, Sawmill, Dye Vat and water
+    /// source.
     /// </summary>
     public class ScrollPress : WikiStation
     {
@@ -47,9 +47,9 @@ namespace CalamityFandom.Content.Items.Placeables
     }
 
     /// <summary>
-    /// Wiki: Entropic Refiner.txt — station pour la Quark-Gluon Sludge et les Omnicidal Sludge Bars, qui sert aussi de Static
-    /// Refiner, de Crystal Ball et de source d'eau, de lave, de miel et de Shimmer. [technique] 4 × 4 cases comme l'image du
-    /// bloc posé (la page dit 3 × 3).
+    /// Wiki: Entropic Refiner.txt — station for Quark-Gluon Sludge and Omnicidal Sludge Bars, which also works as a Static
+    /// Refiner, a Crystal Ball and a source of water, lava, honey and Shimmer. [technique] 4 × 4 tiles like the image of the
+    /// placed block (the page says 3 × 3).
     /// </summary>
     public class EntropicRefiner : WikiStation
     {
@@ -57,7 +57,7 @@ namespace CalamityFandom.Content.Items.Placeables
         protected override int Rarity => ItemRarityID.Blue;
     }
 
-    /// <summary>Wiki: Advanced Void Condenser.txt — station 3 × 3 (mobilier Skylac), source de lumière ; rareté « C1 » → 0.</summary>
+    /// <summary>Wiki: Advanced Void Condenser.txt — 3 × 3 station (Skylac furniture), light source; rarity "C1" → 0.</summary>
     public class AdvancedVoidCondenser : WikiStation
     {
         protected override int TileType => ModContent.TileType<Tiles.AdvancedVoidCondenserTile>();
@@ -67,7 +67,7 @@ namespace CalamityFandom.Content.Items.Placeables
 
 namespace CalamityFandom.Content.Tiles
 {
-    /// <summary>Tuile d'une station du wiki (planche faite par tools/import_sprite.py --tile depuis l'image « (placed) »).</summary>
+    /// <summary>Tile of a wiki station (sheet made by tools/import_sprite.py --tile from the "(placed)" image).</summary>
     public abstract class WikiStationTile : ModTile
     {
         protected abstract int Width { get; }

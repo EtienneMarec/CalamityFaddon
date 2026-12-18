@@ -15,11 +15,11 @@ namespace CalamityFandom.Content.Items.Taming
 {
     /// Wiki: Fate.txt
     /// <summary>
-    /// Fate : récompense du Taming du Wall of Flesh (page Taming, sans page à elle). [validé 08/12, idée de l'utilisateur]
-    /// Calamity++ seulement (Full Fandom : souvenir sans effet) : la Rage et l'Adrénaline ne donnent plus de dégâts, pour
-    /// servir aux autres Taming. Rage : même durée, son bonus de dégâts devient une réduction des dégâts subis, de 35 % à
-    /// 60 % (linéaire entre le bonus de base et le bonus le plus fort possible). Adrénaline : son bonus de dégâts devient
-    /// autant de vitesse de déplacement et de temps de vol. Sprite de l'utilisateur (13/12, ankh, 40×40).
+    /// Fate: reward of the Wall of Flesh Taming (Taming page, no page of its own). [validé 08/12, the user's idea]
+    /// Calamity++ only (Full Fandom: keepsake with no effect): Rage and Adrenaline no longer give damage, so they
+    /// serve the other Tamings. Rage: same duration, its damage bonus becomes damage reduction, from 35% to
+    /// 60% (linear between the base bonus and the strongest possible bonus). Adrenaline: its damage bonus becomes
+    /// as much movement speed and flight time. The user's sprite (13/12, ankh, 40×40).
     /// </summary>
     public class Fate : ModItem
     {
@@ -39,7 +39,7 @@ namespace CalamityFandom.Content.Items.Taming
                 player.GetModPlayer<FatePlayer>().Active = true;
         }
 
-        // Full Fandom : souvenir (règle des récompenses du Taming sans page, 31/10)
+        // Full Fandom: keepsake (rule for Taming rewards without a page, 31/10)
         public override void ModifyTooltips(List<TooltipLine> tooltips)
         {
             if (!FandomMode.IsFull)
@@ -51,8 +51,8 @@ namespace CalamityFandom.Content.Items.Taming
 
     public class FatePlayer : ModPlayer
     {
-        /// <summary>Bonus de dégâts de la Rage de base (BalancingConstants.DefaultRageDamageBoost, interne à Calamity) et le
-        /// plus fort possible : + Shattered Community niveau 25 (0,25), Potato Cat (0,45), bonus de Shimmer (0,05).</summary>
+        /// <summary>Base Rage damage bonus (BalancingConstants.DefaultRageDamageBoost, internal to Calamity) and the
+        /// strongest possible: + Shattered Community level 25 (0.25), Potato Cat (0.45), Shimmer bonus (0.05).</summary>
         public const float BaseRage = 0.35f, MaxRage = 1.10f, BaseDR = 0.35f, MaxDR = 0.60f;
 
         public bool Active;
@@ -60,11 +60,11 @@ namespace CalamityFandom.Content.Items.Taming
 
         public override void ResetEffects() => Active = false;
 
-        /// <summary>Réduction des dégâts de la Rage avec Fate : 35 % au bonus de base, 60 % au plus fort, linéaire.</summary>
+        /// <summary>Rage damage reduction with Fate: 35% at the base bonus, 60% at the strongest, linear.</summary>
         public static float RageDR(float rageDamage) =>
             System.Math.Clamp(BaseDR + (rageDamage - BaseRage) * (MaxDR - BaseDR) / (MaxRage - BaseRage), 0f, 0.95f);
 
-        /// <summary>Bonus de dégâts de l'Adrénaline (Calamity + bonus du wiki), qui devient de la vitesse avec Fate.</summary>
+        /// <summary>Adrenaline damage bonus (Calamity + wiki bonuses), which becomes speed with Fate.</summary>
         private float AdrenalineBonus(CalamityPlayer cal) =>
             cal.GetAdrenalineDamage() + Player.GetModPlayer<RipperBoosterPlayer>().ExtraAdrenalineDamage;
 
@@ -86,7 +86,7 @@ namespace CalamityFandom.Content.Items.Taming
             Player.runAcceleration *= mult;
         }
 
-        // Temps de vol : pendant l'Adrénaline, les ailes s'usent (1 + bonus) fois moins vite
+        // Flight time: during Adrenaline, wings wear out (1 + bonus) times slower
         public override void PostUpdate()
         {
             var cal = Player.Calamity();
@@ -99,7 +99,7 @@ namespace CalamityFandom.Content.Items.Taming
         }
     }
 
-    /// <summary>Retire les bonus de dégâts de la Rage et de l'Adrénaline (CalamityUtils.ApplyRippersToDamage) avec Fate.</summary>
+    /// <summary>Removes the Rage and Adrenaline damage bonuses (CalamityUtils.ApplyRippersToDamage) with Fate.</summary>
     public class FateRippers : ModSystem
     {
         private delegate void OrigApply(CalamityPlayer mp, bool trueMelee, ref float damageMult);
@@ -117,7 +117,7 @@ namespace CalamityFandom.Content.Items.Taming
         }
     }
 
-    /// <summary>Le Wall of Flesh apprivoisé laisse Fate (page Taming).</summary>
+    /// <summary>The tamed Wall of Flesh leaves Fate (Taming page).</summary>
     public class FateDrop : GlobalNPC
     {
         public override bool AppliesToEntity(NPC entity, bool lateInstantiation) => entity.type == NPCID.WallofFlesh;

@@ -5,9 +5,9 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items
 {
     /// <summary>
-    /// Wiki: Dogscule.txt — objet d'avant le Hardmode ; « Using it will do nothing ». Vente : 1 cuivre.
-    /// [choix] Utilisable (balancement, sans effet), blanc (pas de rareté sur la page) ; la page ne dit pas d'où il vient :
-    /// pas de source.
+    /// Wiki: Dogscule.txt — pre-Hardmode item; "Using it will do nothing". Sells for 1 copper.
+    /// [choix] Usable (swing, no effect), white (no rarity on the page); the page does not say where it comes from:
+    /// no source.
     /// </summary>
     public class Dogscule : ModItem
     {

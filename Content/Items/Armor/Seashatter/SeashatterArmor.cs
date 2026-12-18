@@ -10,9 +10,9 @@ using Terraria.ID;
 using Terraria.Localization;
 using Terraria.ModLoader;
 
-// Seashatter armor (03/12) : 4 pièces, amélioration de la Mollusk armor (recettes du wiki, Aquatic Hypercomputer Vault).
-// Rendu porté : celui de la Mollusk armor de Calamity (le wiki n'a que les icônes et un aperçu, docs/SPRITES.md).
-// Choix : docs/decisions.md, « Seashatter armor ».
+// Seashatter armor (03/12): 4 pieces, upgrade of the Mollusk armor (wiki recipes, Aquatic Hypercomputer Vault).
+// Worn look: Calamity's Mollusk armor (the wiki only has the icons and a preview, docs/SPRITES.md).
+// Choices: docs/decisions.md, "Seashatter armor".
 
 namespace CalamityFandom.Content.Items.Armor.Seashatter
 {
@@ -21,7 +21,7 @@ namespace CalamityFandom.Content.Items.Armor.Seashatter
         protected override int Rarity => ItemRarityID.Lime;
         protected override int SellCopper => 100000;
 
-        /// <summary>Immergé : dans un liquide, ou avec la Sunken Lantern (page).</summary>
+        /// <summary>Submerged: in a liquid, or with the Sunken Lantern (page).</summary>
         public static bool Submerged(Player p) => p.wet || p.GetModPlayer<SeashatterPlayer>().Lantern;
 
         protected static bool IsSet(Item head, Item body, Item legs) =>
@@ -35,13 +35,13 @@ namespace CalamityFandom.Content.Items.Armor.Seashatter
     }
 
     /// <summary>
-    /// Wiki: Seashatter Armor.txt — ensemble (défense 45 avec la poitrine et les jambières, +15 % de dégâts, +13 % de
-    /// critique, +12 % de vitesse, nage libre, respiration infinie) ; touche du bonus d'ensemble : Sunken Lantern (sbire)
-    /// qui fait agir comme sous l'eau, onde de lumière toutes les 2-3 s (130 dégâts sans type, Shine 1 s), lumière d'une
-    /// Wisp in a Bottle mais vue réduite à un cercle d'environ 6 cases.
-    /// Conch Helmet : 9 défense, +16 % de dégâts, +1 % de critique ; ensemble : +15 % de vitesse d'attaque, critique × 0,75
-    /// (arrondi au-dessus), 3 ondes sonores (80) toutes les 4 s ; immergé : dégâts × 1,15, +10 % de vitesse, -8 défense,
-    /// -2 % de critique.
+    /// Wiki: Seashatter Armor.txt — set (45 defense with the chestplate and leggings, +15% damage, +13%
+    /// crit, +12% speed, free swimming, infinite breath); set bonus key: Sunken Lantern (minion)
+    /// that makes you act as if underwater, light wave every 2-3 s (130 typeless damage, Shine 1 s), light of a
+    /// Wisp in a Bottle but sight reduced to a circle of about 6 tiles.
+    /// Conch Helmet: 9 defense, +16% damage, +1% crit; set: +15% attack speed, crit × 0.75
+    /// (rounded up), 3 sound waves (80) every 4 s; submerged: damage × 1.15, +10% speed, -8 defense,
+    /// -2% crit.
     /// </summary>
     public class SeashatterConchHelmet : SeashatterPiece
     {
@@ -76,8 +76,8 @@ namespace CalamityFandom.Content.Items.Armor.Seashatter
     }
 
     /// <summary>
-    /// Snail Mask : 32 défense, +6 % de dégâts, +3 % de critique ; ensemble : +12 % de réduction des dégâts, +800 aggro,
-    /// -50 PV max, -15 % de dégâts reçus de dos ; immergé : +20 défense, -2 de régénération, -6 % de dégâts, -3 % de critique.
+    /// Snail Mask: 32 defense, +6% damage, +3% crit; set: +12% damage reduction, +800 aggro,
+    /// -50 max HP, -15% damage taken from behind; submerged: +20 defense, -2 regeneration, -6% damage, -3% crit.
     /// </summary>
     public class SeashatterSnailMask : SeashatterPiece
     {
@@ -112,7 +112,7 @@ namespace CalamityFandom.Content.Items.Armor.Seashatter
         }
     }
 
-    /// <summary>Breastplate : 26 défense, +8 % de dégâts et de critique, respiration infinie sous l'eau.</summary>
+    /// <summary>Breastplate: 26 defense, +8% damage and crit, infinite breath underwater.</summary>
     public class SeashatterBreastplate : SeashatterPiece
     {
         protected override EquipType Slot => EquipType.Body;
@@ -127,7 +127,7 @@ namespace CalamityFandom.Content.Items.Armor.Seashatter
         }
     }
 
-    /// <summary>Leggings (« Scalecrosses » dans l'infobox) : 19 défense, +7 % de dégâts, +5 % de critique, +12 % de vitesse, nage libre.</summary>
+    /// <summary>Leggings ("Scalecrosses" in the infobox): 19 defense, +7% damage, +5% crit, +12% speed, free swimming.</summary>
     public class SeashatterLeggings : SeashatterPiece
     {
         protected override EquipType Slot => EquipType.Legs;
@@ -173,12 +173,12 @@ namespace CalamityFandom.Content.Items.Armor.Seashatter
             if (Lantern)
             {
                 Player.AddBuff(ModContent.BuffType<SunkenLanternBuff>(), 2);
-                // Vue réduite à un petit cercle (comme l'Obstructed du jeu)
+                // Sight reduced to a small circle (like the game's Obstructed)
                 Player.headcovered = true;
                 if (Player.whoAmI == Main.myPlayer && Player.ownedProjectileCounts[lantern] == 0)
                     Projectile.NewProjectile(Player.GetSource_FromThis("SeashatterSet"), Player.Center, Vector2.Zero, lantern, 130, 0f, Player.whoAmI);
             }
-            // Conch : 3 ondes sonores toutes les 4 s vers les ennemis proches
+            // Conch: 3 sound waves every 4 s towards nearby enemies
             if (Conch && Player.whoAmI == Main.myPlayer && ++waveTimer >= 240)
             {
                 NPC target = Player.Center.ClosestNPCAt(600f);
@@ -190,14 +190,14 @@ namespace CalamityFandom.Content.Items.Armor.Seashatter
             }
         }
 
-        // Conch : « Critical strikes are 25% less often » (× 0,75, arrondi au-dessus)
+        // Conch: "Critical strikes are 25% less often" (× 0.75, rounded up)
         public override void ModifyWeaponCrit(Item item, ref float crit)
         {
             if (Conch)
                 crit = MathF.Ceiling(crit * 0.75f);
         }
 
-        // Snail Mask : -15 % des coups reçus de dos
+        // Snail Mask: -15% of hits taken from behind
         public override void ModifyHurt(ref Player.HurtModifiers modifiers)
         {
             if (Snail && modifiers.HitDirection != 0 && modifiers.HitDirection == Player.direction)
@@ -214,7 +214,7 @@ namespace CalamityFandom.Content.Items.Armor.Seashatter
         }
     }
 
-    /// <summary>Sunken Lantern : flotte au-dessus du joueur, éclaire, onde de lumière toutes les 2-3 s (130, Shine 1 s).</summary>
+    /// <summary>Sunken Lantern: floats above the player, gives light, light wave every 2-3 s (130, Shine 1 s).</summary>
     public class SunkenLantern : ModProjectile
     {
         public override void SetStaticDefaults() => ProjectileID.Sets.MinionShot[Type] = false;
@@ -241,7 +241,7 @@ namespace CalamityFandom.Content.Items.Armor.Seashatter
             Projectile.timeLeft = 2;
             Vector2 home = owner.Center + new Vector2(-owner.direction * 30f, -50f + (float)Math.Sin(Main.GameUpdateCount / 20f) * 4f);
             Projectile.Center = Vector2.Lerp(Projectile.Center, home, 0.15f);
-            // Lumière d'une Wisp in a Bottle
+            // Light of a Wisp in a Bottle
             Lighting.AddLight(Projectile.Center, 0.9f, 1.1f, 1.4f);
             if (Projectile.owner == Main.myPlayer && --Projectile.ai[0] <= 0f)
             {
@@ -253,7 +253,7 @@ namespace CalamityFandom.Content.Items.Armor.Seashatter
         }
     }
 
-    /// <summary>Onde de lumière bleutée : anneau qui grandit (12 cases), 130 dégâts sans type ni critique, ennemis éclairés 1 s.</summary>
+    /// <summary>Bluish light wave: growing ring (12 tiles), 130 damage with no type or crit, enemies lit for 1 s.</summary>
     public class SunkenLanternWave : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -295,7 +295,7 @@ namespace CalamityFandom.Content.Items.Armor.Seashatter
         public override bool PreDraw(ref Color lightColor) => false;
     }
 
-    /// <summary>Onde sonore du Conch Helmet : 80 dégâts sans type ni critique.</summary>
+    /// <summary>Conch Helmet sound wave: 80 damage with no type or crit.</summary>
     public class SeashatterSoundWave : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -322,7 +322,7 @@ namespace CalamityFandom.Content.Items.Armor.Seashatter
         public override void ModifyHitNPC(NPC target, ref NPC.HitModifiers modifiers) => modifiers.DisableCrit();
     }
 
-    /// <summary>« Shine » sur les ennemis : éclairés 1 s.</summary>
+    /// <summary>"Shine" on enemies: lit for 1 s.</summary>
     public class SeashatterShineNPC : GlobalNPC
     {
         public int Shine;

@@ -15,14 +15,14 @@ using Terraria.GameInput;
 using Terraria.ID;
 using Terraria.ModLoader;
 
-// Lot du 01/12 (11) : coverings du wiki : Determination Breaker, Brain of the Legendary, Jewel Core, Void Artifact, Butcher's
-// Glove. Sources absentes : l'Esserwyrm (Jewel Core).
+// Batch of 01/12 (11): wiki coverings: Determination Breaker, Brain of the Legendary, Jewel Core, Void Artifact, Butcher's
+// Glove. Missing sources: the Esserwyrm (Jewel Core).
 
 namespace CalamityFandom.Content.Items.Accessories.Lot1201
 {
     /// <summary>
-    /// Wiki: Determination Breaker.txt (contenu historique, recette du wiki) — plus d'invincibilité après un coup ; toucher la
-    /// lave tue d'un coup.
+    /// Wiki: Determination Breaker.txt (historical content, wiki recipe) — no more invincibility after a hit; touching
+    /// lava kills instantly.
     /// </summary>
     public class DeterminationBreaker : ModItem
     {
@@ -40,10 +40,10 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1201
     }
 
     /// <summary>
-    /// Wiki: Brain of the Legendary.txt (contenu historique) — +25 défense, +20 % dégâts, +25 % réduction des dégâts, Rage +2 s,
-    /// +20 % vie max, +50 % vitesse de minage, +4 sbires, les sbires ont 5 % de chances de Confused, +40 % dégâts d'invocation,
-    /// des Little Blood Demons (40 dégâts de contact) pour chaque place de sbire, dégâts de l'Adrénaline +20 %.
-    /// [choix] Un Little Blood Demon par place de sbire maximale (« for every minion slot »), qui ne prend pas de place ; ils tournent autour du joueur et foncent sur l'ennemi le plus proche.
+    /// Wiki: Brain of the Legendary.txt (historical content) — +25 defense, +20% damage, +25% damage reduction, Rage +2 s,
+    /// +20% max life, +50% mining speed, +4 minions, minions have a 5% chance of Confused, +40% summon damage,
+    /// Little Blood Demons (40 contact damage) for each minion slot, Adrenaline damage +20%.
+    /// [choix] One Little Blood Demon per max minion slot ("for every minion slot"), which takes no slot; they circle the player and rush at the nearest enemy.
     /// </summary>
     public class BrainoftheLegendary : ModItem
     {
@@ -77,7 +77,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1201
         }
     }
 
-    /// <summary>Wiki: Jewel Core.txt (contenu historique) — 20 % de chances d'Evercold 3 s à chaque attaque. Lâché par l'Esserwyrm (TODO).</summary>
+    /// <summary>Wiki: Jewel Core.txt (historical content) — 20% chance of Evercold 3 s on each attack. Dropped by the Esserwyrm (TODO).</summary>
     public class JewelCore : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;
@@ -94,10 +94,10 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1201
     }
 
     /// <summary>
-    /// Wiki: Void Artifact.txt (contenu historique) — +100 % vie max, les « elementals » ne l'attaquent plus, un allié (Void Man)
-    /// lance des orbes du vide qui infligent Nullified (= Envoidment) 3 s. [choix] « Elementals » : les Granite Elementals, Sand
-    /// Elementals et Cosmic Elementals ne lui font plus de dégâts ; le « double xp » de la prose ne correspond à rien dans
-    /// Terraria (pas fait) ; orbe toutes les 40 images à 200 dégâts.
+    /// Wiki: Void Artifact.txt (historical content) — +100% max life, "elementals" no longer attack them, an ally (Void Man)
+    /// throws void orbs that inflict Nullified (= Envoidment) 3 s. [choix] "Elementals": Granite Elementals, Sand
+    /// Elementals and Cosmic Elementals no longer deal damage to them; the prose's "double xp" matches nothing in
+    /// Terraria (not done); an orb every 40 frames at 200 damage.
     /// </summary>
     public class VoidArtifact : ModItem
     {
@@ -120,13 +120,13 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1201
     }
 
     /// <summary>
-    /// Wiki: Butcher's Glove.txt — un coup de mêlée fait saigner 3 s (30 PV/s) ; chaque coup ajoute au saignement jusqu'à un
-    /// seuil (150 de base) ; au seuil, explosion sanguine (8 blocs, traverse tout, 150 dégâts fixes, puis le reste du saignement
-    /// × 1,5 d'un coup) ; plus l'arme est lente, plus le saignement est fort et le seuil bas. Touche « Machete » : machette sur
-    /// une chaîne (peu de gravité, ne blesse pas) ; elle tire le joueur vers ce qu'elle touche ; sur un ennemi, il le traverse et
-    /// provoque une explosion plus forte (12 blocs, 750 × bonus de mêlée, Vulnerability Hex 2 s) ; maintenir jusqu'à 2 s
-    /// augmente dégâts, durée et vitesse ; rappuyer la ramène ; au retour, Weak Hands 2 s (plus de machette). Revengeance.
-    /// [choix] Saignement par coup = 30 × (temps d'utilisation / 20) ; seuil = 150 × 20 / temps d'utilisation (au moins 60).
+    /// Wiki: Butcher's Glove.txt — a melee hit causes bleeding for 3 s (30 HP/s); each hit adds to the bleeding up to a
+    /// threshold (150 base); at the threshold, blood explosion (8 blocks, goes through everything, 150 fixed damage, then the rest of the bleeding
+    /// × 1.5 at once); the slower the weapon, the stronger the bleeding and the lower the threshold. "Machete" key: machete on
+    /// a chain (little gravity, does not hurt); it pulls the player towards what it touches; on an enemy, the player goes through it and
+    /// causes a stronger explosion (12 blocks, 750 × melee bonus, Vulnerability Hex 2 s); holding up to 2 s
+    /// increases damage, duration and speed; pressing again brings it back; on return, Weak Hands 2 s (no more machete). Revengeance.
+    /// [choix] Bleeding per hit = 30 × (use time / 20); threshold = 150 × 20 / use time (at least 60).
     /// </summary>
     public class ButchersGlove : ModItem
     {
@@ -194,7 +194,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1201
 
         public override bool CanBeHitByNPC(NPC npc, ref int cooldownSlot)
         {
-            // Void Artifact : les « elementals » ne l'attaquent plus
+            // Void Artifact: "elementals" no longer attack them
             if (Void && (npc.type is NPCID.GraniteFlyer or NPCID.SandElemental || npc.type == ModContent.NPCType<Legacy.NPCs.NormalNPCs.CosmicElemental>()))
                 return false;
             return true;
@@ -222,7 +222,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1201
             int machete = ModContent.ProjectileType<ButcherMachete>();
             if (MacheteKey.JustPressed && Player.ownedProjectileCounts[machete] > 0)
             {
-                // Rappuyer : la machette revient tout de suite
+                // Pressing again: the machete comes back at once
                 foreach (Projectile p in Main.ActiveProjectiles)
                     if (p.owner == Player.whoAmI && p.type == machete)
                         p.ai[0] = 2f;
@@ -240,7 +240,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1201
         }
     }
 
-    /// <summary>Saignement du Butcher's Glove : s'accumule jusqu'au seuil, puis explosion sanguine.</summary>
+    /// <summary>Butcher's Glove bleeding: builds up to the threshold, then blood explosion.</summary>
     public class ButcherBleed : GlobalNPC
     {
         public override bool InstancePerEntity => true;
@@ -277,7 +277,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1201
         }
     }
 
-    /// <summary>Explosion sanguine (ai[0] = rayon ; ai[1] = 1 : la forte, avec Vulnerability Hex).</summary>
+    /// <summary>Blood explosion (ai[0] = radius; ai[1] = 1: the strong one, with Vulnerability Hex).</summary>
     public class ButcherSanguineExplosion : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -313,7 +313,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1201
         }
     }
 
-    /// <summary>Machette sur une chaîne : ai[0] = 0 lancée, 1 accrochée (bloc), 2 retour ; ai[1] = puissance (1 à 2).</summary>
+    /// <summary>Machete on a chain: ai[0] = 0 thrown, 1 hooked (block), 2 returning; ai[1] = power (1 to 2).</summary>
     public class ButcherMachete : ModProjectile
     {
         public override string Texture => "Terraria/Images/Item_" + ItemID.BladeofGrass;
@@ -346,7 +346,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1201
                         Projectile.ai[0] = 2f;
                     break;
                 case 1:
-                    // Accrochée à un bloc : tire le joueur comme un grappin
+                    // Hooked to a block: pulls the player like a grappling hook
                     Projectile.velocity = Vector2.Zero;
                     p.velocity = p.DirectionTo(Projectile.Center) * 16f;
                     p.fallStart = (int)(p.position.Y / 16f);
@@ -378,7 +378,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1201
 
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone)
         {
-            // Sur un ennemi : le joueur est lancé à travers lui, forte explosion sanguine
+            // On an enemy: the player is thrown through it, strong blood explosion
             Player p = Owner;
             p.velocity = p.DirectionTo(target.Center) * 24f;
             p.immune = true;
@@ -399,7 +399,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1201
         }
     }
 
-    /// <summary>Little Blood Demon : tourne autour du joueur et fonce sur l'ennemi proche (contact 40) ; ne prend pas de place de sbire.</summary>
+    /// <summary>Little Blood Demon: circles the player and rushes at the nearby enemy (contact 40); takes no minion slot.</summary>
     public class LittleBloodDemon : ModProjectile
     {
         public override void SetStaticDefaults() => ProjectileID.Sets.MinionTargettingFeature[Type] = true;
@@ -441,7 +441,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1201
         }
     }
 
-    /// <summary>Void Man (Void Artifact) : flotte près du joueur et lance des orbes du vide (Nullified / Envoidment 3 s).</summary>
+    /// <summary>Void Man (Void Artifact): floats near the player and throws void orbs (Nullified / Envoidment 3 s).</summary>
     public class VoidManAlly : LittleBloodDemon
     {
         protected override bool Keep(CoveringsPlayer1201 mp) => mp.Void;
@@ -500,7 +500,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1201
 
 namespace CalamityFandom.Content.Buffs
 {
-    /// <summary>Weak Hands (Butcher's Glove) : plus de machette pendant 2 s.</summary>
+    /// <summary>Weak Hands (Butcher's Glove): no more machete for 2 s.</summary>
     public class WeakHands : ModBuff
     {
         public override string Texture => "Terraria/Images/Buff_" + BuffID.Weak;
@@ -513,8 +513,8 @@ namespace CalamityFandom.Content.Buffs
     }
 
     /// <summary>
-    /// Wiki: Envoidment.txt (« Nullified » du Void Artifact) — défense et réduction des dégâts à 0 ; après 3 s, perte de vie
-    /// qui monte d'un point par image (1 PV/s au départ, 900 PV/s au plus après 15 s).
+    /// Wiki: Envoidment.txt (Void Artifact's "Nullified") — defense and damage reduction at 0; after 3 s, life loss
+    /// that rises by one point per frame (1 HP/s at first, 900 HP/s at most after 15 s).
     /// </summary>
     public class Envoidment : WikiDebuff
     {

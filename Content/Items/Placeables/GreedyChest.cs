@@ -17,12 +17,12 @@ using Terraria.ModLoader.IO;
 namespace CalamityFandom.Content.Items.Placeables
 {
     /// <summary>
-    /// Wiki: Greedy Chest.txt — piège post-Moon Lord vendu par le Snowman : clic droit sur un coffre avec l'objet en main
-    /// pour l'y poser. À la prochaine ouverture, un Greedy Mimic mord le joueur, qui perd 25 % de ses pièces, mises dans le
-    /// coffre. On l'enlève avec les Wire Cutters ; le coffre ne s'ouvre pas tant que le mimic est là. Rareté 15, 20 or.
-    /// [choix] Le piège reste jusqu'aux Wire Cutters : chaque ouverture fait mordre le mimic (« il revient souvent ») et
-    /// referme le coffre ; pièces de l'inventaire seulement (pas des tirelires) ; la morsure ne blesse pas. Les Wire Cutters
-    /// rendent la Greedy Chest. Le Greedy Mimic n'a pas de page : dessiné avec le Mimic de Terraria, teinté d'or.
+    /// Wiki: Greedy Chest.txt — post-Moon Lord trap sold by the Snowman: right-click a chest with the item in hand
+    /// to set it there. On the next opening, a Greedy Mimic bites the player, who loses 25% of their coins, put in the
+    /// chest. It is removed with the Wire Cutters; the chest does not open while the mimic is there. Rarity 15, 20 gold.
+    /// [choix] The trap stays until the Wire Cutters: each opening makes the mimic bite ("it often comes back") and
+    /// closes the chest; inventory coins only (not piggy banks); the bite does no damage. The Wire Cutters
+    /// give back the Greedy Chest. The Greedy Mimic has no page: drawn with Terraria's Mimic, tinted gold.
     /// </summary>
     public class GreedyChest : ModItem
     {
@@ -41,7 +41,7 @@ namespace CalamityFandom.Content.Items.Placeables
         }
     }
 
-    /// <summary>Clic droit sur un coffre avec la Greedy Chest en main : pose le piège.</summary>
+    /// <summary>Right-click on a chest with the Greedy Chest in hand: sets the trap.</summary>
     public class GreedyChestTile : GlobalTile
     {
         public override void RightClick(int i, int j, int type)
@@ -59,7 +59,7 @@ namespace CalamityFandom.Content.Items.Placeables
         }
     }
 
-    /// <summary>Wire Cutters sur un coffre piégé : enlève le piège et rend la Greedy Chest.</summary>
+    /// <summary>Wire Cutters on a trapped chest: removes the trap and gives back the Greedy Chest.</summary>
     public class GreedyChestCutters : GlobalItem
     {
         public override bool AppliesToEntity(Item entity, bool lateInstantiation) => entity.type == ItemID.WireCutter;
@@ -81,7 +81,7 @@ namespace CalamityFandom.Content.Items.Placeables
         }
     }
 
-    /// <summary>Ouverture d'un coffre piégé : morsure, 25 % des pièces dans le coffre, coffre refermé.</summary>
+    /// <summary>Opening a trapped chest: bite, 25% of the coins into the chest, chest closed.</summary>
     public class GreedyChestPlayer : ModPlayer
     {
         public Point16 JustArmed = Point16.NegativeOne;
@@ -96,7 +96,7 @@ namespace CalamityFandom.Content.Items.Placeables
             Point16 top = new Point16(chest.x, chest.y);
             if (JustArmed == top)
             {
-                // Le clic qui pose le piège a aussi ouvert le coffre : on le referme sans mordre
+                // The click that sets the trap also opened the chest: close it without biting
                 JustArmed = Point16.NegativeOne;
                 Close();
                 return;
@@ -152,14 +152,14 @@ namespace CalamityFandom.Content.Items.Placeables
                     if (Main.netMode == NetmodeID.MultiplayerClient)
                         NetMessage.SendData(MessageID.SyncChestItem, -1, -1, null, index, slot);
                 }
-                // Coffre plein : les pièces qui ne rentrent pas tombent au pied du coffre
+                // Chest full: the coins that do not fit drop at the foot of the chest
                 if (amount > 0)
                     Item.NewItem(Player.GetSource_FromThis(), at, types[c], amount);
             }
         }
     }
 
-    /// <summary>Coffres piégés (sauvegardés avec le monde, synchronisés en multijoueur).</summary>
+    /// <summary>Trapped chests (saved with the world, synced in multiplayer).</summary>
     public class GreedyChestSystem : ModSystem
     {
         public static HashSet<Point16> Trapped { get; } = new();
@@ -227,7 +227,7 @@ namespace CalamityFandom.Content.Items.Placeables
         }
     }
 
-    /// <summary>Morsure du Greedy Mimic : le Mimic de Terraria, doré, qui surgit du coffre et claque des dents (1/2 s).</summary>
+    /// <summary>Greedy Mimic bite: Terraria's Mimic, golden, popping out of the chest and snapping its teeth (1/2 s).</summary>
     public class GreedyMimicBite : ModProjectile
     {
         public override string Texture => "Terraria/Images/NPC_" + NPCID.Mimic;

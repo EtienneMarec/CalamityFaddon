@@ -5,9 +5,9 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Accessories
 {
     /// <summary>
-    /// Wiki: Icicle Ring.txt — la vie baisse de 15 PV/s jusqu'au tiers de la vie maximale (arrondi au-dessus) ; en échange,
-    /// les sorts ne coûtent plus de mana et la magie fait 50 % de dégâts en plus. Lâché à 1 % par les Frost Imps.
-    /// TODO : Frost Imp (ennemi inventé, pas encore créé) : l'anneau n'a pas encore de source.
+    /// Wiki: Icicle Ring.txt — life drops by 15 HP/s down to a third of max life (rounded up); in exchange,
+    /// spells no longer cost mana and magic deals 50% more damage. Dropped at 1% by Frost Imps.
+    /// TODO: Frost Imp (invented enemy, not created yet): the ring has no source yet.
     /// </summary>
     public class IcicleRing : ModItem
     {
@@ -38,7 +38,7 @@ namespace CalamityFandom.Content.Items.Accessories
 
         public override void UpdateBadLifeRegen()
         {
-            // 15 PV/s tant que la vie dépasse le tiers de la vie maximale
+            // 15 HP/s while life is above a third of max life
             if (!Active || Player.statLife <= (Player.statLifeMax2 + 2) / 3)
                 return;
             if (Player.lifeRegen > 0)

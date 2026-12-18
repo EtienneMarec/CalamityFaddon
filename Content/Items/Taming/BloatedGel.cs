@@ -19,13 +19,13 @@ namespace CalamityFandom.Content.Items.Taming
 {
     /// Wiki: Bloated Gel.txt
     /// <summary>
-    /// Bloated Gel : récompense du Taming de King Slime (page Taming, sans page à elle). [validé 09/12, idée de
-    /// l'utilisateur] Calamity++ seulement (Full Fandom : souvenir sans effet) : accessoire « spectateur » pour le
-    /// multijoueur. Les boss (et leurs morceaux, sbires et projectiles) font comme si le joueur n'existait pas, et il ne
-    /// peut pas les toucher. Pas les événements ni les ennemis ordinaires. Garde-fous contre le « support » : état figé
-    /// pendant tout un combat, équipe à part (6, invisible) pendant le combat, soin du Spectre bloqué entre spectateurs et
-    /// combattants, PvP coupé, le spectateur ne compte pas dans la vie des boss. Voir SpectatorSystem.
-    /// Sprite de l'utilisateur (13/12, 38×36, pas de rendu porté).
+    /// Bloated Gel: reward of the King Slime Taming (Taming page, no page of its own). [validé 09/12, the
+    /// user's idea] Calamity++ only (Full Fandom: keepsake with no effect): "spectator" accessory for
+    /// multiplayer. Bosses (and their parts, minions and projectiles) act as if the player did not exist, and the player
+    /// cannot hit them. Not events or ordinary enemies. Safeguards against "support": state frozen
+    /// for a whole fight, separate team (6, invisible) during the fight, Spectre healing blocked between spectators and
+    /// fighters, PvP off, the spectator does not count in boss life. See SpectatorSystem.
+    /// The user's sprite (13/12, 38×36, no worn look).
     /// </summary>
     public class BloatedGel : ModItem
     {
@@ -46,13 +46,13 @@ namespace CalamityFandom.Content.Items.Taming
                 player.GetModPlayer<SpectatorPlayer>().Wants = true;
         }
 
-        // Full Fandom : souvenir (règle des récompenses du Taming sans page, 31/10)
+        // Full Fandom: keepsake (rule for Taming rewards without a page, 31/10)
         public override void ModifyTooltips(List<TooltipLine> tooltips)
         {
             if (!FandomMode.IsFull)
             {
-                // [choix 11/12] État affiché pendant un combat, pour savoir si la gelée agit (retour du 11/12)
-                // [choix 13/12] avec ce qui tient le combat : le boss, ou le temps qui reste après son départ (retour du 13/12)
+                // [choix 11/12] State shown during a fight, to know whether the gel is working (feedback of 11/12)
+                // [choix 13/12] with what holds the fight: the boss, or the time left after it leaves (feedback of 13/12)
                 if (SpectatorSystem.Locked)
                 {
                     bool on = Main.LocalPlayer.GetModPlayer<SpectatorPlayer>().Spectating;
@@ -82,12 +82,12 @@ namespace CalamityFandom.Content.Items.Taming
 
     public class SpectatorPlayer : ModPlayer
     {
-        /// <summary>Bloated Gel portée ce tick (Calamity++).</summary>
+        /// <summary>Bloated Gel worn this tick (Calamity++).</summary>
         public bool Wants;
-        /// <summary>Spectateur effectif : suit Wants hors combat, figé pendant un combat. Décidé par le client du joueur,
-        /// synchronisé.</summary>
+        /// <summary>Effective spectator: follows Wants outside fights, frozen during a fight. Decided by the player's client,
+        /// synced.</summary>
         public bool Spectating;
-        /// <summary>Équipe d'avant le combat, rendue à la fin (chaque machine garde la sienne).</summary>
+        /// <summary>Team from before the fight, restored at the end (each machine keeps its own).</summary>
         public int SavedTeam = -1;
 
         public override void ResetEffects() => Wants = false;
@@ -96,8 +96,8 @@ namespace CalamityFandom.Content.Items.Taming
         {
             if (Player.whoAmI != Main.myPlayer)
                 return;
-            // [validé 09/12] État figé pendant tout un combat (et quelques secondes après : changements de phase, boss qui
-            // en appelle un autre), pour qu'on ne puisse pas changer de rôle au milieu
+            // [validé 09/12] State frozen for a whole fight (and a few seconds after: phase changes, a boss that
+            // summons another), so roles cannot be switched midway
             if (!SpectatorSystem.Locked)
                 Spectating = Wants;
         }
@@ -110,7 +110,7 @@ namespace CalamityFandom.Content.Items.Taming
                 return true;
             if (proj.hostile && SpectatorSystem.FromBoss(proj))
                 return false;
-            // PvP coupé pour le spectateur (les deux sens)
+            // PvP off for the spectator (both ways)
             return !(proj.friendly && proj.owner != Player.whoAmI && proj.owner < Main.maxPlayers);
         }
 
@@ -137,7 +137,7 @@ namespace CalamityFandom.Content.Items.Taming
             p.Send(toWho, fromWho);
         }
 
-        /// <summary>Reçu : client -> serveur (relayé aux autres), ou serveur -> clients.</summary>
+        /// <summary>Received: client -> server (relayed to the others), or server -> clients.</summary>
         public static void Receive(BinaryReader reader, int whoAmI)
         {
             int who = reader.ReadByte();
@@ -151,7 +151,7 @@ namespace CalamityFandom.Content.Items.Taming
         }
     }
 
-    /// <summary>Marque les PNJ et projectiles nés d'un boss (sbires, mains, projectiles), synchronisée avec le PNJ.</summary>
+    /// <summary>Tags NPCs and projectiles spawned by a boss (minions, hands, projectiles), synced with the NPC.</summary>
     public class SpectatorNPC : GlobalNPC
     {
         public override bool InstancePerEntity => true;
@@ -183,9 +183,9 @@ namespace CalamityFandom.Content.Items.Taming
         public override void OnSpawn(Projectile projectile, IEntitySource source)
         {
             FromBoss = SpectatorSystem.SourceIsBoss(source);
-            // Soin du Spectre (Spirit Heal, ai[0] = joueur soigné) : pas entre un spectateur et un combattant pendant un
-            // combat ; le soin revient à celui qui l'a produit. Le Spectre ne regarde pas les équipes quand personne n'a
-            // le PvP, d'où ce cas à part.
+            // Spectre healing (Spirit Heal, ai[0] = healed player): not between a spectator and a fighter during a
+            // fight; the healing goes back to whoever produced it. The Spectre ignores teams when nobody has
+            // PvP on, hence this special case.
             if (projectile.type == ProjectileID.SpiritHeal && SpectatorSystem.Locked)
             {
                 int target = (int)projectile.ai[0];
@@ -201,26 +201,26 @@ namespace CalamityFandom.Content.Items.Taming
     }
 
     /// <summary>
-    /// Combat de boss en cours, équipe des spectateurs, et crochets qui rendent les spectateurs invisibles aux boss : pendant
-    /// la mise à jour d'un PNJ de boss (ou d'un de ses projectiles), les spectateurs sont marqués morts, ce que toutes les
-    /// IA (Terraria, Calamity, autres mods) savent ignorer : ciblage, debuffs de zone, départ du boss s'il ne reste
-    /// personne.
+    /// Boss fight in progress, spectator team, and hooks that make spectators invisible to bosses: during
+    /// the update of a boss NPC (or one of its projectiles), spectators are marked dead, which every
+    /// AI (Terraria, Calamity, other mods) knows how to ignore: targeting, area debuffs, the boss leaving when nobody
+    /// is left.
     /// </summary>
     public class SpectatorSystem : ModSystem
     {
-        /// <summary>[validé 09/12] Équipe à part des spectateurs (Terraria en a 6, de 0 à 5) ; blanche comme « aucune ».</summary>
+        /// <summary>[validé 09/12] Separate team for spectators (Terraria has 6, from 0 to 5); white like "none".</summary>
         public const int Team = 6;
-        /// <summary>[choix 13/12] Le verrou dure encore 2 s après le dernier boss (phases, boss qui en appelle un autre) ;
-        /// 5 s avant le retour du 13/12, qui trouvait la fin trop lente.</summary>
+        /// <summary>[choix 13/12] The lock lasts 2 more seconds after the last boss (phases, a boss that summons another);
+        /// 5 s before the feedback of 13/12, which found the end too slow.</summary>
         public const int GraceTicks = 120;
-        /// <summary>[choix 13/12] Un boss ne tient le combat que si un combattant (vivant, sans la gelée) est à moins de
-        /// 6000 px (375 blocs) : un boss qui s'en va (jour, joueurs morts, joueurs partis loin) ne bloque plus.</summary>
+        /// <summary>[choix 13/12] A boss only holds the fight if a fighter (alive, without the gel) is within
+        /// 6000 px (375 blocks): a boss that leaves (day, dead players, players gone far away) no longer blocks.</summary>
         public const float EngageRange = 6000f;
 
         public static bool Locked => graceTimer > 0;
-        /// <summary>Ticks restants du verrou (infobulle).</summary>
+        /// <summary>Ticks left on the lock (tooltip).</summary>
         public static int GraceLeft => graceTimer;
-        /// <summary>Nom du boss qui tient le combat ce tick, null pendant le délai qui suit (infobulle).</summary>
+        /// <summary>Name of the boss holding the fight this tick, null during the delay that follows (tooltip).</summary>
         public static string FightCause;
         private static int graceTimer;
         private static int spectators;
@@ -228,7 +228,7 @@ namespace CalamityFandom.Content.Items.Taming
         private static int draedonType = -1;
         private static readonly bool[] savedDead = new bool[Main.maxPlayers + 1];
 
-        /// <summary>Mini-boss d'événements (pas concernés, demande du 09/12).</summary>
+        /// <summary>Event mini-bosses (not affected, request of 09/12).</summary>
         private static readonly HashSet<int> EventBosses = new()
         {
             NPCID.MourningWood, NPCID.Pumpking, NPCID.Everscream, NPCID.SantaNK1, NPCID.IceQueen, NPCID.HeadlessHorseman,
@@ -261,7 +261,7 @@ namespace CalamityFandom.Content.Items.Taming
                 Array.Resize(ref Main.teamColor, Team);
         }
 
-        // Pas de combat hérité d'un autre monde
+        // No fight carried over from another world
         public override void ClearWorld()
         {
             graceTimer = 0;
@@ -274,20 +274,20 @@ namespace CalamityFandom.Content.Items.Taming
                 draedonType = draedon.Type;
         }
 
-        /// <summary>PNJ de boss : boss, compté comme boss, morceau (realLife) ou, pendant le combat seulement, né d'un boss ;
-        /// jamais pendant la Boss Rush ni pour les événements.</summary>
+        /// <summary>Boss NPC: a boss, counted as a boss, a part (realLife) or, during the fight only, spawned by a boss;
+        /// never during the Boss Rush nor for events.</summary>
         public static bool IsBossNPC(NPC npc) => IsBossNPC(npc, 0, Locked);
 
         /// <summary>
-        /// Ce qui fait durer le combat : les boss eux-mêmes et leurs morceaux, pas les PNJ qu'ils ont fait naître. [technique,
-        /// retour du 11/12] Avant, les slimes de King Slime restés après sa mort comptaient : le combat ne finissait jamais,
-        /// et l'état du porteur restait figé (actif après avoir retiré la gelée, inactif après l'avoir mise).
+        /// What makes the fight last: the bosses themselves and their parts, not the NPCs they spawned. [technique,
+        /// feedback of 11/12] Before, King Slime's slimes left after its death counted: the fight never ended,
+        /// and the wearer's state stayed frozen (active after removing the gel, inactive after putting it on).
         /// </summary>
         public static bool IsFightNPC(NPC npc) => IsBossNPC(npc, 0, false) && !TamingLeave.IsLeaving(npc) && Engaged(npc);
 
         /// <summary>
-        /// [technique, retour du 13/12] Un boss apprivoisé qui part (jusqu'à 6 s d'animation), ou un boss qui fuit ou attend
-        /// loin de tout combattant, faisait durer le combat bien après sa vraie fin.
+        /// [technique, feedback of 13/12] A tamed boss leaving (up to 6 s of animation), or a boss fleeing or waiting
+        /// far from every fighter, made the fight last long after its real end.
         /// </summary>
         private static bool Engaged(NPC npc)
         {
@@ -343,8 +343,8 @@ namespace CalamityFandom.Content.Items.Taming
                 bool inTeam = sp.Spectating && Locked;
                 if (sp.Spectating)
                     spectators++;
-                // [validé 09/12] Pendant un combat, le spectateur passe dans une équipe à part : les effets d'équipe (boosters
-                // Nebula, soins et buffs des autres mods) ne vont plus de lui aux combattants ni l'inverse
+                // [validé 09/12] During a fight, the spectator moves to a separate team: team effects (Nebula
+                // boosters, healing and buffs from other mods) no longer go from them to the fighters or the reverse
                 if (inTeam && p.team != Team)
                 {
                     sp.SavedTeam = p.team;
@@ -361,7 +361,7 @@ namespace CalamityFandom.Content.Items.Taming
         private static bool TeamChangeAllowed(On_Player.orig_TeamChangeAllowed orig, Player self) =>
             orig(self) && !(self.GetModPlayer<SpectatorPlayer>().Spectating && Locked);
 
-        // Pendant la mise à jour d'un PNJ ou d'un projectile de boss, les spectateurs « n'existent pas »
+        // During the update of a boss NPC or projectile, spectators "do not exist"
         private static void UpdateNPC(On_NPC.orig_UpdateNPC orig, NPC self, int i)
         {
             if (spectators == 0 || !IsBossNPC(self))
@@ -403,7 +403,7 @@ namespace CalamityFandom.Content.Items.Taming
                 Main.player[i].dead = savedDead[i];
         }
 
-        // Le spectateur n'est pas compté dans la vie des boss en multijoueur ([validé 09/12])
+        // The spectator is not counted in boss life in multiplayer ([validé 09/12])
         private static void ScaleStats(On_NPC.orig_ScaleStats orig, NPC self, int? activePlayersCount, GameModeData gameModeData, float? strengthOverride)
         {
             scaling = self;
@@ -423,7 +423,7 @@ namespace CalamityFandom.Content.Items.Taming
             return Math.Max(1, count - specs);
         }
 
-        // Pour Calamity, le spectateur n'est pas en combat de boss (adrénaline, temps de réapparition, plancher de défense)
+        // For Calamity, the spectator is not in a boss fight (adrenaline, respawn time, defense floor)
         private static void UpdatePlayer(On_Player.orig_Update orig, Player self, int i)
         {
             if (!self.GetModPlayer<SpectatorPlayer>().Spectating || !CalamityPlayer.areThereAnyDamnBosses)

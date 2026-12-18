@@ -14,13 +14,13 @@ using Terraria.ID;
 using Terraria.ModLoader;
 using Dart = CalamityFandom.Content.Projectiles.WikiDarts.WikiDartProj;
 
-// Lot AG (19/11) : « coverings » (accessoires) du wiki, fabricables (recettes du wiki). Rareté « C4 » → 0.
+// Batch AG (19/11): wiki "coverings" (accessories), craftable (wiki recipes). Rarity "C4" → 0.
 
 namespace CalamityFandom.Content.Items.Accessories
 {
     /// <summary>
-    /// Wiki: Fathomless Soul Artifact.txt — porté : +15 % de dégâts de plus chaque seconde, mais -20 PV max chaque seconde,
-    /// jusqu'à 1 PV max. [choix] Tout repart de zéro quand on l'enlève ou qu'on meurt.
+    /// Wiki: Fathomless Soul Artifact.txt — worn: +15% more damage every second, but -20 max HP every second,
+    /// down to 1 max HP. [choix] Everything starts again from zero when it is removed or on death.
     /// </summary>
     public class FathomlessSoulArtifact : WikiCovering
     {
@@ -31,8 +31,8 @@ namespace CalamityFandom.Content.Items.Accessories
     }
 
     /// <summary>
-    /// Wiki: Mobilite Core.txt — une ruée d'environ 25 blocs qui inflige de gros dégâts (100). [choix] Coup de bouclier de
-    /// Calamity, vitesse 26.
+    /// Wiki: Mobilite Core.txt — a dash of about 25 blocks that deals heavy damage (100). [choix] Calamity's shield
+    /// bash, speed 26.
     /// </summary>
     public class MobiliteCore : WikiCovering
     {
@@ -47,10 +47,10 @@ namespace CalamityFandom.Content.Items.Accessories
     }
 
     /// <summary>
-    /// Wiki: Ravenous Soul Artifact.txt — +500 % d'aggro ; une ruée qui va vers l'ennemi le plus proche et rebondit dessus
-    /// (500 dégâts), au temps de recharge court ; pendant la ruée, les projectiles font 90 % de dégâts en moins.
-    /// [choix] « +500 % » = +500 d'aggro (la Beetle armor donne +400 pour comparaison) ; la ruée vise l'ennemi le plus proche
-    /// à l'horizontale, à moins de 40 blocs.
+    /// Wiki: Ravenous Soul Artifact.txt — +500% aggro; a dash that goes towards the nearest enemy and bounces off it
+    /// (500 damage), with a short cooldown; during the dash, projectiles deal 90% less damage.
+    /// [choix] "+500%" = +500 aggro (the Beetle armor gives +400 for comparison); the dash aims at the nearest enemy
+    /// horizontally, within 40 blocks.
     /// </summary>
     public class RavenousSoulArtifact : WikiCovering
     {
@@ -66,10 +66,10 @@ namespace CalamityFandom.Content.Items.Accessories
     }
 
     /// <summary>
-    /// Wiki: Night Cloak.txt — PV et mana max x3, immunité aux Holy Flames (et aux « Umbrus Fumes »), dégâts x2 ; si un
-    /// Élémentaire est en vie : Obstructed, dégâts x4 et toutes les attaques infligent Holy Flames 5 s.
-    /// [choix] « Élémentaire » = un boss dont le nom contient « Elemental » ; « +200 % » = x3 (les PV), « double » et
-    /// « quadruple » = +100 % et +300 % de dégâts. [technique] Umbrus Fumes n'existe pas encore dans ce mod.
+    /// Wiki: Night Cloak.txt — max HP and mana x3, immunity to Holy Flames (and to "Umbrus Fumes"), damage x2; if an
+    /// Elemental is alive: Obstructed, damage x4 and all attacks inflict Holy Flames 5 s.
+    /// [choix] "Elemental" = a boss whose name contains "Elemental"; "+200%" = x3 (HP), "double" and
+    /// "quadruple" = +100% and +300% damage. [technique] Umbrus Fumes does not exist in this mod yet.
     /// </summary>
     public class NightCloak : WikiCovering
     {
@@ -80,10 +80,10 @@ namespace CalamityFandom.Content.Items.Accessories
     }
 
     /// <summary>
-    /// Wiki: Exotic Beacon.txt — porté : un Élémentaire Exo (500 dégâts d'invocation) qui alterne deux attaques près d'un
-    /// ennemi : 3 cristaux Exo chercheurs qui se divisent au contact, et des coups de lianes en avançant ; Elemental Mix.
-    /// [choix] Alternance toutes les 3 s ; cristaux toutes les 40 images, 3 éclats à 33 % ; lianes = l'élémentaire fonce et
-    /// frappe au contact ; ne prend pas d'emplacement de sbire (comme les élémentaires des accessoires de Calamity).
+    /// Wiki: Exotic Beacon.txt — worn: an Exo Elemental (500 summon damage) that alternates two attacks near an
+    /// enemy: 3 homing Exo crystals that split on contact, and vine strikes while moving forward; Elemental Mix.
+    /// [choix] Alternates every 3 s; crystals every 40 frames, 3 shards at 33%; vines = the elemental rushes and
+    /// hits on contact; takes no minion slot (like the elementals of Calamity's accessories).
     /// </summary>
     public class ExoticBeacon : WikiCovering
     {
@@ -108,11 +108,11 @@ namespace CalamityFandom.Content.Items.Accessories
     }
 
     /// <summary>
-    /// Wiki: Lunarspectre Tracers.txt — +12 défense, +5 de régénération, +12 % de vitesse, +32 % de vitesse de saut, course
-    /// jusqu'à ~22 blocs/s, +80 images de vol, saut automatique, pas de dégâts de chute ; en courant, une fée toutes les 2 s
-    /// qui fonce sur l'ennemi le plus proche et explose (120, de la meilleure classe, sans critique) ; les attaques
-    /// infligent Moon Burnt (Nightwither). [technique] « Les debuffs font 33 % de dégâts en plus et durent 50 % de plus » :
-    /// non fait (aucun crochet pour les debuffs posés par les autres objets). [choix] Moon Burnt 3 s.
+    /// Wiki: Lunarspectre Tracers.txt — +12 defense, +5 regeneration, +12% speed, +32% jump speed, running
+    /// up to ~22 blocks/s, +80 flight frames, auto jump, no fall damage; while running, a fairy every 2 s
+    /// that rushes at the nearest enemy and explodes (120, of the best class, without crit); attacks
+    /// inflict Moon Burnt (Nightwither). [technique] "Debuffs deal 33% more damage and last 50% longer":
+    /// not done (no hook for debuffs applied by other items). [choix] Moon Burnt 3 s.
     /// </summary>
     public class LunarspectreTracers : WikiCovering
     {
@@ -141,11 +141,11 @@ namespace CalamityFandom.Content.Items.Accessories
     }
 
     /// <summary>
-    /// Wiki: Dreamy Belt.txt — +15 % de dégâts de mêlée et de magie, +20 % de vraie mêlée, +35 % de PV et de mana max, +15
-    /// défense et pénétration d'armure, +0,1 de chance ; un papillon cauchemar toutes les 3 s, qui tourne autour du joueur et
-    /// tire des balles chercheuses (150 dégâts magiques) ; touche « Butterfly Release » : tous les papillons foncent vers le
-    /// curseur ; quand tous les papillons sont là, la vraie mêlée lance une onde en croissant (perce à l'infini, Moon Burnt
-    /// 4 s), recharge de 5 s. [choix] 5 papillons au plus ; balles toutes les 40 images ; onde à 100 % du coup.
+    /// Wiki: Dreamy Belt.txt — +15% melee and magic damage, +20% true melee, +35% max HP and mana, +15
+    /// defense and armor penetration, +0.1 luck; a nightmare butterfly every 3 s, which circles the player and
+    /// fires homing bullets (150 magic damage); "Butterfly Release" key: all butterflies rush towards the
+    /// cursor; when all butterflies are there, true melee launches a crescent wave (infinite pierce, Moon Burnt
+    /// 4 s), 5 s cooldown. [choix] 5 butterflies at most; bullets every 40 frames; wave at 100% of the hit.
     /// </summary>
     public class DreamyBelt : WikiCovering
     {
@@ -300,7 +300,7 @@ namespace CalamityFandom.Content.Items.Accessories
         }
     }
 
-    /// <summary>Ruée du Mobilite Core : coup de bouclier, 100 dégâts (mêlée).</summary>
+    /// <summary>Mobilite Core dash: shield bash, 100 damage (melee).</summary>
     public class MobiliteDash : PlayerDashEffect
     {
         public static new string ID { get; private set; }
@@ -330,7 +330,7 @@ namespace CalamityFandom.Content.Items.Accessories
         }
     }
 
-    /// <summary>Ruée du Ravenous Soul Artifact : part vers l'ennemi le plus proche à l'horizontale, rebondit dessus (500).</summary>
+    /// <summary>Ravenous Soul Artifact dash: goes towards the nearest enemy horizontally, bounces off it (500).</summary>
     public class RavenousDash : PlayerDashEffect
     {
         public static new string ID { get; private set; }
@@ -374,7 +374,7 @@ namespace CalamityFandom.Content.Items.Accessories
         }
     }
 
-    /// <summary>Pendant la ruée du Ravenous Soul Artifact, les projectiles font 90 % de dégâts en moins.</summary>
+    /// <summary>During the Ravenous Soul Artifact dash, projectiles deal 90% less damage.</summary>
     public class RavenousPlayer : ModPlayer
     {
         public int Dashing;
@@ -410,8 +410,8 @@ namespace CalamityFandom.Content.Buffs
 namespace CalamityFandom.Content.Projectiles.Coverings1119b
 {
     /// <summary>
-    /// Élémentaire Exo (Exotic Beacon) : suit le joueur ; près d'un ennemi, alterne toutes les 3 s cristaux chercheurs
-    /// (toutes les 40 images) et charge (coups de lianes au contact). Disparaît sans l'accessoire.
+    /// Exo Elemental (Exotic Beacon): follows the player; near an enemy, alternates every 3 s homing crystals
+    /// (every 40 frames) and charge (vine strikes on contact). Vanishes without the accessory.
     /// </summary>
     public class ExoElemental : ModProjectile
     {
@@ -480,7 +480,7 @@ namespace CalamityFandom.Content.Projectiles.Coverings1119b
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(ModContent.BuffType<ElementalMix>(), 120);
     }
 
-    /// <summary>Cristal Exo : cherche l'ennemi, se divise en 3 éclats (33 %) au contact ; Elemental Mix 2 s.</summary>
+    /// <summary>Exo crystal: homes on the enemy, splits into 3 shards (33%) on contact; Elemental Mix 2 s.</summary>
     public class ExoCrystal : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.CrystalShard;
@@ -516,7 +516,7 @@ namespace CalamityFandom.Content.Projectiles.Coverings1119b
         }
     }
 
-    /// <summary>Fée des Lunarspectre Tracers : fonce sur l'ennemi le plus proche et explose (sans critique).</summary>
+    /// <summary>Lunarspectre Tracers fairy: rushes at the nearest enemy and explodes (without crit).</summary>
     public class LunarFairy : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.FairyQueenMagicItemShot;
@@ -552,8 +552,8 @@ namespace CalamityFandom.Content.Projectiles.Coverings1119b
     }
 
     /// <summary>
-    /// Papillon cauchemar (Dreamy Belt) : ai[0] = place autour du joueur ; tire une balle chercheuse toutes les 40 images ;
-    /// ai[1] = 1 : lâché, fonce vers le curseur et frappe, puis disparaît.
+    /// Nightmare butterfly (Dreamy Belt): ai[0] = spot around the player; fires a homing bullet every 40 frames;
+    /// ai[1] = 1: released, rushes towards the cursor and strikes, then vanishes.
     /// </summary>
     public class NightmareButterfly : ModProjectile
     {
@@ -611,7 +611,7 @@ namespace CalamityFandom.Content.Projectiles.Coverings1119b
         public override Color? GetAlpha(Color lightColor) => new Color(120, 60, 180, 150);
     }
 
-    /// <summary>Balle des papillons cauchemar (150 dégâts magiques) : cherche les ennemis.</summary>
+    /// <summary>Nightmare butterfly bullet (150 magic damage): homes on enemies.</summary>
     public class NightmareBullet : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -634,7 +634,7 @@ namespace CalamityFandom.Content.Projectiles.Coverings1119b
         }
     }
 
-    /// <summary>Onde en croissant du Dreamy Belt : perce à l'infini 1,5 s, Moon Burnt (Nightwither) 4 s.</summary>
+    /// <summary>Dreamy Belt crescent wave: infinite pierce for 1.5 s, Moon Burnt (Nightwither) 4 s.</summary>
     public class DreamyCrescent : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.NightBeam;

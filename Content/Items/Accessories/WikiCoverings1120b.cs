@@ -12,18 +12,18 @@ using Terraria.DataStructures;
 using Terraria.ID;
 using Terraria.ModLoader;
 
-// Lot AX (20/11) : coverings qui reprennent tous les effets de leurs ingrédients (UpdateAccessory des objets appelés tels
-// quels) et Earthshooter.
+// Batch AX (20/11): coverings that take over all the effects of their ingredients (the items' UpdateAccessory called as
+// they are) and Earthshooter.
 
 namespace CalamityFandom.Content.Items.Accessories
 {
     /// <summary>
-    /// Wiki: Shadowspectre Tracers.txt — amélioration des Celestial Tracers (Seraph Tracers de Calamity) et des Lunarspectre
-    /// Tracers : compte comme des ailes (vitesse 15, accélération x3, vol infini), 15 défense, saut automatique, marche sur
-    /// les liquides, fées entropiques en courant...
-    /// [choix] Effets des deux ingrédients (fées et Moon Burnt des Lunarspectre) ; ailes : planche des Seraph Tracers en
-    /// attendant un sprite (docs/SPRITES.md) ; « Umbrus Fumes » = Umbric Fumes, 3 s. [technique] Pas faits : plongeon (bas
-    /// deux fois), ruée en ombre, debuffs renforcés.
+    /// Wiki: Shadowspectre Tracers.txt — upgrade of the Celestial Tracers (Calamity's Seraph Tracers) and the Lunarspectre
+    /// Tracers: counts as wings (speed 15, acceleration x3, infinite flight), 15 defense, auto jump, walks on
+    /// liquids, entropic fairies while running...
+    /// [choix] Effects of both ingredients (fairies and Moon Burnt of the Lunarspectre); wings: Seraph Tracers sheet until
+    /// a sprite comes (docs/SPRITES.md); "Umbrus Fumes" = Umbric Fumes, 3 s. [technique] Not done: dive (down
+    /// twice), shadow dash, stronger debuffs.
     /// </summary>
     public class ShadowspectreTracers : WikiCovering
     {
@@ -67,13 +67,13 @@ namespace CalamityFandom.Content.Items.Accessories
     }
 
     /// <summary>
-    /// Wiki: Spy's Lootbox.txt — tous les effets de ses douze ingrédients (Nanotech, Vampiric Talisman, Eclipse Mirror,
-    /// Blunder Booster, Dragon Scales, Ethereal Extorter, Venerated Locket, Gloves of Precision et of Recklessness, Old Die,
-    /// Sand Cloak, Scuttler's Jewel), plus : +30 de furtivité max, +12 % de dégâts et de critique de spy, -700 d'aggro,
-    /// furtivité 50 % plus rapide à l'arrêt, frappes furtives à moitié prix et toujours critiques ; à chaque tir de spy, une
-    /// copie tombe du ciel vers le curseur (30 % des dégâts).
-    /// [technique] Pas faits : éclats au bout de la copie, tornades du soleil noir, aura de la touche Spectral Veil,
-    /// explosion de lumière quand on est touché.
+    /// Wiki: Spy's Lootbox.txt — all the effects of its twelve ingredients (Nanotech, Vampiric Talisman, Eclipse Mirror,
+    /// Blunder Booster, Dragon Scales, Ethereal Extorter, Venerated Locket, Gloves of Precision and of Recklessness, Old Die,
+    /// Sand Cloak, Scuttler's Jewel), plus: +30 max stealth, +12% spy damage and crit, -700 aggro,
+    /// stealth 50% faster when standing still, stealth strikes at half price and always crit; on each spy shot, a
+    /// copy falls from the sky towards the cursor (30% of the damage).
+    /// [technique] Not done: shards at the end of the copy, black sun tornadoes, Spectral Veil key aura,
+    /// light explosion when hit.
     /// </summary>
     public class SpysLootbox : WikiCovering
     {
@@ -108,11 +108,11 @@ namespace CalamityFandom.Content.Items.Accessories
     }
 
     /// <summary>
-    /// Wiki: Universal Stone.txt — « le vrai potentiel d'un élémentaire mineur » : effets des six pierres (Aero, Cryo,
-    /// Metamorphic, Chaos, Bloom, Cosmic), un Cosmic Conflict Construct (4002 dégâts d'invocation), un bouclier cosmique qui
-    /// inflige God Slayer Inferno, immunité à God Slayer Inferno, +50 % de temps de vol.
-    /// [choix] Le construct = le Cosmic Elemental de la Cosmic Stone, à 4002 dégâts (pas de sprite du construct sur le wiki) ;
-    /// bouclier de 120 px : God Slayer Inferno 3 s toutes les 30 images. [technique] Pas faits : Cosmichid (+1 % de dégâts),
+    /// Wiki: Universal Stone.txt — "the true potential of a minor elemental": effects of the six stones (Aero, Cryo,
+    /// Metamorphic, Chaos, Bloom, Cosmic), a Cosmic Conflict Construct (4002 summon damage), a cosmic shield that
+    /// inflicts God Slayer Inferno, immunity to God Slayer Inferno, +50% flight time.
+    /// [choix] The construct = the Cosmic Stone's Cosmic Elemental, at 4002 damage (no construct sprite on the wiki);
+    /// 120 px shield: God Slayer Inferno 3 s every 30 frames. [technique] Not done: Cosmichid (+1% damage),
     /// Mana Burn.
     /// </summary>
     public class UniversalStone : WikiCovering
@@ -140,7 +140,7 @@ namespace CalamityFandom.Content.Items.Accessories
 
         public override void ResetEffects() => Lootbox = Universal = Shadowspectre = false;
 
-        // Shadowspectre Tracers : toutes les attaques infligent Umbric Fumes (« Umbrus Fumes » de la page) [choix] 3 s
+        // Shadowspectre Tracers: all attacks inflict Umbric Fumes (the page's "Umbrus Fumes") [choix] 3 s
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone)
         {
             if (Shadowspectre)
@@ -166,7 +166,7 @@ namespace CalamityFandom.Content.Items.Accessories
 
         public override bool Shoot(Item item, EntitySource_ItemUse_WithAmmo source, Vector2 position, Vector2 velocity, int type, int damage, float knockback)
         {
-            // Spy's Lootbox : une copie du tir tombe du ciel vers le curseur
+            // Spy's Lootbox: a copy of the shot falls from the sky towards the cursor
             if (Lootbox && item.CountsAsClass(ModContent.GetInstance<RogueDamageClass>()) && Player.whoAmI == Main.myPlayer)
             {
                 Vector2 from = Main.MouseWorld + new Vector2(Main.rand.NextFloat(-200f, 200f), -800f);
@@ -193,7 +193,7 @@ namespace CalamityFandom.Content.Items.Accessories
 
 namespace CalamityFandom.Content.Items.Weapons.Ranged
 {
-    /// <summary>Wiki: Earthshooter.txt — amélioration de la Palladium Dartshooter : deux fléchettes chercheuses. [choix] Recherche à 500 px.</summary>
+    /// <summary>Wiki: Earthshooter.txt — upgrade of the Palladium Dartshooter: two homing darts. [choix] Homing at 500 px.</summary>
     public class Earthshooter : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;

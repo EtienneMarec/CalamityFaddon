@@ -11,14 +11,14 @@ using Terraria.ID;
 using Terraria.ModLoader;
 using Dart = CalamityFandom.Content.Projectiles.WikiDarts.WikiDartProj;
 
-// Lot AH (19/11) : outils et potions du wiki (recettes du wiki). Puissances de hache : valeur du wiki / 5 (Terraria).
+// Batch AH (19/11): wiki tools and potions (wiki recipes). Axe powers: wiki value / 5 (Terraria).
 
 namespace CalamityFandom.Content.Items.Tools
 {
     /// <summary>
-    /// Wiki: Braxaxe.txt — pioche 299 %, hache 3001 %, marteau 3001 % ; clic gauche : blocs et arbres ; clic droit : arbres
-    /// et murs ; +20 de portée. [choix] Marteau ramené à 300 % (au-delà rien ne change) ; cadence 1 comme sur l'infobox.
-    /// [technique] « Le Primordial Ore tombe sous sa forme d'objet » : pas encore de Primordial Ore dans ce mod.
+    /// Wiki: Braxaxe.txt — pickaxe 299%, axe 3001%, hammer 3001%; left-click: blocks and trees; right-click: trees
+    /// and walls; +20 reach. [choix] Hammer brought down to 300% (nothing changes beyond); use time 1 as on the infobox.
+    /// [technique] "Primordial Ore drops in its item form": no Primordial Ore in this mod yet.
     /// </summary>
     public class Braxaxe : ModItem
     {
@@ -55,9 +55,9 @@ namespace CalamityFandom.Content.Items.Tools
     }
 
     /// <summary>
-    /// Wiki: Destinary.txt — tronçonneuse (hache infinie) qui lance des disques exo vers le curseur ; ils reviennent après
-    /// le curseur ou une certaine distance, ignorent l'invulnérabilité des ennemis (10 %) et coupent les arbres d'un coup.
-    /// [choix] Hache 600 (« infinie ») ; un disque toutes les 20 images ; retour à 600 px ou au curseur.
+    /// Wiki: Destinary.txt — chainsaw (infinite axe) that throws exo discs towards the cursor; they come back after
+    /// the cursor or a certain distance, ignore enemy invulnerability (10%) and cut down trees in one hit.
+    /// [choix] Axe 600 ("infinite"); one disc every 20 frames; return at 600 px or at the cursor.
     /// </summary>
     public class Destinary : ModItem
     {
@@ -86,7 +86,7 @@ namespace CalamityFandom.Content.Items.Tools
         public override bool CanUseItem(Player player) => player.ownedProjectileCounts[Item.shoot] < 1;
     }
 
-    /// <summary>Wiki: Grarble Obliterator.txt — foreuse-hache d'avant les boss : pioche 50 %, hache 30 %.</summary>
+    /// <summary>Wiki: Grarble Obliterator.txt — pre-boss drill-axe: pickaxe 50%, axe 30%.</summary>
     public class GrarbleObliterator : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;
@@ -114,7 +114,7 @@ namespace CalamityFandom.Content.Items.Tools
         }
     }
 
-    /// <summary>Outils en Twisted Netherite : Wither sur les coups.</summary>
+    /// <summary>Twisted Netherite tools: Wither on hit.</summary>
     public abstract class TwistedNetheriteTool : ModItem
     {
         protected abstract int WitherSeconds { get; }
@@ -152,7 +152,7 @@ namespace CalamityFandom.Content.Items.Tools
         }
     }
 
-    /// <summary>Wiki: Twisted Netherite Pickaxe.txt — pioche 260 % (jusqu'à l'Auric Ore), Wither 3 s.</summary>
+    /// <summary>Wiki: Twisted Netherite Pickaxe.txt — pickaxe 260% (up to Auric Ore), Wither 3 s.</summary>
     public class TwistedNetheritePickaxe : TwistedNetheriteTool
     {
         protected override int WitherSeconds => 3;
@@ -169,9 +169,9 @@ namespace CalamityFandom.Content.Items.Tools
     }
 
     /// <summary>
-    /// Wiki: Twisted Netherite Shovel.txt — creuse un carré de 10 x 10 blocs autour du curseur, avec une pioche de 60 %
-    /// seulement (les blocs plus durs restent) ; Wither 3 s. [choix] Portée habituelle d'un outil (le curseur doit être à
-    /// portée) ; un carré par coup.
+    /// Wiki: Twisted Netherite Shovel.txt — digs a 10 x 10 block square around the cursor, with a pickaxe power of only
+    /// 60% (harder blocks stay); Wither 3 s. [choix] Usual tool reach (the cursor must be in
+    /// reach); one square per swing.
     /// </summary>
     public class TwistedNetheriteShovel : TwistedNetheriteTool
     {
@@ -214,7 +214,7 @@ namespace CalamityFandom.Content.Items.Tools
 
 namespace CalamityFandom.Content.Items.Potions
 {
-    /// <summary>Wiki: Meld Skin Potion.txt — Meld Skin 8 min : +22 défense.</summary>
+    /// <summary>Wiki: Meld Skin Potion.txt — Meld Skin 8 min: +22 defense.</summary>
     public class MeldSkinPotion : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 20;
@@ -237,8 +237,8 @@ namespace CalamityFandom.Content.Items.Potions
     }
 
     /// <summary>
-    /// Wiki: Supreme Strange Brew.txt — soigne 200 à 325 PV et donne 40 à 70 s de Potion Sickness (au hasard) ; lâchée par
-    /// The Starborn Moth (butin de la page).
+    /// Wiki: Supreme Strange Brew.txt — heals 200 to 325 HP and gives 40 to 70 s of Potion Sickness (at random); dropped by
+    /// The Starborn Moth (the page's loot).
     /// </summary>
     public class SupremeStrangeBrew : ModItem
     {
@@ -282,7 +282,7 @@ namespace CalamityFandom.Content.Buffs
 
 namespace CalamityFandom.Content.Projectiles.Tools1119b
 {
-    /// <summary>Foreuse du Grarble Obliterator (texture de l'objet).</summary>
+    /// <summary>Grarble Obliterator drill (item texture).</summary>
     public class GrarbleObliteratorProj : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Items/Tools/GrarbleObliterator";
@@ -303,7 +303,7 @@ namespace CalamityFandom.Content.Projectiles.Tools1119b
         }
     }
 
-    /// <summary>Tronçonneuse tenue du Destinary : frappe au contact, lance un disque exo toutes les 20 images.</summary>
+    /// <summary>Held Destinary chainsaw: hits on contact, throws an exo disc every 20 frames.</summary>
     public class DestinaryHoldout : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Items/Tools/Destinary";
@@ -332,8 +332,8 @@ namespace CalamityFandom.Content.Projectiles.Tools1119b
     }
 
     /// <summary>
-    /// Disque exo du Destinary (10 %) : va au curseur (ai[0], ai[1]) ou à 600 px puis revient ; frappe à chaque image ;
-    /// abat les arbres qu'il traverse.
+    /// Destinary exo disc (10%): goes to the cursor (ai[0], ai[1]) or 600 px then comes back; hits every frame;
+    /// cuts down the trees it passes through.
     /// </summary>
     public class ExoDisk : ModProjectile
     {
@@ -371,7 +371,7 @@ namespace CalamityFandom.Content.Projectiles.Tools1119b
             }
             if (Projectile.owner != Main.myPlayer)
                 return;
-            // Abat les arbres traversés
+            // Cuts down the trees passed through
             Point p = Projectile.Center.ToTileCoordinates();
             if (WorldGen.InWorld(p.X, p.Y, 2) && Main.tile[p.X, p.Y].HasTile && Main.tileAxe[Main.tile[p.X, p.Y].TileType])
             {

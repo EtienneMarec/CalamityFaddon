@@ -8,11 +8,11 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Accessories.Lot1203
 {
     /// <summary>
-    /// Wiki: Quantum Flahium Militia Device.txt — covering de Godseeker Mode : effets du Phantomic Soul Artifact et de la
-    /// Nucleogenesis ; +6 sbires (sans cumul avec ses composants), +3 tourelles, +55 % de dégâts d'invocation, recul des sbires,
-    /// portée des fouets +50 % et vitesse +25 %, 10 % de critique des sbires quand un fouet a marqué l'ennemi ; les sbires
-    /// infligent Flahmes 3 s. [choix] « Sans cumul avec les versions inférieures » : les +6 sbires remplacent ceux de la
-    /// Nucleogenesis (elle n'en donne pas) ; recul +167 % (texte de la page) au lieu des +300 % de la Nucleogenesis.
+    /// Wiki: Quantum Flahium Militia Device.txt — Godseeker Mode covering: effects of the Phantomic Soul Artifact and the
+    /// Nucleogenesis; +6 minions (not stacking with its components), +3 sentries, +55% summon damage, minion knockback,
+    /// whip range +50% and speed +25%, 10% minion crit when a whip has tagged the enemy; minions
+    /// inflict Flahmes 3 s. [choix] "Not stacking with lower versions": the +6 minions replace those of the
+    /// Nucleogenesis (it gives none); knockback +167% (page text) instead of the Nucleogenesis's +300%.
     /// </summary>
     public class QuantumFlahiumMilitiaDevice : WikiCovering
     {
@@ -26,7 +26,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1203
             player.GetKnockback<SummonDamageClass>() -= 3f - 1.67f;
             player.maxMinions += 6;
             player.maxTurrets += 3;
-            player.GetDamage<SummonDamageClass>() += 0.55f - 0.15f; // la Nucleogenesis en donne déjà 15 %
+            player.GetDamage<SummonDamageClass>() += 0.55f - 0.15f; // the Nucleogenesis already gives 15%
             player.whipRangeMultiplier += 0.5f;
             player.GetAttackSpeed(DamageClass.SummonMeleeSpeed) += 0.25f;
             player.GetModPlayer<MilitiaDevicePlayer>().Active = true;
@@ -43,7 +43,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1203
 
         public override void ModifyHitNPCWithProj(Projectile proj, NPC target, ref NPC.HitModifiers modifiers)
         {
-            // 10 % de critique si un fouet a marqué l'ennemi
+            // 10% crit if a whip has tagged the enemy
             if (Active && MinionHit(proj) && Player.MinionAttackTargetNPC == target.whoAmI && Main.rand.NextBool(10))
                 modifiers.SetCrit();
         }

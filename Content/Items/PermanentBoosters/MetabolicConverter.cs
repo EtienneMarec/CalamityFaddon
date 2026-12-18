@@ -9,10 +9,10 @@ using Terraria.ModLoader.IO;
 namespace CalamityFandom.Content.Items.PermanentBoosters
 {
     /// <summary>
-    /// Wiki: Metabolic Converter.txt — objet inventé par le wiki, dans le sac de The Inventors en Revengeance
-    /// (page Treasure Bag) : débloque pour toujours la Rage et l'Adrenaline, une seule fois. [validé 31/10] Dans les deux
-    /// modes : sans lui, les deux jauges restent verrouillées en Revengeance (sauf Shattered Community / Draedon's Heart,
-    /// qui les activent déjà dans Calamity).
+    /// Wiki: Metabolic Converter.txt — item invented by the wiki, in The Inventors' bag in Revengeance
+    /// (Treasure Bag page): permanently unlocks Rage and Adrenaline, only once. [validé 31/10] In both
+    /// modes: without it, both gauges stay locked in Revengeance (except Shattered Community / Draedon's Heart,
+    /// which already enable them in Calamity).
     /// </summary>
     public class MetabolicConverter : ModItem
     {
@@ -47,7 +47,7 @@ namespace CalamityFandom.Content.Items.PermanentBoosters
 
         public override void LoadData(TagCompound tag) => Converted = tag.GetBool("metabolicConverter");
 
-        // Après les accessoires (Shattered Community, Draedon's Heart) et avant la mise à jour des jauges
+        // After the accessories (Shattered Community, Draedon's Heart) and before the gauges update
         public override void PostUpdateEquips()
         {
             if (Converted || !CalamityWorld.revenge)

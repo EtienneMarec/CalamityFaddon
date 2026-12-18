@@ -8,9 +8,9 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Accessories
 {
     /// <summary>
-    /// Wiki: Inverted Gar.txt — covering inventé par le wiki, pêché dans l'Abysse (5 %, toute puissance de pêche) : être
-    /// touché par un ennemi donne Gar Mana Boost 1 s (pas de mana consommé ; pas avec les pics, Notes). Rareté 3, vente
-    /// 80 argent.
+    /// Wiki: Inverted Gar.txt — covering invented by the wiki, fished in the Abyss (5%, any fishing power): being
+    /// hit by an enemy gives Gar Mana Boost 1 s (no mana consumed; not with spikes, Notes). Rarity 3, sells for
+    /// 80 silver.
     /// </summary>
     public class InvertedGar : ModItem
     {
@@ -36,7 +36,7 @@ namespace CalamityFandom.Content.Items.Accessories
 
         public override void OnHurt(Player.HurtInfo info)
         {
-            // Seulement les coups d'ennemis (PNJ ou projectile hostile) : pas les pics ni les chutes
+            // Only hits from enemies (NPC or hostile projectile): not spikes or falls
             if (Equipped && (info.DamageSource.SourceNPCIndex >= 0 || info.DamageSource.SourceProjectileType > 0))
                 Player.AddBuff(ModContent.BuffType<GarManaBoost>(), 60);
         }

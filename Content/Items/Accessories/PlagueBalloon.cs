@@ -8,10 +8,10 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Accessories
 {
     /// <summary>
-    /// Wiki: Plague Balloon.txt — ballon cosmétique inventé par le wiki, lâché par le Plaguebringer Goliath (WikiLoot) :
-    /// se porte dans n'importe quel emplacement de covering ; à la mort, il éclate en abeilles de la peste purement
-    /// visuelles. Rareté 8, vente 2 or. [choix] Image portée = l'image de l'objet (le wiki n'en a pas d'autre) ; abeilles =
-    /// abeilles vanilla teintées en vert, qui ne touchent rien (retour du 30/10 : la poussière seule ne se voyait pas).
+    /// Wiki: Plague Balloon.txt — cosmetic balloon invented by the wiki, dropped by the Plaguebringer Goliath (WikiLoot):
+    /// can be worn in any covering slot; on death, it bursts into purely visual plague
+    /// bees. Rarity 8, sells for 2 gold. [choix] Worn image = the item's image (the wiki has no other); bees =
+    /// vanilla bees tinted green, which hit nothing (feedback of 30/10: dust alone could not be seen).
     /// </summary>
     [AutoloadEquip(EquipType.Balloon)]
     public class PlagueBalloon : ModItem
@@ -55,14 +55,14 @@ namespace CalamityFandom.Content.Items.Accessories
                     dust.scale = Main.rand.NextFloat(0.9f, 1.4f);
                 }
             }
-            // Nuée d'abeilles visuelles, lancée par le joueur mort (synchronisée comme tout projectile)
+            // Swarm of visual bees, launched by the dead player (synced like any projectile)
             if (Player.whoAmI == Main.myPlayer)
                 for (int i = 0; i < 12; i++)
                     Projectile.NewProjectile(Player.GetSource_Death(), balloon, Main.rand.NextVector2Circular(5f, 5f), ModContent.ProjectileType<PlagueBalloonBee>(), 0, 0f, Player.whoAmI);
         }
     }
 
-    /// <summary>Abeille de la peste du Plague Balloon : purement visuelle, vole au hasard puis disparaît.</summary>
+    /// <summary>Plague Balloon plague bee: purely visual, flies around at random then vanishes.</summary>
     public class PlagueBalloonBee : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.Bee;
@@ -96,7 +96,7 @@ namespace CalamityFandom.Content.Items.Accessories
                 Projectile.alpha = (int)(255 * (1f - Projectile.timeLeft / 30f));
         }
 
-        // Teinte verte de la peste
+        // Green plague tint
         public override Color? GetAlpha(Color lightColor) => new Color(140, 255, 110) * ((255 - Projectile.alpha) / 255f) * (lightColor.A / 255f);
     }
 }

@@ -7,12 +7,12 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Accessories
 {
     /// <summary>
-    /// Wiki: Ferro Claws.txt — +17 % de dégâts de mêlée, -10 % de vitesse de mêlée, attaques automatiques ; chaque coup
-    /// d'arme de vrai corps-à-corps lance 2 éclats de ferrofluide à tête chercheuse quand un ennemi est proche (30 blocs de
-    /// portée, 25 % des dégâts du coup ; rien pour les fouets). Obtenue en jetant un Mechanical Glove dans le Shimmer après
-    /// le Moon Lord (avant : le Mechanical Glove se défait comme d'habitude).
-    /// [choix] « Ennemi proche » : à moins de 30 blocs ; « coup » : le début de chaque coup d'une arme de mêlée qui frappe
-    /// elle-même (pas les armes qui lancent un projectile à la place).
+    /// Wiki: Ferro Claws.txt — +17% melee damage, -10% melee speed, autoswing; each hit
+    /// of a true melee weapon throws 2 homing ferrofluid shards when an enemy is near (30 blocks
+    /// range, 25% of the hit's damage; nothing for whips). Obtained by throwing a Mechanical Glove into the Shimmer after
+    /// the Moon Lord (before: the Mechanical Glove decrafts as usual).
+    /// [choix] "Enemy near": within 30 blocks; "hit": the start of each swing of a melee weapon that strikes
+    /// by itself (not the weapons that throw a projectile instead).
     /// </summary>
     public class FerroClaws : ModItem
     {
@@ -36,8 +36,8 @@ namespace CalamityFandom.Content.Items.Accessories
     }
 
     /// <summary>
-    /// Page Shimmer : Mechanical Glove → Ferro Claws « After defeating Moon Lord » (la table de la page n'est pas lue par
-    /// gen_recipes.py) ; avant, le gant se défait comme dans le jeu de base.
+    /// Shimmer page: Mechanical Glove → Ferro Claws "After defeating Moon Lord" (the page's table is not read by
+    /// gen_recipes.py); before, the glove decrafts as in the base game.
     /// </summary>
     public class FerroClawsShimmer : ModSystem
     {
@@ -72,7 +72,7 @@ namespace CalamityFandom.Content.Items.Accessories
         }
     }
 
-    /// <summary>Éclat de ferrofluide des Ferro Claws : cherche un ennemi, disparaît après 30 blocs.</summary>
+    /// <summary>Ferro Claws ferrofluid shard: homes on an enemy, vanishes after 30 blocks.</summary>
     public class FerroShrapnel : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";

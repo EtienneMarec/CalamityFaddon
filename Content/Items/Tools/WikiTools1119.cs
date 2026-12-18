@@ -9,12 +9,12 @@ using Terraria.DataStructures;
 using Terraria.ID;
 using Terraria.ModLoader;
 
-// Outils et objets inventés par le wiki (19/11) : sprites et valeurs des pages, recettes du wiki.
-// Wiki: Spawn Blockers.txt — page de groupe : les 8 objets existent (6 dans Calamity, Anti-Moth et Anti-Starspawn ici).
+// Tools and items invented by the wiki (19/11): sprites and values from the pages, wiki recipes.
+// Wiki: Spawn Blockers.txt — group page: the 8 items exist (6 in Calamity, Anti-Moth and Anti-Starspawn here).
 
 namespace CalamityFandom.Content.Items.Tools
 {
-    /// <summary>Wiki: Anti-Moth Ointment.txt — en favori dans l'inventaire : pas de Prismatic Lacewing autour du joueur.</summary>
+    /// <summary>Wiki: Anti-Moth Ointment.txt — favorited in the inventory: no Prismatic Lacewing around the player.</summary>
     public class AntiMothOintment : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;
@@ -29,8 +29,8 @@ namespace CalamityFandom.Content.Items.Tools
     }
 
     /// <summary>
-    /// Wiki: Anti-Starspawn Ointment.txt — en favori : les ennemis de l'Astral Infection ne lâchent plus d'armes ni
-    /// d'accessoires. [choix] Vérifié sur le joueur le plus proche de l'ennemi tué, s'il est dans l'Astral Infection.
+    /// Wiki: Anti-Starspawn Ointment.txt — favorited: Astral Infection enemies no longer drop weapons or
+    /// accessories. [choix] Checked on the player nearest to the killed enemy, if they are in the Astral Infection.
     /// </summary>
     public class AntiStarspawnOintment : ModItem
     {
@@ -45,7 +45,7 @@ namespace CalamityFandom.Content.Items.Tools
         }
     }
 
-    /// <summary>Ointments en favori (Anti-Moth, Anti-Starspawn).</summary>
+    /// <summary>Favorited ointments (Anti-Moth, Anti-Starspawn).</summary>
     public class OintmentSystem : GlobalNPC
     {
         public static bool Favorited(Player player, int type) => player.inventory.Any(i => i.type == type && i.favorited);
@@ -69,7 +69,7 @@ namespace CalamityFandom.Content.Items.Tools
         }
     }
 
-    /// <summary>Wiki: Catastrophe Claybore.txt — foreuse en Catastrophe Clay, pioche 190.</summary>
+    /// <summary>Wiki: Catastrophe Claybore.txt — Catastrophe Clay drill, 190 pickaxe power.</summary>
     public class CatastropheClaybore : ModItem
     {
         public override void SetStaticDefaults()
@@ -122,7 +122,7 @@ namespace CalamityFandom.Content.Items.Tools
         }
     }
 
-    /// <summary>Wiki: Dusty Axe.txt — hache d'avant Hardmode (148 %), 10 % de critique, sans effet.</summary>
+    /// <summary>Wiki: Dusty Axe.txt — pre-Hardmode axe (148%), 10% crit, no effect.</summary>
     public class DustyAxe : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 1;
@@ -147,8 +147,8 @@ namespace CalamityFandom.Content.Items.Tools
     }
 
     /// <summary>
-    /// Wiki: Rod of Misery.txt — téléporte à l'opposé du curseur : symétrique en X, en Y ou les deux, au hasard ; Chaos State
-    /// 15 s, pendant lequel la téléportation ne marche pas.
+    /// Wiki: Rod of Misery.txt — teleports opposite the cursor: mirrored on X, on Y or both, at random; Chaos State
+    /// 15 s, during which teleporting does not work.
     /// </summary>
     public class RodofMisery : ModItem
     {
@@ -193,8 +193,8 @@ namespace CalamityFandom.Content.Items.Tools
 namespace CalamityFandom.Content.Items.Ammo
 {
     /// <summary>
-    /// Wiki: Jellyfish Cannonball.txt — en la fabriquant, on n'obtient rien : un Cannonball Jellyfish apparaît à la place.
-    /// TODO : munition du Cannon vanilla (boulet chercheur qui explose) : le canon placé n'accepte que ses boulets.
+    /// Wiki: Jellyfish Cannonball.txt — crafting it gives nothing: a Cannonball Jellyfish appears instead.
+    /// TODO: ammo for the vanilla Cannon (homing cannonball that explodes): the placed cannon only accepts its own cannonballs.
     /// </summary>
     public class JellyfishCannonball : ModItem
     {
@@ -231,9 +231,9 @@ namespace CalamityFandom.Content.Items.Ammo
 namespace CalamityFandom.Content.Items.Armor
 {
     /// <summary>
-    /// Wiki: Wulfrum Mining Helmet.txt — 3 défense, effets du Wulfrum Hardhat (immunité aux pièges) et des Wulfrum Lenses
-    /// (un faisceau de lumière bleue devant le joueur qui montre les trésors). [choix] Faisceau = lumière bleue devant le
-    /// joueur et effet de la Spelunker Potion.
+    /// Wiki: Wulfrum Mining Helmet.txt — 3 defense, effects of the Wulfrum Hardhat (trap immunity) and the Wulfrum Lenses
+    /// (a beam of blue light in front of the player that shows treasures). [choix] Beam = blue light in front of the
+    /// player and the Spelunker Potion effect.
     /// </summary>
     [AutoloadEquip(EquipType.Head)]
     public class WulfrumMiningHelmet : ModItem

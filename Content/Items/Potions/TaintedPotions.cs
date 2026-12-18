@@ -17,10 +17,10 @@ using Terraria.Localization;
 using Terraria.ModLoader;
 using Terraria.UI;
 
-// Lot AO (20/11) : les 38 Tainted Potions de la page qui ont une recette (Placed Bottle : la potion vanilla + Disgusting
-// Meat). Une seule classe d'objet et une de buff, une instance par potion ; effets dans TaintedPlayer et les Global*.
-// Les 4 lignes « DESCRIPTION / DURATION » de la page (Anechoic Coating, Aureus Cell, Bounding, Cadence) n'ont pas de
-// recette : pas faites.
+// Batch AO (20/11): the page's 38 Tainted Potions that have a recipe (Placed Bottle: the vanilla potion + Disgusting
+// Meat). A single item class and a single buff class, one instance per potion; effects in TaintedPlayer and the Global*.
+// The page's 4 "DESCRIPTION / DURATION" rows (Anechoic Coating, Aureus Cell, Bounding, Cadence) have no
+// recipe: not done.
 
 namespace CalamityFandom.Content.Items.Potions
 {
@@ -32,7 +32,7 @@ namespace CalamityFandom.Content.Items.Potions
         Swiftness, Thorns, Titan, Warmth, WaterWalking, Wrath,
     }
 
-    /// <summary>Potion vanilla d'origine, son buff (icône reprise par le tableau de la page) et la durée de la page.</summary>
+    /// <summary>Original vanilla potion, its buff (icon used by the page's table) and the page's duration.</summary>
     public static class TaintedInfo
     {
         public static readonly int Count = Enum.GetValues<Tainted>().Length;
@@ -66,7 +66,7 @@ namespace CalamityFandom.Content.Items.Potions
         public static int Frames(Tainted k) => (int)(Data[(int)k].minutes * 3600);
     }
 
-    /// <summary>Crée les 38 potions et leurs buffs.</summary>
+    /// <summary>Creates the 38 potions and their buffs.</summary>
     public class TaintedLoader : ILoadable
     {
         public void Load(Mod mod)
@@ -84,9 +84,9 @@ namespace CalamityFandom.Content.Items.Potions
     }
 
     /// <summary>
-    /// Wiki: Tainted Potions.txt — potion « corrompue » : un effet inverse ou détourné de la potion vanilla, durée du
-    /// tableau. Ne se boit pas si la potion normale est active, et inversement (Notes de la page).
-    /// [choix] Rareté, prix et animation de la potion vanilla.
+    /// Wiki: Tainted Potions.txt — "corrupted" potion: a reversed or twisted effect of the vanilla potion, duration from the
+    /// table. Cannot be drunk while the normal potion is active, and vice versa (the page's Notes).
+    /// [choix] Rarity, price and animation of the vanilla potion.
     /// </summary>
     [Autoload(false)]
     public class TaintedPotion : ModItem
@@ -116,7 +116,7 @@ namespace CalamityFandom.Content.Items.Potions
         public override bool CanUseItem(Player player) => !player.HasBuff(TaintedInfo.Data[(int)Kind].buff);
     }
 
-    /// <summary>Buff d'une Tainted Potion : icône du buff vanilla (celle du tableau de la page).</summary>
+    /// <summary>Buff of a Tainted Potion: icon of the vanilla buff (the one in the page's table).</summary>
     [Autoload(false)]
     public class TaintedBuff : ModBuff
     {
@@ -181,7 +181,7 @@ namespace CalamityFandom.Content.Items.Potions
         }
     }
 
-    /// <summary>Effets des Tainted Potions sur le joueur. Holders = joueurs qui ont chaque effet (recalculé à chaque image).</summary>
+    /// <summary>Effects of the Tainted Potions on the player. Holders = players who have each effect (recomputed every frame).</summary>
     public class TaintedPlayer : ModPlayer
     {
         public readonly bool[] Active = new bool[TaintedInfo.Count];
@@ -194,7 +194,7 @@ namespace CalamityFandom.Content.Items.Potions
 
         public bool Has(Tainted k) => Active[(int)k];
 
-        /// <summary>Joueur le plus proche qui a l'effet, dans le rayon (null sinon).</summary>
+        /// <summary>Nearest player who has the effect, within the radius (null otherwise).</summary>
         public static Player Near(Vector2 pos, Tainted k, float range)
         {
             Player best = null;
@@ -232,7 +232,7 @@ namespace CalamityFandom.Content.Items.Potions
 
         public override void PostUpdateRunSpeeds()
         {
-            // Plus d'inertie : on atteint et on quitte la vitesse maximale tout de suite
+            // No more inertia: max speed is reached and left at once
             if (Has(Tainted.Swiftness))
                 Player.runAcceleration = Player.runSlowdown = Player.maxRunSpeed;
         }
@@ -254,7 +254,7 @@ namespace CalamityFandom.Content.Items.Potions
 
         public override void UpdateBadLifeRegen()
         {
-            // Warmth : les brûlures font deux fois moins mal
+            // Warmth: burns hurt half as much
             if (Has(Tainted.Warmth) && Player.lifeRegen < 0 && (Player.onFire || Player.onFire2 || Player.onFire3 || Player.burned))
                 Player.lifeRegen /= 2;
         }
@@ -263,7 +263,7 @@ namespace CalamityFandom.Content.Items.Potions
         {
             if (!Has(Tainted.WaterWalking) || Player.mount.Active)
                 return;
-            // On marche sur l'air (bas pour descendre) ; toucher le sol tue
+            // Walks on air (down to descend); touching the ground kills
             if (Player.velocity.Y > 0f && !Player.controlDown)
             {
                 Player.velocity.Y = 0f;
@@ -301,7 +301,7 @@ namespace CalamityFandom.Content.Items.Potions
                 CollectOres();
         }
 
-        /// <summary>Dangersense : les pièges proches (plaques de pression, pièges reliés) se déclenchent sans cesse.</summary>
+        /// <summary>Dangersense: nearby traps (pressure plates, wired traps) trigger constantly.</summary>
         private void TriggerTraps()
         {
             Point c = Player.Center.ToTileCoordinates();
@@ -318,7 +318,7 @@ namespace CalamityFandom.Content.Items.Potions
             Wiring.SetCurrentUser();
         }
 
-        /// <summary>Spelunker : un minerai à moins de 4 blocs est ramassé aussitôt.</summary>
+        /// <summary>Spelunker: an ore within 4 blocks is picked up at once.</summary>
         private void CollectOres()
         {
             Point c = Player.Center.ToTileCoordinates();
@@ -338,7 +338,7 @@ namespace CalamityFandom.Content.Items.Potions
 
         public override bool PreItemCheck()
         {
-            // Mining : pioche plus puissante (+50) le temps de l'utilisation
+            // Mining: stronger pickaxe (+50) for the duration of the use
             if (Has(Tainted.Mining) && Player.HeldItem.pick > 0)
             {
                 pickItem = Player.HeldItem;
@@ -419,7 +419,7 @@ namespace CalamityFandom.Content.Items.Potions
 
         public override bool Shoot(Item item, EntitySource_ItemUse_WithAmmo source, Vector2 position, Vector2 velocity, int type, int damage, float knockback)
         {
-            // Ammo Reservation : 20 % de chances de tirer deux fois et de consommer deux munitions
+            // Ammo Reservation: 20% chance to fire twice and use two ammo
             if (Has(Tainted.AmmoReservation) && item.useAmmo > 0 && Main.rand.NextFloat() < 0.2f
                 && Player.PickAmmo(item, out _, out _, out _, out _, out _))
                 Projectile.NewProjectile(source, position, velocity.RotatedByRandom(0.08f), type, damage, knockback, Player.whoAmI);
@@ -443,7 +443,7 @@ namespace CalamityFandom.Content.Items.Potions
 
         public override void CatchFish(FishingAttempt attempt, ref int itemDrop, ref int npcSpawn, ref AdvancedPopupRequest sonar, ref Vector2 sonarPosition)
         {
-            // Fishing : ennemis de la Blood Moon à toute heure
+            // Fishing: Blood Moon enemies at any time
             if (Has(Tainted.Fishing) && !Main.bloodMoon && !attempt.inLava && !attempt.inHoney && Main.rand.NextBool(6))
             {
                 int[] pool = Main.hardMode
@@ -453,7 +453,7 @@ namespace CalamityFandom.Content.Items.Potions
                 itemDrop = -1;
                 return;
             }
-            // Sonar : le poisson accroché change sans cesse ; c'est celui du moment où on tire qui sort
+            // Sonar: the hooked fish changes constantly; the one at the moment of reeling in is caught
             if (Has(Tainted.Sonar) && itemDrop > 0 && attempt.questFish != itemDrop)
                 itemDrop = Main.rand.Next(SonarPool);
         }
@@ -465,7 +465,7 @@ namespace CalamityFandom.Content.Items.Potions
         }
     }
 
-    /// <summary>Effets des Tainted Potions sur les ennemis.</summary>
+    /// <summary>Effects of the Tainted Potions on enemies.</summary>
     public class TaintedGlobalNPC : GlobalNPC
     {
         public override bool InstancePerEntity => true;
@@ -506,13 +506,13 @@ namespace CalamityFandom.Content.Items.Potions
             if (!Hostile(npc) || npc.SpawnedFromStatue)
                 return;
             Player closest = Main.player[Player.FindClosest(npc.position, npc.width, npc.height)];
-            // Battle : butin en double (une seconde résolution des règles du PNJ)
+            // Battle: double loot (a second resolution of the NPC's rules)
             if (battle && !npc.boss)
                 Main.ItemDropSolver.TryDropping(new DropAttemptInfo
                 {
                     player = closest, npc = npc, IsExpertMode = Main.expertMode, IsMasterMode = Main.masterMode, IsInSimulation = false, rng = Main.rand,
                 });
-            // Luck : parfois une Astral Pearl
+            // Luck: sometimes an Astral Pearl
             if (closest.GetModPlayer<TaintedPlayer>().Has(Tainted.Luck) && Main.rand.NextBool(50))
             {
                 int pearl = WikiRecipes.ResolveItem("Astral Pearl");
@@ -527,7 +527,7 @@ namespace CalamityFandom.Content.Items.Potions
                 return;
             if (loveCooldown > 0)
                 loveCooldown--;
-            // Featherfall : dégâts de chute des ennemis, comme ceux du joueur (au-delà de 25 blocs, 10 par bloc)
+            // Featherfall: fall damage for enemies, like the player's (beyond 25 blocks, 10 per block)
             if (!npc.noGravity && !npc.noTileCollide && !npc.boss)
             {
                 if (npc.velocity.Y > 0.1f && !falling)
@@ -545,10 +545,10 @@ namespace CalamityFandom.Content.Items.Potions
                         npc.SimpleStrikeNPC((int)((tiles - 25f) * 10f), 0);
                 }
             }
-            // Obsidian Skin : la lave enlève 5 % de la vie des ennemis (toutes les demi-secondes)
+            // Obsidian Skin: lava removes 5% of enemies' life (every half second)
             if (npc.lavaWet && Main.GameUpdateCount % 30 == 0 && TaintedPlayer.Near(npc.Center, Tainted.ObsidianSkin, 3000f) != null)
                 npc.SimpleStrikeNPC(Math.Max(1, npc.lifeMax / 20), 0);
-            // Stink : les ennemis proches fuient
+            // Stink: nearby enemies flee
             Player stink = npc.boss ? null : TaintedPlayer.Near(npc.Center, Tainted.Stink, 320f);
             if (stink != null)
             {
@@ -578,7 +578,7 @@ namespace CalamityFandom.Content.Items.Potions
         public override bool CanHitPlayer(NPC npc, Player target, ref int cooldownSlot)
             => revealed || !target.GetModPlayer<TaintedPlayer>().Has(Tainted.Invisibility);
 
-        /// <summary>Love, Inferno, Wrath : effets qui touchent tous les ennemis autour d'un joueur (une fois par image).</summary>
+        /// <summary>Love, Inferno, Wrath: effects that hit all enemies around a player (once per frame).</summary>
         public static void UpdateAll()
         {
             if (Main.netMode == NetmodeID.MultiplayerClient)
@@ -592,7 +592,7 @@ namespace CalamityFandom.Content.Items.Potions
                         continue;
                     if (inferno && Main.GameUpdateCount % 30 == 0 && TaintedPlayer.Near(npc.Center, Tainted.Inferno, 2500f) != null)
                         npc.AddBuff(BuffID.OnFire, 60);
-                    // Love : les ennemis se blessent entre eux au contact
+                    // Love: enemies hurt each other on contact
                     if (love && Main.GameUpdateCount % 10 == 0 && npc.damage > 0 && TaintedPlayer.Near(npc.Center, Tainted.Love, 2500f) != null)
                         for (int b = 0; b < Main.maxNPCs; b++)
                         {
@@ -603,7 +603,7 @@ namespace CalamityFandom.Content.Items.Potions
                             other.SimpleStrikeNPC(npc.damage, npc.Center.X < other.Center.X ? 1 : -1, false, 4f);
                         }
                 }
-            // Wrath : chaque seconde, un ennemi proche (pas un boss) disparaît en lâchant son butin
+            // Wrath: every second, a nearby enemy (not a boss) vanishes and drops its loot
             if (Main.GameUpdateCount % 60 == 0)
                 foreach (int i in TaintedPlayer.Holders[(int)Tainted.Wrath])
                 {
@@ -614,7 +614,7 @@ namespace CalamityFandom.Content.Items.Potions
         }
     }
 
-    /// <summary>Heartreach : les cœurs ne se ramassent plus et foncent sur les ennemis.</summary>
+    /// <summary>Heartreach: hearts can no longer be picked up and rush at enemies.</summary>
     public class TaintedGlobalItem : GlobalItem
     {
         private static bool IsHeart(int type) => type == ItemID.Heart || type == ItemID.CandyApple || type == ItemID.CandyCane;
@@ -640,7 +640,7 @@ namespace CalamityFandom.Content.Items.Potions
             item.velocity = Vector2.Lerp(item.velocity, (target.Center - item.Center).SafeNormalize(Vector2.Zero) * 9f, 0.2f);
             if (item.Hitbox.Intersects(target.Hitbox))
             {
-                // [choix] 40 dégâts par cœur
+                // [choix] 40 damage per heart
                 target.SimpleStrikeNPC(40, item.Center.X < target.Center.X ? 1 : -1);
                 item.TurnToAir();
                 if (Main.netMode == NetmodeID.Server)
@@ -650,7 +650,7 @@ namespace CalamityFandom.Content.Items.Potions
 
         public override bool CanUseItem(Item item, Player player)
         {
-            // Une potion vanilla ne se boit pas pendant sa version Tainted
+            // A vanilla potion cannot be drunk during its Tainted version
             for (int k = 0; k < TaintedInfo.Count; k++)
                 if (TaintedInfo.Data[k].item == item.type && player.HasBuff(TaintedInfo.BuffTypes[k]))
                     return false;
@@ -659,7 +659,7 @@ namespace CalamityFandom.Content.Items.Potions
 
         public override bool ConsumeItem(Item item, Player player)
         {
-            // Builder : 20 % de chances qu'un bloc posé ne soit pas consommé (il ne lâchera rien une fois cassé)
+            // Builder: 20% chance that a placed block is not consumed (it will drop nothing once broken)
             if (item.createTile < TileID.Dirt || Main.tileFrameImportant[item.createTile] || !player.GetModPlayer<TaintedPlayer>().Has(Tainted.Builder)
                 || player.itemAnimation <= 0 || Main.rand.NextFloat() >= 0.2f)
                 return true;
@@ -668,10 +668,10 @@ namespace CalamityFandom.Content.Items.Potions
         }
     }
 
-    /// <summary>Builder (blocs posés sans être consommés : pas de butin) et Spelunker (minerais déguisés).</summary>
+    /// <summary>Builder (blocks placed without being consumed: no loot) and Spelunker (disguised ores).</summary>
     public class TaintedGlobalTile : GlobalTile
     {
-        // [technique] Positions non sauvegardées : après un rechargement du monde, ces blocs relâchent leur objet
+        // [technique] Positions not saved: after reloading the world, these blocks drop their item again
         private static readonly HashSet<Point> Free = new();
         private static (Point pos, uint frame) lastPlaced = (Point.Zero, uint.MaxValue);
         private static uint pendingFrame = uint.MaxValue;
@@ -700,7 +700,7 @@ namespace CalamityFandom.Content.Items.Potions
         {
             if (!TileID.Sets.Ore[type] || Main.gameMenu || !Main.LocalPlayer.GetModPlayer<TaintedPlayer>().Has(Tainted.Spelunker))
                 return true;
-            // Le minerai prend l'apparence d'un bloc voisin (pierre par défaut)
+            // The ore takes the look of a neighbouring block (stone by default)
             int look = TileID.Stone;
             for (int r = 1; r <= 3 && look == TileID.Stone; r++)
                 for (int dx = -r; dx <= r; dx++)
@@ -725,7 +725,7 @@ namespace CalamityFandom.Content.Items.Potions
         }
     }
 
-    /// <summary>Shine (tirs à tête chercheuse), Summoning (sbires de 5 s), Thorns (ennemis qui renvoient les tirs).</summary>
+    /// <summary>Shine (homing shots), Summoning (5 s minions), Thorns (enemies that reflect shots).</summary>
     public class TaintedGlobalProjectile : GlobalProjectile
     {
         public override bool InstancePerEntity => true;
@@ -769,7 +769,7 @@ namespace CalamityFandom.Content.Items.Potions
             rolled ??= new HashSet<int>();
             if (!rolled.Add(target.whoAmI))
                 return null;
-            // [choix] 25 % des tirs renvoyés ; le tir renvoyé reste amical et peut toucher les autres ennemis
+            // [choix] 25% of shots reflected; the reflected shot stays friendly and can hit other enemies
             if (Main.rand.NextFloat() >= 0.25f)
                 return null;
             projectile.velocity *= -1f;
@@ -778,7 +778,7 @@ namespace CalamityFandom.Content.Items.Potions
         }
     }
 
-    /// <summary>Night Owl (jour assombri), Shine (écran noirci), mise à jour des porteurs d'effets et contrôles de l'auto-test.</summary>
+    /// <summary>Night Owl (darkened day), Shine (blackened screen), update of the effect holders and self-test checks.</summary>
     public class TaintedSystem : ModSystem
     {
         public override void PreUpdateNPCs()
@@ -804,7 +804,7 @@ namespace CalamityFandom.Content.Items.Potions
             layers.Insert(0, new LegacyGameInterfaceLayer("CalamityFandom: Tainted darkness", () =>
             {
                 var tp = Main.LocalPlayer.GetModPlayer<TaintedPlayer>();
-                // [choix] Assombri à 50 % (Night Owl, le jour) ; « noirci » à 85 % (Shine) pour rester jouable
+                // [choix] Darkened to 50% (Night Owl, by day); "blackened" to 85% (Shine) to stay playable
                 float alpha = tp.Has(Tainted.Shine) ? 0.85f : tp.Has(Tainted.NightOwl) && Main.dayTime ? 0.5f : 0f;
                 if (alpha > 0f)
                     Main.spriteBatch.Draw(TextureAssets.MagicPixel.Value, new Rectangle(0, 0, Main.screenWidth, Main.screenHeight), Color.Black * alpha);

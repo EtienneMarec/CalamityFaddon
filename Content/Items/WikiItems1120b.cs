@@ -12,15 +12,15 @@ using Terraria.DataStructures;
 using Terraria.ID;
 using Terraria.ModLoader;
 
-// Lot AT (20/11) : suite du butin du wiki de PNJ existants (Skeletron, Moon Lord, Harpy, Glitch, Stiriatic Walkie).
+// Batch AT (20/11): more wiki loot from existing NPCs (Skeletron, Moon Lord, Harpy, Glitch, Stiriatic Walkie).
 
 namespace CalamityFandom.Content.Items.SummonItems
 {
     /// <summary>
-    /// Wiki: Kos Fragment.txt — relique des os lâchée par Skeletron (100 %), non consommée : dans l'espace, le Donjon ou les
-    /// Enfers, elle appelle chacun des trois boss (Cloud Pusher, Ceasing Void, Sigmund : la Storm Weaver, le Ceaseless Void
-    /// et Signus de Calamity). [choix] Mêmes règles que la Mark of Providence (Rune of Kos), dont elle reprend l'usage, mais
-    /// dès le pré-Hardmode comme le dit la page. Depuis le 03/12, les boss de leurs propres pages : le Ceasing Void dans le Donjon, Sigmund dans l'Underworld.
+    /// Wiki: Kos Fragment.txt — bone relic dropped by Skeletron (100%), not consumed: in space, the Dungeon or the
+    /// Underworld, it summons each of the three bosses (Cloud Pusher, Ceasing Void, Sigmund: Calamity's Storm Weaver, Ceaseless Void
+    /// and Signus). [choix] Same rules as the Mark of Providence (Rune of Kos), whose use it takes over, but
+    /// from pre-Hardmode as the page says. Since 03/12, the bosses from their own pages: the Ceasing Void in the Dungeon, Sigmund in the Underworld.
     /// </summary>
     public class KosFragment : ModItem
     {
@@ -46,7 +46,7 @@ namespace CalamityFandom.Content.Items.SummonItems
             : player.ZoneUnderworldHeight ? !NPC.AnyNPCs(ModContent.NPCType<NPCs.Sigmund.Sigmund>())
             : ModContent.GetInstance<MarkofProvidence>().CanUseItem(player);
 
-        /// <summary>Donjon : Ceasing Void ; Underworld : Sigmund (leurs pages, 03/12) au lieu du Ceaseless Void et de Signus.</summary>
+        /// <summary>Dungeon: Ceasing Void; Underworld: Sigmund (their pages, 03/12) instead of the Ceaseless Void and Signus.</summary>
         public override bool? UseItem(Player player)
         {
             if (!player.ZoneDungeon && !player.ZoneUnderworldHeight)
@@ -64,7 +64,7 @@ namespace CalamityFandom.Content.Items.SummonItems
 
 namespace CalamityFandom.Content.Items.Pets
 {
-    /// <summary>Wiki: Everflute.txt — un drôle d'oiseau qui suit le joueur et vole pour le rattraper (Glitch, 5 %).</summary>
+    /// <summary>Wiki: Everflute.txt — a funny bird that follows the player and flies to catch up (Glitch, 5%).</summary>
     public class Everflute : WikiPetItem
     {
         protected override int PetType => ModContent.ProjectileType<Projectiles.Pets.WeirdBird>();
@@ -73,7 +73,7 @@ namespace CalamityFandom.Content.Items.Pets
         protected override int SellCopper => 150000;
     }
 
-    /// <summary>Wiki: Crystallised Stiriatic Chunk.txt — un Stiriatic Walkie qui suit le joueur (Stiriatic Walkie, 10 %). Rareté « C2 » → 0.</summary>
+    /// <summary>Wiki: Crystallised Stiriatic Chunk.txt — a Stiriatic Walkie that follows the player (Stiriatic Walkie, 10%). Rarity "C2" → 0.</summary>
     public class CrystallisedStiriaticChunk : WikiPetItem
     {
         protected override int PetType => ModContent.ProjectileType<Projectiles.Pets.StiriaticWalkie>();
@@ -125,10 +125,10 @@ namespace CalamityFandom.Content.Projectiles.Pets
 namespace CalamityFandom.Content.Items.Weapons.Typeless
 {
     /// <summary>
-    /// Wiki: Devious Aestheticus.txt — arme sans classe (Moon Lord, 5 %) : une gerbe de cristaux dont le nombre suit les
-    /// places de sbire vides (8 au plus) ; Vaporfied 7 s (tir principal), 4 s (éclats, coup de l'arme).
-    /// [choix] 20 images ; un cristal + un par place vide, en éventail de 10° par cristal ; le cristal principal éclate en
-    /// 3 cristaux chercheurs (ceux de l'Aestheticus, 1/3 des dégâts) ; l'arme frappe aussi au contact.
+    /// Wiki: Devious Aestheticus.txt — classless weapon (Moon Lord, 5%): a spray of crystals whose number follows the
+    /// empty minion slots (8 at most); Vaporfied 7 s (main shot), 4 s (shards, weapon hit).
+    /// [choix] 20 frames; one crystal + one per empty slot, fanned out 10° per crystal; the main crystal bursts into
+    /// 3 homing crystals (the Aestheticus's, 1/3 of the damage); the weapon also hits on contact.
     /// </summary>
     public class DeviousAestheticus : ModItem
     {
@@ -166,7 +166,7 @@ namespace CalamityFandom.Content.Items.Weapons.Typeless
 
 namespace CalamityFandom.Content.Projectiles.Typeless
 {
-    /// <summary>Cristal principal du Devious Aestheticus : Vaporfied 7 s, éclate en 3 cristaux chercheurs (ceux de l'Aestheticus).</summary>
+    /// <summary>Main crystal of the Devious Aestheticus: Vaporfied 7 s, bursts into 3 homing crystals (the Aestheticus's).</summary>
     public class DeviousCrystal : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Projectiles/Typeless/AestheticusCrystal";
@@ -202,10 +202,10 @@ namespace CalamityFandom.Content.Projectiles.Typeless
 namespace CalamityFandom.Content.Items.Weapons.Melee
 {
     /// <summary>
-    /// Wiki: Wakasagihime.txt — épée (Harpies, 5 %, après Duke Fishron) : un ennemi touché (pas un boss) perd de la défense et
-    /// de la résistance au recul ; projeté contre un bloc, il prend des dégâts selon sa vitesse horizontale.
-    /// [choix] -2 défense par coup (jusqu'à 0), +10 % de recul subi par coup ; choc = 12 x vitesse, dans la seconde qui suit
-    /// le coup. [technique] Le « Karma » (boss appelés en tuant dans l'océan) n'est pas fait.
+    /// Wiki: Wakasagihime.txt — sword (Harpies, 5%, after Duke Fishron): an enemy hit (not a boss) loses defense and
+    /// knockback resistance; slammed into a block, it takes damage based on its horizontal speed.
+    /// [choix] -2 defense per hit (down to 0), +10% knockback taken per hit; impact = 12 x speed, within the second after
+    /// the hit. [technique] The "Karma" (bosses summoned by killing in the ocean) is not done.
     /// </summary>
     public class Wakasagihime : ModItem
     {
@@ -248,7 +248,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
             if (SlamTime <= 0)
                 return;
             SlamTime--;
-            // Choc contre un mur : la vitesse horizontale tombe d'un coup
+            // Impact against a wall: the horizontal speed drops at once
             if (npc.collideX && Math.Abs(lastSpeed) > 4f && Math.Abs(npc.velocity.X) < 1f && Main.netMode != NetmodeID.MultiplayerClient)
             {
                 npc.SimpleStrikeNPC((int)(Math.Abs(lastSpeed) * 12f), Math.Sign(lastSpeed));

@@ -7,10 +7,10 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Accessories
 {
     /// <summary>
-    /// Wiki: Surgical Glove.txt — covering inventé par le wiki, lâché par le Plaguebringer Goliath (WikiLoot) :
-    /// +12 % de vitesse et de dégâts au corps à corps, +3 % de critique, +8 % de dégâts true melee (ne se cumule pas avec
-    /// la Titan Glove et ses améliorations, Notes), immunité à la Plague ; les attaques de mêlée et leurs projectiles
-    /// infligent la Plague (25 % : 6 s, 37,5 % : 4 s, 37,5 % : 2 s, Notes). Rareté 8, vente 12 or.
+    /// Wiki: Surgical Glove.txt — covering invented by the wiki, dropped by the Plaguebringer Goliath (WikiLoot):
+    /// +12% melee speed and damage, +3% crit, +8% true melee damage (does not stack with
+    /// the Titan Glove and its upgrades, Notes), immunity to the Plague; melee attacks and their projectiles
+    /// inflict the Plague (25%: 6 s, 37.5%: 4 s, 37.5%: 2 s, Notes). Rarity 8, sells for 12 gold.
     /// </summary>
     public class SurgicalGlove : ModItem
     {
@@ -30,8 +30,8 @@ namespace CalamityFandom.Content.Items.Accessories
             player.GetAttackSpeed(DamageClass.Melee) += 0.12f;
             player.GetDamage(DamageClass.Melee) += 0.12f;
             player.GetCritChance(DamageClass.Melee) += 3;
-            // [choix] « Titan Glove et ses améliorations » = l'effet de recul de la Titan Glove (kbGlove), que toutes
-            // ses améliorations donnent
+            // [choix] "Titan Glove and its upgrades" = the Titan Glove's knockback effect (kbGlove), which all
+            // its upgrades give
             if (!player.kbGlove)
                 player.GetDamage(ModContent.GetInstance<TrueMeleeDamageClass>()) += 0.08f;
             player.buffImmune[ModContent.BuffType<Plague>()] = true;

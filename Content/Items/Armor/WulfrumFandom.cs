@@ -8,10 +8,10 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Armor
 {
     /// <summary>
-    /// Wiki: Wulfrum Armor.txt — l'armure Wulfrum actuelle de Calamity, telle qu'elle était peu après 2.0.1.005 : Hat &amp;
-    /// Goggles 0 défense et +10 % de dégâts des sbires, Jacket +5 % de réduction des dégâts, Overalls +5 % de vitesse ;
-    /// ensemble +1 sbire ; Wulfrum Bastion +13 défense ; canon de 10 dégâts d'invocation.
-    /// Full Fandom seulement (Calamity++ garde l'armure de Calamity). Choix : docs/decisions.md, « Wulfrum Armor ».
+    /// Wiki: Wulfrum Armor.txt — Calamity's current Wulfrum armor, as it was shortly after 2.0.1.005: Hat &amp;
+    /// Goggles 0 defense and +10% minion damage, Jacket +5% damage reduction, Overalls +5% speed;
+    /// set +1 minion; Wulfrum Bastion +13 defense; cannon at 10 summon damage.
+    /// Full Fandom only (Calamity++ keeps Calamity's armor). Choices: docs/decisions.md, "Wulfrum Armor".
     /// </summary>
     public class WulfrumFandom : GlobalItem
     {
@@ -34,7 +34,7 @@ namespace CalamityFandom.Content.Items.Armor
         {
             if (!FandomMode.IsFull)
                 return;
-            // Calamity : Hat +5 % de sbires, Jacket +1 sbire, Overalls +5 % de sbires
+            // Calamity: Hat +5% minion, Jacket +1 minion, Overalls +5% minion
             if (Is<WulfrumHat>(item))
                 player.GetDamage(DamageClass.Summon) += 0.05f;
             else if (Is<WulfrumJacket>(item))
@@ -58,7 +58,7 @@ namespace CalamityFandom.Content.Items.Armor
                 return;
             player.maxMinions += 1;
             player.setBonus = Language.GetTextValue("Mods.CalamityFandom.WulfrumFandom.SetBonus") + "\n" + player.setBonus;
-            // Bastion : +13 défense (Calamity : +12 et +10 % de réduction des dégâts)
+            // Bastion: +13 defense (Calamity: +12 and +10% damage reduction)
             if (WulfrumHat.PowerModeEngaged(player, out _))
             {
                 player.statDefense += 13 - WulfrumHat.BastionDefenseBoost;

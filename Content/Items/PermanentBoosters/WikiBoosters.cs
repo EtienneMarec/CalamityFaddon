@@ -10,11 +10,11 @@ using Terraria.ID;
 using Terraria.ModLoader;
 using Terraria.ModLoader.IO;
 
-// Bonus permanents et potions inventés par le wiki (19/11) : sprites et valeurs des pages, recettes du wiki.
+// Permanent bonuses and potions invented by the wiki (19/11): sprites and values from the pages, wiki recipes.
 
 namespace CalamityFandom.Content.Items.PermanentBoosters
 {
-    /// <summary>Bonus permanent à usage unique (comme le Life Fruit) : un drapeau sauvegardé par personnage.</summary>
+    /// <summary>Single-use permanent bonus (like the Life Fruit): a flag saved per character.</summary>
     public abstract class WikiBooster : ModItem
     {
         protected abstract int Rarity { get; }
@@ -48,14 +48,14 @@ namespace CalamityFandom.Content.Items.PermanentBoosters
         }
     }
 
-    /// <summary>Wiki: Bagel Nuts.txt — +25 de pénétration d'armure, pour toujours.</summary>
+    /// <summary>Wiki: Bagel Nuts.txt — +25 armor penetration, forever.</summary>
     public class BagelNuts : WikiBooster
     {
         protected override int Rarity => ItemRarityID.Yellow;
         protected override int SellCopper => 1000000;
     }
 
-    /// <summary>Wiki: Chez.txt — +7 % de chance et de dégâts critiques, pour toujours.</summary>
+    /// <summary>Wiki: Chez.txt — +7% crit chance and crit damage, forever.</summary>
     public class Chez : WikiBooster
     {
         protected override int Rarity => ItemRarityID.Yellow;
@@ -63,8 +63,8 @@ namespace CalamityFandom.Content.Items.PermanentBoosters
     }
 
     /// <summary>
-    /// Wiki: Ham Pie.txt — +8 défense, +8 % de réduction des dégâts, dégâts de défense divisés par deux, pour toujours ;
-    /// une chance sur mille de donner une Meld Blob en le mangeant.
+    /// Wiki: Ham Pie.txt — +8 defense, +8% damage reduction, defense damage halved, forever;
+    /// a one-in-a-thousand chance to give a Meld Blob when eaten.
     /// </summary>
     public class HamPie : WikiBooster
     {
@@ -78,14 +78,14 @@ namespace CalamityFandom.Content.Items.PermanentBoosters
         }
     }
 
-    /// <summary>Wiki: Juzie.txt — +8 de régénération de vie et régénération qui monte 40 % plus vite, pour toujours.</summary>
+    /// <summary>Wiki: Juzie.txt — +8 life regeneration and regeneration that ramps up 40% faster, forever.</summary>
     public class Juzie : WikiBooster
     {
         protected override int Rarity => ItemRarityID.LightRed;
         protected override int SellCopper => 750000;
     }
 
-    /// <summary>Wiki: KEX.txt — +15 % de vitesse d'attaque, de déplacement et d'accélération, pour toujours.</summary>
+    /// <summary>Wiki: KEX.txt — +15% attack speed, movement speed and acceleration, forever.</summary>
     public class KEX : WikiBooster
     {
         protected override int Rarity => ItemRarityID.Orange;
@@ -104,7 +104,7 @@ namespace CalamityFandom.Content.Items.PermanentBoosters
 
         public override void CopyClientState(ModPlayer targetCopy) => ((WikiBoosterPlayer)targetCopy).Used = new(Used);
 
-        // Synchronisation : les autres joueurs voient les effets (Elder Berry, bonus de dégâts) du joueur
+        // Sync: other players see the player's effects (Elder Berry, damage bonus)
         public override void SendClientChanges(ModPlayer clientPlayer)
         {
             if (!((WikiBoosterPlayer)clientPlayer).Used.SetEquals(Used))
@@ -122,7 +122,7 @@ namespace CalamityFandom.Content.Items.PermanentBoosters
             packet.Send(toWho, fromWho);
         }
 
-        /// <summary>Paquet <see cref="CalamityFandom.ExtraPacket.WikiBoosters"/> : relayé par le serveur aux autres clients.</summary>
+        /// <summary>Packet <see cref="CalamityFandom.ExtraPacket.WikiBoosters"/>: relayed by the server to the other clients.</summary>
         public static void Receive(System.IO.BinaryReader reader, int whoAmI)
         {
             int player = reader.ReadByte();
@@ -161,7 +161,7 @@ namespace CalamityFandom.Content.Items.PermanentBoosters
             if (!Has(nameof(Juzie)))
                 return;
             Player.lifeRegen += 8;
-            // Montée de la régénération 40 % plus rapide
+            // Regeneration ramps up 40% faster
             Player.lifeRegenTime += 0.4f;
         }
 
@@ -176,9 +176,9 @@ namespace CalamityFandom.Content.Items.PermanentBoosters
 namespace CalamityFandom.Content.Items.Potions
 {
     /// <summary>
-    /// Wiki: Draconic Elixir.txt — Draconic Surge 8 min : +20 % de temps de vol, +15 % de vitesse et d'accélération en vol,
-    /// +16 défense ; avec l'armure Silva ou Auric, la résurrection de Calamity soigne aussi à la moitié des PV, retire le buff,
-    /// donne Draconic Surge Cooldown 60 s (pas de nouvel élixir) et 30 s de Potion Sickness.
+    /// Wiki: Draconic Elixir.txt — Draconic Surge 8 min: +20% flight time, +15% flight speed and acceleration,
+    /// +16 defense; with the Silva or Auric armor, Calamity's resurrection also heals to half HP, removes the buff,
+    /// gives Draconic Surge Cooldown 60 s (no new elixir) and 30 s of Potion Sickness.
     /// </summary>
     public class DraconicElixir : ModItem
     {
@@ -205,8 +205,8 @@ namespace CalamityFandom.Content.Items.Potions
     }
 
     /// <summary>
-    /// Wiki: Potion of Triboluminescence.txt — Triboluminescence 15 min : effets des potions Hunter, Spelunker, Dangersense
-    /// et Omniscience (Calamity).
+    /// Wiki: Potion of Triboluminescence.txt — Triboluminescence 15 min: effects of the Hunter, Spelunker, Dangersense
+    /// and Omniscience (Calamity) potions.
     /// </summary>
     public class PotionofTriboluminescence : ModItem
     {
@@ -230,8 +230,8 @@ namespace CalamityFandom.Content.Items.Potions
     }
 
     /// <summary>
-    /// Wiki: Stratus Beverage.txt — alcool : 2 min de Stratus Beverage, -33 % de dégâts mais les armes à projectiles tirent
-    /// en plus deux étoiles Stratus chercheuses (dégâts de l'arme, classe la plus forte du joueur).
+    /// Wiki: Stratus Beverage.txt — alcohol: 2 min of Stratus Beverage, -33% damage but projectile weapons also fire
+    /// two homing Stratus stars (weapon damage, the player's strongest class).
     /// </summary>
     public class StratusBeverage : ModItem
     {
@@ -299,7 +299,7 @@ namespace CalamityFandom.Content.Buffs
 
         public override void PostUpdate()
         {
-            // Résurrection Silva / Auric de Calamity : son compte à rebours démarre
+            // Calamity's Silva / Auric resurrection: its countdown starts
             var cal = Player.Calamity();
             bool reviving = (cal.silvaSet || cal.auricSet) && cal.silvaCountdown < CalamityMod.Items.Armor.Silva.SilvaArmor.ReviveDuration && cal.silvaCountdown > 0;
             if (reviving && !wasReviving && Surge && Player.whoAmI == Main.myPlayer)
@@ -355,7 +355,7 @@ namespace CalamityFandom.Content.Buffs
         public override void ResetEffects() => Active = false;
     }
 
-    /// <summary>Deux étoiles Stratus en plus pour chaque arme qui tire des projectiles (Stratus Beverage).</summary>
+    /// <summary>Two extra Stratus stars for each weapon that fires projectiles (Stratus Beverage).</summary>
     public class StratusDrinkShots : GlobalItem
     {
         public override bool Shoot(Item item, Player player, EntitySource_ItemUse_WithAmmo source, Vector2 position, Vector2 velocity, int type, int damage, float knockback)
@@ -373,7 +373,7 @@ namespace CalamityFandom.Content.Buffs
         }
     }
 
-    /// <summary>Étoile Stratus de la Stratus Beverage : celle de la Zweihandromeda, qui cherche les ennemis.</summary>
+    /// <summary>Stratus star of the Stratus Beverage: the Zweihandromeda's, which homes on enemies.</summary>
     public class StratusDrinkStar : Projectiles.Melee.StratusStar
     {
         public override string Texture => "CalamityFandom/Content/Projectiles/Melee/StratusStar";

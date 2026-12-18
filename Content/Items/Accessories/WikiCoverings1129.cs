@@ -14,13 +14,13 @@ using System.Collections.Generic;
 using Terraria.ID;
 using Terraria.ModLoader;
 
-// Lot BI (29/11) : 14 « coverings » du wiki (valeurs des infobox, effets de la prose). Sources pas encore dans le jeu
-// (TODO avec elles) : Exodygen (Exo Gel), The Forbidden Lantern (Shattered Module), Pathogen, Carcinogen, Hydrogen, Oxygen,
-// Ionogen, Phytogen (leurs âmes) ; quête Elemental et Archmage pas faites.
+// Batch BI (29/11): 14 wiki "coverings" (infobox values, effects from the prose). Sources not in the game yet
+// (TODO with them): Exodygen (Exo Gel), The Forbidden Lantern (Shattered Module), Pathogen, Carcinogen, Hydrogen, Oxygen,
+// Ionogen, Phytogen (their souls); Elemental and Archmage quests not done.
 
 namespace CalamityFandom.Content.Items.Accessories
 {
-    /// <summary>Wiki: The Progression.txt — +10 % de mana max ; chaque dégât reçu rend la moitié en mana (Storm Weaver, 10 %).</summary>
+    /// <summary>Wiki: The Progression.txt — +10% max mana; each damage taken gives back half as mana (Storm Weaver, 10%).</summary>
     public class TheProgression : WikiCovering
     {
         protected override int Rarity => ModContent.RarityType<Turquoise>();
@@ -34,8 +34,8 @@ namespace CalamityFandom.Content.Items.Accessories
     }
 
     /// <summary>
-    /// [technique] The Progression : `gen_loot.py` ne lit que la première infobox d'une page et le butin du Storm Weaver
-    /// est sur la seconde (« Unarmored ») ; ajouté à la main, 10 % sur la tête (pas dans le sac), gardé en Full Fandom.
+    /// [technique] The Progression: `gen_loot.py` only reads the first infobox of a page and the Storm Weaver's loot
+    /// is on the second ("Unarmored"); added by hand, 10% on the head (not in the bag), kept in Full Fandom.
     /// </summary>
     public class TheProgressionDrop : GlobalNPC
     {
@@ -51,12 +51,12 @@ namespace CalamityFandom.Content.Items.Accessories
     }
 
     /// <summary>
-    /// Orbites (Elementary / Calamitous Orbit) : 5 sbires d'essence, un emplacement chacun, qui tirent des traits rapides
-    /// ignorant la défense ; Vaporfied à 10 %.
+    /// Orbits (Elementary / Calamitous Orbit): 5 essence minions, one slot each, that fire fast bolts
+    /// ignoring defense; Vaporfied at 10%.
     /// </summary>
     public abstract class EssenceOrbitCovering : WikiCovering
     {
-        /// <summary>Dégâts d'un trait, images entre deux traits, durée de Vaporfied.</summary>
+        /// <summary>Damage of a bolt, frames between two bolts, Vaporfied duration.</summary>
         public abstract int BoltDamage { get; }
         public abstract int BoltDelay { get; }
         public abstract int VaporTicks { get; }
@@ -80,8 +80,8 @@ namespace CalamityFandom.Content.Items.Accessories
     }
 
     /// <summary>
-    /// Wiki: Elementary Orbit.txt — +10 % de vie et de mana max ; 5 sbires d'essence (1 emplacement chacun), traits rapides,
-    /// ~55 DPS sans défense, Vaporfied 1,5 s (10 %). [choix] 11 dégâts toutes les 12 images par sbire.
+    /// Wiki: Elementary Orbit.txt — +10% max life and mana; 5 essence minions (1 slot each), fast bolts,
+    /// ~55 DPS without defense, Vaporfied 1.5 s (10%). [choix] 11 damage every 12 frames per minion.
     /// </summary>
     public class ElementaryOrbit : EssenceOrbitCovering
     {
@@ -100,9 +100,9 @@ namespace CalamityFandom.Content.Items.Accessories
     }
 
     /// <summary>
-    /// Wiki: Calamitous Orbit.txt — 5 sbires d'essence (1 emplacement chacun), ~44 DPS, Vaporfied 10 % (1 s dans l'infobox,
-    /// 4 s dans le texte : infobox). [choix] 11 dégâts toutes les 15 images. Recette en modèle `Crafting recipe` (Ancient
-    /// Minipulator) : pas dans les registres, pas de source.
+    /// Wiki: Calamitous Orbit.txt — 5 essence minions (1 slot each), ~44 DPS, Vaporfied 10% (1 s in the infobox,
+    /// 4 s in the text: infobox). [choix] 11 damage every 15 frames. Recipe in a `Crafting recipe` template (Ancient
+    /// Minipulator): not in the registers, no source.
     /// </summary>
     public class CalamitousOrbit : EssenceOrbitCovering
     {
@@ -116,9 +116,9 @@ namespace CalamityFandom.Content.Items.Accessories
     }
 
     /// <summary>
-    /// Wiki: Bloodred Alliance.txt — 15 défense, +20 % de dégâts, +2 sbires, +25 % de régénération, de vie et de mana max,
-    /// -25 % de dégâts de contact reçus, potions de soin +20 % ; un Blood Demon qui frappe vite (200 par coup, Bleeding).
-    /// [choix] Un coup toutes les 10 images ; Bleeding des ennemis = Heavy Bleeding de Calamity. Rareté « C2 » → 0.
+    /// Wiki: Bloodred Alliance.txt — 15 defense, +20% damage, +2 minions, +25% regeneration, max life and mana,
+    /// -25% contact damage taken, healing potions +20%; a Blood Demon that hits fast (200 per hit, Bleeding).
+    /// [choix] One hit every 10 frames; enemy Bleeding = Calamity's Heavy Bleeding. Rarity "C2" → 0.
     /// </summary>
     public class BloodredAlliance : WikiCovering
     {
@@ -143,9 +143,9 @@ namespace CalamityFandom.Content.Items.Accessories
     }
 
     /// <summary>
-    /// Wiki: Exo Gel.txt — Expert (Exodygen) : +50 défense, +200 PV, +2 sbires, +1 chance, +50 furtivité, vol infini,
-    /// respiration infinie sous l'eau, -25 % de coût en mana, un peu de lumière. [choix] « +50 stealth » = +50 % de
-    /// furtivité max ; vol infini = ailes toujours pleines (il faut des ailes).
+    /// Wiki: Exo Gel.txt — Expert (Exodygen): +50 defense, +200 HP, +2 minions, +1 luck, +50 stealth, infinite flight,
+    /// infinite breath underwater, -25% mana cost, a little light. [choix] "+50 stealth" = +50% max
+    /// stealth; infinite flight = wings always full (wings needed).
     /// </summary>
     public class ExoGel : WikiCovering
     {
@@ -173,9 +173,9 @@ namespace CalamityFandom.Content.Items.Accessories
     }
 
     /// <summary>
-    /// Wiki: Treasured Family Pendant.txt — +50 % d'accélération et de décélération, +8 % de réduction des dégâts appliquée
-    /// après tout le reste, un peu de lumière ; 1 coffre d'or souterrain sur 30. [choix] Ajouté aux coffres d'or à la
-    /// génération du monde (mondes neufs seulement).
+    /// Wiki: Treasured Family Pendant.txt — +50% acceleration and deceleration, +8% damage reduction applied
+    /// after everything else, a little light; 1 underground gold chest out of 30. [choix] Added to gold chests at
+    /// world generation (new worlds only).
     /// </summary>
     public class TreasuredFamilyPendant : WikiCovering
     {
@@ -190,8 +190,8 @@ namespace CalamityFandom.Content.Items.Accessories
     }
 
     /// <summary>
-    /// Wiki: Lul.txt — « lul » : invulnérable à presque tout (pas à la noyade ni aux Infernadoes de Yharon). Sans source.
-    /// [technique] Les dégâts passés par Player.Hurt sont annulés ; la noyade ne passe pas par là.
+    /// Wiki: Lul.txt — "lul": invulnerable to almost everything (not to drowning or Yharon's Infernadoes). No source.
+    /// [technique] Damage that goes through Player.Hurt is cancelled; drowning does not go through it.
     /// </summary>
     public class Lul : WikiCovering
     {
@@ -202,9 +202,9 @@ namespace CalamityFandom.Content.Items.Accessories
     }
 
     /// <summary>
-    /// Wiki: Shattered Module.txt — -8 % de dégâts ; toutes les attaques infligent Shattered Mechanism 1 s (pas avant qu'il
-    /// finisse) : -50 % de résistance au recul et l'ennemi est immobilisé ; plus faible contre les boss (pas de changement de
-    /// recul). [choix] Les boss ne sont pas immobilisés, seulement ralentis ; « -50 % de résistance » = recul x1,5.
+    /// Wiki: Shattered Module.txt — -8% damage; all attacks inflict Shattered Mechanism 1 s (not before it
+    /// ends): -50% knockback resistance and the enemy is immobilized; weaker against bosses (no knockback
+    /// change). [choix] Bosses are not immobilized, only slowed; "-50% resistance" = knockback x1.5.
     /// </summary>
     public class ShatteredModule : WikiCovering
     {
@@ -218,7 +218,7 @@ namespace CalamityFandom.Content.Items.Accessories
         }
     }
 
-    /// <summary>Âmes de la quête Elemental (rareté Quest) : objets de quête qui se portent.</summary>
+    /// <summary>Elemental quest souls (Quest rarity): quest items that can be worn.</summary>
     public abstract class ElementalSoul : WikiCovering
     {
         protected override int Rarity => ItemRarityID.Quest;
@@ -226,15 +226,15 @@ namespace CalamityFandom.Content.Items.Accessories
     }
 
     /// <summary>
-    /// Wiki: Soul of Pathogen.txt — un filet de sang draine le joueur ou le PNJ de ville le plus proche et soigne le porteur,
-    /// jusqu'à sa mort. [choix] PNJ de ville seulement (pas d'autres joueurs), à moins de 50 blocs : 2 PV toutes les 20 images.
+    /// Wiki: Soul of Pathogen.txt — a stream of blood drains the nearest player or town NPC and heals the wearer,
+    /// until it dies. [choix] Town NPCs only (no other players), within 50 blocks: 2 HP every 20 frames.
     /// </summary>
     public class SoulofPathogen : ElementalSoul
     {
         public override void UpdateAccessory(Player player, bool hideVisual) => player.GetModPlayer<WikiCoverings1129Player>().Pathogen = true;
     }
 
-    /// <summary>Wiki: Soul of Carcinogen.txt — le joueur a une cigarette à la bouche. [choix] De la fumée près de la tête.</summary>
+    /// <summary>Wiki: Soul of Carcinogen.txt — the player has a cigarette in the mouth. [choix] Smoke near the head.</summary>
     public class SoulofCarcinogen : ElementalSoul
     {
         public override void UpdateAccessory(Player player, bool hideVisual)
@@ -244,7 +244,7 @@ namespace CalamityFandom.Content.Items.Accessories
         }
     }
 
-    /// <summary>Wiki: Soul of Hydrogen.txt — la lave et le miel que touche le joueur deviennent de l'eau.</summary>
+    /// <summary>Wiki: Soul of Hydrogen.txt — lava and honey touched by the player turn into water.</summary>
     public class SoulofHydrogen : ElementalSoul
     {
         public override void UpdateAccessory(Player player, bool hideVisual)
@@ -270,8 +270,8 @@ namespace CalamityFandom.Content.Items.Accessories
     }
 
     /// <summary>
-    /// Wiki: Soul of Oxygen.txt — utiliser une arme d'invocation lance des rafales de vent qui repoussent fort, sans dégâts.
-    /// [choix] 3 rafales vers le curseur ; pas les boss.
+    /// Wiki: Soul of Oxygen.txt — using a summon weapon launches gusts of wind that push hard, without damage.
+    /// [choix] 3 gusts towards the cursor; not bosses.
     /// </summary>
     public class SoulofOxygen : ElementalSoul
     {
@@ -279,15 +279,15 @@ namespace CalamityFandom.Content.Items.Accessories
     }
 
     /// <summary>
-    /// Wiki: Soul of Ionogen.txt — en vol, la foudre frappe parfois le joueur et blesse les PNJ à l'écran autour de lui (dégâts
-    /// de base de l'objet tenu) ; pas sous terre. [choix] Une fois toutes les 3 s de vol ; le joueur n'est pas blessé.
+    /// Wiki: Soul of Ionogen.txt — in flight, lightning sometimes strikes the player and hurts the NPCs on screen around them (base
+    /// damage of the held item); not underground. [choix] Once every 3 s of flight; the player is not hurt.
     /// </summary>
     public class SoulofIonogen : ElementalSoul
     {
         public override void UpdateAccessory(Player player, bool hideVisual) => player.GetModPlayer<WikiCoverings1129Player>().Ionogen = true;
     }
 
-    /// <summary>Wiki: Soul of Phytogen.txt — miner un minerai donne +20 % de dégâts à la pioche pendant 10 s.</summary>
+    /// <summary>Wiki: Soul of Phytogen.txt — mining an ore gives +20% pickaxe damage for 10 s.</summary>
     public class SoulofPhytogen : ElementalSoul
     {
         public override void UpdateAccessory(Player player, bool hideVisual) => player.GetModPlayer<WikiCoverings1129Player>().Phytogen = true;
@@ -416,7 +416,7 @@ namespace CalamityFandom.Content.Items.Accessories
         }
     }
 
-    /// <summary>Soul of Phytogen : un minerai miné par le joueur local lance le bonus de 10 s.</summary>
+    /// <summary>Soul of Phytogen: an ore mined by the local player starts the 10 s bonus.</summary>
     public class PhytogenTile : GlobalTile
     {
         public override void KillTile(int i, int j, int type, ref bool fail, ref bool effectOnly, ref bool noItem)
@@ -430,7 +430,7 @@ namespace CalamityFandom.Content.Items.Accessories
         }
     }
 
-    /// <summary>Treasured Family Pendant : 1 coffre d'or souterrain sur 30 (mondes neufs).</summary>
+    /// <summary>Treasured Family Pendant: 1 underground gold chest out of 30 (new worlds).</summary>
     public class PendantChests : ModSystem
     {
         public override void PostWorldGen()
@@ -455,7 +455,7 @@ namespace CalamityFandom.Content.Items.Accessories
 
 namespace CalamityFandom.Content.Buffs
 {
-    /// <summary>Buffs des sbires d'accessoire : entretenus par l'accessoire seulement (ils tombent quand on l'enlève).</summary>
+    /// <summary>Accessory minion buffs: kept up by the accessory only (they drop when it is removed).</summary>
     public class EssenceOrbitBuff : ModBuff
     {
         public override string Texture => "CalamityMod/Items/Materials/EssenceofSunlight";
@@ -472,7 +472,7 @@ namespace CalamityFandom.Content.Buffs
         public override string Texture => "Terraria/Images/Buff_" + BuffID.Bleeding;
     }
 
-    /// <summary>Shattered Mechanism (Shattered Module) : immobilise 1 s (les boss : ralentis), recul x1,5 sauf boss.</summary>
+    /// <summary>Shattered Mechanism (Shattered Module): immobilizes for 1 s (bosses: slowed), knockback x1.5 except bosses.</summary>
     public class ShatteredMechanism : WikiDebuff
     {
         protected override void UpdateNPC(NPC npc, int buffTime)
@@ -498,7 +498,7 @@ namespace CalamityFandom.Content.Buffs
 
 namespace CalamityFandom.Content.Projectiles.WikiBI
 {
-    /// <summary>Sbire d'essence : ai[0] = place (0-4), ai[1] = images entre deux traits, ai[2] = durée de Vaporfied.</summary>
+    /// <summary>Essence minion: ai[0] = spot (0-4), ai[1] = frames between two bolts, ai[2] = Vaporfied duration.</summary>
     public class EssenceOrbiter : Weapons1119m.WikiMinion
     {
         private static readonly string[] Textures = { "EssenceofSunlight", "EssenceofEleum", "EssenceofHavoc", "AscendantSpiritEssence", "UnholyEssence" };
@@ -532,7 +532,7 @@ namespace CalamityFandom.Content.Projectiles.WikiBI
         }
     }
 
-    /// <summary>Trait d'essence : ignore la défense, Vaporfied ai[0] images (10 %).</summary>
+    /// <summary>Essence bolt: ignores defense, Vaporfied for ai[0] frames (10%).</summary>
     public class OrbitBolt : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -561,7 +561,7 @@ namespace CalamityFandom.Content.Projectiles.WikiBI
         }
     }
 
-    /// <summary>Blood Demon (Bloodred Alliance) : fonce sur la cible et la frappe vite (200, Heavy Bleeding).</summary>
+    /// <summary>Blood Demon (Bloodred Alliance): rushes at the target and hits it fast (200, Heavy Bleeding).</summary>
     public class BloodDemon : Weapons1119m.WikiMinion
     {
         protected override int BuffType => ModContent.BuffType<Buffs.BloodDemonBuff>();
@@ -597,7 +597,7 @@ namespace CalamityFandom.Content.Projectiles.WikiBI
         }
     }
 
-    /// <summary>Rafale de vent (Soul of Oxygen) : repousse fort les ennemis qui ne sont pas des boss, sans dégâts.</summary>
+    /// <summary>Gust of wind (Soul of Oxygen): pushes enemies that are not bosses hard, without damage.</summary>
     public class OxygenGust : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";

@@ -10,12 +10,12 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.CalamityPlus
 {
     /// <summary>
-    /// Wiki: Heaven's Crown.txt — page écrite pour le mod (butin du Heavenly Ogsculite, 10 %, sans page sur le Fandom) :
-    /// Calamity++ seulement. [validé 09/12, idée de l'utilisateur] Covering « troll » de fin de jeu : en la portant, on
-    /// attrape le soleil ou la lune avec le pointeur et on les déplace dans le ciel, comme dans le menu principal de
-    /// Terraria ; [validé 09/12, choix A] l'heure suit (vers la droite le temps avance, vers la gauche il recule, sans
-    /// passer du jour à la nuit), pour tout le monde en multijoueur. [choix] Impossible pendant un combat de boss.
-    /// Sprite du wiki (Heaven's_Crown.png). Butin : WikiLoot (infobox du Heavenly Ogsculite).
+    /// Wiki: Heaven's Crown.txt — page written for the mod (Heavenly Ogsculite loot, 10%, no page on the Fandom):
+    /// Calamity++ only. [validé 09/12, user's idea] Endgame "troll" covering: while wearing it, you
+    /// grab the sun or the moon with the pointer and move them across the sky, as in Terraria's main
+    /// menu; [validé 09/12, option A] the time follows (to the right time moves forward, to the left it goes back, without
+    /// switching from day to night), for everyone in multiplayer. [choix] Impossible during a boss fight.
+    /// Wiki sprite (Heaven's_Crown.png). Loot: WikiLoot (Heavenly Ogsculite infobox).
     /// </summary>
     public class HeavensCrown : ModItem, ICalamityPlusOnly
     {
@@ -40,17 +40,17 @@ namespace CalamityFandom.Content.Items.CalamityPlus
 
         public override void ResetEffects() => Active = false;
 
-        // Un clic commencé sur le soleil ou la lune ne sert pas l'objet en main (une attaque commencée ailleurs continue)
+        // A click started on the sun or the moon does not use the held item (an attack started elsewhere goes on)
         public override bool CanUseItem(Item item) => !(Player.whoAmI == Main.myPlayer && HeavensCrownSystem.Busy);
     }
 
     public class HeavensCrownSystem : ModSystem
     {
-        /// <summary>[choix 09/12] Rayon d'attrape : disque de 40 % de la taille de l'astre dessiné (le menu prend tout le
-        /// carré de l'image, halo compris : trop large, retour de l'utilisateur).</summary>
+        /// <summary>[choix 09/12] Grab radius: disc of 40% of the drawn body's size (the menu takes the whole
+        /// square of the image, halo included: too wide, user feedback).</summary>
         public const float GrabRadius = 0.4f;
 
-        /// <summary>Clic commencé sur le soleil ou la lune et toujours tenu (joueur local) : l'astre est attrapé.</summary>
+        /// <summary>Click started on the sun or the moon and still held (local player): the body is grabbed.</summary>
         public static bool Busy => pressOnSky;
         private static bool hovering, grabbing, pressOnSky, prevLeft;
         private static uint lastSend;
@@ -58,8 +58,8 @@ namespace CalamityFandom.Content.Items.CalamityPlus
 
         public override void Load() => On_Main.DrawSunAndMoon += DrawSunAndMoon;
 
-        // [validé 09/12] On n'attrape l'astre que si le clic commence dessus : un clic commencé ailleurs (attaque en cours)
-        // qui passe sur le soleil continue l'attaque. Lu avant la mise à jour des joueurs, donc avant l'usage de l'objet.
+        // [validé 09/12] The body is only grabbed if the click starts on it: a click started elsewhere (attack in progress)
+        // that passes over the sun goes on attacking. Read before the players update, so before the item is used.
         public override void PostUpdateInput()
         {
             bool left = Main.mouseLeft && Main.hasFocus;
@@ -76,11 +76,11 @@ namespace CalamityFandom.Content.Items.CalamityPlus
                 return false;
             if (!Main.LocalPlayer.GetModPlayer<HeavensCrownPlayer>().Active)
                 return false;
-            // [choix] Pas pendant un combat de boss (garder la nuit pour un boss de nuit, fuir le jour de l'Empress...)
+            // [choix] Not during a boss fight (keep the night for a night boss, flee the day of the Empress...)
             return !Main.CurrentFrameFlags.AnyActiveBossNPC;
         }
 
-        // Même calcul que Main.DrawSunAndMoon (position de l'astre selon l'heure) et que la prise au menu
+        // Same computation as Main.DrawSunAndMoon (body position from the time) and as the grab in the menu
         private static void DrawSunAndMoon(On_Main.orig_DrawSunAndMoon orig, Main self, Main.SceneArea sceneArea, Color moonColor, Color sunColor, float tempMushroomInfluence)
         {
             orig(self, sceneArea, moonColor, sunColor, tempMushroomInfluence);
@@ -120,7 +120,7 @@ namespace CalamityFandom.Content.Items.CalamityPlus
                 Main.moonModY = (short)(Main.mouseY - y);
             Main.time = time;
             pending = time;
-            // En multijoueur : l'heure part au serveur 10 fois par seconde au plus, et au lâcher
+            // In multiplayer: the time goes to the server 10 times per second at most, and on release
             if (Main.netMode == NetmodeID.MultiplayerClient && Main.GameUpdateCount - lastSend >= 6)
                 Send();
         }
@@ -142,7 +142,7 @@ namespace CalamityFandom.Content.Items.CalamityPlus
             packet.Send();
         }
 
-        /// <summary>Serveur : applique l'heure demandée (même période de jour ou de nuit, pas pendant un boss).</summary>
+        /// <summary>Server: applies the requested time (same day or night period, not during a boss).</summary>
         public static void Receive(BinaryReader reader, int whoAmI)
         {
             bool day = reader.ReadBoolean();

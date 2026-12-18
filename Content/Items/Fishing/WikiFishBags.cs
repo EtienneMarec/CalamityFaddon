@@ -8,7 +8,7 @@ using Terraria.GameContent.ItemDropRules;
 using Terraria.ID;
 using Terraria.ModLoader;
 
-// Poissons-sacs inventés par le wiki (19/11) : pêchés dans une zone, ouverts d'un clic droit. Valeurs des pages.
+// Bag fish invented by the wiki (19/11): fished in a zone, opened with a right click. Values from the pages.
 
 namespace CalamityFandom.Content.Items.Fishing
 {
@@ -38,7 +38,7 @@ namespace CalamityFandom.Content.Items.Fishing
         public override bool CanRightClick() => true;
     }
 
-    /// <summary>Wiki: Front Gar.txt — Sulphurous Sea après Polterghast, 10 % ; 5 à 15 Reaper Teeth.</summary>
+    /// <summary>Wiki: Front Gar.txt — Sulphurous Sea after Polterghast, 10%; 5 to 15 Reaper Teeth.</summary>
     public class FrontGar : WikiFishBag
     {
         protected override int Rarity => ModContent.RarityType<CalamityMod.Rarities.PureGreen>();
@@ -47,7 +47,7 @@ namespace CalamityFandom.Content.Items.Fishing
         public override void ModifyItemLoot(ItemLoot itemLoot) => itemLoot.Add(ItemDropRule.Common(ModContent.ItemType<ReaperTooth>(), 1, 5, 15));
     }
 
-    /// <summary>Wiki: Rear Gar.txt — Jungle après Providence, 10 % ; 5 à 15 Tarragon Ore (Uelibloom Ore).</summary>
+    /// <summary>Wiki: Rear Gar.txt — Jungle after Providence, 10%; 5 to 15 Tarragon Ore (Uelibloom Ore).</summary>
     public class RearGar : WikiFishBag
     {
         protected override int Rarity => ModContent.RarityType<CalamityMod.Rarities.Turquoise>();
@@ -56,7 +56,7 @@ namespace CalamityFandom.Content.Items.Fishing
         public override void ModifyItemLoot(ItemLoot itemLoot) => itemLoot.Add(ItemDropRule.Common(ModContent.ItemType<UelibloomOre>(), 1, 5, 15));
     }
 
-    /// <summary>Wiki: Side Gar.txt — Planetoids et îles du ciel après le Moon Lord, 10 % ; 5 à 15 Galactica Singularities.</summary>
+    /// <summary>Wiki: Side Gar.txt — Planetoids and sky islands after the Moon Lord, 10%; 5 to 15 Galactica Singularities.</summary>
     public class SideGar : WikiFishBag
     {
         protected override int Rarity => ItemRarityID.Red;
@@ -70,8 +70,8 @@ namespace CalamityFandom.Content.Items.Fishing
     }
 
     /// <summary>
-    /// Wiki: Flahr.txt — eau du Brimstone Crag après Calamitas et Plantera, pendant une Blood Moon ou une éclipse, 10 % ;
-    /// 1 à 5 Flah et 5 à 15 Flah Seeds.
+    /// Wiki: Flahr.txt — Brimstone Crag water after Calamitas and Plantera, during a Blood Moon or an eclipse, 10%;
+    /// 1 to 5 Flah and 5 to 15 Flah Seeds.
     /// </summary>
     public class Flahr : WikiFishBag
     {
@@ -86,7 +86,7 @@ namespace CalamityFandom.Content.Items.Fishing
         }
     }
 
-    /// <summary>Wiki: Tar Gar.txt — pêché souvent dans la Corruption ou le Crimson la nuit ; clic droit : lance une Slime Rain.</summary>
+    /// <summary>Wiki: Tar Gar.txt — often fished in the Corruption or the Crimson at night; right click: starts a Slime Rain.</summary>
     public class TarGar : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 3;
@@ -107,18 +107,18 @@ namespace CalamityFandom.Content.Items.Fishing
         {
             if (Main.netMode == NetmodeID.MultiplayerClient)
             {
-                // Le serveur lance la pluie
+                // The server starts the rain
                 var p = ModContent.GetInstance<CalamityFandom>().GetPacket();
                 p.Write((byte)CalamityFandom.ExtraPacket.SlimeRain);
                 p.Send();
                 return;
             }
-            // Pluie retenue pour Goozma (Content/NPCs/Goozma)
+            // Rain kept for Goozma (Content/NPCs/Goozma)
             global::CalamityFandom.Content.NPCs.Goozma.GoozmaSystem.StartTarGarRain();
         }
     }
 
-    /// <summary>Pêche des poissons-sacs (pages) : 10 % des prises peu communes dans leur zone ; Tar Gar commun (1 sur 4).</summary>
+    /// <summary>Bag fish fishing (pages): 10% of uncommon catches in their zone; Tar Gar common (1 in 4).</summary>
     public class WikiFishCatch : ModPlayer
     {
         public override void CatchFish(FishingAttempt attempt, ref int itemDrop, ref int npcSpawn, ref AdvancedPopupRequest sonar, ref Vector2 sonarPosition)

@@ -5,13 +5,13 @@ using Terraria;
 using Terraria.ID;
 using Terraria.ModLoader;
 
-// Lot AC (19/11) : bonus permanents de Rage et d'Adrénaline, potions du wiki (recettes du wiki).
+// Batch AC (19/11): permanent Rage and Adrenaline bonuses, wiki potions (wiki recipes).
 
 namespace CalamityFandom.Content.Items.PermanentBoosters
 {
     /// <summary>
-    /// Wiki: JOOZ.txt — Adrénaline qui se charge 10 % plus vite ; en combat de boss, les coups ne font perdre que la moitié
-    /// de l'Adrénaline qu'ils retireraient.
+    /// Wiki: JOOZ.txt — Adrenaline charges 10% faster; in boss fights, hits only remove half
+    /// of the Adrenaline they would remove.
     /// </summary>
     public class JOOZ : WikiBooster
     {
@@ -19,14 +19,14 @@ namespace CalamityFandom.Content.Items.PermanentBoosters
         protected override int SellCopper => 300000;
     }
 
-    /// <summary>Wiki: SAUS.txt — +10 % de dégâts, pour toujours.</summary>
+    /// <summary>Wiki: SAUS.txt — +10% damage, forever.</summary>
     public class SAUS : WikiBooster
     {
         protected override int Rarity => ItemRarityID.Red;
         protected override int SellCopper => 1000000;
     }
 
-    /// <summary>Wiki: Potato Cat.txt — +45 % de dégâts du mode Rage, pour toujours (rareté « a » → 0).</summary>
+    /// <summary>Wiki: Potato Cat.txt — +45% Rage mode damage, forever (rarity "a" → 0).</summary>
     public class PotatoCat : WikiBooster
     {
         protected override int Rarity => ItemRarityID.White;
@@ -34,8 +34,8 @@ namespace CalamityFandom.Content.Items.PermanentBoosters
     }
 
     /// <summary>
-    /// Wiki: YashBrowns.txt — Rage +2 s, dégâts du mode Adrénaline +25 %, réduction des dégâts de l'Adrénaline pleine +7 %.
-    /// Endurance +250 : Stamina Meter (`Common/Stamina/`, 30/11).
+    /// Wiki: YashBrowns.txt — Rage +2 s, Adrenaline mode damage +25%, full Adrenaline damage reduction +7%.
+    /// Stamina +250: Stamina Meter (`Common/Stamina/`, 30/11).
     /// </summary>
     public class YashBrowns : WikiBooster
     {
@@ -43,7 +43,7 @@ namespace CalamityFandom.Content.Items.PermanentBoosters
         protected override int SellCopper => 300000;
     }
 
-    /// <summary>Wiki: Adrenaline of the Gods.txt — dégâts du mode Adrénaline +45 %, réduction des dégâts de l'Adrénaline pleine +15 %.</summary>
+    /// <summary>Wiki: Adrenaline of the Gods.txt — Adrenaline mode damage +45%, full Adrenaline damage reduction +15%.</summary>
     public class AdrenalineoftheGods : WikiBooster
     {
         protected override int Rarity => ModContent.RarityType<BurnishedAuric>();
@@ -57,7 +57,7 @@ namespace CalamityFandom.Content.Items.PermanentBoosters
         protected override int SellCopper => 0;
     }
 
-    /// <summary>Effets des bonus de Rage et d'Adrénaline du wiki, ajoutés à ceux de Calamity.</summary>
+    /// <summary>Effects of the wiki's Rage and Adrenaline bonuses, added to Calamity's.</summary>
     public class RipperBoosterPlayer : ModPlayer
     {
         private float lastAdrenaline, adrenalineBeforeHit;
@@ -74,7 +74,7 @@ namespace CalamityFandom.Content.Items.PermanentBoosters
             var cal = Player.Calamity();
             if (Has(nameof(SAUS)))
                 Player.GetDamage<GenericDamageClass>() += 0.1f;
-            // Remis à zéro par Calamity à chaque image (ResetEffects), lus après (UpdateRippers)
+            // Reset by Calamity every frame (ResetEffects), read afterwards (UpdateRippers)
             if (Has(nameof(PotatoCat)))
                 cal.RageDamageBoost += 0.45f;
             if (Has(nameof(YashBrowns)))
@@ -88,7 +88,7 @@ namespace CalamityFandom.Content.Items.PermanentBoosters
         public override void PostUpdateMiscEffects()
         {
             var cal = Player.Calamity();
-            // JOOZ : 10 % de charge en plus (Calamity charge l'Adrénaline juste avant, dans le même crochet)
+            // JOOZ: 10% more charge (Calamity charges Adrenaline just before, in the same hook)
             if (Has(nameof(JOOZ)) && !cal.adrenalineModeActive && cal.adrenaline > lastAdrenaline)
                 cal.adrenaline = System.Math.Min(cal.adrenalineMax, cal.adrenaline + (cal.adrenaline - lastAdrenaline) * 0.1f);
             lastAdrenaline = cal.adrenaline;
@@ -98,7 +98,7 @@ namespace CalamityFandom.Content.Items.PermanentBoosters
         {
             var cal = Player.Calamity();
             adrenalineBeforeHit = cal.adrenaline;
-            // Même condition que la réduction des dégâts de l'Adrénaline pleine de Calamity
+            // Same condition as Calamity's full Adrenaline damage reduction
             float extra = ExtraAdrenalineDR;
             if (extra > 0f && cal.AdrenalineEnabled && !cal.draedonsHeart && cal.adrenaline == cal.adrenalineMax && !cal.adrenalineModeActive
                 && cal.TotalEnergyShielding <= 0)
@@ -120,7 +120,7 @@ namespace CalamityFandom.Content.Items.PermanentBoosters
         {
             var cal = Player.Calamity();
             float extra = ExtraAdrenalineDamage;
-            // Fate (Taming du Wall of Flesh) : l'Adrénaline ne donne plus de dégâts
+            // Fate (Wall of Flesh Taming): Adrenaline no longer gives damage
             if (extra > 0f && cal.adrenalineModeActive && !cal.draedonsHeart && !Player.GetModPlayer<Taming.FatePlayer>().Active)
                 modifiers.SourceDamage *= 1f + extra / (1f + cal.GetAdrenalineDamage());
         }
@@ -129,7 +129,7 @@ namespace CalamityFandom.Content.Items.PermanentBoosters
 
 namespace CalamityFandom.Content.Items.Potions
 {
-    /// <summary>Wiki: Active Healing Potion.txt — soigne 600 PV ; Potion Sickness 40 s.</summary>
+    /// <summary>Wiki: Active Healing Potion.txt — heals 600 HP; Potion Sickness 40 s.</summary>
     public class ActiveHealingPotion : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 30;
@@ -157,7 +157,7 @@ namespace CalamityFandom.Content.Items.Potions
         }
     }
 
-    /// <summary>Fixe la durée de la Potion Sickness d'une potion du wiki (appliquée par Terraria après l'utilisation).</summary>
+    /// <summary>Sets the Potion Sickness duration of a wiki potion (applied by Terraria after use).</summary>
     public class ShortSicknessPlayer : ModPlayer
     {
         public int Pending;
@@ -174,7 +174,7 @@ namespace CalamityFandom.Content.Items.Potions
         }
     }
 
-    /// <summary>Wiki: Cobalt Skin Potion.txt — Cobalt Skin 8 min : +14 défense.</summary>
+    /// <summary>Wiki: Cobalt Skin Potion.txt — Cobalt Skin 8 min: +14 defense.</summary>
     public class CobaltSkinPotion : ModItem
     {
         public override void SetStaticDefaults() => Item.ResearchUnlockCount = 20;
@@ -197,12 +197,12 @@ namespace CalamityFandom.Content.Items.Potions
     }
 
     /// <summary>
-    /// Wiki: Sugars of Calamity.txt — Calamitous Euphoria 10 min (+30 % de vitesse, +50 % de dégâts, -30 % de critique,
-    /// -10 défense) ; à la fin : Calamitous Dysphoria 45 min (-10 % de vitesse, -20 % de dégâts, -20 % de critique, -40 % de
-    /// vitesse de minage, -10 défense). Plus de 2 prises d'affilée (pendant l'Euphoria ou la Dysphoria) : Calamitous Anxiety
-    /// 20 min (+15 % de vitesse, +5 défense, -50 % de dégâts, -90 % de critique). En reprendre retire la Dysphoria, qui revient
-    /// entière à la fin de l'Euphoria ou de l'Anxiety.
-    /// [choix] Critique en points ; l'Anxiety remplace l'Euphoria de la prise qui la déclenche.
+    /// Wiki: Sugars of Calamity.txt — Calamitous Euphoria 10 min (+30% speed, +50% damage, -30% crit,
+    /// -10 defense); at the end: Calamitous Dysphoria 45 min (-10% speed, -20% damage, -20% crit, -40%
+    /// mining speed, -10 defense). More than 2 doses in a row (during the Euphoria or the Dysphoria): Calamitous Anxiety
+    /// 20 min (+15% speed, +5 defense, -50% damage, -90% crit). Taking more removes the Dysphoria, which comes back
+    /// in full at the end of the Euphoria or the Anxiety.
+    /// [choix] Crit in points; the Anxiety replaces the Euphoria of the dose that triggers it.
     /// </summary>
     public class SugarsofCalamity : ModItem
     {
@@ -260,7 +260,7 @@ namespace CalamityFandom.Content.Buffs
         public override void Update(Player player, ref int buffIndex) => player.statDefense += 14;
     }
 
-    /// <summary>Euphoria et Anxiety donnent la Dysphoria quand elles se terminent.</summary>
+    /// <summary>Euphoria and Anxiety give the Dysphoria when they end.</summary>
     public abstract class SugarsBuff : ModBuff
     {
         public override string Texture => "CalamityFandom/Content/Buffs/Wiki/" + Name;

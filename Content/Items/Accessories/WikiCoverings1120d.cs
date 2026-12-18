@@ -13,15 +13,15 @@ using Terraria.GameContent;
 using Terraria.ID;
 using Terraria.ModLoader;
 
-// Lot AZ (20/11) : objets que le butin du wiki donne selon la difficulté (« {{expert|5%}} », « {{revengeance|100%}} »...,
-// lus par gen_loot.py depuis le 20/11). Ils tombent dès qu'ils existent.
+// Batch AZ (20/11): items the wiki loot gives depending on difficulty ("{{expert|5%}}", "{{revengeance|100%}}"...,
+// read by gen_loot.py since 20/11). They drop as soon as they exist.
 
 namespace CalamityFandom.Content.Items.Accessories
 {
     /// <summary>
-    /// Wiki: Arcanoid Orb.txt — une orbe immobile qui blesse au contact (120) et rend Confused (3 s) ; touche « Arcanoid
-    /// Orb » : l'orbe se replace au curseur pour 5 mana ; maintenue : elle suit le curseur en vidant le mana (Cosmic
-    /// Elemental, Expert 5 %). [choix] 1 mana toutes les 3 images en suivant ; dégâts d'invocation.
+    /// Wiki: Arcanoid Orb.txt — a motionless orb that hurts on contact (120) and inflicts Confused (3 s); "Arcanoid
+    /// Orb" key: the orb moves to the cursor for 5 mana; held: it follows the cursor draining mana (Cosmic
+    /// Elemental, Expert 5%). [choix] 1 mana every 3 frames while following; summon damage.
     /// </summary>
     public class ArcanoidOrb : WikiCovering
     {
@@ -45,8 +45,8 @@ namespace CalamityFandom.Content.Items.Accessories
     }
 
     /// <summary>
-    /// Wiki: Astral Bulwark.txt — ancien objet Expert d'Astrum Deus : être touché fait tomber cinq étoiles astrales du ciel
-    /// (Astral Infection 2 s) ; immunité à Astral Infection. [choix] Étoiles à 50 dégâts, vers l'ennemi le plus proche.
+    /// Wiki: Astral Bulwark.txt — former Expert item of Astrum Deus: being hit makes five astral stars fall from the sky
+    /// (Astral Infection 2 s); immunity to Astral Infection. [choix] Stars at 50 damage, towards the nearest enemy.
     /// </summary>
     public class AstralBulwark : WikiCovering
     {
@@ -67,11 +67,11 @@ namespace CalamityFandom.Content.Items.Accessories
     }
 
     /// <summary>
-    /// Wiki: Blood Element.txt — +12 % de dégâts magiques, +100 mana ; un coup magique fait tomber un morceau de viande
-    /// gelée (Confused et Burning Blood 3 s aux ennemis touchés) ; le ramasser donne un morceau ; touche « Consume » : tous
-    /// les morceaux renforcent la prochaine attaque magique (Dreadnautilus après Calamitas, Revengeance).
-    /// [choix] 10 morceaux au plus, +15 % de dégâts par morceau ; un morceau tombe au plus toutes les 30 images.
-    /// [technique] « Le reste du mana devient des contenants de viande » n'est pas fait.
+    /// Wiki: Blood Element.txt — +12% magic damage, +100 mana; a magic hit drops a chunk of frozen
+    /// meat (Confused and Burning Blood 3 s to enemies hit); picking it up gives a chunk; "Consume" key: all
+    /// chunks power up the next magic attack (Dreadnautilus after Calamitas, Revengeance).
+    /// [choix] 10 chunks at most, +15% damage per chunk; a chunk drops at most every 30 frames.
+    /// [technique] "The rest of the mana becomes meat containers" is not done.
     /// </summary>
     public class BloodElement : WikiCovering
     {
@@ -93,9 +93,9 @@ namespace CalamityFandom.Content.Items.Accessories
     }
 
     /// <summary>
-    /// Wiki: Burden Breaker.txt — ancien objet de Skeletron Prime : au-delà de 25 mph de vitesse horizontale, accélère de
-    /// 2,5 % par image jusqu'à un mur (ou la vitesse maximale, qui remet à zéro) ; inactif pendant un boss.
-    /// [choix] Vitesse maximale ramenée à 60 px par image (≈ 300 mph) pour que les blocs arrêtent encore le joueur.
+    /// Wiki: Burden Breaker.txt — former Skeletron Prime item: beyond 25 mph horizontal speed, accelerates by
+    /// 2.5% per frame until a wall (or the max speed, which resets); inactive during a boss.
+    /// [choix] Max speed brought down to 60 px per frame (≈ 300 mph) so that blocks still stop the player.
     /// </summary>
     public class BurdenBreaker : WikiCovering
     {
@@ -106,9 +106,9 @@ namespace CalamityFandom.Content.Items.Accessories
     }
 
     /// <summary>
-    /// Wiki: Dread Bone.txt — +10 % de dégâts d'invocation ; les sbires ont 20 % de chances d'un critique à 300 % ; après 5
-    /// attaques ou un critique, le sbire explose en sang et revient quelques secondes plus tard (Blood Zombie après l'Eater
-    /// of Worlds ou le Brain of Cthulhu, Expert 1 %). [choix] Absent 3 s (ni dégâts ni dessin).
+    /// Wiki: Dread Bone.txt — +10% summon damage; minions have a 20% chance of a 300% crit; after 5
+    /// attacks or a crit, the minion explodes into blood and comes back a few seconds later (Blood Zombie after the Eater
+    /// of Worlds or the Brain of Cthulhu, Expert 1%). [choix] Gone for 3 s (no damage, not drawn).
     /// </summary>
     public class DreadBone : WikiCovering
     {
@@ -123,8 +123,8 @@ namespace CalamityFandom.Content.Items.Accessories
     }
 
     /// <summary>
-    /// Wiki: Fancy Flesh Skull.txt — l'Adrénaline met deux fois plus de temps à se remplir mais dure quatre fois plus
-    /// (Wall of Flesh, Death 10 %).
+    /// Wiki: Fancy Flesh Skull.txt — Adrenaline takes twice as long to fill but lasts four times longer
+    /// (Wall of Flesh, Death 10%).
     /// </summary>
     public class FancyFleshSkull : WikiCovering
     {
@@ -160,7 +160,7 @@ namespace CalamityFandom.Content.Items.Accessories
 
         public override void PostUpdate()
         {
-            // Burden Breaker : accélération horizontale sans fin (hors combat de boss)
+            // Burden Breaker: endless horizontal acceleration (outside boss fights)
             if (!BurdenBreaker || Main.CurrentFrameFlags.AnyActiveBossNPC)
                 return;
             float vx = Math.Abs(Player.velocity.X);
@@ -208,7 +208,7 @@ namespace CalamityFandom.Content.Items.Accessories
         }
     }
 
-    /// <summary>Dread Bone : critiques des sbires, explosion après 5 attaques ou un critique, retour 3 s plus tard.</summary>
+    /// <summary>Dread Bone: minion crits, explosion after 5 attacks or a crit, back 3 s later.</summary>
     public class DreadBoneMinion : GlobalProjectile
     {
         public override bool InstancePerEntity => true;
@@ -273,8 +273,8 @@ namespace CalamityFandom.Content.Items.Accessories
 namespace CalamityFandom.Content.Items.Weapons.Ranged
 {
     /// <summary>
-    /// Wiki: Lead Wizard.txt — ancien fusil de Golem : les balles deviennent des balles jaunes à grande vitesse qui partent
-    /// au-dessus et en dessous du curseur (environ 30° entre les deux) ; 33 % de chances de ne pas consommer de munition.
+    /// Wiki: Lead Wizard.txt — former Golem rifle: bullets become high-velocity yellow bullets that go
+    /// above and below the cursor (about 30° between the two); 33% chance not to consume ammo.
     /// </summary>
     public class LeadWizard : ModItem
     {
@@ -324,7 +324,7 @@ namespace CalamityFandom.Content.Buffs
 
 namespace CalamityFandom.Content.Projectiles.Summon
 {
-    /// <summary>Orbe arcanoïde : reste où elle est ; touche Arcanoid Orb : au curseur (5 mana) ; maintenue : suit le curseur.</summary>
+    /// <summary>Arcanoid orb: stays where it is; Arcanoid Orb key: to the cursor (5 mana); held: follows the cursor.</summary>
     public class ArcanoidOrbMinion : WikiMinion
     {
         public override string Texture => "CalamityFandom/Content/Items/Accessories/ArcanoidOrb";
@@ -371,7 +371,7 @@ namespace CalamityFandom.Content.Projectiles.Summon
 
 namespace CalamityFandom.Content.Projectiles.Typeless
 {
-    /// <summary>Étoile astrale de l'Astral Bulwark : Astral Infection 2 s.</summary>
+    /// <summary>Astral Bulwark astral star: Astral Infection 2 s.</summary>
     public class BulwarkStar : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Projectiles/Typeless/BulwarkStar";
@@ -395,7 +395,7 @@ namespace CalamityFandom.Content.Projectiles.Typeless
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(ModContent.BuffType<AstralInfectionDebuff>(), 120);
     }
 
-    /// <summary>Morceau de viande gelée (Blood Element) : tombe (Confused et Burning Blood 3 s) ; se ramasse (un morceau, 10 au plus).</summary>
+    /// <summary>Frozen meat chunk (Blood Element): falls (Confused and Burning Blood 3 s); can be picked up (one chunk, 10 at most).</summary>
     public class FrozenMeat : ModProjectile
     {
         public override string Texture => "Terraria/Images/Item_" + ItemID.MonsterLasagna;

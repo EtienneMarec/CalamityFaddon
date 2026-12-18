@@ -16,12 +16,12 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Accessories.Lot1203
 {
     /// <summary>
-    /// Wiki: Rampart of Deicide.txt — covering d'après Umbrus (Revengeance) : 25 défense, 10 % de réduction des dégâts,
-    /// immunité au recul, +0,5 s d'invincibilité ; à la fin d'une invincibilité, +50 % de réduction des dégâts 0,5 s (10 %
-    /// de moins par coup d'affilée) ; touché : 3 à 5 Little Blood Demons qui tirent chacun 2 boules de feu (350) ; deux
-    /// auras sanguines autour du curseur (-15 défense dans l'ovale, -40 dans le cercle) ; un démon suit le curseur et
-    /// n'attaque que dans les auras, chair et sang en alternance toutes les 4 s ; clic : explosion sanguine (Hemophilia).
-    /// Rage et Adrenaline se remplissent 3 fois moins vite. Choix (paliers de Rage/Adrenaline non faits...) :
+    /// Wiki: Rampart of Deicide.txt — post-Umbrus covering (Revengeance): 25 defense, 10% damage reduction,
+    /// knockback immunity, +0.5 s of invincibility; at the end of an invincibility, +50% damage reduction for 0.5 s (10%
+    /// less per consecutive hit); when hit: 3 to 5 Little Blood Demons that each fire 2 fireballs (350); two
+    /// blood auras around the cursor (-15 defense in the oval, -40 in the circle); a demon follows the cursor and
+    /// only attacks in the auras, flesh and blood alternating every 4 s; click: blood explosion (Hemophilia).
+    /// Rage and Adrenaline fill 3 times slower. Choices (Rage/Adrenaline tiers not done...):
     /// docs/decisions.md.
     /// </summary>
     public class RampartofDeicide : WikiCovering
@@ -52,12 +52,12 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1203
         private bool wasImmune;
         private int bonusDRTime, hitStreak, sinceHit, clickCooldown;
         private float lastRage, lastAdrenaline;
-        /// <summary>Rage donnée par les poings du démon de chair (non ralentie).</summary>
+        /// <summary>Rage given by the flesh demon's fists (not slowed down).</summary>
         public float OwnRage;
 
         public override void ResetEffects() => Active = false;
 
-        /// <summary>L'ennemi est-il dans l'ovale (5 × 12 blocs) ou le cercle (rayon 5) ? 0 : non, 1 : ovale, 2 : cercle.</summary>
+        /// <summary>Is the enemy in the oval (5 × 12 blocks) or the circle (radius 5)? 0: no, 1: oval, 2: circle.</summary>
         public int AuraLevel(NPC npc)
         {
             Vector2 d = npc.Center - AuraCenter;
@@ -75,7 +75,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1203
             cal.AdrenalineChargeTime *= 3;
             if (Player.whoAmI == Main.myPlayer)
                 AuraCenter = Main.MouseWorld;
-            // Réduction des dégâts après l'invincibilité
+            // Damage reduction after the invincibility
             if (bonusDRTime > 0)
                 Player.endurance += Math.Max(0f, 0.5f - 0.1f * hitStreak);
         }
@@ -96,7 +96,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1203
                 bonusDRTime = 30;
             wasImmune = immune;
 
-            // Rage 3 fois moins vite (sauf celle des poings du démon de chair)
+            // Rage 3 times slower (except the flesh demon's fists')
             var cal = Player.Calamity();
             float dr = cal.rage - lastRage - OwnRage;
             if (dr > 0f && !cal.rageModeActive)
@@ -107,7 +107,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1203
 
             if (Player.whoAmI != Main.myPlayer)
                 return;
-            // Démon gardien
+            // Guardian demon
             int demon = ModContent.ProjectileType<DeicideDemon>();
             if (Player.ownedProjectileCounts[demon] == 0)
                 Projectile.NewProjectile(Player.GetSource_Misc("RampartofDeicide"), Main.MouseWorld, Vector2.Zero, demon, 0, 0f, Player.whoAmI);
@@ -118,7 +118,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1203
                 Dust.NewDustPerfect(AuraCenter + new Vector2((float)Math.Cos(a) * OvalHalfWidth, (float)Math.Sin(a) * OvalHalfHeight), DustID.Blood, Vector2.Zero, 0, default, 1.1f).noGravity = true;
                 Dust.NewDustPerfect(AuraCenter + a.ToRotationVector2() * CircleRadius, DustID.LifeDrain, Vector2.Zero, 0, default, 0.9f).noGravity = true;
             }
-            // Clic : explosion sanguine
+            // Click: blood explosion
             if (clickCooldown > 0)
                 clickCooldown--;
             else if (Main.mouseLeft && Main.mouseLeftRelease && !Player.mouseInterface)
@@ -144,7 +144,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1203
                     ModContent.ProjectileType<RampartBloodDemon>(), AverageDamage(350), 1f, Player.whoAmI);
         }
 
-        /// <summary>Dégâts sans classe, avec la moyenne des bonus de toutes les classes.</summary>
+        /// <summary>Classless damage, with the average of every class's bonuses.</summary>
         public int AverageDamage(int baseDamage)
         {
             DamageClass[] classes = { DamageClass.Melee, DamageClass.Ranged, DamageClass.Magic, DamageClass.Summon, ModContent.GetInstance<RogueDamageClass>() };
@@ -155,7 +155,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1203
         }
     }
 
-    /// <summary>Les auras : -15 défense dans l'ovale, -40 dans le cercle.</summary>
+    /// <summary>The auras: -15 defense in the oval, -40 in the circle.</summary>
     public class RampartDeicideAura : GlobalNPC
     {
         public override void ModifyIncomingHit(NPC npc, ref NPC.HitModifiers modifiers)
@@ -170,10 +170,10 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1203
     }
 
     /// <summary>
-    /// Démon gardien du Rampart of Deicide : suit le curseur ; chair (poings alternés, 750, Vulnerability Hex, +3 % de Rage)
-    /// et sang (saisit jusqu'à 7 ennemis : 550 puis 200/s, Slow, -4 % de DR par coup, soigne 5 %, +2 % d'Adrenaline) en
-    /// alternance toutes les 4 s ; pendant la Rage : chair seulement, deux fois plus vite, 1150 ; pendant l'Adrenaline : sang
-    /// seulement, ennemis sans limite, 450 toutes les 0,5 s.
+    /// Rampart of Deicide guardian demon: follows the cursor; flesh (alternating fists, 750, Vulnerability Hex, +3% Rage)
+    /// and blood (grabs up to 7 enemies: 550 then 200/s, Slow, -4% DR per hit, heals 5%, +2% Adrenaline)
+    /// alternating every 4 s; during Rage: flesh only, twice as fast, 1150; during Adrenaline: blood
+    /// only, unlimited enemies, 450 every 0.5 s.
     /// </summary>
     public class DeicideDemon : ModProjectile
     {
@@ -250,7 +250,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1203
                 SoundEngine.PlaySound(SoundID.Item88 with { Volume = 0.5f }, target.Center);
                 return;
             }
-            // Démon de sang : saisies
+            // Blood demon: grabs
             bool frenzy = cal.adrenalineModeActive;
             int max = frenzy ? int.MaxValue : 7;
             foreach (NPC n in Main.ActiveNPCs)
@@ -307,7 +307,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1203
         }
     }
 
-    /// <summary>Little Blood Demon du Rampart : tire 2 boules de feu (350, cherchent, traversent les blocs, sans critique) puis s'envole.</summary>
+    /// <summary>Rampart Little Blood Demon: fires 2 fireballs (350, homing, go through blocks, without crit) then flies away.</summary>
     public class RampartBloodDemon : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Items/Accessories/Lot1201/LittleBloodDemon";
@@ -343,7 +343,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1203
         }
     }
 
-    /// <summary>Petite boule de feu sanglante (image de celle de la Regeterrence).</summary>
+    /// <summary>Small bloody fireball (image of the Regeterrence's one).</summary>
     public class RampartFireball : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Items/Lot1201b/RegeterrenceFireball";
@@ -376,7 +376,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1203
         public override void ModifyHitNPC(NPC target, ref NPC.HitModifiers modifiers) => modifiers.DisableCrit();
     }
 
-    /// <summary>Explosion sanguine du clic : 4 blocs, Hemophilia +2 s (20 s au plus).</summary>
+    /// <summary>Click blood explosion: 4 blocks, Hemophilia +2 s (20 s at most).</summary>
     public class SanguineExplosionRampart : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";

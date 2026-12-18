@@ -12,13 +12,13 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Accessories.Lot1203
 {
     /// <summary>
-    /// Wiki: Aquatic Shardstone.txt — covering de Hardmode (The Forbidden Lantern) : frapper un ennemi à distance fait naître
-    /// une ombre (Shadow Shatter) qui grossit avec les dégâts infligés et jaillit quand l'ennemi meurt ou n'est plus touché
-    /// pendant 1 s (2 % de ses PV max pour un boss) ; sa « vie » = les dégâts infligés (+15 % si l'ennemi est mort) ; chaque
-    /// charge fait 33 % de cette vie, sans critique ; 4 ombres au plus. Touché : une ombre plus forte (150 % des dégâts
-    /// reçus) reste près du joueur, tire des lasers (50 %, traversent 3 ennemis) et charge les ennemis proches (100 %) ;
-    /// 2 au plus. [choix] Les ombres ne sont pas attaquées par les ennemis : une ombre fait 3 charges, une ombre forte dure
-    /// 10 s (voir docs/decisions.md).
+    /// Wiki: Aquatic Shardstone.txt — Hardmode covering (The Forbidden Lantern): hitting an enemy with ranged spawns
+    /// a shadow (Shadow Shatter) that grows with the damage dealt and bursts out when the enemy dies or is no longer hit
+    /// for 1 s (2% of its max HP for a boss); its "life" = the damage dealt (+15% if the enemy died); each
+    /// charge deals 33% of that life, without crit; 4 shadows at most. When hit: a stronger shadow (150% of the damage
+    /// taken) stays near the player, fires lasers (50%, go through 3 enemies) and charges nearby enemies (100%);
+    /// 2 at most. [choix] Shadows are not attacked by enemies: a shadow makes 3 charges, a strong shadow lasts
+    /// 10 s (see docs/decisions.md).
     /// </summary>
     public class AquaticShardstone : WikiCovering
     {
@@ -70,7 +70,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1203
         }
     }
 
-    /// <summary>Ombre en train de grossir dans un ennemi : dégâts à distance accumulés par le joueur local.</summary>
+    /// <summary>Shadow growing inside an enemy: ranged damage accumulated by the local player.</summary>
     public class ShardstoneNPC : GlobalNPC
     {
         public override bool InstancePerEntity => true;
@@ -82,7 +82,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1203
             owner = player.whoAmI;
             stored += damage;
             idle = 0;
-            // Boss et mini-boss : l'ombre jaillit à 2 % de leurs PV max
+            // Bosses and mini-bosses: the shadow bursts out at 2% of their max HP
             if ((npcIsBoss || npcLifeMax > 20000) && stored >= npcLifeMax * 0.02f)
                 Release(1f);
         }
@@ -120,7 +120,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1203
         }
     }
 
-    /// <summary>Shadow Shatter : ai[0] = vie (dégâts accumulés), ai[1] = 1 pour l'ombre forte du joueur.</summary>
+    /// <summary>Shadow Shatter: ai[0] = life (accumulated damage), ai[1] = 1 for the player's strong shadow.</summary>
     public class ShadowShatter : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Items/Accessories/Lot1203/ShadowShatter";
@@ -205,7 +205,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1203
         }
     }
 
-    /// <summary>Laser de l'ombre forte : traverse 3 ennemis, sans critique.</summary>
+    /// <summary>Strong shadow laser: goes through 3 enemies, without crit.</summary>
     public class ShadowLaser : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";

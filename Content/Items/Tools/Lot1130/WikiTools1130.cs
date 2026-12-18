@@ -16,14 +16,14 @@ using Terraria.ID;
 using Terraria.Localization;
 using Terraria.ModLoader;
 
-// Lot du 30/11 (4) : outils du wiki. Sources absentes (TODO) : Umbrus (Umbren Sprayer).
+// Batch of 30/11 (4): wiki tools. Missing sources (TODO): Umbrus (Umbren Sprayer).
 
 namespace CalamityFandom.Content.Items.Tools.Lot1130
 {
     /// <summary>
-    /// Wiki: Rod of Harmony.txt — forme « Exhume » de la Rod of Discord (Brimstone Locus de Calamity) : téléporte au curseur,
-    /// seulement après la Boss Rush ; Chaos State 15 s (pas d'autre téléportation, -30 % de dégâts, chute accélérée) ; une
-    /// fois sur cinq, un effet au hasard parmi les 15 de la page ; dans l'Abysse, tue sur le coup.
+    /// Wiki: Rod of Harmony.txt — "Exhume" form of the Rod of Discord (Calamity's Brimstone Locus): teleports to the cursor,
+    /// only after the Boss Rush; Chaos State 15 s (no other teleport, -30% damage, faster falling); one
+    /// time in five, a random effect among the page's 15; in the Abyss, kills instantly.
     /// </summary>
     public class RodofHarmony : ModItem
     {
@@ -54,7 +54,7 @@ namespace CalamityFandom.Content.Items.Tools.Lot1130
             player.GetModPlayer<HarmonyPlayer>().Chaos = true;
             if (player.Calamity().ZoneAbyss)
             {
-                // Trivia : la tige tue dans l'Abysse
+                // Trivia: the rod kills in the Abyss
                 player.KillMe(PlayerDeathReason.ByCustomReason(NetworkText.FromKey("Mods.CalamityFandom.RodofHarmony.Abyss", player.name)), 9999, 0);
                 return true;
             }
@@ -65,9 +65,9 @@ namespace CalamityFandom.Content.Items.Tools.Lot1130
     }
 
     /// <summary>
-    /// Wiki: Umbren Sprayer.txt — jet de brume du chaos (40 blocs, très rapide, à travers les blocs et les ennemis) qui ne
-    /// blesse pas : tout PNJ touché (ennemi, bestiole, PNJ de ville, boss) disparaît en fumée violette, sans butin, et un boss
-    /// n'est pas compté comme vaincu. Sans munitions ni mana. Lâché par Umbrus (TODO).
+    /// Wiki: Umbren Sprayer.txt — jet of chaos mist (40 blocks, very fast, through blocks and enemies) that does not
+    /// hurt: any NPC hit (enemy, critter, town NPC, boss) vanishes in purple smoke, with no loot, and a boss
+    /// is not counted as defeated. No ammo or mana. Dropped by Umbrus (TODO).
     /// </summary>
     public class UmbrenSprayer : ModItem
     {
@@ -92,11 +92,11 @@ namespace CalamityFandom.Content.Items.Tools.Lot1130
     }
 
     /// <summary>
-    /// Wiki: Aurikia-5220.txt — réunit le Shellphone, l'Asgardian Aegis, les Seeking Mechanisms, le XO-Tell, le Q.C.S.T.T. et
-    /// le Stat Meter. Dans l'inventaire : toutes les informations du Shellphone ; mis en favori : effets de l'Asgardian Aegis
-    /// (dont son dash). Utilisé : retour au point d'apparition. [technique] Le menu de téléportation (laboratoires,
-    /// sous-mondes) et le journal de messages (XO-Tell, pas encore fait) ne sont pas là ; un exemplaire par joueur et l'interdiction de
-    /// le jeter ne sont pas imposés.
+    /// Wiki: Aurikia-5220.txt — combines the Shellphone, the Asgardian Aegis, the Seeking Mechanisms, the XO-Tell, the Q.C.S.T.T. and
+    /// the Stat Meter. In the inventory: all the Shellphone's information; favorited: effects of the Asgardian Aegis
+    /// (including its dash). Used: return to the spawn point. [technique] The teleport menu (laboratories,
+    /// subworlds) and the message log (XO-Tell, not done yet) are missing; one copy per player and the ban on
+    /// throwing it away are not enforced.
     /// </summary>
     public class Aurikia5220 : ModItem
     {
@@ -134,7 +134,7 @@ namespace CalamityFandom.Content.Items.Tools.Lot1130
 
 namespace CalamityFandom.Content.Items.Tools.Lot1130
 {
-    /// <summary>Formes « Exhume » ajoutées à celles de Calamity (page Enchantment) quand les deux objets existent.</summary>
+    /// <summary>"Exhume" forms added to Calamity's (Enchantment page) when both items exist.</summary>
     public class WikiExhumes : ModSystem
     {
         private static readonly (string from, string to)[] Exhumes =
@@ -147,10 +147,10 @@ namespace CalamityFandom.Content.Items.Tools.Lot1130
 
         public static readonly List<(int from, int to)> Added = new();
 
-        // Après PostAddRecipes de WikiRecipes (la table des noms) : on attend la fin des recettes
+        // After WikiRecipes' PostAddRecipes (the name table): wait for the recipes to finish
         public override void PostSetupRecipes() => Register();
 
-        /// <summary>Ajoute les formes manquantes (une seule fois ; appelé aussi par l'auto-test, dont l'ordre n'est pas garanti).</summary>
+        /// <summary>Adds the missing forms (only once; also called by the self-test, whose order is not guaranteed).</summary>
         public static void Register()
         {
             if (Added.Count > 0)
@@ -168,7 +168,7 @@ namespace CalamityFandom.Content.Items.Tools.Lot1130
         public override void Unload() => Added.Clear();
     }
 
-    /// <summary>Chaos State de la Rod of Harmony et ses effets au hasard.</summary>
+    /// <summary>Chaos State of the Rod of Harmony and its random effects.</summary>
     public class HarmonyPlayer : ModPlayer
     {
         public bool Chaos;
@@ -197,7 +197,7 @@ namespace CalamityFandom.Content.Items.Tools.Lot1130
                 Player.statLifeMax2 = (int)(Player.statLifeMax2 * Math.Pow(0.9, LifeCuts));
         }
 
-        /// <summary>Un des 15 effets de la page, au hasard.</summary>
+        /// <summary>One of the page's 15 effects, at random.</summary>
         public static void RandomEffect(Player player)
         {
             var source = player.GetSource_Misc("RodofHarmony");
@@ -205,7 +205,7 @@ namespace CalamityFandom.Content.Items.Tools.Lot1130
             switch (Main.rand.Next(15))
             {
                 case 0:
-                    // [technique] The Devourer of Gods : le combat normal (pas directement sa seconde phase)
+                    // [technique] The Devourer of Gods: the normal fight (not straight to its second phase)
                     Summon(player, ModContent.NPCType<CalamityMod.NPCs.DevourerofGods.DevourerofGodsHead>());
                     break;
                 case 1:
@@ -274,8 +274,8 @@ namespace CalamityFandom.Content.Items.Tools.Lot1130
         }
 
         /// <summary>
-        /// [choix] « Changing the world's difficulty mode at random » : hors combat de boss et en Expert ou Master, tire au
-        /// hasard Expert seul, Revengeance ou Death (seul le joueur solo ou le serveur le change).
+        /// [choix] "Changing the world's difficulty mode at random": outside boss fights and in Expert or Master, picks at
+        /// random Expert alone, Revengeance or Death (only the solo player or the server changes it).
         /// </summary>
         private static void RandomDifficulty()
         {
@@ -291,7 +291,7 @@ namespace CalamityFandom.Content.Items.Tools.Lot1130
         }
     }
 
-    /// <summary>Dynamite de la Rod of Harmony : se divise deux fois en 4 (21 en tout), puis chaque morceau explose comme une Dynamite.</summary>
+    /// <summary>Rod of Harmony dynamite: splits twice into 4 (21 in all), then each piece explodes like a Dynamite.</summary>
     public class HarmonyDynamite : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.Dynamite;
@@ -333,7 +333,7 @@ namespace CalamityFandom.Content.Items.Tools.Lot1130
         }
     }
 
-    /// <summary>Météore de Leviathan (Rod of Harmony) : tombe du ciel à travers les blocs, 260 dégâts (520 en Expert).</summary>
+    /// <summary>Leviathan meteor (Rod of Harmony): falls from the sky through blocks, 260 damage (520 in Expert).</summary>
     public class HarmonyMeteor : ModProjectile
     {
         public override string Texture => "Terraria/Images/Projectile_" + ProjectileID.Meteor1;
@@ -354,7 +354,7 @@ namespace CalamityFandom.Content.Items.Tools.Lot1130
         }
     }
 
-    /// <summary>Brume du chaos de l'Umbren Sprayer : 40 blocs, traverse tout ; tout PNJ touché disparaît sans butin.</summary>
+    /// <summary>Umbren Sprayer chaos mist: 40 blocks, goes through everything; any NPC hit vanishes with no loot.</summary>
     public class ChaosMist : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -386,7 +386,7 @@ namespace CalamityFandom.Content.Items.Tools.Lot1130
             }
         }
 
-        /// <summary>Fait disparaître le PNJ (et tous les segments d'un ver) sans butin ni victoire.</summary>
+        /// <summary>Makes the NPC (and every segment of a worm) vanish with no loot and no victory.</summary>
         public static void Vaporize(NPC npc)
         {
             int root = npc.realLife >= 0 ? npc.realLife : npc.whoAmI;

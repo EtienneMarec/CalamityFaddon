@@ -12,17 +12,17 @@ using Terraria.Audio;
 using Terraria.ID;
 using Terraria.ModLoader;
 
-// Lot AQ (20/11) : coverings qui cumulent les effets d'objets existants (les UpdateAccessory de Calamity sont appelés tels
-// quels) et ajoutent les leurs.
+// Batch AQ (20/11): coverings that stack the effects of existing items (Calamity's UpdateAccessory are called as
+// they are) and add their own.
 
 namespace CalamityFandom.Content.Items.Accessories
 {
     /// <summary>
-    /// Wiki: Quantum Flahium Shock Device.txt — effets du Fungal Symbiote, du Warbanner of the Sun et du Yoyo Bag ; +40 %
-    /// de dégâts et de vitesse de mêlée, +35 % de dégâts de vraie mêlée, +15 % de critique de mêlée, +10 de pénétration
-    /// d'armure ; les coups de mêlée infligent Flahmes (3 s) ; les coups de vraie mêlée lancent de la flah dans plusieurs
-    /// directions. [choix] Le Warbanner de Calamity (Warbanner of the Righteous, que Calamity++ appelle Warbanner of the Sun) ;
-    /// contrepoids vanilla ; 4 éclats de flah (25 % des dégâts) au plus toutes les 10 images.
+    /// Wiki: Quantum Flahium Shock Device.txt — effects of the Fungal Symbiote, the Warbanner of the Sun and the Yoyo Bag; +40%
+    /// melee damage and speed, +35% true melee damage, +15% melee crit, +10 armor
+    /// penetration; melee hits inflict Flahmes (3 s); true melee hits throw flah in several
+    /// directions. [choix] Calamity's Warbanner (Warbanner of the Righteous, which Calamity++ calls Warbanner of the Sun);
+    /// vanilla counterweight; 4 flah shards (25% of the damage) at most every 10 frames.
     /// </summary>
     public class QuantumFlahiumShockDevice : WikiCovering
     {
@@ -46,11 +46,11 @@ namespace CalamityFandom.Content.Items.Accessories
     }
 
     /// <summary>
-    /// Wiki: Quantum Flahium Ejection Device.txt — effets des Dragon Scales et de l'Ethereal Extorter ; +50 % de dégâts et
-    /// +25 % de vitesse de spy, +15 % de critique de spy, +50 de furtivité max, furtivité 15 % plus rapide ; frappes furtives :
-    /// toujours critiques, +50 de pénétration, +10 % de dégâts, la moitié de la furtivité seulement, et trois flares de
-    /// flahium (300) qui tombent autour du tir ; les tirs de spy lâchent une flahblade (80, chercheuse) toutes les 0,5 s,
-    /// sept au plus ; Flahmes 3 s. [technique] La ruée « Booster Dash » (description coupée sur la page) n'est pas faite.
+    /// Wiki: Quantum Flahium Ejection Device.txt — effects of the Dragon Scales and the Ethereal Extorter; +50% spy damage and
+    /// +25% spy speed, +15% spy crit, +50 max stealth, stealth 15% faster; stealth strikes:
+    /// always crit, +50 penetration, +10% damage, only half the stealth, and three flahium flares
+    /// (300) that fall around the shot; spy shots drop a flahblade (80, homing) every 0.5 s,
+    /// seven at most; Flahmes 3 s. [technique] The "Booster Dash" (description cut on the page) is not done.
     /// </summary>
     public class QuantumFlahiumEjectionDevice : WikiCovering
     {
@@ -76,12 +76,12 @@ namespace CalamityFandom.Content.Items.Accessories
     }
 
     /// <summary>
-    /// Wiki: Zenith Arcanum.txt — +20 % de dégâts d'invocation et de défense, +15 % de vitesse de minage, +4 régénération,
-    /// +8 sbires, plus de recul des sbires ; invoque les esprits du monde (élémentaires, gladiateurs, trio de Howl : Heart of
-    /// the Elements, Gladiator's Locket et Howl's Heart de Calamity), dont la Rare Sand Elemental qui soigne ; les sbires
-    /// infligent huit debuffs 3 s et font apparaître des membres squelettiques (660, Vulnerability Hex) au contact.
-    /// [technique] Plague Elemental, Sulphur Elemental et Young Duke n'existent pas dans Calamity : absents.
-    /// [choix] Un membre squelettique au plus toutes les 30 images (Demon Flames : debuff du wiki, lot BC).
+    /// Wiki: Zenith Arcanum.txt — +20% summon damage and defense, +15% mining speed, +4 regeneration,
+    /// +8 minions, more minion knockback; summons the spirits of the world (elementals, gladiators, Howl's trio: Heart of
+    /// the Elements, Gladiator's Locket and Howl's Heart from Calamity), including the Rare Sand Elemental that heals; minions
+    /// inflict eight debuffs 3 s and spawn skeletal limbs (660, Vulnerability Hex) on contact.
+    /// [technique] Plague Elemental, Sulphur Elemental and Young Duke do not exist in Calamity: absent.
+    /// [choix] One skeletal limb at most every 30 frames (Demon Flames: wiki debuff, batch BC).
     /// </summary>
     public class ZenithArcanum : WikiCovering
     {
@@ -140,7 +140,7 @@ namespace CalamityFandom.Content.Items.Accessories
                 target.AddBuff(ModContent.BuffType<Buffs.Flahmes>(), 180);
         }
 
-        /// <summary>Vraie mêlée (Shock Device) : 4 éclats de flah dans des directions au hasard.</summary>
+        /// <summary>True melee (Shock Device): 4 flah shards in random directions.</summary>
         private void EmitFlah(NPC target, int damage)
         {
             if (FlahCooldown > 0 || Player.whoAmI != Main.myPlayer)
@@ -152,7 +152,7 @@ namespace CalamityFandom.Content.Items.Accessories
         }
     }
 
-    /// <summary>Ejection Device (tirs de spy) et Zenith Arcanum (coups des sbires).</summary>
+    /// <summary>Ejection Device (spy shots) and Zenith Arcanum (minion hits).</summary>
     public class Coverings1120Projectile : GlobalProjectile
     {
         public override bool InstancePerEntity => true;
@@ -171,12 +171,12 @@ namespace CalamityFandom.Content.Items.Accessories
             if (cp == null || !cp.Ejection || projectile.owner != Main.myPlayer || !IsRogue(projectile))
                 return;
             var source = projectile.GetSource_FromThis();
-            // Frappe furtive : trois flares de flahium tombent autour du tir
+            // Stealth strike: three flahium flares fall around the shot
             if (age == 0 && projectile.Calamity().stealthStrike)
                 for (int i = -1; i <= 1; i++)
                     Projectile.NewProjectile(source, projectile.Center + new Vector2(i * 120f, -700f), new Vector2(-i * 1.5f, 18f),
                         ModContent.ProjectileType<Projectiles.Rogue.FlahiumFlare>(), (int)cp.Player.GetTotalDamage(ModContent.GetInstance<RogueDamageClass>()).ApplyTo(300), 3f, projectile.owner);
-            // Une flahblade toutes les 0,5 s, sept au plus
+            // One flahblade every 0.5 s, seven at most
             if (++age % 30 == 0 && cp.Player.ownedProjectileCounts[ModContent.ProjectileType<Projectiles.Rogue.Flahblade>()] < 7)
                 Projectile.NewProjectile(source, projectile.Center, Main.rand.NextVector2Unit() * 6f, ModContent.ProjectileType<Projectiles.Rogue.Flahblade>(),
                     (int)cp.Player.GetTotalDamage(ModContent.GetInstance<RogueDamageClass>()).ApplyTo(80), 2f, projectile.owner);
@@ -231,7 +231,7 @@ namespace CalamityFandom.Content.Items.Accessories
 
 namespace CalamityFandom.Content.Projectiles.Typeless
 {
-    /// <summary>Éclat de flah (Shock Device) : Flahmes 3 s.</summary>
+    /// <summary>Flah shard (Shock Device): Flahmes 3 s.</summary>
     public class FlahShard : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Projectiles/Typeless/FlahShard";
@@ -259,7 +259,7 @@ namespace CalamityFandom.Content.Projectiles.Typeless
 
 namespace CalamityFandom.Content.Projectiles.Rogue
 {
-    /// <summary>Flahblade (Ejection Device) : 80 dégâts de spy, fonce sur les ennemis ; Flahmes 3 s.</summary>
+    /// <summary>Flahblade (Ejection Device): 80 spy damage, rushes at enemies; Flahmes 3 s.</summary>
     public class Flahblade : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Projectiles/Rogue/Flahblade";
@@ -289,7 +289,7 @@ namespace CalamityFandom.Content.Projectiles.Rogue
         public override Color? GetAlpha(Color lightColor) => Color.White;
     }
 
-    /// <summary>Flare de flahium (frappe furtive de l'Ejection Device) : tombe du ciel, explose.</summary>
+    /// <summary>Flahium flare (Ejection Device stealth strike): falls from the sky, explodes.</summary>
     public class FlahiumFlare : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Projectiles/Typeless/FlahShard";
@@ -326,7 +326,7 @@ namespace CalamityFandom.Content.Projectiles.Rogue
 
 namespace CalamityFandom.Content.Projectiles.Summon
 {
-    /// <summary>Membre squelettique (Zenith Arcanum) : jaillit vers l'ennemi, 660, Vulnerability Hex 3 s.</summary>
+    /// <summary>Skeletal limb (Zenith Arcanum): bursts out towards the enemy, 660, Vulnerability Hex 3 s.</summary>
     public class SkeletalLimb : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Projectiles/Summon/SkeletalLimb";

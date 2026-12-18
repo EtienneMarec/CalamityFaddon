@@ -17,17 +17,17 @@ using Terraria.GameInput;
 using Terraria.ID;
 using Terraria.ModLoader;
 
-// Lot du 01/12 (8) : objets du wiki qui bloquaient des recettes (reports/recipes.md) : Plague Station, Regeterrence, Deck of
+// Batch of 01/12 (8): wiki items that blocked recipes (reports/recipes.md): Plague Station, Regeterrence, Deck of
 // Souls, Skyalcon Spallation.
 
 namespace CalamityFandom.Content.Items.Lot1201b
 {
     /// <summary>
-    /// Wiki: Plague Station.txt — invoque un trône volant (comme l'UFO du Cosmic Car Key) : 51 mph horizontalement et
-    /// verticalement, accélération quasi immédiate ; « Exo Chair Speed Up » maintenue : × 1,5, « Exo Chair Slow Down » : × 0,75 ;
-    /// traverse les liquides et les toiles d'araignée. Lâché par The Plaguebringer Goliath (WikiLoot).
-    /// [technique] « Slow Down » : la touche de Calamity ; « Speed Up » : touche de ce mod (Calamity n'en a pas).
-    /// 51 mph ≈ 10 px par image (1 px par image ≈ 5,11 mph ; 20 avant le 04/12, erreur de conversion).
+    /// Wiki: Plague Station.txt — summons a flying throne (like the Cosmic Car Key's UFO): 51 mph horizontally and
+    /// vertically, near-instant acceleration; "Exo Chair Speed Up" held: × 1.5, "Exo Chair Slow Down": × 0.75;
+    /// goes through liquids and cobwebs. Dropped by The Plaguebringer Goliath (WikiLoot).
+    /// [technique] "Slow Down": Calamity's key; "Speed Up": this mod's key (Calamity has none).
+    /// 51 mph ≈ 10 px per frame (1 px per frame ≈ 5.11 mph; 20 before 04/12, conversion error).
     /// </summary>
     public class PlagueStation : ModItem
     {
@@ -144,13 +144,13 @@ namespace CalamityFandom.Content.Items.Lot1201b
     }
 
     /// <summary>
-    /// Wiki: Regeterrence.txt — covering de Revengeance : double la vie, dont la moitié devient des cartouches d'âme ; un coup
-    /// reçu ouvre une cartouche (dégâts réduits, boules de feu sanglantes) ; la touche « Destroy » en écrase une (boules plus
-    /// fortes, plus de furtivité) ; 20 s pour réparer une cartouche écrasée. Boules : Abyssal Flames et Vulnerability Hex 5 s.
-    /// Lâché par le Hemogoblin Shark et la Blood Eel (20 % en Revengeance, TODO : absents).
-    /// [choix] 4 cartouches valant chacune un huitième de la vie doublée (la vie maximale reste donc la même, plus 4 tampons) ;
-    /// une cartouche ouverte divise le coup par deux et se répare en 20 s aussi ; 4 boules (8 à 200 % quand on écrase) à 300 +
-    /// 50 % du coup ; écraser rend 25 % de furtivité.
+    /// Wiki: Regeterrence.txt — Revengeance covering: doubles life, half of which becomes soul cartridges; a hit
+    /// taken opens a cartridge (reduced damage, bloody fireballs); the "Destroy" key crushes one (stronger balls,
+    /// more stealth); 20 s to repair a crushed cartridge. Balls: Abyssal Flames and Vulnerability Hex 5 s.
+    /// Dropped by the Hemogoblin Shark and the Blood Eel (20% in Revengeance, TODO: missing).
+    /// [choix] 4 cartridges each worth one eighth of the doubled life (so max life stays the same, plus 4 buffers);
+    /// an open cartridge halves the hit and also repairs in 20 s; 4 balls (8 at 200% when crushing) at 300 +
+    /// 50% of the hit; crushing gives back 25% stealth.
     /// </summary>
     public class Regeterrence : ModItem
     {
@@ -212,7 +212,7 @@ namespace CalamityFandom.Content.Items.Lot1201b
         {
             if (!Equipped)
                 return;
-            // Vie doublée, dont la moitié en cartouches : la vie maximale ne change pas (les cartouches sont les tampons)
+            // Doubled life, half of it in cartridges: max life does not change (the cartridges are the buffers)
             for (int i = 0; i < Canisters; i++)
                 if (Repair[i] > 0)
                     Repair[i]--;
@@ -254,7 +254,7 @@ namespace CalamityFandom.Content.Items.Lot1201b
         {
             if (!Equipped || Main.gameMenu || drawInfo.shadow != 0f)
                 return;
-            // Cartouches au-dessus de la tête : rouge = intacte
+            // Cartridges above the head: red = intact
             for (int i = 0; i < Canisters; i++)
             {
                 Vector2 pos = Player.Top + new Vector2((i - 1.5f) * 10f, -14f);
@@ -265,7 +265,7 @@ namespace CalamityFandom.Content.Items.Lot1201b
         }
     }
 
-    /// <summary>Boule de feu sanglante (Regeterrence) : cherche, Abyssal Flames et Vulnerability Hex 5 s.</summary>
+    /// <summary>Bloody fireball (Regeterrence): homing, Abyssal Flames and Vulnerability Hex 5 s.</summary>
     public class RegeterrenceFireball : ModProjectile
     {
         public override void SetStaticDefaults() => Main.projFrames[Type] = 4;
@@ -302,11 +302,11 @@ namespace CalamityFandom.Content.Items.Lot1201b
     }
 
     /// <summary>
-    /// Wiki: Deck of Souls.txt — talismans rapides sans gravité qui se collent aux ennemis (3 au plus par ennemi) et lâchent
-    /// des âmes qui cherchent (50 % des dégâts de base). Frappe furtive : talisman à 80 %, plus d'âmes une fois collé
-    /// (40 % chacune), et des âmes qui restent sur son trajet (80 %). [choix] Une âme toutes les 40 images pendant 6 s (deux
-    /// en frappe furtive) ; une âme de trajet toutes les 6 images. Image de l'objet : celle du talisman (le wiki n'a pas
-    /// l'icône, `docs/SPRITES.md`).
+    /// Wiki: Deck of Souls.txt — fast talismans without gravity that stick to enemies (3 at most per enemy) and release
+    /// homing souls (50% of base damage). Stealth strike: talisman at 80%, more souls once stuck
+    /// (40% each), and souls that stay along its path (80%). [choix] One soul every 40 frames for 6 s (two
+    /// on a stealth strike); one path soul every 6 frames. Item image: the talisman's (the wiki does not have
+    /// the icon, `docs/SPRITES.md`).
     /// </summary>
     public class DeckofSouls : ModItem
     {
@@ -341,7 +341,7 @@ namespace CalamityFandom.Content.Items.Lot1201b
         }
     }
 
-    /// <summary>Talisman : file droit, se colle au premier ennemi (ai[0] = 1, ai[1] = ennemi) et lâche des âmes.</summary>
+    /// <summary>Talisman: flies straight, sticks to the first enemy (ai[0] = 1, ai[1] = enemy) and releases souls.</summary>
     public class PhantomTalisman : ModProjectile
     {
         private Vector2 offset;
@@ -407,7 +407,7 @@ namespace CalamityFandom.Content.Items.Lot1201b
         }
     }
 
-    /// <summary>Âme perdue : cherche les ennemis ; ai[0] = 1 : âme de trajet, qui reste un moment sur place.</summary>
+    /// <summary>Lost soul: homes on enemies; ai[0] = 1: path soul, which stays in place for a while.</summary>
     public class LostSoul : ModProjectile
     {
         public override void SetStaticDefaults() => Main.projFrames[Type] = 4;
@@ -441,9 +441,9 @@ namespace CalamityFandom.Content.Items.Lot1201b
     }
 
     /// <summary>
-    /// Wiki: Skyalcon Spallation.txt — sbire : un drone qui tire des lasers (Miracle Blight). Amélioration du Calamari's Lament
-    /// et dernière du Squirrel Baron Staff. [choix] La page n'a pas d'infobox : 420 dégâts, 10 de mana, rareté 15, 30 or à la
-    /// vente, une place ; un laser toutes les 20 images, Miracle Blight 3 s.
+    /// Wiki: Skyalcon Spallation.txt — minion: a drone that fires lasers (Miracle Blight). Upgrade of the Calamari's Lament
+    /// and last of the Squirrel Baron Staff. [choix] The page has no infobox: 420 damage, 10 mana, rarity 15, sells for
+    /// 30 gold, one slot; one laser every 20 frames, Miracle Blight 3 s.
     /// </summary>
     public class SkyalconSpallation : WikiMinionStaff
     {

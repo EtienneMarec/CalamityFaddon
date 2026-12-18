@@ -8,11 +8,11 @@ namespace CalamityFandom.Content.Items.Taming
 {
     /// Wiki: Holographic Chessboard.txt
     /// <summary>
-    /// Holographic Chessboard : cité par la page Taming (« Beat the Brain of Cthulhu at chess using the Holographic
-    /// Chessboard »), sans page. [validé 31/10] Lance des problèmes d'échecs : 3 mats en un tirés parmi 45 contre le Brain
-    /// of Cthulhu, mats en deux contre XP-00 Hypnos (plus dur). Sans boss : entraînement. [choix] Fabriqué à l'établi
-    /// (verre, bois, étoile filante) pour que la méthode soit faisable sans tuer de boss ; sprite de l'utilisateur (14/12).
-    /// [validé 31/10] Près d'un autre PNJ (10 blocs, hors boss) : même mise en scène, partie pour le plaisir.
+    /// Holographic Chessboard: cited by the Taming page ("Beat the Brain of Cthulhu at chess using the Holographic
+    /// Chessboard"), no page. [validé 31/10] Starts chess puzzles: 3 mates in one drawn from 45 against the Brain
+    /// of Cthulhu, mates in two against XP-00 Hypnos (harder). Without a boss: practice. [choix] Crafted at the Work Bench
+    /// (glass, wood, fallen star) so the method is doable without killing a boss; the user's sprite (14/12).
+    /// [validé 31/10] Near another NPC (10 blocks, not a boss): same staging, a game for fun.
     /// </summary>
     public class HolographicChessboard : ModItem
     {
@@ -27,7 +27,7 @@ namespace CalamityFandom.Content.Items.Taming
             Item.value = Item.sellPrice(silver: 20);
         }
 
-        // Pas avant la fin du cri d'apparition du boss
+        // Not before the end of the boss's spawn roar
         public override bool CanUseItem(Player player) => ChessUISystem.Session == null && !ChessScene.BossStillRoaring(player);
 
         public override bool? UseItem(Player player)
@@ -37,7 +37,7 @@ namespace CalamityFandom.Content.Items.Taming
             NPC mob = null;
             foreach (var npc in Main.ActiveNPCs)
             {
-                // XP-00 Hypnos (01/12) : mats en deux
+                // XP-00 Hypnos (01/12): mates in two
                 if (npc.type == ModContent.NPCType<NPCs.Hypnos.XP00Hypnos>() && npc.Distance(player.Center) < 3000f
                     && !TamingSystem.Untamable.Contains(NPCs.Hypnos.XP00Hypnos.TamingKey))
                 {
@@ -49,7 +49,7 @@ namespace CalamityFandom.Content.Items.Taming
                     ChessUISystem.Open("Brain of Cthulhu", false, npc);
                     return true;
                 }
-                // Autre PNJ à moins de 10 blocs : partie pour le plaisir (le plus proche)
+                // Another NPC within 10 blocks: a game for fun (the nearest one)
                 if (ChessScene.CanPlay(npc) && npc.WithinRange(player.Center, ChessScene.MobRange)
                     && (mob == null || npc.DistanceSQ(player.Center) < mob.DistanceSQ(player.Center)))
                     mob = npc;
@@ -58,6 +58,6 @@ namespace CalamityFandom.Content.Items.Taming
             return true;
         }
 
-        // Recette : page Recipes_Work Bench_register du wiki (10 Glass, 10 Any Wood, 1 Fallen Star), appliquée par WikiRecipes
+        // Recipe: the wiki's Recipes_Work Bench_register page (10 Glass, 10 Any Wood, 1 Fallen Star), applied by WikiRecipes
     }
 }

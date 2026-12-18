@@ -7,13 +7,13 @@ using Terraria.Audio;
 using Terraria.ID;
 using Terraria.ModLoader;
 
-// Munitions en Flahium du wiki (02/11), fabriquées à la Draedon's Forge (recettes du wiki : 4999 par Flahium Bar).
+// Wiki Flahium ammo (02/11), crafted at the Draedon's Forge (wiki recipes: 4999 per Flahium Bar).
 
 namespace CalamityFandom.Content.Items.Ammo
 {
     /// <summary>
-    /// Wiki: Flah Round.txt — balle lourde qui explose et rebondit sur un ennemi ou un obstacle (9 fois), petites explosions
-    /// à 33 % des dégâts, puis grande explosion à 150 % (Flahmes 3 s). [choix] Rayons : 3 et 8 blocs.
+    /// Wiki: Flah Round.txt — heavy bullet that explodes and bounces off an enemy or an obstacle (9 times), small explosions
+    /// at 33% of the damage, then a big explosion at 150% (Flahmes 3 s). [choix] Radii: 3 and 8 blocks.
     /// </summary>
     public class FlahRound : ModItem
     {
@@ -36,8 +36,8 @@ namespace CalamityFandom.Content.Items.Ammo
     }
 
     /// <summary>
-    /// Wiki: Flarrow.txt — flèche qui cherche lentement les ennemis pendant 2 s puis fonce sur eux à grande vitesse, à travers
-    /// les blocs. [choix] Vitesse de la charge : 30 ; sans cible au bout de 2 s, elle continue tout droit.
+    /// Wiki: Flarrow.txt — arrow that slowly homes on enemies for 2 s then rushes at them at high speed, through
+    /// blocks. [choix] Charge speed: 30; without a target after 2 s, it keeps going straight.
     /// </summary>
     public class Flarrow : ModItem
     {
@@ -85,7 +85,7 @@ namespace CalamityFandom.Content.Projectiles.Ranged
             Lighting.AddLight(Projectile.Center, 0.6f, 0.2f, 0.6f);
         }
 
-        /// <summary>Un rebond : petite explosion ; au 9e, la grande explosion finale.</summary>
+        /// <summary>A bounce: small explosion; on the 9th, the big final explosion.</summary>
         private void Bounce()
         {
             Projectile.ai[0]++;
@@ -114,7 +114,7 @@ namespace CalamityFandom.Content.Projectiles.Ranged
         }
     }
 
-    /// <summary>Explosion de Flahium (ai[0] = 1 : la grande, avec Flahmes 3 s).</summary>
+    /// <summary>Flahium explosion (ai[0] = 1: the big one, with Flahmes 3 s).</summary>
     public class FlahBlast : ModProjectile
     {
         public override string Texture => "CalamityMod/Projectiles/InvisibleProj";
@@ -153,7 +153,7 @@ namespace CalamityFandom.Content.Projectiles.Ranged
         }
     }
 
-    /// <summary>Flarrow : cherche lentement 2 s, puis fonce à 30 vers sa cible, à travers les blocs.</summary>
+    /// <summary>Flarrow: homes slowly for 2 s, then rushes at 30 towards its target, through blocks.</summary>
     public class FlarrowProj : ModProjectile
     {
         public override string Texture => "CalamityFandom/Content/Items/Ammo/Flarrow";

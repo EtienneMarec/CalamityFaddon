@@ -10,10 +10,10 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Armor.Vanity
 {
     /// <summary>
-    /// Wiki: Blank Stare.txt — casque de vanité post-Moon Lord lâché par le Tall Man (5 %, WikiLoot) : remplace le visage
-    /// et les cheveux du joueur par une tête chauve sans traits. Rareté 14, 32 or.
-    /// [technique] Le casque n'a pas d'image : on cache la tête, les yeux et les cheveux, et un calque redessine la peau de
-    /// la tête de Terraria (sans les yeux) à la couleur de peau du joueur.
+    /// Wiki: Blank Stare.txt — post-Moon Lord vanity helmet dropped by the Tall Man (5%, WikiLoot): replaces the player's
+    /// face and hair with a bald featureless head. Rarity 14, 32 gold.
+    /// [technique] The helmet has no image: the head, eyes and hair are hidden, and a layer redraws the skin of
+    /// Terraria's head (without the eyes) in the player's skin color.
     /// </summary>
     [AutoloadEquip(EquipType.Head)]
     public class BlankStare : ModItem
@@ -39,7 +39,7 @@ namespace CalamityFandom.Content.Items.Armor.Vanity
         }
     }
 
-    /// <summary>Tête chauve sans visage de la Blank Stare : la peau de la tête, sans les yeux.</summary>
+    /// <summary>Bald faceless head of the Blank Stare: the head's skin, without the eyes.</summary>
     public class BlankStareLayer : PlayerDrawLayer
     {
         public override Position GetDefaultPosition() => new BeforeParent(PlayerDrawLayers.Head);
