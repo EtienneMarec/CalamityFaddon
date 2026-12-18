@@ -19,10 +19,12 @@ namespace CalamityFandom.Content.Subworlds.Caelus
     /// <summary>
     /// Caelus wildlife (Caelus page, "monsters"): nothing else spawns there. Each wiki name is resolved in game
     /// (<see cref="WikiNames.FindNPCs"/>); those that don't exist yet (Wulfrum Scouter, Rust Slime, Exo Scouter,
-    /// Cosmilite Slime, Primordial Rainbow Slime) are ignored. Altitudes from the Notes table (0 at the bottom, 1 at the top):
+    /// Cosmilite Slime) are ignored. Altitudes from the Notes table (0 at the bottom, 1 at the top):
     /// Harpy, Wyvern, Sunskater and Cloud Elemental below 7.5%, Aero Slime below 10%, Wulfrum Pylon and Side Mollusk below
     /// 45%, Cosmic Elemental, Astral Probe, Astral Slime, Asura, Shockstorm Shuttle and Exo Obelisk below 90%, Elemental
     /// Spawns above 80%, La Ruga at the top (above 90%, after the Mechanical Horde and a defeated La Ruga).
+    /// Primordial Rainbow Slime: "can rarely spawn around Pitchblende planetoids" ([choix] spawn point within 30 tiles of
+    /// Pitchblende or Primordial Ore, weight 0.1).
     /// [choix] Relative weights.
     /// </summary>
     public class CaelusGlobalNPC : GlobalNPC
@@ -77,9 +79,31 @@ namespace CalamityFandom.Content.Subworlds.Caelus
                 if (type > 0)
                     pool[type] = weight;
             }
+            if (NearPitchblende(spawnInfo.SpawnTileX, spawnInfo.SpawnTileY))
+            {
+                int slime = TypeOf("Primordial Rainbow Slime", null);
+                if (slime > 0 && !NPC.AnyNPCs(slime))
+                    pool[slime] = 0.1f;
+            }
             // Wyvern: the head only (the segments have the same name)
             if (Main.hardMode && altitude <= 0.075f)
                 pool[NPCID.WyvernHead] = 0.15f;
+        }
+
+        /// <summary>Pitchblende or Primordial Ore within 30 tiles (one tile in two is looked at).</summary>
+        public static bool NearPitchblende(int x0, int y0)
+        {
+            int ore = ModContent.TileType<Tiles.Caelus.PrimordialOreTile>(), crust = ModContent.TileType<Tiles.Caelus.PitchblendeTile>();
+            for (int x = x0 - 30; x <= x0 + 30; x += 2)
+                for (int y = y0 - 30; y <= y0 + 30; y += 2)
+                {
+                    if (!WorldGen.InWorld(x, y))
+                        continue;
+                    Tile t = Main.tile[x, y];
+                    if (t.HasTile && (t.TileType == ore || t.TileType == crust))
+                        return true;
+                }
+            return false;
         }
 
         /// <summary>Effects with no effect in Caelus: enemies too.</summary>
@@ -316,14 +340,14 @@ namespace CalamityFandom.Content.Subworlds.Caelus
         }
     }
 
-    /// <summary>[technique] Test: /wikicaelus [structures N]: enters or leaves Caelus; in Caelus, "structures N"
-    /// places N more.</summary>
+    /// <summary>[technique] Test: /wikicaelus [structures N | pitchblende]: enters or leaves Caelus; in Caelus, "structures N"
+    /// places N more, "pitchblende" a Pitchblende planetoid 25 tiles in front of the player (single player).</summary>
     public class CaelusCommand : ModCommand
     {
         public override CommandType Type => CommandType.Chat;
         public override string Command => "wikicaelus";
-        public override string Usage => "/wikicaelus [structures N]";
-        public override string Description => "Enters or leaves Caelus; inside, adds N structures (testing).";
+        public override string Usage => "/wikicaelus [structures N | pitchblende]";
+        public override string Description => "Enters or leaves Caelus; inside, adds N structures or a Pitchblende planetoid (testing).";
 
         public override void Action(CommandCaller caller, string input, string[] args)
         {
@@ -331,6 +355,13 @@ namespace CalamityFandom.Content.Subworlds.Caelus
             {
                 int n = args.Length > 1 && int.TryParse(args[1], out int v) ? v : 10;
                 caller.Reply($"{CaelusGen.AddStructures(new UnifiedRandom(), n)} structures added.");
+                return;
+            }
+            if (Caelus.Active && args.Length >= 1 && args[0] == "pitchblende" && caller.Player != null)
+            {
+                Point at = caller.Player.Center.ToTileCoordinates() + new Point(caller.Player.direction * 25, 0);
+                CaelusGen.PitchblendePlanetoid(at, new UnifiedRandom());
+                caller.Reply("Pitchblende planetoid placed.");
                 return;
             }
             if (Caelus.Active)

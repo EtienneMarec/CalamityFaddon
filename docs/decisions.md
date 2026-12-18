@@ -6707,7 +6707,23 @@ Page Caelus (addon « Deimos, the Starborn Princess »), entrée par le Q.C.S.T.
   Devourer of Gods) : un coffre encore verrouillé se referme dès qu'on l'ouvre (« This Security Chest unlocks after X. ») ;
   il se remplit en entrant dans Caelus une fois le palier atteint (contenus : `CaelusSecurity.Tiers`). Rendplate : sans
   page, absent.
-- Pas encore : planétoïdes de Pitchblende et Primordial Ore, Martian Madness.
+- Pas encore : Martian Madness.
+- Planétoïdes de Pitchblende (18/12, `Caelus.cs` `PitchblendePlanetoid`, `Content/Tiles/Caelus/CaelusOres.cs`) :
+  - [choix] Le Vision of the Tyrant n'existe pas encore : le Boss Rush le remplace (comme pour l'Eschaton). Poids 0,25
+    (« rarely », contre 0,7 à 2,5 pour les autres), altitude 80 à 97 % (« towards the top »), rayon 5 à 8 (« smaller »),
+    croûte de 2 cases.
+  - [choix, à valider] Pitchblende : citée par six pages, sans page à elle, donc Calamity++ seulement (règle du 03/12) ; page
+    écrite pour le mod (`wiki/Main/Pitchblende.txt`). En Full Fandom, le planétoïde est tout en Primordial Ore. Pioche
+    275 comme le Primordial Ore (« Heaven Piercer or World Breaker »), rareté 16, vente 50 pièces d'argent ; images du
+    Fandom.
+  - Primordial Ore (page) : pioche 275, rareté 16, vente 33 or 33 argent 33 cuivre. Miné, il donne un minerai au hasard du
+    tableau de la page (38 noms, ceux qui n'existent pas dans le mod sont ignorés) ; avec la Braxaxe, il se donne
+    lui-même. [choix] Un minerai par bloc ; icône et bloc animés (une image sur quatre des GIF du wiki : 10 et 11 images).
+    [technique] Le joueur qui mine = le joueur le plus proche du bloc qui tient la Braxaxe.
+  - Primordial Rainbow Slime (« can rarely spawn around Pitchblende planetoids ») : [choix] poids 0,1 quand le point
+    d'apparition est à moins de 30 cases d'un bloc de Pitchblende ou de Primordial Ore, un seul à la fois.
+    [technique] Son butin du wiki en Primordial Ore (« killed with any weapon crafted with Miracle Matter ») n'est pas
+    encore appliqué.
 - Housing (18/12, `CaelusHousing.cs`), identique dans les deux modes ([choix, to be validated]) :
   - « light sources ... will only work in breathable housing » : hors de l'air respirable, ces lumières posées n'éclairent
     plus (la flamme reste dessinée). [choix] Air respirable = sous 7,5 % d'altitude (comme le souffle) ou dans une pièce
@@ -6740,8 +6756,8 @@ Page Caelus (addon « Deimos, the Starborn Princess »), entrée par le Q.C.S.T.
   Sunskater, Wyvern (Hardmode) ; Asura, les cinq Primordial Spawns, Side Mollusk (Moon Lord) ; Exo Obelisk (Exo Mechs).
   Altitudes du tableau : Harpy, Wyvern, Sunskater, Aether Valkyrie sous 7,5 %, Aero Slime sous 10 %, Wulfrum Pylon et
   Side Mollusk sous 45 %, Cosmic Elemental, Astral Probe, Astral Slime, Asura, Shockstorm Shuttle, Exo Obelisk sous 90 %,
-  Primordial Spawns au-dessus de 80 %. Pas encore en jeu : Wulfrum Scouter, Rust Slime, Exo Scouter, Cosmilite Slime
-  (addon), Primordial Rainbow Slime.
+  Primordial Spawns au-dessus de 80 %, Primordial Rainbow Slime près des planétoïdes de Pitchblende. Pas encore en jeu :
+  Wulfrum Scouter, Rust Slime, Exo Scouter, Cosmilite Slime (addon).
 - Vol illimité (ailes et bottes rechargées en permanence). Distorted, Effigy of Decay, Frozen Lungs, Gravity Normalizer
   ne s'appliquent plus (joueur et ennemis) ; l'effet des Gills est retiré.
 - Souffle : au-dessus de 7,5 % d'altitude on le perd comme sous l'eau, malgré les Gills. [choix] Une bulle toutes les

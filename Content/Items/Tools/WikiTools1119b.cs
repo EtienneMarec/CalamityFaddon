@@ -18,7 +18,7 @@ namespace CalamityFandom.Content.Items.Tools
     /// <summary>
     /// Wiki: Braxaxe.txt — pickaxe 299%, axe 3001%, hammer 3001%; left-click: blocks and trees; right-click: trees
     /// and walls; +20 reach. [choix] Hammer brought down to 300% (nothing changes beyond); use time 1 as on the infobox.
-    /// [technique] "Primordial Ore drops in its item form": no Primordial Ore in this mod yet.
+    /// "Primordial Ore drops in its item form": Content/Tiles/Caelus/CaelusOres.cs (PrimordialOreTile.GetItemDrops).
     /// </summary>
     public class Braxaxe : ModItem
     {

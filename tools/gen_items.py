@@ -42,6 +42,8 @@ def duration_seconds(raw):
 # Pages marquées « old content » mais inventées (créées en 2023) : traitées comme du contenu normal [validé 09/12]
 INVENTED_HISTORICAL = set(json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "historical_invented.json"),
                                          encoding="utf-8"))["pages"])
+# Blocs écrits à la main (classe C#, comportement propre) : jamais générés (18/12, Content/Tiles/Caelus/CaelusOres.cs)
+HANDWRITTEN = {"Pitchblende", "Primordial Ore"}
 MATERIAL_TYPES = {"crafting material", "crafting materials", "bar", "soul", "energy source"}  # Char Matter : énergie de Draedon
 MAX_SPRITE = 96  # au-delà, réduction par un facteur entier (illustrations du wiki, ex. « Mars Bars »)
 # Objets dessinés (et ramassables) en plus grand au sol, d'après une image du wiki (décision du 22/10, docs/decisions.md).
@@ -281,7 +283,8 @@ def main():
         dropped |= {d["item"].lower() for d in loot.get("generic", [])}
     items, loc = [], {}
     for page in sorted(list(index.values()) + group_pages(index), key=lambda p: p["title"]):
-        if page.get("status") != "new" or page.get("kind") != "content" or not page.get("infobox", "").startswith("item"):
+        if page.get("status") != "new" or page.get("kind") != "content" or not page.get("infobox", "").startswith("item") \
+                or page["title"] in HANDWRITTEN:
             continue
         kind = (page.get("type") or "").strip().lower().rstrip(".")
         food = FOOD_BUFFS.get(clean_text(page["fields"].get("buff")).lower()) if kind == "potion" else None

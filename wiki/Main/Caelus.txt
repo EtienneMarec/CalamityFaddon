@@ -417,7 +417,7 @@ Orbs are small circular structures that can generate in Caelus in Hardmode. They
 {{-}}
 ====Luminite Planetoids====
 [[File:Pitchblende Caelus.png|300px|thumb|A [[Pitchblende]] Planetoid]]
-Luminite Planetoids can generate in Caelus in Godseeker Mode. They can also include [[Cosmilite Slag]], [[Meld Blob]]s, and Lunar Fragment Blocks. {{Todo|1=After defeating the [[Vision of the Tyrant]], smaller planetoids can rarely generate towards the top of the subworld made up of a crust of [[Pitchblende]] filled with [[Primordial Ore]]. [[Primordial Rainbow Slime]]s can spawn at these planetoids.}}
+Luminite Planetoids can generate in Caelus in Godseeker Mode. They can also include [[Cosmilite Slag]], [[Meld Blob]]s, and Lunar Fragment Blocks. After defeating the [[Vision of the Tyrant]], smaller planetoids can rarely generate towards the top of the subworld made up of {{mode|[[Primordial Ore]]|a crust of [[Pitchblende]] filled with [[Primordial Ore]]}}. [[Primordial Rainbow Slime]]s can spawn at these planetoids.
 {{biome
 |monsters=<nowiki />
 '''After defeating the [[Vision of the Tyrant]]:'''

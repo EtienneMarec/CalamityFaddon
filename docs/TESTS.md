@@ -2810,8 +2810,22 @@ Créer un personnage avec ce nom
 - [ ] **Caelus, lit** : dans la maison, dormir marche ; clic sur le bas du lit : « Spawn point set » ; mourir dans Caelus
       fait réapparaître sur ce lit ; ressortir puis revenir avec le Q.C.S.T.T. : arrivée sur le lit.
 
+## 232. Lot du 18/12 (3) : planétoïdes de Pitchblende de Caelus
+
+`/wikicaelus` puis, en haut de Caelus, `/wikicaelus pitchblende` · `/wikigive Heaven Piercer` · `/wikigive Braxaxe`
+
+- [ ] **Planétoïde** (Calamity++) : boule de 5 à 8 cases de rayon, croûte de Pitchblende (bloc brun-jaune et noir),
+      cœur de Primordial Ore animé, bords bien raccordés. En Full Fandom : tout en Primordial Ore.
+- [ ] **Minage** : une pioche plus faible que 275 % ne les casse pas ; la Heaven Piercer oui. Pitchblende donne de la
+      Pitchblende ; chaque bloc de Primordial Ore donne un minerai au hasard (cuivre, Luminite, Auric...).
+- [ ] **Braxaxe** : un bloc de Primordial Ore miné avec la Braxaxe donne du Primordial Ore, qui se pose et s'anime.
+- [ ] **Primordial Rainbow Slime** : en restant près du planétoïde, il finit par apparaître (un seul à la fois).
+
 ## Décisions en attente (pas des tests)
 
+- [ ] (18/12) **Pitchblende** : sans page sur le Fandom (citée par six pages), donc Calamity++ seulement ; en Full
+      Fandom, les planétoïdes du haut de Caelus sont tout en Primordial Ore. Autre choix : la garder dans les deux modes,
+      puisque la page Caelus du Fandom la décrit. Le Boss Rush remplace le Vision of the Tyrant (absent) en attendant.
 - [ ] (18/12) **Housing de Caelus** : fait pareil dans les deux modes. Les torches éclairent aussi partout sous 7,5 %
       d'altitude (l'air y est respirable) ; concernées : torches qui s'éteignent dans l'eau, lampes, lanternes, bougies.
       D'accord, ou lumières seulement dans les maisons, même en bas ?

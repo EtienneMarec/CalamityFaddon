@@ -1,4 +1,14 @@
 Items: {
+	PrimordialOre: {
+		DisplayName: Primordial Ore
+		Tooltip: ""
+	}
+
+	Pitchblende: {
+		DisplayName: Pitchblende
+		Tooltip: ""
+	}
+
 	AerieGatewayItem: {
 		DisplayName: Dragon's Aerie Gateway
 		Tooltip: The pathway to the Dragon's Aerie, which opens up after defeating Yharon

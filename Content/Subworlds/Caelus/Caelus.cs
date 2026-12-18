@@ -2,7 +2,9 @@ using System;
 using System.Collections.Generic;
 using System.IO;
 using System.Linq;
+using CalamityFandom.Common.Config;
 using CalamityFandom.Common.WikiData;
+using CalamityFandom.Content.Tiles.Caelus;
 using CalamityMod;
 using Microsoft.Xna.Framework;
 using SubworldLibrary;
@@ -23,8 +25,8 @@ namespace CalamityFandom.Content.Subworlds.Caelus
     /// new kinds depending on progression. Same width as the main world, 10% shorter. Gravity of the top of the
     /// space layer; dropped items stay still; touching the bottom of the world or a Magic Mirror brings you back to the main
     /// world. Breath, flight, cancelled effects, wildlife by altitude, Q.C.S.T.T.: CaelusRules.cs.
-    /// Luminous Altar and Aetherial Guardian, Olistene: Content/NPCs/Olistene/. TODO: Pitchblende and Primordial Ore planetoids (Vision of the
-    /// Tyrant); Rendplate; the whitening sun, the Depth Hair Dye, Martian Madness; La Ruga at the top.
+    /// Luminous Altar and Aetherial Guardian, Olistene: Content/NPCs/Olistene/. Pitchblende planetoids:
+    /// Content/Tiles/Caelus/CaelusOres.cs. TODO: Rendplate; Martian Madness.
     /// Wiki: Caelus.txt
     /// </summary>
     public class Caelus : Subworld
@@ -220,6 +222,9 @@ namespace CalamityFandom.Content.Subworlds.Caelus
             new("Star", 1.5f, 0.20f, 1.00f, Always, (p, r) => Star(p, r)),
             new("Orb", 1.2f, 0.20f, 1.00f, () => Main.hardMode, (p, r) => Orb(p, r)),
             new("Luminite Planetoid", 1f, 0.15f, 0.45f, () => NPC.downedMoonlord, (p, r) => LuminitePlanetoid(p, r)),
+            // "After defeating the Vision of the Tyrant, smaller planetoids can rarely generate towards the top" (18/12):
+            // [choix] the Vision of the Tyrant does not exist yet, the Boss Rush stands in for it (as for the Eschaton)
+            new("Pitchblende Planetoid", 0.25f, 0.80f, 0.97f, () => DownedBossSystem.downedBossRush, (p, r) => PitchblendePlanetoid(p, r)),
         };
 
         // ------------------------------------------------------------------ outils
@@ -535,6 +540,21 @@ namespace CalamityFandom.Content.Subworlds.Caelus
                         Set(p.X + dx, p.Y + dy, luminite);
             Veins(p, r, radius - 1, radius - 1, radius * radius / 14, Tiles("Cosmilite Slag", "Meld Blob", "Exodium Cluster",
                 "Nebula Fragment Block", "Solar Fragment Block", "Stardust Fragment Block", "Vortex Fragment Block"));
+            Frame(p, radius, radius);
+            return true;
+        }
+
+        /// <summary>"Smaller planetoids ... made up of a crust of Pitchblende filled with Primordial Ore". [choix] Radius 5 to 8,
+        /// crust 2 tiles thick; Pitchblende is Calamity++ only: in Full Fandom the planetoid is Primordial Ore throughout.</summary>
+        public static bool PitchblendePlanetoid(Point p, UnifiedRandom r)
+        {
+            int radius = r.Next(5, 9);
+            int ore = ModContent.TileType<PrimordialOreTile>();
+            int crust = FandomMode.IsFull ? ore : ModContent.TileType<PitchblendeTile>();
+            for (int dx = -radius; dx <= radius; dx++)
+                for (int dy = -radius; dy <= radius; dy++)
+                    if (InBlob(dx, dy, radius, radius, r))
+                        Set(p.X + dx, p.Y + dy, dx * dx + dy * dy < (radius - 2) * (radius - 2) ? ore : crust);
             Frame(p, radius, radius);
             return true;
         }

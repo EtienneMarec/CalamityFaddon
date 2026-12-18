@@ -1,0 +1,22 @@
+{{Calamity++ only}}
+{{item infobox
+| image = Pitchblende.png
+| imagealt = [[File:Pitchblende (placed).png]]
+| type = Block
+| placeable = yes
+| consumable = yes
+| auto = yes
+| pickreq = 275
+| stack = 9999
+| rare = 16
+| sell = {{value|0|0|50}}
+| hardmode = yes
+| postml = yes
+| epilogue = yes
+}}
+
+'''Pitchblende''' is an Epilogue block which forms the crust of the small planetoids that generate towards the top of [[Caelus]] after defeating the [[Vision of the Tyrant]]. The planetoids are filled with [[Primordial Ore]], and [[Primordial Rainbow Slime]]s can spawn around them. It requires at least a [[Heaven Piercer]] or [[World Breaker]] to mine.
+
+== Notes ==
+* Pitchblende is listed as a tier 23 ore in the [[Ores]] table, but it cannot be smelted into a bar.
+* In Full Fandom mode, Pitchblende does not exist: the planetoids are made of Primordial Ore only.
