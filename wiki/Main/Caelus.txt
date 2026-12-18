@@ -508,7 +508,9 @@ The following items reduce how frequently Caelus takes breath away from the play
 {{Todo|For now, only the diving gear accessories of this list change the rate (base: one bubble every 7 frames).}}
 
 ===Housing===
-If the player is within a closed perimeter of solid [[Blocks]] that is completely filled with background [[Walls]], they will stop drowning and will begin to regain breath. {{Todo|1=The player can sleep and set their spawn in the subworld and various light sources including normal [[Torch]]es and most [[Lamp]]s, [[Lanterns]], and [[Candles]] will only work in breathable housing.}}
+If the player is within a closed perimeter of solid [[Blocks]] that is completely filled with background [[Walls]], they will stop drowning and will begin to regain breath. The player can sleep and set their spawn in the subworld, in a valid house like in any world.
+
+Above 7.5% altitude, normal [[Torch]]es and all [[Lamp]]s, [[Lanterns]] and [[Candles]] give no light outside breathable housing; their flame is still visible. Torches that burn underwater ([[Cursed Torch]], [[Ichor Torch]], [[Ultrabright Torch]]) are not affected, nor are held torches.
 
 ==Notes==
 *The player is granted unlimited flight while in the subworld.

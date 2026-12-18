@@ -1,17 +1,15 @@
 # Reprise
 
-Dernier compte : terminal, le 18/12, lot « ambiance de The Void et de Caelus » terminé et commité.
+Dernier compte : desktop, le 18/12, lot « Housing de Caelus » terminé et commité.
 
 Mis à jour le 18/12. Réécrit à chaque lot par le skill `lot`.
 
-## Dernier lot terminé : ambiance de The Void et de Caelus
-- The Void (`Content/Subworlds/TheVoid/VoidLighting.cs`) : la lumière éclaire la face d'un bloc puis s'arrête, Night Owl
-  annulé ; limite : Retro/Trippy laissent passer la lumière.
-- Caelus (`Content/Subworlds/Caelus/CaelusAmbience.cs`) : soleil vanilla → « Caelus Sun » de 0 à 7,5 % d'altitude ; Depth
-  Hair Dye noire au-dessus de 7,5 %.
-- Détails et choix : `docs/decisions.md`, sections The Void et Caelus (12/12). Tests en jeu : `docs/TESTS.md` section 230.
-- Vérifié : `dotnet build` réussi (0 erreur) ; `python tools/selftest.py --mode all` PASS dans les 3 modes (Minimal 8374 OK,
-  FullFandom 9456 OK, CalamityPlus 8374 OK, 0 échec).
+## Dernier lot terminé : Housing de Caelus (desktop, 18/12)
+- `Content/Subworlds/Caelus/CaelusHousing.cs` : au-dessus de 7,5 %, torches ordinaires, lampes, lanternes et bougies posées
+  n'éclairent que dans une pièce fermée et murée ; lit et point de réapparition : vanilla, rien à coder.
+- Détails : `docs/decisions.md`, section Caelus (Housing) ; tests en jeu : `docs/TESTS.md` section 231.
+- Vérifié : `dotnet build` réussi (0 erreur, 0 avertissement) ; `python tools/selftest.py --mode all` PASS dans les
+  3 modes (Minimal 8378 OK, FullFandom 9460 OK, CalamityPlus 8378 OK, 0 échec).
 
 ## À lire pour reprendre
 - `docs/ROADMAP.md`, « Dimensions et événements » : restes de The Void, Caelus, Exosphere, Dragon's Aerie.
@@ -26,11 +24,11 @@ Mis à jour le 18/12. Réécrit à chaque lot par le skill `lot`.
 - Ne pas commiter `reports/*`, `Mods.CalamityMod.hjson`, les `Mods.CalamityFandom*.hjson` reformatés (modifiés avant).
 
 ## En attente de l'utilisateur
-- Liste complète : `docs/TESTS.md`, « Décisions en attente ». Plus récentes : Abyssal Flames (deux modes ?), Taming
+- Liste complète : `docs/TESTS.md`, « Décisions en attente ». Plus récentes : Housing de Caelus (lumières sous 7,5 %), Abyssal Flames (deux modes ?), Taming
   d'Olistene, noms secrets Crab secret / Fanny / Xeroc, Codebreaker des Exo Mechs en Full Fandom ; à concevoir ensemble :
   Void Queen, Five Pebbles, Jelly Monsoon, Umbrus Eclipse, Biomass, Malice et Nightmare Mode ; commentaires Python de
   `tools/` en anglais ?
 
 ## Lot suivant proposé
-Caelus, « Housing » (`wiki/Main/Caelus.txt` l. 511) : torches, lampes, lanternes et bougies ne marchent que dans une maison
-respirable ; on peut y dormir et y fixer son point de réapparition. Il complète l'ambiance de Caelus.
+Caelus, planétoïdes de Pitchblende et Primordial Ore (`wiki/Main/Caelus.txt`, section Structures) : derniers éléments de
+génération de Caelus (`Content/Subworlds/Caelus/Caelus.cs`, CaelusGen) ; vérifier d'abord que les deux minerais existent.

@@ -2798,7 +2798,23 @@ Créer un personnage avec ce nom
 - [ ] **Caelus, Depth Hair Dye** : teinture appliquée chez le Stylist, cheveux noirs au-dessus de 7,5 % d'altitude,
       couleurs habituelles en dessous et dans le monde principal ; aussi sur la carte (icône du joueur).
 
+## 231. Lot du 18/12 (2) : Housing de Caelus
+
+`/wikicaelus` · `/wikigive Torch` · `/wikigive Cursed Torch` · `/wikigive Lamp Post` (ou une lampe, une lanterne, une bougie)
+
+- [ ] **Caelus, lumières sans air** : au-dessus de 7,5 % d'altitude, une torche posée à l'air libre n'éclaire pas (la
+      flamme reste visible) ; une Cursed Torch posée à côté éclaire. Même chose pour une lampe, une lanterne, une bougie.
+- [ ] **Caelus, maison respirable** : construire une pièce fermée et murée (murs posés) au-dessus de 7,5 % : la torche s'y
+      allume (au plus une demi-seconde après), le souffle remonte ; casser un bloc du mur : la torche s'éteint.
+- [ ] **Caelus, sous 7,5 %** (île d'arrivée) : les torches éclairent partout.
+- [ ] **Caelus, lit** : dans la maison, dormir marche ; clic sur le bas du lit : « Spawn point set » ; mourir dans Caelus
+      fait réapparaître sur ce lit ; ressortir puis revenir avec le Q.C.S.T.T. : arrivée sur le lit.
+
 ## Décisions en attente (pas des tests)
+
+- [ ] (18/12) **Housing de Caelus** : fait pareil dans les deux modes. Les torches éclairent aussi partout sous 7,5 %
+      d'altitude (l'air y est respirable) ; concernées : torches qui s'éteignent dans l'eau, lampes, lanternes, bougies.
+      D'accord, ou lumières seulement dans les maisons, même en bas ?
 
 - [ ] (14/12) **Abyssal Flames sur Supreme Calamitas** : la page fait infliger Abyssal Flames par ses tirs (3 à 15 s) ;
       Calamity y met déjà Vulnerability Hex / Brimstone Flames. Fait dans les deux modes, en plus. Garder ainsi, ou Full

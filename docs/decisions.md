@@ -6707,7 +6707,22 @@ Page Caelus (addon « Deimos, the Starborn Princess »), entrée par le Q.C.S.T.
   Devourer of Gods) : un coffre encore verrouillé se referme dès qu'on l'ouvre (« This Security Chest unlocks after X. ») ;
   il se remplit en entrant dans Caelus une fois le palier atteint (contenus : `CaelusSecurity.Tiers`). Rendplate : sans
   page, absent.
-- Pas encore : planétoïdes de Pitchblende et Primordial Ore, Martian Madness, l'éclairage réservé aux maisons respirables.
+- Pas encore : planétoïdes de Pitchblende et Primordial Ore, Martian Madness.
+- Housing (18/12, `CaelusHousing.cs`), identique dans les deux modes ([choix, to be validated]) :
+  - « light sources ... will only work in breathable housing » : hors de l'air respirable, ces lumières posées n'éclairent
+    plus (la flamme reste dessinée). [choix] Air respirable = sous 7,5 % d'altitude (comme le souffle) ou dans une pièce
+    fermée et murée (même test que le souffle et que le point de réapparition vanilla : `WorldGen.StartRoomCheck`).
+  - [choix] Lumières concernées : torches vanilla qui s'éteignent dans l'eau (toutes sauf Cursed, Ichor et Ultrabright
+    Torch, lu dans `TileObjectData.WaterDeath`), toutes les lampes, lanternes suspendues et bougies (Platinum Candle
+    comprise) ; pas les Water / Peace / Shadow Candles, lustres, candélabres ni les lumières des mods. Une torche tenue
+    éclaire toujours.
+  - « The player can sleep and set their spawn in the subworld » : rien à faire, le vanilla le permet déjà dans Caelus
+    (point de réapparition seulement dans une pièce fermée, comme partout). [technique] Le point est rangé sous le nom
+    « Caelus » et l'identifiant du monde, propres au fichier de Caelus : en entrant avec le Q.C.S.T.T. ou en mourant dans
+    Caelus, le joueur apparaît sur son lit plutôt que sur l'île d'arrivée.
+  - [technique] L'éclairage des blocs tourne sur plusieurs threads ; le test des pièces écrit dans les champs statiques de
+    `WorldGen` : il est fait sur le thread principal toutes les 30 images autour de l'écran (marge de 40 cases), un test
+    par objet, et le hook de lumière ne lit qu'un ensemble remplacé d'un bloc.
 - Soleil et Depth Hair Dye (18/12, `CaelusAmbience.cs`), selon l'altitude du joueur local, identiques dans les deux modes
   ([validé] 18/12) :
   - [choix] le soleil vanilla se fond linéairement dans « Caelus Sun » (blanc) de 0 à 7,5 % ; tout blanc au-dessus. Pendant
