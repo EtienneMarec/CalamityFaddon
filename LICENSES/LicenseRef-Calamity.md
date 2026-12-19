@@ -1,22 +1,22 @@
-# LicenseRef-Calamity — conditions de Calamity Mod (Azafure, LLC)
+# LicenseRef-Calamity — Calamity Mod terms (Azafure, LLC)
 
-Les fichiers marqués `SPDX-License-Identifier: LicenseRef-Calamity` contiennent du code ou des assets de
-**Calamity Mod**, propriété d'**Azafure, LLC**. Ils ne sont **pas** couverts par la GPL v3 du reste du projet.
+Files marked `SPDX-License-Identifier: LicenseRef-Calamity` contain code or assets from **Calamity Mod**, owned by
+**Azafure, LLC**. They are **not** covered by the GPL v3 of the rest of the project.
 
-Texte qui fait foi : <https://github.com/CalamityTeam/CalamityModPublic/blob/1.4.4/LICENSE.md>
-(copie locale dans `OtherMods/CalamityModPublic/LICENSE.md`).
+Authoritative text: <https://github.com/CalamityTeam/CalamityModPublic/blob/1.4.4/LICENSE.md>
+(local copy in `OtherMods/CalamityModPublic/LICENSE.md`).
 
-Ce que ce texte autorise, en résumé (le texte officiel prime) :
+What that text allows, in short (the official text prevails):
 
-- utiliser le code source de Calamity comme référence pour développer des mods ;
-- reprendre du code de Calamity, à condition de le créditer à « Azafure, LLC » avec un lien vers le dépôt ou vers sa
-  licence : c'est l'en-tête « Adapté de Calamity Mod… » de chaque fichier concerné.
+- using Calamity's source code as a reference for developing mods;
+- reusing Calamity's code, provided it is credited to "Azafure, LLC" with a link to the repository or to its license:
+  this is the "Adapted from Calamity Mod…" header of each affected file.
 
-Ce qu'il n'autorise pas :
+What it does not allow:
 
-- redistribuer Calamity Mod, sous quelque forme que ce soit ;
-- tout le reste : les sprites, sons, noms et personnages restent la propriété d'Azafure, tous droits réservés. Les
-  musiques appartiennent à leurs compositeurs.
+- redistributing Calamity Mod, in any form;
+- anything else: sprites, sounds, names and characters remain Azafure's property, all rights reserved. The music
+  belongs to its composers.
 
-Les sprites de Calamity présents dans ce dépôt sont donc étiquetés avec leur propriétaire, sans qu'une licence permette
-de les redistribuer (question en suspens, voir `docs/decisions.md`, section 11).
+Calamity's sprites in this repository are therefore labeled with their owner, but no license allows redistributing
+them (open question, see `docs/decisions.md`, section 11).

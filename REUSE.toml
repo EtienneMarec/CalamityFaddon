@@ -1,59 +1,59 @@
-# Licences par fichier (spécification REUSE : https://reuse.software). Textes des licences : LICENSES/.
-# Un en-tête SPDX dans un fichier passe avant ce tableau ; quand plusieurs annotations couvrent un fichier, la dernière
-# l'emporte. Vérification : `python -m reuse lint` (`python -m pip install --user reuse`).
+# Per-file licenses (REUSE specification: https://reuse.software). License texts: LICENSES/.
+# A SPDX header in a file takes precedence over this table; when several annotations cover a file, the last one
+# wins. Check: `python -m reuse lint` (`python -m pip install --user reuse`).
 version = 1
 
-# Par défaut : notre code et nos fichiers
+# Default: our code and files
 [[annotations]]
 path = "**"
 precedence = "closest"
 SPDX-FileCopyrightText = "2026 Etienne Marec"
 SPDX-License-Identifier = "GPL-3.0-or-later"
 
-# Wiki Calamity Mod sur Fandom (CC BY-NC-SA 3.0, page « Calamity Mod Wiki:Copyrights ») ; notre wiki en est une
-# version modifiée, donc sous la même licence (ShareAlike)
+# Calamity Mod wiki on Fandom (CC BY-NC-SA 3.0, page "Calamity Mod Wiki:Copyrights"); our wiki is a modified
+# version of it, hence under the same license (ShareAlike)
 [[annotations]]
 path = ["fandom_dump_txt/**", "fandom_dump_extra/**", "wiki/**"]
 precedence = "closest"
-SPDX-FileCopyrightText = "Contributeurs du wiki Calamity Mod (calamitymod.fandom.com)"
+SPDX-FileCopyrightText = "Calamity Mod wiki contributors (calamitymod.fandom.com)"
 SPDX-License-Identifier = "CC-BY-NC-SA-3.0"
 
-# Textes et données tirés du wiki (noms, infobulles, stats, recettes, butin) mêlés à notre travail
+# Text and data taken from the wiki (names, tooltips, stats, recipes, loot) mixed with our work
 [[annotations]]
 path = ["Localization/**", "WikiData/**", "reports/**"]
 precedence = "closest"
-SPDX-FileCopyrightText = ["2026 Etienne Marec", "Contributeurs du wiki Calamity Mod (calamitymod.fandom.com)"]
+SPDX-FileCopyrightText = ["2026 Etienne Marec", "Calamity Mod wiki contributors (calamitymod.fandom.com)"]
 SPDX-License-Identifier = "GPL-3.0-or-later AND CC-BY-NC-SA-3.0"
 
-# Textes de Calamity réécrits avec le vocabulaire du wiki
+# Calamity's text rewritten with the wiki's vocabulary
 [[annotations]]
 path = "Localization/en-US/Mods.CalamityMod.hjson"
 precedence = "closest"
-SPDX-FileCopyrightText = ["Azafure, LLC", "Contributeurs du wiki Calamity Mod (calamitymod.fandom.com)"]
+SPDX-FileCopyrightText = ["Azafure, LLC", "Calamity Mod wiki contributors (calamitymod.fandom.com)"]
 SPDX-License-Identifier = "LicenseRef-Calamity AND CC-BY-NC-SA-3.0"
 
-# Images : tirées du wiki (sprites de Calamity d'Azafure, ou images de contributeurs du wiki)
+# Images: taken from the wiki (Calamity sprites by Azafure, or images by wiki contributors)
 [[annotations]]
 path = ["**/*.png", "**/*.gif", "**/*.rawimg"]
 precedence = "closest"
-SPDX-FileCopyrightText = ["Azafure, LLC (sprites de Calamity)", "Contributeurs du wiki Calamity Mod (calamitymod.fandom.com)"]
+SPDX-FileCopyrightText = ["Azafure, LLC (Calamity sprites)", "Calamity Mod wiki contributors (calamitymod.fandom.com)"]
 SPDX-License-Identifier = "LicenseRef-Calamity AND CC-BY-NC-SA-3.0"
 
-# Sprites des anciennes versions de Calamity (portages de Content/Legacy/, tirés du dépôt de Calamity)
+# Sprites from older Calamity versions (Content/Legacy/ ports, taken from Calamity's repository)
 [[annotations]]
 path = "Content/Legacy/**/*.png"
 precedence = "closest"
 SPDX-FileCopyrightText = "Azafure, LLC"
 SPDX-License-Identifier = "LicenseRef-Calamity"
 
-# Logo du wiki : lettrage « Calamity » repris du logo de Calamity, « Faddon » dessiné par nous
+# Wiki logo: "Calamity" lettering taken from Calamity's logo, "Faddon" drawn by us
 [[annotations]]
 path = "wiki_sprites_custom/Calamity Faddon logo.png"
 precedence = "closest"
 SPDX-FileCopyrightText = ["Azafure, LLC", "2026 Etienne Marec"]
 SPDX-License-Identifier = "LicenseRef-Calamity"
 
-# Sprites dessinés par nous
+# Sprites drawn by us
 [[annotations]]
 path = ["Assets/UI/ShortstrikeMeter.png", "wiki_sprites_custom/Shortstrike Meter (x6).png",
         "Content/Items/Taming/HolographicChessboard.png", "Content/NPCs/Perforators/*.png",

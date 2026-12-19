@@ -61,4 +61,4 @@ Several licenses apply, and each file states its own (an SPDX header, or [`REUSE
 under GPL-3.0-or-later. Code adapted from Calamity Mod (`Content/Legacy/`) follows Azafure, LLC's terms, and text taken
 from the wiki is under CC BY-NC-SA 3.0, credited to the Calamity Mod wiki contributors. Calamity's sprites and the
 wiki's images have no license that allows redistribution; how to handle them is still an open question. Details in
-[`LICENSE.md`](LICENSE.md) (in French).
+[`LICENSE.md`](LICENSE.md).
