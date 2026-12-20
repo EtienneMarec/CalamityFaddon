@@ -92,7 +92,57 @@ namespace CalamityFandom.Common.Events
             return Vanilla.Contains(type) || type == ProfanedEnergy ? 1 : 0;
         }
 
+        /// <summary>Enemies of the current wave (the pool is already empty): 10 enemies at most, one mini-boss at a time.
+        /// Also used in Caelus (Content/Subworlds/Caelus/CaelusMartians.cs).</summary>
+        public static void FillPool(IDictionary<int, float> pool)
+        {
+            if (BossWave)
+                return;
+            int count = 0;
+            bool miniboss = false;
+            foreach (NPC n in Main.ActiveNPCs)
+                if (IsEventEnemy(n))
+                {
+                    count++;
+                    miniboss |= IsMiniboss(n.type);
+                }
+            // "Martian Madness enemies cannot spawn while the Boss is alive" (sphere, worm)
+            if (count >= 10 || NPC.AnyNPCs(DES) || NPC.AnyNPCs(Mechawyrm))
+                return;
+            foreach (int type in WaveEnemies(Wave))
+            {
+                if (type <= 0)
+                    continue;
+                if (IsMiniboss(type))
+                {
+                    // One at a time; outside its wave (waves 10 and 11 for the sphere and the worm), fewer than three enemies
+                    bool ownWave = (type == DES && Wave == 5) || (type == Mechawyrm && Wave == 8);
+                    if (miniboss || (!ownWave && (type == DES || type == Mechawyrm) && count >= 3))
+                        continue;
+                    pool[type] = 0.04f;
+                }
+                else
+                    pool[type] = 1f;
+            }
+        }
+
         public override void ClearWorld() => Reset();
+
+        // [technique] Saved with the world: going to a dimension reloads the main world
+        public override void SaveWorldData(Terraria.ModLoader.IO.TagCompound tag)
+        {
+            if (Points != 0 || Wave != 1)
+            {
+                tag["martianPoints"] = Points;
+                tag["martianWave"] = Wave;
+            }
+        }
+
+        public override void LoadWorldData(Terraria.ModLoader.IO.TagCompound tag)
+        {
+            Points = tag.GetInt("martianPoints");
+            Wave = Math.Clamp(tag.ContainsKey("martianWave") ? tag.GetInt("martianWave") : 1, 1, 12);
+        }
 
         private static void Reset()
         {
@@ -210,34 +260,7 @@ namespace CalamityFandom.Common.Events
             if (!MartianWaves.Active || !spawnInfo.Invasion)
                 return;
             pool.Clear();
-            if (MartianWaves.BossWave)
-                return;
-            int count = 0;
-            bool miniboss = false;
-            foreach (NPC n in Main.ActiveNPCs)
-                if (MartianWaves.IsEventEnemy(n))
-                {
-                    count++;
-                    miniboss |= MartianWaves.IsMiniboss(n.type);
-                }
-            // "Martian Madness enemies cannot spawn while the Boss is alive" (sphere, worm)
-            if (count >= 10 || NPC.AnyNPCs(MartianWaves.DES) || NPC.AnyNPCs(MartianWaves.Mechawyrm))
-                return;
-            foreach (int type in MartianWaves.WaveEnemies(MartianWaves.Wave))
-            {
-                if (type <= 0)
-                    continue;
-                if (MartianWaves.IsMiniboss(type))
-                {
-                    // One at a time; outside its wave (waves 10 and 11 for the sphere and the worm), fewer than three enemies
-                    bool ownWave = (type == MartianWaves.DES && MartianWaves.Wave == 5) || (type == MartianWaves.Mechawyrm && MartianWaves.Wave == 8);
-                    if (miniboss || (!ownWave && (type == MartianWaves.DES || type == MartianWaves.Mechawyrm) && count >= 3))
-                        continue;
-                    pool[type] = 0.04f;
-                }
-                else
-                    pool[type] = 1f;
-            }
+            MartianWaves.FillPool(pool);
         }
 
         public override void OnSpawn(NPC npc, IEntitySource source)

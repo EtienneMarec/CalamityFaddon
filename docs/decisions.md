@@ -6707,7 +6707,25 @@ Page Caelus (addon « Deimos, the Starborn Princess »), entrée par le Q.C.S.T.
   Devourer of Gods) : un coffre encore verrouillé se referme dès qu'on l'ouvre (« This Security Chest unlocks after X. ») ;
   il se remplit en entrant dans Caelus une fois le palier atteint (contenus : `CaelusSecurity.Tiers`). Rendplate : sans
   page, absent.
-- Pas encore : Martian Madness.
+- Martian Madness (21/12, `CaelusMartians.cs`), identique dans les deux modes ([choix, à valider]) : « Martian Madness
+  events will occur in Caelus and the main world » = un seul événement partagé.
+  - [choix] Son état (invasion de Terraria : taille, taille de départ ; vagues d'après la Starborn Moth : points, vague)
+    est recopié dans Caelus en entrant et dans le monde en revenant : commencé dans l'un, il continue dans l'autre ; fini
+    dans Caelus, il est fini dans le monde (seulement s'il a eu lieu dans Caelus pendant la visite, pour ne pas effacer en
+    multijoueur un événement commencé ailleurs). Un événement resté dans le fichier de Caelus est retiré en entrant si le
+    monde n'en a plus.
+  - [choix] Dans Caelus, ses ennemis remplacent la faune partout (pas de front qui avance vers le point d'apparition :
+    `invasionX` est gardé sur le point d'apparition, sans les messages « The Martians are coming »). Avant la Moth :
+    ennemis de Terraria, poids Gray Grunt, Ray Gunner, Brain Scrambler 1 ; Martian Officer, Engineer, Gigazapper 0,6 ;
+    Martian Drone 0,5 ; Scutlix Gunner 0,4 ; Martian Walker 0,3 ; Martian Saucer 0,05 une fois la moitié faite, un seul.
+    Après la Moth : les 12 vagues (même pool que le monde). Taux d'apparition des invasions de Terraria (20, 10 ennemis
+    au moins).
+  - [choix] Martian Probe dans Caelus (poids 0,05, après Golem, sans invasion, une seule) : l'événement peut aussi y
+    commencer.
+  - [technique] Les vagues (points, vague) sont maintenant enregistrées avec le monde : aller dans une dimension recharge
+    le monde principal, elles repartaient à zéro. Les drapeaux `Downed` des boss du mod (Starborn Moth, Empyreon...) et
+    `downedMartians` sont recopiés dans les dimensions et en revenant, comme ceux de Calamity.
+  - Test : `/wikicaelus martians` (solo) lance l'événement.
 - Planétoïdes de Pitchblende (18/12, `Caelus.cs` `PitchblendePlanetoid`, `Content/Tiles/Caelus/CaelusOres.cs`) :
   - [choix] Le Vision of the Tyrant n'existe pas encore : le Boss Rush le remplace (comme pour l'Eschaton). Poids 0,25
     (« rarely », contre 0,7 à 2,5 pour les autres), altitude 80 à 97 % (« towards the top »), rayon 5 à 8 (« smaller »),

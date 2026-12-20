@@ -2821,8 +2821,23 @@ Créer un personnage avec ce nom
 - [ ] **Braxaxe** : un bloc de Primordial Ore miné avec la Braxaxe donne du Primordial Ore, qui se pose et s'anime.
 - [ ] **Primordial Rainbow Slime** : en restant près du planétoïde, il finit par apparaître (un seul à la fois).
 
+## 233. Nuit du 20/12 : Martian Madness dans Caelus
+
+`/wikicaelus martians` (dans le monde ou dans Caelus, solo) · `/wikicaelus` pour entrer ou sortir
+
+- [ ] **Monde → Caelus** : lancer l'événement dans le monde, tuer quelques Martiens, entrer dans Caelus : la barre de
+      progression continue au même point, des Martiens apparaissent partout (pas de Harpies ni d'Astral Slimes).
+- [ ] **Caelus → monde** : lancer l'événement dans Caelus, ressortir : il continue dans le monde, sans le message « The
+      Martians are coming ».
+- [ ] **Fin** : finir l'événement dans Caelus, ressortir : plus d'événement dans le monde.
+- [ ] **Après la Starborn Moth** : la vague en cours est la même des deux côtés ; quitter et revenir dans le monde garde
+      la vague (avant, elle repartait à 1).
+- [ ] **Martian Probe** : après Golem, elle peut apparaître dans Caelus ; si elle s'enfuit, l'événement commence.
+
 ## Décisions en attente (pas des tests)
 
+- [ ] (21/12) **Martian Madness de Caelus** : un seul événement partagé entre le monde et Caelus (fini dans l'un, fini
+      dans l'autre), dans les deux modes. D'accord, ou deux événements séparés ?
 - [ ] (18/12) **Pitchblende** : sans page sur le Fandom (citée par six pages), donc Calamity++ seulement ; en Full
       Fandom, les planétoïdes du haut de Caelus sont tout en Primordial Ore. Autre choix : la garder dans les deux modes,
       puisque la page Caelus du Fandom la décrit. Le Boss Rush remplace le Vision of the Tyrant (absent) en attendant.

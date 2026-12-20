@@ -70,6 +70,12 @@ namespace CalamityFandom.Content.Subworlds.Caelus
             if (!Caelus.Active)
                 return;
             pool.Clear();
+            // Martian Madness (shared with the main world): its enemies replace the wildlife
+            if (CaelusMartians.InCaelus)
+            {
+                CaelusMartians.FillPool(pool);
+                return;
+            }
             float altitude = Caelus.Altitude(spawnInfo.SpawnTileY);
             foreach (var (name, aliases, weight, unlocked, low, high) in Fauna)
             {
@@ -88,6 +94,20 @@ namespace CalamityFandom.Content.Subworlds.Caelus
             // Wyvern: the head only (the segments have the same name)
             if (Main.hardMode && altitude <= 0.075f)
                 pool[NPCID.WyvernHead] = 0.15f;
+            // [choix] Martian Probe (as in Terraria's space layer: after Golem, no invasion), so that the Martian Madness
+            // can also start in Caelus
+            if (NPC.downedGolemBoss && Main.invasionType == 0 && !NPC.AnyNPCs(NPCID.MartianProbe))
+                pool[NPCID.MartianProbe] = 0.05f;
+        }
+
+        /// <summary>[choix] Martian Madness in Caelus: spawn rate of Terraria's invasions.</summary>
+        public override void EditSpawnRate(Player player, ref int spawnRate, ref int maxSpawns)
+        {
+            if (CaelusMartians.InCaelus)
+            {
+                spawnRate = Math.Min(spawnRate, 20);
+                maxSpawns = Math.Max(maxSpawns, 10);
+            }
         }
 
         /// <summary>Pitchblende or Primordial Ore within 30 tiles (one tile in two is looked at).</summary>
@@ -346,8 +366,8 @@ namespace CalamityFandom.Content.Subworlds.Caelus
     {
         public override CommandType Type => CommandType.Chat;
         public override string Command => "wikicaelus";
-        public override string Usage => "/wikicaelus [structures N | pitchblende]";
-        public override string Description => "Enters or leaves Caelus; inside, adds N structures or a Pitchblende planetoid (testing).";
+        public override string Usage => "/wikicaelus [structures N | pitchblende | martians]";
+        public override string Description => "Enters or leaves Caelus; inside, adds N structures or a Pitchblende planetoid; martians starts the Martian Madness (testing).";
 
         public override void Action(CommandCaller caller, string input, string[] args)
         {
@@ -362,6 +382,16 @@ namespace CalamityFandom.Content.Subworlds.Caelus
                 Point at = caller.Player.Center.ToTileCoordinates() + new Point(caller.Player.direction * 25, 0);
                 CaelusGen.PitchblendePlanetoid(at, new UnifiedRandom());
                 caller.Reply("Pitchblende planetoid placed.");
+                return;
+            }
+            if (args.Length >= 1 && args[0] == "martians")
+            {
+                if (Main.netMode == NetmodeID.SinglePlayer && Main.invasionType == 0)
+                {
+                    Main.invasionDelay = 0;
+                    Main.StartInvasion(InvasionID.MartianMadness);
+                }
+                caller.Reply(Main.invasionType == InvasionID.MartianMadness ? "Martian Madness in progress." : "Single player only, with no other invasion.");
                 return;
             }
             if (Caelus.Active)

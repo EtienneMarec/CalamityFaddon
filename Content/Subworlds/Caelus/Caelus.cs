@@ -26,7 +26,7 @@ namespace CalamityFandom.Content.Subworlds.Caelus
     /// space layer; dropped items stay still; touching the bottom of the world or a Magic Mirror brings you back to the main
     /// world. Breath, flight, cancelled effects, wildlife by altitude, Q.C.S.T.T.: CaelusRules.cs.
     /// Luminous Altar and Aetherial Guardian, Olistene: Content/NPCs/Olistene/. Pitchblende planetoids:
-    /// Content/Tiles/Caelus/CaelusOres.cs. TODO: Rendplate; Martian Madness.
+    /// Content/Tiles/Caelus/CaelusOres.cs. Martian Madness shared with the main world: CaelusMartians.cs. TODO: Rendplate.
     /// Wiki: Caelus.txt
     /// </summary>
     public class Caelus : Subworld
@@ -61,6 +61,7 @@ namespace CalamityFandom.Content.Subworlds.Caelus
         public override void CopyMainWorldData()
         {
             SubworldProgress.Copy();
+            CaelusMartians.CopyIn();
             if (!SubworldSystem.AnyActive())
             {
                 SubworldSystem.CopyWorldData("CalamityFandom.mainW", Main.maxTilesX);
@@ -68,9 +69,23 @@ namespace CalamityFandom.Content.Subworlds.Caelus
             }
         }
 
-        public override void ReadCopiedMainWorldData() => SubworldProgress.Read();
-        public override void CopySubworldData() => SubworldProgress.CopyBack();
-        public override void ReadCopiedSubworldData() => SubworldProgress.ReadBack();
+        public override void ReadCopiedMainWorldData()
+        {
+            SubworldProgress.Read();
+            CaelusMartians.ReadIn();
+        }
+
+        public override void CopySubworldData()
+        {
+            SubworldProgress.CopyBack();
+            CaelusMartians.CopyBack();
+        }
+
+        public override void ReadCopiedSubworldData()
+        {
+            SubworldProgress.ReadBack();
+            CaelusMartians.ReadBack();
+        }
 
         /// <summary>"When the subworld is entered various structures will be spawned in empty spaces"; the Security
         /// Chests unlocked by progression fill up.</summary>

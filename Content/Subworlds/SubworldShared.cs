@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using System.Linq;
 using CalamityMod;
 using SubworldLibrary;
 using Terraria;
@@ -29,6 +30,7 @@ namespace CalamityFandom.Content.Subworlds
             ("downedGolemBoss", () => NPC.downedGolemBoss, v => NPC.downedGolemBoss = v),
             ("downedAncientCultist", () => NPC.downedAncientCultist, v => NPC.downedAncientCultist = v),
             ("downedMoonlord", () => NPC.downedMoonlord, v => NPC.downedMoonlord = v),
+            ("downedMartians", () => NPC.downedMartians, v => NPC.downedMartians = v),
             ("fandom.mechanicalHorde", () => Common.Events.MechanicalHorde.Done, v => Common.Events.MechanicalHorde.Done = v),
             ("fandom.olistene", () => NPCs.Olistene.OlisteneSystem.Downed, v => NPCs.Olistene.OlisteneSystem.Downed = v),
             // La Ruga defeated at least once (the exact count stays in the main world)
@@ -48,7 +50,19 @@ namespace CalamityFandom.Content.Subworlds
                 if (field.FieldType == typeof(bool) && !field.IsInitOnly)
                     yield return ("cal." + field.Name, () => (bool)field.GetValue(null), v => field.SetValue(null, v));
             yield return ("cal.TalkedToDraedon", () => CalamityMod.World.CalamityWorld.TalkedToDraedon, v => CalamityMod.World.CalamityWorld.TalkedToDraedon = v);
+            // The mod's own bosses: every "public static bool Downed" (Starborn Moth for the Martian Madness waves...)
+            downedFields ??= typeof(SubworldProgress).Assembly.GetTypes()
+                .Select(t => t.GetField("Downed", all))
+                .Where(f => f != null && f.FieldType == typeof(bool) && !f.IsInitOnly)
+                .ToArray();
+            foreach (var field in downedFields)
+                yield return ("mod." + field.DeclaringType.FullName, () => (bool)field.GetValue(null), v => field.SetValue(null, v));
         }
+
+        private static System.Reflection.FieldInfo[] downedFields;
+
+        /// <summary>For the self-test: whether this flag is copied into the dimensions.</summary>
+        public static bool HasFlag(string key) => AllFlags().Any(f => f.key == key);
 
         /// <summary>Monde principal -> dimension (en entrant).</summary>
         public static void Copy()

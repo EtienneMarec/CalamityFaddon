@@ -572,7 +572,7 @@ Above 7.5% altitude, normal [[Torch]]es and all [[Lamp]]s, [[Lanterns]] and [[Ca
 | 0%
 | Bottom of the subworld.
 |}
-*{{Todo|1=[[Martian Madness]] [[event]]s will occur in Caelus and the main world.}}
+*[[Martian Madness]] [[event]]s will occur in Caelus and the main world: an event started in one goes on in the other, and its enemies replace the usual monsters of Caelus while it lasts. After [[Golem]], the [[Martian Probe]] can also appear in Caelus.
 
 ==Trivia==
 *The [[Music|theme]] that is heard while in Caelus is [[tgc:Music#Volume_2|Space]].
