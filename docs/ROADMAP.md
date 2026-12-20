@@ -134,7 +134,9 @@ intégrer leurs pages (ici, ou en sous-mods), et les addons pas encore classés.
       liens « manquants ». Écrire au moins un guide court (apparition, attaques, conseils, équipement) pour chaque boss
       implémenté ; mettre à jour les guides existants dont le combat a changé (Meatmetal Sans / Ravager, Crabulon...).
       Faits (21/12) : The Starborn Moth, Empyreon, Aetherial Guardian, Olistene, Goozma, Cumulomenace (ajoutés à
-      `Template:Guides`). Liens rouges suivants : Polyphemalus, Wulfrum Excavator, Great Sand Shark, Adult Eidolon Wyrm.
+      `Template:Guides`), puis Polyphemalus, Wulfrum Excavator, Adult Eidolon Wyrm. Reste : Great Sand Shark, dont la page
+      décrit des attaques que le Great Sand Shark de Calamity n'a pas (Tooth Bomb, Sandnado, trois phases) : rendre le boss
+      conforme d'abord (lot de mod), ou corriger la page.
 - [ ] Relire les autres pages `Guide:` (progression, classes) une fois le contenu stabilisé.
 
 ## Idées de l'utilisateur à placer

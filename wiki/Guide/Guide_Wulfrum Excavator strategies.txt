@@ -1,0 +1,43 @@
+'''[[Wulfrum Excavator]]''' is a [[Pre-Hardmode]] worm [[boss]], meant to be one of the very first bosses of a world, alongside [[The Inventors]] and even before [[King Slime]]. It is summoned by hitting a [[Wulfrum Pylon]] with a pickaxe: the Excavator jets up from below and eats it.
+
+This guide describes the fight as it plays in the Calamity Faddon mod, in both [[Fandom Accuracy|modes]].
+
+== Terrain Preparation ==
+* A flat surface area, about 150 blocks wide, with two rows of wooden [[platform]]s. Most of the fight happens above ground and around the player.
+* '''Destroy or move away from every other Wulfrum Pylon nearby.''' If the Excavator comes close to one, it becomes supercharged and fights at the next difficulty stage. In [[Expert Mode]] it can summon new Pylons itself (see below).
+* A [[Campfire]] and a [[Heart Lantern]] help a lot at this stage of the game.
+
+== Gearing Up ==
+* [[Copper armor]] or any early armor; [[Wulfrum armor]] fits the theme well.
+* A piercing or fast weapon works best against a worm, but note that in Expert Mode the segments take less damage from piercing projectiles (damage divided by the number of pierces, 50% for infinite piercing). [[Minions]] are not affected.
+* [[Grenade]]s are a poor choice: all segments take 80% less damage from them.
+* The Excavator is weak to fire and water, and resists poison, stabbing and machine damage.
+
+== The Fight ==
+=== Worm phase ===
+The Excavator first behaves like a classic worm, burrowing and lunging at the player while its body segments fire lasers. Keep moving horizontally and hit it as it passes.
+
+=== Circle (below 60% / 70% / 75% health) ===
+It circles the player in a ring about 20 blocks wide and fires a hex of lasers outward from its head. Stay inside the circle and dodge the lasers as they leave the center.
+
+=== Rectangle (below 40% / 45% / 50%) ===
+It runs along the borders of the screen and fires a shotgun burst of lasers at each corner. Watch the head as it reaches a corner and move sideways.
+
+=== Figure eight (below 15% / 20% / 25%) ===
+It traces a figure eight above the player and summons a ring of lasers after each loop. Stay low and jump through the gaps of the ring.
+
+=== Higher difficulties ===
+* In Expert Mode and above, each change of movement summons [[Wulfrum Enemies]] (2, 3 or 4), including Wulfrum Pylons. Kill those Pylons first, before the Excavator can reach them.
+* In [[Revengeance Mode]], the Excavator goes berserk at 5% health and cycles through all three movements every 5 seconds.
+* In [[Death Mode]], it moves much faster and its lasers are 20% faster.
+
+== General Tips ==
+* Supercharging the Excavator on purpose makes the fight harder but rewards a [[Wulfrum Lure]].
+* To tame it instead, lead it to 10 veins of ore: its head digs them up automatically, and it then drops the [[Wulfrum Lenses]] (see [[Taming]]).
+* All of its loot appears at the nearest segment, except hearts, which always appear at the head.
+
+{{Guides
+| show-main = yes
+| show-boss = yes
+}}
+[[Category:Guides]]

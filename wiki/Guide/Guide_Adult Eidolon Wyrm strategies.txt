@@ -1,0 +1,53 @@
+'''[[Adult Eidolon Wyrm]]''' is a [[Superboss]] fought in the 4th layer of the [[Abyss]]. It can be fought at any time, but it is meant to come after [[Godseeker, Yharim]]: it is one of the hardest fights of the game.
+
+This guide describes the fight as it plays in the Calamity Faddon mod, in both [[Fandom Accuracy|modes]].
+
+== Terrain Preparation ==
+* The fight takes place in the 4th layer of the Abyss. Outside of it, the Wyrm becomes enraged: faster movement and spins, more predictive lightning and Ice Mists, and more summons.
+* Dig out a wide open space in the 4th layer, at least 300 blocks wide and 200 blocks tall: the Wyrm's charges and orbits need room, and blocks get in the way of dodging.
+* Light the area as much as possible (light sources, a light pet, [[Shine Potion|Shine]] and [[Spelunker Potion|Spelunker]] potions): the Wyrm becomes invisible during many attacks, and its projectiles glow, but the Abyss itself is very dark.
+* Unlimited breath is granted during the whole fight, so breath gear is not needed for the battle itself.
+
+== Gearing Up ==
+* The best endgame gear available: the Wyrm is meant to be fought after Godseeker, Yharim.
+* Fast flight and a reliable dash are essential to escape the charges.
+* Damage can only be dealt to the head while it is fully visible; body and tail segments neither take nor deal damage. Single-target weapons that hit hard and fast work best.
+* Prepare against [[Electrified]] (lightning), [[Chilled]] and [[Frozen]] (Ice Mists) and [[Shadowflame]] (Ancient Dooms).
+
+== Summoning ==
+The Wyrm does not spawn on its own. It appears when a player is in the Abyss while wearing the [[Abyss Shell Fossil]] pet or while under the [[Chaos State]] debuff (from the [[Rod of Discord]], the [[Normality Relocator]] and similar items). It also starts the rain.
+
+== The Fight ==
+=== Phase 1 ===
+The Wyrm cycles through:
+* '''Charge combo''': it teleports, roars, turns visible and chases the player very precisely for a few seconds, then fades away; three times in a row. Keep flying in wide curves and turn sharply as it closes in.
+* '''Lightning rain''': three bolts at once from the sky, every half second, ahead of, on and behind the player. Change speed rather than direction.
+* '''Fast charge''': a single charge 1.5 times as fast. Dash sideways at the last moment.
+* '''Summons''': an [[Eidolon Wyrm]] or a group of [[Eidolist]]s. Keep dodging and kill the Eidolists if they get in the way; summoned enemies drop nothing.
+* '''Ice Mist barrage''': three homing mists from below every second, ahead of, on and behind the player.
+
+=== Phase 2 (80%) ===
+A firing spin replaces one charge: the Wyrm circles the player while its segments fire Ancient Light and Shadow Fireballs. Stay near the center of the circle and weave between the volleys. It ignores most slowing debuffs during this attack.
+
+=== Phase 3 (60%) ===
+Rings of Ancient Dooms appear around the player, orbit, then burst into four projectiles in each cardinal direction. Three rings come in a row: watch for the gaps diagonally.
+
+=== Phase 4 (40%) ===
+The last charge of each combo becomes a lightning charge: the Wyrm charges past one side of the player and calls a wall of lightning from that side. Move away from the side it charges from.
+
+=== Phase 5 (20%) ===
+It performs fast charges instead of summoning enemies: expect many more charges in a row.
+
+=== Phase 6 (5%) ===
+One last attack until the end: rings of Ancient Dooms combined with the firing spin, while it ignores slowing debuffs. Stay calm, keep dodging in small moves and use every moment the head is visible.
+
+== General Tips ==
+* If the player still has Chaos State in the Abyss when the Wyrm dies, it spawns again right away: wait for the debuff to end before using a teleport item.
+* Never use the [[Rod of Harmony]] in the Abyss.
+* The Wyrm does not need [[Polterghast]] to be defeated to drop its weapons.
+
+{{Guides
+| show-main = yes
+| show-boss = yes
+}}
+[[Category:Guides]]

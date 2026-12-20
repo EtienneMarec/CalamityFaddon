@@ -1,0 +1,49 @@
+'''[[Polyphemalus]]''' is a [[Hardmode]] [[boss]] made of four fused eyes. It can be summoned with the [[Fused Eye]] at [[Night]] once a mechanical boss is defeated, but it is meant to be fought after [[Plantera]] and [[Calamitas]].
+
+This guide describes the fight as it plays in the Calamity Faddon mod, in both [[Fandom Accuracy|modes]].
+
+== Terrain Preparation ==
+* A flat surface arena, at least 200 blocks wide, with three or four rows of [[platform]]s spaced about 12 blocks apart. The orbiting attacks need room to move in every direction.
+* [[Campfire]]s and [[Heart Lantern]]s along the arena.
+* Fight at night only: Polyphemalus becomes enraged during the day (80 defense, faster attacks).
+
+== Gearing Up ==
+* Post-Plantera gear is recommended, such as [[Hallowed armor]] or better, with the best [[Wings|wings]] available.
+* A dash accessory helps a lot against the charges and the bullet hells.
+* Polyphemalus is weak to fire, stabbing, slashing and dark damage, and resists magic damage.
+* Contact inflicts [[Cursed Inferno]]; the fireballs inflict On Fire!.
+
+== The Fight ==
+=== Phase 1: the fused eyes ===
+Polyphemalus uses each eye in turn:
+* '''Red eye''' (Astigmageddon): bursts of predictive lasers. Change direction just as they are fired.
+* '''Blue eye''' (Exotrexia): wide spreads of ice, three toward the center and four on the flanks. Stay between the spreads rather than running away from them.
+* '''Green eye''' (Conjunctivirus): a large volley of arcing arrows. Move sideways; the arrows fall where the player was.
+* '''Grey eye''' (Cataractacomb): a spread of homing [[Shadowflame]] balls. Keep moving in a wide circle so they curve past.
+
+It then spins up and charges four times; the last charge is predictive and ends in an explosion of lasers and ice waves. Dash sideways at the last moment. Finally it does a bullet hell, either orbiting the player and firing inward, or spinning in place and firing in all directions: stay calm and move in small steps.
+
+=== Phase 2: the split eyes ===
+When its health bar runs out, Polyphemalus splits into its four eyes. They start with a coordinated bullet hell around the player, then each one follows its own pattern:
+* '''Astigmageddon''' orbits and fires lasers, faster and from further away after a while.
+* '''Exotrexia''' drifts toward the player firing ice waves, then circles and leaves ice balls that block movement.
+* '''Conjunctivirus''' sprays cursed flames as it approaches, then dashes repeatedly. It is the only split eye with contact damage, and only while dashing.
+* '''Cataractacomb''' hovers high above and fires homing shadowflame balls, then locks in place for a spread.
+
+Kill the most dangerous eyes first. The last eye killed decides the reward: Astigmageddon gives the [[Heterochromia]], Exotrexia the [[Chain-Saw]], Conjunctivirus the [[Nystagmus]] and Cataractacomb the [[Tetrachromancy]].
+
+=== Challenge Mode ===
+Summoned with the [[Shield of Cthulhu]] equipped as the active dash, Polyphemalus enters Challenge Mode. Each bonk of the shield then deals 1000 damage with a guaranteed critical hit. Any other source of damage, or removing the shield, ends Challenge Mode. If the first phase is beaten this way, Polyphemalus does not split and drops the [[Polypebral Shield]].
+
+Only the dash can hurt it here: learn the charge timings, since the best moment to bonk is right after a charge ends.
+
+== General Tips ==
+* Polyphemalus has no contact damage for a short moment after spawning: use it to land the first hits.
+* Choose the last eye to kill according to the item you want.
+* To tame it instead, run 70 laps around it (see [[Taming]]).
+
+{{Guides
+| show-main = yes
+| show-boss = yes
+}}
+[[Category:Guides]]
