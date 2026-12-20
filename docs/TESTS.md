@@ -2853,6 +2853,13 @@ Créer un personnage avec ce nom
 - [ ] Au-dessus de 7,5 % d'altitude, sans équipement : une bulle perdue toutes les ~7 images ; avec l'armure Auric Tesla
       complète, nettement plus lentement (82 images) ; avec l'Abyssal Diving Suit en plus, encore plus (121 images).
 
+## 236. Nuit du 20/12 (4) : Tarragon Remains silencieuses
+
+`/wikipatch tarragon`
+
+- [ ] Dans une tache de Tarragon Remains (cavernes de la Jungle, après Providence) : la musique s'arrête ; elle reprend en
+      sortant ; un boss appelé dans le biome a toujours sa musique.
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (21/12) **Martian Madness de Caelus** : un seul événement partagé entre le monde et Caelus (fini dans l'un, fini

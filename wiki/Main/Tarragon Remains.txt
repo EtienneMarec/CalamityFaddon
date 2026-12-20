@@ -39,5 +39,5 @@ The '''Tarragon Remains''' are a small biome added by the Calamity Mod that gene
 *One catch in four while fishing in the biome is a [[Rear Gar]].
 
 ==Trivia==
-*{{Todo|The Tarragon Remains are completely silent, spare for some ambient insect noises. This is reflected in its Music Box.}}
+*The Tarragon Remains are completely silent: no music plays in the biome, unless a boss or an event plays its own.
 {{Biomes}}

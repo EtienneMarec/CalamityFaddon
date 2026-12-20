@@ -257,6 +257,8 @@ namespace CalamityFandom.Content.Biomes
     public class TarragonRemainsBiome : ModBiome
     {
         public override SceneEffectPriority Priority => SceneEffectPriority.BiomeMedium;
+        /// <summary>"The Tarragon Remains are completely silent": no music (bosses and events still play theirs).</summary>
+        public override int Music => 0;
         public override string BestiaryIcon => "CalamityMod/Items/Placeables/Ores/UelibloomOre";
         public override string MapBackground => "Terraria/Images/MapBG9";
         public override bool IsBiomeActive(Player player) => player.ZoneJungle && player.ZoneRockLayerHeight

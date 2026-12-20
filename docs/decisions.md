@@ -6837,6 +6837,9 @@ Page Caelus (addon « Deimos, the Starborn Princess »), entrée par le Q.C.S.T.
   couche des cavernes). Bloom Slime × 4 (poids minimum 0,4). Pêche : une prise sur quatre est un Rear Gar. Pas encore :
   Tarragon Trapper, Tarragon Eater, Tarragon Hopper (sans page), Fossilized Acorn, Tarragrass, Tarrablossom, Tarravine,
   Tarragon Carp.
+- (21/12) Tarragon Remains « completely silent, spare for some ambient insect noises » : pas de musique dans le biome
+  (musique 0 ; les boss et événements, de priorité plus haute, gardent la leur). [choix] Pas de bruits d'insectes ajoutés
+  (seuls ceux du jeu) ; pas de Music Box (« reflected in its Music Box » : ni page ni sprite).
 
 ### Evil Island (12/12, `Content/Biomes/EvilIsland.cs`)
 
