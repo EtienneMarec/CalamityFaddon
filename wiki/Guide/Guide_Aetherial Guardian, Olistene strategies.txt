@@ -1,0 +1,42 @@
+'''[[Aetherial Guardian, Olistene]]''' is a [[Hardmode]] [[boss]] summoned by placing a [[Rotting Eyeball]] in the [[Luminous Altar]], at the top of the Aetherial Diamond in the center of [[Caelus]].
+
+This guide describes the fight as it plays in the Calamity Faddon mod, in both [[Fandom Accuracy|modes]].
+
+== Terrain Preparation ==
+The fight takes place high in Caelus, where the air is not breathable: the player loses breath outside of a closed, walled room.
+* Build a closed room (a valid house) next to the altar: breath comes back inside it, and staying in it also counts toward her [[Taming]].
+* Caelus gives unlimited flight, so no platforms are needed; leave plenty of open space around the altar.
+* Bring a [[Diving Helmet]] or better diving gear for extra breath.
+
+== Gearing Up ==
+=== Armor ===
+* Early Hardmode armor such as [[Hallowed armor]] or the best armor available before the mechanical bosses.
+=== Accessories ===
+* Movement accessories matter less in Caelus (flight is unlimited); prefer defense and damage.
+=== Miscellaneous ===
+* [[Greater Healing Potion]]s, [[Ironskin Potion]]s and [[Regeneration Potion]]s.
+
+== The Fight ==
+Olistene changes phase at 80, 60, 40 and 15% health (85, 70, 55 and 30% in [[Revengeance Mode]]):
+* '''Flight''': she flies around for a few seconds. In [[Expert Mode]], she throws Light Spears while flying.
+* '''Mines''': mines appear and fire three Light Bolts after a short delay.
+* '''Incandescent Light Spear''': spears appear around the player and home in after a second and a half. Keep moving in a wide circle.
+* '''Lightning Orb''': an orb casts three lightning bolts (two orbs in Revengeance Mode).
+* '''Light Spheres''': three or four spheres move toward the player.
+* '''Light Portal''': she stops attacking and opens a portal that releases minions (Light Pods, Light Floaters and Light Clusters). In Expert Mode, it bursts into Light Bolts. Kill the minions fast.
+* '''Last phase''': she swings her sword at medium range and fires two volleys of three Light Spears.
+
+At 1% health, she throws a planetoid that rushes at the player; the fight ends as soon as it touches a block.
+
+After her defeat, the Luminous Altar can be mined.
+
+== General Tips ==
+* Fight next to the closed room so that breath is never a problem.
+* Area-of-effect weapons are useful against the portal minions.
+* She can be [[Taming|tamed]] instead: spend 45 seconds in total inside a closed room of Caelus during the fight.
+
+{{Guides
+| show-main = yes
+| show-boss = yes
+}}
+[[Category:Guides]]

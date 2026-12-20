@@ -1,0 +1,43 @@
+'''[[The Starborn Moth]]''' is a post-[[Moon Lord]] [[boss]] summoned with a [[Celestial Geode]] in [[The Hallow]] during the day, or in [[Space]] at any time. She is best fought after [[Providence, the Profaned Goddess]], with gear from the [[Polterghast]] or [[The Devourer of Gods]] tier.
+
+This guide describes the fight as it plays in the Calamity Faddon mod, in both [[Fandom Accuracy|modes]].
+
+== Terrain Preparation ==
+The Moth flies above the player and charges in straight lines, so a wide, flat arena is the safest choice: several long rows of [[platform]]s spaced about 15 blocks apart, high in the sky or in Space, give room to move vertically and horizontally.
+* Do not run more than about 100 blocks away: she slows the player down and pulls them back toward her.
+* Fighting in Space at night trades [[Holy Flames]] for [[Nightwither]] on her contact hits; both are equally dangerous.
+* [[Campfire]]s, [[Heart Lantern]]s, a [[Star in a Bottle]] and [[Honey]] help with regeneration between charges.
+
+== Gearing Up ==
+=== Armor ===
+* [[Tarragon armor]], [[Bloodflare armor]] or [[God Slayer armor]], depending on how far the player has progressed.
+=== Accessories ===
+* Wings with good horizontal speed and a dash accessory (such as the [[Asgardian Aegis]] or [[Elysian Aegis]]) to dodge her charges.
+* Immunity to her debuffs is not available, so prefer defense and life regeneration.
+=== Miscellaneous ===
+* [[Supreme Healing Potion]]s, [[Lifeforce Potion]]s, [[Ironskin Potion]]s and the usual damage buffs.
+
+== The Fight ==
+The Moth alternates between a few simple behaviors, chosen at random:
+* '''Listening''': she stays still for 2 seconds without attacking. Her defense drops from 50 to 10: this is the best moment to deal damage.
+* '''Breath and charge''': she breathes, pushing the player away for about a second, then charges very fast in a straight line. Dash sideways as soon as the push ends.
+* '''Wings spread''': she freezes for under a second, then spreads her wings and releases [[Fae Dust]] from both of them for nearly 2 seconds. The dust inflicts [[God Slayer Inferno]]: keep distance and move vertically between the streams.
+
+In the first phase, she only deals contact damage while charging.
+
+=== Final Phase ===
+At half health, the "Final Phase" begins: she deals contact damage at all times, her contact inflicts [[Embers of Duality]], and everything she does becomes about a third faster. Embers of Duality lowers defense and damage reduction and opens portals around the player that fire slow bolts or release Celestial Spirits. Kill the spirits quickly with piercing or area weapons, and keep the same dodging pattern as before.
+
+When she dies, she shatters and the [[Starborn Princess]] appears in her place.
+
+== General Tips ==
+* Her charges are fast but perfectly straight: wait for the push of her breath to end, then dash perpendicular to her path.
+* Save burst damage (such as [[Rage Mode|Rage]] and [[Adrenaline Mode|Adrenaline]]) for her listening phases.
+* She can be [[Taming|tamed]] instead: release five [[tgc:Fairy|fairies]] within 10 blocks of her during the fight.
+* Defeating her strengthens the [[Martian Madness]]: it gains 12 waves and ends with [[Empyreon]].
+
+{{Guides
+| show-main = yes
+| show-boss = yes
+}}
+[[Category:Guides]]

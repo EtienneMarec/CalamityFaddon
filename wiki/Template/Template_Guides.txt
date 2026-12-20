@@ -13,7 +13,8 @@
 -->[[File:Crabulon map.png|20px|link=]] [[Guide:Crabulon strategies|Crabulon]]{{•}}<!--
 -->[[File:Hive Mind map.png|18px|link=]] [[Guide:The Hive Mind strategies|The Hive Mind]]{{•}}<!--
 -->[[File:Perforator Hive map.png|18px|link=]] [[Guide:The Perforators strategies|The Perforators]]{{•}}<!--
--->[[File:Slime God Core map.png|18px|link=]] [[Guide:The Slime God strategies|The Slime God]]
+-->[[File:Slime God Core map.png|18px|link=]] [[Guide:The Slime God strategies|The Slime God]]{{•}}<!--
+-->[[File:Goozma map.png|18px|link=]] [[Guide:Goozma strategies|Goozma]]
 |-
 
 !style="padding: 0.2em 0.5em" | [[Bosses#Hardmode_Bosses|Hardmode Bosses]]
@@ -30,7 +31,9 @@
 -->[[File:Plaguebringer Goliath map.png|18px|link=]] [[Guide:The Plaguebringer Goliath strategies|The Plaguebringer Goliath]]{{•}}<!--
 -->[[File:Great Sand Shark map.png|18px|link=]] [[Guide:Great Sand Shark strategies|The Great Sand Shark]]{{•}}<!--
 -->[[File:Ravager map.png|18px|link=]] [[Guide:Ravager strategies|Ravager]]{{•}}<!--
--->[[File:Astrum Deus map.png|18px|link=]] [[Guide:Astrum Deus strategies|Astrum Deus]]
+-->[[File:Astrum Deus map.png|18px|link=]] [[Guide:Astrum Deus strategies|Astrum Deus]]{{•}}<!--
+-->[[File:Cumulomenace map icon.png|18px|link=]] [[Guide:Cumulomenace strategies|Cumulomenace]]{{•}}<!--
+-->[[File:Olistene map.png|18px|link=]] [[Guide:Aetherial Guardian, Olistene strategies|Aetherial Guardian, Olistene]]
 |-
 
 !style="padding: 0.2em 0.5em" | [[Bosses#Post-Moon_Lord_Bosses|Post-Moon Lord Bosses]]
@@ -41,6 +44,8 @@
 -->[[File:Ceaseless Void map.png|18px|link=]] [[Guide:Ceaseless Void strategies|Ceaseless Void]]{{•}}<!--
 -->[[File:Signus map.png|18px|link=]] [[Guide:Signus, Envoy of the Devourer strategies|Signus, Envoy of the Devourer]]{{•}}<!--
 -->[[File:Polterghast map.png|18px|link=]] [[Guide:Polterghast strategies|Polterghast]]{{•}}<!--
+-->[[Guide:The Starborn Moth strategies|The Starborn Moth]]{{•}}<!--
+-->[[File:Empyreon map.png|18px|link=]] [[Guide:Empyreon strategies|Empyreon]]{{•}}<!--
 -->[[File:The Old Duke map.png|18px|link=]] [[Guide:The Old Duke strategies|The Old Duke]]{{•}}<!--
 -->[[File:Devourer of Gods map.png|18px|link=]] [[Guide:The Devourer of Gods strategies|The Devourer of Gods]]{{•}}<!--
 -->[[File:Yharon map.png|18px|link=]] [[Guide:Jungle Dragon, Yharon strategies|Jungle Dragon, Yharon]]{{•}}<!--

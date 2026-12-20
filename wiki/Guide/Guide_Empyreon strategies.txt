@@ -1,0 +1,41 @@
+'''[[Empyreon]]''' is a post-[[Moon Lord]] [[boss]] that ends the [[Martian Madness]] once [[The Starborn Moth]] has been defeated: it comes out of a portal six seconds after wave 12 starts. It can also be summoned on the surface with an [[Astral Communicator]], outside of the Martian Madness.
+
+This guide describes the fight as it plays in the Calamity Faddon mod, in both [[Fandom Accuracy|modes]].
+
+== Terrain Preparation ==
+Empyreon deals no contact damage: every hit comes from its projectiles. A tall arena works best, since half of its attacks come from above and below the player.
+* Build at least four rows of [[platform]]s spaced about 12 blocks apart, around 200 blocks wide.
+* During the Martian Madness, kill the other Martians before wave 12 if possible: they keep attacking until Empyreon appears.
+* [[Campfire]]s, [[Heart Lantern]]s and [[Honey]] are recommended, as the fight is long.
+
+== Gearing Up ==
+=== Armor ===
+* [[God Slayer armor]] or [[Silva armor]]; [[Auric Tesla armor]] makes the fight much easier.
+=== Accessories ===
+* Fast wings and a dash accessory. Its attacks come in fixed patterns, so mobility matters more than defense.
+=== Miscellaneous ===
+* [[Supreme Healing Potion]]s, which it also drops.
+
+== The Fight ==
+Empyreon stays close to the player and spawns a Celestial Energy every two seconds. Its five attacks always come in the same order, in a loop:
+# '''Bolts''': it circles the player at a distance and fires three rings of bolts, one per second. In [[Revengeance Mode]], Martian rockets are added every half second. Move through the gaps of each ring.
+# '''Teleports''': a portal opens for one second above the player, then below; from each, it fires Celestial Blasts that burst into flares. Blasts inflict [[Embers of Duality]]. In [[Expert Mode]], rockets fly out in a circle.
+# '''Lightning''': a portal opens on one side; it releases slow orbs that each cast a lightning bolt every second, then breathes Celestial Fire for 2.5 seconds. Stay out of the line of the orbs.
+# '''Lines''': lines are announced for two seconds before turning into beams, each sending three homing flares. Stand between two lines before they fire.
+# '''Bombs''': five bombs appear around the player, one every third of a second. Keep moving in one direction.
+
+=== Expert Phase ===
+In Expert Mode, under 10% health, it announces eight lines that become Celestial Deathbeams, then fires three rings of twelve bolts, every three seconds (two in [[Death Mode]]). Use the short pause between two volleys to deal the last hits.
+
+Killing Empyreon ends the Martian Madness.
+
+== General Tips ==
+* The attack order never changes: learning it is the key to the fight.
+* If it becomes enraged, each attack plays twice as fast: stay close to the arena.
+* It has no [[Taming]] method, like the other event mini-bosses.
+
+{{Guides
+| show-main = yes
+| show-boss = yes
+}}
+[[Category:Guides]]

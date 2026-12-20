@@ -1,0 +1,46 @@
+'''[[Cumulomenace]]''' is a [[Hardmode]] [[boss]] summoned with a [[Puffy Abomination]] at the altitude of the [[Floating Island]]s. It does not despawn when the player goes back down to the surface.
+
+This guide describes the fight as it plays in the Calamity Faddon mod, in both [[Fandom Accuracy|modes]].
+
+== Terrain Preparation ==
+* A wide sky arena at floating island height: three or four long rows of [[platform]]s, about 12 blocks apart.
+* Keep some [[Cloud]] blocks nearby if the player wants to [[Taming|tame]] it (see below).
+* [[Campfire]]s and [[Heart Lantern]]s are recommended.
+
+== Gearing Up ==
+=== Armor ===
+* Early Hardmode armor such as [[Mythril armor]], [[Orichalcum armor]] or [[Adamantite armor]].
+=== Accessories ===
+* Wings and a dash accessory: most of its attacks are charges and aimed bullets.
+=== Miscellaneous ===
+* [[Greater Healing Potion]]s, [[Ironskin Potion]]s and [[Swiftness Potion]]s.
+
+== The Fight ==
+=== Phase 1 ===
+* '''Attack A''': it teleports around the player six times, firing a cloud bullet each time. Earlier bullets turn back toward the boss after each shot.
+* '''Attack B''': a harmless line points at the player for one second, then it charges along it and releases a ring of bullets. Step off the line.
+* '''Attack C''': it fires a rapid spiral of bullets while turning the other way. Circle around it in the same direction as the spiral.
+* '''Attack D''': it teleports to the side of the player and charges horizontally, three times, shooting a spread of bullets each time.
+
+=== Phase 2 (66%) ===
+Rain begins. Attacks fire more bullets, and two new ones appear:
+* '''Attack E''': it flies above the player, laying rain clouds that drop damaging droplets. The clouds die in a few hits.
+* '''Attack F''': four clouds orbit it and shoot fast water blasts.
+
+=== Phase 3 (33%) ===
+A thunderstorm begins. Most bullets become blue lightning bolts that inflict [[Electrified]], the orbiting clouds become lightning orbs, and a new attack appears:
+* '''Attack G''': a row of lightning marks locks on the player vertically, horizontally or diagonally, then explodes. Move away from the row as soon as it appears.
+
+=== Desperation ===
+At 0 health, it absorbs its bullets, unleashes a stream of lightning, then places random lightning marks before dying. Keep moving until it is gone.
+
+== General Tips ==
+* Do not stand in the line of Attack B or D: both are announced.
+* Destroy the rain clouds of Attack E quickly, especially in phase 3, where they burst into lightning.
+* It can be [[Taming|tamed]] instead: during its charges (Attacks B and D), make it cross at least 12 blocks of clouds, ten times, before phase 3.
+
+{{Guides
+| show-main = yes
+| show-boss = yes
+}}
+[[Category:Guides]]

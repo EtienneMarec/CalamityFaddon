@@ -1,0 +1,38 @@
+'''[[Goozma]]''' is a [[boss]] summoned by dropping 10 [[Overloaded Sludge]] onto [[King Slime]] during a Slime Rain started with a [[Tar Gar]]. Its strength grows with every boss the player has defeated: it is much easier when fought early, before any other boss if possible.
+
+This guide describes the fight as it plays in the Calamity Faddon mod, in both [[Fandom Accuracy|modes]].
+
+== Terrain Preparation ==
+* A flat surface arena, about 150 blocks wide, with two or three rows of [[platform]]s.
+* Goozma's slime mines explode with a 20-block radius after 3 seconds: the arena must be wide enough to run away from them.
+* [[Campfire]]s and [[Heart Lantern]]s help a lot in an early fight.
+
+== Gearing Up ==
+Gear depends entirely on when the fight happens. Fought first, any [[Pre-Hardmode]] armor (such as [[Gold armor]] or [[Platinum armor]]) and the best early weapons are enough; later, use the best gear of the current tier.
+
+== The Fight ==
+=== Phase 1: the vassals ===
+Goozma summons its four slime vassals and stays above the player, dropping slime mines. The vassals take turns attacking:
+* '''Ebonmuck Vassal''': keeps a long distance and fires quick slime shots, which can be hit back with a weapon. Walk toward it to have more time to react.
+* '''Divingoop Vassal''': orbits the player and leaves light balls connected by lightning chains. Only the chains hurt; the mines are safe to stand in.
+* '''Crimglop Vassal''': jumps above the player and falls on them, then ground-pounds three times, dropping telegraphed slimes. Jump as it starts falling.
+* '''Asgeliath Vassal''': spews stars and meteors, then (under 75% health) shoots a black hole that homes in for 5 seconds.
+
+Goozma also fires blobs on both sides of the player; each dead vassal makes it fire faster. Kill the vassals one at a time.
+
+=== Phase 2 (50%) ===
+Goozma fires telegraphed lasers, five homing blobs in a row, summons Servants of Goozma and dashes at the player, leaving mines and bursting into Chromatic Shards.
+
+=== Phase 3 (25%) ===
+Goozma stops moving and surrounds itself with 12 Goozma Neurons: all of them must be destroyed to continue. It then alternates shotgun blobs, lasers and a deathray that widens into a cone after 5 seconds and may reverse halfway. Run around it in the direction of the beam, and kill the servants that appear during the deathray.
+
+== General Tips ==
+* Fight it as early as possible: each boss defeated before makes it stronger.
+* A [[Hook]] helps to escape the Crimglop Vassal's fall.
+* Without the 10 Overloaded Sludge and a Tar Gar Slime Rain, Goozma comes in an unfinished form and drops nothing.
+
+{{Guides
+| show-main = yes
+| show-boss = yes
+}}
+[[Category:Guides]]

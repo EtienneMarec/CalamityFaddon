@@ -133,6 +133,8 @@ intégrer leurs pages (ici, ou en sous-mods), et les addons pas encore classés.
       du wiki n'en ont pas (comptage par l'infobox, à affiner : boss inventés, de blague ou d'addon compris), d'où des
       liens « manquants ». Écrire au moins un guide court (apparition, attaques, conseils, équipement) pour chaque boss
       implémenté ; mettre à jour les guides existants dont le combat a changé (Meatmetal Sans / Ravager, Crabulon...).
+      Faits (21/12) : The Starborn Moth, Empyreon, Aetherial Guardian, Olistene, Goozma, Cumulomenace (ajoutés à
+      `Template:Guides`). Liens rouges suivants : Polyphemalus, Wulfrum Excavator, Great Sand Shark, Adult Eidolon Wyrm.
 - [ ] Relire les autres pages `Guide:` (progression, classes) une fois le contenu stabilisé.
 
 ## Idées de l'utilisateur à placer
