@@ -21,7 +21,7 @@ namespace CalamityFandom.Content.Subworlds.Exosphere
     /// Liquids: Electrified even when immune. All players dead: back to the main world. Any NPC other than Draedon,
     /// the Exo Mechs and the page's wildlife disappears immediately.
     /// Mechanical Horde: Common/Events/MechanicalHorde.cs; La Ruga on the Scoria vein once the Horde is over.
-    /// TODO: Wulfrum Megamechwyrm, La Ruga eating the ore, the music.
+    /// La Ruga eats some of the ore ("eating some of the ore"). TODO: Wulfrum Megamechwyrm, the music.
     /// Wiki: The Exosphere.txt
     /// </summary>
     public class TheExosphere : Subworld
@@ -100,6 +100,7 @@ namespace CalamityFandom.Content.Subworlds.Exosphere
         {
             timer = 0;
             draedonCalled = false;
+            eaten = 0;
         }
 
         public override void PostUpdateWorld()
@@ -128,6 +129,39 @@ namespace CalamityFandom.Content.Subworlds.Exosphere
             if (timer == 240 && Common.Events.MechanicalHorde.Done && Main.netMode != NetmodeID.MultiplayerClient
                 && ModContent.TryFind("CalamityFandom", "LaRuga", out ModNPC ruga) && !NPC.AnyNPCs(ruga.Type))
                 NPC.NewNPC(new Terraria.DataStructures.EntitySource_WorldEvent(), 66 * 16, (TheExosphere.H - 84) * 16, ruga.Type);
+            if (timer % EatInterval == 0 && Main.netMode != NetmodeID.MultiplayerClient)
+                EatOre();
+        }
+
+        /// <summary>[choix] La Ruga, while passive, eats one Scoria Ore block within 8 tiles every 10 s, 10 blocks at most per
+        /// visit (the dimension is never saved: the vein is whole again next time).</summary>
+        public const int EatInterval = 600, EatMax = 10;
+        private static int eaten;
+
+        private void EatOre()
+        {
+            if (eaten >= EatMax || !ModContent.TryFind("CalamityFandom", "LaRuga", out ModNPC ruga))
+                return;
+            int scoria = Caelus.CaelusGen.TileOf("Scoria Ore");
+            foreach (NPC npc in Main.ActiveNPCs)
+            {
+                if (npc.type != ruga.Type || npc.ai[0] != 0f || scoria < 0)
+                    continue;
+                Point c = npc.Center.ToTileCoordinates();
+                for (int r = 1; r <= 8; r++)
+                    for (int x = c.X - r; x <= c.X + r; x++)
+                        for (int y = c.Y - r; y <= c.Y + r; y++)
+                        {
+                            if (!WorldGen.InWorld(x, y) || !Main.tile[x, y].HasTile || Main.tile[x, y].TileType != scoria)
+                                continue;
+                            WorldGen.KillTile(x, y, noItem: true);
+                            if (Main.netMode == NetmodeID.Server)
+                                NetMessage.SendTileSquare(-1, x, y);
+                            SoundEngine.PlaySound(SoundID.Item2, new Vector2(x * 16 + 8, y * 16 + 8));
+                            eaten++;
+                            return;
+                        }
+            }
         }
     }
 

@@ -6740,8 +6740,10 @@ Page Caelus (addon « Deimos, the Starborn Princess »), entrée par le Q.C.S.T.
     [technique] Le joueur qui mine = le joueur le plus proche du bloc qui tient la Braxaxe.
   - Primordial Rainbow Slime (« can rarely spawn around Pitchblende planetoids ») : [choix] poids 0,1 quand le point
     d'apparition est à moins de 30 cases d'un bloc de Pitchblende ou de Primordial Ore, un seul à la fois.
-    [technique] Son butin du wiki en Primordial Ore (« killed with any weapon crafted with Miracle Matter ») n'est pas
-    encore appliqué.
+    Son butin du wiki en Primordial Ore (« killed with any weapon crafted with Miracle Matter », 20-52, Expert 40-104) :
+    fait le 21/12 (`Content/Tiles/Caelus/PrimordialSlimeLoot.cs`). [technique] L'arme est celle du dernier coup (l'objet
+    pour un coup de mêlée, l'objet tenu par le propriétaire pour un projectile) ; « faite de Miracle Matter » = résultat
+    d'une recette qui en demande. En multijoueur, le coup n'est connu que du client qui frappe : le butin peut manquer.
 - Housing (18/12, `CaelusHousing.cs`), identique dans les deux modes ([choix, to be validated]) :
   - « light sources ... will only work in breathable housing » : hors de l'air respirable, ces lumières posées n'éclairent
     plus (la flamme reste dessinée). [choix] Air respirable = sous 7,5 % d'altitude (comme le souffle) ou dans une pièce
@@ -6926,8 +6928,11 @@ Page Caelus (addon « Deimos, the Starborn Princess »), entrée par le Q.C.S.T.
   des invasions de Terraria (icône de la Martian Madness).
 - **[choix]** Fini : drapeau du monde, copié entre le monde et The Exosphere (`SubworldProgress`). La Ruga apparaît alors
   une fois par visite sur la veine de Scoria (« with La Ruga on top of it »).
-- TODO : Encrypted Schematic (Exosphere) et Auric Quantum Cooling Cell, Draedon présent à la fin, La Ruga qui mange le
-  minerai.
+- La Ruga qui mange le minerai (21/12, `TheExosphere.cs`, « eating some of the ore ») : [choix] tant qu'il est passif, un
+  bloc de Scoria Ore à moins de 8 cases toutes les 10 s, 10 au plus par visite (la dimension n'est jamais sauvegardée :
+  la veine est entière à la visite suivante). Deux modes.
+- TODO : Encrypted Schematic (Exosphere) et Auric Quantum Cooling Cell, Draedon présent à la fin (décision de mode :
+  le Codebreaker en dépend, voir « Décisions en attente » de `docs/TESTS.md`).
 
 ### Dragon's Aerie (`Content/Subworlds/DragonsAerie/`, 14/12)
 
@@ -6999,7 +7004,10 @@ Page Caelus (addon « Deimos, the Starborn Princess »), entrée par le Q.C.S.T.
   désespoir dessinée avec la météorite de Terraria ; la vie s'arrête à 1 % (CheckDead) ; musique Boss 3.
 - **[choix, à valider]** Taming (absente de la page) : 45 s cumulées dans une pièce fermée (logement valide) de Caelus
   pendant le combat, sans la blesser.
-- TODO : Radiant Paladin (PNJ sans page), trophée, objet de lore, Bloody Vein.
+- Bloody Vein dans l'autel (21/12) : « will instead summon as many Barocraws as can be spawned ». [choix] Quand le joueur
+  a les deux objets, celui qu'il tient décide (sinon le Rotting Eyeball) ; les Barocraws (ennemi généré `WikiEnemy`)
+  remplissent tous les emplacements de PNJ libres sauf 20, autour du joueur (cercle de 600 × 360 px). Deux modes.
+- TODO : Radiant Paladin (PNJ sans page), trophée, objet de lore.
 
 ### Noms secrets (`Common/Systems/SecretPlayerNames.cs`, 14/12)
 

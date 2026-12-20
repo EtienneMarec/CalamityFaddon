@@ -109,8 +109,8 @@ Dimensions et événements (12-14/12, choix et restes détaillés dans `docs/dec
 - [ ] The Void : la Void Queen (décision en attente). Fait le 18/12 : noir total hors de la lumière directe
 - [x] Caelus : Martian Madness partagée avec le monde (21/12). Fait le 18/12 : soleil qui blanchit, Depth Hair Dye, lumières seulement dans l'air
       respirable (page, « Housing »), planétoïdes de Pitchblende et Primordial Ore avec le Primordial Rainbow Slime
-      (Boss Rush à la place du Vision of the Tyrant)
-- [ ] The Exosphere : schéma et Auric Quantum Cooling Cell à la fin de la Horde (Draedon présent), musique
+      (Boss Rush à la place du Vision of the Tyrant ; Primordial Ore du slime avec une arme de Miracle Matter, Bloody Vein dans le Luminous Altar (21/12))
+- [ ] The Exosphere : schéma et Auric Quantum Cooling Cell à la fin de la Horde (Draedon présent), musique (La Ruga qui mange la Scoria : fait le 21/12)
 - [ ] Dragon's Aerie : Godseeker, Yharim et l'île fermée pendant son combat, musique, lore des ruines, sprite du portail
 - [ ] Noms secrets : Crab secret, Fanny et Xeroc (décision en attente)
 

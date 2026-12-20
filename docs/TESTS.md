@@ -2834,6 +2834,18 @@ Créer un personnage avec ce nom
       la vague (avant, elle repartait à 1).
 - [ ] **Martian Probe** : après Golem, elle peut apparaître dans Caelus ; si elle s'enfuit, l'événement commence.
 
+## 234. Nuit du 20/12 (2) : Bloody Vein, La Ruga de l'Exosphere, Primordial Rainbow Slime
+
+`/wikigive Bloody Vein` · `/wikigive Rotting Eyeball` · `/wikicaelus` · `/wikicaelus pitchblende` · `/wikigive Exoblade`
+
+- [ ] **Bloody Vein** : au Luminous Altar (sommet de l'Aetherial Diamond), clic droit en tenant le Bloody Vein : il est
+      consommé et une foule de Barocraws apparaît autour. En tenant autre chose avec les deux objets dans l'inventaire :
+      Olistene.
+- [ ] **La Ruga** (Exosphere, Mechanical Horde finie) : sans le réveiller, la veine de Scoria Ore en bas à gauche perd un
+      bloc toutes les 10 s (10 au plus), avec un bruit de mastication.
+- [ ] **Primordial Rainbow Slime** : tué avec l'Exoblade, il lâche 20 à 52 Primordial Ore (40 à 104 en Expert) en plus de
+      son minerai ; tué avec une autre arme, pas de Primordial Ore.
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (21/12) **Martian Madness de Caelus** : un seul événement partagé entre le monde et Caelus (fini dans l'un, fini

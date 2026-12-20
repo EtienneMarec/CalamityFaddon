@@ -757,8 +757,10 @@ namespace CalamityFandom.Content.NPCs.Olistene
     /// <summary>
     /// Wiki: Luminous Altar.txt — 3 × 2 furniture (light) at the center of Caelus, on the Aetherial Diamond; a Rotting Eyeball
     /// put inside (right-click while holding it) summons Olistene. Unbreakable as long as Olistene has not been defeated (pickaxe 100
-    /// afterwards), immune to explosives. [choix] No recipe: it is found in Caelus; the Bloody Vein (Monstro)
-    /// is not done.
+    /// afterwards), immune to explosives. [choix] No recipe: it is found in Caelus.
+    /// A Bloody Vein put inside "will instead summon as many Barocraws as can be spawned": [choix] the held item decides
+    /// when the player has both (otherwise the Rotting Eyeball); Barocraws fill every free NPC slot but 20, around the
+    /// altar.
     /// </summary>
     public class LuminousAltarTile : ModTile
     {
@@ -787,12 +789,60 @@ namespace CalamityFandom.Content.NPCs.Olistene
             Player player = Main.LocalPlayer;
             player.noThrow = 2;
             player.cursorItemIconEnabled = true;
-            player.cursorItemIconID = ModContent.ItemType<CalamityMod.Items.Pets.RottingEyeball>();
+            player.cursorItemIconID = UsesVein(player) ? ModContent.ItemType<CalamityMod.Items.Pets.BloodyVein>()
+                : ModContent.ItemType<CalamityMod.Items.Pets.RottingEyeball>();
+        }
+
+        private static bool UsesVein(Player player)
+        {
+            int vein = ModContent.ItemType<CalamityMod.Items.Pets.BloodyVein>();
+            return player.HeldItem.type == vein || (player.HasItem(vein) && !player.HasItem(ModContent.ItemType<CalamityMod.Items.Pets.RottingEyeball>()));
+        }
+
+        /// <summary>[choix] Free NPC slots left untouched by the Bloody Vein.</summary>
+        public const int FreeSlotsKept = 20;
+
+        /// <summary>Barocraws around the player (server or single player); returns how many appeared.</summary>
+        public static int SpawnBarocraws(Player player)
+        {
+            int type = Common.WikiData.WikiNames.FindNPCs("Barocraw").FirstOrDefault(t => t > 0, -1);
+            if (type <= 0)
+                return 0;
+            int free = 0;
+            for (int i = 0; i < Main.maxNPCs; i++)
+                if (!Main.npc[i].active)
+                    free++;
+            int count = 0;
+            for (int n = 0; n < free - FreeSlotsKept; n++)
+            {
+                Vector2 at = player.Center + Main.rand.NextVector2Circular(600f, 360f);
+                int id = NPC.NewNPC(new EntitySource_WorldEvent(), (int)at.X, (int)at.Y, type);
+                if (id >= Main.maxNPCs)
+                    break;
+                count++;
+                if (Main.netMode == NetmodeID.Server)
+                    NetMessage.SendData(MessageID.SyncNPC, number: id);
+            }
+            return count;
         }
 
         public override bool RightClick(int i, int j)
         {
             Player player = Main.LocalPlayer;
+            if (UsesVein(player))
+            {
+                player.ConsumeItem(ModContent.ItemType<CalamityMod.Items.Pets.BloodyVein>());
+                SoundEngine.PlaySound(SoundID.NPCDeath13, player.Center);
+                if (Main.netMode == NetmodeID.MultiplayerClient)
+                {
+                    ModPacket packet = Mod.GetPacket();
+                    packet.Write((byte)CalamityFandom.ExtraPacket.BarocrawSwarm);
+                    packet.Send();
+                }
+                else
+                    SpawnBarocraws(player);
+                return true;
+            }
             int eyeball = ModContent.ItemType<CalamityMod.Items.Pets.RottingEyeball>();
             if (!player.HasItem(eyeball) || NPC.AnyNPCs(ModContent.NPCType<Olistene>()))
                 return false;
