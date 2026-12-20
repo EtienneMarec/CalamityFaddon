@@ -192,9 +192,8 @@ namespace CalamityFandom.Content.Subworlds.Caelus
         /// <summary>
         /// Breath: above 7.5% altitude, Caelus drains it "as if you were in Water", despite Gills;
         /// in a closed, fully walled room it comes back. [choix] One bubble every 7 frames, plus the
-        /// bonuses from the table that the mod can read (Diving Helmet / Diving Gear / Jellyfish Diving Gear +10, Arctic and Abyssal
-        /// Diving Gear +20); at zero, -2 HP per loss like drowning. Room: same test as NPC housing (60 to 750
-        /// tiles), redone every 30 frames.
+        /// frames of the page's "Breath loss rate" table (<see cref="BreathBonus"/>); at zero, -2 HP per loss like drowning.
+        /// Room: same test as NPC housing (60 to 750 tiles), redone every 30 frames.
         /// </summary>
         private void Breath()
         {
@@ -217,7 +216,7 @@ namespace CalamityFandom.Content.Subworlds.Caelus
                 Player.breath = air;
                 return;
             }
-            int interval = 7 + (Player.arcticDivingGear ? 20 : Player.accDivingHelm ? 10 : 0);
+            int interval = 7 + BreathBonus(Player);
             if (++Player.breathCD >= interval)
             {
                 Player.breathCD = 0;
@@ -237,6 +236,45 @@ namespace CalamityFandom.Content.Subworlds.Caelus
                 }
             }
             Player.breath = air;
+        }
+
+        /// <summary>
+        /// Frames added between two breath losses in Caelus (page, "Breath loss rate"; second value in Death Mode). [choix] The
+        /// bonuses add up, except the diving gear (the best one counts: Abyssal Diving Suit 39, Arctic or Abyssal Diving Gear
+        /// 20, Diving Helmet / Diving Gear / Jellyfish Diving Gear 10) and the two scrolls (Alien Carbon Fiber Fabric 30,
+        /// otherwise any scroll with the Abzu effect 14) and the armor sets (only the best one: Auric Tesla sets the flags of
+        /// the sets it is made from). Reaver: any of its three set bonuses.
+        /// </summary>
+        public static int BreathBonus(Player player)
+        {
+            var cal = player.Calamity();
+            bool death = CalamityMod.World.CalamityWorld.death;
+            int bonus = cal.abyssalDivingSuit ? 39 : player.arcticDivingGear ? 20 : player.accDivingHelm ? 10 : 0;
+            // One armor set only: Auric Tesla also turns on the God Slayer, Silva, Bloodflare and Tarragon flags
+            if (cal.auricSet)
+                bonus += death ? 65 : 75;
+            else if (cal.godSlayer || cal.silvaSet)
+                bonus += death ? 40 : 55;
+            else if (cal.bloodflareSet)
+                bonus += death ? 37 : 50;
+            else if (cal.tarraSet)
+                bonus += death ? 30 : 40;
+            else if (cal.reaverDefense || cal.reaverSpeed || cal.reaverExplore)
+                bonus += death ? 20 : 25;
+            else if (cal.victideSet)
+                bonus += death ? 3 : 5;
+            if (cal.amidiasBlessing)
+                bonus += death ? 2 : 7;
+            if (cal.absorber)
+                bonus += 15;
+            if (cal.sponge)
+                bonus += 25;
+            var scrolls = player.GetModPlayer<Items.Scrolls.ScrollPlayer>();
+            if (scrolls.Active.Contains(ModContent.ItemType<Items.Scrolls.CarbonFiberFabric>()))
+                bonus += 30;
+            else if (scrolls.Has(Items.Scrolls.ScrollEffect.Abzu))
+                bonus += 14;
+            return bonus;
         }
 
         /// <summary>Fishing (Caelus page, "From Fishing"): [choix] one catch in three is an Enchanted Starfish, and

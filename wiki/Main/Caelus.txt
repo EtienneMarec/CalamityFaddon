@@ -505,7 +505,7 @@ The following items reduce how frequently Caelus takes breath away from the play
 *A full set of [[God Slayer armor]] or [[Silva armor]]: +55/{{death|40}}
 *[[The Sponge]]: +25
 *A full set of [[Auric Tesla armor]]: +75/{{death|65}}
-{{Todo|For now, only the diving gear accessories of this list change the rate (base: one bubble every 7 frames).}}
+Without any of these, one bubble is lost every 7 frames; each bonus adds that many frames. Only the best diving gear and the best armor set count, and the two scrolls do not add up (the Alien Carbon Fiber Fabric replaces Abzu).
 
 ===Housing===
 If the player is within a closed perimeter of solid [[Blocks]] that is completely filled with background [[Walls]], they will stop drowning and will begin to regain breath. The player can sleep and set their spawn in the subworld, in a valid house like in any world.

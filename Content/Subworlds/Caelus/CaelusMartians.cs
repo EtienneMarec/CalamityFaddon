@@ -1,4 +1,5 @@
 using System;
+using CalamityMod;
 using System.Collections.Generic;
 using CalamityFandom.Common.Events;
 using SubworldLibrary;
@@ -150,6 +151,14 @@ namespace CalamityFandom.Content.Subworlds.Caelus
                         "Caelus : ennemis de la Martian Madness à la place de la faune pendant l'événement");
                 }
                 t.Expect(!CaelusMartians.InCaelus, "Caelus : pas de Martian Madness de Caelus hors de Caelus");
+                // Breath loss rate table (CaelusRules.BreathBonus)
+                var dummy = new Player();
+                int none = CaelusPlayer.BreathBonus(dummy);
+                dummy.Calamity().auricSet = dummy.Calamity().tarraSet = dummy.Calamity().godSlayer = true;
+                dummy.arcticDivingGear = dummy.accDivingHelm = true;
+                int auric = CaelusPlayer.BreathBonus(dummy);
+                t.Expect(none == 0 && auric == (CalamityMod.World.CalamityWorld.death ? 85 : 95),
+                    $"Caelus : souffle, 0 sans équipement ({none}), Auric Tesla + Arctic Diving Gear = 75 + 20 ({auric})");
                 t.Expect(SubworldProgress.HasFlag("downedMartians") && SubworldProgress.HasFlag("mod." + typeof(NPCs.StarbornMoth.StarbornMothSystem).FullName),
                     "Dimensions : Martian Madness et Starborn Moth recopiés dans les dimensions");
                 // Waves saved with the world (going to a dimension reloads it)

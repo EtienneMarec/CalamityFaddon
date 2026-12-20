@@ -2846,6 +2846,13 @@ Créer un personnage avec ce nom
 - [ ] **Primordial Rainbow Slime** : tué avec l'Exoblade, il lâche 20 à 52 Primordial Ore (40 à 104 en Expert) en plus de
       son minerai ; tué avec une autre arme, pas de Primordial Ore.
 
+## 235. Nuit du 20/12 (3) : souffle de Caelus
+
+`/wikicaelus` · `/wikigive Victide` · `/wikigive Auric Tesla` · `/wikigive Abyssal Diving Suit`
+
+- [ ] Au-dessus de 7,5 % d'altitude, sans équipement : une bulle perdue toutes les ~7 images ; avec l'armure Auric Tesla
+      complète, nettement plus lentement (82 images) ; avec l'Abyssal Diving Suit en plus, encore plus (121 images).
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (21/12) **Martian Madness de Caelus** : un seul événement partagé entre le monde et Caelus (fini dans l'un, fini

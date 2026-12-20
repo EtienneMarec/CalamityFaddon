@@ -6781,8 +6781,11 @@ Page Caelus (addon « Deimos, the Starborn Princess »), entrée par le Q.C.S.T.
 - Vol illimité (ailes et bottes rechargées en permanence). Distorted, Effigy of Decay, Frozen Lungs, Gravity Normalizer
   ne s'appliquent plus (joueur et ennemis) ; l'effet des Gills est retiré.
 - Souffle : au-dessus de 7,5 % d'altitude on le perd comme sous l'eau, malgré les Gills. [choix] Une bulle toutes les
-  7 images + bonus du tableau que le mod lit (Diving Helmet, Diving Gear, Jellyfish Diving Gear +10 ; Arctic et Abyssal
-  Diving Gear +20) ; à zéro, -2 PV par perte (noyade). Les autres objets du tableau ne comptent pas encore. Dans une
+  7 images + les images du tableau « Breath loss rate » (tout le tableau depuis le 21/12, `CaelusPlayer.BreathBonus`,
+  seconde valeur en Death) ; à zéro, -2 PV par perte (noyade). [choix] Les bonus s'additionnent, sauf : tenue de plongée
+  (la meilleure : Abyssal Diving Suit 39, Arctic/Abyssal Diving Gear 20, les autres 10), armure (la meilleure seulement :
+  l'Auric Tesla allume aussi les drapeaux God Slayer, Silva, Bloodflare et Tarragon ; Reaver = l'un de ses trois bonus
+  d'ensemble) et parchemins (Alien Carbon Fiber Fabric 30, sinon tout parchemin à effet Abzu 14). Dans une
   pièce fermée et murée (test du logement des PNJ : 60 à 750 cases, refait toutes les 30 images), on le reprend.
 - [choix] Pêche : une prise sur trois est une Enchanted Starfish ; après le Moon Lord, une sur six un Side Gar.
 - [technique] Soleil propre à Caelus (image « Caelus Sun », `Assets/Caelus/CaelusSun.png`) : fait le 18/12 (plus haut).
