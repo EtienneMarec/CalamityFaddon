@@ -2870,6 +2870,14 @@ Créer un personnage avec ce nom
       vie baisse ; il disparaît en retirant l'accessoire.
 - [ ] Acidsighter : le Lens tombe parfois (25 %, dans le sac en Expert).
 
+## 238. Nuit du 20/12 (6) : masques et trophées provisoires
+
+`/wikigive Cumulomenace Mask` puis `/wikigive Sigmund Trophy` (19 objets : `docs/SPRITES.md`, section 1)
+
+- [ ] Masque porté : l'icône du boss sur la tête, au bon endroit en marchant, en sautant et en vol (pas décalée).
+- [ ] Trophée posé sur un mur (3 × 3) : plaque de bois avec l'icône du boss, pas coupée.
+- [ ] Un boss (ex. Cumulomenace) : le masque ou le trophée tombe parfois (Cumulomenace : masque 2 sur 7, trophée 1 sur 10).
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (21/12) **Objets de Calamity cités sans page** (liens rouges les plus fréquents du wiki en ligne, venus des

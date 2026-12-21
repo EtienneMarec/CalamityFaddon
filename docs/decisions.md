@@ -5928,6 +5928,14 @@ Pages Crabulon (Spawn, « In Delicious Meat Ending route », Notes, Quotes) et D
   (même vandalisme que le reste de leur butin) : John/Jane Wulfrum Mask (1 sur 7, butin normal et sac) et Trophy (1 sur 10,
   dernier inventeur tué), noms des pages Boss Masks et Trophies ; Starborn Moth Trophy 1 sur 10 ajouté à la main (butin
   du Moth fait à la main).
+- [choix 21/12] Masques et trophées cités par le butin d'un boss du mod mais sans sprite sur le wiki (« Objets
+  introuvables » de `reports/loot_applied.md`) : 7 masques (Cumulomenace, Dihydrogen Monoxide, Garon, Grand Thunder
+  Cnidrion, Pandora, Profusion, Sigmund) et 12 trophées (Carcinogen, Cumulomenace, Dihydrogen, Empyreon, Grand Thunder
+  Cnidrion, Hydrogen, Ionogen, Olistene, Oxygen, Pathogen, Phytogen, Sigmund), avec un sprite provisoire tiré de
+  l'icône de carte du boss (`<Boss>_Head_Boss.png`) : masque = l'icône (32 px au plus), trophée = l'icône sur une plaque
+  de bois dessinée par `gen_trophies.py` (`PLACEHOLDERS`). Noms, chances et sacs : ceux des infobox (« Dihydrogen
+  Trophy » à côté de « Dihydrogen Monoxide Mask », comme sur la page). Pas faite : la relique d'Exodygen
+  (« ExodygenRelic », nom écrit sans espace sur la page ; une relique demande un socle animé).
 - Pas faits : masques et trophées sans sprite (Cumulomenace, Dihydrogen, Empyreon, Grand Thunder Cnidrion, Magnificent
   Lightning Avian, Sigmund...), Goozma Mask (le wiki n'en parle pas).
 
@@ -6533,6 +6541,10 @@ infobox ; rareté « C4 » (`RarityC4`) ; prix `{{value|0|0|0|0|5}}` : 5e pièce
     retiré de Creation Bar et Flah Bricks (contrôle du modèle Recipes qui les classait en erreur), `<source>` →
     `<syntaxhighlight>` dans Module:Arguments/doc. Laissés tels quels : les noms de blague des infobox (« Supa Evil
     Creepie Crawlie Guy (TM) » de The Slime God, `ai = idk`...), qui donnent des catégories sans page.
+  - **[choix 21/12]** Illumifern, Welkinbell et leurs graines (plantes de *Shadows of Abaddon*, données par le Stuffed
+    Fish de Calamity quand ce mod est chargé) : sur le Fandom, des redirections vers `soa:`, préfixe interwiki absent de
+    notre wiki (Special:BrokenRedirects). Remplacées par une page de deux phrases (plante d'un autre mod, absente de
+    Calamity Faddon). Ajouter le préfixe `soa` serait une modification de Special:Interwiki : à l'utilisateur.
 - **[validé 08/12] Retour de tests du 08/12** (wiki) :
   - Interwikis tgc, thm, soa marqués « Forward » (`iw_local`, Special:Interwiki) : MediaWiki ne suit une redirection
     vers un autre wiki que pour un préfixe local ; avant, Traveling Merchant affichait une page « Redirect page ».

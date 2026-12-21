@@ -114,6 +114,16 @@
 |}
 {{item/options|reset}}{{flexend}}
 
+=== Other bosses ===
+These items have no sprite on the wiki yet: in game they use a temporary sprite made from the boss's map icon.
+*[[Cumulomenace|Cumulomenace Mask]]
+*[[Dihydrogen Monoxide|Dihydrogen Monoxide Mask]]
+*[[Garon|Garon Mask]]
+*[[Grand Thunder Cnidrion|Grand Thunder Cnidrion Mask]]
+*[[Pandora, the Hypnotized Witch|Pandora Mask]]
+*[[Profusion, the Viral God|Profusion Mask]]
+*[[Sigmund|Sigmund Mask]]
+
 == Trivia == 
 *The only boss currently without a mask is [[Supreme Calamitas]]. Instead, she drops a full vanity set in the form of the [[Calamitous set]] and [[Ashen Horns]].
 

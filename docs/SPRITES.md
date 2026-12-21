@@ -46,6 +46,11 @@ Mise à jour : 31/10.
 
 ### En jeu avec un provisoire (priorité)
 
+- [ ] **Masques et trophées de boss** (21/12, `tools/gen_trophies.py`, `PLACEHOLDERS`) — provisoire : icône de carte du
+      boss, posée sur une plaque de bois pour les trophées. Masques : Cumulomenace, Dihydrogen Monoxide, Garon, Grand
+      Thunder Cnidrion, Pandora, Profusion, Sigmund ; trophées : Carcinogen, Cumulomenace, Dihydrogen, Empyreon, Grand
+      Thunder Cnidrion, Hydrogen, Ionogen, Olistene, Oxygen, Pathogen, Phytogen, Sigmund. Taille : icône 32 × 32 (masque
+      porté : planche de tête de 40 × 56 × 20 cases, générée).
 - [ ] **Deteriorating Lens** (accessoire de l'Acidsighter, 21/12) — provisoire : la Lens de Terraria
       (`Content/Items/Accessories/DeterioratingLens.cs`, propriété `Texture`). Le Fandom n'a pas d'image.
 - [ ] **Olistene : projectiles et sbires** (14/12) — provisoires de Claude (`Content/NPCs/Olistene/`, `tools/gen_olistene_assets.py`) :

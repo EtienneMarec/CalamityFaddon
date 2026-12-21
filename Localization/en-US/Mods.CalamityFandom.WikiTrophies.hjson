@@ -4,6 +4,11 @@
 		DisplayName: Carcinogen Mask
 		Tooltip: ""
 	}
+	CarcinogenTrophy:
+	{
+		DisplayName: Carcinogen Trophy
+		Tooltip: ""
+	}
 	CeasingVoidMask:
 	{
 		DisplayName: Ceasing Void Mask
@@ -12,6 +17,16 @@
 	CeasingVoidTrophy:
 	{
 		DisplayName: Ceasing Void Trophy
+		Tooltip: ""
+	}
+	CumulomenaceMask:
+	{
+		DisplayName: Cumulomenace Mask
+		Tooltip: ""
+	}
+	CumulomenaceTrophy:
+	{
+		DisplayName: Cumulomenace Trophy
 		Tooltip: ""
 	}
 	DerellectMask:
@@ -24,6 +39,26 @@
 		DisplayName: Derellect Trophy
 		Tooltip: ""
 	}
+	DihydrogenMonoxideMask:
+	{
+		DisplayName: Dihydrogen Monoxide Mask
+		Tooltip: ""
+	}
+	DihydrogenTrophy:
+	{
+		DisplayName: Dihydrogen Trophy
+		Tooltip: ""
+	}
+	EmpyreonTrophy:
+	{
+		DisplayName: Empyreon Trophy
+		Tooltip: ""
+	}
+	GaronMask:
+	{
+		DisplayName: Garon Mask
+		Tooltip: ""
+	}
 	GaronTrophy:
 	{
 		DisplayName: Garon Trophy
@@ -34,9 +69,24 @@
 		DisplayName: Goozma Trophy
 		Tooltip: ""
 	}
+	GrandThunderCnidrionMask:
+	{
+		DisplayName: Grand Thunder Cnidrion Mask
+		Tooltip: ""
+	}
+	GrandThunderCnidrionTrophy:
+	{
+		DisplayName: Grand Thunder Cnidrion Trophy
+		Tooltip: ""
+	}
 	HydrogenMask:
 	{
 		DisplayName: Hydrogen Mask
+		Tooltip: ""
+	}
+	HydrogenTrophy:
+	{
+		DisplayName: Hydrogen Trophy
 		Tooltip: ""
 	}
 	HypnosMask:
@@ -52,6 +102,11 @@
 	IonogenMask:
 	{
 		DisplayName: Ionogen Mask
+		Tooltip: ""
+	}
+	IonogenTrophy:
+	{
+		DisplayName: Ionogen Trophy
 		Tooltip: ""
 	}
 	JaneWulfrumMask:
@@ -74,9 +129,24 @@
 		DisplayName: John Wulfrum Trophy
 		Tooltip: ""
 	}
+	OlisteneTrophy:
+	{
+		DisplayName: Olistene Trophy
+		Tooltip: ""
+	}
 	OxygenMask:
 	{
 		DisplayName: Oxygen Mask
+		Tooltip: ""
+	}
+	OxygenTrophy:
+	{
+		DisplayName: Oxygen Trophy
+		Tooltip: ""
+	}
+	PandoraMask:
+	{
+		DisplayName: Pandora Mask
 		Tooltip: ""
 	}
 	PandoraTrophy:
@@ -89,9 +159,24 @@
 		DisplayName: Pathogen Mask
 		Tooltip: ""
 	}
+	PathogenTrophy:
+	{
+		DisplayName: Pathogen Trophy
+		Tooltip: ""
+	}
 	PhytogenMask:
 	{
 		DisplayName: Phytogen Mask
+		Tooltip: ""
+	}
+	PhytogenTrophy:
+	{
+		DisplayName: Phytogen Trophy
+		Tooltip: ""
+	}
+	ProfusionMask:
+	{
+		DisplayName: Profusion Mask
 		Tooltip: ""
 	}
 	ProfusionTrophy:
@@ -107,6 +192,16 @@
 	PyrogenTrophy:
 	{
 		DisplayName: Pyrogen Trophy
+		Tooltip: ""
+	}
+	SigmundMask:
+	{
+		DisplayName: Sigmund Mask
+		Tooltip: ""
+	}
+	SigmundTrophy:
+	{
+		DisplayName: Sigmund Trophy
 		Tooltip: ""
 	}
 	StarbornMothTrophy:

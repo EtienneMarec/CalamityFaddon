@@ -6,6 +6,10 @@ Pour chaque nom de MASKS / TROPHIES (doit correspondre à Content/Items/WikiTrop
                    (centré en x = 20, bas en y = 32 ; cases 7-9 et 14-16 remontées de 2 px, pas de course) ;
   <Nom>_Tile.png   trophées : l'icône 32 x 32 centrée dans 3 x 3 cases de 16 px, découpée avec 2 px d'écart (54 x 54).
 
+Sans sprite sur le wiki (PLACEHOLDERS) : sprite provisoire tiré de l'icône de carte du boss dans le mod
+(`Content/NPCs/.../<Boss>_Head_Boss.png`) : masque = l'icône ramenée à 32 px au plus ; trophée = l'icône sur une plaque
+de bois dessinée ici. Listés dans docs/SPRITES.md (à remplacer par de vrais sprites).
+
 Textes : Localization/en-US/Mods.CalamityFandom.WikiTrophies.hjson (nom affiché = nom du wiki, sans infobulle).
 
 Usage : python tools/gen_trophies.py
@@ -19,17 +23,56 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SPRITES = os.path.join(ROOT, "fandom_sprites")
 OUT = os.path.join(ROOT, "Assets", "WikiTrophies")
 
-MASKS = ["Carcinogen", "Ceasing Void", "Derellect", "Hydrogen", "Hypnos", "Ionogen", "Jane Wulfrum",
-         "John Wulfrum", "Oxygen", "Pathogen", "Phytogen", "Pyrogen", "Wall of Bronze"]
-TROPHIES = ["Ceasing Void", "Derellect", "Garon", "Goozma", "Hypnos", "Jane Wulfrum", "John Wulfrum", "Pandora",
-            "Profusion", "Pyrogen", "Starborn Moth", "The Forbidden Lantern", "Wall of Bronze", "Wulfrum Excavator"]
+MASKS = ["Carcinogen", "Ceasing Void", "Cumulomenace", "Derellect", "Dihydrogen Monoxide", "Garon",
+         "Grand Thunder Cnidrion", "Hydrogen", "Hypnos", "Ionogen", "Jane Wulfrum", "John Wulfrum", "Oxygen", "Pandora",
+         "Pathogen", "Phytogen", "Profusion", "Pyrogen", "Sigmund", "Wall of Bronze"]
+TROPHIES = ["Carcinogen", "Ceasing Void", "Cumulomenace", "Derellect", "Dihydrogen", "Empyreon", "Garon", "Goozma",
+            "Grand Thunder Cnidrion", "Hydrogen", "Hypnos", "Ionogen", "Jane Wulfrum", "John Wulfrum", "Olistene",
+            "Oxygen", "Pandora", "Pathogen", "Phytogen", "Profusion", "Pyrogen", "Sigmund", "Starborn Moth",
+            "The Forbidden Lantern", "Wall of Bronze", "Wulfrum Excavator"]
+# objet -> icône de carte du boss dans le mod (objets sans sprite sur le wiki)
+NPCS = os.path.join(ROOT, "Content", "NPCs")
+PLACEHOLDERS = {
+    "Carcinogen Trophy": "Carcinogen/Carcinogen", "Cumulomenace Mask": "Cumulomenace/Cumulomenace",
+    "Cumulomenace Trophy": "Cumulomenace/Cumulomenace", "Dihydrogen Monoxide Mask": "Hydrogen/DihydrogenMonoxide",
+    "Dihydrogen Trophy": "Hydrogen/DihydrogenMonoxide", "Empyreon Trophy": "Empyreon/Empyreon",
+    "Garon Mask": "Garon/Garon", "Grand Thunder Cnidrion Mask": "GrandThunderCnidrion/GrandThunderCnidrion",
+    "Grand Thunder Cnidrion Trophy": "GrandThunderCnidrion/GrandThunderCnidrion", "Hydrogen Trophy": "Hydrogen/Hydrogen",
+    "Ionogen Trophy": "Ionogen/Ionogen", "Olistene Trophy": "Olistene/Olistene", "Oxygen Trophy": "Oxygen/Oxygen",
+    "Pandora Mask": "Pandora/Pandora", "Pathogen Trophy": "Pathogen/Pathogen", "Phytogen Trophy": "Phytogen/Phytogen",
+    "Profusion Mask": "Profusion/Profusion", "Sigmund Mask": "Sigmund/Sigmund", "Sigmund Trophy": "Sigmund/Sigmund",
+}
 
 
 def ident(name):
     return re.sub(r"[^A-Za-z0-9]", "", name)
 
 
+def fit(im, size):
+    """Réduit l'image (pixels nets) pour qu'elle tienne dans size x size ; jamais agrandie."""
+    w, h = im.size
+    k = min(1.0, size / w, size / h)
+    return im if k == 1.0 else im.resize((max(1, round(w * k)), max(1, round(h * k))), Image.NEAREST)
+
+
+def plaque(icon):
+    """Trophée provisoire : plaque de bois 32 x 32 (bord sombre, biseau clair) et l'icône du boss par-dessus."""
+    im = Image.new("RGBA", (32, 32))
+    dark, mid, light = (74, 45, 25, 255), (128, 82, 46, 255), (166, 112, 66, 255)
+    for x in range(2, 30):
+        for y in range(2, 30):
+            edge = x in (2, 29) or y in (2, 29)
+            im.putpixel((x, y), dark if edge else (light if x == 3 or y == 3 else mid))
+    icon = fit(icon, 24)
+    w, h = icon.size
+    im.alpha_composite(icon, ((32 - w) // 2, (32 - h) // 2))
+    return im
+
+
 def load(name):
+    if name in PLACEHOLDERS:
+        head = Image.open(os.path.join(NPCS, PLACEHOLDERS[name] + "_Head_Boss.png")).convert("RGBA")
+        return fit(head, 32) if name.endswith("Mask") else plaque(head)
     path = os.path.join(SPRITES, name.replace(" ", "_") + ".png")
     im = Image.open(path)
     im.seek(0)

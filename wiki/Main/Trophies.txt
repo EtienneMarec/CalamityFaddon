@@ -106,6 +106,21 @@
 ||[[File:Yharim Trophy.png|32x32px]] [[Godseeker, Yharim|Yharim Trophy]]
 |}
 
+===Other bosses===
+These items have no sprite on the wiki yet: in game they use a temporary sprite made from the boss's map icon, on a wooden plaque.
+*[[Carcinogen|Carcinogen Trophy]]
+*[[Cumulomenace|Cumulomenace Trophy]]
+*[[Dihydrogen Monoxide|Dihydrogen Trophy]]
+*[[Empyreon|Empyreon Trophy]]
+*[[Grand Thunder Cnidrion|Grand Thunder Cnidrion Trophy]]
+*[[Hydrogen|Hydrogen Trophy]]
+*[[Ionogen|Ionogen Trophy]]
+*[[Aetherial Guardian, Olistene|Olistene Trophy]]
+*[[Oxygen|Oxygen Trophy]]
+*[[Pathogen|Pathogen Trophy]]
+*[[Phytogen|Phytogen Trophy]]
+*[[Sigmund|Sigmund Trophy]]
+
 ==Crafting==
 ===Used in===
 {{recipes|ingredient=LIKE %Trophy}}

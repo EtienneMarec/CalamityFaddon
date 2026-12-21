@@ -22,14 +22,17 @@ namespace CalamityFandom.Content.Items
     {
         public static readonly string[] Masks =
         {
-            "Carcinogen", "Ceasing Void", "Derellect", "Hydrogen", "Hypnos", "Ionogen", "Jane Wulfrum",
-            "John Wulfrum", "Oxygen", "Pathogen", "Phytogen", "Pyrogen", "Wall of Bronze",
+            "Carcinogen", "Ceasing Void", "Cumulomenace", "Derellect", "Dihydrogen Monoxide", "Garon",
+            "Grand Thunder Cnidrion", "Hydrogen", "Hypnos", "Ionogen", "Jane Wulfrum", "John Wulfrum", "Oxygen", "Pandora",
+            "Pathogen", "Phytogen", "Profusion", "Pyrogen", "Sigmund", "Wall of Bronze",
         };
 
         public static readonly string[] Trophies =
         {
-            "Ceasing Void", "Derellect", "Garon", "Goozma", "Hypnos", "Jane Wulfrum", "John Wulfrum", "Pandora",
-            "Profusion", "Pyrogen", "Starborn Moth", "The Forbidden Lantern", "Wall of Bronze", "Wulfrum Excavator",
+            "Carcinogen", "Ceasing Void", "Cumulomenace", "Derellect", "Dihydrogen", "Empyreon", "Garon", "Goozma",
+            "Grand Thunder Cnidrion", "Hydrogen", "Hypnos", "Ionogen", "Jane Wulfrum", "John Wulfrum", "Olistene",
+            "Oxygen", "Pandora", "Pathogen", "Phytogen", "Profusion", "Pyrogen", "Sigmund", "Starborn Moth",
+            "The Forbidden Lantern", "Wall of Bronze", "Wulfrum Excavator",
         };
 
         private readonly string name;
@@ -58,6 +61,14 @@ namespace CalamityFandom.Content.Items
                 mod.AddContent(new WikiTrophyItem(id, false));
                 mod.AddContent(new Tiles.WikiTrophyTile(id));
             }
+            // the boss loot (WikiData/loot.json) finds them by their wiki name
+            Common.Debug.SelfTest.ExtraChecks.Add(t =>
+            {
+                foreach (string boss in Masks)
+                    t.Expect(Common.WikiData.WikiRecipes.ResolveItem(boss + " Mask") > 0, $"{boss} Mask resolves by name");
+                foreach (string boss in Trophies)
+                    t.Expect(Common.WikiData.WikiRecipes.ResolveItem(boss + " Trophy") > 0, $"{boss} Trophy resolves by name");
+            });
         }
 
         public override void Load()
