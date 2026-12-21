@@ -1,0 +1,28 @@
+'''[[Grand Thunder Cnidrion]]''' is a pre-[[Hardmode]] [[boss]] of the [[Desert]], an alternative to the [[Desert Scourge]]. It is summoned by using a [[Desert Medallion]] during the day (at night, the medallion summons the Desert Scourge as usual).
+
+This guide describes the fight as it plays in the Calamity Faddon mod, in both [[Fandom Accuracy|modes]].
+
+== Terrain Preparation ==
+The Grand Thunder Cnidrion hovers a few blocks above the player, going left and right, and calls lightning from the sky.
+* A long, flat surface arena in the desert, with a row of [[platform]]s above the ground.
+* Stay in the open: when it cannot see the player, it sends electric streaks that go through blocks.
+
+== Gearing Up ==
+* Early pre-Hardmode gear, the same as for the Desert Scourge or the [[Eye of Cthulhu]].
+* [[Hermes Boots]] or any speed accessory, and a jump accessory.
+
+== The Fight ==
+It has {{dv|1,750|2,300|2,800}} health.
+* '''Lightning''': bolts fall from the sky toward the player. In [[Expert Mode]], they create tornadoes on the ground.
+* '''Charge''': it shakes, then charges horizontally. Jump over it or move out of its row.
+* '''Storm Cnidrilings''': it calls three small Cnidrions that fly toward the player and shoot water bolts. Kill them quickly.
+* Below 45% health, it moves faster and fires volleys of three shots.
+
+== General Tips ==
+* Watch for the shake before the charge: it is the only warning.
+* It can be [[Taming|tamed]] instead of killed: keep it in the [[Ocean]] for 15 seconds in total.
+
+{{Guides
+| show-main = yes
+| show-boss = yes
+}}

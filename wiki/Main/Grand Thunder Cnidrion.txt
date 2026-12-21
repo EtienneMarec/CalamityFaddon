@@ -58,6 +58,7 @@ The Grand Thunder Cnidrion hovers a few blocks above the player, flying from lef
 * If the targeted player is not within direct line of sight of the Grand Thunder Cnidrion, it will begin shooting streaks of electricity at the hiding player. These streaks pass through tiles and deal a large amount of damage.
 
 == Tips ==
+{{dablink|For more elaborate strategies on defeating the Grand Thunder Cnidrion, see [[Guide:Grand Thunder Cnidrion strategies]].}}
 * The Grand Thunder Cnidrion will always start the battle by bringing down bolts of energy raining from the sky, so it is advised that players disperse the area as soon as they use the Desert Medallion.
 * Players should make use of platforms or vertical outcrops in order to avoid the Grand Thunder Cnidrion's charge attacks. Though risky, players can interrupt and cancel the charge with a well-aimed melee strike.
 * Though Storm Cnidrilings can be a nuisance in large numbers, keeping a number alive for possible Heart drops upon death can provide players with a source of healing in an emergency.

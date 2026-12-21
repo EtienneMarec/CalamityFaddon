@@ -1,0 +1,31 @@
+'''[[Supreme Cryogen]]''' is the optional final boss of the [[Elemental route]], fought after the [[Moon Lord]] and before [[Providence, the Profaned Goddess]]. It is summoned with a [[Cryo Key]] in the [[Snow biome]] at night, once the Genesis event is over.
+
+This guide describes the fight as it plays in the Calamity Faddon mod, in both [[Fandom Accuracy|modes]].
+
+== Terrain Preparation ==
+The fight has three stages and lasts long; the last one is very fast.
+* Build a wide platform arena in the snow, with several rows.
+* [[Campfire]]s, [[Heart Lantern]]s and a [[Honey]] pool help, as in any long fight.
+
+== Gearing Up ==
+* Post-Moon Lord gear: [[Auric Tesla armor]] is not needed, but strong Lunar or [[Elemental route|elemental]] weapons are.
+* Weapons that hit several targets for the shard stage.
+* Something against [[Frostburn]], which its ice shards inflict.
+
+== The Fight ==
+Supreme Cryogen has {{dv|110,000|130,000|140,880}} health and 50 defense. It cannot be damaged while a clone or a shard is alive.
+# '''Clones''': it brings two clones at once, [[Pathogen]] and [[Scramodogen]], which keep their own attacks. Kill both.
+# '''Shards''': four shards circle it, each with 25,000 health, while it fires ice shards that inflict Frostburn. Destroy every shard.
+# '''No shards''': it flies around really fast, in series of five dashes that scatter shards across the arena, then pauses for a moment. Hit it during the pauses.
+
+Killing it gives the "Its Freezing" message, a [[Soul of Cryogen]] and a [[Cryogenic Staff]].
+
+== General Tips ==
+* Fight each clone as you would fight that boss alone: their guides apply.
+* In the last stage, dodge across its path rather than away from it.
+* Supreme Cryogen can be [[Taming|tamed]] instead of killed: lead it into [[The Underworld]], where it melts (3 seconds in total).
+
+{{Guides
+| show-main = yes
+| show-boss = yes
+}}
