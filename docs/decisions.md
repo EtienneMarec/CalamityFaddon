@@ -329,6 +329,8 @@ l'effet, vulnérable = 200 %). Tout le reste est un choix, réglable dans `Commo
   point (1 % de la jauge) donne +0,5 % de dégâts Spy, +0,67 % par point jauge pleine, et -4 d'aggro par point (Calamity
   en retire déjà 3). Remplace le bonus de Calamity 2.2.2 (fonction de la vitesse de l'arme). Calamity++ garde le système
   actuel, mieux équilibré. Les frappes furtives, la vitesse de remplissage et l'Elephant Killer ne changent pas.
+  Page Spy (21/12) : paragraphe après les valeurs de la section Stealth, qui dit qu'elles sont celles de Full Fandom et
+  résume le calcul de Calamity pour Calamity++ (temps d'utilisation de l'arme, temps de remplissage, -3 d'aggro par point).
 - **Metabolic Converter** (objet inventé, sac de The Inventors d'après la page Treasure Bag ; la page de l'objet
   écrit `[[Crabulon|The Inventors]]`) : ajouté aussi au sac de Crabulon dans notre page Treasure Bag tant que The Inventors
   (boss inventé, phase 4) n'existe pas, sinon Rage et Adrenaline seraient inaccessibles en Full Fandom. Objet

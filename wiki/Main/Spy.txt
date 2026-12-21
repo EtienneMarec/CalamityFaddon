@@ -32,6 +32,8 @@ The following stats are what are granted when at maximum Stealth, listing the lo
 *+13.33% Spy damage / +100% Spy damage / +133.33% Spy damage
 *-80 aggro / -600 aggro / -800 aggro
 
+These values are those of the Full Fandom [[Fandom Accuracy|mode]] of Calamity Faddon. In Calamity++, Stealth gives the bonuses of the Calamity mod: the damage bonus grows with the use time of the held weapon and with the time the meter takes to fill (slow, heavy weapons and slow stealth generation give the largest bonus), and each point of Stealth lowers aggro by 3.
+
 ====Stealth Strike====
 [[File:Stormfront Razor (demo).gif|frame|Example of normal strikes versus a stealth strike on [[Stormfront Razor]].]]
 A stealth strike occurs when a Spy weapon is used while the player has full Spy stealth. Upon executing a stealth strike, the player's stealth will be consumed. Wearing the [[Ruin Medallion]], [[Dark God's Sheath]], or [[Eclipse Mirror]] will cause stealth strikes to only require the player's stealth to be at least halfway full to perform, and to only consume half of the player's maximum stealth when performed. Stealth strikes have a 1 second cooldown.
