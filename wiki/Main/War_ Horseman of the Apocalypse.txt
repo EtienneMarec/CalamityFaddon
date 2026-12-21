@@ -9,8 +9,6 @@
 | rare = 15
 | hardmode = yes
 | postml = yes
-| debuff = {{mode||War Cleave}}
-| duration = {{mode||5 seconds}}
 | tooltip = {{mode|Has no known effect|Stabs inflict War Cleave<br/>Killing an enemy calls down three blades of War on nearby foes}}
 | sell = {{value|0|48}}
 }}
