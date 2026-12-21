@@ -626,20 +626,30 @@ def dedupe_case(out):
                 removed[x] = keep
     for x in removed:
         del out[x]
+    # liens rouges qui ne diffèrent d'un titre existant que par la casse (« Silva Armor » dans les changelogs, page
+    # « Silva armor ») : réécrits vers ce titre comme les titres retirés, mais absents de case_removed.json (rien en ligne)
+    lower = {t.lower(): t for t in out}
+    relinked = dict(removed)
+    for text in list(out.values()):
+        for m in CASE_LINK.finditer(text):
+            target = norm(m.group(2))
+            if ":" not in target and target not in out and target.lower() in lower:
+                relinked[target] = lower[target.lower()]
+    print(f"  liens rouges à la casse près réécrits : {len(relinked) - len(removed)}")
 
     def relink(m):
         target = norm(m.group(2))
-        if target not in removed:
+        if target not in relinked:
             return m.group(0)
         label = m.group(5) or ("" if REDIRECT.match(m.string) else "|" + m.group(2).strip())
-        return "[[" + removed[target] + (m.group(4) or "") + label + "]]"
+        return "[[" + relinked[target] + (m.group(4) or "") + label + "]]"
 
     for title, text in out.items():
         out[title] = CASE_LINK.sub(relink, text)
     # modèles qui calculent leur lien ({{item}}, {{trl}}, recettes : {{tr|X|link=y}}) : le titre retiré renvoie au gardé
     en = "-->{{{1}}}<!-- en, no need to translate"
-    if removed and en in out.get("Template:Tr", ""):
-        table = "|".join(f"{x}={k}" for x, k in sorted(removed.items()) if "=" not in x + k)
+    if relinked and en in out.get("Template:Tr", ""):
+        table = "|".join(f"{x}={k}" for x, k in sorted(relinked.items()) if "=" not in x + k)
         out["Template:Tr"] = out["Template:Tr"].replace(
             en, "-->{{#if:{{{link|}}}|{{#switch:{{{1}}}|" + table + "|#default={{{1}}}}}|{{{1}}}}}<!-- en, no need to translate"
             + " (link : titres retirés à la casse près, tools/miraheze_export.py)")

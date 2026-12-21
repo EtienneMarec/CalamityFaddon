@@ -501,7 +501,7 @@ The following items reduce how frequently Caelus takes breath away from the play
 *[[Abyssal Diving Suit]]: +39
 *A full set of [[Tarragon armor]]: +40/{{death|30}}
 *A full set of [[Bloodflare armor]]: +50/{{death|37}}
-*[[Alien Carbon Fiber Fabric]]: +30
+*[[Carbon Fiber Fabric|Alien Carbon Fiber Fabric]]: +30
 *A full set of [[God Slayer armor]] or [[Silva armor]]: +55/{{death|40}}
 *[[The Sponge]]: +25
 *A full set of [[Auric Tesla armor]]: +75/{{death|65}}

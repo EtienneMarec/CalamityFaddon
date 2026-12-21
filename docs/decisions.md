@@ -6491,6 +6491,10 @@ infobox ; rareté « C4 » (`RarityC4`) ; prix `{{value|0|0|0|0|5}}` : 5e pièce
     Dans `wiki/` : les 56 `[[spell tome]]` (classe d'armes) visent `[[Spell tomes|...]]` et les 3 « Spell Tome » des
     pages de versions (objet de Terraria) `tgc:Spell Tome`, « Spell Tome » restant l'objet de Terraria ; le lien « Music
     Boxes on the vanilla wiki » de Music Boxes vise `tgc:`.
+  - **[technique 21/12]** Même réécriture pour les liens rouges `[[...]]` qui ne diffèrent d'un titre existant que par
+    la casse (« Silva Armor », « Statigel Armor », « Hydrothermic Armor » des changelogs → « ... armor ») : 8 liens. Ils
+    ne vont pas dans `case_removed.json` (rien à supprimer en ligne). Lien rouge « Augur of the Elements » de Template:Master
+    Template Weapons → « Augar of the Elements » (orthographe de notre page).
 - **[validé 08/12] Retour de tests du 08/12** (wiki) :
   - Interwikis tgc, thm, soa marqués « Forward » (`iw_local`, Special:Interwiki) : MediaWiki ne suit une redirection
     vers un autre wiki que pour un préfixe local ; avant, Traveling Merchant affichait une page « Redirect page ».

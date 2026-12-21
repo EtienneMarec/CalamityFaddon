@@ -2862,6 +2862,12 @@ Créer un personnage avec ce nom
 
 ## Décisions en attente (pas des tests)
 
+- [ ] (21/12) **Objets de Calamity cités sans page** (liens rouges les plus fréquents du wiki en ligne, venus des
+      navbox et des changelogs) : Grand Guardian (37 liens), Earth (30), Planetary Annihilation (20), Lunar Kunai (14),
+      Majestic Guard (13), Celestial Claymore (12), puis des reliques, trophées et meubles Sacrilegious. Ils existent en
+      jeu (cités, donc pas masqués). Proposition : leur écrire une page tirée du jeu, comme pour les objets du mod, avec
+      la mention « absent de l'ancien Fandom » et `{{mode}}` là où Full Fandom diffère (recette désactivée). Ou les
+      laisser en lien rouge ?
 - [ ] (21/12) **Martian Madness de Caelus** : un seul événement partagé entre le monde et Caelus (fini dans l'un, fini
       dans l'autre), dans les deux modes. D'accord, ou deux événements séparés ?
 - [ ] (18/12) **Pitchblende** : sans page sur le Fandom (citée par six pages), donc Calamity++ seulement ; en Full
