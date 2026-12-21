@@ -1003,6 +1003,17 @@ l'effet, vulnérable = 200 %). Tout le reste est un choix, réglable dans `Commo
   à risque au-delà de 8 lignes. Les debuffs et PNJ de Calamity ne comptent pas : on veut leur version actuelle (même
   debuff partout dans le jeu, un PNJ cité n'est qu'une condition). Les portages déjà validés en jeu sont retirés de la
   liste à la main.
+- **[choix 21/12]** Revue à la main des 41 portages « à risque » (diff de chaque classe de Calamity entre 2.0.1.005 et
+  2.2.2) : verdict par classe dans `REVIEWED` de `legacy_risks.py`, qui range les portages entièrement revus dans une
+  section « Revus ». La plupart des écarts étaient de l'API, de la mise en forme, ou des debuffs déjà remis par
+  `LegacyHitDebuff`. Trois debuffs de la page que Calamity 2.2.2 n'inflige plus ont été remis : l'aura de la frappe
+  furtive de la Shock Grenade (Electrified 3 s au lieu de 1 s), les âmes de la Soul Edge (Crush Depth 3 / 2 / 1 s pour la
+  grande, la moyenne et la petite). Gardés tels quels, la page n'en disant rien : l'explosion des âmes de la Soul Edge à
+  leur mort et leur guidage (refaites pour le Void Edge), Holy Flames 3 s des tirs de la tourelle de l'Energy Staff,
+  Hellfire au lieu de On Fire! sur les éclats furtifs des Latcher Mines, le tir de la Magna Striker (le même que l'Opal
+  Striker de 2.2.2). Restent à voir en jeu : le sbire de la Seabound Staff (Brittle Star de 2.2.2 : orbite puis charges,
+  se brise après 3 coups ; la page : suit le joueur et attaque par petites charges) et l'alignement des cinq lances portées
+  avec le nouveau dessin de `BaseSpearProjectile` (TESTS.md, section 239).
 
 ### Zweihandromeda (`Content/Items/Weapons/Melee/`)
 - **[validé 21/10]** « Back and forth pattern » : un coup vers le bas, le même vers le haut, en alternance.

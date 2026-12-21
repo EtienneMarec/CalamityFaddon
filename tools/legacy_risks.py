@@ -25,6 +25,42 @@ THRESHOLD = 8  # lignes significatives changées au-delà desquelles un portage 
 # Seuls les projectiles comptent (et les classes de base) : les debuffs et les PNJ de Calamity sont voulus dans leur
 # version actuelle (même debuff partout dans le jeu ; un PNJ cité n'est qu'une condition), les poussières sont visuelles.
 CONTENT_KINDS = {"ModProjectile"}
+# Classes relues à la main (diff 2.0.1.005 -> 2.2.2) : classe -> (verdict, sans risque). Sans risque : le portage
+# sort de « À risque » pour « Revus » ; sinon le verdict s'affiche à côté de la raison. Revue du 21/12.
+REVIEWED = {
+    "AMRShot": ("Marked 5 s au lieu de 10 : SkullmasherMark remet les 10 s de la page", True),
+    "AstralStar": ("plus d'Astral Infection : remise par LegacyHitDebuff", True),
+    "AstralStarMagic": ("collision avec les blocs après 30 ticks, mêmes effets", True),
+    "BarrelShrapnel": ("Hellfire au lieu de On Fire! (page muette sur les éclats)", True),
+    "BaseShortswordProjectile": ("mise en forme seulement", True),
+    "BaseSpearProjectile": ("dessin recentré et itemAnimation synchronisé par ai[1] : alignement des vieux sprites "
+                            "à vérifier en jeu", False),
+    "BaseSwordHoldoutProjectile": ("classe de base 2.2.2 choisie exprès (Galileo Gladius)", True),
+    "Blood": ("API du vol de vie", True),
+    "Brimlash2": ("mêmes effets, API", True),
+    "BrimlashProj": ("mêmes effets, délai de touche 15", True),
+    "BrittleStarMinion": ("sbire refait (orbite autour du joueur puis charges, se « brise » après 3 coups)", False),
+    "ChargedBlast": ("plus rapide, durée réduite ; le guidage ne vaut que pour d'autres armes (ai[2])", True),
+    "DeathhailBeam": ("LegacyDeathhailBeam remet On Fire! et Frostburn", True),
+    "DuststormCloud": ("nuage de 128 px qui dure 3 s (la page : disparaît peu après)", True),
+    "FlameBlast": ("traverse les blocs, Holy Flames 3 s en plus (page muette)", True),
+    "FlameBurst": ("Holy Flames 3 s en plus (page muette)", True),
+    "FuckYou": ("plus de On Fire! : remis par LegacyHitDebuff pour les trois armes", True),
+    "GaussFlux": ("délai de touche 10 -> 15", True),
+    "GhastlySoulLarge": ("refaite pour le Void Edge (explosion à la mort, guidage) ; Crush Depth remis", True),
+    "GhastlySoulMedium": ("refaite pour le Void Edge (explosion à la mort, guidage) ; Crush Depth remis", True),
+    "GhastlySoulSmall": ("refaite pour le Void Edge (explosion à la mort, guidage) ; Crush Depth remis", True),
+    "HolyExplosionSupreme": ("zone 60 -> 90 px", True),
+    "OpalStrike": ("tir refait (traverse 2 ennemis), le même que l'Opal Striker ; page muette", True),
+    "RadiantExplosion": ("étoiles d'autres types (vanilla), même pluie", True),
+    "ShockTeslaAura": ("Electrified 1 s : remis à 3 s par LegacyHitDebuff", True),
+    "ShockblastRound": ("API du vol de vie", True),
+    "StickyFeatherAero": ("immunité par type, mêmes effets", True),
+    "TeslaAura": ("debuffs changés : TeslaPotionAura remet ceux de la page", True),
+    "TotalityFire": ("Hellfire au lieu de On Fire! : remis par LegacyHitDebuff", True),
+    "UrchinSpikeFugu": ("Venom remis par LegacyHitDebuff", True),
+    "WulfrumBolt": ("API du rendu des traînées", True),
+}
 DEPTH = 2  # objet -> ses projectiles -> les leurs ; au-delà, on traverse des aides communes sans rapport
 # Classes de Calamity que tout le code touche (joueur, utilitaires...) : modifiées à chaque version, sans rapport
 # avec un objet précis. Leurs changements d'API cassent la compilation, pas le comportement en silence.
@@ -138,10 +174,15 @@ def main():
                 entry[2][cls] = f"`{cls}` (n'existait pas dans la version d'origine)"
             elif n >= THRESHOLD:
                 entry[2][cls] = f"`{cls}` ({n} lignes changées)"
-    risky, safe = [], []
+    risky, reviewed, safe = [], [], []
     for page in sorted(by_page, key=str.lower):
         rel, commit, reasons = by_page[page]
-        (risky if reasons else safe).append((page, rel, commit, [reasons[c] for c in sorted(reasons)]))
+        if not reasons:
+            safe.append((page, rel, commit, []))
+            continue
+        notes = [reasons[c] + (f" — revu : {REVIEWED[c][0]}" if c in REVIEWED else "") for c in sorted(reasons)]
+        done = all(c in REVIEWED and REVIEWED[c][1] for c in reasons)
+        (reviewed if done else risky).append((page, rel, commit, notes))
 
     lines = ["# Portages de l'ancien Calamity : lesquels tester en détail", "",
              "Généré par `tools/legacy_risks.py`, ne pas éditer. Un portage est **à risque** quand il réutilise une classe "
@@ -153,11 +194,15 @@ def main():
              f"## À risque ({len(risky)})", ""]
     for page, rel, commit, reasons in risky:
         lines.append(f"- [ ] **{page}** (`{rel}`, depuis `{commit}`) : " + ", ".join(reasons))
+    lines += ["", f"## Revus, sans risque restant ({len(reviewed)})", "",
+              "Classes relues à la main (`REVIEWED` dans l'outil) : les écarts sont voulus ou déjà compensés.", ""]
+    for page, rel, commit, reasons in reviewed:
+        lines.append(f"- **{page}** (`{rel}`) : " + ", ".join(reasons))
     lines += ["", f"## Test rapide seulement ({len(safe)})", ""]
     lines.append(", ".join(page for page, *_ in safe))
     os.makedirs(os.path.dirname(REPORT), exist_ok=True)
     open(REPORT, "w", encoding="utf-8", newline="\n").write("\n".join(lines) + "\n")
-    print(f"{len(risky)} à risque, {len(safe)} test rapide -> {os.path.relpath(REPORT, ROOT)}")
+    print(f"{len(risky)} à risque, {len(reviewed)} revus, {len(safe)} test rapide -> {os.path.relpath(REPORT, ROOT)}")
 
 
 if __name__ == "__main__":

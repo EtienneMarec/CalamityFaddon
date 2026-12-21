@@ -80,7 +80,9 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Rogue
             }
             if (stealth)
             {
-                Projectile.NewProjectile(Projectile.GetSource_FromThis(), Projectile.Center, Vector2.Zero, ModContent.ProjectileType<ShockTeslaAura>(), Projectile.damage / 4, 1, Projectile.owner);
+                var aura = Projectile.NewProjectileDirect(Projectile.GetSource_FromThis(), Projectile.Center, Vector2.Zero, ModContent.ProjectileType<ShockTeslaAura>(), Projectile.damage / 4, 1, Projectile.owner);
+                // "Electrified 3 seconds (Aura)" (infobox): Calamity 2.2.2's aura only gives it for 1 s (plus Galvanic Corrosion)
+                LegacyHitDebuff.Give(aura, BuffID.Electrified, 180);
                 SoundEngine.PlaySound(SoundID.Item93 with { Volume = SoundID.Item93.Volume * 0.5f }, Projectile.position);
             }
             Projectile.NewProjectile(Projectile.GetSource_FromThis(), Projectile.Center, Vector2.Zero, ModContent.ProjectileType<ShockGrenadeExplosion>(), Projectile.damage, 3, Projectile.owner);

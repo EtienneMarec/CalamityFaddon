@@ -2878,6 +2878,18 @@ Créer un personnage avec ce nom
 - [ ] Trophée posé sur un mur (3 × 3) : plaque de bois avec l'icône du boss, pas coupée.
 - [ ] Un boss (ex. Cumulomenace) : le masque ou le trophée tombe parfois (Cumulomenace : masque 2 sur 7, trophée 1 sur 10).
 
+## 239. Nuit du 20/12 (7) : portages revus contre Calamity 2.2.2
+
+`/wikigive Shock Grenade, Soul Edge, Seabound Staff, Marnite Spear, Fulguration Halberd`
+
+`/wikigive Heart Rapier, Urchin Spear, Diseased Pike`
+
+- [ ] Shock Grenade, frappe furtive : l'ennemi dans l'aura électrique reste Electrified 3 s (plus 1 s).
+- [ ] Soul Edge : les âmes infligent Crush Depth (3 s grande, 2 s moyenne, 1 s petite), se guident et explosent à leur mort.
+- [ ] Seabound Staff : le sbire suit le joueur et attaque, sans bug (Brittle Star de 2.2.2 : tourne autour du joueur puis charge).
+- [ ] Les cinq lances : le sprite est aligné sur la main et sur l'axe du coup (pas décalé ni tourné de travers), en
+  tapant à gauche et à droite.
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (21/12) **Objets de Calamity cités sans page** (liens rouges les plus fréquents du wiki en ligne, venus des

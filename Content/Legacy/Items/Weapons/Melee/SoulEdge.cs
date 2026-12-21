@@ -44,10 +44,14 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Melee
         {
             // The old code assumed the three souls were consecutive (type + 0..2): we name them
             int[] souls = { ModContent.ProjectileType<GhastlySoulLarge>(), ModContent.ProjectileType<GhastlySoulMedium>(), ModContent.ProjectileType<GhastlySoulSmall>() };
+            // "Crush Depth 3 / 2 / 1 seconds (Large / Medium / Small Soul)" (infobox); Calamity 2.2.2's souls no longer inflict it
+            int[] crushDepth = { 180, 120, 60 };
             for (int i = 0; i < 2; i++)
             {
                 Vector2 spread = velocity + new Vector2(Main.rand.Next(-40, 41), Main.rand.Next(-40, 41)) * 0.05f;
-                Projectile.NewProjectile(source, position, spread, Main.rand.Next(souls), damage, knockback, player.whoAmI, 0f, Main.rand.NextFloat() + 0.5f);
+                int pick = Main.rand.Next(souls.Length);
+                var soul = Projectile.NewProjectileDirect(source, position, spread, souls[pick], damage, knockback, player.whoAmI, 0f, Main.rand.NextFloat() + 0.5f);
+                LegacyHitDebuff.Give(soul, ModContent.BuffType<CrushDepth>(), crushDepth[pick]);
             }
             return false;
         }
