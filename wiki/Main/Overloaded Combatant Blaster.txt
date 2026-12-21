@@ -31,6 +31,7 @@
 The '''Overloaded Combatant Blaster''' is a craftable Post-[[Purgatory Arbiter, Umbrus]] [[gun]]. It fires high-velocity bullets with an insane speed. The Gun  has a 15 degree spread of accuracy and shoots Onyx Blasts every 10 shots.
 
 == Crafting ==
+{{dablink|For a full crafting tree, see [[Overloaded Combatant Blaster/Crafting tree|here]].}}
 === Recipe ===
 {{recipes|view=infobox|result={{PAGENAME}}}}
 

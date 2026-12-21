@@ -9,7 +9,8 @@
 |-
 !style="padding: 0.2em 0.5em" | [[Bosses#Pre-Hardmode_Bosses|Pre-Hardmode Bosses]]
 |style="padding: 0.2em 0.5em" |<!-- -->
-[[File:Wulfrum Excavator map.png|18px|link=]] [[Guide:Wulfrum Excavator strategies|Wulfrum Excavator]]{{•}}<!--
+[[Guide:King Slime (Calamity Changes)|King Slime]]{{•}}<!--
+-->[[File:Wulfrum Excavator map.png|18px|link=]] [[Guide:Wulfrum Excavator strategies|Wulfrum Excavator]]{{•}}<!--
 -->[[File:Desert Scourge map.png|22px|link=]] [[Guide:Desert Scourge strategies|Desert Scourge]]{{•}}<!--
 -->[[File:Crabulon map.png|20px|link=]] [[Guide:Crabulon strategies|Crabulon]]{{•}}<!--
 -->[[File:Hive Mind map.png|18px|link=]] [[Guide:The Hive Mind strategies|The Hive Mind]]{{•}}<!--

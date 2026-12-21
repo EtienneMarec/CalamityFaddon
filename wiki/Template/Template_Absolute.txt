@@ -1,0 +1,9 @@
+{| class="terraria navbox mw-collapsible" style="width: 60%; margin: auto;"
+!style="font-size:120%" | {{navbar/left|Absolute}} Absolute materials {{navbar/right}}
+|-
+|style="padding: 0.2em 0.5em" | {{item|Absolute Gel}}{{•}}{{item|Absolute Spirit Essence}}{{•}}{{item|Blooming Bulb}}{{•}}{{item|Condensed Energy}}{{•}}{{item|Essence Core}}{{•}}{{item|Essence of Absolute}}{{•}}{{item|Floral Biomass}}{{•}}{{item|Fungal Chunk}}{{•}}{{item|Hardened Chitin}}{{•}}{{item|Herbal Mixture}}{{•}}{{item|Lush Fruit Mix}}{{•}}{{item|Mulch}}{{•}}{{item|Ornate Cloth}}{{•}}{{item|Primordial Life}}{{•}}{{item|Seed Bag}}{{•}}{{item|Something}}
+|}
+<noinclude>
+Navigation box for the Godseeker Mode crafting materials of the Absolute chain (pages that called <code><nowiki>{{Absolute}}</nowiki></code>, a template the old Fandom wiki never had).
+
+[[Category:Navigational templates]]</noinclude>

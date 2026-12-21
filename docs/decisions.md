@@ -6500,6 +6500,15 @@ infobox ; rareté « C4 » (`RarityC4`) ; prix `{{value|0|0|0|0|5}}` : 5e pièce
     la casse (« Silva Armor », « Statigel Armor », « Hydrothermic Armor » des changelogs → « ... armor ») : 8 liens. Ils
     ne vont pas dans `case_removed.json` (rien à supprimer en ligne). Lien rouge « Augur of the Elements » de Template:Master
     Template Weapons → « Augar of the Elements » (orthographe de notre page).
+  - **[technique 21/12]** Modèles cassés relevés par Special:WantedTemplates : `Template:Value` appelait « Template:4 »
+    et « Template:5 » sur ~2 400 pages (accolade manquante du Fandom, `{{{4|}}` au lieu de `{{{4|}}}`, séparateurs des
+    prix faussés) : corrigé. `{{Modifier|rogue}}` (98 pages) affichait « Template:Error » : le Fandom avait renommé la clé
+    en `spy` dans `Template:Modifier/l10n`, `rogue` ajouté comme alias ; `Template:Error` créé (message en rouge).
+    `Template:Absolute` (appelé par 16 matériaux de la chaîne Absolute sans avoir jamais existé) créé : navbox de ces
+    16 pages. `{{kbauto|25}}` (Crabulon) et `{{99999}}` (Crackling) remplacés par la valeur. Reste `Template:HK CP Icon
+    Mini` (Dung Defender, blague Hollow Knight), laissé. Pages orphelines (Special:Lonelypages) : le guide « King Slime
+    (Calamity Changes) » ajouté à Template:Guides (King Slime redirige vers le wiki Terraria), liens « crafting tree »
+    ajoutés sur Overloaded Combatant Blaster, Clockwork Bar et Elemental Gauntlet ; les autres sont des pages techniques.
 - **[validé 08/12] Retour de tests du 08/12** (wiki) :
   - Interwikis tgc, thm, soa marqués « Forward » (`iw_local`, Special:Interwiki) : MediaWiki ne suit une redirection
     vers un autre wiki que pour un préfixe local ; avant, Traveling Merchant affichait une page « Redirect page ».

@@ -159,7 +159,7 @@ Crabulon enrages outside of the Glowing Mushroom biome and on the [[Surface]], i
 | damage = {{dv|25|50|62|70||75}}
 | life = {{dv|25|50||||75}}
 | defense = 0
-| knockback = {{kbauto|25}}
+| knockback = 25
 | immune1 = Confused
 | hurt = NPC_Hit_1.wav
 | killed = NPC_Killed_1.wav

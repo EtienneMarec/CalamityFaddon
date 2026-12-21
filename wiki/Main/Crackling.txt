@@ -3,7 +3,7 @@
 | type = Enemy
 | ai = Crackling AI
 | damage = {{dv|90|boost=0.15}}
-| life = {{99999}}
+| life = 99999
 | defense = 0
 | knockback = 0
 | environment = The Hallow

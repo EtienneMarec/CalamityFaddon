@@ -1,0 +1,4 @@
+<includeonly><strong class="error">{{{1|Error}}}</strong></includeonly><noinclude>
+Shows an error message in red (used by other templates, such as [[Template:Modifier]], when they get a value they do not know). The old Fandom wiki called it without having it.
+
+[[Category:Shortcut templates]]</noinclude>

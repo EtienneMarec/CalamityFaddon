@@ -28,6 +28,7 @@ While wearing the Elemental Gauntlet, any enemy struck by a melee attack will be
 *[[Holy Flames]] for 5 seconds
 
 == Crafting ==
+{{dablink|For a full crafting tree, see [[Elemental Gauntlet/Crafting tree|here]].}}
 === Recipe ===
 {{recipes|view=infobox|result={{PAGENAME}}}}
 === Used in ===

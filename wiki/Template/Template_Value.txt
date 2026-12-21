@@ -9,19 +9,19 @@
   -->{{#switch:{{{1|}}}|0|=|{{{1}}} {{#ifeq:{{{text|}}}|yes<!--
                                  -->|{{#ifeq:{{{link|}}}|yes|[[Platinum Coin|Platinum]]|Platinum}}<!--
                                  -->|<span title="Platinum Coin">[[File:Platinum Coin.png{{#ifeq:{{{small|}}}|yes|{{!}}11px}}|link={{#ifeq:{{{link|}}}|yes|Platinum Coin}}]]</span>}}<!--
-    -->{{#switch:{{{2|}}}{{{3|}}}{{{4|}}{{{5|}}{{{6|}}}|000|00|0|=|&nbsp;}}}}<!--
+    -->{{#switch:{{{2|}}}{{{3|}}}{{{4|}}}{{{5|}}}{{{6|}}}|000|00|0|=|&nbsp;}}}}<!--
   -->{{#switch:{{{2|}}}|0|=|{{{2}}} {{#ifeq:{{{text|}}}|yes<!--
                                  -->|{{#ifeq:{{{link|}}}|yes|[[Gold Coin|Gold]]|Gold}}<!--
                                  -->|<span title="Gold Coin">[[File:Gold Coin.png{{#ifeq:{{{small|}}}|yes|{{!}}11px}}|link={{#ifeq:{{{link|}}}|yes|Gold Coin}}]]</span>}}<!--
-    -->{{#switch:{{{3|}}}{{{4|}}{{{5|}}{{{6|}}}|00|0|=|&nbsp;}}}}<!--
+    -->{{#switch:{{{3|}}}{{{4|}}}{{{5|}}}{{{6|}}}|00|0|=|&nbsp;}}}}<!--
   -->{{#switch:{{{3|}}}|0|=|{{{3}}} {{#ifeq:{{{text|}}}|yes<!--
                                  -->|{{#ifeq:{{{link|}}}|yes|[[Silver Coin|Silver]]|Silver}}<!--
                                  -->|<span title="Silver Coin">[[File:Silver Coin.png{{#ifeq:{{{small|}}}|yes|{{!}}11px}}|link={{#ifeq:{{{link|}}}|yes|Silver Coin}}]]</span>}}<!--
-    -->{{#switch:{{{4|}}{{{5|}}{{{6|}}}|0|=|&nbsp;}}}}<!--
+    -->{{#switch:{{{4|}}}{{{5|}}}{{{6|}}}|0|=|&nbsp;}}}}<!--
   -->{{#switch:{{{4|}}}|0|=|{{{4}}} {{#ifeq:{{{text|}}}|yes<!--
                                  -->|{{#ifeq:{{{link|}}}|yes|[[Copper Coin|Copper]]|Copper}}<!--
                                  -->|<span title="Copper Coin">[[File:Copper Coin.png{{#ifeq:{{{small|}}}|yes|{{!}}11px}}|link={{#ifeq:{{{link|}}}|yes|Copper Coin}}]]</span>}}<!--
-    -->{{#switch:{{{5|}}{{{6|}}}|0|=|&nbsp;}}}}<!--
+    -->{{#switch:{{{5|}}}{{{6|}}}|0|=|&nbsp;}}}}<!--
   -->{{#switch:{{{5|}}}|0|=|{{{5}}} {{#ifeq:{{{text|}}}|yes<!--
                                  -->|{{#ifeq:{{{link|}}}|yes|[[Cosmilite Coin|Cosmilite]]|Cosmilite}}<!--
                                  -->|<span title="Cosmilite Coin">[[File:Cosmilite Coin.png{{#ifeq:{{{small|}}}|yes|{{!}}11px}}|link={{#ifeq:{{{link|}}}|yes|Cosmilite Coin}}]]</span>}}<!--
