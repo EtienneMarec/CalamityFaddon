@@ -6562,6 +6562,8 @@ infobox ; rareté « C4 » (`RarityC4`) ; prix `{{value|0|0|0|0|5}}` : 5e pièce
   Fandom pointaient vers elle sans qu'elle existe), rédigée d'après les pages de chaque objet (pas de valeurs de vie : les
   pages n'en donnent pas) ; redirection « The Entropic God, Umbrus » → « Purgatory Arbiter, Umbrus » (15 pages l'utilisent) ; redirections Rogue → Rogue Class,
   Rogue weapons → Rogue weapon, Corpulent armor → Corpulent coverings, Whips → Whip.
+  `Template:Guides` : « The Great Sand Shark » sans lien tant que son guide n'existe pas (lien rouge sur les 34 pages qui
+  portent le navbox ; le guide attend la décision sur son combat, `docs/ROADMAP.md`).
 - **[validé 08/12] Retour de tests du 08/12** (wiki) :
   - Interwikis tgc, thm, soa marqués « Forward » (`iw_local`, Special:Interwiki) : MediaWiki ne suit une redirection
     vers un autre wiki que pour un préfixe local ; avant, Traveling Merchant affichait une page « Redirect page ».
