@@ -6581,6 +6581,10 @@ infobox ; rareté « C4 » (`RarityC4`) ; prix `{{value|0|0|0|0|5}}` : 5e pièce
   navbox des personnages sur Estranged Son (même liste que sur les autres pages d'ennemis), un projectile (Stratus Star).
   **[technique]** Supreme Cryogen : les trois images du Fandom (Hydrogen, Oxygen, Scramodogen) étaient imbriquées l'une
   dans la légende de l'autre ; notre MediaWiki affiche alors le wikitexte brut. Séparées en trois vignettes, mêmes légendes.
+  **[technique]** Page d'accueil : icônes de The Scrapyard Ensemble, Cyrogen et The Wall of Gifts prises dans les fichiers
+  existants (Scrapyard Ensemble.png, Cryogen map.png, Wall of Gifts.png) ; Necron, Seeker et Void Hydra n'ont aucune image,
+  ni chez nous ni sur le Fandom (liens d'image rouges laissés). Bandeau « Edited for Calamity Faddon » : les modèles des
+  titres de section ({{fantag|...}}) en sont retirés, ils s'affichaient en wikitexte brut (`miraheze_banner.py`).
 - **[validé 08/12] Retour de tests du 08/12** (wiki) :
   - Interwikis tgc, thm, soa marqués « Forward » (`iw_local`, Special:Interwiki) : MediaWiki ne suit une redirection
     vers un autre wiki que pour un préfixe local ; avant, Traveling Merchant affichait une page « Redirect page ».

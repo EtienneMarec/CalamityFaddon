@@ -103,8 +103,11 @@ def sections(text):
     parts = HEADING.split(text)
     out, seen = [("", parts[0])], Counter()
     for i in range(1, len(parts), 3):
-        # titre lisible dans le bandeau : sans balises (<section begin=... />, <big>) ni guillemets, raccourci
-        name = re.sub(r"<[^>]*>", "", BOLD.sub("", LINK_TEXT.sub(r"\1", parts[i + 1]))).replace('"', "").strip()
+        # titre lisible dans le bandeau : sans balises (<section begin=... />, <big>), modèles ({{fantag|...}}) ni
+        # guillemets, raccourci
+        name = re.sub(r"\{\{[^{}]*\}\}", "", parts[i + 1]).strip() or parts[i + 1]  # titre fait d'un seul modèle : gardé
+        name = re.sub(r"<[^>]*>", "", BOLD.sub("", LINK_TEXT.sub(r"\1", name))).replace('"', "").strip()
+        name = re.sub(r"\s{2,}", " ", name)
         name = name if len(name) <= 50 else name[:47].rstrip() + "..."
         seen[name] += 1
         out.append((name if seen[name] == 1 else f"{name} ({seen[name]})", parts[i + 2]))
