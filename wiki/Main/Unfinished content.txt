@@ -581,7 +581,6 @@ Enemies named by the wiki, whose sprite was uploaded to the Fandom wiki, but wit
 * [[Deathwish]]
 * [[Demon Trophy]]
 * [[Derelict Brick]]
-* [[Deteriorating Lens]]
 * [[Disassembly Signal]]
 * [[Draedon Power Pie]]
 * [[Edgeterrence]]

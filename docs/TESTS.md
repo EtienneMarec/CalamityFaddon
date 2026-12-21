@@ -2860,6 +2860,16 @@ Créer un personnage avec ce nom
 - [ ] Dans une tache de Tarragon Remains (cavernes de la Jungle, après Providence) : la musique s'arrête ; elle reprend en
       sortant ; un boss appelé dans le biome a toujours sa musique.
 
+## 237. Nuit du 20/12 (5) : Deteriorating Lens
+
+`/wikigive Deteriorating Lens`
+
+- [ ] Équipé : +10 % de dégâts et +4 % de critique dans l'infobulle des armes ; un ennemi à moins de 12 cases reçoit
+      Irradiated (icône sur l'ennemi) ; poussière verte en cercle autour du joueur, absente si l'accessoire est masqué.
+- [ ] Voile vert qui scintille sur l'écran (pas sur l'interface) : léger à pleine vie, de plus en plus fort quand la
+      vie baisse ; il disparaît en retirant l'accessoire.
+- [ ] Acidsighter : le Lens tombe parfois (25 %, dans le sac en Expert).
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (21/12) **Objets de Calamity cités sans page** (liens rouges les plus fréquents du wiki en ligne, venus des

@@ -46,6 +46,8 @@ Mise à jour : 31/10.
 
 ### En jeu avec un provisoire (priorité)
 
+- [ ] **Deteriorating Lens** (accessoire de l'Acidsighter, 21/12) — provisoire : la Lens de Terraria
+      (`Content/Items/Accessories/DeterioratingLens.cs`, propriété `Texture`). Le Fandom n'a pas d'image.
 - [ ] **Olistene : projectiles et sbires** (14/12) — provisoires de Claude (`Content/NPCs/Olistene/`, `tools/gen_olistene_assets.py`) :
       Light Bolt, mine, Incandescent Light Spear et ses lances, Light Spear, coup d'épée, Lightning Orb, Light Sphere,
       Light Portal, Light Pod (2 images), Light Floater, Light Cluster. Le boss, sa tête de carte et l'autel viennent du wiki.
@@ -259,7 +261,7 @@ Certaines sont des pages d'objets ou debuffs vanilla (On Fire, Poisoned...) qui 
 - **Block** (6) : Arena Block, Bars, Compressed Stone Blocks, Invincible Titanic Snow, Ores, Pew
 - **Furniture** (6) : Banners, Effigies, Portative Forging Station, Pots, Tables (CTotA), Work Benches (CTotA)
 - **NPC** (5) : Soul of the Eternal Intellect of Infinite Verboten Knowledge, The Observer, Town NPCs, Town Slimes, Youkai Miko
-- **Covering** (4) : Deteriorating Lens, Level Meters, Music Boxes, Wings
+- **Covering** (4) : Deteriorating Lens (provisoire en jeu, voir plus haut), Level Meters, Music Boxes, Wings
 - **Tool** (3) : Fishing Poles, Protective Shield, Sigil of the Nightmare
 - **Enemy** (2) : Crazed Mechanic, Puff enemies
 - **Potion** (2) : Fluorescent Vodka, Sacred Meat

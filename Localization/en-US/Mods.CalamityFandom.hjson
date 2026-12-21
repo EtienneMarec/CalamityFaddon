@@ -791,6 +791,17 @@ Items: {
 			'''
 	}
 
+	DeterioratingLens: {
+		DisplayName: Deteriorating Lens
+		Tooltip:
+			'''
+			10% increased damage
+			4% increased crit chance
+			Summons an aura that irradiates nearby enemies
+			Applies an AWFUL screen shader that gets worse the less health you have
+			'''
+	}
+
 	IcicleRing: {
 		DisplayName: Icicle Ring
 		Tooltip: Wearer takes damage from pain. Reduces the mana cost of spells.

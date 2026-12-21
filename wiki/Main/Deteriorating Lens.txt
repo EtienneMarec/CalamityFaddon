@@ -9,3 +9,6 @@
 }}}}
 
 The '''Deteriorating Lens''' is a [[Pre-Hardmode]] [[covering]] dropped by the [[Acidsighter]]. It applies a screen effect, grants 10% damage and 4% crit chance, and creates an aura around that player that inflicts nearby enemies with [[Irradiated]].
+== Notes ==
+*The aura reaches 12 tiles around the player and inflicts [[Irradiated]] for 2 seconds, renewed every half second.
+*The screen effect is a flickering sickly green veil over the world: faint at full health, it covers half of the view near death. It stays even when the covering is hidden.

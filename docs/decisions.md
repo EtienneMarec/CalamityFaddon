@@ -2073,6 +2073,11 @@ Butin par WikiLoot ; sac en Expert (Treasure Bag (Acidsighter), sprite du wiki).
 - **[choix]** Armes : Pungent Bomber (bombe posée sur l'ennemi frappé, inactive 20 images, 4 gouttes à 50 %), Corrosive
   Eye Staff (yeux en cercle de 70 px, une goutte toutes les 50 images à 500 px), Razor Teeth (rareté verte, 2 gouttes à
   50 % par coup ; furtif : 3 dents chercheuses plantées 2 s, Venom 2 s pour « Acid Venom »).
+- **[choix 21/12]** Deteriorating Lens (`Content/Items/Accessories/DeterioratingLens.cs`, butin 25 % / 33,33 % en Expert
+  par WikiLoot) : +10 % de dégâts, +4 % de critique ; aura de 12 cases qui inflige Irradiated 2 s (renouvelé toutes les
+  0,5 s, poussière verte en bord d'aura sauf accessoire masqué) ; « AWFUL screen shader » = voile vert maladif qui
+  scintille sur le monde (sous l'interface), opaque à 8 % à pleine vie jusqu'à 50 % près de la mort, même accessoire
+  masqué (c'est la contrepartie). Les deux modes. Sprite provisoire : la Lens de Terraria (`docs/SPRITES.md`).
 
 ### Lot K du 19/11 (`Content/Items/Weapons/WikiWeapons1119h.cs`)
 
