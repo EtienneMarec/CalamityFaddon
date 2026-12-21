@@ -1,0 +1,40 @@
+'''[[Mirage Mallah]]''' is a post-[[Golem]] [[boss]] of the [[Desert]], summoned with a [[Canopic Jar]] (an item that only exists in Calamity++).
+
+This guide describes the fight as it plays in the Calamity Faddon mod, in both [[Fandom Accuracy|modes]].
+
+== Terrain Preparation ==
+Two sand tornadoes, 150 blocks apart, bound the arena: standing inside them deals damage over time, and going past them enrages the boss (triple defense, much faster), as does leaving the desert.
+* Build a flat arena with one or two rows of [[platform]]s between the tornadoes, centered on the summoning spot.
+* In phase 3, the sandstorm fills the arena: leaving it pushes the player back and inflicts [[Dazed]].
+
+== Gearing Up ==
+* Post-Golem gear; a dash and good horizontal speed.
+* Something against [[Holy Flames]], inflicted by his fists.
+* A weapon that hits hard up close, for phase 3.
+
+== The Fight ==
+The Mirage Mallah has {{dv|125,000|150,000|175,000|200,000}} health, 40 defense and 25% damage reduction.
+=== Phase 1 ===
+* '''Greater Sandnado''': two tornadoes shoot sandstone blocks and release [[Sand Shark]]s.
+* '''Shadow Fists''': his hands surround the player's predicted position and strike three or four times; the last strike is faster and stuns.
+* '''Mallah Shock''': purple lightning toward the player's position.
+* '''Sand Pillar''': a pillar rises under the player, then tips toward them.
+
+=== Phase 2 (below 2/3 health) ===
+His mask flies off.
+* '''Puppet Summon''': two Medjed on strings held by his hands, with Holy Flames runes.
+* '''Shadow Grab''': two or three lunges. If grabbed, press the directions shown on screen, or be thrown into the tornado.
+* '''Shadow Cloning''': he teleports and a clone fires lightning.
+
+=== Phase 3 (below 1/3 health) ===
+He bursts into shadow locusts. Find the '''red-eyed locust''' and hit it up close ten times within {{dv|120|120|90|60}} seconds, or the mask comes back and kills the player. The sandstorm carries debris: Sand Sharks, skeletons, palm trees, crates that burst into treasure, and barrels of smoke bombs.
+
+== General Tips ==
+* Learn the rhythm of the Shadow Fists: the last strike is the one that stuns.
+* In phase 3, ignore the debris and look for the red eyes.
+* He can be [[Taming|tamed]] instead of killed: dodge the empowered strike that ends the Shadow Fists {{mode|6|4}} times.
+
+{{Guides
+| show-main = yes
+| show-boss = yes
+}}

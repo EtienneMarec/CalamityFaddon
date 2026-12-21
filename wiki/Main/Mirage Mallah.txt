@@ -34,6 +34,7 @@ The Mirage Mallah enrages outside of the desert, causing his speed and defense t
 The Mirage Mallah does not spawn on his own, and can only be summoned in the [[Desert]] using a [[Canopic Jar]].
 
 == Behavior ==
+{{dablink|For more elaborate strategies on defeating the Mirage Mallah, see [[Guide:Mirage Mallah strategies]].}}
 Upon being summoned, Mirage Mallah will conjure 2 tall sand tornadoes that serves as the arena's border. These tornadoes deals a huge amount of DOTs, and when leaving beyond the border, it will enrage the boss. Going back in will turn the boss back to normal.
 ===Attacks===
 
