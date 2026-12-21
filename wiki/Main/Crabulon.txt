@@ -166,6 +166,7 @@ Crabulon enrages outside of the Glowing Mushroom biome and on the [[Surface]], i
 }}
 
 == Notes ==
+*In Calamity Faddon, the passive phase described above (Mushy, the Delicious Meat dropped after 30 seconds) and the underground second phase are those of the Full Fandom [[Fandom Accuracy|mode]]. In Calamity++, Crabulon fights as in the Calamity mod: it stays passive for 5 seconds or until it takes over 100 damage, and has no second phase. Both modes share the Delicious Meat summon and the intoxicated Crabulon.
 *If Crabulon is stuck and cannot get to the player, it can swim through blocks, similarly to the [[Mourning Wood]] and [[Everscream]].
 *Attempting to consume a [[Yharic Delight]] while Crabulon is alive will replace all Yharic Delights in the player's inventory with Delicious Meat.
 *Crabulons missile attack in the [[Delicious Meat Ending]] can trigger dodging items, significantly reducing their effectiveness.
