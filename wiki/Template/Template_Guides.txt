@@ -35,6 +35,7 @@
 -->[[File:Calamitas map.png|18px|link=]] [[Guide:Calamitas strategies|Calamitas]]{{•}}<!--
 -->[[File:Derellect map.png|18px|link=]] [[Guide:Derellect strategies|The Derellect]]{{•}}<!--
 -->[[File:Eye of Cthulhu Mask.png|18px|link=]] [[Guide:Polyphemalus strategies|Polyphemalus]]{{•}}<!--
+-->[[Guide:Pandora, the Hypnotized Witch strategies|Pandora]]{{•}}<!--
 -->[[File:Leviathan map.png|22px|link=]][[File:Anahita map.png|16px|link=]] [[Guide:Leviathan and Anahita strategies|Leviathan and Anahita]]{{•}}<!--
 -->[[File:Dragonfolly map.png|18px|link=]] [[Guide:The Dragonfolly strategies|The Dragonfolly]]{{•}}<!--
 -->[[File:Astrum Aureus map.png|18px|link=]] [[Guide:Astrum Aureus strategies|Astrum Aureus]]{{•}}<!--
@@ -58,6 +59,7 @@
 -->[[File:Polterghast map.png|18px|link=]] [[Guide:Polterghast strategies|Polterghast]]{{•}}<!--
 -->[[Guide:The Starborn Moth strategies|The Starborn Moth]]{{•}}<!--
 -->[[File:Empyreon map.png|18px|link=]] [[Guide:Empyreon strategies|Empyreon]]{{•}}<!--
+-->[[Guide:Profusion, the Viral God strategies|Profusion]]{{•}}<!--
 -->[[File:The Old Duke map.png|18px|link=]] [[Guide:The Old Duke strategies|The Old Duke]]{{•}}<!--
 -->[[File:Devourer of Gods map.png|18px|link=]] [[Guide:The Devourer of Gods strategies|The Devourer of Gods]]{{•}}<!--
 -->[[Guide:Garon strategies|Garon]]{{•}}<!--

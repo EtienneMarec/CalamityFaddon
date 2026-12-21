@@ -6556,6 +6556,7 @@ infobox ; rareté « C4 » (`RarityC4`) ; prix `{{value|0|0|0|0|5}}` : 5e pièce
     ajoutés à `wiki/index.json` (l'export les trouvait déjà par leur nom de fichier).
     Puis guides de Supreme Cryogen (page écrite comme un message d'enfant, laissée telle quelle, lien vers le guide
     ajouté en bas) et du Grand Thunder Cnidrion (sans rien reprendre du vandalisme de sa page).
+    Puis Pandora et Profusion (méthodes de Taming [choix, à valider] citées telles que le mod les fait).
 - **[validé 08/12] Retour de tests du 08/12** (wiki) :
   - Interwikis tgc, thm, soa marqués « Forward » (`iw_local`, Special:Interwiki) : MediaWiki ne suit une redirection
     vers un autre wiki que pour un préfixe local ; avant, Traveling Merchant affichait une page « Redirect page ».

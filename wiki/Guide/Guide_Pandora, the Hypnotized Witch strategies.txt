@@ -1,0 +1,33 @@
+'''[[Pandora, the Hypnotized Witch]]''' is a [[Hardmode]] [[boss]] that can be fought anywhere. She is summoned by putting a [[Skeletron Mask]] in an Ashen Chest renamed "Infernal_Fire.exe" during a [[Blood Moon]]: the mask is consumed and she appears above the nearest player.
+
+This guide describes the fight as it plays in the Calamity Faddon mod, in both [[Fandom Accuracy|modes]].
+
+== Terrain Preparation ==
+Pandora teleports near the player to attack and covers the screen with walls of lasers: a tall, wide arena is needed.
+* Build several rows of [[platform]]s, at least 150 blocks wide.
+* [[Campfire]]s, [[Heart Lantern]]s and [[Honey]]. Something against [[Daybroken]], [[Shadowflame]] and the Marked debuff helps.
+
+== Gearing Up ==
+* Early Hardmode gear, such as for the [[Mechanical bosses]]: fast wings and a dash.
+* Homing weapons do well, as she keeps teleporting.
+
+== The Fight ==
+Pandora has {{dv|40,000|60,500|81,000|101,500}} health.
+* '''Volleys''': Shadow Balls and fireballs that chase the player for a while (Daybroken). After five volleys (four in [[Expert Mode]]), she casts her other attacks.
+* '''Laser walls''': walls of lasers sweep left to right, then top to bottom, then from all four sides. In Expert Mode they are faster and come twice.
+* '''Concentrated lasers''': fans of three (six in Expert Mode) lasers that inflict Marked.
+* '''Star rain''': stars fall for five seconds while Nebula Blazes appear.
+* '''Nebula Blazes''': from 80% health, one or two blazes circle her after each volley. Once there are ten, they fly off in all directions, then chase the player (Shadowflame).
+
+=== Phase 2 ===
+At {{dv|50%|60%|70%}} health, she turns red and black. Stars fall during the walls and lasers, and after the third volley she gets under the player and fires fans of lasers aimed in front of them. In [[Revengeance Mode]], a Baby Skeletron Head.exe joins the fight (two in [[Death Mode]]).
+
+== General Tips ==
+* Keep the Nebula Blaze count in mind: the burst at ten is the most dangerous moment of the fight.
+* Do not stand still in phase 2: her laser fans are aimed where you are going.
+* She can be [[Taming|tamed]] instead of killed: play 30 notes of an instrument (Harp, Bell, Ivy Guitar, Drum Set, Magical Harp) within 40 blocks of her to break the hypnosis.
+
+{{Guides
+| show-main = yes
+| show-boss = yes
+}}

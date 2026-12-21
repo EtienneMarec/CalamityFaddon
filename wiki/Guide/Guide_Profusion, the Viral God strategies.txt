@@ -1,0 +1,36 @@
+'''[[Profusion, the Viral God]]''' is a post-[[Moon Lord]] [[boss]], fought after [[The Starborn Moth]] and before [[The Devourer of Gods]]. It is summoned by using the [[Oddest Mushroom]] in a [[Glowing Mushroom biome]].
+
+This guide describes the fight as it plays in the Calamity Faddon mod, in both [[Fandom Accuracy|modes]].
+
+== Terrain Preparation ==
+During the fight, flight time is halved (and removed entirely in phase 2) and mounts cannot be used. In phase 2, Profusion places its own Mushroom platforms and covers the ground with spikes.
+* Fight on a wide, flat surface mushroom biome: the ground is where you spend phase 1.
+* Leave open space: phase 2 platforms appear in empty air.
+
+== Gearing Up ==
+* The gear you used against [[The Starborn Moth]]; ground mobility matters more than wings here ([[Hermes Boots]] upgrades, a dash, jump accessories).
+* Something against [[Plague]] and [[Nightwither]].
+
+== The Fight ==
+Profusion has {{dv|777,000|888,360|1,300,000}} health, 40 defense and 25% damage reduction. It deals no contact damage except during its charges; all its projectiles deal its Spore Soul damage ({{dv|200|300|400}}).
+=== Phase 1 ===
+* '''Virulent Assault''': volleys of green mushrooms from above (Plague).
+* '''Shroom Tree Thorns''': it rises above the player and slams down, raising thorny mushroom pillars that shoot from their bulb.
+* '''Mycelian Stalactite''': stalactites fall one by one and burst into spores.
+* '''Agaric Laser''': a red ray follows the player and leaves red mushrooms (two in a row in [[Revengeance Mode]]).
+* '''Charges''': two or three telegraphed charges toward the player's predicted position.
+=== Phase 2 (below {{dv|50%|50%|65%}} health) ===
+* Platforms appear and the ground is covered in spikes: stay on the platforms.
+* '''Corrupted Blossom''': two flowers near the player shoot seeds in a circle (Nightwither).
+* '''Mushroom Bomb Volley''': explosive mushrooms that follow the player.
+* In Revengeance Mode: the '''Myocordical Wheel''' bounces eight times dropping spores, and the '''Psychedelic Nuke''' leaves only one platform safe before its shockwave.
+
+== General Tips ==
+* Learn to jump without wings before the fight: phase 2 takes them away.
+* When the nuke appears, get onto the platform under it at once.
+* Profusion can be [[Taming|tamed]] instead of killed: it absorbs Glowing Mushrooms placed on the ground within 10 blocks of it ({{mode|50|30}} in total).
+
+{{Guides
+| show-main = yes
+| show-boss = yes
+}}

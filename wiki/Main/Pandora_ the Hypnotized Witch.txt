@@ -99,6 +99,7 @@ Upon reaching {{dv|50%|60%|70%}} health, She transitions into Phase 2, turning a
 ==Notes==
 *
 ==Tips==
+{{dablink|For more elaborate strategies on defeating Pandora, see [[Guide:Pandora, the Hypnotized Witch strategies]].}}
 *
 ==Trivia==
 *The [[Music|theme]] of Pandora, the Hypnotized Witch is [https://www.youtube.com/watch?v=3bIy-eaLmKc Twisted Garden], which was composed by the artist [https://www.youtube.com/@ENNWAY ENNWAY].

@@ -76,6 +76,7 @@ Upon reaching phase 2 at 50%/{{Revengeance|65%}}, it summons various platforms i
 == Aftermath ==
 *Harvesting [[Glowing Mushroom]] has a chance of dropping its supreme variants instead.
 == Tips ==
+{{dablink|For more elaborate strategies on defeating Profusion, see [[Guide:Profusion, the Viral God strategies]].}}
 *Wings are not necessary for this fight, especially on phase 2, where flight is disabled.
 **The [[BFB]] can serve as an alternative to wings for this fight.
 **Alternatively, one can forego the above, and instead use Hooks for the fight, allowing space for more valuable accessories.
