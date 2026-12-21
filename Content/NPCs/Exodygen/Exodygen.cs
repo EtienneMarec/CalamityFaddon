@@ -537,6 +537,16 @@ namespace CalamityFandom.Content.NPCs.Exodygen
 
         public override void BossLoot(ref string name, ref int potionType) => potionType = ModContent.ItemType<CalamityMod.Items.Potions.OmegaHealingPotion>();
 
+        // Expert item listed under the bag line of the infobox, which WikiLoot does not read (no Exodygen bag yet);
+        // kept in Full Fandom, where WikiLoot removes the drops missing from the infobox
+        public override void ModifyNPCLoot(NPCLoot npcLoot)
+        {
+            var rule = Terraria.GameContent.ItemDropRules.ItemDropRule.ByCondition(new Terraria.GameContent.ItemDropRules.Conditions.IsExpert(),
+                ModContent.ItemType<Items.Accessories.ExoGel>());
+            npcLoot.Add(rule);
+            Common.WikiData.WikiLoot.Keep.Add(rule);
+        }
+
         public override bool PreDraw(SpriteBatch spriteBatch, Vector2 screenPos, Color drawColor)
         {
             Texture2D tex = TextureAssets.Npc[Type].Value;

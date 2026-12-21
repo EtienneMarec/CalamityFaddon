@@ -9,6 +9,7 @@ using Microsoft.Xna.Framework.Graphics;
 using Terraria;
 using Terraria.GameContent;
 using Terraria.GameContent.Bestiary;
+using Terraria.GameContent.ItemDropRules;
 using Terraria.ID;
 using Terraria.ModLoader;
 using Terraria.ModLoader.IO;
@@ -130,6 +131,16 @@ namespace CalamityFandom.Content.NPCs.Sigmund
         }
 
         public override void BossLoot(ref string name, ref int potionType) => potionType = ModContent.ItemType<CalamityMod.Items.Potions.SupremeHealingPotion>();
+
+        // Expert item listed under the bag line of the infobox ("In Revengeance Mode only"), which WikiLoot does not read
+        public override void ModifyNPCLoot(NPCLoot npcLoot)
+        {
+            var expert = new LeadingConditionRule(new Conditions.IsExpert());
+            expert.OnSuccess(ItemDropRule.ByCondition(DropHelper.If(() => CalamityMod.World.CalamityWorld.revenge, true, "In Revengeance Mode"),
+                ModContent.ItemType<Items.PermanentBoosters.EverInk>()));
+            npcLoot.Add(expert);
+            Common.WikiData.WikiLoot.Keep.Add(expert); // kept in Full Fandom (WikiLoot removes the drops missing from the infobox)
+        }
 
         public override void HitEffect(NPC.HitInfo hit)
         {

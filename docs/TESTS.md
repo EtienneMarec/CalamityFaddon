@@ -2890,6 +2890,11 @@ Créer un personnage avec ce nom
 - [ ] Les cinq lances : le sprite est aligné sur la main et sur l'axe du coup (pas décalé ni tourné de travers), en
   tapant à gauche et à droite.
 
+## 240. Nuit du 20/12 (8) : butin Expert d'Exodygen et de Sigmund
+
+- [ ] Exodygen tué en Expert : il lâche l'Exo Gel (pas en mode normal).
+- [ ] Sigmund tué en Expert avec la Revengeance : il lâche l'Ever Ink ; en Expert sans Revengeance, rien.
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (21/12) **Objets de Calamity cités sans page** (liens rouges les plus fréquents du wiki en ligne, venus des

@@ -14,9 +14,8 @@ using System.Collections.Generic;
 using Terraria.ID;
 using Terraria.ModLoader;
 
-// Batch BI (29/11): 14 wiki "coverings" (infobox values, effects from the prose). Sources not in the game yet
-// (TODO with them): Exodygen (Exo Gel), The Forbidden Lantern (Shattered Module), Pathogen, Carcinogen, Hydrogen, Oxygen,
-// Ionogen, Phytogen (their souls); Elemental and Archmage quests not done.
+// Batch BI (29/11): 14 wiki "coverings" (infobox values, effects from the prose). Their sources (Exodygen, The Forbidden
+// Lantern, the six Elementals) have been added since; Elemental and Archmage quests not done.
 
 namespace CalamityFandom.Content.Items.Accessories
 {

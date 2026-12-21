@@ -3011,7 +3011,7 @@ la page : « Lead the Wall of Bronze to the opposite side of the world » (49 bo
 Valeurs des infobox et effets de la prose, dans les deux modes. **[technique]** The Progression : Storm Weaver, 10 %, ajouté à la
 main (`gen_loot.py` ne lit que la première `npc infobox` d'une page ; lire les suivantes a été essayé le 29/11 mais
 les redirections envoyaient alors le butin de PNJ précis vers leurs pages de groupe : Supreme Catastrophe, Phantom Spirits).
-Sources pas encore dans le jeu : Exodygen (Exo Gel), The Forbidden Lantern (Shattered Module), les six Elementals des âmes ;
+Sources ajoutées depuis : Exodygen (Exo Gel), The Forbidden Lantern (Shattered Module), les six Elementals (leurs âmes) ;
 lul, Calamitous Orbit (recette en modèle « Crafting recipe », hors registres), Elementary Orbit et Bloodred Alliance (pas de
 recette dans les registres) n'ont pas de source. Quête Elemental, Archmage et effets sur Permafrost pas faits.
 
@@ -3021,6 +3021,12 @@ recette dans les registres) n'ont pas de source. Quête Elemental, Archmage et e
 - **[choix]** Bloodred Alliance : Blood Demon (sans emplacement) qui frappe toutes les 10 images à 200 (Heavy Bleeding
   3 s pour « Bleeding ») ; régénération +25 % de la régénération positive ; rareté « C2 » → 0.
 - **[choix]** Exo Gel : « +50 stealth » = +50 % de furtivité max ; vol infini = temps d'ailes toujours plein.
+- **[technique 21/12]** Objets Expert écrits sous la ligne du sac dans l'infobox (`: • {{item|...}}|{{expert|100%}}`) : `gen_loot.py`
+  ne les lit pas (ils ne sont pas des paramètres de l'infobox). Pour nos boss sans sac, le boss les ajoute lui-même : Exo Gel
+  (Exodygen, Expert) et Ever Ink (Sigmund, Expert et Revengeance, la note de la page). Les autres lignes de ce genre sont des
+  objets qui n'existent pas encore (Fox Drive, Fish Drive, Dignified Jelly, Intertwined Soul, Unbelievable Orb, Suspicious
+  Looking Jelly Bean) ou déjà donnés (Infinity Orb de Xeroc). Règles dans `WikiLoot.Keep` (sinon retirées en Full Fandom,
+  absentes de l'infobox lue). Contrôle d'auto-test dans `StaminaChecks`.
 - **[choix]** Treasured Family Pendant : x1,5 accélération et décélération ; -8 % sur les dégâts finaux ; 1 coffre d'or
   souterrain sur 30, à la génération du monde.
 - **[technique]** lul : esquive tout ce qui passe par Player.Hurt (la noyade n'y passe pas, comme sur la page).

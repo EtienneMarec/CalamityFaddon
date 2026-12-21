@@ -114,6 +114,15 @@ namespace CalamityFandom.Content.Items.PermanentBoosters
                 foreach (var rule in Main.ItemDropsDB.GetRulesForNPCID(clam, false))
                     rule.ReportDroprates(clamRates, new DropRateInfoChainFeed(1f));
                 t.Expect(clamRates.Any(r => r.itemId == ModContent.ItemType<AshesoftheSunkenSea>()), "Ghost Bell lâche les Ashes of the Sunken Sea");
+                // Expert items listed under the bag line of an infobox (not read by WikiLoot): added by the boss itself
+                foreach (var (npc, item) in new[] { (ModContent.NPCType<NPCs.Sigmund.Sigmund>(), ModContent.ItemType<EverInk>()),
+                    (ModContent.NPCType<NPCs.Exodygen.Exodygen>(), ModContent.ItemType<Accessories.ExoGel>()) })
+                {
+                    var rates = new List<DropRateInfo>();
+                    foreach (var rule in Main.ItemDropsDB.GetRulesForNPCID(npc, false))
+                        rule.ReportDroprates(rates, new DropRateInfoChainFeed(1f));
+                    t.Expect(rates.Any(r => r.itemId == item), $"{Lang.GetNPCNameValue(npc)} donne {Lang.GetItemNameValue(item)} (Expert)");
+                }
             });
         }
     }
