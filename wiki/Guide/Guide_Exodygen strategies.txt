@@ -1,0 +1,45 @@
+'''[[Exodygen]]''' is an Epilogue superboss, a god that takes the appearance of a slime. It is summoned with the [[Eschaton]], which is not consumed, after the [[Boss Rush]].
+
+This guide describes the fight as it plays in the Calamity Faddon mod, in both [[Fandom Accuracy|modes]].
+
+== Terrain Preparation ==
+Flight is infinite during the fight, so the arena is the open sky.
+* Clear a large area of sky; platforms are not needed.
+* Healing stations ([[Campfire]]s, [[Heart Lantern]]s) placed in the middle still help.
+
+== Gearing Up ==
+* The best endgame gear: Exodygen has {{dv|10,000,000|10,500,000|11,000,000|15,500,000}} health.
+* A dash and high mobility. All its projectiles inflict Exo Annihilate.
+* Burst damage for phase 3, where the Omega Sighter must be killed.
+
+== The Fight ==
+=== Phase 1 ===
+* Teleports with a fan of Exoblade beams that speed up.
+* Left-right dashes while a circle of Exolights surrounds the player.
+* Random fans of Exolights from above.
+
+=== Phase 2 (below 75% health) ===
+* Two crosses appear on the player, with turrets firing from them.
+* Three rays (horizontal, then vertical) that it crosses while rushing.
+* Slow and fast Gauss Nukes.
+
+=== Phase 3 (50% health) ===
+The '''Omega Sighter''' ({{dv|1,250,000|1,500,000|1,750,000|2,000,000}} health) must be killed before the fight goes on. It teleports and fires beams, cross-dashes and throws Exolight bombs.
+
+=== Phase 4 ===
+* A giant star appears under the player.
+* Beams close in, then blast.
+* A bubble forms: being outside it inflicts Exo Annihilate, while a stream of Exolights flows.
+
+=== Phase 5 (below 25% health) ===
+Shockwaves and an aura; Exo slayer swords; a diagonal ray followed by four dashes that leave swords; four teleports that place Neutron Stars with spinning rays. At the end, it turns invincible while a Singularity sucks in the Exolights, then spins with a giant ray.
+
+== General Tips ==
+* In phase 4, get into the bubble as soon as it appears.
+* Against the final Singularity, move with the ray rather than across it.
+* As a superboss, Exodygen has no [[Taming]] method.
+
+{{Guides
+| show-main = yes
+| show-boss = yes
+}}

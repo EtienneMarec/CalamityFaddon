@@ -43,6 +43,7 @@ Exodygen does not spawn on its own and will spawn at anytime if the player uses 
 When spawned, the screen will violently shake, and a bright flash will appear with Exodygen. Once a short time has passed, the fight will begin and the world will appear tinted, along with the player having infinite flight and lightning flashes in the background much like the ones you see during the [[The Fabricational Quartet]] fight.
 
 == Behavior == 
+{{dablink|For strategies on defeating Exodygen, see [[Guide:Exodygen strategies]].}}
 === Phase 1 (100%) ===
 Exodygen teleports in mutliple directions  while a spread of enlarged Exoblade beams accelerate at a spread.
 Exodygen will then repeatedly teleport left and right and dash at the player. a spread of Exolight will spawn at the middle of the player.
