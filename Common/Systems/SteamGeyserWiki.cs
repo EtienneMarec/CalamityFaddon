@@ -29,6 +29,21 @@ namespace CalamityFandom.Common.Systems
         public static bool IsGeyser(int type) => type == ModContent.TileType<SteamGeyser1>()
             || type == ModContent.TileType<SteamGeyser2>() || type == ModContent.TileType<SteamGeyser3>();
 
+        public override void Load() => Debug.SelfTest.ExtraChecks.Add(t =>
+        {
+            // A puff without context (Calamity's timer) disappears at once; ours, with the context, stays
+            int steam = ModContent.ProjectileType<HotSteam>();
+            // (checked one at a time: the slot freed by the first puff is reused by the second)
+            int theirs = Projectile.NewProjectile(new EntitySource_WorldEvent(), Vector2.Zero, Vector2.Zero, steam, 10, 0f);
+            bool removed = !Main.projectile[theirs].active;
+            Main.projectile[theirs].active = false;
+            int ours = Projectile.NewProjectile(new EntitySource_WorldEvent(Context), Vector2.Zero, Vector2.Zero, steam, 10, 0f);
+            bool kept = Main.projectile[ours].active;
+            Main.projectile[ours].active = false;
+            t.Expect(removed && kept && IsGeyser(ModContent.TileType<SteamGeyser2>()),
+                $"Steam Geyser : jet de Calamity retiré ({removed}), jet déclenché par le joueur gardé ({kept})");
+        });
+
         public override void NearbyEffects(int i, int j, int type, bool closer)
         {
             if (Main.gamePaused || !IsGeyser(type) || CalamityPlayer.areThereAnyDamnBosses)

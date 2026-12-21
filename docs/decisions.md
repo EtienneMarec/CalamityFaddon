@@ -5127,6 +5127,7 @@ accessoires (Draedon's Heart compris).
   rien pendant un boss (comme Calamity) ; propulsion : vitesse verticale d'au moins 12 vers le haut à chaque coup.
 - **[technique]** Les bouffées périodiques de Calamity (source WorldEvent sans contexte) sont supprimées à leur création ;
   dégâts convertis comme pour nos boss (`InventorBase.ProjDamage`) ; Poisoned ramené de 3 à 2 s après le coup.
+- **[technique 21/12]** Auto-test : une bouffée sans contexte disparaît à sa création, la nôtre reste.
 
 ### Mirage Mallah (03/12, `Content/NPCs/MirageMallah/`, `Content/Items/CalamityPlus/MirageMallahItems.cs`)
 
@@ -6494,7 +6495,8 @@ infobox ; rareté « C4 » (`RarityC4`) ; prix `{{value|0|0|0|0|5}}` : 5e pièce
   - **[validé]** Microcell Cut : icône agrandie x2 (60×80, image faite à la main dans `Assets/Overrides/Items/`, qui
     passe avant l'image générée) ; l'estoc garde l'image du wiki (30×40).
   - **[validé]** Level Meters et Stat Meter de Calamity : en vente (`Item.isAShopItem`), l'infobulle ne montre ni niveau,
-    ni bonus, ni statistiques (`Common/Shops/StatMeterShopTooltip.cs`).
+    ni bonus, ni statistiques (`Common/Shops/StatMeterShopTooltip.cs`). Auto-test (21/12) : 2 lignes en boutique, 6 sur 6
+    hors boutique.
   - **[validé]** Metabolic Converter retiré du sac de Crabulon (ajouté dans notre page Treasure Bag en attendant The
     Inventors, qui existent) ; la page de l'objet lie [[The Inventors]] (le Fandom écrivait `[[Crabulon|The Inventors]]`).
   - Éléments d'armure (question de l'utilisateur) : les attaques d'un ennemi ont pour éléments ceux auxquels il résiste
