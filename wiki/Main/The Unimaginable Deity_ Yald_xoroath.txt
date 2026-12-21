@@ -17,6 +17,7 @@ Yald'xoroath, the Unfathomable Deity, is a Unique Major Epilogue Superboss encou
 == Spawn ==
 When summoned, a colossal cosmic wall composed of dark cosmic dust will emerge 240 blocks from the player, extending to the edge of the game world. If the player tries to escape this zone, they will receive a total annihilation debuff, leading to a rapid loss of health and causing them to vanish completely until "YOU CANNOT ESCAPE" Message will show up on death-screen instead of the usual "You were slain" Message. If the player remains outside the cosmic wall for 20 seconds The sky will crack open, revealing a pitch-black sky filled with white stars. A deafening roar will echo as a giant, photoshopped eye appears and gazes at the player before disappearing in a blinding explosion of light. The screen will then fade to black for 10 seconds, displaying a title bar that reads, "How pitiful for such a weakling to challenge a being beyond my will!" Suddenly, the screen will shatter, and Yald'xoroath will emerge from a dark vortex amidst a white flash and the fight begins.
 
+{{dablink|For strategies on defeating Yald'xoroath, see [[Guide:The Unimaginable Deity, Yald'xoroath strategies]].}}
 == Phase 1 ==
 During phase 1 the skybox will change to a white-black like moving-skybox Yald'xoroath will fly around the area for a bit before summoning a barrage of blacklight bolts that will sometimes home in on the player or not.
 

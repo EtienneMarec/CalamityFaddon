@@ -1,0 +1,40 @@
+'''[[The Unimaginable Deity, Yald'xoroath|Yald'xoroath]]''' is an Epilogue superboss, fought after [[The Fallen Ascended Master, Xeroc]]. It is summoned by right-clicking the [[Nameless Fish of Light]], fished in the underground [[Hallow]] in Hardmode (the fish only works once Xeroc has been defeated).
+
+This guide describes the fight as it plays in the Calamity Faddon mod, in both [[Fandom Accuracy|modes]].
+
+== Terrain Preparation ==
+A cosmic wall rises 240 blocks around the summoning spot. Leaving it inflicts Total Annihilation, and staying outside for 20 seconds brings an eye that kills the player.
+* A large sky arena with a few long rows of platforms, centered on the summoning spot.
+* Most attacks are dodged by flying, not by terrain: keep the arena open.
+
+== Gearing Up ==
+* The best gear the mod has: it has {{dv|16,000,000|25,666,000|38,666,000|47,666,000}} health and is immune to every debuff.
+* Infinite or very long flight, a dash, and as much regeneration as possible: its projectiles inflict Abyssal Light.
+
+== The Fight ==
+Between attacks, it flies around and fires volleys of blacklight bolts, some of which home in on the player.
+=== Phase 1 ===
+* Three teleports, then geometric shapes of bolts (square, triangle or circle) that shatter toward the player.
+* A white hole circles the player, then crashes into a black hole: the pulsar explosion is survived by moving away.
+* Four walls of light.
+* A slow black hole that throws Slithering Bolts.
+
+=== Phase 2 (below 70% health) ===
+* Fast flight with a planet that bursts into Distorted Spheres.
+* A large white hole whose bolts circle the player, then converge.
+* Bursts of light in front of and behind the player, six times.
+* A cube that bursts; its pieces spin, then crash.
+* The blade of judgment: three wide slashes that stay for 2 seconds, then bolts and bursts.
+
+=== Phase 3 (below 40% health) ===
+Spheres burst into spirals, a rain of projectiles ends with a white hole that explodes after 3 seconds, and a 5-second Archonic Deathray follows the player. Phase 2 attacks come back, faster. Below 10%, the deathray becomes faster and comes with bolts and spheres. When defeated, it flashes for 4 seconds, then explodes.
+
+== General Tips ==
+* Never get close to the cosmic wall while dodging.
+* During the Archonic Deathray, circle around it rather than running in a straight line.
+* As a superboss, Yald'xoroath has no [[Taming]] method.
+
+{{Guides
+| show-main = yes
+| show-boss = yes
+}}
