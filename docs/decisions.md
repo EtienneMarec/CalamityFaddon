@@ -6575,6 +6575,10 @@ infobox ; rareté « C4 » (`RarityC4`) ; prix `{{value|0|0|0|0|5}}` : 5e pièce
   Rogue weapons → Rogue weapon, Corpulent armor → Corpulent coverings, Whips → Whip.
   `Template:Guides` : « The Great Sand Shark » sans lien tant que son guide n'existe pas (lien rouge sur les 34 pages qui
   portent le navbox ; le guide attend la décision sur son combat, `docs/ROADMAP.md`).
+  50 redirections vers terraria.wiki.gg (`#REDIRECT [[tgc:...]]`, comme les ~1000 du Fandom) pour les objets vanilla que
+  nos pages citent sans page : teintures, armures de chlorophyte, de tortue et de spectre de « Vanilla item recipes », plus
+  Glass Kiln, Gray Zapinator et Rope. Liens rouges laissés : ceux des navbox du Fandom (Lacelic Tonic, Lunar Kunai...), le
+  navbox des personnages sur Estranged Son (même liste que sur les autres pages d'ennemis), un projectile (Stratus Star).
 - **[validé 08/12] Retour de tests du 08/12** (wiki) :
   - Interwikis tgc, thm, soa marqués « Forward » (`iw_local`, Special:Interwiki) : MediaWiki ne suit une redirection
     vers un autre wiki que pour un préfixe local ; avant, Traveling Merchant affichait une page « Redirect page ».
