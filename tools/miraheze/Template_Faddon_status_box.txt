@@ -1,7 +1,7 @@
 <includeonly><div class="faddon-status faddon-status-{{{1|}}} faddon-origin-{{{origin|none}}}">{{#switch:{{#ifeq:{{{1|}}}|generic|generic|{{{origin|}}}}}
 |calamity='''From the Calamity Mod.''' This exists in the Calamity Mod and Calamity Faddon does not change it{{#if:{{{overview|}}}|; the details of this page come from the Fandom wiki and have not all been checked against the game}}.
 |modified='''From the Calamity Mod, changed.''' This exists in the Calamity Mod; Calamity Faddon changes it to match this page ({{{changes|}}}).
-|legacy='''Old Calamity content, brought back.''' This was in the Calamity Mod when the Fandom wiki was written and has been removed or reworked since; Calamity Faddon brings it back as it was then.{{#if:{{{fullonly|}}}| This old version is used in the Full Fandom [[Fandom Accuracy|mode]] only; in Calamity++, the current version of the Calamity Mod is kept.}}
+|legacy='''Old Calamity content, brought back.''' This was in the Calamity Mod when the Fandom wiki was written and has been removed or reworked since; Calamity Faddon brings it back as it was then.{{#if:{{{fullonly|}}}|&#32;This old version is used in the Full Fandom [[Fandom Accuracy|mode]] only; in Calamity++, the current version of the Calamity Mod is kept.}}
 |created='''Added by Calamity Faddon.''' This is not in the Calamity Mod: Calamity Faddon adds what this page describes.
 |#default={{#switch:{{{1|}}}
 |done='''In Calamity Faddon.''' The mod adds what this page describes.
