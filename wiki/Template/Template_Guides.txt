@@ -76,7 +76,8 @@
 |style="padding: 0.2em 0.5em" |<!--
 -->[[File:Adult Eidolon Wyrm map.png|22px|link=]] [[Guide:Adult Eidolon Wyrm strategies|Eidolon Wyrm (adult)]]{{•}}<!--
 -->[[Guide:The Fallen Ascended Master, Xeroc strategies|Xeroc]]{{•}}<!--
--->[[Guide:The Unimaginable Deity, Yald'xoroath strategies|Yald'xoroath]]
+-->[[Guide:The Unimaginable Deity, Yald'xoroath strategies|Yald'xoroath]]{{•}}<!--
+-->[[Guide:Purgatory Arbiter, Umbrus strategies|Umbrus]]
 |}
 
 <!-------------------- PROGRESSION GUIDES -------------------->

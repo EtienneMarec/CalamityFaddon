@@ -1,0 +1,35 @@
+'''[[Purgatory Arbiter, Umbrus|Umbrus]]''' is an Epilogue superboss, fought after the [[Boss Rush]]. It is summoned by using [[Genesis]] for three seconds: the weapon glows, then Umbrus falls from the sky.
+
+This guide describes the fight as it plays in the Calamity Faddon mod, in both [[Fandom Accuracy|modes]].
+
+== Terrain Preparation ==
+Umbrus becomes enraged, doubling its damage, if the player moves more than {{dv|150|150|150|110}} blocks from where the fight started.
+* A large sky arena centered on the summoning spot, with a few long rows of platforms.
+* The Chaos Constructs jump and crush: platforms give room to dodge them.
+
+== Gearing Up ==
+* Endgame gear: Umbrus has {{dv|3,750,440|5,630,000|7,120,500|9,331,000}} health.
+* Infinite or very long flight and a dash. Its attacks inflict Umbric Fumes (10 seconds on contact, explosions and the ray; 5 seconds for the rest).
+* Weapons that deal steady damage to a single target, and something for the Chaos Constructs.
+
+== The Fight ==
+On spawn, five rings of Nox Spikes close in on the player.
+=== Phase 1 ===
+It loops through four attacks: teleports that leave Nox Explosions; a telegraphed fall, with the paths of the Nox Spikes shown; a dash at the player shooting a wave of Nox Comets; Nox Rifts that fire Nox Blasts.
+* At {{dv|85%|90%|95%|100%}} health, it becomes invincible until three '''Chaos Constructs''' are defeated.
+* At {{dv|75%|80%|85%|90%}} health, it uses two phase 1 attacks at once.
+
+=== Phase 2 (below {{dv|60%|65%|70%|80%}} health) ===
+A dark veil covers the screen. It dashes three times after teleporting (trail of explosions), fires a fan of Nox Spikes from the side, rains comets while moving back and forth above the player, raises and lowers its hands from the screen corners while shooting spikes and Nox Fireballs, and circles the player shooting homing Nox Shards.
+* At {{dv|45%|50%|55%|80%}} health, one Chaos Construct (two in [[Death Mode]]) joins the fight and stays invincible until the end.
+* Below {{dv|10%|10%|10%|20%}} health, it fires the Nox Ray.
+
+== General Tips ==
+* Stay inside the arena at all times: its damage doubles outside.
+* The invincible Chaos Constructs teleport near the player if they are too far: keep moving and focus Umbrus.
+* As a superboss, Umbrus has no [[Taming]] method.
+
+{{Guides
+| show-main = yes
+| show-boss = yes
+}}
