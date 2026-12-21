@@ -48,6 +48,7 @@ The ceasing void must have the "calamity community remix" mod enabled as it does
 The Ceasing Void does not spawn on its own and requires the player to summon it by using the [[Kos Fragment]] in the [[Dungeon]].
 
 == Behavior ==
+{{dablink|For more elaborate strategies on defeating the Ceasing Void, see [[Guide:Ceasing Void strategies]].}}
 The Ceasing Void will constantly roll towards the player, accelerating until it hits a wall. It will jump to meet the player's elevation.
 
 In the For The Worthy seed, The Ceasing Void's placement in progression is changed to post-ML between Providence, The Profanity Goddess and The Devourer of Gods. In the aforementioned seed, Ceasing Void will spawn alongside each Rune of Kos boss with 123,472 horse power, 123,456,789 max life in classic mode and 8273x damage. each time you are hit by Ceasing Void in one of these fights, Ceasing Void gains 10x damage multiplicatively with no cap.

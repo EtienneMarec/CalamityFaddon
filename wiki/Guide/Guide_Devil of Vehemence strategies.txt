@@ -1,0 +1,31 @@
+'''[[Devil of Vehemence]]''' is an Epilogue [[boss]] of [[The Underworld]]. She is summoned by sacrificing a [[Vehement Prayer]] at the [[Altar of the Accursed]].
+
+This guide describes the fight as it plays in the Calamity Faddon mod, in both [[Fandom Accuracy|modes]].
+
+== Terrain Preparation ==
+During the fight, wings and mounts are disabled, and leaving the Underworld kills the player.
+* Build long rows of [[platform]]s close together across the Underworld, since you will only be able to jump.
+* Remove lava from the arena, and bring jump accessories.
+
+== Gearing Up ==
+* Endgame gear: she has {{dv|1,750,000|3,500,000|5,220,220|8,000,000}} health, 125 defense and 70% damage reduction.
+* The best ground mobility: [[Hermes Boots]] upgrades, a dash, several extra jumps.
+* Weapons that hit many targets, for the Calamity Lanterns.
+
+== The Fight ==
+She floats above the player with {{dv|10|12|15|20}} Calamity Lanterns in orbit. She and the lanterns attack together: homing Brimstone Darts, Brimstone Energy Spheres that burst into lightning, small Brimstone Deathrays fired downward, curving fireballs, bombs placed around the arena, dashes followed by shockwaves.
+* '''90% health''': she becomes invulnerable until the lanterns are destroyed.
+* '''60% health''': lightning starts striking the arena.
+* '''30% health''': invulnerable again until the lanterns and the Vehement Imps are destroyed.
+* '''15% health''': she pulls the player toward her.
+* '''1% health''': she throws herself at the player for 15 seconds, then explodes.
+
+== General Tips ==
+* Clear the lanterns quickly at 90% and 30%: nothing else matters while she is invulnerable.
+* In the last 15 seconds, keep running along the platforms.
+* She can be [[Taming|tamed]] instead of killed: hit her with 5 thrown [[Love Potion]]s ("throwing a love potion at her will make her blush").
+
+{{Guides
+| show-main = yes
+| show-boss = yes
+}}

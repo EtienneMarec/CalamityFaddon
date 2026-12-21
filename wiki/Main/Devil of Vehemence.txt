@@ -34,6 +34,7 @@
 The Devil of Vehemence does not spawn on its own and requires the player to sacrifice a [[Vehement Prayer]] at the [[Altar of the Accursed]] in the underworld, Once summoned, Wings and Mounts will be disabled.
 
 ==Behavior==
+{{dablink|For more elaborate strategies on defeating the Devil of Vehemence, see [[Guide:Devil of Vehemence strategies]].}}
 The Devil of Vehemence will normally hover above the player and slowly moves toward the players X-Position, Occasionally dashing or floating in place. She summons {{dv|10|12|15|20}} Calamity Lanterns that orbit around her during the fight and can preform A large variety of attacks. If you try to escape the underworld she instantly kills you.
 
 ==Attacks==

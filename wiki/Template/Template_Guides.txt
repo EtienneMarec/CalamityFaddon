@@ -60,6 +60,7 @@
 -->[[File:Ceaseless Void map.png|18px|link=]] [[Guide:Ceaseless Void strategies|Ceaseless Void]]{{•}}<!--
 -->[[File:Signus map.png|18px|link=]] [[Guide:Signus, Envoy of the Devourer strategies|Signus, Envoy of the Devourer]]{{•}}<!--
 -->[[Guide:Sigmund strategies|Sigmund]]{{•}}<!--
+-->[[Guide:Ceasing Void strategies|Ceasing Void]]{{•}}<!--
 -->[[File:Polterghast map.png|18px|link=]] [[Guide:Polterghast strategies|Polterghast]]{{•}}<!--
 -->[[Guide:The Starborn Moth strategies|The Starborn Moth]]{{•}}<!--
 -->[[File:Empyreon map.png|18px|link=]] [[Guide:Empyreon strategies|Empyreon]]{{•}}<!--
@@ -73,6 +74,7 @@
 -->[[File:Hypnos Mask.png|18px|link=]] [[Guide:XP-00 Hypnos strategies|XP-00 Hypnos]]{{•}}<!--
 -->[[Guide:Bizhaarim strategies|Bizhaarim]]{{•}}<!--
 -->[[Guide:Unstable Calamity strategies|Unstable Calamity]]{{•}}<!--
+-->[[Guide:Devil of Vehemence strategies|Devil of Vehemence]]{{•}}<!--
 -->[[File:Supreme Calamitas map.png|18px|link=]] [[Guide:Supreme Calamitas strategies|Supreme Calamitas]]
 |-
 

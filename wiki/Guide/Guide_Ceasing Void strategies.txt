@@ -1,0 +1,24 @@
+'''[[Ceasing Void]]''' is a post-[[Moon Lord]] [[boss]], called by using the [[Kos Fragment]] in the [[Dungeon]].
+
+This guide describes the fight as it plays in the Calamity Faddon mod, in both [[Fandom Accuracy|modes]].
+
+== Terrain Preparation ==
+The Ceasing Void rolls toward the player, speeding up until it slams into a wall, and jumps to reach the player's height.
+* A long corridor with walls at both ends works best: every wall it hits at full speed stops its run.
+* Fighting in the open lets it build up speed for a long time.
+
+== Gearing Up ==
+* Any post-Moon Lord gear. Its contact deals only 1 damage, but inflicts [[Distorted]].
+* Strong weapons: it has 123,648 health and 80% damage reduction.
+
+== The Fight ==
+The Ceasing Void only rolls and jumps. Each time it slams into a wall, it stops and starts again from zero: that is the moment to deal damage.
+
+== General Tips ==
+* Stand near a wall so that it crashes into it before reaching you.
+* It can be [[Taming|tamed]] instead of killed: make it slam into walls at full speed {{mode|20|10}} times.
+
+{{Guides
+| show-main = yes
+| show-boss = yes
+}}
