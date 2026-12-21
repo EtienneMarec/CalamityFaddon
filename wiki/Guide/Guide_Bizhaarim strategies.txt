@@ -1,0 +1,33 @@
+'''[[Twisted Tyrant, Bizhaarim|Bizhaarim]]''' is a post-[[Moon Lord]] [[boss]] that comes from the Distortion. He cannot be summoned: each day at midnight, if a player wears the full [[Auric Tesla armor]], there is a 30% chance that he comes out of a portal (5% once he has been defeated).
+
+This guide describes the fight as it plays in the Calamity Faddon mod, in both [[Fandom Accuracy|modes]].
+
+== Terrain Preparation ==
+Since he arrives at midnight near a player in Auric Tesla armor, the arena should be ready before night falls.
+* Build a wide platform arena where you usually stand at night, with several rows.
+* Do not plan to run: if the player gets more than 120 blocks away, time stops and he strikes for sure.
+
+== Gearing Up ==
+* [[Auric Tesla armor]] is required for him to appear; keep it on.
+* Endgame weapons: he has {{dv|100,000|200,000|280,000|320,000}} health and 80 defense.
+* Fast wings and a dash; something against [[Shadowflame]] helps.
+
+== The Fight ==
+Several of his attacks '''slow time''': nearby players move half as fast and the screen is tinted.
+* '''Dash and slashes''': he dashes at the player, then swings his sword three times.
+* '''Kunai teleports''': time slows, he teleports six times leaving motionless kunais, then snaps his fingers: time resumes and the kunais fly off.
+* '''Spinning blade''': he throws his sword behind the player, and it comes back spinning.
+* '''Teleport slashes''': time slows and he teleports next to the player six times, swinging each time.
+* '''Devastation Ray''': a charged ray that leaves Shadowflames on the blocks it crosses for 10 seconds.
+
+When defeated, he falls to his knees, speaks, then leaps into the sky, leaving his loot.
+
+== General Tips ==
+* During the kunai teleports, note where each kunai stops: they all fly toward you when time resumes.
+* Move away from the Devastation Ray's line before it fires, and avoid the burning blocks afterwards.
+* Bizhaarim can be [[Taming|tamed]] instead of killed: offer him his revenge on the sharks by placing {{mode|10|5}} [[Shark Fin]]s on the ground near him.
+
+{{Guides
+| show-main = yes
+| show-boss = yes
+}}

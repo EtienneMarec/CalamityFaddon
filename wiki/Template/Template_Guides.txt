@@ -68,6 +68,7 @@
 -->[[File:Yharon map.png|18px|link=]] [[Guide:Jungle Dragon, Yharon strategies|Jungle Dragon, Yharon]]{{•}}<!--
 -->[[File:Draedon Mask.png|18px|link=]] [[Guide:Exo Mechs strategies|Exo Mechs]]{{•}}<!--
 -->[[File:Hypnos Mask.png|18px|link=]] [[Guide:XP-00 Hypnos strategies|XP-00 Hypnos]]{{•}}<!--
+-->[[Guide:Bizhaarim strategies|Bizhaarim]]{{•}}<!--
 -->[[File:Supreme Calamitas map.png|18px|link=]] [[Guide:Supreme Calamitas strategies|Supreme Calamitas]]
 |-
 
