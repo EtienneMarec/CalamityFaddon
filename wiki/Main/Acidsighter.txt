@@ -19,6 +19,7 @@ Defeating it will unlock the [[Acid Rain]] [[Events|event]].
 The Acidsighter does not spawn on its own, and requires the player to summon it with the [[Poisoned Sclera]]. It must be summoned in the [[Sulphurous Sea]] during the [[Night]].
 
 ==Behavior==
+{{dablink|For more elaborate strategies on defeating the Acidsighter, see [[Guide:Acidsighter strategies]].}}
 The Acidsighter has three phases, each of which has its own attack pattern and AI. It will progress through these phases as it loses health.
 
 It becomes enraged if the player leaves the Sulphurous Sea or [[Ocean]], or if it becomes daytime, increasing its movement speed and attack rate. The effects will stack if the boss is both outside of the Sulphurous Sea or Ocean and it is daytime.

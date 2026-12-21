@@ -1,0 +1,37 @@
+'''[[Acidsighter]]''' is a pre-[[Hardmode]] [[boss]], a giant [[Demon Eye]] poisoned by the [[Sulphurous Sea]]. It is summoned with the [[Poisoned Sclera]] in the Sulphurous Sea at night.
+
+This guide describes the fight as it plays in the Calamity Faddon mod, in both [[Fandom Accuracy|modes]].
+
+== Terrain Preparation ==
+The Acidsighter is enraged outside of the Sulphurous Sea and the [[Ocean]], and during the day; both stack. Fight it on the coast, at night.
+* Build a wide platform arena above the beach of the Sulphurous Sea or the Ocean, with two or three rows.
+* Stay out of the sulphuric water, and start the fight early in the night.
+
+== Gearing Up ==
+* Gear from the [[Desert Scourge]] or [[Eye of Cthulhu]]: [[Victide armor]] works well near the sea.
+* Weapons that hit several targets, against the Mutated Eyes.
+* A movement accessory such as [[Hermes Boots]] or a [[Cloud in a Bottle]].
+* Something against [[Irradiated]], which its contact inflicts for 3 seconds.
+
+== The Fight ==
+The Acidsighter has {{dv|4,000|6,200|8,760}} health and three phases, each with its own list of attacks played in turn.
+=== Phase 1 ===
+* It hovers above the player while calling Mutated Eyes, then charges three times.
+* Acid Bombs split into six Acid Shots; Teeth Bombs split into three homing teeth.
+* Below {{dv|65%|70%|75%}} health, it sometimes circles the player before charging.
+
+=== Phase 2 (below {{dv|50%|55%|60%}} health) ===
+It roars, glows green and calls 4 or 5 Mutated Eyes. Its charges now burst into Acid Shots and leave a trail of Acid Bombs; it also chases the player while calling more eyes.
+
+=== Phase 3 (below {{dv|30%|40%|45%}} health) ===
+It roars again and deals 25% more damage. It performs a fast chain of dashes leaving Acid Bombs, chases the player while firing Teeth Bombs, and fires Mutated Clusters that burst into Mutated Eyes. In [[Expert Mode]], it also charges while breathing Acid Venom.
+
+== General Tips ==
+* Kill the Mutated Eyes as they come: in [[Revengeance Mode]] they shoot Acid Shots below 55% health.
+* Dodge charges vertically: the Acid Shots from its bursts fall with gravity.
+* The Acidsighter can be [[Taming|tamed]] instead of killed: keep it in the clean Ocean (not the Sulphurous Sea) for 20 seconds in total.
+
+{{Guides
+| show-main = yes
+| show-boss = yes
+}}

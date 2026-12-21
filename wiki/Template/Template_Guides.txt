@@ -13,6 +13,7 @@
 -->[[File:Wulfrum Excavator map.png|18px|link=]] [[Guide:Wulfrum Excavator strategies|Wulfrum Excavator]]{{•}}<!--
 -->[[File:Desert Scourge map.png|22px|link=]] [[Guide:Desert Scourge strategies|Desert Scourge]]{{•}}<!--
 -->[[Guide:Grand Thunder Cnidrion strategies|Grand Thunder Cnidrion]]{{•}}<!--
+-->[[Guide:Acidsighter strategies|Acidsighter]]{{•}}<!--
 -->[[File:Crabulon map.png|20px|link=]] [[Guide:Crabulon strategies|Crabulon]]{{•}}<!--
 -->[[File:Hive Mind map.png|18px|link=]] [[Guide:The Hive Mind strategies|The Hive Mind]]{{•}}<!--
 -->[[File:Perforator Hive map.png|18px|link=]] [[Guide:The Perforators strategies|The Perforators]]{{•}}<!--
