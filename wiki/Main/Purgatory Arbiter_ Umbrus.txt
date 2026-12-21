@@ -50,7 +50,6 @@ Umbrus does not spawn on its own and requires the player to summon it with [[Gen
 Umbrus can be fought in any biome at any time.
 
 ==Behavior==
-{{dablink|For strategies on defeating Umbrus, see [[Guide:Purgatory Arbiter, Umbrus strategies]].}}
 Umbrus both deals and takes 25% more damage if a [[Rock]] is placed in the world.
 
 Umbrus has 2 phases:

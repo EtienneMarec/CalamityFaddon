@@ -86,7 +86,7 @@
 -->[[Guide:Destroyer of Sanity strategies|Destroyer of Sanity]]{{•}}<!--
 -->[[Guide:The Fallen Ascended Master, Xeroc strategies|Xeroc]]{{•}}<!--
 -->[[Guide:The Unimaginable Deity, Yald'xoroath strategies|Yald'xoroath]]{{•}}<!--
--->[[Guide:Purgatory Arbiter, Umbrus strategies|Umbrus]]{{•}}<!--
+-->[[Guide:Umbrus strategies|Umbrus]]{{•}}<!--
 -->[[Guide:Exodygen strategies|Exodygen]]
 |}
 
