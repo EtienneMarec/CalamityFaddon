@@ -6,7 +6,6 @@
 | damage = 690
 | knockback = 9.9
 | use = 8
-| type = Weapon
 | alternate fire damage = 2760
 | alternate fire knockback = 39.6
 | alternate fire use = 40

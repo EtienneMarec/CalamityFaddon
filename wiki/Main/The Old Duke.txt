@@ -1,4 +1,4 @@
-{{historical content}}{{npc infobox
+{{historical content}}<section begin="npc infobox" />{{npc infobox
 | name = The Old Duke
 | type = Boss
 | environment = Sulphurous Sea
@@ -46,7 +46,7 @@
 | hardmode = yes
 | postml = yes
 | listexclude = yes 
-}}<section end=npc infobox />
+}}<section end="npc infobox" />
 [[File:Old Duke Trophy.png]] <big>''"The mutant terror of the seas was not alone..."''</big> [[File:Old Duke Trophy.png]]
 
 '''The Old Duke''' was a Godseeker Mode [[boss]] that could be fought in the [[Sulphurous Sea]] [[biome]] at any point in the game, but was intended to be fought after defeating [[Polterghast]]. It was later removed from the mod for not fitting the direction development was headed, instead becoming a reskin for [[Duke Fishron]] when summoned in the Sulphurous Sea,

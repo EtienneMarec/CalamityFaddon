@@ -10,8 +10,6 @@
 | stack = 1
 | hardmode = yes
 | postml = yes
-| hardmode = yes
-| postml = yes
 | image2 = PiezoelectricityBar.png
 | image2caption = Piezoelectricity Meter
 }}

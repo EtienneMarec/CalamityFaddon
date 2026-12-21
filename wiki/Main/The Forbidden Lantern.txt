@@ -1,5 +1,5 @@
 {{addon|Calamity: Tales of the Aquatic}}
-<section begin=npc infobox />{{Npc infobox
+<section begin="npc infobox" />{{Npc infobox
 | imagealt = [[File:The Forbidden Lantern.png]]
 | type = Boss
 | environment = Sunken Sea
@@ -28,7 +28,7 @@
 | vulnerable1 = Stab
 | vulnerable2 = Smash
 | vulnerable3 = Bomb
-}}<section end="npc" infobox="" />
+}}<section end="npc infobox" />
 [[File:The Forbidden Lantern Trophy.png]] <big> ''"A false god the Sunken Sea blindly worships..."'' </big> [[File:The Forbidden Lantern Trophy.png]]
 
 The '''Forbidden Lantern''' (Japanese: 禁断のランタン ''Kindan no rantan''​) is a [[Hardmode]] [[Challenges|boss]], which is intended to be fought after defeating all 3 [[mechanical bosses]].

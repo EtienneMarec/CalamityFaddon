@@ -1,4 +1,4 @@
-<section begin="npc" infobox="" />{{npc infobox
+<section begin="npc infobox" />{{npc infobox
 | name = Monstro
 | type = Boss
 | imagealt = [[File:Boss_Monstro_ingame.png]]
@@ -33,7 +33,7 @@
 | killed = NPC_Killed_19.wav
 | sound = NPC_Hit_20.wav
 | soundtext = Projectiles
-}}<section end="npc" infobox="" />[[File:Monstro Trophy.png|32x32px]] <big> ''"An anomaly from another world, brought forth by your meddling."'' </big> [[File:Monstro Trophy.png|32x32px]]
+}}<section end="npc infobox" />[[File:Monstro Trophy.png|32x32px]] <big> ''"An anomaly from another world, brought forth by your meddling."'' </big> [[File:Monstro Trophy.png|32x32px]]
 
 '''Monstro''' (Japanese: モンスター ''Monsutā'') is a [[Pre-Hardmode]] [[boss]] that can be fought [[Underground]]. A massive blob of flesh, Monstro prefers to throw his weight around in battle, dealing devastating damage to any players caught beneath his slam attacks and wreaking havoc with his blood barrages.
 

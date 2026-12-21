@@ -1,5 +1,4 @@
 {{guide header|latest=1.5.0.004}}
-{{#lst:Exo Mechs|npc infobox}}
 
 The '''[[Exo Mechs]]''' are one of the final Post-[[Moon Lord]] bosses that you will face in your playthrough. The mechs are summoned by using the fully-upgraded form of [[The Codebreaker]].
 

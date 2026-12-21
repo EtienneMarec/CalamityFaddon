@@ -1,5 +1,5 @@
 {{Addon|Polyphemalus}}
-<section begin=npc infobox />{{npc infobox
+<section begin="npc infobox" />{{npc infobox
 | imagealt = [[File:Polyphemalus.webp|350px]]
 | name = Polyphemalus
 | type = Boss
@@ -34,7 +34,7 @@
 | custom|{{item|Polypebral Shield|note=(When Shield of Cthulhu is equpped as active dash)|wrap=y}}|{{dv|100%}} 
 | listexclude = yes
 | boxwidth = 30em
-}}<section end="npc" infobox="" />
+}}<section end="npc infobox" />
 
 '''Polyphemalus''' (Japanese: ポリフェマルス ''Porifemarusu'') is a [[Hardmode]] [[Boss|boss]]. Each of the four eyes has a different coloured iris (1 grey, 1 green, 1 blue and 1 red), each corresponding with their attacks. While this boss is able to be summoned after the Mechanical Bosses, it is intended to be fought after [[Plantera]] and [[Calamitas]] have been defeated.
 

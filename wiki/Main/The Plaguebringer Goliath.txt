@@ -1,4 +1,4 @@
-<section begin=npc infobox />{{npc infobox
+<section begin="npc infobox" />{{npc infobox
 | type = Boss
 | name = The Plaguebringer Goliath
 | imagealt = <Tabber>
@@ -107,7 +107,7 @@ Mucormycotic =[[File:The Plaguebringer Goliath (Mucormycotic).png|300px]] {{fant
 | sound7text = Phase Transition
 | hardmode = yes
 | boxwidth = 24em
-}}<section end="npc" infobox="" />
+}}<section end="npc infobox" />
 [[File:Plaguebringer Goliath Trophy.png]] <big>''"A horrific amalgam of steel, flesh, and infection."'' </big> [[File:Plaguebringer Goliath Trophy.png]]
 {{distinguish|Plaguebringer|a related [[mini boss]]}}
 

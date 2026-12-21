@@ -5284,6 +5284,17 @@
     "Unholy"
    ]
   },
+  "Amazon Prime": {
+   "resistant": [
+    "Holy",
+    "Fire",
+    "Machine"
+   ],
+   "vulnerable": [
+    "Magic",
+    "Dark"
+   ]
+  },
   "Amazon": {
    "resistant": [
     "Holy",

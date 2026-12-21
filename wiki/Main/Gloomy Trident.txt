@@ -10,7 +10,6 @@
 | use = 20
 | velocity = 30
 | rare = 13
-| auto = yes
 | postml = yes
 | tooltip = Fires out Black Pearls for the first 2 swings, then creates a strong maelstrom upon thrusting.<br/>
 Slowly generates rage while held<br/>

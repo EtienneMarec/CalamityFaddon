@@ -1,4 +1,4 @@
-<section begin=npc infobox/>
+<section begin="npc infobox" />
 {{npc infobox
 | name = The Fabricational Quartet
 | type = Boss
@@ -36,7 +36,7 @@
 | boxwidth = 30em
 | Yharim Bar|{{dv|6-8|7-9|9-11}}|100% {{fantag|Calamity: Community Remix}}
 }}
-<section end="npc" infobox="" />
+<section end="npc infobox" />
 {{dablink|If you were looking for something other than the boss, see [[Exo Mechs]].}}
 
 [[File:The Exo Mechs (Lore).png]] <big> ''"The fruits of masterful craftsmanship and optimization, created only with the objective to destroy."''</big> [[File:The Exo Mechs (Lore).png]]
@@ -210,7 +210,6 @@ Once summoned, Draedon will allow the player to choose an Exo Mech that will be 
 | duration = 4 seconds (Tesla Sphere)
 | immune1 = Confused
 | immune2 = Pearl Aura
-| hurt = NPC_Hit_4.wav
 | hurt = ExoHit1.wav, ExoHit2.wav, ExoHit3.wav, ExoHit4.wav
 | killed = ExoDeath.wav
 | soundtext = Orb Shot

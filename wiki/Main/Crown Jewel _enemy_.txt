@@ -1,5 +1,5 @@
 {{revengeance mode only}}
-<section begin=npc infobox />
+<section begin="npc infobox" />
 {{npc infobox
 | name = Crown Jewel
 | type = Flying Enemy
@@ -19,7 +19,7 @@
 | resistant2 = Slash
 | vulnerable1 = Stab
 | vulnerable2 = Smash
-}}<section end=npc infobox />
+}}<section end="npc infobox" />
 
 {{dablink|This page is about the boss servant. For the covering, see [[Crown Jewel]].}}
 

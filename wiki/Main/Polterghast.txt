@@ -1,4 +1,4 @@
-<section begin=npc infobox />
+<section begin="npc infobox" />
 {{infobox wrapper
 |{{npc infobox
 | name = Poltergaster
@@ -148,7 +148,7 @@ Green=[[File:Necroghast (green).png]]
 | sound2 = Item_125.wav
 | sound2text = Charge
 }}
-}}<section end=npc infobox />
+}}<section end="npc infobox" />
 {{distinguish|Poltergeist|a vanilla enemy}}
 [[File:Polterghast_Trophy.png|25px]] <big> ''"Long-dead prisoners seek their zealous revenge..."'' </big> [[File:Polterghast_Trophy.png|25px]]
 

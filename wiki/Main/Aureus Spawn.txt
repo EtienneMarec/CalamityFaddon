@@ -1,4 +1,4 @@
-<section begin=npc infobox />
+<section begin="npc infobox" />
 {{npc infobox
 | name = Aureus Spawn
 | type = Flying Enemy
@@ -26,7 +26,7 @@
 | vulnerable2 = Water
 | resistant1 = Poison
 | resistant2 = Magic
-}}<section end=npc infobox />
+}}<section end="npc infobox" />
 
 The '''Aureus Spawn''' is a  [[Hardmode]] [[Enemies#Boss Servants|boss servant]] that is summoned by [[Astrum Aureus]]. Upon initially spawning, it floats towards the player, firing homing Astral Crystals and occasionally teleports to some location near the player.
 

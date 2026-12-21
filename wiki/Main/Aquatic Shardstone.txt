@@ -10,7 +10,6 @@
 | proj = Shadow Shatter.png
 | projcaption = Shadow Shatter
 | element1 = water
-| element2 = slash
 | element2 = electricity
 }}
 |{{item drops infobox

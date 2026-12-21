@@ -1,4 +1,4 @@
-<section begin="npc" infobox="" />{{npc infobox
+<section begin="npc infobox" />{{npc infobox
 | name = Pathogen
 | type = Boss
 | imagealt = [[File:Pathogen.png]]
@@ -32,7 +32,7 @@
 | killed = NPC_Killed_15.wav
 | sound = Item_28.wav
 | soundtext = Projectiles
-}}<section end="npc" infobox="" />
+}}<section end="npc infobox" />
 
 '''Pathogen''' (Japanese: 病原体 ''Byōgen-tai'') is a [[Hardmode]] [[boss]] that is fought during the [[Blood Moon]], and part of the [[Elemental route]]. It is also fought during [[Genesis (event)|Genesis]].
 

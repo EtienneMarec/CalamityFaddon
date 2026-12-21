@@ -1,4 +1,4 @@
-<section begin="npc" infobox="" />{{npc infobox
+<section begin="npc infobox" />{{npc infobox
 | name = The Wall of Gifts
 | imagealt = [[File:Wall_of_Gifts.png]]
 | type = Boss
@@ -61,5 +61,5 @@ If you had named your player: HoHoHo, Santa Claus, or PresentsForAll 10 more pre
 {{Master Template Characters
 | show-main = yes
 | show-boss = yes
-}}
+}}<section end="npc infobox" />
 [[zh:瘟疫使者歌莉娅]]

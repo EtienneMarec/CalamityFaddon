@@ -18,7 +18,6 @@
 | use = 9
 | buff = PW-MK1 (buff)| bufflink = no
 | bufftip = Predictable.
-| hardmode = yes
 | proj = Scorched Earth Rocket.gif
 | projcaption = Mini Missile
 | proj2 = crimsonmine.gif

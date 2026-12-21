@@ -1,4 +1,4 @@
-<section begin="npc" infobox="" />{{npc infobox
+<section begin="npc infobox" />{{npc infobox
 | name = Necron
 | image = Necron.png
 | type = Boss
@@ -38,4 +38,4 @@ TBA
 {{Master Template Characters
 | show-main = yes
 | show-boss = yes
-}}
+}}<section end="npc infobox" />

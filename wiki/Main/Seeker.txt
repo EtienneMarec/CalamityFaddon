@@ -26,9 +26,6 @@ It will start by creating portals around the player and having the devourer of d
 | listexclude = yes
 | boxwidth = 29em
 
-| hardmode = yes
-| immuneall = yes
-| postml = yes
 | money = {{value|0|0|0|0|999}}{{value|9999}}
 |group|Drop
 |Creation Bars|10-30|100%

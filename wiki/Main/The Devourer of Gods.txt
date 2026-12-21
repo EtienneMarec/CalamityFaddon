@@ -1,4 +1,4 @@
-<section begin=npc infobox />
+<section begin="npc infobox" />
 {{infobox wrapper
 |{{npc infobox
 | type = Boss
@@ -75,7 +75,7 @@
 | boxwidth = 29em
 }}
 }}{{Addon|Fargo’s Souls DLC (Fargo Souls Mod x Calamity)}}
-<section end="npc" infobox="" />
+<section end="npc infobox" />
 {{dablink|This article is about the fishing rod. For the godseeker mode boss with a similar name, see [[The Devourer of Cods]].}}
 
 [[File:Devourer_of_Gods_Trophy.png]] <big> ''"You are no god... but I shall feast upon your meat regardless! "'' </big> [[File:Devourer_of_Gods_Trophy.png]]

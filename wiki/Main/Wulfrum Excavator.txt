@@ -1,4 +1,4 @@
-<section begin=npc infobox />{{npc infobox
+<section begin="npc infobox" />{{npc infobox
 | name = Wulfrum Excavator
 | type = Boss
 | type2 = Burrowing Enemy
@@ -41,7 +41,7 @@ Supercharged =[[File:Wulfrum Excavator (supercharged).png|400px]]
 | killed = Item_14.wav
 | sound = Item_33.wav
 | soundtext = Laser
-}}<section end=npc infobox />
+}}<section end="npc infobox" />
 [[File:Wulfrum Excavator Trophy.png]] <big>''"The first big project of the legendary weaponsmith, Draedon.”''</big> [[File:Wulfrum Excavator Trophy.png]]
 
 The '''Wulfrum Excavator''' (Japanese: ウルフルム掘削機 ''Urufurumu kussaku-ki'') is a [[Pre-Hardmode]] [[boss]]. It is intended to be the first boss alongside [[The Inventors]] that the player fights, even before the [[King Slime]].

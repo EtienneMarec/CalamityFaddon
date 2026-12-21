@@ -1,4 +1,4 @@
-<section begin=npc infobox />
+<section begin="npc infobox" />
 {{infobox wrapper
 |{{npc infobox
 | name = The Hive Mind
@@ -70,7 +70,7 @@
 | sound = Roar_0.wav,EoC_Expert_Roar.wav
 | soundtext = Roar
 }}
-}}<section end=npc infobox />
+}}<section end="npc infobox" />
 [[File:Hive Mind Trophy.png|25px]] <big>''"A mound of rotting biomass"''</big> [[File:Hive Mind Trophy.png|25px]]
 
 '''The Hive Mind''' (Japanese: 集合意識 ''Shūgō ishiki'') is a [[Pre-Hardmode]] [[boss]] unlocked after defeating [[The Inventors]]. The Hive Mind is fought in [[The Corruption]], and has an immobile first phase and a floating second phase.

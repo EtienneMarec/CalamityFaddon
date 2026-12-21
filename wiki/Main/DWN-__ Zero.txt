@@ -1,4 +1,4 @@
-{{infobox wrapper
+<section begin="npc infobox" />{{infobox wrapper
 |{{npc infobox
 | name = DWN-∞, Zero
 | type = Superboss
@@ -38,7 +38,7 @@
 | image2caption = Map Icon
 | boxwidth = 26em
 }}
-}}<section end=npc infobox/>
+}}<section end="npc infobox" />
 
 '''''"I understand everything, now... My mind has become so clear. This is who I truly am..."'''''
 

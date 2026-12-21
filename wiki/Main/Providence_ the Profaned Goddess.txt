@@ -1,4 +1,4 @@
-<section begin=npc infobox />{{npc infobox
+<section begin="npc infobox" />{{npc infobox
 | name = Providence
 | type = Boss
 | imagealt = <Tabber>
@@ -87,7 +87,7 @@ Night Form=[[File:Providence, the Profaned Goddess (night).png|300px]]
 | hardmode = yes
 | postml = yes
 | boxwidth = 26em
-}}<section end="npc" infobox="" />
+}}<section end="npc infobox" />
 [[File:Providence_Trophy.png|25px]] <big>''"Nah, I'd tap<s>.</s>.." -LeKewlDude''</big> [[File:Providence_Trophy.png|25px]]
 
 '''Providence, the Profaned Goddess''' (Japanese: プロビデンス、冒涜の女神 Purobidensu, bōtoku no megami), is a Godseeker Mode [[boss]] fought in either [[The Hallow]] or [[The Underworld]] biomes..

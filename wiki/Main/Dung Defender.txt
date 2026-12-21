@@ -1,4 +1,4 @@
-<section begin="npc" infobox="" />{{npc infobox
+<section begin="npc infobox" />{{npc infobox
 |health = 700 / 750 / 800 / 850 / 900<br/>
 ([[Nail]] upgrades 0/1/2/3/4)
 |drops = [[Defender's Crest]]<br/>
@@ -18,7 +18,7 @@ Dung Defender Stagger.png|Staggered
 |Skilled combatant living at the heart of the Waterways. Assails intruders with balls of compacted dung.<hr/>
 Fighting for 'honour', or for 'loyalty'... you may as well be fighting for dust. If you want to kill, do it for your own sake. That is the nature of a true Hunter.
 |Hr = Bestiary
-}}<section end="npc" infobox="" />
+}}<section end="npc infobox" />
 
 The <b>Dung Defender</b> is one of the main [[Bosses (Hollow Knight)|bosses]] in [[Calamity Mod Wiki|Calamity Mod]]. This champion of the past defends the access to [[Isma's Grove]]. The [[White Defender]] is his dream variant.
 

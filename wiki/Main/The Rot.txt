@@ -1,4 +1,4 @@
-<section begin=npc infobox />{{npc infobox
+<section begin="npc infobox" />{{npc infobox
 | name = The Rot
 | type = Boss
 | imagealt = <Tabber>
@@ -36,7 +36,7 @@ Normal = [[File:The_rot.png]]
 | killed = NPC_Killed_15.wav
 | sound = Item_28.wav
 | soundtext = Projectiles
-}}{{Addon|Fargo’s Souls DLC (Fargo Souls Mod x Calamity)}}<section end=npc infobox />
+}}{{Addon|Fargo’s Souls DLC (Fargo Souls Mod x Calamity)}}<section end="npc infobox" />
  <big> ''"A God's demise."'' </big>
 
 

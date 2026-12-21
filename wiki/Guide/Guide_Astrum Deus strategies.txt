@@ -1,5 +1,5 @@
 {{guide header|latest=1.4.5.007}}
-{{#lst:Astrum Deus|npc infobox}}
+{{#lst:Astral Deus|npc infobox}}
 
 '''[[Astrum Deus]]''' is a late [[Hardmode]] [[boss]] that can be fought after the [[Lunatic Cultist]] in order to gain access to [[Astral Ore]]. Astrum Deus is summoned by using a [[Titan Heart]] on an [[Astral Beacon]] at night. For future battles after the first defeat, Astrum Deus may be summoned using a [[Starcore]] on an Astral Beacon at night instead.
 

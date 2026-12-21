@@ -1,6 +1,6 @@
 {{Addon|Calamity: Community Remix}}
 
-<section begin="npc" infobox="" />{{npc infobox
+<section begin="npc infobox" />{{npc infobox
 | name = Vision of the Tyrant
 | image = Vision of the Tyrant.png
 | type = Superboss
@@ -29,7 +29,7 @@
 | vulnerable2 = Holy
 | resistant1 = Poison
 | boxwidth = 24em
-}}<section end=npc infobox />
+}}<section end="npc infobox" />
 
 '''Vision of the Tyrant''' (Japanese: 暴君のビジョン ''Bōkun no bijon'') is a large ghastly Epilogue [[Superbosses|Superboss]] that is fought at the end of the [[Challenge Rush]]. It cycles between a variety of different buffed AIs, along with utilizing Boss Rush’s curses for more unique attacks. It drops the [[Rock]] and [[Genesis]] upon death, along with the amount of [[Klepticoin]]s the player should be rewarded with based on their active Curses.
 

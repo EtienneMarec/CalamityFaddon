@@ -1,6 +1,6 @@
 {{Addon|Buh Deez}}
 
-<section begin=npc infobox />
+<section begin="npc infobox" />
 {{npc infobox
 | name = Poobis Prime
 | type = Superboss
@@ -33,7 +33,7 @@
 | soundtext = Death Laser
 | sound2 = Item_104.wav
 | sound2text = Signal Beam
-|image=Poobis.png}}<section end=npc infobox />
+|image=Poobis.png}}<section end="npc infobox" />
 
 '''Poobis Prime''' is a NECESSARY OR DEATH [[Challenges|Godseeker]] [[Superbosses|Superboss]] intended to be fought Post-Nameless. It serves as the "True" form of Poobisthulu and so it do be like the same, but vast differences in others.
 

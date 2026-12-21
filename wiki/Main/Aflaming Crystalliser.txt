@@ -12,13 +12,13 @@
 | velocity = 10
 | tooltip = Casts burning amethyst orbs that shoot crystals
 | debuff = On Fire!
-| debuffduaration = 8 seconds
+| debuffduration = 8 seconds
 | proj = AmethystOrb.png
 | projcaption = Burning Amethyst Orb
 | proj2 = OrbCrystal.png
-| projcaption2 = Orb Crystal
-| proj2 = ShatCrystal.png
-| projcaption2 = Crystal Shard
+| proj2caption = Orb Crystal
+| proj3 = ShatCrystal.png
+| proj3caption = Crystal Shard
 | element1 = Fire
 }}
 

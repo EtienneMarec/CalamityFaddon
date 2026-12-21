@@ -1,4 +1,4 @@
-<section begin=npc infobox />{{npc infobox
+<section begin="npc infobox" />{{npc infobox
 | name = Birdest Up, Kulu-Yharon-Ku
 | imagealt = [[File:Kulu_yharon.png|280px]]
 | type = Boss
@@ -36,7 +36,7 @@
 | hardmode = yes
 | postml = yes
 | boxwidth = 24em
-}}<section end=npc infobox />
+}}<section end="npc infobox" />
 [[File:Yharon_Trophy.png|25px]] <big> ''"You guys are watching Bird Up, the worst show on television!"'' </big> [[File:Yharon_Trophy.png|25px]]
 
 '''Birdest Up, Kulu-Yharon-Ku''' (Japanese: クルルイハロンク (プリックバード) ''Kururuiharonku (purikkubādo)'') is a major [[boss]] fought in the [[Desert]]. Despite being categorized as a pre-Hardmode boss, Kulu-Yharon-Ku is not meant to be fought until well into the Epilogue. The player should not summon the boss beforehand as they will die almost immediately without adequate protection.

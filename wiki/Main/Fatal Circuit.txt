@@ -1,4 +1,4 @@
-<section begin="npc" infobox="" />{{npc infobox
+<section begin="npc infobox" />{{npc infobox
 | name = Fatal Circuit
 | type = Boss
 | imagealt = [[File:Brain_guy.png]]
@@ -33,7 +33,7 @@
 | resistant2 = Radioactive
 | resistant3 = Poison
 | resistant4 = Machine
-}}<section end="npc" infobox="" />
+}}<section end="npc infobox" />
 The '''Fatal Circuit''' (Japanese: 催眠術にかかった魔女パンドラ ''Chimei-tekina kairo'') is a [[tgc:Hardmode|Hardmode]] [[Bosses|boss]] that can be fought after [[Plantera]] has been defeated. 
 
 Defeating the Fatal Circuit causes [[Aegisalt Ore]], [[Ferozium Ore]], and [[Violium Ore]] to generate in the Ice biome.

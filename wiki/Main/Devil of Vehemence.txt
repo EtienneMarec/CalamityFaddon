@@ -1,4 +1,4 @@
-<section begin=npc infobox />{{npc infobox
+<section begin="npc infobox" />{{npc infobox
 | type = Boss
 | name = Devil of Vehemence
 | imagealt = [[File:Devil of Vehemence.png|320px]]
@@ -25,7 +25,7 @@
 | vulnerable1 = Water
 | vulnerable2 = Holy
 | vulnerable3 = Stab
-}}<section end=npc infobox />
+}}<section end="npc infobox" />
 [[File:Devil of Vehemence Trophy.png|25px]] <big>''"The Manifestation of Pure Vehemence"''</big> [[File:Devil of Vehemence Trophy.png|25px]]
 
 '''The Devil of Vehemence''' is an Epilogue Mode [[boss]]. Defeating it unlocks the [[Seal of Vehemence]].

@@ -1,4 +1,4 @@
-<section begin=npc infobox />{{npc infobox
+<section begin="npc infobox" />{{npc infobox
 | name = Garon
 | imagealt = [[File:Garon.png|280px]]
 | type = Boss
@@ -63,7 +63,7 @@
 | hardmode = yes
 | postml = yes
 | boxwidth = 24em
-}}<section end=npc infobox />
+}}<section end="npc infobox" />
 [[File:Garon_Trophy.png|25px]] <big> ''"The loyal guardian of the Dark Sea"'' </big> [[File:Garon_Trophy.png|25px]]
 
 '''Garon''' (Japanese: ファイヤー ''Acid'') is a major [[boss]] fought in the [[Baron Strait]]. He is intended to be fought after [[The Devourer of Gods]]. The player should be well equipped and prepared before summoning him as the boss is incredibly challenging.

@@ -1,4 +1,4 @@
-<section begin=npc infobox />
+<section begin="npc infobox" />
 {{npc infobox
 | name = Profaned Guardians
 | type = Boss
@@ -19,7 +19,7 @@
 | immune3 = Holy Flames
 | immune4 = Moon Burnt
 | boxwidth = 25em
-}}<section end=npc infobox />
+}}<section end="npc infobox" />
 [[File:The Profaned Guardians (Lore).png|size=25px]] <big>''"A swarm of enraged, miscreant meatballs that serve the Profaned Goddess"''</big> [[File:The Profaned Guardians (Lore).png|size=25px]]
 
 The '''Profaned Guardians''' (Japanese: 冒涜の守護者 ''Bōtoku no gādian'') are a group of Godseeker Mode [[Boss|bosses]] fought either in [[The Hallow]] or [[The Underworld]]. They need to be killed in order to obtain the [[Profaned Core]], used to summon [[Providence, the Profaned Goddess]], and each Guardian also drops a special respective "Relic" item.

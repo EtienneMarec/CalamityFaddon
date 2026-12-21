@@ -1,6 +1,6 @@
 {{stub}}
 {{addon|Deimos, the Starborn Princess}}
-<section begin="npc" infobox="" />
+<section begin="npc infobox" />
 {{infobox wrapper
 |{{npc infobox
 | type = Boss| name = The Starborn Moth
@@ -12,7 +12,6 @@
 | environment2 = Space 
 | defense = 50 
 | dr = 30 
-| knockback = 100 
 | debuff = Holy Flames 
 | debufftip = Dissolving from holy light 
 | debuffchance = 100% 
@@ -57,7 +56,6 @@
 | environment2 = Space 
 | defense = 50 
 | dr = 30 
-| knockback = 100 
 | debuff = Embers of Duality 
 | debufftip = Celestial voids are manifesting around you; defense and damage reduction reduced
 | debuffchance = 100% 
@@ -96,7 +94,7 @@
 | sound2 = dd2_win_scene.wav
 | sound2text = Killed
 }}
-}}<section end="npc" infobox="" />
+}}<section end="npc infobox" />
 
 
 {{dablink|This article is about the post-Moon Lord boss. For the NPC, see [[Starborn Princess]].}}

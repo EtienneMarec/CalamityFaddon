@@ -1,6 +1,6 @@
 {{Addon|Fargo’s Souls DLC (Fargo Souls Mod x Calamity)}}
 
-<section begin="npc" infobox="" />
+<section begin="npc infobox" />
 {{npc infobox
 | name = Goozma
 | type = Boss
@@ -61,7 +61,7 @@ Unfulfilled=[[File:Goozma Unfulfilled.png]]
 | sound9text = Goozma Mine Explosion
 | sound10 = Zombie_104.wav
 | sound10text = Deathray
-|image=Goozma.png|type2=Slime}}<section end="npc" infobox="" />
+|image=Goozma.png|type2=Slime}}<section end="npc infobox" />
 [[File:Goozma Trophy.png|25px]] <big>''"...A perfect being comprised of naught but imperfect parts…"''</big> [[File:Goozma Trophy.png|25px]]
 
 '''Goozma''' <ins>(Japanese: グズマ <nowiki>''</nowiki>Guzma<nowiki>''</nowiki>)</ins> is a [[boss]] that can be summoned and fought anywhere in the game world, and can be fought in three versions: Pre-Hardmode, Godseeker Mode, and while both conditions are unfulfilled. The boss is comprised of five entities: Goozma itself, and the four evil slime vassals.

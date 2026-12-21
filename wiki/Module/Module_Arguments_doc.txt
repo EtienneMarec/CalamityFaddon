@@ -9,13 +9,13 @@ This module provides easy processing of arguments passed from #invoke. It is a m
 
 First, you need to load the module. It contains one function, named <code>getArgs</code>.
 
-<source lang="lua">
+<syntaxhighlight lang="lua">
 local getArgs = require('Module:Arguments').getArgs
-</source>
+</syntaxhighlight>
 
 In the most basic scenario, you can use getArgs inside your main function. The variable <code>args</code> is a table containing the arguments from #invoke. (See below for details.)
 
-<source lang="lua">
+<syntaxhighlight lang="lua">
 local getArgs = require('Module:Arguments').getArgs
 local p = {}
 
@@ -25,11 +25,11 @@ function p.main(frame)
 end
 
 return p
-</source>
+</syntaxhighlight>
 
 However, the recommended practice is to use a function just for processing arguments from #invoke. This means that if someone calls your module from another Lua module you don't have to have a frame object available, which improves performance.
 
-<source lang="lua">
+<syntaxhighlight lang="lua">
 local getArgs = require('Module:Arguments').getArgs
 local p = {}
 
@@ -43,11 +43,11 @@ function p._main(args)
 end
 
 return p
-</source>
+</syntaxhighlight>
 
 If you want multiple functions to use the arguments, and you also want them to be accessible from #invoke, you can use a wrapper function.
 
-<source lang="lua">
+<syntaxhighlight lang="lua">
 local getArgs = require('Module:Arguments').getArgs
 
 local function makeInvokeFunc(funcName)
@@ -72,13 +72,13 @@ function p._func2(args)
 end
 
 return p
-</source>
+</syntaxhighlight>
 
 === Options ===
 
 The following options are available. They are explained in the sections below.
 
-<source lang="lua">
+<syntaxhighlight lang="lua">
 local args = getArgs(frame, {
 	trim = false,
 	removeBlanks = false,
@@ -95,7 +95,7 @@ local args = getArgs(frame, {
 	readOnly = true,
 	noOverwrite = true
 })
-</source>
+</syntaxhighlight>
 
 === Trimming and removing blanks ===
 
@@ -105,19 +105,19 @@ Similarly, whitespace can cause problems when dealing with positional arguments.
 
 However, sometimes you want to use blank arguments as input, and sometimes you want to keep additional whitespace. This can be necessary to convert some templates exactly as they were written. If you want to do this, you can set the <code>trim</code> and <code>removeBlanks</code> arguments to <code>false</code>.
 
-<source lang="lua">
+<syntaxhighlight lang="lua">
 local args = getArgs(frame, {
 	trim = false,
 	removeBlanks = false
 })
-</source>
+</syntaxhighlight>
 
 === Custom formatting of arguments ===
 
 Sometimes you want to remove some blank arguments but not others, or perhaps you might want to put all of the positional arguments in lower case. To do things like this you can use the <code>valueFunc</code> option. The input to this option must be a function that takes two parameters, <code>key</code> and <code>value</code>, and returns a single value. This value is what you will get when you access the field <code>key</code> in the <code>args</code> table.
 
 Example 1: this function preserves whitespace for the first positional argument, but trims all other arguments and removes all other blank arguments.
-<source lang="lua">
+<syntaxhighlight lang="lua">
 local args = getArgs(frame, {
 	valueFunc = function (key, value)
 		if key == 1 then
@@ -131,10 +131,10 @@ local args = getArgs(frame, {
 		return nil
 	end
 })
-</source>
+</syntaxhighlight>
 
 Example 2: this function removes blank arguments and converts all arguments to lower case, but doesn't trim whitespace from positional parameters.
-<source lang="lua">
+<syntaxhighlight lang="lua">
 local args = getArgs(frame, {
 	valueFunc = function (key, value)
 		if not value then
@@ -147,13 +147,13 @@ local args = getArgs(frame, {
 		return nil
 	end
 })
-</source>
+</syntaxhighlight>
 
 Note: the above functions will fail if passed input that is not of type <code>string</code> or <code>nil</code>. This might be the case if you use the <code>getArgs</code> function in the main function of your module, and that function is called by another Lua module. In this case, you will need to check the type of your input. This is not a problem if you are using a function specially for arguments from #invoke (i.e. you have <code>p.main</code> and <code>p._main</code> functions, or something similar).
 
 '''Examples 1 and 2 with type checking'''
 Example 1:
-<source lang="lua">
+<syntaxhighlight lang="lua">
 local args = getArgs(frame, {
 	valueFunc = function (key, value)
 		if key == 1 then
@@ -170,10 +170,10 @@ local args = getArgs(frame, {
 		end
 	end
 })
-</source>
+</syntaxhighlight>
 
 Example 2:
-<source lang="lua">
+<syntaxhighlight lang="lua">
 local args = getArgs(frame, {
 	valueFunc = function (key, value)
 		if type(value) == 'string' then
@@ -188,7 +188,7 @@ local args = getArgs(frame, {
 		end
 	end
 })
-</source>
+</syntaxhighlight>
 
 Also, please note that the <code>valueFunc</code> function is called more or less every time an argument is requested from the <code>args</code> table, so if you care about performance you should make sure you aren't doing anything inefficient with your code.
 
@@ -197,7 +197,7 @@ Also, please note that the <code>valueFunc</code> function is called more or les
 Arguments in the <code>args</code> table can be passed from the current frame or from its parent frame at the same time. To understand what this means, it is easiest to give an example. Let's say that we have a module called <code>Module:ExampleArgs</code>. This module prints the first two positional arguments that it is passed.
 
 '''Module:ExampleArgs code'''
-<source lang="lua">
+<syntaxhighlight lang="lua">
 local getArgs = require('Module:Arguments').getArgs
 local p = {}
 
@@ -213,7 +213,7 @@ function p._main(args)
 end
 
 return p
-</source>
+</syntaxhighlight>
 
 <code>Module:ExampleArgs</code> is then called by <code>Template:ExampleArgs</code>, which contains the code <code><nowiki>{{#invoke:ExampleArgs|main|firstInvokeArg}}</nowiki></code>. This produces the result "firstInvokeArg".
 
@@ -294,14 +294,14 @@ The ''wrappers'' option is used to specify a limited number of templates as ''wr
 
 Wrappers can be specified either as a string, or as an array of strings.
 
-<source lang="lua">
+<syntaxhighlight lang="lua">
 local args = getArgs(frame, {
 	wrappers = 'Template:Wrapper template'
 })
-</source>
+</syntaxhighlight>
 
 
-<source lang="lua">
+<syntaxhighlight lang="lua">
 local args = getArgs(frame, {
 	wrappers = {
 		'Template:Wrapper 1',
@@ -309,7 +309,7 @@ local args = getArgs(frame, {
 		-- Any number of wrapper templates can be added here.
 	}
 })
-</source>
+</syntaxhighlight>
 
 Notes:
 # The module will automatically detect if it is being called from a wrapper template's /sandbox subpage, so there is no need to specify sandbox pages explicitly.
@@ -320,9 +320,9 @@ Notes:
 
 Sometimes it can be useful to write new values to the args table. This is possible with the default settings of this module. (However, bear in mind that it is usually better coding style to create a new table with your new values and copy arguments from the args table as needed.)
 
-<source lang="lua">
+<syntaxhighlight lang="lua">
 args.foo = 'some value'
-</source>
+</syntaxhighlight>
 
 It is possible to alter this behaviour with the <code>readOnly</code> and <code>noOverwrite</code> options. If <code>readOnly</code> is set then it is not possible to write any values to the args table at all. If <code>noOverwrite</code> is set, then it is possible to add new values to the table, but it is not possible to add a value if it would overwrite any arguments that are passed from #invoke.
 

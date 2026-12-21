@@ -1,4 +1,4 @@
-<section begin=npc infobox />{{npc infobox
+<section begin="npc infobox" />{{npc infobox
 | name = I would totally smash the slime god
 | type = Supa Evil Creepie Crawlie Guy (TM)
 | type2 = Slime
@@ -27,7 +27,7 @@
 : • {{item|Electrolyte Gel Pack|note=(In [[Revengeance Mode]] only)|wrap=y}}|{{expert|100%}}
 | listexclude = yes
 | boxwidth = 28em
-|image=The_Slime_God.png}}<section end=npc infobox />
+|image=The_Slime_God.png}}<section end="npc infobox" />
 The '''Slime God (Japanese: スライムの神 ''Suraimu no kami'')''' is a [[Pre-Hardmode]] [[boss]] that can be summoned and fought anywhere in the game world. The boss is comprised of three main parts, the Crimulan Slime God, the Ebonian Slime God, and the Core itself. All three will spawn upon the use of the [[Overloaded Sludge]], regardless of whether the world generated contains [[Corruption]] or [[Crimson]].
 
 The Slime God is intended to be fought at the very end of Pre-Hardmode, immediately before the [[Wall of Flesh]]. This gives it the purpose of being the Calamity Mod's "final boss" for that stage of the game.

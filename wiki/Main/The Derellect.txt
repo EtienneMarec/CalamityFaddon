@@ -1,6 +1,6 @@
 {{Addon|Calamity: Community Remix}}
 
-<section begin=npc infobox />
+<section begin="npc infobox" />
 {{npc infobox
 | name = The Derellect
 | type = Boss
@@ -44,7 +44,7 @@
 | soundtext = Death Laser
 | sound2 = Item_104.wav
 | sound2text = Signal Beam
-}}<section end=npc infobox />
+}}<section end="npc infobox" />
 
 '''The Derellect''' (Japanese: デレデレ ''Deredere'') is an optional [[Hardmode]] [[boss]] intended to be fought alongside [[Plantera]] and [[Calamitas]]. It serves as the "upgraded" [[tgc:Mechanical bosses|mechanical boss]] form of the [[Brain of Cthulhu]], and so it possesses behavioral similarity in some aspects, but vast differences in others.
 

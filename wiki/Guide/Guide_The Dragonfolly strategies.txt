@@ -1,5 +1,5 @@
 {{guide header|latest=1.4.5.007}}
-{{#lst:Dragonfolly|npc infobox}}
+{{#lst:The Magnificent Lightning Avian|npc infobox}}
 '''[[The Dragonfolly]]''' is a [[boss]] intended to be fought after [[Moon Lord]], before or after the [[Profaned Guardians]]. Dragonfolly is summoned by using [[Exotic Pheromones]] in the [[Jungle]] at any time.
 
 This guide will mention items exclusive to [[Expert Mode|Expert]] and [[Revengeance Mode]] with no special formatting and will follow the intended progression.

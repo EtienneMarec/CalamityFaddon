@@ -1,4 +1,4 @@
-<section begin=npc infobox />{{npc infobox
+<section begin="npc infobox" />{{npc infobox
 | name = Jungle Dragon, Yharon
 | imagealt = [[File:Brimstone Elemental.png|280px]]
 | type = Boss
@@ -64,7 +64,7 @@
 | postml = yes
 | boxwidth = 24em
 }}{{Addon|Fargo’s Souls DLC (Fargo Souls Mod x Calamity)}}
-<section end="npc" infobox="" />
+<section end="npc infobox" />
 [[File:Yharon_Trophy.png]] <big> ''"The loyal guardian of the Jungle Tyrant"'' </big> [[File:Yharon_Trophy.png]]
 
 '''Jungle Dragon, Yharon''' (Japanese: ファイヤー ''Fire'') is a fire-type Pokemon [[boss]] fought in the [[Jungle]]. she is intended to be fought after [[The Devourer of Gods]]. The player should be well equipped and prepared before summoning she as the boss is incredibly challenging.

@@ -8,12 +8,11 @@
 | mana = 8
 | knockback = 8
 | use = 8
-| tooltip = Summons a Futaba to fight for you
+| tooltip = Summons a Futaba to fight for you<br/>'Hey game's over!'
 | buff = Futaba (buff) | bufflink= no
 | bufftip = Futaba will protect you.
 | auto = yes
 | hardmode = yes
-| tooltip = 'Hey game's over!'
 | rare = 8
 | stack = 1
 }}

@@ -1,4 +1,4 @@
-<section begin=npc infobox />
+<section begin="npc infobox" />
 {{npc infobox
 | type = Burrowing Enemy
 | ai = Worm AI
@@ -13,7 +13,7 @@
 | custom | {{item|Cosmilite Slag|note=(After defeating<br/>[[The Devourer of Gods]])|wrap=y}} ({{dv|5-10|20-25}})|100%
 | hurt = NPC_Hit_4.wav
 | killed = NPC_Killed_14.wav
-}}<section end=npc infobox />
+}}<section end="npc infobox" />
 
 The '''Cosmic Guardian''' is a Godseeker Mode [[enemy]] that spawns rarely underground. A [[Enemies#Boss Servants|boss servant]] variant is also spawned during the fight with [[The Devourer of Gods]]. In [[Revengeance Mode]], it spawns when the Devourer of Gods reaches 60% health, and an additional two appear at 20% health. Another three will spawn in the Devourer of Gods' final phase at 30% health in all difficulties. It will fly up high and despawn once the Devourer of Gods is defeated in its first phase. It can also be spawned by the [[Chibii Devourer]] pet.
 

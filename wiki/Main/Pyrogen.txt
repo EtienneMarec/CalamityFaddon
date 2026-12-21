@@ -1,4 +1,4 @@
-<section begin="npc" infobox="" />{{npc infobox
+<section begin="npc infobox" />{{npc infobox
 | name = Pyrogen
 | type = Boss
 | imagealt = [[File:Pyrogen.png]]
@@ -64,7 +64,7 @@
 | killed = NPC_Killed_15.wav
 | sound = Item_28.wav
 | soundtext = Projectiles
-}}<section end="npc" infobox="" />[[File:Pyrogen-Trophy.png]] <big> ''""Yo chat Pyrogen is so so hot be so for real" -Tsun Zhu, The Art of War"'' </big> [[File:Pyrogen-Trophy.png]]
+}}<section end="npc infobox" />[[File:Pyrogen-Trophy.png]] <big> ''""Yo chat Pyrogen is so so hot be so for real" -Tsun Zhu, The Art of War"'' </big> [[File:Pyrogen-Trophy.png]]
 
 '''Pyrogen''' (Japanese: パイロジェン ''Pairojen'') is the final [[Hardmode]] [[boss]] that can be fought in the [https://terraria.fandom.com/wiki/The_Underworld%7CUnderworld Underworld] or [[Brimstone Crag]]. Being a construct of the same nature as [[Cryogen]], Pyrogen possesses many similarities to it in battle.
 

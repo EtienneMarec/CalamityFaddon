@@ -1,4 +1,4 @@
-<section begin=npc infobox />
+<section begin="npc infobox" />
 {{npc infobox
 | name = XP-00 Hypnos
 | type = Boss
@@ -35,7 +35,7 @@
 | soundtext = Dash
 | sound2 = Item_ELRFire.wav
 | sound2text = Large Tesla Sphere
-}}<section end=npc infobox />
+}}<section end="npc infobox" />
 {{about|the boss|the NPC|Soul of the Eternal Intellect of Infinite Verboten Knowledge}}
 [[File:Hypnos Trophy.png|25px]] <big>''"A masterful union between flesh and metal…"''</big> [[File:Hypnos Trophy.png|25px]]
 

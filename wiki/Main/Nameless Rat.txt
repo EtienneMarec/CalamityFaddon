@@ -13,7 +13,6 @@
 
 | stack = 1
 
-| hardmode = no
 
 | buff = Ash (buff) | bufflink = no
 

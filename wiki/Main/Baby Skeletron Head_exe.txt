@@ -1,4 +1,4 @@
-<section begin=npc infobox />
+<section begin="npc infobox" />
 {{addon|Calamity: Community Remix}}
 {{npc infobox
 | type = Flying Enemy
@@ -20,7 +20,7 @@
 | duration2 = 3 seconds (Greek Fire)
 | hurt = NPC_Hit_2.wav
 | killed = NPC_Killed_2.wav
-}}<section end=npc infobox />
+}}<section end="npc infobox" />
 
 '''Baby Skeletron Head.exe''' is a [[Hardmode]] [[Enemies#Boss Servants|boss servant]] [[enemies]] that are spawned by [[Pandora, the Hypnotized Witch]] in [[Revengeance Mode]] or during [[Boss Rush]].
 

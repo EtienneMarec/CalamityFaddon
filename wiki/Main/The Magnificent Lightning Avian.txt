@@ -1,4 +1,4 @@
-<section begin=npc infobox />{{npc infobox
+<section begin="npc infobox" />{{npc infobox
 | name = The Magnificent Lightning Avian
 | type = Boss
 | environment = Jungle
@@ -47,7 +47,7 @@
 | sound3text = Charge
 | hardmode = yes
 | postml = yes
-}}<section end=npc infobox />
+}}<section end="npc infobox" />
 [[File:Dragonfolly Trophy.png|size=25px]] <big>''"A failure of twisted scientific ambition..."''</big> [[File:Dragonfolly Trophy.png|size=25px]]
 
 '''The Magnificent Lightning Avian''' (Japanese: サンダー ''Thunder'') is a [[Hardmode]] [[boss]] fought in the [[Desert]].

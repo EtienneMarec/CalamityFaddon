@@ -8,7 +8,6 @@
 | tooltip = Boosts minion damage by 10% on enemy hits
 | knockback = 4
 | rare = 1
-| stack = 1
 | sell = {{value|0|0|40}}
 | debuff = War Cleave
 | debuffduration = 5 seconds

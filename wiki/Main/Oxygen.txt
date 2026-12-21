@@ -1,4 +1,4 @@
-<section begin="npc" infobox="" />{{npc infobox
+<section begin="npc infobox" />{{npc infobox
 | name = Oxygen
 | type = Boss
 | imagealt = [[File:Oxygen.png]]
@@ -31,7 +31,7 @@
 | killed = NPC_Killed_15.wav
 | sound = Item_28.wav
 | soundtext = Projectiles
-}}<section end="npc" infobox="" />''<big>"Must've been the wind.."</big>''
+}}<section end="npc infobox" />''<big>"Must've been the wind.."</big>''
 
 '''Oxygen''' (Japanese: 酸素 ''Sanso'') is a [[Hardmode]] [[boss]] that is fought in [[Space]], and part of the [[Elemental route]]. It is also fought during [[Genesis (event)|Genesis]].
 

@@ -111,9 +111,9 @@
 
 == Crafting ==
 === Recipes ===
-{{recipes|result=LIKE %Flah Brick|link=n|cate=force|expectedrows=7}}
+{{recipes|result=LIKE %Flah Brick|link=n|cate=force}}
 === Used in ===
-{{recipes|ingredient=LIKE %Flah Brick|expectedrows=7}}
+{{recipes|ingredient=LIKE %Flah Brick}}
 {{-}}
 {{Flah}}
 {{Master Template Tiles

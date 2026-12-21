@@ -1,4 +1,4 @@
-<section begin="npc" infobox="" />{{npc infobox
+<section begin="npc infobox" />{{npc infobox
 | name = The Wall of Bronze
 | imagealt = <Tabber>
 
@@ -33,14 +33,13 @@ Phase 2=[[File:The_Wall_of_Bronze_p2.png]]
 | immune1 = Confused
 | immune2 = Pearl Aura
 | immune3 = Frostbite
-| immune3 = Embers of Civilization
+| immune4 = Embers of Civilization
 | vulnerable1 = Smash
 | vulnerable2 = Water
 | vulnerable3 = Electricity
 | resistant1 = Slash
 | resistant2 = Stab
 | resistant3 = Fire
-| resistant4 = Cold
 | resistant4 = Machine
 | money = {{value|30|0|0|0|1}}
 | Omega Healing Potion|8-14|100%
@@ -63,7 +62,7 @@ Phase 2=[[File:The_Wall_of_Bronze_p2.png]]
 | hardmode = yes
 | postml = yes
 | boxwidth = 24em
-}}[[File:Wall of Bronze Trophy.png]] <big>''"The artificial core of the Underworld, and a marvel of ancient ingenuity."'' </big> [[File:Wall of Bronze Trophy.png]]
+}}<section end="npc infobox" />[[File:Wall of Bronze Trophy.png]] <big>''"The artificial core of the Underworld, and a marvel of ancient ingenuity."'' </big> [[File:Wall of Bronze Trophy.png]]
 
 '''The Wall of Bronze''' (Japanese: 青銅の壁 ''Seidō no kabe'') is a Godseeker Mode [[boss]] fought after [[Jungle Dragon, Yharon]]. It's a mechanical version of the [[tgc:Wall_of_Flesh|Wall of Flesh]].
 

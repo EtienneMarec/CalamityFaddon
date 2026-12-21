@@ -1,4 +1,4 @@
-<section begin="npc" infobox="" />{{npc infobox
+<section begin="npc infobox" />{{npc infobox
 | name = Dihydrogen Monoxide
 | type = Boss
 | imagealt = [[File:Hydrogen.png]]
@@ -31,7 +31,7 @@
 | killed = NPC_Killed_15.wav
 | sound = Item_28.wav
 | soundtext = Projectiles
-}}<section end="npc" infobox="" />
+}}<section end="npc infobox" />
 
 '''Dihydrogen Monoxide''' is a [[Hardmode]] [[boss]] that is fought in the More Sunkener Sea, and an optional part of the [[Elemental route]]. It is a secret boss, intended to be the fought after [[Hydrogen]].
 

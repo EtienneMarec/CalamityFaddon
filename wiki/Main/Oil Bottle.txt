@@ -11,7 +11,6 @@
 | bufftip = Cyn will not discard you
 | proj = Absolute Translate.png
 | projcaption = Absolute Translate
-| hardmode = yes
 }}
 |{{item drops infobox
 |[[Wulfrum Drone]]<br/>[[Wulfrum Gyrator]]<br/>[[Wulfrum Hovercraft]]<br/>[[Wulfrum Pylon]]<br/>[[Wulfrum Rover]]<br/>(When Supercharged)<br/>[[Shockstorm Shuttle]]|1|0.001%

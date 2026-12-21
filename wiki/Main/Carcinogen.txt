@@ -1,4 +1,4 @@
-<section begin="npc" infobox="" />{{npc infobox
+<section begin="npc infobox" />{{npc infobox
 | name = Carcinogen
 | type = Boss
 | imagealt = [[File:Carcinogen.png]]
@@ -30,7 +30,7 @@
 | killed = NPC_Killed_15.wav
 | sound = Item_28.wav
 | soundtext = Projectiles
-}}<section end="npc" infobox="" />
+}}<section end="npc infobox" />
 
 '''Carcinogen''' (Japanese: 発がん性物質 ''Hatsuganseibusshitsu'') is a [[Hardmode]] [[boss]] that is fought in the [[Caverns]], and part of the [[Elemental route]]. It is also fought during [[Genesis (event)|Genesis]].
 

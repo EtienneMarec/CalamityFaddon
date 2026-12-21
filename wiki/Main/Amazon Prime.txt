@@ -1,4 +1,4 @@
-<section begin="npc" infobox="" />{{npc infobox
+<section begin="npc infobox" />{{npc infobox
 | name = Amazon Prime
 
 | imagealt = [[File:Amazon Prime.png|280px]]
@@ -61,7 +61,7 @@
 | hardmode = yes
 | postml = yes
 | boxwidth = 24em
-}}<section end="npc" infobox="" />[[File:Yharon_Trophy.png|25px]] <big> ''"Restored anew cloaked in metal, Amazon now searches for your blood under the Calamity's order."'' </big> [[File:Yharon_Trophy.png|25px]]
+}}<section end="npc infobox" />[[File:Yharon_Trophy.png|25px]] <big> ''"Restored anew cloaked in metal, Amazon now searches for your blood under the Calamity's order."'' </big> [[File:Yharon_Trophy.png|25px]]
 
 '''Amazon Prime''' (Japanese: ファイヤー ''Box God 2'') is a major [[boss]] fought in the [[Jungle]]. He is intended to be fought after [[Amazon]] . The player should have an Alexa in their inventory during their fight.
 

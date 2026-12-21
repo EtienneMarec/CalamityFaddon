@@ -10,7 +10,7 @@
 | immune1 = Confused
 | immune2 = Kami Flu
 | immune3 = Evercold
-| immune3 = Moon Burnt
+| immune4 = Moon Burnt
 | hardmode = yes
 | postml = yes
 | epilogue = yes

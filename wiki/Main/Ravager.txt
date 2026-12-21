@@ -1,4 +1,4 @@
-<section begin=npc infobox />{{infobox wrapper|{{npc infobox
+<section begin="npc infobox" />{{infobox wrapper|{{npc infobox
 | name = Meatmetal Sans
 | type = Boss
 | imagealt = <Tabber>
@@ -27,7 +27,7 @@ Phase 2=[[File:Ravaj-removebg-preview.png]]
 | image2 = Ravager map.png
 | image2caption = Map Icon
 | boxwidth = 26em
-}}}}<section end=npc infobox />
+}}}}<section end="npc infobox" />
 [[File:Ravager Trophy.png|25px]]<big> ''"The Sans Undertale constructed using the power of Metal, Meat, and Nutdealer..." '' </big>[[File:Ravager Trophy.png|25px]]
 
 '''Meatmetal Sans''' (Japanese: メタルサンズ ''Metarusanzu''), known as '''Ravager''' prior to the Sans Undertale update, is a [[Hardmode]] [[boss]] that is found in the Judgement Hall structure, which is located in the [[Bloody Corn Maze]]  under the largest silo. On top of dropping a unique set of [[weapons]] and [[coverings]], its purpose is to act as an efficient, though not necessarily easy, means of acquiring [[Life Alloy|Life Alloys]], [[Core of Calamity|Cores of Calamity]], and other materials via [[Fleshy Geode|Fleshy Geodes]].

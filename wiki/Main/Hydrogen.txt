@@ -1,4 +1,4 @@
-<section begin="npc" infobox="" />{{npc infobox
+<section begin="npc infobox" />{{npc infobox
 | name = Hydrogen
 | type = Boss
 | imagealt = [[File:Hydrogen.png]]
@@ -32,7 +32,7 @@
 | killed = NPC_Killed_15.wav
 | sound = Item_28.wav
 | soundtext = Projectiles
-}}<section end="npc" infobox="" />
+}}<section end="npc infobox" />
 
 '''Hydrogen''' (Japanese: 水素 ''Suiso'') is a flammable gas. It is the second lightest [[List of items|item]] in the game.  Standing in it will result in the player constantly taking damage equal to one 120th of their maximum health every 2 frames.
 

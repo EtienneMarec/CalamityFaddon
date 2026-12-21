@@ -1,4 +1,4 @@
-<section begin=npc infobox />
+<section begin="npc infobox" />
 {{infobox wrapper
 |{{npc infobox
 | name = The Cauldron
@@ -48,7 +48,7 @@
 | sound = Roar_0.wav,EoC_Expert_Roar.wav
 | soundtext = Roar
 }}
-}}<section end=npc infobox />
+}}<section end="npc infobox" />
 [[File:The Cauldron Trophy.png|25px]] <big>''"The Molten Steel of an Ancient Forge brought to life..."''</big> [[File:The Cauldron Trophy.png|25px]]
 
 '''The Cauldron''' (Japanese: 大釜 ''Ōkama'') is a [[Hardmode]] [[boss]] fought in [[The Melt]].

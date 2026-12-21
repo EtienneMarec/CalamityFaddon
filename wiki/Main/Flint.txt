@@ -14,12 +14,12 @@
 | hardmode = yes
 | debuff = Armor Crunch
 | debufftip = Your armor is shredded
-| debuffduration = 2 seconds (Contact)
+| duration = 2 seconds (Contact)
 | debuffchance = 100%
-| debuff = On Fire!
-| debufftip = Slowly losing life
-| debuffduration = 5 seconds (Fire trail)
-| debuffchance = 100%
+| debuff2 = On Fire!
+| debufftip2 = Slowly losing life
+| duration2 = 5 seconds (Fire trail)
+| debuffchance2 = 100%
 | element1 = Fire
 | element2 = Unholy
 | element3 = Smash

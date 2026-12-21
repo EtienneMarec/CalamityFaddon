@@ -1,7 +1,7 @@
 {{stub}}
 {{addon|Wrath of the Gods}}
-<section begin="npc" infobox="" />
-|{{npc infobox
+<section begin="npc infobox" />
+{{npc infobox
 | type = Boss| name = Provig
 | ai = Provig AI
 | imagealt = [[File:Provig.png]]
@@ -38,7 +38,7 @@
 | soundtext = Hurt
 | sound2 = ProvidenceHolyRay.wav
 | sound2text = Spawn
-}}
+}}<section end="npc infobox" />
 
 
 '''Provig''' is a superboss able to be summoned in the Underworld or the Hallow. When summoned, she will screech in a very funny way. Throughout the fight, she will yell inaudible things. 

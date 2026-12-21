@@ -1,4 +1,4 @@
-<section begin=npc infobox />
+<section begin="npc infobox" />
 {{npc infobox
 | name = Twisted Tyrant, Bizhaarim
 | type = Boss
@@ -25,7 +25,7 @@
 | soundtext1 = Slash, Spinning Blade, Kunai
 | sound2 = ProvidenceDeathAnimation.wav
 | soundtext2 = Devastation Ray
-}}<section end=npc infobox />
+}}<section end="npc infobox" />
 [[File:Bizhaarim Trophy.png|25px]] <big>''"The Auric Tyrants forgotten twin."''</big> [[File:Bizhaarim Trophy.png|25px]]
 
 '''Twisted Tyrant, Bizhaarim''' (Japanese: 悪の皇帝ビザアリム ''Aku no kōtei bizarimu'') is a Godseeker Mode [[boss]]. They are a mysterious combatant from the Distortion realm, wearing purple armor with a long green ponytail.

@@ -1,5 +1,5 @@
 
-<section begin="npc" infobox="" />{{npc infobox
+<section begin="npc infobox" />{{npc infobox
 | name = Amazon
 
 | imagealt = [[File:Amazon.png|280px]]
@@ -57,7 +57,7 @@
 | hardmode = yes
 | postml = yes
 | boxwidth = 24em
-}}<section end=npc infobox />
+}}<section end="npc infobox" />
 [[File:Yharon_Trophy.png|25px]] <big> ''"The Box of Nightmares"'' </big> [[File:Yharon_Trophy.png|25px]]
 
 '''Amazon''' (Japanese: ファイヤー ''Box God'') is a major [[boss]] fought in the [[Jungle]]. He is intended to be fought after [[Godseeker, Yharim]]. The player should be well equipped and prepared before summoning him as the boss is incredibly challenging.

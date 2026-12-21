@@ -1,4 +1,4 @@
-<section begin=npc infobox />
+<section begin="npc infobox" />
 {{infobox wrapper
 |{{npc infobox
 | type = Boss
@@ -37,7 +37,7 @@
 | listexclude = yes
 | boxwidth = 29em
 }}
-}}<section end=npc infobox />
+}}<section end="npc infobox" />
 
 [[File:Wulfrum_Megamechwyrm_Trophy.png|25px]] <big> ''"Beep boop..."'' </big> [[File:Wulfrum_Megamechwyrm_Trophy.png|25px]]
 

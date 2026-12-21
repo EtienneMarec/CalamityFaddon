@@ -6516,6 +6516,23 @@ infobox ; rareté « C4 » (`RarityC4`) ; prix `{{value|0|0|0|0|5}}` : 5e pièce
     NPCs » (lien vers X s'il existe), « X NPCs » seulement si X est une page, « Items crafted at X », raretés, types de
     coverings, plus une liste fixe (Godseeker / Epilogue only, Calamity++ content...). Catégories de suivi de MediaWiki :
     `__HIDDENCAT__`. Restent sans page 63 noms vandalisés ou sans cible (« Pretty bad ngl... NPCs », « Idk NPCs »...).
+  - **[technique 21/12]** Paramètres d'infobox en double (MediaWiki garde le dernier, la catégorie « Pages using duplicate
+    arguments in template calls » en comptait 101) : 19 pages corrigées sans changer ce que lit le mod. Doublons identiques
+    retirés ; drapeaux contradictoires (`hardmode = no` puis `yes`) : la valeur gardée est celle que le wiki affichait
+    déjà, sauf Oil Bottle (son texte dit « Pre-Hardmode covering ») ; deux debuffs → `debuff2`/`duration2` (Blockhound :
+    Sunscreamed reste le premier, c'est lui que `gen_enemies.py` applique au contact) ; immunités → `immune4` ; Aflaming
+    Crystalliser : `proj3`, et les légendes s'écrivent `proj2caption` (le modèle ne lit pas `projcaption2`). Éléments :
+    Aquatic Shardstone perd « slash » et The Wall of Bronze « resistant4 = Cold », que le mod n'applique pas (il lisait le
+    dernier). `elements.json` régénéré : Amazon Prime y gagne les éléments de son infobox corrigée le 09/12 (bb1a3d0e).
+  - **[technique 21/12]** Balises de section des infobox : l'éditeur du Fandom avait réécrit `<section begin=npc
+    infobox />` en `begin="npc" infobox=""` (section « npc »), si bien que les `{{#lst:Boss|npc infobox}}` des guides ne
+    trouvaient rien (catégorie « Pages transcluding nonexistent sections »). 143 balises de 75 pages ramenées à
+    `<section begin="npc infobox" />` ; balise de début ou de fin ajoutée sur 7 pages (The Old Duke, The Wall of Bronze,
+    Provig...). Guides : Astrum Deus → Astral Deus, Dragonfolly → The Magnificent Lightning Avian (cibles des
+    redirections) ; celui des Exo Mechs n'inclut plus rien (la page des Exo Mechs n'a pas d'infobox). Aussi : `expectedrows`
+    retiré de Creation Bar et Flah Bricks (contrôle du modèle Recipes qui les classait en erreur), `<source>` →
+    `<syntaxhighlight>` dans Module:Arguments/doc. Laissés tels quels : les noms de blague des infobox (« Supa Evil
+    Creepie Crawlie Guy (TM) » de The Slime God, `ai = idk`...), qui donnent des catégories sans page.
 - **[validé 08/12] Retour de tests du 08/12** (wiki) :
   - Interwikis tgc, thm, soa marqués « Forward » (`iw_local`, Special:Interwiki) : MediaWiki ne suit une redirection
     vers un autre wiki que pour un préfixe local ; avant, Traveling Merchant affichait une page « Redirect page ».

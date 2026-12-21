@@ -1,4 +1,4 @@
-<section begin="npc" infobox="" />{{npc infobox
+<section begin="npc infobox" />{{npc infobox
 | imagealt = [[File:The Inventors.png]]
 | name = The Inventors
 | type = Boss
@@ -25,7 +25,7 @@
 | custom| {{item|The Inventors Relic|note=(In [[Master Mode|Master]] or [[Revengeance Mode]] only)|wrap=y}}|{{dv|||100%||100%}}
 | listexclude = yes
 | boxwidth = 30em
-}}<section end="npc" infobox="" />
+}}<section end="npc infobox" />
 
 
 

@@ -1,5 +1,5 @@
 {{stub}}
-<section begin=npc infobox />{{npc infobox
+<section begin="npc infobox" />{{npc infobox
 | name = Disgusting Creature: Dron
 | type = Superboss
 | imagealt = [[File:Dron.gif]]
@@ -51,7 +51,7 @@
 | hardmode = yes
 | postml = yes
 | epilogue = yes
-|defense=800|damage={{dv|3,000|5,000|10,000|15,000|20,000}}}}<section end=npc infobox />
+|defense=800|damage={{dv|3,000|5,000|10,000|15,000|20,000}}}}<section end="npc infobox" />
 {{dablink|If you were looking for the entity of similar name, see [[Draedon]].}}
 [[File:Dron Trophy.png]] <big>''"...A horrible freak of nature and a bumbling imbecile, its comparisons to that of Draedon are eerie.”''</big> [[File:Dron Trophy.png]]
 

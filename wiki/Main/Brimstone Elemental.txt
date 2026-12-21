@@ -1,4 +1,4 @@
-<br /><section begin="npc" infobox="" />
+<br /><section begin="npc infobox" />
 {{npc infobox
 | type = Boss
 | name = Brimstone Elemental
@@ -56,7 +56,7 @@
 |boxwidth = 25em
 }}{{Addon|Fargo’s Souls DLC (Fargo Souls Mod x Calamity)}}
 
-<section end="npc" infobox="" />
+<section end="npc infobox" />
 [[File:Brimstone Elemental Trophy.png]] <big>''"The greatest trick I've ever told... was convincing the world I didn't exist.."''</big> [[File:Brimstone Elemental Trophy.png]]
 
 The '''Brimstone Elemental''' (Japanese: 硫黄のエレメンタル ''Iō no erementaru'') is a [[tgc:Hardmode|Hardmode]] [[boss]] fought in the [[Brimstone Crag]] [[biome]]. She cycles through three distinct behaviors, with varying levels of aggression and methods of attack.

@@ -1,4 +1,4 @@
-<section begin=npc infobox /><section end="npc" infobox="" />{{npc infobox
+<section begin="npc infobox" /><section end="npc infobox" />{{npc infobox
 | type = Boss
 | name = The Perforators
 | imagealt = [[File:The Perforators.png|320px]]

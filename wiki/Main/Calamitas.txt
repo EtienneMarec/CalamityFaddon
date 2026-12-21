@@ -1,4 +1,4 @@
-<br /><section begin="npc" infobox="" />{{infobox wrapper
+<br /><section begin="npc infobox" />{{infobox wrapper
 |{{npc infobox
 | name = Calamitas
 | type = Boss
@@ -58,7 +58,7 @@
 | resistant2 = Unholy
 | resistant3 = Magic
 | resistant4 = Slash
-}}}}<section end=npc infobox />
+}}}}<section end="npc infobox" />
 {{distinguish|Supreme Calamitas|a Godseeker Mode [[boss]]}}
 [[File:Calamitas Trophy.png]] <big>''"You underestimate my rizzing..."'' </big> [[File:Calamitas Trophy.png]]
 

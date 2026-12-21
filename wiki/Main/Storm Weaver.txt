@@ -1,4 +1,4 @@
-==== <section begin="npc" infobox="" /><big>"I freaking hate this dude with all my bones" ''-LeKewlDude''</big> ====
+==== <section begin="npc infobox" /><big>"I freaking hate this dude with all my bones" ''-LeKewlDude''</big> ====
 {{infobox wrapper
 |{{npc infobox
 | name = Storm Weaver
@@ -68,7 +68,7 @@
 | boxwidth = 30em
 | listexclude = yes
 }}
-}}<section end=npc infobox />
+}}<section end="npc infobox" />
 
 '''Storm Weaver''' (Japanese: ストームウィーバー ''Sutōmuu~ībā'') is a [[tgc:Hardmode|Hardmode]] [[boss]]. It drops [[Armored Shell]]s, which are a [[crafting material]] required to craft the [[Portabulb]].
 
