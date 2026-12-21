@@ -1,0 +1,34 @@
+'''[[The Fallen Ascended Master, Xeroc]]''' is a superboss of [[Godseeker Mode]]. He is summoned by using the [[Terminus]] at night with a [[tgc:Cups#Purchased|Chalice]] in the hotbar.
+
+This guide describes the fight as it plays in the Calamity Faddon mod, in both [[Fandom Accuracy|modes]].
+
+== Terrain Preparation ==
+When he appears, a ring of flames 120 blocks wide surrounds the arena: leaving it deals massive damage. Flight is infinite during the fight, so no platforms are needed.
+* Clear the sky around the summoning spot and stay near the center of the ring.
+* Healing stations ([[Campfire]]s, [[Heart Lantern]]s) placed at the center still help.
+
+== Gearing Up ==
+* The best endgame gear you have: he has {{dv|1,000,000|2,000,000|3,000,000|4,000,000}} health, 50% more if [[The Devourer of Gods]] has been defeated.
+* Fast wings and a dash; weapons that hit many targets, for the Angry Spirits.
+
+== The Fight ==
+=== Phase 1 ===
+A Binding Wisp follows him. He dashes, teleports, swings his Guan Dao and fires Shadowspec Slashes, in a random order. Then he calls 25 '''Angry Spirits''' 110 blocks away, which close in and shoot fast Shadowspec Bolts: while they live, he takes 95% less damage. The Wisp follows the player with a delay and explodes if it gets within 7 blocks.
+
+=== Phase 2 (below 67% health) ===
+A second Wisp appears. He opens with a '''cross dash''': a long horizontal dash that scatters vertical Shadowspec Bolts while the Wisps throw Shadowspec Meteors, then the same thing vertically. The Wisps then circle him, erasing the player's projectiles, while he dashes repeatedly and calls purple lightning.
+
+=== Phase 3 (below 33% health) ===
+A third Wisp appears with an aura. The Wisps circle the player and shoot; each can be brought down to 0 health, which sends it back to Xeroc. Below 22%, a black hole surrounds him, shrinking as his health drops.
+
+At 10%, he becomes invulnerable: a silhouette rises, throwing static rays for 15 seconds, then disappears into the flames under Xeroc's eye. Survive those 15 seconds.
+
+== General Tips ==
+* Kill the Angry Spirits as fast as possible: attacking Xeroc while they live is wasted damage.
+* Never drift toward the ring of flames while dodging.
+* As a superboss, Xeroc has no [[Taming]] method.
+
+{{Guides
+| show-main = yes
+| show-boss = yes
+}}

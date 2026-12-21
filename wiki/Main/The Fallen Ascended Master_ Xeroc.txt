@@ -44,6 +44,7 @@
 == Spawn==
 Upon summoning, A 120 Block wide circle of flames will spawn around Xeroc, attempting to leave the area during the fight will deal Massive Damage to the player. A swirling cloud of mist will appear 25 blocks in front of the player and slowly dissipate, revealing Xeroc facing toward the player. Xeroc will then reach his hand in the sky and manifest his Guan Dao into his hand. After waiting one second after the animation is finished, The fight begins. Xeroc is invulnerable during this time. The player also gains infinite flight during this fight. 
 
+{{dablink|For strategies on defeating Xeroc, see [[Guide:The Fallen Ascended Master, Xeroc strategies]].}}
 == Phase 1==
 Xeroc will summon a Binding Whisp that follows him during the fight that can preform a number of attacks. This cant be done again.
 
