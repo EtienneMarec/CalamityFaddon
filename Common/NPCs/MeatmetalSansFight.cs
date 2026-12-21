@@ -27,6 +27,36 @@ namespace CalamityFandom.Common.NPCs
     /// </summary>
     public class MeatmetalSansFight : GlobalNPC
     {
+        public override void Load() => Debug.SelfTest.ExtraChecks.Add(t =>
+        {
+            // Attack intervals of the Modes section (pure arithmetic on the hit counter), world mode restored afterwards
+            int mode = Main.GameMode;
+            bool death = CalamityMod.World.CalamityWorld.death;
+            try
+            {
+                NPC Sans(int hits) => new() { life = MeatmetalSans.HitsToKill - hits };
+                Main.GameMode = GameModeID.Normal;
+                CalamityMod.World.CalamityWorld.death = false;
+                int normal = Every(Sans(13), 120);
+                Main.GameMode = GameModeID.Expert;
+                int expertOne = Every(Sans(3), 120), expertTwo = Every(Sans(13), 120), lasers = Every(Sans(13), 120, true);
+                CalamityMod.World.CalamityWorld.death = true;
+                int deathEarly = Every(Sans(13), 120), deathLate = Every(Sans(18), 120);
+                int damage = MeatmetalSansAttack.Damage;
+                // expected values computed like Every (float rates), so that rounding cannot differ
+                float two = 1.2f, fast = two * 1.25f, beams = two * 1.3f;
+                int eTwo = (int)(120 / two), eFast = (int)(120 / fast), eBeams = (int)(120 / beams);
+                t.Expect(normal == 120 && expertOne == 120 && expertTwo == eTwo && lasers == eBeams && deathEarly == eTwo && deathLate == eFast
+                    && damage == (FandomMode.IsFull ? 2 : 1),
+                    $"Meatmetal Sans, modes : intervalles {normal}/{expertOne}/{expertTwo}/{lasers}/{deathEarly}/{deathLate} (attendus 120/120/{eTwo}/{eBeams}/{eTwo}/{eFast}), dégâts en Death {damage}");
+            }
+            finally
+            {
+                Main.GameMode = mode;
+                CalamityMod.World.CalamityWorld.death = death;
+            }
+        });
+
         public override bool InstancePerEntity => true;
 
         private int timer;

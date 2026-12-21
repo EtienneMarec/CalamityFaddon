@@ -1107,6 +1107,8 @@ Page Ravager, sections Expert, Revengeance et Death. Full Fandom seulement.
 - **[choix]** Minuteman-III : 1 chance sur 10 000 par image (une fois par combat), roquette du jeu agrandie qui tombe sur Sans
   en 1 s ; tue chaque joueur, retire Sans et tous les ennemis (pas les PNJ de ville ni les créatures), sans butin.
   Megalovania et Open Frenzy (musiques) : pas reprises (œuvres protégées), Sans garde la musique de Calamity.
+- **[technique 21/12]** Auto-test des intervalles (`MeatmetalSansFight.Load`) : normal, Expert phase 1 et 2, lasers, Death
+  avant et après 18 coups, sur un NPC de test (seule sa vie compte) ; mode du monde remis ensuite. Dégâts : 2 en Death Full Fandom.
 
 ### Portages du 26/10 (`Content/Legacy/`, objets qui débloquent des recettes ou du butin)
 
@@ -6576,6 +6578,8 @@ infobox ; rareté « C4 » (`RarityC4`) ; prix `{{value|0|0|0|0|5}}` : 5e pièce
     (« The Fight » réécrit pour Meatmetal Sans : 23 coups comptés, Calamity++ puis Full Fandom avec phase 1.5, phase 2 et
     modes ; conseil de ne pas l'épargner, la page en fait une trahison mortelle). Équipement du Fandom laissé tel quel, avec
     une phrase qui dit qu'il compte peu. Les autres boss ne changent que par leurs stats ou le Taming : guides inchangés.
+    Page Crabulon : note (Notes) sur ce qui est propre à Full Fandom, comme celle de la page Ravager. À revoir si la
+    seconde phase passe aussi en Calamity++ (décision en attente).
 - **[choix 21/12]** Liens rouges les plus fréquents : page « Permanent Power-ups » créée (19 liens et deux redirections du
   Fandom pointaient vers elle sans qu'elle existe), rédigée d'après les pages de chaque objet (pas de valeurs de vie : les
   pages n'en donnent pas) ; redirection « The Entropic God, Umbrus » → « Purgatory Arbiter, Umbrus » (15 pages l'utilisent) ; redirections Rogue → Rogue Class,
