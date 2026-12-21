@@ -42,6 +42,7 @@ Defeating Pathogen will drop the [[Soul of Pathogen]], which must be sold to the
 Pathogen spawns after two [[Town NPCs]] die during a [[Blood Moon]].
 
 ==Behavior==
+{{dablink|For more elaborate strategies on defeating Pathogen, see [[Guide:Pathogen strategies]].}}
 Pathogen has a unique shield system, which distinguishes it from its relatives. The cells which spawn as part of its shield depend on what kinds of NPCs perish during the Blood Moon, as well as just naturally spawning.
 
 ===Attacks===

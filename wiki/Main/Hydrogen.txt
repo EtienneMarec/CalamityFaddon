@@ -46,6 +46,7 @@ Eliminating all hydrogen from a world will drop  the [[Soul of Hydrogen]], which
 Hydrogen is summoned in the Sunken Sea if the player continuously swings their weapon for one minute, as well as destroying several projectiles within the area. Gunfire will rupture underground stores and begin spreading the gas. if the it is not contained within one in-game day, the boss will spawn.
 
 ==Behavior==
+{{dablink|For more elaborate strategies on defeating Hydrogen, see [[Guide:Hydrogen strategies]].}}
 the Hydrogen's boss fight is short due to its low max life, however the projectiles it fires are extremely destructive as a tradeoff, dealing high amounts of damage.
 
 ===Attacks===

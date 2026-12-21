@@ -6545,6 +6545,11 @@ infobox ; rareté « C4 » (`RarityC4`) ; prix `{{value|0|0|0|0|5}}` : 5e pièce
     Fish de Calamity quand ce mod est chargé) : sur le Fandom, des redirections vers `soa:`, préfixe interwiki absent de
     notre wiki (Special:BrokenRedirects). Remplacées par une page de deux phrases (plante d'un autre mod, absente de
     Calamity Faddon). Ajouter le préfixe `soa` serait une modification de Special:Interwiki : à l'utilisateur.
+  - **[choix 21/12]** Guides de stratégie des six « -gen » de l'Elemental route (Carcinogen, Hydrogen, Ionogen, Oxygen,
+    Pathogen, Phytogen ; le Fandom n'en avait aucun) : écrits d'après ce que fait le mod (PV `{{dv}}`, attaques, délais
+    lus dans `Content/NPCs/<Boss>/`), plan des guides du Fandom (terrain, équipement, combat, conseils). Ajoutés à
+    `Template:Guides` (Hardmode, après Cryogen) avec Pyrogen, dont le guide existait sans y figurer ; icône = masque du
+    boss ; `{{dablink}}` vers le guide en tête de « Behavior » sur chaque page de boss.
 - **[validé 08/12] Retour de tests du 08/12** (wiki) :
   - Interwikis tgc, thm, soa marqués « Forward » (`iw_local`, Special:Interwiki) : MediaWiki ne suit une redirection
     vers un autre wiki que pour un préfixe local ; avant, Traveling Merchant affichait une page « Redirect page ».

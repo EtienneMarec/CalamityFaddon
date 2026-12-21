@@ -1,0 +1,29 @@
+'''[[Ionogen]]''' is a [[Hardmode]] [[boss]] of the [[Sulphurous Sea]] and part of the [[Elemental route]]. It is summoned while fishing in the Sulphurous Sea during a thunderstorm: one catch in ten brings it out.
+
+This guide describes the fight as it plays in the Calamity Faddon mod, in both [[Fandom Accuracy|modes]].
+
+== Terrain Preparation ==
+For the whole fight, '''the water is electrified''': touching it kills players and NPCs. 
+* Build a long platform bridge well above the sea, with a second row above it.
+* Ionogen has no enrage and can be led out of the biome: moving the fight onto dry land is a valid strategy.
+
+== Gearing Up ==
+* Steady damage rather than burst (see Capacity below). Weapons that hit often work well.
+* Wings and a dash for its rushes at 40%.
+
+== The Fight ==
+Ionogen has {{dv|50,000|60,000|65,600}} health and works with '''Capacity''': the damage it takes during each 2-second window (1.33 seconds in [[Expert Mode]]) sets its damage reduction for the next window (0, 20, 40 or 100%) and unlocks its attacks.
+* At 0%, it shoots its orbiting batteries at the player one by one (one comes back every 2 seconds) and calls lightning strikes on the ground: a warning line appears for one second, then a column of lightning falls.
+* At 20%: sprays of battery acid and electric arcs are added.
+* At 40%: it catches fire and rushes at the player, turning poorly; pulses pull the player toward it and lightning comes more often.
+* At 100%, it drops dead and the fight ends.
+
+== General Tips ==
+* Keep your damage high and constant: each window of strong damage raises the capacity level, until it reaches 100%.
+* Watch the warning lines on the ground and step aside.
+* In [[Death Mode]], it teleports.
+
+{{Guides
+| show-main = yes
+| show-boss = yes
+}}

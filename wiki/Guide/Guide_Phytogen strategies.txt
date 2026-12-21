@@ -1,0 +1,28 @@
+'''[[Phytogen]]''' is a [[Hardmode]] [[boss]] of the [[Underground Jungle]] and part of the [[Elemental route]]. It is neutral toward the player as long as it is not hit, and hunts plague enemies instead.
+
+This guide describes the fight as it plays in the Calamity Faddon mod, in both [[Fandom Accuracy|modes]].
+
+== Terrain Preparation ==
+Stay underground: on the surface it is enraged, and every 20 seconds there it has a 0.1% chance of being swallowed by [[Jungle Dragon, Yharon|Yharon]].
+* Clear a large cave in the Underground Jungle: its roots grip the nearest blocks, up to 25 blocks away.
+* Expect [[Derpling]]s, [[Jungle Bat]]s and bees during the fight.
+
+== Gearing Up ==
+* Something against [[Poisoned]] and the [[Oozed]] debuff of its sap balls.
+* Weapons that pierce or hit several targets, for the roots and the summoned creatures.
+
+== The Fight ==
+Phytogen has {{dv|50,000|60,000|65,600}} health and four phases.
+# '''Rooted''': vine arms grip the blocks around it. Hit the roots: their damage goes to Phytogen. It releases petals, mist (more Jungle enemies) and sap balls (Oozed 5 seconds, Poisoned). Below 75% health, the roots let go one by one.
+# '''Free''': it chases the player behind a shield that must be broken. Hitting the shield brings Derplings and Jungle Bats; hitting the core brings more sap.
+# '''Digging''': with a thinner shield, it digs through the ground like a [[Giant Worm]].
+# '''Arena''': the shield forms an arena around the player and itself; it stays buried and heals (0.4% of its health per second), surrounded by bees.
+
+== General Tips ==
+* In phase 4, keep up the damage: its healing is slow but constant.
+* Do not hit it before you are ready: it stays neutral until then.
+
+{{Guides
+| show-main = yes
+| show-boss = yes
+}}

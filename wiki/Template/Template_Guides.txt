@@ -22,6 +22,13 @@
 !style="padding: 0.2em 0.5em" | [[Bosses#Hardmode_Bosses|Hardmode Bosses]]
 |style="padding: 0.2em 0.5em" |<!--
 -->[[File:Cryogen map.png|22px|link=]] [[Guide:Cryogen strategies|Cryogen]]{{•}}<!--
+-->[[File:Pyrogen Mask.png|18px|link=]] [[Guide:Pyrogen strategies|Pyrogen]]{{•}}<!--
+-->[[File:Carcinogen Mask.png|18px|link=]] [[Guide:Carcinogen strategies|Carcinogen]]{{•}}<!--
+-->[[File:Hydrogen Mask.png|18px|link=]] [[Guide:Hydrogen strategies|Hydrogen]]{{•}}<!--
+-->[[File:Ionogen Mask.png|18px|link=]] [[Guide:Ionogen strategies|Ionogen]]{{•}}<!--
+-->[[File:Oxygen Mask.png|18px|link=]] [[Guide:Oxygen strategies|Oxygen]]{{•}}<!--
+-->[[File:Pathogen Mask.png|18px|link=]] [[Guide:Pathogen strategies|Pathogen]]{{•}}<!--
+-->[[File:Phytogen Mask.png|18px|link=]] [[Guide:Phytogen strategies|Phytogen]]{{•}}<!--
 -->[[File:Aquatic Scourge map.png|18px|link=]] [[Guide:Aquatic Scourge strategies|Aquatic Scourge]]{{•}}<!--
 -->[[File:Brimstone Elemental map.png|18px|link=]] [[Guide:Brimstone Elemental strategies|Brimstone Elemental]]{{•}}<!--
 -->[[File:Calamitas map.png|18px|link=]] [[Guide:Calamitas strategies|Calamitas]]{{•}}<!--

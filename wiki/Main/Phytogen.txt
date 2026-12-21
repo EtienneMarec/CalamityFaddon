@@ -44,6 +44,7 @@ Defeating Phytogen will drop the [[Soul of Phytogen]], which must be sold to the
 Phytogen can be summoned manually and early by shaking [[tree]]s in the Underground Jungle, but can also spawn naturally when there are at least 3 [[Plague]]-themed enemies on screen. Phytogen will target these enemies and remain neutral towards the player, until it takes damage.
 
 ==Behavior==
+{{dablink|For more elaborate strategies on defeating Phytogen, see [[Guide:Phytogen strategies]].}}
 Phytogen has 5 main phases similar to [[Cryogen]]. Leaving the [[Underground Jungle]] and moving to the surface will enrage Phytogen while it is mobile, however every 20 seconds a special interaction has a 0.1% chance of occurring where [[Jungle Dragon, Yharon]] will swoop down and eat Phytogen, ending the fight instantly.
 
 ===Attacks===

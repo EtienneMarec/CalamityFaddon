@@ -40,6 +40,7 @@ Defeating Oxygen will drop the [[Soul of Oxygen]], which must be sold to the [[A
 Oxygen's spawn mechanics are hinted at by the [[Diviner Valkyrie]]. Oxygen must be summoned by using any kind of [[Lab Seeking Mechanism]] around the [[Planetoid]]s on a [[Windy Day]]. The mechanism will fly towards Oxygen and get stuck in its orbit, initiating the battle. 
 
 ==Behavior==
+{{dablink|For more elaborate strategies on defeating Oxygen, see [[Guide:Oxygen strategies]].}}
 Oxygen has 5 main phases similar to [[Cryogen]]. Leaving [[Space]] will enrage Oxygen.
 
 ==Tips==

@@ -1,0 +1,31 @@
+'''[[Hydrogen]]''' is a [[Hardmode]] [[boss]] of the [[Sunken Sea]] and part of the [[Elemental route]]. It is summoned by swinging a weapon for one minute in total in the Sunken Sea.
+
+This guide describes the fight as it plays in the Calamity Faddon mod, in both [[Fandom Accuracy|modes]].
+
+== Terrain Preparation ==
+Hydrogen has little health but its bombs break blocks and explode at various sizes (3 to 6 blocks).
+* Do not fight it inside your base: the explosions destroy blocks.
+* '''Set your spawn point near the Sunken Sea''' (a [[bed]]): its final explosion is almost always fatal (see below).
+
+== Gearing Up ==
+* High-damage weapons: the fight is short, with {{dv|50,000|65,000|70,440}} health.
+* Mobility to get out of the blast radius of each bomb.
+
+== The Fight ==
+=== Phase 1 ===
+Hydrogen throws bombs from its shield. Rusty bombs and shells sometimes sink without exploding. It may also target living [[NPC]]s nearby (except those of the Sunken Sea), so keep [[town NPC]]s away.
+
+=== Phase 2 (below half health) ===
+Bubbles announce the phase. Exploding bombs now release bubbles that rise. In [[Expert Mode]], [[Clam]]s join the fight; in [[Death Mode]], it teleports.
+
+=== Phase 3 (0 health) ===
+At 0 health, Hydrogen and its bombs flash red and it gathers the hydrogen for three seconds, then explodes: '''9,999 damage to everything within 1,000 blocks''', which nothing can dodge. Its loot still drops: respawn and pick it up.
+
+== General Tips ==
+* Fight it far from anything you care about: town NPCs and buildings.
+* Its stronger version, [[Dihydrogen Monoxide]], follows the same pattern with twice the health, ten times more bubbles and an explosion of 19,998 damage over 2,000 blocks.
+
+{{Guides
+| show-main = yes
+| show-boss = yes
+}}

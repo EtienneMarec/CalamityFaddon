@@ -40,6 +40,7 @@ Defeating Carcinogen will drop the [[Soul of Carcinogen]], which must be sold to
 Carcinogen is summoned by destroying the background walls of the underground houses in the Caverns. Each tile has a 10% chance to spawn Carcinogen when destroyed. These chances are improved if [[Lead armor]] is equipped.
 
 ==Behavior==
+{{dablink|For more elaborate strategies on defeating Carcinogen, see [[Guide:Carcinogen strategies]].}}
 Carcinogen's fight is unique as it takes place while the player is under the effects of Blackout the whole time. The player will also be unable to fly if they have [[Wings]] equipped, and will have the UseTime of their held items increased by 2.  
 
 ===Attacks===

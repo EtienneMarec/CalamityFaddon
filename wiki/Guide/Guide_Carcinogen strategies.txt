@@ -1,0 +1,34 @@
+'''[[Carcinogen]]''' is a [[Hardmode]] [[boss]] of the Caverns and part of the [[Elemental route]]. It is summoned by breaking the background walls of underground houses in the Caverns: each wall has a 10% chance to wake it (20% while wearing [[Lead armor]]).
+
+This guide describes the fight as it plays in the Calamity Faddon mod, in both [[Fandom Accuracy|modes]].
+
+== Terrain Preparation ==
+For the whole fight the player is under [[Blackout]], cannot fly and uses weapons slightly slower (2 more frames per use). The boss hides in the rock and moves around: a flat, well-lit tunnel is worth more than a sky arena.
+* Dig a long horizontal tunnel at least 3 blocks high near the house, and place [[torch]]es every few blocks: Blackout makes everything darker.
+* [[Campfire]]s and [[Heart Lantern]]s help, as wings are useless here.
+
+== Gearing Up ==
+* A strong ground mobility setup: [[Hermes Boots]] upgrades, a dash, [[Shiny Red Balloon]]-type jumps.
+* Piercing or homing weapons, since Carcinogen often sits inside blocks.
+* [[Cursed]] (Expert Mode and above) stops item use: bring a weapon you can afford to stop firing.
+
+== The Fight ==
+Carcinogen has {{dv|100,000|125,000|175,600}} health and 20% damage reduction. It glows like a cigarette and hisses every second and a half: use the glow and the sound to find it in the dark.
+* It blows slow clouds of smoke that darken the screen; in [[Expert Mode]] they inflict [[Cursed]] for 2 seconds.
+* Every second or so it throws three lit cigarettes at the player, which inflict [[On Fire!]].
+* Two seconds after being hit, it sinks into the ground and comes out elsewhere, 20 to 35 blocks away (in [[Death Mode]], only one time in two).
+
+=== Phase 2 (below 2/3 health) ===
+Every six seconds it calls [[Possessed Armor]]s, [[Wraith]]s and [[Ghost (enemy)|Ghosts]]. Kill them quickly: they make it hard to follow the glow.
+
+=== Phase 3 (below 1/3 health) ===
+The screen turns grey and ripples. From then on, the player has '''2 minutes''' to kill it, or dies. Save your strongest buffs and potions for this phase.
+
+== General Tips ==
+* Follow the hissing with headphones: it is the most reliable way to find it.
+* After each hit, get ready to look for it again: it always moves away two seconds later.
+
+{{Guides
+| show-main = yes
+| show-boss = yes
+}}

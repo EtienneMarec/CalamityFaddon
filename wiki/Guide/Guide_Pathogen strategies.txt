@@ -1,0 +1,28 @@
+'''[[Pathogen]]''' is a [[Hardmode]] [[Blood Moon]] [[boss]] and part of the [[Elemental route]]. It arrives when two [[town NPC]]s die during a Blood Moon.
+
+This guide describes the fight as it plays in the Calamity Faddon mod, in both [[Fandom Accuracy|modes]].
+
+== Terrain Preparation ==
+The fight happens in your town, and Pathogen turns its inhabitants against you.
+* Move valuable town NPCs away beforehand, or fight in a second town built for this.
+* Leave open space around the houses: Pathogen hides behind blocks and changes hiding spot every 5 seconds.
+
+== Gearing Up ==
+* Homing or piercing weapons to hit it behind blocks.
+* Something against [[Bleeding]]: its contact inflicts Bleeding for 20 seconds.
+
+== The Fight ==
+Pathogen has {{dv|60,000|75,000|80,600}} health.
+* It possesses two town NPCs (three in [[Expert Mode]]; never the Wizard or the Archmage). Possessed NPCs throw blood clots at the player every 1.5 seconds; after 40 seconds they die and become Red Blood Cells.
+* Enemies killed during the fight become White Blood Cells, which rush at the player like Cryocores.
+* Critters and passive NPCs become Platelets, which heal Pathogen if they are not killed in time.
+
+== General Tips ==
+* Kill Platelets first: letting them reach Pathogen undoes your damage.
+* Avoid killing many enemies during the Blood Moon fight: each becomes a White Blood Cell.
+* In [[Death Mode]], it teleports.
+
+{{Guides
+| show-main = yes
+| show-boss = yes
+}}

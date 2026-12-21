@@ -1,0 +1,30 @@
+'''[[Oxygen]]''' is a [[Hardmode]] [[boss]] of [[Space]] and part of the [[Elemental route]]. It is summoned by using a [[Lab Seeking Mechanism]] in Space on a windy day (wind of at least 40%).
+
+This guide describes the fight as it plays in the Calamity Faddon mod, in both [[Fandom Accuracy|modes]].
+
+== Terrain Preparation ==
+Stay in Space: outside of it, Oxygen is enraged.
+* Build a wide platform arena in Space; falling ice blocks come from above.
+* In [[Revengeance Mode]], the player suffocates when too far from it: keep the arena compact.
+
+== Gearing Up ==
+* Wings and a dash; cold protection helps against [[Chilled]] (and [[Frostburn]] in Expert Mode).
+* Piercing weapons for the illusions of phase 3.
+
+== The Fight ==
+Oxygen has {{dv|55,000|65,000|70,600}} health and five phases, one per 20% of its health, like [[Cryogen]].
+# Satellites orbit it and rush at the player one by one; they are invulnerable. Cold winds inflict [[Chilled]] and ice blocks fall.
+# Two [[Diviner Valkyrie]]s join the fight (sometimes an [[Aether Valkyrie]] or [[Sunskater]]s).
+# Illusions appear and absorb projectiles; Oxygen moves by teleporting, like the [[Brain of Cthulhu]].
+# It repeats all its previous attacks, and a wind covers the sound.
+# "Blows you": gusts push the player back.
+
+== General Tips ==
+* In phase 3, aim at the real Oxygen: projectiles that hit an illusion are lost.
+* In phase 5, keep your back away from the arena edge: the gusts push you off the platforms.
+* In [[Death Mode]], it teleports.
+
+{{Guides
+| show-main = yes
+| show-boss = yes
+}}

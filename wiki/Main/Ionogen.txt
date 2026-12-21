@@ -44,6 +44,7 @@ Defeating Ionogen will drop the [[Soul of Ionogen]], which must be sold to the [
 Ionogen is summoned by [[fishing]] in the Sulphurous Sea without any bait, during a [[Thunderstorm]], after the [[Angler]] has been fed to the [[Trasher]].
 
 ==Behavior==
+{{dablink|For more elaborate strategies on defeating Ionogen, see [[Guide:Ionogen strategies]].}}
 Ionogen has 3 main phases similar to [[Cryogen]], however they are based on a specific mechanic unique to this boss fight. It is unable to enrage and can be led out of the biome without any consequences.
 
 Ionogen's gimmick is its "damage capacitance" mechanic, which upgrades its attacks based on how much damage Ionogen accumulates over every 2 seconds. Higher bursts of damage from the player increases Ionogen's damage reduction, as well as upgrades its attacks. The player should be wary of this mechanic and either space their attacks as much as possible, or rely on low-damage weapons to negate it entirely.
