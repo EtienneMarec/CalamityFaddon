@@ -1,0 +1,33 @@
+'''[[The Forbidden Lantern]]''' is a [[Hardmode]] [[boss]] of the [[Sunken Sea]]. It can appear on its own there once a mechanical boss has been defeated, or be summoned with the [[Lantern Shard]].
+
+This guide describes the fight as it plays in the Calamity Faddon mod, in both [[Fandom Accuracy|modes]].
+
+== Terrain Preparation ==
+The Forbidden Lantern barely moves, but fades and teleports 20 to 30 blocks away when the player gets too close.
+* Dig out a wide chamber in the Sunken Sea, with a few rows of [[platform]]s, to dodge the light rays and the prisms.
+* Light sources help in [[Expert Mode]] and above, where its sound waves reduce sight.
+
+== Gearing Up ==
+* Early Hardmode gear, after a mechanical boss. It has {{dv|54,000|68,000|80,000|91,000}} health.
+* Ranged weapons work best, since getting close makes it teleport or pushes the player back.
+
+== The Fight ==
+It uses random attacks, never the same one twice, with a 3-second pause between them:
+* '''Light rays''': four announced rays fired from the top of the screen.
+* '''Seashine Mines''': three mines slow down for 2 seconds, then explode into Sea Prisms.
+* '''Sunken Lantern''': a lantern that moves like a Granite Elemental and shoots Prism Shards.
+
+If the player comes too close, it teleports away (once every 20 seconds); otherwise it releases a wave that pushes back and stuns.
+* '''Expert Mode''': a second phase at 50% health, opened by a sound wave that stuns and reduces sight.
+* '''Revengeance Mode''': the sound waves come in bursts of three.
+* '''Death Mode''': a third phase at 15% health, with earthquakes and more rays, prisms and lanterns.
+
+== General Tips ==
+* Kill the Sunken Lanterns quickly: they keep shooting until destroyed.
+* After its defeat, [[Shatterite Ore]] appears in the Sunken Sea.
+* It can be [[Taming|tamed]] instead of killed: "the false god seeks another follower". Hold a torch within 40 blocks of it for 60 seconds.
+
+{{Guides
+| show-main = yes
+| show-boss = yes
+}}

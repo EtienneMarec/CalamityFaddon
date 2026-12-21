@@ -72,6 +72,7 @@ The Destroyer of Sanity cannot spawn naturally and must be summoned by using the
 *If the Destroyer of Sanity have been defeated prior, it can be resummoned after defeating the [[Wall of Flesh]].
 
 ==Behavior==
+{{dablink|For more elaborate strategies on defeating the Destroyer of Sanity, see [[Guide:Destroyer of Sanity strategies]].}}
 When summoned, the Destroyer of Sanity immediately summons a '''Chaotic Podium''' below itself. The Chaotic Podiums can conjure a force field for the boss, increasing its [[defense]] and [[Damage Reduction|damage reduction]] to 9999 and 99% respectively, essentially making the Destroyer of Sanity immune to most attacks. The force field will be gone after destroying the Chaotic Podium. However, if there is no Chaotic Podium present, the Destroyer of Sanity summons another one every 6 / {{Death|4}} attack cycles. Only 1 Chaotic Podium can be out at a time.
 
 ===Attacks===

@@ -35,6 +35,7 @@
 -->[[Guide:Scramodogen strategies|Scramodogen]]{{•}}<!--
 -->[[File:Aquatic Scourge map.png|18px|link=]] [[Guide:Aquatic Scourge strategies|Aquatic Scourge]]{{•}}<!--
 -->[[File:Brimstone Elemental map.png|18px|link=]] [[Guide:Brimstone Elemental strategies|Brimstone Elemental]]{{•}}<!--
+-->[[Guide:The Forbidden Lantern strategies|The Forbidden Lantern]]{{•}}<!--
 -->[[File:Calamitas map.png|18px|link=]] [[Guide:Calamitas strategies|Calamitas]]{{•}}<!--
 -->[[File:Derellect map.png|18px|link=]] [[Guide:Derellect strategies|The Derellect]]{{•}}<!--
 -->[[File:Eye of Cthulhu Mask.png|18px|link=]] [[Guide:Polyphemalus strategies|Polyphemalus]]{{•}}<!--
@@ -81,6 +82,7 @@
 !style="padding: 0.2em 0.5em" | [[Bosses#Superbosses|Superbosses]]
 |style="padding: 0.2em 0.5em" |<!--
 -->[[File:Adult Eidolon Wyrm map.png|22px|link=]] [[Guide:Adult Eidolon Wyrm strategies|Eidolon Wyrm (adult)]]{{•}}<!--
+-->[[Guide:Destroyer of Sanity strategies|Destroyer of Sanity]]{{•}}<!--
 -->[[Guide:The Fallen Ascended Master, Xeroc strategies|Xeroc]]{{•}}<!--
 -->[[Guide:The Unimaginable Deity, Yald'xoroath strategies|Yald'xoroath]]{{•}}<!--
 -->[[Guide:Purgatory Arbiter, Umbrus strategies|Umbrus]]{{•}}<!--

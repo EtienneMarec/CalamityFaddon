@@ -37,6 +37,7 @@ The '''Forbidden Lantern''' (Japanese: 禁断のランタン ''Kindan no rantan'
 The Forbidden Lantern can spawn on its own in the [[Sunken Sea]] as soon as the player defeats at least 1 mechanicl boss. Alternatively, the Forbidden Lantern can be summoned manually by using the [[Lantern Shard]]. It will try to spawn as close to the geode in the center of the Sunken Sea as possible.
 
 ==Behavior==
+{{dablink|For more elaborate strategies on defeating The Forbidden Lantern, see [[Guide:The Forbidden Lantern strategies]].}}
 The Forbidden Lantern will stay mostly stationary, doing one of the following attacks in a random order:  
 *4 telegraphed '''light rays''' are slowly fired from the top of the player's screen with a slight spread each time.
 *The boss quickly launches 3 [[File:Seashine Mine.png]] '''Seashine Mines''' in random directions that decelerate and stop completely after 2 seconds. After another second has passed, each mine will explode, releasing 5 small [[File:Sea Prism.png]] '''Sea Prisms''' in all directions.

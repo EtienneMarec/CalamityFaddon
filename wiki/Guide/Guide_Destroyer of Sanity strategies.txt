@@ -1,0 +1,32 @@
+'''[[Destroyer of Sanity]]''' is a pre-[[Hardmode]] super-challenge, a [[Brain of Cthulhu]] turned unrecognizable. It is summoned with the [[Fleshly Horn]] in the [[Crimson]] or the [[Corruption]].
+
+This guide describes the fight as it plays in the Calamity Faddon mod, in both [[Fandom Accuracy|modes]].
+
+== Terrain Preparation ==
+* Build a wide arena with several rows of [[platform]]s: it moves from side to side at the top of the screen and rains spikes that explode on blocks.
+* In phase 2, its slam launches the player and disables wings for a few moments: keep platforms under you.
+
+== Gearing Up ==
+* The best pre-Hardmode gear: it has {{dv|45,000|47,500|50,000|50,000}} health, a lot for its stage.
+* Weapons that can reach the Chaotic Podium quickly.
+* Something against [[Confused]] and [[Obstructed]] for phase 2.
+
+== The Fight ==
+A '''Chaotic Podium''' protects it (9999 defense, 99% damage reduction) as long as the podium exists; destroy it to damage the boss. Without a podium, it makes a new one every {{dv|6|6|6|4}} seconds.
+=== Phase 1 ===
+* Rings of dark energy that spiral out, volleys of lasers that head back toward the player, and a rain of spikes.
+* Every 4 cycles, crossed white lines, then its mirages slice through them.
+* After using the same attack three times, it uses an empowered version: shadow balls that burst into pillars, a horizontal charge that sows explosives, or spiked balls.
+
+=== Phase 2 (below 50% health) ===
+Six podiums appear (no new ones afterward). It turns red and moves like the Brain of Cthulhu. Its balls and pillars inflict Confused and Obstructed, its spikes bounce, and every few cycles it slams the player away or surrounds them with dark eyes. In [[Expert Mode]], Sacrumentic Screamers join the fight.
+
+== General Tips ==
+* Always destroy the podium first: everything else is wasted damage.
+* Its materials cannot be used until Hardmode, so keep the drops for later.
+* As a superboss, the Destroyer of Sanity has no [[Taming]] method.
+
+{{Guides
+| show-main = yes
+| show-boss = yes
+}}
