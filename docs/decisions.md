@@ -6585,7 +6585,7 @@ infobox ; rareté « C4 » (`RarityC4`) ; prix `{{value|0|0|0|0|5}}` : 5e pièce
   49 redirections vers terraria.wiki.gg (`#REDIRECT [[tgc:...]]`, comme les ~1000 du Fandom) pour les objets vanilla que
   nos pages citent sans page : teintures, armures de chlorophyte, de tortue et de spectre de « Vanilla item recipes », plus
   Glass Kiln, Gray Zapinator et Rope. Liens rouges laissés : ceux des navbox du Fandom (Lacelic Tonic, Lunar Kunai...), le
-  navbox des personnages sur Estranged Son (même liste que sur les autres pages d'ennemis), un projectile (Stratus Star).
+  navbox des personnages sur Estranged Son (même liste que sur les autres pages d'ennemis), un projectile (Stratus Star). Puis « Noxus Sprayer » (Challenges) → redirection vers [[Umbren Sprayer]], son nom après le renommage Noxus → Umbrus.
   **[technique]** Supreme Cryogen : les trois images du Fandom (Hydrogen, Oxygen, Scramodogen) étaient imbriquées l'une
   dans la légende de l'autre ; notre MediaWiki affiche alors le wikitexte brut. Séparées en trois vignettes, mêmes légendes.
   **[technique]** Page d'accueil : icônes de The Scrapyard Ensemble, Cyrogen et The Wall of Gifts prises dans les fichiers
