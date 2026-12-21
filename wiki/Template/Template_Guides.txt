@@ -32,6 +32,7 @@
 -->[[File:Oxygen Mask.png|18px|link=]] [[Guide:Oxygen strategies|Oxygen]]{{•}}<!--
 -->[[File:Pathogen Mask.png|18px|link=]] [[Guide:Pathogen strategies|Pathogen]]{{•}}<!--
 -->[[File:Phytogen Mask.png|18px|link=]] [[Guide:Phytogen strategies|Phytogen]]{{•}}<!--
+-->[[Guide:Scramodogen strategies|Scramodogen]]{{•}}<!--
 -->[[File:Aquatic Scourge map.png|18px|link=]] [[Guide:Aquatic Scourge strategies|Aquatic Scourge]]{{•}}<!--
 -->[[File:Brimstone Elemental map.png|18px|link=]] [[Guide:Brimstone Elemental strategies|Brimstone Elemental]]{{•}}<!--
 -->[[File:Calamitas map.png|18px|link=]] [[Guide:Calamitas strategies|Calamitas]]{{•}}<!--

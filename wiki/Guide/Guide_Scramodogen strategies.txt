@@ -1,0 +1,29 @@
+'''[[Scramodogen]]''' is a [[Hardmode]] [[boss]], a green [[Cryogen]]. It is summoned by using a [[Cryo Key]] in the surface [[tgc:Forest|Forest]] once [[Cryogen]], [[Pathogen]] and [[Pyrogen]] have been defeated.
+
+This guide describes the fight as it plays in the Calamity Faddon mod, in both [[Fandom Accuracy|modes]].
+
+== Terrain Preparation ==
+Scramodogen gets faster with each phase. A flat forest surface with a row or two of [[platform]]s is enough.
+* [[Campfire]]s and [[Heart Lantern]]s near the arena.
+
+== Gearing Up ==
+* The gear you used against Cryogen and Pyrogen.
+* Something against [[On Fire!]], inflicted by its flames in phase 2.
+
+== The Fight ==
+Scramodogen has 15,000 health in every difficulty, 45 defense and a shield of 500 health.
+# '''Shield up''': it flies slowly and shoots scram shards. Break the shield.
+# '''Shield broken''': it moves faster and breathes scramo flames that set the player on fire.
+# '''Below 5,000 health''': it becomes much faster and slightly smaller, and throws scam cards.
+
+It drops [[Scramodogens soul|Scramodogen's Soul]].
+
+== General Tips ==
+* Keep your best damage for phase 3: it is short but fast.
+* Scramodogen can be [[Taming|tamed]] instead of killed: lead it into the surface [[Jungle]] (3 seconds in total).
+* Scramodogen comes back as one of the two clones of [[Supreme Cryogen]].
+
+{{Guides
+| show-main = yes
+| show-boss = yes
+}}
