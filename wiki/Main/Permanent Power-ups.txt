@@ -1,0 +1,51 @@
+'''Permanent Power-ups''' are consumable items that permanently improve the player. Each one can only be used once per player. Many of them are exclusive to [[Revengeance Mode]], since they improve its [[Rage Meter|Rage]], [[Adrenaline Meter|Adrenaline]] and [[Stamina Meter|Stamina]] meters.
+
+== Maximum life ==
+These four items increase the player's maximum life, as an extension to [[Life Fruit]]s:
+* {{item|Hemagrape}}: thrown into water during a [[Blood Moon]].
+* {{item|Miracle Fruit}}: found on Jungle [[Planetoid]]s.
+* {{item|Sambucus Fruit}}: from the [[Dye Trader]]'s [[Strange Plant]] quests after [[Providence, the Profaned Goddess|Providence]].
+* {{item|Dragonfruit}}: from [[Sky Crate]]s opened while a [[Wyvern]] is alive.
+
+== Maximum mana ==
+Each of these increases the player's maximum [[mana]] by 50:
+* {{item|Comet Shard}}
+* {{item|Ethereal Core}}
+* {{item|Phantom Heart}}
+
+== Covering slots ==
+* {{item|Celestial Onion}} (dropped by the [[Moon Lord]]): a sixth ({{expert|seventh}}) [[covering]] slot.
+* {{item|Chaotic Grapes}} (dropped by [[Purgatory Arbiter, Umbrus|Umbrus]]): an eighth covering slot.
+
+== Rage Mode ==
+* {{item|Mushroom Plasma Root}} ([[Crabulon]]), {{item|Infernal Blood}} ([[Ravager]]) and {{item|Red Lightning Container}} ([[The Dragonfolly]]): Rage Mode lasts one second longer.
+* {{item|Rage of the Cosmos}} (crafted from the three above): Rage Mode lasts three seconds longer.
+* {{item|Ha-pu Fruit}} (one of the three boss upgrades thrown into [[Shimmer]]): Rage Mode damage +5%.
+* {{item|Potato Cat}}: Rage Mode damage +45%.
+* {{item|YashBrowns}}: Rage Mode lasts 2 seconds longer, and Adrenaline Mode gains damage and damage reduction.
+
+== Adrenaline Mode ==
+* {{item|Electrolyte Gel Pack}} ([[The Slime God]]), {{item|Starlight Fuel Cell}} ([[Astrum Aureus]]) and {{item|Ectoheart}} ([[Polterghast]]): Adrenaline Mode damage +15% and damage reduction +5%.
+* {{item|Adrenaline of the Gods}} (crafted from the three above): damage +45% and damage reduction +15%.
+* {{item|Coco's Feather}} (one of the three boss upgrades thrown into Shimmer): Adrenaline Mode lasts half a second longer.
+* {{item|JOOZ}}: Adrenaline charges 10% faster, and hits during boss fights only drain half the meter.
+
+== Stamina ==
+* {{item|Dust Bunny}} ([[Deerclops]]): Stamina +100.
+* {{item|Magma Booster}} ([[Calamitas]]): Stamina +150.
+* {{item|Ever Ink}} ([[Signus, Envoy of the Devourer|Signus]]): Stamina +250.
+* {{item|Stamina of the Vengeful}} (crafted from the three above): Stamina +500.
+* {{item|Cookie Bunny}}: Stamina is used up 50% more slowly.
+* {{item|Elder Berry}}: gives the player a dash, once the three Stamina upgrades have been used.
+* {{item|Sunwitch}} (crafted from the combined upgrades): improves Rage, Adrenaline and Stamina at once.
+
+== Other bonuses ==
+These craftable Hardmode items each give one permanent bonus:
+* {{item|Bagel Nuts}}: armor penetration +25.
+* {{item|Chez}}: critical strike chance and critical strike damage +7%.
+* {{item|Ham Pie}}: damage reduction +8% and defense +8, and defense damage is halved.
+* {{item|Juzie}}: life regeneration +8 and life regeneration ramps up 40% faster.
+* {{item|KEX}}: attack speed, movement speed and acceleration +15%.
+* {{item|SAUS}}: damage +10%.
+
+[[Category:Consumable items]]
