@@ -6579,6 +6579,8 @@ infobox ; rareté « C4 » (`RarityC4`) ; prix `{{value|0|0|0|0|5}}` : 5e pièce
   nos pages citent sans page : teintures, armures de chlorophyte, de tortue et de spectre de « Vanilla item recipes », plus
   Glass Kiln, Gray Zapinator et Rope. Liens rouges laissés : ceux des navbox du Fandom (Lacelic Tonic, Lunar Kunai...), le
   navbox des personnages sur Estranged Son (même liste que sur les autres pages d'ennemis), un projectile (Stratus Star).
+  **[technique]** Supreme Cryogen : les trois images du Fandom (Hydrogen, Oxygen, Scramodogen) étaient imbriquées l'une
+  dans la légende de l'autre ; notre MediaWiki affiche alors le wikitexte brut. Séparées en trois vignettes, mêmes légendes.
 - **[validé 08/12] Retour de tests du 08/12** (wiki) :
   - Interwikis tgc, thm, soa marqués « Forward » (`iw_local`, Special:Interwiki) : MediaWiki ne suit une redirection
     vers un autre wiki que pour un préfixe local ; avant, Traveling Merchant affichait une page « Redirect page ».
