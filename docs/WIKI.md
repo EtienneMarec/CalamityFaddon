@@ -126,6 +126,7 @@ Icône d'onglet (ManageWiki, `$wgFavicon`, 07/12) : `wiki_sprites_custom/Calamit
   (titre d'une page faite cité dans `docs/TESTS.md`), `modified` (parties qui diffèrent de la page du Fandom : champs de
   l'infobox, « Calamity++ values added » pour les `{{mode}}`, sections), `new` (page sans original sur le Fandom),
   statut `history` (changelogs et pages gardées pour l'histoire), `edited` (page sans statut mais modifiée).
+  `fullonly` (21/12) : refonte de `Common/Legacy`, ancienne version en Full Fandom seulement (Calamity++ garde l'actuelle).
   Statut, d'après `data/wiki_index.json` :
   `done` (contenu ajouté par le mod, classe avec `/// Wiki :` ou données générées), `game` (contenu de Calamity ajusté
   à la page : pages officielles, renommées, groupes), `terraria` (nom présent dans Terraria, `data/vanilla_names.json`),

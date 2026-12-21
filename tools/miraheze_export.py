@@ -303,6 +303,9 @@ def build():
             d["origin"] = origin
             if origin == "modified":
                 d["changes"] = ", ".join(changes[t])
+            # reworks of Common/Legacy: the old version in Full Fandom only, Calamity++ keeps the current one (21/12)
+            if origin == "legacy" and ((p["entry"] or {}).get("implemented") or "").startswith("Common/Legacy"):
+                d["fullonly"] = 1
         if st in ("done", "game", "generic", "terraria") and t in partial:
             d["partial"] = 1
         # Contenu de Calamity : ce que la page décrit et que le jeu ne fait pas (stats non appliquées, fonctionnement

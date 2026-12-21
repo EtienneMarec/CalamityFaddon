@@ -6598,6 +6598,10 @@ infobox ; rareté « C4 » (`RarityC4`) ; prix `{{value|0|0|0|0|5}}` : 5e pièce
   existants (Scrapyard Ensemble.png, Cryogen map.png, Wall of Gifts.png) ; Necron, Seeker et Void Hydra n'ont aucune image,
   ni chez nous ni sur le Fandom (liens d'image rouges laissés). Bandeau « Edited for Calamity Faddon » : les modèles des
   titres de section ({{fantag|...}}) en sont retirés, ils s'affichaient en wikitexte brut (`miraheze_banner.py`).
+  **[choix 21/12]** Bandeau « Old Calamity content, brought back » des refontes de `Common/Legacy` (93 pages, Hydra, Magna
+  Cannon...) : paramètre `fullonly`, qui ajoute que cette ancienne version n'existe qu'en Full Fandom et que Calamity++ garde
+  celle de Calamity 2.2.2. Les textes de ces pages ne décrivent que l'ancienne version (seules les stats ont `{{mode}}`).
+  Mêmes nuits : notes de mode sur les pages Crabulon et Spy (section Stealth).
 - **[validé 08/12] Retour de tests du 08/12** (wiki) :
   - Interwikis tgc, thm, soa marqués « Forward » (`iw_local`, Special:Interwiki) : MediaWiki ne suit une redirection
     vers un autre wiki que pour un préfixe local ; avant, Traveling Merchant affichait une page « Redirect page ».
