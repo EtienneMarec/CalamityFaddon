@@ -6560,7 +6560,8 @@ infobox ; rareté « C4 » (`RarityC4`) ; prix `{{value|0|0|0|0|5}}` : 5e pièce
     « Guide:Umbrus strategies » du Fandom (sa liste d'équipement gardée en « Suggested gear »), l'autre titre devenu une redirection, The Calamity et Unstable Calamity (« Guide:Unstable Calamity strategies », nom que Challenges utilisait déjà ; le lien de sa page, « The Unstable Calamity », corrigé) (méthodes de Taming [choix, à valider] citées telles que le mod les fait).
 - **[choix 21/12]** Liens rouges les plus fréquents : page « Permanent Power-ups » créée (19 liens et deux redirections du
   Fandom pointaient vers elle sans qu'elle existe), rédigée d'après les pages de chaque objet (pas de valeurs de vie : les
-  pages n'en donnent pas) ; redirection « The Entropic God, Umbrus » → « Purgatory Arbiter, Umbrus » (15 pages l'utilisent).
+  pages n'en donnent pas) ; redirection « The Entropic God, Umbrus » → « Purgatory Arbiter, Umbrus » (15 pages l'utilisent) ; redirections Rogue → Rogue Class,
+  Rogue weapons → Rogue weapon, Corpulent armor → Corpulent coverings, Whips → Whip.
 - **[validé 08/12] Retour de tests du 08/12** (wiki) :
   - Interwikis tgc, thm, soa marqués « Forward » (`iw_local`, Special:Interwiki) : MediaWiki ne suit une redirection
     vers un autre wiki que pour un préfixe local ; avant, Traveling Merchant affichait une page « Redirect page ».
