@@ -14,6 +14,7 @@
 -->[[File:Desert Scourge map.png|22px|link=]] [[Guide:Desert Scourge strategies|Desert Scourge]]{{•}}<!--
 -->[[Guide:Grand Thunder Cnidrion strategies|Grand Thunder Cnidrion]]{{•}}<!--
 -->[[Guide:Acidsighter strategies|Acidsighter]]{{•}}<!--
+-->[[Guide:The Calamity strategies|The Calamity]]{{•}}<!--
 -->[[File:Crabulon map.png|20px|link=]] [[Guide:Crabulon strategies|Crabulon]]{{•}}<!--
 -->[[File:Hive Mind map.png|18px|link=]] [[Guide:The Hive Mind strategies|The Hive Mind]]{{•}}<!--
 -->[[File:Perforator Hive map.png|18px|link=]] [[Guide:The Perforators strategies|The Perforators]]{{•}}<!--
@@ -69,6 +70,7 @@
 -->[[File:Draedon Mask.png|18px|link=]] [[Guide:Exo Mechs strategies|Exo Mechs]]{{•}}<!--
 -->[[File:Hypnos Mask.png|18px|link=]] [[Guide:XP-00 Hypnos strategies|XP-00 Hypnos]]{{•}}<!--
 -->[[Guide:Bizhaarim strategies|Bizhaarim]]{{•}}<!--
+-->[[Guide:Unstable Calamity strategies|Unstable Calamity]]{{•}}<!--
 -->[[File:Supreme Calamitas map.png|18px|link=]] [[Guide:Supreme Calamitas strategies|Supreme Calamitas]]
 |-
 

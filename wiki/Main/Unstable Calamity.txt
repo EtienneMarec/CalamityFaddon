@@ -57,7 +57,7 @@ At 2 minutes and 45 seconds, the Unstable Calamity will teleport near the player
 * All damage inflicted bypasses invincibility frames, death prevention, and even godmode.
 
 ==Tips==
-{{dablink|For more elaborate strategies on defeating The Unstable Calamity, including [[weapon]] and [[tgc:Guide:Arena|arena]] recommendations, see [[Guide:The Unstable Calamity strategies]].}}
+{{dablink|For more elaborate strategies on defeating The Unstable Calamity, including [[weapon]] and [[tgc:Guide:Arena|arena]] recommendations, see [[Guide:Unstable Calamity strategies]].}}
 *Due to its unique battle, gear should be focused on movement.
 **Death prevention items will be useless as the Unstable Calamity bypasses them.
 *Any strategies used for the [[Torch God]] event is applicable during the fight.

@@ -1,0 +1,35 @@
+'''[[Unstable Calamity]]''' is a post-[[Moon Lord]] survival boss, summoned by right-clicking the [[Awakening]] once the Moon Lord has been defeated.
+
+This guide describes the fight as it plays in the Calamity Faddon mod, in both [[Fandom Accuracy|modes]].
+
+== Terrain Preparation ==
+The Unstable Calamity cannot be damaged: it is defeated once the players have survived '''3 minutes'''. Anything it touches the player with kills instantly, through invincibility frames, death prevention and god mode.
+* A large, open sky area: its final attack draws a border of lasers 45 blocks around the player.
+
+== Gearing Up ==
+* Only mobility matters: the fastest wings, a dash, infinite flight if possible.
+* Armor, health and damage are useless here.
+
+== The Fight ==
+=== Phase 1 (motionless) ===
+* A Singularity above the player fires a half circle of Death Lasers.
+* Three volleys of Calamity Lasers in eight directions.
+* A circle of Death Lasers.
+
+=== Phase 2 (after 1 minute 30 seconds) ===
+* Five teleports and dashes, each teleport firing Calamity Lasers in eight directions.
+* Five Darkscules follow the player for 5 seconds, then explode into four Death Lasers.
+* Three rounds of three Singularities with Calamity Lasers; then the cycle starts over.
+
+=== Final attack (after 2 minutes 45 seconds) ===
+It teleports near the player, draws a border of Calamity Lasers around them and fires eight Giga Beams that spin slowly for 10 seconds. Turn with the beams, staying between two of them.
+
+== General Tips ==
+* In multiplayer, the fight is won if at least one player is alive at 3:00.
+* Lead the Darkscules away before they explode.
+* It can be [[Taming|tamed]] instead of survived: hold an [[Ogscule]] within 50 blocks of it for 30 seconds in total. The Ogscule comes from Demon Eyes, so no boss needs to be killed for it.
+
+{{Guides
+| show-main = yes
+| show-boss = yes
+}}

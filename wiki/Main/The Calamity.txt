@@ -34,6 +34,7 @@ Finality=[[File:The_Finality.png]]
 ==Spawn==
 <font face="thecalamity" color="#ff0000"><span style="text-shadow: 0 0 20px black;">'''The Calamity'''</font> can be spawned in any biome by right clicking the [[Awakening]] [[lore item]].
 ==Behavior==
+{{dablink|For strategies on surviving The Calamity, see [[Guide:The Calamity strategies]].}}
 <font face="thecalamity" color="#ff0000"><span style="text-shadow: 0 0 20px black;">'''The Calamity'''</font>'s battle is unique as <font face="thecalamity" color="#ff0000"><span style="text-shadow: 0 0 20px black;">'''The Calamity'''</font> will be automatically defeated after all players have survived for 1 minute and 30 seconds after summoning <font face="thecalamity" color="#ff0000"><span style="text-shadow: 0 0 20px black;">'''The Calamity'''</font>. During the fight, <font face="thecalamity" color="#ff0000"><span style="text-shadow: 0 0 20px black;">'''The Calamity'''</font> is immune to any form of damage and will remain stationary during both phases.
 
 In its first phase, <font face="thecalamity" color="#ff0000"><span style="text-shadow: 0 0 20px black;">'''The Calamity'''</font> summons 2 {{item|Dark_Vein|nolink=yes|ext=png|maxsize=42px|Dark Veins}} from random locations that fire a spread of death lasers at the player.

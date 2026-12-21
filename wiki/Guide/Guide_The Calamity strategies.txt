@@ -1,0 +1,34 @@
+'''[[The Calamity]]''' is the first challenge of the game, available before [[Hardmode]]. It is summoned anywhere by right-clicking the [[Awakening]] before the [[Moon Lord]] has been defeated.
+
+This guide describes the fight as it plays in the Calamity Faddon mod, in both [[Fandom Accuracy|modes]].
+
+== Terrain Preparation ==
+The Calamity cannot be damaged: it is a survival fight. It stays motionless and is defeated once the players have survived '''1 minute 30 seconds'''. Its lasers kill instantly, through invincibility frames, death prevention and god mode.
+* Use a large open space: lasers come from random spots around the player.
+* Remove obstacles that could block your movement; terrain does not stop the lasers.
+
+== Gearing Up ==
+* Armor and health do not matter: only mobility does. Bring the best wings, boots and dash you have.
+* Swiftness, Featherfall and Gravitation potions can help, depending on how you dodge.
+
+== The Fight ==
+=== Phase 1 ===
+Every 2.5 seconds, two Dark Veins appear at random spots and fire a fan of five Death Lasers. Watch where each vein appears and move out of its fan.
+
+=== Phase 2 (after 45 seconds) ===
+''"Things are about to get Calamitous!"''
+* Telegraphed Calamity Lasers replace the Dark Veins: a warning line appears for two thirds of a second, then the laser fires.
+* The eye fires Death Lasers at the nearest player.
+* Darkscules float around the player, then explode into Calamity Lasers (at once if the player gets close).
+
+Surviving to the end gives the Calamitous Certificate.
+
+== General Tips ==
+* Keep moving, but in short, controlled steps: running far makes the warning lines harder to read.
+* Stay away from the Darkscules.
+* It can be [[Taming|tamed]] instead of survived: hold an [[Ogscule]] within 50 blocks of it for 30 seconds in total.
+
+{{Guides
+| show-main = yes
+| show-boss = yes
+}}
