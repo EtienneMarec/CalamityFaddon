@@ -6569,6 +6569,11 @@ infobox ; rareté « C4 » (`RarityC4`) ; prix `{{value|0|0|0|0|5}}` : 5e pièce
     ajouté en bas) et du Grand Thunder Cnidrion (sans rien reprendre du vandalisme de sa page).
     Puis Distortion Essence Sphere (après The Starborn Moth), The Forbidden Lantern (après Brimstone Elemental), Destroyer of Sanity (rangée Superbosses), Ceasing Void, Devil of Vehemence, Scramodogen (après Phytogen dans le navbox), Mirage Mallah (le guide dit que le Canopic Jar n'existe qu'en Calamity++), Pandora, Profusion, Acidsighter, Mechawyrm, Bizhaarim (titre court du lien rouge de sa page) Xeroc, Yald'xoroath, Umbrus et Exodygen (rangée Superbosses du navbox) ; Umbrus : écrit d'abord sous « Guide:Purgatory Arbiter, Umbrus strategies », puis fusionné dans le
     « Guide:Umbrus strategies » du Fandom (sa liste d'équipement gardée en « Suggested gear »), l'autre titre devenu une redirection, The Calamity et Unstable Calamity (« Guide:Unstable Calamity strategies », nom que Challenges utilisait déjà ; le lien de sa page, « The Unstable Calamity », corrigé) (méthodes de Taming [choix, à valider] citées telles que le mod les fait).
+  - **[choix 21/12]** Guides du Fandom mis à jour pour les combats que le mod change : Crabulon (phase passive de Full
+    Fandom, seconde phase sous terre, Crabulon intoxiqué ; apparition par fusion Mushroom Elemental + Barocrab) et Ravager
+    (« The Fight » réécrit pour Meatmetal Sans : 23 coups comptés, Calamity++ puis Full Fandom avec phase 1.5, phase 2 et
+    modes ; conseil de ne pas l'épargner, la page en fait une trahison mortelle). Équipement du Fandom laissé tel quel, avec
+    une phrase qui dit qu'il compte peu. Les autres boss ne changent que par leurs stats ou le Taming : guides inchangés.
 - **[choix 21/12]** Liens rouges les plus fréquents : page « Permanent Power-ups » créée (19 liens et deux redirections du
   Fandom pointaient vers elle sans qu'elle existe), rédigée d'après les pages de chaque objet (pas de valeurs de vie : les
   pages n'en donnent pas) ; redirection « The Entropic God, Umbrus » → « Purgatory Arbiter, Umbrus » (15 pages l'utilisent) ; redirections Rogue → Rogue Class,

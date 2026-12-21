@@ -132,7 +132,7 @@ intégrer leurs pages (ici, ou en sous-mods), et les addons pas encore classés.
 - [ ] **Un guide de stratégie par boss** (`Guide:<Boss> strategies`) : 36 guides existent (Fandom), environ 60 boss
       du wiki n'en ont pas (comptage par l'infobox, à affiner : boss inventés, de blague ou d'addon compris), d'où des
       liens « manquants ». Écrire au moins un guide court (apparition, attaques, conseils, équipement) pour chaque boss
-      implémenté ; mettre à jour les guides existants dont le combat a changé (Meatmetal Sans / Ravager, Crabulon...).
+      implémenté ; mettre à jour les guides existants dont le combat a changé (Meatmetal Sans / Ravager et Crabulon : faits le 21/12).
       Faits (21/12) : The Starborn Moth, Empyreon, Aetherial Guardian, Olistene, Goozma, Cumulomenace (ajoutés à
       `Template:Guides`), puis Polyphemalus, Wulfrum Excavator, Adult Eidolon Wyrm ; nuit du 20 au 21/12 : les six -gen,
       Garon, Sigmund, Supreme Cryogen, Grand Thunder Cnidrion, Pandora, Profusion, Acidsighter, Mechawyrm, Bizhaarim,

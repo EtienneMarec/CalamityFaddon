@@ -2,6 +2,8 @@
 {{#lst:Ravager|npc infobox}}
 The '''[[Ravager]]''' is a [[Hardmode]] boss that can be fought at any time, however it is recommended to fight it after [[Golem]]. Ravager is summoned with a [[Death Whistle]] at any time.
 
+In Calamity Faddon, the Ravager is fought as '''Meatmetal Sans''': the weapon advice below matters much less than usual, because the fight is decided by the number of hits landed, not by damage. This guide describes the fight as it plays in the Calamity Faddon mod, in both [[Fandom Accuracy|modes]].
+
 This guide will mention items exclusive to [[Expert Mode|Expert]] and [[Revengeance Mode]] with no special formatting and will follow the intended progression.
 
 == Terrain Preparation ==
@@ -129,21 +131,31 @@ Weapons that are either dropped by [[Providence, the Profaned Goddess]] or made 
 *The [[Well Fed]] buff provides a useful all around stat boost.
 
 == The Fight ==
-=== Phase One ===
-Ravager has a similar AI to [[Golem]]: it attempts to jump above the player, stomp down, and deal heavy contact damage along with inflicting [[Armor Crunch]]. Dashes are crucial in order to avoid this attack. It is a slow-moving enemy and has a large hitbox, but makes up for it with its great amount of health and its high damaging attacks. Each of its body parts has separate health bars and they all move separately from each other with no distinct pattern. It has two claws on either side that shoot out in a similar fashion to Golem Fists. These can be avoided by speedily flying upwards or by attacking them to knock them back. The head shoots a homing nuke which can home in on the player but explodes after a short amount of time.
+Meatmetal Sans has 23 health, and each attack that connects removes exactly one: its defense and damage reduction do not matter, and damage over time does not count. After each counted hit it shows "MISS", throws the player far away and dodges everything for 1.5 seconds; wait for the dodge to end before attacking again. In exchange, all of its attacks deal exactly 1 damage and inflict [[tgc:Poisoned|Poisoned]] for 5 seconds, so its regular attacks are rarely a real threat to your life. Its sprite changes after the 12th hit.
 
-=== Phase Two ===
-Ravager will inflict the Weak Petrification debuff, effectively grounding the player. It will also stop performing all its previous attacks. Ravager's head will detach from its body and start hovering around the player, occasionally firing a burst of bolts that inflict [[On Fire!]]. Ravager will aggressively launch itself into the air and attempt to align with the player before stomping down. It should be noted that it will not deal contact damage until it stomps down. The best way to dodge this attack is to run away in a straight line.
+=== Calamity++ ===
+Meatmetal Sans moves like Calamity's Ravager (jumps, stomps, rock and flame pillars in Expert Mode), without its claws, legs or detached head. Keep moving, land a hit whenever the dodge ends, and repeat 23 times. Mobility is everything: dashes, flight and a [[Rod of Discord]] make it short.
 
-=== Expert Mode ===
-Ravager occasionally summons two large rock pillars that fly up into the air in an attempt to slam into the player, inflicting [[Armor Crunch]] if they connect. These can be avoided by dashing away from Ravager and keeping some distance from him. The rock pillars also cannot travel through platforms, allowing them to be dodged by hiding under one. It also summons two flame pillars that spawn on either side of the player and fire bouncing blue flames in the air. If you keep moving throughout the fight these should be a little easier to handle.
+=== Full Fandom ===
+Meatmetal Sans stays in place and fights with the attacks described on its page.
+*'''Talking:''' it talks at the start of the fight and after each hit (dialogue box at the top of the screen). While it talks, the player has the Listening debuff and cannot attack.
+*'''Aichmomania:''' for the whole fight, only true melee weapons and Spy weapons can be used. Pick a fast true melee weapon or a Spy weapon for this fight, whatever its damage.
+*'''Regular attacks:''' bones bursting from the ground under "!" marks (sometimes after throwing the player against a wall, the floor or the ceiling, in which case the bones come out of that surface), Gaster Blasters, Metal Cogs that bounce four times, and slow colored lasers: a blue laser hits you if you move, an orange one if you stand still; burgundy, forest green and brown lasers follow less reliable rules. It also spits fireballs that set you [[On Fire!]]. These attacks ignore most of your invincibility frames.
+*'''Special attacks:''' after each counted hit, or 30 seconds after the previous one, it traps the player in a box: long bones with a hole to pass through, a small platform moving over a sea of bones, or bones coming from below and above. Stay calm and follow the gaps.
 
-=== Revengeance and Death Mode ===
-A few aspects of the fight are quicker: Ravager itself will jump more often, the drill missiles will track the player more accurately and faster while the Flame Pillars shoot projectiles in faster.
-In Death Mode, all projectiles are roughly twice as fast.
+==== Phase 1.5 ====
+On the 12th hit, its attacks stop and it gives a speech. Hit it again to start the second phase. '''Do not spare it''': waiting 15 seconds without hitting makes it pretend you made the right choice, then it fills the screen with bones that kill instantly. Using a [[Rod of Discord]] more than three times during the fight leads to the same betrayal.
+
+==== Phase Two ====
+Its attacks get faster and nastier: a giant bone spins three times in the middle of the screen, it teleports every 10 seconds, its metal bones explode and its Metal Cogs split in two. Its special attacks become a box surrounded by spinning Gaster Blasters, blackouts each followed by a first-phase special attack, and a throw upward then sideways followed by 30 seconds of bones coming head-on.
+
+==== Higher difficulties ====
+*[[Expert Mode]]: the second phase is faster, and lasers and fireballs come more often.
+*[[Revengeance Mode]]: each time its eyes shoot, there is a 10% chance that it fires a [[Handheld Tank]] shell instead. The shell does not poison, but it cuts your current life in half: keep your health high so that two shells in a row do not kill you. It also teleports more often in the second phase.
+*[[Death Mode]]: its attacks deal 2 damage instead of 1, and it speeds up again halfway through the second phase. Every moment carries a tiny chance that a Minuteman-III strikes: it kills every player, Meatmetal Sans and all enemies, with no loot.
 
 === General Tips ===
-*Cursed Inferno and Ichor are both debuffs that can affect Ravager, allowing the player to deal more damage.
+*Debuffs and raw damage do not shorten the fight: only hits count. Fast weapons let you land a hit as soon as each dodge ends.
 *The [[Rod of Discord]] (or [[Normality Relocator]] for the post-Providence fight) can allow the player to instantly teleport away from attacks.
 
 {{Guides
