@@ -75,7 +75,7 @@ Upon spawning, the Magnificent Lightning Avian will rain lightning sparks onto t
 |}
 
 == Tips ==
-{{dablink|For more elaborate strategies on defeating The Magnificent Lightning Avian, including [[weapon]] and [[tgc:Guide:Arena|arena]] recommendations, see [[Guide:The Magnificent Lightning Avian strategies]].}}
+{{dablink|For more elaborate strategies on defeating The Magnificent Lightning Avian, including [[weapon]] and [[tgc:Guide:Arena|arena]] recommendations, see [[Guide:The Dragonfolly strategies]].}}
 *The Magnificent Lightning Avian is incredibly quick, making high acceleration and max speed a must.
 *Focus on the Magnificent Lightning Avian as much as possible. Defeating the Draconic Swarmers is futile, as more will easily spawn in their place.
 *Circling the Swarmers is an effective way to avoid being hit, as they reduce in speed when changing direction. Make sure to dodge the spars, however, as they can easily swarm the player.

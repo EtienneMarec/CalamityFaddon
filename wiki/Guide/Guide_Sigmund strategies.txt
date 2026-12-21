@@ -1,1 +1,28 @@
-Git good
+Git good.
+
+'''[[Sigmund]]''' is a post-[[Moon Lord]] [[boss]] summoned by using the [[Kos Fragment]] in [[The Underworld]], at any time.
+
+This guide describes the fight as it plays in the Calamity Faddon mod, in both [[Fandom Accuracy|modes]].
+
+== Terrain Preparation ==
+Sigmund walks toward the player and jumps to reach them: he has no projectiles, so a long flat arena is all you need.
+* Clear a long, flat strip of the Underworld and remove the lava pools.
+
+== Gearing Up ==
+* Any post-Moon Lord armor; ranged and magic weapons let you stay out of reach.
+* Wings or a mount, to fly over him when he jumps.
+* Something against [[Whispering Death]], which his contact inflicts for 7 seconds.
+
+== The Fight ==
+Sigmund has {{dv|297,000|475,200|570,240}} health and 60 defense, and is immune to [[Confused]] and Whispering Death. He only walks toward the player and jumps to meet them.
+* Stay at range and keep moving away along the arena.
+* When he jumps, fly over him to the other side.
+* The [[Steel Kunai]] only deals 90% of its damage to him.
+
+== General Tips ==
+* Sigmund can be [[Taming|tamed]] instead of killed: stay within 20 blocks of him without hitting him for {{mode|90|60}} seconds.
+
+{{Guides
+| show-main = yes
+| show-boss = yes
+}}

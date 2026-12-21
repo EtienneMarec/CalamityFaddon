@@ -1,0 +1,48 @@
+'''[[Garon]]''' is a post-[[Moon Lord]] [[boss]], meant to be fought after [[The Devourer of Gods]]. He is summoned by fishing with a [[Delicious Worm]] in the [[Baron Strait]]. He is one of the fastest bosses of the mod: almost every attack is a charge.
+
+This guide describes the fight as it plays in the Calamity Faddon mod, in both [[Fandom Accuracy|modes]].
+
+== Terrain Preparation ==
+At the start of the fight, Garon raises two acid pillars to the left and right of the player ({{dv|218.75|187.5}} blocks away): '''touching them kills the player instantly'''. Flying higher than {{dv|660|555}} blocks above the summoning spot enrages him (projectile damage ×5).
+* Build a wide platform arena centered on the summoning spot, a little shorter than the space between the pillars.
+* Put a column of solid blocks in front of each pillar so a dash cannot carry you into it.
+* [[Campfire]]s, [[Heart Lantern]]s and a [[Honey]] pool in the middle.
+
+== Gearing Up ==
+=== Armor ===
+* [[God Slayer armor]], [[Bloodflare armor]] or [[Silva armor]].
+=== Accessories ===
+* The fastest wings you have and a dash. A dash that deals damage, such as the [[Asgardian Aegis]] or [[Elysian Aegis]], cancels his contact damage while you pass through him.
+* The [[Rod of Discord]] or the [[Normality Relocator]] help escape Fishnadoes.
+=== Miscellaneous ===
+* '''[[Delicious Meat]]''': eating it during the fight gives a 5-second truce once per fight (you and Garon are invulnerable, he stops attacking and regains 5% of his health). Use it to heal or reposition.
+* [[Supreme Healing Potion]]s and the usual buffs.
+
+== The Fight ==
+Garon has {{dv|1,085,000|1,736,000|2,080,000}} health and fights in two phases of three subphases each (a seventh subphase is added in [[Revengeance Mode]] at low health). His charges speed up when he is far away, so outrunning him does not work: dodge sideways at the last moment instead.
+
+=== Phase 1 ===
+* '''Charges''': normal, slow and fast charges; before a fast charge he stops for a second and roars, taking 40% less damage.
+* '''Acid Bombs''': a line of bombs that start slowly, then speed up and follow the player while turning poorly.
+* '''Acid Tornadoes''': they fall diagonally and become Fishnadoes when they reach the ground.
+* '''Acid Dust bullet hell''': he teleports above the player and circles while shooting rings of Acid Dust with openings. Stay in the gaps.
+
+=== Phase 2 ===
+''"The air is getting fishier around you."''
+* A big Acid Tornado opens each pattern: it follows the player and becomes a Garnado.
+* He flies horizontally, leaving a wall of homing Fish Dust or Acidballs that fall and burst into three.
+* A gun appears and sprays acid bullets.
+* In [[Expert Mode]], at the start of subphases 4 to 6, three rings of Acid Dust close in on the player after 3 seconds.
+
+When he dies, a ring of Acid Bombs moves away from his body and explodes: wait a moment before picking up the loot.
+
+== General Tips ==
+* Keep the arena center in mind: most deaths against Garon come from the pillars, not from his attacks.
+* Fishnadoes and Garnadoes deal no damage for a short time after appearing.
+* Save the Delicious Meat truce for phase 2, where the tornadoes pile up.
+* Garon can be [[Taming|tamed]] instead of killed by feeding him Delicious Meat.
+
+{{Guides
+| show-main = yes
+| show-boss = yes
+}}

@@ -6550,6 +6550,10 @@ infobox ; rareté « C4 » (`RarityC4`) ; prix `{{value|0|0|0|0|5}}` : 5e pièce
     lus dans `Content/NPCs/<Boss>/`), plan des guides du Fandom (terrain, équipement, combat, conseils). Ajoutés à
     `Template:Guides` (Hardmode, après Cryogen) avec Pyrogen, dont le guide existait sans y figurer ; icône = masque du
     boss ; `{{dablink}}` vers le guide en tête de « Behavior » sur chaque page de boss.
+    Même nuit : guide de Garon (lien rouge depuis sa page), guide de Sigmund (le Fandom n'avait que « Git good », gardé
+    en première ligne), tous deux au navbox ; liens vers des guides au mauvais nom corrigés (Astral Deus → Astrum Deus,
+    The Magnificent Lightning Avian → The Dragonfolly, Wall of Bronze → The Wall of Bronze) ; 9 guides de la nuit
+    ajoutés à `wiki/index.json` (l'export les trouvait déjà par leur nom de fichier).
 - **[validé 08/12] Retour de tests du 08/12** (wiki) :
   - Interwikis tgc, thm, soa marqués « Forward » (`iw_local`, Special:Interwiki) : MediaWiki ne suit une redirection
     vers un autre wiki que pour un préfixe local ; avant, Traveling Merchant affichait une page « Redirect page ».

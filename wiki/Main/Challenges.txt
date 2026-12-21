@@ -735,7 +735,7 @@ Jungle Dragon, Yharon drops weapons themed around dragons and fire. When defeate
 
 === [[The Wall of Bronze]]===
 [[File:Wall of Bronze Trophy.png|left|link=Wall of Bronze Trophy]]
-{{dablink|For elaborate strategies on defeating The Wall of Bronze, including [[Weapon]] and Arena recommendations, see [[Guide:Wall of Bronze strategies]].}}
+{{dablink|For elaborate strategies on defeating The Wall of Bronze, including [[Weapon]] and Arena recommendations, see [[Guide:The Wall of Bronze strategies]].}}
 {| style="width:100%"
 | width="25%" align="center" |[[File:The Wall of Bronze.png|180px|link=The Wall of Bronze]]
 | width="75%" |

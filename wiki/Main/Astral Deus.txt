@@ -208,7 +208,7 @@ If Astral Deus is alive when it becomes daytime, it will enrage, greatly increas
 *Repeatedly killing Astral Deus can be a good way to get [[Fallen Star]]s to use as ammo for weapons like the [[Starmada]] or [[Starfleet]].
 
 == Tips ==
-{{dablink|For more elaborate strategies on defeating Astral Deus, including [[weapon]] and [[tgc:Guide:Arena|arena]] recommendations, see [[Guide:Astral Deus strategies]].}}
+{{dablink|For more elaborate strategies on defeating Astral Deus, including [[weapon]] and [[tgc:Guide:Arena|arena]] recommendations, see [[Guide:Astrum Deus strategies]].}}
 *Try and keep moving, and don't stay in one spot. Avoid circling the boss as the astral orbs will make it too difficult to do so.
 *Be aware of the position of the mines as they can wall off the player, making it extremely difficult to break out and leaves the player as easy prey.
 **During Phase 2, the trail of mines will be shorter, although there will be more trails left throughout the arena.
