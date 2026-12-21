@@ -147,6 +147,61 @@ Soothing is a new option presented by the Zoologist. If a boss has become untama
 
 {{item/options|mode=table}}
 {| class="terraria lined sortable" style="margin:0; width:100%"
+! colspan="7" | Other bosses
+|-
+! style = "width: 15%"| Boss
+! style = "width: 5%"| Name
+! style = "width: 65%" | Method
+! style = "width: 10%" | Reward
+! style = "width: 5%"| Reward Name
+|-
+| {{item|Acidsighter|size=100px}}||Keep the Acidsighter in the [[Ocean]] (not the [[Sulphurous Sea]]) for 20 seconds in total.||{{item|}}
+|-
+| {{item|Grand Thunder Cnidrion|size=100px}}||Keep it in the [[Ocean]] for 15 seconds in total.||{{item|}}
+|-
+| {{item|Goozma|size=100px}}||Drop 100 [[Gel]] on the ground near Goozma; it absorbs them.||{{item|}}
+|-
+| {{item|Twisted Tyrant, Bizhaarim|size=100px}}||Drop {{mode|10|5}} [[Shark Fin]]s on the ground within 10 blocks of him; he picks them up.||{{item|}}
+|-
+| {{item|Scramodogen|size=100px}}||Lead Scramodogen into the surface [[Jungle]] (3 seconds in total).||{{item|}}
+|-
+| {{item|Ionogen|size=100px}}||Lead Ionogen into the [[Desert]], on the surface or underground, for {{mode|3|20}} seconds in total.||{{item|}}
+|-
+| {{item|Oxygen|size=100px}}||Lead Oxygen into the surface [[tgc:Forest|Forest]] for {{mode|3|20}} seconds in total.||{{item|}}
+|-
+| {{item|Pathogen|size=100px}}||Stay within 15 blocks of the [[Nurse]] for {{mode|3|20}} seconds in total.||{{item|}}
+|-
+| {{item|Carcinogen|size=100px}}||Stay in water within 30 blocks of Carcinogen for {{mode|3|20}} seconds in total.||{{item|}}
+|-
+| {{item|Hydrogen|size=100px}}||Stay in the water of the [[Sunken Sea]] within 30 blocks of Hydrogen for {{mode|3|20}} seconds in total. The same works on [[Dihydrogen Monoxide]].||{{item|}}
+|-
+| {{item|Phytogen|size=100px}}||Let Phytogen devour {{mode|10|20}} plague enemies without hitting it.||{{item|}}
+|-
+| {{item|The Forbidden Lantern|size=80px}}||Hold a [[tgc:Torches|torch]] within 40 blocks of it for {{mode|60|30}} seconds in total.||{{item|}}
+|-
+| {{item|Pandora, the Hypnotized Witch|size=80px}}||Play 30 notes of an instrument ([[tgc:Harp|Harp]], [[tgc:Bell|Bell]], [[tgc:Ivy Guitar|Ivy Guitar]], [[tgc:Drum Set|Drum Set]] or [[Magical Harp]]) within 40 blocks of her to break the hypnosis.||{{item|}}
+|-
+| {{item|Mirage Mallah|size=80px}}||Dodge the empowered strike that ends the Shadow Fists {{mode|6|4}} times.||{{item|}}
+|-
+| {{item|Sigmund|size=80px}}||Stay within 20 blocks of him without hitting him for {{mode|90|60}} seconds.||{{item|}}
+|-
+| {{item|Devil of Vehemence|size=80px}}||Hit her with {{mode|5|3}} thrown [[Love Potion]]s.||{{item|}}
+|-
+| {{item|Ceasing Void|size=100px}}||Make it slam into walls at full speed {{mode|20|10}} times.||{{item|}}
+|-
+| {{item|Profusion, the Viral God|size=100px}}||Place [[Glowing Mushroom]]s on the ground within 10 blocks of it; it absorbs them ({{mode|50|30}} in total).||{{item|}}
+|-
+| {{item|Supreme Cryogen|size=100px}}||Lead Supreme Cryogen into [[The Underworld]], where it melts (3 seconds in total).||{{item|}}
+|-
+| {{item|Garon|size=100px}}||Drop 10 [[Delicious Meat]] near Garon; he eats them.||{{item|}}
+|-
+| {{item|The Starborn Moth|size=100px}}||Release five [[tgc:Fairy|fairies]] within 10 blocks of her during the fight.||{{item|}}
+|-
+| {{item|Unstable Calamity|size=100px}}||Hold an [[Ogscule]] within 50 blocks of it for 30 seconds in total. The same works on [[The Calamity]].||{{item|}}
+|}
+
+{{item/options|mode=table}}
+{| class="terraria lined sortable" style="margin:0; width:100%"
 ! colspan="7" | Epilogue
 |-
 ! style = "width: 15%"| Boss

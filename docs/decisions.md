@@ -6615,6 +6615,10 @@ infobox ; rareté « C4 » (`RarityC4`) ; prix `{{value|0|0|0|0|5}}` : 5e pièce
     et `faddon.css` masque la ligne de liste entière (`li:has(> .mode-only:first-child)`) quand l'autre mode est choisi.
     Écriture d'une ligne propre à un mode : `* {{mode||texte}}` (et non `{{mode||* texte}}`, qui cassait la liste).
   - Phrase « Yo, I'm Hungary !! » (Calamity++) déplacée de la page Taming vers les Notes de Yharic Delight.
+  - **[choix 21/12]** Page Taming : tableau « Other bosses » (avant Epilogue) avec les 22 méthodes des boss que la page
+    oubliait (Acidsighter, Goozma, les six Elementals, Garon, Sigmund...), écrites d'après le code et les guides, valeurs
+    `{{mode}}` de `Balance/taming.json`. Ces méthodes restent « [choix, à valider] » chacune dans sa section. À trancher :
+    garder un tableau à part ou ranger chaque ligne dans le tableau de sa période (Pre Hardmode, Hardmode...).
   - **Estranged Son** : page créée (`wiki/Main/Estranged Son.txt`) d'après celle du Giant Worm du wiki de Terraria, au
     format des pages de vers du Fandom (Dried Seeker : infobox + segments). Valeurs du code (`EstrangedSon.cs`) ;
     Expert = double des PV et des dégâts (règle de Terraria). Images composées depuis les sprites du mod
