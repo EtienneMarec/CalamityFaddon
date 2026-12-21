@@ -64,6 +64,7 @@
 -->[[Guide:Ceasing Void strategies|Ceasing Void]]{{•}}<!--
 -->[[File:Polterghast map.png|18px|link=]] [[Guide:Polterghast strategies|Polterghast]]{{•}}<!--
 -->[[Guide:The Starborn Moth strategies|The Starborn Moth]]{{•}}<!--
+-->[[Guide:Distortion Essence Sphere strategies|Distortion Essence Sphere]]{{•}}<!--
 -->[[File:Empyreon map.png|18px|link=]] [[Guide:Empyreon strategies|Empyreon]]{{•}}<!--
 -->[[Guide:Mechawyrm strategies|Mechawyrm]]{{•}}<!--
 -->[[Guide:Profusion, the Viral God strategies|Profusion]]{{•}}<!--

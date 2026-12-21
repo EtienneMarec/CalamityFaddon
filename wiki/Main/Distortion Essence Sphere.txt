@@ -62,6 +62,8 @@ The '''Distortion Essence Sphere''' (Japanese: ディストーションエッセ
 *Dashes away from the player and creates a Black Hole, the Black Hole will chase down the player for 3 seconds before exploding into a spread of {{dv|12|16}} Laser Beams.
 *The Boss starts slowly moving towards the player and creates {{dv|3|4}} evenly spaced lines, which turn into solide Deathbeams after {{dv|1.5|1}} seconds which spin clockwise. 
 
+{{dablink|For more elaborate strategies on defeating the Distortion Essence Sphere, see [[Guide:Distortion Essence Sphere strategies]].}}
+
 === Summons ===
 {| class="terraria"
 ! Image !! Name !! Condition

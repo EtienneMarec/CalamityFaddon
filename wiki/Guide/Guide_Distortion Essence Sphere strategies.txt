@@ -1,0 +1,28 @@
+'''[[Distortion Essence Sphere]]''' is a Godseeker Mode [[mini boss]] of the [[Martian Madness]] after [[The Starborn Moth]]. It appears on wave 5 of the event, then on later waves with less health, and can be summoned outside the event with the [[Cosmic Entangler]].
+
+This guide describes the fight as it plays in the Calamity Faddon mod, in both [[Fandom Accuracy|modes]].
+
+== Terrain Preparation ==
+* A wide arena with a few rows of [[platform]]s: the sphere fills the screen with laser beams and spinning deathbeams.
+* During the event, clear the other Martians away from the arena first.
+
+== Gearing Up ==
+* The gear you used against The Starborn Moth.
+* The sphere has {{dv|125,000|175,000}} health (70,000 / 100,000 on the waves after wave 5), 35 defense and 33.33% damage reduction. It deals no contact damage.
+* Its deathbeams and black hole inflict [[God Slayer Inferno]] and [[Whispering Death]].
+
+== The Fight ==
+* It spawns a [[Cosmic Guardian]] (two at most, which circle it), then dashes toward the player.
+* It fires spreads of {{dv|8|10}} laser beams in all directions while approaching.
+* It backs away and creates a black hole that chases the player for 3 seconds, then bursts into {{dv|12|16}} laser beams.
+* It slowly approaches while {{dv|3|4}} lines appear around it; after {{dv|1.5|1}} seconds they become deathbeams that spin clockwise.
+
+== General Tips ==
+* Kill the Cosmic Guardians when they appear, before they pile up with the lasers.
+* Against the deathbeams, circle clockwise with them.
+* As an event mini-boss, it has no [[Taming]] method.
+
+{{Guides
+| show-main = yes
+| show-boss = yes
+}}
