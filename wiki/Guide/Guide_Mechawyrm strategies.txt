@@ -1,0 +1,31 @@
+'''[[Mechawyrm]]''' is a post-[[Moon Lord]] mini-boss of the [[Martian Madness]], once [[The Starborn Moth]] has been defeated: it first appears at wave 8, then again in later waves with less health. It can also be summoned outside of the event with the [[Interplanetary Worm Food]].
+
+This guide describes the fight as it plays in the Calamity Faddon mod, in both [[Fandom Accuracy|modes]].
+
+== Terrain Preparation ==
+The Mechawyrm is a flying worm of 75 segments, and half of its attacks come from those segments.
+* A wide sky arena with several rows of [[platform]]s, as for [[The Devourer of Gods]].
+* During the Martian Madness, clear the other Martians first if you can.
+
+== Gearing Up ==
+* [[God Slayer armor]] or [[Silva armor]], fast wings and a dash.
+* Piercing weapons are very effective: every segment shares the same health.
+* Its projectiles inflict [[Embers of Duality]], [[God Slayer Inferno]] and [[Holy Flames]]: bring healing potions and regeneration.
+
+== The Fight ==
+The Mechawyrm has {{dv|700,000|950,000}} health ({{dv|450,000|600,500}} after wave 8), shared by all segments, and is immune to every debuff. The head takes the most damage (15 defense, 25% damage reduction); the body has 50 defense and 50% damage reduction.
+It cycles through four attacks:
+# '''Fast chase''': it follows the player and charges every 5 seconds.
+# '''Fire spray''': it slowly follows the player, opens its mouth when close and sprays Deimian Fire.
+# '''Spear rain''': it moves above the player while its segments rain Holy Spears and God Slayer Fireballs.
+# '''Beam circle''': it circles the player while its segments fire Celestial Beams inward.
+
+== General Tips ==
+* Aim at the head when you can: its defense is much lower.
+* During the beam circle, stay near the center and move little: the beams come from the edge.
+* It has no [[Taming]] method, like the other event mini-bosses.
+
+{{Guides
+| show-main = yes
+| show-boss = yes
+}}

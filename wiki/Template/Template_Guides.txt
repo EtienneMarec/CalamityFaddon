@@ -60,6 +60,7 @@
 -->[[File:Polterghast map.png|18px|link=]] [[Guide:Polterghast strategies|Polterghast]]{{•}}<!--
 -->[[Guide:The Starborn Moth strategies|The Starborn Moth]]{{•}}<!--
 -->[[File:Empyreon map.png|18px|link=]] [[Guide:Empyreon strategies|Empyreon]]{{•}}<!--
+-->[[Guide:Mechawyrm strategies|Mechawyrm]]{{•}}<!--
 -->[[Guide:Profusion, the Viral God strategies|Profusion]]{{•}}<!--
 -->[[File:The Old Duke map.png|18px|link=]] [[Guide:The Old Duke strategies|The Old Duke]]{{•}}<!--
 -->[[File:Devourer of Gods map.png|18px|link=]] [[Guide:The Devourer of Gods strategies|The Devourer of Gods]]{{•}}<!--

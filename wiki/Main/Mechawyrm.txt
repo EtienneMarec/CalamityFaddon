@@ -112,6 +112,7 @@ The '''Mechawyrm''' (Japanese: メカワーム ''Mekawāmu'') is a Godseeker Mod
 }}
 
 == Behavior ==
+{{dablink|For more elaborate strategies on defeating the Mechawyrm, see [[Guide:Mechawyrm strategies]].}}
 *Mechawyrm has 75 segments in total.
 *The Mechawyrm has 4 attacks that are as follows:
 **The Boss behaves like an airborne worm enemy, quickly chasing down players and charging at players every 5 seconds. 
