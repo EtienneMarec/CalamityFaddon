@@ -505,6 +505,7 @@ def build():
         elif not src.startswith("_") and page not in out and dst not in files and not dst.startswith("tgc:"):
             print("  redirection du mod vers une page absente :", src, "->", dst)
     print(f"Redirections des noms du mod : {n}")
+    print(f"Pages de catégories utilisées sans page (tools/miraheze/wanted_categories.json) : {category_stubs(out)}")
     print(f"Ensembles « X coverings » (vandalisme de « armor ») : {coverings_redirects(out, files)}")
     # Miraheze refuse d'envoyer un fichier dont le nom contient « .exe » (Baby Skeletron Head.exe.png...) : fichier envoyé
     # sans le point, et l'ancien titre redirige vers lui (les modèles qui calculent le nom de l'image continuent de marcher)
@@ -521,6 +522,80 @@ def build():
 
 COVERINGS_LINK = re.compile(r"\[\[\s*([^\]|#:{}]+?\s+[Cc]overings)\s*[|\]]")
 COVERINGS_FILE = re.compile(r"([^\[\]|=:{}\n]+?\s+[Cc]overings((?:\s+(?:female|male))?)\.(png|gif))")
+
+
+# familles de catégories posées par les modèles sans page à elles (Special:WantedCategories) : nom -> (texte, parente)
+CATEGORY_FAMILIES = [
+    (r"(.+) element weapons", "Weapons whose attacks have the {0} [[Elements|element]].", "Elements"),
+    (r"(.+) resistant NPCs", "Enemies and bosses that resist the {0} [[Elements|element]].", "Elements"),
+    (r"(.+) vulnerable NPCs", "Enemies and bosses that are vulnerable to the {0} [[Elements|element]].", "Elements"),
+    (r"(.+) resistant armors", "[[Armor]] sets that resist the {0} [[Elements|element]].", "Elements"),
+    (r"(.+) vulnerable armors", "[[Armor]] sets that are vulnerable to the {0} [[Elements|element]].", "Elements"),
+    (r"(.+) AI NPCs", "NPCs that use the AI of {0}.", "Enemy NPCs by AI type"),
+    (r"(.+) Ai NPCs", "NPCs that use the AI of {0}.", "Enemy NPCs by AI type"),
+    (r"Items crafted at (.+)", "Items crafted at the {0}.", "Items crafted at"),
+    (r"Items of (.+) rarity", "Items of {0} [[rarity]].", "Items of rarity"),
+    (r"Items of rarity (.+)", "Items of [[rarity]] {0}.", "Items of rarity"),
+    (r"(Combat|Offensive|Defensive|Movement|Restorative|Fishing|Mining) coverings", "[[Coverings]] of the {0} type.", "Covering items"),
+    (r"(.+) NPCs", "NPCs found in {0}.", "Enemy NPCs by environment"),
+]
+CATEGORY_FIXED = {
+    "Elements": ("Pages sorted by the [[Elements|elements]] of their attacks, resistances and vulnerabilities.", ""),
+    "Covering items": ("All [[Coverings|coverings]] (accessories).", ""),
+    "Godseeker Mode-only items": ("Items that can only be obtained in [[Godseeker Mode]] (after the [[Moon Lord]]).", ""),
+    "Godseeker Mode only NPCs": ("NPCs that only appear in [[Godseeker Mode]] (after the [[Moon Lord]]).", ""),
+    "Epilogue-only items": ("Items that can only be obtained in the Epilogue.", ""),
+    "Epilogue only NPCs": ("NPCs that only appear in the Epilogue.", ""),
+    "Elemental debuffs": ("[[Debuffs]] tied to an [[Elements|element]].", "Elements"),
+    "Calamity++ content": ("Content that only exists in the [[Modes|Calamity++]] mode of Calamity Faddon.", ""),
+}
+# catégories de suivi de MediaWiki et des extensions : cachées
+CATEGORY_TRACKING = re.compile(r"^Pages (using|transcluding|with) |^Recipes table with ")
+
+
+def category_stubs(out):
+    """Catégories utilisées sur le wiki en ligne sans page à elles (liste : `miraheze_sync.py categories`) : une page
+    courte (phrase + catégorie parente, comme les catégories du Fandom) quand le nom suit une famille connue ; un lien
+    seulement si la page existe (« NPCs that use the AI of [[Abyssal Jewel]] »). Les autres (noms vandalisés) restent
+    sans page. Nombre de pages créées."""
+    path = os.path.join(OVERLAY, "wanted_categories.json")
+    if not os.path.exists(path):
+        return 0
+    def link(name):
+        return f"[[{name}]]" if name in out and not name.startswith("Category:") else name
+    wanted = json.load(open(path, encoding="utf-8"))
+    # éléments réels : ceux du système d'éléments (Common/Elements, page Elements), pas « Colder » ou « Better Magic »
+    elements = {"Cold", "Fire", "Wind", "Water", "Poison", "Acid", "Radioactive", "Electricity", "Stab", "Slash", "Smash",
+                "Bomb", "Magic", "Dark", "Holy", "Unholy", "Machine"}  # enum Element de Common/Elements/Element.cs
+    n = 0
+    for name in wanted:
+        title = "Category:" + name
+        if title in out:
+            continue
+        if CATEGORY_TRACKING.match(name):
+            out[title] = "__HIDDENCAT__\nTracking category added automatically by the wiki software.\n"
+            n += 1
+            continue
+        text = parent = None
+        if name in CATEGORY_FIXED:
+            text, parent = CATEGORY_FIXED[name]
+        else:
+            for pattern, sentence, par in CATEGORY_FAMILIES:
+                m = re.fullmatch(pattern, name)
+                if m and len(m.group(1)) < 40 and (par != "Elements" or m.group(1) in elements):
+                    # élément : nom seul (« Acid » est aussi un objet) ; IA et environnement : lien si la page existe
+                    text, parent = sentence.format(m.group(1) if par == "Elements" else link(m.group(1))), par
+                    break
+        if not text or (pattern_npc(name) and m.group(1) not in out):
+            continue
+        out[title] = text + "\n" + (f"[[Category:{parent}]]\n" if parent else "")
+        n += 1
+    return n
+
+
+def pattern_npc(name):
+    """« X NPCs » (environnement) n'a une page que si X est une page du wiki (pas « Pretty bad ngl... NPCs »)."""
+    return name.endswith(" NPCs") and not re.search(r"( AI| Ai| resistant| vulnerable) NPCs$|only NPCs$", name)
 
 
 def coverings_redirects(out, files):

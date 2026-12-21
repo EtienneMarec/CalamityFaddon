@@ -10,6 +10,7 @@ Usage :
   python tools/miraheze_sync.py files [--dry-run]      # envoie les images et sons (convertis en vrais PNG/GIF)
   python tools/miraheze_sync.py functions              # fonctions {{#...}} utilisées mais absentes du wiki
   python tools/miraheze_sync.py present                # pages et fichiers de l'export absents du wiki en ligne
+  python tools/miraheze_sync.py categories             # catégories utilisées sans page -> tools/miraheze/wanted_categories.json
   options : --only "Titre" (plusieurs fois), --limit N, --delay S, --workers N (files), --max-mb M (files), --force (écrase aussi les pages modifiées sur le wiki)
 
 Sécurité des modifications faites sur le wiki : une page dont la dernière version en ligne n'est ni identique à
@@ -433,6 +434,26 @@ def cmd_missing(args, wiki):
     print(f"{len(used)} fichiers utilisés : {len(shared)} pris sur Commons, {len(missing)} absents -> {path}")
 
 
+def cmd_categories(args, wiki):
+    """Catégories qui ont des pages mais pas de page à elles (liens rouges en bas des pages, souvent posées par les
+    modèles : « Fire element weapons »...). Liste écrite dans tools/miraheze/wanted_categories.json (titre -> nombre de
+    pages), lue par miraheze_export.py qui leur écrit une page quand le nom suit une famille connue."""
+    wanted, cont = {}, {}
+    while True:
+        data = wiki.get(action="query", generator="allcategories", gaclimit="max", gacprop="size", prop="info", **cont)
+        for pg in data.get("query", {}).get("pages", []):
+            if "missing" in pg:
+                wanted[pg["title"].split(":", 1)[1]] = pg.get("categoryinfo", {}).get("size", 0)
+        if "continue" not in data:
+            break
+        cont = data["continue"]
+    path = os.path.join(ROOT, "tools", "miraheze", "wanted_categories.json")
+    with open(path, "w", encoding="utf-8", newline="\n") as f:
+        json.dump(dict(sorted(wanted.items())), f, ensure_ascii=False, indent=0)
+        f.write("\n")
+    print(f"{len(wanted)} catégories utilisées sans page -> {path}")
+
+
 def cmd_present(args, wiki):
     """Pages et fichiers de l'export absents du wiki en ligne (envoi interrompu, page effacée à la main)."""
     pages = load_json(os.path.join(OUT, "pages.json"), {})
@@ -551,7 +572,7 @@ def cmd_audit(args, wiki):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("command", choices=["status", "pages", "files", "functions", "missing", "present", "audit"])
+    ap.add_argument("command", choices=["status", "pages", "files", "functions", "missing", "present", "audit", "categories"])
     ap.add_argument("--only", action="append", help="titre exact (plusieurs fois possible)")
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--delay", type=float, default=0.5, help="pause entre deux envois (secondes)")
@@ -566,7 +587,7 @@ def main():
     if not cfg:
         sys.exit("Créer miraheze/bot.json (voir l'aide : python tools/miraheze_sync.py -h)")
     wiki = Wiki(cfg)
-    {"pages": cmd_pages, "files": cmd_files, "functions": cmd_functions, "missing": cmd_missing, "present": cmd_present, "audit": cmd_audit}[args.command](args, wiki)
+    {"pages": cmd_pages, "files": cmd_files, "functions": cmd_functions, "missing": cmd_missing, "present": cmd_present, "audit": cmd_audit, "categories": cmd_categories}[args.command](args, wiki)
 
 
 if __name__ == "__main__":

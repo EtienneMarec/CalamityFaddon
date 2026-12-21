@@ -6509,6 +6509,13 @@ infobox ; rareté « C4 » (`RarityC4`) ; prix `{{value|0|0|0|0|5}}` : 5e pièce
     Mini` (Dung Defender, blague Hollow Knight), laissé. Pages orphelines (Special:Lonelypages) : le guide « King Slime
     (Calamity Changes) » ajouté à Template:Guides (King Slime redirige vers le wiki Terraria), liens « crafting tree »
     ajoutés sur Overloaded Combatant Blaster, Clockwork Bar et Elemental Gauntlet ; les autres sont des pages techniques.
+  - **[choix 21/12]** Catégories sans page (Special:WantedCategories : 402, posées surtout par les infobox, ex.
+    « Godseeker Mode-only items » sur 856 pages, « Fire element weapons ») : `miraheze_sync.py categories` en garde la
+    liste, l'export (`category_stubs`) leur écrit une phrase et une catégorie parente (format des catégories du Fandom :
+    parente seule) quand le nom suit une famille : éléments (17 éléments de `Common/Elements`, parente « Elements »), « X AI
+    NPCs » (lien vers X s'il existe), « X NPCs » seulement si X est une page, « Items crafted at X », raretés, types de
+    coverings, plus une liste fixe (Godseeker / Epilogue only, Calamity++ content...). Catégories de suivi de MediaWiki :
+    `__HIDDENCAT__`. Restent sans page 63 noms vandalisés ou sans cible (« Pretty bad ngl... NPCs », « Idk NPCs »...).
 - **[validé 08/12] Retour de tests du 08/12** (wiki) :
   - Interwikis tgc, thm, soa marqués « Forward » (`iw_local`, Special:Interwiki) : MediaWiki ne suit une redirection
     vers un autre wiki que pour un préfixe local ; avant, Traveling Merchant affichait une page « Redirect page ».

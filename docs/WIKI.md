@@ -151,7 +151,7 @@ Icône d'onglet (ManageWiki, `$wgFavicon`, 07/12) : `wiki_sprites_custom/Calamit
   commentaire est « Wiki: Page de groupe.txt (Nom) ») ou redirection vers l'image de Terraria qu'il emprunte
   (`File:` dans `tools/miraheze/mod_redirects.json`) ; `{{mode}}` dans une ligne de butin d'infobox ou une recette :
   valeur Calamity++ (`tools/miraheze_compat.py`) ; lien « X coverings » absent (vandalisme de « armor ») → « X armor »
-  (notre page, sinon le wiki Terraria), image « X coverings.png » → « X armor.png ». `python tools/miraheze_sync.py present` vérifie que toutes les pages
+  (notre page, sinon le wiki Terraria), image « X coverings.png » → « X armor.png ». catégories posées par les modèles sans page à elles (`python tools/miraheze_sync.py categories` → `tools/miraheze/wanted_categories.json`, à relancer de temps en temps) : page courte générée par famille (éléments, IA, environnement, stations, raretés, types de coverings ; catégories de suivi cachées), les noms vandalisés restent sans page. `python tools/miraheze_sync.py present` vérifie que toutes les pages
   et tous les fichiers de l'export sont en ligne.
 - **Attribution** (licence CC BY-SA du Fandom) : `{{Fandom source|Titre}}` en bas de chaque page reprise (dans
   `<noinclude>` pour les modèles, en commentaire pour les modules Lua et le CSS/JS) ; `{{Fandom file}}` sur les images.
