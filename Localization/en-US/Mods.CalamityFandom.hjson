@@ -12917,6 +12917,18 @@ Subworlds: {
 	DragonsAerie.DisplayName: Dragon's Aerie
 }
 
+OreGenerated: {
+	Desert: "{0} glitters under the sand of the Desert."
+	Crag: "{0} hardens in the Brimstone Crag."
+	Jungle: "{0} grows in the ground of the Jungle."
+	Cavern: "{0} shimmers in the depths of the caverns."
+	Surface: "{0} appears in the dirt of the surface."
+	Underworld: "{0} forms in the ash of the Underworld."
+	Islands: "{0} descends upon the floating islands."
+	Dungeon: "{0} seeps through the bricks of the Dungeon."
+	Pillars: "{0} condenses around the Celestial Pillars."
+}
+
 MechanicalHorde: {
 	NotHere: Your signal cannot reach Draedon from here.
 	Wave: Mechanical Horde, wave {0}

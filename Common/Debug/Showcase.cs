@@ -42,6 +42,8 @@ namespace CalamityFandom.Common.Debug
         public float Y { get; set; } = -1f;
         /// <summary>Tile to start from (class name of this mod, or "Mod/Class"): the first one found, X and Y are ignored.</summary>
         public string Find { get; set; }
+        /// <summary>Generates every ore of the wiki first (Common/World/WikiOres.cs) and reports their number.</summary>
+        public bool Ores { get; set; }
         /// <summary>Surface to start above: Forest, Snow, Jungle, Desert or Corruption (middle of the widest one), instead of X.</summary>
         public string Biome { get; set; }
         /// <summary>Offset from the start, in tiles (mostly with Find).</summary>
@@ -359,6 +361,9 @@ namespace CalamityFandom.Common.Debug
             Main.hideUI = !scene.Ui;
             Main.playerInventory = false;
             Dress(player, scene);
+            if (scene.Ores)
+                foreach (string line in World.WikiOres.GenerateAll())
+                    Send('L', line);
 
             int x = scene.Biome != null ? BiomeCenter(scene.Biome) : Math.Clamp((int)(Main.maxTilesX * scene.X), 100, Main.maxTilesX - 100);
             int y = scene.Y >= 0f ? (int)(Main.maxTilesY * scene.Y) : Ground(x) - (int)scene.Height;

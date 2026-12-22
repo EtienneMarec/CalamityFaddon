@@ -2952,6 +2952,13 @@ Créer un personnage avec ce nom
 - [ ] Un Arapaima ou un Spiked Jungle Slime lâche de la Murky Paste ; une Mummy, de l'Essence of Rend.
 - [ ] Martian Madness : les Martiens lâchent des Shock Grenades.
 
+## 246. Nuit du 21/12 (6) : minerais du monde
+
+- [ ] Dans un monde où Providence est vaincue : message, puis Bloodstone Ore aux Enfers et Angelinite Ore sur les îles flottantes.
+- [ ] Battre Desert Scourge fait apparaître la Victide Ore dans le Désert ; une pioche en cuivre suffit pour la miner.
+- [ ] Les Lunar Events font apparaître de la Meld Ore dans le sol autour des quatre piliers.
+- [ ] Quitter et recharger le monde ne génère pas les minerais une deuxième fois.
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (21/12) **Objets de Calamity cités sans page** (liens rouges les plus fréquents du wiki en ligne, venus des

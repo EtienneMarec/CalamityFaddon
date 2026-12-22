@@ -885,6 +885,18 @@ l'effet, vulnérable = 200 %). Tout le reste est un choix, réglable dans `Commo
   l'image « (placed) » devient un objet qui pose un mur (8 : Abandoned Bronze Wall, Aeroplate Wall, Chaotic Brick Wall, Mossy Gravel Wall,
   Reinforced Acidplate, Freezeplate, Noctiplate et Redplate Wall). Bordures : voir « Bordures des murs » (04/12). Mossy Gravel Wall n'a pas d'icône d'objet sur
   le wiki : carré de 24 px pris au milieu du mur posé.
+- **Minerais générés par le monde** (22/12, `Common/World/WikiOres.cs`, dans tous les modes) : les pages disaient où et quand, rien ne les
+  générait. Une seule fois par monde, dès que le boss est vaincu ou apprivoisé, y compris dans un monde où il l'était déjà ; un minerai par
+  seconde au plus ; message dans le chat **[choix]** ; seuls des blocs naturels sont remplacés.
+  - Dès le début : Arsenic Ore (Donjon), Silicon Ore (Océan, Sulphurous Sea). Desert Scourge : Victide (Désert). Calamitas : Catastrophe
+    Clay (Brimstone Crag). Duke Fishron : Verdantium (Jungle, Brinerack du Baron Strait). Ravager : Life (Cavernes, grandes poches rares).
+    Moon Lord : Elemental (terre de la surface, hauteur 420 au plus). Providence : Bloodstone (cendre des Enfers) et Angelinite (îles
+    flottantes). Signus : Debris (Enfers). Polterghast : Haunted (briques du Donjon). Umbrus : Shadowspec (Enfers).
+  - Meld Ore : autour de chaque Celestial Pillar, à chaque Lunar Events **[choix]** (60 blocs de chaque côté, 25 de profondeur).
+  - **[choix]** Nombre et taille des filons (les pages n'en donnent pas) : table du fichier, proportionnelle à la taille du monde.
+  - Pioche minimale : `pickreq` de la page ; Catastrophe Clay 180 (Adamantite Pickaxe). Life et Shadowspec résistent aux explosifs ; Life brille.
+  - TODO : Aegisalt, Ferozium et Violium (boss Fatal Circuit), Natrisodic Cluster (Sodis), Thorium (Stained Mountains), Stiriatic (Abyssphere,
+    couche 3) attendent leur boss ou leur biome.
 
 ## 7. Butin (`tools/gen_loot.py`, `Common/WikiData/WikiLoot.cs`)
 
