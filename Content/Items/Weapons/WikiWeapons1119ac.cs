@@ -483,7 +483,7 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119ac
     /// </summary>
     public class GloomMaelstrom : ModProjectile
     {
-        public override string Texture => "CalamityFandom/Content/Projectiles/Melee/GloomMaelstrom";
+        public override string Texture => "CalamityMod/ExtraTextures/GreyscaleVortex";
 
         private bool Mirage => Projectile.ai[0] == 1f;
 
@@ -532,8 +532,8 @@ namespace CalamityFandom.Content.Projectiles.Weapons1119ac
         public override bool PreDraw(ref Color lightColor)
         {
             Texture2D tex = TextureAssets.Projectile[Type].Value;
-            float scale = (Mirage ? 1.2f : 0.5f) * Math.Min(1f, Projectile.timeLeft / 20f);
-            Main.EntitySpriteDraw(tex, Projectile.Center - Main.screenPosition, null, new Color(60, 80, 160, 120), Projectile.rotation, tex.Size() / 2f, scale, SpriteEffects.None);
+            float scale = (Mirage ? 1.05f : 0.45f) * Math.Min(1f, Projectile.timeLeft / 20f);
+            Main.EntitySpriteDraw(tex, Projectile.Center - Main.screenPosition, null, new Color(60, 80, 160, 150), Projectile.rotation, tex.Size() / 2f, scale, SpriteEffects.None);
             return false;
         }
     }

@@ -47,7 +47,7 @@ namespace CalamityFandom.Content.NPCs.Secretary
             NPC.noGravity = true;
             NPC.noTileCollide = true;
             NPC.behindTiles = true;
-            NPC.HitSound = new SoundStyle("CalamityMod/Sounds/NPCHit/AstrumAureusHit");
+            NPC.HitSound = new SoundStyle("CalamityMod/Sounds/NPCHit/AureusHit", 4);
             NPC.DeathSound = SoundID.NPCDeath54;
             NPC.value = 15;
             NPC.rarity = 1;
@@ -191,7 +191,7 @@ namespace CalamityFandom.Content.NPCs.Secretary
             NPC.noGravity = true;
             NPC.noTileCollide = true;
             NPC.behindTiles = true;
-            NPC.HitSound = new SoundStyle("CalamityMod/Sounds/NPCHit/AstrumAureusHit");
+            NPC.HitSound = new SoundStyle("CalamityMod/Sounds/NPCHit/AureusHit", 4);
             NPC.DeathSound = SoundID.NPCDeath54;
             NPC.dontCountMe = true;
             NPC.Calamity().DR = 0.2f;

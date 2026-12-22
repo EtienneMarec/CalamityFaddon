@@ -693,8 +693,8 @@ namespace CalamityFandom.Content.NPCs.Yaldxoroath
             Texture2D tex = TextureAssets.Projectile[Type].Value;
             Color c = Projectile.ai[1] == 1f ? new Color(20, 20, 30, 255) : new Color(255, 255, 255, 0);
             if (Projectile.ai[1] == 1f)
-                Glow(tex, Projectile.Center, new Color(255, 255, 255, 0) * 0.4f, Projectile.rotation, 1.4f);
-            Glow(tex, Projectile.Center, c, Projectile.rotation, 1f);
+                Glow(tex, Projectile.Center, new Color(255, 255, 255, 0) * 0.4f, Projectile.rotation, 1.4f, tex.Frame(1, Main.projFrames[Type]));
+            Glow(tex, Projectile.Center, c, Projectile.rotation, 1f, tex.Frame(1, Main.projFrames[Type]));
             return false;
         }
     }
@@ -715,8 +715,8 @@ namespace CalamityFandom.Content.NPCs.Yaldxoroath
             float scale = Radius * 2f / tex.Width;
             Color halo = Tint * 0.35f;
             halo.A = 0;
-            Glow(tex, Projectile.Center, halo, Projectile.rotation, scale * 1.4f);
-            Glow(tex, Projectile.Center, Tint, Projectile.rotation, scale);
+            Glow(tex, Projectile.Center, halo, Projectile.rotation, scale * 1.4f, tex.Frame(1, Main.projFrames[Type]));
+            Glow(tex, Projectile.Center, Tint, Projectile.rotation, scale, tex.Frame(1, Main.projFrames[Type]));
             return false;
         }
 
@@ -872,7 +872,7 @@ namespace CalamityFandom.Content.NPCs.Yaldxoroath
             Texture2D tex = TextureAssets.Projectile[Type].Value;
             float r = Projectile.timeLeft > 20 ? Projectile.ai[0] : Projectile.ai[0] * Progress;
             Color c = Projectile.timeLeft > 20 ? new Color(255, 255, 255, 0) * 0.15f : new Color(255, 255, 255, 0) * (1f - Progress * 0.6f);
-            Glow(tex, Projectile.Center, c, 0f, r * 2f / tex.Width);
+            Glow(tex, Projectile.Center, c, 0f, r * 2f / tex.Width, tex.Frame(1, Main.projFrames[Type]));
             return false;
         }
     }

@@ -137,7 +137,11 @@ namespace CalamityFandom.Content.NPCs
         public override void FindFrame(int frameHeight)
         {
             if (data.Frames <= 1)
+            {
+                // Some vanilla AIs (Giant Tortoise) leave a frame of their own sprite, outside of ours
+                NPC.frame.Y = 0;
                 return;
+            }
             if (++NPC.frameCounter >= 6)
             {
                 NPC.frameCounter = 0;

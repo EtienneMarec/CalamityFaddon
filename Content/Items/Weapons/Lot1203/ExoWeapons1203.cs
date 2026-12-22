@@ -188,7 +188,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1203
 
             float charge = ++Projectile.ai[0];
             if (charge == 1f)
-                SoundEngine.PlaySound(new SoundStyle("CalamityMod/Sounds/Item/MoonLordLaserCharge") { Volume = 0.7f }, owner.Center);
+                SoundEngine.PlaySound(new SoundStyle("CalamityMod/Sounds/Custom/MoonLordLaserCharge") { Volume = 0.7f }, owner.Center);
             // Particles converging towards the barrel, tighter and tighter
             Vector2 muzzle = Projectile.Center + dir * 26f;
             float progress = Math.Min(charge / FullCharge, 1f);
