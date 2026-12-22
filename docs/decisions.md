@@ -6451,8 +6451,7 @@ infobox ; rareté « C4 » (`RarityC4`) ; prix `{{value|0|0|0|0|5}}` : 5e pièce
   après Polterghast), et pendant la Solar Eclipse après The Devourer of Gods : Cuboid Curse, Depressed Cephalopod, Evil Animatronic, Rodent.tmod,
   Glitch, Tall Man, Crimson Kaiju, Blue Demon ; Green Demon après Leviathan (sans la Green Demon Head, à trancher). **[choix]** Poids 0,004 à 0,08.
 - Charm Gar : pêche pendant une Blood Moon après Providence ; **[choix]** une prise rare sur 6.
-- Toujours sans apparition : Crown Jewel, Mastaba, Mysterious Manager,
-  R.OST.
+- Crown Jewel, Mastaba, Mysterious Manager et R.OST : faits le 22/12 (leur section plus bas).
 - Deuxième lot : Everquartz (magie arc-en-ciel en chargeant), Glitch (7 corruptions au plus, en morceaux d'images de Terraria), Cuboid Curse et
   Frost Imp (IA à nous : téléportation, tirs, piliers de feu ou blizzard), Charm Gar (4 charges anticipées puis bombe), Blue Demon, Crimson Kaiju.
   **[choix]** Le blizzard ne s'arrête qu'en tuant le Frost Imp (pas de sort à détruire à part). Le Crimson Kaiju tue d'un coup, comme sa page :
@@ -6516,6 +6515,56 @@ infobox ; rareté « C4 » (`RarityC4`) ; prix `{{value|0|0|0|0|5}}` : 5e pièce
 - **[choix]** *Whips* et *Whip* se renvoyaient l'une à l'autre : *Whips* devient une vraie page, avec le tableau des neuf fouets (son
   modèle de ligne, `Whips/dpl`, existait déjà). Catégories Whips, Darts, Dart guns et Soul items créées.
 - **[choix]** Dung Defender : le modèle absent `Stagger` est remplacé par une liste, avec les intitulés du wiki de Hollow Knight.
+
+### Vers sans corps et multijoueur (22/12, `tools/showcase/mp_check.py`, `Common/Debug/MultiplayerCheck.cs`)
+
+- **[technique]** `mp_check.py` lance un vrai serveur et un vrai client sur le PC, invoque chaque boss (16 s) ou tous les ennemis par groupes de
+  huit (`--enemies`), et compare ce que voient les deux côtés. Un compteur utilisé par le serveur seul est signalé aussi : lire le code.
+- **[technique]** Bronze Serpent, Secretary, Esserwyrm et Yharim Worm n'avaient plus de corps depuis leur création, même en solo : leurs
+  segments étaient créés avec des paramètres décalés d'un cran. Contrôle ajouté à l'auto-test (`Common/Debug/WormCheck.cs`, dix vers).
+- **[technique]** `Content/NPCs/WormSegment.cs` : le jeu n'envoie pas `realLife` aux clients, et un segment reçu avant sa tête se
+  supprimait chez le joueur (Wulfrum Excavator, Cosmic Guardian invisibles sauf la tête). Le segment attend sa tête ; le serveur décide de sa mort.
+- **[technique]** `DirectionTo` / `DirectionFrom` de Terraria donnent NaN entre deux points identiques : Lave Rugamarius tenait le joueur en son
+  centre et, en le lâchant, lui faisait perdre sa position pour de bon. Tous les appels du mod passent par `SafeDirectionTo`.
+- **[technique]** Secretary : la lumière d'un joueur n'est connue que de son écran ; chaque joueur l'envoie au serveur (The Void seulement), qui
+  choisit la proie. Xeroc : le serveur choisit seul ses téléportations et la longueur de ses charges. Racines de Phytogen : pas de lecture hors du monde.
+- **[technique]** 66 sons d'attaque n'étaient joués que par le serveur, donc muets en multijoueur : `Common/ServerSound.cs` les envoie aux
+  joueurs. À utiliser à la place de `SoundEngine.PlaySound` dans tout code réservé au serveur.
+- **[technique]** Xeroc : en phase 1, une fois ses quatre attaques tirées, il pouvait ne plus avoir de choix pour la cinquième ; l'erreur le
+  faisait disparaître, même en solo (environ un cycle sur dix). Le tirage recommence alors parmi toutes sauf la dernière.
+- **[technique]** Wiki en ligne : `{{item}}` n'affiche que le texte quand l'image n'est pas dans `Module:Item/files` (liste écrite par l'export) ;
+  avant, le nom apparaissait deux fois, dont une en lien rouge vers le fichier (481 pages).
+
+### Mastaba, Mysterious Manager, R.OST et Crown Jewel (22/12, `Content/NPCs/Mastaba.cs`, `WikiEnemyAttacks.cs`)
+
+Les quatre derniers ennemis du wiki qui n'apparaissaient jamais. Pareil dans les deux modes.
+
+- **Mastaba** : Holy Water lancée sur le premier Sepulcher de Supreme Calamitas. Le Sepulcher et ses Brimstone Hearts disparaissent, la main
+  apparaît, le second Sepulcher (8 % de vie) ne vient pas. Lancée sur le second : un éclair blanc parcourt ses segments, rien d'autre.
+  Intangible, sur un bord de l'arène à la hauteur du joueur ; 10 / 7 / 5 s de repos, 3 s de charge (1,5 s en Revengeance), puis traverse
+  l'arène. Dégâts 300 / 450 / 500 / 525 et Abyssal Flames 5 s, pendant le coup seulement. Part avec Supreme Calamitas.
+  **[choix]** Taille x1,6 ; coup à 52 px par image ; bande rouge sur le trajet pendant la charge ; hauteur figée la dernière demi-seconde.
+- **Mysterious Manager** : Underworld (hors Brimstone Crag), immobile ; touché, il disparaît et laisse 2-3 blasters (+1 par difficulté) autour
+  du joueur, qui tirent après 2 s dans la direction où ils regardent. Moon Burnt 2 s, une fois sur deux. **[choix]** Poids 0,02, un à la fois ;
+  blasters à 300 px, tournés vers la position du joueur au moment où il touche ; rayon d'une seconde ; dégâts 25 / 29 / 33 / 38.
+  Pas d'Anomaly 109 : ce meuble ne sert qu'à invoquer Monstro, laissé de côté.
+- **R.OST** : surface, à toute heure, après Moon Lord (poids 0,02), et avant le Hardmode très rarement (0,0005). PV et dégâts x2 après The
+  Devourer of Gods, x4 dans l'Epilogue (Supreme Calamitas et Exo Mechs vaincus). Un coup sur dix : dégâts doublés, brise la défense, Dazed 1 s.
+  **[choix]** Court à 9 px par image ; toutes les 8 s, une fois sur trois ou s'il ne voit pas le joueur, charge à travers les blocs.
+- **Crown Jewel (enemy)** : c'est le Ruby Jewel de King Slime dans Calamity ; il prend le nom et les valeurs de sa page (l'ennemi en double,
+  qui n'apparaissait pas, est supprimé).
+
+### Puffs, Irate Bones et The Melter (22/12, `Content/NPCs/Puffs/`, `Content/NPCs/DungeonAndVoidWalkers.cs`)
+
+Pareil dans les deux modes. Images, butin et valeurs : pages ; ce qui suit n'y est pas.
+
+- **Puffs** (7) : **[choix]** gonflent à moins de 15 cases, pendant 1,5 s, jusqu'à 3 fois leur taille, puis 8 projectiles (ceux de Terraria :
+  boue, sable, spores, glace, eau, feu, fromage). Tué à temps, il n'éclate pas ; s'il éclate, il ne donne rien. Poids 0,03, un de chaque à la fois.
+- **Cheese Puff** : espace, après Moon Lord (poids 0,01). Vie de la page appliquée telle quelle : 940 000 / 9,4 millions / 94 millions.
+  **[choix]** Il se dégonfle et recommence au lieu de mourir, sinon personne n'aurait le temps de le tuer pour son Cheese.
+- **Irate Bones** : Dungeon dès le Hardmode (poids 0,08). **[choix]** Pas d'image : Armored Skeleton de Terraria en rouge, comme le décrit sa page.
+- **The Melter** : Pure Dark de The Void, après Plantera, un à la fois (poids 0,04). **[choix]** La page ne donne ni dégâts ni image : 140 au
+  contact, 100 pour le sang (Poisoned 10 s) ; Blood Zombie sombre et plus grand ; à plus de 30 cases ou trop haut, saut ou salve au hasard.
 
 ## 8 bis. Shortstrike (`tools/gen_shortstrike.py`, `Common/Shortstrike/`, page Shortstrike)
 
@@ -6684,6 +6733,10 @@ infobox ; rareté « C4 » (`RarityC4`) ; prix `{{value|0|0|0|0|5}}` : 5e pièce
   Proficiency, Delicious Meat Ending, Fandom Accuracy, The Voidlands → « fait » ; pages méta (Community Modifications,
   Concept Art, Latest Versions...) et contenu retiré au passé (Ice Tomb, Rare item variants, Prepare to Die\Cry) → sans
   bandeau. Les pages de blague (Hatred, Verity...) restent « à faire ».
+- **[technique 22/12]** Wiki Miraheze : un lien vers un titre qui existe à une majuscule ou un « s » près (« Damage reduction », « Wyverns »)
+  reçoit une redirection créée par `miraheze_export.py`, jamais dans `wiki/` : les outils et Windows ignorent la casse, la redirection y
+  cacherait la vraie page. Catégories sans page : une page par catégorie du Fandom, même farfelue ; les fautes de frappe sont corrigées
+  dans les infobox (Crafting Material, Misc, Miscellanous...).
 - **[choix]** Wiki Miraheze : les liens vers du contenu pas encore fait sont en gris-bleu pointillé (`#8fa3bf`) et non
   plus en orange, qui est la couleur normale des liens du thème du Fandom (tout paraissait « à faire »).
 - **[validé 06/12]** Wiki Miraheze : les images que le Fandom affichait depuis le wiki Terraria de Fandom sont reprises

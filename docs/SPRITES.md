@@ -270,7 +270,7 @@ Certaines sont des pages d'objets ou debuffs vanilla (On Fire, Poisoned...) qui 
 - **NPC** (5) : Soul of the Eternal Intellect of Infinite Verboten Knowledge, The Observer, Town NPCs, Town Slimes, Youkai Miko
 - **Covering** (4) : Deteriorating Lens (provisoire en jeu, voir plus haut), Level Meters, Music Boxes, Wings
 - **Tool** (3) : Fishing Poles, Protective Shield, Sigil of the Nightmare
-- **Enemy** (2) : Crazed Mechanic, Puff enemies
+- **Enemy** (1) : Crazed Mechanic
 - **Potion** (2) : Fluorescent Vodka, Sacred Meat
 - **Superboss** (2) : Nihil, the Fathomless Seeker, Poobis Prime
 - **Wall** (2) : Dungeon Wall Unsafe, Mossy Gravel Wall
@@ -279,7 +279,7 @@ Certaines sont des pages d'objets ou debuffs vanilla (On Fire, Poisoned...) qui 
 - **Challenge** (1) : Future bosses
 - **Grab bag** (1) : Crates
 - **Miscellaneous** (1) : Draedon's Logs
-- **Undead Enemy** (1) : Irate Bones
-- **basic Enemy** (1) : The Melter
+- **Undead Enemy** (1) : Irate Bones (provisoire en jeu : Armored Skeleton en rouge)
+- **basic Enemy** (1) : The Melter (provisoire en jeu : Blood Zombie sombre)
 
 **Provisoires faites par Claude (22/12)** : les six `Blueprint (...)` du Collector (34 × 34, `Content/NPCs/Collector/*Blueprint.png`), à garder ou à refaire.

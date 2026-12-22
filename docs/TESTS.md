@@ -1923,7 +1923,6 @@ Lot du 04/12 (114) : Flame Cube, Exo Box, Plague Station
 
 - [ ] Les petites créatures de la Hive s'appellent **Hiveling** (plus « Hive (Enemy) ») ; Yharon s'affiche
       **Jungle Dragon, Yharon** (avec la virgule) dans la barre de vie et le message d'arrivée
-- [ ] `/wikispawn Crown Jewel` (Revengeance) : l'ennemi s'appelle **Crown Jewel** (plus « Crown Jewel (enemy) »)
 
 ## 146. Lot du 04/12 (118) : butin de The Magnificent Lightning Avian
 
@@ -3055,6 +3054,31 @@ Commande : `/wikievent hydrabots` (surface, de nuit de préférence).
 - [ ] Sans la commande : l'invasion Hydrabots vaincue en Revengeance fait sortir les montagnes de terre (message dans le chat).
 - [ ] Titanic Snow et Darksand tombent comme du sable. Le Thorium se mine avec la Supreme Onyx Drill.
 - [ ] The Exosphere : dunes d'Exoterrestrial Dust tout en bas.
+
+## 261. Vers sans corps et multijoueur (22/12)
+
+- [ ] Yharim Worm (`/wikispawn Yharim Worm`) : le corps entier (100 morceaux) suit la tête, lance des épées et des boules de feu. Le combat est donc bien
+  plus dur qu'avant : dire s'il l'est trop.
+- [ ] Bronze Serpent, Esserwyrm et Secretary (`/wikispawn` + leur nom) : corps entier, et les coups sur le corps blessent la tête.
+- [ ] La Ruga, phase 2 (Lave Rugamarius) : se faire attraper puis relâcher ; le joueur est projeté, sans disparaître ni perdre la caméra.
+- [ ] Xeroc : le combat va jusqu'au bout, il ne disparaît plus tout seul en phase 1.
+- [ ] Si tu joues à deux : Wulfrum Excavator et Cosmic Guardian ont leur corps chez l'invité ; dans The Void, la Secretary poursuit un joueur qui tient une torche.
+
+## 262. Mastaba, Mysterious Manager, R.OST et Crown Jewel (22/12)
+
+- [ ] Supreme Calamitas : lancer une Holy Water sur le premier Sepulcher. Il devient la Mastaba, les Brimstone Hearts disparaissent et le combat
+  continue ; la main reste sur un bord, charge (bande rouge) puis traverse l'arène. Vers 8 % de vie, pas de second Sepulcher.
+- [ ] Même combat sans rien au début, Holy Water sur le second Sepulcher : un éclair blanc parcourt le corps, rien d'autre.
+- [ ] Mysterious Manager (`/wikispawn Mysterious Manager`) : ne bouge pas ; le toucher le fait disparaître et des blasters tirent après 2 s.
+- [ ] R.OST (`/wikispawn R.OST`) : court vers le joueur, le dépasse, revient ; charge parfois à travers les blocs. Se tourne dans le bon sens.
+- [ ] King Slime en Revengeance, à 50 % de vie : son joyau s'appelle Crown Jewel.
+
+## 263. Puffs, Irate Bones et The Melter (22/12)
+
+- [ ] `/wikispawn Dirt Puff` (puis Sand, Spore, Ice, Water, Hell) : flotte vers le joueur, gonfle, éclate en 8 projectiles. Tué avant, il n'éclate pas.
+- [ ] `/wikispawn Cheese Puff` : après avoir éclaté, il rapetisse, recule et recommence.
+- [ ] Dungeon en Hardmode : des Irate Bones (squelettes rouges en armure) apparaissent.
+- [ ] `/wikispawn The Melter` : traverse les murs ; de loin, il saute sur le joueur ou crache du sang qui empoisonne.
 
 ## Décisions en attente (pas des tests)
 

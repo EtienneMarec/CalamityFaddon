@@ -283,6 +283,9 @@ namespace CalamityFandom.Content.Subworlds.TheVoid
                         pool[NPCID.AngryBonesBigHelmet] = 0.2f;
                         if (NPC.downedPlantBoss)
                         {
+                            int melter = ModContent.NPCType<NPCs.TheMelter>();
+                            if (!NPC.AnyNPCs(melter))
+                                pool[melter] = 0.04f;
                             pool[NPCID.SkeletonArcher] = 0.3f;
                             pool[NPCID.SkeletonSniper] = 0.15f;
                             pool[NPCID.SkeletonCommando] = 0.15f;

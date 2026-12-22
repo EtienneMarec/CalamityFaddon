@@ -2,6 +2,7 @@
 | type = basic Enemy
 | environment = [[The Pure Dark]] post plantera
 | ai = the melter ai
+| damage = {{dv|140|280}} (Contact)<br/>{{dv|100|200|230|250}} (Infested Blood)
 | life = {{dv|60,000}}
 | knockback = 70
 | money = {{value|0|15-17|0|0}}
