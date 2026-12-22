@@ -869,6 +869,13 @@
      "min": 4,
      "max": 8,
      "chance": 1.0
+    },
+    {
+     "item": "Oil Bottle",
+     "min": 1,
+     "max": 1,
+     "chance": 0.0001,
+     "itemPage": "Oil Bottle.txt"
     }
    ]
   },
@@ -2110,42 +2117,11 @@
      "listed": true
     },
     {
-     "item": "Brimstone Flameblaster",
-     "min": 1,
-     "max": 1,
-     "chance": 0.0833,
-     "itemPage": "Brimstone Flameblaster.txt",
-     "chanceExpert": 0.1
-    },
-    {
      "item": "Calamity Spawner",
      "min": 1,
      "max": 1,
      "chance": 0.1,
      "itemPage": "Calamity Spawner.txt"
-    },
-    {
-     "item": "Catastrophe Clay Ore",
-     "min": 10,
-     "max": 26,
-     "chance": 1.0,
-     "itemPage": "Catastrophe Clay Ore.txt"
-    },
-    {
-     "item": "Crushsaw Crasher",
-     "min": 1,
-     "max": 1,
-     "chance": 0.0833,
-     "itemPage": "Crushsaw Crasher.txt",
-     "chanceExpert": 0.1
-    },
-    {
-     "item": "Havoc's Breath",
-     "min": 1,
-     "max": 1,
-     "chance": 0.0833,
-     "itemPage": "Havoc_s Breath.txt",
-     "chanceExpert": 0.1
     },
     {
      "item": "Magma Booster",
@@ -3356,6 +3332,13 @@
      "max": 1,
      "chance": 0.01,
      "chanceExpert": 0.02
+    },
+    {
+     "item": "Cloaking Gland",
+     "min": 1,
+     "max": 1,
+     "chance": 0.5,
+     "itemPage": "Cloaking Gland.txt"
     }
    ]
   },
@@ -4377,6 +4360,20 @@
      "max": 1,
      "chance": 0.2,
      "chanceExpert": 0.3333
+    },
+    {
+     "item": "Essence of Rend",
+     "min": 3,
+     "max": 5,
+     "chance": 1.0,
+     "itemPage": "Essence of Rend.txt"
+    },
+    {
+     "item": "Oil Bottle",
+     "min": 1,
+     "max": 1,
+     "chance": 0.0001,
+     "itemPage": "Oil Bottle.txt"
     }
    ]
   },
@@ -4783,6 +4780,21 @@
      "min": 1,
      "max": 2,
      "chance": 1.0
+    },
+    {
+     "item": "Exo Core",
+     "min": 1,
+     "max": 1,
+     "chance": 1.0,
+     "itemPage": "Exo Core.txt",
+     "note": "(When supercharged)"
+    },
+    {
+     "item": "Oil Bottle",
+     "min": 1,
+     "max": 1,
+     "chance": 0.005,
+     "itemPage": "Oil Bottle.txt"
     }
    ]
   },
@@ -4795,6 +4807,21 @@
      "min": 1,
      "max": 2,
      "chance": 1.0
+    },
+    {
+     "item": "Exo Core",
+     "min": 1,
+     "max": 1,
+     "chance": 1.0,
+     "itemPage": "Exo Core.txt",
+     "note": "(When supercharged)"
+    },
+    {
+     "item": "Oil Bottle",
+     "min": 1,
+     "max": 1,
+     "chance": 0.005,
+     "itemPage": "Oil Bottle.txt"
     }
    ]
   },
@@ -4831,6 +4858,13 @@
      "min": 1,
      "max": 1,
      "chance": 1.0
+    },
+    {
+     "item": "Oil Bottle",
+     "min": 1,
+     "max": 1,
+     "chance": 0.005,
+     "itemPage": "Oil Bottle.txt"
     }
    ]
   },
@@ -4843,6 +4877,21 @@
      "min": 1,
      "max": 2,
      "chance": 1.0
+    },
+    {
+     "item": "Exo Core",
+     "min": 1,
+     "max": 1,
+     "chance": 1.0,
+     "itemPage": "Exo Core.txt",
+     "note": "(When supercharged)"
+    },
+    {
+     "item": "Oil Bottle",
+     "min": 1,
+     "max": 1,
+     "chance": 0.005,
+     "itemPage": "Oil Bottle.txt"
     }
    ]
   },
@@ -4855,6 +4904,21 @@
      "min": 1,
      "max": 2,
      "chance": 1.0
+    },
+    {
+     "item": "Exo Core",
+     "min": 1,
+     "max": 1,
+     "chance": 1.0,
+     "itemPage": "Exo Core.txt",
+     "note": "(When supercharged)"
+    },
+    {
+     "item": "Oil Bottle",
+     "min": 1,
+     "max": 1,
+     "chance": 0.005,
+     "itemPage": "Oil Bottle.txt"
     }
    ]
   },
@@ -5061,6 +5125,13 @@
      "min": 1,
      "max": 1,
      "chance": 0.5
+    },
+    {
+     "item": "Cloaking Gland",
+     "min": 1,
+     "max": 1,
+     "chance": 0.5,
+     "itemPage": "Cloaking Gland.txt"
     }
    ]
   },
@@ -5091,6 +5162,13 @@
      "min": 1,
      "max": 1,
      "chance": 0.5
+    },
+    {
+     "item": "Cloaking Gland",
+     "min": 1,
+     "max": 1,
+     "chance": 0.5,
+     "itemPage": "Cloaking Gland.txt"
     }
    ]
   },
@@ -6858,6 +6936,14 @@
      "itemPage": "Crocodile Scale.txt"
     },
     {
+     "item": "IOU an item",
+     "min": 1,
+     "max": 1,
+     "chance": 1.0,
+     "itemPage": "IOU an item.txt",
+     "note": "(In Pre-Hardmode)"
+    },
+    {
      "item": "Lightly Weathered Waxed Copper Brick",
      "min": 20,
      "max": 40,
@@ -7512,6 +7598,13 @@
      "min": 1,
      "max": 1,
      "chance": 1.0
+    },
+    {
+     "item": "Oil Bottle",
+     "min": 1,
+     "max": 1,
+     "chance": 0.0001,
+     "itemPage": "Oil Bottle.txt"
     }
    ]
   },
@@ -7557,6 +7650,13 @@
       ]
      },
      "conditionText": "Godseeker Mode"
+    },
+    {
+     "item": "Essence of Rend",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333,
+     "itemPage": "Essence of Rend.txt"
     }
    ]
   },
@@ -7875,6 +7975,13 @@
      "min": 1,
      "max": 1,
      "chance": 1.0
+    },
+    {
+     "item": "Oil Bottle",
+     "min": 1,
+     "max": 1,
+     "chance": 5e-05,
+     "itemPage": "Oil Bottle.txt"
     }
    ]
   },
@@ -7941,6 +8048,13 @@
      "min": 1,
      "max": 1,
      "chance": 0.02
+    },
+    {
+     "item": "Oil Bottle",
+     "min": 1,
+     "max": 1,
+     "chance": 5e-05,
+     "itemPage": "Oil Bottle.txt"
     }
    ]
   },
@@ -9631,6 +9745,13 @@
      "note": "(After defeating The Starborn Moth)"
     },
     {
+     "item": "Oil Bottle",
+     "min": 1,
+     "max": 1,
+     "chance": 1e-05,
+     "itemPage": "Oil Bottle.txt"
+    },
+    {
      "item": "Oracle Headphones",
      "min": 1,
      "max": 1,
@@ -10572,13 +10693,11 @@
      "chance": 1.0
     },
     {
-     "item": "Exo Prism",
-     "min": 24,
-     "max": 32,
+     "item": "Omega Healing Potion",
+     "min": 5,
+     "max": 15,
      "chance": 1.0,
-     "itemPage": "Exo Prism.txt",
-     "minExpert": 30,
-     "maxExpert": 40
+     "itemPage": "Omega Healing Potion.txt"
     }
    ]
   },
@@ -10816,6 +10935,13 @@
       "difficulty": "revengeance"
      },
      "conditionText": "Revengeance"
+    },
+    {
+     "item": "Oil Bottle",
+     "min": 1,
+     "max": 1,
+     "chance": 5e-05,
+     "itemPage": "Oil Bottle.txt"
     }
    ]
   },
@@ -12285,7 +12411,7 @@
      "item": "Abyss Ore",
      "min": 22,
      "max": 33,
-     "chance": 0.2222,
+     "chance": 0.222222,
      "minExpert": 32,
      "maxExpert": 43,
      "note": "(After defeating<br/>Golem)",
@@ -12300,7 +12426,7 @@
      "item": "Abyss Bar",
      "min": 21,
      "max": 22,
-     "chance": 0.2222,
+     "chance": 0.222222,
      "minExpert": 22,
      "maxExpert": 23,
      "note": "(After defeating Polterghast)",
@@ -12360,6 +12486,14 @@
      "min": 1,
      "max": 1,
      "chance": 0.07
+    },
+    {
+     "item": "Oil Bottle",
+     "min": 1,
+     "max": 1,
+     "chance": 1e-05,
+     "itemPage": "Oil Bottle.txt",
+     "note": "(When Supercharged)"
     }
    ]
   },
@@ -12537,6 +12671,14 @@
      "min": 1,
      "max": 1,
      "chance": 0.07
+    },
+    {
+     "item": "Oil Bottle",
+     "min": 1,
+     "max": 1,
+     "chance": 1e-05,
+     "itemPage": "Oil Bottle.txt",
+     "note": "(When Supercharged)"
     }
    ]
   },
@@ -12562,6 +12704,14 @@
      "min": 1,
      "max": 1,
      "chance": 0.07
+    },
+    {
+     "item": "Oil Bottle",
+     "min": 1,
+     "max": 1,
+     "chance": 1e-05,
+     "itemPage": "Oil Bottle.txt",
+     "note": "(When Supercharged)"
     }
    ]
   },
@@ -12730,6 +12880,14 @@
      "min": 1,
      "max": 1,
      "chance": 0.07
+    },
+    {
+     "item": "Oil Bottle",
+     "min": 1,
+     "max": 1,
+     "chance": 1e-05,
+     "itemPage": "Oil Bottle.txt",
+     "note": "(When Supercharged)"
     }
    ]
   },
@@ -12761,6 +12919,14 @@
      "min": 1,
      "max": 1,
      "chance": 0.07
+    },
+    {
+     "item": "Oil Bottle",
+     "min": 1,
+     "max": 1,
+     "chance": 1e-05,
+     "itemPage": "Oil Bottle.txt",
+     "note": "(When Supercharged)"
     }
    ]
   },
@@ -12968,6 +13134,22 @@
      "min": 1,
      "max": 1,
      "chance": 1.0
+    },
+    {
+     "item": "Oil Bottle",
+     "min": 1,
+     "max": 1,
+     "chance": 0.01,
+     "itemPage": "Oil Bottle.txt"
+    },
+    {
+     "item": "Yharim Bar",
+     "min": 6,
+     "max": 8,
+     "chance": 1.0,
+     "itemPage": "Yharim Bar.txt",
+     "minExpert": 7,
+     "maxExpert": 9
     }
    ]
   },
@@ -13031,1248 +13213,22 @@
      "min": 1,
      "max": 1,
      "chance": 0.25
-    },
+    }
+   ]
+  },
+  "Enchanted Jellyfish": {
+   "page": null,
+   "boss": false,
+   "drops": [
     {
      "item": "Abyssal Jelly",
      "min": 1,
      "max": 1,
      "chance": 1.0,
      "itemPage": "Abyssal Jelly.txt"
-    },
-    {
-     "item": "Affliction",
-     "min": 1,
-     "max": 1,
-     "chance": 1.0,
-     "itemPage": "Affliction.txt"
-    },
-    {
-     "item": "Ancient Bone Dust",
-     "min": 1,
-     "max": 1,
-     "chance": 0.2,
-     "itemPage": "Ancient Bone Dust.txt",
-     "chanceExpert": 0.3333
-    },
-    {
-     "item": "Ancient God Slayer armor",
-     "min": 1,
-     "max": 1,
-     "chance": 0.05,
-     "itemPage": "Ancient God Slayer armor.txt"
-    },
-    {
-     "item": "Anechoic Coating",
-     "min": 1,
-     "max": 1,
-     "chance": 0.5,
-     "itemPage": "Anechoic Coating.txt"
-    },
-    {
-     "item": "Angelinite Ore",
-     "min": 25,
-     "max": 34,
-     "chance": 1.0,
-     "itemPage": "Angelinite Ore.txt"
-    },
-    {
-     "item": "Armored Shell",
-     "min": 5,
-     "max": 8,
-     "chance": 1.0,
-     "itemPage": "Armored Shell.txt",
-     "minExpert": 7,
-     "maxExpert": 10
-    },
-    {
-     "item": "Ashen Horns",
-     "min": 1,
-     "max": 1,
-     "chance": 0.1429,
-     "itemPage": "Ashen Horns.txt"
-    },
-    {
-     "item": "Ashes of Annihilation",
-     "min": 20,
-     "max": 30,
-     "chance": 1.0,
-     "itemPage": "Ashes of Annihilation.txt",
-     "minExpert": 30,
-     "maxExpert": 40
-    },
-    {
-     "item": "Ashes of Calamity",
-     "min": 18,
-     "max": 27,
-     "chance": 1.0,
-     "itemPage": "Ashes of Calamity.txt",
-     "minExpert": 25,
-     "maxExpert": 35
-    },
-    {
-     "item": "Banshee Hook",
-     "min": 1,
-     "max": 1,
-     "chance": 0.25,
-     "itemPage": "Banshee Hook.txt",
-     "chanceExpert": 0.3333
-    },
-    {
-     "item": "Baronacre",
-     "min": 1,
-     "max": 3,
-     "chance": 0.75,
-     "itemPage": "Baronacre.txt",
-     "minExpert": 2,
-     "maxExpert": 5,
-     "chanceExpert": 1.0,
-     "note": "(After Calamitas has been defeated)",
-     "condition": {
-      "downed": [
-       "calamitas"
-      ]
-     },
-     "conditionText": "After Calamitas has been defeated"
-    },
-    {
-     "item": "Bladecrest Oathsword",
-     "min": 1,
-     "max": 1,
-     "chance": 0.04,
-     "itemPage": "Bladecrest Oathsword.txt",
-     "chanceExpert": 0.0667
-    },
-    {
-     "item": "Blighted Gel",
-     "min": 15,
-     "max": 16,
-     "chance": 1.0,
-     "itemPage": "Blighted Gel.txt"
-    },
-    {
-     "item": "Blighted Lens",
-     "min": 1,
-     "max": 1,
-     "chance": 0.5,
-     "itemPage": "Blighted Lens.txt"
-    },
-    {
-     "item": "Blood Orb",
-     "min": 1,
-     "max": 1,
-     "chance": 0.2,
-     "itemPage": "Blood Orb.txt"
-    },
-    {
-     "item": "Blood Pact",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333,
-     "itemPage": "Blood Pact.txt",
-     "chanceExpert": 0.5
-    },
-    {
-     "item": "Bloodflare Core",
-     "min": 1,
-     "max": 1,
-     "chance": 1.0,
-     "itemPage": "Bloodflare Core.txt",
-     "note": "(After Providence, the Profaned Goddess has been defeated)",
-     "condition": {
-      "downed": [
-       "providence"
-      ]
-     },
-     "conditionText": "After Providence, the Profaned Goddess has been defeated"
-    },
-    {
-     "item": "Bloodletting Essence",
-     "min": 1,
-     "max": 1,
-     "chance": 0.2,
-     "itemPage": "Bloodletting Essence.txt",
-     "chanceExpert": 0.25
-    },
-    {
-     "item": "Bloodstone",
-     "min": 1,
-     "max": 1,
-     "chance": 0.5,
-     "itemPage": "Bloodstone.txt"
-    },
-    {
-     "item": "Bolide Launcher",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333,
-     "itemPage": "Bolide Launcher.txt",
-     "chanceExpert": 0.5
-    },
-    {
-     "item": "Brimstone Jewel",
-     "min": 1,
-     "max": 1,
-     "chance": 1.0,
-     "itemPage": "Brimstone Jewel.txt",
-     "condition": {
-      "difficulty": "expert"
-     },
-     "conditionText": "Expert"
-    },
-    {
-     "item": "Calamitea",
-     "min": 10,
-     "max": 10,
-     "chance": 1.0,
-     "itemPage": "Calamitea.txt"
-    },
-    {
-     "item": "Calamitous set",
-     "min": 1,
-     "max": 1,
-     "chance": 0.1429,
-     "itemPage": "Calamitous set.txt"
-    },
-    {
-     "item": "Calamity",
-     "min": 1,
-     "max": 1,
-     "chance": 1.0,
-     "itemPage": "Calamity.txt"
-    },
-    {
-     "item": "Celestial Clump",
-     "min": 1,
-     "max": 1,
-     "chance": 0.1,
-     "itemPage": "Celestial Clump.txt"
-    },
-    {
-     "item": "Chain-Saw",
-     "min": 1,
-     "max": 1,
-     "chance": 1.0,
-     "itemPage": "Chain-Saw.txt",
-     "note": "(When Exotrexia is defeated last)"
-    },
-    {
-     "item": "Cheese",
-     "min": 1,
-     "max": 1,
-     "chance": 0.15,
-     "itemPage": "Cheese.txt"
-    },
-    {
-     "item": "Chrononimbus",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333,
-     "itemPage": "Chrononimbus.txt",
-     "chanceExpert": 0.5
-    },
-    {
-     "item": "Cloaking Gland",
-     "min": 1,
-     "max": 1,
-     "chance": 0.5,
-     "itemPage": "Cloaking Gland.txt"
-    },
-    {
-     "item": "Condemnation",
-     "min": 1,
-     "max": 1,
-     "chance": 0.25,
-     "itemPage": "Condemnation.txt",
-     "chanceExpert": 0.3333
-    },
-    {
-     "item": "Corpus Avertor",
-     "min": 1,
-     "max": 1,
-     "chance": 0.05,
-     "itemPage": "Corpus Avertor.txt"
-    },
-    {
-     "item": "Corroded Fossil",
-     "min": 1,
-     "max": 1,
-     "chance": 0.0667,
-     "itemPage": "Corroded Fossil.txt"
-    },
-    {
-     "item": "Cosmic Discharge",
-     "min": 1,
-     "max": 1,
-     "chance": 0.1,
-     "itemPage": "Cosmic Discharge.txt"
-    },
-    {
-     "item": "Cosmic Plushie",
-     "min": 1,
-     "max": 1,
-     "chance": 1.0,
-     "itemPage": "Cosmic Plushie.txt",
-     "note": "(with a Hardcore character or Ancient God Slayer armor in the normal armor slots)",
-     "condition": {
-      "difficulty": "death"
-     },
-     "conditionText": "Death"
-    },
-    {
-     "item": "Cosmilite Brick",
-     "min": 155,
-     "max": 265,
-     "chance": 1.0,
-     "itemPage": "Cosmilite Brick.txt",
-     "minExpert": 205,
-     "maxExpert": 335
-    },
-    {
-     "item": "Cosmilite Slag",
-     "min": 25,
-     "max": 40,
-     "chance": 1.0,
-     "itemPage": "Cosmilite Slag.txt",
-     "minExpert": 40,
-     "maxExpert": 60
-    },
-    {
-     "item": "Cranium Smasher",
-     "min": 1,
-     "max": 1,
-     "chance": 0.25,
-     "itemPage": "Cranium Smasher.txt",
-     "chanceExpert": 0.3333
-    },
-    {
-     "item": "Crocodile Scale",
-     "min": 2,
-     "max": 2,
-     "chance": 1.0,
-     "itemPage": "Crocodile Scale.txt"
-    },
-    {
-     "item": "Daemon's Flame",
-     "min": 1,
-     "max": 1,
-     "chance": 0.25,
-     "itemPage": "Daemon_s Flame.txt",
-     "chanceExpert": 0.3333
-    },
-    {
-     "item": "Dank Staff",
-     "min": 1,
-     "max": 1,
-     "chance": 0.25,
-     "itemPage": "Dank Staff.txt",
-     "chanceExpert": 0.3333
-    },
-    {
-     "item": "Deathhail Staff",
-     "min": 1,
-     "max": 1,
-     "chance": 0.25,
-     "itemPage": "Deathhail Staff.txt",
-     "chanceExpert": 0.3333
-    },
-    {
-     "item": "Deathwind",
-     "min": 1,
-     "max": 1,
-     "chance": 0.25,
-     "itemPage": "Deathwind.txt",
-     "chanceExpert": 0.3333
-    },
-    {
-     "item": "Deep Sea Dumbbell",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333,
-     "itemPage": "Deep Sea Dumbbell.txt",
-     "note": "(After Polterghast has been defeated)",
-     "condition": {
-      "downed": [
-       "polterghast"
-      ]
-     },
-     "conditionText": "After Polterghast has been defeated"
-    },
-    {
-     "item": "Demon Trophy",
-     "min": 1,
-     "max": 1,
-     "chance": 1.0,
-     "itemPage": "Demon Trophy.txt",
-     "note": "(if the world is not in Hardmode)"
-    },
-    {
-     "item": "Demonic Bone Ash",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333,
-     "itemPage": "Demonic Bone Ash.txt",
-     "chanceExpert": 0.5
-    },
-    {
-     "item": "Depth Cells",
-     "min": 1,
-     "max": 2,
-     "chance": 0.5,
-     "itemPage": "Depth Cells.txt",
-     "minExpert": 2,
-     "maxExpert": 3,
-     "note": "(After Calamitas has been defeated)",
-     "condition": {
-      "downed": [
-       "calamitas"
-      ]
-     },
-     "conditionText": "After Calamitas has been defeated"
-    },
-    {
-     "item": "Discordian Sigil",
-     "min": 1,
-     "max": 1,
-     "chance": 1.0,
-     "itemPage": "Discordian Sigil.txt"
-    },
-    {
-     "item": "Ectoblood",
-     "min": 1,
-     "max": 1,
-     "chance": 0.5,
-     "itemPage": "Ectoblood.txt",
-     "minExpert": 1,
-     "maxExpert": 2
-    },
-    {
-     "item": "Ectoheart",
-     "min": 1,
-     "max": 1,
-     "chance": 1.0,
-     "itemPage": "Ectoheart.txt",
-     "condition": {
-      "difficulty": "revengeance"
-     },
-     "conditionText": "Revengeance"
-    },
-    {
-     "item": "Elder Berry",
-     "min": 1,
-     "max": 1,
-     "chance": 0.05,
-     "itemPage": "Elder Berry.txt",
-     "condition": {
-      "difficulty": "revengeance"
-     },
-     "conditionText": "Revengeance"
-    },
-    {
-     "item": "Energy Core",
-     "min": 1,
-     "max": 1,
-     "chance": 1.0,
-     "itemPage": "Energy Core.txt",
-     "note": "(When Supercharged)"
-    },
-    {
-     "item": "Eradicator",
-     "min": 1,
-     "max": 1,
-     "chance": 0.25,
-     "itemPage": "Eradicator.txt",
-     "chanceExpert": 0.3333
-    },
-    {
-     "item": "Essence of Babil",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333,
-     "itemPage": "Essence of Babil.txt"
-    },
-    {
-     "item": "Essence of Chaos",
-     "min": 1,
-     "max": 1,
-     "chance": 0.25,
-     "itemPage": "Essence of Chaos.txt"
-    },
-    {
-     "item": "Essence of Eleum",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333,
-     "itemPage": "Essence of Eleum.txt",
-     "chanceExpert": 0.5
-    },
-    {
-     "item": "Essence of Rend",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333,
-     "itemPage": "Essence of Rend.txt"
-    },
-    {
-     "item": "Essence of Sunlight",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333,
-     "itemPage": "Essence of Sunlight.txt"
-    },
-    {
-     "item": "Ethereal Subjugator",
-     "min": 1,
-     "max": 1,
-     "chance": 0.25,
-     "itemPage": "Ethereal Subjugator.txt",
-     "chanceExpert": 0.3333
-    },
-    {
-     "item": "Excelsus",
-     "min": 1,
-     "max": 1,
-     "chance": 0.25,
-     "itemPage": "Excelsus.txt",
-     "chanceExpert": 0.3333
-    },
-    {
-     "item": "Exo Core",
-     "min": 1,
-     "max": 1,
-     "chance": 1.0,
-     "itemPage": "Exo Core.txt",
-     "note": "(When supercharged)"
-    },
-    {
-     "item": "Exo Prism",
-     "min": 1,
-     "max": 3,
-     "chance": 1.0,
-     "itemPage": "Exo Prism.txt"
-    },
-    {
-     "item": "Fae Dust",
-     "min": 15,
-     "max": 30,
-     "chance": 1.0,
-     "itemPage": "Fae Dust.txt",
-     "minExpert": 20,
-     "maxExpert": 45
-    },
-    {
-     "item": "Fate's Reveal",
-     "min": 1,
-     "max": 1,
-     "chance": 0.25,
-     "itemPage": "Fate_s Reveal.txt",
-     "chanceExpert": 0.3333
-    },
-    {
-     "item": "Fetid Essence",
-     "min": 1,
-     "max": 1,
-     "chance": 0.33,
-     "itemPage": "Fetid Essence.txt",
-     "chanceExpert": 0.5
-    },
-    {
-     "item": "Filthy Glove",
-     "min": 1,
-     "max": 1,
-     "chance": 0.25,
-     "itemPage": "Filthy Glove.txt",
-     "chanceExpert": 0.3333
-    },
-    {
-     "item": "Flesh Totem",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333,
-     "itemPage": "Flesh Totem.txt",
-     "chanceExpert": 0.5
-    },
-    {
-     "item": "Gael's Greatsword",
-     "min": 1,
-     "max": 1,
-     "chance": 1.0,
-     "itemPage": "Gael_s Greatsword.txt",
-     "condition": {
-      "difficulty": "death"
-     },
-     "conditionText": "Death"
-    },
-    {
-     "item": "Gamma Ray Burst",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333,
-     "itemPage": "Gamma Ray Burst.txt",
-     "chanceExpert": 0.5
-    },
-    {
-     "item": "Geyser Shell",
-     "min": 28,
-     "max": 76,
-     "chance": 0.05,
-     "itemPage": "Geyser Shell.txt"
-    },
-    {
-     "item": "Ghastly Visage",
-     "min": 1,
-     "max": 1,
-     "chance": 0.25,
-     "itemPage": "Ghastly Visage.txt",
-     "chanceExpert": 0.3333
-    },
-    {
-     "item": "Ghoulish Gouger",
-     "min": 1,
-     "max": 1,
-     "chance": 0.25,
-     "itemPage": "Ghoulish Gouger.txt",
-     "chanceExpert": 0.3333
-    },
-    {
-     "item": "Grandiose Gland",
-     "min": 1,
-     "max": 1,
-     "chance": 0.5,
-     "itemPage": "Grandiose Gland.txt"
-    },
-    {
-     "item": "Hematemesis",
-     "min": 1,
-     "max": 1,
-     "chance": 0.25,
-     "itemPage": "Hematemesis.txt",
-     "chanceExpert": 0.3333
-    },
-    {
-     "item": "Heresy",
-     "min": 1,
-     "max": 1,
-     "chance": 0.25,
-     "itemPage": "Heresy.txt",
-     "chanceExpert": 0.3333
-    },
-    {
-     "item": "Heterochromia",
-     "min": 1,
-     "max": 1,
-     "chance": 1.0,
-     "itemPage": "Heterochromia.txt",
-     "note": "(When Astigmageddon is defeated last)"
-    },
-    {
-     "item": "IOU an item",
-     "min": 1,
-     "max": 1,
-     "chance": 1.0,
-     "itemPage": "IOU an item.txt",
-     "note": "(In Pre-Hardmode)"
-    },
-    {
-     "item": "Infernal Blood",
-     "min": 1,
-     "max": 1,
-     "chance": 1.0,
-     "itemPage": "Infernal Blood.txt",
-     "condition": {
-      "difficulty": "revengeance"
-     },
-     "conditionText": "Revengeance"
-    },
-    {
-     "item": "Ink Bomb",
-     "min": 1,
-     "max": 1,
-     "chance": 0.01,
-     "itemPage": "Ink Bomb.txt",
-     "chanceExpert": 0.02
-    },
-    {
-     "item": "Lacoplasm",
-     "min": 2,
-     "max": 2,
-     "chance": 1.0,
-     "itemPage": "Lacoplasm.txt"
-    },
-    {
-     "item": "Lead Core",
-     "min": 1,
-     "max": 1,
-     "chance": 0.0333,
-     "itemPage": "Lead Core.txt"
-    },
-    {
-     "item": "Leeching Dagger",
-     "min": 1,
-     "max": 1,
-     "chance": 0.25,
-     "itemPage": "Leeching Dagger.txt",
-     "chanceExpert": 0.3333
-    },
-    {
-     "item": "Levi",
-     "min": 1,
-     "max": 1,
-     "chance": 1.0,
-     "itemPage": "Levi.txt",
-     "condition": {
-      "difficulty": "death"
-     },
-     "conditionText": "Death"
-    },
-    {
-     "item": "Little Light",
-     "min": 1,
-     "max": 1,
-     "chance": 0.1,
-     "itemPage": "Little Light.txt",
-     "chanceExpert": 0.125
-    },
-    {
-     "item": "Living Dew Droplet",
-     "min": 1,
-     "max": 3,
-     "chance": 0.33,
-     "itemPage": "Living Dew Droplet.txt",
-     "minExpert": 2,
-     "maxExpert": 4
-    },
-    {
-     "item": "Mana Jelly",
-     "min": 1,
-     "max": 1,
-     "chance": 0.1429,
-     "itemPage": "Mana Jelly.txt",
-     "chanceExpert": 0.2
-    },
-    {
-     "item": "Mandible Bow",
-     "min": 1,
-     "max": 1,
-     "chance": 0.02,
-     "itemPage": "Mandible Bow.txt",
-     "chanceExpert": 0.0333
-    },
-    {
-     "item": "Mandible Claws",
-     "min": 1,
-     "max": 1,
-     "chance": 0.02,
-     "itemPage": "Mandible Claws.txt",
-     "chanceExpert": 0.0333
-    },
-    {
-     "item": "Mantis Claws",
-     "min": 1,
-     "max": 1,
-     "chance": 0.2,
-     "itemPage": "Mantis Claws.txt",
-     "note": "(Once Plantera has been defeated)",
-     "condition": {
-      "downed": [
-       "plantera"
-      ]
-     },
-     "conditionText": "Once Plantera has been defeated"
-    },
-    {
-     "item": "Meld Blob",
-     "min": 1,
-     "max": 1,
-     "chance": 0.2,
-     "itemPage": "Meld Blob.txt",
-     "chanceExpert": 0.25
-    },
-    {
-     "item": "Murky Paste",
-     "min": 1,
-     "max": 1,
-     "chance": 0.25,
-     "itemPage": "Murky Paste.txt",
-     "chanceExpert": 0.3333
-    },
-    {
-     "item": "Murky Sludge",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333,
-     "itemPage": "Murky Sludge.txt",
-     "chanceExpert": 0.5
-    },
-    {
-     "item": "Nebulous Core",
-     "min": 1,
-     "max": 1,
-     "chance": 1.0,
-     "itemPage": "Nebulous Core.txt"
-    },
-    {
-     "item": "Norfleet",
-     "min": 1,
-     "max": 1,
-     "chance": 0.1,
-     "itemPage": "Norfleet.txt"
-    },
-    {
-     "item": "Nystagmus",
-     "min": 1,
-     "max": 1,
-     "chance": 1.0,
-     "itemPage": "Nystagmus.txt",
-     "note": "(When Conjunctivirus is defeated last)"
-    },
-    {
-     "item": "Oil Bottle",
-     "min": 1,
-     "max": 1,
-     "chance": 0.0,
-     "itemPage": "Oil Bottle.txt"
-    },
-    {
-     "item": "Omega Healing Potion",
-     "min": 5,
-     "max": 15,
-     "chance": 1.0,
-     "itemPage": "Omega Healing Potion.txt"
-    },
-    {
-     "item": "Perdition",
-     "min": 1,
-     "max": 1,
-     "chance": 0.25,
-     "itemPage": "Perdition.txt",
-     "chanceExpert": 0.3333
-    },
-    {
-     "item": "Perfect Dark",
-     "min": 1,
-     "max": 1,
-     "chance": 0.25,
-     "itemPage": "Perfect Dark.txt",
-     "chanceExpert": 0.3333
-    },
-    {
-     "item": "Phantoplasm",
-     "min": 1,
-     "max": 1,
-     "chance": 1.0,
-     "itemPage": "Phantoplasm.txt"
-    },
-    {
-     "item": "Plague Cell Canister",
-     "min": 1,
-     "max": 2,
-     "chance": 1.0,
-     "itemPage": "Plague Cell Canister.txt"
-    },
-    {
-     "item": "Polypebral Shield",
-     "min": 1,
-     "max": 1,
-     "chance": 1.0,
-     "itemPage": "Polypebral Shield.txt",
-     "note": "(When defeated using only the Sheild of Cthulhu)"
-    },
-    {
-     "item": "Prominence",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333,
-     "itemPage": "Prominence.txt",
-     "chanceExpert": 0.5
-    },
-    {
-     "item": "Radiating Crystal",
-     "min": 1,
-     "max": 1,
-     "chance": 0.05,
-     "itemPage": "Radiating Crystal.txt"
-    },
-    {
-     "item": "Realm Ravager",
-     "min": 1,
-     "max": 1,
-     "chance": 0.25,
-     "itemPage": "Realm Ravager.txt",
-     "chanceExpert": 0.3333
-    },
-    {
-     "item": "Regeterrence",
-     "min": 1,
-     "max": 1,
-     "chance": 0.2,
-     "itemPage": "Regeterrence.txt",
-     "condition": {
-      "difficulty": "revengeance"
-     },
-     "conditionText": "Revengeance"
-    },
-    {
-     "item": "Rotten Brain",
-     "min": 1,
-     "max": 1,
-     "chance": 1.0,
-     "itemPage": "Rotten Brain.txt"
-    },
-    {
-     "item": "Rotten Matter",
-     "min": 25,
-     "max": 30,
-     "chance": 1.0,
-     "itemPage": "Rotten Matter.txt",
-     "minExpert": 30,
-     "maxExpert": 40
-    },
-    {
-     "item": "Rotting Eyeball",
-     "min": 1,
-     "max": 1,
-     "chance": 0.1,
-     "itemPage": "Rotting Eyeball.txt"
-    },
-    {
-     "item": "Rusted Jingle Bell",
-     "min": 1,
-     "max": 1,
-     "chance": 0.05,
-     "itemPage": "Rusted Jingle Bell.txt"
-    },
-    {
-     "item": "Sacrifice",
-     "min": 1,
-     "max": 1,
-     "chance": 0.25,
-     "itemPage": "Sacrifice.txt",
-     "chanceExpert": 0.3333
-    },
-    {
-     "item": "Schematics",
-     "min": 1,
-     "max": 1,
-     "chance": 1.0,
-     "itemPage": "Schematics.txt",
-     "note": "(Exosphere)"
-    },
-    {
-     "item": "Scuttler's Jewel",
-     "min": 1,
-     "max": 1,
-     "chance": 0.1,
-     "itemPage": "Scuttler_s Jewel.txt"
-    },
-    {
-     "item": "Shaderain Staff",
-     "min": 1,
-     "max": 1,
-     "chance": 0.25,
-     "itemPage": "Shaderain Staff.txt",
-     "chanceExpert": 0.3333
-    },
-    {
-     "item": "Shadethrower",
-     "min": 1,
-     "max": 1,
-     "chance": 0.25,
-     "itemPage": "Shadethrower.txt",
-     "chanceExpert": 0.3333
-    },
-    {
-     "item": "Shadowdrop Staff",
-     "min": 1,
-     "max": 1,
-     "chance": 0.25,
-     "itemPage": "Shadowdrop Staff.txt",
-     "chanceExpert": 0.3333
-    },
-    {
-     "item": "Shock Grenade",
-     "min": 1,
-     "max": 4,
-     "chance": 0.2,
-     "itemPage": "Shock Grenade.txt",
-     "chanceExpert": 0.25
-    },
-    {
-     "item": "Skullmasher",
-     "min": 1,
-     "max": 1,
-     "chance": 1.0,
-     "itemPage": "Skullmasher.txt",
-     "condition": {
-      "difficulty": "death"
-     },
-     "conditionText": "Death"
-    },
-    {
-     "item": "Skylac Stone",
-     "min": 2,
-     "max": 5,
-     "chance": 1.0,
-     "itemPage": "Skylac Stone.txt"
-    },
-    {
-     "item": "Slagspitter Pauldron",
-     "min": 1,
-     "max": 1,
-     "chance": 0.05,
-     "itemPage": "Slagspitter Pauldron.txt",
-     "note": "(in Hardmode)",
-     "condition": {
-      "downed": [
-       "wall of flesh"
-      ]
-     },
-     "conditionText": "in Hardmode"
-    },
-    {
-     "item": "Solar Veil",
-     "min": 1,
-     "max": 4,
-     "chance": 0.5,
-     "itemPage": "Solar Veil.txt",
-     "chanceExpert": 0.75,
-     "note": "(After Calamitas or Plantera have been defeated)"
-    },
-    {
-     "item": "Spikecrag Staff",
-     "min": 1,
-     "max": 1,
-     "chance": 0.25,
-     "itemPage": "Spikecrag Staff.txt",
-     "chanceExpert": 0.3333
-    },
-    {
-     "item": "Storm Dragoon",
-     "min": 1,
-     "max": 1,
-     "chance": 0.25,
-     "itemPage": "Storm Dragoon.txt",
-     "chanceExpert": 0.3333
-    },
-    {
-     "item": "Strange Matter",
-     "min": 2,
-     "max": 6,
-     "chance": 1.0,
-     "itemPage": "Strange Matter.txt"
-    },
-    {
-     "item": "Stratostone",
-     "min": 2,
-     "max": 5,
-     "chance": 1.0,
-     "itemPage": "Stratostone.txt"
-    },
-    {
-     "item": "Sulphuric Scale",
-     "min": 1,
-     "max": 3,
-     "chance": 0.5,
-     "itemPage": "Sulphuric Scale.txt"
-    },
-    {
-     "item": "Supreme Healing Potion",
-     "min": 5,
-     "max": 15,
-     "chance": 1.0,
-     "itemPage": "Supreme Healing Potion.txt"
-    },
-    {
-     "item": "Supreme Strange Brew",
-     "min": 5,
-     "max": 15,
-     "chance": 1.0,
-     "itemPage": "Supreme Strange Brew.txt"
-    },
-    {
-     "item": "Suspicious Looking Jelly Bean",
-     "min": 1,
-     "max": 1,
-     "chance": 1.0,
-     "itemPage": "Suspicious Looking Jelly Bean.txt"
-    },
-    {
-     "item": "Terror Blade",
-     "min": 1,
-     "max": 1,
-     "chance": 0.25,
-     "itemPage": "Terror Blade.txt",
-     "chanceExpert": 0.3333
-    },
-    {
-     "item": "Tetrachromancy",
-     "min": 1,
-     "max": 1,
-     "chance": 1.0,
-     "itemPage": "Tetrachromancy.txt",
-     "note": "(When Cataractacomb is defeated last)"
-    },
-    {
-     "item": "The Obliterator",
-     "min": 1,
-     "max": 1,
-     "chance": 0.25,
-     "itemPage": "The Obliterator.txt",
-     "chanceExpert": 0.3333
-    },
-    {
-     "item": "The Progression",
-     "min": 1,
-     "max": 1,
-     "chance": 0.1,
-     "itemPage": "The Progression.txt"
-    },
-    {
-     "item": "The Storm",
-     "min": 1,
-     "max": 1,
-     "chance": 0.25,
-     "itemPage": "The Storm.txt",
-     "chanceExpert": 0.3333
-    },
-    {
-     "item": "Thunderstorm",
-     "min": 1,
-     "max": 1,
-     "chance": 0.1,
-     "itemPage": "Thunderstorm.txt"
-    },
-    {
-     "item": "Titan Finger",
-     "min": 1,
-     "max": 1,
-     "chance": 0.02,
-     "itemPage": "Titan Finger.txt"
-    },
-    {
-     "item": "Twisted Tendril",
-     "min": 1,
-     "max": 2,
-     "chance": 0.5,
-     "itemPage": "Twisted Tendril.txt",
-     "minExpert": 2,
-     "maxExpert": 3
-    },
-    {
-     "item": "Ultimus Cleaver",
-     "min": 1,
-     "max": 1,
-     "chance": 0.25,
-     "itemPage": "Ultimus Cleaver.txt",
-     "chanceExpert": 0.3333
-    },
-    {
-     "item": "Unholy Essence",
-     "min": 2,
-     "max": 4,
-     "chance": 1.0,
-     "itemPage": "Unholy Essence.txt"
-    },
-    {
-     "item": "Urchin Stinger",
-     "min": 15,
-     "max": 25,
-     "chance": 1.0,
-     "itemPage": "Urchin Stinger.txt"
-    },
-    {
-     "item": "Valediction",
-     "min": 1,
-     "max": 1,
-     "chance": 0.3333,
-     "itemPage": "Valediction.txt",
-     "note": "(After Polterghast has been defeated)",
-     "condition": {
-      "downed": [
-       "polterghast"
-      ]
-     },
-     "conditionText": "After Polterghast has been defeated"
-    },
-    {
-     "item": "Verdantium Ore",
-     "min": 10,
-     "max": 26,
-     "chance": 1.0,
-     "itemPage": "Verdantium Ore.txt"
-    },
-    {
-     "item": "Vesuvius",
-     "min": 1,
-     "max": 1,
-     "chance": 0.1,
-     "itemPage": "Vesuvius.txt"
-    },
-    {
-     "item": "Vigilance",
-     "min": 1,
-     "max": 1,
-     "chance": 0.25,
-     "itemPage": "Vigilance.txt",
-     "chanceExpert": 0.3333
-    },
-    {
-     "item": "Violence",
-     "min": 1,
-     "max": 1,
-     "chance": 0.25,
-     "itemPage": "Violence.txt",
-     "chanceExpert": 0.3333
-    },
-    {
-     "item": "Violet Heart of Calamity",
-     "min": 1,
-     "max": 1,
-     "chance": 1.0,
-     "itemPage": "Violet Heart of Calamity.txt",
-     "condition": {
-      "difficulty": "revengeance"
-     },
-     "conditionText": "Revengeance"
-    },
-    {
-     "item": "Vital Jelly",
-     "min": 1,
-     "max": 1,
-     "chance": 0.1429,
-     "itemPage": "Vital Jelly.txt",
-     "chanceExpert": 0.2
-    },
-    {
-     "item": "Voidwave Ink",
-     "min": 1,
-     "max": 1,
-     "chance": 1.0,
-     "itemPage": "Voidwave Ink.txt"
-    },
-    {
-     "item": "Wulfrum Bar",
-     "min": 2,
-     "max": 3,
-     "chance": 1.0,
-     "itemPage": "Wulfrum Bar.txt"
-    },
-    {
-     "item": "Wulfrum Battery",
-     "min": 1,
-     "max": 1,
-     "chance": 0.07,
-     "itemPage": "Wulfrum Battery.txt"
-    },
-    {
-     "item": "Yharim Bar",
-     "min": 6,
-     "max": 8,
-     "chance": 1.0,
-     "itemPage": "Yharim Bar.txt",
-     "minExpert": 7,
-     "maxExpert": 9
     }
-   ]
+   ],
+   "itemPagesOnly": true
   },
   "Golem": {
    "page": null,
@@ -14308,6 +13264,231 @@
    ],
    "itemPagesOnly": true
   },
+  "Polterghast": {
+   "page": null,
+   "boss": true,
+   "drops": [
+    {
+     "item": "Affliction",
+     "min": 1,
+     "max": 1,
+     "chance": 1.0,
+     "itemPage": "Affliction.txt"
+    },
+    {
+     "item": "Banshee Hook",
+     "min": 1,
+     "max": 1,
+     "chance": 0.25,
+     "itemPage": "Banshee Hook.txt",
+     "chanceExpert": 0.3333
+    },
+    {
+     "item": "Daemon's Flame",
+     "min": 1,
+     "max": 1,
+     "chance": 0.25,
+     "itemPage": "Daemon_s Flame.txt",
+     "chanceExpert": 0.3333
+    },
+    {
+     "item": "Ectoheart",
+     "min": 1,
+     "max": 1,
+     "chance": 1.0,
+     "itemPage": "Ectoheart.txt",
+     "condition": {
+      "difficulty": "revengeance"
+     },
+     "conditionText": "Revengeance"
+    },
+    {
+     "item": "Ethereal Subjugator",
+     "min": 1,
+     "max": 1,
+     "chance": 0.25,
+     "itemPage": "Ethereal Subjugator.txt",
+     "chanceExpert": 0.3333
+    },
+    {
+     "item": "Fate's Reveal",
+     "min": 1,
+     "max": 1,
+     "chance": 0.25,
+     "itemPage": "Fate_s Reveal.txt",
+     "chanceExpert": 0.3333
+    },
+    {
+     "item": "Ghastly Visage",
+     "min": 1,
+     "max": 1,
+     "chance": 0.25,
+     "itemPage": "Ghastly Visage.txt",
+     "chanceExpert": 0.3333
+    },
+    {
+     "item": "Ghoulish Gouger",
+     "min": 1,
+     "max": 1,
+     "chance": 0.25,
+     "itemPage": "Ghoulish Gouger.txt",
+     "chanceExpert": 0.3333
+    },
+    {
+     "item": "Phantoplasm",
+     "min": 30,
+     "max": 40,
+     "chance": 1.0,
+     "itemPage": "Phantoplasm.txt",
+     "minExpert": 40,
+     "maxExpert": 50
+    },
+    {
+     "item": "Supreme Healing Potion",
+     "min": 5,
+     "max": 15,
+     "chance": 1.0,
+     "itemPage": "Supreme Healing Potion.txt"
+    },
+    {
+     "item": "Terror Blade",
+     "min": 1,
+     "max": 1,
+     "chance": 0.25,
+     "itemPage": "Terror Blade.txt",
+     "chanceExpert": 0.3333
+    }
+   ],
+   "itemPagesOnly": true
+  },
+  "Skeleton": {
+   "page": null,
+   "boss": false,
+   "drops": [
+    {
+     "item": "Ancient Bone Dust",
+     "min": 1,
+     "max": 1,
+     "chance": 0.2,
+     "itemPage": "Ancient Bone Dust.txt",
+     "chanceExpert": 0.3333
+    }
+   ],
+   "itemPagesOnly": true
+  },
+  "Hoplite": {
+   "page": null,
+   "boss": false,
+   "drops": [
+    {
+     "item": "Ancient Bone Dust",
+     "min": 1,
+     "max": 1,
+     "chance": 0.2,
+     "itemPage": "Ancient Bone Dust.txt",
+     "chanceExpert": 0.3333
+    }
+   ],
+   "itemPagesOnly": true
+  },
+  "Armored Skeleton": {
+   "page": null,
+   "boss": false,
+   "drops": [
+    {
+     "item": "Ancient Bone Dust",
+     "min": 1,
+     "max": 1,
+     "chance": 0.2,
+     "itemPage": "Ancient Bone Dust.txt",
+     "chanceExpert": 0.3333
+    }
+   ],
+   "itemPagesOnly": true
+  },
+  "Skeleton Archer": {
+   "page": null,
+   "boss": false,
+   "drops": [
+    {
+     "item": "Ancient Bone Dust",
+     "min": 1,
+     "max": 1,
+     "chance": 0.2,
+     "itemPage": "Ancient Bone Dust.txt",
+     "chanceExpert": 0.3333
+    }
+   ],
+   "itemPagesOnly": true
+  },
+  "Storm Weaver": {
+   "page": null,
+   "boss": true,
+   "drops": [
+    {
+     "item": "Ancient God Slayer armor",
+     "min": 1,
+     "max": 1,
+     "chance": 0.05,
+     "itemPage": "Ancient God Slayer armor.txt"
+    },
+    {
+     "item": "Armored Shell",
+     "min": 5,
+     "max": 8,
+     "chance": 1.0,
+     "itemPage": "Armored Shell.txt",
+     "minExpert": 7,
+     "maxExpert": 10
+    },
+    {
+     "item": "Little Light",
+     "min": 1,
+     "max": 1,
+     "chance": 0.1,
+     "itemPage": "Little Light.txt",
+     "chanceExpert": 0.125
+    },
+    {
+     "item": "Storm Dragoon",
+     "min": 1,
+     "max": 1,
+     "chance": 0.25,
+     "itemPage": "Storm Dragoon.txt",
+     "chanceExpert": 0.3333
+    },
+    {
+     "item": "Supreme Healing Potion",
+     "min": 5,
+     "max": 15,
+     "chance": 1.0,
+     "itemPage": "Supreme Healing Potion.txt"
+    },
+    {
+     "item": "The Progression",
+     "min": 1,
+     "max": 1,
+     "chance": 0.1,
+     "itemPage": "The Progression.txt"
+    },
+    {
+     "item": "The Storm",
+     "min": 1,
+     "max": 1,
+     "chance": 0.25,
+     "itemPage": "The Storm.txt",
+     "chanceExpert": 0.3333
+    },
+    {
+     "item": "Thunderstorm",
+     "min": 1,
+     "max": 1,
+     "chance": 0.1,
+     "itemPage": "Thunderstorm.txt"
+    }
+   ],
+   "itemPagesOnly": true
+  },
   "Dark Caster": {
    "page": null,
    "boss": false,
@@ -14339,6 +13520,20 @@
    ],
    "itemPagesOnly": true
   },
+  "Angel Slime": {
+   "page": null,
+   "boss": false,
+   "drops": [
+    {
+     "item": "Angelinite Ore",
+     "min": 25,
+     "max": 34,
+     "chance": 1.0,
+     "itemPage": "Angelinite Ore.txt"
+    }
+   ],
+   "itemPagesOnly": true
+  },
   "Antlion": {
    "page": null,
    "boss": false,
@@ -14349,6 +13544,22 @@
      "max": 2,
      "chance": 1.0,
      "itemPage": "Antlion Ore.txt"
+    },
+    {
+     "item": "Mandible Bow",
+     "min": 1,
+     "max": 1,
+     "chance": 0.02,
+     "itemPage": "Mandible Bow.txt",
+     "chanceExpert": 0.0333
+    },
+    {
+     "item": "Mandible Claws",
+     "min": 1,
+     "max": 1,
+     "chance": 0.02,
+     "itemPage": "Mandible Claws.txt",
+     "chanceExpert": 0.0333
     }
    ],
    "itemPagesOnly": true
@@ -14363,6 +13574,22 @@
      "max": 3,
      "chance": 1.0,
      "itemPage": "Antlion Ore.txt"
+    },
+    {
+     "item": "Mandible Bow",
+     "min": 1,
+     "max": 1,
+     "chance": 0.02,
+     "itemPage": "Mandible Bow.txt",
+     "chanceExpert": 0.0333
+    },
+    {
+     "item": "Mandible Claws",
+     "min": 1,
+     "max": 1,
+     "chance": 0.02,
+     "itemPage": "Mandible Claws.txt",
+     "chanceExpert": 0.0333
     }
    ],
    "itemPagesOnly": true
@@ -14377,6 +13604,22 @@
      "max": 3,
      "chance": 1.0,
      "itemPage": "Antlion Ore.txt"
+    },
+    {
+     "item": "Mandible Bow",
+     "min": 1,
+     "max": 1,
+     "chance": 0.02,
+     "itemPage": "Mandible Bow.txt",
+     "chanceExpert": 0.0333
+    },
+    {
+     "item": "Mandible Claws",
+     "min": 1,
+     "max": 1,
+     "chance": 0.02,
+     "itemPage": "Mandible Claws.txt",
+     "chanceExpert": 0.0333
     }
    ],
    "itemPagesOnly": true
@@ -14411,6 +13654,123 @@
    ],
    "itemPagesOnly": true
   },
+  "Exo Mechs": {
+   "page": null,
+   "boss": false,
+   "drops": [
+    {
+     "item": "Ares' Exoskeleton",
+     "min": 1,
+     "max": 1,
+     "chance": 1.0,
+     "itemPage": "Ares_ Exoskeleton.txt",
+     "note": "(Ares)"
+    },
+    {
+     "item": "Delicious Meat",
+     "min": 4800,
+     "max": 6400,
+     "chance": 1.0,
+     "itemPage": "Delicious Meat.txt",
+     "minExpert": 6000,
+     "maxExpert": 8000
+    },
+    {
+     "item": "Draedon's Heart",
+     "min": 1,
+     "max": 1,
+     "chance": 1.0,
+     "itemPage": "Draedon_s Heart.txt"
+    },
+    {
+     "item": "Exo Box",
+     "min": 1,
+     "max": 1,
+     "chance": 1.0,
+     "itemPage": "Exo Box.txt"
+    },
+    {
+     "item": "Exo Prism",
+     "min": 24,
+     "max": 32,
+     "chance": 1.0,
+     "itemPage": "Exo Prism.txt",
+     "minExpert": 30,
+     "maxExpert": 40
+    },
+    {
+     "item": "Oil Bottle",
+     "min": 1,
+     "max": 1,
+     "chance": 0.01,
+     "itemPage": "Oil Bottle.txt"
+    },
+    {
+     "item": "Photon Ripper",
+     "min": 1,
+     "max": 1,
+     "chance": 0.5,
+     "itemPage": "Photon Ripper.txt",
+     "chanceExpert": 0.6667,
+     "note": "(Ares)"
+    },
+    {
+     "item": "Refraction Rotor",
+     "min": 1,
+     "max": 1,
+     "chance": 0.5,
+     "itemPage": "Refraction Rotor.txt",
+     "chanceExpert": 0.6667,
+     "note": "(Thanatos)"
+    },
+    {
+     "item": "Spine of Thanatos",
+     "min": 1,
+     "max": 1,
+     "chance": 0.5,
+     "itemPage": "Spine of Thanatos.txt",
+     "chanceExpert": 0.6667,
+     "note": "(Thanatos)"
+    },
+    {
+     "item": "Surge Driver",
+     "min": 1,
+     "max": 1,
+     "chance": 0.5,
+     "itemPage": "Surge Driver.txt",
+     "chanceExpert": 0.6667,
+     "note": "(Artemis and Apollo)"
+    },
+    {
+     "item": "The Atom Splitter",
+     "min": 1,
+     "max": 1,
+     "chance": 0.5,
+     "itemPage": "The Atom Splitter.txt",
+     "chanceExpert": 0.6667,
+     "note": "(Artemis and Apollo)"
+    },
+    {
+     "item": "The Jailor",
+     "min": 1,
+     "max": 1,
+     "chance": 0.5,
+     "itemPage": "The Jailor.txt",
+     "chanceExpert": 0.6667,
+     "note": "(Ares)"
+    },
+    {
+     "item": "Yharim Bar",
+     "min": 6,
+     "max": 8,
+     "chance": 1.0,
+     "itemPage": "Yharim Bar.txt",
+     "minExpert": 7,
+     "maxExpert": 9
+    }
+   ],
+   "itemPagesOnly": true
+  },
   "Bone Serpent": {
    "page": null,
    "boss": false,
@@ -14423,12 +13783,189 @@
      "itemPage": "Ash_s Cloak.txt"
     },
     {
+     "item": "Demonic Bone Ash",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333,
+     "itemPage": "Demonic Bone Ash.txt",
+     "chanceExpert": 0.5
+    },
+    {
      "item": "Old Lord Oathsword",
      "min": 1,
      "max": 1,
      "chance": 0.0833,
      "itemPage": "Old Lord Oathsword.txt",
      "chanceExpert": 0.1429
+    }
+   ],
+   "itemPagesOnly": true
+  },
+  "Supreme Calamitas": {
+   "page": null,
+   "boss": true,
+   "drops": [
+    {
+     "item": "Ashen Horns",
+     "min": 1,
+     "max": 1,
+     "chance": 0.1429,
+     "itemPage": "Ashen Horns.txt"
+    },
+    {
+     "item": "Ashes of Annihilation",
+     "min": 20,
+     "max": 30,
+     "chance": 1.0,
+     "itemPage": "Ashes of Annihilation.txt",
+     "minExpert": 30,
+     "maxExpert": 40
+    },
+    {
+     "item": "Ashes of Calamity",
+     "min": 18,
+     "max": 27,
+     "chance": 1.0,
+     "itemPage": "Ashes of Calamity.txt",
+     "minExpert": 25,
+     "maxExpert": 35
+    },
+    {
+     "item": "Brimstone Jewel",
+     "min": 1,
+     "max": 1,
+     "chance": 1.0,
+     "itemPage": "Brimstone Jewel.txt",
+     "condition": {
+      "difficulty": "expert"
+     },
+     "conditionText": "Expert"
+    },
+    {
+     "item": "Calamitea",
+     "min": 10,
+     "max": 10,
+     "chance": 1.0,
+     "itemPage": "Calamitea.txt"
+    },
+    {
+     "item": "Calamitous set",
+     "min": 1,
+     "max": 1,
+     "chance": 0.1429,
+     "itemPage": "Calamitous set.txt"
+    },
+    {
+     "item": "Calamity",
+     "min": 1,
+     "max": 1,
+     "chance": 1.0,
+     "itemPage": "Calamity.txt"
+    },
+    {
+     "item": "Condemnation",
+     "min": 1,
+     "max": 1,
+     "chance": 0.25,
+     "itemPage": "Condemnation.txt",
+     "chanceExpert": 0.3333
+    },
+    {
+     "item": "Demon Trophy",
+     "min": 1,
+     "max": 1,
+     "chance": 1.0,
+     "itemPage": "Demon Trophy.txt",
+     "note": "(if the world is not in Hardmode)"
+    },
+    {
+     "item": "Gael's Greatsword",
+     "min": 1,
+     "max": 1,
+     "chance": 1.0,
+     "itemPage": "Gael_s Greatsword.txt",
+     "condition": {
+      "difficulty": "death"
+     },
+     "conditionText": "Death"
+    },
+    {
+     "item": "Heresy",
+     "min": 1,
+     "max": 1,
+     "chance": 0.25,
+     "itemPage": "Heresy.txt",
+     "chanceExpert": 0.3333
+    },
+    {
+     "item": "Levi",
+     "min": 1,
+     "max": 1,
+     "chance": 1.0,
+     "itemPage": "Levi.txt",
+     "condition": {
+      "difficulty": "death"
+     },
+     "conditionText": "Death"
+    },
+    {
+     "item": "Omega Healing Potion",
+     "min": 5,
+     "max": 15,
+     "chance": 1.0,
+     "itemPage": "Omega Healing Potion.txt"
+    },
+    {
+     "item": "Perdition",
+     "min": 1,
+     "max": 1,
+     "chance": 0.25,
+     "itemPage": "Perdition.txt",
+     "chanceExpert": 0.3333
+    },
+    {
+     "item": "Sacrifice",
+     "min": 1,
+     "max": 1,
+     "chance": 0.25,
+     "itemPage": "Sacrifice.txt",
+     "chanceExpert": 0.3333
+    },
+    {
+     "item": "Vigilance",
+     "min": 1,
+     "max": 1,
+     "chance": 0.25,
+     "itemPage": "Vigilance.txt",
+     "chanceExpert": 0.3333
+    },
+    {
+     "item": "Violence",
+     "min": 1,
+     "max": 1,
+     "chance": 0.25,
+     "itemPage": "Violence.txt",
+     "chanceExpert": 0.3333
+    },
+    {
+     "item": "Violet Heart of Calamity",
+     "min": 1,
+     "max": 1,
+     "chance": 1.0,
+     "itemPage": "Violet Heart of Calamity.txt",
+     "condition": {
+      "difficulty": "revengeance"
+     },
+     "conditionText": "Revengeance"
+    },
+    {
+     "item": "Yharim Bar",
+     "min": 6,
+     "max": 8,
+     "chance": 1.0,
+     "itemPage": "Yharim Bar.txt",
+     "minExpert": 7,
+     "maxExpert": 9
     }
    ],
    "itemPagesOnly": true
@@ -14459,6 +13996,22 @@
      "chance": 0.25,
      "itemPage": "Beetle Juice.txt",
      "chanceExpert": 0.3333
+    },
+    {
+     "item": "Essence of Babil",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333,
+     "itemPage": "Essence of Babil.txt"
+    },
+    {
+     "item": "Living Dew Droplet",
+     "min": 1,
+     "max": 3,
+     "chance": 0.33,
+     "itemPage": "Living Dew Droplet.txt",
+     "minExpert": 2,
+     "maxExpert": 4
     }
    ],
    "itemPagesOnly": true
@@ -14536,6 +14089,80 @@
    ],
    "itemPagesOnly": true
   },
+  "Demon": {
+   "page": null,
+   "boss": false,
+   "drops": [
+    {
+     "item": "Bladecrest Oathsword",
+     "min": 1,
+     "max": 1,
+     "chance": 0.04,
+     "itemPage": "Bladecrest Oathsword.txt",
+     "chanceExpert": 0.0667
+    },
+    {
+     "item": "Demonic Bone Ash",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333,
+     "itemPage": "Demonic Bone Ash.txt",
+     "chanceExpert": 0.5
+    }
+   ],
+   "itemPagesOnly": true
+  },
+  "Voodoo Demon": {
+   "page": null,
+   "boss": false,
+   "drops": [
+    {
+     "item": "Bladecrest Oathsword",
+     "min": 1,
+     "max": 1,
+     "chance": 0.04,
+     "itemPage": "Bladecrest Oathsword.txt",
+     "chanceExpert": 0.0667
+    },
+    {
+     "item": "Demonic Bone Ash",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333,
+     "itemPage": "Demonic Bone Ash.txt",
+     "chanceExpert": 0.5
+    }
+   ],
+   "itemPagesOnly": true
+  },
+  "Crimulan Blight Slime": {
+   "page": null,
+   "boss": false,
+   "drops": [
+    {
+     "item": "Blighted Gel",
+     "min": 15,
+     "max": 16,
+     "chance": 1.0,
+     "itemPage": "Blighted Gel.txt"
+    }
+   ],
+   "itemPagesOnly": true
+  },
+  "Ebonian Blight Slime": {
+   "page": null,
+   "boss": false,
+   "drops": [
+    {
+     "item": "Blighted Gel",
+     "min": 15,
+     "max": 16,
+     "chance": 1.0,
+     "itemPage": "Blighted Gel.txt"
+    }
+   ],
+   "itemPagesOnly": true
+  },
   "Dreadnautilus": {
    "page": null,
    "boss": false,
@@ -14561,6 +14188,161 @@
      "max": 5,
      "chance": 1.0,
      "itemPage": "Grandiose Gland.txt"
+    }
+   ],
+   "itemPagesOnly": true
+  },
+  "Blood Moon enemies": {
+   "page": null,
+   "boss": false,
+   "drops": [
+    {
+     "item": "Blood Orb",
+     "min": 1,
+     "max": 1,
+     "chance": 0.2,
+     "itemPage": "Blood Orb.txt"
+    }
+   ],
+   "itemPagesOnly": true
+  },
+  "Meatmetal Sans": {
+   "page": null,
+   "boss": false,
+   "drops": [
+    {
+     "item": "Blood Pact",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333,
+     "itemPage": "Blood Pact.txt",
+     "chanceExpert": 0.5
+    },
+    {
+     "item": "Bloodflare Core",
+     "min": 1,
+     "max": 1,
+     "chance": 1.0,
+     "itemPage": "Bloodflare Core.txt",
+     "note": "(After Providence, the Profaned Goddess has been defeated)",
+     "condition": {
+      "downed": [
+       "providence"
+      ]
+     },
+     "conditionText": "After Providence, the Profaned Goddess has been defeated"
+    },
+    {
+     "item": "Corpus Avertor",
+     "min": 1,
+     "max": 1,
+     "chance": 0.05,
+     "itemPage": "Corpus Avertor.txt"
+    },
+    {
+     "item": "Cranium Smasher",
+     "min": 1,
+     "max": 1,
+     "chance": 0.25,
+     "itemPage": "Cranium Smasher.txt",
+     "chanceExpert": 0.3333
+    },
+    {
+     "item": "Essence of Rend",
+     "min": 4,
+     "max": 10,
+     "chance": 1.0,
+     "itemPage": "Essence of Rend.txt",
+     "minExpert": 5,
+     "maxExpert": 14
+    },
+    {
+     "item": "Flesh Totem",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333,
+     "itemPage": "Flesh Totem.txt",
+     "chanceExpert": 0.5
+    },
+    {
+     "item": "Hematemesis",
+     "min": 1,
+     "max": 1,
+     "chance": 0.25,
+     "itemPage": "Hematemesis.txt",
+     "chanceExpert": 0.3333
+    },
+    {
+     "item": "Infernal Blood",
+     "min": 1,
+     "max": 1,
+     "chance": 1.0,
+     "itemPage": "Infernal Blood.txt",
+     "condition": {
+      "difficulty": "revengeance"
+     },
+     "conditionText": "Revengeance"
+    },
+    {
+     "item": "Realm Ravager",
+     "min": 1,
+     "max": 1,
+     "chance": 0.25,
+     "itemPage": "Realm Ravager.txt",
+     "chanceExpert": 0.3333
+    },
+    {
+     "item": "Spikecrag Staff",
+     "min": 1,
+     "max": 1,
+     "chance": 0.25,
+     "itemPage": "Spikecrag Staff.txt",
+     "chanceExpert": 0.3333
+    },
+    {
+     "item": "Ultimus Cleaver",
+     "min": 1,
+     "max": 1,
+     "chance": 0.25,
+     "itemPage": "Ultimus Cleaver.txt",
+     "chanceExpert": 0.3333
+    },
+    {
+     "item": "Vesuvius",
+     "min": 1,
+     "max": 1,
+     "chance": 0.1,
+     "itemPage": "Vesuvius.txt"
+    }
+   ],
+   "itemPagesOnly": true
+  },
+  "Face Monster": {
+   "page": null,
+   "boss": false,
+   "drops": [
+    {
+     "item": "Bloodletting Essence",
+     "min": 1,
+     "max": 1,
+     "chance": 0.2,
+     "itemPage": "Bloodletting Essence.txt",
+     "chanceExpert": 0.25
+    }
+   ],
+   "itemPagesOnly": true
+  },
+  "Herpling": {
+   "page": null,
+   "boss": false,
+   "drops": [
+    {
+     "item": "Bloodletting Essence",
+     "min": 1,
+     "max": 1,
+     "chance": 0.2,
+     "itemPage": "Bloodletting Essence.txt",
+     "chanceExpert": 0.25
     }
    ],
    "itemPagesOnly": true
@@ -14604,6 +14386,86 @@
    ],
    "itemPagesOnly": true
   },
+  "The Starborn Moth": {
+   "page": null,
+   "boss": true,
+   "drops": [
+    {
+     "item": "Bolide Launcher",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333,
+     "itemPage": "Bolide Launcher.txt",
+     "chanceExpert": 0.5
+    },
+    {
+     "item": "Celestial Clump",
+     "min": 1,
+     "max": 1,
+     "chance": 0.1,
+     "itemPage": "Celestial Clump.txt"
+    },
+    {
+     "item": "Chrononimbus",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333,
+     "itemPage": "Chrononimbus.txt",
+     "chanceExpert": 0.5
+    },
+    {
+     "item": "Cosmilite Slag",
+     "min": 25,
+     "max": 40,
+     "chance": 1.0,
+     "itemPage": "Cosmilite Slag.txt",
+     "minExpert": 40,
+     "maxExpert": 60
+    },
+    {
+     "item": "Fae Dust",
+     "min": 15,
+     "max": 30,
+     "chance": 1.0,
+     "itemPage": "Fae Dust.txt",
+     "minExpert": 20,
+     "maxExpert": 45
+    },
+    {
+     "item": "Gamma Ray Burst",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333,
+     "itemPage": "Gamma Ray Burst.txt",
+     "chanceExpert": 0.5
+    },
+    {
+     "item": "Prominence",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333,
+     "itemPage": "Prominence.txt",
+     "chanceExpert": 0.5
+    },
+    {
+     "item": "Supreme Strange Brew",
+     "min": 5,
+     "max": 15,
+     "chance": 1.0,
+     "itemPage": "Supreme Strange Brew.txt"
+    },
+    {
+     "item": "Unholy Essence",
+     "min": 25,
+     "max": 40,
+     "chance": 1.0,
+     "itemPage": "Unholy Essence.txt",
+     "minExpert": 40,
+     "maxExpert": 60
+    }
+   ],
+   "itemPagesOnly": true
+  },
   "Drippler": {
    "page": null,
    "boss": false,
@@ -14615,6 +14477,29 @@
      "chance": 0.025,
      "itemPage": "Bouncing Eyeball.txt",
      "chanceExpert": 0.05
+    }
+   ],
+   "itemPagesOnly": true
+  },
+  "Cataclysm": {
+   "page": null,
+   "boss": false,
+   "drops": [
+    {
+     "item": "Brimstone Flameblaster",
+     "min": 1,
+     "max": 1,
+     "chance": 0.0833,
+     "itemPage": "Brimstone Flameblaster.txt",
+     "chanceExpert": 0.1
+    },
+    {
+     "item": "Havoc's Breath",
+     "min": 1,
+     "max": 1,
+     "chance": 0.0833,
+     "itemPage": "Havoc_s Breath.txt",
+     "chanceExpert": 0.1
     }
    ],
    "itemPagesOnly": true
@@ -14720,6 +14605,28 @@
    ],
    "itemPagesOnly": true
   },
+  "Catastrophe": {
+   "page": null,
+   "boss": false,
+   "drops": [
+    {
+     "item": "Catastrophe Clay Ore",
+     "min": 10,
+     "max": 26,
+     "chance": 1.0,
+     "itemPage": "Catastrophe Clay Ore.txt"
+    },
+    {
+     "item": "Crushsaw Crasher",
+     "min": 1,
+     "max": 1,
+     "chance": 0.0833,
+     "itemPage": "Crushsaw Crasher.txt",
+     "chanceExpert": 0.1
+    }
+   ],
+   "itemPagesOnly": true
+  },
   "Supreme Catastrophe": {
    "page": null,
    "boss": false,
@@ -14819,6 +14726,20 @@
       ]
      },
      "conditionText": "in Godseeker Mode"
+    }
+   ],
+   "itemPagesOnly": true
+  },
+  "Cheese Puffs": {
+   "page": null,
+   "boss": false,
+   "drops": [
+    {
+     "item": "Cheese",
+     "min": 1,
+     "max": 1,
+     "chance": 0.15,
+     "itemPage": "Cheese.txt"
     }
    ],
    "itemPagesOnly": true
@@ -14928,6 +14849,121 @@
    ],
    "itemPagesOnly": true
   },
+  "The Devourer of Gods": {
+   "page": null,
+   "boss": true,
+   "drops": [
+    {
+     "item": "Cosmic Discharge",
+     "min": 1,
+     "max": 1,
+     "chance": 0.1,
+     "itemPage": "Cosmic Discharge.txt"
+    },
+    {
+     "item": "Cosmic Plushie",
+     "min": 1,
+     "max": 1,
+     "chance": 1.0,
+     "itemPage": "Cosmic Plushie.txt",
+     "note": "(with a Hardcore character or Ancient God Slayer armor in the normal armor slots)",
+     "condition": {
+      "difficulty": "death"
+     },
+     "conditionText": "Death"
+    },
+    {
+     "item": "Cosmilite Brick",
+     "min": 155,
+     "max": 265,
+     "chance": 1.0,
+     "itemPage": "Cosmilite Brick.txt",
+     "minExpert": 205,
+     "maxExpert": 335
+    },
+    {
+     "item": "Deathhail Staff",
+     "min": 1,
+     "max": 1,
+     "chance": 0.25,
+     "itemPage": "Deathhail Staff.txt",
+     "chanceExpert": 0.3333
+    },
+    {
+     "item": "Deathwind",
+     "min": 1,
+     "max": 1,
+     "chance": 0.25,
+     "itemPage": "Deathwind.txt",
+     "chanceExpert": 0.3333
+    },
+    {
+     "item": "Discordian Sigil",
+     "min": 1,
+     "max": 1,
+     "chance": 1.0,
+     "itemPage": "Discordian Sigil.txt",
+     "note": "(While Permafrost's Concoction is equipped)"
+    },
+    {
+     "item": "Eradicator",
+     "min": 1,
+     "max": 1,
+     "chance": 0.25,
+     "itemPage": "Eradicator.txt",
+     "chanceExpert": 0.3333
+    },
+    {
+     "item": "Excelsus",
+     "min": 1,
+     "max": 1,
+     "chance": 0.25,
+     "itemPage": "Excelsus.txt",
+     "chanceExpert": 0.3333
+    },
+    {
+     "item": "Nebulous Core",
+     "min": 1,
+     "max": 1,
+     "chance": 1.0,
+     "itemPage": "Nebulous Core.txt"
+    },
+    {
+     "item": "Norfleet",
+     "min": 1,
+     "max": 1,
+     "chance": 0.1,
+     "itemPage": "Norfleet.txt"
+    },
+    {
+     "item": "Omega Healing Potion",
+     "min": 5,
+     "max": 15,
+     "chance": 1.0,
+     "itemPage": "Omega Healing Potion.txt"
+    },
+    {
+     "item": "Skullmasher",
+     "min": 1,
+     "max": 1,
+     "chance": 1.0,
+     "itemPage": "Skullmasher.txt",
+     "condition": {
+      "difficulty": "death"
+     },
+     "conditionText": "Death"
+    },
+    {
+     "item": "The Obliterator",
+     "min": 1,
+     "max": 1,
+     "chance": 0.25,
+     "itemPage": "The Obliterator.txt",
+     "chanceExpert": 0.3333
+    }
+   ],
+   "itemPagesOnly": true
+  },
   "Wolf": {
    "page": null,
    "boss": false,
@@ -14954,6 +14990,20 @@
      "chance": 0.15,
      "itemPage": "Craw Carapace.txt",
      "chanceExpert": 0.25
+    }
+   ],
+   "itemPagesOnly": true
+  },
+  "Crocodile Herring": {
+   "page": null,
+   "boss": false,
+   "drops": [
+    {
+     "item": "Crocodile Scale",
+     "min": 2,
+     "max": 2,
+     "chance": 1.0,
+     "itemPage": "Crocodile Scale.txt"
     }
    ],
    "itemPagesOnly": true
@@ -15017,6 +15067,92 @@
    ],
    "itemPagesOnly": true
   },
+  "The Hive Mind": {
+   "page": null,
+   "boss": true,
+   "drops": [
+    {
+     "item": "Dank Staff",
+     "min": 1,
+     "max": 1,
+     "chance": 0.25,
+     "itemPage": "Dank Staff.txt",
+     "chanceExpert": 0.3333
+    },
+    {
+     "item": "Filthy Glove",
+     "min": 1,
+     "max": 1,
+     "chance": 0.25,
+     "itemPage": "Filthy Glove.txt",
+     "chanceExpert": 0.3333
+    },
+    {
+     "item": "Leeching Dagger",
+     "min": 1,
+     "max": 1,
+     "chance": 0.25,
+     "itemPage": "Leeching Dagger.txt",
+     "chanceExpert": 0.3333
+    },
+    {
+     "item": "Perfect Dark",
+     "min": 1,
+     "max": 1,
+     "chance": 0.25,
+     "itemPage": "Perfect Dark.txt",
+     "chanceExpert": 0.3333
+    },
+    {
+     "item": "Rotten Brain",
+     "min": 1,
+     "max": 1,
+     "chance": 1.0,
+     "itemPage": "Rotten Brain.txt"
+    },
+    {
+     "item": "Rotten Matter",
+     "min": 25,
+     "max": 30,
+     "chance": 1.0,
+     "itemPage": "Rotten Matter.txt",
+     "minExpert": 30,
+     "maxExpert": 40
+    },
+    {
+     "item": "Rotting Eyeball",
+     "min": 1,
+     "max": 1,
+     "chance": 0.1,
+     "itemPage": "Rotting Eyeball.txt"
+    },
+    {
+     "item": "Shaderain Staff",
+     "min": 1,
+     "max": 1,
+     "chance": 0.25,
+     "itemPage": "Shaderain Staff.txt",
+     "chanceExpert": 0.3333
+    },
+    {
+     "item": "Shadethrower",
+     "min": 1,
+     "max": 1,
+     "chance": 0.25,
+     "itemPage": "Shadethrower.txt",
+     "chanceExpert": 0.3333
+    },
+    {
+     "item": "Shadowdrop Staff",
+     "min": 1,
+     "max": 1,
+     "chance": 0.25,
+     "itemPage": "Shadowdrop Staff.txt",
+     "chanceExpert": 0.3333
+    }
+   ],
+   "itemPagesOnly": true
+  },
   "Eye of Cthulhu": {
    "page": null,
    "boss": false,
@@ -15050,6 +15186,38 @@
      "chance": 0.2,
      "itemPage": "Defective Sphere.txt",
      "chanceExpert": 0.33
+    }
+   ],
+   "itemPagesOnly": true
+  },
+  "Red Devil": {
+   "page": null,
+   "boss": false,
+   "drops": [
+    {
+     "item": "Demonic Bone Ash",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333,
+     "itemPage": "Demonic Bone Ash.txt",
+     "chanceExpert": 0.5
+    },
+    {
+     "item": "Essence of Chaos",
+     "min": 1,
+     "max": 1,
+     "chance": 0.5,
+     "itemPage": "Essence of Chaos.txt",
+     "chanceExpert": 1.0
+    },
+    {
+     "item": "Twisted Tendril",
+     "min": 1,
+     "max": 2,
+     "chance": 0.5,
+     "itemPage": "Twisted Tendril.txt",
+     "minExpert": 2,
+     "maxExpert": 3
     }
    ],
    "itemPagesOnly": true
@@ -15207,6 +15375,262 @@
    ],
    "itemPagesOnly": true
   },
+  "Bone Lee": {
+   "page": null,
+   "boss": false,
+   "drops": [
+    {
+     "item": "Ectoblood",
+     "min": 1,
+     "max": 1,
+     "chance": 0.5,
+     "itemPage": "Ectoblood.txt",
+     "minExpert": 1,
+     "maxExpert": 2
+    }
+   ],
+   "itemPagesOnly": true
+  },
+  "Tactical Skeleton": {
+   "page": null,
+   "boss": false,
+   "drops": [
+    {
+     "item": "Ectoblood",
+     "min": 1,
+     "max": 1,
+     "chance": 0.5,
+     "itemPage": "Ectoblood.txt",
+     "minExpert": 1,
+     "maxExpert": 2
+    },
+    {
+     "item": "Essence of Rend",
+     "min": 1,
+     "max": 1,
+     "chance": 0.5,
+     "itemPage": "Essence of Rend.txt",
+     "chanceExpert": 0.6667
+    }
+   ],
+   "itemPagesOnly": true
+  },
+  "Skeleton Commando": {
+   "page": null,
+   "boss": false,
+   "drops": [
+    {
+     "item": "Ectoblood",
+     "min": 1,
+     "max": 1,
+     "chance": 0.5,
+     "itemPage": "Ectoblood.txt",
+     "minExpert": 1,
+     "maxExpert": 2
+    }
+   ],
+   "itemPagesOnly": true
+  },
+  "Skeleton Sniper": {
+   "page": null,
+   "boss": false,
+   "drops": [
+    {
+     "item": "Ectoblood",
+     "min": 1,
+     "max": 1,
+     "chance": 0.5,
+     "itemPage": "Ectoblood.txt",
+     "minExpert": 1,
+     "maxExpert": 2
+    },
+    {
+     "item": "Essence of Rend",
+     "min": 1,
+     "max": 1,
+     "chance": 0.5,
+     "itemPage": "Essence of Rend.txt",
+     "chanceExpert": 0.6667
+    }
+   ],
+   "itemPagesOnly": true
+  },
+  "Paladin": {
+   "page": null,
+   "boss": false,
+   "drops": [
+    {
+     "item": "Ectoblood",
+     "min": 1,
+     "max": 1,
+     "chance": 0.5,
+     "itemPage": "Ectoblood.txt",
+     "minExpert": 1,
+     "maxExpert": 2
+    },
+    {
+     "item": "Essence of Rend",
+     "min": 2,
+     "max": 3,
+     "chance": 1.0,
+     "itemPage": "Essence of Rend.txt"
+    }
+   ],
+   "itemPagesOnly": true
+  },
+  "Giant Cursed Skull": {
+   "page": null,
+   "boss": false,
+   "drops": [
+    {
+     "item": "Ectoblood",
+     "min": 1,
+     "max": 1,
+     "chance": 0.5,
+     "itemPage": "Ectoblood.txt",
+     "minExpert": 1,
+     "maxExpert": 2
+    },
+    {
+     "item": "Keelhaul",
+     "min": 1,
+     "max": 1,
+     "chance": 0.04,
+     "itemPage": "Keelhaul.txt",
+     "chanceExpert": 0.0667,
+     "note": "(After Leviathan and Anahita have been defeated)"
+    }
+   ],
+   "itemPagesOnly": true
+  },
+  "Diabolist": {
+   "page": null,
+   "boss": false,
+   "drops": [
+    {
+     "item": "Ectoblood",
+     "min": 1,
+     "max": 1,
+     "chance": 0.5,
+     "itemPage": "Ectoblood.txt",
+     "minExpert": 1,
+     "maxExpert": 2
+    }
+   ],
+   "itemPagesOnly": true
+  },
+  "Ragged Caster": {
+   "page": null,
+   "boss": false,
+   "drops": [
+    {
+     "item": "Ectoblood",
+     "min": 1,
+     "max": 1,
+     "chance": 0.5,
+     "itemPage": "Ectoblood.txt",
+     "minExpert": 1,
+     "maxExpert": 2
+    }
+   ],
+   "itemPagesOnly": true
+  },
+  "Necromancer": {
+   "page": null,
+   "boss": false,
+   "drops": [
+    {
+     "item": "Ectoblood",
+     "min": 1,
+     "max": 1,
+     "chance": 0.5,
+     "itemPage": "Ectoblood.txt",
+     "minExpert": 1,
+     "maxExpert": 2
+    },
+    {
+     "item": "Wrath of the Ancients",
+     "min": 1,
+     "max": 1,
+     "chance": 0.04,
+     "itemPage": "Wrath of the Ancients.txt",
+     "chanceExpert": 0.0667
+    }
+   ],
+   "itemPagesOnly": true
+  },
+  "Hell Armored Bones": {
+   "page": null,
+   "boss": false,
+   "drops": [
+    {
+     "item": "Ectoblood",
+     "min": 1,
+     "max": 1,
+     "chance": 0.5,
+     "itemPage": "Ectoblood.txt",
+     "minExpert": 1,
+     "maxExpert": 2
+    },
+    {
+     "item": "Essence of Rend",
+     "min": 1,
+     "max": 1,
+     "chance": 0.5,
+     "itemPage": "Essence of Rend.txt",
+     "chanceExpert": 0.6667
+    }
+   ],
+   "itemPagesOnly": true
+  },
+  "Rusty Armored Bones": {
+   "page": null,
+   "boss": false,
+   "drops": [
+    {
+     "item": "Ectoblood",
+     "min": 1,
+     "max": 1,
+     "chance": 0.5,
+     "itemPage": "Ectoblood.txt",
+     "minExpert": 1,
+     "maxExpert": 2
+    },
+    {
+     "item": "Essence of Rend",
+     "min": 1,
+     "max": 1,
+     "chance": 0.5,
+     "itemPage": "Essence of Rend.txt",
+     "chanceExpert": 0.6667
+    }
+   ],
+   "itemPagesOnly": true
+  },
+  "Blue Armored Bones": {
+   "page": null,
+   "boss": false,
+   "drops": [
+    {
+     "item": "Ectoblood",
+     "min": 1,
+     "max": 1,
+     "chance": 0.5,
+     "itemPage": "Ectoblood.txt",
+     "minExpert": 1,
+     "maxExpert": 2
+    },
+    {
+     "item": "Essence of Rend",
+     "min": 1,
+     "max": 1,
+     "chance": 0.5,
+     "itemPage": "Essence of Rend.txt",
+     "chanceExpert": 0.6667
+    }
+   ],
+   "itemPagesOnly": true
+  },
   "Sand Elemental": {
    "page": null,
    "boss": false,
@@ -15218,6 +15642,13 @@
      "chance": 0.2,
      "itemPage": "Elemental in a Bottle.txt",
      "chanceExpert": 0.3333
+    },
+    {
+     "item": "Essence of Rend",
+     "min": 3,
+     "max": 5,
+     "chance": 1.0,
+     "itemPage": "Essence of Rend.txt"
     },
     {
      "item": "Rare Elemental in a Bottle",
@@ -15245,17 +15676,100 @@
    ],
    "itemPagesOnly": true
   },
-  "Red Devil": {
+  "Angry Trapper": {
    "page": null,
    "boss": false,
    "drops": [
     {
-     "item": "Essence of Chaos",
+     "item": "Essence of Babil",
      "min": 1,
      "max": 1,
-     "chance": 0.5,
-     "itemPage": "Essence of Chaos.txt",
-     "chanceExpert": 1.0
+     "chance": 0.3333,
+     "itemPage": "Essence of Babil.txt"
+    },
+    {
+     "item": "Trapper Bulb",
+     "min": 1,
+     "max": 1,
+     "chance": 0.33,
+     "itemPage": "Trapper Bulb.txt",
+     "chanceExpert": 0.5
+    }
+   ],
+   "itemPagesOnly": true
+  },
+  "Moss Hornet": {
+   "page": null,
+   "boss": false,
+   "drops": [
+    {
+     "item": "Essence of Babil",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333,
+     "itemPage": "Essence of Babil.txt"
+    },
+    {
+     "item": "Living Dew Droplet",
+     "min": 1,
+     "max": 3,
+     "chance": 0.33,
+     "itemPage": "Living Dew Droplet.txt",
+     "minExpert": 2,
+     "maxExpert": 4
+    },
+    {
+     "item": "Needler",
+     "min": 1,
+     "max": 1,
+     "chance": 0.04,
+     "itemPage": "Needler.txt",
+     "chanceExpert": 0.0667
+    }
+   ],
+   "itemPagesOnly": true
+  },
+  "Ice Tortoise": {
+   "page": null,
+   "boss": false,
+   "drops": [
+    {
+     "item": "Essence of Eleum",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333,
+     "itemPage": "Essence of Eleum.txt",
+     "chanceExpert": 0.5
+    }
+   ],
+   "itemPagesOnly": true
+  },
+  "Icy Merman": {
+   "page": null,
+   "boss": false,
+   "drops": [
+    {
+     "item": "Essence of Eleum",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333,
+     "itemPage": "Essence of Eleum.txt",
+     "chanceExpert": 0.5
+    }
+   ],
+   "itemPagesOnly": true
+  },
+  "Ice Elemental": {
+   "page": null,
+   "boss": false,
+   "drops": [
+    {
+     "item": "Essence of Eleum",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333,
+     "itemPage": "Essence of Eleum.txt",
+     "chanceExpert": 0.5
     }
    ],
    "itemPagesOnly": true
@@ -15274,16 +15788,119 @@
    ],
    "itemPagesOnly": true
   },
-  "Paladin": {
+  "Mummy": {
    "page": null,
    "boss": false,
    "drops": [
     {
      "item": "Essence of Rend",
-     "min": 2,
-     "max": 3,
-     "chance": 1.0,
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333,
      "itemPage": "Essence of Rend.txt"
+    }
+   ],
+   "itemPagesOnly": true
+  },
+  "Basilisk": {
+   "page": null,
+   "boss": false,
+   "drops": [
+    {
+     "item": "Essence of Rend",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333,
+     "itemPage": "Essence of Rend.txt"
+    }
+   ],
+   "itemPagesOnly": true
+  },
+  "Sand Poacher": {
+   "page": null,
+   "boss": false,
+   "drops": [
+    {
+     "item": "Essence of Rend",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333,
+     "itemPage": "Essence of Rend.txt"
+    }
+   ],
+   "itemPagesOnly": true
+  },
+  "Dune Splicer": {
+   "page": null,
+   "boss": false,
+   "drops": [
+    {
+     "item": "Essence of Rend",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333,
+     "itemPage": "Essence of Rend.txt"
+    },
+    {
+     "item": "Terra-cotta",
+     "min": 1,
+     "max": 1,
+     "chance": 0.04,
+     "itemPage": "Terra-cotta.txt",
+     "chanceExpert": 0.0667,
+     "note": "(After Plantera has been defeated)",
+     "condition": {
+      "downed": [
+       "plantera"
+      ]
+     },
+     "conditionText": "After Plantera has been defeated"
+    }
+   ],
+   "itemPagesOnly": true
+  },
+  "Angry Nimbus": {
+   "page": null,
+   "boss": false,
+   "drops": [
+    {
+     "item": "Essence of Sunlight",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333,
+     "itemPage": "Essence of Sunlight.txt",
+     "chanceExpert": 0.5
+    }
+   ],
+   "itemPagesOnly": true
+  },
+  "Harpy": {
+   "page": null,
+   "boss": false,
+   "drops": [
+    {
+     "item": "Essence of Sunlight",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333,
+     "itemPage": "Essence of Sunlight.txt",
+     "chanceExpert": 0.5
+    },
+    {
+     "item": "Sky Glaze",
+     "min": 1,
+     "max": 1,
+     "chance": 0.02,
+     "itemPage": "Sky Glaze.txt",
+     "chanceExpert": 0.0333,
+     "note": "(After the Eye of Cthulhu has been defeated)"
+    },
+    {
+     "item": "Wakasagihime",
+     "min": 1,
+     "max": 1,
+     "chance": 0.05,
+     "itemPage": "Wakasagihime.txt"
     }
    ],
    "itemPagesOnly": true
@@ -15300,6 +15917,65 @@
      "itemPage": "Essence of Sunlight.txt",
      "minExpert": 1,
      "maxExpert": 2
+    }
+   ],
+   "itemPagesOnly": true
+  },
+  "Exo Cube": {
+   "page": null,
+   "boss": false,
+   "drops": [
+    {
+     "item": "Exo Core",
+     "min": 1,
+     "max": 1,
+     "chance": 1.0,
+     "itemPage": "Exo Core.txt",
+     "note": "(When supercharged)"
+    },
+    {
+     "item": "Exo Prism",
+     "min": 1,
+     "max": 3,
+     "chance": 1.0,
+     "itemPage": "Exo Prism.txt"
+    },
+    {
+     "item": "Oil Bottle",
+     "min": 1,
+     "max": 1,
+     "chance": 0.005,
+     "itemPage": "Oil Bottle.txt"
+    }
+   ],
+   "itemPagesOnly": true
+  },
+  "Devourer": {
+   "page": null,
+   "boss": false,
+   "drops": [
+    {
+     "item": "Fetid Essence",
+     "min": 1,
+     "max": 1,
+     "chance": 0.33,
+     "itemPage": "Fetid Essence.txt",
+     "chanceExpert": 0.5
+    }
+   ],
+   "itemPagesOnly": true
+  },
+  "World Feeder": {
+   "page": null,
+   "boss": false,
+   "drops": [
+    {
+     "item": "Fetid Essence",
+     "min": 1,
+     "max": 1,
+     "chance": 0.33,
+     "itemPage": "Fetid Essence.txt",
+     "chanceExpert": 0.5
     }
    ],
    "itemPagesOnly": true
@@ -15345,6 +16021,15 @@
      "chance": 0.15,
      "itemPage": "Giant Tortoise Shell.txt",
      "chanceExpert": 0.25
+    },
+    {
+     "item": "Living Dew Droplet",
+     "min": 1,
+     "max": 3,
+     "chance": 0.33,
+     "itemPage": "Living Dew Droplet.txt",
+     "minExpert": 2,
+     "maxExpert": 4
     }
    ],
    "itemPagesOnly": true
@@ -15359,6 +16044,17 @@
      "max": 2,
      "chance": 0.5,
      "itemPage": "Grandiose Gland.txt"
+    },
+    {
+     "item": "Regeterrence",
+     "min": 1,
+     "max": 1,
+     "chance": 0.2,
+     "itemPage": "Regeterrence.txt",
+     "condition": {
+      "difficulty": "revengeance"
+     },
+     "conditionText": "Revengeance"
     }
    ],
    "itemPagesOnly": true
@@ -15372,6 +16068,31 @@
      "min": 2,
      "max": 4,
      "chance": 0.75,
+     "itemPage": "Grandiose Gland.txt"
+    },
+    {
+     "item": "Regeterrence",
+     "min": 1,
+     "max": 1,
+     "chance": 0.2,
+     "itemPage": "Regeterrence.txt",
+     "condition": {
+      "difficulty": "revengeance"
+     },
+     "conditionText": "Revengeance"
+    }
+   ],
+   "itemPagesOnly": true
+  },
+  "Blood Squid": {
+   "page": null,
+   "boss": false,
+   "drops": [
+    {
+     "item": "Grandiose Gland",
+     "min": 1,
+     "max": 1,
+     "chance": 0.5,
      "itemPage": "Grandiose Gland.txt"
     }
    ],
@@ -15466,22 +16187,6 @@
    ],
    "itemPagesOnly": true
   },
-  "Giant Cursed Skull": {
-   "page": null,
-   "boss": false,
-   "drops": [
-    {
-     "item": "Keelhaul",
-     "min": 1,
-     "max": 1,
-     "chance": 0.04,
-     "itemPage": "Keelhaul.txt",
-     "chanceExpert": 0.0667,
-     "note": "(After Leviathan and Anahita have been defeated)"
-    }
-   ],
-   "itemPagesOnly": true
-  },
   "Skeletron": {
    "page": null,
    "boss": false,
@@ -15492,6 +16197,20 @@
      "max": 1,
      "chance": 1.0,
      "itemPage": "Kos Fragment.txt"
+    }
+   ],
+   "itemPagesOnly": true
+  },
+  "Lacelic Soul": {
+   "page": null,
+   "boss": false,
+   "drops": [
+    {
+     "item": "Lacoplasm",
+     "min": 2,
+     "max": 2,
+     "chance": 1.0,
+     "itemPage": "Lacoplasm.txt"
     }
    ],
    "itemPagesOnly": true
@@ -15511,6 +16230,21 @@
    ],
    "itemPagesOnly": true
   },
+  "Blue Jellyfish": {
+   "page": null,
+   "boss": false,
+   "drops": [
+    {
+     "item": "Mana Jelly",
+     "min": 1,
+     "max": 1,
+     "chance": 0.1429,
+     "itemPage": "Mana Jelly.txt",
+     "chanceExpert": 0.2
+    }
+   ],
+   "itemPagesOnly": true
+  },
   "Man Eater": {
    "page": null,
    "boss": false,
@@ -15526,17 +16260,77 @@
    ],
    "itemPagesOnly": true
   },
-  "Moss Hornet": {
+  "Arapaima": {
    "page": null,
    "boss": false,
    "drops": [
     {
-     "item": "Needler",
+     "item": "Murky Paste",
      "min": 1,
      "max": 1,
-     "chance": 0.04,
-     "itemPage": "Needler.txt",
-     "chanceExpert": 0.0667
+     "chance": 0.25,
+     "itemPage": "Murky Paste.txt",
+     "chanceExpert": 0.3333
+    }
+   ],
+   "itemPagesOnly": true
+  },
+  "Spiked Jungle Slime": {
+   "page": null,
+   "boss": false,
+   "drops": [
+    {
+     "item": "Murky Paste",
+     "min": 1,
+     "max": 1,
+     "chance": 0.25,
+     "itemPage": "Murky Paste.txt",
+     "chanceExpert": 0.3333
+    }
+   ],
+   "itemPagesOnly": true
+  },
+  "Corrupt Slime": {
+   "page": null,
+   "boss": false,
+   "drops": [
+    {
+     "item": "Murky Sludge",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333,
+     "itemPage": "Murky Sludge.txt",
+     "chanceExpert": 0.5
+    }
+   ],
+   "itemPagesOnly": true
+  },
+  "Crimslime": {
+   "page": null,
+   "boss": false,
+   "drops": [
+    {
+     "item": "Murky Sludge",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333,
+     "itemPage": "Murky Sludge.txt",
+     "chanceExpert": 0.5
+    }
+   ],
+   "itemPagesOnly": true
+  },
+  "Mother Slime": {
+   "page": null,
+   "boss": false,
+   "drops": [
+    {
+     "item": "Murky Sludge",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333,
+     "itemPage": "Murky Sludge.txt",
+     "chanceExpert": 0.5
     }
    ],
    "itemPagesOnly": true
@@ -15556,42 +16350,28 @@
    ],
    "itemPagesOnly": true
   },
-  "Sad Phantom Spirit": {
+  "Phantom Spirit": {
    "page": null,
    "boss": false,
    "drops": [
     {
      "item": "Phantoplasm",
      "min": 1,
-     "max": 2,
+     "max": 1,
      "chance": 1.0,
      "itemPage": "Phantoplasm.txt"
     }
    ],
    "itemPagesOnly": true
   },
-  "Angry Phantom Spirit": {
+  "Minnows Prime": {
    "page": null,
    "boss": false,
    "drops": [
     {
      "item": "Phantoplasm",
-     "min": 1,
-     "max": 3,
-     "chance": 1.0,
-     "itemPage": "Phantoplasm.txt"
-    }
-   ],
-   "itemPagesOnly": true
-  },
-  "Happy Phantom Spirit": {
-   "page": null,
-   "boss": false,
-   "drops": [
-    {
-     "item": "Phantoplasm",
-     "min": 2,
-     "max": 4,
+     "min": 7,
+     "max": 15,
      "chance": 1.0,
      "itemPage": "Phantoplasm.txt"
     }
@@ -15702,6 +16482,71 @@
    ],
    "itemPagesOnly": true
   },
+  "Wandering Eye Fish": {
+   "page": null,
+   "boss": false,
+   "drops": [
+    {
+     "item": "Regeterrence",
+     "min": 1,
+     "max": 1,
+     "chance": 0.05,
+     "itemPage": "Regeterrence.txt",
+     "condition": {
+      "difficulty": "revengeance"
+     },
+     "conditionText": "Revengeance"
+    }
+   ],
+   "itemPagesOnly": true
+  },
+  "Zombie Merman": {
+   "page": null,
+   "boss": false,
+   "drops": [
+    {
+     "item": "Regeterrence",
+     "min": 1,
+     "max": 1,
+     "chance": 0.05,
+     "itemPage": "Regeterrence.txt",
+     "condition": {
+      "difficulty": "revengeance"
+     },
+     "conditionText": "Revengeance"
+    }
+   ],
+   "itemPagesOnly": true
+  },
+  "Mechanical Horde": {
+   "page": null,
+   "boss": true,
+   "drops": [
+    {
+     "item": "Schematics",
+     "min": 1,
+     "max": 1,
+     "chance": 1.0,
+     "itemPage": "Schematics.txt",
+     "note": "(Exosphere)"
+    }
+   ],
+   "itemPagesOnly": true
+  },
+  "Crawlers": {
+   "page": null,
+   "boss": false,
+   "drops": [
+    {
+     "item": "Scuttler's Jewel",
+     "min": 1,
+     "max": 1,
+     "chance": 0.1,
+     "itemPage": "Scuttler_s Jewel.txt"
+    }
+   ],
+   "itemPagesOnly": true
+  },
   "Sea Snail": {
    "page": null,
    "boss": false,
@@ -15732,47 +16577,138 @@
    ],
    "itemPagesOnly": true
   },
-  "Harpy": {
+  "Brain Scrambler": {
    "page": null,
    "boss": false,
    "drops": [
     {
-     "item": "Sky Glaze",
+     "item": "Shock Grenade",
      "min": 1,
-     "max": 1,
-     "chance": 0.02,
-     "itemPage": "Sky Glaze.txt",
-     "chanceExpert": 0.0333,
-     "note": "(After the Eye of Cthulhu has been defeated)"
-    },
-    {
-     "item": "Wakasagihime",
-     "min": 1,
-     "max": 1,
-     "chance": 0.05,
-     "itemPage": "Wakasagihime.txt"
+     "max": 4,
+     "chance": 0.2,
+     "itemPage": "Shock Grenade.txt",
+     "chanceExpert": 0.25
     }
    ],
    "itemPagesOnly": true
   },
-  "Dune Splicer": {
+  "Gray Grunt": {
    "page": null,
    "boss": false,
    "drops": [
     {
-     "item": "Terra-cotta",
+     "item": "Shock Grenade",
      "min": 1,
-     "max": 1,
-     "chance": 0.04,
-     "itemPage": "Terra-cotta.txt",
-     "chanceExpert": 0.0667,
-     "note": "(After Plantera has been defeated)",
-     "condition": {
-      "downed": [
-       "plantera"
-      ]
-     },
-     "conditionText": "After Plantera has been defeated"
+     "max": 4,
+     "chance": 0.2,
+     "itemPage": "Shock Grenade.txt",
+     "chanceExpert": 0.25
+    }
+   ],
+   "itemPagesOnly": true
+  },
+  "Gigazapper": {
+   "page": null,
+   "boss": false,
+   "drops": [
+    {
+     "item": "Shock Grenade",
+     "min": 1,
+     "max": 4,
+     "chance": 0.2,
+     "itemPage": "Shock Grenade.txt",
+     "chanceExpert": 0.25
+    }
+   ],
+   "itemPagesOnly": true
+  },
+  "Martian Engineer": {
+   "page": null,
+   "boss": false,
+   "drops": [
+    {
+     "item": "Shock Grenade",
+     "min": 1,
+     "max": 4,
+     "chance": 0.2,
+     "itemPage": "Shock Grenade.txt",
+     "chanceExpert": 0.25
+    }
+   ],
+   "itemPagesOnly": true
+  },
+  "Ray Gunner": {
+   "page": null,
+   "boss": false,
+   "drops": [
+    {
+     "item": "Shock Grenade",
+     "min": 1,
+     "max": 4,
+     "chance": 0.2,
+     "itemPage": "Shock Grenade.txt",
+     "chanceExpert": 0.25
+    }
+   ],
+   "itemPagesOnly": true
+  },
+  "Scutlix Gunner": {
+   "page": null,
+   "boss": false,
+   "drops": [
+    {
+     "item": "Shock Grenade",
+     "min": 1,
+     "max": 4,
+     "chance": 0.2,
+     "itemPage": "Shock Grenade.txt",
+     "chanceExpert": 0.25
+    }
+   ],
+   "itemPagesOnly": true
+  },
+  "Reaper": {
+   "page": null,
+   "boss": false,
+   "drops": [
+    {
+     "item": "Solar Veil",
+     "min": 1,
+     "max": 4,
+     "chance": 0.5,
+     "itemPage": "Solar Veil.txt",
+     "chanceExpert": 0.75,
+     "note": "(After Calamitas or Plantera have been defeated)"
+    }
+   ],
+   "itemPagesOnly": true
+  },
+  "Psycho": {
+   "page": null,
+   "boss": false,
+   "drops": [
+    {
+     "item": "Solar Veil",
+     "min": 1,
+     "max": 4,
+     "chance": 0.5,
+     "itemPage": "Solar Veil.txt",
+     "chanceExpert": 0.75,
+     "note": "(After Calamitas or Plantera have been defeated)"
+    }
+   ],
+   "itemPagesOnly": true
+  },
+  "Rust Slime": {
+   "page": null,
+   "boss": false,
+   "drops": [
+    {
+     "item": "Strange Matter",
+     "min": 2,
+     "max": 6,
+     "chance": 1.0,
+     "itemPage": "Strange Matter.txt"
     }
    ],
    "itemPagesOnly": true
@@ -15820,17 +16756,61 @@
    ],
    "itemPagesOnly": true
   },
-  "Angry Trapper": {
+  "Lava Bat": {
    "page": null,
    "boss": false,
    "drops": [
     {
-     "item": "Trapper Bulb",
+     "item": "Twisted Tendril",
+     "min": 1,
+     "max": 2,
+     "chance": 0.5,
+     "itemPage": "Twisted Tendril.txt",
+     "minExpert": 2,
+     "maxExpert": 3
+    }
+   ],
+   "itemPagesOnly": true
+  },
+  "Verdant Slime": {
+   "page": null,
+   "boss": false,
+   "drops": [
+    {
+     "item": "Verdantium Ore",
+     "min": 10,
+     "max": 26,
+     "chance": 1.0,
+     "itemPage": "Verdantium Ore.txt"
+    }
+   ],
+   "itemPagesOnly": true
+  },
+  "Green Jellyfish": {
+   "page": null,
+   "boss": false,
+   "drops": [
+    {
+     "item": "Vital Jelly",
      "min": 1,
      "max": 1,
-     "chance": 0.33,
-     "itemPage": "Trapper Bulb.txt",
-     "chanceExpert": 0.5
+     "chance": 0.1429,
+     "itemPage": "Vital Jelly.txt",
+     "chanceExpert": 0.2
+    }
+   ],
+   "itemPagesOnly": true
+  },
+  "Voidwave Squid": {
+   "page": null,
+   "boss": false,
+   "drops": [
+    {
+     "item": "Voidwave Ink",
+     "min": 1,
+     "max": 1,
+     "chance": 1.0,
+     "itemPage": "Voidwave Ink.txt"
     }
    ],
    "itemPagesOnly": true
@@ -15918,21 +16898,6 @@
      "chance": 0.1429,
      "itemPage": "Wingman.txt",
      "chanceExpert": 0.25
-    }
-   ],
-   "itemPagesOnly": true
-  },
-  "Necromancer": {
-   "page": null,
-   "boss": false,
-   "drops": [
-    {
-     "item": "Wrath of the Ancients",
-     "min": 1,
-     "max": 1,
-     "chance": 0.04,
-     "itemPage": "Wrath of the Ancients.txt",
-     "chanceExpert": 0.0667
     }
    ],
    "itemPagesOnly": true
@@ -17996,6 +18961,12 @@
    "Hypnos",
    "XP-00 Hypnos Aergia Neuron"
   ],
+  "Phantom Spirit": [
+   "Angry Phantom Spirit",
+   "Happy Phantom Spirit",
+   "Phantom Spirit (Polterghast)",
+   "Sad Phantom Spirit"
+  ],
   "The Wall of Bronze": [
    "Bronze Claw",
    "Bronze Laser",
@@ -18067,6 +19038,9 @@
   "Great Sand Shark": [
    "GSS"
   ],
+  "The Hive Mind": [
+   "Hive Mind"
+  ],
   "Aetherial Guardian, Olistene": [
    "Light Cluster",
    "Light Floater",
@@ -18083,11 +19057,31 @@
   "Plaguebringer": [
    "Plaguebringer Shade"
   ],
+  "Polterghast": [
+   "Polterghast (Clone)",
+   "Poltergaster"
+  ],
   "Wulfrum Rover": [
    "Rover"
   ],
+  "Supreme Calamitas": [
+   "SCal",
+   "Supreme Calamitas Phase 2",
+   "Supreme Witch, Calamitas"
+  ],
   "La Ruga": [
    "Scorinfestation"
+  ],
+  "The Starborn Moth": [
+   "Starborn Moth"
+  ],
+  "Storm Weaver": [
+   "Storm Weaver Body (Naked)",
+   "Storm Weaver Body",
+   "Storm Weaver Head",
+   "Storm Weaver Tail (Naked)",
+   "Storm Weaver Tail",
+   "Storm Weaver (Naked)"
   ],
   "The Magnificent Lightning Avian": [
    "The Dragonfolly"
@@ -18109,6 +19103,11 @@
   ],
   "The Fallen Ascended Master, Xeroc": [
    "Ascended Master, Xeroc"
+  ],
+  "Exo Mechs": [
+   "class:CalamityMod/AresBody",
+   "class:CalamityMod/ThanatosHead",
+   "class:CalamityMod/Apollo"
   ],
   "Spiked Crimson Slime Spawn": [
    "class:CalamityMod/CrimsonSlimeSpawn2"
@@ -18135,11 +19134,15 @@
   "Leviathan and Anahita": [
    "The Leviathan",
    "Anahita"
+  ],
+  "Catastrophe": [
+   "class:CalamityMod/Catastrophe"
   ]
  },
  "lastStanding": [
   "The Twins",
-  "Leviathan and Anahita"
+  "Leviathan and Anahita",
+  "Exo Mechs"
  ],
  "itemAliases": {
   "Anahita Mask": "Boss Masks",
@@ -18414,6 +19417,18 @@
   {
    "target": "enemy",
    "condition": {
+    "biome": "skyabyss"
+   },
+   "item": "Laceline",
+   "min": 1,
+   "max": 4,
+   "chance": 1.0,
+   "source": "any Sky Abyss enemy",
+   "itemPage": "Laceline.txt"
+  },
+  {
+   "target": "enemy",
+   "condition": {
     "biome": "corruption"
    },
    "item": "Noctic Reactive Essence",
@@ -18462,6 +19477,42 @@
   {
    "target": "enemy",
    "condition": {
+    "biome": "skyabyss"
+   },
+   "item": "Skylac Stone",
+   "min": 2,
+   "max": 5,
+   "chance": 1.0,
+   "source": "all Sky Abyss enemies",
+   "itemPage": "Skylac Stone.txt"
+  },
+  {
+   "target": "enemy",
+   "condition": {
+    "biome": "skyabyss"
+   },
+   "item": "Stratostone",
+   "min": 2,
+   "max": 5,
+   "chance": 1.0,
+   "source": "all Sky Abyss enemies",
+   "itemPage": "Stratostone.txt"
+  },
+  {
+   "target": "enemy",
+   "condition": {
+    "biome": "astral"
+   },
+   "item": "Titan Finger",
+   "min": 1,
+   "max": 1,
+   "chance": 0.02,
+   "source": "All Astral Infection enemies",
+   "itemPage": "Titan Finger.txt"
+  },
+  {
+   "target": "enemy",
+   "condition": {
     "biome": "snow"
    },
    "item": "Waterfreeze Reactive Essence",
@@ -18506,6 +19557,18 @@
    "chance": 0.1,
    "source": "Any Abyss enemy",
    "itemPage": "Waterfreeze Reactive Essence.txt"
+  },
+  {
+   "target": "enemy",
+   "condition": {
+    "biome": "skyabyss"
+   },
+   "item": "Weaver Lac",
+   "min": 1,
+   "max": 4,
+   "chance": 1.0,
+   "source": "Any Sky Abyss enemy",
+   "itemPage": "Weaver Lac.txt"
   }
  ]
 }

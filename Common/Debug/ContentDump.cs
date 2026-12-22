@@ -7,6 +7,7 @@ using CalamityFandom.Common.Config;
 using CalamityMod.World;
 using Terraria;
 using Terraria.DataStructures;
+using Terraria.GameContent.ItemDropRules;
 using Terraria.ID;
 using Terraria.ModLoader;
 
@@ -77,7 +78,53 @@ namespace CalamityFandom.Common.Debug
             }
             Directory.CreateDirectory(folder);
             File.WriteAllText(Path.Combine(folder, $"ingame_{FandomMode.Current}.json"), JsonSerializer.Serialize(new { items, npcs }));
+            File.WriteAllText(Path.Combine(folder, $"ingame_sources_{FandomMode.Current}.json"), JsonSerializer.Serialize(Sources()));
         }
+
+        /// <summary>Where every item comes from: recipes, drops of NPCs and of bags, shops, Shimmer, tiles (tools/check_sources.py).</summary>
+        private static object Sources()
+        {
+            var drops = new List<object>();
+            for (int npc = NPCID.NegativeIDCount + 1; npc < NPCLoader.NPCCount; npc++)
+                if (npc != 0)
+                    drops.Add(new { from = "npc", id = NpcKey(npc), items = Drops(Main.ItemDropsDB.GetRulesForNPCID(npc, false)) });
+            drops.Add(new { from = "npc", id = "every NPC", items = Drops(new GlobalLoot(Main.ItemDropsDB).Get()) });
+            for (int item = 1; item < ItemLoader.ItemCount; item++)
+                if (Main.ItemDropsDB.GetRulesForItemID(item) is { Count: > 0 } rules)
+                    drops.Add(new { from = "item", id = ItemKey(item), items = Drops(rules) });
+
+            return new
+            {
+                names = Enumerable.Range(1, ItemLoader.ItemCount - 1).ToDictionary(ItemKey, i => Lang.GetItemNameValue(i)),
+                hidden = Modes.FullFandomHiding.HiddenItems.Select(ItemKey),
+                recipes = Main.recipe.Take(Recipe.numRecipes).Where(r => !r.Disabled).Select(r => new
+                {
+                    result = ItemKey(r.createItem.type), r.createItem.stack, mod = r.Mod?.Name,
+                    needs = r.requiredItem.Select(i => new { item = ItemKey(i.type), i.stack }),
+                    groups = r.acceptedGroups.Select(g => RecipeGroup.recipeGroups[g].ValidItems.Select(ItemKey)),
+                    tiles = r.requiredTile.Select(TileKey)
+                }),
+                drops,
+                shops = NPCShopDatabase.AllShops.Select(s => new
+                {
+                    npc = NpcKey(s.NpcType), items = s.ActiveEntries.Select(e => ItemKey(e.Item.type)).Distinct()
+                }),
+                shimmer = Enumerable.Range(1, ItemLoader.ItemCount - 1).Where(i => ItemID.Sets.ShimmerTransformToItem[i] > 0)
+                    .Select(i => new { item = ItemKey(i), result = ItemKey(ItemID.Sets.ShimmerTransformToItem[i]) })
+            };
+        }
+
+        private static IEnumerable<string> Drops(List<IItemDropRule> rules)
+        {
+            var found = new List<DropRateInfo>();
+            foreach (IItemDropRule rule in rules)
+                rule.ReportDroprates(found, new DropRateInfoChainFeed(1f));
+            return found.Select(d => ItemKey(d.itemId)).Distinct().ToList();
+        }
+
+        private static string ItemKey(int type) => type < ItemID.Count ? "Terraria/" + ItemID.Search.GetName(type) : ItemLoader.GetItem(type).FullName;
+        private static string NpcKey(int type) => type < NPCID.Count ? "Terraria/" + NPCID.Search.GetName(type) : NPCLoader.GetNPC(type).FullName;
+        private static string TileKey(int type) => type < TileID.Count ? "Terraria/" + TileID.Search.GetName(type) : TileLoader.GetTile(type).FullName;
 
         /// <summary>Critical strike chance shown in the tooltip without any equipment, the base 4% included.</summary>
         private static float Crit(Item item)

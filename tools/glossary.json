@@ -99,6 +99,7 @@
   },
   "npcAliases": {
     "_doc": "Noms de PNJ du wiki (infobox, pages de groupe) -> noms des PNJ en jeu, quand ni le nom ni une redirection ne suffit (éléments et butin des PNJ, tools/gen_elements.py puis gen_loot.py). Groupe : le PNJ qui porte le butin dans Calamity. « class:Mod/Classe » : ce PNJ seul, prioritaire sur le nom (deux PNJ du même nom en jeu : Cataclysm et Catastrophe de Calamitas et de Supreme Calamitas).",
+    "Exo Mechs": ["class:CalamityMod/AresBody", "class:CalamityMod/ThanatosHead", "class:CalamityMod/Apollo"],
     "Spiked Crimson Slime Spawn": ["class:CalamityMod/CrimsonSlimeSpawn2"],
     "Crimson Slime Spawn": ["class:CalamityMod/CrimsonSlimeSpawn"],
     "Supreme Cataclysm": ["class:CalamityMod/SupremeCataclysm"],
@@ -121,7 +122,7 @@
   },
   "lastStanding": {
     "_doc": "Pages de boss en plusieurs PNJ (npcAliases) dont le butin tombe sur le dernier tué, comme dans le jeu (tools/gen_loot.py -> WikiLoot).",
-    "pages": ["The Twins", "Leviathan and Anahita"]
+    "pages": ["The Twins", "Leviathan and Anahita", "Exo Mechs"]
   },
   "noRedirect": ["Q.C.S.T.T. Blueprint (Exosphere Transporter)", "Q.C.S.T.T. Blueprint (Apocalyptic Slime Statue)", "Mana Blueprint"]
 }

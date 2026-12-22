@@ -325,8 +325,9 @@ namespace CalamityFandom.Common.WikiData
 
         private static IItemDropRule Drop(int item, int min, int max, double chance)
         {
-            int numerator = Math.Clamp((int)Math.Round(chance * 10000), 1, 10000);
-            return new CommonDrop(item, 10000, Math.Max(1, min), Math.Max(min, max), numerator);
+            // Down to 0.001% (Oil Bottle)
+            int numerator = Math.Clamp((int)Math.Round(chance * 1000000), 1, 1000000);
+            return new CommonDrop(item, 1000000, Math.Max(1, min), Math.Max(min, max), numerator);
         }
 
         private static IItemDropRule NormalDrop(int item, DropData d) => Drop(item, d.Min, d.Max, d.Chance);

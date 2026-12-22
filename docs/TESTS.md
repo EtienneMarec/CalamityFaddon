@@ -2946,6 +2946,12 @@ Créer un personnage avec ce nom
 - [ ] Calamity++ : Tome of Fates à 63 dégâts, Terra Ray et Elemental Lance aux valeurs de Calamity 2.2.2. Full Fandom : 110 dégâts.
 - [ ] Large Father creuse la Frozen Hellstone.
 
+## 245. Nuit du 21/12 (5) : butins retrouvés
+
+- [ ] Hypnos, Supreme Calamitas et les Exo Mechs (le dernier tué) lâchent des Yharim Bars.
+- [ ] Un Arapaima ou un Spiked Jungle Slime lâche de la Murky Paste ; une Mummy, de l'Essence of Rend.
+- [ ] Martian Madness : les Martiens lâchent des Shock Grenades.
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (21/12) **Objets de Calamity cités sans page** (liens rouges les plus fréquents du wiki en ligne, venus des

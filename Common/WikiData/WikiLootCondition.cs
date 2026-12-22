@@ -76,6 +76,7 @@ namespace CalamityFandom.Common.WikiData
             ["astral"] = p => p.GetModPlayer<CalamityPlayer>().ZoneAstral,
             ["crag"] = p => p.GetModPlayer<CalamityPlayer>().ZoneCalamity,
             ["bloodmoon"] = p => Main.bloodMoon,
+            ["skyabyss"] = p => Content.Biomes.SkyAbyssSystem.Layer(p.Center.ToTileCoordinates()) > 0,
         };
 
         private readonly Func<bool>[] downed;

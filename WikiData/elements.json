@@ -10790,6 +10790,11 @@
   "Genisis": [
    "Genesis"
   ],
+  "Exo Mechs": [
+   "class:CalamityMod/AresBody",
+   "class:CalamityMod/ThanatosHead",
+   "class:CalamityMod/Apollo"
+  ],
   "Spiked Crimson Slime Spawn": [
    "class:CalamityMod/CrimsonSlimeSpawn2"
   ],

@@ -118,13 +118,13 @@ def parse_drops(positional):
         if not name or chance is None:
             problems.append(name or tok[:60])
             continue
-        drop = {"item": name, "min": qty[0], "max": qty[1], "chance": round(chance, 4)}
+        drop = {"item": name, "min": qty[0], "max": qty[1], "chance": round(chance, 6)}
         # Valeurs Expert du {{dv}} (sac ou drop direct en Expert, voir WikiLoot.cs), seulement si elles diffèrent
         qty_x, chance_x = parse_qty(qty_raw, True) or qty, parse_chance(chance_raw, True)
         if qty_x != qty:
             drop["minExpert"], drop["maxExpert"] = qty_x
         if chance_x is not None and abs(chance_x - chance) > 1e-6:
-            drop["chanceExpert"] = round(chance_x, 4)
+            drop["chanceExpert"] = round(chance_x, 6)
         if note:
             drop["note"] = note
             condition = parse_condition(note)
@@ -226,7 +226,7 @@ def parse_bags(text):
             if chance is None:
                 continue
             qty = (parse_qty(cells[1]) if len(cells) > 1 else None) or (1, 1)
-            drops.append({"item": clean_name(m.group(1)), "min": qty[0], "max": qty[1], "chance": round(chance, 4)})
+            drops.append({"item": clean_name(m.group(1)), "min": qty[0], "max": qty[1], "chance": round(chance, 6)})
         bags[boss] = {"bag": clean_name(head.group(1)), "drops": drops}
     return bags
 
@@ -275,17 +275,17 @@ ITEM_DROPS_RE = re.compile(r"\{\{\s*item drops infobox", re.I)
 GENERIC_PLACES = {"jungle": "jungle", "mushroom": "mushroom", "desert": "desert", "crimson": "crimson",
                   "corruption": "corruption", "underworld": "underworld", "dungeon": "dungeon", "snow biome": "snow",
                   "ocean": "ocean", "space": "space", "abyss": "abyss", "surface": "surface", "hallowed": "hallow",
-                  "astral infection": "astral", "brimstone crag": "crag", "blood moon": "bloodmoon"}
+                  "astral infection": "astral", "brimstone crag": "crag", "blood moon": "bloodmoon", "sky abyss": "skyabyss"}
 
 
 def parse_generic(source):
     """« Any Jungle enemy » -> ({"target": "enemy", "condition": {"biome": "jungle"}}, None) ; (None, raison) sinon."""
     t = re.sub(r"\[\[(?:[^|\]]*\|)?([^\]]*)\]\]", r"\1", source)
     t = re.sub(r"\s+", " ", t).strip().lower()
-    m = re.match(r"^any (.*?)\b(enemy|boss)\b(.*)$", t)
+    m = re.match(r"^(?:any|all) (.*?)\b(enem(?:y|ies)|boss)\b(.*)$", t)
     if not m:
         return None, f"source non comprise « {source} »"
-    place, target, rest = m.group(1).strip(), m.group(2), m.group(3).strip()
+    place, target, rest = m.group(1).strip(), "boss" if m.group(2) == "boss" else "enemy", m.group(3).strip()
     entry, cond = {"target": target}, {}
     if place:
         if place not in GENERIC_PLACES:
@@ -304,6 +304,47 @@ def parse_generic(source):
     return entry, None
 
 
+# PNJ à part dont le titre redirige vers une page qui en décrit plusieurs : leur butin reste le leur
+OWN_NPC = {"Catastrophe", "Cataclysm", "Supreme Catastrophe", "Supreme Cataclysm", "Exo Sphere", "Primordial Hell Spawn",
+           "Primordial Ice Spawn", "Primordial Impact Spawn", "Primordial Light Spawn", "Primordial Wither Spawn"}
+
+
+# Titre employé par les pages d'objets -> entrée du butin. Les Exo Mechs ont la leur (glossary.json, npcAliases et lastStanding) :
+# le tableau de leur page reprend celui de Calamity, le jeu garde le sien.
+NPC_PAGES = {"Ravager": "Meatmetal Sans", "The Fabricational Quartet": "Exo Mechs"}
+# Titre de groupe -> ennemis
+GROUPS = {"Exo Enemies": ["Exo Armada", "Exo Cube", "Exo Landmaster", "Exo Obelisk", "Exo Sentry", "Exo Sphere"]}
+
+
+def split_sources(source, titles):
+    """Case d'une infobox « item drops » -> [source] : « [[Arapaima]]<br/>[[Spiked Jungle Slime]] » donne deux ennemis.
+    Une partie entièrement entre parenthèses (« <br/>(After [[Calamitas]] has been defeated) ») vaut pour ceux qui la précèdent. Les virgules et
+    « and » ne séparent que si la case entière n'est pas un titre de page (« Signus, Envoy of the Devourer »)."""
+    text = re.sub(r"\[\[(?:[^|\]]*\|)?([^\]]*)\]\]", r"\1", source)
+    parts = []
+    for part in re.split(r"<br\s*/?>", text):
+        part = part.strip().strip(",").strip()
+        if part.startswith("(") and part.endswith(")"):
+            parts = [p if "(" in p else f"{p} {part}" for p in parts]
+        elif part:
+            bare = re.sub(r"\s*\(.*\)\s*$", "", part)
+            pieces = re.split(r",\s+(?:and\s+)?|\s+and\s+", bare)
+            if bare in GROUPS:
+                parts += [p + part[len(bare):] for p in GROUPS[bare]]
+            elif len(pieces) > 1 and norm_name(bare) not in titles and all(norm_name(p) in titles for p in pieces):
+                parts += [p + part[len(bare):] for p in pieces]
+            else:
+                parts.append(part)
+    # « [[Boss (While X is equipped]] » : parenthèse jamais refermée
+    parts = [p + ")" if p.count("(") > p.count(")") else p for p in parts]
+    # un ennemi attrapé au filet (« X when hit with Bug Net ») n'est pas un butin
+    return [p for p in parts if "when hit with" not in p]
+
+
+def norm_name(t):
+    return re.sub(r"[^a-z0-9]", "", t.lower())
+
+
 def add_item_page_drops(index, npcs, problems, generic_drops, generic_skipped):
     """Infobox « item drops » des pages d'objets (« | [[Devil Fish]] (After Golem has been defeated) | 3-9 | 100% ») :
     ajoute au butin des PNJ ce que leur propre page ne cite pas. Un PNJ connu seulement par ces infobox (Wall of Flesh,
@@ -311,7 +352,8 @@ def add_item_page_drops(index, npcs, problems, generic_drops, generic_skipped):
     Sources génériques (« any Jungle enemy », « Any Boss ») ignorées pour l'instant."""
     norm = lambda t: re.sub(r"[^a-z0-9]", "", t.lower())
     redirects = {norm(p["title"]): p.get("target", "").split("#")[0] for p in index.values() if p.get("kind") == "redirect"}
-    by_norm = {norm(t): t for t in npcs}
+    # « ??? » n'a ni lettre ni chiffre : sans ce filtre, toute source inconnue lui était attribuée (nom vide)
+    by_norm = {norm(t): t for t in npcs if norm(t)}
     # Un objet peut avoir deux noms sur le wiki (« Scoria Ore » sur la page du Devil Fish, « Abyss Ore » sur sa propre
     # page) : on compare les noms ramenés au même objet (redirections, puis renommages du glossaire)
     renames = {norm(k): v for k, v in json.load(open(os.path.join(ROOT, "tools", "glossary.json"), encoding="utf-8"))["renames"].items()}
@@ -321,6 +363,7 @@ def add_item_page_drops(index, npcs, problems, generic_drops, generic_skipped):
         return norm(renames.get(norm(target), target))
 
     known = {(norm(t), canon(d["item"])) for t, v in npcs.items() for d in v["drops"]}
+    titles = {norm(p["title"]) for p in index.values()} - {""}
     added, generic, unread = 0, 0, 0
     for page in sorted(index.values(), key=lambda p: p.get("title", "")):
         if page.get("kind") != "content" or not page.get("infobox", "").startswith("item"):
@@ -335,13 +378,13 @@ def add_item_page_drops(index, npcs, problems, generic_drops, generic_skipped):
             continue
         tokens = [t.strip() for t in split_all(body)[0]]
         item = page["title"]
-        for i in range(0, len(tokens) - 2, 3):
-            source, qty_raw, chance_raw = tokens[i], tokens[i + 1], tokens[i + 2]
-            source = re.sub(r"\[\[(?:[^|\]]*\|)?([^\]]*)\]\]", r"\1", source)
+        cells = [(source, tokens[i + 1], tokens[i + 2]) for i in range(0, len(tokens) - 2, 3)
+                 for source in split_sources(tokens[i], titles)]
+        for source, qty_raw, chance_raw in cells:
             cm = re.match(r"^(.*?)\s*\((.*)\)\s*$", source)
             name, cond_raw = (cm.group(1), cm.group(2)) if cm else (source, None)
             name = clean_name(name)
-            if not name or name.lower().startswith("any "):
+            if not name or name.lower().startswith(("any ", "all ")):
                 generic += 1
                 entry, why = parse_generic(source)
                 qty, chance = parse_qty(qty_raw), parse_chance(chance_raw)
@@ -350,31 +393,38 @@ def add_item_page_drops(index, npcs, problems, generic_drops, generic_skipped):
                 # « Any Boss in Revengeance Mode » sur un objet de Calamity : déjà dans ses sacs (Laudanum, Stress Pills...)
                 if entry and entry.get("revengeance") and page.get("status") in ("official", "renamed"):
                     entry, why = None, "déjà donné par les sacs de Calamity (page de l'objet)"
+                # « All Solar Pillar enemies » sur un objet de Calamity : déjà donné par Calamity (Meld Blob, Titan Finger)
+                if entry and source.lower().startswith("all ") and page.get("status") in ("official", "renamed"):
+                    entry, why = None, "déjà donné par Calamity (page de l'objet)"
                 if not entry:
                     generic_skipped.append((item, source, why))
                     continue
-                entry.update({"item": item, "min": qty[0], "max": qty[1], "chance": round(chance, 4),
+                entry.update({"item": item, "min": qty[0], "max": qty[1], "chance": round(chance, 6),
                               "source": source, "itemPage": page["file"]})
                 generic_drops.append(entry)
                 continue
             # Le PNJ sous son titre du wiki (redirections suivies : « Plaguebringer Goliath » -> « The Plaguebringer Goliath »)
-            title = by_norm.get(norm(name)) or by_norm.get(norm(redirects.get(norm(name), ""))) or name
+            name = NPC_PAGES.get(name, name)
+            target = "" if name in OWN_NPC else redirects.get(norm(name), "")
+            title = by_norm.get(norm(name)) or by_norm.get(norm(target)) or name
             if (norm(title), canon(item)) in known:
                 continue
             difficulty, chance_raw, after = split_difficulty(chance_raw)
             qty, chance = parse_qty(qty_raw), parse_chance(chance_raw)
+            if not chance and chance is not None:
+                continue
             if qty is None or chance is None:
                 problems.setdefault(item + " (page d'objet)", []).append(f"{name} | {qty_raw} | {chance_raw}"[:80])
                 continue
             if after and not cond_raw:
                 cm2 = re.search(r"\((.*)\)", re.sub(r"<br\s*/?>", " ", after))
                 cond_raw = cm2.group(1) if cm2 else None
-            drop = {"item": item, "min": qty[0], "max": qty[1], "chance": round(chance, 4), "itemPage": page["file"]}
+            drop = {"item": item, "min": qty[0], "max": qty[1], "chance": round(chance, 6), "itemPage": page["file"]}
             qty_x, chance_x = parse_qty(qty_raw, True) or qty, parse_chance(chance_raw, True)
             if qty_x != qty:
                 drop["minExpert"], drop["maxExpert"] = qty_x
             if chance_x is not None and abs(chance_x - chance) > 1e-6:
-                drop["chanceExpert"] = round(chance_x, 4)
+                drop["chanceExpert"] = round(chance_x, 6)
             if cond_raw:
                 note = f"({cond_raw})"
                 drop["note"] = note
@@ -395,6 +445,9 @@ def add_item_page_drops(index, npcs, problems, generic_drops, generic_skipped):
             npcs[title]["drops"].append(drop)
             known.add((norm(title), canon(item)))
             added += 1
+    nameless = [d["item"] for t, v in npcs.items() if not norm(t) for d in v["drops"] if d.get("itemPage")]
+    if nameless:
+        raise SystemExit("butins attribués à un PNJ sans nom : " + ", ".join(nameless))
     return {"added": added, "generic": generic, "unread": unread}
 
 

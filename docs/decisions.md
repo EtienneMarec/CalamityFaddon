@@ -1012,6 +1012,16 @@ l'effet, vulnérable = 200 %). Tout le reste est un choix, réglable dans `Commo
 - **[technique]** (12/12) Quantités bornées à 2 147 483 647 (entier 32 bits) par `gen_loot.py` : la page Amazon Prime
   (22 milliards de Delicious Meat en Expert) empêchait le mod de se charger. `tools/selftest.py` refuse désormais de
   lancer le serveur si un fichier de `WikiData/` contient un entier trop grand.
+- **[technique 22/12]** **Butins des pages d'objets perdus** : la page de boss « ??? » a un titre sans lettre ni chiffre, et toute source
+  sans page de butin lui était attribuée (151 butins ignorés en jeu). Corrigé dans `gen_loot.py`, avec un contrôle qui arrête le script si
+  cela revient. Les cases à plusieurs ennemis (`[[Arapaima]]<br/>[[Spiked Jungle Slime]]`) sont découpées ; une parenthèse seule sur sa
+  ligne vaut pour les ennemis qui la précèdent. Résultat : environ 140 butins de plus, dont Yharim Bar (Exo Mechs, Hypnos, Supreme
+  Calamitas), Murky Paste, Essence of Rend, Shock Grenade. Chances jusqu'à 0,001 % (Oil Bottle).
+- **[choix 22/12]** Exo Mechs : seuls les butins des pages d'objets s'ajoutent, au dernier des trois en vie ; le tableau de la page The
+  Fabricational Quartet n'est toujours pas appliqué (le jeu garde le butin de Calamity, y compris en Full Fandom).
+- **[choix 22/12]** Catastrophe, Cataclysm et les Primordial Spawns ont leur propre butin, même si leur titre redirige vers la page de leur
+  boss. « All Sky Abyss enemies » = tout ennemi tué quand le joueur est dans le Sky Abyss.
+- **[technique 22/12]** `tools/check_sources.py` liste les objets qu'on ne peut pas obtenir en jeu (`reports/sources.md`).
 
 ## 8. Contenu créé ou porté
 
