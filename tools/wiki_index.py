@@ -413,6 +413,14 @@ def main():
             page["status"] = "official" if matches else "new"
         index[stem] = page
 
+    # Pages écrites pour le mod : inscrites avec leur titre, sinon les outils qui lisent wiki/index.json les ignorent
+    missing = {f"Main/{p['file']}": p["title"] for p in index.values() if f"Main/{p['file']}" not in titles}
+    if missing:
+        titles = dict(sorted({**titles, **missing}.items()))
+        with open(os.path.join(OUR_WIKI, "index.json"), "w", encoding="utf-8") as fh:
+            json.dump(titles, fh, ensure_ascii=False, indent=0)
+        print("Ajoutées à wiki/index.json :", ", ".join(missing.values()))
+
     # Renommages : une redirection dont la source est un nom officiel et dont la cible
     # est une page de contenu inconnue de Calamity (ex. Murasama -> Graydron).
     by_title = {norm(p["title"]): p for p in index.values() if p["kind"] == "content"}

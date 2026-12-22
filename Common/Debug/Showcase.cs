@@ -678,6 +678,8 @@ namespace CalamityFandom.Common.Debug
                 Vector2 aim = target.Center - Main.screenPosition;
                 Main.mouseX = (int)aim.X;
                 Main.mouseY = (int)aim.Y;
+                // Calamity's own copy of the cursor, read by weapons that follow it
+                Player.Calamity().mouseWorldDeltaFromPlayer = target.Center - Player.MountedCenter;
             }
             if (Showcase.Current.RightClick)
                 Main.mouseRight = Main.mouseRightRelease = Main.GameUpdateCount % 60 == 0;

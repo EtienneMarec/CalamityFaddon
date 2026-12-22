@@ -222,7 +222,7 @@ Biomes, subworlds and places described by the wiki that the mod does not make ye
 
 Places named as the home of enemies or bosses, without a page of their own:
 * More Sunkener Sea (named on [[Dihidrogen Monoxide]], [[Dihydrogen Monoxide]])
-* The Melt (named on [[The Cauldron]])
+* The Melt (named on [[Burner]], [[Meltwyrm]], [[The Cauldron]])
 
 == Events ==
 * [[22 Bullet Theory]] — to do
@@ -274,7 +274,6 @@ Enemies named by the wiki, whose sprite was uploaded to the Fandom wiki, but wit
 * Blue Swet <small>([[The Aether]])</small>
 * Bogscule <small>([[Enemies]], [[Ogswarm]])</small>
 * Brittle Star <small>([[Enemies]], [[Ogswarm]])</small>
-* Burner <small>([[Enemies]])</small>
 * Celestial Spirit <small>([[Embers of Duality]])</small>
 * Celestial Turret <small>([[Enemies]], [[Martian Madness]])</small>
 * Chaotic Podium <small>([[Destroyer of Sanity]])</small>
@@ -441,7 +440,6 @@ Enemies named by the wiki, whose sprite was uploaded to the Fandom wiki, but wit
 * Mediocre Slime <small>([[Enemies]])</small>
 * Meld Slime <small>([[Enemies]])</small>
 * Melt Blob <small>([[The Cauldron]])</small>
-* Meltwyrm <small>([[The Cauldron]])</small>
 * Merui <small>([[Stained Mountains]])</small>
 * Metal Sans <small>([[Ravager]])</small>
 * Metal Sans 2 Electric Boogaloo <small>([[Ravager]])</small>
@@ -567,7 +565,7 @@ Enemies named by the wiki, whose sprite was uploaded to the Fandom wiki, but wit
 Grouped by the page that names them.
 * [[Furniture Sets (CTotA)]] : Aeroplate Door, Aeroplate Dresser, Aeroplate Lamp, Aeroplate Lantern, Aeroplate Sink, Aeroplate Table, Bronze Bathtub, Bronze Bed, Bronze Bookcase, Bronze Candelabra, Bronze Candle, Bronze Chair, Bronze Chandelier, Bronze Clock, Bronze Crate, Bronze Door, Bronze Dresser, Bronze Lamp, Bronze Lantern, Bronze Pipe Organ, Bronze Sink, Bronze Sofa, Bronze Table, Bronze Work Bench, Chaosplate Door, Chaosplate Dresser, Chaosplate Lamp, Chaosplate Lantern, Chaosplate Sink, Chaosplate Table, Chaosplate Work Bench, Cinderplate Door, Cinderplate Dresser, Cinderplate Lamp, Cinderplate Lantern, Cinderplate Sink, Cinderplate Table, Cinderplate Work Bench, Crystalplate Door, Crystalplate Lamp, Crystalplate Lantern, Crystalplate Sink, Crystalplate Table, Crystalplate Work Bench, Elumplate Door, Elumplate Lamp, Elumplate Lantern, Elumplate Sink, Elumplate Table, Elumplate Work Bench, Essence Reformational Station, Hypermonolith, Hypermonolith Table, Hypermonolith Work Bench, Lawplate Door, Lawplate Lamp, Lawplate Lantern, Lawplate Sink, Lawplate Table, Lawplate Work Bench, Meld Table, Meld Work Bench, Miracle Table, Miracle Work Bench, Mystplate Door, Mystplate Lamp, Mystplate Lantern, Mystplate Sink, Mystplate Table, Mystplate Work Bench, Repaired Shatterite Brick, Repaired Shatterite Table, Repaired Shatterite Work Bench, Shatterite Table, Shatterite Work Bench, Skylac Bathtub, Skylac Bed, Skylac Bookcase, Skylac Candelabra, Skylac Candle, Skylac Chair, Skylac Chandelier, Skylac Chest, Skylac Clock, Skylac Door, Skylac Dresser, Skylac Lamp, Skylac Lantern, Skylac Piano, Skylac Sink, Skylac Sofa, Stiriatic Plate, Stiriatic Table, Stiriatic Work Bench, Zotplate Door, Zotplate Lamp, Zotplate Lantern, Zotplate Sink, Zotplate Table, Zotplate Work Bench
 * [[The Hive]] : Bee Bomb, Bee Missile, Bee Mortar, Bee Ordnance, Bee Rocket, Bee Warhead, Blight Bomb, Blight Missile, Blight Nuke, Blight RPG, Disease Bomb, Disease Ordnance, Disease RPG, Flare Rocket, Golgotha, Goliath Bomb, Goliath Missile, Goliath Mortar, Goliath RPG, Goliath Warhead, Hive Grenade, Hive Mortar, Hive Nuke, Hive Rocket, Hive RPG, Meteor Rocket, Pestilent Missile, Pestilent Ordnance, Pestilent Warhead, Plague Grenade, Plague Mortar, Plague Rocket, Plague RPG, Plague Warhead, Radioactive Rocket, Silver Rocket, Stinger Bomb, Stinger Grenade, Stinger Missile, Stinger Mortar, Stinger Nuke, Stinger Ordnance, Stinger Rocket, Stinger RPG, Stinger Warhead, Tainted Bee RPG
-* [[Template:DeimosMod]] : Abzu, Aeroscript, Apocalyptic Blaster, Carbon Fiber Fabric, Cosmicpopper, Deislab, Edda, Elysian Scrawl, Emperor, Eschatome, Horseslime Staff, Innovation, Main Sequence, Pitchblende, Radiant Paladin, Relative Hook, Sacrificial Writings, Scroll of Light, Scroll of Night, Scroll of Rebirth, Selene, Sickly Parchment, Space Render, Sticky Parchment, Stratosphere, The Black Death, The Transmogrifier, Troposphere, Viral Paper, Wall of Celestial Cannon, Woven Fragments of Destruction, Woven Fragments of the Clone, Writings of the Creator
+* [[Template:DeimosMod]] : Abzu, Aeroscript, Apocalyptic Blaster, Carbon Fiber Fabric, Cosmicpopper, Deislab, Edda, Elysian Scrawl, Emperor, Eschatome, Horseslime Staff, Innovation, Main Sequence, Radiant Paladin, Relative Hook, Sacrificial Writings, Scroll of Light, Scroll of Night, Scroll of Rebirth, Selene, Sickly Parchment, Space Render, Sticky Parchment, Stratosphere, The Black Death, The Transmogrifier, Troposphere, Viral Paper, Wall of Celestial Cannon, Woven Fragments of Destruction, Woven Fragments of the Clone, Writings of the Creator
 * [[The Fabricational Quartet]] : Ares Selection Icon, Artemis and Apollo Selection Icon, Draedon Relic, Exoplasma Bolt, Gauss Nuke, Gauss Spark, High Explosive Plasma Rocket, Large Volatile Plasma Blast, Orange Exo Pulse Laser, Red Exo Pulse Laser, Tesla Sphere, Thanatos Selection Icon, Volatile Plasma Blast
 * [[Trophies]] : Acidsighter Trophy, Cragmaw Mire Trophy, Giant Clam Trophy, Goozma Trophy, Great Sand Shark Trophy, Mauler Trophy, Nuclear Terror Trophy, The Cauldron Trophy
 * [[Gar (disambiguation)]] : Gar Breath, Gar Cannon, Gar Fin Barrage, Gar Rage, Gar Splash Barrage, Garon's Fishnado Staff, The Burning Gar
@@ -631,7 +629,6 @@ Grouped by the page that names them.
 * [[Absolute Rage]] : Absolute Rage (1.2.0.001)
 * [[Abyssal Jewel]] : Lacerang
 * [[Arsenal Labs]] : Marine Kelp Planter Box
-* [[Astrageldon Slime]] : Astral Lash
 * [[Belching Saxophone]] : Dirty Reed
 * [[Bloody Corn Maze]] : Flesh Prison
 * [[Buffs]] : Leaves Power
@@ -685,7 +682,6 @@ Grouped by the page that names them.
 * [[Coverings]] : Bee coverings, Coveringsed Shell, Infected Coverings Plating, Necro coverings, Spider coverings
 * [[Dihidrogen Monoxide]] : Dihidrogen Monoxide (Lore), Dihydrogen Monoxide Mask, Dihydrogen Trophy, Soul of Dihydrogen Monoxide, Surf Clam but Better
 * [[Shattered Court]] : Brimstone Slab, Brimstone Slab Wall, Cinder Blossom Seeds, Infernal Suevite, Scorched Remains
-* [[The Cauldron]] : Burnt Eyeball, Cauldron's Contents, Flame, The Cauldron (Lore), The Cauldron Mask
 * [[XB-10 HuY]] : HuY Mask, HuY Trophy, Spectral Assassin, Witch Hunt, XB-10 HuY (Lore)
 * [[Cumulomenace]] : Brume Striders, Glaive o' Gusts, Nimbus Staff, The Tempest's Box
 * [[Cyrogen]] : Cyrogen (Lore), Cyrogen Mask, Cyrogen Trophy, Soul of Cyrogen
@@ -715,6 +711,7 @@ Grouped by the page that names them.
 * [[Pandora, the Hypnotized Witch]] : Pandora Mask, Treasure Bag (Pandora)
 * [[Pyrogen]] : Heated Profanity, Pyro Stone
 * [[Reactive Guardian, Sodis]] : Microsodic Staff, Spiralis
+* [[The Cauldron]] : The Cauldron (Lore), The Cauldron Mask
 * [[The Derellect]] : Lobotomy, Neuralink
 * [[The Void]] : Music Box (The Nest), Music Box (The Void)
 * [[Treasure Bag]] : Trimmed Tentacles, Vertebrae
@@ -755,7 +752,6 @@ Grouped by the page that names them.
 * [[Solar Eclipse]] : Music Box (Spaghetti Carnival)
 * [[Starmada]] : Starfury (projectile)
 * [[Sulphurous Sea]] : Pink Jellyfish (bait)
-* [[Summoning items]] : Burning Brand
 * [[Supernova/Crafting tree]] : Lemon 'nade
 * [[Template:Argentum]] : Argentum Chestplate
 * [[Template:Ashes of Annihilation]] : Rogue's Lootbox

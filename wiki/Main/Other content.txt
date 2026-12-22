@@ -37,7 +37,6 @@ This page lists the pages of the wiki that no other page links to from the [[Cal
 
 == Tools ==
 <div style="column-width: 16em;">
-* [[Holographic Chessboard]]
 * [[Protective Shield]]
 * [[Sigil of the Nightmare]]
 * [[Skyline Attractor]]
@@ -48,7 +47,6 @@ This page lists the pages of the wiki that no other page links to from the [[Cal
 * [[Abyssal armor]]
 * [[Cyber Armor]]
 * [[Frozen Armor]]
-* [[Prototype Armor]]
 </div>
 
 == Coverings ==
@@ -56,12 +54,12 @@ This page lists the pages of the wiki that no other page links to from the [[Cal
 * [[Arcanoid Orb]]
 * [[Assortegelatin]]
 * [[Babil Destruction Core]]
-* [[Banana Clown armor]]
 * [[Bellwings]]
 * [[Blazing Powder]]
 * [[Blood Element]]
 * [[Butcher's Glove]]
 * [[Calamitous Orbit]]
+* [[Cauldron's Contents]]
 * [[Cobalt Night Circuit]]
 * [[Dreamy Belt]]
 * [[Drew's Fins]]
@@ -69,6 +67,7 @@ This page lists the pages of the wiki that no other page links to from the [[Cal
 * [[Eternal Pillow]]
 * [[Exotic Beacon]]
 * [[Jewel Core]]
+* [[Kevlar Glove]]
 * [[Nameless Rat]]
 * [[Oil Bottle]]
 * [[Palladium Light Circuit]]
@@ -101,7 +100,6 @@ This page lists the pages of the wiki that no other page links to from the [[Cal
 
 == Summons ==
 <div style="column-width: 16em;">
-* [[Canopic Jar]]
 * [[Heavy Metal Trash Can]]
 * [[Mantis Leg Plate]]
 </div>
@@ -112,27 +110,20 @@ This page lists the pages of the wiki that no other page links to from the [[Cal
 * [[Architect Whirlhammer]]
 * [[Astral Arcanoid Base]]
 * [[Auric Soul]]
-* [[Crystal of the Cyborg]]
-* [[Crystal of the Dryad]]
-* [[Crystal of the Wicked]]
-* [[Deep Brie]]
 * [[Eldritch Pie Recipe]]
-* [[Exoplasm]]
 * [[Eye of Architectory]]
 * [[Flahium Component]]
 * [[Glittering Astral Eye]]
 * [[Godterminal Arcanoid Base]]
-* [[Grandiose Gland]]
 * [[Illucenic Eye]]
+* [[Lacoplasm]]
 * [[Lunar Arcanoid Base]]
 * [[Mars Bars]]
+* [[Molten Matter]]
 * [[Providence's Soul]]
 * [[Rare Plantera Fruit]]
 * [[Raw Miracle]]
 * [[Sand Elemental's Soul]]
-* [[Soul Flux]]
-* [[The sword is inside the core]]
-* [[Unholy Blood Cells]]
 </div>
 
 == Blocks and walls ==
@@ -144,7 +135,6 @@ This page lists the pages of the wiki that no other page links to from the [[Cal
 * [[Cyberlight Brick]]
 * [[Lightly Weathered Waxed Copper Brick]]
 * [[Pew]]
-* [[Pitchblende]]
 * [[Reinforced Acidplate Wall]]
 * [[Reinforced Freezeplate Wall]]
 * [[Reinforced Noctiplate Wall]]
@@ -158,14 +148,12 @@ This page lists the pages of the wiki that no other page links to from the [[Cal
 * [[Anomaly 109]]
 * [[Condenser]]
 * [[Death Candle]]
-* [[Emergency Door]]
 * [[Giant Plantera Bulb]]
 * [[Plague Torch]]
 </div>
 
 == Other items ==
 <div style="column-width: 16em;">
-* [[Delicious Worm]]
 * [[Divine Core]]
 * [[Greedy Chest]]
 * [[Sea Stone Bar]]
@@ -196,7 +184,6 @@ This page lists the pages of the wiki that no other page links to from the [[Cal
 * [[Concept Art]]
 * [[CooldownSlot Non-defaults]]
 * [[Creation Bar]]
-* [[Crumbling]]
 * [[Darts]]
 * [[Darukum, Tormented Plane]]
 * [[Death Mode]]
@@ -226,7 +213,6 @@ This page lists the pages of the wiki that no other page links to from the [[Cal
 * [[Nightmare-Tier Items]]
 * [[Npc.immune Items]]
 * [[Paintings]]
-* [[Polterghast Mine]]
 * [[Royal Palace]]
 * [[Seasons]]
 * [[Secret player names]]
