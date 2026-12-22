@@ -1208,6 +1208,11 @@
 }}<!--
 -->{{recipes/register
 | station = Iron Anvil
+| result = Ore Spawner Staff | amount = 1
+| Antlion Bar | 10
+}}<!--
+-->{{recipes/register
+| station = Iron Anvil
 | result = Reinforced Crate | amount = 1
 | Laboratory Plating | 7
 | Dubious Plating | 1

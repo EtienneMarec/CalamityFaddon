@@ -121,7 +121,8 @@ def build_recipe(positional, named, fname, problems):
         q = parse_qty(qty)
         alternatives = [clean_name(n) for n in name.split("/") if clean_name(n)]
         # Forme abrégée « Silver/Tungsten Bar » = Silver Bar ou Tungsten Bar : un mot seul reprend la fin du dernier nom
-        if len(alternatives) > 1 and " " in alternatives[-1]:
+        # (sauf « Musket/The Undertaker » : deux noms entiers)
+        if len(alternatives) > 1 and " " in alternatives[-1] and not alternatives[-1].startswith("The "):
             suffix = alternatives[-1].split(" ", 1)[1]
             alternatives = [a if " " in a else f"{a} {suffix}" for a in alternatives]
         if q is None or q <= 0 or not alternatives:

@@ -23,7 +23,10 @@ Everything needed to craft '''[[Elemental Bow]]''', from the recipes of the game
 *** {{item|Living Shard}} × 5
 *** {{item|Hallowed Bar}} × 5
 *** {{item|Soul of Sight}} × 5
-** {{item|Flaming Ice Bow}} × 1
+** {{item|Flaming Ice Bow}} × 1 <small>([[Mythril Anvil]])</small>
+*** {{item|Ice Bow}} × 1
+*** {{item|Living Fire Block}} × 23
+*** {{item|Ice Block}} × 23
 ** {{item|Baow}} × 1 <small>([[Iron Anvil]])</small>
 *** {{item|Dark Shard}} × 1
 *** {{item|Light Shard}} × 1
@@ -33,6 +36,8 @@ Everything needed to craft '''[[Elemental Bow]]''', from the recipes of the game
 * {{item|Hellstone}} × 45
 * {{item|Galactica Singularity}} × 40
 * {{item|Demonite Ore}} × 24
+* {{item|Ice Block}} × 23
+* {{item|Living Fire Block}} × 23
 * {{item|Luminite}} × 20
 * {{item|Obsidian}} × 15
 * {{item|Wulfrum Bar}} × 10
@@ -40,7 +45,7 @@ Everything needed to craft '''[[Elemental Bow]]''', from the recipes of the game
 * {{item|Living Shard}} × 5
 * {{item|Soul of Sight}} × 5
 * {{item|Dark Shard}} × 1
-* {{item|Flaming Ice Bow}} × 1
+* {{item|Ice Bow}} × 1
 * {{item|Light Shard}} × 1
 * {{item|The Bee's Knees}} × 1
 </div>

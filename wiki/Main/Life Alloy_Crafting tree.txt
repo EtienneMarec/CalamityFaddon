@@ -21,12 +21,6 @@ Everything needed to craft '''[[Life Alloy]]''', from the recipes of the game. T
 ** {{item|Perennial Bar}} × 1 <small>([[Adamantite Forge]])</small>
 *** {{item|Perennial Ore}} × 5
 *** {{item|Essence of Sunlight}} × 1
-** {{item|Refined Ferozium}} × 1 <small>([[Adamantite Forge]])</small>
-*** {{item|Ferozium Ore}} × 2
-** {{item|Refined Aegisalt}} × 1 <small>([[Adamantite Forge]])</small>
-*** {{item|Aegisalt Ore}} × 2
-** {{item|Refined Violium}} × 1 <small>([[Adamantite Forge]])</small>
-*** {{item|Violium Ore}} × 2
 </div>
 '''Base materials'''
 <div class="craft-total">
@@ -34,10 +28,7 @@ Everything needed to craft '''[[Life Alloy]]''', from the recipes of the game. T
 * {{item|Perennial Ore}} × 5
 * {{item|Abyss Ore}} × 4
 * {{item|Cryonic Ore}} × 3
-* {{item|Aegisalt Ore}} × 2
-* {{item|Ferozium Ore}} × 2
 * {{item|Twisted Tendril}} × 2
-* {{item|Violium Ore}} × 2
 * {{item|Compressed Mana}} × 1
 * {{item|Crystal Shard}} × 1
 * {{item|Essence of Chaos}} × 1

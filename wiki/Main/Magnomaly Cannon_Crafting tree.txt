@@ -140,10 +140,7 @@ Everything needed to craft '''[[Magnomaly Cannon]]''', from the recipes of the g
 * {{item|Exo Core}} × 3
 * {{item|Galactica Singularity}} × 3
 * {{item|Twisting Nether}} × 3
-* {{item|Aegisalt Ore}} × 2
-* {{item|Ferozium Ore}} × 2
 * {{item|Phantoplasm}} × 2
-* {{item|Violium Ore}} × 2
 * {{item|Blissful Bombardier}} × 1
 * {{item|Electrosphere Launcher}} × 1
 * {{item|Gray Zapinator}} × 1

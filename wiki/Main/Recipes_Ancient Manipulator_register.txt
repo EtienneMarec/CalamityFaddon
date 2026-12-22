@@ -1307,6 +1307,30 @@
 }}<!--
 -->{{recipes/register
 | station = Ancient Manipulator
+| result = Hadopelagic Helmet | amount = 1
+| Luminite Bar | 6
+| Abyss Bar | 7
+| Tarragon Bar | 3
+| Mollusk Husk | 10
+}}<!--
+-->{{recipes/register
+| station = Ancient Manipulator
+| result = Hadopelagic Body Armor | amount = 1
+| Luminite Bar | 8
+| Abyss Bar | 10
+| Tarragon Bar | 4
+| Mollusk Husk | 14
+}}<!--
+-->{{recipes/register
+| station = Ancient Manipulator
+| result = Hadopelagic Greaves | amount = 1
+| Luminite Bar | 6
+| Abyss Bar | 8
+| Tarragon Bar | 3
+| Mollusk Husk | 11
+}}<!--
+-->{{recipes/register
+| station = Ancient Manipulator
 | result = Omega Blue Chestplate | amount = 1
 | Reaper Tooth | 12
 | Lumenyl | 8

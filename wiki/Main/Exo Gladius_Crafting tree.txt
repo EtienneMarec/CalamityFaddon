@@ -71,10 +71,7 @@ Everything needed to craft '''[[Exo Gladius]]''', from the recipes of the game. 
 * {{item|Essence of Sunlight}} × 18
 * {{item|Iron Ore}} × 18
 * {{item|Meteorite}} × 18
-* {{item|Aegisalt Ore}} × 12
 * {{item|Crystal Shard}} × 12
-* {{item|Ferozium Ore}} × 12
-* {{item|Violium Ore}} × 12
 * {{item|Essence of Chaos}} × 10
 * {{item|Jungle Spores}} × 10
 * {{item|Purified Gel}} × 10

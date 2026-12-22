@@ -51,7 +51,6 @@ Everything needed to craft '''[[Eternity]]''', from the recipes of the game. The
 *** {{item|Shadowspec Ore}} × 100
 *** {{item|Entropic Frond}} × 155
 *** {{item|Auric Sludge Remnant}} × 50
-*** {{item|Primordial Light Shard}} × 50
 *** {{item|Auric Bar}} × 15 <small>([[Cosmic Anvil]])</small>
 **** {{item|Auric Ore}} × 180
 ***** {{item|Yharon Soul Fragment}} × 18
@@ -151,9 +150,6 @@ Everything needed to craft '''[[Eternity]]''', from the recipes of the game. The
 * {{item|Shadow Scale}} × 250
 * {{item|Sparkle Slime Balloon}} × 250
 * {{item|Entropic Frond}} × 155
-* {{item|Aegisalt Ore}} × 138
-* {{item|Ferozium Ore}} × 138
-* {{item|Violium Ore}} × 138
 * {{item|Rotten Matter}} × 125
 * {{item|Tarragon Ore}} × 115
 * {{item|Shadowspec Ore}} × 100
@@ -167,7 +163,6 @@ Everything needed to craft '''[[Eternity]]''', from the recipes of the game. The
 * {{item|Blighted Lens}} × 70
 * {{item|Ashes of Annihilation}} × 50
 * {{item|Auric Sludge Remnant}} × 50
-* {{item|Primordial Light Shard}} × 50
 * {{item|Cosmilite Slag}} × 40
 * {{item|Stone Block}} × 25
 * {{item|Strange Matter}} × 25

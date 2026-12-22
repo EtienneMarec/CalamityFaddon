@@ -83,10 +83,7 @@ Everything needed to craft '''[[Miracle Matter]]''', from the recipes of the gam
 * {{item|Ectoplasm}} × 3
 * {{item|Exo Core}} × 3
 * {{item|Galactica Singularity}} × 3
-* {{item|Aegisalt Ore}} × 2
-* {{item|Ferozium Ore}} × 2
 * {{item|Phantoplasm}} × 2
-* {{item|Violium Ore}} × 2
 * {{item|Profaned Guardian Trophy}} × 1
 * {{item|Wood}} × 1
 * {{item|Yharim Bar}} × 1

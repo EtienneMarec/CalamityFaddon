@@ -50,7 +50,6 @@ Everything needed to craft '''[[Overloaded Combatant Blaster]]''', from the reci
 **** {{item|Shadowspec Ore}} × 100
 **** {{item|Entropic Frond}} × 155
 **** {{item|Auric Sludge Remnant}} × 50
-**** {{item|Primordial Light Shard}} × 50
 **** {{item|Auric Bar}} × 15 <small>(see above)</small>
 **** {{item|Tarragon Bar}} × 15 <small>([[Furnace]])</small>
 ***** {{item|Clockwork Bar}} × 15 <small>([[Clockwork Bar/Crafting tree|crafting tree]])</small>
@@ -151,9 +150,6 @@ Everything needed to craft '''[[Overloaded Combatant Blaster]]''', from the reci
 * {{item|Entropic Frond}} × 775
 * {{item|Astral Ore}} × 590
 * {{item|Shadowspec Ore}} × 500
-* {{item|Aegisalt Ore}} × 462
-* {{item|Ferozium Ore}} × 462
-* {{item|Violium Ore}} × 462
 * {{item|Essence of Zot}} × 460
 * {{item|Essence of Crystal}} × 425
 * {{item|Essence of Law}} × 425
@@ -166,7 +162,6 @@ Everything needed to craft '''[[Overloaded Combatant Blaster]]''', from the reci
 * {{item|Blighted Lens}} × 350
 * {{item|Ashes of Annihilation}} × 250
 * {{item|Auric Sludge Remnant}} × 250
-* {{item|Primordial Light Shard}} × 250
 * {{item|Stiriatic Ore}} × 160
 * {{item|Strange Matter}} × 125
 * {{item|Subnautical Plate}} × 125

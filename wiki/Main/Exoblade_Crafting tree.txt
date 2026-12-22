@@ -135,9 +135,6 @@ Everything needed to craft '''[[Exoblade]]''', from the recipes of the game. The
 * {{item|Essence of Sunlight}} × 58
 * {{item|Essence of Eleum}} × 57
 * {{item|Mythril Ore}} × 56
-* {{item|Aegisalt Ore}} × 52
-* {{item|Ferozium Ore}} × 52
-* {{item|Violium Ore}} × 52
 * {{item|Crystal Shard}} × 48
 * {{item|Ectoplasm}} × 47
 * {{item|Galactica Singularity}} × 47

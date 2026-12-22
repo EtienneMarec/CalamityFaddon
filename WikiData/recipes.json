@@ -8822,6 +8822,108 @@
    "page": "Recipes_Ancient Manipulator_register.txt"
   },
   {
+   "result": "Hadopelagic Helmet",
+   "amount": 1,
+   "stations": [
+    "Ancient Manipulator"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Luminite Bar"
+     ],
+     "stack": 6
+    },
+    {
+     "items": [
+      "Abyss Bar"
+     ],
+     "stack": 7
+    },
+    {
+     "items": [
+      "Tarragon Bar"
+     ],
+     "stack": 3
+    },
+    {
+     "items": [
+      "Mollusk Husk"
+     ],
+     "stack": 10
+    }
+   ],
+   "page": "Recipes_Ancient Manipulator_register.txt"
+  },
+  {
+   "result": "Hadopelagic Body Armor",
+   "amount": 1,
+   "stations": [
+    "Ancient Manipulator"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Luminite Bar"
+     ],
+     "stack": 8
+    },
+    {
+     "items": [
+      "Abyss Bar"
+     ],
+     "stack": 10
+    },
+    {
+     "items": [
+      "Tarragon Bar"
+     ],
+     "stack": 4
+    },
+    {
+     "items": [
+      "Mollusk Husk"
+     ],
+     "stack": 14
+    }
+   ],
+   "page": "Recipes_Ancient Manipulator_register.txt"
+  },
+  {
+   "result": "Hadopelagic Greaves",
+   "amount": 1,
+   "stations": [
+    "Ancient Manipulator"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Luminite Bar"
+     ],
+     "stack": 6
+    },
+    {
+     "items": [
+      "Abyss Bar"
+     ],
+     "stack": 8
+    },
+    {
+     "items": [
+      "Tarragon Bar"
+     ],
+     "stack": 3
+    },
+    {
+     "items": [
+      "Mollusk Husk"
+     ],
+     "stack": 11
+    }
+   ],
+   "page": "Recipes_Ancient Manipulator_register.txt"
+  },
+  {
    "result": "Omega Blue Chestplate",
    "amount": 1,
    "stations": [
@@ -9938,7 +10040,7 @@
     },
     {
      "items": [
-      "Musket Undertaker",
+      "Musket",
       "The Undertaker"
      ],
      "stack": 1
@@ -34809,7 +34911,7 @@
     },
     {
      "items": [
-      "Sanctified Spark"
+      "Energy Staff"
      ],
      "stack": 1
     },
@@ -47083,6 +47185,108 @@
       "Ectoplasm"
      ],
      "stack": 5
+    }
+   ],
+   "page": "Recipes_Hardmode Anvil_register.txt"
+  },
+  {
+   "result": "Abyssal Helmet",
+   "amount": 1,
+   "stations": [
+    "Mythril Anvil"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Hallowed Bar"
+     ],
+     "stack": 7
+    },
+    {
+     "items": [
+      "Lumenyl"
+     ],
+     "stack": 6
+    },
+    {
+     "items": [
+      "Depth Cells"
+     ],
+     "stack": 9
+    },
+    {
+     "items": [
+      "Living Shard"
+     ],
+     "stack": 1
+    }
+   ],
+   "page": "Recipes_Hardmode Anvil_register.txt"
+  },
+  {
+   "result": "Abyssal Body Armor",
+   "amount": 1,
+   "stations": [
+    "Mythril Anvil"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Hallowed Bar"
+     ],
+     "stack": 10
+    },
+    {
+     "items": [
+      "Lumenyl"
+     ],
+     "stack": 8
+    },
+    {
+     "items": [
+      "Depth Cells"
+     ],
+     "stack": 12
+    },
+    {
+     "items": [
+      "Living Shard"
+     ],
+     "stack": 2
+    }
+   ],
+   "page": "Recipes_Hardmode Anvil_register.txt"
+  },
+  {
+   "result": "Abyssal Greaves",
+   "amount": 1,
+   "stations": [
+    "Mythril Anvil"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Hallowed Bar"
+     ],
+     "stack": 8
+    },
+    {
+     "items": [
+      "Lumenyl"
+     ],
+     "stack": 6
+    },
+    {
+     "items": [
+      "Depth Cells"
+     ],
+     "stack": 9
+    },
+    {
+     "items": [
+      "Living Shard"
+     ],
+     "stack": 2
     }
    ],
    "page": "Recipes_Hardmode Anvil_register.txt"
@@ -60042,6 +60246,22 @@
       "Shark Fin"
      ],
      "stack": 20
+    }
+   ],
+   "page": "Recipes_Iron Anvil_register.txt"
+  },
+  {
+   "result": "Ore Spawner Staff",
+   "amount": 1,
+   "stations": [
+    "Iron Anvil"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Antlion Bar"
+     ],
+     "stack": 10
     }
    ],
    "page": "Recipes_Iron Anvil_register.txt"

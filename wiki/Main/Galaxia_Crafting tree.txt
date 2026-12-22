@@ -103,10 +103,7 @@ Everything needed to craft '''[[Galaxia]]''', from the recipes of the game. The 
 * {{item|Essence of Sunlight}} × 8
 * {{item|Hallowed Bar}} × 8
 * {{item|Wood}} × 7
-* {{item|Aegisalt Ore}} × 6
 * {{item|Broken Hero Sword}} × 6
-* {{item|Ferozium Ore}} × 6
-* {{item|Violium Ore}} × 6
 * {{item|Bloom Stone}} × 5
 * {{item|Coral}} × 5
 * {{item|Forbidden Fragment}} × 5

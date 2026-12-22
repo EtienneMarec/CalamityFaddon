@@ -96,11 +96,8 @@ Everything needed to craft '''[[Nucleogenesis]]''', from the recipes of the game
 * {{item|Iron Ore}} × 9
 * {{item|Meteorite}} × 9
 * {{item|Phantoplasm}} × 8
-* {{item|Aegisalt Ore}} × 6
-* {{item|Ferozium Ore}} × 6
 * {{item|Pixie Dust}} × 6
 * {{item|Twisted Tendril}} × 6
-* {{item|Violium Ore}} × 6
 * {{item|Energy Orb}} × 5
 * {{item|Essence of Sunlight}} × 5
 * {{item|Eye of the Golem}} × 5

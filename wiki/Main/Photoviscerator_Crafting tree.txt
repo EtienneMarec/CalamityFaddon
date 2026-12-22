@@ -131,10 +131,7 @@ Everything needed to craft '''[[Photoviscerator]]''', from the recipes of the ga
 * {{item|Ruinous Soul}} × 4
 * {{item|Ectoplasm}} × 3
 * {{item|Exo Core}} × 3
-* {{item|Aegisalt Ore}} × 2
-* {{item|Ferozium Ore}} × 2
 * {{item|Phantoplasm}} × 2
-* {{item|Violium Ore}} × 2
 * {{item|Wood}} × 2
 * {{item|Eye of the Golem}} × 1
 * {{item|Flare Gun}} × 1

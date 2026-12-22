@@ -6603,6 +6603,17 @@ Type « Crafting material » et type2 « Covering » : `gen_items.py` en faisait
 - **[technique]** Pendant l'auto-test, les vers ne sont pas déclarés : Boss Checklist y cherche les records d'un monde qui n'existe pas. Vérifié en vraie partie (film).
 - `Guide:Mod progression` : ajout de nos boss, de Caelus, de The Void, du Taming et de Genesis à leur étape ; Noxus y devient Umbrus, comme sur les autres pages.
 
+### Recettes oubliées par les registres (22/12, les deux modes)
+
+- Armures Abyssal et Hadopelagic : leurs pages donnent les ingrédients de l'ensemble entier (25 Hallowed Bar, 20 Lumenyl, 30 Depth Cells, 5 Living Shard ;
+  20 Luminite Bar, 25 Abyss Bar, 10 Tarragon Bar, 35 Mollusk Husk), mais aucun registre n'avait les recettes. **[choix]** Partage entre les pièces (le corps en
+  prend le plus) et stations : Mythril Anvil et Ancient Manipulator, comme Fathom Swarmer et Omega Blue.
+- Ore Spawner Staff : « can be crafted with Antlion Bars ». **[choix]** 10 Antlion Bar à l'Iron Anvil.
+- Plasma Rifle : « Musket/The Undertaker » était lu « Musket Undertaker », la recette du wiki ne s'appliquait pas. Cosmic Immaterializer : le registre disait
+  Sanctified Spark, nom que Calamity a donné depuis à l'Energy Staff du wiki.
+- Laissés sans source : plaques et murs Reinforced (contenu retiré, `{{Historical content}}`) ; tables et établis Miracle, Hypermonolith, Stiriatic et Repaired
+  Shatterite (leurs blocs n'ont pas de page) ; Absolute Gel, Something et Essence of Absolute (cinq ingrédients sans page).
+
 ## 8 bis. Shortstrike (`tools/gen_shortstrike.py`, `Common/Shortstrike/`, page Shortstrike)
 
 - **[validé 22/10]** Système créé d'après la page : jauge de 100 points (1 point tous les 10 dégâts d'épée courte et par

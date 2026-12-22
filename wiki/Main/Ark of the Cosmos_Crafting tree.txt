@@ -96,9 +96,6 @@ Everything needed to craft '''[[Ark of the Cosmos]]''', from the recipes of the 
 * {{item|Luminite}} × 20
 * {{item|Essence of Chaos}} × 18
 * {{item|Wood}} × 17
-* {{item|Aegisalt Ore}} × 16
-* {{item|Ferozium Ore}} × 16
-* {{item|Violium Ore}} × 16
 * {{item|Ectoplasm}} × 13
 * {{item|Diamond}} × 10
 * {{item|Darksun Fragment}} × 8

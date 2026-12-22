@@ -52,10 +52,7 @@ Everything needed to craft '''[[Auric Tesla armor]]''', from the recipes of the 
 * {{item|Cryonic Ore}} × 63
 * {{item|Bloodstone Ore}} × 55
 * {{item|Luminite}} × 45
-* {{item|Aegisalt Ore}} × 42
-* {{item|Ferozium Ore}} × 42
 * {{item|Twisted Tendril}} × 42
-* {{item|Violium Ore}} × 42
 * {{item|Yharim Bar}} × 38
 * {{item|Ectoplasm}} × 35
 * {{item|Tarragon Ore}} × 35
@@ -140,10 +137,7 @@ Everything needed to craft '''[[Auric Tesla armor]]''', from the recipes of the 
 * {{item|Cryonic Ore}} × 255
 * {{item|Desert Feather}} × 240
 * {{item|Solar Veil}} × 240
-* {{item|Aegisalt Ore}} × 170
-* {{item|Ferozium Ore}} × 170
 * {{item|Twisted Tendril}} × 170
-* {{item|Violium Ore}} × 170
 * {{item|Hadarian Membrane}} × 120
 * {{item|Crystal Shard}} × 85
 * {{item|Essence of Eleum}} × 85
@@ -233,10 +227,7 @@ Everything needed to craft '''[[Auric Tesla armor]]''', from the recipes of the 
 * {{item|Desert Feather}} × 240
 * {{item|Solar Veil}} × 240
 * {{item|Cryonic Ore}} × 219
-* {{item|Aegisalt Ore}} × 146
-* {{item|Ferozium Ore}} × 146
 * {{item|Twisted Tendril}} × 146
-* {{item|Violium Ore}} × 146
 * {{item|Hadarian Membrane}} × 120
 * {{item|Crystal Shard}} × 73
 * {{item|Essence of Eleum}} × 73

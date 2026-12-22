@@ -77,10 +77,7 @@ Everything needed to craft '''[[Terratomere]]''', from the recipes of the game. 
 * {{item|Obsidian}} × 63
 * {{item|Demonite Ore}} × 60
 * {{item|Chlorophyte Ore}} × 48
-* {{item|Aegisalt Ore}} × 42
-* {{item|Ferozium Ore}} × 42
 * {{item|Twisted Tendril}} × 42
-* {{item|Violium Ore}} × 42
 * {{item|Aerialite Ore}} × 40
 * {{item|Gold Ore}} × 40
 * {{item|Silver Ore}} × 40

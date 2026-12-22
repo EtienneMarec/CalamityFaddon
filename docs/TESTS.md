@@ -3102,6 +3102,11 @@ Commande : `/wikievent hydrabots` (surface, de nuit de préférence).
 - [ ] Image d'un boss coupée ou trop grande : me dire lequel, je lui ferai un portrait.
 - [ ] Mourir contre un boss, option « Unique » des messages de disparition : Goozma = « Goozma goozed away. », Hive Mind = « The Filthy Mind has decided not to die today. »
 
+## 267. Recettes oubliées (22/12, les deux modes)
+
+- [ ] Recettes visibles chez le Guide : pièces Abyssal (avec un Lumenyl) et Hadopelagic (avec un Mollusk Husk), Ore Spawner Staff (avec un Antlion Bar), Plasma
+      Rifle avec un Musket ou un Undertaker, Cosmic Immaterializer avec un Energy Staff.
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (21/12) **Objets de Calamity cités sans page** (liens rouges les plus fréquents du wiki en ligne, venus des

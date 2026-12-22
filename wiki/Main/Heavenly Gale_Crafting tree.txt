@@ -175,8 +175,8 @@ Everything needed to craft '''[[Heavenly Gale]]''', from the recipes of the game
 * {{item|Vine}} × 150
 * {{item|Essence of Babil}} × 145
 * {{item|Rotten Matter}} × 125
+* {{item|Living Fire Block}} × 123
 * {{item|Broken Hero Sword}} × 119
-* {{item|Living Fire Block}} × 100
 * {{item|Prism Shard}} × 100
 * {{item|Essence of Sunlight}} × 97
 * {{item|Essence of Eleum}} × 83
@@ -206,6 +206,7 @@ Everything needed to craft '''[[Heavenly Gale]]''', from the recipes of the game
 * {{item|Endothermic Energy}} × 25
 * {{item|Nightmare Fuel}} × 25
 * {{item|Stone Block}} × 25
+* {{item|Ice Block}} × 23
 * {{item|Phantoplasm}} × 22
 * {{item|Bloom Stone}} × 20
 * {{item|Exoplasm}} × 20
@@ -227,15 +228,12 @@ Everything needed to craft '''[[Heavenly Gale]]''', from the recipes of the game
 * {{item|Ruinous Soul}} × 5
 * {{item|Terraprisma}} × 5
 * {{item|Exo Core}} × 3
-* {{item|Aegisalt Ore}} × 2
-* {{item|Ferozium Ore}} × 2
 * {{item|Hellwing Bow}} × 2
 * {{item|Shark Fin}} × 2
-* {{item|Violium Ore}} × 2
 * {{item|Dark Shard}} × 1
 * {{item|Desert Spirit Lamp}} × 1
 * {{item|Fallen Star}} × 1
-* {{item|Flaming Ice Bow}} × 1
+* {{item|Ice Bow}} × 1
 * {{item|Jungle Rose}} × 1
 * {{item|Light Shard}} × 1
 * {{item|Marrow}} × 1

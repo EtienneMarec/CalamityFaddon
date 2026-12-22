@@ -86,12 +86,9 @@ Everything needed to craft '''[[Elemental Disk]]''', from the recipes of the gam
 * {{item|Luminite}} × 20
 * {{item|Cryonic Ore}} × 15
 * {{item|Essence of Sunlight}} × 12
-* {{item|Aegisalt Ore}} × 10
 * {{item|Dark Shard}} × 10
-* {{item|Ferozium Ore}} × 10
 * {{item|Light Shard}} × 10
 * {{item|Rotten Chunk}} × 10
-* {{item|Violium Ore}} × 10
 * {{item|Fallen Star}} × 6
 * {{item|Crystal Shard}} × 5
 * {{item|Essence of Chaos}} × 5

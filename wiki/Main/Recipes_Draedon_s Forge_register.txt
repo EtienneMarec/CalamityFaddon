@@ -241,7 +241,7 @@
 | Ethereal Subjugator | 1
 | Cosmilamp | 1
 | Calamari's Lament | 1
-| Sanctified Spark | 1
+| Energy Staff | 1
 | Sirius | 1
 | Exoplasm | 20
 | Miracle Matter | 1

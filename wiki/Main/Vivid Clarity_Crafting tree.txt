@@ -220,9 +220,6 @@ Everything needed to craft '''[[Vivid Clarity]]''', from the recipes of the game
 * {{item|Wulfrum Bar}} × 80
 * {{item|Infected Armor Plating}} × 75
 * {{item|Prism Shard}} × 75
-* {{item|Aegisalt Ore}} × 62
-* {{item|Ferozium Ore}} × 62
-* {{item|Violium Ore}} × 62
 * {{item|Galactica Singularity}} × 58
 * {{item|Aureus Cell}} × 50
 * {{item|Tarragon Ore}} × 50

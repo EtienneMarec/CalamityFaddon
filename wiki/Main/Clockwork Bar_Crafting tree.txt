@@ -15,10 +15,7 @@ Everything needed to craft '''[[Clockwork Bar]]''', from the recipes of the game
 * {{item|Perennial Ore}} × 15
 * {{item|Abyss Ore}} × 12
 * {{item|Cryonic Ore}} × 9
-* {{item|Aegisalt Ore}} × 6
-* {{item|Ferozium Ore}} × 6
 * {{item|Twisted Tendril}} × 6
-* {{item|Violium Ore}} × 6
 * {{item|Ectoplasm}} × 5
 * {{item|Crystal Shard}} × 3
 * {{item|Essence of Eleum}} × 3

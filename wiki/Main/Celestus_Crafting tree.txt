@@ -182,9 +182,6 @@ Everything needed to craft '''[[Celestus]]''', from the recipes of the game. The
 * {{item|Meteorite}} × 15
 * {{item|Phantoplasm}} × 14
 * {{item|Forbidden Fragment}} × 13
-* {{item|Aegisalt Ore}} × 12
-* {{item|Ferozium Ore}} × 12
-* {{item|Violium Ore}} × 12
 * {{item|Dark Shard}} × 10
 * {{item|Light Shard}} × 10
 * {{item|Rotten Chunk}} × 10

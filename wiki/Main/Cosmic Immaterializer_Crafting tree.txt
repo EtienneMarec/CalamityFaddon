@@ -3,6 +3,25 @@ Everything needed to craft '''[[Cosmic Immaterializer]]''', from the recipes of 
 
 <div class="craft-tree">
 * {{item|Cosmic Immaterializer}} <small>([[Draedon's Forge]])</small>
+** {{item|Corvid Harbinger Staff}} × 1 <small>([[Cosmic Anvil]])</small>
+*** {{item|Raven Staff}} × 1
+*** {{item|Twisted Netherite Bar}} × 8
+**** {{item|Cosmilite Bar}} × 8 <small>([[Ancient Manipulator]])</small>
+***** {{item|Cosmilite Slag}} × 40
+**** {{item|Debris Ore}} × 40
+*** {{item|Endothermic Energy}} × 20
+*** {{item|Crystal of the Wicked}} × 5 <small>([[Ancient Manipulator]])</small>
+**** {{item|Shadow Scale}} / {{item|Tissue Sample}} × 250
+**** {{item|Rotten Matter}} / {{item|Blood Sample}} × 125
+**** {{item|Sparkle Slime Balloon}} × 250
+**** {{item|Ashes of Calamity}} × 1,275
+**** {{item|Astral Bar}} × 295 <small>([[Ancient Manipulator]])</small>
+***** {{item|Astral Ore}} × 590
+***** {{item|Stardust}} × 885 <small>([[Mythril Anvil]])</small>
+****** {{item|Compressed Mana}} × 177
+**** {{item|Terraprisma}} × 5
+**** {{item|Essence of Rend}} × 35
+** {{item|Ancient Ice Chunk}} × 1
 ** {{item|Elemental Axe}} × 1 <small>([[Ancient Manipulator]])</small>
 *** {{item|Blade Staff}} × 1
 *** {{item|Plantation Staff}} × 1 <small>([[Mythril Anvil]])</small>
@@ -24,6 +43,11 @@ Everything needed to craft '''[[Cosmic Immaterializer]]''', from the recipes of 
 *** {{item|Life Alloy}} × 5 <small>([[Life Alloy/Crafting tree|crafting tree]])</small>
 *** {{item|Luminite Bar}} × 5 <small>([[Ancient Manipulator]])</small>
 **** {{item|Luminite}} × 20
+** {{item|Dark Energy Staff}} × 1 <small>([[Ancient Manipulator]])</small>
+*** {{item|Energy Staff}} × 1
+*** {{item|Dark Plasma}} × 2
+*** {{item|Galactica Singularity}} × 5
+*** {{item|Crystal of the Wicked}} × 5 <small>(see above)</small>
 ** {{item|Ethereal Subjugator}} × 1 <small>([[Ancient Manipulator]])</small>
 *** {{item|Haunted Bar}} × 5 <small>([[Ancient Manipulator]])</small>
 **** {{item|Phantoplasm}} × 15
@@ -39,85 +63,113 @@ Everything needed to craft '''[[Cosmic Immaterializer]]''', from the recipes of 
 ***** {{item|Luminite}} × 75
 ** {{item|Cosmilamp}} × 1
 ** {{item|Calamari's Lament}} × 1
+** {{item|Energy Staff}} × 1
+** {{item|Sirius}} × 1 <small>([[Ancient Manipulator]])</small>
+*** {{item|Lumenyl}} × 5
+*** {{item|Ruinous Soul}} × 2
+*** {{item|Exodium Cluster}} × 12 <small>(see above)</small>
+*** {{item|Sun God Staff}} × 1 <small>([[Mythril Anvil]])</small>
+**** {{item|Sun Spirit Staff}} × 1 <small>([[Iron Anvil]])</small>
+***** {{item|Sandstone Brick}} × 20 <small>([[Furnace]])</small>
+****** {{item|Sand Block}} × 20
+***** {{item|Essence of Zot}} × 2
+***** {{item|Alloy Bar}} × 3 <small>([[Alloy Bar/Crafting tree|crafting tree]])</small>
+**** {{item|Essence of Sunlight}} × 5
+**** {{item|Soul of Sight}} × 3
+**** {{item|Soul of Might}} × 3
+**** {{item|Soul of Fright}} × 3
+** {{item|Exoplasm}} × 20
 ** {{item|Miracle Matter}} × 1 <small>([[Miracle Matter/Crafting tree|crafting tree]])</small>
 </div>
 '''Base materials'''
 <div class="craft-total">
+* {{item|Ashes of Calamity}} × 2,565
+* {{item|Astral Ore}} × 1,180
+* {{item|Shadow Scale}} × 500
+* {{item|Sparkle Slime Balloon}} × 500
 * {{item|Unholy Essence}} × 362
 * {{item|Charred Ore}} × 360
+* {{item|Compressed Mana}} × 359
 * {{item|Blood Orb}} × 300
+* {{item|Rotten Matter}} × 250
 * {{item|Frozen Hellstone}} × 189
-* {{item|Soul of Sight}} × 120
+* {{item|Luminite}} × 131
+* {{item|Soul of Sight}} × 123
 * {{item|Soul of Light}} × 105
 * {{item|Soul of Night}} × 105
+* {{item|Soul of Fright}} × 103
+* {{item|Soul of Might}} × 103
 * {{item|Soul of Flight}} × 100
-* {{item|Soul of Fright}} × 100
-* {{item|Soul of Might}} × 100
 * {{item|Soul of Plight}} × 100
-* {{item|Luminite}} × 95
 * {{item|Depth Cells}} × 75
-* {{item|Obsidian}} × 68
+* {{item|Essence of Rend}} × 75
+* {{item|Nebula Fragment}} × 74
+* {{item|Stardust Fragment}} × 74
+* {{item|Vortex Fragment}} × 74
+* {{item|Obsidian}} × 71
 * {{item|Chlorophyte Ore}} × 64
 * {{item|Perennial Ore}} × 55
+* {{item|Galactica Singularity}} × 53
 * {{item|Living Shard}} × 50
-* {{item|Nebula Fragment}} × 50
-* {{item|Stardust Fragment}} × 50
-* {{item|Vortex Fragment}} × 50
-* {{item|Galactica Singularity}} × 48
 * {{item|Abyss Ore}} × 44
+* {{item|Cosmilite Slag}} × 40
+* {{item|Debris Ore}} × 40
 * {{item|Hallowed Bar}} × 34
 * {{item|Cryonic Ore}} × 33
+* {{item|Aerialite Ore}} × 32
+* {{item|Gold Ore}} × 32
+* {{item|Silver Ore}} × 32
+* {{item|Endothermic Energy}} × 25
 * {{item|Glowing Mushroom}} × 25
+* {{item|Copper Ore}} × 24
+* {{item|Demonite Ore}} × 24
+* {{item|Hellstone}} × 24
+* {{item|Iron Ore}} × 24
+* {{item|Meteorite}} × 24
 * {{item|Twisted Tendril}} × 22
+* {{item|Essence of Sunlight}} × 21
 * {{item|Adamantite Ore}} × 20
-* {{item|Aerialite Ore}} × 20
-* {{item|Gold Ore}} × 20
+* {{item|Exoplasm}} × 20
 * {{item|Mythril Ore}} × 20
-* {{item|Silver Ore}} × 20
+* {{item|Sand Block}} × 20
 * {{item|Phantoplasm}} × 17
 * {{item|Essence of Eleum}} × 16
-* {{item|Essence of Sunlight}} × 16
-* {{item|Ashes of Calamity}} × 15
 * {{item|Cobalt Ore}} × 15
-* {{item|Copper Ore}} × 15
-* {{item|Demonite Ore}} × 15
-* {{item|Hellstone}} × 15
-* {{item|Iron Ore}} × 15
-* {{item|Meteorite}} × 15
-* {{item|Aegisalt Ore}} × 12
-* {{item|Ferozium Ore}} × 12
-* {{item|Violium Ore}} × 12
 * {{item|Crystal Shard}} × 11
 * {{item|Wood}} × 11
 * {{item|Essence of Myst}} × 10
+* {{item|Terraprisma}} × 10
 * {{item|Essence of Chaos}} × 9
+* {{item|Coral}} × 8
+* {{item|Parched Scale}} × 8
+* {{item|Seashell}} × 8
+* {{item|Starfish}} × 8
+* {{item|Wulfrum Bar}} × 8
+* {{item|Ruinous Soul}} × 7
 * {{item|Yharon Soul Fragment}} × 7
 * {{item|Broken Hero Sword}} × 5
-* {{item|Compressed Mana}} × 5
-* {{item|Coral}} × 5
 * {{item|Darksun Fragment}} × 5
-* {{item|Endothermic Energy}} × 5
 * {{item|Essence of Babil}} × 5
-* {{item|Essence of Rend}} × 5
 * {{item|Exo Prism}} × 5
 * {{item|Forbidden Fragment}} × 5
 * {{item|Frost Core}} × 5
 * {{item|Grandiose Gland}} × 5
+* {{item|Lumenyl}} × 5
 * {{item|Nightmare Fuel}} × 5
-* {{item|Parched Scale}} × 5
-* {{item|Ruinous Soul}} × 5
-* {{item|Seashell}} × 5
-* {{item|Starfish}} × 5
-* {{item|Wulfrum Bar}} × 5
 * {{item|Ectoplasm}} × 3
 * {{item|Exo Core}} × 3
 * {{item|Clay Block}} × 2
+* {{item|Dark Plasma}} × 2
+* {{item|Energy Staff}} × 2
+* {{item|Essence of Zot}} × 2
 * {{item|Lens}} × 2
+* {{item|Ancient Ice Chunk}} × 1
 * {{item|Black Lens}} × 1
 * {{item|Blade Staff}} × 1
 * {{item|Calamari's Lament}} × 1
 * {{item|Cosmilamp}} × 1
 * {{item|Profaned Guardian Trophy}} × 1
+* {{item|Raven Staff}} × 1
 * {{item|Yharim Bar}} × 1
 </div>
 <!-- End of the generated tree -->

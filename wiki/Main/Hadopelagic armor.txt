@@ -1,6 +1,6 @@
 {{Item infobox|imagebreak=yes|rare=12|type=Armor|type2=Crafting material|setbonus=Increases max movement speed and acceleration while underwater but you move slowly outside of water<br/>The armor's plates reduce damage taken by 15%<br/>The plates will only take damage if the damage taken is over 50<br/>After the armor has taken too much damage its armored plates will take 3 minutes to regenerate<br/>Reduces the damage caused by the pressure of the abyss while out of breath<br/>Greatly reduces breath loss in the abyss<br/>Grants immunity to the sulphurous waters|defense=100|sell={{value|0|72}} (set)
 | hardmode = yes
-| postml = yes}}'''Hadopelagic armor''' is a Godseeker Mode [[Covering]] set crafted from [[Luminite Bar|Luminite Bars]], [[Scoria Bar|Scoria Bars]], [[Uelibloom Bar|Uelibloom Bars]], and [[Mollusk Husk|Mollusk Husks]]. It requires 20 Luminite Bars, 25 Scoria Bars, 10 Uelibloom Bars, and 35 Mollusk Husks to craft one full set.
+| postml = yes}}'''Hadopelagic armor''' is a Godseeker Mode [[Covering]] set crafted from [[Luminite Bar|Luminite Bars]], [[Abyss Bar|Abyss Bars]], [[Tarragon Bar|Tarragon Bars]], and [[Mollusk Husk|Mollusk Husks]]. It requires 20 Luminite Bars, 25 Abyss Bars, 10 Tarragon Bars, and 35 Mollusk Husks to craft one full set.
 Abyssal armor
 It consists of the '''Hadopelagic Helmet''', '''Hadopelagic Body Armor,''' and '''Hadopelagic Greaves'''.
 

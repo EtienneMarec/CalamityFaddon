@@ -825,6 +825,30 @@
 }}<!--
 -->{{recipes/register
 | station = Mythril Anvil
+| result = Abyssal Helmet | amount = 1
+| Hallowed Bar | 7
+| Lumenyl | 6
+| Depth Cells | 9
+| Living Shard | 1
+}}<!--
+-->{{recipes/register
+| station = Mythril Anvil
+| result = Abyssal Body Armor | amount = 1
+| Hallowed Bar | 10
+| Lumenyl | 8
+| Depth Cells | 12
+| Living Shard | 2
+}}<!--
+-->{{recipes/register
+| station = Mythril Anvil
+| result = Abyssal Greaves | amount = 1
+| Hallowed Bar | 8
+| Lumenyl | 6
+| Depth Cells | 9
+| Living Shard | 2
+}}<!--
+-->{{recipes/register
+| station = Mythril Anvil
 | result = Fathom Swarmer Breastplate | amount = 1
 | Spider Breastplate | 1
 | Sea Remains | 12

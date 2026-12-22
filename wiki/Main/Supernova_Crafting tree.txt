@@ -207,11 +207,8 @@ Everything needed to craft '''[[Supernova]]''', from the recipes of the game. Th
 * {{item|Lemon 'nade}} × 3
 * {{item|Lumenyl}} × 3
 * {{item|Luminite}} × 3
-* {{item|Aegisalt Ore}} × 2
-* {{item|Ferozium Ore}} × 2
 * {{item|Nebula Fragment}} × 2
 * {{item|Stardust Fragment}} × 2
-* {{item|Violium Ore}} × 2
 * {{item|Vortex Fragment}} × 2
 * {{item|Profaned Guardian Trophy}} × 1
 * {{item|Profaned Nucleus}} × 1
@@ -430,11 +427,8 @@ Everything needed to craft '''[[Supernova]]''', from the recipes of the game. Th
 * {{item|Lemon}} × 3
 * {{item|Lumenyl}} × 3
 * {{item|Luminite}} × 3
-* {{item|Aegisalt Ore}} × 2
-* {{item|Ferozium Ore}} × 2
 * {{item|Nebula Fragment}} × 2
 * {{item|Stardust Fragment}} × 2
-* {{item|Violium Ore}} × 2
 * {{item|Vortex Fragment}} × 2
 * {{item|Profaned Guardian Trophy}} × 1
 * {{item|Profaned Nucleus}} × 1
