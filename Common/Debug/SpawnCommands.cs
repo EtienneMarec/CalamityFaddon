@@ -63,6 +63,12 @@ namespace CalamityFandom.Common.Debug
         {
             ["giant skeletons"] = () => Content.NPCs.Lot1203.GiantSkeletonEvent.Start(),
             ["ogswarm"] = () => Content.NPCs.Ogswarm.OgswarmEvent.Start(Math.Max(1, Content.NPCs.Ogswarm.OgswarmEvent.Unlocked)),
+            // King Slime counts as defeated from then on
+            ["jelly monsoon"] = () =>
+            {
+                NPC.downedSlimeKing = true;
+                Main.StartSlimeRain();
+            },
             // Baron Strait on the Ocean side nearest the player (without Duke Fishron)
             // Mechanical Horde: in The Exosphere (by day or night for the test)
             ["hydrabots"] = () => Common.Events.HydrabotsInvasion.Start(Main.LocalPlayer),

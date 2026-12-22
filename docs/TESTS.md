@@ -3038,6 +3038,11 @@ Commande : `/wikievent hydrabots` (surface, de nuit de préférence).
 - [ ] Frost Imp (Frozen Hell) : à sa troisième téléportation, la neige monte ; le tuer en moins de 20 s, sinon moitié de la vie et gel.
 - [ ] Charm Gar (pêche, Blood Moon après Providence) : quatre charges, puis une bombe qui te suit et éclate en huit.
 
+## 258. Nuit du 21/12 (18) : Jelly Monsoon
+
+- [ ] `/wikievent jelly monsoon` : des Dollarbobs, Golden Slimes et Mother Slimes tombent avec la pluie ; en Hardmode, des slimes d'Hardmode aussi.
+- [ ] Après Golem : un Chaos Slime lâche du Scoria Ore.
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (21/12) **Objets de Calamity cités sans page** (liens rouges les plus fréquents du wiki en ligne, venus des

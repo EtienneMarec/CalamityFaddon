@@ -1,8 +1,10 @@
 <big> ''"Slime is Gushing from the Sky!"'' </big>
 
-The '''Jelly Monsoon''' is a weather [[event]] added by the Calamity Mod. It has a 1/3,600 chance of occurring every frame (1/60 every second) once the [[King Slime]] has been defeated, or can be [[Summoning items|summoned]] manually through the use of an [[Overloaded Sludge]].
+The '''Jelly Monsoon''' is a weather [[event]] added by the Calamity Mod. In Calamity Faddon, it is the [[tgc:Slime Rain|Slime Rain]] of Terraria once the [[King Slime]] has been defeated: the slimes below fall with those of the rain, and more of them join as [[boss]]es are defeated.
 
 The event serves to act as an easier method of obtaining resources throughout progression by allowing the player to fight corresponding slimes.
+
+The [[Beetle Slime]], [[Cheese Slime]], [[Divine Slime]], [[Rust Slime]], [[Yharon Slime]], [[Exo Slime]], [[Slimaroz]], [[Natrisodic Slime]] and [[Esseric Slime]] are not in the mod yet.
 
 == Content ==
 {{biome

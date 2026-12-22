@@ -6451,7 +6451,7 @@ infobox ; rareté « C4 » (`RarityC4`) ; prix `{{value|0|0|0|0|5}}` : 5e pièce
   après Polterghast), et pendant la Solar Eclipse après The Devourer of Gods : Cuboid Curse, Depressed Cephalopod, Evil Animatronic, Rodent.tmod,
   Glitch, Tall Man, Crimson Kaiju, Blue Demon ; Green Demon après Leviathan (sans la Green Demon Head, à trancher). **[choix]** Poids 0,004 à 0,08.
 - Charm Gar : pêche pendant une Blood Moon après Providence ; **[choix]** une prise rare sur 6.
-- Toujours sans apparition : Chaos Slime et Accidated Slime (Jelly Monsoon), Cyber Draedon, Crown Jewel, Mastaba, Dollarbob, Mysterious Manager,
+- Toujours sans apparition : Cyber Draedon, Crown Jewel, Mastaba, Mysterious Manager,
   R.OST.
 - Deuxième lot : Everquartz (magie arc-en-ciel en chargeant), Glitch (7 corruptions au plus, en morceaux d'images de Terraria), Cuboid Curse et
   Frost Imp (IA à nous : téléportation, tirs, piliers de feu ou blizzard), Charm Gar (4 charges anticipées puis bombe), Blue Demon, Crimson Kaiju.
@@ -6474,6 +6474,14 @@ infobox ; rareté « C4 » (`RarityC4`) ; prix `{{value|0|0|0|0|5}}` : 5e pièce
 - **[technique]** `Template:NPC debuffs/dpl`, appelé par 36 pages de debuffs, n'existait pas sur le Fandom : écrit sur le modèle de `Item debuffs/dpl`
   (durée lue dans `duration` ou `debuffduration`, « ? » si la page n'en donne pas). Appels à des modèles absents retirés de 13 pages ; Dung Defender :
   le succès « Honour » (Hollow Knight) est retiré, il n'existe pas dans le mod.
+
+### Jelly Monsoon (22/12, `Common/Events/JellyMonsoon.cs`, dans tous les modes)
+
+- **[choix]** C'est la Slime Rain de Terraria une fois King Slime vaincu : toutes les 1,7 s, un slime de la liste de la page tombe près de chaque
+  joueur en surface (7 au plus autour de lui, pas dans un village). La liste s'allonge à chaque boss vaincu, comme sur la page.
+- Absents, car ils n'existent pas en jeu : Beetle, Cheese, Divine, Yharon, Exo, Rust, Natrisodic et Esseric Slime, Slimaroz.
+- Pas repris : 1 chance sur 3 600 par image (une pluie par minute en moyenne) et l'Overloaded Sludge qui la lance, car il appelle déjà The Slime
+  God. La page le dit. `/wikievent jelly monsoon` pour tester (King Slime compte alors comme vaincu dans ce monde).
 
 ## 8 bis. Shortstrike (`tools/gen_shortstrike.py`, `Common/Shortstrike/`, page Shortstrike)
 
