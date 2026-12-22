@@ -31,3 +31,6 @@ prints an `ERROR` line for whatever is drawn outside of its sprite, and what eac
 python tools/showcase/checks.py weapons checks.json
 python tools/showcase/record.py --scenes checks.json
 ```
+
+`icons.py` starts the game the same way and saves the inventory icon of every item of the mod (`Common/Debug/ItemIcons.cs`), used by
+`tools/miraheze_export.py` for the wiki pages of the items that have no picture.

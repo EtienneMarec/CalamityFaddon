@@ -6757,6 +6757,10 @@ infobox ; rareté « C4 » (`RarityC4`) ; prix `{{value|0|0|0|0|5}}` : 5e pièce
   nom à l'infobox, ce qui décalait toutes les lignes de butin (images cassées, quantités et chances mélangées, retour de
   l'utilisateur). Remplacé par `[[File:Amazon Prime.png|280px]]` ; même nettoyage sur Amazon (`[[[[File:...]]|280px]]`).
   Aucune autre page n'a de lien déséquilibré dans un champ d'infobox.
+- **[technique 22/12]** Objets sans image dans le dump (provisoires, trophées et masques générés...) : `tools/showcase/icons.py`
+  lance le jeu, qui dessine l'icône d'inventaire de chaque objet (teinte comprise, `Common/Debug/ItemIcons.cs`) dans
+  `miraheze/game_icons/`. L'export du wiki s'en sert en dernier recours, pour les objets cités par une page ; pas pour les textes
+  de lore, qui portent le nom de leur boss.
 
 ## 11. Addons (« community modifications », `reports/addons.md`) et sources de `OtherMods/`
 

@@ -38,6 +38,7 @@ OVERLAY = os.path.join(ROOT, "tools", "miraheze")
 OUT = os.path.join(ROOT, "miraheze")
 SPRITES = os.path.join(ROOT, "fandom_sprites")
 CUSTOM_SPRITES = os.path.join(ROOT, "wiki_sprites_custom")
+GAME_ICONS = os.path.join(OUT, "game_icons")  # tools/showcase/icons.py
 TERRARIA_SPRITES = os.path.join(ROOT, "terraria_sprites")  # tools/fetch_shared_files.py
 CASE_SPRITES = os.path.join(ROOT, "fandom_sprites_case")  # idem : homonymes à la casse près, écrasés par Windows
 COMMONS_SPRITES = os.path.join(ROOT, "fandom_commons_sprites")  # idem : dépôt commun de Fandom (Icon-stub.png...)
@@ -806,6 +807,17 @@ def mod_sprites(files, titles):
                     continue
             files[name] = os.path.relpath(png, ROOT).replace("\\", "/")
             added += 1
+    # Objets sans fichier à eux (image de Terraria teintée...) : icône dessinée par le jeu (tools/showcase/icons.py)
+    names = os.path.join(GAME_ICONS, "names.json")
+    if os.path.exists(names):
+        alltext = "\n".join(titles.values())
+        for cls, item in json.load(open(names, encoding="utf-8-sig")).items():
+            name = f"File:{norm(item)}.png"
+            # seulement les objets cités par une page (pas les objets de test), et pas les textes de lore, qui portent le
+            # nom de leur boss
+            if name not in files and item in alltext and not cls.startswith(("Lore", "Fandom", "Debug")):
+                files[name] = os.path.relpath(os.path.join(GAME_ICONS, cls + ".png"), ROOT).replace("\\", "/")
+                added += 1
     return added
 
 

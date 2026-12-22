@@ -222,6 +222,14 @@ namespace CalamityFandom.Common.Debug
             timer++;
             switch (step)
             {
+                case Step.Boot when loaded && Main.gameMenu && !Main.showSplash && timer > 120 && !string.IsNullOrEmpty(ItemIcons.Folder):
+                    var errors = new List<string>();
+                    int saved = ItemIcons.Save(ModContent.GetInstance<CalamityFandom>(), errors);
+                    foreach (string error in errors)
+                        Send('L', "ERROR " + error);
+                    Send('L', $"{saved} icons saved");
+                    Quit();
+                    break;
                 case Step.Boot when loaded && Main.gameMenu && !Main.showSplash && timer > 120:
                     MakePlayer();
                     Main.LoadWorlds();

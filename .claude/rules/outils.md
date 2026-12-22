@@ -45,6 +45,7 @@ python tools/fix_tgc_links.py                   # liens tgc: de wiki/ dont la ca
 python tools/check_infoboxes.py                 # infobox de wiki/ / vraies valeurs du jeu (exportées par l'auto-test) -> reports/infoboxes.md
 python tools/check_asset_paths.py               # chemins d'images et de sons du code qui ne mènent à aucun fichier
 python tools/showcase/record.py --scenes f.json # le jeu se lance et se filme seul (vidéos, GIF, revue visuelle) ; tools/showcase/README.md
+python tools/showcase/icons.py                  # icône en jeu de chaque objet -> miraheze/game_icons/ (pages sans image)
 python tools/selftest.py                        # serveur sans interface + Common/Debug/SelfTest.cs (jeu fermé :
                                                 # sinon TML003, le .tmod n'est pas réécrit et selftest.py refuse de tourner)
 ```
