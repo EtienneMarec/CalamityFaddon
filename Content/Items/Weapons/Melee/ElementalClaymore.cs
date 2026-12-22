@@ -29,6 +29,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
         {
             Item.width = Item.height = 54;
             Item.damage = 115;
+            Item.crit = 10;
             Item.DamageType = DamageClass.Melee;
             Item.useTime = Item.useAnimation = 19;
             Item.useStyle = ItemUseStyleID.Swing;

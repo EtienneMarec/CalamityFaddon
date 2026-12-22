@@ -1,7 +1,7 @@
 {{item infobox
 | type = Tool
 | damagetype = melee
-| pick = 50
+| pick = {{mode|50|59}}
 | axe = 30
 | auto = yes
 | damage = 13

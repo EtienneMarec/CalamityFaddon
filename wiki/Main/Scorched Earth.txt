@@ -4,7 +4,7 @@
 | type2 = Crafting material
 | damagetype = Ranged
 | damage = {{mode|500|550}}
-| use = 32
+| use = {{mode|32|60}}
 | knockback = {{mode|8.7|6.5}}
 | velocity = {{mode|12.6|15}}
 | tooltip = Fires a burst of four fuel-air rockets which explode into cluster bombs<br/>Each burst consumes two rockets each<br/>Burns your targets to a fine crisp

@@ -8,7 +8,7 @@
 | rare = 2
 | sell = {{value|0|0|40}}
 | auto = yes
-| use = 20
+| use = {{mode|20|17}}
 | velocity = {{mode|6|12}}
 | tooltip = Fires a string of opal strikes
 | proj = Opal Strike.png

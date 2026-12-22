@@ -223,7 +223,7 @@ namespace CalamityFandom.Content.NPCs.TheCauldron
         public override Color? GetAlpha(Color drawColor) => new Color(255, 150, 60) * NPC.Opacity;
     }
 
-    /// <summary>[choix] 60 HP, contact {{dv|22|44|52|58}}, 8 defense: flies at the player like an Eater of Souls.</summary>
+    /// <summary>Wiki: Burner.txt — [choix] 60 HP, contact {{dv|22|44|52|58}}, 8 defense: flies at the player like an Eater of Souls.</summary>
     public class Burner : MeltEnemy
     {
         protected override void Stats()
@@ -252,7 +252,7 @@ namespace CalamityFandom.Content.NPCs.TheCauldron
     }
 
     /// <summary>
-    /// [choix] 150 HP, contact {{dv|30|50|60|66}}, 2 defense. [technique] A single NPC: only its head hits and is hit, the
+    /// Wiki: Meltwyrm.txt — [choix] 150 HP, contact {{dv|30|50|60|66}}, 2 defense. [technique] A single NPC: only its head hits and is hit, the
     /// body is drawn along the path of the head.
     /// </summary>
     public class Meltwyrm : MeltEnemy

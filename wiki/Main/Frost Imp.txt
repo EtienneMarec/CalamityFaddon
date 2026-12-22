@@ -2,7 +2,7 @@
 | type = Enemy
 | ai = caster enemy AI
 | environment = Frozen Hell
-| life = {{dv|9,000|13,00}}
+| life = {{dv|9,000|13,000}}
 | damage = {{dv|100|200}}
 | defense = 40
 | knockback = {{dv|75%}}

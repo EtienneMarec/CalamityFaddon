@@ -352,7 +352,7 @@ namespace CalamityFandom.Content.NPCs.SkyAbyss
             Item.maxStack = 1;
             Item.makeNPC = ModContent.NPCType<BabySkylineSharkCritter>();
             Item.rare = ItemRarityID.White;
-            Item.value = Item.sellPrice(silver: 20);
+            Item.value = Item.sellPrice(gold: 20);
         }
 
         // "It can be tossed inside Sky Abyss"

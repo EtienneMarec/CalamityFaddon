@@ -44,7 +44,7 @@ namespace CalamityFandom.Content.Items.Tools
             Item.width = 42;
             Item.height = 40;
             Item.rare = ModContent.RarityType<BurnishedAuric>();
-            Item.value = Item.sellPrice(silver: 30, copper: 24);
+            Item.value = Item.sellPrice(gold: 30, silver: 24);
             Item.shootSpeed = 10f;
         }
 
@@ -81,7 +81,7 @@ namespace CalamityFandom.Content.Items.Tools
         {
             Item.damage = 465;
             Item.DamageType = DamageClass.Melee;
-            Item.pick = 250;
+            Item.pick = 280;
             Item.useAnimation = 15;
             Item.useTime = 2;
             Item.useStyle = ItemUseStyleID.Shoot;
@@ -94,7 +94,7 @@ namespace CalamityFandom.Content.Items.Tools
             Item.height = 36;
             Item.tileBoost = 2;
             Item.rare = ModContent.RarityType<BurnishedAuric>();
-            Item.value = Item.sellPrice(silver: 30, copper: 24);
+            Item.value = Item.sellPrice(gold: 30, silver: 24);
             Item.shoot = ModContent.ProjectileType<Projectiles.WikiBG.LargeFatherDrill>();
             Item.shootSpeed = 40f;
         }
@@ -123,7 +123,7 @@ namespace CalamityFandom.Content.Items.Tools
                 Item.useAnimation = 15;
                 Item.useTime = 2;
                 Item.shoot = ModContent.ProjectileType<Projectiles.WikiBG.LargeFatherDrill>();
-                Item.pick = 250;
+                Item.pick = 280;
                 Item.UseSound = SoundID.Item23;
             }
             return true;
@@ -152,7 +152,7 @@ namespace CalamityFandom.Content.Items.Pets
         protected override int PetType => ModContent.ProjectileType<Projectiles.Pets.MiniBocchi>();
         protected override int PetBuff => ModContent.BuffType<Buffs.MiniBocchiBuff>();
         protected override int Rarity => ModContent.RarityType<BurnishedAuric>();
-        protected override int SellCopper => 1200;
+        protected override int SellCopper => 120000;
     }
 }
 

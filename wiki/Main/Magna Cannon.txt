@@ -10,7 +10,7 @@
 | velocity = 12
 | rare = 2
 | sell = {{value|0|0|40}}
-| use = 32
+| use = {{mode|32|30}}
 | stack = 1
 | element1 = Magic
 }}

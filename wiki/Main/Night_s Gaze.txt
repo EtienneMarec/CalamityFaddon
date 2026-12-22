@@ -1,7 +1,7 @@
 {{item infobox	
 | type = Weapon
 | type2 = Crafting material
-| damage = 531
+| damage = {{mode|531|500}}
 | damagetype = Rogue
 | knockback = 1
 | stack = 1

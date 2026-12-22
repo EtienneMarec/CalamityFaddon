@@ -1,0 +1,108 @@
+using System;
+using System.Collections.Generic;
+using System.IO;
+using System.Linq;
+using System.Text.Json;
+using CalamityFandom.Common.Config;
+using CalamityMod.World;
+using Terraria;
+using Terraria.DataStructures;
+using Terraria.ID;
+using Terraria.ModLoader;
+
+namespace CalamityFandom.Common.Debug
+{
+    /// <summary>
+    /// Writes the real values of every item and NPC of this mod and of Calamity during the self-test, once every change has
+    /// been applied: tools/check_infoboxes.py compares them with the infoboxes of the wiki.
+    /// </summary>
+    public class ContentDump : ModSystem
+    {
+        public override void Load() => SelfTest.ExtraChecks.Add(_ => Write());
+
+        private static void Write()
+        {
+            string folder = Environment.GetEnvironmentVariable("CALFANDOM_DUMP");
+            if (string.IsNullOrEmpty(folder))
+                return;
+            var items = new List<object>();
+            foreach (ModItem mod in ModContent.GetContent<ModItem>().Where(i => Ours(i.Mod.Name)))
+            {
+                Item i = ContentSamples.ItemsByType[mod.Type];
+                items.Add(new
+                {
+                    mod = mod.Mod.Name, cls = mod.Name, name = i.Name, i.damage, use = i.useAnimation, i.useTime, i.reuseDelay, knockback = i.knockBack,
+                    crit = Crit(i), velocity = i.shootSpeed, i.mana, i.defense, rare = WikiRarity(i.rare), i.value, stack = i.maxStack,
+                    i.pick, axe = i.axe * 5, i.hammer, i.consumable, i.accessory, hidden = Modes.FullFandomHiding.HiddenItems.Contains(i.type), type = i.DamageType?.Name
+                });
+            }
+
+            var npcs = new List<object>();
+            bool revenge = CalamityWorld.revenge, death = CalamityWorld.death;
+            int gameMode = Main.GameMode;
+            try
+            {
+                foreach (ModNPC mod in ModContent.GetContent<ModNPC>().Where(n => Ours(n.Mod.Name)))
+                {
+                    var life = new List<int>();
+                    var damage = new List<int>();
+                    NPC npc = null;
+                    // Normal, Expert, Revengeance, Death: the order of {{dv}}
+                    for (int level = 0; level < 4; level++)
+                    {
+                        Main.GameMode = level == 0 ? GameModeID.Normal : GameModeID.Expert;
+                        CalamityWorld.revenge = level >= 2;
+                        CalamityWorld.death = level == 3;
+                        npc = new NPC();
+                        npc.SetDefaults(mod.Type, new NPCSpawnParams
+                        {
+                            gameModeData = Main.GameModeInfo,
+                            playerCountForMultiplayerDifficultyOverride = 1
+                        });
+                        life.Add(npc.lifeMax);
+                        damage.Add(npc.damage);
+                    }
+                    npcs.Add(new
+                    {
+                        mod = mod.Mod.Name, cls = mod.Name, name = npc.TypeName, life, damage, npc.defense, value = npc.value,
+                        kbResist = npc.knockBackResist, npc.boss
+                    });
+                }
+            }
+            finally
+            {
+                Main.GameMode = gameMode;
+                CalamityWorld.revenge = revenge;
+                CalamityWorld.death = death;
+            }
+            Directory.CreateDirectory(folder);
+            File.WriteAllText(Path.Combine(folder, $"ingame_{FandomMode.Current}.json"), JsonSerializer.Serialize(new { items, npcs }));
+        }
+
+        /// <summary>Critical strike chance shown in the tooltip without any equipment, the base 4% included.</summary>
+        private static float Crit(Item item)
+        {
+            try
+            {
+                float crit = item.crit + 4;
+                ItemLoader.ModifyWeaponCrit(item, Main.LocalPlayer, ref crit);
+                return crit;
+            }
+            catch (Exception)
+            {
+                return item.crit + 4; // needs a real player
+            }
+        }
+
+        /// <summary>Number of the rarity on the wiki (12 to 17: Calamity's rarities, whose real number depends on the loading order).</summary>
+        private static int WikiRarity(int rare)
+        {
+            for (int wiki = 12; wiki <= 17; wiki++)
+                if (WikiData.WikiStats.ResolveRarity(wiki) == rare)
+                    return wiki;
+            return rare;
+        }
+
+        private static bool Ours(string mod) => mod is "CalamityFandom" or "CalamityMod";
+    }
+}

@@ -36,6 +36,10 @@ MAX_SPRITE = 96  # au-delà, c'est une illustration du wiki, pas une icône d'ob
 BIG_DIFF = 48    # écart d'un canal (0-255) au-delà duquel un pixel est « nettement différent » (la compression WebP reste en dessous)
 
 
+# Objets que nous animons nous-mêmes alors que l'image du wiki est fixe : garder l'animation
+OWN_ANIMATION = {"PrimordialOre"}
+
+
 def ModClassClash(cls):
     """Une classe de Calamity du même nom recevrait l'image à notre place (TextureOverrides cherche d'abord Calamity)."""
     return os.path.exists(os.path.join(ROOT, "OtherMods", "CalamityModPublic", "Items")) and any(
@@ -253,7 +257,7 @@ def main():
         if not m:
             continue
         cls = m.group(1)
-        if cls in done or ModClassClash(cls):
+        if cls in done or ModClassClash(cls) or cls in OWN_ANIMATION:
             continue
         # Seulement les objets : pas les tuiles, PNJ, projectiles... (Flah, Hypercomputer), ni les classes abstraites
         decl = re.search(r"(abstract\s+)?class " + cls + r"\s*:\s*([\w.]+)", source)

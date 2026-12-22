@@ -2,9 +2,9 @@
 | type = Weapon
 | damagetype = Ranged
 | damage = 84
-| use = 33
+| use = {{mode|33|14}}
 | velocity = 7
-| knockback = 11
+| knockback = {{mode|11|0.8}}
 | tooltip = Using extra mass gained from collision with solid materials, it causes extra damage<br/>Fires a burst of unstable matter that does significant damage after striking a tile<br/>Before striking a tile, the matter pierces infinitely but deals little damage<br/>Current Charge: [CHARGE]
 | stack = 1
 | auto = yes

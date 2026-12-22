@@ -711,7 +711,7 @@ namespace CalamityFandom.Content.Items.SummonItems
             Item.useTime = Item.useAnimation = 45;
             Item.useStyle = ItemUseStyleID.HoldUp;
             Item.consumable = false;
-            Item.rare = ItemRarityID.Yellow;
+            Item.rare = ItemRarityID.Lime;
             Item.value = 0;
         }
 

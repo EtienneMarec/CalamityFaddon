@@ -2,7 +2,7 @@
 | environment = Surface
 | type = Enemy
 | ai = Wulfrum Pylon AI
-| life = {{dv|92|184}}
+| life = {{mode|{{dv|92|184}}|100}}
 | defense = 4
 | damage = 0
 | knockback = 100%

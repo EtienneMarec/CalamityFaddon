@@ -130,7 +130,8 @@ def main():
 def run(mode):
     print(f"===== mode {mode}")
     reports = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "reports")
-    env = dict(os.environ, CALFANDOM_SELFTEST="1", CALFANDOM_REPORTS=reports, CALFANDOM_MODE=mode)
+    env = dict(os.environ, CALFANDOM_SELFTEST="1", CALFANDOM_REPORTS=reports, CALFANDOM_MODE=mode,
+               CALFANDOM_DUMP=os.path.join(os.path.dirname(reports), "data"))
     # Lecture ligne à ligne : on arrête le serveur dès que le chargement du mod échoue (sinon il attendrait 10 minutes)
     proc = subprocess.Popen(
         ["dotnet", "tModLoader.dll", "-server", "-steamworkshopfolder", WORKSHOP],

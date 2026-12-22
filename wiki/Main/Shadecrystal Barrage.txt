@@ -4,13 +4,13 @@
 | tooltip = Summons rapid fire shadecrystals, can shoot two crystals at once
 | damage = 23
 | damagetype = magic
-| mana = 4
-| use = 6
-| knockback = 5.5
+| mana = {{mode|4|40}}
+| use = {{mode|6|14}}
+| knockback = {{mode|5.5|5}}
 | rare = 5
 | sell = {{value|0|7|20}}
 | auto = yes
-| velocity = 16
+| velocity = {{mode|16|2}}
 | stack = 1
 | debuff = Frostburn
 | debufftip = It's either really hot or really cold. Either way it REALLY hurts

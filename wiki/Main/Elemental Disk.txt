@@ -1,7 +1,7 @@
 {{item infobox	
 | type = Weapon
 | type2 = Crafting material
-| damage = 100
+| damage = {{mode|100|92}}
 | damagetype = Spy
 | knockback = 9
 | stack = 1
@@ -10,7 +10,7 @@
 | auto = yes
 | use = 14
 | tooltip = Throws a disk that has a chance to generate several disks if enemies are near it<br/>Stealth strikes fly slower but travel farther, pierce through enemies, and spawn extra disks more frequently
-| velocity = 13
+| velocity = {{mode|13|15}}
 | hardmode = yes
 | postml = yes
 | debuff = Elemental Mix

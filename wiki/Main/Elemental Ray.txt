@@ -9,7 +9,7 @@
 | use = 16
 | knockback = 7.5
 | tooltip = Casts four celestial beams near the player<br/>Solar beams explode on enemy hits<br/>Nebula beams sweeps a little bit over time<br/>Vortex beams act like fast lightning and electrify enemies on hit<br/>Stardust beams release small stars that home on enemy hits
-| mana = 18
+| mana = {{mode|18|30}}
 | auto = yes
 | stack = 1
 | hardmode = yes

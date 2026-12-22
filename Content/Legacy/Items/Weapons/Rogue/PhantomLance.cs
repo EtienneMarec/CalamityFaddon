@@ -32,7 +32,7 @@ namespace CalamityFandom.Content.Legacy.Items.Weapons.Rogue
             Item.useStyle = ItemUseStyleID.Swing;
             Item.noMelee = true;
             Item.noUseGraphic = true;
-            Item.value = Item.sellPrice(copper: 10);
+            Item.value = Item.sellPrice(silver: 10);
             Item.rare = ItemRarityID.Yellow;
             Item.useTime = Item.useAnimation = 22;
             Item.maxStack = 9999;

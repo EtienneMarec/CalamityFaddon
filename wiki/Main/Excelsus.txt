@@ -3,7 +3,7 @@
 | type = Weapon
 | type2 = Crafting material
 | damagetype = Melee
-| damage = 279
+| damage = {{mode|279|2080}}
 | tooltip = Fires a spread of spinning blades<br/>Summons laser fountains on hit
 | use = 14
 | knockback = 8

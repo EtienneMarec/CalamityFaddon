@@ -44,7 +44,7 @@ namespace CalamityFandom.Content.Items.Pets.Lot1130
         protected override int PetType => ModContent.ProjectileType<MicrobialCluster>();
         protected override int PetBuff => ModContent.BuffType<MicrobialClusterBuff>();
         protected override int Rarity => ItemRarityID.LightRed;
-        protected override int SellCopper => 20;
+        protected override int SellCopper => 2000;
     }
 
     /// <summary>Wiki: Suspicious Looking Chicken Nugget.txt — Nugget in its bubble, flying around the player.</summary>
@@ -115,7 +115,7 @@ namespace CalamityFandom.Content.Items.Pets.Lot1130
     public class Babilfish : WikiFishBag
     {
         protected override int Rarity => ItemRarityID.LightRed;
-        protected override int SellCopper => 10;
+        protected override int SellCopper => 1000;
 
         public override void ModifyItemLoot(ItemLoot itemLoot) => AddMaterial(itemLoot, "EssenceOfBabil", 5, 10);
 
@@ -134,7 +134,7 @@ namespace CalamityFandom.Content.Items.Pets.Lot1130
     public class ContusionFish : WikiFishBag
     {
         protected override int Rarity => ItemRarityID.Green;
-        protected override int SellCopper => 10;
+        protected override int SellCopper => 1000;
 
         public override void ModifyItemLoot(ItemLoot itemLoot) => Babilfish.AddMaterial(itemLoot, "EssenceOfRend", 5, 10);
     }
@@ -156,7 +156,7 @@ namespace CalamityFandom.Content.Items.Pets.Lot1130
     public class ShatteredCarp : WikiFishBag
     {
         protected override int Rarity => ItemRarityID.Lime;
-        protected override int SellCopper => 100;
+        protected override int SellCopper => 10000;
 
         public override void ModifyItemLoot(ItemLoot itemLoot) => Babilfish.AddMaterial(itemLoot, "ShatteriteOre", 2, 5);
     }

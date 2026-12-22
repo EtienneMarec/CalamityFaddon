@@ -23,6 +23,7 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from wiki_index import ROOT, has_mode, load_calamity_classes, pick_mode  # noqa: E402
 from gen_baseline import BASELINE, BASELINE_NAME, classes_at, sources_at  # noqa: E402
+from calamity_renames import load as load_renames  # noqa: E402
 
 OUT = os.path.join(ROOT, "WikiData", "stats.json")
 REPORT = os.path.join(ROOT, "reports", "stats.md")
@@ -76,11 +77,13 @@ def item_code(text):
         "shootSpeed": literal(text, r"\bItem\.shootSpeed\s*=\s*(\d+(?:\.\d+)?)f?\s*;"),
         "mana": literal(text, r"\bItem\.mana\s*=\s*(\d+)\s*;"),
         "defense": literal(text, r"\bItem\.defense\s*=\s*(\d+)\s*;"),
+        "pick": literal(text, r"\bItem\.pick\s*=\s*(\d+)\s*;"),
+        "hammer": literal(text, r"\bItem\.hammer\s*=\s*(\d+)\s*;"),
     }
 
 
 def npc_code(text):
-    life = literal(text, r"LifeMaxNERB\(\s*(\d+)") or literal(text, r"\bNPC\.lifeMax\s*=\s*(\d+)\s*;")
+    life = literal(text, r"LifeMaxNERB\(\s*(\d+)") or literal(text, r"\bNPC\.lifeMax\s*=\s*(?:[^;?\n]+\?\s*\d+\s*:\s*)?(\d+)\s*;")
     return {
         "life": life,
         "damage": literal(text, r"\bNPC\.damage\s*=\s*(\d+)\s*;"),
@@ -90,7 +93,8 @@ def npc_code(text):
 
 # Champ C# -> champ d'infobox du wiki
 ITEM_WIKI_FIELD = {"damage": "damage", "useAnimation": "use", "knockBack": "knockback", "crit": "critical",
-                   "shootSpeed": "velocity", "mana": "mana", "defense": "defense", "rare": "rare", "value": "sell"}
+                   "shootSpeed": "velocity", "mana": "mana", "defense": "defense", "rare": "rare", "value": "sell",
+                   "pick": "pick", "hammer": "hammer"}
 
 
 def item_value(k, raw):
@@ -133,6 +137,7 @@ def main():
     # Code de Calamity à l'abandon du wiki : une valeur du wiki identique n'est que « l'ancien Calamity »
     old_classes = classes_at(BASELINE)
     old_texts = sources_at(BASELINE, [path for _, path in old_classes.values()])
+    old_name = {r["new"]: r["old"] for r in load_renames() if r["new"] != r["old"]}  # classe renommée depuis
 
     items, npcs, full_items, full_npcs = {}, {}, {}, {}
     era, pending, decided, unverified, explicit = [], [], [], [], []
@@ -159,7 +164,7 @@ def main():
             if (kind == "ModItem") != box.startswith("item"):
                 continue
             text = open(os.path.join(ROOT, path), encoding="utf-8-sig", errors="replace").read()
-            old_text = old_texts.get(old_classes.get(cls, (None, None))[1])
+            old_text = old_texts.get(old_classes.get(cls, old_classes.get(old_name.get(cls), (None, None)))[1])
 
             def target_for(k, w, c, o):
                 """« full » (Full Fandom seulement) ou « all » (tous les modes) : voir docs/decisions.md."""
@@ -192,11 +197,17 @@ def main():
                     "shootSpeed": number(f.get("velocity")),
                     "mana": number(f.get("mana")),
                     "defense": number(f.get("defense")),
+                    # Puissance d'un outil : seulement si l'objet de Calamity en est un
+                    "pick": number(f.get("pick")) if code["pick"] else None,
+                    "hammer": number(f.get("hammer")) if code["hammer"] else None,
                     "rare": number(f.get("rare")),
                 }
                 # Stats de combat seulement pour ce qui se manie (les blocs ont un « use » sans intérêt)
-                combat = (page.get("type") or "").strip().lower() in ("weapon", "tool", "ammunition")
-                if not combat:
+                kind_of_item = (page.get("type") or "").strip().lower()
+                if kind_of_item == "covering" and code["damage"]:
+                    for k in ("useAnimation", "knockBack", "crit", "shootSpeed", "mana"):
+                        wiki[k] = None  # accessoire qui frappe (Mutated Truffle) : ses dégâts seulement
+                elif kind_of_item not in ("weapon", "tool", "ammunition"):
                     for k in ("damage", "useAnimation", "knockBack", "crit", "shootSpeed", "mana"):
                         wiki[k] = None
                 copper = sell_copper(f.get("sell"))

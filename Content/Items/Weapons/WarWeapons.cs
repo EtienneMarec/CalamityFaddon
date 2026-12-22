@@ -181,7 +181,7 @@ namespace CalamityFandom.Content.Items.Weapons.Rogue
             Item.UseSound = SoundID.Item1;
             Item.shoot = ModContent.ProjectileType<Projectiles.Rogue.WarglaiveProj>();
             Item.shootSpeed = 10f;
-            Item.value = Item.sellPrice(copper: 4);
+            Item.value = Item.sellPrice(silver: 4);
             Item.rare = ItemRarityID.Blue;
         }
 

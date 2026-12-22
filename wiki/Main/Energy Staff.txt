@@ -2,14 +2,14 @@
 |{{item infobox
 | type = Weapon
 | type2 = Crafting material
-| damage = 128
+| damage = {{mode|128|100}}
 | damagetype = Summon
 | knockback = 5
 | tooltip = Summons a profaned energy turret to fight for you
-| mana = 10
+| mana = {{mode|10|100}}
 | rare = 11
 | sell = {{value|0|22}}
-| use = 14
+| use = {{mode|14|30}}
 | auto = yes
 | stack = 1
 | hardmode = yes

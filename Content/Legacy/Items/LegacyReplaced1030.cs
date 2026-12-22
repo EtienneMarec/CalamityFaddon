@@ -252,7 +252,7 @@ namespace CalamityFandom.Content.Legacy.Items.Accessories
             Item.width = 28;
             Item.height = 24;
             Item.rare = ItemRarityID.Orange;
-            Item.value = Item.sellPrice(gold: 1);
+            Item.value = Item.sellPrice(platinum: 1);
             Item.defense = 3;
             Item.accessory = true;
         }

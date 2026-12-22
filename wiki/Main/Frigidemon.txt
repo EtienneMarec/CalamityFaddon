@@ -2,7 +2,7 @@
 | type = Enemy
 | ai = Flying Enemy AI
 | environment = Frozen Hell
-| life = {{dv|11,000|21,00}}
+| life = {{dv|11,000|21,000}}
 | damage = {{dv|200|360}}
 | defense = 26
 | knockback = {{dv|80%}}

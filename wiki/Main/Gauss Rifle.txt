@@ -1,10 +1,10 @@
 {{item infobox
 | type = Weapon
 | damagetype = Ranged
-| damage = 150
-| use = 32
-| velocity = 27
-| knockback = 30
+| damage = {{mode|150|69}}
+| use = {{mode|32|8}}
+| velocity = {{mode|27|7}}
+| knockback = {{mode|30|7}}
 | tooltip = A large and slow weapon, the concussive force of its projectiles do well in clearing large groups<br/>Fires a devastating high velocity blast with absurd knockback<br/>Current Charge: [CHARGE]
 | stack = 1
 | auto = yes

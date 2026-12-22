@@ -3,14 +3,14 @@
 | type = Weapon
 | type2 = Crafting material
 | damagetype = Ranged
-| damage = 56
+| damage = {{mode|56|36}}
 | knockback = 4
 | rare = 5
 | sell = {{value|0|7|20}}
 | stack = 1
 | auto = yes
 | velocity = 12
-| use = 25
+| use = {{mode|25|29}}
 | tooltip = Fires two arrows at once<br/>Converts wooden arrows into mist arrows
 | hardmode = yes
 | debuff = Glacial State

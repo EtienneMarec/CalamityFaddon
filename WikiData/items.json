@@ -3048,7 +3048,7 @@
    "height": 32,
    "frames": 1,
    "ticksPerFrame": 5,
-   "rare": 0,
+   "rare": -12,
    "maxStack": 9999,
    "value": 2250000
   },

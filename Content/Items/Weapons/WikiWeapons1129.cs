@@ -189,7 +189,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
             Item.UseSound = SoundID.Item1;
             Item.width = Item.height = 62;
             Item.rare = ItemRarityID.LightRed;
-            Item.value = Item.sellPrice(silver: 2, copper: 40);
+            Item.value = Item.sellPrice(gold: 2, silver: 40);
             Item.shoot = ModContent.ProjectileType<GelSlash>();
             Item.shootSpeed = 9f;
         }
@@ -299,7 +299,7 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
             Item.width = 18;
             Item.height = 15;
             Item.rare = ItemRarityID.Blue;
-            Item.value = Item.sellPrice(copper: 20);
+            Item.value = Item.sellPrice(silver: 20);
             Item.shoot = ModContent.ProjectileType<AntlionBurrower>();
         }
 
@@ -628,7 +628,7 @@ namespace CalamityFandom.Content.Items.Weapons.Magic
             Item.width = 36;
             Item.height = 34;
             Item.rare = ModContent.RarityType<BurnishedAuric>();
-            Item.value = Item.sellPrice(silver: 30, copper: 24);
+            Item.value = Item.sellPrice(gold: 30, silver: 24);
             Item.shoot = ProjectileID.Bomb;
             Item.shootSpeed = 5f;
         }

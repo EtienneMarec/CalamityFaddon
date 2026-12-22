@@ -6,7 +6,7 @@
 | hardmode = yes
 | postml = yes
 | epilogue = yes
-| knockback = 50
+| knockback = {{mode|50|14}}
 | velocity = 25
 | rare = 16
 | tooltip = Explodes on enemy hits

@@ -3,7 +3,7 @@
 |{{item infobox
 | type = Weapon
 | damagetype = Spy
-| damage = 1500
+| damage = {{mode|1500|2500}}
 | use = 14
 | velocity = 1
 | knockback = 4

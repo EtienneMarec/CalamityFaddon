@@ -4,9 +4,9 @@
 | damagetype = Magic
 | rare = 8
 | sell = {{value|0|16}}
-| damage = 50
+| damage = {{mode|50|74}}
 | velocity = 6
-| use = 24
+| use = {{mode|24|21}}
 | knockback = 4
 | mana = 10
 | tooltip = Casts an energy ray that splits into energy on enemies hits<br/>More energy is created the farther along the ray the enemy hit is

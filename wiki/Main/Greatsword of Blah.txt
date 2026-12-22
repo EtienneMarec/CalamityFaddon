@@ -3,11 +3,11 @@
 | type = Weapon
 | type2 = Crafting material
 | damagetype = Melee
-| damage = 138
+| damage = {{mode|138|700}}
 | auto = yes
 | use = 17
-| velocity = 6
-| knockback = 7
+| velocity = {{mode|6|5.5}}
+| knockback = {{mode|7|8}}
 | stack = 1
 | tooltip = A pale white sword from a forgotten land<br/>You can hear faint yet comforting whispers emanating from the blade<br/>'No matter where you may be you are never alone<br/>I shall always be at your side, my lord'<br/>Fires a rainbow blade that emits rainbow rain on death for a time
 | rare = 14

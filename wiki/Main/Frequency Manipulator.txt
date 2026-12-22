@@ -1,10 +1,10 @@
 {{item infobox
 | type = Weapon
 | damagetype = Spy
-| damage = 80
+| damage = {{mode|80|123}}
 | use = 55
 | velocity = 16
-| knockback = 5
+| knockback = {{mode|5|8}}
 | tooltip = A long device, used in the tuning of some rather... original machines.<br/>Swings a spear around and then throws it<br/>On collision, the spear releases a burst of homing energy<br/>Stealth strikes release more energy and explode on collision<br/>Current Charge: [CHARGE]
 | stack = 1
 | auto = yes

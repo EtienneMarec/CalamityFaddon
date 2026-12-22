@@ -20,6 +20,7 @@ namespace CalamityFandom.Content.Items.Tools
         protected abstract float Knockback { get; }
         protected abstract int Rare { get; }
         protected abstract int Sell { get; }
+        protected virtual int Crit => 0;
         protected virtual int TileBoost => 0;
         /// <summary>Dust emitted when hitting (-1: none).</summary>
         protected virtual int SwingDust => -1;
@@ -45,7 +46,8 @@ namespace CalamityFandom.Content.Items.Tools
             Item.tileBoost = TileBoost;
             Item.UseSound = SoundID.Item1;
             Item.rare = Rare;
-            Item.value = Sell * 5;
+            Item.crit = Crit;
+            Item.value = Sell;
         }
 
         public override void MeleeEffects(Player player, Rectangle hitbox)
@@ -143,6 +145,7 @@ namespace CalamityFandom.Content.Items.Tools
     {
         protected override int Hammer => 100;
         protected override int Damage => 70;
+        protected override int Crit => 25;
         protected override int Use => 19;
         protected override int ToolSpeed => 5;
         protected override float Knockback => 5f;
@@ -157,6 +160,7 @@ namespace CalamityFandom.Content.Items.Tools
     {
         protected override int AxeShown => 165;
         protected override int Damage => 60;
+        protected override int Crit => 16;
         protected override int Use => 19;
         protected override int ToolSpeed => 5;
         protected override float Knockback => 5f;

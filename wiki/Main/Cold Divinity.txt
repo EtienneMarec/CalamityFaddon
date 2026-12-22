@@ -5,7 +5,7 @@
 | damage = 48
 | mana = 10
 | knockback = 4.5
-| use = 24
+| use = {{mode|24|36}}
 | tooltip = Summons the power of the ancient ice castle<br/>For each minion slot used, you will gain an additional orbiting shield spike<br/>These spikes accelerate rapidly towards a nearby enemy to inflict heavy damage<br/>They take some time to regenerate after launching themselves at the target, however<br/>On right click, summons a duplicate ring around the targeted enemy, which slowly converges before exploding
 | buff = Cold Divinity (buff) | bufflink = no
 | bufftip = The magic of the ancient ice castle will aid you

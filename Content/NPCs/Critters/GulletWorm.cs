@@ -78,7 +78,7 @@ namespace CalamityFandom.Content.Items.Critters
             Item.height = 18;
             Item.bait = 120;
             Item.maxStack = 999;
-            Item.value = Item.sellPrice(silver: 10);
+            Item.value = Item.sellPrice(gold: 10);
             Item.rare = ItemRarityID.Orange;
         }
     }

@@ -2,7 +2,7 @@
 | type = Weapon
 | type2 = Crafting material
 | damagetype = Melee
-| damage = 150
+| damage = {{mode|150|100}}
 | debuff = Venom
 | debufftip = Losing life
 | debuffduration = 2.5 seconds (Contact)<br/>2 seconds (Projectile)
@@ -12,8 +12,8 @@
 | debuffduration3 = 5 seconds (Contact)<br/>3 seconds (Projectile)
 | debuffchance3 = 100%
 | use = 27
-| velocity = 16
-| knockback = 5.75
+| velocity = {{mode|16|12}}
+| knockback = {{mode|5.75|6}}
 | auto = yes
 | stack = 1
 | tooltip = Fires a bouncing caustic beam<br/>Inflicts poison and venom

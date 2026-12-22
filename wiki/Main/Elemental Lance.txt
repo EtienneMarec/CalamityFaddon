@@ -2,13 +2,13 @@
 | type = Weapon
 | type2 = Crafting material
 | damagetype = Melee
-| damage = 160
+| damage = {{mode|160|240}}
 | knockback = 9.5
 | rare = 11
 | sell = {{value|0|22}}
 | stack = 1
 | auto = yes
-| use = 30
+| use = {{mode|30|45}}
 | velocity = 12
 | tooltip = Rend the cosmos asunder!<br/>Fires a lance beam that splits multiple times as it travels
 | hardmode = yes

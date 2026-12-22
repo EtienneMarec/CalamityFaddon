@@ -2,7 +2,7 @@
 | type = Weapon
 | type2 = Crafting material
 | damagetype = melee
-| damage = 70
+| damage = {{mode|70|48}}
 | debuff = Poisoned
 | debufftip = Slowly losing life
 | debuffchance= 100%

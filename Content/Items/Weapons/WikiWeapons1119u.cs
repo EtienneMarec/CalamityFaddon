@@ -27,6 +27,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
         public override void SetDefaults()
         {
             Item.damage = 300;
+            Item.crit = 12;
             Item.DamageType = DamageClass.Melee;
             Item.useTime = Item.useAnimation = 8;
             Item.useStyle = ItemUseStyleID.Swing;
@@ -107,6 +108,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
         public override void SetDefaults()
         {
             Item.damage = 512;
+            Item.crit = 12;
             Item.DamageType = DamageClass.Melee;
             Item.useTime = Item.useAnimation = 25;
             Item.useStyle = ItemUseStyleID.Swing;

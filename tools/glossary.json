@@ -73,7 +73,12 @@
     "Magnificent Lightning Avian Trophy": "Dragonfolly Trophy",
     "The Magnificent Lightning Avian (Lore)": "The Dragonfolly"
   },
-  "nameOnly": {
+  "classOf": {
+  "_doc": "Classe décrite par une page dont le titre est le nom actuel d'une autre classe (Caustic Edge = Tainted Blade depuis le renommage de 2023) ou d'un groupe (22/12). Catégorie.Classe",
+  "Caustic Edge": "Items.Weapons.Melee.TaintedBlade",
+  "Signus, Envoy of the Devourer": "NPCs.Signus"
+ },
+ "nameOnly": {
   "_doc": "Nom d'une seule classe (PNJ) quand la page du wiki porte un autre nom mais que les objets liés gardent l'ancien (03/12)",
   "The Magnificent Lightning Avian": ["Dragonfolly", "Bumblefuck"],
     "Aether Valkyrie": ["NPCs.CloudElemental"]

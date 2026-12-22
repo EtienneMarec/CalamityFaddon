@@ -9,7 +9,7 @@
 | auto = yes
 | tooltip = Fires darklight blades that split on death
 | use = 35
-| velocity = 25
+| velocity = {{mode|25|2}}
 | hardmode = yes
 | debuff = Frostburn
 | debuffchance = 100%

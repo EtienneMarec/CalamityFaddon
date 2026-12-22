@@ -2,14 +2,14 @@
 | type = Weapon
 | type2 = Crafting material
 | damagetype = Ranged
-| damage = 28
+| damage = {{mode|28|30}}
 | knockback = 3.5
 | rare = 7
 | sell = {{value|0|12}}
 | stack = 1
 | auto = yes
 | velocity = 16
-| use = 26
+| use = {{mode|26|28}}
 | hardmode = yes
 | tooltip = Fires 4 arrows at once<br/>Fires 2 additional leaves
 | proj = Leaf (projectile).gif

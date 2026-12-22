@@ -4,11 +4,11 @@
 | auto = yes
 | damagetype = Ranged
 | tooltip = Laser weapon used by heavy infantry units in Yharim's army<br/>Current Charge: [CHARGE]
-| damage = 185
+| damage = {{mode|185|175}}
 | knockback = 4
 | rare = a
 | sell = {{value|0|24}}
-| use = 25
+| use = {{mode|25|30}}
 | velocity = 5
 | debuff = On Fire!
 | debuffchance = 100%

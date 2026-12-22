@@ -333,7 +333,7 @@ def main():
             "displayName": title,
             "page": page["file"],
             "width": w, "height": h, "frames": frames, "ticksPerFrame": ticks,
-            "rare": int(rare) if rare is not None and -1 <= rare <= 17 else 0,
+            "rare": int(rare) if rare is not None and -13 <= rare <= 17 else 0,
             "maxStack": int(min(max(stack or 9999, 1), 9999)),
             "value": copper * 5 if copper is not None else 0,
         })
@@ -505,7 +505,7 @@ def build_wings(index, used, loc):
         rare, copper = number(f.get("rare")), sell_copper(f.get("sell"))
         wings.append({
             "name": name, "displayName": title, "page": page["file"], "width": w, "height": h,
-            "rare": int(rare) if rare is not None and -1 <= rare <= 17 else 0,
+            "rare": int(rare) if rare is not None and -13 <= rare <= 17 else 0,
             "value": copper * 5 if copper is not None else 0,
             "horizontal": float(stats["horizontal"].group(1)), "acceleration": float(stats["acceleration"].group(1)),
             "flightTime": -1 if "infinity" in flight else int(float(flight)),

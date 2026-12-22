@@ -185,6 +185,27 @@ Une page corrigée ou créée l'est directement dans `wiki/` (notre wiki, `docs/
 - **[technique]** Segments de ver et variantes qui reprennent le nom d'un autre PNJ (`GetText("NPCs.XHead.DisplayName")`) :
   même ratio de vie que lui. Sans ça, la tête du Desert Scourge s'aligne sur la vie du segment suivant (5 000 PV sur
   350 000 en jeu, passe 1.6). Concerne aussi Aquatic Scourge, Devourer of Gods, Storm Weaver (Full Fandom), Profaned Energy.
+- **[technique 22/12]** `tools/check_infoboxes.py` compare les infobox aux vraies valeurs du jeu (exportées par l'auto-test).
+  Corrigé grâce à lui :
+  - **PV des boss sans dégâts de contact** (Empyreon, Mirage Mallah, The Starborn Moth, Bizhaarim, Hypnos) : Terraria ne met
+    pas à l'échelle un PNJ à 0 dégât, ils gardaient leurs PV du mode Normal en Expert et au-delà (`Common/NPCs/DifficultyScaling.cs`).
+    Dihydrogen Monoxide avait les PV et le contact de Hydrogen en Normal ; le corps du Yharim Worm suit sa tête.
+  - **Ennemis générés** : vie et dégâts de chaque difficulté lus dans le `{{dv}}` (avant : le double du Normal). La dernière
+    valeur donnée vaut pour les difficultés suivantes ; Master = 1,5 fois l'Expert **[choix]**.
+  - **Prix à trois nombres ou moins** : la première position de `{{value}}` est le platine (`{{value|0|15|00}}` = 15 or, pas
+    15 argent) : 30 objets. Outils de `WikiTools.cs` : prix multipliés deux fois par 5.
+  - Critiques oubliés (Astral Axe et Hammer, Digital Cheese Spear, Elemental Claymore, Gluelic Blade, Rox, The Archalis,
+    H.S Trident, Destinary) ; Large Father : pioche 280.
+  - **Classes renommées depuis 2022** : la règle « valeur de 2.0.1.005 → Full Fandom seulement » les manquait (ancien nom de
+    classe). Une cinquantaine d'armes (Tome of Fates, Terra Ray, Elemental Lance...) reprennent leurs stats de Calamity 2.2.2 en
+    Calamity++ ; les pages le disent avec `{{mode}}`.
+  - Pages mal associées (`tools/glossary.json` → `classOf`) : Caustic Edge = Tainted Blade (ses stats allaient à la True Caustic
+    Edge), Signus = `Signus` (elles allaient à la Cosmic Lantern).
+  - Puissance de pioche et de marteau des outils de Calamity appliquée, et dégâts des accessoires qui frappent (Infected Remote 234,
+    Mutated Truffle 1200) ; raretés Quest, Expert et Master (-11 à -13).
+- **[choix 22/12]** Coquilles des pages : Frigidemon et Province Pilferer 21 000 PV (« 21,00 »), Frost Imp 13 000 (« 13,00 »).
+- **[choix 22/12]** Laissé tel quel : la vitesse des projectiles (souvent répartie entre `extraUpdates` et `shootSpeed`), le prix de la
+  Demon Potion (1 or au lieu de 1 platine : elle tombe des slimes), Exo Avalon, Klepticoin et Miracle Coin (maximum du jeu).
 - **[choix]** Rareté du wiki : 0-11 vanilla, 12 Turquoise, 13 Pure Green, 14 Cosmic Purple, 15 Burnished Auric,
   16 Hot Pink, 17 Calamity Red ; rareté inventée (« C2 »...) → 0. Prix d'achat = prix de vente du wiki × 5.
 

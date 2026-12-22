@@ -32,7 +32,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
             Item.maxStack = 999;
             Item.shoot = ModContent.ProjectileType<WulfrumLeechDaggerProj>();
             Item.shootSpeed = 2f;
-            Item.value = Item.sellPrice(copper: 10);
+            Item.value = Item.sellPrice(silver: 10);
             Item.rare = ItemRarityID.Blue;
         }
 

@@ -9,7 +9,7 @@
 | sell = {{value|0|16}}
 | auto = yes
 | tooltip = Launches a variety of rockets
-| use = 21
+| use = {{mode|21|34}}
 | velocity = 13
 | hardmode = yes
 | debuff = Plague

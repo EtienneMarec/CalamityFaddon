@@ -8,7 +8,7 @@
 | damagetype = Melee
 | rare = 8
 | sell = {{value|0|16}}
-| velocity = 14
+| velocity = {{mode|14|27}}
 | stack = 1
 | debuff = Brimstone Flames
 | debufftip = Rapid health loss

@@ -2,7 +2,7 @@
 | type = Enemy
 | ai = Province Pilferer AI
 | environment = Bloody Corn Maze
-| life = {{dv|11,000|21,00}}
+| life = {{dv|11,000|21,000}}
 | damage = {{element|Stab}} {{dv|200|360}}
 | defense = 28
 | knockback = {{dv|100%}}

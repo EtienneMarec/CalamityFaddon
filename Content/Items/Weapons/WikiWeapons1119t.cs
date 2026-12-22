@@ -28,6 +28,7 @@ namespace CalamityFandom.Content.Items.Weapons.Rogue
         public override void SetDefaults()
         {
             Item.damage = 5656;
+            Item.crit = 21;
             Item.DamageType = ModContent.GetInstance<RogueDamageClass>();
             Item.useTime = Item.useAnimation = 70;
             Item.useStyle = ItemUseStyleID.Swing;

@@ -3,14 +3,14 @@
 | type = Weapon
 | auto = yes
 | damagetype = magic
-| damage = 14
-| mana = 8
+| damage = {{mode|14|16}}
+| mana = {{mode|8|7}}
 | tooltip = Fires a spray of water that drips extra trails of water
-| knockback = 2
-| velocity = 10
+| knockback = {{mode|2|1}}
+| velocity = {{mode|10|11}}
 | rare = 2
 | sell = {{value|0|0|40}}
-| use = 33
+| use = {{mode|33|20}}
 | stack = 1
 | element1 = Water
 }}

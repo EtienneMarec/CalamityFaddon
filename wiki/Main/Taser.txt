@@ -2,8 +2,8 @@
 | type = Weapon
 | damagetype = Ranged
 | damage = 998.2
-| use = 28
-| velocity = 15
+| use = {{mode|28|8}}
+| velocity = {{mode|15|6}}
 | knockback = 280
 | tooltip = A slow, simple electric weapon, meant only for low ranking guards.<br/>Shoots a hook that attaches to enemies and electrocutes them before returning<br/>Current Charge: [CHARGE]
 | debuff = Electrified

@@ -1,12 +1,12 @@
 {{item infobox
 | type = Ammunition
 | tooltip = Can hit up to three times<br/> Breaks into ice shards on last impact
-| damage = 10
+| damage = {{mode|10|9}}
 | damagetype = ranged
 | stack = 9999
 | knockback = 2
 | rare = 6
-| velocity = 5
+| velocity = {{mode|5|0.3}}
 | velocitymult = 4
 | consumable = yes
 | hardmode = yes

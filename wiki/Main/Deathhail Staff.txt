@@ -2,11 +2,11 @@
 |{{item infobox
 | type = Weapon
 | damagetype = Magic
-| damage = 328
-| use = 22
+| damage = {{mode|328|4100}}
+| use = {{mode|22|50}}
 | knockback = 4
 | stack = 1
-| mana = 16
+| mana = {{mode|16|50}}
 | velocity = 18
 | rare = 14
 | sell = {{value|0|28}}

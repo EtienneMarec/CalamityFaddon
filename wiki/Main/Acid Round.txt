@@ -1,7 +1,7 @@
 {{item infobox
 | type = Ammunition
 | consumable = yes
-| damage = 20
+| damage = {{mode|20|16}}
 | damagetype = ranged
 | stack = 9999
 | knockback = 1.5

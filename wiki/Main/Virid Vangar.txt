@@ -4,7 +4,7 @@
 | damage = 280
 | knockback = 5
 | mana = 10
-| use = 14
+| use = {{mode|14|24}}
 | tooltip = Summons a gar to float behind you<br/>The gar will slash at enemies in front of you, inflicting Poisoned
 | rare = 12
 | sell = {{value|0|24}}

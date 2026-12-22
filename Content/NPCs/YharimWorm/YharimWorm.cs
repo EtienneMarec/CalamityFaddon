@@ -148,7 +148,11 @@ namespace CalamityFandom.Content.NPCs.YharimWorm
             NPC.dontCountMe = true;
         }
 
-        public override void ApplyDifficultyAndPlayerScaling(int numPlayers, float balance, float bossAdjustment) => NPC.damage = Dv.Dv(420, 840, 1260, 1260);
+        public override void ApplyDifficultyAndPlayerScaling(int numPlayers, float balance, float bossAdjustment)
+        {
+            NPC.lifeMax = (int)(Dv.Dv(690000, 1380000, 2070000, 2070000) * balance);
+            NPC.damage = Dv.Dv(420, 840, 1260, 1260);
+        }
 
         public override bool CheckActive() => false;
 

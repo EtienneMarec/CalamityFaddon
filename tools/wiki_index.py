@@ -370,6 +370,9 @@ def main():
     cal_classes = load_calamity_classes()
     # Noms restés dans la localisation de Calamity sans classe derrière (objets retirés, ex. Beetle Juice) : ignorés,
     # sinon la page passerait pour « officielle » alors que l'objet est à porter
+    glossary = json.load(open(os.path.join(ROOT, "tools", "glossary.json"), encoding="utf-8"))
+    # Pages dont le titre est aujourd'hui le nom d'une autre classe (tools/glossary.json -> classOf)
+    forced = {norm(t): [tuple(c.rsplit(".", 1))] for t, c in glossary["classOf"].items() if not t.startswith("_")}
     cal_names = {name: kept for name, matches in load_calamity_names().items()
                  if (kept := [(cat, cls) for cat, cls in matches if cls in cal_classes])}
     sprites = {norm(os.path.splitext(f)[0]): f for f in os.listdir(SPRITES)}
@@ -396,7 +399,7 @@ def main():
             sprite = sprites.get(norm(title))
             if sprite:
                 page["sprite"] = sprite
-            matches = cal_names.get(norm(title), [])
+            matches = forced.get(norm(title)) or cal_names.get(norm(title), [])
             # Une page d'objet ne décrit qu'un objet, une page de PNJ qu'un PNJ (« Energy Orb » est aussi un projectile)
             box = page.get("infobox") or ""
             if box.startswith("item"):
@@ -423,7 +426,6 @@ def main():
                 attach_calamity(target, matches, cal_classes)
     # Renommages sans redirection, vérifiés à la main (tools/glossary.json → renames, ex. The Etomer ->
     # Triboluminescent Etomer) : la page n'est pas du nouveau contenu
-    glossary = json.load(open(os.path.join(ROOT, "tools", "glossary.json"), encoding="utf-8"))
     for old, new in glossary["renames"].items():
         matches = cal_names.get(norm(old), [])
         target = by_title.get(norm(new))

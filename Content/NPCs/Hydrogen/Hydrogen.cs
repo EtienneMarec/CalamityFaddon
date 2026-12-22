@@ -64,8 +64,8 @@ namespace CalamityFandom.Content.NPCs.Hydrogen
         {
             NPC.boss = true;
             NPC.width = NPC.height = 120;
-            NPC.lifeMax = 50000;
-            NPC.damage = 100;
+            NPC.lifeMax = LifeDv[0];
+            NPC.damage = ContactDv[0];
             NPC.defense = 24;
             NPC.knockBackResist = 0f;
             NPC.aiStyle = -1;

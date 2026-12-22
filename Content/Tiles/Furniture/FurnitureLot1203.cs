@@ -194,7 +194,7 @@ namespace CalamityFandom.Content.Tiles.Furniture
             Item.height = 16;
             Item.createTile = ModContent.TileType<PlagueTorchTile>();
             Item.placeStyle = 0;
-            Item.value = 5;
+            Item.value = Item.sellPrice(silver: 1);
             Item.holdStyle = ItemHoldStyleID.HoldFront;
         }
 

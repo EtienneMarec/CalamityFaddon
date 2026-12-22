@@ -5,8 +5,8 @@
 | stack = 9999
 | auto = yes
 | damagetype = Spy
-| damage = 90
-| knockback = 1
+| damage = {{mode|90|240}}
+| knockback = {{mode|1|12}}
 | debuff = Electrified
 | debufftip = You cannot move
 | debuffchance = 100%
@@ -16,7 +16,7 @@
 | tooltip = Throws a grenade that explodes into a burst of lightning<br/>Stealth strikes cause the grenade to leave an electrifying aura when it explodes
 | sell = {{value|0|0|20}}
 | use = 17
-| velocity = 12.5
+| velocity = {{mode|12.5|12}}
 | hardmode = yes
 | proj = Tesla Aura.gif
 | projcaption = Tesla Aura

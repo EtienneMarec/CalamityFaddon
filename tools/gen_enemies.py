@@ -83,6 +83,17 @@ def first_number(raw):
     return float(m.group(0).replace(",", "")) if m else None
 
 
+def by_difficulty(raw):
+    """Les quatre valeurs (normal, expert, revengeance, death) d'un {{dv}} ; la dernière donnée vaut pour les suivantes.
+    [] sans {{dv}} : Terraria garde alors sa mise à l'échelle habituelle."""
+    m = re.search(r"\{\{dv\|([^{}]+)\}\}", (raw or "").split("<br")[0])
+    parts = [p.strip().replace(",", "") for p in m.group(1).split("|")] if m else []
+    if len(parts) < 2 or not all(re.fullmatch(r"\d+(\.\d+)?", p) for p in parts):
+        return []
+    values = [int(float(p)) for p in parts[:4]]
+    return values + values[-1:] * (4 - len(values))
+
+
 def money_copper(raw):
     raw = raw or ""
     total = 0
@@ -159,7 +170,9 @@ def main():
             "width": w, "height": h, "frames": frames,
             "ai": ai_of(kind, f.get("ai"), text),
             "life": int(life),
+            "lifeDv": by_difficulty(f.get("life")),
             "damage": int(first_number(f.get("damage")) or 0),
+            "damageDv": by_difficulty(f.get("damage")),
             "defense": int(first_number(f.get("defense")) or 0),
             "knockBackResist": round(1.0 - resist, 3),
             "money": money_copper(f.get("money")),

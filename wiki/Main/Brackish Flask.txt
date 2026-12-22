@@ -1,14 +1,14 @@
 {{infobox wrapper
 |{{item infobox
 | type = Weapon
-| damage = 60
+| damage = {{mode|60|80}}
 | damagetype = Rogue
 | auto = yes
 | knockback = 6.5
 | use = 34
 | tooltip = Explodes into poisonous seawater blasts<br/>Stealth strikes summon a brackish spear spike
 | hardmode = yes
-| velocity = 12
+| velocity = {{mode|12|6}}
 | debuff = Venom
 | debuffchance = 100%
 | debuffduration = 5 seconds (Flask, Water)<br/>10 seconds (Spear)

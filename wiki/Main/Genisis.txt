@@ -3,14 +3,14 @@
 | type2= Crafting material
 | auto = yes
 | damagetype = magic
-| damage = 56
-| mana = 4
+| damage = {{mode|56|65}}
+| mana = {{mode|4|20}}
 | knockback = 1.50
 | tooltip = Fires a Y-shaped beam of destructive energy and a spread of lasers
 | rare = 10
 | velocity = 6
 | sell = {{value|0|20}}
-| use = 4
+| use = {{mode|4|5}}
 | stack = 1
 | hardmode = yes
 | postml = yes

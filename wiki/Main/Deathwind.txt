@@ -2,7 +2,7 @@
 |{{item infobox
 | type = Weapon
 | damagetype = Ranged
-| damage = 248
+| damage = {{mode|248|1500}}
 | knockback = 5
 | tooltip = Fires a spread of 4 arrows<br/>Wooden arrows are converted into nebula arrows
 | rare = 14
@@ -16,7 +16,7 @@
 | debufftip2 = Losing life
 | debuffduration2 = 3 seconds (Nebula Arrows)
 | auto = yes
-| use = 14
+| use = {{mode|14|45}}
 | stack = 1
 | velocity = 20
 | hardmode = yes

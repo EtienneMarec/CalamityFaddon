@@ -5,10 +5,10 @@
 | damagetype = Ranged
 | tooltip = Draedon's former pulse rifle, used in emergencies for creations which turned against him<br/>When the pulse hits a target it will arc to another nearby target<br/>Current Charge: [CHARGE]
 | damage = 1420
-| knockback = 0
+| knockback = {{mode|0|0.25}}
 | rare = a
 | sell = {{value|0|28}}
-| use = 35
+| use = {{mode|35|55}}
 | velocity = 5
 | hardmode = yes
 | postml = yes

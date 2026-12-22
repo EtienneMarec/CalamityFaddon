@@ -72,7 +72,7 @@ namespace CalamityFandom.Content.Items.Tools
             Item.noMelee = Item.noUseGraphic = true;
             Item.channel = true;
             Item.knockBack = 36f;
-            Item.crit = 22;
+            Item.crit = 18;
             Item.UseSound = SoundID.Item23;
             Item.width = 197;
             Item.height = 108;

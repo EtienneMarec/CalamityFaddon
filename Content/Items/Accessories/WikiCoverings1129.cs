@@ -149,7 +149,7 @@ namespace CalamityFandom.Content.Items.Accessories
     public class ExoGel : WikiCovering
     {
         protected override int Rarity => ItemRarityID.Expert;
-        protected override int SellCopper => 10000000;
+        protected override int SellCopper => 1000000;
 
         public override void SetDefaults()
         {

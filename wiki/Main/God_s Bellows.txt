@@ -1,14 +1,14 @@
 {{item infobox
 | type = Weapon
 | damagetype = ranged
-| damage = 80
+| damage = {{mode|80|115}}
 | knockback = 3.5
 | rare = 9
 | sell = {{value|0|19}}
 | stack = 1
 | auto = yes
-| use = 18
-| velocity = 9
+| use = {{mode|18|22}}
+| velocity = {{mode|9|8}}
 | tooltip = 70% chance to not consume gel
 | hardmode = yes
 | image2 = God's Bellows (tank).png

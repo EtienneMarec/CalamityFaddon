@@ -4,7 +4,7 @@
 | type = Boss
 | environment = The Underworld
 | ai = Sigmus, Envoy of the Devourer AI
-| life = {{dv|297,000|475,200|570,240}}
+| life = {{mode|{{dv|297,000|475,200|570,240}}|250000}}
 | defense = 60
 | knockback = 100
 | immune1 = Confused

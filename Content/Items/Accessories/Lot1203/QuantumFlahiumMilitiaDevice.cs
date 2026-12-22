@@ -17,7 +17,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1203
     public class QuantumFlahiumMilitiaDevice : WikiCovering
     {
         protected override int Rarity => ModContent.RarityType<HotPink>();
-        protected override int SellCopper => 10000;
+        protected override int SellCopper => 1000000;
 
         public override void UpdateAccessory(Player player, bool hideVisual)
         {

@@ -4,8 +4,8 @@
 | type2 = Crafting material
 | auto = yes
 | damagetype = melee
-| damage = 60
-| knockback = 7
+| damage = {{mode|60|100}}
+| knockback = {{mode|7|10}}
 | rare = 3
 | sell = {{value|0|0|80}}
 | use = 23

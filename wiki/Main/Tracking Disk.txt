@@ -3,7 +3,7 @@
 | damagetype = Spy
 | damage = 25
 | use = 41
-| velocity = 10
+| velocity = {{mode|10|8}}
 | knockback = 3
 | tooltip = A weapon that, as it flies, processes calculations and breaks<br/>Releases a flying disk that breaks<br/>Stealth strikes allow the disk to break faster<br/>Current Charge: [CHARGE]
 | stack = 1

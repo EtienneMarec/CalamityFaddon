@@ -2,14 +2,14 @@
 | type = Weapon
 | type2 = Crafting material
 | damagetype = Ranged
-| damage = 77
-| use = 14
+| damage = {{mode|77|94}}
+| use = {{mode|14|6}}
 | knockback = 3.5
 | auto = yes
 | stack = 1
 | tooltip = 90% chance to not consume gel<br/>Fires a spread of rainbow flames
 | rare = 11
-| velocity = 10
+| velocity = {{mode|10|9}}
 | sell = {{value|0|22}}
 | hardmode = yes
 | postml = yes

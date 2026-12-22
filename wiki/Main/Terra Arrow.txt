@@ -1,6 +1,6 @@
 {{item infobox
 | type = Ammunition
-| damage = 15
+| damage = {{mode|15|14}}
 | damagetype = Ranged
 | knockback = 1.5
 | stack = 9999

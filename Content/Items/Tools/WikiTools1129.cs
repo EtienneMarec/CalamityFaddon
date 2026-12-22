@@ -108,7 +108,7 @@ namespace CalamityFandom.Content.Items.Tools
         protected override int ToolSpeed => 4;
         protected override float Knockback => 6.5f;
         protected override int Rare => ItemRarityID.White;
-        protected override int Sell => 500000;
+        protected override int Sell => Item.sellPrice(gold: 50);
         protected override int TileBoost => 5;
     }
 
@@ -124,7 +124,7 @@ namespace CalamityFandom.Content.Items.Tools
         protected override int ToolSpeed => 12;
         protected override float Knockback => 10f;
         protected override int Rare => ModContent.RarityType<PureGreen>();
-        protected override int Sell => 80000;
+        protected override int Sell => Item.sellPrice(gold: 8);
 
         public override void SetDefaults()
         {
@@ -205,7 +205,7 @@ namespace CalamityFandom.Content.Items.Tools
             Item.noMelee = true;
             Item.UseSound = SoundID.Item1;
             Item.rare = ItemRarityID.Green;
-            Item.value = Item.sellPrice(copper: 40);
+            Item.value = Item.sellPrice(silver: 40);
             Item.shoot = ModContent.ProjectileType<Projectiles.WikiBJ.RomulusFisher>();
             Item.shootSpeed = 6f;
         }

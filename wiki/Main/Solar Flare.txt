@@ -1,7 +1,7 @@
 {{infobox wrapper
 |{{item infobox
 | type = Weapon
-| damage = 71
+| damage = {{mode|71|300}}
 | reach = 35
 | attduration = {{infinity}}
 | damagetype = melee

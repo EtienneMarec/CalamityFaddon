@@ -1,10 +1,10 @@
 {{item infobox
 | type = Weapon
 | damagetype = Melee
-| damage = 112
+| damage = {{mode|112|111}}
 | use = 17
-| velocity = 12
-| knockback = 7.5
+| velocity = {{mode|12|16}}
+| knockback = {{mode|7.5|9}}
 | auto = yes
 | stack = 1
 | tooltip = Fires blazing, hyper, and sunlight blades<br/>Gives the player the tyrant's fury buff on enemy hits<br/>This buff increases melee damage by 30% and melee crit chance by 10%

@@ -2938,6 +2938,14 @@ Créer un personnage avec ce nom
 - [ ] Sloome Totem : le joueur ressemble à Sloome (avant : invisible). Même correction : forme de frelon de l'armure Hornet
       Round et nom de joueur secret « YuH ».
 
+## 244. Nuit du 21/12 (4) : valeurs du jeu et des pages
+
+- [ ] En Expert ou plus, Empyreon (600 000 PV ; 725 000 en Revengeance) et Mirage Mallah (150 000 ; 175 000) ont les PV de leur page.
+- [ ] Un ennemi généré suit sa page en Expert : `/wikispawn Green Demon` a 30 000 PV (avant : 40 000).
+- [ ] Arctic Lacewing se vend 15 or ; Astral Axe 19 or (avant : 15 argent et 95 or).
+- [ ] Calamity++ : Tome of Fates à 63 dégâts, Terra Ray et Elemental Lance aux valeurs de Calamity 2.2.2. Full Fandom : 110 dégâts.
+- [ ] Large Father creuse la Frozen Hellstone.
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (21/12) **Objets de Calamity cités sans page** (liens rouges les plus fréquents du wiki en ligne, venus des

@@ -23,6 +23,8 @@ namespace CalamityFandom.Common.WikiData
             public float? ShootSpeed { get; set; }
             public int? Mana { get; set; }
             public int? Defense { get; set; }
+            public int? Pick { get; set; }
+            public int? Hammer { get; set; }
             public int? Rare { get; set; }
             public int? Value { get; set; }
         }
@@ -106,6 +108,8 @@ namespace CalamityFandom.Common.WikiData
             15 => ModContent.RarityType<BurnishedAuric>(),
             16 => ModContent.RarityType<HotPink>(),
             17 => ModContent.RarityType<CalamityRed>(),
+            // Quest, Expert and Master
+            -11 or -12 or -13 => wikiRare,
             _ => Math.Clamp(wikiRare, -1, 11),
         };
 
@@ -133,6 +137,10 @@ namespace CalamityFandom.Common.WikiData
                 item.mana = mana;
             if (stats.Defense is int defense)
                 item.defense = defense;
+            if (stats.Pick is int pick)
+                item.pick = pick;
+            if (stats.Hammer is int hammer)
+                item.hammer = hammer;
             if (stats.Rare is int rare)
                 item.rare = ResolveRarity(rare);
             if (stats.Value is int value)

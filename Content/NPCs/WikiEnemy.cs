@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using System.Text.Json;
+using CalamityFandom.Common.NPCs;
 using CalamityFandom.Common.WikiData;
 using CalamityMod;
 using Microsoft.Xna.Framework;
@@ -33,6 +34,9 @@ namespace CalamityFandom.Content.NPCs
             public string Ai { get; set; }
             public int Life { get; set; }
             public int Damage { get; set; }
+            /// <summary>Normal, Expert, Revengeance, Death: empty when the page gives a single value (vanilla scaling).</summary>
+            public int[] LifeDv { get; set; } = Array.Empty<int>();
+            public int[] DamageDv { get; set; } = Array.Empty<int>();
             public int Defense { get; set; }
             public float KnockBackResist { get; set; }
             public int Money { get; set; }
@@ -132,6 +136,19 @@ namespace CalamityFandom.Content.NPCs
                     AIType = NPCID.Zombie;
                     break;
             }
+        }
+
+        /// <summary>The page gives a value for each difficulty.</summary>
+        public bool HasOwnScaling => data.LifeDv.Length == 4 || data.DamageDv.Length == 4;
+
+        public override void ApplyDifficultyAndPlayerScaling(int numPlayers, float balance, float bossAdjustment)
+        {
+            // Master mode stays 1.5 times harder than Expert, as for the other enemies
+            float master = Main.masterMode ? 1.5f : 1f;
+            if (data.LifeDv.Length == 4)
+                NPC.lifeMax = Math.Max(1, (int)(DifficultyScaling.Pick(data.LifeDv) * master));
+            if (data.DamageDv.Length == 4)
+                NPC.damage = (int)(DifficultyScaling.Pick(data.DamageDv) * master);
         }
 
         public override void FindFrame(int frameHeight)

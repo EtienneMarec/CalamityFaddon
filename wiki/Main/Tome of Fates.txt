@@ -2,12 +2,12 @@
 | type = Weapon
 | type2 = Crafting material
 | damagetype = Magic
-| damage = 110
-| mana = 8
+| damage = {{mode|110|63}}
+| mana = {{mode|8|26}}
 | use = 20
 | critical = 7%
-| knockback = 3.5
-| velocity = 17
+| knockback = {{mode|3.5|5.5}}
+| velocity = {{mode|17|12}}
 | auto = yes
 | stack = 1
 | tooltip = Casts cosmic tentacles to spear your enemies<br/>Can randomly fire a brimstone tentacle for immense damage

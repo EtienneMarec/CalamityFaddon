@@ -5,9 +5,9 @@
 | rare = 11
 | sell = {{value|0|22}}
 | damage = 168
-| use = 10
+| use = {{mode|10|20}}
 | velocity = 14
-| knockback = 8.5
+| knockback = {{mode|8.5|2}}
 | tooltip = Don't underestimate the power of shivs<br/>Shoots a rainbow shiv that spawns additional shivs on hit<br/>Shortflurry attacks split into more beams and increase melee speed, DR, and defense by 15%
 | auto = yes
 | stack = 1

@@ -3,7 +3,7 @@
 | environment = Sulphurous Sea
 | ai = Flounder AI
 | damage = {{element|Poison}} {{dv|10|20}} (Contact)<br/>{{element|Poison}} {{dv|70|100}} (Sulphuric mist)
-| life = {{dv|40|80}}
+| life = {{mode|{{dv|40|80}}|60}}
 | defense = 15
 | knockback = {{dv|65%|68.5%}}
 | banner = yes

@@ -1,7 +1,7 @@
 {{infobox wrapper
 |{{item infobox
 | type = Weapon
-| damage = 24
+| damage = {{mode|24|18}}
 | damagetype = Summon
 | knockback = 2
 | use = 29

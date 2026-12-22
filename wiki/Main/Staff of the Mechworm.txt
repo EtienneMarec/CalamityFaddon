@@ -11,7 +11,7 @@
 | stack = 1
 | auto = yes
 | use = 9
-| velocity = 10
+| velocity = {{mode|10|8}}
 | tooltip = Summons an aerial mechworm to fight for you
 | buff = Mechworm (buff) | bufflink = no
 | bufftip = The mechworm will protect you

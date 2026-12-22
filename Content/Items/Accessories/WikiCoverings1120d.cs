@@ -113,7 +113,7 @@ namespace CalamityFandom.Content.Items.Accessories
     public class DreadBone : WikiCovering
     {
         protected override int Rarity => ItemRarityID.Green;
-        protected override int SellCopper => 6000;
+        protected override int SellCopper => 60000;
 
         public override void UpdateAccessory(Player player, bool hideVisual)
         {
@@ -129,7 +129,7 @@ namespace CalamityFandom.Content.Items.Accessories
     public class FancyFleshSkull : WikiCovering
     {
         protected override int Rarity => ItemRarityID.LightPurple;
-        protected override int SellCopper => 2000;
+        protected override int SellCopper => 20000;
 
         public override void UpdateAccessory(Player player, bool hideVisual)
         {

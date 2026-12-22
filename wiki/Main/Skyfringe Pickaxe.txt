@@ -1,5 +1,5 @@
 {{item infobox
-| pick = 75
+| pick = {{mode|75|105}}
 | type = Tool
 | damagetype = Melee
 | damage = 12

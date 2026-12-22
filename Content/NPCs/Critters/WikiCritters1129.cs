@@ -286,7 +286,7 @@ namespace CalamityFandom.Content.Items.Critters
         protected override int Critter => ModContent.NPCType<NPCs.Critters.ArcticLacewing>();
         protected override int Bait => 200;
         protected override int Rarity => ModContent.RarityType<BurnishedAuric>();
-        protected override int SellCopper => 1500;
+        protected override int SellCopper => 150000;
     }
 
     public class SnowFlyItem : WikiCritterItem
@@ -294,7 +294,7 @@ namespace CalamityFandom.Content.Items.Critters
         protected override int Critter => ModContent.NPCType<NPCs.Critters.SnowFly>();
         protected override int Bait => 90;
         protected override int Rarity => ModContent.RarityType<BurnishedAuric>();
-        protected override int SellCopper => 180;
+        protected override int SellCopper => 18000;
     }
 
     public class ScalyFootSnailItem : WikiCritterItem
@@ -302,7 +302,7 @@ namespace CalamityFandom.Content.Items.Critters
         protected override int Critter => ModContent.NPCType<NPCs.Critters.ScalyFootSnail>();
         protected override int Bait => 120;
         protected override int Rarity => ItemRarityID.Green;
-        protected override int SellCopper => 450;
+        protected override int SellCopper => 45000;
     }
 
     public class ShimmerSkimmerItem : WikiCritterItem
@@ -310,7 +310,7 @@ namespace CalamityFandom.Content.Items.Critters
         protected override int Critter => ModContent.NPCType<NPCs.Critters.ShimmerSkimmer>();
         protected override int Bait => 22;
         protected override int Rarity => ItemRarityID.Expert;
-        protected override int SellCopper => 4;
+        protected override int SellCopper => 400;
     }
 
     public class CrocodileHerringItem : WikiCritterItem
@@ -318,7 +318,7 @@ namespace CalamityFandom.Content.Items.Critters
         protected override int Critter => ModContent.NPCType<NPCs.Critters.CrocodileHerring>();
         protected override int Bait => 20;
         protected override int Rarity => ItemRarityID.Lime;
-        protected override int SellCopper => 600;
+        protected override int SellCopper => 60000;
     }
 
     public class MinnowsPrimeItem : WikiCritterItem
@@ -326,7 +326,7 @@ namespace CalamityFandom.Content.Items.Critters
         protected override int Critter => ModContent.NPCType<NPCs.Critters.MinnowsPrime>();
         protected override int Bait => 1;
         protected override int Rarity => ItemRarityID.Purple;
-        protected override int SellCopper => 1000;
+        protected override int SellCopper => 100000;
     }
 
     /// <summary>[choix] Caught Barocrab: no item page; value and rarity from its 2 gold and its loot (Green).</summary>

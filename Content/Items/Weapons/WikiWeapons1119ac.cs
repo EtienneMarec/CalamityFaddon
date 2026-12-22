@@ -35,6 +35,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
         public override void SetDefaults()
         {
             Item.damage = 120;
+            Item.crit = 11;
             Item.DamageType = DamageClass.Melee;
             Item.useTime = Item.useAnimation = 19;
             Item.useStyle = ItemUseStyleID.Shoot;
@@ -88,7 +89,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
             Item.width = 88;
             Item.height = 100;
             Item.rare = ModContent.RarityType<PureGreen>();
-            Item.value = Item.sellPrice(gold: 40);
+            Item.value = Item.sellPrice(gold: 50);
             Item.shoot = ModContent.ProjectileType<BlackPearl>();
             Item.shootSpeed = 30f;
         }

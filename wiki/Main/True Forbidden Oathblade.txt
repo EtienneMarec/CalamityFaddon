@@ -2,7 +2,7 @@
 | type = Weapon
 | type2 = Crafting material
 | damagetype = Melee
-| damage = 150
+| damage = {{mode|150|90}}
 | debuff = On Fire!
 | debufftip = Slowly losing life
 | debuffchance = 100%
@@ -13,7 +13,7 @@
 | debuffduration2 = 2.5 seconds (Contact)<br/>7.5 seconds (Crit)<br/>1.5 seconds (Projectiles)
 | use = 22
 | velocity = 3
-| knockback = 7.5
+| knockback = {{mode|7.5|5.5}}
 | element1 = Fire
 | element2 = Dark
 | element3 = Unholy

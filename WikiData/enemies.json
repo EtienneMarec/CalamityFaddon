@@ -10,7 +10,14 @@
    "frames": 1,
    "ai": "slime",
    "life": 300,
+   "lifeDv": [
+    300,
+    600,
+    600,
+    600
+   ],
    "damage": 50,
+   "damageDv": [],
    "defense": 25,
    "knockBackResist": 0.0,
    "money": 4000,
@@ -30,7 +37,19 @@
    "frames": 1,
    "ai": "slime",
    "life": 110,
+   "lifeDv": [
+    110,
+    175,
+    175,
+    175
+   ],
    "damage": 20,
+   "damageDv": [
+    20,
+    40,
+    40,
+    40
+   ],
    "defense": 12,
    "knockBackResist": 0.0,
    "money": 400,
@@ -52,7 +71,14 @@
    "frames": 1,
    "ai": "meteor",
    "life": 60,
+   "lifeDv": [
+    60,
+    120,
+    120,
+    120
+   ],
    "damage": 50,
+   "damageDv": [],
    "defense": 5,
    "knockBackResist": 0.4,
    "money": 500,
@@ -74,7 +100,19 @@
    "frames": 1,
    "ai": "fighter",
    "life": 5000,
+   "lifeDv": [
+    5000,
+    6000,
+    6000,
+    6000
+   ],
    "damage": 100,
+   "damageDv": [
+    100,
+    200,
+    200,
+    200
+   ],
    "defense": 10,
    "knockBackResist": 0.0,
    "money": 2000000,
@@ -96,7 +134,19 @@
    "frames": 1,
    "ai": "slime",
    "life": 14000,
+   "lifeDv": [
+    14000,
+    28000,
+    28000,
+    28000
+   ],
    "damage": 160,
+   "damageDv": [
+    160,
+    320,
+    320,
+    320
+   ],
    "defense": 60,
    "knockBackResist": 0.0,
    "money": 0,
@@ -118,7 +168,19 @@
    "frames": 1,
    "ai": "fighter",
    "life": 160,
+   "lifeDv": [
+    160,
+    320,
+    320,
+    320
+   ],
    "damage": 40,
+   "damageDv": [
+    40,
+    80,
+    80,
+    80
+   ],
    "defense": 5,
    "knockBackResist": 0.25,
    "money": 2000,
@@ -138,7 +200,19 @@
    "frames": 1,
    "ai": "fighter",
    "life": 450,
+   "lifeDv": [
+    450,
+    900,
+    900,
+    900
+   ],
    "damage": 35,
+   "damageDv": [
+    35,
+    70,
+    70,
+    70
+   ],
    "defense": 25,
    "knockBackResist": 0.0,
    "money": 10000,
@@ -160,7 +234,19 @@
    "frames": 1,
    "ai": "flier",
    "life": 120,
+   "lifeDv": [
+    120,
+    240,
+    240,
+    240
+   ],
    "damage": 32,
+   "damageDv": [
+    32,
+    64,
+    64,
+    64
+   ],
    "defense": 8,
    "knockBackResist": 0.6,
    "money": 200,
@@ -182,7 +268,19 @@
    "frames": 1,
    "ai": "unicorn",
    "life": 60,
+   "lifeDv": [
+    60,
+    120,
+    120,
+    120
+   ],
    "damage": 18,
+   "damageDv": [
+    18,
+    36,
+    36,
+    36
+   ],
    "defense": 4,
    "knockBackResist": 0.3,
    "money": 200,
@@ -202,7 +300,19 @@
    "frames": 1,
    "ai": "fighter",
    "life": 62300,
+   "lifeDv": [
+    62300,
+    94600,
+    94600,
+    94600
+   ],
    "damage": 2222,
+   "damageDv": [
+    2222,
+    3333,
+    4444,
+    5555
+   ],
    "defense": 20,
    "knockBackResist": 0.0,
    "money": 62300,
@@ -222,7 +332,19 @@
    "frames": 1,
    "ai": "unicorn",
    "life": 30,
+   "lifeDv": [
+    30,
+    60,
+    90,
+    90
+   ],
    "damage": 150,
+   "damageDv": [
+    150,
+    300,
+    450,
+    450
+   ],
    "defense": 8,
    "knockBackResist": 0.9,
    "money": 8500,
@@ -244,7 +366,14 @@
    "frames": 1,
    "ai": "slime",
    "life": 300,
+   "lifeDv": [
+    300,
+    600,
+    600,
+    600
+   ],
    "damage": 50,
+   "damageDv": [],
    "defense": 25,
    "knockBackResist": 0.0,
    "money": 4000,
@@ -264,7 +393,19 @@
    "frames": 1,
    "ai": "flier",
    "life": 65000,
+   "lifeDv": [
+    65000,
+    95000,
+    95000,
+    95000
+   ],
    "damage": 200,
+   "damageDv": [
+    200,
+    300,
+    300,
+    300
+   ],
    "defense": 45,
    "knockBackResist": 0.0,
    "money": 1000000,
@@ -284,7 +425,14 @@
    "frames": 1,
    "ai": "fighter",
    "life": 240000,
+   "lifeDv": [],
    "damage": 150,
+   "damageDv": [
+    150,
+    300,
+    300,
+    300
+   ],
    "defense": 0,
    "knockBackResist": 0.0,
    "money": 4500000,
@@ -304,7 +452,19 @@
    "frames": 1,
    "ai": "flier",
    "life": 7000,
+   "lifeDv": [
+    7000,
+    20000,
+    20000,
+    20000
+   ],
    "damage": 50,
+   "damageDv": [
+    50,
+    75,
+    75,
+    75
+   ],
    "defense": 10,
    "knockBackResist": 0.0,
    "money": 100,
@@ -326,7 +486,19 @@
    "frames": 1,
    "ai": "bat",
    "life": 1100,
+   "lifeDv": [
+    1100,
+    2000,
+    2000,
+    2000
+   ],
    "damage": 70,
+   "damageDv": [
+    70,
+    130,
+    130,
+    130
+   ],
    "defense": 12,
    "knockBackResist": 0.25,
    "money": 35000,
@@ -348,7 +520,19 @@
    "frames": 1,
    "ai": "slime",
    "life": 800,
+   "lifeDv": [
+    800,
+    1600,
+    1600,
+    1600
+   ],
    "damage": 70,
+   "damageDv": [
+    70,
+    140,
+    140,
+    140
+   ],
    "defense": 20,
    "knockBackResist": 0.0,
    "money": 2000,
@@ -370,7 +554,14 @@
    "frames": 1,
    "ai": "fighter",
    "life": 73000,
+   "lifeDv": [
+    73000,
+    100000,
+    100000,
+    100000
+   ],
    "damage": 0,
+   "damageDv": [],
    "defense": 35,
    "knockBackResist": 0.0,
    "money": 305000,
@@ -390,7 +581,9 @@
    "frames": 1,
    "ai": "flier",
    "life": 280,
+   "lifeDv": [],
    "damage": 0,
+   "damageDv": [],
    "defense": 10,
    "knockBackResist": 0.0,
    "money": 0,
@@ -410,7 +603,19 @@
    "frames": 1,
    "ai": "caster",
    "life": 3200,
+   "lifeDv": [
+    3200,
+    5600,
+    5600,
+    5600
+   ],
    "damage": 90,
+   "damageDv": [
+    90,
+    140,
+    140,
+    140
+   ],
    "defense": 10,
    "knockBackResist": 0.3,
    "money": 54000,
@@ -430,7 +635,14 @@
    "frames": 1,
    "ai": "fighter",
    "life": 3000,
+   "lifeDv": [
+    3000,
+    5000,
+    5000,
+    5000
+   ],
    "damage": 5,
+   "damageDv": [],
    "defense": 0,
    "knockBackResist": 0.0,
    "money": 12000,
@@ -450,7 +662,19 @@
    "frames": 1,
    "ai": "slime",
    "life": 2400,
+   "lifeDv": [
+    2400,
+    4800,
+    4800,
+    4800
+   ],
    "damage": 120,
+   "damageDv": [
+    120,
+    240,
+    240,
+    240
+   ],
    "defense": 37,
    "knockBackResist": 0.0,
    "money": 10000,
@@ -470,7 +694,19 @@
    "frames": 1,
    "ai": "fighter",
    "life": 1200,
+   "lifeDv": [
+    1200,
+    2900,
+    2900,
+    2900
+   ],
    "damage": 90,
+   "damageDv": [
+    90,
+    140,
+    140,
+    140
+   ],
    "defense": 25,
    "knockBackResist": 0.3,
    "money": 54000,
@@ -490,7 +726,14 @@
    "frames": 1,
    "ai": "harpy",
    "life": 5000,
+   "lifeDv": [
+    5000,
+    8000,
+    8000,
+    8000
+   ],
    "damage": 50,
+   "damageDv": [],
    "defense": 20,
    "knockBackResist": 0.0,
    "money": 15000,
@@ -512,7 +755,19 @@
    "frames": 1,
    "ai": "slime",
    "life": 500,
+   "lifeDv": [
+    500,
+    600,
+    750,
+    920
+   ],
    "damage": 30,
+   "damageDv": [
+    30,
+    35,
+    45,
+    60
+   ],
    "defense": 6,
    "knockBackResist": 0.0,
    "money": 6532,
@@ -532,7 +787,14 @@
    "frames": 1,
    "ai": "unicorn",
    "life": 12000,
+   "lifeDv": [
+    12000,
+    16000,
+    16000,
+    16000
+   ],
    "damage": 105,
+   "damageDv": [],
    "defense": 55,
    "knockBackResist": 0.0,
    "money": 5000,
@@ -554,7 +816,19 @@
    "frames": 1,
    "ai": "fighter",
    "life": 1600,
+   "lifeDv": [
+    1600,
+    3300,
+    3300,
+    3300
+   ],
    "damage": 100,
+   "damageDv": [
+    100,
+    200,
+    200,
+    200
+   ],
    "defense": 40,
    "knockBackResist": 0.2,
    "money": 52000,
@@ -574,7 +848,19 @@
    "frames": 1,
    "ai": "fighter",
    "life": 20000,
+   "lifeDv": [
+    20000,
+    40000,
+    40000,
+    40000
+   ],
    "damage": 150,
+   "damageDv": [
+    150,
+    300,
+    300,
+    300
+   ],
    "defense": 40,
    "knockBackResist": 0.0,
    "money": 15300000,
@@ -594,7 +880,19 @@
    "frames": 1,
    "ai": "fighter",
    "life": 22000,
+   "lifeDv": [
+    22000,
+    48000,
+    48000,
+    48000
+   ],
    "damage": 20,
+   "damageDv": [
+    20,
+    35,
+    35,
+    35
+   ],
    "defense": 60,
    "knockBackResist": 0.88,
    "money": 0,
@@ -614,7 +912,19 @@
    "frames": 1,
    "ai": "fighter",
    "life": 42000,
+   "lifeDv": [
+    42000,
+    64000,
+    64000,
+    64000
+   ],
    "damage": 100,
+   "damageDv": [
+    100,
+    200,
+    200,
+    200
+   ],
    "defense": 40,
    "knockBackResist": 0.15,
    "money": 15300000,
@@ -634,7 +944,19 @@
    "frames": 1,
    "ai": "fighter",
    "life": 175000,
+   "lifeDv": [
+    175000,
+    350000,
+    350000,
+    350000
+   ],
    "damage": 300,
+   "damageDv": [
+    300,
+    700,
+    700,
+    700
+   ],
    "defense": 100,
    "knockBackResist": 0.0,
    "money": 0,
@@ -654,7 +976,14 @@
    "frames": 1,
    "ai": "fighter",
    "life": 49000,
+   "lifeDv": [
+    49000,
+    98000,
+    98000,
+    98000
+   ],
    "damage": 0,
+   "damageDv": [],
    "defense": 65,
    "knockBackResist": 1.0,
    "money": 0,
@@ -674,7 +1003,19 @@
    "frames": 1,
    "ai": "fighter",
    "life": 21000,
+   "lifeDv": [
+    21000,
+    42000,
+    42000,
+    42000
+   ],
    "damage": 25,
+   "damageDv": [
+    25,
+    50,
+    50,
+    50
+   ],
    "defense": 40,
    "knockBackResist": 0.0,
    "money": 15300000,
@@ -694,7 +1035,19 @@
    "frames": 1,
    "ai": "fighter",
    "life": 18000,
+   "lifeDv": [
+    18000,
+    36000,
+    36000,
+    36000
+   ],
    "damage": 150,
+   "damageDv": [
+    150,
+    300,
+    300,
+    300
+   ],
    "defense": 50,
    "knockBackResist": 0.6,
    "money": 15300000,
@@ -714,7 +1067,14 @@
    "frames": 1,
    "ai": "unicorn",
    "life": 24000,
+   "lifeDv": [
+    24000,
+    32000,
+    32000,
+    32000
+   ],
    "damage": 420,
+   "damageDv": [],
    "defense": 110,
    "knockBackResist": 0.0,
    "money": 50000000,
@@ -734,7 +1094,19 @@
    "frames": 1,
    "ai": "slime",
    "life": 150,
+   "lifeDv": [
+    150,
+    735,
+    735,
+    735
+   ],
    "damage": 25,
+   "damageDv": [
+    25,
+    50,
+    50,
+    50
+   ],
    "defense": 4,
    "knockBackResist": 0.0,
    "money": 100,
@@ -756,7 +1128,19 @@
    "frames": 1,
    "ai": "flier",
    "life": 400,
+   "lifeDv": [
+    400,
+    600,
+    600,
+    600
+   ],
    "damage": 50,
+   "damageDv": [
+    50,
+    100,
+    100,
+    100
+   ],
    "defense": 16,
    "knockBackResist": 0.0,
    "money": 500,
@@ -778,7 +1162,19 @@
    "frames": 1,
    "ai": "flier",
    "life": 400,
+   "lifeDv": [
+    400,
+    600,
+    600,
+    600
+   ],
    "damage": 50,
+   "damageDv": [
+    50,
+    100,
+    100,
+    100
+   ],
    "defense": 16,
    "knockBackResist": 0.0,
    "money": 500,
@@ -800,7 +1196,19 @@
    "frames": 1,
    "ai": "flier",
    "life": 11000,
+   "lifeDv": [
+    11000,
+    21000,
+    21000,
+    21000
+   ],
    "damage": 200,
+   "damageDv": [
+    200,
+    360,
+    360,
+    360
+   ],
    "defense": 26,
    "knockBackResist": 0.2,
    "money": 100,
@@ -822,7 +1230,19 @@
    "frames": 1,
    "ai": "unicorn",
    "life": 30,
+   "lifeDv": [
+    30,
+    60,
+    90,
+    90
+   ],
    "damage": 150,
+   "damageDv": [
+    150,
+    300,
+    450,
+    450
+   ],
    "defense": 8,
    "knockBackResist": 0.9,
    "money": 8500,
@@ -844,7 +1264,19 @@
    "frames": 1,
    "ai": "caster",
    "life": 9000,
+   "lifeDv": [
+    9000,
+    13000,
+    13000,
+    13000
+   ],
    "damage": 100,
+   "damageDv": [
+    100,
+    200,
+    200,
+    200
+   ],
    "defense": 40,
    "knockBackResist": 0.25,
    "money": 200,
@@ -866,7 +1298,19 @@
    "frames": 1,
    "ai": "slime",
    "life": 10500,
+   "lifeDv": [
+    10500,
+    14700,
+    14700,
+    14700
+   ],
    "damage": 110,
+   "damageDv": [
+    110,
+    220,
+    220,
+    220
+   ],
    "defense": 30,
    "knockBackResist": 0.1,
    "money": 37500,
@@ -888,7 +1332,19 @@
    "frames": 1,
    "ai": "fighter",
    "life": 3000,
+   "lifeDv": [
+    3000,
+    5500,
+    5500,
+    5500
+   ],
    "damage": 50,
+   "damageDv": [
+    50,
+    90,
+    90,
+    90
+   ],
    "defense": 30,
    "knockBackResist": 0.0,
    "money": 150000,
@@ -908,7 +1364,14 @@
    "frames": 1,
    "ai": "fighter",
    "life": 5,
+   "lifeDv": [
+    5,
+    10,
+    10,
+    10
+   ],
    "damage": 0,
+   "damageDv": [],
    "defense": 0,
    "knockBackResist": 0.95,
    "money": 0,
@@ -928,7 +1391,19 @@
    "frames": 4,
    "ai": "fighter",
    "life": 20000,
+   "lifeDv": [
+    20000,
+    30000,
+    30000,
+    30000
+   ],
    "damage": 400,
+   "damageDv": [
+    400,
+    450,
+    500,
+    550
+   ],
    "defense": 4,
    "knockBackResist": 0.6,
    "money": 1000000,
@@ -948,7 +1423,19 @@
    "frames": 1,
    "ai": "fighter",
    "life": 150000,
+   "lifeDv": [
+    150000,
+    300000,
+    300000,
+    300000
+   ],
    "damage": 125,
+   "damageDv": [
+    125,
+    250,
+    250,
+    250
+   ],
    "defense": 35,
    "knockBackResist": 1.0,
    "money": 200000,
@@ -968,7 +1455,19 @@
    "frames": 1,
    "ai": "fighter",
    "life": 1200,
+   "lifeDv": [
+    1200,
+    2400,
+    2400,
+    2400
+   ],
    "damage": 200,
+   "damageDv": [
+    200,
+    400,
+    400,
+    400
+   ],
    "defense": 23,
    "knockBackResist": 0.25,
    "money": 1000,
@@ -990,7 +1489,19 @@
    "frames": 1,
    "ai": "slime",
    "life": 2400,
+   "lifeDv": [
+    2400,
+    4800,
+    4800,
+    4800
+   ],
    "damage": 260,
+   "damageDv": [
+    260,
+    520,
+    520,
+    520
+   ],
    "defense": 60,
    "knockBackResist": 0.0,
    "money": 10500,
@@ -1012,7 +1523,19 @@
    "frames": 1,
    "ai": "fighter",
    "life": 20,
+   "lifeDv": [
+    20,
+    40,
+    40,
+    40
+   ],
    "damage": 10,
+   "damageDv": [
+    10,
+    5,
+    5,
+    5
+   ],
    "defense": 0,
    "knockBackResist": 0.2,
    "money": 100,
@@ -1034,7 +1557,19 @@
    "frames": 1,
    "ai": "flier",
    "life": 5000,
+   "lifeDv": [
+    5000,
+    10000,
+    10000,
+    10000
+   ],
    "damage": 100,
+   "damageDv": [
+    100,
+    200,
+    200,
+    200
+   ],
    "defense": 15,
    "knockBackResist": 0.0,
    "money": 500,
@@ -1056,7 +1591,9 @@
    "frames": 1,
    "ai": "flier",
    "life": 999999,
+   "lifeDv": [],
    "damage": 0,
+   "damageDv": [],
    "defense": 100,
    "knockBackResist": 0.0,
    "money": 0,
@@ -1076,7 +1613,9 @@
    "frames": 1,
    "ai": "bat",
    "life": 1,
+   "lifeDv": [],
    "damage": 1,
+   "damageDv": [],
    "defense": 0,
    "knockBackResist": 1.0,
    "money": 0,
@@ -1096,7 +1635,14 @@
    "frames": 1,
    "ai": "fighter",
    "life": 2006,
+   "lifeDv": [
+    2006,
+    4012,
+    4012,
+    4012
+   ],
    "damage": 0,
+   "damageDv": [],
    "defense": 6,
    "knockBackResist": 0.0,
    "money": 5000,
@@ -1116,7 +1662,14 @@
    "frames": 1,
    "ai": "fighter",
    "life": 2000,
+   "lifeDv": [
+    2000,
+    5000,
+    5000,
+    5000
+   ],
    "damage": 20,
+   "damageDv": [],
    "defense": 10,
    "knockBackResist": 0.0,
    "money": 2,
@@ -1138,7 +1691,19 @@
    "frames": 1,
    "ai": "flier",
    "life": 450,
+   "lifeDv": [
+    450,
+    900,
+    900,
+    900
+   ],
    "damage": 50,
+   "damageDv": [
+    50,
+    100,
+    100,
+    100
+   ],
    "defense": 9,
    "knockBackResist": 0.0,
    "money": 600,
@@ -1160,7 +1725,19 @@
    "frames": 1,
    "ai": "flier",
    "life": 430,
+   "lifeDv": [
+    430,
+    860,
+    860,
+    860
+   ],
    "damage": 50,
+   "damageDv": [
+    50,
+    100,
+    100,
+    100
+   ],
    "defense": 20,
    "knockBackResist": 0.8,
    "money": 1000,
@@ -1182,7 +1759,19 @@
    "frames": 1,
    "ai": "slime",
    "life": 1500000,
+   "lifeDv": [
+    1500000,
+    2300000,
+    2300000,
+    2300000
+   ],
    "damage": 400,
+   "damageDv": [
+    400,
+    650,
+    900,
+    900
+   ],
    "defense": 150,
    "knockBackResist": 0.0,
    "money": 12050000,
@@ -1202,7 +1791,19 @@
    "frames": 1,
    "ai": "fighter",
    "life": 11000,
+   "lifeDv": [
+    11000,
+    21000,
+    21000,
+    21000
+   ],
    "damage": 200,
+   "damageDv": [
+    200,
+    360,
+    360,
+    360
+   ],
    "defense": 28,
    "knockBackResist": 0.0,
    "money": 100,
@@ -1222,7 +1823,9 @@
    "frames": 1,
    "ai": "unicorn",
    "life": 340000,
+   "lifeDv": [],
    "damage": 720,
+   "damageDv": [],
    "defense": 0,
    "knockBackResist": 1.0,
    "money": 0,
@@ -1242,7 +1845,19 @@
    "frames": 1,
    "ai": "fighter",
    "life": 900,
+   "lifeDv": [
+    900,
+    1200,
+    1200,
+    1200
+   ],
    "damage": 100,
+   "damageDv": [
+    100,
+    200,
+    200,
+    200
+   ],
    "defense": 15,
    "knockBackResist": 0.5,
    "money": 66600,
@@ -1262,7 +1877,19 @@
    "frames": 1,
    "ai": "tortoise",
    "life": 580,
+   "lifeDv": [
+    580,
+    1160,
+    1160,
+    1160
+   ],
    "damage": 70,
+   "damageDv": [
+    70,
+    140,
+    140,
+    140
+   ],
    "defense": 30,
    "knockBackResist": 0.2,
    "money": 1500,
@@ -1284,7 +1911,19 @@
    "frames": 1,
    "ai": "slime",
    "life": 18000,
+   "lifeDv": [
+    18000,
+    32000,
+    46000,
+    46000
+   ],
    "damage": 140,
+   "damageDv": [
+    140,
+    220,
+    280,
+    280
+   ],
    "defense": 80,
    "knockBackResist": 0.0,
    "money": 10000000,
@@ -1306,7 +1945,19 @@
    "frames": 1,
    "ai": "flier",
    "life": 900,
+   "lifeDv": [
+    900,
+    1800,
+    1800,
+    1800
+   ],
    "damage": 100,
+   "damageDv": [
+    100,
+    200,
+    200,
+    200
+   ],
    "defense": 40,
    "knockBackResist": 0.0,
    "money": 50000,
@@ -1328,7 +1979,19 @@
    "frames": 1,
    "ai": "slime",
    "life": 100,
+   "lifeDv": [
+    100,
+    155,
+    155,
+    155
+   ],
    "damage": 16,
+   "damageDv": [
+    16,
+    32,
+    32,
+    32
+   ],
    "defense": 8,
    "knockBackResist": 0.0,
    "money": 200,
@@ -1350,7 +2013,19 @@
    "frames": 1,
    "ai": "fighter",
    "life": 24000,
+   "lifeDv": [
+    24000,
+    36000,
+    48000,
+    60000
+   ],
    "damage": 140,
+   "damageDv": [
+    140,
+    220,
+    280,
+    340
+   ],
    "defense": 60,
    "knockBackResist": 0.0,
    "money": 5000000,
@@ -1372,7 +2047,19 @@
    "frames": 1,
    "ai": "bat",
    "life": 200,
+   "lifeDv": [
+    200,
+    400,
+    400,
+    400
+   ],
    "damage": 35,
+   "damageDv": [
+    35,
+    70,
+    70,
+    70
+   ],
    "defense": 10,
    "knockBackResist": 0.65,
    "money": 500,
@@ -1394,7 +2081,14 @@
    "frames": 1,
    "ai": "fighter",
    "life": 6000,
+   "lifeDv": [
+    6000,
+    8800,
+    8800,
+    8800
+   ],
    "damage": 0,
+   "damageDv": [],
    "defense": 12,
    "knockBackResist": 0.0,
    "money": 1050000,
@@ -1414,7 +2108,14 @@
    "frames": 1,
    "ai": "flier",
    "life": 320022,
+   "lifeDv": [
+    320022,
+    522220,
+    522220,
+    522220
+   ],
    "damage": 222,
+   "damageDv": [],
    "defense": 100,
    "knockBackResist": 0.0,
    "money": 220000,
@@ -1436,7 +2137,19 @@
    "frames": 1,
    "ai": "slime",
    "life": 600,
+   "lifeDv": [
+    600,
+    1200,
+    1200,
+    1200
+   ],
    "damage": 90,
+   "damageDv": [
+    90,
+    180,
+    180,
+    180
+   ],
    "defense": 18,
    "knockBackResist": 0.0,
    "money": 100,
@@ -1458,7 +2171,19 @@
    "frames": 1,
    "ai": "fighter",
    "life": 350,
+   "lifeDv": [
+    350,
+    700,
+    700,
+    700
+   ],
    "damage": 30,
+   "damageDv": [
+    30,
+    70,
+    70,
+    70
+   ],
    "defense": 10,
    "knockBackResist": 0.0,
    "money": 5050,
@@ -1480,7 +2205,19 @@
    "frames": 1,
    "ai": "slime",
    "life": 12,
+   "lifeDv": [
+    12,
+    24,
+    24,
+    24
+   ],
    "damage": 8,
+   "damageDv": [
+    8,
+    16,
+    16,
+    16
+   ],
    "defense": 2,
    "knockBackResist": 0.0,
    "money": 30,

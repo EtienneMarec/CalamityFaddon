@@ -88,7 +88,7 @@ namespace CalamityFandom.Content.Items.Accessories
     public class ExoticBeacon : WikiCovering
     {
         protected override int Rarity => ModContent.RarityType<BurnishedAuric>();
-        protected override int SellCopper => 22110100;
+        protected override int SellCopper => 2210100;
 
         public override void SetDefaults()
         {

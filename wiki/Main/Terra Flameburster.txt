@@ -9,7 +9,7 @@
 | rare = 8
 | sell = {{value|0|16}}
 | auto = yes
-| velocity = 7.5
+| velocity = {{mode|7.5|10}}
 | stack = 1
 | hardmode = yes
 | debuff2 = Cursed Inferno

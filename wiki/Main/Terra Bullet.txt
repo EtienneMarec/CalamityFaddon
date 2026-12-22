@@ -1,7 +1,7 @@
 {{item infobox
 | type = Ammunition
 | tooltip = Explodes and splits into homing terra shards on death
-| damage = 9
+| damage = {{mode|9|18}}
 | damagetype = ranged
 | stack = 9999
 | consumable = yes
@@ -9,7 +9,7 @@
 | sell = {{value|0|0|4|0}}
 | hardmode = yes
 | rare = 7
-| velocity = 10
+| velocity = {{mode|10|2}}
 | velocitymult = 4
 | proj = Terra Bullet (projectile).png
 | projcaption = Terra Bullet

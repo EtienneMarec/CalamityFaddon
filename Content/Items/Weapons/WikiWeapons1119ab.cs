@@ -345,7 +345,7 @@ namespace CalamityFandom.Content.Items.Materials
     /// </summary>
     public class UnchargedFlahium : WikiPlainItem
     {
-        protected override int Rarity => ModContent.RarityType<HotPink>();
+        protected override int Rarity => ModContent.RarityType<BurnishedAuric>();
         protected override int SellCopper => 0;
 
         private int timer;
