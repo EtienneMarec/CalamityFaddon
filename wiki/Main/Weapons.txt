@@ -24,6 +24,7 @@ Swords are the player's basic [[melee weapon]].
 |{{item|Old Lord Oathsword}}
 |{{item|Onyx Gunblade}}
 |{{item|Perfect Dark}}
+|{{item|Perfect Light}}
 |{{item|Pungent Bomber}}
 |{{item|Redtide Sword}}
 |{{item|Seashine Sword}}
@@ -196,6 +197,7 @@ Shortswords are a variety of [[swords]] which are stabbed in front of the player
 |{{item|Eutrophic Shank}}
 |{{item|Leeching Dagger}}
 |{{item|Night's Stabber}}
+|{{item|Scorching Dagger}}
 |{{item|Spore Knife}}
 |{{item|Tomatus}}
 |{{item|Wulfrum Leech Dagger}}
@@ -411,7 +413,9 @@ Boomerangs are [[weapons]] that return to the player after being thrown.
 |{{item|Exo Dragonblade}}
 |{{item|Graydron}}
 |{{item|Illustrious Knives}}
+|{{item|Onyx Overlord's Gunsaw}}
 |{{item|Phosphorescent Gauntlet}}
+|{{item|Photon Ripper}}
 |{{item|RGB Graydron}}
 |{{item|Rox}}
 |{{item|Scourge of the Cosmos}}
@@ -662,6 +666,7 @@ Flamethrowers are [[ranged weapons]] which generally consume [[Gel]] in order to
 |{{item|Microhavoc}}
 |{{item|Shadethrower}}
 |{{item|Spark Spreader}}
+|{{item|Steamthrower}}
 }}
 
 ==== [[Hardmode]] ====
@@ -804,9 +809,11 @@ Wands are [[magic weapons]] which consume [[mana]] to fire projectiles.
 |{{item|Aquamarine Staff}}
 |{{item|Blood Bath}}
 |{{item|Harvest Staff}}
+|{{item|Hellrain Staff}}
 |{{item|Hellwing Staff}}
 |{{item|Hyphae Rod}}
 |{{item|Icicle Staff}}
+|{{item|Magmadrop Staff}}
 |{{item|Mana Rose}}
 |{{item|Parasitic Scepter}}
 |{{item|Plasma Rod}}
@@ -1088,6 +1095,7 @@ Magic guns are [[magic weapons]] that are similar to [[guns]] in their design, b
 === Whips ===
 ==== [[Hardmode]] ====
 {{itemlist
+|{{item|Astral Lash}}
 |{{item|Cirrhotipede}}
 |{{item|Duet Hit}}
 |{{item|Neural Whipper-Snapper}}
@@ -1128,6 +1136,7 @@ Magic guns are [[magic weapons]] that are similar to [[guns]] in their design, b
 |{{item|Frost Blossom Staff}}
 |{{item|Herring Staff}}
 |{{item|Magical Conch}}
+|{{item|Melt Staff}}
 |{{item|Ore Spawner Staff}}
 |{{item|Polyp Launcher}}
 |{{item|Puff Shroom}}
@@ -1519,6 +1528,7 @@ Boomerangs are [[weapons]] that return to the player after being thrown.
 |{{item|Demon Core}}
 |{{item|Fishbone Boomerang}}
 |{{item|Hardened Honeycomb}}
+|{{item|Hot Ball}}
 |{{item|Iron Francisca}}
 |{{item|Lead Tomahawk}}
 |{{item|Lionfish}}

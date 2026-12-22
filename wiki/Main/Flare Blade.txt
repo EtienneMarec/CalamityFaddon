@@ -18,7 +18,7 @@
 | element1 = Fire
 | element2 = Slash
 }}
-The '''Flarefrost Blade''' is a craftable [[Pre-Hardmode]] [[broadsword]] that auto-swings. When swung, it shoots small homing projectiles that inflict the [[On Fire!]] [[Debuffs|debuff]] upon hitting an [[enemy]]. The projectiles will disappear after a short time.
+The '''Flare Blade''' is a craftable [[Pre-Hardmode]] [[broadsword]] that auto-swings. When swung, it shoots small homing projectiles that inflict the [[On Fire!]] [[Debuffs|debuff]] upon hitting an [[enemy]]. The projectiles will disappear after a short time.
 
 {{modifier|melee}}
 

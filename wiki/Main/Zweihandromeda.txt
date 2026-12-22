@@ -1,5 +1,3 @@
-===== The Zweihandromeda is a craftable [[Godseeker Mode]] true melee weapon based off of Stratus, an equaly important figure in Calamity's Lore and its weapons. =====
-It swings in a back and forth pattern and summons fallen stars from the sky on a sucessful attack plus inflicts the moon burn defuff for 3 seconds when it hits an enemy. 
 {{item infobox	
 | type = Weapon
 | damage = 400
@@ -23,6 +21,9 @@ It swings in a back and forth pattern and summons fallen stars from the sky on a
 | element3 = Stab
 }}
 
+The '''Zweihandromeda''' is a craftable [[Godseeker Mode]] true melee [[broadsword]] based on the Stratus, an equally important figure in Calamity's lore and its weapons. It swings back and forth, summons fallen stars from the sky on a successful attack and inflicts [[Moon Burnt]] for 3 seconds when it hits an enemy.
+
+== Crafting ==
 {{recipes|view=infobox|result={{PAGENAME}}}}
 
 == Notes ==
@@ -30,7 +31,7 @@ It swings in a back and forth pattern and summons fallen stars from the sky on a
 
 - Each enemy hit makes 2 Stratus Stars fall from the sky onto it. They deal half the sword's damage, go through blocks and inflict [[Moon Burnt]] for 3 seconds.
 
-- Due to the swords massive size, it can easily outrange weapons such as the holy collider and murasama, making it a strong option to use against the exo-mechs in a true melee playthrough.
+- Due to the swords massive size, it can easily outrange weapons such as the [[Holy Collider]] and [[Graydron]], making it a strong option to use against the exo-mechs in a true melee playthrough.
 
 - This weapon has one of the largest sprites in the mod, even comparing to such weapons in the calamity overhaul addon. {{Stratus}}
 {{Master Template Weapons

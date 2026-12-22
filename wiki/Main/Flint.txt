@@ -26,7 +26,7 @@
 }}
 }}
 
-The '''Aftershock''' is a [[Hardmode]] [[broadsword]] that is bought from the [[Collector]]. When used it will spawn a flame at the player's foot that deals damage. The weapon can be held to use a charge attack, dealing more damage and spawning a wave of fire that travels on top of blocks.
+The '''Flint''' is a [[Hardmode]] [[broadsword]] that is bought from the [[Collector]]. When used it will spawn a flame at the player's foot that deals damage. The weapon can be held to use a charge attack, dealing more damage and spawning a wave of fire that travels on top of blocks.
 
 {{modifier|melee}}
 

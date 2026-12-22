@@ -23,7 +23,7 @@
 }}
 }}
 
-''Nystagmus'' is a [[Hardmode]] [[Magic weapon]]. It is dropped by [[Polyphemalus]], when Conjunctivirus is defeated last. When used, Nystagmus will fire a spiral of 36 homing eye projectiles.
+'''Nystagmus''' is a [[Hardmode]] [[Magic weapon]]. It is dropped by [[Polyphemalus]], when Conjunctivirus is defeated last. When used, Nystagmus will fire a spiral of 36 homing eye projectiles.
 
 {{modifier|magicalt}}
 

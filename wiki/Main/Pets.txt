@@ -71,6 +71,10 @@ The Calamity Mod currently adds 16 [[tgc:Pet|pets]] and 5 [[tgc:Light Pet|light 
 |-
 | align="center"| {{item|mode=image|Third Sage (buff)|Third Sage}} || {{item|Third Sage (Pet)|Third Sage}} || {{item|Hermit's Box of One Hundred Medicines}} || Dropped by {{item|Wall of Flesh|size=80px}}.
 |-
+| align="center"| [[File:Burnt Eyeball.png]] || Charred eye || {{item|Burnt Eyeball}} || Dropped by {{item|The Cauldron|size=80px}} with a 10% chance (in Calamity++ only).
+|-
+| align="center"| {{item|mode=image|Essewwywm (buff)|Essewwywm}} || Essewwywm || {{item|Cute Scales}} || Dropped by {{item|Esserwyrm|size=80px}} with a 5% chance.
+|-
 |[[File:THANTOSIS.png|thumb]]
 |[[File:Thanitos.png|thumb|174x174px]]
 |[[File:HELP HELP.png|thumb]]

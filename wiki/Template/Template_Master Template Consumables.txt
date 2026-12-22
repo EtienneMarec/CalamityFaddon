@@ -9,16 +9,16 @@
 |-
 
 !style="padding: 0.2em 0.5em" | {{trl|Recovery Potions}}
-|style="padding: 0.2em 0.5em" colspan=2 | {{trl|Active Healing Potion}} {{tota}}{{•}}{{trl|Aureus Cell}}{{•}}{{trl|Bloodfin}}{{•}}{{trl|Hadal Stew}}{{•}}{{trl|Omega Healing Potion|Omega Healing}}{{•}}{{trl|Supreme Healing Potion|Supreme Healing}}{{•}}{{trl|Supreme Mana Potion|Supreme Mana}}{{•}}{{trl|Supreme Strange Brew}}
+|style="padding: 0.2em 0.5em" colspan=2 | {{trl|Active Healing Potion}} {{tota}}{{•}}{{trl|Aureus Cell}}{{•}}{{trl|Bloodfin}}{{•}}{{trl|Hadal Stew}}{{•}}{{trl|Omega Healing Potion|Omega Healing}}{{•}}{{trl|Stamina Draught}}{{•}}{{trl|Supreme Healing Potion|Supreme Healing}}{{•}}{{trl|Supreme Mana Potion|Supreme Mana}}{{•}}{{trl|Supreme Strange Brew}}
 |-
 
 !style="padding: 0.2em 0.5em" | {{trl|Food and Drink Potions}}
-|style="padding: 0.2em 0.5em" colspan=2 | {{trl|Baguette}}{{•}}{{trl|Barolegs}}{{•}}{{trl|Bloody Mary}}{{•}}{{trl|Caribbean Rum}}{{•}}{{trl|Carnal Corn}}{{•}}{{trl|Cinnamon Roll}}{{•}}{{trl|Clam Chowder}}{{•}}{{trl|Crimtato}}{{•}}{{trl|Delicious Meat}}{{•}}{{trl|Disgusting Meat}}{{•}}{{trl|Everclear}}{{•}}{{trl|Evergreen Gin}}{{•}}{{trl|Fireball}}{{•}}{{trl|Fluorescent Vodka}}{{•}}{{trl|Grape Beer}}{{•}}{{trl|Hadal Stew}}{{•}}{{trl|Margarita}}{{•}}{{trl|Meld Chip Ice Cream}}{{•}}{{trl|Moonshine}}{{•}}{{trl|Moscow Mule}}{{•}}{{trl|Mystery Meat}}{{•}}{{trl|Lacelic Tonic}}{{•}}{{trl|Red Wine}}{{•}}{{trl|Rum}}{{•}}{{trl|Screwdriver}}{{•}}{{trl|Seafood}}{{•}}{{trl|Star Beam Rye}}{{•}}{{trl|Stratus Beverage}}{{•}}{{trl|Tequila}}{{•}}{{trl|Tequila Sunrise}}{{•}}{{trl|Titan Finger}}{{•}}{{trl|Vodka}}{{•}}{{trl|Whiskey}}{{•}}{{trl|White Wine}}{{•}}{{trl|Yharic Delight}}{{•}}{{trl|Zumbo Sauce}}
+|style="padding: 0.2em 0.5em" colspan=2 | {{trl|Baguette}}{{•}}{{trl|Barolegs}}{{•}}{{trl|Bloody Mary}}{{•}}{{trl|Calamitea}}{{•}}{{trl|Caribbean Rum}}{{•}}{{trl|Carnal Corn}}{{•}}{{trl|Cinnamon Roll}}{{•}}{{trl|Clam Chowder}}{{•}}{{trl|Crimtato}}{{•}}{{trl|Delicious Meat}}{{•}}{{trl|Disgusting Meat}}{{•}}{{trl|Everclear}}{{•}}{{trl|Evergreen Gin}}{{•}}{{trl|Fireball}}{{•}}{{trl|Fluorescent Vodka}}{{•}}{{trl|Grape Beer}}{{•}}{{trl|Hadal Stew}}{{•}}{{trl|Margarita}}{{•}}{{trl|Meld Chip Ice Cream}}{{•}}{{trl|Moonshine}}{{•}}{{trl|Moscow Mule}}{{•}}{{trl|Mystery Meat}}{{•}}{{trl|Lacelic Tonic}}{{•}}{{trl|Red Wine}}{{•}}{{trl|Rum}}{{•}}{{trl|Screwdriver}}{{•}}{{trl|Seafood}}{{•}}{{trl|Slagspitter Pauldron}}{{•}}{{trl|Star Beam Rye}}{{•}}{{trl|Stratus Beverage}}{{•}}{{trl|Tequila}}{{•}}{{trl|Tequila Sunrise}}{{•}}{{trl|Titan Finger}}{{•}}{{trl|Vodka}}{{•}}{{trl|Whiskey}}{{•}}{{trl|White Wine}}{{•}}{{trl|Yharic Delight}}{{•}}{{trl|Zumbo Sauce}}
 |-
 
 !style="padding: 0.2em 0.5em" rowspan=5 | {{trl|Permanent Power-ups}}
 !style="padding: 0.2em 0.5em" | Health
-|style="padding: 0.2em 0.5em" | {{trl|Dragonfruit}}{{•}}{{trl|Hemagrape}}{{•}}{{trl|Miracle Fruit}}{{•}}{{trl|Sambucus Fruit}}
+|style="padding: 0.2em 0.5em" | {{trl|Dragonfruit}}{{•}}{{trl|Hemagrape}}{{•}}{{trl|Juzie}}{{•}}{{trl|Miracle Fruit}}{{•}}{{trl|Sambucus Fruit}}
 |-
 
 !style="padding: 0.2em 0.5em" | Mana
@@ -26,19 +26,19 @@
 |-
 
 !style="padding: 0.2em 0.5em" | {{trl|Rage Meter}}
-|style="padding: 0.2em 0.5em" | {{trl|Ha-pu Fruit}} {{dei}}{{•}}{{trl|Infernal Blood}}{{•}}{{trl|Mushroom Plasma Root}}{{•}}{{trl|Rage of the Cosmos}}{{•}}{{trl|Red Lightning Container}}
+|style="padding: 0.2em 0.5em" | {{trl|Ha-pu Fruit}} {{dei}}{{•}}{{trl|Infernal Blood}}{{•}}{{trl|Mushroom Plasma Root}}{{•}}{{trl|Potato Cat}}{{•}}{{trl|Rage of the Cosmos}}{{•}}{{trl|Red Lightning Container}}
 |-
 
 !style="padding: 0.2em 0.5em" | {{trl|Adrenaline Meter}}
-|style="padding: 0.2em 0.5em" | {{trl|Adrenaline of the Gods}}{{•}}{{trl|Ectoheart}}{{•}}{{trl|Electrolyte Gel Pack}}{{•}}{{trl|Starlight Fuel Cell}}
+|style="padding: 0.2em 0.5em" | {{trl|Adrenaline of the Gods}}{{•}}{{trl|Coco's Feather}}{{•}}{{trl|Ectoheart}}{{•}}{{trl|Electrolyte Gel Pack}}{{•}}{{trl|JOOZ}}{{•}}{{trl|Starlight Fuel Cell}}
 |-
 
 !style="padding: 0.2em 0.5em" | {{trl|Stamina Meter}}
-|style="padding: 0.2em 0.5em" | {{trl|Dust Bunny}} {{fantag|Catalyst}}{{•}}{{trl|Ever Ink}} {{fantag|Catalyst}}{{•}}{{trl|Magma Booster}} {{fantag|Catalyst}}{{•}}{{trl|Stamina of the Vengeful}} {{fantag|Catalyst}}
+|style="padding: 0.2em 0.5em" | {{trl|Cookie Bunny}}{{•}}{{trl|Dust Bunny}} {{fantag|Catalyst}}{{•}}{{trl|Ever Ink}} {{fantag|Catalyst}}{{•}}{{trl|Magma Booster}} {{fantag|Catalyst}}{{•}}{{trl|Stamina of the Vengeful}} {{fantag|Catalyst}}
 |-
 
 !style="padding: 0.2em 0.5em" | Other
-|style="padding: 0.2em 0.5em" | {{trl|Metabolic Converter}}{{•}}{{trl|Celestial Onion}}{{•}}{{trl|Chaotic Grapes}} {{tota}}{{•}}{{trl|Demon Trophy}}{{•}}{{trl|Elder Berry}}{{•}}{{trl|Sunwitch}} {{fantag|Catalyst}}
+|style="padding: 0.2em 0.5em" | {{trl|Metabolic Converter}}{{•}}{{trl|Bagel Nuts}}{{•}}{{trl|Celestial Onion}}{{•}}{{trl|Chaotic Grapes}} {{tota}}{{•}}{{trl|Chez}}{{•}}{{trl|Demon Trophy}}{{•}}{{trl|Elder Berry}}{{•}}{{trl|Ham Pie}}{{•}}{{trl|KEX}}{{•}}{{trl|SAUS}}{{•}}{{trl|Sunwitch}} {{fantag|Catalyst}}{{•}}{{trl|YashBrowns}}
 |-
 
 !style="padding: 0.2em 0.5em" | Other
@@ -51,7 +51,7 @@
 !style="padding: 0.2em; font-size:110%" colspan=2 | Buff Potions
 |-
 !style="padding: 0.2em 0.5em" | Offense
-|style="padding: 0.2em 0.5em" | {{trl|Ashes of the Sunken Sea}}{{fantag|Calamity: Community Remix}}{{•}}{{trl|Aureus Cell}}{{•}}{{trl|Calamitas' Brew}}{{•}}{{trl|Crumbling Potion}}{{•}}{{trl|Draconic Elixir}}{{•}}{{trl|Flask of Plague}}{{•}}{{trl|Holy Wrath Potion}}{{•}}{{trl|Leaves of Crabulon}}{{fantag}}{{•}}{{trl|Penumbra Potion}}{{•}}{{trl|Photosynthesis Potion}}{{•}}{{trl|Profaned Rage Potion}}{{•}}{{trl|Shadow Potion}}{{•}}{{trl|Shattering Potion}}{{•}}{{trl|Sugars of Calamity}}{{fantag|Calamity: Community Remix}}{{•}}{{trl|Tesla Potion}}{{•}}{{trl|Titan Scale Potion}}{{•}}{{trl|Triumph Potion}}
+|style="padding: 0.2em 0.5em" | {{trl|Ashes of the Sunken Sea}}{{fantag|Calamity: Community Remix}}{{•}}{{trl|Aureus Cell}}{{•}}{{trl|Calamitas' Brew}}{{•}}{{trl|Crumbling Potion}}{{•}}{{trl|Demon Potion}}{{•}}{{trl|Draconic Elixir}}{{•}}{{trl|Flask of Plague}}{{•}}{{trl|Holy Wrath Potion}}{{•}}{{trl|Leaves of Crabulon}}{{fantag}}{{•}}{{trl|Penumbra Potion}}{{•}}{{trl|Photosynthesis Potion}}{{•}}{{trl|Profaned Rage Potion}}{{•}}{{trl|Shadow Potion}}{{•}}{{trl|Shattering Potion}}{{•}}{{trl|Sugars of Calamity}}{{fantag|Calamity: Community Remix}}{{•}}{{trl|Tesla Potion}}{{•}}{{trl|Titan Scale Potion}}{{•}}{{trl|Triumph Potion}}
 |-
 
 !style="padding: 0.2em 0.5em" | Mega Potions
@@ -59,7 +59,7 @@
 |-
 
 !style="padding: 0.2em 0.5em" | Miscellaneous
-|style="padding: 0.2em 0.5em" | {{trl|Anechoic Coating}}{{•}}{{trl|Astral Injection}}{{•}}{{trl|Bounding Potion}}{{•}}{{trl|Calcium Potion}}{{•}}{{trl|Ceaseless Hunger Potion}}{{•}}{{trl|Cobalt Skin Potion}} {{tota}}{{•}}{{trl|Esseric Skin Potion}} {{tota}}{{•}}{{trl|Gravity Normalizer Potion}}{{•}}{{trl|Meld Skin Potion}} {{tota}}{{•}}{{trl|Purified Jam}}{{•}}{{trl|Revivify Potion}}{{•}}{{trl|Soaring Potion}}{{•}}{{trl|Sulphurskin Potion}}{{•}}{{trl|Tainted Potions}}{{•}}{{trl|Zen Potion}}{{•}}{{trl|Zerg Potion}}
+|style="padding: 0.2em 0.5em" | {{trl|Anechoic Coating}}{{•}}{{trl|Astral Injection}}{{•}}{{trl|Bounding Potion}}{{•}}{{trl|Calcium Potion}}{{•}}{{trl|Ceaseless Hunger Potion}}{{•}}{{trl|Cobalt Skin Potion}} {{tota}}{{•}}{{trl|Esseric Skin Potion}} {{tota}}{{•}}{{trl|Expired Medication}}{{•}}{{trl|Gravity Normalizer Potion}}{{•}}{{trl|Meld Skin Potion}} {{tota}}{{•}}{{trl|Potion of Triboluminescence}}{{•}}{{trl|Purified Jam}}{{•}}{{trl|Revivify Potion}}{{•}}{{trl|Soaring Potion}}{{•}}{{trl|Sulphurskin Potion}}{{•}}{{trl|Tainted Potions}}{{•}}{{trl|Zen Potion}}{{•}}{{trl|Zerg Potion}}
 |-
 |}
 
@@ -83,11 +83,11 @@
 |-
 
 !style="padding: 0.2em 0.5em" | {{trl|Bullets}}
-|style="padding: 0.2em 0.5em" | {{trl|22 Hornet Round}} {{fantag|Calamity: Community Remix}}{{•}}{{trl|Acceleration Round}}{{•}}{{trl|Acid Round}}{{•}}{{trl|Bloodfire Bullet}}{{•}}{{trl|Enhanced Nano Round}}{{•}}{{trl|Flah Round}}{{•}}{{trl|Flash Round}}{{•}}{{trl|God Slayer Slug}}{{•}}{{trl|Holy Fire Bullet}}{{•}}{{trl|Hyperius Bullet}}{{•}}{{trl|Icy Bullet}}{{•}}{{trl|Mortar Round}}{{•}}{{trl|Rubber Mortar Round}}{{•}}{{trl|Superball Bullet}}{{•}}{{trl|Terra Bullet}}{{•}}{{trl|Verium Bullet}}
+|style="padding: 0.2em 0.5em" | {{trl|22 Hornet Round}} {{fantag|Calamity: Community Remix}}{{•}}{{trl|Acceleration Round}}{{•}}{{trl|Acid Round}}{{•}}{{trl|Bloodfire Bullet}}{{•}}{{trl|Enhanced Nano Round}}{{•}}{{trl|Flah Round}}{{•}}{{trl|Flash Round}}{{•}}{{trl|Frostspark Bullet}}{{•}}{{trl|God Slayer Slug}}{{•}}{{trl|Holy Fire Bullet}}{{•}}{{trl|Hyperius Bullet}}{{•}}{{trl|Icy Bullet}}{{•}}{{trl|Mortar Round}}{{•}}{{trl|Rubber Mortar Round}}{{•}}{{trl|Superball Bullet}}{{•}}{{trl|Terra Bullet}}{{•}}{{trl|Verium Bullet}}
 |-
 
 !style="padding: 0.2em 0.5em" | Miscellaneous
-|style="padding: 0.2em 0.5em" colspan=2 | {{trl|Astral Solution}}{{•}}{{trl|Blood Rune}}{{•}}{{trl|Cosmilite Coin}} {{fantag|Calamity: Community Remix}}{{•}}{{trl|Explosive Shotgun Shell}}{{•}}{{trl|Grenade Shells}}{{•}}{{trl|Klepticoin}} {{fantag|Calamity: Community Remix}}{{•}}{{trl|Magnum Rounds}}{{•}}{{trl|Miracle Coin}}
+|style="padding: 0.2em 0.5em" colspan=2 | {{trl|Astral Solution}}{{•}}{{trl|Blood Rune}}{{•}}{{trl|Cosmilite Coin}} {{fantag|Calamity: Community Remix}}{{•}}{{trl|Explosive Shotgun Shell}}{{•}}{{trl|Exterminative Dart}}{{•}}{{trl|Grenade Shells}}{{•}}{{trl|Jellyfish Cannonball}}{{•}}{{trl|Klepticoin}} {{fantag|Calamity: Community Remix}}{{•}}{{trl|Magnum Rounds}}{{•}}{{trl|Miracle Coin}}{{•}}{{trl|Nighterrial Dart}}{{•}}{{trl|Terrestrial Dart}}{{•}}{{trl|Vortex Dart}}
 |-
 |}
 
@@ -97,7 +97,7 @@
 |-
 
 !style="padding: 0.2em 0.5em" | {{trl|Crafting materials|Crafted}}
-|style="padding: 0.2em 0.5em" | {{trl|Accidated Reactive Core}} {{tota}}{{•}}{{trl|Ascendant Spirit Essence}}{{•}}{{trl|Blank Scroll}} {{fantag|Deimos, the Starborn Princess}}{{•}}{{trl|Bloodred Reactive Core}} {{tota}}{{•}}{{trl|Core of Babil}} {{fantag|Calamity: Community Remix}}{{•}}{{trl|Core of Calamity}}{{•}}{{trl|Core of Chaos}}{{•}}{{trl|Core of Eleum}}{{•}}{{trl|Core of Rend}} {{fantag|Deimos, the Starborn Princess}}{{•}}{{trl|Core of Sunlight}}{{•}}{{trl|Crystal of the Cyborg}} {{fantag|Calamity: Community Remix}}{{•}}{{trl|Crystal of the Dryad}} {{fantag|Calamity: Community Remix}}{{•}}{{trl|Crystal of the Wicked}} {{fantag|Calamity: Community Remix}}{{•}}{{trl|Enchanted Metal}}{{•}}{{trl|Essence of Absolute}}{{•}}{{trl|Galactica Singularity}}{{•}}{{trl|Lab Seeking Mechanism}}{{•}}{{trl|Mediocre Matter}}{{•}}{{trl|Miracle Matter}}{{•}}{{trl|Noctic Reactive Core}} {{tota}}{{•}}{{trl|Orb of Boon}}{{•}}{{trl|Orb of Crystal}}{{•}}{{trl|Orb of Law}}{{•}}{{trl|Orb of Myst}}{{•}}{{trl|Orb of Surt}} {{fantag|Deimos, the Starborn Princess}}{{•}}{{trl|Orb of Zot}}{{•}}{{trl|Something}}{{•}}{{trl|Unholy Core}}{{•}}{{trl|Voidant Substance}} {{fantag|Calamity Tales of the Aquatic}}{{•}}{{trl|Waterfreeze Reactive Core}} {{tota}}
+|style="padding: 0.2em 0.5em" | {{trl|Absolute Gel}}{{•}}{{trl|Absolute Spirit Essence}}{{•}}{{trl|Accidated Reactive Core}} {{tota}}{{•}}{{trl|Ascendant Spirit Essence}}{{•}}{{trl|Blank Scroll}} {{fantag|Deimos, the Starborn Princess}}{{•}}{{trl|Bloodred Reactive Core}} {{tota}}{{•}}{{trl|Blooming Bulb}}{{•}}{{trl|Chaos Serpent Shard}}{{•}}{{trl|Charged Wulfrum Battery}}{{•}}{{trl|Condensed Energy}}{{•}}{{trl|Core of Babil}} {{fantag|Calamity: Community Remix}}{{•}}{{trl|Core of Calamity}}{{•}}{{trl|Core of Chaos}}{{•}}{{trl|Core of Eleum}}{{•}}{{trl|Core of Rend}} {{fantag|Deimos, the Starborn Princess}}{{•}}{{trl|Core of Sunlight}}{{•}}{{trl|Crystal of the Cyborg}} {{fantag|Calamity: Community Remix}}{{•}}{{trl|Crystal of the Dryad}} {{fantag|Calamity: Community Remix}}{{•}}{{trl|Crystal of the Wicked}} {{fantag|Calamity: Community Remix}}{{•}}{{trl|Enchanted Metal}}{{•}}{{trl|Enhanced Plasma Drive Core}}{{•}}{{trl|Essence Core}}{{•}}{{trl|Essence of Absolute}}{{•}}{{trl|Floral Biomass}}{{•}}{{trl|Fungal Chunk}}{{•}}{{trl|Galactica Singularity}}{{•}}{{trl|Hardened Chitin}}{{•}}{{trl|Herbal Mixture}}{{•}}{{trl|Lab Seeking Mechanism}}{{•}}{{trl|Lush Fruit Mix}}{{•}}{{trl|Mediocre Matter}}{{•}}{{trl|Miracle Matter}}{{•}}{{trl|Mulch}}{{•}}{{trl|Noctic Reactive Core}} {{tota}}{{•}}{{trl|Orb of Boon}}{{•}}{{trl|Orb of Crystal}}{{•}}{{trl|Orb of Law}}{{•}}{{trl|Orb of Myst}}{{•}}{{trl|Orb of Surt}} {{fantag|Deimos, the Starborn Princess}}{{•}}{{trl|Orb of Zot}}{{•}}{{trl|Primordial Life}}{{•}}{{trl|Reassembled Electronics}}{{•}}{{trl|Seed Bag}}{{•}}{{trl|Something}}{{•}}{{trl|Soul Flux}}{{•}}{{trl|The sword is inside the core}}{{•}}{{trl|Unholy Blood Cells}}{{•}}{{trl|Unholy Core}}{{•}}{{trl|Voidant Substance}} {{fantag|Calamity Tales of the Aquatic}}{{•}}{{trl|Waterfreeze Reactive Core}} {{tota}}
 |-
 
 !style="padding: 0.2em 0.5em" | {{trl|Fishing|Fished}}
@@ -105,7 +105,7 @@
 |-
 
 !style="padding: 0.2em 0.5em" | Found
-|style="padding: 0.2em 0.5em" | {{trl|Dubious Plating}}{{•}}{{trl|Exoplasm}}{{•}}{{trl|Mysterious Circuitry}}{{•}}{{trl|Prototype Plasma Drive Core}}{{•}}{{trl|Suspicious Scrap}}
+|style="padding: 0.2em 0.5em" | {{trl|Broken Modem}}{{•}}{{trl|Deep Brie}}{{•}}{{trl|Dubious Plating}}{{•}}{{trl|Exoplasm}}{{•}}{{trl|Mysterious Circuitry}}{{•}}{{trl|Prototype Plasma Drive Core}}{{•}}{{trl|Suspicious Scrap}}
 |-
 
 !style="padding: 0.2em 0.5em" | Flah
@@ -118,13 +118,13 @@
 !style="padding: 0.2em; font-size:110%" colspan=2 | Drops
 |-
 !style="padding: 0.2em 0.5em" | {{trl|Pre-Hardmode}}
-|style="padding: 0.2em 0.5em" | {{trl|Ancient Bone Dust}}{{•}}{{trl|Blighted Gel}}{{•}}{{trl|Blood Orb}}{{•}}{{trl|Blood Sample}}{{•}}{{trl|Demonic Bone Ash}}{{•}}{{trl|Desert Feather}}{{•}}{{trl|Energy Core}}{{•}}{{trl|Energy Orb}}{{•}}{{trl|Murky Paste}}{{•}}{{trl|Murky Sludge}}{{•}}{{trl|Parched Scale}}{{•}}{{trl|Pearl Shard}}{{•}}{{trl|Prism Shard}}{{•}}{{trl|Purified Gel}}{{•}}{{trl|Rotten Matter}}{{•}}{{trl|Stormlion Mandible}}{{•}}{{trl|Sulphuric Scale}}{{•}}{{trl|Wulfrum Metal Scrap}}
+|style="padding: 0.2em 0.5em" | {{trl|Ancient Bone Dust}}{{•}}{{trl|Auric Soul}}{{•}}{{trl|Blighted Gel}}{{•}}{{trl|Blood Orb}}{{•}}{{trl|Blood Sample}}{{•}}{{trl|Bloodletting Essence}}{{•}}{{trl|Cloaking Gland}}{{•}}{{trl|Demonic Bone Ash}}{{•}}{{trl|Desert Feather}}{{•}}{{trl|Energy Core}}{{•}}{{trl|Energy Orb}}{{•}}{{trl|Fetid Essence}}{{•}}{{trl|Flame}}{{•}}{{trl|IOU an item}}{{•}}{{trl|Maneater Bulb}}{{•}}{{trl|Molten Matter}}{{•}}{{trl|Murky Paste}}{{•}}{{trl|Murky Sludge}}{{•}}{{trl|Nether}}{{•}}{{trl|Parched Scale}}{{•}}{{trl|Pearl Shard}}{{•}}{{trl|Prism Shard}}{{•}}{{trl|Purified Gel}}{{•}}{{trl|Rotten Matter}}{{•}}{{trl|Stormlion Mandible}}{{•}}{{trl|Sulphuric Scale}}{{•}}{{trl|Unpurified Gel}}{{•}}{{trl|Wulfrum Metal Scrap}}
 |-
 !style="padding: 0.2em 0.5em" | {{trl|Hardmode}}
-|style="padding: 0.2em 0.5em" | {{trl|Ashes of Calamity}}{{•}}{{trl|Aureus Cell}}{{•}}{{trl|Baronacre}} {{fantag|Deimos, the Starborn Princess}}{{•}}{{trl|Beetle Juice}}{{•}}{{trl|Blighted Lens}}{{•}}{{trl|Corroded Fossil}}{{•}}{{trl|Coyote Venom}} {{fantag|Calamity: Community Remix}}{{•}}{{trl|Crocodile Scale}} {{fantag|Calamity: Community Remix}}{{•}}{{trl|Depth Cells}}{{•}}{{trl|Ectoblood}}{{•}}{{trl|Essence of Babil}} {{fantag|Calamity: Community Remix}}{{•}}{{trl|Essence of Chaos}}{{•}}{{trl|Essence of Crystal}}{{•}}{{trl|Essence of Eleum}}{{•}}{{trl|Essence of Law}}{{•}}{{trl|Essence of Myst}}{{•}}{{trl|Essence of Rend}} {{fantag|Deimos, the Starborn Princess}}{{•}}{{trl|Essence of Sunlight}}{{•}}{{trl|Essence of Surt}} {{fantag|Deimos, the Starborn Princess}}{{•}}{{trl|Essence of Zot}}{{•}}{{trl|Grand Scale}}{{•}}{{trl|Hadarian Membrane}}{{•}}{{trl|Infected Armor Plating}}{{•}}{{trl|Living Shard}}{{•}}{{trl|Lumenyl}}{{•}}{{trl|Meld Blob}}{{•}}{{trl|Mollusk Husk}}{{•}}{{trl|Plague Cell Canister}}{{•}}{{trl|Shattered Prism}}{{•}}{{trl|Solar Veil}}{{•}}{{trl|Soul of Bright}}{{•}}{{trl|Soul of Plight}}{{•}}{{trl|Stardust}}{{•}}{{trl|Titan Heart}}{{•}}{{trl|Trapper Bulb}}
+|style="padding: 0.2em 0.5em" | {{trl|Accursed Artifact}}{{•}}{{trl|Ashes of Calamity}}{{•}}{{trl|Aureus Cell}}{{•}}{{trl|Baronacre}} {{fantag|Deimos, the Starborn Princess}}{{•}}{{trl|Beetle Juice}}{{•}}{{trl|Blighted Lens}}{{•}}{{trl|Corroded Fossil}}{{•}}{{trl|Coyote Venom}} {{fantag|Calamity: Community Remix}}{{•}}{{trl|Crocodile Scale}} {{fantag|Calamity: Community Remix}}{{•}}{{trl|Depth Cells}}{{•}}{{trl|Ectoblood}}{{•}}{{trl|Essence of Babil}} {{fantag|Calamity: Community Remix}}{{•}}{{trl|Essence of Chaos}}{{•}}{{trl|Essence of Crystal}}{{•}}{{trl|Essence of Eleum}}{{•}}{{trl|Essence of Law}}{{•}}{{trl|Essence of Myst}}{{•}}{{trl|Essence of Rend}} {{fantag|Deimos, the Starborn Princess}}{{•}}{{trl|Essence of Sunlight}}{{•}}{{trl|Essence of Surt}} {{fantag|Deimos, the Starborn Princess}}{{•}}{{trl|Essence of Zot}}{{•}}{{trl|Grand Scale}}{{•}}{{trl|Grandiose Gland}}{{•}}{{trl|Gypsy Powder}}{{•}}{{trl|Hadarian Membrane}}{{•}}{{trl|Hateful Energy}}{{•}}{{trl|Infected Armor Plating}}{{•}}{{trl|Living Dew Droplet}}{{•}}{{trl|Living Shard}}{{•}}{{trl|Lumenyl}}{{•}}{{trl|Meld Blob}}{{•}}{{trl|Mollusk Husk}}{{•}}{{trl|Plague Cell Canister}}{{•}}{{trl|Shattered Message Block}}{{•}}{{trl|Shattered Prism}}{{•}}{{trl|Shattered Start Block}}{{•}}{{trl|Solar Veil}}{{•}}{{trl|Soul of Bright}}{{•}}{{trl|Soul of Plight}}{{•}}{{trl|Stardust}}{{•}}{{trl|Titan Heart}}{{•}}{{trl|Trapper Bulb}}{{•}}{{trl|Twisted Tendril}}
 |-
 !style="padding: 0.2em 0.5em" | Godseeker Mode
-|style="padding: 0.2em 0.5em" | {{trl|Abyssal Jelly}} {{fantag|Calamity Tales of the Aquatic}}{{•}}{{trl|Accidated Reactive Essence}} {{fantag|Calamity Tales of the Aquatic}}{{•}}{{trl|Armored Shell}}{{•}}{{trl|Ashes of Annihilation}}{{•}}{{trl|Bloodred Reactive Essence}} {{fantag|Calamity Tales of the Aquatic}}{{•}}{{trl|Bloodstone}}{{•}}{{trl|Dark Plasma}}{{•}}{{trl|Darksun Fragment}}{{•}}{{trl|Effulgent Feather}}{{•}}{{trl|Eldritch Pie Recipe}}{{•}}{{trl|Electrolyte Matter}} {{tota}}{{•}}{{trl|Endothermic Energy}}{{•}}{{trl|Esseric Scale}} {{fantag|Calamity Tales of the Aquatic}}{{•}}{{trl|Exo Core}}{{•}}{{trl|Exo Prism}}{{•}}{{trl|Flashing Light Essence}} {{tota}}{{•}}{{trl|Hydrastatic Energy}} {{tota}}{{•}}{{trl|Laceline}} {{fantag|Calamity Tales of the Aquatic}}{{•}}{{trl|Lacoplasm}} {{fantag|Calamity Tales of the Aquatic}}{{•}}{{trl|Lethal Disease Canister}} {{tota}}{{•}}{{trl|Miracle Plating}}{{•}}{{trl|Nightmare Fuel}}{{•}}{{trl|Noctic Reactive Essence}} {{fantag|Calamity Tales of the Aquatic}}{{•}}{{trl|Phantoplasm}}{{•}}{{trl|Primordial Light Shard}}{{•}}{{trl|Pulsing Night Essence}} {{tota}}{{•}}{{trl|Quark-Gluon Sludge}} {{fantag|Deimos, the Starborn Princess}}{{•}}{{trl|Reaper Tooth}}{{•}}{{trl|Ruinous Soul}}{{•}}{{trl|Skyline Tooth}} {{fantag|Calamity Tales of the Aquatic}}{{•}}{{trl|Strange Matter}} {{fantag|Deimos, the Starborn Princess}}{{•}}{{trl|Subnautical Plate}}{{•}}{{trl|Twisting Nether}}{{•}}{{trl|Unholy Essence}}{{•}}{{trl|Voidwave Ink}} {{fantag|Calamity Tales of the Aquatic}}{{•}}{{trl|Waterfreeze Reactive Essence}} {{fantag|Calamity Tales of the Aquatic}}{{•}}{{trl|Weaver Lac}} {{fantag|Calamity Tales of the Aquatic}}{{•}}{{trl|Yharon Soul Fragment}}
+|style="padding: 0.2em 0.5em" | {{trl|Abyssal Jelly}} {{fantag|Calamity Tales of the Aquatic}}{{•}}{{trl|Accidated Reactive Essence}} {{fantag|Calamity Tales of the Aquatic}}{{•}}{{trl|Armored Shell}}{{•}}{{trl|Ashes of Annihilation}}{{•}}{{trl|Auric Sludge Remnant}}{{•}}{{trl|Bloodred Reactive Essence}} {{fantag|Calamity Tales of the Aquatic}}{{•}}{{trl|Bloodstone}}{{•}}{{trl|Dark Plasma}}{{•}}{{trl|Darksun Fragment}}{{•}}{{trl|Effulgent Feather}}{{•}}{{trl|Eldritch Pie Recipe}}{{•}}{{trl|Electrolyte Matter}} {{tota}}{{•}}{{trl|Endothermic Energy}}{{•}}{{trl|Entropic Frond}}{{•}}{{trl|Esseric Scale}} {{fantag|Calamity Tales of the Aquatic}}{{•}}{{trl|Exo Core}}{{•}}{{trl|Exo Prism}}{{•}}{{trl|Fae Dust}}{{•}}{{trl|Flashing Light Essence}} {{tota}}{{•}}{{trl|Garon Scale Fragment}}{{•}}{{trl|Hydrastatic Energy}} {{tota}}{{•}}{{trl|Laceline}} {{fantag|Calamity Tales of the Aquatic}}{{•}}{{trl|Lacoplasm}} {{fantag|Calamity Tales of the Aquatic}}{{•}}{{trl|Lethal Disease Canister}} {{tota}}{{•}}{{trl|Metal Feather}}{{•}}{{trl|Miracle Plating}}{{•}}{{trl|Nightmare Fuel}}{{•}}{{trl|Noctic Reactive Essence}} {{fantag|Calamity Tales of the Aquatic}}{{•}}{{trl|Phantoplasm}}{{•}}{{trl|Primordial Light Shard}}{{•}}{{trl|Pulsing Night Essence}} {{tota}}{{•}}{{trl|Quark-Gluon Sludge}} {{fantag|Deimos, the Starborn Princess}}{{•}}{{trl|Rare Plantera Fruit}}{{•}}{{trl|Raw Miracle}}{{•}}{{trl|Reaper Tooth}}{{•}}{{trl|Ruinous Soul}}{{•}}{{trl|Skyline Tooth}} {{fantag|Calamity Tales of the Aquatic}}{{•}}{{trl|Strange Matter}} {{fantag|Deimos, the Starborn Princess}}{{•}}{{trl|Subnautical Plate}}{{•}}{{trl|Twisting Nether}}{{•}}{{trl|Unholy Essence}}{{•}}{{trl|Voidwave Ink}} {{fantag|Calamity Tales of the Aquatic}}{{•}}{{trl|Waterfreeze Reactive Essence}} {{fantag|Calamity Tales of the Aquatic}}{{•}}{{trl|Weaver Lac}} {{fantag|Calamity Tales of the Aquatic}}{{•}}{{trl|Yharon Soul Fragment}}
 |}
 <!-------------------- ORES & BARS -------------------->
 {|class="plainlinks mw-collapsible {{#ifeq: {{{show-ore|}}} | yes | |mw-collapsed }}" style="width:100%; margin: auto"
@@ -133,29 +133,29 @@
 
 !style="padding: 0.2em 0.5em" rowspan=2 | {{trl|Pre-Hardmode}}
 !style="padding: 0.2em 0.5em" | {{trl|Ores}}
-|style="padding: 0.2em 0.5em" | {{trl|Aerialite Ore}}{{•}}{{trl|Arsenic Ore}}{{•}}{{trl|Sea Prism}}{{•}}{{trl|Silicon Ore}}{{•}}{{trl|Victide Ore}}
+|style="padding: 0.2em 0.5em" | {{trl|Aerialite Ore}}{{•}}{{trl|Angelinite Ore}}{{•}}{{trl|Antlion Ore}}{{•}}{{trl|Arsenic Ore}}{{•}}{{trl|Molten Ore}}{{•}}{{trl|Sea Prism}}{{•}}{{trl|Silicon Ore}}{{•}}{{trl|Victide Ore}}
 |-
 
 !style="padding: 0.2em 0.5em" | {{trl|Bars}}
-|style="padding: 0.2em 0.5em" | {{trl|Aerialite Bar}}{{•}}{{trl|Alloy Bar}}{{•}}{{trl|Victide Bar}}
+|style="padding: 0.2em 0.5em" | {{trl|Aerialite Bar}}{{•}}{{trl|Alloy Bar}}{{•}}{{trl|Antlion Bar}}{{•}}{{trl|Molten Bar}}{{•}}{{trl|Sea Stone Bar}}{{•}}{{trl|Victide Bar}}
 |-
 
 !style="padding: 0.2em 0.5 em" rowspan=2 | {{trl|Hardmode}}
 !style="padding: 0.2em 0.5em" | Ores
-|style="padding: 0.2em 0.5em" | {{trl|Astral Ore}}{{•}}{{trl|Charred Ore}}{{•}}{{trl|Cryonic Ore}}{{•}}{{trl|Hallowed Ore}}{{•}}{{trl|Life Ore}} {{fantag|Calamity Loot Swap}}{{•}}{{trl|Meld Ore}}{{•}}{{trl|Perennial Ore}}{{•}}{{trl|Scoria Ore}}{{•}}{{trl|Shatterite Ore}} {{tota}}{{•}}{{trl|Apocalyptic Ore}}
+|style="padding: 0.2em 0.5em" | {{trl|Astral Ore}}{{•}}{{trl|Catastrophe Clay Ore}}{{•}}{{trl|Charred Ore}}{{•}}{{trl|Cryonic Ore}}{{•}}{{trl|Hallowed Ore}}{{•}}{{trl|Life Ore}} {{fantag|Calamity Loot Swap}}{{•}}{{trl|Meld Ore}}{{•}}{{trl|Perennial Ore}}{{•}}{{trl|Scoria Ore}}{{•}}{{trl|Shatterite Ore}} {{tota}}{{•}}{{trl|Apocalyptic Ore}}{{•}}{{trl|Verdantium Ore}}
 |-
 
 !style="padding: 0.2em 0.5em" | Bars
-|style="padding: 0.2em 0.5em" | {{trl|Astral Bar}}{{•}}{{trl|Cryonic Bar}}{{•}}{{trl|Essential Essence Bar}}{{•}}{{trl|Life Alloy}}{{•}}{{trl|Meld Bar}}{{•}}{{trl|Perennial Bar}}{{•}}{{trl|Scoria Bar}}{{•}}{{trl|Shatterite Bar}} {{fantag|Calamity Tales of the Aquatic}}{{•}}{{trl|Apocalyptic Bar}}
+|style="padding: 0.2em 0.5em" | {{trl|Astral Bar}}{{•}}{{trl|Cryonic Bar}}{{•}}{{trl|Essential Essence Bar}}{{•}}{{trl|Frigid Bar}}{{•}}{{trl|Life Alloy}}{{•}}{{trl|Meld Bar}}{{•}}{{trl|Perennial Bar}}{{•}}{{trl|Scoria Bar}}{{•}}{{trl|Shatterite Bar}} {{fantag|Calamity Tales of the Aquatic}}{{•}}{{trl|Apocalyptic Bar}}{{•}}{{trl|Verdantium Bar}}
 |-
 
 !style="padding: 0.2em 0.5 em" rowspan=2 | Godseeker Mode
 !style="padding: 0.2em 0.5em" | Ores
-|style="padding: 0.2em 0.5em" | {{trl|Auric Ore}}{{•}}{{trl|Bloodstone Ore}}{{•}}{{trl|Debris Ore}} {{tota}}{{•}}{{trl|Elemental Ore}}{{•}}{{trl|Esseric Ore}} {{fantag|Calamity Tales of the Aquatic}}{{•}}{{trl|Exodium Cluster}}{{•}}{{trl|Flahium Slag}}{{•}}{{trl|Cosmilite Slag}} {{fantag|Calamity Loot Swap}}{{•}}{{trl|Haunted Ore}}{{•}}{{trl|Natrisodic Cluster}} {{tota}}{{•}}{{trl|Shadowspec Ore}} {{fantag|Calamity Loot Swap}}{{•}}{{trl|Stiriatic Ore}} {{fantag|Calamity Tales of the Aquatic}}{{•}}{{trl|Uelibloom Ore}}
+|style="padding: 0.2em 0.5em" | {{trl|Auric Ore}}{{•}}{{trl|Bloodstone Ore}}{{•}}{{trl|Debris Ore}} {{tota}}{{•}}{{trl|Elemental Ore}}{{•}}{{trl|Esseric Ore}} {{fantag|Calamity Tales of the Aquatic}}{{•}}{{trl|Exodium Cluster}}{{•}}{{trl|Flahium Slag}}{{•}}{{trl|Cosmilite Slag}} {{fantag|Calamity Loot Swap}}{{•}}{{trl|Haunted Ore}}{{•}}{{trl|Natrisodic Cluster}} {{tota}}{{•}}{{trl|Primordial Ore}}{{•}}{{trl|Shadowspec Ore}} {{fantag|Calamity Loot Swap}}{{•}}{{trl|Stiriatic Ore}} {{fantag|Calamity Tales of the Aquatic}}{{•}}{{trl|Thorium Ore}}{{•}}{{trl|Uelibloom Ore}}
 |-
 
 !style="padding: 0.2em 0.5em" | Bars
-|style="padding: 0.2em 0.5em" | {{trl|Auric Bar}}{{•}}{{trl|Bloodstone Bar}}{{•}}{{trl|Cosmilite Bar}}{{•}}{{trl|Divine Bar}}{{•}}{{trl|Elemental Bar}}{{•}}{{trl|Esseric Bar}} {{fantag|Calamity Tales of the Aquatic}}{{•}}{{trl|Flahium Bar}}{{•}}{{trl|Haunted Bar}} {{fantag|Calamity: Community Remix}}{{•}}{{trl|Mars Bars}} {{fantag|Calamity: Community Remix}}{{•}}{{trl|Miracle Matter}}{{•}}{{trl|Natrisodic Alloy}} {{tota}}{{•}}{{trl|Omnicidal Sludge Bar}} {{dei}}{{•}}{{trl|Twisted Netherite Bar}} {{fantag|Calamity: Community Remix}}{{•}}{{trl|Shadowspec Bar}}{{•}}{{trl|Stiriatic Bar}} {{fantag|Calamity Tales of the Aquatic}}{{•}}{{trl|Uelibloom Bar}}{{•}}{{trl|Yharim Bar}} {{fantag|Calamity: Community Remix}}
+|style="padding: 0.2em 0.5em" | {{trl|Auric Bar}}{{•}}{{trl|Bloodstone Bar}}{{•}}{{trl|Cosmilite Bar}}{{•}}{{trl|Divine Bar}}{{•}}{{trl|Elemental Bar}}{{•}}{{trl|Entropic Bar}}{{•}}{{trl|Esseric Bar}} {{fantag|Calamity Tales of the Aquatic}}{{•}}{{trl|Flahium Bar}}{{•}}{{trl|Haunted Bar}} {{fantag|Calamity: Community Remix}}{{•}}{{trl|Mars Bars}} {{fantag|Calamity: Community Remix}}{{•}}{{trl|Miracle Matter}}{{•}}{{trl|Natrisodic Alloy}} {{tota}}{{•}}{{trl|Omnicidal Sludge Bar}} {{dei}}{{•}}{{trl|Refined Aegisalt}}{{•}}{{trl|Refined Ferozium}}{{•}}{{trl|Refined Violium}}{{•}}{{trl|Twisted Netherite Bar}} {{fantag|Calamity: Community Remix}}{{•}}{{trl|Shadowspec Bar}}{{•}}{{trl|Stiriatic Bar}} {{fantag|Calamity Tales of the Aquatic}}{{•}}{{trl|Uelibloom Bar}}{{•}}{{trl|Yharim Bar}} {{fantag|Calamity: Community Remix}}
 |}
 
 <!-------------------- MISC -------------------->
@@ -165,7 +165,7 @@
 
 !style="padding: 0.2em 0.5em" rowspan=2 | {{trl|Summoning items|Summoning}}
 !style="padding: 0.2em 0.5em" | {{trl|Enemy}}
-|style="padding: 0.2em 0.5em" | {{trl|Abombination}}{{•}}{{trl|Ashes of Calamity}}{{•}}{{trl|Astral Chunk}}{{•}}{{trl|Artifitial Reactive Matter}} {{tota}}{{•}}{{trl|Bloody Worm Food}}{{•}}{{trl|Celestial Geode}} {{fantag|Deimos, the Starborn Princess}}{{•}}{{trl|Ceremonial Urn}}{{•}}{{trl|Charred Idol}}{{•}}{{trl|Cosmic Entangler}}{{•}}{{trl|Cosmic Worm}}{{•}}{{trl|Cryo Key}}{{•}}{{trl|Crystal Skull}}{{•}}{{trl|Decapodita Sprout}}{{•}}{{trl|Desert Medallion}}{{•}}{{trl|Disassembly Signal}} {{fantag|Sloome}}{{•}}{{trl|Draedon Power Pie}}{{•}}{{trl|Draedon's Remote}}{{•}}{{trl|Eidolon Tablet}}{{•}}{{trl|Eschaton}} {{fantag|Bloop's Items}}{{•}}{{trl|Exotic Pheromones}}{{•}}{{trl|Eye of Desolation}}{{•}}{{trl|Fleshly Horn}} {{fantag|Calamity: Community Remix}}{{•}}{{trl|Fused Eye}} {{fantag|Polyphemalus}}{{•}}{{trl|Genesis}} {{fantag|Calamity: Community Remix}}{{•}}{{trl|Gooz Sayer's Coin}} {{fantag|Deimos, the Starborn Princess}}{{•}}{{trl|Interplanetary Worm Food}}{{•}}{{trl|Jet Rec Radio}}{{•}}{{trl|Jungle Dragon Egg}}{{•}}{{trl|Mytikas Remote}}{{•}}{{trl|Necroplasmic Beacon}}{{•}}{{trl|Neural Activation Flare}}{{•}}{{trl|Oddest Mushroom}}{{•}}{{trl|Old Power Cell}}{{•}}{{trl|Overloaded Sludge}}{{•}}{{trl|Poisoned Sclera}}{{•}}{{trl|Portabulb}}{{•}}{{trl|Puffy Abomination}}{{•}}{{trl|Profaned Core}}{{•}}{{trl|Profaned Core Fragment}}{{•}}{{trl|Profaned Shard}}{{•}}{{trl|Rune of Kos}}{{•}}{{trl|Sandstorm's Core}}{{•}}{{trl|Seismometer}}{{•}}{{trl|Shady Gazing Skull}}{{•}}{{trl|Starcore}}{{•}}{{trl|Stellar Locus}}{{•}}{{trl|Super Dummy}}{{•}}{{trl|Teratoma}}{{•}}{{trl|Titan Heart}}
+|style="padding: 0.2em 0.5em" | {{trl|Abombination}}{{•}}{{trl|Ashes of Calamity}}{{•}}{{trl|Astral Chunk}}{{•}}{{trl|Artifitial Reactive Matter}} {{tota}}{{•}}{{trl|Astral Communicator}}{{•}}{{trl|Astralination}}{{•}}{{trl|Bloody Worm Food}}{{•}}{{trl|Burning Brand}}{{•}}{{trl|Calamitous Certificate EX}}{{•}}{{trl|Canopic Jar}}{{•}}{{trl|Celestial Geode}} {{fantag|Deimos, the Starborn Princess}}{{•}}{{trl|Ceremonial Urn}}{{•}}{{trl|Charred Idol}}{{•}}{{trl|Cosmic Entangler}}{{•}}{{trl|Cosmic Worm}}{{•}}{{trl|Cryo Key}}{{•}}{{trl|Crystal Skull}}{{•}}{{trl|Decapodita Sprout}}{{•}}{{trl|Desert Medallion}}{{•}}{{trl|Disassembly Signal}} {{fantag|Sloome}}{{•}}{{trl|Draedon Power Pie}}{{•}}{{trl|Draedon's Remote}}{{•}}{{trl|Eidolon Tablet}}{{•}}{{trl|Eschaton}} {{fantag|Bloop's Items}}{{•}}{{trl|Exotic Pheromones}}{{•}}{{trl|Eye of Desolation}}{{•}}{{trl|Fleshly Horn}} {{fantag|Calamity: Community Remix}}{{•}}{{trl|Fused Eye}} {{fantag|Polyphemalus}}{{•}}{{trl|Genesis}} {{fantag|Calamity: Community Remix}}{{•}}{{trl|Gooz Sayer's Coin}} {{fantag|Deimos, the Starborn Princess}}{{•}}{{trl|Interplanetary Worm Food}}{{•}}{{trl|Jet Rec Radio}}{{•}}{{trl|Jungle Dragon Egg}}{{•}}{{trl|Kos Fragment}}{{•}}{{trl|Lantern Shard}}{{•}}{{trl|Mytikas Remote}}{{•}}{{trl|Nameless Fish of Light}}{{•}}{{trl|Necroplasmic Beacon}}{{•}}{{trl|Neural Activation Flare}}{{•}}{{trl|Oddest Mushroom}}{{•}}{{trl|Old Power Cell}}{{•}}{{trl|Overloaded Sludge}}{{•}}{{trl|Poisoned Sclera}}{{•}}{{trl|Portabulb}}{{•}}{{trl|Puffy Abomination}}{{•}}{{trl|Profaned Core}}{{•}}{{trl|Profaned Core Fragment}}{{•}}{{trl|Profaned Shard}}{{•}}{{trl|Rune of Kos}}{{•}}{{trl|Sandstorm's Core}}{{•}}{{trl|Seismometer}}{{•}}{{trl|Shady Gazing Skull}}{{•}}{{trl|Starcore}}{{•}}{{trl|Stellar Locus}}{{•}}{{trl|Super Dummy}}{{•}}{{trl|Teratoma}}{{•}}{{trl|Titan Heart}}{{•}}{{trl|Vehement Prayer}}
 |-
 
 !style="padding: 0.2em 0.5em" | {{trl|Events|Event}}
@@ -173,11 +173,11 @@
 |-
 
 !style="padding: 0.2em 0.5em" colspan=2 | {{trl|Grab bags}}
-|style="padding: 0.2em 0.5em" | {{trl|Abyssal Treasure}}{{•}}{{trl|Bleached Angling Kit}}{{•}}{{trl|Chaotic Fish}}{{•}}{{trl|Contusion Fish}} {{fantag|Deimos, the Starborn Princess}}{{•}}{{trl|Crates}} ({{trl|Abyssal Crate|Abyssal}}{{•}}{{trl|Astral Crate|Astral}}{{•}}{{trl|Babilfish}} {{fantag|Calamity: Community Remix}}{{•}}{{trl|Brimstone Crate|Brimstone}}{{•}}{{trl|Sunken Crate|Sunken}}){{•}}{{trl|Fish of Eleum}}{{•}}{{trl|Fish of Flight}}{{•}}{{trl|Fish of Light}}{{•}}{{trl|Fish of Night}}{{•}}{{trl|Flahr}}{{•}}{{trl|Fleshy Geode}}{{•}}{{trl|Front Gar}}{{•}}{{trl|Glimmering Gemfish}}{{•}}{{trl|Necromantic Geode}}{{•}}{{trl|Rear Gar}}{{•}}{{trl|Robo Puffer}}{{•}}{{trl|Sandy Angling Kit}}{{•}}{{trl|Side Gar}}{{•}}{{trl|Starter Bag}}{{•}}{{trl|Stuffed Fish}}{{•}}{{trl|Sulphuric Treasure}}{{•}}{{trl|Sunbeam Fish}}{{•}}{{trl|Treasure Bag}}{{•}}{{trl|Xerocodile}}
+|style="padding: 0.2em 0.5em" | {{trl|Abyssal Treasure}}{{•}}{{trl|Bleached Angling Kit}}{{•}}{{trl|Chaotic Fish}}{{•}}{{trl|Contusion Fish}} {{fantag|Deimos, the Starborn Princess}}{{•}}{{trl|Crates}} ({{trl|Abyssal Crate|Abyssal}}{{•}}{{trl|Astral Crate|Astral}}{{•}}{{trl|Babilfish}} {{fantag|Calamity: Community Remix}}{{•}}{{trl|Brimstone Crate|Brimstone}}{{•}}{{trl|Shattered Carp}}{{•}}{{trl|Sunken Crate|Sunken}}){{•}}{{trl|Fish of Eleum}}{{•}}{{trl|Fish of Flight}}{{•}}{{trl|Fish of Light}}{{•}}{{trl|Fish of Night}}{{•}}{{trl|Flahr}}{{•}}{{trl|Fleshy Geode}}{{•}}{{trl|Front Gar}}{{•}}{{trl|Glimmering Gemfish}}{{•}}{{trl|Necromantic Geode}}{{•}}{{trl|Rear Gar}}{{•}}{{trl|Robo Puffer}}{{•}}{{trl|Sandy Angling Kit}}{{•}}{{trl|Side Gar}}{{•}}{{trl|Starter Bag}}{{•}}{{trl|Stuffed Fish}}{{•}}{{trl|Sulphuric Treasure}}{{•}}{{trl|Sunbeam Fish}}{{•}}{{trl|Treasure Bag}}{{•}}{{trl|Xerocodile}}
 |-
 
 !style="padding: 0.2em 0.5em" colspan=2 | Bait
-|style="padding: 0.2em 0.5em" | {{trl|Arcturus Astroidean}}{{•}}{{trl|Bloodworm}}{{•}}{{trl|Gullet Worm}}{{•}}{{trl|Twinkler}}
+|style="padding: 0.2em 0.5em" | {{trl|Arctic Lacewing}}{{•}}{{trl|Arcturus Astroidean}}{{•}}{{trl|Bloodworm}}{{•}}{{trl|Delicious Worm}}{{•}}{{trl|Gullet Worm}}{{•}}{{trl|Scaly Foot Snail}}{{•}}{{trl|Snow Fly}}{{•}}{{trl|Twinkler}}
 |-
 
 !style="padding: 0.2em 0.5em" colspan=2 | Fishing Drops

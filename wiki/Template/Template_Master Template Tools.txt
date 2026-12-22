@@ -10,11 +10,11 @@
 |-
 
 !style="padding: 0.2em 0.5em" | {{trl|Pickaxes}}
-|style="padding: 0.2em 0.5em" colspan = 2 | {{trl|Abysscent Pickaxe}} {{fantag|Calamity Tales of the Aquatic}}{{•}}{{trl|Astral Pickaxe}}{{•}}{{trl|Beastial Pickaxe}}{{•}}{{trl|Blossom Pickaxe}}{{•}}{{trl|Crystyl Crusher}}{{•}}{{trl|Gelpick}}{{•}}{{trl|Genesis Pickaxe}}{{•}}{{trl|Greatbay Pickaxe}}{{•}}{{trl|Lithos Pickaxe}}{{•}}{{trl|Reactive Pickaxe}} {{tota}}{{•}}{{trl|Ripper Shark}}{{•}}{{trl|Shardlight Pickaxe}}{{•}}{{trl|Skyfringe Pickaxe}}{{•}}{{trl|Spadefish}}{{•}}{{trl|Twisted Netherite Pickaxe}} {{fantag|Calamity: Community Remix}}{{•}}{{trl|Twisted Netherite Shovel}} {{fantag|Calamity: Community Remix}}{{•}}{{trl|World Breaker}} {{dei}}{{•}}{{trl|Wulfrum Drill}}{{•}}{{trl|Wulfrum Pickaxe}}
+|style="padding: 0.2em 0.5em" colspan = 2 | {{trl|Abysscent Pickaxe}} {{fantag|Calamity Tales of the Aquatic}}{{•}}{{trl|Astral Pickaxe}}{{•}}{{trl|Beastial Pickaxe}}{{•}}{{trl|Blossom Pickaxe}}{{•}}{{trl|Catastrophe Claybore}}{{•}}{{trl|Crystyl Crusher}}{{•}}{{trl|Gelpick}}{{•}}{{trl|Genesis Pickaxe}}{{•}}{{trl|Greatbay Pickaxe}}{{•}}{{trl|Lithos Pickaxe}}{{•}}{{trl|Reactive Pickaxe}} {{tota}}{{•}}{{trl|Ripper Shark}}{{•}}{{trl|Shardlight Pickaxe}}{{•}}{{trl|Skyfringe Pickaxe}}{{•}}{{trl|Spadefish}}{{•}}{{trl|Supreme Onyx Drill}}{{•}}{{trl|Twisted Netherite Pickaxe}} {{fantag|Calamity: Community Remix}}{{•}}{{trl|Twisted Netherite Shovel}} {{fantag|Calamity: Community Remix}}{{•}}{{trl|World Breaker}} {{dei}}{{•}}{{trl|Wulfrum Drill}}{{•}}{{trl|Wulfrum Pickaxe}}
 |-
 
 !style="padding: 0.2em 0.5em" | {{trl|Axes}}
-|style="padding: 0.2em 0.5em" colspan = 2 | {{trl|Astral Axe}}{{•}}{{trl|Axe of Purity}}{{•}}{{trl|Berserker Waraxe}}{{•}}{{trl|Crayfish Pickaxe}}{{•}}{{trl|Destinary}}{{•}}{{trl|Feller of Evergreens}}{{•}}{{trl|Inferna Cutter}}{{•}}{{trl|Onyx Overlord's Gunsaw}}{{•}}{{trl|Photon Ripper}}{{•}}{{trl|Tectonic Truncator}}{{•}}{{trl|Twisted Netherite Axe}} {{fantag|Calamity: Community Remix}}{{•}}{{trl|Waraxe}}{{•}}{{trl|Windslasher}}{{•}}{{trl|Wulfrum Axe}}
+|style="padding: 0.2em 0.5em" colspan = 2 | {{trl|Astral Axe}}{{•}}{{trl|Axe of Purity}}{{•}}{{trl|Berserker Waraxe}}{{•}}{{trl|Crayfish Pickaxe}}{{•}}{{trl|Destinary}}{{•}}{{trl|Dusty Axe}}{{•}}{{trl|Feller of Evergreens}}{{•}}{{trl|Inferna Cutter}}{{•}}{{trl|Onyx Overlord's Gunsaw}}{{•}}{{trl|Photon Ripper}}{{•}}{{trl|Tectonic Truncator}}{{•}}{{trl|Twisted Netherite Axe}} {{fantag|Calamity: Community Remix}}{{•}}{{trl|Waraxe}}{{•}}{{trl|Windslasher}}{{•}}{{trl|Wulfrum Axe}}
 |-
 
 !style="padding: 0.2em 0.5em" | {{trl|Hammers}}
@@ -22,7 +22,7 @@
 |-
 !style="padding: 0.2em 0.5em" rowspan=3 | Multi-use Tools
 !style="padding: 0.2em 0.5em" | Pickaxe and Axe
-|style="padding: 0.2em 0.5em" | {{trl|Grarble Obliterator}} {{fantag|Calamity: Community Remix}}{{•}}{{trl|Heaven Piercer}} {{fantag|Calamity: Community Remix}}{{•}}{{trl|Large Father}}{{•}}{{trl|Marnite Obliterator}}{{•}}{{trl|Space Render}} {{dei}}
+|style="padding: 0.2em 0.5em" | {{trl|Braxaxe}}{{•}}{{trl|Grarble Obliterator}} {{fantag|Calamity: Community Remix}}{{•}}{{trl|Heaven Piercer}} {{fantag|Calamity: Community Remix}}{{•}}{{trl|Large Father}}{{•}}{{trl|Marnite Obliterator}}{{•}}{{trl|Space Render}} {{dei}}
 |-
 
 !style="padding: 0.2em 0.5em" | Hammer and Axe
@@ -48,7 +48,7 @@
 |-
 
 !style="padding: 0.2em 0.5em" | {{trl|Pets}}
-|style="padding: 0.2em 0.5em" | {{trl|Abyss Shell Fossil}} {{fantag|Calamity: Community Remix}}{{•}}{{trl|Astrophage}}{{•}}{{trl|Bear's Eye}}{{•}}{{trl|Bloody Vein}}{{•}}{{trl|Brimstone Jewel}}{{•}}{{trl|Celestial Clump}} {{fantag|Deimos, the Starborn Princess}}{{•}}{{trl|Charred Relic}}{{•}}{{trl|Cool Item}} {{tota}}{{•}}{{trl|Cosmic Plushie}}{{•}}{{trl|Crystallised Stiriatic Chunk}} {{tota}}{{•}}{{trl|Disgusting Seawater}}{{•}}{{trl|Elemental Delight}} {{fantag|Deimos, the Starborn Princess}}{{•}}{{trl|Everflute}}{{•}}{{trl|Forgotten Dragon Egg}}{{•}}{{trl|Fox Drive}}{{•}}{{trl|Geyser Shell}}{{•}}{{trl|Heavy Metal Trash Can}}{{•}}{{trl|Hermit's Box of One Hundred Medicines}}{{•}}{{trl|Joyful Heart}}{{•}}{{trl|Levi}}{{•}}{{trl|McNuggets}}{{•}}{{trl|Pineapple}}{{•}}{{trl|Plague Caller}}{{•}}{{trl|Primrose Keepsake}}{{•}}{{trl|Romajeda Orchid}}{{•}}{{trl|Rotting Eyeball}}{{•}}{{trl|Suspicious Looking Chicken Nugget}}{{•}}{{trl|Trash Can (pet)|Trash Can}}{{•}}{{trl|Triboluminescent Etomer}}{{•}}{{trl|Violet Heart of Calamity}} {{fantag|Calamity: Community Remix}}
+|style="padding: 0.2em 0.5em" | {{trl|Abyss Shell Fossil}} {{fantag|Calamity: Community Remix}}{{•}}{{trl|Astrophage}}{{•}}{{trl|Batfly Bait}}{{•}}{{trl|Bear's Eye}}{{•}}{{trl|Bloody Vein}}{{•}}{{trl|Brimstone Jewel}}{{•}}{{trl|Burnt Eyeball}}{{•}}{{trl|Celestial Clump}} {{fantag|Deimos, the Starborn Princess}}{{•}}{{trl|Charred Relic}}{{•}}{{trl|Cool Item}} {{tota}}{{•}}{{trl|Cosmic Plushie}}{{•}}{{trl|Crystallised Stiriatic Chunk}} {{tota}}{{•}}{{trl|Cute Scales}}{{•}}{{trl|Disgusting Seawater}}{{•}}{{trl|Elemental Delight}} {{fantag|Deimos, the Starborn Princess}}{{•}}{{trl|Everflute}}{{•}}{{trl|Forgotten Dragon Egg}}{{•}}{{trl|Fox Drive}}{{•}}{{trl|Geyser Shell}}{{•}}{{trl|Heavy Metal Trash Can}}{{•}}{{trl|Hermit's Box of One Hundred Medicines}}{{•}}{{trl|Joyful Heart}}{{•}}{{trl|Levi}}{{•}}{{trl|McNuggets}}{{•}}{{trl|Pineapple}}{{•}}{{trl|Plague Caller}}{{•}}{{trl|Primrose Keepsake}}{{•}}{{trl|Romajeda Orchid}}{{•}}{{trl|Rotting Eyeball}}{{•}}{{trl|Suspicious Looking Chicken Nugget}}{{•}}{{trl|Trash Can (pet)|Trash Can}}{{•}}{{trl|Triboluminescent Etomer}}{{•}}{{trl|Violet Heart of Calamity}} {{fantag|Calamity: Community Remix}}
 |-
 
 !style="padding: 0.2em 0.5em" | {{trl|Light Pets}}
@@ -56,7 +56,7 @@
 |-
 
 !style="padding: 0.2em 0.5em" | {{trl|Mount}}s
-|style="padding: 0.2em 0.5em" | {{trl|Brimrose}}{{•}}{{trl|Discordian Sigil}}{{•}}{{trl|Exo Box}}{{•}}{{trl|Flame Cube}}{{•}}{{trl|Folly Feed}}{{•}}{{trl|Gaze of Crysthamyr}}{{•}}{{trl|Gootured Saddle}} {{dei}}{{•}}{{trl|Mantis Leg Plate}} {{tota}}{{•}}{{trl|Onyx Excavator Key}}{{•}}{{trl|Plague Station}} {{fantag|Catalyst}}{{•}}{{trl|Suspicious Looking Jelly Bean}}{{•}}{{trl|The Cart of Gods}}{{•}}{{trl|Tundra Leash}}
+|style="padding: 0.2em 0.5em" | {{trl|Brimrose}}{{•}}{{trl|Discordian Sigil}}{{•}}{{trl|Exo Box}}{{•}}{{trl|Flame Cube}}{{•}}{{trl|Folly Feed}}{{•}}{{trl|Gaze of Crysthamyr}}{{•}}{{trl|Gootured Saddle}} {{dei}}{{•}}{{trl|Mantis Leg Plate}} {{tota}}{{•}}{{trl|Onyx Excavator Key}}{{•}}{{trl|Plague Station}} {{fantag|Catalyst}}{{•}}{{trl|Plagued Minecart}}{{•}}{{trl|Suspicious Looking Jelly Bean}}{{•}}{{trl|The Cart of Gods}}{{•}}{{trl|Tundra Leash}}
 |-
 |}
 
@@ -78,11 +78,11 @@
 |-
 
 !style="padding: 0.2em 0.5em" | Teleportation
-|style="padding: 0.2em 0.5em" | {{trl|Normality Relocator}}{{•}}{{trl|Psy Rod}} {{fantag|Calamity: Community Remix}}{{•}}{{trl|Rod of Harmony}}{{•}}{{trl|Rod of Misery}}
+|style="padding: 0.2em 0.5em" | {{trl|Aurikia-5220}}{{•}}{{trl|Escape Rope}}{{•}}{{trl|Normality Relocator}}{{•}}{{trl|Psy Rod}} {{fantag|Calamity: Community Remix}}{{•}}{{trl|Rod of Harmony}}{{•}}{{trl|Rod of Misery}}
 |-
 
 !style="padding: 0.2em 0.5em" | Time
-|style="padding: 0.2em 0.5em" | {{trl|Cosmolight}}
+|style="padding: 0.2em 0.5em" | {{trl|Cosmolight}}{{•}}{{trl|Daylight}}{{•}}{{trl|Moonlight}}
 |-
 
 !style="padding: 0.2em 0.5em" | Scrolls {{fantag|Deimos, the Starborn Princess}}
@@ -90,7 +90,7 @@
 |-
 
 !style="padding: 0.2em 0.5em" | Mechanics
-|style="padding: 0.2em 0.5em" | {{trl|Death}}{{•}}{{trl|Revengeance}}{{•}}{{trl|Tormented Mind of Malice}}
+|style="padding: 0.2em 0.5em" | {{trl|Armageddon}}{{•}}{{trl|Death}}{{•}}{{trl|Holographic Chessboard}}{{•}}{{trl|Iron Heart}}{{•}}{{trl|Revengeance}}{{•}}{{trl|Tormented Mind of Malice}}{{•}}{{trl|XO-Tell}}
 |-
 |}
 |}<noinclude>{{i18n-ready}}[[Category:Navigational templates]]
