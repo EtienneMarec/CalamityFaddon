@@ -237,7 +237,6 @@ Places named as the home of enemies or bosses, without a page of their own:
 === Enemy pages to do ===
 <div style="column-width: 18em;">
 * [[Angery Flame]]
-* [[Archivist]]
 * [[Astrum Deus Probe]]
 * [[Brimstone Elemental (Town NPC)]]
 * [[Crazed Mechanic]]
@@ -564,7 +563,6 @@ Enemies named by the wiki, whose sprite was uploaded to the Fandom wiki, but wit
 * [[Deadlock]]
 * [[Deathwish]]
 * [[Demon Trophy]]
-* [[Derelict Brick]]
 * [[Disassembly Signal]]
 * [[Draedon Power Pie]]
 * [[Edgeterrence]]
@@ -596,7 +594,6 @@ Enemies named by the wiki, whose sprite was uploaded to the Fandom wiki, but wit
 * [[Venom]]
 * [[Wings]]
 * [[Xemilumeniscent Staff]]
-* [[XO-Tell]]
 </div>
 
 === Items with a sprite but no page ===
@@ -729,7 +726,6 @@ Grouped by the page that names them.
 * [[Grand Thunder Cnidrion]] : Didgeridoo, Grand Thunder Cnidrion Mask, Grand Thunder Cnidrion Trophy, Storm-Cnidriling Staff
 * [[List of items/m-p]] : Majestic Guard, Old Duke's Scales, Planetary Annihilation, Proporse Pistol
 * [[Profaned Domain]] : Holy Grass, Profaned Stand, Sacred Soil, Sanctified Flower Seeds
-* [[Shimmer]] : Rendplate, Rogue Emblem, Strangeplate, Surtplate
 * [[Tarragon Remains]] : Music Box (Tarragon Remains), Tarrablossom, Tarragon Carp, Tarravine
 * [[The Fallen Ascended Master, Xeroc]] : Ascended Master, Xeroc Boss Bag, Primordial Soul, Xeroc's Grand Rock, Xeroc's Guan Dao
 * [[The Magnificent Lightning Avian]] : Magnificent Lightning Avian Mask, Magnificent Lightning Avian Trophy, The Magnificent Lightning Avian (Lore), Treasure Bag (The Magnificent Lightning Avian)
@@ -737,6 +733,7 @@ Grouped by the page that names them.
 * [[Wrath of the Machines]] : Arc Snare, Mini Necron, Shadow Remnant, Solver Bioform
 * [[Wulfrum Megamechwyrm]] : Treasure Bag (Wulfrum Megamechwyrm), Wulfrum Megamechwyrm (Lore), Wulfrum Megamechwyrm Mask, Wulfrum Megamechwyrm Trophy
 * [[Armored Digger]] : Energized Scrap Spikes, Eye of Excavator, Reloadable Rapid-Fire Shooter
+* [[Blocks]] : Rendplate, Strangeplate, Surtplate
 * [[CanGhostHeal False NPCs]] : Left Golem Fist, The Destroyer Body, The Destroyer Tail
 * [[Falconer]] : Halter, Moonlighter, True Tyrant
 * [[List of items/a-d]] : Augur of the Elements, Celestial Claymore, Cosmic Bolter
@@ -776,9 +773,9 @@ Grouped by the page that names them.
 * [[Hydrogen]] : Hydrogen Trophy
 * [[Ionogen]] : Ionogen Trophy
 * [[List of items/i-l]] : Lunar Kunai
-* [[List of items/q-t]] : True Excalibur Shortsword
 * [[Lost Shrine]] : Orb Stand
 * [[Monstro]] : Monstro Mask
+* [[Npc.immune Items]] : True Excalibur Shortsword
 * [[Oxygen]] : Oxygen Trophy
 * [[Paintings]] : 6 x 4
 * [[Pathogen]] : Pathogen Trophy

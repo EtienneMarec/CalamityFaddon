@@ -496,7 +496,7 @@ risque relevé par `legacy_risks.py` est écrit dans la ligne du lot (règle du 
       le Yharim's Gift le **Yharim's Curse**. Rod of Harmony : refusée avant la Boss Rush ; téléportation, Chaos State, et
       parfois un effet au hasard (ver, saut, cri, dynamite qui se divise, météore, pièces doublées...)
 - [ ] **Umbren Sprayer** : jet violet qui fait disparaître n'importe quel PNJ, sans butin ; **Aurikia-5220** : infos du
-      Shellphone, retour au spawn, en favori dash et défenses de l'Asgardian Aegis
+      Shellphone, en favori dash et défenses de l'Asgardian Aegis
 
 ## 13. Lot du 30/11 (5) : familiers et poissons-sacs
 
@@ -3118,6 +3118,16 @@ Commande : `/wikievent hydrabots` (surface, de nuit de préférence).
 ## 269. Boutique de la Drunk Princess (22/12, les deux modes)
 
 - [ ] La boutique finit par quatre bougies (Weightless, Vigorous, Resilient, Spiteful) à 50 po et l'Odd Mushroom à 1 pp.
+
+## 270. Archivist, XO-Tell et Aurikia-5220 (22/12, les deux modes)
+
+- [ ] **Archivist** : présent dès la création d'un **nouveau monde**, près du spawn ; dans un ancien monde, il arrive dès qu'une
+      maison est libre. « Ask » : liste de sujets à droite, la réponse remplace le texte. Il lance des tortues bleues
+- [ ] « Fix » : `/wikigive Derelict Brick` et `/wikigive Energy Core 2`, réparer, attendre 30 s, récupérer le **XO-Tell**
+- [ ] **XO-Tell** : Call (appeler l'Archivist), Message (la réponse y est gardée) ; à la souris et avec les flèches, Entrée,
+      Retour arrière, Échap (sans ouvrir le chat ni l'inventaire)
+- [ ] **Aurikia-5220** : clic gauche = cercle de 13 destinations (essayer Spawn, Ocean et un laboratoire) ; clic droit =
+      téléphone. Une dimension reste grisée tant qu'on n'y est pas allé. Impossible à jeter à la poubelle ou à vendre
 
 ## Décisions en attente (pas des tests)
 

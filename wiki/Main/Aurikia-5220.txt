@@ -8,7 +8,7 @@
 | listexclude = yes
 }}
 
-The '''Aurikia-5220''' is a craftable '''Godseeker''' Mode [[Tools|Tool]] that combines the effects of the [[tgc:Shellphone|Shellphone]], [[Asgardian Aegis]], [[Seeking Mechanisms]], [[XO-Tell]], the [[Q.C.S.T.T.]], and the [[Stat Meter]]. The player can either {{Key|use}} to show which area they can teleport to (Spawn, Home, Ocean, Underworld, , the 5 Bio-center labs, and the subworlds, in a clockwise formation), or {{Key|open}} to open up a message log, where they can access the various blueprints, read the lore items that its holding, see the messages either the player or the other NPCs sent, or even contact the NPCs you met.
+The '''Aurikia-5220''' is a craftable '''Godseeker''' Mode [[Tools|Tool]] that combines the effects of the [[tgc:Shellphone|Shellphone]], [[Asgardian Aegis]], [[Seeking Mechanisms]], [[XO-Tell]], the [[Q.C.S.T.T.]], and the [[Stat Meter]]. The player can either {{Key|use}} to show which area they can teleport to (Spawn, Home, Ocean, Underworld, the 5 Bio-center labs, and the subworlds, in a clockwise formation), or {{Key|open}} to open up a message log, where they can see the messages the NPCs sent, or even contact the NPCs they have met, as with the [[XO-Tell]].
 
 Favoriting this item grants the player the ability to perform a Ram Dash, akin to the [[Asgardian Aegis]]. Additionally, while its in the player's inventory, it grants various defensive buffs and grants various immunities to knockback and most debuffs, identical to the former. This buff ''can'' stack with its components.
 
@@ -17,7 +17,8 @@ Favoriting this item grants the player the ability to perform a Ram Dash, akin t
 {{recipes|view=infobox|result={{PAGENAME}}}}
 
 ==Notes==
-*Like its predecessor, it can not be trashed, sold, or be decrafted, and only 1 can be crafted per player.
+*Like its predecessor, it can not be trashed, sold, or be decrafted, and only 1 can be crafted per player: a new one can only be made if the player no longer owns any.
+*A subworld can only be chosen once the player has already been there. From a subworld, only Spawn can be chosen, and it leaves the subworld.
 *The bio-center lab teleport options won't work in worlds created before the [[1.5.0.001]] update.
 
 ==Trivia==

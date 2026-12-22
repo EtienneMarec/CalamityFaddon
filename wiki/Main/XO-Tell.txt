@@ -4,23 +4,21 @@
 | type = Tool
 | use = 30
 | tooltip = Stores messages collected throughout your journey<br/>You can also call anyone that you met<br/>'Yes, we kept the buttons'
-| rare = a
+| rare = 1
 | sell = {{value|0|0|10|0}}
 | stack = 1
-| sound = ExoPhoneRingtone.mp3
-| soundtext = Incoming Call
 | hardmode = no
 | postml = no
 }}
 
 The '''XO-Tell''' is a usable [[tool]] that is obtained by having the [[Archivist]] fix the [[Derelict Brick]] with 2 [[Energy Core|Energy Cores]].
 
-When used, a menu will pop up with selectable options. The first option is '''Call''', allowing you to contact [[Town NPCs]] you have met. The second option is '''Message''', which stores messages sent by you and ones received from NPCs.
+When used, a menu will pop up with selectable options. The first option is '''Call''', allowing you to contact [[Town NPCs]] you have met. The second option is '''Message''', which stores the last 40 messages received from NPCs, including what they said during a call.
 
 ==Controls==
 Use the arrow keys or click on the arrows on the screen to choose which option to select. The arrow keys can also be used to scroll if viewing a long message.
 
-Pressing {{key|enter}} will select the option. Using {{key|backspace}} returns you to the previous page while {{key|esc}} sends you to the main menu.
+Pressing {{key|enter}} will select the option. Using {{key|backspace}} returns you to the previous page while {{key|esc}} sends you to the main menu, and closes the phone from there. The mouse can also be used for everything.
 
 ==Contacts==
 There are specific NPCs you can call after they move in. While an NPC is unavailable, the following message will appear: '''The number you are calling is currently unavailable. Call back another time.'''
@@ -33,22 +31,19 @@ There are specific NPCs you can call after they move in. While an NPC is unavail
 |[[Sea King]]
 |[[File:Sea_King_Icon.png]]
 |-
-|Beautician
+|[[tgc:Stylist|Stylist]]
 |[[File:Beautician_Icon.png]]
 |-
 |[[Bandit]]
 |[[File:Bandit_Icon.png]]
 |-
-|Bartender
+|[[Tavernkeep]]
 |[[File:Bartender_Icon.png]]
 |-
 |[[Archmage]]
 |[[File:Archmage_Icon.png]]
 |-
-|Auric Veteran
-|[[File:Auric_Veteran_Icon.png]]
-|-
-|[[Brimestone Witch]]
+|[[Brimstone Witch]]
 |[[File:Brimstone_Witch_Icon.png]]
 |-
 |}
@@ -59,6 +54,7 @@ There are specific NPCs you can call after they move in. While an NPC is unavail
 
 ==Notes==
 *If the player dies while on the phone, they will be disconnected.
+*The [[Archivist]] sends a message at the start of [[Hardmode]], and after [[Calamitas Clone]] and [[The Devourer of Gods]] are defeated, as long as the player carries the phone or an [[Aurikia-5220]].
 
 ==Trivia==
 *The XO-Tell resembles mobile touchscreen phones commonly used today, albeit with additional components.

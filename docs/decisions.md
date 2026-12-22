@@ -3356,9 +3356,8 @@ Pages d'addons traitées comme les autres ; les deux modes ; valeurs des infobox
   boss, entre Expert seul, Revengeance et Death (message dans le chat) ; météore : 260 dégâts (le jeu double en Expert) ;
   rafale : 15 balles de mousquet de 30 dégâts ; solutions : 12 jets au hasard.
 - Umbren Sprayer : brume de 40 blocs ; tout PNJ touché disparaît sans butin (vers entiers compris), même les PNJ de ville.
-- Aurikia-5220 : **[technique]** informations du Shellphone dans l'inventaire, effets de l'Asgardian Aegis en favori,
-  retour au point d'apparition à l'usage ; pas le menu de téléportation, ni le journal de messages (XO-Tell pas fait),
-  ni la limite d'un exemplaire.
+- Aurikia-5220 : **[technique]** informations du Shellphone dans l'inventaire, effets de l'Asgardian Aegis en favori ;
+  menu de téléportation, téléphone et limite d'un exemplaire faits le 22/12 (section Archivist).
 - Pas faits : Skyline Attractor (gros bouchon qui stocke 90 prises : à faire avec un vrai système de pêche), Tormented Mind
   of Malice, Armageddon, Daylight, Moonlight, Deathwish, Defiled Feather, Iron Heart, Charger Test Item (pages
   « historical »), Onyx Overlord's Gunsaw, Q.C.S.T.T., Spawn blockers (pas de fichier de page).
@@ -6650,6 +6649,31 @@ Type « Crafting material » et type2 « Covering » : `gen_items.py` en faisait
 - **[technique]** Dans le même lot : 25 pages aux liens, modèles ou tableaux mal fermés réparées ; Crumbling (page vide dans le dump) redirige vers Armor Crumbling.
 - Gardent le bandeau : ce qui n'a pas de source en jeu (Ancient Feather, Ashen Key, Crystallite, Diamond Dust, murs Reinforced Freezeplate et Redplate, Lacoplasm,
   Charger Test Item, Mossy Gravel Wall, âmes des élémentaires et Ultimate Soul), Silva Stun et Omnislime.
+
+## Archivist, XO-Tell, Derelict Brick et Aurikia-5220 (22/12, `Content/NPCs/Archivist/`, `AurikiaMenu.cs`)
+
+Pages de l'addon inventé « Distorted Memories », faites comme le reste du contenu inventé, pareil dans les deux modes. Il
+manquait le XO-Tell pour que l'Aurikia-5220 soit fabricable.
+
+- **Archivist** : créé avec le monde (page) ; **[choix]** dans un monde plus ancien, il arrive dès qu'une maison est libre.
+  « knockback = 35 » lu comme 35 % de résistance. **[choix]** Tortues : 30 dégâts, une par seconde environ, sautent vers
+  l'ennemi le plus proche (30 blocs), explosion de 80 px.
+- **[choix]** Sujets de conversation : ceux d'un boss (Scourge, Crabulon, Cryogen, Calamitas Clone) après sa défaite, puisque
+  les réponses en parlent au passé.
+- **[choix]** Réparations : une à la fois par joueur, temps réel (même jeu fermé), objet à reprendre chez lui. Des six lignes de
+  la page, seule celle du Derelict Brick existe : les cinq autres citent des objets sans page (Fusion Fueler, Step Enhancer...).
+  Elles s'ajouteront d'elles-mêmes si ces objets sont créés.
+- **Derelict Brick** : un dans chaque Starter Bag (la page le réservait à l'addon). **XO-Tell** : rareté « a » sur la page →
+  **[choix]** 1 (bleue).
+- **[choix]** Appel : une réplique habituelle du PNJ, gardée dans les messages (40 au plus). Contacts de la page déjà rencontrés ;
+  « Beautician » = Stylist, « Bartender » = Tavernkeep, « Auric Veteran » n'existe pas (retiré de la page). L'Archivist écrit de
+  lui-même au passage en Hardmode, après le Calamitas Clone et The Devourer of Gods (ses répliques de la page). Pas de sonnerie :
+  l'origine du fichier `ExoPhoneRingtone.mp3` n'est pas connue.
+- **Aurikia-5220** : menu en cercle (13 destinations). **[choix]** Une dimension n'est proposée qu'après y être déjà allé (sinon elle
+  saute la progression) ; depuis une dimension, seul Spawn marche et en fait sortir. Clic droit : téléphone. Plans et lore du
+  journal de messages : pas faits, retirés de la page. **[choix]** « 1 par joueur » : pas fabricable tant qu'on en possède un.
+  **[technique]** Laboratoires : position gardée par Calamity ; vide dans les mondes d'avant 1.5 (page). En multijoueur, le serveur
+  fait la téléportation (paquet `LabTeleport`).
 
 ## 8 bis. Shortstrike (`tools/gen_shortstrike.py`, `Common/Shortstrike/`, page Shortstrike)
 

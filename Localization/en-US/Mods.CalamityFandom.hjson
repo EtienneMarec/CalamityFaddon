@@ -5779,6 +5779,21 @@ Items: {
 			'''
 	}
 
+	DerelictBrick: {
+		DisplayName: Derelict Brick
+		Tooltip: This could probably be fixed.
+	}
+
+	XOTell: {
+		DisplayName: XO-Tell
+		Tooltip:
+			'''
+			Stores messages collected throughout your journey
+			You can also call anyone that you met
+			'Yes, we kept the buttons'
+			'''
+	}
+
 	Aurikia5220: {
 		DisplayName: Aurikia-5220
 		Tooltip:
@@ -11144,6 +11159,59 @@ NPCs: {
 		Bestiary: Towering remains that only rise in great numbers, all at once, when a terrible chill runs through the caverns.
 	}
 
+	Archivist: {
+		DisplayName: Archivist
+		Bestiary: An inventor who left his garage to follow you. He mends the relics of older ages and records everything known about this world.
+		AskButton: Ask
+		FixButton: Fix
+		AskTitle: Topics
+		FixTitle: Fix a broken item
+		Idle: Nothing is being fixed.
+		Working: "Fixing: {0} ({1} left)"
+		Collect: "{0} is ready: click to take it"
+
+		Topics: {
+			Yourself: Ask about yourself
+			World: Ask about the World
+			WulfrumMetal: Ask about Wulfrum Metal
+			Slimes: Ask about Slimes
+			Elementals: Ask about the Elementals
+			DefiledReservoir: Ask about the Defiled Reservoir
+			Scourge: Ask about the Scourge
+			Crabulon: Ask about Crabulon
+			Cryogen: Ask about Cryogen
+			CalamitasClone: Ask about the Calamitas Clone
+		}
+
+		Dialogue: {
+			Homeless0: You got a place for me to stay? I like my garage, but it's time I find something better... or worse. I don't mind.
+			Homeless1: Do you have a spare home? I hope you can provide one, anything is an improvement over my garage.
+			Day0: I'm just walking around. In truth, I'm very bored right now.
+			Day1: The sun is bright, but not as bright as me! That was corny.
+			Day2: Nice day isn't it, so what do you need?
+			Night0: Night is a great time to test my inventions, so many test subjects.
+			Night1: Those zombies could be outfitted with some gear, then we can make an army! Okay, maybe not an ethical thing to do.
+			Night2: Sleep? I sleep when you're not bothering me.
+			BloodMoon0: I HATE this purple aura, it makes working so much harder!
+			BloodMoon1: How are you so calm during this time? I guess I could be too knowing that we can defend ourselves.
+			Hardmode0: The world's changed since then, I wonder if ancient machines might appear. Just a thought.
+			Hardmode1: More enemies means more salvageable parts, this is fun!
+			CalamitasClone0: I'm not even gonna attempt to analyze that cursed residue left by that clone yet.
+			DevourerofGods0: This cosmilite is strong, but I have NO idea on how to use it.
+			Tavernkeep: I could use a drink from {0}'s, working is hard sometimes.
+			AskYourself: Who am I? That's not important! What is important is you. Were you chosen to kill or make peace in this world? Whatever it is, I'll be around to tell you about what's known in this world. At least I hope I can...
+			AskWorld: The world is terrible, filled with a dark history that pierces through the hearts that are aware of it... also not so bad. I've been living well besides the fact I spent a long time in my garage, but the plains have been pretty manageable. Can't say the same for the other regions.
+			AskWulfrumMetal: What? Oh... that's the stuff those plentiful machines are made of. Yeah I know about that alright, but nobody knows who made it all of those things with it. Some speculate a funny figure named "John Wulfrum" did. A few think a pair of androids did. Heck, many believe Draedon did! I guess we'll never know.
+			AskSlimes: I love slimes! So cute, cuddly, and have the potential to grow large and threaten the entire world! Okay, that last part is true. There are legends of a powerful slime that when combined with all slimes of the world, can devastate the entire world akin to the last disaster, but I doubt it's real. Why does that even matter though, just fuel your flamethrower with their gel and burn everything!
+			AskElementals: Elementals are no joke. Killing an enraged force of the world? Heck that's pretty bad in my opinion. Not much is known about the elementals other than that they represent the forces of nature. Hopefully nothing bad will come out of this, but I recommend checking out any ruins related to them for anything new to scavenge.
+			AskDefiledReservoir: Gross. The remains of the divine undead. The world really is a cruel place, eh? I've never known much about our history other than the fact a big bozo committed genocide and that evil place being a result of it. Maybe you'll be able to get something from that place in the future? I can't imagine what you'd be able to salvage though.
+			AskScourge: Ah, that gigantic sand worm. It coats its slimy, moist body with protective sandstone spines. Nature is amazing, and maybe we could even replicate it. Imagine: a giant metal worm used for mass excavation!
+			AskCrabulon: That funny dancing crab had sweet moves! I'd stay a far distance from those mind-controlling shrooms, but their sentience can be proven useful. Since they're alive, maybe they can home in on enemies when you shoot them? I'm probably daydreaming again.
+			AskCryogen: Cryogen. Gosh, I love the names you give these guys! Also, did someone really come out of it when you defeated it? I read some ancient scrolls from the icy remains and maybe he has some ancient magic wisdom to give to you, or just something useless to sell. What? I sell you stuff! I sell to you my knowledge!
+			AskCalamitasClone: A clone of a powerful witch? It's scary to think that Draedon can produce something like that. Yes, I know exactly who Draedon is. My family studied his work and I would assist them in many projects. My family? Oh, I never did talk about myself. Enough about that, you're likely gonna meet the witch herself soon. I've heard scary stories about what she can do, so be prepared.
+		}
+	}
+
 	TheTurtle: {
 		DisplayName: The Turtle
 		Bestiary: Mikey, a cheerful turtle who sells odd odds and ends. Strangely terrified of anyone dressed in spectral garb.
@@ -12696,6 +12764,41 @@ RustyFlamethrower: {
 
 SupremeBarrier: {
 	Clock: The curse lifts only when the clock reads 13:12
+}
+
+XOTell: {
+	Call: Call
+	Message: Message ({0})
+	Close: Close
+	Back: Back
+	Empty: Nothing here yet.
+	Unavailable: The number you are calling is currently unavailable. Call back another time.
+	NewMessage: New message from {0} on your phone.
+
+	Title: {
+		Menu: XO-Tell
+		Contacts: Call
+		Messages: Message
+	}
+}
+
+Aurikia: {
+	Spawn: Spawn
+	Home: Home
+	Ocean: Ocean
+	Underworld: Underworld
+	SunkenSeaLab: Sunken Sea Bio-center Lab
+	PlanetoidLab: Planetoid Bio-center Lab
+	JungleLab: Jungle Bio-center Lab
+	UnderworldLab: Underworld Bio-center Lab
+	IceLab: Ice Bio-center Lab
+	Caelus: Caelus
+	TheVoid: The Void
+	DragonsAerie: Dragon's Aerie
+	TheExosphere: The Exosphere
+	Unavailable: Unavailable
+	NoLab: This laboratory cannot be reached in this world.
+	OnePerPlayer: Only one per player
 }
 
 EssericCake.Price: "Sell price: -{0} copper"

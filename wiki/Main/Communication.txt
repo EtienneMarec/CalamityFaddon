@@ -12,9 +12,9 @@ There are multiple methods of communication with different outcomes.
 |Dating with Draedon||[[The Codebreaker]]||Talk with Draedon about multiple topics. You can build a relationship with him over time as you discuss with him more. An [[ending]] is also unlocked after making the correct choices.
 || ||
 |-
-|Message Logging {{Fantag|Calamity: Distorted Memories}}||[[XO-Tell]]||Send and receive messages from any party.
+|Message Logging||[[XO-Tell]]||Keep the messages received from Town NPCs.
 |-
-|Town NPC Calling {{Fantag|Calamity: Distorted Memories}}
+|Town NPC Calling
 |[[XO-Tell]]
 | Talk to any Town NPC you have met.
 |}

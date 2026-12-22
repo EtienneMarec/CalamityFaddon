@@ -69,7 +69,7 @@ If opening the bag in a world that is in [[Expert Mode]] or [[Master Mode]], the
 |-
 | {{item|Joyful Heart}} || 1 || Only if the player's name is "Aleksh" or "Shark Lad".
 |-
-|{{item|Derelict Brick}}||1 ||Only if the player is playing [[Community modifications|Calamity: Distorted Memories]].
+|{{item|Derelict Brick}}||1 ||
 |-
 |}
 

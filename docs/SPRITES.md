@@ -226,6 +226,8 @@ de la Galileo Gladius (`CrescentMoonProj`), lames de Cosmic Shiv, Galileo Gladiu
 - [ ] **The Big Cheese** (PNJ, 04/12) : image fixe du wiki répétée sur 25 images ; arme Cheese Cutters (image de la
       Cutlass) ; **Deep Brie** (image du Cheese teintée de bleu).
 - [ ] **Zeratros** (PNJ, 04/12) : même cas que The Turtle et Arc ci-dessous (image fixe répétée sur 25 images ; tête = icône de carte).
+- [ ] **Archivist** (PNJ, 22/12) : idem (image 40×50 du wiki répétée ; tête découpée dans l'image ; tortue = Wulfrum Digging
+      Turtle de Calamity teintée de bleu).
 - [ ] **The Turtle** et **Arc** (PNJ, 03/12) : comme The General, une image fixe du wiki répétée sur 25 images
       (`Content/NPCs/Lot1203Town/`).
 

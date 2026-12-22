@@ -495,6 +495,8 @@ namespace CalamityFandom.Common.WikiData
                     Created++;
                 }
                 Rewrite(recipe, target);
+                if (recipe.createItem.ModItem is Content.Items.Tools.Lot1130.Aurikia5220)
+                    Content.Items.Tools.Lot1130.Aurikia5220.Restrict(recipe);
                 Changes.Add((result, before, Describe(recipe)));
             }
             // Game recipes missing from the wiki (often reverse wall -> block recipes): kept, except in Full

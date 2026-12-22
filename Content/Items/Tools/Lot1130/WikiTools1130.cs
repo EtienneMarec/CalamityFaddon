@@ -94,9 +94,9 @@ namespace CalamityFandom.Content.Items.Tools.Lot1130
     /// <summary>
     /// Wiki: Aurikia-5220.txt — combines the Shellphone, the Asgardian Aegis, the Seeking Mechanisms, the XO-Tell, the Q.C.S.T.T. and
     /// the Stat Meter. In the inventory: all the Shellphone's information; favorited: effects of the Asgardian Aegis
-    /// (including its dash). Used: return to the spawn point. [technique] The teleport menu (laboratories,
-    /// subworlds) and the message log (XO-Tell, not done yet) are missing; one copy per player and the ban on
-    /// throwing it away are not enforced.
+    /// (including its dash). Used: destinations around the player (AurikiaMenu); right click: calls and messages of the
+    /// XO-Tell. Cannot be trashed, sold (AurikiaPlayer) or decrafted. [choix] "Only 1 per player": it cannot be crafted while
+    /// the player owns one, so a lost one can be made again. The blueprints and lore items are not in the message log.
     /// </summary>
     public class Aurikia5220 : ModItem
     {
@@ -106,18 +106,37 @@ namespace CalamityFandom.Content.Items.Tools.Lot1130
         {
             Item.width = 56;
             Item.height = 58;
-            Item.useTime = Item.useAnimation = 90;
+            Item.useTime = Item.useAnimation = 20;
             Item.useStyle = ItemUseStyleID.HoldUp;
-            Item.UseSound = SoundID.Item6;
             Item.rare = ModContent.RarityType<CalamityMod.Rarities.BurnishedAuric>();
             Item.value = 0;
         }
 
         public override bool? UseItem(Player player)
         {
-            if (player.itemAnimation == player.itemAnimationMax / 2 && player.whoAmI == Main.myPlayer)
-                player.Spawn(PlayerSpawnContext.RecallFromItem);
+            if (player.whoAmI != Main.myPlayer || !player.ItemAnimationJustStarted)
+                return true;
+            if (player.altFunctionUse == 2)
+                NPCs.Archivist.XOTellUI.Toggle();
+            else
+                AurikiaMenu.Toggle();
             return true;
+        }
+
+        public override bool AltFunctionUse(Player player) => true;
+
+        /// <summary>One per player and no decrafting (called by WikiRecipes when it creates the recipe).</summary>
+        public static void Restrict(Recipe recipe)
+        {
+            recipe.AddCondition(new Condition(Language.GetText("Mods.CalamityFandom.Aurikia.OnePerPlayer"), () => !Owned(Main.LocalPlayer)));
+            recipe.DisableDecraft();
+        }
+
+        public static bool Owned(Player player)
+        {
+            int type = ModContent.ItemType<Aurikia5220>();
+            return player.HasItemInInventoryOrOpenVoidBag(type)
+                || new[] { player.bank, player.bank2, player.bank3, player.bank4 }.Any(chest => chest.item.Any(i => i.type == type));
         }
 
         public override void UpdateInfoAccessory(Player player) => player.RefreshInfoAccsFromItemType(ContentSamples.ItemsByType[ItemID.Shellphone]);

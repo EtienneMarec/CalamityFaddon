@@ -17,13 +17,16 @@
 | killed = NPC_Killed_1.wav
 
 }}{{Addon|Calamity: Distorted Memories}}
-{{info request|Need the rest of the talk responses added}}
-{{NPC}}The '''Archivist''' is the first [[NPC]] encountered in [[Community Games|Calamity: Distorted Memories]] that fixes items and provides a plethora of helpful information, revealing potential [[lore]].
-The Archivist spawns immediately upon starting the world.
+{{NPC}}The '''Archivist''' is the first [[NPC]] the player encounters. He fixes items and provides a plethora of helpful information, revealing potential [[lore]].
+The Archivist spawns immediately upon starting the world. In a world created before he was added, he arrives as soon as a valid house is free.
 
-When threatened by [[enemies]], he will defend himself with "Autonomous Seeking Turtles".
+He is also the only contact of the [[XO-Tell]] who writes first: he sends a message when Hardmode begins, and after [[Calamitas Clone]] and [[The Devourer of Gods]] are defeated.
+
+When threatened by [[enemies]], he will defend himself with "Autonomous Seeking Turtles": they hop toward the closest enemy and explode, dealing 30 damage in a small area.
 ==Fix==
-The Archivist can fix specific items, allowing them to be used or grants certain abilities.
+The Archivist can fix specific items, allowing them to be used or grants certain abilities. The broken item and the materials are taken when the repair starts. The time runs in real time, even while the game is closed, and the finished item has to be collected from him. He works on one item at a time for each player.
+
+Only the repair of the Derelict Brick is available at the moment.
 {| class="terraria sortable lined"
 ! Fixable Item!!Extra Materials !!Result !! Time
 |-
@@ -59,7 +62,7 @@ The Archivist can fix specific items, allowing them to be used or grants certain
 |-
 |}
 ==Talk==
-Unlike NPCs in Terraria, conversations are expanded upon as the player is prompted with certain topics to discuss with the Archivist and can change after certain milestones are reached. All prompts start with "Ask about" and followed by the topic.{{collapse top|Talk dialogue}}
+Unlike NPCs in Terraria, conversations are expanded upon as the player is prompted with certain topics to discuss with the Archivist and can change after certain milestones are reached. All prompts start with "Ask about" and followed by the topic. The topics about a boss appear once it has been defeated.{{collapse top|Talk dialogue}}
 
 '''During [[Pre-Hardmode|Pre-Shift]]'''
 
