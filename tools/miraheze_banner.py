@@ -191,7 +191,7 @@ def untested_pages(titles, lot_titles=()):
     lots = "\n".join(line for line in text.splitlines() if "Lot du" in line or "/wikigive" in line)
 
     def cited(t, where):
-        return len(t) >= 4 and re.search(r"(?<![\w'])" + re.escape(t) + r"(?![\w'])", where)
+        return len(t) >= 4 and t in where and re.search(r"(?<![\w'])" + re.escape(t) + r"(?![\w'])", where)
     return {t for t in titles if cited(t, text)} | {t for t in lot_titles if cited(t, lots)}
 
 

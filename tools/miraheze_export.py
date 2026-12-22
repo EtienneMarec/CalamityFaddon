@@ -664,7 +664,7 @@ def coverings_redirects(out, files):
     flower = {t.lower(): t for t in files}
     vanilla_prefixes = {n.rsplit(" ", 1)[0].lower() for n in VANILLA if " " in n}
     n = 0
-    texts = [v for v in out.values() if not REDIRECT.match(v)]
+    texts = [v for v in out.values() if "coverings" in v.lower() and not REDIRECT.match(v)]
     for text in texts:
         for src in COVERINGS_LINK.findall(text):
             src = norm(src)
