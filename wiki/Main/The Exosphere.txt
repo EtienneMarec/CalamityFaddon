@@ -2,6 +2,7 @@
 <big>''"A land of eternal storm..."''</big>
 {{distinguish|Exo Sphere|an enemy of a similar name}}
 
+[[File:The Exosphere Draedon.png|thumb|300px|[[Draedon]] waiting above the rows of Exo Platforms]]
 '''The Exosphere''' is a [[subworld]] added by the Calamity Mod which is used for the [[Mechanical Horde]] [[Events|event]] and the [[The Fabricational Quartet]] [[boss]] fight. It can be accessed by building a 4 tile wide by 5 tile tall portal made of [[Rusted Pipes]] and throwing an [[Auric Bar]] onto it while a [[Flint]] is in the player's inventory. The subworld is devoid of any blocks or NPCs aside from several rows of [[Exo Platform]]s. Shortly after entering the subworld, [[Draedon]] will spawn in, give some dialogue lines, then allow the player to choose which Exo Mech they want to fight first. However, failing to choose a mech within 14.5 minutes will summon all of the Exo Mechs to fight the player
 
 Liquids can be placed in The Exosphere by players, but will inflict the [[Electrified]] debuff onto them when entered, regardless of any immunities.

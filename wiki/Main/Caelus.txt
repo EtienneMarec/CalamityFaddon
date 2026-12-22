@@ -5,6 +5,7 @@
 }}
 '''Caelus''' is a [[subworld]] introduced by the Deimos, the Starborn Princess addon that can be accessed through the [[Q.C.S.T.T.]]. The subworld consists of many structures within an empty world, containing many useful [[Crafting materials]] and [[Ores]]. 
 
+[[File:Caelus planetoid view.png|thumb|300px|A planetoid floating in Caelus]]
 The subworld generates once and will not regenerate. However, when the subworld is entered various structures will be spawned in empty spaces, with new structures being able to generate as you progress.
 
 Liquids, items, and falling blocks will stay in place in the subworld and gravity is the same as the top of the space layer. Touching the bottom border of the subworld or using a [[Magic Mirror]] will bring you back to the main world.

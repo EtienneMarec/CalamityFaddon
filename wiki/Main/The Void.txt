@@ -6,6 +6,8 @@
 
 '''The Void''' is a [[subworld]] added by the Calamity Mod which can be accessed by entering the [[Cave Entrance]] found buried underground. The subworld consists of many sub-biomes, all of which connect together via small branching tunnels to create one enormous cave system. A large chamber exists at the bottom of the world, where the [[Void Queen]] can be encountered and fought.
 
+[[File:The Void Rock Pools.png|thumb|300px|The Rock Pools, lit up for the picture]]
+[[File:The Void pure dark.png|thumb|300px|The pure dark, lit up for the picture]]
 There are four distinct biomes in the Void, each housing unique terrain and enemies.
 
 *''The Overgrowth:'' A section of the Void distinguished by the presence of foliage such as moss, vines, and various glowing plants, which can prove helpful for navigating the darkness. This biome is always located the closest to the Cave Entrance.
