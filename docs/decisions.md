@@ -6451,7 +6451,7 @@ infobox ; rareté « C4 » (`RarityC4`) ; prix `{{value|0|0|0|0|5}}` : 5e pièce
   après Polterghast), et pendant la Solar Eclipse après The Devourer of Gods : Cuboid Curse, Depressed Cephalopod, Evil Animatronic, Rodent.tmod,
   Glitch, Tall Man, Crimson Kaiju, Blue Demon ; Green Demon après Leviathan (sans la Green Demon Head, à trancher). **[choix]** Poids 0,004 à 0,08.
 - Charm Gar : pêche pendant une Blood Moon après Providence ; **[choix]** une prise rare sur 6.
-- Toujours sans apparition : Cyber Draedon, Crown Jewel, Mastaba, Mysterious Manager,
+- Toujours sans apparition : Crown Jewel, Mastaba, Mysterious Manager,
   R.OST.
 - Deuxième lot : Everquartz (magie arc-en-ciel en chargeant), Glitch (7 corruptions au plus, en morceaux d'images de Terraria), Cuboid Curse et
   Frost Imp (IA à nous : téléportation, tirs, piliers de feu ou blizzard), Charm Gar (4 charges anticipées puis bombe), Blue Demon, Crimson Kaiju.
@@ -6482,6 +6482,12 @@ infobox ; rareté « C4 » (`RarityC4`) ; prix `{{value|0|0|0|0|5}}` : 5e pièce
 - Absents, car ils n'existent pas en jeu : Beetle, Cheese, Divine, Yharon, Exo, Rust, Natrisodic et Esseric Slime, Slimaroz.
 - Pas repris : 1 chance sur 3 600 par image (une pluie par minute en moyenne) et l'Overloaded Sludge qui la lance, car il appelle déjà The Slime
   God. La page le dit. `/wikievent jelly monsoon` pour tester (King Slime compte alors comme vaincu dans ce monde).
+
+### Cyber Draedon (22/12, `Content/NPCs/CyberDraedon.cs`, dans tous les modes)
+
+- Clic droit sur un Lab Hologram Projector avec le Bloody Vein en main : le projecteur explose (rien n'est rendu) et le mini-boss apparaît. Vie selon
+  l'avancement, dégâts en part de la vie du joueur, répliques : la page. **[choix]** Le Bloody Vein est consommé ; un seul Cyber Draedon à la fois ;
+  cycle de 3 s : deux coups puis une charge ; lame = onde de Terraria teintée en rouge.
 
 ## 8 bis. Shortstrike (`tools/gen_shortstrike.py`, `Common/Shortstrike/`, page Shortstrike)
 

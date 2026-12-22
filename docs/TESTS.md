@@ -3043,6 +3043,11 @@ Commande : `/wikievent hydrabots` (surface, de nuit de préférence).
 - [ ] `/wikievent jelly monsoon` : des Dollarbobs, Golden Slimes et Mother Slimes tombent avec la pluie ; en Hardmode, des slimes d'Hardmode aussi.
 - [ ] Après Golem : un Chaos Slime lâche du Scoria Ore.
 
+## 259. Nuit du 21/12 (19) : Cyber Draedon
+
+- [ ] Bloody Vein en main, clic droit sur un Lab Hologram Projector (labos de Draedon) : il explose et Cyber Draedon apparaît.
+- [ ] Son contact enlève 5 % de ta vie (10 % en Expert), quelle que soit ta défense ; sous la moitié de sa vie, il lance des lames rouges.
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (21/12) **Objets de Calamity cités sans page** (liens rouges les plus fréquents du wiki en ligne, venus des

@@ -510,7 +510,7 @@ namespace CalamityFandom.Content.NPCs
         public enum Look
         {
             Sulphur, Brimstone, Phantom, Aspid, Fireball, Phantasmal, Halberd, Stratus, Spear, Wind, Icicle, Thorn, Meteor, Chunk, Glacier,
-            Banana, Bullet, Pizza, Gore, Rainbow, Corruption, Redstone, Pillar, Cluster, BloodBomb, BloodFire, Arm, RottenTooth, Jaw,
+            Banana, Bullet, Pizza, Gore, Rainbow, Corruption, Redstone, Pillar, Cluster, BloodBomb, BloodFire, Arm, RottenTooth, Jaw, Slash,
         }
 
         private record struct Style(int Texture, Color Color, int Dust, float Gravity = 0f, int Bounces = 0, bool Ghost = false, float Accel = 1f, float Scale = 1f, int Time = 240, bool Spin = false);
@@ -546,6 +546,7 @@ namespace CalamityFandom.Content.NPCs
             new(ProjectileID.InsanityShadowHostile, Color.RoyalBlue, DustID.BlueTorch, Ghost: true, Scale: 1.3f, Time: 80),
             new(ProjectileID.SkeletonBone, Color.DarkKhaki, DustID.Poisoned, 0.08f, Spin: true),
             new(ProjectileID.BloodShot, Color.White, DustID.Blood, Ghost: true, Scale: 2.4f, Time: 24),
+            new(ProjectileID.DD2SquireSonicBoom, Color.Red, DustID.RedTorch, Ghost: true, Time: 40),
         };
 
         private Look Kind => (Look)(int)Projectile.ai[0];
@@ -574,7 +575,7 @@ namespace CalamityFandom.Content.NPCs
                     Projectile.Resize(56, 72);
                 else if (Kind == Look.Pillar)
                     Projectile.Resize(26, 128);
-                else if (Kind is Look.Cluster or Look.BloodBomb or Look.Corruption or Look.Arm or Look.Jaw)
+                else if (Kind is Look.Cluster or Look.BloodBomb or Look.Corruption or Look.Arm or Look.Jaw or Look.Slash)
                     Projectile.Resize(30, 30);
             }
             Projectile.velocity.Y += s.Gravity;
@@ -626,6 +627,12 @@ namespace CalamityFandom.Content.NPCs
                 target.AddBuff(BuffID.Slow, 180);
             if (Kind == Look.Jaw) // "swallowed by the miniboss, killing them instantly"
                 target.KillMe(info.DamageSource, 9999.0, info.HitDirection);
+        }
+
+        public override void ModifyHitPlayer(Player target, ref Player.HurtModifiers modifiers)
+        {
+            if (Kind == Look.Slash)
+                CyberDraedon.Percent(target, ref modifiers, CalamityMod.World.CalamityWorld.revenge ? 0.1f : Main.expertMode ? 0.05f : 0.025f);
         }
 
         // The pillars of flame rise for half a second before they burn
