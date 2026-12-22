@@ -150,7 +150,30 @@ def fix_module_item(text):
     text = _replace_once(text, "\t\twidth, height = getSizeInfo(image)\n",
                          "\t\twidth, height = getSizeInfo(image)\n"
                          "\t\tif not width and not height then width, height = maxwidth, maxheight end -- Miraheze\n", title)
+    # image absente : seul le texte est affiché (sinon le nom apparaît deux fois, dont une en lien rouge vers le fichier)
+    text = _replace_once(text, "\t\timage_output = images(image_arg, _link,",
+                         "\t\timage_output = output_text and not hasImage(image_arg) and '' or images(image_arg, _link,", title)
+    text = _replace_once(text, "\nlocal getIdText = function(_type)\n", '''
+-- Miraheze: Module:Item/files is the list of the pictures sent to the wiki (written by tools/miraheze_export.py)
+local function hasImage(image)
+	if image:find('/') then
+		return true
+	end
+	image = mw.text.decode(image):gsub('_', ' ')
+	return mw.loadData('Module:Item/files')[mw.getContentLanguage():ucfirst(image)] ~= nil
+end
+
+local getIdText = function(_type)
+''', title)
     return text
+
+
+def item_files(out, files):
+    """Module:Item/files : images envoyées (et leurs redirections) que {{item}} peut afficher."""
+    names = {t[len("File:"):] for t in list(files) + list(out) if t.startswith("File:")}
+    names = sorted(n for n in names if n.lower().endswith((".png", ".gif", ".jpg", ".jpeg", ".webp", ".svg"))
+                   and not re.search(r"\((equipped|placed|Map icon)\)|( female| male)\.", n))
+    return "return {\n" + "".join(f"[{_lua(n)}]=1,\n" for n in names) + "}\n", len(names)
 
 
 def fix_module_recipes(text):

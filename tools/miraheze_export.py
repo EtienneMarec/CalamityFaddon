@@ -526,6 +526,8 @@ def build():
         renamed = title[:i] + " exe" + title[i + 4:]
         files[renamed] = files.pop(title)
         out[title] = "#REDIRECT [[" + renamed + "]]"
+    out["Module:Item/files"], n = miraheze_compat.item_files(out, files)
+    print(f"Images connues de Module:Item : {n}")
     print(f"Homonymes à la casse près retirés (suggestions de recherche) : {dedupe_case(out)}")
     print(f"Doubles redirections raccourcies : {fix_double_redirects(out)}")
     print(f"Modèles DPL « .default » vides : {dpl_defaults(out)}")
