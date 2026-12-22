@@ -40102,6 +40102,62 @@
    "page": "Recipes_Draedon_s Forge_register.txt"
   },
   {
+   "result": "Void Artifact",
+   "amount": 1,
+   "stations": [
+    "Draedon's Forge"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Entropic Bar"
+     ],
+     "stack": 15
+    },
+    {
+     "items": [
+      "Entropic Frond"
+     ],
+     "stack": 20
+    },
+    {
+     "items": [
+      "Auric Bar"
+     ],
+     "stack": 5
+    }
+   ],
+   "page": "Recipes_Draedon_s Forge_register.txt"
+  },
+  {
+   "result": "Brain of the Legendary",
+   "amount": 1,
+   "stations": [
+    "Draedon's Forge"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Brain of Confusion"
+     ],
+     "stack": 1
+    },
+    {
+     "items": [
+      "Entropic Bar"
+     ],
+     "stack": 10
+    },
+    {
+     "items": [
+      "Auric Bar"
+     ],
+     "stack": 5
+    }
+   ],
+   "page": "Recipes_Draedon_s Forge_register.txt"
+  },
+  {
    "result": "Acid Dye",
    "amount": 2,
    "stations": [
@@ -55083,6 +55139,454 @@
     }
    ],
    "page": "Recipes_Hellforge_register.txt"
+  },
+  {
+   "result": "Reinforced Acidplate",
+   "amount": 25,
+   "stations": [
+    "Hellforge"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Corroded Fossil"
+     ],
+     "stack": 1
+    },
+    {
+     "items": [
+      "Entropic Bar"
+     ],
+     "stack": 1
+    },
+    {
+     "items": [
+      "Obsidian"
+     ],
+     "stack": 25
+    }
+   ],
+   "page": "Recipes_Hellforge_register.txt"
+  },
+  {
+   "result": "Reinforced Noctiplate",
+   "amount": 25,
+   "stations": [
+    "Hellforge"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Noctic Reactive Essence"
+     ],
+     "stack": 1
+    },
+    {
+     "items": [
+      "Entropic Bar"
+     ],
+     "stack": 1
+    },
+    {
+     "items": [
+      "Obsidian"
+     ],
+     "stack": 25
+    }
+   ],
+   "page": "Recipes_Hellforge_register.txt"
+  },
+  {
+   "result": "Aeries",
+   "amount": 1,
+   "stations": [
+    "Particle Accelerator"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Life Alloy"
+     ],
+     "stack": 3
+    },
+    {
+     "items": [
+      "Venus Magnum"
+     ],
+     "stack": 1
+    },
+    {
+     "items": [
+      "Core of Calamity"
+     ],
+     "stack": 1
+    },
+    {
+     "items": [
+      "Core of Sunlight"
+     ],
+     "stack": 6
+    }
+   ],
+   "page": "Recipes_Historical_register.txt",
+   "extra": {
+    "historical": "y"
+   }
+  },
+  {
+   "result": "Crimsaber",
+   "amount": 1,
+   "stations": [
+    "Altar"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Crimtane Bar"
+     ],
+     "stack": 20
+    },
+    {
+     "items": [
+      "Soul of Night"
+     ],
+     "stack": 5
+    },
+    {
+     "items": [
+      "Ichor"
+     ],
+     "stack": 5
+    }
+   ],
+   "page": "Recipes_Historical_register.txt",
+   "extra": {
+    "historical": "y"
+   }
+  },
+  {
+   "result": "Heart Rapier",
+   "amount": 1,
+   "stations": [
+    "Mythril Anvil"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Life Crystal"
+     ],
+     "stack": 10
+    }
+   ],
+   "page": "Recipes_Historical_register.txt",
+   "extra": {
+    "historical": "y"
+   }
+  },
+  {
+   "result": "Reaver Helmet",
+   "amount": 1,
+   "stations": [
+    "Mythril Anvil"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Essence of Sunlight"
+     ],
+     "stack": 1
+    },
+    {
+     "items": [
+      "Jungle Spores"
+     ],
+     "stack": 6
+    },
+    {
+     "items": [
+      "Perennial Bar"
+     ],
+     "stack": 8
+    }
+   ],
+   "page": "Recipes_Historical_register.txt",
+   "extra": {
+    "historical": "y"
+   }
+  },
+  {
+   "result": "Reaver Mask",
+   "amount": 1,
+   "stations": [
+    "Mythril Anvil"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Essence of Sunlight"
+     ],
+     "stack": 1
+    },
+    {
+     "items": [
+      "Jungle Spores"
+     ],
+     "stack": 6
+    },
+    {
+     "items": [
+      "Perennial Bar"
+     ],
+     "stack": 8
+    }
+   ],
+   "page": "Recipes_Historical_register.txt",
+   "extra": {
+    "historical": "y"
+   }
+  },
+  {
+   "result": "Moonlight",
+   "amount": 1,
+   "stations": [
+    "Mythril Anvil"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Soul of Night"
+     ],
+     "stack": 7
+    },
+    {
+     "items": [
+      "Frigid Bar"
+     ],
+     "stack": 5
+    }
+   ],
+   "page": "Recipes_Historical_register.txt",
+   "extra": {
+    "historical": "y"
+   }
+  },
+  {
+   "result": "Daylight",
+   "amount": 1,
+   "stations": [
+    "Mythril Anvil"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Soul of Light"
+     ],
+     "stack": 7
+    },
+    {
+     "items": [
+      "Hellstone Bar"
+     ],
+     "stack": 5
+    }
+   ],
+   "page": "Recipes_Historical_register.txt",
+   "extra": {
+    "historical": "y"
+   }
+  },
+  {
+   "result": "Determination Breaker",
+   "amount": 1,
+   "stations": [
+    "Iron Anvil"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Any Iron Bar"
+     ],
+     "stack": 7
+    },
+    {
+     "items": [
+      "Bone"
+     ],
+     "stack": 50
+    }
+   ],
+   "page": "Recipes_Historical_register.txt",
+   "extra": {
+    "historical": "y"
+   }
+  },
+  {
+   "result": "Frostspark Bullet",
+   "amount": 150,
+   "stations": [
+    "Ice Machine"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Frigid Bar"
+     ],
+     "stack": 1
+    },
+    {
+     "items": [
+      "Musket Ball"
+     ],
+     "stack": 150
+    }
+   ],
+   "page": "Recipes_Historical_register.txt",
+   "extra": {
+    "historical": "y"
+   }
+  },
+  {
+   "result": "Defiled Feather",
+   "amount": 1,
+   "stations": [
+    "Demon Altar"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Feather"
+     ],
+     "stack": 1
+    }
+   ],
+   "page": "Recipes_Historical_register.txt",
+   "extra": {
+    "historical": "y"
+   }
+  },
+  {
+   "result": "Demonic Pitchfork",
+   "amount": 1,
+   "stations": [
+    "Iron Anvil"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Rotten Matter"
+     ],
+     "stack": 15
+    },
+    {
+     "items": [
+      "Hellstone Bar"
+     ],
+     "stack": 10
+    },
+    {
+     "items": [
+      "Obsidian"
+     ],
+     "stack": 20
+    },
+    {
+     "items": [
+      "Soul of Night"
+     ],
+     "stack": 10
+    }
+   ],
+   "page": "Recipes_Historical_register.txt",
+   "extra": {
+    "historical": "y"
+   }
+  },
+  {
+   "result": "Frostspark Bullet",
+   "amount": 150,
+   "stations": [
+    "Ice Machine"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Musket Ball"
+     ],
+     "stack": 150
+    },
+    {
+     "items": [
+      "Cryonic Bar"
+     ],
+     "stack": 1
+    }
+   ],
+   "page": "Recipes_Historical_register.txt",
+   "extra": {
+    "historical": "y"
+   }
+  },
+  {
+   "result": "Ancient Crusher",
+   "amount": 1,
+   "stations": [
+    "Iron Anvil"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Amber"
+     ],
+     "stack": 8
+    },
+    {
+     "items": [
+      "Sturdy Fossil"
+     ],
+     "stack": 35
+    },
+    {
+     "items": [
+      "Essence of Sunlight"
+     ],
+     "stack": 3
+    }
+   ],
+   "page": "Recipes_Historical_register.txt",
+   "extra": {
+    "historical": "y"
+   }
+  },
+  {
+   "result": "Aeries",
+   "amount": 1,
+   "stations": [
+    "Mythril Anvil"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Spectre Bar"
+     ],
+     "stack": 5
+    },
+    {
+     "items": [
+      "Cursed Capper"
+     ],
+     "stack": 1
+    },
+    {
+     "items": [
+      "Shroomite Bar"
+     ],
+     "stack": 5
+    }
+   ],
+   "page": "Recipes_Historical_register.txt",
+   "extra": {
+    "historical": "y"
+   }
   },
   {
    "result": "Arctic Arrow",
@@ -73756,6 +74260,70 @@
       "Golden Eagle"
      ],
      "stack": 1
+    }
+   ],
+   "page": "Recipes_Work Bench_register.txt"
+  },
+  {
+   "result": "Reinforced Acidplate Wall",
+   "amount": 4,
+   "stations": [
+    "Work Bench"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Reinforced Acidplate"
+     ],
+     "stack": 1
+    }
+   ],
+   "page": "Recipes_Work Bench_register.txt"
+  },
+  {
+   "result": "Reinforced Acidplate",
+   "amount": 1,
+   "stations": [
+    "Work Bench"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Reinforced Acidplate Wall"
+     ],
+     "stack": 4
+    }
+   ],
+   "page": "Recipes_Work Bench_register.txt"
+  },
+  {
+   "result": "Reinforced Noctiplate Wall",
+   "amount": 4,
+   "stations": [
+    "Work Bench"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Reinforced Noctiplate"
+     ],
+     "stack": 1
+    }
+   ],
+   "page": "Recipes_Work Bench_register.txt"
+  },
+  {
+   "result": "Reinforced Noctiplate",
+   "amount": 1,
+   "stations": [
+    "Work Bench"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Reinforced Noctiplate Wall"
+     ],
+     "stack": 4
     }
    ],
    "page": "Recipes_Work Bench_register.txt"

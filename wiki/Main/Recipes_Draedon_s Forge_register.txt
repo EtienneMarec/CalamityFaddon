@@ -1405,3 +1405,17 @@
 | Catastrophe Clay Ore | 50
 | Shadowspec Bar | 5
 }}<!--
+-->{{recipes/register
+| station = Draedon's Forge
+| result = Void Artifact | amount = 1
+| Entropic Bar | 15
+| Entropic Frond | 20
+| Auric Bar | 5
+}}<!--
+-->{{recipes/register
+| station = Draedon's Forge
+| result = Brain of the Legendary | amount = 1
+| Brain of Confusion | 1
+| Entropic Bar | 10
+| Auric Bar | 5
+}}<!--

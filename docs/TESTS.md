@@ -3107,6 +3107,14 @@ Commande : `/wikievent hydrabots` (surface, de nuit de préférence).
 - [ ] Recettes visibles chez le Guide : pièces Abyssal (avec un Lumenyl) et Hadopelagic (avec un Mollusk Husk), Ore Spawner Staff (avec un Antlion Bar), Plasma
       Rifle avec un Musket ou un Undertaker, Cosmic Immaterializer avec un Energy Staff.
 
+## 268. Objets sans source (22/12, les deux modes)
+
+- [ ] Recettes visibles chez le Guide : Aeries, Crimsaber, Daylight, Heart Rapier, Reaver Helmet (recettes « historiques » du wiki).
+- [ ] Reinforced Acidplate et Noctiplate à la Hellforge, leurs murs au Work Bench ; Void Artifact et Brain of the Legendary à la Draedon's Forge.
+- [ ] `/wikigive Esseric Cake` : les autres objets de l'inventaire prennent son image, son nom et son infobulle, et Evercold s'applique ;
+      tout redevient normal sans lui. Le vendre retire 22 pièces de cuivre.
+- [ ] Meld Gunk (long, à voir en partie) : en Hardmode, après 20 minutes, des blocs astraux des Cavernes deviennent du Meld Gunk, impossible à casser.
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (21/12) **Objets de Calamity cités sans page** (liens rouges les plus fréquents du wiki en ligne, venus des

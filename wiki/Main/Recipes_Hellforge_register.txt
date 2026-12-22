@@ -254,5 +254,19 @@
 | Essence of Zot | 1
 | Obsidian | 3
 }}<!--
+-->{{recipes/register
+| station = Hellforge
+| result = Reinforced Acidplate | amount = 25
+| Corroded Fossil | 1
+| Entropic Bar | 1
+| Obsidian | 25
+}}<!--
+-->{{recipes/register
+| station = Hellforge
+| result = Reinforced Noctiplate | amount = 25
+| Noctic Reactive Essence | 1
+| Entropic Bar | 1
+| Obsidian | 25
+}}<!--
 
 -->

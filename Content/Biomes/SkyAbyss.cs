@@ -240,6 +240,10 @@ namespace CalamityFandom.Content.Biomes
                 Nests.Add(new Point(cx, cy));
             }
 
+            // Esseric Cake page: 5% of the ore if Umbrus was defeated on April First
+            if (Common.World.EssericCakeSystem.IsAprilFirst(System.DateTime.Now))
+                Common.World.EssericCakeSystem.Bake(Area, rand);
+
             WorldGen.RangeFrame(x0 - 1, y0 - 1, x1 + 1, y1 + 1);
         }
 

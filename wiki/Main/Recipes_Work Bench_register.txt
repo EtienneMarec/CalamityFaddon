@@ -721,5 +721,25 @@
 | station = Work Bench
 | result = Golden Eagle | amount = 2
 |Golden Eagle| 1}}<!--
+-->{{recipes/register
+| station = Work Bench
+| result = Reinforced Acidplate Wall | amount = 4
+| Reinforced Acidplate | 1
+}}<!--
+-->{{recipes/register
+| station = Work Bench
+| result = Reinforced Acidplate | amount = 1
+| Reinforced Acidplate Wall | 4
+}}<!--
+-->{{recipes/register
+| station = Work Bench
+| result = Reinforced Noctiplate Wall | amount = 4
+| Reinforced Noctiplate | 1
+}}<!--
+-->{{recipes/register
+| station = Work Bench
+| result = Reinforced Noctiplate | amount = 1
+| Reinforced Noctiplate Wall | 4
+}}<!--
 
 }}-->

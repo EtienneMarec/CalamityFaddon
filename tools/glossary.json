@@ -156,6 +156,8 @@
     "StormWeaver": "Storm Weaver",
     "Yharon": "Jungle Dragon, Yharon"
   },
+  "historicalRecipes": ["Aeries", "Ancient Crusher", "Crimsaber", "Daylight", "Moonlight", "Defiled Feather", "Demonic Pitchfork",
+    "Determination Breaker", "Frostspark Bullet", "Heart Rapier", "Reaver Helmet", "Reaver Mask"],
   "pendingIngredients": ["Green Demon Head", "Sharanga"],
   "unsourcedIngredients": {
     "Aegisalt Ore": "", "Ferozium Ore": "", "Violium Ore": "",

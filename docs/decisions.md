@@ -6621,8 +6621,25 @@ Type « Crafting material » et type2 « Covering » : `gen_items.py` en faisait
 - Ore Spawner Staff : « can be crafted with Antlion Bars ». **[choix]** 10 Antlion Bar à l'Iron Anvil.
 - Plasma Rifle : « Musket/The Undertaker » était lu « Musket Undertaker », la recette du wiki ne s'appliquait pas. Cosmic Immaterializer : le registre disait
   Sanctified Spark, nom que Calamity a donné depuis à l'Energy Staff du wiki.
-- Laissés sans source : plaques et murs Reinforced (contenu retiré, `{{Historical content}}`) ; tables et établis Miracle, Hypermonolith, Stiriatic et Repaired
+- Laissés sans source : tables et établis Miracle, Hypermonolith, Stiriatic et Repaired
   Shatterite (leurs blocs n'ont pas de page) ; Absolute Gel, Something et Essence of Absolute (cinq ingrédients sans page).
+
+### Objets sans source : recettes historiques, Esseric Cake, Meld Gunk (22/12, les deux modes)
+
+- **[choix]** Douze objets que le mod a remis en jeu ne se trouvaient nulle part : leur recette n'est que dans `Recipes_Historical_register`, que l'outil ignorait.
+  Elle s'applique maintenant pour eux seuls (`historicalRecipes` de `tools/glossary.json`) : Aeries (deux recettes, comme sa page), Ancient Crusher, Crimsaber,
+  Daylight, Moonlight, Defiled Feather, Demonic Pitchfork, Determination Breaker, Frostspark Bullet (deux recettes), Heart Rapier, Reaver Helmet, Reaver Mask.
+  « Altar » = Demon Altar ou Crimson Altar. Restent sans recette les matériaux qui ne servent plus à rien : Ancient Feather, Ashen Key, Crystallite, Diamond Dust.
+- **[choix]** « Craftable » d'après leur page, mais sans recette nulle part, post-Umbrus : Reinforced Acidplate et Noctiplate (Hellforge, 25 pour 1 Entropic Bar,
+  25 Obsidian et 1 Corroded Fossil ou 1 Noctic Reactive Essence), leurs murs (4 par bloc, Work Bench), Void Artifact (15 Entropic Bar, 20 Entropic Frond,
+  5 Auric Bar) et Brain of the Legendary (Brain of Confusion, 10 Entropic Bar, 5 Auric Bar) à la Draedon's Forge. Ajoutées aux registres de `wiki/`.
+  Les murs Reinforced Freezeplate et Redplate restent sans source : leurs blocs n'ont pas de sprite.
+- **Esseric Cake** (`Common/World/EssericCake.cs`) : 5 % de l'Esseric Ore du Sky Abyss si celui-ci apparaît un 1er avril (date de l'ordinateur ou du serveur).
+  En avoir un dans l'inventaire donne Evercold et change l'image, le nom et l'infobulle de tous les autres objets de l'inventaire ; le vendre coûte 22 pièces de cuivre.
+  **[technique]** Seul l'affichage change : les objets gardent leur vrai nom et leurs effets.
+- **Meld Gunk** (`Common/World/MeldGunk.cs`) : remplace au hasard les blocs astraux des Cavernes, en Hardmode, 20 minutes après l'arrivée de l'infection ; indestructible,
+  explosifs compris. **[choix]** Une seule horloge par monde (pas une par bloc), lancée par le premier bloc astral des Cavernes ; un bloc sur quinze à chaque mise à jour
+  aléatoire, soit quelques heures de jeu pour une zone entière. L'Astral Ore n'est pas touché. L'objet reste introuvable, comme le dit la page.
 
 ## 8 bis. Shortstrike (`tools/gen_shortstrike.py`, `Common/Shortstrike/`, page Shortstrike)
 

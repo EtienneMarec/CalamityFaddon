@@ -50,10 +50,10 @@ namespace CalamityFandom.Content.Tiles
         };
 
         /// <summary>"It cannot be destroyed with explosives" (block pages).</summary>
-        private static readonly System.Collections.Generic.HashSet<string> NoExplode = new() { "SkylacStone", "SkylacCrystal", "Sporezol", "LifeOre", "ShadowspecOre", "TitanicSnow", "TitanicShale", "ThoriumOre" };
+        private static readonly System.Collections.Generic.HashSet<string> NoExplode = new() { "SkylacStone", "SkylacCrystal", "Sporezol", "LifeOre", "ShadowspecOre", "TitanicSnow", "TitanicShale", "ThoriumOre", "MeldGunk" };
 
-        /// <summary>"It is impossible to break" (Sporezol, 14/12).</summary>
-        private static readonly System.Collections.Generic.HashSet<string> Unbreakable = new() { "Sporezol" };
+        /// <summary>"It is impossible to break" (Sporezol, Meld Gunk).</summary>
+        private static readonly System.Collections.Generic.HashSet<string> Unbreakable = new() { "Sporezol", "MeldGunk" };
 
         public override bool CanKillTile(int i, int j, ref bool blockDamaged) => !Unbreakable.Contains(data.Name);
 

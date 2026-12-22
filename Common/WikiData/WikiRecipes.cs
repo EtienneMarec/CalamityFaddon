@@ -111,6 +111,7 @@ namespace CalamityFandom.Common.WikiData
             ["placed bottle"] = TileID.Bottles,
             ["alchemy table only"] = TileID.AlchemyTable,
             ["demon altar"] = TileID.DemonAltar,
+            ["altar"] = TileID.DemonAltar,
             ["ancient manipulator"] = TileID.LunarCraftingStation,
             ["tinkerer's workshop"] = TileID.TinkerersWorkbench,
             ["hellforge"] = TileID.Hellforge,

@@ -18,8 +18,9 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from wiki_index import OUR_MAIN, ROOT, extract_template, has_mode, pick_mode  # noqa: E402
 
 OUT = os.path.join(ROOT, "WikiData", "recipes.json")
-# Pages qui ne décrivent pas de vraies recettes d'artisanat
-SKIP_PAGES = {"Recipes_Historical_register.txt"}
+# Recettes retirées : lues seulement pour les objets de tools/glossary.json (historicalRecipes), que le mod a remis en jeu
+# et que rien d'autre ne donne
+HISTORICAL = "Recipes_Historical_register.txt"
 
 
 def split_all(body):
@@ -177,12 +178,13 @@ def main():
 
     recipes, problems = [], []
     named_keys = collections.Counter()
+    revived = set(json.load(open(os.path.join(ROOT, "tools", "glossary.json"), encoding="utf-8"))["historicalRecipes"])
     for fname in sorted(pages):
-        if fname in SKIP_PAGES:
-            continue
         text = open(pages[fname], encoding="utf-8", errors="replace").read()
         for m in re.finditer(r"\{\{\s*[Rr]ecipes/register\s*\|", text):
             positional, named = split_all(extract_template(text, m.start()))
+            if fname == HISTORICAL and clean_name(named.get("result", "")) not in revived:
+                continue
             named_keys.update(named.keys())
             recipes += recipes_by_mode(positional, named, fname, problems)
 

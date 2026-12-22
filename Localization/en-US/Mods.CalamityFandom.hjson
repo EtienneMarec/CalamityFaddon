@@ -12698,6 +12698,8 @@ SupremeBarrier: {
 	Clock: The curse lifts only when the clock reads 13:12
 }
 
+EssericCake.Price: "Sell price: -{0} copper"
+
 SkyAbyss: {
 	Risen: Chunks of the abyss have risen into the skies.
 }
