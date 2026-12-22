@@ -31,5 +31,5 @@ Everything needed to craft '''[[Clockwork Bar]]''', from the recipes of the game
 |<span class="ajaxHide"> {{Guides
 | show-main = yes
 | show-prog = yes
-}}
+}}</span>
 |}

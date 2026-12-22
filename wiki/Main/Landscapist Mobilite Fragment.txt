@@ -11,7 +11,6 @@
 | debuffduration = 1 seconds
 | hardmode = yes
 }}
-|}
 
 The '''Landscapist Mobilite Fragment''' is a craftable [[Hardmode]] [[covering]] that provides a 25 tile dash which creates leaves that inflict Plague on your enemies, the dash only works if the player is touching a solid block and if its not touching any liquids.
 

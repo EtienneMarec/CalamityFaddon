@@ -15,13 +15,13 @@ The Calamity Mod adds numerous '''slime''' [[enemies]] that can be found in vari
 | {{dv|130|260}} || {{dv|30|60}} || 12 || align=right | {{sc|1}} || [[File:Ebonian Blight Slime Banner.png]] || {{item|mode=image|Blighted Gel}} 15-16<br/> {{item|mode=image|Gel}} 10-14 || align=left | <small>Spawns in [[The Corruption]] biome.</small>
 |-
 | '''{{item|Crimulan Blight Slime}}'''
-| {{dv|130|260}} || {{dv|30|60}} || 12 || align=right | {{sc|1}} || [[File:Crimulan Blight Slime Banner.png]] || {{item|mode=image|Blighted Gel}} 15-16<br/> {{item|mode=image|Gel}} 10-14 || align=left | <small>Spawns in [[The Crimson]] biome.
+| {{dv|130|260}} || {{dv|30|60}} || 12 || align=right | {{sc|1}} || [[File:Crimulan Blight Slime Banner.png]] || {{item|mode=image|Blighted Gel}} 15-16<br/> {{item|mode=image|Gel}} 10-14 || align=left | <small>Spawns in [[The Crimson]] biome.</small>
 |-
 | '''{{item|Silicic Slime}}'''
 | {{dv|100|155}} || {{dv|16|32}} || 8 || align="right" | {{sc|2}} || [[File:Silicic Slime Banner.png]] || {{item|mode=image|Silicon Ore}} 10-26 || align="left" | <small>Spawns in water in the [[Ocean]] and [[Sulphurous Sea]].</small>
 |-
 | '''{{item|Famine Slime}}'''
-| {{dv|150|735}} || {{element|Poison}} {{dv|25|50}} (Contact)<br />{{element|Poison}} {{dv|20|40}} (Darts) || 4 || align="right" | {{sc|1}} || {{na}} || {{item|mode=image|Sulphuric Scale}} 1-2<br />{{item|mode=image|Apocalyptic Ore}} 10-26<br /><small>{{item|mode=image|Urchin Stinger}}</small> || align="left" | <small>Spawns in the [[Sulphurous Sea]] after [[Acidsighter]] has been defeated.
+| {{dv|150|735}} || {{element|Poison}} {{dv|25|50}} (Contact)<br />{{element|Poison}} {{dv|20|40}} (Darts) || 4 || align="right" | {{sc|1}} || {{na}} || {{item|mode=image|Sulphuric Scale}} 1-2<br />{{item|mode=image|Apocalyptic Ore}} 10-26<br /><small>{{item|mode=image|Urchin Stinger}}</small> || align="left" | <small>Spawns in the [[Sulphurous Sea]] after [[Acidsighter]] has been defeated.</small>
 |-
 | '''{{item|Aero Slime}}'''
 | {{dv|120|180}} || {{dv|18|36}} || 10 || align="right" | {{sc|3}} || [[File:Aero Slime Banner.png]] || {{item|mode=image|Aerialite Ore}} 10-26 || align="left" | <small>Spawns in the [[Cavern]] layer after [[The Hive Mind]] or [[The Perforators]] have been defeated.<br />Flying AI.</small>
@@ -60,7 +60,7 @@ The Calamity Mod adds numerous '''slime''' [[enemies]] that can be found in vari
 | {{dv|350|700}} || {{element|Poison}} {{dv|55|110}} (Contact)<br/>{{element|Stab}} {{dv|44|100}} (Darts) || 25 || align="right" | {{sc|10}} || [[File:Pestilent Slime Banner.png]] || {{item|mode=image|Plague Cell Canister}} 1-2<br />{{item|mode=image|Apocalyptic Ore}} 10-26<br /><small>{{item|mode=image|Stinger}}</small> || align="left" | <small>Spawns in the [[Jungle]] after [[Golem]] has been defeated.<br />Fires spike projectiles.</small>
 |-
 | '''{{item|War Slime}}'''
-| {{dv|600|1200}} || {{dv|90|180}} (Contact)<br />{{dv|74|148}} (Darts) || 18 || align="right" | {{sc|1}} || {{na}} || {{item|mode=image|Brimstone Slag}} 1-2<br />{{item|mode=image|Apocalyptic Ore}} 10-26<br /><small>{{item|mode=image|Charred Ore}}</small> || align="left" | <small>Spawns in the [[Brimstone Crag]] after [[Ravager]] has been defeated.
+| {{dv|600|1200}} || {{dv|90|180}} (Contact)<br />{{dv|74|148}} (Darts) || 18 || align="right" | {{sc|1}} || {{na}} || {{item|mode=image|Brimstone Slag}} 1-2<br />{{item|mode=image|Apocalyptic Ore}} 10-26<br /><small>{{item|mode=image|Charred Ore}}</small> || align="left" | <small>Spawns in the [[Brimstone Crag]] after [[Ravager]] has been defeated.</small>
 |-
 | '''{{item|Side Mollusk}}'''
 | {{dv|900|1,800}} || {{element|Magic}} {{dv|100|200}} (Contact)<br/>{{element|Dark}} {{dv|120|240}} (Phantasmal Bolt) || 40 || align="right" | {{gc|5}} || [[File:Side Mollusk Banner.png]] || {{item|mode=image|Exodium Cluster}} 10-26 || align="left" | <small>Spawns in the [[Space]] layer in Godseeker Mode.</small>
@@ -69,7 +69,7 @@ The Calamity Mod adds numerous '''slime''' [[enemies]] that can be found in vari
 | {{dv|1,000|2,000}} || {{dv|80|160}} || 50 || align="right" | {{gc|3}} || [[File:Bloom Slime Banner.png]] || {{item|mode=image|Tarragon Ore}} 10-26 || align="left" | <small>Spawns in the [[Cavern]] layer after [[Providence]] has been defeated.</small>
 |-
 | '''{{item|Death Slime}}'''
-| {{dv|2400|4800}} || {{element|Dark}} {{dv|120|240}} (Contact)<br />{{element|Dark}} {{dv|114|228}} (Darts) || 37 || align="right" | {{gc|1}} || {{na}} || {{item|mode=image|Phantoplasm}} 1-2<br />{{item|mode=image|Apocalyptic Ore}} 10-26<br /><small>{{item|mode=image|Ectoplasm}}</small> || align="left" | <small>Spawns in the [[Dungeon]] after [[Polterghast]] has been defeated.
+| {{dv|2400|4800}} || {{element|Dark}} {{dv|120|240}} (Contact)<br />{{element|Dark}} {{dv|114|228}} (Darts) || 37 || align="right" | {{gc|1}} || {{na}} || {{item|mode=image|Phantoplasm}} 1-2<br />{{item|mode=image|Apocalyptic Ore}} 10-26<br /><small>{{item|mode=image|Ectoplasm}}</small> || align="left" | <small>Spawns in the [[Dungeon]] after [[Polterghast]] has been defeated.</small>
 |-
 | '''{{item|Glacial Slime}}'''
 | {{dv|10,500|14,700}} || {{dv|110|220}} || 30 || align="right" | {{value|0|3|75}} || {{na}} || {{item|mode=image|Frozen Hellstone}} {{dv|3-6}}<br />{{item|mode=image|Gel}} {{dv|23-30}}|| align="left" | <small>Spawns in [[Frozen Hell]].</small>

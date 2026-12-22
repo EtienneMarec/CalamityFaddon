@@ -18,7 +18,6 @@
 | projcaption = Star-Killing Beam
 | proj2 = Flaming Shard.gif
 | proj2caption = Lingering Stellar Spark
-|}
 }}
 |{{item drops infobox
 | [[Astrum Deus]]|1|{{dv||||100%}}

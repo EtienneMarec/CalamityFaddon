@@ -2,7 +2,7 @@
 |<span class="ajaxHide">
 {{main|Lore}}
 '''Lore Items''' are items with a piece of lore written into them, and are dropped by their respective [[boss]] on their first kill. They are also able to be crafted using [[Victory Shard]]s and the boss's respective [[trophy]]. The descriptions of these items are insights and commentary on both locations the player has been to and bosses the player has slain. They are implied to be written from the point of view of the Jungle Tyrant, Yharim.
-
+</span>
 |}
 {{item/options|mode=table}}
 {| class="terraria lined sortable" style="margin:0; width:100%"

@@ -348,5 +348,4 @@
 | result = Flower of Happiness | amount = 1
 | Sunflower | 1
 | Fallen Star | 5
-}}<!--
 }}

@@ -19,6 +19,7 @@
 | include = {item infobox¦:coverings/dpl}
 | mode = userformat
 }}
+|}
 {| width="100%"
 |<span class="ajaxHide">
 {{Master Template Equipables

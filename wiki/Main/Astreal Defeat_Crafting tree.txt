@@ -112,7 +112,6 @@ Everything needed to craft '''[[Astreal Defeat]]''', from the recipes of the gam
 * {{item|Shadowflame Bow}} × 1
 </div>
 <!-- End of the generated tree -->Please note that for the Spirit Flame recipe you need 2 Titanium/Adamantite Bars as well
-</div>
 
 {| width="100%"
 |<span class="ajaxHide">

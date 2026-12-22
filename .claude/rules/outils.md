@@ -34,6 +34,7 @@ python tools/old_tooltips.py                    # infobulles de Calamity par moi
 python tools/old_strings.py                     # toutes les phrases du code par date -> data/old_strings.json
 python tools/compare_wikigg.py                  # Fandom / officiel / historique -> reports/wikigg_diff.md (revue : tools/diff_review.json, docs/DIFF_FANDOM.md)
 python tools/check_navboxes.py                  # objets absents des grands encadrés de navigation du wiki (--add f.json pour les ranger)
+python tools/check_wiki_syntax.py               # pages de wiki/ mal fermées (accolades, tableaux, balises), ~2 s
 python tools/legacy_risks.py                    # portages qui réutilisent une classe de Calamity refaite depuis -> reports/legacy_risks.md (~4 min)
 python tools/gen_weapons_page.py                # page Weapons de wiki/ rangée par classe, type et stade
 python tools/gen_events_page.py                 # page Events de wiki/ (sections d'Invasions + événements du mod)

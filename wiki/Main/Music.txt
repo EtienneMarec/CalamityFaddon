@@ -20,8 +20,8 @@ A slow, serene and somewhat melancholy theme which plays whilst the player is in
 ==== [https://youtu.be/rjz7PzDzOGE caustic tides] ====
 A calming and tamer version of wasteland which plays whilst the player is in the [[Sulphurous Sea]] [[biome]] at night, it was created by Heart Plus Up! and it was one of the two tracks originally created for [https://steamcommunity.com/sharedfiles/filedetails/?id=2816188633 Vanilla Calamity Mod Music].
 
-==== <font face="thecalamity" color="#ff0000"><span style="text-shadow: 0 0 20px black;">[https://youtu.be/4QcFZ7mlbOE Stained Smeared Calamity]</font> {{Fantag}} ====
-A high energy intense industrial death metal track that plays during the battle with <font face="thecalamity" color="#ff0000"><span style="text-shadow: 0 0 20px black;">[[The Calamity]]</font>, composed by Jteoh.
+==== <font face="thecalamity" color="#ff0000"><span style="text-shadow: 0 0 20px black;">[https://youtu.be/4QcFZ7mlbOE Stained Smeared Calamity]</span></font> {{Fantag}} ====
+A high energy intense industrial death metal track that plays during the battle with <font face="thecalamity" color="#ff0000"><span style="text-shadow: 0 0 20px black;">[[The Calamity]]</span></font>, composed by Jteoh.
 
 ==== [https://www.youtube.com/watch?v=Sro_uS1_0Uo The Fabrication] {{Fantag}} ====
 Theme of [[the Inventors]], composed by Brimston Premium.
