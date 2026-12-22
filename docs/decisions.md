@@ -6690,6 +6690,13 @@ manquait le XO-Tell pour que l'Aurikia-5220 soit fabricable.
 - **[choix]** 44 pages ne portent plus « à faire » : contenu présent dans le mod ou le jeu (Astral Lash, Exo Enemies, Venom, Effigies...),
   listes sans bandeau (Bars, Ores, Whips, Wings...), contenu retiré raconté au passé en « historique » (Brimstone Key, Stress, Life Seeker...).
 
+### Otherworldly Log (22/12, `Content/Items/DraedonMisc/OtherworldlyLog.cs`, dans tous les modes)
+
+- Page : utilisé, il affiche la page en langue de Draedon (image du wiki). Clic ou Échap pour fermer.
+- **[choix, provisoire]** Sa source, l'Ultimate Boss Rush, demande 21 boss qui n'existent pas : en attendant, la fin du Boss Rush le donne à
+  chaque joueur, avec le Rock de Calamity. Rareté « a » de la page (illisible) → 16 (Epilogue).
+- **[technique]** Challenge Progress Bar et Arena Block existent dans Calamity (barre de vie des boss, arène de Supreme Calamitas) : bandeau « dans le jeu ».
+
 ## 8 bis. Shortstrike (`tools/gen_shortstrike.py`, `Common/Shortstrike/`, page Shortstrike)
 
 - **[validé 22/10]** Système créé d'après la page : jauge de 100 points (1 point tous les 10 dégâts d'épée courte et par

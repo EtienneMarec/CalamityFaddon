@@ -2950,6 +2950,11 @@ Items: {
 			'''
 	}
 
+	OtherworldlyLog: {
+		DisplayName: Otherworldly Log
+		Tooltip: ...
+	}
+
 	OnyxStaff: {
 		DisplayName: Onyx Staff
 		Tooltip: Shoots three black bolts

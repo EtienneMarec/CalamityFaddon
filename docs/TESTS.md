@@ -3135,6 +3135,11 @@ Commande : `/wikievent hydrabots` (surface, de nuit de préférence).
       partent jusqu'au curseur (plus loin après 1,5 s) puis reviennent en tournant, des balles partent en rafale, les arbres
       traversés tombent d'un coup
 
+## 272. Otherworldly Log (22/12, les deux modes)
+
+- [ ] `/wikigive Otherworldly Log` : l'utiliser affiche la page rouge au milieu de l'écran ; un clic la ferme, Échap aussi (sans
+      ouvrir l'inventaire). Lâché pour chaque joueur à la fin du Boss Rush, à côté du Rock
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (21/12) **Objets de Calamity cités sans page** (liens rouges les plus fréquents du wiki en ligne, venus des
