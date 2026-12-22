@@ -123,12 +123,8 @@ intégrer leurs pages (ici, ou en sous-mods), et les addons pas encore classés.
 
 ## Phase finale — Polir les pages de guide du wiki (demande du 07/12, « à la fin »)
 
-- [ ] **Arbres de craft** (37 pages `* Crafting tree`, ex. Alluvion) : ils datent du Fandom et ne suivent plus
-      toutes les recettes appliquées (`WikiData/recipes.json`, Calamity++ `Balance/recipes.json`) ni les noms du mod.
-      Idée : les comparer automatiquement aux recettes du jeu (ingrédients, quantités, station), lister les écarts,
-      puis corriger la page ou la générer (`{{mode}}` si les deux modes diffèrent). Comparaison faite le 12/12 :
-      `python tools/check_crafting_trees.py` → `reports/crafting_trees.md` (34 arbres sur 37 avec des écarts :
-      54 quantités, 254 ingrédients absents de l'arbre ; les quantités de l'arbre sont des totaux). Reste : corriger.
+- [x] **Arbres de craft** (22/12) : les 35 pages `* Crafting tree`, plus Essential Essence Bar et Alloy Bar, sont écrites depuis les vraies
+      recettes du jeu par `python tools/gen_crafting_trees.py` (à relancer après `selftest.py --mode all` si des recettes changent).
 - [ ] **Un guide de stratégie par boss** (`Guide:<Boss> strategies`) : 36 guides existent (Fandom), environ 60 boss
       du wiki n'en ont pas (comptage par l'infobox, à affiner : boss inventés, de blague ou d'addon compris), d'où des
       liens « manquants ». Écrire au moins un guide court (apparition, attaques, conseils, équipement) pour chaque boss

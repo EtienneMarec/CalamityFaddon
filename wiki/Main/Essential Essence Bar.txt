@@ -11,6 +11,7 @@
 '''Essential Essence Bars''' are a [[Hardmode]] [[Bars | Bar]] crafted from several materials. It is used in many Hardmode recipes, as well as to craft the [[Essence of Absolute]].
 
 == Crafting ==
+{{dablink|For a full crafting tree, see [[Essential Essence Bar/Crafting tree|here]].}}
 === Recipe ===
 {{recipes|view=infobox|result={{PAGENAME}}}}
 

@@ -241,3 +241,38 @@ td.result img, td.ingredients img {
 .mw-parser-output .i > [typeof~="mw:Error"]:not(:only-child) {
 	display: none;
 }
+
+/* Crafting trees (tools/gen_crafting_trees.py): nested lists with their branches */
+.craft-tree {
+	overflow-x: auto;
+	line-height: 1.9;
+}
+.craft-tree ul {
+	list-style: none;
+	margin: 0 0 0 .7em;
+	padding: 0;
+}
+.craft-tree ul ul li {
+	position: relative;
+	margin: 0;
+	padding-left: 1.2em;
+	border-left: 1px solid #a2a9b1;
+}
+.craft-tree ul ul li:last-child {
+	border-left-color: transparent;
+}
+.craft-tree ul ul li::before {
+	content: "";
+	position: absolute;
+	left: -1px;
+	top: 0;
+	width: 1em;
+	height: .95em;
+	border-left: 1px solid #a2a9b1;
+	border-bottom: 1px solid #a2a9b1;
+}
+.craft-total ul {
+	list-style: none;
+	margin: 0;
+	columns: 16em auto;
+}

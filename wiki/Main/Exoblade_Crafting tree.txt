@@ -1,311 +1,194 @@
-<div class="crafting-tree">{{diagram
-
-
-|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|#
-|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|SoulM|_|SoulF|_|SoulS|_|BreaB|_|Hell9|_|Obsi2|_|MetO1|_|_|_|_|#
-|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|      _|      _|      _|      _|      _|      _|      _|_|_|_|#
-|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|`|-|-|-|^|-|-|-|^|-|-|-|(|_|_|_|)|-|-|-|'|_|_|_|I|_|_|_|_|_|#
-|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|I|_|_|HEFRG|_|_|_|_|_|PHFRG|_|_|_|_|#
-|ChaO1|_|Hell2|_|EssC1|_|Ecto1|_|CryoO|_|Obsi1|_|Hell1|_|_|I|_|_|HelB2|_|Ecto2|_|MetB1|_|LumiO|#
-|      _|      _|      _|      _|      _|      _|      _|_|I|_|_|      _|      _|      _|     |#
-|_|`|-|-|-|(|_|_|_|`|-|-|-|(|_|_|_|I|_|_|_|`|-|-|-|(|_|_|_|)|-|-|-|'|_|_|_|`|-|-|-|(|_|_|_|I|_|#
-|_|_|_|_|HMFRG|_|_|_|_|_|HMANV|_|HMFRG|_|_|_|_|_|HEFRG|_|_|I|_|_|_|_|_|_|_|_|_|_|HMANV|_|_|§|_|#
-|MiMaT|_|UnhC1|_|BroHS|_|CorC1|_|CryoB|_|SoulL|_|HelB1|_|_|I|_|_|EssS2|_|TeMTr|_|ComeQ|_|LumiB|#
-|      _|      _|      _|      _|      _|      _|      _|_|I|_|_|      _|      _|      _|     |#
-|_|:|_|_|_|`|-|-|-|+|-|-|-|'|_|_|_|`|-|-|-|^|-|-|-|(|_|_|_|)|-|-|-|'|_|_|_|I|_|_|_|)|-|-|-|'|_|#
-|_|₪|_|_|_|_|_|_|HMANV|_|_|_|_|_|_|_|_|_|_|_|_|_|HMANV|_|HMANV|_|_|_|_|_|_|§|_|_|_|§|_|_|_|_|_|#
-|MirMa|_|_|_|_|_|AnarB|_|_|_|_|_|_|_|_|_|_|_|_|_|FlarB|_|PhoeB|_|_|_|_|_|TerTM|_|StelS|_|_|_|_|#
-|      _|_|_|_|_|      _|_|_|_|_|_|_|_|_|_|_|_|_|      _|      _|_|_|_|_|      _|      _|_|_|_|#
-|_|`|-|-|-|-|-|-|-|^|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|+|-|-|-|^|-|-|-|-|-|-|-|^|-|-|-|'|_|_|_|_|_|#
-|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|₪|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|#
-|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|Exobl|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|#
-
-<!-- •• CRAFTING MATERIALS •• -->
-
-|Exobl_cols = 3
-|Exobl_rows = 2
-|Exobl = {{item|Exoblade|size=36px}}
-
-|MiMaT_cols = 3
-|MiMaT_rows = 2
-|MiMaT = ''[[Miracle Matter/Crafting tree|Miracle Matter<br/>crafting tree]]''
-
-|MirMa_cols = 3
-|MirMa_rows = 2
-|MirMa = {{item|Miracle Matter}}
-
-<!-- ••• Terratomere ••• -->
-
-|TerTM_cols = 3
-|TerTM_rows = 2
-|TerTM = {{item|Terratomere|size=36px}}
-
-|TeMTr_cols = 3
-|TeMTr_rows = 2
-|TeMTr = ''[[Terratomere/Crafting tree|Terratomere<br/>crafting tree]]''
-
-<!-- ••• Anarchy Blade ••• -->
-
-|AnarB_cols = 3
-|AnarB_rows = 2
-|AnarB = {{item|Anarchy Blade|size=36px}}
-
-|UnhC1_cols = 3
-|UnhC1_rows = 2
-|UnhC1 = {{item|Unholy Core}} × 5
-
-|Hell2_cols = 3
-|Hell2_rows = 2
-|Hell2 = {{item|Hellstone}} × 20<br/>
-<div style="font-size: 0.75em">( [[Underworld]] )</div>
-
-|ChaO1_cols = 3
-|ChaO1_rows = 2
-|ChaO1 = {{item|Charred Ore}} × 20<br/>
-<div style="font-size: 0.75em">( [[Underworld]] )</div>
-
-|BroHS_cols = 3
-|BroHS_rows = 2
-|BroHS = {{item|Broken Hero Sword|size=26px}}<br/>
-( {{item|mode=image|Mothron|size=30px}} {{item|mode=image|image=Calamitas map.png|size=24px}})
-
-|CorC1_cols = 3
-|CorC1_rows = 2
-|CorC1 = {{item|Core of Chaos}} × 3<br/>
-( {{item|mode=image|Fleshy Geode|size=20px}} {{item|mode=image|Necromantic Geode|size=20px}} )
-
-|EssC1_cols = 3
-|EssC1_rows = 2
-|EssC1 = {{item|Essence of Chaos}}<br/>
-<span style="font-size:0.75em"> ( Fire / Evil related creatures )</span>
-
-|Ecto1_cols = 3
-|Ecto1_rows = 2
-|Ecto1 = {{item|Ectoplasm}}<br/>
-( {{item|mode=image|Ectoblood|size=14px}} × 3 / {{item|mode=image|Dungeon Spirit|size=16px}} )
-
-<!-- ••• Baleful Harvester ••• -->
-
-|BaleH_cols = 3
-|BaleH_rows = 2
-|BaleH = {{item|Baleful Harvester|size=36px}}
-
-|TheHB_cols = 3
-|TheHB_rows = 2
-|TheHB = {{item|The Horseman's Blade|size=36px}}<br/>
-( {{item|mode=image|image=Map Icon Pumpking.png|Pumpking|size=20px}} )
-
-|SpooW_cols = 3
-|SpooW_rows = 2
-|SpooW = {{item|Spooky Wood}} × 200<br/>
-( {{item|mode=image|image=Map Icon Mourning Wood.png|Mourning Wood|size=20px}} {{item|mode=image|Splinterling||size=16px}} )
-
-|Pumpk_cols = 3
-|Pumpk_rows = 2
-|Pumpk = {{item|Pumpkin}} × 30<br/>
-( {{item|mode=image|image=Map Icon Dryad.png|Dryad|size=30px}} )
-
-|BookS_cols = 3
-|BookS_rows = 2
-|BookS = {{item|Book of Skulls}}<br/>
-( {{item|mode=image|image=Map Icon Skeletron.png|Skeletron|size=20px}} )
-
-<!-- ••• Flarefrost Blade ••• -->
-
-|FlarB_cols = 3
-|FlarB_rows = 2
-|FlarB = {{item|Flarefrost Blade|size=36px}}
-
-|CryoB_cols = 3
-|CryoB_rows = 2
-|CryoB = {{item|Cryonic Bar}} × 8<br/>
-( {{item|mode=image|Fleshy Geode|size=20px}} {{item|mode=image|Necromantic Geode|size=20px}} )
-
-|CryoO_cols = 3
-|CryoO_rows = 2
-|CryoO = {{item|Cryonic Ore}} × 40<br/>
-<span style="font-size:0.75em">( [[Ice biome]] / {{item|mode=image|Cryo Slime|size=16px}} )</span>
-
-| SoulL_cols = 3
-| SoulL_rows = 2
-| SoulL = {{item|Soul of Light}} × 3<br/>
-<div style="font-size: 0.75em">( [[Underground Hallow]] )</div>
-
-|HelB1_cols = 3
-|HelB1_rows = 2
-|HelB1 = {{item|Hellstone Bar}} × 8
-
-|Obsi1_cols = 3
-|Obsi1_rows = 2
-|Obsi1 = {{item|Obsidian}} × 8<br/>
-( {{item|mode=image|Water|size=12px}} + {{item|mode=image|Lava|size=12px}} )
-
-|Hell1_cols = 3
-|Hell1_rows = 2
-|Hell1 = {{item|Hellstone}} × 24<br/>
-<div style="font-size: 0.75em">( [[Underworld]] )</div>
-
-<!-- ••• Phoenix Blade ••• -->
-
-|PhoeB_cols = 3
-|PhoeB_rows = 2
-|PhoeB = {{item|Phoenix Blade|size=36px}}
-
-|BreaB_cols = 3
-|BreaB_rows = 2
-|BreaB = {{item|Breaker Blade|size=36px}}
-
-|HelB2_cols = 3
-|HelB2_rows = 2
-|HelB2 = {{item|Hellstone Bar}} × 10
-
-|EssS2_cols = 3
-|EssS2_rows = 2
-|EssS2 = {{item|Essence of Sunlight}}<br/>
-<span style="font-size:0.75em">( Sky / Storm / Sun related creatures )</span>
-
-|SoulM_cols = 3
-|SoulM_rows = 2
-|SoulM ={{item|Soul of Might}} × 3<br/>
-( {{item|mode=image|image=Map Icon The Destroyer.png|The Destroyer|size=20px}} )
-
-|SoulF_cols = 3
-|SoulF_rows = 2
-|SoulF ={{item|Soul of Fright}} × 3<br/>
-( {{item|mode=image|image=Map Icon Skeletron Prime.png|Skeletron Prime|size=20px}} )
-
-|SoulS_cols = 3
-|SoulS_rows = 2
-|SoulS ={{item|Soul of Sight}} × 3<br/>
-( {{item|mode=image|image=Map Icon Retinazer (second form).png|The Twins|size=20px}} {{item|mode=image|image=Map Icon Spazmatism (second form).png|The Twins|size=20px}} )
-
-<!-- ••• Stellar Striker ••• -->
-
-|StelS_cols = 3
-|StelS_rows = 2
-|StelS = {{item|Stellar Striker|size=36px}}
-
-|LumiB_cols = 3
-|LumiB_rows = 2
-|LumiB = {{item|Luminite Bar}} × 5
-
-|LumiO_cols = 3
-|LumiO_rows = 2
-|LumiO = {{item|Luminite}} × 40<br/>
-( {{item|mode=image|image=Map Icon Moon Lord.png|Moon Lord|size=20px}} )
-
-<!-- •••• Comet Quasher •••• -->
-
-|ComeQ_cols = 3
-|ComeQ_rows = 2
-|ComeQ = {{item|Comet Quasher|size=36px}}
-
-|Ecto2_cols = 3
-|Ecto2_rows = 2
-|Ecto2 = {{item|Ectoplasm}} × 5<br/>
-( {{item|mode=image|Ectoblood|size=14px}} × 3 / {{item|mode=image|Dungeon Spirit|size=16px}} )
-
-|MetB1_cols = 3
-|MetB1_rows = 2
-|MetB1 = {{item|Meteorite Bar}} × 25
-
-|MetO1_cols = 3
-|MetO1_rows = 2
-|MetO1 = {{item|Meteorite}} × 75
-
-<!-- ••• Terra-cotta ••• -->
-
-|TerrC_cols = 3
-|TerrC_rows = 2
-|TerrC = {{item|Terra-cotta|size=36px}}
-
-|CorS1_cols = 3
-|CorS1_rows = 2
-|CorS1 = {{item|Core of Sunlight}} × 3
-
-|EssS1_cols = 3
-|EssS1_rows = 2
-|EssS1 = {{item|Essence of Sunlight}}<br/>
-<span style="font-size:0.75em">( Sky / Storm / Sun related creatures )</span>
-
-|Ecto3_cols = 3
-|Ecto3_rows = 2
-|Ecto3 = {{item|Ectoplasm}}<br/>
-( {{item|mode=image|Ectoblood|size=14px}} × 3 / {{item|mode=image|Dungeon Spirit|size=16px}} )
-
-|UnhC2_cols = 3
-|UnhC2_rows = 2
-|UnhC2 = {{item|Unholy Core}} × 3
-
-|Hell9_cols = 3
-|Hell9_rows = 2
-|Hell9 = {{item|Hellstone}} × 30<br/>
-<div style="font-size: 0.75em">( [[Underworld]] )</div>
-
-|ChaO9_cols = 3
-|ChaO9_rows = 2
-|ChaO9 = {{item|Charred Ore}} × 4<br/>
-<div style="font-size: 0.75em">( [[Underworld]] )</div>
-
-<!-- •••• Burnt Sienna •••• -->
-
-|BurnS_cols = 3
-|BurnS_rows = 2
-|BurnS = {{item|Burnt Sienna|size=36px}}
-
-|AshBl_cols = 3
-|AshBl_rows = 2
-|AshBl = {{item|Ash Block}} × 30
-
-|Obsi2_cols = 3
-|Obsi2_rows = 2
-|Obsi2 = {{item|Obsidian}} × 10<br/>
-( {{item|mode=image|Water|size=12px}} + {{item|mode=image|Lava|size=12px}} )
-
-|Amber_cols = 3
-|Amber_rows = 2
-|Amber = {{item|Amber}} × 5<br/>
-( {{item|mode=image|Amber Crawler|size=28px}} )
-
-|MetB2_cols = 3
-|MetB2_rows = 2
-|MetB2 = {{item|Meteorite Bar}} × 6
-
-|MetO2_cols = 3
-|MetO2_rows = 2
-|MetO2 = {{item|Meteorite}} × 3
-
-<!-- •• CRAFTING STATIONS •• -->
-
-|PHANV_cols = 3
-|PHANV_class = craft-station
-|PHANV = {{item|mode=image|Iron Anvil}} / {{item|mode=image|Lead Anvil}}
-
-|PHFRG_cols = 3
-|PHFRG_class = craft-station
-|PHFRG = {{item|mode=image|Furnace}}
-
-|HEFRG_cols = 3
-|HEFRG_class = craft-station
-|HEFRG = {{item|mode=image|Hellforge}}
-
-|HMANV_cols = 3
-|HMANV_class = craft-station
-|HMANV = {{item|mode=image|Mythril Anvil}} / {{item|mode=image|Orichalcum Anvil}}
-
-|HMFRG_cols = 3
-|HMFRG_class = craft-station
-|HMFRG = {{item|mode=image|Adamantite Forge}} / {{item|mode=image|Titanium Forge}}
-
-|§_cols = 1
-|§_class = craft-station
-|§ = {{item|mode=image|Ancient Manipulator}}
-
-|₪_cols = 1
-|₪_class = craft-station
-|₪ = {{item|mode=image|Draedon's Forge}}
-
-}}</div>
+<!-- Generated by tools/gen_crafting_trees.py -->
+Everything needed to craft '''[[Exoblade]]''', from the recipes of the game. The amounts are totals; an item made twice is only detailed the first time.
+
+<div class="craft-tree">
+* {{item|Exoblade}} <small>([[Draedon's Forge]])</small>
+** {{item|Terratomere}} × 1 <small>([[Terratomere/Crafting tree|crafting tree]])</small>
+** {{item|Terra-cotta}} × 1
+** {{item|Elemental Claymore}} × 1 <small>([[Ancient Manipulator]])</small>
+*** {{item|Catastrophe Clay Ore}} × 34
+*** {{item|Galactica Singularity}} × 4
+*** {{item|Elemental Bar}} × 8 <small>([[Ancient Manipulator]])</small>
+**** {{item|Galactica Singularity}} × 40
+*** {{item|Core of Calamity}} × 4 <small>([[Core of Calamity/Crafting tree|crafting tree]])</small>
+*** {{item|Life Alloy}} × 4 <small>([[Life Alloy/Crafting tree|crafting tree]])</small>
+*** {{item|Luminite Bar}} × 4 <small>([[Ancient Manipulator]])</small>
+**** {{item|Luminite}} × 16
+** {{item|Anarchy Blade}} × 1 <small>([[Mythril Anvil]])</small>
+*** {{item|Unholy Core}} × 5 <small>([[Hellforge]])</small>
+**** {{item|Charred Ore}} × 20
+**** {{item|Unholy Essence}} × 20
+*** {{item|Core of Chaos}} × 3 <small>([[Mythril Anvil]])</small>
+**** {{item|Essence of Chaos}} × 1
+**** {{item|Hallowed Bar}} × 1
+*** {{item|Broken Hero Sword}} × 1
+** {{item|Baleful Harvester}} × 1 <small>([[Ancient Manipulator]])</small>
+*** {{item|Book of Skulls}} × 1
+*** {{item|The Horseman's Blade}} × 1
+*** {{item|Divine Intervention}} × 1
+*** {{item|Solar Fragment}} × 20 <small>([[Ancient Manipulator]])</small>
+**** {{item|Vortex Fragment}} × 20
+**** {{item|Nebula Fragment}} × 20
+**** {{item|Stardust Fragment}} × 20
+*** {{item|Crystal of the Dryad}} × 5 <small>([[Ancient Manipulator]])</small>
+**** {{item|Parched Scale}} × 50
+**** {{item|Bee Wax}} × 75
+**** {{item|Delicious Meat}} × 25 <small>([[Autohammer]])</small>
+***** {{item|Enchanted Metal}} × 25 <small>([[Hellforge]])</small>
+****** {{item|Frozen Hellstone}} × 39
+****** {{item|Obsidian}} × 13
+**** {{item|Crocodile Scale}} × 100
+**** {{item|Astral Bar}} × 295 <small>([[Ancient Manipulator]])</small>
+***** {{item|Astral Ore}} × 590
+***** {{item|Stardust}} × 885 <small>([[Mythril Anvil]])</small>
+****** {{item|Compressed Mana}} × 177
+**** {{item|Bloom Stone}} × 5
+**** {{item|Essence of Babil}} × 35
+*** {{item|Crystal of the Wicked}} × 5 <small>([[Ancient Manipulator]])</small>
+**** {{item|Shadow Scale}} / {{item|Tissue Sample}} × 250
+**** {{item|Rotten Matter}} / {{item|Blood Sample}} × 125
+**** {{item|Sparkle Slime Balloon}} × 250
+**** {{item|Ashes of Calamity}} × 1,275
+**** {{item|Astral Bar}} × 295 <small>(see above)</small>
+**** {{item|Terraprisma}} × 5
+**** {{item|Essence of Rend}} × 35
+** {{item|Flarefrost Blade}} × 1 <small>([[Mythril Anvil]])</small>
+*** {{item|Frost Blade}} × 1 <small>([[Mythril Anvil]])</small>
+**** {{item|Cryonic Bar}} × 8 <small>([[Adamantite Forge]])</small>
+***** {{item|Crystal Shard}} × 8
+***** {{item|Stardust}} × 16 <small>(see above)</small>
+***** {{item|Cryonic Ore}} × 24
+***** {{item|Essence of Eleum}} × 8
+*** {{item|Flare Blade}} × 1 <small>([[Hellforge]])</small>
+**** {{item|Hellstone Bar}} × 8 <small>([[Hellforge]])</small>
+***** {{item|Hellstone}} × 24
+***** {{item|Obsidian}} × 8
+*** {{item|Soul of Light}} × 3
+*** {{item|Essential Essence Bar}} × 5 <small>([[Essential Essence Bar/Crafting tree|crafting tree]])</small>
+** {{item|Phoenix Blade}} × 1 <small>([[Mythril Anvil]])</small>
+*** {{item|Breaker Blade}} × 1
+*** {{item|Hellstone Bar}} × 10 <small>(see above)</small>
+*** {{item|Essence of Sunlight}} × 1
+*** {{item|Soul of Might}} × 3
+*** {{item|Soul of Sight}} × 3
+*** {{item|Soul of Fright}} × 3
+** {{item|Entropic Claymore}} × 1 <small>([[Ancient Manipulator]])</small>
+*** {{item|Meld Bar}} × 15 <small>([[Ancient Manipulator]])</small>
+**** {{item|Stardust}} × 15 <small>(see above)</small>
+**** {{item|Meld Blob}} × 30
+** {{item|Stellar Striker}} × 1 <small>([[Ancient Manipulator]])</small>
+*** {{item|Comet Quasher}} × 1 <small>([[Mythril Anvil]])</small>
+**** {{item|Meteorite Bar}} × 25 <small>([[Furnace]])</small>
+***** {{item|Meteorite}} × 75
+**** {{item|Ectoplasm}} × 5
+*** {{item|Luminite Bar}} × 5 <small>(see above)</small>
+** {{item|Exoplasm}} × 20
+** {{item|Miracle Matter}} × 1 <small>([[Miracle Matter/Crafting tree|crafting tree]])</small>
+** {{item|Auric Bar}} × 4 <small>([[Cosmic Anvil]])</small>
+*** {{item|Auric Ore}} × 60
+**** {{item|Yharon Soul Fragment}} × 6
+*** {{item|Yharon Soul Fragment}} × 1
+*** {{item|Yharim Bar}} × 1
+</div>
+'''Base materials'''
+<div class="craft-total">
+* {{item|Astral Ore}} × 1,770
+* {{item|Ashes of Calamity}} × 1,302
+* {{item|Unholy Essence}} × 970
+* {{item|Charred Ore}} × 968
+* {{item|Blood Orb}} × 840
+* {{item|Frozen Hellstone}} × 600
+* {{item|Compressed Mana}} × 554
+* {{item|Soul of Fright}} × 283
+* {{item|Soul of Light}} × 283
+* {{item|Soul of Might}} × 283
+* {{item|Soul of Sight}} × 283
+* {{item|Obsidian}} × 282
+* {{item|Soul of Flight}} × 280
+* {{item|Soul of Night}} × 280
+* {{item|Soul of Plight}} × 280
+* {{item|Shadow Scale}} × 250
+* {{item|Sparkle Slime Balloon}} × 250
+* {{item|Hellstone}} × 246
+* {{item|Perennial Ore}} × 240
+* {{item|Depth Cells}} × 220
+* {{item|Chlorophyte Ore}} × 216
+* {{item|Crocodile Scale}} × 205
+* {{item|Living Shard}} × 165
+* {{item|Abyss Ore}} × 160
+* {{item|Bee Wax}} × 150
+* {{item|Meteorite}} × 147
+* {{item|Cryonic Ore}} × 144
+* {{item|Parched Scale}} × 129
+* {{item|Rotten Matter}} × 125
+* {{item|Demonite Ore}} × 102
+* {{item|Aerialite Ore}} × 96
+* {{item|Gold Ore}} × 96
+* {{item|Silver Ore}} × 96
+* {{item|Hallowed Bar}} × 86
+* {{item|Twisted Tendril}} × 80
+* {{item|Essence of Babil}} × 79
+* {{item|Adamantite Ore}} × 76
+* {{item|Copper Ore}} × 72
+* {{item|Iron Ore}} × 72
+* {{item|Glowing Mushroom}} × 70
+* {{item|Essence of Sunlight}} × 58
+* {{item|Essence of Eleum}} × 57
+* {{item|Mythril Ore}} × 56
+* {{item|Aegisalt Ore}} × 52
+* {{item|Ferozium Ore}} × 52
+* {{item|Violium Ore}} × 52
+* {{item|Crystal Shard}} × 48
+* {{item|Ectoplasm}} × 47
+* {{item|Galactica Singularity}} × 47
+* {{item|Essence of Rend}} × 44
+* {{item|Cobalt Ore}} × 42
+* {{item|Luminite}} × 36
+* {{item|Tarragon Ore}} × 35
+* {{item|Catastrophe Clay Ore}} × 34
+* {{item|Meld Blob}} × 30
+* {{item|Coral}} × 29
+* {{item|Seashell}} × 29
+* {{item|Starfish}} × 29
+* {{item|Essence of Chaos}} × 24
+* {{item|Wulfrum Bar}} × 24
+* {{item|Exoplasm}} × 20
+* {{item|Nebula Fragment}} × 20
+* {{item|Stardust Fragment}} × 20
+* {{item|Vortex Fragment}} × 20
+* {{item|Broken Hero Sword}} × 16
+* {{item|Jungle Spores}} × 15
+* {{item|Forbidden Fragment}} × 14
+* {{item|Frost Core}} × 14
+* {{item|Grandiose Gland}} × 14
+* {{item|Yharon Soul Fragment}} × 14
+* {{item|Stinger}} × 12
+* {{item|Bloom Stone}} × 10
+* {{item|Lumenyl}} × 10
+* {{item|Clockwork Assault Rifle}} × 7
+* {{item|Gatligator}} × 7
+* {{item|Venus Magnum}} × 7
+* {{item|Darksun Fragment}} × 5
+* {{item|Endothermic Energy}} × 5
+* {{item|Exo Prism}} × 5
+* {{item|Nightmare Fuel}} × 5
+* {{item|Terraprisma}} × 5
+* {{item|Exo Core}} × 3
+* {{item|Vine}} × 3
+* {{item|Phantoplasm}} × 2
+* {{item|Shark Fin}} × 2
+* {{item|Yharim Bar}} × 2
+* {{item|Book of Skulls}} × 1
+* {{item|Breaker Blade}} × 1
+* {{item|Divine Intervention}} × 1
+* {{item|Muramasa}} × 1
+* {{item|Profaned Guardian Trophy}} × 1
+* {{item|Seedler}} × 1
+* {{item|Terra-cotta}} × 1
+* {{item|The Horseman's Blade}} × 1
+* {{item|Wood}} × 1
+</div>
+<!-- End of the generated tree -->
 
 {| width="100%"
 |<span class="ajaxHide">

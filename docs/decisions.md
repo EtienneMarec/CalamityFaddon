@@ -6421,6 +6421,12 @@ infobox ; rareté « C4 » (`RarityC4`) ; prix `{{value|0|0|0|0|5}}` : 5e pièce
 - Noxcalibur : 100 % si Umbrus n'est touché qu'avec l'Unloxcalibur en main et sans projectile (les debuffs ne comptent pas). **[technique]** En
   multijoueur le serveur ne voit que l'arme tenue.
 
+### Arbres de craft du wiki (22/12, `tools/gen_crafting_trees.py`)
+
+- **[choix]** Les diagrammes dessinés à la main (34 sur 37 étaient faux) deviennent des listes en arbre, écrites depuis les recettes du jeu.
+  Un objet qui a sa propre page d'arbre y renvoie ; un objet répété n'est détaillé qu'une fois ; un objet de Terraria ne se déplie que par
+  une recette de Terraria ; plusieurs recettes : la première. Total des matériaux de base en bas de page.
+
 ### Butins des pages d'objets et pêche (22/12, dans tous les modes)
 
 - Les chances écrites avec leur condition (« 100% (After ...) », « 5% / {{expert|6.67%}} (Pre-Hardmode only) ») sont maintenant lues : Waraxe,

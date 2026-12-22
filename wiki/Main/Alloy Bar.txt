@@ -15,6 +15,7 @@
 Alloy Bars are pre-Hardmode [[bars]] that are made with every pre-Hardmode bar. They are used in lots of late pre-Hardmode and early Hardmode recipes.
 
 == Crafting ==
+{{dablink|For a full crafting tree, see [[Alloy Bar/Crafting tree|here]].}}
 === Recipe ===
 {{recipes|result={{PAGENAME}}}}
 

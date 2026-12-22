@@ -62,7 +62,7 @@ Priorités données par l'utilisateur d'abord. Ensuite, dans cet ordre :
 1. Ce qui est cassé : compilation, auto-test, conflits de synchronisation (`miraheze/conflicts.md`).
 2. « Lot suivant proposé » de `docs/REPRISE.md`.
 3. Cases vides de `docs/ROADMAP.md` sans décision en attente.
-4. Wiki : écarts de `reports/crafting_trees.md`, guides de boss manquants, pages qu'aucun lien ne relie à la Main Page,
+4. Wiki : `gen_crafting_trees.py --check`, guides de boss manquants, pages qu'aucun lien ne relie à la Main Page,
    liens rouges, pages qui ne décrivent plus ce que fait le mod.
 5. Wiki en ligne, dans Chrome : parcourir les pages modifiées et les grandes pages, relever modèles cassés, images
    absentes ou en cache, tableaux qui débordent ; corriger dans `wiki/` ou `tools/`, puis renvoyer.
