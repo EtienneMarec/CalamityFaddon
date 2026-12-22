@@ -58,6 +58,9 @@ The invasion stops once the player leaves or dies.
 |-
 |}
 ==Notes==
+*As long as [[Reactive Guardian, Sodis|Sodis]] cannot be fought, the event is unlocked by [[Umbrus]], and wave 11 has no Ancient Cutter.
+*Every enemy of a wave has to be destroyed to start the next one. All of them can drop [[Electrolyte Matter]].
+*Once the whole invasion is defeated, [[Astral Infection]] enemies start dropping [[Lethal Disease Canister]]s.
 It is recommended to stop the invasion by saving and exiting or dying after wave 7, so the player can get better equipment for the later waves.
 
 {{Game mechanics}}

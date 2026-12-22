@@ -61,6 +61,9 @@ namespace CalamityFandom.Common.WikiData
             ["ceaseless void"] = () => DownedBossSystem.downedCeaselessVoid,
             ["signus"] = () => DownedBossSystem.downedSignus,
             ["devourer of gods"] = () => DownedBossSystem.downedDoG,
+            // Hydrabots Invasion (Common/Events/HydrabotsInvasion.cs)
+            ["wave 7"] = () => Events.HydrabotsInvasion.Wave7Done,
+            ["hydrabots invasion"] = () => Events.HydrabotsInvasion.Completed,
             // Fishing crates
             ["duke fishron"] = () => NPC.downedFishron,
             ["perforators"] = () => DownedBossSystem.downedPerforator,

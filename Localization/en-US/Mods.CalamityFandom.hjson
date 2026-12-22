@@ -10282,6 +10282,46 @@ Configs: {
 }
 
 NPCs: {
+	MicronUFO: {
+		DisplayName: Micron UFO
+		Bestiary: The smallest saucer of the Aquatic Robots. Its shots ripple like waves.
+	}
+
+	AdvanctoryUFO: {
+		DisplayName: Advanctory UFO
+		Bestiary: A sturdier saucer that fires two rippling shots at once.
+	}
+
+	HydrastaticUFO: {
+		DisplayName: Hydrastatic UFO
+		Bestiary: The flagship of the Aquatic Robots, powered by Hydrastatic Energy.
+	}
+
+	MicronTesseracta: {
+		DisplayName: Micron Tesseracta
+		Bestiary: It circles its prey and never misses an opening.
+	}
+
+	AdvanctoryTesseracta: {
+		DisplayName: Advanctory Tesseracta
+		Bestiary: Its prongs charge two lasers in a row.
+	}
+
+	HydrastaticTesseracta: {
+		DisplayName: Hydrastatic Tesseracta
+		Bestiary: Three lasers, one orbit, no way out.
+	}
+
+	Walkbot: {
+		DisplayName: Walkbot
+		Bestiary: A patient walker with an impatient fist.
+	}
+
+	Maskbot: {
+		DisplayName: Maskbot
+		Bestiary: It hides its face and keeps its distance, behind a wall of blue flames.
+	}
+
 	SecretaryHead: {
 		DisplayName: Secretary
 		Bestiary: A pale worm of The Void, attracted to vibrations. It rushes toward any block mined with a pickaxe, wherever it is, and chases those who carry a light.
@@ -12927,6 +12967,16 @@ OreGenerated: {
 	Islands: "{0} descends upon the floating islands."
 	Dungeon: "{0} seeps through the bricks of the Dungeon."
 	Pillars: "{0} condenses around the Celestial Pillars."
+}
+
+HydrabotsInvasion: {
+	Start: The Aquatic Robots demand treasures, and they're ready to fight for them!
+	Wave: Hydrabots Invasion, wave {0}
+	Bar: Hydrabots Invasion, wave {0}
+	Stopped: The Aquatic Robots leave with their treasures.
+	Essences: Light and night condense in the creatures of the Hallow and of the Underworld.
+	End: The Hydrabots Invasion has been defeated!
+	Canisters: A lethal disease spreads among the creatures of the Astral Infection.
 }
 
 MechanicalHorde: {

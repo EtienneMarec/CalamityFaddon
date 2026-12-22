@@ -42,6 +42,8 @@ namespace CalamityFandom.Common.Debug
         public float Y { get; set; } = -1f;
         /// <summary>Tile to start from (class name of this mod, or "Mod/Class"): the first one found, X and Y are ignored.</summary>
         public string Find { get; set; }
+        /// <summary>Event of /wikievent to start with the scene (Common/Debug/SpawnCommands.cs).</summary>
+        public string Event { get; set; }
         /// <summary>Generates every ore of the wiki first (Common/World/WikiOres.cs) and reports their number.</summary>
         public bool Ores { get; set; }
         /// <summary>Surface to start above: Forest, Snow, Jungle, Desert or Corruption (middle of the widest one), instead of X.</summary>
@@ -391,6 +393,8 @@ namespace CalamityFandom.Common.Debug
                     targetType = type;
                 }
             }
+            if (scene.Event != null)
+                EventCommand.Events[scene.Event]();
             sceneTimer = 0;
             Uses = MaxProjectiles = 0;
             DamageDone = 0;

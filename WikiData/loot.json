@@ -242,6 +242,30 @@
     }
    ]
   },
+  "Advanctory Tesseracta": {
+   "page": "Advanctory Tesseracta.txt",
+   "boss": false,
+   "drops": [
+    {
+     "item": "Electrolyte Matter",
+     "min": 1,
+     "max": 3,
+     "chance": 0.5
+    }
+   ]
+  },
+  "Advanctory UFO": {
+   "page": "Advanctory UFO.txt",
+   "boss": false,
+   "drops": [
+    {
+     "item": "Electrolyte Matter",
+     "min": 1,
+     "max": 3,
+     "chance": 0.5
+    }
+   ]
+  },
   "Aerbunny": {
    "page": "Aerbunny.txt",
    "boss": false,
@@ -6295,6 +6319,42 @@
     }
    ]
   },
+  "Hydrastatic Tesseracta": {
+   "page": "Hydrastatic Tesseracta.txt",
+   "boss": false,
+   "drops": [
+    {
+     "item": "Electrolyte Matter",
+     "min": 1,
+     "max": 3,
+     "chance": 0.5
+    },
+    {
+     "item": "Hydrastatic Energy",
+     "min": 1,
+     "max": 2,
+     "chance": 1.0
+    }
+   ]
+  },
+  "Hydrastatic UFO": {
+   "page": "Hydrastatic UFO.txt",
+   "boss": false,
+   "drops": [
+    {
+     "item": "Electrolyte Matter",
+     "min": 1,
+     "max": 3,
+     "chance": 0.5
+    },
+    {
+     "item": "Hydrastatic Energy",
+     "min": 1,
+     "max": 2,
+     "chance": 1.0
+    }
+   ]
+  },
   "Hydrogen": {
    "page": "Hydrogen.txt",
    "boss": true,
@@ -7080,6 +7140,18 @@
     }
    ]
   },
+  "Maskbot": {
+   "page": "Maskbot.txt",
+   "boss": false,
+   "drops": [
+    {
+     "item": "Electrolyte Matter",
+     "min": 1,
+     "max": 3,
+     "chance": 0.5
+    }
+   ]
+  },
   "Mauler": {
    "page": "Mauler.txt",
    "boss": false,
@@ -7152,6 +7224,30 @@
      "min": 1,
      "max": 2,
      "chance": 1.0
+    }
+   ]
+  },
+  "Micron Tesseracta": {
+   "page": "Micron Tesseracta.txt",
+   "boss": false,
+   "drops": [
+    {
+     "item": "Electrolyte Matter",
+     "min": 1,
+     "max": 3,
+     "chance": 0.5
+    }
+   ]
+  },
+  "Micron UFO": {
+   "page": "Micron UFO.txt",
+   "boss": false,
+   "drops": [
+    {
+     "item": "Electrolyte Matter",
+     "min": 1,
+     "max": 3,
+     "chance": 0.5
     }
    ]
   },
@@ -12447,6 +12543,18 @@
       ]
      },
      "conditionText": "After defeating Polterghast"
+    }
+   ]
+  },
+  "Walkbot": {
+   "page": "Walkbot.txt",
+   "boss": false,
+   "drops": [
+    {
+     "item": "Electrolyte Matter",
+     "min": 1,
+     "max": 3,
+     "chance": 0.5
     }
    ]
   },
@@ -22174,6 +22282,21 @@
   {
    "target": "enemy",
    "condition": {
+    "biome": "hallow",
+    "downed": [
+     "wave 7"
+    ]
+   },
+   "item": "Flashing Light Essence",
+   "min": 1,
+   "max": 1,
+   "chance": 0.2,
+   "source": "Any Hallowed enemy post-Wave 7",
+   "itemPage": "Flashing Light Essence.txt"
+  },
+  {
+   "target": "enemy",
+   "condition": {
     "biome": "skyabyss"
    },
    "item": "Laceline",
@@ -22182,6 +22305,21 @@
    "chance": 1.0,
    "source": "any Sky Abyss enemy",
    "itemPage": "Laceline.txt"
+  },
+  {
+   "target": "enemy",
+   "condition": {
+    "biome": "astral",
+    "downed": [
+     "hydrabots invasion"
+    ]
+   },
+   "item": "Lethal Disease Canister",
+   "min": 2,
+   "max": 10,
+   "chance": 1.0,
+   "source": "any Astral Infection enemy after defeating Hydrabots Invasion",
+   "itemPage": "Lethal Disease Canister.txt"
   },
   {
    "target": "enemy",
@@ -22242,6 +22380,21 @@
    "chance": 0.1,
    "source": "Any Dungeon enemy",
    "itemPage": "Noctic Reactive Essence.txt"
+  },
+  {
+   "target": "enemy",
+   "condition": {
+    "biome": "underworld",
+    "downed": [
+     "wave 7"
+    ]
+   },
+   "item": "Pulsing Night Essence",
+   "min": 1,
+   "max": 1,
+   "chance": 0.2,
+   "source": "Any Underworld enemy post-Wave 7",
+   "itemPage": "Pulsing Night Essence.txt"
   },
   {
    "target": "enemy",

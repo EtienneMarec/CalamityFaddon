@@ -59,12 +59,13 @@ namespace CalamityFandom.Common.Debug
     /// <summary>Test command (single player): "/wikievent giant skeletons" starts one of the mod's events.</summary>
     public class EventCommand : ModCommand
     {
-        private static readonly Dictionary<string, Action> Events = new(StringComparer.OrdinalIgnoreCase)
+        internal static readonly Dictionary<string, Action> Events = new(StringComparer.OrdinalIgnoreCase)
         {
             ["giant skeletons"] = () => Content.NPCs.Lot1203.GiantSkeletonEvent.Start(),
             ["ogswarm"] = () => Content.NPCs.Ogswarm.OgswarmEvent.Start(Math.Max(1, Content.NPCs.Ogswarm.OgswarmEvent.Unlocked)),
             // Baron Strait on the Ocean side nearest the player (without Duke Fishron)
             // Mechanical Horde: in The Exosphere (by day or night for the test)
+            ["hydrabots"] = () => Common.Events.HydrabotsInvasion.Start(Main.LocalPlayer),
             ["mechanical horde"] = () => Common.Events.MechanicalHorde.Start(Main.LocalPlayer),
             // Hallow and Astral sanctuaries: placed now, coordinates in the chat (in tiles)
             ["shrines"] = () =>

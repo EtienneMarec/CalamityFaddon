@@ -11,10 +11,10 @@
 | epilogue = yes
 }}
 {{Item drops infobox
-|Any Underworld enemy Post-[[Hydrabots Invasion]]|1|20%}}
+|Any Underworld enemy post-[[Hydrabots Invasion|Wave 7]]|1|20%}}
 
 '''Pulsing Night Essences''' are Post-[[The Entropic God, Umbrus|Umbrus]] [[Crafting materials]]. They are used for creating dark-themed equipment.
-It is dropped from Underworld enemies after the player completes the [[Hydrabots Invasion]]
+It is dropped from Underworld enemies after the player completes wave 7 of the [[Hydrabots Invasion]]
 
 ==Crafting==
 

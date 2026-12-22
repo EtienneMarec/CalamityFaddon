@@ -2973,6 +2973,15 @@ Créer un personnage avec ce nom
 - [ ] Essential Essence Bar : fabricable au Mythril Anvil (sans Green Demon Head pour l'instant), puis Cosmic Anvil et Draedon's Forge.
 - [ ] King Slime donne de l'Unpurified Gel (dans le sac en Expert et Calamity++).
 
+## 249. Nuit du 21/12 (9) : Hydrabots Invasion
+
+Commande : `/wikievent hydrabots` (surface, de nuit de préférence).
+
+- [ ] Vague 1 : 10 Micron UFO, la barre avance à chaque robot détruit, puis la vague 2 s'annonce.
+- [ ] Vague 4 : les Walkbots marchent vers toi, sautent les obstacles et donnent des coups de poing.
+- [ ] Vague 7 : les Maskbots gardent leurs distances et crachent des flammes bleues ; finir la vague annonce les deux essences.
+- [ ] Mourir pendant l'invasion l'arrête, et les robots s'en vont.
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (21/12) **Objets de Calamity cités sans page** (liens rouges les plus fréquents du wiki en ligne, venus des

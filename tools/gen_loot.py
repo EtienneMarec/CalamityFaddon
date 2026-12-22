@@ -147,7 +147,7 @@ def parse_drops(positional):
 # n'est pas comprise reste non appliquée (rapport).
 BOSSES = ["wall of flesh", "skeletron", "plantera", "golem", "moon lord", "desert scourge", "cryogen", "calamitas",
           "astrum aureus", "astrum deus", "astral deus", "providence", "polterghast", "storm weaver", "ceaseless void",
-          "signus", "devourer of gods"]
+          "signus", "devourer of gods", "hydrabots invasion", "wave 7"]
 BIOMES = {"sunken sea": "sunkensea", "space": "space", "jungle": "jungle", "underworld": "underworld", "ice biome": "snow"}
 
 

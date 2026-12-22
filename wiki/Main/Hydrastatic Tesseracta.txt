@@ -1,0 +1,24 @@
+{{npc infobox
+| environment = [[Hydrabots Invasion]]
+| type = Enemy
+| ai = Tesseracta AI
+| damage = {{dv|240|336|408|480}} (contact)<br/>{{dv|260|364|442|520}} (laser)
+| life = {{dv|26,000|33,800|39,000|44,200}}
+| defense = 120
+| knockback = 90%
+| money = {{value|0|30}}
+| [[Electrolyte Matter]] | 1-3 | 50%
+| [[Hydrastatic Energy]] | 1-2 | 100%
+| hardmode = yes
+| postml = yes
+| epilogue = yes
+}}
+
+The '''Hydrastatic Tesseracta''' is a post-[[Umbrus]] [[Enemies|enemy]] of the [[Hydrabots Invasion]], found in waves 10 and 11. It circles around the player and shoots three lasers in a row at them.
+
+From wave 8 of the invasion, it has 50% more life and damage.
+
+{{Master Template Characters
+| show-main = yes
+| show-postMoon = yes
+}}

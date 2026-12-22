@@ -6366,6 +6366,20 @@ infobox ; rareté « C4 » (`RarityC4`) ; prix `{{value|0|0|0|0|5}}` : 5e pièce
   tourne vers le curseur à 0,035 rad par image ; lueur verte = yeux verts, lumière et poussière vertes. Le « tank
   équipé » de la page est une capture du joueur : pas repris.
 
+### Hydrabots Invasion (22/12, `Common/Events/HydrabotsInvasion.cs`, `Content/NPCs/Hydrabots/`, dans tous les modes)
+
+- D'après la page : 1 chance sur 12 chaque nuit, 11 vagues au nombre exact d'ennemis, +50 % de vie et de dégâts dès la vague 8, fin si le joueur
+  meurt ou quitte (rien n'est gardé, sauf « vague 7 finie » et « invasion finie », sauvés dans le monde).
+- **[choix]** provisoire : débloquée par Umbrus tant que Sodis n'existe pas (les pages de ses matériaux disent « post-Umbrus ») ; vague 11 sans
+  l'Ancient Cutter (boss cité, sans page ni image : à concevoir avec l'utilisateur).
+- **[choix]** Statistiques (aucune sur le wiki), à l'échelle du Skyline Shark : Micron 9 000 PV, Advanctory 18 000, Hydrastatic 26 000, Walkbot
+  28 000, Maskbot 22 000 (x1,3 / 1,5 / 1,7 par difficulté) ; détail sur la page de chacun, créée ce jour.
+- **[choix]** Un tir par rang (1, 2, 3) pour les UFO et les Tesseractas ; Maskbot : 1,5 s de flammes, 1 s de repos, arrêtées par les blocs.
+- **[choix]** 8 ennemis à la fois ; aucun autre ennemi n'apparaît à la surface ; un robot à plus de 160 blocs revient près du joueur.
+- **[choix]** Electrolyte Matter : 1 à 3, 50 %, tous les robots ; Hydrastatic Energy : 1 à 2, 100 %, les Hydrastatic.
+- Les deux essences tombent après la vague 7 (page de l'événement ; celle de Pulsing Night Essence, contradictoire, est corrigée).
+- **[technique]** Icône de la page jamais mise en ligne : Micron UFO à la place. Musique de Martian Madness. TODO : Aerial Abysscent Crate (pas de page).
+
 ## 8 bis. Shortstrike (`tools/gen_shortstrike.py`, `Common/Shortstrike/`, page Shortstrike)
 
 - **[validé 22/10]** Système créé d'après la page : jauge de 100 points (1 point tous les 10 dégâts d'épée courte et par
