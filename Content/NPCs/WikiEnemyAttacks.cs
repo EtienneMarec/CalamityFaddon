@@ -41,9 +41,16 @@ namespace CalamityFandom.Content.NPCs
             ["DepressedCephalopod"] = (s, n, p) => s.Every(n, p, 130, 650f, () => Fan(n, EnemyShot.Look.Bullet, Aim(n, p, 12f), 4, 0.14f, 90, 140)),
             ["EvilAnimatronic"] = (s, n, p) => s.Every(n, p, 170, 600f, () => Shoot(n, EnemyShot.Look.Pizza, Aim(n, p, 13f), 100, 200, n.whoAmI)),
             ["TallMan"] = (s, n, p) => s.TallMan(n, p),
+            ["Everquartz"] = (s, n, p) => s.Everquartz(n, p),
+            ["Glitch"] = (s, n, p) => s.Every(n, p, 150, 900f, () => Corrupt(n)),
+            ["CuboidCurse"] = (s, n, p) => s.CuboidCurse(n, p),
+            ["FrostImp"] = (s, n, p) => s.FrostImp(n, p),
+            ["CharmGar"] = (s, n, p) => s.CharmGar(n, p),
+            ["BlueDemon"] = (s, n, p) => s.BlueDemon(n, p),
+            ["CrimsonKaiju"] = (s, n, p) => s.CrimsonKaiju(n, p),
         };
 
-        private int timer, count;
+        private int timer, count, state;
         private bool airborne;
 
         public override bool InstancePerEntity => true;
@@ -59,10 +66,17 @@ namespace CalamityFandom.Content.NPCs
                 npc.aiStyle = NPCAIStyleID.Flying;
                 npc.ModNPC.AIType = NPCID.EaterofSouls;
             }
+            // Their whole behavior is below (the vanilla caster would throw the Dark Caster's water spheres)
+            if (npc.ModNPC.Name is "CuboidCurse" or "FrostImp" or "CharmGar")
+                npc.aiStyle = -1;
+            if (npc.ModNPC.Name == "CharmGar")
+                npc.noGravity = npc.noTileCollide = true;
         }
 
         public override void PostAI(NPC npc)
         {
+            if (npc.aiStyle == -1)
+                npc.TargetClosest();
             Player player = Main.player[npc.target is >= 0 and < Main.maxPlayers ? npc.target : 0];
             if (player.active && !player.dead)
                 Attacks[npc.ModNPC.Name](this, npc, player);
@@ -245,6 +259,201 @@ namespace CalamityFandom.Content.NPCs
             airborne = !ground;
         }
 
+        /// <summary>"When charging towards the player, she will charge rainbow-like magic at the player."</summary>
+        private void Everquartz(NPC npc, Player player)
+        {
+            if (Math.Abs(npc.velocity.X) > 4f && Math.Sign(npc.velocity.X) == Math.Sign(player.Center.X - npc.Center.X))
+                Every(npc, player, 45, 800f, () => Shoot(npc, EnemyShot.Look.Rainbow, Aim(npc, player, 13f), 105, 210));
+        }
+
+        /// <summary>Corruptions that home in slowly, 7 at once, gone with the Glitch.</summary>
+        private static void Corrupt(NPC npc)
+        {
+            int alive = 0;
+            foreach (Projectile p in Main.ActiveProjectiles)
+                if (p.ModProjectile is EnemyShot && p.ai[0] == (int)EnemyShot.Look.Corruption && p.ai[1] == npc.whoAmI)
+                    alive++;
+            if (alive < 7)
+                Shoot(npc, EnemyShot.Look.Corruption, Main.rand.NextVector2CircularEdge(3f, 3f), 50, 90, npc.whoAmI);
+        }
+
+        /// <summary>Stands still between two teleports; faster under half life, with four pillars of flame around it.</summary>
+        private void CuboidCurse(NPC npc, Player player)
+        {
+            bool rage = npc.life < npc.lifeMax / 2;
+            npc.velocity.X = 0f;
+            int cycle = rage ? 90 : 170;
+            timer++;
+            if (timer == cycle / 3 || timer == cycle * 2 / 3)
+            {
+                SoundEngine.PlaySound(SoundID.Item20, npc.Center);
+                Fan(npc, EnemyShot.Look.Redstone, Aim(npc, player, 10f), 3, 0.2f, 90, 140);
+            }
+            if (timer < cycle)
+                return;
+            timer = 0;
+            if (Main.netMode == NetmodeID.MultiplayerClient || npc.Distance(player.Center) > 1800f)
+                return;
+            TeleportNear(npc, player, Main.rand.NextFloat(220f, 420f) * (Main.rand.NextBool() ? 1f : -1f));
+            if (rage)
+                foreach (float x in new[] { -150f, -75f, 75f, 150f })
+                    Shoot(npc, EnemyShot.Look.Pillar, Vector2.Zero, 90, 140, 0f, npc.Bottom + new Vector2(x, -64f));
+        }
+
+        private const int BlizzardTime = 1200;
+
+        /// <summary>Three ice clusters after each teleport; every third one, a blizzard that must be stopped within 20 seconds.</summary>
+        private void FrostImp(NPC npc, Player player)
+        {
+            npc.velocity.X = 0f;
+            timer++;
+            if (state == 1)
+            {
+                float charge = timer / (float)BlizzardTime;
+                Player me = Main.LocalPlayer;
+                if (!Main.dedServ && me.Distance(npc.Center) < 2000f)
+                {
+                    Dust.NewDustPerfect(npc.Top - Vector2.UnitY * 30f + Main.rand.NextVector2CircularEdge(1f, 1f) * (12f + 50f * charge), DustID.IceTorch, Vector2.Zero, 0, default, 2f).noGravity = true;
+                    for (int i = 0; i < 1 + (int)(charge * 14f); i++)
+                        Dust.NewDustPerfect(me.Center + new Vector2(Main.rand.NextFloat(-1000f, 1000f), Main.rand.NextFloat(-600f, 600f)), DustID.Snow, new Vector2(-14f, 5f), 60, default, 1.4f).noGravity = true;
+                    if (timer > BlizzardTime - 20)
+                        Terraria.GameContent.Events.MoonlordDeathDrama.RequestLight(1f, me.Center);
+                }
+                if (timer < BlizzardTime)
+                    return;
+                if (!Main.dedServ && !me.dead && me.Distance(npc.Center) < 2000f)
+                {
+                    me.Hurt(PlayerDeathReason.ByNPC(npc.whoAmI), me.statLifeMax2 / 2, 0, dodgeable: false, armorPenetration: 9999f);
+                    me.AddBuff(BuffID.Frozen, 720);
+                }
+                timer = state = 0;
+                return;
+            }
+            if (timer is 50 or 80 or 110)
+                Shoot(npc, EnemyShot.Look.Cluster, Aim(npc, player, 3f).RotatedBy((timer - 80) / 30f * 0.7f), 100, 200);
+            if (timer < 240)
+                return;
+            timer = 0;
+            if (++count % 3 == 0)
+            {
+                state = 1;
+                SoundEngine.PlaySound(SoundID.Item120, npc.Center);
+            }
+            if (Main.netMode != NetmodeID.MultiplayerClient && npc.Distance(player.Center) < 1800f)
+                TeleportNear(npc, player, Main.rand.NextFloat(240f, 420f) * (Main.rand.NextBool() ? 1f : -1f));
+        }
+
+        /// <summary>Four dashes ahead of the player, then a Bloodflare Bomb.</summary>
+        private void CharmGar(NPC npc, Player player)
+        {
+            timer++;
+            if (count < 4)
+            {
+                if (timer == 1)
+                {
+                    npc.velocity = npc.DirectionTo(player.Center + player.velocity * 22f) * 21f;
+                    npc.netUpdate = true;
+                    SoundEngine.PlaySound(SoundID.Item84, npc.Center);
+                }
+                npc.velocity *= timer > 32 ? 0.93f : 1f;
+                if (timer >= 55)
+                {
+                    timer = 0;
+                    count++;
+                }
+            }
+            else
+            {
+                npc.velocity = Vector2.Lerp(npc.velocity, npc.Distance(player.Center) > 420f ? npc.DirectionTo(player.Center) * 8f : Vector2.Zero, 0.06f);
+                if (timer == 30)
+                    Shoot(npc, EnemyShot.Look.BloodBomb, Aim(npc, player, 5f), 120, 150);
+                if (timer >= 190)
+                    timer = count = 0;
+            }
+            npc.direction = npc.spriteDirection = npc.velocity.X < 0f ? -1 : 1;
+            npc.rotation = npc.velocity.X * 0.02f + npc.velocity.Y * 0.03f * npc.direction;
+        }
+
+        /// <summary>Faster as its health drops; slow and sturdy under 40%, with arms from the ground and rotten teeth.</summary>
+        private void BlueDemon(NPC npc, Player player)
+        {
+            float life = npc.life / (float)npc.lifeMax;
+            bool last = life < 0.4f;
+            int way = Math.Sign(player.Center.X - npc.Center.X);
+            float speed = last ? 1.8f : MathHelper.Lerp(8f, 2.5f, (life - 0.4f) / 0.6f);
+            if (Math.Abs(player.Center.X - npc.Center.X) > 30f)
+                npc.velocity.X = MathHelper.Lerp(npc.velocity.X, way * speed, 0.1f);
+            if (!last || ++timer % 90 != 0 || npc.Distance(player.Center) > 1400f)
+                return;
+            if (timer % 180 == 0)
+                Fan(npc, EnemyShot.Look.RottenTooth, Aim(npc, player, 11f), 3, 0.2f, 100, 175);
+            else
+                for (int i = -1; i <= 1; i++)
+                    Shoot(npc, EnemyShot.Look.Arm, new Vector2(0f, -9f), 110, 220, 0f, player.Bottom + new Vector2(player.velocity.X * 20f + i * 90f, 260f));
+        }
+
+        public override void ModifyIncomingHit(NPC npc, ref NPC.HitModifiers modifiers)
+        {
+            if (npc.ModNPC.Name == "BlueDemon" && npc.life < npc.lifeMax * 0.4f)
+                modifiers.FinalDamage *= 0.4f;
+        }
+
+        /// <summary>Runs after the player, flies if they are too high, and swallows those it catches.</summary>
+        private void CrimsonKaiju(NPC npc, Player player)
+        {
+            float far = npc.Distance(player.Center);
+            Player me = Main.LocalPlayer;
+            if (count == 0)
+            {
+                count = 1;
+                if (!Main.dedServ)
+                    CombatText.NewText(new Rectangle((int)me.Center.X - 40, (int)me.Center.Y - 330, 80, 20), Color.Red, "Run", true);
+            }
+            timer++;
+            switch (state)
+            {
+                case 0: // the chase
+                    bool fly = player.Center.Y < npc.Center.Y - 260f || npc.noGravity && !Collision.SolidCollision(npc.position, npc.width, npc.height) && player.Center.Y < npc.Center.Y - 40f;
+                    npc.noGravity = fly;
+                    npc.noTileCollide = fly || Collision.SolidCollision(npc.position, npc.width, npc.height - 16);
+                    int way = Math.Sign(player.Center.X - npc.Center.X);
+                    npc.velocity.X = MathHelper.Lerp(npc.velocity.X, way * (far > 700f ? 10f : 4.5f), 0.08f);
+                    if (fly)
+                        npc.velocity.Y = MathHelper.Lerp(npc.velocity.Y, MathHelper.Clamp((player.Center.Y - npc.Center.Y) * 0.05f, -9f, 9f), 0.1f);
+                    if (far < 110f)
+                        (state, timer) = (1, 0);
+                    else if (timer > 720 && !fly)
+                    {
+                        (state, timer) = (2, 0);
+                        if (!Main.dedServ && me.Distance(npc.Center) < 2500f)
+                            me.Calamity().GeneralScreenShakePower = 10f;
+                        if (Main.netMode != NetmodeID.MultiplayerClient)
+                            TeleportNear(npc, player, way * 330f);
+                    }
+                    break;
+                case 1: // stands still, then grabs
+                    npc.velocity *= 0.8f;
+                    if (timer == 1)
+                        SoundEngine.PlaySound(SoundID.NPCDeath10, npc.Center);
+                    if (timer == 40 && !Main.dedServ && !me.dead && me.Distance(npc.Center) < 130f)
+                        me.KillMe(PlayerDeathReason.ByNPC(npc.whoAmI), 9999.0, npc.direction);
+                    if (timer > 100)
+                        (state, timer) = (0, 0);
+                    break;
+                default: // waits on the other side, its jaw ready
+                    npc.velocity.X = 0f;
+                    if (timer > 40 && far < 260f)
+                    {
+                        SoundEngine.PlaySound(SoundID.NPCDeath13, npc.Center);
+                        Shoot(npc, EnemyShot.Look.Jaw, Aim(npc, player, 20f), 1000, 1000);
+                        (state, timer) = (0, 0);
+                    }
+                    else if (timer > 220)
+                        (state, timer) = (0, 0);
+                    break;
+            }
+        }
+
         public override void OnKill(NPC npc)
         {
             // "It will explode into bouncing gore projectiles"
@@ -301,7 +510,7 @@ namespace CalamityFandom.Content.NPCs
         public enum Look
         {
             Sulphur, Brimstone, Phantom, Aspid, Fireball, Phantasmal, Halberd, Stratus, Spear, Wind, Icicle, Thorn, Meteor, Chunk, Glacier,
-            Banana, Bullet, Pizza, Gore,
+            Banana, Bullet, Pizza, Gore, Rainbow, Corruption, Redstone, Pillar, Cluster, BloodBomb, BloodFire, Arm, RottenTooth, Jaw,
         }
 
         private record struct Style(int Texture, Color Color, int Dust, float Gravity = 0f, int Bounces = 0, bool Ghost = false, float Accel = 1f, float Scale = 1f, int Time = 240, bool Spin = false);
@@ -327,6 +536,16 @@ namespace CalamityFandom.Content.NPCs
             new(ProjectileID.BulletDeadeye, Color.White, DustID.Smoke),
             new(ProjectileID.PoisonDart, Color.White, DustID.Torch, Ghost: true, Time: 120, Spin: true),
             new(ProjectileID.BloodShot, Color.White, DustID.Blood, 0.25f, 3, Time: 200),
+            new(ProjectileID.PhantasmalBolt, Color.White, DustID.RainbowMk2, Scale: 1.2f),
+            new(0, Color.White, DustID.Shadowflame, Ghost: true, Time: 3600),
+            new(ProjectileID.Fireball, Color.Red, DustID.RedTorch),
+            new(0, Color.Red, DustID.RedTorch, Ghost: true, Time: 110),
+            new(ProjectileID.FrostShard, Color.White, DustID.IceTorch, Ghost: true, Scale: 2f, Time: 130, Spin: true),
+            new(ProjectileID.Fireball, Color.Crimson, DustID.Blood, Ghost: true, Scale: 2.6f, Time: 120, Spin: true),
+            new(ProjectileID.Fireball, Color.Crimson, DustID.Blood, Ghost: true),
+            new(ProjectileID.InsanityShadowHostile, Color.RoyalBlue, DustID.BlueTorch, Ghost: true, Scale: 1.3f, Time: 80),
+            new(ProjectileID.SkeletonBone, Color.DarkKhaki, DustID.Poisoned, 0.08f, Spin: true),
+            new(ProjectileID.BloodShot, Color.White, DustID.Blood, Ghost: true, Scale: 2.4f, Time: 24),
         };
 
         private Look Kind => (Look)(int)Projectile.ai[0];
@@ -353,6 +572,10 @@ namespace CalamityFandom.Content.NPCs
                 Projectile.localAI[1] = Projectile.velocity.Length();
                 if (Kind == Look.Glacier)
                     Projectile.Resize(56, 72);
+                else if (Kind == Look.Pillar)
+                    Projectile.Resize(26, 128);
+                else if (Kind is Look.Cluster or Look.BloodBomb or Look.Corruption or Look.Arm or Look.Jaw)
+                    Projectile.Resize(30, 30);
             }
             Projectile.velocity.Y += s.Gravity;
             Projectile.velocity *= s.Accel;
@@ -374,6 +597,21 @@ namespace CalamityFandom.Content.NPCs
                 Player player = Main.player[Player.FindClosest(Projectile.position, Projectile.width, Projectile.height)];
                 Projectile.velocity = Projectile.velocity.ToRotation().AngleTowards((player.Center - Projectile.Center).ToRotation(), 0.035f).ToRotationVector2() * Projectile.localAI[1];
             }
+            Player near = Main.player[Player.FindClosest(Projectile.position, Projectile.width, Projectile.height)];
+            switch (Kind)
+            {
+                case Look.Corruption: // slowly homes in, disappears with its Glitch
+                    if (!Main.npc[(int)Projectile.ai[1]].active)
+                        Projectile.Kill();
+                    Projectile.velocity = Vector2.Lerp(Projectile.velocity, Projectile.DirectionTo(near.Center) * 2.6f, 0.03f);
+                    break;
+                case Look.BloodBomb:
+                    Projectile.velocity = Vector2.Lerp(Projectile.velocity, Projectile.DirectionTo(near.Center) * 7f, 0.05f);
+                    break;
+                case Look.Cluster when Projectile.timeLeft is 85 or 60 or 35 && Projectile.owner == Main.myPlayer:
+                    Projectile.NewProjectile(Projectile.GetSource_FromAI(), Projectile.Center, Projectile.DirectionTo(near.Center) * 13f, Type, Projectile.damage, 0f, Projectile.owner, (int)Look.Icicle);
+                    break;
+            }
             if (Main.rand.NextBool(3))
                 Dust.NewDustDirect(Projectile.position, Projectile.width, Projectile.height, s.Dust, 0f, 0f, 0, default, 1.1f).noGravity = true;
         }
@@ -382,7 +620,16 @@ namespace CalamityFandom.Content.NPCs
         {
             if (Kind == Look.Glacier && Main.rand.NextBool(4))
                 target.AddBuff(BuffID.Frozen, 600); // the page: 25%, 10 seconds
+            if (Kind == Look.Arm)
+                target.AddBuff(BuffID.Webbed, 60);
+            if (Kind == Look.RottenTooth)
+                target.AddBuff(BuffID.Slow, 180);
+            if (Kind == Look.Jaw) // "swallowed by the miniboss, killing them instantly"
+                target.KillMe(info.DamageSource, 9999.0, info.HitDirection);
         }
+
+        // The pillars of flame rise for half a second before they burn
+        public override bool CanHitPlayer(Player target) => Kind != Look.Pillar || Projectile.timeLeft < 80;
 
         public override bool OnTileCollide(Vector2 oldVelocity)
         {
@@ -405,6 +652,13 @@ namespace CalamityFandom.Content.NPCs
                 for (int i = 0; i < 3; i++)
                     Projectile.NewProjectile(Projectile.GetSource_Death(), Projectile.Center - Vector2.UnitY * 8f, new Vector2(Main.rand.NextFloat(-5f, 5f), Main.rand.NextFloat(-7f, -3f)),
                         Type, Projectile.damage, 0f, Projectile.owner, (int)Look.Chunk);
+            if (Kind == Look.BloodBomb)
+            {
+                SoundEngine.PlaySound(SoundID.Item14, Projectile.Center);
+                for (int i = 0; i < 8; i++)
+                    Projectile.NewProjectile(Projectile.GetSource_Death(), Projectile.Center, (MathHelper.TwoPi * i / 8f).ToRotationVector2() * 8f, Type,
+                        Dv.ProjDamage(75, 120, 120, 120), 0f, Projectile.owner, (int)Look.BloodFire);
+            }
             if (Kind == Look.Banana) // "banana bombs that destroy tiles"
             {
                 SoundEngine.PlaySound(SoundID.Item14, Projectile.Center);
@@ -434,6 +688,28 @@ namespace CalamityFandom.Content.NPCs
                     Main.EntitySpriteDraw(icon, at, one, Color.White, Projectile.rotation, one.Size() / 2f, 1f, SpriteEffects.None);
                 return false;
             }
+            if (Kind == Look.Corruption) // "Corruptions appear to be made of Terraria spritesheets"
+            {
+                int sheet = Projectile.whoAmI % 5;
+                Main.instance.LoadTiles(sheet);
+                Texture2D tiles = TextureAssets.Tile[sheet].Value;
+                for (int i = 0; i < 4; i++)
+                    Main.EntitySpriteDraw(tiles, at + new Vector2(i % 2 * 18 - 9 + Main.rand.Next(-1, 2), i / 2 * 18 - 9), new Rectangle((Projectile.identity * 7 + i * 5) % 14 * 18, (Projectile.identity + i * 3) % 12 * 18, 18, 18),
+                        Color.White, 0f, new Vector2(9f), 1f, SpriteEffects.None);
+                return false;
+            }
+            if (Kind == Look.Pillar)
+            {
+                Main.instance.LoadProjectile(ProjectileID.Fireball);
+                Texture2D fire = TextureAssets.Projectile[ProjectileID.Fireball].Value;
+                float risen = MathHelper.Clamp((110 - Projectile.timeLeft) / 30f, 0f, 1f);
+                for (float y = 0f; y < 128f * risen; y += 14f)
+                    Main.EntitySpriteDraw(fire, Projectile.Bottom - Main.screenPosition - new Vector2((float)Math.Sin(y * 0.1f + Projectile.timeLeft * 0.3f) * 4f, y + 8f), null, new Color(255, 40, 30, 120),
+                        Projectile.timeLeft * 0.2f + y, fire.Size() / 2f, 1.5f, SpriteEffects.None);
+                return false;
+            }
+            if (Kind == Look.Rainbow)
+                s.Color = Main.hslToRgb((Main.GlobalTimeWrappedHourly + Projectile.identity * 0.13f) % 1f, 1f, 0.7f);
             Main.instance.LoadProjectile(s.Texture);
             Texture2D tex = TextureAssets.Projectile[s.Texture].Value;
             int frames = Math.Max(1, Main.projFrames[s.Texture]);

@@ -3031,6 +3031,13 @@ Commande : `/wikievent hydrabots` (surface, de nuit de préférence).
 
 - [ ] Full Fandom, Revengeance, seul : Yharon a 2 080 000 PV et le Great Sand Shark 140 000 (survoler le boss).
 
+## 257. Nuit du 21/12 (17) : autres ennemis du wiki
+
+- [ ] Crimson Kaiju (Solar Eclipse après The Devourer of Gods) : il s'arrête avant de saisir, on peut s'échapper.
+- [ ] Blue Demon sous 40 % de vie : il ralentit, encaisse mieux, et des bras bleus sortent du sol.
+- [ ] Frost Imp (Frozen Hell) : à sa troisième téléportation, la neige monte ; le tuer en moins de 20 s, sinon moitié de la vie et gel.
+- [ ] Charm Gar (pêche, Blood Moon après Providence) : quatre charges, puis une bombe qui te suit et éclate en huit.
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (21/12) **Objets de Calamity cités sans page** (liens rouges les plus fréquents du wiki en ligne, venus des

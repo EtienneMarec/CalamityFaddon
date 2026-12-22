@@ -6452,7 +6452,12 @@ infobox ; rareté « C4 » (`RarityC4`) ; prix `{{value|0|0|0|0|5}}` : 5e pièce
   Glitch, Tall Man, Crimson Kaiju, Blue Demon ; Green Demon après Leviathan (sans la Green Demon Head, à trancher). **[choix]** Poids 0,004 à 0,08.
 - Charm Gar : pêche pendant une Blood Moon après Providence ; **[choix]** une prise rare sur 6.
 - Toujours sans apparition : Chaos Slime et Accidated Slime (Jelly Monsoon), Cyber Draedon, Crown Jewel, Mastaba, Dollarbob, Mysterious Manager,
-  R.OST. Attaques pas faites : Frost Imp, Cuboid Curse, Everquartz, Glitch, Blue Demon, Crimson Kaiju, Charm Gar (IA simple).
+  R.OST.
+- Deuxième lot : Everquartz (magie arc-en-ciel en chargeant), Glitch (7 corruptions au plus, en morceaux d'images de Terraria), Cuboid Curse et
+  Frost Imp (IA à nous : téléportation, tirs, piliers de feu ou blizzard), Charm Gar (4 charges anticipées puis bombe), Blue Demon, Crimson Kaiju.
+  **[choix]** Le blizzard ne s'arrête qu'en tuant le Frost Imp (pas de sort à détruire à part). Le Crimson Kaiju tue d'un coup, comme sa page :
+  il s'arrête 0,7 s avant de saisir, portée de 8 blocs ; sa mâchoire tue aussi. Blue Demon : bras = main d'ombre de Terraria en bleu, immobilise
+  1 s ; dents = os, ralentit 3 s ; pas de musique de poursuite.
 
 ### Great Sand Shark (22/12, `Content/NPCs/GreatSandShark/GreatSandSharkFight.cs`, dans tous les modes)
 

@@ -2274,7 +2274,7 @@ namespace CalamityFandom.Common.Debug
                 && !ElementData.UnresolvedNPCs.Contains("Crackling"), "Crackling : classe dédiée (renforts du Yggdrasil Ent), éléments");
             // Batch of 04/12 (124): AI of the generic enemies from their page ("ai" field or description)
             foreach (var (enemy, style) in new[] { ("BoarCat", NPCAIStyleID.Unicorn), ("AstralHead", NPCAIStyleID.Flying),
-                ("DivinerValkyrie", NPCAIStyleID.Bat), ("CuboidCurse", NPCAIStyleID.Caster), ("SandTortoise", NPCAIStyleID.GiantTortoise) })
+                ("DivinerValkyrie", NPCAIStyleID.Bat), ("CuboidCurse", -1), ("SandTortoise", NPCAIStyleID.GiantTortoise) })
             {
                 bool found = ModContent.TryFind<ModNPC>("CalamityFandom", enemy, out var wikiEnemy);
                 int ai = -2;
