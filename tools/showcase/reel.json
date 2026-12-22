@@ -1,0 +1,27 @@
+{
+"gifs": [
+  {"file": "goozma", "clip": "goozma", "start": 1, "seconds": 3.2, "width": 480, "fps": 12, "colors": 96},
+  {"file": "umbrus", "clip": "umbrus", "start": 1, "seconds": 3.2, "width": 480, "fps": 12, "colors": 96},
+  {"file": "wall-of-bronze", "clip": "wall_of_bronze", "start": 1, "seconds": 3.2, "width": 480, "fps": 12, "colors": 96},
+  {"file": "mirage-mallah", "clip": "mirage_mallah", "start": 0.5, "seconds": 3.2, "width": 480, "fps": 12, "colors": 96},
+  {"file": "hypnos", "clip": "hypnos", "start": 1, "seconds": 3.2, "width": 480, "fps": 12, "colors": 96},
+  {"file": "caelus", "clip": "caelus", "start": 1, "seconds": 3.2, "width": 480, "fps": 12, "colors": 96}
+],
+"reel": [
+  {"title": "Calamity Faddon", "subtitle": "A wiki kept inventing things for Terraria's Calamity Mod.\nThis mod makes them real.", "seconds": 3.5},
+  {"clip": "goozma", "title": "Goozma", "subtitle": "Every boss here comes from a wiki page", "start": 1, "seconds": 4},
+  {"clip": "mirage_mallah", "title": "Mirage Mallah", "subtitle": "Hardmode boss, after Golem", "start": 0.5, "seconds": 3.2},
+  {"clip": "phytogen", "title": "Phytogen", "subtitle": "Hardmode boss of the Underground Jungle", "start": 1, "seconds": 3.2},
+  {"clip": "wall_of_bronze", "title": "The Wall of Bronze", "subtitle": "The mechanical Wall of Flesh, after Yharon", "start": 1, "seconds": 3.2, "poster": true},
+  {"clip": "starborn_moth", "title": "The Starborn Moth", "subtitle": "After the three Sentinels of the Devourer", "start": 1.5, "seconds": 3.2},
+  {"clip": "umbrus", "title": "Purgatory Arbiter, Umbrus", "subtitle": "Superboss, after the Boss Rush", "start": 2, "seconds": 3.2},
+  {"clip": "profusion", "title": "Profusion, the Viral God", "subtitle": "After The Starborn Moth, before The Devourer of Gods", "start": 1, "seconds": 3.2},
+  {"clip": "hypnos", "title": "XP-00 Hypnos", "subtitle": "An optional Exo Mech, a cybernetic brain", "start": 1, "seconds": 3.2},
+  {"clip": "exodygen", "title": "Exodygen", "subtitle": "Epilogue superboss", "start": 1, "seconds": 3.2},
+  {"clip": "caelus", "title": "Caelus", "subtitle": "One of four new dimensions", "start": 1, "seconds": 3.2},
+  {"clip": "aerie_arena", "title": "The Dragon's Aerie", "subtitle": "The forgotten home of the dragons", "start": 1, "seconds": 3.2},
+  {"clip": "the_calamity", "title": "The Calamity", "subtitle": "The first challenge, before Hardmode", "start": 1, "seconds": 3.2},
+  {"clip": "yaldxoroath", "title": "Yald'xoroath", "subtitle": "Yes, the wiki had this one too", "start": 1, "seconds": 3.2},
+  {"title": "1,500+ wiki pages implemented", "subtitle": "Two modes: faithful to the wiki, or balanced to play\ngithub.com/EtienneMarec/CalamityFaddon", "seconds": 4}
+]
+}
