@@ -7,7 +7,7 @@
 | defense = 40
 | knockback = 100
 | money = {{value|1|0|0|0}}
-| debuff = Astral Blight
+| debuff = Astral Infection (debuff)
 | debuffchance = 100%
 | duration = {{dv|4 seconds}}
 | debufftip = Your flesh is boiling away
@@ -37,70 +37,92 @@
 '''Astrageldon''' (Japanese: アストラゲルドン ''Asutoragerudon'') is a [[boss]] fought in [[Hardmode]]. It takes the appearance of a gigantic slime infected with the Astral Blight with a slew of different unnatural abilities.
 
 ==Spawn==
-Astrageldon is summoned by using the Astral Communicator dropped by Ascended Astral Slimes in the Astral Infection before defeating the Moon Lord. If Astrageldon's first phase had been defeated prior, the item would automatically summon it in its second phase, with its first phase becoming spawnable through its alternate function. If Astrageldon had been defeated prior, it could be resummoned after defeating the Moon Lord.
-==Behavior==
-Astrageldon behaves similarly to most [[Slime]]s and will attempt to leap towards the player. Its damage, defense, movement speed and firing speed increases significantly as its health lowers. Astrageldon itself is massive, roughly twice as big as [[King Slime]]. Like King Slime, it will teleport near the player if they get too far away.
+Astrageldon is summoned by using the [[Astral Chunk]] on the surface of the [[Astral Infection]] during the [[day]]. At night, and underground, the same item summons [[Astrum Aureus]].
 
-===Attacks===
-*Periodically teleports into the air above the player in an attempt to crush them.
-*Fired eight fireballs of varying speeds in a symmetrical, star-like shape.
-*Attempts to shoot fireballs directly at the player, and fires faster as its health decreases.
-*Spawns [[Astral Slime]]s as it took damage.
+If Astrageldon's first phase had been defeated prior, the item will summon it directly in its second phase, with its first phase becoming spawnable through its alternate function (right click). If the player dies during the second phase, the first one does not have to be fought again.
+
+Astrageldon has to be defeated once before the [[Moon Lord]]: afterwards, a world where it was never defeated can no longer summon it, and the Astral Chunk summons Astrum Aureus at any time. If Astrageldon had been defeated prior, it can be resummoned after defeating the Moon Lord.
+
+==Behavior==
+{{dablink|For more elaborate strategies on defeating the Astrageldon Slime, see [[Guide:Astrageldon Slime strategies]].}}
+Astrageldon behaves similarly to most [[Slime]]s and will attempt to leap towards the player. Its damage, movement speed and firing speed increase as its health lowers: its contact damage goes from the first value of the table to the second one. Like King Slime, it will teleport near the player if they get too far away (about 94 blocks). It inflicts [[Astral Infection (debuff)|Astral Infection]] for 4 seconds with its contact and with all of its projectiles.
+
+===First phase===
+The attacks follow each other in this order:
+*Leaps towards the player and shoots fireballs directly at them, faster as its health decreases.
+*Fires eight fireballs of two different speeds in a star-like shape, four times.
+*Teleports into the air above the player, then falls to crush them, three times. Each landing sends a shockwave along the ground on both sides, and throws six rocks once it is under 40% health.
+*Nova Slime rain: three waves of 4 Nova Slimes fall around the player. They burst after 10 seconds and drop nothing.
+*Asteroid Belt: twelve asteroids turn around it, in a circle that opens then closes, while it keeps shooting fireballs.
+*Leaps and fireballs again.
+*Two volleys of 10 laser spokes, which turn slowly. Thin lines announce them.
+*Three volleys of 5 Nebula Residue Mines, which slow down then burst into four fireballs.
+It also spawns an [[Astral Slime]] each time it loses 10% of its health (4 at once at most).
+
+===Second phase===
+When its health reaches zero, Astrageldon turns golden, recovers its health ({{dv|176,000|262,000|336,000}}) and draws an arena of 72 blocks around the player. The border and everything outside of it inflict '''Interstellar Corruption''': 30 health lost per second, and instant death for a player who has [[tgc:Chaos State|Chaos State]].
+*Goes to the border of the arena, then dashes across it through the player, four times.
+*Laser spokes, star-shaped fireballs, Nebula Residue Mines and Asteroid Belt, like in the first phase.
+*Grid of mines: mines appear over the whole arena and explode a little more than a second later, while it dashes. This happens three times, and the grid moves each time.
+*9 pairs of Nova Slimers cross the arena from two opposite points of the border. Their touch inflicts Interstellar Corruption for 3 seconds.
 
 ===In [[Revengeance Mode]]===
 *Phase 1 health increased to 200,000. Phase 2 health increased to 336,000.
-*Damage increased to 246.
-*Has time-based damage reactive damage reduction in phase 2.
-*Phase 1 gained a new attack occurring after its Nova Slime rain where Astrageldon jumps, fires a floral pattern of stars, then slams downwards while chasing the player. This will occur three times before transitioning to its Asteroid Belt attack.
+*Contact damage increased up to 246.
+*Has time-based reactive damage reduction in phase 2, up to 65% against what would end the phase in less than 70 seconds.
+*After its Nova Slime rain, Astrageldon fires a floral pattern of stars, then slams downwards while chasing the player. This will occur three times before transitioning to its Asteroid Belt attack.
 *Shockwaves travel an extra 10% longer.
-*Phase 1 slams spawn rocks upon reaching 50% life instead of 40%.
-*Fired 1 extra Nebula Residue Mine every time it shoots for a total of 6 Mines.
+*Slams spawn rocks upon reaching 50% life instead of 40%.
+*Fires 1 extra Nebula Residue Mine every time it shoots for a total of 6 Mines.
 
 === In [[Death Mode]]===
-*Damage increased to 275.
+*Contact damage increased up to 275, and 324 in the second phase.
 *Shockwaves travel an extra 10% longer.
-*Phase 1 laser attacks shoot out 12 spokes of lasers instead of 10.
+*Laser attacks shoot out 12 spokes of lasers instead of 10.
 *Summons 1 more Nova Slime per wave.
 *Slams create rocks upon reaching 75% life instead of 50%.
-*Summons an additional pair of Nova Slimers on subsequent waves for a total of 10 pairs.
+*Summons an additional pair of Nova Slimers for a total of 10 pairs.
+
+===After the Moon Lord===
+*{{mode|In Death Mode, its fireballs deal 10,500 damage.|Its health is multiplied by 2.5, and its damage by 1.75.}}
+*It also drops 10-20 of each [[tgc:Lunar Fragments|Lunar Fragment]] and, in Revengeance Mode, the [[Suspicious Looking Jelly Bean]].
 
 ===Summons ===
 {| class="terraria"
 ! Image!! Name!!Condition
 |-
 | align="center" |{{item|mode=table|Astral Slime}}||When damaged
-|
+|-
+| || Nova Slime (800 health, 80 damage, 20 defense) || Nova Slime rain
 |}
 
 == Notes== 
-*When Astrageldon is alive, the following events would be disabled:
+*When Astrageldon is alive, the following events are disabled:
 **Rain
 **Slime Rain
 **Parties
 **Sandstorms
-*The lock on spawning Astrageldon is indicated by a status message, meaning that dying to the Moon Lord would not cause the boss to become locked off. 
-**This means that the player could clear the Lunar Events then die to the Moon Lord if they wished to fight the boss without any pillars active.
+*The lock on spawning Astrageldon is indicated by a status message when the Moon Lord is defeated, meaning that dying to the Moon Lord does not cause the boss to become locked off.
+**This means that the player can clear the Lunar Events then die to the Moon Lord if they wish to fight the boss without any pillars active.
+*It can be [[Taming|tamed]] by dropping [[tgc:Fallen Star|Fallen Stars]] near it ({{mode|30|15}} in total).
 
 ==Aftermath== 
-*Spiral clusters of Metanova Ore will generate in the underground Astral Infection.
 *Nova Slimes will start spawning on the surface Astral Infection.
-*Metanova Slimes will start spawning in the Cavern.
 
 ==Tips ==
-*Due to the use of Interstellar Corruption in the fight, the [https://terraria.fandom.com/wiki/Rod_of_Discord| Rod of Discord] should not be relied on as the debuff would instantly kill players inflicted by it, unless the player could avoid the Nova Slimers and the bordering arena.
-*The Astral Communicator becomes unusable after defeating the Moon Lord, meaning players shouldn't wait to fight the boss with stronger gear as it would become inaccessible.
-* Running away from the waves of Nova Slimes was more advisable than attempting to kill all of them as they could become overwhelming to kill while also avoiding the boss.
-*Baiting Astrageldon into dashing across the border of the arena then flying to the opposite side during its grid mine attack could be a useful alternate strategy as it left most of the mines unable to hit the player, though this method was not reliable and the player should be prepared to wedge into a safe spot if an unlucky pattern occurred.
+*Due to the use of Interstellar Corruption in the fight, the [[tgc:Rod of Discord|Rod of Discord]] should not be relied on as the debuff would instantly kill players inflicted by it, unless the player can avoid the Nova Slimers and the bordering arena.
+*Players shouldn't wait to fight the boss with stronger gear, as it becomes inaccessible after the Moon Lord if it was never defeated.
+*Running away from the waves of Nova Slimes is more advisable than attempting to kill all of them, as they disappear by themselves.
+*During the grid of mines, stay between the mines: the grid only moves by half a square each time.
 
 == Trivia==
 *Astrageldon's phase 1 [[Music|theme]] is [https://www.youtube.com/watch?v=ibFdltiLuKM '''Cosmic Disgust'''], which was composed by the artist [https://www.youtube.com/user/SUPEREMERALD123 DM DOKURO].
 **This theme's introduction contains a motif from [[The Slime God]]'s theme.
 *Before Astrageldon's final phase initiates, its theme switched to [https://www.youtube.com/watch?v=03HfmXZha2M '''Galactic Destruction'''], which was composed by the artist [https://www.youtube.com/channel/UCUPRIDdzQIBWPK5IARZo2HQ Heart Plus Up!]
-**If the Calamity Music add-on mod was disabled, the [[Moon Lord]]'s theme would play instead.
+**These themes are not in the mod: the Otherworldly theme of the first bosses plays during the first phase, and the [[tgc:Moon Lord|Moon Lord]]'s theme during the second one.
 *Like [[Armageddon]], Astrageldon is a reference to the [https://terrariamods.fandom.com/wiki/Exxo_Avalon/Armageddon_Slime Armageddon Slime] from the [https://forums.terraria.org/index.php?threads/released-wip-terraria-avalon.378/ Exxo Avalon] mod.
 *Its name is a portmanteau of the words ''astral'', ''armageddon'' and ''gel''.
 *If the [https://forums.terraria.org/index.php?threads/boss-checklist-in-game-progression-checklist.50668/ Boss Checklist Mod] is installed, its unique despawn message would be "The multiversal terror returns to its consumption."
-{{Historical}}
 {{Master Template Characters
 | show-main = yes
 | show-boss = yes

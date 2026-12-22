@@ -1147,7 +1147,7 @@ namespace CalamityFandom.Common.Debug
                 "Motherbrain : lâché par la Queen Bee apprivoisée, abeille-drone animée");
             Expect(typeof(Main).GetMethod("UpdateTime_SpawnTownNPCs", System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Static) != null,
                 "Taming du Wall of Flesh : Main.UpdateTime_SpawnTownNPCs existe (arrivées de PNJ la nuit)");
-            Expect(tames.Count == 76 && tames.All(t => t.Types.All(type => type > 0)), $"Taming : {tames.Count} boss apprivoisables");
+            Expect(tames.Count == 77 && tames.All(t => t.Types.All(type => type > 0)), $"Taming : {tames.Count} boss apprivoisables");
             Expect(new[] { ItemID.SlimeGun, ItemID.GelBalloon, ItemID.GreenSolution }.All(i => Common.Taming.TamingMethods.Shoot(i) > 0),
                 "Taming : projectiles du Slime Gun, du Sparkle Slime Balloon et de la Green Solution : "
                 + string.Join(", ", new[] { ItemID.SlimeGun, ItemID.GelBalloon, ItemID.GreenSolution }.Select(i => Common.Taming.TamingMethods.Shoot(i))));
@@ -1824,6 +1824,23 @@ namespace CalamityFandom.Common.Debug
             Expect(Common.Taming.TamingSystem.Get(Content.NPCs.Profusion.Profusion.TamingKey) != null, "Taming de Profusion");
             Expect(Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == ModContent.ItemType<Content.Items.SummonItems.OddestMushroom>()), "recette de l'Oddest Mushroom");
             Expect(WikiLoot.Added.Any(a => a.npc == ModContent.NPCType<Content.NPCs.Profusion.Profusion>() && a.what.Contains("Supreme Healing Potion")), "Profusion lâche des Supreme Healing Potions");
+            // Projectiles drawn with an animated image of Terraria: without its frame count, the whole strip is drawn at once
+            foreach (ModProjectile proj in ModContent.GetInstance<CalamityFandom>().GetContent<ModProjectile>())
+                if (proj.Texture.StartsWith("Terraria/Images/Projectile_") && int.TryParse(proj.Texture["Terraria/Images/Projectile_".Length..], out int image)
+                    && Main.projFrames[image] > 1 && Main.projFrames[proj.Type] == 1)
+                    Expect(false, $"{proj.Name}: image {image} has {Main.projFrames[image]} frames, projFrames is 1");
+                else if (Main.projFrames[proj.Type] == 1 && proj.Texture.StartsWith("CalamityMod/") && ModContent.TryFind("CalamityMod", proj.Texture.Split('/')[^1], out ModProjectile theirs)
+                    && theirs.Texture == proj.Texture && Main.projFrames[theirs.Type] > 1)
+                    Expect(false, $"{proj.Name}: {proj.Texture} has {Main.projFrames[theirs.Type]} frames, projFrames is 1");
+            foreach (ModNPC npc in ModContent.GetInstance<CalamityFandom>().GetContent<ModNPC>())
+                if (Main.npcFrameCount[npc.Type] == 1 && (npc.Texture.StartsWith("Terraria/Images/NPC_") && int.TryParse(npc.Texture["Terraria/Images/NPC_".Length..], out int body)
+                    ? Main.npcFrameCount[body] : ModContent.TryFind("CalamityMod", npc.Texture.Split('/')[^1], out ModNPC other) && other.Texture == npc.Texture ? Main.npcFrameCount[other.Type] : 1) is int count and > 1)
+                    Expect(false, $"{npc.Name}: {npc.Texture} has {count} frames, npcFrameCount is 1");
+            // Astrageldon Slime (22/12): found by its page, Taming, loot, life of both phases
+            Expect(WikiNames.FindNPCs("Astrageldon Slime").Contains(ModContent.NPCType<Content.NPCs.AstrageldonSlime.AstrageldonSlime>()), "Astrageldon Slime found by its page");
+            Expect(Common.Taming.TamingSystem.Get(Content.NPCs.AstrageldonSlime.AstrageldonSlime.TamingKey) != null, "Astrageldon Slime taming");
+            foreach (string drop in new[] { "Stardust", "Astrageldon Trophy", "Astrageldon Mask" })
+                Expect(WikiLoot.Added.Any(a => a.npc == ModContent.NPCType<Content.NPCs.AstrageldonSlime.AstrageldonSlime>() && a.what.Contains(drop)), "Astrageldon Slime drops " + drop);
             // Mirage Mallah (03/12): found by its page, Taming, loot (Terraria's Forbidden Fragment), Canopic Jar depending on the mode
             Expect(WikiNames.FindNPCs("Mirage Mallah").Contains(ModContent.NPCType<Content.NPCs.MirageMallah.MirageMallah>()), "Mirage Mallah trouvé par sa page");
             Expect(Common.Taming.TamingSystem.Get(Content.NPCs.MirageMallah.MirageMallah.TamingKey) != null, "Taming de Mirage Mallah");

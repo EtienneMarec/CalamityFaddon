@@ -194,7 +194,7 @@ aussi pour eux ?
 font**, comme les autres références à d'autres jeux, adaptées à Terraria (sprites à nous : les images de la page Dung
 Defender viennent de Hollow Knight). **[validé 09/12]** Amazon et Amazon Prime **se font** aussi (pastiche de marques
 réelles : Alexa, Kindle Fire, Walmart, produits de ménage ; à adapter : butin Golden Shower et Poo, « gyatt », Skibidi Toilets, Yharim's Bodypillow, Pride Flag et
-Pronoun Badge en butin moqueur, phase 3 avec de vraies personnes, Jeff Bezos et Elon Musk). **[validé 09/12]** Astrageldon Slime **se fait** (voir section 13).
+Pronoun Badge en butin moqueur, phase 3 avec de vraies personnes, Jeff Bezos et Elon Musk). **[validé 09/12]** Astrageldon Slime **se fait** (voir section 13) ; fait le 22/12.
 
 ## 10. Boss dont l'invocation et le butin n'ont pas de page
 

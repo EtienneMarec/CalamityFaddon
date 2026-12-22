@@ -265,6 +265,9 @@ namespace CalamityFandom.Common.Taming
             // [choix, to be validated] Profusion (missing from the Taming page): "god of fungal beings": it absorbs 50 Glowing
             // Mushrooms placed on the ground near it (Content/NPCs/Profusion)
             Add(Content.NPCs.Profusion.Profusion.TamingKey, 50, 2, ModContent.NPCType<Content.NPCs.Profusion.Profusion>());
+            // [choix, to be validated] Astrageldon Slime (missing from the Taming page): it "consumed many universes": 30 Fallen
+            // Stars placed on the ground near it (Content/NPCs/AstrageldonSlime)
+            Add(Content.NPCs.AstrageldonSlime.AstrageldonSlime.TamingKey, 30, 1, ModContent.NPCType<Content.NPCs.AstrageldonSlime.AstrageldonSlime>());
             // [choix, to be validated] Mirage Mallah (missing from the Taming page): dodge 6 times the empowered strike that ends
             // the Shadow Fists (Content/NPCs/MirageMallah)
             Add(Content.NPCs.MirageMallah.MirageMallah.TamingKey, 6, 1, ModContent.NPCType<Content.NPCs.MirageMallah.MirageMallah>());

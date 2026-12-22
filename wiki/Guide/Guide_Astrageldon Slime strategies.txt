@@ -1,0 +1,43 @@
+'''[[Astrageldon Slime]]''' is a [[Hardmode]] [[boss]] of the [[Astral Infection]], summoned with an [[Astral Chunk]] during the [[day]].
+
+This guide describes the fight as it plays in the Calamity Faddon mod, in both [[Fandom Accuracy|modes]].
+
+== Terrain Preparation ==
+* The fight starts on the surface of the Astral Infection. A long flat ground with two or three rows of [[platform]]s, about 15 blocks apart, is enough for the first phase.
+* Clear the ground: the shockwaves run along it, and hills hide them.
+* The second phase draws its own arena, a circle of 72 blocks around the player. Keep that much open air above the platforms.
+* Defeat it before the [[Moon Lord]]. Afterwards, a world where it was never defeated can no longer summon it.
+
+== Gearing Up ==
+* Wings and a dash. The second phase is fought in the air.
+* Weapons that hit a big, single target. Piercing weapons also clear the Nova Slimes.
+* Do not count on the [[tgc:Rod of Discord|Rod of Discord]] in the second phase: with [[tgc:Chaos State|Chaos State]], the border of the arena and the Nova Slimers kill instantly.
+
+== The Fight ==
+=== Phase 1 ({{dv|105,000|156,000|200,000}} health, 40 defense) ===
+Its contact damage and its speed grow as its health drops: keep your best cooldowns for the end of the phase.
+* '''Star of fireballs''': eight fireballs, four times. The gaps are wide; stay at a distance and slip between two of them.
+* '''Crush''': it teleports above the player and falls. Move sideways when it appears, then jump over the shockwave.
+* '''Nova Slime rain''': run away from the waves rather than killing them. They disappear after 10 seconds.
+* '''Floral pattern''' ([[Revengeance Mode]]): a ring of stars, then a crush, three times.
+* '''Asteroid Belt''': the circle of asteroids opens up to 28 blocks. Stay further than that.
+* '''Laser spokes''': thin lines announce the lasers. Stand between two lines, and follow their slow rotation.
+* '''Nebula Residue Mines''': they burst into four diagonal fireballs. Stay above, below or beside them.
+
+=== Phase 2 ({{dv|176,000|262,000|336,000}} health) ===
+Never cross the glowing border: Interstellar Corruption drains 30 health per second.
+* '''Dashes''': it waits on the border, then crosses the arena through the player. Dodge at a right angle.
+* '''Grid of mines''': the mines glow for a little more than a second before they explode. Find a gap first, then dodge the dash.
+* '''Nova Slimers''': pairs cross the arena from opposite sides, and each pair comes from another angle. Small moves are enough.
+* In Revengeance Mode, it resists the damage that would end the phase in less than 70 seconds: a long, safe fight is better than a burst.
+
+If the player dies in this phase, the next Astral Chunk starts it again directly.
+
+== General Tips ==
+* {{mode|After the Moon Lord, in [[Death Mode]], its fireballs deal 10,500 damage: none of them can be taken.|After the Moon Lord, it has 2.5 times more health and deals 1.75 times more damage.}}
+* It can be [[Taming|tamed]] instead of killed: drop [[tgc:Fallen Star|Fallen Stars]] near it ({{mode|30|15}} in total).
+
+{{Guides
+| show-main = yes
+| show-boss = yes
+}}

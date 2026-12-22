@@ -63,6 +63,8 @@
 |{{item|Anahita Trophy|link=Anahita}}
 |{{item|Leviathan Trophy|link=The Leviathan}}
 |-
+|{{item|Astrageldon Trophy|link=Astrageldon Slime}}
+|-
 |{{item|Astrum Aureus Trophy|link=Astrum Aureus}}
 |{{item|Plaguebringer Goliath Trophy|link=The Plaguebringer Goliath}}
 |{{item|Ravager Trophy|link=Ravager}}

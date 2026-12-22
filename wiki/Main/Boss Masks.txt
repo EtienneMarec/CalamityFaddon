@@ -63,6 +63,8 @@
 |-
 | {{item|Oxygen Mask|link=Oxygen}}
 |-
+| {{item|Astrageldon Mask|link=Astrageldon Slime}}
+|-
 | {{item|Astrum Aureus Mask|link=Astrum Aureus}}
 |-
 | {{item|Ionogen Mask|link=Ionogen}}

@@ -23,10 +23,10 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SPRITES = os.path.join(ROOT, "fandom_sprites")
 OUT = os.path.join(ROOT, "Assets", "WikiTrophies")
 
-MASKS = ["Carcinogen", "Ceasing Void", "Cumulomenace", "Derellect", "Dihydrogen Monoxide", "Garon",
+MASKS = ["Astrageldon", "Carcinogen", "Ceasing Void", "Cumulomenace", "Derellect", "Dihydrogen Monoxide", "Garon",
          "Grand Thunder Cnidrion", "Hydrogen", "Hypnos", "Ionogen", "Jane Wulfrum", "John Wulfrum", "Oxygen", "Pandora",
          "Pathogen", "Phytogen", "Profusion", "Pyrogen", "Sigmund", "Wall of Bronze"]
-TROPHIES = ["Carcinogen", "Ceasing Void", "Cumulomenace", "Derellect", "Dihydrogen", "Empyreon", "Garon", "Goozma",
+TROPHIES = ["Astrageldon", "Carcinogen", "Ceasing Void", "Cumulomenace", "Derellect", "Dihydrogen", "Empyreon", "Garon", "Goozma",
             "Grand Thunder Cnidrion", "Hydrogen", "Hypnos", "Ionogen", "Jane Wulfrum", "John Wulfrum", "Olistene",
             "Oxygen", "Pandora", "Pathogen", "Phytogen", "Profusion", "Pyrogen", "Sigmund", "Starborn Moth",
             "The Forbidden Lantern", "Wall of Bronze", "Wulfrum Excavator"]

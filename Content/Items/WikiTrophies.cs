@@ -22,14 +22,14 @@ namespace CalamityFandom.Content.Items
     {
         public static readonly string[] Masks =
         {
-            "Carcinogen", "Ceasing Void", "Cumulomenace", "Derellect", "Dihydrogen Monoxide", "Garon",
+            "Astrageldon", "Carcinogen", "Ceasing Void", "Cumulomenace", "Derellect", "Dihydrogen Monoxide", "Garon",
             "Grand Thunder Cnidrion", "Hydrogen", "Hypnos", "Ionogen", "Jane Wulfrum", "John Wulfrum", "Oxygen", "Pandora",
             "Pathogen", "Phytogen", "Profusion", "Pyrogen", "Sigmund", "Wall of Bronze",
         };
 
         public static readonly string[] Trophies =
         {
-            "Carcinogen", "Ceasing Void", "Cumulomenace", "Derellect", "Dihydrogen", "Empyreon", "Garon", "Goozma",
+            "Astrageldon", "Carcinogen", "Ceasing Void", "Cumulomenace", "Derellect", "Dihydrogen", "Empyreon", "Garon", "Goozma",
             "Grand Thunder Cnidrion", "Hydrogen", "Hypnos", "Ionogen", "Jane Wulfrum", "John Wulfrum", "Olistene",
             "Oxygen", "Pandora", "Pathogen", "Phytogen", "Profusion", "Pyrogen", "Sigmund", "Starborn Moth",
             "The Forbidden Lantern", "Wall of Bronze", "Wulfrum Excavator",

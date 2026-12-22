@@ -6942,6 +6942,15 @@ Items: {
 		Tooltip: It whispers of shifting sands
 	}
 
+	AstralLash: {
+		DisplayName: Astral Lash
+		Tooltip:
+			'''
+			Your summons will focus struck enemies
+			Infects enemies with the Astral Infection
+			'''
+	}
+
 	GemSword: {
 		DisplayName: Gem Sword
 		Tooltip: Shoots gems at the closest mob
@@ -7269,6 +7278,12 @@ Items: {
 				Eventually, all that remained was optimized terrain for combat.
 				'''
 		}
+		LoreAstrageldon: {
+			DisplayName: Astrageldon
+			Tooltip: ""
+			Lore: ""
+		}
+
 		LoreProfusion: {
 			DisplayName: Profusion
 			Tooltip: ""
@@ -8534,6 +8549,16 @@ Projectiles: {
 		DisplayName: Blood
 	}
 
+	AstrageldonFireball.DisplayName: Astral Fireball
+	AstrageldonStar.DisplayName: Astral Star
+	AstrageldonShockwave.DisplayName: Astral Shockwave
+	AstrageldonRock.DisplayName: Astral Rock
+	AstrageldonAsteroid.DisplayName: Asteroid Belt
+	AstrageldonSpoke.DisplayName: Astral Laser
+	NebulaResidueMine.DisplayName: Nebula Residue Mine
+	AstrageldonGridMine.DisplayName: Nebula Residue Mine
+	NovaSlimer.DisplayName: Nova Slimer
+	AstralLashProj.DisplayName: Astral Lash
 	ProfusionShot: {
 		DisplayName: Green Mushroom Shot
 	}
@@ -9083,6 +9108,11 @@ Buffs: {
 	MaliciousRing: {
 		DisplayName: Malicious Ring
 		Description: Doubled Regeneration and Magic Damage
+	}
+
+	InterstellarCorruption: {
+		DisplayName: Interstellar Corruption
+		Description: The void between the stars is eating you. Do not teleport
 	}
 
 	Cyanocharged: {
@@ -10870,6 +10900,23 @@ NPCs: {
 	Profusion: {
 		DisplayName: Profusion, the Viral God
 		Bestiary: The god of fungal beings, capable of controlling every fungal thing in the world.
+	}
+
+	AstrageldonSlime: {
+		DisplayName: Astrageldon Slime
+		Bestiary: A slime that swallowed a galaxy, and the infection that came with it. The less there is left of it, the faster it moves.
+		Phase2: The Astrageldon Slime burns with the light of the universes it consumed!
+		Aftermath: Slimes are falling from the stars onto the Astral Infection...
+		Locked: The infection has gone silent. What slept in it will not answer anymore.
+		Despawn: The Astrageldon Slime returns to the stars...
+		Discord: "{0} was torn apart between two stars."
+		JellyBeanDrop: This is a Revengeance Mode drop rate, after the Moon Lord
+		FragmentDrop: After the Moon Lord
+	}
+
+	NovaSlime: {
+		DisplayName: Nova Slime
+		Bestiary: A piece of the Astrageldon Slime that learned to hop on its own.
 	}
 
 	MirageMallah: {

@@ -66,7 +66,7 @@
 | {{item|Draedon's Remote}} || [[Mechanical Bosses]] ||
 *[[Night]]
 |-
-| {{item|Astral Chunk}} {{fantag|Catalyst}} || [[Astrageldon Slime]] ||
+| {{item|Astral Chunk}} || [[Astrageldon Slime]] ||
 *[[Astral Infection]]
 *[[Day]]
 |-

@@ -53,6 +53,9 @@ namespace CalamityFandom.Content.Items.Lore
     /// <summary>Lore of the Exosphere (Exo Mechs, "The Fabricational Quartet").</summary>
     public class LoreExosphere : WikiLore { protected override int Rarity => ModContent.RarityType<BurnishedAuric>(); }
 
+    /// <summary>[choix] Lore of the Astrageldon Slime: no text on the wiki; Lime rarity (Hardmode).</summary>
+    public class LoreAstrageldon : WikiLore { protected override int Rarity => ItemRarityID.Lime; }
+
     /// <summary>[choix] Lore of Profusion: no text on the wiki; Turquoise rarity (between The Starborn Moth and DoG).</summary>
     public class LoreProfusion : WikiLore { protected override int Rarity => ModContent.RarityType<Turquoise>(); }
 

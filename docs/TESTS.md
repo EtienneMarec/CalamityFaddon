@@ -2902,6 +2902,23 @@ Créer un personnage avec ce nom
 - [ ] Exodygen : ses lames n'ont plus de carré sombre derrière elles.
 - [ ] Arme qui lance la Totality : l'Exobeam n'a plus de carré noir.
 - [ ] Yald'xoroath : plus de rectangle blanc autour de lui, ses ailes de plumes restent visibles.
+- [ ] Yald'xoroath : son icône sur la carte n'a plus de carré noir.
+- [ ] Sand Tortoise (désert) : on voit la tortue, plus deux barres brunes.
+- [ ] Gloomy Trident : la troisième attaque lance un tourbillon bleu nuit, plus un mur de briques qui tourne.
+- [ ] P.G.D.R. : on entend le son de charge, et plus d'erreur dans le journal quand on tire.
+- [ ] Secretary (The Void) : la frapper fait un son, sans erreur.
+
+## 242. Nuit du 21/12 (2) : boss Astrageldon Slime
+
+- [ ] Astral Chunk **le jour**, en surface de l'Astral Infection : l'Astrageldon Slime tombe du ciel. La nuit : Astrum Aureus.
+- [ ] Phase 1 : bonds, étoiles de 8 boules de feu, écrasements avec ondes au sol, pluie de Nova Slimes, ceinture
+      d'astéroïdes, rayons annoncés par un trait fin, mines qui éclatent. Tout se voit venir et s'esquive.
+- [ ] À 0 PV : il devient doré, reprend ses PV et ferme une arène ronde. En sortir fait perdre vite des PV.
+- [ ] Phase 2 : charges à travers l'arène, grille de mines, paires de Nova Slimers. Rod of Discord dans la bordure = mort.
+- [ ] Mourir en phase 2, puis réutiliser l'Astral Chunk : la phase 2 directement ; clic droit : la phase 1.
+- [ ] Butin : Stardust, Astral Jelly, potions, lore la première fois ; Astral Lash en Calamity++ seulement.
+- [ ] Après sa défaite : des Nova Slimes dorés en surface de l'Astral Infection.
+- [ ] Taming : jeter des Fallen Stars près de lui (15 en Calamity++, 30 en Full Fandom).
 
 ## Décisions en attente (pas des tests)
 

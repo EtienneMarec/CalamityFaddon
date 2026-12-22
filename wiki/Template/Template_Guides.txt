@@ -42,6 +42,7 @@
 -->[[Guide:Pandora, the Hypnotized Witch strategies|Pandora]]{{•}}<!--
 -->[[File:Leviathan map.png|22px|link=]][[File:Anahita map.png|16px|link=]] [[Guide:Leviathan and Anahita strategies|Leviathan and Anahita]]{{•}}<!--
 -->[[File:Dragonfolly map.png|18px|link=]] [[Guide:The Dragonfolly strategies|The Dragonfolly]]{{•}}<!--
+-->[[File:Astrageldon map.png|18px|link=]] [[Guide:Astrageldon Slime strategies|Astrageldon Slime]]{{•}}<!--
 -->[[File:Astrum Aureus map.png|18px|link=]] [[Guide:Astrum Aureus strategies|Astrum Aureus]]{{•}}<!--
 -->[[File:Plaguebringer Goliath map.png|18px|link=]] [[Guide:The Plaguebringer Goliath strategies|The Plaguebringer Goliath]]{{•}}<!--
 -->[[File:Great Sand Shark map.png|18px|link=]] The Great Sand Shark{{•}}<!--

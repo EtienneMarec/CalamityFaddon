@@ -175,7 +175,6 @@ All the bosses of the [[Super Ultimate Final Challenge Rush]], in order.
 * [[Abyssal Jewel]]
 * [[Amazon Prime]]
 * [[Artificial Sentience System, AX-P03]]
-* [[Astrageldon Slime]]
 * [[Birdest Up, Kulu-Yharon-Ku]]
 * [[Cinder]]
 * [[Cyrogen]]
@@ -629,9 +628,7 @@ Grouped by the page that names them.
 * [[Trophies]] : Acidsighter Trophy, Cragmaw Mire Trophy, Giant Clam Trophy, Goozma Trophy, Great Sand Shark Trophy, Mauler Trophy, Nuclear Terror Trophy
 * [[Coverings]] : Bloodflare coverings, God Slayer coverings, Mollusk coverings, Silva coverings, Statigel coverings, Tarragon coverings
 * [[Heart of the Elements]] : Brimstone Hellfireball, Frost Mist, Magical Note, Mini Plaguebringer, Sulphuric Raincloud, Water Spear
-* [[List of items/a-d]] : Corpulent Chestplate, Corpulent Mask, Corpulent Pants, Corpulent Shoes, Disassembly Drone Arm, Disassembly Drone Wings
 * [[Mad Alchemist's Cocktail Glove]] : Blue Cocktail Flask, Blue Cocktail Flask Cloud, Green Cocktail Flask, Multicolored Cocktail Flask, Purple Cocktail Flask, Red Cocktail Flask
-* [[Stuffed Fish]] : Illumifern, Illumifern Seeds, Marine Kelp, Marine Kelp Seeds, Welkinbell, Welkinbell Seeds
 * [[Triboluminescent Etomer]] : Dex Troublemaker, Fan Troublemaker, Frost Troublemaker, Heat Troublemaker, Mow Troublemaker, Wash Troublemaker
 * [[Elemental Lance]] : Elemental Lance Blue, Elemental Lance Cyan, Elemental Lance Orange, Elemental Lance Pink, Elemental Lance Spear
 * [[Hadal Urn]] : Abyssal Isopod, Marianan Starfish, Mirage Jelly (projectile), Sea Lamprey, Starfish Shard
@@ -674,10 +671,12 @@ Grouped by the page that names them.
 * [[Garon]] : Fish Drive, Garon Trophy
 * [[Godseeker, Yharim]] : Epilogue (Lore), Heaven Reaper
 * [[Life Slime]] : Icicle Staff Icicle, Lava Chunk
+* [[List of items/a-d]] : Disassembly Drone Arm, Disassembly Drone Wings
 * [[List of items/q-t]] : Rogue Level Meter, Seared Pan
 * [[Plagued Jungle]] : Plagued Hive, Plagued Vine Wall
 * [[Pyrogen]] : Hell Flare, Obsidian Shard
 * [[Reactive Guardian, Sodis]] : Bloodsharper, Sodis Trophy
+* [[Stuffed Fish]] : Marine Kelp, Marine Kelp Seeds
 * [[Tarragon Remains]] : Fossilized Acorn, Tarragrass Seeds
 * [[The Aether]] : Blue Gummy Swet, Golden Gummy Swet
 * [[The Cauldron]] : Burning Blob, The Cauldron Trophy
@@ -965,6 +964,8 @@ Pages without an infobox (mechanics, places, groups...) that the mod does not ma
 * [[Frozen Axe or maybe Hammer]]
 * [[Furniture Sets (CTotA)]]
 * [[Hatred]]
+* [[Illumifern]]
+* [[Illumifern Seeds]]
 * [[Inactive Robot Head]]
 * [[Item Classification System]]
 * [[John Infernum]]
@@ -1000,6 +1001,8 @@ Pages without an infobox (mechanics, places, groups...) that the mod does not ma
 * [[Unknown Space]]
 * [[Vacuillium Armor]]
 * [[Verity]]
+* [[Welkinbell]]
+* [[Welkinbell Seeds]]
 * [[Wyvern Feather]]
 * [[XB-10 Nortazzo]]
 * [[XB-∞ Hekate (Boss)]]

@@ -1,7 +1,17 @@
 {
+	AstrageldonMask:
+	{
+		DisplayName: Astrageldon Mask
+		Tooltip: ""
+	}
 	CarcinogenMask:
 	{
 		DisplayName: Carcinogen Mask
+		Tooltip: ""
+	}
+	AstrageldonTrophy:
+	{
+		DisplayName: Astrageldon Trophy
 		Tooltip: ""
 	}
 	CarcinogenTrophy:

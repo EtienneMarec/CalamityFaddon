@@ -1,0 +1,21 @@
+{{Calamity++ only}}
+{{item infobox
+| type = Weapon
+| damagetype = Summon
+| damage = 120
+| knockback = 3
+| use = 30
+| tooltip = Your summons will focus struck enemies<br/>Infects enemies with the Astral Infection
+| debuff = Astral Infection (debuff)
+| debuffchance = 100%
+| debuffduration = 3 seconds
+| stack = 1
+| auto = yes
+| rare = 7
+| sell = {{value|0|9|60}}
+| hardmode = yes
+}}
+
+The '''Astral Lash''' is a [[Hardmode]] [[whip]] dropped by the [[Astrageldon Slime]]. It inflicts [[Astral Infection (debuff)|Astral Infection]] for 3 seconds, and loses 25% of its damage with each enemy hit by the same strike.
+
+Its best modifier is '''Legendary'''.

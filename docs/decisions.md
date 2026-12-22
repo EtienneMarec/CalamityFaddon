@@ -6022,7 +6022,38 @@ Pages Crabulon (Spawn, « In Delicious Meat Ending route », Notes, Quotes) et D
 - [technique] Les têtes ne naissent plus : le minuteur public `Hydra.HeadSpawnTimer` est remis à 0 à chaque image.
 - [choix] Les Explosive Shotgun Shells ne sont vendues qu'en Full Fandom (inutiles au Hydra de Calamity++).
 
+### Astrageldon Slime (22/12, `Content/NPCs/AstrageldonSlime/`)
+
+Boss inventé, **[validé 09/12]** (`docs/OBJETS_CITES.md`), écrit d'après sa page. Aucun code de Catalyst. Identique dans les
+deux modes sauf mention contraire. Tout ce qui suit est **[choix 22/12]**, à valider.
+
+- Invocation : l'**Astral Chunk** (sa page : « Summons the Astrageldon Slime when used in the astral infection during
+  daytime »), le jour, en surface. La nuit ou sous terre, il invoque toujours Astrum Aureus. La page du boss parle d'un
+  « Astral Communicator » lâché par des « Ascended Astral Slimes » : le nôtre invoque déjà Empyreon et ces slimes n'ont pas
+  de page. Première phase déjà battue : clic gauche = deuxième phase, clic droit = première.
+- Verrou après le Moon Lord si le boss n'a jamais été battu : message au moment de sa mort, puis l'Astral Chunk ne donne
+  plus qu'Astrum Aureus, à toute heure.
+- PV : 105 000 / 156 000 / 200 000 (page). La page Superbosses dit 61 000 / 97 600 / 129 720 : ignoré. Deuxième phase :
+  336 000 en Revengeance (page), même rapport ailleurs (176 000 / 262 000).
+- Dégâts de contact : la fourchette de l'infobox suit les PV perdus. Boules de feu 90 / 140 / 210, rayons, astéroïdes,
+  grille et Nova Slimers 120 / 180 / 200 / 240.
+- Après le Moon Lord : Full Fandom = boules de feu à 10 500 en Death (infobox) ; Calamity++ = PV x2,5 et dégâts x1,75
+  (« major stat boost » de la page Superbosses).
+- Ordre des attaques, arène de 72 blocs, réduction de dégâts de la phase 2 (jusqu'à 65 % contre ce qui la finirait en moins
+  de 70 s), 1 Astral Slime tous les 10 % de PV perdus.
+- Interstellar Corruption : 30 PV perdus par seconde, mort immédiate avec Chaos State (« would instantly kill »).
+- Nova Slime : Astral Slime de Calamity teinté en or, 800 PV, 80 dégâts ; en surface de l'Astral Infection après le boss.
+- Deuxième phase dessinée avec l'image du wiki « 1.1.7.905 » (dorée). Musiques : Otherworldly Boss 1, puis Moon Lord (page).
+- Astral Lash : fouet sans page, donc Calamity++ seulement ; 120 dégâts, 30 images, Astral Infection 3 s.
+- Taming : 30 Fallen Stars posées près de lui (15 en Calamity++), « consumed many universes ».
+- Pas fait : Metanova Ore, Metanova Slime, Ascended Astral Slime (cités, sans page ni image).
+- [technique] `Astral Blight` de l'infobox = Astral Infection de Calamity.
+- [technique 22/12] `tools/check_asset_paths.py` : un chemin de son ou d'image faux ne se voit pas à la compilation.
+
 ### Yald'xoroath (04/12, `Content/NPCs/Yaldxoroath/`)
+- [choix 22/12] Icône de carte de Yald'xoroath : fond noir rendu transparent, comme le sprite du boss.
+- [choix 22/12] Tourbillon du Gloomy Trident : `GreyscaleVortex` de Calamity (référencé, pas copié), teinté en bleu nuit.
+  L'image utilisée avant était un tableau décoratif du wiki sans rapport.
 
 - [choix 22/12] Sprite détouré : l'image du wiki a un fond blanc opaque, visible en jeu comme un rectangle. Le blanc
   relié au bord (et celui des boucles de tentacules) devient transparent, progressivement pour garder les plumes.

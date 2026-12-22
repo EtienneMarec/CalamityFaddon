@@ -8,7 +8,9 @@
 | hardmode = yes
 }}	
 
-The '''Astral Chunk''' is a craftable [[Hardmode]] item used to [[Summoning items|summon]] the [[Astrageldon Slime]] [[boss]]. It can be used on the [[Surface]] [[Astral Infection]] during [[Day]] to summon the [[Astrageldon Slime]] {{fantag|Catalyst}}.
+The '''Astral Chunk''' is a craftable [[Hardmode]] item used to [[Summoning items|summon]] the [[Astrageldon Slime]] [[boss]]. It can be used on the [[Surface]] [[Astral Infection]] during [[Day]] to summon the [[Astrageldon Slime]]. At night or underground, it summons [[Astrum Aureus]] instead.
+
+Once the first phase of the Astrageldon Slime has been defeated, the Astral Chunk summons it directly in its second phase, and in its first phase with right click. If the [[Moon Lord]] is defeated before the Astrageldon Slime, the Astral Chunk only summons Astrum Aureus, at any time.
 
 == Crafting ==
 === Recipe ===
