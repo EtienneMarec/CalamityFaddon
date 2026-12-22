@@ -3036,6 +3036,22 @@
    "page": "Recipes_Altar of the Accursed_register.txt"
   },
   {
+   "result": "Calamity Sword",
+   "amount": 1,
+   "stations": [
+    "Altar of the Accursed"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Swordsplosion"
+     ],
+     "stack": 1
+    }
+   ],
+   "page": "Recipes_Altar of the Accursed_register.txt"
+  },
+  {
    "result": "Ancient Basin",
    "amount": 1,
    "stations": [
@@ -14223,6 +14239,46 @@
       "Solar Fragment"
      ],
      "stack": 10
+    }
+   ],
+   "page": "Recipes_Ancient Manipulator_register.txt"
+  },
+  {
+   "result": "Calamitous Orbit",
+   "amount": 1,
+   "stations": [
+    "Ancient Manipulator"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Core of Calamity"
+     ],
+     "stack": 10
+    },
+    {
+     "items": [
+      "Luminite Bar"
+     ],
+     "stack": 10
+    },
+    {
+     "items": [
+      "Life Alloy"
+     ],
+     "stack": 10
+    },
+    {
+     "items": [
+      "Galactica Singularity"
+     ],
+     "stack": 10
+    },
+    {
+     "items": [
+      "Gold Ring"
+     ],
+     "stack": 1
     }
    ],
    "page": "Recipes_Ancient Manipulator_register.txt"
@@ -70691,6 +70747,46 @@
       "Water Bucket"
      ],
      "stack": 5
+    }
+   ],
+   "page": "Recipes_Water_register.txt"
+  },
+  {
+   "result": "Wakasagihime",
+   "amount": 1,
+   "stations": [
+    "Water"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Bubble"
+     ],
+     "stack": 99
+    },
+    {
+     "items": [
+      "Feather"
+     ],
+     "stack": 9
+    },
+    {
+     "items": [
+      "Shark Fin"
+     ],
+     "stack": 9
+    },
+    {
+     "items": [
+      "Soul of Flight"
+     ],
+     "stack": 9
+    },
+    {
+     "items": [
+      "Lihzahrd Power Cell"
+     ],
+     "stack": 1
     }
    ],
    "page": "Recipes_Water_register.txt"

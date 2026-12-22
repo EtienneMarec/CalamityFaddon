@@ -276,7 +276,7 @@ ITEM_DROPS_RE = re.compile(r"\{\{\s*item drops infobox", re.I)
 GENERIC_PLACES = {"jungle": "jungle", "mushroom": "mushroom", "desert": "desert", "crimson": "crimson",
                   "corruption": "corruption", "underworld": "underworld", "dungeon": "dungeon", "snow biome": "snow",
                   "ocean": "ocean", "space": "space", "abyss": "abyss", "surface": "surface", "hallowed": "hallow",
-                  "astral infection": "astral", "brimstone crag": "crag", "blood moon": "bloodmoon", "sky abyss": "skyabyss"}
+                  "astral infection": "astral", "brimstone crag": "crag", "blood moon": "bloodmoon", "sky abyss": "skyabyss", "lunar events": "pillars"}
 
 
 def parse_generic(source):
@@ -314,7 +314,7 @@ OWN_NPC = {"Catastrophe", "Cataclysm", "Supreme Catastrophe", "Supreme Cataclysm
 # le tableau de leur page reprend celui de Calamity, le jeu garde le sien.
 NPC_PAGES = {"Ravager": "Meatmetal Sans", "The Fabricational Quartet": "Exo Mechs"}
 # Titre de groupe -> ennemis
-GROUPS = {"Exo Enemies": ["Exo Armada", "Exo Cube", "Exo Landmaster", "Exo Obelisk", "Exo Sentry", "Exo Sphere"]}
+GROUPS = {"Lunar Events Enemies": ["Any Lunar Events enemy"], "Exo Enemies": ["Exo Armada", "Exo Cube", "Exo Landmaster", "Exo Obelisk", "Exo Sentry", "Exo Sphere"]}
 
 
 def split_sources(source, titles):
@@ -411,6 +411,10 @@ def add_item_page_drops(index, npcs, problems, generic_drops, generic_skipped):
             if (norm(title), canon(item)) in known:
                 continue
             difficulty, chance_raw, after = split_difficulty(chance_raw)
+            # « {{revengeance|7-10|}} » dans la quantité : le butin entier est réservé à cette difficulté
+            qm = re.fullmatch(r"\{\{\s*(expert|revengeance|death)\s*\|([^{}|]+)\|?\s*\}\}", qty_raw)
+            if qm:
+                difficulty, qty_raw = qm.group(1).lower(), qm.group(2).strip()
             qty, chance = parse_qty(qty_raw), parse_chance(chance_raw)
             if not chance and chance is not None:
                 continue

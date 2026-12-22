@@ -897,6 +897,18 @@ l'effet, vulnérable = 200 %). Tout le reste est un choix, réglable dans `Commo
   - Pioche minimale : `pickreq` de la page ; Catastrophe Clay 180 (Adamantite Pickaxe). Life et Shadowspec résistent aux explosifs ; Life brille.
   - TODO : Aegisalt, Ferozium et Violium (boss Fatal Circuit), Natrisodic Cluster (Sodis), Thorium (Stained Mountains), Stiriatic (Abyssphere,
     couche 3) attendent leur boss ou leur biome.
+- **Sources écrites en prose** (22/12, `Common/World/WikiSources.cs`, dans tous les modes) :
+  - Grimesand : îles flottantes, dès qu'un Shadow Orb ou un Crimson Heart est brisé (`WikiOres`, avec message **[choix]**), et Corrupt Crates.
+    Un ennemi qui le touche meurt sur le coup (particules violettes) ; 10 % : une pièce de Fearmonger armor au hasard. **[choix]** Exclus : boss,
+    parties de boss et segments, invocations sans valeur, PNJ, petits animaux. Le butin normal de l'ennemi tombe aussi.
+  - Shadow Scale jetée sur du Grimesand = The Hive Mind ; Tissue Sample = The Perforators (une unité consommée, n'importe quel biome).
+  - La Fearmonger armor garde aussi la recette de Calamity **[choix]**.
+  - Exoplasm : une Bottle utilisée sur un bloc touché par une boule de plasma d'Ares ; **[choix]** 10 s, 1 par bloc, 2 blocs autour de l'impact.
+  - Eternal Pillow : prise « very rare » de la Sulphurous Sea après Providence, 1 chance sur 4 **[choix]** (« a chance »).
+  - Esserfish : 60 % des prises dans le Sky Abyss après Umbrus. Disgusting Seawater : filet sur un Microbial Cluster.
+  - Unpurified Gel : 15 à 20 par King Slime **[choix]** (la page ne donne pas de quantité). Shattered Message Block : Pandora en Revengeance.
+  - Meld Chip Ice Cream : 3 %, ennemis tués près d'un Celestial Pillar. Recettes de Calamity Sword, Calamitous Orbit et Wakasagihime : elles
+    étaient dans un modèle ({{Crafting recipe}}) que les outils ne lisaient pas, reportées dans les registres.
 
 ## 7. Butin (`tools/gen_loot.py`, `Common/WikiData/WikiLoot.cs`)
 
@@ -2115,8 +2127,8 @@ avec son Blueprint) : ces armes ne s'obtiennent pas encore (TODO avec eux). Butc
 - **[choix]** Steel Blade : éclats = Throwing Knife vanilla, 2 ennemis, 1 s, déplacés avec le joueur ; bonus = dégâts de
   contact du dernier ennemi touché par la lame (gardé jusqu'au prochain coup).
 - **[choix]** Swift Sword : bonus proportionnel à la vitesse, maximum à 20 px/image ; Swiftness vanilla 10 s par ennemi tué.
-- **[technique]** Calamity Sword : « direct upgrade to the Swordsplosion », mais aucune recette sur le wiki : pas
-  obtenable (décision en attente).
+- **[technique]** Calamity Sword : « direct upgrade to the Swordsplosion », recette de sa page (Swordsplosion à
+  l'Altar of the Accursed), appliquée depuis le 22/12.
 - **[choix]** Calamity Sword : x3 partout dans le Brimstone Crag (« up to ») ; 5 fragments, chercheurs après 40 images.
 - **[choix]** Steel Kunai : 15 images de vol, légère attirance à 200 px ; frappe furtive : 2 s, chercheur, explosion de 70 px.
 
@@ -3293,7 +3305,7 @@ Pages d'addons traitées comme les autres ; les deux modes ; valeurs des infobox
   d'invincibilité à son départ ; Eleanor : bonus de 20 s tirés parmi ceux qui ne sont pas actifs. Sources : Silver
   Heart 1 sur 1000 en ramassant une âme ou une essence de Calamity (**[technique]** celles lâchées par un joueur ne sont
   pas distinguées) ; Nameless Rat 1 sur 1000 par coup sur un ennemi à IA de fighter après Golem (**[choix]**, la page ne
-  donne pas de chance) ; Eternal Pillow : pêche dans la Sulphurous Sea après Providence (TODO).
+  donne pas de chance) ; Eternal Pillow : pêche dans la Sulphurous Sea après Providence (fait le 22/12, `WikiSources.cs`).
 - Quantum Flahium Transcendental Device : Chaos Stone de Calamity (Mana Burn) ; **[choix]** régénération de mana +1 par
   pour-cent de vie manquant ; Flahmes 3 s sur les coups magiques (debuff de l'infobox).
 - Thrower's Gauntlet : **[technique]** yoyos du Yoyo Bag (2 yoyos, contrepoids, Yoyo String) au lieu de 3 yoyos, 5

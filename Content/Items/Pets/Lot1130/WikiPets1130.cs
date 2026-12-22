@@ -12,7 +12,7 @@ using Terraria.ID;
 using Terraria.ModLoader;
 
 // Batch of 30/11 (5): wiki pets and bag fish. Missing sources (TODO): The Starborn Moth (Celestial Clump),
-// the Esserwyrm (Cute Scales), the Microbial Cluster (Disgusting Seawater), Exodygen (Suspicious Looking Chicken Nugget),
+// the Esserwyrm (Cute Scales), Exodygen (Suspicious Looking Chicken Nugget),
 // The Forbidden Lantern (Shattered Carp: done on 30/11, batch 21).
 
 namespace CalamityFandom.Content.Items.Pets.Lot1130

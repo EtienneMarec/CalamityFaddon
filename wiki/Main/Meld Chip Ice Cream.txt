@@ -13,7 +13,7 @@
 | hardmode = yes
 }}
 {{item drops infobox
-|[[Lunar Events]] Enemies | 3%
+|[[Lunar Events]] Enemies | 1 | 3%
 }}
 
 '''Meld Chip Ice Cream''' is a consumable [[food item]] that drops from [[Lunar Events]] enemies. When consumed, it grants the [[Exquisitely Stuffed]] buff for 4 minutes.

@@ -2964,6 +2964,14 @@ Créer un personnage avec ce nom
 - [ ] Ouvrir une trentaine de Jungle Crates en Hardmode : Murky Paste, Trapper Bulb, Beetle Juice et Essence of Babil en sortent.
 - [ ] Ouvrir une trentaine d'Astral Crates après Astrum Aureus : une arme de temps en temps, jamais deux dans la même caisse.
 
+## 248. Nuit du 21/12 (8) : Grimesand et sources décrites en prose
+
+- [ ] Briser un premier Shadow Orb (ou Crimson Heart) : message, puis du Grimesand sur les îles flottantes.
+- [ ] Jeter une Shadow Scale sur du Grimesand invoque The Hive Mind ; un Tissue Sample invoque The Perforators.
+- [ ] Pendant le combat contre Ares, utiliser des Bottles sur les blocs qui brillent en vert donne de l'Exoplasm.
+- [ ] Attraper un Microbial Cluster (Sulphurous Sea) au filet donne la Disgusting Seawater.
+- [ ] King Slime donne de l'Unpurified Gel (dans le sac en Expert et Calamity++).
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (21/12) **Objets de Calamity cités sans page** (liens rouges les plus fréquents du wiki en ligne, venus des

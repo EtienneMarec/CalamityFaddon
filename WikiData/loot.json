@@ -7786,6 +7786,17 @@
     {
      "item": "Treasure Bag (Pandora)",
      "listed": true
+    },
+    {
+     "item": "Shattered Message Block",
+     "min": 7,
+     "max": 10,
+     "chance": 1.0,
+     "itemPage": "Shattered Message Block.txt",
+     "condition": {
+      "difficulty": "revengeance"
+     },
+     "conditionText": "Revengeance"
     }
    ]
   },
@@ -14960,6 +14971,17 @@
      "chance": 0.25,
      "itemPage": "The Obliterator.txt",
      "chanceExpert": 0.3333
+    },
+    {
+     "item": "Yharim Bar",
+     "min": 1,
+     "max": 3,
+     "chance": 1.0,
+     "itemPage": "Yharim Bar.txt",
+     "condition": {
+      "difficulty": "revengeance"
+     },
+     "conditionText": "Revengeance"
     }
    ],
    "itemPagesOnly": true
@@ -15026,6 +15048,13 @@
      "chance": 0.5,
      "itemPage": "The King_s Gambit.txt",
      "chanceExpert": 0.6666
+    },
+    {
+     "item": "Unpurified Gel",
+     "min": 15,
+     "max": 20,
+     "chance": 1.0,
+     "itemPage": "Unpurified Gel.txt"
     }
    ],
    "itemPagesOnly": true
@@ -22153,6 +22182,18 @@
    "chance": 1.0,
    "source": "any Sky Abyss enemy",
    "itemPage": "Laceline.txt"
+  },
+  {
+   "target": "enemy",
+   "condition": {
+    "biome": "pillars"
+   },
+   "item": "Meld Chip Ice Cream",
+   "min": 1,
+   "max": 1,
+   "chance": 0.03,
+   "source": "Any Lunar Events enemy",
+   "itemPage": "Meld Chip Ice Cream.txt"
   },
   {
    "target": "enemy",

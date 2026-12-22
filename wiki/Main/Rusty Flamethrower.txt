@@ -7,4 +7,4 @@ The weapon consumes 0.025 units of charge and has a maximum charge of 90
 The best modifier is Unreal
 
 ==Crafting==
-{{Crafting recipe|item1=Dubious Plating|amount1=25|item2=Mysterious Circuitry|amount2=30|item3=Mythril Bar|amount3=10|item4=Soul of Sight|amount4=20|tool=Mythril Anvil}}
+{{recipes|view=infobox|result={{PAGENAME}}}}

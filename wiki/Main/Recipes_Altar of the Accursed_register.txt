@@ -8,4 +8,8 @@
 | Entropic Bar | 5
 | Ashes of Annihilation | 10
 }}<!--
--->
+-->{{recipes/register
+| station = Altar of the Accursed
+| result = Calamity Sword | amount = 1
+| Swordsplosion | 1
+}}

@@ -93,6 +93,7 @@ namespace CalamityFandom.Common.WikiData
             ["astral"] = p => p.GetModPlayer<CalamityPlayer>().ZoneAstral,
             ["crag"] = p => p.GetModPlayer<CalamityPlayer>().ZoneCalamity,
             ["bloodmoon"] = p => Main.bloodMoon,
+            ["pillars"] = p => p.ZoneTowerSolar || p.ZoneTowerVortex || p.ZoneTowerNebula || p.ZoneTowerStardust,
             ["skyabyss"] = p => Content.Biomes.SkyAbyssSystem.Layer(p.Center.ToTileCoordinates()) > 0,
         };
 

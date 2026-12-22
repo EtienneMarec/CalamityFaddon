@@ -37,7 +37,7 @@ When killing enemies in an ocean biome, The Wakasagihime charges up ''Karma''. A
 *Killing an enemy in the [[Sulphurous Sea]] biome with the Wakasagihime summons [[The Old Duke|Old Duke]].
 
 ==Crafting==
-{{Crafting recipe|result={{PAGENAME}}|view=infobox|item1=Bubble|tool=[[File:Water.png|link=Wakasagihime]] Water|amount1=99|item3=Feather|amount3=9|item4=Shark Fin|amount4=9|item5=Soul of Flight|amount5=9|item6=Lihzahrd Power Cell|amount6=1}}
+{{recipes|view=infobox|result={{PAGENAME}}}}
 
 
 The weapon is only craftable in an Ocean biome.

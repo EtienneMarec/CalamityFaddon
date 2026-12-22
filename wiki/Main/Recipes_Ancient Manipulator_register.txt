@@ -2607,3 +2607,12 @@
 | Core of Chaos | 3
 | Solar Fragment | 10
 }}<!--
+-->{{recipes/register
+| station = Ancient Manipulator
+| result = Calamitous Orbit | amount = 1
+| Core of Calamity | 10
+| Luminite Bar | 10
+| Life Alloy | 10
+| Galactica Singularity | 10
+| Gold Ring | 1
+}}

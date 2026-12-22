@@ -7,5 +7,12 @@
 | result = Caustic Tear | amount = 1
 | Water Bucket | 5
 }}<!--
-
--->
+-->{{recipes/register
+| station = Water
+| result = Wakasagihime | amount = 1
+| Bubble | 99
+| Feather | 9
+| Shark Fin | 9
+| Soul of Flight | 9
+| Lihzahrd Power Cell | 1
+}}

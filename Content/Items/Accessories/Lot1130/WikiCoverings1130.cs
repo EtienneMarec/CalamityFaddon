@@ -20,7 +20,7 @@ using Terraria.Localization;
 using Terraria.ModLoader;
 
 // Batch of 30/11 (3): wiki coverings (addon pages treated like the others, rule of 29/10). Infobox values;
-// both modes. Missing sources (TODO): fishing of the Catarachedrae and the Eternal Pillow; wiki recipes
+// both modes. Missing sources (TODO): fishing of the Catarachedrae; wiki recipes
 // (WikiRecipes). Sanguine Shimmer (Sanguined Catarachedrae): Common/Shimmer/SanguineShimmer.cs (03/12).
 
 namespace CalamityFandom.Content.Items.Accessories.Lot1130
@@ -154,7 +154,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1130
 
     /// <summary>
     /// Wiki: Eternal Pillow.txt — Xun'Bakyr, necron elemental: her Phaerakh aura lowers nearby enemies' defense;
-    /// knockback immunity; she fires orbs that heal the player. Fished in the Sulphurous Sea after Providence (TODO).
+    /// knockback immunity; she fires orbs that heal the player. Fished in the Sulphurous Sea after Providence (WikiSources.cs).
     /// [choix] 20-block aura (-5 defense, like the Catarachedrae), one 5 HP orb every 3 s.
     /// </summary>
     public class EternalPillow : Covering1130

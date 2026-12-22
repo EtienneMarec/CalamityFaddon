@@ -5,10 +5,13 @@
 | rare = 4
 | sell = {{value|0|0|50|0}}
 }}
+|{{item drops infobox
+| [[King Slime]] | 15-20 | 100%
+}}
 }}
 
 
-'''Unpurified Gel''' is a [[Pre-Hardmode]] [[crafting material]] dropped by the [[King Slime]]
+'''Unpurified Gel''' is a [[Pre-Hardmode]] [[crafting material]] dropped by the [[King Slime]].
 
 == Crafting ==
 === Recipes ===
