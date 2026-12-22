@@ -245,7 +245,7 @@ Unfulfilled=[[File:Divine Unfulfilled.png]]
 
 ==Behavior==
 
-==Phase 1 == 
+===Phase 1===
 
 *Upon being summoned, Goozma itself will quickly summon its four vassals, '''Ebonmuck Vassal''', '''Divingoop Vassal''', '''Crimglop Vassal''', and '''Asgeliath Vassal'''. Afterwards, Goozma itself will remain above the player while occasionally firing slime mines downwards which explode with a 20 block radius after a 3 second delay. The vassals will then start taking turns attacking in a random order.
 *The Ebonmuck Vassal attacks by keeping at a long horizontal distance from the player while shooting relatively quick slime shots directly towards the player which can be deflected back with weapon hits.
@@ -254,7 +254,7 @@ Unfulfilled=[[File:Divine Unfulfilled.png]]
 *The Asgeliath Vassal attacks by floating in place while spewing out stars and meteors in random directions. After 5 seconds, if below 75% HP, it will stop firing stars then shoot a black hole at the player which loosely homes in on them for 5 seconds before floating off.
 *Goozma spews out semi-random Goozma Blobs on both side of the player, constricting their movement. Each time a slime is killed, Goozma's fire rate increases. Once all four slimes have been killed, Goozma starts firing blobs at a rate of roughly 1 blob per 5 frames.
 
-==Phase 2==  
+===Phase 2===
 
 *Triggers at 50% HP remaining.
 *Goozma shoots out telegraphed laser beams in random directions.
@@ -262,7 +262,7 @@ Unfulfilled=[[File:Divine Unfulfilled.png]]
 *Goozma summons squid-like Servants of Goozma.
 *Goozma can dash at the player, leaving trails of Goozma Mines, and causing an explosion of Chromatic Shards like [[Cryogen]].
 
-==Phase 3==
+===Phase 3===
 *Upon reaching 25% HP, Goozma remains stationary and summons an evenly spaced out ring of Goozma Neurons attatched to itself. The player must destroy all 12 for the battle to progress.
 *Goozma fires shotgun spreads of Goozma Blobs while summoning Servants of Goozma that explode into Entropic Shards.
 *Goozma shoots out telegraphed laser beams in random directions.

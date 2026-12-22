@@ -13,7 +13,7 @@
 | height = 4
 | buff = Hallow Effigy (buff) | bufflink = no
 | bufftip = The hallow empowers you
-| debuff = Chaos State | bufflink = no
+| debuff = Chaos State
 | debufftip = Rod of Discord teleports are disabled
 | debuffduration = Infinite (while in vicinity)
 | boxwidth = 23em

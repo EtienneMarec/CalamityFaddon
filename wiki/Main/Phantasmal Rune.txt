@@ -10,7 +10,7 @@
 | buffduration = 10 seconds
 | bufftip = A Bigger ghost was summoned to help you
 | buffchance = 10%
-| debuff = Phantasmal Fire | bufflink = no
+| debuff = Phantasmal Fire
 | debuffduration = 10 seconds
 | debuffchance = 10%
 | element1 = magic

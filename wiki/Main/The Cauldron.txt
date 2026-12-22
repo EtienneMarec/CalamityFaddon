@@ -3,7 +3,7 @@
 |{{npc infobox
 | name = The Cauldron
 | type = Boss
-| environment = [[Underworld|The Melt]]
+| environment = The Melt
 | image = The Cauldron.png
 | ai = The Cauldron AI
 | life = 6,240 / 7,800<br/>{{expert|9,984 / 12,480}}<br/>{{revengeance|11,980 / 14,976}}

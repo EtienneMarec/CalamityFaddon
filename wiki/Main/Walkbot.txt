@@ -1,5 +1,5 @@
 {{npc infobox
-| environment = [[Hydrabots Invasion]]
+| environment = Hydrabots Invasion
 | type = Enemy
 | ai = Walkbot AI
 | damage = {{dv|260|364|442|520}} (contact)

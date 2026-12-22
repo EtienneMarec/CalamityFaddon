@@ -14,7 +14,7 @@
 
 !style="padding: 0.2em 0.5em" rowspan=6| [[Ranged weapons|Ranged]]
 !style="padding: 0.2em 0.5em" | [[Guns]]
-|style="padding: 0.2em 0.5em" | {{item|Shattered Pistol}}{{•}}{{item|Aquarel Pistol}}{{•}}{{item|Abysscent Pistol}}{{•}}{{item|Lacescent Pistol}}{{•}}{{item|Decreator}}{{•}}{{item|Coldetecht}}{{•}}{{item|Overloaded Combatant Blaster}}{{•}}{{item|Technicate}}{{•}}{{item|AAMG "Disperse"}}{{•}}{{item|Gluehunter}}{{•}}{{item|Sky Clearer}}{{•}}{{item|Stringstreaker}}{•}}{{item|Ghoststreaker}}
+|style="padding: 0.2em 0.5em" | {{item|Shattered Pistol}}{{•}}{{item|Aquarel Pistol}}{{•}}{{item|Abysscent Pistol}}{{•}}{{item|Lacescent Pistol}}{{•}}{{item|Decreator}}{{•}}{{item|Coldetecht}}{{•}}{{item|Overloaded Combatant Blaster}}{{•}}{{item|Technicate}}{{•}}{{item|AAMG "Disperse"}}{{•}}{{item|Gluehunter}}{{•}}{{item|Sky Clearer}}{{•}}{{item|Stringstreaker}}{{•}}{{item|Ghoststreaker}}
 |-
 
 !style="padding: 0.2em 0.5em" | [[Bows]]

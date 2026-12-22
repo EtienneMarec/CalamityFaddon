@@ -9,7 +9,7 @@
 | debuffchance = 100%
 | debuffduration = 6 Seconds
 | debufftip = You are very prone to diseases now...
-| debuff2 = Exo Annihilate | debufflink = no
+| debuff2 = Exo Annihilate
 | debuffchance2 = 100%
 | debuffduration2 = 2 Seconds
 | debufftip2 = Your existence is quickly fading

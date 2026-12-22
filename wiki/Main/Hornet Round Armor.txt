@@ -13,7 +13,7 @@ Hornet=[[File:Hornet Round Hornet.png]]
 | buff = Auric Dwarfs (buff) | bufflink = no
 | bufftip = 22 Auric Dwarfs are defending you.
 | duration = Infinite
-| buff2 = Hornet form | bufflink = no
+| buff2 = Hornet form
 | bufftip2 = You became a hornet.
 | buffduration2 = Infinite
 | hardmode = yes

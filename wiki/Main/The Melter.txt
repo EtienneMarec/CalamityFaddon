@@ -1,6 +1,6 @@
 {{npc infobox
 | type = basic Enemy
-| environment = [[The pure dark|The Pure Dark]] post plantera
+| environment = The pure dark
 | ai = the melter ai
 | damage = {{dv|140|280}} (Contact)<br/>{{dv|100|200|230|250}} (Infested Blood)
 | life = {{dv|60,000}}

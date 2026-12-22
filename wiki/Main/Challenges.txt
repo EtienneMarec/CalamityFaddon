@@ -389,7 +389,7 @@ The boss drops [[Shattered Prism]]s and sometimes the [[Shattered Pistol]].
 
 ===[[The Derellect]] {{fantag|Calamity: Community Remix}}===
 [[File:Derellect Trophy.png|left|link=Derellect Trophy]]
-For elaborate strategies on defeating The Derellect, including [[Weapon]] and Arena recommendations, see [[Guide:Derellect strategies]]<nowiki>.}}</nowiki>
+For elaborate strategies on defeating The Derellect, including [[Weapon]] and Arena recommendations, see [[Guide:Derellect strategies]].
 {| style="width:100%"
 | width="25%" align="center" |[[File:The Derellect.png|link=The Derellect]]
 | width="75%" |

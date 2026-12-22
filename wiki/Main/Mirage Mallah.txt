@@ -66,8 +66,6 @@ However, while they are attempting to locate the possessed locust, they must tra
 As the fight goes on, more debris will be thrown at the player, and the sandstorm effect will be much harsher, nearly obstructing the player's vision.
 
 If the player successfully kills the 10th possessed locusts, the boss's soul will be dissipated, dropping its loot, and the raging sandstorm will calm itself down, ending the fight for good.
-==Summons==
-
 ==Trivia==
 *The Mirage Mallah was a boss in the works for several years thought to have been scrapped dating back to around 2016-2017.
 

@@ -556,6 +556,7 @@ def build():
     out["Module:Item/files"], n = miraheze_compat.item_files(out, files)
     print(f"Images connues de Module:Item : {n}")
     print(f"Homonymes à la casse près retirés (suggestions de recherche) : {dedupe_case(out)}")
+    print(f"Images citées sans fichier, retirées des pages : {drop_missing_files(out, files)}")
     print(f"Doubles redirections raccourcies : {fix_double_redirects(out)}")
     print(f"Modèles DPL « .default » vides : {dpl_defaults(out)}")
     write(out, files, counts, todo_links, no_attrib)
@@ -848,6 +849,64 @@ NPC_SPRITES = {
 RENAMED_IMAGES = [("Auric Tesla Bar", "Auric Bar"), ("Chaos Amulet", "Spelunker's Amulet"), ("Meatmetal Sans", "Ravager"),
                   ("Providence", "Providence, the Profaned Goddess"), ("The Rot", "The rot"), ("Draedons Remote", "Draedon's Remote"),
                   ("God Slayer Helm", "God Slayer armor")]
+
+
+FILE_LINK = re.compile(r"\[\[\s*(?:File|Image)\s*:\s*([^|\]{}%\n]+?)\s*(?=\||\]\])", re.I)
+SOUND_PARAM = re.compile(r"(\|\s*(?:hurt|killed|sound\d*)\s*=[ \t]*)([^|{}\[\]\n]*\.(?:wav|ogg|mp3))(?=\s*(?:\||\}\}|\n))", re.I)
+
+
+def drop_missing_files(out, files):
+    """Images et sons cités par une page mais jamais mis en ligne sur le Fandom : retirés à l'export (sinon lien rouge vers
+    l'envoi de fichiers). wiki/ ne change pas : l'image revient d'elle-même dès que son fichier existe."""
+    known = {"File:" + norm(t[5:]) for t in [*files, *out] if t.startswith("File:")}
+
+    def missing(name):
+        return "File:" + norm(name.replace("\u200e", "")) not in known
+
+    def sound(m):
+        names = [n.strip() for n in m.group(2).split(",") if n.strip()]
+        kept = [n for n in names if not missing(n)]
+        if len(kept) == len(names):
+            return m.group(0)
+        return m.group(1) + ",".join(kept) if kept else ""
+
+    dropped = 0
+    for title, text in out.items():
+        if title.startswith(("Template:", "Module:", "MediaWiki:", "User:")) or REDIRECT.match(text):
+            continue
+        new, pos = [], 0
+        for m in FILE_LINK.finditer(text):
+            if m.start() < pos or not missing(m.group(1)):
+                continue
+            # fin du lien : la légende peut contenir d'autres liens
+            depth, end = 0, m.start()
+            while end < len(text):
+                if text.startswith("[[", end):
+                    depth, end = depth + 1, end + 2
+                elif text.startswith("]]", end):
+                    depth, end = depth - 1, end + 2
+                    if not depth:
+                        break
+                else:
+                    end += 1
+            if depth:
+                continue
+            new.append(text[pos:m.start()])
+            pos = end
+            dropped += 1
+        text2 = "".join(new) + text[pos:]
+        if new:
+            text2 = re.sub(r"\{\{float file box\|\s*\|[^{}]*\}\}\n?", "", text2)
+        if "<gallery" in text2:
+            text2 = re.sub(r"(<gallery[^>]*>)(.*?)(</gallery>)", lambda g: g.group(1) + "\n".join(
+                line for line in g.group(2).split("\n")
+                if not line.strip() or not missing(re.sub(r"^\s*(?:File|Image):", "", line.split("|")[0], flags=re.I))) + g.group(3),
+                text2, flags=re.S)
+            text2 = re.sub(r"<gallery[^>]*>\s*</gallery>", "", text2)
+        text2 = SOUND_PARAM.sub(sound, text2)
+        if text2 != text:
+            out[title] = text2
+    return dropped
 
 
 def mod_sprites(files, titles):

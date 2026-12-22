@@ -33,7 +33,7 @@
 | Desert Scourge Mask|1|14.29%
 | Desert Scourge Trophy|1|10%
 | custom| {{item|The Desert Scourge (Lore)|note=(Always on first kill)|wrap=y}}|100%
-| image2 = Desert Scourge map
+| image2 = Desert Scourge map.png
 | image2caption = Map Icon
 | listexclude = yes
 | boxwidth = 25em

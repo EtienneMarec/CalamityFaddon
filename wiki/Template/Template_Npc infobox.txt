@@ -23,7 +23,7 @@
 		display:
 		Because the first image may use imagealt, span is used to display the title of the first image.
 		imagealt will not be affected if it has a text field (if imagealt = [[File:someimage.png|hello]], it will display 'hello')
-		--><span title="{{#dplvar:t1}}">{{{imagealt|[[File:{{{image|{{#dplvar:_npc_infobox:name}}.png}}}]]}}}</span><!--First sprite now displayed
+		--><span title="{{#dplvar:t1}}">{{{imagealt|{{#ifexist:Media:{{{image|{{#dplvar:_npc_infobox:name}}.png}}}|[[File:{{{image|{{#dplvar:_npc_infobox:name}}.png}}}]]}}}}}</span><!--First sprite now displayed
 	--></div><!--  div.section.images
 
 	--><div class="section statistics"><!-- 
@@ -327,13 +327,13 @@
 		            -->}}<!--
 		        -->}}<!--
 		-->}}<!--
-		-->{{#if:{{{image2|}}}|<!-- 
+		-->{{#ifexist:Media:{{{image2|}}}|<!-- 
 			--><div class="image2"><!-- 
 				-->[[File:{{{image2|}}}|center|{{{image2}}}]]<!-- 
 				-->{{#if:{{{image2caption|}}}|<b><i>{{{image2caption|}}}</i></b>}}<!-- 
 			--></div><!-- 
 		-->}}<!--
-	  	-->{{#if:{{{image3|}}}|<!-- 
+	  	-->{{#ifexist:Media:{{{image3|}}}|<!-- 
 			--><div class="image2"><!-- 
 				-->[[File:{{{image3|}}}|center|{{{image3}}}]]<!-- 
 				-->{{#if:{{{image3caption|}}}|<b><i>{{{image3caption|}}}</i></b>}}<!-- 

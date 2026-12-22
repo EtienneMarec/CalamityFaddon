@@ -1,5 +1,5 @@
 {{npc infobox
-| environment = [[Hydrabots Invasion]]
+| environment = Hydrabots Invasion
 | type = Enemy
 | ai = UFO AI
 | damage = {{dv|160|224|272|320}} (contact)<br/>{{dv|180|252|306|360}} (projectile)

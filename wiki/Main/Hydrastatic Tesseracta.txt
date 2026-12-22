@@ -1,5 +1,5 @@
 {{npc infobox
-| environment = [[Hydrabots Invasion]]
+| environment = Hydrabots Invasion
 | type = Enemy
 | ai = Tesseracta AI
 | damage = {{dv|240|336|408|480}} (contact)<br/>{{dv|260|364|442|520}} (laser)

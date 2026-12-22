@@ -26,7 +26,7 @@
 				-->}}<!--
 			-->}}<!--
 			//main image
-			--><li>{{{imagealt|[[File:{{{image|{{#dplvar:_item_infobox:name}}.png|{{#dplvar:_item_infobox:name}} {{#ifeq:{{lc:{{{type2|}}}}}|set|equipped {{#dplvar:_item_infobox:male_image_postfix}}|item sprite}}}}}]]}}}</li><!-- 
+			--><li>{{{imagealt|{{#ifexist:Media:{{{image|{{#dplvar:_item_infobox:name}}.png}}}|[[File:{{{image|{{#dplvar:_item_infobox:name}}.png|{{#dplvar:_item_infobox:name}} {{#ifeq:{{lc:{{{type2|}}}}}|set|equipped {{#dplvar:_item_infobox:male_image_postfix}}|item sprite}}}}}]]}}}}}</li><!-- 
 			//placed image
 			-->{{#if:{{{imageplaced|}}}|<!-- 
 				--><li>{{{imageplaced|}}}</li><!-- 

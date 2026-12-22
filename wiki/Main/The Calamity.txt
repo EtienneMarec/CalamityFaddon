@@ -82,7 +82,7 @@ By throwing the <font face="thecalamity" color="#ff0000"><span style="text-shado
 [[File:The Calamity Better.png|thumb|150px|<font face="thecalamity" color="#ff0000"><span style="text-shadow: 0 0 20px black;">'''The Calamity's'''</font> sprite if the Deimos, the Starborn Princess addon is enabled {{dei}}.]]
 
 ==Tips==
-{{dablink|For more elaborate strategies on defeating The Calamity, including [[weapon]] and [[tgc:Guide:Arena|arena]]<nowiki> recommendations, see The Calamity strategies]]. </nowiki>}} 
+{{dablink|For more elaborate strategies on defeating The Calamity, including [[weapon]] and [[tgc:Guide:Arena|arena]] recommendations, see [[Guide:The Calamity strategies|The Calamity strategies]].}} 
 *Due to its unique mechanics, gear should be focused on movement.
 **If fought later in progression, death prevention items prove extremely useful.
 * Any strategies used for the [[Torch God]] event is applicable during the fight.
