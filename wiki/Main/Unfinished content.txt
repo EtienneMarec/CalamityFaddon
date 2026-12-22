@@ -227,7 +227,6 @@ Places named as the home of enemies or bosses, without a page of their own:
 == Events ==
 * [[22 Bullet Theory]] — to do
 * [[Challenge Rush]] — to do
-* [[Hydrabots Invasion]] — to do
 * [[Jelly Monsoon]] — to do
 * [[Ogswarm]] — partly done
 * [[Super Ultimate Final Challenge Rush]] — to do
@@ -271,8 +270,6 @@ Places named as the home of enemies or bosses, without a page of their own:
 === Enemies with a sprite but no page ===
 Enemies named by the wiki, whose sprite was uploaded to the Fandom wiki, but without a page (pages where they are named in brackets).
 <div style="column-width: 24em;">
-* Advanctory Tesseracta <small>([[Enemies]])</small>
-* Advanctory UFO <small>([[Enemies]])</small>
 * Agscruel <small>([[Enemies]], [[Ogswarm]])</small>
 * Anahita Clone <small>([[Siren Clone]])</small>
 * Arean Cannon <small>([[Enemies]], [[Martian Madness]])</small>
@@ -321,12 +318,7 @@ Enemies named by the wiki, whose sprite was uploaded to the Fandom wiki, but wit
 * Googzcule <small>([[Enemies]], [[Ogswarm]])</small>
 * Goozma Neuron <small>([[Goozma]])</small>
 * Gravelurcher <small>([[Enemies]], [[Ogswarm]])</small>
-* Hydrastatic Tesseracta <small>([[Enemies]])</small>
-* Hydrastatic UFO <small>([[Enemies]])</small>
 * Magma Spray <small>([[The Cauldron]])</small>
-* Maskbot <small>([[Enemies]])</small>
-* Micron Tesseracta <small>([[Enemies]])</small>
-* Micron UFO <small>([[Enemies]])</small>
 * Miniscule <small>([[Ogswarm]])</small>
 * Miracule <small>([[Enemies]], [[Ogswarm]])</small>
 * Molten Creeper <small>([[The Cauldron]])</small>
@@ -376,7 +368,6 @@ Enemies named by the wiki, whose sprite was uploaded to the Fandom wiki, but wit
 * Vigilance Soul Seeker Minion <small>([[Enemies]])</small>
 * Vilefogger <small>([[Enemies]], [[Ogswarm]])</small>
 * Voidscule <small>([[Enemies]], [[Ogswarm]])</small>
-* Walkbot <small>([[Enemies]])</small>
 * Wall of Flesh Eye <small>([[Horror]])</small>
 * Wretched Star <small>([[Enemies]], [[Ogswarm]])</small>
 * Wretched Wisp <small>([[Enemies]], [[Ogswarm]])</small>
