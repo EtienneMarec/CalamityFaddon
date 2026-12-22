@@ -16,6 +16,11 @@ Calamity removes the buff slot limit, allowing the concurrent infliction of far 
 |If inflicted on an enemy: Target loses 62.5 health per second and 6 defense.<br/>If inflicted on a player: Target loses 8 health per second, 6 defense, and no life regeneration.
 |Your soul is being consumed
 |-
+|{{item|Accelerated Photosynthesis}}
+|[[Venus Flytrap]]
+|-90% movement speed
+|Massively reduced movement speed
+|-
 |{{item|Armor Crunch}}
 |[[Golem]], any type of [[Biome Blade]], [[Earth Elemental]] weapons, [[Spear of Paleolith]], [[The Ballista]], [[Apotheosis]], and melee and Spy attacks with [[Crumbling Potion]] or [[Shattering Potion]].
 |If inflicted on an enemy: Target loses 10 defense.<br/>If inflicted on a player: Target loses 10 defense and 66.67% damage reduction.
@@ -81,6 +86,11 @@ Calamity removes the buff slot limit, allowing the concurrent infliction of far 
 |Enemies in the Abyss can notice the player more easily and from further away.
 |The abyssal creatures have spotted you!
 |-
+|{{item|Flight Curse}}
+|Some [[bosses]] in [[Nightmare Mode]].
+|Wings no longer work. Disables any forms of flight.
+|An unknowable force has disintegrated your wings!
+|-
 |{{item|Glacial State}}
 |[[Cryogen]], [[Cryon]], [[Ice Clasper]], [[Ice Golem]], and various weapons.
 |Target loses 10 defense and cannot move at all.
@@ -106,6 +116,11 @@ Calamity removes the buff slot limit, allowing the concurrent infliction of far 
 |Target takes damage that exponentially increases in severity as time spent away from Providence increases to a maximum of 100 health per second.
 |You've gone too far from the Profaned Goddess!
 |-
+|{{item|Horror}}
+|Many enemies in [[Revengeance Mode]].
+|Target's defense is reduced by 15, movement speed and acceleration is reduced by 15%, and vision is darkened.
+|The horror...
+|-
 |{{item|Icarus' Folly}}
 |[[Providence, the Profaned Goddess]]
 |All infinite flight is disabled, maximum flight time is reduced by 33%.
@@ -130,6 +145,11 @@ Calamity removes the buff slot limit, allowing the concurrent infliction of far 
 |Water in the [[Sulphurous Sea]], several weapons, [[Nuclear Terror]]s, and [[Radiator]]s post-[[Polterghast]]
 |If inflicted on an enemy: Target loses 90 health per second.<br/>If inflicted on a player: Target loses 3 health per second and natural regen is disabled.
 |The acidic water burns away your flesh
+|-
+|{{item|Umbric Fumes}}
+|[[Purgatory Arbiter, Umbrus]] {{fantag|Apotheosis and Friends}}
+|No health regeneration<br/>-21 health per second, -35 defense, -5% damage reduction, -20% move speed.
+|A cosmic affliction spreads throughout your body
 |-
 |{{item|Vaporfied}}
 |Various light, rainbow, and mediocre matter themed weapons and enemies, [[XF-09 Ares]]
@@ -425,6 +445,11 @@ Calamity removes the buff slot limit, allowing the concurrent infliction of far 
 |The laser attack from the Prismatic armor cannot be used for 30 seconds.
 |Your laser attack is recharging
 |-
+|{{item|Punishment}}
+|Entering the [[Profaned Desert]].
+|-1 max hp per second<br/>50% slower movement speed<br/>player cannot fly
+|Dissolving from holy light
+|-
 |{{item|Resilience Cooldown}}
 |[[Relic of Resilience]]
 |Disallows the player from summoning in a new artifact of resilience.
@@ -494,6 +519,41 @@ Calamity removes the buff slot limit, allowing the concurrent infliction of far 
 |[[Snap Clam]]
 |Target loses 30 health per second per attached clam, capping at 2 clams.
 |Clam clap
+|-
+|{{item|Eradication}}
+|[[AAMG "Disperse"]], [[HPST "Malign"]], [[OPFT "Sublimate"]] and [[Reactive Guardian, Sodis]].
+|No health regeneration<br/>-120 health per second and -100% damage reduction. (if player)<br/>-1000 health per second and -100% damage reduction (if enemy)
+|You're getting destroyed by powers that go against all rules of humanity
+|-
+|{{item|Evercold}}
+|[[Abysscent Derailer]], [[Aegis Core]], [[Aquatic Hypercomputer]], [[Coldant Firestarter]] and other weapons and coverings.
+|No health regeneration<br/>-30 health per second, -20 defense, -20% damage reduction and -40% movement speed. (if player)<br/>-200 health per second, -20% damage reduction and -20% movement speed,  (if enemy)
+|Your life is freezing
+|-
+|{{item|Hemophilia}}
+|[[Edgeterrence]]
+|Target loses 10 health per second and has their defense leeched by you
+|Your blood is uncontrollably leaking.
+|-
+|{{item|Lunar Aura}}
+|[[Lunar Arcanoid Base]]
+|-60 health per second, -20% damage
+|Incinerated by lunar rays
+|-
+|{{item|Nightclear}}
+|[[Stiriatic Bar|Stiriatic]] weapons.
+|Combines the effects of [[tgc:Confused|Confsued]] and [[tgc:obstructed|Obstructed]]
+|Your vision is cleared
+|-
+|{{item|Noctactricity}}
+|[[Arkflammator]], [[Exterminator]] and [[Fatal Circuit]].
+|No health regeneration<br/>-100% movement speed<br/>-50% defense and damage reduction
+|Youve been Electrified with supreme powers
+|-
+|{{item|Reactive Flames}}
+|[[Aegis Core]], [[Dethermination]], [[Endentant Bow]], [[Mantis Leg Plate]], [[Reactive Pickaxe]], [[Waterfrost Dart]] and other weapons and coverings.
+|No health regeneration<br/>-45 health per second and -50% damage reduction (If player)<br/>-350 health per second (If enemy)
+|Little fire particles are reacting all over you
 |-
 |{{item|Sunscreamed}}
 |[[Helios Partisan]]
@@ -585,6 +645,91 @@ Calamity removes the buff slot limit, allowing the concurrent infliction of far 
 |Reduces enemy's defense by 20.
 |Withered<br/>Defense reduced by 20
 |-
+|}
+
+== From the [[Elemental System]] ==
+Weapons can inflict the debuff of each of their elements on enemies. Each lasts 2 seconds; several of them add up.
+{| class="terraria"
+! width="45" | Icon
+! width="90" | Name
+! width="160" | From
+! width="417" | Effect
+! width="203" | Tooltip
+|-
+|{{item|Ablaze}}
+|[[Fire (element)|Fire]] weapons
+|Loses 6 / 20 / 60 life per second (pre-[[Hardmode]] / [[Hardmode]] / after the [[Moon Lord]])<br/>Defense reduced by 10%
+|Burning, with lowered defense
+|-
+|{{item|Corroded}}
+|[[Acid (element)|Acid]] weapons
+|Loses 3 / 10 / 30 life per second (pre-[[Hardmode]] / [[Hardmode]] / after the [[Moon Lord]])<br/>Moves 10% slower (half as much on bosses)<br/>Contact damage reduced by 10%<br/>Defense reduced by 10%
+|Speed, damage and defense eaten away by acid
+|-
+|{{item|Damned}}
+|[[Unholy (element)|Unholy]] weapons
+|Loses 10 / 30 / 100 life per second (pre-[[Hardmode]] / [[Hardmode]] / after the [[Moon Lord]])
+|Consumed by an unholy curse
+|-
+|{{item|Discombobulated}}
+|[[Smash (element)|Smash]] weapons
+|Defense reduced by 15%<br/>[[Confused]]: moves erratically
+|Confused, with lowered defense
+|-
+|{{item|Envenomed}}
+|[[Poison (element)|Poison]] weapons
+|Loses 5 / 15 / 45 life per second (pre-[[Hardmode]] / [[Hardmode]] / after the [[Moon Lord]])<br/>Contact damage reduced by 10%
+|Poisoned and weakened
+|-
+|{{item|Hexed}}
+|[[Magic (element)|Magic]] weapons
+|Loses 4 / 12 / 40 life per second (pre-[[Hardmode]] / [[Hardmode]] / after the [[Moon Lord]])<br/>Contact damage reduced by 10%
+|Damaged and weakened by a hex
+|-
+|{{item|Incapacitated}}
+|[[Dark (element)|Dark]] weapons
+|20% chance to miss its contact attacks
+|Attacks tend to miss
+|-
+|{{item|Lacerated}}
+|[[Slash (element)|Slash]] weapons
+|Loses 8 / 25 / 80 life per second (pre-[[Hardmode]] / [[Hardmode]] / after the [[Moon Lord]])
+|Bleeding heavily
+|-
+|{{item|Malfunctioning}}
+|[[Machine (element)|Machine]] weapons
+|Contact damage reduced by 10%
+|Attacks are weakened
+|-
+|{{item|Numbed}}
+|[[Cold (element)|Cold]] weapons
+|Moves 20% slower (half as much on bosses)<br/>Contact damage reduced by 10%
+|Slowed down and weakened by the cold
+|-
+|{{item|Punctured}}
+|[[Stab (element)|Stab]] weapons
+|Loses 4 / 12 / 40 life per second (pre-[[Hardmode]] / [[Hardmode]] / after the [[Moon Lord]])<br/>Moves 10% slower (half as much on bosses)
+|Slowed down, organs punctured
+|-
+|{{item|Radiation Sickness}}
+|[[Radioactive (element)|Radioactive]] weapons
+|Loses 8 / 25 / 80 life per second (pre-[[Hardmode]] / [[Hardmode]] / after the [[Moon Lord]])<br/>Defense reduced by 15%<br/>Cannot regenerate life
+|Heavy damage, lowered defense, no regeneration
+|-
+|{{item|Shocked}}
+|[[Electricity (element)|Electricity]] weapons
+|Loses 6 / 20 / 60 life per second (pre-[[Hardmode]] / [[Hardmode]] / after the [[Moon Lord]])<br/>Moves 15% slower (half as much on bosses)
+|Slowed down by electricity
+|-
+|{{item|Smitten}}
+|[[Holy (element)|Holy]] weapons
+|Loses 10 / 30 / 100 life per second (pre-[[Hardmode]] / [[Hardmode]] / after the [[Moon Lord]])
+|Smitten by holy light
+|-
+|{{item|Waterlogged}}
+|[[Water (element)|Water]] weapons
+|Loses 3 / 10 / 30 life per second (pre-[[Hardmode]] / [[Hardmode]] / after the [[Moon Lord]])<br/>Moves 10% slower (half as much on bosses)
+|Slowed down and beginning to drown
 |}
 
 == Vanilla Debuff Changes ==

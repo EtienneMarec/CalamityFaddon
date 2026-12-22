@@ -34,6 +34,7 @@ This page lists all enemies that can be encountered in the Calamity Mod.
 | {{item|size=85px|Devil Fish}}
 | {{item|size=55px|Ebonian Blight Slime}}
 | {{item|Emerald Crawler}}
+| {{item|size=60px|Estranged Son}}
 | {{item|Eutrophic Ray}}
 | {{item|Famine Slime}}
 | {{item|Flounder}}
@@ -110,15 +111,18 @@ This page lists all enemies that can be encountered in the Calamity Mod.
 | {{item|Floating Biomass}} {{fantag|Calamity: Community Remix}}
 | {{item|Frost Hog}}
 | {{item|size=85px|Fusion Feeder}}
+| {{item|size=60px|Giant Skeleton}}
 | {{item|size=140px|Gulper Eel}}
 | {{item|size=55px|Hadarian}}
 | {{item|size=30px|Hive (enemy)|Hive}}
 | {{item|size=25px|Hiveling}}
 | {{item|size=35px|Ice Clasper}}
+| {{item|size=60px|Irate Bones}}
 | {{item|size=45px|Laserfish}}
 | {{item|size=55px|Luminous Corvina}}
 | {{item|size=55px|Mantis}}
 | {{item|Mantis Shrimp}}
+| {{item|size=60px|Mega Flocko}}
 | {{item|size=65px|Melter}}
 | {{item|size=105px|Meltwyrm}}
 | {{item|size=40px|Mirage Jelly}}
@@ -139,6 +143,7 @@ This page lists all enemies that can be encountered in the Calamity Mod.
 | {{item|size=55px|Small Sightseer}}
 | {{item|size=75px|Stellar Culex}}
 | {{item|size=55px|Sun Bat}}
+| {{item|size=60px|Tempest Toddler}}
 | {{item|size=45px|Viruling}}
 | {{item|War Slime}}
 }}
@@ -156,8 +161,10 @@ This page lists all enemies that can be encountered in the Calamity Mod.
 | {{item|Cheese Puff}}
 | {{item|Clockwork Bat}}
 | {{item|size=40px|Cosmilite Slime}} {{fantag|Calamity Loot Swap}}
+| {{item|size=60px|Crackling}}
 | {{item|Death Slime}}
 | {{item|size=60px|Draconic Swarmer}}
+| {{item|size=60px|Elemental Spawns}}
 | {{item|Everquartz}} {{fantag|Calamity: Community Remix}}
 | {{item|Exo Armada}}
 | {{item|Exo Cube}}
@@ -172,6 +179,7 @@ This page lists all enemies that can be encountered in the Calamity Mod.
 | {{item|size=30px|Gilded Spirit}}
 | {{item|Glacial Slime}}
 | {{item|Glowflies}}
+| {{item|size=60px|Green Phantom}}
 | {{item|size=40px|Impious Immolator}}
 | {{item|King of Constellations, Tenryu}} {{fantag|Calamity: Community Remix}}
 | {{item|Magnetostorm Shuttle}}
@@ -335,6 +343,7 @@ This page lists all enemies that can be encountered in the Calamity Mod.
 
 ===[[Solar Eclipse]] (Post-[[The Devourer of Gods]]) ===
 {{itemlist
+| {{item|size=60px|Blue Demon}}
 | {{item|Cuboid Curse}}
 | {{item|Depressed Cephalopod}}
 | {{item|Evil Animatronic}}

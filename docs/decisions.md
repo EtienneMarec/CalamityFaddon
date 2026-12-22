@@ -6757,6 +6757,15 @@ Suite de la liste « inventions » de `docs/DIFF_FANDOM.md`. En Calamity++, obje
   les dégâts et est un coup critique (+340 % de chance = toujours). Le lancer du clic droit, que la page ne décrit pas, ne donne ni n'utilise de points.
   L'infobulle affiche le total. Les points sont perdus en quittant le monde.
 
+### Listes Debuffs et Enemies du wiki (22/12)
+
+- **[choix]** Page Debuffs : les 15 debuffs du système d'éléments ont leur propre tableau (« From the Elemental System »),
+  et 12 autres debuffs du mod absents de la page sont rangés dans les tableaux existants. Effets et infobulles recopiés
+  de l'infobox de chaque page ; la colonne « From » vient des pages qui les citent. Envoidment, que rien n'inflige, n'y est pas.
+- **[choix]** Page Enemies : 9 ennemis ajoutés à leur stade (Estranged Son, Giant Skeleton, Irate Bones, Mega Flocko,
+  Tempest Toddler, Crackling, Elemental Spawns, Green Phantom, Blue Demon). Les serviteurs de boss retirés n'y sont pas.
+- **[technique]** `wiki_index.py` inscrit seul dans `wiki/index.json` les pages de `wiki/Main` qui n'y sont pas.
+
 ## 8 bis. Shortstrike (`tools/gen_shortstrike.py`, `Common/Shortstrike/`, page Shortstrike)
 
 - **[validé 22/10]** Système créé d'après la page : jauge de 100 points (1 point tous les 10 dégâts d'épée courte et par
