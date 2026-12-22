@@ -464,6 +464,8 @@ namespace CalamityFandom.Common.Debug
                 EquipPage(player, scene.EquipPage);
             player.selectedItem = 0;
             player.statLifeMax = 500;
+            // tModLoader computes the maximum mana from the crystals: statManaMax alone goes back to 20
+            player.ConsumedManaCrystals = Player.ManaCrystalMax;
             player.statManaMax = 200;
             if (scene.Weapon != null)
             {
