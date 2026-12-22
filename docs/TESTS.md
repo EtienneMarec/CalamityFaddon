@@ -3146,6 +3146,11 @@ Commande : `/wikievent hydrabots` (surface, de nuit de préférence).
       chacun se mange ou se boit et donne son buff (infobulles de la page) ; l'œuf garde Exquisitely Stuffed jusqu'à la mort
 - [ ] **Les deux modes** : jeter 20 Chum Buckets d'un coup dans la Sulphurous Sea : ils disparaissent, l'Aquatic Scourge arrive
 
+## 274. Geyser Shell et Momentum Capacitor du Fandom, Full Fandom (22/12)
+
+- [ ] `/wikigive Geyser Shell` avec un pistolet : petits crabes lents qui accélèrent vers les ennemis
+- [ ] `/wikigive Momentum Capacitor` : bouton gauche tenu, les serviteurs vont de plus en plus vite ; relâché, vitesse normale
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (21/12) **Objets de Calamity cités sans page** (liens rouges les plus fréquents du wiki en ligne, venus des

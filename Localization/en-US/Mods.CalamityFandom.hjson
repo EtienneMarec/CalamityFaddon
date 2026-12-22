@@ -12955,6 +12955,12 @@ FullFandomRefontes: {
 		Increases the amount of times projectiles pierce by 1
 		Reduces life regen by 5
 		'''
+	GeyserShell.Tooltip:
+		'''
+		Shoots out little flak hermits which propel themselves towards enemies
+		'Little acid buggy'
+		'''
+	MomentumCapacitor.Tooltip: Greatly increased minion speed...
 	Starmada.Tooltip: Fires a barrage of stars and plasma blasts
 	BlightedCleaver.Tooltip:
 		'''

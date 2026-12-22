@@ -6709,7 +6709,14 @@ manquait le XO-Tell pour que l'Aurikia-5220 soit fabricable.
   « Screwdriver (debuff) » du wiki (le débuff n'a pas d'image à lui).
 - The Syringe tombe du Plaguebringer Goliath par 15 à 30 (50 %) en Full Fandom ; **[technique]** en plus de l'unique seringue du tirage d'armes de
   Calamity.
-- Restent dans la liste : Geyser Shell (munition), Death Whistle (arme), Warloks' Moon Fist, Baroclaw, Momentum Capacitor, Wulfrum Scaffold Kit...
+- Restent dans la liste : Death Whistle (arme), Warloks' Moon Fist, Baroclaw, Wulfrum Scaffold Kit...
+
+### Geyser Shell et Momentum Capacitor du Fandom (22/12, `Common/Legacy/FullFandomOddities.cs`, Full Fandom seulement)
+
+- Geyser Shell : balle à tête chercheuse (19 dégâts), 28 à 76 par Baby Flak Crab attrapé (5 %). **[choix]** Départ à 40 % de la vitesse, +4 % par image,
+  30 au plus, virage limité ; image du familier de Calamity, nuage de vapeur derrière.
+- Momentum Capacitor : tant que le bouton est tenu, les serviteurs accélèrent de 2 % par image, 500 % au plus. **[choix]** Ils parcourent plusieurs
+  fois leur propre vitesse par image, leur IA n'est pas touchée ; un serviteur immobile ne change pas. L'accélération du joueur (Calamity) est retirée.
 
 ## 8 bis. Shortstrike (`tools/gen_shortstrike.py`, `Common/Shortstrike/`, page Shortstrike)
 
