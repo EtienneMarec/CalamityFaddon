@@ -1511,7 +1511,13 @@
      "max": 1,
      "chance": 1.0,
      "itemPage": "SYNTAX ERROR.txt",
-     "note": "(After defeating Supreme Calamitas)"
+     "note": "(After defeating Supreme Calamitas)",
+     "condition": {
+      "downed": [
+       "supreme calamitas"
+      ]
+     },
+     "conditionText": "After defeating Supreme Calamitas"
     }
    ]
   },
@@ -4759,7 +4765,13 @@
      "min": 1,
      "max": 1,
      "chance": 0.15,
-     "note": "(After defeating<br/>The Starborn Moth)"
+     "note": "(After defeating<br/>The Starborn Moth)",
+     "condition": {
+      "downed": [
+       "starborn moth"
+      ]
+     },
+     "conditionText": "After defeating The Starborn Moth"
     },
     {
      "item": "The Everquartz",
@@ -4811,7 +4823,12 @@
      "max": 1,
      "chance": 1.0,
      "itemPage": "Exo Core.txt",
-     "note": "(When supercharged)"
+     "note": "(When supercharged)",
+     "condition": {
+      "npc": "supercharged",
+      "keep": true
+     },
+     "conditionText": "When supercharged"
     },
     {
      "item": "Oil Bottle",
@@ -4838,7 +4855,12 @@
      "max": 1,
      "chance": 1.0,
      "itemPage": "Exo Core.txt",
-     "note": "(When supercharged)"
+     "note": "(When supercharged)",
+     "condition": {
+      "npc": "supercharged",
+      "keep": true
+     },
+     "conditionText": "When supercharged"
     },
     {
      "item": "Oil Bottle",
@@ -4908,7 +4930,12 @@
      "max": 1,
      "chance": 1.0,
      "itemPage": "Exo Core.txt",
-     "note": "(When supercharged)"
+     "note": "(When supercharged)",
+     "condition": {
+      "npc": "supercharged",
+      "keep": true
+     },
+     "conditionText": "When supercharged"
     },
     {
      "item": "Oil Bottle",
@@ -4935,7 +4962,12 @@
      "max": 1,
      "chance": 1.0,
      "itemPage": "Exo Core.txt",
-     "note": "(When supercharged)"
+     "note": "(When supercharged)",
+     "condition": {
+      "npc": "supercharged",
+      "keep": true
+     },
+     "conditionText": "When supercharged"
     },
     {
      "item": "Oil Bottle",
@@ -4995,7 +5027,13 @@
      "min": 1,
      "max": 1,
      "chance": 1.0,
-     "note": "(After defeating<br/>The Starborn Moth)"
+     "note": "(After defeating<br/>The Starborn Moth)",
+     "condition": {
+      "downed": [
+       "starborn moth"
+      ]
+     },
+     "conditionText": "After defeating The Starborn Moth"
     },
     {
      "item": "Draedon's Heart",
@@ -6485,7 +6523,12 @@
      "min": 1,
      "max": 1,
      "chance": 0.05,
-     "note": "(Once the player has used all [[Stamina Meter"
+     "note": "(Once the player has used all [[Stamina Meter",
+     "condition": {
+      "player": "stamina",
+      "difficulty": "revengeance"
+     },
+     "conditionText": "Once the player has used all 3 Stamina Upgrades, in Revengeance Mode"
     }
    ]
   },
@@ -7001,7 +7044,11 @@
      "max": 1,
      "chance": 1.0,
      "itemPage": "IOU an item.txt",
-     "note": "(In Pre-Hardmode)"
+     "note": "(In Pre-Hardmode)",
+     "condition": {
+      "preHardmode": true
+     },
+     "conditionText": "In Pre-Hardmode"
     },
     {
      "item": "Lightly Weathered Waxed Copper Brick",
@@ -8765,7 +8812,12 @@
      "min": 1,
      "max": 1,
      "chance": 0.04,
-     "note": "(Once the player has used all [[Stamina Meter"
+     "note": "(Once the player has used all [[Stamina Meter",
+     "condition": {
+      "player": "stamina",
+      "difficulty": "revengeance"
+     },
+     "conditionText": "Once the player has used all 3 Stamina Upgrades, in Revengeance Mode"
     }
    ]
   },
@@ -9568,7 +9620,12 @@
      "min": 1,
      "max": 1,
      "chance": 0.05,
-     "note": "(Once the player has used all [[Stamina Meter"
+     "note": "(Once the player has used all [[Stamina Meter",
+     "condition": {
+      "player": "stamina",
+      "difficulty": "revengeance"
+     },
+     "conditionText": "Once the player has used all 3 Stamina Upgrades, in Revengeance Mode"
     }
    ]
   },
@@ -9725,7 +9782,13 @@
      "min": 10,
      "max": 29,
      "chance": 1.0,
-     "note": "(After defeating The Starborn Moth)"
+     "note": "(After defeating The Starborn Moth)",
+     "condition": {
+      "downed": [
+       "starborn moth"
+      ]
+     },
+     "conditionText": "After defeating The Starborn Moth"
     },
     {
      "item": "Shock Grenade",
@@ -9849,7 +9912,13 @@
      "min": 2,
      "max": 3,
      "chance": 0.0016,
-     "note": "(After defeating The Starborn Moth)"
+     "note": "(After defeating The Starborn Moth)",
+     "condition": {
+      "downed": [
+       "starborn moth"
+      ]
+     },
+     "conditionText": "After defeating The Starborn Moth"
     },
     {
      "item": "Oil Bottle",
@@ -12598,7 +12667,12 @@
      "min": 1,
      "max": 1,
      "chance": 1.0,
-     "note": "(While supercharged)"
+     "note": "(While supercharged)",
+     "condition": {
+      "npc": "supercharged",
+      "keep": true
+     },
+     "conditionText": "While supercharged"
     },
     {
      "item": "Wulfrum Battery",
@@ -12612,7 +12686,12 @@
      "max": 1,
      "chance": 1e-05,
      "itemPage": "Oil Bottle.txt",
-     "note": "(When Supercharged)"
+     "note": "(When Supercharged)",
+     "condition": {
+      "npc": "supercharged",
+      "keep": true
+     },
+     "conditionText": "When Supercharged"
     }
    ]
   },
@@ -12726,7 +12805,12 @@
      "min": 1,
      "max": 1,
      "chance": 1.0,
-     "note": "(While supercharged)"
+     "note": "(While supercharged)",
+     "condition": {
+      "npc": "supercharged",
+      "keep": true
+     },
+     "conditionText": "While supercharged"
     },
     {
      "item": "Wulfrum Excavator Trophy",
@@ -12783,7 +12867,12 @@
      "min": 1,
      "max": 1,
      "chance": 1.0,
-     "note": "(While supercharged)"
+     "note": "(While supercharged)",
+     "condition": {
+      "npc": "supercharged",
+      "keep": true
+     },
+     "conditionText": "While supercharged"
     },
     {
      "item": "Wulfrum Battery",
@@ -12797,7 +12886,12 @@
      "max": 1,
      "chance": 1e-05,
      "itemPage": "Oil Bottle.txt",
-     "note": "(When Supercharged)"
+     "note": "(When Supercharged)",
+     "condition": {
+      "npc": "supercharged",
+      "keep": true
+     },
+     "conditionText": "When Supercharged"
     }
    ]
   },
@@ -12816,7 +12910,12 @@
      "min": 1,
      "max": 1,
      "chance": 1.0,
-     "note": "(While supercharged)"
+     "note": "(While supercharged)",
+     "condition": {
+      "npc": "supercharged",
+      "keep": true
+     },
+     "conditionText": "While supercharged"
     },
     {
      "item": "Wulfrum Battery",
@@ -12830,7 +12929,12 @@
      "max": 1,
      "chance": 1e-05,
      "itemPage": "Oil Bottle.txt",
-     "note": "(When Supercharged)"
+     "note": "(When Supercharged)",
+     "condition": {
+      "npc": "supercharged",
+      "keep": true
+     },
+     "conditionText": "When Supercharged"
     }
    ]
   },
@@ -12950,7 +13054,12 @@
      "min": 1,
      "max": 1,
      "chance": 1.0,
-     "note": "(Provided no checklist mods are activated)"
+     "note": "(Provided no checklist mods are activated)",
+     "condition": {
+      "noChecklist": true,
+      "keep": true
+     },
+     "conditionText": "Provided no checklist mods are activated"
     }
    ]
   },
@@ -13006,7 +13115,12 @@
      "max": 1,
      "chance": 1e-05,
      "itemPage": "Oil Bottle.txt",
-     "note": "(When Supercharged)"
+     "note": "(When Supercharged)",
+     "condition": {
+      "npc": "supercharged",
+      "keep": true
+     },
+     "conditionText": "When Supercharged"
     }
    ]
   },
@@ -13025,7 +13139,12 @@
      "min": 1,
      "max": 1,
      "chance": 1.0,
-     "note": "(While supercharged)"
+     "note": "(While supercharged)",
+     "condition": {
+      "npc": "supercharged",
+      "keep": true
+     },
+     "conditionText": "While supercharged"
     },
     {
      "item": "Rover Drive",
@@ -13045,7 +13164,12 @@
      "max": 1,
      "chance": 1e-05,
      "itemPage": "Oil Bottle.txt",
-     "note": "(When Supercharged)"
+     "note": "(When Supercharged)",
+     "condition": {
+      "npc": "supercharged",
+      "keep": true
+     },
+     "conditionText": "When Supercharged"
     }
    ]
   },
@@ -13064,7 +13188,12 @@
      "min": 1,
      "max": 1,
      "chance": 1.0,
-     "note": "(While supercharged)"
+     "note": "(While supercharged)",
+     "condition": {
+      "npc": "supercharged",
+      "keep": true
+     },
+     "conditionText": "While supercharged"
     },
     {
      "item": "Gel",
@@ -13313,7 +13442,12 @@
      "min": 1,
      "max": 1,
      "chance": 0.15,
-     "note": "(Once the player has used all [[Stamina Meter"
+     "note": "(Once the player has used all [[Stamina Meter",
+     "condition": {
+      "player": "stamina",
+      "difficulty": "revengeance"
+     },
+     "conditionText": "Once the player has used all 3 Stamina Upgrades, in Revengeance Mode"
     },
     {
      "item": "Yggdrasil Core",
@@ -15635,7 +15769,14 @@
      "chance": 0.04,
      "itemPage": "Keelhaul.txt",
      "chanceExpert": 0.0667,
-     "note": "(After Leviathan and Anahita have been defeated)"
+     "note": "(After Leviathan and Anahita have been defeated)",
+     "condition": {
+      "downed": [
+       "leviathan"
+      ],
+      "keep": true
+     },
+     "conditionText": "After Leviathan and Anahita have been defeated"
     }
    ],
    "itemPagesOnly": true
@@ -16030,7 +16171,14 @@
      "chance": 0.02,
      "itemPage": "Sky Glaze.txt",
      "chanceExpert": 0.0333,
-     "note": "(After the Eye of Cthulhu has been defeated)"
+     "note": "(After the Eye of Cthulhu has been defeated)",
+     "condition": {
+      "downed": [
+       "eye of cthulhu"
+      ],
+      "keep": true
+     },
+     "conditionText": "After the Eye of Cthulhu has been defeated"
     },
     {
      "item": "Wakasagihime",
@@ -16068,7 +16216,12 @@
      "max": 1,
      "chance": 1.0,
      "itemPage": "Exo Core.txt",
-     "note": "(When supercharged)"
+     "note": "(When supercharged)",
+     "condition": {
+      "npc": "supercharged",
+      "keep": true
+     },
+     "conditionText": "When supercharged"
     },
     {
      "item": "Exo Prism",
@@ -16815,7 +16968,15 @@
      "chance": 0.5,
      "itemPage": "Solar Veil.txt",
      "chanceExpert": 0.75,
-     "note": "(After Calamitas or Plantera have been defeated)"
+     "note": "(After Calamitas or Plantera have been defeated)",
+     "condition": {
+      "downedAny": [
+       "calamitas",
+       "plantera"
+      ],
+      "keep": true
+     },
+     "conditionText": "After Calamitas or Plantera have been defeated"
     }
    ],
    "itemPagesOnly": true
@@ -16831,7 +16992,15 @@
      "chance": 0.5,
      "itemPage": "Solar Veil.txt",
      "chanceExpert": 0.75,
-     "note": "(After Calamitas or Plantera have been defeated)"
+     "note": "(After Calamitas or Plantera have been defeated)",
+     "condition": {
+      "downedAny": [
+       "calamitas",
+       "plantera"
+      ],
+      "keep": true
+     },
+     "conditionText": "After Calamitas or Plantera have been defeated"
     }
    ],
    "itemPagesOnly": true

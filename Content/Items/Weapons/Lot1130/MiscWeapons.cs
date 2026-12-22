@@ -186,7 +186,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
     /// Wiki: Noxcalibur.txt — upgrade of the Roxcalibur: each swing throws a nox boulder towards the cursor, affected by
     /// gravity, which bounces and rolls then disappears after 10 s. In the air, right click: dive; when touching a block or a
     /// boulder, entropic explosion (100,000 base damage, once every 30 s, sound when it is ready) and big
-    /// bounce; enemies also make it bounce. Obtained by beating Umbrus with only the Unloxcalibur (TODO).
+    /// bounce; enemies also make it bounce. Obtained by beating Umbrus with only the Unloxcalibur (Umbrus.cs).
     /// </summary>
     public class Noxcalibur : ModItem
     {

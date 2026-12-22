@@ -25,7 +25,7 @@ Supercharged=[[File:Exo Sentry Charged.png]]
 | resistant2 = Water
 | resistant3 = Machine
 }}
-The '''Exo Sentry (Japanese: エクソセントリー Ekusosentorī)''' is an [[enemy]] found on the [[Surface]] during daytime, or in [[The Exosphere]]. It hovers at a distance away from the player, slowly moving away from them if they get too close. It attacks by firing three Tesla Bolts in rapid succession.
+The '''Exo Sentry (Japanese: エクソセントリー Ekusosentorī)''' is an [[enemy]] found on the [[Surface]] during daytime, or in [[The Exosphere]]. It hovers at a distance away from the player, slowly moving away from them if they get too close. It attacks by firing three Tesla Bolts in rapid succession. It only appears once the [[Exo Mechs]] have been defeated.
 
 It can be supercharged by the [[Exo Obelisk]] enemy, causing its lights to turn bright yellow. It will now stay much closer to the player, firing bolts far more frequently.
 {{Master Template Characters

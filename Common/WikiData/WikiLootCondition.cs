@@ -32,6 +32,15 @@ namespace CalamityFandom.Common.WikiData
             public string Biome { get; set; }
             /// <summary>Chance reserved to a difficulty ("{{revengeance|100%}}": expert, revengeance, death; Malice = death).</summary>
             public string Difficulty { get; set; }
+            /// <summary>State of the enemy killed: "supercharged" (Wulfrum Pylon, Exo Obelisk).</summary>
+            public string Npc { get; set; }
+            /// <summary>What the player has done: "stamina" (the 3 Stamina Upgrades are used).</summary>
+            public string Player { get; set; }
+            public bool PreHardmode { get; set; }
+            /// <summary>"Provided no checklist mods are activated" (Genesis).</summary>
+            public bool NoChecklist { get; set; }
+            /// <summary>The game's own rule for this item stays if there is one: it already has this condition.</summary>
+            public bool Keep { get; set; }
         }
 
         private static readonly Dictionary<string, Func<bool>> Difficulties = new()
@@ -45,6 +54,10 @@ namespace CalamityFandom.Common.WikiData
         {
             ["wall of flesh"] = () => Main.hardMode,
             ["skeletron"] = () => NPC.downedBoss3,
+            ["eye of cthulhu"] = () => NPC.downedBoss1,
+            ["leviathan"] = () => DownedBossSystem.downedLeviathan,
+            ["supreme calamitas"] = () => DownedBossSystem.downedCalamitas,
+            ["starborn moth"] = () => Content.NPCs.StarbornMoth.StarbornMothSystem.Downed,
             ["plantera"] = () => NPC.downedPlantBoss,
             ["golem"] = () => NPC.downedGolemBoss,
             ["moon lord"] = () => NPC.downedMoonlord,
@@ -100,7 +113,28 @@ namespace CalamityFandom.Common.WikiData
             ["skyabyss"] = p => Content.Biomes.SkyAbyssSystem.Layer(p.Center.ToTileCoordinates()) > 0,
         };
 
+        private static readonly Dictionary<string, Func<NPC, bool>> NpcStates = new()
+        {
+            ["supercharged"] = IsSupercharged,
+        };
+
+        private static readonly Dictionary<string, Func<Player, bool>> PlayerStates = new()
+        {
+            ["stamina"] = p => p.GetModPlayer<Content.Items.PermanentBoosters.WikiBoosterPlayer>().Used
+                .IsSupersetOf(new[] { "DustBunny", "MagmaBooster", "EverInk" }),
+        };
+
+        /// <summary>Calamity's Wulfrum enemies each have their own "Supercharged" property; the Exo Enemies are ours.</summary>
+        public static bool IsSupercharged(NPC npc) => npc.TryGetGlobalNPC(out Content.NPCs.ExoEnemies.ExoEnemy exo) ? exo.Supercharged
+            : npc.ModNPC?.GetType().GetProperty("Supercharged")?.GetValue(npc.ModNPC) is true;
+
         private readonly Func<bool>[] downed;
+        private Func<NPC, bool> npcState;
+        private Func<Player, bool> playerState;
+
+        /// <summary>The game's own rule stays if it already gives the item.</summary>
+        public bool Keep { get; private set; }
+
         private readonly bool firstKill;
         private readonly bool oncePerPlayerWorld;
         private readonly Func<Player, bool> biome;
@@ -116,7 +150,7 @@ namespace CalamityFandom.Common.WikiData
         }
 
         /// <summary>Condition checkable without a specific NPC or player: usable in a treasure bag.</summary>
-        public bool WorksInBag => !firstKill && biome == null;
+        public bool WorksInBag => !firstKill && biome == null && npcState == null && playerState == null;
 
         /// <summary>Game condition for this data, or null if a boss or biome is unknown.</summary>
         public static WikiLootCondition TryCreate(Data data, string text)
@@ -157,7 +191,20 @@ namespace CalamityFandom.Common.WikiData
             Func<Player, bool> biome = null;
             if (data.Biome != null && !Biomes.TryGetValue(data.Biome, out biome))
                 return null;
-            return new WikiLootCondition(checks.ToArray(), data.FirstKill, data.OncePerPlayerWorld, biome, text);
+            Func<NPC, bool> npcState = null;
+            if (data.Npc != null && !NpcStates.TryGetValue(data.Npc, out npcState))
+                return null;
+            Func<Player, bool> playerState = null;
+            if (data.Player != null && !PlayerStates.TryGetValue(data.Player, out playerState))
+                return null;
+            if (data.PreHardmode)
+                checks.Add(() => !Main.hardMode);
+            if (data.NoChecklist)
+                checks.Add(() => !Terraria.ModLoader.ModLoader.HasMod("BossChecklist"));
+            return new WikiLootCondition(checks.ToArray(), data.FirstKill, data.OncePerPlayerWorld, biome, text)
+            {
+                npcState = npcState, playerState = playerState, Keep = data.Keep,
+            };
         }
 
         public bool CanDrop(DropAttemptInfo info)
@@ -168,6 +215,10 @@ namespace CalamityFandom.Common.WikiData
             if (firstKill && (info.npc == null || Main.BestiaryTracker.Kills.GetKillCount(info.npc) > 1))
                 return false;
             if (biome != null && (info.player == null || !biome(info.player)))
+                return false;
+            if (npcState != null && (info.npc == null || !npcState(info.npc)))
+                return false;
+            if (playerState != null && (info.player == null || !playerState(info.player)))
                 return false;
             // Only once per character in this world: recorded in the world when the drop happens
             if (oncePerPlayerWorld)

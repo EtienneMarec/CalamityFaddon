@@ -25,7 +25,7 @@ Supercharged=[[File:Exo Sphere Charged.png]]
 | resistant3 = Machine
 }}{{distinguish|The Exosphere|another thing that is called Exosphere}}
 
-The '''Exo Sphere (Japanese: エクソスフィア Ekusosufia)''' is an [[enemy]] found on the [[Surface]] during daytime, or in [[The Exosphere]]. it attacks by rolling quickly and jumping towards the player, causing a small explosion upon landing.
+The '''Exo Sphere (Japanese: エクソスフィア Ekusosufia)''' is an [[enemy]] found on the [[Surface]] during daytime, or in [[The Exosphere]]. it attacks by rolling quickly and jumping towards the player, causing a small explosion upon landing. It only appears once the [[Exo Mechs]] have been defeated.
 
 It can be supercharged by the [[Exo Obelisk]] enemy, causing its lights to turn bright yellow. This will cause it to roll much faster, on top of gaining a permanent energy shield which increases its defense.
 {{Master Template Characters

@@ -14,6 +14,7 @@ using Terraria.Audio;
 using Terraria.DataStructures;
 using Terraria.GameContent;
 using Terraria.GameContent.Bestiary;
+using Terraria.GameContent.ItemDropRules;
 using Terraria.ID;
 using Terraria.ModLoader;
 using Terraria.ModLoader.IO;
@@ -507,6 +508,30 @@ namespace CalamityFandom.Content.NPCs.Umbrus
         }
 
         public override void OnHitPlayer(Player target, Player.HurtInfo hurtInfo) => NoxProjectile.Afflict(target, 600);
+
+        // Noxcalibur: "defeating Umbrus with nothing but the Unloxcalibur". [technique] The server only sees the item
+        // held at each hit; the projectiles are seen where they hit (always the case in single player).
+        private bool otherWeapon;
+
+        private static int Unloxcalibur => ModContent.ItemType<Items.Weapons.Melee.Unloxcalibur>();
+
+        public override void HitEffect(NPC.HitInfo hit)
+        {
+            if (NPC.lastInteraction is >= 0 and < Main.maxPlayers && Main.player[NPC.lastInteraction].HeldItem.type != Unloxcalibur)
+                otherWeapon = true;
+        }
+
+        public override void OnHitByProjectile(Projectile projectile, NPC.HitInfo hit, int damageDone) => otherWeapon = true;
+
+        private class OnlyUnloxcalibur : IItemDropRuleCondition
+        {
+            public bool CanDrop(DropAttemptInfo info) => info.npc?.ModNPC is Umbrus { otherWeapon: false };
+            public bool CanShowItemDropInUI() => true;
+            public string GetConditionDescription() => "When defeated with nothing but the Unloxcalibur";
+        }
+
+        public override void ModifyNPCLoot(NPCLoot npcLoot) =>
+            npcLoot.Add(ItemDropRule.ByCondition(new OnlyUnloxcalibur(), ModContent.ItemType<global::CalamityFandom.Content.Items.Weapons.Lot1130.Noxcalibur>()));
 
         public override void OnKill()
         {

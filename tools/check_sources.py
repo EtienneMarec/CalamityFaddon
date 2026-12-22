@@ -17,7 +17,7 @@ CALAMITY = os.path.join(ROOT, "OtherMods", "CalamityModPublic")
 MODES = ("FullFandom", "CalamityPlus")
 # lignes où nommer un objet ne le donne pas au joueur
 NOT_A_SOURCE = re.compile(r"AddIngredient|AddRecipeGroup|RecipeGroup|HasItem|\.type\s*[!=]=|useAmmo|AddTile|CountItem|ConsumeItem|"
-                          r"ItemID\.Sets|ResearchUnlock|Request<|TextureAssets|GetInstance|CreateRecipe|HasIngredient|cursorItemIcon")
+                          r"ItemID\.Sets|ResearchUnlock|GetSource_Misc|DisplayName\.SetDefault|LegacyName|Expect\(|foreach \((?:int|string) \w+ in new|Request<|TextureAssets|GetInstance|CreateRecipe|HasIngredient|cursorItemIcon")
 USE = re.compile(r"ItemType<(?:[\w.]+\.)?(\w+)>")
 FIND = re.compile(r'(?:TryFind\("CalamityFandom/(\w+)"|\bDrop<(\w+)>\()')
 TEXT = re.compile(r'"([A-Z][\w\' .,:&-]{3,50})"')
@@ -38,10 +38,19 @@ def code_sources(folder, mod):
         if folder == ROOT and rel.startswith("OtherMods"):
             continue
         current = ""
+        check = None  # retrait d'un contrôle d'auto-test en cours : les objets y sont cités, pas donnés
         for n, line in enumerate(open(path, encoding="utf-8-sig", errors="replace"), 1):
             m = CLASS.search(line)
             if m and not line.strip().startswith("//"):
                 current = m.group(1)
+            indent = len(line) - len(line.lstrip())
+            if check is not None:
+                if line.strip().startswith("}") and indent <= check:
+                    check = None
+                continue
+            if "ExtraChecks.Add(" in line and line.count("{") > line.count("}") or re.search(r"ExtraChecks\.Add\(\w+ =>\s*$", line):
+                check = indent
+                continue
             if line.strip().startswith("//") or NOT_A_SOURCE.search(line):
                 continue
             for text in TEXT.findall(line):  # objets nommés par leur titre (ResolveItem("Flahium Bar"), tableaux)

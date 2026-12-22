@@ -20,7 +20,7 @@
 | resistant2 = Water
 | resistant3 = Machine
 }}
-The '''Exo Cube (Japanese:エクソキューブ Ekusokyūbu)''' is an [[enemy]] found on the [[Surface]] during daytime, or in [[The Exosphere]]. It is completely stationary, and does not attack. It also cannot be supercharged by the [[Exo Obelisk]].
+The '''Exo Cube (Japanese:エクソキューブ Ekusokyūbu)''' is an [[enemy]] found on the [[Surface]] during daytime, or in [[The Exosphere]]. It is completely stationary, and does not attack. It also cannot be supercharged by the [[Exo Obelisk]]. It only appears once the [[Exo Mechs]] have been defeated.
 ==Trivia==
 *The [[Soma Prime]] is Blockaroz's dedicated weapon
 *The Exo Cube was introduced during an Official crossover between Calamity and Geometry

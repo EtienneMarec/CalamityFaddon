@@ -147,12 +147,17 @@ def parse_drops(positional):
 # n'est pas comprise reste non appliquée (rapport).
 BOSSES = ["wall of flesh", "skeletron", "plantera", "golem", "moon lord", "desert scourge", "cryogen", "calamitas",
           "astrum aureus", "astrum deus", "astral deus", "providence", "polterghast", "storm weaver", "ceaseless void",
-          "signus", "devourer of gods", "hydrabots invasion", "wave 7"]
+          "signus", "devourer of gods", "hydrabots invasion", "wave 7", "eye of cthulhu", "leviathan and anahita",
+          "supreme calamitas", "starborn moth"]
+# Conditions que le jeu applique déjà quand il donne l'objet : sa règle reste (« keep »)
+KEEP = {"eye of cthulhu", "leviathan and anahita"}
 BIOMES = {"sunken sea": "sunkensea", "space": "space", "jungle": "jungle", "underworld": "underworld", "ice biome": "snow"}
 
 
 def condition_text(note):
     """Note du wiki lisible en jeu (bestiaire) : « (After defeating<br/>[[Golem]]) » -> « After defeating Golem »."""
+    if "[[Stamina Meter" in note:
+        return "Once the player has used all 3 Stamina Upgrades, in Revengeance Mode"
     t = re.sub(r"<br\s*/?>", " ", note)
     t = re.sub(r"\[\[(?:[^|\]]*\|)?([^\]]*)\]?\]?", r"\1", t)
     t = re.sub(r"\{\{.*", "", t)
@@ -187,6 +192,19 @@ def parse_condition(note):
     if "once per player and world" in rest:
         cond["oncePerPlayerWorld"] = True
         rest = rest.replace("once per player and world", "")
+    if "supercharged" in rest:
+        cond["npc"], cond["keep"] = "supercharged", True
+        rest = re.sub(r"\bwhile\b|supercharged", "", rest)
+    if "used all stamina" in rest:  # la note est coupée au lien : « ...|Stamina Upgrades]] in Revengeance Mode »
+        return {"player": "stamina", "difficulty": "revengeance"}
+    if "no checklist mods" in rest:
+        return {"noChecklist": True, "keep": True}
+    if "calamitas or plantera" in rest:
+        cond["downedAny"], cond["keep"] = ["calamitas", "plantera"], True
+        rest = rest.replace("calamitas or plantera", "")
+    if "pre-hardmode" in rest:
+        cond["preHardmode"] = True
+        rest = rest.replace("pre-hardmode", "")
     if "hardmode" in rest:
         cond.setdefault("downed", []).append("wall of flesh")
         rest = re.sub(r"hardmode(?:[- ]only)?", "", rest)
@@ -195,7 +213,9 @@ def parse_condition(note):
         rest = rest.replace("godseeker mode", "")
     for name in sorted(BOSSES, key=len, reverse=True):
         if name in rest:
-            cond.setdefault("downed", []).append(name)
+            cond.setdefault("downed", []).append("leviathan" if name.startswith("leviathan") else name)
+            if name in KEEP:
+                cond["keep"] = True
             rest = rest.replace(name, "")
     for name, key in BIOMES.items():
         if name in rest:

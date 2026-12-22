@@ -2997,6 +2997,14 @@ Commande : `/wikievent hydrabots` (surface, de nuit de préférence).
 - [ ] Emergency Door : elle se pose, s'ouvre des deux côtés et se referme.
 - [ ] Un ennemi s'approche de lui : il tourne sur lui-même et le blesse.
 
+## 252. Nuit du 21/12 (12) : Exo Enemies et butins à condition
+
+- [ ] Après les Exo Mechs, dans The Exosphere ou à la surface de jour : les Exo Enemies attaquent chacun à leur façon (rayon, roquettes, éclairs, charge).
+- [ ] Près d'un Exo Obelisk, ils passent en jaune et deviennent plus dangereux ; tués ainsi, ils lâchent un Exo Core.
+- [ ] Exo Mine sous la moitié de sa vie : elle blanchit puis explose en cassant les blocs.
+- [ ] En Revengeance, après avoir utilisé Dust Bunny, Magma Booster et Ever Ink : l'Elder Berry tombe (Yggdrasil Ent, 15 %).
+- [ ] Umbrus battu seulement à l'Unloxcalibur : il lâche le Noxcalibur.
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (21/12) **Objets de Calamity cités sans page** (liens rouges les plus fréquents du wiki en ligne, venus des

@@ -6405,6 +6405,22 @@ infobox ; rareté « C4 » (`RarityC4`) ; prix `{{value|0|0|0|0|5}}` : 5e pièce
 - **[choix]** Pas de bonheur (la page n'en dit rien) ; flasque sous la moitié de sa vie, toutes les 30 s ; attaque en tournant, 30 dégâts.
 - **[technique]** Une seule image sur le wiki : il glisse en se balançant au lieu de marcher. Emergency Door faite avec l'image posée du wiki.
 
+### Exo Enemies et butins à condition (22/12, `Content/NPCs/ExoEnemies/`, `WikiLootCondition.cs`, dans tous les modes)
+
+- Les sept Exo Enemies (Armada, Cube, Landmaster, Mine, Obelisk, Sentry, Sphere) ont les attaques de leurs pages au lieu de l'IA de zombie.
+- **[choix]** Aura de l'Obelisk : 35 blocs, il s'active à 56 blocs d'un joueur ; rayon toutes les 5 s (visée 1,2 s, tir 1,2 s, dégâts de la page).
+  Supercharged : Landmaster et Sphere +40 de défense (« energy shield »), Sphere et Armada plus rapides, Sentry à 180 px au lieu de 380.
+- **[choix]** Exo Mine : sous la moitié de sa vie, elle explose après 7 s. « 39,916,800 block radius » est une blague : 11 blocs, mêmes blocs
+  protégés que les explosifs du jeu. Elle ne lâche rien si elle explose. Pas de dégâts de contact (la page n'en donne pas), ni pour l'Obelisk.
+- **[choix]** « Found on the Surface during daytime » : à la surface (forêt, jour) et sous terre pour la Mine, seulement après les Exo Mechs,
+  poids 0,01, comme dans The Exosphere. Écrit sur les sept pages.
+- Conditions de butin maintenant vérifiées : supercharged, après The Starborn Moth / Supreme Calamitas / Leviathan / Eye of Cthulhu, après
+  Calamitas ou Plantera, Pre-Hardmode (IOU an item, avec le butin normal), pas de Boss Checklist (Genesis du Wulfrum Megamechwyrm).
+- Elder Berry : page = « all 3 Stamina Upgrades » : Dust Bunny, Magma Booster et Ever Ink utilisés, en Revengeance.
+- **[technique]** Quand le jeu donne déjà l'objet avec la même condition (Energy Core, Solar Veil, Keelhaul...), sa règle reste (`keep`).
+- Noxcalibur : 100 % si Umbrus n'est touché qu'avec l'Unloxcalibur en main et sans projectile (les debuffs ne comptent pas). **[technique]** En
+  multijoueur le serveur ne voit que l'arme tenue.
+
 ## 8 bis. Shortstrike (`tools/gen_shortstrike.py`, `Common/Shortstrike/`, page Shortstrike)
 
 - **[validé 22/10]** Système créé d'après la page : jauge de 100 points (1 point tous les 10 dégâts d'épée courte et par

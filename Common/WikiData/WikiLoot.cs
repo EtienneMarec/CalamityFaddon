@@ -422,7 +422,7 @@ namespace CalamityFandom.Common.WikiData
                 // Wiki condition for an item the game already gives in another way (Devil Fish's Depth Cells: after
                 // Calamitas on the wiki, after Leviathan in Calamity): the wiki's version replaces the game's rule,
                 // if that rule gives only this item ([choix] of 22/10)
-                if (condition != null && avail.ContainsKey(item) && RemoveSingleItemRules(npc, item) > 0)
+                if (condition is { Keep: false } && avail.ContainsKey(item) && RemoveSingleItemRules(npc, item) > 0)
                 {
                     avail.Remove(item);
                     ReplacedByCondition++;
