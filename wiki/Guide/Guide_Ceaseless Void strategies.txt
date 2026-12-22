@@ -19,7 +19,7 @@ As with any arena, life regeneration stations such as [[Campfire]]s and [[Heart 
 *[[Vortex armor]] for rangers
 *[[Nebula armor]] for mages
 **If the [[Storm Weaver]] has been defeated, [[Prismatic armor]] can be a better alternative.
-*[[Stardust armor]] for summoners
+*[[Stardust Armor|Stardust armor]] for summoners
 *[[Empyrean armor]] for rogues
 
 === Accessories ===

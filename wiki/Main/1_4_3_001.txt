@@ -712,7 +712,7 @@ The '''1.4.3.001''' (or '''1.4.3.1''') update added numerous equipment, especial
 *[[Thorny bushes]] from [[The Corruption]] now inflict Bleeding and [[Weak]] for 5 seconds.
 *Thorny bushes from the [[Jungle]] now inflict [[Poisoned]] for 5 seconds.
 *Water in the [[Jungle]] now inflicts Bleeding for 5 seconds.
-*[[Wooden Spike]] now inflicts [[Venom]] for 5 seconds.
+*[[Wooden Spikes|Wooden Spike]] now inflicts [[Venom]] for 5 seconds.
 *Rage and Adrenaline Modes, including their upgrades, no longer have amplified damage boosts.
 *Using [[Torrential Tear]] now causes the rain to be at high intensity for 1 minute before turning it off.
 
@@ -1004,7 +1004,7 @@ The '''1.4.3.001''' (or '''1.4.3.1''') update added numerous equipment, especial
 **[[The Destroyer (Lore)]] reduces horizontal acceleration by 5%.
 **[[Skeletron Prime (Lore)]] reduces horizontal acceleration by 5%.
 **[[The Twins (Lore)]] reduces defense by 10 when above 50% health, and reduces horizontal acceleration by 5% when below 50% health.
-**[[Leviathan and Anahita (Lore)|Leviathan and Siren (Lore)]] reduces defense by 20 and [[damage reduction]] by 10% while not submerged in liquid.
+**[[Leviathan and Anahita (Lore)|Leviathan and Siren (Lore)]] reduces defense by 20 and [[Damage Reduction|damage reduction]] by 10% while not submerged in liquid.
 **[[Duke Fishron (Lore)]] reduces critical strike chance by 2%, damage by 2%, and movement speed by 4% while not submerged in liquid.
 **[[Lunatic Cultist (Lore)]] darkens the player's vision during the [[Lunar Events]].
 **[[Moon Lord (Lore)]] grants the [[Featherfall Potion]] effect when not flipped in gravity.
@@ -1086,7 +1086,7 @@ The '''1.4.3.001''' (or '''1.4.3.1''') update added numerous equipment, especial
 
 === Resprites ===
 ==== Armor and coverings ====
-*Resprited [[Shroomite Visage]], [[Silva Armor]], [[Silva Helm]], [[Silva Horned Helm]], [[Silva Horned Hood]], [[Silva Mask]], [[Silva Masked Cap]], and [[Silva Leggings]].
+*Resprited [[Shroomite Visage]], [[Silva armor|Silva Armor]], [[Silva Helm]], [[Silva Horned Helm]], [[Silva Horned Hood]], [[Silva Mask]], [[Silva Masked Cap]], and [[Silva Leggings]].
 *Resprited [[Craw Carapace]], [[Laudanum]], and [[Statis' Ninja Belt]].
 
 ==== Blocks, Walls, and Furniture ====
@@ -1207,7 +1207,7 @@ The '''1.4.3.001''' (or '''1.4.3.1''') update added numerous equipment, especial
 *[[Astral Blade]] swing
 *[[Astral Scythe]] swing
 *[[Ataraxia]] swing
-*[[Ataxia armor]] orb, flare, blaze, and geyser
+*[[Ataxia Armor|Ataxia armor]] orb, flare, blaze, and geyser
 *[[Avalanche]] swing
 *[[Baleful Harvester]] swing
 *[[Ballistic Poison Bomb]] bomb and clouds
@@ -1436,7 +1436,7 @@ The '''1.4.3.001''' (or '''1.4.3.1''') update added numerous equipment, especial
 *[[Asgard's Valor]] dash
 *[[Asgardian Aegis]] dash
 *[[Ataraxia]] homing missile
-*[[Ataxia armor]] chaos spirit
+*[[Ataxia Armor|Ataxia armor]] chaos spirit
 *[[Auric Tesla armor]] Bloodflare mine, Silva crystal, and Mechworm
 *[[Avalanche]] ice bomb
 *[[Baleful Harvester]] pumpkin

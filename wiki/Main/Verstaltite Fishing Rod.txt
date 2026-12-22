@@ -11,7 +11,7 @@
 | projcaption = Bobber
 }}
 
-The '''Verstaltite Fishing Rod''' is a craftable [[Hardmode]] [[fishing rod]]. While fishing in the [[snow biome]], the player's [[fishing power]] is increased by 10%.
+The '''Verstaltite Fishing Rod''' is a craftable [[Hardmode]] [[fishing rod]]. While fishing in the [[snow biome]], the player's [[Fishing Power|fishing power]] is increased by 10%.
 
 == Crafting ==
 === Recipe ===

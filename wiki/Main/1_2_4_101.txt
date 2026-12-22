@@ -15,7 +15,7 @@ The '''1.2.4.101''' update replaced [[Stress]] with [[Rage Meter|Rage]] and [[Ad
 **Slowly builds up when the player takes damage, hits enemies with true melee weapons, or wears certain accessories. Once full, it can be activated with a hot key to grant the player the Rage Mode buff temporarily for a large damage increase (quadrupled in Death Mode). Getting hit with the buff cancels it.
 *Added [[Ectoheart]], [[Electrolyte Gel Pack]], [[Infernal Blood]], [[Mushroom Plasma Root]], [[Red Lightning Container]], [[Starlight Fuel Cell]].
 *Added [[Fox Drive]].
-*Added [[Adrenaline]], [[Fox Pet (buff)|Fox]], [[Rage Mode]].
+*Added [[Adrenaline]], [[Fox Pet (Buff)|Fox]], [[Rage Mode]].
 
 == Changes ==
 

@@ -20,7 +20,7 @@
 *{{item|Sulphuric Treasure}}, a [[Grab bags|Grab bag]] that is dropped by [[Pots]] found at the Sulphurous Sea.
 *[https://www.youtube.com/watch?v=RF1tUy6QcPs Outcast of the Sulphurous Seas], the [[Music|theme]] of the [[Aquatic Scourge]].
 *{{item|Sulphur Sea (Lore)}}, a [[lore item]] dropped by Aquatic Scourge.
-*{{item|Music Box (Sulphuric Monsoon)}}, a [[music box]] that records the theme of the Tier 3 Acid Rain.
+*{{item|Music Box (Sulphuric Monsoon)}}, a [[Music Box|music box]] that records the theme of the Tier 3 Acid Rain.
 *{{item|Music Box (Sulphurous Sea)}}, a music box that records the theme of the Sulphurous Sea.
 *{{item|Sulphurous Sharkron}}, a removed [[boss servant]] summoned by [[The Old Duke]].
 

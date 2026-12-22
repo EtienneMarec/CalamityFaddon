@@ -188,6 +188,9 @@ l'utilisateur ; Claude lance l'export et l'envoi (`pages`, `files`) après chaqu
 2. **Special:ManageWiki/settings** : fonctions de chaînes de ParserFunctions activées (`#sub`, `#pos`, `#explode`,
    `#replace`, `#len`) ; skin par défaut **Vector (legacy)** ; extensions de fichiers autorisées : ajouter `wav`, `ogg`,
    `mp3`, `webp` ; wiki public quand on veut l'ouvrir.
+   **Accès [validé]** (22/12) : le wiki reste **privé** pour l'instant ; « non répertorié » (lecture avec le lien) envisagé. `$wgDefaultRobotPolicy` =
+   `noindex,nofollow` enregistré, mais les pages ne portaient pas encore la balise : à revérifier **avant** de décocher
+   « privé » (ManageWiki/core), et retirer d'abord aux visiteurs (`*`) `edit`, `createpage`, `createtalk`.
 3. **Special:Interwiki** : `tgc` -> `https://terraria.wiki.gg/wiki/$1` (2800 liens vers le wiki de Terraria),
    `thm` -> `https://thoriummod.wiki.gg/wiki/$1`.
 4. **Compte du bot** : de préférence un compte à part (ex. « Calamity Faddon Bot ») mis dans le groupe `bot` par

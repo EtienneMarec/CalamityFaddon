@@ -1208,7 +1208,7 @@ The Profaned Babs will fight for and defend you! (All Three)
 |-
 |{{item|Invisibility}}
 | [[Invisibility Potion]]
-| Holding a [[Boomerangs|Spy boomerang]] boosts Spy damage by 10%.<br/>Holding a [[javelin]] boosts armor penetration by 5.<br/>Holding a [[Bombs|Spy bomb]] increases Spy velocity by 10%.<br/>Holding a [[spiky balls|spiky ball]] increases Spy critical strike chance by 10%.<br/>Holding a [[dagger]] increases Spy stealth regeneration by 8% even while moving.<br/>The player is entirely concealed and has reduced [[aggro]] while not using any items.
+| Holding a [[Boomerangs|Spy boomerang]] boosts Spy damage by 10%.<br/>Holding a [[javelin]] boosts armor penetration by 5.<br/>Holding a [[Bombs|Spy bomb]] increases Spy velocity by 10%.<br/>Holding a [[Spiky Balls|spiky ball]] increases Spy critical strike chance by 10%.<br/>Holding a [[dagger]] increases Spy stealth regeneration by 8% even while moving.<br/>The player is entirely concealed and has reduced [[aggro]] while not using any items.
 | Grants Invisibility. Grants Spy bonuses while holding certain Spy weapons
 |-
 |{{item|Life Nebula}}

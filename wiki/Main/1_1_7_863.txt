@@ -13,7 +13,7 @@ The '''1.1.7.863''' update made a series of balance changes to several of the mo
 === [[Items]] ===
 *Decreased the randomness of [[Ark of the Cosmos]] and [[Ark of the Elements]]' projectile speeds.
 *Buffed Ark of the Cosmos' damage from 300 to 380.
-*Increased the speed of summoner [[Ataxia armor]]'s Chaos Spirit's flares and made them scale with the player's summon damage.
+*Increased the speed of summoner [[Ataxia Armor|Ataxia armor]]'s Chaos Spirit's flares and made them scale with the player's summon damage.
 *Nerfed [[Atlantis]]' damage from 80 to 71.
 *Buffed [[Blood Bath]]'s damage from 23 to 25.
 *Nerfed [[Brackish Flask]]'s damage from 65 to 60.

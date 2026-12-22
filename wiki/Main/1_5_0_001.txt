@@ -772,7 +772,7 @@ Thousands of boss changes, balance changes, fixes, and additional changes were a
 *Nerfed [[Angel Wings]] defense bonus from 15 to 10 and life regeneration bonus from 3 to 2.
 *The [[Ankh Shield]] and its upgrades now grant immunity to [[Mighty Wind]].
 *Adjusted [[Archaic Powder]]'s boosts in the [[Underground]], [[Cavern]] or [[Underworld]] layers from 7% damage reduction and 3 defense to 5% damage reduction and 10 defense.
-*[[Artemis Emblem]] and [[Elemental Quiver]] ammo reduction bonuses can now be properly stacked with each other and with the [[Chlorophyte armor|Chlorophyte Helmet]].
+*[[Artemis Emblem]] and [[Elemental Quiver]] ammo reduction bonuses can now be properly stacked with each other and with the [[Chlorophyte Armor|Chlorophyte Helmet]].
 *[[Asgard's Valor]], [[Asgardian Aegis]], and [[Elysian Aegis]] shield bash geysers can now only hit an enemy 6 times per second instead of 30 times.
 *Asgard's Valor, Asgardian Aegis, and Elysian Aegis now grant the player 6 immunity frames instead of 4 when a shield bash is performed.
 **All shield bashes no longer grant immunity frames if the player is already immune.

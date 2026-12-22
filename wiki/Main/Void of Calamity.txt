@@ -19,7 +19,7 @@
 }}
 }}
 
-The '''Void of Calamity''' is a [[Hardmode]] [[covering]] dropped by [[Calamitas]]. It increases the player's damage by 15% and causes brimstone fire to fall from the sky while invincibility is active, such as when the player takes damage, enters the world, or uses a [[Magic Mirror]]; however, it also decreases the player's [[damage reduction]] by 10%, causing the player to take more damage.
+The '''Void of Calamity''' is a [[Hardmode]] [[covering]] dropped by [[Calamitas]]. It increases the player's damage by 15% and causes brimstone fire to fall from the sky while invincibility is active, such as when the player takes damage, enters the world, or uses a [[Magic Mirror]]; however, it also decreases the player's [[Damage Reduction|damage reduction]] by 10%, causing the player to take more damage.
 
 == Crafting ==
 === Used in ===

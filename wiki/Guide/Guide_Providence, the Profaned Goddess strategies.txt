@@ -20,7 +20,7 @@ Lunar armors are the preferred choice for all classes.
 *[[Solar Flare armor]] for Melee
 *[[Vortex armor]] for Ranged
 *[[Nebula armor]] for Mage
-*[[Stardust armor]] for Summoner
+*[[Stardust Armor|Stardust armor]] for Summoner
 **[[Valhalla Knight armor]] can also be used due to its high regeneration.
 *[[Empyrean armor]] for Rogue
 

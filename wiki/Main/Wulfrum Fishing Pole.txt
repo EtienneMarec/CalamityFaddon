@@ -10,7 +10,7 @@
 | projcaption = Bobber
 }}
 
-The '''Wulfrum Fishing Pole''' is a craftable [[Pre-Hardmode]] [[fishing pole]]. It has slightly higher [[fishing power]] than the [[Wood Fishing Pole]], and has no special effects.
+The '''Wulfrum Fishing Pole''' is a craftable [[Pre-Hardmode]] [[fishing pole]]. It has slightly higher [[Fishing Power|fishing power]] than the [[Wood Fishing Pole]], and has no special effects.
 
 == Crafting ==
 === Recipe ===

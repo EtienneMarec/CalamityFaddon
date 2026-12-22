@@ -43,7 +43,7 @@ The Calamity Mod adds seven / ten {{fantag}} friendly NPCs to provide the player
 |-
 | align="center" |{{item|Collector}}
 |The player has entered the [[Dungeon]] after defeating [[Skeletron]]
-|Can be brought [[Blueprints]] in exchange for unlocking new items for purchase
+|Can be brought [[Blueprint|Blueprints]] in exchange for unlocking new items for purchase
 | align="center" |
 {{na}}
 | align="center" |Spins while holding his syringe

@@ -388,7 +388,7 @@
 |-
 | {{item|Soul of Cryogen}}
 | {{item|Shimmerspark}}
-| After defeating 2 [[Mechanical bosses]].
+| After defeating 2 [[Mechanical Bosses|Mechanical bosses]].
 |-
 | {{item|Soul of Pyrogen}}
 | {{item|Oblivion}}

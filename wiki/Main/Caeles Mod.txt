@@ -51,7 +51,7 @@ The '''1.2.5.001''' update "revived" the mod, also beginning its ground-up rewor
 *Added the [[Starblight]].
 *Added the [[Nonexistence]] subworld.
 *Added [[Road to Heavens]] and [[Aether (Caeles Mod)|Aether]] subworld it leads to.
-*Added the [[Soul]], Soulbond and Soulbinding, Soulbound buffs, Soul Ascension and other soul-associated content.
+*Added the [[Souls|Soul]], Soulbond and Soulbinding, Soulbound buffs, Soul Ascension and other soul-associated content.
 *Added [[Reputation System]], reputation points, positive, peacekeeping, negative and omnicide routes associated with it.
 *Added a configuation option to toggle reworking of dying.
 *Added a configuration option segment about [[Death Mode]]'s expansion and reworking.

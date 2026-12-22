@@ -175,7 +175,7 @@
 |-
 | {{item|Stealth Hair Dye}}
 | {{value|0|5|0|0}}
-| If the player has a maximum [[Spy]] [[Spy Stealth|stealth]] value greater than zero.
+| If the player has a maximum [[Spy]] [[Spy stealth|stealth]] value greater than zero.
 |-
 | {{item|Wing Time Hair Dye}}
 | {{value|0|7|50|0}}

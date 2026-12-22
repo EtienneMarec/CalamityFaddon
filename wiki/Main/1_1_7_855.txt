@@ -4,7 +4,7 @@
 | release = 5/07/2017
 }}
 {{toc limit|3}}
-The '''1.1.7.855''' update added the [[Ambrosial Ampoule]] and a variety of [[crafting materials]] and [[coverings]] used to make it. It also split [[Ataxia armor|Ataxia]] and [[Statigel armor]] into multiple classes using different helmets and changed immunity mechanics for various projectiles.
+The '''1.1.7.855''' update added the [[Ambrosial Ampoule]] and a variety of [[crafting materials]] and [[coverings]] used to make it. It also split [[Ataxia Armor|Ataxia]] and [[Statigel armor]] into multiple classes using different helmets and changed immunity mechanics for various projectiles.
 
 == Additions ==
 *Added [[Ancient Bone Dust]], [[Beetle Juice]], [[Bloodletting Essence]], [[Demonic Bone Ash]], [[Fetid Essence]], [[Gypsy Powder]], [[Maneater Bulb]], [[Murky Paste]], [[Murky Sludge]], and [[Trapper Bulb]].
@@ -47,7 +47,7 @@ The '''1.1.7.855''' update added the [[Ambrosial Ampoule]] and a variety of [[cr
 *[[Fractured Ark|Ark of the Ancients]]' beams now hit every 6 frames.
 *[[Ark of the Cosmos]] and [[Ark of the Elements]]' pink beams now hit every 6 frames, their blue beams hit every 5, their green beams hit every 4. and their orange beams hit every 3.
 *[[Asgardian Aegis]] and [[Elysian Aegis]]' Holy Eruption now hits every 2 frames.
-*[[Ataxia armor]] changes:
+*[[Ataxia Armor|Ataxia armor]] changes:
 **Nerfed Ataxia Mask's defense from 11 to 9.
 **Ataxia Mask now reduces mana usage by 10% instead of 15%, and provides 100 extra mana instead of 150.
 **Buffed Ataxia Armor's defense from 18 to 21.

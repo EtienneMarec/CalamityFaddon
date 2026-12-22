@@ -429,7 +429,7 @@ The '''1.4.5.003''' (or '''1.4.5.3''') update overhauled how the [[Charging Stat
 *Slightly decreased the damage multiplier of the Bloodflare Horned Helm set bonus bloodflare souls, Bloodflare Hydra Hood set bonus fireballs, and God Slayer Helmet set bonus shrapnel.
 *Increased the velocities of the [[Calamari's Lament]] and [[Ethereal Subjugator]] minions.
 *[[Cold Divinity]] no longer benefits twice from minion damage bonuses.
-*[[The Community]] now gives 1 life regeneration, 1.25% [[damage reduction]], 2 defense, 1% critical strike chance, 2.5% damage, 1.25% melee swing speed, 5% minion knockback, 5% movement speed, and 2% health before defeating any boss.
+*[[The Community]] now gives 1 life regeneration, 1.25% [[Damage Reduction|damage reduction]], 2 defense, 1% critical strike chance, 2.5% damage, 1.25% melee swing speed, 5% minion knockback, 5% movement speed, and 2% health before defeating any boss.
 *Nerfed [[Deathhail Staff]]'s damage from 180 to 90.
 *[[Deific Thunderbolt]]'s lightning strikes now use localNPCImmunity with a cooldown of 10.
 *The frequency of [[Daedalus Facemask]] set bonus crystal shards, Dragon Scales' fireballs, and [[Nanotech]]'s nanoblade projectiles can no longer be influenced.
@@ -516,7 +516,7 @@ The '''1.4.5.003''' (or '''1.4.5.3''') update overhauled how the [[Charging Stat
 *Fixed The Devourer of Gods' laser projectiles desyncing in multiplayer.
 *Fixed [[The Dragonfolly]]'s feather projectiles desyncing in multiplayer.
 *Fixed a bug that caused Eater of Worlds to desync between clients, rarely become invisible, and have near-infinite health in multiplayer.
-*Fixed fishing lines disappearing when [[Fishing Poles]] are used while held by the cursor.
+*Fixed fishing lines disappearing when [[Fishing poles|Fishing Poles]] are used while held by the cursor.
 *Fixed a bug that caused [[Hydraulic Volt Crasher]] to target passive enemies.
 *Fixed an oversight that prevented [[Hypothermia]] from properly firing a stealth strike without the use of [[Ruin Medallion]] or its upgrades.
 *Fixed a bug with Jungle Dragon, Yharon's charge telegraph.

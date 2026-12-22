@@ -97,7 +97,7 @@ The '''1.5.1.001''' (or '''1.5.1.1''') update added and removed many items, nota
 **Signus Scythe damage from {{dv|120|192|212|224}} to {{dv|130|212|236|248}}.
 **Phantom damage from {{dv|150|260|288|304}} to {{dv|160|276|304|320}}.
 *All Brimstone Darts now have faster acceleration and maximum speed in [[Malice Mode]].
-*Removed custom boss [[damage reduction]] effects where specific damage reduction reducing debuffs such as [[Cursed Inferno]] work less effectively on bosses. <!-- Affected: Adult Eidolon Wyrm, The Dragonfolly, Polterghast, Providence, Supreme Calamitas, Supreme Cataclysm, Supreme Catastrophe, and Yharon -->
+*Removed custom boss [[Damage Reduction|damage reduction]] effects where specific damage reduction reducing debuffs such as [[Cursed Inferno]] work less effectively on bosses. <!-- Affected: Adult Eidolon Wyrm, The Dragonfolly, Polterghast, Providence, Supreme Calamitas, Supreme Cataclysm, Supreme Catastrophe, and Yharon -->
 *Removed [[Reactive Damage Reduction]] and timed aggression from all bosses.
 **[[Providence, the Profaned Goddess]] will still have Reactive Damage Reduction in her Night form or [[Malice Mode]].
 

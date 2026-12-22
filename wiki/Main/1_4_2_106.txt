@@ -5,7 +5,7 @@
 | pair = 1.4.2.105 (music)
 }}
 {{toc limit|3|right=yes}}
-The '''1.4.2.106''' update added a variety of new [[weapons]] and [[coverings]] for the [[Spy]] class, along with a dedicated [[Town NPC]] known as the [[Bandit]]. The update also reworked the [[defense]] and [[damage reduction]] systems, made several changes to the [[Boss Rush]] event, added new [[fishing]] items to the [[Astral Infection]], and made a heavy amount of optimizations to the mod's performance.
+The '''1.4.2.106''' update added a variety of new [[weapons]] and [[coverings]] for the [[Spy]] class, along with a dedicated [[Town NPC]] known as the [[Bandit]]. The update also reworked the [[defense]] and [[Damage Reduction|damage reduction]] systems, made several changes to the [[Boss Rush]] event, added new [[fishing]] items to the [[Astral Infection]], and made a heavy amount of optimizations to the mod's performance.
 
 == Additions ==
 === [[Weapons]] ===
@@ -28,7 +28,7 @@ The '''1.4.2.106''' update added a variety of new [[weapons]] and [[coverings]] 
 *Added [[Piggy Banner]].
 *Added [[Procyonid Prawn]] and [[Twinkling Pollox]].
 *Added [[Astrophage]].
-*Added a [[Mod Call]] for adding damage reduction to NPCs.
+*Added a [[Mod Calls|Mod Call]] for adding damage reduction to NPCs.
 *Added custom death messages for dying to [[Alcohol Poisoning]], [[Abyss]] drowning, [[Armageddon]], [[Calamitas (Lore)]], [[Vulnerability Hex]], [[Brimstone Crag]] [[Lava]], [[Lethal Lava Burn]], [[Holy Inferno]], [[Shadowflame]], [[Crush Depth]], [[Plague]], [[Astral Infection (debuff)]], [[Iron Heart]], [[Nullification Pistol]] and [[Molecular Manipulator]], Boss Rush's immunity curse, Boss Rush and Death Mode [[Devourer of Gods]]' head, [[Thorn Blossom]], [[Cosmic Plushie]], and [[Mana Overloader]].
 
 == Changes ==
@@ -491,7 +491,7 @@ The '''1.4.2.106''' update added a variety of new [[weapons]] and [[coverings]] 
 **[[Bone Wings]] provide 30 defense, +15% movement speed, +12% ranged damage and +16% ranged crit chance if worn with [[Necro armor]].
 **[[Butterfly Wings]] provide +50 max mana, -5% mana usage, +10% magic damage and +5% magic crit chance.
 **[[Demon Wings]] provide +10% damage and crit chance.
-**[[Discordian Wings]] provide +10% damage if worn with [[Ataxia armor]].
+**[[Discordian Wings]] provide +10% damage if worn with [[Ataxia Armor|Ataxia armor]].
 **[[Fairy Wings]] provide +80 max life.
 **[[Festive Wings]] provide +50 max life.
 **[[Fin Wings]] provide underwater breathing, unimpaired underwater movement, faster underwater falling speed, +20% movement speed and +180% jump speed.
@@ -504,7 +504,7 @@ The '''1.4.2.106''' update added a variety of new [[weapons]] and [[coverings]] 
 **[[Solar Wings]] provide +7% melee damage and +3% melee crit chance if worn with [[Solar Flare armor]].
 **[[Spectre Wings]] provide 10 defense and 5% DR if worn with the [[Spectre Hood]] set, and +20 max mana, +5% magic damage and crit chance, and -5% mana usage if worn with the [[Spectre Mask]] set.
 **[[Spooky Wings]] provide +1 minion and +10% minion damage if worn with [[Spooky armor]].
-**[[Stardust Wings]] provide +1 minion and +5% minion damage if worn with [[Stardust armor]].
+**[[Stardust Wings]] provide +1 minion and +5% minion damage if worn with [[Stardust Armor|Stardust armor]].
 **[[Starlight Wings]] provide +5% damage and crit chance if worn with [[Daedalus armor]].
 **[[Steampunk Wings]] provide 10 defense, +10% movement speed, and +5% damage and crit chance.
 **[[Tarragon Wings]] provide 15 defense and +2 life regen if worn with [[Tarragon armor]].

@@ -210,7 +210,7 @@ The '''1.4.2.102''' update retiered [[Astrum Deus]] from post-[[Plantera]] to po
 *[[Fallen Star]]s can now be crafted with 5 Stardust.
 *[[Holy Wrath Potion]]s now disable the effects of [[Wrath Potion]]s.
 *[[Iron Heart]] now internally uses the {{rare|9}} rarity.
-*[[Leviathan and anahita (Lore)|Leviathan and Siren (Lore)]] now allows the [[Strange Orb]]'s Young Siren pet to move normally while out of [[Water]].
+*[[Leviathan and Anahita (Lore)|Leviathan and Siren (Lore)]] now allows the [[Strange Orb]]'s Young Siren pet to move normally while out of [[Water]].
 *Rebalanced several [[Lore items]]:
 **Decreased the movement speed boost granted by Astrum Deus (Lore) by 33%.
 **[[The Brain of Cthulhu (Lore)]] now inflicts [[Chaos State]] for 8 seconds instead of 6.
@@ -244,7 +244,7 @@ The '''1.4.2.102''' update retiered [[Astrum Deus]] from post-[[Plantera]] to po
 **Buffed Astral Helmet's defense from 13 to 17.
 **Buffed Astral Breastplate's defense from 23 to 25, and it now provides 3 minion slots instead of 2.
 **Buffed Astral Leggings' defense from 17 to 21.
-*[[Ataxia armor]] changes:
+*[[Ataxia Armor|Ataxia armor]] changes:
 **Merged the last two lines of [[Ataxia Headgear]] and [[Ataxia Mask]]'s tooltips.
 **[[Ataxia Helm]] now provides a 12% melee speed and movement speed boost.
 **[[Ataxia Hood]] now provides a 15% movement speed boost.

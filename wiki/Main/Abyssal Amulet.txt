@@ -18,7 +18,7 @@ The '''Abyssal Amulet''' is a [[Pre-Hardmode]] [[covering]] that can be caught w
 {{recipes|ingredient={{PAGENAME}}}}
 
 == Notes ==
-*The Abyssal Amulet can only be caught with a 1/25 (4%) chance if fishing with between 110 and 239 [[fishing power]].
+*The Abyssal Amulet can only be caught with a 1/25 (4%) chance if fishing with between 110 and 239 [[Fishing Power|fishing power]].
 *There is a 25% chance for Crush Depth to be inflicted for 6 seconds, a 37.5% chance to be inflicted for 4 seconds, and a 37.5% chance to be inflicted for 2 seconds.
 {{-}}
 {{Master Template Equipables

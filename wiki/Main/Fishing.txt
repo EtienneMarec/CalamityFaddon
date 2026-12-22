@@ -1,10 +1,10 @@
-The Calamity Mod adds several new pieces of equipment that are related to or obtained from '''Fishing''', including [[coverings]], [[Fishing Poles|fishing poles]], and bait.
+The Calamity Mod adds several new pieces of equipment that are related to or obtained from '''Fishing''', including [[coverings]], [[Fishing poles|fishing poles]], and bait.
 
 == Fishing Gear ==
 === coverings ===
 {{ajax|Fishing coverings}}
 
-=== [[Fishing Poles]] ===
+=== [[Fishing poles|Fishing Poles]] ===
 {{collapse top|Click here to reveal list|Hide list}}
 {{:Fishing Poles}}
 {{collapse bottom}}
@@ -102,7 +102,7 @@ The Calamity Mod adds several new pieces of equipment that are related to or obt
 |-
 | {{item|Rear Gar}} || [[Grab bag]] || Fished from the [[Jungle]] post-[[Providence, the Profaned Goddess]] with a 10% chance || Contains multiple [[Uelibloom Ore]]. ||<center>{{yes}}</center>
 |-
-| {{item|Robo Puffer}} || [[Grab bag]] || Fished from the [[Ocean]] during [[Hardmode]]|| Contains [[Mechanical bosses|Mechanical Boss]] summon items. || <center>{{yes}}</center>
+| {{item|Robo Puffer}} || [[Grab bag]] || Fished from the [[Ocean]] during [[Hardmode]]|| Contains [[Mechanical Bosses|Mechanical Boss]] summon items. || <center>{{yes}}</center>
 |-
 | {{item|Scarred Angelfish}} || [[Crafting material]] || Fished from the [[Sunken Sea]] during [[Hardmode]] with a 15% chance || Used to craft [[Revivify Potion]]. ||<center>{{yes}}</center>
 |-

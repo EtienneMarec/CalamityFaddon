@@ -4,7 +4,7 @@
 *{{Item|Storm Weaver|size=200px}}, a Godseeker Mode boss fought in [[Space]].
 *{{Item|The Storm}}, a [[Bows|bow]] dropped by Storm Weaver.
 *{{Item|Storm Dragoon}}, a [[Guns|gun]] dropped by Storm Weaver.
-*{{Item|Thunderstorm}}, a post-Moon Lord [[Magic Guns|magic gun]] dropped by Storm Weaver.
+*{{Item|Thunderstorm}}, a post-Moon Lord [[Magic guns|magic gun]] dropped by Storm Weaver.
 *{{Item|Storm Saber}}, a [[Swords|broadsword]] dropped by [[Aether Valkyrie]]s.
 *{{Item|Storm Ruler}}, a Hardmode upgrade to the Storm Saber.
 *{{Item|Eye of the Storm}}, an [[coverings|covering]] dropped by Aether Valkyries.

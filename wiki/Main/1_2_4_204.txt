@@ -52,7 +52,7 @@ The '''1.2.4.204''' update rebalanced a large amount of the weapons obtained in 
 *[[Astral armor]] changes:
 **Set bonus no longer provides highly increased movement speed scaling with the player's health, and instead now grants 22% increased damage and critical strike chance along with an additional 25% increased movement speed.
 **Astral Helmet no longer provides damage and critical strike chance boosts.
-*[[Ataxia armor]] changes:
+*[[Ataxia Armor|Ataxia armor]] changes:
 **Set bonus no longer provides increased damage, defense, and critical strike chance as the player's health lowers, and instead provides a 5% increased damage and critical strike chance boost at all times.
 **Increased Ataxia Armor's damage boost from 5% to 8%.
 **Increased Ataxia Subligar's critical strike chance boost from 5% to 7%.

@@ -197,12 +197,12 @@ Liquids, items, and falling blocks will stay in place in the subworld and gravit
 :{{item|Stardust}}
 '''From terrain after defeating [[Cryogen]]:'''
 :{{item|Cryonic Ore}}
-'''From terrain after defeating one [[mechanical bosses|mechanical boss]]:'''
+'''From terrain after defeating one [[Mechanical Bosses|mechanical boss]]:'''
 :{{item|Brimstone Slag}}
 :{{item|Charred Ore}}
 :{{item|Mythril Ore}}
 :{{item|Orichalcum Ore}}
-'''From terrain after defeating two [[mechanical bosses]]:'''
+'''From terrain after defeating two [[Mechanical Bosses|mechanical bosses]]:'''
 :{{item|Adamantite Ore}}
 :{{item|Titanium Ore}}
 '''From terrain after defeating [[Calamitas]]:'''
@@ -294,10 +294,10 @@ Ore Planetoids from the main world can generate uncommonly in Caelus, with extra
 '''From terrain in [[Hardmode]]:'''
 :{{item|Cobalt Ore}}
 :{{item|Palladium Ore}}
-'''From terrain after defeating one [[mechanical bosses|mechanical boss]]:'''
+'''From terrain after defeating one [[Mechanical Bosses|mechanical boss]]:'''
 :{{item|Mythril Ore}}
 :{{item|Orichalcum Ore}}
-'''From terrain after defeating two [[mechanical bosses]]:'''
+'''From terrain after defeating two [[Mechanical Bosses|mechanical bosses]]:'''
 :{{item|Adamantite Ore}}
 :{{item|Titanium Ore}}
 '''From terrain after defeating [[Ravager]]:'''
@@ -313,7 +313,7 @@ Ore Planetoids from the main world can generate uncommonly in Caelus, with extra
 {{-}}
 ====Stars====
 [[File:Caelus Scoria Star.png|225px|thumb|A [[Scoria Ore]] star as seen in Caelus.]]
-Star shaped structures can generate in Caelus with 5 distinct variants; one with a crust of [[Meteorite]] filled with [[Compressed Mana]] that generates at any time, one with a crust of [[Stardust]] filled with [[Astral Ore]] that generates in [[Hardmode]], one with a crust of [[Brimstone Slag]] filled with [[Charred Ore]] that generates after one [[Mechanical bosses|Mechanical Boss]] has been defeated, one with a crust of [[Abyss Gravel]] filled with [[Scoria Ore]] that generates after [[Golem]] is defeated. and one with a crust of [[Astral Ore]] filled with [[Meld Blob]]s that generates after the [[Lunatic Cultist]] is defeated.
+Star shaped structures can generate in Caelus with 5 distinct variants; one with a crust of [[Meteorite]] filled with [[Compressed Mana]] that generates at any time, one with a crust of [[Stardust]] filled with [[Astral Ore]] that generates in [[Hardmode]], one with a crust of [[Brimstone Slag]] filled with [[Charred Ore]] that generates after one [[Mechanical Bosses|Mechanical Boss]] has been defeated, one with a crust of [[Abyss Gravel]] filled with [[Scoria Ore]] that generates after [[Golem]] is defeated. and one with a crust of [[Astral Ore]] filled with [[Meld Blob]]s that generates after the [[Lunatic Cultist]] is defeated.
 {{biome
 |drop=<nowiki />
 '''From terrain:'''
@@ -323,7 +323,7 @@ Star shaped structures can generate in Caelus with 5 distinct variants; one with
 '''From terrain in [[Hardmode]]:'''
 :{{item|Astral Ore}}
 :{{item|Stardust}}
-'''From terrain after defeating one [[mechanical bosses|mechanical boss]]:'''
+'''From terrain after defeating one [[Mechanical Bosses|mechanical boss]]:'''
 :{{item|Brimstone Slag}}
 :{{item|Charred Ore}}
 '''From terrain after defeating [[Golem]]:'''
@@ -531,7 +531,7 @@ Above 7.5% altitude, normal [[Torch]]es and all [[Lamp]]s, [[Lanterns]] and [[Ca
 |-
 |}
 *The player arrives on a cloud at the bottom center of the subworld, below the altitude where breath is lost.
-*The Security Chests of the [[Arsenal Labs#Caelus Bio-center Station|Caelus Bio-center Station]] each open after a stage of progression: one from the start, then [[Hardmode]], one [[mechanical bosses|mechanical boss]], the [[Moon Lord]], [[Providence, the Profaned Goddess]] and [[The Devourer of Gods]]. A locked chest closes as soon as it is opened, and is filled the next time the player enters Caelus after the stage.
+*The Security Chests of the [[Arsenal Labs#Caelus Bio-center Station|Caelus Bio-center Station]] each open after a stage of progression: one from the start, then [[Hardmode]], one [[Mechanical Bosses|mechanical boss]], the [[Moon Lord]], [[Providence, the Profaned Goddess]] and [[The Devourer of Gods]]. A locked chest closes as soon as it is opened, and is filled the next time the player enters Caelus after the stage.
 *Crafting materials that cannot be placed (such as [[Meld Blob]]s, [[Bloodstone]] or essences) form blocks in the structures; mining them gives the material.
 *The subworld will transition as your altitude increases. Caelus is the same width as the main world and is roughly 10% shorter.
 : {| class="terraria lined"

@@ -31,7 +31,7 @@
 }}<section end="npc infobox" />
 [[File:The Forbidden Lantern Trophy.png]] <big> ''"A false god the Sunken Sea blindly worships..."'' </big> [[File:The Forbidden Lantern Trophy.png]]
 
-The '''Forbidden Lantern''' (Japanese: 禁断のランタン ''Kindan no rantan''​) is a [[Hardmode]] [[Challenges|boss]], which is intended to be fought after defeating all 3 [[mechanical bosses]].
+The '''Forbidden Lantern''' (Japanese: 禁断のランタン ''Kindan no rantan''​) is a [[Hardmode]] [[Challenges|boss]], which is intended to be fought after defeating all 3 [[Mechanical Bosses|mechanical bosses]].
 
 == Spawn==
 The Forbidden Lantern can spawn on its own in the [[Sunken Sea]] as soon as the player defeats at least 1 mechanicl boss. Alternatively, the Forbidden Lantern can be summoned manually by using the [[Lantern Shard]]. It will try to spawn as close to the geode in the center of the Sunken Sea as possible.

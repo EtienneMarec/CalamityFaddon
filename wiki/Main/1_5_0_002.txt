@@ -42,7 +42,7 @@ The '''1.5.0.002''' (or '''1.5.0.2''') update slightly reworked [[Reactive Damag
 *[[Eidolist]]s can no longer spawn in the [[Dungeon]].
 
 === Recipes ===
-*[[Auric Tesla Body Armor]] and [[Auric Tesla Cuisses]] now require either the [[God Slayer Chestplate]] or [[Silva Armor]] / [[God Slayer Leggings]] or [[Silva Leggings]] to be crafted instead of requiring both.
+*[[Auric Tesla Body Armor]] and [[Auric Tesla Cuisses]] now require either the [[God Slayer Chestplate]] or [[Silva armor|Silva Armor]] / [[God Slayer Leggings]] or [[Silva Leggings]] to be crafted instead of requiring both.
 *[[Auric Quantum Cooling Cell]] now requires 8 [[Mysterious Circuitry]], 8 [[Dubious Plating]], 40 [[Endothermic Energy]], and 6 [[Core of Eleum|Cores of Eleum]] to be crafted instead of 40 [[Wire]]s, 80 Endothermic Energy, and 12 Cores of Eleum.
 *The [[Decryption Computer]] now requires 100 [[Wire]]s to be crafted instead of 300.
 *Unsafe Eutrophic Sand Walls can now be crafted from [[Eutrophic Sand]].
@@ -89,7 +89,7 @@ The '''1.5.0.002''' (or '''1.5.0.2''') update slightly reworked [[Reactive Damag
 **[[Monk armor]] now grants 15% minion damage, 10% melee damage, 10% melee criticial strike chance and 10% melee speed.
 **[[Squire armor]] now grants 3 life regen and 15% melee and minion damage.
 **[[Huntress armor]] and [[Red Riding armor]] now grant 10% minion and ranged damage.
-**[[Apprentice armor]] now grants 5% minion damage and 15% magic critical strike chance.
+**[[Apprentice Armor|Apprentice armor]] now grants 5% minion damage and 15% magic critical strike chance.
 **[[Shinobi Infiltrator armor]] now grants 30% minion damage, 10% melee damage, 10% melee criticial strike chance and 10% melee speed.
 **[[Valhalla Knight armor]] now grants 6 life regen and 10% melee and minion damage.
 **[[Dark Artist armor]] now grants 10% minion damage and 15% magic critical strike chance.

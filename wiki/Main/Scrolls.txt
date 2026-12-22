@@ -213,7 +213,7 @@ Two indicators appears beside the health bar, showing which scrolls are currentl
 |-
 |[[File:Scroll of Rebirth.png]]
 |[[Scroll of Rebirth]]
-|Triggers a [[Death Prevention|revive]] when the player is hit with a fatal attack, healing them for 150/<abbr title="Another scroll is active">128</abbr> HP. The revive has a 120/<abbr title="Another scroll is active">156</abbr> second cooldown.
+|Triggers a [[Death prevention|revive]] when the player is hit with a fatal attack, healing them for 150/<abbr title="Another scroll is active">128</abbr> HP. The revive has a 120/<abbr title="Another scroll is active">156</abbr> second cooldown.
 |[[File:Yharon map.png]] [[Jungle Dragon, Yharon]]
 |{{yes}}
 |{{yes}}

@@ -10,7 +10,7 @@
 | projcaption = Bobber
 }}
 
-The '''Heron Rod''' is a craftable [[Pre-Hardmode]] [[fishing rod]]. While fishing in [[Space]], the player's [[fishing power]] is increased by 10%.
+The '''Heron Rod''' is a craftable [[Pre-Hardmode]] [[fishing rod]]. While fishing in [[Space]], the player's [[Fishing Power|fishing power]] is increased by 10%.
 
 == Crafting ==
 === Recipe ===

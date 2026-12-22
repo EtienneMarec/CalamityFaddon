@@ -32,7 +32,7 @@
 | soundtext = Projectiles
 }}<section end="npc infobox" />
 
-'''Carcinogen''' (Japanese: 発がん性物質 ''Hatsuganseibusshitsu'') is a [[Hardmode]] [[boss]] that is fought in the [[Caverns]], and part of the [[Elemental route]]. It is also fought during [[Genesis (event)|Genesis]].
+'''Carcinogen''' (Japanese: 発がん性物質 ''Hatsuganseibusshitsu'') is a [[Hardmode]] [[boss]] that is fought in the [[Cavern|Caverns]], and part of the [[Elemental route]]. It is also fought during [[Genesis (event)|Genesis]].
 
 Defeating Carcinogen will drop the [[Soul of Carcinogen]], which must be sold to the [[Archmage]] to continue the quest.
 

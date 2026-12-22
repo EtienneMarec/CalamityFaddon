@@ -366,7 +366,7 @@ The '''1.4.0.001''' update, also known as the '''Astral Expansion''', overhauled
 *Nerfed [[The Amalgam]]'s damage and critical strike chance boosts from 12% to 10%.
 *Nerfed [[Asgardian Aegis]]' damage reduction boost while submerged in liquids from 12% to 10%, and its life regeneration boost from 3 to 1.
 *Nerfed [[Asgard's Valor]]' damage reduction boost while submerged in liquids from 12% to 10%, and its life regeneration boost from 2 to 1.
-*Nerfed [[Ataxia armor]]'s melee set bonus' blood geyser damage by 40%, and cut their time in half.
+*Nerfed [[Ataxia Armor|Ataxia armor]]'s melee set bonus' blood geyser damage by 40%, and cut their time in half.
 *Bloodflare armor's ranged set bonus' blood bombs now create less dust.
 *Nerfed [[Bloodflare Core]]'s damage reduction boost when under 50% health from 10% to 5% and its boost when under 15% health from 15% to 10%.
 *Nerfed [[Bloody Worm Scarf]]'s damage reduction boost from 15% to 10%.

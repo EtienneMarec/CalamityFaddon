@@ -19,7 +19,7 @@
 }}
 }}
 
-'''Jewel Core''' is a Godseeker Mode [[Combat coverings|combat]] [[coverings|covering]]. It makes all attacks have a 20% chance to inflict [[Evercold]]. its obtainable by defeating the [[Esserwyrm]] [[Bosses|boss]]. 
+'''Jewel Core''' is a Godseeker Mode [[Combat Coverings|combat]] [[coverings|covering]]. It makes all attacks have a 20% chance to inflict [[Evercold]]. its obtainable by defeating the [[Esserwyrm]] [[Bosses|boss]]. 
 
 == Notes ==
 Due to low debuff chance and duration this covering works the best on fast-attacking weapons

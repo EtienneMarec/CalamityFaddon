@@ -76,7 +76,7 @@ The '''1.2.0.004''' update added an icon for the mod and made several reworks an
 *[[Profaned Core]] and [[Profaned Shard]]'s tooltips now specify that they must be used at day.
 *Nerfed [[Purge Guzzler]]'s damage from 100 to 88.
 *Decreased [[Seraph Tracers]]' wing time from 180 to 160.
-*Decreased [[Silva Armor]]'s health boost from 300 to 200, and removed its critical strike chance boosts.
+*Decreased [[Silva armor|Silva Armor]]'s health boost from 300 to 200, and removed its critical strike chance boosts.
 *Decreased [[Silva Helm]]'s damage and critical strike chance boosts from 18% to 15%.
 *Nerfed [[Soul Harvester]]'s damage from 101 to 93.
 *Decreased [[Tarragon Breastplate]]'s health boost from 150 to 100.

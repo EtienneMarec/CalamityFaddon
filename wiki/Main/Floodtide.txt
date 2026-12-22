@@ -30,7 +30,7 @@ The '''Floodtide''' is a craftable [[Hardmode]] [[broadsword]] that auto-swings.
 {{recipes|ingredient={{PAGENAME}}}}
 
 == Notes ==
-*This item will only be caught with a 1/25 (4%) chance when fishing with between 60 and 160 [[fishing power]] and having the [[Gills]] [[buff]].
+*This item will only be caught with a 1/25 (4%) chance when fishing with between 60 and 160 [[Fishing Power|fishing power]] and having the [[Gills]] [[buff]].
 
 == Trivia ==
 *The weapon's design is partially based on [[wikipedia:The Great Wave off Kanagawa|The Great Wave off Kanagawa]], a famous Japanese painting depicting a massive wave.

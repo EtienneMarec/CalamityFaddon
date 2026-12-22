@@ -47,7 +47,7 @@ Defeating Kulu-Yharon-Ku will provide the player with extreme guilt over killing
 Kulu-Yharon-Ku does not spawn on his own, and requires the player to wait in a desert until Eric André's voice is heard. As soon as it happens, one has to throw [[Genesis]] on the floor, prompting Kulu-Yharon-Ku to spawn and approach the location of the player's residence at an alarming rate.
 
 == Behavior ==
-Kulu-Yharon-Ku will evade and ignore all attempts at hitting him, making all weapons but a large amount of [[Chlorophyte Bullets]] ineffective.
+Kulu-Yharon-Ku will evade and ignore all attempts at hitting him, making all weapons but a large amount of [[Chlorophyte Bullet|Chlorophyte Bullets]] ineffective.
 
 === Attacks ===
 Kulu-Ya-Ku runs at the player with [[Genesis]] in his arms, dealing an instant death upon touch through the sheer amount of [[Auric Tesla Bar|Auric Tesla Bars]] required to have a chance at obtaining [[Genesis]]. If the player successfully dodges any of his attacks, for example through the [[Hallowed set|Hallowed set's]] set bonus, they are instead sent to the Bird Dimension, where they contract hepatitis c

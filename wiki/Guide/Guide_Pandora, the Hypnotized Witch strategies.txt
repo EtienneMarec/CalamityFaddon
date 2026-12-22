@@ -8,7 +8,7 @@ Pandora teleports near the player to attack and covers the screen with walls of 
 * [[Campfire]]s, [[Heart Lantern]]s and [[Honey]]. Something against [[Daybroken]], [[Shadowflame]] and the Marked debuff helps.
 
 == Gearing Up ==
-* Early Hardmode gear, such as for the [[Mechanical bosses]]: fast wings and a dash.
+* Early Hardmode gear, such as for the [[Mechanical Bosses|Mechanical bosses]]: fast wings and a dash.
 * Homing weapons do well, as she keeps teleporting.
 
 == The Fight ==

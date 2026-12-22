@@ -338,7 +338,7 @@ The '''1.1.7.901''' update added the [[Astral Meteor]] minibiome, along with its
 *[[World Feeder]]s can now drop [[Fetid Essence]]s. <!---Same chance as Devourers--->
 
 === Items ===
-*Increased the speed of magic [[Ataxia armor]]'s healing orbs.
+*Increased the speed of magic [[Ataxia Armor|Ataxia armor]]'s healing orbs.
 *[[Aureate Wings]], [[Discordian Wings]], [[Drew's Wings]], [[Elysian Tracers]], [[Elysian Wings]], [[Seraph Tracers]], [[Skyline Wings]], [[Soul of Cryogen]], [[Starlight Wings]], [[Tarragon Wings]], and [[Xeroc Wings]] no longer produce dust while flying.
 *Decreased [[Bloody Worm Tooth]]'s base damage reduction boost from 7% to 6%, and its boost when under 50% health from 14% to 12%.
 *[[Calamitous Essence]]s are now larger and no longer slowly fall.
@@ -374,7 +374,7 @@ The '''1.1.7.901''' update added the [[Astral Meteor]] minibiome, along with its
 **Aerospec Helm now only provides a boost to melee damage instead of all damage types.
 **Set bonus now provides boosts to critical strike chances as health lowers.
 **Changed the amounts of health needed for certain bonuses to activate.
-*[[Ataxia armor]] changes:
+*[[Ataxia Armor|Ataxia armor]] changes:
 **Set bonus now activates at different health values.
 **Set bonus now provides critical strike chance boosts for each helmet's respective damage type (except summoner) as health lowers.
 **Magic Ataxia armor's set bonus no longer increases mana usage as health lowers.

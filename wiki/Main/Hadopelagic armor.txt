@@ -50,7 +50,7 @@ The full set also possesses "armored plates" that [[Damage Reduction#Alternative
 {{Recipes|ingredient=Hadopelagic Helmet/Hadopelagic Body Armor/Hadopelagic Greaves|view=infobox}}
 
 == Notes ==
-* The damage reduction provided by the set bonus' plates is calculated separately from typical damage reduction. As a result, it is not affected by the Calamity Mod's [[Vanilla Changes#Defense and DR|DR scaling system]].
+* The damage reduction provided by the set bonus' plates is calculated separately from typical damage reduction. As a result, it is not affected by the Calamity Mod's [[Vanilla changes#Defense and DR|DR scaling system]].
 {{Master Template Equipables
 |show-main=yes
 |show-armor=yes

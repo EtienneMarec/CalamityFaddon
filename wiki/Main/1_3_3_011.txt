@@ -147,10 +147,10 @@ The '''1.3.3.011''' update added the [[Great Sand Shark]] [[mini boss]] along wi
 *Resprited [[Music Box (Calamitas)]], [[Music Box (DoG Phase 1)]], [[Music Box (Polterghast)]], and [[Storm Weaver Trophy]] (item).
 
 ==== Bosses and Enemies ====
-*Resprited [[Bobbit Worm]], [[Dank Creeper]], [[Eidolon Wyrm (adult)]], [[Eidolon Wyrm (juvenile)]], [[Moray Eel]], armored [[Stasis Probe]], naked Stasis Probe, and Storm Weaver.
+*Resprited [[Bobbit Worm]], [[Dank Creeper]], [[Eidolon Wyrm (Adult)|Eidolon Wyrm (adult)]], [[Eidolon Wyrm (Juvenile)|Eidolon Wyrm (juvenile)]], [[Moray Eel]], armored [[Stasis Probe]], naked Stasis Probe, and Storm Weaver.
 
 ==== Other ====
-*Resprited [[Fox Pet (buff)]].
+*Resprited [[Fox Pet (Buff)|Fox Pet (buff)]].
 *Resprited Frost Mist, Treble Clefs, and Water Spears spawned by The Siren and Siren Lure minion.
 *Resprited [[Astral Ore]] tile.
 

@@ -21,7 +21,7 @@
 | element2 = Holy
 }}
 
-The '''Sylvan Slasher''' is a Godseeker Mode [[rogue weapon]] that is bought from the [[Bandit]] for {{pc|5}} after [[Providence, the Profaned Goddess]] has been defeated. When used, it creates a small barrage of slashes at the cursor's position that are visually similar to the [[Arkhalis]]. [[Rogue stealth]] builds up with each slash that hits an enemy, at a rate of 50 stealth per second. When striking enemies, sword waves have a chance to be released, which travel opposite to the player's direction relative to the cursor.
+The '''Sylvan Slasher''' is a Godseeker Mode [[rogue weapon]] that is bought from the [[Bandit]] for {{pc|5}} after [[Providence, the Profaned Goddess]] has been defeated. When used, it creates a small barrage of slashes at the cursor's position that are visually similar to the [[Arkhalis]]. [[Rogue Stealth|Rogue stealth]] builds up with each slash that hits an enemy, at a rate of 50 stealth per second. When striking enemies, sword waves have a chance to be released, which travel opposite to the player's direction relative to the cursor.
 
 The weapon does not consume stealth and does not have a [[stealth strike]] effect.
 

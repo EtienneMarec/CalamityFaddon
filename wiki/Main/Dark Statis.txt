@@ -37,7 +37,7 @@ Dark Statis continuously pursues the player by floating towards them, speeding u
 Dark Statis is damageable as long as the player's cursor is on him. Killing Dark Statis will cause a colossal explosion similar to [[XF-09 Ares]]' Gauss Nuke. If the player's cursor isn't on Dark Statis, he will still be able to block enemy projectiles without being damaged.
 
 == Notes ==
-*Dark Statis' charge also ignores reactive [[damage reduction]].
+*Dark Statis' charge also ignores reactive [[Damage Reduction|damage reduction]].
 Dark Statis' position at all times is determined by his position relative to the world, meaning he persists in the same [[subworld]] even when the player teleports to another one. Entering a different subworld cancels Statis' charge if he was preparing.
 
 == Trivia ==

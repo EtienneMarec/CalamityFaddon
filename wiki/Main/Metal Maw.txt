@@ -16,7 +16,7 @@
 | vulnerable2 = Fire
 }}'''Metal Maws''' are [[Hardmode]] [[Enemies#Boss Servants|boss servant]] [[enemies]] that are spawned by [[The Wall of Bronze]].
 ==Behavior==
-Metal Maws will chase after the player similarly to most flying enemies. In [[Expert mode|Expert Mode]] and above, Metal Maws will launch bouncing {{item|Plasma Fireball|link=|ext=gif}}s.
+Metal Maws will chase after the player similarly to most flying enemies. In [[Expert Mode|Expert Mode]] and above, Metal Maws will launch bouncing {{item|Plasma Fireball|link=|ext=gif}}s.
 ==Notes==
 *Metal Maws will always drop at least one [[tgc:Heart|Heart]].
 {{-}}{{Master Template Characters

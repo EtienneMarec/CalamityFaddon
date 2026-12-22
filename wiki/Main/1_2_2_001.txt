@@ -142,7 +142,7 @@ The '''1.2.2.001''' update gave [[The Devourer of Gods]] a second phase and adde
 *[[Abaddon]] now has an equipped sprite.
 *Adjusted the color of the stars created by [[Astral Staff]] and [[Astral armor]].
 *Lowered the range it takes for [[Astral Blaster]]'s projectile to start homing in on a target.
-*Lessened the damage reduction penalty inflicted by [[Ataxia armor]]'s set bonus.
+*Lessened the damage reduction penalty inflicted by [[Ataxia Armor|Ataxia armor]]'s set bonus.
 *Renamed Gamma Fusillade to [[Biofusillade]].
 *[[Crimsaber]] can no longer spawn projectiles upon striking The Destroyer's body segments.
 *Renamed Lacerator to [[Not Viable]].

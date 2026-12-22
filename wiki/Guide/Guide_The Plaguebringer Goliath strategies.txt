@@ -10,7 +10,7 @@ When making an arena, a large box is preferred over a long track-like arena, as 
 === Armor ===
 *[[Hydrothermic armor]] is an all around great option for all classes because of its various buffs to many things vanilla armors don't cover, such as max life and the set bonuses.
 **It also reduces damage taken from the [[Plague]] debuff.
-*For melee players, [[Beetle armor]] can be utilized for more [[damage reduction]], although Calamity nerfs the reduction of the beetles from 45% to 30%.
+*For melee players, [[Beetle armor]] can be utilized for more [[Damage Reduction|damage reduction]], although Calamity nerfs the reduction of the beetles from 45% to 30%.
 **See the [[vanilla changes]] for more details.
 *For rangers, [[Plague Reaper armor]] is a good alternative due to the set bonus attack, which can easily shred the Plaguebringer Goliath when used well.
 **[[Shroomite armor]] can also be used in tandem with the [[Hoverboard]] if the player prefers the slightly increased defense.

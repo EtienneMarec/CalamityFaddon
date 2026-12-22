@@ -147,7 +147,7 @@ Effects inherited from Bloodflare armor:
 **The fireballs have a 50% chance to inflict [[On Fire!]] for 5 seconds and deal 50% of the damage of the attack that summoned them, though they are softcapped at 120 damage.
 **Fireballs are only generated from enemies that have a damage stat of 5 or higher, with the exception of enemies spawned from statues.
 Effects inherited from Silva armor:
-* If the wearer is reduced to 0 HP, they will receive the [[Silva Immunity]] [[buff]], which makes them [[Death Prevention|unable to die]] for 10 seconds.
+* If the wearer is reduced to 0 HP, they will receive the [[Silva Immunity]] [[buff]], which makes them [[Death prevention|unable to die]] for 10 seconds.
 **This effect only triggers once per life.
 **Taking further damage cannot reduce the wearer below 1 HP.
 **If the wearer is under the effects of the [[Draconic Surge]] buff when this activates, they will be healed to half health.
@@ -171,7 +171,7 @@ Effects inherited from Bloodflare armor:
 *If the player is at 90% of their life or above, they will gain 10% increased minion damage.
 *If they are at 50% of their life or below, they will gain 20 defense and +3 life regen.
 Effects inherited from Silva armor:
-*If the wearer is reduced to 0 HP, they will receive the [[Silva Immunity]] [[buff]], which makes them [[Death Prevention|unable to die]] for 8 seconds.
+*If the wearer is reduced to 0 HP, they will receive the [[Silva Immunity]] [[buff]], which makes them [[Death prevention|unable to die]] for 8 seconds.
 **This effect only triggers once per life.
 **Taking further damage cannot reduce the wearer below 1 HP.
 **If the wearer is under the effects of the [[Draconic Surge]] buff when this activates, they will be healed to half health.

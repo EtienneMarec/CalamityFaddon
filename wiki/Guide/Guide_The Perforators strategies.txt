@@ -84,7 +84,7 @@ In Revengeance Mode, the hive will retain its previous abilities and will gain t
 In [[Death Mode]], the hive shoots more often, is more aggressive and will hover closer to you if more than one worm is alive. It is more important in this mode that you target the worms to avoid interception by the hive. The worms also have more segments that are larger.
 
 == General Tips ==
-*The [[Marked Magnum]] and its [[Marked]] debuff will help you deal increased damage to the hive due its ability to reduce enemy [[damage reduction]].
+*The [[Marked Magnum]] and its [[Marked]] debuff will help you deal increased damage to the hive due its ability to reduce enemy [[Damage Reduction|damage reduction]].
 
 {{Guides
 | show-main = yes

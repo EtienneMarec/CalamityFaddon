@@ -53,7 +53,7 @@ An asterisk (*) after a parameter type indicates that the function accepts multi
 |-
 | MakeHeatImmune || (bool) Whether the player is now heat immune. || (Player) The player to make heat immune.
 |-
-| SetDamageReduction || (float) The NPC's old [[damage reduction]]. 0.1f = 10%, 0.5f = 50%. || (int) The ID of the NPC whose dr is being modified<br/>(float) The new dr for the NPC.
+| SetDamageReduction || (float) The NPC's old [[Damage Reduction|damage reduction]]. 0.1f = 10%, 0.5f = 50%. || (int) The ID of the NPC whose dr is being modified<br/>(float) The new dr for the NPC.
 |-
 | BossHealthBarVisible || (bool) Whether Calamity's [[Boss Health Bar]] is visible. || None.
 |-

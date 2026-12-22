@@ -337,7 +337,7 @@ Calamity removes the buff slot limit, allowing the concurrent infliction of far 
 |-
 |{{item|Concoction Cooldown}}
 |[[Permafrost's Concoction]]
-|The [[Death Prevention|revive]] effect from Permafrost's Concoction cannot trigger for 3 minutes.
+|The [[Death prevention|revive]] effect from Permafrost's Concoction cannot trigger for 3 minutes.
 |Revive is recharging
 |-
 |{{item|Divine Recharge}}

@@ -130,7 +130,7 @@
 !style="padding: 0.2em 0.5em" | Transport Tools
 |style="padding: 0.2em 0.5em" | {{na}}
 |-
-!style="padding: 0.2em 0.5em" | [[Fishing Poles]]
+!style="padding: 0.2em 0.5em" | [[Fishing poles|Fishing Poles]]
 |style="padding: 0.2em 0.5em" | {{item|Bloodflare Rod}}
 |-
 !style="padding: 0.2em 0.5em" | Other Tools
@@ -243,7 +243,7 @@
 |style="padding: 0.2em 0.5em" | [[File:Apocalyptic Slime Statue (placed).png]] {{item|Apocalyptic Slime Statue}}{{•}}{{item|Luminous Altar}}
 |-
 
-!style="padding: 0.2em 0.5em" | [[Crafting Stations]]
+!style="padding: 0.2em 0.5em" | [[Crafting stations|Crafting Stations]]
 |style="padding: 0.2em 0.5em" | [[File:Entropic Refiner (placed).png]] {{item|Entropic Refiner}}{{•}}[[File:Scroll Press (placed).png]] {{item|Scroll Press}}
 |-
 

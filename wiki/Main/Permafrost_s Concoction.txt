@@ -17,7 +17,7 @@
 | hardmode = yes
 }}
 
-'''Permafrost's Concoction''' is a [[Hardmode]] [[covering]] that is sold by the [[Archmage]] [[NPC]] for {{gc|36}}. It increases the wearer's maximum [[mana]] by 50, decreases mana cost by 15%, and grants life regen that increases as the wearer's health lowers, with a significant bonus if the player is afflicted with the [[Poisoned]], [[On Fire!]] or [[Brimstone Flames]] [[debuff]]s. If the player takes fatal damage while this covering is equipped, they will be [[Death Prevention|revived]] for 30% of their max health instead of dying. However, they are also inflicted with '''Encased''' upon reviving, trapping them in a defensive block of ice for 3 seconds and potentially leaving themselves open to further attacks. The revive effect has a 3-minute cooldown.
+'''Permafrost's Concoction''' is a [[Hardmode]] [[covering]] that is sold by the [[Archmage]] [[NPC]] for {{gc|36}}. It increases the wearer's maximum [[mana]] by 50, decreases mana cost by 15%, and grants life regen that increases as the wearer's health lowers, with a significant bonus if the player is afflicted with the [[Poisoned]], [[On Fire!]] or [[Brimstone Flames]] [[debuff]]s. If the player takes fatal damage while this covering is equipped, they will be [[Death prevention|revived]] for 30% of their max health instead of dying. However, they are also inflicted with '''Encased''' upon reviving, trapping them in a defensive block of ice for 3 seconds and potentially leaving themselves open to further attacks. The revive effect has a 3-minute cooldown.
 
 == Crafting ==
 === Used in ===

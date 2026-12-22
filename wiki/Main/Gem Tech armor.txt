@@ -23,7 +23,7 @@ Most of the stats provided by the Gem Tech armor are from the set bonus effect. 
 *The {{item|Violet Gem|link=|mode=image}} {{color|Violet Gem|#C83AD1}} increases magic damage by 50%, magic critical strike chance by 16%, and maximum mana by 100. Holding any item that is not a magic weapon grants the player increased mana regeneration by 8.
 *The {{item|Blue Gem|link=|mode=image}} {{color|Blue Gem|#2577CE}} increases summon damage by 72% and minion slots by 4. It also reduces the [[Vanilla changes#Minions|summon damage penalty]] from -50% damage to -25% damage.
 *The {{item|Red Gem|link=|mode=image}} {{color|Red Gem|#E01800}} increases Spy damage by 50%, Spy critical strike chance by 16%, and maximum [[Spy stealth]] by 130. Using any item that is not a Spy weapon will not consume stealth.
-*The {{item|Pink Gem|link=|mode=image}} {{color|Pink Gem|#FF73CE}} increases [[defense]] by 75, [[damage reduction]] by 12%, life regeneration by 2, movement speed by 40%, and jump speed by 8%.
+*The {{item|Pink Gem|link=|mode=image}} {{color|Pink Gem|#FF73CE}} increases [[defense]] by 75, [[Damage Reduction|damage reduction]] by 12%, life regeneration by 2, movement speed by 40%, and jump speed by 8%.
 
 When all gems are present, any hit increases life regeneration by 2 for 8 seconds. If the player switches to another class while this buff is active, the player's life regeneration is further increased by 1 for 2.5 seconds.
 

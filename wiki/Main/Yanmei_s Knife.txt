@@ -23,7 +23,7 @@
 | element2 = slash
 }}
 
-'''Yanmei's Knife''' is a craftable [[Hardmode]] [[classless weapon]]. When swung, a short-ranged green slash appears in front of the player towards the mouse cursor. After the swing, the player is temporarily unable to use the item for three seconds. Striking a [[boss]] or its servants causes the user to gain the '''Kami Injection''' [[buff]] while the target is inflicted with the '''Kami Flu''' [[debuff]]. Kami Injection grants the player 15% movement speed and damage, while Kami Flu reduces the enemy’s [[damage reduction]] by 20% and depletes 125 health per second. Players with the Kami Injection will trail green afterimages, while targets that are inflicted with the Kami Flu debuff will emit a green glow.
+'''Yanmei's Knife''' is a craftable [[Hardmode]] [[classless weapon]]. When swung, a short-ranged green slash appears in front of the player towards the mouse cursor. After the swing, the player is temporarily unable to use the item for three seconds. Striking a [[boss]] or its servants causes the user to gain the '''Kami Injection''' [[buff]] while the target is inflicted with the '''Kami Flu''' [[debuff]]. Kami Injection grants the player 15% movement speed and damage, while Kami Flu reduces the enemy’s [[Damage Reduction|damage reduction]] by 20% and depletes 125 health per second. Players with the Kami Injection will trail green afterimages, while targets that are inflicted with the Kami Flu debuff will emit a green glow.
 
 {{Modifier|none}}
 

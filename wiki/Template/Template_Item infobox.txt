@@ -88,7 +88,7 @@
 			-->}}<!--
 			-->{{#if:{{{fish|}}}|<!-- 
 				--><tr><!-- 
-					--><th>[[Fishing power]]</th><!-- 
+					--><th>[[Fishing Power|Fishing power]]</th><!-- 
 					--><td>{{{fish|}}}%</td><!--  
 				--></tr><!--
 			-->}}<!--  

@@ -15,7 +15,7 @@
 }}
 {{summoned|Baby Ghost Bell (Pet)|type=light pet}}
 
-The '''Rusted Jingle Bell''' is a [[light pet]] summoning item dropped from [[Baby Ghost Bell]]s when hit with a [[Bug Net]] or rarely by [[fishing]] in the [[Sunken Sea]]. It summons a Baby Ghost Bell to follow the player and provide a moderate amount of light while underwater. 
+The '''Rusted Jingle Bell''' is a [[Light Pet|light pet]] summoning item dropped from [[Baby Ghost Bell]]s when hit with a [[Bug Net]] or rarely by [[fishing]] in the [[Sunken Sea]]. It summons a Baby Ghost Bell to follow the player and provide a moderate amount of light while underwater. 
 
 {{-}}
 {{Master Template Tools

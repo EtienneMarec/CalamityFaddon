@@ -72,7 +72,7 @@ The '''1.1.7.941''' update changed the [[Pumpkin Moon]] and [[Frost Moon]] event
 *[[God Slayer Helm]] now uses 8 Endothermic Energies and Nightmare Fuels in its recipe.
 *[[God Slayer Leggings]] now use 9 Endothermic Energies and Nightmare Fuels in their recipe.
 *[[Shadowspec Bar]]s now use 3 Endothermic Energies and Nightmare Fuels in their recipe.
-*[[Silva Armor]] now uses 16 Endothermic Energies and Nightmare Fuels in its recipe.
+*[[Silva armor|Silva Armor]] now uses 16 Endothermic Energies and Nightmare Fuels in its recipe.
 *[[Silva Helmet]] now uses 14 Endothermic Energies and Nightmare Fuels in its recipe.
 *[[Silva Leggings]] now use 15 Endothermic Energies and Nightmare Fuels in their recipe.
 *[[Subsuming Vortex]] now uses 10 Endothermic Energies and Nightmare Fuels in its recipe.

@@ -297,7 +297,7 @@ The '''1.2.4.002''' update made a lot of changes to vanilla bosses in Calamity's
 *Fixed a sheeting error on [[Brimstone Elemental]].
 *Fixed a sheeting error on [[Xeroc Wings]].
 *Fixed a bug with Calamity's dashing coverings which prevented the player from dashing again if they held the movement key down after dashing.
-*Fixed a bug where the [[damage reduction]] cap wasn't taking certain [[coverings]] and [[Buffs]] into account.
+*Fixed a bug where the [[Damage Reduction|damage reduction]] cap wasn't taking certain [[coverings]] and [[Buffs]] into account.
 *Fixed a bug where Perforator worms would sometimes attach heads to each other.
 {{-}}
 {{Versions

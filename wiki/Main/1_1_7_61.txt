@@ -85,7 +85,7 @@ The '''1.1.7.61''' update added a new [[boss servant]] known as [[Soul Seeker]]s
 *[[Plague]] now lowers defense by 8 instead of 4, and reduces movement speed by 15% instead of 10%.
 
 === Resprites ===
-*Resprited [[Statigel Armor]], [[Statigel Greaves]], and [[Statigel Helm]].
+*Resprited [[Statigel armor|Statigel Armor]], [[Statigel Greaves]], and [[Statigel Helm]].
 *Resprited [[Pestilent Defiler]].
 *Resprited [[Unholy Essence]].
 

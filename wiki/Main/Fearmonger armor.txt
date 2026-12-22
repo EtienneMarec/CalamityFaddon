@@ -53,7 +53,7 @@ The full set grants the following stats and bonuses (this includes the set bonus
 }}
 
 == Tips ==
-*This armor has greater survivability than [[Crimson armor]] due to its boosts to life regen, [[damage reduction]], and its immense [[defense]].
+*This armor has greater survivability than [[Crimson armor]] due to its boosts to life regen, [[Damage Reduction|damage reduction]], and its immense [[defense]].
 
 {{-}}
 {{Master Template Equipables

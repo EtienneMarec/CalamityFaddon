@@ -1,5 +1,5 @@
 {|class="terraria navbox mw-collapsible mw-collapsed" style="width:80%; margin: auto"
-!style="font-size:120%" | {{navbar/left|Calamity: Tales of the Aquatic}} <small>{{item|Calamity: Tales of the Aquatic|image=Calamity_Aquatic.png|size=60px|link=Community_modifications#Calamity:_Tales_of_the_Aquatic}} addon content {{tota}}</small> {{navbar/right}}
+!style="font-size:120%" | {{navbar/left|Ctota}} <small>{{item|Calamity: Tales of the Aquatic|image=Calamity_Aquatic.png|size=60px|link=Community_modifications#Calamity:_Tales_of_the_Aquatic}} addon content {{tota}}</small> {{navbar/right}}
 |-
  
 |
@@ -141,7 +141,7 @@
 |-
 
 !style="padding: 0.2em 0.5em" rowspan=2 | [[Furniture]]
-!style="padding: 0.2em 0.5em" | [[Crafting Stations]]
+!style="padding: 0.2em 0.5em" | [[Crafting stations|Crafting Stations]]
 |style="padding: 0.2em 0.5em" | {{item|Aquatic Hypercomputer}}
 |-
 

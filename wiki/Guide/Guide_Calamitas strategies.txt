@@ -15,13 +15,13 @@ Strong vertical mobility is a great asset for this fight as well as good horizon
 *[[Titanium armor]] is an all-around decent option for Melee, Ranged, and Mages due to its high survivability from [[Shadow Dodge]].
 *[[Frost armor]] is a decent option for Melee and Ranged players.
 *[[Forbidden armor]] is a decent option for Mage and Summoner players.
-*[[Hallowed armor]] and [[Chlorophyte armor]] can be utilized for their good all-around stats.
+*[[Hallowed armor]] and [[Chlorophyte Armor|Chlorophyte armor]] can be utilized for their good all-around stats.
 *[[Spider armor]] is generally preferred for Summoners due to the high damage bonuses for minions.
 *[[Titan Heart armor]] is considered the best option for Rogue, specially if using [[rogue|stealth]].
 **[[Forbidden Circlet]] is also a decent option for rogue players that don't use stealth strikes much and prefer faster attacking.
 *[[Daedalus armor]] is another well-rounded armor set for all classes.
 *[[Mollusk armor]] can be used for its great amount of stats at the cost of movement speed.
-*[[Squire armor]], [[Monk armor]], [[Huntress armor]] and [[Apprentice armor]] are also decent mixed class or summoner options as well.
+*[[Squire armor]], [[Monk armor]], [[Huntress armor]] and [[Apprentice Armor|Apprentice armor]] are also decent mixed class or summoner options as well.
 
 === Accessories ===
 
@@ -128,7 +128,7 @@ Strong vertical mobility is a great asset for this fight as well as good horizon
 ***Its stealth can massively increase its damage, although its very risky to use.
 **[[Nebula armor]] for Mage
 **Its nebula boosters can provide very useful stat buffs and regeneration which are very helpful.
-**[[Stardust armor]] for Summoner
+**[[Stardust Armor|Stardust armor]] for Summoner
 **[[Empyrean armor]] for Rogue
 
 === Accessories ===

@@ -37,7 +37,7 @@ increased speed, damage and immunity time after getting damaged
 {{summoned|type=minion|Blood Demon}}
 {{summoned|type=minion|Flesh Demon}}
 
-'''Edgeterrence''' is a Post-[[Hydrabots Invasion]] [[Combat coverings|combat]] [[coverings|covering]]. It grants the following bonuses:
+'''Edgeterrence''' is a Post-[[Hydrabots Invasion]] [[Combat Coverings|combat]] [[coverings|covering]]. It grants the following bonuses:
 
 * 50 defence
 * 100% more damage

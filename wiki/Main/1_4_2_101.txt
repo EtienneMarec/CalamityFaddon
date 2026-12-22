@@ -205,11 +205,11 @@ The '''1.4.2.101''' update added a new set of items known as [[Rare item variant
 **[[Daedalus Hat]] now increases mana by 50.
 **[[God Slayer Visage]] now increases mana by 100 instead of the [[God Slayer Chestplate]] increasing it by 60.
 **[[Reaver Mask]] now increases mana by 75.
-**[[Silva Masked Cap]] now increases mana by 100 instead of [[Silva Armor]] increasing it by 80.
+**[[Silva Masked Cap]] now increases mana by 100 instead of [[Silva armor|Silva Armor]] increasing it by 80.
 **[[Statigel Cap]] now increases mana by 30.
 **[[Tarragon Mask]] now increases mana by 100 instead of the [[Tarragon Breastplate]] increasing it by 40.
 **[[Xeroc Plate Mail]] no longer increases mana by 20.
-*Magic [[Ataxia armor]]'s orbs now deal 125% of the original projectile's damage instead of 150%, but now have an extra update.
+*Magic [[Ataxia Armor|Ataxia armor]]'s orbs now deal 125% of the original projectile's damage instead of 150%, but now have an extra update.
 *Changed the words "Max Mana" on [[Ataxia Mask]]'s tooltip to be lowercase.
 *Auric Tesla and [[Silva armor]]'s set bonuses no longer provide damage reduction.
 *Simplied [[Birb Pheromones]]' tooltip.

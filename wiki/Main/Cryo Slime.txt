@@ -29,7 +29,7 @@
 | resistant2 = Holy
 }}
 
-The '''Cryo Slime''' is a [[Hardmode]] [[slime]] which spawns in the [[Cavern]] layer after the player has defeated [[Cryogen]] and two [[mechanical bosses]]. They exist as an alternative way to obtain [[Cryonic Ore]] aside from mining it.
+The '''Cryo Slime''' is a [[Hardmode]] [[slime]] which spawns in the [[Cavern]] layer after the player has defeated [[Cryogen]] and two [[Mechanical Bosses|mechanical bosses]]. They exist as an alternative way to obtain [[Cryonic Ore]] aside from mining it.
 {{-}}
 
 ==Trivia ==

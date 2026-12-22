@@ -789,7 +789,7 @@ The '''1.4.1.001''' update rebalanced various aspects of the mod, with some focu
 **Removed magic set's critical strike chance boost it granted during Silva Invulnerability.
 **Nerfed the damage boost that the Spy set bonus grants to Spy projectile critical hits from 350% to 300%.
 **Moved [[Silva Helmet]]'s summon damage boost to its summon set bonus, buffed it from 13% to 75%, and reworded its description to say it boosts "minion damage" instead of "summon damage".
-**Nerfed [[Silva Armor]]'s critical strike chance boost from 10% to 8%.
+**Nerfed [[Silva armor|Silva Armor]]'s critical strike chance boost from 10% to 8%.
 **Nerfed [[Silva Leggings]]' critical strike chance boost from 9% to 7%.
 *Moved [[Statigel Hood]]'s summon damage boost to its summon set bonus, buffed it from 10% to 18%, and reworded its description to say it boosts "minion damage" instead of "summon damage".
 *[[Tarragon armor]] changes:
@@ -1183,7 +1183,7 @@ The '''1.4.1.001''' update rebalanced various aspects of the mod, with some focu
 *Resprited [[Bladecrest Oathsword]], [[Blossom Flux]], Celestus, Contagion, Cosmic Bolter, Dualpoon, Fabstaff, [[Hematemesis]], Holiday Halberd, [[Old Lord Oathsword]], Phangasm, Soma Prime, Terra Arrow, Terra Bullet, [[Terra Edge]], [[Terra Flameburster]], [[Terra Lance]], Terra Ray, [[Terra Shiv]], [[Terratomere]], Triploon.
 *Resprited [[Adrenaline Meter]] (buff).
 *Resprited Rage Meter border.
-*Resprited [[Armored Digger]], [[Eidolon Wyrm (adult)]], [[Eidolon Wyrm (juvenile)]], [[Mauler]].
+*Resprited [[Armored Digger]], [[Eidolon Wyrm (Adult)|Eidolon Wyrm (adult)]], [[Eidolon Wyrm (Juvenile)|Eidolon Wyrm (juvenile)]], [[Mauler]].
 *Resprited Brimstone Elemental's gores.
 *Resprited Jungle Dragon, Yharon's map icon.
 *Resprited Alluvion and Monsoon's Typhoon Arrows, Ark of the Cosmos and Galaxia's star, Astral Star, Blood Scythe, Blossom Flux's Arrows and Spore Bombs, Bolt Arrow, Celestus, Contagion's Arrow and Balls, Supreme Calamitas' Brimstone Fireblasts and Brimstone Giga Blasts, Terra Edge's beam, Terratomere's beam, Tradewinds' feather projectiles.

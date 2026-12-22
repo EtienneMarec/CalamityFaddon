@@ -331,7 +331,7 @@ The '''1.3.2.001''' update contained a large amount of balance changes to the mo
 *[[Rampart of Deities]] now requires 10 [[Divine Geode]]s in its recipe.
 *[[Scourge of the Cosmos]] now uses 10 Darksun Fragments in its recipe.
 *Added [[Shuriken]] recipe.
-*[[Silva Armor]] now requires 10 Darksun Fragments in its recipe.
+*[[Silva armor|Silva Armor]] now requires 10 Darksun Fragments in its recipe.
 *[[Silva Helm]] now requires 5 Darksun Fragments in its recipe.
 *[[Silva Leggings]] now require 7 Darksun Fragments in their recipe.
 *[[Starcore]] now requires 8 Astral Jelly, 4 [[Hallowed Bar]]s, and 15 Stardust in its recipe instead of 7 Hallowed Bars, 2 Living Shards, and 10 Stardust.

@@ -12,7 +12,7 @@ The '''1.2.3.007''' update reworked [[Providence, the Profaned God]]'s [[Profane
 *Added a second variant of the [[Aquatic Aberration]] which spawns naturally.
 *Added [[Ancient Ice Chunk]], [[Heavenly Gale]].
 *Added [[Supreme Bait Tackle Box Fishing Station]].
-*Added [[Ice Clasper (buff)]].
+*Added [[Ice Clasper (Buff)|Ice Clasper (buff)]].
 
 == Changes ==
 

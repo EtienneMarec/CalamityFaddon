@@ -28,13 +28,13 @@ The Agent will always provide the highest-tier item in the [[Harpoon]] line poss
 |Always available.
 |-
 |{{item|Portabulb}}
-|If any [[Mechanical bosses|mechanical boss]] has been defeated, and [[Plantera]] has not been defeated.
+|If any [[Mechanical Bosses|mechanical boss]] has been defeated, and [[Plantera]] has not been defeated.
 |-
 |{{item|Ocram's Razor}}
 |If the player has [[Draedon's Remote]] in their inventory.
 |-
 |{{item|Dualpoon}}
-|If all [[Mechanical bosses|mechanical bosses]] have been defeated.
+|If all [[Mechanical Bosses|mechanical bosses]] have been defeated.
 |-
 |{{item|Triploon}}
 |If [[Calamitas]] has been defeated.

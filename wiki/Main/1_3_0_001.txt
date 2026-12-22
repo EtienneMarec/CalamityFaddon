@@ -19,7 +19,7 @@ The '''1.3.0.001''' update added the [[Abyss]] and [[Sulphurous Sea]] biomes, al
 
 === Enemies ===
 *Added [[Aquatic Scourge]].
-*Added [[Aquatic Parasite]], [[Aquatic Seeker]], [[Aquatic Urchin]], [[Bloatfish]], [[Bobbit Worm]], [[Box Jellyfish]], [[Catfish]], [[Colossal Squid]], [[Cryon]], [[Cuttlefish]], [[Eidolon Wyrm (juvenile)]], [[Eidolon Wyrm (adult)]], [[Flounder]], [[Frogfish]], [[Giant Squid]], [[Gnasher]], [[Gulper Eel]], [[Impious Immolator]], [[Laserfish]], [[Mantis Shrimp]], [[Mauler]], [[Melter]], [[Moray Eel]], [[Oarfish]], [[Overloaded Soldier]], [[Pestilent Slime]], [[Phantom Debris]], [[Phantom Spirit|Phantom Spirit (angry)]], [[Phantom Spirit|Phantom Spirit (happy)]], [[Phantom Spirit|Phantom Spirit (sad)]], [[Plagueshell]], [[Reaper]], [[Sea Urchin]], [[Sunskater]], [[Viruling]], [[Viperfish]].
+*Added [[Aquatic Parasite]], [[Aquatic Seeker]], [[Aquatic Urchin]], [[Bloatfish]], [[Bobbit Worm]], [[Box Jellyfish]], [[Catfish]], [[Colossal Squid]], [[Cryon]], [[Cuttlefish]], [[Eidolon Wyrm (Juvenile)|Eidolon Wyrm (juvenile)]], [[Eidolon Wyrm (Adult)|Eidolon Wyrm (adult)]], [[Flounder]], [[Frogfish]], [[Giant Squid]], [[Gnasher]], [[Gulper Eel]], [[Impious Immolator]], [[Laserfish]], [[Mantis Shrimp]], [[Mauler]], [[Melter]], [[Moray Eel]], [[Oarfish]], [[Overloaded Soldier]], [[Pestilent Slime]], [[Phantom Debris]], [[Phantom Spirit|Phantom Spirit (angry)]], [[Phantom Spirit|Phantom Spirit (happy)]], [[Phantom Spirit|Phantom Spirit (sad)]], [[Plagueshell]], [[Reaper]], [[Sea Urchin]], [[Sunskater]], [[Viruling]], [[Viperfish]].
 
 === [[Block]]s, [[Wall]]s, and [[Furniture]] ===
 *Added [[Abyss Chest]] and [[Polterghast Trophy]].
@@ -251,7 +251,7 @@ The '''1.3.0.001''' update added the [[Abyss]] and [[Sulphurous Sea]] biomes, al
 === Armor and coverings ===
 *[[Alchemical Flask]]'s plague seekers now deal 25% damage instead of a base of 22.
 *Nerfed [[Angel Treads]]' run speed from 9.75 to 9.5.
-*[[Ataxia armor]] changes:
+*[[Ataxia Armor|Ataxia armor]] changes:
 **Ranged set's Chaos Flares now deal 25% damage instead of 50% and now have an extra update.
 **Throwing set's Chaos Flares now deal 25% damage instead of 80% and now have an extra update.
 **Melee set's Chaos Geysers now deal 25% damage instead of always dealing 60.

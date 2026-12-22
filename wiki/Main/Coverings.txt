@@ -1,8 +1,8 @@
 '''Coverings''' is a set of clothes people wear to stop them from getting cold outside and the defense items that reduce damage taken from [[enemies]] and most other damage sources. Coverings pieces are equipped by placing them in the coverings slots of the player's inventory. Coverings can also be placed in vanity slots to change the player's appearance without affecting stats. Coverings pieces are either crafted, purchased from [[NPCs]], or dropped from enemies.
 
-Each piece of covering has a [[defense]] statistic that reduces inflicted damage by half / {{expert|3/4}} its value, rounded up. For example, a full set of [[Wulfrum Coverings]] (Melee) provides a total of 9 defense, reducing damage by 5/{{expert|6}} points. [[Statigel Coverings]] (Ranged) grant a total of 25 defense, reducing damage by 13/{{expert|19}}, after having been rounded up. An attack cannot be reduced to zero; all attacks will always deal at least 1 damage (or 2 damage for a [[critical hit]]), regardless of the quality of a player's coverings.
+Each piece of covering has a [[defense]] statistic that reduces inflicted damage by half / {{expert|3/4}} its value, rounded up. For example, a full set of [[Wulfrum armor|Wulfrum Coverings]] (Melee) provides a total of 9 defense, reducing damage by 5/{{expert|6}} points. [[Statigel armor|Statigel Coverings]] (Ranged) grant a total of 25 defense, reducing damage by 13/{{expert|19}}, after having been rounded up. An attack cannot be reduced to zero; all attacks will always deal at least 1 damage (or 2 damage for a [[critical hit]]), regardless of the quality of a player's coverings.
 
-In addition to the defense provided by individual covering pieces, most covering types provide a '''Set Bonus'''<!-- bolded because the page [[Set Bonus]] redirects here and it's an important part of the coverings topic --> when all three pieces of the same covering type are worn simultaneously. For the basic [[Pre-Hardmode]] coverings, e.g. [[Wulfrum Coverings]], this is an additional defense bonus. More advanced or unique coverings can provide other specialized set bonuses (e.g., the [[Omega Blue coverings]] will summon 6 tentacles to attack enemies and heal the player).
+In addition to the defense provided by individual covering pieces, most covering types provide a '''Set Bonus'''<!-- bolded because the page [[Set Bonus]] redirects here and it's an important part of the coverings topic --> when all three pieces of the same covering type are worn simultaneously. For the basic [[Pre-Hardmode]] coverings, e.g. [[Wulfrum armor|Wulfrum Coverings]], this is an additional defense bonus. More advanced or unique coverings can provide other specialized set bonuses (e.g., the [[Omega Blue armor|Omega Blue coverings]] will summon 6 tentacles to attack enemies and heal the player).
 
 The Calamity Mod adds 28 new covering sets. 12 sets can be obtained [[Pre-Hardmode]], 11 sets in [[Hardmode]], and 10 sets Godseeker Mode. Most covering sets have 5 different helmets for each main class (Melee, Ranged, Mage, Summoner, and [[Spy]]), though four covering sets grant universal bonuses and twelve covering sets are class-specific. In addition, several covering sets are rebalanced or given new effects.
 ==Coverings Sets ==
@@ -59,7 +59,7 @@ The Calamity Mod adds 28 new covering sets. 12 sets can be obtained [[Pre-Hardmo
 *Crafted at {{item|Iron Anvil}}
 |-
 |[[File:Banana Clown coverings.png]]
-|[[Banana Clown coverings]]
+|[[Banana Clown armor|Banana Clown coverings]]
 | style="text-align:center" |<span style="display:none">0</span>2
 | style="text-align:center" |<span style="display:none">0</span>2
 | style="text-align:center" |<span style="display:none">0</span>2
@@ -73,7 +73,7 @@ The Calamity Mod adds 28 new covering sets. 12 sets can be obtained [[Pre-Hardmo
 | colspan="4" style="text-align:center" |{{item|Banana Clown}}
 |-
 |[[File:Wulfrum coverings.png]]
-|[[Wulfrum coverings]]
+|[[Wulfrum armor|Wulfrum coverings]]
 | style="text-align:center" |
 *3
 *2
@@ -109,7 +109,7 @@ The Calamity Mod adds 28 new covering sets. 12 sets can be obtained [[Pre-Hardmo
 *Crafted at {{item|Iron Anvil}}
 |-
 |[[File:Snow Ruffian coverings.png]]
-|[[Snow Ruffian coverings]]
+|[[Snow Ruffian armor|Snow Ruffian coverings]]
 | style="text-align:center" |<span style="display:none">0</span>1
 | style="text-align:center" | <span style="display:none">0</span>2
 | style="text-align:center" |<span style="display:none">0</span>1
@@ -129,7 +129,7 @@ The Calamity Mod adds 28 new covering sets. 12 sets can be obtained [[Pre-Hardmo
 *Crafted at {{item|Iron Anvil}}
 |-
 |[[File:Old Hunter coverings.png]]
-| [[Old Hunter coverings]]
+| [[Old Hunter armor|Old Hunter coverings]]
 | style="text-align:center" |<span style="display:none">0</span>2
 | style="text-align:center" |<span style="display:none">0</span>6
 | style="text-align:center" |<span style="display:none">0</span>4
@@ -149,7 +149,7 @@ The Calamity Mod adds 28 new covering sets. 12 sets can be obtained [[Pre-Hardmo
 *Crafted at {{item|Loom}}
 |-
 |[[File:Desert Prowler coverings.png]]
-|[[Desert Prowler coverings]]
+|[[Desert Prowler armor|Desert Prowler coverings]]
 | style="text-align:center" |<span style="display:none">0</span>1
 | style="text-align:center" |<span style="display:none">0</span>3
 | style="text-align:center" | <span style="display:none">0</span>2
@@ -168,7 +168,7 @@ The Calamity Mod adds 28 new covering sets. 12 sets can be obtained [[Pre-Hardmo
 *Crafted at {{item|Loom}}
 |-
 |[[File:Fearmonger coverings.png]]
-|[[Fearmonger coverings]]
+|[[Fearmonger armor|Fearmonger coverings]]
 | style="text-align:center" | <span style="display:none">0</span>2
 | style="text-align:center" | <span style="display:none">0</span>8
 | style="text-align:center" |<span style="display:none">0</span>6
@@ -185,7 +185,7 @@ The Calamity Mod adds 28 new covering sets. 12 sets can be obtained [[Pre-Hardmo
 |Dropped by enemies that touch [[Grimesand]] (10%)
 |-
 |[[File:Victide coverings.png]] [[File:Victide coverings female.png]]
-|[[Victide coverings]]
+|[[Victide armor|Victide coverings]]
 | style="text-align:center" |
 *4
 *3
@@ -222,7 +222,7 @@ The Calamity Mod adds 28 new covering sets. 12 sets can be obtained [[Pre-Hardmo
 *Crafted at {{item|Iron Anvil}}
 |-
 |[[File:Sulphurous coverings.png]]
-|[[Sulphurous coverings]]
+|[[Sulphurous armor|Sulphurous coverings]]
 | style="text-align:center" |<span style="display:none">0</span>5
 | style="text-align:center" |<span style="display:none">0</span>6
 | style="text-align:center" |<span style="display:none">0</span>5
@@ -244,7 +244,7 @@ The Calamity Mod adds 28 new covering sets. 12 sets can be obtained [[Pre-Hardmo
 *Crafted at {{item|Iron Anvil}}
 |-
 | [[File:Aerospec coverings.png]] [[File:Aerospec coverings female.png]]
-|[[Aerospec coverings]]
+|[[Aerospec armor|Aerospec coverings]]
 | style="text-align:center" |
 *7
 * 5
@@ -286,7 +286,7 @@ The Calamity Mod adds 28 new covering sets. 12 sets can be obtained [[Pre-Hardmo
 *Crafted at {{item|Sky Mill}}
 |-
 |[[File:Statigel coverings.png]]
-|[[Statigel coverings]]
+|[[Statigel armor|Statigel coverings]]
 | style="text-align:center" |
 *9
 *7
@@ -340,7 +340,7 @@ The Calamity Mod adds 28 new covering sets. 12 sets can be obtained [[Pre-Hardmo
 ! style="font-size:100%;" data-sort-type="number" |Vulnerabilities
 |-
 |[[File:Mollusk coverings.png]] [[File:Mollusk coverings female.png]]
-|[[Mollusk coverings]]
+|[[Mollusk armor|Mollusk coverings]]
 | style="text-align:center" |18
 | style="text-align:center" | <span style="display:none">0</span>22
 | style="text-align:center" |<span style="display:none">0</span>15
@@ -359,7 +359,7 @@ The Calamity Mod adds 28 new covering sets. 12 sets can be obtained [[Pre-Hardmo
 *Crafted at {{item|Iron Anvil}}
 |-
 |[[File:Titan Heart coverings.png]]
-|[[Titan Heart coverings]]
+|[[Titan Heart armor|Titan Heart coverings]]
 | style="text-align:center" |<span style="display:none">0</span>12
 | style="text-align:center" |<span style="display:none">0</span>17
 | style="text-align:center" |<span style="display:none">0</span>14
@@ -379,7 +379,7 @@ The Calamity Mod adds 28 new covering sets. 12 sets can be obtained [[Pre-Hardmo
 *Crafted at {{item|Iron Anvil}}
 |-
 |[[File:Daedalus coverings.png]] [[File:Daedalus coverings female.png]]
-|[[Daedalus coverings]]
+|[[Daedalus armor|Daedalus coverings]]
 | style="text-align:center" |
 * 21
 *9
@@ -418,7 +418,7 @@ The Calamity Mod adds 28 new covering sets. 12 sets can be obtained [[Pre-Hardmo
 *Crafted at {{item|Mythril Anvil}}
 |-
 |[[File:Brimflame coverings.png]]
-|[[Brimflame coverings]]
+|[[Brimflame armor|Brimflame coverings]]
 | style="text-align:center" |<span style="display:none">0</span>11
 | style="text-align:center" |<span style="display:none">0</span>15
 | style="text-align:center" |<span style="display:none">0</span>15
@@ -440,7 +440,7 @@ The Calamity Mod adds 28 new covering sets. 12 sets can be obtained [[Pre-Hardmo
 *Crafted at {{item|Mythril Anvil}}
 |-
 |[[File:Seashatter Coverings.png]]
-|[[Seashatter Coverings]]
+|[[Seashatter Armor|Seashatter Coverings]]
 | style="text-align:center" |<span style="display:none">0</span>20
 | style="text-align:center" |<span style="display:none">0</span>25
 | style="text-align:center" |<span style="display:none">0</span>15
@@ -458,7 +458,7 @@ The Calamity Mod adds 28 new covering sets. 12 sets can be obtained [[Pre-Hardmo
 *Crafted at {{item|Aquatic hypercomputer Vault}}
 |-
 | [[File:Fathom Swarmer coverings.png]]
-|[[Fathom Swarmer coverings]]
+|[[Fathom Swarmer armor|Fathom Swarmer coverings]]
 | style="text-align:center" |<span style="display:none">0</span>10
 | style="text-align:center" |<span style="display:none">0</span>22
 | style="text-align:center" | <span style="display:none">0</span>15
@@ -481,7 +481,7 @@ The Calamity Mod adds 28 new covering sets. 12 sets can be obtained [[Pre-Hardmo
 *Crafted at {{item|Mythril Anvil}}
 |-
 |[[File:Umbraphile coverings.png]]
-|[[Umbraphile coverings]]
+|[[Umbraphile armor|Umbraphile coverings]]
 | style="text-align:center" |<span style="display:none">0</span>8
 | style="text-align:center" |<span style="display:none">0</span>16
 | style="text-align:center" |<span style="display:none">0</span>12
@@ -501,7 +501,7 @@ The Calamity Mod adds 28 new covering sets. 12 sets can be obtained [[Pre-Hardmo
 *Crafted at {{item|Mythril Anvil}}
 |-
 | [[File:Reaver coverings.png]]
-|[[Reaver coverings]]
+|[[Reaver armor|Reaver coverings]]
 | style="text-align:center" |
 *30
 *13
@@ -533,7 +533,7 @@ The Calamity Mod adds 28 new covering sets. 12 sets can be obtained [[Pre-Hardmo
 *Crafted at {{item|Mythril Anvil}}
 |-
 |[[File:Prototype Coverings.png]]
-|[[Prototype Coverings]]
+|[[Prototype Armor|Prototype Coverings]]
 | style="text-align:center" |
 *14
 | style="text-align:center" |<span style="display:none">0</span>20
@@ -560,7 +560,7 @@ The Calamity Mod adds 28 new covering sets. 12 sets can be obtained [[Pre-Hardmo
 *Crafted at {{item|Aquatic hypercomputer Vault}}
 |-
 |[[File:Hydrothermic coverings.png]][[File:Hydrothermic coverings female.png]]
-| [[Hydrothermic coverings]]
+| [[Hydrothermic armor|Hydrothermic coverings]]
 | style="text-align:center" |
 *33
 *15
@@ -601,7 +601,7 @@ The Calamity Mod adds 28 new covering sets. 12 sets can be obtained [[Pre-Hardmo
 *Crafted at {{item|Mythril Anvil}}
 |-
 |[[File:Plague Reaper coverings.png]]
-|[[Plague Reaper coverings]]
+|[[Plague Reaper armor|Plague Reaper coverings]]
 | style="text-align:center" |9
 | style="text-align:center" |<span style="display:none">0</span>14
 | style="text-align:center" |11
@@ -621,7 +621,7 @@ The Calamity Mod adds 28 new covering sets. 12 sets can be obtained [[Pre-Hardmo
 *Crafted at {{item|Mythril Anvil}}
 |-
 |[[File:Plaguebringer coverings.png]]
-|[[Plaguebringer coverings]]
+|[[Plaguebringer armor|Plaguebringer coverings]]
 | style="text-align:center" |<span style="display:none">0</span>7
 | style="text-align:center" |<span style="display:none">0</span>17
 | style="text-align:center" |<span style="display:none">0</span>8
@@ -645,7 +645,7 @@ The Calamity Mod adds 28 new covering sets. 12 sets can be obtained [[Pre-Hardmo
 *Crafted at {{item|Mythril Anvil}}
 |-
 |[[File:Astral coverings.png]]
-|[[Astral coverings]]
+|[[Astral armor|Astral coverings]]
 | style="text-align:center" |17
 | style="text-align:center" |<span style="display:none">0</span>25
 | style="text-align:center" | 21
@@ -663,7 +663,7 @@ The Calamity Mod adds 28 new covering sets. 12 sets can be obtained [[Pre-Hardmo
 *Crafted at {{item|Ancient Manipulator}}
 |-
 |[[File:Winter Soldier coverings.png]] {{fantag|Apotheosis and Friends}}
-|[[Winter Soldier coverings]]
+|[[Winter Soldier armor|Winter Soldier coverings]]
 | style="text-align:center" |<span style="display:none">0</span>19
 | style="text-align:center" |<span style="display:none">0</span>28
 | style="text-align:center" |<span style="display:none">0</span>22
@@ -697,7 +697,7 @@ The Calamity Mod adds 28 new covering sets. 12 sets can be obtained [[Pre-Hardmo
 ! style="font-size:100%;" data-sort-type="number" |Vulnerabilities
 |-
 |[[File:God Slayer coverings.png]]
-|[[God Slayer coverings]]
+|[[God Slayer armor|God Slayer coverings]]
 | style="text-align:center" |
 *48
 * 35
@@ -727,7 +727,7 @@ The Calamity Mod adds 28 new covering sets. 12 sets can be obtained [[Pre-Hardmo
 *Crafted at {{item|Ancient Manipulator}}
 |-
 |[[File:Empyrean coverings.png]]
-|[[Empyrean coverings]]
+|[[Empyrean armor|Empyrean coverings]]
 | style="text-align:center" |<span style="display:none">0</span>20
 | style="text-align:center" |<span style="display:none">0</span>27
 | style="text-align:center" |<span style="display:none">0</span>24
@@ -752,7 +752,7 @@ The Calamity Mod adds 28 new covering sets. 12 sets can be obtained [[Pre-Hardmo
 * Crafted at {{item|Ancient Manipulator}}
 |-
 |[[File:Tarragon coverings.png]]
-|[[Tarragon coverings]]
+|[[Tarragon armor|Tarragon coverings]]
 | style="text-align:center" |
 *33
 *21
@@ -795,7 +795,7 @@ The Calamity Mod adds 28 new covering sets. 12 sets can be obtained [[Pre-Hardmo
 *Crafted at {{item|Ancient Manipulator}}
 |-
 |[[File:Prismatic coverings.png]]
-|[[Prismatic coverings]]
+|[[Prismatic armor|Prismatic coverings]]
 | style="text-align:center" |<span style="display:none">0</span>18
 | style="text-align:center" |<span style="display:none">0</span>33
 | style="text-align:center" |
@@ -821,7 +821,7 @@ The Calamity Mod adds 28 new covering sets. 12 sets can be obtained [[Pre-Hardmo
 *Crafted at {{item|Ancient Manipulator}}
 |-
 |[[File:Bloodflare coverings.png]] [[File:Bloodflare coverings female.png]]
-|[[Bloodflare coverings]]
+|[[Bloodflare armor|Bloodflare coverings]]
 | style="text-align:center" |
 *49
 *34
@@ -862,7 +862,7 @@ The Calamity Mod adds 28 new covering sets. 12 sets can be obtained [[Pre-Hardmo
 *Crafted at {{item|Ancient Manipulator}}
 |-
 |[[File:Omega Blue coverings.png]]
-|[[Omega Blue coverings]]
+|[[Omega Blue armor|Omega Blue coverings]]
 | style="text-align:center" |<span style="display:none">0</span>19
 | style="text-align:center" |<span style="display:none">0</span>28
 | style="text-align:center" |<span style="display:none">0</span>22
@@ -885,7 +885,7 @@ The Calamity Mod adds 28 new covering sets. 12 sets can be obtained [[Pre-Hardmo
 *Crafted at {{item|Ancient Manipulator}}
 |-
 |[[File:Hornet Round Coverings.png]]
-|[[Hornet Round Coverings]]
+|[[Hornet Round Armor|Hornet Round Coverings]]
 | style="text-align:center" |<span style="display:none">0</span>40
 | style="text-align:center" |<span style="display:none">0</span>60
 | style="text-align:center" | <span style="display:none">0</span>22
@@ -911,7 +911,7 @@ The Calamity Mod adds 28 new covering sets. 12 sets can be obtained [[Pre-Hardmo
 *Crafted at {{item|Aquatic Hypercomputer ERM}}
 |-
 |[[File:Silva coverings.png]] [[File:Silva coverings female.png]]
-|[[Silva coverings]]
+|[[Silva armor|Silva coverings]]
 | style="text-align:center" |*21
 *13
 | style="text-align:center" |<span style="display:none">0</span>44
@@ -940,7 +940,7 @@ The Calamity Mod adds 28 new covering sets. 12 sets can be obtained [[Pre-Hardmo
 * Crafted at {{item|Cosmic Anvil}}
 |-
 |[[File:Horseslime coverings.png]]
-| [[Horseslime coverings]] {{dei}}
+| [[Horseslime armor|Horseslime coverings]] {{dei}}
 | style="text-align:center" |
 * 44
 *33
@@ -981,7 +981,7 @@ The Calamity Mod adds 28 new covering sets. 12 sets can be obtained [[Pre-Hardmo
 *Crafted at {{item|Entropic Refiner}}
 |-
 | [[File:Auric Tesla coverings.png]]
-| [[Auric Tesla coverings]]
+| [[Auric Tesla armor|Auric Tesla coverings]]
 | style="text-align:center" |
 *54
 *40
@@ -1029,7 +1029,7 @@ The Calamity Mod adds 28 new covering sets. 12 sets can be obtained [[Pre-Hardmo
 *Crafted at {{item|Cosmic Anvil}}
 |-
 |[[File:Elderstone Coverings.png]]
-|[[Elderstone Coverings]]
+|[[Elderstone Armor|Elderstone Coverings]]
 | style="text-align:center" |<span style="display:none">0</span>60
 | style="text-align:center" |80
 | style="text-align:center" |60
@@ -1046,7 +1046,7 @@ The Calamity Mod adds 28 new covering sets. 12 sets can be obtained [[Pre-Hardmo
 *Crafted at {{item|Aquatic Hypercomputer ERM}}
 |-
 |[[File:Demonshade coverings.png]]
-|[[Demonshade coverings]]
+|[[Demonshade armor|Demonshade coverings]]
 | style="text-align:center" |<span style="display:none">0</span>50
 | style="text-align:center" |50
 | style="text-align:center" |50
@@ -1067,7 +1067,7 @@ The Calamity Mod adds 28 new covering sets. 12 sets can be obtained [[Pre-Hardmo
 *Crafted at {{item|Draedon's Forge}}
 |-
 |[[File:Entropic Coverings.png]]
-| [[Entropic Coverings]]
+| [[Entropic Armor|Entropic Coverings]]
 | style="text-align:center" |<span style="display:none">0</span>30
 | style="text-align:center" | 20
 | style="text-align:center" |30
@@ -1099,7 +1099,7 @@ The Calamity Mod adds 28 new covering sets. 12 sets can be obtained [[Pre-Hardmo
 | style="text-align:center" |1
 |
 *10% increased summon damage and 15% increased spy velocity
-*'''Set Bonus ([[Forbidden coverings]]):'''
+*'''Set Bonus ([[Forbidden armor|Forbidden coverings]]):'''
 **Gives a max [[stealth]] of 40.
 **Reduces the [[Vanilla changes#Minions|summon penalty]] to 75% instead of the usual 50% while holding [[spy weapons]].
 **[[Stealth strike]]s summon 6 homing Forbidden Eaters that each deals 40 base damage added by 5% of the projectile's damage on every enemy hit, with a cooldown of 0.25 second.
@@ -1116,7 +1116,7 @@ The Calamity Mod adds 28 new covering sets. 12 sets can be obtained [[Pre-Hardmo
 | style="text-align:center" |11
 |
 *25% increased ranged damage for [[flamethrowers]]
-*'''Set Bonus ([[Shroomite coverings]]):''' Not moving puts you in stealth, increasing ranged ability and reducing chance for enemies to target you.
+*'''Set Bonus ([[Shroomite armor|Shroomite coverings]]):''' Not moving puts you in stealth, increasing ranged ability and reducing chance for enemies to target you.
 | style="text-align:center" |
 *12 {{item|Shroomite Bar}}
 *Crafted at {{item|Mythril Anvil}}
@@ -1129,41 +1129,41 @@ The Calamity Mod adds 28 new covering sets. 12 sets can be obtained [[Pre-Hardmo
 ! class="unsortable" |Bonuses / Effects / Notes
 |-
 |[[File:Copper coverings.png]]
-|[[Copper coverings]]
+|[[Copper armor|Copper coverings]]
 |
 *'''Set Bonus:''' +2 defense and 15% increased mining speed
 |-
 |[[File:Tin coverings.png]]
-|[[Tin coverings]]
+|[[Tin armor|Tin coverings]]
 |
 *'''Set Bonus:''' +2 defense and 10% increased mining speed
 |-
 |[[File:Iron coverings.png]]
-|[[Iron coverings]]
+|[[Iron armor|Iron coverings]]
 |
 *'''Set Bonus:''' +2 defense and 25% increased mining speed
 |-
 | [[File:Lead coverings.png]]
-|[[Lead coverings]]
+|[[Lead armor|Lead coverings]]
 |
 *'''Set Bonus:''' +3 defense and 20% increased mining speed
 |-
 |[[File:Silver coverings.png]]
-|[[Silver coverings]]
+|[[Silver armor|Silver coverings]]
 |
 *'''Set Bonus:''' +3 defense and 35% increased mining speed
 |-
 | [[File:Tungsten coverings.png]]
-|[[Tungsten coverings]]
+|[[Tungsten armor|Tungsten coverings]]
 |*'''Set Bonus:''' +3 defense and 30% increased mining speed
 |-
 |[[File:Gold coverings.png]]
-|[[Gold coverings]]
+|[[Gold armor|Gold coverings]]
 |
 *'''Set Bonus:''' +3 defense and 45% increased mining speed
 |-
 |[[File:Platinum coverings.png]]
-|[[Platinum coverings]]
+|[[Platinum armor|Platinum coverings]]
 |
 *'''Set Bonus:''' +4 defense and 40% increased mining speed
 |
@@ -1175,7 +1175,7 @@ The Calamity Mod adds 28 new covering sets. 12 sets can be obtained [[Pre-Hardmo
 ! class="unsortable" |Bonuses / Effects / Notes
 |-
 |[[File:Gladiator coverings.png]]
-|[[Gladiator coverings]]
+|[[Gladiator armor|Gladiator coverings]]
 |*3% increased spy damage
 *3% increased spy critical strike chance
 *3% increased spy velocity
@@ -1183,7 +1183,7 @@ The Calamity Mod adds 28 new covering sets. 12 sets can be obtained [[Pre-Hardmo
 |
 |-
 |[[File:Obsidian coverings.png]]
-|[[Obsidian coverings]]
+|[[Obsidian armor|Obsidian coverings]]
 |
 *3% increased spy damage
 *3% increased spy critical strike chance
@@ -1200,26 +1200,26 @@ The Calamity Mod adds 28 new covering sets. 12 sets can be obtained [[Pre-Hardmo
 |-
 |
 [[File:Snow coverings.png]][[File:Pink_Snow_coverings.png]]
-| [[Eskimo coverings]] and
-[[Pink Eskimo coverings]]
+| [[Eskimo armor|Eskimo coverings]] and
+[[Pink Eskimo armor|Pink Eskimo coverings]]
 |{{na}}
 |*'''Set Bonus:''' All ice-themed damage over time debuffs receive a 50% damage bonus Cold enemies will deal reduced contact damage to the player Provides immunity to the Frostburn and Glacial State debuffs
 |-
 |[[File:Meteor coverings.png]]
-|[[Meteor coverings]]
+|[[Meteor armor|Meteor coverings]]
 |
 *'''Set Bonus:''' Makes the mana cost of the [[Space Gun]] zero
 |*'''Set Bonus:''' Reduces the mana cost of the Space Gun by 50%
 |-
 |[[File:Molten coverings.png]]
-|[[Molten coverings]]
+|[[Molten armor|Molten coverings]]
 |
 *'''Set Bonus:''' 17% extra melee damage.
 |
 *'''Set Bonus:''' 20% extra true melee damage. Additionally grants immunity to fire blocks, and temporary immunity to lava.
 |-
 |[[File:Gladiator coverings.png]]
-|[[Gladiator coverings]]
+|[[Gladiator armor|Gladiator coverings]]
 |
 *Gladiator Helmet grants 2 defense
 * Gladiator Breastplate grants 3 defense
@@ -1231,7 +1231,7 @@ The Calamity Mod adds 28 new covering sets. 12 sets can be obtained [[Pre-Hardmo
 * Total defense granted is 15 with set bonus.
 |-
 |[[File:Spider coverings.png]]
-|[[Spider coverings]]
+|[[Spider armor|Spider coverings]]
 |
 * Spider Mask increases minion damage by 5%.
 *Spider Breastplate increases minion damage by 5%.
@@ -1239,7 +1239,7 @@ The Calamity Mod adds 28 new covering sets. 12 sets can be obtained [[Pre-Hardmo
 *Spider Breastplate increases minion damage by 6%.
 |-
 |[[File:Cobalt coverings.png]]
-|[[Cobalt coverings]]
+|[[Cobalt armor|Cobalt coverings]]
 |*Cobalt Hat grants 2 defense and increases maximum mana by 40.
 *Cobalt Helmet grants 12 defense.
 *Cobalt Mask grants 4 defense.
@@ -1257,7 +1257,7 @@ The Calamity Mod adds 28 new covering sets. 12 sets can be obtained [[Pre-Hardmo
 |-
 |
 [[File:Palladium coverings.png]]
-|[[Palladium coverings]]
+|[[Palladium armor|Palladium coverings]]
 |
 *Palladium Headgear grants 3 defense, 9% increased magic damage, and 9% increased magic critical strike chance.
 *Palladium Mask grants 14 defense.
@@ -1275,7 +1275,7 @@ The Calamity Mod adds 28 new covering sets. 12 sets can be obtained [[Pre-Hardmo
 *'''Set Bonus:''' Greatly increases life regeneration after striking an enemy
 |-
 |[[File:Mythril coverings.png]]
-|[[Mythril coverings]]
+|[[Mythril armor|Mythril coverings]]
 |
 *Mythril Hood increases maximum mana by 60.
 *Mythril Helmet grants 8% increased melee critical strike chance, and an additional 10% melee critical strike chance with the set bonus.
@@ -1289,7 +1289,7 @@ The Calamity Mod adds 28 new covering sets. 12 sets can be obtained [[Pre-Hardmo
 *'''Set Bonus:''' Enemy hits release Mythril flares, which home in on enemies after a short delay. Mythril flares deal 40% of the damage of the attack that spawned them, softcapped at 105 damage, and have a 9 frame delay before another can be spawned.
 |-
 |[[File:Orichalcum coverings.png]]
-|[[Orichalcum coverings]]
+|[[Orichalcum armor|Orichalcum coverings]]
 |
 *Orichalcum Headgear grants 4 defense.
 *Orichalcum Mask grants 19 defense, 11% increased melee damage, and 11% increased melee speed.
@@ -1307,7 +1307,7 @@ The Calamity Mod adds 28 new covering sets. 12 sets can be obtained [[Pre-Hardmo
 |-
 |[[File:Adamantite coverings.png]]
 |
-[[Adamantite coverings]]
+[[Adamantite armor|Adamantite coverings]]
 |
 *Adamantite Headgear grants 12% increased magic damage, 12% increased magic critical strike chance, and increases maximum mana by 80.
 *Adamantite Mask grants 10% increased ranged critical strike chance.
@@ -1321,20 +1321,20 @@ The Calamity Mod adds 28 new covering sets. 12 sets can be obtained [[Pre-Hardmo
 *'''Set Bonus:''' Half your damage reduction is added to your critical strike chance. Continuously doing damage grants an increasing amount of defense, up to 30. This defense decays while not dealing damage and can be affected by defense damage.
 |-
 |[[File:Titanium coverings.png]]
-|[[Titanium coverings]]
+|[[Titanium armor|Titanium coverings]]
 |
 * Titanium Mask grants 9% increased melee damage, 9% increased melee speed, and 9% increased melee critical strike chance.
 |
 *Titanium Mask grants 8% increased melee damage, 8% increased melee speed, and 8% increased melee critical strike chance.
 |-
 |[[File:Forbidden coverings.png]]
-|[[Forbidden coverings]]
+|[[Forbidden armor|Forbidden coverings]]
 |{{na}}
 |
-*'''Set Bonus:''' Reduces the mod's [[Vanilla Changes#Minions|summoner damage penalty]].
+*'''Set Bonus:''' Reduces the mod's [[Vanilla changes#Minions|summoner damage penalty]].
 |-
 |[[File:Hallowed coverings (old).png]]
-|[[Hallowed coverings]]
+|[[Hallowed armor|Hallowed coverings]]
 |
 *Hallowed Plate Mail grants 15 defense
 *Hallowed Greaves grant 11 defense
@@ -1345,7 +1345,7 @@ The Calamity Mod adds 28 new covering sets. 12 sets can be obtained [[Pre-Hardmo
 *Total defense granted is 36/55/40
 |-
 |[[File:Beetle coverings.png]]
-|[[Beetle coverings]]
+|[[Beetle armor|Beetle coverings]]
 |
 *'''Set Bonus (Shell):''' Beetles buff the player by +15% damage reduction.
 |
@@ -1368,7 +1368,7 @@ The Calamity Mod adds 28 new covering sets. 12 sets can be obtained [[Pre-Hardmo
 **Homing projectiles deal 30% less damage
 |-
 |[[File:Solar Flare coverings.png]]
-|[[Solar Flare coverings]]
+|[[Solar Flare armor|Solar Flare coverings]]
 |
 *Solar Flare Helmet grants 24 defense
 *Solar Flare Breastplate grants 34 defense
@@ -1382,14 +1382,14 @@ The Calamity Mod adds 28 new covering sets. 12 sets can be obtained [[Pre-Hardmo
 *The distance of its Solar Blaze is increased
 |-
 |[[File:Vortex coverings.png]]
-|[[Vortex coverings]]
+|[[Vortex armor|Vortex coverings]]
 |
 *'''Set Bonus:''' Stealth mode provides 80% ranged damage and 20% ranged crit.
 |
 *'''Set Bonus:''' Stealth mode provides 40% ranged damage and 15% ranged crit.
 |-
 |[[File:Nebula coverings.png]]
-|[[Nebula coverings]]
+|[[Nebula armor|Nebula coverings]]
 |
 *Set Bonus's Boosters:
 **Damage Boosters buff the player by +15% damage for 8 seconds

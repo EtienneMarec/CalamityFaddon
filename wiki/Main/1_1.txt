@@ -95,7 +95,7 @@ The '''1.1''' update featured the introduction of [[ores]], a rebalance for [[Th
 *[[Victide Leggings]]' tooltip now specifies that it increases movement speed by 15%.
 *Slightly nerfed the [[Endurance]] effect given by [[Xeroc armor]], but increased max health and movement speed to compensate.
 *[[Xeroc Cuisses]] now provide a 30% movement speed boost instead of a 20%, and updated its tooltip to reflect this.
-*[[Xeroc Mask]] now provides a 40% [[damage reduction]] buff instead of a 45%.
+*[[Xeroc Mask]] now provides a 40% [[Damage Reduction|damage reduction]] buff instead of a 45%.
 *[[Xeroc Plate Mail]] now increases the player's maximum health by 150.
 
 === Resprites ===

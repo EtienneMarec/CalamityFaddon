@@ -41,7 +41,7 @@ The '''1.2.3.004''' update buffed several bosses in [[Death Mode]] and reworked 
 *Slightly nerfed [[Terratomere]]'s projectile damage.
 *[[Victide armor]]'s set bonus now gives weapons a chance to fire a damaging shell which deals classless damage.
 *[[Voltaic Climax]]'s projectiles now last for 4 seconds instead of 4.5.
-*[[Wulfrum Armor]] now requires 12 [[Wulfrum Shard]]s to craft instead of 20.
+*[[Wulfrum armor|Wulfrum Armor]] now requires 12 [[Wulfrum Shard]]s to craft instead of 20.
 *All [[Wulfrum Helmet]]s now require 5 Wulfrum Shards to craft instead of 10.
 *[[Wulfrum Leggings]] now require 8 Wulfrum Shards to craft instead of 15.
 

@@ -190,7 +190,7 @@ The '''1.3.3.001''' update focused on making the game a less linear experience, 
 *[[Soul Slurper]]'s brimstone lasers now inflict Brimstone Flames for 2 seconds instead of 1.
 
 === Items ===
-*Increased the size of [[Ataxia armor]]'s damaging and healing flare orbs' dusts.
+*Increased the size of [[Ataxia Armor|Ataxia armor]]'s damaging and healing flare orbs' dusts.
 *Ataxia armor's damaging orbs now produce less dust and no longer produce dust when destroyed.
 *Renamed Auric Tesla Helm to [[Auric Tesla Royal Helm]].
 *[[Blood Clot Staff]]'s Blood Clots now charge at enemies instead of latching onto them.
@@ -407,7 +407,7 @@ The '''1.3.3.001''' update focused on making the game a less linear experience, 
 *Resprited [[Astral Chunk]], [[Bloody Worm Food]], and [[Teratoma]].
 *Resprited [[Treasure Bag (The Hive Mind)]], [[Treasure Bag (The Perforators)]], [[Treasure Bag (Providence)]].
 *Resprited [[Aorta]], [[Blood Bath]], [[Blood Clot Staff]], [[Bloody Rupture]], [[Dank Staff]], [[Devastation]], [[Elysian Arrow]], [[Eviscerator]], [[Lazhar]], [[Leeching Dagger]], [[Needler]], [[Perfect Dark]], [[Rot Ball]], [[Sausage Maker]], [[Scorpio]], [[Shadethrower]], [[Shadowdrop Staff]], [[Spyker]], [[Tooth Ball]], [[Valediction]], and [[Vein Burster]].
-*Resprited [[Auric Tesla Helm]], [[God Slayer Helm]], [[Hive Mind Mask]], [[Perforator Mask]], [[Silva Armor]], [[Silva Helm]], [[Silva Leggings]], and [[Tarragon Mask]].
+*Resprited [[Auric Tesla Helm]], [[God Slayer Helm]], [[Hive Mind Mask]], [[Perforator Mask]], [[Silva armor|Silva Armor]], [[Silva Helm]], [[Silva Leggings]], and [[Tarragon Mask]].
 *Resprited [[Bloody Worm Tooth]], [[Frost Barrier]], and [[Rotten Brain]].
 *Resprited [[Bloatfish]], [[Cnidrion]], [[Dank Creeper]], [[Dark Heart]], [[Hive Blob]], [[Hive Cyst]], [[The Hive Mind]], [[Laserfish]], [[The Perforators]], [[Profaned Energy]], [[Reaper Shark]].
 *Resprited The Hive Mind, The Perforators, and Providence the Profaned God's map icons.

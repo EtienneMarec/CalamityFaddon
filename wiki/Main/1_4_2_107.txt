@@ -5,7 +5,7 @@
 | pair = 1.4.2.105 (music)
 }}
 {{tocright}}
-The '''1.4.2.107''' update expanded on the [[fishing]] mechanic, adding several new [[Fishing Poles]] and some balancing tweaks to existing fishing gear. The update also added a few new [[Spy]] [[weapons]], added a variety of new [[Town NPC]] dialogue lines, resprited the [[Cryonic Bar|Cryonic]] and [[Uelibloom Bar|Uelibloom]] sets, and generally polished the mod.
+The '''1.4.2.107''' update expanded on the [[fishing]] mechanic, adding several new [[Fishing poles|Fishing Poles]] and some balancing tweaks to existing fishing gear. The update also added a few new [[Spy]] [[weapons]], added a variety of new [[Town NPC]] dialogue lines, resprited the [[Cryonic Bar|Cryonic]] and [[Uelibloom Bar|Uelibloom]] sets, and generally polished the mod.
 
 == Additions ==
 === [[Weapons]] ===

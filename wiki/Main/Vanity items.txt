@@ -1,4 +1,4 @@
-'''Vanity items''' are wearable items that can be equipped in social slots. Wearing them will change the player's appearance, but will not provide any functionality. Calamity currently adds seven new vanity pieces, two new vanity armor sets, thirty-one [[boss masks]], one vanity covering, thirty dyes, and four hair dyes.
+'''Vanity items''' are wearable items that can be equipped in social slots. Wearing them will change the player's appearance, but will not provide any functionality. Calamity currently adds seven new vanity pieces, two new vanity armor sets, thirty-one [[Boss Masks|boss masks]], one vanity covering, thirty dyes, and four hair dyes.
 
 {{itemlist/options|width=18em|css=margin: 3px auto;|boxcss=margin: 0.5em auto;|class=terraria}}
 == Vanity items ==

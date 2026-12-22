@@ -82,7 +82,7 @@ If Successful, Consumes the player.
 
 == Aftermath ==
 *Once The Rot is defeated for the first time, [[Rotting Matter]] spawns in the Five Pebbles biome.
-*If [[Five Pebbles (Boss)]] has been defeated, Brother Long Legs will begin to spawn in the cavern biome.
+*If [[Five Pebbles (boss)|Five Pebbles (Boss)]] has been defeated, Brother Long Legs will begin to spawn in the cavern biome.
 
 == Notes ==
 *While The Rot is alive, the sky above the player is filled with a dark blue pulsating wall. It cannot be toggled off by lighting options in the Settings Menu.

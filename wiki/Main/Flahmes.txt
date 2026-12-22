@@ -4,7 +4,7 @@
 | tooltip = Vaporizing from total flahium annihilation
 }}
 
-'''Flahmes''' is a [[debuff]] inflicted by many items crafted from [[Flahium Bar]]s. The debuff reduces the target's [[damage reduction]] by 35% and depletes 500 health per second.
+'''Flahmes''' is a [[debuff]] inflicted by many items crafted from [[Flahium Bar]]s. The debuff reduces the target's [[Damage Reduction|damage reduction]] by 35% and depletes 500 health per second.
 
 == Causes ==
 === From player ===

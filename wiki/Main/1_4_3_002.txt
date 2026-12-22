@@ -372,7 +372,7 @@ The '''1.4.3.002''' (or '''1.4.3.2''') update included a few additions, more cha
 *Nerfed [[Starmada]]'s damage from 308 to 222.
 *Decreased maximum stealth boosts to various accessories and armor bonuses:
 **[[Dark God's Sheath]], [[Eclipse Mirror]], and Silencing Sheath now increase maximum stealth by 20 instead of 50.
-**[[Ataxia armor]] now increases maximum stealth by 110 instead of 120.
+**[[Ataxia Armor|Ataxia armor]] now increases maximum stealth by 110 instead of 120.
 **[[Auric Tesla armor]] now increases maximum stealth by 130 instead of 160.
 **[[Bloodflare armor]] now increases maximum stealth by 120 instead of 135.
 **[[Daedalus armor]] now increases maximum stealth by 105 instead of 110.

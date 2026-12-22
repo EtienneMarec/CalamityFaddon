@@ -5,7 +5,7 @@
 |rare = 1
 | sell = {{value|0|0|0|80}}
 }}
-}}'''Charged Wulfrum Batteries''' are [[Pre-hardmode]] [[crafting material]]s. They are used to craft Reassembled Electronics.
+}}'''Charged Wulfrum Batteries''' are [[Pre-Hardmode|Pre-hardmode]] [[crafting material]]s. They are used to craft Reassembled Electronics.
 ==Crafting==
 ===Recipe===
 {{recipes|view=infobox|result={{PAGENAME}}}}

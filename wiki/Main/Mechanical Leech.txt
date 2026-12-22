@@ -14,7 +14,7 @@
 | vulnerable2 = Fire
 }}'''Mechanical Leeches''' are [[Hardmode]] [[Enemies#Boss Servants|boss servant]] [[enemies]] that are spawned by [[The Wall of Bronze]].
 ==Behavior==
-Mechanical Leeches will act similarly to any worm enemy. They can move quite quickly, which allows them to jump somewhat far. In [[Expert mode|Expert Mode]] and above, Mechanical Leeches will begin to shoot {{item|Plasma Laser|link=|ext=gif|size=25px}}s.
+Mechanical Leeches will act similarly to any worm enemy. They can move quite quickly, which allows them to jump somewhat far. In [[Expert Mode|Expert Mode]] and above, Mechanical Leeches will begin to shoot {{item|Plasma Laser|link=|ext=gif|size=25px}}s.
 ==Notes==
 *Mechanical Leeches will always drop at least one [[tgc:Heart|Heart]].
 {{-}}{{Master Template Characters

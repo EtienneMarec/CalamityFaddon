@@ -76,7 +76,7 @@ The '''1.4.4.001''' (or '''1.4.4.1''') update, also known as '''"Acid Rain"''', 
 
 === Renames ===
 *Renamed Acid Rain debuff to [[Irradiated]].
-*Renamed Ataxia Armor to [[Hydrothermic Armor]].
+*Renamed Ataxia Armor to [[Hydrothermic armor|Hydrothermic Armor]].
 *Renamed Ataxia Headgear to [[Hydrothermic Headgear]].
 *Renamed Ataxia Helm to [[Hydrothermic Helm]].
 *Renamed Ataxia Helmet to [[Hydrothermic Helmet]].
@@ -180,7 +180,7 @@ The '''1.4.4.001''' (or '''1.4.4.1''') update, also known as '''"Acid Rain"''', 
 === Resprites ===
 ==== Armor and coverings ====
 *Resprited [[The Absorber]], [[Aquatic Emblem]], [[Cryo Stone]], [[Dynamo Stem Cells]], [[Frost Flare]], [[Gladiator's Locket]], [[Grand Gelatin]], [[Hadal Mantle]], [[Life Jelly]], [[Mana Jelly]], [[Soul of Cryogen]], [[The Sponge]], [[Statis' Blessing]], [[Statis' Curse]], [[Statis' Void Sash]], [[Vital Jelly]].
-*Resprited [[Fearmonger Greathelm]], [[Fearmonger Greaves]], [[Fearmonger Plate Mail]], [[Hydrothermic Armor]], [[Hydrothermic Headgear]], [[Hydrothermic Helm]], [[Hydrothermic Helmet]], [[Hydrothermic Hood]], [[Hydrothermic Mask]], and [[Hydrothermic Subligar]].
+*Resprited [[Fearmonger Greathelm]], [[Fearmonger Greaves]], [[Fearmonger Plate Mail]], [[Hydrothermic armor|Hydrothermic Armor]], [[Hydrothermic Headgear]], [[Hydrothermic Helm]], [[Hydrothermic Helmet]], [[Hydrothermic Hood]], [[Hydrothermic Mask]], and [[Hydrothermic Subligar]].
 
 ==== Buffs and Debuffs ====
 *Resprited [[Brittle Star (buff)|Brittle Star]], [[Electric Troublemaker (buff)|Electric Troublemaker]], [[Gladiator Swords (buff)|Gladiator Swords]], [[Hydrothermic Vent (buff)|Hydrothermic Vent]], and [[Shellfish (buff)|Shellfish]] buffs.

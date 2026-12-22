@@ -28,7 +28,7 @@ See [[Town NPCs/Items sold|here]] for Hair Dye availability conditions.
 | {{item|Stealth Hair Dye|nolink=y}}
 | {{gc|5}}
 | {{gc|1}}
-| Hair color changes depending on the player’s current [[rogue stealth]].<br/>While the meter is empty, hair is normal, and fades slowly to purple as stealth is built up.
+| Hair color changes depending on the player’s current [[Rogue Stealth|rogue stealth]].<br/>While the meter is empty, hair is normal, and fades slowly to purple as stealth is built up.
 |-
 | {{item|Wing Time Hair Dye|nolink=y}}
 | {{gc|7}} {{sc|50}}

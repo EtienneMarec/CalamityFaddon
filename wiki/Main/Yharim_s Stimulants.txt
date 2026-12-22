@@ -11,13 +11,13 @@
 | sell = {{value|0|0|40|0}}
 }}
 
-'''Yharim's Stimulants''' was a craftable [[Pre-Hardmode]] [[buff potions]] made from various combat-related potions. It grants the user the '''Yharim's Power''' [[buff]] when consumed, granting the following effects:
+'''Yharim's Stimulants''' was a craftable [[Pre-Hardmode]] [[Buff Potions|buff potions]] made from various combat-related potions. It grants the user the '''Yharim's Power''' [[buff]] when consumed, granting the following effects:
 *+6% all damage
 *+2% all crit chance
 *+5% increased mining speed
 *+100% increased minion knockback
 *+15% movement speed
-*+6% increased [[damage reduction]]
+*+6% increased [[Damage Reduction|damage reduction]]
 *+8 [[defense]]
 
 == Crafting ==

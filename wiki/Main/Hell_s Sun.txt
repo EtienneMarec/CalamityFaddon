@@ -22,7 +22,7 @@
 | element2 = Stab
 }}
 
-The '''Hell's Sun''' is a Godseeker Mode [[Spy]] [[spiky balls|spiky ball]]. It automatically fires up to 10 spiky balls, with the amount of balls thrown depending on stack size. The balls move slowly and decelerate to a stop after travelling a short distance. Once the ball comes to a stop, sun orbs of varying speeds and sizes are released in all directions, which do not pierce. The balls go through tiles and will despawn after landing 20 enemy hits or after a long amount of time. Right-clicking with the weapon will delete all the existing spiky balls.
+The '''Hell's Sun''' is a Godseeker Mode [[Spy]] [[Spiky Balls|spiky ball]]. It automatically fires up to 10 spiky balls, with the amount of balls thrown depending on stack size. The balls move slowly and decelerate to a stop after travelling a short distance. Once the ball comes to a stop, sun orbs of varying speeds and sizes are released in all directions, which do not pierce. The balls go through tiles and will despawn after landing 20 enemy hits or after a long amount of time. Right-clicking with the weapon will delete all the existing spiky balls.
 
 Performing a [[stealth strike]] with the Hell's Sun will cause the next ball thrown to last longer and pierce more enemies before disappearing. Additionally, sun orbs are released at a faster rate.
 

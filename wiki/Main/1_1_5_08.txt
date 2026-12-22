@@ -37,7 +37,7 @@ The ''' 1.1.5.08''' update removed several items from the mod, made some balance
 *Renamed Falcon Boots to [[Angel Treads]].
 
 === Items ===
-*Broke up the tooltips for [[Ataxia Armor]], [[Ataxia Subligar]], [[Calamity Ring]], [[Daedalus Breastplate]], [[Daedalus Emblem]], [[Daedalus Leggings]],  [[Mana Overloader]], [[Monsoon]], [[Nebulous Core]], [[Necklace of Vexation]], [[Reaver Cuisses]], [[Reaver Scale Mail]], [[Statigel Armor]], [[Statigel Greaves]], [[Statis' Ninja Belt]], [[Xeroc Cuisses]], [[Xeroc Plate Mail]], and [[Yharim's Insignia]] into separate lines instead of having their entire tooltips take up one line.
+*Broke up the tooltips for [[Ataxia Armor]], [[Ataxia Subligar]], [[Calamity Ring]], [[Daedalus Breastplate]], [[Daedalus Emblem]], [[Daedalus Leggings]],  [[Mana Overloader]], [[Monsoon]], [[Nebulous Core]], [[Necklace of Vexation]], [[Reaver Cuisses]], [[Reaver Scale Mail]], [[Statigel armor|Statigel Armor]], [[Statigel Greaves]], [[Statis' Ninja Belt]], [[Xeroc Cuisses]], [[Xeroc Plate Mail]], and [[Yharim's Insignia]] into separate lines instead of having their entire tooltips take up one line.
 *Lowered the amount of dust created by [[Night's Ray]].
 *Nerfed [[Conclave Crossfire]]'s shot speed but increased bullet size.
 *[[Aeries]] changes:

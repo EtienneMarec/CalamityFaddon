@@ -17,7 +17,7 @@
 }}
 }}
 
-The '''Wolf Ram Fishing Pole /  Lure''' is a craftable [[Pre-Hardmode|Godseeker mode]] [[fishing pole]], and upgrade to the The Blue fishing rod It has a base [[fishing power]] of 30, but can be increased to 70 by right clicking with it while an Blood orb is in the player's inventory. While charged with an Energy Orb, it will additionally release pulses that damage enemies. One Energy Orb is consumed per 5 fishing uses, with the fifth bobber reeled back causing the lure to lose its charge. 
+The '''Wolf Ram Fishing Pole /  Lure''' is a craftable [[Pre-Hardmode|Godseeker mode]] [[fishing pole]], and upgrade to the The Blue fishing rod It has a base [[Fishing Power|fishing power]] of 30, but can be increased to 70 by right clicking with it while an Blood orb is in the player's inventory. While charged with an Energy Orb, it will additionally release pulses that damage enemies. One Energy Orb is consumed per 5 fishing uses, with the fifth bobber reeled back causing the lure to lose its charge. 
 
 == Crafting ==
 === Recipe ===

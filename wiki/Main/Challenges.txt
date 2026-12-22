@@ -193,7 +193,7 @@ It has two distinct phases, and changes appearance from a light-purple to a ghas
 [[File:Jungle Dragon Egg.png|right|link=Jungle Dragon Egg]]
 '''Birdest Up, Kulu-Yharon-Ku''' (Japanese: クルルイハロンク (プリックバード) ''Kururuiharonku (purikkubādo)'') is a big bird with 20,102,020 health. He is an optional boss summoned in the [[Desert]] by throwing [[Genesis]] on the floor after hearing an Eric André line. He shouldn't be summoned at the Pre-Hardmode stage, despite him being labeled as a boss of such stage. Kulu-Yharon-Ku immediately runs towards the player in-game and in real life, intent on fracturing the player's skull with a large stone.
 
-He drops [[Genesis]] and [[Auric Tesla Bars]], as well as his aggro on you.
+He drops [[Genesis]] and [[Auric Tesla Bar|Auric Tesla Bars]], as well as his aggro on you.
 |}
 
 == Hardmode Bosses ==
@@ -241,21 +241,21 @@ Pyrogen drops fire-themed weapons. Defeating it for the first time will generate
 {| style="width:100%"
 | width="25%" align="center" |[[File:Ionogen.png|link=Ionogen|180px]]
 | width="75%" |
-Several more constructs are fought in their own route, as part of their own questline which eventually leads into the [[Genesis (event)]] and fight with [[Supreme Cryogen]]. '''Ionogen''' (Japanese: イオノゲン ''Ionogen'') is a Burr puzzle of sealed battery acid with 50,000 health ({{expert|60,000}} in [[Expert mode]] and {{revengeance|65,600}} in [[Revengeance mode]]). Ionogen is fished out of the [[Sulphurous Sea]] without [[Bait]] equipped after the [[Angler]] has been fed to the [[Trasher]]. Ionogen fights using acid clouds and its "damage capacitance" mechanic, which causes it to attack more aggressively when it takes more bursts of damage. 
+Several more constructs are fought in their own route, as part of their own questline which eventually leads into the [[Genesis (event)]] and fight with [[Supreme Cryogen]]. '''Ionogen''' (Japanese: イオノゲン ''Ionogen'') is a Burr puzzle of sealed battery acid with 50,000 health ({{expert|60,000}} in [[Expert Mode|Expert mode]] and {{revengeance|65,600}} in [[Revengeance Mode|Revengeance mode]]). Ionogen is fished out of the [[Sulphurous Sea]] without [[Bait]] equipped after the [[Angler]] has been fed to the [[Trasher]]. Ionogen fights using acid clouds and its "damage capacitance" mechanic, which causes it to attack more aggressively when it takes more bursts of damage. 
 |}
 
 === [[Phytogen]] ===
 {| style="width:100%"
 | width="25%" align="center" |[[File:Phytogen.png|link=Phytogen|220px]]
 | width="75%" |
-'''Phytogen''' (Japanese: フィトジェン ''Fitojen'') is a sentient pineapple wreathed in potpourri with 50,000 health ({{expert|60,000}} in [[Expert mode]] and {{revengeance|65,600}} in [[Revengeance mode]]). Phytogen can be summoned by shaking [[Trees]] in the [[Jungle]]. It attacks with Jungle spawn rates and poisoning attacks, however the fight can also instantly end if [[Jungle Dragon, Yharon]] randomly spawns and eats it.
+'''Phytogen''' (Japanese: フィトジェン ''Fitojen'') is a sentient pineapple wreathed in potpourri with 50,000 health ({{expert|60,000}} in [[Expert Mode|Expert mode]] and {{revengeance|65,600}} in [[Revengeance Mode|Revengeance mode]]). Phytogen can be summoned by shaking [[Trees]] in the [[Jungle]]. It attacks with Jungle spawn rates and poisoning attacks, however the fight can also instantly end if [[Jungle Dragon, Yharon]] randomly spawns and eats it.
 |}
 
 === [[Oxygen]] ===
 {| style="width:100%"
 | width="25%" align="center" |[[File:Oxygen.png|link=Oxygen|220px]]
 | width="75%" |
-'''Oxygen''' (Japanese: 酸素 ''Sanso'') is a glass sphere engraved with a triskelion and being orbited by space junk with 55,000 health ({{expert|65,000}} in [[Expert mode]] and {{revengeance|70,600}} in [[Revengeance mode]]). It is summoned by using any kind of [[Lab Seeking Mechanism]] around the [[Planetoids]] on a [[Windy Day]]. It attacks with apparitions, wind and [[Diviner Valkyrie]]s.
+'''Oxygen''' (Japanese: 酸素 ''Sanso'') is a glass sphere engraved with a triskelion and being orbited by space junk with 55,000 health ({{expert|65,000}} in [[Expert Mode|Expert mode]] and {{revengeance|70,600}} in [[Revengeance Mode|Revengeance mode]]). It is summoned by using any kind of [[Lab Seeking Mechanism]] around the [[Planetoids]] on a [[Windy Day]]. It attacks with apparitions, wind and [[Diviner Valkyrie]]s.
 |}
 
 === [[Scramodogen]] ===
@@ -266,21 +266,21 @@ Several more constructs are fought in their own route, as part of their own ques
 {| style="width:100%"
 | width="25%" align="center" |[[File:Pathogen.png|link=Pathogen|220px]]
 | width="75%" |
-'''Pathogen''' (Japanese: 病原体 ''Byōgen-tai'') is a massive capsid surrounded by blood cells with 60,000 health ({{expert|75,000}} in [[Expert mode]] and {{revengeance|80,600}} in [[Revengeance mode]]). It is summoned when two [[Town NPCs]] die during a [[Blood Moon]]. It attacks by possessing [[Town NPCs]], and defends itself using its own microbes.
+'''Pathogen''' (Japanese: 病原体 ''Byōgen-tai'') is a massive capsid surrounded by blood cells with 60,000 health ({{expert|75,000}} in [[Expert Mode|Expert mode]] and {{revengeance|80,600}} in [[Revengeance Mode|Revengeance mode]]). It is summoned when two [[Town NPCs]] die during a [[Blood Moon]]. It attacks by possessing [[Town NPCs]], and defends itself using its own microbes.
 |}
 
 === [[Carcinogen]] ===
 {| style="width:100%"
 | width="25%" align="center" |[[File:Carcinogen.png|link=Carcinogen|220px]]
 | width="75%" |
-'''Carcinogen''' (Japanese: 発がん性物質 ''Hatsuganseibusshitsu'') is an awesome twisted cube of asbestos enveloped by cigarettes and smoke with 100,000 health ({{expert|125,000}} in [[Expert mode]] and {{revengeance|175,600}} in [[Revengeance mode]]). It is summoned by destroying [[Walls]] of [[Underground]] houses until it spawns. The player must chase it amidst the smoke and ghostly minions.
+'''Carcinogen''' (Japanese: 発がん性物質 ''Hatsuganseibusshitsu'') is an awesome twisted cube of asbestos enveloped by cigarettes and smoke with 100,000 health ({{expert|125,000}} in [[Expert Mode|Expert mode]] and {{revengeance|175,600}} in [[Revengeance Mode|Revengeance mode]]). It is summoned by destroying [[Walls]] of [[Underground]] houses until it spawns. The player must chase it amidst the smoke and ghostly minions.
 |}
 
 === [[Hydrogen]] ===
 {| style="width:100%"
 | width="25%" align="center" |[[File:Hydrogen.png|link=Hydrogen|220px]]
 | width="75%" |
-'''Hydrogen''' (Japanese: 水素 ''Suiso'') is the final elemental that is fought before [[Supreme Cryogen]], and is a floating sea mine wrapped with unexploded ordinances with 55,000 health ({{expert|65,000}} in [[Expert mode]] and {{revengeance|70,440}} in [[Revengeance mode]]). It is summoned by disturbing the [[Sunken Sea]] and fights with chaotic explosions.
+'''Hydrogen''' (Japanese: 水素 ''Suiso'') is the final elemental that is fought before [[Supreme Cryogen]], and is a floating sea mine wrapped with unexploded ordinances with 55,000 health ({{expert|65,000}} in [[Expert Mode|Expert mode]] and {{revengeance|70,440}} in [[Revengeance Mode|Revengeance mode]]). It is summoned by disturbing the [[Sunken Sea]] and fights with chaotic explosions.
 |}
 
 === [[Aetherial Guardian, Olistene]] {{dei}} ===
@@ -490,7 +490,7 @@ The Plaguebringer Goliath drops plague-themed weapons and [[Infected Armor Plati
 | width="75%" |
 
 [[File:Carnal Corn.png|right|link=Carnal Corn]]
-'''Meatmetal Sans''' (Japanese: メタルサンズ ''Metarusanzu'') is a [[Hardmode]] [[boss]] that is found in the [[Judgement hall]] structure, which is located in the [[Bloody Corn Maze]] {{ccr}} under the largest silo. It has a unique Damaging system that requires the player to hit him with melee weapons to progress the fight
+'''Meatmetal Sans''' (Japanese: メタルサンズ ''Metarusanzu'') is a [[Hardmode]] [[boss]] that is found in the [[Judgement Hall|Judgement hall]] structure, which is located in the [[Bloody Corn Maze]] {{ccr}} under the largest silo. It has a unique Damaging system that requires the player to hit him with melee weapons to progress the fight
 
 Meatmetal Sans drops flesh and bone themed weapons and two powerful coverings: The [[Flesh Totem]], which cuts enemy contact damage in half every 15 seconds, and the [[Blood Pact]], which doubles the player's maximum health, but allows them to be critically hit at a 25% chance. Meatmetal Sans also drops all ingredients to the [[Core of Calamity]] and also all the ingredients to the [[Life Alloy]].
 
@@ -579,7 +579,7 @@ Yharim Worm does not drop any items in particular but will drop a superfluous am
 {| style="width:100%"
 | width="25%" align="center" |[[File:Hydrogen.png|link=Hydrogen|220px]]
 | width="75%" |
-'''Dihydrogen Monoxide''' (Japanese: 一酸化二水素 ''Issankanisuiso'') is the SECRET VERSION of the final elemental that is normally fought before [[Supreme Cryogen]] (even though it's clearly better), and is a floating sea mine wrapped with unexploded ordinances with 310,000 health ({{expert|430,000}} in [[Expert mode]] and {{revengeance|640,880}} in [[Revengeance mode]]). It is summoned by disturbing the [[More Sunkener Sea]] and fights with epic more chaoticer explosions.
+'''Dihydrogen Monoxide''' (Japanese: 一酸化二水素 ''Issankanisuiso'') is the SECRET VERSION of the final elemental that is normally fought before [[Supreme Cryogen]] (even though it's clearly better), and is a floating sea mine wrapped with unexploded ordinances with 310,000 health ({{expert|430,000}} in [[Expert Mode|Expert mode]] and {{revengeance|640,880}} in [[Revengeance Mode|Revengeance mode]]). It is summoned by disturbing the [[More Sunkener Sea]] and fights with epic more chaoticer explosions.
 |}
 
 ===[[Profaned Guardians]]===
@@ -596,7 +596,7 @@ The Profaned Guardians drop the [[Profaned Core]], which is used to summon their
 {| style="width:100%"
 | width="25%" align="center" |[[File:Cryogen (1.1.5.0948).png|thumb]]
 | width="75%" |
-'''Supreme Cryogen''' is the final Cryogen clone, fought after all the other Cryogen bosses, the true final super final elemental that is normally fought after Moon Lord but before Providence, and is a old cryogen with shards surrounding it and summons 2 cryogen clones to circle around it which is [[Pathogen]] and [[scramodogen]]  with 110,000 health ({{expert|130,000}} in [[Expert mode]] and {{revengeance|140,880}} in [[Revengeance mode]]). 
+'''Supreme Cryogen''' is the final Cryogen clone, fought after all the other Cryogen bosses, the true final super final elemental that is normally fought after Moon Lord but before Providence, and is a old cryogen with shards surrounding it and summons 2 cryogen clones to circle around it which is [[Pathogen]] and [[scramodogen]]  with 110,000 health ({{expert|130,000}} in [[Expert Mode|Expert mode]] and {{revengeance|140,880}} in [[Revengeance Mode|Revengeance mode]]). 
 |}
 
 ===[[Providence, the Profaned Goddess]]===
@@ -770,7 +770,7 @@ The Wall of Gifts drops presents :) Yippie!
 | width="75%" |
 
 [[File:Auric Quantum Cooling Cell.png|right|link=The Codebreaker]]
-The '''The Fabricational Quartet''' (Japanese: 捏造カルテット ''Netsuzō karutetto'') are a trio of [[Exo Mechs]], namely Ares, Apollo and Artemis, and Thanatos, and they are the creations of '''Draedon''', a master blacksmith and cyborg scientist. They overall have 3,600,000 health ({{expert|5,760,000}} in [[Expert Mode]], and {{revengeance|6,624,000}} in [[Revengeance Mode]]). They are summoned anywhere by pressing the Contact button on a fully completed [[Codebreaker]]. The three The Fabricational Quartet are upgraded versions of the three [[Mechanical bosses]] (which are themselves upgraded versions of pre-hardmode bosses—The Twins are an upgrade of Eye of Cthulhu, Skeletron Prime is an upgrade of Skeletron, and The Destroyer is an upgrade of Eater of Worlds), with similar designs to the originals—Apollo and Artemis are inspired by [[The Twins]], Ares by [[Skeletron Prime]], and Thanatos by [[The Destroyer]]—but with unique attacks and an intricate fight progression that the player has influence over.
+The '''The Fabricational Quartet''' (Japanese: 捏造カルテット ''Netsuzō karutetto'') are a trio of [[Exo Mechs]], namely Ares, Apollo and Artemis, and Thanatos, and they are the creations of '''Draedon''', a master blacksmith and cyborg scientist. They overall have 3,600,000 health ({{expert|5,760,000}} in [[Expert Mode]], and {{revengeance|6,624,000}} in [[Revengeance Mode]]). They are summoned anywhere by pressing the Contact button on a fully completed [[Codebreaker]]. The three The Fabricational Quartet are upgraded versions of the three [[Mechanical Bosses|Mechanical bosses]] (which are themselves upgraded versions of pre-hardmode bosses—The Twins are an upgrade of Eye of Cthulhu, Skeletron Prime is an upgrade of Skeletron, and The Destroyer is an upgrade of Eater of Worlds), with similar designs to the originals—Apollo and Artemis are inspired by [[The Twins]], Ares by [[Skeletron Prime]], and Thanatos by [[The Destroyer]]—but with unique attacks and an intricate fight progression that the player has influence over.
 
 Each mech drops their own set of complex mechanical weaponry, as well as [[Exo Prism]]s, which are used to craft [[Draedon's Forge]] and [[Miracle Matter]], and therefore the ultimate Exo weapons. 
 |}
@@ -787,7 +787,7 @@ Hekate does not spawn on its own, and requires the player to construct [[The Cod
 | width="75%" |
 
 [[File:Auric Quantum Cooling Cell.png|right|link=The Codebreaker]]
-'''XP-00 Hypnos''' (Japanese: XP-00 ヒュプノス ''XP - 00 hyupunosu'') is a highly technological and massive mechanical brain with an exposed purple eye, having 1,320,000 health ({{expert|2,112,000}} in [[Expert mode]], and {{revengeance|3,168,000}} in [[Revengeance mode]]). It is another one of Draedon's creations, serving as an optional, alternate version of the The Fabricational Quartet fight, where the player faces against one single mech instead of four. It can be summoned anywhere by pressing the Contact button on a fully completed [[Codebreaker]] with a [[Bloody Vein]] inserted. Hypnos fights by summoning a storm of XP-00 Hypnos Aergian Neurons to help it, along with occasionally performing attacks itself.
+'''XP-00 Hypnos''' (Japanese: XP-00 ヒュプノス ''XP - 00 hyupunosu'') is a highly technological and massive mechanical brain with an exposed purple eye, having 1,320,000 health ({{expert|2,112,000}} in [[Expert Mode|Expert mode]], and {{revengeance|3,168,000}} in [[Revengeance Mode|Revengeance mode]]). It is another one of Draedon's creations, serving as an optional, alternate version of the The Fabricational Quartet fight, where the player faces against one single mech instead of four. It can be summoned anywhere by pressing the Contact button on a fully completed [[Codebreaker]] with a [[Bloody Vein]] inserted. Hypnos fights by summoning a storm of XP-00 Hypnos Aergian Neurons to help it, along with occasionally performing attacks itself.
 
 Like the The Fabricational Quartet, Hypnos drops complex mechanical weaponry, as well as [[Exo Prism]]s, which are used to craft [[Draedon's Forge]] and [[Miracle Matter]], and therefore the ultimate Exo weapons. 
 |}
@@ -816,7 +816,7 @@ After her defeat, the lookalike [[Brimstone Witch]] [[town NPC]] will spawn, all
 | width="75%" |
 
 [[File:Shadowspec_Bar.gif|right|link=Shadowspec Bar]]
-'''XB-10 HuY''' (Japanese: XB-10 ロスバフ ''XB - 10 rosubafu'') is a highly technological amalgamation whose tech is based on the original trio of The Fabricational Quartet, serving as a culmination of Draedon's expertise, with 1,980,000 health ({{expert|2,640,000}} in [[Expert mode]], and {{revengeance|3,300,000}} in [[Revengeance mode]]). It is summoned anywhere by pressing the Contact button on a fully completed [[Codebreaker]] with a single [[Shadowspec Bar]] inserted. HuY fights with a continuous barrage of lasers and scythes dealing high damage, which could overwhelm the player if they aren't fully ready to fight. HuY also summons a horde of HuY Peepers, serving as high-output minions contributing to this barrage of numerous projectiles. Additionally, HuY occasionally teleports to the corner of the screen and shoots a four-pronged deathray.
+'''XB-10 HuY''' (Japanese: XB-10 ロスバフ ''XB - 10 rosubafu'') is a highly technological amalgamation whose tech is based on the original trio of The Fabricational Quartet, serving as a culmination of Draedon's expertise, with 1,980,000 health ({{expert|2,640,000}} in [[Expert Mode|Expert mode]], and {{revengeance|3,300,000}} in [[Revengeance Mode|Revengeance mode]]). It is summoned anywhere by pressing the Contact button on a fully completed [[Codebreaker]] with a single [[Shadowspec Bar]] inserted. HuY fights with a continuous barrage of lasers and scythes dealing high damage, which could overwhelm the player if they aren't fully ready to fight. HuY also summons a horde of HuY Peepers, serving as high-output minions contributing to this barrage of numerous projectiles. Additionally, HuY occasionally teleports to the corner of the screen and shoots a four-pronged deathray.
 
 HuY enrages when the player leaves the range of the deathray. When HuY is enraged, its attacks will deal triple the damage and HuY gains 90% damage reduction until the players returns.
 
@@ -1181,7 +1181,7 @@ It drops a hefty amount of [[Luminite Bar]]s without needing to refight the [[Mo
 [[File:Chum Caster.png|right|link=Chum Caster]]
 The '''Charm Gar''' (Japanese: チャームガー ''Chāmugā'') is a bloodflare gar mini-boss with 65,000 ({{expert|95,000}}) health. It attacks by lunging at the player and launching homing bombs towards them. It is spawned through [[Fishing]] on the [[Surface]] during a [[Blood Moon]] after [[Providence, the Profaned Goddess]] has been defeated.
 
-It drops [[Blood Orb]]s, [[Bloodstone]], and [[Bloodstone Bar]]s, it can also drop the [[Bloodflare Rod]], a useful Godseeker Mode [[Fishing Poles|Fishing Pole]]. 
+It drops [[Blood Orb]]s, [[Bloodstone]], and [[Bloodstone Bar]]s, it can also drop the [[Bloodflare Rod]], a useful Godseeker Mode [[Fishing poles|Fishing Pole]]. 
 |}
 
 ===[[Heavenly Ogsculite]]===
@@ -1295,7 +1295,7 @@ It drops the [[Terminus]] and a couple other miscellaneous items upon defeat.
 [[File:Scoria Ore.png|right|link=Scoria Ore]]
 '''Lav'e Rugamarius''' (Enchanting Table: ∷ᒷᓵꖌ𝙹リ╎リ⊣ ᓭℸ ̣ ᔑ╎リ 𝙹⎓ ⊣𝙹↸ ''"The Reckoning Stain of God"'') is a deformed humanoid centipede mini-boss with 600,000 ({{revengeance|645,000}}) health. It fights by crawling towards the player, dealing percentage-based damage, and using its hands to either swat at the player or push them into its mouth. It does not spawn on its own and only appears when right-clicking La Ruga with a piece of [[Scoria Ore]] after it spawns on the surface when it has been defeated once.
 
-It unlocks the monitor room in the [[Exosphere]] [[Arsenal labs|Lab]] when defeated.
+It unlocks the monitor room in the [[Exosphere]] [[Arsenal Labs|Lab]] when defeated.
 |}
 
 ===[[Primordial Rainbow Slime]] {{dei}}===

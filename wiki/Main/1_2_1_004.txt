@@ -193,7 +193,7 @@ The ''' 1.2.1.004''' update featured many balance changes and other adjustments 
 *Various armor sets' life-based stat boosts were nerfed by varying amounts, ranging from a 50% reduction to an 80% one. Life-based boosts are now approximately exponential instead of linear. The following armors were changed:
 **[[Daedalus armor]].
 **[[Reaver armor]].
-**[[Ataxia armor]].
+**[[Ataxia Armor|Ataxia armor]].
 **[[Xeroc armor]] (only 40%-to-20% life range stats were nerfed).
 
 === [[Buffs]] and [[Debuffs]] ===

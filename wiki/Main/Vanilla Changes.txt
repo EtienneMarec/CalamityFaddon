@@ -97,7 +97,7 @@ The '''Difficulty Indicator''' is a UI element that is located to the left side 
 **The '''Warding''' modifier now gives a {{color|1%|green}} Damage Reduction and increases defense by {{color|+4|green}} / {{color|+6|green}} once Wall of Flesh has been defeated / {{color|+7|green}} once Golem has been defeated / {{color|+8|green}} once Moon Lord has been defeated / {{color|+9|green}} once Providence has been defeated / {{color|+10|green}} once Polterghast has been defeated / {{color|+12|green}} once The Devourer of Gods has been defeated / {{Color|+15|green}} once [[Yharon]] has been defeated.
 
 === Environment ===
-*In the [[Snow biome|Snow]] and [[Ice biome]]s in [[Expert mode]], the player is inflicted with [[Frozen Lungs]] when submerged in water, draining their breath much faster; however, the water no longer inflicts [[Chilled]] on the player. This feature can also be reverted though editing the configuration options.
+*In the [[Snow biome|Snow]] and [[Ice biome]]s in [[Expert Mode|Expert mode]], the player is inflicted with [[Frozen Lungs]] when submerged in water, draining their breath much faster; however, the water no longer inflicts [[Chilled]] on the player. This feature can also be reverted though editing the configuration options.
 *[[Boulder]] [[traps]] deal less damage ({{dv|140|182|227|261}}), but inflict [[Broken Armor]] for 10 seconds on hit.
 *[[Explosives|Explosive]] traps deal much less damage ({{dv|350|450||517}}), but inflict [[On Fire!]] for 10 seconds.
 *[[Sandstorm]]s cannot occur until the [[Desert Scourge]] is defeated.
@@ -124,7 +124,7 @@ The Calamity Mod introduces a new mechanic known as ''Weak Point''s or ''Weak Sp
 == NPCs ==
 === Town NPCs ===
 *All [[Town NPCs]] from both Calamity and Vanilla, as well as the [[Eternia Crystal]] are made immune to every debuff.
-*All Town NPCs take 2 times as much damage from all projectiles in Normal mode and 4 times as much in [[Expert mode]]. This is to make them more consistent with the damage the player takes.
+*All Town NPCs take 2 times as much damage from all projectiles in Normal mode and 4 times as much in [[Expert Mode|Expert mode]]. This is to make them more consistent with the damage the player takes.
 *Clentaminator solutions cost {{sc|5}}, as opposed to the original price of {{sc|25}}.
 *Certain items with different requirements in progression are made alternatively available through Town NPCs.
 *With the exception of the Party Girl, items normally just dropped by certain Town NPCs are now sold by them.
@@ -202,7 +202,7 @@ The Calamity Mod changes Vanilla Boss AI in both Revengeance Mode and Death Mode
 *[[Monk armor]] now grants 15% minion damage, 10% melee damage, 10% melee criticial strike chance and 10% melee speed.
 *[[Squire armor]] now grants 3 life regen and 15% melee and minion damage.
 *[[Huntress armor]] and [[Red Riding armor]] now grant 10% minion and ranged damage.
-*[[Apprentice armor]] now grants 5% minion damage and 15% magic critical strike chance.
+*[[Apprentice Armor|Apprentice armor]] now grants 5% minion damage and 15% magic critical strike chance.
 *[[Shinobi Infiltrator armor]] now grants 30% minion damage, 10% melee damage, 10% melee criticial strike chance and 10% melee speed.
 *[[Valhalla Knight armor]] now grants 6 life regen and 10% melee and minion damage.
 *[[Dark Artist armor]] now grants 10% minion damage and 15% magic critical strike chance.
@@ -212,7 +212,7 @@ The Calamity Mod changes Vanilla Boss AI in both Revengeance Mode and Death Mode
 *[[Solar Flare armor]]'s defense is increased to a total of 94, and the dash distance performed by the Solar Blaze is increased.
 *[[Vortex armor]]'s stealth mode only provides 40% ranged damage instead of 80%, and 15% ranged crit instead of 20%.
 *[[Nebula armor]]'s [[Life Nebula|Life]] and [[Damage Nebula|Damage Booster]]s have been nerfed. The effect of the Damage Boosters is halved to increase damage by 7.5%/15%/22.5%. The effect of the Life Boosters is halved.
-*[[Stardust armor|Stardust Plate]] and [[Stardust armor|Leggings]] have their minion slot boosts reduced from 2 to 1, resulting in a net loss of 2 minion slots from the armor.
+*[[Stardust Armor|Stardust Plate]] and [[Stardust Armor|Leggings]] have their minion slot boosts reduced from 2 to 1, resulting in a net loss of 2 minion slots from the armor.
 
 === Weapons ===
 The Calamity Mod re-balances a significant amount of vanilla [[weapons]] by buffing or nerfing certain attributes such as damage, granting auto-use, and changing mana costs.

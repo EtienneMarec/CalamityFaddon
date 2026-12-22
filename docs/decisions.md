@@ -6608,6 +6608,9 @@ Type « Crafting material » et type2 « Covering » : `gen_items.py` en faisait
 - Corrigé d'après le mod : classe Spy (nom en jeu), Umbrus appelé par le Genesis après le Boss Rush (la Vision of the Tyrant n'existe pas), Godseeker Yharim et l'Eschaton
   signalés comme pas encore dans le mod, fin de page (le développement de Calamity est terminé). Redirection Rogue Emblem → Spy Emblem.
 - **[technique]** `{{guide header}}` ne fait plus de lien vers un numéro de version sans page (24 liens rouges).
+- Liens rouges du wiki : 502 liens à une majuscule ou à un pluriel près corrigés dans `wiki/` ; 72 liens « X coverings » de la page Coverings remis sur « X armor ».
+  **[technique]** `miraheze_export.py` (`vanilla_redirects`) : un objet, PNJ ou buff de Terraria cité sans page redirige vers le wiki Terraria (196). Masques, trophées, sacs,
+  tables et établis du mod sans page : `mod_redirects.json`. Restent rouges les objets et ennemis cités sans page (décision en attente) et les noms de projectiles.
 - Les guides de combat des boss de Calamity, écrits pour les versions 1.4.5 à 2.0.2, ne sont pas relus : leur bandeau donne la version.
 
 ### Recettes oubliées par les registres (22/12, les deux modes)

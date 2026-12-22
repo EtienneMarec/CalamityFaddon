@@ -178,7 +178,7 @@ The '''1.2.1.001''' update overhauled the [[Supreme Calamitas]] fight and added 
 *[[Stasis Probe]]s now take up 25 NPC slots instead of 4.
 
 === [[Items]] ===
-*[[Ataxia armor]]'s on hit explosions now hit every 8 frames instead of setting target immunity frames to 6.
+*[[Ataxia Armor|Ataxia armor]]'s on hit explosions now hit every 8 frames instead of setting target immunity frames to 6.
 *Melee Ataxia armor's flames now hit every 6 frames instead of setting target immunity frames to 4.
 *Changed the final line of [[Elemental Gauntlet]]'s tooltip from "Normal enemies will sometimes die instantly when critically hit with a melee weapon" to "Melee attacks have a chance to instantly kill normal enemies".
 *Nerfed [[Nebulous Core]]'s damage and critical strike chance boosts from 20% to 10%.

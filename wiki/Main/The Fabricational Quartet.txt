@@ -754,7 +754,7 @@ Regardless of the type of attack, open segments always fire at each individual p
 ****Another teaser of the song can be heard [https://www.youtube.com/watch?v=ZzzP94WIWl8 here.]
 **If the Calamity Music add-on mod is disabled, '''Boss 3''' will play instead.
 *The [[Music|theme]] of the Fabricational Quartet while fought in [[The Exosphere]] is '''Omniscius Calculus''', which was composed by [https://www.youtube.com/channel/UC9-he3YiufwuKDBv2UaxeXw Jteoh].
-*The designs of the Fabricational Quartet are based on the [[mechanical bosses]]. This can be reflected by the second letter in their names, which correspond to the soul drops of the predecessors.
+*The designs of the Fabricational Quartet are based on the [[Mechanical Bosses|mechanical bosses]]. This can be reflected by the second letter in their names, which correspond to the soul drops of the predecessors.
 **XS-01 Artemis and XS-03 Apollo are based on [[Retinazer]] and [[Spazmatism]] respectively, which drop [[Soul of Sight]].
 **XM-05 Thanatos is based on [[The Destroyer]], which drops [[Soul of Might]].
 **XF-09 Ares is based on [[Skeletron Prime]], which drops [[Soul of Fright]].

@@ -5,7 +5,7 @@
 File:Sulphurous Sea Surface Background.png|The [[Sulphurous Sea]]'s background.
 File:Astral Surface Background.png|The [[Astral Infection]]'s main background.
 File:Astral Desert Surface Background.png|The Astral [[Desert]]'s background.
-File:Astral Snow Surface Background.png|The Astral [[Snow Biome]]'s background.
+File:Astral Snow Surface Background.png|The Astral [[Snow biome|Snow Biome]]'s background.
 </gallery>
 
 == Underground backgrounds ==

@@ -16,7 +16,7 @@
 }}
 }}
 
-The '''Blood Pact''' is a [[Hardmode]] [[covering]] that drops from the [[Ravager]]. It doubles the player's max health when equipped, but allows [[enemies]] and projectiles to land critical hits at a 25% chance, which deal 2.25 times the normal damage. After being critically hit, the player gains the '''Bloody Boost''' [[buff]], which grants 5% damage, 20 [[defense]], 10% [[damage reduction]], increased [[immunity frames]] (identical to the [[Cross Necklace]]), increased life regeneration (identical to the [[Crimson armor]]), and increased [[Recovery Potions|healing potions]]' effectiveness by 50%.
+The '''Blood Pact''' is a [[Hardmode]] [[covering]] that drops from the [[Ravager]]. It doubles the player's max health when equipped, but allows [[enemies]] and projectiles to land critical hits at a 25% chance, which deal 2.25 times the normal damage. After being critically hit, the player gains the '''Bloody Boost''' [[buff]], which grants 5% damage, 20 [[defense]], 10% [[Damage Reduction|damage reduction]], increased [[immunity frames]] (identical to the [[Cross Necklace]]), increased life regeneration (identical to the [[Crimson armor]]), and increased [[Recovery Potions|healing potions]]' effectiveness by 50%.
 
 == Crafting ==
 === Used in ===

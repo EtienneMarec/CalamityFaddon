@@ -11,13 +11,13 @@
 | bufftip = The leaves are powerful
 | sell = {{value|0|4|20|0}}
 }}
-The '''Leaves of Crabulon''' are [[Pre-Hardmode]] [[buff potions]] dropped by [[Crabulon]]. It grants the user the '''Leaves Power''' [[buff]] when consumed, granting the following effects:
+The '''Leaves of Crabulon''' are [[Pre-Hardmode]] [[Buff Potions|buff potions]] dropped by [[Crabulon]]. It grants the user the '''Leaves Power''' [[buff]] when consumed, granting the following effects:
 *+6% all damage
 *+2% all crit chance
 *+5% increased mining speed
 *+100% increased minion knockback
 *+15% movement speed
-*+6% increased [[damage reduction]]
+*+6% increased [[Damage Reduction|damage reduction]]
 *+8 [[defense]]
 
 == Crafting ==

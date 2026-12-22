@@ -26,7 +26,7 @@ The following debuffs will be converted to net-positive effects while the player
 *[[Ichor (debuff)|Ichor]] gives +20 net defense.
 *[[Obstructed]] cancels vision obstruction and gives +50 defense, +50% damage and +25% critical strike chance.
 *[[Slow]] cancels movement penalty and provides 1.5x move speed.
-*[[War Cleave]] gives 10% [[damage reduction]].
+*[[War Cleave]] gives 10% [[Damage Reduction|damage reduction]].
 *[[Weak]] gives +10% net melee damage, +10 net defense, and +20% net move speed.
 
 Any [[Boss]] [[Treasure Bag]] in [[Revengeance Mode]] has a 1.67% chance of containing this covering.

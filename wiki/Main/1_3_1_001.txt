@@ -134,8 +134,8 @@ The '''1.3.1.001''' update continued to polish the [[Abyss]] and [[Sulphurous Se
 **Buffed health from {{dv|190,000|380,000}} to {{dv|250,000|500,000}}.
 **Can no longer spawn if any other Abyss minibosses are currently alive.
 *Eidolon Wyrm changes:
-**Buffed [[Eidolon Wyrm (juvenile)|juvenile wyrm]]'s health from {{dv|300,000|600,000}} to {{dv|330,000|660,000}}.
-**Buffed [[Eidolon Wyrm (adult)|adult wyrm]]'s damage reduction from 40% to 50%.
+**Buffed [[Eidolon Wyrm (Juvenile)|juvenile wyrm]]'s health from {{dv|300,000|600,000}} to {{dv|330,000|660,000}}.
+**Buffed [[Eidolon Wyrm (Adult)|adult wyrm]]'s damage reduction from 40% to 50%.
 **Lowered the force of both wyrms' telekinetic push.
 **Both wyrms can no longer naturally spawn if any other Abyss minibosses are currently alive.
 *[[Gnasher]] now has knock back resistance.

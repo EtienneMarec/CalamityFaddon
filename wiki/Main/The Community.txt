@@ -23,7 +23,7 @@ Note that the life regen bonuses listed below only apply if the player currently
 {{recipes|ingredient={{PAGENAME}}}}
 
 == Stat Scaling ==
-The stats presented in the table are not cumulative, rather, they are the exact stat boost the item grants after defeating each boss and the prior bosses. For example, if the player has defeated all bosses up to and including the Queen Bee, they would gain +1 life regen, +2.25% [[damage reduction]], +4 defense etc.
+The stats presented in the table are not cumulative, rather, they are the exact stat boost the item grants after defeating each boss and the prior bosses. For example, if the player has defeated all bosses up to and including the Queen Bee, they would gain +1 life regen, +2.25% [[Damage Reduction|damage reduction]], +4 defense etc.
 
 {| class="terraria lined"
 ! Boss !! Life Regen<ref>Life regen bonuses only apply if the player currently has negative life regen.</ref> !! Damage Reduction !! Defense !! Critical Strike Chance !! Damage !! Melee Speed !! Minion Knockback !! Movement Speed !! Flight Time !! Max Life

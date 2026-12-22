@@ -546,6 +546,7 @@ def build():
         elif not src.startswith("_") and page not in out and dst not in files and not dst.startswith("tgc:"):
             print("  redirection du mod vers une page absente :", src, "->", dst)
     print(f"Redirections des noms du mod : {n}")
+    print(f"Noms de Terraria cités sans page (redirections vers son wiki) : {vanilla_redirects(out)}")
     print(f"Pages de catégories utilisées sans page (tools/miraheze/wanted_categories.json) : {category_stubs(out)}")
     print(f"Ensembles « X coverings » (vandalisme de « armor ») : {coverings_redirects(out, files)}")
     # Miraheze refuse d'envoyer un fichier dont le nom contient « .exe » (Baby Skeletron Head.exe.png...) : fichier envoyé
@@ -639,6 +640,22 @@ def category_stubs(out):
 def pattern_npc(name):
     """« X NPCs » (environnement) n'a une page que si X est une page du wiki (pas « Pretty bad ngl... NPCs »)."""
     return name.endswith(" NPCs") and not re.search(r"( AI| Ai| resistant| vulnerable) NPCs$|only NPCs$", name)
+
+
+VANILLA_CITED = re.compile(r"\[\[([^\]|#{}<>:]+)|\{\{(?:item|npc|eil)\s*\|\s*([^|}{=<>:]+)[|}]|^\|\s*([A-Z][^|=\n{}<>:]+?)\s*\|\s*\d+\s*$",
+                           re.I | re.M)
+
+
+def vanilla_redirects(out):
+    """Objet, PNJ ou buff de Terraria cité (lien, {{item}}, ingrédient d'une recette) sans page ici : redirection vers le
+    wiki Terraria. Nombre de redirections créées."""
+    names = set()
+    for title, text in out.items():
+        if not REDIRECT.match(text) and not title.startswith("User"):
+            names.update(norm(next(g for g in m if g)) for m in VANILLA_CITED.findall(text) if any(m))
+    wanted = {n for n in names if n and n in VANILLA and n not in out}
+    out.update({n: "#REDIRECT [[tgc:" + n + "]]" for n in wanted})
+    return len(wanted)
 
 
 def coverings_redirects(out, files):

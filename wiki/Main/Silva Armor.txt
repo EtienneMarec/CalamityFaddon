@@ -30,7 +30,7 @@ The '''Silva Armor''' provides 44 defense, 12% increased damage and 8% increased
 Regardless of the headpiece chosen, equipping a full set of Silva armor will provide the following set bonuses:
 *Occasionally spawns healing leaf orbs upon enemy hits.
 *Boosts maximum run speed and acceleration by 5%.
-*If the wearer is reduced to 0 HP, they will receive the [[Silva Immunity]] [[buff]], which makes them [[Death Prevention|unable to die]] for 8 seconds.
+*If the wearer is reduced to 0 HP, they will receive the [[Silva Immunity]] [[buff]], which makes them [[Death prevention|unable to die]] for 8 seconds.
 **This effect has a 5 minute cooldown before it can trigger again. The cooldown does not decrement during boss fights or events.
 **If the wearer is wearing [[Silva Wings]] or is under the effects of the [[Draconic Surge]] buff when this activates, they will be healed to half health.
 

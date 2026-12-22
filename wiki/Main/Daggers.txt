@@ -16,7 +16,7 @@
 |}
 
 == Notes ==
-*If the player has the [[Invisibility]] [[buff]] while holding a dagger, their [[rogue stealth]] build rate is increased by 20%, even while they are moving.
+*If the player has the [[Invisibility]] [[buff]] while holding a dagger, their [[Rogue Stealth|rogue stealth]] build rate is increased by 20%, even while they are moving.
 {{-}}
 {{Master Template Weapons
 | show-main  = yes

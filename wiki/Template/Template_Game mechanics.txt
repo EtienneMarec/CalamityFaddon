@@ -19,7 +19,7 @@
 |-
 
 !style="padding: 0.2em 0.5em" | Player
-|style="padding: 0.2em 0.5em" | [[Adrenaline Meter]]{{•}}[[Aggro]]{{•}}[[Buffs]] and [[Debuffs]]{{•}}[[Death Prevention]]{{•}}[[Defense]]{{•}}[[Rage Meter]]{{•}}[[Stamina Meter]] {{fantag|Catalyst}}
+|style="padding: 0.2em 0.5em" | [[Adrenaline Meter]]{{•}}[[Aggro]]{{•}}[[Buffs]] and [[Debuffs]]{{•}}[[Death prevention|Death Prevention]]{{•}}[[Defense]]{{•}}[[Rage Meter]]{{•}}[[Stamina Meter]] {{fantag|Catalyst}}
 |-
 
 !style="padding: 0.2em 0.5em" | Other

@@ -496,7 +496,7 @@ NEW
 *[[Acidwood]] and [[Astral Monolith]] trees now have drops upon shaking:
 {{collapse top|Tree Drop List}}
 *Acidwood Tree can now drop the following from shaking:
-**6.67% chance for a [[Bomb]] projectile to drop in [[For the worthy]] seed.
+**6.67% chance for a [[Bomb]] projectile to drop in [[For the Worthy|For the worthy]] seed.
 **2.86% chance for 1-2 [[Rotten Egg]]s during [[Halloween]]. <!-- theoretically subtracting the above but we'll let it slide for conditional shake events from now on -->
 **8.33% chance for 1-3 [[Acidwood]]. 
 **4.58% chance for 50 [[Copper Coin]]s to 3 [[Gold Coin]]s.
@@ -627,7 +627,7 @@ NEW
 **Decreased the sell price of [[Glaive]] from {{sc|28}} to {{sc|26}} {{cc|66}}.
 **Decreased the sell price of [[God's Paranoia]] from {{gc|3}} {{sc|60}} to {{gc|2}} {{sc|80}}.
 **[[Halibut Cannon]] is now {{rare|16}} instead of {{rare|10}}, increased sell price accordingly.
-**Increased the sell price of [[Hydrothermic Armor]] and [[Plague Reaper Vest]] from {{gc|4}} {{sc|80}} to {{gc|12}}.
+**Increased the sell price of [[Hydrothermic armor|Hydrothermic Armor]] and [[Plague Reaper Vest]] from {{gc|4}} {{sc|80}} to {{gc|12}}.
 **Increased the sell price of [[Hydrothermic Headgear]], [[Hydrothermic Helm]], [[Hydrothermic Helmet]], [[Hydrothermic Hood]], [[Hydrothermic Mask]], and [[Plague Reaper Mask]] from {{gc|6}} to {{gc|12}}.
 **Increased the sell price of [[Hydrothermic Subligar]] and [[Plague Reaper Striders]] from {{gc|3}} {{sc|60}} to {{gc|12}}.
 **Increased the sell price of [[Marnite Architect Headgear]], [[Marnite Architect Toga]], [[Snow Ruffian Chestplate]], [[Snow Ruffian Greaves]], and [[Snow Ruffian Mask]] from {{sc|15}} to {{sc|20}}.
@@ -636,11 +636,11 @@ NEW
 **Decreased the sell price of [[Omega Blue Tentacles]] from {{gc|35}} {{sc|25}} to {{gc|26}}.
 **Increased the sell price of [[Poison Pack]] from {{sc|6}} {{cc|60}} to {{sc|6}} {{cc|66}}.
 **Increased the sell price of [[Shroomite Visage]] from {{gc|6}} to {{gc|7}} {{sc|50}}.
-**Increased the sell price of [[Silva Armor]] from {{gc|14}} {{sc|40}} to {{gc|28}}.
+**Increased the sell price of [[Silva armor|Silva Armor]] from {{gc|14}} {{sc|40}} to {{gc|28}}.
 **Increased the sell price of [[Silva Horned Hood]] and [[Silva Masked Cap]] from {{gc|18}} to {{gc|28}}.
 **Increased the sell price of [[Silva Leggings]] from {{gc|10}} {{sc|80}} to {{gc|28}}.
 **[[Stat Meter]] is now {{rare|3}} instead of {{rare|1}}, increased sell price accordingly.
-**Increased the sell price of [[Statigel Armor]] from {{sc|80}} to {{gc|2}} {{sc|40}}.
+**Increased the sell price of [[Statigel armor|Statigel Armor]] from {{sc|80}} to {{gc|2}} {{sc|40}}.
 **Increased the sell price of [[Statigel Cap]], [[Statigel Headgear]], [[Statigel Helm]], [[Statigel Hood]], and [[Statigel Mask]] from {{gc|1}} to {{gc|2}} {{sc|40}}.
 **Increased the sell price of [[Statigel Greaves]] from {{sc|60}} to {{gc|2}} {{sc|40}}.
 **Increased the sell price of [[Sulphurous Breastplate]] from {{sc|23}} to {{sc|40}}.

@@ -257,7 +257,7 @@ Killed
 == Aftermath ==
 
 * Once Cryogen is defeated for the first time, Ambrosium spawns in the Aether biome.
-* If at least two [[mechanical bosses]] have been defeated, [[Cryo Slime|Cryo Slimes]] will begin to spawn in the Cavern layer.
+* If at least two [[Mechanical Bosses|mechanical bosses]] have been defeated, [[Cryo Slime|Cryo Slimes]] will begin to spawn in the Cavern layer.
 * The [[Archmage]] will begin to arrive if provided suitable housing.
 ** If the Archmage isn't in the player's current world, he will drop alongside Cryogen's loot.
 * The [[Angry Dog]] enemy's stats are increased and will start dropping [[Essence of Eleum]].

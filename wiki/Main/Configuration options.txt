@@ -59,7 +59,7 @@ The following settings are listed in the CalamityConfig.json file. Editing these
 | Speedrun Timer Y Position<br/>(<code>SpeedrunTimerPosY</code>) || <code>16</code> to <code>1000</code><br/>(Default: 16) || The Y position of the Speedrun Timer.
 |-
 | rowspan="8" | General Gameplay [[Vanilla changes|Changes]]
-| Early Hardmode Progression Rework<br/>(<code>EarlyHardmodeProgressionRework</code>) || <code>true</code> or <code>false</code><br/>(Default: true) || Demon Altars no longer spawn ores and crimson/corruption blocks when broken.<br/>[[Wall of Flesh]] spawns [[Cobalt Ore|Cobalt]] and [[Palladium Ore|Palladium ore]] on first kill.<br/>The first [[Mechanical bosses|mech boss]] you fight has 20% less HP and damage and spawns [[Mythril Ore|Mythril]] and [[Orichalcum Ore|Orichalcum ore]] on first kill.<br/>The second mech boss you fight has 10% less HP and damage and spawns [[Adamantite Ore|Adamantite]] and [[Titanium Ore|Titanium ore]] on first kill.<br/>The third mech boss spawns [[Hallowed Ore]] on first kill
+| Early Hardmode Progression Rework<br/>(<code>EarlyHardmodeProgressionRework</code>) || <code>true</code> or <code>false</code><br/>(Default: true) || Demon Altars no longer spawn ores and crimson/corruption blocks when broken.<br/>[[Wall of Flesh]] spawns [[Cobalt Ore|Cobalt]] and [[Palladium Ore|Palladium ore]] on first kill.<br/>The first [[Mechanical Bosses|mech boss]] you fight has 20% less HP and damage and spawns [[Mythril Ore|Mythril]] and [[Orichalcum Ore|Orichalcum ore]] on first kill.<br/>The second mech boss you fight has 10% less HP and damage and spawns [[Adamantite Ore|Adamantite]] and [[Titanium Ore|Titanium ore]] on first kill.<br/>The third mech boss spawns [[Hallowed Ore]] on first kill
 |-
 | Dash Key<br/>(<code>DashKey</code>) || <code>true</code> or <code>false</code><br/>(Default: false) || Causes the shift key to proc dashes instead of double tapping A or D.
 |-
@@ -75,7 +75,7 @@ The following settings are listed in the CalamityConfig.json file. Editing these
 |-
 | Boss Health Percentage Boost<br/>(<code>BossHealthBoost</code>) || <code>0</code> to <code>900</code><br/>(Default: 0) || Globally boosts the health of all bosses.<br/>Does not affect bosses that are already spawned.
 |-
-| rowspan="3" | [[Expert mode|Expert]] Changes
+| rowspan="3" | [[Expert Mode|Expert]] Changes
 | Reduce Expert Debuff Durations<br/>(<code>NerfExpertDebuffs</code>) || <code>true</code> or <code>false</code><br/>(Default: true)|| Debuffs in Expert Mode are no longer doubled
 |-
 | Rework Chilled Water<br/>(<code>ReworkChilledWater</code>) || <code>true</code> or <code>false</code><br/>(Default: true) || When enabled, [[water]] in the [[Snow biome|Snow]] and [[Ice biome]]s will [[Frozen Lungs|rapidly drain the player's breath]] instead of inflicting [[Chilled]].

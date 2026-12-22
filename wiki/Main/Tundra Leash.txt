@@ -10,9 +10,9 @@
 }}
 {{summoned|Angry Dog (Mount)|type=mount|name=Angry Dog (Mount)}}
 
-The '''Tundra Leash''' is a [[Pre-Hardmode]] [[mount]] summoning item obtained from the [[Snow Biome]] [[shrine]]. When used, it summons an Angry Dog which acts similarly to the Basilisk summoned by the [[Ancient Horn]] but is much slower. The Angry Dog is capable of moving at a speed of 33 mph horizontally and can reach 41 while moving vertically. Like the Basilisk, it can charge enemies and deals 50 damage upon contact. This damage can be boosted through summoner bonuses.
+The '''Tundra Leash''' is a [[Pre-Hardmode]] [[mount]] summoning item obtained from the [[Snow biome|Snow Biome]] [[shrine]]. When used, it summons an Angry Dog which acts similarly to the Basilisk summoned by the [[Ancient Horn]] but is much slower. The Angry Dog is capable of moving at a speed of 33 mph horizontally and can reach 41 while moving vertically. Like the Basilisk, it can charge enemies and deals 50 damage upon contact. This damage can be boosted through summoner bonuses.
 
-While horizontally moving at over half the mount's maximum run speed (16 mph), player [[damage reduction]] is increased by 10%. This is calculated independently from normal DR and is not affected by Calamity's DR scaling system.
+While horizontally moving at over half the mount's maximum run speed (16 mph), player [[Damage Reduction|damage reduction]] is increased by 10%. This is calculated independently from normal DR and is not affected by Calamity's DR scaling system.
 
 {{-}}
 {{Master Template Tools

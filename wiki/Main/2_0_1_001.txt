@@ -97,7 +97,7 @@ This update also rebalanced several boss AIs and ported the mod to tModLoader v2
 *Rebalanced [[Archerfish]], nerfed its base damage from 18 to 9, however, its use time has been decreased from 18 to 11.
 *Nerfed [[Ark of the Cosmos]] base damage from 2000 to 1300.
 *Rebalanced [[Ataraxia]], nerfed its base damage from 710 to 455, and increased the Main and Side Rocket projectile's extraUpdates from 2 to 3.
-*Nerfed the [[Chlorophyte armor]] set bonus:
+*Nerfed the [[Chlorophyte Armor|Chlorophyte armor]] set bonus:
 **Increased the Life Pulse delay from 3 seconds to 5 seconds
 **Increased the heal delay from 2.5 seconds to 4.5 seconds.
 **Additionally, Life Pulse sound effect has been removed, and the pulse is now only fired if the player is within 35 blocks of an enemy or if the player does not have full HP.

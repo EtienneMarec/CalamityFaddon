@@ -8,14 +8,14 @@ The '''1.1.7.911''' update added the [[Wulfrum]] equipment set and several [[Per
 == Additions ==
 *Added [[Wulfrum Drone]] and [[Wulfrum Slime]].
 *Added [[Hemagrape|Blood Orange]], [[Dragonfruit]], [[Sambucus Fruit|Elderberry]], [[Ethereal Core]], [[Miracle Fruit]], and [[Phantom Heart]].
-*Added [[Silva Armor]], [[Silva Helm]], [[Silva Leggings]], [[Wulfrum Armor]], [[Wulfrum Headgear]], [[Wulfrum Helm]], [[Wulfrum Helmet]], [[Wulfrum Hood]], [[Wulfrum Leggings]], and [[Wulfrum Mask]].
+*Added [[Silva armor|Silva Armor]], [[Silva Helm]], [[Silva Leggings]], [[Wulfrum armor|Wulfrum Armor]], [[Wulfrum Headgear]], [[Wulfrum Helm]], [[Wulfrum Helmet]], [[Wulfrum Hood]], [[Wulfrum Leggings]], and [[Wulfrum Mask]].
 *Added [[Wulfrum Shard]].
 *Added [[Omniblade]], [[Wulfrum Blade]], [[Wulfrum Bow]], [[Wulfrum Knife]], and [[Wulfrum Staff]].
 *Added [[Frost Flare]].
 *Added [[Irradiated]] and [[Whispering Death]].
 
 == Changes ==
-*[[Ataxia armor|Ataxia]] and [[Xeroc armor]]'s healing orbs now last for 4 seconds instead of 5.
+*[[Ataxia Armor|Ataxia]] and [[Xeroc armor]]'s healing orbs now last for 4 seconds instead of 5.
 *Buffed [[Blade of Enmity]]'s use time from 11 to 9.
 *Changed [[Bloody Worm Food]]'s tooltip from "Summons the" to "Summons the Perforators".
 *[[Counter Scarf]]'s [[Scarf Cooldown]] now lasts for 8 seconds instead of 5.

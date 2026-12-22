@@ -57,7 +57,7 @@ __TOC__
 | {{value|0|1|}}
 |
 *Obtainable in [[pre-Hardmode]]
-*While wearing [[Statigel Armor]] with any Statigel headpiece, the player's jump speed is increased by 15%.
+*While wearing [[Statigel armor|Statigel Armor]] with any Statigel headpiece, the player's jump speed is increased by 15%.
 |-
 | {{item|class=boldname|Starlight Wings}}
 | [[File:Starlight Wings (equipped).png|link=]]
@@ -605,7 +605,7 @@ These coverings allow flight but are not identified as wings or boosters.
 | +100%
 | +1 max minion and 5% increased minion damage while wearing the Stardust Armor
 |
-*While wearing [[Stardust armor]], the player gains one extra minion slot and minion damage is increased by 5%.
+*While wearing [[Stardust Armor|Stardust armor]], the player gains one extra minion slot and minion damage is increased by 5%.
 
 |-
 | {{item|class=boldname|Solar Wings}}

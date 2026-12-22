@@ -20,7 +20,7 @@
 | element3 = Holy
 }}
 
-'''Sticky Spiky Balls''' are craftable consumable [[Pre-Hardmode]] [[spiky balls]]. They throw gravity-affected spiky balls that stick to solid blocks and platforms. They additionally latch onto enemies and deal damage every second for 5 seconds, as well as inflicting the [[Slimed]] [[debuff]]. Up to 10 balls can be stuck on an enemy at once.
+'''Sticky Spiky Balls''' are craftable consumable [[Pre-Hardmode]] [[Spiky Balls|spiky balls]]. They throw gravity-affected spiky balls that stick to solid blocks and platforms. They additionally latch onto enemies and deal damage every second for 5 seconds, as well as inflicting the [[Slimed]] [[debuff]]. Up to 10 balls can be stuck on an enemy at once.
 
 Performing a [[stealth strike]] with Sticky Spiky Balls causes seven spiky balls to be thrown instead of one and allows each ball to last for 20 seconds instead of the typical 5 seconds.
 

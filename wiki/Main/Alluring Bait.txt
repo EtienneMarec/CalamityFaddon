@@ -15,7 +15,7 @@ Alluring Bait increases the chance to catch potion fish through the formula (Fis
 {{recipes|view=infobox|ingredient={{PAGENAME}}}}
 
 == Notes ==
-*Alluring Bait can only be caught with a 1/25 (4%) chance if fishing with between 40 and 159 [[fishing power]].
+*Alluring Bait can only be caught with a 1/25 (4%) chance if fishing with between 40 and 159 [[Fishing Power|fishing power]].
 *Despite having "Bait" in its name, it is an [[covering]] and not [[tgc:Bait|fishing bait]].
 {{-}}
 {{Master Template Equipables

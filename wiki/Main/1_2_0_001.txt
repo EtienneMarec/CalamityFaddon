@@ -355,7 +355,7 @@ The '''1.2.0.001''' update added the [[Polterghast]] [[boss]] and a new [[Reveng
 **Extra defense boost now activates when the player is under 10% life instead of 15%.
 **Base defense nerfed from 15 to 12.
 *[[Reaver armor]]'s ranged set bonus now uses custom rockets which deal 2.4x of an attack's damage instead of 3x.
-*Nerfed [[Wulfrum Armor]]'s defense from 3 to 2.
+*Nerfed [[Wulfrum armor|Wulfrum Armor]]'s defense from 3 to 2.
 *Nerfed [[Wulfrum Leggings]]' defense from 2 to 1.
 
 ==== [[Weapons]] ====

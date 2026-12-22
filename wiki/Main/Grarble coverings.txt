@@ -53,7 +53,7 @@ The full set grants the following stats and bonuses (this includes the set bonus
 {{recipes|view=infobox|result=LIKE Grarble Platemail/Grarble Greaves/Grarble Weighted Helm}}
 
 == Tips ==
-*Most players prefer acquiring the Grarble coverings before the [[Old Hunter coverings]] due to the former not requiring farming rare enemies in the ocean.
+*Most players prefer acquiring the Grarble coverings before the [[Old Hunter armor|Old Hunter coverings]] due to the former not requiring farming rare enemies in the ocean.
 
 {{-}}
 

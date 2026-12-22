@@ -261,7 +261,7 @@ The '''2.0.0.001''' (or '''2.0.0.1''') update upgraded the mod to Terraria [[tgc
 *[[Statis' Ninja Belt]] now requires the [[Frog Gear]] instead of the [[Frog Leg]] in its recipe. Statis' Ninja Belt now allows the player to swim.
 *True Night's Edge now requires 3 [[Soul of Fright|Souls of Fright]], 3 [[Soul of Might|Souls of Might]], and 3 [[Soul of Sight|Souls of Sight]] instead of 20 of each in its recipe.
 *[[Truffle Worm]]s can no longer be crafted.
-*[[Turtle armor]], [[Shroomite armor]], and [[Spectre armor]] can now be crafted with [[Chlorophyte armor]] and their corresponding base material.
+*[[Turtle armor]], [[Shroomite armor]], and [[Spectre armor]] can now be crafted with [[Chlorophyte Armor|Chlorophyte armor]] and their corresponding base material.
 *[[Wooden Boomerang]] can now be crafted with 7 of Any Wood at a [[Work Bench]].
 *[[Zenith]] now requires 5 [[Auric Bar]]s in its recipe and is now crafted at a [[Cosmic Anvil]].
 

@@ -28,7 +28,7 @@ The '''1.4.2.001''' update introduced the [[Sunken Sea]] biome, along with vario
 *Added [[Explosive Shotgun Shell]].
 
 ==== Other ====
-*Added [[Spy Stealth]].
+*Added [[Spy stealth|Spy Stealth]].
 *Added [[Hadarian Membrane]] and [[Mollusk Husk]].
 *Added [[Odd Mushroom]].
 *Added [[Normality Relocator]].
@@ -528,7 +528,7 @@ The '''1.4.2.001''' update introduced the [[Sunken Sea]] biome, along with vario
 *Changed several items that provided immunity or resistance to [[Lava]]:
 **[[The Amalgam]]'s immunity to Lava is now temporary, but it also now reduces Lava damage.
 **[[Angel Treads]] now provide 4 seconds of immunity against Lava instead of 7.
-**All of [[Ataxia armor]]'s helmets' immunities to Lava are now temporary. 
+**All of [[Ataxia Armor|Ataxia armor]]'s helmets' immunities to Lava are now temporary. 
 **All of [[Auric Tesla armor]]'s helmets' immunities to Lava are now temporary. 
 **All of [[Bloodflare armor]]'s helmets' immunities to Lava are now temporary. 
 **[[Celestial Tracers]] now provide 4 seconds of immunity against Lava instead of 15.33.
@@ -589,7 +589,7 @@ The '''1.4.2.001''' update introduced the [[Sunken Sea]] biome, along with vario
 
 ==== Armor and coverings ====
 *Various projectiles created by armor set bonuses now deal typeless damage. These include:
-**Ranged [[Ataxia armor]]'s flares.
+**Ranged [[Ataxia Armor|Ataxia armor]]'s flares.
 **Mage Bloodflare Armor's bolts.
 **Ranged Bloodflare armor's blood bombs and their explosions.
 **Mage [[God Slayer armor]]'s fire. 

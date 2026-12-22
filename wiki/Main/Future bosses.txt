@@ -47,7 +47,7 @@ Its only drop will be [[Blue Solution]], which will allow the player to construc
 
 '''The Devourer of Universes''' (Japanese: 宇宙を食べる者 ''Uchū o taberu-sha'') will be a more powerful variation of [[The Devourer of Gods]], summoned using the [[Demon Trophy]] while the [[Cosmic Worm]] is in the player's inventory. The Devourer of Universes will always be in its final form, and will use its laser wall attacks throughout the entire fight, during which it will always be visible even when invulnerable. The challenge's speed will be increased dramatically, and its laser wall attacks will be more frequent, more random, and have less room for error. Regardless of the world's chosen difficulty, contact with The Devourer of Universes' head will instantly kill the player.
 
-It will drop summoning items for the [[Mechanical bosses]], allowing the player to obtain their drops. This will also allow the player to obtain [[Hallowed Ore]], if an artificial Hallow biome is created using the Blue Solution dropped by the Ancient Doomsayer, and [[Soul of Light|Souls of Light]], from dropping the [[Mechanical Eye]] into Shimmer (if the Gelatin Crystal method is not used.)
+It will drop summoning items for the [[Mechanical Bosses|Mechanical bosses]], allowing the player to obtain their drops. This will also allow the player to obtain [[Hallowed Ore]], if an artificial Hallow biome is created using the Blue Solution dropped by the Ancient Doomsayer, and [[Soul of Light|Souls of Light]], from dropping the [[Mechanical Eye]] into Shimmer (if the Gelatin Crystal method is not used.)
 
 ====Quotes==== 
 *"DOES IT HURT!?" (When the player gets hit by its head)
