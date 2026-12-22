@@ -1,4 +1,5 @@
 using System.Collections.Generic;
+using CalamityMod;
 using CalamityFandom.Common.WikiData;
 using Microsoft.Xna.Framework;
 using Terraria;
@@ -102,7 +103,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1203
         {
             NPC target = Main.npc[(int)Projectile.ai[0]];
             if (++Projectile.localAI[0] > 15 && target.active && target.CanBeChasedBy())
-                Projectile.velocity = Vector2.Lerp(Projectile.velocity, Projectile.DirectionTo(target.Center) * 10f, 0.15f);
+                Projectile.velocity = Vector2.Lerp(Projectile.velocity, Projectile.SafeDirectionTo(target.Center) * 10f, 0.15f);
             else
                 Projectile.velocity *= 0.95f;
             Dust d = Dust.NewDustPerfect(Projectile.Center, DustID.Blood, Vector2.Zero, 0, default, 1.2f);

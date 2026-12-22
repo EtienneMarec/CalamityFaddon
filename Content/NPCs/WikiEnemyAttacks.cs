@@ -48,6 +48,8 @@ namespace CalamityFandom.Content.NPCs
             ["CharmGar"] = (s, n, p) => s.CharmGar(n, p),
             ["BlueDemon"] = (s, n, p) => s.BlueDemon(n, p),
             ["CrimsonKaiju"] = (s, n, p) => s.CrimsonKaiju(n, p),
+            ["MysteriousManager"] = (s, n, p) => Manager(n),
+            ["ROST"] = (s, n, p) => s.Rost(n, p),
         };
 
         private int timer, count, state;
@@ -67,8 +69,14 @@ namespace CalamityFandom.Content.NPCs
                 npc.ModNPC.AIType = NPCID.EaterofSouls;
             }
             // Their whole behavior is below (the vanilla caster would throw the Dark Caster's water spheres)
-            if (npc.ModNPC.Name is "CuboidCurse" or "FrostImp" or "CharmGar")
+            if (npc.ModNPC.Name is "CuboidCurse" or "FrostImp" or "CharmGar" or "MysteriousManager" or "ROST")
                 npc.aiStyle = -1;
+            // "Stats double depending on the progression": after The Devourer of Gods, then in the Epilogue
+            if (npc.ModNPC.Name == "ROST")
+            {
+                npc.lifeMax *= RostTier;
+                npc.damage *= RostTier;
+            }
             if (npc.ModNPC.Name == "CharmGar")
                 npc.noGravity = npc.noTileCollide = true;
         }
@@ -82,7 +90,7 @@ namespace CalamityFandom.Content.NPCs
                 Attacks[npc.ModNPC.Name](this, npc, player);
         }
 
-        private static Vector2 Aim(NPC npc, Player player, float speed) => npc.DirectionTo(player.Center) * speed;
+        private static Vector2 Aim(NPC npc, Player player, float speed) => npc.SafeDirectionTo(player.Center) * speed;
 
         private static Vector2 Lob(NPC npc, Player player) => new(MathHelper.Clamp((player.Center.X - npc.Center.X) / 45f, -9f, 9f), -7f);
 
@@ -151,7 +159,7 @@ namespace CalamityFandom.Content.NPCs
                 for (int i = 0; i < 3; i++)
                 {
                     Vector2 at = player.Center + (angle + i * 0.35f).ToRotationVector2() * 340f;
-                    Shoot(npc, EnemyShot.Look.Halberd, at.DirectionTo(player.Center) * (rage ? 2.5f : 1.5f), 200, 360, 0f, at);
+                    Shoot(npc, EnemyShot.Look.Halberd, at.SafeDirectionTo(player.Center) * (rage ? 2.5f : 1.5f), 200, 360, 0f, at);
                 }
             });
         }
@@ -222,7 +230,7 @@ namespace CalamityFandom.Content.NPCs
                 for (int i = 0; i < 6; i++) // gusts of wind from around the player
                 {
                     Vector2 at = player.Center + (MathHelper.TwoPi * i / 6f).ToRotationVector2() * 420f;
-                    Shoot(npc, EnemyShot.Look.Wind, at.DirectionTo(player.Center) * 7f, 100, 200, 0f, at);
+                    Shoot(npc, EnemyShot.Look.Wind, at.SafeDirectionTo(player.Center) * 7f, 100, 200, 0f, at);
                 }
             });
         }
@@ -351,7 +359,7 @@ namespace CalamityFandom.Content.NPCs
             {
                 if (timer == 1)
                 {
-                    npc.velocity = npc.DirectionTo(player.Center + player.velocity * 22f) * 21f;
+                    npc.velocity = npc.SafeDirectionTo(player.Center + player.velocity * 22f) * 21f;
                     npc.netUpdate = true;
                     SoundEngine.PlaySound(SoundID.Item84, npc.Center);
                 }
@@ -364,7 +372,7 @@ namespace CalamityFandom.Content.NPCs
             }
             else
             {
-                npc.velocity = Vector2.Lerp(npc.velocity, npc.Distance(player.Center) > 420f ? npc.DirectionTo(player.Center) * 8f : Vector2.Zero, 0.06f);
+                npc.velocity = Vector2.Lerp(npc.velocity, npc.Distance(player.Center) > 420f ? npc.SafeDirectionTo(player.Center) * 8f : Vector2.Zero, 0.06f);
                 if (timer == 30)
                     Shoot(npc, EnemyShot.Look.BloodBomb, Aim(npc, player, 5f), 120, 150);
                 if (timer >= 190)
@@ -454,6 +462,97 @@ namespace CalamityFandom.Content.NPCs
             }
         }
 
+        private static int RostTier => DownedBossSystem.downedCalamitas && DownedBossSystem.downedExoMechs ? 4 : DownedBossSystem.downedDoG ? 2 : 1;
+
+        /// <summary>Mysterious Manager: motionless until touched, then vanishes and leaves blasters around the player.</summary>
+        private static void Manager(NPC npc)
+        {
+            npc.velocity.X = 0f;
+            if (Main.netMode == NetmodeID.MultiplayerClient)
+                return;
+            foreach (Player player in Main.ActivePlayers)
+            {
+                if (player.dead || !player.Hitbox.Intersects(npc.Hitbox))
+                    continue;
+                // {{dv|2-3|3-4|4-5|5-6|6-7}}
+                int blasters = Main.rand.Next(2, 4) + (CalamityMod.World.CalamityWorld.death ? 3 : CalamityMod.World.CalamityWorld.revenge ? 2 : Main.expertMode ? 1 : 0) + (Main.masterMode ? 1 : 0);
+                float start = Main.rand.NextFloat(MathHelper.TwoPi);
+                for (int i = 0; i < blasters; i++)
+                {
+                    Vector2 at = player.Center + (start + MathHelper.TwoPi * i / blasters).ToRotationVector2() * 300f;
+                    Projectile.NewProjectile(npc.GetSource_FromAI(), at, at.SafeDirectionTo(player.Center), ModContent.ProjectileType<Common.NPCs.SansBlaster>(),
+                        Dv.ProjDamage(25, 29, 33, 38), 0f, Main.myPlayer, 4f);
+                }
+                ServerSound.Play(SoundID.NPCDeath51, npc.Center);
+                npc.active = false;
+                if (Main.netMode == NetmodeID.Server)
+                    NetMessage.SendData(MessageID.SyncNPC, number: npc.whoAmI);
+                return;
+            }
+        }
+
+        /// <summary>R.OST: runs at the player at a moderately fast speed; now and then, a charge through the blocks.</summary>
+        private void Rost(NPC npc, Player player)
+        {
+            Vector2 to = player.Center - npc.Center;
+            timer++;
+            if (state == 0)
+            {
+                npc.noTileCollide = npc.noGravity = false;
+                int way = Math.Sign(to.X);
+                // Runs past the player before turning back
+                if (Math.Abs(to.X) > 260f || count == 0)
+                    count = way == 0 ? 1 : way;
+                npc.velocity.X = MathHelper.Lerp(npc.velocity.X, count * 9f, 0.05f);
+                if (npc.collideX && npc.velocity.Y == 0f)
+                    npc.velocity.Y = -9f;
+                Collision.StepUp(ref npc.position, ref npc.velocity, npc.width, npc.height, ref npc.stepSpeed, ref npc.gfxOffY);
+                if (timer > 480 && Main.netMode != NetmodeID.MultiplayerClient)
+                {
+                    timer = 0;
+                    if (Main.rand.NextBool(3) || !Sees(npc, player))
+                    {
+                        npc.velocity = npc.SafeDirectionTo(player.Center) * 13f;
+                        npc.netUpdate = true;
+                        state = 1;
+                    }
+                }
+            }
+            else
+            {
+                npc.noTileCollide = npc.noGravity = true;
+                if (timer > 70 && !Collision.SolidCollision(npc.position, npc.width, npc.height) || timer > 200)
+                {
+                    (state, timer) = (0, 0);
+                    npc.netUpdate = true;
+                }
+            }
+            npc.direction = npc.velocity.X < 0f ? -1 : 1;
+            npc.spriteDirection = -npc.direction; // its picture faces right
+        }
+
+        public override void SendExtraAI(NPC npc, Terraria.ModLoader.IO.BitWriter bits, System.IO.BinaryWriter writer) => bits.WriteBit(npc.ModNPC.Name == "ROST" && state == 1);
+
+        public override void ReceiveExtraAI(NPC npc, Terraria.ModLoader.IO.BitReader bits, System.IO.BinaryReader reader)
+        {
+            bool charge = bits.ReadBit();
+            if (npc.ModNPC.Name == "ROST" && charge != (state == 1))
+                (state, timer) = (charge ? 1 : 0, 0);
+        }
+
+        public override void ModifyHitPlayer(NPC npc, Player target, ref Player.HurtModifiers modifiers)
+        {
+            if (npc.ModNPC.Name != "ROST")
+                return;
+            // "Each hit has a 10% chance to do a "Crit" which doubles its damage, along with high defense damage and Inflict the Dazed debuff"
+            bool crit = Main.rand.NextBool(10);
+            npc.Calamity().canBreakPlayerDefense = crit;
+            if (!crit)
+                return;
+            modifiers.SourceDamage *= 2f;
+            target.AddBuff(BuffID.Dazed, 60);
+        }
+
         public override void OnKill(NPC npc)
         {
             // "It will explode into bouncing gore projectiles"
@@ -486,9 +585,13 @@ namespace CalamityFandom.Content.NPCs
             ("RodentTmod", 0.06f, Eclipse), ("Glitch", 0.03f, Eclipse), ("TallMan", 0.01f, Eclipse),
             ("CrimsonKaiju", 0.01f, Eclipse), ("BlueDemon", 0.004f, Eclipse),
             ("GreenDemon", 0.004f, p => Main.eclipse && p.ZoneOverworldHeight && DownedBossSystem.downedLeviathan),
+            ("MysteriousManager", 0.02f, p => p.ZoneUnderworldHeight && !p.Calamity().ZoneCalamity),
+            // "Mostly spawns during Godseeker Mode at anytime on the Surface"; "very rare chance to spawn in Pre-Hardmode"
+            ("ROST", 0.02f, p => p.ZoneOverworldHeight && NPC.downedMoonlord),
+            ("ROST", 0.0005f, p => p.ZoneOverworldHeight && !Main.hardMode && !NPC.downedMoonlord),
         };
 
-        private static readonly HashSet<string> Alone = new() { "TallMan", "CrimsonKaiju", "BlueDemon", "GreenDemon" };
+        private static readonly HashSet<string> Alone = new() { "TallMan", "CrimsonKaiju", "BlueDemon", "GreenDemon", "MysteriousManager", "ROST" };
 
         public override void EditSpawnPool(IDictionary<int, float> pool, NPCSpawnInfo spawnInfo)
         {
@@ -588,7 +691,7 @@ namespace CalamityFandom.Content.NPCs
                     Projectile.Kill();
                 else if (Projectile.timeLeft < 85)
                 {
-                    Projectile.velocity = Vector2.Lerp(Projectile.velocity, Projectile.DirectionTo(thrower.Center) * 15f, 0.12f);
+                    Projectile.velocity = Vector2.Lerp(Projectile.velocity, Projectile.SafeDirectionTo(thrower.Center) * 15f, 0.12f);
                     if (Projectile.Distance(thrower.Center) < 24f)
                         Projectile.Kill();
                 }
@@ -604,13 +707,13 @@ namespace CalamityFandom.Content.NPCs
                 case Look.Corruption: // slowly homes in, disappears with its Glitch
                     if (!Main.npc[(int)Projectile.ai[1]].active)
                         Projectile.Kill();
-                    Projectile.velocity = Vector2.Lerp(Projectile.velocity, Projectile.DirectionTo(near.Center) * 2.6f, 0.03f);
+                    Projectile.velocity = Vector2.Lerp(Projectile.velocity, Projectile.SafeDirectionTo(near.Center) * 2.6f, 0.03f);
                     break;
                 case Look.BloodBomb:
-                    Projectile.velocity = Vector2.Lerp(Projectile.velocity, Projectile.DirectionTo(near.Center) * 7f, 0.05f);
+                    Projectile.velocity = Vector2.Lerp(Projectile.velocity, Projectile.SafeDirectionTo(near.Center) * 7f, 0.05f);
                     break;
                 case Look.Cluster when Projectile.timeLeft is 85 or 60 or 35 && Projectile.owner == Main.myPlayer:
-                    Projectile.NewProjectile(Projectile.GetSource_FromAI(), Projectile.Center, Projectile.DirectionTo(near.Center) * 13f, Type, Projectile.damage, 0f, Projectile.owner, (int)Look.Icicle);
+                    Projectile.NewProjectile(Projectile.GetSource_FromAI(), Projectile.Center, Projectile.SafeDirectionTo(near.Center) * 13f, Type, Projectile.damage, 0f, Projectile.owner, (int)Look.Icicle);
                     break;
             }
             if (Main.rand.NextBool(3))

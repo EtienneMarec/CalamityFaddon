@@ -262,17 +262,17 @@ namespace CalamityFandom.Content.NPCs.StarbornMoth
                 MoveTo(p.Center + new Vector2(p.Center.X < NPC.Center.X ? 380f : -380f, -40f), 16f * Speed, 0.1f);
                 return;
             }
-            NPC.velocity = Vector2.Lerp(NPC.velocity, NPC.DirectionFrom(p.Center) * 4f, 0.1f);
+            NPC.velocity = Vector2.Lerp(NPC.velocity, -NPC.SafeDirectionTo(p.Center) * 4f, 0.1f);
             if (p.whoAmI == Main.myPlayer && p.Distance(NPC.Center) < 1100f)
             {
-                p.velocity += p.DirectionFrom(NPC.Center) * 0.55f;
+                p.velocity += -p.SafeDirectionTo(NPC.Center) * 0.55f;
                 if (p.velocity.Length() > 18f)
                     p.velocity = Vector2.Normalize(p.velocity) * 18f;
             }
             if (!Main.dedServ && Main.rand.NextBool())
             {
                 Vector2 at = NPC.Center + Main.rand.NextVector2Circular(NPC.width / 2f, NPC.height / 2f);
-                Dust d = Dust.NewDustPerfect(at, DustID.Cloud, NPC.DirectionTo(p.Center) * 10f, 150, default, 1.4f);
+                Dust d = Dust.NewDustPerfect(at, DustID.Cloud, NPC.SafeDirectionTo(p.Center) * 10f, 150, default, 1.4f);
                 d.noGravity = true;
             }
             if (timer >= 40 + 70 / Speed)
@@ -297,7 +297,7 @@ namespace CalamityFandom.Content.NPCs.StarbornMoth
                             ModContent.ProjectileType<FaeDustShot>(), DustDamage, 0f, Main.myPlayer);
                     }
                 }
-                SoundEngine.PlaySound(SoundID.Item9, NPC.Center);
+                ServerSound.Play(SoundID.Item9, NPC.Center);
             }
             if (timer >= 100)
                 Switch(State.Hover);
@@ -310,7 +310,7 @@ namespace CalamityFandom.Content.NPCs.StarbornMoth
             if (p.whoAmI == Main.myPlayer)
             {
                 p.velocity *= 0.9f;
-                p.velocity += p.DirectionTo(NPC.Center) * 1.2f;
+                p.velocity += p.SafeDirectionTo(NPC.Center) * 1.2f;
             }
             if (!Main.dedServ && Main.rand.NextBool(2))
             {

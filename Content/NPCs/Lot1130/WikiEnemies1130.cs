@@ -61,7 +61,7 @@ namespace CalamityFandom.Content.NPCs.Lot1130
             NPC.TargetClosest();
             Player target = Main.player[NPC.target];
             // Accelerates toward the player, without braking (it overshoots and comes back)
-            NPC.velocity += NPC.DirectionTo(target.Center) * 0.18f;
+            NPC.velocity += NPC.SafeDirectionTo(target.Center) * 0.18f;
             if (NPC.velocity.Length() > 9f)
                 NPC.velocity = NPC.velocity.SafeNormalize(Vector2.Zero) * 9f;
             NPC.rotation += NPC.velocity.X * 0.04f;
@@ -344,7 +344,7 @@ namespace CalamityFandom.Content.NPCs.Lot1130
             {
                 NPC.ai[1] = 0f;
                 if (Main.netMode != NetmodeID.MultiplayerClient)
-                    Projectile.NewProjectile(NPC.GetSource_FromAI(), NPC.Center, NPC.DirectionTo(target.Center) * 9f, ProjectileID.Fireball,
+                    Projectile.NewProjectile(NPC.GetSource_FromAI(), NPC.Center, NPC.SafeDirectionTo(target.Center) * 9f, ProjectileID.Fireball,
                         Dv.ProjDamage(40, 60, 60, 60), 0f, Main.myPlayer);
                 SoundEngine.PlaySound(SoundID.Item20, NPC.Center);
             }

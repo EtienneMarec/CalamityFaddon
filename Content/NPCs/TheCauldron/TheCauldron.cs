@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using System.IO;
+using CalamityMod;
 using CalamityFandom.Common.Config;
 using CalamityFandom.Common.Taming;
 using CalamityMod.Buffs.StatDebuffs;
@@ -346,7 +347,7 @@ namespace CalamityFandom.Content.NPCs.TheCauldron
         private void Drift(Player p)
         {
             NPC.alpha = Math.Max(0, NPC.alpha - 8);
-            NPC.velocity = Vector2.Lerp(NPC.velocity, NPC.DirectionTo(p.Center) * 3.4f * Speed, 0.05f);
+            NPC.velocity = Vector2.Lerp(NPC.velocity, NPC.SafeDirectionTo(p.Center) * 3.4f * Speed, 0.05f);
             if (timer >= wait && Server)
                 SetState(State.Dash);
         }
@@ -357,7 +358,7 @@ namespace CalamityFandom.Content.NPCs.TheCauldron
             if (timer == 1)
             {
                 SoundEngine.PlaySound(SoundID.ForceRoarPitched, NPC.Center);
-                NPC.velocity = NPC.DirectionTo(p.Center) * 13f * Speed;
+                NPC.velocity = NPC.SafeDirectionTo(p.Center) * 13f * Speed;
                 if (Server && !Rev)
                     Escort(ModContent.NPCType<MoltenCreeper>(), ModContent.NPCType<Meltwyrm>(), ModContent.NPCType<Burner>());
             }
@@ -425,7 +426,7 @@ namespace CalamityFandom.Content.NPCs.TheCauldron
             if (timer == spin + 1)
             {
                 SoundEngine.PlaySound(SoundID.ForceRoarPitched, NPC.Center);
-                NPC.velocity = NPC.DirectionTo(p.Center) * 15f * MathF.Sqrt(Speed);
+                NPC.velocity = NPC.SafeDirectionTo(p.Center) * 15f * MathF.Sqrt(Speed);
             }
             else if (timer > spin + 38)
                 NPC.velocity *= 0.92f;

@@ -198,7 +198,7 @@ namespace CalamityFandom.Content.NPCs.ForbiddenLantern
                 case 2: // Seashine Mines
                     if (Timer == 1 && Main.netMode != NetmodeID.MultiplayerClient)
                     {
-                        SoundEngine.PlaySound(SoundID.Item61, NPC.Center);
+                        ServerSound.Play(SoundID.Item61, NPC.Center);
                         for (int i = 0; i < 3; i++)
                             Projectile.NewProjectile(NPC.GetSource_FromAI(), NPC.Center, Main.rand.NextVector2Unit() * Main.rand.NextFloat(10f, 14f),
                                 ModContent.ProjectileType<SeashineMine>(), Dv.ProjDamage(104, 118, 143, 156), 0f, Main.myPlayer, Death ? 6f : 5f);
@@ -209,7 +209,7 @@ namespace CalamityFandom.Content.NPCs.ForbiddenLantern
                 case 3: // Sunken Lantern
                     if (Timer == 1 && Main.netMode != NetmodeID.MultiplayerClient && NPC.CountNPCS(ModContent.NPCType<SunkenLantern>()) < 5)
                     {
-                        SoundEngine.PlaySound(SoundID.Item44, NPC.Center);
+                        ServerSound.Play(SoundID.Item44, NPC.Center);
                         NPC.NewNPC(NPC.GetSource_FromAI(), (int)NPC.Center.X, (int)NPC.Bottom.Y, ModContent.NPCType<SunkenLantern>());
                     }
                     if (Timer >= 30)
@@ -218,7 +218,7 @@ namespace CalamityFandom.Content.NPCs.ForbiddenLantern
                 case 4: // ondes sonores (Revengeance, phase 2)
                     if (Timer % 40 < 24 && Timer % 8 == 1 && Timer < 160 && Main.netMode != NetmodeID.MultiplayerClient)
                     {
-                        SoundEngine.PlaySound(SoundID.Item103, NPC.Center);
+                        ServerSound.Play(SoundID.Item103, NPC.Center);
                         Projectile.NewProjectile(NPC.GetSource_FromAI(), NPC.Center, (p.Center - NPC.Center).SafeNormalize(Vector2.UnitY) * 11f,
                             ModContent.ProjectileType<LanternSoundWave>(), Dv.ProjDamage(104, 118, 143, 156), 0f, Main.myPlayer);
                     }

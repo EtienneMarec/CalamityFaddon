@@ -201,7 +201,7 @@ namespace CalamityFandom.Content.NPCs.BigCheese
             item.stack = stack;
             for (int i = 0; i < 12; i++)
                 Dust.NewDust(item.position, item.width, item.height, DustID.BlueTorch, 0f, -1f);
-            SoundEngine.PlaySound(SoundID.Item4 with { Pitch = -0.4f }, item.Center);
+            ServerSound.Play(SoundID.Item4 with { Pitch = -0.4f }, item.Center);
             if (Main.netMode == NetmodeID.Server)
                 NetMessage.SendData(MessageID.SyncItem, number: item.whoAmI);
         }

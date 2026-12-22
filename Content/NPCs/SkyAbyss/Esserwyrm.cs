@@ -110,7 +110,7 @@ namespace CalamityFandom.Content.NPCs.SkyAbyss
             for (int i = 1; i <= Segments; i++)
             {
                 int type = i == Segments ? ModContent.NPCType<EsserwyrmTail>() : ModContent.NPCType<EsserwyrmBody>();
-                int segment = NPC.NewNPC(source, (int)NPC.Center.X, (int)NPC.Center.Y, type, NPC.whoAmI, previous, NPC.whoAmI, i);
+                int segment = NPC.NewNPC(source, (int)NPC.Center.X, (int)NPC.Center.Y, type, NPC.whoAmI, 0f, previous, NPC.whoAmI, i);
                 Main.npc[segment].realLife = NPC.whoAmI;
                 Main.npc[segment].netUpdate = true;
                 previous = segment;
@@ -400,7 +400,7 @@ namespace CalamityFandom.Content.NPCs.SkyAbyss
         {
             if (Main.netMode == NetmodeID.MultiplayerClient)
                 return;
-            SoundEngine.PlaySound(SoundID.Item20, NPC.Center);
+            ServerSound.Play(SoundID.Item20, NPC.Center);
             Projectile.NewProjectile(NPC.GetSource_FromAI(), NPC.Center, velocity, ModContent.ProjectileType<EsserwyrmFire>(),
                 Dv.ProjDamage(200, 400, 600, 800), 0f, Main.myPlayer, homing ? 1f : 0f);
         }
@@ -534,10 +534,10 @@ namespace CalamityFandom.Content.NPCs.SkyAbyss
             NPC head = Main.npc[(int)NPC.ai[2]];
             if (!head.active || head.ModNPC is not EsserwyrmHead worm || !previous.active)
             {
-                NPC.life = 0;
-                NPC.active = false;
+                WormSegment.Lose(NPC);
                 return;
             }
+            WormSegment.Link(NPC, head);
             NPC.chaseable = worm.Aggro;
             NPC.damage = Damage(worm.Phase2);
             NPC.defense = worm.Phase2 ? 40 : 60;

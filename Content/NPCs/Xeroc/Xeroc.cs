@@ -108,6 +108,7 @@ namespace CalamityFandom.Content.NPCs.Xeroc
             writer.WriteVector2(dashTarget);
             writer.Write(side);
             writer.Write(blackHoleRadius);
+            writer.Write(chargeLength);
         }
 
         public override void ReceiveExtraAI(BinaryReader reader)
@@ -116,6 +117,7 @@ namespace CalamityFandom.Content.NPCs.Xeroc
             dashTarget = reader.ReadVector2();
             side = reader.ReadInt32();
             blackHoleRadius = reader.ReadSingle();
+            chargeLength = reader.ReadInt32();
         }
 
         private Player Target => Main.player[NPC.target];
@@ -232,6 +234,9 @@ namespace CalamityFandom.Content.NPCs.Xeroc
             for (int i = 0; i < count; i++)
             {
                 var options = pool.Where(a => a != prev && (Phase > 1 || a == QuickCharges || !cycle.Contains(a))).ToList();
+                // The four attacks of the first phase already used, the last one being the quick charges
+                if (options.Count == 0)
+                    options = pool.Where(a => a != prev).ToList();
                 int pick = Main.rand.Next(options);
                 cycle.Add(pick);
                 prev = pick;
@@ -333,7 +338,7 @@ namespace CalamityFandom.Content.NPCs.Xeroc
         /// <summary>One to three teleports around the player (smoke clouds), then a dash of 20, 40 or 60 tiles.</summary>
         private void DoTeleports()
         {
-            if (Counter == 0 && Timer == 0)
+            if (Counter == 0 && Timer == 0 && Server)
             {
                 Counter = -Main.rand.Next(1, 4); // remaining teleports (negative)
                 chargeLength = Main.rand.Next(1, 4) * 20 * 16;
@@ -345,13 +350,16 @@ namespace CalamityFandom.Content.NPCs.Xeroc
                 NPC.velocity *= 0.8f;
                 if (Timer % (Strong ? 30 : 40) == 0)
                 {
+                    SoundEngine.PlaySound(SoundID.Item8, NPC.Center);
+                    // Only the server picks the place: the client receives it
+                    if (!Server)
+                        return;
                     Smoke(NPC.Center, 90);
                     Vector2 to = Target.Center + Main.rand.NextVector2CircularEdge(1f, 1f) * 420f;
                     NPC.Center = ClampToArena(to);
                     Smoke(NPC.Center, 90);
                     foreach (NPC w in Led())
                         Smoke(w.Center, 90);
-                    SoundEngine.PlaySound(SoundID.Item8, NPC.Center);
                     Counter++;
                     if (Counter == 0)
                     {
@@ -394,7 +402,7 @@ namespace CalamityFandom.Content.NPCs.Xeroc
             {
                 Projectile.NewProjectile(NPC.GetSource_FromAI(), NPC.Center, NPC.SafeDirectionTo(Target.Center) * 14f,
                     ModContent.ProjectileType<ShadowspecSlash>(), Slash, 0f, Main.myPlayer);
-                SoundEngine.PlaySound(SoundID.Item71 with { Pitch = -0.4f }, NPC.Center);
+                ServerSound.Play(SoundID.Item71 with { Pitch = -0.4f }, NPC.Center);
             }
             var wisps = Led().ToList();
             for (int i = 0; i < wisps.Count; i++)
@@ -1296,11 +1304,12 @@ namespace CalamityFandom.Content.NPCs.Xeroc
         public override void PostUpdateEquips()
         {
             NPC x = XerocSystem.Boss;
-            if (x == null || Player.Distance(x.Center) > 8000f)
+            // Its slot may already hold another NPC
+            if (x is not { active: true } || x.ModNPC is not XerocBoss xeroc || Player.Distance(x.Center) > 8000f)
                 return;
             Player.Calamity().infiniteFlight = true;
             Player.wingTime = Player.wingTimeMax;
-            Vector2 arena = ((XerocBoss)x.ModNPC).Arena;
+            Vector2 arena = xeroc.Arena;
             float d = Player.Distance(arena);
             if (d > XerocBoss.ArenaRadius && Player.whoAmI == Main.myPlayer && ++burn % 20 == 1)
             {
@@ -1442,7 +1451,7 @@ namespace CalamityFandom.Content.NPCs.Xeroc
                     if (Main.rand.NextBool())
                         boss.GetGlobalNPC<InfinityOrbPause>().Pause = 40;
                     else
-                        SoundEngine.PlaySound(SoundID.Zombie105 with { Pitch = 0.4f }, boss.Center);
+                        ServerSound.Play(SoundID.Zombie105 with { Pitch = 0.4f }, boss.Center);
                 }
             }
         }

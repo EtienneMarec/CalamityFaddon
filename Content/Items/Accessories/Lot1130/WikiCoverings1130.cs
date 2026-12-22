@@ -574,7 +574,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1130
             Projectile.rotation += 0.3f;
             NPC target = Projectile.FindTargetWithinRange(500f);
             if (target != null)
-                Projectile.velocity = Vector2.Lerp(Projectile.velocity, Projectile.DirectionTo(target.Center) * 16f, 0.08f);
+                Projectile.velocity = Vector2.Lerp(Projectile.velocity, Projectile.SafeDirectionTo(target.Center) * 16f, 0.08f);
         }
 
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone)
@@ -773,7 +773,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1130
             if (++Projectile.ai[0] >= 180f && Projectile.owner == Main.myPlayer)
             {
                 Projectile.ai[0] = 0f;
-                Projectile.NewProjectile(Projectile.GetSource_FromThis(), Projectile.Center, Projectile.DirectionTo(Owner.Center) * 6f,
+                Projectile.NewProjectile(Projectile.GetSource_FromThis(), Projectile.Center, Projectile.SafeDirectionTo(Owner.Center) * 6f,
                     ModContent.ProjectileType<PhaerakhOrb>(), 0, 0f, Projectile.owner);
             }
             if (Main.rand.NextBool(4))
@@ -799,7 +799,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1130
         public override void AI()
         {
             Player owner = Main.player[Projectile.owner];
-            Projectile.velocity = Vector2.Lerp(Projectile.velocity, Projectile.DirectionTo(owner.Center) * 10f, 0.1f);
+            Projectile.velocity = Vector2.Lerp(Projectile.velocity, Projectile.SafeDirectionTo(owner.Center) * 10f, 0.1f);
             Dust.NewDustPerfect(Projectile.Center, DustID.GreenTorch, Vector2.Zero, 0, default, 1.3f).noGravity = true;
             if (Projectile.Hitbox.Intersects(owner.Hitbox))
             {
@@ -835,7 +835,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1130
                 return;
             Projectile.ai[0] = 0f;
             Projectile.ai[1] = 15f;
-            Projectile.velocity = Projectile.DirectionTo(target.Center) * 24f;
+            Projectile.velocity = Projectile.SafeDirectionTo(target.Center) * 24f;
             Projectile.netUpdate = true;
         }
 

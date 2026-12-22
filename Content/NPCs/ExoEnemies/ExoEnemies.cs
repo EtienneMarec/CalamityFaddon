@@ -14,7 +14,7 @@ using Dv = CalamityFandom.Content.NPCs.Inventors.InventorBase;
 namespace CalamityFandom.Content.NPCs.ExoEnemies
 {
     /// <summary>
-    /// Wiki: Exo Armada.txt, Exo Cube.txt, Exo Landmaster.txt, Exo Mine.txt, Exo Obelisk.txt, Exo Sentry.txt, Exo Sphere.txt.
+    /// Pages (the NPCs themselves come from WikiData/enemies.json): Exo Armada.txt, Exo Cube.txt, Exo Landmaster.txt, Exo Mine.txt, Exo Obelisk.txt, Exo Sentry.txt, Exo Sphere.txt.
     /// The enemies themselves are generated (WikiEnemy); this gives them the attacks of their pages, and the supercharge
     /// of the Exo Obelisk. Timers, ranges and speeds are ours (docs/decisions.md).
     /// </summary>
@@ -223,7 +223,7 @@ namespace CalamityFandom.Content.NPCs.ExoEnemies
             if (shot >= 0f && shot % 8f == 0f)
             {
                 SoundEngine.PlaySound(SoundID.Item91, npc.Center);
-                Shoot<TeslaBolt>(npc, npc.Center, npc.DirectionTo(player.Center) * 11f, Dv.ProjDamage(230, 400, 400, 400));
+                Shoot<TeslaBolt>(npc, npc.Center, npc.SafeDirectionTo(player.Center) * 11f, Dv.ProjDamage(230, 400, 400, 400));
                 if (shot >= 16f)
                     npc.ai[1] = 0f;
             }
@@ -285,7 +285,7 @@ namespace CalamityFandom.Content.NPCs.ExoEnemies
             if (++npc.ai[1] < 300f)
                 return;
             npc.ai[1] = 0f;
-            Shoot<ExoDeathray>(npc, npc.Top + Vector2.UnitY * 6f, npc.DirectionTo(player.Center), Dv.ProjDamage(500, 1000, 1000, 1000), npc.whoAmI, player.whoAmI);
+            Shoot<ExoDeathray>(npc, npc.Top + Vector2.UnitY * 6f, npc.SafeDirectionTo(player.Center), Dv.ProjDamage(500, 1000, 1000, 1000), npc.whoAmI, player.whoAmI);
         }
 
         public override void EditSpawnPool(IDictionary<int, float> pool, NPCSpawnInfo spawnInfo)
@@ -362,7 +362,7 @@ namespace CalamityFandom.Content.NPCs.ExoEnemies
         {
             Player player = Main.player[Player.FindClosest(Projectile.position, Projectile.width, Projectile.height)];
             if (Projectile.timeLeft < 220 && Projectile.timeLeft > 100 && player.active && !player.dead)
-                Projectile.velocity = Vector2.Lerp(Projectile.velocity, Projectile.DirectionTo(player.Center) * 12f, 0.06f);
+                Projectile.velocity = Vector2.Lerp(Projectile.velocity, Projectile.SafeDirectionTo(player.Center) * 12f, 0.06f);
             Projectile.rotation = Projectile.velocity.ToRotation() + MathHelper.PiOver2;
             Dust.NewDustPerfect(Projectile.Center - Projectile.velocity, DustID.Torch, -Projectile.velocity * 0.2f, 0, default, 1.3f).noGravity = true;
         }

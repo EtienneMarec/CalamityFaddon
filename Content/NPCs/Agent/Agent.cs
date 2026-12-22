@@ -147,7 +147,7 @@ namespace CalamityFandom.Content.NPCs.Agent
                 return;
             NPC.localAI[3] = 0f;
             int damage = DownedBossSystem.downedExoMechs ? 150 : NPC.downedMoonlord ? 80 : 30;
-            int p = Projectile.NewProjectile(NPC.GetSource_FromAI(), NPC.Center, NPC.DirectionTo(target.Center) * 14f, ProjectileID.JavelinFriendly, damage, 3f, Main.myPlayer);
+            int p = Projectile.NewProjectile(NPC.GetSource_FromAI(), NPC.Center, NPC.SafeDirectionTo(target.Center) * 14f, ProjectileID.JavelinFriendly, damage, 3f, Main.myPlayer);
             if (Main.projectile.IndexInRange(p))
                 Main.projectile[p].npcProj = true;
             NPC.direction = NPC.spriteDirection = target.Center.X > NPC.Center.X ? 1 : -1;

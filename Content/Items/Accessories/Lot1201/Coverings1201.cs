@@ -348,14 +348,14 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1201
                 case 1:
                     // Hooked to a block: pulls the player like a grappling hook
                     Projectile.velocity = Vector2.Zero;
-                    p.velocity = p.DirectionTo(Projectile.Center) * 16f;
+                    p.velocity = p.SafeDirectionTo(Projectile.Center) * 16f;
                     p.fallStart = (int)(p.position.Y / 16f);
                     if (p.Distance(Projectile.Center) < 40f)
                         Projectile.ai[0] = 2f;
                     break;
                 default:
                     Projectile.tileCollide = false;
-                    Projectile.velocity = Projectile.DirectionTo(p.Center) * 22f;
+                    Projectile.velocity = Projectile.SafeDirectionTo(p.Center) * 22f;
                     if (Projectile.Distance(p.Center) < 30f)
                     {
                         p.AddBuff(ModContent.BuffType<WeakHands>(), 120);
@@ -380,7 +380,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1201
         {
             // On an enemy: the player is thrown through it, strong blood explosion
             Player p = Owner;
-            p.velocity = p.DirectionTo(target.Center) * 24f;
+            p.velocity = p.SafeDirectionTo(target.Center) * 24f;
             p.immune = true;
             p.immuneTime = Math.Max(p.immuneTime, 30);
             if (Main.myPlayer == Projectile.owner)
@@ -431,7 +431,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1201
             Projectile.timeLeft = 2;
             NPC target = Projectile.Center.MinionHoming(600f, owner);
             if (target != null)
-                Projectile.velocity = Vector2.Lerp(Projectile.velocity, Projectile.DirectionTo(target.Center) * 14f, 0.08f);
+                Projectile.velocity = Vector2.Lerp(Projectile.velocity, Projectile.SafeDirectionTo(target.Center) * 14f, 0.08f);
             else
             {
                 Vector2 spot = owner.Center + (Main.GlobalTimeWrappedHourly * 2f + Projectile.ai[0] * 0.8f).ToRotationVector2() * 70f;
@@ -469,7 +469,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1201
             Projectile.spriteDirection = owner.direction;
             NPC target = Projectile.Center.MinionHoming(800f, owner);
             if (target != null && Main.myPlayer == Projectile.owner && ++Projectile.localAI[0] % 40 == 0)
-                Projectile.NewProjectile(Projectile.GetSource_FromThis(), Projectile.Center, Projectile.DirectionTo(target.Center) * 10f, ModContent.ProjectileType<VoidOrb>(),
+                Projectile.NewProjectile(Projectile.GetSource_FromThis(), Projectile.Center, Projectile.SafeDirectionTo(target.Center) * 10f, ModContent.ProjectileType<VoidOrb>(),
                     Projectile.damage, 1f, Projectile.owner);
         }
     }

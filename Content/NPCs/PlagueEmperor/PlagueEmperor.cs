@@ -153,7 +153,7 @@ namespace CalamityFandom.Content.NPCs.PlagueEmperor
                     Main.npc[rocket].velocity = new Vector2(Main.rand.NextFloat(-3f, 3f), -6f);
                     Main.npc[rocket].netUpdate = true;
                 }
-                SoundEngine.PlaySound(SoundID.Item10, NPC.Center);
+                ServerSound.Play(SoundID.Item10, NPC.Center);
             }
         }
 
@@ -233,7 +233,7 @@ namespace CalamityFandom.Content.NPCs.PlagueEmperor
             {
                 NPC.damage = (int)NPC.localAI[0];
                 Player target = Main.player[owner.target];
-                Vector2 want = NPC.DirectionTo(target.Center) * 9f;
+                Vector2 want = NPC.SafeDirectionTo(target.Center) * 9f;
                 NPC.velocity = Vector2.Lerp(NPC.velocity, want, 0.04f);
             }
             else
@@ -332,7 +332,7 @@ namespace CalamityFandom.Content.NPCs.PlagueEmperor
         {
             NPC.TargetClosest(true);
             Player target = Main.player[NPC.target];
-            Vector2 want = NPC.DirectionTo(target.Center) * 5f;
+            Vector2 want = NPC.SafeDirectionTo(target.Center) * 5f;
             NPC.velocity = Vector2.Lerp(NPC.velocity, want, 0.03f);
             NPC.spriteDirection = NPC.velocity.X > 0f ? 1 : -1;
             if (target.dead && ++NPC.localAI[0] > 300f)

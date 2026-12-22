@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using CalamityMod;
 using CalamityMod.Buffs.DamageOverTime;
 using Microsoft.Xna.Framework;
 using Microsoft.Xna.Framework.Graphics;
@@ -310,7 +311,7 @@ namespace CalamityFandom.Content.Items.Weapons.Summon.Inflator
                 if (target != null)
                 {
                     float speed = Math.Max(8f, Projectile.velocity.Length());
-                    Projectile.velocity = Vector2.Lerp(Projectile.velocity, Projectile.DirectionTo(target.Center) * speed, 0.08f);
+                    Projectile.velocity = Vector2.Lerp(Projectile.velocity, Projectile.SafeDirectionTo(target.Center) * speed, 0.08f);
                 }
             }
             else if (!Blimp)

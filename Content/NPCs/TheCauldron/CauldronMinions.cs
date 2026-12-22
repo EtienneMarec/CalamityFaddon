@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using CalamityMod;
 using CalamityMod.World;
 using Microsoft.Xna.Framework;
 using Microsoft.Xna.Framework.Graphics;
@@ -129,7 +130,7 @@ namespace CalamityFandom.Content.NPCs.TheCauldron
                 return;
             SoundEngine.PlaySound(SoundID.Item20, NPC.Center);
             if (Server)
-                Projectile.NewProjectile(NPC.GetSource_FromAI(), NPC.Center, NPC.DirectionTo(p.Center) * 7.5f, ModContent.ProjectileType<BurningBlob>(), Dv.ProjDamage(30, 48, 60, 68), 0f, Main.myPlayer);
+                Projectile.NewProjectile(NPC.GetSource_FromAI(), NPC.Center, NPC.SafeDirectionTo(p.Center) * 7.5f, ModContent.ProjectileType<BurningBlob>(), Dv.ProjDamage(30, 48, 60, 68), 0f, Main.myPlayer);
         }
 
         public override void FindFrame(int frameHeight)
@@ -161,7 +162,7 @@ namespace CalamityFandom.Content.NPCs.TheCauldron
         {
             NPC.ai[2] = Math.Min(NPC.ai[2] + 1f, 600f);
             float top = 3f + 5f * NPC.ai[2] / 600f;
-            NPC.velocity += NPC.DirectionTo(p.Center) * 0.09f;
+            NPC.velocity += NPC.SafeDirectionTo(p.Center) * 0.09f;
             if (NPC.velocity.Length() > top)
                 NPC.velocity = NPC.velocity.SafeNormalize(Vector2.Zero) * top;
             NPC.rotation += NPC.velocity.X * 0.02f;

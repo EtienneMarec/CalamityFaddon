@@ -179,7 +179,7 @@ namespace CalamityFandom.Content.Items.Materials
                 if (Main.netMode == NetmodeID.Server)
                     NetMessage.SendData(MessageID.SyncItem, -1, -1, null, i.whoAmI);
             }
-            SoundEngine.PlaySound(merge ? SoundID.Item4 : SoundID.Item14, item.Center);
+            ServerSound.Play(merge ? SoundID.Item4 : SoundID.Item14, item.Center);
             for (int d = 0; d < 20; d++)
                 Dust.NewDustPerfect(item.Center, merge ? DustID.PinkTorch : DustID.Smoke, Main.rand.NextVector2Circular(4f, 4f), 0, default, 1.5f).noGravity = true;
             if (merge)

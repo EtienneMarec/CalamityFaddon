@@ -1,4 +1,5 @@
 using System;
+using CalamityMod;
 using CalamityFandom.Content.Legacy.Buffs.StatDebuffs;
 using CalamityMod.Buffs.DamageOverTime;
 using Microsoft.Xna.Framework;
@@ -67,7 +68,7 @@ namespace CalamityFandom.Content.NPCs.YggdrasilEnt
             NPC.TargetClosest(true);
             Player target = Main.player[NPC.target];
             bool watched = target.direction == Math.Sign(NPC.Center.X - target.Center.X);
-            Vector2 want = watched ? Vector2.Zero : NPC.DirectionTo(target.Center) * 4f;
+            Vector2 want = watched ? Vector2.Zero : NPC.SafeDirectionTo(target.Center) * 4f;
             NPC.velocity = Vector2.Lerp(NPC.velocity, want, watched ? 0.2f : 0.05f);
             if (NPC.velocity.X != 0f)
                 NPC.spriteDirection = Math.Sign(NPC.velocity.X);

@@ -197,7 +197,7 @@ namespace CalamityFandom.Content.NPCs.Vehemence
             if (life <= 0.15f && (Phase == 4))
                 foreach (Player pl in Main.ActivePlayers)
                     if (!pl.dead && pl.Distance(NPC.Center) < 1500f)
-                        pl.velocity += pl.DirectionTo(NPC.Center) * 0.25f;
+                        pl.velocity += pl.SafeDirectionTo(NPC.Center) * 0.25f;
 
             Movement(p);
             Attacks(p);
@@ -235,11 +235,12 @@ namespace CalamityFandom.Content.NPCs.Vehemence
                 if (Timer % 30 == 1)
                 {
                     float dashSpeed = CalamityMod.World.CalamityWorld.revenge ? 30f : 24f;
-                    NPC.velocity = NPC.DirectionTo(p.Center) * dashSpeed;
+                    NPC.velocity = NPC.SafeDirectionTo(p.Center) * dashSpeed;
+                    NPC.netUpdate = true;
                     SoundEngine.PlaySound(SoundID.Item74, NPC.Center);
                 }
                 if (Main.expertMode)
-                    NPC.velocity = NPC.velocity.RotatedBy(MathHelper.WrapAngle(NPC.DirectionTo(p.Center).ToRotation() - NPC.velocity.ToRotation()) * 0.02f);
+                    NPC.velocity = NPC.velocity.RotatedBy(MathHelper.WrapAngle(NPC.SafeDirectionTo(p.Center).ToRotation() - NPC.velocity.ToRotation()) * 0.02f);
                 if (Timer % 30 == 0 && --dashes == 0)
                     Shoot(NPC.Center, Vector2.Zero, ModContent.ProjectileType<VehShockwave>());
                 return;
@@ -254,16 +255,16 @@ namespace CalamityFandom.Content.NPCs.Vehemence
             switch (attack)
             {
                 case 0: // Energy sphere that follows the player then bursts into lightning; the lanterns shoot darts
-                    Shoot(NPC.Center, NPC.DirectionTo(p.Center) * 6f, ModContent.ProjectileType<VehEnergySphere>(), p.whoAmI);
+                    Shoot(NPC.Center, NPC.SafeDirectionTo(p.Center) * 6f, ModContent.ProjectileType<VehEnergySphere>(), p.whoAmI);
                     LanternsDo(1);
                     break;
                 case 1: // The lanterns above the player shoot rays downward; medium ray from the boss
                     LanternsDo(2);
-                    Shoot(NPC.Center, NPC.DirectionTo(p.Center) * 2f, ModContent.ProjectileType<VehRay>(), 1f);
+                    Shoot(NPC.Center, NPC.SafeDirectionTo(p.Center) * 2f, ModContent.ProjectileType<VehRay>(), 1f);
                     break;
                 case 2: // Fireballs that spin inward or outward
                     for (int i = 0; i < 6; i++)
-                        Shoot(NPC.Center, NPC.DirectionTo(p.Center).RotatedBy(MathHelper.ToRadians(-30 + 12 * i)) * 9f, ModContent.ProjectileType<VehFireball>(), i % 2 == 0 ? 0.012f : -0.012f);
+                        Shoot(NPC.Center, NPC.SafeDirectionTo(p.Center).RotatedBy(MathHelper.ToRadians(-30 + 12 * i)) * 9f, ModContent.ProjectileType<VehFireball>(), i % 2 == 0 ? 0.012f : -0.012f);
                     break;
                 case 3: // Bombs that burst in a + or an X
                     int bombs = Dv.Dv(8, 10, 12, 14);
@@ -271,18 +272,18 @@ namespace CalamityFandom.Content.NPCs.Vehemence
                         Shoot(NPC.Center, Main.rand.NextVector2CircularEdge(9f, 9f), ModContent.ProjectileType<VehBomb>(), Main.rand.Next(2));
                     break;
                 case 4: // Hellblast that bursts into 8 spiraling shots
-                    Shoot(NPC.Center, NPC.DirectionTo(p.Center) * 10f, ModContent.ProjectileType<VehHellblast>());
+                    Shoot(NPC.Center, NPC.SafeDirectionTo(p.Center) * 10f, ModContent.ProjectileType<VehHellblast>());
                     break;
                 case 5: // Pulls the player then shockwave and bombs
                     foreach (Player pl in Main.ActivePlayers)
                         if (!pl.dead && pl.Distance(NPC.Center) < 1500f)
-                            pl.velocity += pl.DirectionTo(NPC.Center) * 6f;
+                            pl.velocity += pl.SafeDirectionTo(NPC.Center) * 6f;
                     Shoot(NPC.Center, Vector2.Zero, ModContent.ProjectileType<VehShockwave>());
                     for (int i = 0; i < Dv.Dv(6, 8, 10, 12); i++)
                         Shoot(NPC.Center, Main.rand.NextVector2CircularEdge(7f, 7f), ModContent.ProjectileType<VehBomb>(), 1f);
                     break;
                 case 6: // Throws the Vehemence, which bursts into homing skulls
-                    Shoot(NPC.Center, NPC.DirectionTo(p.Center) * 14f, ModContent.ProjectileType<VehemenceThrow>());
+                    Shoot(NPC.Center, NPC.SafeDirectionTo(p.Center) * 14f, ModContent.ProjectileType<VehemenceThrow>());
                     SoundEngine.PlaySound(SoundID.Item71, NPC.Center);
                     break;
                 case 7: // Dashes
@@ -308,9 +309,9 @@ namespace CalamityFandom.Content.NPCs.Vehemence
         private void Desperation(Player p)
         {
             Timer++;
-            NPC.velocity = Vector2.Lerp(NPC.velocity, NPC.DirectionTo(p.Center) * 12f, 0.05f);
+            NPC.velocity = Vector2.Lerp(NPC.velocity, NPC.SafeDirectionTo(p.Center) * 12f, 0.05f);
             if (Timer % 40 == 0)
-                Shoot(NPC.Center, NPC.DirectionTo(p.Center).RotatedByRandom(0.5f) * 8f, ModContent.ProjectileType<VehEnergySphere>(), p.whoAmI);
+                Shoot(NPC.Center, NPC.SafeDirectionTo(p.Center).RotatedByRandom(0.5f) * 8f, ModContent.ProjectileType<VehEnergySphere>(), p.whoAmI);
             if (Main.rand.NextBool())
                 Dust.NewDustDirect(NPC.position, NPC.width, NPC.height, DustID.LifeDrain, 0f, 0f, 0, default, 2f).noGravity = true;
             if (Timer >= 15 * 60 && Server)
@@ -433,7 +434,7 @@ namespace CalamityFandom.Content.NPCs.Vehemence
             // Orders from the boss
             if (order == 1 && ++NPC.localAI[2] == 20 + index * 3)
             {
-                Projectile.NewProjectile(NPC.GetSource_FromAI(), NPC.Center, NPC.DirectionTo(p.Center) * 5f, ModContent.ProjectileType<VehDart>(), damage, 0f, Main.myPlayer, 1f);
+                Projectile.NewProjectile(NPC.GetSource_FromAI(), NPC.Center, NPC.SafeDirectionTo(p.Center) * 5f, ModContent.ProjectileType<VehDart>(), damage, 0f, Main.myPlayer, 1f);
                 NPC.localAI[1] = 0;
             }
             else if (order == 2 && ++NPC.localAI[2] == 60 + index * 4)
@@ -484,7 +485,7 @@ namespace CalamityFandom.Content.NPCs.Vehemence
         {
             NPC.TargetClosest();
             Player p = Main.player[NPC.target];
-            NPC.velocity = Vector2.Lerp(NPC.velocity, NPC.DirectionTo(p.Center) * 9f, 0.04f);
+            NPC.velocity = Vector2.Lerp(NPC.velocity, NPC.SafeDirectionTo(p.Center) * 9f, 0.04f);
             NPC.spriteDirection = NPC.direction = NPC.velocity.X > 0 ? 1 : -1;
             if (++NPC.frameCounter >= 6)
             {

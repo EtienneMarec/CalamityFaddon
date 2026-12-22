@@ -353,7 +353,7 @@ namespace CalamityFandom.Content.NPCs.Garon
                 Dust.NewDust(NPC.position, NPC.width, NPC.height, DustID.GreenTorch, 0f, 0f, 100, default, 2f);
             NPC.Center = to;
             NPC.velocity = Vector2.Zero;
-            SoundEngine.PlaySound(SoundID.Item8, NPC.Center);
+            ServerSound.Play(SoundID.Item8, NPC.Center);
             NPC.netUpdate = true;
         }
 

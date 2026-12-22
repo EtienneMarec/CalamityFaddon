@@ -12,7 +12,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.NPCs
 {
     /// <summary>
-    /// Wiki: Cyber Draedon.txt — stands still, slashes, dashes. Its damage is a part of the player's life, and its own life follows
+    /// Page Cyber Draedon.txt (the NPC itself comes from WikiData/enemies.json) — stands still, slashes, dashes. Its damage is a part of the player's life, and its own life follows
     /// the progress of the world. Its slashes fly 40 blocks under half life.
     /// </summary>
     public class CyberDraedon : GlobalNPC

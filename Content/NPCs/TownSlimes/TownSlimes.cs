@@ -219,7 +219,7 @@ namespace CalamityFandom.Content.NPCs.TownSlimes
                     NPC.NewNPC(new EntitySource_WorldEvent(), (int)at.X, (int)at.Y, type);
                 for (int i = 0; i < 25; i++)
                     Dust.NewDust(at - new Vector2(16f), 32, 32, DustID.MagicMirror, 0f, -2f);
-                SoundEngine.PlaySound(SoundID.Item4, at);
+                ServerSound.Play(SoundID.Item4, at);
             }
             if (Main.netMode == NetmodeID.Server)
                 NetMessage.SendData(MessageID.WorldData);

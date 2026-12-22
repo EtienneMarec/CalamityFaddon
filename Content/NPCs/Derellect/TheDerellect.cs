@@ -136,7 +136,7 @@ namespace CalamityFandom.Content.NPCs.Derellect
             }
             else
             {
-                NPC.velocity = Vector2.Lerp(NPC.velocity, NPC.DirectionTo(Target.Center) * 5f * Speed, 0.05f);
+                NPC.velocity = Vector2.Lerp(NPC.velocity, NPC.SafeDirectionTo(Target.Center) * 5f * Speed, 0.05f);
                 if (Main.rand.NextBool(240))
                     Stall = 45f;
             }
@@ -176,7 +176,7 @@ namespace CalamityFandom.Content.NPCs.Derellect
             if (Attack == 0 && Timer == 150)
             {
                 // After the linked row: boss dash
-                NPC.velocity = NPC.DirectionTo(Target.Center) * 18f * Speed;
+                NPC.velocity = NPC.SafeDirectionTo(Target.Center) * 18f * Speed;
                 SoundEngine.PlaySound(SoundID.Item74, NPC.Center);
             }
             if (Timer < length / Speed)
@@ -313,7 +313,7 @@ namespace CalamityFandom.Content.NPCs.Derellect
             Lighting.AddLight(NPC.Center, 0.2f, 0.3f, 0.6f);
             if (kamikaze)
             {
-                NPC.velocity = Vector2.Lerp(NPC.velocity, NPC.DirectionTo(target.Center) * 16f, 0.08f);
+                NPC.velocity = Vector2.Lerp(NPC.velocity, NPC.SafeDirectionTo(target.Center) * 16f, 0.08f);
                 if (NPC.Hitbox.Intersects(target.Hitbox) || Collision.SolidCollision(NPC.position, NPC.width, NPC.height))
                     Explode();
                 return;
@@ -366,7 +366,7 @@ namespace CalamityFandom.Content.NPCs.Derellect
         private void Laser(NPC boss, Player target, float speed)
         {
             bool fast = boss.ModNPC is TheDerellect d && d.Phase == 2;
-            Projectile.NewProjectile(NPC.GetSource_FromAI(), NPC.Center, NPC.DirectionTo(target.Center) * speed * (fast ? 1.25f : 1f),
+            Projectile.NewProjectile(NPC.GetSource_FromAI(), NPC.Center, NPC.SafeDirectionTo(target.Center) * speed * (fast ? 1.25f : 1f),
                 ModContent.ProjectileType<DerellectLaser>(), Dv.ProjDamage(124, 136, 148, 148), 0f, Main.myPlayer);
         }
 

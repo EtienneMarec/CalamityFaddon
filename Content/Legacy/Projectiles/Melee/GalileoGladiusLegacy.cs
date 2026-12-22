@@ -123,7 +123,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.Melee
         {
             Player player = Main.player[Projectile.owner];
             Vector2 armCenter = player.Center - new Vector2(5 * player.direction, 2);
-            Vector2 line = new Vector2(CollisionLength / 2f, 0f).RotatedBy(armCenter.DirectionTo(Projectile.Center).ToRotation()) * Projectile.scale;
+            Vector2 line = new Vector2(CollisionLength / 2f, 0f).RotatedBy(armCenter.SafeDirectionTo(Projectile.Center).ToRotation()) * Projectile.scale;
             if (!float.IsNaN(line.X) && !float.IsNaN(line.Y)
                 && Collision.CheckAABBvLineCollision(targetHitbox.Location.ToVector2(), targetHitbox.Size(), Projectile.Center, Projectile.Center + line))
                 return true;

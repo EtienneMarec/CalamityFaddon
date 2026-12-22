@@ -134,7 +134,7 @@ namespace CalamityFandom.Content.NPCs.WulfrumExcavator
                 for (int i = 0; i <= BodyCount; i++)
                 {
                     int type = i < BodyCount ? ModContent.NPCType<WulfrumExcavatorBody>() : ModContent.NPCType<WulfrumExcavatorTail>();
-                    int seg = NPC.NewNPC(NPC.GetSource_FromAI(), (int)NPC.Center.X, (int)NPC.Center.Y + 20 * (i + 1), type, NPC.whoAmI, 0f, ahead, i);
+                    int seg = NPC.NewNPC(NPC.GetSource_FromAI(), (int)NPC.Center.X, (int)NPC.Center.Y + 20 * (i + 1), type, NPC.whoAmI, 0f, ahead, i, NPC.whoAmI);
                     Main.npc[seg].realLife = NPC.whoAmI;
                     Main.npc[seg].ai[1] = ahead;
                     Main.npc[seg].netUpdate = true;
@@ -204,7 +204,7 @@ namespace CalamityFandom.Content.NPCs.WulfrumExcavator
                 if (n.type == amplifier && n.Distance(NPC.Center) < SuperchargeRadius)
                 {
                     if (supercharge <= 0)
-                        SoundEngine.PlaySound(SoundID.Item93, NPC.Center);
+                        ServerSound.Play(SoundID.Item93, NPC.Center);
                     supercharge = SuperchargeTime;
                     NPC.netUpdate = true;
                     break;
@@ -483,17 +483,14 @@ namespace CalamityFandom.Content.NPCs.WulfrumExcavator
 
         public override void AI()
         {
-            NPC head = NPC.realLife >= 0 ? Main.npc[NPC.realLife] : null;
+            NPC head = Main.npc[(int)NPC.ai[3]];
             NPC ahead = Main.npc[(int)NPC.ai[1]];
-            if (head == null || !head.active || head.type != ModContent.NPCType<WulfrumExcavatorHead>() || !ahead.active)
+            if (!head.active || head.type != ModContent.NPCType<WulfrumExcavatorHead>() || !ahead.active)
             {
-                NPC.life = 0;
-                NPC.HitEffect();
-                NPC.active = false;
-                if (Main.netMode == NetmodeID.Server)
-                    NetMessage.SendData(MessageID.SyncNPC, number: NPC.whoAmI);
+                WormSegment.Lose(NPC);
                 return;
             }
+            WormSegment.Link(NPC, head);
             Vector2 toAhead = ahead.Center - NPC.Center;
             NPC.rotation = toAhead.ToRotation() + MathHelper.PiOver2;
             NPC.Center = ahead.Center - toAhead.SafeNormalize(Vector2.UnitY) * Spacing;

@@ -558,7 +558,7 @@ namespace CalamityFandom.Content.NPCs.Pyrogen
                 item.TurnToAir();
             if (Main.netMode == NetmodeID.Server)
                 NetMessage.SendData(MessageID.SyncItem, -1, -1, null, item.whoAmI);
-            SoundEngine.PlaySound(SoundID.Roar, closest.Center);
+            ServerSound.Play(SoundID.Roar, closest.Center);
             NPC.SpawnOnPlayer(closest.whoAmI, ModContent.NPCType<Pyrogen>());
         }
     }

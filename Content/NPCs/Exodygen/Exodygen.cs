@@ -224,7 +224,7 @@ namespace CalamityFandom.Content.NPCs.Exodygen
                 {
                     phase = 5;
                     cycle = 0;
-                    SoundEngine.PlaySound(SoundID.Item122 with { Volume = 1.5f }, NPC.Center);
+                    ServerSound.Play(SoundID.Item122 with { Volume = 1.5f }, NPC.Center);
                     for (int i = 0; i < 4; i++)
                         Ring(NPC.Center, 24, 6f + i * 2f, 0f, i * 0.13f);
                     Next();
@@ -270,7 +270,7 @@ namespace CalamityFandom.Content.NPCs.Exodygen
             if (timer > 0 && timer % 40 == 1)
             {
                 Teleport(p.Center + Main.rand.NextVector2CircularEdge(1f, 1f) * 520f);
-                Vector2 dir = NPC.DirectionTo(p.Center);
+                Vector2 dir = NPC.SafeDirectionTo(p.Center);
                 for (int i = -3; i <= 3; i++)
                     Shoot<ExoBlade>(NPC.Center, dir.RotatedBy(i * 0.18f) * 4f, Small, 1f);
             }
@@ -347,7 +347,7 @@ namespace CalamityFandom.Content.NPCs.Exodygen
                 Ring(NPC.Center, 12, 7f);
             }
             if (timer > 0 && timer % each > 12)
-                NPC.velocity = NPC.DirectionTo(p.Center) * 30f * Speed;
+                NPC.velocity = NPC.SafeDirectionTo(p.Center) * 30f * Speed;
             if (timer >= each * 4)
                 Next();
         }
@@ -358,9 +358,9 @@ namespace CalamityFandom.Content.NPCs.Exodygen
                 Teleport(p.Center + new Vector2(0f, -450f));
             Hover(p.Center + new Vector2(0f, -450f), 0.05f);
             if (timer == 20)
-                Shoot<ExoNuke>(NPC.Center, NPC.DirectionTo(p.Center) * 3f, Big, 1f);
+                Shoot<ExoNuke>(NPC.Center, NPC.SafeDirectionTo(p.Center) * 3f, Big, 1f);
             if (timer > 30 && timer % 25 == 0 && timer < 180)
-                Shoot<ExoNuke>(NPC.Center, NPC.DirectionTo(p.Center).RotatedByRandom(0.3f) * 13f, Big, 0f);
+                Shoot<ExoNuke>(NPC.Center, NPC.SafeDirectionTo(p.Center).RotatedByRandom(0.3f) * 13f, Big, 0f);
             if (timer >= 230)
                 Next();
         }
@@ -393,7 +393,7 @@ namespace CalamityFandom.Content.NPCs.Exodygen
             {
                 Hover(p.Center + new Vector2(150f, -420f));
                 if (local % 30 == 0)
-                    Shoot<ExoLight>(NPC.Center, NPC.DirectionTo(p.Center) * 7f, Small, 2f);
+                    Shoot<ExoLight>(NPC.Center, NPC.SafeDirectionTo(p.Center) * 7f, Small, 2f);
             }
         }
 
@@ -457,7 +457,7 @@ namespace CalamityFandom.Content.NPCs.Exodygen
                     Dust.NewDustPerfect(anchor + a.ToRotationVector2() * radius, DustID.RainbowMk2, Vector2.Zero, 0, Main.hslToRgb(Main.rand.NextFloat(), 1f, 0.7f), 1.2f).noGravity = true;
                 }
             if (timer > 30 && timer % 5 == 0)
-                Shoot<ExoLight>(NPC.Center, NPC.DirectionTo(p.Center).RotatedByRandom(0.15f) * 12f, Small);
+                Shoot<ExoLight>(NPC.Center, NPC.SafeDirectionTo(p.Center).RotatedByRandom(0.15f) * 12f, Small);
             if (timer >= 300)
                 Next();
         }
@@ -470,7 +470,7 @@ namespace CalamityFandom.Content.NPCs.Exodygen
                 Teleport(p.Center + new Vector2(0f, -420f));
             Hover(p.Center + new Vector2(0f, -420f), 0.06f);
             if (timer > 0 && timer % 12 == 0 && timer < 150)
-                Shoot<ExoSword>(NPC.Center, NPC.DirectionFrom(p.Center).RotatedByRandom(0.8f) * 9f, Small);
+                Shoot<ExoSword>(NPC.Center, -NPC.SafeDirectionTo(p.Center).RotatedByRandom(0.8f) * 9f, Small);
             if (timer >= 220)
                 Next();
         }
@@ -609,7 +609,7 @@ namespace CalamityFandom.Content.NPCs.Exodygen
                     NPC.Center = spot;
                     if (server)
                         for (int i = -1; i <= 1; i++)
-                            Projectile.NewProjectile(NPC.GetSource_FromAI(), NPC.Center, NPC.DirectionTo(p.Center).RotatedBy(i * 0.15f) * 6f, ModContent.ProjectileType<ExoBlade>(), Exodygen.Small, 0f, Main.myPlayer, 1f);
+                            Projectile.NewProjectile(NPC.GetSource_FromAI(), NPC.Center, NPC.SafeDirectionTo(p.Center).RotatedBy(i * 0.15f) * 6f, ModContent.ProjectileType<ExoBlade>(), Exodygen.Small, 0f, Main.myPlayer, 1f);
                 }
                 NPC.velocity *= 0.8f;
             }
@@ -625,7 +625,7 @@ namespace CalamityFandom.Content.NPCs.Exodygen
             {
                 NPC.velocity = Vector2.Lerp(NPC.velocity, (p.Center + new Vector2(-150f, -420f) - NPC.Center) * 0.1f, 0.2f);
                 if (local % 30 == 15 && server)
-                    Projectile.NewProjectile(NPC.GetSource_FromAI(), NPC.Center, NPC.DirectionTo(p.Center) * 7f, ModContent.ProjectileType<ExoLight>(), Exodygen.Small, 0f, Main.myPlayer, 2f);
+                    Projectile.NewProjectile(NPC.GetSource_FromAI(), NPC.Center, NPC.SafeDirectionTo(p.Center) * 7f, ModContent.ProjectileType<ExoLight>(), Exodygen.Small, 0f, Main.myPlayer, 2f);
             }
         }
 
@@ -847,7 +847,7 @@ namespace CalamityFandom.Content.NPCs.Exodygen
                 for (int i = 0; i < 12; i++)
                     Projectile.NewProjectile(Projectile.GetSource_FromThis(), Projectile.Center, (off + MathHelper.TwoPi * i / 12).ToRotationVector2() * 6f, ModContent.ProjectileType<ExoLight>(), Exodygen.Big, 0f, Main.myPlayer, 2f);
                 for (int i = 0; i < 5; i++)
-                    Projectile.NewProjectile(Projectile.GetSource_FromThis(), Projectile.Center, Projectile.DirectionTo(p.Center).RotatedBy((i - 2) * 0.1f) * 10f, ModContent.ProjectileType<ExoLight>(), Exodygen.Small, 0f, Main.myPlayer);
+                    Projectile.NewProjectile(Projectile.GetSource_FromThis(), Projectile.Center, Projectile.SafeDirectionTo(p.Center).RotatedBy((i - 2) * 0.1f) * 10f, ModContent.ProjectileType<ExoLight>(), Exodygen.Small, 0f, Main.myPlayer);
             }
             Lighting.AddLight(Projectile.Center, 1f, 1f, 1f);
         }
@@ -876,7 +876,7 @@ namespace CalamityFandom.Content.NPCs.Exodygen
             Projectile.localAI[0]++;
             Player p = Main.player[Player.FindClosest(Projectile.Center, 1, 1)];
             if (Projectile.localAI[0] < 70)
-                Projectile.velocity = Vector2.Lerp(Projectile.velocity, Projectile.DirectionTo(p.Center) * 4f, 0.05f);
+                Projectile.velocity = Vector2.Lerp(Projectile.velocity, Projectile.SafeDirectionTo(p.Center) * 4f, 0.05f);
             else if (Projectile.velocity.Length() < 28f)
                 Projectile.velocity = Projectile.velocity.SafeNormalize(Vector2.UnitY) * (Projectile.velocity.Length() + 0.8f);
             Projectile.rotation = Projectile.velocity.ToRotation() + MathHelper.PiOver4;
@@ -960,7 +960,7 @@ namespace CalamityFandom.Content.NPCs.Exodygen
                 foreach (Projectile p in Main.ActiveProjectiles)
                     if (p.type == ModContent.ProjectileType<ExoLight>() && p.Distance(Projectile.Center) < 900f)
                     {
-                        p.velocity = Vector2.Lerp(p.velocity, p.DirectionTo(Projectile.Center) * 10f, 0.08f);
+                        p.velocity = Vector2.Lerp(p.velocity, p.SafeDirectionTo(Projectile.Center) * 10f, 0.08f);
                         if (p.Distance(Projectile.Center) < 30f)
                             p.Kill();
                     }

@@ -1,4 +1,5 @@
 using System;
+using CalamityMod;
 using Microsoft.Xna.Framework;
 using Microsoft.Xna.Framework.Graphics;
 using Terraria;
@@ -190,12 +191,12 @@ namespace CalamityFandom.Content.NPCs.Bizhaarim
                     break;
                 case 1:
                     // Comes back at the player in an arc
-                    Projectile.velocity = Vector2.Lerp(Projectile.velocity, Projectile.DirectionTo(p.Center) * 20f, 0.05f);
+                    Projectile.velocity = Vector2.Lerp(Projectile.velocity, Projectile.SafeDirectionTo(p.Center) * 20f, 0.05f);
                     if (++Projectile.localAI[1] >= 70)
                         Projectile.localAI[0] = 2f;
                     break;
                 default:
-                    Projectile.velocity = Vector2.Lerp(Projectile.velocity, Projectile.DirectionTo(b.Center) * 26f, 0.1f);
+                    Projectile.velocity = Vector2.Lerp(Projectile.velocity, Projectile.SafeDirectionTo(b.Center) * 26f, 0.1f);
                     if (Projectile.Distance(b.Center) < 50f)
                         Projectile.Kill();
                     break;

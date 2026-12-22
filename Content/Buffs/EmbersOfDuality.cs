@@ -156,7 +156,7 @@ namespace CalamityFandom.Content.Buffs
             else
                 Projectile.NewProjectile(Projectile.GetSource_FromAI(), Projectile.Center, Projectile.SafeDirectionTo(p.Center) * 5f,
                     ModContent.ProjectileType<PortalBolt>(), Projectile.damage, 0f, Main.myPlayer);
-            SoundEngine.PlaySound(SoundID.Item8, Projectile.Center);
+            ServerSound.Play(SoundID.Item8, Projectile.Center);
         }
 
         public override Color? GetAlpha(Color lightColor) => Color.White * Projectile.Opacity * (Projectile.timeLeft < 15 ? Projectile.timeLeft / 15f : 1f);
@@ -186,7 +186,7 @@ namespace CalamityFandom.Content.Buffs
                 return;
             Projectile.NewProjectile(Projectile.GetSource_FromAI(), Projectile.Center, Projectile.SafeDirectionTo(target.Center) * 9f,
                 ModContent.ProjectileType<PortalBoltFriendly>(), Projectile.damage, 0f, Main.myPlayer);
-            SoundEngine.PlaySound(SoundID.Item8, Projectile.Center);
+            ServerSound.Play(SoundID.Item8, Projectile.Center);
         }
 
         public override Color? GetAlpha(Color lightColor) => Color.White * Projectile.Opacity * (Projectile.timeLeft < 15 ? Projectile.timeLeft / 15f : 1f);

@@ -78,7 +78,7 @@ namespace CalamityFandom.Content.NPCs.YharimWorm
             for (int i = 1; i <= Segments; i++)
             {
                 int type = i == Segments ? ModContent.NPCType<YharimWormTail>() : ModContent.NPCType<YharimWormBody>();
-                int segment = NPC.NewNPC(source, (int)NPC.Center.X, (int)NPC.Center.Y, type, NPC.whoAmI, previous, NPC.whoAmI, i);
+                int segment = NPC.NewNPC(source, (int)NPC.Center.X, (int)NPC.Center.Y, type, NPC.whoAmI, 0f, previous, NPC.whoAmI, i);
                 Main.npc[segment].realLife = NPC.whoAmI;
                 Main.npc[segment].netUpdate = true;
                 previous = segment;
@@ -100,7 +100,7 @@ namespace CalamityFandom.Content.NPCs.YharimWorm
             bool fast = NPC.life < NPC.lifeMax / 2;
             float speed = fast ? 26f : 17f;
             float turn = fast ? 0.07f : 0.04f;
-            Vector2 want = NPC.DirectionTo(Target.Center) * speed;
+            Vector2 want = NPC.SafeDirectionTo(Target.Center) * speed;
             NPC.velocity = Vector2.Lerp(NPC.velocity, want, turn);
             if (NPC.velocity.Length() < speed * 0.6f)
                 NPC.velocity = NPC.velocity.SafeNormalize(Vector2.UnitY) * speed * 0.6f;
@@ -108,7 +108,7 @@ namespace CalamityFandom.Content.NPCs.YharimWorm
             Lighting.AddLight(NPC.Center, 0.9f, 0.6f, 0.2f);
             // Swords toward the player
             if (Timer % (fast ? 45 : 70) == 0 && Main.netMode != NetmodeID.MultiplayerClient)
-                Projectile.NewProjectile(NPC.GetSource_FromAI(), NPC.Center, NPC.DirectionTo(Target.Center) * 14f, ModContent.ProjectileType<YharimWormSword>(),
+                Projectile.NewProjectile(NPC.GetSource_FromAI(), NPC.Center, NPC.SafeDirectionTo(Target.Center) * 14f, ModContent.ProjectileType<YharimWormSword>(),
                     Dv.ProjDamage(360, 720, 1080, 1080), 0f, Main.myPlayer);
         }
 
@@ -162,10 +162,10 @@ namespace CalamityFandom.Content.NPCs.YharimWorm
             NPC head = Main.npc[(int)NPC.ai[2]];
             if (!head.active || head.ModNPC is not YharimWormHead || !previous.active)
             {
-                NPC.life = 0;
-                NPC.active = false;
+                WormSegment.Lose(NPC);
                 return;
             }
+            WormSegment.Link(NPC, head);
             Vector2 toPrevious = previous.Center - NPC.Center;
             NPC.rotation = toPrevious.ToRotation() + MathHelper.PiOver2;
             NPC.Center = previous.Center - toPrevious.SafeNormalize(Vector2.UnitY) * 36f;
@@ -182,7 +182,7 @@ namespace CalamityFandom.Content.NPCs.YharimWorm
             if (wave != (int)NPC.ai[3] % 60 * 2)
                 return;
             Player target = Main.player[head.target];
-            Projectile.NewProjectile(NPC.GetSource_FromAI(), NPC.Center, NPC.DirectionTo(target.Center) * 8f, ModContent.ProjectileType<YharimWormFireball>(),
+            Projectile.NewProjectile(NPC.GetSource_FromAI(), NPC.Center, NPC.SafeDirectionTo(target.Center) * 8f, ModContent.ProjectileType<YharimWormFireball>(),
                 Dv.ProjDamage(160, 320, 480, 480), 0f, Main.myPlayer);
         }
 

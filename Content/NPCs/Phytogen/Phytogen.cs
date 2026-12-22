@@ -167,7 +167,7 @@ namespace CalamityFandom.Content.NPCs.Phytogen
                         Sap(3);
                     break;
                 case 2:
-                    NPC.velocity = Vector2.Lerp(NPC.velocity, NPC.DirectionTo(Target.Center) * 5f * Speed, 0.04f);
+                    NPC.velocity = Vector2.Lerp(NPC.velocity, NPC.SafeDirectionTo(Target.Center) * 5f * Speed, 0.04f);
                     if (Timer % (int)(140 / Speed) == 0)
                         Sap(3);
                     break;
@@ -212,7 +212,7 @@ namespace CalamityFandom.Content.NPCs.Phytogen
                 NPC.velocity *= 0.95f;
                 return;
             }
-            NPC.velocity = Vector2.Lerp(NPC.velocity, NPC.DirectionTo(prey.Center) * 6f, 0.05f);
+            NPC.velocity = Vector2.Lerp(NPC.velocity, NPC.SafeDirectionTo(prey.Center) * 6f, 0.05f);
             if (NPC.Hitbox.Intersects(prey.Hitbox) && Main.netMode != NetmodeID.MultiplayerClient)
             {
                 prey.StrikeInstantKill();
@@ -236,7 +236,7 @@ namespace CalamityFandom.Content.NPCs.Phytogen
                 return;
             for (int i = 0; i < count; i++)
             {
-                Vector2 dir = NPC.DirectionTo(Target.Center).RotatedBy(MathHelper.ToRadians(-15f + 30f * i / Math.Max(1, count - 1)));
+                Vector2 dir = NPC.SafeDirectionTo(Target.Center).RotatedBy(MathHelper.ToRadians(-15f + 30f * i / Math.Max(1, count - 1)));
                 Projectile.NewProjectile(NPC.GetSource_FromAI(), NPC.Center, dir * 9f * Speed, ModContent.ProjectileType<PhytogenSap>(),
                     Dv.ProjDamage(50, 80, 90, 180), 0f, Main.myPlayer);
             }
@@ -248,7 +248,7 @@ namespace CalamityFandom.Content.NPCs.Phytogen
             bool inside = Collision.SolidCollision(NPC.position, NPC.width, NPC.height);
             if (inside)
             {
-                NPC.velocity = Vector2.Lerp(NPC.velocity, NPC.DirectionTo(Target.Center) * speed * Speed, 0.06f);
+                NPC.velocity = Vector2.Lerp(NPC.velocity, NPC.SafeDirectionTo(Target.Center) * speed * Speed, 0.06f);
                 if (Main.rand.NextBool(3))
                     Dust.NewDust(NPC.position, NPC.width, NPC.height, DustID.Mud, 0f, 0f, 0, default, 1.2f);
             }
@@ -271,7 +271,7 @@ namespace CalamityFandom.Content.NPCs.Phytogen
             {
                 if (player.whoAmI != Main.myPlayer || player.Distance(arenaCenter) < ArenaRadius)
                     continue;
-                player.velocity = player.DirectionTo(arenaCenter) * 10f;
+                player.velocity = player.SafeDirectionTo(arenaCenter) * 10f;
                 player.Hurt(Terraria.DataStructures.PlayerDeathReason.ByNPC(NPC.whoAmI), Dv.Dv(200, 400, 600, 800) / (Main.expertMode ? 2 : 1), 0);
             }
         }
@@ -408,9 +408,10 @@ namespace CalamityFandom.Content.NPCs.Phytogen
             NPC boss = Main.npc[(int)NPC.ai[0]];
             if (!boss.active || boss.type != ModContent.NPCType<Phytogen>() || boss.ai[0] != 1f)
             {
-                NPC.active = false;
+                WormSegment.Lose(NPC);
                 return;
             }
+            WormSegment.Link(NPC, boss);
             // Gripping: the first solid block in its direction, 25 blocks at most
             if (NPC.localAI[0] == 0f)
             {
@@ -420,7 +421,7 @@ namespace CalamityFandom.Content.NPCs.Phytogen
                 for (int step = 0; step < 25; step++)
                 {
                     at += dir * 16f;
-                    if (WorldGen.SolidTile((int)(at.X / 16f), (int)(at.Y / 16f)))
+                    if (!WorldGen.InWorld((int)(at.X / 16f), (int)(at.Y / 16f), 10) || WorldGen.SolidTile((int)(at.X / 16f), (int)(at.Y / 16f)))
                         break;
                 }
                 NPC.localAI[1] = at.X;
@@ -576,7 +577,7 @@ namespace CalamityFandom.Content.NPCs.Phytogen
         public override void AI()
         {
             Player target = Main.player[Player.FindClosest(Projectile.position, 10, 10)];
-            Projectile.velocity = Vector2.Lerp(Projectile.velocity, Projectile.DirectionTo(target.Center) * 7f, 0.04f);
+            Projectile.velocity = Vector2.Lerp(Projectile.velocity, Projectile.SafeDirectionTo(target.Center) * 7f, 0.04f);
             Projectile.spriteDirection = Projectile.velocity.X > 0f ? 1 : -1;
             if (++Projectile.frameCounter >= 4)
             {

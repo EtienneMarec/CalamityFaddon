@@ -220,7 +220,7 @@ namespace CalamityFandom.Content.NPCs.Polyphemalus
                     Projectile.NewProjectile(NPC.GetSource_FromAI(), NPC.Center, (MathHelper.TwoPi * i / 12f).ToRotationVector2() * 10f, ModContent.ProjectileType<PolyLaser>(), ProjDamage, 0f);
                 for (int i = 0; i < 8; i++)
                     Projectile.NewProjectile(NPC.GetSource_FromAI(), NPC.Center, (MathHelper.TwoPi * (i + 0.5f) / 8f).ToRotationVector2() * 7f, ModContent.ProjectileType<PolyIce>(), ProjDamage, 0f);
-                SoundEngine.PlaySound(SoundID.Item14, NPC.Center);
+                ServerSound.Play(SoundID.Item14, NPC.Center);
             }
             if (++Counter >= 4)
                 Next();

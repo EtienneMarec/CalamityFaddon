@@ -264,10 +264,10 @@ namespace CalamityFandom.Content.NPCs.Mechawyrm
             NPC head = Main.npc[(int)NPC.ai[2]];
             if (!head.active || head.ModNPC is not MechawyrmHead worm || !previous.active)
             {
-                NPC.life = 0;
-                NPC.active = false;
+                WormSegment.Lose(NPC);
                 return;
             }
+            WormSegment.Link(NPC, head);
             Vector2 toPrevious = previous.Center - NPC.Center;
             NPC.rotation = toPrevious.ToRotation();
             float gap = previous.ModNPC is MechawyrmHead ? 84f : Spacing;
@@ -288,7 +288,7 @@ namespace CalamityFandom.Content.NPCs.Mechawyrm
                 Projectile.NewProjectile(NPC.GetSource_FromAI(), NPC.Center, vel,
                     spear ? ModContent.ProjectileType<MechawyrmHolySpear>() : ModContent.ProjectileType<GodSlayerFireball>(),
                     spear ? MechawyrmHead.SpearDamage : MechawyrmHead.FireballDamage, 0f, Main.myPlayer);
-                SoundEngine.PlaySound(spear ? SoundID.Item105 : SoundID.Item12, NPC.Center);
+                ServerSound.Play(spear ? SoundID.Item105 : SoundID.Item12, NPC.Center);
             }
             // Circle: Celestial Beams toward the player
             if (worm.state == MechawyrmHead.State.Circle && worm.timer > 60 && worm.timer % 45 == 0 && (rank + worm.timer / 45) % 7 == 0
@@ -296,7 +296,7 @@ namespace CalamityFandom.Content.NPCs.Mechawyrm
             {
                 Projectile.NewProjectile(NPC.GetSource_FromAI(), NPC.Center, NPC.SafeDirectionTo(p.Center) * 14f,
                     ModContent.ProjectileType<MechawyrmBeam>(), MechawyrmHead.BeamDamage, 0f, Main.myPlayer);
-                SoundEngine.PlaySound(SoundID.Item91, NPC.Center);
+                ServerSound.Play(SoundID.Item91, NPC.Center);
             }
         }
 

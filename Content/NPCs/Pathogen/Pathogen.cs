@@ -257,7 +257,7 @@ namespace CalamityFandom.Content.NPCs.Pathogen
             {
                 Player target = Main.player[npc.FindClosestPlayer()];
                 if (target.Distance(npc.Center) < 800f)
-                    Projectile.NewProjectile(npc.GetSource_FromAI(), npc.Center, npc.DirectionTo(target.Center) * 9f, ModContent.ProjectileType<PathogenClot>(),
+                    Projectile.NewProjectile(npc.GetSource_FromAI(), npc.Center, npc.SafeDirectionTo(target.Center) * 9f, ModContent.ProjectileType<PathogenClot>(),
                         Dv.ProjDamage(50, 60, 70, 80), 0f, Main.myPlayer);
             }
             // 40 s: it dies and becomes a Red Blood Cell
@@ -355,7 +355,7 @@ namespace CalamityFandom.Content.NPCs.Pathogen
             if (++NPC.ai[1] >= 120f && Main.netMode != NetmodeID.MultiplayerClient)
             {
                 NPC.ai[1] = 0f;
-                Projectile.NewProjectile(NPC.GetSource_FromAI(), NPC.Center, NPC.DirectionTo(Target.Center) * 8f, ModContent.ProjectileType<PathogenClot>(),
+                Projectile.NewProjectile(NPC.GetSource_FromAI(), NPC.Center, NPC.SafeDirectionTo(Target.Center) * 8f, ModContent.ProjectileType<PathogenClot>(),
                     Dv.ProjDamage(50, 60, 70, 80), 0f, Main.myPlayer);
             }
         }
@@ -384,7 +384,7 @@ namespace CalamityFandom.Content.NPCs.Pathogen
                 NPC.active = false;
                 return;
             }
-            NPC.velocity += NPC.DirectionTo(Target.Center) * 0.25f;
+            NPC.velocity += NPC.SafeDirectionTo(Target.Center) * 0.25f;
             if (NPC.velocity.Length() > 11f)
                 NPC.velocity = NPC.velocity.SafeNormalize(Vector2.Zero) * 11f;
         }
@@ -414,7 +414,7 @@ namespace CalamityFandom.Content.NPCs.Pathogen
                 return;
             }
             NPC pathogen = Main.npc[boss];
-            NPC.velocity = Vector2.Lerp(NPC.velocity, NPC.DirectionTo(pathogen.Center) * 4f, 0.1f);
+            NPC.velocity = Vector2.Lerp(NPC.velocity, NPC.SafeDirectionTo(pathogen.Center) * 4f, 0.1f);
             if (NPC.Hitbox.Intersects(pathogen.Hitbox) && Main.netMode != NetmodeID.MultiplayerClient)
             {
                 int heal = pathogen.lifeMax / 50;

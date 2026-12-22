@@ -210,7 +210,7 @@ namespace CalamityFandom.Content.NPCs.Umbrus
                 if (!phase2 && life <= Dv.Dv(60, 65, 70, 80))
                 {
                     phase2 = true;
-                    SoundEngine.PlaySound(SoundID.Roar with { Pitch = -0.8f }, NPC.Center);
+                    ServerSound.Play(SoundID.Roar with { Pitch = -0.8f }, NPC.Center);
                     cycleIndex = 0;
                     if (DeathMode && !permanentDone)
                     {
@@ -354,9 +354,9 @@ namespace CalamityFandom.Content.NPCs.Umbrus
 
         private void Comets(Player p)
         {
-            NPC.velocity = Vector2.Lerp(NPC.velocity, NPC.DirectionTo(p.Center) * 13f * Speed, 0.05f);
+            NPC.velocity = Vector2.Lerp(NPC.velocity, NPC.SafeDirectionTo(p.Center) * 13f * Speed, 0.05f);
             if (timer % (int)(15 / Speed) == 0)
-                Shoot<NoxComet>(NPC.Center, NPC.DirectionTo(p.Center) * 10f, Small, Main.rand.NextBool() ? 1f : -1f);
+                Shoot<NoxComet>(NPC.Center, NPC.SafeDirectionTo(p.Center) * 10f, Small, Main.rand.NextBool() ? 1f : -1f);
             if (timer >= 150)
                 NextMove();
         }
@@ -388,7 +388,7 @@ namespace CalamityFandom.Content.NPCs.Umbrus
                     break;
                 case 1:
                     if (timer % 40 == 20)
-                        Shoot<NoxComet>(NPC.Center, NPC.DirectionTo(p.Center) * 9f, Small, 1f);
+                        Shoot<NoxComet>(NPC.Center, NPC.SafeDirectionTo(p.Center) * 9f, Small, 1f);
                     break;
                 case 2:
                     if (timer % 60 == 30 && Server)
@@ -431,7 +431,7 @@ namespace CalamityFandom.Content.NPCs.Umbrus
             if (timer % (int)(45 / Speed) == 20)
             {
                 SoundEngine.PlaySound(SoundID.Item72, NPC.Center);
-                Vector2 dir = NPC.DirectionTo(p.Center);
+                Vector2 dir = NPC.SafeDirectionTo(p.Center);
                 int n = Rev ? 19 : 15;
                 for (int i = 0; i < n; i++)
                     Shoot<NoxSpike>(NPC.Center, dir.RotatedBy(MathHelper.ToRadians(-60f + 120f * i / (n - 1))) * 11f, Small);
@@ -477,7 +477,7 @@ namespace CalamityFandom.Content.NPCs.Umbrus
             float a = timer * 0.035f * Speed;
             Hover(p.Center + a.ToRotationVector2() * 520f, 0.2f);
             if (timer % (int)(12 / Speed) == 0)
-                Shoot<NoxShard>(NPC.Center, NPC.DirectionTo(p.Center).RotatedByRandom(0.6f) * 9f, Small);
+                Shoot<NoxShard>(NPC.Center, NPC.SafeDirectionTo(p.Center).RotatedByRandom(0.6f) * 9f, Small);
             if (timer >= 220)
                 NextMove();
         }
@@ -641,7 +641,7 @@ namespace CalamityFandom.Content.NPCs.Umbrus
             // Spikes toward the player, faster as its life drops
             int rate = (int)MathHelper.Lerp(30f, 90f, NPC.life / (float)NPC.lifeMax);
             if (NPC.ai[2] % rate == 0 && server && Collision.CanHitLine(NPC.Center, 1, 1, p.Center, 1, 1))
-                Projectile.NewProjectile(NPC.GetSource_FromAI(), NPC.Center, NPC.DirectionTo(p.Center) * 12f * Umbrus.ProjSpeed, ModContent.ProjectileType<NoxSpike>(), small, 0f, Main.myPlayer);
+                Projectile.NewProjectile(NPC.GetSource_FromAI(), NPC.Center, NPC.SafeDirectionTo(p.Center) * 12f * Umbrus.ProjSpeed, ModContent.ProjectileType<NoxSpike>(), small, 0f, Main.myPlayer);
         }
 
         public override void OnHitPlayer(Player target, Player.HurtInfo hurtInfo) => NoxProjectile.Afflict(target, 300);
@@ -817,7 +817,7 @@ namespace CalamityFandom.Content.NPCs.Umbrus
             Projectile.rotation = Projectile.AngleTo(p.Center);
             if (Main.netMode != NetmodeID.MultiplayerClient && Projectile.timeLeft % 40 == 0 && Projectile.timeLeft < 170)
             {
-                SoundEngine.PlaySound(SoundID.Item117, Projectile.Center);
+                ServerSound.Play(SoundID.Item117, Projectile.Center);
                 Projectile.NewProjectile(Projectile.GetSource_FromThis(), Projectile.Center, Projectile.SafeDirectionTo(p.Center) * 14f * Umbrus.ProjSpeed,
                     ModContent.ProjectileType<UmbrusNoxBlast>(), Projectile.damage, 0f, Main.myPlayer);
             }

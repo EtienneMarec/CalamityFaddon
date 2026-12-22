@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using System.Linq;
+using CalamityMod;
 using Microsoft.Xna.Framework;
 using Microsoft.Xna.Framework.Graphics;
 using Terraria;
@@ -161,7 +162,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1203
                 if (target != null && Projectile.owner == Main.myPlayer && ++Projectile.localAI[0] >= 40)
                 {
                     Projectile.localAI[0] = 0;
-                    Projectile.NewProjectile(Projectile.GetSource_FromThis(), Projectile.Center, Projectile.DirectionTo(target.Center) * 22f,
+                    Projectile.NewProjectile(Projectile.GetSource_FromThis(), Projectile.Center, Projectile.SafeDirectionTo(target.Center) * 22f,
                         ModContent.ProjectileType<ShadowLaser>(), Math.Max(1, Health / 2), 1f, Projectile.owner);
                 }
                 if (target != null && target.Distance(owner.Center) < 160f)
@@ -169,7 +170,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1203
             }
             else if (target != null)
             {
-                Projectile.velocity = Vector2.Lerp(Projectile.velocity, Projectile.DirectionTo(target.Center) * 14f, 0.1f);
+                Projectile.velocity = Vector2.Lerp(Projectile.velocity, Projectile.SafeDirectionTo(target.Center) * 14f, 0.1f);
                 Ram(target, 0.33f);
             }
             else

@@ -323,7 +323,7 @@ namespace CalamityFandom.Content.NPCs.Bizhaarim
                 {
                     step = 1;
                     timer = 0;
-                    NPC.velocity = NPC.DirectionTo(p.Center) * 30f;
+                    NPC.velocity = NPC.SafeDirectionTo(p.Center) * 30f;
                     SoundEngine.PlaySound(SoundID.Item71, NPC.Center);
                 }
                 return;
@@ -342,7 +342,7 @@ namespace CalamityFandom.Content.NPCs.Bizhaarim
             if (timer % 12 == 1 && timer < 36)
             {
                 SoundEngine.PlaySound(SoundID.Item71, NPC.Center);
-                Shoot(NPC.Center, NPC.DirectionTo(p.Center), ModContent.ProjectileType<BizhaarimSlash>(), SlashDamage, NPC.whoAmI, timer / 12);
+                Shoot(NPC.Center, NPC.SafeDirectionTo(p.Center), ModContent.ProjectileType<BizhaarimSlash>(), SlashDamage, NPC.whoAmI, timer / 12);
             }
             if (timer >= 60)
                 Next();
@@ -360,7 +360,7 @@ namespace CalamityFandom.Content.NPCs.Bizhaarim
                 float angle = MathHelper.TwoPi * step / 6f + Main.rand.NextFloat(-0.3f, 0.3f);
                 if (Server)
                     Teleport(p.Center + angle.ToRotationVector2() * 320f);
-                Shoot(NPC.Center, NPC.DirectionTo(p.Center), ModContent.ProjectileType<BizhaarimKunai>(), KunaiDamage, NPC.whoAmI);
+                Shoot(NPC.Center, NPC.SafeDirectionTo(p.Center), ModContent.ProjectileType<BizhaarimKunai>(), KunaiDamage, NPC.whoAmI);
                 step++;
             }
             if (step >= 6 && timer >= 22 * 6 + 30)
@@ -384,8 +384,8 @@ namespace CalamityFandom.Content.NPCs.Bizhaarim
             if (timer == 20)
             {
                 SoundEngine.PlaySound(SoundID.Item71, NPC.Center);
-                Vector2 behind = p.Center + NPC.DirectionTo(p.Center) * 450f;
-                Shoot(NPC.Center, NPC.DirectionTo(behind) * 22f, ModContent.ProjectileType<BizhaarimBlade>(), BladeDamage, NPC.whoAmI, behind.X, behind.Y);
+                Vector2 behind = p.Center + NPC.SafeDirectionTo(p.Center) * 450f;
+                Shoot(NPC.Center, NPC.SafeDirectionTo(behind) * 22f, ModContent.ProjectileType<BizhaarimBlade>(), BladeDamage, NPC.whoAmI, behind.X, behind.Y);
             }
             if (timer >= 170)
                 Next();
@@ -407,7 +407,7 @@ namespace CalamityFandom.Content.NPCs.Bizhaarim
             if (timer % 28 == 14 && step <= 6 && step > 0)
             {
                 SoundEngine.PlaySound(SoundID.Item71, NPC.Center);
-                Shoot(NPC.Center, NPC.DirectionTo(p.Center), ModContent.ProjectileType<BizhaarimSlash>(), SlashDamage, NPC.whoAmI, 3f);
+                Shoot(NPC.Center, NPC.SafeDirectionTo(p.Center), ModContent.ProjectileType<BizhaarimSlash>(), SlashDamage, NPC.whoAmI, 3f);
             }
             if (step >= 6 && timer >= 28 * 6 + 30)
                 Next();
@@ -429,7 +429,7 @@ namespace CalamityFandom.Content.NPCs.Bizhaarim
                     step = 1;
                     timer = 0;
                     NPC.velocity = Vector2.Zero;
-                    Shoot(NPC.Center, NPC.DirectionTo(p.Center), ModContent.ProjectileType<BizhaarimRay>(), RayDamage, NPC.whoAmI);
+                    Shoot(NPC.Center, NPC.SafeDirectionTo(p.Center), ModContent.ProjectileType<BizhaarimRay>(), RayDamage, NPC.whoAmI);
                 }
                 return;
             }

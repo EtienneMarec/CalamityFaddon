@@ -1,5 +1,6 @@
 using System;
 using System.IO;
+using CalamityMod;
 using CalamityFandom.Common.Taming;
 using CalamityMod.Items.LoreItems;
 using Microsoft.Xna.Framework;
@@ -260,7 +261,7 @@ namespace CalamityFandom.Content.NPCs.UnstableCalamity
                 }
                 else if (d == 20)
                 {
-                    NPC.velocity = NPC.DirectionTo(target.Center) * 24f;
+                    NPC.velocity = NPC.SafeDirectionTo(target.Center) * 24f;
                     SoundEngine.PlaySound(SoundID.Roar, NPC.Center);
                 }
                 else if (d >= 50)
@@ -413,7 +414,7 @@ namespace CalamityFandom.Content.NPCs.UnstableCalamity
                     Projectile.NewProjectile(Projectile.GetSource_FromAI(), Projectile.Center, a.ToRotationVector2() * 8f, ModContent.ProjectileType<UnstableLaser>(),
                         0, 0f, Main.myPlayer, Projectile.ai[0]);
                 }
-                SoundEngine.PlaySound(SoundID.Item33, Projectile.Center);
+                ServerSound.Play(SoundID.Item33, Projectile.Center);
             }
             if (Projectile.alpha < 128 && Projectile.Hitbox.Intersects(Main.LocalPlayer.Hitbox))
                 UnstableCalamity.Annihilate(Main.LocalPlayer);
@@ -454,7 +455,7 @@ namespace CalamityFandom.Content.NPCs.UnstableCalamity
                 }
             }
             else
-                Projectile.velocity = Vector2.Lerp(Projectile.velocity, Projectile.DirectionTo(p.Center) * 6.5f, 0.04f);
+                Projectile.velocity = Vector2.Lerp(Projectile.velocity, Projectile.SafeDirectionTo(p.Center) * 6.5f, 0.04f);
             Projectile.rotation = Projectile.velocity.X * 0.05f;
             Lighting.AddLight(Projectile.Center, 0.4f, 0f, 0f);
             if (Main.rand.NextBool(4))

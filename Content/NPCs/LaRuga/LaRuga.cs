@@ -135,12 +135,12 @@ namespace CalamityFandom.Content.NPCs.LaRuga
                 case State.Scuttle:
                     Face(target);
                     if (target.HasBuff(BuffID.Obstructed))
-                        NPC.velocity = Vector2.Lerp(NPC.velocity, NPC.DirectionTo(target.Center) * 4f, 0.05f);
+                        NPC.velocity = Vector2.Lerp(NPC.velocity, NPC.SafeDirectionTo(target.Center) * 4f, 0.05f);
                     else
                     {
                         // Jerky run ("scuttling")
                         float burst = 0.55f + 0.45f * (float)Math.Abs(Math.Sin(Timer * 0.35f));
-                        NPC.velocity = Vector2.Lerp(NPC.velocity, NPC.DirectionTo(target.Center) * 7f * burst, 0.12f);
+                        NPC.velocity = Vector2.Lerp(NPC.velocity, NPC.SafeDirectionTo(target.Center) * 7f * burst, 0.12f);
                     }
                     if (NPC.life < NPC.lifeMax / 2 && Timer >= 600f)
                         Go(State.Crack);
@@ -329,7 +329,7 @@ namespace CalamityFandom.Content.NPCs.LaRuga
             }
 
             float speed = Weak ? 17f : 15f;
-            Vector2 want = NPC.DirectionTo(target.Center) * speed;
+            Vector2 want = NPC.SafeDirectionTo(target.Center) * speed;
             NPC.velocity = Vector2.Lerp(NPC.velocity, want, 0.06f);
             if (NPC.velocity.Length() < speed * 0.7f)
                 NPC.velocity = NPC.velocity.SafeNormalize(want.SafeNormalize(Vector2.UnitY)) * speed * 0.7f;
@@ -459,10 +459,10 @@ namespace CalamityFandom.Content.NPCs.LaRuga
             NPC head = Main.npc[(int)NPC.ai[2]];
             if (!head.active || head.ModNPC is not LaveRugamariusHead || !previous.active)
             {
-                NPC.life = 0;
-                NPC.active = false;
+                WormSegment.Lose(NPC);
                 return;
             }
+            WormSegment.Link(NPC, head);
             NPC.dontTakeDamage = head.dontTakeDamage;
             Vector2 toPrevious = previous.Center - NPC.Center;
             NPC.rotation = toPrevious.ToRotation() + MathHelper.PiOver2;
@@ -608,7 +608,7 @@ namespace CalamityFandom.Content.NPCs.LaRuga
         private void Release()
         {
             if (Grabber >= 0 && Main.npc[Grabber].active)
-                Player.velocity = Player.DirectionFrom(Main.npc[Grabber].Center) * 8f + new Vector2(0f, -4f);
+                Player.velocity = -Player.SafeDirectionTo(Main.npc[Grabber].Center, Vector2.UnitY) * 8f + new Vector2(0f, -4f);
             Grabber = -1;
             cooldown = 120;
         }

@@ -279,7 +279,7 @@ namespace CalamityFandom.Content.Items.Armor
             if (shoots && target != null && Reload <= 0 && Projectile.owner == Main.myPlayer && Projectile.damage > 0)
             {
                 Reload = Math.Max(item.useAnimation, 6);
-                Vector2 vel = Projectile.DirectionTo(target.Center) * item.shootSpeed;
+                Vector2 vel = Projectile.SafeDirectionTo(target.Center) * item.shootSpeed;
                 int p = Projectile.NewProjectile(Projectile.GetSource_FromThis(), Projectile.Center, vel, item.shoot, Projectile.damage, Projectile.knockBack, Projectile.owner);
                 if (p >= 0 && p < Main.maxProjectiles)
                     Main.projectile[p].noDropItem = true;

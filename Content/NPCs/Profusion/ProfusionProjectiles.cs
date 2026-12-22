@@ -355,7 +355,7 @@ namespace CalamityFandom.Content.NPCs.Profusion
         {
             Player p = Closest(Projectile);
             if (++Projectile.localAI[0] > 20)
-                Projectile.velocity = Vector2.Lerp(Projectile.velocity, Projectile.DirectionTo(p.Center) * 10f, 0.05f);
+                Projectile.velocity = Vector2.Lerp(Projectile.velocity, Projectile.SafeDirectionTo(p.Center) * 10f, 0.05f);
             else
                 Projectile.velocity *= 0.95f;
             Projectile.rotation += 0.15f;

@@ -222,7 +222,7 @@ namespace CalamityFandom.Content.NPCs.Profusion
             if (timer % 35 == 20)
             {
                 SoundEngine.PlaySound(SoundID.Item28, NPC.Center);
-                Vector2 dir = NPC.DirectionTo(p.Center);
+                Vector2 dir = NPC.SafeDirectionTo(p.Center);
                 for (int i = -2; i <= 2; i++)
                     Shoot(NPC.Center, dir.RotatedBy(i * 0.16f) * 11f, ModContent.ProjectileType<ProfusionShot>());
             }
@@ -316,7 +316,7 @@ namespace CalamityFandom.Content.NPCs.Profusion
                     {
                         step++;
                         timer = 0;
-                        NPC.velocity = NPC.DirectionTo(aim) * speed;
+                        NPC.velocity = NPC.SafeDirectionTo(aim) * speed;
                         SoundEngine.PlaySound(SoundID.Roar, NPC.Center);
                         NPC.netUpdate = true;
                     }
@@ -372,7 +372,7 @@ namespace CalamityFandom.Content.NPCs.Profusion
         {
             Hover(p, new Vector2(0f, -340f));
             if (timer == 25)
-                Shoot(NPC.Center, NPC.DirectionTo(p.Center) * 12f, ModContent.ProjectileType<ProfusionWheel>(), CalamityWorld.death ? 1f : 0f);
+                Shoot(NPC.Center, NPC.SafeDirectionTo(p.Center) * 12f, ModContent.ProjectileType<ProfusionWheel>(), CalamityWorld.death ? 1f : 0f);
             if (timer >= 160)
                 Next();
         }
@@ -403,7 +403,7 @@ namespace CalamityFandom.Content.NPCs.Profusion
                     SoundEngine.PlaySound(SoundID.Item14, NPC.Center);
                     Player me = Main.LocalPlayer;
                     if (me.active && !me.dead && me.Distance(NPC.Center) < 1600f)
-                        me.velocity += me.DirectionFrom(NPC.Center) * 14f;
+                        me.velocity += -me.SafeDirectionTo(NPC.Center) * 14f;
                 }
                 return;
             }

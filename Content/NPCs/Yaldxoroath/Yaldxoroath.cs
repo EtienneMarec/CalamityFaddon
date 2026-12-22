@@ -295,7 +295,7 @@ namespace CalamityFandom.Content.NPCs.Yaldxoroath
                     int shape = Main.rand.Next(3);
                     foreach (Vector2 point in ShapePoints(shape, 360f, 24))
                         Shoot<BlacklightBolt>(p.Center + point, Vector2.Zero, Bolt, 3f, Main.rand.Next(2), 50f);
-                    SoundEngine.PlaySound(SoundID.Item29, p.Center);
+                    ServerSound.Play(SoundID.Item29, p.Center);
                 }
                 if (Timer >= 110)
                 {
@@ -341,7 +341,7 @@ namespace CalamityFandom.Content.NPCs.Yaldxoroath
                 Vector2 black = p.Center + Main.rand.NextVector2Unit() * 300f;
                 int bh = Shoot<YaldBlackHole>(black, Vector2.Zero, Hole, 0f, 240f);
                 Shoot<YaldWhiteHole>(p.Center + new Vector2(420f, 0f), Vector2.Zero, Hole, p.whoAmI, bh, 0f);
-                SoundEngine.PlaySound(SoundID.Item117, NPC.Center);
+                ServerSound.Play(SoundID.Item117, NPC.Center);
             }
             if (Timer >= 280 * Speedup)
                 Done();
@@ -370,7 +370,7 @@ namespace CalamityFandom.Content.NPCs.Yaldxoroath
             if (Timer == 1 && Server)
             {
                 Misc = Shoot<YaldBlackHole>(NPC.Center + NPC.SafeDirectionTo(p.Center) * 160f, NPC.SafeDirectionTo(p.Center) * 2.5f, Hole, Phase == 3 ? 5f : 3f, 300f);
-                SoundEngine.PlaySound(SoundID.Item117, NPC.Center);
+                ServerSound.Play(SoundID.Item117, NPC.Center);
             }
             Projectile hole = Main.projectile[(int)Misc];
             if (hole.active && hole.type == ModContent.ProjectileType<YaldBlackHole>())
@@ -406,7 +406,7 @@ namespace CalamityFandom.Content.NPCs.Yaldxoroath
                     Shoot<BlacklightBolt>(p.Center + Vector2.UnitX.RotatedBy(MathHelper.TwoPi * i / 12f) * 380f, Vector2.Zero, Bolt, 4f, i % 2, p.whoAmI);
                 if (Main.rand.NextBool(2))
                     Shoot<YaldBlackHole>(p.Center + new Vector2(Main.rand.NextBool() ? -900f : 900f, -360f), Vector2.Zero, Hole, 0f, 200f, 1f);
-                SoundEngine.PlaySound(SoundID.Item117 with { Pitch = -0.4f }, p.Center);
+                ServerSound.Play(SoundID.Item117 with { Pitch = -0.4f }, p.Center);
             }
             if (Timer >= 230 * Speedup)
                 Done();
@@ -454,7 +454,7 @@ namespace CalamityFandom.Content.NPCs.Yaldxoroath
             {
                 float rot = Main.rand.NextFloat(MathHelper.Pi);
                 Shoot<RealityRift>(p.Center, rot.ToRotationVector2(), Rift, 1400f, 30f, 120f);
-                SoundEngine.PlaySound(SoundID.Item71 with { Pitch = -0.5f }, p.Center);
+                ServerSound.Play(SoundID.Item71 with { Pitch = -0.5f }, p.Center);
                 Step++;
             }
             if (Step == 3 && Timer == every * 3 + 60 && Server)
@@ -506,7 +506,7 @@ namespace CalamityFandom.Content.NPCs.Yaldxoroath
             if (Timer == 20 && Server)
             {
                 Misc = Shoot<ArchonicDeathray>(NPC.Center, NPC.SafeDirectionTo(p.Center), Ray, NPC.whoAmI, final ? 0.03f : 0.018f);
-                SoundEngine.PlaySound(SoundID.Zombie104, NPC.Center);
+                ServerSound.Play(SoundID.Zombie104, NPC.Center);
             }
             if (Timer > 20 && Timer % 90 == 0 && Server && p.velocity.LengthSquared() > 9f)
                 Teleport(p.Center + p.velocity.SafeNormalize(Vector2.UnitX) * 560f + new Vector2(0f, -100f));

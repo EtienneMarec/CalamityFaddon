@@ -298,7 +298,7 @@ namespace CalamityFandom.Content.NPCs.GreatSandShark
                     {
                         SoundEngine.PlaySound(SoundID.Item38, npc.Center);
                         for (int i = 0; i < 11; i++)
-                            Shoot(npc, Mouth(npc), Mouth(npc).DirectionTo(player.Center).RotatedByRandom(0.35f) * Main.rand.NextFloat(11f, 17f), SandSharkShot.Kind.Tooth);
+                            Shoot(npc, Mouth(npc), Mouth(npc).SafeDirectionTo(player.Center).RotatedByRandom(0.35f) * Main.rand.NextFloat(11f, 17f), SandSharkShot.Kind.Tooth);
                     }
                     if (timer > aimX + 40f)
                         Next(npc);
@@ -334,7 +334,7 @@ namespace CalamityFandom.Content.NPCs.GreatSandShark
                             Shoot(npc, npc.Center + new Vector2(-side * 130f, -60f), new Vector2(0f, -1.5f), SandSharkShot.Kind.Ball, 25f);
                         if (timer == 95)
                         {
-                            npc.velocity = npc.DirectionTo(player.Center) * 12f;
+                            npc.velocity = npc.SafeDirectionTo(player.Center) * 12f;
                             SoundEngine.PlaySound(SoundID.Item71, npc.Center);
                             step = 1;
                         }
@@ -363,7 +363,7 @@ namespace CalamityFandom.Content.NPCs.GreatSandShark
                     {
                         if (timer % 9 == 0)
                             SoundEngine.PlaySound(SoundID.Item17, npc.Center);
-                        Shoot(npc, Mouth(npc), Mouth(npc).DirectionTo(player.Center).RotatedByRandom(0.08f) * 15f, SandSharkShot.Kind.Tooth);
+                        Shoot(npc, Mouth(npc), Mouth(npc).SafeDirectionTo(player.Center).RotatedByRandom(0.08f) * 15f, SandSharkShot.Kind.Tooth);
                     }
                     if (timer > 180)
                         Next(npc);
@@ -453,7 +453,7 @@ namespace CalamityFandom.Content.NPCs.GreatSandShark
                 case Kind.Ball: // hit by the tail after ai[1]: very fast, then slower and slower
                     Projectile.rotation = Projectile.localAI[0] * 0.2f;
                     if (Age == (int)Projectile.ai[1])
-                        Projectile.velocity = Projectile.DirectionTo(Main.player[Player.FindClosest(Projectile.position, 1, 1)].Center) * 42f;
+                        Projectile.velocity = Projectile.SafeDirectionTo(Main.player[Player.FindClosest(Projectile.position, 1, 1)].Center) * 42f;
                     else if (Age > Projectile.ai[1])
                         Projectile.velocity *= 0.975f;
                     if (Age > Projectile.ai[1] + 140f)

@@ -196,7 +196,7 @@ namespace CalamityFandom.Content.NPCs.MirageMallah
             float speed = Projectile.velocity.Length();
             Vector2 aim = new(Projectile.ai[0], Projectile.ai[1]);
             // Slight arc toward the targeted position, regular zigzag (identical on every machine)
-            Vector2 dir = Projectile.localAI[1] == 0f ? Projectile.DirectionTo(aim) : Projectile.velocity.SafeNormalize(Vector2.UnitX);
+            Vector2 dir = Projectile.localAI[1] == 0f ? Projectile.SafeDirectionTo(aim) : Projectile.velocity.SafeNormalize(Vector2.UnitX);
             if (Projectile.Distance(aim) < 30f)
                 Projectile.localAI[1] = 1f;
             float zig = (float)Math.Sin(++Projectile.localAI[0] * 0.8f) * 0.7f;
@@ -360,7 +360,7 @@ namespace CalamityFandom.Content.NPCs.MirageMallah
             Player p = Main.player[Player.FindClosest(Projectile.Center, 1, 1)];
             int rate = (int)Math.Max(10f, Projectile.ai[1]);
             if (Projectile.localAI[0] % rate == 0 && Main.netMode != NetmodeID.MultiplayerClient)
-                Projectile.NewProjectile(Projectile.GetSource_FromAI(), Projectile.Center + new Vector2(0f, -60f), Projectile.DirectionTo(p.Center) * 10f,
+                Projectile.NewProjectile(Projectile.GetSource_FromAI(), Projectile.Center + new Vector2(0f, -60f), Projectile.SafeDirectionTo(p.Center) * 10f,
                     ModContent.ProjectileType<MallahLightning>(), Projectile.damage, 0f, Main.myPlayer, p.Center.X, p.Center.Y);
         }
 

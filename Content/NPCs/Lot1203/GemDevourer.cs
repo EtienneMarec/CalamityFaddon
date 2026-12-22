@@ -1,5 +1,6 @@
 using System.Collections.Generic;
 using System.Linq;
+using CalamityMod;
 using Microsoft.Xna.Framework;
 using Microsoft.Xna.Framework.Graphics;
 using Terraria;
@@ -97,7 +98,7 @@ namespace CalamityFandom.Content.NPCs.Lot1203
                     {
                         NPC.localAI[0] = NPC.Center.X;
                         NPC.localAI[1] = NPC.Center.Y;
-                        NPC.velocity = NPC.DirectionTo(p.Center) * 15f;
+                        NPC.velocity = NPC.SafeDirectionTo(p.Center) * 15f;
                         SoundEngine.PlaySound(SoundID.Roar with { Pitch = 0.4f }, NPC.Center);
                     }
                     if (Timer >= 32)
@@ -105,7 +106,7 @@ namespace CalamityFandom.Content.NPCs.Lot1203
                     break;
                 case 2: // retour
                     Vector2 back = new(NPC.localAI[0], NPC.localAI[1]);
-                    NPC.velocity = Vector2.Lerp(NPC.velocity, NPC.DirectionTo(back) * 13f, 0.15f);
+                    NPC.velocity = Vector2.Lerp(NPC.velocity, NPC.SafeDirectionTo(back) * 13f, 0.15f);
                     if (Timer >= 32 || NPC.Distance(back) < 30f)
                         Switch(0, p);
                     break;
@@ -113,7 +114,7 @@ namespace CalamityFandom.Content.NPCs.Lot1203
                     NPC.velocity *= 0.92f;
                     if (Timer % 30 == 10 && Main.netMode != NetmodeID.MultiplayerClient)
                         for (int i = -1; i <= 1; i++)
-                            Projectile.NewProjectile(NPC.GetSource_FromAI(), NPC.Center, NPC.DirectionTo(p.Center).RotatedBy(i * 0.2f) * 9f,
+                            Projectile.NewProjectile(NPC.GetSource_FromAI(), NPC.Center, NPC.SafeDirectionTo(p.Center).RotatedBy(i * 0.2f) * 9f,
                                 ModContent.ProjectileType<GemDevourerGem>(), Inventors.InventorBase.ProjDamage(25, 25, 25, 25), 0f, Main.myPlayer, Main.rand.Next(Gems));
                     if (Timer >= 100)
                         Switch(0, p);

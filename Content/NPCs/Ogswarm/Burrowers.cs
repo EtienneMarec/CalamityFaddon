@@ -243,7 +243,7 @@ namespace CalamityFandom.Content.NPCs.Ogswarm
             bool inTiles = Collision.SolidCollision(NPC.position, NPC.width, NPC.height);
             if (inTiles)
             {
-                NPC.velocity += NPC.DirectionTo(p.Center) * 0.15f;
+                NPC.velocity += NPC.SafeDirectionTo(p.Center) * 0.15f;
                 if (NPC.velocity.Length() > 7f)
                     NPC.velocity = Vector2.Normalize(NPC.velocity) * 7f;
                 if (Main.GameUpdateCount % 24 == 0)
@@ -254,7 +254,7 @@ namespace CalamityFandom.Content.NPCs.Ogswarm
                 NPC.velocity.Y = Math.Min(NPC.velocity.Y + 0.25f, 10f);
                 NPC.velocity.X *= 0.99f;
                 if (Main.netMode != NetmodeID.MultiplayerClient && NPC.HasValidTarget && Main.rand.NextBool(60))
-                    Projectile.NewProjectile(NPC.GetSource_FromAI(), NPC.Center, NPC.DirectionTo(p.Center) * 7f, ModContent.ProjectileType<NightmareSpit>(),
+                    Projectile.NewProjectile(NPC.GetSource_FromAI(), NPC.Center, NPC.SafeDirectionTo(p.Center) * 7f, ModContent.ProjectileType<NightmareSpit>(),
                         Dv.ProjDamage(15, 30, 30, 30), 0f, Main.myPlayer);
             }
             NPC.rotation = NPC.velocity.ToRotation() + MathHelper.PiOver2;
@@ -331,7 +331,7 @@ namespace CalamityFandom.Content.NPCs.Ogswarm
         {
             NPC.TargetClosest(false);
             Player p = Main.player[NPC.target];
-            NPC.velocity = Vector2.Lerp(NPC.velocity, NPC.DirectionTo(p.Center) * 1.5f, 0.05f);
+            NPC.velocity = Vector2.Lerp(NPC.velocity, NPC.SafeDirectionTo(p.Center) * 1.5f, 0.05f);
             NPC.alpha = Math.Max(0, NPC.alpha - 15);
             if (Main.netMode == NetmodeID.MultiplayerClient || !NPC.HasValidTarget)
                 return;
@@ -347,12 +347,12 @@ namespace CalamityFandom.Content.NPCs.Ogswarm
                     NPC.Center = to;
                     NPC.alpha = 255;
                     NPC.netUpdate = true;
-                    SoundEngine.PlaySound(SoundID.Item8, NPC.Center);
+                    ServerSound.Play(SoundID.Item8, NPC.Center);
                     break;
                 }
             }
             if (Main.rand.NextBool(90))
-                Projectile.NewProjectile(NPC.GetSource_FromAI(), NPC.Center, NPC.DirectionTo(p.Center) * 3f, ModContent.ProjectileType<BloodyLaser>(),
+                Projectile.NewProjectile(NPC.GetSource_FromAI(), NPC.Center, NPC.SafeDirectionTo(p.Center) * 3f, ModContent.ProjectileType<BloodyLaser>(),
                     Dv.ProjDamage(15, 30, 30, 30), 0f, Main.myPlayer);
         }
 

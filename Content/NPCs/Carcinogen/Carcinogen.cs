@@ -137,7 +137,7 @@ namespace CalamityFandom.Content.NPCs.Carcinogen
                     Projectile.NewProjectile(NPC.GetSource_FromAI(), NPC.Center, Main.rand.NextVector2Circular(3f, 3f), ModContent.ProjectileType<CarcinogenSmoke>(), 0, 0f, Main.myPlayer);
                 if (Timer % (int)(100 / Speed) == 0)
                     for (int i = -1; i <= 1; i++)
-                        Projectile.NewProjectile(NPC.GetSource_FromAI(), NPC.Center, NPC.DirectionTo(Target.Center).RotatedBy(0.25f * i) * 9f * Speed,
+                        Projectile.NewProjectile(NPC.GetSource_FromAI(), NPC.Center, NPC.SafeDirectionTo(Target.Center).RotatedBy(0.25f * i) * 9f * Speed,
                             ModContent.ProjectileType<CarcinogenCigarette>(), Dv.ProjDamage(100, 150, 170, 200), 0f, Main.myPlayer);
                 if (Phase >= 2f && Timer % 360 == 0)
                     SummonGhosts();

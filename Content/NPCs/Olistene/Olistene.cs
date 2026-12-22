@@ -191,7 +191,7 @@ namespace CalamityFandom.Content.NPCs.Olistene
                 int every = Dv.Dv(60, 60, 45, 30);
                 if ((int)Timer % every == 0)
                     for (int i = -1; i <= 1; i++)
-                        Shoot(NPC.Center, NPC.DirectionTo(Target.Center).RotatedBy(0.25f * i) * 9f, ModContent.ProjectileType<LightSpear>(), LightSpearDamage);
+                        Shoot(NPC.Center, NPC.SafeDirectionTo(Target.Center).RotatedBy(0.25f * i) * 9f, ModContent.ProjectileType<LightSpear>(), LightSpearDamage);
             }
             if (Timer < (Rev ? 90 : 180))
                 return;
@@ -208,7 +208,7 @@ namespace CalamityFandom.Content.NPCs.Olistene
         {
             if (Timer == 1)
             {
-                NPC.velocity = NPC.DirectionTo(Target.Center) * 22f * Speed;
+                NPC.velocity = NPC.SafeDirectionTo(Target.Center) * 22f * Speed;
                 SoundEngine.PlaySound(SoundID.Item92, NPC.Center);
             }
             if ((int)Timer % 6 == 0 && Timer <= 42)
@@ -233,7 +233,7 @@ namespace CalamityFandom.Content.NPCs.Olistene
             Hover(320f, 10f);
             if (Timer == T(30))
             {
-                Shoot(NPC.Center, NPC.DirectionTo(Target.Center) * 13f, ModContent.ProjectileType<IncandescentLightSpear>(), BigSpearDamage);
+                Shoot(NPC.Center, NPC.SafeDirectionTo(Target.Center) * 13f, ModContent.ProjectileType<IncandescentLightSpear>(), BigSpearDamage);
                 SoundEngine.PlaySound(SoundID.Item84, NPC.Center);
             }
             if (Timer > T(110))
@@ -243,7 +243,7 @@ namespace CalamityFandom.Content.NPCs.Olistene
         /// <summary>Sword strikes: she approaches then strikes (short range; medium in phase 5).</summary>
         private void Slashes(float range)
         {
-            Vector2 toward = NPC.DirectionTo(Target.Center);
+            Vector2 toward = NPC.SafeDirectionTo(Target.Center);
             if (NPC.Distance(Target.Center) > range * 0.8f)
                 NPC.velocity = Vector2.Lerp(NPC.velocity, toward * 16f * Speed, 0.08f);
             else
@@ -264,7 +264,7 @@ namespace CalamityFandom.Content.NPCs.Olistene
             Hover(360f, 9f);
             if (Timer == T(20))
             {
-                Vector2 side = NPC.DirectionTo(Target.Center).RotatedBy(MathHelper.PiOver2) * 140f;
+                Vector2 side = NPC.SafeDirectionTo(Target.Center).RotatedBy(MathHelper.PiOver2) * 140f;
                 foreach (int s in Rev ? new[] { -1, 1 } : new[] { 0 })
                     Shoot(NPC.Center + side * s, Vector2.Zero, ModContent.ProjectileType<LightningOrb>(), OrbDamage, Rev ? 2 : 3);
                 SoundEngine.PlaySound(SoundID.Item92, NPC.Center);
@@ -293,14 +293,14 @@ namespace CalamityFandom.Content.NPCs.Olistene
         {
             if (Timer == 1)
             {
-                NPC.velocity = NPC.DirectionTo(Target.Center) * 20f * Speed;
+                NPC.velocity = NPC.SafeDirectionTo(Target.Center) * 20f * Speed;
                 SoundEngine.PlaySound(SoundID.Item92, NPC.Center);
             }
             if (Timer == 30 && Main.netMode != NetmodeID.MultiplayerClient)
             {
                 portal = NPC.NewNPC(NPC.GetSource_FromAI(), (int)NPC.Center.X, (int)NPC.Center.Y, ModContent.NPCType<LightPortal>(), 0, NPC.whoAmI);
                 NPC.netUpdate = true;
-                SoundEngine.PlaySound(SoundID.Item117, NPC.Center);
+                ServerSound.Play(SoundID.Item117, NPC.Center);
             }
             if (Timer > 30)
             {
@@ -321,7 +321,7 @@ namespace CalamityFandom.Content.NPCs.Olistene
             Hover(300f, 8f);
             if (Timer == T(30) || Timer == T(70))
             {
-                Vector2 aim = NPC.DirectionTo(Target.Center);
+                Vector2 aim = NPC.SafeDirectionTo(Target.Center);
                 for (int i = -1; i <= 1; i++)
                     Shoot(NPC.Center, aim.RotatedBy(MathHelper.PiOver4 * i) * 10f, ModContent.ProjectileType<LightSpear>(), LightSpearDamage);
                 SoundEngine.PlaySound(SoundID.Item60, NPC.Center);
@@ -342,7 +342,7 @@ namespace CalamityFandom.Content.NPCs.Olistene
             }
             if (Timer == 60)
             {
-                NPC.velocity = NPC.DirectionTo(Target.Center) * 18f;
+                NPC.velocity = NPC.SafeDirectionTo(Target.Center) * 18f;
                 SoundEngine.PlaySound(SoundID.Item14, NPC.Center);
             }
             NPC.rotation += 0.2f;
@@ -514,7 +514,7 @@ namespace CalamityFandom.Content.NPCs.Olistene
             Projectile.rotation = Projectile.velocity.ToRotation() + MathHelper.PiOver2;
             int p = Player.FindClosest(Projectile.position, Projectile.width, Projectile.height);
             if (Projectile.timeLeft < 210 && Projectile.timeLeft > 60 && p >= 0)
-                Projectile.velocity = Vector2.Lerp(Projectile.velocity, Projectile.DirectionTo(Main.player[p].Center) * 11f, 0.04f);
+                Projectile.velocity = Vector2.Lerp(Projectile.velocity, Projectile.SafeDirectionTo(Main.player[p].Center) * 11f, 0.04f);
         }
     }
 
@@ -554,7 +554,7 @@ namespace CalamityFandom.Content.NPCs.Olistene
             Projectile.localAI[1]++;
             int p = Player.FindClosest(Projectile.position, Projectile.width, Projectile.height);
             if (p >= 0)
-                Spawn(Projectile.DirectionTo(Main.player[p].Center) * 16f, ModContent.ProjectileType<LightBolt>(), Olistene.OrbDamage);
+                Spawn(Projectile.SafeDirectionTo(Main.player[p].Center) * 16f, ModContent.ProjectileType<LightBolt>(), Olistene.OrbDamage);
             SoundEngine.PlaySound(SoundID.Item93, Projectile.Center);
         }
     }
@@ -628,7 +628,7 @@ namespace CalamityFandom.Content.NPCs.Olistene
                 int id = NPC.NewNPC(NPC.GetSource_FromAI(), (int)NPC.Center.X, (int)NPC.Center.Y, kinds[Main.rand.Next(kinds.Length)], 0, NPC.whoAmI);
                 if (id < Main.maxNPCs && Main.netMode == NetmodeID.Server)
                     NetMessage.SendData(MessageID.SyncNPC, number: id);
-                SoundEngine.PlaySound(SoundID.Item117, NPC.Center);
+                ServerSound.Play(SoundID.Item117, NPC.Center);
             }
             if (CalamityWorld.revenge && NPC.ai[1] % (CalamityWorld.death ? 120 : 150) == 0)
                 Bolts(5);
@@ -730,7 +730,7 @@ namespace CalamityFandom.Content.NPCs.Olistene
             NPC.velocity = Vector2.Lerp(NPC.velocity, (spot - NPC.Center).SafeNormalize(Vector2.Zero) * 5f, 0.05f);
             NPC.rotation += 0.05f;
             if (Main.netMode != NetmodeID.MultiplayerClient && ++NPC.ai[1] % 120 == 0)
-                Projectile.NewProjectile(NPC.GetSource_FromAI(), NPC.Center, NPC.DirectionTo(p.Center) * 14f, ModContent.ProjectileType<LightSpear>(),
+                Projectile.NewProjectile(NPC.GetSource_FromAI(), NPC.Center, NPC.SafeDirectionTo(p.Center) * 14f, ModContent.ProjectileType<LightSpear>(),
                     Dv.ProjDamage(36, 53, 67, 75), 0f, Main.myPlayer);
         }
     }
@@ -747,7 +747,7 @@ namespace CalamityFandom.Content.NPCs.Olistene
         public override void AI()
         {
             Player p = Target;
-            NPC.velocity = Vector2.Lerp(NPC.velocity, NPC.DirectionTo(p.Center) * 9f, 0.03f);
+            NPC.velocity = Vector2.Lerp(NPC.velocity, NPC.SafeDirectionTo(p.Center) * 9f, 0.03f);
             NPC.rotation = NPC.velocity.ToRotation();
         }
     }

@@ -252,7 +252,7 @@ namespace CalamityFandom.Content.NPCs.Goozma
                 mineTimer = 0;
                 Projectile.NewProjectile(NPC.GetSource_FromAI(), NPC.Bottom, new Vector2(Main.rand.NextFloat(-3f, 3f), 7f),
                     ModContent.ProjectileType<GoozmaSlimeMine>(), ShotDamage, 0f, Main.myPlayer, Flags);
-                SoundEngine.PlaySound(SoundID.Item155, NPC.Center);
+                ServerSound.Play(SoundID.Item155, NPC.Center);
             }
 
             // Goozma Blobs on both sides of the player: "as if N slimes have already been killed" based on the difficulty
@@ -272,7 +272,7 @@ namespace CalamityFandom.Content.NPCs.Goozma
                 v.Y -= 0.5f * GoozmaBlob.Gravity * T;
                 Projectile.NewProjectile(NPC.GetSource_FromAI(), NPC.Center, v, ModContent.ProjectileType<GoozmaBlob>(), ShotDamage, 0f, Main.myPlayer, Flags);
                 if (age % 3 == 0)
-                    SoundEngine.PlaySound(SoundID.Item20 with { Volume = 0.5f }, NPC.Center);
+                    ServerSound.Play(SoundID.Item20 with { Volume = 0.5f }, NPC.Center);
             }
         }
 
@@ -383,7 +383,7 @@ namespace CalamityFandom.Content.NPCs.Goozma
                     {
                         Projectile.NewProjectile(NPC.GetSource_FromAI(), NPC.Center, NPC.SafeDirectionTo(p.Center) * 8f,
                             ModContent.ProjectileType<GoozmaHomingBlob>(), ShotDamage, 0f, Main.myPlayer, Flags);
-                        SoundEngine.PlaySound(SoundID.Item20, NPC.Center);
+                        ServerSound.Play(SoundID.Item20, NPC.Center);
                     }
                     if (attackTimer >= 120)
                         EndAttack();
@@ -413,7 +413,7 @@ namespace CalamityFandom.Content.NPCs.Goozma
                         {
                             dashVelocity = NPC.SafeDirectionTo(p.Center) * (Godseeker ? 30f : 22f);
                             NPC.netUpdate = true;
-                            SoundEngine.PlaySound(SoundID.ForceRoar, NPC.Center);
+                            ServerSound.Play(SoundID.ForceRoar, NPC.Center);
                         }
                         break;
                     }
@@ -425,7 +425,7 @@ namespace CalamityFandom.Content.NPCs.Goozma
                         for (int i = 0; i < 12; i++)
                             Projectile.NewProjectile(NPC.GetSource_FromAI(), NPC.Center, (MathHelper.TwoPi * i / 12f).ToRotationVector2() * 8f,
                                 ModContent.ProjectileType<ChromaticShard>(), ShotDamage, 0f, Main.myPlayer, Flags);
-                        SoundEngine.PlaySound(SoundID.Item27, NPC.Center);
+                        ServerSound.Play(SoundID.Item27, NPC.Center);
                     }
                     break;
                 }
@@ -455,7 +455,7 @@ namespace CalamityFandom.Content.NPCs.Goozma
                         for (int i = -3; i <= 3; i++)
                             Projectile.NewProjectile(NPC.GetSource_FromAI(), NPC.Center, (aim + i * 0.12f).ToRotationVector2() * 11f,
                                 ModContent.ProjectileType<GoozmaBlob>(), ShotDamage, 0f, Main.myPlayer, Flags, 1f);
-                        SoundEngine.PlaySound(SoundID.Item20, NPC.Center);
+                        ServerSound.Play(SoundID.Item20, NPC.Center);
                     }
                     if (stepTimer % 120 == 60)
                         for (int i = 0; i < 2; i++)
@@ -749,7 +749,7 @@ namespace CalamityFandom.Content.NPCs.Goozma
             {
                 Projectile.NewProjectile(NPC.GetSource_FromAI(), NPC.Center, NPC.SafeDirectionTo(p.Center) * 12f,
                     ModContent.ProjectileType<EbonmuckSludge>(), Shot(100), 0f, Main.myPlayer, NPC.whoAmI);
-                SoundEngine.PlaySound(SoundID.Item33, NPC.Center);
+                ServerSound.Play(SoundID.Item33, NPC.Center);
             }
             if (Timer >= 330)
                 Finish(boss);
@@ -774,7 +774,7 @@ namespace CalamityFandom.Content.NPCs.Goozma
                 for (int i = 0; i < 16; i++)
                     Projectile.NewProjectile(NPC.GetSource_FromAI(), NPC.Center, (MathHelper.TwoPi * i / 16f).ToRotationVector2() * 14f,
                         ModContent.ProjectileType<DivingoopBolt>(), Shot(110), 0f, Main.myPlayer);
-                SoundEngine.PlaySound(SoundID.Item122, NPC.Center);
+                ServerSound.Play(SoundID.Item122, NPC.Center);
                 NPC.life = 0;
                 NPC.HitEffect();
                 NPC.checkDead();
@@ -804,7 +804,7 @@ namespace CalamityFandom.Content.NPCs.Goozma
                 Projectile.NewProjectile(NPC.GetSource_FromAI(), NPC.Center, Vector2.Zero, ModContent.ProjectileType<DivingoopLightBall>(),
                     Shot(110), 0f, Main.myPlayer, lastBall.X, lastBall.Y, linked ? 1f : 0f);
                 lastBall = NPC.Center;
-                SoundEngine.PlaySound(SoundID.Item60 with { Volume = 0.6f }, NPC.Center);
+                ServerSound.Play(SoundID.Item60 with { Volume = 0.6f }, NPC.Center);
             }
             if (Timer >= 420)
                 Finish(boss);
@@ -958,13 +958,13 @@ namespace CalamityFandom.Content.NPCs.Goozma
                     for (int i = 0; i < stars; i++)
                         Projectile.NewProjectile(NPC.GetSource_FromAI(), NPC.Center, Main.rand.NextVector2Unit() * Main.rand.NextFloat(6f, 9f),
                             ModContent.ProjectileType<AsgeliathStar>(), Shot(20), 0f, Main.myPlayer);
-                    SoundEngine.PlaySound(SoundID.Item9, NPC.Center);
+                    ServerSound.Play(SoundID.Item9, NPC.Center);
                 }
                 if (Server && Timer > 30 && Timer % 50 == 0)
                 {
                     Projectile.NewProjectile(NPC.GetSource_FromAI(), NPC.Center, Main.rand.NextVector2Unit() * 5f,
                         ModContent.ProjectileType<AsgeliathMeteor>(), Shot(20), 0f, Main.myPlayer);
-                    SoundEngine.PlaySound(SoundID.Item28, NPC.Center);
+                    ServerSound.Play(SoundID.Item28, NPC.Center);
                 }
                 return;
             }
@@ -1432,7 +1432,7 @@ namespace CalamityFandom.Content.NPCs.Goozma
                 it.TurnToAir();
                 if (Main.netMode == NetmodeID.Server)
                     NetMessage.SendData(MessageID.SyncItem, number: i);
-                SoundEngine.PlaySound(SoundID.Item2, npc.Center);
+                ServerSound.Play(SoundID.Item2, npc.Center);
                 CombatText.NewText(npc.Hitbox, sludges >= Needed ? new Color(120, 255, 120) : new Color(200, 120, 255), $"{sludges}/{Needed}");
             }
             if (sludges > 0 && ++idle >= Delay)

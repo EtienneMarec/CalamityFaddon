@@ -300,7 +300,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
             }
             NPC target = Projectile.FindTargetWithinRange(600f);
             if (target != null)
-                Projectile.velocity = Vector2.Lerp(Projectile.velocity, Projectile.DirectionTo(target.Center) * 14f, 0.1f);
+                Projectile.velocity = Vector2.Lerp(Projectile.velocity, Projectile.SafeDirectionTo(target.Center) * 14f, 0.1f);
         }
 
         /// <summary>Detached pieces: different random kinds (all of them on a stealth strike).</summary>
@@ -371,7 +371,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
             {
                 NPC target = Projectile.FindTargetWithinRange(500f);
                 if (target != null)
-                    Projectile.velocity = Vector2.Lerp(Projectile.velocity, Projectile.DirectionTo(target.Center) * 12f, 0.12f);
+                    Projectile.velocity = Vector2.Lerp(Projectile.velocity, Projectile.SafeDirectionTo(target.Center) * 12f, 0.12f);
             }
         }
 

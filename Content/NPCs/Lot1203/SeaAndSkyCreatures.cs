@@ -90,7 +90,7 @@ namespace CalamityFandom.Content.NPCs.Lot1203
                 Vector2 goal = target.Center;
                 if (!target.wet)
                     goal.Y = Math.Max(goal.Y, NPC.Center.Y);
-                NPC.velocity = Vector2.Lerp(NPC.velocity, NPC.DirectionTo(goal) * 6f, 0.05f);
+                NPC.velocity = Vector2.Lerp(NPC.velocity, NPC.SafeDirectionTo(goal) * 6f, 0.05f);
             }
             else
             {

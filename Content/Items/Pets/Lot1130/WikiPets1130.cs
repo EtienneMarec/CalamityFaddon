@@ -242,7 +242,7 @@ namespace CalamityFandom.Content.Projectiles.Pets
             // "If the player outruns it, it will quickly dash towards the player"
             Player owner = Main.player[Projectile.owner];
             if (Projectile.Distance(owner.Center) > 400f)
-                Projectile.velocity = Projectile.DirectionTo(owner.Center) * 20f;
+                Projectile.velocity = Projectile.SafeDirectionTo(owner.Center) * 20f;
         }
     }
 

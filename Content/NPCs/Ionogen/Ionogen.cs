@@ -236,7 +236,7 @@ namespace CalamityFandom.Content.NPCs.Ionogen
             Vector2 from = NPC.Center + angle.ToRotationVector2() * 90f;
             Projectile.NewProjectile(NPC.GetSource_FromAI(), from, (Target.Center - from).SafeNormalize(direction) * 11f * SpeedMult,
                 ModContent.ProjectileType<IonogenBattery>(), ProjDamage(46, 80, 96, 108), 0f, Main.myPlayer);
-            SoundEngine.PlaySound(SoundID.Item28, from);
+            ServerSound.Play(SoundID.Item28, from);
         }
 
         /// <summary>Lightning that strikes the ground: one second warning, then the column.</summary>
@@ -280,7 +280,7 @@ namespace CalamityFandom.Content.NPCs.Ionogen
                 Dust.NewDustPerfect(NPC.Center + Main.rand.NextVector2CircularEdge(300f, 300f), DustID.Electric, Vector2.Zero, 100, default, 1.2f).noGravity = true;
             foreach (var player in Main.ActivePlayers)
                 if (player.Distance(NPC.Center) < 900f)
-                    player.velocity += player.DirectionTo(NPC.Center) * 7f;
+                    player.velocity += player.SafeDirectionTo(NPC.Center) * 7f;
         }
 
         public override void OnHitPlayer(Player target, Player.HurtInfo hurtInfo) => target.AddBuff(BuffID.Electrified, 20 * 60);

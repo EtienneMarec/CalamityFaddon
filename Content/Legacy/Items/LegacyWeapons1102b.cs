@@ -240,7 +240,7 @@ namespace CalamityFandom.Content.Legacy.Projectiles.DraedonsArsenal
                 {
                     Vector2 offset = Main.rand.NextVector2CircularEdge(energyRadius, energyRadius) * 3f;
                     Dust dust = Dust.NewDustPerfect(Projectile.Center + offset, 261);
-                    dust.velocity = Projectile.DirectionFrom(dust.position) * energyRadius / 3f;
+                    dust.velocity = -Projectile.SafeDirectionTo(dust.position) * energyRadius / 3f;
                     dust.color = Main.hslToRgb(Main.rand.NextFloat(0.15f, 0.3f), Main.rand.NextFloat(0.9f, 1f), Main.rand.NextFloat(0.5f, 0.66f));
                     dust.noGravity = true;
                 }

@@ -198,7 +198,7 @@ namespace CalamityFandom.Content.NPCs.Pandora
             NPC.Center = p.Center + new Vector2(Main.rand.NextBool() ? -320f : 320f, Main.rand.NextFloat(-260f, -160f));
             NPC.velocity = Vector2.Zero;
             Burst(DustID.Shadowflame, 30);
-            SoundEngine.PlaySound(SoundID.Item8, NPC.Center);
+            ServerSound.Play(SoundID.Item8, NPC.Center);
             NPC.netUpdate = true;
         }
 
@@ -271,7 +271,7 @@ namespace CalamityFandom.Content.NPCs.Pandora
                 else
                     Wall(p, kind % 2, speed);
                 wave++;
-                SoundEngine.PlaySound(SoundID.Item33, p.Center);
+                ServerSound.Play(SoundID.Item33, p.Center);
             }
             if (wave >= waves && timer % gap == gap - 1)
                 Next(State.Barrage);

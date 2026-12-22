@@ -114,7 +114,7 @@ namespace CalamityFandom.Content.NPCs.YggdrasilEnt
                 NPC.ai[2] = 1f;
                 for (int i = 0; i < 3; i++)
                     NPC.NewNPC(NPC.GetSource_FromAI(), (int)NPC.Center.X + (i - 1) * 80, (int)NPC.Center.Y, ModContent.NPCType<Crackling>(), 0, NPC.whoAmI + 1);
-                SoundEngine.PlaySound(SoundID.Roar, NPC.Center);
+                ServerSound.Play(SoundID.Roar, NPC.Center);
             }
             if (++NPC.ai[1] >= (low ? 30f : 45f))
             {
@@ -122,7 +122,7 @@ namespace CalamityFandom.Content.NPCs.YggdrasilEnt
                 Vector2 from = target.Center + Main.rand.NextVector2Unit() * 1100f;
                 Vector2 velocity = (target.Center - from).SafeNormalize(Vector2.UnitY) * 16f;
                 Projectile.NewProjectile(NPC.GetSource_FromAI(), from, velocity, ModContent.ProjectileType<EntThorn>(), ThornDamage, 0f, Main.myPlayer);
-                SoundEngine.PlaySound(SoundID.NPCHit43 with { Volume = 0.6f }, target.Center);
+                ServerSound.Play(SoundID.NPCHit43 with { Volume = 0.6f }, target.Center);
             }
         }
 

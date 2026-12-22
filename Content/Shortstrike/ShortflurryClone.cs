@@ -1,5 +1,6 @@
 using System;
 using System.Linq;
+using CalamityMod;
 using CalamityFandom.Common.Shortstrike;
 using Microsoft.Xna.Framework;
 using Microsoft.Xna.Framework.Graphics;
@@ -134,7 +135,7 @@ namespace CalamityFandom.Content.Shortstrike
                     Pull();
                     break;
                 case Phase.Returning:
-                    Projectile.velocity = Vector2.Lerp(Projectile.velocity, Projectile.DirectionTo(Owner.Center) * 16f, 0.1f);
+                    Projectile.velocity = Vector2.Lerp(Projectile.velocity, Projectile.SafeDirectionTo(Owner.Center) * 16f, 0.1f);
                     Projectile.rotation = Projectile.velocity.ToRotation() + MathHelper.PiOver4 + MathHelper.Pi;
                     if (Projectile.Distance(Owner.Center) < 24f)
                         Projectile.Kill();
@@ -158,7 +159,7 @@ namespace CalamityFandom.Content.Shortstrike
             Owner.mount.Dismount(Owner);
             Owner.RemoveAllGrapplingHooks();
             Owner.SetImmuneTimeForAllTypes(6);
-            Owner.velocity = Owner.DirectionTo(Projectile.Center) * PullSpeed;
+            Owner.velocity = Owner.SafeDirectionTo(Projectile.Center) * PullSpeed;
             Owner.fallStart = (int)(Owner.position.Y / 16f);
             bool blocked = Collision.SolidCollision(Owner.position + Owner.velocity, Owner.width, Owner.height);
             if (Projectile.Distance(Owner.Center) < 56f || ++pullTicks >= MaxPullTicks || blocked)
@@ -172,7 +173,7 @@ namespace CalamityFandom.Content.Shortstrike
             SoundEngine.PlaySound(SoundID.DD2_SonicBoomBladeSlash, Owner.Center);
             Burst();
             Owner.ApplyDamageToNPC(target, Projectile.damage * FinalDamageMultiplier, Projectile.knockBack, Owner.direction, false, Projectile.DamageType);
-            Owner.velocity = target.DirectionTo(Owner.Center).SafeNormalize(-Vector2.UnitX * Owner.direction) * 10f;
+            Owner.velocity = target.SafeDirectionTo(Owner.Center).SafeNormalize(-Vector2.UnitX * Owner.direction) * 10f;
             Owner.SetImmuneTimeForAllTypes(Owner.longInvince ? 40 : 20);
             Projectile.Kill();
         }

@@ -75,7 +75,7 @@ namespace CalamityFandom.Content.NPCs.BronzeSerpent
             for (int i = 1; i <= Segments; i++)
             {
                 int type = i == Segments ? ModContent.NPCType<BronzeSerpentTail>() : ModContent.NPCType<BronzeSerpentBody>();
-                int segment = NPC.NewNPC(source, (int)NPC.Center.X, (int)NPC.Center.Y, type, NPC.whoAmI, previous, NPC.whoAmI, i);
+                int segment = NPC.NewNPC(source, (int)NPC.Center.X, (int)NPC.Center.Y, type, NPC.whoAmI, 0f, previous, NPC.whoAmI, i);
                 Main.npc[segment].realLife = NPC.whoAmI;
                 Main.npc[segment].netUpdate = true;
                 previous = segment;
@@ -117,7 +117,7 @@ namespace CalamityFandom.Content.NPCs.BronzeSerpent
             bool inTiles = Collision.SolidCollision(NPC.position - new Vector2(8f), NPC.width + 16, NPC.height + 16);
             if (inTiles || NPC.Distance(p.Center) < 200f)
             {
-                Vector2 want = NPC.DirectionTo(p.Center) * 11f;
+                Vector2 want = NPC.SafeDirectionTo(p.Center) * 11f;
                 NPC.velocity = Vector2.Lerp(NPC.velocity, want, 0.05f);
             }
             else
@@ -133,7 +133,7 @@ namespace CalamityFandom.Content.NPCs.BronzeSerpent
                 && Collision.CanHitLine(NPC.Center, 1, 1, p.Center, 1, 1))
             {
                 SoundEngine.PlaySound(SoundID.Item12, NPC.Center);
-                Projectile.NewProjectile(NPC.GetSource_FromAI(), NPC.Center, NPC.DirectionTo(p.Center) * 12f, ModContent.ProjectileType<BronzePlasmaLaser>(),
+                Projectile.NewProjectile(NPC.GetSource_FromAI(), NPC.Center, NPC.SafeDirectionTo(p.Center) * 12f, ModContent.ProjectileType<BronzePlasmaLaser>(),
                     Dv.ProjDamage(100, 130, 130, 130), 0f, Main.myPlayer);
             }
         }
@@ -181,10 +181,10 @@ namespace CalamityFandom.Content.NPCs.BronzeSerpent
             NPC head = Main.npc[(int)NPC.ai[2]];
             if (!head.active || head.ModNPC is not BronzeSerpentHead serpent || !previous.active)
             {
-                NPC.life = 0;
-                NPC.active = false;
+                WormSegment.Lose(NPC);
                 return;
             }
+            WormSegment.Link(NPC, head);
             Vector2 toPrevious = previous.Center - NPC.Center;
             NPC.rotation = toPrevious.ToRotation();
             float gap = previous.ModNPC is BronzeSerpentHead ? 54f : Spacing;

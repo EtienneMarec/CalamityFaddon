@@ -169,7 +169,7 @@ namespace CalamityFandom.Content.NPCs.ElementalSpawns
 
         protected override void Attack(Player target)
         {
-            Projectile.NewProjectile(NPC.GetSource_FromAI(), NPC.Center, NPC.DirectionTo(target.Center) * 6f,
+            Projectile.NewProjectile(NPC.GetSource_FromAI(), NPC.Center, NPC.SafeDirectionTo(target.Center) * 6f,
                 ModContent.ProjectileType<BrimstoneHellblast>(), ProjDamage, 0f, Main.myPlayer);
         }
 
@@ -202,7 +202,7 @@ namespace CalamityFandom.Content.NPCs.ElementalSpawns
                 int n = NPC.NewNPC(NPC.GetSource_FromAI(), (int)NPC.Center.X, (int)NPC.Center.Y, missile);
                 if (n < Main.maxNPCs)
                 {
-                    Main.npc[n].velocity = NPC.DirectionTo(target.Center).RotatedBy((i - (count - 1) / 2f) * 0.5f) * 6f;
+                    Main.npc[n].velocity = NPC.SafeDirectionTo(target.Center).RotatedBy((i - (count - 1) / 2f) * 0.5f) * 6f;
                     Main.npc[n].netUpdate = true;
                 }
             }
@@ -234,13 +234,13 @@ namespace CalamityFandom.Content.NPCs.ElementalSpawns
                 NPC.ai[2]--;
                 return;
             }
-            Vector2 want = NPC.DirectionTo(target.Center) * 14f;
+            Vector2 want = NPC.SafeDirectionTo(target.Center) * 14f;
             NPC.velocity = (NPC.velocity * 19f + want) / 20f;
         }
 
         protected override void Attack(Player target)
         {
-            NPC.velocity = NPC.DirectionTo(target.Center) * 22f;
+            NPC.velocity = NPC.SafeDirectionTo(target.Center) * 22f;
             NPC.ai[2] = 36f;
             SoundEngine.PlaySound(SoundID.Item74 with { Volume = 0.6f }, NPC.Center);
         }
@@ -268,7 +268,7 @@ namespace CalamityFandom.Content.NPCs.ElementalSpawns
         protected override void Attack(Player target)
         {
             for (int i = -1; i <= 1; i++)
-                Projectile.NewProjectile(NPC.GetSource_FromAI(), NPC.Center, NPC.DirectionTo(target.Center).RotatedBy(i * 0.4f) * 5f,
+                Projectile.NewProjectile(NPC.GetSource_FromAI(), NPC.Center, NPC.SafeDirectionTo(target.Center).RotatedBy(i * 0.4f) * 5f,
                     ModContent.ProjectileType<HolyFire2>(), ProjDamage, 0f, Main.myPlayer, 1f);
             SoundEngine.PlaySound(SoundID.Item20, NPC.Center);
         }

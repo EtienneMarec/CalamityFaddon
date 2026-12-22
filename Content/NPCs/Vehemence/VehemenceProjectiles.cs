@@ -1,4 +1,5 @@
 using System;
+using CalamityMod;
 using CalamityMod.Buffs.DamageOverTime;
 using Microsoft.Xna.Framework;
 using Microsoft.Xna.Framework.Graphics;
@@ -49,7 +50,7 @@ namespace CalamityFandom.Content.NPCs.Vehemence
             if (Projectile.ai[0] == 1f && ++Projectile.localAI[0] < 60)
             {
                 Player p = Main.player[Player.FindClosest(Projectile.Center, 1, 1)];
-                Projectile.velocity = Vector2.Lerp(Projectile.velocity, Projectile.DirectionTo(p.Center) * Projectile.velocity.Length(), 0.06f);
+                Projectile.velocity = Vector2.Lerp(Projectile.velocity, Projectile.SafeDirectionTo(p.Center) * Projectile.velocity.Length(), 0.06f);
             }
             if (Projectile.ai[1] == 1f)
                 Projectile.velocity.Y += 0.2f; // darts affected by gravity
@@ -70,7 +71,7 @@ namespace CalamityFandom.Content.NPCs.Vehemence
         {
             Player p = Main.player[(int)Projectile.ai[0]];
             if (p.active && !p.dead)
-                Projectile.velocity = Vector2.Lerp(Projectile.velocity, Projectile.DirectionTo(p.Center) * 7f, 0.04f);
+                Projectile.velocity = Vector2.Lerp(Projectile.velocity, Projectile.SafeDirectionTo(p.Center) * 7f, 0.04f);
             Projectile.rotation += 0.2f;
             Lighting.AddLight(Projectile.Center, 1f, 0.2f, 0.2f);
         }
@@ -245,7 +246,7 @@ namespace CalamityFandom.Content.NPCs.Vehemence
         {
             Player p = Main.player[Player.FindClosest(Projectile.Center, 1, 1)];
             if (++Projectile.localAI[0] > 20)
-                Projectile.velocity = Vector2.Lerp(Projectile.velocity, Projectile.DirectionTo(p.Center) * 9f, 0.04f);
+                Projectile.velocity = Vector2.Lerp(Projectile.velocity, Projectile.SafeDirectionTo(p.Center) * 9f, 0.04f);
             Projectile.rotation = Projectile.velocity.ToRotation();
             Projectile.spriteDirection = Projectile.velocity.X > 0 ? 1 : -1;
         }

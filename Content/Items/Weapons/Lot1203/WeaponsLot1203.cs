@@ -227,7 +227,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1203
         private void Bounce()
         {
             if (Projectile.owner == Main.myPlayer && Projectile.Calamity().stealthStrike && Projectile.FindTargetWithinRange(600f) is NPC t)
-                Projectile.NewProjectile(Projectile.GetSource_FromThis(), Projectile.Center, Projectile.DirectionTo(t.Center) * 12f,
+                Projectile.NewProjectile(Projectile.GetSource_FromThis(), Projectile.Center, Projectile.SafeDirectionTo(t.Center) * 12f,
                     ModContent.ProjectileType<BoneShard>(), (int)(Projectile.damage * 0.3f), 1f, Projectile.owner, 1f);
             if (++Projectile.ai[0] >= 3f)
                 Projectile.Kill();

@@ -1,4 +1,5 @@
 using System;
+using CalamityMod;
 using CalamityMod.World;
 using Microsoft.Xna.Framework;
 using Microsoft.Xna.Framework.Graphics;
@@ -68,7 +69,7 @@ namespace CalamityFandom.Content.NPCs.MirageMallah
             Vector2 to = p.Center + new Vector2(NPC.ai[1] == 0 ? -320f : 320f, -230f + (float)Math.Sin(Main.GlobalTimeWrappedHourly * 2f + NPC.ai[1]) * 30f);
             NPC.velocity = Vector2.Lerp(NPC.velocity, (to - NPC.Center) * 0.06f, 0.15f);
             if (++NPC.localAI[0] % 75 == 0 && Main.netMode != NetmodeID.MultiplayerClient)
-                Projectile.NewProjectile(NPC.GetSource_FromAI(), NPC.Center, NPC.DirectionTo(p.Center) * 9f, ModContent.ProjectileType<MallahRune>(),
+                Projectile.NewProjectile(NPC.GetSource_FromAI(), NPC.Center, NPC.SafeDirectionTo(p.Center) * 9f, ModContent.ProjectileType<MallahRune>(),
                     MirageMallah.ShotDamage, 0f, Main.myPlayer);
         }
 

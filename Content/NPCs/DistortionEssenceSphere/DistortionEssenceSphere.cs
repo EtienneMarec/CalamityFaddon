@@ -218,14 +218,14 @@ namespace CalamityFandom.Content.NPCs.DistortionEssenceSphere
         private void BlackHole(Player p)
         {
             if (timer < 30)
-                NPC.velocity = Vector2.Lerp(NPC.velocity, NPC.DirectionFrom(p.Center) * 16f, 0.2f);
+                NPC.velocity = Vector2.Lerp(NPC.velocity, -NPC.SafeDirectionTo(p.Center) * 16f, 0.2f);
             else
                 NPC.velocity *= 0.92f;
             if (timer == 30 && Server)
             {
                 Projectile.NewProjectile(NPC.GetSource_FromAI(), NPC.Center, NPC.SafeDirectionTo(p.Center) * 4f,
                     ModContent.ProjectileType<DistortionBlackHole>(), HoleDamage, 0f, Main.myPlayer, Dv.Dv(12, 16, 16, 16));
-                SoundEngine.PlaySound(SoundID.Item117, NPC.Center);
+                ServerSound.Play(SoundID.Item117, NPC.Center);
             }
             if (timer >= 30 + 180 + 60)
                 Switch(State.Deathbeams);
@@ -243,7 +243,7 @@ namespace CalamityFandom.Content.NPCs.DistortionEssenceSphere
                 for (int i = 0; i < count; i++)
                     Projectile.NewProjectile(NPC.GetSource_FromAI(), NPC.Center, Vector2.Zero, ModContent.ProjectileType<DistortionDeathbeam>(),
                         BeamDamage, 0f, Main.myPlayer, warn, start + MathHelper.TwoPi * i / count, NPC.whoAmI);
-                SoundEngine.PlaySound(SoundID.Item72, NPC.Center);
+                ServerSound.Play(SoundID.Item72, NPC.Center);
             }
             if (timer >= 20 + 90 + 240 + 30)
                 Switch(State.Guardian);

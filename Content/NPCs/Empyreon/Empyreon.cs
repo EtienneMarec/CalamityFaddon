@@ -157,7 +157,7 @@ namespace CalamityFandom.Content.NPCs.Empyreon
             if (Expert && !Desperate && NPC.life < NPC.lifeMax * 0.1f && Server)
             {
                 Switch(State.Desperation);
-                SoundEngine.PlaySound(SoundID.Item122, NPC.Center);
+                ServerSound.Play(SoundID.Item122, NPC.Center);
             }
             if (!Desperate && Server && ++energyTimer >= 120)
             {
@@ -671,7 +671,7 @@ namespace CalamityFandom.Content.NPCs.Empyreon
             Vector2 dir = Projectile.SafeDirectionTo(p.Center) * 7f;
             Projectile.NewProjectile(Projectile.GetSource_FromThis(), Projectile.Center, dir, ProjectileID.CultistBossLightningOrbArc,
                 Projectile.damage, 0f, Main.myPlayer, dir.ToRotation(), Main.rand.Next(100));
-            SoundEngine.PlaySound(SoundID.Item121, Projectile.Center);
+            ServerSound.Play(SoundID.Item121, Projectile.Center);
         }
     }
 

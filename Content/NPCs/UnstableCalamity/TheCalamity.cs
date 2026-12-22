@@ -1,5 +1,6 @@
 using System;
 using System.IO;
+using CalamityMod;
 using CalamityFandom.Common.Taming;
 using Microsoft.Xna.Framework;
 using Microsoft.Xna.Framework.Graphics;
@@ -153,9 +154,9 @@ namespace CalamityFandom.Content.NPCs.UnstableCalamity
                 }
             if (c % 50 == 25)
             {
-                Projectile.NewProjectile(NPC.GetSource_FromAI(), NPC.Center, NPC.DirectionTo(target.Center) * 8f, ModContent.ProjectileType<UnstableLaser>(),
+                Projectile.NewProjectile(NPC.GetSource_FromAI(), NPC.Center, NPC.SafeDirectionTo(target.Center) * 8f, ModContent.ProjectileType<UnstableLaser>(),
                     0, 0f, Main.myPlayer, UnstableLaser.Death);
-                SoundEngine.PlaySound(SoundID.Item33, NPC.Center);
+                ServerSound.Play(SoundID.Item33, NPC.Center);
             }
             if (c % 120 == 60)
                 for (int i = 0; i < 3; i++)
@@ -238,7 +239,7 @@ namespace CalamityFandom.Content.NPCs.UnstableCalamity
                 return;
             Projectile.NewProjectile(Projectile.GetSource_FromThis(), Projectile.Center, Projectile.ai[0].ToRotationVector2() * 16f,
                 ModContent.ProjectileType<UnstableLaser>(), 0, 0f, Main.myPlayer, UnstableLaser.Calamity);
-            SoundEngine.PlaySound(SoundID.Item33, Projectile.Center);
+            ServerSound.Play(SoundID.Item33, Projectile.Center);
         }
 
         public override bool PreDraw(ref Color lightColor)

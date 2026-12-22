@@ -342,7 +342,7 @@ namespace CalamityFandom.Content.NPCs.AstrageldonSlime
             if (timer % Math.Max(14, (int)(48 / Fury)) == 0)
             {
                 SoundEngine.PlaySound(SoundID.Item33, NPC.Center);
-                Shoot(NPC.Center, NPC.DirectionTo(p.Center) * 11f * Fury, ModContent.ProjectileType<AstrageldonFireball>(), FireDamage);
+                Shoot(NPC.Center, NPC.SafeDirectionTo(p.Center) * 11f * Fury, ModContent.ProjectileType<AstrageldonFireball>(), FireDamage);
             }
             if (timer >= 300)
                 Next();
@@ -463,7 +463,7 @@ namespace CalamityFandom.Content.NPCs.AstrageldonSlime
                     Shoot(NPC.Center, Vector2.Zero, ModContent.ProjectileType<AstrageldonAsteroid>(), HeavyDamage, NPC.whoAmI, MathHelper.TwoPi * i / 12f);
             }
             if (timer % 60 == 0)
-                Shoot(NPC.Center, NPC.DirectionTo(p.Center) * 12f, ModContent.ProjectileType<AstrageldonFireball>(), FireDamage);
+                Shoot(NPC.Center, NPC.SafeDirectionTo(p.Center) * 12f, ModContent.ProjectileType<AstrageldonFireball>(), FireDamage);
             if (timer >= AstrageldonAsteroid.Life)
                 Next();
         }
@@ -493,7 +493,7 @@ namespace CalamityFandom.Content.NPCs.AstrageldonSlime
                 SoundEngine.PlaySound(SoundID.Item61, NPC.Center);
                 int n = Rev ? 6 : 5;
                 for (int i = 0; i < n; i++)
-                    Shoot(NPC.Center, NPC.DirectionTo(p.Center).RotatedBy((i - (n - 1) / 2f) * 0.32f) * 14f, ModContent.ProjectileType<NebulaResidueMine>(), FireDamage);
+                    Shoot(NPC.Center, NPC.SafeDirectionTo(p.Center).RotatedBy((i - (n - 1) / 2f) * 0.32f) * 14f, ModContent.ProjectileType<NebulaResidueMine>(), FireDamage);
             }
             if (timer >= 240)
                 Next();
@@ -580,7 +580,7 @@ namespace CalamityFandom.Content.NPCs.AstrageldonSlime
             if (timer == prepare)
             {
                 SoundEngine.PlaySound(SoundID.ForceRoarPitched, NPC.Center);
-                NPC.velocity = NPC.DirectionTo(p.Center) * 34f * MathHelper.Lerp(1.15f, 1f, LifeRatio);
+                NPC.velocity = NPC.SafeDirectionTo(p.Center) * 34f * MathHelper.Lerp(1.15f, 1f, LifeRatio);
                 NPC.netUpdate = true;
             }
             if (timer < prepare + dash)

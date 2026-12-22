@@ -1,3 +1,4 @@
+using CalamityMod;
 using CalamityFandom.Content.NPCs.Lot1203;
 using Microsoft.Xna.Framework;
 using Terraria;
@@ -42,7 +43,7 @@ namespace CalamityFandom.Content.Items.Weapons.Melee
                     best = n.Distance(player.Center);
                     target = n;
                 }
-            Vector2 dir = target != null ? player.DirectionTo(target.Center) : velocity.SafeNormalize(Vector2.UnitX);
+            Vector2 dir = target != null ? player.SafeDirectionTo(target.Center) : velocity.SafeNormalize(Vector2.UnitX);
             Projectile.NewProjectile(source, player.Center, dir * Item.shootSpeed, type, (int)(damage * 0.7f), knockback, player.whoAmI, Main.rand.Next(GemDevourer.Gems));
             return false;
         }

@@ -136,7 +136,7 @@ namespace CalamityFandom.Content.NPCs.Hypnos
                     neurons.Add(n);
                 }
             }
-            SoundEngine.PlaySound(SoundID.Roar, NPC.Center);
+            ServerSound.Play(SoundID.Roar, NPC.Center);
         }
 
         /// <summary>Living neurons of this Hypnos (found again if the list is empty, client side).</summary>
@@ -399,7 +399,7 @@ namespace CalamityFandom.Content.NPCs.Hypnos
                     Steer(n, corner + new Vector2(0f, (i - list.Count / 2f) * 30f), 0.15f);
                 else if (timer == go)
                 {
-                    n.velocity = n.DirectionTo(p.Center) * 20f * Speed;
+                    n.velocity = n.SafeDirectionTo(p.Center) * 20f * Speed;
                     n.localAI[0] = 0f;
                 }
             }
@@ -421,7 +421,7 @@ namespace CalamityFandom.Content.NPCs.Hypnos
                     // Unplugged: leaps toward the player like the Slime God
                     if (timer % 60 == i * 5 % 60)
                     {
-                        n.velocity = n.DirectionTo(p.Center) * 16f;
+                        n.velocity = n.SafeDirectionTo(p.Center) * 16f;
                         n.localAI[0] = 0f;
                     }
                     continue;

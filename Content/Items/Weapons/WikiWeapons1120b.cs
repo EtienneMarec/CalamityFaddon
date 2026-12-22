@@ -520,7 +520,7 @@ namespace CalamityFandom.Content.Items.Weapons.Summon
                 Dust d = Dust.NewDustPerfect(Owner.Center + (MathHelper.TwoPi * i / 40f).ToRotationVector2() * radius, DustID.PurpleTorch, Vector2.Zero, 0, default, 1.5f);
                 d.noGravity = true;
             }
-            SoundEngine.PlaySound(SoundID.Item8, Owner.Center);
+            ServerSound.Play(SoundID.Item8, Owner.Center);
         }
 
         public override bool PreDraw(ref Color lightColor)

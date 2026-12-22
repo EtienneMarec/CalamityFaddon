@@ -393,7 +393,7 @@ namespace CalamityFandom.Content.NPCs.MirageMallah
                 SoundEngine.PlaySound(SoundID.Item94, NPC.Center);
                 for (int s = 0; s < 2; s++)
                     for (int i = -1; i <= 1; i++)
-                        Shoot(hands[s], hands[s].DirectionTo(p.Center).RotatedBy(i * 0.25f) * 11f, ModContent.ProjectileType<MallahLightning>(), p.Center.X, p.Center.Y);
+                        Shoot(hands[s], hands[s].SafeDirectionTo(p.Center).RotatedBy(i * 0.25f) * 11f, ModContent.ProjectileType<MallahLightning>(), p.Center.X, p.Center.Y);
             }
             if (timer >= 150)
                 Next();
@@ -429,7 +429,7 @@ namespace CalamityFandom.Content.NPCs.MirageMallah
                 hands[s] = Vector2.Lerp(hands[s], to, 0.15f);
             }
             if (timer % 50 == 0 && timer > 60)
-                Shoot(NPC.Center + new Vector2(0f, -60f), NPC.DirectionTo(p.Center) * 10f, ModContent.ProjectileType<MallahLightning>(), p.Center.X, p.Center.Y);
+                Shoot(NPC.Center + new Vector2(0f, -60f), NPC.SafeDirectionTo(p.Center) * 10f, ModContent.ProjectileType<MallahLightning>(), p.Center.X, p.Center.Y);
             if (timer >= 720)
             {
                 foreach (NPC n in Main.ActiveNPCs)
@@ -452,7 +452,7 @@ namespace CalamityFandom.Content.NPCs.MirageMallah
                 hands[1 - s] = Vector2.Lerp(hands[1 - s], Rest(1 - s), 0.15f);
                 if (timer == 40)
                 {
-                    aim = hands[s].DirectionTo(p.Center + p.velocity * 10f) * 26f * Speed;
+                    aim = hands[s].SafeDirectionTo(p.Center + p.velocity * 10f) * 26f * Speed;
                     SoundEngine.PlaySound(SoundID.Item71, hands[s]);
                 }
                 return;

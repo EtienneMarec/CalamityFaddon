@@ -1,5 +1,6 @@
 using System;
 using System.IO;
+using CalamityMod;
 using CalamityFandom.Common.Events;
 using Microsoft.Xna.Framework;
 using Microsoft.Xna.Framework.Graphics;
@@ -149,7 +150,7 @@ namespace CalamityFandom.Content.NPCs.Hydrabots
                 side = -side;
             NPC.netUpdate = true;
             SoundEngine.PlaySound(SoundID.Item12 with { Pitch = -0.3f }, NPC.Center);
-            Vector2 aim = NPC.DirectionTo(Target.Center) * (8f + Tier);
+            Vector2 aim = NPC.SafeDirectionTo(Target.Center) * (8f + Tier);
             for (int i = 0; i < Tier; i++)
                 Shoot<HydrabotWave>(NPC.Bottom, aim.RotatedBy((i - (Tier - 1) / 2f) * 0.22f), 150 + 30 * Tier, i % 2 == 0 ? 1f : -1f);
         }
@@ -165,7 +166,7 @@ namespace CalamityFandom.Content.NPCs.Hydrabots
             ref float turn = ref NPC.ai[2];
             if (turn == 0f)
             {
-                angle = Target.DirectionTo(NPC.Center).ToRotation();
+                angle = Target.SafeDirectionTo(NPC.Center).ToRotation();
                 turn = NPC.whoAmI % 2 == 0 ? 1f : -1f;
             }
             angle += turn * 0.018f;
@@ -174,7 +175,7 @@ namespace CalamityFandom.Content.NPCs.Hydrabots
             float limit = 16f + 2f * Tier;
             if (NPC.velocity.Length() > limit)
                 NPC.velocity = NPC.velocity.SafeNormalize(Vector2.Zero) * limit;
-            NPC.rotation = NPC.rotation.AngleLerp(NPC.DirectionTo(Target.Center).ToRotation(), 0.2f);
+            NPC.rotation = NPC.rotation.AngleLerp(NPC.SafeDirectionTo(Target.Center).ToRotation(), 0.2f);
             // One laser per rank, 8 updates apart; the prongs glow before the first one
             timer++;
             float ready = 130f - 15f * Tier;
@@ -383,7 +384,7 @@ namespace CalamityFandom.Content.NPCs.Hydrabots
             if (timer % 5f == 0f)
             {
                 Vector2 mouth = NPC.Center + new Vector2(NPC.direction * 12f, -10f);
-                Shoot<HydrabotFlame>(mouth, mouth.DirectionTo(Target.Center).RotatedByRandom(0.1f) * 11f, 190);
+                Shoot<HydrabotFlame>(mouth, mouth.SafeDirectionTo(Target.Center).RotatedByRandom(0.1f) * 11f, 190);
                 if (timer % 10f == 0f)
                     SoundEngine.PlaySound(SoundID.Item34 with { Volume = 0.7f }, NPC.Center);
             }

@@ -325,10 +325,10 @@ namespace CalamityFandom.Content.Legacy.NPCs.DevourerofGods
             NPC head = Main.npc[(int)NPC.ai[2]];
             if (!head.active || head.ModNPC is not CosmicGuardianHead guardian || !previous.active)
             {
-                NPC.life = 0;
-                NPC.active = false;
+                Content.NPCs.WormSegment.Lose(NPC);
                 return;
             }
+            Content.NPCs.WormSegment.Link(NPC, head);
             NPC.dontTakeDamage = guardian.invince > 0;
             Vector2 toPrevious = previous.Center - NPC.Center;
             NPC.rotation = toPrevious.ToRotation() + MathHelper.PiOver2;

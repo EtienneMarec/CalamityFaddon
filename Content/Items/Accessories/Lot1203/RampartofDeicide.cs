@@ -331,7 +331,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1203
                 if (Projectile.owner == Main.myPlayer && (Projectile.ai[0] == 20 || Projectile.ai[0] == 45))
                 {
                     NPC t = Projectile.FindTargetWithinRange(800f);
-                    Vector2 v = t != null ? Projectile.DirectionTo(t.Center) * 10f : -Vector2.UnitY * 10f;
+                    Vector2 v = t != null ? Projectile.SafeDirectionTo(t.Center) * 10f : -Vector2.UnitY * 10f;
                     Projectile.NewProjectile(Projectile.GetSource_FromThis(), Projectile.Center, v, ModContent.ProjectileType<RampartFireball>(), Projectile.damage, 1f, Projectile.owner);
                 }
             }

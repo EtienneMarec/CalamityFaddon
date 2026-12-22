@@ -209,7 +209,7 @@ namespace CalamityFandom.Content.NPCs.Ogswarm
             for (int i = 0; i < 8; i++)
                 Projectile.NewProjectile(NPC.GetSource_FromAI(), NPC.Center, (MathHelper.TwoPi * i / 8f).ToRotationVector2() * 8f,
                     ModContent.ProjectileType<DarksculeLaser>(), damage, 0f, Main.myPlayer);
-            SoundEngine.PlaySound(SoundID.NPCDeath52, NPC.Center);
+            ServerSound.Play(SoundID.NPCDeath52, NPC.Center);
             NPC.life = 0;
             NPC.active = false;
             if (Main.netMode == NetmodeID.Server)

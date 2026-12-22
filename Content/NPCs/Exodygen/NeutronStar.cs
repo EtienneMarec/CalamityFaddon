@@ -304,7 +304,7 @@ namespace CalamityFandom.Content.NPCs.Exodygen
             Projectile.localAI[0]++;
             if (Projectile.localAI[0] > 35)
             {
-                Projectile.velocity = Vector2.Lerp(Projectile.velocity, Projectile.DirectionTo(owner.Center) * 20f, 0.12f);
+                Projectile.velocity = Vector2.Lerp(Projectile.velocity, Projectile.SafeDirectionTo(owner.Center) * 20f, 0.12f);
                 if (Projectile.Distance(owner.Center) < 30f)
                     Projectile.Kill();
             }
@@ -346,7 +346,7 @@ namespace CalamityFandom.Content.NPCs.Exodygen
             Player owner = Main.player[Projectile.owner];
             if (++Projectile.localAI[0] > 25)
             {
-                Projectile.velocity = Vector2.Lerp(Projectile.velocity, Projectile.DirectionTo(owner.Center) * 16f, 0.1f);
+                Projectile.velocity = Vector2.Lerp(Projectile.velocity, Projectile.SafeDirectionTo(owner.Center) * 16f, 0.1f);
                 if (Projectile.Distance(owner.Center) < 20f)
                     Projectile.Kill();
             }

@@ -244,7 +244,7 @@ namespace CalamityFandom.Content.NPCs.Cumulomenace
                     if (p.type == ModContent.ProjectileType<CloudBullet>() && p.ai[1] == NPC.whoAmI + 1)
                         p.ai[2] = 1f;
             }
-            Vector2 aim = NPC.DirectionTo(Target.Center);
+            Vector2 aim = NPC.SafeDirectionTo(Target.Center);
             int shots = Phase == 1f ? (Death ? 2 : 1) : Main.rand.Next(3, 5) + (Expert ? 1 : 0);
             for (int i = 0; i < shots; i++)
             {
@@ -267,7 +267,7 @@ namespace CalamityFandom.Content.NPCs.Cumulomenace
             }
             if (Timer == 60)
             {
-                NPC.velocity = NPC.DirectionTo(chargeTarget) * 24f;
+                NPC.velocity = NPC.SafeDirectionTo(chargeTarget) * 24f;
                 SoundEngine.PlaySound(SoundID.Item74, NPC.Center);
             }
             if (Timer < 60 + 30 && NPC.Distance(chargeTarget) > 40f)
@@ -304,9 +304,9 @@ namespace CalamityFandom.Content.NPCs.Cumulomenace
                 for (int d = 0; d < directions; d++)
                     Shoot(NPC.Center, (angle + MathHelper.TwoPi * d / directions).ToRotationVector2() * 8f, forceBullet: true);
             if (Main.netMode != NetmodeID.MultiplayerClient && Bolts && Timer % 48 == 0)
-                Bolt(NPC.Center, NPC.DirectionTo(Target.Center) * 12f);
+                Bolt(NPC.Center, NPC.SafeDirectionTo(Target.Center) * 12f);
             if (Main.netMode != NetmodeID.MultiplayerClient && Expert && Phase == 2f && Timer % 60 == 0)
-                Shoot(NPC.Center, NPC.DirectionTo(Target.Center) * 10f, forceBullet: true);
+                Shoot(NPC.Center, NPC.SafeDirectionTo(Target.Center) * 10f, forceBullet: true);
             if (Timer < 45 + 180)
                 return;
             NPC.rotation = 0f;
@@ -329,7 +329,7 @@ namespace CalamityFandom.Content.NPCs.Cumulomenace
                 if (step == 10 && Main.netMode != NetmodeID.MultiplayerClient)
                 {
                     int count = Phase == 1f ? 4 : Phase == 2f ? 7 : 9;
-                    Vector2 aim = NPC.DirectionTo(Target.Center);
+                    Vector2 aim = NPC.SafeDirectionTo(Target.Center);
                     for (int i = 0; i < count; i++)
                         Shoot(NPC.Center, aim.RotatedBy(MathHelper.ToRadians(-30f + 60f * i / (count - 1))) * 10f);
                 }
@@ -342,7 +342,7 @@ namespace CalamityFandom.Content.NPCs.Cumulomenace
                 int side = Main.rand.NextBool() ? -1 : 1;
                 Puffs(10);
                 NPC.Center = Target.Center + new Vector2(side * 520f, 0f);
-                Vector2 dir = Rev ? NPC.DirectionTo(Target.Center) : new Vector2(-side, 0f);
+                Vector2 dir = Rev ? NPC.SafeDirectionTo(Target.Center) : new Vector2(-side, 0f);
                 NPC.velocity = dir * 4f;
                 chargeTarget = dir;
                 NPC.netUpdate = true;
@@ -453,7 +453,7 @@ namespace CalamityFandom.Content.NPCs.Cumulomenace
             else if (Timer < 360)
             {
                 if (Timer % 4 == 0 && Main.netMode != NetmodeID.MultiplayerClient)
-                    Bolt(NPC.Center, NPC.DirectionTo(Target.Center).RotatedByRandom(Death ? 0.05f : 0.12f) * 14f);
+                    Bolt(NPC.Center, NPC.SafeDirectionTo(Target.Center).RotatedByRandom(Death ? 0.05f : 0.12f) * 14f);
             }
             else if (Timer < 600)
             {
@@ -527,7 +527,7 @@ namespace CalamityFandom.Content.NPCs.Cumulomenace
             NPC.position -= NPC.velocity;
             NPC.velocity = -NPC.velocity * CloudBounce;
             NPC.netUpdate = true;
-            SoundEngine.PlaySound(SoundID.Item56, NPC.Center);
+            ServerSound.Play(SoundID.Item56, NPC.Center);
             if (chargeCounted || Phase >= 3f)
                 return;
             chargeCounted = true;
@@ -620,7 +620,7 @@ namespace CalamityFandom.Content.NPCs.Cumulomenace
             int boss = (int)Projectile.ai[1] - 1;
             if (Projectile.ai[2] == 1f && boss >= 0 && Main.npc[boss].active)
             {
-                Projectile.velocity = Vector2.Lerp(Projectile.velocity, Projectile.DirectionTo(Main.npc[boss].Center) * 9f, 0.06f);
+                Projectile.velocity = Vector2.Lerp(Projectile.velocity, Projectile.SafeDirectionTo(Main.npc[boss].Center) * 9f, 0.06f);
                 if (Projectile.Distance(Main.npc[boss].Center) < 40f)
                     Projectile.Kill();
             }
@@ -698,7 +698,7 @@ namespace CalamityFandom.Content.NPCs.Cumulomenace
             if (Projectile.timeLeft % 90 != 45 || Main.netMode == NetmodeID.MultiplayerClient)
                 return;
             Player target = Main.player[boss.target];
-            Vector2 aim = Projectile.DirectionTo(target.Center);
+            Vector2 aim = Projectile.SafeDirectionTo(target.Center);
             if (Projectile.ai[2] == 1f)
             {
                 for (int i = -2; i <= 2; i++)

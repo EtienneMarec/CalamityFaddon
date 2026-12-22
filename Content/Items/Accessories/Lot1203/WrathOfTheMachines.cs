@@ -119,7 +119,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1203
                 if (boss != null)
                 {
                     ash = 0;
-                    Projectile.NewProjectile(source, a.Center, a.DirectionTo(boss.Center) * 18f, ModContent.ProjectileType<ArcSnare>(), Damage, 0f, Player.whoAmI, boss.whoAmI);
+                    Projectile.NewProjectile(source, a.Center, a.SafeDirectionTo(boss.Center) * 18f, ModContent.ProjectileType<ArcSnare>(), Damage, 0f, Player.whoAmI, boss.whoAmI);
                 }
             }
             // Xun'Bakyr: 2 Mini Necrons
@@ -159,7 +159,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1203
                 NPC target = Projectile.FindTargetWithinRange(40 * 16f);
                 if (target != null)
                 {
-                    Projectile.velocity = Projectile.DirectionTo(target.Center) * 18f;
+                    Projectile.velocity = Projectile.SafeDirectionTo(target.Center) * 18f;
                     Projectile.ai[1] = 30f;
                 }
             }
@@ -208,7 +208,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1203
         {
             foreach (NPC n in Main.ActiveNPCs)
                 if (!n.friendly && !n.boss && n.knockBackResist > 0f && n.Distance(Projectile.Center) < 15 * 16f)
-                    n.velocity = Vector2.Lerp(n.velocity, n.DirectionTo(Projectile.Center) * 8f, 0.15f);
+                    n.velocity = Vector2.Lerp(n.velocity, n.SafeDirectionTo(Projectile.Center) * 8f, 0.15f);
             for (int i = 0; i < 3; i++)
             {
                 Vector2 edge = Main.rand.NextVector2CircularEdge(120f, 120f);
@@ -236,7 +236,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1203
         public override void AI()
         {
             if (Projectile.timeLeft < 225 && Projectile.FindTargetWithinRange(60 * 16f) is NPC target)
-                Projectile.velocity = Vector2.Lerp(Projectile.velocity, Projectile.DirectionTo(target.Center) * 14f, 0.08f);
+                Projectile.velocity = Vector2.Lerp(Projectile.velocity, Projectile.SafeDirectionTo(target.Center) * 14f, 0.08f);
             for (int i = 0; i < 2; i++)
                 Dust.NewDustPerfect(Projectile.Center, DustID.Shadowflame, Main.rand.NextVector2Circular(1f, 1f), 0, default, 1.4f).noGravity = true;
         }
@@ -286,7 +286,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1203
             }
             if (!Attached)
             {
-                Projectile.velocity = Vector2.Lerp(Projectile.velocity, Projectile.DirectionTo(boss.Center) * 20f, 0.2f);
+                Projectile.velocity = Vector2.Lerp(Projectile.velocity, Projectile.SafeDirectionTo(boss.Center) * 20f, 0.2f);
                 if (Projectile.Hitbox.Intersects(boss.Hitbox))
                 {
                     Projectile.ai[1] = 1f;
@@ -303,7 +303,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1203
             Projectile.velocity = Vector2.Zero;
             if (boss.Distance(anchor) > 6 * 16f)
             {
-                boss.Center = anchor + boss.DirectionFrom(anchor) * 6 * 16f;
+                boss.Center = anchor + -boss.SafeDirectionTo(anchor) * 6 * 16f;
                 boss.velocity *= 0.5f;
             }
             if (Main.rand.NextBool())
@@ -354,7 +354,7 @@ namespace CalamityFandom.Content.Items.Accessories.Lot1203
             {
                 Projectile.ai[1] = 0f;
                 Projectile.damage = owner.GetModPlayer<WrathMachinesPlayer>().Damage;
-                Projectile.NewProjectile(Projectile.GetSource_FromThis(), Projectile.Center, Projectile.DirectionTo(target.Center) * 20f,
+                Projectile.NewProjectile(Projectile.GetSource_FromThis(), Projectile.Center, Projectile.SafeDirectionTo(target.Center) * 20f,
                     ModContent.ProjectileType<MiniGaussBolt>(), Projectile.damage, 2f, Projectile.owner);
                 SoundEngine.PlaySound(SoundID.Item91 with { Volume = 0.5f }, Projectile.Center);
             }

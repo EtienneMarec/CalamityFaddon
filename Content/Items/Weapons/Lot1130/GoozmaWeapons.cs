@@ -348,7 +348,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
             if (target != null)
             {
                 float speed = Child ? 18f : 14f;
-                Projectile.velocity = Vector2.Lerp(Projectile.velocity, Projectile.DirectionTo(target.Center) * speed, Child ? 0.15f : 0.08f);
+                Projectile.velocity = Vector2.Lerp(Projectile.velocity, Projectile.SafeDirectionTo(target.Center) * speed, Child ? 0.15f : 0.08f);
                 return;
             }
             // No target: floats above the player
@@ -403,7 +403,7 @@ namespace CalamityFandom.Content.Items.Weapons.Lot1130
         {
             NPC target = Projectile.FindTargetWithinRange(500f);
             if (target != null)
-                Projectile.velocity = Vector2.Lerp(Projectile.velocity, Projectile.DirectionTo(target.Center) * 10f, 0.08f);
+                Projectile.velocity = Vector2.Lerp(Projectile.velocity, Projectile.SafeDirectionTo(target.Center) * 10f, 0.08f);
         }
 
         public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => target.AddBuff(BuffID.Poisoned, 120);

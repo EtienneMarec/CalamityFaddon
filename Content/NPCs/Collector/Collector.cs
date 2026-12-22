@@ -157,7 +157,7 @@ namespace CalamityFandom.Content.NPCs.Collector
             NPC.life = NPC.lifeMax;
             NPC.HealEffect(healed);
             NPC.netUpdate = true;
-            SoundEngine.PlaySound(SoundID.Item3, NPC.Center);
+            ServerSound.Play(SoundID.Item3, NPC.Center);
         }
 
         public override void TownNPCAttackStrength(ref int damage, ref float knockback)

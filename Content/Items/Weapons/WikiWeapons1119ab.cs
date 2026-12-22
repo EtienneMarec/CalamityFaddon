@@ -145,7 +145,7 @@ namespace CalamityFandom.Content.Items.Weapons.Rogue
             }
             Snapshot = null;
             Cooldown = 3600;
-            SoundEngine.PlaySound(SoundID.Item117, Player.Center);
+            ServerSound.Play(SoundID.Item117, Player.Center);
         }
     }
 }

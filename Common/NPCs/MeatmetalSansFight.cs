@@ -339,16 +339,18 @@ namespace CalamityFandom.Common.NPCs
         }
     }
 
-    /// <summary>Gaster Blaster (ai[0] = 1: large, 2: fast, 3: fast and horizontal): aims at the player (ai[1]) while charging (2 s / 4 s), then fires a beam (5 s / 4 s).</summary>
+    /// <summary>Gaster Blaster (ai[0] = 1: large, 2: fast, 3: fast and horizontal, 4: fixed, of the Mysterious Manager): aims at the player (ai[1]) while charging (2 s / 4 s), then fires a beam (5 s / 4 s).</summary>
     public class SansBlaster : SansProjectile
     {
         private bool Big => Projectile.ai[0] == 1f;
         /// <summary>ai[0] = 2: fast Gaster Blaster of the circle (phase 2 special attack).</summary>
-        private bool Quick => Projectile.ai[0] >= 2f;
+        private bool Quick => Projectile.ai[0] is 2f or 3f;
         /// <summary>ai[0] = 3: fast and fixed, facing its velocity (platform rows).</summary>
-        private bool Fixed => Projectile.ai[0] == 3f;
+        private bool Fixed => Projectile.ai[0] >= 3f;
+        /// <summary>Stationary blaster of the Mysterious Manager: 2 s, then a 1 s ray in the direction it faces.</summary>
+        private bool Manager => Projectile.ai[0] == 4f;
         private int Charge => Quick ? 40 : Big ? 240 : 120;
-        private int Fire => Quick ? 30 : Big ? 240 : 300;
+        private int Fire => Quick ? 30 : Manager ? 60 : Big ? 240 : 300;
         private bool Firing => Projectile.localAI[0] >= Charge;
         private float Width => Big ? 70f : 34f;
 
@@ -363,6 +365,13 @@ namespace CalamityFandom.Common.NPCs
         public override bool ShouldUpdatePosition() => false;
 
         public override bool CanHitPlayer(Player target) => Firing;
+
+        public override void OnHitPlayer(Player target, Player.HurtInfo info)
+        {
+            // Mysterious Manager.txt: "Moon Burnt", 50% chance, 2 seconds
+            if (Manager && Main.rand.NextBool())
+                target.AddBuff(ModContent.BuffType<CalamityMod.Buffs.DamageOverTime.Nightwither>(), 120);
+        }
 
         public override void AI()
         {

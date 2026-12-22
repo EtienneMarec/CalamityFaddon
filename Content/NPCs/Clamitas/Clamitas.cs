@@ -94,7 +94,7 @@ namespace CalamityFandom.Content.NPCs.Clamitas
                 NPC.ai[1] = 0f;
                 NPC.ai[2] = Idle;
                 NPC.netUpdate = true;
-                SoundEngine.PlaySound(GiantClam.SlamSound, NPC.Center);
+                ServerSound.Play(GiantClam.SlamSound, NPC.Center);
             }
             if (Main.dedServ)
                 return;
@@ -199,13 +199,13 @@ namespace CalamityFandom.Content.NPCs.Clamitas
                 {
                     Vector2 from = target.Center - new Vector2(Main.rand.NextFloat(-160f, 160f), 640f);
                     Projectile.NewProjectile(NPC.GetSource_FromAI(), from, new Vector2(0f, 9f), ModContent.ProjectileType<ClamitasGigablast>(), ProjDamage, 0f, Main.myPlayer, target.Center.Y);
-                    SoundEngine.PlaySound(new SoundStyle("CalamityMod/Sounds/Custom/SCalSounds/BrimstoneBigShoot"), from);
+                    ServerSound.Play(new SoundStyle("CalamityMod/Sounds/Custom/SCalSounds/BrimstoneBigShoot"), from);
                 }
                 else
                 {
                     for (int dir = -1; dir <= 1; dir += 2)
                         Projectile.NewProjectile(NPC.GetSource_FromAI(), NPC.Center, new Vector2(dir * 10f, 0f), ModContent.ProjectileType<ClamitasFireblast>(), ProjDamage, 0f, Main.myPlayer);
-                    SoundEngine.PlaySound(new SoundStyle("CalamityMod/Sounds/Custom/SCalSounds/BrimstoneShoot"), NPC.Center);
+                    ServerSound.Play(new SoundStyle("CalamityMod/Sounds/Custom/SCalSounds/BrimstoneShoot"), NPC.Center);
                 }
             }
         }

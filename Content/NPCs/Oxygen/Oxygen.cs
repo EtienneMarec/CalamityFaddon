@@ -250,9 +250,9 @@ namespace CalamityFandom.Content.NPCs.Oxygen
             {
                 if (player.Distance(NPC.Center) > 1400f)
                     continue;
-                player.velocity += player.DirectionFrom(NPC.Center) * 0.35f;
+                player.velocity += -player.SafeDirectionTo(NPC.Center) * 0.35f;
                 if (Main.rand.NextBool(3))
-                    Dust.NewDustPerfect(player.Center + Main.rand.NextVector2Circular(60f, 60f), DustID.Cloud, player.DirectionFrom(NPC.Center) * 6f, 150).noGravity = true;
+                    Dust.NewDustPerfect(player.Center + Main.rand.NextVector2Circular(60f, 60f), DustID.Cloud, -player.SafeDirectionTo(NPC.Center) * 6f, 150).noGravity = true;
             }
         }
 
@@ -377,7 +377,7 @@ namespace CalamityFandom.Content.NPCs.Oxygen
                     Projectile.Kill();
                     return;
                 }
-                Projectile.velocity = Vector2.Lerp(Projectile.velocity, Projectile.DirectionTo(boss.Center) * 14f, 0.08f);
+                Projectile.velocity = Vector2.Lerp(Projectile.velocity, Projectile.SafeDirectionTo(boss.Center) * 14f, 0.08f);
                 if (Projectile.Distance(boss.Center) < 40f)
                     Projectile.Kill();
             }

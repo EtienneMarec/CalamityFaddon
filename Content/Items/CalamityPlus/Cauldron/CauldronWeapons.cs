@@ -363,7 +363,7 @@ namespace CalamityFandom.Content.Projectiles.Cauldron
             NPC first = Main.npc[(int)Projectile.ai[0]];
             best ??= first.CanBeChasedBy() ? first : null;
             if (best != null)
-                Projectile.velocity = Vector2.Lerp(Projectile.velocity, Projectile.DirectionTo(best.Center) * 13f, 0.09f);
+                Projectile.velocity = Vector2.Lerp(Projectile.velocity, Projectile.SafeDirectionTo(best.Center) * 13f, 0.09f);
         }
 
         public override Color? GetAlpha(Color lightColor) => Color.White;
@@ -432,7 +432,7 @@ namespace CalamityFandom.Content.Projectiles.Cauldron
             Lighting.AddLight(Projectile.Center, 0.7f, 0.35f, 0.1f);
             if (Projectile.Distance(goal) > 18f)
             {
-                Projectile.velocity = Projectile.DirectionTo(goal) * Math.Min(16f, Projectile.Distance(goal));
+                Projectile.velocity = Projectile.SafeDirectionTo(goal) * Math.Min(16f, Projectile.Distance(goal));
                 return;
             }
             Projectile.velocity = Vector2.Zero;
@@ -558,7 +558,7 @@ namespace CalamityFandom.Content.Projectiles.Cauldron
             NPC target = owner.Center.MinionHoming(1000f, owner);
             if (target != null)
             {
-                Projectile.velocity += Projectile.DirectionTo(target.Center) * 0.9f;
+                Projectile.velocity += Projectile.SafeDirectionTo(target.Center) * 0.9f;
                 if (Projectile.velocity.Length() > 14f)
                     Projectile.velocity = Projectile.velocity.SafeNormalize(Vector2.Zero) * 14f;
                 return;

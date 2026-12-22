@@ -43,7 +43,7 @@ namespace CalamityFandom.Content.NPCs.Lot1203
             if (--NPC.ai[0] <= 0f || NPC.Distance(target.Center) > 40 * 16f)
             {
                 NPC.ai[0] = Main.rand.Next(120, 241);
-                Vector2 heading = NPC.Distance(target.Center) > 40 * 16f ? NPC.DirectionTo(target.Center) : Main.rand.NextVector2Unit();
+                Vector2 heading = NPC.Distance(target.Center) > 40 * 16f ? NPC.SafeDirectionTo(target.Center) : Main.rand.NextVector2Unit();
                 NPC.ai[1] = heading.X;
                 NPC.ai[2] = heading.Y;
                 NPC.netUpdate = true;
@@ -61,10 +61,10 @@ namespace CalamityFandom.Content.NPCs.Lot1203
                 NPC.localAI[0] = 0f;
                 for (int i = 0; i < ShotsPerVolley; i++)
                 {
-                    Vector2 vel = NPC.DirectionTo(target.Center).RotatedBy((i - (ShotsPerVolley - 1) / 2f) * 0.18f) * ShotSpeed;
+                    Vector2 vel = NPC.SafeDirectionTo(target.Center).RotatedBy((i - (ShotsPerVolley - 1) / 2f) * 0.18f) * ShotSpeed;
                     Projectile.NewProjectile(NPC.GetSource_FromAI(), NPC.Center, vel, Shot, ContactDamage(true), 0f, Main.myPlayer);
                 }
-                SoundEngine.PlaySound(ShotSound, NPC.Center);
+                ServerSound.Play(ShotSound, NPC.Center);
             }
         }
 

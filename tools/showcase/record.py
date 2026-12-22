@@ -64,9 +64,9 @@ def game_running():
     return out.strip() != "0"
 
 
-def exceptions(since):
+def exceptions(since, side="client"):
     """Exceptions of the game's log since this time that go through the mod's code: {"exception, first line of ours": count}."""
-    path = os.path.join(TML, "tModLoader-Logs", "client.log")
+    path = os.path.join(TML, "tModLoader-Logs", side + ".log")
     if not os.path.exists(path) or os.path.getmtime(path) < since:
         return {}
     found = {}
@@ -82,6 +82,16 @@ def exceptions(since):
                     found[key] = found.get(key, 0) + 1
                     break
     return found
+
+
+def load_failure(since):
+    """Why a mod did not load, from the game's log; None while everything goes well."""
+    path = os.path.join(TML, "tModLoader-Logs", "client.log")
+    if not os.path.exists(path) or os.path.getmtime(path) < since:
+        return None
+    text = open(path, encoding="utf-8", errors="replace").read()
+    i = text.find("An error occurred while loading")
+    return " / ".join(line.strip() for line in text[i:i + 1500].splitlines() if "error" in line.lower() or "--->" in line)[:600] if i >= 0 else None
 
 
 def reader(conn, messages):
@@ -123,6 +133,9 @@ def play(scene_file, width):
             except socket.timeout:
                 if game.poll() is not None or time.time() - start > STARTUP_LIMIT:
                     return done, ["the game stopped or never loaded the mod: see " + log.name]
+                failure = load_failure(start)  # the game would show its error message and wait
+                if failure:
+                    return done, [failure]
         print(f"mod loaded ({time.time() - start:.0f} s)", flush=True)
         messages = queue.Queue(maxsize=30)
         threading.Thread(target=reader, args=(conn, messages), daemon=True).start()

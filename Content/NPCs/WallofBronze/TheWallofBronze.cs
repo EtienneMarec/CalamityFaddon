@@ -520,7 +520,7 @@ namespace CalamityFandom.Content.NPCs.WallofBronze
             for (int i = 0; i < n; i++)
                 Projectile.NewProjectile(NPC.GetSource_FromAI(), NPC.Center, dir.RotatedBy(MathHelper.Lerp(-0.3f, 0.3f, i / (float)(n - 1))) * 8f,
                     ModContent.ProjectileType<PlasmaLaser>(), TheWallofBronze.Proj(200, 300, 350, 400), 0f);
-            SoundEngine.PlaySound(SoundID.Item12, NPC.Center);
+            ServerSound.Play(SoundID.Item12, NPC.Center);
         }
     }
 

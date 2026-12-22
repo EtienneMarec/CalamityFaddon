@@ -1,4 +1,5 @@
 using System;
+using System.IO;
 using CalamityMod;
 using CalamityFandom.Content.Subworlds.TheVoid;
 using Microsoft.Xna.Framework;
@@ -18,7 +19,7 @@ namespace CalamityFandom.Content.NPCs.Secretary
     /// a pickaxe in The Void, anywhere (not walls), draws it at full speed; it also sees a lit player
     /// with no block between them and chases them.
     /// [choix] 24 segments; speed 16 toward a vibration, 13 when chasing; a "lit" player holds a torch or a
-    /// glowstick, has a light pet, or (outside a server) stands in bright light; lost from sight for 3 s: it
+    /// glowstick, has a light pet, or stands in bright light; lost from sight for 3 s: it
     /// stops; sight up to 90 tiles. Rare spawn throughout The Void except the Nest (0.015; 0.05 in The pure dark,
     /// "highest spawn rate"), only one at a time (VoidGlobalNPC).
     /// </summary>
@@ -74,7 +75,7 @@ namespace CalamityFandom.Content.NPCs.Secretary
             for (int i = 1; i <= Segments; i++)
             {
                 int type = i == Segments ? ModContent.NPCType<SecretaryTail>() : ModContent.NPCType<SecretaryBody>();
-                int segment = NPC.NewNPC(source, (int)NPC.Center.X, (int)NPC.Center.Y, type, NPC.whoAmI, previous, NPC.whoAmI, i);
+                int segment = NPC.NewNPC(source, (int)NPC.Center.X, (int)NPC.Center.Y, type, NPC.whoAmI, 0f, previous, NPC.whoAmI, i);
                 Main.npc[segment].realLife = NPC.whoAmI;
                 Main.npc[segment].netUpdate = true;
                 previous = segment;
@@ -91,15 +92,24 @@ namespace CalamityFandom.Content.NPCs.Secretary
             for (int i = 0; i < Player.MaxBuffs; i++)
                 if (p.buffTime[i] > 0 && Main.lightPet[p.buffType[i]])
                     return true;
-            if (Main.netMode != NetmodeID.Server)
-            {
-                Point c = p.Center.ToTileCoordinates();
-                return Lighting.Brightness(c.X, c.Y) > 0.45f;
-            }
-            return false;
+            return p.GetModPlayer<CarriedLight>().Bright;
         }
 
+        public override void SendExtraAI(BinaryWriter writer) => writer.WriteVector2(goal);
+
+        public override void ReceiveExtraAI(BinaryReader reader) => goal = reader.ReadVector2();
+
         public override void AI()
+        {
+            // The server chooses what it follows; the clients receive the state and the goal
+            if (Main.netMode != NetmodeID.MultiplayerClient)
+                Hunt();
+            else if (State == 2f && NPC.HasValidTarget)
+                goal = Main.player[NPC.target].Center;
+            Move();
+        }
+
+        private void Hunt()
         {
             // Visible prey: a lit player, in range, with no block between them and the head
             Player prey = null;
@@ -110,10 +120,7 @@ namespace CalamityFandom.Content.NPCs.Secretary
             if (prey != null)
             {
                 if (State != 2f)
-                {
-                    SoundEngine.PlaySound(SoundID.Roar, NPC.Center);
                     NPC.netUpdate = true;
-                }
                 State = 2f;
                 LostSight = 0f;
                 NPC.target = prey.whoAmI;
@@ -135,7 +142,13 @@ namespace CalamityFandom.Content.NPCs.Secretary
                 State = 1f;
                 NPC.netUpdate = true;
             }
+        }
 
+        private void Move()
+        {
+            if (State == 2f && NPC.localAI[0] != 2f)
+                SoundEngine.PlaySound(SoundID.Roar, NPC.Center);
+            NPC.localAI[0] = State;
             if (State == 0f)
             {
                 // Rest: almost motionless, it barely undulates
@@ -148,7 +161,13 @@ namespace CalamityFandom.Content.NPCs.Secretary
                 float speed = State == 1f ? 16f : 13f;
                 Vector2 to = goal - NPC.Center;
                 if (State == 1f && to.Length() < 48f)
-                    State = 0f;
+                {
+                    if (Main.netMode != NetmodeID.MultiplayerClient)
+                    {
+                        State = 0f;
+                        NPC.netUpdate = true;
+                    }
+                }
                 else
                 {
                     Vector2 want = to.SafeNormalize(Vector2.UnitY) * speed;
@@ -209,10 +228,10 @@ namespace CalamityFandom.Content.NPCs.Secretary
             NPC head = Main.npc[(int)NPC.ai[2]];
             if (!head.active || head.ModNPC is not SecretaryHead || !previous.active)
             {
-                NPC.life = 0;
-                NPC.active = false;
+                WormSegment.Lose(NPC);
                 return;
             }
+            WormSegment.Link(NPC, head);
             Vector2 toPrevious = previous.Center - NPC.Center;
             NPC.rotation = toPrevious.ToRotation();
             float gap = previous.ModNPC is SecretaryHead ? 100f : Spacing;
@@ -241,6 +260,36 @@ namespace CalamityFandom.Content.NPCs.Secretary
             base.SetDefaults();
             NPC.width = NPC.height = 70;
             NPC.damage = 100;
+        }
+    }
+
+    /// <summary>Bright light on the player: only their own screen knows it, so it is sent to the server (The Void only).</summary>
+    public class CarriedLight : ModPlayer
+    {
+        public bool Bright;
+
+        public override void PostUpdate()
+        {
+            if (Player.whoAmI != Main.myPlayer || Main.netMode == NetmodeID.Server || !TheVoid.Active || Main.GameUpdateCount % 10 != 0)
+                return;
+            Point c = Player.Center.ToTileCoordinates();
+            bool bright = Lighting.Brightness(c.X, c.Y) > 0.45f;
+            if (bright == Bright)
+                return;
+            Bright = bright;
+            if (Main.netMode != NetmodeID.MultiplayerClient)
+                return;
+            ModPacket packet = Mod.GetPacket();
+            packet.Write((byte)CalamityFandom.ExtraPacket.CarriesLight);
+            packet.Write(bright);
+            packet.Send();
+        }
+
+        public static void Receive(BinaryReader reader, int sender)
+        {
+            bool bright = reader.ReadBoolean();
+            if (Main.netMode == NetmodeID.Server)
+                Main.player[sender].GetModPlayer<CarriedLight>().Bright = bright;
         }
     }
 
