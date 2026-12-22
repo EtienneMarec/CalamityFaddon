@@ -2905,6 +2905,8 @@ Créer un personnage avec ce nom
 - [ ] Yald'xoroath : son icône sur la carte n'a plus de carré noir.
 - [ ] Sand Tortoise (désert) : on voit la tortue, plus deux barres brunes.
 - [ ] Gloomy Trident : la troisième attaque lance un tourbillon bleu nuit, plus un mur de briques qui tourne.
+- [ ] Devil of Vehemence : ses boules de feu, bombes, dards et crânes sont chacun une seule image animée (avant : une
+      colonne de 3 à 6 images). Pareil pour les orbes et les trous noir et blanc de Yald'xoroath, les tirs de Pandora.
 - [ ] P.G.D.R. : on entend le son de charge, et plus d'erreur dans le journal quand on tire.
 - [ ] Secretary (The Void) : la frapper fait un son, sans erreur.
 

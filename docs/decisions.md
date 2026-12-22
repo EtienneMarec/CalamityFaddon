@@ -6048,6 +6048,9 @@ deux modes sauf mention contraire. Tout ce qui suit est **[choix 22/12]**, à va
 - Taming : 30 Fallen Stars posées près de lui (15 en Calamity++), « consumed many universes ».
 - Pas fait : Metanova Ore, Metanova Slime, Ascended Astral Slime (cités, sans page ni image).
 - [technique] `Astral Blight` de l'infobox = Astral Infection de Calamity.
+- [technique 22/12] `Common/Systems/ProjectileFrames.cs` : 31 projectiles réutilisaient une image animée (Terraria ou Calamity)
+  sans dire combien d'étapes elle a, et affichaient toute la bande. Ils reçoivent le compte du projectile d'origine et
+  jouent l'animation (sauf éclats de givre et graines, dont les étapes sont des variantes). Vérifié par l'auto-test.
 - [technique 22/12] `tools/check_asset_paths.py` : un chemin de son ou d'image faux ne se voit pas à la compilation.
 
 ### Yald'xoroath (04/12, `Content/NPCs/Yaldxoroath/`)
