@@ -3027,6 +3027,10 @@ Commande : `/wikievent hydrabots` (surface, de nuit de préférence).
 - [ ] Sortir du désert : il devient nettement plus rapide et plus fort.
 - [ ] Le tuer : butin et message de victoire comme avant.
 
+## 256. Nuit du 21/12 (16) : vie des boss en Full Fandom
+
+- [ ] Full Fandom, Revengeance, seul : Yharon a 2 080 000 PV et le Great Sand Shark 140 000 (survoler le boss).
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (21/12) **Objets de Calamity cités sans page** (liens rouges les plus fréquents du wiki en ligne, venus des

@@ -2,6 +2,7 @@ using System;
 using System.Collections.Generic;
 using System.Text.Json;
 using CalamityFandom.Common.Config;
+using CalamityMod.Systems.Collections;
 using CalamityMod.Rarities;
 using Terraria;
 using Terraria.ModLoader;
@@ -43,10 +44,13 @@ namespace CalamityFandom.Common.WikiData
             /// <summary>Extreme gaps (> x5), applied only in Full Fandom mode.</summary>
             public Dictionary<string, ItemStats> FullItems { get; set; } = new();
             public Dictionary<string, NPCStats> FullNpcs { get; set; } = new();
+            /// <summary>Life in Normal, Expert and Revengeance, for the pages that give it: applied only in Full Fandom mode.</summary>
+            public Dictionary<string, int[]> FullLife { get; set; } = new();
         }
 
         public static Dictionary<string, ItemStats> Items { get; private set; } = new();
         public static Dictionary<string, NPCStats> NPCs { get; private set; } = new();
+        public static Dictionary<string, int[]> LifeByDifficulty { get; private set; } = new();
 
         /// <summary>
         /// Layers by mode: wiki stats, then extreme gaps (Full Fandom) or manual balancing from
@@ -58,6 +62,7 @@ namespace CalamityFandom.Common.WikiData
             var file = JsonSerializer.Deserialize<StatsFile>(Mod.GetFileBytes("WikiData/stats.json"), options);
             Items = file.Items;
             NPCs = file.Npcs;
+            LifeByDifficulty = FandomMode.IsFull ? file.FullLife : new();
             if (FandomMode.IsFull)
                 Overlay(file.FullItems, file.FullNpcs);
             if (FandomMode.IsPlus && Mod.FileExists("Balance/stats.json"))
@@ -97,6 +102,7 @@ namespace CalamityFandom.Common.WikiData
         {
             Items = new();
             NPCs = new();
+            LifeByDifficulty = new();
         }
 
         /// <summary>Wiki rarity (Terraria numbering extended by Calamity) to the in-game identifier.</summary>
@@ -165,6 +171,30 @@ namespace CalamityFandom.Common.WikiData
             lateInstantiation && entity.ModItem is { Mod.Name: "CalamityMod" } && WikiStats.Items.ContainsKey(entity.ModItem.Name);
 
         public override void SetDefaults(Item item) => WikiStats.Apply(item, WikiStats.Items[item.ModItem.Name]);
+    }
+
+    /// <summary>
+    /// Full Fandom: life of the page in Expert and Revengeance, instead of the Normal ratio on Calamity's own scaling (the Great Sand
+    /// Shark had 160,000 life in Expert for 120,000 on its page). Master: 1.5 times Expert, like the generated enemies.
+    /// </summary>
+    public class WikiLifeGlobalNPC : GlobalNPC
+    {
+        public override bool AppliesToEntity(NPC entity, bool lateInstantiation) =>
+            lateInstantiation && entity.ModNPC is { Mod.Name: "CalamityMod" } && WikiStats.LifeByDifficulty.ContainsKey(entity.ModNPC.Name);
+
+        public override void ApplyDifficultyAndPlayerScaling(NPC npc, int numPlayers, float balance, float bossAdjustment)
+        {
+            if (!Main.expertMode)
+                return;
+            int[] life = WikiStats.LifeByDifficulty[npc.ModNPC.Name];
+            double value = CalamityMod.World.CalamityWorld.revenge ? life[2] : life[1];
+            if (Main.masterMode)
+                value *= 1.5;
+            // Calamity's own rule: only bosses and their parts follow the number of players and its health setting
+            if (npc.boss || CalamityNPCSets.ScalesHealthLikeBoss[npc.type])
+                value *= balance * (1.0 + CalamityMod.CalamityServerConfig.Instance.BossHealthBoost * 0.01);
+            npc.lifeMax = Math.Max(1, (int)Math.Min(value, int.MaxValue / 2));
+        }
     }
 
     /// <summary>Applies the wiki's life/damage ratios and defense to Calamity NPCs.</summary>

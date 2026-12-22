@@ -70,7 +70,7 @@ check(parse_condition("(After defeating<br/>Golem)") == {"downed": ["golem"]}, "
 check(parse_condition("(When defeated in Space during Hardmode)") == {"downed": ["wall of flesh"], "biome": "space"},
       "condition : biome + Hardmode")
 check(parse_condition("(Always on first kill)") == {"firstKill": True}, "condition : premier kill")
-check(parse_condition("(After defeating The Starborn Moth)") is None, "condition : boss inconnu -> non appliquée")
+check(parse_condition("(After defeating Sodis)") is None, "condition : boss inconnu -> non appliquée")
 
 # --- éléments
 fields = {"element1": "Slash", "element2": "{{mode|Machine|}}"}

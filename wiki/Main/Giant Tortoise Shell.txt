@@ -4,7 +4,7 @@
 | type2 = Crafting material
 | tooltip =  10% decreased movement speed<br/>Enemies take damage when they hit you
 | sell = {{value|0|2|40}}
-| defense = 14
+| defense = {{mode|14|6}}
 | stack = 1
 | rare = 4
 | hardmode = yes

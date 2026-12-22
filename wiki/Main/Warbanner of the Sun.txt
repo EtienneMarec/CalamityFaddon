@@ -7,7 +7,7 @@
 | rare = 11
 | hardmode = yes
 | postml = yes
-| sell = {{value|0|22}}
+| sell = {{mode|{{value|0|22}}|{{value|0|24|0|0}}}}
 }}
 |{{item drops infobox
 |[[Profaned Guardians]]|1|10%

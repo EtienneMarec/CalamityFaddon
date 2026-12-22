@@ -3,7 +3,7 @@
 | tooltip = Summons two spirit swords to protect you
 | sell = {{value|0|0|80}}
 | rare = 3
-| defense = 5
+| defense = {{mode|5|0}}
 | stack = 1
 | buff = Gladiator Swords (buff) | bufflink = no
 | bufftip = The gladiator swords will protect you

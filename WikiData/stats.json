@@ -250,6 +250,7 @@
   },
   "AmbrosialAmpoule": {
    "page": "Ambrosial Ampoule.txt",
+   "defense": 0,
    "rare": 5,
    "value": 240000
   },
@@ -518,6 +519,7 @@
   },
   "Radiance": {
    "page": "Astral Arcanum.txt",
+   "defense": 0,
    "rare": 13,
    "value": 1300000
   },
@@ -1251,6 +1253,7 @@
   },
   "InfectedJewel": {
    "page": "Celestial Jewel.txt",
+   "defense": 0,
    "rare": 7,
    "value": 480000
   },
@@ -1545,6 +1548,7 @@
   },
   "CorrosiveSpine": {
    "page": "Corrosive Spine.txt",
+   "defense": 0,
    "rare": 5,
    "value": 360000
   },
@@ -1686,6 +1690,7 @@
   },
   "CrownJewel": {
    "page": "Crown Jewel.txt",
+   "defense": 0,
    "rare": 1,
    "value": 10000
   },
@@ -1880,6 +1885,7 @@
   },
   "DeepDiver": {
    "page": "Deep Diver.txt",
+   "defense": 0,
    "rare": 5,
    "value": 240000
   },
@@ -2653,6 +2659,7 @@
   },
   "FlameLickedShell": {
    "page": "Flame-Licked Shell.txt",
+   "defense": 0,
    "rare": 5,
    "value": 240000
   },
@@ -2990,6 +2997,7 @@
   },
   "GiantTortoiseShell": {
    "page": "Giant Tortoise Shell.txt",
+   "defense": 6,
    "rare": 4,
    "value": 120000
   },
@@ -3006,6 +3014,7 @@
   },
   "GladiatorsLocket": {
    "page": "Gladiator_s Locket.txt",
+   "defense": 0,
    "rare": 3,
    "value": 40000
   },
@@ -3697,6 +3706,7 @@
   },
   "LeviathanAmbergris": {
    "page": "Leviathan Ambergris.txt",
+   "defense": 0,
    "rare": 7,
    "value": 480000
   },
@@ -4869,6 +4879,7 @@
   },
   "Regenerator": {
    "page": "Regenator.txt",
+   "defense": 0,
    "rare": 7,
    "value": 480000
   },
@@ -6179,6 +6190,7 @@
   "WildfireBloom": {
    "page": "Terra Flameburster.txt",
    "damage": 43,
+   "useAnimation": 8,
    "rare": 8,
    "value": 800000
   },
@@ -6367,6 +6379,7 @@
   },
   "TheSponge": {
    "page": "The Sponge.txt",
+   "defense": 0,
    "rare": 14,
    "value": 1400000
   },
@@ -6687,6 +6700,7 @@
   },
   "UrsaSergeant": {
    "page": "Ursa Sergeant.txt",
+   "defense": 0,
    "rare": 4,
    "value": 120000
   },
@@ -10093,5 +10107,567 @@
    "page": "Storm Weaver.txt",
    "lifeRatio": 1.0006
   }
+ },
+ "fullLife": {
+  "PrimordialWyrmHead": [
+   2012500,
+   3220000,
+   3864000
+  ],
+  "AeroSlime": [
+   50,
+   100,
+   100
+  ],
+  "CloudElemental": [
+   10000,
+   15000,
+   15000
+  ],
+  "AnthozoanCrab": [
+   920,
+   1840,
+   1840
+  ],
+  "AquaticAberration": [
+   3600,
+   7200,
+   7200
+  ],
+  "AquaticScourgeHead": [
+   77000,
+   123200,
+   147200
+  ],
+  "AquaticUrchin": [
+   50,
+   110,
+   110
+  ],
+  "AuroraSpirit": [
+   50,
+   100,
+   100
+  ],
+  "BelchingCoral": [
+   1000,
+   2000,
+   2000
+  ],
+  "BlindedAngler": [
+   750,
+   1500,
+   1500
+  ],
+  "Bloatfish": [
+   7200,
+   14400,
+   14400
+  ],
+  "BloomSlime": [
+   1000,
+   2000,
+   2000
+  ],
+  "BobbitWormHead": [
+   6000,
+   12000,
+   12000
+  ],
+  "Bohldohr": [
+   300,
+   600,
+   600
+  ],
+  "BoxJellyfish": [
+   90,
+   180,
+   180
+  ],
+  "CannonballJellyfish": [
+   10000,
+   14000,
+   14000
+  ],
+  "CeaselessVoid": [
+   64400,
+   103040,
+   123648
+  ],
+  "ChaoticPuffer": [
+   5625,
+   11250,
+   11250
+  ],
+  "Cnidrion": [
+   280,
+   560,
+   560
+  ],
+  "ColossalSquid": [
+   220000,
+   440000,
+   440000
+  ],
+  "CorruptSlimeSpawn": [
+   160,
+   320,
+   320
+  ],
+  "Crabulon": [
+   3350,
+   5360,
+   6400
+  ],
+  "CrimsonSlimeSpawn": [
+   110,
+   220,
+   220
+  ],
+  "CryoSlime": [
+   120,
+   240,
+   240
+  ],
+  "Cryogen": [
+   30000,
+   48000,
+   57600
+  ],
+  "Cryon": [
+   300,
+   600,
+   600
+  ],
+  "Cuttlefish": [
+   110,
+   220,
+   220
+  ],
+  "DesertScourgeHead": [
+   350000,
+   600000,
+   850000
+  ],
+  "DevilFish": [
+   400,
+   800,
+   800
+  ],
+  "DevilFishAlt": [
+   400,
+   800,
+   800
+  ],
+  "EarthElemental": [
+   3800,
+   7600,
+   7600
+  ],
+  "EidolonWyrmHead": [
+   160000,
+   320000,
+   320000
+  ],
+  "Sulflounder": [
+   40,
+   80,
+   80
+  ],
+  "Frogfish": [
+   80,
+   160,
+   160
+  ],
+  "GammaSlime": [
+   5060,
+   10120,
+   10120
+  ],
+  "GiantSquid": [
+   800,
+   1600,
+   1600
+  ],
+  "Gnasher": [
+   35,
+   70,
+   70
+  ],
+  "GreatSandShark": [
+   100000,
+   120000,
+   140000
+  ],
+  "GulperEelHead": [
+   48000,
+   96000,
+   96000
+  ],
+  "HeatSpirit": [
+   50,
+   100,
+   100
+  ],
+  "IceClasper": [
+   600,
+   1200,
+   1200
+  ],
+  "IrradiatedSlime": [
+   220,
+   440,
+   440
+  ],
+  "Yharon": [
+   1085000,
+   1736000,
+   2080000
+  ],
+  "Laserfish": [
+   480,
+   960,
+   960
+  ],
+  "LuminousCorvina": [
+   800,
+   1600,
+   1600
+  ],
+  "MantisShrimp": [
+   30,
+   60,
+   60
+  ],
+  "Mauler": [
+   165000,
+   330000,
+   330000
+  ],
+  "Melter": [
+   500,
+   1000,
+   1000
+  ],
+  "MirageJelly": [
+   6000,
+   12000,
+   12000
+  ],
+  "MorayEel": [
+   360,
+   720,
+   720
+  ],
+  "OarfishHead": [
+   4000,
+   8000,
+   8000
+  ],
+  "PerennialSlime": [
+   150,
+   300,
+   300
+  ],
+  "PestilentSlime": [
+   350,
+   700,
+   700
+  ],
+  "PlaguebringerMiniboss": [
+   3000,
+   6000,
+   6000
+  ],
+  "Plagueshell": [
+   800,
+   1600,
+   1600
+  ],
+  "Providence": [
+   312500,
+   500000,
+   600000
+  ],
+  "ReaperShark": [
+   190000,
+   380000,
+   380000
+  ],
+  "Rotdog": [
+   60,
+   120,
+   120
+  ],
+  "ScornEater": [
+   9000,
+   18000,
+   18000
+  ],
+  "SeaFloaty": [
+   50,
+   100,
+   100
+  ],
+  "SeaSerpent1": [
+   3000,
+   6000,
+   6000
+  ],
+  "SepulcherHead": [
+   300000,
+   345000,
+   345000
+  ],
+  "ShockstormShuttle": [
+   150,
+   300,
+   300
+  ],
+  "Signus": [
+   297000,
+   475200,
+   570240
+  ],
+  "StormWeaverHead": [
+   825500,
+   1320800,
+   1320800
+  ],
+  "Stormlion": [
+   80,
+   160,
+   160
+  ],
+  "Sunskater": [
+   100,
+   200,
+   200
+  ],
+  "SupremeCalamitas": [
+   900000,
+   1600000,
+   1840000
+  ],
+  "DraconicSwarmer": [
+   3375,
+   6750,
+   9500
+  ],
+  "WildBumblebirb": [
+   3375,
+   6750,
+   9500
+  ],
+  "DevourerofGodsHead": [
+   888750,
+   1422000,
+   1706400
+  ],
+  "HiveMind": [
+   7800,
+   12480,
+   14976
+  ],
+  "Dragonfolly": [
+   158500,
+   253600,
+   304000
+  ],
+  "OldDuke": [
+   412500,
+   660000,
+   792000
+  ],
+  "PlaguebringerGoliath": [
+   88750,
+   142000,
+   170400
+  ],
+  "ToxicMinnow": [
+   240,
+   480,
+   480
+  ],
+  "Trasher": [
+   200,
+   400,
+   400
+  ],
+  "Viperfish": [
+   320,
+   640,
+   640
+  ],
+  "Viruling": [
+   400,
+   800,
+   800
+  ],
+  "WulfrumDrone": [
+   21,
+   42,
+   42
+  ],
+  "WulfrumGyrator": [
+   18,
+   36,
+   36
+  ],
+  "WulfrumHovercraft": [
+   20,
+   40,
+   40
+  ],
+  "WulfrumAmplifier": [
+   92,
+   184,
+   184
+  ],
+  "WulfrumRover": [
+   32,
+   64,
+   64
+  ],
+  "EidolonWyrmBody": [
+   160000,
+   320000,
+   320000
+  ],
+  "EidolonWyrmBodyAlt": [
+   160000,
+   320000,
+   320000
+  ],
+  "EidolonWyrmTail": [
+   160000,
+   320000,
+   320000
+  ],
+  "GulperEelBody": [
+   48000,
+   96000,
+   96000
+  ],
+  "GulperEelBodyAlt": [
+   48000,
+   96000,
+   96000
+  ],
+  "GulperEelTail": [
+   48000,
+   96000,
+   96000
+  ],
+  "OarfishBody": [
+   4000,
+   8000,
+   8000
+  ],
+  "OarfishTail": [
+   4000,
+   8000,
+   8000
+  ],
+  "AquaticScourgeBody": [
+   77000,
+   123200,
+   147200
+  ],
+  "AquaticScourgeBodyAlt": [
+   77000,
+   123200,
+   147200
+  ],
+  "AquaticScourgeTail": [
+   77000,
+   123200,
+   147200
+  ],
+  "DesertScourgeBody": [
+   350000,
+   600000,
+   850000
+  ],
+  "DesertScourgeTail": [
+   350000,
+   600000,
+   850000
+  ],
+  "DevourerofGodsBody": [
+   888750,
+   1422000,
+   1706400
+  ],
+  "DevourerofGodsTail": [
+   888750,
+   1422000,
+   1706400
+  ],
+  "PrimordialWyrmBody": [
+   2012500,
+   3220000,
+   3864000
+  ],
+  "PrimordialWyrmBodyAlt": [
+   2012500,
+   3220000,
+   3864000
+  ],
+  "PrimordialWyrmTail": [
+   2012500,
+   3220000,
+   3864000
+  ],
+  "StormWeaverBody": [
+   825500,
+   1320800,
+   1320800
+  ],
+  "StormWeaverTail": [
+   825500,
+   1320800,
+   1320800
+  ],
+  "SeaSerpent2": [
+   3000,
+   6000,
+   6000
+  ],
+  "SeaSerpent3": [
+   3000,
+   6000,
+   6000
+  ],
+  "SeaSerpent4": [
+   3000,
+   6000,
+   6000
+  ],
+  "SeaSerpent5": [
+   3000,
+   6000,
+   6000
+  ],
+  "SepulcherArm": [
+   300000,
+   345000,
+   345000
+  ],
+  "SepulcherBody": [
+   300000,
+   345000,
+   345000
+  ],
+  "SepulcherBodyEnergyBall": [
+   300000,
+   345000,
+   345000
+  ],
+  "SepulcherTail": [
+   300000,
+   345000,
+   345000
+  ]
  }
 }

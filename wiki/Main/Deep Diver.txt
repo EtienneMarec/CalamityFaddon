@@ -1,7 +1,7 @@
 {{infobox wrapper
 |{{item infobox
 | type = Covering
-| defense = 8
+| defense = {{mode|8|0}}
 | tooltip = 15% increased damage, movement speed and +15 defense while underwater<br/>While underwater you gain the ability to dash great distances
 | stack = 1
 | rare = 5

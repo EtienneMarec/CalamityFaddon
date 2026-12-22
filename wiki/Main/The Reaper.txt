@@ -3,13 +3,13 @@
 | type = Weapon
 | auto = yes
 | damagetype = Rogue
-| damage = 122
+| damage = {{mode|122|1420}}
 | knockback = 4
 | velocity = 20
 | rare = 13
 | tooltip = Slice ‘n dice<br/>Stealth strikes throw four at once
-| sell = {{value|0|26}}
-| use = 21
+| sell = {{mode|{{value|0|26}}|{{value|0|35|0|0}}}}
+| use = {{mode|21|50}}
 | stack = 1
 | hardmode = yes
 | postml = yes

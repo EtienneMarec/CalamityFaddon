@@ -1,7 +1,7 @@
 {{infobox wrapper
 |{{item infobox
 | type = Covering
-| defense = 10
+| defense = {{mode|10|0}}
 | tooltip = Reduces max HP by 50% but greatly improves life regeneration
 | stack = 1
 | rare = 7

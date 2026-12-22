@@ -5,7 +5,7 @@
 | rare = 1
 | sell = {{value|0|0|20}}
 | stack = 1
-| defense = 5
+| defense = {{mode|5|0}}
 }}
 |{{item drops infobox
 | [[King Slime]]|1|10%

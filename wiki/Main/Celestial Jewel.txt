@@ -2,7 +2,7 @@
 | type = Covering
 | type2 = Crafting material
 | stack = 1
-| defense = 8
+| defense = {{mode|8|0}}
 | tooltip = Boosts life regen even while under the effects of a damaging debuff<br/>While under the effects of a damaging debuff you will gain 11 defense<br/>Press {{key|Astral Teleport}} to teleport to a random location while no bosses are alive
 | rare = 7
 | sell = {{value|0|9|60}}

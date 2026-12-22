@@ -1,7 +1,7 @@
 {{item infobox
 | type = Covering
 | tooltip = You emit light<br/>7% increased damage reduction and increased life regen<br/>Freeze, chill, and frostburn immunity
-| defense = 6
+| defense = {{mode|6|0}}
 | rare = 5
 | sell = {{value|0|4|80}}
 | stack = 1

@@ -241,7 +241,6 @@ Places named as the home of enemies or bosses, without a page of their own:
 * [[Archivist]]
 * [[Astrum Deus Probe]]
 * [[Brimstone Elemental (Town NPC)]]
-* [[Collector]]
 * [[Crazed Mechanic]]
 * [[Detonating Flame]]
 * [[Devourer Spawn]]
@@ -574,7 +573,6 @@ Enemies named by the wiki, whose sprite was uploaded to the Fandom wiki, but wit
 * [[Draedon Power Pie]]
 * [[Edgeterrence]]
 * [[Effigies]]
-* [[Emergency Door]]
 * [[Enchanted Tumor]]
 * [[Field Generator]]
 * [[Fishing poles]]
@@ -799,6 +797,7 @@ Grouped by the page that names them.
 * [[Starmada]] : Starfury (projectile)
 * [[Sulphurous Sea]] : Pink Jellyfish (bait)
 * [[Summoning items]] : Burning Brand
+* [[Supernova/Crafting tree]] : Lemon 'nade
 * [[Template:Argentum]] : Argentum Chestplate
 * [[Template:Ashes of Annihilation]] : Rogue's Lootbox
 * [[Template:Ctota]] : Calamity: Tales of the Aquatic
@@ -894,7 +893,6 @@ Pages whose content the mod makes, except for the parts marked like {{Todo|this}
 * [[Mechanical Horde]]
 * [[Microcell Cut]]
 * [[Midas' Handshake]]
-* [[Noxcalibur]]
 * [[Ogswarm]]
 * [[Plagued Jungle]]
 * [[Planetarium]]

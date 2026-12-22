@@ -4,7 +4,7 @@
 | sell = {{value|0|2|40}}
 | rare = 4
 | stack = 1
-| defense = 20
+| defense = {{mode|20|0}}
 | hardmode = yes
 }}
 

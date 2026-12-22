@@ -185,6 +185,12 @@ Une page corrigée ou créée l'est directement dans `wiki/` (notre wiki, `docs/
 - **[technique]** Segments de ver et variantes qui reprennent le nom d'un autre PNJ (`GetText("NPCs.XHead.DisplayName")`) :
   même ratio de vie que lui. Sans ça, la tête du Desert Scourge s'aligne sur la vie du segment suivant (5 000 PV sur
   350 000 en jeu, passe 1.6). Concerne aussi Aquatic Scourge, Devourer of Gods, Storm Weaver (Full Fandom), Profaned Energy.
+- **[choix 22/12]** Full Fandom : quand la page donne la vie en Expert et en Revengeance (`{{dv}}`), c'est elle qui compte, pas l'échelle de
+  Calamity (`fullLife` de `WikiData/stats.json`, `WikiLifeGlobalNPC`). 113 PNJ. Exemples en Revengeance : Yharon 2 080 000 (avant 2 708 160), Great Sand
+  Shark 140 000 (191 305), Supreme Calamitas 1 840 000 (2 208 000). Une valeur absente reprend la précédente ; Master = 1,5 fois l'Expert ; les segments
+  suivent la tête. Joueurs multiples et réglage de vie des boss de Calamity : gardés. **Calamity++ ne change pas** (à trancher).
+- **[technique 22/12]** 22 pages montrent maintenant les deux valeurs (`{{mode}}`) quand la règle « valeurs 2022 » laisse Calamity++ sur celle de
+  Calamity (défense de 14 accessoires, The Reaper, Vermillion Angel, Virid Vangar...). Rien ne change en jeu.
 - **[technique 22/12]** `tools/check_infoboxes.py` compare les infobox aux vraies valeurs du jeu (exportées par l'auto-test).
   Corrigé grâce à lui :
   - **PV des boss sans dégâts de contact** (Empyreon, Mirage Mallah, The Starborn Moth, Bizhaarim, Hypnos) : Terraria ne met

@@ -1,7 +1,7 @@
 {{item infobox
 | type = Covering
 | image = The_Sponge.gif
-| defense = 20
+| defense = {{mode|20|0}}
 | tooltip = 15% increased damage reduction<br/>+30 max life and mana<br/>5% increased movement and jump speed<br/>Standing still boosts life and mana regen<br/>Increased defense, movement speed and damage reduction while submerged in liquid<br/>Enemies take damage when they hit you<br/>You emit a cloud of mushroom spores and sparks when you are hit<br/>2% reduced stealth costs<br/>6.25% of the damage from enemy attacks is absorbed and converted into healing<br/>Increased healing as health lowers<br/>Dying revives you inside of an encumbering shell for 3 seconds with a 1 minute cooldown<br/>Generates an energy shield over 1 minute that takes one hit
 | rare = 14
 | sell = {{value|0|28}}

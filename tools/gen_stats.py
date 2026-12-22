@@ -39,6 +39,17 @@ def clean(raw):
     return re.sub(r"<!--.*?-->", "", raw or "", flags=re.S).strip()
 
 
+def life_levels(raw):
+    """Vie en Normal, Expert et Revengeance (Death comprise), si la page en donne au moins deux ; la dernière vaut pour la suite."""
+    m = DV.match(clean(raw))
+    if not m:
+        return None
+    out = [number(p) for p in m.group(1).split("|") if p.strip()]
+    if len(out) < 2 or None in out:
+        return None
+    return [int(v) for v in (out + [out[-1]] * 2)[:3]]
+
+
 def number(raw):
     """Valeur nette (mode normal pour {{dv}}), sinon None."""
     v = clean(raw)
@@ -139,7 +150,7 @@ def main():
     old_texts = sources_at(BASELINE, [path for _, path in old_classes.values()])
     old_name = {r["new"]: r["old"] for r in load_renames() if r["new"] != r["old"]}  # classe renommée depuis
 
-    items, npcs, full_items, full_npcs = {}, {}, {}, {}
+    items, npcs, full_items, full_npcs, full_life = {}, {}, {}, {}, {}
     era, pending, decided, unverified, explicit = [], [], [], [], []
     full_only_fields = []  # champs « Full Fandom seulement » par règle : à écrire en {{mode}} (tools/apply_modes.py)
 
@@ -237,6 +248,9 @@ def main():
             elif kind == "ModNPC":
                 code = npc_code(text)
                 old = npc_code(old_text) if old_text else {}
+                by_level = life_levels(pick_mode(raw_fields.get("life"), "fandom"))
+                if by_level:
+                    full_life[cls] = by_level
                 for k in ("life", "damage"):
                     w, c = number(f.get(k)), code.get(k)
                     if has_mode(raw_fields.get(k)) and w is not None and c:
@@ -264,7 +278,7 @@ def main():
     # Segments de ver (et variantes) qui reprennent le nom d'un autre PNJ (GetText("NPCs.XHead.DisplayName")) : même
     # ratio de vie que lui. Sinon le corps garde sa vie d'origine et la tête, qui s'aligne sur le segment suivant,
     # apparaît avec 5 000 PV sur 350 000 (Desert Scourge, passe 1.6).
-    shares_name = {}
+    shares_name, code_life = {}, {}
     for cls, (path, kind) in classes.items():
         if kind != "ModNPC":
             continue
@@ -272,11 +286,21 @@ def main():
         m = re.search(r'GetText\("NPCs\.(\w+)\.DisplayName"\)', text)
         if m and m.group(1) != cls:
             shares_name[cls] = m.group(1)
+            code_life[cls] = npc_code(text)["life"]
     for layer in (npcs, full_npcs):
         for cls, owner in shares_name.items():
             ratio = layer.get(owner, {}).get("lifeRatio")
             if ratio is not None and "lifeRatio" not in layer.get(cls, {}):
                 layer.setdefault(cls, {"page": layer[owner]["page"]})["lifeRatio"] = ratio
+
+    for cls, owner in shares_name.items():
+        # Un segment dont le code donne presque la même vie que la tête la suit ; une variante avec sa propre vie la garde
+        path = classes.get(owner, (None,))[0]
+        if owner not in full_life or not path or not re.search(r"Body|Tail|Arm|Segment|Serpent\d", cls):
+            continue
+        head = npc_code(open(os.path.join(ROOT, path), encoding="utf-8-sig", errors="replace").read())["life"]
+        if code_life[cls] == head or code_life[cls] and head and abs(code_life[cls] / head - 1) <= 0.3:
+            full_life.setdefault(cls, full_life[owner])
 
     with open(os.path.join(ROOT, "data", "stats_full_only.json"), "w", encoding="utf-8") as fh:
         json.dump(full_only_fields, fh, ensure_ascii=False, indent=0)
@@ -284,7 +308,7 @@ def main():
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     with open(OUT, "w", encoding="utf-8") as fh:
         json.dump({"_generated_by": "tools/gen_stats.py", "items": items, "npcs": npcs,
-                   "fullItems": full_items, "fullNpcs": full_npcs}, fh, indent=1, ensure_ascii=False)
+                   "fullItems": full_items, "fullNpcs": full_npcs, "fullLife": full_life}, fh, indent=1, ensure_ascii=False)
 
     def fmt(v):
         return "-" if v is None else f"{v:g}"

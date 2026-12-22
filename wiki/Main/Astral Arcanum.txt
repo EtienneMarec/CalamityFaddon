@@ -3,7 +3,7 @@
 | type = Covering
 | tooltip = Provides immunity to the astral infection debuff<br/>Boosts life regen even while under the effects of a damaging debuff<br/>While under the effects of a damaging debuff you will gain 15 defense<br/>Press {{key|Astral Arcanum UI Toggle}} to toggle teleportation UI while no bosses are alive
 | stack = 1
-| defense = 12
+| defense = {{mode|12|0}}
 | rare = 13
 | sell = {{value|0|26}}
 | hardmode = yes

@@ -696,6 +696,7 @@ namespace CalamityFandom.Common.Debug
             bool full = FandomMode.IsFull;
             // Extreme gap validated by the user: in all modes
             WikiStats.NPCs.TryGetValue("DesertScourgeHead", out var scourge);
+            Expect(WikiStats.LifeByDifficulty.ContainsKey("GreatSandShark") == Config.FandomMode.IsFull, "vie par difficulté : Full Fandom seulement");
             Expect(scourge?.LifeRatio == 87.5f, $"vie du Desert Scourge (x87,5 dans tous les modes) : {scourge?.LifeRatio}");
             // Value that is only Calamity 2.0.1.005's: Full Fandom only
             WikiStats.Items.TryGetValue("Starfleet", out var starfleet);

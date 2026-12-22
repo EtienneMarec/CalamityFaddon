@@ -5,7 +5,7 @@
 | type3 = Crafting material
 | stack = 1
 | auto = yes
-| hammer = 70
+| hammer = {{mode|70|0}}
 | damagetype = melee
 | damage = {{mode|36|48}}
 | knockback = {{mode|5.25|7.25}}

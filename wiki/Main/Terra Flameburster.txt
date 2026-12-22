@@ -4,7 +4,7 @@
 | tooltip = 80% chance to not consume gel
 | damagetype = ranged
 | damage = 43
-| use = 15
+| use = {{mode|15|8}}
 | knockback = 3.25
 | rare = 8
 | sell = {{value|0|16}}

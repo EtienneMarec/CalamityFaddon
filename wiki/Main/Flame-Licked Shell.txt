@@ -1,7 +1,7 @@
 {{infobox wrapper
 |{{item infobox
 | type = Covering
-| defense = 36
+| defense = {{mode|36|0}}
 | tooltip = 35% decreased movement speed<br/>Enemies take damage when they hit you<br/>You move faster and lose 18 defense for 3 seconds if you take damage<br/>Temporary immunity to lava
 | stack = 1
 | rare = 5
