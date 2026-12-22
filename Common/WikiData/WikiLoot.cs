@@ -317,6 +317,9 @@ namespace CalamityFandom.Common.WikiData
                 MissingItems.TryGetValue(drop.Item, out int n);
                 MissingItems[drop.Item] = n + 1;
             }
+            // Item without a page (Calamity++ only): FullFandomHiding has already run when this loot is added
+            else if (FandomMode.IsFull && Modes.FullFandomHiding.PlusOnlyItems.Contains(item))
+                return -1;
             return item;
         }
 
