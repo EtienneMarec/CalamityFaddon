@@ -8768,6 +8768,14 @@
      "chanceExpert": 0.2162,
      "group": 1,
      "groupAlways": true
+    },
+    {
+     "item": "Primordial Ore",
+     "min": 10,
+     "max": 26,
+     "chance": 1.0,
+     "itemPage": "Primordial Ore.txt",
+     "note": "(When killed with any weapon crafted with [[Miracle Matter]])"
     }
    ]
   },
@@ -13625,6 +13633,20 @@
      "chance": 0.2,
      "itemPage": "Ancient Bone Dust.txt",
      "chanceExpert": 0.3333
+    },
+    {
+     "item": "Waraxe",
+     "min": 1,
+     "max": 1,
+     "chance": 0.05,
+     "itemPage": "Waraxe.txt",
+     "chanceExpert": 0.0667,
+     "note": "([[Pre-Hardmode]] only)",
+     "condition": {
+      "preHardmode": true,
+      "keep": true
+     },
+     "conditionText": "Pre-Hardmode only"
     }
    ],
    "itemPagesOnly": true
@@ -13640,6 +13662,20 @@
      "chance": 0.2,
      "itemPage": "Ancient Bone Dust.txt",
      "chanceExpert": 0.3333
+    },
+    {
+     "item": "Waraxe",
+     "min": 1,
+     "max": 1,
+     "chance": 0.05,
+     "itemPage": "Waraxe.txt",
+     "chanceExpert": 0.0667,
+     "note": "([[Pre-Hardmode]] only)",
+     "condition": {
+      "preHardmode": true,
+      "keep": true
+     },
+     "conditionText": "Pre-Hardmode only"
     }
    ],
    "itemPagesOnly": true
@@ -13655,6 +13691,20 @@
      "chance": 0.2,
      "itemPage": "Ancient Bone Dust.txt",
      "chanceExpert": 0.3333
+    },
+    {
+     "item": "Waraxe",
+     "min": 1,
+     "max": 1,
+     "chance": 0.05,
+     "itemPage": "Waraxe.txt",
+     "chanceExpert": 0.0667,
+     "note": "([[Pre-Hardmode]] only)",
+     "condition": {
+      "preHardmode": true,
+      "keep": true
+     },
+     "conditionText": "Pre-Hardmode only"
     }
    ],
    "itemPagesOnly": true
@@ -13670,6 +13720,20 @@
      "chance": 0.2,
      "itemPage": "Ancient Bone Dust.txt",
      "chanceExpert": 0.3333
+    },
+    {
+     "item": "Waraxe",
+     "min": 1,
+     "max": 1,
+     "chance": 0.05,
+     "itemPage": "Waraxe.txt",
+     "chanceExpert": 0.0667,
+     "note": "([[Pre-Hardmode]] only)",
+     "condition": {
+      "preHardmode": true,
+      "keep": true
+     },
+     "conditionText": "Pre-Hardmode only"
     }
    ],
    "itemPagesOnly": true
@@ -14238,6 +14302,41 @@
    ],
    "itemPagesOnly": true
   },
+  "Banana Clown": {
+   "page": null,
+   "boss": false,
+   "drops": [
+    {
+     "item": "Banana Clown Mask",
+     "min": 1,
+     "max": 1,
+     "chance": 0.33,
+     "itemPage": "Banana Clown armor.txt"
+    },
+    {
+     "item": "Banana Clown Sleeves",
+     "min": 1,
+     "max": 1,
+     "chance": 0.33,
+     "itemPage": "Banana Clown armor.txt"
+    },
+    {
+     "item": "Banana Clown Pants",
+     "min": 1,
+     "max": 1,
+     "chance": 0.33,
+     "itemPage": "Banana Clown armor.txt"
+    },
+    {
+     "item": "Banana Clown Boots",
+     "min": 1,
+     "max": 1,
+     "chance": 0.33,
+     "itemPage": "Banana Clown armor.txt"
+    }
+   ],
+   "itemPagesOnly": true
+  },
   "Derpling": {
    "page": null,
    "boss": false,
@@ -14518,6 +14617,19 @@
      "chanceExpert": 0.5
     },
     {
+     "item": "Fleshy Geode",
+     "min": 1,
+     "max": 1,
+     "chance": 1.0,
+     "itemPage": "Fleshy Geode.txt",
+     "note": "(Before defeating [[Providence]])",
+     "condition": {
+      "notDowned": "providence",
+      "keep": true
+     },
+     "conditionText": "Before defeating Providence"
+    },
+    {
      "item": "Hematemesis",
      "min": 1,
      "max": 1,
@@ -14535,6 +14647,21 @@
       "difficulty": "revengeance"
      },
      "conditionText": "Revengeance"
+    },
+    {
+     "item": "Necromantic Geode",
+     "min": 1,
+     "max": 1,
+     "chance": 1.0,
+     "itemPage": "Necromantic Geode.txt",
+     "note": "(After defeating [[Providence]])",
+     "condition": {
+      "downed": [
+       "providence"
+      ],
+      "keep": true
+     },
+     "conditionText": "After defeating Providence"
     },
     {
      "item": "Realm Ravager",
@@ -14993,6 +15120,28 @@
      "max": 1,
      "chance": 0.15,
      "itemPage": "Cheese.txt"
+    }
+   ],
+   "itemPagesOnly": true
+  },
+  "Clothier": {
+   "page": null,
+   "boss": false,
+   "drops": [
+    {
+     "item": "Clothier's Wrath",
+     "min": 1,
+     "max": 1,
+     "chance": 1.0,
+     "itemPage": "Clothier_s Wrath.txt",
+     "note": "(In [[Hardmode]])",
+     "condition": {
+      "downed": [
+       "wall of flesh"
+      ],
+      "keep": true
+     },
+     "conditionText": "In Hardmode"
     }
    ],
    "itemPagesOnly": true
@@ -16007,6 +16156,110 @@
    ],
    "itemPagesOnly": true
   },
+  "Hornet": {
+   "page": null,
+   "boss": false,
+   "drops": [
+    {
+     "item": "Essence of Babil",
+     "min": 1,
+     "max": 1,
+     "chance": 0.25,
+     "itemPage": "Essence of Babil.txt",
+     "note": "(in [[Hardmode]])",
+     "condition": {
+      "downed": [
+       "wall of flesh"
+      ],
+      "keep": true
+     },
+     "conditionText": "in Hardmode"
+    }
+   ],
+   "itemPagesOnly": true
+  },
+  "Jungle Slime": {
+   "page": null,
+   "boss": false,
+   "drops": [
+    {
+     "item": "Essence of Babil",
+     "min": 1,
+     "max": 1,
+     "chance": 0.25,
+     "itemPage": "Essence of Babil.txt",
+     "note": "(in [[Hardmode]])",
+     "condition": {
+      "downed": [
+       "wall of flesh"
+      ],
+      "keep": true
+     },
+     "conditionText": "in Hardmode"
+    }
+   ],
+   "itemPagesOnly": true
+  },
+  "Spiked Jungle Slime": {
+   "page": null,
+   "boss": false,
+   "drops": [
+    {
+     "item": "Essence of Babil",
+     "min": 1,
+     "max": 1,
+     "chance": 0.25,
+     "itemPage": "Essence of Babil.txt",
+     "note": "(in [[Hardmode]])",
+     "condition": {
+      "downed": [
+       "wall of flesh"
+      ],
+      "keep": true
+     },
+     "conditionText": "in Hardmode"
+    },
+    {
+     "item": "Murky Paste",
+     "min": 1,
+     "max": 1,
+     "chance": 0.25,
+     "itemPage": "Murky Paste.txt",
+     "chanceExpert": 0.3333
+    }
+   ],
+   "itemPagesOnly": true
+  },
+  "Man Eater": {
+   "page": null,
+   "boss": false,
+   "drops": [
+    {
+     "item": "Essence of Babil",
+     "min": 1,
+     "max": 1,
+     "chance": 0.25,
+     "itemPage": "Essence of Babil.txt",
+     "note": "(in [[Hardmode]])",
+     "condition": {
+      "downed": [
+       "wall of flesh"
+      ],
+      "keep": true
+     },
+     "conditionText": "in Hardmode"
+    },
+    {
+     "item": "Maneater Bulb",
+     "min": 1,
+     "max": 1,
+     "chance": 0.33,
+     "itemPage": "Maneater Bulb.txt",
+     "chanceExpert": 0.5
+    }
+   ],
+   "itemPagesOnly": true
+  },
   "Ice Tortoise": {
    "page": null,
    "boss": false,
@@ -16062,6 +16315,50 @@
      "max": 2,
      "chance": 1.0,
      "itemPage": "Essence of Eleum.txt"
+    }
+   ],
+   "itemPagesOnly": true
+  },
+  "Angry Bones": {
+   "page": null,
+   "boss": false,
+   "drops": [
+    {
+     "item": "Essence of Rend",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333,
+     "itemPage": "Essence of Rend.txt",
+     "note": "(in [[Hardmode]])",
+     "condition": {
+      "downed": [
+       "wall of flesh"
+      ],
+      "keep": true
+     },
+     "conditionText": "in Hardmode"
+    }
+   ],
+   "itemPagesOnly": true
+  },
+  "Dungeon Slime": {
+   "page": null,
+   "boss": false,
+   "drops": [
+    {
+     "item": "Essence of Rend",
+     "min": 1,
+     "max": 1,
+     "chance": 0.3333,
+     "itemPage": "Essence of Rend.txt",
+     "note": "(in [[Hardmode]])",
+     "condition": {
+      "downed": [
+       "wall of flesh"
+      ],
+      "keep": true
+     },
+     "conditionText": "in Hardmode"
     }
    ],
    "itemPagesOnly": true
@@ -16236,6 +16533,14 @@
      "max": 1,
      "chance": 0.005,
      "itemPage": "Oil Bottle.txt"
+    },
+    {
+     "item": "Soma Prime",
+     "min": 1,
+     "max": 1,
+     "chance": 0.005,
+     "itemPage": "Soma Prime.txt",
+     "note": "(Post-[[The Fabricational Quartet]]/[[Supreme Calamitas]])"
     }
    ],
    "itemPagesOnly": true
@@ -16403,6 +16708,30 @@
    ],
    "itemPagesOnly": true
   },
+  "Queen Bee": {
+   "page": null,
+   "boss": false,
+   "drops": [
+    {
+     "item": "Hardened Honeycomb",
+     "min": 30,
+     "max": 50,
+     "chance": 0.25,
+     "itemPage": "Hardened Honeycomb.txt",
+     "minExpert": 50,
+     "maxExpert": 75,
+     "chanceExpert": 0.3333
+    },
+    {
+     "item": "The Bee",
+     "min": 1,
+     "max": 1,
+     "chance": 0.1,
+     "itemPage": "The Bee.txt"
+    }
+   ],
+   "itemPagesOnly": true
+  },
   "Hive": {
    "page": null,
    "boss": false,
@@ -16535,37 +16864,7 @@
    ],
    "itemPagesOnly": true
   },
-  "Man Eater": {
-   "page": null,
-   "boss": false,
-   "drops": [
-    {
-     "item": "Maneater Bulb",
-     "min": 1,
-     "max": 1,
-     "chance": 0.33,
-     "itemPage": "Maneater Bulb.txt",
-     "chanceExpert": 0.5
-    }
-   ],
-   "itemPagesOnly": true
-  },
   "Arapaima": {
-   "page": null,
-   "boss": false,
-   "drops": [
-    {
-     "item": "Murky Paste",
-     "min": 1,
-     "max": 1,
-     "chance": 0.25,
-     "itemPage": "Murky Paste.txt",
-     "chanceExpert": 0.3333
-    }
-   ],
-   "itemPagesOnly": true
-  },
-  "Spiked Jungle Slime": {
    "page": null,
    "boss": false,
    "drops": [
@@ -16625,6 +16924,28 @@
    ],
    "itemPagesOnly": true
   },
+  "Pigron": {
+   "page": null,
+   "boss": false,
+   "drops": [
+    {
+     "item": "Mutated Truffle",
+     "min": 1,
+     "max": 1,
+     "chance": 0.1,
+     "itemPage": "Mutated Truffle.txt",
+     "note": "(post-[[Polterghast]])",
+     "condition": {
+      "downed": [
+       "polterghast"
+      ],
+      "keep": true
+     },
+     "conditionText": "post-Polterghast"
+    }
+   ],
+   "itemPagesOnly": true
+  },
   "Martian Saucer": {
    "page": null,
    "boss": false,
@@ -16636,6 +16957,28 @@
      "chance": 0.1429,
      "itemPage": "Nullification Pistol.txt",
      "chanceExpert": 0.25
+    }
+   ],
+   "itemPagesOnly": true
+  },
+  "Demon Eye": {
+   "page": null,
+   "boss": false,
+   "drops": [
+    {
+     "item": "Ogscule",
+     "min": 1,
+     "max": 1,
+     "chance": 0.1,
+     "itemPage": "Ogscule.txt",
+     "note": "(while a full set of [[Ebonwood Chair]] is equipped)"
+    },
+    {
+     "item": "The Insacred Texts",
+     "min": 1,
+     "max": 1,
+     "chance": 0.05,
+     "itemPage": "The Insacred Texts.txt"
     }
    ],
    "itemPagesOnly": true
@@ -16678,6 +17021,26 @@
      "max": 1,
      "chance": 0.002,
      "itemPage": "Pineapple.txt"
+    }
+   ],
+   "itemPagesOnly": true
+  },
+  "Dark Statis": {
+   "page": null,
+   "boss": false,
+   "drops": [
+    {
+     "item": "Plague Keeper",
+     "min": 1,
+     "max": 1,
+     "chance": 1.0,
+     "itemPage": "Plague Keeper.txt",
+     "note": "(Pre-[[Wall of Flesh]])",
+     "condition": {
+      "preHardmode": true,
+      "keep": true
+     },
+     "conditionText": "Pre-Wall of Flesh"
     }
    ],
    "itemPagesOnly": true
@@ -17005,6 +17368,21 @@
    ],
    "itemPagesOnly": true
   },
+  "Starborn Princess": {
+   "page": null,
+   "boss": false,
+   "drops": [
+    {
+     "item": "Star Flare",
+     "min": 1,
+     "max": 1,
+     "chance": 1.0,
+     "itemPage": "Star Flare.txt",
+     "note": "(After [[Purgatory Arbiter, Umbrus]] has been defeated)"
+    }
+   ],
+   "itemPagesOnly": true
+  },
   "Rust Slime": {
    "page": null,
    "boss": false,
@@ -17015,34 +17393,6 @@
      "max": 6,
      "chance": 1.0,
      "itemPage": "Strange Matter.txt"
-    }
-   ],
-   "itemPagesOnly": true
-  },
-  "Queen Bee": {
-   "page": null,
-   "boss": false,
-   "drops": [
-    {
-     "item": "The Bee",
-     "min": 1,
-     "max": 1,
-     "chance": 0.1,
-     "itemPage": "The Bee.txt"
-    }
-   ],
-   "itemPagesOnly": true
-  },
-  "Demon Eye": {
-   "page": null,
-   "boss": false,
-   "drops": [
-    {
-     "item": "The Insacred Texts",
-     "min": 1,
-     "max": 1,
-     "chance": 0.05,
-     "itemPage": "The Insacred Texts.txt"
     }
    ],
    "itemPagesOnly": true
@@ -22019,6 +22369,9 @@
   "Empyreon": [
    "Celestial Energy"
   ],
+  "Starborn Princess": [
+   "Celestial"
+  ],
   "Giant Clam": [
    "Clamity"
   ],
@@ -22204,6 +22557,10 @@
   "Astrum Aureus Trophy": "Trophies",
   "Astrum Deus Mask": "Astral Deus Mask",
   "Auric Tesla Bar": "Auric Bar",
+  "Banana Clown Boots": "Banana Clown armor",
+  "Banana Clown Mask": "Banana Clown armor",
+  "Banana Clown Pants": "Banana Clown armor",
+  "Banana Clown Sleeves": "Banana Clown armor",
   "Bobbit Hook": "Hooks",
   "Brain of Cthulhu Trophy": "Trophies",
   "Brimstone Crag (Lore)": "Brimstone Crag",

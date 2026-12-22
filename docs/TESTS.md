@@ -3005,6 +3005,12 @@ Commande : `/wikievent hydrabots` (surface, de nuit de préférence).
 - [ ] En Revengeance, après avoir utilisé Dust Bunny, Magma Booster et Ever Ink : l'Elder Berry tombe (Yggdrasil Ent, 15 %).
 - [ ] Umbrus battu seulement à l'Unloxcalibur : il lâche le Noxcalibur.
 
+## 253. Nuit du 21/12 (13) : pêche et butins des pages d'objets
+
+- [ ] Pêcher dans la Sunken Sea : Coralskin Foolfish (Titan Scale Potion) et, en Hardmode, Scarred Angelfish (Revivify Potion).
+- [ ] Pêcher dans la lave du Brimstone Crag : environ une prise sur deux est un Brimstone Fish.
+- [ ] Avant le Hardmode, des squelettes lâchent parfois la Waraxe (5 %).
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (21/12) **Objets de Calamity cités sans page** (liens rouges les plus fréquents du wiki en ligne, venus des

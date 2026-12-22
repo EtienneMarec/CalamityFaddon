@@ -19,7 +19,7 @@ MODES = ("FullFandom", "CalamityPlus")
 NOT_A_SOURCE = re.compile(r"AddIngredient|AddRecipeGroup|RecipeGroup|HasItem|\.type\s*[!=]=|useAmmo|AddTile|CountItem|ConsumeItem|"
                           r"ItemID\.Sets|ResearchUnlock|GetSource_Misc|DisplayName\.SetDefault|LegacyName|Expect\(|foreach \((?:int|string) \w+ in new|Request<|TextureAssets|GetInstance|CreateRecipe|HasIngredient|cursorItemIcon")
 USE = re.compile(r"ItemType<(?:[\w.]+\.)?(\w+)>")
-FIND = re.compile(r'(?:TryFind\("CalamityFandom/(\w+)"|\bDrop<(\w+)>\()')
+FIND = re.compile(r'(?:(?:TryFind|Find<ModItem>)\("Calamity(?:Fandom|Mod)/(\w+)"|\bDrop<(\w+)>\()')
 TEXT = re.compile(r'"([A-Z][\w\' .,:&-]{3,50})"')
 CLASS = re.compile(r"\bclass\s+(\w+)")
 
@@ -51,7 +51,7 @@ def code_sources(folder, mod):
             if "ExtraChecks.Add(" in line and line.count("{") > line.count("}") or re.search(r"ExtraChecks\.Add\(\w+ =>\s*$", line):
                 check = indent
                 continue
-            if line.strip().startswith("//") or NOT_A_SOURCE.search(line):
+            if line.strip().startswith("//") or NOT_A_SOURCE.search(line) and "QuickSpawnItem" not in line:
                 continue
             for text in TEXT.findall(line):  # objets nommés par leur titre (ResolveItem("Flahium Bar"), tableaux)
                 found.setdefault(norm(text), f"{rel}:{n}".replace("\\", "/"))
@@ -74,6 +74,7 @@ def analyse(data, code):
     for shop in data["shops"]:
         direct.update(shop["items"])
     direct.update(k for k in names if k.split("/")[1] in code or norm(names[k]) in code)
+    direct.update(k for k in names if k.endswith("Banner"))  # bannières : données par le jeu au fil des ennemis tués
     recipes = {}
     for r in data["recipes"]:
         recipes.setdefault(r["result"], []).append(r)

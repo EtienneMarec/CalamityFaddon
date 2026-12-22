@@ -178,6 +178,27 @@ def split_difficulty(raw):
     return ("death" if key == "malice" else key), m.group(2), m.group(3).strip()
 
 
+ITEM_SETS = {"Banana Clown armor": ["Banana Clown Mask", "Banana Clown Sleeves", "Banana Clown Pants", "Banana Clown Boots"]}
+
+
+def split_inline(qty_raw, chance_raw):
+    """Chances des pages d'objets : « 5% / {{expert|6.67%}} ([[Pre-Hardmode]] only) » -> (.., "{{dv|5%|6.67%}}", "(Pre-Hardmode only)") ;
+    « 100%<br/><small>(After ...)</small> » et « 33.33% in [[Hardmode]] » de même. Plusieurs chances (« 5% (Tier 1)<br/>1% ») : laissé tel quel."""
+    qm = re.fullmatch(r"([\d-]+)\s*/\s*(?:<br\s*/?>)?\s*\{\{\s*expert\s*\|\s*([\d-]+)\s*\}\}", qty_raw)
+    if qm:
+        qty_raw = "{{dv|%s|%s}}" % qm.groups()
+    m = re.match(r"^([\d.]+%)\s*/\s*\{\{\s*expert\s*\|\s*([\d.]+%)\s*\}\}(.*)$", chance_raw, re.S)
+    if m:
+        chance_raw, rest = "{{dv|%s|%s}}" % m.group(1, 2), m.group(3)
+    else:
+        m = re.match(r"^([\d.]+%)(.+)$", chance_raw, re.S)
+        if not m or "%" in m.group(2) or "|" in m.group(2):
+            return qty_raw, chance_raw, ""
+        chance_raw, rest = m.groups()
+    rest = re.sub(r"</?small>|<br\s*/?>", " ", rest).strip().strip("()").strip()
+    return qty_raw, chance_raw, f"({rest})" if rest else ""
+
+
 def parse_condition(note):
     """« (After defeating<br/>Golem) » -> {"downed": ["golem"]} ; None si la note n'est pas entièrement comprise."""
     t = re.sub(r"<br\s*/?>", " ", note)
@@ -202,9 +223,13 @@ def parse_condition(note):
     if "calamitas or plantera" in rest:
         cond["downedAny"], cond["keep"] = ["calamitas", "plantera"], True
         rest = rest.replace("calamitas or plantera", "")
-    if "pre-hardmode" in rest:
-        cond["preHardmode"] = True
-        rest = rest.replace("pre-hardmode", "")
+    for words in ("pre-hardmode only", "pre-hardmode", "pre-wall of flesh"):
+        if words in rest:
+            cond["preHardmode"] = True
+            rest = rest.replace(words, "")
+    if "before defeating providence" in rest:
+        cond["notDowned"] = "providence"
+        rest = rest.replace("before defeating providence", "")
     if "hardmode" in rest:
         cond.setdefault("downed", []).append("wall of flesh")
         rest = re.sub(r"hardmode(?:[- ]only)?", "", rest)
@@ -435,6 +460,8 @@ def add_item_page_drops(index, npcs, problems, generic_drops, generic_skipped):
             qm = re.fullmatch(r"\{\{\s*(expert|revengeance|death)\s*\|([^{}|]+)\|?\s*\}\}", qty_raw)
             if qm:
                 difficulty, qty_raw = qm.group(1).lower(), qm.group(2).strip()
+            qty_raw, chance_raw, extra = split_inline(qty_raw, chance_raw)
+            after = after or extra
             qty, chance = parse_qty(qty_raw), parse_chance(chance_raw)
             if not chance and chance is not None:
                 continue
@@ -455,6 +482,8 @@ def add_item_page_drops(index, npcs, problems, generic_drops, generic_skipped):
                 drop["note"] = note
                 condition = parse_condition(note)
                 if condition:
+                    if extra:  # le jeu donne souvent déjà l'objet, avec la même condition
+                        condition["keep"] = True
                     drop["condition"] = condition
                     drop["conditionText"] = condition_text(note)
             # Chance réservée à une difficulté (« {{revengeance|100%}} ») : condition de difficulté, en plus de la note
@@ -467,9 +496,14 @@ def add_item_page_drops(index, npcs, problems, generic_drops, generic_skipped):
                 npcs[title] = {"page": None, "boss": "boss" in (target.get("type") or "").lower(), "drops": [],
                                "itemPagesOnly": True}
                 by_norm[norm(title)] = title
-            npcs[title]["drops"].append(drop)
-            known.add((norm(title), canon(item)))
-            added += 1
+            # « Banana Clown armor | 33% (per piece) » : chaque pièce a sa chance
+            pieces = ITEM_SETS.get(item)
+            if pieces:
+                drop = {k: v for k, v in drop.items() if k != "note"}
+            for piece in pieces or [item]:
+                npcs[title]["drops"].append(dict(drop, item=piece))
+                known.add((norm(title), canon(piece)))
+                added += 1
     nameless = [d["item"] for t, v in npcs.items() if not norm(t) for d in v["drops"] if d.get("itemPage")]
     if nameless:
         raise SystemExit("butins attribués à un PNJ sans nom : " + ", ".join(nameless))

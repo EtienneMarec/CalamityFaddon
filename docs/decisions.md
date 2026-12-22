@@ -6421,6 +6421,14 @@ infobox ; rareté « C4 » (`RarityC4`) ; prix `{{value|0|0|0|0|5}}` : 5e pièce
 - Noxcalibur : 100 % si Umbrus n'est touché qu'avec l'Unloxcalibur en main et sans projectile (les debuffs ne comptent pas). **[technique]** En
   multijoueur le serveur ne voit que l'arme tenue.
 
+### Butins des pages d'objets et pêche (22/12, dans tous les modes)
+
+- Les chances écrites avec leur condition (« 100% (After ...) », « 5% / {{expert|6.67%}} (Pre-Hardmode only) ») sont maintenant lues : Waraxe,
+  Banana Clown armor (33 % par pièce), geodes de Meatmetal Sans, Mutated Truffle, Essences de Babil et de Rend. Si le jeu donne déjà l'objet, sa règle
+  reste. Pas encore lues : chances par palier d'Acid Rain (Calamity les donne), Ogscule avec l'armure Ebonwood, Soma Prime de l'Exo Cube.
+- Brimstone Fish : lave du Brimstone Crag, chance de la page (40 %, -10 Crate Potion, +10 avant Providence, +11 avant le Hardmode).
+- **[choix]** Coralskin Foolfish et Scarred Angelfish (Hardmode) : Sunken Sea, une prise peu commune sur 3 (les pages ne donnent pas de chance).
+
 ## 8 bis. Shortstrike (`tools/gen_shortstrike.py`, `Common/Shortstrike/`, page Shortstrike)
 
 - **[validé 22/10]** Système créé d'après la page : jauge de 100 points (1 point tous les 10 dégâts d'épée courte et par

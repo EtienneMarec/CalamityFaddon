@@ -37,6 +37,8 @@ namespace CalamityFandom.Common.WikiData
             /// <summary>What the player has done: "stamina" (the 3 Stamina Upgrades are used).</summary>
             public string Player { get; set; }
             public bool PreHardmode { get; set; }
+            /// <summary>Boss that must not be defeated yet ("Before defeating Providence").</summary>
+            public string NotDowned { get; set; }
             /// <summary>"Provided no checklist mods are activated" (Genesis).</summary>
             public bool NoChecklist { get; set; }
             /// <summary>The game's own rule for this item stays if there is one: it already has this condition.</summary>
@@ -197,6 +199,12 @@ namespace CalamityFandom.Common.WikiData
             Func<Player, bool> playerState = null;
             if (data.Player != null && !PlayerStates.TryGetValue(data.Player, out playerState))
                 return null;
+            if (data.NotDowned != null)
+            {
+                if (!Bosses.TryGetValue(data.NotDowned, out var done))
+                    return null;
+                checks.Add(() => !done());
+            }
             if (data.PreHardmode)
                 checks.Add(() => !Main.hardMode);
             if (data.NoChecklist)

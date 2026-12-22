@@ -123,9 +123,25 @@ namespace CalamityFandom.Content.Items.Fishing
     {
         public override void CatchFish(FishingAttempt attempt, ref int itemDrop, ref int npcSpawn, ref AdvancedPopupRequest sonar, ref Vector2 sonarPosition)
         {
+            var cal = Player.Calamity();
+            // Brimstone Fish.txt: in the lava of the Brimstone Crag, 40%, -10% with a Crate Potion, +10% before
+            // Providence, +11% before Hardmode; crates and quest fish keep their turn
+            if (attempt.inLava && cal.ZoneCalamity && !attempt.crate && npcSpawn <= 0 && itemDrop != attempt.questFish)
+            {
+                int percent = 40 - (Player.cratePotion ? 10 : 0) + (DownedBossSystem.downedProvidence ? 0 : 10) + (Main.hardMode ? 0 : 11);
+                if (Main.rand.Next(100) < percent)
+                    itemDrop = ModContent.Find<ModItem>("CalamityFandom/BrimstoneFish").Type;
+                return;
+            }
             if (attempt.inLava || attempt.inHoney || attempt.crate || npcSpawn > 0 || itemDrop == attempt.questFish)
                 return;
-            var cal = Player.Calamity();
+            // Coralskin Foolfish.txt and Scarred Angelfish.txt (Hardmode): Sunken Sea; the pages give no rate
+            if (cal.ZoneSunkenSea && attempt.uncommon && Main.rand.NextBool(3))
+            {
+                itemDrop = Main.hardMode && Main.rand.NextBool() ? ModContent.Find<ModItem>("CalamityFandom/ScarredAngelfish").Type
+                    : ModContent.Find<ModItem>("CalamityMod/CoralskinFoolfish").Type;
+                return;
+            }
             if (attempt.common && !Main.dayTime && (Player.ZoneCorrupt || Player.ZoneCrimson) && Main.rand.NextBool(4))
             {
                 itemDrop = ModContent.ItemType<TarGar>();
