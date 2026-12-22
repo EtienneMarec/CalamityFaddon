@@ -24,6 +24,7 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 import miraheze_export as mx  # noqa: E402
+from textcache import read  # noqa: E402
 from miraheze_banner import partial_pages  # noqa: E402
 
 WIKI = os.path.join(ROOT, "wiki")
@@ -66,7 +67,7 @@ def main():
     text = {}
     for path, title in titles.items():
         try:
-            text[title] = open(os.path.join(WIKI, path), encoding="utf-8").read()
+            text[title] = read(os.path.join(WIKI, path))
         except OSError:
             pass
     index = json.load(open(os.path.join(ROOT, "data", "wiki_index.json"), encoding="utf-8"))

@@ -115,11 +115,11 @@ def encoder(path, width, height, fps):
         stdin=subprocess.PIPE)
 
 
-def play(scene_file, width):
+def play(scene_file, width, mode="CalamityPlus"):
     """Starts the game, returns the names of the recorded scenes and the errors."""
     server = socket.create_server(("127.0.0.1", 0))
     env = dict(os.environ, CALFANDOM_SHOWCASE=scene_file, CALFANDOM_SHOWCASE_PORT=str(server.getsockname()[1]),
-               CALFANDOM_MODE="CalamityPlus")
+               CALFANDOM_MODE=mode)
     log = open(os.path.join(SAVES, "game.log"), "w", encoding="utf-8")
     game = subprocess.Popen(["dotnet", "tModLoader.dll", "-tmlsavedirectory", SAVES], cwd=TML, env=env,
                             stdin=subprocess.DEVNULL, stdout=log, stderr=subprocess.STDOUT)
@@ -185,6 +185,7 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("names", nargs="*")
     parser.add_argument("--size", default="1280x720")
+    parser.add_argument("--mode", default="CalamityPlus", choices=("CalamityPlus", "FullFandom"), help="accuracy mode of the game")
     parser.add_argument("--scenes", default=os.path.join(HERE, "scenes.json"))
     args = parser.parse_args()
     width, height = map(int, args.size.split("x"))
@@ -201,7 +202,7 @@ def main():
     with open(scene_file, "w", encoding="utf-8") as f:
         json.dump(scenes, f)
     start = time.time()
-    done, errors = play(scene_file, width)
+    done, errors = play(scene_file, width, args.mode)
     errors += [f"exception x{count}: {key}" for key, count in exceptions(start).items()]
     print(f"{len(done)}/{len(scenes)} scenes recorded in {CLIPS}")
     for e in errors:

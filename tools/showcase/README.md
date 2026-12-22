@@ -6,6 +6,7 @@ They film the mod without anyone playing, then make the GIFs and the video of th
 dotnet build CalamityFandom.csproj         # with the game closed
 python tools/showcase/record.py            # every scene of scenes.json, about 5 minutes (Steam must be running)
 python tools/showcase/record.py goozma     # or only some scenes
+python tools/showcase/record.py --mode FullFandom --scenes f.json  # in Full Fandom (default: Calamity++)
 python tools/showcase/sheet.py sheet.jpg   # contact sheet of the clips, to pick the good moments
 python tools/showcase/render.py            # docs/media/: GIFs, faddon.mp4 and its poster, wall of sprites
 ```

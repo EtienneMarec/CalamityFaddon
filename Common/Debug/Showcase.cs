@@ -69,6 +69,8 @@ namespace CalamityFandom.Common.Debug
         public float PanX { get; set; } = 14f;
         public float PanY { get; set; }
         public string Weapon { get; set; }
+        /// <summary>Ammo of the weapon (item class); null = the basic one.</summary>
+        public string Ammo { get; set; }
         public string[] Armor { get; set; } = Array.Empty<string>();
         public string[] Accessories { get; set; } = Array.Empty<string>();
         /// <summary>Wears this page of the mod's accessories (5 per page) and armor instead (see <see cref="Showcase.EquipPage"/>).</summary>
@@ -501,7 +503,7 @@ namespace CalamityFandom.Common.Debug
                 int ammo = player.inventory[0].useAmmo;
                 if (ammo > 0)
                 {
-                    player.inventory[54].SetDefaults(ammo);
+                    player.inventory[54].SetDefaults(scene.Ammo == null ? ammo : FindItem(scene.Ammo));
                     player.inventory[54].stack = 9999;
                 }
             }

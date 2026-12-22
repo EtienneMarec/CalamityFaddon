@@ -6704,7 +6704,7 @@ manquait le XO-Tell pour que l'Aurikia-5220 soit fabricable.
   boivent. En Calamity++, objets de Calamity inchangés (invocation, familier Akato, seringue lancée, épée courte).
 - Aquatic Scourge : 20 Chum Buckets dans la Sulphurous Sea l'appellent (page du boss), dans tous les modes ; en Full Fandom c'est le seul appel,
   avec l'apparition naturelle. **[choix]** Comptent les seaux utilisés comme appât et ceux jetés dans l'eau, à moins de 120 blocs du joueur.
-- **[choix]** « Jusqu'à la mort » = 1000 heures, durée cachée dans l'infobulle. L'œuf ne s'empile pas (page).
+- **[choix]** « Jusqu'à la mort » = 1000 heures, durée cachée dans l'infobulle (l'icône du buff affiche « 42 d »). L'œuf ne s'empile pas (page).
 - **[choix]** Plagued Wrath : -8 % de défense sur le total. Screwdriver : +1 ennemi traversé pour les projectiles qui en ont un nombre limité ; icône
   « Screwdriver (debuff) » du wiki (le débuff n'a pas d'image à lui).
 - The Syringe tombe du Plaguebringer Goliath par 15 à 30 (50 %) en Full Fandom ; **[technique]** en plus de l'unique seringue du tirage d'armes de

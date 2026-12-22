@@ -3142,13 +3142,16 @@ Commande : `/wikievent hydrabots` (surface, de nuit de préférence).
 
 ## 273. Aliments et potions du Fandom, Chum Buckets (22/12)
 
-- [ ] **Full Fandom** : `/wikigive Seafood`, `/wikigive Forgotten Dragon Egg`, `/wikigive The Syringe`, `/wikigive Wulfrum Screwdriver` :
-      chacun se mange ou se boit et donne son buff (infobulles de la page) ; l'œuf garde Exquisitely Stuffed jusqu'à la mort
+Déjà vu à l'image (22/12) : les quatre objets se consomment et donnent leur buff (30 min, 8 min, 15 min).
+
+- [ ] **Full Fandom** : `/wikigive Forgotten Dragon Egg`, le manger, sortir du monde et y revenir : le buff est toujours là ; il part à la mort
 - [ ] **Les deux modes** : jeter 20 Chum Buckets d'un coup dans la Sulphurous Sea : ils disparaissent, l'Aquatic Scourge arrive
 
 ## 274. Geyser Shell et Momentum Capacitor du Fandom, Full Fandom (22/12)
 
-- [ ] `/wikigive Geyser Shell` avec un pistolet : petits crabes lents qui accélèrent vers les ennemis
+Déjà vu à l'image (22/12) : les balles Geyser Shell lâchent des crabes qui touchent la cible.
+
+- [ ] Attraper des Baby Flak Crabs au filet : un sur vingt donne 28 à 76 Geyser Shells
 - [ ] `/wikigive Momentum Capacitor` : bouton gauche tenu, les serviteurs vont de plus en plus vite ; relâché, vitesse normale
 
 ## Décisions en attente (pas des tests)
