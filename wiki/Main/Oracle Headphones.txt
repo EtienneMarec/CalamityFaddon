@@ -1,6 +1,7 @@
 {{dedicated|Futaba Sakura|Developer}}
 
-{{item infobox
+{{infobox wrapper
+|{{item infobox
 | type = Weapon
 | damagetype = Summon
 | sell = {{value|0|22}}
@@ -33,6 +34,6 @@ The Oracle Headphones summon a png of Futaba to fight for the player.
 *This weapon summons the character Futaba Sakura from the video game ''[[wikipedia:Persona 5|Persona 5]]''.
 **The quote in the item's tooltip directly references one of her quotes heard in-game.
 **The item's name also references her in-game codename, 'Oracle'.
-{{Template:Master Template Weapons}}
+{{Master Template Weapons
 | show-main = yes
 }}

@@ -28,6 +28,8 @@ import re
 import sys
 from collections import Counter, defaultdict
 
+from textcache import read
+
 import miraheze_compat
 from miraheze_banner import (calamity_changes, changed_parts, known_gaps, origin_of, partial_pages, status_module,
                               untested_pages, value_gaps, DRIFT_STATS)
@@ -56,11 +58,6 @@ MEDIA_EXT = {".ogg", ".mp3", ".wav"}
 CHUNK_BYTES = 1_500_000  # taille d'un paquet XML pour Special:Import
 
 TODO_MARK = ("/* === Pages à faire (généré par tools/miraheze_export.py) === */", "/* === fin des pages à faire === */")
-
-
-def read(path):
-    with open(path, encoding="utf-8") as f:
-        return f.read()
 
 
 def norm(title):
@@ -863,7 +860,7 @@ def mod_sprites(files, titles):
     for path in glob.glob(os.path.join(ROOT, "Content", "**", "*.cs"), recursive=True):
         if os.sep + "Items" + os.sep not in path:
             continue
-        text = open(path, encoding="utf-8-sig").read()
+        text = read(path, "utf-8-sig")
         # « Wiki: Page de groupe.txt (Nom de l'objet) » : l'image porte le nom de l'objet ({{item|Cosmic Entangler}})
         for m in re.finditer(r"Wiki\s*:\s*([^\n]+?\.txt)(?:[ \t]*\(([^)\n]+)\))?[\s\S]*?\bclass\s+(\w+)", text):
             title = by_file.get(m.group(1).strip())

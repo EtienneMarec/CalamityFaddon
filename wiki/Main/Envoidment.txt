@@ -1,4 +1,3 @@
-{{Historical content}}
 {{Addon|Tranquility Mod}}
 {{buff infobox
 | image = Envoidment.png

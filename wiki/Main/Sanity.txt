@@ -4,7 +4,7 @@
 | image = Spy Stealth Meter.gif
 | boxwidth = 210px
 }}
-|-
+|}
 
 '''Sanity''' is a [[Nightmare Mode]]-exclusive mechanic. It depletes when encountering certain enemies and environments.
 

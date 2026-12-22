@@ -1,5 +1,4 @@
 {{addon|Calamity: Tales of the Aquatic}}
-{{Historical content}}
 {{item infobox
 | type = Wall
 | type2 = Crafting material

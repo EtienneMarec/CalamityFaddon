@@ -3945,12 +3945,13 @@ valeurs du wiki ; les deux modes.
   [technique] Icônes : celles des murs normaux de Terraria. Pile de 999 (page).
 - **Drunk Princess** (page historique) : portage du code de Calamity (FAP). 20 000 PV, 15 de défense, rayon de 15
   dégâts toutes les 3 à 4 s. Arrive en Hardmode si un joueur a de la Fluorescent Vodka (Purple Haze de Calamity), puis
-  revient toujours. Boutique : exactement celle de la page (pas les bougies, l'Odd Mushroom ni l'Empress Butterfly du
-  vieux code, absents de la page) ; Love Potion seulement si l'Angler ou la Princess sont là (page).
+  revient toujours. Boutique : exactement celle de la page (bougies à 50 po et Odd Mushroom à 1 pp ajoutés le 22/12, oubliés jusque-là ; pas
+  l'Empress Butterfly du vieux code, absent de la page) ; Love Potion seulement si l'Angler ou la Princess sont là (page).
   - **[choix] Contenu de la page volontairement écarté** : la page est vandalisée avec des propos haineux
     (transphobes), des insinuations sur des mineurs et un surnom diffamatoire visant une personne réelle (section
     *Names*). Le nom (Cirrus) et les répliques viennent du code d'origine de Calamity, à l'identique. Rien de ce
-    vandalisme n'est repris, dans aucun mode.
+    vandalisme n'est repris, dans aucun mode. Page du wiki réécrite le 22/12 avec les répliques du jeu (elle était encore
+    en ligne, wiki privé) ; infobox du PNJ collée par le même vandale retirée des quatre pages de bougies.
   - [choix] Répliques du vieux code retirées : la liste des donateurs (absente de Calamity 2.2.2). Les répliques sur la
     « special bottle » apparaissent si le joueur a le **Discordian Sigil** (la page Fabsol redirige vers lui).
   - [technique] Death Count : compteur propre au mod (celui de Calamity n'existe plus), qui part de 0 sur un personnage
@@ -6640,6 +6641,15 @@ Type « Crafting material » et type2 « Covering » : `gen_items.py` en faisait
 - **Meld Gunk** (`Common/World/MeldGunk.cs`) : remplace au hasard les blocs astraux des Cavernes, en Hardmode, 20 minutes après l'arrivée de l'infection ; indestructible,
   explosifs compris. **[choix]** Une seule horloge par monde (pas une par bloc), lancée par le premier bloc astral des Cavernes ; un bloc sur quinze à chaque mise à jour
   aléatoire, soit quelques heures de jeu pour une zone entière. L'Astral Ore n'est pas touché. L'objet reste introuvable, comme le dit la page.
+
+### Wiki : pages au passé d'objets remis en jeu (22/12)
+
+- **[choix]** Le bandeau `{{historical content}}` (« removed or replaced », « does not apply to the current version ») est retiré des 54 pages dont l'objet, l'ennemi
+  ou l'effet existe dans le mod et s'obtient, et leur texte passe au présent (Aeries, Armageddon, Iron Heart, Skullmasher, Frigid Bar...). L'historique et les
+  anecdotes sur les anciennes versions restent au passé.
+- **[technique]** Dans le même lot : 25 pages aux liens, modèles ou tableaux mal fermés réparées ; Crumbling (page vide dans le dump) redirige vers Armor Crumbling.
+- Gardent le bandeau : ce qui n'a pas de source en jeu (Ancient Feather, Ashen Key, Crystallite, Diamond Dust, murs Reinforced Freezeplate et Redplate, Lacoplasm,
+  Charger Test Item, Mossy Gravel Wall, âmes des élémentaires et Ultimate Soul), Silva Stun et Omnislime.
 
 ## 8 bis. Shortstrike (`tools/gen_shortstrike.py`, `Common/Shortstrike/`, page Shortstrike)
 

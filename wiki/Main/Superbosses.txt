@@ -79,8 +79,6 @@ Exodygen does not spawn on its own and will spawn at anytime if the player uses 
 When spawned. The screen violently shakes followed with a bright flash where Exodygen spawns. After a short amount of time passes, the fight will begin and the world will be tinted with alternating colors.
 |}
 
-|}
-
 ===[[THE LORDE]]===
 {| style="width:100%"
 | width="25%" align="center" |[[File:THE LORDE.png|link=THE LORDE]]
@@ -106,8 +104,6 @@ Seeker's HP is 40,000,000 in Normal, 55,000,000 in Expert 80,000,000 in Master a
 When spawned he starts by creating portals all around the portal in which the Devourer of Devourer of Gods jumps through them for a minute and the player must survive.
 |}
 
-|}
-
 ===[[Poobis Prime]] <big>'''{{fantag|Sloome}}'''</big>===
 {| style="width:100%"
 | align="center" width="25%" |[[File:Poobis.png]]
@@ -117,8 +113,6 @@ When spawned he starts by creating portals all around the portal in which the De
 '''Poobis Prime''' is a NECESSARY OR DEATH [[Challenges|Godseeker]] [[Superbosses|Superboss]] intended to be fought Post-Nameless. It serves as the "True" form of Poobisthulu and so it do be like the same, but vast differences in others.
 
 Defeating it rewards [[Dollarbob]], allowing the player to die a horrible death. Additionally, defeating it rewards [[tgc:Poobium_Bar|Poobium Bars]], allowing players to craft Poobium Armor for the Spy Class from TF2, and also the Thrower from niche game Terraria, Poobium adapts to foreign combat doctrines.
-
-|}
 
 |}
 
@@ -139,6 +133,7 @@ Employment rewards you money (And I mean actual money that you can get actual st
 The '''Abyssal Jewel''' (Japanese: 深淵の宝石 ''Shin'en no hōseki'') was a massive post [[Purgatory Arbiter, Umbrus]] Superboss that can be summoned in the Sky Abyss biome; the boss has 4,100,000 health, {{expert|6,500,000}} in [[Expert Mode]], and {{revengeance|8,500,000}} in [[Revengeance Mode]]. The boss drops various Abysscent weapons. It was one of six Superbosses in the Calamity Mod and thus one of the mod's most challenging opponents so far.
 
 Abyssal Jewel does not spawn on its own and spawns in the Sky Abyss biome if the player uses the [[Expensive Jewelry]].
+|}
 
 {{Master Template Characters
 | show-main = yes

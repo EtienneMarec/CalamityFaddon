@@ -1,5 +1,4 @@
 {{addon|Calamity: Tales of the Aquatic}}
-{{Historical content}}
 {{item infobox
 | type = Crafting material
 | stack = 9999
@@ -13,7 +12,7 @@
 | [[Enchanted Jellyfish]] |1| 100%
 }}
 
-'''Abyssal Jelly'' is a Godseeker Mode [[crafting material]] that is obtained from [[Enchanted Jellyfish]]. Its used to craft different food items and potions.
+'''Abyssal Jelly''' is a Godseeker Mode [[crafting material]] that is obtained from [[Enchanted Jellyfish]]. It is used to craft different food items and potions.
 
 ==Crafting==
 ===Used in===

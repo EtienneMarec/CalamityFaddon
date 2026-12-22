@@ -1,5 +1,4 @@
 {{addon|Calamity: Tales of the Aquatic}}
-{{Historical content}}
 {{item infobox
 | type = Crafting material
 | stack = 9999

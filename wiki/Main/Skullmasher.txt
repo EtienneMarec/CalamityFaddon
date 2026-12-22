@@ -1,5 +1,4 @@
 {{malice mode only}}
-{{Historical content}}
 {{infobox wrapper
 |{{item infobox
 | type = Weapon
@@ -26,12 +25,12 @@
 | [[The Devourer of Gods]]|1|{{malice|100%}}
 }}
 }}
-The '''Skullmasher''' was a Godseeker Mode [[gun]] that dropped from [[The Devourer of Gods]] in [[Malice Mode]]. The gun fired four high velocity bullets. Upon collision with enemies, more high velocity bullets and which ever [[ammo]] type was being used were shot at the enemy from random positions near it.
+The '''Skullmasher''' is a Godseeker Mode [[gun]] that drops from [[The Devourer of Gods]] in [[Malice Mode]]. The gun fires four high velocity bullets. Upon collision with enemies, more high velocity bullets and which ever [[ammo]] type is being used are shot at the enemy from random positions near it.
 
-Its best [[modifier]] was '''Legendary'''.
+Its best [[modifier]] is '''Legendary'''.
 
 == Trivia ==
-*This weapon was a reference to the [https://borderlands.fandom.com/wiki/Skullmasher_(Borderlands_2) sniper rifle of the same name] from the ''[[wikipedia:Borderlands (series)|Borderlands]]'' series.
+*This weapon is a reference to the [https://borderlands.fandom.com/wiki/Skullmasher_(Borderlands_2) sniper rifle of the same name] from the ''[[wikipedia:Borderlands (series)|Borderlands]]'' series.
 *It was formerly the [[rare variant]] of the [[Anti-materiel Rifle]].
 {{-}}
 {{historical}}

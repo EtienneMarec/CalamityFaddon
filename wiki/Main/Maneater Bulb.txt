@@ -1,4 +1,3 @@
-{{Historical content}}
 {{infobox wrapper
 |{{item infobox
 | type = Crafting material
@@ -12,7 +11,7 @@
 }}
 }}
 
-The '''Maneater Bulb''' was a [[Pre-Hardmode]] [[crafting material]] dropped by [[Man Eater]]s. Additionally, it was possible to obtain 1-3 Maneater Bulbs from [[Jungle Crate]]s at a 20% chance. It was used to craft the [[Living Dew]] and [[Portabulb]].
+The '''Maneater Bulb''' is a [[Pre-Hardmode]] [[crafting material]] dropped by [[Man Eater]]s. Additionally, it is possible to obtain 1-3 Maneater Bulbs from [[Jungle Crate]]s at a 20% chance. It is used to craft the [[Living Dew]] and [[Portabulb]].
 
 == Crafting ==
 === Used in ===

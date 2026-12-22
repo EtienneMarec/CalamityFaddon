@@ -1,4 +1,3 @@
-{{Historical content}}
 {{infobox wrapper
 |{{item infobox
 | type = Crafting material
@@ -13,14 +12,14 @@
 }}
 {{distinguish|Murky Paste|a [[crafting material]] dropped by certain [[Jungle]] [[enemies]]}}
 
-'''Murky Sludge''' was a [[Pre-Hardmode]] [[crafting material]] that dropped from [[Mother Slime]]s, [[Corrupt Slime]]s and [[Crimslime]]s. It was used in the [[Radiant Ooze]] [[covering]], [[Zerg Potion]]s, and [[Sludge Splotch]]es.
+'''Murky Sludge''' is a [[Pre-Hardmode]] [[crafting material]] that drops from [[Mother Slime]]s, [[Corrupt Slime]]s and [[Crimslime]]s. It is used in the [[Radiant Ooze]] [[covering]], [[Zerg Potion]]s, and [[Sludge Splotch]]es.
 
 == Crafting ==
 === Used in ===
 {{recipes|ingredient={{PAGENAME}}|historical=only}}
 
 == Notes ==
-*1-3 Murky Sludge could be obtained from [[Corrupt Crate|Corrupt]] and [[Crimson Crate]]s at a 15% drop chance.
+*1-3 Murky Sludge can be obtained from [[Corrupt Crate|Corrupt]] and [[Crimson Crate]]s at a 15% drop chance.
 {{Historical}}
 {{Master Template Consumables
 | show-main = yes

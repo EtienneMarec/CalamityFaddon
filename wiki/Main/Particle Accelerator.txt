@@ -1,4 +1,3 @@
-{{historical content}}
 {{item infobox
 | name = Particle Accelerator
 | type = Furniture
@@ -18,7 +17,7 @@
 | listexclude = yes
 }}
 
-The '''Particle Accelerator''' was a [[hardmode]] [[crafting station]] used to craft "advanced" items. It counted as a [[Hardmode Forge]] and a [[Hardmode Anvil]].
+The '''Particle Accelerator''' is a [[hardmode]] [[crafting station]] used to craft "advanced" items. It counts as a [[Hardmode Forge]] and a [[Hardmode Anvil]].
 
 == Crafting ==
 === Recipe ===

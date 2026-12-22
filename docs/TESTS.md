@@ -3115,6 +3115,10 @@ Commande : `/wikievent hydrabots` (surface, de nuit de préférence).
       tout redevient normal sans lui. Le vendre retire 22 pièces de cuivre.
 - [ ] Meld Gunk (long, à voir en partie) : en Hardmode, après 20 minutes, des blocs astraux des Cavernes deviennent du Meld Gunk, impossible à casser.
 
+## 269. Boutique de la Drunk Princess (22/12, les deux modes)
+
+- [ ] La boutique finit par quatre bougies (Weightless, Vigorous, Resilient, Spiteful) à 50 po et l'Odd Mushroom à 1 pp.
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (21/12) **Objets de Calamity cités sans page** (liens rouges les plus fréquents du wiki en ligne, venus des

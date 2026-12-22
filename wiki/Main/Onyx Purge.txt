@@ -20,7 +20,7 @@
 | element2 = Magic
 }}
 
-The '''Onyx Purge''' is a craftable [[Godseeker Mode]] [[magic gun]]. It attacks in a similar way to [[Nano Purge]]]], but also fires Onyx Shards that explode on impact with enemies.
+The '''Onyx Purge''' is a craftable [[Godseeker Mode]] [[magic gun]]. It attacks in a similar way to [[Nano Purge]], but also fires Onyx Shards that explode on impact with enemies.
 
 
 == Crafting ==

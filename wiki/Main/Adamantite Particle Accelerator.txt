@@ -14,7 +14,7 @@
 | element1 = Fire
 | element2 = Machine
 }}
-The '''Adamantite Particle Accelerator''' is a craftable [[Hardmode]] [[ranged weapon]]]] that autofires two piercing beams in quick succession when used. This weapon does not use any ammo or mana.
+The '''Adamantite Particle Accelerator''' is a craftable [[Hardmode]] [[ranged weapon]] that autofires two piercing beams in quick succession when used. This weapon does not use any ammo or mana.
 
 {{Master Template Weapons
 | show-main = yes

@@ -435,7 +435,7 @@ The '''1.4.2.106''' update added a variety of new [[weapons]] and [[coverings]] 
 *Nerfed [[Lionfish]]'s damage from 54 to 45.
 *Renamed Marnite Rifle Spear to [[Marnite Bayonet]].
 *[[Mollusk armor]] and [[Shellfish Staff]]'s shellfish no longer deal any damage to any enemy with over 99% damage reduction instead of only Ceaseless Void and the adult [[Adult Eidolon Wyrm|Eidolon Wyrm]].
-*Nerfed [[Mourningstar]]'s damage from 650 to 230, decreased its sell price from {{gc|36}} to {{gc|27}}, it now uses 6 Cores of Chaos, 6 [[Core of Sunlight|Cores of Sunlight]], and 6 [[Divine Geode]]s in its recipe instead of 5 [[Cosmilite Bar]]s and 5 [[Phantoplasm], and now requires an [[Ancient Manipulator]] to craft instead of a [[Draedon's Forge]].
+*Nerfed [[Mourningstar]]'s damage from 650 to 230, decreased its sell price from {{gc|36}} to {{gc|27}}, it now uses 6 Cores of Chaos, 6 [[Core of Sunlight|Cores of Sunlight]], and 6 [[Divine Geode]]s in its recipe instead of 5 [[Cosmilite Bar]]s and 5 [[Phantoplasm]], and now requires an [[Ancient Manipulator]] to craft instead of a [[Draedon's Forge]].
 *[[Nanotech]] now uses a Moonstone Crown in its recipe, and inherits its effects.
 *The [[Obsidian Rose]] can now be crafted with 10 [[Hellstone]], 1 [[Jungle Rose]], and 10 [[Obsidian]] at an Anvil.
 *The [[Onyx Excavator Key]]'s drill mount can now destroy [[Dungeon]] bricks if Skeletron has been defeated, but can no longer break [[Demon Altar]]s, [[Crimson Altar]]s, and [[Arena Block]]s.

@@ -1,4 +1,3 @@
-{{Historical content}}
 {{item infobox
 | type = Weapon
 | damagetype = Magic
@@ -18,16 +17,16 @@
 | listexclude = yes
 }}
 
-The '''Demonic Pitchfork''' was a craftable [[Hardmode]] [[wand]] that fired a demonic pitchfork which could pierce up to two [[enemies]].
+The '''Demonic Pitchfork''' is a craftable [[Hardmode]] [[wand]] that fires a demonic pitchfork which can pierce up to two [[enemies]].
 
-Its best [[modifier]] was '''Mythical'''.
+Its best [[modifier]] is '''Mythical'''.
 
 == Crafting ==
 === Recipe ===
 {{recipes|view=infobox|result={{PAGENAME}}|historical=only}}
 
 == Trivia ==
-*It was possible to get a '''Demonic''' Demonic Pitchfork through reforging.
+*It is possible to get a '''Demonic''' Demonic Pitchfork through reforging.
 *The Demonic Pitchfork was implemented based on a community suggestion made by GeekMan on the mod's Terraria Forums post.
 {{Historical}}
 {{Master Template Weapons

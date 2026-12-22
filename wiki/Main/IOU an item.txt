@@ -1,4 +1,3 @@
-{{historical content}}
 {{infobox wrapper
 |{{item infobox
 | type = Crafting material
@@ -15,7 +14,7 @@
 }}
 }}
 
-The '''IOU an item''' was a [[Pre-Hardmode]] [[crafting material]] that was dropped by the [[Siren and Leviathan]] in [[Pre-Hardmode]] in place of their regular drops. It could be crafted into any of the boss's weapons when combined with a [[Living Shard]].
+The '''IOU an item''' is a [[Pre-Hardmode]] [[crafting material]] that is dropped by the [[Siren and Leviathan]] in [[Pre-Hardmode]] in place of their regular drops. It can be crafted into any of the boss's weapons when combined with a [[Living Shard]].
 
 == Crafting ==
 === Used in ===

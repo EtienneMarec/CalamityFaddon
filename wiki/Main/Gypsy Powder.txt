@@ -1,4 +1,3 @@
-{{Historical content}}
 {{infobox wrapper
 |{{item infobox
 | type = Crafting material
@@ -14,7 +13,7 @@
 }}
 }}
 
-The '''Gypsy Powder''' was a [[Hardmode]] [[crafting material]] dropped by [[Moth]]s, and was also sold by the [[Witch Doctor]] for {{gc|10}} after [[Golem]] was defeated.
+The '''Gypsy Powder''' is a [[Hardmode]] [[crafting material]] dropped by [[Moth]]s, and is also sold by the [[Witch Doctor]] for {{gc|10}} after [[Golem]] has been defeated.
 
 == Crafting ==
 === Used in ===

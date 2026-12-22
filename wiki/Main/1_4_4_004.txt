@@ -155,7 +155,7 @@ The '''1.4.4.004''' (or '''1.4.4.4''') update added several new items, most nota
 *Buffed [[Cold Divinity]]'s damage from 52 to 60.
 *Nerfed [[Corvid Harbinger Staff]]'s damage from 301 to 275.
 *Buffed [[Godspawn Helix Staff]]'s damage from 50 to 60.
-*Buffed [[Sand Sharknado Staff]'s damage from 30 to 35, and increased Sharknado's aggression range.
+*Buffed [[Sand Sharknado Staff]]'s damage from 30 to 35, and increased Sharknado's aggression range.
 *Nerfed [[Spikecrag Staff]]'s damage from 70 to 56.
 
 ==== Rogue ====

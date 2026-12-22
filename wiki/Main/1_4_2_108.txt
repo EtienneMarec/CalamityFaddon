@@ -139,7 +139,7 @@ The '''1.4.2.108''' update expanded upon [[Fishing]] by adding in several new it
 === Resprites ===
 *Resprited [[Aerial Hamaxe]], [[Air Spinner]], [[Anarchy Blade]], [[Dragoon Drizzlefish]], [[Feather Knife]], [[Forsaken Saber]], [[Galeforce]], [[Goldplume Spear]], [[Skyfringe Pickaxe]], [[Spear of Paleolith]], [[Tradewinds]], [[Waraxe]], and [[Wind Blade]].
 *Resprited [[Aerialite Bar]], [[Aerialite Ore]], [[Harpy Ring]], [[Skyline Wings]], [[Spirit Glyph]], and [[Uelibloom Ore]].
-*Resprited [[Aerospec Breastplate]], [[Aerospec Hat]], [[Aerospec Headgear]], [[Aerospec Helm]], Aerospec Helmet]], [[Aerospec Hood]], and [[Aerospec Leggings]].
+*Resprited [[Aerospec Breastplate]], [[Aerospec Hat]], [[Aerospec Headgear]], [[Aerospec Helm]], [[Aerospec Helmet]], [[Aerospec Hood]], and [[Aerospec Leggings]].
 *Resprited [[Aerialite Brick]], [[Aerialite Brick Wall]], [[Astral Dirt]], [[Astral Ice]], [[Astral Sand]], [[Astral Sandstone]], [[Astral Stone]], [[Hardened Astral Sand]], [[Overloaded Soldier Banner]], [[Phantom Debris Banner]],
 *Resprited Aquatic Dissolution projectile, The Ballista shard and arrow projectiles, Biome Blade projectile, Brimlash projectiles, Forsaken Saber projectile, Greatsword of Blah light projectile, Greentide projectile, Holiday Halberd projectiles, Sky Glaze feather projectile, Stream Gouge projectiles, and Tradewinds feather projectile.
 *Resprited [[Spirit Defense]], [[Spirit Power]], [[Spirit Regen]], and [[Valkyrie (buff)]].

@@ -1,5 +1,4 @@
 {{addon|Calamity: Tales of the Aquatic}}
-{{Historical content}}
 {{item infobox
 | image = Flashing Light Essence.gif
 | stack = 9999

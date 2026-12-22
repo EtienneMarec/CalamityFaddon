@@ -1,4 +1,3 @@
-{{Historical content}}
 {{item infobox
 | body slot = Helmet
 | defense = 3
@@ -12,8 +11,8 @@
 }}
 {{summoned|Reaver Orb|type=minion}}
 
-The '''Reaver Helmet''' was a craftable [[Hardmode]] [[Covering]] headpiece that acted as the summoner headpiece for the [[Reaver armor]] set, granting a total of 36 defense. It was crafted from [[Essence of Sunlight|Essences of Sunlight]], [[Jungle Spores]], and [[Perennial Bar]]s. The helmet provided 3 defense, 5% increased minion damage, +2 max minions, and increased minion knockback.
-<br/>Its set bonus granted an additional 16% minion damage and also summoned a Reaver Orb to fight for the player. The Reaver Orb floated above the player's head and fired spore clouds in multiple directions, dealing 80 damage.
+The '''Reaver Helmet''' is a craftable [[Hardmode]] [[Covering]] headpiece that acts as the summoner headpiece for the [[Reaver armor]] set, granting a total of 36 defense. It is crafted from [[Essence of Sunlight|Essences of Sunlight]], [[Jungle Spores]], and [[Perennial Bar]]s. The helmet provides 3 defense, 5% increased minion damage, +2 max minions, and increased minion knockback.
+<br/>Its set bonus grants an additional 16% minion damage and also summons a Reaver Orb to fight for the player. The Reaver Orb floats above the player's head and fires spore clouds in multiple directions, dealing 80 damage.
 
 == Crafting ==
 === Recipe ===

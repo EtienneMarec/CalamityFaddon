@@ -1,4 +1,4 @@
-{{historical content}}{{npc infobox|type=NPC|environment=prison|ai=pretty bad ngl have you seen the boss fights|life=20,000|defense=15|knockback=50|image2=Drunk Princess map.png|image2caption=Map Icon|hurt=NPC_Hit_1.wav|killed=NPC_Killed_6.wav|listexclude=yes}}{{item infobox
+{{item infobox
 | type = Furniture
 | type2 = Light Source
 | placeable = yes

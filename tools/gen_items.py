@@ -43,7 +43,7 @@ def duration_seconds(raw):
 INVENTED_HISTORICAL = set(json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "historical_invented.json"),
                                          encoding="utf-8"))["pages"])
 # Blocs écrits à la main (classe C#, comportement propre) : jamais générés (18/12, Content/Tiles/Caelus/CaelusOres.cs)
-HANDWRITTEN = {"Pitchblende", "Primordial Ore",
+HANDWRITTEN = {"Pitchblende", "Primordial Ore", "Frigid Bar",
                # Accessoires de Content/Items/Accessories/Lot1222/ (22/12)
                "Architect Whirlhammer", "Illucenic Eye", "Eye of Architectory", "Astral Pearl", "Glittering Astral Eye",
                "Astral Arcanoid Base", "Lunar Arcanoid Base", "Godterminal Arcanoid Base"}

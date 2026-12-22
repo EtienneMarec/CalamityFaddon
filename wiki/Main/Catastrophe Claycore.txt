@@ -49,4 +49,4 @@ Performing a [[stealth strike]] causes the bomb to explode into 4-8 bolts instea
 | show-main = yes
 | show-rogue = yes
 }}
-[[Category:Bombs]]]]
+[[Category:Bombs]]

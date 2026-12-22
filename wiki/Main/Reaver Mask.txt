@@ -1,4 +1,3 @@
-{{Historical content}}
 {{item infobox
 | type = Armor
 | defense = 7
@@ -11,8 +10,8 @@
 | projcaption = Spore Gases
 }}
 
-The '''Reaver Mask''' was a craftable [[Hardmode]] [[Covering]] headpiece that acted as the magic headpiece for the [[Reaver armor]] set, granting a total of 40 defense. It was crafted from [[Essence of Sunlight|Essences of Sunlight]], [[Jungle Spores]], and [[Perennial Bar]]s. The helmet provided 10% increased movement speed and free movement in liquids, along with 7 defense, 15% increased magic damage, 12% reduced mana cost, 5% increased magic critical strike chance, and +80 max mana.
-<br/>Its set bonus granted an additional 5% magic damage and caused enemies to release spore clouds when hit. Spore clouds dealt 15% damage of the attack that spawned them, capped at 25 damage.
+The '''Reaver Mask''' is a craftable [[Hardmode]] [[Covering]] headpiece that acts as the magic headpiece for the [[Reaver armor]] set, granting a total of 40 defense. It is crafted from [[Essence of Sunlight|Essences of Sunlight]], [[Jungle Spores]], and [[Perennial Bar]]s. The helmet provides 10% increased movement speed and free movement in liquids, along with 7 defense, 15% increased magic damage, 12% reduced mana cost, 5% increased magic critical strike chance, and +80 max mana.
+<br/>Its set bonus grants an additional 5% magic damage and causes enemies to release spore clouds when hit. Spore clouds deal 15% damage of the attack that spawned them, capped at 25 damage.
 
 == Crafting ==
 === Recipe ===

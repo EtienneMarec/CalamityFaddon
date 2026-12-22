@@ -158,17 +158,14 @@ Hitting the ground with a lunge will spawn waves of large homing Galaxia bolts r
 }}
 
 == Passive Blessings ==
-{|align=left
 {| class="terraria" align="right" style="width:18em"
 ! colspan="2" | Tropic Rings
 |-
 | [[File:Capricorn's Blessing.png|center]]<br/>[[File:Cancer's Blessing.png|center]]
 |}
 
-|Both passive effects make a ring of stars appear every 8.33 seconds of using the sword. 
-|-
+Both passive effects make a ring of stars appear every 8.33 seconds of using the sword.
 *The {{color|Capricorn's Blessing|#4C89ED}} passive makes a harmless ring of purple stars appear around the player's cursor, with the ring moving away from the player before coming to a stop, and inflicts the [[Armor Crunch]] [[debuff]] |to enemies for 3.33 seconds. 
-|-
 *The {{color|Cancer's Blessing|#CB1977}} passive makes a ring of red stars appear around the player, with the ring following the player closely before coming to a stop. The ring inflicts 3000 damage and has a 40% chance to [[Lifesteal | heal]] the player for 3 health on every hit.
 
 == Crafting ==

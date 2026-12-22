@@ -1,4 +1,4 @@
-{{Historical content}}{{infobox wrapper
+{{infobox wrapper
 |{{item infobox
 | name = Ectoblood
 | type = Crafting material
@@ -13,7 +13,7 @@
 }}
 }}
 
-'''Ectoblood''' was a [[crafting material]] that dropped from enemies in the post-[[Plantera]] [[Dungeon]]. Its sole purpose was to craft [[Ectoplasm]].
+'''Ectoblood''' is a [[crafting material]] that drops from enemies in the post-[[Plantera]] [[Dungeon]]. Its sole purpose is to craft [[Ectoplasm]].
 
 == Crafting ==
 === Used in ===

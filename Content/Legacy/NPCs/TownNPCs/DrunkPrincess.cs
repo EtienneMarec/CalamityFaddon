@@ -273,6 +273,9 @@ namespace CalamityFandom.Content.Legacy.NPCs.TownNPCs
                 stock.Add(("Cinnamon Roll", Item.buyPrice(gold: 8)));
                 stock.Add(("Tequila Sunrise", Item.buyPrice(gold: 10)));
             }
+            foreach (string candle in new[] { "Weightless", "Vigorous", "Resilient", "Spiteful" })
+                stock.Add((candle + " Candle", Item.buyPrice(gold: 50)));
+            stock.Add(("Odd Mushroom", Item.buyPrice(platinum: 1)));
             return stock;
         }
 

@@ -17,7 +17,7 @@
 | duration = Infinite (while in vicinity)
 | tooltip = When placed, nearby players' defense blocks 5% more damage<br/>'Neither rain nor wind can snuff its undying flame'
 | hardmode = yes
-}}{{historical content}}{{npc infobox|type=NPC|environment=prison|ai=pretty bad ngl have you seen the boss fights|life=20,000|defense=15|knockback=50|image2=Drunk Princess map.png|image2caption=Map Icon|hurt=NPC_Hit_1.wav|killed=NPC_Killed_6.wav|listexclude=yes}}The '''Resilient Candle''' is a [[Hardmode]] piece of [[furniture]] that is purchased from the [[Drunk Princess]] for {{gc|50}}. The candle emits light and grants the '''Adamant Will''' [[buff]] to all players within a 120x86 rectangular area, which boosts the effectiveness of defense by 5%.
+}}The '''Resilient Candle''' is a [[Hardmode]] piece of [[furniture]] that is purchased from the [[Drunk Princess]] for {{gc|50}}. The candle emits light and grants the '''Adamant Will''' [[buff]] to all players within a 120x86 rectangular area, which boosts the effectiveness of defense by 5%.
 
 == Notes ==
 *Since a player is 2 tiles wide and just under 3 tiles tall and the candle buffs a 120x86 area, covering a large area with no gaps can be done by placing candles every 243 blocks horizontally and 176 blocks vertically.

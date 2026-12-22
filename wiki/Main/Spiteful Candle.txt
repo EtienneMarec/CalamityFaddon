@@ -17,7 +17,7 @@
 | duration = Infinite (while in vicinity)
 | tooltip = When placed, nearby enemies take 5% more damage.<br/>This extra damage bypasses enemy damage reduction and defense<br/>'Its hateful glow flickers with ire'
 | hardmode = yes
-}}{{historical content}}{{npc infobox|type=NPC|environment=prison|ai=pretty bad ngl have you seen the boss fights|life=20,000|defense=15|knockback=50|image2=Drunk Princess map.png|image2caption=Map Icon|hurt=NPC_Hit_1.wav|killed=NPC_Killed_6.wav|listexclude=yes}}The '''Spiteful Candle''' is a [[Hardmode]] piece of [[furniture]] that is purchased from the [[Drunk Princess]] for {{gc|50}}. The candle emits light and grants the '''Spite''' [[buff]] to all players within 120x86 rectangular area, which causes [[enemies]] to take 5% more damage from all sources, regardless of their damage reduction stat.
+}}The '''Spiteful Candle''' is a [[Hardmode]] piece of [[furniture]] that is purchased from the [[Drunk Princess]] for {{gc|50}}. The candle emits light and grants the '''Spite''' [[buff]] to all players within 120x86 rectangular area, which causes [[enemies]] to take 5% more damage from all sources, regardless of their damage reduction stat.
 
 == Notes ==
 *This does not affect enemies with more than 99% DR such as [[Sepulcher]] and [[adult Eidolon Wyrm]]s.

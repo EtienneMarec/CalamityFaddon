@@ -1,5 +1,4 @@
-{{infobox wrapper
-|{{item infobox
+{{item infobox
 | type = Weapon
 | type2 = Crafting material
 | damagetype = Summon

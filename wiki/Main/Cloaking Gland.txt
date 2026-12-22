@@ -1,4 +1,3 @@
-{{Historical content}}
 {{infobox wrapper
 |{{item infobox
 | type = Crafting material
@@ -13,7 +12,7 @@
 }}
 }}
 
-'''Cloaking Glands''' were a [[Pre-Hardmode]] [[crafting material]] dropped by several aquatic cloaking [[enemies]]. It was solely used to craft [[Anechoic Coating]].
+'''Cloaking Glands''' are a [[Pre-Hardmode]] [[crafting material]] dropped by several aquatic cloaking [[enemies]]. It is solely used to craft [[Anechoic Coating]].
 
 == Crafting ==
 === Used in ===

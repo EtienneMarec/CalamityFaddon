@@ -1,4 +1,3 @@
-{{Historical content}}
 {{infobox wrapper
 |{{item infobox
 | type = Block
@@ -21,7 +20,7 @@
 }}
 {{distinguish|Cryonic Bar|a post-[[Cryogen]] [[bar]] crafted using [[Cryonic Ore]]s}}
 
-'''Frigid Bars''' were [[Hardmode]] [[bars]] dropped by [[Cryogen]]. They were used to make various ice-themed items.
+'''Frigid Bars''' are [[Hardmode]] [[bars]] dropped by [[Cryogen]]. They are used to make various ice-themed items.
 
 == Crafting ==
 === Used in ===

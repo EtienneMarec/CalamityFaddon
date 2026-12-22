@@ -86,7 +86,7 @@ This update also rebalanced several boss AIs and ported the mod to tModLoader v2
 **[[Brimstone Sword]], [[Cosmic Shiv]], [[Devastation]], [[Devil's Devastation]], [[Elemental Shiv]], [[Galactus Blade]], [[Galileo Gladius]], [[North Pole]]. [[Star Wrath]], [[Swordsplosion]], and [[Tenebreus Tides]].
 **Additionally, [[Durendal]] also only receives 33% of melee swing speed bonuses.
 *The following vanilla melee weapons now fully benefit from melee swing speed as intended:
-**[[Beam Sword]], [[Chlorophyte Claymore]], [[Chlorophyte Saber]], [[Christmas Tree Sword]], [[Death Sickle]], [[Enchanted Sword]], Flying Dragon]], Frostbrand, [[Ice Blade]], [[Ice Sickle]], [[Influx Waver]], [[Meowmere]], [[Seedler]], [[Terra Blade]], [[True Excalibur]], and [[True Night's Edge]].
+**[[Beam Sword]], [[Chlorophyte Claymore]], [[Chlorophyte Saber]], [[Christmas Tree Sword]], [[Death Sickle]], [[Enchanted Sword]], [[Flying Dragon]], [[Frostbrand]], [[Ice Blade]], [[Ice Sickle]], [[Influx Waver]], [[Meowmere]], [[Seedler]], [[Terra Blade]], [[True Excalibur]], and [[True Night's Edge]].
 *Gave the following items auto swing:
 **[[Deadly Sphere Staff]], [[Desert Tiger Staff]], [[Pygmy Staff]], [[Raven Staff]],  [[Stardust Cell Staff]], [[Tempest Staff]], [[Terraprisma]], [[Xeno Staff]], and the [[Tavernkeep|Tavernkeep sentries]].
 *Removed the hidden acceleration and run speed penalty on the [[Abyssal Diving Suit]], [[Flame-Licked Shell]], and [[Ursa Sergeant]] coverings, and on the [[Elysian Guard]] buff.
@@ -159,7 +159,7 @@ This update also rebalanced several boss AIs and ported the mod to tModLoader v2
 ***The Jungle Dragon, Yharon Treasure Bag now drops {{expert|30-35}} Yharon Soul Fragments instead of {{expert|22-28}}.
 **[[Necromantic Geode]]s dropped by [[Ravager]] now drops {{dv|100-120|120-140}} [[Bloodstone]] instead of {{dv|50-60|60-70}}.
 **[[The Perforators]] now drops 10-15 [[Crimtane Bar]]s, [[Vertebrae]], and [[Crimson Seeds]] instead of 12-15 of each, and now drops 25-30 [[Blood Sample]]s instead of 35 to 45.
-**The Perforators Treasure Bag now drops {{expert|30-40}} Blood Samples instead of {{expert|45-60}}, and now drops {{expert|25-30}} [[Ichor]] instead of {{expert|15-30}.
+**The Perforators Treasure Bag now drops {{expert|30-40}} Blood Samples instead of {{expert|45-60}}, and now drops {{expert|25-30}} [[Ichor]] instead of {{expert|15-30}}.
 **[[The Plaguebringer Goliath]] now drops 15-20 [[Plague Cell Canister]]s instead of 10-14, and now drops 25-30 Infected Armor Plating instead of 13-17.
 ***The Plaguebringer Goliath Treasure Bag now drops {{expert|25-30}} Plague Cell Canisters instead of {{expert|13-17}}, and now drops {{expert|30-35}} Infected Armor Plating instead of {{expert|16-20}}.
 **Plantera now drops 25-30 [[Living Shard]]s instead of 12-18.

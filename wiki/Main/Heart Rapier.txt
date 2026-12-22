@@ -1,4 +1,3 @@
-{{historical content}}
 {{item infobox
 | type = Weapon
 | damagetype = Melee
@@ -13,9 +12,9 @@
 | hardmode = yes
 | listexclude = yes
 }}
-The '''Heart Rapier''' was a craftable [[Hardmode]] [[spear]]. Whenever it damaged an enemy, it [[Lifesteal|healed]] the player for 5 HP.
+The '''Heart Rapier''' is a craftable [[Hardmode]] [[spear]]. Whenever it damages an enemy, it [[Lifesteal|heals]] the player for 5 HP.
 
-Its best [[modifier]] was '''Godly'''.
+Its best [[modifier]] is '''Godly'''.
 
 == Crafting ==
 === Recipe ===

@@ -1,6 +1,5 @@
 {{Addon|Tranquility Mod}}
 {{Death mode only}}
-{{Historical content}}
 {{infobox wrapper
 |{{item infobox
 | type = Weapon

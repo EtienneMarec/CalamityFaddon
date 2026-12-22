@@ -1931,7 +1931,6 @@ Some [[NPC|town NPC]]s sell boss or event summoning items after that boss or eve
 | align="center" |{{item|Abyssal Jewel|size=200px}}
 |-
 | align="center" |{{item|THE LORDE|size=120px}}
-|}
 |-
 | align="center" |{{item|Fabsol|size=120px}}
 |}

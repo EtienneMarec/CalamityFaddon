@@ -1,4 +1,3 @@
-{{Historical content}}
 {{Addon|Tranquility Mod}}
 {{item infobox
 | type = Miscellaneous

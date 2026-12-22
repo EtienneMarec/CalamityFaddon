@@ -1,4 +1,3 @@
-{{Historical content}}
 {{item infobox
 | type = Tool
 | type2 = Crafting material
@@ -11,7 +10,7 @@
 | listexclude = yes
 }}
 
-The '''Moonlight''' was a [[Hardmode]] tool and the counterpart to [[Daylight]], moving the clock to night when it is day, "summoning" the moon. It could only be used during the day.
+The '''Moonlight''' is a [[Hardmode]] tool and the counterpart to [[Daylight]], moving the clock to night when it is day, "summoning" the moon. It can only be used during the day.
 
 == Crafting ==
 === Recipe ===
@@ -21,8 +20,8 @@ The '''Moonlight''' was a [[Hardmode]] tool and the counterpart to [[Daylight]],
 {{recipes|ingredient={{PAGENAME}}|historical=only}}
 
 == Notes ==
-*It could not be used when any [[boss]] is alive.
-*It could be used to skip or end a [[Solar Eclipse]].
+*It cannot be used when any [[boss]] is alive.
+*It can be used to skip or end a [[Solar Eclipse]].
 
 {{Historical}}
 {{Master Template Tools

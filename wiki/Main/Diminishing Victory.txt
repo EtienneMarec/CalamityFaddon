@@ -28,4 +28,4 @@
 |show-main = yes
 |show-Spy = yes
 }}
-[[Category:Boomerangs]]]]
+[[Category:Boomerangs]]

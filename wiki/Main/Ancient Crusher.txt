@@ -1,4 +1,3 @@
-{{Historical content}}
 {{Item infobox
 | type = Weapon
 | damage = 55
@@ -16,9 +15,9 @@
 | listexclude = yes
 }}
 
-The '''Ancient Crusher''' was a craftable [[Hardmode]] [[melee weapon]]. When enemies were hit, it created spikes that dealt additional damage for a few seconds. Spikes that critically hit dealt 50% damage. The spikes appeared wherever the enemy was hit, making this more effective on stationary or slow-moving targets.
+The '''Ancient Crusher''' is a craftable [[Hardmode]] [[melee weapon]]. When enemies are hit, it creates spikes that deal additional damage for a few seconds. Spikes that critically hit deal 50% damage. The spikes appear wherever the enemy is hit, making this more effective on stationary or slow-moving targets.
 
-Its best [[modifier]] was '''Legendary'''.
+Its best [[modifier]] is '''Legendary'''.
 
 == Crafting ==
 === Recipe ===

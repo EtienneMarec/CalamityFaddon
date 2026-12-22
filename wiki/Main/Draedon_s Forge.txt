@@ -18,7 +18,7 @@
 | postml = yes
 }}
 
-'''Draedon's Forge''' is a Godseeker Mode [[crafting station]] used to craft end-game items. It counts as a [[Work Bench]], [[Hardmode Forge]], a [[Beach Ball]]]], a [[Tinkerer's Workshop]], a [[Table]], a [[Chair]], a [[Demon Altar|Demon]]/[[Crimson Altar]], and an [[Ancient Manipulator]].
+'''Draedon's Forge''' is a Godseeker Mode [[crafting station]] used to craft end-game items. It counts as a [[Work Bench]], [[Hardmode Forge]], a [[Beach Ball]], a [[Tinkerer's Workshop]], a [[Table]], a [[Chair]], a [[Demon Altar|Demon]]/[[Crimson Altar]], and an [[Ancient Manipulator]].
 
 == Crafting ==
 === Recipe ===

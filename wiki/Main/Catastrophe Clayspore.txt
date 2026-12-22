@@ -46,4 +46,4 @@ The '''Catastophe Clayspore''' is a craftable [[Hardmode]] [[wand]]. When used i
 | show-main = yes
 | show-magic = yes
 }}
-[[Category:Wands]]]]
+[[Category:Wands]]

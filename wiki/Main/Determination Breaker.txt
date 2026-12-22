@@ -1,4 +1,3 @@
-{{historical content}}
 {{item infobox
 | type = Covering
 | rare = 3
@@ -8,14 +7,14 @@
 | listexclude = yes
 }}
 
-The '''Determination Breaker''' was a craftable [[Pre-Hardmode]] [[covering]]. When equipped, it removed player [[immunity frames]] and any contact to [[Lava]] would instantly kill the player.
+The '''Determination Breaker''' is a craftable [[Pre-Hardmode]] [[covering]]. When equipped, it removes player [[immunity frames]] and any contact to [[Lava]] instantly kills the player.
 
 == Crafting ==
 === Recipe ===
 {{recipes|view=infobox|result={{PAGENAME}}|historical=only}}
 
 == Notes ==
-*While this item was equipped, any piercing or contact damage would rapidly damage the player.
+*While this item is equipped, any piercing or contact damage rapidly damages the player.
 
 == Trivia ==
 *This item references the video game ''[[wikipedia:Undertale|Undertale]]''. Its name references "Determination", an important concept in ''Undertale''. Additionally, its effect is a reference to the fight with ''Sans'', where the player also takes damage from attacks every single frame. This is further referenced in the tooltip, where "The bad time" references Sans' iconic line, "you're gonna have a bad time."

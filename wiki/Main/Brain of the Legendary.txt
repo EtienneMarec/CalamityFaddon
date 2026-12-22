@@ -1,5 +1,4 @@
 {{addon|Calamity: Tales of the Aquatic}}
-{{Historical content}}
 {{item infobox
 | type = Covering
 | tooltip = 25 defense<br>
@@ -21,16 +20,16 @@ adrenalide mode damage increased by 20%<br>
 }}
 {{summoned|type=minion|Little Blood Demon}}
 
-The '''Brain of the Legendary''' was a craftable post-[[Purgatory Arbiter, Umbrus]] [[covering]]. It provided:25 defense<br>
+The '''Brain of the Legendary''' is a craftable post-[[Purgatory Arbiter, Umbrus]] [[covering]]. It provides: 25 defense<br>
 20% damage increase <br/> 
 25% damage reduction increase <br>
 2 seconds rage duration increase <br>
 20% max health increase <br>
 50% mining speed increase <br>
 +4 max minion slots<br>
-Minions had a 5% chance to cause Confused<br>
+Minions have a 5% chance to cause Confused<br>
 40% summon damage increase <br>
-Created little blood demons that dealt 40 contact damage for every minion slot<br>
+Creates little blood demons that deal 40 contact damage for every minion slot<br>
 adrenalide mode damage increased by 20%<br>
 
 ==Crafting==

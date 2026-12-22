@@ -1,4 +1,3 @@
-{{historical content}}
 {{infobox wrapper
 |{{item infobox
 | name = Living Dew Droplet
@@ -15,7 +14,7 @@
 }}
 {{dablink|Not to be confused with [[Living Dew]], an [[covering]].}}
 
-'''Living Dew Droplets''' were a [[Hardmode]] [[crafting materials | crafting material]] dropped by certain [[Jungle]] enemies. They were solely used to make [[Everglade Spray]] and [[Ancient Feather]]s.
+'''Living Dew Droplets''' are a [[Hardmode]] [[crafting materials | crafting material]] dropped by certain [[Jungle]] enemies. They are solely used to make [[Everglade Spray]] and [[Ancient Feather]]s.
 
 == Crafting ==
 === Used in ===

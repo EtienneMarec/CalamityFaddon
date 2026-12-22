@@ -40,7 +40,7 @@
 }}
 }}
 
-The '''Tempest Toddler''' is a [[Hardmode]] [[enemy]] that rarely spawns in the [[Surface]] [[Desert]], and [[Underground]] Desert at an even rarer chance. It attacks by accelerating towards the player for a short time, pauses, and repeats. It is summoned by [[The Magnificent Lightning Avian] and is more aggressive during the fight.
+The '''Tempest Toddler''' is a [[Hardmode]] [[enemy]] that rarely spawns in the [[Surface]] [[Desert]], and [[Underground]] Desert at an even rarer chance. It attacks by accelerating towards the player for a short time, pauses, and repeats. It is summoned by [[The Magnificent Lightning Avian]] and is more aggressive during the fight.
 
 == Notes ==
 *Tempest Toddler spawned by The Magnificent Lightning Avian will not drop any [[Desert Feather]]s.
