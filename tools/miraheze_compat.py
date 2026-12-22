@@ -150,9 +150,11 @@ def fix_module_item(text):
     text = _replace_once(text, "\t\twidth, height = getSizeInfo(image)\n",
                          "\t\twidth, height = getSizeInfo(image)\n"
                          "\t\tif not width and not height then width, height = maxwidth, maxheight end -- Miraheze\n", title)
-    # image absente : seul le texte est affiché (sinon le nom apparaît deux fois, dont une en lien rouge vers le fichier)
+    # image absente : seul le texte est affiché, même avec mode=image (sinon le nom apparaît deux fois, dont une en lien rouge vers le fichier)
     text = _replace_once(text, "\t\timage_output = images(image_arg, _link,",
-                         "\t\timage_output = output_text and not hasImage(image_arg) and '' or images(image_arg, _link,", title)
+                         "\t\tif not hasImage(image_arg) then\n\t\t\toutput_image, output_text = false, true\n"
+                         "\t\t\tif text == '' then text = hovertext end\n\t\tend\n"
+                         "\t\timage_output = not output_image and '' or images(image_arg, _link,", title)
     text = _replace_once(text, "\nlocal getIdText = function(_type)\n", '''
 -- Miraheze: Module:Item/files is the list of the pictures sent to the wiki (written by tools/miraheze_export.py)
 local function hasImage(image)

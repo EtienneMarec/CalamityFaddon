@@ -1,7 +1,7 @@
 {{Addon|Calamity: Community Remix}}
 {{infobox wrapper
 |{{item infobox
-| type = Misc
+| type = Miscellaneous
 | tooltip = Certificate awarded to <code>player name</code> for completing the Trial of the Calamity<br/>Right-click in the inventory to receive a full copy in your Documents folder
 | rare = 1
 | sell = {{value|0|0|0|0}}

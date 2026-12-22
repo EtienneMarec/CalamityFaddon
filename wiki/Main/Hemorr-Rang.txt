@@ -31,4 +31,4 @@ The '''Hemorr-Rang''' is a [[Pre-Hardmode]] [[Spy]] [[Boomerangs|Boomerang]] dro
 | show-rogue = yes
 }}
 [[Category:Boomerangs]]
-[[Category:Spy Weapons]]
+[[Category:Spy weapons]]

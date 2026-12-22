@@ -34,4 +34,4 @@ Stealth Strike immediately breaks off all the pieces of the weapon and begin hom
 | show-rogue = yes
 }}
 [[Category:Daggers]]
-[[Category:Spy Weapons]]
+[[Category:Spy weapons]]

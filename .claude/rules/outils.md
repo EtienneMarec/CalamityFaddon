@@ -8,6 +8,7 @@ paths:
 ```bash
 dotnet build CalamityFandom.csproj              # compile + empaquette Mods/CalamityFandom.tmod
 python tools/wiki_index.py                      # régénère data/wiki_index.json et reports/*.md
+# tools/textcache.py : lecture avec cache des milliers de petits fichiers, utilisée par wiki_index.py (3 min 40 -> 15 s)
 python tools/import_sprite.py "Nom.png" Content/.../Nom.png [--strip] [--scale 2]
 python tools/extract_calamity_dll.py            # après une mise à jour de Calamity sur le Workshop
 python tools/extract_calamity_dll.py --mod SubworldLibrary   # DLL de SubworldLibrary (dimensions) -> lib/

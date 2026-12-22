@@ -43,4 +43,4 @@
 | show-magic = yes
 }}
 
-[[Category:Magic Guns]]
+[[Category:Magic guns]]

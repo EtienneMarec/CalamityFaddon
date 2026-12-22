@@ -18,6 +18,8 @@ import json
 import os
 import re
 
+from textcache import read
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # fandom_dump_txt/ : le wiki Fandom d'origine, jamais modifié (référence du mode Full Fandom)
 FANDOM = os.path.join(ROOT, "fandom_dump_txt")
@@ -207,7 +209,7 @@ def load_calamity_classes():
     declarations, duplicates = {}, []
     for path in glob.glob(os.path.join(CALAMITY, "**", "*.cs"), recursive=True):
         try:
-            text = open(path, encoding="utf-8-sig", errors="replace").read()
+            text = read(path, "utf-8-sig")
         except OSError:
             continue
         for m in CLASS_DECL.finditer(text):
@@ -226,7 +228,7 @@ def load_calamity_classes():
 
 
 def code_stats(path, kind):
-    text = open(os.path.join(ROOT, path), encoding="utf-8-sig", errors="replace").read()
+    text = read(os.path.join(ROOT, path), "utf-8-sig")
     prefix = "NPC" if kind == "ModNPC" else "Item"
     fields = NPC_FIELDS if kind == "ModNPC" else ITEM_FIELDS
     stats = {}
@@ -327,7 +329,7 @@ def load_implemented():
     paths = glob.glob(os.path.join(ROOT, "Content", "**", "*.cs"), recursive=True) + \
         glob.glob(os.path.join(ROOT, "Common", "**", "*.cs"), recursive=True)
     for path in paths:
-        for m in re.finditer(r"Wiki\s*:\s*([^\n]+?\.txt)", open(path, encoding="utf-8-sig").read()):
+        for m in re.finditer(r"Wiki\s*:\s*([^\n]+?\.txt)", read(path, "utf-8-sig")):
             name, rel = m.group(1).strip(), os.path.relpath(path, ROOT).replace(os.sep, "/")
             done.setdefault(name, rel)
             # Titre de la page plutôt que nom du fichier du dump (« Hell's Bells.txt » pour « Hell_s Bells.txt ») : les deux
@@ -383,13 +385,13 @@ def main():
     index = {}
     for fname in sorted(f for f in os.listdir(OUR_MAIN) if f.endswith(".txt")):
         stem = fname[:-4]
-        text = open(os.path.join(OUR_MAIN, fname), encoding="utf-8", errors="replace").read()
+        text = read(os.path.join(OUR_MAIN, fname))
         page = parse_page(text)
         title = titles.get(f"Main/{fname}") or file_to_title(stem)
         page["file"] = fname
         page["title"] = title
         original = os.path.join(FANDOM, fname)
-        if not os.path.exists(original) or open(original, encoding="utf-8", errors="replace").read() != text:
+        if not os.path.exists(original) or read(original) != text:
             page["edited"] = True
         if fname in implemented:
             page["implemented"] = implemented[fname]

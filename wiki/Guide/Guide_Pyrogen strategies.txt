@@ -11,3 +11,8 @@ Tips and tricks
 * Dodge
 * Don't get hit
 * And get good
+
+{{Guides
+| show-main = yes
+| show-boss = yes
+}}

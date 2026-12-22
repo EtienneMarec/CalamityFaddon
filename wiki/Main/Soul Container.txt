@@ -1,7 +1,7 @@
 {{Historical content}}
 {{Addon|Tranquility Mod}}
 {{item infobox
-| type = Miscellanous
+| type = Miscellaneous
 | rare = 0
 | use = 10
 | stack = 1

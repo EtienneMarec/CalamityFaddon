@@ -1,7 +1,7 @@
 {{addon|Calamity: Tales of the Aquatic}}
 {{item infobox
 | type = Covering
-| type2 = Crafting Material
+| type2 = Crafting material
 | defense = 12
 | setbonus = Increased defense, life regeneration, movement speed, jump speed and flight time<br/>The wearer can run super fast and auto-jump<br/>Debuffs are stronger and longer<br/>All attacks inflict Moon Burnt<br/>Fairies are spawned while running, exploding upon contacting enemies
 | rare = 10

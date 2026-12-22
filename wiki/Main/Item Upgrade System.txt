@@ -42,3 +42,5 @@ All items classified as Mythic and higher get a gradual stat increase: their sta
 * The Diving Helmet and Diving Gear are classified Common, with Jellyfish Diving Gear and Arctic Diving Gear being Rare. Upgrades increase their breathing extension time by 1% (from 70 seconds).
 * The Breathing Reed is Common and its breath increase increases (additively from 100%) with upgrades; a max level Breathing Reed will increase the player’s breathing time to 52.5 seconds.
 * WIP
+
+[[Category:Game mechanics]]

@@ -2,7 +2,7 @@
 
 {{item infobox
 | type = Covering
-| type2 = Crafting Material
+| type2 = Crafting material
 | defense = 10
 | tooltip = Increased defense, life regeneration and movement speed<br/>The wearer can run super fast<br/>Water and ice debuffs are stronger<br/>All attacks inflict Crush Depth<br/>Spawns a fairy that shoots homing petals at enemies
 | rare = 7

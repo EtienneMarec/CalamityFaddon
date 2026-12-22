@@ -107,9 +107,15 @@ def oversized_numbers():
     return found
 
 
+ENABLED = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))), "Mods", "enabled.json")
+
+
+def mod_enabled():
+    return not os.path.exists(ENABLED) or "CalamityFandom" in open(ENABLED, encoding="utf-8").read()
+
+
 def main():
-    enabled = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))), "Mods", "enabled.json")
-    if os.path.exists(enabled) and "CalamityFandom" not in open(enabled, encoding="utf-8").read():
+    if not mod_enabled():
         sys.exit("CalamityFandom n'est pas activé (Mods/enabled.json) : tModLoader le désactive après un plantage au chargement.")
     if stale_tmod():
         sys.exit("Le .tmod est plus ancien que les sources : relancer dotnet build avec le jeu fermé (erreur TML003 sinon).")
@@ -129,6 +135,7 @@ def main():
 
 def run(mode):
     print(f"===== mode {mode}")
+    mods = open(ENABLED, "rb").read() if os.path.exists(ENABLED) else None
     reports = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "reports")
     env = dict(os.environ, CALFANDOM_SELFTEST="1", CALFANDOM_REPORTS=reports, CALFANDOM_MODE=mode,
                CALFANDOM_DUMP=os.path.join(os.path.dirname(reports), "data"))
@@ -142,10 +149,18 @@ def run(mode):
     lines_q = queue.Queue()
     threading.Thread(target=lambda: [lines_q.put(l) for l in proc.stdout] + [lines_q.put(None)], daemon=True).start()
     deadline = time.time() + 600
+    silent = time.time()
     while True:
         try:
-            line = lines_q.get(timeout=max(1, min(240, deadline - time.time())))
+            line = lines_q.get(timeout=5)
+            silent = time.time()
         except queue.Empty:
+            # Erreur de chargement attrapée en silence : tModLoader désactive le mod et recharge les autres sans lui
+            if not mod_enabled():
+                failed = "chargement du mod en erreur"
+                break
+            if time.time() < min(silent + 240, deadline):
+                continue
             failed = "serveur bloqué (plus de 4 minutes sans sortie)" if time.time() < deadline else "délai de 10 minutes dépassé"
             break
         if line is None:
@@ -164,6 +179,8 @@ def run(mode):
     if proc.poll() is None:
         proc.kill()
     proc.wait()
+    if mods and not mod_enabled():
+        open(ENABLED, "wb").write(mods)  # la liste des mods de l'utilisateur, telle qu'elle était
     lines = [l for l in output if "[SELFTEST]" in l]
     # tModLoader peut attraper l'erreur de chargement sans rien écrire dans la console (« Silently Caught Exception »),
     # désactiver le mod et recharger les autres : l'erreur est alors seulement dans server.log

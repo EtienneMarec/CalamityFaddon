@@ -1,7 +1,7 @@
 {{dedicated|Support Crispy|Developer}}
 {{item infobox
 | image = Broken Modem.png
-| type = Crafting materials
+| type = Crafting material
 | hardmode = yes
 | postml = yes
 | stack = 1

@@ -1,5 +1,5 @@
 {{item infobox
-| type = Quest Item
+| type = Quest item
 | tooltip = It's covered in dirt
 | rare = 1
 | stack = 9999

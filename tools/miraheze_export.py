@@ -86,6 +86,33 @@ def fandom_original(rel):
     return next((c for c in candidates if os.path.isfile(c)), None)
 
 
+def near_redirects(out):
+    """Lien vers un titre qui n'existe qu'avec d'autres majuscules ou au pluriel : une redirection dans l'export seulement
+    (dans wiki/, ces titres se confondraient avec la vraie page : Windows et les outils ignorent la casse)."""
+    lower = {}
+    for t in out:
+        lower.setdefault(t.lower(), t)
+    wanted = set()
+    for t, text in out.items():
+        if ":" in t and not t.startswith(("Guide:", "Template:")):
+            continue
+        for m in re.findall(r"\[\[([^\]|#{}<>\n]+)", text):
+            wanted.add(norm(m))
+    added = {}
+    for t in wanted:
+        if t in out or ":" in t:
+            continue
+        low = t.lower()
+        target = next((lower[c] for c in (low, low + "s", low[:-1] if low.endswith("s") else low) if c in lower), None)
+        if target:
+            m = REDIRECT.match(out[target])
+            target = norm(m.group(1)) if m else target
+            if target != t and target in out:
+                added[t] = f"#REDIRECT [[{target}]]"
+    out.update(added)
+    return len(added)
+
+
 def load_pages():
     index = json.load(open(os.path.join(WIKI, "index.json"), encoding="utf-8"))
     data = json.load(open(os.path.join(ROOT, "data", "wiki_index.json"), encoding="utf-8"))
@@ -455,6 +482,8 @@ def build():
     # Extensions du Fandom absentes de Miraheze (ParserPower, Cargo, LuaCache) : voir tools/miraheze_compat.py
     n = miraheze_compat.apply(out, os.path.join(WIKI, "Main"))
     print(f"Compatibilité Miraheze : {n} recettes dans Module:Recipes/data")
+
+    print(f"Redirections ajoutées pour des liens à une majuscule ou un pluriel près : {near_redirects(out)}")
 
     files = collect_files()
     # dépôt commun de Fandom : seulement les fichiers que nos pages utilisent (d'autres ne servaient qu'à des pages

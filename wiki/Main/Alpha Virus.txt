@@ -47,5 +47,5 @@ Performing a [[stealth strike]] with the Alpha Virus will result in the projecti
 | show-rogue = yes
 }}
 [[zh:始源病毒]]
-[[Category:Spy Weapons]]
+[[Category:Spy weapons]]
 [[Category:Spy weapons]]

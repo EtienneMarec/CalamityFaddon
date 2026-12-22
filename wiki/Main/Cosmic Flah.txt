@@ -1,5 +1,5 @@
 {{item infobox
-| type = Crafting material. 
+| type = Crafting material 
 | stack = 9999
 | rare = 13
 | sell = No value

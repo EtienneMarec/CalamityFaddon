@@ -1,8 +1,4 @@
-{| width="100%"
-|<span class="ajaxHide">
-{{summon\|Coverings}}
-</span>
-|}
+:''Main article: [[Coverings]]''
 {| class="terraria lined sortable" width="100%"
 ! colspan="8" | Offensive
 |-

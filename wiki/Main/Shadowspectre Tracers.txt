@@ -2,7 +2,7 @@
 {{dedicated|vampyrix_|Developer|type=item}}
 {{item infobox
 | type = Covering
-| type2 = Crafting Material
+| type2 = Crafting material
 | defense = 15
 | tooltip = Counts as wings<br/>Horizontal speed: 15<br/>Acceleration Multiplier: 3<br/>Excellent vertical speed<br/>Flight Time: {{infinity}}<br/>Increased defense, life regeneration, jump speed, movement speed, acceleration and deceleration<br/>The wearer can run super fast, auto-jump and walk on liquids<br/>Greater mobility on ice<br/>Debuffs are stronger and longer<br/>All attacks inflict Umbrus Fumes<br/>Entropic fairies are spawned while running, exploding upon contacting enemies<br/>Press {{key|Down}} twice to perform a slam<br/>Dashes transform you into a shadow, allowing to phase through enemies and projectile<br/>Phasing through enemies and projectiles increase damage that quickly depletes<br/>Enemies with high enough health and projectiles with high enough damage cannot be phased through<br/>'Even Purgatory Arbiter itself needs a pair of some nice shoes!'
 | rare = 16
