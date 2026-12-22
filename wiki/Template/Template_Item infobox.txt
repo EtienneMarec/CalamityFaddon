@@ -498,7 +498,7 @@
 			                --><div class="proj"><!--
 					    -->{{#vardefine:file|{{#sub:{{#var:projText}}|0|-4}}}}<!--
 					    -->{{#vardefine:ext|{{#sub:{{#var:projText}}|-3}}}}<!--
-				            -->{{item|mode=image|{{#var:file}}|ext={{#var:ext}}|size={{{proj{{#var:projNum}}size}}}|link=File:{{#var:projText}}}}<br/><!--
+				            -->{{#ifexist:Media:{{#var:projText}}|{{item|mode=image|{{#var:file}}|ext={{#var:ext}}|size={{{proj{{#var:projNum}}size}}}|link=File:{{#var:projText}}}}<br/>}}<!--
 				            --><b>{{{proj{{#var:projNum}}caption}}}</b><!-- 
 			                --></div><!-- 
 			            -->}}<!--
