@@ -3121,6 +3121,8 @@ Commande : `/wikievent hydrabots` (surface, de nuit de préférence).
 
 ## 270. Archivist, XO-Tell et Aurikia-5220 (22/12, les deux modes)
 
+Déjà vu à l'image (22/12) : l'Archivist, la fenêtre du XO-Tell et le cercle de l'Aurikia s'affichent.
+
 - [ ] **Archivist** : présent dès la création d'un **nouveau monde**, près du spawn ; dans un ancien monde, il arrive dès qu'une
       maison est libre. « Ask » : liste de sujets à droite, la réponse remplace le texte. Il lance des tortues bleues
 - [ ] « Fix » : `/wikigive Derelict Brick` et `/wikigive Energy Core 2`, réparer, attendre 30 s, récupérer le **XO-Tell**
@@ -3131,11 +3133,15 @@ Commande : `/wikievent hydrabots` (surface, de nuit de préférence).
 
 ## 271. Onyx Overlord's Gunsaw (22/12, les deux modes)
 
+Déjà vu à l'image (22/12) : lames et balles partent et touchent la cible.
+
 - [ ] `/wikigive Onyx Overlord's Gunsaw` : garder le clic enfoncé. La tronçonneuse suit la souris et blesse au contact, des lames
       partent jusqu'au curseur (plus loin après 1,5 s) puis reviennent en tournant, des balles partent en rafale, les arbres
       traversés tombent d'un coup
 
 ## 272. Otherworldly Log (22/12, les deux modes)
+
+Déjà vu à l'image (22/12) : la page rouge s'affiche.
 
 - [ ] `/wikigive Otherworldly Log` : l'utiliser affiche la page rouge au milieu de l'écran ; un clic la ferme, Échap aussi (sans
       ouvrir l'inventaire). Lâché pour chaque joueur à la fin du Boss Rush, à côté du Rock

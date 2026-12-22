@@ -74265,6 +74265,70 @@
    "page": "Recipes_Work Bench_register.txt"
   },
   {
+   "result": "Reinforced Freezeplate Wall",
+   "amount": 4,
+   "stations": [
+    "Work Bench"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Freezing Mindustrial Plating"
+     ],
+     "stack": 1
+    }
+   ],
+   "page": "Recipes_Work Bench_register.txt"
+  },
+  {
+   "result": "Freezing Mindustrial Plating",
+   "amount": 1,
+   "stations": [
+    "Work Bench"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Reinforced Freezeplate Wall"
+     ],
+     "stack": 4
+    }
+   ],
+   "page": "Recipes_Work Bench_register.txt"
+  },
+  {
+   "result": "Reinforced Redplate Wall",
+   "amount": 4,
+   "stations": [
+    "Work Bench"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Scorching Mindustrial Plating"
+     ],
+     "stack": 1
+    }
+   ],
+   "page": "Recipes_Work Bench_register.txt"
+  },
+  {
+   "result": "Scorching Mindustrial Plating",
+   "amount": 1,
+   "stations": [
+    "Work Bench"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Reinforced Redplate Wall"
+     ],
+     "stack": 4
+    }
+   ],
+   "page": "Recipes_Work Bench_register.txt"
+  },
+  {
    "result": "Reinforced Acidplate Wall",
    "amount": 4,
    "stations": [

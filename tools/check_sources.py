@@ -53,7 +53,7 @@ def code_sources(folder, mod):
             if "ExtraChecks.Add(" in line and line.count("{") > line.count("}") or re.search(r"ExtraChecks\.Add\(\w+ =>\s*$", line):
                 check = indent
                 continue
-            if line.strip().startswith("//") or NOT_A_SOURCE.search(line) and "QuickSpawnItem" not in line:
+            if line.strip().startswith("//") or NOT_A_SOURCE.search(line) and not re.search(r"QuickSpawnItem|Item\.NewItem", line):
                 continue
             for text in TEXT.findall(line):  # objets nommés par leur titre (ResolveItem("Flahium Bar"), tableaux)
                 found.setdefault(norm(text), f"{rel}:{n}".replace("\\", "/"))

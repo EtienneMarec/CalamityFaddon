@@ -6633,7 +6633,8 @@ Type « Crafting material » et type2 « Covering » : `gen_items.py` en faisait
 - **[choix]** « Craftable » d'après leur page, mais sans recette nulle part, post-Umbrus : Reinforced Acidplate et Noctiplate (Hellforge, 25 pour 1 Entropic Bar,
   25 Obsidian et 1 Corroded Fossil ou 1 Noctic Reactive Essence), leurs murs (4 par bloc, Work Bench), Void Artifact (15 Entropic Bar, 20 Entropic Frond,
   5 Auric Bar) et Brain of the Legendary (Brain of Confusion, 10 Entropic Bar, 5 Auric Bar) à la Draedon's Forge. Ajoutées aux registres de `wiki/`.
-  Les murs Reinforced Freezeplate et Redplate restent sans source : leurs blocs n'ont pas de sprite.
+  Murs Reinforced Freezeplate et Redplate : leurs blocs ont été renommés sur le wiki (redirections) ; 1 Freezing ou Scorching Mindustrial Plating
+  → 4 murs, et l'inverse (Work Bench).
 - **Esseric Cake** (`Common/World/EssericCake.cs`) : 5 % de l'Esseric Ore du Sky Abyss si celui-ci apparaît un 1er avril (date de l'ordinateur ou du serveur).
   En avoir un dans l'inventaire donne Evercold et change l'image, le nom et l'infobulle de tous les autres objets de l'inventaire ; le vendre coûte 22 pièces de cuivre.
   **[technique]** Seul l'affichage change : les objets gardent leur vrai nom et leurs effets.

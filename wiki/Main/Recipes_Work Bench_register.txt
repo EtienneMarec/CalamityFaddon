@@ -723,6 +723,26 @@
 |Golden Eagle| 1}}<!--
 -->{{recipes/register
 | station = Work Bench
+| result = Reinforced Freezeplate Wall | amount = 4
+| Freezing Mindustrial Plating | 1
+}}<!--
+-->{{recipes/register
+| station = Work Bench
+| result = Freezing Mindustrial Plating | amount = 1
+| Reinforced Freezeplate Wall | 4
+}}<!--
+-->{{recipes/register
+| station = Work Bench
+| result = Reinforced Redplate Wall | amount = 4
+| Scorching Mindustrial Plating | 1
+}}<!--
+-->{{recipes/register
+| station = Work Bench
+| result = Scorching Mindustrial Plating | amount = 1
+| Reinforced Redplate Wall | 4
+}}<!--
+-->{{recipes/register
+| station = Work Bench
 | result = Reinforced Acidplate Wall | amount = 4
 | Reinforced Acidplate | 1
 }}<!--
