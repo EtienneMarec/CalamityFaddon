@@ -687,7 +687,6 @@ Grouped by the page that names them.
 * [[Cyrogen]] : Cyrogen (Lore), Cyrogen Mask, Cyrogen Trophy, Soul of Cyrogen
 * [[Goozma]] : Aristocratic Dainty, Dignified Jelly, Genesis Auric Soul, Vassal's Royal Litter
 * [[Grand Thunder Cnidrion]] : Didgeridoo, Grand Thunder Cnidrion Mask, Grand Thunder Cnidrion Trophy, Storm-Cnidriling Staff
-* [[List of items/m-p]] : Majestic Guard, Old Duke's Scales, Planetary Annihilation, Proporse Pistol
 * [[Profaned Domain]] : Holy Grass, Profaned Stand, Sacred Soil, Sanctified Flower Seeds
 * [[Tarragon Remains]] : Music Box (Tarragon Remains), Tarrablossom, Tarragon Carp, Tarravine
 * [[The Fallen Ascended Master, Xeroc]] : Ascended Master, Xeroc Boss Bag, Primordial Soul, Xeroc's Grand Rock, Xeroc's Guan Dao
@@ -699,8 +698,8 @@ Grouped by the page that names them.
 * [[Blocks]] : Rendplate, Strangeplate, Surtplate
 * [[CanGhostHeal False NPCs]] : Left Golem Fist, The Destroyer Body, The Destroyer Tail
 * [[Falconer]] : Halter, Moonlighter, True Tyrant
-* [[List of items/a-d]] : Augur of the Elements, Celestial Claymore, Cosmic Bolter
 * [[List of items/e-h]] : Earth, Grand Guardian, The Exo Mechanical Trio (Lore)
+* [[List of items/m-p]] : Majestic Guard, Old Duke's Scales, Planetary Annihilation
 * [[Quagmire]] : Spore Sac (projectile 3), Spore Sac (projectile 4), Spore Sac (projectile 5)
 * [[Sigmund]] : Sigmund Mask, Sigmund Trophy, Treasure Bag (Sigmund)
 * [[The Aether]] : Aechor Petal, Spectral Arrow, Swet Ball
@@ -708,6 +707,7 @@ Grouped by the page that names them.
 * [[Aetherial Guardian, Olistene]] : Caelus (Lore), Olistene Trophy
 * [[Destroyer of Sanity]] : Pulsating Flesh, Treasure Bag (Destroyer of Sanity)
 * [[Empyreon]] : Martian Rocket, Saucer Scrap
+* [[List of items/a-d]] : Celestial Claymore, Cosmic Bolter
 * [[Pandora, the Hypnotized Witch]] : Pandora Mask, Treasure Bag (Pandora)
 * [[Pyrogen]] : Heated Profanity, Pyro Stone
 * [[Reactive Guardian, Sodis]] : Microsodic Staff, Spiralis
@@ -737,9 +737,9 @@ Grouped by the page that names them.
 * [[Hydrogen]] : Hydrogen Trophy
 * [[Ionogen]] : Ionogen Trophy
 * [[List of items/i-l]] : Lunar Kunai
+* [[List of items/q-t]] : True Excalibur Shortsword
 * [[Lost Shrine]] : Orb Stand
 * [[Monstro]] : Monstro Mask
-* [[Npc.immune Items]] : True Excalibur Shortsword
 * [[Oxygen]] : Oxygen Trophy
 * [[Paintings]] : 6 x 4
 * [[Pathogen]] : Pathogen Trophy

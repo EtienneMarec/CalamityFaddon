@@ -13004,6 +13004,22 @@ FullFandomRefontes: {
 		Press the Baroclaw key or use the item to summon two large claws that drag the nearest enemy inwards
 		Enemies held by the claws remain trapped for 5 seconds
 		'''
+	NanoblackReaper.Tooltip:
+		'''
+		Annihilates anything it touches with one large swing
+		Takes 10 seconds to charge, each 10% of charge will release homing 75 energy blades
+		Holding it uncharged will rapidly heal you
+		Stealth strikes will release 575 energy blades on hit
+		'She smothered them in Her hatred'
+		'''
+
+	WulfrumAcrobaticsPack.Tooltip:
+		'''
+		While powered, allows for infinite jumping
+		Each subsequent jump without landing requires an increasingly narrow
+		window for when the jump can occur
+		'''
+
 	ClockworkBow.Tooltip:
 		'''
 		Launches cogs

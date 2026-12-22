@@ -6738,7 +6738,7 @@ Suite de la liste « inventions » de `docs/DIFF_FANDOM.md`. En Calamity++, obje
 - **Baroclaw** : +10 défense ; l'objet ou la touche (**[choix]** J) appelle deux pinces au curseur, qui attrapent l'ennemi le plus proche et le tiennent
   5 s là où elles sont apparues (**[choix]** relâché dans des blocs, il revient où il a été attrapé). **[choix]** Portée 50 blocs, une paire à la fois, un coup de 15 toutes les demi-secondes (la démonstration du wiki
   montre des coups répétés). **[technique]** Image des pinces découpée dans l'animation de la page.
-- Restent dans la liste : Tracking Disk, Yateveo Bloom, Nanoblack Reaper, Marksman Bow, Eye of the Storm, colliers de requin...
+- Restent dans la liste : Tracking Disk, Yateveo Bloom, Marksman Bow, Eye of the Storm, colliers de requin...
 
 ### Encadrés de navigation du wiki (22/12, `tools/check_navboxes.py`)
 
@@ -6765,6 +6765,18 @@ Suite de la liste « inventions » de `docs/DIFF_FANDOM.md`. En Calamity++, obje
 - **[choix]** Page Enemies : 9 ennemis ajoutés à leur stade (Estranged Son, Giant Skeleton, Irate Bones, Mega Flocko,
   Tempest Toddler, Crackling, Elemental Spawns, Green Phantom, Blue Demon). Les serviteurs de boss retirés n'y sont pas.
 - **[technique]** `wiki_index.py` inscrit seul dans `wiki/index.json` les pages de `wiki/Main` qui n'y sont pas.
+
+### Nanoblack Reaper et Wulfrum Acrobatics Pack du Fandom (22/12), Full Fandom seulement
+
+Code : `Common/Legacy/FullFandomReaper.cs`. En Calamity++, les deux gardent le fonctionnement de Calamity.
+
+- **Nanoblack Reaper** (page) : bouton tenu 10 s, 75 lames par seconde, puis lancer qui traverse une fois chaque ennemi à
+  75 blocs et explose à 50 % des dégâts ; soin de 93 PV par seconde tenu sans charger ; attaque furtive : 575 lames et rayon triplé.
+  - **[choix]** Une lame fait 5 % des dégâts de l'arme (la page ne dit rien) ; rayon de l'explosion 20 blocs (60 en furtif).
+  - **[choix]** Relâché avant 10 s, il n'est pas lancé. Le clic droit de Calamity (Focus Flurry) n'existe plus.
+- **Wulfrum Acrobatics Pack** (page) : sauts en l'air, fenêtre de 30 images divisée par deux à chaque saut (1 au moins),
+  30 sauts par Energy Orb. Les grappins et la vitesse du sac de Calamity n'existent plus.
+  - **[choix]** La fenêtre s'ouvre quand le joueur commence à tomber ; ratée, il faut toucher le sol pour recommencer.
 
 ## 8 bis. Shortstrike (`tools/gen_shortstrike.py`, `Common/Shortstrike/`, page Shortstrike)
 

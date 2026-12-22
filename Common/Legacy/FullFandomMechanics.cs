@@ -49,16 +49,21 @@ namespace CalamityFandom.Common.Legacy
 
         public override void ModifyTooltips(Item item, List<TooltipLine> tooltips)
         {
-            if (item.type == ItemID.Cog)
-                return;
+            if (item.type != ItemID.Cog)
+                ReplaceTooltip(Mod, item, tooltips, Main.LocalPlayer.GetModPlayer<MechanicPlayer>().ViolencePoints);
+        }
+
+        /// <summary>Replaces the item's tooltip by the wiki's, from Mods.CalamityFandom.FullFandomRefontes.</summary>
+        internal static void ReplaceTooltip(Mod mod, Item item, List<TooltipLine> tooltips, params object[] args)
+        {
             int at = tooltips.FindIndex(l => l.Mod == "Terraria" && l.Name.StartsWith("Tooltip"));
             if (at < 0)
                 at = tooltips.Count;
             tooltips.RemoveAll(l => l.Mod == "Terraria" && l.Name.StartsWith("Tooltip"));
-            string text = Language.GetTextValue("Mods.CalamityFandom.FullFandomRefontes." + item.ModItem.Name + ".Tooltip", Main.LocalPlayer.GetModPlayer<MechanicPlayer>().ViolencePoints);
+            string text = Language.GetTextValue("Mods.CalamityFandom.FullFandomRefontes." + item.ModItem.Name + ".Tooltip", args);
             string[] lines = text.Split('\n');
             for (int i = 0; i < lines.Length; i++)
-                tooltips.Insert(at + i, new TooltipLine(Mod, "Tooltip" + i, lines[i]));
+                tooltips.Insert(at + i, new TooltipLine(mod, "Tooltip" + i, lines[i]));
         }
 
         /// <summary>Placing a Cog must not fire it.</summary>

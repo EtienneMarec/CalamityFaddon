@@ -11,6 +11,10 @@ The '''Wulfrum Acrobatics Pack''' is a [[Pre-Hardmode]] [[covering]]. While equi
 == Crafting ==
 === Recipe ===
 {{recipes|result={{PAGENAME}}}}
+
+== Notes ==
+*The time frame opens when the player starts to fall. Once it is missed, the player must land before jumping again.
+*This is the covering of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it works as in the Calamity Mod: the grappling hook is replaced with two swinging hooks, and the player moves 8% faster and falls 25% faster.
 {{-}}
 {{Master Template Equipables
 | show-main = yes

@@ -32,6 +32,10 @@ Performing a [[stealth strike]] with the Nanoblack Reaper causes the weapon’s 
 === Recipe ===
 {{recipes|view=infobox|result={{PAGENAME}}}}
 
+== Notes ==
+*Releasing the attack button before the 10 seconds are over cancels the throw. Each Energy Blade deals 5% of the weapon's damage, and the explosion has a radius of 20 blocks.
+*This is the weapon of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it keeps the attacks it has in the Calamity Mod, with the stats of this page.
+
 == Tips ==
 *Using the Nanoblack Reaper to heal is always a priority over attacking. The sheer power of its healing is enough to fully heal most players in under 10 seconds, and only then should the player continue attacking.
 

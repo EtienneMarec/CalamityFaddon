@@ -3176,6 +3176,16 @@ En Calamity++, ces objets restent ceux de Calamity.
       fort près de la Steampunker ; un Cog posé au sol ne se tire pas
 - [ ] `/wikigive Violence` : les Violence Points montent dans l'infobulle ; à 2500, « Violence! », puis un coup énorme
 
+## 276. Nanoblack Reaper et Wulfrum Acrobatics Pack (Full Fandom)
+
+`/wikigive Nanoblack Reaper, Wulfrum Acrobatics Pack, Energy Orb`
+
+- [ ] **Nanoblack Reaper** : tenu en main sans cliquer, il soigne très vite. Clic gauche tenu : il tourne au-dessus du joueur
+  et lâche des lames qui suivent les ennemis ; après 10 s il part, traverse chaque ennemi une fois et explose.
+- [ ] Le même avec la furtivité pleine : explosion bien plus large et nuée de lames (vérifier que le jeu ne ralentit pas trop).
+- [ ] **Wulfrum Acrobatics Pack** avec des Energy Orbs : rappuyer sur saut en retombant fait ressauter, de plus en plus
+  difficilement ; un orbe part tous les 30 sauts ; sans orbe, rien. Le grappin redevient normal.
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (21/12) **Objets de Calamity cités sans page** (liens rouges les plus fréquents du wiki en ligne, venus des
