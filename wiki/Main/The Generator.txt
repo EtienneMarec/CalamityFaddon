@@ -17,7 +17,7 @@
 | knockback = 2
 | rare = 5
 | hardmode = yes
-| sell = | sell = {{value|0|7|20}}
+| sell = {{value|0|7|20}}
 | proj = C-R-O-W-N-E-Dsigil.png
 | projcaption = Crowned Sigil
 | element1 = Fire

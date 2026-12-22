@@ -235,3 +235,9 @@ td.result img, td.ingredients img {
 	width: auto;
 	height: auto;
 }
+
+/* {{item}} without a picture on any wiki (about 800 items, enemies and furniture): MediaWiki writes the file name in red
+   next to the link, so the name appeared twice. An icon alone (no text beside it) keeps its name. */
+.mw-parser-output .i > [typeof~="mw:Error"]:not(:only-child) {
+	display: none;
+}

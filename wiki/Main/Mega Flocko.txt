@@ -1,6 +1,5 @@
 {{npc infobox
-| environment = Frost Moon
-| environment = Ice Biome
+| environment = Frost Moon, Ice Biome
 | ai = idk
 | damage = {{element|Cold}} {{dv|1000|2000}}
 | life = {{dv|800|1600}}

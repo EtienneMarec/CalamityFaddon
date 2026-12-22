@@ -479,6 +479,14 @@ def build():
             if dst in files and src not in files and src not in out:
                 out[src] = "#REDIRECT [[" + dst + "]]"
                 n += 1
+        # objets de Calamity renommés par le wiki, encore cités sous leur ancien nom ({{item|Murasama}}) : image de la page
+        index = json.load(open(os.path.join(ROOT, "data", "wiki_index.json"), encoding="utf-8"))
+        renamed = [(old, v["title"]) for v in index.values() if v.get("status") == "renamed" for old in v.get("renamed_from", [])]
+        for old, title in renamed + RENAMED_IMAGES:
+            src, dst = f"File:{old}.png", f"File:{title}.png"
+            if dst in files and src not in files and src not in out and old in alltext:
+                out[src] = "#REDIRECT [[" + dst + "]]"
+                n += 1
         print(f"Redirections de fichiers du Fandom : {n}")
     # pages du Fandom perdues dans le dump (tools/fetch_shared_files.py) : un homonyme à la casse près redirige vers la
     # page gardée (Death prevention -> Death Prevention) ; les autres sont des redirections du Fandom, reprises telles quelles
@@ -782,6 +790,21 @@ def logo_data_uri():
     return "data:image/png;base64," + base64.b64encode(buf.getvalue()).decode("ascii")
 
 
+# images d'ennemis du mod sans fichier sur le Fandom : nom -> (texture, images de la planche)
+NPC_SPRITES = {
+    "Light Cluster": ("Olistene/LightCluster", 1), "Light Floater": ("Olistene/LightFloater", 1),
+    "Light Pod": ("Olistene/LightPod", 2), "Light Portal": ("Olistene/LightPortal", 1),
+    "Ebonmuck Vassal": ("Goozma/EbonmuckVassal", 1), "Asgeliath Vassal": ("Goozma/AsgeliathVassal", 1),
+    "Crimglop Vassal": ("Goozma/CrimglopVassal", 1), "Divingoop Vassal": ("Goozma/DivingoopVassal", 1),
+    "Mechawyrm Head": ("Mechawyrm/MechawyrmHead", 1), "Mechawyrm Body": ("Mechawyrm/MechawyrmBody", 1),
+    "Mechawyrm Tail": ("Mechawyrm/MechawyrmTail", 1),
+}
+# anciens noms que les pages emploient encore, sans que l'index les voie comme des renommages
+RENAMED_IMAGES = [("Auric Tesla Bar", "Auric Bar"), ("Chaos Amulet", "Spelunker's Amulet"), ("Meatmetal Sans", "Ravager"),
+                  ("Providence", "Providence, the Profaned Goddess"), ("The Rot", "The rot"), ("Draedons Remote", "Draedon's Remote"),
+                  ("God Slayer Helm", "God Slayer armor")]
+
+
 def mod_sprites(files, titles):
     """Pages d'objets du mod sans image sur le Fandom (pages à nous, objets sans sprite) : texture de la classe dans le mod
     (Content/**/Items/<Classe>.png, après le commentaire « Wiki: Page.txt »). Planches d'animation ignorées."""
@@ -807,6 +830,17 @@ def mod_sprites(files, titles):
                     continue
             files[name] = os.path.relpath(png, ROOT).replace("\\", "/")
             added += 1
+    os.makedirs(os.path.join(OUT, "npc_sprites"), exist_ok=True)
+    for npc, (texture, frames) in NPC_SPRITES.items():
+        path = os.path.join(ROOT, "Content", "NPCs", texture + ".png")
+        if f"File:{npc}.png" in files:
+            continue
+        if frames > 1:
+            with Image.open(path) as img:
+                path = os.path.join(OUT, "npc_sprites", os.path.basename(texture) + ".png")
+                img.crop((0, 0, img.width, img.height // frames)).save(path)
+        files[f"File:{npc}.png"] = os.path.relpath(path, ROOT).replace("\\", "/")
+        added += 1
     # Objets sans fichier à eux (image de Terraria teintée...) : icône dessinée par le jeu (tools/showcase/icons.py)
     names = os.path.join(GAME_ICONS, "names.json")
     if os.path.exists(names):
