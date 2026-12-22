@@ -6469,6 +6469,12 @@ infobox ; rareté « C4 » (`RarityC4`) ; prix `{{value|0|0|0|0|5}}` : 5e pièce
 - **[choix]** Images : dents de Calamity, Tooth Bomb et Tooth Ball = boule de dents de l'Old Duke teintée, Sandnado de Terraria assombri.
 - Pas fait : l'animation de mort (le corps s'efface dans la tempête, il reste les os). Pas de méthode de Taming.
 
+### Modèles cassés du wiki (22/12)
+
+- **[technique]** `Template:NPC debuffs/dpl`, appelé par 36 pages de debuffs, n'existait pas sur le Fandom : écrit sur le modèle de `Item debuffs/dpl`
+  (durée lue dans `duration` ou `debuffduration`, « ? » si la page n'en donne pas). Appels à des modèles absents retirés de 13 pages ; Dung Defender :
+  le succès « Honour » (Hollow Knight) est retiré, il n'existe pas dans le mod.
+
 ## 8 bis. Shortstrike (`tools/gen_shortstrike.py`, `Common/Shortstrike/`, page Shortstrike)
 
 - **[validé 22/10]** Système créé d'après la page : jauge de 100 points (1 point tous les 10 dégâts d'épée courte et par

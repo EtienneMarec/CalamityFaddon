@@ -30,7 +30,6 @@ The '''Twisted Netherite Axe''' is a craftable Godseeker Mode [[axe]] that infli
 {{recipes|view=infobox|result={{PAGENAME}}}}
 
 {{-}}
-{{Twisted Netherite}}
 {{Master Template Tools
 | show-main = yes
 | show-tool = yes

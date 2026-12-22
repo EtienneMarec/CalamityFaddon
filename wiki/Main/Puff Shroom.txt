@@ -37,4 +37,3 @@ The '''Puff Shroom''' is a [[Pre-Hardmode]] [[summon weapon]] dropped by [[Crabu
 | show-main = yes
 | show-summon = yes
 }}
-{{language info|en=Puff Shroom}}

@@ -30,7 +30,6 @@ The '''Twisted Netherite Shovel''' is a craftable Godseeker Mode [[pickaxe]] tha
 {{recipes|view=infobox|result={{PAGENAME}}}}
 
 {{-}}
-{{Twisted Netherite}}
 {{Master Template Tools
 | show-main = yes
 | show-tool = yes

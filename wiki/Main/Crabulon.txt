@@ -198,8 +198,6 @@ Crabulon enrages outside of the Glowing Mushroom biome and on the [[Surface]], i
 *If the [https://forums.terraria.org/index.php?threads/boss-checklist-in-game-progression-checklist.50668/ Boss Checklist Mod] is installed, its unique despawn message will be "The mycelium crab has gotten too crabby to fight."
 *In the Japanese translation, the name is "クラブロン ''Kuraburon''"
 
-{{bestiary|Crabulon|Crab Shroom}}
-
 == Quotes ==
 
 * "Hello, are you here to place a delivery for my world-famous Delicious Meat, made with Frosted Pigron and Blue Truffles (now 70% bluer)?” (When summoned)

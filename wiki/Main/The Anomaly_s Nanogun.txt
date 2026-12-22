@@ -30,7 +30,7 @@
 
 When used with its secondary fire, the weapon has an effective base damage of 320, base use time of 59, and base knockback of 3.6. It causes the player to recoil in the opposite direction the weapon is fired towards, and simultaneously fires three bombs with varying speeds towards the cursor. Each bomb creates a massive explosion on impact which constantly damages enemies within radius.
 
-On primary fire, {{charge|0.8|250|140}} On secondary fire, it consumes 0.375 units of charge per use. As such, the secondary fire can be used continuously from full charge 666 times, or for 11 minutes and 17 seconds. 
+On primary fire, it consumes 0.8 units of [[charge]] per use. With a full charge of 250 units, it can be used 312 times. On secondary fire, it consumes 0.375 units of charge per use. As such, the secondary fire can be used continuously from full charge 666 times, or for 11 minutes and 17 seconds. 
 
 {{Modifier|ranged}}
 
@@ -50,4 +50,3 @@ On primary fire, {{charge|0.8|250|140}} On secondary fire, it consumes 0.375 uni
 | show-main = yes
 | show-ranged = yes
 }}
-{{language info|en=The Anomaly's Nanogun}}

@@ -43,4 +43,3 @@ The '''Onyx Minigun''' is a craftable Epilogue [[gun]] that is the direct upgrad
 }}
 
 [[Category:Guns]]
-{{language info|en=Onyxia}}

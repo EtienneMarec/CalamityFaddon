@@ -1,0 +1,15 @@
+<includeonly>
+{{#forargs:debuff|number|name|{{#ifeq:{{#var:name}}|{{ROOTPAGENAME}}|
+{{!}}-
+{{!}} {{!}} {{item|mode=table|{{{%PAGE%}}}|image={{{%PAGE%}}}.png}}
+{{!}} {{!}} {{{debuffduration{{#var:number}}|{{{duration{{#var:number}}|?}}}}}}
+{{!}} {{!}} {{{debuffchance{{#var:number}}|?}}}
+{{!}}-
+|}}
+}}
+</includeonly>
+<noinclude>
+Row of the "From NPCs" table of the debuff pages: NPCs whose infobox names the debuff.
+{{Dpl pages}}
+[[Category:DPL]]
+</noinclude>

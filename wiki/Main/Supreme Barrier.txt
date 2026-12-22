@@ -70,7 +70,6 @@ When equipped, the player can double-tap a horizontal movement key to perform a 
 {{recipes|result={{PAGENAME}}}}
 {{mode|No recipe is known.|In Calamity++, it is crafted at [[Draedon's Forge]] from an [[Asgardian Aegis]], a [[Rampart of Deities]] and 5 [[Shadowspec Bar]]s.}}
 
-{{vh}}
 {{Shadowspec}}
 {{Master Template Equipables
 | show-main = yes
@@ -79,4 +78,3 @@ When equipped, the player can double-tap a horizontal movement key to perform a 
 [[Category:Combat accessories]]
 [[Category:Defensive accessories]]
 [[Category:Restorative accessories]]
-{{language info|en=Supreme Barrier}}

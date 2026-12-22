@@ -43,7 +43,6 @@ It requires at least a [[Picksaw]] to mine, and is used to craft [[Abyss Bar]]s 
 *This ore used to generate in [[The Underworld]], but it was later relocated to the Abyss.
 **This was to give further incentive to explore the Abyss, and also because the ore had issues with generating into the Underworld's [[tgc:Ruined House|ruined houses]].
 
-{{Abyss}}
 {{Master Template Consumables
 | show-main = yes
 | show-ore = yes

@@ -27,7 +27,6 @@
 {{recipes|ingredient={{PAGENAME}}}}
 
 
-{{Angelinite}}
 {{Master Template Consumables
 | show-main = yes
 | show-ore= yes
