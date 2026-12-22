@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calamity Faddon</title>
+<meta name="description" content="A Terraria mod that makes the Calamity Mod match its strangest wiki: bosses, dimensions and items that only a wiki believed in.">
+<meta property="og:title" content="Calamity Faddon">
+<meta property="og:image" content="media/faddon.jpg">
+<style>
+:root { --bg: #14101c; --panel: #1e182b; --ink: #f1ecfa; --soft: #b9aed0; --line: #3a3050; --accent: #ff7a59; color-scheme: dark; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 1.0625rem/1.6 "Segoe UI", system-ui, sans-serif; }
+main { max-width: 68rem; margin: 0 auto; padding: 3rem clamp(1rem, 4vw, 2.5rem) 4rem; }
+h1 { font-size: clamp(2.4rem, 7vw, 4rem); line-height: 1.05; margin: 0 0 .75rem; }
+h2 { margin: 3rem 0 1rem; font-size: 1.6rem; }
+p, li { max-width: 65ch; }
+a { color: var(--accent); }
+a:focus-visible, video:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+video, img { display: block; width: 100%; height: auto; border-radius: 6px; background: var(--panel); }
+.lead { font-size: 1.2rem; color: var(--soft); }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); gap: 1.25rem; padding: 0; margin: 0; list-style: none; }
+.grid figure { margin: 0; }
+figcaption { padding-top: .5rem; color: var(--soft); }
+figcaption b { color: var(--ink); }
+footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--line); color: var(--soft); font-size: .9375rem; }
+</style>
+</head>
+<body>
+<main>
+<h1>Calamity Faddon</h1>
+<p class="lead">When the Calamity Mod community left its Fandom wiki, the wiki kept going, and started inventing. This Terraria mod makes the game match it.</p>
+<p><a href="https://github.com/EtienneMarec/CalamityFaddon">Source code</a> · <a href="https://calamityfaddon.miraheze.org">Wiki of the mod</a> · in development, not released yet</p>
+
+<video controls muted loop playsinline preload="none" poster="media/faddon.jpg" width="1280" height="720" aria-label="Extracts of the mod: bosses and dimensions, with their names. No sound."><source src="media/faddon.mp4" type="video/mp4"></video>
+
+<h2>From the page to the game</h2>
+<ul class="grid">
+<li><figure><img src="media/umbrus.gif" width="480" height="270" loading="lazy" alt="Umbrus, a giant purple armor, fights the player above a snowy forest"><figcaption><b>Purgatory Arbiter, Umbrus</b>, superboss fought after the Boss Rush</figcaption></figure></li>
+<li><figure><img src="media/goozma.gif" width="480" height="270" loading="lazy" alt="Goozma, a green slime god, shoots green orbs"><figcaption><b>Goozma</b>, can be fought before Hardmode or after the Moon Lord</figcaption></figure></li>
+<li><figure><img src="media/wall-of-bronze.gif" width="480" height="270" loading="lazy" alt="A wall of bronze machines as tall as the screen moves across the desert"><figcaption><b>The Wall of Bronze</b>, the mechanical Wall of Flesh</figcaption></figure></li>
+<li><figure><img src="media/mirage-mallah.gif" width="480" height="270" loading="lazy" alt="Mirage Mallah, a golden mask with two floating hands"><figcaption><b>Mirage Mallah</b>, after Golem</figcaption></figure></li>
+<li><figure><img src="media/hypnos.gif" width="480" height="270" loading="lazy" alt="Hypnos, a mechanical brain, sends a line of neurons"><figcaption><b>XP-00 Hypnos</b>, an optional Exo Mech</figcaption></figure></li>
+<li><figure><img src="media/caelus.gif" width="480" height="270" loading="lazy" alt="Flying past the floating structures of Caelus"><figcaption><b>Caelus</b>, one of four dimensions</figcaption></figure></li>
+</ul>
+
+<h2>What is in it</h2>
+<ul>
+<li>More than 1,500 wiki pages implemented: weapons, armor, enemies, bosses, biomes and four dimensions.</li>
+<li>Two modes: Full Fandom keeps only what the wiki says, Calamity++ adds it to Calamity with a balancing pass.</li>
+<li>Systems the wiki made up: elements, proficiency levels, and taming, which lets you spare the bosses.</li>
+<li>Python scripts index the wiki and generate the data, and a headless self-test loads the game in every mode.</li>
+</ul>
+<img src="media/sprites.gif" width="880" height="176" loading="lazy" alt="Rows of item sprites from the mod">
+
+<footer>Made by Etienne Marec. Fan project, not affiliated with the Calamity Mod team or Fandom. The pictures were filmed by the game itself with <a href="https://github.com/EtienneMarec/CalamityFaddon/tree/master/tools/showcase">these scripts</a>.</footer>
+</main>
+</body>
+</html>

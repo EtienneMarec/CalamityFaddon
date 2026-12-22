@@ -34,7 +34,7 @@ SPDX-License-Identifier = "LicenseRef-Calamity AND CC-BY-NC-SA-3.0"
 
 # Images: taken from the wiki (Calamity sprites by Azafure, or images by wiki contributors)
 [[annotations]]
-path = ["**/*.png", "**/*.gif", "**/*.rawimg"]
+path = ["**/*.png", "**/*.gif", "**/*.rawimg", "docs/media/**"]
 precedence = "closest"
 SPDX-FileCopyrightText = ["Azafure, LLC (Calamity sprites)", "Calamity Mod wiki contributors (calamitymod.fandom.com)"]
 SPDX-License-Identifier = "LicenseRef-Calamity AND CC-BY-NC-SA-3.0"
