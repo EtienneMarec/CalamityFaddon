@@ -197,6 +197,7 @@ Since it is a relatively long cycle with multiple occurences of every type of at
 ==== Progression ====
 Supreme Calamitas will perform these attacks once, triggered by her reaching certain amounts of health.
 *'''Upon spawning''', she will summon a randomized "Bullet Hell" of vertical and horizontal Brimstone Hellblasts which travel from one edge of the player's screen to the other. She will be invincible and immobile until the Bullet Hell ends. The sequence of the Hellblasts' direction will always be the same during the Bullet Hell.<nowiki><br/></nowiki>After the Bullet Hell ends, she will teleport to the upper-right corner of the arena and summon the <nowiki>[[Sepulcher]]</nowiki> to assist her before becoming mobile. Ten immobile Brimstone Hearts will spawn along with it, positioned in the upper corners of the arena. When the last of these hearts are destroyed, the Sepulcher will die. The Sepulcher doesn't deal contact damage but instead shoots bursts of Brimstone Darts in diagonal directions from its body segments (in descending order; from last to first segment). Supreme Calamitas will be invincible until the Sepulcher is killed.
+**Throwing [[Holy Water]] onto the Sepulcher turns it into the [[Mastaba]]: the Brimstone Hearts vanish, and the second Sepulcher will not be summoned.
 **While the Sepulcher is alive, Supreme Calamitas will shoot slower and only fire half as many projectiles per attack.
 *Upon reaching '''75% health''', the second Bullet Hell triggers, in which Brimstone Fireblasts are also fired at the player from offscreen. This occurs in every Bullet Hell hereafter.
 *Upon reaching '''50% health''', the third Bullet Hell triggers, in which Brimstone Gigablasts are also fired at the player along with the previous projectiles. This occurs in every Bullet Hell hereafter.
@@ -333,6 +334,8 @@ Supreme Calamitas will perform these attacks once, triggered by her reaching cer
 ! Image !! Name !!Condition
 |-
 | align = center | {{item|mode=table|Sepulcher}} || After the first Bullet Hell and upon reaching 8% health.
+|-
+| align = center | {{item|mode=table|Mastaba}} || When [[Holy Water]] is thrown onto the first Sepulcher, which it replaces.
 |-
 | align = center |{{item|mode=table|Soul Seeker (Supreme)}}|| Upon reaching 20% health.
 |-

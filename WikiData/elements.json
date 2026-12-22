@@ -10776,7 +10776,8 @@
    "Catfish"
   ],
   "Crown Jewel (enemy)": [
-   "Crown Jewel"
+   "Crown Jewel",
+   "class:CalamityMod/KingSlimeJewelRuby"
   ],
   "Hive (enemy)": [
    "Hive"

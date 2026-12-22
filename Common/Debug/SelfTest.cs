@@ -2240,9 +2240,10 @@ namespace CalamityFandom.Common.Debug
             Expect(Lang.GetNPCNameValue(ModContent.NPCType<CalamityMod.NPCs.Yharon.Yharon>()) == "Jungle Dragon, Yharon", "Yharon = Jungle Dragon, Yharon");
             Expect(ElementData.UnresolvedNPCs.All(t => !t.StartsWith("Jungle Dragon")) && !WikiLoot.MissingNPCs.Any(t => t.StartsWith("Jungle Dragon")),
                 "Jungle Dragon, Yharon : éléments et butin trouvés");
-            // Wiki enemies without the parenthesis of their title (04/12): Crown Jewel (enemy) -> Crown Jewel
-            Expect(ModContent.TryFind<ModNPC>("CalamityFandom", "CrownJewelEnemy", out var crownJewel) && Lang.GetNPCNameValue(crownJewel.Type) == "Crown Jewel"
-                && !ElementData.UnresolvedNPCs.Contains("Crown Jewel (enemy)"), "Crown Jewel (ennemi) : nom sans « (enemy) », éléments trouvés");
+            // Crown Jewel (enemy): King Slime's jewel in Calamity, under the name of its page (22/12)
+            Expect(!ModContent.TryFind<ModNPC>("CalamityFandom", "CrownJewelEnemy", out _)
+                && Lang.GetNPCNameValue(ModContent.NPCType<CalamityMod.NPCs.NormalNPCs.KingSlimeJewelRuby>()) == "Crown Jewel"
+                && !ElementData.UnresolvedNPCs.Contains("Crown Jewel (enemy)"), "Crown Jewel (ennemi) : joyau de King Slime, éléments trouvés");
             // Loot of The Magnificent Lightning Avian (04/12): its mask, trophy and lore are the Dragonfolly's (aliases);
             // before, not found, they were removed in Full Fandom
             int folly = ModContent.NPCType<CalamityMod.NPCs.Bumblebirb.Dragonfolly>();

@@ -239,7 +239,8 @@ namespace CalamityFandom.Content.NPCs
 
         public override void OnHitPlayer(Player target, Player.HurtInfo hurtInfo)
         {
-            if (data.DebuffSeconds <= 0 || string.IsNullOrEmpty(data.Debuff))
+            // R.OST only inflicts it with its critical hits (WikiEnemyAttacks)
+            if (data.DebuffSeconds <= 0 || string.IsNullOrEmpty(data.Debuff) || data.Name == "ROST")
                 return;
             if (debuffType < 0)
                 debuffType = FindBuff(data.Debuff);

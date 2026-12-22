@@ -45,6 +45,8 @@ def life_levels(raw):
     if not m:
         return None
     out = [number(p) for p in m.group(1).split("|") if p.strip()]
+    if len(out) == 1 and not m.group(1).split("|")[0].strip():
+        out *= 2  # « {{dv|||280}} » : n'existe qu'en Revengeance (Crown Jewel)
     if len(out) < 2 or None in out:
         return None
     return [int(v) for v in (out + [out[-1]] * 2)[:3]]

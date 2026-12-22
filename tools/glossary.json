@@ -76,11 +76,13 @@
   "classOf": {
   "_doc": "Classe décrite par une page dont le titre est le nom actuel d'une autre classe (Caustic Edge = Tainted Blade depuis le renommage de 2023) ou d'un groupe (22/12). Catégorie.Classe",
   "Caustic Edge": "Items.Weapons.Melee.TaintedBlade",
-  "Signus, Envoy of the Devourer": "NPCs.Signus"
+  "Signus, Envoy of the Devourer": "NPCs.Signus",
+  "Crown Jewel (enemy)": "NPCs.KingSlimeJewelRuby"
  },
  "nameOnly": {
   "_doc": "Nom d'une seule classe (PNJ) quand la page du wiki porte un autre nom mais que les objets liés gardent l'ancien (03/12)",
   "The Magnificent Lightning Avian": ["Dragonfolly", "Bumblefuck"],
+    "Crown Jewel": ["NPCs.KingSlimeJewelRuby"],
     "Aether Valkyrie": ["NPCs.CloudElemental"]
  },
  "replacements": {
@@ -113,7 +115,8 @@
     "Goblin Summoner": ["Goblin Warlock"],
     "The Twins": ["Retinazer", "Spazmatism"],
     "Leviathan and Anahita": ["The Leviathan", "Anahita"],
-    "Crown Jewel (enemy)": ["Crown Jewel"],
+    "Cheese Puffs": ["Cheese Puff"],
+    "Crown Jewel (enemy)": ["class:CalamityMod/KingSlimeJewelRuby"],
     "Red mothafucka": ["Crimulan Slime God"],
     "Why He Ourple": ["Ebonian Slime God"],
     "Slime LOSER": ["The Slime God"],

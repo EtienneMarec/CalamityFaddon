@@ -11287,6 +11287,30 @@ NPCs: {
 		}
 	}
 
+	Mastaba: {
+		DisplayName: Mastaba
+		Bestiary: A gruesome hand formed from the destabilized essence of the Sepulcher. While it may be weaker, its sheer hatred and malice has granted it complete intangibility.
+	}
+
+	Puff.Bestiary: No one knows what fills them. It never stays inside for long.
+	DirtPuff.DisplayName: Dirt Puff
+	SandPuff.DisplayName: Sand Puff
+	SporePuff.DisplayName: Spore Puff
+	IcePuff.DisplayName: Ice Puff
+	WaterPuff.DisplayName: Water Puff
+	HellPuff.DisplayName: Hell Puff
+	CheesePuff.DisplayName: Cheese Puff
+
+	IrateBones: {
+		DisplayName: Irate Bones
+		Bestiary: Guards of the Dungeon whose anger woke with the ancient spirits of light and dark, and never settled again.
+	}
+
+	TheMelter: {
+		DisplayName: The Melter
+		Bestiary: The culmination of a being of despair as it wanders the ruins that were once its city.
+	}
+
 	GemDevourer: {
 		DisplayName: Gem Devourer
 		Bestiary: A crystalline serpent drawn to the Shimmer, gorging itself on the gems it finds there.
