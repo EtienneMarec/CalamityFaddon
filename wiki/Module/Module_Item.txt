@@ -178,11 +178,9 @@ local function getSizeInfo(image)
 end
 
 local function getImageSize(image, width, height, scale, maxwidth, maxheight)
-	-- get size info from image file itself (may be expensive)
-	local w, h = getSizeInfo(image) -- store data to cache
-
+	-- get size info from image file itself (expensive: 99 calls per page at most), only when no size is given
 	if not width and not height and (scale or maxwidth or maxheight) then
-		width, height = w, h
+		width, height = getSizeInfo(image)
 	end
 
 	-- apply scale to width/height if needed

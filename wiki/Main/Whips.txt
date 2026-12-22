@@ -1,1 +1,17 @@
-#REDIRECT [[Whip]]
+'''Whips''' are [[summon weapons]] swung at close range. They hit every enemy along their length, and [[minions]] focus on the last enemy hit by one.
+
+== Types ==
+{{dpl
+| col = ! colspan=2 {{!}} Name !! Damage !! Velocity !! Use Time !! Knockback !! [[Rarity]] !! <abbr title=Hardmode>HM</abbr> !! <abbr title="Godseeker Mode">GM</abbr> !! Sell
+| cat = Whips
+| format = :Whips/dpl
+}}
+
+{{Master Template Weapons
+| show-main  = yes
+| show-summon = yes
+}}
+
+[[Category:Weapon items| ]]
+[[Category:Summon weapons| ]]
+[[Category:Whips|*]]

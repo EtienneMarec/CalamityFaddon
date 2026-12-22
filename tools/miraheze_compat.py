@@ -147,9 +147,9 @@ def fix_module_item(text):
 	end
 """, title)
     # taille inconnue (fichier absent, limite atteinte) : l'image tient dans le cadre maxsize au lieu de sa taille réelle
-    text = _replace_once(text, "\tlocal w, h = getSizeInfo(image) -- store data to cache\n",
-                         "\tlocal w, h = getSizeInfo(image) -- store data to cache\n"
-                         "\tif not w and not h then w, h = maxwidth, maxheight end -- Miraheze\n", title)
+    text = _replace_once(text, "\t\twidth, height = getSizeInfo(image)\n",
+                         "\t\twidth, height = getSizeInfo(image)\n"
+                         "\t\tif not width and not height then width, height = maxwidth, maxheight end -- Miraheze\n", title)
     return text
 
 

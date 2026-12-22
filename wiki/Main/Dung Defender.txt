@@ -53,12 +53,11 @@ Dung Defender accompanies each attack with jovial laughter:
 
 <hr />
 
-{{Stagger
-|Dung Defender falls over onto his back flailing his limbs.
-|16, 1 (Descending Dark/Desolate Dive)
-|3
-|8
-|<1s per hit}}
+'''Stagger:''' Dung Defender falls over onto his back flailing his limbs.
+* Hits to stagger: 16, 1 (Descending Dark/Desolate Dive)
+* Hits to stagger in a combo: 3
+* Maximum number of hits: 8
+* Combo time: <1s per hit
 
 <hr />
 

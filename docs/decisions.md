@@ -6506,6 +6506,17 @@ infobox ; rareté « C4 » (`RarityC4`) ; prix `{{value|0|0|0|0|5}}` : 5e pièce
   ni la Grimesand : le bord du Sky Abyss et les îles volantes s'écrouleraient.
 - Exoterrestrial Dust : dunes au fond de The Exosphere (page), pioche 250 (Blossom Pickaxe). **[technique]** Sol d'Aeroplate caché dessous.
 
+### Pages spéciales du wiki en ligne (22/12)
+
+- **[technique]** `Module:Item` ne lit la taille d'une image que si aucune taille n'est donnée : cet appel est « coûteux » pour
+  MediaWiki (99 au plus par page). Main Page, Enemies et Challenges passent de 231, 263 et 106 appels à 0.
+  `tools/miraheze_compat.py` suit la nouvelle ligne.
+- **[technique]** Redirections en boucle du Fandom (Rogue, Rogue Class, Rogue Stealth, Rogue weapon(s), Throwing weapon) : elles mènent à
+  *Spy*, *Spy stealth* et *Spy weapons*, les pages qui décrivent la classe.
+- **[choix]** *Whips* et *Whip* se renvoyaient l'une à l'autre : *Whips* devient une vraie page, avec le tableau des neuf fouets (son
+  modèle de ligne, `Whips/dpl`, existait déjà). Catégories Whips, Darts, Dart guns et Soul items créées.
+- **[choix]** Dung Defender : le modèle absent `Stagger` est remplacé par une liste, avec les intitulés du wiki de Hollow Knight.
+
 ## 8 bis. Shortstrike (`tools/gen_shortstrike.py`, `Common/Shortstrike/`, page Shortstrike)
 
 - **[validé 22/10]** Système créé d'après la page : jauge de 100 points (1 point tous les 10 dégâts d'épée courte et par
