@@ -200,7 +200,8 @@ namespace CalamityFandom.Common.Systems
     /// <summary>"YuH": Calamity's Aero Slime sprite (4 frames) instead of the player.</summary>
     public class AeroSlimeLayer : PlayerDrawLayer
     {
-        public override Position GetDefaultPosition() => new AfterParent(PlayerDrawLayers.FrontAccFront);
+        // Not a child of a layer of the player: hiding the parent would hide it too
+        public override Position GetDefaultPosition() => PlayerDrawLayers.AfterLastVanillaLayer;
 
         public override bool GetDefaultVisibility(PlayerDrawSet drawInfo) => drawInfo.drawPlayer.GetModPlayer<SecretPlayerNames>().YuH;
 

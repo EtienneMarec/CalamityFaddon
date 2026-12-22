@@ -168,7 +168,8 @@ namespace CalamityFandom.Content.Items.Armor
     /// <summary>The player as a hornet (the page's "Hornet" image).</summary>
     public class HornetFormLayer : PlayerDrawLayer
     {
-        public override Position GetDefaultPosition() => new AfterParent(PlayerDrawLayers.Wings);
+        // Not a child of a layer of the player: hiding the parent would hide it too
+        public override Position GetDefaultPosition() => PlayerDrawLayers.AfterLastVanillaLayer;
 
         public override bool GetDefaultVisibility(PlayerDrawSet drawInfo) => drawInfo.drawPlayer.GetModPlayer<HornetRoundPlayer>().Hornet;
 
