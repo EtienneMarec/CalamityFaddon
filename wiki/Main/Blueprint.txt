@@ -1,0 +1,31 @@
+{{item infobox
+| type = Quest item
+| image = Blueprint (Swift Sword).png
+| stack = 1
+| tooltip = Bring it to the Collector to unlock the item in his shop
+| rare = quest
+| sell = No value
+}}
+
+A '''Blueprint''' is an item that unlocks a new item in the shop of the [[Collector]]. When the player selects the Collector's "Shop" option with a Blueprint in their inventory, it is removed from the inventory and its item can be bought from then on. Once this is done, the Blueprint stops being able to drop.
+
+== Types ==
+{| class="terraria lined"
+! Blueprint !! Unlocks !! Source
+|-
+| [[File:Blueprint (Swift Sword).png]] || {{item|Swift Sword}} || [[Chaotic Puffer]]s killed with an [[Aspect of the End]] (10%)
+|-
+| [[File:Blueprint (Wrenching whip).png]] || {{item|Wrenching whip}} || [[Enemies]] with a worm AI after [[Ravager]] has been defeated (2%)
+|-
+| [[File:Blueprint (Hand Hook).png]] || {{item|Hand Hook}} || Any enemy of the [[Dungeon]] in [[Hardmode]] (1%)
+|-
+| [[File:Blueprint (Wrecking Ball).png]] || {{item|Wrecking Ball}} || Guardian Defender, if it is the last [[Profaned Guardians|Profaned Guardian]] alive (100%)
+|-
+| [[File:Blueprint (Emergency Door).png]] || {{item|Emergency Door}} || Throwing a Cosmilite [[Door]] into [[Shimmer]]
+|-
+| [[File:Blueprint (Flint).png]] || {{item|Flint}} || [[Silt Block]]s put through an [[Extractinator]] (0.5%)
+|}
+
+{{Master Template Consumables
+| show-main = yes
+}}

@@ -19,6 +19,7 @@ The '''Hand Hook''' is a [[Hardmode]] [[broadsword]] that can be bought from the
 
 
 == Notes ==
+*The [[Blueprint]] for this item is obtained rarely from the enemies of the [[Dungeon]] in [[Hardmode]].
 *This weapon is less useful against enemies with contact damage, as the launch will damage the player, or enemies that can move through tiles.
 
 {{-}}

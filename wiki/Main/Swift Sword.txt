@@ -23,7 +23,7 @@ The '''Swift Sword''' is a [[Hardmode]] [[broadsword]] that can be purchased aft
 {{modifier|melee}}
 
 == Notes ==
-*The [[Blueprint]] for this item is obtained rarely from killing [[Puff enemies]] with an [[Aspect of the End]].
+*The [[Blueprint]] for this item is obtained rarely from killing Puff enemies ([[Chaotic Puffer]]s) with an [[Aspect of the End]].
 *This weapon synergizes well with items that dramatically boost mobility such as the [[Angel Treads]].
 **However, due to a bug on the current patch, the speed boost mechanic does not work at all and is always scaled as if the player were standing still.
 

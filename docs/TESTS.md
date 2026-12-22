@@ -2988,6 +2988,15 @@ Commande : `/wikievent hydrabots` (surface, de nuit de préférence).
       s'affiche), lancer le décodage : 3 Reclaimed Flah sortent après 15 s.
 - [ ] Jeter 10 bois dans la lave : 20 Char Matter en ressortent.
 
+## 251. Nuit du 21/12 (11) : le Collector
+
+`/wikigive Blueprint (Flint), Blueprint (Emergency Door)`
+
+- [ ] Après Skeletron, descendre au fond du Dungeon : le Collector s'installe dans une maison libre.
+- [ ] Avec les deux Blueprints, « Shop » : il les prend et te répond ; au clic suivant, le Flint (50 or) et la porte (30 or) sont en vente.
+- [ ] Emergency Door : elle se pose, s'ouvre des deux côtés et se referme.
+- [ ] Un ennemi s'approche de lui : il tourne sur lui-même et le blesse.
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (21/12) **Objets de Calamity cités sans page** (liens rouges les plus fréquents du wiki en ligne, venus des

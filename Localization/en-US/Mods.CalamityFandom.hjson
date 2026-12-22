@@ -1,4 +1,39 @@
 Items: {
+	SwiftSwordBlueprint: {
+		DisplayName: Blueprint (Swift Sword)
+		Tooltip: Bring it to the Collector to unlock the Swift Sword in his shop
+	}
+
+	WrenchingWhipBlueprint: {
+		DisplayName: Blueprint (Wrenching whip)
+		Tooltip: Bring it to the Collector to unlock the Wrenching whip in his shop
+	}
+
+	HandHookBlueprint: {
+		DisplayName: Blueprint (Hand Hook)
+		Tooltip: Bring it to the Collector to unlock the Hand Hook in his shop
+	}
+
+	WreckingBallBlueprint: {
+		DisplayName: Blueprint (Wrecking Ball)
+		Tooltip: Bring it to the Collector to unlock the Wrecking Ball in his shop
+	}
+
+	EmergencyDoorBlueprint: {
+		DisplayName: Blueprint (Emergency Door)
+		Tooltip: Bring it to the Collector to unlock the Emergency Door in his shop
+	}
+
+	FlintBlueprint: {
+		DisplayName: Blueprint (Flint)
+		Tooltip: Bring it to the Collector to unlock the Flint in his shop
+	}
+
+	EmergencyDoor: {
+		DisplayName: Emergency Door
+		Tooltip: ""
+	}
+
 	PrimordialOre: {
 		DisplayName: Primordial Ore
 		Tooltip: ""
@@ -10494,6 +10529,34 @@ NPCs: {
 	}
 
 	SignalDrone.DisplayName: Signal Drone
+
+	Collector: {
+		DisplayName: Collector
+		Bestiary: An alchemist from another island, always looking for blueprints. The cells in his flask are none of your business.
+
+		Dialogue: {
+			Homeless0: There's not much I can do for you without somewhere to keep my equipment.
+			Homeless1: Unfortunately there are no conveniently present passages here...
+			Any0: Go back! Bring me more blueprints!
+			Any1: Do you like my equipment? Nothing too fancy really, but necessary for an aspiring alchemist
+			Any2: Well, look who it is...
+			Any3: Are you familiar with the myth of the... oh, never mind
+			Any4: Welcome, my friend!
+			BloodMoon0: Maybe I'd find some accursed cells in your empty husk...
+			BloodMoon1: Don't be such a cheapskate! Share with your old pal!
+			BloodMoon2: Bring me more, you wretched blob!
+			BloodMoon3: Time for your medicine!
+			Space: At least this place is somewhat suited for alchemy.
+			Polyphemalus: To think such an aberration was free to roam the night...
+			Wizard: Glyphs and alchemy are more similar than you'd think.
+			Witch: I can respect Calamitas' practice, at the very least.
+			Slimes: Those round gelatinous things defy explanation... I might try dissecting one
+			Goozmarie: Those round gelatinous things defy explanation... if only she would take her eyes off them for just a moment...
+			Agent: Who? {0}? I've never heard of such an individual
+			Delivered: Excellent! Bring me more of these and I'll let you in on some of my more... experimental items.
+			Complete: It seems you've found every unique blueprint. There's nothing left to collect...
+		}
+	}
 
 	TheGeneral: {
 		DisplayName: The General

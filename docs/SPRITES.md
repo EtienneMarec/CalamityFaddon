@@ -281,3 +281,5 @@ Certaines sont des pages d'objets ou debuffs vanilla (On Fire, Poisoned...) qui 
 - **Miscellaneous** (1) : Draedon's Logs
 - **Undead Enemy** (1) : Irate Bones
 - **basic Enemy** (1) : The Melter
+
+**Provisoires faites par Claude (22/12)** : les six `Blueprint (...)` du Collector (34 × 34, `Content/NPCs/Collector/*Blueprint.png`), à garder ou à refaire.

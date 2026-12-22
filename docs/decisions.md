@@ -6391,6 +6391,20 @@ infobox ; rareté « C4 » (`RarityC4`) ; prix `{{value|0|0|0|0|5}}` : 5e pièce
 - Les deux essences tombent après la vague 7 (page de l'événement ; celle de Pulsing Night Essence, contradictoire, est corrigée).
 - **[technique]** Icône de la page jamais mise en ligne : Micron UFO à la place. Musique de Martian Madness. TODO : Aerial Abysscent Crate (pas de page).
 
+### Le Collector et ses Blueprints (22/12, `Content/NPCs/Collector/`, dans tous les modes)
+
+- D'après la page : après Skeletron, un joueur doit être allé au fond du Dungeon ; il vend 6 objets, chacun débloqué par son Blueprint, repris
+  dans l'inventaire au clic sur « Shop » (sa réponse d'abord, la boutique au clic suivant). Débloqué = sauvé dans le monde, ne tombe plus.
+- **Pourquoi c'était urgent** : le Flint, qu'il est seul à vendre, est exigé pour entrer dans The Exosphere.
+- **[choix]** Fond du Dungeon = sous le début de la couche Cavern (« voided dungeon enemies » n'existent pas).
+- **[choix]** Sources des Blueprints, chances (les pages disent « rarely ») : Swift Sword 10 % (« Puff enemies » = Chaotic Puffer, tué avec
+  l'Aspect of the End en main) ; Wrenching whip 2 % (tête des vers, après Ravager) ; Flint 0,5 % (silt à l'Extractinator ; aussi la slush, même
+  type pour le jeu) ; Wrecking Ball 100 % (Guardian Defender en dernier) ; Emergency Door : porte Cosmilite dans le Shimmer.
+- **[choix]** Hand Hook : sa page ne donne pas de source ; ennemis du Dungeon en Hardmode, 1 %. Écrit sur la page.
+- **[choix]** Nouvelle page « Blueprint » ; noms « Blueprint (Swift Sword) » ; images à nous, à valider (`docs/SPRITES.md`).
+- **[choix]** Pas de bonheur (la page n'en dit rien) ; flasque sous la moitié de sa vie, toutes les 30 s ; attaque en tournant, 30 dégâts.
+- **[technique]** Une seule image sur le wiki : il glisse en se balançant au lieu de marcher. Emergency Door faite avec l'image posée du wiki.
+
 ## 8 bis. Shortstrike (`tools/gen_shortstrike.py`, `Common/Shortstrike/`, page Shortstrike)
 
 - **[validé 22/10]** Système créé d'après la page : jauge de 100 points (1 point tous les 10 dégâts d'épée courte et par
