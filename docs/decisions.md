@@ -6648,7 +6648,7 @@ Type « Crafting material » et type2 « Covering » : `gen_items.py` en faisait
   ou l'effet existe dans le mod et s'obtient, et leur texte passe au présent (Aeries, Armageddon, Iron Heart, Skullmasher, Frigid Bar...). L'historique et les
   anecdotes sur les anciennes versions restent au passé.
 - **[technique]** Dans le même lot : 25 pages aux liens, modèles ou tableaux mal fermés réparées ; Crumbling (page vide dans le dump) redirige vers Armor Crumbling.
-- Gardent le bandeau : ce qui n'a pas de source en jeu (Ancient Feather, Ashen Key, Crystallite, Diamond Dust, murs Reinforced Freezeplate et Redplate, Lacoplasm,
+- Gardent le bandeau : ce qui n'a pas de source en jeu (Ancient Feather, Ashen Key, Crystallite, Diamond Dust, Lacoplasm,
   Charger Test Item, Mossy Gravel Wall, âmes des élémentaires et Ultimate Soul), Silva Stun et Omnislime.
 
 ## Archivist, XO-Tell, Derelict Brick et Aurikia-5220 (22/12, `Content/NPCs/Archivist/`, `AurikiaMenu.cs`)
