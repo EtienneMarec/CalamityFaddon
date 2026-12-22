@@ -205,6 +205,9 @@ def main():
                    # Ingrédients cités mais pas encore créés (docs/OBJETS_CITES.md) dont l'absence bloquerait la progression :
                    # la recette marche sans eux, et les reprend d'elle-même dès que l'objet existe
                    "pending": json.load(open(os.path.join(ROOT, "tools", "glossary.json"), encoding="utf-8"))["pendingIngredients"],
+                   # Objets créés mais que rien ne donne encore (leur boss n'existe pas) : retirés des recettes des autres objets,
+                   # ou remplacés ; à enlever de la liste dès qu'ils ont une source (tools/check_sources.py)
+                   "unsourced": json.load(open(os.path.join(ROOT, "tools", "glossary.json"), encoding="utf-8"))["unsourcedIngredients"],
                    "groups": recipe_groups()},
                   f, ensure_ascii=False, indent=1)
     print(f"{len(recipes)} recettes, {len(shimmer)} transmutations Shimmer, {len(problems)} problèmes de lecture")

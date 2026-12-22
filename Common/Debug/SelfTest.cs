@@ -2874,6 +2874,14 @@ namespace CalamityFandom.Common.Debug
                 Expect(recipes.Count > 0 && recipes.All(r => r.Conditions.Count > 0),
                     $"Decryption Computer garde sa condition de palier : {string.Join(", ", recipes.Select(r => r.Conditions.Count))}");
             }
+            // Items nothing gives yet never block another item (glossary.json → unsourcedIngredients)
+            var unsourced = new[] { "Primordial Light Shard", "Psy Rod", "Onyx Purge", "Refined Aegisalt", "Refined Ferozium", "Refined Violium", "Aegisalt Ore", "Ferozium Ore", "Violium Ore" }
+                .Select(WikiRecipes.ResolveItem).ToHashSet();
+            var waiting = Main.recipe.Take(Recipe.numRecipes).Where(r => !r.Disabled && !unsourced.Contains(r.createItem.type) && r.requiredItem.Any(i => unsourced.Contains(i.type)))
+                .Select(r => r.createItem.Name).ToList();
+            Expect(!unsourced.Contains(-1) && waiting.Count == 0, $"no recipe waits for an item without a source ({string.Join(", ", waiting)})");
+            var free = Main.recipe.Take(Recipe.numRecipes).Where(r => !r.Disabled && r.requiredItem.Count == 0 && r.createItem.type > 0 && r.createItem.ModItem?.Name is not ("Death" or "Revenge")).Select(r => r.createItem.Name).ToList();
+            Expect(free.Count == 0, $"no recipe without ingredients ({string.Join(", ", free)})");
         }
 
         private void CheckDebugItems()

@@ -12,6 +12,8 @@ import json
 import os
 import re
 
+from textcache import read
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CALAMITY = os.path.join(ROOT, "OtherMods", "CalamityModPublic")
 MODES = ("FullFandom", "CalamityPlus")
@@ -31,15 +33,15 @@ def norm(s):
 def code_sources(folder, mod):
     """{mod/Classe: "fichier:ligne"} des objets nommés dans le code hors des recettes."""
     found = {}
-    for path in glob.glob(os.path.join(folder, "**", "*.cs"), recursive=True):
+    # Seulement les dossiers de code : parcourir toute la racine prend des minutes (OtherMods/)
+    parts = [os.path.join(ROOT, d, "**", "*.cs") for d in ("Content", "Common")] if folder == ROOT else [os.path.join(folder, "**", "*.cs")]
+    for path in sorted(p for part in parts for p in glob.glob(part, recursive=True)):
         rel = os.path.relpath(path, ROOT)
-        if rel.split(os.sep)[0] in ("obj", "bin", "lib") or os.sep + "Debug" + os.sep in rel:
-            continue
-        if folder == ROOT and rel.startswith("OtherMods"):
+        if os.sep + "Debug" + os.sep in rel:
             continue
         current = ""
         check = None  # retrait d'un contrôle d'auto-test en cours : les objets y sont cités, pas donnés
-        for n, line in enumerate(open(path, encoding="utf-8-sig", errors="replace"), 1):
+        for n, line in enumerate(read(path, "utf-8-sig").split("\n"), 1):
             m = CLASS.search(line)
             if m and not line.strip().startswith("//"):
                 current = m.group(1)
@@ -93,7 +95,10 @@ def analyse(data, code):
                 changed = True
     hidden = set(data["hidden"])
     lost = [k for k in names if k not in ok and k not in hidden]
-    return ok, [k for k in lost if k not in recipes], {k: sorted({b for r in recipes[k] for b in blocked(r, ok, stations)}) for k in lost if k in recipes}
+    # Recettes infaisables d'objets qui ont une autre source (butin, marchand, ou simple nom cité dans le code : à vérifier)
+    dead = {k: sorted({b for r in options for b in blocked(r, ok, stations)}) for k, options in recipes.items()
+            if k in ok and k not in hidden and not k.startswith("Terraria/") and all(blocked(r, ok, stations) for r in options)}
+    return ok, [k for k in lost if k not in recipes], {k: sorted({b for r in recipes[k] for b in blocked(r, ok, stations)}) for k in lost if k in recipes}, dead
 
 
 def blocked(recipe, ok, stations):
@@ -118,16 +123,19 @@ def main():
     for mode in MODES:
         data = load(mode)
         names = data["names"]
-        _, nothing, stuck = analyse(data, code)
+        _, nothing, stuck, dead = analyse(data, code)
         ours = [k for k in nothing if k.startswith("CalamityFandom/")]
         theirs = [k for k in nothing if k.startswith("CalamityMod/")]
-        print(f"{mode} : {len(ours)} objets du mod et {len(theirs)} de Calamity sans source ; {len(stuck)} recettes bloquées")
+        print(f"{mode} : {len(ours)} objets du mod et {len(theirs)} de Calamity sans source ; {len(stuck)} recettes bloquées ; {len(dead)} infaisables d'objets qui ont une autre source")
         lines += [f"## {mode}", "", f"### Objets du mod sans aucune source ({len(ours)})", ""]
         lines += [f"- {names[k]} (`{k.split('/')[1]}`)" for k in sorted(ours, key=names.get)] + [""]
         lines += [f"### Objets de Calamity sans aucune source ({len(theirs)})", ""]
         lines += [f"- {names[k]} (`{k.split('/')[1]}`)" for k in sorted(theirs, key=names.get)] + [""]
         lines += [f"### Recettes bloquées par un ingrédient sans source ({len(stuck)})", ""]
         lines += [f"- {names[k]} (`{k}`) : {', '.join(names[b] for b in v)}" for k, v in sorted(stuck.items(), key=lambda x: names[x[0]])] + [""]
+        lines += [f"### Recettes infaisables d'objets qui ont une autre source ({len(dead)})", "",
+                  "Butin, marchand, ou seulement un nom cité dans le code : à vérifier.", ""]
+        lines += [f"- {names[k]} (`{k}`) : {', '.join(names[b] for b in v)}" for k, v in sorted(dead.items(), key=lambda x: names[x[0]])] + [""]
     with open(os.path.join(ROOT, "reports", "sources.md"), "w", encoding="utf-8", newline="\n") as f:
         f.write("\n".join(lines))
 

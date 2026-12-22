@@ -261,6 +261,13 @@ Une page corrigée ou créée l'est directement dans `wiki/` (notre wiki, `docs/
 - **Ingrédient cité mais pas encore créé** (22/12, `pendingIngredients` de `tools/glossary.json`) **[choix]** provisoire : l'Essential Essence Bar
   marche sans la Green Demon Head tant que l'objet n'existe pas (question ouverte dans `docs/OBJETS_CITES.md`). Sans cela, 28 recettes étaient
   impossibles, dont la Cosmic Anvil et la Draedon's Forge, donc toute la fin du jeu. L'ingrédient revient de lui-même quand l'objet est créé.
+- **Ingrédient créé mais que rien ne donne** (22/12, `unsourcedIngredients` de `tools/glossary.json`) **[choix]** provisoire, dans les deux modes :
+  son boss n'existe pas encore, il est retiré des recettes des autres objets, ou remplacé. Retirés : Aegisalt, Ferozium et Violium (minerais et
+  lingots, Fatal Circuit), Primordial Light Shard (Godseeker, Yharim). Remplacés : Psy Rod → Rod of Discord, Onyx Purge → Nano Purge (les
+  ingrédients de Calamity). Sans cela, la Life Alloy, la Shadowspec Bar, le Normality Relocator et l'Aetherflux Cannon étaient infaisables.
+  À retirer de la liste quand l'objet a une source ; l'auto-test vérifie qu'aucune recette n'attend un de ces objets.
+- **Flaming Ice Bow** **[choix]** (22/12) : sa recette demande « Sharanga », qui n'existe nulle part ; elle marche sans (`pendingIngredients`), donc
+  l'Elemental Bow aussi.
 
 ## 5. Système d'éléments (`Common/Elements/`, `Balance/elements.json`)
 

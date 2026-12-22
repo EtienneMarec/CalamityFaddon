@@ -53,6 +53,9 @@ namespace CalamityFandom.Common.WikiData
             public Dictionary<string, List<string>> Groups { get; set; } = new();
             /// <summary>Items that do not exist yet and would block the whole progression (tools/glossary.json).</summary>
             public HashSet<string> Pending { get; set; } = new();
+
+            /// <summary>Items nothing gives yet (their boss is not made) → what replaces them in recipes, or "" for nothing.</summary>
+            public Dictionary<string, string> Unsourced { get; set; } = new();
         }
 
         /// <summary>Resolved recipe: item types, groups, tiles and conditions ready to apply.</summary>
@@ -310,6 +313,13 @@ namespace CalamityFandom.Common.WikiData
                 if (ingredient.Items.Count == 1)
                 {
                     string n = Normalize(ingredient.Items[0]);
+                    // The recipes of these items themselves (Aegisalt Ore → Refined Aegisalt) do not change
+                    if (data.Unsourced.TryGetValue(ingredient.Items[0], out string instead) && !data.Unsourced.ContainsKey(recipe.Result))
+                    {
+                        if (instead == "")
+                            continue;
+                        n = Normalize(instead);
+                    }
                     int type = ResolveItem(n);
                     if (type > 0 && !PlusOnlyInFull(type))
                     {

@@ -3080,6 +3080,13 @@ Commande : `/wikievent hydrabots` (surface, de nuit de préférence).
 - [ ] Dungeon en Hardmode : des Irate Bones (squelettes rouges en armure) apparaissent.
 - [ ] `/wikispawn The Melter` : traverse les murs ; de loin, il saute sur le joueur ou crache du sang qui empoisonne.
 
+## 264. Objets officiels redevenus faisables (22/12, les deux modes)
+
+- [ ] Life Alloy (Mythril Anvil) : Cryonic, Abyss et Perennial Bar + 3 Living Shard, sans minerai introuvable.
+- [ ] Shadowspec Bar (Draedon's Forge) : plus de Primordial Light Shard dans la recette.
+- [ ] Normality Relocator : Rod of Discord à la place de la Psy Rod ; Aetherflux Cannon : Nano Purge à la place de l'Onyx Purge.
+- [ ] Flaming Ice Bow (Mythril Anvil) : Ice Bow, 23 Living Fire Block, 23 Ice Block.
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (21/12) **Objets de Calamity cités sans page** (liens rouges les plus fréquents du wiki en ligne, venus des

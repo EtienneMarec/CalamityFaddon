@@ -74379,9 +74379,9 @@
   "Goopocalypse War Helm": "Horseslime armor",
   "Goozma (Lore)": "Goozma",
   "Grand Scale": "Parched Scale",
-  "Grarble Greaves": "Grarble Armor",
-  "Grarble Platemail": "Grarble Armor",
-  "Grarble Weighted Helm": "Grarble Armor",
+  "Grarble Greaves": "Grarble coverings",
+  "Grarble Platemail": "Grarble coverings",
+  "Grarble Weighted Helm": "Grarble coverings",
   "Green Flah Brick": "Flah Bricks",
   "Green Seeking Mechanism": "Seeking Mechanisms",
   "Green Solution": "Clentaminator",
@@ -74839,8 +74839,20 @@
   "Rogue Emblem": "Spy Emblem"
  },
  "pending": [
-  "Green Demon Head"
+  "Green Demon Head",
+  "Sharanga"
  ],
+ "unsourced": {
+  "Aegisalt Ore": "",
+  "Ferozium Ore": "",
+  "Violium Ore": "",
+  "Refined Aegisalt": "",
+  "Refined Ferozium": "",
+  "Refined Violium": "",
+  "Primordial Light Shard": "",
+  "Psy Rod": "Rod of Discord",
+  "Onyx Purge": "Nano Purge"
+ },
  "groups": {
   "Any Wood": [
    "Wood",
