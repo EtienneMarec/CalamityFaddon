@@ -6603,6 +6603,13 @@ Type « Crafting material » et type2 « Covering » : `gen_items.py` en faisait
 - **[technique]** Pendant l'auto-test, les vers ne sont pas déclarés : Boss Checklist y cherche les records d'un monde qui n'existe pas. Vérifié en vraie partie (film).
 - `Guide:Mod progression` : ajout de nos boss, de Caelus, de The Void, du Taming et de Genesis à leur étape ; Noxus y devient Umbrus, comme sur les autres pages.
 
+### Relecture de `Guide:Mod progression` (22/12)
+
+- Corrigé d'après le mod : classe Spy (nom en jeu), Umbrus appelé par le Genesis après le Boss Rush (la Vision of the Tyrant n'existe pas), Godseeker Yharim et l'Eschaton
+  signalés comme pas encore dans le mod, fin de page (le développement de Calamity est terminé). Redirection Rogue Emblem → Spy Emblem.
+- **[technique]** `{{guide header}}` ne fait plus de lien vers un numéro de version sans page (24 liens rouges).
+- Les guides de combat des boss de Calamity, écrits pour les versions 1.4.5 à 2.0.2, ne sont pas relus : leur bandeau donne la version.
+
 ### Recettes oubliées par les registres (22/12, les deux modes)
 
 - Armures Abyssal et Hadopelagic : leurs pages donnent les ingrédients de l'ensemble entier (25 Hallowed Bar, 20 Lumenyl, 30 Depth Cells, 5 Living Shard ;

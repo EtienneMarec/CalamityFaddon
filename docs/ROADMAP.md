@@ -136,7 +136,7 @@ intégrer leurs pages (ici, ou en sous-mods), et les addons pas encore classés.
       Devil of Vehemence, The Forbidden Lantern, Destroyer of Sanity, Distortion Essence Sphere (tous les boss du mod
       ont maintenant le leur). Great Sand Shark : combat
       refait d'après sa page puis guide (22/12). Tous les boss jouables ont leur guide.
-- [ ] Relire les autres pages `Guide:` (progression, classes) une fois le contenu stabilisé.
+- [x] Relire `Guide:Mod progression` (22/12). Reste : les guides de combat des boss de Calamity, qui datent de 1.4.5 à 2.0.2
 
 ## Idées de l'utilisateur à placer
 

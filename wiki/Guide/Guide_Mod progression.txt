@@ -36,7 +36,7 @@ This is a guide intended to give a rough outline of progression through the Cala
 
 ==== Mechanics ====
 *Killing enemies or damaging bosses yields [[proficiency]], a new leveling system added by the mod. While the system isn't necessary to be able to progress, it grants several minor boosts to the player's stats.
-*The mod also adds a new [[Rogue]] class, which utilizes a unique stealth mechanic to deal extra damage.
+*The mod also adds a new [[Spy]] class, which utilizes a unique stealth mechanic to deal extra damage.
 *Several items as well as modifiers have been rebalanced throughout progression.
 *All other changed mechanics can be referred to [[Vanilla changes|here]].
 *Almost every boss can be [[Taming|tamed]] instead of killed: it leaves its loot behind and gives a unique item. The whole mod can be finished without killing a single boss.
@@ -72,7 +72,7 @@ This is a guide intended to give a rough outline of progression through the Cala
 
 === Late boss progression ===
 *The next goal of the player should be to fight [[Skeletron]] and visit the [[Dungeon]].
-**The [[Bandit]] NPC can now spawn, selling various Rogue weapons and accessories.
+**The [[Bandit]] NPC can now spawn, selling various Spy weapons and accessories.
 ***The Bandit also provides the refund service which returns a fraction of the money the player has spent at the [[Goblin Tinkerer]] on reforging. 
 **The [[Shadow Key]] will be required during the trip to the [[Abyss]], so the player should prioritize finding it upon entering the dungeon. Alternatively, the player can craft a Shadow Key with a [[Golden Key]], [[Obsidian]], and [[Bone|Bones]].
 *After rescuing the [[Mechanic]], the player can buy [[Wire]] to craft the second Codebreaker component, the [[Decryption Computer]] which decodes the [[Encrypted Schematic (Planetoid)]] and unlocks various early-[[Hardmode]] recipes.
@@ -91,7 +91,7 @@ This is a guide intended to give a rough outline of progression through the Cala
 **The boss also drops the [[Electrolyte Gel Pack]] in [[Revengeance Mode]], which increases the damage of Adrenaline Mode by 15% and increases how much damage reduction the player gains when hit while the meter is full by 5%.
 *The [[Destroyer of Sanity]] is an optional challenge for those who want one before Hardmode, summoned with a [[Fleshly Horn]] in the Corruption or the Crimson. Its great amount of souls can only be used in Hardmode.
 *The last step is to prepare for and defeat the [[Wall of Flesh]], and then enter Hardmode.
-**Aside from new weapons, the boss also drops a [[Rogue Emblem]] for the rogue class.
+**Aside from new weapons, the boss also drops a [[Spy Emblem]] for the [[Spy]] class.
 
 == [[Hardmode]] ==
 *The player's first goal upon entering Hardmode should be seeking out and purifying or containing the underground strain of the [[Astral Infection]].
@@ -166,20 +166,20 @@ This is a guide intended to give a rough outline of progression through the Cala
 *The next bosses to fight are [[Leviathan and Anahita]] and [[Astrum Aureus]].
 **The [[Astrageldon Slime]] may be fought alongside them, by using an [[Astral Chunk]] in the Astral Infection during the day.
 *Defeating Astrum Aureus causes the Astral enemies to gain increased stats and drop unique weapons.
-**The Astral [[Biome Chest]] also unlocks in the [[Dungeon]], providing the Rogue class its own unique weapon, the [[Heavenfallen Stardisk]].
+**The Astral [[Biome Chest]] also unlocks in the [[Dungeon]], providing the Spy class its own unique weapon, the [[Heavenfallen Stardisk]].
 **In Revengeance Mode the [[Starlight Fuel Cell]] is dropped, which increases the damage of Adrenaline Mode by 15% and increases how much damage reduction the player gains when hit while the meter is full by 5%.
 *After Golem is defeated, the player may visit the [[Abyss]] again to mine for [[Scoria Ore]] for the [[Hydrothermic armor|Hydrothermic set]].
-*In Calamity++, the [[Mirage Mallah]] can be summoned in the Desert with a [[Canopic Jar]].
 **The [[Miracle Fruit]] can be obtained from Jungle Planetoides.
 **The [[Rift Reeler]] becomes available, which is exceptionally useful for obtaining potion ingredients and other useful items.
 **Several plague-related enemies including the [[Plaguebringer]] miniboss also begin to spawn in the [[Jungle]], providing [[Plague Cell Canister]]s.
+*In Calamity++, the [[Mirage Mallah]] can be summoned in the Desert with a [[Canopic Jar]].
 *The [[Pot of Pain]] opens up, allowing the player to obtain [[Yharim's Gift]] and [[Yharim's Insignia|Insignia]].
 *The player can now craft [[Life Alloy]] to create an [[Advanced Display]], the next Codebreaker component, and decrypt the [[Encrypted Schematic (Hell)]]. 
 **The Encrypted Schematic (Hell) is in the [[Underworld Bio-center Lab]], which can be located with the [[Red Seeking Mechanism]] and contains post-[[Providence]] recipes.
 *The player may then fight [[The Plaguebringer Goliath]], [[Duke Fishron]], [[Ravager]] and the [[Lunatic Cultist]] afterwards.
 **The Plaguebringer Goliath drops [[Infected Armor Plating]], which can be used to craft the weapons in the Jungle Schematic.
 **Ravager drops the [[Infernal Blood]] in Revengeance Mode, which is the third and final Rage upgrade, increasing the duration of the Rage Mode buff by 1 second.
-**The defeat of the Lunatic Cultist allows for Effulgent Feathers to crafted, and the [[Jungle Dragon Egg]] that is used to summon [[Jungle Dragon, Yharon]], although it is highly recommended that the Player waits to fight him until [[The Devourer of Gods]] has been defeated.
+**The defeat of the Lunatic Cultist allows for Effulgent Feathers to be crafted, and the [[Jungle Dragon Egg]] that is used to summon [[Jungle Dragon, Yharon]], although it is highly recommended that the Player waits to fight him until [[The Devourer of Gods]] has been defeated.
 **Although the first three are not strictly necessary for mod progression, they are recommended to be fought in the order of [[Boss Progression|Calamity's boss progression]] and the [https://forums.terraria.org/index.php?threads/boss-checklist-in-game-progression-checklist.50668/ Boss Checklist Mod].
 *Before fighting the [[Moon Lord]], the player can use a [[Titan Heart]] at the [[Astral Beacon]] to summon and fight [[Astrum Deus]].
 **Defeating Astrum Deus allows the player to mine the [[Astral Ore]] at the meteor in the biome and craft weapons.
@@ -192,7 +192,7 @@ This is a guide intended to give a rough outline of progression through the Cala
 ***[[Side Gar]]s can now be fished from [[Space]] which drop [[Galactica Singularity|Galactica Singularities]], an important crafting material.
 **Several items can now be crafted with Luminite:
 ***Many elemental themed weapons for all five classes can be obtained, along with new accessories.
-***[[Empyrean armor]] can be made as a Rogue alternative to the [[Lunar Fragment]] armors.
+***[[Empyrean armor]] can be made as a Spy alternative to the [[Lunar Fragment]] armors.
 **In Revengeance Mode, [[Astrum Aureus]] will be buffed and additionally drop the [[Suspicious Looking Jelly Bean]] mount.
 **Several Profaned enemies will begin to spawn in both the [[Hallow]] and [[Underworld]] biomes.
 **[[Phantom Spirit]]s will begin to spawn in the Dungeon, similarly to [[Dungeon Spirit]]s, that drop [[Phantoplasm]] which can be crafted into [[Supreme Mana Potion]]s.
@@ -228,7 +228,7 @@ This is a guide intended to give a rough outline of progression through the Cala
 **Polterghast will drop the final Adrenaline upgrade in Revengeance Mode, the [[Ectoheart]], which increases the damage of Adrenaline Mode by 15% and increases how much damage reduction the player gains when hit while the meter is full by 5%.
 **Polterghast will also drop [[Ruinous Soul]]s, which is used to craft [[Bloodflare armor]], [[Omega Blue armor]], and several additional weapons.
 **[[Phantom Heart]]s can be found rising in the Dungeon, which is the final mana upgrade.
-*The can find the [[Terminus]] item at the bottom of the [[Abyss]], which starts the [[Boss Rush]] event, although it is recommended that this be challenged once [[Supreme Calamitas]] and the [[Exo Mechs]] have been defeated.
+*The player can find the [[Terminus]] item at the bottom of the [[Abyss]], which starts the [[Boss Rush]] event, although it is recommended that this be challenged once [[Supreme Calamitas]] and the [[Exo Mechs]] have been defeated.
 *Upon defeating all three Sentinels of the Devourer, the [[Cosmic Worm]] can now be crafted, which is used to summon The Devourer of Gods.
 *[[The Starborn Moth]] is intended to be fought once the three Sentinels are defeated, with a [[Celestial Geode]] used in the Hallow during the day or in Space at any time.
 **The [[Martian Madness]] is upgraded after her defeat: its later waves bring the [[Distortion Essence Sphere]], the [[Mechawyrm]] and, at the end, [[Empyreon]].
@@ -256,17 +256,17 @@ This is a guide intended to give a rough outline of progression through the Cala
 *The [[22 Bullet Theory]] {{fantag|Calamity: Community Remix}} event becomes beatable with the crafting of [[22 Hornet Round]]s and offers an efficient way to make extreme amounts of money.
 *The [[Brimstone Witch]] NPC can spawn once Supreme Calamitas is defeated. She can [[Enchantment|enchant]] the player's weapons to give them new and powerful effects.
 *Sacrificing a [[Vehement Prayer]] at the Altar of the Accursed, in the Underworld, calls the [[Devil of Vehemence]].
-*Upon defeating the Fabricational Quartet, [[Exo Prism]]s will be dropped and [[Miracle Matter]] can be crafted, allowing the to player combine the Ancient Manipulator, Cosmic Anvil, Hardmode Forge, and Tinkerer's Workshop to obtain [[Draedon's Forge]] and craft several Exo-Weapons.
-*After defeating [[Supreme Calamitas]] and [[The Fabricational Quartet]], Godseeker, Yharim can be fought in the Dragon's Aerie.
+*Upon defeating the Fabricational Quartet, [[Exo Prism]]s will be dropped and [[Miracle Matter]] can be crafted, allowing the player to combine the Ancient Manipulator, Cosmic Anvil, Hardmode Forge, and Tinkerer's Workshop to obtain [[Draedon's Forge]] and craft several Exo-Weapons.
+*After defeating [[Supreme Calamitas]] and [[The Fabricational Quartet]], Godseeker, Yharim can be fought in the Dragon's Aerie. This fight is not in the mod yet: the next bosses do not require it.
 
 ===Post-[[Godseeker, Yharim]] (Epilogue)===
 *The [[Adult Eidolon Wyrm]] is now ready to be fought, and will drop [[Subnautical Plate]]s, a useful endgame crafting material.
 *Defeating the Adult Eidolon Wyrm will give the player the [[Terminus]], it is at this point that the player should be strong enough to face off against the Boss Rush.
 **Upon defeating the Boss Rush, the player can obtain a [[Rock|special reward]].
-*[[Purgatory Arbiter, Umbrus]] can be summoned by using the [[Genesis]] dropped by [[Vision of the Tyrant]] during the Boss Rush.
+*Once the [[Boss Rush]] is completed, using the [[Genesis]] for three seconds summons [[Purgatory Arbiter, Umbrus]].
 **Materials dropped by Supreme Calamitas, the Fabricational Quartet, Yharim, Adult Eidolon Wyrm, and Umbrus allow for [[Shadowspec Bar]]s to be crafted, used to craft endgame-tier items, allowing the player to obtain [[Demonshade armor]].
 **Killing Umbrus will unlock the [[Sky Abyss]] {{fantag|Calamity Tales of the Aquatic}} biome above the [[Sulphurous Sea]] which contains new enemies, [[Esseric Ore]], and the [[Esserwyrm]], which roams near the squares made of this ore.
-*[[Exodygen]] {{fantag|Sloome}} can be challenged by crafting the [[Eschaton]] and using it, providing the [[Gem of Exodygen]], a helpful healing tool.
+*[[Exodygen]] {{fantag|Sloome}} can be challenged by crafting the [[Eschaton]] and using it, providing the [[Gem of Exodygen]], a helpful healing tool. The Eschaton cannot be crafted yet, since some of the materials of the [[Essence of Absolute]] are not in the mod.
 *[[The Fallen Ascended Master, Xeroc]] answers the Terminus used at night with a [[tgc:Chalice|Chalice]] in the hotbar.
 *The [[Nameless Fish of Light]], fished in the underground Hallow, calls the last superboss, [[The Unimaginable Deity, Yald'xoroath]], once Xeroc is defeated.
 **If the player has met certain requirements, they can challenge the [[Ultimate Boss Rush]] and [[Super Ultimate Final Challenge Rush]] afterwards.
@@ -302,7 +302,7 @@ Some things you can try:
 *Play in the amazing For the Worthy seed!
 *Ban yoshich.
 
-The Calamity Mod is an ever-changing project, with more content to come in the future for both the current progression of the Mod and beyond Supreme Calamitas. The player can prepare themselves for when the mod updates to add bosses and/or events such as [[Jungle Dragon, Yharon|Yharon]] himself, who is said to be releasing on December 11th.
+The development of the Calamity Mod has ended, but Calamity Faddon is still growing: [[Unfinished content]] lists what the wiki describes and the mod does not have yet, such as the fight against [[Godseeker, Yharim]].
 
 == See Also ==
 *[[tgc:Guide:Game progression|Game progression Guide]] on the Vanilla wiki
