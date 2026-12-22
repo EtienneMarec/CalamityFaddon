@@ -37,6 +37,20 @@ namespace CalamityFandom.Content.Subworlds.TheVoid
         public override bool NormalUpdates => true;
         public override List<GenPass> Tasks => new() { new PassLegacy("The Void", (progress, _) => VoidGen.Generate(progress)) };
 
+        /// <summary>
+        /// Rows of the surface and of the caverns: as high as possible (everything is underground), but Terraria's world
+        /// update picks a random row between 10 and the surface - 1. Below 12, it threw on every tick, so PostUpdateWorld
+        /// never ran here (liquids didn't harden).
+        /// </summary>
+        public const int Surface = 12, Rock = 13;
+
+        /// <summary>Also for the Voids saved before with a surface at row 1.</summary>
+        public override void OnLoad()
+        {
+            Main.worldSurface = Surface;
+            Main.rockLayer = Rock;
+        }
+
         public override void OnEnter() => SubworldSystem.hideUnderworld = true;
         public override void OnExit() => SubworldSystem.hideUnderworld = false;
 
@@ -66,8 +80,8 @@ namespace CalamityFandom.Content.Subworlds.TheVoid
             rand = WorldGen.genRand;
             rock = (ushort)ModContent.Find<ModTile>("CalamityFandom/SallowrackTile").Type;
             // Everything is underground: no sky, no ambient light
-            Main.worldSurface = 1;
-            Main.rockLayer = 2;
+            Main.worldSurface = TheVoid.Surface;
+            Main.rockLayer = TheVoid.Rock;
             for (int x = 0; x < TheVoid.W; x++)
                 for (int y = 0; y < TheVoid.H; y++)
                 {

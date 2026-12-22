@@ -1099,6 +1099,8 @@ namespace CalamityFandom.Common.Debug
                 "Secretary : bannière, 5 000 000 PV, immunisée à tout, queue à 100 de contact");
             Expect(VoidGenCheck(out string voidReport), "The Void : génération " + voidReport);
             Report("The Void : génération " + voidReport);
+            // WorldGen.UpdateWorld draws a row in [10, surface - 1[: it threw on every tick with a surface at row 1 (22/12)
+            Expect(Content.Subworlds.TheVoid.TheVoid.Surface - 1 > 10, "The Void : surface assez basse pour la mise à jour du monde");
             // Caelus (12/12): dimension, Q.C.S.T.T. craftable (parts created), parts dropped by the Wulfrum
             int qcstt = ModContent.ItemType<Content.Subworlds.Caelus.QCSTT>();
             var wulfrumRates = new List<DropRateInfo>();

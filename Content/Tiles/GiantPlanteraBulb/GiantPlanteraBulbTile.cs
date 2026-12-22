@@ -184,7 +184,8 @@ namespace CalamityFandom.Content.Tiles.GiantPlanteraBulb
 
         public override void PostUpdateWorld()
         {
-            if (placed || Main.netMode == NetmodeID.MultiplayerClient)
+            // Not in the dimensions: no Jungle there, and their worlds are too low for the search below
+            if (placed || Main.netMode == NetmodeID.MultiplayerClient || SubworldLibrary.SubworldSystem.Current != null)
                 return;
             placed = true;
             Generate(new Terraria.Utilities.UnifiedRandom());

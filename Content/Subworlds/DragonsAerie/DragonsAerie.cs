@@ -48,6 +48,10 @@ namespace CalamityFandom.Content.Subworlds.DragonsAerie
         public override int Height => H;
         public override bool ShouldSave => true;
         public override bool NormalUpdates => true;
+
+        /// <summary>Also for the worlds saved with lower layers.</summary>
+        public override void OnLoad() => OpenSky.SetLayers(Main.maxTilesY);
+
         public override List<GenPass> Tasks => new() { new PassLegacy("Dragon's Aerie", (progress, _) => Generate(progress)) };
 
         public static bool Active => SubworldSystem.IsActive<DragonsAerie>();
@@ -62,8 +66,7 @@ namespace CalamityFandom.Content.Subworlds.DragonsAerie
         public static void Generate(GenerationProgress progress)
         {
             progress.Message = "Raising the Dragon's Aerie";
-            Main.worldSurface = H - 40;
-            Main.rockLayer = H - 20;
+            OpenSky.SetLayers(H);
             for (int x = 0; x < W; x++)
                 for (int y = 0; y < H; y++)
                     Main.tile[x, y].ClearEverything();

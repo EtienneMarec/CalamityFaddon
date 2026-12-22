@@ -711,7 +711,8 @@ namespace CalamityFandom.Content.NPCs.Exodygen
         public override bool PreDraw(ref Color lightColor)
         {
             Texture2D tex = TextureAssets.Projectile[Type].Value;
-            Main.EntitySpriteDraw(tex, Projectile.Center - Main.screenPosition, null, Color.White with { A = 120 }, Projectile.rotation, tex.Size() / 2f, 1.3f, SpriteEffects.None);
+            // The texture has an opaque black background: additive only (A = 0), or it shows as a dark square
+            Main.EntitySpriteDraw(tex, Projectile.Center - Main.screenPosition, null, Color.White with { A = 0 }, Projectile.rotation, tex.Size() / 2f, 1.3f, SpriteEffects.None);
             return false;
         }
     }

@@ -93,6 +93,20 @@ namespace CalamityFandom.Content.Subworlds
         }
     }
 
+    /// <summary>Dimensions entirely "above the surface" (daylight, no cave background): Caelus, Exosphere, Dragon's Aerie.</summary>
+    public static class OpenSky
+    {
+        /// <summary>
+        /// Surface and caverns at the very bottom, but no lower: WorldGen.PlantAlch draws a row between
+        /// (caverns + height) / 2 and height - 20, and throws (skipping the end of the world update) if they cross.
+        /// </summary>
+        public static void SetLayers(int height)
+        {
+            Main.worldSurface = height - 44;
+            Main.rockLayer = height - 42;
+        }
+    }
+
     /// <summary>Rules shared by the mod's dimensions.</summary>
     public class SubworldPlayer : ModPlayer
     {

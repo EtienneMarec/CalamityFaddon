@@ -6024,6 +6024,8 @@ Pages Crabulon (Spawn, « In Delicious Meat Ending route », Notes, Quotes) et D
 
 ### Yald'xoroath (04/12, `Content/NPCs/Yaldxoroath/`)
 
+- [choix 22/12] Sprite détouré : l'image du wiki a un fond blanc opaque, visible en jeu comme un rectangle. Le blanc
+  relié au bord (et celui des boucles de tentacules) devient transparent, progressivement pour garder les plumes.
 - [choix] PV et dégâts de l'infobox (16 000 000 / 25 666 000 / 38 666 000 / 47 666 000 ; contact 380/500/620 ; DR 6,6 %,
   défense 100). Dégâts des tirs : Blacklight Bolt 120/240/360, explosions 320/532/643, rayon 600/700/1000, failles 666/742/850,
   trous noir/blanc 213/582/698 (les nombres de la page, attribués aux attaques qui leur ressemblent).
@@ -6322,6 +6324,16 @@ infobox ; rareté « C4 » (`RarityC4`) ; prix `{{value|0|0|0|0|5}}` : 5e pièce
   une heure plus tard. Réglé en solo ou par le serveur (pas depuis un client).
 - **[technique]** Sprites vanilla réutilisés (bouteille d'eau, mannequin, épée de cuivre, cadran solaire) : pas de
   sprite à faire.
+
+### Vidéo et GIF de présentation (22/12, `tools/showcase/`, `Common/Debug/Showcase.cs`)
+
+- [technique] Le jeu est filmé par lui-même : `record.py` lance tModLoader avec un dossier de sauvegarde à part
+  (`-tmlsavedirectory`), `Showcase.cs` joue les scènes et envoie les images par une connexion locale, ffmpeg encode. Rien
+  ne s'active sans la variable `CALFANDOM_SHOWCASE`. Pas de temps fixe : 2 mises à jour par image (30 images/s).
+- [technique] Joueur invulnérable, PNJ de la scène qui ne peut pas mourir, aucune apparition naturelle : seulement
+  pendant ces enregistrements.
+- [choix] Sans son (la musique de Calamity n'est pas à nous), interface masquée, mode Calamity++.
+- [technique] Textures de Calamity à fond noir opaque (Exobeam, BloomCircle) : toujours les dessiner en additif (`A = 0`).
 
 ## 10. Notre wiki (`wiki/`, `docs/WIKI.md`)
 
@@ -6734,6 +6746,12 @@ infobox ; rareté « C4 » (`RarityC4`) ; prix `{{value|0|0|0|0|5}}` : 5e pièce
 
 ### The Void (12/12, `Content/Subworlds/TheVoid/`)
 
+- [technique 22/12] Surface à la ligne 12, cavernes à la ligne 13 (`TheVoid.Surface`, `Rock`), au lieu de 1 et 2 :
+  `WorldGen.UpdateWorld` tire une ligne entre 10 et la surface - 1 et plantait à chaque tick, sans message visible.
+  `PostUpdateWorld` ne tournait donc jamais dans The Void (durcissement de la lave et du shimmer). Remis à chaque entrée
+  (`OnLoad`) pour les mondes déjà créés.
+- [technique 22/12] Caelus, Exosphere, Dragon's Aerie : surface à H - 44, cavernes à H - 42 (`OpenSky.SetLayers`), au lieu de
+  H - 20 / H - 10 (Aerie : H - 40 / H - 20) : même défaut, plus rare (la pousse des herbes de `WorldGen.PlantAlch`).
 Pages The Void, Cave Entrance, The pure dark, Plants (Pale Moss). Contenu existant réutilisé : Sallowrack (matériau
 généré), Glowflies et Chasm Beast (ennemis générés).
 

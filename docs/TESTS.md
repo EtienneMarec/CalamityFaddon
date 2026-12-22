@@ -2895,6 +2895,14 @@ Créer un personnage avec ce nom
 - [ ] Exodygen tué en Expert : il lâche l'Exo Gel (pas en mode normal).
 - [ ] Sigmund tué en Expert avec la Revengeance : il lâche l'Ever Ink ; en Expert sans Revengeance, rien.
 
+## 241. Nuit du 21/12 (1) : défauts trouvés en filmant le mod
+
+- [ ] The Void : verser de la lave près de soi, elle durcit en obsidienne ; le shimmer durcit en Aetherium (ne marchait
+      jamais jusqu'ici). Vaut aussi pour une Void déjà créée.
+- [ ] Exodygen : ses lames n'ont plus de carré sombre derrière elles.
+- [ ] Arme qui lance la Totality : l'Exobeam n'a plus de carré noir.
+- [ ] Yald'xoroath : plus de rectangle blanc autour de lui, ses ailes de plumes restent visibles.
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (21/12) **Objets de Calamity cités sans page** (liens rouges les plus fréquents du wiki en ligne, venus des

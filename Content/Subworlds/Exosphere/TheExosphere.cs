@@ -43,13 +43,17 @@ namespace CalamityFandom.Content.Subworlds.Exosphere
         public override void CopySubworldData() => SubworldProgress.CopyBack();
         public override void ReadCopiedSubworldData() => SubworldProgress.ReadBack();
 
-        public override void OnLoad() => ExosphereSystem.Reset();
+        public override void OnLoad()
+        {
+            // Also for the worlds saved with lower layers
+            OpenSky.SetLayers(Main.maxTilesY);
+            ExosphereSystem.Reset();
+        }
 
         public static void Generate(GenerationProgress progress)
         {
             progress.Message = "Charging the Exosphere";
-            Main.worldSurface = H - 20;
-            Main.rockLayer = H - 10;
+            OpenSky.SetLayers(H);
             for (int x = 0; x < W; x++)
                 for (int y = 0; y < H; y++)
                     Main.tile[x, y].ClearEverything();

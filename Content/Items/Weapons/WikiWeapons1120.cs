@@ -948,6 +948,9 @@ namespace CalamityFandom.Content.Projectiles.Melee
     {
         public override string Texture => "CalamityMod/Projectiles/Melee/Exobeam";
 
+        /// <summary>Additive: the texture has an opaque black background.</summary>
+        public override Color? GetAlpha(Color lightColor) => Color.White with { A = 0 };
+
         public override void AI() => Projectile.rotation = Projectile.velocity.ToRotation() + MathHelper.PiOver4;
 
         public override void OnKill(int timeLeft)

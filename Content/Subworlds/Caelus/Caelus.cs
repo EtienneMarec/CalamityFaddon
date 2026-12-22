@@ -91,6 +91,8 @@ namespace CalamityFandom.Content.Subworlds.Caelus
         /// Chests unlocked by progression fill up.</summary>
         public override void OnLoad()
         {
+            // Also for the worlds saved with lower layers
+            OpenSky.SetLayers(Main.maxTilesY);
             if (Main.netMode == NetmodeID.MultiplayerClient)
                 return;
             CaelusGen.SetSize(Main.maxTilesX, Main.maxTilesY);
@@ -143,8 +145,7 @@ namespace CalamityFandom.Content.Subworlds.Caelus
             progress.Message = "Scattering Caelus";
             SetSize(w, h);
             // The whole world is "above the surface": full daylight, no cave background
-            Main.worldSurface = H - 20;
-            Main.rockLayer = H - 10;
+            OpenSky.SetLayers(H);
             for (int x = 0; x < W; x++)
                 for (int y = 0; y < H; y++)
                     Main.tile[x, y].ClearEverything();
