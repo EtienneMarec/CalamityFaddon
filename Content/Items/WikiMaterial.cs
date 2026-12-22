@@ -75,7 +75,11 @@ namespace CalamityFandom.Content.Items
                     continue;
                 mod.AddContent(new WikiMaterial(entry));
                 if (entry.Tile != null)
+                {
                     mod.AddContent(new Tiles.WikiTile(entry));
+                    if (Tiles.FallingWikiBlock.Names.Contains(entry.Name))
+                        mod.AddContent(new Tiles.FallingWikiBlock(entry.Name));
+                }
                 if (entry.Wall)
                     mod.AddContent(new Tiles.WikiWall(entry));
             }

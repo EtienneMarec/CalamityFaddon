@@ -1,9 +1,15 @@
 {{addon|Calamity: Tales of the Aquatic}}
 {{Revengeance mode only}}
 {{stub}}
-The '''Stained Mountains''' are an Epilogue [[Biomes|biome]] that spawn after the defeat of [[Hydrabots Invasion]] if it was defeated in [[Revengeance Mode]]. It consists of very high peaks made of [[Titanic Shale]], [[Titanic Snow]], and [[Thorium Ore]]. The [[Stained Mountains Arsenal Lab]] generates there.
+[[File:Stained Mountains slope.png|thumb|300px|The slope of the highest peak]]
+The '''Stained Mountains''' are an Epilogue [[Biomes|biome]] that spawn after the defeat of [[Hydrabots Invasion]] if it was defeated in [[Revengeance Mode]]. It consists of very high peaks made of [[Titanic Shale]], [[Titanic Snow]], and [[Thorium Ore]]. They rise by themselves in the emptiest wild part of the surface, far from the spawn point, the beaches, the [[Dungeon]] and anything built by the player, which they never replace; [[Darksand]] gathers at their foot. The [[#Arsenal Lab|Stained Mountains Arsenal Lab]] generates there.
 
 During the day more snow generates blocking both the ways to the Arsenal Lab, it dissapears in the night letting the player enter. Wings also dont work during Nighttime.
+
+== Arsenal Lab ==
+[[File:Stained Mountains Arsenal Lab.png|thumb|300px|The Arsenal Lab, lit up for the picture]]
+[[File:Stained Mountains entrance.png|thumb|300px|An entrance during the day, blocked by the snow]]
+The '''Stained Mountains Arsenal Lab''' is inside the highest peak and looks like the [[Arsenal Labs|Ice Bio-center Lab]]. Two tunnels lead to its doors, one from each side of the mountains. [[Invincible Titanic Snow]] blocks both of them from dawn to dusk; it never closes on a player standing in it. The [[Security Chest]]s of the lab hold [[Thorium Ore]], [[Dubious Plating]], [[Mysterious Circuitry]], [[Draedon Power Cell]]s, [[Super Healing Potion]]s and [[Platinum Coin]]s.
 
 == Contents ==
 {{biome
@@ -19,6 +25,7 @@ During the day more snow generates blocking both the ways to the Arsenal Lab, it
 
 |drop=
 '''From terrain:'''
+:{{item|Darksand}}
 :{{item|Thorium Ore}}
 :{{item|Titanic Shale}}
 :{{item|Titanic Snow}}

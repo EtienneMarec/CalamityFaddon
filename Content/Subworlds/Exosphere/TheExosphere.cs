@@ -75,6 +75,16 @@ namespace CalamityFandom.Content.Subworlds.Exosphere
                                 t.TileType = (ushort)aeroplate;
                             }
             }
+            // "Generates on the bottom of the Exosphere": low dunes of Exoterrestrial Dust, under the Scoria vein.
+            // It falls: a floor of Aeroplate, out of sight, holds it
+            int dust = ModContent.Find<ModTile>("CalamityFandom", "ExoterrestrialDustTile").Type;
+            for (int x = 0; x < W; x++)
+                for (int y = H - 72 + (int)(2.5 * Math.Sin(x * 0.05) + 1.5 * Math.Sin(x * 0.13)); y < H; y++)
+                {
+                    Tile t = Main.tile[x, y];
+                    t.HasTile = true;
+                    t.TileType = (ushort)(y < H - 44 ? dust : aeroplate);
+                }
             // Small Scoria Ore vein in the bottom-left corner (Polyphemalus fantag)
             int scoria = Caelus.CaelusGen.TileOf("Scoria Ore");
             if (scoria >= 0)
@@ -86,10 +96,13 @@ namespace CalamityFandom.Content.Subworlds.Exosphere
                             t.HasTile = true;
                             t.TileType = (ushort)scoria;
                         }
+            bool wasGenerating = WorldGen.gen;
+            WorldGen.gen = true; // nothing falls while the tiles take their frames
             for (int x = 0; x < W; x++)
                 for (int y = 0; y < H; y++)
                     if (Main.tile[x, y].HasTile)
                         WorldGen.SquareTileFrame(x, y, false);
+            WorldGen.gen = wasGenerating;
             Main.spawnTileX = W / 2;
             Main.spawnTileY = FirstRow + (Rows / 2) * RowGap;
         }

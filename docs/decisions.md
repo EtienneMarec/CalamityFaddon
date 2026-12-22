@@ -6489,6 +6489,23 @@ infobox ; rareté « C4 » (`RarityC4`) ; prix `{{value|0|0|0|0|5}}` : 5e pièce
   l'avancement, dégâts en part de la vie du joueur, répliques : la page. **[choix]** Le Bloody Vein est consommé ; un seul Cyber Draedon à la fois ;
   cycle de 3 s : deux coups puis une charge ; lame = onde de Terraria teintée en rouge.
 
+### Stained Mountains (22/12, `Content/Biomes/StainedMountains.cs`, dans les deux modes)
+
+- Page : biome de l'Epilogue, créé quand l'invasion Hydrabots est vaincue en Revengeance ; hauts pics de Titanic Shale, Titanic Snow et Thorium Ore ;
+  labo de Draedon ; le jour, de la neige ferme les deux entrées, elle disparaît la nuit ; pas d'ailes la nuit.
+- **[choix]** Il suffit que l'invasion ait été vaincue et que le monde soit en Revengeance (même activé après).
+- **[choix]** Emplacement : la bande de 300 blocs la plus vide de la surface, à plus de 150 blocs du point de départ, loin des plages, du donjon et des
+  joueurs. Rien de construit n'est remplacé (seulement les blocs naturels) ; bande refusée au-delà de 40 blocs construits. Aucune place : un message, puis
+  un nouvel essai à chaque aube. Montagnes posées sur le sol, racines de 12 blocs.
+- **[choix]** Labo : celui de la glace de Calamity (77 × 92, `SchematicManager`), portes au niveau du sol, un tunnel par côté. Bouchon de 8 colonnes
+  d'Invincible Titanic Snow, posé ou retiré colonne par colonne, jamais sur un joueur. Coffres : Thorium, pièces de labo, cellules, potions, platine
+  (la page ne donne aucun trésor).
+- **[choix]** Compte comme un biome de neige (fond, musique, ennemis). Horizon, Shielded Flare et Merui n'ont pas de page : pas faits.
+- Pioches des pages : Titanic Snow et Darksand 350, Titanic Shale et Thorium 400. **[choix]** Insensibles aux explosifs, sinon la pioche ne sert à rien.
+- « Affected by gravity » : Titanic Snow, Darksand et Exoterrestrial Dust tombent (`Content/Tiles/FallingWikiBlock.cs`). **[technique]** Pas la Skylac Sand
+  ni la Grimesand : le bord du Sky Abyss et les îles volantes s'écrouleraient.
+- Exoterrestrial Dust : dunes au fond de The Exosphere (page), pioche 250 (Blossom Pickaxe). **[technique]** Sol d'Aeroplate caché dessous.
+
 ## 8 bis. Shortstrike (`tools/gen_shortstrike.py`, `Common/Shortstrike/`, page Shortstrike)
 
 - **[validé 22/10]** Système créé d'après la page : jauge de 100 points (1 point tous les 10 dégâts d'épée courte et par

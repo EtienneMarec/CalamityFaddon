@@ -412,6 +412,13 @@ namespace CalamityFandom.Common.Debug
 
         private static int BiomeCenter(string biome)
         {
+            // Raised in the test world the first time
+            if (biome == "StainedMountains")
+            {
+                if (!Content.Biomes.StainedMountainsSystem.Generated)
+                    Send('L', "Stained Mountains: " + Content.Biomes.StainedMountainsSystem.Generate());
+                return Content.Biomes.StainedMountainsSystem.Area.Center.X;
+            }
             int[] ground = biome switch
             {
                 "Forest" => new int[] { TileID.Grass },

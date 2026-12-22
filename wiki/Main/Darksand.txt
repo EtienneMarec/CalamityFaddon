@@ -1,5 +1,4 @@
 {{addon|Calamity: Tales of the Aquatic}}
-{{Historical content}}
 {{Revengeance mode only}}
 {{item infobox
 | type = Block

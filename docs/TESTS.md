@@ -3048,6 +3048,14 @@ Commande : `/wikievent hydrabots` (surface, de nuit de préférence).
 - [ ] Bloody Vein en main, clic droit sur un Lab Hologram Projector (labos de Draedon) : il explose et Cyber Draedon apparaît.
 - [ ] Son contact enlève 5 % de ta vie (10 % en Expert), quelle que soit ta défense ; sous la moitié de sa vie, il lance des lames rouges.
 
+## 260. Journée du 22/12 (1) : Stained Mountains
+
+- [ ] `/wikimountains` : trois pics bleu nuit enneigés apparaissent et tu arrives au-dessus. Rien de ce que tu as construit n'est touché.
+- [ ] Le jour, les deux tunnels du labo sont bouchés par de la neige incassable ; la nuit, elle fond et on entre. La nuit, les ailes ne marchent pas ici.
+- [ ] Sans la commande : l'invasion Hydrabots vaincue en Revengeance fait sortir les montagnes de terre (message dans le chat).
+- [ ] Titanic Snow et Darksand tombent comme du sable. Le Thorium se mine avec la Supreme Onyx Drill.
+- [ ] The Exosphere : dunes d'Exoterrestrial Dust tout en bas.
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (21/12) **Objets de Calamity cités sans page** (liens rouges les plus fréquents du wiki en ligne, venus des

@@ -485,10 +485,10 @@ namespace CalamityFandom.Common.Debug
                                 t.TileType = (ushort)pipes;
                             }
                 }
-                FrameAt(100, 450, true);
-                FrameAt(120, 450, false);
-                bool portal = Content.Subworlds.Exosphere.ExospherePortal.InPortal(101, 453) && Content.Subworlds.Exosphere.ExospherePortal.InPortal(102, 451)
-                    && !Content.Subworlds.Exosphere.ExospherePortal.InPortal(104, 452) && !Content.Subworlds.Exosphere.ExospherePortal.InPortal(121, 452);
+                FrameAt(100, 400, true);
+                FrameAt(120, 400, false);
+                bool portal = Content.Subworlds.Exosphere.ExospherePortal.InPortal(101, 403) && Content.Subworlds.Exosphere.ExospherePortal.InPortal(102, 401)
+                    && !Content.Subworlds.Exosphere.ExospherePortal.InPortal(104, 402) && !Content.Subworlds.Exosphere.ExospherePortal.InPortal(121, 402);
                 report = $"{platforms} Exo Platforms, {aeroplate} Aeroplate, {scoria} Scoria Ore, arrivée sur une plateforme {spawnOnPlatform}, portail reconnu {portal}";
                 return platforms > 7000 && aeroplate > 0 && scoria > 0 && spawnOnPlatform && portal;
             }
