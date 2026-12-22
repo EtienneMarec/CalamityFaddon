@@ -1,0 +1,18 @@
+{{Calamity++ only}}
+{{item infobox
+| type = Summoning
+| rare = 3
+| use = 45
+| stack = 1
+| tooltip = Summons The Cauldron when used in the Underworld<br/>Not consumable
+| sell = No value
+}}
+
+The '''Burning Brand''' is a [[Summoning items|summoning item]] used to summon [[The Cauldron]]. It can only be used in the [[Underworld]], at any time of day, and is not consumed.
+
+== Crafting ==
+=== Recipe ===
+{{recipes|view=infobox|result={{PAGENAME}}}}
+
+== Notes ==
+* None of its ingredients requires killing a boss. Mining Hellstone takes a pickaxe with at least 65% power.

@@ -1,0 +1,13 @@
+{{Calamity++ only}}
+{{item infobox
+| type = Crafting material
+| stack = 9999
+| rare = 3
+| sell = {{value|0|0|5}}
+}}
+
+'''Molten Matter''' is a crafting material dropped by [[The Cauldron]] (25-30, or 30-40 in [[Expert Mode]]). It is used with [[Molten Bar]]s to make [[Hot Ball]]s.
+
+== Crafting ==
+=== Used in ===
+{{recipes|ingredient={{PAGENAME}}}}

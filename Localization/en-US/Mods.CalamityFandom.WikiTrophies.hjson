@@ -224,9 +224,19 @@
 		DisplayName: The Forbidden Lantern Trophy
 		Tooltip: ""
 	}
+	TheCauldronMask:
+	{
+		DisplayName: The Cauldron Mask
+		Tooltip: ""
+	}
 	WallofBronzeMask:
 	{
 		DisplayName: Wall of Bronze Mask
+		Tooltip: ""
+	}
+	TheCauldronTrophy:
+	{
+		DisplayName: The Cauldron Trophy
 		Tooltip: ""
 	}
 	WallofBronzeTrophy:

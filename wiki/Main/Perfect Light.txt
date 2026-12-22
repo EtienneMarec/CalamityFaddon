@@ -1,0 +1,16 @@
+{{Calamity++ only}}
+{{item infobox
+| type = Weapon
+| damagetype = Melee
+| damage = 34
+| knockback = 5
+| use = 24
+| tooltip = Throws a ball of light that bursts on contact
+| stack = 1
+| auto = yes
+| rare = 3
+| sell = {{value|0|1|60}}
+| velocity = 12
+}}
+
+'''Perfect Light''' is a [[Melee weapons|melee]] sword dropped by [[The Cauldron]] (25% chance, or 33.33% in [[Expert Mode]]). It inflicts Infernal, which drains 10 life per second, for 2 seconds. Each swing throws a ball of light that bursts on the first enemy or block it touches. The burst inflicts Infernal on every enemy within 4 blocks.

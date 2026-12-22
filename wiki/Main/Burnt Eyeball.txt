@@ -1,0 +1,10 @@
+{{Calamity++ only}}
+{{item infobox
+| type = Pet Summon
+| stack = 1
+| rare = 3
+| tooltip = Summons a charred eye
+| sell = {{value|0|1}}
+}}
+
+The '''Burnt Eyeball''' is a [[pets|pet]] summoning item with a 10% chance to be dropped by [[The Cauldron]]. The charred eye floats beside the player.

@@ -1,0 +1,16 @@
+{{Calamity++ only}}
+{{item infobox
+| type = Weapon
+| damagetype = Summon
+| damage = 16
+| knockback = 3
+| use = 36
+| tooltip = Summons a small Molten Creeper to fight for you
+| stack = 1
+| auto = yes
+| rare = 3
+| sell = {{value|0|1|60}}
+| mana = 10
+}}
+
+The '''Melt Staff''' is a [[Summon weapons|summon]] weapon dropped by [[The Cauldron]] (25% chance, or 33.33% in [[Expert Mode]]). It inflicts Infernal, which drains 10 life per second, for 2 seconds. It summons a small Molten Creeper that charges at enemies through blocks and takes one minion slot.

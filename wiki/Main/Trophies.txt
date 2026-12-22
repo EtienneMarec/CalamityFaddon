@@ -65,6 +65,8 @@
 |-
 |{{item|Astrageldon Trophy|link=Astrageldon Slime}}
 |-
+|{{item|The Cauldron Trophy|link=The Cauldron}}
+|-
 |{{item|Astrum Aureus Trophy|link=Astrum Aureus}}
 |{{item|Plaguebringer Goliath Trophy|link=The Plaguebringer Goliath}}
 |{{item|Ravager Trophy|link=Ravager}}

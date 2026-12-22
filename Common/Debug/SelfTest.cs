@@ -1147,7 +1147,7 @@ namespace CalamityFandom.Common.Debug
                 "Motherbrain : lâché par la Queen Bee apprivoisée, abeille-drone animée");
             Expect(typeof(Main).GetMethod("UpdateTime_SpawnTownNPCs", System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Static) != null,
                 "Taming du Wall of Flesh : Main.UpdateTime_SpawnTownNPCs existe (arrivées de PNJ la nuit)");
-            Expect(tames.Count == 77 && tames.All(t => t.Types.All(type => type > 0)), $"Taming : {tames.Count} boss apprivoisables");
+            Expect(tames.Count == 78 && tames.All(t => t.Types.All(type => type > 0)), $"Taming : {tames.Count} boss apprivoisables");
             Expect(new[] { ItemID.SlimeGun, ItemID.GelBalloon, ItemID.GreenSolution }.All(i => Common.Taming.TamingMethods.Shoot(i) > 0),
                 "Taming : projectiles du Slime Gun, du Sparkle Slime Balloon et de la Green Solution : "
                 + string.Join(", ", new[] { ItemID.SlimeGun, ItemID.GelBalloon, ItemID.GreenSolution }.Select(i => Common.Taming.TamingMethods.Shoot(i))));
@@ -1836,6 +1836,35 @@ namespace CalamityFandom.Common.Debug
                 if (Main.npcFrameCount[npc.Type] == 1 && (npc.Texture.StartsWith("Terraria/Images/NPC_") && int.TryParse(npc.Texture["Terraria/Images/NPC_".Length..], out int body)
                     ? Main.npcFrameCount[body] : ModContent.TryFind("CalamityMod", npc.Texture.Split('/')[^1], out ModNPC other) && other.Texture == npc.Texture ? Main.npcFrameCount[other.Type] : 1) is int count and > 1)
                     Expect(false, $"{npc.Name}: {npc.Texture} has {count} frames, npcFrameCount is 1");
+            // The Cauldron (22/12): found by its page, Taming, loot (items without a page: Calamity++ only)
+            int cauldron = ModContent.NPCType<Content.NPCs.TheCauldron.TheCauldron>();
+            Expect(WikiNames.FindNPCs("The Cauldron").Contains(cauldron), "The Cauldron found by its page");
+            Expect(Common.Taming.TamingSystem.Get(Content.NPCs.TheCauldron.TheCauldron.TamingKey) != null, "The Cauldron taming");
+            // Items without a page never drop in Full Fandom (22/12: the loot of the wiki was added after FullFandomHiding)
+            if (FandomMode.IsFull)
+            {
+                var leaked = new HashSet<string>();
+                for (int n = 1; n < NPCLoader.NPCCount; n++)
+                {
+                    var given = new List<DropRateInfo>();
+                    foreach (var r in Main.ItemDropsDB.GetRulesForNPCID(n, false))
+                        r.ReportDroprates(given, new DropRateInfoChainFeed(1f));
+                    foreach (var r in given.Where(r => FullFandomHiding.PlusOnlyItems.Contains(r.itemId)))
+                        leaked.Add($"{Lang.GetItemNameValue(r.itemId)} ({Lang.GetNPCNameValue(n)})");
+                }
+                Expect(leaked.Count == 0, $"no Calamity++ item drops in Full Fandom ({string.Join(", ", leaked)})");
+            }
+            var cauldronRates = new List<DropRateInfo>();
+            foreach (var r in Main.ItemDropsDB.GetRulesForNPCID(cauldron, false))
+                r.ReportDroprates(cauldronRates, new DropRateInfoChainFeed(1f));
+            foreach (string drop in new[] { "Hellstone", "Ash Grass Seeds", "Healing Potion" })
+                Expect(WikiLoot.Added.Any(a => a.npc == cauldron && a.what.Contains(drop)), "The Cauldron drops " + drop);
+            foreach (string drop in new[] { "Molten Matter", "Molten Bar", "Flame", "Hellrain Staff", "Scorching Dagger", "Perfect Light", "Steamthrower",
+                "Magmadrop Staff", "Melt Staff", "Hot Ball", "Cauldron's Contents", "Kevlar Glove", "Burnt Eyeball" })
+                Expect(cauldronRates.Any(r => r.itemId == WikiRecipes.ResolveItem(drop)) == !FandomMode.IsFull, $"The Cauldron drops {drop} in Calamity++ only");
+            foreach (int made in new[] { ModContent.ItemType<Content.Items.CalamityPlus.Cauldron.BurningBrand>(), ModContent.ItemType<Content.Items.CalamityPlus.Cauldron.MoltenBar>(),
+                ModContent.ItemType<Content.Items.CalamityPlus.Cauldron.HotBall>() })
+                Expect(Main.recipe.Any(r => !r.Disabled && r.createItem.type == made) == !FandomMode.IsFull, Lang.GetItemNameValue(made) + " can be crafted in Calamity++ only");
             // Astrageldon Slime (22/12): found by its page, Taming, loot, life of both phases
             Expect(WikiNames.FindNPCs("Astrageldon Slime").Contains(ModContent.NPCType<Content.NPCs.AstrageldonSlime.AstrageldonSlime>()), "Astrageldon Slime found by its page");
             Expect(Common.Taming.TamingSystem.Get(Content.NPCs.AstrageldonSlime.AstrageldonSlime.TamingKey) != null, "Astrageldon Slime taming");

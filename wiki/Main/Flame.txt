@@ -1,0 +1,13 @@
+{{Calamity++ only}}
+{{item infobox
+| type = Crafting material
+| stack = 9999
+| rare = 3
+| sell = {{value|0|0|9}}
+}}
+
+'''Flames''' are a [[Hardmode]] crafting material dropped by [[The Cauldron]] (10-20, or 15-30 in [[Expert Mode]]), only once the world is in Hardmode. They can be used instead of Hellstone Bars to make [[tgc:Flask of Fire|Flasks of Fire]].
+
+== Crafting ==
+=== Used in ===
+{{recipes|ingredient={{PAGENAME}}}}

@@ -2922,6 +2922,22 @@ Créer un personnage avec ce nom
 - [ ] Après sa défaite : des Nova Slimes dorés en surface de l'Astral Infection.
 - [ ] Taming : jeter des Fallen Stars près de lui (15 en Calamity++, 30 en Full Fandom).
 
+## 243. Nuit du 21/12 (3) : boss The Cauldron
+
+- [ ] Burning Brand (Hellforge : 10 Hellstone, 20 Obsidian, 3 Fireblossom ; Calamity++) dans l'Underworld : le Cauldron sort du
+      sol ou de la lave à côté du joueur, entouré de Melt Blobs. Hors de l'Underworld, l'objet ne s'utilise pas.
+- [ ] Phase 1 : il ne bouge pas, puis s'enfonce et ressort près du joueur. En Expert, tant qu'un Molten Creeper est en vie
+      (halo doré autour du boss), il ne perd presque rien.
+- [ ] Phase 2 à 80 % : il dérive, charge en disparaissant, revient ailleurs. Revengeance : cercle puis charge, demi-cercle
+      sous 53 %, traversée avec 10 nuages de magma sous 27 %.
+- [ ] Butin (Calamity++) : au moins une arme ; Flame seulement en Hardmode. Chaque arme tire et inflige Infernal.
+- [ ] Première défaite : message, puis du Molten Ore (doré) dans la cendre de l'Underworld ; 4 minerais = 1 barre.
+- [ ] Après lui, en Expert : la Dryad vend la Scorched Worm Tooth.
+- [ ] Taming : jeter de la Hellstone près de lui (15 en Calamity++, 30 en Full Fandom).
+- [ ] Full Fandom : Mirage Mallah ne lâche plus d'Accursed Artifact (objet sans page, Calamity++ seulement).
+- [ ] Sloome Totem : le joueur ressemble à Sloome (avant : invisible). Même correction : forme de frelon de l'armure Hornet
+      Round et nom de joueur secret « YuH ».
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (21/12) **Objets de Calamity cités sans page** (liens rouges les plus fréquents du wiki en ligne, venus des

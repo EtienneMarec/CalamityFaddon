@@ -25,11 +25,11 @@ OUT = os.path.join(ROOT, "Assets", "WikiTrophies")
 
 MASKS = ["Astrageldon", "Carcinogen", "Ceasing Void", "Cumulomenace", "Derellect", "Dihydrogen Monoxide", "Garon",
          "Grand Thunder Cnidrion", "Hydrogen", "Hypnos", "Ionogen", "Jane Wulfrum", "John Wulfrum", "Oxygen", "Pandora",
-         "Pathogen", "Phytogen", "Profusion", "Pyrogen", "Sigmund", "Wall of Bronze"]
+         "Pathogen", "Phytogen", "Profusion", "Pyrogen", "Sigmund", "The Cauldron", "Wall of Bronze"]
 TROPHIES = ["Astrageldon", "Carcinogen", "Ceasing Void", "Cumulomenace", "Derellect", "Dihydrogen", "Empyreon", "Garon", "Goozma",
             "Grand Thunder Cnidrion", "Hydrogen", "Hypnos", "Ionogen", "Jane Wulfrum", "John Wulfrum", "Olistene",
             "Oxygen", "Pandora", "Pathogen", "Phytogen", "Profusion", "Pyrogen", "Sigmund", "Starborn Moth",
-            "The Forbidden Lantern", "Wall of Bronze", "Wulfrum Excavator"]
+            "The Cauldron", "The Forbidden Lantern", "Wall of Bronze", "Wulfrum Excavator"]
 # objet -> icône de carte du boss dans le mod (objets sans sprite sur le wiki)
 NPCS = os.path.join(ROOT, "Content", "NPCs")
 PLACEHOLDERS = {
@@ -41,6 +41,7 @@ PLACEHOLDERS = {
     "Ionogen Trophy": "Ionogen/Ionogen", "Olistene Trophy": "Olistene/Olistene", "Oxygen Trophy": "Oxygen/Oxygen",
     "Pandora Mask": "Pandora/Pandora", "Pathogen Trophy": "Pathogen/Pathogen", "Phytogen Trophy": "Phytogen/Phytogen",
     "Profusion Mask": "Profusion/Profusion", "Sigmund Mask": "Sigmund/Sigmund", "Sigmund Trophy": "Sigmund/Sigmund",
+    "The Cauldron Mask": "TheCauldron/TheCauldron",
 }
 
 

@@ -183,6 +183,8 @@ Soothing is a new option presented by the Zoologist. If a boss has become untama
 |-
 | {{item|Astrageldon Slime|size=100px}}||Place [[tgc:Fallen Star|Fallen Stars]] on the ground within 14 blocks of it; it absorbs them ({{mode|30|15}} in total).||{{item|}}
 |-
+| {{item|The Cauldron|size=100px}}||Place Hellstone on the ground within 14 blocks of it; it smelts it ({{mode|30|15}} in total).||{{item|}}
+|-
 | {{item|Mirage Mallah|size=80px}}||Dodge the empowered strike that ends the Shadow Fists {{mode|6|4}} times.||{{item|}}
 |-
 | {{item|Sigmund|size=80px}}||Stay within 20 blocks of him without hitting him for {{mode|90|60}} seconds.||{{item|}}

@@ -1,0 +1,15 @@
+{{npc infobox
+| name = Burner
+| type = Flying Enemy
+| environment = The Melt
+| image = Burner.png
+| life = {{dv|60|100}}
+| damage = {{dv|22|44|52|58}} (Contact)
+| defense = 8
+| knockback = 50%
+| immune1 = Confused
+| hurt = NPC_Hit_1.wav
+| killed = NPC_Killed_1.wav
+}}
+
+The '''Burner''' is an enemy summoned by [[The Cauldron]] during its fight: each hit on the boss in its first phase has a 1/60 chance to call one (up to 6 at once), and one follows it in its second phase. It flies at the player and overshoots them when they dodge. It gives neither loot nor money, and disappears with the boss.

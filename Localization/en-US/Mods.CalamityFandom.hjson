@@ -2491,6 +2491,15 @@ Items: {
 				Tooltip: ""
 			}
 
+			HotBall: {
+				DisplayName: Hot Ball
+				Tooltip:
+					'''
+					Pierces two enemies
+					Stealth strikes leave a cloud that rains magma
+					'''
+			}
+
 			PoisonIBee: {
 				DisplayName: Poison I-Bee
 				Tooltip:
@@ -6942,6 +6951,93 @@ Items: {
 		Tooltip: It whispers of shifting sands
 	}
 
+	BurningBrand: {
+		DisplayName: Burning Brand
+		Tooltip:
+			'''
+			Summons The Cauldron when used in the Underworld
+			Not consumable
+			'''
+	}
+
+	MoltenMatter: {
+		DisplayName: Molten Matter
+		Tooltip: ""
+	}
+
+	MoltenBar: {
+		DisplayName: Molten Bar
+		Tooltip: ""
+	}
+
+	MoltenOre: {
+		DisplayName: Molten Ore
+		Tooltip: ""
+	}
+
+	Flame: {
+		DisplayName: Flame
+		Tooltip: ""
+	}
+
+	CauldronsContents: {
+		DisplayName: Cauldron's Contents
+		Tooltip:
+			'''
+			Magma rains around you when you are hurt
+			5% increased damage, 10% when below half life
+			'''
+	}
+
+	KevlarGlove: {
+		DisplayName: Kevlar Glove
+		Tooltip: 8% increased rogue damage and 10% increased rogue velocity
+	}
+
+	ScorchedWormTooth: {
+		DisplayName: Scorched Worm Tooth
+		Tooltip:
+			'''
+			Attacks set enemies on fire
+			Reduces damage taken by 5% and increases movement speed by 5%
+			'''
+	}
+
+	BurntEyeball: {
+		DisplayName: Burnt Eyeball
+		Tooltip: Summons a charred eye
+	}
+
+	PerfectLight: {
+		DisplayName: Perfect Light
+		Tooltip: Throws a ball of light that bursts on contact
+	}
+
+	ScorchingDagger: {
+		DisplayName: Scorching Dagger
+		Tooltip: Every third hit releases a spark that seeks another enemy
+	}
+
+	Steamthrower: {
+		DisplayName: Steamthrower
+		Tooltip: Uses gel to blow burning steam
+	}
+
+	HellrainStaff: {
+		DisplayName: Hellrain Staff
+		Tooltip: Summons a cloud that rains magma at the cursor
+	}
+
+	MagmadropStaff: {
+		DisplayName: Magmadrop Staff
+		Tooltip: Drops of magma fall around the cursor
+	}
+
+	MeltStaff: {
+		DisplayName: Melt Staff
+		Tooltip: Summons a small Molten Creeper to fight for you
+	}
+
 	AstralLash: {
 		DisplayName: Astral Lash
 		Tooltip:
@@ -7278,6 +7374,12 @@ Items: {
 				Eventually, all that remained was optimized terrain for combat.
 				'''
 		}
+		LoreTheCauldron: {
+			DisplayName: The Cauldron
+			Tooltip: ""
+			Lore: ""
+		}
+
 		LoreAstrageldon: {
 			DisplayName: Astrageldon
 			Tooltip: ""
@@ -8549,6 +8651,18 @@ Projectiles: {
 		DisplayName: Blood
 	}
 
+	BurningBlob.DisplayName: Burning Blob
+	MoltenSpray.DisplayName: Molten Spray
+	MagmaSpray.DisplayName: Magma Spray
+	PerfectLightBall.DisplayName: Perfect Light
+	ScorchingDaggerStab.DisplayName: Scorching Dagger
+	ScorchingSpark.DisplayName: Scorching Spark
+	SteamPuff.DisplayName: Steam
+	HellrainCloud.DisplayName: Hellrain Cloud
+	HellrainDrop.DisplayName: Magma
+	HotBallThrown.DisplayName: Hot Ball
+	MoltenCreeperMinion.DisplayName: Molten Creeper
+	BurntEyeballPet.DisplayName: Burnt Eyeball
 	AstrageldonFireball.DisplayName: Astral Fireball
 	AstrageldonStar.DisplayName: Astral Star
 	AstrageldonShockwave.DisplayName: Astral Shockwave
@@ -9108,6 +9222,21 @@ Buffs: {
 	MaliciousRing: {
 		DisplayName: Malicious Ring
 		Description: Doubled Regeneration and Magic Damage
+	}
+
+	Infernal: {
+		DisplayName: Infernal
+		Description: Losing life
+	}
+
+	MoltenCreeperBuff: {
+		DisplayName: Molten Creeper
+		Description: The small Molten Creeper will fight for you
+	}
+
+	BurntEyeballBuff: {
+		DisplayName: Burnt Eyeball
+		Description: It still stares at you
 	}
 
 	InterstellarCorruption: {
@@ -10902,6 +11031,38 @@ NPCs: {
 		Bestiary: The god of fungal beings, capable of controlling every fungal thing in the world.
 	}
 
+	TheCauldron: {
+		DisplayName: The Cauldron
+		Bestiary: The molten steel of an ancient forge, brought to life. It still looks for metal to smelt.
+		Aftermath: The ground is glittering with burning light.
+		Despawn: The molten basin drifts away, smelting its desired materials.
+	}
+
+	MeltBlob: {
+		DisplayName: Melt Blob
+		Bestiary: A drop that boiled over the edge of The Cauldron, and refuses to cool down.
+	}
+
+	MoltenCreeper: {
+		DisplayName: Molten Creeper
+		Bestiary: A crust of slag around a burning eye. As long as one of them lives, The Cauldron hardly feels a blow.
+	}
+
+	BeatingFlame: {
+		DisplayName: Beating Flame
+		Bestiary: A cloud of cinders that rains magma on whatever walks below.
+	}
+
+	Burner: {
+		DisplayName: Burner
+		Bestiary: It hovers in the smoke of the forge and dives on those who come too close.
+	}
+
+	Meltwyrm: {
+		DisplayName: Meltwyrm
+		Bestiary: A serpent of half molten bones, drawn by the heat of the basin.
+	}
+
 	AstrageldonSlime: {
 		DisplayName: Astrageldon Slime
 		Bestiary: A slime that swallowed a galaxy, and the infection that came with it. The less there is left of it, the faster it moves.
@@ -11540,6 +11701,8 @@ Taming: {
 }
 
 Conditions: {
+	CauldronDowned: After The Cauldron has been defeated, in Expert Mode
+	CauldronCrate: After The Cauldron has been defeated
 	GoozmaDowned: After Goozma has been defeated
 	DiscordianSigil: While Permafrost's Concoction is equipped or under Fluorescent Vodka
 	DraedonsRemote: Summoned with Draedon's Remote

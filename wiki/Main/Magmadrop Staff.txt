@@ -1,0 +1,17 @@
+{{Calamity++ only}}
+{{item infobox
+| type = Weapon
+| damagetype = Magic
+| damage = 26
+| knockback = 3
+| use = 26
+| tooltip = Drops of magma fall around the cursor
+| stack = 1
+| auto = yes
+| rare = 3
+| sell = {{value|0|1|60}}
+| mana = 12
+| velocity = 12
+}}
+
+The '''Magmadrop Staff''' is a [[Magic weapons|magic]] weapon dropped by [[The Cauldron]] (25% chance, or 33.33% in [[Expert Mode]]). It inflicts Infernal, which drains 10 life per second, for 2 seconds. Four drops of magma fall from the sky around the cursor. They go through the blocks above the player.

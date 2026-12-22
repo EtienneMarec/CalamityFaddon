@@ -1,0 +1,11 @@
+{{Calamity++ only}}
+{{item infobox
+| type = Covering
+| stack = 1
+| rare = 3
+| tooltip = 8% increased rogue damage and 10% increased rogue velocity
+| sell = {{value|0|2}}
+| defense = 2
+}}
+
+The '''Kevlar Glove''' is an [[Coverings|covering]] dropped by [[The Cauldron]] (25% chance, or 33.33% in [[Expert Mode]]). It increases rogue damage by 8% and the velocity of rogue projectiles by 10%, and gives 2 defense.

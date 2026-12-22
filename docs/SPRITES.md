@@ -156,6 +156,8 @@ section Taming. Fichiers : `wiki_sprites_custom/<Nom>.png`.
 | Outils de debug (mannequin, fiole, cadran, épée) | sprites vanilla | rien à faire |
 
 | Canopic Jar, Accursed Artifact (03/12, Calamity++) | Clay Pot teinté d'or, Forbidden Fragment teintée de violet | objets ~24×28 : `wiki_sprites_custom/Canopic Jar.png`, `Accursed Artifact.png` |
+| Butin de The Cauldron (22/12, Calamity++) : Burning Brand, Molten Matter / Bar / Ore, Perfect Light, Scorching Dagger, Steamthrower, Hellrain / Magmadrop / Melt Staff, Hot Ball, Cauldron's Contents, Kevlar Glove, Scorched Worm Tooth, Burnt Eyeball | images de Terraria teintées | objets ~24×28 à 48×48 : `wiki_sprites_custom/<Nom>.png` |
+| Meltwyrm, Beating Flame, The Cauldron Mask (22/12) | Bone Serpent et Angry Nimbus teintés, icône de carte | ver : tête, corps, queue ; nuage : 3 images ; masque 32×32 |
 | Ash's Cloak (03/12) : rendu porté | Empyrean Cloak de Calamity | planche portée (haut du corps) : `wiki_sprites_custom/Ash's Cloak (equipped).png` (l'image du wiki n'est qu'une vue de face) |
 ### Repris du vieux code de Calamity (portages)
 

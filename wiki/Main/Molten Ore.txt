@@ -1,0 +1,16 @@
+{{Calamity++ only}}
+{{item infobox
+| type = Ore
+| type2 = Crafting material
+| stack = 9999
+| rare = 3
+| sell = {{value|0|0|7}}
+}}
+
+'''Molten Ore''' is an [[Ores|ore]] found in the ash of the [[Underworld]]. It is generated when [[The Cauldron]] is defeated for the first time, with the [[status message]] "The ground is glittering with burning light."
+
+It takes a pickaxe with at least 65% power to mine. [[Taming]] The Cauldron does not generate it.
+
+== Crafting ==
+=== Used in ===
+{{recipes|ingredient={{PAGENAME}}}}

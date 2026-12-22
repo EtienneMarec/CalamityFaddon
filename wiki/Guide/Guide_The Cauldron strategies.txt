@@ -1,0 +1,33 @@
+'''[[The Cauldron]]''' is a [[boss]] of the [[Underworld]]{{mode|. Its summoning item, the [[Burning Brand]], only exists in Calamity++|, summoned with a [[Burning Brand]]}}.
+
+This guide describes the fight as it plays in the Calamity Faddon mod.
+
+== Terrain Preparation ==
+* Build a long bridge of blocks above the lava of the Underworld, with one or two rows of [[platform]]s above it. The boss comes out of the ground or of the lava, 12 to 26 blocks beside the player.
+* Stay in the Underworld: outside of it, the boss burrows more often and moves faster, and even more on the surface.
+
+== Gearing Up ==
+* Hellstone gear or its equivalent, and a way to survive the lava, such as an Obsidian Skin Potion.
+* Water weapons: the boss is vulnerable to them and resists fire.
+* A weapon that hits several enemies clears the Melt Blobs quickly.
+
+== The Fight ==
+=== Phase 1 ===
+The Cauldron does not move. It burrows every {{dv|9|8|7|5}} seconds and comes out near the player.
+* '''Melt Blobs''' fire every 6 seconds, but not at a player within 5 blocks of them. Kill them first: they have only 100 health.
+* '''Molten Creepers''': in [[Expert Mode]], the boss ignores 99.99% of the damage while one of them is alive. A golden glow around the boss shows it. Kill the Creeper, then leave the place: a Magma Spray rains there for 6 seconds.
+* Slow and powerful weapons call fewer Burners and Meltwyrms than fast ones, since each hit can call one.
+
+=== Phase 2 (below 80% health) ===
+* '''Drift and dash''': it drifts slowly, roars, then dashes while fading out. It cannot be hurt while it is hidden, and comes back about 40 blocks away.
+* '''Spin-lunge''' (Expert): it appears while circling the player and lunges when it is fully visible. Dash through or jump at that moment.
+* '''Semicircle''' (Revengeance, below 53%): it appears below the player and circles up to the top, leaving enemies on its way. Stay near the center, then kill the Beating Flame first.
+* '''Horizontal dash''' (Revengeance, below 27%, or 53% in Death): it crosses the sky and leaves 10 Magma Sprays. Run out from under the clouds, or stand between two of them.
+
+== General Tips ==
+* It can be [[Taming|tamed]] instead of killed: drop Hellstone near it ({{mode|30|15}} in total).
+
+{{Guides
+| show-main = yes
+| show-boss = yes
+}}

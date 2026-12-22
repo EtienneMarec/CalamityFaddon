@@ -6022,6 +6022,38 @@ Pages Crabulon (Spawn, « In Delicious Meat Ending route », Notes, Quotes) et D
 - [technique] Les têtes ne naissent plus : le minuteur public `Hydra.HeadSpawnTimer` est remis à 0 à chaque image.
 - [choix] Les Explosive Shotgun Shells ne sont vendues qu'en Full Fandom (inutiles au Hydra de Calamity++).
 
+### The Cauldron (22/12, `Content/NPCs/TheCauldron/`, `Content/Items/CalamityPlus/Cauldron/`)
+
+- **[validé 09/12]** le boss se fait. **[choix]** proposition A de `docs/OBJETS_CITES.md` (section 10) : boss dans les deux modes,
+  tout ce qui n'a pas de page en Calamity++ seulement. En Full Fandom il existe donc sans pouvoir être appelé (comme Garon).
+- **[choix]** The Melt n'a pas de page : c'est l'**Underworld**. En phase 1, le boss se pose sur le sol ou sur la lave.
+- **[choix]** « 6,240 / 7,800 » PV : le premier nombre est ce qui reste à 80 %, début de la phase 2. 7 800 / 12 480 / 14 976 PV.
+- **[choix]** La page le dit « Hardmode », mais ses PV, ses Healing Potions et « Flame (in Hardmode) » sont ceux d'un boss
+  d'avant : il s'appelle à tout moment (page corrigée).
+- **[choix]** Vitesses, distances, durée des attaques ; au plus 6 Burners et 2 Meltwyrms appelés par les coups ; musique Boss 2.
+- **[choix]** Burner 60 / 100 PV, contact 22 / 44 / 52 / 58 ; Meltwyrm 150 / 250 PV, contact 30 / 50 / 60 / 66 (pas d'infobox).
+  **[technique]** Le Meltwyrm est un seul PNJ : sa tête touche et est touchée, son corps est dessiné sur sa trace.
+- **[choix]** Infernal (« Losing life », sans page) : 10 PV par seconde, joueurs et ennemis ; icône `Molten.png` du wiki.
+- **[choix]** Burning Brand : 10 Hellstone, 20 Obsidian, 3 Fireblossom à la Hellforge ; non consommée.
+- **[choix]** Molten Ore : environ une veine toutes les 10 colonnes, dans la cendre de l'Underworld, pioche 65 % ; pas après un
+  Taming. 4 minerais = 1 Molten Bar. « Melt Crate » = caisses de lave (33 %, 4 à 9 barres).
+- **[choix]** Usages : 50 Hot Balls = 1 Molten Bar + 1 Molten Matter ; 2 Flames remplacent les barres de la Flask of Fire.
+- **[choix]** Valeurs des armes (niveau de la Hellstone) et des accessoires : pages du wiki. Cauldron's Contents : 5 % de dégâts, 10 %
+  sous la moitié des PV, 5 gouttes de magma quand on est blessé. Kevlar Glove : 8 % rogue, 10 % de vitesse, 2 défense.
+  Scorched Worm Tooth : On Fire! 3 s, 5 % de réduction, 5 % de vitesse, 10 or chez la Dryad en Expert.
+- **[choix, à valider]** Taming : 30 Hellstone jetées près de lui (15 en Calamity++), d'après son message de départ (« smelting its
+  desired materials »).
+
+### Butin réservé à Calamity++ (22/12, `Common/WikiData/WikiLoot.cs`)
+
+- **[technique]** Le butin du wiki s'ajoute après le masquage de Full Fandom : les objets sans page (`ICalamityPlusOnly`) y
+  tombaient quand même (Accursed Artifact...). Ils sont maintenant écartés à l'ajout ; contrôle général dans l'auto-test.
+
+### Formes du joueur (22/12)
+
+- **[technique]** Sloome Totem, forme de frelon (Hornet Round) et « YuH » cachaient toutes les couches du joueur, dont la
+  parente de leur propre dessin : joueur invisible. Leur couche est maintenant après la dernière de Terraria.
+
 ### Astrageldon Slime (22/12, `Content/NPCs/AstrageldonSlime/`)
 
 Boss inventé, **[validé 09/12]** (`docs/OBJETS_CITES.md`), écrit d'après sa page. Aucun code de Catalyst. Identique dans les

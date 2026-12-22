@@ -1,0 +1,23 @@
+{{Calamity++ only}}
+{{item infobox
+| type = Weapon
+| damagetype = Rogue
+| damage = 22
+| knockback = 2.5
+| use = 16
+| tooltip = Pierces two enemies<br/>Stealth strikes leave a cloud that rains magma
+| stack = 9999
+| auto = yes
+| rare = 3
+| sell = {{value|0|0|0|20}}
+| velocity = 15
+| consumable = yes
+}}
+
+The '''Hot Ball''' is a consumable [[Rogue weapons|rogue]] weapon dropped by [[The Cauldron]] (30-50 with a 25% chance, or 50-75 with a 33.33% chance in [[Expert Mode]]). It inflicts Infernal, which drains 10 life per second, for 2 seconds, and goes through 2 enemies.
+
+Stealth strikes leave a cloud above the first enemy hit, which rains drops of magma for about 5 seconds.
+
+== Crafting ==
+=== Recipe ===
+{{recipes|view=infobox|result={{PAGENAME}}}}

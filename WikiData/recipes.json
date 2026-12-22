@@ -53494,6 +53494,81 @@
    "page": "Recipes_Heavy Work Bench_register.txt"
   },
   {
+   "result": "Hot Ball",
+   "amount": 50,
+   "stations": [
+    "Hellforge"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Molten Bar"
+     ],
+     "stack": 1
+    },
+    {
+     "items": [
+      "Molten Matter"
+     ],
+     "stack": 1
+    }
+   ],
+   "page": "Recipes_Hellforge_register.txt",
+   "modes": [
+    "plus"
+   ]
+  },
+  {
+   "result": "Molten Bar",
+   "amount": 1,
+   "stations": [
+    "Hellforge"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Molten Ore"
+     ],
+     "stack": 4
+    }
+   ],
+   "page": "Recipes_Hellforge_register.txt",
+   "modes": [
+    "plus"
+   ]
+  },
+  {
+   "result": "Burning Brand",
+   "amount": 1,
+   "stations": [
+    "Hellforge"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Hellstone"
+     ],
+     "stack": 10
+    },
+    {
+     "items": [
+      "Obsidian"
+     ],
+     "stack": 20
+    },
+    {
+     "items": [
+      "Fireblossom"
+     ],
+     "stack": 3
+    }
+   ],
+   "page": "Recipes_Hellforge_register.txt",
+   "modes": [
+    "plus"
+   ]
+  },
+  {
    "result": "Ashplate",
    "amount": 3,
    "stations": [
@@ -54780,6 +54855,31 @@
     }
    ],
    "page": "Recipes_Ice Machine_register.txt"
+  },
+  {
+   "result": "Flask of Fire",
+   "amount": 1,
+   "stations": [
+    "Imbuing Station"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Bottled Water"
+     ],
+     "stack": 1
+    },
+    {
+     "items": [
+      "Flame"
+     ],
+     "stack": 2
+    }
+   ],
+   "page": "Recipes_Imbuing Station_register.txt",
+   "modes": [
+    "plus"
+   ]
   },
   {
    "result": "Calamitas' Brew",
@@ -73819,10 +73919,10 @@
   "Cooked Fish": "Fishing foods",
   "Cooked Shrimp": "Fishing foods",
   "Copper Coin": "Coins",
-  "Corpulent Chestplate": "Corpulent armor",
-  "Corpulent Mask": "Corpulent armor",
-  "Corpulent Pants": "Corpulent armor",
-  "Corpulent Shoes": "Corpulent armor",
+  "Corpulent Chestplate": "Corpulent coverings",
+  "Corpulent Mask": "Corpulent coverings",
+  "Corpulent Pants": "Corpulent coverings",
+  "Corpulent Shoes": "Corpulent coverings",
   "Cosmic Entangler": "Martian Boss Summoning Items",
   "Cosmilite Basin": "Basins",
   "Cosmilite Bathtub": "Bathtubs",

@@ -193,7 +193,6 @@ All the bosses of the [[Super Ultimate Final Challenge Rush]], in order.
 * [[Reactive Guardian, Sodis]]
 * [[Seeker]]
 * [[Serial Designation N]]
-* [[The Cauldron]]
 * [[The Rot]]
 * [[The Scrapyard Ensemble]]
 * [[The Sludge]]
@@ -622,10 +621,10 @@ Grouped by the page that names them.
 * [[The Hive]] : Bee Bomb, Bee Missile, Bee Mortar, Bee Ordnance, Bee Rocket, Bee Warhead, Blight Bomb, Blight Missile, Blight Nuke, Blight RPG, Disease Bomb, Disease Ordnance, Disease RPG, Flare Rocket, Golgotha, Goliath Bomb, Goliath Missile, Goliath Mortar, Goliath RPG, Goliath Warhead, Hive Grenade, Hive Mortar, Hive Nuke, Hive Rocket, Hive RPG, Meteor Rocket, Pestilent Missile, Pestilent Ordnance, Pestilent Warhead, Plague Grenade, Plague Mortar, Plague Rocket, Plague RPG, Plague Warhead, Radioactive Rocket, Silver Rocket, Stinger Bomb, Stinger Grenade, Stinger Missile, Stinger Mortar, Stinger Nuke, Stinger Ordnance, Stinger Rocket, Stinger RPG, Stinger Warhead, Tainted Bee RPG
 * [[Template:DeimosMod]] : Abzu, Aeroscript, Apocalyptic Blaster, Carbon Fiber Fabric, Cosmicpopper, Deislab, Edda, Elysian Scrawl, Emperor, Eschatome, Horseslime Staff, Innovation, Main Sequence, Pitchblende, Radiant Paladin, Relative Hook, Sacrificial Writings, Scroll of Light, Scroll of Night, Scroll of Rebirth, Selene, Sickly Parchment, Space Render, Sticky Parchment, Stratosphere, The Black Death, The Transmogrifier, Troposphere, Viral Paper, Wall of Celestial Cannon, Woven Fragments of Destruction, Woven Fragments of the Clone, Writings of the Creator
 * [[The Fabricational Quartet]] : Ares Selection Icon, Artemis and Apollo Selection Icon, Draedon Relic, Exoplasma Bolt, Gauss Nuke, Gauss Spark, High Explosive Plasma Rocket, Large Volatile Plasma Blast, Orange Exo Pulse Laser, Red Exo Pulse Laser, Tesla Sphere, Thanatos Selection Icon, Volatile Plasma Blast
+* [[Trophies]] : Acidsighter Trophy, Cragmaw Mire Trophy, Giant Clam Trophy, Goozma Trophy, Great Sand Shark Trophy, Mauler Trophy, Nuclear Terror Trophy, The Cauldron Trophy
 * [[Gar (disambiguation)]] : Gar Breath, Gar Cannon, Gar Fin Barrage, Gar Rage, Gar Splash Barrage, Garon's Fishnado Staff, The Burning Gar
 * [[Gem Tech armor]] : Blue Gem, Gem Tech Flechette, Green Gem, Pink Gem, Red Gem, Violet Gem, Yellow Gem
 * [[Nihil, the Fathomless Seeker]] : Bathysphere, Essence of Nihility, Glazepiercer, Hyperboreal, nihil_portal, Solitarius, Unfathomable
-* [[Trophies]] : Acidsighter Trophy, Cragmaw Mire Trophy, Giant Clam Trophy, Goozma Trophy, Great Sand Shark Trophy, Mauler Trophy, Nuclear Terror Trophy
 * [[Coverings]] : Bloodflare coverings, God Slayer coverings, Mollusk coverings, Silva coverings, Statigel coverings, Tarragon coverings
 * [[Heart of the Elements]] : Brimstone Hellfireball, Frost Mist, Magical Note, Mini Plaguebringer, Sulphuric Raincloud, Water Spear
 * [[Mad Alchemist's Cocktail Glove]] : Blue Cocktail Flask, Blue Cocktail Flask Cloud, Green Cocktail Flask, Multicolored Cocktail Flask, Purple Cocktail Flask, Red Cocktail Flask
@@ -679,7 +678,6 @@ Grouped by the page that names them.
 * [[Stuffed Fish]] : Marine Kelp, Marine Kelp Seeds
 * [[Tarragon Remains]] : Fossilized Acorn, Tarragrass Seeds
 * [[The Aether]] : Blue Gummy Swet, Golden Gummy Swet
-* [[The Cauldron]] : Burning Blob, The Cauldron Trophy
 * [[The Wall of Bronze]] : Plasma Fireball, Plasma Laser
 * [[Treasure Bag]] : Acidsighter Mask, Treasure Bag (The Fabricational Quartet)
 * [[Absolute Rage]] : Absolute Rage (1.2.0.001)
@@ -709,6 +707,7 @@ Grouped by the page that names them.
 * [[Profaned Domain]] : Sacrosanct Rose
 * [[Sigmund]] : Veil
 * [[Stratoctrine Spear]] : Stctrine Blade
+* [[The Cauldron]] : Burning Blob
 * [[The Codebreaker]] : Encrypted Schematic (Underworld)
 * [[The Fallen Ascended Master, Xeroc]] : Ascension
 * [[The Forbidden Lantern]] : The Forbidden Lantern Relic
@@ -808,6 +807,7 @@ Grouped by the page that names them.
 * [[Solar Eclipse]] : Music Box (Spaghetti Carnival)
 * [[Starmada]] : Starfury (projectile)
 * [[Sulphurous Sea]] : Pink Jellyfish (bait)
+* [[Summoning items]] : Burning Brand
 * [[Template:Argentum]] : Argentum Chestplate
 * [[Template:Ashes of Annihilation]] : Rogue's Lootbox
 * [[Template:Ctota]] : Calamity: Tales of the Aquatic

@@ -3,6 +3,24 @@
  ============ Hellforge ============
 -->{{recipes/register
 | station = Hellforge
+| result = {{mode||Hot Ball}} | amount = 50
+| Molten Bar | 1
+| Molten Matter | 1
+}}<!--
+-->{{recipes/register
+| station = Hellforge
+| result = {{mode||Molten Bar}} | amount = 1
+| Molten Ore | 4
+}}<!--
+-->{{recipes/register
+| station = Hellforge
+| result = {{mode||Burning Brand}} | amount = 1
+| Hellstone | 10
+| Obsidian | 20
+| Fireblossom | 3
+}}<!--
+-->{{recipes/register
+| station = Hellforge
 | result = Ashplate | amount = 3
 | Ashes of Calamity | 1
 | Obsidian | 3

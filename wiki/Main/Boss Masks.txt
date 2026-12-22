@@ -65,6 +65,8 @@
 |-
 | {{item|Astrageldon Mask|link=Astrageldon Slime}}
 |-
+| {{item|The Cauldron Mask|link=The Cauldron}}
+|-
 | {{item|Astrum Aureus Mask|link=Astrum Aureus}}
 |-
 | {{item|Ionogen Mask|link=Ionogen}}

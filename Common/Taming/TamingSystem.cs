@@ -265,6 +265,9 @@ namespace CalamityFandom.Common.Taming
             // [choix, to be validated] Profusion (missing from the Taming page): "god of fungal beings": it absorbs 50 Glowing
             // Mushrooms placed on the ground near it (Content/NPCs/Profusion)
             Add(Content.NPCs.Profusion.Profusion.TamingKey, 50, 2, ModContent.NPCType<Content.NPCs.Profusion.Profusion>());
+            // [choix, to be validated] The Cauldron (missing from the Taming page): it leaves "smelting its desired materials":
+            // 30 Hellstone placed on the ground near it (Content/NPCs/TheCauldron)
+            Add(Content.NPCs.TheCauldron.TheCauldron.TamingKey, 30, 1, ModContent.NPCType<Content.NPCs.TheCauldron.TheCauldron>());
             // [choix, to be validated] Astrageldon Slime (missing from the Taming page): it "consumed many universes": 30 Fallen
             // Stars placed on the ground near it (Content/NPCs/AstrageldonSlime)
             Add(Content.NPCs.AstrageldonSlime.AstrageldonSlime.TamingKey, 30, 1, ModContent.NPCType<Content.NPCs.AstrageldonSlime.AstrageldonSlime>());

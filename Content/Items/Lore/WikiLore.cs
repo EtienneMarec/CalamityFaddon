@@ -56,6 +56,9 @@ namespace CalamityFandom.Content.Items.Lore
     /// <summary>[choix] Lore of the Astrageldon Slime: no text on the wiki; Lime rarity (Hardmode).</summary>
     public class LoreAstrageldon : WikiLore { protected override int Rarity => ItemRarityID.Lime; }
 
+    /// <summary>[choix] Lore of The Cauldron: no text on the wiki; Orange rarity, like the rest of its loot.</summary>
+    public class LoreTheCauldron : WikiLore { protected override int Rarity => ItemRarityID.Orange; }
+
     /// <summary>[choix] Lore of Profusion: no text on the wiki; Turquoise rarity (between The Starborn Moth and DoG).</summary>
     public class LoreProfusion : WikiLore { protected override int Rarity => ModContent.RarityType<Turquoise>(); }
 

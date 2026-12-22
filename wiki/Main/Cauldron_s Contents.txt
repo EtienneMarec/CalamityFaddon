@@ -1,0 +1,10 @@
+{{Calamity++ only}}
+{{item infobox
+| type = Covering
+| stack = 1
+| rare = 3
+| tooltip = Magma rains around you when you are hurt<br/>5% increased damage, 10% when below half life
+| sell = {{value|0|2}}
+}}
+
+'''Cauldron's Contents''' is an [[Coverings|covering]] always dropped by [[The Cauldron]]. It increases all damage by 5%, or by 10% when the player has half of their life or less. When the player is hurt, five drops of magma that deal 25 damage fall around them and inflict Infernal, which drains 10 life per second, for 2 seconds.

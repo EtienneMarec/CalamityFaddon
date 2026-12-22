@@ -183,7 +183,7 @@ aussi pour eux ?
 | Lacelic Soul | Lacoplasm (« obtenu des Lacelic Souls ») | ennemi-âme du froid qui lâche le Lacoplasm | matériau (âme) lâché par les ennemis de la neige après Umbrus |
 | Perfectly Generic Object | Fatal Circuit (le Cyborg le vend) | objet sans effet (clin d'œil) | bloc décoratif cube |
 | Roomba Staff | Challenges (lâché par Amazon Prime) | bâton d'invocation permanent : un aspirateur qui ramasse les objets et frappe | rien tant qu'Amazon Prime n'existe pas |
-| Scorched Worm Tooth | The Cauldron (la Dryad le vend ensuite, Expert) | accessoire : Worm Tooth amélioré (On Fire! sur les coups) | matériau |
+| Scorched Worm Tooth (fait le 22/12) | The Cauldron (la Dryad le vend ensuite, Expert) | accessoire : Worm Tooth amélioré (On Fire! sur les coups) | matériau |
 | Spooky Skull | Challenges (invoque Bob, the Scary) | objet d'invocation de Bob (si on fait le boss) | rien tant que le boss n'existe pas |
 | Void Biscuit | Voidseer Mole (lâché) | nourriture : Well Fed 10 min + immunité au Void | familier : petite taupe |
 | Dimensional Communication Transfer Device / Emergency Transfer Machine / Emergency Cortex Transfer Machine | AX-P03 (procédure d'invocation) | avec le boss AX-P03 | rien avant le boss |
@@ -203,7 +203,7 @@ Calamity++ seulement », le boss ne pourrait être appelé qu'en Calamity++.
 
 | Boss | Sans page | A | B |
 |---|---|---|---|
-| The Cauldron | The Melt (biome), Burning Brand (invocation), Molten Matter, Molten Bar, Melt Blob, Molten Creeper, Meltwyrm, Burner, armes du butin | boss dans les deux modes ; Burning Brand et le reste du butin en Calamity++ seulement (en Full Fandom, le boss n'est pas appelable) | tout l'ensemble (biome, ennemis, objets) inventé dans les deux modes, puisque la page du boss le décrit |
+| The Cauldron (22/12, boss fait ; A appliquée en attendant) | The Melt (biome), Burning Brand (invocation), Molten Matter, Molten Bar, Melt Blob, Molten Creeper, Meltwyrm, Burner, armes du butin | boss dans les deux modes ; Burning Brand et le reste du butin en Calamity++ seulement (en Full Fandom, le boss n'est pas appelable) | tout l'ensemble (biome, ennemis, objets) inventé dans les deux modes, puisque la page du boss le décrit |
 | Mirage Mallah (03/12, boss fait ; A appliquée en attendant) | Canopic Jar (invocation), Accursed Artifact, Forbidden Fragment, Medjed puppets | idem A | Canopic Jar et butin dans les deux modes (la page du boss les décrit assez) |
 | Yald'xoroath (04/12, boss fait ; A appliquée en attendant) | Falsehood, False Deity God (Lore), The Lightmare, Slithering Scepter, Abyssal Reaper, Staff Of Trapped Souls, Indignation, Unbelievable Orb (butin ; l'invocation, Nameless Fish of Light, a sa page) | boss sans ce butin | butin inventé en Calamity++ seulement |
 | Profusion, the Viral God (03/12, boss fait dans les deux modes) | Supreme Glowing Mushroom (butin 10-22, et récolte des Glowing Mushrooms après lui), Profusion Mask, Profusion Trophy (sprite sur le wiki), Profusion (Lore) | les quatre en Calamity++ seulement | Mask, Trophy et Lore dans les deux modes (objets standard de boss, leur rôle est évident) ; Supreme Glowing Mushroom en Calamity++ (effet à inventer : soin ? ingrédient ?) |

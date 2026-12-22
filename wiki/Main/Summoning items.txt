@@ -34,6 +34,9 @@
 | {{item|Bloody Worm Food}} || [[The Perforators]] ||
 *[[Crimson]]
 |-
+| {{item|Burning Brand}} {{mode|(Calamity++ only)|}} || [[The Cauldron]] ||
+*[[Underworld]]
+|-
 | {{item|Overloaded Sludge}} || [[The Slime God]] ||
 *{{na}}
 |-

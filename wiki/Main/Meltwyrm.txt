@@ -1,0 +1,14 @@
+{{npc infobox
+| name = Meltwyrm
+| type = Flying Enemy
+| environment = The Melt
+| life = {{dv|150|250}}
+| damage = {{dv|30|50|60|66}} (Contact)
+| defense = 2
+| knockback = 0%
+| immune1 = Confused
+| hurt = NPC_Hit_1.wav
+| killed = NPC_Killed_1.wav
+}}
+
+The '''Meltwyrm''' is an enemy summoned by [[The Cauldron]] during its fight: each hit on the boss in its first phase has a 1/150 chance to call one (up to 2 at once), and one follows it in its second phase. It goes through blocks and makes wide turns around the player. Only its head deals and takes damage. It gives neither loot nor money, and disappears with the boss.

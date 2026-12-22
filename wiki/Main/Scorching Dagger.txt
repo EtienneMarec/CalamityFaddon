@@ -1,0 +1,15 @@
+{{Calamity++ only}}
+{{item infobox
+| type = Weapon
+| damagetype = Melee
+| damage = 30
+| knockback = 3
+| use = 12
+| tooltip = Every third hit releases a spark that seeks another enemy
+| stack = 1
+| auto = yes
+| rare = 3
+| sell = {{value|0|1|60}}
+}}
+
+The '''Scorching Dagger''' is a [[Melee weapons|melee]] shortsword dropped by [[The Cauldron]] (25% chance, or 33.33% in [[Expert Mode]]). It inflicts Infernal, which drains 10 life per second, for 2 seconds. Every third hit releases a spark that deals half of the damage and seeks another enemy, or comes back to the same one if it is alone.

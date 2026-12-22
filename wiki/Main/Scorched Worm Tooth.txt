@@ -1,0 +1,11 @@
+{{Calamity++ only}}
+{{item infobox
+| type = Covering
+| stack = 1
+| rare = 3
+| tooltip = Attacks set enemies on fire<br/>Reduces damage taken by 5% and increases movement speed by 5%
+| sell = {{value|0|2}}
+| buy = {{value|0|10}}
+}}
+
+The '''Scorched Worm Tooth''' is an [[Expert Mode]] [[Coverings|covering]] sold by the [[Dryad]] for 10 gold, once [[The Cauldron]] has been defeated. Every attack inflicts On Fire! for 3 seconds. It also reduces damage taken by 5% and increases movement speed by 5%.

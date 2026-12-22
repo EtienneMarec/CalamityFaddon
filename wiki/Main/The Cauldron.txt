@@ -3,7 +3,7 @@
 |{{npc infobox
 | name = The Cauldron
 | type = Boss
-| environment = The Melt
+| environment = [[Underworld|The Melt]]
 | image = The Cauldron.png
 | ai = The Cauldron AI
 | life = 6,240 / 7,800<br/>{{expert|9,984 / 12,480}}<br/>{{revengeance|11,980 / 14,976}}
@@ -51,12 +51,13 @@
 }}<section end="npc infobox" />
 [[File:The Cauldron Trophy.png|25px]] <big>''"The Molten Steel of an Ancient Forge brought to life..."''</big> [[File:The Cauldron Trophy.png|25px]]
 
-'''The Cauldron''' (Japanese: 大釜 ''Ōkama'') is a [[Hardmode]] [[boss]] fought in [[The Melt]].
+'''The Cauldron''' (Japanese: 大釜 ''Ōkama'') is a [[boss]] fought in The Melt, the molten depths of the [[Underworld]]. It can be fought before [[Hardmode]], and drops [[Flame]]s in Hardmode.
 
 == Spawn ==
-The Cauldron does not spawn on its own, and requires the player to summon it using a [[Burning Brand]].
+The Cauldron does not spawn on its own, and requires the player to summon it using a [[Burning Brand]]{{mode| (which only exists in Calamity++)|}}.
 
 == Behavior ==
+{{dablink|For more elaborate strategies on defeating The Cauldron, see [[Guide:The Cauldron strategies]].}}
 The Cauldron is stationary in all of Phase 1, summoning Melt-themed enemies at intervals based on its life. In Phase 2, it starts drifting slowly towards the player while performing various attacks. 
 
 The Cauldron enrages outside The Melt and on the [[Surface]], each condition reduces the burrow time by one second in Phase 1. In Phase 2, speed is increased and attack transition time is decreased.
@@ -87,7 +88,7 @@ The Cauldron enrages outside The Melt and on the [[Surface]], each condition red
 === In [[Revengeance Mode]] ===
 *Drift-dashes no longer spawn enemies.
 *Spin-lunges occur after every drift-dash.
-*Gains a new attack below 53% health. The Cauldron appears below the player, flies in a semi-circle while spawning a {{item|Molten Creeper|link=|size=25px}}, {{item|Beating Flame|link=|size=20px}}, {{item|Meltwyrm|link=tgc:Meltwyrm|size=120px}}, and {{item|Burner|size=22px}}, then slows down and drifts towards the player.
+*Gains a new attack below 53% health. The Cauldron appears below the player, flies in a semi-circle while spawning a {{item|Molten Creeper|link=|size=25px}}, {{item|Beating Flame|link=|size=20px}}, {{item|Meltwyrm|size=120px}}, and {{item|Burner|size=22px}}, then slows down and drifts towards the player.
 **Beating Flames rain magma onto the player every 0.5 seconds when above them.
 **This attack occurs between each spin-lunge attack.
 **These enemies will not be spawned again until they are killed.
@@ -174,9 +175,13 @@ The Cauldron enrages outside The Melt and on the [[Surface]], each condition red
 |}
 
 == Aftermath ==
-*Upon defeating The Cauldron, the [[status message]] "The ground is glittering with burning light" displays, indicating that [[Molten Ore]] generated in the world.
-*[[Melt Crate]]s will contain [[Molten Bar]]s.
-*The [[Dryad]] will begin selling the [[Scorched Worm Tooth]] in Expert Mode.
+*Upon defeating The Cauldron, the [[status message]] "The ground is glittering with burning light" displays, indicating that [[Molten Ore]] generated in the world{{mode| (Calamity++ only)|}}.
+*Crates fished in lava (Obsidian and Hellstone Crates) can contain [[Molten Bar]]s{{mode| (Calamity++ only)|}}.
+*The [[Dryad]] will begin selling the [[Scorched Worm Tooth]] in Expert Mode{{mode| (Calamity++ only)|}}.
+
+== Notes ==
+*It can be [[Taming|tamed]] by placing Hellstone on the ground near it. Taming does not generate Molten Ore.
+*Infernal, the debuff of its Molten Spray, drains 10 life per second.
 
 == Trivia ==
 *If the [https://forums.terraria.org/index.php?threads/boss-checklist-in-game-progression-checklist.50668/ Boss Checklist Mod] is installed, its unique despawn message will be "The molten basin drifts away, smelting its desired materials."

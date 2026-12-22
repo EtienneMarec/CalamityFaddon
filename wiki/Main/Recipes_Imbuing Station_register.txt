@@ -4,6 +4,12 @@
 
 -->{{recipes/register
 | station = Imbuing Station
+| result = {{mode||Flask of Fire}} | amount = 1
+| Bottled Water | 1
+| Flame | 2
+}}<!--
+-->{{recipes/register
+| station = Imbuing Station
 | result = Calamitas' Brew | amount = 3
 | Ashes of Calamity | 3
 | Bottled Water | 3

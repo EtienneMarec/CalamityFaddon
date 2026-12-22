@@ -1,0 +1,16 @@
+{{Calamity++ only}}
+{{item infobox
+| type = Weapon
+| damagetype = Ranged
+| damage = 23
+| knockback = 1.5
+| use = 30
+| tooltip = Uses gel to blow burning steam
+| stack = 1
+| auto = yes
+| rare = 3
+| sell = {{value|0|1|60}}
+| velocity = 8
+}}
+
+The '''Steamthrower''' is a [[Ranged weapons|ranged]] flamethrower dropped by [[The Cauldron]] (25% chance, or 33.33% in [[Expert Mode]]). It inflicts Infernal, which drains 10 life per second, for 5 seconds. It uses Gel as ammunition, one for every three puffs of steam. Each puff goes through 3 enemies.

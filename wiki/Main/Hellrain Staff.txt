@@ -1,0 +1,17 @@
+{{Calamity++ only}}
+{{item infobox
+| type = Weapon
+| damagetype = Magic
+| damage = 22
+| knockback = 0.5
+| use = 30
+| tooltip = Summons a cloud that rains magma at the cursor
+| stack = 1
+| auto = yes
+| rare = 3
+| sell = {{value|0|1|60}}
+| mana = 16
+| velocity = 14
+}}
+
+The '''Hellrain Staff''' is a [[Magic weapons|magic]] weapon dropped by [[The Cauldron]] (25% chance, or 33.33% in [[Expert Mode]]). It inflicts Infernal, which drains 10 life per second, for 2 seconds. It sends a cloud to the cursor, which rains drops of magma for about 5 seconds. Up to 2 clouds can exist at once.
