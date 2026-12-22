@@ -6697,6 +6697,20 @@ manquait le XO-Tell pour que l'Aurikia-5220 soit fabricable.
   chaque joueur, avec le Rock de Calamity. Rareté « a » de la page (illisible) → 16 (Epilogue).
 - **[technique]** Challenge Progress Bar et Arena Block existent dans Calamity (barre de vie des boss, arène de Supreme Calamitas) : bandeau « dans le jeu ».
 
+### Aliments et potions du Fandom (22/12, `Common/Legacy/FullFandomFoods.cs`, Full Fandom seulement ; Chum Bucket dans tous les modes)
+
+- Suite de la liste « inventions qui changent la nature d'un objet » de `docs/DIFF_FANDOM.md` : en Full Fandom, Seafood (Well Fed 15 min) et Forgotten
+  Dragon Egg (Exquisitely Stuffed jusqu'à la mort) se mangent, The Syringe (Plagued Wrath 30 min) et Wulfrum Screwdriver (débuff 8 min) se
+  boivent. En Calamity++, objets de Calamity inchangés (invocation, familier Akato, seringue lancée, épée courte).
+- Aquatic Scourge : 20 Chum Buckets dans la Sulphurous Sea l'appellent (page du boss), dans tous les modes ; en Full Fandom c'est le seul appel,
+  avec l'apparition naturelle. **[choix]** Comptent les seaux utilisés comme appât et ceux jetés dans l'eau, à moins de 120 blocs du joueur.
+- **[choix]** « Jusqu'à la mort » = 1000 heures, durée cachée dans l'infobulle. L'œuf ne s'empile pas (page).
+- **[choix]** Plagued Wrath : -8 % de défense sur le total. Screwdriver : +1 ennemi traversé pour les projectiles qui en ont un nombre limité ; icône
+  « Screwdriver (debuff) » du wiki (le débuff n'a pas d'image à lui).
+- The Syringe tombe du Plaguebringer Goliath par 15 à 30 (50 %) en Full Fandom ; **[technique]** en plus de l'unique seringue du tirage d'armes de
+  Calamity.
+- Restent dans la liste : Geyser Shell (munition), Death Whistle (arme), Warloks' Moon Fist, Baroclaw, Momentum Capacitor, Wulfrum Scaffold Kit...
+
 ## 8 bis. Shortstrike (`tools/gen_shortstrike.py`, `Common/Shortstrike/`, page Shortstrike)
 
 - **[validé 22/10]** Système créé d'après la page : jauge de 100 points (1 point tous les 10 dégâts d'épée courte et par

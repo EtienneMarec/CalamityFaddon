@@ -9445,6 +9445,16 @@ Buffs: {
 		Description: Melee and rogue weapons inflict abyssal flames, 5% increased movement speed
 	}
 
+	PlaguedWrath: {
+		DisplayName: Plagued Wrath
+		Description: You feel like you can do anything and everything, all of the time!
+	}
+
+	WulfrumScrewdriverDebuff: {
+		DisplayName: Wulfrum Screwdriver
+		Description: Pierce increased, life regen reduced
+	}
+
 	AbyssalFlames: {
 		DisplayName: Abyssal Flames
 		Description: Your soul is being consumed
@@ -12928,6 +12938,22 @@ FullFandomRefontes: {
 		90% chance to not consume gel
 		Fires a stream of exo flames and light that explodes into homing sparks
 		Right click to fire homing flares which stick to enemies and incinerate them
+		'''
+	Seafood.Tooltip: Minor improvements to all stats
+	ForgottenDragonEgg.Tooltip:
+		'''
+		Delicious... don't think about the specifics, though
+		Major improvements to all stats until death
+		'''
+	TheSyringe.Tooltip:
+		'''
+		Gives a powerful buff, with drawbacks included!
+		'I'm pretty sure this isn't a good idea'
+		'''
+	WulfrumScrewdriver.Tooltip:
+		'''
+		Increases the amount of times projectiles pierce by 1
+		Reduces life regen by 5
 		'''
 	Starmada.Tooltip: Fires a barrage of stars and plasma blasts
 	BlightedCleaver.Tooltip:

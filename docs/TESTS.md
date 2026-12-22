@@ -3140,6 +3140,12 @@ Commande : `/wikievent hydrabots` (surface, de nuit de préférence).
 - [ ] `/wikigive Otherworldly Log` : l'utiliser affiche la page rouge au milieu de l'écran ; un clic la ferme, Échap aussi (sans
       ouvrir l'inventaire). Lâché pour chaque joueur à la fin du Boss Rush, à côté du Rock
 
+## 273. Aliments et potions du Fandom, Chum Buckets (22/12)
+
+- [ ] **Full Fandom** : `/wikigive Seafood`, `/wikigive Forgotten Dragon Egg`, `/wikigive The Syringe`, `/wikigive Wulfrum Screwdriver` :
+      chacun se mange ou se boit et donne son buff (infobulles de la page) ; l'œuf garde Exquisitely Stuffed jusqu'à la mort
+- [ ] **Les deux modes** : jeter 20 Chum Buckets d'un coup dans la Sulphurous Sea : ils disparaissent, l'Aquatic Scourge arrive
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (21/12) **Objets de Calamity cités sans page** (liens rouges les plus fréquents du wiki en ligne, venus des

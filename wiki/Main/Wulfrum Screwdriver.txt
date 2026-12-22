@@ -16,6 +16,8 @@
 
 While the effects of the Screwdriver debuff are mostly beneficial, it is still considered a debuff, and therefore cannot be removed by right-clicking the icon.
 
+This is the item of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the Wulfrum Screwdriver is a shortsword that throws screws.
+
 == Crafting ==
 === Recipe ===
 {{recipes|view=infobox|result={{PAGENAME}}}}

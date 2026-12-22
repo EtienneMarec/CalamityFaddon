@@ -13,6 +13,8 @@
 
 '''Seafood''' is a consumable [[tgc:Pre-Hardmode|Pre-Hardmode]] [[food item]] that grants the [[Well Fed]] buff for 15 minutes.
 
+This is the item of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, Seafood is not eaten: used in the [[Sulphurous Sea]], it summons the [[Aquatic Scourge]].
+
 == Crafting ==
 === Recipe ===
 {{recipes|view=infobox|result={{PAGENAME}}}}

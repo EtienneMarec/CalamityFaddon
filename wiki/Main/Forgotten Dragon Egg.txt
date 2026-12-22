@@ -18,3 +18,5 @@
 }}
 
 The '''Forgotten Dragon Egg''' is a consumable food item dropped by [[Jungle Dragon, Yharon]]. It grants the Exquisitely Stuffed buff until the player dies.
+
+This is the item of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the egg is not eaten: it summons the pet [[Akato]].

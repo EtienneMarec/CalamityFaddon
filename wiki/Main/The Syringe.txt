@@ -25,6 +25,8 @@
 *-5% [[Damage Reduction|damage reduction]]
 *-8% defense
 
+This is the item of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, The Syringe is a [[Spy]] weapon thrown at enemies.
+
 == Trivia ==
 *This item is directly based on [[wikipedia:Steroid|Steroids]] and Vaccines from real life.
 *Its debuff's tooltip references [[wikipedia:Bo_Burnham|Bo Burnham]]'s 2021 release "Welcome to the Internet".

@@ -52,7 +52,7 @@
 The '''Aquatic Scourge''' (Japanese: 水生の惨劇 ''Suisei no sangeki'') is a [[boss]] that can be fought in the [[Sulphurous Sea]] biome at any point in the game, but is intended to be fought during late [[Pre-Hardmode]], usually just after [[Skeletron]]. Being the hydrated and mutated version of the [[Desert Scourge]], it possesses similarities in its drops but significant differences in its behavior.
 
 == Spawn ==
-The Aquatic Scourge can be summoned by tossing a minimum of 20 [[Chum Bucket]]s into the Sulphurous Sea at once. After the final bucket is thrown, the Aquatic Scourge will spawn offscreen and all of the Chum Buckets will despawn. It can also spawn naturally, albeit rarely.
+The Aquatic Scourge can be summoned by tossing a minimum of 20 [[Chum Bucket]]s into the Sulphurous Sea at once. After the final bucket is thrown, the Aquatic Scourge will spawn offscreen and all of the Chum Buckets will despawn. Buckets used as bait and stacks dropped in the water both count. In [[Fandom Accuracy|Calamity++]], it can also be summoned with [[Seafood]]. It can also spawn naturally, albeit rarely.
 
 == Segments ==
 {{infobox wrapper|direction = row|float = none
