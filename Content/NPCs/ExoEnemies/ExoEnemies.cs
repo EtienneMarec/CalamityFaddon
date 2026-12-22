@@ -528,13 +528,17 @@ namespace CalamityFandom.Content.NPCs.ExoEnemies
         public override void AI()
         {
             NPC obelisk = Main.npc[(int)Projectile.ai[0]];
-            Player player = Main.player[(int)Projectile.ai[1]];
-            if (!obelisk.active || !obelisk.TryGetGlobalNPC(out ExoEnemy _))
+            if (!obelisk.active || obelisk.ModNPC is not WikiEnemy)
             {
                 Projectile.Kill();
                 return;
             }
-            Projectile.velocity = Projectile.velocity.ToRotation().AngleTowards((player.Center - Projectile.Center).ToRotation(), Live ? 0.004f : 0.05f).ToRotationVector2();
+            // ai[1] < 0: fixed ray that leaves the head of the Asura
+            if (Projectile.ai[1] < 0f)
+                Projectile.Center = obelisk.Top + Vector2.UnitY * 8f;
+            Player player = Main.player[Math.Max(0, (int)Projectile.ai[1])];
+            if (Projectile.ai[1] >= 0f)
+                Projectile.velocity = Projectile.velocity.ToRotation().AngleTowards((player.Center - Projectile.Center).ToRotation(), Live ? 0.004f : 0.05f).ToRotationVector2();
             if (Projectile.timeLeft == Duration)
                 SoundEngine.PlaySound(SoundID.Zombie104 with { Volume = 0.7f }, Projectile.Center);
         }

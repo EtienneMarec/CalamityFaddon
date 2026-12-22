@@ -3011,6 +3011,14 @@ Commande : `/wikievent hydrabots` (surface, de nuit de préférence).
 - [ ] Pêcher dans la lave du Brimstone Crag : environ une prise sur deux est un Brimstone Fish.
 - [ ] Avant le Hardmode, des squelettes lâchent parfois la Waraxe (5 %).
 
+## 254. Nuit du 21/12 (14) : ennemis du wiki
+
+- [ ] Solar Eclipse après The Devourer of Gods : Cuboid Curse, Depressed Cephalopod, Evil Animatronic, Rodent.tmod et Glitch arrivent parmi les autres.
+- [ ] Tuer un Depressed Cephalopod : il explose en morceaux qui rebondissent.
+- [ ] Frozen Hell : le Glacial Slime saute haut tous les 6 sauts et laisse un glacier ; le Frigidemon envoie des vagues de glace près de toi.
+- [ ] Neige en Hardmode : le Primal Aspid crache trois projectiles et te poursuit.
+- [ ] La nuit avant le Hardmode : le Banana Clown lance des bananes qui cassent quelques blocs.
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (21/12) **Objets de Calamity cités sans page** (liens rouges les plus fréquents du wiki en ligne, venus des

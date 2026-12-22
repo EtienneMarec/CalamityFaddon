@@ -6435,6 +6435,19 @@ infobox ; rareté « C4 » (`RarityC4`) ; prix `{{value|0|0|0|0|5}}` : 5e pièce
 - Brimstone Fish : lave du Brimstone Crag, chance de la page (40 %, -10 Crate Potion, +10 avant Providence, +11 avant le Hardmode).
 - **[choix]** Coralskin Foolfish et Scarred Angelfish (Hardmode) : Sunken Sea, une prise peu commune sur 3 (les pages ne donnent pas de chance).
 
+### Attaques et apparitions des ennemis générés (22/12, `Content/NPCs/WikiEnemyAttacks.cs`, dans tous les modes)
+
+- 16 ennemis reçoivent les attaques de leur page en plus de leur IA de Terraria (slimes à fléchettes, Life et Glacial Slime, Primal Aspid, Clockwork
+  Bat, Side Mollusk, Frigidemon, Asura, Tenryu, Diviner Valkyrie, Banana Clown, Depressed Cephalopod, Evil Animatronic, Tall Man). Dégâts des
+  projectiles : infobox. **[choix]** Cadences, portées, vitesses ; images de Terraria teintées (le wiki n'en a pas) ; glacier = projectile de 5 s,
+  pas un PNJ ; Diviner Valkyrie : lances et vent seulement (pas les griffes, la foudre ni la quête). Le Tall Man n'a pas son effet d'écran.
+- 12 ennemis qui n'apparaissaient jamais apparaissent où leur texte le dit : Banana Clown (nuit, avant le Hardmode), Mosquito, Death Slime (Dungeon
+  après Polterghast), et pendant la Solar Eclipse après The Devourer of Gods : Cuboid Curse, Depressed Cephalopod, Evil Animatronic, Rodent.tmod,
+  Glitch, Tall Man, Crimson Kaiju, Blue Demon ; Green Demon après Leviathan (sans la Green Demon Head, à trancher). **[choix]** Poids 0,004 à 0,08.
+- Charm Gar : pêche pendant une Blood Moon après Providence ; **[choix]** une prise rare sur 6.
+- Toujours sans apparition : Chaos Slime et Accidated Slime (Jelly Monsoon), Cyber Draedon, Crown Jewel, Mastaba, Dollarbob, Mysterious Manager,
+  R.OST. Attaques pas faites : Frost Imp, Cuboid Curse, Everquartz, Glitch, Blue Demon, Crimson Kaiju, Charm Gar (IA simple).
+
 ## 8 bis. Shortstrike (`tools/gen_shortstrike.py`, `Common/Shortstrike/`, page Shortstrike)
 
 - **[validé 22/10]** Système créé d'après la page : jauge de 100 points (1 point tous les 10 dégâts d'épée courte et par

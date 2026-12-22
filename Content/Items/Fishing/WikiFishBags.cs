@@ -124,6 +124,15 @@ namespace CalamityFandom.Content.Items.Fishing
         public override void CatchFish(FishingAttempt attempt, ref int itemDrop, ref int npcSpawn, ref AdvancedPopupRequest sonar, ref Vector2 sonarPosition)
         {
             var cal = Player.Calamity();
+            // Charm Gar.txt: mini boss "summoned by fishing during a Blood Moon" after Providence; [choix] 1 rare catch in 6
+            int gar = ModContent.Find<ModNPC>("CalamityFandom/CharmGar").Type;
+            if (Main.bloodMoon && DownedBossSystem.downedProvidence && attempt.rare && !attempt.inLava && !attempt.inHoney && npcSpawn <= 0
+                && Main.rand.NextBool(6) && !NPC.AnyNPCs(gar))
+            {
+                npcSpawn = gar;
+                itemDrop = 0;
+                return;
+            }
             // Brimstone Fish.txt: in the lava of the Brimstone Crag, 40%, -10% with a Crate Potion, +10% before
             // Providence, +11% before Hardmode; crates and quest fish keep their turn
             if (attempt.inLava && cal.ZoneCalamity && !attempt.crate && npcSpawn <= 0 && itemDrop != attempt.questFish)
