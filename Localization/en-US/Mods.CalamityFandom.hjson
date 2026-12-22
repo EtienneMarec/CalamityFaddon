@@ -11932,6 +11932,77 @@ Taming: {
 	Hungary: Traveling Merchant: Hi Hungary, I'm the Traveling Merchant. Here, {0}, eat something.
 }
 
+BossDespawn: {
+	Inventors: John and Jane walked away holding hands.
+	WulfrumExcavator: The old excavator has successfully harvested every player.
+	TheCalamity: The Calamity leaves, having defeated yet another unworthy one.
+	Acidsighter: The acidic eye swims back into the seas.
+	Goozma: Goozma goozed away.
+	Cumulomenace: The Cumulomenace has lost all interest in fighting...
+	Pyrogen: Pyrogen settles once more into the searing lake.
+	TheDerellect: The Derellect returns to the scrap heap...
+	AstrageldonSlime: The multiversal terror returns to its consumption.
+	TheCauldron: The molten basin drifts away, smelting its desired materials.
+	UnstableCalamity: The Unstable Calamity leaves, its bloodlust remaining eternal.
+	YharimWorm: The writhing, wiggling abomination of the Tyrant has smote every player.
+	Sigmund: The Devourer's assassin forgot why he came here.
+	Garon: What a shame, at least the master will be pleased to hear of this.
+	TheWallofBronze: The titanic machine continues its endless journey through Hell.
+	XP00Hypnos: An imperfection after all… what a shame.
+	DevilofVehemence: Feelings of Vehemence have settled from the air...
+	Bizhaarim: Useless. Come back when you're ready to put up a real fight!
+	Esserwyrm: The Esseric Lord disappears into the deep blue skies.
+	Umbrus: Hmm… you were not as useful as expected. Pathetic.
+}
+
+BossChecklist: {
+	InventorsName: The Inventors
+	Inventors: Put a Draedon Power Cell in a Wulfrum Signal Transmitter, anywhere and at any time.
+	WulfrumExcavator: Hit a Wulfrum Pylon with a pickaxe.
+	TheCalamity: Right click the Awakening before the Moon Lord is defeated.
+	GrandThunderCnidrion: Use a Desert Medallion in the Desert during the day.
+	Acidsighter: Use a Poisoned Sclera in the Sulphurous Sea at night.
+	Goozma: Drop 10 Overloaded Sludge onto King Slime during a Slime Rain started with a Tar Gar.
+	DestroyerofSanity: Use a Fleshly Horn in the Corruption or the Crimson.
+	Cumulomenace: Use a Puffy Abomination at the height of the floating islands.
+	Pyrogen: Throw a Cryo Key in lava, in the Underworld.
+	Ionogen: Fish in the Sulphurous Sea during a thunderstorm.
+	Phytogen: Shake the trees of the Underground Jungle.
+	Oxygen: Use a Lab Seeking Mechanism in Space on a windy day.
+	Pathogen: Let two town NPCs die during the same Blood Moon.
+	Scramodogen: Use a Cryo Key in the surface Forest once Cryogen, Pathogen and Pyrogen are defeated.
+	Carcinogen: Break the walls of the underground houses of the Caverns.
+	Hydrogen: Swing a weapon for one minute in total in the Sunken Sea.
+	Olistene: Insert a Rotting Eyeball into the Luminous Altar of Caelus.
+	Pandora: "During a Blood Moon, put a Skeletron Mask in an Ashen Chest renamed \"Infernal_Fire.exe\"."
+	TheForbiddenLantern: Use a Lantern Shard in the Sunken Sea.
+	TheDerellect: Use a Mechanical Worm while a Bloody Vein is equipped.
+	Polyphemalus: Use a Fused Eye at night, once the mechanical bosses are defeated.
+	AstrageldonSlime: Use an Astral Chunk in the Astral Infection during the day.
+	TheCauldron: Use a Burning Brand in The Melt, at the bottom of the Underworld.
+	MirageMallah: Use a Canopic Jar in the Desert once Golem is defeated.
+	UnstableCalamity: Right click the Awakening once the Moon Lord is defeated.
+	YharimWorm: Put a Worm in the Codebreaker or in the Altar of the Accursed.
+	SupremeCryogen: Use a Cryo Key in the Snow biome at night, once the Genesis event is over.
+	CeasingVoid: Use a Kos Fragment in the Dungeon.
+	Sigmund: Use a Kos Fragment in the Underworld.
+	StarbornMoth: Use a Celestial Geode in the Hallow during the day, or in Space at any time.
+	DistortionEssenceSphere: Use a Cosmic Entangler, or fight the Martian Madness once The Starborn Moth is defeated.
+	Mechawyrm: Use an Interplanetary Worm Food, or fight the Martian Madness once The Starborn Moth is defeated.
+	Empyreon: Use an Astral Communicator, or reach the last wave of the Martian Madness once The Starborn Moth is defeated.
+	Profusion: Use an Oddest Mushroom in a Glowing Mushroom biome.
+	Garon: Fish with a Delicious Worm in the Baron Strait.
+	TheWallofBronze: Put a Bloody Vein in the Ancient Console of the Brimstone Crag.
+	XP00Hypnos: Press the Contact button of a complete Codebreaker that holds a Bloody Vein.
+	DevilofVehemence: Sacrifice a Vehement Prayer at the Altar of the Accursed, in the Underworld.
+	Bizhaarim: Wear the full Auric Tesla armor at midnight: he may come.
+	Esserwyrm: It roams the upper Sky Abyss, near the squares of Esseric Ore.
+	Umbrus: Use Genesis for three seconds once the Boss Rush is over.
+	Exodygen: Use the Eschaton once the Boss Rush is over.
+	Xeroc: Use the Terminus at night with a Chalice in the hotbar.
+	Yaldxoroath: Right click the Nameless Fish of Light once Xeroc is defeated.
+}
+
 Conditions: {
 	CauldronDowned: After The Cauldron has been defeated, in Expert Mode
 	CauldronCrate: After The Cauldron has been defeated

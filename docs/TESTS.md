@@ -3095,6 +3095,13 @@ Commande : `/wikievent hydrabots` (surface, de nuit de préférence).
 - [ ] Lunar puis Godterminal Arcanoid Base : clic gauche = la base va au curseur ; aura autour ; la seconde tire des projectiles qui éclatent en quatre.
 - [ ] Recettes : Hell Burst et Blood Relic (Mythril Anvil), Gel Sword (Static Refiner). Dungeon après Plantera : Hateful Energy (5 %).
 
+## 266. Boss Checklist (22/12, les deux modes)
+
+- [ ] Ouvrir la liste de Boss Checklist : nos boss y sont, à leur place (The Inventors avant King Slime, Cumulomenace juste avant Cryogen, Garon après The
+      Devourer of Gods...), avec image, texte d'invocation et objet.
+- [ ] Image d'un boss coupée ou trop grande : me dire lequel, je lui ferai un portrait.
+- [ ] Mourir contre un boss, option « Unique » des messages de disparition : Goozma = « Goozma goozed away. », Hive Mind = « The Filthy Mind has decided not to die today. »
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (21/12) **Objets de Calamity cités sans page** (liens rouges les plus fréquents du wiki en ligne, venus des

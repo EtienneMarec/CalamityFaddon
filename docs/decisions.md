@@ -6592,6 +6592,17 @@ Type « Crafting material » et type2 « Covering » : `gen_items.py` en faisait
 - **Astral Pearl, Glittering Astral Eye** : **[choix]** guidage léger (au plus 1,7 degré par image, à 20 cases, en vue directe) ; ni serviteurs, ni
   tourelles, yoyos, fléaux, lances, fouets ou objets tenus. 30 boules de feu au plus.
 
+### Boss Checklist et guide de progression (22/12, `Common/Compat/BossChecklistSupport.cs`)
+
+- Les 44 boss et mini-boss du mod sont déclarés au mod Boss Checklist, s'il est installé : le guide de progression le conseille et 47 pages en citent
+  les messages. Pareil dans les deux modes, sauf The Cauldron et Mirage Mallah, cachés en Full Fandom (leur objet d'invocation n'existe qu'en Calamity++).
+- **[choix]** Ordre : celui de la page Challenges et des phrases « intended to be fought after... », sur l'échelle de Calamity (Skeletron 6, Plantera 12,
+  Moon Lord 18). Textes d'invocation : résumés des pages. Mastaba, Mysterious Manager et R.OST n'y sont pas (serviteurs d'un autre combat ou PNJ).
+- Messages de disparition : ceux des pages, pour 20 de nos boss et 26 de Calamity, qui a réécrit les siens depuis (`despawnMessages` de `glossary.json`, lus par
+  `gen_localization.py`). **[choix]** La couleur de Calamity est gardée.
+- **[technique]** Pendant l'auto-test, les vers ne sont pas déclarés : Boss Checklist y cherche les records d'un monde qui n'existe pas. Vérifié en vraie partie (film).
+- `Guide:Mod progression` : ajout de nos boss, de Caelus, de The Void, du Taming et de Genesis à leur étape ; Noxus y devient Umbrus, comme sur les autres pages.
+
 ## 8 bis. Shortstrike (`tools/gen_shortstrike.py`, `Common/Shortstrike/`, page Shortstrike)
 
 - **[validé 22/10]** Système créé d'après la page : jauge de 100 points (1 point tous les 10 dégâts d'épée courte et par

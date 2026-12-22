@@ -125,6 +125,13 @@ def nest(flat):
     return root
 
 
+def despawn_message(title):
+    """« its unique despawn message will be "..." » (page du boss) -> texte, ou None."""
+    path = os.path.join(ROOT, "wiki", "Main", title.replace("'", "_s").replace(",", "_") + ".txt")
+    m = re.search(r"unique despawn message (?:will be|is|would be|was)[^\"“]*[\"“](.*?)[\"”“]", open(path, encoding="utf-8").read())
+    return m.group(1).strip("' ") if m else None
+
+
 def main():
     glossary = json.load(open(os.path.join(ROOT, "tools", "glossary.json"), encoding="utf-8"))
     index = json.load(open(os.path.join(ROOT, "data", "wiki_index.json"), encoding="utf-8"))
@@ -200,6 +207,16 @@ def main():
         key = by_class.get(cls, "")[:-len("DisplayName")] + "Lore"
         if key in strings and strings[key].strip() != text:
             changed[key] = (strings[key], text)
+
+    # Messages de disparition de Boss Checklist (22/12) : ceux que citent les pages des boss, avec la couleur de Calamity
+    for name, title in glossary.get("despawnMessages", {}).items():
+        key = f"Mods.CalamityMod.BossChecklistIntegration.{name}.DespawnMessage"
+        text = despawn_message(title)
+        if key in strings and text:
+            color = re.match(r"\[c/\w+:", strings[key])
+            new = f"{color.group(0)}{text}]" if color else text
+            if new != strings[key]:
+                changed[key] = (strings[key], new)
 
     prefix ="Mods.CalamityMod."
     wanted = {k[len(prefix):]: v[1] for k, v in sorted(changed.items())}

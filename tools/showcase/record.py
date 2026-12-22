@@ -37,7 +37,7 @@ def prepare_saves(width, height):
     os.makedirs(CLIPS, exist_ok=True)
     shutil.copy2(os.path.join(TML_SAVES, "Mods", "CalamityFandom.tmod"), os.path.join(SAVES, "Mods"))
     with open(os.path.join(SAVES, "Mods", "enabled.json"), "w", encoding="utf-8") as f:
-        json.dump(MODS, f)
+        json.dump(MODS + [m for m in os.environ.get("SHOWCASE_MODS", "").split(",") if m], f)  # e.g. BossChecklist
     # Copy of the real settings (only read): without them the game waits for a click on its first-launch message
     path = os.path.join(SAVES, "config.json")
     config = json.load(open(os.path.join(TML_SAVES, "config.json"), encoding="utf-8"))

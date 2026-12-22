@@ -39,11 +39,16 @@ This is a guide intended to give a rough outline of progression through the Cala
 *The mod also adds a new [[Rogue]] class, which utilizes a unique stealth mechanic to deal extra damage.
 *Several items as well as modifiers have been rebalanced throughout progression.
 *All other changed mechanics can be referred to [[Vanilla changes|here]].
+*Almost every boss can be [[Taming|tamed]] instead of killed: it leaves its loot behind and gives a unique item. The whole mod can be finished without killing a single boss.
+*The [[Cave Entrance]], hidden in solid rock in the Cavern layer, leads to [[The Void]]. It can be entered from the very beginning, but its enemies call for much later equipment.
+*If the [https://forums.terraria.org/index.php?threads/boss-checklist-in-game-progression-checklist.50668/ Boss Checklist Mod] is installed, it lists every boss of this guide in order, with the way to summon it.
 
 === Early boss progression ===
+*[[The Inventors]] are the easiest first bosses: put a [[Draedon Power Cell]] in a [[Wulfrum Signal Transmitter]]. They drop better Wulfrum weapons.
 *{{fantag|Calamity: Community Remix}} An easy first boss for the player to fight is the [[Wulfrum Excavator]], providing several useful items and unlocking the [[Desert Scourge]] fight.
 *After obtaining as much loot as they can, the player should head to the [[Desert]] or [[Underground Desert]] and fight the Desert Scourge.
 **[[Cnidrion]]s are large dry seahorse-like enemies which fire a barrage of water bolts. While they are easy to kill by hiding as their bolts cannot penetrate blocks, be wary as they can fall from above and trap the player in confined areas. They also drop the [[Desert Medallion]] needed to summon the Desert Scourge.
+**Using the Desert Medallion during the day summons the [[Grand Thunder Cnidrion]] instead, an alternative to the Desert Scourge that fights from the sky.
 *When the Desert Scourge is defeated, the player may venture farther through their world to enter the [[Ocean]].
 **In the Ocean, most enemies are largely passive and will not attack the player unless provoked. The [[Giant Clam]] is a powerful [[miniboss]] that resides in this biome. The [[Sea King]] will spawn upon its defeat.
 **The Sea King sells many useful weapons as well as granting the [[Amidias' Blessing]] buff allowing underwater breathing.
@@ -54,6 +59,7 @@ This is a guide intended to give a rough outline of progression through the Cala
 **The player should also take two [[Charging Station]]s. One to create a [[Codebreaker]] with and another to recharge any chargeable weapons the player crafts. 
 *After the [[Eye of Cthulhu]] is defeated, [[Acid Rain]] may occur naturally and the player is free to challenge its first tier in the [[Sulphurous Sea]].
 **While the event is rather difficult, the [[Sulphuric Scale]]s dropped by various enemies in the event can be used to craft powerful weapons as well as [[Sulphurous armor|Sulphurous Armor]].
+**The [[Acidsighter]] can be summoned there at night with a [[Poisoned Sclera]]; it drops sulphur-themed weapons.
 **While at the [[Sulphurous Sea]], the player can loot [[Rusty Chest]]s on the seafloor and in the caverns beneath it.
 ***The player should be cautious to ensure they don't accidentally enter the [[Abyss]] at this point, as they are not yet properly equipped to handle the enemies within.
 *While optional, [[Crabulon]] is recommended to be fought at this point.
@@ -83,6 +89,7 @@ This is a guide intended to give a rough outline of progression through the Cala
 *Afterwards, the player can challenge [[The Slime God]].
 **While this boss can be skipped and fought later, the loot and the crafted [[Statigel armor|Statigel set]] is valuable in the upcoming fight against the [[Wall of Flesh]].
 **The boss also drops the [[Electrolyte Gel Pack]] in [[Revengeance Mode]], which increases the damage of Adrenaline Mode by 15% and increases how much damage reduction the player gains when hit while the meter is full by 5%.
+*The [[Destroyer of Sanity]] is an optional challenge for those who want one before Hardmode, summoned with a [[Fleshly Horn]] in the Corruption or the Crimson. Its great amount of souls can only be used in Hardmode.
 *The last step is to prepare for and defeat the [[Wall of Flesh]], and then enter Hardmode.
 **Aside from new weapons, the boss also drops a [[Rogue Emblem]] for the rogue class.
 
@@ -95,7 +102,7 @@ This is a guide intended to give a rough outline of progression through the Cala
 **Breaking [[Demon Altar]]s or [[Crimson Altar]]s will yield [[Soul of Night|Souls of Night]].
 **The [[Mythril Anvil]] and [[Orichalcum Anvil]] are unavailable until the defeat of one Mechanical Boss. 
 **A full documentation of the early Hardmode progression rework can be found [[Vanilla changes#Ores and the Mechanical Bosses|here]].
-*[[Noxus Eclipse]]s will start occurring if the player doesn't visit the Underworld or fourth layer of the Abyss, which will result in the player's world getting permanently deleted if they aren't careful.
+*[[Umbrus Eclipse]]s will start occurring if the player doesn't visit the Underworld or fourth layer of the Abyss, which will result in the player's world getting permanently deleted if they aren't careful.
 *The [[Aether Valkyrie]] and [[Earth Elemental]] now spawn in Space and the Cavern layers respectively, serving as hazards to the unsuspecting player.
 *New enemies spawn in the Ocean and the Giant Clam miniboss is buffed, gaining new attacks as well as dropping various weapons and [[Mollusk Husk]]s.
 *Three new essences are available in [[Space]], [[The Underworld]] and the [[Snow biome]] which can be used to craft new gear.
@@ -109,10 +116,21 @@ This is a guide intended to give a rough outline of progression through the Cala
 **The [[Lunatic Cultist]] can be summoned pre-Golem via the [[Eidolon Tablet]].
 
 === Early-Hardmode boss progression ===
+*Along with [[Queen Slime]], the [[Cumulomenace]] is an introductory boss to Hardmode, and the harder of the two. It is summoned with a [[Puffy Abomination]] at the height of the Floating Islands.
+*[[Caelus]] holds the Luminous Altar of [[Aetherial Guardian, Olistene]], intended to be fought shortly before the first Mechanical Boss.
 *Three new bosses become available: [[Cryogen]], [[Aquatic Scourge]] and [[Brimstone Elemental]]. The three of them are fought between each [[Mechanical Boss]] fight. These bosses are not required for progression, but the gear they drop and unlock can aid in the upcoming fights.
 **Cryogen's summoning item can be crafted at an [[Iron Anvil|Iron]] or [[Lead Anvil]], the Aquatic Scourge's summoning item requires a Mythril or Orichalcum Anvil, and the Brimstone Elemental's summoning item requires an [[Adamantite Forge|Adamantite]] or [[Titanium Forge]].
 **Defeating Cryogen spawns [[Cryonic Ore]] in the Ice biome for the [[Daedalus armor|Daedalus set]].
 ***The [[Archmage]] NPC spawns as well and sells various items and weapons.
+**Cryogen is only the first of the elemental constructs. The others are optional, and each has its own way of being called:
+***[[Pyrogen]]: throw a [[Cryo Key]] in lava, in the Underworld.
+***[[Ionogen]]: fish in the Sulphurous Sea during a thunderstorm.
+***[[Phytogen]]: shake the trees of the Underground Jungle.
+***[[Oxygen]]: use a [[Lab Seeking Mechanism]] in Space on a windy day.
+***[[Pathogen]]: let two town NPCs die during the same Blood Moon.
+***[[Carcinogen]]: break the walls of underground houses in the Caverns.
+***[[Hydrogen]]: swing weapons in the [[Sunken Sea]] for a minute in total.
+***[[Scramodogen]]: use a Cryo Key in the surface Forest once Cryogen, Pathogen and Pyrogen are defeated.
 **Defeating Aquatic Scourge unlocks the second tier of the [[Acid Rain]].
 ***This tier unlocks new weapons for the player to aid in the upcoming fights.
 **Defeating the Brimstone Elemental makes it possible to craft [[Exotic Pheromones]] to fight [[The Dragonfolly]], however it is advised not to do so until [[Plantera]] is defeated.
@@ -133,6 +151,7 @@ This is a guide intended to give a rough outline of progression through the Cala
 **Calamitas will also drop the [[Magma Booster]] {{fantag|Catalyst}} to greatly increase the player's Stamina.
 *Before fighting Plantera, the player can also equip a [[Bloody Vein]] and use the [[Mechanical Worm]] to summon [[The Derellect]]. Defeating it is a great source of Hallowed Bars and powerful weapons.
 *[[The Forbidden Lantern]] boss is also intended to be fought at this tier, dropping [[Shattered Prism]]s to make [[Shatterite Bar]]s with {{fantag|Calamity Tales of the Aquatic}}.
+*[[Pandora, the Hypnotized Witch]] is an optional boss of the same tier: during a Blood Moon, put a [[Skeletron Mask]] in an [[Ashen Chest]] renamed "Infernal_Fire.exe".
 
 === Post-Plantera boss progression ===
 *[[Polyphemalus]] can now be challenged by using the [[Fused Eye]] at night.
@@ -145,10 +164,12 @@ This is a guide intended to give a rough outline of progression through the Cala
 **Defeating the Dragonfolly will grant access to [[Desert Feather|Desert Feathers]], which can be crafted into the several items, including the upgraded Effulgent Feathers once the Lunatic Cultist is defeated.
 **The [[Red Lightning Container]] is dropped by the Dragonfolly in Revengeance Mode, increasing the duration of the Rage Mode buff by 1 second.
 *The next bosses to fight are [[Leviathan and Anahita]] and [[Astrum Aureus]].
+**The [[Astrageldon Slime]] may be fought alongside them, by using an [[Astral Chunk]] in the Astral Infection during the day.
 *Defeating Astrum Aureus causes the Astral enemies to gain increased stats and drop unique weapons.
 **The Astral [[Biome Chest]] also unlocks in the [[Dungeon]], providing the Rogue class its own unique weapon, the [[Heavenfallen Stardisk]].
 **In Revengeance Mode the [[Starlight Fuel Cell]] is dropped, which increases the damage of Adrenaline Mode by 15% and increases how much damage reduction the player gains when hit while the meter is full by 5%.
 *After Golem is defeated, the player may visit the [[Abyss]] again to mine for [[Scoria Ore]] for the [[Hydrothermic armor|Hydrothermic set]].
+*In Calamity++, the [[Mirage Mallah]] can be summoned in the Desert with a [[Canopic Jar]].
 **The [[Miracle Fruit]] can be obtained from Jungle Planetoides.
 **The [[Rift Reeler]] becomes available, which is exceptionally useful for obtaining potion ingredients and other useful items.
 **Several plague-related enemies including the [[Plaguebringer]] miniboss also begin to spawn in the [[Jungle]], providing [[Plague Cell Canister]]s.
@@ -181,6 +202,9 @@ This is a guide intended to give a rough outline of progression through the Cala
 **[[Cosmilite Slag]] will generate inside of all Planetoids, allowing the crafting of [[Cosmilite Bar]]s. {{fantag|Calamity Loot Swap}}
 ***Combining Cosmilite Bars, Luminite Bars, Galactica Singularities, [[Exodium Cluster]]s, and a Hardmode Anvil, the [[Cosmic Anvil]] can be crafted, which will grant the player access to the many high tiers of items available in the Calamity Mod.
 **The [[Plague Emperor]] will begin spawning in the Jungle, which drops a large amount of Plague Cell Canisters, Infected Armor Plating, and Luminite Bars without needing to refight the Moon Lord.
+*Right clicking the [[Awakening]] now calls the [[Unstable Calamity]], which cannot be damaged: the player has to survive for three minutes.
+*The [[Kos Fragment]] summons [[Sigmund]] in the Underworld and the [[Ceasing Void]] in the Dungeon.
+*Selling the souls of the six elemental constructs to the [[Archmage]] starts the [[Genesis (event)|Genesis]] event. Once it is over, a Cryo Key used at night in the Snow biome summons [[Supreme Cryogen]].
 *Once The Profaned Guardians are defeated, they will drop a [[Profaned Core]], which is used to summon [[Providence, the Profaned Goddess]].
 *[[Providence, the Profaned Goddess]] can drop different loot depending on if she was summoned within [[The Hallow]] or within [[The Underworld]].
 **Optionally the player can challenge Providence at night time, which will make the fight significantly harder but have additional drops.
@@ -206,6 +230,9 @@ This is a guide intended to give a rough outline of progression through the Cala
 **[[Phantom Heart]]s can be found rising in the Dungeon, which is the final mana upgrade.
 *The can find the [[Terminus]] item at the bottom of the [[Abyss]], which starts the [[Boss Rush]] event, although it is recommended that this be challenged once [[Supreme Calamitas]] and the [[Exo Mechs]] have been defeated.
 *Upon defeating all three Sentinels of the Devourer, the [[Cosmic Worm]] can now be crafted, which is used to summon The Devourer of Gods.
+*[[The Starborn Moth]] is intended to be fought once the three Sentinels are defeated, with a [[Celestial Geode]] used in the Hallow during the day or in Space at any time.
+**The [[Martian Madness]] is upgraded after her defeat: its later waves bring the [[Distortion Essence Sphere]], the [[Mechawyrm]] and, at the end, [[Empyreon]].
+*[[Profusion, the Viral God]] comes next, called with the [[Oddest Mushroom]] in a Glowing Mushroom biome.
 
 === Post-[[The Devourer of Gods]] ===
 *After defeating The Devourer of Gods, many things will happen:
@@ -213,18 +240,22 @@ This is a guide intended to give a rough outline of progression through the Cala
 **[[Phantoplasm]] from Polterghast will also be needed in combination with the essences in order to fully craft the Ascendant Spirit Essences.
 **With this, [[God Slayer armor]], [[Silva armor]], the weapons in the Ice Schematic, as well as a large amount of other powerful accessories and weapons, especially ranged [[donator items|donator]] weapons, can now be crafted.
 *Now, Jungle Dragon, Yharon should be challenged.
+*[[Garon]] can be fished in the [[Baron Strait]] with a [[Delicious Worm]]. This biome replaces the Ocean if [[Duke Fishron]] goes past the border of the world.
 
 === Post-[[Jungle Dragon, Yharon]]===
 *Yharon will drop [[Drew's Wings]], allowing the player to trade off sprinting abilities with a massive boost to flight time and acceleration.
 *[[Auric Ore]] is now available underground, allowing the player to obtain [[Auric Tesla armor]] as well as many new weapons.
 **A [[Dragonfruit]] can now be obtained from Sky Crates while a [[Wyvern]] is currently active, which will permanently increase the player's health by a final 25.
 *The [[Murasama]], a powerful true Melee weapon located in the Underworld Bio-center Lab, can now be swung.
+*The gateway to the [[Dragon's Aerie]] opens on the surface of the Jungle.
+*At midnight, the [[Twisted Tyrant, Bizhaarim]] may come for a player who wears the full Auric Tesla armor. He is a superboss: be ready before night falls.
 *The final Codebreaker component, the [[The Codebreaker|Auric Quantum Cooling Cell]] can be crafted, allowing the player to contact Draedon and challenge the [[Exo Mechs]].
 **The player can also optionally insert a [[Bloody Vein]] dropped by The Perforators into The Codebreaker to summon [[XP-00 Hypnos]].
 *The player can craft the [[Altar of the Accursed]] and use [[Ashes of Calamity]] on it to summon [[Supreme Calamitas]].
 *Inserting a Bloody Vein into the [[Ancient Console]] in the [[Brimstone Crags]] will summon [[The Wall of Bronze]], dropping several extremely helpful tools.
 *The [[22 Bullet Theory]] {{fantag|Calamity: Community Remix}} event becomes beatable with the crafting of [[22 Hornet Round]]s and offers an efficient way to make extreme amounts of money.
 *The [[Brimstone Witch]] NPC can spawn once Supreme Calamitas is defeated. She can [[Enchantment|enchant]] the player's weapons to give them new and powerful effects.
+*Sacrificing a [[Vehement Prayer]] at the Altar of the Accursed, in the Underworld, calls the [[Devil of Vehemence]].
 *Upon defeating the Fabricational Quartet, [[Exo Prism]]s will be dropped and [[Miracle Matter]] can be crafted, allowing the to player combine the Ancient Manipulator, Cosmic Anvil, Hardmode Forge, and Tinkerer's Workshop to obtain [[Draedon's Forge]] and craft several Exo-Weapons.
 *After defeating [[Supreme Calamitas]] and [[The Fabricational Quartet]], Godseeker, Yharim can be fought in the Dragon's Aerie.
 
@@ -232,15 +263,16 @@ This is a guide intended to give a rough outline of progression through the Cala
 *The [[Adult Eidolon Wyrm]] is now ready to be fought, and will drop [[Subnautical Plate]]s, a useful endgame crafting material.
 *Defeating the Adult Eidolon Wyrm will give the player the [[Terminus]], it is at this point that the player should be strong enough to face off against the Boss Rush.
 **Upon defeating the Boss Rush, the player can obtain a [[Rock|special reward]].
-*[[The Entropic God, Noxus]] can be summoned using the [[Genesis]] dropped by [[Vision of the Tyrant]] during the Boss Rush.
-**Materials dropped by Supreme Calamitas, the Fabricational Quartet, Yharim, Adult Eidolon Wyrm, and Noxus allow for [[Shadowspec Bar]]s to be crafted, used to craft endgame-tier items, allowing the player to obtain [[Demonshade armor]].
-**Killing Noxus will unlock the [[Sky Abyss]] {{fantag|Calamity Tales of the Aquatic}} biome above the [[Sulphurous Sea]] which contains new enemies, [[Esseric Ore]], and the [[Abyssal Jewel]] boss.
+*[[Purgatory Arbiter, Umbrus]] can be summoned by using the [[Genesis]] dropped by [[Vision of the Tyrant]] during the Boss Rush.
+**Materials dropped by Supreme Calamitas, the Fabricational Quartet, Yharim, Adult Eidolon Wyrm, and Umbrus allow for [[Shadowspec Bar]]s to be crafted, used to craft endgame-tier items, allowing the player to obtain [[Demonshade armor]].
+**Killing Umbrus will unlock the [[Sky Abyss]] {{fantag|Calamity Tales of the Aquatic}} biome above the [[Sulphurous Sea]] which contains new enemies, [[Esseric Ore]], and the [[Esserwyrm]], which roams near the squares made of this ore.
 *[[Exodygen]] {{fantag|Sloome}} can be challenged by crafting the [[Eschaton]] and using it, providing the [[Gem of Exodygen]], a helpful healing tool.
-*Once the player has defeated Noxus and Exodygen, a menu to enter a subworld will appear. Entering the subworld will allow the player to start the fight with [[Xeroc, the Nameless Deity]].
+*[[The Fallen Ascended Master, Xeroc]] answers the Terminus used at night with a [[tgc:Chalice|Chalice]] in the hotbar.
+*The [[Nameless Fish of Light]], fished in the underground Hallow, calls the last superboss, [[The Unimaginable Deity, Yald'xoroath]], once Xeroc is defeated.
 **If the player has met certain requirements, they can challenge the [[Ultimate Boss Rush]] and [[Super Ultimate Final Challenge Rush]] afterwards.
 
 == Epilogue ==
-After the player defeats Xeroc (and optionally the 2 challenge rushes that come afterward), they have completed the final challenges. At this point, the player has several options of where to keep going, including playing other mods or starting over their adventure with the Calamity Mod as a different class.
+After the player defeats Yald'xoroath (and optionally the 2 challenge rushes that come afterward), they have completed the final challenges. At this point, the player has several options of where to keep going, including playing other mods or starting over their adventure with the Calamity Mod as a different class.
 
 Some things you can try:
 

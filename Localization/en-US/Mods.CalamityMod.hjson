@@ -14,18 +14,119 @@
 	}
 	BossChecklistIntegration:
 	{
+		AquaticScourge:
+		{
+			DespawnMessage: "[c/F0E68C:The Aquatic Scourge swam back into the open ocean.]"
+		}
+		AstrumAureus:
+		{
+			DespawnMessage: "[c/FFD700:Astrum Aureus’ program has been executed. Initiate recall.]"
+		}
 		AstrumDeus:
 		{
 			EntryName: Astral Deus
 		}
 		BrimstoneElemental:
 		{
+			DespawnMessage: "[c/DC143C:Brimstone Elemental withdraws to the ruins of her shrine.]"
 			SpawnInfo: Use a [i:CalamityMod/CharredIdol] in the Brimstone Crag or Azafure.
+		}
+		Calamitas:
+		{
+			DespawnMessage: "[c/FFA500:Please don't waste my time.]"
+		}
+		CalamitasClone:
+		{
+			DespawnMessage: "[c/FFA500:If you wanted a fight, you should've come more prepared.]"
+		}
+		CeaselessVoid:
+		{
+			DespawnMessage: "[c/4B0082:The rift in time and space has moved away from your reach.]"
+		}
+		Crabulon:
+		{
+			DespawnMessage: "[c/6495ED:The mycelium crab has gotten too crabby to fight.]"
+		}
+		Cryogen:
+		{
+			DespawnMessage: "[c/00FFFF:Cryogen drifts away, carried on a freezing wind.]"
+		}
+		DesertScourge:
+		{
+			DespawnMessage: "[c/EEE8AA:The scourge of the desert delved back into the sand.]"
+		}
+		DevourerofGods:
+		{
+			DespawnMessage: "[c/00FFFF:The Devourer of Gods eat the meat.]"
+		}
+		Dragonfolly:
+		{
+			DespawnMessage: "[c/FFD700:The failed experiment returns into its reproductive routine...]"
+		}
+		ExoMechs:
+		{
+			DespawnMessage: "[c/7FFFD4:Nothing can beat the power of my gaming chair.]"
+		}
+		GiantClam:
+		{
+			DespawnMessage: "[c/7FFFD4:The Giant Clam returns hiding in its grotto.]"
+		}
+		GreatSandShark:
+		{
+			DespawnMessage: "[c/DAA520:The apex predator of the sands disappears into the dunes...]"
+		}
+		HiveMind:
+		{
+			DespawnMessage: "[c/9400D3:The Filthy Mind has decided not to die today.]"
+		}
+		Leviathan:
+		{
+			DespawnMessage: "[c/7FFFD4:The aquatic entities sink back beneath the ocean depths.]"
+		}
+		OldDuke:
+		{
+			DespawnMessage: "[c/F0E68C:The old duke disappears amidst the acidic downpour.]"
+		}
+		Perforators:
+		{
+			DespawnMessage: "[c/DC143C:The parasitic hive began searching for a new host.]"
+		}
+		PlaguebringerGoliath:
+		{
+			DespawnMessage: "[c/00FF00:PLAGUE HAS BEEN BROUGHT TO HOSTILE SPECIMENS. RETURNING TO HOME BASE.]"
+		}
+		Polterghast:
+		{
+			DespawnMessage: "[c/B0E0E6:The volatile spirits disperse throughout the depths of the dungeon.]"
+		}
+		ProfanedGuardians:
+		{
+			DespawnMessage: "[c/FFA500:The Profaned Guardians continue to guard the Proflames.]"
+		}
+		Providence:
+		{
+			DespawnMessage: "[c/FFA500:The Profaned Goddess vanishes in a burning blaze.]"
 		}
 		Ravager:
 		{
 			DespawnMessage: "[c/B22222:The Meatmetal Sans resumes its aimless, horrific rampage.]"
 			EntryName: Meatmetal Sans
+		}
+		Signus:
+		{
+			DespawnMessage: "[c/BA55D3:The Devourer's assassin has finished its easy task.]"
+		}
+		SlimeGod:
+		{
+			DespawnMessage: "[c/BA5533:The gelatinous monstrosity achieved vengeance for its brethren.]"
+		}
+		StormWeaver:
+		{
+			DespawnMessage: "[c/EE82EE:Storm Weaver hid itself once again within the stormfront.]"
+		}
+		Yharon:
+		{
+			DespawnMessage: "[c/FFA500:What a shame, at least the master will be pleased to hear of this.]"
 		}
 	}
 	Buffs:
@@ -695,38 +796,324 @@
 			LoreAbyss:
 			{
 				DisplayName: The Ocean
+				Lore:
+					'''
+					Take care to not disturb the deep waters of this world.
+					You may awaken something more terrifying than death itself.
+					'''
+			}
+			LoreAquaticScourge:
+			{
+				Lore:
+					'''
+					A horror born of pollution and insatiable hunger; based on size alone this was merely a juvenile.
+					These scourge creatures are the largest aquatic predators and very rarely do they frequent such shallow waters.
+					'''
 			}
 			LoreArchmage:
 			{
 				DisplayName: Cryogen
+				Lore:
+					'''
+					The archmage's prison.
+					I am unsure if it has grown weaker over the decades of imprisonment.
+					'''
+			}
+			LoreAstralInfection:
+			{
+				Lore:
+					'''
+					This twisted dreamscape, surrounded by unnatural pillars under a dark and hazy sky.
+					Natural law has been upturned. What will you make of it?
+					'''
+			}
+			LoreAstrumAureus:
+			{
+				Lore:
+					'''
+					A titanic cyborg infected by a star-borne disease expelled from the belly of an ancient god.
+					The destruction of this creature will not prevent the spread of the disease.
+					'''
 			}
 			LoreAstrumDeus:
 			{
 				DisplayName: Astral Deus
+				Lore:
+					'''
+					God of the stars and largest vessel for the Astral Infection.
+					Though struck down from its place among the stars its remnants have gathered strength, aiming to take its rightful place in the cosmos once more.
+					'''
+			}
+			LoreAwakening:
+			{
+				Lore:
+					'''
+					I remember you was conflicted.
+					Misusing your influence.
+					Sometimes, I did the same.
+					Abusing my power, full of resentment.
+					Resentment that turned into a deep depression.
+					Found myself screaming in Azafure.
+					I didn't wanna self destruct.
+					The evils of Xeroc was all around me.
+					So I went running for answers.
+					Until I came home.
+					But that didn't stop survivor's guilt.
+					Going back and forth trying to convince myself the evil of the gods I sought.
+					Or maybe how Exo my Mechs were.
+					But while my allies was fighting the continuous war back in the city, I was entering a new one.
+					A war that was based on Auric souls and Distortion.
+					Made me wanna go back to Azafure and tell the homies what I learned.
+					The word was Godseeking.
+					Just because you fought for a different army than mine...
+					Doesn't mean I can't respect you as a Devourer of Gods.
+					Forgetting all the pain and hurt we caused each other in this Dragon's Aerie.
+					If I respect you, we unify and stop the enemy from God Slaying us.
+					But I don't know, I'm no mortal man.
+					Maybe I'm just another Jungle Tyrant.
+					'''
 			}
 			LoreAzafure:
 			{
 				DisplayName: Brimstone Crag
+				Lore:
+					'''
+					Ah...this place.
+					The scent of broken promises, pain, and eventual death is heavy in the air...
+					'''
 			}
 			LoreBloodMoon:
 			{
 				DisplayName: The Red Moon
+				Lore:
+					'''
+					We long ago feared the light of the red moon.
+					Many went mad, others died, but a scant few became blessed with a wealth of cosmic understanding.
+					'''
+			}
+			LoreBrainofCthulhu:
+			{
+				Lore:
+					'''
+					An eye and now a brain.
+					Most likely another abomination spawned from this inchoate mass of flesh.
+					'''
+			}
+			LoreBrimstoneElemental:
+			{
+				Lore:
+					'''
+					The most powerful of the elementals, bent on exacting revenge upon the bloody inferno that demolished her home.
+					Finally put to rest, she will suffer no longer from the grief caused by the deaths of her people.
+					'''
+			}
+			LoreCalamitas:
+			{
+				Lore:
+					'''
+					The witch unrivaled. Perhaps the only one amongst my cohorts to have ever given me cause for doubt.
+					Now that you have defeated her your destiny is clear.
+					Come now, face me.
+					'''
+			}
+			LoreCalamitasClone:
+			{
+				Lore:
+					'''
+					You are indeed stronger than I thought.
+					Though the bloody inferno still lingers, observing your progress.
+					'''
 			}
 			LoreCeaselessVoid:
 			{
 				DisplayName: The Sentinels of the Devourer
+				Lore:
+					'''
+					Signus. The Void. The Weaver.
+					Each represent one of the Devourer’s largest spheres of influence.
+					Dispatching them has most likely invoked its anger and marked you as a target for destruction.
+					'''
+			}
+			LoreCorruption:
+			{
+				Lore:
+					'''
+					The rotten and forever-deteriorating landscape of infected life, brought upon by a deadly microbe long ago.
+					It is rumored that the microbe was created through experimentation by a long-dead race, predating the Terrarians.
+					'''
+			}
+			LoreCrabulon:
+			{
+				Lore:
+					'''
+					A crab and its mushrooms, a love story.
+					I've always adored this creature from the day it won my cooking show.
+					'''
+			}
+			LoreCrimson:
+			{
+				Lore:
+					'''
+					This bloody hell, spawned from a formless mass of flesh that fell from the stars eons ago.
+					It is now home to many hideous creatures, spawned from the pumping blood and lurching organs deep within.
+					'''
 			}
 			LoreDesertScourge:
 			{
 				DisplayName: The Desert Scourge
+				Lore:
+					'''
+					The great sea worm appears to have survived the extreme heat and has even adapted to it.
+					What used to be a majestic beast swimming through the water has now become a dried-up and
+					gluttonous husk, constantly on a voracious search for its next meal.
+					'''
+			}
+			LoreDestroyer:
+			{
+				DisplayName: The Destroyer of Ireland
+				Lore:
+					'''
+					Paisley
+					.
+					'''
+			}
+			LoreDevourerofGods:
+			{
+				Lore:
+					'''
+					This serpent’s power to assimilate the abilities and energy of those it consumed is unique in almost all the known cosmos, save for its lesser brethren.
+					I would have soon had to eliminate it as a threat had it continued to indulge its Delicious Meat addiction.
+					'''
 			}
 			LoreDragonfolly:
 			{
 				DisplayName: The Dragonfolly
+				Lore:
+					'''
+					A failure of twisted scientific ambition; it appears our faulted arrogance over life has shown once more in the results.
+					Originally intended to be a clone of the Jungle Dragon, these were left to roam about the jungle, attacking anything in their path.
+					'''
+			}
+			LoreDukeFishron:
+			{
+				Lore:
+					'''
+					The mutant terror of the sea was once the trusted companion of an old king; he tamed it using its favorite treat.
+					Long ago, the creature flew in desperation from the raging bloody inferno consuming its home, ultimately finding its way to the ocean.
+					'''
+			}
+			LoreEaterofWorlds:
+			{
+				DisplayName: The Eater of Ireland
+				Lore:
+					'''
+					[Verse 1]
+					I was born on a Dublin street where the loyal drums did beat
+					And those loving English feet, they walked all over us
+					And every single night when me da' would come home tight
+					He'd invite the neighbours out with this chorus
+					[Chorus]
+					Come out ye black and tans
+					Come out and fight me like a man
+					Show your wife how you won medals down in Flanders
+					Tell her how the IRA
+					Made you run like hell away
+					From the green and lovely lanes of Killashandra
+					[Verse 2]
+					Come let us hear you tell
+					How you slandered great Parnell
+					When you thought him well and truly persecuted
+					Where are the sneers and jeers
+					That you loudly let us hear?
+					When our leaders of sixteen were executed
+					[Chorus]
+					Come out ye black and tans
+					Come out and fight me like a man
+					Show your wife how you won medals down in Flanders
+					Tell her how the IRA
+					Made you run like hell away
+					From the green and lovely lanes of Killashandra
+					[Verse 3]
+					Come tell us how you slew
+					Them ol' Arabs two by two
+					Like the Zulus they had spears and bows and arrows
+					How bravely you faced one
+					With your sixteen pounder gun
+					And you frightened them damn natives to their marrow
+					[Chorus]
+					Come out ye black and tans
+					Come out and fight me like a man
+					Show your wife how you won medals down in Flanders
+					Tell her how the IRA
+					Made you run like hell away
+					From the green and lovely lanes of Killashandra
+					[Verse 4]
+					Now the time is coming fast
+					And I think them days are here
+					When each English seánín, he'll run before us
+					And if there'll be a need
+					Then our kids will say "Godspeed"
+					With a verse or two of singing this fine chorus
+					[Chorus]
+					Come out ye black and tans
+					Come out and fight me like a man
+					Show your wife how you won medals down in Flanders
+					Tell her how the IRA
+					Made you run like hell away
+					From the green and lovely lanes of Killashandra
+					'''
 			}
 			LoreExoMechs:
 			{
 				DisplayName: The Exo Mechs
+			}
+			LoreEyeofCthulhu:
+			{
+				Lore:
+					'''
+					That eye...how peculiar.
+					I sensed it watching you more intensely as you grew stronger.
+					'''
+			}
+			LoreGolem:
+			{
+				Lore:
+					'''
+					A primitive construct.
+					I admire the lihzahrd race for their ingenuity, though finding faith in such a flawed idol would invariably lead to their downfall.
+					'''
+			}
+			LoreHiveMind:
+			{
+				Lore:
+					'''
+					A hive of clustered microbial-infected flesh.
+					I do not believe killing it will lessen the corruption here.
+					'''
+			}
+			LoreKingSlime:
+			{
+				Lore:
+					'''
+					Only a fool could be caught by this pitiful excuse for a hunter.
+					Unfortunately, our world has no shortage of those.
+					'''
+			}
+			LoreLeviathanAnahita:
+			{
+				Lore:
+					'''
+					An odd pair of creatures; one seeking companionship and the other seeking sustenance.
+					Perhaps two genetic misfits outcast from their homes that found comfort in assisting one another.
+					'''
+			}
+			LoreMechs:
+			{
+				Lore:
+					'''
+					I see you have awakened Draedon's old toys.
+					Once useful tools turned into savage beasts when their AIs went rogue, a mistake that Draedon failed to rectify in time.
+					'''
 			}
 			LoreOldDuke:
 			{
@@ -735,30 +1122,149 @@
 			LorePerforators:
 			{
 				DisplayName: The Perforators and their Hive
+				Lore:
+					'''
+					An abomination of comingled flesh, bone, and organ, infested primarily by blood-slurping worms.
+					The chunks left over from the brain must have been absorbed by the crimson and reconstituted into it.
+					'''
 			}
 			LorePlaguebringerGoliath:
 			{
 				DisplayName: The Plaguebringer Goliath
+				Lore:
+					'''
+					A horrific amalgam of steel, flesh, and infection, capable of destroying an entire civilization in just one onslaught.
+					Its plague nuke barrage can leave an entire area uninhabitable for months. A shame that it came to this but the plague must be contained.
+					'''
+			}
+			LorePlantera:
+			{
+				Lore: Well done, you killed a plant.
+			}
+			LorePolterghast:
+			{
+				Lore:
+					'''
+					A creature born of hatred and anger, formed by countless human souls with all of their energy entirely devoted to consuming others.
+					It seems a waste to have had such a potent source of power ravage mindlessly through these empty halls.
+					'''
 			}
 			LorePrelude:
 			{
 				DisplayName: Lunatic Cultist
+				Lore:
+					'''
+					The gifted one that terminated my grand summoning so long ago with his uncanny powers over the arcane.
+					Someone I once held in such contempt for his actions is now...deceased, his sealing ritual undone...prepare for the end.
+					Your impending doom approaches...
+					'''
+			}
+			LoreProfanedGuardians:
+			{
+				Lore:
+					'''
+					The ever-rejuvenating guardians of the profaned flame.
+					Much like a phoenix from the ashes their deaths are simply a part of their life cycle.
+					Many times my forces have had to destroy these beings in search of the Profaned Goddess.
+					'''
+			}
+			LoreProvidence:
+			{
+				Lore:
+					'''
+					An everquartz surrounded by stone and flame, a simple origin and a simple goal.
+					What would have become of us had she not been defeated is a frightening concept to consider.
+					'''
+			}
+			LoreQueenBee:
+			{
+				Lore: As crude as the giant insects are they can prove useful in certain situations...given the ability to control them.
 			}
 			LoreRavager:
 			{
 				DisplayName: Meatmetal Sans
+				Lore:
+					'''
+					The flesh golem constructed using twisted necromancy during the time of my conquest to counter my unstoppable forces.
+					Its creators were slaughtered by it moments after its conception. It is for the best that it has been destroyed.
+					'''
 			}
 			LoreRequiem:
 			{
 				DisplayName: Moon Lord
+				Lore:
+					'''
+					What a waste.
+					Had it been fully restored it would have been a force to behold, but what you fought was an empty shell.
+					However, that doesn't diminish the immense potential locked within it, released upon its death.
+					'''
+			}
+			LoreSkeletron:
+			{
+				Lore:
+					'''
+					The curse is said to only affect the elderly.
+					After they are afflicted they become an immortal vessel for an ancient demon of the underworld.
+					'''
+			}
+			LoreSkeletronPrime:
+			{
+				Lore:
+					'''
+					What a silly and pointless contraption for something created with the essence of pure terror.
+					Draedon obviously took several liberties with its design...I am not impressed.
+					'''
+			}
+			LoreSlimeGod:
+			{
+				Lore:
+					'''
+					It is a travesty, one of the most threatening biological terrors ever created.
+					If this creature were allowed to combine every slime on the planet it would become nearly unstoppable.
+					'''
+			}
+			LoreSulphurSea:
+			{
+				Lore:
+					'''
+					I remember the serene waves and the clear breeze.
+					The bitterness of my youth has long since subsided, but it is far too late. I must never repeat a mistake like this again.
+					'''
+			}
+			LoreTwins:
+			{
+				Lore:
+					'''
+					The bio-mechanical watchers of the night, originally created as security using the souls extracted from human eyes.
+					These creatures did not belong in this world, it's best to be rid of them.
+					'''
+			}
+			LoreUnderworld:
+			{
+				Lore:
+					'''
+					These obsidian and hellstone towers were once home to thousands of...'people'.
+					Unfortunately for them, they were twisted by their inner demons until they were beyond saving.
+					'''
 			}
 			LoreWallofFlesh:
 			{
 				DisplayName: Wall of Flesh
+				Lore:
+					'''
+					I see the deed is done.
+					The unholy amalgamation of flesh and hatred has been defeated.
+					Prepare to face the terrors that lurk in the light and dark parts of this world.
+					'''
 			}
 			LoreYharon:
 			{
 				DisplayName: Jungle Dragon, Yharon
+				Lore:
+					'''
+					I would not be able to bear a world without my faithful companion by my side.
+					Fortunately, fate will have it so that it is a world I shall never have to see, for better or for worse.
+					'''
 			}
 		}
 		Materials:
@@ -1376,6 +1882,10 @@
 				{
 					DisplayName: Terra Disk
 				}
+				ScarletDevil:
+				{
+					DisplayName: Vermillion Angel
+				}
 				ShatteredDawn:
 				{
 					DisplayName: Shattered Sun
@@ -1453,6 +1963,10 @@
 				VengefulSunStaff:
 				{
 					DisplayName: Sun God Staff
+				}
+				ViridVanguard:
+				{
+					DisplayName: Virid Vangar
 				}
 				VoidEaterMarionette:
 				{

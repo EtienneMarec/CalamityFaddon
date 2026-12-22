@@ -22,7 +22,7 @@ namespace CalamityFandom.Common.Debug
     /// </summary>
     public class SelfTest : ModSystem
     {
-        private static bool Enabled => Environment.GetEnvironmentVariable("CALFANDOM_SELFTEST") == "1";
+        public static bool Enabled => Environment.GetEnvironmentVariable("CALFANDOM_SELFTEST") == "1";
 
         private readonly List<string> failures = new();
         private int passed;
