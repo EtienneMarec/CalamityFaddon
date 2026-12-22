@@ -2912,6 +2912,16 @@ namespace CalamityFandom.Common.Debug
                 "Devil Fish : Depth Cells après Calamitas (et non après Leviathan)");
             Expect(WikiLoot.Added.Any(a => a.what.Contains("3-9") && a.what.Contains("[After defeating Golem]")),
                 "Devil Fish : Abyss Ore 3-9 après Golem, condition affichée");
+            // Fishing crates (22/12): what the wiki lists and Calamity removed comes back, with its condition
+            Expect(WikiLoot.CrateProblems.Count == 0, "caisses de pêche : " + string.Join(" ; ", WikiLoot.CrateProblems));
+            Expect(WikiLoot.AddedToCrates.Count > 40, $"objets ajoutés aux caisses de pêche : {WikiLoot.AddedToCrates.Count}");
+            foreach (var (crate, item, what) in WikiLoot.AddedToCrates)
+            {
+                var given = new List<DropRateInfo>();
+                foreach (var r in Main.ItemDropsDB.GetRulesForItemID(crate))
+                    r.ReportDroprates(given, new DropRateInfoChainFeed(1f));
+                Expect(given.Any(r => r.itemId == item), $"{Lang.GetItemNameValue(crate)} donne : {what}");
+            }
             // Treasure bag never removed (documented by the Treasure Bag page), even in Full Fandom
             if (ModContent.TryFind<ModNPC>("CalamityMod", "DesertScourgeHead", out var scourge) && ModContent.TryFind<ModItem>("CalamityMod", "DesertScourgeBag", out var bag))
             {

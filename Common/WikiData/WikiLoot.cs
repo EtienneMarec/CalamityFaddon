@@ -188,6 +188,8 @@ namespace CalamityFandom.Common.WikiData
             public Dictionary<string, NPCData> Npcs { get; set; } = new();
             /// <summary>"Treasure Bag" page: boss title -> bag and contents.</summary>
             public Dictionary<string, BagData> Bags { get; set; } = new();
+            /// <summary>Crates page and page of each fishing crate (tools/crate_loot.py): "Mod/Class" -> contents.</summary>
+            public Dictionary<string, List<DropData>> Crates { get; set; } = new();
             public Dictionary<string, List<string>> Aliases { get; set; } = new();
             /// <summary>Boss pages made of several NPCs (The Twins...): loot on each, given by the last one killed.</summary>
             public List<string> LastStanding { get; set; } = new();
@@ -203,6 +205,9 @@ namespace CalamityFandom.Common.WikiData
         public static List<(int npc, IItemDropRule rule, string what)> Added { get; } = new();
         /// <summary>Rules added to bags (bag type, rule, description).</summary>
         public static List<(int bag, IItemDropRule rule, string what)> AddedToBags { get; } = new();
+        /// <summary>What the wiki adds to the fishing crates, and the lines whose condition is unknown.</summary>
+        public static List<(int crate, int item, string what)> AddedToCrates { get; } = new();
+        public static List<string> CrateProblems { get; } = new();
         public static int AlreadyDropped, Conditional, Conditioned, RemovedNotOnWiki, RemovedFromBags, ReplacedByCondition;
         /// <summary>Loot lines written to the bestiary, per NPC that has its own entry (for the self-test).</summary>
         public static Dictionary<int, int> BestiaryLines { get; } = new();
@@ -221,6 +226,8 @@ namespace CalamityFandom.Common.WikiData
             Keep.Clear();
             Added.Clear();
             AddedToBags.Clear();
+            AddedToCrates.Clear();
+            CrateProblems.Clear();
             BestiaryLines.Clear();
             MissingItems.Clear();
             MissingNPCs.Clear();
@@ -233,6 +240,7 @@ namespace CalamityFandom.Common.WikiData
         public override void PostAddRecipes()
         {
             ApplyBags();
+            ApplyCrates();
             foreach (var (title, npcData) in data.Npcs)
             {
                 if (!title.Any(char.IsLetter))
@@ -602,6 +610,56 @@ namespace CalamityFandom.Common.WikiData
         }
 
         /// <summary>
+        /// Contents of the fishing crates: Calamity emptied them after 2022, their pages still list everything. Only
+        /// adds what the crate does not already give, in both modes. Items sharing a chance and given one at a time
+        /// (weapons, accessories) are drawn together: one of them at most.
+        /// </summary>
+        private static void ApplyCrates()
+        {
+            foreach (var (key, list) in data.Crates)
+            {
+                int crate = key.StartsWith("Terraria/")
+                    ? ItemID.Search.TryGetId(key["Terraria/".Length..], out int id) ? id : -1
+                    : ModContent.TryFind(key, out ModItem modCrate) ? modCrate.Type : -1;
+                if (crate <= 0)
+                {
+                    CrateProblems.Add($"unknown crate {key}");
+                    continue;
+                }
+                var avail = Availability(Main.ItemDropsDB.GetRulesForItemID(crate));
+                var drops = list.Select(d => (item: Resolve(d), drop: d)).Where(e => e.item > 0).ToList();
+                int single = 0;
+                foreach (var group in drops.GroupBy(e => e.drop.Group > 0 ? e.drop.Group : --single))
+                {
+                    var missing = group.Where(e => !avail.ContainsKey(e.item)).ToList();
+                    AlreadyDropped += group.Count() - missing.Count;
+                    if (missing.Count == 0)
+                        continue;
+                    DropData first = missing[0].drop;
+                    WikiLootCondition condition = null;
+                    if (first.Condition != null && (condition = WikiLootCondition.TryCreate(first.Condition, first.ConditionText)) == null)
+                    {
+                        CrateProblems.Add($"{key}: condition \"{first.ConditionText}\"");
+                        continue;
+                    }
+                    IItemDropRule rule;
+                    if (first.Group > 0)
+                    {
+                        // The items that the crate already gives keep their share of the draw
+                        double chance = first.Chance * missing.Count / group.Count();
+                        rule = new OneFromOptionsNotScaledWithLuckDropRule(10000, (int)Math.Round(chance * 10000), missing.Select(e => e.item).ToArray());
+                    }
+                    else
+                        rule = NormalDrop(missing[0].item, first);
+                    Main.ItemDropsDB.RegisterToItem(crate, condition == null ? rule : When(condition, rule));
+                    foreach (var (item, drop) in missing)
+                        AddedToCrates.Add((crate, item, Describe(item, drop.Min, drop.Max, drop.Chance)
+                            + (drop.ConditionText == null ? "" : $" ({drop.ConditionText})")));
+                }
+            }
+        }
+
+        /// <summary>
         /// The bestiary copies loot only once, before the recipes (ModContent.SetupBestiary): our additions and
         /// removals would not show there. Each NPC's loot is copied again once everything is applied, like
         /// BestiaryDatabase.ExtractDropsForNPC. Called at the end of our PostAddRecipes: tModLoader calls systems
@@ -640,6 +698,9 @@ namespace CalamityFandom.Common.WikiData
                 sb.AppendLine($"- **{Lang.GetNPCNameValue(group.Key)}** : {string.Join(" ; ", group.Select(a => a.what))}");
             sb.AppendLine().AppendLine("## Ajouts dans les sacs").AppendLine();
             foreach (var group in AddedToBags.GroupBy(a => a.bag).OrderBy(g => Lang.GetItemNameValue(g.Key)))
+                sb.AppendLine($"- **{Lang.GetItemNameValue(group.Key)}** : {string.Join(" ; ", group.Select(a => a.what))}");
+            sb.AppendLine().AppendLine($"## Ajouts dans les caisses de pêche ({AddedToCrates.Count})").AppendLine();
+            foreach (var group in AddedToCrates.GroupBy(a => a.crate))
                 sb.AppendLine($"- **{Lang.GetItemNameValue(group.Key)}** : {string.Join(" ; ", group.Select(a => a.what))}");
             sb.AppendLine().AppendLine($"## Sources génériques ({GenericAdded.Count} règles globales, pages d'objets)").AppendLine();
             foreach (string line in GenericAdded)

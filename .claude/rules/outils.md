@@ -14,6 +14,7 @@ python tools/extract_calamity_dll.py --mod SubworldLibrary   # DLL de SubworldLi
 python tools/fetch_missing_pages.py             # (re)télécharge fandom_dump_extra/ depuis l'API Fandom
 python tools/gen_localization.py                # glossary.json -> textes de Calamity réécrits
 python tools/gen_stats.py                       # infobox -> WikiData/stats.json (stats appliquées en jeu)
+python tools/crate_loot.py                      # affiche le contenu des caisses de pêche lu sur le wiki (appliqué par gen_loot.py)
 python tools/gen_recipes.py                     # Recipes_*_register -> WikiData/recipes.json
 python tools/gen_element_pages.py               # code des éléments -> pages du wiki (lancé par build_data.py)
 python tools/gen_sprites.py                     # sprites du wiki -> Assets/Overrides/Generated/ (renommés ; Full Fandom)

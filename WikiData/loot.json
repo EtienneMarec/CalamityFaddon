@@ -18944,6 +18944,2732 @@
    ]
   }
  },
+ "crates": {
+  "Terraria/WoodenCrate": [
+   {
+    "item": "Wulfrum Metal Scrap",
+    "min": 3,
+    "max": 5,
+    "chance": 0.25
+   }
+  ],
+  "Terraria/WoodenCrateHard": [
+   {
+    "item": "Wulfrum Metal Scrap",
+    "min": 3,
+    "max": 5,
+    "chance": 0.25
+   }
+  ],
+  "Terraria/IronCrate": [
+   {
+    "item": "Wulfrum Metal Scrap",
+    "min": 5,
+    "max": 8,
+    "chance": 0.25
+   },
+   {
+    "item": "Ancient Bone Dust",
+    "min": 5,
+    "max": 8,
+    "chance": 0.25
+   }
+  ],
+  "Terraria/IronCrateHard": [
+   {
+    "item": "Wulfrum Metal Scrap",
+    "min": 5,
+    "max": 8,
+    "chance": 0.25
+   },
+   {
+    "item": "Ancient Bone Dust",
+    "min": 5,
+    "max": 8,
+    "chance": 0.25
+   }
+  ],
+  "Terraria/CorruptFishingCrate": [
+   {
+    "item": "Grimesand",
+    "min": 10,
+    "max": 30,
+    "chance": 0.15
+   },
+   {
+    "item": "Blighted Gel",
+    "min": 5,
+    "max": 8,
+    "chance": 0.15
+   }
+  ],
+  "Terraria/CorruptFishingCrateHard": [
+   {
+    "item": "Grimesand",
+    "min": 10,
+    "max": 30,
+    "chance": 0.15
+   },
+   {
+    "item": "Blighted Gel",
+    "min": 5,
+    "max": 8,
+    "chance": 0.15
+   }
+  ],
+  "Terraria/CrimsonFishingCrate": [
+   {
+    "item": "Blighted Gel",
+    "min": 5,
+    "max": 8,
+    "chance": 0.15
+   }
+  ],
+  "Terraria/CrimsonFishingCrateHard": [
+   {
+    "item": "Blighted Gel",
+    "min": 5,
+    "max": 8,
+    "chance": 0.15
+   }
+  ],
+  "Terraria/HallowedFishingCrate": [
+   {
+    "item": "Unholy Essence",
+    "min": 5,
+    "max": 10,
+    "chance": 0.15,
+    "condition": {
+     "downed": [
+      "providence"
+     ]
+    },
+    "conditionText": "Post-Providence"
+   },
+   {
+    "item": "Holy Wrath Potion",
+    "min": 1,
+    "max": 2,
+    "chance": 0.1,
+    "condition": {
+     "downed": [
+      "providence"
+     ],
+     "world": "corrupt"
+    },
+    "conditionText": "Only in Post-Providence Corrupt worlds"
+   },
+   {
+    "item": "Profaned Rage Potion",
+    "min": 1,
+    "max": 2,
+    "chance": 0.1,
+    "condition": {
+     "downed": [
+      "providence"
+     ],
+     "world": "crimson"
+    },
+    "conditionText": "Only in Post-Providence Crimson worlds"
+   }
+  ],
+  "Terraria/HallowedFishingCrateHard": [
+   {
+    "item": "Unholy Essence",
+    "min": 5,
+    "max": 10,
+    "chance": 0.15,
+    "condition": {
+     "downed": [
+      "providence"
+     ]
+    },
+    "conditionText": "Post-Providence"
+   },
+   {
+    "item": "Holy Wrath Potion",
+    "min": 1,
+    "max": 2,
+    "chance": 0.1,
+    "condition": {
+     "downed": [
+      "providence"
+     ],
+     "world": "corrupt"
+    },
+    "conditionText": "Only in Post-Providence Corrupt worlds"
+   },
+   {
+    "item": "Profaned Rage Potion",
+    "min": 1,
+    "max": 2,
+    "chance": 0.1,
+    "condition": {
+     "downed": [
+      "providence"
+     ],
+     "world": "crimson"
+    },
+    "conditionText": "Only in Post-Providence Crimson worlds"
+   }
+  ],
+  "Terraria/JungleFishingCrate": [
+   {
+    "item": "Murky Paste",
+    "min": 1,
+    "max": 3,
+    "chance": 0.15
+   },
+   {
+    "item": "Trapper Bulb",
+    "min": 1,
+    "max": 3,
+    "chance": 0.2,
+    "condition": {
+     "downed": [
+      "wall of flesh"
+     ]
+    },
+    "conditionText": "In Hardmode"
+   },
+   {
+    "item": "Beetle Juice",
+    "min": 1,
+    "max": 3,
+    "chance": 0.2,
+    "condition": {
+     "downed": [
+      "wall of flesh"
+     ]
+    },
+    "conditionText": "In Hardmode"
+   },
+   {
+    "item": "Essence of Babil",
+    "min": 2,
+    "max": 4,
+    "chance": 0.2,
+    "condition": {
+     "downed": [
+      "wall of flesh"
+     ]
+    },
+    "conditionText": "In Hardmode"
+   },
+   {
+    "item": "Chlorophyte Bar",
+    "min": 1,
+    "max": 3,
+    "chance": 0.1,
+    "condition": {
+     "downedAny": [
+      "calamitas",
+      "plantera"
+     ]
+    },
+    "conditionText": "Post-Calamitas / Plantera"
+   },
+   {
+    "item": "Perennial Bar",
+    "min": 1,
+    "max": 3,
+    "chance": 0.1,
+    "condition": {
+     "downed": [
+      "plantera"
+     ]
+    },
+    "conditionText": "Post-Plantera"
+   },
+   {
+    "item": "Verdantium Bar",
+    "min": 1,
+    "max": 3,
+    "chance": 0.1,
+    "condition": {
+     "downed": [
+      "duke fishron"
+     ]
+    },
+    "conditionText": "Post-Duke Fishron"
+   },
+   {
+    "item": "Plague Cell Canister",
+    "min": 3,
+    "max": 6,
+    "chance": 0.2,
+    "condition": {
+     "downed": [
+      "golem"
+     ]
+    },
+    "conditionText": "Post-Golem"
+   },
+   {
+    "item": "Uelibloom Bar",
+    "min": 1,
+    "max": 3,
+    "chance": 0.1,
+    "condition": {
+     "downed": [
+      "providence"
+     ]
+    },
+    "conditionText": "Post-Providence"
+   }
+  ],
+  "Terraria/JungleFishingCrateHard": [
+   {
+    "item": "Murky Paste",
+    "min": 1,
+    "max": 3,
+    "chance": 0.15
+   },
+   {
+    "item": "Trapper Bulb",
+    "min": 1,
+    "max": 3,
+    "chance": 0.2,
+    "condition": {
+     "downed": [
+      "wall of flesh"
+     ]
+    },
+    "conditionText": "In Hardmode"
+   },
+   {
+    "item": "Beetle Juice",
+    "min": 1,
+    "max": 3,
+    "chance": 0.2,
+    "condition": {
+     "downed": [
+      "wall of flesh"
+     ]
+    },
+    "conditionText": "In Hardmode"
+   },
+   {
+    "item": "Essence of Babil",
+    "min": 2,
+    "max": 4,
+    "chance": 0.2,
+    "condition": {
+     "downed": [
+      "wall of flesh"
+     ]
+    },
+    "conditionText": "In Hardmode"
+   },
+   {
+    "item": "Chlorophyte Bar",
+    "min": 1,
+    "max": 3,
+    "chance": 0.1,
+    "condition": {
+     "downedAny": [
+      "calamitas",
+      "plantera"
+     ]
+    },
+    "conditionText": "Post-Calamitas / Plantera"
+   },
+   {
+    "item": "Perennial Bar",
+    "min": 1,
+    "max": 3,
+    "chance": 0.1,
+    "condition": {
+     "downed": [
+      "plantera"
+     ]
+    },
+    "conditionText": "Post-Plantera"
+   },
+   {
+    "item": "Verdantium Bar",
+    "min": 1,
+    "max": 3,
+    "chance": 0.1,
+    "condition": {
+     "downed": [
+      "duke fishron"
+     ]
+    },
+    "conditionText": "Post-Duke Fishron"
+   },
+   {
+    "item": "Plague Cell Canister",
+    "min": 3,
+    "max": 6,
+    "chance": 0.2,
+    "condition": {
+     "downed": [
+      "golem"
+     ]
+    },
+    "conditionText": "Post-Golem"
+   },
+   {
+    "item": "Uelibloom Bar",
+    "min": 1,
+    "max": 3,
+    "chance": 0.1,
+    "condition": {
+     "downed": [
+      "providence"
+     ]
+    },
+    "conditionText": "Post-Providence"
+   }
+  ],
+  "Terraria/FloatingIslandFishingCrate": [
+   {
+    "item": "Aerialite Bar",
+    "min": 1,
+    "max": 3,
+    "chance": 0.1,
+    "condition": {
+     "downedAny": [
+      "perforators",
+      "hive mind"
+     ]
+    },
+    "conditionText": "Post-The Perforators / The Hive Mind"
+   },
+   {
+    "item": "Essence of Sunlight",
+    "min": 2,
+    "max": 4,
+    "chance": 0.2,
+    "condition": {
+     "downed": [
+      "wall of flesh"
+     ]
+    },
+    "conditionText": "In Hardmode"
+   },
+   {
+    "item": "Dragonfruit",
+    "min": 1,
+    "max": 1,
+    "chance": 1.0,
+    "condition": {
+     "downed": [
+      "yharon"
+     ],
+     "alive": "wyvern"
+    },
+    "conditionText": "Post-Jungle Dragon, Yharon while a Wyvern is alive"
+   }
+  ],
+  "Terraria/FloatingIslandFishingCrateHard": [
+   {
+    "item": "Aerialite Bar",
+    "min": 1,
+    "max": 3,
+    "chance": 0.1,
+    "condition": {
+     "downedAny": [
+      "perforators",
+      "hive mind"
+     ]
+    },
+    "conditionText": "Post-The Perforators / The Hive Mind"
+   },
+   {
+    "item": "Essence of Sunlight",
+    "min": 2,
+    "max": 4,
+    "chance": 0.2,
+    "condition": {
+     "downed": [
+      "wall of flesh"
+     ]
+    },
+    "conditionText": "In Hardmode"
+   },
+   {
+    "item": "Dragonfruit",
+    "min": 1,
+    "max": 1,
+    "chance": 1.0,
+    "condition": {
+     "downed": [
+      "yharon"
+     ],
+     "alive": "wyvern"
+    },
+    "conditionText": "Post-Jungle Dragon, Yharon while a Wyvern is alive"
+   }
+  ],
+  "Terraria/DungeonFishingCrate": [
+   {
+    "item": "Ectoplasm",
+    "min": 1,
+    "max": 5,
+    "chance": 0.1,
+    "condition": {
+     "downed": [
+      "plantera"
+     ]
+    },
+    "conditionText": "Post-Plantera"
+   },
+   {
+    "item": "Phantoplasm",
+    "min": 1,
+    "max": 5,
+    "chance": 0.1,
+    "condition": {
+     "downed": [
+      "polterghast"
+     ]
+    },
+    "conditionText": "Post-Polterghast"
+   }
+  ],
+  "Terraria/DungeonFishingCrateHard": [
+   {
+    "item": "Ectoplasm",
+    "min": 1,
+    "max": 5,
+    "chance": 0.1,
+    "condition": {
+     "downed": [
+      "plantera"
+     ]
+    },
+    "conditionText": "Post-Plantera"
+   },
+   {
+    "item": "Phantoplasm",
+    "min": 1,
+    "max": 5,
+    "chance": 0.1,
+    "condition": {
+     "downed": [
+      "polterghast"
+     ]
+    },
+    "conditionText": "Post-Polterghast"
+   }
+  ],
+  "CalamityMod/MonolithCrate": [
+   {
+    "item": "Fallen Star",
+    "min": 5,
+    "max": 10,
+    "chance": 1.0
+   },
+   {
+    "item": "Stardust",
+    "min": 5,
+    "max": 10,
+    "chance": 1.0
+   },
+   {
+    "item": "Aureus Cell",
+    "min": 2,
+    "max": 5,
+    "chance": 0.2,
+    "condition": {
+     "downed": [
+      "astrum aureus"
+     ]
+    },
+    "conditionText": "Post-Astrum Aureus"
+   },
+   {
+    "item": "Astral Ore",
+    "min": 10,
+    "max": 20,
+    "chance": 0.2,
+    "condition": {
+     "downed": [
+      "astrum deus"
+     ]
+    },
+    "conditionText": "Post-Astrum Deus"
+   },
+   {
+    "item": "Meteorite",
+    "min": 10,
+    "max": 20,
+    "chance": 0.2
+   },
+   {
+    "item": "Astral Bar",
+    "min": 1,
+    "max": 3,
+    "chance": 0.1,
+    "condition": {
+     "downed": [
+      "astrum deus"
+     ]
+    },
+    "conditionText": "Post-Astrum Deus"
+   },
+   {
+    "item": "Meteorite Bar",
+    "min": 1,
+    "max": 3,
+    "chance": 0.1
+   },
+   {
+    "item": "Meld Blob",
+    "min": 5,
+    "max": 10,
+    "chance": 0.25,
+    "condition": {
+     "downed": [
+      "astrum deus"
+     ]
+    },
+    "conditionText": "Post-Astrum Deus"
+   },
+   {
+    "item": "Stellar Knife",
+    "min": 1,
+    "max": 1,
+    "chance": 0.1,
+    "condition": {
+     "downed": [
+      "astrum aureus"
+     ]
+    },
+    "conditionText": "Post-Astrum Aureus",
+    "group": 1
+   },
+   {
+    "item": "Astralachnea Staff",
+    "min": 1,
+    "max": 1,
+    "chance": 0.1,
+    "condition": {
+     "downed": [
+      "astrum aureus"
+     ]
+    },
+    "conditionText": "Post-Astrum Aureus",
+    "group": 1
+   },
+   {
+    "item": "Titan Arm",
+    "min": 1,
+    "max": 1,
+    "chance": 0.1,
+    "condition": {
+     "downed": [
+      "astrum aureus"
+     ]
+    },
+    "conditionText": "Post-Astrum Aureus",
+    "group": 1
+   },
+   {
+    "item": "Hive Pod",
+    "min": 1,
+    "max": 1,
+    "chance": 0.1,
+    "condition": {
+     "downed": [
+      "astrum aureus"
+     ]
+    },
+    "conditionText": "Post-Astrum Aureus",
+    "group": 1
+   },
+   {
+    "item": "Astral Scythe",
+    "min": 1,
+    "max": 1,
+    "chance": 0.1,
+    "condition": {
+     "downed": [
+      "astrum aureus"
+     ]
+    },
+    "conditionText": "Post-Astrum Aureus",
+    "group": 1
+   },
+   {
+    "item": "Stellar Cannon",
+    "min": 1,
+    "max": 1,
+    "chance": 0.1,
+    "condition": {
+     "downed": [
+      "astrum aureus"
+     ]
+    },
+    "conditionText": "Post-Astrum Aureus",
+    "group": 1
+   },
+   {
+    "item": "Starbuster Core",
+    "min": 1,
+    "max": 1,
+    "chance": 0.1,
+    "condition": {
+     "downed": [
+      "astrum aureus"
+     ]
+    },
+    "conditionText": "Post-Astrum Aureus",
+    "group": 1
+   },
+   {
+    "item": "Obsidian Skin Potion",
+    "min": 1,
+    "max": 3,
+    "chance": 0.1
+   },
+   {
+    "item": "Swiftness Potion",
+    "min": 1,
+    "max": 3,
+    "chance": 0.1
+   },
+   {
+    "item": "Ironskin Potion",
+    "min": 1,
+    "max": 3,
+    "chance": 0.1
+   },
+   {
+    "item": "Night Owl Potion",
+    "min": 1,
+    "max": 3,
+    "chance": 0.1
+   },
+   {
+    "item": "Shine Potion",
+    "min": 1,
+    "max": 3,
+    "chance": 0.1
+   },
+   {
+    "item": "Mining Potion",
+    "min": 1,
+    "max": 3,
+    "chance": 0.1
+   },
+   {
+    "item": "Heartreach Potion",
+    "min": 1,
+    "max": 3,
+    "chance": 0.1
+   },
+   {
+    "item": "Dangersense Potion",
+    "min": 1,
+    "max": 3,
+    "chance": 0.1
+   },
+   {
+    "item": "Gravity Normalizer Potion",
+    "min": 1,
+    "max": 3,
+    "chance": 0.25,
+    "condition": {
+     "downed": [
+      "astrum aureus"
+     ]
+    },
+    "conditionText": "Post-Astrum Aureus"
+   },
+   {
+    "item": "Astral Injection",
+    "min": 1,
+    "max": 3,
+    "chance": 0.25,
+    "condition": {
+     "downed": [
+      "astrum aureus"
+     ]
+    },
+    "conditionText": "Post-Astrum Aureus"
+   },
+   {
+    "item": "Healing Potion",
+    "min": 2,
+    "max": 5,
+    "chance": 0.5
+   },
+   {
+    "item": "Mana Potion",
+    "min": 2,
+    "max": 5,
+    "chance": 0.5
+   },
+   {
+    "item": "Firefly",
+    "min": 1,
+    "max": 3,
+    "chance": 0.3333
+   },
+   {
+    "item": "Enchanted Nightcrawler",
+    "min": 1,
+    "max": 3,
+    "chance": 0.2
+   },
+   {
+    "item": "Twinkler",
+    "min": 1,
+    "max": 3,
+    "chance": 0.2
+   },
+   {
+    "item": "Arcturus Astroidean",
+    "min": 1,
+    "max": 3,
+    "chance": 0.2
+   },
+   {
+    "item": "Astrophage",
+    "min": 1,
+    "max": 1,
+    "chance": 0.1
+   },
+   {
+    "item": "Silver Coin",
+    "min": 10,
+    "max": 90,
+    "chance": 1.0
+   },
+   {
+    "item": "Gold Coin",
+    "min": 1,
+    "max": 5,
+    "chance": 0.5
+   }
+  ],
+  "CalamityMod/AstralCrate": [
+   {
+    "item": "Fallen Star",
+    "min": 5,
+    "max": 10,
+    "chance": 1.0
+   },
+   {
+    "item": "Stardust",
+    "min": 5,
+    "max": 10,
+    "chance": 1.0
+   },
+   {
+    "item": "Aureus Cell",
+    "min": 2,
+    "max": 5,
+    "chance": 0.2,
+    "condition": {
+     "downed": [
+      "astrum aureus"
+     ]
+    },
+    "conditionText": "Post-Astrum Aureus"
+   },
+   {
+    "item": "Astral Ore",
+    "min": 10,
+    "max": 20,
+    "chance": 0.2,
+    "condition": {
+     "downed": [
+      "astrum deus"
+     ]
+    },
+    "conditionText": "Post-Astrum Deus"
+   },
+   {
+    "item": "Meteorite",
+    "min": 10,
+    "max": 20,
+    "chance": 0.2
+   },
+   {
+    "item": "Astral Bar",
+    "min": 1,
+    "max": 3,
+    "chance": 0.1,
+    "condition": {
+     "downed": [
+      "astrum deus"
+     ]
+    },
+    "conditionText": "Post-Astrum Deus"
+   },
+   {
+    "item": "Meteorite Bar",
+    "min": 1,
+    "max": 3,
+    "chance": 0.1
+   },
+   {
+    "item": "Meld Blob",
+    "min": 5,
+    "max": 10,
+    "chance": 0.25,
+    "condition": {
+     "downed": [
+      "astrum deus"
+     ]
+    },
+    "conditionText": "Post-Astrum Deus"
+   },
+   {
+    "item": "Stellar Knife",
+    "min": 1,
+    "max": 1,
+    "chance": 0.1,
+    "condition": {
+     "downed": [
+      "astrum aureus"
+     ]
+    },
+    "conditionText": "Post-Astrum Aureus",
+    "group": 1
+   },
+   {
+    "item": "Astralachnea Staff",
+    "min": 1,
+    "max": 1,
+    "chance": 0.1,
+    "condition": {
+     "downed": [
+      "astrum aureus"
+     ]
+    },
+    "conditionText": "Post-Astrum Aureus",
+    "group": 1
+   },
+   {
+    "item": "Titan Arm",
+    "min": 1,
+    "max": 1,
+    "chance": 0.1,
+    "condition": {
+     "downed": [
+      "astrum aureus"
+     ]
+    },
+    "conditionText": "Post-Astrum Aureus",
+    "group": 1
+   },
+   {
+    "item": "Hive Pod",
+    "min": 1,
+    "max": 1,
+    "chance": 0.1,
+    "condition": {
+     "downed": [
+      "astrum aureus"
+     ]
+    },
+    "conditionText": "Post-Astrum Aureus",
+    "group": 1
+   },
+   {
+    "item": "Astral Scythe",
+    "min": 1,
+    "max": 1,
+    "chance": 0.1,
+    "condition": {
+     "downed": [
+      "astrum aureus"
+     ]
+    },
+    "conditionText": "Post-Astrum Aureus",
+    "group": 1
+   },
+   {
+    "item": "Stellar Cannon",
+    "min": 1,
+    "max": 1,
+    "chance": 0.1,
+    "condition": {
+     "downed": [
+      "astrum aureus"
+     ]
+    },
+    "conditionText": "Post-Astrum Aureus",
+    "group": 1
+   },
+   {
+    "item": "Starbuster Core",
+    "min": 1,
+    "max": 1,
+    "chance": 0.1,
+    "condition": {
+     "downed": [
+      "astrum aureus"
+     ]
+    },
+    "conditionText": "Post-Astrum Aureus",
+    "group": 1
+   },
+   {
+    "item": "Obsidian Skin Potion",
+    "min": 1,
+    "max": 3,
+    "chance": 0.1
+   },
+   {
+    "item": "Swiftness Potion",
+    "min": 1,
+    "max": 3,
+    "chance": 0.1
+   },
+   {
+    "item": "Ironskin Potion",
+    "min": 1,
+    "max": 3,
+    "chance": 0.1
+   },
+   {
+    "item": "Night Owl Potion",
+    "min": 1,
+    "max": 3,
+    "chance": 0.1
+   },
+   {
+    "item": "Shine Potion",
+    "min": 1,
+    "max": 3,
+    "chance": 0.1
+   },
+   {
+    "item": "Mining Potion",
+    "min": 1,
+    "max": 3,
+    "chance": 0.1
+   },
+   {
+    "item": "Heartreach Potion",
+    "min": 1,
+    "max": 3,
+    "chance": 0.1
+   },
+   {
+    "item": "Dangersense Potion",
+    "min": 1,
+    "max": 3,
+    "chance": 0.1
+   },
+   {
+    "item": "Gravity Normalizer Potion",
+    "min": 1,
+    "max": 3,
+    "chance": 0.25,
+    "condition": {
+     "downed": [
+      "astrum aureus"
+     ]
+    },
+    "conditionText": "Post-Astrum Aureus"
+   },
+   {
+    "item": "Astral Injection",
+    "min": 1,
+    "max": 3,
+    "chance": 0.25,
+    "condition": {
+     "downed": [
+      "astrum aureus"
+     ]
+    },
+    "conditionText": "Post-Astrum Aureus"
+   },
+   {
+    "item": "Healing Potion",
+    "min": 2,
+    "max": 5,
+    "chance": 0.5
+   },
+   {
+    "item": "Mana Potion",
+    "min": 2,
+    "max": 5,
+    "chance": 0.5
+   },
+   {
+    "item": "Firefly",
+    "min": 1,
+    "max": 3,
+    "chance": 0.3333
+   },
+   {
+    "item": "Enchanted Nightcrawler",
+    "min": 1,
+    "max": 3,
+    "chance": 0.2
+   },
+   {
+    "item": "Twinkler",
+    "min": 1,
+    "max": 3,
+    "chance": 0.2
+   },
+   {
+    "item": "Arcturus Astroidean",
+    "min": 1,
+    "max": 3,
+    "chance": 0.2
+   },
+   {
+    "item": "Astrophage",
+    "min": 1,
+    "max": 1,
+    "chance": 0.1
+   },
+   {
+    "item": "Silver Coin",
+    "min": 10,
+    "max": 90,
+    "chance": 1.0
+   },
+   {
+    "item": "Gold Coin",
+    "min": 1,
+    "max": 5,
+    "chance": 0.5
+   }
+  ],
+  "CalamityMod/SlagCrate": [
+   {
+    "item": "Demonic Bone Ash",
+    "min": 1,
+    "max": 4,
+    "chance": 1.0
+   },
+   {
+    "item": "Hellstone Bar",
+    "min": 1,
+    "max": 3,
+    "chance": 0.1
+   },
+   {
+    "item": "Hellstone",
+    "min": 2,
+    "max": 5,
+    "chance": 0.25
+   },
+   {
+    "item": "Obsidian",
+    "min": 2,
+    "max": 5,
+    "chance": 1.0
+   },
+   {
+    "item": "Blighted Lens",
+    "min": 2,
+    "max": 6,
+    "chance": 0.15,
+    "condition": {
+     "downed": [
+      "wall of flesh"
+     ]
+    },
+    "conditionText": "In Hardmode"
+   },
+   {
+    "item": "Essence of Chaos",
+    "min": 5,
+    "max": 15,
+    "chance": 0.5,
+    "condition": {
+     "downed": [
+      "wall of flesh"
+     ]
+    },
+    "conditionText": "In Hardmode"
+   },
+   {
+    "item": "Unholy Core",
+    "min": 5,
+    "max": 15,
+    "chance": 0.5,
+    "condition": {
+     "downed": [
+      "brimstone elemental"
+     ]
+    },
+    "conditionText": "Post-Brimstone Elemental"
+   },
+   {
+    "item": "Bloodstone",
+    "min": 1,
+    "max": 3,
+    "chance": 0.1,
+    "condition": {
+     "downed": [
+      "providence",
+      "polterghast"
+     ]
+    },
+    "conditionText": "Post-Providence, the Profaned Goddess + Polterghast"
+   },
+   {
+    "item": "Obsidian Skin Potion",
+    "min": 1,
+    "max": 3,
+    "chance": 0.1
+   },
+   {
+    "item": "Swiftness Potion",
+    "min": 1,
+    "max": 3,
+    "chance": 0.1
+   },
+   {
+    "item": "Ironskin Potion",
+    "min": 1,
+    "max": 3,
+    "chance": 0.1
+   },
+   {
+    "item": "Night Owl Potion",
+    "min": 1,
+    "max": 3,
+    "chance": 0.1
+   },
+   {
+    "item": "Shine Potion",
+    "min": 1,
+    "max": 3,
+    "chance": 0.1
+   },
+   {
+    "item": "Mining Potion",
+    "min": 1,
+    "max": 3,
+    "chance": 0.1
+   },
+   {
+    "item": "Heartreach Potion",
+    "min": 1,
+    "max": 3,
+    "chance": 0.1
+   },
+   {
+    "item": "Inferno Potion",
+    "min": 1,
+    "max": 3,
+    "chance": 0.1
+   },
+   {
+    "item": "Dangersense Potion",
+    "min": 1,
+    "max": 3,
+    "chance": 0.1
+   },
+   {
+    "item": "Lesser Healing Potion",
+    "min": 2,
+    "max": 5,
+    "chance": 0.5
+   },
+   {
+    "item": "Lesser Mana Potion",
+    "min": 2,
+    "max": 5,
+    "chance": 0.5
+   },
+   {
+    "item": "Apprentice Bait",
+    "min": 2,
+    "max": 3,
+    "chance": 0.3333
+   },
+   {
+    "item": "Journeyman Bait",
+    "min": 1,
+    "max": 3,
+    "chance": 0.2
+   },
+   {
+    "item": "Master Bait",
+    "min": 1,
+    "max": 2,
+    "chance": 0.1
+   },
+   {
+    "item": "Silver Coin",
+    "min": 10,
+    "max": 90,
+    "chance": 1.0
+   },
+   {
+    "item": "Gold Coin",
+    "min": 1,
+    "max": 5,
+    "chance": 0.5
+   }
+  ],
+  "CalamityMod/BrimstoneCrate": [
+   {
+    "item": "Demonic Bone Ash",
+    "min": 1,
+    "max": 4,
+    "chance": 1.0
+   },
+   {
+    "item": "Hellstone Bar",
+    "min": 1,
+    "max": 3,
+    "chance": 0.1
+   },
+   {
+    "item": "Hellstone",
+    "min": 2,
+    "max": 5,
+    "chance": 0.25
+   },
+   {
+    "item": "Obsidian",
+    "min": 2,
+    "max": 5,
+    "chance": 1.0
+   },
+   {
+    "item": "Blighted Lens",
+    "min": 2,
+    "max": 6,
+    "chance": 0.15,
+    "condition": {
+     "downed": [
+      "wall of flesh"
+     ]
+    },
+    "conditionText": "In Hardmode"
+   },
+   {
+    "item": "Essence of Chaos",
+    "min": 5,
+    "max": 15,
+    "chance": 0.5,
+    "condition": {
+     "downed": [
+      "wall of flesh"
+     ]
+    },
+    "conditionText": "In Hardmode"
+   },
+   {
+    "item": "Unholy Core",
+    "min": 5,
+    "max": 15,
+    "chance": 0.5,
+    "condition": {
+     "downed": [
+      "brimstone elemental"
+     ]
+    },
+    "conditionText": "Post-Brimstone Elemental"
+   },
+   {
+    "item": "Bloodstone",
+    "min": 1,
+    "max": 3,
+    "chance": 0.1,
+    "condition": {
+     "downed": [
+      "providence",
+      "polterghast"
+     ]
+    },
+    "conditionText": "Post-Providence, the Profaned Goddess + Polterghast"
+   },
+   {
+    "item": "Obsidian Skin Potion",
+    "min": 1,
+    "max": 3,
+    "chance": 0.1
+   },
+   {
+    "item": "Swiftness Potion",
+    "min": 1,
+    "max": 3,
+    "chance": 0.1
+   },
+   {
+    "item": "Ironskin Potion",
+    "min": 1,
+    "max": 3,
+    "chance": 0.1
+   },
+   {
+    "item": "Night Owl Potion",
+    "min": 1,
+    "max": 3,
+    "chance": 0.1
+   },
+   {
+    "item": "Shine Potion",
+    "min": 1,
+    "max": 3,
+    "chance": 0.1
+   },
+   {
+    "item": "Mining Potion",
+    "min": 1,
+    "max": 3,
+    "chance": 0.1
+   },
+   {
+    "item": "Heartreach Potion",
+    "min": 1,
+    "max": 3,
+    "chance": 0.1
+   },
+   {
+    "item": "Inferno Potion",
+    "min": 1,
+    "max": 3,
+    "chance": 0.1
+   },
+   {
+    "item": "Dangersense Potion",
+    "min": 1,
+    "max": 3,
+    "chance": 0.1
+   },
+   {
+    "item": "Lesser Healing Potion",
+    "min": 2,
+    "max": 5,
+    "chance": 0.5
+   },
+   {
+    "item": "Lesser Mana Potion",
+    "min": 2,
+    "max": 5,
+    "chance": 0.5
+   },
+   {
+    "item": "Apprentice Bait",
+    "min": 2,
+    "max": 3,
+    "chance": 0.3333
+   },
+   {
+    "item": "Journeyman Bait",
+    "min": 1,
+    "max": 3,
+    "chance": 0.2
+   },
+   {
+    "item": "Master Bait",
+    "min": 1,
+    "max": 2,
+    "chance": 0.1
+   },
+   {
+    "item": "Silver Coin",
+    "min": 10,
+    "max": 90,
+    "chance": 1.0
+   },
+   {
+    "item": "Gold Coin",
+    "min": 1,
+    "max": 5,
+    "chance": 0.5
+   }
+  ],
+  "CalamityMod/EutrophicCrate": [
+   {
+    "item": "Navystone",
+    "min": 10,
+    "max": 30,
+    "chance": 1.0
+   },
+   {
+    "item": "Eutrophic Sand",
+    "min": 10,
+    "max": 30,
+    "chance": 1.0
+   },
+   {
+    "item": "Prism Shard",
+    "min": 5,
+    "max": 10,
+    "chance": 1.0,
+    "condition": {
+     "downed": [
+      "desert scourge"
+     ]
+    },
+    "conditionText": "Post-Desert Scourge"
+   },
+   {
+    "item": "Sea Prism",
+    "min": 2,
+    "max": 5,
+    "chance": 0.2,
+    "condition": {
+     "downed": [
+      "desert scourge"
+     ]
+    },
+    "conditionText": "Post-Desert Scourge"
+   },
+   {
+    "item": "Mollusk Husk",
+    "min": 2,
+    "max": 5,
+    "chance": 0.12,
+    "condition": {
+     "downed": [
+      "wall of flesh"
+     ]
+    },
+    "conditionText": "In Hardmode"
+   },
+   {
+    "item": "Ashes of the Sunken Sea",
+    "min": 1,
+    "max": 1,
+    "chance": 0.05,
+    "condition": {
+     "downed": [
+      "wall of flesh"
+     ]
+    },
+    "conditionText": "In Hardmode"
+   },
+   {
+    "item": "Poseidon",
+    "min": 1,
+    "max": 1,
+    "chance": 0.07,
+    "condition": {
+     "downed": [
+      "giant clam"
+     ]
+    },
+    "conditionText": "Post-HM Giant Clam",
+    "group": 1
+   },
+   {
+    "item": "Clamor Rifle",
+    "min": 1,
+    "max": 1,
+    "chance": 0.07,
+    "condition": {
+     "downed": [
+      "giant clam"
+     ]
+    },
+    "conditionText": "Post-HM Giant Clam",
+    "group": 1
+   },
+   {
+    "item": "Shellfish Staff",
+    "min": 1,
+    "max": 1,
+    "chance": 0.07,
+    "condition": {
+     "downed": [
+      "giant clam"
+     ]
+    },
+    "conditionText": "Post-HM Giant Clam",
+    "group": 1
+   },
+   {
+    "item": "Clam Crusher",
+    "min": 1,
+    "max": 1,
+    "chance": 0.07,
+    "condition": {
+     "downed": [
+      "giant clam"
+     ]
+    },
+    "conditionText": "Post-HM Giant Clam",
+    "group": 1
+   },
+   {
+    "item": "Obsidian Skin Potion",
+    "min": 1,
+    "max": 3,
+    "chance": 0.1
+   },
+   {
+    "item": "Swiftness Potion",
+    "min": 1,
+    "max": 3,
+    "chance": 0.1
+   },
+   {
+    "item": "Ironskin Potion",
+    "min": 1,
+    "max": 3,
+    "chance": 0.1
+   },
+   {
+    "item": "Night Owl Potion",
+    "min": 1,
+    "max": 3,
+    "chance": 0.1
+   },
+   {
+    "item": "Shine Potion",
+    "min": 1,
+    "max": 3,
+    "chance": 0.1
+   },
+   {
+    "item": "Mining Potion",
+    "min": 1,
+    "max": 3,
+    "chance": 0.1
+   },
+   {
+    "item": "Heartreach Potion",
+    "min": 1,
+    "max": 3,
+    "chance": 0.1
+   },
+   {
+    "item": "Dangersense Potion",
+    "min": 1,
+    "max": 3,
+    "chance": 0.1
+   },
+   {
+    "item": "Lesser Healing Potion",
+    "min": 2,
+    "max": 5,
+    "chance": 0.5
+   },
+   {
+    "item": "Lesser Mana Potion",
+    "min": 2,
+    "max": 5,
+    "chance": 0.5
+   },
+   {
+    "item": "Apprentice Bait",
+    "min": 2,
+    "max": 3,
+    "chance": 0.3333
+   },
+   {
+    "item": "Journeyman Bait",
+    "min": 1,
+    "max": 3,
+    "chance": 0.2
+   },
+   {
+    "item": "Sea Minnow",
+    "min": 1,
+    "max": 3,
+    "chance": 0.2
+   },
+   {
+    "item": "Master Bait",
+    "min": 1,
+    "max": 2,
+    "chance": 0.1
+   },
+   {
+    "item": "Silver Coin",
+    "min": 10,
+    "max": 90,
+    "chance": 1.0
+   },
+   {
+    "item": "Gold Coin",
+    "min": 1,
+    "max": 5,
+    "chance": 0.5
+   }
+  ],
+  "CalamityMod/PrismCrate": [
+   {
+    "item": "Navystone",
+    "min": 10,
+    "max": 30,
+    "chance": 1.0
+   },
+   {
+    "item": "Eutrophic Sand",
+    "min": 10,
+    "max": 30,
+    "chance": 1.0
+   },
+   {
+    "item": "Prism Shard",
+    "min": 5,
+    "max": 10,
+    "chance": 1.0,
+    "condition": {
+     "downed": [
+      "desert scourge"
+     ]
+    },
+    "conditionText": "Post-Desert Scourge"
+   },
+   {
+    "item": "Sea Prism",
+    "min": 2,
+    "max": 5,
+    "chance": 0.2,
+    "condition": {
+     "downed": [
+      "desert scourge"
+     ]
+    },
+    "conditionText": "Post-Desert Scourge"
+   },
+   {
+    "item": "Mollusk Husk",
+    "min": 2,
+    "max": 5,
+    "chance": 0.12,
+    "condition": {
+     "downed": [
+      "wall of flesh"
+     ]
+    },
+    "conditionText": "In Hardmode"
+   },
+   {
+    "item": "Ashes of the Sunken Sea",
+    "min": 1,
+    "max": 1,
+    "chance": 0.05,
+    "condition": {
+     "downed": [
+      "wall of flesh"
+     ]
+    },
+    "conditionText": "In Hardmode"
+   },
+   {
+    "item": "Poseidon",
+    "min": 1,
+    "max": 1,
+    "chance": 0.07,
+    "condition": {
+     "downed": [
+      "giant clam"
+     ]
+    },
+    "conditionText": "Post-HM Giant Clam",
+    "group": 1
+   },
+   {
+    "item": "Clamor Rifle",
+    "min": 1,
+    "max": 1,
+    "chance": 0.07,
+    "condition": {
+     "downed": [
+      "giant clam"
+     ]
+    },
+    "conditionText": "Post-HM Giant Clam",
+    "group": 1
+   },
+   {
+    "item": "Shellfish Staff",
+    "min": 1,
+    "max": 1,
+    "chance": 0.07,
+    "condition": {
+     "downed": [
+      "giant clam"
+     ]
+    },
+    "conditionText": "Post-HM Giant Clam",
+    "group": 1
+   },
+   {
+    "item": "Clam Crusher",
+    "min": 1,
+    "max": 1,
+    "chance": 0.07,
+    "condition": {
+     "downed": [
+      "giant clam"
+     ]
+    },
+    "conditionText": "Post-HM Giant Clam",
+    "group": 1
+   },
+   {
+    "item": "Obsidian Skin Potion",
+    "min": 1,
+    "max": 3,
+    "chance": 0.1
+   },
+   {
+    "item": "Swiftness Potion",
+    "min": 1,
+    "max": 3,
+    "chance": 0.1
+   },
+   {
+    "item": "Ironskin Potion",
+    "min": 1,
+    "max": 3,
+    "chance": 0.1
+   },
+   {
+    "item": "Night Owl Potion",
+    "min": 1,
+    "max": 3,
+    "chance": 0.1
+   },
+   {
+    "item": "Shine Potion",
+    "min": 1,
+    "max": 3,
+    "chance": 0.1
+   },
+   {
+    "item": "Mining Potion",
+    "min": 1,
+    "max": 3,
+    "chance": 0.1
+   },
+   {
+    "item": "Heartreach Potion",
+    "min": 1,
+    "max": 3,
+    "chance": 0.1
+   },
+   {
+    "item": "Dangersense Potion",
+    "min": 1,
+    "max": 3,
+    "chance": 0.1
+   },
+   {
+    "item": "Lesser Healing Potion",
+    "min": 2,
+    "max": 5,
+    "chance": 0.5
+   },
+   {
+    "item": "Lesser Mana Potion",
+    "min": 2,
+    "max": 5,
+    "chance": 0.5
+   },
+   {
+    "item": "Apprentice Bait",
+    "min": 2,
+    "max": 3,
+    "chance": 0.3333
+   },
+   {
+    "item": "Journeyman Bait",
+    "min": 1,
+    "max": 3,
+    "chance": 0.2
+   },
+   {
+    "item": "Sea Minnow",
+    "min": 1,
+    "max": 3,
+    "chance": 0.2
+   },
+   {
+    "item": "Master Bait",
+    "min": 1,
+    "max": 2,
+    "chance": 0.1
+   },
+   {
+    "item": "Silver Coin",
+    "min": 10,
+    "max": 90,
+    "chance": 1.0
+   },
+   {
+    "item": "Gold Coin",
+    "min": 1,
+    "max": 5,
+    "chance": 0.5
+   }
+  ],
+  "CalamityMod/SulphurousCrate": [
+   {
+    "item": "Acidwood",
+    "min": 5,
+    "max": 10,
+    "chance": 1.0
+   },
+   {
+    "item": "Sulphurous Sand",
+    "min": 5,
+    "max": 10,
+    "chance": 1.0
+   },
+   {
+    "item": "Sulphurous Sandstone",
+    "min": 5,
+    "max": 10,
+    "chance": 1.0
+   },
+   {
+    "item": "Hardened Sulphurous Sandstone",
+    "min": 5,
+    "max": 10,
+    "chance": 1.0
+   },
+   {
+    "item": "Sulphuric Scale",
+    "min": 1,
+    "max": 3,
+    "chance": 0.1,
+    "condition": {
+     "downed": [
+      "acid rain 1"
+     ]
+    },
+    "conditionText": "Post-T1 Acid Rain"
+   },
+   {
+    "item": "Corroded Fossil",
+    "min": 1,
+    "max": 3,
+    "chance": 0.1,
+    "condition": {
+     "downed": [
+      "acid rain 2"
+     ]
+    },
+    "conditionText": "Post-T2 Acid Rain"
+   },
+   {
+    "item": "Depth Cells",
+    "min": 2,
+    "max": 5,
+    "chance": 0.2,
+    "condition": {
+     "downed": [
+      "calamitas"
+     ]
+    },
+    "conditionText": "Post-Calamitas"
+   },
+   {
+    "item": "Lumenyl",
+    "min": 2,
+    "max": 5,
+    "chance": 0.2,
+    "condition": {
+     "downed": [
+      "calamitas"
+     ]
+    },
+    "conditionText": "Post-Calamitas"
+   },
+   {
+    "item": "Planty Mush",
+    "min": 2,
+    "max": 5,
+    "chance": 0.2,
+    "condition": {
+     "downed": [
+      "calamitas"
+     ]
+    },
+    "conditionText": "Post-Calamitas"
+   },
+   {
+    "item": "Tenebris",
+    "min": 2,
+    "max": 5,
+    "chance": 0.2,
+    "condition": {
+     "downed": [
+      "calamitas"
+     ]
+    },
+    "conditionText": "Post-Calamitas"
+   },
+   {
+    "item": "Scoria Bar",
+    "min": 1,
+    "max": 3,
+    "chance": 0.1,
+    "condition": {
+     "downed": [
+      "golem"
+     ]
+    },
+    "conditionText": "Post-Golem"
+   },
+   {
+    "item": "Reaper Tooth",
+    "min": 1,
+    "max": 3,
+    "chance": 0.1,
+    "condition": {
+     "downed": [
+      "polterghast"
+     ]
+    },
+    "conditionText": "Post-Polterghast"
+   },
+   {
+    "item": "Strange Orb",
+    "min": 1,
+    "max": 1,
+    "chance": 0.25,
+    "condition": {
+     "downedAny": [
+      "slime god",
+      "wall of flesh"
+     ]
+    },
+    "conditionText": "Post-The Slime God / Wall of Flesh",
+    "group": 1
+   },
+   {
+    "item": "Depths Charm",
+    "min": 1,
+    "max": 1,
+    "chance": 0.25,
+    "condition": {
+     "downedAny": [
+      "slime god",
+      "wall of flesh"
+     ]
+    },
+    "conditionText": "Post-The Slime God / Wall of Flesh",
+    "group": 1
+   },
+   {
+    "item": "Iron Boots",
+    "min": 1,
+    "max": 1,
+    "chance": 0.25,
+    "condition": {
+     "downedAny": [
+      "slime god",
+      "wall of flesh"
+     ]
+    },
+    "conditionText": "Post-The Slime God / Wall of Flesh",
+    "group": 1
+   },
+   {
+    "item": "Anechoic Plating",
+    "min": 1,
+    "max": 1,
+    "chance": 0.25,
+    "condition": {
+     "downedAny": [
+      "slime god",
+      "wall of flesh"
+     ]
+    },
+    "conditionText": "Post-The Slime God / Wall of Flesh",
+    "group": 1
+   },
+   {
+    "item": "Archerfish",
+    "min": 1,
+    "max": 1,
+    "chance": 0.1,
+    "condition": {
+     "downedAny": [
+      "slime god",
+      "wall of flesh"
+     ]
+    },
+    "conditionText": "Post-The Slime God / Wall of Flesh",
+    "group": 2
+   },
+   {
+    "item": "Ball O' Fugu",
+    "min": 1,
+    "max": 1,
+    "chance": 0.1,
+    "condition": {
+     "downedAny": [
+      "slime god",
+      "wall of flesh"
+     ]
+    },
+    "conditionText": "Post-The Slime God / Wall of Flesh",
+    "group": 2
+   },
+   {
+    "item": "Herring Staff",
+    "min": 1,
+    "max": 1,
+    "chance": 0.1,
+    "condition": {
+     "downedAny": [
+      "slime god",
+      "wall of flesh"
+     ]
+    },
+    "conditionText": "Post-The Slime God / Wall of Flesh",
+    "group": 2
+   },
+   {
+    "item": "Lionfish",
+    "min": 1,
+    "max": 1,
+    "chance": 0.1,
+    "condition": {
+     "downedAny": [
+      "slime god",
+      "wall of flesh"
+     ]
+    },
+    "conditionText": "Post-The Slime God / Wall of Flesh",
+    "group": 2
+   },
+   {
+    "item": "Black Anurian",
+    "min": 1,
+    "max": 1,
+    "chance": 0.1,
+    "condition": {
+     "downedAny": [
+      "slime god",
+      "wall of flesh"
+     ]
+    },
+    "conditionText": "Post-The Slime God / Wall of Flesh",
+    "group": 2
+   },
+   {
+    "item": "Skyfin Bombers",
+    "min": 1,
+    "max": 1,
+    "chance": 0.1,
+    "condition": {
+     "downed": [
+      "acid rain 2"
+     ]
+    },
+    "conditionText": "Post-T2 Acid Rain",
+    "group": 3
+   },
+   {
+    "item": "Nuclear Rod",
+    "min": 1,
+    "max": 1,
+    "chance": 0.1,
+    "condition": {
+     "downed": [
+      "acid rain 2"
+     ]
+    },
+    "conditionText": "Post-T2 Acid Rain",
+    "group": 3
+   },
+   {
+    "item": "Sulphurous Grabber",
+    "min": 1,
+    "max": 1,
+    "chance": 0.1,
+    "condition": {
+     "downed": [
+      "acid rain 2"
+     ]
+    },
+    "conditionText": "Post-T2 Acid Rain",
+    "group": 3
+   },
+   {
+    "item": "Flak Toxicannon",
+    "min": 1,
+    "max": 1,
+    "chance": 0.1,
+    "condition": {
+     "downed": [
+      "acid rain 2"
+     ]
+    },
+    "conditionText": "Post-T2 Acid Rain",
+    "group": 3
+   },
+   {
+    "item": "Spent Fuel Container",
+    "min": 1,
+    "max": 1,
+    "chance": 0.1,
+    "condition": {
+     "downed": [
+      "acid rain 2"
+     ]
+    },
+    "conditionText": "Post-T2 Acid Rain",
+    "group": 3
+   },
+   {
+    "item": "Slithering Eels",
+    "min": 1,
+    "max": 1,
+    "chance": 0.1,
+    "condition": {
+     "downed": [
+      "acid rain 2"
+     ]
+    },
+    "conditionText": "Post-T2 Acid Rain",
+    "group": 3
+   },
+   {
+    "item": "Belching Saxophone",
+    "min": 1,
+    "max": 1,
+    "chance": 0.1,
+    "condition": {
+     "downed": [
+      "acid rain 2"
+     ]
+    },
+    "conditionText": "Post-T2 Acid Rain",
+    "group": 3
+   },
+   {
+    "item": "Obsidian Skin Potion",
+    "min": 1,
+    "max": 3,
+    "chance": 0.1
+   },
+   {
+    "item": "Swiftness Potion",
+    "min": 1,
+    "max": 3,
+    "chance": 0.1
+   },
+   {
+    "item": "Ironskin Potion",
+    "min": 1,
+    "max": 3,
+    "chance": 0.1
+   },
+   {
+    "item": "Night Owl Potion",
+    "min": 1,
+    "max": 3,
+    "chance": 0.1
+   },
+   {
+    "item": "Shine Potion",
+    "min": 1,
+    "max": 3,
+    "chance": 0.1
+   },
+   {
+    "item": "Mining Potion",
+    "min": 1,
+    "max": 3,
+    "chance": 0.1
+   },
+   {
+    "item": "Heartreach Potion",
+    "min": 1,
+    "max": 3,
+    "chance": 0.1
+   },
+   {
+    "item": "Anechoic Coating",
+    "min": 1,
+    "max": 3,
+    "chance": 0.1
+   },
+   {
+    "item": "Dangersense Potion",
+    "min": 1,
+    "max": 3,
+    "chance": 0.1
+   },
+   {
+    "item": "Lesser Healing Potion",
+    "min": 2,
+    "max": 5,
+    "chance": 0.5
+   },
+   {
+    "item": "Lesser Mana Potion",
+    "min": 2,
+    "max": 5,
+    "chance": 0.5
+   },
+   {
+    "item": "Apprentice Bait",
+    "min": 2,
+    "max": 3,
+    "chance": 0.3333
+   },
+   {
+    "item": "Journeyman Bait",
+    "min": 1,
+    "max": 3,
+    "chance": 0.2
+   },
+   {
+    "item": "Master Bait",
+    "min": 1,
+    "max": 2,
+    "chance": 0.1
+   },
+   {
+    "item": "Silver Coin",
+    "min": 10,
+    "max": 90,
+    "chance": 1.0
+   },
+   {
+    "item": "Gold Coin",
+    "min": 1,
+    "max": 5,
+    "chance": 0.5
+   }
+  ],
+  "CalamityMod/HydrothermalCrate": [
+   {
+    "item": "Acidwood",
+    "min": 5,
+    "max": 10,
+    "chance": 1.0
+   },
+   {
+    "item": "Sulphurous Sand",
+    "min": 5,
+    "max": 10,
+    "chance": 1.0
+   },
+   {
+    "item": "Sulphurous Sandstone",
+    "min": 5,
+    "max": 10,
+    "chance": 1.0
+   },
+   {
+    "item": "Hardened Sulphurous Sandstone",
+    "min": 5,
+    "max": 10,
+    "chance": 1.0
+   },
+   {
+    "item": "Sulphuric Scale",
+    "min": 1,
+    "max": 3,
+    "chance": 0.1,
+    "condition": {
+     "downed": [
+      "acid rain 1"
+     ]
+    },
+    "conditionText": "Post-T1 Acid Rain"
+   },
+   {
+    "item": "Corroded Fossil",
+    "min": 1,
+    "max": 3,
+    "chance": 0.1,
+    "condition": {
+     "downed": [
+      "acid rain 2"
+     ]
+    },
+    "conditionText": "Post-T2 Acid Rain"
+   },
+   {
+    "item": "Depth Cells",
+    "min": 2,
+    "max": 5,
+    "chance": 0.2,
+    "condition": {
+     "downed": [
+      "calamitas"
+     ]
+    },
+    "conditionText": "Post-Calamitas"
+   },
+   {
+    "item": "Lumenyl",
+    "min": 2,
+    "max": 5,
+    "chance": 0.2,
+    "condition": {
+     "downed": [
+      "calamitas"
+     ]
+    },
+    "conditionText": "Post-Calamitas"
+   },
+   {
+    "item": "Planty Mush",
+    "min": 2,
+    "max": 5,
+    "chance": 0.2,
+    "condition": {
+     "downed": [
+      "calamitas"
+     ]
+    },
+    "conditionText": "Post-Calamitas"
+   },
+   {
+    "item": "Tenebris",
+    "min": 2,
+    "max": 5,
+    "chance": 0.2,
+    "condition": {
+     "downed": [
+      "calamitas"
+     ]
+    },
+    "conditionText": "Post-Calamitas"
+   },
+   {
+    "item": "Scoria Bar",
+    "min": 1,
+    "max": 3,
+    "chance": 0.1,
+    "condition": {
+     "downed": [
+      "golem"
+     ]
+    },
+    "conditionText": "Post-Golem"
+   },
+   {
+    "item": "Reaper Tooth",
+    "min": 1,
+    "max": 3,
+    "chance": 0.1,
+    "condition": {
+     "downed": [
+      "polterghast"
+     ]
+    },
+    "conditionText": "Post-Polterghast"
+   },
+   {
+    "item": "Strange Orb",
+    "min": 1,
+    "max": 1,
+    "chance": 0.25,
+    "condition": {
+     "downedAny": [
+      "slime god",
+      "wall of flesh"
+     ]
+    },
+    "conditionText": "Post-The Slime God / Wall of Flesh",
+    "group": 1
+   },
+   {
+    "item": "Depths Charm",
+    "min": 1,
+    "max": 1,
+    "chance": 0.25,
+    "condition": {
+     "downedAny": [
+      "slime god",
+      "wall of flesh"
+     ]
+    },
+    "conditionText": "Post-The Slime God / Wall of Flesh",
+    "group": 1
+   },
+   {
+    "item": "Iron Boots",
+    "min": 1,
+    "max": 1,
+    "chance": 0.25,
+    "condition": {
+     "downedAny": [
+      "slime god",
+      "wall of flesh"
+     ]
+    },
+    "conditionText": "Post-The Slime God / Wall of Flesh",
+    "group": 1
+   },
+   {
+    "item": "Anechoic Plating",
+    "min": 1,
+    "max": 1,
+    "chance": 0.25,
+    "condition": {
+     "downedAny": [
+      "slime god",
+      "wall of flesh"
+     ]
+    },
+    "conditionText": "Post-The Slime God / Wall of Flesh",
+    "group": 1
+   },
+   {
+    "item": "Archerfish",
+    "min": 1,
+    "max": 1,
+    "chance": 0.1,
+    "condition": {
+     "downedAny": [
+      "slime god",
+      "wall of flesh"
+     ]
+    },
+    "conditionText": "Post-The Slime God / Wall of Flesh",
+    "group": 2
+   },
+   {
+    "item": "Ball O' Fugu",
+    "min": 1,
+    "max": 1,
+    "chance": 0.1,
+    "condition": {
+     "downedAny": [
+      "slime god",
+      "wall of flesh"
+     ]
+    },
+    "conditionText": "Post-The Slime God / Wall of Flesh",
+    "group": 2
+   },
+   {
+    "item": "Herring Staff",
+    "min": 1,
+    "max": 1,
+    "chance": 0.1,
+    "condition": {
+     "downedAny": [
+      "slime god",
+      "wall of flesh"
+     ]
+    },
+    "conditionText": "Post-The Slime God / Wall of Flesh",
+    "group": 2
+   },
+   {
+    "item": "Lionfish",
+    "min": 1,
+    "max": 1,
+    "chance": 0.1,
+    "condition": {
+     "downedAny": [
+      "slime god",
+      "wall of flesh"
+     ]
+    },
+    "conditionText": "Post-The Slime God / Wall of Flesh",
+    "group": 2
+   },
+   {
+    "item": "Black Anurian",
+    "min": 1,
+    "max": 1,
+    "chance": 0.1,
+    "condition": {
+     "downedAny": [
+      "slime god",
+      "wall of flesh"
+     ]
+    },
+    "conditionText": "Post-The Slime God / Wall of Flesh",
+    "group": 2
+   },
+   {
+    "item": "Skyfin Bombers",
+    "min": 1,
+    "max": 1,
+    "chance": 0.1,
+    "condition": {
+     "downed": [
+      "acid rain 2"
+     ]
+    },
+    "conditionText": "Post-T2 Acid Rain",
+    "group": 3
+   },
+   {
+    "item": "Nuclear Rod",
+    "min": 1,
+    "max": 1,
+    "chance": 0.1,
+    "condition": {
+     "downed": [
+      "acid rain 2"
+     ]
+    },
+    "conditionText": "Post-T2 Acid Rain",
+    "group": 3
+   },
+   {
+    "item": "Sulphurous Grabber",
+    "min": 1,
+    "max": 1,
+    "chance": 0.1,
+    "condition": {
+     "downed": [
+      "acid rain 2"
+     ]
+    },
+    "conditionText": "Post-T2 Acid Rain",
+    "group": 3
+   },
+   {
+    "item": "Flak Toxicannon",
+    "min": 1,
+    "max": 1,
+    "chance": 0.1,
+    "condition": {
+     "downed": [
+      "acid rain 2"
+     ]
+    },
+    "conditionText": "Post-T2 Acid Rain",
+    "group": 3
+   },
+   {
+    "item": "Spent Fuel Container",
+    "min": 1,
+    "max": 1,
+    "chance": 0.1,
+    "condition": {
+     "downed": [
+      "acid rain 2"
+     ]
+    },
+    "conditionText": "Post-T2 Acid Rain",
+    "group": 3
+   },
+   {
+    "item": "Slithering Eels",
+    "min": 1,
+    "max": 1,
+    "chance": 0.1,
+    "condition": {
+     "downed": [
+      "acid rain 2"
+     ]
+    },
+    "conditionText": "Post-T2 Acid Rain",
+    "group": 3
+   },
+   {
+    "item": "Belching Saxophone",
+    "min": 1,
+    "max": 1,
+    "chance": 0.1,
+    "condition": {
+     "downed": [
+      "acid rain 2"
+     ]
+    },
+    "conditionText": "Post-T2 Acid Rain",
+    "group": 3
+   },
+   {
+    "item": "Obsidian Skin Potion",
+    "min": 1,
+    "max": 3,
+    "chance": 0.1
+   },
+   {
+    "item": "Swiftness Potion",
+    "min": 1,
+    "max": 3,
+    "chance": 0.1
+   },
+   {
+    "item": "Ironskin Potion",
+    "min": 1,
+    "max": 3,
+    "chance": 0.1
+   },
+   {
+    "item": "Night Owl Potion",
+    "min": 1,
+    "max": 3,
+    "chance": 0.1
+   },
+   {
+    "item": "Shine Potion",
+    "min": 1,
+    "max": 3,
+    "chance": 0.1
+   },
+   {
+    "item": "Mining Potion",
+    "min": 1,
+    "max": 3,
+    "chance": 0.1
+   },
+   {
+    "item": "Heartreach Potion",
+    "min": 1,
+    "max": 3,
+    "chance": 0.1
+   },
+   {
+    "item": "Anechoic Coating",
+    "min": 1,
+    "max": 3,
+    "chance": 0.1
+   },
+   {
+    "item": "Dangersense Potion",
+    "min": 1,
+    "max": 3,
+    "chance": 0.1
+   },
+   {
+    "item": "Lesser Healing Potion",
+    "min": 2,
+    "max": 5,
+    "chance": 0.5
+   },
+   {
+    "item": "Lesser Mana Potion",
+    "min": 2,
+    "max": 5,
+    "chance": 0.5
+   },
+   {
+    "item": "Apprentice Bait",
+    "min": 2,
+    "max": 3,
+    "chance": 0.3333
+   },
+   {
+    "item": "Journeyman Bait",
+    "min": 1,
+    "max": 3,
+    "chance": 0.2
+   },
+   {
+    "item": "Master Bait",
+    "min": 1,
+    "max": 2,
+    "chance": 0.1
+   },
+   {
+    "item": "Silver Coin",
+    "min": 10,
+    "max": 90,
+    "chance": 1.0
+   },
+   {
+    "item": "Gold Coin",
+    "min": 1,
+    "max": 5,
+    "chance": 0.5
+   }
+  ]
+ },
  "aliases": {
   "Providence, the Profaned Goddess": [
    "A Profaned Guardian",
@@ -19265,6 +21991,7 @@
   "Ravager Mask": "Meatmetal Sans Mask",
   "Robes of Calamity": "Set of Calamity",
   "Schematic": "Schematic (Sunken Sea)",
+  "Scoria Bar": "Abyss Bar",
   "Scoria Ore": "Abyss Ore",
   "Signus Mask": "Boss Masks",
   "Signus Trophy": "Trophies",
@@ -19318,6 +22045,7 @@
   "Treasure Coffer": "Treasure Bag",
   "Treasure Crate": "Treasure Bag",
   "Treasure Pod (Astrageldon )": "Treasure Bag",
+  "Uelibloom Bar": "Tarragon Bar",
   "Vacuillium Ore": "Apocalyptic Ore",
   "Vertebrae": "Vertebra",
   "Victory Shard": "Conquest Fragment",

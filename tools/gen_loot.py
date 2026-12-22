@@ -20,6 +20,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from wiki_index import ROOT, OUR_MAIN, INFOBOX_RE, extract_template, has_mode, pick_mode  # noqa: E402
+import crate_loot  # noqa: E402
 from gen_recipes import split_all, clean_name, redirect_aliases  # noqa: E402
 
 OUT = os.path.join(ROOT, "WikiData", "loot.json")
@@ -485,17 +486,21 @@ def main():
     bag_page = os.path.join(OUR_MAIN, "Treasure Bag.txt")
     bags = bags_by_mode(open(bag_page, encoding="utf-8").read()) if os.path.exists(bag_page) else {}
 
+    crates, crate_problems = crate_loot.read(OUR_MAIN, clean_name)
+    for p in crate_problems:
+        print("Caisse de pêche -", p)
+
     # Noms d'objets du butin qui sont d'anciens noms (« Victory Shard » -> Pearl Shard) : redirections du wiki, puis
     # renommages du glossaire (Pearl Shard -> Conquest Fragment, le nom en jeu)
     names = ({d["item"] for v in npcs.values() for d in v["drops"]} | {d["item"] for b in bags.values() for d in b["drops"]}
-             | {b["bag"] for b in bags.values() if b.get("bag")})
+             | {b["bag"] for b in bags.values() if b.get("bag")} | {d["item"] for drops in crates.values() for d in drops})
     renames = json.load(open(os.path.join(ROOT, "tools", "glossary.json"), encoding="utf-8"))["renames"]
     item_aliases = {k: renames.get(v, v) for k, v in redirect_aliases(names).items()}
 
     with open(OUT, "w", encoding="utf-8") as f:
         glossary = json.load(open(os.path.join(ROOT, "tools", "glossary.json"), encoding="utf-8"))
         last_standing = [t for t in glossary.get("lastStanding", {}).get("pages", []) if t in npcs]
-        json.dump({"_generated_by": "tools/gen_loot.py", "npcs": npcs, "bags": bags, "aliases": aliases,
+        json.dump({"_generated_by": "tools/gen_loot.py", "npcs": npcs, "bags": bags, "crates": crates, "aliases": aliases,
                    "lastStanding": last_standing,
                    "itemAliases": item_aliases, "generic": generic_drops},
                   f, ensure_ascii=False, indent=1)

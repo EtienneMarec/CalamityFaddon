@@ -149,10 +149,10 @@ class Wiki:
         self.csrf = self.get(action="query", meta="tokens")["query"]["tokens"]["csrftoken"]
         print("Connecté en tant que", self.user)
 
-    def _call(self, method, params, files=None):
+    def _call(self, method, params, files=None, attempts=16):
         params = dict(params, format="json", formatversion="2", maxlag="5")
         # coupures de quelques minutes (SSL, DNS, 524) : jusqu'à ~40 min d'attente cumulée avant d'abandonner
-        for attempt in range(16):
+        for attempt in range(attempts):
             try:
                 if method == "GET":
                     r = self.s.get(self.api, params=params, timeout=60)
@@ -370,8 +370,17 @@ def purge_users(wiki, titles):
         except Exception as e:  # une page de plus ou de moins : on n'arrête pas l'envoi pour ça
             print("  imageusage", t, e)
     pages = sorted(pages)
-    for i in range(0, len(pages), 50):
-        wiki.post(action="purge", titles="|".join(pages[i:i + 50]), forcelinkupdate="1")
+    # Facultatif (le wiki finit par se mettre à jour seul) : peu de tentatives, une limite de temps, jamais bloquant.
+    # Le 22/12, cette étape est restée muette 40 minutes alors que tout était envoyé.
+    limit = time.time() + 180
+    for i in range(0, len(pages), 20):
+        if time.time() > limit:
+            print(f"  purge arrêtée après 3 minutes ({i}/{len(pages)} pages) ; les images sont bien envoyées")
+            return
+        try:
+            wiki._call("POST", dict(action="purge", titles="|".join(pages[i:i + 20]), forcelinkupdate="1"), attempts=2)
+        except SystemExit:
+            print("  purge sans réponse pour", pages[i], "et les 19 suivantes")
     print(f"  {len(pages)} pages purgées (images envoyées et pages qui les affichent)")
 
 

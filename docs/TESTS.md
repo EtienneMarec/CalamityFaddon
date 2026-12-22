@@ -2959,6 +2959,11 @@ Créer un personnage avec ce nom
 - [ ] Les Lunar Events font apparaître de la Meld Ore dans le sol autour des quatre piliers.
 - [ ] Quitter et recharger le monde ne génère pas les minerais une deuxième fois.
 
+## 247. Nuit du 21/12 (7) : caisses de pêche
+
+- [ ] Ouvrir une trentaine de Jungle Crates en Hardmode : Murky Paste, Trapper Bulb, Beetle Juice et Essence of Babil en sortent.
+- [ ] Ouvrir une trentaine d'Astral Crates après Astrum Aureus : une arme de temps en temps, jamais deux dans la même caisse.
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (21/12) **Objets de Calamity cités sans page** (liens rouges les plus fréquents du wiki en ligne, venus des

@@ -1034,6 +1034,13 @@ l'effet, vulnérable = 200 %). Tout le reste est un choix, réglable dans `Commo
 - **[choix 22/12]** Catastrophe, Cataclysm et les Primordial Spawns ont leur propre butin, même si leur titre redirige vers la page de leur
   boss. « All Sky Abyss enemies » = tout ennemi tué quand le joueur est dans le Sky Abyss.
 - **[technique 22/12]** `tools/check_sources.py` liste les objets qu'on ne peut pas obtenir en jeu (`reports/sources.md`).
+- **Caisses de pêche** (22/12, `tools/crate_loot.py`, `WikiLoot.ApplyCrates`, dans les deux modes) : Calamity a vidé ces caisses après 2022, les
+  pages Crates, Astral / Brimstone / Sunken / Abyssal Crate les décrivent toujours. On ajoute ce que la caisse ne donne pas déjà, avec sa condition ;
+  rien n'est retiré, même en Full Fandom (la page Crates ne liste que les ajouts de Calamity) **[choix]**.
+  - **[choix]** Un tableau vaut pour la caisse de base et pour sa version Hardmode (Corrupt et Defiled, Monolith et Astral...), créée après le wiki.
+  - **[technique]** Une chance commune à plusieurs objets donnés à l'unité (« 10 % » sur 7 armes) = un seul d'entre eux, comme dans le code de
+    Calamity de 2022. Matériaux et potions : un tirage chacun.
+  - T1 Acid Rain = pluie acide vaincue après Eye of Cthulhu, T2 = après Aquatic Scourge. Dragonfruit : Wyvern en vie n'importe où dans le monde.
 
 ## 8. Contenu créé ou porté
 

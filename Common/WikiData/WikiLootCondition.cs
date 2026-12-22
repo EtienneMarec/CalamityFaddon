@@ -5,6 +5,7 @@ using CalamityMod;
 using CalamityMod.CalPlayer;
 using Terraria;
 using Terraria.GameContent.ItemDropRules;
+using Terraria.ID;
 
 namespace CalamityFandom.Common.WikiData
 {
@@ -19,6 +20,12 @@ namespace CalamityFandom.Common.WikiData
         {
             /// <summary>Bosses to have defeated, wiki names in lowercase ("wall of flesh" = Hardmode).</summary>
             public List<string> Downed { get; set; } = new();
+            /// <summary>One of these bosses is enough ("Post-The Perforators / The Hive Mind").</summary>
+            public List<string> DownedAny { get; set; } = new();
+            /// <summary>World evil: "corrupt" or "crimson" (Hallowed Crate).</summary>
+            public string World { get; set; }
+            /// <summary>Enemy that must be alive somewhere: "wyvern" (Dragonfruit of the Sky Crate).</summary>
+            public string Alive { get; set; }
             public bool FirstKill { get; set; }
             /// <summary>"Once per player and world" (Purified Jam): once per character and per world.</summary>
             public bool OncePerPlayerWorld { get; set; }
@@ -54,6 +61,16 @@ namespace CalamityFandom.Common.WikiData
             ["ceaseless void"] = () => DownedBossSystem.downedCeaselessVoid,
             ["signus"] = () => DownedBossSystem.downedSignus,
             ["devourer of gods"] = () => DownedBossSystem.downedDoG,
+            // Fishing crates
+            ["duke fishron"] = () => NPC.downedFishron,
+            ["perforators"] = () => DownedBossSystem.downedPerforator,
+            ["hive mind"] = () => DownedBossSystem.downedHiveMind,
+            ["slime god"] = () => DownedBossSystem.downedSlimeGod,
+            ["brimstone elemental"] = () => DownedBossSystem.downedBrimstoneElemental,
+            ["yharon"] = () => DownedBossSystem.downedYharon,
+            ["giant clam"] = () => DownedBossSystem.downedCLAMHardMode,
+            ["acid rain 1"] = () => DownedBossSystem.downedEoCAcidRain,
+            ["acid rain 2"] = () => DownedBossSystem.downedAquaticScourgeAcidRain,
         };
 
         private static readonly Dictionary<string, Func<Player, bool>> Biomes = new()
@@ -108,6 +125,24 @@ namespace CalamityFandom.Common.WikiData
                 if (!Bosses.TryGetValue(name, out var check))
                     return null;
                 checks.Add(check);
+            }
+            if (data.DownedAny is { Count: > 0 })
+            {
+                if (data.DownedAny.Any(name => !Bosses.ContainsKey(name)))
+                    return null;
+                var any = data.DownedAny.Select(name => Bosses[name]).ToArray();
+                checks.Add(() => any.Any(check => check()));
+            }
+            if (data.World != null)
+            {
+                bool crimson = data.World == "crimson";
+                checks.Add(() => WorldGen.crimson == crimson);
+            }
+            if (data.Alive != null)
+            {
+                if (data.Alive != "wyvern")
+                    return null;
+                checks.Add(() => NPC.AnyNPCs(NPCID.WyvernHead));
             }
             if (data.Difficulty != null)
             {
