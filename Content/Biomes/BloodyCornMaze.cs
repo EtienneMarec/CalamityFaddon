@@ -519,7 +519,13 @@ namespace CalamityFandom.Content.Biomes
 
         public override void KillMultiTile(int i, int j, int frameX, int frameY)
         {
-            if (Main.netMode == NetmodeID.MultiplayerClient || !Main.rand.NextBool(5))
+            if (Main.netMode == NetmodeID.MultiplayerClient)
+                return;
+            // Wiki: Crimtato.txt — "rarely found growing within the Bloody Corn Maze" ([choix] 1 stalk in 50 hides one)
+            int crimtato = WikiRecipes.ResolveItem("Crimtato");
+            if (crimtato > 0 && Main.rand.NextBool(50))
+                Terraria.Item.NewItem(new EntitySource_TileBreak(i, j), i * 16, j * 16, 16, 48, crimtato);
+            if (!Main.rand.NextBool(5))
                 return;
             int corn = WikiRecipes.ResolveItem("Carnal Corn");
             if (corn > 0)

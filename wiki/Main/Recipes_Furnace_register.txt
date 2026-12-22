@@ -4,6 +4,56 @@
 
 -->{{recipes/register
 | station = Furnace
+| result = Char Matter | amount = 1
+| Wood | 1
+}}<!--
+-->{{recipes/register
+| station = Furnace
+| result = Char Matter | amount = 1
+| Rich Mahogany | 1
+}}<!--
+-->{{recipes/register
+| station = Furnace
+| result = Char Matter | amount = 1
+| Boreal Wood | 1
+}}<!--
+-->{{recipes/register
+| station = Furnace
+| result = Char Matter | amount = 1
+| Palm Wood | 1
+}}<!--
+-->{{recipes/register
+| station = Furnace
+| result = Char Matter | amount = 1
+| Spooky Wood | 1
+}}<!--
+-->{{recipes/register
+| station = Furnace
+| result = Char Matter | amount = 1
+| Ash Wood | 1
+}}<!--
+-->{{recipes/register
+| station = Furnace
+| result = Char Matter | amount = 1
+| Dynasty Wood | 1
+}}<!--
+-->{{recipes/register
+| station = Furnace
+| result = Char Matter | amount = 1
+| Ebonwood | 1
+}}<!--
+-->{{recipes/register
+| station = Furnace
+| result = Char Matter | amount = 1
+| Shadewood | 1
+}}<!--
+-->{{recipes/register
+| station = Furnace
+| result = Char Matter | amount = 1
+| Pearlwood | 1
+}}<!--
+-->{{recipes/register
+| station = Furnace
 | result = Alloy Bar | amount = 1
 | Copper Bar/Tin Bar | 1
 | Iron Bar/Lead Bar | 1

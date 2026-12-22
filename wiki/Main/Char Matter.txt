@@ -70,6 +70,12 @@ Char Matter can be obtained by burning items directly or from collecting fuel as
 |-
 |}
 
+===Burning===
+An item is burned directly by throwing it into [[Lava]]: the Char Matter comes out of it. Wooden objects are those crafted with wood only. The residue is collected at a [[Furnace]].
+
+===Recipe===
+{{recipes|result={{PAGENAME}}}}
+
 ===Used in===
 {{recipes|ingredient={{PAGENAME}}}}
 

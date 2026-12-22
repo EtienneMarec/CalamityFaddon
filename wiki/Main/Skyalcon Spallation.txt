@@ -5,7 +5,7 @@ The '''SkyaIcon Spallation'''  is a craftable Godseeker Mode [[Summon weapons|Su
 == Crafting ==
 
 === Recipe: ===
-<nowiki>{{recipes|result=SkyaIcon Spallation}}</nowiki>  <code><nowiki>{{</nowiki>[[Template:Recipes/register|recipes/register]]<nowiki>}}</nowiki></code>
+{{recipes|result={{PAGENAME}}}}
 
 === Used In ===
 {{recipes|ingredient={{PAGENAME}}}}{{Master Template Weapons|show-main=yes|show-ranged=yes}}

@@ -13,7 +13,7 @@
 | sell = {{value|1|4|0}}
 | hardmode = yes
 }}
-'''Crimatoes''' are a consumable [[food item]] that can be rarely found growing within the [[Bloody Corn Maze]] which generates after [[Golem]] has been defeated. When consumed, it grants the [[Exquisitely Stuffed]] buff for 4 hours.
+'''Crimatoes''' are a consumable [[food item]] that can be rarely found growing within the [[Bloody Corn Maze]] (one [[Plants#Blood Corn Stalks|Blood Corn]] stalk in 50) which generates after [[Golem]] has been defeated. When consumed, it grants the [[Exquisitely Stuffed]] buff for 4 hours.
 
 ==Crafting==
 ===Used in (Any Food Item)===

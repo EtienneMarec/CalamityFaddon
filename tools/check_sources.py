@@ -19,6 +19,7 @@ MODES = ("FullFandom", "CalamityPlus")
 NOT_A_SOURCE = re.compile(r"AddIngredient|AddRecipeGroup|RecipeGroup|HasItem|\.type\s*[!=]=|useAmmo|AddTile|CountItem|ConsumeItem|"
                           r"ItemID\.Sets|ResearchUnlock|Request<|TextureAssets|GetInstance|CreateRecipe|HasIngredient|cursorItemIcon")
 USE = re.compile(r"ItemType<(?:[\w.]+\.)?(\w+)>")
+FIND = re.compile(r'TryFind\("CalamityFandom/(\w+)"')
 TEXT = re.compile(r'"([A-Z][\w\' .,:&-]{3,50})"')
 CLASS = re.compile(r"\bclass\s+(\w+)")
 
@@ -45,9 +46,7 @@ def code_sources(folder, mod):
                 continue
             for text in TEXT.findall(line):  # objets nommés par leur titre (ResolveItem("Flahium Bar"), tableaux)
                 found.setdefault(norm(text), f"{rel}:{n}".replace("\\", "/"))
-            if "ItemType<" not in line:
-                continue
-            for cls in USE.findall(line):
+            for cls in FIND.findall(line) + USE.findall(line):
                 if cls != current:
                     found.setdefault(cls, f"{rel}:{n}".replace("\\", "/"))
     return found

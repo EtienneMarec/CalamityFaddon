@@ -913,6 +913,17 @@ l'effet, vulnérable = 200 %). Tout le reste est un choix, réglable dans `Commo
   - Meld Chip Ice Cream : 3 %, ennemis tués près d'un Celestial Pillar. Recettes de Calamity Sword, Calamitous Orbit et Wakasagihime : elles
     étaient dans un modèle ({{Crafting recipe}}) que les outils ne lisaient pas, reportées dans les registres.
 
+### Sources de quatre matériaux et d'une arme (22/12, dans tous les modes)
+
+- **Reclaimed Flah** (`Common/World/CodebreakerFlah.cs`) : comme la page, un Desolate Flah dans la case à schéma d'un Codebreaker complet
+  (les 5 pièces) + 5000 cellules = 3. **[technique]** Un seul Flah à la fois ; 15 s, la durée de Calamity avec l'Auric Quantum Cooling Cell.
+- **Char Matter** (`Common/World/CharMatterBurning.cs`) : la page donne deux quantités sans dire comment. **[choix]** « Burning » = jeté dans la
+  lave, il ressort ; « collecting » = recette à la Furnace, 1 bois → 1. Objet « en bois » = une recette faite seulement de bois.
+- **Crimtato** : **[choix]** 1 tige de Blood Corn sur 50 (« rarely found growing »).
+- **Voidwave Ink** : la page dit Voidstone + Laceline. **[choix]** 5 + 1 à la Draedon's Forge (station de la Voidant Substance). Le Voidwave
+  Squid n'a pas de page : pas créé.
+- **Skyalcon Spallation** : recette vide sur la page. **[choix]** Calamari's Lament (dont elle est l'amélioration) + 1 Miracle Matter, Draedon's Forge.
+
 ## 7. Butin (`tools/gen_loot.py`, `Common/WikiData/WikiLoot.cs`)
 
 - **[choix]** Additif : seuls les objets que le PNJ ne lâche pas déjà sont ajoutés ; chances existantes inchangées.

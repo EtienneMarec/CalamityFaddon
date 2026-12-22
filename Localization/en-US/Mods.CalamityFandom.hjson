@@ -12969,6 +12969,10 @@ OreGenerated: {
 	Pillars: "{0} condenses around the Celestial Pillars."
 }
 
+Codebreaker: {
+	DecodedFlah: Impurities located. Separating Flah from desolation. Structure restored, ready to be processed into Flahium Slag.
+}
+
 HydrabotsInvasion: {
 	Start: The Aquatic Robots demand treasures, and they're ready to fight for them!
 	Wave: Hydrabots Invasion, wave {0}

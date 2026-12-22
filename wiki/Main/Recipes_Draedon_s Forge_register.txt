@@ -3,6 +3,18 @@
  ============ Draedon's Forge ============
 -->{{recipes/register
 | station = Draedon's Forge
+| result = Skyalcon Spallation | amount = 1
+| Calamari's Lament | 1
+| Miracle Matter | 1
+}}<!--
+-->{{recipes/register
+| station = Draedon's Forge
+| result = Voidwave Ink | amount = 1
+| Voidstone | 5
+| Laceline | 1
+}}<!--
+-->{{recipes/register
+| station = Draedon's Forge
 | result = Acid Engine Code | amount = 1
 | Accidated Reactive Essence | 20
 }}<!--

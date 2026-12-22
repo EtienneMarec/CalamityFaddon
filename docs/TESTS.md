@@ -2982,6 +2982,12 @@ Commande : `/wikievent hydrabots` (surface, de nuit de préférence).
 - [ ] Vague 7 : les Maskbots gardent leurs distances et crachent des flammes bleues ; finir la vague annonce les deux essences.
 - [ ] Mourir pendant l'invasion l'arrête, et les robots s'en vont.
 
+## 250. Nuit du 21/12 (10) : Codebreaker et Char Matter
+
+- [ ] Codebreaker complet (5 pièces) avec 5000 cellules : poser un Desolate Flah d'une pile dans la case à schéma (un seul part, son image
+      s'affiche), lancer le décodage : 3 Reclaimed Flah sortent après 15 s.
+- [ ] Jeter 10 bois dans la lave : 20 Char Matter en ressortent.
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (21/12) **Objets de Calamity cités sans page** (liens rouges les plus fréquents du wiki en ligne, venus des

@@ -33659,6 +33659,50 @@
    "page": "Recipes_Demon Altar_register.txt"
   },
   {
+   "result": "Skyalcon Spallation",
+   "amount": 1,
+   "stations": [
+    "Draedon's Forge"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Calamari's Lament"
+     ],
+     "stack": 1
+    },
+    {
+     "items": [
+      "Miracle Matter"
+     ],
+     "stack": 1
+    }
+   ],
+   "page": "Recipes_Draedon_s Forge_register.txt"
+  },
+  {
+   "result": "Voidwave Ink",
+   "amount": 1,
+   "stations": [
+    "Draedon's Forge"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Voidstone"
+     ],
+     "stack": 5
+    },
+    {
+     "items": [
+      "Laceline"
+     ],
+     "stack": 1
+    }
+   ],
+   "page": "Recipes_Draedon_s Forge_register.txt"
+  },
+  {
    "result": "Acid Engine Code",
    "amount": 1,
    "stations": [
@@ -42968,6 +43012,166 @@
     }
    ],
    "page": "Recipes_Eutrophic Shelf_register.txt"
+  },
+  {
+   "result": "Char Matter",
+   "amount": 1,
+   "stations": [
+    "Furnace"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Wood"
+     ],
+     "stack": 1
+    }
+   ],
+   "page": "Recipes_Furnace_register.txt"
+  },
+  {
+   "result": "Char Matter",
+   "amount": 1,
+   "stations": [
+    "Furnace"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Rich Mahogany"
+     ],
+     "stack": 1
+    }
+   ],
+   "page": "Recipes_Furnace_register.txt"
+  },
+  {
+   "result": "Char Matter",
+   "amount": 1,
+   "stations": [
+    "Furnace"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Boreal Wood"
+     ],
+     "stack": 1
+    }
+   ],
+   "page": "Recipes_Furnace_register.txt"
+  },
+  {
+   "result": "Char Matter",
+   "amount": 1,
+   "stations": [
+    "Furnace"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Palm Wood"
+     ],
+     "stack": 1
+    }
+   ],
+   "page": "Recipes_Furnace_register.txt"
+  },
+  {
+   "result": "Char Matter",
+   "amount": 1,
+   "stations": [
+    "Furnace"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Spooky Wood"
+     ],
+     "stack": 1
+    }
+   ],
+   "page": "Recipes_Furnace_register.txt"
+  },
+  {
+   "result": "Char Matter",
+   "amount": 1,
+   "stations": [
+    "Furnace"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Ash Wood"
+     ],
+     "stack": 1
+    }
+   ],
+   "page": "Recipes_Furnace_register.txt"
+  },
+  {
+   "result": "Char Matter",
+   "amount": 1,
+   "stations": [
+    "Furnace"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Dynasty Wood"
+     ],
+     "stack": 1
+    }
+   ],
+   "page": "Recipes_Furnace_register.txt"
+  },
+  {
+   "result": "Char Matter",
+   "amount": 1,
+   "stations": [
+    "Furnace"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Ebonwood"
+     ],
+     "stack": 1
+    }
+   ],
+   "page": "Recipes_Furnace_register.txt"
+  },
+  {
+   "result": "Char Matter",
+   "amount": 1,
+   "stations": [
+    "Furnace"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Shadewood"
+     ],
+     "stack": 1
+    }
+   ],
+   "page": "Recipes_Furnace_register.txt"
+  },
+  {
+   "result": "Char Matter",
+   "amount": 1,
+   "stations": [
+    "Furnace"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Pearlwood"
+     ],
+     "stack": 1
+    }
+   ],
+   "page": "Recipes_Furnace_register.txt"
   },
   {
    "result": "Alloy Bar",
