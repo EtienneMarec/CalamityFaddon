@@ -20,3 +20,14 @@ python tools/showcase/render.py            # docs/media/: GIFs, faddon.mp4 and i
 - `reel.json`: what `render.py` keeps from the clips (start, length, captions).
 
 Needs ffmpeg in the PATH and Pillow. The video has no sound: the game's music is not ours to publish.
+
+## Checking the sprites
+
+`checks.py` writes scenes that show every enemy (`enemies`), fire every weapon at a dummy (`weapons`), or wear every
+accessory and armor (`equipment`). `record.py` then
+prints an `ERROR` line for whatever is drawn outside of its sprite, and what each weapon did (uses, projectiles, damage).
+
+```bash
+python tools/showcase/checks.py weapons checks.json
+python tools/showcase/record.py --scenes checks.json
+```

@@ -8,10 +8,13 @@ using System.Text;
 using System.Text.Json;
 using System.Threading.Tasks;
 using CalamityFandom.Common.WikiData;
+using CalamityMod;
 using Microsoft.Xna.Framework;
+using Microsoft.Xna.Framework.Graphics;
 using SubworldLibrary;
 using Terraria;
 using Terraria.DataStructures;
+using Terraria.GameContent;
 using Terraria.Graphics;
 using Terraria.ID;
 using Terraria.IO;
@@ -49,6 +52,9 @@ namespace CalamityFandom.Common.Debug
         /// <summary>Vanilla hour of the day, in ticks.</summary>
         public double Time { get; set; } = 27000;
         public bool Hardmode { get; set; } = true;
+        public bool Revengeance { get; set; }
+        /// <summary>Starting ai[0] of the NPCs (some bosses read it to start in another phase).</summary>
+        public float Ai0 { get; set; }
         /// <summary>Time played before the recording starts, then recorded time, in seconds.</summary>
         public float Warmup { get; set; } = 3f;
         public float Seconds { get; set; } = 6f;
@@ -61,6 +67,8 @@ namespace CalamityFandom.Common.Debug
         public string Weapon { get; set; }
         public string[] Armor { get; set; } = Array.Empty<string>();
         public string[] Accessories { get; set; } = Array.Empty<string>();
+        /// <summary>Wears this page of the mod's accessories (5 per page) and armor instead (see <see cref="Showcase.EquipPage"/>).</summary>
+        public int EquipPage { get; set; } = -1;
         /// <summary>Camera position between the player (0) and the first NPC (1).</summary>
         public float Focus { get; set; } = 0.5f;
         public float Zoom { get; set; } = 1f;
@@ -334,6 +342,9 @@ namespace CalamityFandom.Common.Debug
             Player player = Main.LocalPlayer;
             ClearEntities();
             Main.hardMode = scene.Hardmode;
+            // Revengeance only exists in an Expert world
+            Main.GameMode = scene.Revengeance ? GameModeID.Expert : GameModeID.Normal;
+            CalamityMod.World.CalamityWorld.revenge = scene.Revengeance;
             Main.dayTime = !scene.Night;
             Main.time = scene.Time;
             Main.StopRain();
@@ -359,7 +370,7 @@ namespace CalamityFandom.Common.Debug
                 if (type <= 0)
                     throw new InvalidOperationException("unknown NPC " + name);
                 Vector2 at = anchor + new Vector2(scene.SpawnX * side, scene.SpawnY) * 16f;
-                int spawned = NPC.NewNPC(new EntitySource_Misc("Showcase"), (int)at.X, (int)at.Y, type, Target: player.whoAmI);
+                int spawned = NPC.NewNPC(new EntitySource_Misc("Showcase"), (int)at.X, (int)at.Y, type, ai0: scene.Ai0, Target: player.whoAmI);
                 side = -side;
                 if (target < 0)
                 {
@@ -368,6 +379,8 @@ namespace CalamityFandom.Common.Debug
                 }
             }
             sceneTimer = 0;
+            Uses = MaxProjectiles = 0;
+            DamageDone = 0;
             Go(Step.Warmup);
         }
 
@@ -447,10 +460,16 @@ namespace CalamityFandom.Common.Debug
                 player.armor[i].SetDefaults(FindItem(scene.Armor[i]));
             for (int i = 0; i < scene.Accessories.Length && i < 5; i++)
                 player.armor[3 + i].SetDefaults(FindItem(scene.Accessories[i]));
+            if (scene.EquipPage >= 0)
+                EquipPage(player, scene.EquipPage);
             player.selectedItem = 0;
+            player.statLifeMax = 500;
+            player.statManaMax = 200;
             if (scene.Weapon != null)
             {
                 player.inventory[0].SetDefaults(FindItem(scene.Weapon));
+                player.inventory[0].stack = player.inventory[0].maxStack;
+                player.inventory[0].Calamity().Charge = player.inventory[0].Calamity().MaxCharge;
                 int ammo = player.inventory[0].useAmmo;
                 if (ammo > 0)
                 {
@@ -458,6 +477,26 @@ namespace CalamityFandom.Common.Debug
                     player.inventory[54].stack = 9999;
                 }
             }
+        }
+
+        private static string equipped = "";
+
+        /// <summary>5 accessories of the mod and one piece per armor slot; the pages start over after the last accessory.</summary>
+        private static void EquipPage(Player player, int page)
+        {
+            Item[] items = ModContent.GetInstance<CalamityFandom>().GetContent<ModItem>().Select(m => ContentSamples.ItemsByType[m.Type]).ToArray();
+            Item[] accessories = items.Where(i => i.accessory).ToArray();
+            Item[][] armor =
+            {
+                items.Where(i => i.headSlot > 0).ToArray(), items.Where(i => i.bodySlot > 0).ToArray(), items.Where(i => i.legSlot > 0).ToArray(),
+            };
+            int pages = Math.Max((accessories.Length + 4) / 5, armor.Max(a => a.Length));
+            for (int i = 0; i < armor.Length; i++)
+                if (armor[i].Length > 0)
+                    player.armor[i].SetDefaults(armor[i][page % armor[i].Length].type);
+            for (int i = 0; i < 5; i++)
+                player.armor[3 + i].SetDefaults(accessories[(page * 5 + i) % accessories.Length].type);
+            equipped = $"; page {page + 1}/{pages}: " + string.Join(", ", player.armor.Take(8).Select(i => i.ModItem?.Name));
         }
 
         private static void StartRecording(ShowcaseScene scene)
@@ -478,14 +517,57 @@ namespace CalamityFandom.Common.Debug
                 return;
             Main.instance.GraphicsDevice.GetBackBufferData(pixels);
             Send('F', pixels, pixels.Length);
+            CheckFrames();
             updatesSinceFrame = 0;
             if (--framesLeft <= 0)
             {
                 Player player = Main.LocalPlayer;
+                ShowcaseScene scene = scenes[index];
                 Send('E', $"player {(player.Center - anchor) / 16f} from the start, dead {player.dead}"
+                    + (scene.Weapon == null ? "" : $"; {scene.Weapon}: {Uses} uses, {MaxProjectiles} projectiles, {DamageDone} damage")
+                    + (scene.EquipPage < 0 ? "" : equipped)
                     + (Target == null ? "" : $"; {Target.FullName} {Target.life}/{Target.lifeMax} at {(Target.Center - anchor) / 16f}"));
                 NextScene();
             }
+        }
+
+        /// <summary>What the weapon of the scene did, warm-up included: uses, damage to the NPCs, most projectiles at once.</summary>
+        public static int Uses, MaxProjectiles;
+        public static long DamageDone;
+
+        private static readonly HashSet<int> badFrames = new();
+        private static readonly HashSet<int> badProjectiles = new();
+
+        /// <summary>Reports, once per type, the NPCs drawn with a frame outside of their sprite (stretched pixels in the footage).</summary>
+        private static void CheckFrames()
+        {
+            foreach (Projectile projectile in Main.ActiveProjectiles)
+                if (projectile.ModProjectile?.Mod is CalamityFandom && projectile.frame >= Main.projFrames[projectile.type] && badProjectiles.Add(projectile.type))
+                    Send('L', $"ERROR {projectile.ModProjectile.Name}: frame {projectile.frame} of {Main.projFrames[projectile.type]}");
+            foreach (NPC npc in Main.ActiveNPCs)
+            {
+                Texture2D texture = TextureAssets.Npc[npc.type].Value;
+                if ((npc.frame.Bottom > texture.Height || npc.frame.Right > texture.Width) && badFrames.Add(npc.type))
+                    Send('L', $"ERROR {npc.ModNPC?.Name ?? npc.TypeName}: frame {npc.frame} outside of its sprite {texture.Width}x{texture.Height}");
+            }
+        }
+
+        /// <summary>Reports the sprites of the mod whose height is not a multiple of their number of frames.</summary>
+        private static void CheckSprites()
+        {
+            Mod mod = ModContent.GetInstance<CalamityFandom>();
+            foreach (ModNPC npc in mod.GetContent<ModNPC>())
+                CheckSprite(npc.Name, npc.Texture, Main.npcFrameCount[npc.Type]);
+            foreach (ModProjectile projectile in mod.GetContent<ModProjectile>())
+                CheckSprite(projectile.Name, projectile.Texture, Main.projFrames[projectile.Type]);
+        }
+
+        private static void CheckSprite(string name, string path, int frames)
+        {
+            int height = ModContent.Request<Texture2D>(path, ReLogic.Content.AssetRequestMode.ImmediateLoad).Value.Height;
+            // Calamity's own sprites sometimes have 1 or 2 more lines
+            if (frames > 1 && height % frames > 2)
+                Send('L', $"ERROR {name}: height {height} for {frames} frames");
         }
 
         private static void NextScene()
@@ -494,7 +576,10 @@ namespace CalamityFandom.Common.Debug
             if (++index < scenes.Count)
                 Go(Step.Prepare);
             else
+            {
+                CheckSprites();
                 Quit();
+            }
         }
 
         /// <summary>Where the player should be at this moment of the scene.</summary>
@@ -553,7 +638,11 @@ namespace CalamityFandom.Common.Debug
             if (!Showcase.Playing)
                 return;
             NPC target = Showcase.Target;
-            Player.controlUseItem = Showcase.Current.Weapon != null && target != null;
+            // Mana does not come back while attacking
+            Player.statMana = Player.statManaMax2;
+            // A weapon without auto reuse needs a new click each time
+            Player.controlUseItem = Showcase.Current.Weapon != null && target != null
+                && (Player.HeldItem.autoReuse || Player.releaseUseItem || Player.itemAnimation > 0);
             if (target != null)
             {
                 Vector2 aim = target.Center - Main.screenPosition;
@@ -595,7 +684,16 @@ namespace CalamityFandom.Common.Debug
             Player.statLife = Player.statLifeMax2;
             Player.statMana = Player.statManaMax2;
             Player.breath = Player.breathMax;
+            if (Player.itemAnimation > 0 && Player.itemAnimation == Player.itemAnimationMax)
+                Showcase.Uses++;
+            int count = 0;
+            foreach (Projectile projectile in Main.ActiveProjectiles)
+                if (projectile.owner == Player.whoAmI && !projectile.hostile)
+                    count++;
+            Showcase.MaxProjectiles = Math.Max(Showcase.MaxProjectiles, count);
         }
+
+        public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone) => Showcase.DamageDone += damageDone;
 
         public override bool ImmuneTo(PlayerDeathReason damageSource, int cooldownCounter, bool dodgeable) => true;
 

@@ -11,6 +11,7 @@ import argparse
 import json
 import os
 import queue
+import re
 import shutil
 import socket
 import struct
@@ -61,6 +62,26 @@ def game_running():
              "(Name='dotnet.exe' and CommandLine like '%tModLoader.dll%')\" | Measure-Object).Count")
     out = subprocess.run(["powershell", "-NoProfile", "-Command", query], capture_output=True, text=True).stdout
     return out.strip() != "0"
+
+
+def exceptions(since):
+    """Exceptions of the game's log since this time that go through the mod's code: {"exception, first line of ours": count}."""
+    path = os.path.join(TML, "tModLoader-Logs", "client.log")
+    if not os.path.exists(path) or os.path.getmtime(path) < since:
+        return {}
+    found = {}
+    with open(path, encoding="utf-8", errors="replace") as f:
+        lines = f.read().splitlines()
+    for i, line in enumerate(lines):
+        if re.search(r"Exception[:\s]", line) and not line.startswith("   at "):
+            for frame in lines[i + 1:i + 40]:
+                if not frame.startswith("   at "):
+                    break
+                if "at CalamityFandom." in frame and "Common.Debug.Showcase" not in frame:
+                    key = line.split("]: ")[-1][:150] + " <- " + frame.strip()[3:].split(" in ")[0][:150]
+                    found[key] = found.get(key, 0) + 1
+                    break
+    return found
 
 
 def reader(conn, messages):
@@ -166,7 +187,9 @@ def main():
     scene_file = os.path.join(SAVES, "scenes.json")
     with open(scene_file, "w", encoding="utf-8") as f:
         json.dump(scenes, f)
+    start = time.time()
     done, errors = play(scene_file, width)
+    errors += [f"exception x{count}: {key}" for key, count in exceptions(start).items()]
     print(f"{len(done)}/{len(scenes)} scenes recorded in {CLIPS}")
     for e in errors:
         print("ERROR", e.splitlines()[0])
