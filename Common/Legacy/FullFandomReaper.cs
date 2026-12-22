@@ -90,6 +90,51 @@ namespace CalamityFandom.Common.Legacy
             test.Expect(player.GetJumpState<AcrobaticsJump>().Enabled == full, $"Wulfrum Acrobatics Pack: {(full ? "jumps in the air" : "grappling hooks")}");
             int[] windows = Enumerable.Range(0, 7).Select(AcrobaticsPlayer.Window).ToArray();
             test.Expect(windows.SequenceEqual(new[] { 30, 15, 7, 3, 1, 1, 1 }), "Wulfrum Acrobatics Pack: window halved by each jump, 1 frame at least");
+            if (full)
+                CheckJumps(test, player);
+        }
+
+        /// <summary>Plays the jumps of a player who carries two Energy Orbs.</summary>
+        private static void CheckJumps(Debug.SelfTest test, Player player)
+        {
+            AcrobaticsPlayer data = player.GetModPlayer<AcrobaticsPlayer>();
+            player.whoAmI = Main.myPlayer; // only the owner consumes orbs
+            player.inventory[0] = new Item(AcrobaticsPlayer.Orb, 2);
+
+            void Fall(int frames, float speed = 1f)
+            {
+                player.velocity.Y = speed;
+                for (int i = 0; i < frames; i++)
+                    data.PostUpdateEquips();
+            }
+
+            Fall(1, -5f);
+            bool rising = data.CanJump;
+            Fall(30);
+            bool lastFrame = data.CanJump;
+            Fall(1);
+            test.Expect(!rising && lastFrame && !data.CanJump, "Wulfrum Acrobatics Pack: first jump within the 30 frames after the player starts to fall");
+
+            Fall(2, 0f);
+            Fall(1);
+            data.OnAirJump();
+            Fall(1, -5f);
+            Fall(16);
+            bool tooLate = !data.CanJump;
+            Fall(2, 0f);
+            Fall(16);
+            test.Expect(tooLate && data.CanJump, "Wulfrum Acrobatics Pack: second window of 15 frames, 30 again after landing");
+
+            int jumps = 1;
+            for (; jumps < 100; jumps++)
+            {
+                Fall(1, -5f);
+                Fall(1);
+                if (!data.CanJump)
+                    break;
+                data.OnAirJump();
+            }
+            test.Expect(jumps == 2 * AcrobaticsPlayer.JumpsPerOrb && !player.HasItem(AcrobaticsPlayer.Orb), $"Wulfrum Acrobatics Pack: {jumps} jumps with 2 Energy Orbs");
         }
     }
 
@@ -303,7 +348,7 @@ namespace CalamityFandom.Common.Legacy
         /// <summary>Frames in which the next jump can start.</summary>
         public static int Window(int airJumps) => Math.Max(1, 30 >> Math.Min(airJumps, 5));
 
-        private static int Orb => ModContent.GetInstance<CalamityFandom>().Find<ModItem>("EnergyOrb").Type;
+        public static int Orb => ModContent.GetInstance<CalamityFandom>().Find<ModItem>("EnergyOrb").Type;
 
         public bool CanJump => fallTime > 0 && fallTime <= Window(airJumps) && (jumpsLeft > 0 || Player.HasItem(Orb));
 
