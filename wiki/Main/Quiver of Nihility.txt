@@ -11,6 +11,8 @@
 
 The '''Quiver of Nihility''' is a craftable Godseeker Mode [[covering]]. While equipped, any weapon that fires arrows will have said arrows trailed by a second shadow arrow and some purple void particles. The shadow arrow will start to aggressively home after 2.67 seconds, and does the same amount of damage as the base arrow. The purple void particles will very slowly home in on enemies, and dissipate after 16 seconds. Additionally, arrow damage is increased by a multiplicative 30%.
 
+This is the item of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it increases ranged critical strike chance by 5% and surrounds the player with four void fields, which give 75% more damage and double speed to the arrows that pass through them.
+
 == Crafting ==
 === Used in ===
 {{recipes|ingredient={{PAGENAME}}}}

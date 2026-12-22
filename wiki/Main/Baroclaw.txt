@@ -20,6 +20,8 @@
 
 The '''Baroclaw''' is a craftable Pre-[[Hardmode]] [[weapon]] and [[covering]] that is also dropped by [[Barocrab]]s and [[Barocraw]]s {{fantag|Deimos, the Starborn Princess}}. While equipped, defense is increased by 10. Pressing the {{key|Baroclaw}} key or manually using the item causes two large claws to appear near the player's cursor. The claws will then grab a nearby enemy and pull them inwards to where the claws were originally summoned, holding them in place. After five seconds, the claws despawn and the enemy is freed.
 
+This is the item of the [[Fandom Accuracy|Full Fandom]] mode, where the Baroclaw key is J by default. In Calamity++, it cannot be used: it increases damage by 10% and damage reduction by 5%, and enemies that touch its wearer take 150 damage or more and are inflicted with [[Armor Crunch]] and [[Crush Depth]].
+
 == Crafting ==
 === Recipe ===
 {{recipes|view=infobox|result={{PAGENAME}}}}

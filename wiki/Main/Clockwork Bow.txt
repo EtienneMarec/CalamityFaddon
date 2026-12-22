@@ -26,6 +26,8 @@ It uses Cogs as ammunition, which are purchased from the Steampunker.
 
 Firing this bow near the Steampunker (in a radius of 100 blocks) will double this bow’s damage, knockback, and velocity. This is possibly a reference to how the Steampunker is adept at steampunking, such as with weapons like this bow.
 
+This is the item of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the Clockwork Bow uses arrows: holding the attack button loads up to six Precision Blasts, which are fired together when it is released and hit harder the more of them are loaded.
+
 {{Modifier|ranged}}
 
 == Crafting ==

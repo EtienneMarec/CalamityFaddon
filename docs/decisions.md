@@ -6719,6 +6719,44 @@ manquait le XO-Tell pour que l'Aurikia-5220 soit fabricable.
 - Momentum Capacitor : tant que le bouton est tenu, les serviteurs accélèrent de 2 % par image, 500 % au plus. **[choix]** Ils parcourent plusieurs
   fois leur propre vitesse par image, leur IA n'est pas touchée ; un serviteur immobile ne change pas. L'accélération du joueur (Calamity) est retirée.
 
+### Sept objets inventés par le Fandom (22/12, `Common/Legacy/FullFandomInventions.cs`, Full Fandom seulement)
+
+Suite de la liste « inventions » de `docs/DIFF_FANDOM.md`. En Calamity++, objets de Calamity inchangés ; chaque page dit ce que fait l'autre mode.
+
+- **Death Whistle** : arme sans classe (page) à 10 mana, notes de musique ; Temporal Sadness et Confused 3 s, jamais sur un boss. **[choix]** Le clic
+  droit appelle toujours Meatmetal Sans, sans mana : l'objet que la page du boss donne pour le rappeler (Suspicious Looking Fan Theory) n'a pas de
+  page. Les notes ondulent et touchent 2 ennemis (images de Calamity). Cri du sifflet à 35 % du volume, un seul à la fois.
+- **Warloks' Moon Fist** : accessoire de mêlée (valeurs de la page). **[choix]** Nightwither 4 s, buff Moon Fist 5 s, immunité à la lave 7 s. La mise
+  à mort (10 %) épargne les boss et leurs parties. Pas fait : l'effet sur les coups des PNJ, et le non-cumul avec le Fire Gauntlet.
+- **Wulfrum Scaffold Kit** : le joueur monte de 5 blocs par seconde sur un pilier de blocs qui durent 10 s ; une ferraille tous les 40 blocs (page).
+  **[choix]** La montée dure tant que le bouton est tenu ; plafond, monture ou grappin l'arrêtent. Blocs : tuyaux temporaires de Calamity.
+- **Quiver of Nihility** : +30 % de dégâts des flèches ; chaque flèche tirée est suivie d'une flèche d'ombre (mêmes dégâts, tête chercheuse après
+  2,67 s). **[choix]** Elle traverse les blocs ; particules de vide : un quart des dégâts, 40 au plus par joueur, carrés noirs et violets.
+- **Relic of Ruin** : 12 flèches par paires plus ou moins écartées, vitesse qui pulse ; Ichor et Marked for Death. **[choix]** 5 s, tête chercheuse à
+  20 blocs, sans mana ; 1 dégât (page).
+- **Dimensional Soul Artifact** : seulement un morceau de Cosmilite qui tourne autour du joueur. **[choix]** Image de la Cosmilite Bar.
+- **Baroclaw** : +10 défense ; l'objet ou la touche (**[choix]** J) appelle deux pinces au curseur, qui attrapent l'ennemi le plus proche et le tiennent
+  5 s là où elles sont apparues (**[choix]** relâché dans des blocs, il revient où il a été attrapé). **[choix]** Portée 50 blocs, une paire à la fois, un coup de 15 toutes les demi-secondes (la démonstration du wiki
+  montre des coups répétés). **[technique]** Image des pinces découpée dans l'animation de la page.
+- Restent dans la liste : Tracking Disk, Yateveo Bloom, Nanoblack Reaper, Marksman Bow, Eye of the Storm, colliers de requin...
+
+### Encadrés de navigation du wiki (22/12, `tools/check_navboxes.py`)
+
+- 349 pages d'objets n'étaient citées dans aucun des cinq grands encadrés (`Template:Master Template ...`) : rangées par type et par époque, d'après la page
+  « Weapons » pour les armes et l'introduction des pages pour le reste. Les objets de The Cauldron sont en Pre-Hardmode. L'outil liste ce qui manque.
+- Pages « Weapons » (10 armes) et « Pets » (2 familiers) complétées ; introductions qui nommaient un autre objet corrigées (Flint, Flare Blade,
+  Tetrachromancy), Zweihandromeda remise en forme.
+
+### Clockwork Bow et Violence du Fandom (22/12, `Common/Legacy/FullFandomMechanics.cs`, Full Fandom seulement)
+
+- **Clockwork Bow** : tire des Cogs (munition, vendus par la Steampunker), tir automatique ; Precision Blast tous les 50 coups au but ; dégâts, recul et
+  vitesse doublés à 100 blocs de la Steampunker (page). **[choix]** Dispersion de 15° de chaque côté. La formule de la page (dégâts de base à la
+  puissance du nombre de coups) donne des nombres absurdes : le n-ième coup met en réserve 2n/50 de ses dégâts, le Precision Blast fait donc 51 fois
+  les dégâts d'un rouage. Il part du joueur vers le dernier ennemi touché.
+- **Violence** : **[choix]** 10 Violence Points par coup de la fourche qui tourne, donc 250 coups pour les 2500 de la page ; le coup suivant fait 425 fois
+  les dégâts et est un coup critique (+340 % de chance = toujours). Le lancer du clic droit, que la page ne décrit pas, ne donne ni n'utilise de points.
+  L'infobulle affiche le total. Les points sont perdus en quittant le monde.
+
 ## 8 bis. Shortstrike (`tools/gen_shortstrike.py`, `Common/Shortstrike/`, page Shortstrike)
 
 - **[validé 22/10]** Système créé d'après la page : jauge de 100 points (1 point tous les 10 dégâts d'épée courte et par

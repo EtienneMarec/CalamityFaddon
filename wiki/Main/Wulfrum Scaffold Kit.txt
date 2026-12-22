@@ -10,6 +10,8 @@
 
 The '''Wulfrum Scaffold Kit''' is a craftable [[Pre-Hardmode]] [[tool]]. When used, one [[Wulfrum Metal Scrap]] is consumed, and the player will start moving upwards at a rate of roughly 5 blocks per second. As the player goes upwards, a stack of Wulfrum Plating blocks are placed until up to 40 have been placed, which will then cause another Wulfrum Metal Scrap to be consumed. The blocks last for 10 seconds, and have all typical block behavior otherwise.
 
+This is the item of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it places temporary scaffolding along the path drawn with the cursor, 40 blocks per [[Wulfrum Metal Scrap]].
+
 == Crafting ==
 === Recipe ===
 {{recipes|view=infobox|result={{PAGENAME}}}}

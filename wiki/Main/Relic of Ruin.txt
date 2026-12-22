@@ -23,6 +23,8 @@
 [[File:Relic of Ruin (demo).gif|frame|The Relic of Ruin's multiple spinning projectiles, which home in on the [[Super Dummy]] when the blades are close enough to them.]]
 The '''Relic of Ruin''' is a Godseeker Mode [[classless weapon]]. When used, it fires out 12 profaned arrows in a circle from the player, which home in on nearby enemies which inflict [[Ichor (debuff)|Ichor]] and [[Marked]]. The arrows are grouped roughly in pairs, with each pair being varying distances apart, and fly away from the player while synchronously alternating between very high speed to very low speed, rather than a continuous motion. The blades neither pierce nor pass through blocks.
 
+This is the item of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it is a [[Magic weapons|magic]] weapon which uses 16 mana and throws 12 homing sand blades in a circle.
+
 {{Modifier|none}}
 
 {{-}}

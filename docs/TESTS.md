@@ -3160,6 +3160,22 @@ Déjà vu à l'image (22/12) : les balles Geyser Shell lâchent des crabes qui t
 - [ ] Attraper des Baby Flak Crabs au filet : un sur vingt donne 28 à 76 Geyser Shells
 - [ ] `/wikigive Momentum Capacitor` : bouton gauche tenu, les serviteurs vont de plus en plus vite ; relâché, vitesse normale
 
+## 275. Neuf objets inventés par le Fandom, Full Fandom (22/12)
+
+En Calamity++, ces objets restent ceux de Calamity.
+
+- [ ] `/wikigive Baroclaw` : clic, puis équipé avec la touche J : deux pinces au curseur, l'ennemi proche est ramené et tenu 5 s
+- [ ] `/wikigive Death Whistle` : clic gauche, des notes blessent ; clic droit, Meatmetal Sans arrive
+- [ ] `/wikigive Wulfrum Scaffold Kit` et `/wikigive Wulfrum Metal Scrap` : bouton tenu, le joueur monte sur un pilier, une
+      ferraille tous les 40 blocs ; les blocs disparaissent après 10 s
+- [ ] `/wikigive Warloks' Moon Fist` : après un coup d'épée, buff Moon Fist 5 s ; un ennemi ordinaire meurt parfois d'un coup
+- [ ] `/wikigive Quiver of Nihility` : avec un arc, une flèche d'ombre suit chaque flèche et laisse des carrés noirs et violets
+- [ ] `/wikigive Relic of Ruin` : 12 flèches par paires, attirées par les ennemis
+- [ ] `/wikigive Dimensional Soul Artifact` : un morceau de Cosmilite tourne autour du joueur, sans autre effet
+- [ ] `/wikigive Clockwork Bow` et `/wikigive Cog` : rouages en rafale, un gros tir jaune tous les 50 coups ; deux fois plus
+      fort près de la Steampunker ; un Cog posé au sol ne se tire pas
+- [ ] `/wikigive Violence` : les Violence Points montent dans l'infobulle ; à 2500, « Violence! », puis un coup énorme
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (21/12) **Objets de Calamity cités sans page** (liens rouges les plus fréquents du wiki en ligne, venus des

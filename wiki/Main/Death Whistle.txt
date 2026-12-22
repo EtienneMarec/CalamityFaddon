@@ -18,6 +18,8 @@
 
 The '''Death Whistle''' is a craftable [[Hardmode]] [[weapon]]. When used it fires a string of music notes that inflict [[Temporal Sadness]] and [[Confused]] on hit enemies. This effect does '''not''' work on bosses.
 
+This is the item of the [[Fandom Accuracy|Full Fandom]] mode. There, right-clicking with it still summons [[Ravager|Meatmetal Sans]]. In Calamity++, it is not a weapon: using it summons Meatmetal Sans.
+
 == Crafting ==
 === Recipe ===
 {{recipes|view=infobox|result={{PAGENAME}}}}

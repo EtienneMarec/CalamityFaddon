@@ -25,6 +25,8 @@
 
 '''Violence''' is a Godseeker Mode [[melee weapon]] that drops from [[Supreme Calamitas]]. The player throws out a rapidly spinning spear which follows the cursor and rapidly deals contact damage. The spear is followed by an orange-red trail as it travels. Attacking enemies for sustained periods of time will lead to the player gaining Violence Points. When the player reaches the limit of 2,500 Violence Points, their next attack will deal 425x more damage and have +340% critical hit chance.
 
+Violence Points only exist in the [[Fandom Accuracy|Full Fandom]] mode, where each hit of the spear gives 10 of them. In both modes, right-clicking throws the spear forward for 15 times its damage; this attack neither gives nor uses Violence Points.
+
 {{Modifier|meleealt}}
 
 === Used in ===

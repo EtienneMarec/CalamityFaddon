@@ -10,6 +10,8 @@
 
 The '''Dimensional Soul Artifact''' is a craftable Godseeker Mode [[covering]]. When worn, it creates a purely visual orbital chunk of Cosmilite.
 
+This is the item of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it increases all damage by 30%, but the player takes 20% more damage.
+
 == Crafting ==
 === Recipe ===
 {{recipes|view=infobox|result={{PAGENAME}}}}

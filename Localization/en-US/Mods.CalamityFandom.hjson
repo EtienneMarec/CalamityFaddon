@@ -9375,6 +9375,11 @@ Buffs: {
 		Description: Doubled Regeneration and Magic Damage
 	}
 
+	MoonFistFury: {
+		DisplayName: Moon Fist
+		Description: Increased melee damage
+	}
+
 	Infernal: {
 		DisplayName: Infernal
 		Description: Losing life
@@ -12961,6 +12966,57 @@ FullFandomRefontes: {
 		'Little acid buggy'
 		'''
 	MomentumCapacitor.Tooltip: Greatly increased minion speed...
+	DeathWhistle.Tooltip:
+		'''
+		Plays a melancholous tune that scares away enemies
+		Right click to summon the Meatmetal Sans
+		'''
+	WarloksMoonFist.Tooltip:
+		'''
+		Melee attacks and projectiles inflict nightwither and have a 10% chance to instantly kill normal enemies
+		Grants the user 60% increased true melee damage on true melee hits
+		25% increased melee speed, damage, and 5% increased melee critical strike chance
+		50% increased true melee damage
+		Temporary immunity to lava
+		Increased melee knockback
+		'''
+	WulfrumScaffoldKit.Tooltip:
+		'''
+		"Jet upwards like a samurai"
+		Consumes one Wulfrum Metal Scrap to jet the player upwards
+		As you are moved upwards, up to 40 temporary blocks are placed
+		'''
+	QuiverofNihility.Tooltip:
+		'''
+		Show me the night sky
+		30% increased arrow damage
+		Arrows are trailed by homing shadow arrows and void particles
+		'''
+	RelicofRuin.Tooltip: Casts a spread of Profaned Arrows which reduce enemy defense
+	CrushingEgo.Tooltip:
+		'''
+		Power
+		Creates a cosmilite orbital
+		'''
+	Baroclaw.Tooltip:
+		'''
+		10 defense
+		Press the Baroclaw key or use the item to summon two large claws that drag the nearest enemy inwards
+		Enemies held by the claws remain trapped for 5 seconds
+		'''
+	ClockworkBow.Tooltip:
+		'''
+		Launches cogs
+		Repeated attacks build up damage and fire an occasional precision blast
+		'''
+
+	Violence.Tooltip:
+		'''
+		Releases a blazing fork which stays near the mouse and shreds enemies, racking up Violence Points that can be used for strong attacks
+		Violence Points: {0} / 2500
+		'''
+
+	Violence.Ready: Violence!
 	Starmada.Tooltip: Fires a barrage of stars and plasma blasts
 	BlightedCleaver.Tooltip:
 		'''
@@ -13358,6 +13414,7 @@ Keybinds: {
 	RegeterrenceDestroy.DisplayName: Destroy
 	ButterflyRelease.DisplayName: Butterfly Release
 	ElderBerryDash.DisplayName: Elder Berry Dash
+	Baroclaw.DisplayName: Baroclaw
 	ArcanoidOrb.DisplayName: Arcanoid Orb
 	BloodElementConsume.DisplayName: Consume
 	PiezoelectricityMode.DisplayName: Piezoelectricity Mode
