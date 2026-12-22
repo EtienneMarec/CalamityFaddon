@@ -105,6 +105,11 @@ namespace CalamityFandom.Common.Debug
                     tiles = r.requiredTile.Select(TileKey)
                 }),
                 drops,
+                // Crafting stations: tile -> items that place it, or another tile that counts as it
+                stations = Enumerable.Range(1, ItemLoader.ItemCount - 1).Where(i => ContentSamples.ItemsByType[i].createTile >= 0)
+                    .SelectMany(i => (TileLoader.GetTile(ContentSamples.ItemsByType[i].createTile)?.AdjTiles ?? Array.Empty<int>())
+                        .Append(ContentSamples.ItemsByType[i].createTile).Distinct().Select(tile => (tile, item: i)))
+                    .GroupBy(p => p.tile).ToDictionary(g => TileKey(g.Key), g => g.Select(p => ItemKey(p.item))),
                 shops = NPCShopDatabase.AllShops.Select(s => new
                 {
                     npc = NpcKey(s.NpcType), items = s.ActiveEntries.Select(e => ItemKey(e.Item.type)).Distinct()

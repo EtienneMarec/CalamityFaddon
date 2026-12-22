@@ -252,6 +252,9 @@ Une page corrigée ou créée l'est directement dans `wiki/` (notre wiki, `docs/
   Hellkite du wiki), « Elemental Bars » = Elemental Bar (Augar of the Elements). Groupe « Any Zapinator » (Gray ou
   Orange Zapinator, recette de la Lazhar) ajouté à notre page « Alternative crafting ingredients ». Laissé : « Crab »
   (Baroclaw, Delicious Meat), un ennemi et non un objet.
+- **Ingrédient cité mais pas encore créé** (22/12, `pendingIngredients` de `tools/glossary.json`) **[choix]** provisoire : l'Essential Essence Bar
+  marche sans la Green Demon Head tant que l'objet n'existe pas (question ouverte dans `docs/OBJETS_CITES.md`). Sans cela, 28 recettes étaient
+  impossibles, dont la Cosmic Anvil et la Draedon's Forge, donc toute la fin du jeu. L'ingrédient revient de lui-même quand l'objet est créé.
 
 ## 5. Système d'éléments (`Common/Elements/`, `Balance/elements.json`)
 

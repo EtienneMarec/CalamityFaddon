@@ -51,6 +51,8 @@ namespace CalamityFandom.Common.WikiData
             public Dictionary<string, string> Aliases { get; set; } = new();
             /// <summary>Groups from the "Alternative crafting ingredients" page ("Any Evil Flesh": Shadow Scale, Tissue Sample).</summary>
             public Dictionary<string, List<string>> Groups { get; set; } = new();
+            /// <summary>Items that do not exist yet and would block the whole progression (tools/glossary.json).</summary>
+            public HashSet<string> Pending { get; set; } = new();
         }
 
         /// <summary>Resolved recipe: item types, groups, tiles and conditions ready to apply.</summary>
@@ -320,6 +322,8 @@ namespace CalamityFandom.Common.WikiData
                         resolved.Ingredients.Add((RecipeGroup.recipeGroups[groupId].ValidItems.ToHashSet(), groupId, ingredient.Stack));
                         continue;
                     }
+                    if (data.Pending.Contains(ingredient.Items[0]))
+                        continue; // not made yet and would block the game: the recipe works without it for now
                     NoteMissing("objet : " + ingredient.Items[0]);
                     ok = false;
                 }

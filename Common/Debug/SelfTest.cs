@@ -2912,6 +2912,9 @@ namespace CalamityFandom.Common.Debug
                 "Devil Fish : Depth Cells après Calamitas (et non après Leviathan)");
             Expect(WikiLoot.Added.Any(a => a.what.Contains("3-9") && a.what.Contains("[After defeating Golem]")),
                 "Devil Fish : Abyss Ore 3-9 après Golem, condition affichée");
+            // Every endgame recipe needs these stations: their own recipe must never wait for a missing item (22/12)
+            foreach (string station in new[] { "Essential Essence Bar", "Cosmic Anvil", "Draedon's Forge" })
+                Expect(Main.recipe.Take(Recipe.numRecipes).Any(r => !r.Disabled && r.createItem.type == WikiRecipes.ResolveItem(station)), $"{station} : recette active");
             // Fishing crates (22/12): what the wiki lists and Calamity removed comes back, with its condition
             Expect(WikiLoot.CrateProblems.Count == 0, "caisses de pêche : " + string.Join(" ; ", WikiLoot.CrateProblems));
             Expect(WikiLoot.AddedToCrates.Count > 40, $"objets ajoutés aux caisses de pêche : {WikiLoot.AddedToCrates.Count}");

@@ -893,7 +893,6 @@ Pages whose content the mod makes, except for the parts marked like {{Todo|this}
 * [[Dragon's Aerie]]
 * [[Electrical Discharge]]
 * [[Entropic Armor]]
-* [[Eternal Pillow]]
 * [[Exo Dragonblade]]
 * [[Exo Gladius]]
 * [[Hailstorm]]

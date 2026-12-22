@@ -202,6 +202,9 @@ def main():
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     with open(OUT, "w", encoding="utf-8") as f:
         json.dump({"_generated_by": "tools/gen_recipes.py", "recipes": recipes, "shimmer": shimmer, "aliases": aliases,
+                   # Ingrédients cités mais pas encore créés (docs/OBJETS_CITES.md) dont l'absence bloquerait la progression :
+                   # la recette marche sans eux, et les reprend d'elle-même dès que l'objet existe
+                   "pending": json.load(open(os.path.join(ROOT, "tools", "glossary.json"), encoding="utf-8"))["pendingIngredients"],
                    "groups": recipe_groups()},
                   f, ensure_ascii=False, indent=1)
     print(f"{len(recipes)} recettes, {len(shimmer)} transmutations Shimmer, {len(problems)} problèmes de lecture")

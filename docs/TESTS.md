@@ -2970,6 +2970,7 @@ Créer un personnage avec ce nom
 - [ ] Jeter une Shadow Scale sur du Grimesand invoque The Hive Mind ; un Tissue Sample invoque The Perforators.
 - [ ] Pendant le combat contre Ares, utiliser des Bottles sur les blocs qui brillent en vert donne de l'Exoplasm.
 - [ ] Attraper un Microbial Cluster (Sulphurous Sea) au filet donne la Disgusting Seawater.
+- [ ] Essential Essence Bar : fabricable au Mythril Anvil (sans Green Demon Head pour l'instant), puis Cosmic Anvil et Draedon's Forge.
 - [ ] King Slime donne de l'Unpurified Gel (dans le sac en Expert et Calamity++).
 
 ## Décisions en attente (pas des tests)

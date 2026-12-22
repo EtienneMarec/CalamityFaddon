@@ -69,12 +69,13 @@ def analyse(data, code):
     recipes = {}
     for r in data["recipes"]:
         recipes.setdefault(r["result"], []).append(r)
+    stations = data.get("stations", {})
     ok = set(direct)
     changed = True
     while changed:
         changed = False
         for item, options in recipes.items():
-            if item not in ok and any(not blocked(r, ok) for r in options):
+            if item not in ok and any(not blocked(r, ok, stations) for r in options):
                 ok.add(item)
                 changed = True
         for s in data["shimmer"]:
@@ -83,16 +84,21 @@ def analyse(data, code):
                 changed = True
     hidden = set(data["hidden"])
     lost = [k for k in names if k not in ok and k not in hidden]
-    return ok, [k for k in lost if k not in recipes], {k: sorted({b for r in recipes[k] for b in blocked(r, ok)}) for k in lost if k in recipes}
+    return ok, [k for k in lost if k not in recipes], {k: sorted({b for r in recipes[k] for b in blocked(r, ok, stations)}) for k in lost if k in recipes}
 
 
-def blocked(recipe, ok):
+def blocked(recipe, ok, stations):
     groups = [set(g) for g in recipe["groups"]]
     out = []
     for need in recipe["needs"]:
         options = next((g for g in groups if need["item"] in g), {need["item"]})
         if not options & ok:
             out.append(need["item"])
+    # Station qu'aucun objet obtenable ne pose (une tuile que rien ne pose est naturelle : autels, eau...)
+    for tile in recipe["tiles"]:
+        placers = stations.get(tile)
+        if placers and not ok.intersection(placers):
+            out.append(placers[0])
     return out
 
 

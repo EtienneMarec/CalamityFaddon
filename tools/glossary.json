@@ -124,5 +124,6 @@
     "_doc": "Pages de boss en plusieurs PNJ (npcAliases) dont le butin tombe sur le dernier tué, comme dans le jeu (tools/gen_loot.py -> WikiLoot).",
     "pages": ["The Twins", "Leviathan and Anahita", "Exo Mechs"]
   },
+  "pendingIngredients": ["Green Demon Head"],
   "noRedirect": ["Q.C.S.T.T. Blueprint (Exosphere Transporter)", "Q.C.S.T.T. Blueprint (Apocalyptic Slime Statue)", "Mana Blueprint"]
 }
