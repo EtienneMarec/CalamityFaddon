@@ -11,7 +11,7 @@ using Terraria.ModLoader;
 namespace CalamityFandom.Content.Items.Weapons.Summon
 {
     /// <summary>
-    /// Astral Lash: dropped by the Astrageldon Slime (Astrageldon Slime.txt), no page of its own: Calamity++ only.
+    /// Wiki: Astral Lash.txt. Dropped by the Astrageldon Slime (Astrageldon Slime.txt), Calamity++ only.
     /// [choix] Whip of 120 damage, 30 frames, Astral Infection 3 s.
     /// </summary>
     public class AstralLash : ModItem, ICalamityPlusOnly

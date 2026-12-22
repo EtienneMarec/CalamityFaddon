@@ -2941,6 +2941,15 @@ Items: {
 			'''
 	}
 
+	OnyxOverlordsGunsaw: {
+		DisplayName: Onyx Overlord's Gunsaw
+		Tooltip:
+			'''
+			Projects a directed stream of onyx sawblasts while firing bullets rapidly
+			This weapon and its projectiles function as a chainsaw
+			'''
+	}
+
 	OnyxStaff: {
 		DisplayName: Onyx Staff
 		Tooltip: Shoots three black bolts
@@ -7622,6 +7631,8 @@ Projectiles: {
 	StellarKunaiProj.DisplayName: Stellar Kunai
 	FakenadoMinion.DisplayName: Fakenado
 	SharkPlush.DisplayName: Shark Plush
+	OnyxGunsawHoldout.DisplayName: Somewhat Cost-Efficient Chainsaw
+	OnyxSawblade.DisplayName: Onyx Sawblade
 	OnyxShard.DisplayName: Onyx Shard
 	InterfacerBeam.DisplayName: Interfacer Beam
 	ExifFistProj.DisplayName: Exif Fist

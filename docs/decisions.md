@@ -6675,6 +6675,21 @@ manquait le XO-Tell pour que l'Aurikia-5220 soit fabricable.
   **[technique]** Laboratoires : position gardée par Calamity ; vide dans les mondes d'avant 1.5 (page). En multijoueur, le serveur
   fait la téléportation (paquet `LabTeleport`).
 
+### Onyx Overlord's Gunsaw (22/12, `Content/Items/Weapons/Melee/OnyxOverlordsGunsaw.cs`, dans tous les modes)
+
+- Page : 6514 dégâts au contact, critique 23 %, hache 9001 % (le jeu affiche 9000 %, multiple de 5), lames de 8 % à 20,56 % des dégâts en 1,5 s de charge, retour des lames
+  en cercle après le curseur ou la portée maximale, arbres coupés net, rafales de balles.
+- **[choix]** Portée des lames de 15 à 55 blocs selon la charge ; une lame toutes les 0,1 s ; rafale de 4 balles toutes les 0,3 s, à
+  8 % des dégâts chacune (la page ne donne pas leurs dégâts), sans consommer de munitions (la page n'en cite pas). Le contact touche toutes les 8 images.
+- **[choix, provisoire]** Recette sans les Onyx Gun Parts (objet cité sans page, question ouverte dans `docs/OBJETS_CITES.md`) : 1 Onyx
+  Gunblade, 1 Photon Ripper, 20 Shadowspec Bar, Draedon's Forge. La recette complète de la page revient dès que l'objet existe.
+- **[technique]** Écrite d'après la page seulement (sa page la dit issue de CalRemix, dont aucun code n'a été lu ni repris).
+
+### Bandeaux d'état du wiki (22/12, `tools/miraheze/status_overrides.json`)
+
+- **[choix]** 44 pages ne portent plus « à faire » : contenu présent dans le mod ou le jeu (Astral Lash, Exo Enemies, Venom, Effigies...),
+  listes sans bandeau (Bars, Ores, Whips, Wings...), contenu retiré raconté au passé en « historique » (Brimstone Key, Stress, Life Seeker...).
+
 ## 8 bis. Shortstrike (`tools/gen_shortstrike.py`, `Common/Shortstrike/`, page Shortstrike)
 
 - **[validé 22/10]** Système créé d'après la page : jauge de 100 points (1 point tous les 10 dégâts d'épée courte et par

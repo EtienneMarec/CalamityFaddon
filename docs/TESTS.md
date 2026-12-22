@@ -3129,6 +3129,12 @@ Commande : `/wikievent hydrabots` (surface, de nuit de préférence).
 - [ ] **Aurikia-5220** : clic gauche = cercle de 13 destinations (essayer Spawn, Ocean et un laboratoire) ; clic droit =
       téléphone. Une dimension reste grisée tant qu'on n'y est pas allé. Impossible à jeter à la poubelle ou à vendre
 
+## 271. Onyx Overlord's Gunsaw (22/12, les deux modes)
+
+- [ ] `/wikigive Onyx Overlord's Gunsaw` : garder le clic enfoncé. La tronçonneuse suit la souris et blesse au contact, des lames
+      partent jusqu'au curseur (plus loin après 1,5 s) puis reviennent en tournant, des balles partent en rafale, les arbres
+      traversés tombent d'un coup
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (21/12) **Objets de Calamity cités sans page** (liens rouges les plus fréquents du wiki en ligne, venus des
