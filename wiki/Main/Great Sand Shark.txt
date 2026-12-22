@@ -47,6 +47,7 @@ The '''Great Sand Shark''' (Japanese: 偉大なシロザメ ''Idaina shirozame''
 The Great Sand Shark enrages outside of the Desert biome, increasing its attack speed and damage drastically. 
 
 ===Attacks===
+{{dablink|For more elaborate strategies on defeating the Great Sand Shark, see [[Guide:Great Sand Shark strategies]].}}
 
 ====Phase 1====
 *Unless stated otherwise, sand projectiles '''''are not''''' affected by gravity.

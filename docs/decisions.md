@@ -6448,6 +6448,16 @@ infobox ; rareté « C4 » (`RarityC4`) ; prix `{{value|0|0|0|0|5}}` : 5e pièce
 - Toujours sans apparition : Chaos Slime et Accidated Slime (Jelly Monsoon), Cyber Draedon, Crown Jewel, Mastaba, Dollarbob, Mysterious Manager,
   R.OST. Attaques pas faites : Frost Imp, Cuboid Curse, Everquartz, Glitch, Blue Demon, Crimson Kaiju, Charm Gar (IA simple).
 
+### Great Sand Shark (22/12, `Content/NPCs/GreatSandShark/GreatSandSharkFight.cs`, dans tous les modes)
+
+- Le combat de la page remplace l'IA de Calamity (GlobalNPC, `PreAI`) : trois phases (66 % et 33 % de vie), horde de Sand Sharks entre les deux
+  premières, neuf attaques. Stats, butin, dessin et apparition ne changent pas. Dégâts des projectiles : infobox.
+- **[choix]** Horde : 5 / 6 / 8 Sand Sharks, boss intouchable et sous le sable tant qu'il en reste, 45 s au plus. Hors du désert : attaques deux fois
+  plus rapides, dégâts doublés (la page dit « drastically »). Cadences, vitesses, nombre de projectiles, Sandnado de 56 blocs qui suit les dunes et
+  s'arrête à un mur de 7 blocs, attente du tir de dents de 25 % à 100 % du maximum selon la distance.
+- **[choix]** Images : dents de Calamity, Tooth Bomb et Tooth Ball = boule de dents de l'Old Duke teintée, Sandnado de Terraria assombri.
+- Pas fait : l'animation de mort (le corps s'efface dans la tempête, il reste les os). Pas de méthode de Taming.
+
 ## 8 bis. Shortstrike (`tools/gen_shortstrike.py`, `Common/Shortstrike/`, page Shortstrike)
 
 - **[validé 22/10]** Système créé d'après la page : jauge de 100 points (1 point tous les 10 dégâts d'épée courte et par

@@ -46,7 +46,7 @@
 -->[[File:The Cauldron map.png|18px|link=]] [[Guide:The Cauldron strategies|The Cauldron]]{{•}}<!--
 -->[[File:Astrum Aureus map.png|18px|link=]] [[Guide:Astrum Aureus strategies|Astrum Aureus]]{{•}}<!--
 -->[[File:Plaguebringer Goliath map.png|18px|link=]] [[Guide:The Plaguebringer Goliath strategies|The Plaguebringer Goliath]]{{•}}<!--
--->[[File:Great Sand Shark map.png|18px|link=]] The Great Sand Shark{{•}}<!--
+-->[[File:Great Sand Shark map.png|18px|link=]] [[Guide:Great Sand Shark strategies|The Great Sand Shark]]{{•}}<!--
 -->[[File:Ravager map.png|18px|link=]] [[Guide:Ravager strategies|Ravager]]{{•}}<!--
 -->[[Guide:Mirage Mallah strategies|Mirage Mallah]]{{•}}<!--
 -->[[File:Astrum Deus map.png|18px|link=]] [[Guide:Astrum Deus strategies|Astrum Deus]]{{•}}<!--

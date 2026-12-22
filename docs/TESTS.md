@@ -3019,6 +3019,14 @@ Commande : `/wikievent hydrabots` (surface, de nuit de préférence).
 - [ ] Neige en Hardmode : le Primal Aspid crache trois projectiles et te poursuit.
 - [ ] La nuit avant le Hardmode : le Banana Clown lance des bananes qui cassent quelques blocs.
 
+## 255. Nuit du 21/12 (15) : Great Sand Shark
+
+- [ ] Sandstorm's Core dans le désert : le boss saute au-dessus de toi, sort à gauche puis à droite, et projette du sable avec sa queue.
+- [ ] À 66 % de vie : il appelle des Sand Sharks et on ne peut plus le toucher. Une fois tous tués, il revient.
+- [ ] À 33 % de vie : deux grandes tornades, boule de dents frappée par la queue, et lignes dorées avant la pluie de requins.
+- [ ] Sortir du désert : il devient nettement plus rapide et plus fort.
+- [ ] Le tuer : butin et message de victoire comme avant.
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (21/12) **Objets de Calamity cités sans page** (liens rouges les plus fréquents du wiki en ligne, venus des

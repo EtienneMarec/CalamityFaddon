@@ -1,0 +1,43 @@
+The '''[[Great Sand Shark]]''' is a [[Hardmode]] [[boss]] of the [[Desert]]. It appears during a [[Sandstorm]] after 10 [[Sand Shark]]s have been killed once [[Plantera]] is defeated, or when a [[Sandstorm's Core]] is used.
+
+This guide describes the fight as it plays in the Calamity Faddon mod, in both [[Fandom Accuracy|modes]].
+
+== Terrain Preparation ==
+* Fight on a long, flat stretch of the Desert. The boss swims through sand and blocks alike, so walls and boxes do not protect the player.
+* Two rows of [[platform]]s, about 15 blocks apart, help against the Sandnados and the sharks. Leave the ground in sight: most attacks start there.
+* Do not leave the Desert. Outside of it, the boss acts twice as fast and deals twice the damage.
+* The sandstorm lasts for the whole fight and pushes the player. Keep it in mind before a jump.
+
+== Gearing Up ==
+* Wings and a dash, since the boss crosses the whole screen in one leap.
+* Weapons that reach far: it spends about half of the fight under the sand.
+* A weapon that hits several enemies helps against the horde of Sand Sharks.
+
+== The Fight ==
+=== Phase 1 (100% to 66% health) ===
+* '''Leap''': it jumps over the player and drops sand under itself. Run under it, toward the place it came from.
+* '''Breaches''': it comes out on one side, then on the other, {{dv|3|4|5}} times. Each time it crosses the ground, sand flies in a circle. Stay in the middle and slip between the grains.
+* '''Tail''': only its tail comes out, and throws sand upward. This sand falls back: move away from the tail. It is the best moment to attack.
+
+=== The horde ===
+At 66% health it roars and calls {{dv|5|6|8}} Sand Sharks. It stays below and cannot be hurt until they are defeated.
+
+=== Phase 2 (66% to 33% health) ===
+* '''Bouncing leap''': a circle of sand when it comes out, and another one where it bounces. It bounces where the player stood when it jumped, so do not stay there.
+* '''Shotgun of teeth''': its head comes out near the player, and gold dust gathers around its mouth. The farther the player is, the longer it waits. Jump as soon as the dust stops.
+* '''Tooth Bomb''': a ball that bounces {{dv|2|3|4}} times and throws a ring of teeth each time. Stay far from it, the gaps grow with distance.
+
+=== Phase 3 (below 33% health) ===
+* '''Tooth Ball''': it throws a ball, then strikes it with its tail. The ball starts very fast and slows down: dodge when the tail moves, not when the ball appears.
+* '''Sandnados''': two very tall tornadoes start from the boss, one on each side, and slide away from it. Stay above the boss, or be ready to dash through.
+* '''Stream of teeth''': a dense stream aimed at the player for a second and a half. Keep moving in the same direction.
+* '''Shark rain''': golden lines show where the Sand Sharks will come out. Stand between two lines until they have fallen back.
+
+== General Tips ==
+* The sand does not stop its teeth or its sand: nothing on the ground is a shelter.
+* Save the strongest [[buff]]s and cooldowns for the last phase, where the attacks follow each other without a break.
+
+{{Guides
+| show-main = yes
+| show-boss = yes
+}}

@@ -125,7 +125,7 @@ intégrer leurs pages (ici, ou en sous-mods), et les addons pas encore classés.
 
 - [x] **Arbres de craft** (22/12) : les 35 pages `* Crafting tree`, plus Essential Essence Bar et Alloy Bar, sont écrites depuis les vraies
       recettes du jeu par `python tools/gen_crafting_trees.py` (à relancer après `selftest.py --mode all` si des recettes changent).
-- [ ] **Un guide de stratégie par boss** (`Guide:<Boss> strategies`) : 36 guides existent (Fandom), environ 60 boss
+- [x] **Un guide de stratégie par boss** (`Guide:<Boss> strategies`) : 36 guides existent (Fandom), environ 60 boss
       du wiki n'en ont pas (comptage par l'infobox, à affiner : boss inventés, de blague ou d'addon compris), d'où des
       liens « manquants ». Écrire au moins un guide court (apparition, attaques, conseils, équipement) pour chaque boss
       implémenté ; mettre à jour les guides existants dont le combat a changé (Meatmetal Sans / Ravager et Crabulon : faits le 21/12).
@@ -134,9 +134,8 @@ intégrer leurs pages (ici, ou en sous-mods), et les addons pas encore classés.
       Garon, Sigmund, Supreme Cryogen, Grand Thunder Cnidrion, Pandora, Profusion, Acidsighter, Mechawyrm, Bizhaarim,
       Xeroc, Yald'xoroath, Umbrus, The Calamity, Unstable Calamity, Exodygen, Scramodogen, Mirage Mallah, Ceasing Void,
       Devil of Vehemence, The Forbidden Lantern, Destroyer of Sanity, Distortion Essence Sphere (tous les boss du mod
-      ont maintenant le leur). Reste : Great Sand Shark, dont la page
-      décrit des attaques que le Great Sand Shark de Calamity n'a pas (Tooth Bomb, Sandnado, trois phases) : rendre le boss
-      conforme d'abord (lot de mod), ou corriger la page.
+      ont maintenant le leur). Great Sand Shark : combat
+      refait d'après sa page puis guide (22/12). Tous les boss jouables ont leur guide.
 - [ ] Relire les autres pages `Guide:` (progression, classes) une fois le contenu stabilisé.
 
 ## Idées de l'utilisateur à placer
