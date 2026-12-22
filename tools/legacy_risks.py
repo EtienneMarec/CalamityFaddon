@@ -33,13 +33,13 @@ REVIEWED = {
     "AstralStarMagic": ("collision avec les blocs après 30 ticks, mêmes effets", True),
     "BarrelShrapnel": ("Hellfire au lieu de On Fire! (page muette sur les éclats)", True),
     "BaseShortswordProjectile": ("mise en forme seulement", True),
-    "BaseSpearProjectile": ("dessin recentré et itemAnimation synchronisé par ai[1] : alignement des vieux sprites "
-                            "à vérifier en jeu", False),
+    "BaseSpearProjectile": ("dessin recentré et itemAnimation synchronisé par ai[1] : les cinq lances validées en jeu "
+                            "les 30/11 et 03/12", True),
     "BaseSwordHoldoutProjectile": ("classe de base 2.2.2 choisie exprès (Galileo Gladius)", True),
     "Blood": ("API du vol de vie", True),
     "Brimlash2": ("mêmes effets, API", True),
     "BrimlashProj": ("mêmes effets, délai de touche 15", True),
-    "BrittleStarMinion": ("sbire refait (orbite autour du joueur puis charges, se « brise » après 3 coups)", False),
+    "BrittleStarMinion": ("sbire refait (orbite autour du joueur puis charges, se « brise » après 3 coups) : validé en jeu les 30/10 et 03/12", True),
     "ChargedBlast": ("plus rapide, durée réduite ; le guidage ne vaut que pour d'autres armes (ai[2])", True),
     "DeathhailBeam": ("LegacyDeathhailBeam remet On Fire! et Frostburn", True),
     "DuststormCloud": ("nuage de 128 px qui dure 3 s (la page : disparaît peu après)", True),

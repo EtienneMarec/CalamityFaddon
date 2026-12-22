@@ -6781,6 +6781,13 @@
       "difficulty": "revengeance"
      },
      "conditionText": "Revengeance"
+    },
+    {
+     "item": "Plumage Pow",
+     "min": 1,
+     "max": 1,
+     "chance": 0.1,
+     "itemPage": "Plumage Pow.txt"
     }
    ]
   },
@@ -14762,6 +14769,13 @@
      "itemPage": "Living Shard.txt",
      "minExpert": 8,
      "maxExpert": 11
+    },
+    {
+     "item": "Venus Flytrap",
+     "min": 1,
+     "max": 1,
+     "chance": 0.1,
+     "itemPage": "Venus Flytrap.txt"
     }
    ],
    "itemPagesOnly": true
@@ -22819,6 +22833,21 @@
    "chance": 0.2,
    "source": "Any Hallowed enemy post-Wave 7",
    "itemPage": "Flashing Light Essence.txt"
+  },
+  {
+   "target": "enemy",
+   "condition": {
+    "biome": "dungeon",
+    "downed": [
+     "plantera"
+    ]
+   },
+   "item": "Hateful Energy",
+   "min": 1,
+   "max": 1,
+   "chance": 0.05,
+   "source": "any Dungeon enemy (After Plantera has been defeated)",
+   "itemPage": "Hateful Energy.txt"
   },
   {
    "target": "enemy",

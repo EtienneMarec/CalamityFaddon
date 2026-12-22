@@ -2879,15 +2879,10 @@ Créer un personnage avec ce nom
 
 ## 239. Nuit du 20/12 (7) : portages revus contre Calamity 2.2.2
 
-`/wikigive Shock Grenade, Soul Edge, Seabound Staff, Marnite Spear, Fulguration Halberd`
-
-`/wikigive Heart Rapier, Urchin Spear, Diseased Pike`
+`/wikigive Shock Grenade, Soul Edge` (les lances et la Seabound Staff ont déjà été validées les 30/11 et 03/12 : retirées)
 
 - [ ] Shock Grenade, frappe furtive : l'ennemi dans l'aura électrique reste Electrified 3 s (plus 1 s).
 - [ ] Soul Edge : les âmes infligent Crush Depth (3 s grande, 2 s moyenne, 1 s petite), se guident et explosent à leur mort.
-- [ ] Seabound Staff : le sbire suit le joueur et attaque, sans bug (Brittle Star de 2.2.2 : tourne autour du joueur puis charge).
-- [ ] Les cinq lances : le sprite est aligné sur la main et sur l'axe du coup (pas décalé ni tourné de travers), en
-  tapant à gauche et à droite.
 
 ## 240. Nuit du 20/12 (8) : butin Expert d'Exodygen et de Sigmund
 
@@ -3086,6 +3081,19 @@ Commande : `/wikievent hydrabots` (surface, de nuit de préférence).
 - [ ] Shadowspec Bar (Draedon's Forge) : plus de Primordial Light Shard dans la recette.
 - [ ] Normality Relocator : Rod of Discord à la place de la Psy Rod ; Aetherflux Cannon : Nano Purge à la place de l'Onyx Purge.
 - [ ] Flaming Ice Bow (Mythril Anvil) : Ice Bow, 23 Living Fire Block, 23 Ice Block.
+
+## 265. Huit accessoires qui ne faisaient rien (22/12, les deux modes)
+
+- [ ] `/wikigive Architect Whirlhammer, Illucenic Eye, Eye of Architectory, Astral Pearl` puis
+      `/wikigive Glittering Astral Eye, Astral Arcanoid Base, Lunar Arcanoid Base, Godterminal Arcanoid Base`
+- [ ] Architect Whirlhammer : clic gauche = un marteau va au curseur et y tourne 4 s ; clic droit = carré 3x3 de glace, disparu après 15 s.
+- [ ] Illucenic Eye : clic droit sur un zombie = il tombe au plafond et y marche ; second clic = il redescend. Rien sur un boss ou un ennemi volant.
+- [ ] Eye of Architectory : clic droit sur un ennemi (marque), puis clic droit ailleurs = il y arrive la tête en bas, avec 3 boules de feu ; sans marque =
+      carré 3x3 vert ; clic gauche = 2 boules de feu et 2 marteaux.
+- [ ] Astral Pearl : les tirs tournent un peu vers les ennemis. Glittering Astral Eye : pareil, et un tir qui dure 2 s lâche une boule de feu.
+- [ ] Astral Arcanoid Base (touche F : elle va au curseur ; tenue 1,5 s : elle le suit) : contact et étoile toutes les 2 s.
+- [ ] Lunar puis Godterminal Arcanoid Base : clic gauche = la base va au curseur ; aura autour ; la seconde tire des projectiles qui éclatent en quatre.
+- [ ] Recettes : Hell Burst et Blood Relic (Mythril Anvil), Gel Sword (Static Refiner). Dungeon après Plantera : Hateful Energy (5 %).
 
 ## Décisions en attente (pas des tests)
 

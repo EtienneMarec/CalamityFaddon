@@ -9,7 +9,10 @@
 | hardmode = yes
 }}
 
-'''Nightmare Fuel''' is a [[Hardmode]] post-[[Plantera]] [[Crafting materials|crafting material]] dropped by various enemies in the [[Dungeon]].
+{{item drops infobox
+| any Dungeon enemy (After [[Plantera]] has been defeated) | 1 | 5%
+}}
+'''Hateful Energy''' is a [[Hardmode]] post-[[Plantera]] [[Crafting materials|crafting material]] dropped by various enemies in the [[Dungeon]].
 
 == Crafting ==
 === Used in ===

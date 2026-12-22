@@ -4808,6 +4808,82 @@ Items: {
 			'''
 	}
 
+	ArchitectWhirlhammer: {
+		DisplayName: Architect Whirlhammer
+		Tooltip:
+			'''
+			Left click anywhere to launch a hammer there, the hammer will spin for 4 seconds before vanishing
+			Right click anywhere to create a 3x3 square of Temporary Ice Blocks
+			'''
+	}
+
+	IllucenicEye: {
+		DisplayName: Illucenic Eye
+		Tooltip:
+			'''
+			Right click on an enemy to change their gravity
+			Doesn't work on bosses, minibosses and flying enemies
+			'''
+	}
+
+	EyeOfArchitectory: {
+		DisplayName: Eye of Architectory
+		Tooltip:
+			'''
+			Right click on an enemy to put a teleportation tag on them
+			Right clicking again will teleport the enemy upside down to the cursor's position with a burst of three lunar fireballs
+			Right clicking without putting a teleportation tag will create a 3x3 square of temporary babilplate
+			Left clicking will shoot 2 fireballs and 2 spinning hammers
+			'''
+	}
+
+	AstralPearl: {
+		DisplayName: Astral Pearl
+		Tooltip:
+			'''
+			Gives all projectiles homing
+			'''
+	}
+
+	GlitteringAstralEye: {
+		DisplayName: Glittering Astral Eye
+		Tooltip:
+			'''
+			All your projectiles are homing and create a homing fireball every 2 seconds
+			'''
+	}
+
+	AstralArcanoidBase: {
+		DisplayName: Astral Arcanoid Base
+		Tooltip:
+			'''
+			Summons an Astral Arcanoid Base that hovers in place
+			Press the Arcanoid Orb key to relocate the base to your cursor for 7 mana
+			Press down the key to allow the minion to follow your cursor at the cost of draining your mana quickly
+			The Astral Arcanoid Base deals heavy contact damage and shoots out astral stars at enemies
+			'''
+	}
+
+	LunarArcanoidBase: {
+		DisplayName: Lunar Arcanoid Base
+		Tooltip:
+			'''
+			Summons an Arcanoid orb that stays where you put it
+			Left click anywhere to move the orb to that place
+			The Orb creates an aura that damages enemies and lowers their stats
+			'''
+	}
+
+	GodterminalArcanoidBase: {
+		DisplayName: Godterminal Arcanoid Base
+		Tooltip:
+			'''
+			Summons an Arcanoid orb that stays where you put it
+			Left click anywhere to move the orb to that place
+			The Orb shoots Cluster Bullets and creates an aura that inflicts God Slayer Inferno
+			'''
+	}
+
 	ArcanoidOrb: {
 		DisplayName: Arcanoid Orb
 		Tooltip:
@@ -8329,6 +8405,15 @@ Projectiles: {
 	PopsicleShard.DisplayName: Ice Shard
 	AuricDwarf.DisplayName: Auric Dwarf
 	LatchSlime.DisplayName: Slime
+	AstralBaseMinion.DisplayName: Astral Arcanoid Base
+	LunarBaseMinion.DisplayName: Lunar Arcanoid Base
+	GodterminalBaseMinion.DisplayName: Godterminal Arcanoid Base
+	ArcanoidStar.DisplayName: Astral Arcanoid Star
+	GodterminalCluster.DisplayName: Cluster Bullet
+	SpinningWhirlhammer.DisplayName: Architect Whirlhammer
+	ArchitectoryHammer.DisplayName: Architect Whirlhammer
+	LunarFireball.DisplayName: Lunar Fireball
+	HomingAstralFireball.DisplayName: Homing Astral Fireball
 	ArcanoidOrbMinion.DisplayName: Arcanoid Orb
 	BulwarkStar.DisplayName: Astral Star
 	FrozenMeat.DisplayName: Frozen Meat
@@ -9752,6 +9837,26 @@ Buffs: {
 	GelSlimeBuff: {
 		DisplayName: Gelatinous Friend
 		Description: A slime fights for you
+	}
+
+	AstralBaseBuff: {
+		DisplayName: Astral Arcanoid Base
+		Description: The base strikes for you
+	}
+
+	LunarBaseBuff: {
+		DisplayName: Lunar Arcanoid Base
+		Description: The base strikes for you
+	}
+
+	GodterminalBaseBuff: {
+		DisplayName: Godterminal Arcanoid Base
+		Description: The base strikes for you
+	}
+
+	LunarAuraDebuff: {
+		DisplayName: Lunar Aura
+		Description: The pressure of the moon rips you apart
 	}
 
 	ArcanoidOrbBuff: {

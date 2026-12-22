@@ -2,6 +2,13 @@
 
  ============ Static Refiner ============
 
+-->
+{{recipes/register
+| station = Static Refiner
+| result = Gel Sword | amount = 1
+| Purified Gel | 12
+| Gel | 30
+}}<!--
 -->{{recipes/register
 | station = Static Refiner
 | result = Gelitic Blade | amount = 1

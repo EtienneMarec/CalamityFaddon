@@ -2,6 +2,23 @@
 
  ============ Ancient Manipulator ============
 
+-->
+{{recipes/register
+| station = Ancient Manipulator
+| result = Illucenic Eye | amount = 1
+| Gravitation Potion | 10
+| Lens | 6
+| Luminite Bar | 8
+}}<!--
+-->
+{{recipes/register
+| station = Ancient Manipulator
+| result = Eye of Architectory | amount = 1
+| Illucenic Eye | 1
+| Architect Whirlhammer | 1
+| Nebula Fragment | 10
+| Luminite Bar | 8
+}}<!--
 -->{{recipes/register
 | station = Ancient Manipulator
 | result = The Absorber | amount = 1

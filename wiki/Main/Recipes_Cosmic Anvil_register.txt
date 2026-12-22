@@ -2,6 +2,13 @@
 
  ============ Cosmic Anvil ============
 
+-->
+{{recipes/register
+| station = Cosmic Anvil
+| result = Godterminal Arcanoid Base | amount = 1
+| Lunar Arcanoid Base | 1
+| Cosmilite Bar | 10
+}}<!--
 -->{{recipes/register
 | station = Cosmic Anvil
 | result = 22 Hornet Round | amount = 222

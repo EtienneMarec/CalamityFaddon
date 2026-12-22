@@ -43,7 +43,10 @@ def duration_seconds(raw):
 INVENTED_HISTORICAL = set(json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "historical_invented.json"),
                                          encoding="utf-8"))["pages"])
 # Blocs écrits à la main (classe C#, comportement propre) : jamais générés (18/12, Content/Tiles/Caelus/CaelusOres.cs)
-HANDWRITTEN = {"Pitchblende", "Primordial Ore"}
+HANDWRITTEN = {"Pitchblende", "Primordial Ore",
+               # Accessoires de Content/Items/Accessories/Lot1222/ (22/12)
+               "Architect Whirlhammer", "Illucenic Eye", "Eye of Architectory", "Astral Pearl", "Glittering Astral Eye",
+               "Astral Arcanoid Base", "Lunar Arcanoid Base", "Godterminal Arcanoid Base"}
 MATERIAL_TYPES = {"crafting material", "crafting materials", "bar", "soul", "energy source"}  # Char Matter : énergie de Draedon
 MAX_SPRITE = 96  # au-delà, réduction par un facteur entier (illustrations du wiki, ex. « Mars Bars »)
 # Objets dessinés (et ramassables) en plus grand au sol, d'après une image du wiki (décision du 22/10, docs/decisions.md).

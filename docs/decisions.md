@@ -6573,6 +6573,25 @@ Pareil dans les deux modes. Images, butin et valeurs : pages ; ce qui suit n'y e
 - **The Melter** : Pure Dark de The Void, après Plantera, un à la fois (poids 0,04). **[choix]** La page ne donne ni dégâts ni image : 140 au
   contact, 100 pour le sang (Poisoned 10 s) ; Blood Zombie sombre et plus grand ; à plus de 30 cases ou trop haut, saut ou salve au hasard.
 
+### Huit accessoires qui n'étaient que des matériaux (22/12, `Content/Items/Accessories/Lot1222/`)
+
+Type « Crafting material » et type2 « Covering » : `gen_items.py` en faisait des matériaux sans effet. Ils sont maintenant dans son
+`HANDWRITTEN`. Pareil dans les deux modes ; effets, dégâts et prix : pages. Ce qui suit n'y est pas.
+
+- **[choix] Recettes que le wiki ne donne pas** (écrites dans les registres de `wiki/`) : Illucenic Eye = 10 Gravitation Potion, 6 Lens,
+  8 Luminite Bar ; Eye of Architectory = Illucenic Eye, Architect Whirlhammer, 10 Nebula Fragment, 8 Luminite Bar (Ancient Manipulator) ;
+  Godterminal Arcanoid Base = Lunar Arcanoid Base, 10 Cosmilite Bar (Cosmic Anvil) ; Gel Sword = 12 Purified Gel, 30 Gel (Static Refiner) ;
+  Hell Burst = son ancienne recette de Calamity ; Blood Relic = 5 Unholy Core, 2 Soul of Night (Mythril Anvil).
+- **[choix] Butin que le wiki ne donne pas** (écrit dans l'infobox des pages, lu par `gen_loot.py`) : Venus Flytrap 10 % sur Plantera, Plumage Pow
+  10 % sur Yharon ; Hateful Energy 5 % sur les ennemis du Dungeon après Plantera (la page dit « various enemies », sans chance).
+- **Illucenic Eye** : **[choix]** un second clic droit remet l'ennemi à l'endroit. Ennemis à icône sur la carte = minibosses, pas touchés.
+- **Eye of Architectory** : **[choix]** clic gauche toutes les 0,75 s ; marque perdue si l'ennemi meurt ou si l'accessoire est retiré ; « babilplate » =
+  Elumplate teintée en vert. Portée des blocs : 50 cases ; ils durent 15 s (page de l'Architect Whirlhammer), ne remplacent rien et ne donnent rien.
+- **Lunar et Godterminal Arcanoid Base** : **[choix]** aura de 15 cases ; un cluster toutes les 1,5 s, jusqu'à 50 cases. Les bases ne prennent pas de place de
+  serviteur, comme l'Arcanoid Orb.
+- **Astral Pearl, Glittering Astral Eye** : **[choix]** guidage léger (au plus 1,7 degré par image, à 20 cases, en vue directe) ; ni serviteurs, ni
+  tourelles, yoyos, fléaux, lances, fouets ou objets tenus. 30 boules de feu au plus.
+
 ## 8 bis. Shortstrike (`tools/gen_shortstrike.py`, `Common/Shortstrike/`, page Shortstrike)
 
 - **[validé 22/10]** Système créé d'après la page : jauge de 100 points (1 point tous les 10 dégâts d'épée courte et par

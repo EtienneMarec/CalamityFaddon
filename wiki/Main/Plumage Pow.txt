@@ -19,7 +19,10 @@
 | element4 = Electricity
 }}
 
-The '''Plumage Pow''' is a Godseeker-Mode [[flail]]. It throws out a severed Yharim head that fires circles of auric bolts at enemies.
+{{item drops infobox
+| [[Jungle Dragon, Yharon]] | 1 | 10%
+}}
+The '''Plumage Pow''' is a Godseeker-Mode [[flail]] dropped by [[Jungle Dragon, Yharon|Yharon]]. It throws out a severed Yharim head that fires circles of auric bolts at enemies.
 
 {{modifier|meleealt}}
 

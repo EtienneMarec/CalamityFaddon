@@ -3380,6 +3380,68 @@
    "page": "Recipes_Ancient Altar_register.txt"
   },
   {
+   "result": "Illucenic Eye",
+   "amount": 1,
+   "stations": [
+    "Ancient Manipulator"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Gravitation Potion"
+     ],
+     "stack": 10
+    },
+    {
+     "items": [
+      "Lens"
+     ],
+     "stack": 6
+    },
+    {
+     "items": [
+      "Luminite Bar"
+     ],
+     "stack": 8
+    }
+   ],
+   "page": "Recipes_Ancient Manipulator_register.txt"
+  },
+  {
+   "result": "Eye of Architectory",
+   "amount": 1,
+   "stations": [
+    "Ancient Manipulator"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Illucenic Eye"
+     ],
+     "stack": 1
+    },
+    {
+     "items": [
+      "Architect Whirlhammer"
+     ],
+     "stack": 1
+    },
+    {
+     "items": [
+      "Nebula Fragment"
+     ],
+     "stack": 10
+    },
+    {
+     "items": [
+      "Luminite Bar"
+     ],
+     "stack": 8
+    }
+   ],
+   "page": "Recipes_Ancient Manipulator_register.txt"
+  },
+  {
    "result": "The Absorber",
    "amount": 1,
    "stations": [
@@ -24508,6 +24570,28 @@
    "page": "Recipes_Cooking Pot_register.txt"
   },
   {
+   "result": "Godterminal Arcanoid Base",
+   "amount": 1,
+   "stations": [
+    "Cosmic Anvil"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Lunar Arcanoid Base"
+     ],
+     "stack": 1
+    },
+    {
+     "items": [
+      "Cosmilite Bar"
+     ],
+     "stack": 10
+    }
+   ],
+   "page": "Recipes_Cosmic Anvil_register.txt"
+  },
+  {
    "result": "22 Hornet Round",
    "amount": 222,
    "stations": [
@@ -43619,6 +43703,68 @@
     }
    ],
    "page": "Recipes_Glass Kiln_register.txt"
+  },
+  {
+   "result": "Hell Burst",
+   "amount": 1,
+   "stations": [
+    "Mythril Anvil"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Flamelash"
+     ],
+     "stack": 1
+    },
+    {
+     "items": [
+      "Crystal Vile Shard"
+     ],
+     "stack": 1
+    },
+    {
+     "items": [
+      "Dark Shard"
+     ],
+     "stack": 2
+    },
+    {
+     "items": [
+      "Soul of Night"
+     ],
+     "stack": 10
+    },
+    {
+     "items": [
+      "Soul of Fright"
+     ],
+     "stack": 5
+    }
+   ],
+   "page": "Recipes_Hardmode Anvil_register.txt"
+  },
+  {
+   "result": "Blood Relic",
+   "amount": 1,
+   "stations": [
+    "Mythril Anvil"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Unholy Core"
+     ],
+     "stack": 5
+    },
+    {
+     "items": [
+      "Soul of Night"
+     ],
+     "stack": 2
+    }
+   ],
+   "page": "Recipes_Hardmode Anvil_register.txt"
   },
   {
    "result": "Canopic Jar",
@@ -68647,6 +68793,28 @@
     }
    ],
    "page": "Recipes_Solidifier_register.txt"
+  },
+  {
+   "result": "Gel Sword",
+   "amount": 1,
+   "stations": [
+    "Static Refiner"
+   ],
+   "ingredients": [
+    {
+     "items": [
+      "Purified Gel"
+     ],
+     "stack": 12
+    },
+    {
+     "items": [
+      "Gel"
+     ],
+     "stack": 30
+    }
+   ],
+   "page": "Recipes_Static Refiner_register.txt"
   },
   {
    "result": "Gelitic Blade",

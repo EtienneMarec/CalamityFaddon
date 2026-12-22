@@ -116,6 +116,11 @@ def blocked(recipe, ok, stations):
     return out
 
 
+# Sources réelles que ce script ne sait pas lire (vérifiées à la main le 22/12) : Shimmer après Moon Lord, Shimmer sanguin,
+# blocs posés par la génération du monde
+VERIFIED = {"Ferro Claws", "Deadflower", "Sanguined Catarachedrae", "Aether Dirt", "Frozen Ash", "Overgrown Gravel", "Torrefied Tephra"}
+
+
 def main():
     code = code_sources(ROOT, "CalamityFandom")
     code.update({k: v for k, v in code_sources(CALAMITY, "CalamityMod").items() if k not in code})
@@ -124,7 +129,7 @@ def main():
         data = load(mode)
         names = data["names"]
         _, nothing, stuck, dead = analyse(data, code)
-        ours = [k for k in nothing if k.startswith("CalamityFandom/")]
+        ours = [k for k in nothing if k.startswith("CalamityFandom/") and names[k] not in VERIFIED]
         theirs = [k for k in nothing if k.startswith("CalamityMod/")]
         print(f"{mode} : {len(ours)} objets du mod et {len(theirs)} de Calamity sans source ; {len(stuck)} recettes bloquées ; {len(dead)} infaisables d'objets qui ont une autre source")
         lines += [f"## {mode}", "", f"### Objets du mod sans aucune source ({len(ours)})", ""]

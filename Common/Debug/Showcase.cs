@@ -76,6 +76,8 @@ namespace CalamityFandom.Common.Debug
         /// <summary>Camera position between the player (0) and the first NPC (1).</summary>
         public float Focus { get; set; } = 0.5f;
         public float Zoom { get; set; } = 1f;
+        /// <summary>Right clicks on the target every second (accessories with a right click).</summary>
+        public bool RightClick { get; set; }
         public bool HidePlayer { get; set; }
         public bool Ui { get; set; }
     }
@@ -675,6 +677,8 @@ namespace CalamityFandom.Common.Debug
                 Main.mouseX = (int)aim.X;
                 Main.mouseY = (int)aim.Y;
             }
+            if (Showcase.Current.RightClick)
+                Main.mouseRight = Main.mouseRightRelease = Main.GameUpdateCount % 60 == 0;
         }
 
         private Vector2 last;

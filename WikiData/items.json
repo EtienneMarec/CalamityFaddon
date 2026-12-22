@@ -272,18 +272,6 @@
    ]
   },
   {
-   "name": "ArchitectWhirlhammer",
-   "displayName": "Architect Whirlhammer",
-   "page": "Architect Whirlhammer.txt",
-   "width": 36,
-   "height": 36,
-   "frames": 1,
-   "ticksPerFrame": 5,
-   "rare": 5,
-   "maxStack": 9999,
-   "value": 250000
-  },
-  {
    "name": "AreanConduitPlating",
    "displayName": "Arean Conduit Plating",
    "page": "Arean Conduit Plating.txt",
@@ -348,30 +336,6 @@
     139,
     109
    ]
-  },
-  {
-   "name": "AstralArcanoidBase",
-   "displayName": "Astral Arcanoid Base",
-   "page": "Astral Arcanoid Base.txt",
-   "width": 58,
-   "height": 42,
-   "frames": 1,
-   "ticksPerFrame": 5,
-   "rare": 5,
-   "maxStack": 1,
-   "value": 500000
-  },
-  {
-   "name": "AstralPearl",
-   "displayName": "Astral Pearl",
-   "page": "Astral Pearl.txt",
-   "width": 28,
-   "height": 28,
-   "frames": 1,
-   "ticksPerFrame": 5,
-   "rare": 6,
-   "maxStack": 1,
-   "value": 577500
   },
   {
    "name": "AuricDirt",
@@ -1670,18 +1634,6 @@
    ]
   },
   {
-   "name": "EyeOfArchitectory",
-   "displayName": "Eye of Architectory",
-   "page": "Eye of Architectory.txt",
-   "width": 48,
-   "height": 48,
-   "frames": 1,
-   "ticksPerFrame": 5,
-   "rare": 5,
-   "maxStack": 9999,
-   "value": 750000
-  },
-  {
    "name": "FaeDust",
    "displayName": "Fae Dust",
    "page": "Fae Dust.txt",
@@ -1908,30 +1860,6 @@
    "rare": 15,
    "maxStack": 9999,
    "value": 2250000
-  },
-  {
-   "name": "GlitteringAstralEye",
-   "displayName": "Glittering Astral Eye",
-   "page": "Glittering Astral Eye.txt",
-   "width": 26,
-   "height": 42,
-   "frames": 4,
-   "ticksPerFrame": 6,
-   "rare": 5,
-   "maxStack": 9999,
-   "value": 393500
-  },
-  {
-   "name": "GodterminalArcanoidBase",
-   "displayName": "Godterminal Arcanoid Base",
-   "page": "Godterminal Arcanoid Base.txt",
-   "width": 58,
-   "height": 42,
-   "frames": 1,
-   "ticksPerFrame": 5,
-   "rare": 13,
-   "maxStack": 1,
-   "value": 2500000
   },
   {
    "name": "GoldFlahBrick",
@@ -2180,18 +2108,6 @@
    ]
   },
   {
-   "name": "IllucenicEye",
-   "displayName": "Illucenic Eye",
-   "page": "Illucenic Eye.txt",
-   "width": 30,
-   "height": 32,
-   "frames": 1,
-   "ticksPerFrame": 5,
-   "rare": 5,
-   "maxStack": 9999,
-   "value": 500000
-  },
-  {
    "name": "Laceline",
    "displayName": "Laceline",
    "page": "Laceline.txt",
@@ -2304,18 +2220,6 @@
    "rare": 6,
    "maxStack": 9999,
    "value": 52000
-  },
-  {
-   "name": "LunarArcanoidBase",
-   "displayName": "Lunar Arcanoid Base",
-   "page": "Lunar Arcanoid Base.txt",
-   "width": 58,
-   "height": 42,
-   "frames": 1,
-   "ticksPerFrame": 5,
-   "rare": 10,
-   "maxStack": 1,
-   "value": 1000000
   },
   {
    "name": "LushFruitMix",

@@ -1,6 +1,23 @@
 {{recipes/register/note}}<!--
 
  ============ Mythril Anvil ============
+-->
+{{recipes/register
+| station = Mythril Anvil
+| result = Hell Burst | amount = 1
+| Flamelash | 1
+| Crystal Vile Shard | 1
+| Dark Shard | 2
+| Soul of Night | 10
+| Soul of Fright | 5
+}}<!--
+-->
+{{recipes/register
+| station = Mythril Anvil
+| result = Blood Relic | amount = 1
+| Unholy Core | 5
+| Soul of Night | 2
+}}<!--
 -->{{recipes/register
 | station = Mythril Anvil
 | result = {{mode||Canopic Jar}} | amount = 1
