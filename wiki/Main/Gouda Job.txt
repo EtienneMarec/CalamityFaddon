@@ -1,3 +1,11 @@
+{{item infobox
+| type = Crafting material
+| stack = 9999
+| tooltip = it's a job that's a gouda job... pretty scary word isn't it
+| rare = 11
+| sell = {{value|0|8}}
+}}
+
 it's a job that's a gouda
 
 

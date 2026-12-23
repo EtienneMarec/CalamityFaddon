@@ -1,6 +1,22 @@
-The '''SkyaIcon Spallation'''  is a craftable Godseeker Mode [[Summon weapons|Summon weapon]] that is the direct upgrade of the [[Calamari's Lament]] and the final upgrade to the [[Squirrel Baron Staff]]. It summons a drone that fires lasers that inflict [[Miracle Blight]].
+{{item infobox
+| type = Weapon
+| damage = 420
+| damagetype = Summon
+| knockback = 2
+| mana = 10
+| use = 20
+| stack = 1
+| tooltip = Uses 1 minion slot<br/>Summons a drone that fires lasers that inflict Miracle Blight
+| debuff = Miracle Blight
+| rare = 15
+| hardmode = yes
+| postml = yes
+| sell = {{value|0|30}}
+}}
 
-{{Modifier|ranged}}
+The '''Skyalcon Spallation'''  is a craftable Godseeker Mode [[Summon weapons|Summon weapon]] that is the direct upgrade of the [[Calamari's Lament]] and the final upgrade to the [[Squirrel Baron Staff]]. It summons a drone that fires lasers that inflict [[Miracle Blight]].
+
+{{Modifier|summon}}
 
 == Crafting ==
 
@@ -8,4 +24,4 @@ The '''SkyaIcon Spallation'''  is a craftable Godseeker Mode [[Summon weapons|Su
 {{recipes|result={{PAGENAME}}}}
 
 === Used In ===
-{{recipes|ingredient={{PAGENAME}}}}{{Master Template Weapons|show-main=yes|show-ranged=yes}}
+{{recipes|ingredient={{PAGENAME}}}}{{Master Template Weapons|show-main=yes|show-summon=yes}}
