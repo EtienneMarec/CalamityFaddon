@@ -5,7 +5,7 @@
 | damagetype = Rogue
 | damage = {{mode|122|1420}}
 | knockback = 4
-| velocity = 20
+| velocity = {{mode|20|10}}
 | rare = 13
 | tooltip = Slice ‘n dice<br/>Stealth strikes throw four at once
 | sell = {{mode|{{value|0|26}}|{{value|0|35|0|0}}}}

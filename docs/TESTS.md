@@ -3235,6 +3235,12 @@ En Calamity++, ces objets restent ceux de Calamity.
 - [ ] **Colliers** : un requin attaque les ennemis proches ; il suit le curseur quand on tient une arme d'invocateur.
 - [ ] La touche U rappelle le requin près du joueur ; un second appui le renvoie. Le retirer le fait disparaître.
 
+## 281. Puissance des outils et vies (fiches du wiki)
+
+- [ ] Full Fandom : la Spadefish lancée (34 %) ne casse plus l'Ebonstone ni le Demonite, mais creuse la pierre et l'or.
+- [ ] Full Fandom : Marnite Obliterator (50 % de pioche, 30 % de hache) coupe un arbre. En Calamity++ : pas de hache.
+- [ ] Full Fandom : Crystyl Crusher à 300 % de pioche ; son rayon casse toujours les blocs proches du curseur.
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (21/12) **Objets de Calamity cités sans page** (liens rouges les plus fréquents du wiki en ligne, venus des

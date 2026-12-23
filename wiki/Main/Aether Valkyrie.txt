@@ -4,7 +4,7 @@
 | environment2 = Rain
 | ai = Aether Valkyrie AI
 | damage = {{dv|38|76}} (Contact)<br/>{{dv|80|100}}
-| life = {{dv|10,000|15,000}}
+| life = {{mode|{{dv|10,000|15,000}}|{{dv|10,000|20,000}}}}
 | defense = 18
 | dr = 5%
 | knockback = {{dv|95%|95.5%}}

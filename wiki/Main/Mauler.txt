@@ -3,7 +3,7 @@
 | environment = Acid Rain
 | ai = Mauler AI
 | damage = {{element|Poison}} {{dv|135|boost=0.1}} (Contact)<br/>{{element|Poison}} {{dv|100|180||207}} (Sulphuric mist bursts)<br/>{{element|Poison}} {{dv|100|200}} (Sulphuric ring)<br/>{{element|Poison}} {{dv|200|400}} (Death explosion ring)
-| life = {{dv|165,000|330,000}}
+| life = {{mode|{{dv|165,000|330,000}}|{{dv|165,000|264,000}}}}
 | defense = 50
 | dr = 5%
 | knockback = 100

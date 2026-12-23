@@ -3,7 +3,7 @@
 | environment = Surface
 | ai = Unicorn AI
 | damage = {{dv|18|36}}
-| life = {{mode|{{dv|60|120}}|75}}
+| life = {{mode|{{dv|60|120}}|{{dv|75|150}}}}
 | defense = 4
 | knockback = {{dv|70%|73%}}
 | debuff = Bleeding

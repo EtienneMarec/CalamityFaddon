@@ -5,6 +5,7 @@ using CalamityFandom.Common.Config;
 using CalamityMod.Systems.Collections;
 using CalamityMod.Rarities;
 using Terraria;
+using Terraria.ID;
 using Terraria.ModLoader;
 
 namespace CalamityFandom.Common.WikiData
@@ -26,6 +27,8 @@ namespace CalamityFandom.Common.WikiData
             public int? Defense { get; set; }
             public int? Pick { get; set; }
             public int? Hammer { get; set; }
+            /// <summary>Axe power as shown in game (five times Item.axe).</summary>
+            public int? Axe { get; set; }
             public int? Rare { get; set; }
             public int? Value { get; set; }
         }
@@ -85,6 +88,9 @@ namespace CalamityFandom.Common.WikiData
                 s.ShootSpeed = top.ShootSpeed ?? s.ShootSpeed;
                 s.Mana = top.Mana ?? s.Mana;
                 s.Defense = top.Defense ?? s.Defense;
+                s.Pick = top.Pick ?? s.Pick;
+                s.Hammer = top.Hammer ?? s.Hammer;
+                s.Axe = top.Axe ?? s.Axe;
                 s.Rare = top.Rare ?? s.Rare;
                 s.Value = top.Value ?? s.Value;
             }
@@ -147,6 +153,8 @@ namespace CalamityFandom.Common.WikiData
                 item.pick = pick;
             if (stats.Hammer is int hammer)
                 item.hammer = hammer;
+            if (stats.Axe is int axe)
+                item.axe = axe / 5;
             if (stats.Rare is int rare)
                 item.rare = ResolveRarity(rare);
             if (stats.Value is int value)
@@ -181,6 +189,14 @@ namespace CalamityFandom.Common.WikiData
     {
         public override bool AppliesToEntity(NPC entity, bool lateInstantiation) =>
             lateInstantiation && entity.ModNPC is { Mod.Name: "CalamityMod" } && WikiStats.LifeByDifficulty.ContainsKey(entity.ModNPC.Name);
+
+        /// <summary>Terraria never scales an NPC without contact damage (a Chaotic Puffer before it puffs up): see DifficultyScaling.</summary>
+        public override void SetStaticDefaults()
+        {
+            foreach (string name in WikiStats.LifeByDifficulty.Keys)
+                if (ModContent.TryFind("CalamityMod", name, out ModNPC npc))
+                    NPCID.Sets.NeedsExpertScaling[npc.Type] = true;
+        }
 
         public override void ApplyDifficultyAndPlayerScaling(NPC npc, int numPlayers, float balance, float bossAdjustment)
         {

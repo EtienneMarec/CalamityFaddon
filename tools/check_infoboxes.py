@@ -45,8 +45,11 @@ def compare_item(f, it):
         g = it[key]
         if field == "use" and same(w, g + it["reuseDelay"]):
             continue  # rafale : le délai avant la suivante compte dans « use »
-        if field == "critical" and it["type"] and "Summon" in it["type"]:
-            continue
+        if field == "critical":
+            if it["type"] and "Summon" in it["type"] or w == 0 and g in (4, 6):
+                continue  # 4 % de base affichés par le jeu, sans effet sur une arme sans classe
+            if any((f.get(k) or "").strip().lower() == "bomb" for k in ("element1", "element2", "element3")):
+                w *= 1.5  # élément Bomb : critiques x 1,5
         if field == "damage" and 0 < w < 1:
             w = 1
         if not same(w, g):
@@ -64,6 +67,12 @@ def compare_npc(f, n):
     w = number(f.get("defense"))
     if w is not None and not same(w, n["defense"]):
         yield "defense", w, n["defense"]
+
+
+def load_known():
+    """tools/infobox_known.json : raison -> [« champ:Classe »] (« * » = tous), écarts voulus ou expliqués, hors du rapport."""
+    data = json.load(open(os.path.join(ROOT, "tools", "infobox_known.json"), encoding="utf-8"))
+    return {entry for entries in data.values() for entry in entries}
 
 
 def main():
@@ -97,8 +106,13 @@ def main():
                 for field, w, g in (compare_item if kind == "items" else compare_npc)(f, e):
                     found[e["mod"], page["title"], e["cls"], field][mode] = (w, g)
 
+    known = load_known()
+    explained = [k for k in found if {f"{fld}:{cls}" for fld in (re.sub(r" \(.*", "", k[3]), "*") for cls in (k[2], "*")} & known]
+    for k in explained:
+        del found[k]
     lines = ["# Infobox du wiki et valeurs du jeu", "",
-             "_Généré par `tools/check_infoboxes.py`._ Une ligne par valeur qui diffère : wiki → jeu.", ""]
+             "_Généré par `tools/check_infoboxes.py`._ Une ligne par valeur qui diffère : wiki → jeu. "
+             f"{len(explained)} écarts expliqués dans `tools/infobox_known.json` ne sont pas listés.", ""]
     for mod, title in (("CalamityFandom", "Objets et PNJ du mod"), ("CalamityMod", "Objets et PNJ de Calamity")):
         rows = sorted(k for k in found if k[0] == mod)
         total = sum(1 for m, _ in compared if m == mod)

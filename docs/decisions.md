@@ -212,6 +212,17 @@ Une page corrigée ou créée l'est directement dans `wiki/` (notre wiki, `docs/
 - **[choix 22/12]** Coquilles des pages : Frigidemon et Province Pilferer 21 000 PV (« 21,00 »), Frost Imp 13 000 (« 13,00 »).
 - **[choix 22/12]** Laissé tel quel : la vitesse des projectiles (souvent répartie entre `extraUpdates` et `shootSpeed`), le prix de la
   Demon Potion (1 or au lieu de 1 platine : elle tombe des slimes), Exo Avalon, Klepticoin et Miracle Coin (maximum du jeu).
+- **[technique 23/12]** Écarts expliqués entre fiches et jeu : `tools/infobox_known.json` (raison -> champ:classe), hors du rapport.
+  Corrigé dans le même lot :
+  - Puissances de pioche, de marteau et de hache propres au Full Fandom : la fusion des deux couches de `WikiStats` les oubliait
+    (Gelpick 100, Skyfringe Pickaxe 75, Marnite Obliterator 50 et hache 30). La Spadefish lancée creuse avec la valeur de la page (34).
+  - Vie Expert du Chaotic Puffer (11 250) : Terraria ne met pas à l'échelle un PNJ sans dégâts de contact.
+  - Aquashard Shotgun : 10 % de critiques au lieu de 16 (le bonus de l'arme était compté deux fois), les deux modes.
+  - The WOBbler : hache 300 et marteau 250, comme sur sa page. Spiked Crimson Slime Spawn : stats de la page en Full Fandom.
+  - Star Swallower Containment Unit : page reliée à la vraie classe (`AqueousHunterDrone`).
+  - `{{dv|300,000||345,000}}` : une valeur vide reprend la précédente (Sepulcher : 300 000 en Expert).
+- **[choix 23/12]** Crystyl Crusher 300 et Spadefish 34 de pioche en Full Fandom seulement ; Calamity++ garde 1000 et 50.
+- **[technique 23/12]** 60 pages de PNJ donnent la vie de Calamity++ dans chaque difficulté (avant : Normal seulement, ou rien).
 - **[choix]** Rareté du wiki : 0-11 vanilla, 12 Turquoise, 13 Pure Green, 14 Cosmic Purple, 15 Burnished Auric,
   16 Hot Pink, 17 Calamity Red ; rareté inventée (« C2 »...) → 0. Prix d'achat = prix de vente du wiki × 5.
 
@@ -4915,8 +4926,8 @@ Ceasing Void) ; marche vers le joueur et saute pour l'atteindre ; contact : Whis
   quand le joueur approche), mais sous le nom du Crimson Slime Spawn ordinaire (pas de clé de nom à lui) ; sa page en
   faisait un ennemi générique en double. Il prend le nom de la page (GlobalNPC `ModifyTypeName`), les deux modes ;
   alias de classe dans `glossary.json` → `npcAliases` pour les deux pages (éléments et butin de chacune sur le bon slime).
-  Stats de Calamity gardées (130 PV et 28 de contact contre 160 / 320 et 45 sur la page) : `gen_stats.py` ne voit pas
-  cette classe ; à reprendre si on veut les valeurs de la page.
+  Stats (23/12) : celles de la page en Full Fandom (160 / 320 PV, 45 de contact, 10 de défense) ; Calamity++ garde celles de
+  Calamity (130 PV, 28, 6). Posées dans la classe : `gen_stats.py` ne voit pas ce PNJ.
 
 ### Devil of Vehemence (03/12, `Content/NPCs/Vehemence/`)
 

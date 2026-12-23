@@ -1,3 +1,4 @@
+using CalamityFandom.Common.Config;
 using CalamityMod.NPCs.SlimeGod;
 using Terraria;
 using Terraria.ModLoader;
@@ -10,14 +11,23 @@ namespace CalamityFandom.Common.Renames
     /// the name of the ordinary Crimson Slime Spawn (no name key of its own): here it takes its page's name, in both
     /// modes. Elements and loot of the page through the class alias (glossary.json → npcAliases, which also separates the
     /// "Crimson Slime Spawn" page). The generic enemy of the same name disappears.
-    /// [choix] Calamity's stats kept (130 HP, 28 contact; the page says 160 / 320 and 45): `gen_stats.py` only sees
-    /// classes that have a name of their own.
+    /// Full Fandom: 160 life (320 in Expert) 45 contact damage and 10 defense, as on the page; `gen_stats.py` only sees classes that have a
+    /// name of their own. Calamity++ keeps Calamity's 130 life, 28 damage and 6 defense.
     /// </summary>
     public class SpikedCrimsonSlimeSpawn : GlobalNPC
     {
         public const string Name = "Spiked Crimson Slime Spawn";
 
         public override bool AppliesToEntity(NPC entity, bool lateInstantiation) => entity.type == ModContent.NPCType<CrimsonSlimeSpawn2>();
+
+        public override void SetDefaults(NPC npc)
+        {
+            if (!FandomMode.IsFull)
+                return;
+            npc.lifeMax = 160;
+            npc.damage = 45;
+            npc.defense = 10;
+        }
 
         public override void ModifyTypeName(NPC npc, ref string typeName) => typeName = Name;
     }

@@ -4,7 +4,7 @@
 | type2 = Aquatic
 | ai = Cannonball Jelly AI
 | damage = {{element|Fire}} {{dv|300|400}}
-| life = {{dv|10,000|14,000}}
+| life = {{mode|{{dv|10,000|14,000}}|{{dv|10,000|20,000}}}}
 | defense = 100
 | knockback = 100
 | immune1 = Confused

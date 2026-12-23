@@ -1,7 +1,7 @@
 {{infobox wrapper
 |{{item infobox
 | type = Potion
-| use = 17
+| use = {{mode|17|15}}
 | tooltip = Gives a powerful buff, with drawbacks included!<br/>'I'm pretty sure this isn't a good idea'
 | rare = 8
 | stack = 9999

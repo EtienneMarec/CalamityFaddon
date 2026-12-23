@@ -1,0 +1,63 @@
+{
+ "Vitesse écrite sur la page, répartie entre extraUpdates et shootSpeed ou réduite exprès (docs/decisions.md, 22/12)": [
+  "velocity:*"
+ ],
+ "Hache : le jeu compte par 5 %": [
+  "axe:Braxaxe",
+  "axe:DustyAxe",
+  "axe:OnyxOverlordsGunsaw"
+ ],
+ "Marteau au clic droit seulement": [
+  "hammer:Braxaxe"
+ ],
+ "Segments d'un ver ou PNJ secondaires du même nom : la page donne la tête": [
+  "*:AquaticSeekerBody",
+  "*:AquaticSeekerTail",
+  "*:BobbitWormSegment",
+  "*:DesertNuisanceHead",
+  "*:DesertNuisanceBody",
+  "*:DesertNuisanceTail",
+  "*:DesertScourgeBody",
+  "*:DesertScourgeTail",
+  "*:GulperEelBody",
+  "*:GulperEelBodyAlt",
+  "*:GulperEelTail",
+  "*:DevourerofGodsBody",
+  "*:DevourerofGodsTail",
+  "*:ProfanedEnergyLantern",
+  "*:CorruptSlimeSpawn2"
+ ],
+ "Prix au maximum du jeu": [
+  "sell:ExoAvalon",
+  "sell:Klepticoin",
+  "sell:MiracleCoin"
+ ],
+ "Demon Potion : tombe des slimes, prix baissé exprès": [
+  "sell:DemonPotion"
+ ],
+ "Durée d'une rafale ou coup le plus rapide que le jeu permet": [
+  "use:Arkflammator",
+  "use:Ifflamator",
+  "use:OverloadedCombatantBlaster",
+  "use:EarthenClicker",
+  "use:EtherealKnives",
+  "use:SupremeOnyxDrill",
+  "use:Snowgrave",
+  "use:TwistedNetheriteSword",
+  "use:WulfrumShockCutter"
+ ],
+ "Arrondi du jeu ou valeur qui dépend du rang": [
+  "critical:MidasHandshake",
+  "critical:CreatureCapsule",
+  "critical:FlameBoyPopsicle",
+  "damage:ShortCircuit",
+  "damage:TheOnesStriker",
+  "rare:WarArrow"
+ ],
+ "Défense de la première difficulté dans la page, de la dernière en jeu": [
+  "defense:Stratosoul"
+ ],
+ "Armure : la page donne le total de l'ensemble": [
+  "defense:WulfrumArmor"
+ ]
+}

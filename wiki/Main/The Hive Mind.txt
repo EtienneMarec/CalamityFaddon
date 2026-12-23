@@ -7,7 +7,7 @@
 | environment = The Corruption
 | image = The Hive Mind (Phase 1).png
 | ai = Draedon AI
-| life = {{dv|7,800|12,480|14,976}}
+| life = {{mode|{{dv|7,800|12,480|14,976}}|{{dv|7,800|12,480|17,472}}}}
 | immune1 = Pearl Aura
 | immune2 = Confused
 | damage = {{dv|20|36|45|54}}
@@ -29,7 +29,7 @@
 | environment = The Corruption
 | image = The Hive Mind (Phase 2).png
 | ai = Draedon AI
-| life = 6,240 / 7,800<br/>{{expert|9,984 / 12,480}}<br/>{{revengeance|11,980 / 14,976}}
+| life = {{mode|6,240 / 7,800<br/>{{expert|9,984 / 12,480}}<br/>{{revengeance|11,980 / 14,976}}|6,240 / 7,800<br/>{{expert|9,984 / 12,480}}<br/>{{revengeance|13,977 / 17,472}}}}
 | immune1 = Pearl Aura
 | immune2 = Confused
 | damage = {{dv|35|63|81|90}} (Contact)<br/>{{dv|36|56|68|76}} (Shaderain)

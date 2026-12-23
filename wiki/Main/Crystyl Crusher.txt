@@ -5,7 +5,7 @@
 | stack = 1
 | damagetype = melee
 | damage = 400
-| pick = 300
+| pick = {{mode|300|1000}}
 | knockback = 9
 | rare = 16
 | tooltip = Gotta dig faster, gotta go deeper<br/>Right click to swing normally

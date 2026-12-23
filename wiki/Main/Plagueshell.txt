@@ -2,7 +2,7 @@
 | type = Enemy
 | ai = Tortoise AI
 | environment = Jungle
-| life = {{mode|{{dv|800|1,600}}|1200}}
+| life = {{mode|{{dv|800|1,600}}|{{dv|1,200|2,400}}}}
 | damage = {{element|Poison}} {{dv|80|160}}
 | defense = {{mode|32|50}}
 | knockback = {{dv|80%|82%}}

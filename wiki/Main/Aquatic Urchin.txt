@@ -4,7 +4,7 @@
 | environment = Sulphurous Sea
 | ai = Aquatic Urchin AI
 | damage = {{dv|25|50}}
-| life = {{mode|{{dv|50|110}}|100}}
+| life = {{mode|{{dv|50|110}}|{{dv|100|200}}}}
 | defense = 10
 | knockback = {{dv|20%|28%}}
 | banner = yes

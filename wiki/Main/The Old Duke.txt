@@ -3,7 +3,7 @@
 | type = Boss
 | environment = Sulphurous Sea
 | ai = The Old Duke AI
-| life = {{dv|412,500|660,000|792,000}}
+| life = {{mode|{{dv|412,500|660,000|792,000}}|{{dv|412,500|660,000|989,952}}}}
 | damage = {{dv|200|224|280|294}} (Contact in Phase 1)<br/>{{dv|192|268|336|352}} (Contact in Phase 2)<br/>{{dv|208|291|364|382}} (Contact in Phase 3)<br/>{{dv|150|240|264|276}} (Gore vomit)<br/>{{dv|280|400|boost=0.1}} (Vortex)
 | knockback = 100
 | defense = 100 (attacking)<br/>0 (exhausted)

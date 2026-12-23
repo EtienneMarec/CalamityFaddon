@@ -380,7 +380,7 @@
   },
   "AquashardShotgun": {
    "page": "Aquashard Shotgun.txt",
-   "crit": 6,
+   "crit": 0,
    "rare": 3,
    "value": 40000
   },
@@ -3827,6 +3827,7 @@
   "MagnaCannon": {
    "page": "Magna Cannon.txt",
    "useAnimation": 30,
+   "mana": 0,
    "rare": 2,
    "value": 20000
   },
@@ -3889,6 +3890,7 @@
    "damage": 13,
    "useAnimation": 24,
    "knockBack": 1.0,
+   "axe": 0,
    "rare": 1,
    "value": 10000
   },
@@ -5725,6 +5727,10 @@
    "rare": 3,
    "value": 200
   },
+  "AqueousHunterDrone": {
+   "page": "Star Swallower Containment Unit.txt",
+   "value": 40000
+  },
   "StarofDestruction": {
    "page": "Star of Destruction.txt",
    "useAnimation": 37,
@@ -5753,6 +5759,7 @@
   "StarShower": {
    "page": "Starfall.txt",
    "damage": 50,
+   "shootSpeed": 28.0,
    "rare": 9,
    "value": 950000
   },
@@ -7835,6 +7842,10 @@
    "page": "Crystal Piercer.txt",
    "damage": 52
   },
+  "CrystylCrusher": {
+   "page": "Crystyl Crusher.txt",
+   "pick": 300
+  },
   "CursedDagger": {
    "page": "Cursed Dagger.txt",
    "damage": 34,
@@ -8660,7 +8671,8 @@
   },
   "MarniteObliterator": {
    "page": "Marnite Obliterator.txt",
-   "pick": 50
+   "pick": 50,
+   "axe": 30
   },
   "HolofibreImmolator": {
    "page": "Matter Modulator.txt",
@@ -9299,7 +9311,8 @@
   },
   "Spadefish": {
    "page": "Spadefish.txt",
-   "damage": 15
+   "damage": 15,
+   "pick": 34
   },
   "SparkSpreader": {
    "page": "Spark Spreader.txt",
@@ -9350,6 +9363,11 @@
   "StarSputter": {
    "page": "Star Sputter.txt",
    "damage": 112
+  },
+  "AqueousHunterDrone": {
+   "page": "Star Swallower Containment Unit.txt",
+   "damage": 24,
+   "useAnimation": 30
   },
   "StarofDestruction": {
    "page": "Star of Destruction.txt",
@@ -10421,7 +10439,7 @@
   ],
   "SepulcherHead": [
    300000,
-   345000,
+   300000,
    345000
   ],
   "ShockstormShuttle": [
@@ -10656,22 +10674,22 @@
   ],
   "SepulcherArm": [
    300000,
-   345000,
+   300000,
    345000
   ],
   "SepulcherBody": [
    300000,
-   345000,
+   300000,
    345000
   ],
   "SepulcherBodyEnergyBall": [
    300000,
-   345000,
+   300000,
    345000
   ],
   "SepulcherTail": [
    300000,
-   345000,
+   300000,
    345000
   ]
  }

@@ -1,9 +1,9 @@
 {{npc infobox
 | type = Slime
 | ai = Slime AI
-| damage = {{dv|45|boost=0.2}} (Contact)<br/>{{dv|24|48|60|68}} (Spike)
-| life = {{dv|160|320}}
-| defense = 10
+| damage = {{mode|{{dv|45|boost=0.2}}|{{dv|28|56}}}} (Contact)<br/>{{dv|24|48|60|68}} (Spike)
+| life = {{mode|{{dv|160|320}}|{{dv|130|260}}}}
+| defense = {{mode|10|6}}
 | knockback = 0
 | debuff = Darkness
 | debuffchance = 100%

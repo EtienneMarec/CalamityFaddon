@@ -2,7 +2,7 @@
 | type = Slime
 | ai = Slime AI
 | environment = Jungle
-| life = {{mode|{{dv|350|700}}|600}}
+| life = {{mode|{{dv|350|700}}|{{dv|600|1,200}}}}
 | damage = {{element|Poison}} {{dv|55|110}} (Contact)<br/>{{element|Stab}} {{dv|44|100}} (Darts)
 | defense = {{mode|12|35}}
 | knockback = 100

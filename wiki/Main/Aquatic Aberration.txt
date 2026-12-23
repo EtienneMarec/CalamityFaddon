@@ -3,7 +3,7 @@
 | type = Flying Enemy
 | environment = Ocean
 | damage = {{dv|72|boost=0.15}}
-| life = {{dv|3,600|7,200}}
+| life = {{mode|{{dv|3,600|7,200}}|{{dv|600|1,200}}}}
 | defense = 20
 | knockback = 100
 | ai = Aquatic Aberration AI

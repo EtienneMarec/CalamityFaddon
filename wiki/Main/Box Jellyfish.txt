@@ -3,7 +3,7 @@
 | ai = Box Jellyfish AI
 | environment = Ocean
 | environment2 = Abyss
-| life = {{mode|{{dv|90|180}}|100}}
+| life = {{mode|{{dv|90|180}}|{{dv|100|200}}}}
 | damage = {{dv|44|88}}
 | defense = {{mode|5|8}}
 | knockback = 0% / {{expert|10%}}

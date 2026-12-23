@@ -44,7 +44,10 @@ def life_levels(raw):
     m = DV.match(clean(raw))
     if not m:
         return None
-    out = [number(p) for p in m.group(1).split("|") if p.strip()]
+    parts = m.group(1).split("|")
+    for i in range(1, len(parts)):
+        parts[i] = parts[i].strip() or parts[i - 1]  # valeur absente : la précédente (Sepulcher : « 300,000||345,000 »)
+    out = [number(p) for p in parts if p.strip()]
     if len(out) == 1 and not m.group(1).split("|")[0].strip():
         out *= 2  # « {{dv|||280}} » : n'existe qu'en Revengeance (Crown Jewel)
     if len(out) < 2 or None in out:
@@ -80,6 +83,19 @@ def literal(text, pattern):
     return float(m.group(1)) if m else None
 
 
+def power(text, field):
+    """Puissance d'un outil : nombre ou constante de la classe (Crystyl Crusher, Spadefish)."""
+    m = re.search(rf"\bItem\.{field}\s*=\s*(\w+)\s*;", text)
+    if not m or m.group(1).isdigit():
+        return float(m.group(1)) if m else None
+    return literal(text, rf"\b{m.group(1)}\s*=>?\s*(\d+)\s*;")
+
+
+def own_crit(text):
+    """Critique ajouté par l'arme elle-même en plus de Item.crit (Aquashard Shotgun : +6), à ne pas compter deux fois."""
+    return literal(text, r"ModifyWeaponCrit\(Player player, ref float crit\)\s*=>\s*crit\s*\+=\s*(\d+)f?\s*;") or 0
+
+
 def item_code(text):
     return {
         "damage": literal(text, r"\bItem\.damage\s*=\s*(\d+)\s*;"),
@@ -90,8 +106,9 @@ def item_code(text):
         "shootSpeed": literal(text, r"\bItem\.shootSpeed\s*=\s*(\d+(?:\.\d+)?)f?\s*;"),
         "mana": literal(text, r"\bItem\.mana\s*=\s*(\d+)\s*;"),
         "defense": literal(text, r"\bItem\.defense\s*=\s*(\d+)\s*;"),
-        "pick": literal(text, r"\bItem\.pick\s*=\s*(\d+)\s*;"),
-        "hammer": literal(text, r"\bItem\.hammer\s*=\s*(\d+)\s*;"),
+        "pick": power(text, "pick"),
+        "hammer": power(text, "hammer"),
+        "axe": (lambda a: a and a * 5)(power(text, "axe")),
     }
 
 
@@ -107,7 +124,7 @@ def npc_code(text):
 # Champ C# -> champ d'infobox du wiki
 ITEM_WIKI_FIELD = {"damage": "damage", "useAnimation": "use", "knockBack": "knockback", "crit": "critical",
                    "shootSpeed": "velocity", "mana": "mana", "defense": "defense", "rare": "rare", "value": "sell",
-                   "pick": "pick", "hammer": "hammer"}
+                   "pick": "pick", "hammer": "hammer", "axe": "axe"}
 
 
 def item_value(k, raw):
@@ -206,13 +223,15 @@ def main():
                     "damage": number(f.get("damage")),
                     "useAnimation": number(f.get("use")),
                     "knockBack": number(f.get("knockback")),
-                    "crit": (lambda c: None if c is None else max(0.0, c - 4))(number(f.get("critical"))),
+                    "crit": (lambda c: None if c is None else max(0.0, c - 4 - own_crit(text)))(number(f.get("critical"))),
                     "shootSpeed": number(f.get("velocity")),
                     "mana": number(f.get("mana")),
                     "defense": number(f.get("defense")),
                     # Puissance d'un outil : seulement si l'objet de Calamity en est un
                     "pick": number(f.get("pick")) if code["pick"] else None,
                     "hammer": number(f.get("hammer")) if code["hammer"] else None,
+                    # Hache : seulement si la page la donne par mode (le jeu l'affiche par pas de 5 %)
+                    "axe": number(f.get("axe")) if has_mode(raw_fields.get("axe")) else None,
                     "rare": number(f.get("rare")),
                 }
                 # Stats de combat seulement pour ce qui se manie (les blocs ont un « use » sans intérêt)

@@ -1,9 +1,9 @@
 {{item infobox
 | type = Weapon
 | damagetype = Summon
-| damage = 24
+| damage = {{mode|24|18}}
 | mana = 10
-| use = 30
+| use = {{mode|30|36}}
 | knockback = 2.25
 | tooltip = Small novelties created to easily transport and fire plasma, strangely popular with humans<br/>Summons a biomechanical frog that vomits plasma onto enemies<br/>Current Charge: [CHARGE]
 | stack = 1

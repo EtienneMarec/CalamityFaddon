@@ -12,7 +12,7 @@ Unhooded=[[File:Supreme_Calamitas.png]]
 
 </Tabber>
 | ai = Supreme Calamitas AI
-| life = {{dv|900,000|1,600,000|1,840,000}}
+| life = {{mode|{{dv|900,000|1,600,000|1,840,000}}|{{dv|900,000|1,440,000|2,208,000}}}}
 | damage = {{dv|350|560|592|608}} (Contact)<br/>{{dv|350|528|556|572}} (Brimstone Dart)<br/>{{dv|450|676|712|732}} (Brimstone Fireblast)<br/>{{dv|400|600|632|648}} (Brimstone Gigablast, Hellblast)<br/>{{dv|500|750|790|810}} (Bullet Hell 1)
 | defense = 100
 | dr = 25

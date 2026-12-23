@@ -3,7 +3,7 @@
 | ai = Great Sand Shark AI
 | environment = Sandstorm
 | environment2 = Desert
-| life = {{dv|100,000|120,000|140,000}}
+| life = {{mode|{{dv|100,000|120,000|140,000}}|{{dv|100,000|160,000|191,305}}}}
 | damage = {{element|Fire}} {{dv|90|140|190|210}} (Contact)<br/>{{element|Fire}} {{dv|70|150|170|190}} (Sand Blasts)<br/>{{element|Fire}} {{dv|100|160|200|220}} (Sand Teeth)<br/>{{element|Fire}} {{dv|100|160|200|260}} (Sand Sharks)
 | defense = 35
 | dr = 22

@@ -4,7 +4,7 @@
 | type = Boss
 | environment = The Underworld
 | ai = Sigmus, Envoy of the Devourer AI
-| life = {{mode|{{dv|297,000|475,200|570,240}}|250000}}
+| life = {{mode|{{dv|297,000|475,200|570,240}}|{{dv|250,000|400,000|600,000}}}}
 | defense = 60
 | knockback = 100
 | immune1 = Confused
@@ -66,7 +66,7 @@ Sigmus is summoned by using the [[Rune of Kos]] in [[The Underworld]] at any tim
 | type = Boss
 | ai = Sigmus, Envoy of the Devourer AI
 | damage = {{dv|175|315|351|369}} (Contact)
-| life = {{dv|297,000|475,200|570,240}}
+| life = {{mode|{{dv|297,000|475,200|570,240}}|{{dv|250,000|400,000|600,000}}}}
 | defense = 60
 | knockback = 100
 }}
@@ -77,7 +77,7 @@ Sigmus is summoned by using the [[Rune of Kos]] in [[The Underworld]] at any tim
 | type = Boss
 | ai = Sigmus, Envoy of the Devourer AI
 | damage = {{dv|175|315|351|369}} (Contact)<br/>{{dv|110|220|242|256}} (Essence Dust)<br/>{{dv|120|192|212|224}} (Homing Scythe)
-| life ={{dv|297,000|475,200|570,240}}
+| life ={{mode|{{dv|297,000|475,200|570,240}}|{{dv|250,000|400,000|600,000}}}}
 | defense = 60
 | knockback = 100
 | debuff = Whispering Death
@@ -96,7 +96,7 @@ Sigmus is summoned by using the [[Rune of Kos]] in [[The Underworld]] at any tim
 | type = Boss
 | ai = Sigmus, Envoy of the Devourer AI
 | damage = {{dv|175|315|351|369}} (Contact)<br/>{{dv|110|220|242|256}} (Essence Dust)
-| life = {{dv|297,000|475,200|570,240}}
+| life = {{mode|{{dv|297,000|475,200|570,240}}|{{dv|250,000|400,000|600,000}}}}
 | defense = 60
 | knockback = 100
 | debuff = God Slayer Inferno

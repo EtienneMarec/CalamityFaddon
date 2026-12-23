@@ -4,7 +4,7 @@
 | ai = Tempest Toddler AI
 | environment = Desert
 | knockback = 100
-| life = {{dv|3,375|6,750|9,500}}
+| life = {{mode|{{dv|3,375|6,750|9,500}}|{{dv|3,375|6,750|8,100}}}}
 | damage = {{element|Unholy}} {{dv|60|100}}
 | defense = 20
 | hardmode = yes
@@ -24,7 +24,7 @@
 | ai = DTempest Toddler AI
 | namesub = Boss Servant
 | knockback = 100
-| life = {{dv|3,375|6,750|9,500}}
+| life = {{mode|{{dv|3,375|6,750|9,500}}|{{dv|3,375|6,750|8,100}}}}
 | damage = {{element|Unholy}} {{dv|60|100|110|116}}
 | defense = 20
 | hardmode = yes

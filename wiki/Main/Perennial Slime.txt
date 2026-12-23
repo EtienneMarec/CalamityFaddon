@@ -3,7 +3,7 @@
 | environment = Cavern
 | ai = Slime AI
 | damage = {{element|Poison}} {{dv|35|70}}
-| life = {{mode|{{dv|150|300}}|360}}
+| life = {{mode|{{dv|150|300}}|{{dv|360|720}}}}
 | defense = {{mode|12|20}}
 | knockback = 100
 | banner = yes

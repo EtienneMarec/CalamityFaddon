@@ -6,7 +6,7 @@
 | knockback = 2.25
 | use = {{mode|10|16}}
 | stack = 1
-| velocity = 14
+| velocity = {{mode|14|12}}
 | tooltip = Fires cursed bullets
 | rare = 4
 | sell = {{mode|{{value|0|2|40}}|{{value|0|2|0|0}}}}

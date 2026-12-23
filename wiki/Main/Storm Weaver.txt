@@ -7,7 +7,7 @@
 | type2 = Burrowing Enemy
 | environment = Space
 | ai = Storm Weaver AI
-| life = {{mode|{{dv|825,500|1,320,800}}|825000}}
+| life = {{mode|{{dv|825,500|1,320,800}}|{{dv|825,000|1,320,000}}}}
 | knockback = 100
 | immuneall = yes <!-- Adding this will change the meaning of immune1, immune2 etc to vulnerability -->
 | vulnerable1 = Stab
@@ -82,7 +82,7 @@ The Storm Weaver does not spawn on its own and requires the player to summon it 
 | name = Storm Weaver Head
 | namesub = Armored
 | ai = Storm Weaver AI
-| life = {{dv|825,500|1,320,800}}
+| life = {{mode|{{dv|825,500|1,320,800}}|{{dv|825,000|1,320,000}}}}
 | damage = {{dv|140|boost=0.1}} (Contact)<br/>{{dv|150|264|288|300}} (Lightning)
 | defense = 0
 | dr = 99.99%
@@ -100,7 +100,7 @@ The Storm Weaver does not spawn on its own and requires the player to summon it 
 | name = Storm Weaver Body
 | namesub = Armored
 | ai = Storm Weaver AI
-| life = {{dv|825,500|1,320,800}}
+| life = {{mode|{{dv|825,500|1,320,800}}|{{dv|825,000|1,320,000}}}}
 | damage = {{dv|100|160|192|208}}
 | defense = 0
 | dr = 99.99%
@@ -114,7 +114,7 @@ The Storm Weaver does not spawn on its own and requires the player to summon it 
 | name = Storm Weaver Tail
 | namesub = Armored
 | ai = Storm Weaver AI
-| life = {{dv|825,500|1,320,800}}
+| life = {{mode|{{dv|825,500|1,320,800}}|{{dv|825,000|1,320,000}}}}
 | damage = {{dv|80|128|160|176}}
 | defense = 0
 | knockback = 100

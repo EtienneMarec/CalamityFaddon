@@ -3,7 +3,7 @@
 | tooltip = Increases the amount of times projectiles pierce by 1<br/>Reduces life regen by 5
 | stack = 9999
 | rare = 6
-| use = 17
+| use = {{mode|17|24}}
 | sell = {{value|0|0|80}}
 | consumable = yes
 | debuffduration = 8 minutes

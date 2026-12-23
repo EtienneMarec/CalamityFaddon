@@ -4,7 +4,7 @@
 | environment = The Hallow
 | environment2 = The Underworld
 | damage = 0 (Contact)
-| life = {{mode|4,500|2500}}
+| life = {{mode|4,500|{{dv|2,500|5,000}}}}
 | defense = 50
 | dr = 10%
 | knockback = 100

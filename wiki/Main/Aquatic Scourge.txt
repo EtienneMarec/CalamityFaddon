@@ -5,7 +5,7 @@
 | imagealt = [[File:Aquatic_Scourge.png|350px]]
 | environment = Sulphurous Sea
 | ai = Spazmatism AI
-| life = {{mode|{{dv|77,000|123,200|147,200}}|80000}}
+| life = {{mode|{{dv|77,000|123,200|147,200}}|{{dv|80,000|128,000|153,600}}}}
 | knockback = 100
 | immune1 = Confused
 | immune2 = Pearl Aura

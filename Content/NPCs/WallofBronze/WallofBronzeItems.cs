@@ -22,7 +22,7 @@ namespace CalamityFandom.Content.Items.Tools
     /// <summary>
     /// Wiki: The WOBbler.txt — hamaxe (The Wall of Bronze); right-click: throws a small glacier that falls, slides on the ground,
     /// bounces off walls and disappears after 6 s (Frozen 5 s). [choix] "toolspeed 40" contradicts the rest: use time
-    /// 4; axe 200% and hammer 200 (missing). Frozen on enemies = the mod's Exo Freeze (NPC freeze).
+    /// 4. Frozen on enemies = the mod's Exo Freeze (NPC freeze).
     /// </summary>
     public class TheWOBbler : ModItem
     {
@@ -32,8 +32,8 @@ namespace CalamityFandom.Content.Items.Tools
         {
             Item.damage = 550;
             Item.DamageType = DamageClass.Melee;
-            Item.axe = 200 / 5;
-            Item.hammer = 200;
+            Item.axe = 300 / 5;
+            Item.hammer = 250;
             Item.useAnimation = 8;
             Item.useTime = 4;
             Item.useStyle = ItemUseStyleID.Swing;
@@ -59,8 +59,8 @@ namespace CalamityFandom.Content.Items.Tools
                 Item.useAnimation = Item.useTime = 30;
                 return player.ownedProjectileCounts[Item.shoot] < 3;
             }
-            Item.axe = 200 / 5;
-            Item.hammer = 200;
+            Item.axe = 300 / 5;
+            Item.hammer = 250;
             Item.shoot = ProjectileID.None;
             Item.useAnimation = 8;
             Item.useTime = 4;
