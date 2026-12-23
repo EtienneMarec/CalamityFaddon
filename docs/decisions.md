@@ -154,8 +154,8 @@ Une page corrigée ou créée l'est directement dans `wiki/` (notre wiki, `docs/
   Godseeker Mode (mot entier, casse respectée).
 - **[choix]** Un nom officiel qui a encore sa propre page n'est pas modifié : Hide of Astrum Deus, Uelibloom Brick (Wall),
   Realm Ravager. Idiomes gardés : « going rogue » et variantes.
-- **[choix]** Les infobulles des objets officiels restent celles de Calamity (avec le vocabulaire ci-dessus) : les
-  infobulles du wiki décrivent souvent un comportement de 2022 que le jeu n'a plus.
+- **[choix]** Les infobulles des objets officiels restent celles de Calamity (avec le vocabulaire ci-dessus), sauf les 55 du
+  23/12 en Full Fandom (« Infobulles du wiki sur les objets officiels ») : les infobulles du wiki décrivent souvent un comportement de 2022 que le jeu n'a plus.
 - **[choix]** Alias de noms quand le jeu et le wiki diffèrent : Sand → Sand Block, Vertebrae → Vertebra,
   Supreme Witch, Calamitas → Supreme Calamitas, Yharon, Dragon of Rebirth / Resplendent Phoenix → Jungle Dragon, Yharon.
   Sinon, les redirections du wiki servent d'alias.
@@ -6794,6 +6794,17 @@ Code : `Common/Legacy/FullFandomReaper.cs`. En Calamity++, les deux gardent le f
   le texte et le boss disent désert, donc infobulle corrigée en Full Fandom (page et jeu). **[choix]** : le boss n'est en
   colère ni dans le désert ni dans la jungle (son infobox garde la jungle) ; appel après une demi-seconde de vol.
 - Eye of the Storm : rien à faire, la valkyrie de Calamity fonce déjà sur les ennemis (20 images d'immunité, comme la page).
+
+### Infobulles du wiki sur les objets officiels (23/12)
+
+- **[choix]** En Full Fandom, 55 objets de Calamity qui font déjà ce que dit leur page en prennent le texte (phrases d'ambiance, invocations, stations,
+  fruits de vie, armes décrites avec d'autres mots) : liste `PAGES` de `tools/gen_tooltips.py`. En Calamity++, le texte de Calamity reste.
+- L'auto-test relève les infobulles réellement affichées (Calamity et notre mod) ; `tools/check_tooltips.py` les compare aux pages :
+  `reports/tooltips.md` donne ce qui reste à refaire en Full Fandom (« wiki seul », « wiki, ancienne »).
+- Un objet dont le jeu fait plus ou autre chose que sa page (Dragon Rage, Helium Flash, Illustrious Knives, Nucleogenesis...) garde
+  le texte de Calamity tant que son fonctionnement n'est pas refait.
+- **[technique]** Une infobulle remplacée perd aussi le détail des debuffs (Left Control) que Calamity ajoute pour son propre texte.
+- Lignes de nos objets qui manquaient : Jewel Core, Uncharged Flahium, Digital Cheese Spear.
 
 ## 8 bis. Shortstrike (`tools/gen_shortstrike.py`, `Common/Shortstrike/`, page Shortstrike)
 

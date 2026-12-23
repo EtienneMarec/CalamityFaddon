@@ -3197,6 +3197,11 @@ En Calamity++, ces objets restent ceux de Calamity.
   la flèche part vers l'ennemi, plus vite et plus fort.
 - [ ] **Exotic Pheromones** : tirées au Flare Gun dans le désert, de jour, elles appellent The Magnificent Lightning Avian.
 
+## 278. Infobulles du wiki sur des objets de Calamity (Full Fandom)
+
+- [ ] `/wikigive Brimlance, Time Bolt, Vivid Clarity, Rune of Kos` : l'infobulle est celle de la page du wiki, sans la
+  ligne « Hold LeftControl to see buff information » ; nom, dégâts et prix inchangés.
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (21/12) **Objets de Calamity cités sans page** (liens rouges les plus fréquents du wiki en ligne, venus des

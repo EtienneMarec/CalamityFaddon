@@ -2194,6 +2194,7 @@ Items: {
 					'''
 					Cast Divine Radiance upon your enemies
 					Stealth Strikes summon more spears
+					"It shines with her endless radiance, yet, it also flickers with the regret and denial she just can't let go..."
 					'''
 			}
 
@@ -4133,7 +4134,7 @@ Items: {
 
 	UnchargedFlahium: {
 		DisplayName: Uncharged Flahium
-		Tooltip: ""
+		Tooltip: Charges in 60 in-game minutes
 	}
 
 	SoulContainer: {
@@ -6560,7 +6561,7 @@ Items: {
 
 	JewelCore: {
 		DisplayName: Jewel Core
-		Tooltip: ""
+		Tooltip: Attacks have a chance to inflict Evercold debuff
 	}
 
 	TheInflatorsController: {

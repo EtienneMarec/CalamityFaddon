@@ -2,6 +2,7 @@ using System;
 using System.Collections.Generic;
 using System.IO;
 using System.Linq;
+using System.Reflection;
 using System.Text.Json;
 using CalamityFandom.Common.Config;
 using CalamityMod.World;
@@ -34,7 +35,8 @@ namespace CalamityFandom.Common.Debug
                 {
                     mod = mod.Mod.Name, cls = mod.Name, name = i.Name, i.damage, use = i.useAnimation, i.useTime, i.reuseDelay, knockback = i.knockBack,
                     crit = Crit(i), velocity = i.shootSpeed, i.mana, i.defense, rare = WikiRarity(i.rare), i.value, stack = i.maxStack,
-                    i.pick, axe = i.axe * 5, i.hammer, i.consumable, i.accessory, hidden = Modes.FullFandomHiding.HiddenItems.Contains(i.type), type = i.DamageType?.Name
+                    i.pick, axe = i.axe * 5, i.hammer, i.consumable, i.accessory, hidden = Modes.FullFandomHiding.HiddenItems.Contains(i.type), type = i.DamageType?.Name,
+                    tooltip = Tooltip(i)
                 });
             }
 
@@ -130,6 +132,37 @@ namespace CalamityFandom.Common.Debug
         private static string ItemKey(int type) => type < ItemID.Count ? "Terraria/" + ItemID.Search.GetName(type) : ItemLoader.GetItem(type).FullName;
         private static string NpcKey(int type) => type < NPCID.Count ? "Terraria/" + NPCID.Search.GetName(type) : NPCLoader.GetNPC(type).FullName;
         private static string TileKey(int type) => type < TileID.Count ? "Terraria/" + TileID.Search.GetName(type) : TileLoader.GetTile(type).FullName;
+
+        /// <summary>
+        /// The description lines of an item, once Calamity and this mod have changed them (tools/check_tooltips.py). The other mods
+        /// are left out: some need the screen. A change that needs a real player is skipped.
+        /// </summary>
+        private static List<string> Tooltip(Item item)
+        {
+            var lines = new List<TooltipLine> { Vanilla("ItemName", item.Name) };
+            for (int n = 0; n < item.ToolTip.Lines; n++)
+                lines.Add(Vanilla("Tooltip" + n, item.ToolTip.GetLine(n)));
+            Try(() => item.ModItem.ModifyTooltips(lines));
+            foreach (GlobalItem global in item.Globals)
+                if (Ours(global.Mod.Name))
+                    Try(() => global.ModifyTooltips(item, lines));
+            return lines.Where(l => l.Visible && l.Name != "ItemName").Select(l => l.Text).ToList();
+
+            // The constructor of Terraria's own lines is internal
+            static TooltipLine Vanilla(string name, string text) => (TooltipLine)Activator.CreateInstance(typeof(TooltipLine),
+                BindingFlags.Instance | BindingFlags.NonPublic, null, new object[] { name, text }, null);
+
+            static void Try(Action change)
+            {
+                try
+                {
+                    change();
+                }
+                catch (Exception)
+                {
+                }
+            }
+        }
 
         /// <summary>Critical strike chance shown in the tooltip without any equipment, the base 4% included.</summary>
         private static float Crit(Item item)

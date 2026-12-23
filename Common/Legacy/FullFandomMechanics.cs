@@ -56,14 +56,24 @@ namespace CalamityFandom.Common.Legacy
         /// <summary>Replaces the item's tooltip by the wiki's, from Mods.CalamityFandom.FullFandomRefontes.</summary>
         internal static void ReplaceTooltip(Mod mod, Item item, List<TooltipLine> tooltips, params object[] args)
         {
-            int at = tooltips.FindIndex(l => l.Mod == "Terraria" && l.Name.StartsWith("Tooltip"));
+            string text = Language.GetTextValue("Mods.CalamityFandom.FullFandomRefontes." + item.ModItem.Name + ".Tooltip", args);
+            ReplaceTooltip(mod, tooltips, text.Split('\n'));
+        }
+
+        /// <summary>
+        /// Replaces the description lines, and removes the details of the debuffs that Calamity adds for its own text (Left Control).
+        /// </summary>
+        internal static void ReplaceTooltip(Mod mod, List<TooltipLine> tooltips, string[] lines)
+        {
+            static bool IsText(TooltipLine line) => line.Mod == "Terraria" && line.Name.StartsWith("Tooltip");
+
+            int at = tooltips.FindIndex(IsText);
             if (at < 0)
                 at = tooltips.Count;
-            tooltips.RemoveAll(l => l.Mod == "Terraria" && l.Name.StartsWith("Tooltip"));
-            string text = Language.GetTextValue("Mods.CalamityFandom.FullFandomRefontes." + item.ModItem.Name + ".Tooltip", args);
-            string[] lines = text.Split('\n');
+            tooltips.RemoveAll(IsText);
             for (int i = 0; i < lines.Length; i++)
                 tooltips.Insert(at + i, new TooltipLine(mod, "Tooltip" + i, lines[i]));
+            tooltips.RemoveAll(l => l.Name.Contains("AltExpandTooltip"));
         }
 
         /// <summary>Placing a Cog must not fire it.</summary>
