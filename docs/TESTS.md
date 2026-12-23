@@ -414,7 +414,7 @@ risque relevé par `legacy_risks.py` est écrit dans la ligne du lot (règle du 
       Shield ; Taming : rester face à lui 20 s la nuit sans le frapper
 - [ ] Lot BF : **Destroyer of Sanity** : Fleshly Horn dans le Crimson ou la Corruption ; invulnérable tant que le podium
       existe (le casser, il revient 6 s après) ; anneaux, lasers, pointes, lignes croisées ; versions renforcées ; à 50 %
-      phase 2 rouge (6 podiums, écrasement qui retire les ailes, yeux sombres) ; Screamers en Expert ; une des 5 armes :
+      phase 2 rouge (6 podiums, écrasement qui retire les ailes, yeux sombres, 2500 PV en Expert) ; Screamers en Expert (5500 PV : vérifier que le combat reste jouable) ; une des 5 armes :
       Bleeding Influx (dents), Draftogen (gaz + clic droit qui l'enflamme en chaîne), Fleshly Megaphone (« A » qui
       rebondit, Irritated), Neural Whipper-Snapper (sbires qui choquent, Manic Seeker), Hemorr-Rang (pointes, frappe
       furtive) ; après le Wall of Flesh, le cor pourrit si le boss n'a pas été vaincu
@@ -3317,6 +3317,11 @@ En Calamity++, ces objets restent ceux de Calamity.
 - [ ] `/wikigive Temporal Umbrella` (8 emplacements de sbires, 520 de mana) : un chapeau au-dessus de la tête, qui lance fusils, haches, marteaux,
      parapluies et oiseaux de couleur dès qu'un ennemi est proche.
 - [ ] `/wikigive Celestus, Vivid Clarity` : un ennemi touché se fige une demi-seconde et prend feu, sans Miracle Blight.
+
+## 290. The Hive Mind frappe plus fort (les deux modes)
+
+- [ ] Les deux modes, `/wikispawn The Hive Mind` : en phase 2, une ruée fait environ 35 dégâts en Normal, 63 en Expert, 81 en Revengeance, 90 en Death (avant
+      la défense). En phase 1, toucher le boss ne fait rien.
 
 ## Décisions en attente (pas des tests)
 

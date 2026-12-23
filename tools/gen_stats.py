@@ -178,7 +178,9 @@ def main():
         layer.setdefault(cls, {"page": page["file"]})[k] = value
 
     for page in sorted(index.values(), key=lambda p: p["title"]):
-        if page.get("status") not in ("official", "renamed") or not page.get("fields"):
+        # Classified as "group" because of its redirects (its three buffs), but the page describes a single item
+        single = page.get("title") == "Phantomic Soul Artifact"
+        if page.get("status") not in ("official", "renamed") and not single or not page.get("fields"):
             continue
         if page["title"] in by_code:
             continue  # comportement géré dans le code C# (ex. Ravager / Meatmetal Sans)
@@ -273,6 +275,9 @@ def main():
                 if by_level:
                     full_life[cls] = by_level
                 for k in ("life", "damage"):
+                    # The page gives one damage per phase: Common/NPCs/HiveMindDamage.cs
+                    if cls == "HiveMind" and k == "damage":
+                        continue
                     w, c = number(f.get(k)), code.get(k)
                     if has_mode(raw_fields.get(k)) and w is not None and c:
                         explicit.append((page["title"], cls, k))

@@ -3017,7 +3017,8 @@ dans le Crimson ou la Corruption. Vie, défense, dégâts : infobox ({{dv}}). Po
 renforcées, écrasement, yeux sombres, Sacrumentic Screamers (Expert) : prose de la page. Les deux modes.
 
 - **[choix]** Chaotic Podium : 2000 PV ({{dv}} 2000/2500/3000), immobile ; tant qu'il existe, le boss a +9999 de défense
-  et ne subit que 1 % des dégâts. Sacrumentic Screamer : 600 PV ; leur onde fait 15 % de la vie max. Dark Eyes : 400 PV.
+  et ne subit que 1 % des dégâts. Sacrumentic Screamer : leur onde fait 15 % de la vie max. **[technique 23/12]** Sacrumentic
+  Screamers et Dark Eyes ont la vie, les dégâts et la défense de leur infobox (avant : 600 et 400 PV, valeurs choisies par erreur).
 - **[choix]** Phase 2 : défense 45 (la page ne la donne pas pour la phase 2).
 - **[choix]** Chaos Tendril : -20 PV/s, s'arrête à 1 % de la vie max (« until player hits 1% HP »).
 - **[choix]** Fleshly Horn : non consommé ; après le Wall of Flesh, inutilisable (pourri, teinte verdâtre) si le boss n'a
@@ -7989,3 +7990,10 @@ Full Fandom seulement ; Calamity++ garde les armes de Calamity, sans charge. **�
   que Calamity donne déjà aux poids. Clic droit : aucun dégât, aucun bonus.
 - Death's Ascension : 3 à 5 âmes par coup, violettes (2 à 5 PV) ou bleues (10 % des dégâts), une chance sur deux. **[choix]** 30 âmes au plus à la fois ;
   12 degrés entre deux entailles du clic droit ; entaille du même genre que l'Exoblade, violette, sans son débuff (20 % des dégâts du clic droit).
+
+### The Hive Mind : dégâts de contact (`Common/NPCs/HiveMindDamage.cs`, 23/12)
+
+Dans les deux modes. La page donne 20/36/45/54 en phase 1 et 35/63/81/90 en phase 2 ; le mod réduisait de moitié les dégâts de Calamity d'après la phase 1.
+Or Calamity n'inflige des dégâts de contact qu'en phase 2 : le boss faisait 20 au lieu de 35 (32 partout en Expert et au-delà).
+- **[technique]** Les valeurs de la phase 2 sont écrites dans la classe, `gen_stats.py` saute ce boss. Master : 1,5 fois la difficulté en cours.
+- **[choix]** La phase 1 reste sans dégât de contact, comme dans Calamity, bien que la page donne 20/36/45/54 (à trancher).

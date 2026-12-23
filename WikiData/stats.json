@@ -4461,6 +4461,10 @@
    "page": "Phantom Heart.txt",
    "rare": 13
   },
+  "PhantomicArtifact": {
+   "page": "Phantomic Soul Artifact.txt",
+   "value": 1300000
+  },
   "Necroplasm": {
    "page": "Phantoplasm.txt",
    "rare": 11,
@@ -7268,8 +7272,7 @@
   },
   "HiveMind": {
    "page": "The Hive Mind.txt",
-   "lifeRatio": 1.56,
-   "damageRatio": 0.5
+   "lifeRatio": 1.56
   },
   "Dragonfolly": {
    "page": "The Magnificent Lightning Avian.txt",

@@ -541,6 +541,7 @@ namespace CalamityFandom.Content.NPCs.WulfrumExcavator
         public override void SetDefaults()
         {
             base.SetDefaults();
+            NPC.damage = 5;
             NPC.defense = 6;
             NPC.Calamity().DR = 0.05f;
         }

@@ -7,6 +7,9 @@
   "axe:DustyAxe",
   "axe:OnyxOverlordsGunsaw"
  ],
+ "Dégâts par phase sur la page : la première infobox donne la phase 1, le jeu a la phase 2 (HiveMindDamage.cs)": [
+  "damage:HiveMind"
+ ],
  "Marteau au clic droit seulement": [
   "hammer:Braxaxe"
  ],

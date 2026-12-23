@@ -187,6 +187,8 @@ namespace CalamityFandom.Content.NPCs.Lot1130
         public override void SetDefaults()
         {
             base.SetDefaults();
+            NPC.lifeMax = 2000;
+            NPC.damage = 150;
             NPC.width = 40;
             NPC.height = 76;
             NPC.value = Item.buyPrice(platinum: 62, gold: 80);

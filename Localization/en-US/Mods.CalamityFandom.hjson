@@ -6668,7 +6668,7 @@ Items: {
 
 	MainSequence: {
 		DisplayName: Main Sequence
-		Tooltip: Associated with Astrum Deus
+		Tooltip: Associated with Astral Deus
 	}
 
 	Selene: {
@@ -12259,7 +12259,7 @@ InsacredTexts: {
 	Fic8: The Ebonian Paladin and the Crimulan Paladin had been arguing for an hour about which color was the best. The Slime God sighed, and the two slimes blushed... then they kissed.
 	Fic9: The Polterghast had wandered the Dungeon alone for centuries. One night, the Dungeon Guardian turned around... then they kissed.
 	Fic10: The Desert Scourge finally reached the Ocean, where the Aquatic Scourge had been waiting for ten thousand years... then they kissed.
-	Fic11: Astrum Deus split itself in two to fight harder, then looked at its other half for a very long time... then they kissed.
+	Fic11: Astral Deus split itself in two to fight harder, then looked at its other half for a very long time... then they kissed.
 }
 
 GelArmor: {
@@ -13113,7 +13113,7 @@ FullFandomRefontes: {
 	WulfrumScaffoldKit.Tooltip:
 		'''
 		"Jet upwards like a samurai"
-		Consumes one Wulfrum Metal Scrap to jet the player upwards
+		Consumes one Wulfrum Bar to jet the player upwards
 		As you are moved upwards, up to 40 temporary blocks are placed
 		'''
 	QuiverofNihility.Tooltip:

@@ -470,15 +470,21 @@ namespace CalamityFandom.Content.NPCs.DestroyerofSanity
         {
             NPC.width = 44;
             NPC.height = 56;
-            NPC.lifeMax = 600;
-            NPC.damage = 40;
-            NPC.defense = 10;
+            NPC.lifeMax = 4000;
+            NPC.damage = 60;
+            NPC.defense = 40;
             NPC.knockBackResist = 0.3f;
             NPC.aiStyle = -1;
             NPC.noGravity = true;
             NPC.noTileCollide = true;
             NPC.HitSound = SoundID.NPCHit1;
             NPC.DeathSound = SoundID.NPCDeath1;
+        }
+
+        public override void ApplyDifficultyAndPlayerScaling(int numPlayers, float balance, float bossAdjustment)
+        {
+            NPC.lifeMax = Dv.Dv(4000, 5500, 7000, 7000);
+            NPC.damage = Dv.Dv(60, 120, 180, 180);
         }
 
         public override void AI()
@@ -531,9 +537,9 @@ namespace CalamityFandom.Content.NPCs.DestroyerofSanity
         public override void SetDefaults()
         {
             NPC.width = NPC.height = 26;
-            NPC.lifeMax = 400;
-            NPC.damage = 50;
-            NPC.defense = 5;
+            NPC.lifeMax = 2000;
+            NPC.damage = 30;
+            NPC.defense = 25;
             NPC.knockBackResist = 0f;
             NPC.aiStyle = -1;
             NPC.noGravity = true;
@@ -541,6 +547,12 @@ namespace CalamityFandom.Content.NPCs.DestroyerofSanity
             NPC.HitSound = SoundID.NPCHit1;
             NPC.DeathSound = SoundID.NPCDeath1;
             NPC.color = new Color(60, 0, 60);
+        }
+
+        public override void ApplyDifficultyAndPlayerScaling(int numPlayers, float balance, float bossAdjustment)
+        {
+            NPC.lifeMax = Dv.Dv(2000, 2500, 3000, 3000);
+            NPC.damage = Dv.Dv(30, 60, 90, 90);
         }
 
         public override void AI()
