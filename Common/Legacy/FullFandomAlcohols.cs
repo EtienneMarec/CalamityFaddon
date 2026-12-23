@@ -17,9 +17,9 @@ namespace CalamityFandom.Common.Legacy
     /// <summary>
     /// The drinks of the Drunk Princess and of the Keg as the wiki describes them, in Full Fandom: plain bonuses paid with defense
     /// and life regeneration. Calamity 2.2 gave them other effects, kept in Calamity++. Alcohol Poisoning is Calamity's in both modes.
-    /// - Wiki: Bloody Mary.txt, Caribbean Rum.txt, Cinnamon Roll.txt, Everclear.txt, Evergreen Gin.txt, Fireball.txt,
-    ///   Fluorescent Vodka.txt, Grape Beer.txt, Margarita.txt, Moonshine.txt, Moscow Mule.txt, Red Wine.txt, Rum.txt,
-    ///   Screwdriver.txt, Star Beam Rye.txt, Tequila.txt, Tequila Sunrise.txt, Vodka.txt, Whiskey.txt, White Wine.txt
+    /// - Wiki: Bloody Mary.txt, Caribbean Rum.txt, Cinnamon Roll.txt, Everclear.txt, Evergreen Gin.txt, Fireball.txt
+    /// - Wiki: Fluorescent Vodka.txt, Grape Beer.txt, Margarita.txt, Moonshine.txt, Moscow Mule.txt, Red Wine.txt, Rum.txt
+    /// - Wiki: Screwdriver.txt, Star Beam Rye.txt, Tequila.txt, Tequila Sunrise.txt, Vodka.txt, Whiskey.txt, White Wine.txt
     /// - Wiki: Baguette.txt — its buff strengthens the Red Wine.
     /// </summary>
     public class FullFandomAlcohols : GlobalItem

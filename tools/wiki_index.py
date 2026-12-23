@@ -324,13 +324,16 @@ def parse_page(text):
 
 
 def load_implemented():
-    """Pages déjà traitées : tout .cs du mod contenant « Wiki: <fichier>.txt » dans un commentaire."""
+    """Pages déjà traitées : tout .cs du mod contenant « Wiki: <fichier>.txt » dans un commentaire (ou une liste sur la même
+    ligne : « Wiki: Rum.txt, Vodka.txt »)."""
     done = {}
     paths = glob.glob(os.path.join(ROOT, "Content", "**", "*.cs"), recursive=True) + \
         glob.glob(os.path.join(ROOT, "Common", "**", "*.cs"), recursive=True)
     for path in paths:
-        for m in re.finditer(r"Wiki\s*:\s*([^\n]+?\.txt)", read(path, "utf-8-sig")):
-            name, rel = m.group(1).strip(), os.path.relpath(path, ROOT).replace(os.sep, "/")
+        rel = os.path.relpath(path, ROOT).replace(os.sep, "/")
+        text = read(path, "utf-8-sig")
+        names = [n for m in re.finditer(r"Wiki\s*:\s*([^\n]+?\.txt(?:, (?!Wiki)[^,\n]+?\.txt)*)", text) for n in re.split(r"(?<=\.txt), ", m.group(1))]
+        for name in map(str.strip, names):
             done.setdefault(name, rel)
             # Titre de la page plutôt que nom du fichier du dump (« Hell's Bells.txt » pour « Hell_s Bells.txt ») : les deux
             done.setdefault(re.sub(r"['().:/]", "_", name[:-4]) + ".txt", rel)

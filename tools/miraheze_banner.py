@@ -334,6 +334,9 @@ def known_gaps(index, changes):
         for entry in stats.get(key, {}).values():
             applied.setdefault(entry.get("page"), set()).update(entry)
     out = {}
+    # Infobulle de la page reprise telle quelle : l'objet fait déjà ce qu'elle décrit (tools/gen_tooltips.py)
+    same = set(json.load(open(os.path.join(ROOT, "WikiData", "tooltips.json"), encoding="utf-8"))["full"])
+    same = {v["title"] for v in index.values() if any(c.get("class") in same for c in v.get("calamity") or [])}
     for v in index.values():
         # page de groupe (ensemble d'armure, boss à plusieurs parties) : l'infobox donne le total, le code une pièce
         if v.get("kind") != "content" or not v.get("drift") or v.get("status") == "group":
@@ -345,7 +348,7 @@ def known_gaps(index, changes):
     path = os.path.join(ROOT, "data", "wikigg_diff.json")
     if os.path.exists(path):
         for d in json.load(open(path, encoding="utf-8")):
-            if d.get("verdict") in DIFFERENT_VERDICTS and "behaviour" not in changes.get(d["title"], []):
+            if d.get("verdict") in DIFFERENT_VERDICTS and d["title"] not in same and "behaviour" not in changes.get(d["title"], []):
                 out.setdefault(d["title"], []).append("effects (the Calamity Mod works differently now)")
     return out
 
