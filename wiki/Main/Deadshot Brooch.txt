@@ -26,6 +26,9 @@ The '''Deadshot Brooch''' is a [[Hardmode]] [[covering]] that grants the player 
 == Tips ==
 *The Deadshot Brooch stacks with the [[Elemental Quiver]], so with both equipped the player can have a total of 25% increased ranged damage, 10% increased ranged crit chance, 36% reduced ammo usage, 10 defense, life regen increased by 4, and 30% increased mining speed as well as all the other Elemental Quiver effects.
 
+== Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the brooch increases ranged damage by 12% and ranged critical strike chance by 7%, reduces ammo usage by 20%, and swaps the order of the ammo on a key press, as in the Calamity Mod. It gives no defense, life regeneration or pick speed.
+
 == Trivia ==
 *This covering was previously known as the "Artemis Emblem", and before that, the "Daedalus Emblem".
 

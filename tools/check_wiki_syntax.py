@@ -17,11 +17,11 @@ def problems(text):
     for name, opened, closed in (("{{ }}", "{{", "}}"), ("[[ ]]", "[[", "]]")):
         if text.count(opened) != text.count(closed):
             yield f"{name} {text.count(opened)}/{text.count(closed)}"
-    opened = len(re.findall(r"^\s*:*\s*\{\|", text, re.M))
-    closed = len(re.findall(r"^\s*\|\}(?!\})", text, re.M))
+    opened = len(re.findall(r"^[ \t]*:*[ \t]*\{\|", text, re.M))
+    closed = len(re.findall(r"^[ \t]*\|\}(?!\})", text, re.M))
     if opened != closed:
         yield f"tableaux {opened}/{closed}"
-    for m in re.finditer(r"^(=+)[^=\n].*?(=+)\s*$", text, re.M):
+    for m in re.finditer(r"^(=+)[^=\n].*?(=+)[ \t]*$", text, re.M):
         if len(m.group(1)) != len(m.group(2)):
             yield "titre " + m.group(0).strip()
     for tag in TAGS:

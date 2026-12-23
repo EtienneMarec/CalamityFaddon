@@ -27,6 +27,7 @@ The '''Core of the Blood God''' is a craftable Godseeker Mode [[covering]]. It b
 *If the player dashes through an enemy using a shield (such as the [[Elysian Aegis]] or [[Asgardian Aegis]]), the effect of halved contact damage will be put on cooldown despite the fact that no damage was taken.
 *While it is equipped, Healing Potions will have their tooltips updated to reflect on their boosted effects.
 *The health potion increasing effect stacks additively with that of the Blood Pact.
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the core increases maximum life by 25%, life regeneration by 2 HP per second and shortens the cooldown of healing potions by 25%, and turns the hits taken into bleeding that healing potions partly remove, as in the Calamity Mod.
 
 == Trivia ==
 *Its name may be a reference to the memetic phrase "Blood for the Blood God", from the ''[[wikipedia:Warhammer 40,000|Warhammer 40,000]]'' game series.

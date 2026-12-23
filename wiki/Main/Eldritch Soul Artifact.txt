@@ -8,7 +8,7 @@
 | sell = {{value|0|22}}
 }}	
 
-The '''Eldritch Soul Artifact''' is a craftable Godseeker Mode [[covering]] that increases melee speed by 10%, ranged velocity by 25%, spy damage by 15%, max minions by 1, and reduces mana cost by 15%.
+The '''Eldritch Soul Artifact''' is a craftable Godseeker Mode [[covering]] that increases melee speed by 10%, ranged velocity by 25%, spy damage by 15%, max minions by 2, and reduces mana cost by 15%.
 
 == Crafting ==
 === Recipe ===
@@ -16,6 +16,9 @@ The '''Eldritch Soul Artifact''' is a craftable Godseeker Mode [[covering]] that
 
 === Used in ===
 {{recipes|ingredient={{PAGENAME}}}}
+
+== Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the artifact increases melee speed by 20% and spy attack speed by 10%, multiplies the damage of specialist ranged weapons by 1.15, reduces mana usage by 25%, gives 2 sentries and immunity to Whispering Death, as in the Calamity Mod.
 
 == Trivia ==
 *This item was originally used to summon the [[Ancient Doomsayer]] [[boss]], which has since been replaced with the [[Dimensional Soul Artifact]].

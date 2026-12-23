@@ -24,6 +24,9 @@ The '''Dark God’s Sheath''' is a craftable [[Hardmode]] [[Spy]] [[covering]]. 
 {{recipes|ingredient={{PAGENAME}}}}
 {{-}}
 {{Meld}}
+== Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the sheath gives 10 maximum stealth, 6% increased spy damage and critical strike chance, faster stealth generation while moving, and halves the cost of stealth strikes, as in the Calamity Mod.
+
 {{Master Template Equipables
 | show-main = yes
 | show-combat = yes

@@ -20,6 +20,9 @@ The '''Spectral Veil''' is a Godseeker Mode [[Spy]] [[covering]] dropped by [[Si
 === Used in ===
 {{recipes|view=infobox|ingredient={{PAGENAME}}}}
 
+== Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, a key press teleports the player for 25% of the maximum stealth instead, with a short invulnerability; dodging an attack that way refills the stealth. Stealth generates 15% faster, as in the Calamity Mod.
+
 == Trivia ==
 *The Spectral Veil was implemented based on a community suggestion made by Hyperin on the mod's Discord server, where it was called "Signus' Cloak".
 {{-}}

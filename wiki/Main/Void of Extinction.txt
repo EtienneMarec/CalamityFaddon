@@ -27,6 +27,7 @@ The '''Void of Extinction''' is a craftable [[Hardmode]] [[covering]]. It grants
 *The Void of Extinction cannot be equipped if the player is wearing the [[Void of Calamity]] covering, and vice versa.
 *The brimstone fire and fireballs deal typeless damage. They are boosted by the average of player's class bonuses which stacks additively with bonuses to 'all damage', such as the [[Avenger Emblem]].
 *The brimstone fire has a base damage of 40; the brimstone fireballs have a base damage of 70.
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, critical strikes curse enemies with Bane instead, spread their debuffs to nearby enemies, and deal 3% more damage per debuff on the enemy, as in the Calamity Mod.
 
 {{Master Template Equipables
 | show-main = yes

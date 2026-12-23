@@ -32,6 +32,7 @@ The '''Yharim's Insignia''' is a Godseeker Mode [[covering]] obtained by complet
 
 == Notes ==
 *There is a 25% chance for Holy Flames to be inflicted for 6 seconds, a 37.5% chance to be inflicted for 4 seconds, and a 37.5% chance to be inflicted for 2 seconds.
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the insignia is a wing covering instead: 4 more seconds of flight time, faster movement and jumps, and a key press that restores the flight time (40 second cooldown), as in the Calamity Mod.
 
 == Trivia ==
 *The item does not actually depict Yharim's insignia.

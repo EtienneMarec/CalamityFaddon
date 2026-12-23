@@ -19,6 +19,9 @@ The '''Vampiric Talisman''' is a craftable [[Hardmode]] [[covering]]. While equi
 == Tips ==
 *This covering works well when equipped alongside the [[Dark God's Sheath]], which makes all [[stealth strike]]s have a 100% critical strike chance.
 {{-}}
+== Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, spy damage is not increased: stealth strikes give 15% critical strike chance and a stronger lifesteal to the other spy attacks for 10 seconds, inflict Heavy Bleeding and [[Armor Crunch]], and deal 8% more damage, as in the Calamity Mod.
+
 {{Master Template Equipables
 | show-main = yes
 | show-combat = yes

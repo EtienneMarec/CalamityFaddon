@@ -21,6 +21,7 @@ The '''Lumenous Amulet''' is a craftable [[Hardmode]] [[covering]]. While it is 
 
 == Notes ==
 *There is a 25% chance for Crush Depth to be inflicted for 6 seconds, a 37.5% chance to be inflicted for 4 seconds, and a 37.5% chance to be inflicted for 2 seconds.
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the amulet slowly gathers up to three abyssal spirits instead: dashing sends them at the enemies, or makes them support the player below 50% life. It also increases the damage of water debuffs by 60%, as in the Calamity Mod.
 {{-}}
 {{Abyssal Gear}}
 {{Master Template Equipables

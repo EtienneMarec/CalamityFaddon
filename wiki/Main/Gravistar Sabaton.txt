@@ -25,6 +25,9 @@ The '''Gravistar Sabaton''' is a [[Hardmode]] [[covering]] dropped by [[Astrum A
 == Tips ==
 *The explosion is very good at mapping out uncharted underground areas.
 
+== Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the boots increase movement and jump speed and negate fall damage, and a key press in mid-air charges a slam whose explosion grows with the height of the fall, as in the Calamity Mod.
+
 == Trivia ==
 *A [[wikipedia:Sabaton|sabaton]], historically, was a piece of armor that covered the foot of a knight.
 {{-}}

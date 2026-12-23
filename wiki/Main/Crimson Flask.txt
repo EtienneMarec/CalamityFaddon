@@ -16,6 +16,9 @@ The '''Crimson Flask''' is a [[Pre-Hardmode]] [[covering]] that increases [[defe
 === Used in ===
 {{recipes|ingredient={{PAGENAME}}}}
 
+== Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the flask gives 3 defense in the Crimson, without the damage reduction, and immunity to Burning Blood, as in the Calamity Mod.
+
 {{Master Template Equipables
 | show-main = yes
 | show-combat = yes

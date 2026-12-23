@@ -7,6 +7,7 @@ Usage : python tools/gen_tooltips.py   (après wiki_index.py)
 """
 import json
 import os
+import re
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -30,6 +31,13 @@ PAGES = [
     "Epidemic Shredder", "Jaws of Oblivion", "Time Bolt", "Cryogenic Staff", "Eye of Night", "Guidelight of Oblivion", "Aestheticus",
     # Refaits par FullFandomAlcohols.cs
     "Baguette",
+    # Refaits par FullFandomAccessories.cs
+    "Abyssal Amulet", "Lumenous Amulet", "Blazing Core", "Bloody Worm Scarf", "Core of the Blood God", "Corrupt Flask", "Crimson Flask",
+    "Deadshot Brooch", "Eldritch Soul Artifact", "Elemental Quiver", "Godly Soul Artifact", "Raider's Talisman", "Vampiric Talisman",
+    "Rotten Dogtooth", "Spectral Veil", "Ursa Sergeant", "Void of Extinction", "Yharim's Insignia", "Dark God's Sheath", "Grand Gelatin",
+    "Gravistar Sabaton",
+    # Accessoires qui font déjà ce que dit la page
+    "Nuclear Rod", "Star-Tainted Generator",
 ]
 # Refaits par FullFandomAlcohols.cs : infobulle de l'objet et texte de son debuff (champs debuff et debufftip)
 DRINKS = [
@@ -48,7 +56,8 @@ def main():
         classes = [c["class"] for c in (page or {}).get("calamity") or []]
         text = clean_text(pick_mode((page or {}).get("fields", {}).get("tooltip"), "fandom"))
         # Ligne ajoutée par Calamity, qui connaît la charge
-        text = "\n".join(line for line in text.split("\n") if "[CHARGE]" not in line)
+        # et défense, que le jeu affiche déjà
+        text = "\n".join(line for line in text.split("\n") if "[CHARGE]" not in line and not re.fullmatch(r"\d+ defense", line))
         if len(classes) != 1 or not text:
             sys.exit(f"{title} : classe de Calamity ou infobulle introuvable ({classes})")
         full[classes[0]] = text

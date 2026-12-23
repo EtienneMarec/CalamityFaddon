@@ -19,6 +19,9 @@ In addition, the player’s life regeneration increases as their health lowers:
 === Used in ===
 {{recipes|ingredient={{PAGENAME}}}}
 
+== Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, attacks strike enemies with astral claw swipes that inflict the [[Astral Infection (debuff)|Astral Infection]] instead; being hit and killing enemies shorten their cooldown, as in the Calamity Mod.
+
 == Trivia ==
 *This "Ursa" in this item's name refers to the [[wikipedia:Ursa Major|Ursa Major]] and [[wikipedia:Ursa Minor|Ursa Minor]] constellations. Additionally, the item resembles a [[wikipedia:Tardigrade|tardigrade]], also known as a "water bear", and the Latin word "Ursa" means "bear". Tardigrades are known for their incredible resilience and slow speed, hence the item's functionality.
 *The "Sergeant" in this item's name refers to [[wikipedia:Sergeant_major_(fish)|sergeant major]]s, a species of fish.

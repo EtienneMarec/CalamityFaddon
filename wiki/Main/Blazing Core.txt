@@ -29,6 +29,7 @@ The '''Blazing Core''' is a Godseeker Mode [[covering]] dropped by [[Providence,
 
 == Notes ==
 *The Blazing Sun deals 1270 typeless damage, cannot critically strike, and does not scale with any damage boosts.
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the core gives immunity to knockback and a parry on a key press instead, as in the Calamity Mod.
 {{-}}
 {{Master Template Equipables
 | show-main = yes

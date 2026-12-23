@@ -18,6 +18,9 @@ The '''Godly Soul Artifact''' is a craftable Godseeker Mode [[covering]]. When w
 === Used in ===
 {{recipes|ingredient={{PAGENAME}}}}
 
+== Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, each Fiery Draconid costs one less minion slot instead, as in the Calamity Mod.
+
 == Trivia ==
 *The Godly Soul Artifact was previously a usable item that summoned the [[Dragon God, Yharon]] [[boss]], who has since been removed.
 

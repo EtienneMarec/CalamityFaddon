@@ -6821,6 +6821,26 @@ Code : `Common/Legacy/FullFandomReaper.cs`. En Calamity++, les deux gardent le f
 - **[choix]** Baguette : son buff (5 minutes) est toujours donné et ne fait rien seul ; il porte le Red Wine à 250 PV et -4 de régénération.
 - L'accessoire IV Drip, absent du wiki, garde les effets de Calamity dans les deux modes.
 
+### Accessoires de Calamity refaits en Full Fandom (23/12)
+
+21 accessoires dont la page décrit d'autres effets que Calamity 2.2 (`Common/Legacy/FullFandomAccessories.cs`). Calamity++ garde ceux de Calamity
+(une note le dit sur chaque page). Valeurs de la page, sauf :
+
+- **[choix]** **Eldritch Soul Artifact** : 2 sbires (infobulle et version 2022) ; le texte de la page disait 1, corrigé.
+- **[choix]** « Moderate amount of light in the Abyss » (**Lumenous Amulet**, **Blazing Core**) : autant qu'une Night Owl Potion.
+- **[choix]** **Blazing Core** : le soleil n'attire pas les boss ni les ennemis insensibles au recul ; portée 600 px, un coup toutes les 10 ticks.
+- **[choix]** **Core of the Blood God** : le délai de 20 s du contact divisé par deux n'a pas d'icône.
+- **[choix]** **Dark God's Sheath** : 3 météores par attaque furtive, moitié des dégâts de l'arme chacun, du ciel vers le curseur. La phrase de la
+  page Vampiric Talisman (« 100% de critique sur les attaques furtives ») n'est pas reprise : la page de l'objet ne le dit pas.
+- **[choix]** **Void of Extinction** : 2 boules de feu toutes les 10 s, qui laissent un brasier de 1,5 s ; Brimstone Flames 3 s.
+- **[choix]** **Gravistar Sabaton** : explosion de 300 px, Astral Infection 4 s ; les dégâts de chute restent.
+- **[choix]** **Grand Gelatin** : « 5% reduced stealth cost » = 5 points de furtivité rendus par attaque furtive.
+- **[choix]** **Raider's Talisman** : les coups critiques comptés se perdent à la mort et en changeant de monde.
+- **[choix]** **Vampiric Talisman** : pas de soin sous Moon Bite.
+- **[technique]** Les lignes « N defense » des infobulles du wiki sont retirées : le jeu affiche déjà la défense.
+- **[technique]** Restent à faire : **Astral Arcanum** (menu de téléportation), **Sand Shark** et **Reaper Tooth Necklace** (requin contrôlé au curseur).
+- **[technique]** Bandeau du wiki : les pages dont l'infobulle vient de `WikiData/tooltips.json` ne sont plus « Partly done ».
+
 ## 8 bis. Shortstrike (`tools/gen_shortstrike.py`, `Common/Shortstrike/`, page Shortstrike)
 
 - **[validé 22/10]** Système créé d'après la page : jauge de 100 points (1 point tous les 10 dégâts d'épée courte et par

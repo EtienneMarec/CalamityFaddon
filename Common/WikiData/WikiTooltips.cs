@@ -66,8 +66,13 @@ namespace CalamityFandom.Common.WikiData
 
         public override void ModifyTooltips(Item item, List<TooltipLine> tooltips)
         {
-            if (Lines.TryGetValue(item.type, out string[] text))
-                FullFandomMechanics.ReplaceTooltip(Mod, tooltips, text);
+            if (!Lines.TryGetValue(item.type, out string[] text))
+                return;
+            FullFandomMechanics.ReplaceTooltip(Mod, tooltips, text);
+            // Raider's Talisman: the page writes "Spy Crit Level: [LEVEL HERE]"
+            foreach (TooltipLine line in tooltips)
+                if (line.Text.Contains("[LEVEL HERE]"))
+                    line.Text = line.Text.Replace("[LEVEL HERE]", Main.LocalPlayer.GetModPlayer<AccessoryPlayer>().RaiderCrits.ToString());
         }
     }
 }

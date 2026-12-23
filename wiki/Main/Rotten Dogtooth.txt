@@ -22,6 +22,9 @@ The '''Rotten Dogtooth''' is a [[Pre-Hardmode]] [[covering]] that drops from [[R
 {{recipes|ingredient={{PAGENAME}}}}
 
 {{-}}
+== Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, stealth strikes inflict Crumbling and deal 8% more damage, at their normal cost, as in the Calamity Mod.
+
 {{Master Template Equipables
 | show-main = yes
 | show-combat = yes

@@ -20,6 +20,9 @@ The '''Elemental Quiver''' is a craftable Godseeker Mode [[covering]] that is an
 == Tips ==
 *The Elemental Quiver stacks with the [[Deadshot Brooch]], so with both equipped the player can have a total of 25% increased ranged damage, 10% ranged crit chance, 36% reduced ammo usage, 10 defense, life regen increased by 4, and 30% increased mining speed as well as all the other Elemental Quiver effects.
 
+== Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the quiver increases ranged damage by 15% and ranged critical strike chance by 7%, reduces ammo usage by 20%, and swaps the order of the ammo on a key press, as in the Calamity Mod. It gives no defense, life regeneration or pick speed.
+
 {{Master Template Equipables
 |show-main=yes
 |show-combat=yes

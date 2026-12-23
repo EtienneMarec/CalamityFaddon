@@ -17,6 +17,9 @@ The '''Grand Gelatin''' is a craftable [[Hardmode]] [[covering]] that is an upgr
 === Used in ===
 {{recipes|ingredient={{PAGENAME}}}}
 
+== Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the gelatin increases movement and jump speed by 12%, and using a healing potion creates an aura that removes debuffs once and regenerates life for 30 seconds, as in the Calamity Mod.
+
 {{Master Template Equipables
 | show-main = yes
 | show-coverings = yes

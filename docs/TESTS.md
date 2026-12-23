@@ -3212,6 +3212,23 @@ En Calamity++, ces objets restent ceux de Calamity.
 - [ ] **Margarita** : soigne 200 PV et 200 de mana ; un debuff comme On Fire! défile deux fois plus vite.
 - [ ] Les textes des objets et des debuffs sont ceux du wiki (le debuff de la Fluorescent Vodka s'appelle « Fluorescent »).
 
+## 280. Accessoires du wiki (Full Fandom)
+
+`/wikigive Blazing Core, Void of Extinction, Dark God's Sheath, Gravistar Sabaton, Raider's Talisman, Spectral Veil`
+
+- [ ] **Blazing Core** : être touché crée un petit soleil qui dure 10 s, attire et brûle les ennemis ; un seul à la fois.
+- [ ] **Void of Extinction** : boules de feu du ciel toutes les 10 s, pluie de feu quand on vient d'être touché ; refuse le Void of Calamity.
+- [ ] **Dark God's Sheath** : une attaque furtive fait tomber 3 météores sombres sur le curseur ; projectiles d'espion deux fois plus rapides.
+- [ ] **Gravistar Sabaton** : bas en l'air = chute rapide, explosion violette et orange à l'atterrissage, puis 8 s d'attente.
+- [ ] **Raider's Talisman** : « Spy Crit Level » de l'infobulle monte à chaque critique d'espion (150 au plus), retombe à 0 à la mort.
+- [ ] **Spectral Veil** : un coup est esquivé, puis 70 s d'attente (icône commune aux autres esquives).
+
+`/wikigive Core of the Blood God, Lumenous Amulet, Vampiric Talisman`
+
+- [ ] **Core of the Blood God** : +10% de vie max ; le premier coup au contact fait moitié moins mal, puis 20 s d'attente.
+- [ ] **Lumenous Amulet** : +25% de vie max dans l'Abyss, vue plus claire ; les attaques donnent Crush Depth.
+- [ ] **Vampiric Talisman** : les critiques d'espion soignent (6 PV au plus, trait rouge).
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (21/12) **Objets de Calamity cités sans page** (liens rouges les plus fréquents du wiki en ligne, venus des

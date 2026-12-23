@@ -25,6 +25,9 @@ The '''Bloody Worm Scarf''' is a craftable [[Hardmode]] [[covering]] that provid
 *The damage reduction also stacks with the Worm Scarf.
 *While the Amalgamated Brain is geared towards all users, the Bloody Worm Scarf is geared primarily towards melee users, as it increases damage for melee weapons.
 
+== Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the scarf gives 2 defense, and increases damage reduction and melee damage by 10%, as in the Calamity Mod.
+
 {{Master Template Equipables
 | show-main = yes
 | show-combat = yes

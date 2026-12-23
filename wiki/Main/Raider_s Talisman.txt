@@ -22,6 +22,7 @@ Every time the player lands a critical strike with a Spy weapon, the player's Sp
 *If the player un-equips the covering then re-equips it, the bonus is not reset.
 *If the player dies or quits the game, the bonus is lost and has to be rebuilt.
 *Damage can only be stacked from hitting enemies that have a damage stat of 5 or higher, with the exception of enemies spawned from [[statues]].
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, stealth strikes give 15% critical strike chance to the other spy attacks for 10 seconds instead, as in the Calamity Mod.
 
 == Trivia ==
 
