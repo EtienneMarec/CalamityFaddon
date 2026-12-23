@@ -8015,6 +8015,12 @@ Projectiles: {
 	LegacyHyperBlade.DisplayName: Hyper Blade
 	LegacySunlightBlade.DisplayName: Sunlight Blade
 	PlagueBalloonBee.DisplayName: Plague Bee
+	CoreSun.DisplayName: Blazing Sun
+	DarkMeteorBlast.DisplayName: Dark Meteor Blast
+	ExtinctionBlaze.DisplayName: Brimstone Blaze
+	ExtinctionFire.DisplayName: Brimstone Fire
+	ExtinctionFireball.DisplayName: Brimstone Fireball
+	SabatonBlast.DisplayName: Astral Explosion
 	VoidBarrierBurst.DisplayName: Void Barrier
 	VoidDarkEnergy.DisplayName: Dark Energy
 	ExoGladiusExplosion.DisplayName: Exo Gladius Explosion
