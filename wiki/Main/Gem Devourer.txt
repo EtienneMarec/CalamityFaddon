@@ -1,2 +1,21 @@
-[[File:Gem Devourer.png|thumb|394x394px|the gem devourer]]
-This is a Miniboss encountered when you are close to the [[Shimmer]] biome it has a 13% chance to spawn when your near to shimmer and it has '''550 Health in classic, 880 In Expert  and 1220 in Legendary. It has 2 attacks the first attack it rushes to the player and rushes back and does 15 damage. The second attack is when the Gem devourer shoots gems at the player dealing 25 damage. it drops the [[Gem Sword]] when defeated!'''
+{{npc infobox
+| type = Miniboss
+| environment = Shimmer
+| ai = Gem Devourer AI
+| damage = 15 (Contact)<br/>25 (Gem)
+| life = {{dv|550|880}} / 1,220 (Legendary)
+| defense = 10
+| knockback = 0%
+| money = {{value|0|2}}
+| hurt = NPC_Hit_4.wav
+| killed = NPC_Killed_14.wav
+}}
+
+The '''Gem Devourer''' is a miniboss that has a 13% chance to spawn near the [[Shimmer]]. Only one can be present at a time. It always drops the [[Gem Sword]] when defeated.
+
+== Behavior ==
+The Gem Devourer flies through blocks and circles the player, then uses one of its two attacks:
+* It rushes at the player, then returns to where it started. Contact deals 15 damage.
+* It shoots gems at the player. Each gem deals 25 damage.
+
+Its damage is the same in every difficulty.

@@ -20,4 +20,4 @@ The '''Gem Sword''' is a [[broadsword]] that is always dropped by the [[Gem Devo
 | show-main = yes
 | show-melee = yes
 }}
-[[Category:Broadswords]]
+[[Category:Swords]]
