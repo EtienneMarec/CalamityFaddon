@@ -7,7 +7,7 @@
 | damage = 234
 | mana = 10
 | knockback = 5
-| use = 19
+| use = {{mode|19|36}}
 | tooltip = {{mode|There’s a faded note written on it in green<br/>Only the first line is readable: ‘She won’t afflict you, I promise!’<br/>Summons a Plague Elemental<br/>Consumes all of the remaining minion slots on use<br/>Must be used from the hotbar<br/>Increased power based on the number of minion slots used|<br/>Uses 3 minion slots<br/>Summons a humanoid-hybrid Plaguebringer, codenamed 'Virili', to aid you in battle<br/>Virili can only be summoned once<br/>Virili uses a variety of attacks which she cycles through on a timer<br/>All attacks spread the [[Plague]], as was her original design intention<br/>'There's a single label on the back:<br/>WARNING: Subject is extremely corrosive and contagious. Avoid direct contact.'}}
 | debuff = Plague
 | debufftip = Rotting from the inside

@@ -25,6 +25,8 @@ The '''Vermillion Angel''' is a craftable Epilogue [[developer]] [[javelin]]. It
 
 Performing a [[stealth strike]] with the Vermillion Angel will cause the next spear thrown to create a hexagram pattern of projectiles which, similarly to its normal attack, home in on enemies.
 
+In Calamity++, the projectiles left by the spear are homing bullets, and stealth strikes also steal life.
+
 {{Modifier|spy}}
 
 == Crafting ==

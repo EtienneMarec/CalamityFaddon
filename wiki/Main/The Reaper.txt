@@ -30,6 +30,8 @@
 
 Performing a [[stealth strike]] with The Reaper will cause four scythes to be thrown instead of one.
 
+In Calamity++, it instead throws a scythe that cuts through enemies and leaves unstable isotopes on them, which create delayed nuclear explosions. Stealth strikes are thrown into the sky, fall upon enemies a few seconds later and create a deluge of acid rain on hit.
+
 {{Modifier|rogue}}
 
 == Notes ==

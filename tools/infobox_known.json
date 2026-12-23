@@ -65,5 +65,9 @@
  ],
  "Page d'un objet d'invocation d'un boss inventé, homonyme de l'arme de Calamity (Genisis)": [
   "*:Genesis"
+ ],
+ "Autre objet en Calamity++ (`replacements` de `glossary.json`) : la fiche décrit l'arme du Full Fandom, le texte dit la différence": [
+  "*:MarniteRepulsionShield",
+  "*:MarniteDeconstructor"
  ]
 }

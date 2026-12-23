@@ -48,7 +48,7 @@ def compare_item(f, it):
         if field == "critical":
             if it["type"] and "Summon" in it["type"] or w == 0 and g in (4, 6):
                 continue  # 4 % de base affichés par le jeu, sans effet sur une arme sans classe
-            if any((f.get(k) or "").strip().lower() == "bomb" for k in ("element1", "element2", "element3")):
+            if any((f.get(k) or "").strip().lower() == "bomb" for k in ("element1", "element2", "element3", "element4")):
                 w *= 1.5  # élément Bomb : critiques x 1,5
         if field == "damage" and 0 < w < 1:
             w = 1

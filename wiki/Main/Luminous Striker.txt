@@ -23,6 +23,8 @@ The '''Luminous Striker''' is a craftable [[Hardmode]] non-consumable [[javelin]
 
 Performing a [[stealth strike]] with the Luminous Striker will cause the next spear thrown to build up stardust shards alongside itself as it travels, instead of releasing shards that accelerate upwards. These build up, landing a major hit on an enemy while the spear itself still explodes into additional shards.
 
+In Calamity++, it instead alternates between throwing three small homing spears and throwing a single piercing lance that deals four times the damage. Stealth strikes throw a lance that explodes on hit.
+
 {{Modifier|Spy}}
 
 == Crafting ==

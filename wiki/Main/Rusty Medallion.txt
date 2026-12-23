@@ -16,6 +16,8 @@
 
 The '''Rusty Medallion''' is a craftable [[Pre-Hardmode]] [[covering]] that can be found in [[Rusty Chest]]s. While equipped, [[ranged weapons]] have a 20% chance to release 3 acidic droplets from the sky. The droplets deal 30% of the weapon's base damage and behave identically to the droplets from [[Flak Toxicannon]]. The droplets are softcapped at 30 damage, with any further damage increases being 90% less effective.
 
+In Calamity++, it instead makes ranged hits increase the effectiveness of [[Irradiated]], whose damage then scales with the player's ranged damage and critical strike chance. Enemies burst when killed, spreading Irradiated, and the medallion explodes when the player takes damage.
+
 == Crafting ==
 === Recipe ===
 {{recipes|view=infobox|result={{PAGENAME}}}}

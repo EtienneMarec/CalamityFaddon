@@ -16,6 +16,8 @@
 
 The '''Marnite Spear''' is a craftable [[Pre-Hardmode]] [[spear]] that autoswings.
 
+In Calamity++, the Marnite Spear is not a spear but a hammer with 59% hammer power, 6 damage and a long reach, whose rays break walls from a distance. It sells for {{value|0|0|30}}.
+
 {{modifier|meleealt}}
 
 == Crafting ==

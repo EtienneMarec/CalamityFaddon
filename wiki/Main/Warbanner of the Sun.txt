@@ -15,6 +15,8 @@
 
 The '''Warbanner of the Sun''' is a Godseeker Mode [[covering]] that drops from the [[Profaned Guardians]]. Melee damage, [[true melee]] damage and melee speed boosts linearly scale with how close the player is to an enemy, with a maximum boost of +20%. Bonuses start when the player is 30 tiles or closer to an enemy. It should be noted that the general melee damage and the true melee damage boosts stack, meaning true melee weapons will do a total of 40% more damage at maximum.
 
+In Calamity++, the banner instead multiplies all damage depending on the distance to enemies, from 0.85x far from them to 1.15x close to them. It also emits an aura that repels nearby enemies and inflicts [[Holy Flames]], whose damage increases the closer the enemies are and the longer they stay.
+
 == Crafting ==
 === Used in ===
 {{recipes|ingredient={{PAGENAME}}}}

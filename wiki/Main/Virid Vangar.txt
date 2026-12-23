@@ -21,6 +21,8 @@
 
 The '''Virid Vangar''' is a craftable Godseeker Mode [[summon weapon]] that is a direct upgrade to the [[Igneous Exaltation]]. When used, it summons a singular gar that sticks to the player's back. When an enemy comes within a 10 block range of the player, the gar will violently slash at the enemy, inflicting [[Poisoned]].
 
+In Calamity++, it instead alternates between summoning axes, which orbit the player, and swords, which chase enemies. They inflict [[Sage Poison]], which becomes stronger with each weapon summoned. Once every minion slot is used, attacking again unleashes a flurry of slashes aimed at the cursor, with a cooldown of 5 seconds.
+
 {{Modifier|summon}}
 
 == Crafting ==

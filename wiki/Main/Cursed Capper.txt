@@ -22,6 +22,8 @@
 
 The '''Cursed Capper''' is a craftable [[Hardmode]] [[gun]] and a direct upgrade to the [[Phoenix Blaster]]. It transforms [[bullets]] into flaming shots that inflict the [[Cursed Inferno]] [[debuff]] on [[enemies]].
 
+In Calamity++, it instead alternates between bullets imbued with fire and bullets imbued with ice, and any type of bullet can be imbued.
+
 {{Modifier|ranged}}
 
 == Crafting ==
