@@ -7,14 +7,18 @@
   "ArcticBearPaw": "The savage mauling that fits in your pocket\nFires spiritual claws that ignore walls and confuse enemies",
   "AureusCell": "Grants increased mana regeneration and magic power",
   "AuricOre": "Laced with the dormant power of a deity",
+  "Baguette": "Minor improvements to all stats\nBoosts the effects of Red Wine\n[c/FCE391:je suis Monte]",
   "BladedgeRailbow": "Fires 4 arrows at once\nFires 2 additional leaves",
   "BloodBath": "Drenches your foes in blood\n\"Whose blood will be spilt in the Bloodbath? Who will the victors be? How many will survive? Good luck...\"",
+  "BloodyMary": "Boosts damage by 15%, movement speed by 10%, melee speed by 15% and crit chance by 7% during a Blood Moon\nReduces life regen by 2 and defense by 4%",
   "BotanicPlanter": "Used for special crafting",
   "Brimlance": "Creates brimstone explosions on enemy hits",
   "BrimstoneSword": "Summons brimstone geysers on hit\nRight click to throw like a javelin that explodes on hit",
+  "CaribbeanRum": "Boosts life regen by 2, movement speed by 10% and wing flight time by 20%\nMakes you floaty and reduces defense by 10%",
   "CelestialOnion": "Alien power pulses inside its layers\nConsuming it does something that cannot be reversed",
   "Celestus": "Throws a disk that splits into multiple disks on enemy hits\nStealth strikes reverse direction and home in on enemies after returning to the player",
   "CharredIdol": "Use at your own risk\nSummons the Brimstone Elemental when used in the brimstone crags\nNot consumable",
+  "CinnamonRoll": "Boosts mana regeneration rate and multiplies all fire-based debuff damage by 1.5\nReduces defense by 10%",
   "CosmiliteBar": "A chunk of highly-resistant cosmic steel",
   "CryoKey": "Summons Cryogen when used in the tundra\nNot consumable",
   "CryogenicStaff": "Summons an animated ice construct to protect you\nFire rate and range increase the longer it targets an enemy",
@@ -22,39 +26,138 @@
   "EpidemicShredder": "Contrary to its name, it will probably cause an epidemic if used incorrectly\nThrows a plagued boomerang that releases plague seekers when it hits tiles or enemies\nStealth strikes cause the boomerang to release plague seekers constantly as it travels",
   "EssenceofHavoc": "The essence of chaotic creatures",
   "EutrophicShelf": "Used for special crafting",
+  "Everclear": "Boosts damage by 25%\nReduces life regen by 10 and defense by 30%",
+  "EvergreenGin": "Multiplies all sickness and water-related debuff damage by 1.5 and increases damage reduction by 5%\nReduces life regen by 1",
   "EyeOfNight": "Summons a diseased eyeball that attaches to enemies and inflict cursed flames",
+  "Fireball": "Multiplies all fire-based debuff damage by 1.5\nReduces life regen by 1",
   "GazeOfCrysthamyr": "Summons a shadow dragon",
   "Goobow": "Fires two streams of slime",
+  "GrapeBeer": "Reduces defense by 3% and movement speed by 5%",
   "GuidelightofOblivion": "Shadows dream of endless fire, flames devour and embers swoop\nSummons a lantern turret to fight for you",
   "HalibutCannon": "\"Yes, Im still overpowered, do you think im any less than that you fool?\"",
   "JawsOfOblivion": "Throws a tight spread of six venomous reaper fangs that stick in enemies\nStealth strikes cause the teeth to emit a crushing shockwave on impact\nYou're gonna need a bigger boat",
   "MadAlchemistsCocktailGlove": "Fires a variety of high-velocity flasks\nRight click to throw a prismatic flask that inflicts many debuffs\nRed flasks explode violently, blue flasks contain poison gas, green flasks summon lunar flares and purple flasks explode into homing shrapnel",
+  "Margarita": "Reduces the duration of most debuffs\nReduces defense by 6% and life regen by 1",
   "MarkofProvidence": "A relic of the profaned flame\nContains the power hunted relentlessly by the sentinels of the cosmic devourer\nWhen used in certain areas of the world, it will unleash them\nNot consumable",
   "MartianDistressRemote": "Summons the Martian Madness\nNot consumable",
   "MiracleFruit": "Refreshing and cool, perhaps even a bit minty\nPermanently increases maximum life by 25\nCan only be used if the max amount of life fruit has been consumed",
   "MonolithAmalgam": "Used for special crafting",
+  "Moonshine": "Increases defense by 10 and damage reduction by 5%\nReduces life regen by 1",
+  "MoscowMule": "Boosts damage and knockback by 9% and critical strike chance by 3%\nReduces life regen by 2",
   "OnyxChainBlaster": "50% chance to not consume ammo\nFires a spread of bullets and an onyx shard",
   "OverloadedSludge": "It looks corrupted\nSummons the Slime God\nNot consumable",
   "PhoenixFlameBarrage": "Baptism by holy fire\nCasts a barrage of fire from the sky",
   "PhosphorescentGauntlet": "Mythical tool of the forsaken fishron used to vaporize half of the universe's creators.\nReleases rapid sulphurous punches\nOn use, you lunge in the direction of the mouse\nOn collision, you are knocked back",
   "PoleWarper": "Magnetic devices which tear at foes by propelling themselves off their opposite counterparts\nIncredibly dangerous\nSummons a pair of floating magnets that repel each other and relentlessly swarm enemies",
   "Portabulb": "Summons Plantera when used in the jungle\nNot consumable",
+  "PurpleHaze": "Boosts all damage stats by 8% but lowers defense by 10%\nIncreases immune time after being struck",
+  "RedWine": "Reduces life regen by 1",
   "Rock": "The first object Xeroc ever created",
+  "Rum": "Boosts life regen by 2 and movement speed by 10%\nReduces defense by 5%",
   "SacredStrawberry": "Though somewhat bland, what taste can be described is unlike any other experienced\nPermanently increases maximum life by 25\nCan only be used if the max amount of life fruit has been consumed",
   "SanguineTangerine": "It has a distinctly sweet flavor and a strong aroma\nPermanently increases maximum life by 25\nCan only be used if the max amount of life fruit has been consumed",
+  "Screwdriver": "Multiplies piercing projectile damage by 1.05\nReduces life regen by 1",
   "Shellshooter": "Converts wooden arrows into slow, powerful shells",
   "SilvaBasin": "Used for special crafting",
+  "StarBeamRye": "Boosts max mana by 50, magic damage by 8%,\nand reduces mana usage by 10%\nReduces defense by 6% and life regen by 1",
   "StaticRefiner": "Used for special crafting",
   "StormRuler": "Cool sword",
   "TaintedCloudberry": "A tangy, tart flavor with a somewhat earthen touch\nPermanently increases maximum life by 25\nCan only be used if the max amount of life fruit has been consumed",
+  "Tequila": "Boosts damage, damage reduction, and knockback by 3%, crit chance by 2%, and defense by 5 during daytime\nReduces life regen by 1",
+  "TequilaSunrise": "Boosts damage, damage reduction, and knockback by 7%, crit chance by 3%, and defense by 10 during daytime\nReduces life regen by 1",
   "TheDanceofLight": "Barrages enemies with a hailstorm of Light Blades\n'I said ooh, I'm blinded by the lights'",
   "ThePrince": "Casts a holy fireball that explodes into 6 flames\nSo you're telling me that the prince exploded, and then turned into a flower?\n-Dain, the sailor druid",
   "TimeBolt": "There should be no boundary to human endeavor.\nStealth strikes can hit more enemies and create a larger time field",
   "TitanHeart": "Also used at the Astral Beacon",
   "TundraLeash": "Summons an angry dog mount",
   "VividClarity": "Fires five randomized beams of elemental energy at the cursor\nOn enemy and tile hits, beams either explode into a big flash,\nsummon an additonal laser from the sky,\nor split into energy orbs\nIts majesty inspires a stroke of unparalleled genius",
+  "Vodka": "Boosts damage by 6% and critical strike chance by 2%\nReduces life regen by 1 and defense by 5%",
+  "Whiskey": "Boosts damage and knockback by 4% and critical strike chance by 2%\nReduces defense by 5%",
+  "WhiteWine": "Boosts magic damage by 10%\nReduces defense by 6% and life regen by 1",
   "YharimsCrystal": "\"If you're seeing this, you lost the game\"",
   "YharonEgg": "An imitation of the egg that bore the loyal guardian of the tyrant king\nSummons Jungle Dragon, Yharon when used in the jungle\nNot consumable",
   "YharonSoulFragment": "A shard of the soul of a godlike phoenix"
+ },
+ "fullBuffs": {
+  "BloodyMaryBuff": [
+   "Bloody Mary",
+   "Damage, critical strike chance, movement speed, and melee speed boosted during a Blood Moon, life regen and defense reduced"
+  ],
+  "CaribbeanRumBuff": [
+   "Caribbean Rum",
+   "Life regen, movement speed, and wing flight time boosted, you are floaty and defense is reduced"
+  ],
+  "CinnamonRollBuff": [
+   "Cinnamon Roll",
+   "Mana regen rate and fire debuff damage boosted, defense reduced"
+  ],
+  "EverclearBuff": [
+   "Everclear",
+   "Damage boosted, life regen and defense reduced"
+  ],
+  "EvergreenGinBuff": [
+   "Evergreen Gin",
+   "Sickness and water debuff damage and damage reduction boosted, life regen reduced"
+  ],
+  "FireballBuff": [
+   "Fireball",
+   "Fire debuff damage boosted, life regen reduced"
+  ],
+  "GrapeBeerBuff": [
+   "Grape Beer",
+   "Defense and movement speed reduced"
+  ],
+  "MargaritaBuff": [
+   "Margarita",
+   "Reduced duration to most debuffs, defense and life regen reduced"
+  ],
+  "MoonshineBuff": [
+   "Moonshine",
+   "Defense and damage reduction boosted, life regen reduced"
+  ],
+  "MoscowMuleBuff": [
+   "Moscow Mule",
+   "Damage, critical strike chance, and knockback boosted, life regen reduced"
+  ],
+  "PurpleHazeBuff": [
+   "Fluorescent",
+   "You feel lively"
+  ],
+  "RedWineBuff": [
+   "Red Wine",
+   "Life regen reduced"
+  ],
+  "RumBuff": [
+   "Rum",
+   "Movement speed and life regen boosted, defense reduced"
+  ],
+  "ScrewdriverBuff": [
+   "Screwdriver",
+   "Piercing projectile damage boosted, life regen reduced"
+  ],
+  "StarBeamRyeBuff": [
+   "Star Beam Rye",
+   "Max mana and magic damage increased. Defense, mana usage, and life regen reduced"
+  ],
+  "TequilaBuff": [
+   "Tequila",
+   "Damage, critical strike chance, damage reduction, defense, and knockback boosted during daytime, life regen reduced"
+  ],
+  "TequilaSunriseBuff": [
+   "Tequila Sunrise",
+   "Damage, critical strike chance, damage reduction, defense, and knockback boosted during daytime, life regen reduced"
+  ],
+  "VodkaBuff": [
+   "Vodka",
+   "Damage and critical stike chance boosted, defense and life regen reduced"
+  ],
+  "WhiskeyBuff": [
+   "Whiskey",
+   "Damage, critical strike chance, and knockback boosted, defense reduced"
+  ],
+  "WhiteWineBuff": [
+   "White Wine",
+   "Magic damage boosted, life regen and defense reduced"
+  ]
  }
 }

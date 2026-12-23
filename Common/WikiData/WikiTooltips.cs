@@ -17,7 +17,23 @@ namespace CalamityFandom.Common.WikiData
         private class TooltipsFile
         {
             public Dictionary<string, string> Full { get; set; } = new();
+            /// <summary>Buff class: displayed name and description.</summary>
+            public Dictionary<string, string[]> FullBuffs { get; set; } = new();
         }
+
+        /// <summary>The debuffs of the drinks, whose effects are the wiki's (FullFandomAlcohols).</summary>
+        private class BuffTexts : GlobalBuff
+        {
+            public override bool IsLoadingEnabled(Mod mod) => FandomMode.IsFull;
+
+            public override void ModifyBuffText(int type, ref string buffName, ref string tip, ref int rare)
+            {
+                if (Buffs.TryGetValue(type, out string[] text))
+                    (buffName, tip) = (text[0], text[1]);
+            }
+        }
+
+        private static readonly Dictionary<int, string[]> Buffs = new();
 
         private static readonly Dictionary<int, string[]> Lines = new();
 
@@ -29,13 +45,22 @@ namespace CalamityFandom.Common.WikiData
             var file = JsonSerializer.Deserialize<TooltipsFile>(Mod.GetFileBytes("WikiData/tooltips.json"), options);
             Mod calamity = ModContent.GetInstance<CalamityMod.CalamityMod>();
             Lines.Clear();
+            Buffs.Clear();
+            foreach ((string name, string[] text) in file.FullBuffs)
+                if (calamity.TryFind(name, out ModBuff buff))
+                    Buffs[buff.Type] = text;
             foreach ((string name, string text) in file.Full)
                 if (calamity.TryFind(name, out ModItem item))
                     Lines[item.Type] = text.Split('\n');
             SelfTest.ExtraChecks.Add(test => test.Expect(Lines.Count == file.Full.Count, $"wiki tooltips: {Lines.Count}/{file.Full.Count} Calamity items found"));
+            SelfTest.ExtraChecks.Add(test => test.Expect(Buffs.Count == file.FullBuffs.Count, $"wiki tooltips: {Buffs.Count}/{file.FullBuffs.Count} Calamity buffs found"));
         }
 
-        public override void Unload() => Lines.Clear();
+        public override void Unload()
+        {
+            Lines.Clear();
+            Buffs.Clear();
+        }
 
         public override bool AppliesToEntity(Item entity, bool lateInstantiation) => lateInstantiation && entity.ModItem is { Mod.Name: "CalamityMod" };
 

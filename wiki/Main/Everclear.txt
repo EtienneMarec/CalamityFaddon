@@ -24,6 +24,7 @@ While the effects of the Everclear debuff are mostly beneficial, it is still con
 {{recipes|ingredient={{PAGENAME}}}}
 
 == Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the Everclear has the same effects for 6 minutes, as in the Calamity Mod.
 *This alcohol counts as two alcohols for the purposes of [[Alcohol Poisoning]], unlike most other alcohols crafted at the [[Keg]].
 
 == Trivia ==

@@ -21,6 +21,7 @@ While the effects of the Caribbean Rum debuff are mostly beneficial, it is still
 {{recipes|view=infobox|result={{PAGENAME}}}}
 
 == Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the Caribbean Rum lasts 6 minutes and increases movement speed by 25% and halves the player's gravity, as in the Calamity Mod.
 *When used with the [[Featherfall Potion]] and pressing {{key|Up}}, the player can float upwards.
 *The floaty effect is identical to [[The Devourer of Gods]]' Warped [[debuff]].
 {{-}}

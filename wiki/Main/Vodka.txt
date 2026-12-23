@@ -22,6 +22,8 @@ While the effects of the Vodka debuff are mostly beneficial, it is still conside
 
 === Used in ===
 {{recipes|ingredient={{PAGENAME}}}}
+== Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the Vodka lasts 6 minutes and increases the damage of typeless debuffs by 25% and reduces that of elemental debuffs by 50%, as in the Calamity Mod.
 {{-}}
 {{Master Template Consumables
 | show-main = yes

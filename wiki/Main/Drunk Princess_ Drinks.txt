@@ -14,7 +14,7 @@ These items grant the player positive debuffs in-exchange for specific penalties
 |-
 | {{item|Bloody Mary}}
 | {{item|Drunk Princess}}
-| Boosts damage and melee speed by 15%, movement speed by 10% and critical strike chance by 7% during a Blood Moon Reduces life regen by 2 and defense by 4%.
+| Boosts damage and melee speed by 15%, movement speed by 10% and critical strike chance by 7% during a Blood Moon. Reduces life regen by 2 and defense by 4%.
 | 8 minutes
 | [[File:Bloody Mary (debuff).png|center]]
 |-
@@ -26,7 +26,7 @@ These items grant the player positive debuffs in-exchange for specific penalties
 |-
 | {{item|Cinnamon Roll}}
 | {{item|Drunk Princess}}
-| Boosts mana regeneration rate and multiplies all fire-based weapon damage by 1.1. Reduces defense by 10%.
+| Boosts mana regeneration rate and multiplies all fire-based debuff damage by 1.5. Reduces defense by 10%.
 | 8 minutes
 |[[File:Cinnamon Roll (debuff).png|center]]
 |-
@@ -38,19 +38,19 @@ These items grant the player positive debuffs in-exchange for specific penalties
 |-
 | {{item|Evergreen Gin}}
 | {{item|Drunk Princess}}
-| Multiplies nature-based weapon damage by 1.1 and increases damage reduction by 5%. Reduces life regen by 1.
+| Multiplies all sickness and water-related debuff damage by 1.5 and increases damage reduction by 5%. Reduces life regen by 1.
 | 8 minutes
 | [[File:Evergreen Gin (debuff).png|center]]
 |-
-| {{item|Fabsol's Vodka}}
-| {{recipes/extract|result=Fabsol's Vodka}}
+| {{item|Fluorescent Vodka}}
+| {{recipes/extract|result=Fluorescent Vodka}}
 | Boosts all damage stats by 8% but lowers defense by 10%<br/>Increases immune time after being struck
 | 15 minutes
-| [[File:Fab.png|center]]
+| [[File:Fluorescent.png|center]]
 |-
 | {{item|Fireball}}
 | {{item|Drunk Princess}}
-| Multiplies all fire-based weapon damage by 1.1. Reduces life regen by 1.
+| Multiplies all fire-based debuff damage by 1.5. Reduces life regen by 1.
 | 8 minutes
 | [[File:Fireball (debuff).png|center]]
 |-
@@ -135,6 +135,7 @@ These items grant the player positive debuffs in-exchange for specific penalties
 |}
 
 == Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, every drink lasts 6 minutes and has the effects of the Calamity Mod, given on its page.
 *If the player has [[The Community]] equipped while under the effected of a Drunk Princess Drink, the life regen provided by The Community is set to 1, no matter how many bosses have been killed.
 *When drinking more than 3 Drunk Princess alcohols, the player is afflicted with [[Alcohol Poisoning]].
 {| width = "100%"

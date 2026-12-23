@@ -19,6 +19,8 @@ While the effects of the Cinnamon Roll debuff are mostly beneficial, it is still
 == Crafting ==
 === Recipe ===
 {{recipes|result={{PAGENAME}}}}
+== Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the Cinnamon Roll lasts 6 minutes and greatly increases the speed of dashes and greatly reduces their distance, as in the Calamity Mod.
 {{-}}
 {{Master Template Consumables
 | show-main = yes

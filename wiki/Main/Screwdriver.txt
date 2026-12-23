@@ -1,6 +1,6 @@
 {{item infobox
 | type = Potion
-| tooltip = >Multiplies piercing projectile damage by 1.05<br/>Reduces life regen by 1
+| tooltip = Multiplies piercing projectile damage by 1.05<br/>Reduces life regen by 1
 | stack = 9999
 | rare = 6
 | use = 17
@@ -22,6 +22,8 @@ While the effects of the Screwdriver debuff are mostly beneficial, it is still c
 
 === Used in ===
 {{recipes|ingredient={{PAGENAME}}}}
+== Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the Screwdriver lasts 6 minutes and greatly increases the range and speed of block and wall placement, but reduces damage by 25%, as in the Calamity Mod.
 {{-}}
 {{Master Template Consumables
 | show-main = yes

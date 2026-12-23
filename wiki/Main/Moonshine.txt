@@ -19,6 +19,8 @@ While the effects of the Moonshine debuff are mostly beneficial, it is still con
 == Crafting ==
 === Recipe ===
 {{recipes|view=infobox|result={{PAGENAME}}}}
+== Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the Moonshine lasts 6 minutes and increases maximum life by 25%, but attacks deal more defense damage, which takes three times as long to recover, as in the Calamity Mod.
 {{-}}
 {{Master Template Consumables
 | show-main = yes

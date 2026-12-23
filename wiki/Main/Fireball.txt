@@ -19,6 +19,8 @@ While the effects of the Fireball debuff are mostly beneficial, it is still cons
 == Crafting ==
 === Recipe ===
 {{recipes|view=infobox|result={{PAGENAME}}}}
+== Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the Fireball lasts 6 minutes and increases the damage of heat debuffs by 50% and reduces that of sickness debuffs by 50%, as in the Calamity Mod.
 {{-}}
 {{Master Template Consumables
 | show-main = yes

@@ -19,6 +19,8 @@ While the effects of the Moscow Mule debuff are mostly beneficial, it is still c
 == Crafting ==
 === Recipe ===
 {{recipes|view=infobox|result={{PAGENAME}}}}
+== Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the Moscow Mule lasts 6 minutes and increases knockback by 50% and reduces the damage of piercing weapons, as in the Calamity Mod.
 {{-}}
 {{Master Template Consumables
 | show-main = yes

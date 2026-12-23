@@ -20,6 +20,8 @@ While the effects of the Bloody Mary debuff are mostly beneficial, it is still c
 == Crafting ==
 === Recipe ===
 {{recipes|view=infobox|result={{PAGENAME}}}}
+== Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the Bloody Mary lasts 6 minutes and multiplies enemy spawn rates by 7 and reduces the damage of piercing weapons, as in the Calamity Mod.
 {{-}}
 {{Master Template Consumables
 | show-main = yes

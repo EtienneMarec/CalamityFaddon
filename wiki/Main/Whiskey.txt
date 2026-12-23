@@ -22,6 +22,8 @@ While the effects of the Whiskey debuff are mostly beneficial, it is still consi
 
 === Used in ===
 {{recipes|view=infobox|ingredient={{PAGENAME}}}}
+== Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the Whiskey lasts 6 minutes and gives up to 15% more damage to the class of the held weapon, which fades to a 15% loss after 10 seconds with the same class, as in the Calamity Mod.
 {{-}}
 {{Master Template Consumables
 | show-main = yes

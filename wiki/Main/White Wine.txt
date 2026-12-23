@@ -20,6 +20,8 @@ While the effects of the White Wine debuff are mostly beneficial, it is still co
 == Crafting ==
 === Recipe ===
 {{recipes|view=infobox|result={{PAGENAME}}}}
+== Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the White Wine lasts 6 minutes and restores flight time near enemies, halves flight time and does not restore mana, as in the Calamity Mod.
 {{-}}
 {{Master Template Consumables
 | show-main = yes

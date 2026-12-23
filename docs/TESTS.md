@@ -3202,6 +3202,16 @@ En Calamity++, ces objets restent ceux de Calamity.
 - [ ] `/wikigive Brimlance, Time Bolt, Vivid Clarity, Rune of Kos` : l'infobulle est celle de la page du wiki, sans la
   ligne « Hold LeftControl to see buff information » ; nom, dégâts et prix inchangés.
 
+## 279. Alcools (Full Fandom)
+
+`/wikigive Red Wine, Baguette, Caribbean Rum, Tequila Sunrise, Margarita, Fluorescent Vodka, Everclear`
+
+- [ ] **Red Wine** : soigne 200 PV, ou 250 après une **Baguette** ; mal des potions ensuite.
+- [ ] **Caribbean Rum** : sauts plus flottants, ailes 20% plus longues ; avec une Featherfall Potion et la touche haut, on monte lentement.
+- [ ] **Tequila Sunrise** : +10 de défense le jour, plus rien la nuit (seule reste la perte de régénération).
+- [ ] **Margarita** : soigne 200 PV et 200 de mana ; un debuff comme On Fire! défile deux fois plus vite.
+- [ ] Les textes des objets et des debuffs sont ceux du wiki (le debuff de la Fluorescent Vodka s'appelle « Fluorescent »).
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (21/12) **Objets de Calamity cités sans page** (liens rouges les plus fréquents du wiki en ligne, venus des

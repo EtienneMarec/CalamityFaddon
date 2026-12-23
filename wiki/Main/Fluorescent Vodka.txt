@@ -12,7 +12,7 @@
 | hardmode = yes
 }}
 
-'''Fluorescent Vodka''' is a craftable [[Hardmode]] [[potion]]. It grants the '''Fluorescent''' [[debuff]] when consumed, which gives a +8% boost to all damage but lowers [[defense]] by 20 in exchange. While affected by the buff, the player receives 10 extra [[immunity frames]] when struck for more than one damage and 5 when struck for one damage. This effect is not boosted by the [[Cross Necklace]] or its upgrades but will stack with the extra immunity frames of the [[Deific Amulet]] or [[Rampart of Deities]].
+'''Fluorescent Vodka''' is a craftable [[Hardmode]] [[potion]]. It grants the '''Fluorescent''' [[debuff]] when consumed, which gives a +8% boost to all damage but lowers [[defense]] by 10% in exchange. While affected by the buff, the player receives 10 extra [[immunity frames]] when struck for more than one damage and 5 when struck for one damage. This effect is not boosted by the [[Cross Necklace]] or its upgrades but will stack with the extra immunity frames of the [[Deific Amulet]] or [[Rampart of Deities]].
 
 While the effects of the Fluorescent debuff are mostly beneficial, it is still considered a debuff, and therefore cannot be removed by right-clicking the icon.
 
@@ -25,6 +25,8 @@ While the effects of the Fluorescent debuff are mostly beneficial, it is still c
 === Used in ===
 {{recipes|ingredient={{PAGENAME}}}}
 
+== Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the Fluorescent Vodka lasts 6 minutes and increases all damage by 25% for 5 seconds after a stealth strike, but reduces the damage of stealth strikes by 25%, as in the Calamity Mod.
 {{Master Template Consumables
 | show-main = yes
 | show-potion = yes

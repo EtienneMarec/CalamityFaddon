@@ -26,6 +26,7 @@ While the effects of the Margarita debuff are mostly beneficial, it is still con
 {{recipes|ingredient={{PAGENAME}}}}
 
 == Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the Margarita lasts 6 minutes and halves the duration of harmful debuffs, but reduces the damage of the debuffs the player inflicts by 50%, and it does not heal, as in the Calamity Mod.
 *The affected debuffs are shared with the [[Purified Jam]], and are as follows:
 {{collapse top|Margarita debuff immunities}}
 {{:Immunity item debuffs}}

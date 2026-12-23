@@ -22,6 +22,8 @@ While the effects of the Tequila debuff are mostly beneficial, it is still consi
 
 === Used in ===
 {{recipes|view=infobox|ingredient={{PAGENAME}}}}
+== Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the Tequila lasts 6 minutes and increases the damage of electric debuffs by 50% and reduces that of cold debuffs by 50%, at any time of the day, as in the Calamity Mod.
 {{-}}
 {{Master Template Consumables
 | show-main = yes

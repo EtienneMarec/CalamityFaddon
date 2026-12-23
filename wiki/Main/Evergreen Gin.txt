@@ -20,6 +20,8 @@ While the effects of the Evergreen Gin debuff are mostly beneficial, it is still
 === Recipe ===
 {{recipes|view=infobox|result={{PAGENAME}}}}
 
+== Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the Evergreen Gin lasts 6 minutes and increases the damage of water and sickness debuffs by 50% and reduces that of electric and heat debuffs by 50%, as in the Calamity Mod.
 {{-}}
 {{Master Template Consumables
 | show-main = yes

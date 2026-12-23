@@ -24,6 +24,8 @@ If the player is under the effect of the [[Baguette (buff)|Baguette]] [[buff]], 
 === Used in ===
 {{recipes|ingredient={{PAGENAME}}}}
 
+== Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the Red Wine lasts 6 minutes and increases vertical speed by 10%, reduces flight time by 25% and does not heal, as in the Calamity Mod.
 {{-}}
 {{Master Template Consumables
 | show-main = yes

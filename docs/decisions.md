@@ -6806,6 +6806,21 @@ Code : `Common/Legacy/FullFandomReaper.cs`. En Calamity++, les deux gardent le f
 - **[technique]** Une infobulle remplacée perd aussi le détail des debuffs (Left Control) que Calamity ajoute pour son propre texte.
 - Lignes de nos objets qui manquaient : Jewel Core, Uncharged Flahium, Digital Cheese Spear.
 
+### Alcools (23/12)
+
+- En Full Fandom, les 20 boissons de la Drunk Princess et du Keg ont les effets, la durée et les soins de leur page
+  (`Common/Legacy/FullFandomAlcohols.cs`) ; en Calamity++, les effets de Calamity 2.2 restent. L'empoisonnement à l'alcool
+  (plus de 3 doses, Everclear en compte 2) est déjà celui de la page.
+- **[choix]** Le prix (défense, régénération) se paie toujours ; seul le bonus de la Bloody Mary, de la Tequila et de la Tequila
+  Sunrise dépend de la Blood Moon ou du jour.
+- **[choix]** Grape Beer, Red Wine et Margarita soignent : elles ne sont donc pas bues par la touche Quick Buff.
+- **[choix]** Fluorescent Vodka : -10% de défense (infobulle), pas -20 (texte de la page, corrigé dans `wiki/`).
+- **[choix]** Margarita : « most debuffs » = la liste de la page, partagée avec la Purified Jam. L'immunité au froid du Death Mode
+  n'est pas faite (ce froid n'existe plus dans Calamity).
+- **[choix]** Caribbean Rum avec Featherfall et la touche haut : montée lente, 2 pixels par image au plus.
+- **[choix]** Baguette : son buff (5 minutes) est toujours donné et ne fait rien seul ; il porte le Red Wine à 250 PV et -4 de régénération.
+- L'accessoire IV Drip, absent du wiki, garde les effets de Calamity dans les deux modes.
+
 ## 8 bis. Shortstrike (`tools/gen_shortstrike.py`, `Common/Shortstrike/`, page Shortstrike)
 
 - **[validé 22/10]** Système créé d'après la page : jauge de 100 points (1 point tous les 10 dégâts d'épée courte et par

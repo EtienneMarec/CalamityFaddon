@@ -19,6 +19,8 @@
 == Crafting ==
 === Recipe ===
 {{recipes|view=infobox|result={{PAGENAME}}}}
+== Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the Grape Beer lasts 6 minutes and makes bullets, arrows, darts and rockets home in on enemies, but projectiles deal less damage the further away the enemy is, and it does not heal, as in the Calamity Mod.
 {{-}}
 {{Master Template Consumables
 | show-main = yes

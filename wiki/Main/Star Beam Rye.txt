@@ -19,6 +19,8 @@ While the effects of the Star Beam Rye debuff are mostly beneficial, it is still
 == Crafting ==
 === Recipe ===
 {{recipes|view=infobox|result={{PAGENAME}}}}
+== Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the Star Beam Rye lasts 6 minutes and increases mana regeneration, even while using an item, but reduces magic damage by 10%, as in the Calamity Mod.
 == Trivia ==
 *This item's name is a reference to [[wikipedia:Jim Beam|Jim Beam Rye]], a brand of [[wikipedia:Whiskey|whiskey]].
 {{-}}

@@ -20,6 +20,8 @@ While the effects of the Tequila Sunrise debuff are mostly beneficial, it is sti
 == Crafting ==
 === Recipe ===
 {{recipes|result={{PAGENAME}}}}
+== Notes ==
+*These are the effects of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, the Tequila Sunrise lasts 6 minutes and greatly increases life regeneration after a damaging debuff ends, but makes the player take 50% more damage from debuffs, as in the Calamity Mod.
 {{-}}
 {{Master Template Consumables
 | show-main = yes
