@@ -510,7 +510,7 @@ def build():
         renamed = [(old, v["title"]) for v in index.values() if v.get("status") == "renamed" for old in v.get("renamed_from", [])]
         for old, title in renamed + RENAMED_IMAGES:
             src, dst = f"File:{old}.png", f"File:{title}.png"
-            if dst in files and src not in files and src not in out and old in alltext:
+            if dst in files and src not in files and src not in out and (old in alltext or (old, title) in RENAMED_IMAGES):
                 out[src] = "#REDIRECT [[" + dst + "]]"
                 n += 1
         print(f"Redirections de fichiers du Fandom : {n}")
@@ -848,7 +848,11 @@ NPC_SPRITES = {
 # anciens noms que les pages emploient encore, sans que l'index les voie comme des renommages
 RENAMED_IMAGES = [("Auric Tesla Bar", "Auric Bar"), ("Chaos Amulet", "Spelunker's Amulet"), ("Meatmetal Sans", "Ravager"),
                   ("Providence", "Providence, the Profaned Goddess"), ("The Rot", "The rot"), ("Draedons Remote", "Draedon's Remote"),
-                  ("God Slayer Helm", "God Slayer armor")]
+                  ("God Slayer Helm", "God Slayer armor"),
+                  # nouveaux noms dont le Fandom n'a que l'ancienne image
+                  ("Aether Valkyrie Banner", "Cloud Elemental Banner"),
+                  ("Aether Valkyrie Banner (placed)", "Cloud Elemental Banner (placed)"),
+                  ("Astral Deus (Lore)", "Astrum Deus (Lore)"), ("Astral Deus map", "Astrum Deus map")]
 
 
 FILE_LINK = re.compile(r"\[\[\s*(?:File|Image)\s*:\s*([^|\]{}%\n]+?)\s*(?=\||\]\])", re.I)
@@ -959,15 +963,6 @@ def mod_sprites(files, titles):
     return added
 
 
-# Objets renommés dont le Fandom n'a l'image que sous l'ancien nom
-RENAMED_IMAGES = {
-    "Aether Valkyrie Banner": "Cloud Elemental Banner",
-    "Aether Valkyrie Banner (placed)": "Cloud Elemental Banner (placed)",
-    "Astral Deus (Lore)": "Astrum Deus (Lore)",
-    "Astral Deus map": "Astrum Deus map",
-}
-
-
 def collect_files():
     files = {}
     # ordre de priorité croissante : images du wiki Terraria (dépôt partagé du Fandom), sprites du Fandom, sprites faits à la main
@@ -980,9 +975,6 @@ def collect_files():
                 # caractères interdits par Windows remplacés à l'enregistrement (tools/fetch_shared_files.py, WINDOWS_SAFE)
                 real = name.translate({0xFF02: '"', 0xFF1F: "?", 0xFF0A: "*", 0xFF1C: "<", 0xFF1E: ">", 0xFF5C: "|", 0xFF1A: ":"})
                 files["File:" + norm(real)] = os.path.relpath(os.path.join(folder, name), ROOT).replace("\\", "/")
-    for new, old in RENAMED_IMAGES.items():
-        if f"File:{old}.png" in files:
-            files.setdefault(f"File:{new}.png", files[f"File:{old}.png"])
     return files
 
 
