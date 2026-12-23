@@ -55,7 +55,7 @@
 It drops [[Effulgent Feather]]s, which are needed to craft the [[Jungle Dragon Egg]], the item that summons [[Jungle Dragon, Yharon]], as well as the [[Silva armor]] set.
 
 == Spawn ==
-The Magnificent Lightning Avian can be spawned by the player by firing [[Exotic Pheromones]] out of a [[Flare Gun]] while in the [[Desert]] during the day.
+The Magnificent Lightning Avian can be spawned by the player by firing [[Exotic Pheromones]] out of a [[Flare Gun]] while in the [[Desert]] during the day. In Calamity++, the pheromones are used directly in the [[tgc:Jungle|Jungle]], where the boss has to be fought.
 
 == Behavior ==
 Upon spawning, the Magnificent Lightning Avian will rain lightning sparks onto the player from above, which are generally easily dodged by moving to one side. Throughout the fight, it will summon Draconic Swarmers and charge at the player.

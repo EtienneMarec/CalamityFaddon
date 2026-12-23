@@ -31,6 +31,8 @@ The weapon consumes 0.08 units of [[charge]] per use and has a maximum charge of
 
 == Notes ==
 
+*The disk detects enemies within 25 blocks and circles them for one second before slashing. Without an enemy nearby, it comes back undamaged. Blocks only break it while it flies straight. Its tooltip shows how many uses are left.
+*This is the weapon of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it never breaks and fires lasers on its way back, as in the Calamity Mod, with the stats of this page.
 * The Tracking Disk is an extremely powerful Spy weapon and can easily manage against every pre-hardmode boss, even on higher difficulties such as [[Revengeance Mode]] or [[Death Mode]]. With the use of the [[Ichor (debuff)]] against enemies, it can even outclass some early hardmode Spy weapons with its tracking capabilities and extremely strong stealth strike.
 **After the rework, it is no longer viable, as it can be used up to 4 (1 with a stealth strike) times before breaking.
 {{Draedon's Arsenal}}

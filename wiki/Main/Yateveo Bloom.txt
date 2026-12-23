@@ -38,6 +38,8 @@ The '''Yateveo Bloom''' is a craftable [[Pre-Hardmode]] [[Spears|spear]]. It str
 {{recipes|ingredient={{PAGENAME}}}}
 
 == Notes ==
+*A rose grows when the ground is within 6 blocks of the end of the swing. It lasts 3 seconds, up to 3 roses at once, and deals a third of the weapon's damage, like the petals of the thrown spear.
+*These are the attacks of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, left-click spins a flail and right-click thrusts a spear, as in the Calamity Mod, with the stats of this page.
 *Auto-swing is enabled when throwing the spear.
 
 == Trivia ==

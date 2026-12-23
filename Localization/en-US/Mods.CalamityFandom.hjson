@@ -13020,6 +13020,36 @@ FullFandomRefontes: {
 		window for when the jump can occur
 		'''
 
+	AerialTracker.Tooltip:
+		'''
+		A weapon that, as it flies, processes calculations and breaks
+		Releases a flying disk that breaks
+		Stealth strikes allow the disk to break faster
+		Uses left before it breaks: {0}
+		'''
+
+	YateveoBloom.Tooltip:
+		'''
+		A synthesis of jungle flora
+		Creates blooming roses with each swing
+		Right click to throw a powerful rose spear
+		Attacks explode with numerous petals
+		'''
+
+	MarksmanBow.Tooltip:
+		'''
+		Fires three arrows at once
+		Wooden arrows are converted into Marksman Arrows that can ricochet off coins
+		'''
+
+	ExoticPheromones.Tooltip:
+		'''
+		Attracts the failed draconic experiment
+		Fire it from a Flare Gun in the desert, during the day, to summon
+		The Magnificent Lightning Avian
+		Not consumable
+		'''
+
 	ClockworkBow.Tooltip:
 		'''
 		Launches cogs

@@ -5,7 +5,7 @@
 | stack = 9999
 | damage = 10
 | knockback = 1
-| tooltip = Attracts the failed draconic experiment<br/>Summon The Dragonfolly when used in the jungle<br/>Not consumable
+| tooltip = Attracts the failed draconic experiment<br/>{{mode|Fire it from a Flare Gun in the desert, during the day, to summon The Magnificent Lightning Avian|Summon The Dragonfolly when used in the jungle}}<br/>Not consumable
 | hardmode = yes
 | sell = No value
 }}	
@@ -15,6 +15,9 @@
 == Crafting ==
 === Recipe ===
 {{recipes|result={{PAGENAME}}}}
+
+== Notes ==
+*This is how the item works in the [[Fandom Accuracy|Full Fandom]] mode, where the boss isn't enraged in the Desert nor in the Jungle. In Calamity++, it is used directly in the Jungle, as in the Calamity Mod.
 
 == Trivia ==
 *This item was previously named "Birb Pheromones".

@@ -26,6 +26,9 @@ The '''Marksman Bow''' is a craftable [[Hardmode]] [[bow]]. When fired, it semi-
 === Recipe ===
 {{recipes|view=infobox|result={{PAGENAME}}}}
 
+== Notes ==
+*Bouncing off a coin doubles the velocity of a Marksman Arrow and adds 125% (copper), 175% (silver) or 200% (gold) to its damage, less for each further coin.
+*This is the bow of the [[Fandom Accuracy|Full Fandom]] mode. In Calamity++, it fires bursts of three arrows and turns wooden arrows into Jester's Arrows, as in the Calamity Mod.
 {{-}}
 {{Master Template Weapons
 | show-main = yes

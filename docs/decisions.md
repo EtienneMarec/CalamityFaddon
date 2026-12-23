@@ -6738,7 +6738,7 @@ Suite de la liste « inventions » de `docs/DIFF_FANDOM.md`. En Calamity++, obje
 - **Baroclaw** : +10 défense ; l'objet ou la touche (**[choix]** J) appelle deux pinces au curseur, qui attrapent l'ennemi le plus proche et le tiennent
   5 s là où elles sont apparues (**[choix]** relâché dans des blocs, il revient où il a été attrapé). **[choix]** Portée 50 blocs, une paire à la fois, un coup de 15 toutes les demi-secondes (la démonstration du wiki
   montre des coups répétés). **[technique]** Image des pinces découpée dans l'animation de la page.
-- Restent dans la liste : Tracking Disk, Yateveo Bloom, Marksman Bow, Eye of the Storm, colliers de requin...
+- Restent dans la liste (les quatre premiers faits le 23/12, plus bas) : Tracking Disk, Yateveo Bloom, Marksman Bow, Eye of the Storm, colliers de requin...
 
 ### Encadrés de navigation du wiki (22/12, `tools/check_navboxes.py`)
 
@@ -6777,6 +6777,23 @@ Code : `Common/Legacy/FullFandomReaper.cs`. En Calamity++, les deux gardent le f
 - **Wulfrum Acrobatics Pack** (page) : sauts en l'air, fenêtre de 30 images divisée par deux à chaque saut (1 au moins),
   30 sauts par Energy Orb. Les grappins et la vitesse du sac de Calamity n'existent plus.
   - **[choix]** La fenêtre s'ouvre quand le joueur commence à tomber ; ratée, il faut toucher le sol pour recommencer.
+
+### Tracking Disk, Yateveo Bloom, Marksman Bow, Exotic Pheromones en Full Fandom (23/12)
+
+`Common/Legacy/FullFandomArsenal.cs`. En Calamity++, objets de Calamity avec les valeurs du wiki, comme les lots précédents.
+- **Tracking Disk** : le disque reste dans l'inventaire pendant le vol (quitter le monde ne le fait pas perdre), puis tombe usé
+  après sa frappe ; 4 frappes, un bloc ou une furtivité le détruisent pour de bon, comme le dit la page. Charge 50, 0,08 par
+  lancer. **[choix]** : détection à 25 blocs, une seconde d'orbite, retour intact sans cible, usure affichée dans l'infobulle ;
+  les blocs ne le cassent qu'en ligne droite (sinon il casserait sur presque chaque ennemi au sol).
+- **Yateveo Bloom** : lance abattue devant le joueur, une rose au sol par coup ; clic droit, lance jetée qui éclate en 12
+  pétales. **[choix]** : sol cherché à 6 blocs sous la pointe, 3 roses au plus, 3 s, un tiers des dégâts deux fois par
+  seconde, une chance sur deux de deux pétales toutes les 45 images ; pétales de Terraria (Flower Petal).
+- **Marksman Bow** : 3 flèches à la fois. **[choix]** : 5° de dispersion, vitesse de 80 à 120 % ; sur une pièce de Midas Prime,
+  mêmes bonus de dégâts que les Marksman Shots de Calamity, vitesse doublée.
+- **Exotic Pheromones** : munition du Flare Gun, dans le désert, de jour. La page dit « désert », son infobulle « jungle » :
+  le texte et le boss disent désert, donc infobulle corrigée en Full Fandom (page et jeu). **[choix]** : le boss n'est en
+  colère ni dans le désert ni dans la jungle (son infobox garde la jungle) ; appel après une demi-seconde de vol.
+- Eye of the Storm : rien à faire, la valkyrie de Calamity fonce déjà sur les ennemis (20 images d'immunité, comme la page).
 
 ## 8 bis. Shortstrike (`tools/gen_shortstrike.py`, `Common/Shortstrike/`, page Shortstrike)
 

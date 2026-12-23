@@ -682,7 +682,15 @@ namespace CalamityFandom.Common.Debug
                 Player.Calamity().mouseWorldDeltaFromPlayer = target.Center - Player.MountedCenter;
             }
             if (Showcase.Current.RightClick)
+            {
                 Main.mouseRight = Main.mouseRightRelease = Main.GameUpdateCount % 60 == 0;
+                // An attack on right click replaces the normal one
+                if (ItemLoader.AltFunctionUse(Player.HeldItem, Player))
+                {
+                    Player.controlUseTile = Player.controlUseItem && Player.HeldItem.autoReuse || Main.GameUpdateCount % 2 == 0;
+                    Player.controlUseItem = false;
+                }
+            }
         }
 
         private Vector2 last;

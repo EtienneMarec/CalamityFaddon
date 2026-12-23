@@ -3186,6 +3186,17 @@ En Calamity++, ces objets restent ceux de Calamity.
 - [ ] **Wulfrum Acrobatics Pack** avec des Energy Orbs : rappuyer sur saut en retombant fait ressauter, de plus en plus
   difficilement ; un orbe part tous les 30 sauts ; sans orbe, rien. Le grappin redevient normal.
 
+## 277. Tracking Disk, Yateveo Bloom, Marksman Bow, Exotic Pheromones (Full Fandom)
+
+`/wikigive Tracking Disk, Yateveo Bloom, Marksman Bow, Midas Prime, Flare Gun, Exotic Pheromones, Wooden Arrow`
+
+- [ ] **Tracking Disk** (à charger à une Charging Station) : il tourne autour de l'ennemi, le frappe une fois et tombe au sol ;
+  ramassé, l'infobulle compte une utilisation de moins ; détruit à la quatrième, contre un bloc, ou en furtivité.
+- [ ] **Yateveo Bloom** : clic gauche tenu, la lance s'abat et fait pousser des roses au sol ; clic droit, elle éclate en pétales.
+- [ ] **Marksman Bow** avec des Wooden Arrows : lancer une pièce avec Midas Prime (clic droit), changer d'arme et tirer dessus :
+  la flèche part vers l'ennemi, plus vite et plus fort.
+- [ ] **Exotic Pheromones** : tirées au Flare Gun dans le désert, de jour, elles appellent The Magnificent Lightning Avian.
+
 ## Décisions en attente (pas des tests)
 
 - [ ] (21/12) **Objets de Calamity cités sans page** (liens rouges les plus fréquents du wiki en ligne, venus des
