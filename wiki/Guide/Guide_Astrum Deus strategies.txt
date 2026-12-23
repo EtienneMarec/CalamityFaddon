@@ -43,7 +43,7 @@ Weapons made from the [[Lunar Fragment]]s are typically your best options.
 *The [[Brimlash Buster]] is a strong weapon that can hit many worm segments at once allowing for high damage.
 *The [[Entropic Claymore]] is a powerful sword that can deal high piercing damage with its homing plasma balls.
 *The [[True Forbidden Oathblade]], while being of a lower tier, has high damage that can mitigate Astral Deus' defense.
-*The [[Pwnagehammer]], a ''much'' lower tier weapon, has high explosive damage in a large AoE, making it incredibly powerful against both phases of Astrum Deus. The chance for much more powerful homing hammers also contributes greatly to ease of use and how powerful it can be, though even regular throws are incredibly strong. Typically, it will deal consistently high damage without [[Adrenaline]], outperforming even Lunar fragment weapons, but will benefit less from the buff than other choices. It should typically be used while [[Adrenaline]] is charging.
+*The [[Pwnagehammer]], a ''much'' lower tier weapon, has high explosive damage in a large AoE, making it incredibly powerful against both phases of Astral Deus. The chance for much more powerful homing hammers also contributes greatly to ease of use and how powerful it can be, though even regular throws are incredibly strong. Typically, it will deal consistently high damage without [[Adrenaline]], outperforming even Lunar fragment weapons, but will benefit less from the buff than other choices. It should typically be used while [[Adrenaline]] is charging.
 *The [[Hydraulic Volt Crasher]] can deal extreme damage to Astral Deus, especially with adrenaline. It can bring the boss to its second phase with one cycle of adrenaline, and bring one of the worms to extremely low HP, or potentially even kill the boss, with a second cycle. However, its range is incredibly short.
 
 ==== Ranged ====
@@ -70,8 +70,8 @@ Weapons made from the [[Lunar Fragment]]s are typically your best options.
 *The [[Cosmic Rainbow]] is a powerful option that can be awkward to use but does well as the worms are falling back to the ground.
 
 ==== Summoner ====
-*The [[Stardust Dragon Staff]] is the best option for summoners, as it can pierce the many segments of Astrum Deus, especially when combined with the elementals from the [[Heart of the Elements]].
-*The [[Spikecrag Staff]] is an excellent option with its wide area of effect being able to take advantage of Astrum Deus' large hitboxes.
+*The [[Stardust Dragon Staff]] is the best option for summoners, as it can pierce the many segments of Astral Deus, especially when combined with the elementals from the [[Heart of the Elements]].
+*The [[Spikecrag Staff]] is an excellent option with its wide area of effect being able to take advantage of Astral Deus' large hitboxes.
 
 ==== Rogue ====
 *[[Star of Destruction]] can pierce the boss if used properly, and should definitely be utilised.
@@ -101,7 +101,7 @@ Once Astral Deus is below 50% of its health, it will split in half and the fight
 
 == General Tips ==
 *Disabling backgrounds can help players who have trouble focusing on all the different things that are going on during the fight.
-*In Revengeance mode and higher, using [[Adrenaline]] or [[Rage]] can remove a large chunk of Astrum Deus' health when it is low to swiftly end the fight.
+*In Revengeance mode and higher, using [[Adrenaline]] or [[Rage]] can remove a large chunk of Astral Deus' health when it is low to swiftly end the fight.
 *Using the Overlay [[Minimap]] and changing its transparency with {{key|Page Up}} and {{key|Page Down}} keys can provide the player with icon of bosses that are too far to see without the Minimap, making it a useful tactic to aim at bosses.
 *Using the [[Rod of Discord]] can allow a quick escape, especially if you are walled by several mines.
 
