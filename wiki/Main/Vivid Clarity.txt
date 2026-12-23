@@ -42,6 +42,8 @@ When Vivid Clarity hits an enemy, it will inflict the following [[debuffs]]:
 *[[Frostburn]] (2.5 seconds)
 *[[On Fire!]] (3 seconds)
 
+In Calamity++, it inflicts Miracle Blight instead of these debuffs.
+
 {{Modifier|magic}}
 
 == Crafting ==

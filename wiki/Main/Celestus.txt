@@ -42,6 +42,8 @@ When Celestus or any of its phantom blades hit an enemy, they will inflict the f
 *[[Frostburn]] (2.5 seconds)
 *[[On Fire!]] (3 seconds)
 
+In Calamity++, it inflicts Miracle Blight instead of these debuffs.
+
 {{Modifier|Spy}}
 
 == Crafting ==

@@ -17,6 +17,8 @@
 }}
 The '''Giant Shell''' is a [[Pre-Hardmode]] [[covering]] dropped by [[Giant Shelly|Giant Shellies]] in the [[Cavern]] layer. It increases [[defense]] by 6 and [[Damage Reduction]] by 5% but decreases movement speed by 15%. When the player is harmed by any source, the player gains a '''Shell Speed Boost''' [[buff]] that increases movement speed by 90%.
 
+In Calamity++, it slows dashes down by 10% instead of the movement speed. Taking a hit restores the dash speed and lowers the defense for 3 seconds.
+
 == Crafting ==
 === Used in ===
 {{recipes|ingredient={{PAGENAME}}}}

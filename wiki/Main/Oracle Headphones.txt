@@ -26,6 +26,8 @@
 The '''Oracle Headphones''' is a [[Hardmode]] [[Summon weapons|Summoner weapon]]. It drops at a rare chance from [[Shockstorm Shuttle]]s.
 The Oracle Headphones summon a png of Futaba to fight for the player.
 
+In Calamity++, the Oracle Headphones are a costume to wear and do not summon anything.
+
 == Notes ==
 *During May 25th, the drop rate increases from 5% to 11.11%.
 *If the player is named "Amber" or "Mishiro", they can obtain the Oracle Headphones from the [[Starter Bag]].

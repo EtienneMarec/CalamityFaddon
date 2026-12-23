@@ -29,6 +29,8 @@
 
 The '''Pandemic''' is a [[Hardmode]] [[yoyo]] dropped by [[The Plaguebringer Goliath]]. Similar to the [[Oblivion]], the Pandemic constantly fires plague seekers at nearby enemies; plague seekers deal 75% of the yoyo's damage. Both the yoyo and its plague seeker projectiles inflict the [[Plague]] [[debuff]].
 
+In Calamity++, it does not fire plague seekers: each new enemy infected with the Plague makes the yoyo larger, stronger and able to stay out longer. Counterweights also inflict the Plague and move twice as fast.
+
 {{modifier|meleealt}}
 
 == Crafting ==

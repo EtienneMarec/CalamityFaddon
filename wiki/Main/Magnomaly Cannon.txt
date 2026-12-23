@@ -38,6 +38,8 @@ The '''Magnomaly Cannon''' is a craftable Godseeker Mode [[launcher]]. When used
 *[[Frostburn]] (2.5 seconds)
 *[[On Fire!]] (3 seconds)
 
+In Calamity++, it inflicts Miracle Blight instead of these debuffs.
+
 {{Modifier|ranged}}
 
 == Crafting ==

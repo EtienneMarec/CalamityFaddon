@@ -18,6 +18,8 @@
 
 La '''Baguette''' est [[Food and Drink Potions|un aliment]]. Lorsqu'elle est consommée, elle confère le [[Buffs|buff]] Baguette pendant 5 minutes. Le buff Baguette augmente les effets du [[Red Wine|Vin Rouge]], augmentant ses soins de 200 à 250, mais renforçant également la réduction de la régénération de vie de 1 à 4.
 
+Dans Calamity++, elle nourrit le joueur pendant 5 minutes. Mangée sous l'effet du Vin Rouge, elle soigne aussi 200 points de vie, mais réduit la régénération de vie pendant 15 secondes.
+
 == Crafting ==
 === Recipe ===
 {{recipes|view=infobox|result={{PAGENAME}}}}

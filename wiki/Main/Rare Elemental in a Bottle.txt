@@ -17,6 +17,8 @@
 The '''Rare Elemental in a Bottle''' is a [[Hardmode]] [[covering]] that drops from [[Sand Elemental]]s.
 While equipped, it summons a Rare Sand Elemental that summons healing orbs while the player is damaged. These healing orbs are cast once every two seconds, slowly move upwards before disappearing after a few seconds, and restore 15 health each, effectively granting an extra 7.5 health regeneration per second.
 
+In Calamity++, each orb restores 10 health.
+
 == Crafting ==
 === Used in ===
 {{recipes|ingredient={{PAGENAME}}}}

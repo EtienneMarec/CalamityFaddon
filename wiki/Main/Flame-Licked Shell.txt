@@ -19,6 +19,8 @@
 
 The '''Flame-Licked Shell''' is a [[Hardmode]] [[covering]] that drops from the [[Brimstone Elemental]]. It reduces movement speed and acceleration by 35%, but in return it gives a massive [[defense]] boost. Additionally, enemy damage is reflected back at them, dealing 25% of the original hit. Movement speed is increased by 90% and defense decreased by 18 for a short time after the player is harmed by any source. The covering also grants 4 seconds of immunity to [[lava]] damage.
 
+In Calamity++, it does not change the movement speed: it grants immunity to knockback and a parry on a hotkey. A hit taken just after the parry deals 90% less damage and releases a ring of brimstone projectiles, then this reduction goes on cooldown.
+
 == Crafting ==
 === Used in ===
 {{recipes|ingredient={{PAGENAME}}}}
