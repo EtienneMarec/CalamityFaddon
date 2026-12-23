@@ -10,7 +10,7 @@ The '''Boss Rush''' is a special Epilogue [[Events|event]] that is activated upo
 Defeating the Boss Rush rewards the player with the [[Rock]] and [[Genesis]].
 
 ==Progression==
-Upon starting the Boss Rush, bosses will spawn in a predetermined order that never changes. Only one boss will spawn at a time; the next boss will spawn once the prior boss is defeated. A total of 40 bosses will spawn during the Boss Rush. The bosses are divided into five Tiers, with each new Tier signified by a [[Status messages#Boss Rush|status message]] in the chat and a brief rest period.
+Upon starting the Boss Rush, bosses will spawn in a predetermined order that never changes. Only one boss will spawn at a time; the next boss will spawn once the prior boss is defeated. A total of 40 bosses will spawn during the Boss Rush. The bosses are divided into five Tiers, with each new Tier signified by a [[Status messages#Events|status message]] in the chat and a brief rest period.
 
 If a boss cannot be summoned due to an improper time, the time will be changed to accomodate the boss.
 

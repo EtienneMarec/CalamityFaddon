@@ -136,7 +136,7 @@ Mushroom Planetoids are uncommon, average sized planetoids composed of mud and [
 {{-}}
 
 == Notes ==
-*It is possible for [[Meteorite (biome)|Meteors]] to land on Planetoids. However, due to [[Meteorite_(biome)#Conditions|how meteorite crash sites are determined]], this is extremely unlikely to occur.
+*It is possible for [[Meteorite (biome)|Meteors]] to land on Planetoids. However, due to [[Meteorite (biome)|how meteorite crash sites are determined]], this is extremely unlikely to occur.
 
 == Tips ==
 *Because the main planetoid is always close to the center of the map, the player can easily find and reach it at the start of the game by building a line of ropes up from their spawn point. This allows them to acquire a large amount of herbs for brewing potions in the early game, including fireblossom, which would otherwise require reaching the [[Underworld]].

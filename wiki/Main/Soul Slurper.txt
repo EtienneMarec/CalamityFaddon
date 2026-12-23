@@ -24,7 +24,7 @@
 | hurt = NPC_Hit_4.wav
 | killed = NPC_Killed_14.wav
 }}
-{{distinguish|Soul Seeker|a [[Enemies#Boss Servant|Boss Servant]] summoned by [[Calamitas]] and [[Supreme Calamitas]]}}
+{{distinguish|Soul Seeker|a [[Enemies#Boss Servants|Boss Servant]] summoned by [[Calamitas]] and [[Supreme Calamitas]]}}
 
 The '''Soul Slurper''' is a [[Pre-Hardmode]] [[enemy]] that spawns in the [[Brimstone Crag]]. It continuously faces the player while attempting to ram into them. It also fires Brimstone Darts at the player, which inflict the [[Brimstone Flames]] [[debuff]].
 

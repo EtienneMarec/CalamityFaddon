@@ -106,7 +106,7 @@ With the set bonus active, all [[Spy]] projectiles will be able to spawn a varie
 
 == Trivia ==
 
-* Empyrean Armor was formerly known as '''Xeroc Armor''', crafted with '''[[Meld Construct#Trivia|Meld Bars]].''' 
+* Empyrean Armor was formerly known as '''Xeroc Armor''', crafted with '''[[Meld Construct|Meld Bars]].''' 
 ** Xeroc Armor also used to be a classless [[Covering]] set before it was a [[Spy]] armor set. 
 
 {{Meld}}

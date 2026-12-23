@@ -86,7 +86,7 @@ The '''1.4.5.001''' (or '''1.4.5.1''') update, also known as '''"Rust and Dust"'
 *Leviathan's meteors now inflict [[Armor Crunch]].
 
 ==== [[Brain of Cthulhu]] ====
-*Implemented a [[Damage Reduction#Boss Kill Times|boss kill time]] for the [[Creeper]]s at 30 seconds.
+*Implemented a [[Damage Reduction#Kill Time Table|boss kill time]] for the [[Creeper]]s at 30 seconds.
 
 ==== [[Brimstone Elemental]] ====
 *Reworked the laser phase, the number of times the laser is fired is dependent on the world difficulty.

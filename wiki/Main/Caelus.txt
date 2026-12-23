@@ -454,7 +454,7 @@ The Aetherial Diamond is a small hollow diamond shaped structure of [[Aetherium 
 }}
 {{-}}
 ====Caelus Bio-center Space Station====
-{{dablink|Main Article: [[Arsenal Labs#Caelus Bio-center Station|Arsenal Labs]]}}
+{{dablink|Main Article: [[Arsenal Labs|Arsenal Labs]]}}
 There is a large unique Caelus Bio-center Space Station that generates higher up in the subworld. The structure does not contain [[Schematics]] or [[Draedon's Logs]] but it contains many useful items in locked chests that can be opened as you progress.
 {{biome
 |drop=<nowiki />
@@ -531,7 +531,7 @@ Above 7.5% altitude, normal [[Torch]]es and all [[Lamp]]s, [[Lanterns]] and [[Ca
 |-
 |}
 *The player arrives on a cloud at the bottom center of the subworld, below the altitude where breath is lost.
-*The Security Chests of the [[Arsenal Labs#Caelus Bio-center Station|Caelus Bio-center Station]] each open after a stage of progression: one from the start, then [[Hardmode]], one [[Mechanical Bosses|mechanical boss]], the [[Moon Lord]], [[Providence, the Profaned Goddess]] and [[The Devourer of Gods]]. A locked chest closes as soon as it is opened, and is filled the next time the player enters Caelus after the stage.
+*The Security Chests of the [[Arsenal Labs|Caelus Bio-center Station]] each open after a stage of progression: one from the start, then [[Hardmode]], one [[Mechanical Bosses|mechanical boss]], the [[Moon Lord]], [[Providence, the Profaned Goddess]] and [[The Devourer of Gods]]. A locked chest closes as soon as it is opened, and is filled the next time the player enters Caelus after the stage.
 *Crafting materials that cannot be placed (such as [[Meld Blob]]s, [[Bloodstone]] or essences) form blocks in the structures; mining them gives the material.
 *The subworld will transition as your altitude increases. Caelus is the same width as the main world and is roughly 10% shorter.
 : {| class="terraria lined"
@@ -547,7 +547,7 @@ Above 7.5% altitude, normal [[Torch]]es and all [[Lamp]]s, [[Lanterns]] and [[Ca
 | [[Elemental Spawns]] will begin to spawn.
 |-
 | 65%
-| The [[Arsenal Labs#Caelus Bio-center Station|Caelus Bio-center Station]] will generate.
+| The [[Arsenal Labs|Caelus Bio-center Station]] will generate.
 |-
 | 50%
 | The Aetherial Diamond will generate.

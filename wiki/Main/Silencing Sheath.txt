@@ -7,7 +7,7 @@
 | stack = 1
 }}
 
-The '''Silencing Sheath''' is a craftable [[Pre-Hardmode]] [[Spy]] [[covering]]. When equipped, the player's maximum [[Spy#Stealth:~:text=it is equipped.-,Stealth,-The Stealth Meter|Stealth]] is increased by 10.
+The '''Silencing Sheath''' is a craftable [[Pre-Hardmode]] [[Spy]] [[covering]]. When equipped, the player's maximum [[Spy#Stealth|Stealth]] is increased by 10.
 
 == Crafting ==
 === Recipe ===

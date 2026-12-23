@@ -26,7 +26,7 @@ The '''Adrenaline Meter''' is a mechanic in [[Revengeance Mode]], along with the
 The meter will build every second at a rate of 333.34 per second and takes 30 seconds in total to charge. This can be boosted to 366.67 per second.
 <br/> {{fantag}} the [[Fancy Flesh Skull]] doubles the meters size, making it take 60 seconds to charge.
 
-If the player is hit while the Adrenaline Bar is full, the damage of that hit is halved and the bar will reset and need to be charged again. This is [[Defense#Separate_Damage_Reduction_Boosts|separate]] from normal DR and therefore ignores Calamity's [[Defense#Vanilla changes|DR scaling system]].
+If the player is hit while the Adrenaline Bar is full, the damage of that hit is halved and the bar will reset and need to be charged again. This is [[Damage Reduction#Alternative Damage Reduction|separate]] from normal DR and therefore ignores Calamity's [[Defense#Vanilla changes|DR scaling system]].
 
 When the Adrenaline Mode buff is activated, the player receives a damage boost of +200%. This total damage boost is multiplicative and applied after other damage boosts such as those from [[Potions]] or [[coverings]].
 

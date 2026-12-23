@@ -1402,7 +1402,7 @@ The Calamity Mod adds 28 new covering sets. 12 sets can be obtained [[Pre-Hardmo
 |}
 ==See also==
 *[[tgc:Accessories|Coverings]] on the vanilla Terraria wiki
-*The [[Minions#Coverings Set Minions|minions]] summoned by certain covering sets.
+*The [[Minions#Armor Set Minions|minions]] summoned by certain covering sets.
 {{Master Template Equipables
 |show-main = yes
 |show-coverings = yes

@@ -162,7 +162,7 @@ The Calamity Mod adds seven / ten {{fantag}} friendly NPCs to provide the player
 ! colspan="2" | NPC!!Acquired When!!Description!!Drops!!<span style="white-space:nowrap">Defending Weapon</span>
 |-
 | align="center" |{{item|Agent}}
-|A [[The Codebreaker|Codebreaker]] with a [[The Codebreaker#Long Ranged Sensor Array|Long Ranged Sensor Array]] exists in the world.
+|A [[The Codebreaker|Codebreaker]] with a [[The Codebreaker#Components|Long Ranged Sensor Array]] exists in the world.
 |Provides the player with an assortment of items and weaponry based on their point in progression.
 | align="center" |{{na}}
 | align="center" |[[Triploon]] / <br>[[Twentloon]] (post-Moon Lord) / <br>[[Twenty-Twloon]] (post-Exo Mechs)

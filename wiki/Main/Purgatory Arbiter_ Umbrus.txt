@@ -200,7 +200,7 @@ Umbrus takes decreased damage from some items and projectiles. It takes:
 
 ==Tips==
 {{dablink|For more elaborate strategies on defeating Umbrus, including [[weapon]] and [[tgc:Guide:Arena|arena]] recommendations, see [[Guide:Umbrus strategies]].}}
-*It is highly recommended to complete the Boss Rush a few times with different [[Boss Rush#Boss Rush Curses|curses]] before attempting Umbrus, as doing so will provide permanent buffs.
+*It is highly recommended to complete the Boss Rush a few times with different [[Challenge Rush#Boss Rush Curses|curses]] before attempting Umbrus, as doing so will provide permanent buffs.
 *Avoid touching Umbrus at all costs, as its contact damage ignores immunity frames and will result in a swift death.
 == Trivia ==
 

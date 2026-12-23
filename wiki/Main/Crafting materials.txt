@@ -212,7 +212,7 @@ The Calamity Mod adds several '''crafting materials''' to the base game. This is
 |-
 | align=center | {{item|Coyote Venom}} {{fantag|Calamity: Community Remix}} || Always available in [[Hardmode]] || [[Wolf]] || 1
 |-
-| align=center | {{item|Depth Cells}} || After defeating [[Calamitas]] || [[Abyss]] enemies || [[Depth_Cells#Drop_Chance_List|Varies]]
+| align=center | {{item|Depth Cells}} || After defeating [[Calamitas]] || [[Abyss]] enemies || [[Depth Cells|Varies]]
 |-
 | align=center | {{item|Essence of Babil}} {{fantag|Calamity: Community Remix}} || Always available in [[Hardmode]] || Hardmode [[Jungle]] enemies, Pre-Hardmode Jungle enemies<br/>[[Floating Biomass]]<br/>[[Plantera]] || 1<br/>{{dv|4-8|5-9}}<br/>{{dv|4-8|5-9}}
 |-

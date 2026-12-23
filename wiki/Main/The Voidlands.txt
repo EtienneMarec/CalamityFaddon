@@ -1,0 +1,24 @@
+{{addon|Deimos, the Starborn Princess}}
+{{item infobox
+| type = Scroll
+| stack = 1
+| use = 30
+| tooltip = Press the Scroll Ability key to dash towards the cursor, invulnerable<br/>7 second cooldown
+| rare = 12
+| sell = {{value|0|22}}
+| hardmode = yes
+| postml = yes
+}}
+
+'''The Voidlands''' is a craftable Godseeker Mode [[Scrolls|scroll]] associated with the [[Sentinels of the Devourer]]. Using it turns its effect on or off, and up to two scrolls can be active at a time.
+
+While it is active, pressing {{key|Scroll Ability}} makes the player dash a short distance towards the cursor. The player is invulnerable during the dash. The dash has a cooldown of 7 seconds, or 9 seconds while another scroll is active.
+
+== Crafting ==
+=== Recipe ===
+{{recipes|view=infobox|result={{PAGENAME}}}}
+
+=== Used in ===
+{{recipes|ingredient={{PAGENAME}}}}
+
+{{DeimosMod}}

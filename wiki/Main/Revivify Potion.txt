@@ -19,7 +19,7 @@ The '''Revivify Potion''' is a craftable [[Hardmode]] [[Buff Potions|buff potion
 {{recipes|view=infobox|result={{PAGENAME}}}}
 
 == Notes ==
-*Revivify essentially acts as a ~6.66% [[Defense#Separate Damage Reduction Boosts|separate DR]] boost. However, given that it healsafter the damage has been taken, it is unable to affect fatal damage.
+*Revivify essentially acts as a ~6.66% [[Damage Reduction#Alternative Damage Reduction|separate DR]] boost. However, given that it healsafter the damage has been taken, it is unable to affect fatal damage.
 
 {{Master Template Consumables
 | show-main = yes

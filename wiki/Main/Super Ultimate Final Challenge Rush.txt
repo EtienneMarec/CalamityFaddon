@@ -18,7 +18,7 @@ Due to the nature of the invasion, 0 spare lives are available to the player. Wh
 
  
 == Progression==
-Upon starting the Super Ultimate Final Challenge Rush, challenges can spawn in a random order as some waves within the tier will choose a challenge out of a defined set. Only one challenge will spawn at a time; the next challenge will spawn once the prior one is defeated. A total of 51 challenges will spawn during the Super Ultimate Final Challenge Rush. The Super Ultimate Final Challenge Rush is divided into 11 Tiers, with each new Tier signified by a [[Status messages#Challenge Rush|status message]].
+Upon starting the Super Ultimate Final Challenge Rush, challenges can spawn in a random order as some waves within the tier will choose a challenge out of a defined set. Only one challenge will spawn at a time; the next challenge will spawn once the prior one is defeated. A total of 51 challenges will spawn during the Super Ultimate Final Challenge Rush. The Super Ultimate Final Challenge Rush is divided into 11 Tiers, with each new Tier signified by a [[Status messages#Events|status message]].
 
 The order is as follows:
 {| class="terraria lined" style="text-align: center; font-size: 22px;"
