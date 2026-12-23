@@ -200,7 +200,7 @@ This is a list of all NPCs in the Calamity Mod as organized by the sound they em
 | rowspan="60" style="border-bottom: 1px solid #CCCCCC; text-align:center; vertical-align:top;" | NPCHit4<br />{{sound||NPC_Hit_4.wav}}
 |{{item|Armored Digger}}
 |-
-| {{item|Astrum Deus|size=300px}}
+| {{item|Astral Deus|size=300px}}
 |-
 | {{item|Bronze Claw}}
 |-
@@ -481,7 +481,7 @@ This is a list of all NPCs in the Calamity Mod as organized by the sound they em
 |style="border-bottom: 1px solid #CCCCCC;" | {{item|Sunskater}}
 |-
 |rowspan="3" style="border-bottom: 1px solid #CCCCCC; text-align:center; vertical-align:top;" | NPCHit51<br/>{{sound||NPC_Hit_51.wav}}
-| {{item|Draconic Swarmer}}
+| {{item|Tempest Toddler}}
 |-
 |style="border-bottom: 1px solid #CCCCCC;" | {{item|The Dragonfolly}}
 |-

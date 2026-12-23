@@ -18,6 +18,7 @@
 |{{item|Ravager Mask}}
 |{{item|Ravager Trophy}}
 |{{item|Realm Ravager}}
+|{{item|Tarragon Bar}}
 |{{item|The Reaper}}
 |{{item|Reaper Shark Banner}}
 |{{item|Reaper Tooth}}
@@ -54,7 +55,6 @@
 |{{item|Riptide}}
 |{{item|Robes of Calamity}}
 |{{item|Rock}}
-|{{item|Rogue Emblem}}
 |{{item|Rogue Level Meter}}
 |{{item|Romajeda Orchid}}
 |{{item|Rose Stone}}
@@ -101,12 +101,9 @@
 |{{item|Saros Possession}}
 |{{item|Sausage Maker}}
 |{{item|Scab Ripper}}
-|{{item|Scarlet Devil}}
 |{{item|Scarred Angelfish}}
 |{{item|Schematic}}
 |{{item|Scorched Earth}}
-|{{item|Scoria Bar}}
-|{{item|Scoria Ore}}
 |{{item|Scorn Eater Banner}}
 |{{item|Scorpio}}
 |{{item|Scourge of the Cosmos}}
@@ -272,6 +269,7 @@
 |{{item|Spiteful Candle}}
 |{{item|The Sponge}}
 |{{item|Spore Knife}}
+|{{item|Spy Emblem}}
 |{{item|Spyker}}
 |{{item|Squirrel Squire Staff}}
 |{{item|Staff of Blushie}}
@@ -430,6 +428,7 @@
 |{{item|Tarragon Horned Helm}}
 |{{item|Tarragon Leggings}}
 |{{item|Tarragon Mask}}
+|{{item|Tarragon Ore}}
 |{{item|Tarragon Throwing Dart}}
 |{{item|Tarragon Visage}}
 |{{item|Tarragon Wings}}

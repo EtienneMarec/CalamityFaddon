@@ -4,6 +4,7 @@
 |{{item|Abombination}}
 |{{item|Absolute Zero}}
 |{{item|The Absorber}}
+|{{item|Abyss Bar}}
 |{{item|Abyss Bathtub}}
 |{{item|Abyss Bed}}
 |{{item|Abyss Blade}}
@@ -20,6 +21,7 @@
 |{{item|Abyss Gravel Wall}}
 |{{item|Abyss Lamp}}
 |{{item|Abyss Lantern}}
+|{{item|Abyss Ore}}
 |{{item|Abyss Shocker}}
 |{{item|Abyss Sink}}
 |{{item|Abyss Sofa}}
@@ -649,6 +651,7 @@
 |{{item|Crocodile Herring}}
 |{{item|Crocodile Scale}}
 |{{item|Crown Jewel}}
+|{{item|Cruel Jewel}}
 |{{item|Crumbling Potion}}
 |{{item|Crushsaw Crasher}}
 |{{item|Cryo Key}}
@@ -691,7 +694,6 @@
 |{{item|Dank Staff}}
 |{{item|Dark God's Sheath}}
 |{{item|Dark Plasma}}
-|{{item|Dark Spark}}
 |{{item|Dark Sun Ring}}
 |{{item|Darkecho Greatbow}}
 |{{item|Darklight Greatsword}}
@@ -751,7 +753,7 @@
 |{{item|Diseased Pike}}
 |{{item|Disgusting Meat}}
 |{{item|Disseminator}}
-|{{item|Divine Geode}}
+|{{item|Divine Bar}}
 |{{item|Divine Intervention}}
 |{{item|Divine Retribution}}
 |{{item|Doctrine Spear}}

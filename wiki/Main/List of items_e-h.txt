@@ -258,6 +258,7 @@
 |{{item|Galvanizing Glaive}}
 |{{item|Gamma Heart}}
 |{{item|Gamma Slime Banner}}
+|{{item|Garnet}}
 |{{item|Gastric Belcher Staff}}
 |{{item|Gatling Laser}}
 |{{item|Gauss Dagger}}
@@ -314,7 +315,6 @@
 |{{item|Goobow}}
 |{{item|Grand Gelatin}}
 |{{item|Grand Guardian}}
-|{{item|Grand Scale}}
 |{{item|Grape Beer}}
 |{{item|Grarble Bayonet}}
 |{{item|Grarble Greaves}}
@@ -324,6 +324,7 @@
 |{{item|Gravistar Sabaton}}
 |{{item|Gravity Normalizer Potion}}
 |{{item|Grax}}
+|{{item|Graydron}}
 |{{item|Great Sand Shark Banner}}
 |{{item|Greatbay Pickaxe}}
 |{{item|Greatsword of Blah}}

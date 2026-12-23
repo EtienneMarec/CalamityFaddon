@@ -328,7 +328,7 @@ The mod currently adds 23 Pre-Hardmode, 26 Hardmode, and 27 Post-Moon Lord summo
 |-
 | align=center | {{item|mode=table|Godspawn Helix Staff}}
 | align=center | [[File:Astral Probe.png]] || Astral Probe
-| align=center | 60 || {{item|Astrum Deus|size=80px}} ({{dv|25%|33.33%}} chance)
+| align=center | 60 || {{item|Astral Deus|size=80px}} ({{dv|25%|33.33%}} chance)
 | align=center |
 *Probe minions orbit the player.
 |-

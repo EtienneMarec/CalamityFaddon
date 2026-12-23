@@ -111,7 +111,7 @@ Nihil is '''invincible''' in phase 4 and can only be damaged by itself. It perfo
 
 == Resistances ==
 
-* 60% damage from [[Scarlet Devil|Scarlet Devil’s]] stealth strike.
+* 60% damage from [[Vermillion Angel]]'s stealth strike.
 * 50% damage from [[Lacelinous Nocturne]].
 * 85% damage from [[Vehemence]].
 

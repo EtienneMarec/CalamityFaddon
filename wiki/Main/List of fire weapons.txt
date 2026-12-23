@@ -144,7 +144,7 @@
 |-
 | align = center | {{item|Phoenix Flame Barrage}}
 |-
-| align = center | {{item|Pristine Fury}}
+| align = center | {{item|Pristine Annihilation}}
 |-
 | align = center | {{item|Profaned Partisan}}
 |-

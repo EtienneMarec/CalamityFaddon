@@ -1,8 +1,6 @@
 {{itemlist|width=21em|class=terraria
-|{{item|Uelibloom Bar}}
 |{{item|Uelibloom Brick}}
 |{{item|Uelibloom Brick Wall}}
-|{{item|Uelibloom Ore}}
 |{{item|Ultima}}
 |{{item|Ultimus Cleaver}}
 |{{item|Ultra Liquidator}}
@@ -35,6 +33,7 @@
 |{{item|Verium Bullet}}
 |{{item|Verstaltite Fishing Rod}}
 |{{item|Vesuvius}}
+|{{item|Vermillion Angel}}
 |{{item|Victide Bar}}
 |{{item|Victide Breastplate}}
 |{{item|Victide Headgear}}
@@ -114,6 +113,7 @@
 |{{item|Wrathwing}}
 |{{item|Wulfrum Armor}}
 |{{item|Wulfrum Axe}}
+|{{item|Wulfrum Bar}}
 |{{item|Wulfrum Battery}}
 |{{item|Wulfrum Blade}}
 |{{item|Wulfrum Bow}}
@@ -129,7 +129,6 @@
 |{{item|Wulfrum Knife}}
 |{{item|Wulfrum Leggings}}
 |{{item|Wulfrum Mask}}
-|{{item|Wulfrum Metal Scrap}}
 |{{item|Wulfrum Pickaxe}}
 |{{item|Wulfrum Pylon Banner}}
 |{{item|Wulfrum Rover Banner}}

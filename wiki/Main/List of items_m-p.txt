@@ -10,7 +10,6 @@
 |{{item|Magnum}}
 |{{item|Magnum Rounds}}
 |{{item|Majestic Guard}}
-|{{item|Malachite}}
 |{{item|Malevolence}}
 |{{item|Malice}}
 |{{item|Mana Jelly}}
@@ -94,7 +93,6 @@
 |{{item|Moscow Mule}}
 |{{item|Mounted Scanner}}
 |{{item|Mourningstar}}
-|{{item|Murasama}}
 |{{item|Murky Paste}}
 |{{item|Mushroom Plasma Root}}
 |{{item|Music Box (Acceptance)}}
@@ -241,6 +239,7 @@
 |{{item|Pandemic}}
 |{{item|Parasea Banner}}
 |{{item|Parasitic Scepter}}
+|{{item|Parched Scale}}
 |{{item|Pearl God}}
 |{{item|Pearl of Enthrallment}}
 |{{item|Penumbra}}
@@ -360,7 +359,7 @@
 |{{item|Prismatic Helmet}}
 |{{item|Prismatic Regalia}}
 |{{item|Prism-Back Banner}}
-|{{item|Pristine Fury}}
+|{{item|Pristine Annihilation}}
 |{{item|Procyonid Prawn}}
 |{{item|Profaned Bathtub}}
 |{{item|Profaned Bed}}
