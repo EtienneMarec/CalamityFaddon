@@ -717,7 +717,6 @@ Grouped by the page that names them.
 * [[Treasure Bag]] : Trimmed Tentacles, Vertebrae
 * [[Alternative crafting ingredients]] : Arkhalis's Lightwings
 * [[Apocalyptic Jewel]] : Jewel Stand
-* [[Astral Deus]] : Astral Deus (Lore)
 * [[Auric Tesla armor]] : Leaf (projectile)
 * [[Blockhound]] : Exo Dogtooth
 * [[Bloody Corn Maze]] : Music Box (Bloody Corn Maze)
