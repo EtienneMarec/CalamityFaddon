@@ -353,7 +353,7 @@ The following messages will only appear if the [https://forums.terraria.org/inde
 |-
 | ''"The automaton of misshapen victims went looking for the true perpetrator."'' || Ravager || {{color|#B22222 ●|#B22222}}
 |-
-| ''"The infected deity retreats to the heavens."'' || Astrum Deus || {{color|#FFD700 ●|#FFD700}}
+| ''"The infected deity retreats to the heavens."'' || Astral Deus || {{color|#FFD700 ●|#FFD700}}
 |-
 | ''"The tyranny abomination has smited every player."'' || Yharim Worm || {{color|#E0A35A ●|#E0A35A}}
 |-

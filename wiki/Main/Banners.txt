@@ -190,7 +190,7 @@ The Calamity Mod features [[tgc:Banners_(enemy)|banners]] for many of the [[enem
 
 
 == Trivia ==
-*The [[Tempest Toddler]], [[Twinkler]], and the [[Super Dummy]] are the only non boss-exclusive NPCs without a banner. This is due to Twinkler being a similar [[Critter]] to the [[Firefly]], the Draconic Swarmer is normally a boss summon, and the Super Dummy being a utility NPC.
+*The [[Tempest Toddler]], [[Twinkler]], and the [[Super Dummy]] are the only non boss-exclusive NPCs without a banner. This is due to Twinkler being a similar [[Critter]] to the [[Firefly]], the Tempest Toddler is normally a boss summon, and the Super Dummy being a utility NPC.
 
 {{Master Template Tiles
 |show-main = yes

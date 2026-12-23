@@ -6,7 +6,7 @@ The term '''Astral''' may refer to:
 *Many items crafted with Astral Bars, including {{item|Astral armor}}, {{item|Astral Pickaxe|size=30px}}, {{item|Astral Blade|size=40px}}, etc.
 *{{item|Stardust}}, a material dropped by many [[enemies]] in the Astral Infection biome.
 *{{item|Astral Chunk}}, used to summon [[Astrum Aureus]].
-*{{item|Astral Beacon}}, used to summon Astrum Deus.
+*{{item|Astral Beacon}}, used to summon Astral Deus.
 *Many of the Astral Infection blocks, including {{item|Astral Monolith}} (Wood), {{item|Astral Dirt}}, {{item|Astral Sand}}, {{item|Astral Snow}}, {{item|Astral Stone}}, etc.
 *Several Astral Infection enemies, including {{item|Astral Slime}}, {{item|Astral Probe}}, and {{item|Astralachnea|size=50px}}.
 *Some weapons dropped by Astral Infection enemies, including {{item|Astral Scythe|size=35px}} and {{item|Astralachnea Staff|size=30px}}.

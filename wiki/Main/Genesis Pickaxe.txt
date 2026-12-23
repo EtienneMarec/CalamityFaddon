@@ -11,7 +11,7 @@
 | bonus = +4 range
 | use = 11
 | toolspeed = 6
-| tooltip = Can mine Uelibloom Ore located in the Jungle
+| tooltip = Can mine Tarragon Ore
 | sell = {{value|0|20|0|0}}
 | hardmode = yes
 | postml = yes

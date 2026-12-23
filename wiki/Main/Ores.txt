@@ -207,7 +207,7 @@ __FORCETOC__
 ==Notes== 
 *All ores (excluding Auric, and {{fantag|Calamity Loot Swap}} Shadowspec) have corresponding [[enemies]] (usually [[Slime]]s) which drop their respective ore, in order to make the amount obtainable unlimited. 
 **[[Prism Shard]]s grow naturally in the Sunken Sea and are dropped by [[Prism-Back]]s after the [[Desert Scourge]] has been defeated as well as [[Blinded Angler]]s, which can be used to craft Sea Prisms.
-**Instead of a slime, Scoria Ore is dropped by [[Devil Fish]]es and [[Chaotic Puffer]]s in the Abyss after the [[Golem]] has been defeated.
+**Instead of a slime, Abyss Ore is dropped by [[Devil Fish]]es and [[Chaotic Puffer]]s in the Abyss after the [[Golem]] has been defeated.
 **[[Auric Slime]]s {{fantag|Calamity Loot Swap}} drop [[Auric Ore]].
 
 

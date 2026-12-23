@@ -102,7 +102,7 @@ Soothing is a new option presented by the Zoologist. If a boss has become untama
 |-
 | {{item|The Dragonfolly|size=90px}}||Give the Dragonfolly a [[Yharon Soul Fragment]]. {{mode||Once done, it keeps fighting for 60 seconds and must not be attacked before it is tamed.}}||{{item|}}
 |-
-| {{item|Astral Deus|size=180px}}||Have Astrum Deus be hit by {{mode|a fallen star|3 fallen stars}}.||{{item|}}
+| {{item|Astral Deus|size=180px}}||Have Astral Deus be hit by {{mode|a fallen star|3 fallen stars}}.||{{item|}}
 |-
 | {{item|Moon Lord|size=160px}}||Bring Moon Lord to the 4th layer of the abyss, and wait for a [[Colossal Squid]] to spawn. Note that colossal squids will ignore the boss zen buff while Moon Lord is alive.||{{item|}}
 |}

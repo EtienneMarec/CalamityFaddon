@@ -542,9 +542,9 @@ AX-P03 doesn't drop anything as of yet.
 | width="75%" |
 
 [[File:Astral Beacon.png|right|link=Astral Beacon]]
-'''Astrum Deus''' (Japanese: 星の神 Hoshi no kami) is a large metal worm that has 200,000 total health ({{expert|320,000}} in [[Expert Mode]], and {{revengeance|384,000}} in [[Revengeance Mode]]). It is summoned by using the [[Titan Heart]] or [[Starcore]] at the [[Astral Beacon]] at night. The worm fires lasers and mines from its segments, and splits into two when under half of its health. In its second phase, defeating either of the worms will end the fight.
+'''Astral Deus''' (Japanese: 星の神 Hoshi no kami) is a large metal worm that has 200,000 total health ({{expert|320,000}} in [[Expert Mode]], and {{revengeance|384,000}} in [[Revengeance Mode]]). It is summoned by using the [[Titan Heart]] or [[Starcore]] at the [[Astral Beacon]] at night. The worm fires lasers and mines from its segments, and splits into two when under half of its health. In its second phase, defeating either of the worms will end the fight.
 
-Astrum Deus drops astral-themed items and an abundance of [[Lunar Fragments]], as well as allowing [[Astral Ore]] to be mined. 
+Astral Deus drops astral-themed items and an abundance of [[Lunar Fragments]], as well as allowing [[Astral Ore]] to be mined. 
 |}
 
 ==Godseeker Mode Challenges ==

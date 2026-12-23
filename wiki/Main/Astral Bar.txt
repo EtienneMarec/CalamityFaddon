@@ -22,7 +22,7 @@
 {{recipes|ingredient={{PAGENAME}}}}
 
 == Notes ==
-*Astral Bars can also be obtained from the [[Astral Crate]] once Astrum Deus has been defeated without needing to mine Astral Ore.
+*Astral Bars can also be obtained from the [[Astral Crate]] once Astral Deus has been defeated without needing to mine Astral Ore.
 {{Astral}}
 {{Master Template Consumables
 | show-main = yes

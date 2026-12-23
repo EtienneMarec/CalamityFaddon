@@ -147,7 +147,7 @@ If Astral Deus is alive when it becomes daytime, it will enrage, greatly increas
 
 == Attacks ==
 *Astral Deus burrows through the ground, attempting to ram the player when it approaches them from below.
-**If the player is far enough from the ground, Astrum Deus will swim through the air to reach them.
+**If the player is far enough from the ground, Astral Deus will swim through the air to reach them.
 **If Astral Deus is far away from the player, it will gain a massive speed boost until it is close to them.
 **Astral Deus' speed increases as its life decreases.
 *Every 10 seconds, Astral Deus fires lasers from its body in a stream starting from its head and ending at its tail.

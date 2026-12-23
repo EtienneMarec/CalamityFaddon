@@ -2,7 +2,7 @@
 | type = Summoning	
 | rare = 9
 | stack = 1
-| tooltip = May the stars guide your way<br/>Summons Astrum Deus at the Astral Beacon, but is not consumed
+| tooltip = May the stars guide your way<br/>Summons Astral Deus at the Astral Beacon, but is not consumed
 | sell = No value
 | hardmode = yes
 }}	

@@ -217,7 +217,7 @@ This mechanic takes into account the time elapsed and the boss's health. The tim
 In addition, there is a '''Scale Factor''' that varies on certain conditions. The default value of the multiplier is 1.5, which increases to 2 in Malice Mode. Certain bosses have a higher multiplier, including:
 *[[XM-05 Thanatos]]: 2
 *[[Aquatic Scourge]], [[Astral Deus]], [[The Destroyer]], and [[Storm Weaver]]: 3
-*Aquatic Scourge, Astrum Deus, [[Desert Scourge]], The Destroyer, and Storm Weaver in Malice Mode: 4
+*Aquatic Scourge, Astral Deus, [[Desert Scourge]], The Destroyer, and Storm Weaver in Malice Mode: 4
 *Providence, the Profaned Goddess at night or in Malice Mode: 10
 In Normal Mode and Expert Mode, the scale factor is multiplied by 0.67 and 0.85 respectively.
 

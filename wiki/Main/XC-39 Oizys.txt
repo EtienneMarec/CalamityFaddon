@@ -63,7 +63,7 @@ Revised old attacks:
 * The Laser Shotgun attack now shoots bursts of 150 lasers instead of 10.
 *Dash attack now has 5.2 dashes in a row instead of 3, the final dash in the row will always be into the arena wall, When the boss hits the wall, an explosion happens that shoots small lasers in a circle.
 *The Nuke attack gets smaller nukes added, they have: higher movement speed, lower turning speed and explosion radius. (Revengeance Mode)
-*The giant Murasama now shoots lasers after every attack that gets dodged. (Death Mode)
+*The giant Graydron now shoots lasers after every attack that gets dodged. (Death Mode)
 
 New attacks: 
 
