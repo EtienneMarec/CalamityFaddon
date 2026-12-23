@@ -59,5 +59,11 @@
  ],
  "Armure : la page donne le total de l'ensemble": [
   "defense:WulfrumArmor"
+ ],
+ "Objet expert : le jeu met la rareté Expert (-12), la page écrit -11": [
+  "rare:SoulofPyrogen"
+ ],
+ "Page d'un objet d'invocation d'un boss inventé, homonyme de l'arme de Calamity (Genisis)": [
+  "*:Genesis"
  ]
 }
