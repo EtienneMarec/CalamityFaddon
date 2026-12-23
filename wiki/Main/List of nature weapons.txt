@@ -250,7 +250,7 @@
 |-
 | align = center | {{item|Viral Sprout}}
 |-
-| align = center | {{item|Virid Vanguard}}
+| align = center | {{item|Virid Vangar}}
 |-
 | align = center | {{item|Wasp Gun}}
 |-

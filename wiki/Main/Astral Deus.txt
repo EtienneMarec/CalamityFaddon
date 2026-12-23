@@ -35,7 +35,7 @@
 | custom| {{item|Astral Infection (Lore)|note=(Always on first kill)|wrap=y}}|100%
 | custom| {{item|Astral Deus (Lore)|note=(Always on first kill)|wrap=y}}|100%
 | listexclude = yes
-| image2 = Astral Deus map.png
+| image2 = Astral Deus Map.png
 | image2caption = Map Icon
 | hurt = NPC_Hit_4.wav
 | killed = AstrumDeusDeath.wav

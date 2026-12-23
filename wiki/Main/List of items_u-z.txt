@@ -50,7 +50,7 @@
 |{{item|Violence}}
 |{{item|Viperfish Banner}}
 |{{item|Viral Sprout}}
-|{{item|Virid Vanguard}}
+|{{item|Virid Vangar}}
 |{{item|Virulence}}
 |{{item|Viruling Banner}}
 |{{item|Viscera}}

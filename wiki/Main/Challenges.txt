@@ -1421,9 +1421,9 @@ The Acid Rain is a weather event that has a 1/360000 chance to start every tick 
 
 == [[Godseeker Mode Events]] ==
 === [[Mechanical Horde]] ===
-[[File:Mechanical Horde Icon.png|left|link=Draedons Remote]]
+[[File:Mechanical Horde Icon.png|left|link=Draedon's Remote]]
 {{dablink|For elaborate strategies on defeating the Mechanical Horde, including [[Weapon]] and Arena recommendations, see [[Guide:Mechanical horde strategies]].}}
-[[File:Draedons Remote.png|right|link=Draedons Remote]]
+[[File:Draedon's Remote.png|right|link=Draedon's Remote]]
 The Mechanical Horde is an event activated by using Draedon's Remote while inside The Exosphere. During the event, a number of greatly buffed robotic enemies and bosses will spawn in 9 waves, with a 10th and final wave involving a fight against Mechdusa. Completing this event enables the player to fight the The Fabricational Quartet and XP-00 Hypnos.
 
 ==Vanilla Boss Additions==

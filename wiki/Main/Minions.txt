@@ -374,12 +374,12 @@ The mod currently adds 23 Pre-Hardmode, 26 Hardmode, and 27 Post-Moon Lord summo
 | align=center |
 *Holy Blades float above the player's head.
 |-
-| align=center | {{item|mode=table|Virid Vanguard}}
-| align=center | [[File:Vanguard Blades.png]] || Vanguard Blades
-| align=center | 280 || {{recipes/extract|result=Virid Vanguard}}
+| align=center | {{item|mode=table|Virid Vangar}}
+| align=center | [[File:Vangar Blades.png]] || Vangar Blades
+| align=center | {{mode|280|55}} || {{recipes/extract|result=Virid Vangar}}
 | align=center |
-*Each blade takes up 1.5 minion slots.
-*Blades orbit the player.
+*Takes up 1 minion slot.
+*{{mode|Floats behind the player and slashes at nearby enemies.|Alternates between axes that orbit the player and swords that chase enemies.}}
 |-
 | align=center | {{item|mode=table|Snake Eyes}}
 | align=center | [[File:Snake Eyes (minion).png]] || Snake Eyes

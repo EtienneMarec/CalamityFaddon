@@ -945,9 +945,9 @@ The Profaned Babs will fight for and defend you! (All Three)
 |A tiny Soul Eater will fly arround the player while it latches onto nearby enemies, when the tiny eater latches into an enemy it will release several homing tiny eaters similar to the Scourge of the Corruptor.
 |The baby eater of souls will protect you
 |-
-|{{item|Virid Vanguard (buff)}}
-|[[Virid Vanguard]]
-|Two giant blades orbit the player, damaging enemies that come into contact. Right-clicking launches all blades towards the cursor.
+|{{item|Virid Vangar (buff)}}
+|[[Virid Vangar]]
+|{{mode|A gar floats behind the player and slashes at nearby enemies.|Axes orbit the player and swords chase enemies.}}
 |A perfect act of unity surrounds you
 |-
 |{{item|Wither Blossoms}}
